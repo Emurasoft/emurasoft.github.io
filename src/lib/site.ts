@@ -14,10 +14,35 @@ export interface LanguageSite {
 
 const CONTENT_ROOT = 'src/content/help';
 
+interface SiteCaches {
+	sites: Map<Lang, LanguageSite>;
+	docnames: Map<Lang, DocnameIndex>;
+}
+
 // The build reads every Markdown file once per language and shares the result
 // across route modules. The loader reads the files directly instead of through
-// `astro:content` so pages render their Markdown once, at route time.
-const cache = new Map<Lang, LanguageSite>();
+// `astro:content` so pages render their Markdown once, at route time. The caches
+// live on `globalThis` because the dev integrations and page modules are
+// separate module instances; the dev watcher clears them through this key.
+const CACHE_KEY = Symbol.for('emeditor.help.siteCaches');
+
+function caches(): SiteCaches {
+	const store = globalThis as Record<symbol, SiteCaches | undefined>;
+	const existing = store[CACHE_KEY];
+	if (existing !== undefined) {
+		return existing;
+	}
+	const created: SiteCaches = { sites: new Map(), docnames: new Map() };
+	store[CACHE_KEY] = created;
+	return created;
+}
+
+/** Drop every cached language. Used by the dev watcher after content changes. */
+export function clearSiteCache(): void {
+	const cache = caches();
+	cache.sites.clear();
+	cache.docnames.clear();
+}
 
 export function getSiteData(lang: Lang): Promise<LanguageSite> {
 	return Promise.resolve(getSiteDataSync(lang));
@@ -25,6 +50,7 @@ export function getSiteData(lang: Lang): Promise<LanguageSite> {
 
 /** Synchronous access for Markdown plugins, which cannot await site loading. */
 export function getSiteDataSync(lang: Lang): LanguageSite {
+	const cache = caches().sites;
 	const cached = cache.get(lang);
 	if (cached !== undefined) {
 		return cached;
@@ -32,6 +58,33 @@ export function getSiteDataSync(lang: Lang): LanguageSite {
 	const site = loadLanguage(lang);
 	cache.set(lang, site);
 	return site;
+}
+
+export interface DocnameIndex {
+	list: readonly string[];
+	set: ReadonlySet<string>;
+}
+
+/**
+ * Every docname a language contains, without reading the Markdown files. Route
+ * enumeration and cross-language checks only need file names, so this avoids
+ * loading the full content index for every language.
+ */
+export function getDocnames(lang: Lang): DocnameIndex {
+	const cache = caches().docnames;
+	const cached = cache.get(lang);
+	if (cached !== undefined) {
+		return cached;
+	}
+	const languageRoot = resolve(process.cwd(), CONTENT_ROOT, lang);
+	const list = listMarkdownFiles(languageRoot).map((file) => toDocname(languageRoot, file));
+	const index: DocnameIndex = { list, set: new Set(list) };
+	cache.set(lang, index);
+	return index;
+}
+
+export function hasDocname(lang: Lang, docname: string): boolean {
+	return getDocnames(lang).set.has(docname);
 }
 
 function loadLanguage(lang: Lang): LanguageSite {
@@ -59,15 +112,7 @@ export function helpPageFilePath(lang: Lang, docname: string): string {
 
 /** Section docnames such as `cmd/index`, excluding the language home. */
 export function listSectionDocnames(lang: Lang): string[] {
-	const languageRoot = resolve(process.cwd(), CONTENT_ROOT, lang);
-	const docnames: string[] = [];
-	for (const file of listMarkdownFiles(languageRoot)) {
-		const docname = toDocname(languageRoot, file);
-		if (docname.endsWith('/index')) {
-			docnames.push(docname);
-		}
-	}
-	return docnames;
+	return getDocnames(lang).list.filter((docname) => docname.endsWith('/index'));
 }
 
 function listMarkdownFiles(directory: string): string[] {

@@ -1,5 +1,6 @@
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'astro/config';
+import { contentWatchIntegration } from './src/integrations/content-watch';
 import { outputShapeIntegration } from './src/integrations/output-shape';
 import { redirectsIntegration } from './src/integrations/redirects';
 import { sitemapIntegration } from './src/integrations/sitemap';
@@ -18,6 +19,13 @@ export default defineConfig({
 		format: 'file',
 	},
 	outDir: './dist/web',
+	// Rendering 11,000+ pages serially takes most of the build. Workers load
+	// only the languages they render because route enumeration no longer reads
+	// site data. The default worker count (CPU cores minus one) oversubscribes
+	// this machine and is slower than eight workers.
+	experimental: {
+		parallelPrerender: { workers: 8 },
+	},
 	// The Help build is fully static and adds no client-side routing.
 	prefetch: false,
 	// The dev toolbar runs its own audits that are irrelevant to this site.
@@ -34,6 +42,10 @@ export default defineConfig({
 				// them blocks startup for over a minute on Windows and trips Vite's
 				// 60-second module runner timeout.
 				ignored: [
+					// Help Markdown is read by `contentWatchIntegration`, which uses
+					// recursive directory handles. Watching it here would register a
+					// watcher per file for all 11,000+ pages.
+					'**/src/content/help/**',
 					'**/_build/**',
 					'**/dist/**',
 					'**/.venv/**',
@@ -41,6 +53,9 @@ export default defineConfig({
 					'**/__pycache__/**',
 					'**/automation-test/**',
 					'**/.wrangler/**',
+					'**/*.log',
+					'**/test-results/**',
+					'**/playwright-report/**',
 				],
 			},
 		},
@@ -49,5 +64,5 @@ export default defineConfig({
 	// generation, so no `markdown` processor is configured here.
 	// `file` format writes `en.html` and `en/cmd.html`; the integration moves
 	// those to the `index.html` paths the Help URLs use.
-	integrations: [outputShapeIntegration(), sitemapIntegration(), redirectsIntegration()],
+	integrations: [contentWatchIntegration(), outputShapeIntegration(), sitemapIntegration(), redirectsIntegration()],
 });

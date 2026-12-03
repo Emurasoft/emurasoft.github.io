@@ -1,8 +1,10 @@
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync } from 'node:fs';
+import { writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { AstroIntegration } from 'astro';
 import legacyRedirectsData from '../data/legacy-redirects.json';
+import { mapConcurrent } from '../lib/concurrency';
 import { entryOutputFile } from '../lib/help-url';
 import {
 	findRedirectProblems,
@@ -11,9 +13,10 @@ import {
 	type LegacyRedirect,
 } from '../lib/legacy-redirects';
 import { LANGS, type Lang } from '../lib/langs';
-import { getSiteDataSync } from '../lib/site';
+import { getDocnames } from '../lib/site';
 
 const REDIRECTS = legacyRedirectsData as LegacyRedirect[];
+const WRITE_LIMIT = 32;
 
 /**
  * Write one meta-refresh page for every legacy flat Help URL. The manifest is
@@ -24,22 +27,27 @@ export function redirectsIntegration(): AstroIntegration {
 	return {
 		name: 'help-redirects',
 		hooks: {
-			'astro:build:done': ({ dir, logger }) => {
+			'astro:build:done': async ({ dir, logger }) => {
 				const root = fileURLToPath(dir);
 				const problems = findRedirectProblems(REDIRECTS, collectRealOutputs());
 				if (problems.length > 0) {
 					throw new Error(`Legacy redirect build failed:\n${problems.join('\n')}`);
 				}
+				const jobs = REDIRECTS.map((redirect) => ({
+					redirect,
+					output: join(root, redirectOutputFile(redirect)),
+				}));
+				for (const directory of new Set(jobs.map(({ output }) => dirname(output)))) {
+					mkdirSync(directory, { recursive: true });
+				}
 				const counts = new Map<Lang, number>();
-				for (const redirect of REDIRECTS) {
-					const output = join(root, redirectOutputFile(redirect));
+				await mapConcurrent(jobs, WRITE_LIMIT, async ({ redirect, output }) => {
 					if (existsSync(output)) {
 						throw new Error(`Refusing to overwrite build output: ${output}`);
 					}
-					mkdirSync(dirname(output), { recursive: true });
-					writeFileSync(output, renderRedirectPage(redirect));
+					await writeFile(output, renderRedirectPage(redirect));
 					counts.set(redirect.lang, (counts.get(redirect.lang) ?? 0) + 1);
-				}
+				});
 				const summary = LANGS.map((lang) => `${lang} ${counts.get(lang) ?? 0}`).join(', ');
 				logger.info(`Wrote ${REDIRECTS.length} legacy redirect pages (${summary}).`);
 			},
@@ -53,7 +61,7 @@ function collectRealOutputs(): Set<string> {
 		outputs.add(`${lang}/index.html`);
 		outputs.add(`${lang}/search.html`);
 		outputs.add(`${lang}/genindex.html`);
-		for (const docname of getSiteDataSync(lang).index.keys()) {
+		for (const docname of getDocnames(lang).list) {
 			outputs.add(entryOutputFile(lang, docname));
 		}
 	}
