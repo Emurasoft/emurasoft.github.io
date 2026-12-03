@@ -19,21 +19,9 @@ const { lang, links, showSearch = true } = Astro.props;
 	id="top_nav"
 	class="fixed inset-x-0 top-0 z-[100] text-nav-ink"
 >
-	<nav class="box-border h-7.5 bg-nav">
+	<nav class="box-border h-navbar bg-nav">
 		<div class="mx-auto flex h-full w-full max-w-header items-center px-6 site:px-10">
-			<p
-				id="toggle_sidebar"
-				class="m-0 rotate-90 grow-0 p-0 tracking-[0.1rem]"
-			>
-				<a
-					href="#"
-					title="Toggle sidebar"
-					class="font-bold text-nav-ink"
-				>
-					|||
-				</a>
-			</p>
-			<h1 class="m-0 grow pl-[0.8rem] text-[1.2rem] font-bold leading-none">
+			<h1 class="m-0 grow text-[1.2rem] font-bold leading-none">
 				<a
 					href={`/${lang}/`}
 					title="Go to homepage"
