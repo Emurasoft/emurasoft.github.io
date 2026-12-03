@@ -5,6 +5,7 @@ test('a dark system preference selects dark on a first visit', async ({ page }) 
 	await page.emulateMedia({ colorScheme: 'dark' });
 	await page.goto('/en/');
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
+	await expect(page.locator('#mode_toggle')).toHaveAccessibleName('Color mode: Dark. Switch to darkest.');
 	const stored = await page.evaluate((key) => localStorage.getItem(key), THEME_STORAGE_KEY);
 	expect(stored).toBeNull();
 });
@@ -22,13 +23,19 @@ test('the toggle cycles light, dark, and darkest', async ({ page }) => {
 	await page.emulateMedia({ colorScheme: 'light' });
 	await page.goto('/en/');
 	const html = page.locator('html');
+	const toggle = page.locator('#mode_toggle');
 	await expect(html).toHaveAttribute('data-mode', 'light');
-	await page.locator('#mode_toggle').click();
+	await expect(toggle).toHaveRole('button');
+	await expect(toggle).toHaveAccessibleName('Color mode: Light. Switch to dark.');
+	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'dark');
-	await page.locator('#mode_toggle').click();
+	await expect(toggle).toHaveAccessibleName('Color mode: Dark. Switch to darkest.');
+	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'darkest');
-	await page.locator('#mode_toggle').click();
+	await expect(toggle).toHaveAccessibleName('Color mode: Darkest. Switch to light.');
+	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'light');
+	await expect(toggle).toHaveAccessibleName('Color mode: Light. Switch to dark.');
 });
 
 test('the palette follows the selected mode', async ({ page }) => {

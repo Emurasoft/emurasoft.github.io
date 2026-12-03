@@ -17,9 +17,8 @@ function setupThemeToggle(): void {
 	if (toggle === null) {
 		return;
 	}
-	toggle.setAttribute('title', currentMode());
-	toggle.addEventListener('click', (event) => {
-		event.preventDefault();
+	applyThemeLabel(toggle, currentMode());
+	toggle.addEventListener('click', () => {
 		const mode = nextThemeMode(currentMode());
 		document.documentElement.dataset.mode = mode;
 		try {
@@ -27,7 +26,7 @@ function setupThemeToggle(): void {
 		} catch {
 			// Storage may be unavailable in private or restricted contexts.
 		}
-		toggle.setAttribute('title', mode);
+		applyThemeLabel(toggle, mode);
 	});
 }
 
@@ -37,6 +36,20 @@ function currentMode(): ThemeMode {
 		return mode;
 	}
 	return 'light';
+}
+
+function applyThemeLabel(toggle: HTMLElement, mode: ThemeMode): void {
+	let label = toggle.dataset.labelLight ?? null;
+	if (mode === 'dark') {
+		label = toggle.dataset.labelDark ?? null;
+	} else if (mode === 'darkest') {
+		label = toggle.dataset.labelDarkest ?? null;
+	}
+	if (label === null) {
+		return;
+	}
+	toggle.setAttribute('title', label);
+	toggle.setAttribute('aria-label', label);
 }
 
 function setupSidebarToggle(): void {
