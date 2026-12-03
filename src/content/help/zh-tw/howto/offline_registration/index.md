@@ -13,7 +13,7 @@
 3. 如果您尚未安裝 EmEditor，請安裝 EmEditor。
   - 我們建議按使用者安裝 EmEditor，但如果您需要按每台電腦安裝 EmEditor，請參閱[安裝和註冊指南](https://help.emeditor.com/en/howto/registration/)。
 4. 如果您已經註冊了 EmEditor，請使用[註冊信息](../../dlg/registration_info/index)取消註冊。
-5. 關閉 EmEditor。使用[命令列選項](commandline_options) `/ol "licenseFilePath"`，其中 `licenseFilePath` 是授權檔案的絕對路徑。以下是命令範例。
+5. 關閉 EmEditor。使用[命令列選項](../file/file_commandline#commandline-options) `/ol "licenseFilePath"`，其中 `licenseFilePath` 是授權檔案的絕對路徑。以下是命令範例。
 
 ```
 EmEditor.exe /ol "C:\Users\Example\emeditorLicenseFile-a7PT7Au3TOelfK1w.txt"
