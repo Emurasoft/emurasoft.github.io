@@ -70,9 +70,10 @@ function setupSidebarToggle(): void {
 		return;
 	}
 	function sync(): void {
-		if (showButton !== null) {
-			showButton.hidden = window.getComputedStyle(sidebar).display !== 'none';
+		if (showButton === null || sidebar === null) {
+			return;
 		}
+		showButton.hidden = window.getComputedStyle(sidebar).display !== 'none';
 	}
 	hideButton?.addEventListener('click', () => {
 		sidebar.style.display = 'none';
