@@ -18,10 +18,12 @@ const { nodes, nested = false } = Astro.props;
 			>
 				{node.text}
 			</a>
-			{node.children.length > 0 && <Astro.self
-				nodes={node.children}
-				nested
-			/>}
+			{node.children.length > 0 && (
+				<Astro.self
+					nodes={node.children}
+					nested
+				/>
+			)}
 		</li>
 	))}
 </ul>
