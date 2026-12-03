@@ -1,13 +1,28 @@
 import { defineMdastPlugin } from 'satteri';
 import { isExternalHref } from '../help-url';
-import { isBuildLang, type Lang } from '../langs';
+import type { Lang } from '../langs';
 import { helpPageInfo, imageFileExists, loadAllowlist } from './context';
 
 /**
+ * Resolve a relative path to the served `_images` URL when the file exists in
+ * `public/<lang>/_images`. Returns null for anything else.
+ */
+export function imageAssetUrl(path: string, lang: Lang, imageExists: (basename: string) => boolean): string | null {
+	const trimmed = path.trim();
+	if (trimmed === '' || trimmed.startsWith('/') || trimmed.startsWith('#') || isExternalHref(trimmed)) {
+		return null;
+	}
+	const { path: bare, suffix } = splitSuffix(trimmed);
+	const basename = basenameOf(bare);
+	if (basename === '' || !basename.includes('.') || basename.endsWith('.md') || !imageExists(basename)) {
+		return null;
+	}
+	return `/${lang}/_images/${basename}${suffix}`;
+}
+
+/**
  * Rewrite a Markdown image source to the served `_images` URL. Images that
- * are missing from `public/<lang>/_images` fail unless allowlisted. Languages
- * this build does not render are lenient: they still rewrite to the served
- * URL, so Astro never emits an import for a path that may not exist.
+ * are missing from `public/<lang>/_images` fail unless allowlisted.
  */
 export function rewriteImageUrl(
 	src: string,
@@ -15,19 +30,14 @@ export function rewriteImageUrl(
 	docname: string,
 	allowlist: ReadonlySet<string>,
 	imageExists: (basename: string) => boolean,
-	strict = true,
 ): string {
 	const trimmed = src.trim();
 	if (trimmed === '' || trimmed.startsWith('/') || trimmed.startsWith('#') || isExternalHref(trimmed)) {
 		return src;
 	}
-	const { path, suffix } = splitSuffix(trimmed);
-	const basename = basenameOf(path);
-	if (basename !== '' && imageExists(basename)) {
-		return `/${lang}/_images/${basename}${suffix}`;
-	}
-	if (!strict && basename !== '') {
-		return `/${lang}/_images/${basename}${suffix}`;
+	const asset = imageAssetUrl(trimmed, lang, imageExists);
+	if (asset !== null) {
+		return asset;
 	}
 	if (allowlist.has(src) || allowlist.has(trimmed)) {
 		return src;
@@ -47,14 +57,8 @@ export const helpImagesPlugin = defineMdastPlugin({
 			return;
 		}
 		const allowlist = loadAllowlist();
-		const strict = isBuildLang(page.lang);
-		const rewritten = rewriteImageUrl(
-			node.url,
-			page.lang,
-			page.docname,
-			allowlist,
-			(basename) => imageFileExists(page.lang, basename),
-			strict,
+		const rewritten = rewriteImageUrl(node.url, page.lang, page.docname, allowlist, (basename) =>
+			imageFileExists(page.lang, basename),
 		);
 		if (rewritten !== node.url) {
 			ctx.setField(node, 'url', rewritten);

@@ -73,4 +73,16 @@ describe('assignHeadingIdsWithTargets', () => {
 			{ id: 'id1', spanId: null, targetId: null },
 		]);
 	});
+
+	test('uses the target as the ID when the text yields no identifier', () => {
+		expect(
+			assignHeadingIdsWithTargets([
+				{ text: '各オプションの説明', target: 'commandline_options' },
+				{ text: '例', target: null },
+			]),
+		).toEqual([
+			{ id: 'commandline-options', spanId: 'id1', targetId: null },
+			{ id: 'id2', spanId: null, targetId: null },
+		]);
+	});
 });

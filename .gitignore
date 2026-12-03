@@ -6,4 +6,6 @@
 /.astro
 /.wrangler
 /.vs
+/test-results
+/playwright-report
 __pycache__/

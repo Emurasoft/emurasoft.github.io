@@ -3,7 +3,7 @@ import { isAbsolute, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getSubstitutionLabels, readVersion, type SubstitutionLabels } from '../../i18n/substitutions';
 import type { ContentIndexItem } from '../content-index';
-import { isBuildLang, isLang, type Lang } from '../langs';
+import { isLang, type Lang } from '../langs';
 import { getSiteDataSync } from '../site';
 import type { ParsedToctrees } from '../toctree';
 
@@ -55,14 +55,10 @@ export function helpPageInfo(fileURL: URL | undefined): HelpPageInfo | null {
 	return { lang, docname, sourcePath: `${lang}/${docname}.md` };
 }
 
-/**
- * Build the transform context for a Help page. Astro bundles every content
- * entry, so pages in languages this build does not render get no context and
- * skip the full transform.
- */
+/** Build the transform context for a Help page, or null outside the content root. */
 export function createHelpContext(fileURL: URL | undefined): HelpTransformContext | null {
 	const page = helpPageInfo(fileURL);
-	if (page === null || !isBuildLang(page.lang)) {
+	if (page === null) {
 		return null;
 	}
 	const site = getSiteDataSync(page.lang);

@@ -120,6 +120,11 @@ describe('headings', () => {
 		expect(html).toContain('<span id="fast-view-limitations"></span>');
 		expect(html).toContain('<h2 id="limitations">');
 	});
+
+	test('uses a separated target as the id when the heading text has none', () => {
+		const html = render('(fast-view-limitations)=\n\n## 限制\n');
+		expect(html).toContain('<span id="id1"></span><h2 id="fast-view-limitations">限制</h2>');
+	});
 });
 
 describe('toctrees', () => {
@@ -201,6 +206,16 @@ describe('Markdown features', () => {
 
 	test('keeps raw HTML', () => {
 		expect(render('<div class="note">Hello</div>\n')).toContain('<div class="note">Hello</div>');
+	});
+
+	test('gives a raw image without alt the source URI as alt', () => {
+		expect(render('<img src="_static/logo.svg" width="300">\n')).toContain(
+			'<img alt="_static/logo.svg" src="_static/logo.svg" width="300">',
+		);
+	});
+
+	test('keeps an explicit raw image alt', () => {
+		expect(render('<img src="_static/logo.svg" alt="Logo">\n')).toContain('<img src="_static/logo.svg" alt="Logo">');
 	});
 
 	test('keeps straight quotes', () => {

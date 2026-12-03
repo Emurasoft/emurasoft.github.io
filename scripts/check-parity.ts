@@ -1,0 +1,413 @@
+import { existsSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { parse } from 'node-html-parser';
+import legacyRedirectsData from '../src/data/legacy-redirects.json';
+import { REDIRECT_LINK_TEXT, REDIRECT_TITLE_PREFIX, TITLE_SUFFIX } from '../src/i18n/ui';
+import { redirectOutputFile, type LegacyRedirect } from '../src/lib/legacy-redirects';
+import { extractGenerated, extractLocalized, extractSitemap } from './baseline/extract';
+import { readSidebar } from './baseline/nav';
+import { LANGS, type Lang, type PageFact } from './baseline/types';
+import { extractAstroPage, extractAstroRedirect, extractAstroRoot } from './parity/astro-extract';
+import { loadBaseline, type BaselineData } from './parity/baseline';
+import {
+	compareField,
+	formatProblem,
+	normalizeFooterText,
+	resolveHeadingIds,
+	type ParityProblem,
+} from './parity/compare';
+
+const DEFAULT_ROOT = 'dist/web';
+const FIXTURE = resolve(import.meta.dir, '../tests/fixtures/baseline');
+const MAX_REPORTED = 25;
+const REDIRECTS = legacyRedirectsData as LegacyRedirect[];
+
+const PAGE_FIELDS = [
+	'docname',
+	'outputFile',
+	'url',
+	'title',
+	'h1',
+	'description',
+	'canonical',
+	'htmlLang',
+	'headings',
+	'pageToc',
+	'breadcrumbs',
+	'prevNext',
+	'images',
+	'visibleToctrees',
+	'sidebar',
+] as const;
+
+const GENERATED_FIELDS = ['title', 'canonical', 'htmlLang', 'noindex'] as const;
+const LOCALIZED_FIELDS = [
+	'titleSuffix',
+	'htmlLang',
+	'homeFooterText',
+	'previousTopicLabel',
+	'nextTopicLabel',
+	'searchTitle',
+	'indexTitle',
+	'searchPlaceholder',
+] as const;
+
+async function readOutput(rootDir: string, file: string): Promise<string | null> {
+	if (!existsSync(join(rootDir, file))) {
+		return null;
+	}
+	return Bun.file(join(rootDir, file)).text();
+}
+
+function missingOutput(problems: ParityProblem[], file: string): void {
+	problems.push({ where: file, field: 'outputFile', expected: 'a built HTML file', actual: null });
+}
+
+function extractionProblem(problems: ParityProblem[], file: string, error: unknown): void {
+	const message = error instanceof Error ? error.message : String(error);
+	problems.push({ where: file, field: 'extract', expected: 'a parsable page', actual: message });
+}
+
+async function checkPages(rootDir: string, lang: Lang, pages: readonly PageFact[]): Promise<ParityProblem[]> {
+	const problems: ParityProblem[] = [];
+	for (const expected of pages) {
+		const html = await readOutput(rootDir, expected.outputFile);
+		if (html === null) {
+			missingOutput(problems, expected.outputFile);
+			continue;
+		}
+		try {
+			const actual = extractAstroPage(lang, expected.outputFile, html, expected.orphan);
+			for (const field of PAGE_FIELDS) {
+				if (field === 'headings') {
+					compareField(
+						problems,
+						expected.outputFile,
+						field,
+						resolveHeadingIds(expected.headings, actual.headings, expected.pageToc),
+						actual.headings,
+					);
+					continue;
+				}
+				compareField(problems, expected.outputFile, field, expected[field], actual[field]);
+			}
+			compareField(
+				problems,
+				expected.outputFile,
+				'footer',
+				normalizeFooterText(expected.footer),
+				normalizeFooterText(actual.footer),
+			);
+		} catch (error) {
+			extractionProblem(problems, expected.outputFile, error);
+		}
+	}
+	return problems;
+}
+
+async function checkNav(rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> {
+	const problems: ParityProblem[] = [];
+	const homeFile = `${lang}/index.html`;
+	const homeHtml = await readOutput(rootDir, homeFile);
+	if (homeHtml === null) {
+		missingOutput(problems, homeFile);
+	} else {
+		try {
+			const sample = readSidebar(parse(homeHtml, { comment: false }), homeFile, `/${lang}/`);
+			compareField(problems, homeFile, 'nav.topLevel', data.nav[lang].topLevel, sample.topLevel);
+		} catch (error) {
+			extractionProblem(problems, homeFile, error);
+		}
+	}
+	const pageByUrl = new Map(data.pages[lang].map((page) => [page.url, page]));
+	for (const [sectionKey, branch] of Object.entries(data.nav[lang].sections)) {
+		const page = pageByUrl.get(sectionKey);
+		if (page === undefined) {
+			problems.push({ where: sectionKey, field: 'nav.sections', expected: 'a section page', actual: null });
+			continue;
+		}
+		const html = await readOutput(rootDir, page.outputFile);
+		if (html === null) {
+			missingOutput(problems, page.outputFile);
+			continue;
+		}
+		try {
+			const sample = readSidebar(parse(html, { comment: false }), page.outputFile, page.url);
+			compareField(problems, page.outputFile, `nav.sections[${sectionKey}]`, branch, sample.branch);
+		} catch (error) {
+			extractionProblem(problems, page.outputFile, error);
+		}
+	}
+	return problems;
+}
+
+function docnameSets(data: BaselineData): Record<Lang, Set<string>> {
+	const sets = {} as Record<Lang, Set<string>>;
+	for (const lang of LANGS) {
+		sets[lang] = new Set(data.pages[lang].map((page) => page.docname));
+	}
+	return sets;
+}
+
+async function checkSitemap(rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> {
+	const problems: ParityProblem[] = [];
+	const file = `${lang}/sitemap.xml`;
+	const xml = await readOutput(rootDir, file);
+	if (xml === null) {
+		missingOutput(problems, file);
+		return problems;
+	}
+	const expected = data.sitemaps[lang];
+	const actual = extractSitemap(xml, docnameSets(data), new Set(['search', 'genindex']));
+	compareField(problems, file, 'urls.length', expected.urls.length, actual.urls.length);
+	const actualByLoc = new Map(actual.urls.map((entry) => [entry.loc, entry]));
+	for (const entry of expected.urls) {
+		const found = actualByLoc.get(entry.loc);
+		if (found === undefined) {
+			problems.push({ where: file, field: `urls[${entry.loc}]`, expected: entry.loc, actual: null });
+			continue;
+		}
+		compareField(problems, file, `urls[${entry.loc}].lastmod`, entry.lastmod, found.lastmod);
+		compareField(
+			problems,
+			file,
+			`urls[${entry.loc}].existingAlternates`,
+			entry.existingAlternates,
+			found.existingAlternates,
+		);
+	}
+	return problems;
+}
+
+async function checkGenerated(rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> {
+	const problems: ParityProblem[] = [];
+	const search = await readOutput(rootDir, `${lang}/search.html`);
+	const genindex = await readOutput(rootDir, `${lang}/genindex.html`);
+	if (search === null || genindex === null) {
+		missingOutput(problems, search === null ? `${lang}/search.html` : `${lang}/genindex.html`);
+		return problems;
+	}
+	const actual = extractGenerated(search, genindex);
+	for (const name of ['search', 'genindex'] as const) {
+		for (const field of GENERATED_FIELDS) {
+			compareField(problems, `${lang}/${name}.html`, field, data.generated[lang][name][field], actual[name][field]);
+		}
+	}
+	return problems;
+}
+
+function findTutorial(pages: readonly PageFact[]): PageFact | null {
+	return pages.find((page) => page.docname.startsWith('macro/tutorial/') && page.prevNext !== null) ?? null;
+}
+
+async function checkLocalized(rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> {
+	const problems: ParityProblem[] = [];
+	const home = await readOutput(rootDir, `${lang}/index.html`);
+	const search = await readOutput(rootDir, `${lang}/search.html`);
+	const genindex = await readOutput(rootDir, `${lang}/genindex.html`);
+	const tutorial = findTutorial(data.pages[lang]);
+	if (home === null || search === null || genindex === null) {
+		missingOutput(problems, `${lang}/index.html`);
+		return problems;
+	}
+	if (tutorial === null) {
+		problems.push({
+			where: lang,
+			field: 'localized',
+			expected: 'a tutorial page with previous/next links',
+			actual: null,
+		});
+		return problems;
+	}
+	const tutorialHtml = await readOutput(rootDir, tutorial.outputFile);
+	if (tutorialHtml === null) {
+		missingOutput(problems, tutorial.outputFile);
+		return problems;
+	}
+	try {
+		const actual = extractLocalized(home, tutorialHtml, search, genindex);
+		for (const field of LOCALIZED_FIELDS) {
+			if (field === 'homeFooterText') {
+				compareField(
+					problems,
+					`${lang}/index.html`,
+					field,
+					normalizeFooterText(data.localized[lang][field]),
+					normalizeFooterText(actual[field]),
+				);
+			} else {
+				compareField(problems, `${lang}/index.html`, field, data.localized[lang][field], actual[field]);
+			}
+		}
+	} catch (error) {
+		extractionProblem(problems, `${lang}/index.html`, error);
+	}
+	return problems;
+}
+
+async function checkRedirects(rootDir: string, lang: Lang): Promise<ParityProblem[]> {
+	const problems: ParityProblem[] = [];
+	for (const redirect of REDIRECTS) {
+		if (redirect.lang !== lang) {
+			continue;
+		}
+		const file = redirectOutputFile(redirect);
+		const html = await readOutput(rootDir, file);
+		if (html === null) {
+			missingOutput(problems, file);
+			continue;
+		}
+		try {
+			const actual = extractAstroRedirect(html);
+			compareField(problems, file, 'target', redirect.target, actual.target);
+			compareField(problems, file, 'htmlLang', htmlLangOf(lang), actual.htmlLang);
+			compareField(problems, file, 'noindex', true, actual.noindex);
+			compareField(problems, file, 'title', `${REDIRECT_TITLE_PREFIX[lang]} — ${TITLE_SUFFIX[lang]}`, actual.title);
+			compareField(problems, file, 'linkText', REDIRECT_LINK_TEXT[lang], actual.linkText);
+		} catch (error) {
+			extractionProblem(problems, file, error);
+		}
+	}
+	return problems;
+}
+
+function htmlLangOf(lang: Lang): string {
+	const HTML_LANG: Record<Lang, string> = {
+		en: 'en',
+		ja: 'ja',
+		ko: 'ko',
+		'zh-cn': 'zh-CN',
+		'zh-tw': 'zh-TW',
+	};
+	return HTML_LANG[lang];
+}
+
+function toPath(value: string): string {
+	return new URL(value, 'https://help.emeditor.com').pathname;
+}
+
+function linesOf(text: string): string[] {
+	return text.replaceAll('\r\n', '\n').split('\n');
+}
+
+async function checkRoot(rootDir: string, data: BaselineData): Promise<ParityProblem[]> {
+	const problems: ParityProblem[] = [];
+	const indexHtml = await readOutput(rootDir, 'index.html');
+	const notFoundHtml = await readOutput(rootDir, '404.html');
+	const robots = await readOutput(rootDir, 'robots.txt');
+	const sitemapIndex = await readOutput(rootDir, 'sitemap_index.xml');
+	if (indexHtml === null || notFoundHtml === null || robots === null || sitemapIndex === null) {
+		missingOutput(problems, 'root files');
+		return problems;
+	}
+	try {
+		const actual = extractAstroRoot(indexHtml, notFoundHtml);
+		const expectedMap: Record<string, string> = {};
+		for (const [key, value] of Object.entries(data.root.rootRedirect.languageMap)) {
+			expectedMap[key] = toPath(value);
+		}
+		compareField(problems, 'index.html', 'rootRedirect.languageMap', expectedMap, actual.languageMap);
+		compareField(
+			problems,
+			'index.html',
+			'rootRedirect.noscriptRefresh',
+			toPath(data.root.rootRedirect.noscriptRefresh),
+			actual.noscriptRefresh,
+		);
+		compareField(
+			problems,
+			'index.html',
+			'rootRedirect.defaultLanguage',
+			data.root.rootRedirect.defaultLanguage,
+			actual.defaultLanguage,
+		);
+		compareField(problems, '404.html', 'title', data.root.root404.title, actual.root404.title);
+		compareField(problems, '404.html', 'canonical', data.root.root404.canonical, actual.root404.canonical);
+		compareField(problems, '404.html', 'htmlLang', data.root.root404.htmlLang, actual.root404.htmlLang);
+	} catch (error) {
+		extractionProblem(problems, 'index.html', error);
+	}
+	compareField(problems, 'robots.txt', 'lines', linesOf(data.root.files['robots.txt'].content), linesOf(robots));
+	compareField(
+		problems,
+		'sitemap_index.xml',
+		'lines',
+		linesOf(data.root.files['sitemap_index.xml'].content),
+		linesOf(sitemapIndex),
+	);
+	return problems;
+}
+
+async function checkLanguage(rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> {
+	const problems: ParityProblem[] = [];
+	problems.push(...(await checkPages(rootDir, lang, data.pages[lang])));
+	problems.push(...(await checkNav(rootDir, lang, data)));
+	problems.push(...(await checkSitemap(rootDir, lang, data)));
+	problems.push(...(await checkGenerated(rootDir, lang, data)));
+	problems.push(...(await checkLocalized(rootDir, lang, data)));
+	problems.push(...(await checkRedirects(rootDir, lang)));
+	return problems;
+}
+
+function parseArgs(argv: string[]): { rootDir: string; lang: Lang | null } | null {
+	let rootArg = DEFAULT_ROOT;
+	let lang: Lang | null = null;
+	for (let index = 0; index < argv.length; index++) {
+		const arg = argv[index];
+		if (arg === '--lang') {
+			const value = argv[index + 1];
+			const found = LANGS.find((candidate) => candidate === value);
+			if (found === undefined) {
+				console.error(`check-parity: unknown language: ${value}`);
+				return null;
+			}
+			lang = found;
+			index++;
+			continue;
+		}
+		rootArg = arg;
+	}
+	return { rootDir: resolve(process.cwd(), rootArg), lang };
+}
+
+async function main(): Promise<void> {
+	const args = parseArgs(process.argv.slice(2));
+	if (args === null) {
+		process.exitCode = 2;
+		return;
+	}
+	if (!existsSync(args.rootDir)) {
+		console.error(`check-parity: ${args.rootDir} does not exist`);
+		process.exitCode = 1;
+		return;
+	}
+	const data = await loadBaseline(FIXTURE);
+	const langs = args.lang === null ? LANGS : [args.lang];
+	let total = 0;
+	for (const lang of langs) {
+		const problems = await checkLanguage(args.rootDir, lang, data);
+		for (const problem of problems.slice(0, MAX_REPORTED)) {
+			console.error(formatProblem(problem));
+		}
+		if (problems.length > MAX_REPORTED) {
+			console.error(`check-parity: ${lang}: ... ${problems.length - MAX_REPORTED} more mismatches`);
+		}
+		total += problems.length;
+	}
+	const rootProblems = await checkRoot(args.rootDir, data);
+	for (const problem of rootProblems.slice(0, MAX_REPORTED)) {
+		console.error(formatProblem(problem));
+	}
+	if (rootProblems.length > MAX_REPORTED) {
+		console.error(`check-parity: root: ... ${rootProblems.length - MAX_REPORTED} more mismatches`);
+	}
+	total += rootProblems.length;
+	if (total > 0) {
+		console.error(`check-parity: ${total} mismatches against the baseline`);
+		process.exitCode = 1;
+		return;
+	}
+	console.log(`check-parity: ${langs.join(', ')} match the baseline.`);
+}
+
+void main();

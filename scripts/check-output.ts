@@ -4,11 +4,17 @@ import { join, resolve } from 'node:path';
 import legacyRedirectsData from '../src/data/legacy-redirects.json';
 import { entryOutputFile } from '../src/lib/help-url';
 import { redirectOutputFile, type LegacyRedirect } from '../src/lib/legacy-redirects';
-import { BUILD_LANGS, LANGS } from '../src/lib/langs';
+import { LANGS } from '../src/lib/langs';
 
 const ROOT = resolve(import.meta.dir, '..');
 const OUT_DIR = 'dist/web';
-const SAMPLE_FILES = ['en/index.html', 'en/404.html', 'en/cmd/index.html', 'en/cmd/csv/align_center.html'];
+const SAMPLE_FILES = [
+	'en/index.html',
+	'en/404.html',
+	'en/cmd/index.html',
+	'en/cmd/csv/align_center.html',
+	...LANGS.map((lang) => `${lang}/index.html`),
+];
 const ROOT_FILES = ['index.html', '404.html', 'robots.txt', 'sitemap_index.xml', '_headers'];
 const SITEMAP_FILES = LANGS.map((lang) => `${lang}/sitemap.xml`);
 const REDIRECTS = legacyRedirectsData as LegacyRedirect[];
@@ -19,7 +25,7 @@ function normalize(path: string): string {
 
 async function listExpectedOutputs(): Promise<Set<string>> {
 	const expected = new Set<string>();
-	for (const lang of BUILD_LANGS) {
+	for (const lang of LANGS) {
 		const contentRoot = `src/content/help/${lang}`;
 		for await (const relative of new Glob('**/*.md').scan({ cwd: join(ROOT, contentRoot) })) {
 			const docname = normalize(relative).slice(0, -'.md'.length);

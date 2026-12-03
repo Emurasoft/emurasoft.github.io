@@ -1,15 +1,8 @@
 import { describe, expect, test } from 'bun:test';
-import { rewriteImageUrl } from './images';
+import { imageAssetUrl, rewriteImageUrl } from './images';
 
-function rewrite(src: string, options: { allowlist?: Set<string>; exists?: boolean; strict?: boolean } = {}): string {
-	return rewriteImageUrl(
-		src,
-		'en',
-		'guide/page',
-		options.allowlist ?? new Set<string>(),
-		() => options.exists ?? true,
-		options.strict ?? true,
-	);
+function rewrite(src: string, options: { allowlist?: Set<string>; exists?: boolean } = {}): string {
+	return rewriteImageUrl(src, 'en', 'guide/page', options.allowlist ?? new Set<string>(), () => options.exists ?? true);
 }
 
 describe('rewriteImageUrl', () => {
@@ -40,8 +33,25 @@ describe('rewriteImageUrl', () => {
 			}),
 		).toBe('../../images/missing.png');
 	});
+});
 
-	test('rewrites a missing image anyway when not strict', () => {
-		expect(rewrite('../../images/missing.png', { exists: false, strict: false })).toBe('/en/_images/missing.png');
+describe('imageAssetUrl', () => {
+	test('resolves a relative image link to the served directory', () => {
+		expect(imageAssetUrl('../../images/foo.png', 'ja', () => true)).toBe('/ja/_images/foo.png');
+	});
+
+	test('keeps query and fragment', () => {
+		expect(imageAssetUrl('../../images/foo.png?v=1#part', 'en', () => true)).toBe('/en/_images/foo.png?v=1#part');
+	});
+
+	test('returns null for a missing image', () => {
+		expect(imageAssetUrl('../../images/missing.png', 'en', () => false)).toBeNull();
+	});
+
+	test('returns null for non-image and non-relative paths', () => {
+		expect(imageAssetUrl('../page.md', 'en', () => true)).toBeNull();
+		expect(imageAssetUrl('../page', 'en', () => true)).toBeNull();
+		expect(imageAssetUrl('https://example.com/foo.png', 'en', () => true)).toBeNull();
+		expect(imageAssetUrl('/en/_images/foo.png', 'en', () => true)).toBeNull();
 	});
 });
