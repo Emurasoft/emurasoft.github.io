@@ -8,12 +8,17 @@ interface Props {
 const { trail } = Astro.props;
 ---
 
-<div style="margin-left: 2vw">
+<div class="breadcrumbs ml-[2vw]">
 	<p>
 		{trail !== null &&
 			trail.parents.map((node) => (
 				<>
-					<a href={node.href}>{node.text}</a> —{' '}
+					<a
+						href={node.href}
+						class="text-link"
+					>
+						{node.text}
+					</a> —{' '}
 				</>
 			))}
 		{trail !== null && trail.current}

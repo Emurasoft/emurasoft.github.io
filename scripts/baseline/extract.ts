@@ -312,7 +312,7 @@ export function extractPage(
 	const canonicalElement = root.querySelector('link[rel="canonical"]');
 	const canonical = canonicalElement ? (canonicalElement.getAttribute('href') ?? '').trim() : '';
 
-	const pageTocElement = parseElement(html, '<div id="right_sidebar">')?.querySelector('.page_toc') ?? null;
+	const pageTocElement = parseElement(html, '<div id="right_sidebar"')?.querySelector('.page_toc') ?? null;
 	let pageToc: TocEntry[] | null = null;
 	if (pageTocElement) {
 		const topUl = pageTocElement.querySelector('ul');
@@ -322,10 +322,10 @@ export function extractPage(
 		}
 	}
 
-	const footerElement = parseElement(html, '<div class="footer" role="contentinfo">');
+	const footerElement = parseElement(html, '<div class="footer');
 	const footer = footerElement ? normalizeText(footerElement.text) : '';
 
-	const sidebarElement = parseElement(html, '<div class="sphinxsidebar"');
+	const sidebarElement = parseElement(html, '<div class="sphinxsidebar');
 	if (!sidebarElement) {
 		throw new Error(`${outputFile}: no sidebar`);
 	}
@@ -344,8 +344,8 @@ export function extractPage(
 		orphan,
 		headings,
 		pageToc,
-		breadcrumbs: readBreadcrumbs(parseElement(html, '<div style="margin-left: 2vw">'), outputFile),
-		prevNext: readPrevNext(parseElement(html, '<div class="nextprevious">'), outputFile),
+		breadcrumbs: readBreadcrumbs(parseElement(html, '<div class="breadcrumbs'), outputFile),
+		prevNext: readPrevNext(parseElement(html, '<div class="nextprevious'), outputFile),
 		images: readImages(body, outputFile),
 		visibleToctrees: readVisibleToctrees(body, outputFile),
 		sidebar: { section: sample.sectionKey, current: sample.current },
@@ -592,7 +592,7 @@ export function extractLocalized(
 	const titleSuffix = title.slice(separatorIndex + separator.length);
 	const sidebar = home.querySelector('#searchbox input');
 	const searchPlaceholder = sidebar?.getAttribute('placeholder') ?? '';
-	const footer = parseElement(homeHtml, '<div class="footer" role="contentinfo">');
+	const footer = parseElement(homeHtml, '<div class="footer');
 	const homeFooterText = footer ? normalizeText(footer.text) : '';
 
 	const tutorial = parseHtml(tutorialHtml);
