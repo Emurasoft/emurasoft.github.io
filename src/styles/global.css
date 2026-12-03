@@ -1,0 +1,72 @@
+@import 'tailwindcss' source(none);
+
+@source '../components/**/*.astro';
+@source '../layouts/**/*.astro';
+@source '../pages/**/*.astro';
+@source '../scripts/**/*.ts';
+@source '../i18n/**/*.ts';
+@source '../lib/**/*.ts';
+
+@custom-variant dark (&:where([data-mode='dark'], [data-mode='dark'] *, [data-mode='darkest'], [data-mode='darkest'] *));
+@custom-variant mode-light (&:where([data-mode='light'], [data-mode='light'] *, html:not([data-mode]) *));
+@custom-variant mode-dark (&:where([data-mode='dark'], [data-mode='dark'] *));
+@custom-variant mode-darkest (&:where([data-mode='darkest'], [data-mode='darkest'] *));
+
+@theme {
+	--font-sans: 'Segoe UI', system-ui, sans-serif;
+	--font-mono: 'Consolas', 'Courier New', monospace;
+
+	--color-canvas: #ffffff;
+	--color-surface: #ffffff;
+	--color-code: #f8f8f8;
+	--color-code-inline: #f8f8f8;
+	--color-ink: #252630;
+	--color-ink-faint: rgb(0 0 0 / 0.6);
+	--color-line: rgb(0 0 0 / 0.08);
+	--color-link: #e32d00;
+	--color-nav: #f8f8f8;
+	--color-nav-ink: #333333;
+	--color-notice: #176bb0;
+	--color-mark: #fff150;
+	--color-accent: #3889ce;
+	--color-code-blue: #0000ff;
+	--color-code-green: #008000;
+	--color-brand: #ed2f00;
+	--color-tip: #56b79c;
+	--color-note: #587f9f;
+	--color-danger: #e6a39a;
+	--color-warning: #e7b486;
+	--color-field: #ffffff;
+	--color-field-border: #eaeaea;
+	--color-button: #f2f2f2;
+
+	--spacing-navbar: 1rem;
+	--spacing-sidebar: 15rem;
+	--container-content: 45rem;
+	--breakpoint-site: 50rem;
+}
+
+:root[data-mode='dark'],
+:root[data-mode='darkest'] {
+	--color-ink: #ffffff;
+	--color-ink-faint: rgb(255 255 255 / 0.6);
+	--color-line: rgb(255 255 255 / 0.1);
+	--color-link: #319be0;
+	--color-mark: #fe8e04;
+	--color-code-blue: #77baff;
+	--color-code-green: #38c038;
+}
+
+:root[data-mode='dark'] {
+	--color-canvas: #242429;
+	--color-surface: #242429;
+	--color-code: rgb(0 0 0 / 0.1);
+	--color-code-inline: rgb(255 255 255 / 0.06);
+}
+
+:root[data-mode='darkest'] {
+	--color-canvas: #000000;
+	--color-surface: #000000;
+	--color-code: rgb(255 255 255 / 0.1);
+	--color-code-inline: rgb(255 255 255 / 0.1);
+}
