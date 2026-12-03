@@ -3,21 +3,25 @@ import type { PageTocNode } from '../lib/page-toc';
 
 interface Props {
 	nodes: PageTocNode[];
+	nested?: boolean;
 }
 
-const { nodes } = Astro.props;
+const { nodes, nested = false } = Astro.props;
 ---
 
-<ul>
+<ul class:list={['list-none p-0', { 'pl-4': nested }]}>
 	{nodes.map((node) => (
-		<li>
+		<li class="text-[0.9rem] leading-[1.2]">
 			<a
-				class="reference internal"
+				class="reference internal block box-border px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link"
 				href={node.href}
 			>
 				{node.text}
 			</a>
-			{node.children.length > 0 && <Astro.self nodes={node.children} />}
+			{node.children.length > 0 && <Astro.self
+				nodes={node.children}
+				nested
+			/>}
 		</li>
 	))}
 </ul>

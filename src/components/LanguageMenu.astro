@@ -13,19 +13,21 @@ const { lang, links } = Astro.props;
 
 <div
 	id="languageDropdown"
-	class="languageDropdown"
+	class="languageDropdown group relative"
 >
 	<a
 		href="#"
 		id="languageDropdown-title"
+		class="my-0.5 text-nav-ink"
 	>
 		{LANGUAGE_NAMES[lang]}
 	</a>
-	<div class="languageDropdown-content">
+	<div class="languageDropdown-content absolute z-10 hidden min-w-[6.25rem] flex-col bg-nav group-[.active]:flex">
 		{links.map((link) => (
 			<a
 				href={link.href}
 				id={`languageDropdown-${link.lang}`}
+				class="my-0.5 text-nav-ink"
 			>
 				{LANGUAGE_NAMES[link.lang]}
 			</a>
