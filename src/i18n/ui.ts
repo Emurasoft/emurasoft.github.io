@@ -89,3 +89,21 @@ export const SEARCH_UNAVAILABLE: Record<Lang, string> = {
 	'zh-cn': '搜索暂时不可用。',
 	'zh-tw': '搜尋暫時無法使用。',
 };
+
+/** The title prefix on a legacy redirect page. */
+export const REDIRECT_TITLE_PREFIX: Record<Lang, string> = {
+	en: 'Redirecting',
+	ja: 'リダイレクト中',
+	ko: '리디렉션 중',
+	'zh-cn': '正在重定向',
+	'zh-tw': '正在重新導向',
+};
+
+/** The fallback link text on a legacy redirect page. */
+export const REDIRECT_LINK_TEXT: Record<Lang, string> = {
+	en: 'Continue',
+	ja: '続行',
+	ko: '계속',
+	'zh-cn': '继续',
+	'zh-tw': '繼續',
+};
