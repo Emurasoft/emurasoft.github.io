@@ -1,0 +1,32 @@
+---
+import Menu from '@lucide/astro/icons/menu';
+
+interface Props {
+	id: string;
+	controls: string;
+	label: string;
+	hidden?: boolean;
+	class?: string;
+}
+
+const { id, controls, label, hidden = false, class: className } = Astro.props;
+---
+
+<button
+	id={id}
+	type="button"
+	aria-controls={controls}
+	aria-label={label}
+	title={label}
+	hidden={hidden}
+	class:list={[
+		'inline-flex cursor-pointer items-center justify-center border-0 text-ink hover:text-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink',
+		className,
+	]}
+>
+	<Menu
+		aria-hidden="true"
+		size={18}
+		class="shrink-0"
+	/>
+</button>
