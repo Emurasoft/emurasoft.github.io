@@ -1,5 +1,5 @@
 ---
-import { NEXT_TOPIC_LABEL, PREVIOUS_TOPIC_LABEL } from '../i18n/ui';
+import { NEXT_TOPIC_LABEL, PREVIOUS_TOPIC_LABEL, TOPIC_NAV_LABEL } from '../i18n/ui';
 import type { Lang } from '../lib/langs';
 import type { PreviousNext as PreviousNextLinks } from '../lib/nav';
 
@@ -15,21 +15,30 @@ const next = links === null ? null : links.next;
 
 {prev !== null && next !== null && (
 	<div class="nextprevious flex justify-between">
-		<p class="mx-5">
-			<a
-				href={prev.href}
-				class="text-link"
-			>
-				{PREVIOUS_TOPIC_LABEL[lang]}: {prev.text}
-			</a>
-		</p>
-		<p class="mx-5">
-			<a
-				href={next.href}
-				class="text-link"
-			>
-				{NEXT_TOPIC_LABEL[lang]}: {next.text}
-			</a>
-		</p>
+		<nav
+			aria-label={TOPIC_NAV_LABEL[lang]}
+			class="flex w-full justify-between"
+		>
+			<p class="mx-5">
+				<a
+					href={prev.href}
+					class="btn"
+					data-variant="link"
+					rel="prev"
+				>
+					{PREVIOUS_TOPIC_LABEL[lang]}: {prev.text}
+				</a>
+			</p>
+			<p class="mx-5">
+				<a
+					href={next.href}
+					class="btn"
+					data-variant="link"
+					rel="next"
+				>
+					{NEXT_TOPIC_LABEL[lang]}: {next.text}
+				</a>
+			</p>
+		</nav>
 	</div>
 )}

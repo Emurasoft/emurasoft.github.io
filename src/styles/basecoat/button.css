@@ -39,6 +39,6 @@
 
 	/* Link variant: previous and next topics stay text links. */
 	.btn[data-variant='link'] {
-		@apply bg-transparent p-0 text-link no-underline underline-offset-4 hover:underline;
+		@apply bg-transparent p-0 text-link no-underline whitespace-normal underline-offset-4 hover:underline;
 	}
 }
