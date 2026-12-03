@@ -4,6 +4,17 @@ Sphinx project for [https://help.emeditor.com/](https://help.emeditor.com/).
 
 The Help content has moved into the Astro project: Markdown lives under `src/content/help/<lang>/` and images under `public/<lang>/_images/`. The Sphinx build instructions below no longer run. `bun run baseline` captured the Sphinx baseline and must run before the content move; after the move, `bun run baseline:verify` validates the frozen fixture.
 
+# Styling
+
+Styling uses Tailwind CSS v4 through the `@tailwindcss/vite` plugin. Compose utility classes in `.astro` files; there is no `tailwind.config.*` file and no hand-written component stylesheet.
+
+- Put the palette, fonts, container widths, and breakpoint in the `@theme` block of `src/styles/global.css`. Do not introduce new color values in markup.
+- Use the semantic color tokens (`bg-canvas`, `text-ink`, `text-link`, `border-line`, and so on). They follow the light, dark, and darkest modes through the `data-mode` attribute, so no per-mode color classes are needed.
+- Use the spacing scale (`p-4`, `mb-20`) or rem arbitrary values (`w-[1.3rem]`). Do not write pixel values.
+- Prefer utilities over custom CSS. When a stylesheet rule is necessary, write it with `@apply` and the theme tokens.
+- Markdown-rendered content is styled by the `.body` prose layer in `src/styles/global.css`. Edit that layer instead of adding classes to Markdown files.
+- Keep the ids and classes that `src/scripts/help.ts` and the Playwright tests select.
+
 # Build instructions
 
 1. Install Python, then clone this repo.
