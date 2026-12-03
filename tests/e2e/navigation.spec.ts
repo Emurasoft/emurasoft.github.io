@@ -294,12 +294,85 @@ test('the page contents controls are labeled buttons', async ({ page }) => {
 	await expect(hideButton).toHaveAttribute('aria-label', 'Hide page contents');
 });
 
+test('the sidebar controls announce whether the panel is open', async ({ page }) => {
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.goto('/en/cmd/');
+	const sidebar = page.locator('#sidebar');
+	const showButton = page.locator('#show_sidebar');
+	const hideButton = page.locator('#toggle_sidebar');
+
+	await expect(sidebar).toBeHidden();
+	await expect(showButton).toHaveAttribute('aria-expanded', 'false');
+
+	await showButton.click();
+	await expect(sidebar).toBeVisible();
+	await expect(hideButton).toHaveAttribute('aria-expanded', 'true');
+
+	await hideButton.click();
+	await expect(sidebar).toBeHidden();
+	await expect(showButton).toHaveAttribute('aria-expanded', 'false');
+});
+
+test('the page contents controls announce whether the panel is open', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/csv/align_center');
+	const panel = page.locator('#right_sidebar');
+	const showButton = page.locator('#show_right_sidebar');
+	const hideButton = page.locator('#toggle_right_sidebar');
+
+	await expect(panel).toBeVisible();
+	await expect(hideButton).toHaveAttribute('aria-expanded', 'true');
+
+	await hideButton.click();
+	await expect(panel).toBeHidden();
+	await expect(showButton).toHaveAttribute('aria-expanded', 'false');
+
+	await showButton.click();
+	await expect(panel).toBeVisible();
+	await expect(hideButton).toHaveAttribute('aria-expanded', 'true');
+});
+
+test('the sidebar marks the current page', async ({ page }) => {
+	await page.goto('/en/cmd/');
+	const sectionCurrent = page.locator('#sidebar a[aria-current="page"]');
+	await expect(sectionCurrent).toHaveCount(1);
+	await expect(sectionCurrent).toHaveAttribute('href', '/en/cmd/');
+
+	await page.goto('/en/cmd/csv/');
+	const childCurrent = page.locator('#sidebar a[aria-current="page"]');
+	await expect(childCurrent).toHaveCount(1);
+	await expect(childCurrent).toHaveAttribute('href', '/en/cmd/csv/');
+});
+
+test('the breadcrumb trail is a labeled navigation region', async ({ page }) => {
+	await page.goto('/en/cmd/csv/align_center');
+	const breadcrumb = page.getByRole('navigation', { name: 'Breadcrumb' });
+	await expect(breadcrumb).toBeVisible();
+	await expect(breadcrumb.locator('ol')).toBeVisible();
+	await expect(breadcrumb.locator('a')).toHaveCount(2);
+	await expect(breadcrumb.locator('[aria-current="page"]')).toHaveText('Align Center command');
+
+	await page.goto('/ja/cmd/csv/align_center');
+	await expect(page.getByRole('navigation', { name: 'パンくずリスト' })).toBeVisible();
+});
+
+test('the search field has an accessible label', async ({ page }) => {
+	const width = page.viewportSize()?.width ?? 0;
+	test.skip(width < 800, 'the search box is hidden below the site breakpoint');
+	await page.goto('/en/');
+	await expect(page.getByLabel('Quick search')).toBeVisible();
+	await expect(page.locator('#searchbox button')).toHaveText('Search');
+});
+
 test('a macro page shows localized previous and next links', async ({ page }) => {
 	await page.goto('/ja/macro/features/macro_ide');
 	const links = page.locator('.nextprevious a');
 	await expect(links).toHaveCount(2);
 	await expect(links.nth(0)).toContainText('前のトピックへ:');
 	await expect(links.nth(1)).toContainText('次のトピックへ:');
+	await expect(links.nth(0)).toHaveAttribute('rel', 'prev');
+	await expect(links.nth(1)).toHaveAttribute('rel', 'next');
+	await expect(page.getByRole('navigation', { name: 'トピックナビゲーション' })).toBeVisible();
 });
 
 test('external links open in a new tab', async ({ page }) => {
