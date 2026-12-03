@@ -15,9 +15,8 @@ export interface LanguageSite {
 const CONTENT_ROOT = 'src/content/help';
 
 // The build reads every Markdown file once per language and shares the result
-// across route modules and Markdown plugins. The loader reads the files
-// directly instead of through `astro:content` so plugins can run during the
-// content render without a second recursive collection load.
+// across route modules. The loader reads the files directly instead of through
+// `astro:content` so pages render their Markdown once, at route time.
 const cache = new Map<Lang, LanguageSite>();
 
 export function getSiteData(lang: Lang): Promise<LanguageSite> {
@@ -51,6 +50,11 @@ function loadLanguage(lang: Lang): LanguageSite {
 	}
 	const nav = buildNav(lang, index, pages);
 	return { lang, index, pages, nav };
+}
+
+/** Absolute path of a Help page's Markdown source. */
+export function helpPageFilePath(lang: Lang, docname: string): string {
+	return resolve(process.cwd(), CONTENT_ROOT, lang, `${docname}.md`);
 }
 
 /** Section docnames such as `cmd/index`, excluding the language home. */

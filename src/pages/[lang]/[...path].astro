@@ -1,10 +1,9 @@
 ---
-import { getEntry, render } from 'astro:content';
 import HelpLayout from '../../layouts/HelpLayout.astro';
 import { assertRoutable, routeParam } from '../../lib/help-url';
 import { LANGS, isLang } from '../../lib/langs';
 import { renderHelpPageFile } from '../../lib/markdown/render';
-import { getSiteData } from '../../lib/site';
+import { getSiteData, getSiteDataSync, helpPageFilePath } from '../../lib/site';
 
 interface Props {
 	title: string;
@@ -43,12 +42,11 @@ if (path === undefined) {
 	throw new Error('Missing Help docname');
 }
 
-const entry = await getEntry('help', `${lang}/${docname}`);
-if (entry === undefined) {
+const item = getSiteDataSync(lang).index.get(docname);
+if (item === undefined) {
 	throw new Error(`Missing Help entry: ${lang}/${docname}`);
 }
-const headings = await renderHelpPageFile(entry.filePath);
-const { Content } = await render(entry);
+const { html, headings } = await renderHelpPageFile(helpPageFilePath(lang, docname));
 ---
 
 <HelpLayout
@@ -57,5 +55,5 @@ const { Content } = await render(entry);
 	docname={docname}
 	headings={headings}
 >
-	<Content />
+	<Fragment set:html={html} />
 </HelpLayout>

@@ -1,9 +1,7 @@
-import { satteri } from '@astrojs/markdown-satteri';
 import { defineConfig } from 'astro/config';
 import { outputShapeIntegration } from './src/integrations/output-shape';
 import { redirectsIntegration } from './src/integrations/redirects';
 import { sitemapIntegration } from './src/integrations/sitemap';
-import { HELP_MARKDOWN_FEATURES, helpHastPlugins, helpMdastPlugins } from './src/lib/markdown/plugins';
 
 // https://astro.build/config
 export default defineConfig({
@@ -25,16 +23,28 @@ export default defineConfig({
 	devToolbar: {
 		enabled: false,
 	},
-	markdown: {
-		// The current Help pages render plain `<pre><code>` blocks and do not
-		// apply smart quotes to prose.
-		syntaxHighlight: false,
-		processor: satteri({
-			mdastPlugins: helpMdastPlugins,
-			hastPlugins: helpHastPlugins,
-			features: HELP_MARKDOWN_FEATURES,
-		}),
+	vite: {
+		server: {
+			watch: {
+				// The dev server registers an fs watcher for every file under the
+				// project root. Build outputs and Python virtualenvs hold more than
+				// a hundred thousand files that never need live reload; watching
+				// them blocks startup for over a minute on Windows and trips Vite's
+				// 60-second module runner timeout.
+				ignored: [
+					'**/_build/**',
+					'**/dist/**',
+					'**/.venv/**',
+					'**/venv/**',
+					'**/__pycache__/**',
+					'**/automation-test/**',
+					'**/.wrangler/**',
+				],
+			},
+		},
 	},
+	// Help Markdown is rendered by `src/lib/markdown/render.ts` during route
+	// generation, so no `markdown` processor is configured here.
 	// `file` format writes `en.html` and `en/cmd.html`; the integration moves
 	// those to the `index.html` paths the Help URLs use.
 	integrations: [outputShapeIntegration(), sitemapIntegration(), redirectsIntegration()],

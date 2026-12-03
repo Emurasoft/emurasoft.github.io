@@ -7,7 +7,6 @@
 		"build": "astro build",
 		"preview": "astro preview",
 		"astro": "astro",
-		"sync": "astro sync",
 		"check": "astro sync && tsc --noEmit",
 		"lint": "oxlint --format=github && oxfmt --check",
 		"lint:fix": "oxlint --fix && oxfmt",
@@ -24,7 +23,6 @@
 		"baseline:verify": "bun run scripts/build-baseline.ts --verify"
 	},
 	"dependencies": {
-		"@astrojs/markdown-satteri": "^0.4.10",
 		"astro": "^7.4.13",
 		"satteri": "^0.11.7"
 	},

@@ -21,7 +21,7 @@ describe('page contents parity', () => {
 	test('matches every English page in the baseline', async () => {
 		const mismatches: string[] = [];
 		for (const record of records) {
-			const headings = await renderHelpPageFile(resolve(contentRoot, record.sourcePath));
+			const { headings } = await renderHelpPageFile(resolve(contentRoot, record.sourcePath));
 			const toc = buildPageToc(headings);
 			if (record.pageToc === null) {
 				if (headings.length > 1) {
