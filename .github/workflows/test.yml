@@ -47,3 +47,5 @@ jobs:
         run: bun run check:served-urls
       - name: Check internal links and images
         run: bun run check:links
+      - name: Check content parity against the Sphinx baseline
+        run: bun run check:parity

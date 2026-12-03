@@ -66,6 +66,8 @@ Served-URL check (run against the raw build tree, before `_add_to_build` is over
 
 Each page record contains: `docname`, `sourcePath`, `outputFile`, `url`, `title`, `h1`, `description`, `canonical`, `htmlLang`, `orphan`, `headings`, `pageToc`, `breadcrumbs`, `prevNext`, `images`, `visibleToctrees`, `sidebar`, and `footer`. Headings carry the nearest enclosing section id. `pageToc` is `null` when the right sidebar is absent. `breadcrumbs` and `prevNext` are `null` when the theme emits no block. Image and link targets are absolute served URLs.
 
+A heading id comes from the `<section>` that encloses the heading in the captured HTML. Raw HTML in the content can confuse the capture's parser, leaving the id `null` (the section was lost) or set to an earlier heading's id (the heading sits inside that heading's section). The page TOC in the same record lists the real sections, so the parity check reads a listed heading's id from its TOC anchor; a heading the TOC does not list has no id of its own and its id is not compared.
+
 ## Determinism
 
 There is no capture timestamp. A second run at the same commit writes byte-identical files except for the copyright year in footer strings, which changes only when the capture crosses a calendar year.

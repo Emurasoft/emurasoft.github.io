@@ -1,0 +1,170 @@
+import { describe, expect, test } from 'bun:test';
+import {
+	compareField,
+	DELIBERATE_EXCLUSIONS,
+	formatProblem,
+	isExcluded,
+	normalizeFooterText,
+	resolveHeadingIds,
+	type HeadingFact,
+	type ParityProblem,
+	type TocFact,
+} from './compare';
+
+describe('normalizeFooterText', () => {
+	test('masks the copyright year so a calendar rollover does not fail parity', () => {
+		const older = normalizeFooterText('© Copyright 2025 Emurasoft. Last updated on Jan 1, 2024.');
+		const newer = normalizeFooterText('© Copyright 2026 Emurasoft. Last updated on Jan 1, 2024.');
+		expect(older).toBe(newer);
+	});
+
+	test('leaves other four-digit numbers alone', () => {
+		expect(normalizeFooterText('2000 users, © 2025 Emurasoft.')).toBe('2000 users, © YEAR Emurasoft.');
+	});
+
+	test('collapses whitespace', () => {
+		expect(normalizeFooterText('  ©   Copyright\n2025   Emurasoft.  ')).toBe('© Copyright YEAR Emurasoft.');
+	});
+});
+
+describe('DELIBERATE_EXCLUSIONS', () => {
+	test('records the four differences the baseline README declares deliberate', () => {
+		expect(DELIBERATE_EXCLUSIONS).toHaveLength(4);
+	});
+
+	test('excludes only the named fields', () => {
+		expect(isExcluded('search page', 'body')).toBe(true);
+		expect(isExcluded('search page', 'title')).toBe(false);
+		expect(isExcluded('root page', 'noindex')).toBe(true);
+		expect(isExcluded('root page', 'hasVisibleFallback')).toBe(true);
+		expect(isExcluded('root page', 'canonical')).toBe(false);
+		expect(isExcluded('sitemap', 'alternates')).toBe(true);
+		expect(isExcluded('sitemap', 'existingAlternates')).toBe(false);
+		expect(isExcluded('redirect', 'targetRaw')).toBe(true);
+		expect(isExcluded('redirect', 'target')).toBe(false);
+	});
+});
+
+function heading(level: number, text: string, id: string | null): HeadingFact {
+	return { level, text, id };
+}
+
+function toc(level: number, text: string, href: string): TocFact {
+	return { level, text, href };
+}
+
+describe('resolveHeadingIds', () => {
+	test('keeps an id the capture recorded', () => {
+		const expected = [heading(1, 'Title', 'title'), heading(2, 'Part', 'part')];
+		const actual = [heading(1, 'Title', 'title'), heading(2, 'Part', 'part')];
+		expect(resolveHeadingIds(expected, actual, [toc(1, 'Title', '#'), toc(2, 'Part', '#part')])).toEqual(expected);
+	});
+
+	test('recovers a lost id from the page TOC anchor', () => {
+		const expected = [heading(1, 'Title', null), heading(2, 'Part', null)];
+		const actual = [heading(1, 'Title', 'title'), heading(2, 'Part', 'part')];
+		const resolved = resolveHeadingIds(expected, actual, [toc(1, 'Title', '#'), toc(2, 'Part', '#part')]);
+		expect(resolved[1].id).toBe('part');
+	});
+
+	test('accepts any id when the TOC links the document title to the page top', () => {
+		const expected = [heading(1, 'Title', null)];
+		const actual = [heading(1, 'Title', 'title')];
+		expect(resolveHeadingIds(expected, actual, [toc(1, 'Title', '#')])[0].id).toBe('title');
+	});
+
+	test('aligns TOC entries around a heading the TOC does not list', () => {
+		const expected = [
+			heading(1, 'Title', null),
+			heading(2, 'Part', null),
+			heading(3, '(.*?)', null),
+			heading(2, 'Next', null),
+		];
+		const actual = [
+			heading(1, 'Title', 'title'),
+			heading(2, 'Part', 'part'),
+			heading(3, '(.*?)', null),
+			heading(2, 'Next', 'next'),
+		];
+		const resolved = resolveHeadingIds(expected, actual, [
+			toc(1, 'Title', '#'),
+			toc(2, 'Part', '#part'),
+			toc(2, 'Next', '#next'),
+		]);
+		expect(resolved.map((item) => item.id)).toEqual(['title', 'part', null, 'next']);
+	});
+
+	test('does not compare the id of a heading the page TOC does not list', () => {
+		const expected = [heading(1, 'Title', 'title'), heading(2, 'Features', 'id1'), heading(3, '(.*?)', 'id1')];
+		const actual = [heading(1, 'Title', 'title'), heading(2, 'Features', 'id1'), heading(3, '(.*?)', null)];
+		const resolved = resolveHeadingIds(expected, actual, [toc(1, 'Title', '#'), toc(2, 'Features', '#id1')]);
+		expect(resolved[2].id).toBeNull();
+	});
+
+	test('does not compare inherited ids on consecutive unlisted headings', () => {
+		const expected = [
+			heading(1, 'Title', 'title'),
+			heading(2, 'Features', 'id1'),
+			heading(3, '(.*?)', 'id1'),
+			heading(3, '」と「', 'id1'),
+		];
+		const actual = [
+			heading(1, 'Title', 'title'),
+			heading(2, 'Features', 'id1'),
+			heading(3, '(.*?)', null),
+			heading(3, '」と「', null),
+		];
+		const resolved = resolveHeadingIds(expected, actual, [toc(1, 'Title', '#'), toc(2, 'Features', '#id1')]);
+		expect(resolved.map((item) => item.id)).toEqual(['title', 'id1', null, null]);
+	});
+
+	test('compares the recorded id of a heading the page TOC lists', () => {
+		const expected = [heading(1, 'Title', 'title'), heading(2, 'Part', 'part')];
+		const actual = [heading(1, 'Title', 'title'), heading(2, 'Part', 'wrong')];
+		const resolved = resolveHeadingIds(expected, actual, [toc(1, 'Title', '#'), toc(2, 'Part', '#part')]);
+		expect(resolved[1].id).toBe('part');
+	});
+
+	test('accepts the built id when there is no page TOC', () => {
+		const expected = [heading(1, 'Title', null)];
+		const actual = [heading(1, 'Title', 'title')];
+		expect(resolveHeadingIds(expected, actual, null)[0].id).toBe('title');
+	});
+
+	test('keeps a recorded id when there is no page TOC', () => {
+		const expected = [heading(1, 'Title', 'title')];
+		const actual = [heading(1, 'Title', 'different')];
+		expect(resolveHeadingIds(expected, actual, null)[0].id).toBe('title');
+	});
+
+	test('leaves the level and text unchanged', () => {
+		const expected = [heading(2, 'Part', null)];
+		const actual = [heading(2, 'Part', 'part')];
+		expect(resolveHeadingIds(expected, actual, [toc(2, 'Part', '#part')])[0]).toEqual(heading(2, 'Part', 'part'));
+	});
+});
+
+describe('compareField', () => {
+	test('records a difference with the expected and actual values', () => {
+		const problems: ParityProblem[] = [];
+		compareField(problems, 'en/cmd/x.html', 'headings', [{ level: 1 }], [{ level: 2 }]);
+		expect(problems).toEqual([
+			{ where: 'en/cmd/x.html', field: 'headings', expected: [{ level: 1 }], actual: [{ level: 2 }] },
+		]);
+	});
+
+	test('records nothing for equal values, including null', () => {
+		const problems: ParityProblem[] = [];
+		compareField(problems, 'en/cmd/x.html', 'pageToc', null, null);
+		compareField(problems, 'en/cmd/x.html', 'images', [], []);
+		expect(problems).toEqual([]);
+	});
+});
+
+describe('formatProblem', () => {
+	test('prints the file, field, and both values', () => {
+		expect(formatProblem({ where: 'ja/cmd/x.html', field: 'h1', expected: 'a', actual: 'b' })).toBe(
+			'check-parity: ja/cmd/x.html h1: expected "a", got "b"',
+		);
+	});
+});

@@ -88,6 +88,19 @@ function nearestSectionId(element: HTMLElement | null): string | null {
 	return null;
 }
 
+function ownHeadingId(heading: HTMLElement): string | null {
+	const id = heading.getAttribute('id');
+	if (id === undefined || id === '') {
+		return null;
+	}
+	return id;
+}
+
+export interface PageExtractOptions {
+	/** Use the heading's own id when no enclosing section carries one. */
+	headingIdFallback?: boolean;
+}
+
 function walkHeadings(node: HTMLElement, out: HTMLElement[]): void {
 	for (const child of node.childNodes) {
 		if (!('tagName' in child) || typeof child.tagName !== 'string') {
@@ -256,7 +269,13 @@ export interface PageExtraction {
 	sample: SidebarSample;
 }
 
-export function extractPage(lang: Lang, outputFile: string, html: string, orphan: boolean): PageExtraction {
+export function extractPage(
+	lang: Lang,
+	outputFile: string,
+	html: string,
+	orphan: boolean,
+	options: PageExtractOptions = {},
+): PageExtraction {
 	const root = parseHtml(html);
 	const docname = docnameFromOutput(outputFile);
 	const url = `/${lang}/${servedPath(docname)}`;
@@ -271,10 +290,11 @@ export function extractPage(lang: Lang, outputFile: string, html: string, orphan
 
 	const headings: Heading[] = collectHeadings(body).map((heading) => {
 		const level = Number(heading.tagName.toUpperCase().slice(1));
+		const sectionId = nearestSectionId(heading);
 		return {
 			level: level as Heading['level'],
 			text: headingText(heading),
-			id: nearestSectionId(heading),
+			id: sectionId ?? (options.headingIdFallback === true ? ownHeadingId(heading) : null),
 		};
 	});
 
