@@ -40,7 +40,7 @@ jobs:
       - name: Typecheck
         run: bun run check
       - name: Unit tests
-        run: bun test
+        run: bun run test
       - name: Build
         run: /usr/bin/time -v -o build-metrics.txt bun run build
       - name: Check build output
