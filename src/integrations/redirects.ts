@@ -10,7 +10,7 @@ import {
 	renderRedirectPage,
 	type LegacyRedirect,
 } from '../lib/legacy-redirects';
-import { BUILD_LANGS, LANGS, type Lang } from '../lib/langs';
+import { LANGS, type Lang } from '../lib/langs';
 import { getSiteDataSync } from '../lib/site';
 
 const REDIRECTS = legacyRedirectsData as LegacyRedirect[];
@@ -49,7 +49,7 @@ export function redirectsIntegration(): AstroIntegration {
 
 function collectRealOutputs(): Set<string> {
 	const outputs = new Set<string>(['index.html', '404.html']);
-	for (const lang of BUILD_LANGS) {
+	for (const lang of LANGS) {
 		outputs.add(`${lang}/index.html`);
 		outputs.add(`${lang}/search.html`);
 		outputs.add(`${lang}/genindex.html`);

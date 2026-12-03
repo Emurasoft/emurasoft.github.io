@@ -2,7 +2,7 @@
 import { getEntry, render } from 'astro:content';
 import HelpLayout from '../../layouts/HelpLayout.astro';
 import { assertRoutable, routeParam } from '../../lib/help-url';
-import { BUILD_LANGS, isBuildLang } from '../../lib/langs';
+import { LANGS, isLang } from '../../lib/langs';
 import { renderHelpPageFile } from '../../lib/markdown/render';
 import { getSiteData } from '../../lib/site';
 
@@ -18,7 +18,7 @@ interface StaticPath {
 
 export async function getStaticPaths(): Promise<StaticPath[]> {
 	const paths: StaticPath[] = [];
-	for (const lang of BUILD_LANGS) {
+	for (const lang of LANGS) {
 		const site = await getSiteData(lang);
 		for (const item of site.index.values()) {
 			if (item.docname === 'index') {
@@ -36,7 +36,7 @@ export async function getStaticPaths(): Promise<StaticPath[]> {
 
 const { lang, path } = Astro.params;
 const { title, docname } = Astro.props;
-if (!isBuildLang(lang)) {
+if (!isLang(lang)) {
 	throw new Error(`Unknown build language: ${lang}`);
 }
 if (path === undefined) {

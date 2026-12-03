@@ -2,7 +2,7 @@ import { existsSync, mkdirSync, renameSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { AstroIntegration } from 'astro';
-import { BUILD_LANGS } from '../lib/langs';
+import { LANGS } from '../lib/langs';
 import { listSectionDocnames } from '../lib/site';
 
 /**
@@ -18,7 +18,7 @@ export function outputShapeIntegration(): AstroIntegration {
 			'astro:build:done': ({ dir, logger }) => {
 				const root = fileURLToPath(dir);
 				let moved = 0;
-				for (const lang of BUILD_LANGS) {
+				for (const lang of LANGS) {
 					moveOutput(join(root, `${lang}.html`), join(root, lang, 'index.html'));
 					for (const docname of listSectionDocnames(lang)) {
 						const section = docname.slice(0, -'/index'.length);

@@ -4,7 +4,7 @@ import { resolveHelpLink } from '../links';
 import { buildChildren, nodeForEntry, type NavNode } from '../nav';
 import { parseToctreeBody } from '../toctree';
 import type { HelpTransformContext } from './context';
-import { rewriteImageUrl } from './images';
+import { rewriteImageUrl, imageAssetUrl } from './images';
 
 export interface HelpHastNode {
 	type: string;
@@ -117,13 +117,11 @@ function resolveLinks(parent: HelpHastNode, context: HelpTransformContext): void
 		if (child.tagName === 'a') {
 			const href = child.properties?.href;
 			if (typeof href === 'string') {
-				const resolved = resolveHelpLink(
-					context.page.docname,
-					href,
-					context.page.lang,
-					context.index,
-					context.allowlist,
-				);
+				// A Markdown link to a local image file (for example
+				// `../images/plugin_commit_list.png`) points at an asset, not a page.
+				const asset = imageAssetUrl(href, context.page.lang, context.imageExists);
+				const resolved =
+					asset ?? resolveHelpLink(context.page.docname, href, context.page.lang, context.index, context.allowlist);
 				if (resolved !== href) {
 					child.properties = { ...child.properties, href: resolved };
 				}
