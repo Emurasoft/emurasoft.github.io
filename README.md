@@ -2,6 +2,8 @@
 
 Sphinx project for [https://help.emeditor.com/](https://help.emeditor.com/).
 
+The Help content has moved into the Astro project: Markdown lives under `src/content/help/<lang>/` and images under `public/<lang>/_images/`. The Sphinx build instructions below no longer run. `bun run baseline` captured the Sphinx baseline and must run before the content move; after the move, `bun run baseline:verify` validates the frozen fixture.
+
 # Build instructions
 
 1. Install Python, then clone this repo.
