@@ -4,7 +4,7 @@ export const LANGS: Lang[] = ['en', 'ja', 'ko', 'zh-cn', 'zh-tw'];
 
 export const BUILD_VERSION = '26.4.1';
 export const FREEZE_TAG = '26.4.1';
-export const ORIGIN = 'https://help.emeditor.com';
+export { HELP_ORIGIN as ORIGIN } from '../../src/lib/help-url';
 
 export interface NavEntry {
 	text: string;

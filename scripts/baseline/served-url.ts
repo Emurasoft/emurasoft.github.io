@@ -1,60 +1,9 @@
 import { posix } from 'node:path';
+import { isExternalHref, servedUrl } from '../../src/lib/help-url';
 import { ORIGIN } from './types';
 
-const SAFE = /[A-Za-z0-9_.~-]/;
-const SCHEME = /^[A-Za-z][A-Za-z0-9+.-]*:/;
-const EXTERNAL_SCHEMES = ['mailto:', 'javascript:', 'data:'];
-
-/** Percent-encode one path segment the way Python's quote() does. */
-function encodeSegment(segment: string): string {
-	const bytes = new TextEncoder().encode(segment);
-	let out = '';
-	for (const byte of bytes) {
-		const char = String.fromCharCode(byte);
-		if (byte < 0x80 && SAFE.test(char)) {
-			out += char;
-		} else {
-			out += `%${byte.toString(16).toUpperCase().padStart(2, '0')}`;
-		}
-	}
-	return out;
-}
-
-export function encodePath(path: string): string {
-	return path.split('/').map(encodeSegment).join('/');
-}
-
-/** Mirror help_urls.served_path(). */
-export function servedPath(docname: string): string {
-	if (docname === 'index') {
-		return '';
-	}
-	if (docname.endsWith('/index')) {
-		return encodePath(docname.slice(0, -'index'.length));
-	}
-	return encodePath(docname);
-}
-
-/** Mirror help_urls.served_url(). */
-export function servedUrl(url: string): string {
-	if (url.endsWith('/index.html')) {
-		return url.slice(0, -'index.html'.length);
-	}
-	if (url.endsWith('.html')) {
-		return url.slice(0, -'.html'.length);
-	}
-	return url;
-}
-
-export function isExternalHref(href: string): boolean {
-	if (href.startsWith('//')) {
-		return true;
-	}
-	if (EXTERNAL_SCHEMES.some((scheme) => href.startsWith(scheme))) {
-		return true;
-	}
-	return SCHEME.test(href);
-}
+export { encodePath, servedPath } from '../../src/lib/help-url';
+export { isExternalHref, servedUrl };
 
 export function isHelpUrl(url: string): boolean {
 	return url.startsWith('https://help.emeditor.com/');

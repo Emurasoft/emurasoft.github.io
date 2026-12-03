@@ -1,0 +1,40 @@
+---
+import MinimalLayout from '../../layouts/MinimalLayout.astro';
+import { BUILD_LANGS, isBuildLang } from '../../lib/langs';
+import { getSiteData } from '../../lib/site';
+
+interface Props {
+	title: string;
+}
+
+interface StaticPath {
+	params: { lang: string };
+	props: Props;
+}
+
+export async function getStaticPaths(): Promise<StaticPath[]> {
+	const paths: StaticPath[] = [];
+	for (const lang of BUILD_LANGS) {
+		const site = await getSiteData(lang);
+		const home = site.index.get('index');
+		if (home === undefined) {
+			throw new Error(`Help language ${lang} has no home page`);
+		}
+		paths.push({ params: { lang }, props: { title: home.title } });
+	}
+	return paths;
+}
+
+const { lang } = Astro.params;
+const { title } = Astro.props;
+if (!isBuildLang(lang)) {
+	throw new Error(`Unknown build language: ${lang}`);
+}
+---
+
+<MinimalLayout
+	lang={lang}
+	title={title}
+>
+	<p>This page is a build placeholder. The Help content arrives in a later step.</p>
+</MinimalLayout>

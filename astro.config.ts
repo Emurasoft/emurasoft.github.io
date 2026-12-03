@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config';
+import { outputShapeIntegration } from './src/integrations/output-shape';
 
 // https://astro.build/config
 export default defineConfig({
@@ -26,4 +27,7 @@ export default defineConfig({
 		syntaxHighlight: false,
 		smartypants: false,
 	},
+	// `file` format writes `en.html` and `en/cmd.html`; the integration moves
+	// those to the `index.html` paths the Help URLs use.
+	integrations: [outputShapeIntegration()],
 });
