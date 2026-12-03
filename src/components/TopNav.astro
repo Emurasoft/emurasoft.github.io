@@ -42,50 +42,51 @@ const { lang, links, showSearch = true } = Astro.props;
 					{TITLE_SUFFIX[lang]}
 				</a>
 			</h1>
-			<LanguageMenu
-				lang={lang}
-				links={links}
-			/>
-			&nbsp;&nbsp;&nbsp;&nbsp;
-			<ThemeToggle lang={lang} />
-			{showSearch && (
-				<div class="searchbox_wrapper max-site:hidden">
-					<div
-						id="searchbox"
-						role="search"
-						class="flex flex-row-reverse items-center"
-					>
-						<h3
-							id="searchlabel"
-							class="hidden"
+			<div class="flex shrink-0 items-center gap-4">
+				{showSearch && (
+					<div class="searchbox_wrapper max-site:hidden">
+						<div
+							id="searchbox"
+							role="search"
+							class="flex flex-row-reverse items-center"
 						>
-							{SEARCH_LABEL[lang]}
-						</h3>
-						<div class="searchformwrapper">
-							<form
-								class="search flex flex-row"
-								action={servedHref(lang, 'search')}
-								method="get"
+							<h3
+								id="searchlabel"
+								class="hidden"
 							>
-								<input
-									type="text"
-									name="q"
-									aria-labelledby="searchlabel"
-									autocomplete="off"
-									autocorrect="off"
-									autocapitalize="off"
-									spellcheck="false"
-									placeholder={SEARCH_PLACEHOLDER[lang]}
-									class="mr-[0.2rem] block grow box-border rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-nav-ink placeholder:text-black/60"
-								/>
-								<button class="grow-0 cursor-pointer rounded-[0.2rem] border-0 bg-button px-3 py-1.5 text-nav-ink">
-									{SEARCH_BUTTON[lang]}
-								</button>
-							</form>
+								{SEARCH_LABEL[lang]}
+							</h3>
+							<div class="searchformwrapper">
+								<form
+									class="search flex flex-row"
+									action={servedHref(lang, 'search')}
+									method="get"
+								>
+									<input
+										type="text"
+										name="q"
+										aria-labelledby="searchlabel"
+										autocomplete="off"
+										autocorrect="off"
+										autocapitalize="off"
+										spellcheck="false"
+										placeholder={SEARCH_PLACEHOLDER[lang]}
+										class="mr-[0.2rem] block grow box-border rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-nav-ink placeholder:text-black/60"
+									/>
+									<button class="grow-0 cursor-pointer rounded-[0.2rem] border-0 bg-button px-3 py-1.5 text-nav-ink">
+										{SEARCH_BUTTON[lang]}
+									</button>
+								</form>
+							</div>
 						</div>
 					</div>
-				</div>
-			)}
+				)}
+				<LanguageMenu
+					lang={lang}
+					links={links}
+				/>
+				<ThemeToggle lang={lang} />
+			</div>
 		</div>
 	</nav>
 </div>
