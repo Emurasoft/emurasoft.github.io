@@ -51,19 +51,19 @@ function referenceKind(node: NavNode): string {
 
 <div
 	id="sidebar"
-	class="sphinxsidebar fixed inset-y-0 left-0 w-sidebar box-border border-r border-line bg-surface px-4 pb-4 pt-navbar max-site:hidden"
+	class="sphinxsidebar fixed inset-y-0 left-0 w-sidebar box-border border-r border-line bg-surface px-4 pb-4 pt-navbar max-site:static max-site:mt-navbar max-site:w-full max-site:max-h-[70svh] max-site:overflow-y-auto max-site:border-r-0 max-site:border-b max-site:pt-2 max-site:hidden"
 	role="navigation"
 	aria-label="Main"
 >
-	<div class="sphinxsidebarwrapper h-full overflow-y-auto">
-		<div class="flex justify-end pb-2">
+	<div class="sphinxsidebarwrapper h-full overflow-y-auto max-site:h-auto max-site:overflow-visible">
+		<div class="flex justify-end pb-2 max-site:-mx-4 max-site:-mt-2 max-site:justify-start">
 			<button
 				id="toggle_sidebar"
 				type="button"
 				aria-controls="sidebar"
 				aria-label="Hide sidebar"
 				title="Hide sidebar"
-				class="inline-flex cursor-pointer items-center justify-center rounded-[0.2rem] border-0 bg-transparent p-1 text-ink hover:text-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+				class="inline-flex cursor-pointer items-center justify-center rounded-[0.2rem] border-0 bg-transparent p-1 text-ink hover:text-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink max-site:p-2"
 			>
 				<Menu
 					aria-hidden="true"
