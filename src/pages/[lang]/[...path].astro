@@ -3,10 +3,9 @@ import HelpLayout from '../../layouts/HelpLayout.astro';
 import { assertRoutable, routeParam } from '../../lib/help-url';
 import { LANGS, isLang } from '../../lib/langs';
 import { renderHelpPageFile } from '../../lib/markdown/render';
-import { getSiteData, getSiteDataSync, helpPageFilePath } from '../../lib/site';
+import { getDocnames, getSiteDataSync, helpPageFilePath } from '../../lib/site';
 
 interface Props {
-	title: string;
 	docname: string;
 }
 
@@ -18,15 +17,14 @@ interface StaticPath {
 export async function getStaticPaths(): Promise<StaticPath[]> {
 	const paths: StaticPath[] = [];
 	for (const lang of LANGS) {
-		const site = await getSiteData(lang);
-		for (const item of site.index.values()) {
-			if (item.docname === 'index') {
+		for (const docname of getDocnames(lang).list) {
+			if (docname === 'index') {
 				continue;
 			}
-			assertRoutable(lang, item.docname);
+			assertRoutable(lang, docname);
 			paths.push({
-				params: { lang, path: routeParam(item.docname) },
-				props: { title: item.title, docname: item.docname },
+				params: { lang, path: routeParam(docname) },
+				props: { docname },
 			});
 		}
 	}
@@ -34,7 +32,7 @@ export async function getStaticPaths(): Promise<StaticPath[]> {
 }
 
 const { lang, path } = Astro.params;
-const { title, docname } = Astro.props;
+const { docname } = Astro.props;
 if (!isLang(lang)) {
 	throw new Error(`Unknown build language: ${lang}`);
 }
@@ -51,7 +49,7 @@ const { html, headings } = renderHelpPageFile(helpPageFilePath(lang, docname));
 
 <HelpLayout
 	lang={lang}
-	title={title}
+	title={item.title}
 	docname={docname}
 	headings={headings}
 >

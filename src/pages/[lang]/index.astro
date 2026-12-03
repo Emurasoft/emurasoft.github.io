@@ -2,36 +2,21 @@
 import HelpLayout from '../../layouts/HelpLayout.astro';
 import { LANGS, isLang } from '../../lib/langs';
 import { renderHelpPageFile } from '../../lib/markdown/render';
-import { getSiteData, getSiteDataSync, helpPageFilePath } from '../../lib/site';
-
-interface Props {
-	title: string;
-	docname: string;
-}
+import { getSiteDataSync, helpPageFilePath } from '../../lib/site';
 
 interface StaticPath {
 	params: { lang: string };
-	props: Props;
 }
 
-export async function getStaticPaths(): Promise<StaticPath[]> {
-	const paths: StaticPath[] = [];
-	for (const lang of LANGS) {
-		const site = await getSiteData(lang);
-		const home = site.index.get('index');
-		if (home === undefined) {
-			throw new Error(`Help language ${lang} has no home page`);
-		}
-		paths.push({ params: { lang }, props: { title: home.title, docname: 'index' } });
-	}
-	return paths;
+export function getStaticPaths(): StaticPath[] {
+	return LANGS.map((lang) => ({ params: { lang } }));
 }
 
 const { lang } = Astro.params;
-const { title, docname } = Astro.props;
 if (!isLang(lang)) {
 	throw new Error(`Unknown build language: ${lang}`);
 }
+const docname = 'index';
 
 const item = getSiteDataSync(lang).index.get(docname);
 if (item === undefined) {
@@ -42,7 +27,7 @@ const { html, headings } = renderHelpPageFile(helpPageFilePath(lang, docname));
 
 <HelpLayout
 	lang={lang}
-	title={title}
+	title={item.title}
 	docname={docname}
 	headings={headings}
 >
