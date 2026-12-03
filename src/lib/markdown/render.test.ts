@@ -1,4 +1,5 @@
 import { describe, expect, test } from 'bun:test';
+import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { renderHelpMarkdown, renderHelpPage, renderHelpPageFile } from './render';
@@ -47,13 +48,31 @@ describe('renderHelpPage', () => {
 		const result = await renderHelpPage(markdown, pageURL);
 		expect(result.html).toBe(await renderHelpMarkdown(markdown, pageURL));
 	});
+
+	test('ends the document with one newline, matching the Astro content renderer', async () => {
+		const result = await renderHelpPage('# Page\n', pageURL);
+		expect(result.html.endsWith('\n')).toBe(true);
+		expect(result.html.endsWith('\n\n')).toBe(false);
+	});
+
+	test('leaves an empty page empty', async () => {
+		const result = await renderHelpPage('', pageURL);
+		expect(result.html).toBe('');
+	});
 });
 
 describe('renderHelpPageFile', () => {
+	const filePath = resolve(process.cwd(), 'src/content/help/en/cmd/bookmarks/bookmark_toggle.md');
+
 	test('returns headings for a real page', async () => {
-		const filePath = resolve(process.cwd(), 'src/content/help/en/cmd/bookmarks/bookmark_toggle.md');
-		const headings = await renderHelpPageFile(filePath);
+		const { headings } = await renderHelpPageFile(filePath);
 		expect(headings[0]).toEqual({ level: 1, text: 'Toggle Bookmark command', id: 'toggle-bookmark-command' });
 		expect(headings).toContainEqual({ level: 2, text: 'Summary', id: 'summary' });
+	});
+
+	test('returns the same HTML as renderHelpMarkdown', async () => {
+		const result = await renderHelpPageFile(filePath);
+		const source = readFileSync(filePath, 'utf8');
+		expect(result.html).toBe(await renderHelpMarkdown(source, pathToFileURL(filePath)));
 	});
 });

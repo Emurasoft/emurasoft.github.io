@@ -1,7 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { markdownToHast } from 'satteri';
-import type { PageHeading } from '../headings';
 import { createHelpContext } from './context';
 import { HELP_MARKDOWN_FEATURES, helpMdastPlugins } from './plugins';
 import { transformHelpTree, type HelpHastTree, type HelpTransformResult } from './transform';
@@ -18,7 +17,18 @@ export async function renderHelpPage(source: string, fileURL: URL): Promise<Help
 		fileURL,
 		position: true,
 	});
-	return transformHelpTree(tree as unknown as HelpHastTree, context);
+	const result = transformHelpTree(tree as unknown as HelpHastTree, context);
+	return { html: ensureTrailingNewline(result.html), headings: result.headings };
+}
+
+// satteri's `markdownToHtml` ends the document with a newline; `hastToHtml`,
+// which the custom pipeline uses, does not. Keeping the newline makes the
+// route-rendered HTML identical to the HTML Astro's content renderer produced.
+function ensureTrailingNewline(html: string): string {
+	if (html === '' || html.endsWith('\n')) {
+		return html;
+	}
+	return `${html}\n`;
 }
 
 /** Render a Help page and return only its HTML. */
@@ -28,12 +38,11 @@ export async function renderHelpMarkdown(source: string, fileURL: URL): Promise<
 }
 
 /**
- * Run the full pipeline so invalid content fails the build and collect the
- * page's headings. Astro's deferred content render logs plugin errors instead
- * of failing, so routes call this before `render(entry)`.
+ * Render a Help page's Markdown source file. Routes call this once per page so
+ * invalid content fails the build and the page gets both its HTML and headings
+ * from a single pass.
  */
-export async function renderHelpPageFile(filePath: string): Promise<PageHeading[]> {
+export async function renderHelpPageFile(filePath: string): Promise<HelpTransformResult> {
 	const source = readFileSync(filePath, 'utf8');
-	const result = await renderHelpPage(source, pathToFileURL(filePath));
-	return result.headings;
+	return renderHelpPage(source, pathToFileURL(filePath));
 }
