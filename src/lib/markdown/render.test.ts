@@ -7,15 +7,15 @@ import { renderHelpMarkdown, renderHelpPage, renderHelpPageFile } from './render
 const pageURL = pathToFileURL(resolve(process.cwd(), 'src/content/help/en/index.md'));
 
 describe('renderHelpMarkdown', () => {
-	test('resolves a link against the real English index', async () => {
-		const html = await renderHelpMarkdown('# Page\n\n[Notice](notice/index)\n', pageURL);
+	test('resolves a link against the real English index', () => {
+		const html = renderHelpMarkdown('# Page\n\n[Notice](notice/index)\n', pageURL);
 		expect(html).toContain('href="/en/notice/"');
 	});
 
-	test('fails on an unresolved link', async () => {
+	test('fails on an unresolved link', () => {
 		let message: string | null = null;
 		try {
-			await renderHelpMarkdown('# Page\n\n[Missing](missing)\n', pageURL);
+			renderHelpMarkdown('# Page\n\n[Missing](missing)\n', pageURL);
 		} catch (error) {
 			if (error instanceof Error) {
 				message = error.message;
@@ -26,8 +26,8 @@ describe('renderHelpMarkdown', () => {
 });
 
 describe('renderHelpPage', () => {
-	test('returns headings in document order with IDs present in the HTML', async () => {
-		const result = await renderHelpPage('# Page\n\n## Summary\n\n### Detail\n', pageURL);
+	test('returns headings in document order with IDs present in the HTML', () => {
+		const result = renderHelpPage('# Page\n\n## Summary\n\n### Detail\n', pageURL);
 		expect(result.headings).toEqual([
 			{ level: 1, text: 'Page', id: 'page' },
 			{ level: 2, text: 'Summary', id: 'summary' },
@@ -37,26 +37,26 @@ describe('renderHelpPage', () => {
 		expect(result.html).toContain('<h3 id="detail">');
 	});
 
-	test('uses the assigned ID for an explicit target', async () => {
-		const result = await renderHelpPage('(commandline_options)=\n## Options\n', pageURL);
+	test('uses the assigned ID for an explicit target', () => {
+		const result = renderHelpPage('(commandline_options)=\n## Options\n', pageURL);
 		expect(result.headings).toEqual([{ level: 2, text: 'Options', id: 'options' }]);
 		expect(result.html).toContain('<span id="commandline-options"></span><h2 id="options">Options</h2>');
 	});
 
-	test('returns the same HTML as renderHelpMarkdown', async () => {
+	test('returns the same HTML as renderHelpMarkdown', () => {
 		const markdown = '# Page\n\nSome *text*.\n';
-		const result = await renderHelpPage(markdown, pageURL);
-		expect(result.html).toBe(await renderHelpMarkdown(markdown, pageURL));
+		const result = renderHelpPage(markdown, pageURL);
+		expect(result.html).toBe(renderHelpMarkdown(markdown, pageURL));
 	});
 
-	test('ends the document with one newline, matching the Astro content renderer', async () => {
-		const result = await renderHelpPage('# Page\n', pageURL);
+	test('ends the document with one newline, matching the Astro content renderer', () => {
+		const result = renderHelpPage('# Page\n', pageURL);
 		expect(result.html.endsWith('\n')).toBe(true);
 		expect(result.html.endsWith('\n\n')).toBe(false);
 	});
 
-	test('leaves an empty page empty', async () => {
-		const result = await renderHelpPage('', pageURL);
+	test('leaves an empty page empty', () => {
+		const result = renderHelpPage('', pageURL);
 		expect(result.html).toBe('');
 	});
 });
@@ -64,15 +64,15 @@ describe('renderHelpPage', () => {
 describe('renderHelpPageFile', () => {
 	const filePath = resolve(process.cwd(), 'src/content/help/en/cmd/bookmarks/bookmark_toggle.md');
 
-	test('returns headings for a real page', async () => {
-		const { headings } = await renderHelpPageFile(filePath);
+	test('returns headings for a real page', () => {
+		const { headings } = renderHelpPageFile(filePath);
 		expect(headings[0]).toEqual({ level: 1, text: 'Toggle Bookmark command', id: 'toggle-bookmark-command' });
 		expect(headings).toContainEqual({ level: 2, text: 'Summary', id: 'summary' });
 	});
 
-	test('returns the same HTML as renderHelpMarkdown', async () => {
-		const result = await renderHelpPageFile(filePath);
+	test('returns the same HTML as renderHelpMarkdown', () => {
+		const result = renderHelpPageFile(filePath);
 		const source = readFileSync(filePath, 'utf8');
-		expect(result.html).toBe(await renderHelpMarkdown(source, pathToFileURL(filePath)));
+		expect(result.html).toBe(renderHelpMarkdown(source, pathToFileURL(filePath)));
 	});
 });

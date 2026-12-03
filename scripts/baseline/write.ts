@@ -64,7 +64,7 @@ async function listFiles(directory: string, prefix = ''): Promise<string[]> {
 			files.push(relative);
 		}
 	}
-	return files.sort();
+	return files.toSorted();
 }
 
 export async function directoriesEqual(a: string, b: string): Promise<boolean> {

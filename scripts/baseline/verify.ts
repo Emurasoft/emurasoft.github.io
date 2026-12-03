@@ -73,8 +73,8 @@ function assert(condition: unknown, message: string): asserts condition {
 }
 
 function assertKeys(record: Record<string, unknown>, keys: string[], where: string): void {
-	const actual = Object.keys(record).sort();
-	const expected = [...keys].sort();
+	const actual = Object.keys(record).toSorted();
+	const expected = keys.toSorted();
 	assert(
 		JSON.stringify(actual) === JSON.stringify(expected),
 		`${where}: expected keys ${expected.join(', ')}, found ${actual.join(', ')}`,
@@ -95,6 +95,25 @@ function docnameFromLoc(loc: string, lang: Lang): string | null {
 
 export async function verifyFixture(root: string): Promise<void> {
 	const freeze = await readJson<JsonValue>(`${root}/freeze.json`);
+	verifyFreeze(freeze);
+
+	const { pages, docnames, totalPages, totalOrphans } = await readPages(root);
+	const expectedTotalPages = LANGS.reduce((sum, lang) => sum + EXPECTED_PAGES[lang], 0);
+	assert(totalPages === expectedTotalPages, `pages: found ${totalPages}, expected ${expectedTotalPages}`);
+	assert(totalOrphans === EXPECTED_ORPHANS, `orphans: found ${totalOrphans}, expected ${EXPECTED_ORPHANS}`);
+
+	for (const lang of LANGS) {
+		await verifyNav(root, lang, pages);
+		await verifySitemap(root, lang, pages, docnames);
+		await verifyGenerated(root, lang);
+		await verifyLocalized(root, lang);
+	}
+
+	await verifyRedirects(root);
+	await verifyRoot(root);
+}
+
+function verifyFreeze(freeze: JsonValue): void {
 	assert(
 		typeof freeze.commit === 'string' && /^[0-9a-f]{40}$/.test(freeze.commit),
 		'freeze.json: commit is not a full commit hash',
@@ -115,7 +134,14 @@ export async function verifyFixture(root: string): Promise<void> {
 		);
 	}
 	assert(freeze.expectedOrphans === EXPECTED_ORPHANS, `freeze.json: expectedOrphans is not ${EXPECTED_ORPHANS}`);
+}
 
+async function readPages(root: string): Promise<{
+	pages: Record<Lang, PageFact[]>;
+	docnames: Record<Lang, Set<string>>;
+	totalPages: number;
+	totalOrphans: number;
+}> {
 	let totalPages = 0;
 	let totalOrphans = 0;
 	const pages: Record<Lang, PageFact[]> = {} as Record<Lang, PageFact[]>;
@@ -156,75 +182,86 @@ export async function verifyFixture(root: string): Promise<void> {
 		pages[lang] = records;
 		docnames[lang] = names;
 	}
-	const expectedTotalPages = LANGS.reduce((sum, lang) => sum + EXPECTED_PAGES[lang], 0);
-	assert(totalPages === expectedTotalPages, `pages: found ${totalPages}, expected ${expectedTotalPages}`);
-	assert(totalOrphans === EXPECTED_ORPHANS, `orphans: found ${totalOrphans}, expected ${EXPECTED_ORPHANS}`);
+	return { pages, docnames, totalPages, totalOrphans };
+}
 
-	for (const lang of LANGS) {
-		const nav = await readJson<JsonValue>(`${root}/nav/${lang}.json`);
-		assert(Array.isArray(nav.topLevel) && nav.topLevel.length > 0, `${lang}: empty nav top level`);
-		assert(nav.sections && typeof nav.sections === 'object', `${lang}: nav has no sections`);
-		const sectionKeys = new Set(Object.keys(nav.sections));
-		for (const page of pages[lang]) {
-			if (page.sidebar.section === null) {
-				continue;
-			}
-			assert(
-				sectionKeys.has(page.sidebar.section),
-				`${lang}/${page.docname}: sidebar section ${page.sidebar.section} is not in nav sections`,
-			);
+async function verifyNav(root: string, lang: Lang, pages: Record<Lang, PageFact[]>): Promise<void> {
+	const nav = await readJson<JsonValue>(`${root}/nav/${lang}.json`);
+	assert(Array.isArray(nav.topLevel) && nav.topLevel.length > 0, `${lang}: empty nav top level`);
+	assert(nav.sections && typeof nav.sections === 'object', `${lang}: nav has no sections`);
+	const sectionKeys = new Set(Object.keys(nav.sections));
+	for (const page of pages[lang]) {
+		if (page.sidebar.section === null) {
+			continue;
 		}
-
-		const sitemap = await readJson<JsonValue>(`${root}/sitemaps/${lang}.json`);
-		assert(Array.isArray(sitemap.urls), `${lang}: sitemap urls is not an array`);
 		assert(
-			sitemap.urls.length === EXPECTED_SITEMAPS[lang],
-			`sitemap ${lang}: ${sitemap.urls.length} URLs, expected ${EXPECTED_SITEMAPS[lang]}`,
+			sectionKeys.has(page.sidebar.section),
+			`${lang}/${page.docname}: sidebar section ${page.sidebar.section} is not in nav sections`,
 		);
-		const lastmodByLoc = new Map<string, string | null>();
-		for (const entry of sitemap.urls) {
-			assert(
-				typeof entry.loc === 'string' && entry.loc.startsWith(`${ORIGIN}/${lang}/`),
-				`sitemap ${lang}: bad loc ${entry.loc}`,
-			);
-			const docname = docnameFromLoc(entry.loc, lang);
-			assert(docname !== null, `sitemap ${lang}: cannot map ${entry.loc}`);
-			const generated = docname === 'search' || docname === 'genindex';
-			const contentPage = docnames[lang].has(docname) && docname !== '404';
-			assert(generated || contentPage, `sitemap ${lang}: ${entry.loc} does not match a page`);
-			assert(
-				entry.alternates && Object.keys(entry.alternates).length === 5,
-				`sitemap ${lang}: ${entry.loc} has ${Object.keys(entry.alternates ?? {}).length} alternates, expected 5`,
-			);
-			for (const [hreflang, href] of Object.entries(entry.alternates)) {
-				assert(
-					(entry.existingAlternates ?? {})[hreflang] === undefined || entry.existingAlternates[hreflang] === href,
-					`sitemap ${lang}: ${entry.loc} existingAlternates.${hreflang} is not a subset entry`,
-				);
-			}
-			lastmodByLoc.set(entry.loc, entry.lastmod ?? null);
-		}
-		for (const page of pages[lang]) {
-			if (page.docname === '404') {
-				continue;
-			}
-			const loc = `${ORIGIN}${page.url}`;
-			assert(lastmodByLoc.has(loc), `sitemap ${lang}: no entry for ${loc}`);
-			assert(lastmodByLoc.get(loc) !== null, `sitemap ${lang}: no lastmod for ${loc}`);
-		}
-
-		const generated = await readJson<JsonValue>(`${root}/generated/${lang}.json`);
-		for (const name of ['search', 'genindex']) {
-			assert(generated[name], `generated ${lang}: missing ${name}`);
-			assertKeys(generated[name], GENERATED_KEYS, `generated ${lang}/${name}`);
-		}
-
-		const localized = await readJson<JsonValue>(`${root}/localized.json`);
-		assertKeys(localized[lang], LOCALIZED_KEYS, `localized/${lang}`);
-		assert(localized[lang].titleSuffix.length > 0, `localized/${lang}: empty titleSuffix`);
-		assert(localized[lang].homeFooterText.length > 0, `localized/${lang}: empty homeFooterText`);
 	}
+}
 
+async function verifySitemap(
+	root: string,
+	lang: Lang,
+	pages: Record<Lang, PageFact[]>,
+	docnames: Record<Lang, Set<string>>,
+): Promise<void> {
+	const sitemap = await readJson<JsonValue>(`${root}/sitemaps/${lang}.json`);
+	assert(Array.isArray(sitemap.urls), `${lang}: sitemap urls is not an array`);
+	assert(
+		sitemap.urls.length === EXPECTED_SITEMAPS[lang],
+		`sitemap ${lang}: ${sitemap.urls.length} URLs, expected ${EXPECTED_SITEMAPS[lang]}`,
+	);
+	const lastmodByLoc = new Map<string, string | null>();
+	for (const entry of sitemap.urls) {
+		assert(
+			typeof entry.loc === 'string' && entry.loc.startsWith(`${ORIGIN}/${lang}/`),
+			`sitemap ${lang}: bad loc ${entry.loc}`,
+		);
+		const docname = docnameFromLoc(entry.loc, lang);
+		assert(docname !== null, `sitemap ${lang}: cannot map ${entry.loc}`);
+		const generated = docname === 'search' || docname === 'genindex';
+		const contentPage = docnames[lang].has(docname) && docname !== '404';
+		assert(generated || contentPage, `sitemap ${lang}: ${entry.loc} does not match a page`);
+		assert(
+			entry.alternates && Object.keys(entry.alternates).length === 5,
+			`sitemap ${lang}: ${entry.loc} has ${Object.keys(entry.alternates ?? {}).length} alternates, expected 5`,
+		);
+		for (const [hreflang, href] of Object.entries(entry.alternates)) {
+			assert(
+				(entry.existingAlternates ?? {})[hreflang] === undefined || entry.existingAlternates[hreflang] === href,
+				`sitemap ${lang}: ${entry.loc} existingAlternates.${hreflang} is not a subset entry`,
+			);
+		}
+		lastmodByLoc.set(entry.loc, entry.lastmod ?? null);
+	}
+	for (const page of pages[lang]) {
+		if (page.docname === '404') {
+			continue;
+		}
+		const loc = `${ORIGIN}${page.url}`;
+		assert(lastmodByLoc.has(loc), `sitemap ${lang}: no entry for ${loc}`);
+		assert(lastmodByLoc.get(loc) !== null, `sitemap ${lang}: no lastmod for ${loc}`);
+	}
+}
+
+async function verifyGenerated(root: string, lang: Lang): Promise<void> {
+	const generated = await readJson<JsonValue>(`${root}/generated/${lang}.json`);
+	for (const name of ['search', 'genindex']) {
+		assert(generated[name], `generated ${lang}: missing ${name}`);
+		assertKeys(generated[name], GENERATED_KEYS, `generated ${lang}/${name}`);
+	}
+}
+
+async function verifyLocalized(root: string, lang: Lang): Promise<void> {
+	const localized = await readJson<JsonValue>(`${root}/localized.json`);
+	assertKeys(localized[lang], LOCALIZED_KEYS, `localized/${lang}`);
+	assert(localized[lang].titleSuffix.length > 0, `localized/${lang}: empty titleSuffix`);
+	assert(localized[lang].homeFooterText.length > 0, `localized/${lang}: empty homeFooterText`);
+}
+
+async function verifyRedirects(root: string): Promise<void> {
 	const redirects = await readJson<JsonValue[]>(`${root}/redirects.json`);
 	assert(Array.isArray(redirects), 'redirects.json is not an array');
 	const redirectCounts = new Map<string, number>();
@@ -253,7 +290,9 @@ export async function verifyFixture(root: string): Promise<void> {
 		assert(found === EXPECTED_REDIRECTS[lang], `redirects ${lang}: ${found}, expected ${EXPECTED_REDIRECTS[lang]}`);
 	}
 	assert(external === 5, `redirects: ${external} external targets, expected 5`);
+}
 
+async function verifyRoot(root: string): Promise<void> {
 	const rootFact = await readJson<JsonValue>(`${root}/root.json`);
 	assert(rootFact.files && typeof rootFact.files === 'object', 'root.json: no files');
 	assertKeys(rootFact.files, ROOT_FILES, 'root.json files');

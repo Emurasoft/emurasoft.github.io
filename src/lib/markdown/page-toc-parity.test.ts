@@ -18,10 +18,10 @@ const records: BaselineRecord[] = readFileSync(fixturePath, 'utf8')
 	.map((line) => JSON.parse(line) as BaselineRecord);
 
 describe('page contents parity', () => {
-	test('matches every English page in the baseline', async () => {
+	test('matches every English page in the baseline', () => {
 		const mismatches: string[] = [];
 		for (const record of records) {
-			const { headings } = await renderHelpPageFile(resolve(contentRoot, record.sourcePath));
+			const { headings } = renderHelpPageFile(resolve(contentRoot, record.sourcePath));
 			const toc = buildPageToc(headings);
 			if (record.pageToc === null) {
 				if (headings.length > 1) {

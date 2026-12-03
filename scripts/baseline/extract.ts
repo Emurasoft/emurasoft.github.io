@@ -312,15 +312,7 @@ export function extractPage(
 	const canonicalElement = root.querySelector('link[rel="canonical"]');
 	const canonical = canonicalElement ? (canonicalElement.getAttribute('href') ?? '').trim() : '';
 
-	const pageTocElement = parseElement(html, '<div id="right_sidebar"')?.querySelector('.page_toc') ?? null;
-	let pageToc: TocEntry[] | null = null;
-	if (pageTocElement) {
-		const topUl = pageTocElement.querySelector('ul');
-		if (topUl) {
-			pageToc = [];
-			flattenToc(topUl, 1, pageToc);
-		}
-	}
+	const pageToc = readPageToc(html);
 
 	const footerElement = parseElement(html, '<div class="footer');
 	const footer = footerElement ? normalizeText(footerElement.text) : '';
@@ -353,6 +345,20 @@ export function extractPage(
 	};
 
 	return { fact, sample };
+}
+
+function readPageToc(html: string): TocEntry[] | null {
+	const pageTocElement = parseElement(html, '<div id="right_sidebar"')?.querySelector('.page_toc') ?? null;
+	if (!pageTocElement) {
+		return null;
+	}
+	const topUl = pageTocElement.querySelector('ul');
+	if (!topUl) {
+		return null;
+	}
+	const pageToc: TocEntry[] = [];
+	flattenToc(topUl, 1, pageToc);
+	return pageToc;
 }
 
 function arrayify<T>(value: T | T[] | undefined | null): T[] {
@@ -504,6 +510,41 @@ export async function extractRoot(repoRoot: string): Promise<RootFact> {
 	}
 	const noscriptRefresh = noscript[1];
 
+	const { languageMap, defaultLanguage } = readLanguageMap(indexText);
+
+	const indexRoot = parseHtml(indexText);
+	const body = indexRoot.querySelector('body');
+	const visibleText = body ? normalizeText(body.text) : '';
+	const hasVisibleFallback = visibleText.length > 0 || Boolean(indexRoot.querySelector('a'));
+
+	const notFoundRoot = parseHtml(files['404.html'].content);
+	const notFoundTitle = notFoundRoot.querySelector('title');
+	const notFoundCanonical = notFoundRoot.querySelector('link[rel="canonical"]');
+	const notFoundHtml = notFoundRoot.querySelector('html');
+	const notFoundRobots = notFoundRoot.querySelector('meta[name="robots"]');
+	const root404 = {
+		title: notFoundTitle ? normalizeText(notFoundTitle.text) : '',
+		canonical: notFoundCanonical ? (notFoundCanonical.getAttribute('href') ?? '').trim() : '',
+		htmlLang: notFoundHtml?.getAttribute('lang') ?? '',
+		noindex: (notFoundRobots?.getAttribute('content') ?? '').toLowerCase().includes('noindex'),
+	};
+
+	return {
+		files,
+		rootRedirect: {
+			noscriptRefresh,
+			languageMap,
+			defaultLanguage,
+			hasVisibleFallback,
+		},
+		root404,
+	};
+}
+
+function readLanguageMap(indexText: string): {
+	languageMap: Record<string, string>;
+	defaultLanguage: string;
+} {
 	const switchBody = /switch\s*\(language\)\s*\{([\s\S]*?)\n\s*\}/.exec(indexText);
 	if (!switchBody) {
 		throw new Error('_add_to_build/index.html: no language switch');
@@ -545,34 +586,7 @@ export async function extractRoot(repoRoot: string): Promise<RootFact> {
 	if (defaultLanguage !== 'en') {
 		throw new Error(`_add_to_build/index.html: default language is ${defaultLanguage}, expected en`);
 	}
-
-	const indexRoot = parseHtml(indexText);
-	const body = indexRoot.querySelector('body');
-	const visibleText = body ? normalizeText(body.text) : '';
-	const hasVisibleFallback = visibleText.length > 0 || Boolean(indexRoot.querySelector('a'));
-
-	const notFoundRoot = parseHtml(files['404.html'].content);
-	const notFoundTitle = notFoundRoot.querySelector('title');
-	const notFoundCanonical = notFoundRoot.querySelector('link[rel="canonical"]');
-	const notFoundHtml = notFoundRoot.querySelector('html');
-	const notFoundRobots = notFoundRoot.querySelector('meta[name="robots"]');
-	const root404 = {
-		title: notFoundTitle ? normalizeText(notFoundTitle.text) : '',
-		canonical: notFoundCanonical ? (notFoundCanonical.getAttribute('href') ?? '').trim() : '',
-		htmlLang: notFoundHtml?.getAttribute('lang') ?? '',
-		noindex: (notFoundRobots?.getAttribute('content') ?? '').toLowerCase().includes('noindex'),
-	};
-
-	return {
-		files,
-		rootRedirect: {
-			noscriptRefresh,
-			languageMap,
-			defaultLanguage,
-			hasVisibleFallback,
-		},
-		root404,
-	};
+	return { languageMap, defaultLanguage };
 }
 
 export function extractLocalized(

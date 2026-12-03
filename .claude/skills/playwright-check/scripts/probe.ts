@@ -123,28 +123,33 @@ interface FailedRequestEntry {
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../..');
 
-const round = (value: number): number => Math.round(value * 100) / 100;
+function round(value: number): number {
+	return Math.round(value * 100) / 100;
+}
 
-const printJson = (value: unknown): void => {
+function printJson(value: unknown): void {
 	console.log(JSON.stringify(value, null, 2));
-};
+}
 
-const isSameViewport = (left: Viewport, right: Viewport): boolean =>
-	left.width === right.width && left.height === right.height;
+function isSameViewport(left: Viewport, right: Viewport): boolean {
+	return left.width === right.width && left.height === right.height;
+}
 
-const roundBox = (box: Box): Box => ({
-	x: round(box.x),
-	y: round(box.y),
-	width: round(box.width),
-	height: round(box.height),
-});
+function roundBox(box: Box): Box {
+	return {
+		x: round(box.x),
+		y: round(box.y),
+		width: round(box.width),
+		height: round(box.height),
+	};
+}
 
-const truncate = (value: string, maxLength: number): string => {
+function truncate(value: string, maxLength: number): string {
 	if (value.length <= maxLength) {
 		return value;
 	}
 	return `${value.slice(0, maxLength)}…`;
-};
+}
 
 interface ServerProbe {
 	listening: boolean;
@@ -156,7 +161,7 @@ interface ServerProbe {
  * is running but failing, which is a different situation from "nothing is
  * there": starting a second dev server in that case only trips Astro's lock.
  */
-const probeServer = async (baseUrl: string): Promise<ServerProbe> => {
+async function probeServer(baseUrl: string): Promise<ServerProbe> {
 	try {
 		const response = await fetch(baseUrl, { signal: AbortSignal.timeout(2000) });
 		// Only the status matters; release the connection instead of streaming a page.
@@ -165,12 +170,13 @@ const probeServer = async (baseUrl: string): Promise<ServerProbe> => {
 	} catch {
 		return { listening: false, status: null };
 	}
-};
+}
 
-const isHealthy = (probe: ServerProbe): boolean =>
-	probe.listening && probe.status !== null && probe.status < UNHEALTHY_STATUS;
+function isHealthy(probe: ServerProbe): boolean {
+	return probe.listening && probe.status !== null && probe.status < UNHEALTHY_STATUS;
+}
 
-const waitForHealthy = async (baseUrl: string, timeoutMs: number): Promise<ServerProbe> => {
+async function waitForHealthy(baseUrl: string, timeoutMs: number): Promise<ServerProbe> {
 	const deadline = Date.now() + timeoutMs;
 	let probe = await probeServer(baseUrl);
 	while (Date.now() < deadline && !isHealthy(probe)) {
@@ -178,25 +184,25 @@ const waitForHealthy = async (baseUrl: string, timeoutMs: number): Promise<Serve
 		probe = await probeServer(baseUrl);
 	}
 	return probe;
-};
+}
 
-const readLogTail = async (logFile: string): Promise<string> => {
+async function readLogTail(logFile: string): Promise<string> {
 	try {
 		const content = await readFile(logFile, 'utf8');
 		return content.slice(-2000);
 	} catch {
 		return '';
 	}
-};
+}
 
-const describeStartFailure = (tail: string): string => {
+function describeStartFailure(tail: string): string {
 	if (tail.includes('Another astro dev server is already running')) {
 		return `Astro refused to start because another dev server already holds the lock. Stop it with "bun run astro dev stop", or set "baseUrl" in the plan to the server that is running.\n${tail}`;
 	}
 	return `The dev server exited before it was ready.\n${tail}`;
-};
+}
 
-const ensureServer = async (baseUrl: string): Promise<ServerInfo> => {
+async function ensureServer(baseUrl: string): Promise<ServerInfo> {
 	const existing = await probeServer(baseUrl);
 	if (existing.listening) {
 		if (isHealthy(existing)) {
@@ -252,9 +258,9 @@ const ensureServer = async (baseUrl: string): Promise<ServerInfo> => {
 
 	const tail = await readLogTail(logFile);
 	throw new Error(`The dev server did not become ready at ${baseUrl}.\n${tail}`);
-};
+}
 
-const readPidFile = async (): Promise<number | null> => {
+async function readPidFile(): Promise<number | null> {
 	try {
 		const pid = Number.parseInt((await readFile(PID_FILE, 'utf8')).trim(), 10);
 		if (Number.isInteger(pid) && pid > 0) {
@@ -264,18 +270,18 @@ const readPidFile = async (): Promise<number | null> => {
 	} catch {
 		return null;
 	}
-};
+}
 
-const isRunning = (pid: number): boolean => {
+function isRunning(pid: number): boolean {
 	try {
 		process.kill(pid, 0);
 		return true;
 	} catch {
 		return false;
 	}
-};
+}
 
-const killTree = (pid: number): void => {
+function killTree(pid: number): void {
 	// Astro runs as a child of the process started here, so the whole tree has
 	// to go or the port stays bound.
 	if (process.platform === 'win32') {
@@ -283,14 +289,14 @@ const killTree = (pid: number): void => {
 		return;
 	}
 	process.kill(pid);
-};
+}
 
 /*
  * Stop is the only way to stop this server. Because it started with
  * --ignore-lock, `bun run astro dev stop` would stop the developer's server
  * instead.
  */
-const stopServer = async (): Promise<void> => {
+async function stopServer(): Promise<void> {
 	const probe = await probeServer(DEFAULT_BASE_URL);
 	if (!probe.listening) {
 		printJson({ stopped: false, reason: `Nothing is listening on port ${SERVER_PORT}.` });
@@ -307,7 +313,7 @@ const stopServer = async (): Promise<void> => {
 	killTree(pid);
 	await rm(PID_FILE, { force: true });
 	printJson({ stopped: true, pid, port: SERVER_PORT });
-};
+}
 
 /** The selector's matches, and which of them a read action should look at. */
 interface Selection {
@@ -323,7 +329,7 @@ interface Selection {
  * not showing, and the result reports both counts, because a selector that
  * matched several hidden elements is itself worth knowing about.
  */
-const selectElements = async (locator: Locator, limit: number, visibleOnly: boolean): Promise<Selection> => {
+async function selectElements(locator: Locator, limit: number, visibleOnly: boolean): Promise<Selection> {
 	const matches = await locator.count();
 	if (!visibleOnly) {
 		const shown = Math.min(matches, limit);
@@ -353,14 +359,14 @@ const selectElements = async (locator: Locator, limit: number, visibleOnly: bool
 		}
 	}
 	return { matches, visibleMatches, indices };
-};
+}
 
-const collectSelected = async <T>(
+async function collectSelected<T>(
 	locator: Locator,
 	limit: number,
 	visibleOnly: boolean,
 	map: (item: Locator) => Promise<T>,
-): Promise<Collected<T>> => {
+): Promise<Collected<T>> {
 	const selection = await selectElements(locator, limit, visibleOnly);
 	// Reads do not depend on each other, so gather them together rather than one
 	// browser round trip at a time. Promise.all keeps the selector's order.
@@ -369,17 +375,17 @@ const collectSelected = async <T>(
 		return { matches: selection.matches, values };
 	}
 	return { matches: selection.matches, visibleMatches: selection.visibleMatches, values };
-};
+}
 
 interface ElementInfo {
 	visible: boolean;
 	box: Box | null;
 }
 
-const describeElements = async (
+async function describeElements(
 	locator: Locator,
 	limit: number,
-): Promise<{ matches: number; elements: ElementInfo[] }> => {
+): Promise<{ matches: number; elements: ElementInfo[] }> {
 	const { matches, values } = await collectSelected(locator, limit, false, async (item) => {
 		const visible = await item.isVisible();
 		const box = await item.boundingBox();
@@ -389,15 +395,15 @@ const describeElements = async (
 		return { visible, box: roundBox(box) };
 	});
 	return { matches, elements: values };
-};
+}
 
-const collectStyles = (
+function collectStyles(
 	locator: Locator,
 	limit: number,
 	properties: string[],
 	pseudo: string | undefined,
-): Promise<Collected<Record<string, string>>> =>
-	collectSelected(locator, limit, false, (item) =>
+): Promise<Collected<Record<string, string>>> {
+	return collectSelected(locator, limit, false, (item) =>
 		item.evaluate(
 			(element, options) => {
 				const style = getComputedStyle(element, options.pseudo);
@@ -410,67 +416,66 @@ const collectStyles = (
 			{ properties, pseudo },
 		),
 	);
+}
 
-const collectText = (
+function collectText(
 	locator: Locator,
 	limit: number,
 	mode: 'innerText' | 'textContent',
 	visibleOnly: boolean,
-): Promise<Collected<string>> =>
-	collectSelected(locator, limit, visibleOnly, async (item) => {
-		const value: string = await item.evaluate(
-			(element, textMode) => {
-				if (textMode === 'innerText') {
-					return (element as HTMLElement).innerText;
-				}
-				return element.textContent;
-			},
-			mode,
-		);
+): Promise<Collected<string>> {
+	return collectSelected(locator, limit, visibleOnly, async (item) => {
+		const value: string = await item.evaluate((element, textMode) => {
+			if (textMode === 'innerText') {
+				return (element as HTMLElement).innerText;
+			}
+			return element.textContent;
+		}, mode);
 		return value.trim();
 	});
+}
 
-const collectHtml = (
+function collectHtml(
 	locator: Locator,
 	limit: number,
 	mode: 'inner' | 'outer',
 	maxLength: number,
 	visibleOnly: boolean,
-): Promise<Collected<string>> =>
-	collectSelected(locator, limit, visibleOnly, async (item) => {
-		const value: string = await item.evaluate(
-			(element, htmlMode) => {
-				if (htmlMode === 'outer') {
-					return element.outerHTML;
-				}
-				return element.innerHTML;
-			},
-			mode,
-		);
+): Promise<Collected<string>> {
+	return collectSelected(locator, limit, visibleOnly, async (item) => {
+		const value: string = await item.evaluate((element, htmlMode) => {
+			if (htmlMode === 'outer') {
+				return element.outerHTML;
+			}
+			return element.innerHTML;
+		}, mode);
 		return truncate(value, maxLength);
 	});
+}
 
-const collectAttributes = (
+function collectAttributes(
 	locator: Locator,
 	limit: number,
 	names: string[],
 	visibleOnly: boolean,
-): Promise<Collected<Record<string, string | null>>> =>
-	collectSelected(locator, limit, visibleOnly, async (item) => {
+): Promise<Collected<Record<string, string | null>>> {
+	return collectSelected(locator, limit, visibleOnly, async (item) => {
 		const entry: Record<string, string | null> = {};
 		for (const name of names) {
 			entry[name] = await item.getAttribute(name);
 		}
 		return entry;
 	});
+}
 
-const collectAria = (locator: Locator, limit: number): Promise<Collected<string>> =>
-	collectSelected(locator, limit, false, (item) => item.ariaSnapshot());
+function collectAria(locator: Locator, limit: number): Promise<Collected<string>> {
+	return collectSelected(locator, limit, false, (item) => item.ariaSnapshot());
+}
 
-const defaultScreenshotPath = (): string => {
+function defaultScreenshotPath(): string {
 	const stamp = new Date().toISOString().replaceAll(/[:.]/g, '-');
 	return path.join(SCREENSHOT_DIR, `shot-${stamp}.png`);
-};
+}
 
 type InteractionAction = Extract<Action, { type: 'click' | 'hover' | 'focus' | 'press' | 'wait' | 'goto' }>;
 
@@ -484,12 +489,12 @@ interface RunState {
 	pointer: { selector: string; index: number } | null;
 }
 
-const runInteraction = async (
+async function runInteraction(
 	page: Page,
 	action: InteractionAction,
 	state: RunState,
 	context: Context,
-): Promise<Record<string, unknown>> => {
+): Promise<Record<string, unknown>> {
 	switch (action.type) {
 		case 'click': {
 			const index = action.index ?? 0;
@@ -505,7 +510,10 @@ const runInteraction = async (
 			return { selector: action.selector, hovered: true };
 		}
 		case 'focus': {
-			await page.locator(action.selector).nth(action.index ?? 0).focus();
+			await page
+				.locator(action.selector)
+				.nth(action.index ?? 0)
+				.focus();
 			return { selector: action.selector, focused: true };
 		}
 		case 'press': {
@@ -515,10 +523,13 @@ const runInteraction = async (
 		case 'wait': {
 			if (action.selector !== undefined) {
 				const waitState = action.state ?? 'visible';
-				await page.locator(action.selector).first().waitFor({
-					state: waitState,
-					timeout: action.timeout ?? 30_000,
-				});
+				await page
+					.locator(action.selector)
+					.first()
+					.waitFor({
+						state: waitState,
+						timeout: action.timeout ?? 30_000,
+					});
 				return { selector: action.selector, state: waitState };
 			}
 			const ms = action.ms ?? 500;
@@ -533,12 +544,12 @@ const runInteraction = async (
 			return { url: page.url() };
 		}
 	}
-};
+}
 
-const runScreenshot = async (
+async function runScreenshot(
 	page: Page,
 	action: Extract<Action, { type: 'screenshot' }>,
-): Promise<Record<string, unknown>> => {
+): Promise<Record<string, unknown>> {
 	const outputPath = action.path ?? defaultScreenshotPath();
 	await mkdir(path.dirname(outputPath), { recursive: true });
 	if (action.selector !== undefined) {
@@ -557,26 +568,21 @@ const runScreenshot = async (
 	}
 	await page.screenshot({ path: outputPath, fullPage: action.fullPage ?? false });
 	return { path: path.resolve(outputPath) };
-};
+}
 
 type ReadAction = Extract<
 	Action,
 	{ type: 'measure' | 'styles' | 'text' | 'html' | 'attr' | 'count' | 'exists' | 'aria' }
 >;
 
-const runRead = async (page: Page, action: ReadAction, limit: number): Promise<Record<string, unknown>> => {
+async function runRead(page: Page, action: ReadAction, limit: number): Promise<Record<string, unknown>> {
 	switch (action.type) {
 		case 'measure': {
 			const result = await describeElements(page.locator(action.selector), limit);
 			return { selector: action.selector, ...result };
 		}
 		case 'styles': {
-			const collected = await collectStyles(
-				page.locator(action.selector),
-				limit,
-				action.properties,
-				action.pseudo,
-			);
+			const collected = await collectStyles(page.locator(action.selector), limit, action.properties, action.pseudo);
 			return { selector: action.selector, properties: action.properties, ...collected };
 		}
 		case 'text': {
@@ -620,14 +626,14 @@ const runRead = async (page: Page, action: ReadAction, limit: number): Promise<R
 			return { selector: action.selector, ...collected };
 		}
 	}
-};
+}
 
 /*
  * An empty result is ambiguous on its own: a mistyped selector and an element
  * that is genuinely absent look identical. Say which one the caller is looking
  * at, because deciding whether an element exists is usually the point of the run.
  */
-const withMatchNote = (result: Record<string, unknown>): Record<string, unknown> => {
+function withMatchNote(result: Record<string, unknown>): Record<string, unknown> {
 	const matched = result.matches;
 	if (typeof matched === 'number' && matched === 0) {
 		return { ...result, note: 'No element matched; check the selector before concluding it is absent.' };
@@ -640,14 +646,14 @@ const withMatchNote = (result: Record<string, unknown>): Record<string, unknown>
 		};
 	}
 	return result;
-};
+}
 
-const runAction = async (
+async function runAction(
 	page: Page,
 	action: Action,
 	state: RunState,
 	context: Context,
-): Promise<Record<string, unknown>> => {
+): Promise<Record<string, unknown>> {
 	let limit = DEFAULT_LIMIT;
 	if ('limit' in action && action.limit !== undefined) {
 		limit = action.limit;
@@ -706,15 +712,15 @@ const runAction = async (
 			throw new Error(`Unsupported action: ${JSON.stringify(action)}`);
 		}
 	}
-};
+}
 
-const attachListeners = (
+function attachListeners(
 	page: Page,
 	consoleMode: 'none' | 'errors' | 'all',
 	messages: ConsoleEntry[],
 	errors: PageErrorEntry[],
 	failedRequests: FailedRequestEntry[],
-): void => {
+): void {
 	page.on('console', (message) => {
 		if (consoleMode === 'none' || messages.length >= MAX_MESSAGES) {
 			return;
@@ -741,9 +747,9 @@ const attachListeners = (
 			failure: failure === null ? 'unknown' : failure.errorText,
 		});
 	});
-};
+}
 
-const printUsage = (): void => {
+function printUsage(): void {
 	console.error(`Usage: bun .claude/skills/playwright-check/scripts/probe.ts <plan.json>
        bun .claude/skills/playwright-check/scripts/probe.ts --stop
 
@@ -777,23 +783,25 @@ The skill measures its own dev server on port 4330, beside any server on 4321.
 Stop it with --stop.
 
 Results are printed as JSON on stdout; diagnostics go to stderr.`);
-};
+}
 
-const errorMessage = (error: unknown): string => {
+function errorMessage(error: unknown): string {
 	if (error instanceof Error) {
 		return error.message;
 	}
 	return String(error);
-};
+}
 
 /*
  * Playwright error messages carry a multi-line, ANSI-coloured call log. A
  * restored-pointer failure is a footnote to the viewport action, not the
  * failure the caller is reading the plan for, so keep its first line only.
  */
-const summarizeError = (error: unknown): string => truncate(errorMessage(error).split('\n', 1)[0].trim(), 200);
+function summarizeError(error: unknown): string {
+	return truncate(errorMessage(error).split('\n', 1)[0].trim(), 200);
+}
 
-const runPlan = async (planPath: string): Promise<void> => {
+async function runPlan(planPath: string): Promise<void> {
 	const plan = JSON.parse(await readFile(planPath, 'utf8')) as Plan;
 	if (!Array.isArray(plan.actions)) {
 		throw new Error('The plan must include an "actions" array.');
@@ -862,9 +870,9 @@ const runPlan = async (planPath: string): Promise<void> => {
 	} finally {
 		await browser.close();
 	}
-};
+}
 
-const main = async (): Promise<void> => {
+async function main(): Promise<void> {
 	try {
 		if (process.argv.includes('--stop')) {
 			await stopServer();
@@ -882,6 +890,6 @@ const main = async (): Promise<void> => {
 		printJson({ error: errorMessage(error) });
 		process.exitCode = 1;
 	}
-};
+}
 
 await main();

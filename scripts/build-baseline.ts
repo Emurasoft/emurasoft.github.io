@@ -178,7 +178,7 @@ async function listHtml(directory: string): Promise<string[]> {
 	for await (const relative of new Glob('**/*.html').scan({ cwd: directory })) {
 		files.push(relative.split('\\').join('/'));
 	}
-	return files.sort();
+	return files.toSorted();
 }
 
 async function extractLanguage(lang: Lang): Promise<{
@@ -200,7 +200,7 @@ async function extractLanguage(lang: Lang): Promise<{
 	}
 	const order = pages
 		.map((page, index) => ({ page, sample: samples[index] }))
-		.sort((a, b) => (a.page.url < b.page.url ? -1 : a.page.url > b.page.url ? 1 : 0));
+		.toSorted((a, b) => (a.page.url < b.page.url ? -1 : a.page.url > b.page.url ? 1 : 0));
 	return {
 		pages: order.map((item) => item.page),
 		samples: order.map((item) => item.sample),
@@ -233,7 +233,7 @@ async function extractRedirects(docnames: Record<Lang, Set<string>>): Promise<Re
 		const names = entries
 			.filter((entry) => entry.isFile() && entry.name.endsWith('.html'))
 			.map((entry) => entry.name)
-			.sort();
+			.toSorted();
 		for (const name of names) {
 			const sourceFile = `${lang}/${name}`;
 			const html = await Bun.file(`${directory}/${name}`).text();
@@ -254,6 +254,25 @@ async function findTutorialHtml(lang: Lang, pages: PageFact[]): Promise<string> 
 		}
 	}
 	throw new Error(`${lang}: no macro tutorial page with a next/previous block`);
+}
+
+function logCaptureSummary(
+	pages: Record<Lang, PageFact[]>,
+	redirects: RedirectFact[],
+	sitemaps: FixtureData['sitemaps'],
+): void {
+	const totalPages = LANGS.reduce((sum, lang) => sum + pages[lang].length, 0);
+	const pageCounts = LANGS.map((lang) => `${lang} ${format(pages[lang].length)}`).join(', ');
+	console.log(`baseline: pages ${format(totalPages)} (${pageCounts})`);
+	console.log(
+		`baseline: orphans ${format(LANGS.reduce((sum, lang) => sum + pages[lang].filter((page) => page.orphan).length, 0))}`,
+	);
+	const redirectCounts = LANGS.map(
+		(lang) => `${lang} ${format(redirects.filter((redirect) => redirect.lang === lang).length)}`,
+	).join(', ');
+	const external = redirects.filter((redirect) => redirect.external).length;
+	console.log(`baseline: redirects ${format(redirects.length)} (${redirectCounts}), ${external} external`);
+	console.log(`baseline: sitemaps ${LANGS.map((lang) => format(sitemaps[lang].urls.length)).join(' / ')}`);
 }
 
 async function capture(): Promise<void> {
@@ -295,18 +314,7 @@ async function capture(): Promise<void> {
 	const redirects = await extractRedirects(docnames);
 	const root: RootFact = await extractRoot(ROOT);
 
-	const totalPages = LANGS.reduce((sum, lang) => sum + pages[lang].length, 0);
-	const pageCounts = LANGS.map((lang) => `${lang} ${format(pages[lang].length)}`).join(', ');
-	console.log(`baseline: pages ${format(totalPages)} (${pageCounts})`);
-	console.log(
-		`baseline: orphans ${format(LANGS.reduce((sum, lang) => sum + pages[lang].filter((page) => page.orphan).length, 0))}`,
-	);
-	const redirectCounts = LANGS.map(
-		(lang) => `${lang} ${format(redirects.filter((redirect) => redirect.lang === lang).length)}`,
-	).join(', ');
-	const external = redirects.filter((redirect) => redirect.external).length;
-	console.log(`baseline: redirects ${format(redirects.length)} (${redirectCounts}), ${external} external`);
-	console.log(`baseline: sitemaps ${LANGS.map((lang) => format(sitemaps[lang].urls.length)).join(' / ')}`);
+	logCaptureSummary(pages, redirects, sitemaps);
 
 	const data: FixtureData = {
 		freeze,
