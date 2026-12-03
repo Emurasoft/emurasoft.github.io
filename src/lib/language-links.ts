@@ -1,6 +1,10 @@
-import { servedHref } from './help-url';
+import { RESERVED_ROUTES, servedHref } from './help-url';
 import { LANGS, type Lang } from './langs';
 import { getSiteDataSync } from './site';
+
+function isReserved(docname: string): boolean {
+	return RESERVED_ROUTES.some((route) => route === docname);
+}
 
 export interface LanguageLink {
 	lang: Lang;
@@ -9,6 +13,9 @@ export interface LanguageLink {
 
 /** The same page in every language, falling back to that language's home. */
 export function languageLinks(docname: string): LanguageLink[] {
+	if (isReserved(docname)) {
+		return LANGS.map((lang) => ({ lang, href: servedHref(lang, docname) }));
+	}
 	const links: LanguageLink[] = [];
 	for (const lang of LANGS) {
 		const site = getSiteDataSync(lang);

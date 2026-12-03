@@ -21,9 +21,21 @@ interface Props {
 	docname: string;
 	headings: PageHeading[];
 	showSearch?: boolean;
+	canonical?: string;
+	noindex?: boolean;
+	showLastUpdated?: boolean;
 }
 
-const { lang, title, docname, headings, showSearch = true } = Astro.props;
+const {
+	lang,
+	title,
+	docname,
+	headings,
+	showSearch = true,
+	canonical,
+	noindex = false,
+	showLastUpdated = true,
+} = Astro.props;
 const links = languageLinks(docname);
 const site = getSiteDataSync(lang);
 const state = sidebarState(site.nav, docname);
@@ -46,9 +58,15 @@ const showToc = headings.length > 1;
 			name="description"
 			content={`${title} — ${TITLE_SUFFIX[lang]}`}
 		/>
+		{noindex && (
+			<meta
+				name="robots"
+				content="noindex"
+			/>
+		)}
 		<link
 			rel="canonical"
-			href={canonicalUrl(lang, docname)}
+			href={canonical ?? canonicalUrl(lang, docname)}
 		/>
 		<link
 			rel="icon"
@@ -117,6 +135,7 @@ const showToc = headings.length > 1;
 		<Footer
 			lang={lang}
 			docname={docname}
+			showLastUpdated={showLastUpdated}
 		/>
 		<div style="padding-bottom: 50px"></div>
 		<script>

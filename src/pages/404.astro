@@ -1,11 +1,16 @@
 ---
-import MinimalLayout from '../layouts/MinimalLayout.astro';
+import HelpLayout from '../layouts/HelpLayout.astro';
+import { HELP_ORIGIN } from '../lib/help-url';
 ---
 
-<MinimalLayout
+<HelpLayout
 	lang="en"
 	title="404 page not found"
+	docname="404"
+	headings={[]}
+	canonical={`${HELP_ORIGIN}/404`}
+	noindex
+	showLastUpdated={false}
 >
 	<h1>404 page not found</h1>
-	<p>The page you are looking for is not here.</p>
-</MinimalLayout>
+</HelpLayout>

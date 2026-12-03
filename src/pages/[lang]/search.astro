@@ -1,0 +1,31 @@
+---
+import { SEARCH_PAGE_TITLE, SEARCH_UNAVAILABLE } from '../../i18n/ui';
+import HelpLayout from '../../layouts/HelpLayout.astro';
+import { BUILD_LANGS, isBuildLang } from '../../lib/langs';
+
+interface StaticPath {
+	params: { lang: string };
+}
+
+export function getStaticPaths(): StaticPath[] {
+	return BUILD_LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params;
+if (!isBuildLang(lang)) {
+	throw new Error(`Unknown build language: ${lang}`);
+}
+---
+
+<HelpLayout
+	lang={lang}
+	title={SEARCH_PAGE_TITLE[lang]}
+	docname="search"
+	headings={[]}
+	showSearch={false}
+	noindex
+	showLastUpdated={false}
+>
+	<h1 id="search-documentation">{SEARCH_PAGE_TITLE[lang]}</h1>
+	<p>{SEARCH_UNAVAILABLE[lang]}</p>
+</HelpLayout>

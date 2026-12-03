@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'bun:test';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { footerText } from './footer';
+import { copyrightText, footerText } from './footer';
 import { LANGS, type Lang } from './langs';
 
 interface LocalizedFooter {
@@ -49,5 +49,28 @@ describe('footerText', () => {
 
 	test('throws when the page has no lastmod date', () => {
 		expect(() => footerText('en', 'no/such/page', NOW)).toThrow('Missing lastmod date for en/no/such/page');
+	});
+
+	test('reads the date prefix from a full timestamp', () => {
+		expect(footerText('en', 'about/index', NOW)).toBe('© Copyright 2026 Emurasoft. Last updated on Oct 06, 2026.');
+	});
+});
+
+describe('copyrightText', () => {
+	test('matches the baseline copyright for every language', () => {
+		const expected: Record<Lang, string> = {
+			en: '© Copyright 2026 Emurasoft.',
+			ja: '© 著作権 2026 Emurasoft.',
+			ko: '© 저작권 2026 Emurasoft.',
+			'zh-cn': '© 版权所有 2026 Emurasoft.',
+			'zh-tw': '© 版權所有 2026 Emurasoft.',
+		};
+		for (const lang of LANGS) {
+			expect(copyrightText(lang, NOW)).toBe(expected[lang]);
+		}
+	});
+
+	test('uses the UTC year', () => {
+		expect(copyrightText('en', new Date('2027-01-01T00:00:00Z'))).toBe('© Copyright 2027 Emurasoft.');
 	});
 });

@@ -1,3 +1,7 @@
+---
+import { DEFAULT_ROOT_REDIRECT, ROOT_REDIRECTS } from '../lib/root-redirect';
+---
+
 <!doctype html>
 <html lang="en">
 	<head>
@@ -7,9 +11,24 @@
 			content="width=device-width, initial-scale=1"
 		/>
 		<title>EmEditor Help</title>
+		<noscript>
+			<meta
+				http-equiv="refresh"
+				content={`0;url=${DEFAULT_ROOT_REDIRECT}`}
+			/>
+		</noscript>
+		<script
+			is:inline
+			define:vars={{ redirects: ROOT_REDIRECTS, fallback: DEFAULT_ROOT_REDIRECT }}
+		>
+			window.location.replace(redirects[window.navigator.language] ?? fallback);
+		</script>
 	</head>
 	<body>
-		<h1>EmEditor Help</h1>
-		<p>This page is a build placeholder. The Help site arrives in a later step.</p>
+		<noscript>
+			<p>
+				<a href={DEFAULT_ROOT_REDIRECT}>Continue to EmEditor Help</a>
+			</p>
+		</noscript>
 	</body>
 </html>

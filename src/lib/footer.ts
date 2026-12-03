@@ -11,6 +11,14 @@ const FOOTER_TEMPLATES: Record<Lang, string> = {
 	'zh-tw': '© 版權所有 {year} Emurasoft. 最後更新於 {date}。',
 };
 
+const COPYRIGHT_TEMPLATES: Record<Lang, string> = {
+	en: '© Copyright {year} Emurasoft.',
+	ja: '© 著作権 {year} Emurasoft.',
+	ko: '© 저작권 {year} Emurasoft.',
+	'zh-cn': '© 版权所有 {year} Emurasoft.',
+	'zh-tw': '© 版權所有 {year} Emurasoft.',
+};
+
 const ENGLISH_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 /** The footer text with the build year and the page's baseline last-updated date. */
@@ -19,10 +27,15 @@ export function footerText(lang: Lang, docname: string, now = new Date()): strin
 	if (!Object.hasOwn(dates, docname)) {
 		throw new Error(`Missing lastmod date for ${lang}/${docname}`);
 	}
-	const date = dates[docname];
+	const date = dates[docname].slice(0, 10);
 	return FOOTER_TEMPLATES[lang]
 		.replaceAll('{year}', String(now.getUTCFullYear()))
 		.replaceAll('{date}', formatDate(lang, date));
+}
+
+/** The copyright line for generated pages that have no last-updated date. */
+export function copyrightText(lang: Lang, now = new Date()): string {
+	return COPYRIGHT_TEMPLATES[lang].replaceAll('{year}', String(now.getUTCFullYear()));
 }
 
 function formatDate(lang: Lang, date: string): string {

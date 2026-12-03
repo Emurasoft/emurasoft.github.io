@@ -1,6 +1,7 @@
 import { satteri } from '@astrojs/markdown-satteri';
 import { defineConfig } from 'astro/config';
 import { outputShapeIntegration } from './src/integrations/output-shape';
+import { sitemapIntegration } from './src/integrations/sitemap';
 import { HELP_MARKDOWN_FEATURES, helpHastPlugins, helpMdastPlugins } from './src/lib/markdown/plugins';
 
 // https://astro.build/config
@@ -35,5 +36,5 @@ export default defineConfig({
 	},
 	// `file` format writes `en.html` and `en/cmd.html`; the integration moves
 	// those to the `index.html` paths the Help URLs use.
-	integrations: [outputShapeIntegration()],
+	integrations: [outputShapeIntegration(), sitemapIntegration()],
 });

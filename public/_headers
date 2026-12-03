@@ -25,19 +25,8 @@
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
 
-# Scripts that also carry a ?v=<content hash> in the URL.
-/*/_static/doctools.js
-  ! Cache-Control
-  Cache-Control: public, max-age=31536000, immutable
-
-/*/_static/documentation_options.js
-  ! Cache-Control
-  Cache-Control: public, max-age=31536000, immutable
-
-/*/_static/sphinx_highlight.js
-  ! Cache-Control
-  Cache-Control: public, max-age=31536000, immutable
-
-/*/_static/translations.js
+# Astro hashes the filenames under /_astro/, so the URL changes whenever a
+# file changes. A one-year immutable cache is safe.
+/_astro/*
   ! Cache-Control
   Cache-Control: public, max-age=31536000, immutable
