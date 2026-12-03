@@ -14,8 +14,8 @@ document.addEventListener('DOMContentLoaded', initHelp);
 
 export function initHelp(): void {
 	setupThemeToggle();
-	setupSidebarToggle();
-	setupRightSidebarToggle();
+	setupPanelToggle('sidebar', 'show_sidebar', 'toggle_sidebar');
+	setupPanelToggle('right_sidebar', 'show_right_sidebar', 'toggle_right_sidebar');
 	scrollToCurrent();
 	hideEmptyTableHeaders();
 	openExternalLinksInNewTabs();
@@ -62,14 +62,15 @@ function applyThemeLabel(toggle: HTMLElement, mode: ThemeMode): void {
 	toggle.setAttribute('aria-label', label);
 }
 
-function setupSidebarToggle(): void {
-	const sidebar = document.getElementById('sidebar');
-	const hideButton = document.getElementById('toggle_sidebar');
-	const showButton = document.getElementById('show_sidebar');
-	if (sidebar === null) {
+function setupPanelToggle(panelId: string, showId: string, hideId: string): void {
+	const element = document.getElementById(panelId);
+	if (element === null) {
 		return;
 	}
-	const panel = sidebar;
+	// Bind the narrowed element so the hoisted helper keeps the non-null type.
+	const panel = element;
+	const showButton = document.getElementById(showId);
+	const hideButton = document.getElementById(hideId);
 	// The stylesheet decides the state at load: closed below the site
 	// breakpoint, open above it. Pinning that result as an inline style keeps
 	// later window resizes from changing it, so only a click can toggle it.
@@ -93,27 +94,6 @@ function setupSidebarToggle(): void {
 		}
 	});
 	apply();
-}
-
-function setupRightSidebarToggle(): void {
-	const sidebar = document.getElementById('right_sidebar');
-	if (sidebar === null) {
-		return;
-	}
-	for (const link of document.querySelectorAll<HTMLAnchorElement>('a.toggle_right_sidebar')) {
-		link.addEventListener('click', (event) => {
-			event.preventDefault();
-			toggleDisplay(sidebar);
-		});
-	}
-}
-
-function toggleDisplay(element: HTMLElement): void {
-	if (window.getComputedStyle(element).display === 'none') {
-		element.style.display = 'block';
-	} else {
-		element.style.display = 'none';
-	}
 }
 
 function scrollToCurrent(): void {

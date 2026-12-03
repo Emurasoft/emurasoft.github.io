@@ -179,19 +179,114 @@ test('resizing the window does not change the sidebar state', async ({ page }) =
 });
 
 test('the page contents toggle hides and shows the panel', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.goto('/en/cmd/csv/align_center');
 	const panel = page.locator('#right_sidebar');
-	const visible = await panel.isVisible();
-	let control = page.locator('#show_right_sidebar a.toggle_right_sidebar');
-	if (visible) {
-		control = page.locator('#right_sidebar a.toggle_right_sidebar');
+	const showButton = page.locator('#show_right_sidebar');
+
+	await expect(panel).toBeVisible();
+	await expect(showButton).toBeHidden();
+
+	await page.locator('#toggle_right_sidebar').click();
+	await expect(panel).toBeHidden();
+	await expect(showButton).toBeVisible();
+
+	await showButton.click();
+	await expect(panel).toBeVisible();
+	await expect(showButton).toBeHidden();
+});
+
+test('the page contents panel starts closed on mobile and open on desktop', async ({ page }) => {
+	const panel = page.locator('#right_sidebar');
+	const showButton = page.locator('#show_right_sidebar');
+
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.goto('/en/cmd/csv/align_center');
+	await expect(panel).toBeHidden();
+	await expect(showButton).toBeVisible();
+	await expect(panel).toHaveCSS('position', 'fixed');
+
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.reload();
+	await expect(panel).toBeVisible();
+	await expect(showButton).toBeHidden();
+	await expect(panel).toHaveCSS('position', 'fixed');
+	await expect(panel).toHaveCSS('width', '240px');
+});
+
+test('the page contents hide button sits where the show button sits', async ({ page }) => {
+	const showButton = page.locator('#show_right_sidebar');
+	const hideButton = page.locator('#toggle_right_sidebar');
+
+	for (const viewport of [MOBILE_VIEWPORT, DESKTOP_VIEWPORT]) {
+		await page.setViewportSize(viewport);
+		await page.goto('/en/cmd/csv/align_center');
+		if (await page.locator('#right_sidebar').isVisible()) {
+			await hideButton.click();
+		}
+
+		const showBox = await showButton.boundingBox();
+		if (showBox === null) {
+			throw new Error('Expected the page contents show button bounding box');
+		}
+		await showButton.click();
+		const hideBox = await hideButton.boundingBox();
+		if (hideBox === null) {
+			throw new Error('Expected the page contents hide button bounding box');
+		}
+
+		expect(Math.abs(hideBox.x - showBox.x)).toBeLessThanOrEqual(1);
+		expect(Math.abs(hideBox.y - showBox.y)).toBeLessThanOrEqual(1);
+		expect(Math.abs(hideBox.width - showBox.width)).toBeLessThanOrEqual(1);
+		expect(Math.abs(hideBox.height - showBox.height)).toBeLessThanOrEqual(1);
 	}
-	await control.click();
-	if (visible) {
-		await expect(panel).toBeHidden();
-	} else {
-		await expect(panel).toBeVisible();
-	}
+});
+
+test('resizing the window does not change the page contents state', async ({ page }) => {
+	const panel = page.locator('#right_sidebar');
+	const showButton = page.locator('#show_right_sidebar');
+
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.goto('/en/cmd/csv/align_center');
+	await expect(panel).toBeHidden();
+
+	// Closed on mobile stays closed when widened.
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await expect(panel).toBeHidden();
+	await expect(showButton).toBeVisible();
+
+	// Opened stays open across the breakpoint.
+	await showButton.click();
+	await expect(panel).toBeVisible();
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await expect(panel).toBeVisible();
+	await expect(showButton).toBeHidden();
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await expect(panel).toBeVisible();
+});
+
+test('the navigation and page contents panels can both be open', async ({ page }) => {
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.goto('/en/cmd/csv/align_center');
+
+	await page.locator('#show_sidebar').click();
+	await page.locator('#show_right_sidebar').click();
+
+	await expect(page.locator('#sidebar')).toBeVisible();
+	await expect(page.locator('#right_sidebar')).toBeVisible();
+});
+
+test('the page contents controls are labeled buttons', async ({ page }) => {
+	await page.goto('/en/cmd/csv/align_center');
+	const showButton = page.locator('#show_right_sidebar');
+	const hideButton = page.locator('#toggle_right_sidebar');
+
+	await expect(showButton).toHaveRole('button');
+	await expect(showButton).toHaveAttribute('aria-controls', 'right_sidebar');
+	await expect(showButton).toHaveAttribute('aria-label', 'Show page contents');
+	await expect(hideButton).toHaveRole('button');
+	await expect(hideButton).toHaveAttribute('aria-controls', 'right_sidebar');
+	await expect(hideButton).toHaveAttribute('aria-label', 'Hide page contents');
 });
 
 test('a macro page shows localized previous and next links', async ({ page }) => {
