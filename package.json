@@ -11,7 +11,8 @@
 		"check": "astro sync && tsc --noEmit",
 		"lint": "oxlint --format=github && oxfmt --check",
 		"lint:fix": "oxlint --fix && oxfmt",
-		"test": "bun test",
+		"test": "bun test --path-ignore-patterns=\"tests/e2e/**\"",
+		"test:e2e": "bun run build && playwright test",
 		"check:output": "bun run scripts/check-output.ts",
 		"check:served-urls": "bun run scripts/check-served-urls.ts dist/web",
 		"check:links": "bun run scripts/check-links.ts dist/web",
@@ -27,13 +28,13 @@
 		"satteri": "^0.11.7"
 	},
 	"devDependencies": {
+		"@playwright/test": "^1.65.1",
 		"@types/bun": "^1.4.5",
 		"fast-xml-parser": "^5.3.2",
 		"node-html-parser": "^7.0.1",
 		"oxfmt": "^0.81.0",
 		"oxlint": "^1.96.0",
 		"oxlint-tsgolint": "^7.0.2009",
-		"playwright": "^1.65.1",
 		"typescript": "^7.0.2",
 		"wrangler": "^4.169.1"
 	},
