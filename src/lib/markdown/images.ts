@@ -1,11 +1,13 @@
 import { defineMdastPlugin } from 'satteri';
 import { isExternalHref } from '../help-url';
-import type { Lang } from '../langs';
+import { isBuildLang, type Lang } from '../langs';
 import { helpPageInfo, imageFileExists, loadAllowlist } from './context';
 
 /**
  * Rewrite a Markdown image source to the served `_images` URL. Images that
- * are missing from `public/<lang>/_images` fail unless allowlisted.
+ * are missing from `public/<lang>/_images` fail unless allowlisted. Languages
+ * this build does not render are lenient: they still rewrite to the served
+ * URL, so Astro never emits an import for a path that may not exist.
  */
 export function rewriteImageUrl(
 	src: string,
@@ -13,6 +15,7 @@ export function rewriteImageUrl(
 	docname: string,
 	allowlist: ReadonlySet<string>,
 	imageExists: (basename: string) => boolean,
+	strict = true,
 ): string {
 	const trimmed = src.trim();
 	if (trimmed === '' || trimmed.startsWith('/') || trimmed.startsWith('#') || isExternalHref(trimmed)) {
@@ -21,6 +24,9 @@ export function rewriteImageUrl(
 	const { path, suffix } = splitSuffix(trimmed);
 	const basename = basenameOf(path);
 	if (basename !== '' && imageExists(basename)) {
+		return `/${lang}/_images/${basename}${suffix}`;
+	}
+	if (!strict && basename !== '') {
 		return `/${lang}/_images/${basename}${suffix}`;
 	}
 	if (allowlist.has(src) || allowlist.has(trimmed)) {
@@ -41,8 +47,14 @@ export const helpImagesPlugin = defineMdastPlugin({
 			return;
 		}
 		const allowlist = loadAllowlist();
-		const rewritten = rewriteImageUrl(node.url, page.lang, page.docname, allowlist, (basename) =>
-			imageFileExists(page.lang, basename),
+		const strict = isBuildLang(page.lang);
+		const rewritten = rewriteImageUrl(
+			node.url,
+			page.lang,
+			page.docname,
+			allowlist,
+			(basename) => imageFileExists(page.lang, basename),
+			strict,
 		);
 		if (rewritten !== node.url) {
 			ctx.setField(node, 'url', rewritten);

@@ -1,8 +1,15 @@
 import { describe, expect, test } from 'bun:test';
 import { rewriteImageUrl } from './images';
 
-function rewrite(src: string, options: { allowlist?: Set<string>; exists?: boolean } = {}): string {
-	return rewriteImageUrl(src, 'en', 'guide/page', options.allowlist ?? new Set<string>(), () => options.exists ?? true);
+function rewrite(src: string, options: { allowlist?: Set<string>; exists?: boolean; strict?: boolean } = {}): string {
+	return rewriteImageUrl(
+		src,
+		'en',
+		'guide/page',
+		options.allowlist ?? new Set<string>(),
+		() => options.exists ?? true,
+		options.strict ?? true,
+	);
 }
 
 describe('rewriteImageUrl', () => {
@@ -32,5 +39,9 @@ describe('rewriteImageUrl', () => {
 				allowlist: new Set(['../../images/missing.png']),
 			}),
 		).toBe('../../images/missing.png');
+	});
+
+	test('rewrites a missing image anyway when not strict', () => {
+		expect(rewrite('../../images/missing.png', { exists: false, strict: false })).toBe('/en/_images/missing.png');
 	});
 });

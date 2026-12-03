@@ -1,10 +1,13 @@
 ---
+import { getEntry, render } from 'astro:content';
 import MinimalLayout from '../../layouts/MinimalLayout.astro';
 import { BUILD_LANGS, isBuildLang } from '../../lib/langs';
+import { validateHelpPage } from '../../lib/markdown/render';
 import { getSiteData } from '../../lib/site';
 
 interface Props {
 	title: string;
+	docname: string;
 }
 
 interface StaticPath {
@@ -20,21 +23,28 @@ export async function getStaticPaths(): Promise<StaticPath[]> {
 		if (home === undefined) {
 			throw new Error(`Help language ${lang} has no home page`);
 		}
-		paths.push({ params: { lang }, props: { title: home.title } });
+		paths.push({ params: { lang }, props: { title: home.title, docname: 'index' } });
 	}
 	return paths;
 }
 
 const { lang } = Astro.params;
-const { title } = Astro.props;
+const { title, docname } = Astro.props;
 if (!isBuildLang(lang)) {
 	throw new Error(`Unknown build language: ${lang}`);
 }
+
+const entry = await getEntry('help', `${lang}/${docname}`);
+if (entry === undefined) {
+	throw new Error(`Missing Help entry: ${lang}/${docname}`);
+}
+await validateHelpPage(entry.filePath);
+const { Content } = await render(entry);
 ---
 
 <MinimalLayout
 	lang={lang}
 	title={title}
 >
-	<p>This page is a build placeholder. The Help content arrives in a later step.</p>
+	<Content />
 </MinimalLayout>
