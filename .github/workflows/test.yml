@@ -6,32 +6,38 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  stripper:
-    name: Stripper tests
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
+  astro:
+    name: Astro
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
       - name: Check out repository
         uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v6
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
         with:
-          python-version: '3.15'
-      - name: Run stripper unit tests
-        run: python test_strip_unused_markup.py
-  urls:
-    name: URL tests
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@v6
+          bun-version: 1.4.4
+      - name: Cache Bun packages
+        uses: actions/cache@v6
         with:
-          persist-credentials: false
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.15'
-      - name: Run URL unit tests
-        run: python test_help_urls.py
+          path: ~/.bun/install/cache
+          key: ${{ runner.os }}-bun-${{ hashFiles('bun.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-bun-
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+      - name: Lint
+        run: bun run lint
+      - name: Typecheck
+        run: bun run check
+      - name: Build
+        run: bun run build
+      - name: Check build output
+        run: test -f dist/web/index.html

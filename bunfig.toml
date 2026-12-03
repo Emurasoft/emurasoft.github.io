@@ -1,0 +1,3 @@
+[install]
+# Refuse package versions published less than 2 days ago
+minimumReleaseAge = 172800

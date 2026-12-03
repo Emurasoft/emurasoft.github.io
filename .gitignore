@@ -2,5 +2,8 @@
 /node_modules
 /_build
 /help_pages
+/dist
+/.astro
+/.wrangler
 /.vs
 __pycache__/

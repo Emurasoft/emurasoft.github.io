@@ -69,10 +69,6 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.15'
-      - name: Test helper scripts
-        run: |
-          python test_strip_unused_markup.py
-          python test_help_urls.py
       - uses: actions/download-artifact@v6
         with:
           pattern: served-*
