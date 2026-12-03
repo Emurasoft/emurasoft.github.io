@@ -79,7 +79,7 @@ function setupPanelToggle(panelId: string, showId: string, hideId: string): void
 		panel.style.display = open ? 'block' : 'none';
 		if (showButton !== null) {
 			showButton.hidden = open;
-			showButton.setAttribute('aria-expanded', String(!open));
+			showButton.setAttribute('aria-expanded', String(open));
 		}
 		if (hideButton !== null) {
 			hideButton.setAttribute('aria-expanded', String(open));
