@@ -19,8 +19,14 @@ export interface ParsedToctrees {
 	hasLeadingBlock: boolean;
 }
 
-interface ToctreeBody {
-	block: Omit<ToctreeBlock, 'beforeFirstHeading'>;
+export interface ToctreeBody {
+	hidden: boolean;
+	maxDepth: number | null;
+	entries: ToctreeEntry[];
+}
+
+interface ToctreeRead {
+	block: ToctreeBody;
 	next: number;
 }
 
@@ -77,7 +83,14 @@ export function resolveToctreeTarget(fromDocname: string, target: string): strin
 	return `${resolved}/index`;
 }
 
-function readToctree(lines: readonly string[], start: number, marker: string, sourcePath: string): ToctreeBody {
+/** Parse the body of a `{toctree}` directive found outside a Markdown fence. */
+export function parseToctreeBody(value: string, sourcePath = 'Help page'): ToctreeBody {
+	const lines = value.split(/\r?\n/);
+	lines.push('```');
+	return readToctree(lines, 0, '`', sourcePath).block;
+}
+
+function readToctree(lines: readonly string[], start: number, marker: string, sourcePath: string): ToctreeRead {
 	let hidden = false;
 	let maxDepth: number | null = null;
 	const entries: ToctreeEntry[] = [];

@@ -1,0 +1,387 @@
+import { hastToHtml, type HastNode } from 'satteri';
+import { assignHeadingIdsWithTargets } from '../headings';
+import { resolveHelpLink } from '../links';
+import { buildChildren, nodeForEntry, type NavNode } from '../nav';
+import { parseToctreeBody } from '../toctree';
+import type { HelpTransformContext } from './context';
+import { rewriteImageUrl } from './images';
+
+export interface HelpHastNode {
+	type: string;
+	tagName?: string;
+	properties?: Record<string, unknown>;
+	children?: HelpHastNode[];
+	value?: string;
+	position?: {
+		start: { line: number };
+		end: { line: number };
+	};
+}
+
+export interface HelpHastTree {
+	type: 'root';
+	children: HelpHastNode[];
+}
+
+const SUBSTITUTION = /\{\{([A-Za-z0-9_-]+)\}\}/g;
+const TARGET = /^\(([^()]+)\)=$/;
+const DIRECTIVE_CLASS = /^language-\{(.+)\}$/;
+const HEADING_TAG = /^h[1-6]$/;
+
+/**
+ * Turn a cloned hast tree into the final page HTML: substitutions, links,
+ * images, directives and toctrees, then heading IDs and explicit targets.
+ */
+export function transformHelpTree(tree: HelpHastTree, context: HelpTransformContext): string {
+	applySubstitutions(tree, context);
+	resolveLinks(tree, context);
+	rewriteImages(tree, context);
+	renderDirectives(tree, context);
+	assignHeadingIds(tree);
+	return hastToHtml(tree as unknown as HastNode);
+}
+
+function applySubstitutions(parent: HelpHastNode, context: HelpTransformContext): void {
+	const children = parent.children ?? [];
+	const out: HelpHastNode[] = [];
+	for (const child of children) {
+		if (child.type === 'text') {
+			out.push(...substituteText(child, context));
+			continue;
+		}
+		if (child.type === 'element' && (child.tagName === 'pre' || child.tagName === 'code')) {
+			out.push(child);
+			continue;
+		}
+		if (child.children !== undefined) {
+			applySubstitutions(child, context);
+		}
+		out.push(child);
+	}
+	parent.children = out;
+}
+
+function substituteText(node: HelpHastNode, context: HelpTransformContext): HelpHastNode[] {
+	const value = node.value ?? '';
+	const out: HelpHastNode[] = [];
+	let last = 0;
+	for (const match of value.matchAll(SUBSTITUTION)) {
+		const index = match.index;
+		if (index > last) {
+			out.push({ type: 'text', value: value.slice(last, index) });
+		}
+		out.push(substitutionNode(match[1], context));
+		last = index + match[0].length;
+	}
+	if (out.length === 0) {
+		return [node];
+	}
+	if (last < value.length) {
+		out.push({ type: 'text', value: value.slice(last) });
+	}
+	return out;
+}
+
+function substitutionNode(name: string, context: HelpTransformContext): HelpHastNode {
+	if (name === 'version') {
+		return { type: 'text', value: context.version };
+	}
+	if (name === 'pro') {
+		return supElement(context.labels.pro.title, context.labels.pro.label);
+	}
+	if (name === 'profree') {
+		return supElement(context.labels.profree.title, context.labels.profree.label);
+	}
+	throw new Error(`Unknown substitution "{{${name}}}" in ${context.page.sourcePath}`);
+}
+
+function supElement(title: string, label: string): HelpHastNode {
+	return {
+		type: 'element',
+		tagName: 'sup',
+		properties: { title, style: 'cursor: help;' },
+		children: [{ type: 'text', value: label }],
+	};
+}
+
+function resolveLinks(parent: HelpHastNode, context: HelpTransformContext): void {
+	for (const child of parent.children ?? []) {
+		if (child.type !== 'element') {
+			continue;
+		}
+		if (child.tagName === 'a') {
+			const href = child.properties?.href;
+			if (typeof href === 'string') {
+				const resolved = resolveHelpLink(
+					context.page.docname,
+					href,
+					context.page.lang,
+					context.index,
+					context.allowlist,
+				);
+				if (resolved !== href) {
+					child.properties = { ...child.properties, href: resolved };
+				}
+			}
+		}
+		resolveLinks(child, context);
+	}
+}
+
+function rewriteImages(parent: HelpHastNode, context: HelpTransformContext): void {
+	for (const child of parent.children ?? []) {
+		if (child.type !== 'element') {
+			continue;
+		}
+		if (child.tagName === 'img') {
+			const src = child.properties?.src;
+			if (typeof src === 'string') {
+				const rewritten = rewriteImageUrl(
+					src,
+					context.page.lang,
+					context.page.docname,
+					context.allowlist,
+					context.imageExists,
+				);
+				if (rewritten !== src) {
+					child.properties = { ...child.properties, src: rewritten };
+				}
+			}
+		}
+		rewriteImages(child, context);
+	}
+}
+
+function renderDirectives(parent: HelpHastNode, context: HelpTransformContext): void {
+	const out: HelpHastNode[] = [];
+	for (const child of parent.children ?? []) {
+		if (child.type === 'element' && child.tagName === 'pre') {
+			const name = directiveName(child);
+			if (name !== null) {
+				if (name === 'toctree') {
+					out.push({ type: 'raw', value: renderToctree(nodeText(child), context) });
+					continue;
+				}
+				if (name === 'include') {
+					throw new Error(`Unsupported nested {include} directive in ${context.page.sourcePath}`);
+				}
+				throw new Error(`Unsupported directive "{${name}}" in ${context.page.sourcePath}`);
+			}
+		}
+		if (child.type === 'element') {
+			renderDirectives(child, context);
+		}
+		out.push(child);
+	}
+	parent.children = out;
+}
+
+function directiveName(pre: HelpHastNode): string | null {
+	const code = (pre.children ?? []).find((child) => child.type === 'element' && child.tagName === 'code');
+	if (code === undefined) {
+		return null;
+	}
+	const className = code.properties?.className;
+	const names = classNames(className);
+	for (const name of names) {
+		const match = DIRECTIVE_CLASS.exec(name);
+		if (match !== null) {
+			return match[1];
+		}
+	}
+	return null;
+}
+
+function classNames(value: unknown): string[] {
+	if (Array.isArray(value)) {
+		return value.filter((item): item is string => typeof item === 'string');
+	}
+	if (typeof value === 'string') {
+		return value.split(/\s+/);
+	}
+	return [];
+}
+
+function renderToctree(body: string, context: HelpTransformContext): string {
+	const parsed = parseToctreeBody(body, context.page.sourcePath);
+	if (parsed.hidden) {
+		return '';
+	}
+	const nodes = parsed.entries.map((entry) =>
+		nodeForEntry(context.page.lang, context.index, context.page.docname, entry),
+	);
+	const visiting = new Set<string>([context.page.docname]);
+	return `<div class="toctree-wrapper compound">\n${renderNodes(nodes, 1, parsed.maxDepth, context, visiting)}\n</div>`;
+}
+
+function renderNodes(
+	nodes: readonly NavNode[],
+	depth: number,
+	maxDepth: number | null,
+	context: HelpTransformContext,
+	visiting: Set<string>,
+): string {
+	const lines = ['<ul>'];
+	for (const node of nodes) {
+		const reference = node.external ? 'external' : 'internal';
+		let line = `<li class="toctree-l${depth}"><a class="reference ${reference}" href="${escapeHtml(node.href)}">${escapeHtml(node.text)}</a>`;
+		if (!node.external && node.docname !== null && allowsChildren(depth, maxDepth) && !visiting.has(node.docname)) {
+			visiting.add(node.docname);
+			const children = buildChildren(context.page.lang, context.index, context.pages, node.docname);
+			if (children.length > 0) {
+				line += `\n${renderNodes(children, depth + 1, maxDepth, context, visiting)}`;
+			}
+			visiting.delete(node.docname);
+		}
+		line += '</li>';
+		lines.push(line);
+	}
+	lines.push('</ul>');
+	return lines.join('\n');
+}
+
+function allowsChildren(depth: number, maxDepth: number | null): boolean {
+	if (maxDepth === null || maxDepth === 0) {
+		return true;
+	}
+	return depth < maxDepth;
+}
+
+function assignHeadingIds(tree: HelpHastTree): void {
+	const records: HeadingRecord[] = [];
+	const attached = new Map<HelpHastNode, string>();
+	walkHeadings(tree, records, attached);
+	const assignments = assignHeadingIdsWithTargets(
+		records.map((record) => ({ text: record.text, target: record.target })),
+	);
+	for (let index = 0; index < records.length; index++) {
+		const record = records[index];
+		const assignment = assignments[index];
+		record.node.properties = { ...record.node.properties, id: assignment.id };
+		const spanIds: string[] = [];
+		if (assignment.spanId !== null) {
+			spanIds.push(assignment.spanId);
+		}
+		if (assignment.targetId !== null) {
+			spanIds.push(assignment.targetId);
+		}
+		if (spanIds.length === 0) {
+			continue;
+		}
+		const children = record.parent.children ?? [];
+		const position = children.indexOf(record.node);
+		if (position >= 0) {
+			children.splice(position, 0, ...spanIds.map((id) => spanElement(id)));
+		}
+	}
+}
+
+interface HeadingRecord {
+	node: HelpHastNode;
+	parent: HelpHastNode;
+	text: string;
+	target: string | null;
+}
+
+function walkHeadings(parent: HelpHastNode, records: HeadingRecord[], attached: Map<HelpHastNode, string>): void {
+	const children = parent.children ?? [];
+	const out: HelpHastNode[] = [];
+	for (let index = 0; index < children.length; index++) {
+		const child = children[index];
+		const target = targetName(child);
+		if (target !== null) {
+			const heading = nextHeading(children, index);
+			if (heading !== null && isAdjacent(child, heading)) {
+				attached.set(heading, target);
+				continue;
+			}
+			out.push(spanElement(target));
+			continue;
+		}
+		if (isHeading(child)) {
+			records.push({
+				node: child,
+				parent,
+				text: nodeText(child),
+				target: attached.get(child) ?? null,
+			});
+			out.push(child);
+			continue;
+		}
+		if (child.type === 'element' && child.tagName !== 'pre' && child.tagName !== 'code') {
+			walkHeadings(child, records, attached);
+		}
+		out.push(child);
+	}
+	parent.children = out;
+}
+
+function targetName(node: HelpHastNode): string | null {
+	if (node.type !== 'element' || node.tagName !== 'p') {
+		return null;
+	}
+	const match = TARGET.exec(nodeText(node).trim());
+	if (match === null) {
+		return null;
+	}
+	const name = match[1].trim();
+	if (name === '') {
+		return null;
+	}
+	return name;
+}
+
+function nextHeading(children: readonly HelpHastNode[], start: number): HelpHastNode | null {
+	for (let index = start + 1; index < children.length; index++) {
+		const child = children[index];
+		if (isHeading(child)) {
+			return child;
+		}
+		if (child.type === 'text' && (child.value ?? '').trim() === '') {
+			continue;
+		}
+		if (child.type === 'comment') {
+			continue;
+		}
+		if (child.type === 'raw' && (child.value ?? '').trim() === '') {
+			continue;
+		}
+		return null;
+	}
+	return null;
+}
+
+function isHeading(node: HelpHastNode): boolean {
+	return node.type === 'element' && HEADING_TAG.test(node.tagName ?? '');
+}
+
+function isAdjacent(target: HelpHastNode, heading: HelpHastNode): boolean {
+	const end = target.position?.end.line;
+	const start = heading.position?.start.line;
+	return end !== undefined && start !== undefined && end + 1 === start;
+}
+
+function spanElement(id: string): HelpHastNode {
+	return { type: 'element', tagName: 'span', properties: { id }, children: [] };
+}
+
+function nodeText(node: HelpHastNode): string {
+	if (node.type === 'text') {
+		return node.value ?? '';
+	}
+	if (node.type === 'raw') {
+		return (node.value ?? '').replaceAll(/<[^>]*>/g, '');
+	}
+	if (node.type !== 'element') {
+		return '';
+	}
+	if (node.tagName === 'img') {
+		const alt = node.properties?.alt;
+		return typeof alt === 'string' ? alt : '';
+	}
+	return (node.children ?? []).map(nodeText).join('');
+}
+
+function escapeHtml(value: string): string {
+	return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+}

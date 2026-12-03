@@ -3,7 +3,7 @@ import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { LANGS } from '../lib/langs';
-import { getSubstitutions, readVersion } from './substitutions';
+import { getSubstitutionLabels, getSubstitutions, readVersion } from './substitutions';
 
 describe('getSubstitutions', () => {
 	test('builds the wrappers for every language', () => {
@@ -18,6 +18,15 @@ describe('getSubstitutions', () => {
 	test('uses the English tooltips', () => {
 		const substitutions = getSubstitutions('en', { version: '1.0.0' });
 		expect(substitutions.pro).toBe('<sup title="EmEditor Professional only" style="cursor: help;">[P]</sup>');
+	});
+});
+
+describe('getSubstitutionLabels', () => {
+	test('exposes the tooltip and label for each substitution', () => {
+		expect(getSubstitutionLabels('en')).toEqual({
+			pro: { title: 'EmEditor Professional only', label: '[P]' },
+			profree: { title: 'EmEditor Professional and EmEditor Free', label: '[PF]' },
+		});
 	});
 });
 
