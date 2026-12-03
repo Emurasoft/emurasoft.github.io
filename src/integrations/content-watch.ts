@@ -11,7 +11,8 @@ const DEBOUNCE_MS = 100;
  * The site reads Help Markdown outside Vite's module graph, so Vite cannot
  * invalidate it. Watch the content roots with a handful of native directory
  * handles instead of one watcher per file, then clear the site cache and
- * reload the browser.
+ * reload the browser. Adding or deleting a file still needs a dev-server
+ * restart because Astro caches the route list; edits reload in place.
  */
 export function contentWatchIntegration(): AstroIntegration {
 	return {
