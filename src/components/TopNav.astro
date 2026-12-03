@@ -15,20 +15,28 @@ interface Props {
 const { lang, links, showSearch = true } = Astro.props;
 ---
 
-<div id="top_nav">
-	<nav>
-		<p id="toggle_sidebar">
+<div
+	id="top_nav"
+	class="fixed inset-x-0 top-0 z-[100] text-nav-ink"
+>
+	<nav class="box-border flex h-7.5 items-center bg-nav px-7.5">
+		<p
+			id="toggle_sidebar"
+			class="m-0 rotate-90 grow-0 p-0 tracking-[0.1rem]"
+		>
 			<a
 				href="#"
 				title="Toggle sidebar"
+				class="font-bold text-nav-ink"
 			>
 				|||
 			</a>
 		</p>
-		<h1>
+		<h1 class="m-0 grow pl-[0.8rem] text-[1.2rem] font-bold leading-none">
 			<a
 				href={`/${lang}/`}
 				title="Go to homepage"
+				class="text-nav-ink"
 			>
 				{TITLE_SUFFIX[lang]}
 			</a>
@@ -40,15 +48,21 @@ const { lang, links, showSearch = true } = Astro.props;
 		&nbsp;&nbsp;&nbsp;&nbsp;
 		<ThemeToggle />
 		{showSearch && (
-			<div class="searchbox_wrapper">
+			<div class="searchbox_wrapper max-site:hidden">
 				<div
 					id="searchbox"
 					role="search"
+					class="flex flex-row-reverse items-center"
 				>
-					<h3 id="searchlabel">{SEARCH_LABEL[lang]}</h3>
+					<h3
+						id="searchlabel"
+						class="hidden"
+					>
+						{SEARCH_LABEL[lang]}
+					</h3>
 					<div class="searchformwrapper">
 						<form
-							class="search"
+							class="search flex flex-row"
 							action={servedHref(lang, 'search')}
 							method="get"
 						>
@@ -61,8 +75,11 @@ const { lang, links, showSearch = true } = Astro.props;
 								autocapitalize="off"
 								spellcheck="false"
 								placeholder={SEARCH_PLACEHOLDER[lang]}
+								class="mr-[0.2rem] block grow box-border rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-nav-ink placeholder:text-black/60"
 							/>
-							<button>{SEARCH_BUTTON[lang]}</button>
+							<button class="grow-0 cursor-pointer rounded-[0.2rem] border-0 bg-button px-3 py-1.5 text-nav-ink">
+								{SEARCH_BUTTON[lang]}
+							</button>
 						</form>
 					</div>
 				</div>

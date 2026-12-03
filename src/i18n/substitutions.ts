@@ -96,5 +96,5 @@ function missingVersion(path: string, options: VersionOptions): string {
 }
 
 function wrapper(label: SubstitutionLabel): string {
-	return `<sup title="${label.title}" style="cursor: help;">${label.label}</sup>`;
+	return `<sup title="${label.title}" class="cursor-help">${label.label}</sup>`;
 }

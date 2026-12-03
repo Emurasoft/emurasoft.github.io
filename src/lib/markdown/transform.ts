@@ -108,7 +108,7 @@ function supElement(title: string, label: string): HelpHastNode {
 	return {
 		type: 'element',
 		tagName: 'sup',
-		properties: { title, style: 'cursor: help;' },
+		properties: { title, className: 'cursor-help' },
 		children: [{ type: 'text', value: label }],
 	};
 }

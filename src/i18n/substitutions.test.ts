@@ -10,14 +10,14 @@ describe('getSubstitutions', () => {
 		for (const lang of LANGS) {
 			const substitutions = getSubstitutions(lang, { version: '26.4.1' });
 			expect(substitutions.version).toBe('26.4.1');
-			expect(substitutions.pro).toContain('style="cursor: help;">[P]</sup>');
-			expect(substitutions.profree).toContain('style="cursor: help;">[PF]</sup>');
+			expect(substitutions.pro).toContain('class="cursor-help">[P]</sup>');
+			expect(substitutions.profree).toContain('class="cursor-help">[PF]</sup>');
 		}
 	});
 
 	test('uses the English tooltips', () => {
 		const substitutions = getSubstitutions('en', { version: '1.0.0' });
-		expect(substitutions.pro).toBe('<sup title="EmEditor Professional only" style="cursor: help;">[P]</sup>');
+		expect(substitutions.pro).toBe('<sup title="EmEditor Professional only" class="cursor-help">[P]</sup>');
 	});
 });
 

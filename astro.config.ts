@@ -1,3 +1,4 @@
+import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'astro/config';
 import { outputShapeIntegration } from './src/integrations/output-shape';
 import { redirectsIntegration } from './src/integrations/redirects';
@@ -24,6 +25,7 @@ export default defineConfig({
 		enabled: false,
 	},
 	vite: {
+		plugins: [tailwindcss()],
 		server: {
 			watch: {
 				// The dev server registers an fs watcher for every file under the

@@ -27,7 +27,6 @@ extensions = ['multiproject', 'git_dates', 'myst_parser', 'sphinx_sitemap',
               'served_html']
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', 'venv']
 html_static_path = ['_static']
-html_css_files = ['custom.css']
 templates_path = ['_templates']
 html_copy_source = False
 html_favicon = '_static/logo-square.svg'

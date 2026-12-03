@@ -11,8 +11,8 @@ function render(markdown: string, overrides: Partial<HelpTransformContext> = {})
 describe('substitutions', () => {
 	test('renders the pro and profree labels as superscripts', () => {
 		const html = render('Pro {{pro}} and free {{profree}}.\n');
-		expect(html).toContain('<sup title="EmEditor Professional only" style="cursor: help;">[P]</sup>');
-		expect(html).toContain('<sup title="EmEditor Professional and EmEditor Free" style="cursor: help;">[PF]</sup>');
+		expect(html).toContain('<sup title="EmEditor Professional only" class="cursor-help">[P]</sup>');
+		expect(html).toContain('<sup title="EmEditor Professional and EmEditor Free" class="cursor-help">[PF]</sup>');
 	});
 
 	test('inserts the version', () => {

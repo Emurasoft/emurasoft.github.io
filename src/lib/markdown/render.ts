@@ -6,7 +6,7 @@ import { HELP_MARKDOWN_FEATURES, helpMdastPlugins } from './plugins';
 import { transformHelpTree, type HelpHastTree, type HelpTransformResult } from './transform';
 
 /** Render a Help page with the site's Markdown pipeline and collect headings. */
-export async function renderHelpPage(source: string, fileURL: URL): Promise<HelpTransformResult> {
+export function renderHelpPage(source: string, fileURL: URL): HelpTransformResult {
 	const context = createHelpContext(fileURL);
 	if (context === null) {
 		throw new Error(`Help context is unavailable for ${fileURL.href}`);
@@ -32,8 +32,8 @@ function ensureTrailingNewline(html: string): string {
 }
 
 /** Render a Help page and return only its HTML. */
-export async function renderHelpMarkdown(source: string, fileURL: URL): Promise<string> {
-	const result = await renderHelpPage(source, fileURL);
+export function renderHelpMarkdown(source: string, fileURL: URL): string {
+	const result = renderHelpPage(source, fileURL);
 	return result.html;
 }
 
@@ -42,7 +42,7 @@ export async function renderHelpMarkdown(source: string, fileURL: URL): Promise<
  * invalid content fails the build and the page gets both its HTML and headings
  * from a single pass.
  */
-export async function renderHelpPageFile(filePath: string): Promise<HelpTransformResult> {
+export function renderHelpPageFile(filePath: string): HelpTransformResult {
 	const source = readFileSync(filePath, 'utf8');
 	return renderHelpPage(source, pathToFileURL(filePath));
 }

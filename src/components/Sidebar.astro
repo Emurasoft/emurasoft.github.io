@@ -33,26 +33,36 @@ function referenceKind(node: NavNode): string {
 ---
 
 <div
-	class="sphinxsidebar"
+	class="sphinxsidebar fixed inset-y-0 left-0 w-sidebar box-border border-r border-line bg-surface px-4 pb-4 pt-navbar max-site:hidden"
 	role="navigation"
 	aria-label="Main"
 >
-	<div class="sphinxsidebarwrapper">
-		<ul class:list={[{ current: section !== null }]}>
+	<div class="sphinxsidebarwrapper h-full overflow-y-auto">
+		<ul class:list={['list-none p-0', { current: section !== null }]}>
 			{nav.topLevel.map((node) => (
-				<li class:list={['toctree-l1', { current: isSectionCurrent(node) }]}>
+				<li class:list={['toctree-l1 text-[0.9rem] leading-[1.2]', { current: isSectionCurrent(node) }]}>
 					<a
-						class:list={['reference', referenceKind(node), { current: isAnchorCurrent(node) }]}
+						class:list={[
+							'reference',
+							referenceKind(node),
+							'block box-border px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link',
+							{ current: isAnchorCurrent(node) },
+						]}
 						href={node.href}
 					>
 						{node.text}
 					</a>
 					{isSectionCurrent(node) && children.length > 0 && (
-						<ul class:list={[{ current: current !== null }]}>
+						<ul class:list={['list-none p-0 pl-4', { current: current !== null }]}>
 							{children.map((child) => (
-								<li class:list={['toctree-l2', { current: isChildCurrent(child) }]}>
+								<li class:list={['toctree-l2 text-[0.9rem] leading-[1.2]', { current: isChildCurrent(child) }]}>
 									<a
-										class:list={['reference', referenceKind(child), { current: isAnchorCurrent(child) }]}
+										class:list={[
+											'reference',
+											referenceKind(child),
+											'block box-border px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link',
+											{ current: isAnchorCurrent(child) },
+										]}
 										href={child.href}
 									>
 										{child.text}

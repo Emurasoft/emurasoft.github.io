@@ -13,7 +13,7 @@ import { languageLinks } from '../lib/language-links';
 import { breadcrumbTrail, previousNext, sidebarState } from '../lib/nav';
 import { buildPageToc, buildPageTocTree } from '../lib/page-toc';
 import { getSiteDataSync } from '../lib/site';
-import '../styles/help.css';
+import '../styles/global.css';
 
 interface Props {
 	lang: Lang;
@@ -46,7 +46,10 @@ const showToc = headings.length > 1;
 ---
 
 <!doctype html>
-<html lang={HTML_LANG[lang]}>
+<html
+	lang={HTML_LANG[lang]}
+	class="h-full scroll-pt-navbar"
+>
 	<head>
 		<meta charset="utf-8" />
 		<meta
@@ -101,7 +104,10 @@ const showToc = headings.length > 1;
 			})();
 		</script>
 	</head>
-	<body data-dark_mode_code_blocks="true">
+	<body
+		data-dark_mode_code_blocks="true"
+		class="flex min-h-full flex-col bg-canvas font-sans text-ink"
+	>
 		<TopNav
 			lang={lang}
 			links={links}
@@ -112,17 +118,14 @@ const showToc = headings.length > 1;
 			state={state}
 			docname={docname}
 		/>
-		<div class="document">
+		<div class="document mx-sidebar mb-20 mt-8 grow pt-navbar max-site:mx-0">
 			<Breadcrumbs trail={trail} />
-			<div class="documentwrapper">
-				<div class="bodywrapper">
-					<div
-						class="body"
-						role="main"
-					>
-						<slot />
-						<div class="clearer"></div>
-					</div>
+			<div class="documentwrapper mx-auto box-border max-w-content grow p-4">
+				<div
+					class="body"
+					role="main"
+				>
+					<slot />
 				</div>
 			</div>
 			{showToc && <PageToc tree={tocTree} />}
@@ -130,14 +133,12 @@ const showToc = headings.length > 1;
 				lang={lang}
 				links={prevNext}
 			/>
-			<div class="clearer"></div>
 		</div>
 		<Footer
 			lang={lang}
 			docname={docname}
 			showLastUpdated={showLastUpdated}
 		/>
-		<div style="padding-bottom: 50px"></div>
 		<script>
 			import '../scripts/help';
 		</script>
