@@ -7,8 +7,6 @@
 		"build": "astro build",
 		"preview": "astro preview",
 		"astro": "astro",
-		"sync": "astro sync",
-		"check": "astro sync && tsc --noEmit",
 		"lint": "oxlint --format=github && oxfmt --check",
 		"lint:fix": "oxlint --fix && oxfmt",
 		"test": "bun test --path-ignore-patterns=\"tests/e2e/**\"",
