@@ -27,6 +27,9 @@ const SUBSTITUTION = /\{\{([A-Za-z0-9_-]+)\}\}/g;
 const TARGET = /^\(([^()]+)\)=$/;
 const DIRECTIVE_CLASS = /^language-\{(.+)\}$/;
 const HEADING_TAG = /^h[1-6]$/;
+const IMG_TAG = /<img\b([^>]*)>/gi;
+const ALT_ATTRIBUTE = /\balt\s*=/i;
+const SRC_ATTRIBUTE = /\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i;
 
 export interface HelpTransformResult {
 	html: string;
@@ -41,6 +44,7 @@ export function transformHelpTree(tree: HelpHastTree, context: HelpTransformCont
 	applySubstitutions(tree, context);
 	resolveLinks(tree, context);
 	rewriteImages(tree, context);
+	fillRawImageAlt(tree);
 	renderDirectives(tree, context);
 	const headings = assignHeadingIds(tree);
 	return { html: hastToHtml(tree as unknown as HastNode), headings };
@@ -139,6 +143,11 @@ function rewriteImages(parent: HelpHastNode, context: HelpTransformContext): voi
 		if (child.tagName === 'img') {
 			const src = child.properties?.src;
 			if (typeof src === 'string') {
+				// Docutils gives an image without an alt attribute the source URI
+				// as its alt text; Markdown images always carry an alt value.
+				if (child.properties?.alt === undefined) {
+					child.properties = { ...child.properties, alt: src };
+				}
 				const rewritten = rewriteImageUrl(
 					src,
 					context.page.lang,
@@ -153,6 +162,30 @@ function rewriteImages(parent: HelpHastNode, context: HelpTransformContext): voi
 		}
 		rewriteImages(child, context);
 	}
+}
+
+/** Add the same missing alt text to raw HTML images the Markdown parser passes through. */
+function fillRawImageAlt(node: HelpHastNode): void {
+	if (node.type === 'raw' && typeof node.value === 'string' && node.value.includes('<img')) {
+		node.value = addMissingAlt(node.value);
+	}
+	for (const child of node.children ?? []) {
+		fillRawImageAlt(child);
+	}
+}
+
+function addMissingAlt(html: string): string {
+	return html.replaceAll(IMG_TAG, (tag, attributes: string) => {
+		if (ALT_ATTRIBUTE.test(attributes)) {
+			return tag;
+		}
+		const src = SRC_ATTRIBUTE.exec(attributes);
+		const value = src?.[1] ?? src?.[2] ?? src?.[3];
+		if (value === undefined) {
+			return tag;
+		}
+		return `<img alt="${escapeHtml(value)}"${attributes}>`;
+	});
 }
 
 function renderDirectives(parent: HelpHastNode, context: HelpTransformContext): void {
@@ -301,7 +334,7 @@ function walkHeadings(parent: HelpHastNode, records: HeadingRecord[], attached: 
 		const target = targetName(child);
 		if (target !== null) {
 			const heading = nextHeading(children, index);
-			if (heading !== null && isAdjacent(child, heading)) {
+			if (heading !== null) {
 				attached.set(heading, target);
 				continue;
 			}
@@ -363,12 +396,6 @@ function nextHeading(children: readonly HelpHastNode[], start: number): HelpHast
 
 function isHeading(node: HelpHastNode): boolean {
 	return node.type === 'element' && HEADING_TAG.test(node.tagName ?? '');
-}
-
-function isAdjacent(target: HelpHastNode, heading: HelpHastNode): boolean {
-	const end = target.position?.end.line;
-	const start = heading.position?.start.line;
-	return end !== undefined && start !== undefined && end + 1 === start;
 }
 
 function spanElement(id: string): HelpHastNode {

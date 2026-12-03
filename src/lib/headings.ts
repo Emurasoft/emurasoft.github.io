@@ -102,9 +102,10 @@ export interface HeadingTargetAssignment {
 
 /**
  * Assign IDs to headings that may carry an explicit MyST target. The rules
- * mirror docutils: an adjacent target with the same normalized name becomes
- * the heading ID and still consumes an `idN` fallback, while a differing
- * target gets a span and the heading keeps its generated ID.
+ * mirror docutils: a target with the same normalized name becomes the heading
+ * ID and still consumes an `idN` fallback, and so does any target when the
+ * heading text yields no identifier; otherwise the target gets a span and the
+ * heading keeps its generated ID.
  */
 export function assignHeadingIdsWithTargets(items: readonly HeadingTargetItem[]): HeadingTargetAssignment[] {
 	const used = new Set<string>();
@@ -122,7 +123,10 @@ export function assignHeadingIdsWithTargets(items: readonly HeadingTargetItem[])
 	for (const item of items) {
 		const auto = makeHeadingId(item.text);
 		const target = item.target === null ? '' : makeHeadingId(item.target);
-		if (target !== '' && target === auto) {
+		// An equal target names the section; so does any target when the heading
+		// text itself yields no identifier. Docutils then keeps the generated
+		// idN as an extra span.
+		if (target !== '' && (auto === '' || target === auto)) {
 			used.add(target);
 			assignments.push({ id: target, spanId: fallback(), targetId: null });
 			continue;
