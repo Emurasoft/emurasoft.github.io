@@ -84,6 +84,22 @@ test('the sidebar opens above the content on mobile', async ({ page }) => {
 	expect(Math.abs(hideBox.y - showBox.y)).toBeLessThanOrEqual(1);
 	expect(Math.abs(hideBox.width - showBox.width)).toBeLessThanOrEqual(1);
 	expect(Math.abs(hideBox.height - showBox.height)).toBeLessThanOrEqual(1);
+
+	// Nothing clips the button, so the icon's left edge is clickable.
+	const iconLeftHit = await page.evaluate(() => {
+		const button = document.getElementById('toggle_sidebar');
+		if (button === null) {
+			return false;
+		}
+		const icon = button.querySelector('svg');
+		if (icon === null) {
+			return false;
+		}
+		const box = icon.getBoundingClientRect();
+		const hit = document.elementFromPoint(box.x + 1, box.y + box.height / 2);
+		return hit !== null && button.contains(hit);
+	});
+	expect(iconLeftHit).toBe(true);
 });
 
 test('the mobile sidebar closes again', async ({ page }) => {
