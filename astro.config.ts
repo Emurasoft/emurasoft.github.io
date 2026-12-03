@@ -1,5 +1,6 @@
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'astro/config';
+import { contentWatchIntegration } from './src/integrations/content-watch';
 import { outputShapeIntegration } from './src/integrations/output-shape';
 import { redirectsIntegration } from './src/integrations/redirects';
 import { sitemapIntegration } from './src/integrations/sitemap';
@@ -34,6 +35,10 @@ export default defineConfig({
 				// them blocks startup for over a minute on Windows and trips Vite's
 				// 60-second module runner timeout.
 				ignored: [
+					// Help Markdown is read by `contentWatchIntegration`, which uses
+					// recursive directory handles. Watching it here would register a
+					// watcher per file for all 11,000+ pages.
+					'**/src/content/help/**',
 					'**/_build/**',
 					'**/dist/**',
 					'**/.venv/**',
@@ -41,6 +46,9 @@ export default defineConfig({
 					'**/__pycache__/**',
 					'**/automation-test/**',
 					'**/.wrangler/**',
+					'**/*.log',
+					'**/test-results/**',
+					'**/playwright-report/**',
 				],
 			},
 		},
@@ -49,5 +57,10 @@ export default defineConfig({
 	// generation, so no `markdown` processor is configured here.
 	// `file` format writes `en.html` and `en/cmd.html`; the integration moves
 	// those to the `index.html` paths the Help URLs use.
-	integrations: [outputShapeIntegration(), sitemapIntegration(), redirectsIntegration()],
+	integrations: [
+		contentWatchIntegration(),
+		outputShapeIntegration(),
+		sitemapIntegration(),
+		redirectsIntegration(),
+	],
 });
