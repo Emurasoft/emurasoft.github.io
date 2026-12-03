@@ -5,7 +5,7 @@ import { hastTree, makeContext } from './test-helpers';
 import { transformHelpTree } from './transform';
 
 function render(markdown: string, overrides: Partial<HelpTransformContext> = {}): string {
-	return transformHelpTree(hastTree(markdown), makeContext(overrides));
+	return transformHelpTree(hastTree(markdown), makeContext(overrides)).html;
 }
 
 describe('substitutions', () => {

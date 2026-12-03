@@ -1,0 +1,18 @@
+---
+import { footerText } from '../lib/footer';
+import type { Lang } from '../lib/langs';
+
+interface Props {
+	lang: Lang;
+	docname: string;
+}
+
+const { lang, docname } = Astro.props;
+---
+
+<div
+	class="footer"
+	role="contentinfo"
+>
+	{footerText(lang, docname)}
+</div>

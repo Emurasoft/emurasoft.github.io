@@ -17,7 +17,7 @@ export const helpMarkdownPlugin = defineHastPlugin({
 		const tree = JSON.parse(JSON.stringify(root)) as HelpHastTree;
 		ctx.replaceNode(root, {
 			type: 'root',
-			children: [{ type: 'raw', value: transformHelpTree(tree, context) }],
+			children: [{ type: 'raw', value: transformHelpTree(tree, context).html }],
 		});
 	},
 });

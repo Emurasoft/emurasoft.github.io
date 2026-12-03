@@ -1,8 +1,8 @@
 ---
 import { getEntry, render } from 'astro:content';
-import MinimalLayout from '../../layouts/MinimalLayout.astro';
+import HelpLayout from '../../layouts/HelpLayout.astro';
 import { BUILD_LANGS, isBuildLang } from '../../lib/langs';
-import { validateHelpPage } from '../../lib/markdown/render';
+import { renderHelpPageFile } from '../../lib/markdown/render';
 import { getSiteData } from '../../lib/site';
 
 interface Props {
@@ -38,13 +38,15 @@ const entry = await getEntry('help', `${lang}/${docname}`);
 if (entry === undefined) {
 	throw new Error(`Missing Help entry: ${lang}/${docname}`);
 }
-await validateHelpPage(entry.filePath);
+const headings = await renderHelpPageFile(entry.filePath);
 const { Content } = await render(entry);
 ---
 
-<MinimalLayout
+<HelpLayout
 	lang={lang}
 	title={title}
+	docname={docname}
+	headings={headings}
 >
 	<Content />
-</MinimalLayout>
+</HelpLayout>

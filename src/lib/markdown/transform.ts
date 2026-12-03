@@ -1,5 +1,5 @@
 import { hastToHtml, type HastNode } from 'satteri';
-import { assignHeadingIdsWithTargets } from '../headings';
+import { assignHeadingIdsWithTargets, type PageHeading } from '../headings';
 import { resolveHelpLink } from '../links';
 import { buildChildren, nodeForEntry, type NavNode } from '../nav';
 import { parseToctreeBody } from '../toctree';
@@ -28,17 +28,22 @@ const TARGET = /^\(([^()]+)\)=$/;
 const DIRECTIVE_CLASS = /^language-\{(.+)\}$/;
 const HEADING_TAG = /^h[1-6]$/;
 
+export interface HelpTransformResult {
+	html: string;
+	headings: PageHeading[];
+}
+
 /**
  * Turn a cloned hast tree into the final page HTML: substitutions, links,
  * images, directives and toctrees, then heading IDs and explicit targets.
  */
-export function transformHelpTree(tree: HelpHastTree, context: HelpTransformContext): string {
+export function transformHelpTree(tree: HelpHastTree, context: HelpTransformContext): HelpTransformResult {
 	applySubstitutions(tree, context);
 	resolveLinks(tree, context);
 	rewriteImages(tree, context);
 	renderDirectives(tree, context);
-	assignHeadingIds(tree);
-	return hastToHtml(tree as unknown as HastNode);
+	const headings = assignHeadingIds(tree);
+	return { html: hastToHtml(tree as unknown as HastNode), headings };
 }
 
 function applySubstitutions(parent: HelpHastNode, context: HelpTransformContext): void {
@@ -247,17 +252,19 @@ function allowsChildren(depth: number, maxDepth: number | null): boolean {
 	return depth < maxDepth;
 }
 
-function assignHeadingIds(tree: HelpHastTree): void {
+function assignHeadingIds(tree: HelpHastTree): PageHeading[] {
 	const records: HeadingRecord[] = [];
 	const attached = new Map<HelpHastNode, string>();
 	walkHeadings(tree, records, attached);
 	const assignments = assignHeadingIdsWithTargets(
 		records.map((record) => ({ text: record.text, target: record.target })),
 	);
+	const headings: PageHeading[] = [];
 	for (let index = 0; index < records.length; index++) {
 		const record = records[index];
 		const assignment = assignments[index];
 		record.node.properties = { ...record.node.properties, id: assignment.id };
+		headings.push({ level: headingLevel(record.node), text: record.text, id: assignment.id });
 		const spanIds: string[] = [];
 		if (assignment.spanId !== null) {
 			spanIds.push(assignment.spanId);
@@ -274,6 +281,11 @@ function assignHeadingIds(tree: HelpHastTree): void {
 			children.splice(position, 0, ...spanIds.map((id) => spanElement(id)));
 		}
 	}
+	return headings;
+}
+
+function headingLevel(node: HelpHastNode): number {
+	return Number((node.tagName ?? '').slice(1));
 }
 
 interface HeadingRecord {
