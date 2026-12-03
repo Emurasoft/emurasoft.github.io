@@ -1,4 +1,5 @@
 import type { Lang } from '../lib/langs';
+import type { ThemeMode } from '../lib/theme';
 
 /** The value for the html lang attribute, matching the current Help pages. */
 export const HTML_LANG: Record<Lang, string> = {
@@ -24,6 +25,44 @@ export const LANGUAGE_NAMES: Record<Lang, string> = {
 	ko: '한국어',
 	'zh-cn': '简体中文',
 	'zh-tw': '繁體中文',
+};
+
+/** The initial label for the theme toggle before the page script runs. */
+export const THEME_TOGGLE_LABEL: Record<Lang, string> = {
+	en: 'Switch color mode',
+	ja: 'カラーモードを切り替え',
+	ko: '색 모드 전환',
+	'zh-cn': '切换颜色模式',
+	'zh-tw': '切換顏色模式',
+};
+
+/** The current mode and the next action, announced by the theme toggle. */
+export const THEME_MODE_LABELS: Record<Lang, Record<ThemeMode, string>> = {
+	en: {
+		light: 'Color mode: Light. Switch to dark.',
+		dark: 'Color mode: Dark. Switch to darkest.',
+		darkest: 'Color mode: Darkest. Switch to light.',
+	},
+	ja: {
+		light: 'カラーモード: ライト。ダークに切り替え。',
+		dark: 'カラーモード: ダーク。最も暗いモードに切り替え。',
+		darkest: 'カラーモード: 最も暗いモード。ライトに切り替え。',
+	},
+	ko: {
+		light: '색 모드: 라이트. 다크로 전환.',
+		dark: '색 모드: 다크. 가장 어두운 모드로 전환.',
+		darkest: '색 모드: 가장 어두운 모드. 라이트로 전환.',
+	},
+	'zh-cn': {
+		light: '颜色模式：浅色。切换到深色。',
+		dark: '颜色模式：深色。切换到极暗。',
+		darkest: '颜色模式：极暗。切换到浅色。',
+	},
+	'zh-tw': {
+		light: '顏色模式：淺色。切換到深色。',
+		dark: '顏色模式：深色。切換到極暗。',
+		darkest: '顏色模式：極暗。切換到淺色。',
+	},
 };
 
 export const PREVIOUS_TOPIC_LABEL: Record<Lang, string> = {

@@ -46,7 +46,7 @@ const { lang, links, showSearch = true } = Astro.props;
 			links={links}
 		/>
 		&nbsp;&nbsp;&nbsp;&nbsp;
-		<ThemeToggle />
+		<ThemeToggle lang={lang} />
 		{showSearch && (
 			<div class="searchbox_wrapper max-site:hidden">
 				<div

@@ -7,7 +7,6 @@
 @source '../i18n/**/*.ts';
 @source '../lib/**/*.ts';
 
-@custom-variant dark (&:where([data-mode='dark'], [data-mode='dark'] *, [data-mode='darkest'], [data-mode='darkest'] *));
 @custom-variant mode-light (&:where([data-mode='light'], [data-mode='light'] *, html:not([data-mode]) *));
 @custom-variant mode-dark (&:where([data-mode='dark'], [data-mode='dark'] *));
 @custom-variant mode-darkest (&:where([data-mode='darkest'], [data-mode='darkest'] *));

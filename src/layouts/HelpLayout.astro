@@ -13,6 +13,7 @@ import { languageLinks } from '../lib/language-links';
 import { breadcrumbTrail, previousNext, sidebarState } from '../lib/nav';
 import { buildPageToc, buildPageTocTree } from '../lib/page-toc';
 import { getSiteDataSync } from '../lib/site';
+import { MODES, THEME_STORAGE_KEY } from '../lib/theme';
 import '../styles/global.css';
 
 interface Props {
@@ -75,18 +76,19 @@ const showToc = headings.length > 1;
 			rel="icon"
 			href={`/${lang}/_static/logo-square.svg`}
 		/>
-		<script is:inline>
+		<script
+			is:inline
+			define:vars={{ key: THEME_STORAGE_KEY, modes: MODES }}
+		>
 			(function () {
-				const key = 'piccoloThemeMode';
-				const valid = ['light', 'dark', 'darkest'];
 				let mode = null;
 				try {
 					mode = localStorage.getItem(key);
 				} catch {
 					// Storage may be unavailable in private or restricted contexts.
 				}
-				if (mode !== null && valid.indexOf(mode) === -1) {
-					mode = 'light';
+				if (mode !== null && modes.indexOf(mode) === -1) {
+					mode = null;
 				}
 				if (mode === null) {
 					if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -95,11 +97,7 @@ const showToc = headings.length > 1;
 						mode = 'light';
 					}
 				}
-				try {
-					localStorage.setItem(key, mode);
-				} catch {
-					// Storage may be unavailable in private or restricted contexts.
-				}
+				// Only the toggle saves a choice; until then follow the system setting.
 				document.documentElement.dataset.mode = mode;
 			})();
 		</script>

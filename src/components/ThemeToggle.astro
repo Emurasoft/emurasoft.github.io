@@ -1,22 +1,27 @@
-<a
+---
+import { THEME_MODE_LABELS, THEME_TOGGLE_LABEL } from '../i18n/ui';
+import type { Lang } from '../lib/langs';
+
+interface Props {
+	lang: Lang;
+}
+
+const { lang } = Astro.props;
+const initialLabel = THEME_TOGGLE_LABEL[lang];
+---
+
+<button
 	id="mode_toggle"
-	href="#"
-	title="light"
-	class="mr-4 block grow-0"
+	type="button"
+	title={initialLabel}
+	aria-label={initialLabel}
+	data-label-light={THEME_MODE_LABELS[lang].light}
+	data-label-dark={THEME_MODE_LABELS[lang].dark}
+	data-label-darkest={THEME_MODE_LABELS[lang].darkest}
+	class="mr-4 flex size-6 cursor-pointer items-center justify-center border-0 bg-transparent p-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-nav-ink"
 >
-	<img
-		class="theme-light hidden w-5 align-middle mode-light:inline"
-		src="/_static/mode_toggle_light.svg"
-		alt="Mode toggle"
-	/>
-	<img
-		class="theme-dark hidden w-5 align-middle mode-dark:inline"
-		src="/_static/mode_toggle_dark.svg"
-		alt="Mode toggle"
-	/>
-	<img
-		class="theme-darkest hidden w-5 align-middle mode-darkest:inline"
-		src="/_static/mode_toggle_darkest.svg"
-		alt="Mode toggle"
-	/>
-</a>
+	<span
+		aria-hidden="true"
+		class="block size-5 bg-nav-ink mask-contain mask-center mask-no-repeat mode-light:[mask-image:url(/_static/mode_toggle_light.svg)] mode-dark:[mask-image:url(/_static/mode_toggle_dark.svg)] mode-darkest:[mask-image:url(/_static/mode_toggle_darkest.svg)]"
+	></span>
+</button>
