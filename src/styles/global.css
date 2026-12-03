@@ -164,7 +164,17 @@
 	}
 
 	.body :where(pre) {
-		@apply box-border my-2 overflow-x-auto rounded-[0.2rem] bg-code px-4 py-[0.2rem] font-mono text-[0.9rem] text-ink;
+		@apply box-border relative mb-8 w-full overflow-auto rounded-md border border-line bg-code p-6 font-mono text-xs leading-loose normal-case;
+	}
+
+	/* Shiki writes light-dark() colors inline; the scheme picks the theme. */
+	.body :where(pre.shiki) {
+		color-scheme: light;
+	}
+
+	:root[data-mode='dark'] .body :where(pre.shiki),
+	:root[data-mode='darkest'] .body :where(pre.shiki) {
+		color-scheme: dark;
 	}
 
 	.body :where(pre code) {
