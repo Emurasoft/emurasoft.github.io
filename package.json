@@ -23,8 +23,10 @@
 		"baseline:verify": "bun run scripts/build-baseline.ts --verify"
 	},
 	"dependencies": {
+		"@lucide/astro": "^1.84.0",
 		"@tailwindcss/vite": "^4.3.5",
 		"astro": "^7.4.13",
+		"basecoat-css": "1.2.1",
 		"satteri": "^0.11.7",
 		"tailwindcss": "^4.3.5"
 	},
