@@ -192,9 +192,10 @@ describe('directives', () => {
 		);
 	});
 
-	test('leaves ordinary code fences alone', () => {
+	test('highlights ordinary code fences', () => {
 		const html = render('```js\nconst x = 1;\n```\n');
-		expect(html).toContain('<pre><code class="language-js">');
+		expect(html).toContain('class="shiki');
+		expect(html).toContain('light-dark(');
 		expect(html).not.toContain('<span class="highlight');
 	});
 });

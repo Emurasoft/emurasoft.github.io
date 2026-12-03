@@ -4,6 +4,7 @@ import { resolveHelpLink } from '../links';
 import { buildChildren, nodeForEntry, type NavNode } from '../nav';
 import { parseToctreeBody } from '../toctree';
 import type { HelpTransformContext } from './context';
+import { highlightCodeBlocks } from './highlight';
 import { rewriteImageUrl, imageAssetUrl } from './images';
 
 export interface HelpHastNode {
@@ -46,6 +47,7 @@ export function transformHelpTree(tree: HelpHastTree, context: HelpTransformCont
 	rewriteImages(tree, context);
 	fillRawImageAlt(tree);
 	renderDirectives(tree, context);
+	highlightCodeBlocks(tree, context.page.sourcePath);
 	const headings = assignHeadingIds(tree);
 	return { html: hastToHtml(tree as unknown as HastNode), headings };
 }
