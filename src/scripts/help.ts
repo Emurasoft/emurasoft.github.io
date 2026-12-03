@@ -63,15 +63,27 @@ function applyThemeLabel(toggle: HTMLElement, mode: ThemeMode): void {
 }
 
 function setupSidebarToggle(): void {
-	const link = document.querySelector<HTMLAnchorElement>('#toggle_sidebar a');
-	const sidebar = document.querySelector<HTMLElement>('.sphinxsidebar');
-	if (link === null || sidebar === null) {
+	const sidebar = document.getElementById('sidebar');
+	const hideButton = document.getElementById('toggle_sidebar');
+	const showButton = document.getElementById('show_sidebar');
+	if (sidebar === null) {
 		return;
 	}
-	link.addEventListener('click', (event) => {
-		event.preventDefault();
-		toggleDisplay(sidebar);
+	function sync(): void {
+		if (showButton !== null) {
+			showButton.hidden = window.getComputedStyle(sidebar).display !== 'none';
+		}
+	}
+	hideButton?.addEventListener('click', () => {
+		sidebar.style.display = 'none';
+		sync();
 	});
+	showButton?.addEventListener('click', () => {
+		sidebar.style.display = 'block';
+		sync();
+	});
+	window.addEventListener('resize', sync);
+	sync();
 }
 
 function setupRightSidebarToggle(): void {

@@ -2,20 +2,19 @@ import { expect, test } from './helpers';
 
 test('the sidebar toggle hides and shows the sidebar', async ({ page }) => {
 	await page.goto('/en/cmd/');
-	const sidebar = page.locator('.sphinxsidebar');
-	const visible = await sidebar.isVisible();
-	await page.locator('#toggle_sidebar a').click();
-	if (visible) {
-		await expect(sidebar).toBeHidden();
-	} else {
-		await expect(sidebar).toBeVisible();
+	const sidebar = page.locator('#sidebar');
+	const showButton = page.locator('#show_sidebar');
+	if (await sidebar.isVisible()) {
+		await expect(showButton).toBeHidden();
+		await page.locator('#toggle_sidebar').click();
 	}
-	await page.locator('#toggle_sidebar a').click();
-	if (visible) {
-		await expect(sidebar).toBeVisible();
-	} else {
-		await expect(sidebar).toBeHidden();
-	}
+	await expect(sidebar).toBeHidden();
+	await expect(showButton).toBeVisible();
+	await showButton.click();
+	await expect(sidebar).toBeVisible();
+	await expect(showButton).toBeHidden();
+	await page.locator('#toggle_sidebar').click();
+	await expect(sidebar).toBeHidden();
 });
 
 test('the page contents toggle hides and shows the panel', async ({ page }) => {

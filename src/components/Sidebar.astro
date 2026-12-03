@@ -1,4 +1,5 @@
 ---
+import Menu from '@lucide/astro/icons/menu';
 import type { Nav, NavNode, SidebarState } from '../lib/nav';
 
 interface Props {
@@ -32,12 +33,45 @@ function referenceKind(node: NavNode): string {
 }
 ---
 
+<button
+	id="show_sidebar"
+	type="button"
+	aria-controls="sidebar"
+	aria-label="Show sidebar"
+	title="Show sidebar"
+	hidden
+	class="fixed left-0 top-navbar z-30 inline-flex cursor-pointer items-center justify-center border-0 bg-surface p-2 text-ink hover:text-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+>
+	<Menu
+		aria-hidden="true"
+		size={18}
+		class="shrink-0"
+	/>
+</button>
+
 <div
+	id="sidebar"
 	class="sphinxsidebar fixed inset-y-0 left-0 w-sidebar box-border border-r border-line bg-surface px-4 pb-4 pt-navbar max-site:hidden"
 	role="navigation"
 	aria-label="Main"
 >
 	<div class="sphinxsidebarwrapper h-full overflow-y-auto">
+		<div class="flex justify-end pb-2">
+			<button
+				id="toggle_sidebar"
+				type="button"
+				aria-controls="sidebar"
+				aria-label="Hide sidebar"
+				title="Hide sidebar"
+				class="inline-flex cursor-pointer items-center justify-center rounded-[0.2rem] border-0 bg-transparent p-1 text-ink hover:text-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+			>
+				<Menu
+					aria-hidden="true"
+					size={18}
+					class="shrink-0"
+				/>
+			</button>
+		</div>
 		<ul class:list={['list-none p-0', { current: section !== null }]}>
 			{nav.topLevel.map((node) => (
 				<li class:list={['toctree-l1 text-[0.9rem] leading-[1.2]', { current: isSectionCurrent(node) }]}>
