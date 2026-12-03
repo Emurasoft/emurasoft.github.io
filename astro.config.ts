@@ -25,6 +25,26 @@ export default defineConfig({
 	devToolbar: {
 		enabled: false,
 	},
+	vite: {
+		server: {
+			watch: {
+				// The dev server registers an fs watcher for every file under the
+				// project root. Build outputs and Python virtualenvs hold more than
+				// a hundred thousand files that never need live reload; watching
+				// them blocks startup for over a minute on Windows and trips Vite's
+				// 60-second module runner timeout.
+				ignored: [
+					'**/_build/**',
+					'**/dist/**',
+					'**/.venv/**',
+					'**/venv/**',
+					'**/__pycache__/**',
+					'**/automation-test/**',
+					'**/.wrangler/**',
+				],
+			},
+		},
+	},
 	markdown: {
 		// The current Help pages render plain `<pre><code>` blocks and do not
 		// apply smart quotes to prose.
