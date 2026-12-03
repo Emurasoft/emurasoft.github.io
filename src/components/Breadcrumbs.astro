@@ -1,27 +1,43 @@
 ---
+import ChevronRight from '@lucide/astro/icons/chevron-right';
+import { BREADCRUMB_LABEL } from '../i18n/ui';
+import type { Lang } from '../lib/langs';
 import type { BreadcrumbTrail } from '../lib/nav';
 
 interface Props {
+	lang: Lang;
 	trail: BreadcrumbTrail | null;
 }
 
-const { trail } = Astro.props;
+const { lang, trail } = Astro.props;
 ---
 
 <div class="breadcrumbs ml-[2vw]">
-	<p class="my-4">
-		{trail !== null &&
-			trail.parents.map((node) => (
-				<>
-					<a
-						href={node.href}
-						class="text-link"
-					>
-						{node.text}
-					</a>{' '}
-					—{' '}
-				</>
-			))}
-		{trail !== null && trail.current}
-	</p>
+	{trail !== null && (
+		<nav
+			class="breadcrumb"
+			aria-label={BREADCRUMB_LABEL[lang]}
+		>
+			<ol>
+				{trail.parents.map((node) => (
+					<>
+						<li>
+							<a
+								href={node.href}
+								class="text-link"
+							>
+								{node.text}
+							</a>
+						</li>
+						<li aria-hidden="true">
+							<ChevronRight size={14} />
+						</li>
+					</>
+				))}
+				<li>
+					<span aria-current="page">{trail.current}</span>
+				</li>
+			</ol>
+		</nav>
+	)}
 </div>

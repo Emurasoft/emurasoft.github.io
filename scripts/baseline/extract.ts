@@ -166,11 +166,17 @@ function readBreadcrumbs(container: HTMLElement | null, outputFile: string): Pag
 		}
 		return { text: normalizeText(anchor.text), href: served };
 	});
-	const rest = plainTextNodes(paragraph)
-		.split('—')
-		.map((part) => normalizeText(part))
-		.filter((part) => part.length > 0);
-	const current = rest[rest.length - 1] ?? '';
+	const currentElement = paragraph.querySelector('[aria-current="page"]');
+	let current = '';
+	if (currentElement !== null) {
+		current = normalizeText(currentElement.text);
+	} else {
+		const rest = plainTextNodes(paragraph)
+			.split('—')
+			.map((part) => normalizeText(part))
+			.filter((part) => part.length > 0);
+		current = rest[rest.length - 1] ?? '';
+	}
 	return { parents, current };
 }
 
