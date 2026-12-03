@@ -1,13 +1,16 @@
 ---
+import { PAGE_CONTENTS_LABEL } from '../i18n/ui';
+import type { Lang } from '../lib/langs';
 import type { PageTocNode } from '../lib/page-toc';
 import PageTocList from './PageTocList.astro';
 import SidebarToggleButton from './SidebarToggleButton.astro';
 
 interface Props {
+	lang: Lang;
 	tree: PageTocNode[];
 }
 
-const { tree } = Astro.props;
+const { lang, tree } = Astro.props;
 ---
 
 <SidebarToggleButton
@@ -15,21 +18,21 @@ const { tree } = Astro.props;
 	controls="right_sidebar"
 	label="Show page contents"
 	hidden
-	class="fixed right-0 top-navbar z-30 bg-surface p-2"
+	class="fixed right-0 top-navbar z-30 bg-surface"
 />
 
 <div
 	id="right_sidebar"
 	class="fixed inset-y-0 right-0 z-50 h-full w-sidebar box-border overflow-y-auto border-l border-line bg-surface px-4 pb-4 pt-navbar max-site:hidden"
 	role="navigation"
-	aria-label="Page contents"
+	aria-label={PAGE_CONTENTS_LABEL[lang]}
 >
 	<div class="flex pb-2">
 		<SidebarToggleButton
 			id="toggle_right_sidebar"
 			controls="right_sidebar"
 			label="Hide page contents"
-			class="rounded-[0.2rem] bg-transparent p-2"
+			expanded
 		/>
 	</div>
 	<div class="page_toc">

@@ -81,6 +81,33 @@ export const NEXT_TOPIC_LABEL: Record<Lang, string> = {
 	'zh-tw': '下個主題',
 };
 
+/** The accessible name of the breadcrumb navigation region. */
+export const BREADCRUMB_LABEL: Record<Lang, string> = {
+	en: 'Breadcrumb',
+	ja: 'パンくずリスト',
+	ko: '이동 경로',
+	'zh-cn': '面包屑导航',
+	'zh-tw': '麵包屑導覽',
+};
+
+/** The accessible name of the page-contents navigation region. */
+export const PAGE_CONTENTS_LABEL: Record<Lang, string> = {
+	en: 'Page contents',
+	ja: 'ページ内容',
+	ko: '페이지 내용',
+	'zh-cn': '页面内容',
+	'zh-tw': '頁面內容',
+};
+
+/** The accessible name of the previous and next topic region. */
+export const TOPIC_NAV_LABEL: Record<Lang, string> = {
+	en: 'Topic navigation',
+	ja: 'トピックナビゲーション',
+	ko: '항목 탐색',
+	'zh-cn': '主题导航',
+	'zh-tw': '主題導覽',
+};
+
 export const SEARCH_PLACEHOLDER: Record<Lang, string> = {
 	en: 'Search',
 	ja: '検索',

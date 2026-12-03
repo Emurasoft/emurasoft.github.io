@@ -126,7 +126,12 @@ const showToc = headings.length > 1;
 					<slot />
 				</div>
 			</div>
-			{showToc && <PageToc tree={tocTree} />}
+			{showToc && (
+				<PageToc
+					lang={lang}
+					tree={tocTree}
+				/>
+			)}
 			<PreviousNext
 				lang={lang}
 				links={prevNext}
