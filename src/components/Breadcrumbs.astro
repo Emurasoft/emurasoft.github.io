@@ -1,0 +1,21 @@
+---
+import type { BreadcrumbTrail } from '../lib/nav';
+
+interface Props {
+	trail: BreadcrumbTrail | null;
+}
+
+const { trail } = Astro.props;
+---
+
+<div style="margin-left: 2vw">
+	<p>
+		{trail !== null &&
+			trail.parents.map((node) => (
+				<>
+					<a href={node.href}>{node.text}</a> —{' '}
+				</>
+			))}
+		{trail !== null && trail.current}
+	</p>
+</div>

@@ -1,0 +1,29 @@
+---
+import { NEXT_TOPIC_LABEL, PREVIOUS_TOPIC_LABEL } from '../i18n/ui';
+import type { Lang } from '../lib/langs';
+import type { PreviousNext as PreviousNextLinks } from '../lib/nav';
+
+interface Props {
+	lang: Lang;
+	links: PreviousNextLinks | null;
+}
+
+const { lang, links } = Astro.props;
+const prev = links === null ? null : links.prev;
+const next = links === null ? null : links.next;
+---
+
+{prev !== null && next !== null && (
+	<div class="nextprevious">
+		<p>
+			<a href={prev.href}>
+				{PREVIOUS_TOPIC_LABEL[lang]}: {prev.text}
+			</a>
+		</p>
+		<p>
+			<a href={next.href}>
+				{NEXT_TOPIC_LABEL[lang]}: {next.text}
+			</a>
+		</p>
+	</div>
+)}

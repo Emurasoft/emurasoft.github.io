@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'bun:test';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { renderHelpMarkdown } from './render';
+import { renderHelpMarkdown, renderHelpPage, renderHelpPageFile } from './render';
 
 const pageURL = pathToFileURL(resolve(process.cwd(), 'src/content/help/en/index.md'));
 
@@ -21,5 +21,39 @@ describe('renderHelpMarkdown', () => {
 			}
 		}
 		expect(message).toBe('Unresolved internal link "missing" in en/index.md');
+	});
+});
+
+describe('renderHelpPage', () => {
+	test('returns headings in document order with IDs present in the HTML', async () => {
+		const result = await renderHelpPage('# Page\n\n## Summary\n\n### Detail\n', pageURL);
+		expect(result.headings).toEqual([
+			{ level: 1, text: 'Page', id: 'page' },
+			{ level: 2, text: 'Summary', id: 'summary' },
+			{ level: 3, text: 'Detail', id: 'detail' },
+		]);
+		expect(result.html).toContain('<h1 id="page">');
+		expect(result.html).toContain('<h3 id="detail">');
+	});
+
+	test('uses the assigned ID for an explicit target', async () => {
+		const result = await renderHelpPage('(commandline_options)=\n## Options\n', pageURL);
+		expect(result.headings).toEqual([{ level: 2, text: 'Options', id: 'options' }]);
+		expect(result.html).toContain('<span id="commandline-options"></span><h2 id="options">Options</h2>');
+	});
+
+	test('returns the same HTML as renderHelpMarkdown', async () => {
+		const markdown = '# Page\n\nSome *text*.\n';
+		const result = await renderHelpPage(markdown, pageURL);
+		expect(result.html).toBe(await renderHelpMarkdown(markdown, pageURL));
+	});
+});
+
+describe('renderHelpPageFile', () => {
+	test('returns headings for a real page', async () => {
+		const filePath = resolve(process.cwd(), 'src/content/help/en/cmd/bookmarks/bookmark_toggle.md');
+		const headings = await renderHelpPageFile(filePath);
+		expect(headings[0]).toEqual({ level: 1, text: 'Toggle Bookmark command', id: 'toggle-bookmark-command' });
+		expect(headings).toContainEqual({ level: 2, text: 'Summary', id: 'summary' });
 	});
 });

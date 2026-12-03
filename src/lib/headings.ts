@@ -48,6 +48,13 @@ const SINGLE_CHARACTERS = new Map<number, string>([
 	[0x024f, 'y'],
 ]);
 
+/** A rendered heading, in document order. */
+export interface PageHeading {
+	level: number;
+	text: string;
+	id: string;
+}
+
 export function makeHeadingId(text: string): string {
 	const translated = translate(text.toLowerCase());
 	const ascii = translated.normalize('NFKD').replaceAll(/[^\p{ASCII}]/gu, '');

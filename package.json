@@ -14,6 +14,7 @@
 		"test": "bun test",
 		"check:output": "bun run scripts/check-output.ts",
 		"check:served-urls": "bun run scripts/check-served-urls.ts dist/web",
+		"lastmod": "bun run scripts/build-lastmod.ts",
 		"baseline": "bun run scripts/build-baseline.ts",
 		"baseline:verify": "bun run scripts/build-baseline.ts --verify"
 	},

@@ -1,0 +1,72 @@
+---
+import { SEARCH_BUTTON, SEARCH_LABEL, SEARCH_PLACEHOLDER, TITLE_SUFFIX } from '../i18n/ui';
+import { servedHref } from '../lib/help-url';
+import type { Lang } from '../lib/langs';
+import type { LanguageLink } from '../lib/language-links';
+import LanguageMenu from './LanguageMenu.astro';
+import ThemeToggle from './ThemeToggle.astro';
+
+interface Props {
+	lang: Lang;
+	links: LanguageLink[];
+	showSearch?: boolean;
+}
+
+const { lang, links, showSearch = true } = Astro.props;
+---
+
+<div id="top_nav">
+	<nav>
+		<p id="toggle_sidebar">
+			<a
+				href="#"
+				title="Toggle sidebar"
+			>
+				|||
+			</a>
+		</p>
+		<h1>
+			<a
+				href={`/${lang}/`}
+				title="Go to homepage"
+			>
+				{TITLE_SUFFIX[lang]}
+			</a>
+		</h1>
+		<LanguageMenu
+			lang={lang}
+			links={links}
+		/>
+		&nbsp;&nbsp;&nbsp;&nbsp;
+		<ThemeToggle />
+		{showSearch && (
+			<div class="searchbox_wrapper">
+				<div
+					id="searchbox"
+					role="search"
+				>
+					<h3 id="searchlabel">{SEARCH_LABEL[lang]}</h3>
+					<div class="searchformwrapper">
+						<form
+							class="search"
+							action={servedHref(lang, 'search')}
+							method="get"
+						>
+							<input
+								type="text"
+								name="q"
+								aria-labelledby="searchlabel"
+								autocomplete="off"
+								autocorrect="off"
+								autocapitalize="off"
+								spellcheck="false"
+								placeholder={SEARCH_PLACEHOLDER[lang]}
+							/>
+							<button>{SEARCH_BUTTON[lang]}</button>
+						</form>
+					</div>
+				</div>
+			</div>
+		)}
+	</nav>
+</div>

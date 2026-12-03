@@ -1,0 +1,34 @@
+---
+import { LANGUAGE_NAMES } from '../i18n/ui';
+import type { Lang } from '../lib/langs';
+import type { LanguageLink } from '../lib/language-links';
+
+interface Props {
+	lang: Lang;
+	links: LanguageLink[];
+}
+
+const { lang, links } = Astro.props;
+---
+
+<div
+	id="languageDropdown"
+	class="languageDropdown"
+>
+	<a
+		href="#"
+		id="languageDropdown-title"
+	>
+		{LANGUAGE_NAMES[lang]}
+	</a>
+	<div class="languageDropdown-content">
+		{links.map((link) => (
+			<a
+				href={link.href}
+				id={`languageDropdown-${link.lang}`}
+			>
+				{LANGUAGE_NAMES[link.lang]}
+			</a>
+		))}
+	</div>
+</div>

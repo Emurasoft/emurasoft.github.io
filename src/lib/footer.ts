@@ -1,0 +1,46 @@
+import lastmodData from '../data/lastmod.json';
+import type { Lang } from './langs';
+
+const LASTMOD = lastmodData as Record<Lang, Record<string, string>>;
+
+const FOOTER_TEMPLATES: Record<Lang, string> = {
+	en: '© Copyright {year} Emurasoft. Last updated on {date}.',
+	ja: '© 著作権 {year} Emurasoft. 最終更新: {date}',
+	ko: '© 저작권 {year} Emurasoft. 최종 업데이트: {date}',
+	'zh-cn': '© 版权所有 {year} Emurasoft. 最后更新于 {date}.',
+	'zh-tw': '© 版權所有 {year} Emurasoft. 最後更新於 {date}。',
+};
+
+const ENGLISH_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+/** The footer text with the build year and the page's baseline last-updated date. */
+export function footerText(lang: Lang, docname: string, now = new Date()): string {
+	const dates = LASTMOD[lang];
+	if (!Object.hasOwn(dates, docname)) {
+		throw new Error(`Missing lastmod date for ${lang}/${docname}`);
+	}
+	const date = dates[docname];
+	return FOOTER_TEMPLATES[lang]
+		.replaceAll('{year}', String(now.getUTCFullYear()))
+		.replaceAll('{date}', formatDate(lang, date));
+}
+
+function formatDate(lang: Lang, date: string): string {
+	const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date);
+	if (match === null) {
+		throw new Error(`Invalid lastmod date for ${lang}: ${date}`);
+	}
+	const year = match[1];
+	const month = match[2];
+	const day = match[3];
+	if (lang === 'en') {
+		return `${ENGLISH_MONTHS[Number(month) - 1]} ${day}, ${year}`;
+	}
+	if (lang === 'ja') {
+		return `${year}年${month}月${day}日`;
+	}
+	if (lang === 'ko') {
+		return `${year}년 ${month}월 ${day}일`;
+	}
+	return `${year} 年 ${month} 月 ${day} 日`;
+}

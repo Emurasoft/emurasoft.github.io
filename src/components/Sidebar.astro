@@ -1,0 +1,68 @@
+---
+import type { Nav, NavNode, SidebarState } from '../lib/nav';
+
+interface Props {
+	nav: Nav;
+	state: SidebarState;
+	docname: string;
+}
+
+const { nav, state, docname } = Astro.props;
+const section = state.section;
+const current = state.current;
+const children = section === null ? [] : nav.sections[section.href];
+
+function isSectionCurrent(node: NavNode): boolean {
+	return section !== null && node.href === section.href;
+}
+
+function isAnchorCurrent(node: NavNode): boolean {
+	return node.docname !== null && node.docname === docname;
+}
+
+function isChildCurrent(node: NavNode): boolean {
+	return current !== null && node.href === current.href;
+}
+
+function referenceKind(node: NavNode): string {
+	if (node.external) {
+		return 'external';
+	}
+	return 'internal';
+}
+---
+
+<div
+	class="sphinxsidebar"
+	role="navigation"
+	aria-label="Main"
+>
+	<div class="sphinxsidebarwrapper">
+		<ul class:list={[{ current: section !== null }]}>
+			{nav.topLevel.map((node) => (
+				<li class:list={['toctree-l1', { current: isSectionCurrent(node) }]}>
+					<a
+						class:list={['reference', referenceKind(node), { current: isAnchorCurrent(node) }]}
+						href={node.href}
+					>
+						{node.text}
+					</a>
+					{isSectionCurrent(node) && children.length > 0 && (
+						<ul class:list={[{ current: current !== null }]}>
+							{children.map((child) => (
+								<li class:list={['toctree-l2', { current: isChildCurrent(child) }]}>
+									<a
+										class:list={['reference', referenceKind(child), { current: isAnchorCurrent(child) }]}
+										href={child.href}
+									>
+										{child.text}
+									</a>
+								</li>
+							))}
+						</ul>
+					)}
+				</li>
+			))}
+		</ul>
+	</div>
+</div>
