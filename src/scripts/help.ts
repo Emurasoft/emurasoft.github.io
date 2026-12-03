@@ -183,7 +183,7 @@ function attachLanguageMenuHover(dropdown: DropdownRoot, trigger: HTMLButtonElem
 		}, HOVER_CLOSE_DELAY);
 	});
 
-	attachMouseClickGuard(trigger, clearCloseTimer);
+	attachMouseClickGuard(trigger, () => hoverOpened, clearCloseTimer);
 
 	// Once a visitor starts using the keyboard, the panel stays until they
 	// close it, even if the pointer leaves.
@@ -203,9 +203,14 @@ function attachLanguageMenuHover(dropdown: DropdownRoot, trigger: HTMLButtonElem
 
 /**
  * A mouse click on the trigger should not toggle the panel the hover just
- * opened, so Basecoat's click handler never sees it.
+ * opened, so Basecoat's click handler never sees it. A panel opened another
+ * way, such as with the keyboard, keeps Basecoat's normal click toggle.
  */
-function attachMouseClickGuard(trigger: HTMLButtonElement, cancelClose: () => void): void {
+function attachMouseClickGuard(
+	trigger: HTMLButtonElement,
+	isHoverOpened: () => boolean,
+	cancelClose: () => void,
+): void {
 	let lastPointerType = '';
 	document.addEventListener(
 		'pointerdown',
@@ -219,7 +224,12 @@ function attachMouseClickGuard(trigger: HTMLButtonElement, cancelClose: () => vo
 		(event) => {
 			const pointerType = lastPointerType;
 			lastPointerType = '';
-			if (pointerType !== 'mouse' || event.target === null || !trigger.contains(event.target as Node)) {
+			if (
+				pointerType !== 'mouse' ||
+				event.target === null ||
+				!trigger.contains(event.target as Node) ||
+				!isHoverOpened()
+			) {
 				return;
 			}
 			event.stopPropagation();
