@@ -1,0 +1,2285 @@
+{
+  "topLevel": [
+    {
+      "text": "Notices",
+      "href": "/en/notice/",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "How to ...",
+      "href": "/en/howto/",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "Command Reference",
+      "href": "/en/cmd/",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "Dialog Boxes",
+      "href": "/en/dlg/",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "Macro Reference",
+      "href": "/en/macro/",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "Plug-in Reference",
+      "href": "/en/plugin/",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "How to Purchase",
+      "href": "/en/purchase/",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "History",
+      "href": "/en/history/",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "Registered Devices page",
+      "href": "/en/support/registered_devices",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "Stripe Subscriptions page",
+      "href": "/en/support/subscriptions",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "Support",
+      "href": "/en/support/",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "Glossary",
+      "href": "/en/glossary/",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "Using Command Line Options",
+      "href": "/en/howto/file/file_commandline",
+      "external": false,
+      "children": []
+    },
+    {
+      "text": "About EmEditor Help",
+      "href": "/en/about/",
+      "external": false,
+      "children": []
+    }
+  ],
+  "sections": {
+    "/en/about/": [
+      {
+        "text": "Third-party licenses",
+        "href": "/en/about/thirdPartyLicenses",
+        "external": false,
+        "children": []
+      }
+    ],
+    "/en/cmd/": [
+      {
+        "text": "File category",
+        "href": "/en/cmd/file/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Edit category",
+        "href": "/en/cmd/edit/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Insert category",
+        "href": "/en/cmd/insert/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Convert category",
+        "href": "/en/cmd/convert/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Bookmarks category",
+        "href": "/en/cmd/bookmarks/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Search category",
+        "href": "/en/cmd/search/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "View category",
+        "href": "/en/cmd/view/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "CSV category",
+        "href": "/en/cmd/csv/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Sort category",
+        "href": "/en/cmd/sort/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Compare category",
+        "href": "/en/cmd/diff/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Macros category",
+        "href": "/en/cmd/macros/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Tools category",
+        "href": "/en/cmd/tools/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "AI category (ChatAI plug-in)",
+        "href": "/en/cmd/ai/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Plug-ins category",
+        "href": "/en/cmd/plugins/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "External Tools category",
+        "href": "/en/cmd/external_tools/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Window category",
+        "href": "/en/cmd/window/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Help category",
+        "href": "/en/cmd/help/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Common Keyboard Shortcuts",
+        "href": "/en/cmd/common_keyboard_shortcuts",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "All Keyboard Shortcuts",
+        "href": "/en/cmd/all_keyboard_shortcuts",
+        "external": false,
+        "children": []
+      }
+    ],
+    "/en/dlg/": [
+      {
+        "text": "Save All with Encoding dialog box",
+        "href": "/en/dlg/save_all_as/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Advanced Open dialog box",
+        "href": "/en/dlg/advanced_open/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Detect All Result dialog box",
+        "href": "/en/dlg/detect_result/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "File Verification Results Dialog Box",
+        "href": "/en/dlg/file_verify_result/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Undo/Redo History dialog box",
+        "href": "/en/dlg/undo_history/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Repeat dialog box",
+        "href": "/en/dlg/repeat_count/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Select Location dialog box",
+        "href": "/en/dlg/select_location/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Insert Table dialog box",
+        "href": "/en/dlg/table/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Jump dialog box",
+        "href": "/en/dlg/jump/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Insert Numbering dialog box",
+        "href": "/en/dlg/insert_numbering/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "AutoFill dialog box",
+        "href": "/en/dlg/auto_fill/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Insert Special Character dialog box",
+        "href": "/en/dlg/insert_special/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Half-Width/Full-Width Conversion dialog box",
+        "href": "/en/dlg/convert/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Delete/Bookmark Duplicate Lines dialog box",
+        "href": "/en/dlg/delete_duplicate_advanced/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Move/Copy Columns dialog box",
+        "href": "/en/dlg/move_column/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Manage Columns dialog box",
+        "href": "/en/dlg/manage_columns/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Combine Columns dialog box",
+        "href": "/en/dlg/combine_columns/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Split Columns dialog box",
+        "href": "/en/dlg/split_column/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Combine Lines dialog box",
+        "href": "/en/dlg/combine_lines/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Pivot Table dialog box",
+        "href": "/en/dlg/pivot_table/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Unpivot dialog box",
+        "href": "/en/dlg/unpivot/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Join CSV dialog box",
+        "href": "/en/dlg/join_csv/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Extract Columns dialog box",
+        "href": "/en/dlg/extract_columns/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Advanced Sort dialog box",
+        "href": "/en/dlg/sort_multi/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Sort Selection dialog box",
+        "href": "/en/dlg/sort_sel/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Sort Columns dialog box",
+        "href": "/en/dlg/sort_columns/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Find dialog box",
+        "href": "/en/dlg/find/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Extract Options dialog box",
+        "href": "/en/dlg/extract_options/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Batch Options dialog box",
+        "href": "/en/dlg/batch_options/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Replace dialog box",
+        "href": "/en/dlg/replace/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Find in Files dialog box",
+        "href": "/en/dlg/find_in_files/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Replace in Files dialog box",
+        "href": "/en/dlg/replace_in_files/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Advanced dialog box",
+        "href": "/en/dlg/advanced/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Enter Number Range dialog box",
+        "href": "/en/dlg/number_range/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Fuzzy Matching Options dialog box",
+        "href": "/en/dlg/fuzzy_options/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Extract Frequent Strings dialog box",
+        "href": "/en/dlg/extract_frequent/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Advanced Filter dialog box",
+        "href": "/en/dlg/advanced_filter/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Filter Extract Options dialog box",
+        "href": "/en/dlg/filter_extract_options/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Character Code Value dialog box",
+        "href": "/en/dlg/character_code_value_dialog/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Configuration Properties",
+        "href": "/en/dlg/properties/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Define Configurations dialog box",
+        "href": "/en/dlg/configurations/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Configuration Associations dialog box",
+        "href": "/en/dlg/configuration_associations/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Customize dialog box",
+        "href": "/en/dlg/customize/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Customize Start Window dialog box",
+        "href": "/en/dlg/customize_start/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Associate with EmEditor dialog box",
+        "href": "/en/dlg/file_associate/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Clear History Now (on Exit) dialog box",
+        "href": "/en/dlg/clear_history/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Customize Tray Icon dialog box",
+        "href": "/en/dlg/tray/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Import and Export Wizard",
+        "href": "/en/dlg/import_export/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Customize Plug-ins dialog box",
+        "href": "/en/dlg/plugins/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "External Tools dialog box",
+        "href": "/en/dlg/tools/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "New Prompt dialog box",
+        "href": "/en/dlg/new_prompt/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Split a File wizard",
+        "href": "/en/dlg/split_to_files/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Combine Files wizard",
+        "href": "/en/dlg/combine_files/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Macro Temporary Options dialog box",
+        "href": "/en/dlg/macro_temp_options/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Customize Macros dialog box",
+        "href": "/en/dlg/macro_customize/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "About EmEditor dialog box",
+        "href": "/en/dlg/about/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Register Product dialog box",
+        "href": "/en/dlg/regist/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "How to Purchase dialog box",
+        "href": "/en/dlg/opening/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Registration Information dialog box",
+        "href": "/en/dlg/registration_info/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Filter/Sort dialog box",
+        "href": "/en/dlg/filter_propsheet/",
+        "external": false,
+        "children": []
+      }
+    ],
+    "/en/glossary/": [
+      {
+        "text": "All Commands",
+        "href": "/en/glossary/allcommands",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "ANSI",
+        "href": "/en/glossary/ansi",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "ASCII",
+        "href": "/en/glossary/ascii",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Big endian",
+        "href": "/en/glossary/bigendian",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "BOM",
+        "href": "/en/glossary/bom",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Bookmark",
+        "href": "/en/glossary/bookmark",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Byte Order Mark (BOM)",
+        "href": "/en/glossary/byteordermark",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Carriage Return",
+        "href": "/en/glossary/carriagereturn",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Character Class",
+        "href": "/en/glossary/characterclass",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Character Set",
+        "href": "/en/glossary/characterset",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Character String",
+        "href": "/en/glossary/characterstring",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "COM",
+        "href": "/en/glossary/com",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Command Line",
+        "href": "/en/glossary/commandline",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Component Object Model (COM)",
+        "href": "/en/glossary/componentobjectmodel",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "CR",
+        "href": "/en/glossary/cr",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Dialog Box",
+        "href": "/en/glossary/dialogbox",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Display Coordinates",
+        "href": "/en/glossary/displaycoordinates",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "DLL",
+        "href": "/en/glossary/dll",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Document Object Model (DOM)",
+        "href": "/en/glossary/documentobjectmodel",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "DOM",
+        "href": "/en/glossary/dom",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Dynamic Link Library (DLL)",
+        "href": "/en/glossary/dynamiclinklibrary",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Encoding",
+        "href": "/en/glossary/encoding",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Escape Sequence",
+        "href": "/en/glossary/escapesequence",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Event",
+        "href": "/en/glossary/event",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Extensible Markup Language (XML)",
+        "href": "/en/glossary/extensiblemarkuplanguage",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Extension",
+        "href": "/en/glossary/extension",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Full Width",
+        "href": "/en/glossary/fullwidth",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Half Width",
+        "href": "/en/glossary/halfwidth",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Hexadecimal",
+        "href": "/en/glossary/hexadecimal",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "HTML",
+        "href": "/en/glossary/html",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Hypertext Markup Language (HTML)",
+        "href": "/en/glossary/hypertextmarkuplanguage",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "IME",
+        "href": "/en/glossary/ime",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Input Method Editor (IME)",
+        "href": "/en/glossary/inputmethodeditor",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "JavaScript",
+        "href": "/en/glossary/javascript",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Kana",
+        "href": "/en/glossary/kana",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Katakana",
+        "href": "/en/glossary/katakana",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "LF",
+        "href": "/en/glossary/lf",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Line Feed",
+        "href": "/en/glossary/linefeed",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Literals",
+        "href": "/en/glossary/literals",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Little endian",
+        "href": "/en/glossary/littleendian",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Logical Coordinates",
+        "href": "/en/glossary/logicalcoordinates",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Logical Line",
+        "href": "/en/glossary/logicalline",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Macro",
+        "href": "/en/glossary/macro",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "MDI",
+        "href": "/en/glossary/mdi",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Message",
+        "href": "/en/glossary/message",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Metacharacters",
+        "href": "/en/glossary/metacharacters",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Multi Document Interface (MDI)",
+        "href": "/en/glossary/multidocumentinterface",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Null Character",
+        "href": "/en/glossary/nullcharacter",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Object Linking & Embedding (OLE)",
+        "href": "/en/glossary/ole",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Overwrite Mode",
+        "href": "/en/glossary/overwritemode",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Plug-in",
+        "href": "/en/glossary/plug-in",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Registry",
+        "href": "/en/glossary/registry",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Regular Expression",
+        "href": "/en/glossary/regularexpression",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Separator",
+        "href": "/en/glossary/separator",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "String",
+        "href": "/en/glossary/string",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Syntax File",
+        "href": "/en/glossary/syntaxfile",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "System Default Encoding",
+        "href": "/en/glossary/systemdefaultencoding",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "System Registry",
+        "href": "/en/glossary/systemregistry",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "System Tray",
+        "href": "/en/glossary/systemtray",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Toggle",
+        "href": "/en/glossary/toggle",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Tray Icon",
+        "href": "/en/glossary/trayicon",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Unicode",
+        "href": "/en/glossary/unicode",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Uniform Resource Locator (URL)",
+        "href": "/en/glossary/uniformresourcelocator",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "URL",
+        "href": "/en/glossary/url",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "UTF-7",
+        "href": "/en/glossary/utf-7",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "UTF-8",
+        "href": "/en/glossary/utf-8",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "VBScript",
+        "href": "/en/glossary/vbscript",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Web Browser",
+        "href": "/en/glossary/webbrowser",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Whitespace Character",
+        "href": "/en/glossary/whitespacecharacter",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Windows Scripting Host (WSH)",
+        "href": "/en/glossary/windowsscriptinghost",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Wrap",
+        "href": "/en/glossary/wrap",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Wrap Point",
+        "href": "/en/glossary/wrappoint",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "WSH",
+        "href": "/en/glossary/wsh",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "XML",
+        "href": "/en/glossary/xml",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "XML Parser",
+        "href": "/en/glossary/xmlparser",
+        "external": false,
+        "children": []
+      }
+    ],
+    "/en/history/": [
+      {
+        "text": "Version 26.4",
+        "href": "/en/history/v26_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 26.3",
+        "href": "/en/history/v26_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 26.2",
+        "href": "/en/history/v26_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 26.1",
+        "href": "/en/history/v26_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 26.0",
+        "href": "/en/history/v26_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 25.4",
+        "href": "/en/history/v25_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 25.3",
+        "href": "/en/history/v25_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 25.2",
+        "href": "/en/history/v25_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 25.1",
+        "href": "/en/history/v25_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 25.0",
+        "href": "/en/history/v25_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 24.5",
+        "href": "/en/history/v24_5",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 24.4",
+        "href": "/en/history/v24_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 24.3",
+        "href": "/en/history/v24_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 24.2",
+        "href": "/en/history/v24_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 24.1",
+        "href": "/en/history/v24_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 24.0",
+        "href": "/en/history/v24_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 23.1",
+        "href": "/en/history/v23_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 23.0",
+        "href": "/en/history/v23_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 22.5",
+        "href": "/en/history/v22_5",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 22.4",
+        "href": "/en/history/v22_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 22.3",
+        "href": "/en/history/v22_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 22.2",
+        "href": "/en/history/v22_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 22.1",
+        "href": "/en/history/v22_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 22.0",
+        "href": "/en/history/v22_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 21.9",
+        "href": "/en/history/v21_9",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 21.8",
+        "href": "/en/history/v21_8",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 21.7",
+        "href": "/en/history/v21_7",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 21.6",
+        "href": "/en/history/v21_6",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 21.5",
+        "href": "/en/history/v21_5",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 21.4",
+        "href": "/en/history/v21_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 21.3",
+        "href": "/en/history/v21_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 21.2",
+        "href": "/en/history/v21_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 21.1",
+        "href": "/en/history/v21_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 21.0",
+        "href": "/en/history/v21_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 20.9",
+        "href": "/en/history/v20_9",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 20.8",
+        "href": "/en/history/v20_8",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 20.7",
+        "href": "/en/history/v20_7",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 20.6",
+        "href": "/en/history/v20_6",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 20.5",
+        "href": "/en/history/v20_5",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 20.4",
+        "href": "/en/history/v20_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 20.3",
+        "href": "/en/history/v20_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 20.2",
+        "href": "/en/history/v20_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 20.1",
+        "href": "/en/history/v20_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 20.0",
+        "href": "/en/history/v20_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 19.9",
+        "href": "/en/history/v19_9",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 19.8",
+        "href": "/en/history/v19_8",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 19.7",
+        "href": "/en/history/v19_7",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 19.6",
+        "href": "/en/history/v19_6",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 19.5",
+        "href": "/en/history/v19_5",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 19.4",
+        "href": "/en/history/v19_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 19.3",
+        "href": "/en/history/v19_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 19.2",
+        "href": "/en/history/v19_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 19.1",
+        "href": "/en/history/v19_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 19.0",
+        "href": "/en/history/v19_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 18.9",
+        "href": "/en/history/v18_9",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 18.8",
+        "href": "/en/history/v18_8",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 18.7",
+        "href": "/en/history/v18_7",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 18.6",
+        "href": "/en/history/v18_6",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 18.5",
+        "href": "/en/history/v18_5",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 18.4",
+        "href": "/en/history/v18_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 18.3",
+        "href": "/en/history/v18_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 18.2",
+        "href": "/en/history/v18_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 18.1",
+        "href": "/en/history/v18_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 18.0",
+        "href": "/en/history/v18_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 17.9",
+        "href": "/en/history/v17_9",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 17.8",
+        "href": "/en/history/v17_8",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 17.7",
+        "href": "/en/history/v17_7",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 17.6",
+        "href": "/en/history/v17_6",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 17.5",
+        "href": "/en/history/v17_5",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 17.4",
+        "href": "/en/history/v17_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 17.3",
+        "href": "/en/history/v17_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 17.2",
+        "href": "/en/history/v17_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 17.1",
+        "href": "/en/history/v17_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 17.0",
+        "href": "/en/history/v17_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 16.9",
+        "href": "/en/history/v16_9",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 16.8",
+        "href": "/en/history/v16_8",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 16.7",
+        "href": "/en/history/v16_7",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 16.6",
+        "href": "/en/history/v16_6",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 16.5",
+        "href": "/en/history/v16_5",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 16.4",
+        "href": "/en/history/v16_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 16.3",
+        "href": "/en/history/v16_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 16.2",
+        "href": "/en/history/v16_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 16.1",
+        "href": "/en/history/v16_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 16.0",
+        "href": "/en/history/v16_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 15.9",
+        "href": "/en/history/v15_9",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 15.8",
+        "href": "/en/history/v15_8",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 15.7",
+        "href": "/en/history/v15_7",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 15.6",
+        "href": "/en/history/v15_6",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 15.5",
+        "href": "/en/history/v15_5",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 15.4",
+        "href": "/en/history/v15_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 15.3",
+        "href": "/en/history/v15_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 15.2",
+        "href": "/en/history/v15_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 15.1",
+        "href": "/en/history/v15_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 15.0",
+        "href": "/en/history/v15_0",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 14.9",
+        "href": "/en/history/v14_9",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 14.8",
+        "href": "/en/history/v14_8",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 14.7",
+        "href": "/en/history/v14_7",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 14.6",
+        "href": "/en/history/v14_6",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 14.5",
+        "href": "/en/history/v14_5",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 14.4",
+        "href": "/en/history/v14_4",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 14.3",
+        "href": "/en/history/v14_3",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 14.2",
+        "href": "/en/history/v14_2",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 14.1",
+        "href": "/en/history/v14_1",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 14",
+        "href": "/en/history/v1400",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 13",
+        "href": "/en/history/v1300",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 12",
+        "href": "/en/history/v1200",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 11",
+        "href": "/en/history/v1100",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 10",
+        "href": "/en/history/v1000",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 9",
+        "href": "/en/history/v900",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 8",
+        "href": "/en/history/v800",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 7.00",
+        "href": "/en/history/v700",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 6.00",
+        "href": "/en/history/v600",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 5.00",
+        "href": "/en/history/v500",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.13",
+        "href": "/en/history/v413",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.12",
+        "href": "/en/history/v412",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.11",
+        "href": "/en/history/v411",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.10",
+        "href": "/en/history/v410",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.09",
+        "href": "/en/history/v409",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.08",
+        "href": "/en/history/v408",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.07",
+        "href": "/en/history/v407",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.06",
+        "href": "/en/history/v406",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.05",
+        "href": "/en/history/v405",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.04",
+        "href": "/en/history/v404",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Version 4.03",
+        "href": "/en/history/v403",
+        "external": false,
+        "children": []
+      }
+    ],
+    "/en/howto/": [
+      {
+        "text": "File",
+        "href": "/en/howto/file/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Edit",
+        "href": "/en/howto/edit/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Search",
+        "href": "/en/howto/search/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "View",
+        "href": "/en/howto/view/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Customize",
+        "href": "/en/howto/customize/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Macros",
+        "href": "/en/howto/macro/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Plug-ins",
+        "href": "/en/howto/plugin/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Window",
+        "href": "/en/howto/window/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Offline Registration",
+        "href": "/en/howto/offline_registration/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Signing into EmEditor with Stripe",
+        "href": "/en/howto/stripe_sign_in/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Installation and Registration Guide",
+        "href": "/en/howto/registration/",
+        "external": false,
+        "children": []
+      }
+    ],
+    "/en/howto/file/file_commandline": [],
+    "/en/macro/": [
+      {
+        "text": "Features",
+        "href": "/en/macro/features/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Tutorial",
+        "href": "/en/macro/tutorial/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "AutoSaveProp Object",
+        "href": "/en/macro/auto_save_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "BackupProp Object",
+        "href": "/en/macro/backup_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "CharacterRange Object",
+        "href": "/en/macro/character_range/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "CharacterRanges Collection",
+        "href": "/en/macro/character_ranges/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "clipboardData Object",
+        "href": "/en/macro/clipboarddata/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Config Object",
+        "href": "/en/macro/config/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Configs Collection",
+        "href": "/en/macro/configs/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Csv Object",
+        "href": "/en/macro/csv/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "CsvList Collection",
+        "href": "/en/macro/csv_list/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "DisplayItem Object",
+        "href": "/en/macro/display_item/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "DisplayList Collection",
+        "href": "/en/macro/display_list/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "DisplayProp Object",
+        "href": "/en/macro/display_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Document Object",
+        "href": "/en/macro/document/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Documents Collection",
+        "href": "/en/macro/documents/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "DroppedFiles Collection",
+        "href": "/en/macro/dropped_files/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Editor Object",
+        "href": "/en/macro/editor/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "FileNewProp Object",
+        "href": "/en/macro/file_new_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "FileProp Object",
+        "href": "/en/macro/file_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "FileSaveProp Object",
+        "href": "/en/macro/file_save_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Filter Object",
+        "href": "/en/macro/filter/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Filters Collection",
+        "href": "/en/macro/filters/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "FontItem Object",
+        "href": "/en/macro/font_item/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "FontList Collection",
+        "href": "/en/macro/font_list/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "FontProp Object",
+        "href": "/en/macro/font_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "FuzzyOptions Object",
+        "href": "/en/macro/fuzzy_options/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "GeneralProp Object",
+        "href": "/en/macro/general_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "HighlightItem Object",
+        "href": "/en/macro/highlight_item/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "HighlightList Collection",
+        "href": "/en/macro/highlight_list/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "HighlightProp Object",
+        "href": "/en/macro/highlight_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "IndentProp Object",
+        "href": "/en/macro/indent_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Interface Object",
+        "href": "/en/macro/interface/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "KeyboardItem Object",
+        "href": "/en/macro/keyboard_item/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "KeyboardList Collection",
+        "href": "/en/macro/keyboard_list/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "KeyboardProp Object",
+        "href": "/en/macro/keyboard_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "LanguageServerProp Object",
+        "href": "/en/macro/language_server_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "LinkProp Object",
+        "href": "/en/macro/link_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "MarkProp Object",
+        "href": "/en/macro/mark_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Match Object",
+        "href": "/en/macro/match/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Matches Collection",
+        "href": "/en/macro/matches/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "NoWrapItem Object",
+        "href": "/en/macro/no_wrap_item/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "NoWrapList Collection",
+        "href": "/en/macro/no_wrap_list/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "NoWrapProp Object",
+        "href": "/en/macro/no_wrap_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "OutputBar Object",
+        "href": "/en/macro/output_bar/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Point Object",
+        "href": "/en/macro/point/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "PopupMenu Object",
+        "href": "/en/macro/popupmenu/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "PrintProp Object",
+        "href": "/en/macro/print_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Regex Object",
+        "href": "/en/macro/regex/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "ScrollProp Object",
+        "href": "/en/macro/scroll_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Selection Object",
+        "href": "/en/macro/selection/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Shell Object",
+        "href": "/en/macro/shell/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "SpellProp Object",
+        "href": "/en/macro/spell_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "WebBar Object",
+        "href": "/en/macro/web_bar/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Window Object",
+        "href": "/en/macro/window/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Windows Collection",
+        "href": "/en/macro/windows/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "WrapProp Object",
+        "href": "/en/macro/wrap_prop/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Constants",
+        "href": "/en/macro/const/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Script Directives",
+        "href": "/en/macro/directive/",
+        "external": false,
+        "children": []
+      }
+    ],
+    "/en/notice/": [
+      {
+        "text": "Copyright & Illegal Usage policy",
+        "href": "/en/notice/illegal_usage",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Coverage of the Help Document",
+        "href": "/en/notice/range",
+        "external": false,
+        "children": []
+      }
+    ],
+    "/en/plugin/": [
+      {
+        "text": "How To Create Plugins for EmEditor",
+        "href": "https://github.com/Emurasoft/tutorial",
+        "external": true,
+        "children": []
+      },
+      {
+        "text": "Plug-in library files",
+        "href": "https://github.com/Emurasoft/emeditor-plugin-library",
+        "external": true,
+        "children": []
+      },
+      {
+        "text": "Sample plug-in source codes",
+        "href": "https://github.com/Emurasoft",
+        "external": true,
+        "children": []
+      },
+      {
+        "text": "CETLFrame Member Variables",
+        "href": "/en/plugin/member_variables/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Functions to Export",
+        "href": "/en/plugin/exports/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Messages",
+        "href": "/en/plugin/message/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Inline Functions",
+        "href": "/en/plugin/macro/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Command IDs",
+        "href": "/en/plugin/cmdid/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Events",
+        "href": "/en/plugin/event/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Structures",
+        "href": "/en/plugin/structure/",
+        "external": false,
+        "children": []
+      },
+      {
+        "text": "Messages to Plug-ins",
+        "href": "/en/plugin/plugin_message/",
+        "external": false,
+        "children": []
+      }
+    ],
+    "/en/purchase/": [],
+    "/en/support/": [],
+    "/en/support/registered_devices": [],
+    "/en/support/subscriptions": []
+  }
+}

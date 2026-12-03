@@ -1,0 +1,52 @@
+{
+  "en": {
+    "titleSuffix": "EmEditor Help",
+    "htmlLang": "en",
+    "homeFooterText": "© Copyright 2026 Emurasoft. Last updated on Nov 28, 2023.",
+    "previousTopicLabel": "Previous topic",
+    "nextTopicLabel": "Next topic",
+    "searchTitle": "Search — EmEditor Help",
+    "indexTitle": "Index — EmEditor Help",
+    "searchPlaceholder": "Search"
+  },
+  "ja": {
+    "titleSuffix": "EmEditor ヘルプ",
+    "htmlLang": "ja",
+    "homeFooterText": "© 著作権 2026 Emurasoft. 最終更新: 2024年08月29日",
+    "previousTopicLabel": "前のトピックへ",
+    "nextTopicLabel": "次のトピックへ",
+    "searchTitle": "検索 — EmEditor ヘルプ",
+    "indexTitle": "索引 — EmEditor ヘルプ",
+    "searchPlaceholder": "検索"
+  },
+  "ko": {
+    "titleSuffix": "EmEditor 문서",
+    "htmlLang": "ko",
+    "homeFooterText": "© 저작권 2026 Emurasoft. 최종 업데이트: 2023년 11월 28일",
+    "previousTopicLabel": "이전 항목",
+    "nextTopicLabel": "다음 항목",
+    "searchTitle": "검색 — EmEditor 문서",
+    "indexTitle": "색인 — EmEditor 문서",
+    "searchPlaceholder": "이동"
+  },
+  "zh-cn": {
+    "titleSuffix": "EmEditor 帮助",
+    "htmlLang": "zh-CN",
+    "homeFooterText": "© 版权所有 2026 Emurasoft. 最后更新于 2024 年 08 月 29 日.",
+    "previousTopicLabel": "上一主题",
+    "nextTopicLabel": "下一主题",
+    "searchTitle": "搜索 — EmEditor 帮助",
+    "indexTitle": "索引 — EmEditor 帮助",
+    "searchPlaceholder": ""
+  },
+  "zh-tw": {
+    "titleSuffix": "EmEditor 說明",
+    "htmlLang": "zh-TW",
+    "homeFooterText": "© 版權所有 2026 Emurasoft. 最後更新於 2024 年 08 月 29 日。",
+    "previousTopicLabel": "上個主題",
+    "nextTopicLabel": "下個主題",
+    "searchTitle": "搜尋 — EmEditor 說明",
+    "indexTitle": "索引 — EmEditor 說明",
+    "searchPlaceholder": ""
+  }
+}

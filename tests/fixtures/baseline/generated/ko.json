@@ -1,0 +1,14 @@
+{
+  "search": {
+    "title": "검색 — EmEditor 문서",
+    "canonical": "https://help.emeditor.com/ko/search",
+    "htmlLang": "ko",
+    "noindex": true
+  },
+  "genindex": {
+    "title": "색인 — EmEditor 문서",
+    "canonical": "https://help.emeditor.com/ko/genindex",
+    "htmlLang": "ko",
+    "noindex": false
+  }
+}
