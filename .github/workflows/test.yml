@@ -45,3 +45,5 @@ jobs:
         run: bun run check:output
       - name: Check served URLs
         run: bun run check:served-urls
+      - name: Check internal links and images
+        run: bun run check:links
