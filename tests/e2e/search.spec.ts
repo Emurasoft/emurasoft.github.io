@@ -13,3 +13,20 @@ for (const lang of LANGS) {
 		await expect(page.locator('.searchbox_wrapper')).toHaveCount(0);
 	});
 }
+
+test('the search box sits left of the language picker in a centered bar', async ({ page }) => {
+	const width = page.viewportSize()?.width ?? 0;
+	test.skip(width < 800, 'the search box is hidden below the site breakpoint');
+	await page.goto('/en/');
+	await expect(page.locator('#top_nav nav > div')).toHaveCSS('max-width', '1310px');
+	const search = page.locator('#searchbox');
+	const language = page.locator('#languageDropdown-title');
+	await expect(search).toBeVisible();
+	const searchBox = await search.boundingBox();
+	const languageBox = await language.boundingBox();
+	expect(searchBox).not.toBeNull();
+	expect(languageBox).not.toBeNull();
+	if (searchBox && languageBox) {
+		expect(searchBox.x).toBeLessThan(languageBox.x);
+	}
+});
