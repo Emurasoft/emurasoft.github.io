@@ -42,7 +42,7 @@ jobs:
       - name: Unit tests
         run: bun test
       - name: Build
-        run: bun run build
+        run: /usr/bin/time -v -o build-metrics.txt bun run build
       - name: Check build output
         run: bun run check:output
       - name: Check served URLs
@@ -51,5 +51,9 @@ jobs:
         run: bun run check:links
       - name: Check content parity against the Sphinx baseline
         run: bun run check:parity
+      - name: Check build budget
+        run: |
+          set -o pipefail
+          bun run check:budget --time-file build-metrics.txt | tee -a "$GITHUB_STEP_SUMMARY"
       - name: End-to-end tests
         run: bunx playwright test
