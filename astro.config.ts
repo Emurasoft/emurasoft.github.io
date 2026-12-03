@@ -19,6 +19,13 @@ export default defineConfig({
 		format: 'file',
 	},
 	outDir: './dist/web',
+	// Rendering 11,000+ pages serially takes most of the build. Workers load
+	// only the languages they render because route enumeration no longer reads
+	// site data. The default worker count (CPU cores minus one) oversubscribes
+	// this machine and is slower than eight workers.
+	experimental: {
+		parallelPrerender: { workers: 8 },
+	},
 	// The Help build is fully static and adds no client-side routing.
 	prefetch: false,
 	// The dev toolbar runs its own audits that are irrelevant to this site.
