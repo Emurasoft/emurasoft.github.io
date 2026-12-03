@@ -1,18 +1,17 @@
 import { Glob } from 'bun';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import legacyRedirectsData from '../src/data/legacy-redirects.json';
 import { entryOutputFile } from '../src/lib/help-url';
+import { redirectOutputFile, type LegacyRedirect } from '../src/lib/legacy-redirects';
 import { BUILD_LANGS, LANGS } from '../src/lib/langs';
 
 const ROOT = resolve(import.meta.dir, '..');
 const OUT_DIR = 'dist/web';
-const LANG = BUILD_LANGS[0];
-const CONTENT_ROOT = `src/content/help/${LANG}`;
 const SAMPLE_FILES = ['en/index.html', 'en/404.html', 'en/cmd/index.html', 'en/cmd/csv/align_center.html'];
-const GENERATED_FILES = ['en/search.html', 'en/genindex.html'];
 const ROOT_FILES = ['index.html', '404.html', 'robots.txt', 'sitemap_index.xml', '_headers'];
 const SITEMAP_FILES = LANGS.map((lang) => `${lang}/sitemap.xml`);
-const OTHER_LANG_DIRS = ['ja', 'ko', 'zh-cn', 'zh-tw'];
+const REDIRECTS = legacyRedirectsData as LegacyRedirect[];
 
 function normalize(path: string): string {
 	return path.split('\\').join('/');
@@ -20,22 +19,31 @@ function normalize(path: string): string {
 
 async function listExpectedOutputs(): Promise<Set<string>> {
 	const expected = new Set<string>();
-	const glob = new Glob('**/*.md');
-	for await (const relative of glob.scan({ cwd: join(ROOT, CONTENT_ROOT) })) {
-		const docname = normalize(relative).slice(0, -'.md'.length);
-		expected.add(entryOutputFile(LANG, docname));
+	for (const lang of BUILD_LANGS) {
+		const contentRoot = `src/content/help/${lang}`;
+		for await (const relative of new Glob('**/*.md').scan({ cwd: join(ROOT, contentRoot) })) {
+			const docname = normalize(relative).slice(0, -'.md'.length);
+			expected.add(entryOutputFile(lang, docname));
+		}
+		expected.add(`${lang}/search.html`);
+		expected.add(`${lang}/genindex.html`);
 	}
-	for (const file of GENERATED_FILES) {
-		expected.add(file);
+	for (const redirect of REDIRECTS) {
+		expected.add(redirectOutputFile(redirect));
 	}
 	return expected;
 }
 
 async function listActualOutputs(): Promise<Set<string>> {
 	const actual = new Set<string>();
-	const glob = new Glob('**/*.html');
-	for await (const relative of glob.scan({ cwd: join(ROOT, OUT_DIR, LANG) })) {
-		actual.add(`${LANG}/${normalize(relative)}`);
+	for (const lang of LANGS) {
+		const directory = join(ROOT, OUT_DIR, lang);
+		if (!existsSync(directory)) {
+			continue;
+		}
+		for await (const relative of new Glob('**/*.html').scan({ cwd: directory })) {
+			actual.add(`${lang}/${normalize(relative)}`);
+		}
 	}
 	return actual;
 }
@@ -44,18 +52,6 @@ function checkFiles(files: string[], problems: string[]): void {
 	for (const file of files) {
 		if (!existsSync(join(ROOT, OUT_DIR, file))) {
 			problems.push(`missing output: ${file}`);
-		}
-	}
-}
-
-async function checkOtherLanguages(problems: string[]): Promise<void> {
-	for (const lang of OTHER_LANG_DIRS) {
-		const directory = join(ROOT, OUT_DIR, lang);
-		if (!existsSync(directory)) {
-			continue;
-		}
-		for await (const relative of new Glob('**/*.html').scan({ cwd: directory })) {
-			problems.push(`unexpected language output: ${lang}/${normalize(relative)}`);
 		}
 	}
 }
@@ -77,7 +73,6 @@ async function main(): Promise<void> {
 	checkFiles(ROOT_FILES, problems);
 	checkFiles(SITEMAP_FILES, problems);
 	checkFiles(SAMPLE_FILES, problems);
-	await checkOtherLanguages(problems);
 	for (const problem of problems) {
 		console.error(`check-output: ${problem}`);
 	}
@@ -85,8 +80,9 @@ async function main(): Promise<void> {
 		process.exitCode = 1;
 		return;
 	}
+	const pageCount = expected.size - REDIRECTS.length;
 	console.log(
-		`Checked ${expected.size} English pages, ${ROOT_FILES.length} root files, and ${SITEMAP_FILES.length} sitemaps.`,
+		`Checked ${pageCount} content pages, ${REDIRECTS.length} redirect pages, ${ROOT_FILES.length} root files, and ${SITEMAP_FILES.length} sitemaps.`,
 	);
 }
 
