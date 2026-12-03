@@ -150,14 +150,15 @@ Read visible text and link targets for a section. The page content sits in `div.
 }
 ```
 
-Open the language menu, then read only the links the browser is showing. The menu is a click toggle: clicking `#languageDropdown-title` adds `.active` to `#languageDropdown`, and its links are in the DOM but hidden until then, so `visibleOnly` keeps a closed menu from adding them to the answer:
+Open the language menu, then read only the links the browser is showing. The menu is a Basecoat dropdown menu: hovering or clicking `#languageDropdown-title` sets `aria-expanded="true"` on it and reveals `#languageDropdown-menu`. Its links are in the DOM but hidden until then, and the panel fades in over 150 ms, so add a short `wait` when a read depends on the panel being visible; `visibleOnly` keeps a closed menu from adding them to the answer:
 
 ```json
 {
   "url": "/ja/cmd/",
   "actions": [
     { "type": "click", "selector": "#languageDropdown-title" },
-    { "type": "text", "selector": ".languageDropdown-content a", "visibleOnly": true }
+    { "type": "wait", "ms": 300 },
+    { "type": "text", "selector": "#languageDropdown-menu a", "visibleOnly": true }
   ]
 }
 ```
