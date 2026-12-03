@@ -64,10 +64,5 @@ export default defineConfig({
 	// generation, so no `markdown` processor is configured here.
 	// `file` format writes `en.html` and `en/cmd.html`; the integration moves
 	// those to the `index.html` paths the Help URLs use.
-	integrations: [
-		contentWatchIntegration(),
-		outputShapeIntegration(),
-		sitemapIntegration(),
-		redirectsIntegration(),
-	],
+	integrations: [contentWatchIntegration(), outputShapeIntegration(), sitemapIntegration(), redirectsIntegration()],
 });

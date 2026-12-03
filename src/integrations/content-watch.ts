@@ -31,7 +31,7 @@ export function contentWatchIntegration(): AstroIntegration {
 									const watchers: FSWatcher[] = [];
 									let timer: ReturnType<typeof setTimeout> | undefined;
 									let warned = false;
-									const reload = () => {
+									function reload(): void {
 										if (timer !== undefined) {
 											clearTimeout(timer);
 										}
@@ -40,7 +40,7 @@ export function contentWatchIntegration(): AstroIntegration {
 											clearSiteCache();
 											sendFullReload(server);
 										}, DEBOUNCE_MS);
-									};
+									}
 									for (const lang of LANGS) {
 										try {
 											watchers.push(watch(resolve(contentRoot, lang), { recursive: true }, reload));
@@ -53,7 +53,7 @@ export function contentWatchIntegration(): AstroIntegration {
 											}
 										}
 									}
-									const close = () => {
+									function close(): void {
 										if (timer !== undefined) {
 											clearTimeout(timer);
 											timer = undefined;
@@ -61,7 +61,7 @@ export function contentWatchIntegration(): AstroIntegration {
 										for (const watcher of watchers) {
 											watcher.close();
 										}
-									};
+									}
 									server.httpServer?.once('close', close);
 								},
 							},
