@@ -31,6 +31,13 @@ function referenceKind(node: NavNode): string {
 	}
 	return 'internal';
 }
+
+function currentAttribute(node: NavNode): 'page' | undefined {
+	if (isAnchorCurrent(node)) {
+		return 'page';
+	}
+	return undefined;
+}
 ---
 
 <SidebarToggleButton
@@ -38,7 +45,7 @@ function referenceKind(node: NavNode): string {
 	controls="sidebar"
 	label="Show sidebar"
 	hidden
-	class="fixed left-0 top-navbar z-30 bg-surface p-2"
+	class="fixed left-0 top-navbar z-30 bg-surface"
 />
 
 <div
@@ -53,7 +60,7 @@ function referenceKind(node: NavNode): string {
 				id="toggle_sidebar"
 				controls="sidebar"
 				label="Hide sidebar"
-				class="rounded-[0.2rem] bg-transparent p-1 max-site:p-2"
+				expanded
 			/>
 		</div>
 		<ul class:list={['list-none p-0', { current: section !== null }]}>
@@ -67,6 +74,7 @@ function referenceKind(node: NavNode): string {
 							{ current: isAnchorCurrent(node) },
 						]}
 						href={node.href}
+						aria-current={currentAttribute(node)}
 					>
 						{node.text}
 					</a>
@@ -82,6 +90,7 @@ function referenceKind(node: NavNode): string {
 											{ current: isAnchorCurrent(child) },
 										]}
 										href={child.href}
+										aria-current={currentAttribute(child)}
 									>
 										{child.text}
 									</a>
