@@ -1,6 +1,18 @@
+import { THEME_STORAGE_KEY } from '../../src/lib/theme';
 import { expect, test } from './helpers';
 
 test('a dark system preference selects dark on a first visit', async ({ page }) => {
+	await page.emulateMedia({ colorScheme: 'dark' });
+	await page.goto('/en/');
+	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
+	const stored = await page.evaluate((key) => localStorage.getItem(key), THEME_STORAGE_KEY);
+	expect(stored).toBeNull();
+});
+
+test('an invalid saved mode falls back to the system preference', async ({ page }) => {
+	await page.addInitScript((key) => {
+		localStorage.setItem(key, 'sepia');
+	}, THEME_STORAGE_KEY);
 	await page.emulateMedia({ colorScheme: 'dark' });
 	await page.goto('/en/');
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
@@ -51,7 +63,7 @@ test('the chosen mode survives a reload', async ({ page }) => {
 	await page.goto('/en/');
 	await page.locator('#mode_toggle').click();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
-	expect(await page.evaluate(() => localStorage.getItem('piccoloThemeMode'))).toBe('dark');
+	expect(await page.evaluate((key) => localStorage.getItem(key), THEME_STORAGE_KEY)).toBe('dark');
 	await page.reload();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
 });

@@ -1,4 +1,4 @@
-const THEME_STORAGE_KEY = 'piccoloThemeMode';
+import { isThemeMode, nextThemeMode, THEME_STORAGE_KEY, type ThemeMode } from '../lib/theme';
 
 document.addEventListener('DOMContentLoaded', initHelp);
 
@@ -20,7 +20,7 @@ function setupThemeToggle(): void {
 	toggle.setAttribute('title', currentMode());
 	toggle.addEventListener('click', (event) => {
 		event.preventDefault();
-		const mode = nextMode(currentMode());
+		const mode = nextThemeMode(currentMode());
 		document.documentElement.dataset.mode = mode;
 		try {
 			localStorage.setItem(THEME_STORAGE_KEY, mode);
@@ -31,23 +31,10 @@ function setupThemeToggle(): void {
 	});
 }
 
-function currentMode(): string {
+function currentMode(): ThemeMode {
 	const mode = document.documentElement.dataset.mode;
-	if (mode === 'dark') {
-		return 'dark';
-	}
-	if (mode === 'darkest') {
-		return 'darkest';
-	}
-	return 'light';
-}
-
-function nextMode(mode: string): string {
-	if (mode === 'light') {
-		return 'dark';
-	}
-	if (mode === 'dark') {
-		return 'darkest';
+	if (isThemeMode(mode)) {
+		return mode;
 	}
 	return 'light';
 }
