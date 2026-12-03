@@ -1,7 +1,6 @@
 // Assets-only Worker serving the Astro build in dist/web. There is no Worker
-// script. Until the cutover, deploy-workers.yml still stages the Sphinx output
-// into help_pages, so that workflow's deploy step fails while the previous
-// Worker version keeps serving.
+// script. deploy-workers.yml builds the site with Bun and deploys this
+// directory.
 {
   "name": "emeditor-help",
   "compatibility_date": "2026-11-17",
