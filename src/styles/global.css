@@ -70,3 +70,105 @@
 	--color-code: rgb(255 255 255 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.1);
 }
+
+@layer components {
+	.body :where(h1, h2, h3, h4, h5, h6, b, strong) {
+		@apply font-bold;
+	}
+
+	.body :where(h1) {
+		@apply mt-[0.8rem] mb-2 text-[2rem];
+	}
+
+	.body :where(h2) {
+		@apply mt-16 mb-2 text-2xl;
+	}
+
+	.body :where(h1 + h2) {
+		@apply mt-10;
+	}
+
+	.body :where(h3) {
+		@apply mt-8 mb-2 text-[1.17rem];
+	}
+
+	.body :where(h4, h5, h6) {
+		@apply mt-6 mb-2 text-base;
+	}
+
+	.body :where(p) {
+		@apply my-4 text-base leading-normal;
+	}
+
+	.body :where(li) {
+		@apply text-base leading-normal;
+	}
+
+	.body :where(li p) {
+		@apply mt-0 mb-2;
+	}
+
+	.body :where(ul) {
+		@apply my-4 list-disc pl-8;
+	}
+
+	.body :where(ol) {
+		@apply my-4 list-decimal pl-8;
+	}
+
+	.body :where(blockquote) {
+		@apply mx-10 my-4;
+	}
+
+	.body :where(dd) {
+		@apply ml-6;
+	}
+
+	.body :where(dd ul, dd ol) {
+		@apply pl-4;
+	}
+
+	.body :where(a) {
+		@apply text-link no-underline;
+	}
+
+	.body :where(img) {
+		@apply max-w-full;
+	}
+
+	.body :where(hr) {
+		@apply my-8 h-px border-0 bg-line;
+	}
+
+	.body :where(table) {
+		@apply border-collapse;
+	}
+
+	.body :where(th, td) {
+		@apply box-border border border-line p-2 px-4;
+	}
+
+	.body :where(th) {
+		@apply font-bold;
+	}
+
+	.body :where(th p, td p, th ul, td ul) {
+		@apply my-[0.3rem];
+	}
+
+	.body :where(th ul, td ul) {
+		@apply pl-4;
+	}
+
+	.body :where(pre) {
+		@apply box-border my-2 overflow-x-auto rounded-[0.2rem] bg-code px-4 py-[0.2rem] font-mono text-[0.9rem] text-ink;
+	}
+
+	.body :where(pre code) {
+		@apply bg-transparent p-0 text-inherit;
+	}
+
+	.body :where(:not(pre) > code) {
+		@apply rounded-[0.2rem] bg-code-inline px-1 py-0.5 font-mono text-[0.9em];
+	}
+}
