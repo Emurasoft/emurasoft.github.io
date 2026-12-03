@@ -1,0 +1,14 @@
+{
+  "search": {
+    "title": "搜索 — EmEditor 帮助",
+    "canonical": "https://help.emeditor.com/zh-cn/search",
+    "htmlLang": "zh-CN",
+    "noindex": true
+  },
+  "genindex": {
+    "title": "索引 — EmEditor 帮助",
+    "canonical": "https://help.emeditor.com/zh-cn/genindex",
+    "htmlLang": "zh-CN",
+    "noindex": false
+  }
+}

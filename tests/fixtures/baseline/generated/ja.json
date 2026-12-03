@@ -1,0 +1,14 @@
+{
+  "search": {
+    "title": "検索 — EmEditor ヘルプ",
+    "canonical": "https://help.emeditor.com/ja/search",
+    "htmlLang": "ja",
+    "noindex": true
+  },
+  "genindex": {
+    "title": "索引 — EmEditor ヘルプ",
+    "canonical": "https://help.emeditor.com/ja/genindex",
+    "htmlLang": "ja",
+    "noindex": false
+  }
+}

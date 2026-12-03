@@ -34,5 +34,6 @@ sphinxcontrib-jsmath==2.0.0
 sphinxcontrib-qthelp==2.0.0
 sphinxcontrib-serializinghtml==2.0.0
 tomli==2.5.0
+tzdata==2026.6
 uc-micro-py==2.0.0
 urllib3==2.8.0

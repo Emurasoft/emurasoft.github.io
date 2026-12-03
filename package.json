@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "baseline": "bun run scripts/build-baseline.ts",
+    "baseline:verify": "bun run scripts/build-baseline.ts --verify"
+  },
+  "devDependencies": {
+    "fast-xml-parser": "^5.3.2",
+    "node-html-parser": "^7.0.1"
+  }
+}
