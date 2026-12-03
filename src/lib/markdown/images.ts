@@ -1,0 +1,89 @@
+import { defineMdastPlugin } from 'satteri';
+import { isExternalHref } from '../help-url';
+import { isBuildLang, type Lang } from '../langs';
+import { helpPageInfo, imageFileExists, loadAllowlist } from './context';
+
+/**
+ * Rewrite a Markdown image source to the served `_images` URL. Images that
+ * are missing from `public/<lang>/_images` fail unless allowlisted. Languages
+ * this build does not render are lenient: they still rewrite to the served
+ * URL, so Astro never emits an import for a path that may not exist.
+ */
+export function rewriteImageUrl(
+	src: string,
+	lang: Lang,
+	docname: string,
+	allowlist: ReadonlySet<string>,
+	imageExists: (basename: string) => boolean,
+	strict = true,
+): string {
+	const trimmed = src.trim();
+	if (trimmed === '' || trimmed.startsWith('/') || trimmed.startsWith('#') || isExternalHref(trimmed)) {
+		return src;
+	}
+	const { path, suffix } = splitSuffix(trimmed);
+	const basename = basenameOf(path);
+	if (basename !== '' && imageExists(basename)) {
+		return `/${lang}/_images/${basename}${suffix}`;
+	}
+	if (!strict && basename !== '') {
+		return `/${lang}/_images/${basename}${suffix}`;
+	}
+	if (allowlist.has(src) || allowlist.has(trimmed)) {
+		return src;
+	}
+	throw new Error(`Unresolved internal image "${src}" in ${lang}/${docname}.md`);
+}
+
+/**
+ * Runs before Sätteri's collect-images plugin. Rewriting to a root-absolute
+ * URL keeps Astro from emitting an import for a path relative to the page.
+ */
+export const helpImagesPlugin = defineMdastPlugin({
+	name: 'help-images',
+	image(node, ctx) {
+		const page = helpPageInfo(ctx.fileURL);
+		if (page === null) {
+			return;
+		}
+		const allowlist = loadAllowlist();
+		const strict = isBuildLang(page.lang);
+		const rewritten = rewriteImageUrl(
+			node.url,
+			page.lang,
+			page.docname,
+			allowlist,
+			(basename) => imageFileExists(page.lang, basename),
+			strict,
+		);
+		if (rewritten !== node.url) {
+			ctx.setField(node, 'url', rewritten);
+		}
+	},
+});
+
+function splitSuffix(src: string): { path: string; suffix: string } {
+	let path = src;
+	let suffix = '';
+	const hash = path.indexOf('#');
+	if (hash >= 0) {
+		suffix = path.slice(hash);
+		path = path.slice(0, hash);
+	}
+	const question = path.indexOf('?');
+	if (question >= 0) {
+		suffix = path.slice(question) + suffix;
+		path = path.slice(0, question);
+	}
+	return { path, suffix };
+}
+
+function basenameOf(path: string): string {
+	const slash = path.lastIndexOf('/');
+	const raw = slash >= 0 ? path.slice(slash + 1) : path;
+	try {
+		return decodeURIComponent(raw);
+	} catch {
+		return raw;
+	}
+}

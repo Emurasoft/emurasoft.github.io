@@ -13,7 +13,7 @@
 3. EmEditorをまだインストールしていない場合は、EmEditorをインストールしてください。
   - EmEditor はユーザーごとにインストールすることをお勧めしますが、コンピューターごとにインストールする必要がある場合は、[インストールおよび登録ガイド](https://help.emeditor.com/en/howto/registration/)を参照してください。
 4. すでに EmEditor を登録している場合は、[登録情報](../../dlg/registration_info/index) を使用して登録を解除してください。
-5. EmEditor を閉じます。[コマンド ライン オプション](commandline_options) `/ol "licenseFilePath"` を使用します。`licenseFilePath` はライセンス ファイルの完全パスです。以下はコマンドの例です。
+5. EmEditor を閉じます。[コマンド ライン オプション](../file/file_commandline#commandline-options) `/ol "licenseFilePath"` を使用します。`licenseFilePath` はライセンス ファイルの完全パスです。以下はコマンドの例です。
 
 ```
 EmEditor.exe /ol "C:\Users\Example\emeditorLicenseFile-a7PT7Au3TOelfK1w.txt"

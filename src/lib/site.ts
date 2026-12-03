@@ -15,19 +15,24 @@ export interface LanguageSite {
 const CONTENT_ROOT = 'src/content/help';
 
 // The build reads every Markdown file once per language and shares the result
-// across route modules. Step 5 reads the files directly instead of through
-// `astro:content`: the collection's deferred-render entries import their local
-// images, and the Markdown pipeline rewrites those paths in step 6.
-const cache = new Map<Lang, Promise<LanguageSite>>();
+// across route modules and Markdown plugins. The loader reads the files
+// directly instead of through `astro:content` so plugins can run during the
+// content render without a second recursive collection load.
+const cache = new Map<Lang, LanguageSite>();
 
 export function getSiteData(lang: Lang): Promise<LanguageSite> {
+	return Promise.resolve(getSiteDataSync(lang));
+}
+
+/** Synchronous access for Markdown plugins, which cannot await site loading. */
+export function getSiteDataSync(lang: Lang): LanguageSite {
 	const cached = cache.get(lang);
 	if (cached !== undefined) {
 		return cached;
 	}
-	const loading = Promise.resolve(loadLanguage(lang));
-	cache.set(lang, loading);
-	return loading;
+	const site = loadLanguage(lang);
+	cache.set(lang, site);
+	return site;
 }
 
 function loadLanguage(lang: Lang): LanguageSite {

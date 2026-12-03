@@ -79,6 +79,63 @@ export function assignHeadingIds(texts: readonly string[]): string[] {
 	return ids;
 }
 
+export interface HeadingTargetItem {
+	text: string;
+	/** An explicit target normalized with makeHeadingId, or null when absent. */
+	target: string | null;
+}
+
+export interface HeadingTargetAssignment {
+	id: string;
+	/** A generated `idN` span emitted before the heading. */
+	spanId: string | null;
+	/** An explicit target span emitted before the heading. */
+	targetId: string | null;
+}
+
+/**
+ * Assign IDs to headings that may carry an explicit MyST target. The rules
+ * mirror docutils: an adjacent target with the same normalized name becomes
+ * the heading ID and still consumes an `idN` fallback, while a differing
+ * target gets a span and the heading keeps its generated ID.
+ */
+export function assignHeadingIdsWithTargets(items: readonly HeadingTargetItem[]): HeadingTargetAssignment[] {
+	const used = new Set<string>();
+	const assignments: HeadingTargetAssignment[] = [];
+	let counter = 0;
+	function fallback(): string {
+		let candidate: string;
+		do {
+			counter += 1;
+			candidate = `id${counter}`;
+		} while (used.has(candidate));
+		used.add(candidate);
+		return candidate;
+	}
+	for (const item of items) {
+		const auto = makeHeadingId(item.text);
+		const target = item.target === null ? '' : makeHeadingId(item.target);
+		if (target !== '' && target === auto) {
+			used.add(target);
+			assignments.push({ id: target, spanId: fallback(), targetId: null });
+			continue;
+		}
+		let id = auto;
+		if (id === '' || used.has(id)) {
+			id = fallback();
+		} else {
+			used.add(id);
+		}
+		let targetId: string | null = null;
+		if (target !== '') {
+			used.add(target);
+			targetId = target;
+		}
+		assignments.push({ id, spanId: null, targetId });
+	}
+	return assignments;
+}
+
 function translate(text: string): string {
 	let out = '';
 	for (const character of text) {

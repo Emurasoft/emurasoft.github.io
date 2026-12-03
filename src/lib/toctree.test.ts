@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { parseToctrees, resolveToctreeTarget } from './toctree';
+import { parseToctreeBody, parseToctrees, resolveToctreeTarget } from './toctree';
 
 describe('parseToctrees', () => {
 	test('reads a visible toctree', () => {
@@ -67,6 +67,24 @@ describe('parseToctrees', () => {
 		expect(() => parseToctrees('```{toctree}\nchild\n', 'en/index.md')).toThrow(
 			'Unterminated {toctree} block in en/index.md',
 		);
+	});
+});
+
+describe('parseToctreeBody', () => {
+	test('parses the body of a toctree directive', () => {
+		expect(parseToctreeBody(':maxdepth: 2\ncmd/index\n')).toEqual({
+			hidden: false,
+			maxDepth: 2,
+			entries: [{ text: null, target: 'cmd/index', external: false }],
+		});
+	});
+
+	test('parses hidden and external entries', () => {
+		expect(parseToctreeBody(':hidden:\nSite <https://example.com>\n')).toEqual({
+			hidden: true,
+			maxDepth: null,
+			entries: [{ text: 'Site', target: 'https://example.com', external: true }],
+		});
 	});
 });
 

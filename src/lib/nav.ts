@@ -175,7 +175,7 @@ function appendTopLevel(
 	nodes.push(internalNode(lang, index, fromDocname, entry, docname));
 }
 
-function buildChildren(lang: Lang, index: HelpIndex, pages: PageMap, docname: string): NavNode[] {
+export function buildChildren(lang: Lang, index: HelpIndex, pages: PageMap, docname: string): NavNode[] {
 	const nodes: NavNode[] = [];
 	for (const block of requirePage(pages, docname).blocks) {
 		if (block.beforeFirstHeading) {
@@ -231,7 +231,7 @@ function visit(
 	}
 }
 
-function nodeForEntry(lang: Lang, index: HelpIndex, fromDocname: string, entry: ToctreeEntry): NavNode {
+export function nodeForEntry(lang: Lang, index: HelpIndex, fromDocname: string, entry: ToctreeEntry): NavNode {
 	if (entry.external) {
 		return externalNode(fromDocname, entry);
 	}

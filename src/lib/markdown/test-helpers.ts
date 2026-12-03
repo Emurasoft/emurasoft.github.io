@@ -1,0 +1,38 @@
+import { markdownToHast } from 'satteri';
+import type { ContentIndexItem } from '../content-index';
+import type { ParsedToctrees } from '../toctree';
+import type { HelpTransformContext } from './context';
+import type { HelpHastTree } from './transform';
+
+const DOCNAMES = ['index', 'guide/index', 'guide/page', 'guide/other', 'guide/parent', 'guide/child'];
+
+export function makeContext(overrides: Partial<HelpTransformContext> = {}): HelpTransformContext {
+	const index = new Map<string, ContentIndexItem>();
+	for (const docname of DOCNAMES) {
+		index.set(docname, {
+			lang: 'en',
+			docname,
+			title: docname,
+			orphan: false,
+			sourcePath: `en/${docname}.md`,
+		});
+	}
+	const pages = new Map<string, ParsedToctrees>();
+	return {
+		page: { lang: 'en', docname: 'guide/page', sourcePath: 'en/guide/page.md' },
+		index,
+		pages,
+		version: '26.4.1',
+		labels: {
+			pro: { title: 'EmEditor Professional only', label: '[P]' },
+			profree: { title: 'EmEditor Professional and EmEditor Free', label: '[PF]' },
+		},
+		allowlist: new Set<string>(),
+		imageExists: () => true,
+		...overrides,
+	};
+}
+
+export function hastTree(markdown: string): HelpHastTree {
+	return markdownToHast(markdown) as unknown as HelpHastTree;
+}

@@ -16,6 +16,16 @@ export interface SubstitutionOptions {
 	release?: boolean;
 }
 
+export interface SubstitutionLabel {
+	title: string;
+	label: string;
+}
+
+export interface SubstitutionLabels {
+	pro: SubstitutionLabel;
+	profree: SubstitutionLabel;
+}
+
 interface Tooltips {
 	pro: string;
 	profree: string;
@@ -60,13 +70,21 @@ export function readVersion(path = 'version', options: VersionOptions = {}): str
 	return version;
 }
 
-export function getSubstitutions(lang: Lang, options: SubstitutionOptions = {}): Substitutions {
-	const version = options.version ?? readVersion('version', { release: options.release });
+export function getSubstitutionLabels(lang: Lang): SubstitutionLabels {
 	const tooltips = TOOLTIPS[lang];
 	return {
+		pro: { title: tooltips.pro, label: '[P]' },
+		profree: { title: tooltips.profree, label: '[PF]' },
+	};
+}
+
+export function getSubstitutions(lang: Lang, options: SubstitutionOptions = {}): Substitutions {
+	const version = options.version ?? readVersion('version', { release: options.release });
+	const labels = getSubstitutionLabels(lang);
+	return {
 		version,
-		pro: wrapper(tooltips.pro, '[P]'),
-		profree: wrapper(tooltips.profree, '[PF]'),
+		pro: wrapper(labels.pro),
+		profree: wrapper(labels.profree),
 	};
 }
 
@@ -77,6 +95,6 @@ function missingVersion(path: string, options: VersionOptions): string {
 	return DEFAULT_VERSION;
 }
 
-function wrapper(title: string, label: string): string {
-	return `<sup title="${title}" style="cursor: help;">${label}</sup>`;
+function wrapper(label: SubstitutionLabel): string {
+	return `<sup title="${label.title}" style="cursor: help;">${label.label}</sup>`;
 }

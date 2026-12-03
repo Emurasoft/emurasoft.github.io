@@ -1,0 +1,113 @@
+import { readFileSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import type { Code } from 'mdast';
+import { defineMdastPlugin } from 'satteri';
+import { helpPageInfo } from './context';
+
+export interface IncludedText {
+	text: string;
+	lastDepth: number;
+}
+
+const FENCE_OPEN = /^ {0,3}(`{3,}|~{3,})/;
+const FENCE_CLOSE = /^ {0,3}(`{3,}|~{3,})\s*$/;
+const HEADING = /^( {0,3})(#{1,6})(?=\s|$)/;
+const OPTION = /^\s*:[A-Za-z0-9_-]+:/;
+
+/**
+ * Shift included ATX headings so the first one nests under the last page
+ * heading. The included file keeps its own relative structure.
+ */
+export function normalizeIncludedHeadings(text: string, currentDepth: number): IncludedText {
+	const lines = text.split(/\r?\n/);
+	const stack: number[] = [];
+	let lastDepth = currentDepth;
+	let fence: { marker: string; length: number } | null = null;
+	for (let index = 0; index < lines.length; index++) {
+		const line = lines[index];
+		if (fence !== null) {
+			const closing = FENCE_CLOSE.exec(line);
+			if (closing !== null && closing[1][0] === fence.marker && closing[1].length >= fence.length) {
+				fence = null;
+			}
+			continue;
+		}
+		const opening = FENCE_OPEN.exec(line);
+		if (opening !== null) {
+			fence = { marker: opening[1][0], length: opening[1].length };
+			continue;
+		}
+		const heading = HEADING.exec(line);
+		if (heading === null) {
+			continue;
+		}
+		const literal = heading[2].length;
+		while (stack.length > 0 && stack[stack.length - 1] >= literal) {
+			stack.pop();
+		}
+		stack.push(literal);
+		const depth = Math.min(6, currentDepth + stack.length);
+		lines[index] = `${heading[1]}${'#'.repeat(depth)}${line.slice(heading[0].length)}`;
+		lastDepth = depth;
+	}
+	return { text: lines.join('\n'), lastDepth };
+}
+
+/**
+ * Splice top-level `{include}` fences into the mdast tree as raw Markdown.
+ * The included file is resolved relative to the page.
+ */
+export const helpIncludesPlugin = defineMdastPlugin({
+	name: 'help-includes',
+	options: { position: true },
+	before(root, ctx) {
+		if (ctx.fileURL === undefined) {
+			return;
+		}
+		const page = helpPageInfo(ctx.fileURL);
+		const pagePath = fileURLToPath(ctx.fileURL);
+		const sourcePath = page === null ? pagePath : page.sourcePath;
+		const pageDirectory = dirname(pagePath);
+		const replacements: { node: Code; text: string }[] = [];
+		let currentDepth = 0;
+		for (const node of root.children) {
+			if (node.type === 'heading') {
+				currentDepth = node.depth;
+				continue;
+			}
+			if (node.type !== 'code' || node.lang !== '{include}') {
+				continue;
+			}
+			const { text, lastDepth } = expandInclude(node, pageDirectory, sourcePath, currentDepth);
+			replacements.push({ node, text });
+			currentDepth = lastDepth;
+		}
+		for (const replacement of replacements) {
+			ctx.replaceNode(replacement.node, { raw: replacement.text, mdxExpressions: false });
+		}
+	},
+});
+
+export function expandInclude(
+	node: Code,
+	pageDirectory: string,
+	sourcePath: string,
+	currentDepth: number,
+): IncludedText {
+	const includePath = node.meta?.trim() ?? '';
+	if (includePath === '') {
+		throw new Error(`Include directive is missing a file path in ${sourcePath}`);
+	}
+	const option = node.value.split(/\r?\n/).find((line) => OPTION.test(line));
+	if (option !== undefined) {
+		throw new Error(`Unsupported {include} option "${option.trim()}" in ${sourcePath}`);
+	}
+	let contents: string;
+	try {
+		contents = readFileSync(resolve(pageDirectory, includePath), 'utf8');
+	} catch {
+		throw new Error(`Missing include file "${includePath}" in ${sourcePath}`);
+	}
+	return normalizeIncludedHeadings(contents, currentDepth);
+}

@@ -1,5 +1,7 @@
+import { satteri } from '@astrojs/markdown-satteri';
 import { defineConfig } from 'astro/config';
 import { outputShapeIntegration } from './src/integrations/output-shape';
+import { HELP_MARKDOWN_FEATURES, helpHastPlugins, helpMdastPlugins } from './src/lib/markdown/plugins';
 
 // https://astro.build/config
 export default defineConfig({
@@ -25,7 +27,11 @@ export default defineConfig({
 		// The current Help pages render plain `<pre><code>` blocks and do not
 		// apply smart quotes to prose.
 		syntaxHighlight: false,
-		smartypants: false,
+		processor: satteri({
+			mdastPlugins: helpMdastPlugins,
+			hastPlugins: helpHastPlugins,
+			features: HELP_MARKDOWN_FEATURES,
+		}),
 	},
 	// `file` format writes `en.html` and `en/cmd.html`; the integration moves
 	// those to the `index.html` paths the Help URLs use.

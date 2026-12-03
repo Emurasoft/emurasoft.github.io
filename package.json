@@ -18,7 +18,9 @@
 		"baseline:verify": "bun run scripts/build-baseline.ts --verify"
 	},
 	"dependencies": {
-		"astro": "^7.4.13"
+		"@astrojs/markdown-satteri": "^0.4.10",
+		"astro": "^7.4.13",
+		"satteri": "^0.11.7"
 	},
 	"devDependencies": {
 		"@types/bun": "^1.4.5",

@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { assignHeadingIds, makeHeadingId } from './headings';
+import { assignHeadingIds, assignHeadingIdsWithTargets, makeHeadingId } from './headings';
 
 describe('makeHeadingId', () => {
 	test('mirrors the docutils examples', () => {
@@ -46,5 +46,31 @@ describe('assignHeadingIds', () => {
 	test('skips a literal id1 when choosing a fallback', () => {
 		expect(assignHeadingIds(['id1', ''])).toEqual(['id1', 'id2']);
 		expect(assignHeadingIds(['id1', 'Summary', 'Summary'])).toEqual(['id1', 'summary', 'id2']);
+	});
+});
+
+describe('assignHeadingIdsWithTargets', () => {
+	test('assigns a base ID without a target', () => {
+		expect(assignHeadingIdsWithTargets([{ text: 'Title', target: null }])).toEqual([
+			{ id: 'title', spanId: null, targetId: null },
+		]);
+	});
+
+	test('uses an equal target and advances the fallback', () => {
+		expect(assignHeadingIdsWithTargets([{ text: 'Cell function (beta)', target: 'cell-function-beta' }])).toEqual([
+			{ id: 'cell-function-beta', spanId: 'id1', targetId: null },
+		]);
+	});
+
+	test('keeps a differing target as a span without advancing the fallback', () => {
+		expect(
+			assignHeadingIdsWithTargets([
+				{ text: 'Options', target: 'commandline_options' },
+				{ text: '', target: null },
+			]),
+		).toEqual([
+			{ id: 'options', spanId: null, targetId: 'commandline-options' },
+			{ id: 'id1', spanId: null, targetId: null },
+		]);
 	});
 });
