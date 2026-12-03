@@ -35,14 +35,27 @@ test('the sidebar starts closed on mobile and open on desktop', async ({ page })
 	await expect(sidebar).toHaveCSS('position', 'fixed');
 	await expect(sidebar).toHaveCSS('width', '240px');
 	await expect(showButton).toBeHidden();
+
+	// The desktop rail keeps the hide button at the right of the panel.
+	const sidebarBox = await sidebar.boundingBox();
+	const hideBox = await page.locator('#toggle_sidebar').boundingBox();
+	if (sidebarBox === null || hideBox === null) {
+		throw new Error('Expected the sidebar and hide button bounding boxes');
+	}
+	expect(hideBox.x).toBeGreaterThan(sidebarBox.x + sidebarBox.width / 2);
 });
 
 test('the sidebar opens above the content on mobile', async ({ page }) => {
 	const sidebar = page.locator('#sidebar');
 	const showButton = page.locator('#show_sidebar');
+	const hideButton = page.locator('#toggle_sidebar');
 
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await page.goto('/en/cmd/');
+	const showBox = await showButton.boundingBox();
+	if (showBox === null) {
+		throw new Error('Expected the show button bounding box');
+	}
 	await showButton.click();
 
 	await expect(sidebar).toBeVisible();
@@ -61,6 +74,16 @@ test('the sidebar opens above the content on mobile', async ({ page }) => {
 	expect(Math.abs(sidebarBox.width - viewportWidth)).toBeLessThanOrEqual(1);
 	expect(sidebarBox.height).toBeLessThanOrEqual(MOBILE_VIEWPORT.height * 0.7 + 1);
 	expect(sidebarBox.y + sidebarBox.height).toBeLessThanOrEqual(contentBox.y + 1);
+
+	// The hamburger sits where the collapsed icon was, so it does not move.
+	const hideBox = await hideButton.boundingBox();
+	if (hideBox === null) {
+		throw new Error('Expected the hide button bounding box');
+	}
+	expect(Math.abs(hideBox.x - showBox.x)).toBeLessThanOrEqual(1);
+	expect(Math.abs(hideBox.y - showBox.y)).toBeLessThanOrEqual(1);
+	expect(Math.abs(hideBox.width - showBox.width)).toBeLessThanOrEqual(1);
+	expect(Math.abs(hideBox.height - showBox.height)).toBeLessThanOrEqual(1);
 });
 
 test('the mobile sidebar closes again', async ({ page }) => {
