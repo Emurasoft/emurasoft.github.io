@@ -42,4 +42,6 @@ jobs:
       - name: Build
         run: bun run build
       - name: Check build output
-        run: test -f dist/web/index.html
+        run: bun run check:output
+      - name: Check served URLs
+        run: bun run check:served-urls
