@@ -4,13 +4,13 @@
 
 
 
-### \[JavaScript\]
+## \[JavaScript\]
 
 ```
 len = document.selection.TextLength;
 ```
 
-### \[VBScript\]
+## \[VBScript\]
 
 ```
 len = document.selection.TextLength
