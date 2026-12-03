@@ -41,6 +41,7 @@
 		"bun.lock",
 		"wrangler.jsonc",
 		"*.toml",
-		"**/*.md"
+		"**/*.md",
+		"**/*.yml"
 	]
 }

@@ -1,106 +1,106 @@
-import { mkdir, readdir, rename, rm, stat } from 'node:fs/promises'
+import { mkdir, readdir, rename, rm, stat } from 'node:fs/promises';
 import type {
-  FreezeFact,
-  GeneratedFact,
-  Lang,
-  LocalizedFact,
-  NavFact,
-  PageFact,
-  RedirectFact,
-  RootFact,
-  SitemapFact,
-} from './types'
-import { LANGS } from './types'
+	FreezeFact,
+	GeneratedFact,
+	Lang,
+	LocalizedFact,
+	NavFact,
+	PageFact,
+	RedirectFact,
+	RootFact,
+	SitemapFact,
+} from './types';
+import { LANGS } from './types';
 
 export interface FixtureData {
-  freeze: FreezeFact
-  pages: Record<Lang, PageFact[]>
-  nav: Record<Lang, NavFact>
-  sitemaps: Record<Lang, SitemapFact>
-  generated: Record<Lang, GeneratedFact>
-  redirects: RedirectFact[]
-  localized: Record<Lang, LocalizedFact>
-  root: RootFact
+	freeze: FreezeFact;
+	pages: Record<Lang, PageFact[]>;
+	nav: Record<Lang, NavFact>;
+	sitemaps: Record<Lang, SitemapFact>;
+	generated: Record<Lang, GeneratedFact>;
+	redirects: RedirectFact[];
+	localized: Record<Lang, LocalizedFact>;
+	root: RootFact;
 }
 
 export function json(value: unknown): string {
-  return JSON.stringify(value, null, 2) + '\n'
+	return `${JSON.stringify(value, null, 2)}\n`;
 }
 
 export async function writeFixture(directory: string, data: FixtureData): Promise<void> {
-  await rm(directory, { recursive: true, force: true })
-  for (const sub of ['pages', 'nav', 'sitemaps', 'generated']) {
-    await mkdir(`${directory}/${sub}`, { recursive: true })
-  }
+	await rm(directory, { recursive: true, force: true });
+	for (const sub of ['pages', 'nav', 'sitemaps', 'generated']) {
+		await mkdir(`${directory}/${sub}`, { recursive: true });
+	}
 
-  await Bun.write(`${directory}/freeze.json`, json(data.freeze))
-  await Bun.write(`${directory}/redirects.json`, json(data.redirects))
-  await Bun.write(`${directory}/localized.json`, json(data.localized))
-  await Bun.write(`${directory}/root.json`, json(data.root))
-  await Bun.write(`${directory}/README.md`, buildReadme(data.freeze))
+	await Bun.write(`${directory}/freeze.json`, json(data.freeze));
+	await Bun.write(`${directory}/redirects.json`, json(data.redirects));
+	await Bun.write(`${directory}/localized.json`, json(data.localized));
+	await Bun.write(`${directory}/root.json`, json(data.root));
+	await Bun.write(`${directory}/README.md`, buildReadme(data.freeze));
 
-  for (const lang of LANGS) {
-    const lines = data.pages[lang].map((page) => JSON.stringify(page) + '\n')
-    await Bun.write(`${directory}/pages/${lang}.jsonl`, lines.join(''))
-    await Bun.write(`${directory}/nav/${lang}.json`, json(data.nav[lang]))
-    await Bun.write(`${directory}/sitemaps/${lang}.json`, json(data.sitemaps[lang]))
-    await Bun.write(`${directory}/generated/${lang}.json`, json(data.generated[lang]))
-  }
+	for (const lang of LANGS) {
+		const lines = data.pages[lang].map((page) => `${JSON.stringify(page)}\n`);
+		await Bun.write(`${directory}/pages/${lang}.jsonl`, lines.join(''));
+		await Bun.write(`${directory}/nav/${lang}.json`, json(data.nav[lang]));
+		await Bun.write(`${directory}/sitemaps/${lang}.json`, json(data.sitemaps[lang]));
+		await Bun.write(`${directory}/generated/${lang}.json`, json(data.generated[lang]));
+	}
 }
 
 async function listFiles(directory: string, prefix = ''): Promise<string[]> {
-  let entries
-  try {
-    entries = await readdir(directory, { withFileTypes: true })
-  } catch {
-    return []
-  }
-  const files: string[] = []
-  for (const entry of entries) {
-    const relative = prefix ? `${prefix}/${entry.name}` : entry.name
-    if (entry.isDirectory()) {
-      files.push(...(await listFiles(`${directory}/${entry.name}`, relative)))
-    } else {
-      files.push(relative)
-    }
-  }
-  return files.sort()
+	let entries;
+	try {
+		entries = await readdir(directory, { withFileTypes: true });
+	} catch {
+		return [];
+	}
+	const files: string[] = [];
+	for (const entry of entries) {
+		const relative = prefix ? `${prefix}/${entry.name}` : entry.name;
+		if (entry.isDirectory()) {
+			files.push(...(await listFiles(`${directory}/${entry.name}`, relative)));
+		} else {
+			files.push(relative);
+		}
+	}
+	return files.sort();
 }
 
 export async function directoriesEqual(a: string, b: string): Promise<boolean> {
-  const aStat = await stat(a).catch(() => null)
-  const bStat = await stat(b).catch(() => null)
-  if (!aStat || !bStat) {
-    return false
-  }
-  const aFiles = await listFiles(a)
-  const bFiles = await listFiles(b)
-  if (aFiles.length !== bFiles.length) {
-    return false
-  }
-  for (let index = 0; index < aFiles.length; index += 1) {
-    if (aFiles[index] !== bFiles[index]) {
-      return false
-    }
-    const left = Buffer.from(await Bun.file(`${a}/${aFiles[index]}`).arrayBuffer())
-    const right = Buffer.from(await Bun.file(`${b}/${bFiles[index]}`).arrayBuffer())
-    if (!left.equals(right)) {
-      return false
-    }
-  }
-  return true
+	const aStat = await stat(a).catch(() => null);
+	const bStat = await stat(b).catch(() => null);
+	if (!aStat || !bStat) {
+		return false;
+	}
+	const aFiles = await listFiles(a);
+	const bFiles = await listFiles(b);
+	if (aFiles.length !== bFiles.length) {
+		return false;
+	}
+	for (let index = 0; index < aFiles.length; index += 1) {
+		if (aFiles[index] !== bFiles[index]) {
+			return false;
+		}
+		const left = Buffer.from(await Bun.file(`${a}/${aFiles[index]}`).arrayBuffer());
+		const right = Buffer.from(await Bun.file(`${b}/${bFiles[index]}`).arrayBuffer());
+		if (!left.equals(right)) {
+			return false;
+		}
+	}
+	return true;
 }
 
 export async function replaceDirectory(temp: string, target: string): Promise<void> {
-  await rm(target, { recursive: true, force: true })
-  await rename(temp, target)
+	await rm(target, { recursive: true, force: true });
+	await rename(temp, target);
 }
 
 export function buildReadme(freeze: FreezeFact): string {
-  const pageRows = LANGS.map(
-    (lang) => `| ${lang} | ${freeze.expectedPages[lang].toLocaleString('en-US')} |`,
-  ).join('\n')
-  return `# Sphinx baseline fixture
+	const pageRows = LANGS.map((lang) => `| ${lang} | ${freeze.expectedPages[lang].toLocaleString('en-US')} |`).join(
+		'\n',
+	);
+	return `# Sphinx baseline fixture
 
 This directory records what the Sphinx build produced immediately before the Astro migration. Steps 4–11 compare their output against these files. Treat them as read-only: regenerate them instead of editing them.
 
@@ -144,9 +144,13 @@ ${freeze.checks.join('\n')}
 | --- | --- |
 ${pageRows}
 
-- Content pages: ${Object.values(freeze.expectedPages).reduce((a, b) => a + b, 0).toLocaleString('en-US')}
+- Content pages: ${Object.values(freeze.expectedPages)
+		.reduce((a, b) => a + b, 0)
+		.toLocaleString('en-US')}
 - Orphan pages: ${freeze.expectedOrphans}
-- Redirect stubs: ${Object.values(freeze.expectedRedirects).reduce((a, b) => a + b, 0).toLocaleString('en-US')}
+- Redirect stubs: ${Object.values(freeze.expectedRedirects)
+		.reduce((a, b) => a + b, 0)
+		.toLocaleString('en-US')}
 - Sitemap URLs: ${LANGS.map((lang) => freeze.expectedSitemaps[lang].toLocaleString('en-US')).join(' / ')}
 
 ## Layout
@@ -176,5 +180,5 @@ These are recorded as Sphinx produced them, but later steps intentionally change
 - Root 404 \`noindex\` and the visible root fallback (the main plan's D8 adds both).
 - The five hreflang alternates emitted for every URL even when a translation is missing; \`existingAlternates\` is the derived, existence-filtered view and is not Sphinx output.
 - The redirect \`.html\` hop in \`targetRaw\` (the main plan's D8 normalizes it).
-`
+`;
 }
