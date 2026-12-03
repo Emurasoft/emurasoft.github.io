@@ -2,6 +2,8 @@
 
 Sphinx project for [https://help.emeditor.com/](https://help.emeditor.com/).
 
+The Help content has moved into the Astro project: Markdown lives under `src/content/help/<lang>/` and images under `public/<lang>/_images/`. The Sphinx build instructions below no longer run. `bun run baseline` captured the Sphinx baseline and must run before the content move; after the move, `bun run baseline:verify` validates the frozen fixture.
+
 # Build instructions
 
 1. Install Python, then clone this repo.
@@ -27,7 +29,9 @@ The help site is deployed to Cloudflare Workers as static assets by `.github/wor
 
 The deploy requires the repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts: Edit, Workers Routes: Edit, and Account Settings: Read) and `CLOUDFLARE_ACCOUNT_ID`.
 
-The workflow runs on pushes to `main`, on tags other than `0.0.0`, and on manual dispatch. Pushes to other branches do not deploy; use `workflow_dispatch` to deploy on demand. The `version` file is written from the ref that triggered the deploy.
+Automatic deployment is paused while the site migrates to Astro. The workflow runs only on manual dispatch; pushes to `main` and tags do not deploy. Restore the tag trigger in the cutover step. The `version` file is written from the ref that triggered the deploy.
+
+`create-artifacts.yml` and `build-pdf.yml`, which publish the ZIP archives and PDFs, also run only on manual dispatch during the migration. A tag no longer publishes those legacy assets.
 
 The Worker attaches `help.emeditor.com` as a Custom Domain through the `routes` entry in `wrangler.jsonc`, so the site is served at that hostname and at https://emeditor-help.makoto-679.workers.dev. Cloudflare manages the DNS record and certificate for the hostname. A Custom Domain cannot be created while a CNAME exists for the hostname, so if the domain is ever re-pointed, delete the existing DNS record first.
 

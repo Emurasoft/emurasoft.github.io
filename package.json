@@ -11,6 +11,7 @@
 		"check": "astro sync && tsc --noEmit",
 		"lint": "oxlint --format=github && oxfmt --check",
 		"lint:fix": "oxlint --fix && oxfmt",
+		"test": "bun test",
 		"baseline": "bun run scripts/build-baseline.ts",
 		"baseline:verify": "bun run scripts/build-baseline.ts --verify"
 	},
