@@ -10,7 +10,7 @@ interface PageRecord {
 }
 
 interface Sitemap {
-	urls: { loc: string; lastmod: string }[];
+	urls: { loc: string; lastmod?: string }[];
 }
 
 const ROOT = resolve(import.meta.dir, '..');
@@ -47,6 +47,16 @@ function isReserved(lang: Lang, loc: string): boolean {
 	return RESERVED_ROUTES.some((route) => loc === canonicalUrl(lang, route));
 }
 
+const TIMESTAMP = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
+
+/** Keep the baseline timestamp so the sitemap can reproduce it verbatim. */
+function readTimestamp(lastmod: string | undefined, loc: string): string {
+	if (lastmod === undefined || !TIMESTAMP.test(lastmod)) {
+		throw new Error(`Invalid sitemap lastmod for ${loc}: ${String(lastmod)}`);
+	}
+	return lastmod;
+}
+
 function dateFromEnglishFooter(footer: string): string {
 	const match = /Last updated on ([A-Z][a-z]{2}) (\d{1,2}), (\d{4})\./.exec(footer);
 	if (match === null) {
@@ -74,7 +84,7 @@ function buildLanguageDates(lang: Lang): Record<string, string> {
 		if (docname === undefined) {
 			throw new Error(`Unmatched sitemap URL: ${url.loc}`);
 		}
-		dates[docname] = url.lastmod.slice(0, 10);
+		dates[docname] = readTimestamp(url.lastmod, url.loc);
 	}
 	for (const page of pages) {
 		if (Object.hasOwn(dates, page.docname)) {

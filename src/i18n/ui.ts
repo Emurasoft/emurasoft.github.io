@@ -13,7 +13,7 @@ export const HTML_LANG: Record<Lang, string> = {
 export const TITLE_SUFFIX: Record<Lang, string> = {
 	en: 'EmEditor Help',
 	ja: 'EmEditor ヘルプ',
-	ko: 'EmEditor 도움말',
+	ko: 'EmEditor 문서',
 	'zh-cn': 'EmEditor 帮助',
 	'zh-tw': 'EmEditor 說明',
 };
@@ -64,4 +64,28 @@ export const SEARCH_BUTTON: Record<Lang, string> = {
 	ko: '검색',
 	'zh-cn': '搜索',
 	'zh-tw': '搜尋',
+};
+
+export const SEARCH_PAGE_TITLE: Record<Lang, string> = {
+	en: 'Search',
+	ja: '検索',
+	ko: '검색',
+	'zh-cn': '搜索',
+	'zh-tw': '搜尋',
+};
+
+export const INDEX_PAGE_TITLE: Record<Lang, string> = {
+	en: 'Index',
+	ja: '索引',
+	ko: '색인',
+	'zh-cn': '索引',
+	'zh-tw': '索引',
+};
+
+export const SEARCH_UNAVAILABLE: Record<Lang, string> = {
+	en: 'Search is temporarily unavailable.',
+	ja: '検索は一時的に利用できません。',
+	ko: '검색을 일시적으로 사용할 수 없습니다.',
+	'zh-cn': '搜索暂时不可用。',
+	'zh-tw': '搜尋暫時無法使用。',
 };

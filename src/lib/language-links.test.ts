@@ -26,4 +26,11 @@ describe('languageLinks', () => {
 		expect(links[0].href).toBe('/en/cmd/');
 		expect(links[1].href).toBe('/ja/cmd/');
 	});
+
+	test('keeps the generated search and genindex routes in every language', () => {
+		for (const docname of ['search', 'genindex']) {
+			const links = languageLinks(docname);
+			expect(links.map((link) => link.href)).toEqual(LANGS.map((lang) => `/${lang}/${docname}`));
+		}
+	});
 });
