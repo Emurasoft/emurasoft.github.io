@@ -214,31 +214,36 @@ test('the page contents panel starts closed on mobile and open on desktop', asyn
 	await expect(panel).toHaveCSS('width', '240px');
 });
 
-test('the page contents hide button sits where the show button sits', async ({ page }) => {
+test('the page contents hide button sits at the panel left edge', async ({ page }) => {
+	const panel = page.locator('#right_sidebar');
 	const showButton = page.locator('#show_right_sidebar');
 	const hideButton = page.locator('#toggle_right_sidebar');
 
 	for (const viewport of [MOBILE_VIEWPORT, DESKTOP_VIEWPORT]) {
 		await page.setViewportSize(viewport);
 		await page.goto('/en/cmd/csv/align_center');
-		if (await page.locator('#right_sidebar').isVisible()) {
-			await hideButton.click();
+		if (!(await panel.isVisible())) {
+			await showButton.click();
 		}
 
+		const panelBox = await panel.boundingBox();
+		const hideBox = await hideButton.boundingBox();
+		if (panelBox === null || hideBox === null) {
+			throw new Error('Expected the page contents panel and hide button bounding boxes');
+		}
+		// The hide button hugs the panel's left edge, inside its own padding.
+		expect(hideBox.x).toBeGreaterThanOrEqual(panelBox.x);
+		expect(hideBox.x - panelBox.x).toBeLessThanOrEqual(24);
+
+		await hideButton.click();
 		const showBox = await showButton.boundingBox();
 		if (showBox === null) {
 			throw new Error('Expected the page contents show button bounding box');
 		}
-		await showButton.click();
-		const hideBox = await hideButton.boundingBox();
-		if (hideBox === null) {
-			throw new Error('Expected the page contents hide button bounding box');
-		}
-
-		expect(Math.abs(hideBox.x - showBox.x)).toBeLessThanOrEqual(1);
+		// Hiding does not move the icon vertically, and the show button waits
+		// at the opposite edge, where the panel used to be.
 		expect(Math.abs(hideBox.y - showBox.y)).toBeLessThanOrEqual(1);
-		expect(Math.abs(hideBox.width - showBox.width)).toBeLessThanOrEqual(1);
-		expect(Math.abs(hideBox.height - showBox.height)).toBeLessThanOrEqual(1);
+		expect(showBox.x).toBeGreaterThan(panelBox.x + panelBox.width / 2);
 	}
 });
 
