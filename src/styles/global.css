@@ -1,4 +1,5 @@
 @import 'tailwindcss' source(none);
+@import './basecoat/dropdown-menu.css';
 
 @source '../components/**/*.astro';
 @source '../layouts/**/*.astro';
@@ -28,6 +29,8 @@
 	--color-notice: #176bb0;
 	--color-mark: #fff150;
 	--color-accent: #3889ce;
+	/* Referenced by Basecoat's pre-initialization hover rule on the hidden menu. */
+	--color-accent-foreground: #ffffff;
 	--color-code-blue: #0000ff;
 	--color-code-green: #008000;
 	--color-brand: #ed2f00;

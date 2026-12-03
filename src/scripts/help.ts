@@ -1,4 +1,14 @@
+import 'basecoat-css/basecoat';
+import 'basecoat-css/dropdown-menu';
 import { isThemeMode, nextThemeMode, THEME_STORAGE_KEY, type ThemeMode } from '../lib/theme';
+
+const HOVER_CLOSE_DELAY = 120;
+
+/** The methods Basecoat attaches to an initialized dropdown root. */
+interface DropdownRoot extends HTMLElement {
+	open?: (initialSelection?: false | 'first' | 'last') => void;
+	close?: (focusOnTrigger?: boolean) => void;
+}
 
 document.addEventListener('DOMContentLoaded', initHelp);
 
@@ -9,7 +19,7 @@ export function initHelp(): void {
 	scrollToCurrent();
 	hideEmptyTableHeaders();
 	openExternalLinksInNewTabs();
-	setupLanguageMenu();
+	setupLanguageMenuHover();
 }
 
 function setupThemeToggle(): void {
@@ -112,22 +122,109 @@ function openExternalLinksInNewTabs(): void {
 	}
 }
 
-function setupLanguageMenu(): void {
-	const dropdown = document.getElementById('languageDropdown');
-	const title = document.getElementById('languageDropdown-title');
-	if (dropdown !== null && title !== null) {
-		title.addEventListener('click', (event) => {
-			event.preventDefault();
-			dropdown.classList.toggle('active');
-		});
+/**
+ * Opens the language menu on hover, as the language menu on the main site does.
+ * Basecoat owns clicks, outside clicks, Escape, and keyboard navigation; this
+ * layer only adds pointer enter and leave around them.
+ */
+function setupLanguageMenuHover(): void {
+	const root = document.getElementById('languageDropdown');
+	if (root === null) {
+		return;
 	}
-	window.addEventListener('click', (event) => {
-		const menu = document.getElementById('languageDropdown');
-		if (menu === null) {
+	const trigger = root.querySelector<HTMLButtonElement>(':scope > button');
+	const popover = root.querySelector<HTMLElement>(':scope > [data-popover]');
+	if (trigger === null || popover === null) {
+		return;
+	}
+	attachLanguageMenuHover(root, trigger, popover);
+}
+
+function attachLanguageMenuHover(dropdown: DropdownRoot, trigger: HTMLButtonElement, popover: HTMLElement): void {
+	let hoverOpened = false;
+	let closeTimer: ReturnType<typeof setTimeout> | null = null;
+
+	function clearCloseTimer(): void {
+		if (closeTimer !== null) {
+			clearTimeout(closeTimer);
+			closeTimer = null;
+		}
+	}
+
+	function closeNow(): void {
+		clearCloseTimer();
+		hoverOpened = false;
+		dropdown.close?.(false);
+	}
+
+	dropdown.addEventListener('pointerenter', (event) => {
+		if (event.pointerType !== 'mouse') {
 			return;
 		}
-		if (!menu.contains(event.target as Node)) {
-			menu.classList.remove('active');
+		clearCloseTimer();
+		if (trigger.getAttribute('aria-expanded') === 'true') {
+			return;
+		}
+		dropdown.open?.(false);
+		hoverOpened = true;
+	});
+
+	dropdown.addEventListener('pointerleave', (event) => {
+		if (event.pointerType !== 'mouse' || !hoverOpened) {
+			return;
+		}
+		clearCloseTimer();
+		// The delay lets the pointer cross the gap between trigger and panel.
+		closeTimer = setTimeout(() => {
+			closeTimer = null;
+			if (!popover.contains(document.activeElement)) {
+				closeNow();
+			}
+		}, HOVER_CLOSE_DELAY);
+	});
+
+	attachMouseClickGuard(trigger, clearCloseTimer);
+
+	// Once a visitor starts using the keyboard, the panel stays until they
+	// close it, even if the pointer leaves.
+	dropdown.addEventListener('keydown', () => {
+		hoverOpened = false;
+		clearCloseTimer();
+	});
+
+	// Basecoat handles Escape only while focus is inside the root; a panel
+	// opened by hover does not take focus.
+	document.addEventListener('keydown', (event) => {
+		if (event.key === 'Escape' && hoverOpened) {
+			closeNow();
 		}
 	});
+}
+
+/**
+ * A mouse click on the trigger should not toggle the panel the hover just
+ * opened, so Basecoat's click handler never sees it.
+ */
+function attachMouseClickGuard(trigger: HTMLButtonElement, cancelClose: () => void): void {
+	let lastPointerType = '';
+	document.addEventListener(
+		'pointerdown',
+		(event) => {
+			lastPointerType = event.pointerType;
+		},
+		true,
+	);
+	document.addEventListener(
+		'click',
+		(event) => {
+			const pointerType = lastPointerType;
+			lastPointerType = '';
+			if (pointerType !== 'mouse' || event.target === null || !trigger.contains(event.target as Node)) {
+				return;
+			}
+			event.stopPropagation();
+			cancelClose();
+		},
+		true,
+	);
 }

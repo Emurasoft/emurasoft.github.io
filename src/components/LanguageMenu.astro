@@ -1,4 +1,5 @@
 ---
+import Globe from '@lucide/astro/icons/globe';
 import { LANGUAGE_NAMES } from '../i18n/ui';
 import type { Lang } from '../lib/langs';
 import type { LanguageLink } from '../lib/language-links';
@@ -13,24 +14,42 @@ const { lang, links } = Astro.props;
 
 <div
 	id="languageDropdown"
-	class="languageDropdown group relative"
+	class="dropdown-menu"
 >
-	<a
-		href="#"
+	<button
+		type="button"
 		id="languageDropdown-title"
-		class="my-0.5 text-nav-ink"
+		aria-haspopup="menu"
+		aria-expanded="false"
+		aria-controls="languageDropdown-menu"
+		class="my-0.5 inline-flex cursor-pointer items-center gap-1 border-0 bg-transparent p-0 text-nav-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-nav-ink"
 	>
+		<Globe
+			aria-hidden="true"
+			size={14}
+			class="shrink-0"
+		/>
 		{LANGUAGE_NAMES[lang]}
-	</a>
-	<div class="languageDropdown-content absolute z-10 hidden min-w-[6.25rem] flex-col bg-nav group-[.active]:flex">
-		{links.map((link) => (
-			<a
-				href={link.href}
-				id={`languageDropdown-${link.lang}`}
-				class="my-0.5 text-nav-ink"
-			>
-				{LANGUAGE_NAMES[link.lang]}
-			</a>
-		))}
+	</button>
+	<div
+		data-popover
+		data-align="end"
+		aria-hidden="true"
+	>
+		<div
+			id="languageDropdown-menu"
+			role="menu"
+			aria-labelledby="languageDropdown-title"
+		>
+			{links.map((link) => (
+				<a
+					href={link.href}
+					id={`languageDropdown-${link.lang}`}
+					role="menuitem"
+				>
+					{LANGUAGE_NAMES[link.lang]}
+				</a>
+			))}
+		</div>
 	</div>
 </div>
