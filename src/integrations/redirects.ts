@@ -11,7 +11,7 @@ import {
 	type LegacyRedirect,
 } from '../lib/legacy-redirects';
 import { LANGS, type Lang } from '../lib/langs';
-import { getSiteDataSync } from '../lib/site';
+import { getDocnames } from '../lib/site';
 
 const REDIRECTS = legacyRedirectsData as LegacyRedirect[];
 
@@ -53,7 +53,7 @@ function collectRealOutputs(): Set<string> {
 		outputs.add(`${lang}/index.html`);
 		outputs.add(`${lang}/search.html`);
 		outputs.add(`${lang}/genindex.html`);
-		for (const docname of getSiteDataSync(lang).index.keys()) {
+		for (const docname of getDocnames(lang).list) {
 			outputs.add(entryOutputFile(lang, docname));
 		}
 	}

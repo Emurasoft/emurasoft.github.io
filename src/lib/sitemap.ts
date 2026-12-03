@@ -1,7 +1,7 @@
 import lastmodData from '../data/lastmod.json';
 import { canonicalUrl, RESERVED_ROUTES } from './help-url';
 import { LANGS, type Lang } from './langs';
-import { getSiteDataSync } from './site';
+import { getDocnames, hasDocname } from './site';
 
 const LASTMOD = lastmodData as Record<Lang, Record<string, string>>;
 
@@ -20,8 +20,7 @@ const RESERVED: readonly string[] = RESERVED_ROUTES;
 
 /** Every URL a language's sitemap lists, sorted by `loc`. */
 export function sitemapUrls(lang: Lang): SitemapUrl[] {
-	const site = getSiteDataSync(lang);
-	const docnames = [...site.index.keys()].filter((docname) => docname !== '404');
+	const docnames = getDocnames(lang).list.filter((docname) => docname !== '404');
 	for (const route of RESERVED) {
 		docnames.push(route);
 	}
@@ -32,7 +31,7 @@ export function sitemapUrls(lang: Lang): SitemapUrl[] {
 function buildUrl(lang: Lang, docname: string): SitemapUrl {
 	const alternates: SitemapAlternate[] = [];
 	for (const other of LANGS) {
-		if (RESERVED.includes(docname) || getSiteDataSync(other).index.has(docname)) {
+		if (RESERVED.includes(docname) || hasDocname(other, docname)) {
 			alternates.push({ lang: other, href: canonicalUrl(other, docname) });
 		}
 	}
