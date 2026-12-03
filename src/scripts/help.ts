@@ -69,22 +69,29 @@ function setupSidebarToggle(): void {
 	if (sidebar === null) {
 		return;
 	}
-	function sync(): void {
-		if (showButton === null || sidebar === null) {
-			return;
+	// The stylesheet decides the state at load: closed below the site
+	// breakpoint, open above it. Pinning that result as an inline style keeps
+	// later window resizes from changing it, so only a click can toggle it.
+	let open = window.getComputedStyle(sidebar).display !== 'none';
+	const apply = (): void => {
+		sidebar.style.display = open ? 'block' : 'none';
+		if (showButton !== null) {
+			showButton.hidden = open;
 		}
-		showButton.hidden = window.getComputedStyle(sidebar).display !== 'none';
-	}
+	};
 	hideButton?.addEventListener('click', () => {
-		sidebar.style.display = 'none';
-		sync();
+		open = false;
+		apply();
 	});
 	showButton?.addEventListener('click', () => {
-		sidebar.style.display = 'block';
-		sync();
+		open = true;
+		apply();
+		// In flow on mobile, the panel opens above the current scroll position.
+		if (window.getComputedStyle(sidebar).position === 'static') {
+			window.scrollTo({ top: 0 });
+		}
 	});
-	window.addEventListener('resize', sync);
-	sync();
+	apply();
 }
 
 function setupRightSidebarToggle(): void {
