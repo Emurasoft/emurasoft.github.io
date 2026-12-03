@@ -2,6 +2,10 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
+// Pages render their Markdown through `src/lib/markdown/render.ts`. This
+// collection supplies typed content data and the dev watcher's reloads; its
+// deferred render modules are not bundled because no page imports
+// `astro:content`.
 const help = defineCollection({
 	loader: glob({
 		pattern: '**/*.md',
