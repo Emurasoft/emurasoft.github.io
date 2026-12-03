@@ -1,12 +1,32 @@
 {
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "baseline": "bun run scripts/build-baseline.ts",
-    "baseline:verify": "bun run scripts/build-baseline.ts --verify"
-  },
-  "devDependencies": {
-    "fast-xml-parser": "^5.3.2",
-    "node-html-parser": "^7.0.1"
-  }
+	"name": "emeditor-help",
+	"private": true,
+	"type": "module",
+	"packageManager": "bun@1.4.4",
+	"scripts": {
+		"dev": "astro dev",
+		"build": "astro build",
+		"preview": "astro preview",
+		"astro": "astro",
+		"sync": "astro sync",
+		"check": "astro sync && tsc --noEmit",
+		"lint": "oxlint --format=github && oxfmt --check",
+		"lint:fix": "oxlint --fix && oxfmt",
+		"baseline": "bun run scripts/build-baseline.ts",
+		"baseline:verify": "bun run scripts/build-baseline.ts --verify"
+	},
+	"dependencies": {
+		"astro": "^7.4.13"
+	},
+	"devDependencies": {
+		"@types/bun": "^1.4.5",
+		"fast-xml-parser": "^5.3.2",
+		"node-html-parser": "^7.0.1",
+		"oxfmt": "^0.81.0",
+		"oxlint": "^1.96.0",
+		"oxlint-tsgolint": "^7.0.2009",
+		"playwright": "^1.65.1",
+		"typescript": "^7.0.2",
+		"wrangler": "^4.169.1"
+	}
 }

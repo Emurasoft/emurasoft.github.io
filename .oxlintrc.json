@@ -1,0 +1,90 @@
+{
+	"options": {
+		"typeAware": true
+	},
+	"env": {
+		"es2026": true
+	},
+	"plugins": ["typescript", "unicorn", "import"],
+	"ignorePatterns": [
+		"dist",
+		"node_modules",
+		".astro",
+		".wrangler",
+		"_build",
+		"help_pages",
+		"_static",
+		"_themes",
+		"_add_to_build",
+		"automation-test",
+		"unneeded-html-remover",
+		"tests/fixtures"
+	],
+	"categories": {
+		"correctness": "error",
+		"suspicious": "warn",
+		"perf": "warn"
+	},
+	"rules": {
+		"typescript/no-redundant-type-constituents": "off",
+		"typescript/no-shadow": "off",
+		"typescript/no-unsafe-type-assertion": "off",
+		"typescript/consistent-return": "off",
+		"no-underscore-dangle": "off",
+		"no-unassigned-import": "off",
+		"eslint/no-await-in-loop": "off",
+		"eslint/prefer-const": "error",
+		"eslint/no-unreachable": "error",
+		"eslint/eqeqeq": "error",
+		"eslint/no-else-return": "error",
+		"eslint/no-implicit-coercion": "error",
+		"eslint/curly": ["error", "all"],
+		"eslint/default-case-last": "error",
+		"eslint/no-negated-condition": "error",
+		"eslint/no-unused-expressions": "error",
+		"eslint/no-import-assign": "error",
+		"eslint/no-useless-return": "error",
+		"eslint/func-style": ["error", "declaration"],
+		"eslint/max-lines-per-function": ["warn", { "max": 70, "skipBlankLines": true, "skipComments": true }],
+		"eslint/no-unused-vars": [
+			"warn",
+			{ "caughtErrors": "none", "argsIgnorePattern": "^_$", "varsIgnorePattern": "^_$" }
+		],
+		"typescript/no-explicit-any": "error",
+		"typescript/no-confusing-void-expression": ["error", { "ignoreArrowShorthand": true }],
+		"typescript/restrict-template-expressions": ["error", { "allowNumber": true, "allowBoolean": true }],
+		"typescript/no-unnecessary-condition": ["error", { "allowConstantLoopConditions": "only-allowed-literals" }],
+		"typescript/strict-boolean-expressions": ["error", { "allowAny": true }],
+		"typescript/explicit-function-return-type": ["error", { "allowExpressions": true }],
+		"prefer-arrow-callback": "error",
+		"typescript/consistent-type-definitions": ["error", "interface"],
+		"eslint/no-var": "error",
+		"typescript/prefer-function-type": "error",
+		"unicorn/throw-new-error": "error",
+		"import/no-duplicates": "error",
+		"eslint/no-throw-literal": "error",
+		"unicorn/no-array-for-each": "error",
+		"unicorn/prefer-optional-catch-binding": "error",
+		"typescript/switch-exhaustiveness-check": ["error", { "considerDefaultExhaustiveForUnions": true }],
+		"typescript/require-await": "warn",
+		"unicorn/prefer-array-some": "warn",
+		"typescript/array-type": ["error", { "default": "array" }],
+		"eslint/object-shorthand": ["warn", "always"],
+		"eslint/prefer-object-spread": "warn",
+		"unicorn/error-message": "error",
+		"eslint/prefer-template": "warn",
+		"typescript/no-empty-object-type": "warn",
+		"no-accumulating-spread": "warn",
+		"prefer-set-has": "warn",
+		"unicorn/prefer-string-replace-all": "warn",
+		"consistent-function-scoping": "warn"
+	},
+	"overrides": [
+		{
+			"files": ["**/*.test.ts"],
+			"rules": {
+				"eslint/max-lines-per-function": "off"
+			}
+		}
+	]
+}

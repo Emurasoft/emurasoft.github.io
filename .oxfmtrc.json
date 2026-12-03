@@ -1,0 +1,46 @@
+{
+	"printWidth": 120,
+	"astro": true,
+	"semi": true,
+	"singleQuote": true,
+	"useTabs": true,
+	"trailingComma": "all",
+	"bracketSpacing": true,
+	"singleAttributePerLine": true,
+	"jsxSingleQuote": true,
+	"overrides": [
+		{
+			"files": ["**/*.astro"],
+			"options": {
+				"jsxSingleQuote": false
+			}
+		}
+	],
+	"ignorePatterns": [
+		"dist",
+		".astro",
+		".wrangler",
+		"node_modules",
+		"venv",
+		".venv",
+		"__pycache__",
+		"_build",
+		"help_pages",
+		"_add_to_build",
+		"_static",
+		"_themes",
+		"fonts",
+		"automation-test",
+		"unneeded-html-remover",
+		"en",
+		"ja",
+		"ko",
+		"zh-cn",
+		"zh-tw",
+		"tests/fixtures",
+		"bun.lock",
+		"wrangler.jsonc",
+		"*.toml",
+		"**/*.md"
+	]
+}

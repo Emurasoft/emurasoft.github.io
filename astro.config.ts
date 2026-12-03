@@ -1,0 +1,29 @@
+import { defineConfig } from 'astro/config';
+
+// https://astro.build/config
+export default defineConfig({
+	// Canonical URLs and the sitemap (added in later steps) use this origin.
+	site: 'https://help.emeditor.com',
+	// The current site serves section pages at `/cmd/` and leaf pages without a
+	// trailing slash. `ignore` leaves both shapes alone; `always` would add a
+	// slash to every leaf URL and enlarge the redirect surface.
+	trailingSlash: 'ignore',
+	// Astro writes `index.html` for section pages and `<name>.html` for leaf
+	// pages, which is the shape the Worker's auto-trailing-slash handling serves.
+	build: {
+		format: 'file',
+	},
+	outDir: './dist/web',
+	// The Help build is fully static and adds no client-side routing.
+	prefetch: false,
+	// The dev toolbar runs its own audits that are irrelevant to this site.
+	devToolbar: {
+		enabled: false,
+	},
+	markdown: {
+		// The current Help pages render plain `<pre><code>` blocks and do not
+		// apply smart quotes to prose.
+		syntaxHighlight: false,
+		smartypants: false,
+	},
+});
