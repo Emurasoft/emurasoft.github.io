@@ -1,0 +1,28 @@
+/*
+ * Basecoat breadcrumb: the trail above the page body.
+ *
+ * Only the structural component file is imported and the spacing and colors
+ * come from the site tokens. The wrapper keeps its existing left margin.
+ *
+ * global.css imports this module, so it compiles inside the global entry and
+ * sees the theme; it must not use `@reference`.
+ */
+@import 'basecoat-css/components/breadcrumb';
+
+@layer components {
+	.breadcrumbs .breadcrumb > ol {
+		@apply my-4 gap-1;
+	}
+
+	.breadcrumbs .breadcrumb a {
+		@apply rounded-sm text-link no-underline hover:underline underline-offset-4;
+	}
+
+	.breadcrumbs .breadcrumb [aria-current='page'] {
+		@apply text-ink;
+	}
+
+	.breadcrumbs .breadcrumb li[aria-hidden='true'] {
+		@apply text-ink-faint;
+	}
+}

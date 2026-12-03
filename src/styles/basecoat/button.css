@@ -1,0 +1,44 @@
+/*
+ * Basecoat button: the site's shared control shape.
+ *
+ * Only Basecoat's structural component file is imported. The Help site keeps
+ * its own palette, so the variants and sizes used by the top bar, sidebar, and
+ * page-contents controls are defined here with the site tokens.
+ *
+ * global.css imports this module, so it compiles inside the global entry and
+ * sees the theme; it must not use `@reference`.
+ */
+@import 'basecoat-css/components/button';
+
+@layer components {
+	.btn {
+		@apply cursor-pointer rounded-[0.2rem] border-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink;
+	}
+
+	/* The compact text size shared by the search button and language picker. */
+	.btn:not([data-size]):not([data-variant='link']) {
+		@apply h-6 gap-1 px-2 text-xs;
+	}
+
+	.btn[data-size='icon-xs'] {
+		@apply size-6;
+	}
+
+	.btn[data-size='icon-sm'] {
+		@apply size-8;
+	}
+
+	/* Default variant: the search button keeps its light-gray look. */
+	.btn:not([data-variant]) {
+		@apply bg-button text-nav-ink;
+	}
+
+	.btn[data-variant='ghost'] {
+		@apply bg-transparent text-ink hover:text-link;
+	}
+
+	/* Link variant: previous and next topics stay text links. */
+	.btn[data-variant='link'] {
+		@apply bg-transparent p-0 text-link no-underline underline-offset-4 hover:underline;
+	}
+}
