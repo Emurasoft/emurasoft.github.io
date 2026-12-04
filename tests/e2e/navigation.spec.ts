@@ -116,6 +116,62 @@ test('the mobile sidebar closes again', async ({ page }) => {
 	await expect(showButton).toBeVisible();
 });
 
+test('the navigation hide button stays put while the list scrolls', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/');
+	const hideButton = page.locator('#toggle_sidebar');
+	const wrapper = page.locator('.sphinxsidebarwrapper');
+
+	const before = await hideButton.boundingBox();
+	if (before === null) {
+		throw new Error('Expected the sidebar hide button bounding box');
+	}
+	await wrapper.evaluate((element) => {
+		element.scrollTop = 120;
+	});
+	expect(await wrapper.evaluate((element) => element.scrollTop)).toBeGreaterThan(0);
+
+	const after = await hideButton.boundingBox();
+	if (after === null) {
+		throw new Error('Expected the sidebar hide button bounding box');
+	}
+	expect(Math.abs(after.x - before.x)).toBeLessThanOrEqual(1);
+	expect(Math.abs(after.y - before.y)).toBeLessThanOrEqual(1);
+});
+
+test('the mobile navigation hide button stays put while the list scrolls', async ({ page }) => {
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.goto('/en/cmd/');
+	const sidebar = page.locator('#sidebar');
+	const hideButton = page.locator('#toggle_sidebar');
+	await page.locator('#show_sidebar').click();
+	await expect(sidebar).toBeVisible();
+	// Wait for the in-flow height animation to clear its inline height, so the
+	// panel's scroll range is final before it is measured.
+	await expect.poll(() => sidebar.evaluate((element) => element.style.height)).toBe('');
+
+	const before = await hideButton.boundingBox();
+	if (before === null) {
+		throw new Error('Expected the sidebar hide button bounding box');
+	}
+	await sidebar.evaluate((element) => {
+		element.scrollTop = 120;
+	});
+	expect(await sidebar.evaluate((element) => element.scrollTop)).toBeGreaterThan(0);
+
+	const after = await hideButton.boundingBox();
+	if (after === null) {
+		throw new Error('Expected the sidebar hide button bounding box');
+	}
+	expect(Math.abs(after.x - before.x)).toBeLessThanOrEqual(1);
+	expect(Math.abs(after.y - before.y)).toBeLessThanOrEqual(1);
+});
+
+test('the navigation sidebar has no right padding', async ({ page }) => {
+	await page.goto('/en/cmd/');
+	await expect(page.locator('#sidebar')).toHaveCSS('padding-right', '0px');
+});
+
 test('opening the mobile sidebar while scrolled down brings it into view', async ({ page }) => {
 	const sidebar = page.locator('#sidebar');
 	const showButton = page.locator('#show_sidebar');
