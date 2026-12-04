@@ -2,7 +2,9 @@
 
 선택 영역 상태의 유형을 설정합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_SEL\_TYPE](../message/ee_set_sel_type) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_SetSelTypeEx( hwnd, bNeedAlways, nSelType );
+```cpp
+Editor_SetSelTypeEx( hwnd, bNeedAlways, nSelType );
+```
 
 ## 매개 변수
 

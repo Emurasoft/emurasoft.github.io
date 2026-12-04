@@ -2,7 +2,9 @@
 
 檢索被選取的 ANSI 文字。您能直接用該內嵌函式或明確地發送 [EE\_GET\_SEL\_TEXTA](../message/ee_get_sel_texta) 消息。
 
-Editor\_GetSelTextA( HWND hwnd, UINT nBufferSize, LPSTR szBuffer );
+```cpp
+Editor_GetSelTextA( HWND hwnd, UINT nBufferSize, LPSTR szBuffer );
+```
 
 ## 參數
 

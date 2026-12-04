@@ -2,13 +2,12 @@
 
 查詢屬性是否被啟用。
 
-EP\_QUERY\_PROPERTIES
-
+```
+EP_QUERY_PROPERTIES
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 參數
 

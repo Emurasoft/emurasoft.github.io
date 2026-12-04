@@ -3,7 +3,9 @@
 指定したコマンド ID と設定のキーボード プロパティを表示します。このインライン関数を使うか、または
 [EE\_KEYBOARD\_PROP メッセージ](../message/ee_keyboard_prop) を直接送ることができます。
 
-Editor\_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+```cpp
+Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+```
 
 ## パラメーター
 

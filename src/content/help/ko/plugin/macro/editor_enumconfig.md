@@ -2,7 +2,9 @@
 
 사용 가능한 구성을 열거합니다. 이 인라인 함수를 사용하거나 [EE\_ENUM\_CONFIG](../message/ee_enum_config) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_EnumConfig( HWND hwnd, LPWSTR pBuf, size\_t cchBuf );
+```cpp
+Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+```
 
 ## 매개 변수
 

@@ -3,7 +3,9 @@
 現在アクティブな文書が更新されているかどうかのフラグを取得します。このインライン関数を使うか、または
 [EE\_GET\_MODIFIED](../message/ee_get_modified) メッセージを直接送ることができます。
 
-Editor\_GetModified( HWND hwnd );
+```cpp
+Editor_GetModified( HWND hwnd );
+```
 
 ## パラメーター
 

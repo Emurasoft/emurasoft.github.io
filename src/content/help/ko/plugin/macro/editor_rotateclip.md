@@ -3,7 +3,9 @@
 클립보드 기록의 현재 위치를 순환합니다. 이 인라인 함수를 사용하거나 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_RotateClip( HWND hwnd, int iDirection );
+```cpp
+Editor_RotateClip( HWND hwnd, int iDirection );
+```
 
 ## 매개 변수
 

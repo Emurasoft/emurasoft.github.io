@@ -2,7 +2,9 @@
 
 Unicode文字列を置換します。このインライン関数を使うか、または [EE\_REPLACEW メッセージ](../message/ee_replacew) を直接送ることができます。
 
-Editor\_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+```cpp
+Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+```
 
 ## パラメーター
 

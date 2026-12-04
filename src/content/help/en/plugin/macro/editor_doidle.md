@@ -2,7 +2,9 @@
 
 Refreshes the toolbar, the window title, the tab, and others. You can use this inline function or explicitly send the [EE\_DO\_IDLE](../message/ee_do_idle) message.
 
-Editor\_DoIdle( HWND hwnd, BOOL bResetTab );
+```cpp
+Editor_DoIdle( HWND hwnd, BOOL bResetTab );
+```
 
 ## Parameters
 

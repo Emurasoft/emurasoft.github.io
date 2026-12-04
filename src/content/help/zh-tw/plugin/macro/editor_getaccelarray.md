@@ -2,7 +2,9 @@
 
 檢索快速鍵的數組。您能直接用該內嵌函式或明確地發送 [EE\_GET\_ACCEL\_ARRAY](../message/ee_get_accel_array) 消息。
 
-Editor\_GetAccelArray( HWND hwnd, ACCEL\* pAccel, UINT nBufSize );
+```cpp
+Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
+```
 
 ## 參數
 

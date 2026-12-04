@@ -2,7 +2,9 @@
 
 把指定文檔變更為一個用 ANSI 字串指定的組態。您能直接用該內嵌函式或明確地發送 [EE\_SET\_CONFIGA](../message/ee_set_configa) 消息。
 
-Editor\_SetConfigA( HWND hwnd, int iDoc, LPCSTR szConfigName );
+```cpp
+Editor_SetConfigA( HWND hwnd, int iDoc, LPCSTR szConfigName );
+```
 
 ## 參數
 

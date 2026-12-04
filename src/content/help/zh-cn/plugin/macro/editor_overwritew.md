@@ -4,7 +4,9 @@
 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw)
 消息。
 
-Editor\_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## 参数
 

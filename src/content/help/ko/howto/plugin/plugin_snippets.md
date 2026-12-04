@@ -265,45 +265,40 @@ ${parameter\_name} parameter\_name이 위의 목록에 미리 정의되어 있�
 
 콘솔 응용 프로그램을 실행시킬 수 있는 셸 코드를 정의하고 문자열을 표준 입력에 통과시킬 수 있습니다. 콘솔 응용 프로그램의 표준 오차 뿐만이 아니라, 표준 출력도 텍스트 문서의 커서 위치로 다시 리디렉션할 수 있습니다.셸 코드는 반드시 다음의 형식으로 지정되어야 합니다:
 
-\`\- appname
-
+```
+`- appname
 stdin1
-
 stdin2
-
 ...
-
-\`
+`
+```
 
 만일 결과 문자열이 새로운 줄로 끝난다면, (CR, LF 혹은 CR+LF), 새로운 줄은 삭제될 것입니다. 예를 들어, 다음의 코드조각은 위쪽 문자의 ${이름} 매개변수 내용을 삽입합니다.
 
-\`\- powershell -
-
-prompts for name then echos the hello greeting
-
-\\$name = "${name}".ToUpper()
-
-"Hello \\$name!"
-
+```
+`- powershell -
+# prompts for name then echos the hello greeting
+\$name = "${name}".ToUpper()
+"Hello \$name!"
 exit
-
-\`
+`
+```
 
 코드조각 매개변수를 구문 분석 하고 싶지 않다면, 다음을 작성할 수 있습니다:
 
-\`!\- appname
-
+```
+`!- appname
 stdin1
-
 stdin2
-
 ...
-
-\`
+`
+```
 
 만일 명령 확인에서 사용된 명령을 사용하고 싶다면, \`#cmd shell\_code\`이 형식에서 명령 확인 창(cmd.exe)으로 통과된 셸 코드를 정의할 수 있습니다. 지정한 값은 : "%COMSPEC% /c shell\_code" 이 형식에서 cmd.exe으로 통과될 수 있습니다. 콘솔 응용 프로그램에서 표준 오차 뿐만 아니라 표준 출력은 텍스트 문서의 커서 위치로 리디렉트 됩니다. 예를 들어, 다음의 코드조각은 현재 폴더 목록을 삽입합니다. 각각의 코드조각에서 포함하고자 하는 코드조각을 얼마든지 포함할 수 있습니다.
 
-\`#cmd DIR\`
+```
+`#cmd DIR`
+```
 
 ### Macros
 
@@ -317,29 +312,33 @@ Interface.write() 방식은 매크로 결과를 코드조각으로 통과시킵�
 
 자리표시자 초기 값은 매개변수 셸콛, 매크로를 포함할 수 있습니다. 다음의 코드조각은 선택된 것이 있을 때, <p> 과 </p> 사이에서 선택된 텍스트와 <p> 태그를 삽입합니다.
 
+```html
 <p>${0:${SelText}}</p>
+```
 
 셸 코드와 매크로는 코드와 매크로 안에서 매개변수를 포함합니다. 다음의 코드조각은 사용자가 계속 하기 위해서 ${name} 매개변수를 위한 값을 입력한 곳의 대화 상자를 디스플레이합니다.
 
-\`# var s = "${name}";
-
+```javascript
+`# var s = "${name}";
 for( var i = 0; i != 5; i++ ){
-
-Interface.writeln( s );
-
+    Interface.writeln( s );
 }
-
-\`
+`
+```
 
 You will need to be careful that all모든 \ 과 \` 그리고 $ 는 \\에 의해서 진행될 때, 주의해야만 합니다. 예를들어, 다음의 코드조각은 "C:\\Program files\\EmEditorquot;를 포함합니다.
 
-\`# Interface.writeln( "C:\\\\\\Program files\\\\\\EmEditor" ); \`
+```javascript
+`# Interface.writeln( "C:\\\\Program Files\\\\EmEditor" ); `
+```
 
 이것은 백슬래시가 반드시 \\\로 작성되어야 하기 때문이며, 또한 JavaScript는 백슬레시를 \\\로 변환십니다. 결과적으로, 백슬레시는 네개의 백슬레시로 변환합니다.(\\\\\\)
 
 만일 백슬래시가 변환되길 원치 않는다면, 어떤 매개변수도 셸코드나 매크로에 포함시킬 필요가 업다면, 느낌표를 코드 앞에 포함할 수 있습니다. 그것은 --셸코드 이고, \`!...\`로 작성하며, 매크로에서 \`!#...\`로 작성합니다. 그러므로, 이전의 예는 다음으로 다시 작성될 수 있습니다:
 
-\`!# Interface.writeln( "C:\\\Program files\\\EmEditor" ); \`
+```javascript
+`!# Interface.writeln( "C:\\Program Files\\EmEditor" ); `
+```
 
 ## 팁
 

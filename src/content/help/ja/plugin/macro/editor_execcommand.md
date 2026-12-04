@@ -2,7 +2,9 @@
 
 指定するコマンドIDを実行します。このインライン関数を使うか、または [EE\_EXEC\_COMMAND](../message/ee_exec_command) メッセージを直接送ることができます。
 
-Editor\_ExecCommand( HWND hwnd, UINT nCmdID );
+```cpp
+Editor_ExecCommand( HWND hwnd, UINT nCmdID );
+```
 
 ## パラメーター
 

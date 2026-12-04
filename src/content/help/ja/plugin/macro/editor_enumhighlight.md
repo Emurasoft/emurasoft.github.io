@@ -2,7 +2,9 @@
 
 強調文字列の一覧を取得します。このインライン関数を使うか、または [EE\_ENUM\_HIGHLIGHT](../message/ee_enum_highlight) メッセージを直接送ることができます。
 
-Editor\_EnumHighlight( HWND hwnd, LPWSTR pBuf, size\_t cchBuf );
+```cpp
+Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+```
 
 ## パラメーター
 

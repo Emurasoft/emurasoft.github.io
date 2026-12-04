@@ -3,7 +3,9 @@
 Executes a specified command. You can use this inline function or explicitly send the [EE\_EXEC\_COMMAND](../message/ee_exec_command)
 message.
 
-Editor\_ExecCommand( HWND hwnd, UINT nCmdID );
+```cpp
+Editor_ExecCommand( HWND hwnd, UINT nCmdID );
+```
 
 ## Parameters
 

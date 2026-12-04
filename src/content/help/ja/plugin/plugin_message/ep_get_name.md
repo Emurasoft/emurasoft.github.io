@@ -2,13 +2,12 @@
 
 プラグインの名前を取得します。
 
-EP\_GET\_NAME
-
+```
+EP_GET_NAME
 hwnd = hwndParent;
-
 wParam = cb;
-
 lParam = szName;
+```
 
 ## パラメーター
 

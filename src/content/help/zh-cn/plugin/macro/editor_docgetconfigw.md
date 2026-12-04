@@ -2,7 +2,9 @@
 
 为指定的文档检索选取的配置名称并把它作为一个 Unicode 字符串。你能直接用该内联函数或明确地发送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 消息。
 
-Editor\_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
+```cpp
+Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
+```
 
 ## 参数
 

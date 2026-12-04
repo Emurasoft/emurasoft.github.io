@@ -63,7 +63,9 @@ VBScript 상수 vbTab을 탭 문자로 사용할 수도 있습니다.
 CR과 LF를 별개의 방식으로 사용합니다.
 예를 들어, 다음과 같이 입력한 경우:
 
-document.selection.Text = "\\n";
+```javascript
+document.selection.Text = "\n";
+```
 
 윈도우의 줄 끝 규칙이 아닌 캐리지 리턴(LF)만 삽입됩니다.
 엠에디터에서 반환 키를 눌렀을 때, 엠에디터는 그 줄에서 사용되었던 줄 끝 (CR만, LF만, 또는 CR+LF)을 삽입합니다.

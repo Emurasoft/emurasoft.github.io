@@ -3,7 +3,9 @@
 지정된 줄에 유니코드 텍스트를 검색합니다. 이 인라인 함수를 사용하거나
 [EE\_GET\_LINEW](../message/ee_get_linew) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetLineW( HWND hwnd, GET\_LINE\_INFO\* pGetLineInfo, LPWSTR szString );
+```cpp
+Editor_GetLineW( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPWSTR szString );
+```
 
 ## 매개 변수
 

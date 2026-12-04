@@ -2,7 +2,9 @@
 
 Reloads a configuration which is specified by name as an ANSI string. You can use this inline function or explicitly send the [EE\_LOAD\_CONFIGA](../message/ee_load_configa) message.
 
-Editor\_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+```cpp
+Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+```
 
 ## Parameters
 

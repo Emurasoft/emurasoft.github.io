@@ -3,7 +3,9 @@
 Retrieves the active string. You can use this inline function or explicitly send the
 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) message.
 
-Editor\_GetActiveString( HWND hwnd, ACTIVE\_STRING\_INFO\* pInfo );
+```cpp
+Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
+```
 
 ## Parameters
 

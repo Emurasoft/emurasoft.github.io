@@ -64,7 +64,9 @@ languages.
 Line-endings are terminated with a combination of a \\r (CR) and a \\n (LF). Use the CR and LF in distinct manners.
 For example, if you write:
 
-document.selection.Text = "\\n";
+```javascript
+document.selection.Text = "\n";
+```
 
 only carriage return (LF) is inserted,
 which is not a line-ending convention in Windows.

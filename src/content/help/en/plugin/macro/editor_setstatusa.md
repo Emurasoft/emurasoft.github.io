@@ -2,7 +2,9 @@
 
 Displays an ANSI message on the status bar. You can use this inline function or explicitly send the [EE\_SET\_STATUSA](../message/ee_set_statusa) message.
 
-Editor\_SetStatusA( HWND hwnd, LPCSTR szStatus );
+```cpp
+Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
+```
 
 ## Parameters
 

@@ -3,7 +3,9 @@
 ステータスメッセージにUnicode文字列を設定します。このインライン関数を使うか、または
 [EE\_SET\_STATUSW メッセージ](../message/ee_set_statusw) を直接送ることができます。
 
-Editor\_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
+```cpp
+Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
+```
 
 ## パラメーター
 

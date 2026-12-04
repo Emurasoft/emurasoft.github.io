@@ -2,7 +2,9 @@
 
 检索光标位置处的一个单词。你能直接用该内联函数或明确地发送 [EE\_GET\_WORD](../message/ee_get_word) 消息。
 
-Editor\_GetWord( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+```cpp
+Editor_GetWord( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+```
 
 ## 参数
 

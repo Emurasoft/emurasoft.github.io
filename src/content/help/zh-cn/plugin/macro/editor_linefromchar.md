@@ -4,7 +4,9 @@
 [EE\_LINE\_FROM\_CHAR](../message/ee_line_from_char)
 消息。
 
-Editor\_LineFromChar( HWND hwnd, int nLogical, UINT nSerialIndex );
+```cpp
+Editor_LineFromChar( HWND hwnd, int nLogical, UINT nSerialIndex );
+```
 
 ## 参数
 

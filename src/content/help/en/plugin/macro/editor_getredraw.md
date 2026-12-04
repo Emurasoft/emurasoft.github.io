@@ -3,7 +3,9 @@
 Retrieves the flag that allows changes in EmEditor to be redrawn or prevents changes in EmEditor to be redrawn. You can use this inline function or explicitly send the
 [EE\_GET\_REDRAW](../message/ee_get_redraw) message.
 
-Editor\_GetRedraw( HWND hwnd );
+```cpp
+Editor_GetRedraw( HWND hwnd );
+```
 
 ## Parameters
 

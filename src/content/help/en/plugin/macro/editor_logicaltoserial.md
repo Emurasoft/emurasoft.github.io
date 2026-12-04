@@ -6,7 +6,9 @@ You can use this inline function or explicitly send the
 [EE\_LOGICAL\_TO\_SERIAL](../message/ee_logical_to_serial)
 message.
 
-Editor\_LogicalToSerial( HWND hwnd, POINT\_PTR\* pptLogical );
+```cpp
+Editor_LogicalToSerial( HWND hwnd, POINT_PTR* pptLogical );
+```
 
 ## Parameters
 

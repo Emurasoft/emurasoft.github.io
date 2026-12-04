@@ -2,7 +2,9 @@
 
 通過壓平合併 CSV 數據將欄轉換為列。你能直接用該內嵌函式或明確地發送 [EE\_UNPIVOT](../message/ee_unpivot) 消息。
 
-HRESULT Editor\_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );
+```cpp
+HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );
+```
 
 ## 參數
 

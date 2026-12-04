@@ -2,7 +2,9 @@
 
 根据 EmEditor 的设定，从注册表或一个 INI 文件中检索数据的特定值。你能直接用该内联函数或明确地发送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 消息。
 
-Editor\_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE\* lpData, DWORD\* lpcbData, DWORD dwFlags );
+```cpp
+Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
+```
 
 ## 参数
 

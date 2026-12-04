@@ -4,7 +4,9 @@
 [EE\_EMPTY\_UNDO\_BUFFER](../message/ee_empty_undo_buffer)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_EmptyUndoBuffer( HWND hwnd );
+```cpp
+Editor_EmptyUndoBuffer( HWND hwnd );
+```
 
 ## 매개 변수
 

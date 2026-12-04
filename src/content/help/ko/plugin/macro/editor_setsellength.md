@@ -4,7 +4,9 @@
 [EE\_SET\_SEL\_LENGTH](../message/ee_set_sel_length)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_SetSelLength( HWND hwnd, UINT nLen );
+```cpp
+Editor_SetSelLength( HWND hwnd, UINT nLen );
+```
 
 ## 매개 변수
 

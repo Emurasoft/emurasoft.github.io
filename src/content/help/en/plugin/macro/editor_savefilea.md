@@ -4,7 +4,9 @@ Saves the text to a specified file. The file name is specified as an ANSI
 string. You can use this inline function or explicitly send the
 [EE\_SAVE\_FILEA](../message/ee_save_filea) message.
 
-Editor\_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
+```cpp
+Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
+```
 
 ## Parameters
 

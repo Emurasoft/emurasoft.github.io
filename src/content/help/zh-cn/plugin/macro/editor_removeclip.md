@@ -3,7 +3,9 @@
 在剪贴板记录上的指定位置处删除文本。你能直接用该内联函数或明确地发送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 消息。
 
-Editor\_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
+```cpp
+Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
+```
 
 ## 参数
 

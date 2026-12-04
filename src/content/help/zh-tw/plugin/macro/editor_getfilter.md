@@ -3,7 +3,9 @@
 檢索目前的文檔的篩選字串及設定。你能用該內嵌函式或明確地發送
 the [EE\_GET\_FILTER](../message/ee_filter) 消息。
 
-Editor\_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int\* piColumn, UINT64\* pnFlags, INT\_PTR\* pxBegin, INT\_PTR\* pxEnd )
+```cpp
+Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, UINT64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd )
+```
 
 ## 參數
 

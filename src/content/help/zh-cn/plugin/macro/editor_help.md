@@ -3,7 +3,9 @@
 显示帮助中的指定页面。你能直接用该内联函数或明确地发送 [EE\_HELP](../message/ee_help)
 消息。
 
-Editor\_Help( HWND hwnd, LPCTSTR szPageURL );
+```cpp
+Editor_Help( HWND hwnd, LPCTSTR szPageURL );
+```
 
 ## 参数
 

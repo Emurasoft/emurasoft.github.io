@@ -2,7 +2,9 @@
 
 打开自定义分栏。如果在发送该消息前已经打开了一个自定义分栏，EmEditor 会关闭该自定义分栏并打开一个新的自定义分栏。你能直接用该内联函数或明确地发送 [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) 消息。
 
-Editor\_CustomBarOpen( HWND hwnd, CUSTOM\_BAR\_INFO\* pCustomBarInfo );
+```cpp
+Editor_CustomBarOpen( HWND hwnd, CUSTOM_BAR_INFO* pCustomBarInfo );
+```
 
 ## 参数
 

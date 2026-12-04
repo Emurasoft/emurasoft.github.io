@@ -2,13 +2,12 @@
 
 為在工具列上的外掛程式按鈕檢索過濾色。
 
-EP\_GET\_MASK
-
+```
+EP_GET_MASK
 hwnd = hwndParent;
-
 wParam = flags;
-
 lParam = 0;
+```
 
 ## 參數
 

@@ -4,7 +4,9 @@ Empties the buffer for the Undo and Redo commands. You can use this inline funct
 [EE\_EMPTY\_UNDO\_BUFFER](../message/ee_empty_undo_buffer)
 message.
 
-Editor\_EmptyUndoBuffer( HWND hwnd );
+```cpp
+Editor_EmptyUndoBuffer( HWND hwnd );
+```
 
 ## Parameters
 

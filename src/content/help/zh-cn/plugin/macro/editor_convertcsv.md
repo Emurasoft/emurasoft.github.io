@@ -2,7 +2,9 @@
 
 转换当前文档的 CSV 格式。你能直接用该内联函数或明确地发送 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 消息。
 
-HRESULT Editor\_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCount = 0, const int\* pcxSepWidths = NULL );
+```cpp
+HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCount = 0, const int* pcxSepWidths = NULL );
+```
 
 ## 参数
 

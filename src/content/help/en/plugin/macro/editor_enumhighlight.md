@@ -2,7 +2,9 @@
 
 Enumerates highlighted strings. You can use this inline function or explicitly send the [EE\_ENUM\_HIGHLIGHT](../message/ee_enum_highlight) message.
 
-Editor\_EnumHighlight( HWND hwnd, LPWSTR pBuf, size\_t cchBuf );
+```cpp
+Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+```
 
 ## Parameters
 

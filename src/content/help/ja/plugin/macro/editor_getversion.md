@@ -2,9 +2,10 @@
 
 バージョン番号を返します。このインライン関数を使うか、または [EE\_GET\_VERSION メッセージ](../message/ee_get_version) を直接送ることができます。
 
-Editor\_GetVersion( HWND hwnd );
-
-Editor\_GetVersionEx( HWND hwnd, int\* pnProductType );
+```cpp
+Editor_GetVersion( HWND hwnd );
+Editor_GetVersionEx( HWND hwnd, int* pnProductType );
+```
 
 ## パラメーター
 

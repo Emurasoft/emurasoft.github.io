@@ -2,7 +2,9 @@
 
 Searches or replaces a string. You can use this inline function or explicitly send the [EE\_FIND\_REPLACE](../message/ee_find_replace) message.
 
-HRESULT Editor\_FindReplace( HWND hwnd, UINT64 nFlags, LPCWSTR pszFind, LPCWSTR pszReplace, UINT64\* pnCount, UINT64\* pnMatchedLines );
+```cpp
+HRESULT Editor_FindReplace( HWND hwnd, UINT64 nFlags, LPCWSTR pszFind, LPCWSTR pszReplace, UINT64* pnCount, UINT64* pnMatchedLines );
+```
 
 ## Parameters
 

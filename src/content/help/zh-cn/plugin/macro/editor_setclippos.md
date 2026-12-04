@@ -3,7 +3,9 @@
 在剪贴板记录上设置当前位置。你能直接用该内联函数或明确地发送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 消息。
 
-Editor\_SetClipPos( HWND hwnd, int iPos );
+```cpp
+Editor_SetClipPos( HWND hwnd, int iPos );
+```
 
 ## 参数
 

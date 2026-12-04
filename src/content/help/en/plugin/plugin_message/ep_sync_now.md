@@ -2,13 +2,12 @@
 
 Instructs the plug-in to sync now if the sync feature is supported.
 
-EP\_SYNC\_NOW
-
+```
+EP_SYNC_NOW
 hwnd = hwndView;
-
 wParam = nFlags;
-
 lParam = 0;
+```
 
 ## Parameters
 

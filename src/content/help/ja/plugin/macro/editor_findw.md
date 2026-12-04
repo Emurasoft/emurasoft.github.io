@@ -3,7 +3,9 @@
 Unicode文字列を検索します。このインライン関数を使うか、または [EE\_FINDW](../message/ee_findw)
 メッセージを直接送ることができます。
 
-Editor\_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind );
+```cpp
+Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind );
+```
 
 ## パラメーター
 

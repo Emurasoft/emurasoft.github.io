@@ -2,7 +2,9 @@
 
 선택된 ANSI 텍스트를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_SEL\_TEXTA](../message/ee_get_sel_texta) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetSelTextA( HWND hwnd, UINT nBufferSize, LPSTR szBuffer );
+```cpp
+Editor_GetSelTextA( HWND hwnd, UINT nBufferSize, LPSTR szBuffer );
+```
 
 ## 매개 변수
 

@@ -2,13 +2,12 @@
 
 檢索外掛程式版本。
 
-EP\_GET\_VERSION
-
+```
+EP_GET_VERSION
 hwnd = hwndParent;
-
 wParam = cb;
-
 lParam = szVersion;
+```
 
 ## 參數
 

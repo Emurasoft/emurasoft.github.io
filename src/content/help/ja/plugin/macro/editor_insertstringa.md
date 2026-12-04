@@ -2,7 +2,9 @@
 
 カーソル位置にANSI文字列を挿入または上書きします。現在のプロパティの設定により、挿入または既存の文字列を上書きします。このインライン関数を使うか、または [EE\_INSERT\_STRINGAメッセージ](../message/ee_insert_stringa) を直接送ることができます。
 
-Editor\_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## パラメーター
 

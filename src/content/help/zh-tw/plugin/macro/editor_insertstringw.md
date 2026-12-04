@@ -2,7 +2,9 @@
 
 把一個 Unicode 字串插入到目前的游標位置處。取決于目前的屬性，這可能會覆寫已存在的字串。您能直接用該內嵌函式或明確地發送 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw) 消息。
 
-Editor\_InsertStringW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_InsertStringW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## 參數
 

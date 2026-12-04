@@ -2,7 +2,9 @@
 
 Reloads a configuration which is specified by name as a Unicode string. You can use this inline function or explicitly send the [EE\_LOAD\_CONFIGW](../message/ee_load_configw) message.
 
-Editor\_LoadConfigW( HWND hwnd, LPCWSTR szConfigName );
+```cpp
+Editor_LoadConfigW( HWND hwnd, LPCWSTR szConfigName );
+```
 
 ## Parameters
 

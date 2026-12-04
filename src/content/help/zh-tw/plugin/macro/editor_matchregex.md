@@ -2,7 +2,9 @@
 
 決定一個字串是否與一個指定的規則運算式相符合。您能直接用該內嵌函式或明確地發送 [EE\_MATCH\_REGEX](../message/ee_match_regex) 消息。
 
-Editor\_MatchRegex( HWND hwnd, MATCH\_REGEX\_INFO\* pMatchRegexInfo );
+```cpp
+Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
+```
 
 ## 參數
 

@@ -5,7 +5,9 @@
 [EE\_LINE\_FROM\_CHAR](../message/ee_line_from_char)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_LineFromChar( HWND hwnd, int nLogical, UINT nSerialIndex );
+```cpp
+Editor_LineFromChar( HWND hwnd, int nLogical, UINT nSerialIndex );
+```
 
 ## 매개 변수
 

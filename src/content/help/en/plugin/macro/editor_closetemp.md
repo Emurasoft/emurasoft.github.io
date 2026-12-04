@@ -3,7 +3,9 @@
 Closes the temporary text. You can use this inline function or explicitly send the [EE\_EDIT\_TEMP](../message/ee_edit_temp)
 message.
 
-Editor\_CloseTemp( HWND hwnd, UINT nEditID );
+```cpp
+Editor_CloseTemp( HWND hwnd, UINT nEditID );
+```
 
 ## Parameters
 

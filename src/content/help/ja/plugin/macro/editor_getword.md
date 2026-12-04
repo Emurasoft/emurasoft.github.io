@@ -3,7 +3,9 @@
 カーソル位置の単語を返します。このインライン関数を使うか、または
 [EE\_GET\_WORD メッセージ](../message/ee_get_word) を直接送ることができます。
 
-Editor\_GetWord( HWND hwnd, UINT\_PTR nBufferSize, LPWSTR szBuffer );
+```cpp
+Editor_GetWord( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
+```
 
 ## パラメーター
 

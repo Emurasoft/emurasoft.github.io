@@ -3,7 +3,9 @@
 關閉一個自訂工具列。您能直接用該內嵌函式或明確地發送 [EE\_TOOLBAR\_CLOSE](../message/ee_toolbar_close)
 消息。
 
-Editor\_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+```cpp
+Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+```
 
 ## 參數
 

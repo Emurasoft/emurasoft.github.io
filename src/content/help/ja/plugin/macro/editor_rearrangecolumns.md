@@ -3,7 +3,9 @@
 CSV 列を再配置します。このインライン関数を使うか、または [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns)
 メッセージを直接送ることができます。
 
-Editor\_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT\* piColumn );
+```cpp
+Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn );
+```
 
 ## パラメーター
 

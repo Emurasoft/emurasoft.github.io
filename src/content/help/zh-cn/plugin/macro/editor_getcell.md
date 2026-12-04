@@ -3,7 +3,9 @@
 在指定的单元格内检索 Unicode 文本。你能用该内联函数或明确地发送
 [EE\_GET\_CELL](../message/ee_get_cell) 消息。
 
-Editor\_GetCell( HWND hwnd, GET\_CELL\_INFO\* pGetCellInfo, LPWSTR szString );
+```cpp
+Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
+```
 
 ## 参数
 

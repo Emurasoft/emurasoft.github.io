@@ -3,7 +3,9 @@
 現在使用しているカーソルでユニコードの文字列を挿入します。すでに存在している文字列に上書きはしません。このインライン関数を使うか、または
 [EE\_INSERT\_STRINGW メッセージ](../message/ee_insert_stringw) を直接送ることができます。
 
-Editor\_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## パラメーター
 

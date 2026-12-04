@@ -2,7 +2,9 @@
 
 Retrieves the active string. このインライン関数を使うか、または [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) メッセージを直接送ることができます。
 
-Editor\_GetActiveString(... );
+```cpp
+Editor_GetActiveString(... );
+```
 
 ## パラメーター
 

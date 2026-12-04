@@ -4,8 +4,10 @@ Inserts the specified file contents at the cursor. The file name is specified
 as a Unicode string. You can use this inline function or explicitly send the
 [EE\_INSERT\_FILEW message](../message/ee_insert_filew).
 
-Editor\_InsertFileW( HWND hwnd, LOAD\_FILE\_INFO\* pLoadFileInfo, LPCWSTR
+```cpp
+Editor_InsertFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR
 szFileName );
+```
 
 ## Parameters
 

@@ -3,7 +3,9 @@
 检索边距大小。你能直接用该内联函数或明确地发送 [EE\_GET\_MARGIN](../message/ee_get_margin)
 消息。
 
-Editor\_Convert( HWND hwnd );
+```cpp
+Editor_Convert( HWND hwnd );
+```
 
 ## 参数
 

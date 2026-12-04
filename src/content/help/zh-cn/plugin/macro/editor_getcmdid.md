@@ -3,7 +3,9 @@
 获得插件命令 ID。你能直接用该内联函数或明确地发送 [EE\_GET\_CMD\_ID](../message/ee_get_cmd_id)
 消息。
 
-Editor\_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+```cpp
+Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+```
 
 ## 参数
 

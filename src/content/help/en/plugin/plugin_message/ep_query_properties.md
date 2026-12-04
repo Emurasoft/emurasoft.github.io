@@ -2,13 +2,12 @@
 
 Queries whether the properties are available.
 
-EP\_QUERY\_PROPERTIES
-
+```
+EP_QUERY_PROPERTIES
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## Parameters
 

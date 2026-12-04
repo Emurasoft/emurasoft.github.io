@@ -3,7 +3,9 @@
 指定するコマンドIDが実行可能か、またはチェックされた状態かを調べます。このインライン関数を使うか、または
 [EE\_QUERY\_STATUS メッセージ](../message/ee_query_status) を直接送ることができます。
 
-Editor\_QueryStatus( HWND hwnd, UINT nCmdID, BOOL\* pbChecked );
+```cpp
+Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
+```
 
 ## パラメーター
 

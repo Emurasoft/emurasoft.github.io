@@ -3,7 +3,9 @@
 指定するコマンドに関連する文字列を取得します。このインライン関数を使うか、または
 [EE\_QUERY\_STRING メッセージ](../message/ee_query_string) を直接送ることができます。
 
-Editor\_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = FALSE );
+```cpp
+Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = FALSE );
+```
 
 ## パラメーター
 

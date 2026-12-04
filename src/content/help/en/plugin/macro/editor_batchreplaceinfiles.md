@@ -4,7 +4,9 @@ Replaces multiple strings in multiple files in the specified location. You can
 use this inline function or explicitly send the
 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) message.
 
-Editor\_BatchReplaceInFiles( HWND hwnd, FIND\_REPLACE\_INFO\* pBatchArray, BATCH\_GREP\_INFO\* pGrepInfo );
+```cpp
+Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
+```
 
 ## Parameters
 

@@ -2,7 +2,9 @@
 
 CSV 文書のピボット テーブルを作成します。このインライン関数を使うか、または [EE\_PIVOT\_TABLE](../message/ee_pivot_table) メッセージを直接送ることができます。
 
-HRESULT Editor\_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );
+```cpp
+HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );
+```
 
 ## パラメーター
 

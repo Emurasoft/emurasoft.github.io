@@ -2,7 +2,9 @@
 
 상태 표시줄에 유니코드 메시지를 표시합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_STATUSW](../message/ee_set_statusw) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_SetStatusW( HWND hwnd, LPCWSTR szStatus );
+```cpp
+Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus );
+```
 
 ## 매개 변수
 

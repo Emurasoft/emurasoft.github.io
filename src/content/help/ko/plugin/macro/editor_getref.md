@@ -3,7 +3,9 @@
 지정된 플러그 인의 참조 번호를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_REF](../message/ee_get_ref)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetRef( HWND hwnd, ATOM atom );
+```cpp
+Editor_GetRef( HWND hwnd, ATOM atom );
+```
 
 ## 매개 변수
 

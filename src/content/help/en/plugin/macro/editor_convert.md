@@ -3,7 +3,9 @@
 Converts characters. You can use this inline function or explicitly send the
 [EE\_CONVERT](../message/ee_convert) or [EE\_CONVERT\_EX](../message/ee_convert_ex) message.
 
-Editor\_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
+```cpp
+Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
+```
 
 ## Parameters
 

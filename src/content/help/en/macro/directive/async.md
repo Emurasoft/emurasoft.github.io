@@ -2,7 +2,9 @@
 
 Specifies whether the macro should be run asynchronously (as a separate thread). This directive must be specified at the first lines of the script above the main code.
 
+```
 #async = "off" (or "on")
+```
 
 ## Parameters
 
@@ -14,7 +16,9 @@ The macro will be not run asynchronously if "off" is specified, otherwise it wil
 
 Do not run the macro asynchronously.
 
+```
 #async = "off"
+```
 
 ## Version
 

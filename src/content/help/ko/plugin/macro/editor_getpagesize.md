@@ -4,7 +4,9 @@
 [EE\_GET\_PAGE\_SIZE](../message/ee_get_page_size)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetPageSize( HWND hwnd, SIZE\_PTR\* psizePage );
+```cpp
+Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
+```
 
 ## 매개 변수
 

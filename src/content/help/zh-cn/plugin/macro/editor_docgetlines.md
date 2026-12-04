@@ -2,9 +2,10 @@
 
 检索指定文档的行数。你能直接用该内联函数或明确地发送 [EE\_GET\_LINES](../message/ee_get_lines) 消息。
 
-Editor\_GetLines( HWND hwnd, int iDoc, int nLogical );
-
-Editor\_GetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
+```cpp
+Editor_GetLines( HWND hwnd, int iDoc, int nLogical );
+Editor_GetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
+```
 
 ## 参数
 

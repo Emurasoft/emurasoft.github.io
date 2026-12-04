@@ -2,7 +2,9 @@
 
 カーソル位置にANSI文字列を挿入します。このインライン関数を使うか、または [EE\_INSERT\_STRINGAメッセージ](../message/ee_insert_stringa) を直接送ることができます。
 
-Editor\_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## パラメーター
 

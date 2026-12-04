@@ -2,7 +2,9 @@
 
 지정된 줄에 ANSI 텍스트를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_LINEA](../message/ee_get_linea) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetLineA( HWND hwnd, GET\_LINE\_INFO\* pGetLineInfo, LPSTR szString );
+```cpp
+Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString );
+```
 
 ## 매개 변수
 

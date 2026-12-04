@@ -3,7 +3,9 @@
 在指定的儲存格內檢索 Unicode 文字。你能用該內嵌函式或明確地發送
 [EE\_GET\_CELL](../message/ee_get_cell) 消息。
 
-Editor\_GetCell( HWND hwnd, GET\_CELL\_INFO\* pGetCellInfo, LPWSTR szString );
+```cpp
+Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
+```
 
 ## 參數
 

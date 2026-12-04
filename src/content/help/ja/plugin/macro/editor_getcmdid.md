@@ -2,7 +2,9 @@
 
 プラグインのコマンドIDを取得します。このインライン関数を使うか、または [EE\_GET\_CMD\_ID](../message/ee_get_cmd_id) メッセージを直接送ることができます。
 
-Editor\_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+```cpp
+Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+```
 
 ## パラメーター
 

@@ -4,7 +4,9 @@
 [EE\_GET\_PAGE\_SIZE](../message/ee_get_page_size)
 消息。
 
-Editor\_GetPageSize( HWND hwnd, SIZE\_PTR\* psizePage );
+```cpp
+Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
+```
 
 ## 參數
 

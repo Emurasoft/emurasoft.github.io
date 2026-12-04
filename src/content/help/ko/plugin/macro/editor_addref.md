@@ -2,7 +2,9 @@
 
 플러그 인의 참조 번호를 증가합니다. 이 인라인 함수를 사용하거나 [EE\_ADD\_REF](../message/ee_add_ref) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_AddRef( HWND hwnd, HINSTANCE hInstance );
+```cpp
+Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
+```
 
 ## 매개 변수
 

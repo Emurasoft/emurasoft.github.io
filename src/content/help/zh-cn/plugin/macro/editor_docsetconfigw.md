@@ -2,7 +2,9 @@
 
 把指定文档变更为一个用 Unicode 字符串指定的配置。你能直接用该内联函数或明确地发送 [EE\_SET\_CONFIGW](../message/ee_set_configw) 消息。
 
-Editor\_SetConfigW( HWND hwnd, int iDoc, LPCWSTR szConfigName );
+```cpp
+Editor_SetConfigW( HWND hwnd, int iDoc, LPCWSTR szConfigName );
+```
 
 ## 参数
 

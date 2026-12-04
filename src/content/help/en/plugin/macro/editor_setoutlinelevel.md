@@ -2,7 +2,9 @@
 
 Sets the outline level for the specified logical line. You can use this inline function or explicitly send the [EE\_SET\_OUTLINE\_LEVEL](../message/ee_set_outline_level) message.
 
-Editor\_SetOutlineLevel( HWND hwnd, INT\_PTR nLogicalLine, int nLevel );
+```cpp
+Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );
+```
 
 ## Parameters
 

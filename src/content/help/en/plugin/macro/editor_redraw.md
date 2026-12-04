@@ -4,7 +4,9 @@ Allows changes in EmEditor to be redrawn or prevents changes in EmEditor from
 being redrawn. You can use this inline function or explicitly send the
 [EE\_REDRAW](../message/ee_redraw) message.
 
-Editor\_Redraw( HWND hwnd, BOOL bRedraw );
+```cpp
+Editor_Redraw( HWND hwnd, BOOL bRedraw );
+```
 
 ## Parameters
 

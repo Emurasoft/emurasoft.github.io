@@ -2,7 +2,9 @@
 
 지정된 문서를 유니코드 문자열로 지정된 구성으로 변경합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_CONFIGW](../message/ee_set_configw) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_SetConfigW( HWND hwnd, int iDoc, LPCWSTR szConfigName );
+```cpp
+Editor_SetConfigW( HWND hwnd, int iDoc, LPCWSTR szConfigName );
+```
 
 ## 매개 변수
 

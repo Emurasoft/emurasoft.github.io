@@ -3,7 +3,9 @@
 カーソル位置または垂直選択に番号を挿入します。このインライン関数を使うか、または
 [EE\_NUMBERING](../message/ee_numbering) メッセージを直接送ることができます。
 
-HRESULT Editor\_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMaxLines, UINT nFlags );
+```cpp
+HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMaxLines, UINT nFlags );
+```
 
 ## パラメーター
 

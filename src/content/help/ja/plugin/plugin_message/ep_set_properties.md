@@ -2,13 +2,12 @@
 
 プロパティの表示を指示します。
 
-EP\_SET\_PROPERTIES
-
+```
+EP_SET_PROPERTIES
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## パラメーター
 

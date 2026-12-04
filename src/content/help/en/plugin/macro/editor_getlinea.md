@@ -2,7 +2,9 @@
 
 Retrieves the ANSI text on the specified line. You can use this inline function or explicitly send the [EE\_GET\_LINEA](../message/ee_get_linea) message.
 
-Editor\_GetLineA( HWND hwnd, GET\_LINE\_INFO\* pGetLineInfo, LPSTR szString );
+```cpp
+Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString );
+```
 
 ## Parameters
 

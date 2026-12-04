@@ -2,7 +2,9 @@
 
 關閉自訂顯示條。您能直接用該內嵌函式或明確地發送 [EE\_CUSTOM\_BAR\_CLOSE](../message/ee_custom_bar_close) 消息。
 
-Editor\_CustomBarClose( HWND hwnd, UINT nCustomBarID );
+```cpp
+Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
+```
 
 ## 參數
 

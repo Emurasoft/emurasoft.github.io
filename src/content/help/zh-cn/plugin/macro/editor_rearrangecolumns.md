@@ -2,7 +2,9 @@
 
 重排 CSV 列。你能直接用该内联函数或明确地发送 [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) 消息。
 
-Editor\_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT\* piColumn );
+```cpp
+Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn );
+```
 
 ## 参数
 

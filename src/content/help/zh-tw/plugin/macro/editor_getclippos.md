@@ -3,7 +3,9 @@
 檢索剪貼簿記錄中的目前的位置。您能直接用該內嵌函式或明確地發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 消息。
 
-Editor\_GetClipPos( HWND hwnd );
+```cpp
+Editor_GetClipPos( HWND hwnd );
+```
 
 ## 參數
 

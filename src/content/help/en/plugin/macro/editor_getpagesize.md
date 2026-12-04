@@ -4,7 +4,9 @@ Retrieves a page size. You can use this inline function or explicitly send the
 [EE\_GET\_PAGE\_SIZE](../message/ee_get_page_size)
 message.
 
-Editor\_GetPageSize( HWND hwnd, SIZE\_PTR\* psizePage );
+```cpp
+Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
+```
 
 ## Parameters
 

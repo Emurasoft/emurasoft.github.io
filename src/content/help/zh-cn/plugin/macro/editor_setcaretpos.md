@@ -2,7 +2,9 @@
 
 指定光标位置。你能直接用该内联函数或明确地发送 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 消息。
 
-Editor\_SetCaretPos( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## 参数
 

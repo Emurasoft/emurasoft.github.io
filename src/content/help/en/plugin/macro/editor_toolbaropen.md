@@ -4,7 +4,9 @@ Opens a custom toolbar. You can use this inline function or explicitly send
 the [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open)
 message.
 
-Editor\_ToolbarOpen( HWND hwnd, TOOLBAR\_INFO\* pToolbarInfo );
+```cpp
+Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
+```
 
 ## Parameters
 

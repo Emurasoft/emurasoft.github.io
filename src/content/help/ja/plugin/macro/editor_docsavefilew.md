@@ -3,7 +3,9 @@
 指定する文書を指定するファイルに保存します。ファイル名は、Unicode文字列で指定します。このインライン関数を使うか、または
 [EE\_SAVE\_FILEW メッセージ](../message/ee_save_filew) を直接送ることができます。
 
-Editor\_SaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
+```cpp
+Editor_SaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
+```
 
 ## パラメーター
 

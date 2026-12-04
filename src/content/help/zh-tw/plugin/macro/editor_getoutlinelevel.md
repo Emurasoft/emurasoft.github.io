@@ -2,7 +2,9 @@
 
 檢索指定邏輯行的大綱級別。您能直接用該內嵌函式或明確地發送 [EE\_GET\_OUTLINE\_LEVEL](../message/ee_get_outline_level) 消息。
 
-Editor\_GetOutlineLevel( HWND hwnd, INT\_PTR nLogicalLine );
+```cpp
+Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
+```
 
 ## 參數
 

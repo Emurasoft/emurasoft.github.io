@@ -2,13 +2,12 @@
 
 请求插件显示属性。
 
-EP\_SET\_PROPERTIES
-
+```
+EP_SET_PROPERTIES
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 参数
 

@@ -3,7 +3,9 @@
 在指定的单元格中设置文本。你能用该内联函数或明确地发送
 [EE\_SET\_CELL](../message/ee_set_cell) 消息。
 
-Editor\_SetCell( HWND hwnd, GET\_CELL\_INFO\* pGetCellInfo, LPCWSTR szString );
+```cpp
+Editor_SetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPCWSTR szString );
+```
 
 ## 参数
 

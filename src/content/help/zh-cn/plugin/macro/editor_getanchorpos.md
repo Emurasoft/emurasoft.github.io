@@ -2,7 +2,9 @@
 
 检索选区的原点。你能直接用该内联函数或明确地发送 [EE\_GET\_ANCHOR\_POS](../message/ee_get_anchor_pos) 消息。
 
-Editor\_GetAnchorPos( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## 参数
 

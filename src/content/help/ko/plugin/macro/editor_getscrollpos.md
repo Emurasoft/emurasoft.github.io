@@ -4,7 +4,9 @@
 [EE\_GET\_SCROLL\_POS](../message/ee_get_scroll_pos)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetScrollPos( HWND hwnd, POINT\_PTR\* pptPos );
+```cpp
+Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
+```
 
 ## 매개 변수
 

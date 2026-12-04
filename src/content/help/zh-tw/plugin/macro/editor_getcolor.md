@@ -2,7 +2,9 @@
 
 檢索指定部分的文字、背景顏色以及樣式。您能用內嵌函式或直接送出 [EE\_GET\_COLOR](../message/ee_get_color) 信息。
 
-Editor\_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF\* pclrText, COLORREF\* pclrBack, int\* pnAttr );
+```cpp
+Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORREF* pclrBack, int* pnAttr );
+```
 
 ## 參數
 

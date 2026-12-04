@@ -2,13 +2,12 @@
 
 アンインストールを実行します。
 
-EP\_SET\_UNINSTALL
-
+```
+EP_SET_UNINSTALL
 hwnd = hwndParent;
-
 wParam = (WPARAM) (LPTSTR) pszUninstallCommand;
-
 lParam = (LPARAM) (LPTSTR) pszUninstallParam;
+```
 
 ## パラメーター
 

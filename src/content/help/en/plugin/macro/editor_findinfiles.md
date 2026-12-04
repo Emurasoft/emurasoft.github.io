@@ -6,7 +6,9 @@ document is modified, a message prompt will ask to save the changes to the
 current file. You can use this inline function or explicitly send the
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) message.
 
-Editor\_FindInFiles( HWND hwnd, GREP\_INFO\_EX\* pGrepInfo );
+```cpp
+Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
+```
 
 ## Parameters
 

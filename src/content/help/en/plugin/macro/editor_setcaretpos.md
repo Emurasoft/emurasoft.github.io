@@ -2,7 +2,9 @@
 
 Specifies the cursor position. You can use this inline function or explicitly send the [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) message.
 
-Editor\_SetCaretPos( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## Parameters
 

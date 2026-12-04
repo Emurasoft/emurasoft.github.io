@@ -6,7 +6,9 @@ document is modified, a message prompt will ask to save the changes to the
 current file. You can use this inline function or explicitly send the
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) message.
 
-Editor\_BatchFindInFiles( HWND hwnd, FIND\_REPLACE\_INFO\* pBatchArray, BATCH\_GREP\_INFO\* pBatchGrepInfo );
+```cpp
+Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pBatchGrepInfo );
+```
 
 ## Parameters
 

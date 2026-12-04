@@ -3,8 +3,10 @@
 EmEditor에 지정된 파일을 로드합니다. 파일 이름은 유니코드 문자열에 의해 지정됩니다. 이 인라인 함수를 사용하거나
 [EE\_LOAD\_FILEW](../message/ee_load_filew) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_LoadFileW( HWND hwnd, LOAD\_FILE\_INFO\* pLoadFileInfo, LPCWSTR szFileName
+```cpp
+Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR szFileName
 );
+```
 
 ## 매개 변수
 

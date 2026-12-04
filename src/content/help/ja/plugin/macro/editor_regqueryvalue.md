@@ -3,7 +3,9 @@
 EmEditor の設定に応じて、レジストリまたは INI ファイルから、指定する値を取得します。このインライン関数を使うか、または
 [EE\_QUERY\_VALUE メッセージ](../message/ee_reg_query_value) を直接送ることができます。
 
-Editor\_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE\* lpData, DWORD\* lpcbData, DWORD dwFlags );
+```cpp
+Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
+```
 
 ## パラメーター
 

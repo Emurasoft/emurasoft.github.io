@@ -3,7 +3,9 @@
 指定するパスの複数のファイルから ANSI 文字列を置換します。このメッセージを直接送るか、または
 [EE\_REPLACE\_IN\_FILESA メッセージ](../message/ee_replace_in_filesa) を使うことができます。
 
-Editor\_ReplaceInFilesA( HWND hwnd, GREP\_INFOA pGrepInfo );
+```cpp
+Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+```
 
 ## パラメーター
 

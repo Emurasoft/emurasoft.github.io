@@ -2,7 +2,9 @@
 
 重新载入由一个 ANSI 字符串指定名称的配置。你能直接用该内联函数或明确地发送 [EE\_LOAD\_CONFIGA](../message/ee_load_configa) 消息。
 
-Editor\_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+```cpp
+Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+```
 
 ## 参数
 

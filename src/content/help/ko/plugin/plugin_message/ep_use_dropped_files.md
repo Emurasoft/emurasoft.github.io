@@ -2,13 +2,12 @@
 
 플러그 인이 삭제된 파일을 사용하기 원하는 지 여부를 검색합니다.
 
-EP\_PRE\_TRANSLATE\_MSG
-
+```
+EP_PRE_TRANSLATE_MSG
 hwnd = hwndView;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 매개 변수
 

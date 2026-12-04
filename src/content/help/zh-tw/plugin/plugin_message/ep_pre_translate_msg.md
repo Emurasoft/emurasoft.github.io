@@ -2,13 +2,12 @@
 
 在每一條 Windows 消息被翻譯之前召集。
 
-EP\_PRE\_TRANSLATE\_MSG
-
+```
+EP_PRE_TRANSLATE_MSG
 hwnd = hwndView;
-
 wParam = 0;
-
-lParam = (LPARAM) (MSG\*) pMsg;
+lParam = (LPARAM) (MSG*) pMsg;
+```
 
 ## 參數
 

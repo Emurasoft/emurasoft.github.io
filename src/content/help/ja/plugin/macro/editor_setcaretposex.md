@@ -2,7 +2,9 @@
 
 カーソル位置を移動し、選択範囲を伸縮することもできます。このインライン関数を使うか、または [EE\_SET\_CARET\_POS メッセージ](../message/ee_set_caret_pos) を直接送ることができます。
 
-Editor\_SetCaretPosEx( HWND hwnd, int nLogical, POINT\_PTR\* pptPos, bExtend );
+```cpp
+Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos, bExtend );
+```
 
 ## パラメーター
 

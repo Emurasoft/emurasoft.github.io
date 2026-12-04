@@ -2,7 +2,9 @@
 
 유니코드 문자열로 선택된 구성 이름을 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_CONFIGW](../message/ee_get_configw) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetConfigW( HWND hwnd, LPWSTR szConfigName );
+```cpp
+Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
+```
 
 ## 매개 변수
 

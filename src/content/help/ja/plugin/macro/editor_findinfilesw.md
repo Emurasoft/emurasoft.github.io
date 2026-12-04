@@ -3,7 +3,9 @@
 指定するパスの複数のファイルから Unicode 文字列を検索します。検索したファイルの一覧は現在のウィンドウに表示されます。ファイルを保存していない場合は、ファイルを保存するかどうかを選択するメッセージ ボックスが表示されます。この構造体は使用されなくなります。新しいプラグインは、 [Editor\_FindInFiles インライン関数](editor_findinfiles) を使用してください。このメッセージを直接送るか、または
 [EE\_FIND\_IN\_FILESW メッセージ](../message/ee_find_in_filesw) を使うことができます。
 
-Editor\_FindInFilesW( HWND hwnd, GREP\_INFOW pGrepInfo );
+```cpp
+Editor_FindInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
+```
 
 ## パラメーター
 

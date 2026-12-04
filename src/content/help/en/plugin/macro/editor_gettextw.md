@@ -2,7 +2,9 @@
 
 Retrieves the document text. If the document contains more than `0x7ffffffe` UTF-16 code units, the text is truncated to that length. You can use this inline function or explicitly send the [EE\_GET\_TEXTW](../message/ee_get_textw) message.
 
-Editor\_GetTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+```cpp
+Editor_GetTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+```
 
 ## Parameters
 

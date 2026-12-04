@@ -2,7 +2,9 @@
 
 Rearranges CSV columns. You can use this inline function or explicitly send the [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) message.
 
-Editor\_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT\* piColumn );
+```cpp
+Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn );
+```
 
 ## Parameters
 

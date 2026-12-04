@@ -2,7 +2,9 @@
 
 当多个选区都可用时，检索一个指定选区的信息。你能直接用该内联函数或明确地发送 [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 消息。
 
-Editor\_GetMultiSel( HWND hwnd, UINT\_PTR iSel, SEL\_INFO\* pSelInfo );
+```cpp
+Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
+```
 
 ## 参数
 

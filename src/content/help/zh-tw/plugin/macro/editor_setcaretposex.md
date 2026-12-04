@@ -2,8 +2,10 @@
 
 移動游標位置并且選擇性地延伸選區。您能直接用該內嵌函式或明確地發送 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 消息。
 
-Editor\_SetCaretPosEx( HWND hwnd, int nLogical, POINT\_PTR\* pptPos,
+```cpp
+Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos,
 BOOL bExtend );
+```
 
 ## 參數
 

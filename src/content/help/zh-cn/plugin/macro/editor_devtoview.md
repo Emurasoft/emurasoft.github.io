@@ -3,7 +3,9 @@
 转换指定位置的设备（客户端）坐标来显示坐标。你能直接用该内联函数或明确地发送
 [EE\_DEV\_TO\_VIEW](../message/ee_dev_to_view) 消息。
 
-Editor\_DevToView( HWND hwnd, POINT\_PTR\* pptDev, POINT\_PTR\* pptView );
+```cpp
+Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
+```
 
 ## 参数
 

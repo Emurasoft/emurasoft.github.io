@@ -2,7 +2,9 @@
 
 Specifies the icon to use the toolbar button. This directive must be specified at the first lines of the script above the main code.
 
+```
 #icon = " _filename_", _index_
+```
 
 ## Parameters
 
@@ -18,7 +20,9 @@ If multiple icons exist in the specified file, specify the index that you use. 0
 
 Use the icon of calculator (calc.exe)
 
+```
 #icon = "C:\\WINDOWS\\system32\\calc.exe",0
+```
 
 ## Version
 

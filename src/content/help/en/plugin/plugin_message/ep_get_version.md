@@ -2,13 +2,12 @@
 
 Retrieves the plug-in version.
 
-EP\_GET\_VERSION
-
+```
+EP_GET_VERSION
 hwnd = hwndParent;
-
 wParam = cb;
-
 lParam = szVersion;
+```
 
 ## Parameters
 

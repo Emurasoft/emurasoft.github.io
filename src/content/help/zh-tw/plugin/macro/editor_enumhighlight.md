@@ -2,7 +2,9 @@
 
 列舉亮顯的字串。您能直接用該內嵌函式或明確地發送 [EE\_ENUM\_HIGHLIGHT](../message/ee_enum_highlight) 消息。
 
-Editor\_EnumHighlight( HWND hwnd, LPWSTR pBuf, size\_t cchBuf );
+```cpp
+Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+```
 
 ## 參數
 

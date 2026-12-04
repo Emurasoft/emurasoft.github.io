@@ -4,7 +4,9 @@ Saves the text of the specified document to a specified file. The file name is s
 string. You can use this inline function or explicitly send the
 [EE\_SAVE\_FILEA](../message/ee_save_filea) message.
 
-Editor\_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName );
+```cpp
+Editor_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName );
+```
 
 ## Parameters
 

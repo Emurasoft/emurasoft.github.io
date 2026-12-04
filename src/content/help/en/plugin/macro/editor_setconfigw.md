@@ -2,7 +2,9 @@
 
 Changes to a configuration specified by a Unicode string. You can use this inline function or explicitly send the [EE\_SET\_CONFIGW](../message/ee_set_configw) message.
 
-Editor\_SetConfigW( HWND hwnd, LPCWSTR szConfigName );
+```cpp
+Editor_SetConfigW( HWND hwnd, LPCWSTR szConfigName );
+```
 
 ## Parameters
 

@@ -2,7 +2,9 @@
 
 現在のマクロの状態 (マクロが有効かどうか、チェックされた状態かどうか) が ID によって指定されたコマンドの真似をすることを指定します。この指示子は、スクリプトのメイン コードの上の最初の行に指定する必要があります。
 
+```
 #status = _id_
+```
 
 ## パラメーター
 
@@ -15,24 +17,17 @@ _id_
 このマクロは \[自動コピー\] コマンド (ID = 3979) の真似をします。自動コピー機能がオンの時、マクロ メニューとツール バーのボタンがチェックされます。自動コピー機能がオフの時、マクロ メニューとツール バーのボタンがチェックされません。
 
 ### \[JavaScript\]
-
-```
-```
-
+```javascript
 #status = 3979
+editor.ExecuteCommandByID(3979);   // 3979 = EEID_AUTO_COPY
+```
 
-editor.ExecuteCommandByID(3979);   // 3979 = EEID\_AUTO\_COPY
-
-## 
 
 ### \[VBScript\]
-
-```
-```
-
+```vbscript
 #status = 3979
-
-editor.ExecuteCommandByID 3979   ' 3979 = EEID\_AUTO\_COPY
+editor.ExecuteCommandByID 3979   ' 3979 = EEID_AUTO_COPY
+```
 
 ## バージョン
 

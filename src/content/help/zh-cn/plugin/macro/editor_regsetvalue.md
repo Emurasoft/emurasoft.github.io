@@ -2,7 +2,9 @@
 
 根据 EmEditor 的设定，设一个值到注册表或一个 INI 文件中。你能直接用该内联函数或明确地发送 [EE\_REG\_SET\_VALUE](../message/ee_reg_set_value) 消息。
 
-Editor\_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE\* lpData, DWORD cbData, DWORD dwFlags );
+```cpp
+Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE* lpData, DWORD cbData, DWORD dwFlags );
+```
 
 ## 参数
 

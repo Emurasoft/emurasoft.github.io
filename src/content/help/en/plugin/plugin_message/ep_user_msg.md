@@ -2,13 +2,12 @@
 
 Sends the plug-in user-defined messages.
 
-EP\_USER\_MSG
-
+```
+EP_USER_MSG
 hwnd = hwndView;
-
 wParam = wParam;
-
 lParam = lParam;
+```
 
 ## Parameters
 

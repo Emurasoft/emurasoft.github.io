@@ -3,7 +3,9 @@
 Queries the status of the command, whether the command is enabled, and whether
 the status has been checked. You can use this inline function or explicitly send the [EE\_QUERY\_STATUS](../message/ee_query_status) message.
 
-Editor\_QueryStatus( HWND hwnd, UINT nCmdID, BOOL\* pbChecked );
+```cpp
+Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
+```
 
 ## Parameters
 

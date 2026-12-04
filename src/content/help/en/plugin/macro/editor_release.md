@@ -2,7 +2,9 @@
 
 Decrements the reference number of the plug-in. You can use this inline function or explicitly send the [EE\_RELEASE](../message/ee_release) message.
 
-Editor\_Release( HWND hwnd, HINSTANCE hInstance );
+```cpp
+Editor_Release( HWND hwnd, HINSTANCE hInstance );
+```
 
 ## Parameters
 

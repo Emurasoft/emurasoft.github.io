@@ -4,7 +4,9 @@ Converts the device (client) coordinates of a specified position to the
 display coordinates. You can use this inline function or explicitly send the
 [EE\_DEV\_TO\_VIEW](../message/ee_dev_to_view) message.
 
-Editor\_DevToView( HWND hwnd, POINT\_PTR\* pptDev, POINT\_PTR\* pptView );
+```cpp
+Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
+```
 
 ## Parameters
 

@@ -2,7 +2,9 @@
 
 Opens a custom bar. If a custom bar is already open before sending this message, EmEditor closes the custom bar, and opens a new custom bar. You can use this inline function or explicitly send the [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) message.
 
-Editor\_CustomBarOpen( HWND hwnd, CUSTOM\_BAR\_INFO\* pCustomBarInfo );
+```cpp
+Editor_CustomBarOpen( HWND hwnd, CUSTOM_BAR_INFO* pCustomBarInfo );
+```
 
 ## Parameters
 

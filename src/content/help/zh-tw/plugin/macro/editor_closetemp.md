@@ -3,7 +3,9 @@
 關閉臨時文字。您能直接用該內嵌函式或明確地發送 [EE\_EDIT\_TEMP](../message/ee_edit_temp)
 消息。
 
-Editor\_CloseTemp( HWND hwnd, UINT nEditID );
+```cpp
+Editor_CloseTemp( HWND hwnd, UINT nEditID );
+```
 
 ## 參數
 

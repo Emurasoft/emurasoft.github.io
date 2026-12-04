@@ -3,7 +3,9 @@
 출력 표시줄에 텍스트를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_OUTPUT\_STRING](../message/ee_get_output_string)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
+```cpp
+Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
+```
 
 ## 매개 변수
 

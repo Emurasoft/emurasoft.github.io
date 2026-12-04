@@ -4,7 +4,9 @@
 
 注意：若要在「基本」工具列上的按鈕上顯示標題，必須在「自訂」對話方塊的[「工具列選項」頁面](../../dlg/customize/toolbar_options/index.md)中勾選「在基本工具列上顯示巨集標題」核取方塊。
 
+```
 #title = "_title_"
+```
 
 ## 參數
 
@@ -16,7 +18,9 @@ _title_
 
 顯示 "Calculation" 在工具列按鈕上。
 
+```
 #title = "calculation"
+```
 
 ## 版本
 

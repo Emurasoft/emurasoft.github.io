@@ -33,7 +33,9 @@ editor.ExecuteCommandByID(5120 + i);  // i 是从 0 到 255 的整数
 
 ### or
 
+```javascript
 document.ConfigName = "（配置名称）";
+```
 
 ### \[VBScript\]
 
@@ -43,4 +45,6 @@ editor.ExecuteCommandByID 5120 + i   ' i 是从 0 到 255 的整数
 
 ### or
 
+```vbscript
 document.ConfigName = "（配置名称）"
+```

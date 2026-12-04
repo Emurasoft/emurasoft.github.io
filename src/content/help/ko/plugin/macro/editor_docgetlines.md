@@ -2,7 +2,9 @@
 
 지정된 문서를 위한 줄의 수를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_LINES](../message/ee_get_lines) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetLines( HWND hwnd, int iDoc, int nLogical );
+```cpp
+Editor_GetLines( HWND hwnd, int iDoc, int nLogical );
+```
 
 ## 매개 변수
 

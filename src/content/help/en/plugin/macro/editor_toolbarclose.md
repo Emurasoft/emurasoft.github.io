@@ -4,7 +4,9 @@ Closes a custom toolbar. You can use this inline function or explicitly send
 the [EE\_TOOLBAR\_CLOSE](../message/ee_toolbar_close)
 message.
 
-Editor\_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+```cpp
+Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+```
 
 ## Parameters
 

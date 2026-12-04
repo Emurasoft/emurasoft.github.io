@@ -2,13 +2,12 @@
 
 括弧/引用符機能の自動完了を無効にするかどうかを尋ねます。この機能は、設定プロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) にある \[対応する括弧を強調する\] チェック ボックスによって定義されます。
 
-EP\_DISABLE\_AUTO\_COMPLETE
-
+```
+EP_DISABLE_AUTO_COMPLETE
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## パラメーター
 

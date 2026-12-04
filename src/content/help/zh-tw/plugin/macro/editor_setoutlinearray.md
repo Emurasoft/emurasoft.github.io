@@ -3,7 +3,9 @@
 為指定的多行設置大綱級別。您能直接用該內嵌函式或明確地發送
 [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) 消息。
 
-Editor\_SetOutlineArray( HWND hwnd, INT\_PTR nStartLine, INT\_PTR nCount, BYTE\* pLevelData );
+```cpp
+Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLevelData );
+```
 
 ## 參數
 

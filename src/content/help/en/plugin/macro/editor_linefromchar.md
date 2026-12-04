@@ -6,7 +6,9 @@ character from the beginning of the entire text. You can use this inline functio
 [EE\_LINE\_FROM\_CHAR](../message/ee_line_from_char)
 message.
 
-Editor\_LineFromChar( HWND hwnd, int nLogical, UINT nSerialIndex );
+```cpp
+Editor_LineFromChar( HWND hwnd, int nLogical, UINT nSerialIndex );
+```
 
 ## Parameters
 

@@ -2,8 +2,10 @@
 
 지정된 명령과 관련된 문자열을 검색합니다. 이 인라인 함수를 사용하거나 [EE\_QUERY\_STRING](../message/ee_query_string) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL
+```cpp
+Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL
 bShortTitle = FALSE );
+```
 
 ## 매개 변수
 

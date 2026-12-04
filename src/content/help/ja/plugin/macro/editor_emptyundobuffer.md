@@ -4,7 +4,9 @@
 [EE\_EMPTY\_UNDO\_BUFFER](../message/ee_empty_undo_buffer)
 メッセージを直接送ることができます。
 
-Editor\_EmptyUndoBuffer( HWND hwnd );
+```cpp
+Editor_EmptyUndoBuffer( HWND hwnd );
+```
 
 ## パラメーター
 

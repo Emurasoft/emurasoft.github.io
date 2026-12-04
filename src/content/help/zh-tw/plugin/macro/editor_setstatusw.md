@@ -2,7 +2,9 @@
 
 在狀態列上顯示一條 Unicode 消息。您能直接用該內嵌函式或明確地發送 [EE\_SET\_STATUSW](../message/ee_set_statusw) 消息。
 
-Editor\_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
+```cpp
+Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
+```
 
 ## 參數
 

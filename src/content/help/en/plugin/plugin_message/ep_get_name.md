@@ -2,13 +2,12 @@
 
 Retrieves the plug-in name.
 
-EP\_GET\_NAME
-
+```
+EP_GET_NAME
 hwnd = hwndParent;
-
 wParam = cb;
-
 lParam = szName;
+```
 
 ## Parameters
 

@@ -2,13 +2,12 @@
 
 為顯示在工具列上的外掛程式檢索位圖資源 ID 的各種大小與顏色深度。
 
-EP\_GET\_BITMAP
-
+```
+EP_GET_BITMAP
 hwnd = hwndParent;
-
 wParam = flags;
-
 lParam = 0;
+```
 
 ## 參數
 

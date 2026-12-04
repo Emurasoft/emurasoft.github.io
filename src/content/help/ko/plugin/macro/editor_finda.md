@@ -3,7 +3,9 @@
 ANSI 문자열을 검색합니다. 이 인라인 함수를 사용하거나
 [EE\_FINDA](../message/ee_finda) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+```cpp
+Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+```
 
 ## 매개 변수
 

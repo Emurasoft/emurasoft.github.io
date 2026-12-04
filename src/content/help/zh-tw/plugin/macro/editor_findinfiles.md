@@ -3,7 +3,9 @@
 在指定的多個檔案中搜索一個 Unicode 字串。被搜索的檔案清單會顯示在目前的視窗中。如果目前的文檔被更改了，會出現一條即時消息詢問你是否要儲存變更到目前的檔案中。你能直接用該內嵌函式或明確地發送
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) 消息。
 
-Editor\_FindInFiles( HWND hwnd, GREP\_INFO\_EX\* pGrepInfo );
+```cpp
+Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
+```
 
 ## 參數
 

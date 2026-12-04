@@ -3,7 +3,9 @@
 Removes text at the specified position in the Clipboard history. You can use this inline function or explicitly send the [EE\_GET\_ATTR](../message/ee_get_attr)
 message.
 
-Editor\_GetAttr( HWND hwnd, ATTR\_INFO\* pAI );
+```cpp
+Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
+```
 
 ## Parameters
 

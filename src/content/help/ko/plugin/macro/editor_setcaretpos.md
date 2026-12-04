@@ -2,7 +2,9 @@
 
 커서 위치를 이동합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_SetCaretPos( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## 매개 변수
 

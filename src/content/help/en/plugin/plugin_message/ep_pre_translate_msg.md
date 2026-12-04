@@ -2,13 +2,12 @@
 
 Called before each Windows message is translated.
 
-EP\_PRE\_TRANSLATE\_MSG
-
+```
+EP_PRE_TRANSLATE_MSG
 hwnd = hwndView;
-
 wParam = 0;
-
-lParam = (LPARAM) (MSG\*) pMsg;
+lParam = (LPARAM) (MSG*) pMsg;
+```
 
 ## Parameters
 

@@ -3,7 +3,9 @@
 Obtains the Plug-in command ID. You can use this inline function or explicitly send the [EE\_GET\_CMD\_ID](../message/ee_get_cmd_id)
 message.
 
-Editor\_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+```cpp
+Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+```
 
 ## Parameters
 

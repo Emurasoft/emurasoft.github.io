@@ -4,7 +4,9 @@
 [EE\_EMPTY\_UNDO\_BUFFER](../message/ee_empty_undo_buffer)
 消息。
 
-Editor\_EmptyUndoBuffer( HWND hwnd );
+```cpp
+Editor_EmptyUndoBuffer( HWND hwnd );
+```
 
 ## 参数
 

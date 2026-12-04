@@ -3,7 +3,9 @@
 指定するパスの複数のファイルから文字列を置換します。このメッセージを直接送るか、または
 [EE\_REPLACE\_IN\_FILESW メッセージ](../message/ee_replace_in_filesw) を使うことができます。
 
-Editor\_ReplaceInFiles( HWND hwnd, GREP\_INFO\_EX\* pGrepInfo );
+```cpp
+Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
+```
 
 ## パラメーター
 

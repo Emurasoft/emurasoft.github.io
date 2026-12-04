@@ -2,13 +2,12 @@
 
 플러그 인 이름을 검색합니다.
 
-EP\_GET\_NAME
-
+```
+EP_GET_NAME
 hwnd = hwndParent;
-
 wParam = cb;
-
 lParam = szName;
+```
 
 ## 매개 변수
 

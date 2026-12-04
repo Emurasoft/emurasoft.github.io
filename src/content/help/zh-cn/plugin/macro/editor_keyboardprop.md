@@ -2,7 +2,9 @@
 
 显示指定命令 ID 和配置的键盘属性。你能直接用该内联函数或明确地发送 [EE\_KEYBOARD\_PROP](../message/ee_keyboard_prop) 消息。
 
-Editor\_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+```cpp
+Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+```
 
 ## 参数
 

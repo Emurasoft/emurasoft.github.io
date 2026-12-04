@@ -2,13 +2,12 @@
 
 도구 모음에 플러그 인 버튼을 위한 마스크 색상을 검색합니다.
 
-EP\_GET\_MASK
-
+```
+EP_GET_MASK
 hwnd = hwndParent;
-
 wParam = flags;
-
 lParam = 0;
+```
 
 ## 매개 변수
 

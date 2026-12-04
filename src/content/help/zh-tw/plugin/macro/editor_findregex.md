@@ -2,7 +2,9 @@
 
 用規則運算式搜尋一個字串。您能直接用該內嵌函式或明確地發送 [EE\_FIND\_REGEX](../message/ee_find_regex) 消息。
 
-Editor\_FindRegex( HWND hwnd, FIND\_REGEX\_INFO\* pFindRegexInfo );
+```cpp
+Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
+```
 
 ## 參數
 

@@ -2,13 +2,12 @@
 
 Queries whether the plug-in can be uninstalled.
 
-EP\_QUERY\_UNINSTALL
-
+```
+EP_QUERY_UNINSTALL
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## Parameters
 

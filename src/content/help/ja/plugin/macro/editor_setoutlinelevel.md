@@ -3,8 +3,10 @@
 指定する論理行のアウトラインのレベルを設定します。このインライン関数を使うか、または
 [EE\_SET\_OUTLINE\_LEVEL](../message/ee_set_outline_level) メッセージを直接送ることができます。
 
-Editor\_SetOutlineLevel( HWND hwnd, INT\_PTR nLogicalLine, int
+```cpp
+Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int
 nLevel );
+```
 
 ## パラメーター
 

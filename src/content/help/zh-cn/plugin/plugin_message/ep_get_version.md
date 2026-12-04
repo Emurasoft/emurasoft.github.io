@@ -2,13 +2,12 @@
 
 检索插件版本。
 
-EP\_GET\_VERSION
-
+```
+EP_GET_VERSION
 hwnd = hwndParent;
-
 wParam = cb;
-
 lParam = szVersion;
+```
 
 ## 参数
 

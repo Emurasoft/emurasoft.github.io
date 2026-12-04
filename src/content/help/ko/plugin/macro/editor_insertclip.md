@@ -3,7 +3,9 @@
 클립보드 기록의 지정된 위치에 텍스트를 삽입합니다. 이 인라인 함수를 사용하거나 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
+```cpp
+Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
+```
 
 ## 매개 변수
 

@@ -2,8 +2,10 @@
 
 Queries the string associated with the specified command. You can use this inline function or explicitly send the [EE\_QUERY\_STRING](../message/ee_query_string) message.
 
-Editor\_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL
+```cpp
+Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL
 bShortTitle = FALSE );
+```
 
 ## Parameters
 

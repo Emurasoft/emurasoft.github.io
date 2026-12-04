@@ -4,11 +4,11 @@ Determines whether a specified character expressed as a (1) UTF-16 character val
 character. (3) It can also count the total widths of the specified string. You can use this inline function or explicitly send the
 [EE\_IS\_CHAR\_HALF\_OR\_FULL](../message/ee_is_char_half_or_full) message.
 
-(1) Editor\_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
-
-(2) Editor\_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
-
-(3) Editor\_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT\_PTR cchStr )
+```cpp
+(1) Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
+(2) Editor_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
+(3) Editor_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT_PTR cchStr )
+```
 
 ## Parameters
 

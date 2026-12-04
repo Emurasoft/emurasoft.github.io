@@ -2,13 +2,12 @@
 
 检索插件名称。
 
-EP\_GET\_NAME
-
+```
+EP_GET_NAME
 hwnd = hwndParent;
-
 wParam = cb;
-
 lParam = szName;
+```
 
 ## 参数
 

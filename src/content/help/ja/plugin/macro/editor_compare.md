@@ -2,7 +2,9 @@
 
 2個の文書を比較します。このインライン関数を使うか、または [EE\_COMPARE](../message/ee_compare) メッセージを直接送ることができます。
 
-Editor\_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
+```cpp
+Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
+```
 
 ## パラメーター
 

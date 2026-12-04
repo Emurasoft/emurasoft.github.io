@@ -6,7 +6,9 @@ beginning of the edit control. You can use this inline function or explicitly se
 the [EE\_LINE\_INDEX](../message/ee_line_index)
 message.
 
-Editor\_LineIndex( HWND hwnd, BOOL bLogical, int yLine );
+```cpp
+Editor_LineIndex( HWND hwnd, BOOL bLogical, int yLine );
+```
 
 ## Parameters
 

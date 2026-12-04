@@ -3,7 +3,9 @@
 在指定的儲存格中設置文字。你能用該內嵌函式或明確地發送
 [EE\_GET\_CELL](../message/ee_set_cell) 消息。
 
-Editor\_SetCell( HWND hwnd, GET\_CELL\_INFO\* pGetCellInfo, LPCWSTR szString );
+```cpp
+Editor_SetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPCWSTR szString );
+```
 
 ## 參數
 

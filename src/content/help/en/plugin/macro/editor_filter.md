@@ -3,8 +3,10 @@
 Filters the document with the specified string and settings. You can use this inline function or explicitly send
 the [EE\_FILTER](../message/ee_filter) message.
 
-Editor\_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT64 nFlags,
-INT\_PTR xBegin, INT\_PTR xEnd );
+```cpp
+Editor_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT64 nFlags,
+INT_PTR xBegin, INT_PTR xEnd );
+```
 
 ## Parameters
 

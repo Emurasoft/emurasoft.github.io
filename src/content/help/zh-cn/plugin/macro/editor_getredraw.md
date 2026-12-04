@@ -3,7 +3,9 @@
 检索在 EmEditor 中允许或禁止重绘变更的标志。你能直接用该内联函数或明确地发送
 [EE\_GET\_REDRAW](../message/ee_get_redraw) 消息。
 
-Editor\_GetRedraw( HWND hwnd );
+```cpp
+Editor_GetRedraw( HWND hwnd );
+```
 
 ## 参数
 

@@ -3,8 +3,10 @@
 把一個指定檔案載入到 EmEditor 中。檔案名稱由一個 ANSI 字串指定。您能直接用該內嵌函式或明確地發送
 [EE\_LOAD\_FILEA](../message/ee_load_filea) 消息。
 
-Editor\_LoadFileA( HWND hwnd, LOAD\_FILE\_INFO\* pLoadFileInfo, LPCSTR szFileName
+```cpp
+Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCSTR szFileName
 );
+```
 
 ## 參數
 

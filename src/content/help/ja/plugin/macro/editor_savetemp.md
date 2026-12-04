@@ -2,7 +2,9 @@
 
 一時テキストを保存します。このインライン関数を使うか、または [EE\_EDIT\_TEMP](../message/ee_edit_temp) メッセージを直接送ることができます。
 
-Editor\_SaveTemp( HWND hwnd, UINT nEditID );
+```cpp
+Editor_SaveTemp( HWND hwnd, UINT nEditID );
+```
 
 ## パラメーター
 

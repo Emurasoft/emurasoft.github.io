@@ -3,7 +3,9 @@
 搜尋一個 Unicode 字串。您能直接用該內嵌函式或明確地發送
 the [EE\_FINDW](../message/ee_findw) 消息。
 
-Editor\_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind )
+```cpp
+Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind )
+```
 
 ## 參數
 

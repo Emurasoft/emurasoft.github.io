@@ -2,7 +2,9 @@
 
 Retrieves the text and background colors and style for the specified part. You can use this inline function or explicitly send the [EE\_GET\_COLOR](../message/ee_get_color) message.
 
-Editor\_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF\* pclrText, COLORREF\* pclrBack, int\* pnAttr );
+```cpp
+Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORREF* pclrBack, int* pnAttr );
+```
 
 ## Parameters
 

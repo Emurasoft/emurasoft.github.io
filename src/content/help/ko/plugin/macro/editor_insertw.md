@@ -4,7 +4,9 @@
 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## 매개 변수
 

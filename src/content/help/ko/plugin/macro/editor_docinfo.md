@@ -3,7 +3,9 @@
 EmEditor에 사용되는 정보 매개 변수 중 하나의 값을 검색하거나 설정합니다. 이 인라인 함수를 사용하거나
 [EE\_INFO](../message/ee_info) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
+```cpp
+Editor_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
+```
 
 ## 매개 변수
 

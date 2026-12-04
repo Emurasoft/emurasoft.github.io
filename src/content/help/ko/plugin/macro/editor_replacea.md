@@ -3,7 +3,9 @@
 ANSI 문자열을 대체합니다. 이 인라인 함수를 사용하거나
 [EE\_REPLACEA](../message/ee_replacea) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+```cpp
+Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+```
 
 ## 매개 변수
 

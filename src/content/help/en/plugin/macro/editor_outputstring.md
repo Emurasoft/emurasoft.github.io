@@ -2,7 +2,9 @@
 
 Appends a string to the Output Bar. You can use this inline function or explicitly send the [EE\_OUTPUT\_STRING](../message/ee_output_string) message.
 
-Editor\_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
+```cpp
+Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
+```
 
 ## Parameters
 

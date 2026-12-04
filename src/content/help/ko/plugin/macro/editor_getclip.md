@@ -3,7 +3,9 @@
 클립보드 기록의 지정된 위치에 텍스트를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT\* pnFlags );
+```cpp
+Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags );
+```
 
 ## 매개 변수
 

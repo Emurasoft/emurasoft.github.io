@@ -2,7 +2,9 @@
 
 Retrieves the selected configuration name as a Unicode string. You can use this inline function or explicitly send the [EE\_GET\_CONFIGW](../message/ee_get_configw) message.
 
-Editor\_GetConfigW( HWND hwnd, LPWSTR szConfigName );
+```cpp
+Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
+```
 
 ## Parameters
 

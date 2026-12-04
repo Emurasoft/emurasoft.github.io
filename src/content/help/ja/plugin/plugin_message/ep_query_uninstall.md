@@ -2,13 +2,12 @@
 
 アンインストールが利用可能どうかを調べます。
 
-EP\_QUERY\_UNINSTALL
-
+```
+EP_QUERY_UNINSTALL
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## パラメーター
 

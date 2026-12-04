@@ -2,7 +2,9 @@
 
 指定する行のANSIテキストを取得します。このインライン関数を使うか、または [EE\_GET\_LINEA](../message/ee_get_linea) メッセージを直接送ることができます。
 
-Editor\_GetLineA( HWND hwnd, GET\_LINE\_INFO\* pGetLineInfo, LPSTR szString );
+```cpp
+Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString );
+```
 
 ## パラメーター
 

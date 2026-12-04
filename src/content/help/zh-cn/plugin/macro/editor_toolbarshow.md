@@ -3,7 +3,9 @@
 显示或隐藏一个自定义工具栏。你能直接用该内联函数或明确地发送 [EE\_TOOLBAR\_SHOW](../message/ee_toolbar_show)
 消息。
 
-Editor\_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+```cpp
+Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+```
 
 ## 参数
 

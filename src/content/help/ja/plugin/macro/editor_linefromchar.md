@@ -2,7 +2,9 @@
 
 指定したシリアル位置の行番号を返します。このインライン関数を使うか、または [EE\_LINE\_FROM\_CHAR メッセージ](../message/ee_line_from_char) を直接送ることができます。
 
-Editor\_LineFromChar( HWND hwnd, int nLogical, UINT\_PTR nSerialIndex );
+```cpp
+Editor_LineFromChar( HWND hwnd, int nLogical, UINT_PTR nSerialIndex );
+```
 
 ## パラメーター
 

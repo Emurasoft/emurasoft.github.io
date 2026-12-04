@@ -4,7 +4,9 @@
 または [EE\_CONVERT\_EX](../message/ee_convert_ex)
 メッセージを直接送ることができます。
 
-Editor\_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
+```cpp
+Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
+```
 
 ## パラメーター
 

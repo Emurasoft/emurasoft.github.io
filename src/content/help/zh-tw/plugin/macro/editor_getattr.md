@@ -3,7 +3,9 @@
 在剪貼簿記錄中的指定位置處刪除文字。您能直接用該內嵌函式或明確地發送 [EE\_GET\_ATTR](../message/ee_get_attr)
 消息。
 
-Editor\_GetAttr( HWND hwnd, ATTR\_INFO\* pAI );
+```cpp
+Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
+```
 
 ## 參數
 

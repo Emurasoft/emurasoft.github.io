@@ -2,7 +2,9 @@
 
 获得选区状态的类型。你能直接用该内联函数或明确地发送 [EE\_GET\_SEL\_TYPE](../message/ee_get_sel_type) 消息。
 
-Editor\_GetSelType( HWND hwnd );
+```cpp
+Editor_GetSelType( HWND hwnd );
+```
 
 ## 参数
 

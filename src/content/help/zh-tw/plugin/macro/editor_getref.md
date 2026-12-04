@@ -2,7 +2,9 @@
 
 檢索一個指定外掛程式的引用號。您能直接用該內嵌函式或明確地發送 [EE\_GET\_REF](../message/ee_get_ref) 消息。
 
-Editor\_GetRef( HWND hwnd, ATOM atom );
+```cpp
+Editor_GetRef( HWND hwnd, ATOM atom );
+```
 
 ## 參數
 

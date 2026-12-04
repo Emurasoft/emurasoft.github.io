@@ -2,13 +2,12 @@
 
 플러그 인이 제거 가능한 지 여부를 검색합니다.
 
-EP\_QUERY\_UNINSTALL
-
+```
+EP_QUERY_UNINSTALL
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 매개 변수
 

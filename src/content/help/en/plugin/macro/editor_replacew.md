@@ -3,7 +3,9 @@
 Replaces a Unicode string. This inline function is obsolete. Newer plug-ins should use the Editor\_FindReplace inline function instead. You can use this inline function or explicitly send
 the [EE\_REPLACEW](../message/ee_replacew) message.
 
-Editor\_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+```cpp
+Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+```
 
 ## Parameters
 

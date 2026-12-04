@@ -2,7 +2,9 @@
 
 Displays a Unicode message on the status bar. You can use this inline function or explicitly send the [EE\_SET\_STATUSW](../message/ee_set_statusw) message.
 
-Editor\_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
+```cpp
+Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
+```
 
 ## Parameters
 

@@ -3,7 +3,9 @@
 Sets a column of text. You can use this inline function or explicitly send the
 [EE\_SET\_COLUMN](../message/ee_set_column) message.
 
-Editor\_SetColumn( HWND hwnd, COLUMN\_STRUCT\* pColumnStruct );
+```cpp
+Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
+```
 
 ## Parameters
 

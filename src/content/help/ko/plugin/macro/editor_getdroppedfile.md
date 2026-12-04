@@ -3,7 +3,9 @@
 가장 최근에 삭제된 파일을 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_DROPPED\_FILE](../message/ee_get_dropped_file)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
+```cpp
+Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
+```
 
 ## 매개 변수
 

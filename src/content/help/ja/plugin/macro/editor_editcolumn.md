@@ -3,7 +3,9 @@
 現在の CSV 文書の指定された列を移動、コピー、削除、または結合します。このインライン関数を使うか、または
 [EE\_EDIT\_COLUMN](../message/ee_edit_column) メッセージを直接送ることができます。
 
-Editor\_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPWSTR pszLocale = NULL );
+```cpp
+Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPWSTR pszLocale = NULL );
+```
 
 ## パラメーター
 

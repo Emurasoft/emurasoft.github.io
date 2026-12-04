@@ -3,9 +3,10 @@
 返回版本號。您能直接用該內嵌函式或明確地發送 [EE\_GET\_VERSION](../message/ee_get_version)
 消息。
 
-Editor\_GetVersion( HWND hwnd );
-
-Editor\_GetVersionEx( HWND hwnd, int\* pnProductType );
+```cpp
+Editor_GetVersion( HWND hwnd );
+Editor_GetVersionEx( HWND hwnd, int* pnProductType );
+```
 
 ## 參數
 

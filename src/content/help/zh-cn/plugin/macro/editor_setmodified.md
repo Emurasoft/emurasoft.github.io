@@ -2,7 +2,9 @@
 
 变更文本的修改状态。你能直接用该内联函数或明确地发送 [EE\_SET\_MODIFIED](../message/ee_set_modified) 消息。
 
-Editor\_SetModified( HWND hwnd, BOOL bModified );
+```cpp
+Editor_SetModified( HWND hwnd, BOOL bModified );
+```
 
 ## 参数
 

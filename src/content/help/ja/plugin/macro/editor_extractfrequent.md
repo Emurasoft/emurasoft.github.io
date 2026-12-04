@@ -2,7 +2,9 @@
 
 頻出文字列を抽出して新規文書を作成します。このインライン関数を使うか、または [EE\_EXTRACT\_FREQUENT メッセージ](../message/ee_extract_frequent) を直接送ることができます。
 
-Editor\_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
+```cpp
+Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
+```
 
 ## パラメーター
 

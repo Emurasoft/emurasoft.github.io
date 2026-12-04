@@ -3,7 +3,9 @@
 Sets the type of selection status. You can use this inline function or explicitly send
 the [EE\_SET\_SEL\_TYPE message](../message/ee_set_sel_type).
 
-Editor\_SetSelType( hwnd, nSelType );
+```cpp
+Editor_SetSelType( hwnd, nSelType );
+```
 
 ## Parameters
 

@@ -4,8 +4,10 @@ Inserts the specified file contents at the cursor. The file name is specified
 as an ANSI string. You can use this inline function or explicitly send the
 [EE\_INSERT\_FILEA message](../message/ee_insert_filea).
 
-Editor\_InsertFileA( HWND hwnd, LOAD\_FILE\_INFO\* pLoadFileInfo, LPCSTR
+```cpp
+Editor_InsertFileA( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCSTR
 szFileName );
+```
 
 ## Parameters
 

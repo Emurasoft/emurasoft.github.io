@@ -2,7 +2,9 @@
 
 クリップボード履歴にある現在の位置を回転します。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
 
-Editor\_RotateClip( HWND hwnd, int iDirection );
+```cpp
+Editor_RotateClip( HWND hwnd, int iDirection );
+```
 
 ## パラメーター
 

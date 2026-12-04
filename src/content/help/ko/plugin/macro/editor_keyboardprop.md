@@ -2,7 +2,9 @@
 
 지정된 command ID와 구성을 위한 키보드 속성을 표시합니다. 이 인라인 함수를 사용하거나 [EE\_KEYBOARD\_PROP](../message/ee_keyboard_prop) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+```cpp
+Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+```
 
 ## 매개 변수
 

@@ -2,13 +2,12 @@
 
 Queries whether the plug-in wants to use dropped files.
 
-EP\_USE\_DROPPED\_FILES
-
+```
+EP_USE_DROPPED_FILES
 hwnd = hwndView;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## Parameters
 

@@ -2,7 +2,9 @@
 
 查询与指定的命令相关联的字符串。此内联函数支持超过 MAX\_PATH 字符的长文件路径。你能直接用该内联函数或明确地发送 [EE\_QUERY\_STRING\_EX](../message/ee_query_string_ex) 消息。
 
-Editor\_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
+```cpp
+Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
+```
 
 ## 参数
 

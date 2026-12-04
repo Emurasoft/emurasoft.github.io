@@ -4,9 +4,10 @@ Returns the version number. You can use this inline function or explicitly send
 the [EE\_GET\_VERSION](../message/ee_get_version)
 message.
 
-Editor\_GetVersion( HWND hwnd );
-
-Editor\_GetVersionEx( HWND hwnd, int\* pnProductType );
+```cpp
+Editor_GetVersion( HWND hwnd );
+Editor_GetVersionEx( HWND hwnd, int* pnProductType );
+```
 
 ## Parameters
 

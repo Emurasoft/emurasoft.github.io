@@ -3,8 +3,10 @@
 在光标处插入指定文件内容。文件名用一个 Unicode 字符串指定。你能直接用该内联函数或明确地发送
 [EE\_INSERT\_FILEW 消息](../message/ee_insert_filew)。
 
-Editor\_InsertFileW( HWND hwnd, LOAD\_FILE\_INFO\* pLoadFileInfo, LPCWSTR
+```cpp
+Editor_InsertFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR
 szFileName );
+```
 
 ## 参数
 

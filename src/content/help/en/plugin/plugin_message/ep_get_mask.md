@@ -2,13 +2,12 @@
 
 Retrieves mask color for the plug-in button on a toolbar.
 
-EP\_GET\_MASK
-
+```
+EP_GET_MASK
 hwnd = hwndParent;
-
 wParam = flags;
-
 lParam = 0;
+```
 
 ## Parameters
 

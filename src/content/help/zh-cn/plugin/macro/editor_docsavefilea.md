@@ -3,7 +3,9 @@
 保存指定文档中的文本到另一个指定的文件中。你能直接用该内联函数或明确地发送
 [EE\_SAVE\_FILEA](../message/ee_save_filea) 消息。
 
-Editor\_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName );
+```cpp
+Editor_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName );
+```
 
 ## 参数
 

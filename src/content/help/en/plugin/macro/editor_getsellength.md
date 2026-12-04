@@ -2,7 +2,9 @@
 
 Retrieves the length of the selected text. You can use this inline function or explicitly send the [EE_GET_SEL_LENGTH](../message/ee_get_sel_length) message.
 
+```cpp
 nLen = Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
+```
 
 ## Parameters
 

@@ -2,13 +2,12 @@
 
 プラグインに関するさまざまな情報を取得します。
 
-EP\_GET\_INFO
-
+```
+EP_GET_INFO
 hwnd = hwndParent;
-
 wParam = flag;
-
 lParam = 0;
+```
 
 ## パラメーター
 

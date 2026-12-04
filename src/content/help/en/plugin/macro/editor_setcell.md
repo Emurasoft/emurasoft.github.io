@@ -3,7 +3,9 @@
 Sets the text on the specified cell. You can use this inline function or explicitly send the
 [EE\_SET\_CELL](../message/ee_set_cell) message.
 
-Editor\_SetCell( HWND hwnd, GET\_CELL\_INFO\* pGetCellInfo, LPCWSTR szString );
+```cpp
+Editor_SetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPCWSTR szString );
+```
 
 ## Parameters
 

@@ -2,7 +2,9 @@
 
 바로가기 키의 배열을 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_ACCEL\_ARRAY](../message/ee_get_accel_array) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetAccelArray( HWND hwnd, ACCEL\* pAccel, UINT nBufSize );
+```cpp
+Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
+```
 
 ## 매개 변수
 

@@ -2,7 +2,9 @@
 
 クリップボード履歴にある現在の位置を取得します。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
 
-Editor\_GetClipPos( HWND hwnd );
+```cpp
+Editor_GetClipPos( HWND hwnd );
+```
 
 ## パラメーター
 

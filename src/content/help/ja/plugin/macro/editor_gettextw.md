@@ -3,7 +3,9 @@
 文書のテキストを取得します。文書に含まれる UTF-16 文字が `0x7ffffffe` 文字を超える場合、このテキストはその長さに切り詰められます。このインライン関数を使うか、または
 [EE\_GET\_TEXTW メッセージ](../message/ee_get_textw) を直接送ることができます。
 
-Editor\_GetTextW( HWND hwnd, UINT\_PTR nBufferSize, LPWSTR szBuffer );
+```cpp
+Editor_GetTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
+```
 
 ## パラメーター
 

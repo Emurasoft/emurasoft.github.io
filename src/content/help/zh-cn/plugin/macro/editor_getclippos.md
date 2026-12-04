@@ -3,7 +3,9 @@
 检索剪贴板记录中的当前位置。你能直接用该内联函数或明确地发送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 消息。
 
-Editor\_GetClipPos( HWND hwnd );
+```cpp
+Editor_GetClipPos( HWND hwnd );
+```
 
 ## 参数
 

@@ -2,7 +2,9 @@
 
 递减插件的引用号。你能直接用该内联函数或明确地发送 [EE\_RELEASE](../message/ee_release) 消息。
 
-Editor\_Release( HWND hwnd, HINSTANCE hInstance );
+```cpp
+Editor_Release( HWND hwnd, HINSTANCE hInstance );
+```
 
 ## 参数
 

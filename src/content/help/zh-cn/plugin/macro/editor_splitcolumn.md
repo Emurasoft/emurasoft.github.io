@@ -2,7 +2,9 @@
 
 分割当前 CSV 文档的指定列。你能直接用该内联函数或明确地发送 [EE\_SPLIT\_COLUMN](../message/ee_split_column) 消息。
 
-HRESULT Editor\_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int\* anColumns, int nNumOfColumns, int nLimit, LPCWSTR pszSeparator, LPCWSTR pszLocale );
+```cpp
+HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, int nNumOfColumns, int nLimit, LPCWSTR pszSeparator, LPCWSTR pszLocale );
+```
 
 ## 参数
 

@@ -24,7 +24,9 @@ EEID_CELL_BAR_OPTIONS (3968)
 
 ## 宏
 
+```javascript
 editor.ExecuteCommandByID(3968);
+```
 
 ### \[VBScript\]
 

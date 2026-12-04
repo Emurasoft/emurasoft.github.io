@@ -2,7 +2,9 @@
 
 Closes a custom bar. You can use this inline function or explicitly send the [EE\_CUSTOM\_BAR\_CLOSE](../message/ee_custom_bar_close) message.
 
-Editor\_CustomBarClose( HWND hwnd, UINT nCustomBarID );
+```cpp
+Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
+```
 
 ## Parameters
 

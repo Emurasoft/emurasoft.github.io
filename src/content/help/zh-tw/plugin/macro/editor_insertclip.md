@@ -3,7 +3,9 @@
 在剪貼簿記錄上的指定位置處插入文字。您能直接用該內嵌函式或明確地發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 消息。
 
-Editor\_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
+```cpp
+Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
+```
 
 ## 參數
 

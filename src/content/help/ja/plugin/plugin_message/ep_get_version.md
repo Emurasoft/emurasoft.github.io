@@ -2,13 +2,12 @@
 
 プラグインのバージョンを取得します。
 
-EP\_GET\_NAME
-
+```
+EP_GET_NAME
 hwnd = hwndParent;
-
 wParam = cch;
-
 lParam = szVersion;
+```
 
 ## パラメーター
 

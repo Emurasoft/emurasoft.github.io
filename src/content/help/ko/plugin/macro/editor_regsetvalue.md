@@ -2,7 +2,9 @@
 
 EmEditor 설정에 따라 레지스트리 또는 INI 파일에 값을 설정합니다. 이 인라인 함수를 사용하거나 [EE\_REG\_SET\_VALUE](../message/ee_reg_set_value) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE\* lpData, DWORD cbData, DWORD dwFlags );
+```cpp
+Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE* lpData, DWORD cbData, DWORD dwFlags );
+```
 
 ## 매개 변수
 

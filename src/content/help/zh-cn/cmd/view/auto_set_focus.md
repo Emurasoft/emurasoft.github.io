@@ -25,7 +25,9 @@ EEID_CELL_BAR_AUTO_FOCUS (3970)
 
 ## 宏
 
+```javascript
 editor.ExecuteCommandByID(3970);
+```
 
 ### \[VBScript\]
 

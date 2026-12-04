@@ -2,7 +2,9 @@
 
 選択テキストの長さを取得します。このインライン関数を使うか、または [EE\_GET\_SEL\_LENGTH](../message/ee_get_sel_length) メッセージを直接送ることができます。
 
+```cpp
 nLen = Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
+```
 
 ## パラメーター
 

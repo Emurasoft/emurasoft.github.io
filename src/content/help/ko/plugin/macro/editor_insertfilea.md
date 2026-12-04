@@ -3,8 +3,10 @@
 커서에 지정된 파일의 내용을 삽입합니다. 파일 이름을 ANSI 문자열로 지정됩니다. 이 인라인 함수를 사용하거나
 [EE\_INSERT\_FILEA](../message/ee_insert_filea) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_InsertFileA( HWND hwnd, LOAD\_FILE\_INFO\* pLoadFileInfo, LPCSTR
+```cpp
+Editor_InsertFileA( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCSTR
 szFileName );
+```
 
 ## 매개 변수
 

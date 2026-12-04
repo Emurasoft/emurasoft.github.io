@@ -3,7 +3,9 @@
 指定するコマンドに関連する文字列を取得します。このメッセージは MAX\_PATH 文字を超える長いファイル パスをサポートしています。このインライン関数を使うか、または
 [EE\_QUERY\_STRING\_EX メッセージ](../message/ee_query_string_ex) を直接送ることができます。
 
-Editor\_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
+```cpp
+Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
+```
 
 ## パラメーター
 

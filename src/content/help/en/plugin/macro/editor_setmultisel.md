@@ -3,7 +3,9 @@
 Sets the information of a specified selection when multiple selections
 are available. You can use this inline function or explicitly send the [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) message.
 
-Editor\_SetMultiSel( HWND hwnd, UINT\_PTR iSel, const SEL\_INFO\* pSelInfo );
+```cpp
+Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo );
+```
 
 ## Parameters
 

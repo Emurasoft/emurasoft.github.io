@@ -2,7 +2,9 @@
 
 在指定位置的多个文件中搜索一个 ANSI 字符串。你能直接用该内联函数或明确地发送 [EE\_REPLACE\_IN\_FILESA message](../message/ee_replace_in_filesa).
 
-Editor\_ReplaceInFilesA( HWND hwnd, GREP\_INFOA pGrepInfo );
+```cpp
+Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+```
 
 ## 参数
 

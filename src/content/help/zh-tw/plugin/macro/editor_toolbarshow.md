@@ -3,7 +3,9 @@
 顯示或隱藏一個自訂工具列。您能直接用該內嵌函式或明確地發送 [EE\_TOOLBAR\_SHOW](../message/ee_toolbar_show)
 消息。
 
-Editor\_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+```cpp
+Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+```
 
 ## 參數
 

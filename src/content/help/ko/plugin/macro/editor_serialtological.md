@@ -5,7 +5,9 @@
 [EE\_SERIAL\_TO\_LOGICAL](../message/ee_serial_to_logical)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_SerialToLogical( HWND hwnd, UINT nSerial, POINT\_PTR\* pptLogical );
+```cpp
+Editor_SerialToLogical( HWND hwnd, UINT nSerial, POINT_PTR* pptLogical );
+```
 
 ## 매개 변수
 

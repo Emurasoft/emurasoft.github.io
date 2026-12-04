@@ -2,13 +2,12 @@
 
 プラグインへユーザー定義メッセージを送信します。
 
-EP\_USER\_MSG
-
+```
+EP_USER_MSG
 hwnd = hwndView;
-
 wParam = wParam;
-
 lParam = lParam;
+```
 
 ## パラメーター
 

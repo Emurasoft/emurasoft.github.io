@@ -2,7 +2,9 @@
 
 クリップボード履歴にある特定の位置のテキストを消去します。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
 
-Editor\_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
+```cpp
+Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
+```
 
 ## パラメーター
 

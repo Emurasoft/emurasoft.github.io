@@ -3,7 +3,9 @@
 Saves the text of the specified document to a specified file. The file name is specified as a Unicode string. You can use this inline function or explicitly send the
 [EE\_SAVE\_FILEW](../message/ee_save_filew) message.
 
-Editor\_SaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
+```cpp
+Editor_SaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
+```
 
 ## Parameters
 

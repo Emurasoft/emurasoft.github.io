@@ -2,13 +2,12 @@
 
 플러그 인에 관한 정보를 검색합니다.
 
-EP\_GET\_INFO
-
+```
+EP_GET_INFO
 hwnd = hwndParent;
-
 wParam = flag;
-
 lParam = 0;
+```
 
 ## 매개 변수
 

@@ -2,8 +2,10 @@
 
 查询与指定的命令相关联的字符串。你能直接用该内联函数或明确地发送 [EE\_QUERY\_STRING](../message/ee_query_string) 消息。
 
-Editor\_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL
+```cpp
+Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL
 bShortTitle = FALSE );
+```
 
 ## 参数
 

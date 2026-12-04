@@ -2,7 +2,9 @@
 
 重新載入由一個 ANSI 字串指定名稱的組態。您能直接用該內嵌函式或明確地發送 [EE\_LOAD\_CONFIGA](../message/ee_load_configa) 消息。
 
-Editor\_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+```cpp
+Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+```
 
 ## 參數
 

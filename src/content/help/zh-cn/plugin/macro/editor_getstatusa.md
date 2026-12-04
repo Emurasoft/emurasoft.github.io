@@ -2,7 +2,9 @@
 
 检索显示在状态栏上的 ANSI 文本。你能直接用该内联函数或明确地发送 [EE\_GET\_STATUSA 消息](../message/ee_get_statusa)。
 
-Editor\_GetStatusA( HWND hwnd, LPSTR szStatus, UINT nBufSize );
+```cpp
+Editor_GetStatusA( HWND hwnd, LPSTR szStatus, UINT nBufSize );
+```
 
 ## 参数
 

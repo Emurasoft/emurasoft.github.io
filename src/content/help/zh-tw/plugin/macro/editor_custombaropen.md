@@ -2,7 +2,9 @@
 
 打開自訂顯示條。如果在發送該消息前已經打開了一個自訂顯示條，EmEditor 會關閉該自訂顯示條并打開一個新的自訂顯示條。您能直接用該內嵌函式或明確地發送 [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) 消息。
 
-Editor\_CustomBarOpen( HWND hwnd, CUSTOM\_BAR\_INFO\* pCustomBarInfo );
+```cpp
+Editor_CustomBarOpen( HWND hwnd, CUSTOM_BAR_INFO* pCustomBarInfo );
+```
 
 ## 參數
 

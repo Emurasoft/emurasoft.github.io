@@ -6,7 +6,9 @@ document is modified, a message prompt will ask to save the changes to the
 current file. This inline function is obsolete. Newer plug-ins should use the [Editor\_FindInFiles inline function](editor_findinfiles) instead. You can use this inline function or explicitly send the
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) message.
 
-Editor\_FindInFilesW( HWND hwnd, GREP\_INFOW pGrepInfo );
+```cpp
+Editor_FindInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
+```
 
 ## Parameters
 

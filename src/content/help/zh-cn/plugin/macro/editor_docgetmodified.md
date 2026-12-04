@@ -2,9 +2,10 @@
 
 检索指定文档的文本的修改状态。你能直接用该内联函数或明确地发送 [EE\_GET\_MODIFIED](../message/ee_get_modified) 消息。
 
-Editor\_DocGetModified( HWND hwnd, int iDoc );
-
-Editor\_DocGetModified( HWND hwnd, HEEDOC hDoc );
+```cpp
+Editor_DocGetModified( HWND hwnd, int iDoc );
+Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
+```
 
 ## 参数
 

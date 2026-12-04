@@ -3,7 +3,9 @@
 文書が更新されているかどうかのフラグを設定します。このインライン関数を使うか、または
 [EE\_SET\_MODIFIED メッセージ](../message/ee_set_modified) を直接送ることができます。
 
-Editor\_SetModified( HWND hwnd, BOOL bModified );
+```cpp
+Editor_SetModified( HWND hwnd, BOOL bModified );
+```
 
 ## パラメーター
 

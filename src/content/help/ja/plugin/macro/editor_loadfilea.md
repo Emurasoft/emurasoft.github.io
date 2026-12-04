@@ -3,8 +3,10 @@
 文書を指定するファイルから読みこんで表示します。ファイル名は、ANSI文字列で指定します。このインライン関数を使うか、または
 [EE\_LOAD\_FILEA メッセージ](../message/ee_load_filea) を直接送ることができます。
 
-Editor\_LoadFileA( HWND hwnd, LOAD\_FILE\_INFO\_EX\* pLoadFileInfo, LPCSTR szFileName
+```cpp
+Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFileName
 );
+```
 
 ## パラメーター
 

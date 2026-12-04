@@ -2,13 +2,12 @@
 
 Retrieves information about the plug-in.
 
-EP\_GET\_INFO
-
+```
+EP_GET_INFO
 hwnd = hwndParent;
-
 wParam = flag;
-
 lParam = 0;
+```
 
 ## Parameters
 

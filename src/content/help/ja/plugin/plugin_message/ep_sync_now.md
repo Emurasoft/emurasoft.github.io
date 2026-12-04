@@ -2,13 +2,12 @@
 
 同期機能がサポートされていれば、プラグインへ今すぐ同期するように指示します。
 
-EP\_SYNC\_NOW
-
+```
+EP_SYNC_NOW
 hwnd = hwndView;
-
 wParam = nFlags;
-
 lParam = 0;
+```
 
 ## パラメーター
 

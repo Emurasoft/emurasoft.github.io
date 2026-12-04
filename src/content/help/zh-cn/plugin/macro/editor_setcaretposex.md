@@ -2,8 +2,10 @@
 
 移动光标位置并且选择性地扩展选区。你能直接用该内联函数或明确地发送 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 消息。
 
-Editor\_SetCaretPosEx( HWND hwnd, int nLogical, POINT\_PTR\* pptPos,
+```cpp
+Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos,
 BOOL bExtend );
+```
 
 ## 参数
 

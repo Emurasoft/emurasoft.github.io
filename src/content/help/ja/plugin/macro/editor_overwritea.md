@@ -2,7 +2,9 @@
 
 カーソル位置にANSI文字列を上書きします。このインライン関数を使うか、または [EE\_INSERT\_STRINGAメッセージ](../message/ee_insert_stringa) を直接送ることができます。
 
-Editor\_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## パラメーター
 

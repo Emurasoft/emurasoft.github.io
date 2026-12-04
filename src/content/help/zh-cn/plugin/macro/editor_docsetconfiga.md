@@ -2,7 +2,9 @@
 
 把指定文档变更为一个用 ANSI 字符串指定的配置。你能直接用该内联函数或明确地发送 [EE\_SET\_CONFIGA](../message/ee_set_configa) 消息。
 
-Editor\_SetConfigA( HWND hwnd, int iDoc, LPCSTR szConfigName );
+```cpp
+Editor_SetConfigA( HWND hwnd, int iDoc, LPCSTR szConfigName );
+```
 
 ## 参数
 

@@ -3,7 +3,9 @@
 Rotates the current position in the Clipboard history. You can use this inline function or explicitly send the [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 message.
 
-Editor\_RotateClip( HWND hwnd, int iDirection );
+```cpp
+Editor_RotateClip( HWND hwnd, int iDirection );
+```
 
 ## Parameters
 

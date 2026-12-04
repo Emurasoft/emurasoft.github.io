@@ -3,7 +3,9 @@
 지정된 위치의 장치 (클라이언트) 좌표를 표시 좌표로 변환합니다. 이 인라인 함수를 사용하거나
 [EE\_DEV\_TO\_VIEW](../message/ee_dev_to_view) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_DevToView( HWND hwnd, POINT\_PTR\* pptDev, POINT\_PTR\* pptView );
+```cpp
+Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
+```
 
 ## 매개 변수
 

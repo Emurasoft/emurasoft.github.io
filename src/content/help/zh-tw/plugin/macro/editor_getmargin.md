@@ -3,7 +3,9 @@
 檢索邊距大小。您能直接用該內嵌函式或明確地發送 [EE\_GET\_MARGIN](../message/ee_get_margin)
 消息。
 
-Editor\_Convert( HWND hwnd );
+```cpp
+Editor_Convert( HWND hwnd );
+```
 
 ## 參數
 

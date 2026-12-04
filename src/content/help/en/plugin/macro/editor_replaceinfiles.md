@@ -4,7 +4,9 @@ Replaces a Unicode string in multiple files in the specified location. You can
 use this inline function or explicitly send the
 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) message.
 
-Editor\_ReplaceInFiles( HWND hwnd, GREP\_INFO\_EX\* pGrepInfo );
+```cpp
+Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
+```
 
 ## Parameters
 

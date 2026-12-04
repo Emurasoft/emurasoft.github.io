@@ -2,7 +2,9 @@
 
 為輸出列設置目前的目錄。您能直接用該內嵌函式或明確地發送 [EE\_OUTPUT\_DIR](../message/ee_output_dir) 消息。
 
-Editor\_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
+```cpp
+Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
+```
 
 ## 參數
 

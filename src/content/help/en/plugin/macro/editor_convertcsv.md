@@ -2,7 +2,9 @@
 
 Converts the CSV format of the current document. You can use this inline function or explicitly send the [EE\_CONVERT\_CSV](../message/ee_convert_csv) message.
 
-HRESULT Editor\_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCount = 0, const int\* pcxSepWidths = NULL );
+```cpp
+HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCount = 0, const int* pcxSepWidths = NULL );
+```
 
 ## Parameters
 

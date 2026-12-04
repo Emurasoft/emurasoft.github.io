@@ -2,7 +2,9 @@
 
 カスタム ツール バーの表示/非表示を切り替えます。このインライン関数を直接送るか、または [EE\_TOOLBAR\_SHOW メッセージ](../message/ee_toolbar_show) を使うことができます。
 
-Editor\_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+```cpp
+Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+```
 
 ## パラメーター
 

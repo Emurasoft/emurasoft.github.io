@@ -2,7 +2,9 @@
 
 Displays the Keyboard Properties for the specified command ID and configuration. You can use this inline function or explicitly send the [EE\_KEYBOARD\_PROP](../message/ee_keyboard_prop) message.
 
-Editor\_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+```cpp
+Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+```
 
 ## Parameters
 

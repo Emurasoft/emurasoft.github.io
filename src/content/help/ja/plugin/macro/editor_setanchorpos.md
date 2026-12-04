@@ -2,7 +2,9 @@
 
 選択範囲の開始位置を設定します。このインライン関数を使うか、または [EE\_SET\_ANCHOR\_POS メッセージ](../message/ee_set_anchor_pos) を直接送ることができます。
 
-Editor\_SetAnchorPos( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## パラメーター
 

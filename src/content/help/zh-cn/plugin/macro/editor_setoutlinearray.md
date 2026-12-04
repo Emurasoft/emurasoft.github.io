@@ -3,7 +3,9 @@
 为指定的多行设置大纲级别。你能直接用该内联函数或明确地发送
 [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) 消息。
 
-Editor\_SetOutlineArray( HWND hwnd, INT\_PTR nStartLine, INT\_PTR nCount, BYTE\* pLevelData );
+```cpp
+Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLevelData );
+```
 
 ## 参数
 
