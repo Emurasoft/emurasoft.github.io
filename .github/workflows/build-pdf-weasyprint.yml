@@ -57,8 +57,13 @@ jobs:
         run: |
           test -s dist/pdf/${{ matrix.lang }}/emeditor-${{ matrix.lang }}.pdf
           pdfinfo dist/pdf/${{ matrix.lang }}/emeditor-${{ matrix.lang }}.pdf
+      - name: Copy the English PDF to its old file name
+        # Releases before the language suffix published English as
+        # emeditor.pdf, so keep that name beside the new one.
+        if: ${{ matrix.lang == 'en' }}
+        run: cp dist/pdf/en/emeditor-en.pdf dist/pdf/en/emeditor.pdf
       - name: Upload PDF
         uses: actions/upload-artifact@v6
         with:
           name: emeditor-pdf-${{ matrix.lang }}-weasyprint
-          path: dist/pdf/${{ matrix.lang }}/emeditor-${{ matrix.lang }}.pdf
+          path: dist/pdf/${{ matrix.lang }}/*.pdf
