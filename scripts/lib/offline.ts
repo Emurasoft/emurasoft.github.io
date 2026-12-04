@@ -1,4 +1,5 @@
-import { posix } from 'node:path';
+import { existsSync, readFileSync } from 'node:fs';
+import { dirname, posix, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
 import { isExternalHref } from '../../src/lib/help-url';
 import { outputFileForUrl, pageUrlForOutputFile } from './served-output';
@@ -115,6 +116,33 @@ export function rewriteCss(css: string, sourceRel: string, ctx: OfflineContext, 
 			return match;
 		}
 		return `url(${quote}${rewritten}${quote})`;
+	});
+}
+
+const SVG_PATH = /\.svg$/i;
+
+/**
+ * Replace each local SVG reference in a rewritten stylesheet with a data URI.
+ * Chromium fetches mask images with CORS, which blocks every file:// asset,
+ * so a masked SVG icon would otherwise not appear when the Help is opened
+ * from disk. Everything else keeps its relative path.
+ */
+export function inlineSvgUrls(css: string, cssFile: string): string {
+	return css.replaceAll(CSS_URL, (match, quote: string, value: string) => {
+		const trimmed = value.trim();
+		if (trimmed === '' || trimmed.startsWith('#') || isExternalHref(trimmed)) {
+			return match;
+		}
+		const path = trimmed.split('#')[0].split('?')[0];
+		if (!SVG_PATH.test(path)) {
+			return match;
+		}
+		const target = resolve(dirname(cssFile), path);
+		if (!existsSync(target)) {
+			return match;
+		}
+		const data = readFileSync(target).toString('base64');
+		return `url("data:image/svg+xml;base64,${data}")`;
 	});
 }
 

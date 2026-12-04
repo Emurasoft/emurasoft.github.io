@@ -6,6 +6,7 @@ import { parse } from 'node-html-parser';
 import {
 	type OfflineContext,
 	type OfflineProblem,
+	inlineSvgUrls,
 	offlineTargetFor,
 	relativeHref,
 	rewriteCss,
@@ -198,5 +199,22 @@ describe('rewriteCss', () => {
 		const problems: OfflineProblem[] = [];
 		rewriteCss('.a{background:url(/_static/missing.svg)}', 'en/_astro/x.css', ctx, problems);
 		expect(problems).toEqual([{ file: 'en/_astro/x.css', url: '/_static/missing.svg', reason: 'unresolved' }]);
+	});
+
+	test('inlines a local SVG so a mask image loads from file://', () => {
+		const svg = '<svg></svg>';
+		const svgPath = join(root, 'en', '_static', 'x.svg');
+		mkdirSync(dirname(svgPath), { recursive: true });
+		writeFileSync(svgPath, svg);
+		const problems: OfflineProblem[] = [];
+		const rewritten = rewriteCss('.a{mask-image:url(/_static/x.svg)}', 'en/_astro/x.css', ctx, problems);
+		const inlined = inlineSvgUrls(rewritten, join(root, 'en', '_astro', 'x.css'));
+		expect(inlined).toBe(`.a{mask-image:url("data:image/svg+xml;base64,${Buffer.from(svg).toString('base64')}")}`);
+		expect(problems).toEqual([]);
+	});
+
+	test('leaves non-SVG and missing references alone when inlining', () => {
+		const css = '.a{mask-image:url(../_images/picture.png)}.b{mask-image:url(../_static/missing.svg)}';
+		expect(inlineSvgUrls(css, join(root, 'en', '_astro', 'x.css'))).toBe(css);
 	});
 });

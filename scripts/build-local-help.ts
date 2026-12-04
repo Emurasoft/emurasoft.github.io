@@ -8,7 +8,14 @@ import legacyRedirectsData from '../src/data/legacy-redirects.json';
 import { isExternalHref } from '../src/lib/help-url';
 import { LANGS, type Lang } from '../src/lib/langs';
 import { redirectOutputFile, type LegacyRedirect } from '../src/lib/legacy-redirects';
-import { type OfflineContext, type OfflineProblem, rewriteCss, rewriteHtml, URL_ATTRIBUTES } from './lib/offline';
+import {
+	type OfflineContext,
+	type OfflineProblem,
+	inlineSvgUrls,
+	rewriteCss,
+	rewriteHtml,
+	URL_ATTRIBUTES,
+} from './lib/offline';
 
 const ROOT = resolve(import.meta.dir, '..');
 const DIST_ROOT = join(ROOT, 'dist', 'web');
@@ -68,7 +75,9 @@ async function copyLanguage(lang: Lang, problems: OfflineProblem[], ctx: Offline
 }
 
 async function copySharedAssets(problems: OfflineProblem[], allowlist: ReadonlySet<string>): Promise<void> {
-	for (const directory of ['_astro', '_static']) {
+	// The icons are copied before the stylesheets that reference them, so the
+	// SVG inlining below finds its targets.
+	for (const directory of ['_static', '_astro']) {
 		const sourceRoot = join(DIST_ROOT, directory);
 		if (!existsSync(sourceRoot)) {
 			fail(`missing build directory: dist/web/${directory}`);
@@ -83,7 +92,7 @@ async function copySharedAssets(problems: OfflineProblem[], allowlist: ReadonlyS
 				if (within.endsWith('.css')) {
 					const css = await Bun.file(source).text();
 					const rewritten = rewriteCss(css, `${lang}/${directory}/${within}`, ctx, problems);
-					await Bun.write(target, rewritten);
+					await Bun.write(target, inlineSvgUrls(rewritten, target));
 				} else {
 					copyFileSync(source, target);
 				}
