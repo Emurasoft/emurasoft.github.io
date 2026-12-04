@@ -6,7 +6,7 @@ Verifies that the current document is identical to the original file.
 
 ## Description
 
-This command displays the **[File Verification Results](../../dlg/file_verify_result/index.md)** dialog box, where you can see the outcome of the file verification process.
+This command displays the **[File Verification Results](../../dlg/file_verify_result/index)** dialog box, where you can see the outcome of the file verification process.
 
 ## How to Run
 

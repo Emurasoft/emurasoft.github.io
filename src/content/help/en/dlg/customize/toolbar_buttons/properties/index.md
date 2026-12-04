@@ -1,6 +1,6 @@
 # Toolbar Button Properties dialog box
 
-This dialog box appears when the **Properties** button is selected in the [**Toolbar Buttons** page](../index.md) of the **Customize** dialog box.
+This dialog box appears when the **Properties** button is selected in the [**Toolbar Buttons** page](../index) of the **Customize** dialog box.
 
 ## Command radio button
 
@@ -24,7 +24,7 @@ Displays the description for the selected command.
 
 ## Custom icon checkbox
 
-Customizes the icon for the selected command. You can specify an icon for My Macros using the [#icon directive](../../../../macro/directive/icon.md) in the macro file.
+Customizes the icon for the selected command. You can specify an icon for My Macros using the [#icon directive](../../../../macro/directive/icon) in the macro file.
 
 ## Sample icon from this file checkbox and text box
 

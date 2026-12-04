@@ -22,8 +22,8 @@
 | [空行を削除](../convert/remove_empty_lines) | 選択範囲または文書全体の空行を削除します。 |
 | [空列を削除](../convert/remove_empty_columns) | CSV文書から空列を削除します。 |
 | [再変換](../convert/reconvert) | 再変換対応の IME を使って確定文字列の再変換を行います。 |
-| [文書のフォーマット](format_document.md) | 言語サーバー プロトコルを使用して文書全体をフォーマットします。 |
-| [選択範囲のフォーマット](format_selection.md) | 言語サーバー プロトコルを使用して選択範囲をフォーマットします。 |
+| [文書のフォーマット](format_document) | 言語サーバー プロトコルを使用して文書全体をフォーマットします。 |
+| [選択範囲のフォーマット](format_selection) | 言語サーバー プロトコルを使用して選択範囲をフォーマットします。 |
 | [HTML/XML文字参照をUnicodeに変換](../convert/decode_html_char_ref) | 選択テキストをHTML/XML文字参照からUnicodeに変換します。 |
 | [UnicodeをHTML/XML数値文字参照に変換](../convert/encode_html_char_ref) | 選択テキストをUnicodeからHTML/XML数値文字参照に変換します。 |
 | [UnicodeをHTML文字実体参照に変換](../convert/encode_html_char_entity_ref) | 選択テキストをUnicodeからHTML文字実体参照に変換します。 |
