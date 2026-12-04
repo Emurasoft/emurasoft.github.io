@@ -51,6 +51,14 @@ describe('redirect worker', () => {
 		expect(calls).toEqual([incoming]);
 	});
 
+	test('serves the asset for a removed legacy URL', async () => {
+		const calls: Request[] = [];
+		const incoming = request('/en/cmd_edit_right_word_end.html');
+		const response = await worker.fetch(incoming, createEnv(calls));
+		expect(await response.text()).toBe('asset');
+		expect(calls).toEqual([incoming]);
+	});
+
 	test('serves the asset for a path without .html', async () => {
 		const calls: Request[] = [];
 		const incoming = request('/en/cmd/csv/align_center');

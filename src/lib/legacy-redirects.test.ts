@@ -28,11 +28,11 @@ const ENTRIES = Object.entries(LEGACY_REDIRECTS);
 const SOURCES = Object.keys(LEGACY_REDIRECTS);
 
 const EXPECTED_COUNTS: Record<Lang, number> = {
-	en: 2489,
-	ja: 2489,
+	en: 2299,
+	ja: 2299,
 	ko: 1805,
-	'zh-cn': 2489,
-	'zh-tw': 2490,
+	'zh-cn': 2297,
+	'zh-tw': 2299,
 };
 
 const baseline = (): BaselineRedirect[] => {
@@ -56,7 +56,7 @@ const realPageOutputs = (): Set<string> => {
 
 describe('legacy redirect map', () => {
 	test('has the baseline size and per-language counts', () => {
-		expect(SOURCES).toHaveLength(11762);
+		expect(SOURCES).toHaveLength(10999);
 		for (const lang of LANGS) {
 			const prefix = `/${lang}/`;
 			expect(SOURCES.filter((source) => source.startsWith(prefix))).toHaveLength(EXPECTED_COUNTS[lang]);
@@ -64,7 +64,11 @@ describe('legacy redirect map', () => {
 	});
 
 	test('matches the baseline one-to-one on target and external', () => {
-		const expected = new Map(baseline().map((item) => [item.sourceUrlWithHtml, item]));
+		const expected = new Map(
+			baseline()
+				.filter((item) => item.targetExists !== false)
+				.map((item) => [item.sourceUrlWithHtml, item]),
+		);
 		expect(SOURCES).toHaveLength(expected.size);
 		for (const [source, target] of ENTRIES) {
 			const item = expected.get(source);
@@ -90,11 +94,20 @@ describe('legacy redirect map', () => {
 		);
 	});
 
-	test('preserves the dangling targets', () => {
+	test('omits the dangling targets', () => {
 		const dangling = baseline().filter((item) => item.targetExists === false);
 		expect(dangling).toHaveLength(763);
 		for (const item of dangling) {
-			expect(Object.hasOwn(LEGACY_REDIRECTS, item.sourceUrlWithHtml)).toBe(true);
+			expect(Object.hasOwn(LEGACY_REDIRECTS, item.sourceUrlWithHtml)).toBe(false);
+		}
+	});
+
+	test('resolves every internal target to a real page', () => {
+		for (const [, target] of ENTRIES) {
+			if (!target.startsWith(HELP_ORIGIN)) {
+				continue;
+			}
+			expect(legacyTargetExists(target)).toBe(true);
 		}
 	});
 
