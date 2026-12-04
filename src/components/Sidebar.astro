@@ -1,4 +1,5 @@
 ---
+import { HIDE_SIDEBAR_LABEL, MAIN_NAV_LABEL, SHOW_SIDEBAR_LABEL } from '../i18n/ui';
 import type { Lang } from '../lib/langs';
 import type { Nav, NavNode, SidebarState } from '../lib/nav';
 import { sidebarNavSource, sidebarNavSrc } from '../lib/sidebar-nav';
@@ -34,7 +35,7 @@ const currentAttribute = (node: NavNode): 'page' | undefined => {
 <SidebarToggleButton
 	id="show_sidebar"
 	controls="sidebar"
-	label="Show sidebar"
+	label={SHOW_SIDEBAR_LABEL[lang]}
 	side="left"
 	hidden
 	class="fixed left-0 top-navbar z-30 bg-surface"
@@ -50,13 +51,13 @@ const currentAttribute = (node: NavNode): 'page' | undefined => {
 >
 	<nav
 		class="bg-surface border-line pt-navbar pb-4 pl-4 pr-0"
-		aria-label="Main"
+		aria-label={MAIN_NAV_LABEL[lang]}
 	>
 		<header class="flex flex-row justify-end pb-2">
 			<SidebarToggleButton
 				id="toggle_sidebar"
 				controls="sidebar"
-				label="Hide sidebar"
+				label={HIDE_SIDEBAR_LABEL[lang]}
 				side="left"
 				expanded
 			/>

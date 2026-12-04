@@ -1,5 +1,12 @@
 ---
-import { SEARCH_BUTTON, SEARCH_LABEL, SEARCH_PLACEHOLDER, SKIP_TO_CONTENT_LABEL, TITLE_SUFFIX } from '../i18n/ui';
+import {
+	HOME_LINK_LABEL,
+	SEARCH_BUTTON,
+	SEARCH_LABEL,
+	SEARCH_PLACEHOLDER,
+	SKIP_TO_CONTENT_LABEL,
+	TITLE_SUFFIX,
+} from '../i18n/ui';
 import { servedHref } from '../lib/help-url';
 import type { Lang } from '../lib/langs';
 import type { LanguageLink } from '../lib/language-links';
@@ -33,7 +40,7 @@ const { lang, links, showSearch = true } = Astro.props;
 			>
 				<a
 					href={`/${lang}/`}
-					title="Go to homepage"
+					title={HOME_LINK_LABEL[lang]}
 					class="text-nav-ink"
 				>
 					{TITLE_SUFFIX[lang]}
