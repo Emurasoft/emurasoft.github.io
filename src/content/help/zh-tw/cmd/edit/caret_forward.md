@@ -13,7 +13,7 @@
 - 預設功能表: **編輯** \> **前進**
 - [全部命令](../tools/all_commands): **編輯** \> **進階** \> **前進**
 - 工具列:
-![](../../images/emeditor12_forward_button.png)
+![](../../images/emeditor12_forward_button.webp)
 - 狀態列: 無
 - 預設捷徑: ALT + RIGHT
 

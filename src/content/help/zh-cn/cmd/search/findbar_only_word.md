@@ -13,7 +13,7 @@
 
 - 默认菜单: 无
 - [所有命令](../tools/all_commands): **搜索** \> **查找工具栏** \> **整个单词需匹配**
-- 工具栏: ![](../../images/find_only_word.png) (查找工具栏)
+- 工具栏: ![](../../images/find_only_word.webp) (查找工具栏)
 - 状态栏: 无
 - 默认快捷键: 无
 

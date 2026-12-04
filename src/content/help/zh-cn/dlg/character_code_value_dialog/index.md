@@ -4,7 +4,7 @@
 
 “字符代码值”对话框显示下列信息：
 
-![带有行号标记的字符代码值对话框的屏幕截图。](../../images/characterCodeValueDialog.png)
+![带有行号标记的字符代码值对话框的屏幕截图。](../../images/characterCodeValueDialog.webp)
 
 第 1 行：字符
 

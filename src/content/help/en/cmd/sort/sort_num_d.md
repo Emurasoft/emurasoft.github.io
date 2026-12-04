@@ -12,7 +12,7 @@ Sort numbers at the current column in descending order. This command will not fu
 
 - Default Menu: **Sort** \> **Sort Largest to Smallest**
 - [All Commands](../tools/all_commands): **Sort** \> **Sort Largest to Smallest**
-- Toolbar: ![](../../images/sorting9-0.png)
+- Toolbar: ![](../../images/sorting9-0.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

@@ -12,7 +12,7 @@ Undo through the specified action.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Undo** \> **Undo Recent (multiple items)**
-- Toolbar: ![](../../images/editundo.png) (on the arrow)
+- Toolbar: ![](../../images/editundo.webp) (on the arrow)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

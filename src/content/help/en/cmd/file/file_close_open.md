@@ -20,7 +20,7 @@ this command behaves the same as the [**Open** command](file_open).
 - [All Commands](../tools/all_commands): **File** \> **Open**
 \> **Close and Open**
 - Toolbar:
-![](../../images/filecloseopen.png)
+![](../../images/filecloseopen.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

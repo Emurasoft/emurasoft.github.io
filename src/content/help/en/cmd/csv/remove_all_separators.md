@@ -12,7 +12,7 @@ Removes all the separators while in the normal mode.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **CSV** > **Separators** \> **Remove All Separators**
-- Toolbar: ![](../../images/columns_separators.png) \+ Remove All Separators
+- Toolbar: ![](../../images/columns_separators.webp) \+ Remove All Separators
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

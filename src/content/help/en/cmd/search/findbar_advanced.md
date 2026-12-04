@@ -12,7 +12,7 @@ Displays the Advanced dialog box for the Find toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Advanced**
-- Toolbar: ![](../../images/commonsettings.png)
+- Toolbar: ![](../../images/commonsettings.webp)
 (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None

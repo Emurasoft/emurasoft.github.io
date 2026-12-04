@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[ブックマーク\] \- \[次のブックマーク\]
 - [すべてのコマンド](../../glossary/allcommands): \[ブックマーク\] \- \[次のブックマーク\]
-- ツール バー: ![](../../images/bookmarknextwithin.png)
+- ツール バー: ![](../../images/bookmarknextwithin.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

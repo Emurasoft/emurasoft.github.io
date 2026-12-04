@@ -12,7 +12,7 @@ Finds the next occurrence using the Find toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Find Next**
-- Toolbar: ![](../../images/editrepeat.png) (Find toolbar)
+- Toolbar: ![](../../images/editrepeat.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

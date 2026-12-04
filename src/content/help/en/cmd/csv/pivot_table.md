@@ -12,7 +12,7 @@ This command displays the [**Pivot Table** dialog box](../../dlg/pivot_table/ind
 
 - Default Menu: **CSV** \> **Advanced** \> **Pivot Table**
 - [All Commands](../tools/all_commands): **CSV** \> **Advanced** \> **Pivot Table**
-- Toolbar: ![](../../images/pivot_table.png)
+- Toolbar: ![](../../images/pivot_table.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

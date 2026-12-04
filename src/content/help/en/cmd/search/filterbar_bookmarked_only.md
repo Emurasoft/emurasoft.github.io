@@ -13,7 +13,7 @@ Toggles the Bookmarked Lines Only button on the Filter toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Bookmarked Lines Only**
-- Toolbar: ![](../../images/bookmarked_lines_only.png) (Filter toolbar)
+- Toolbar: ![](../../images/bookmarked_lines_only.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

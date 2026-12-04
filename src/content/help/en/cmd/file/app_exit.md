@@ -14,7 +14,7 @@ message appears to select whether you want to save the changes or not.
 - Default Menu: **File** \> **Close**
 - [All Commands](../tools/all_commands): **File** \> **Close**
 \> **Close**
-- Toolbar: ![](../../images/appexit.png)
+- Toolbar: ![](../../images/appexit.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+F4 or CTRL+W
 

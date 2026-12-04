@@ -13,7 +13,7 @@
 
 - 預設功能表: 無
 - [全部命令](../tools/all_commands): **搜尋** \> **搜尋工具列** \> **全字拼寫須相符**
-- 工具列: ![](../../images/find_only_word.png) (搜尋工具列)
+- 工具列: ![](../../images/find_only_word.webp) (搜尋工具列)
 - 狀態列: 無
 - 預設捷徑: 無
 

@@ -15,7 +15,7 @@ the first bookmark of that document.
 
 - Default Menu: **Bookmarks** \> **This Group** \> **Next Bookmark**
 - [All Commands](../tools/all_commands): **Bookmarks** \> **This Group** \> **Next Bookmark**
-- Toolbar: ![](../../images/bookmarknext.png)
+- Toolbar: ![](../../images/bookmarknext.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: F2
 

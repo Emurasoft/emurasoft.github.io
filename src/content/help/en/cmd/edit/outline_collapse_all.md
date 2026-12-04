@@ -12,7 +12,7 @@ While outlining is displayed, this command collapses the entire document. A plug
 
 - Default Menu: **Edit** \> **Outlining** \> **Collapse All**
 - [All Commands](../tools/all_commands): **Edit** \> **Outlining** \> **Collapse All**
-- Toolbar: ![](../../images/outline_min.png)
+- Toolbar: ![](../../images/outline_min.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[編集\] \- \[Markdown/HTML\] \- \[コード\]
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[Markdown/HTML\] \- \[コード\]
-- ツール バー: ![](../../images/markdown_code.png)
+- ツール バー: ![](../../images/markdown_code.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

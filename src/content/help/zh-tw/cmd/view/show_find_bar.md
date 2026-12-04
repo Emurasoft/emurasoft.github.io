@@ -13,7 +13,7 @@
 - 預設功能表: **檢視** > **工具列** \> **搜尋**
 - [全部命令](../tools/all_commands): **檢視** > **工具列** \> **搜尋**
 - Toolbar:
-![](../../images/emeditor12_toggle_find_bar_button.png)
+![](../../images/emeditor12_toggle_find_bar_button.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

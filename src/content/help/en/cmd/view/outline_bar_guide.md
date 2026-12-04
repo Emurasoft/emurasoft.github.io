@@ -14,7 +14,7 @@ Shows or hides the outline bar and the outline guide.
 - [All Commands](../tools/all_commands): **View** >
 **Outline** >
 **Outline Bar and Guide**
-- Toolbar: **![Outline](../../images/plugin_outline.png)**
+- Toolbar: **![Outline](../../images/plugin_outline.webp)**
 - Status Bar: None
 - Default Shortcut Key: None
 

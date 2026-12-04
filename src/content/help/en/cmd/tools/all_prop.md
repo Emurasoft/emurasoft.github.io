@@ -14,7 +14,7 @@ Displays the **[Configuration \**
 - Default Menu: **Tools** \> **Properties for All Configurations**
 - [All Commands](all_commands): **Tools** >
 **Properties for All Configurations**
-- Toolbar: ![](../../images/allproperties.png)
+- Toolbar: ![](../../images/allproperties.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -21,7 +21,7 @@ editing the document.
 - Default Menu: **File** \> **Reload** \> **Detect All**
 - [All Commands](../tools/all_commands): **File** \> **Reload**
 \> **Detect All**
-- Toolbar: ![](../../images/reload.png) (on
+- Toolbar: ![](../../images/reload.webp) (on
 the arrow) > **Detect All**
 - Status Bar: (double-click on **Encoding**) \> **Detect All**
 - Default Shortcut Key: None

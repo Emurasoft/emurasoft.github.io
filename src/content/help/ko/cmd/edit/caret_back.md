@@ -13,7 +13,7 @@
 - 기본 메뉴: **편집** \> **고급** \> **뒤로**
 - [모든 명령](../tools/all_commands): **편집** \> **고급** \> **뒤로**
 - 도구 모음:
-![](../../images/emeditor12_back_button.png)
+![](../../images/emeditor12_back_button.webp)
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: ALT + LEFT
 

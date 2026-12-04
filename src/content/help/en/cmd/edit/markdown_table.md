@@ -12,7 +12,7 @@ Inserts a table.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Table**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Table**
-- Toolbar: ![](../../images/table.png)
+- Toolbar: ![](../../images/table.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

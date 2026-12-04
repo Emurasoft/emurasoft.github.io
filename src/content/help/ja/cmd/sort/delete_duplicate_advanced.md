@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[並べ替え\] \- \[重複行の削除/ブックマーク(高度)\]
 - [すべてのコマンド](../../glossary/allcommands): \[並べ替え\] \- \[重複行の削除/ブックマーク(高度)\]
-- ツール バー: ![](../../images/deleteduplicatelines_advanced.png)
+- ツール バー: ![](../../images/deleteduplicatelines_advanced.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

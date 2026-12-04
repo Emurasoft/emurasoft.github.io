@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[編集\] \- \[Markdown/HTML\] \- \[すべての書式をクリア\]
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[Markdown/HTML\] \- \[すべての書式をクリア\]
-- ツール バー: ![](../../images/markdown_clear.png)
+- ツール バー: ![](../../images/markdown_clear.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

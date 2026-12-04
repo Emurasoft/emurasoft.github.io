@@ -12,7 +12,7 @@ Adjusts all separator positions in the CSV document.
 
 - Default Menu: **CSV** \> **Adjust Separator Positions (Whole Document)**
 - [All Commands](../tools/all_commands): **CSV** \> **Adjust Separator Positions (Whole Document)**
-- Toolbar: ![](../../images/columns_separators.png) \+ Adjust Separator Positions (Whole Document)
+- Toolbar: ![](../../images/columns_separators.webp) \+ Adjust Separator Positions (Whole Document)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

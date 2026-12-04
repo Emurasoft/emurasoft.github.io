@@ -17,7 +17,7 @@
 - 既定のメニュー: なし
 - [すべてのコマンド](../../glossary/allcommands): \[ファイル\] \- \[開く\] \- \[閉じて開く\]
 - ツール バー:
-![](../../images/filecloseopen.png)
+![](../../images/filecloseopen.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

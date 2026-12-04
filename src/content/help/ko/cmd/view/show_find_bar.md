@@ -16,7 +16,7 @@
 - [모든 명령](../tools/all_commands): **보기** >
 **도구 모음** \> **찾기 도구 모음**
 - 도구 모음:
-![](../../images/emeditor12_toggle_find_bar_button.png)
+![](../../images/emeditor12_toggle_find_bar_button.webp)
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: 없음
 

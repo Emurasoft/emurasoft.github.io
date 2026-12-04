@@ -12,7 +12,7 @@ Inserts a hyperlink.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Hyperlink**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Hyperlink**
-- Toolbar: ![](../../images/hyperlink.png)
+- Toolbar: ![](../../images/hyperlink.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

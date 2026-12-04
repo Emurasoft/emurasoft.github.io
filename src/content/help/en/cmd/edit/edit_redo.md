@@ -13,7 +13,7 @@ If you repeat this command, you can redo multiple consecutive actions.
 
 - Default Menu: **Edit** \> **Redo**
 - [All Commands](../tools/all_commands): **Edit** \> **Redo**
-- Toolbar: ![](../../images/editredo.png)
+- Toolbar: ![](../../images/editredo.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+Y
 

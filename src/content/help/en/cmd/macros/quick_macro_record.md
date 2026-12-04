@@ -16,7 +16,7 @@ temporary macro to a file.
 
 - Default Menu: **Macros** \> **Start/Stop Recording**
 - [All Commands](../tools/all_commands): **Macros** \> **Start/Stop Recording**
-- Toolbar: ![](../../images/quickmacrorecord.png)
+- Toolbar: ![](../../images/quickmacrorecord.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+R
 

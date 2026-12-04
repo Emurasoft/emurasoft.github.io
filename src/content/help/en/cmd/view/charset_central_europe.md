@@ -17,7 +17,7 @@ file. If you want to change the encoding and reload the file, select the
 - Default Menu: **View** \> **Font Category** > **Central European**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Central European**
-- Toolbar: ![](../../images/fontpopup.png)
+- Toolbar: ![](../../images/fontpopup.webp)
 (on the arrow) > **Font Category** \> **Central European**
 - Status Bar: None
 - Default Shortcut Key: None

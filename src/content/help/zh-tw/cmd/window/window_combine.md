@@ -12,7 +12,7 @@
 
 - 預設功能表: **視窗** \> **啟用索引標籤**
 - [全部命令](../tools/all_commands): **視窗** \> **啟用索引標籤** \> **啟用索引標籤**
-- 工具列: ![](../../images/windowcombine.png)
+- 工具列: ![](../../images/windowcombine.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

@@ -14,7 +14,7 @@ Shows or hides line numbers. By default, EmEditor does not display line numbers.
 - [All Commands](../tools/all_commands): **View** >
 **Line Numbers**
 - Toolbar:
-![](../../images/line_number24x16.png)
+![](../../images/line_number24x16.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

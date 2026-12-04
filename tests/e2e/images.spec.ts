@@ -59,7 +59,7 @@ test('every image on a screenshot page is lazy and reserves its natural size', a
 		const natural = await readNaturalSize(image);
 		expect(width * natural.height).toBe(height * natural.width);
 	}
-	const screenshot = page.locator('.body img[src="/ja/_images/characterCodeValueDialog.png"]');
+	const screenshot = page.locator('.body img[src="/ja/_images/characterCodeValueDialog.webp"]');
 	await expect(screenshot).toHaveAttribute('width', '352');
 	await expect(screenshot).toHaveAttribute('height', '191');
 });
@@ -67,7 +67,7 @@ test('every image on a screenshot page is lazy and reserves its natural size', a
 test('a toolbar icon declares its 16-pixel size', async ({ page }) => {
 	await page.goto('/en/cmd/bookmarks/bookmark_clear');
 	await expectSizedAndLazy(page);
-	const icon = page.locator('.body img[src="/en/_images/bookmarkclear.png"]');
+	const icon = page.locator('.body img[src="/en/_images/bookmarkclear.webp"]');
 	await expect(icon).toHaveCount(1);
 	await expect(icon).toHaveAttribute('loading', 'lazy');
 	await expect(icon).toHaveAttribute('width', '16');

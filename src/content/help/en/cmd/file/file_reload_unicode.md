@@ -15,7 +15,7 @@ editing the document.
 
 - Default Menu: **File** \> **Reload** \> **UTF-16LE**
 - [All Commands](../tools/all_commands): **File** \> **Reload** \> **UTF-16LE**
-- Toolbar: ![](../../images/reload.png) (on
+- Toolbar: ![](../../images/reload.webp) (on
 the arrow) > **UTF-16LE**
 - Status Bar: (double-click on the **Encoding**) \> **UTF-16LE**
 - Default Shortcut Key: None

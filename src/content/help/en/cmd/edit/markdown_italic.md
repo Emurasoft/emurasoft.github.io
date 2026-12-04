@@ -12,7 +12,7 @@ Toggles an italic style.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Italic**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Italic**
-- Toolbar: ![](../../images/italic.png)
+- Toolbar: ![](../../images/italic.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

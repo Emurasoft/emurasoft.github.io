@@ -17,7 +17,7 @@ of the **[Configuration Properties](../../dlg/properties/index)** dialog box.
 - Default Menu: **View** \> **Wrap by Characters**
 - [All Commands](../tools/all_commands): **View** >
 **Wrap by Characters**
-- Toolbar: ![](../../images/wrapbychar.png)
+- Toolbar: ![](../../images/wrapbychar.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+2
 

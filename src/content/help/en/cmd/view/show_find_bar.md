@@ -13,7 +13,7 @@ Shows or hides the Find toolbar. The Find toolbar allows you to find or replace 
 - Default Menu: **View** > **Toolbars** \> **Find**
 - [All Commands](../tools/all_commands): **View** > **Toolbars** \> **Find**
 - Toolbar:
-![](../../images/emeditor12_toggle_find_bar_button.png)
+![](../../images/emeditor12_toggle_find_bar_button.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

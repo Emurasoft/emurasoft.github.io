@@ -13,7 +13,7 @@
 - 預設功能表: **編輯** \> **後退**
 - [全部命令](../tools/all_commands): **編輯** \> **進階** \> **後退**
 - 工具列:
-![](../../images/emeditor12_back_button.png)
+![](../../images/emeditor12_back_button.webp)
 - 狀態列: 無
 - 預設捷徑: ALT + LEFT
 

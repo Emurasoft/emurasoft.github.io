@@ -12,7 +12,7 @@ Inserts a horizontal rule.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Horizontal Rule**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Horizontal Rule**
-- Toolbar: ![](../../images/hr.png)
+- Toolbar: ![](../../images/hr.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

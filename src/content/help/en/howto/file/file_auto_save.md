@@ -1,9 +1,9 @@
 # To Save Files Automatically
 
 1. Click
-![Properties for Current Configuration](../../images/properties.png)
+![Properties for Current Configuration](../../images/properties.webp)
 (if you want to change only the current configuration) or
-![Properties for All Configuration](../../images/allproperties.png)
+![Properties for All Configuration](../../images/allproperties.webp)
 (if you want to change all configurations) on the
 Toolbar to display the **Auto Save** page.
 2. Check **Auto Save**, and specify how often you want to automatically

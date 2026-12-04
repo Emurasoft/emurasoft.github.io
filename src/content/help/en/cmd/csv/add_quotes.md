@@ -12,7 +12,7 @@ Quotes all cells in the CSV document with double-quotes.
 
 - Default Menu: **CSV** \> **Advanced** \> **Quote All Cells**
 - [All Commands](../tools/all_commands): **CSV** \> **Advanced** \> **Quote All Cells**
-- Toolbar: ![](../../images/convert_to.png) \+ Quote All Cells
+- Toolbar: ![](../../images/convert_to.webp) \+ Quote All Cells
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

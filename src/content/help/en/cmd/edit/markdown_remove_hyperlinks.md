@@ -12,7 +12,7 @@ Removes hyperlinks.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Remove Hyperlinks**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Remove Hyperlinks**
-- Toolbar: ![](../../images/remove_hyperlinks.png)
+- Toolbar: ![](../../images/remove_hyperlinks.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

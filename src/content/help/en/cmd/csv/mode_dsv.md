@@ -11,7 +11,7 @@ Selects the user-defined DSV (Delimiter-separated) mode.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): None
-- Toolbar: ![](../../images/dsv.png)
+- Toolbar: ![](../../images/dsv.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

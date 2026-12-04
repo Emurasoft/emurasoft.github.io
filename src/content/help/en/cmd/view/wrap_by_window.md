@@ -17,7 +17,7 @@ of the **[Configuration Properties](../../dlg/properties/index)** dialog box.
 - Default Menu: **View** \> **Wrap by Window**
 - [All Commands](../tools/all_commands): **View** >
 **Wrap by Window**
-- Toolbar: ![](../../images/wrapbywindow.png)
+- Toolbar: ![](../../images/wrapbywindow.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+3
 

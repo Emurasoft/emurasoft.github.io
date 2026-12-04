@@ -15,7 +15,7 @@
 
 - 預設功能表: 無
 - [全部命令](../tools/all_commands): **檔案** \> **新增** \> **新增檔案**
-- 工具列: ![](../../images/filenew.png)
+- 工具列: ![](../../images/filenew.webp)
 (不包括箭頭)
 - 狀態列: 無
 - 預設捷徑: CTRL+N

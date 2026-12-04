@@ -16,7 +16,7 @@ file. If you want to change the encoding and reload the file, select the
 - Default Menu: **View** \> **Font Category** > **Arabic**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Arabic**
-- Toolbar: ![](../../images/fontpopup.png) (on
+- Toolbar: ![](../../images/fontpopup.webp) (on
 the arrow) > **Font Category** \> **Arabic**
 - Status Bar: None
 - Default Shortcut Key: None

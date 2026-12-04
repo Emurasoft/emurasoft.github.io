@@ -13,7 +13,7 @@ Automatically adjusts the height of the cell toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **View** >
 **Toolbars** \> **Cell Toolbar Options** \> **Automatically Adjust Height**
-- Toolbar: ![](../../images/commonsettings.png) (Cell toolbar) + Automatically Adjust Height
+- Toolbar: ![](../../images/commonsettings.webp) (Cell toolbar) + Automatically Adjust Height
 - Status Bar: None
 - Default Shortcut Key: None
 

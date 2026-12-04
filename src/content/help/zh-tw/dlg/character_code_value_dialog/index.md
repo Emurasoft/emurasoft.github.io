@@ -4,7 +4,7 @@
 
 「字元碼值」對話方塊顯示下列信息：
 
-![帶有行號標記的字元程式碼值對話方塊的屏幕截圖。](../../images/characterCodeValueDialog.png)
+![帶有行號標記的字元程式碼值對話方塊的屏幕截圖。](../../images/characterCodeValueDialog.webp)
 
 第 1 行：字元
 

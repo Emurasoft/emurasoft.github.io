@@ -11,7 +11,7 @@ Shows a popup menu showing the [**Select** **Specified Configuration** command](
 
 - Default Menu: None
 - [All Commands](all_commands): **Tools** \> **Select Configuration** \> **Select Configuration (Pop-up Menu)**
-- Toolbar: ![](../../images/configpopup.png) (on
+- Toolbar: ![](../../images/configpopup.webp) (on
 the arrow)
 - Status Bar: (double-click on configuration name)
 - Default Shortcut Key: SHIFT + F11

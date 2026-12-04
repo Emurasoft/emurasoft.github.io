@@ -12,7 +12,7 @@ Toggles the Use Number Range button on the Find toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Use Number Range**
-- Toolbar: ![](../../images/use_number_range.png) (Find toolbar)
+- Toolbar: ![](../../images/use_number_range.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 
