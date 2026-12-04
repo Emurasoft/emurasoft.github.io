@@ -511,6 +511,27 @@ test('the breadcrumb trail is a labeled navigation region', async ({ page }) => 
 	await expect(page.getByRole('navigation', { name: 'パンくずリスト' })).toBeVisible();
 });
 
+test('the breadcrumb and topic navigation use the top bar margins', async ({ page }) => {
+	for (const viewport of [
+		{ width: 1920, height: 1080 },
+		{ width: 412, height: 915 },
+	]) {
+		await page.setViewportSize(viewport);
+		await page.goto('/en/macro/features/macro_ide');
+		const logoBox = await page.locator('#top_nav h1 a').boundingBox();
+		const breadcrumbBox = await page.getByRole('navigation', { name: 'Breadcrumb' }).boundingBox();
+		const prevBox = await page.locator('.nextprevious a').first().boundingBox();
+		const nextBox = await page.locator('.nextprevious a').last().boundingBox();
+		const themeBox = await page.locator('#mode_toggle').boundingBox();
+		if (logoBox === null || breadcrumbBox === null || prevBox === null || nextBox === null || themeBox === null) {
+			throw new Error('Expected the top bar, breadcrumb, and topic link boxes');
+		}
+		expect(Math.abs(breadcrumbBox.x - logoBox.x)).toBeLessThanOrEqual(1);
+		expect(Math.abs(prevBox.x - logoBox.x)).toBeLessThanOrEqual(1);
+		expect(Math.abs(nextBox.x + nextBox.width - themeBox.x - themeBox.width)).toBeLessThanOrEqual(1);
+	}
+});
+
 test('the search field has an accessible label', async ({ page }) => {
 	const width = page.viewportSize()?.width ?? 0;
 	test.skip(width < 800, 'the search box is hidden below the site breakpoint');
