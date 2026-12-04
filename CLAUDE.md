@@ -2,7 +2,7 @@
 
 Astro project for [https://help.emeditor.com/](https://help.emeditor.com/), built with Bun and deployed to Cloudflare Workers.
 
-The Help content lives in the Astro project: Markdown is under `src/content/help/<lang>/` and images under `public/<lang>/_images/`. The legacy Sphinx build and its Python sources were removed.
+The Help content lives in the Astro project: Markdown is under `src/content/help/<lang>/` and images under `public/<lang>/_images/`.
 
 # Styling
 
@@ -35,11 +35,11 @@ The build also writes one `_astro/sidebar-nav-<lang>.<hash>.js` per language. `s
 
 # Deployment
 
-The help site is deployed to Cloudflare Workers as static assets by `.github/workflows/deploy-workers.yml`. One Bun job installs dependencies, writes `version` from the dispatched ref, runs `bun run build` into `dist/web`, runs `bun run check:output` and `bun run check:served-urls`, and then runs `wrangler deploy` using `wrangler.jsonc`. The job uses no Python or Sphinx.
+The help site is deployed to Cloudflare Workers as static assets by `.github/workflows/deploy-workers.yml`. One Bun job installs dependencies, writes `version` from the dispatched ref, runs `bun run build` into `dist/web`, runs `bun run check:output` and `bun run check:served-urls`, and then runs `wrangler deploy` using `wrangler.jsonc`.
 
 The Worker script `src/worker/index.ts` answers `GET` and `HEAD` requests for `/` with a 302 to the Help language named by `Accept-Language` (English when none matches) and sends `Vary: Accept-Language` with it. It also handles the legacy flat Help URLs: it looks up the request path in the generated map `src/worker/redirect-map.ts` and answers a match with a 301 to the current page; anything else falls through to `env.ASSETS.fetch`, which serves `dist/web` with its normal trailing-slash and 404 behavior. `assets.run_worker_first` in `wrangler.jsonc` is `["/", "/*.html"]`, so the Worker answers the root and legacy `.html` requests while pages, images, stylesheets, and search requests keep the static-asset path. The built `dist/web/index.html` remains the root page for `astro dev` and `astro preview`. `bun run redirects` regenerates the map from the `_add_to_build` tree and verifies it against the recorded redirect data; generation drops entries whose target no longer exists in `src/content/help`, so a removed page's legacy URLs return 404 instead of redirecting to a dead page. When `_add_to_build/` is absent, `bun run redirects --from-data` rebuilds the map from `scripts/data/legacy-redirects.json`.
 
-`check:served-urls` fails the deploy if a page or a sitemap still points at a `.html` URL, which would only reach the visitor through an extensionless redirect. It replaces the served-URL check the retired Sphinx build ran.
+`check:served-urls` fails the deploy if a page or a sitemap still points at a `.html` URL, which would only reach the visitor through an extensionless redirect.
 
 The deploy requires the repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts: Edit, Workers Routes: Edit, and Account Settings: Read) and `CLOUDFLARE_ACCOUNT_ID`.
 

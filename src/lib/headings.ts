@@ -63,8 +63,8 @@ export const makeHeadingId = (text: string): string => {
 };
 
 /**
- * Assign IDs in document order with one shared fallback counter, mirroring
- * docutils' set_id() with Sphinx's auto_id_prefix of "id".
+ * Assign IDs in document order with one shared fallback counter, producing
+ * `id1`, `id2`, … for empty or duplicate slugs.
  */
 export const assignHeadingIds = (texts: readonly string[]): string[] => {
 	const used = new Set<string>();
