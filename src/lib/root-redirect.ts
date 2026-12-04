@@ -1,12 +1,11 @@
 /*
  * Root-language selection for the Help site. `ROOT_REDIRECTS` is the exact
- * browser-language map emitted into the static root page and compared against
- * the Sphinx baseline, so its keys are fixed. `acceptLanguageTarget` is the
- * server-side decision the Worker uses for `/`, and it also accepts regional
- * tags the static map does not list.
+ * browser-language map emitted into the static root page, so its keys are
+ * fixed. `acceptLanguageTarget` is the server-side decision the Worker uses
+ * for `/`, and it also accepts regional tags the static map does not list.
  */
 
-/** Browser language to Help language prefix, matching the Sphinx root page. */
+/** Browser language to Help language prefix. */
 export const ROOT_REDIRECTS: Readonly<Record<string, string>> = {
 	ja: '/ja/',
 	'ja-JP': '/ja/',
