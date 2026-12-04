@@ -96,7 +96,7 @@ function setupPanelToggle(panelId: string, showId: string, hideId: string, side:
 		open = true;
 		applyButtons();
 		animator.open();
-		// In flow on mobile, the panel opens above the current scroll position.
+		// In flow on mobile, the page contents panel opens above the current scroll position.
 		if (window.getComputedStyle(panel).position === 'static') {
 			window.scrollTo({ top: 0 });
 		}

@@ -116,6 +116,12 @@ const showToc = headings.length > 1;
 			state={state}
 			docname={docname}
 		/>
+		{showToc && (
+			<PageToc
+				lang={lang}
+				tree={tocTree}
+			/>
+		)}
 		<div class="document mx-sidebar mb-20 mt-8 grow pt-navbar max-site:mx-0">
 			<Breadcrumbs
 				lang={lang}
@@ -129,12 +135,6 @@ const showToc = headings.length > 1;
 					<slot />
 				</div>
 			</div>
-			{showToc && (
-				<PageToc
-					lang={lang}
-					tree={tocTree}
-				/>
-			)}
 			<PreviousNext
 				lang={lang}
 				links={prevNext}
