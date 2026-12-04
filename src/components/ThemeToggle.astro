@@ -10,6 +10,22 @@ const { lang } = Astro.props;
 const initialLabel = THEME_TOGGLE_LABEL[lang];
 ---
 
+{/*
+	The mode is remembered in localStorage. On the website that is one origin,
+	and under file:// Chromium, Edge, and WebView2 put every local file in a
+	single `file:///` storage bucket, so the local Help archive keeps the choice
+	across pages, directories, and languages. Firefox instead treats each file
+	URL as its own origin (security.fileuri.strict_origin_policy), so its
+	localStorage is per file and the choice does not even survive a link to a
+	file in the same folder; window.name is cleared for the same reason.
+
+	In stock Firefox the choice therefore lasts only for the current page. Do
+	not add a storage or window.name fallback to work around it; carrying the
+	mode in the URL is the only mechanism both engines share. Playwright's
+	Firefox profile sets security.fileuri.strict_origin_policy to false, so
+	the offline tests cannot reproduce the isolation.
+*/}
+
 <button
 	id="mode_toggle"
 	type="button"
