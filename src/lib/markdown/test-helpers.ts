@@ -29,6 +29,7 @@ export const makeContext = (overrides: Partial<HelpTransformContext> = {}): Help
 		},
 		allowlist: new Set<string>(),
 		imageExists: () => true,
+		imageSize: () => ({ width: 16, height: 16 }),
 		...overrides,
 	};
 };

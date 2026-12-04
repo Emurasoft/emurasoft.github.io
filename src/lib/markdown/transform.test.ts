@@ -63,16 +63,47 @@ describe('links', () => {
 
 describe('images', () => {
 	test('rewrites an internal image to the served images directory', () => {
-		expect(render('![alt](../../images/foo.png)\n')).toContain('src="/en/_images/foo.png"');
+		expect(render('![alt](../../images/foo.png)\n')).toContain(
+			'<img src="/en/_images/foo.png" alt="alt" loading="lazy" width="16" height="16">',
+		);
+	});
+
+	test('reserves the size from the injected reader', () => {
+		const html = render('![alt](../../images/foo.png)\n', { imageSize: () => ({ width: 300, height: 100 }) });
+		expect(html).toContain('src="/en/_images/foo.png" alt="alt" loading="lazy" width="300" height="100"');
 	});
 
 	test('keeps query and fragment', () => {
-		expect(render('![alt](../../images/foo.png?v=1#part)\n')).toContain('src="/en/_images/foo.png?v=1#part"');
+		const html = render('![alt](../../images/foo.png?v=1#part)\n', { imageSize: () => ({ width: 8, height: 9 }) });
+		expect(html).toContain('src="/en/_images/foo.png?v=1#part"');
+		expect(html).toContain('width="8" height="9"');
 	});
 
 	test('leaves external and root-absolute images alone', () => {
 		expect(render('![alt](https://example.com/foo.png)\n')).toContain('src="https://example.com/foo.png"');
 		expect(render('![alt](/en/_images/foo.png)\n')).toContain('src="/en/_images/foo.png"');
+	});
+
+	test('marks an external image lazy without dimensions', () => {
+		const html = render('![alt](https://example.com/foo.png)\n');
+		expect(html).toContain('loading="lazy"');
+		expect(html).not.toContain('width=');
+		expect(html).not.toContain('height=');
+	});
+
+	test('measures a root-absolute image in the page language', () => {
+		const html = render('![alt](/en/_images/foo.png)\n', { imageSize: () => ({ width: 24, height: 24 }) });
+		expect(html).toContain('loading="lazy" width="24" height="24"');
+	});
+
+	test('propagates an image size error', () => {
+		expect(() =>
+			render('![alt](../../images/foo.png)\n', {
+				imageSize: () => {
+					throw new Error('Cannot determine the dimensions of "en/_images/foo.png"');
+				},
+			}),
+		).toThrow('Cannot determine the dimensions of "en/_images/foo.png"');
 	});
 
 	test('fails on a missing image', () => {
@@ -209,14 +240,25 @@ describe('Markdown features', () => {
 		expect(render('<div class="note">Hello</div>\n')).toContain('<div class="note">Hello</div>');
 	});
 
-	test('gives a raw image without alt the source URI as alt', () => {
-		expect(render('<img src="_static/logo.svg" width="300">\n')).toContain(
-			'<img alt="_static/logo.svg" src="_static/logo.svg" width="300">',
+	test('marks a raw image lazy, gives it the source URI as alt, and keeps its dimensions', () => {
+		expect(render('<img src="_static/logo.svg" width="300" height="109">\n')).toContain(
+			'<img loading="lazy" alt="_static/logo.svg" src="_static/logo.svg" width="300" height="109">',
 		);
 	});
 
 	test('keeps an explicit raw image alt', () => {
-		expect(render('<img src="_static/logo.svg" alt="Logo">\n')).toContain('<img src="_static/logo.svg" alt="Logo">');
+		expect(render('<img src="_static/logo.svg" alt="Logo" width="300" height="109">\n')).toContain(
+			'<img loading="lazy" src="_static/logo.svg" alt="Logo" width="300" height="109">',
+		);
+	});
+
+	test('fails on a raw image without width and height', () => {
+		expect(() => render('<img src="_static/logo.svg" width="300">\n')).toThrow(
+			'Raw HTML image in en/guide/page.md must declare width and height',
+		);
+		expect(() => render('<img src="_static/logo.svg" alt="Logo">\n')).toThrow(
+			'Raw HTML image in en/guide/page.md must declare width and height',
+		);
 	});
 
 	test('keeps straight quotes', () => {
