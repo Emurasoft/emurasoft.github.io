@@ -1,5 +1,6 @@
-import { servedUrl } from './help-url';
-import type { Lang } from './langs';
+import { RESERVED_ROUTES, servedUrl } from './help-url';
+import { isLang, type Lang } from './langs';
+import { hasDocname } from './site';
 
 /** One checked-in legacy flat URL and the page it now redirects to. */
 export interface LegacyRedirect {
@@ -10,6 +11,7 @@ export interface LegacyRedirect {
 }
 
 const HELP_ORIGIN = 'https://help.emeditor.com/';
+const HELP_HOST = 'https://help.emeditor.com';
 const META_REFRESH = /<meta[^>]*http-equiv=["']?refresh["']?[^>]*>/i;
 const REFRESH_URL = /url=([^"'\s>]+)/i;
 
@@ -36,6 +38,52 @@ export const toLegacyRedirect = (lang: Lang, sourceFile: string, html: string): 
 		target: external ? targetRaw : servedUrl(targetRaw),
 		external,
 	};
+};
+
+/**
+ * The language and docname an internal legacy target points at, or null when
+ * the target is external or cannot be mapped to a Help page.
+ */
+export const internalTargetDocname = (target: string): { lang: Lang; docname: string } | null => {
+	let url: URL;
+	try {
+		url = new URL(target);
+	} catch {
+		return null;
+	}
+	if (url.origin !== HELP_HOST) {
+		return null;
+	}
+	const path = url.pathname.slice(1);
+	const slash = path.indexOf('/');
+	let lang = path;
+	let remainder = '';
+	if (slash !== -1) {
+		lang = path.slice(0, slash);
+		remainder = path.slice(slash + 1);
+	}
+	if (!isLang(lang)) {
+		return null;
+	}
+	if (remainder === '' || remainder.endsWith('/')) {
+		return { lang, docname: `${remainder}index` };
+	}
+	return { lang, docname: remainder };
+};
+
+/** Whether a legacy redirect target resolves to a page the site serves. */
+export const legacyTargetExists = (target: string): boolean => {
+	if (!target.startsWith(HELP_ORIGIN)) {
+		return true;
+	}
+	const parsed = internalTargetDocname(target);
+	if (parsed === null) {
+		return false;
+	}
+	if (RESERVED_ROUTES.some((route) => route === parsed.docname)) {
+		return true;
+	}
+	return hasDocname(parsed.lang, parsed.docname);
 };
 
 /** Report manifest problems; an empty list means the set is valid. */

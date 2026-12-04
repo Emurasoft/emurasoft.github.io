@@ -2,7 +2,14 @@ import { describe, expect, test } from 'bun:test';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { LEGACY_REDIRECTS } from '../worker/redirect-map';
-import { findRedirectProblems, parseLegacyTarget, toLegacyRedirect, type LegacyRedirect } from './legacy-redirects';
+import {
+	findRedirectProblems,
+	internalTargetDocname,
+	legacyTargetExists,
+	parseLegacyTarget,
+	toLegacyRedirect,
+	type LegacyRedirect,
+} from './legacy-redirects';
 import { LANGS, type Lang } from './langs';
 
 interface BaselineRedirect {
@@ -152,6 +159,56 @@ describe('toLegacyRedirect', () => {
 
 	test('rejects a meta refresh with no url', () => {
 		expect(() => parseLegacyTarget('<meta http-equiv="refresh" content="0">')).toThrow('no url= in meta refresh');
+	});
+});
+
+describe('legacyTargetExists', () => {
+	test('keeps an external target', () => {
+		expect(legacyTargetExists('https://zh-cn.emeditor.com/#features')).toBe(true);
+	});
+
+	test('accepts an existing leaf page', () => {
+		expect(legacyTargetExists('https://help.emeditor.com/en/cmd/csv/align_center')).toBe(true);
+	});
+
+	test('rejects a missing page', () => {
+		expect(legacyTargetExists('https://help.emeditor.com/en/cmd/edit/right_word_end')).toBe(false);
+	});
+
+	test('accepts a section page with a trailing slash', () => {
+		expect(legacyTargetExists('https://help.emeditor.com/en/cmd/bookmarks/')).toBe(true);
+	});
+
+	test('accepts a language home page', () => {
+		expect(legacyTargetExists('https://help.emeditor.com/en/')).toBe(true);
+	});
+
+	test('accepts a reserved route', () => {
+		expect(legacyTargetExists('https://help.emeditor.com/en/search')).toBe(true);
+	});
+});
+
+describe('internalTargetDocname', () => {
+	test('maps a leaf target to its docname', () => {
+		expect(internalTargetDocname('https://help.emeditor.com/en/cmd/csv/align_center')).toEqual({
+			lang: 'en',
+			docname: 'cmd/csv/align_center',
+		});
+	});
+
+	test('maps a section target to its index docname', () => {
+		expect(internalTargetDocname('https://help.emeditor.com/ja/cmd/bookmarks/')).toEqual({
+			lang: 'ja',
+			docname: 'cmd/bookmarks/index',
+		});
+	});
+
+	test('maps a language home to index', () => {
+		expect(internalTargetDocname('https://help.emeditor.com/en/')).toEqual({ lang: 'en', docname: 'index' });
+	});
+
+	test('returns null for an external target', () => {
+		expect(internalTargetDocname('https://zh-cn.emeditor.com/#features')).toBeNull();
 	});
 });
 
