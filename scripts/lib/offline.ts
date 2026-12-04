@@ -19,7 +19,7 @@ export interface OfflineContext {
 }
 
 /** The attributes whose value is a URL, paired with the selector that finds them. */
-const URL_ATTRIBUTES: readonly { selector: string; attribute: string }[] = [
+export const URL_ATTRIBUTES: readonly { selector: string; attribute: string }[] = [
 	{ selector: 'a[href]', attribute: 'href' },
 	{ selector: 'area[href]', attribute: 'href' },
 	{ selector: 'link[href]', attribute: 'href' },
