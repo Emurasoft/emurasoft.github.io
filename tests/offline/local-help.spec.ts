@@ -17,7 +17,21 @@ const offlineUrl = (lang: string, relative: string): string => {
  * and when a local file it loads is missing. External requests are ignored
  * because offline pages still link to the web.
  */
-const test = base.extend<{ pageProblems: void }>({
+const test = base.extend<{ helpReady: void; pageProblems: void }>({
+	// The help script starts after the page has loaded, so a click issued right
+	// after navigation could land before its handlers exist.
+	helpReady: [
+		async ({ page }, use) => {
+			const goto = page.goto.bind(page);
+			page.goto = async (url, options) => {
+				const response = await goto(url, options);
+				await expect(page.locator('html')).toHaveAttribute('data-help-ready', 'true');
+				return response;
+			};
+			await use();
+		},
+		{ auto: true },
+	],
 	pageProblems: [
 		async ({ page }, use) => {
 			const problems: string[] = [];

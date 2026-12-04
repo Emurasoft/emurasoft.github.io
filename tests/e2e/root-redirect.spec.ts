@@ -1,3 +1,4 @@
+import { test as plainTest } from '@playwright/test';
 import { expect, test } from './helpers';
 
 interface RedirectCase {
@@ -56,10 +57,12 @@ test('the root redirect drops the query string', async ({ request }) => {
 	expect(location.search).toBe('');
 });
 
-test.describe('without JavaScript', () => {
-	test.use({ javaScriptEnabled: false, locale: 'ja-JP' });
+// Without JavaScript the help module never runs, so this block uses the plain
+// test instead of the shared one that waits for help readiness.
+plainTest.describe('without JavaScript', () => {
+	plainTest.use({ javaScriptEnabled: false, locale: 'ja-JP' });
 
-	test('the server sends the browser to its language', async ({ page }) => {
+	plainTest('the server sends the browser to its language', async ({ page }) => {
 		await page.goto('/');
 		await page.waitForURL('/ja/');
 		await expect(page.locator('html')).toHaveAttribute('lang', 'ja');

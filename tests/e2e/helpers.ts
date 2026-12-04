@@ -1,11 +1,37 @@
-import { test as base, expect } from '@playwright/test';
+import { test as base, expect, type Page } from '@playwright/test';
+
+/** Wait until the help module has finished its client-side setup. */
+export const waitForHelpReady = async (page: Page): Promise<void> => {
+	await expect(page.locator('html')).toHaveAttribute('data-help-ready', 'true');
+};
 
 /**
  * Fail a test when the page logs an error, raises an uncaught exception, or
  * fails to load a same-origin request. Requests to other origins are ignored
  * because content links to external sites.
  */
-export const test = base.extend<{ pageProblems: void }>({
+export const test = base.extend<{ helpReady: void; pageProblems: void }>({
+	// The help module starts after the page has loaded, so a click issued right
+	// after navigation could land before its handlers exist. Waiting here keeps
+	// every test from having to know that.
+	helpReady: [
+		async ({ page }, use) => {
+			const goto = page.goto.bind(page);
+			page.goto = async (url, options) => {
+				const response = await goto(url, options);
+				await waitForHelpReady(page);
+				return response;
+			};
+			const reload = page.reload.bind(page);
+			page.reload = async (options) => {
+				const response = await reload(options);
+				await waitForHelpReady(page);
+				return response;
+			};
+			await use();
+		},
+		{ auto: true },
+	],
 	pageProblems: [
 		async ({ page, baseURL }, use) => {
 			const problems: string[] = [];

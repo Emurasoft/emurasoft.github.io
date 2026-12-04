@@ -30,6 +30,9 @@ const initHelp = (): void => {
 	openExternalLinksInNewTabs();
 	setupLanguageMenuHover();
 	setupLocalSearchForm();
+	// The page is fully interactive only after every setup above has run. Tests
+	// and future diagnostics wait for this marker instead of guessing.
+	document.documentElement.dataset.helpReady = 'true';
 };
 
 document.addEventListener('DOMContentLoaded', initHelp);
