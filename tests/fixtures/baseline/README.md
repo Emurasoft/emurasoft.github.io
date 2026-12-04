@@ -1,6 +1,6 @@
 # Sphinx baseline fixture
 
-This directory records what the Sphinx build produced immediately before the Astro migration. Steps 4–11 compare their output against these files. Treat them as read-only: regenerate them instead of editing them.
+This directory records what the Sphinx build produced immediately before the Astro migration. Steps 4–11 compare their output against these files. Treat them as permanent read-only history; they can no longer be regenerated.
 
 ## Freeze point
 
@@ -12,29 +12,16 @@ This directory records what the Sphinx build produced immediately before the Ast
 
 The tag does not identify the freeze commit. The site behavior captured here is the deployed `main` build, which is ahead of the release tag.
 
-## Regenerating and verifying
+## Verifying
 
-Prerequisites: Python with `requirements.txt` installed in `.venv`, Bun, and a clone with full history (the sitemap lastmod and footer dates come from Git).
+The Sphinx sources and Python tooling were removed when the Astro migration finished, so this fixture can no longer be regenerated. The only remaining operation is verification:
 
 ```
 bun install
-bun run baseline
 bun run baseline:verify
 ```
 
-The capture writes `tests/fixtures/baseline.tmp`, verifies it, then either replaces this directory or reports `baseline: unchanged`. A failed run leaves this directory untouched. The raw Sphinx output stays in `_build/baseline/<lang>` and is not committed.
-
-Build command (one per language):
-
-```
-PROJECT=<lang> .venv/Scripts/sphinx-build -b servedhtml --jobs auto -D git_last_updated_timezone=UTC -W --keep-going -n . _build/baseline/<lang>
-```
-
-Served-URL check (run against the raw build tree, before `_add_to_build` is overlaid):
-
-```
-.venv/Scripts/python check_served_urls.py _build/baseline
-```
+The command reads the committed files field by field and checks them against the expected counts. It needs only Bun.
 
 ## Expected counts
 

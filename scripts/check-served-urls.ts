@@ -16,7 +16,7 @@ const normalize = (path: string): string => {
 	return path.split('\\').join('/');
 };
 
-/** Match the check in help_urls.py: a served link must not name a `.html` file. */
+/** A served link must not name a `.html` file. */
 const isHtmlLink = (value: string): boolean => {
 	const trimmed = value.trim();
 	if (trimmed.length === 0 || trimmed.startsWith('#')) {

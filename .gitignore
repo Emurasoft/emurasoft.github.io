@@ -1,7 +1,5 @@
 /venv
 /node_modules
-/_build
-/help_pages
 /dist
 /.astro
 /.wrangler
