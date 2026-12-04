@@ -10,6 +10,15 @@ export const HTML_LANG: Record<Lang, string> = {
 	'zh-tw': 'zh-TW',
 };
 
+/** The value for the Open Graph locale, in `language_TERRITORY` form. */
+export const OG_LOCALE: Record<Lang, string> = {
+	en: 'en_US',
+	ja: 'ja_JP',
+	ko: 'ko_KR',
+	'zh-cn': 'zh_CN',
+	'zh-tw': 'zh_TW',
+};
+
 /** The separator between the page title and the site name in browser titles. */
 export const TITLE_SEPARATOR = ' – ';
 

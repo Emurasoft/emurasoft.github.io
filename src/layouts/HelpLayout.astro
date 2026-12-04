@@ -5,7 +5,7 @@ import PageToc from '../components/PageToc.astro';
 import PreviousNext from '../components/PreviousNext.astro';
 import Sidebar from '../components/Sidebar.astro';
 import TopNav from '../components/TopNav.astro';
-import { HTML_LANG, TITLE_SEPARATOR, TITLE_SUFFIX } from '../i18n/ui';
+import { HTML_LANG, OG_LOCALE, TITLE_SEPARATOR, TITLE_SUFFIX } from '../i18n/ui';
 import { canonicalUrl } from '../lib/help-url';
 import type { PageHeading } from '../lib/headings';
 import type { Lang } from '../lib/langs';
@@ -14,6 +14,7 @@ import { breadcrumbTrail, previousNext, sidebarState } from '../lib/nav';
 import { buildPageToc, buildPageTocTree } from '../lib/page-toc';
 import { getSiteDataSync } from '../lib/site';
 import { MODES, THEME_STORAGE_KEY, themeBootstrapScript } from '../lib/theme';
+import { translationLinks, xDefaultHref } from '../lib/translations';
 import '../styles/global.css';
 
 interface Props {
@@ -52,6 +53,20 @@ const indexable = !['search', 'genindex', '404'].includes(docname);
 // Search and General Index pages have their own behavior: Search passes the
 // noindex prop, and General Index remains indexable.
 const noindexPage = noindex || docname === '404';
+const fullTitle = `${title}${TITLE_SEPARATOR}${TITLE_SUFFIX[lang]}`;
+const pageUrl = canonical ?? canonicalUrl(lang, docname);
+const translations = translationLinks(docname);
+const xDefault = xDefaultHref(docname);
+const alternateLocales = translations
+	.filter((translation) => translation.lang !== lang)
+	.map((translation) => OG_LOCALE[translation.lang]);
+// The home page and the generated pages describe the site as a whole, while
+// every other page is a Help topic.
+const SITE_DOCNAMES = ['index', 'search', 'genindex', '404'];
+let ogType = 'article';
+if (SITE_DOCNAMES.includes(docname)) {
+	ogType = 'website';
+}
 const bodyAttributes: Record<string, string> = {};
 if (indexable) {
 	bodyAttributes['data-pagefind-body'] = '';
@@ -69,10 +84,10 @@ if (indexable) {
 			name="viewport"
 			content="width=device-width, initial-scale=1.0"
 		/>
-		<title>{title}{TITLE_SEPARATOR}{TITLE_SUFFIX[lang]}</title>
+		<title>{fullTitle}</title>
 		<meta
 			name="description"
-			content={`${title}${TITLE_SEPARATOR}${TITLE_SUFFIX[lang]}`}
+			content={fullTitle}
 		/>
 		{noindexPage && (
 			<meta
@@ -82,7 +97,63 @@ if (indexable) {
 		)}
 		<link
 			rel="canonical"
-			href={canonical ?? canonicalUrl(lang, docname)}
+			href={pageUrl}
+		/>
+		{translations.map((translation) => (
+			<link
+				rel="alternate"
+				hreflang={HTML_LANG[translation.lang]}
+				href={translation.href}
+			/>
+		))}
+		{xDefault !== null && (
+			<link
+				rel="alternate"
+				hreflang="x-default"
+				href={xDefault}
+			/>
+		)}
+		<meta
+			property="og:site_name"
+			content={TITLE_SUFFIX[lang]}
+		/>
+		<meta
+			property="og:title"
+			content={fullTitle}
+		/>
+		<meta
+			property="og:description"
+			content={fullTitle}
+		/>
+		<meta
+			property="og:type"
+			content={ogType}
+		/>
+		<meta
+			property="og:url"
+			content={pageUrl}
+		/>
+		<meta
+			property="og:locale"
+			content={OG_LOCALE[lang]}
+		/>
+		{alternateLocales.map((locale) => (
+			<meta
+				property="og:locale:alternate"
+				content={locale}
+			/>
+		))}
+		<meta
+			name="twitter:card"
+			content="summary"
+		/>
+		<meta
+			name="twitter:title"
+			content={fullTitle}
+		/>
+		<meta
+			name="twitter:description"
+			content={fullTitle}
 		/>
 		<link
 			rel="icon"

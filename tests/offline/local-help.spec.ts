@@ -64,6 +64,16 @@ for (const lang of LANGS) {
 		await page.goto(offlineUrl(lang, 'index.html'));
 		await expect(page.locator('#languageDropdown')).toHaveCount(0);
 	});
+
+	test(`${lang}: the head keeps only the tags that work from disk`, async ({ page }) => {
+		await page.goto(offlineUrl(lang, 'index.html'));
+		await expect(page.locator('meta[property^="og:"]')).toHaveCount(0);
+		await expect(page.locator('meta[name^="twitter:"]')).toHaveCount(0);
+		await expect(page.locator('link[rel="canonical"]')).toHaveCount(0);
+		await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
+		await expect(page.locator('meta[name="description"]')).toHaveCount(1);
+		await expect(page.locator('link[rel="icon"]')).toHaveCount(1);
+	});
 }
 
 test('the theme toggle works without a server', async ({ page }) => {
