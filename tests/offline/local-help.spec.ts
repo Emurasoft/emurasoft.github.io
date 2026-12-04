@@ -1,7 +1,9 @@
 import { test as base, expect } from '@playwright/test';
-import { existsSync } from 'node:fs';
+import { unzipSync } from 'fflate';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { buildConfigScript } from '../../scripts/lib/search-offline';
 import { LANGS } from '../../src/lib/langs';
 
 const HELP_ROOT = resolve('dist/local-help/Help');
@@ -157,6 +159,22 @@ test('a query with no matches shows the no-results message on disk', async ({ pa
 	await input.press('Enter');
 	await expect(page.locator('#search-status')).toContainText('No results', { timeout: 30_000 });
 	await expect(page.locator('#search-results li')).toHaveCount(0);
+});
+
+function zipEntry(archiveName: string, path: string): string {
+	const archive = unzipSync(new Uint8Array(readFileSync(resolve('dist/local-help', archiveName))));
+	if (!(path in archive)) {
+		throw new Error(`${archiveName} has no ${path}`);
+	}
+	return new TextDecoder().decode(archive[path]);
+}
+
+test('each archive configures search for the languages it contains', () => {
+	expect(zipEntry('en.zip', 'Help/en/local-search-config.js')).toBe(buildConfigScript(['en']));
+	const combined = buildConfigScript(LANGS);
+	for (const lang of LANGS) {
+		expect(zipEntry('archive.zip', `Help/${lang}/local-search-config.js`)).toBe(combined);
+	}
 });
 
 test('the offline tree embeds the search scripts instead of the raw bundle', () => {
