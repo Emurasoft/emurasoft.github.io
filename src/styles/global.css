@@ -23,8 +23,12 @@
 	 * The light colors mirror emeditor-site-new's src/styles/theme.css: link is
 	 * its primary, nav and code are its surface, button is its card-muted, line
 	 * and field-border are its border, and ink is its heading.
+	 *
+	 * nav, nav-ink, field, field-border, and button keep their light values in
+	 * every mode because the top bar and its menu keep the light palette. code,
+	 * code-inline, and line repeat the light values of nav and field-border but
+	 * diverge in dark mode, so they are not duplicates.
 	 */
-	--color-canvas: #ffffff;
 	--color-surface: #ffffff;
 	--color-code: #fafafa;
 	--color-code-inline: #fafafa;
@@ -34,18 +38,10 @@
 	--color-link: #dc2a00;
 	--color-nav: #fafafa;
 	--color-nav-ink: #333333;
-	--color-notice: #176bb0;
 	--color-mark: #fff150;
+	/* Referenced with accent-foreground by Basecoat's pre-initialization menu hover. */
 	--color-accent: #3889ce;
-	/* Referenced by Basecoat's pre-initialization hover rule on the hidden menu. */
 	--color-accent-foreground: #ffffff;
-	--color-code-blue: #0000ff;
-	--color-code-green: #008000;
-	--color-brand: #ed2f00;
-	--color-tip: #56b79c;
-	--color-note: #587f9f;
-	--color-danger: #e6a39a;
-	--color-warning: #e7b486;
 	--color-field: #ffffff;
 	--color-field-border: #e1e1e1;
 	--color-button: #eeeeee;
@@ -66,19 +62,15 @@
 	--color-line: rgb(255 255 255 / 0.1);
 	--color-link: #319be0;
 	--color-mark: #fe8e04;
-	--color-code-blue: #77baff;
-	--color-code-green: #38c038;
 }
 
 :root[data-mode='dark'] {
-	--color-canvas: #242429;
 	--color-surface: #242429;
 	--color-code: rgb(0 0 0 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.06);
 }
 
 :root[data-mode='darkest'] {
-	--color-canvas: #000000;
 	--color-surface: #000000;
 	--color-code: rgb(255 255 255 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.1);
@@ -98,7 +90,7 @@
 	}
 
 	.skip-link {
-		@apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-[0.2rem] focus:bg-canvas focus:px-4 focus:py-2 focus:text-link focus:outline-solid focus:outline-2 focus:outline-offset-2 focus:outline-link;
+		@apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-[0.2rem] focus:bg-surface focus:px-4 focus:py-2 focus:text-link focus:outline-solid focus:outline-2 focus:outline-offset-2 focus:outline-link;
 	}
 
 	.theme-icon {
