@@ -1,7 +1,4 @@
 ---
-import PanelLeft from '@lucide/astro/icons/panel-left';
-import PanelRight from '@lucide/astro/icons/panel-right';
-
 interface Props {
 	id: string;
 	controls: string;
@@ -14,8 +11,7 @@ interface Props {
 
 const { id, controls, label, side, expanded = false, hidden = false, class: className } = Astro.props;
 
-const icons = { left: PanelLeft, right: PanelRight } as const;
-const Icon = icons[side];
+const iconClass = { left: 'icon-panel-left', right: 'icon-panel-right' }[side];
 ---
 
 <button
@@ -30,9 +26,8 @@ const Icon = icons[side];
 	data-variant="ghost"
 	data-size="icon-sm"
 >
-	<Icon
+	<span
 		aria-hidden="true"
-		size={18}
-		class="shrink-0"
-	/>
+		class:list={['icon', iconClass, 'shrink-0']}
+	></span>
 </button>

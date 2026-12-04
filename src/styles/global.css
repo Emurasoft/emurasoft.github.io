@@ -106,6 +106,26 @@
 		@apply mode-light:[mask-image:url(/_static/mode_toggle_light.svg)] mode-dark:[mask-image:url(/_static/mode_toggle_dark.svg)] mode-darkest:[mask-image:url(/_static/mode_toggle_darkest.svg)];
 	}
 
+	.icon {
+		@apply block bg-current mask-contain mask-center mask-no-repeat;
+	}
+
+	.icon-panel-left {
+		@apply size-[1.125rem] [mask-image:url(/_static/panel_left.svg)];
+	}
+
+	.icon-panel-right {
+		@apply size-[1.125rem] [mask-image:url(/_static/panel_right.svg)];
+	}
+
+	.icon-chevron-right {
+		@apply size-[0.875rem] [mask-image:url(/_static/chevron_right.svg)];
+	}
+
+	.icon-globe {
+		@apply size-[0.875rem] [mask-image:url(/_static/globe.svg)];
+	}
+
 	.page-contents {
 		@apply fixed inset-y-0 right-0 z-50 h-full w-sidebar box-border overflow-y-auto border-l border-line bg-surface pb-4 pl-4 pr-0 pt-navbar;
 		@apply max-site:static max-site:mt-navbar max-site:h-auto max-site:max-h-[70svh] max-site:w-full max-site:border-l-0 max-site:border-b max-site:pt-0 max-site:z-auto max-site:hidden;
