@@ -6,6 +6,17 @@ on:
       - '*'
     branches:
       - '**'
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'pdf/**'
+      - 'fonts/**'
+      - 'scripts/build-pdf.ts'
+      - 'scripts/lib/pdf-book.ts'
+      - 'scripts/lib/paths.ts'
+      - 'package.json'
+      - 'bun.lock'
+      - '.bun-version'
 
 permissions:
   contents: read
@@ -19,6 +30,8 @@ jobs:
     name: PDF (${{ matrix.lang }})
     runs-on: ubuntu-24.04
     timeout-minutes: 180
+    # Branch pushes build only English; releases build every language.
+    if: ${{ github.ref_type == 'tag' || matrix.lang == 'en' }}
     strategy:
       fail-fast: false
       matrix:
@@ -31,7 +44,7 @@ jobs:
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.4.4
+          bun-version-file: .bun-version
       - name: Cache Bun packages
         uses: actions/cache@v6
         with:
