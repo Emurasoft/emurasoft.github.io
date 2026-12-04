@@ -120,6 +120,65 @@ export const PAGE_CONTENTS_LABEL: Record<Lang, string> = {
 	'zh-tw': '頁面內容',
 };
 
+/** The tooltip on the site title link in the header. */
+export const HOME_LINK_LABEL: Record<Lang, string> = {
+	en: 'Go to homepage',
+	ja: 'ホームページへ移動',
+	ko: '홈페이지로 이동',
+	'zh-cn': '转到主页',
+	'zh-tw': '前往首頁',
+};
+
+/** The accessible name of the main navigation region. */
+export const MAIN_NAV_LABEL: Record<Lang, string> = {
+	en: 'Main',
+	ja: 'メイン',
+	ko: '메인',
+	'zh-cn': '主导航',
+	'zh-tw': '主導覽',
+};
+
+export const SHOW_SIDEBAR_LABEL: Record<Lang, string> = {
+	en: 'Show sidebar',
+	ja: 'サイドバーを表示',
+	ko: '사이드바 표시',
+	'zh-cn': '显示侧边栏',
+	'zh-tw': '顯示側邊欄',
+};
+
+export const HIDE_SIDEBAR_LABEL: Record<Lang, string> = {
+	en: 'Hide sidebar',
+	ja: 'サイドバーを非表示',
+	ko: '사이드바 숨기기',
+	'zh-cn': '隐藏侧边栏',
+	'zh-tw': '隱藏側邊欄',
+};
+
+export const SHOW_PAGE_CONTENTS_LABEL: Record<Lang, string> = {
+	en: 'Show page contents',
+	ja: 'ページ内容を表示',
+	ko: '페이지 내용 표시',
+	'zh-cn': '显示页面内容',
+	'zh-tw': '顯示頁面內容',
+};
+
+export const HIDE_PAGE_CONTENTS_LABEL: Record<Lang, string> = {
+	en: 'Hide page contents',
+	ja: 'ページ内容を非表示',
+	ko: '페이지 내용 숨기기',
+	'zh-cn': '隐藏页面内容',
+	'zh-tw': '隱藏頁面內容',
+};
+
+/** The browser title and heading of the 404 page. */
+export const NOT_FOUND_TITLE: Record<Lang, string> = {
+	en: '404 page not found',
+	ja: '404 ページが見つかりません',
+	ko: '404 페이지를 찾을 수 없습니다',
+	'zh-cn': '404 页面未找到',
+	'zh-tw': '404 找不到頁面',
+};
+
 /** The label of the first link, which moves keyboard focus to the main content. */
 export const SKIP_TO_CONTENT_LABEL: Record<Lang, string> = {
 	en: 'Skip to content',

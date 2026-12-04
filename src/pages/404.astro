@@ -1,16 +1,64 @@
 ---
 import HelpLayout from '../layouts/HelpLayout.astro';
 import { HELP_ORIGIN } from '../lib/help-url';
+import { NOT_FOUND_TITLE } from '../i18n/ui';
 ---
 
 <HelpLayout
 	lang="en"
-	title="404 page not found"
+	title={NOT_FOUND_TITLE.en}
 	docname="404"
 	headings={[]}
 	canonical={`${HELP_ORIGIN}/404`}
 	noindex
 	showLastUpdated={false}
 >
-	<h1>404 page not found</h1>
+	<h1 id="not-found-title">{NOT_FOUND_TITLE.en}</h1>
+	<script>
+		import { HTML_LANG, NOT_FOUND_TITLE, OG_LOCALE, TITLE_SEPARATOR, TITLE_SUFFIX } from '../i18n/ui';
+		import { isLang, type Lang } from '../lib/langs';
+		import { acceptLanguageTarget } from '../lib/root-redirect';
+
+		const setMetaContent = (selector: string, content: string): void => {
+			const meta = document.head.querySelector(selector);
+			if (meta !== null) {
+				meta.setAttribute('content', content);
+			}
+		};
+
+		// The static page is English, the baseline the Help is checked against.
+		// A 404 for a prefixed URL opens in that language, and one without a
+		// prefix follows the browser, so the visitor reads the message.
+		const segment = location.pathname.split('/')[1] ?? '';
+		let lang: Lang = 'en';
+		if (isLang(segment)) {
+			lang = segment;
+		} else {
+			const target = acceptLanguageTarget(navigator.language).replaceAll('/', '');
+			if (isLang(target)) {
+				lang = target;
+			}
+		}
+		if (lang !== 'en') {
+			const title = NOT_FOUND_TITLE[lang];
+			const fullTitle = title + TITLE_SEPARATOR + TITLE_SUFFIX[lang];
+			document.documentElement.lang = HTML_LANG[lang];
+			document.title = fullTitle;
+			const heading = document.getElementById('not-found-title');
+			if (heading !== null) {
+				heading.textContent = title;
+			}
+			for (const selector of [
+				'meta[name="description"]',
+				'meta[property="og:title"]',
+				'meta[property="og:description"]',
+				'meta[name="twitter:title"]',
+				'meta[name="twitter:description"]',
+			]) {
+				setMetaContent(selector, fullTitle);
+			}
+			setMetaContent('meta[property="og:site_name"]', TITLE_SUFFIX[lang]);
+			setMetaContent('meta[property="og:locale"]', OG_LOCALE[lang]);
+		}
+	</script>
 </HelpLayout>

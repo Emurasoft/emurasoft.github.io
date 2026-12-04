@@ -1,5 +1,5 @@
 ---
-import { PAGE_CONTENTS_LABEL } from '../i18n/ui';
+import { HIDE_PAGE_CONTENTS_LABEL, PAGE_CONTENTS_LABEL, SHOW_PAGE_CONTENTS_LABEL } from '../i18n/ui';
 import type { Lang } from '../lib/langs';
 import type { PageTocNode } from '../lib/page-toc';
 import PageTocList from './PageTocList.astro';
@@ -16,7 +16,7 @@ const { lang, tree } = Astro.props;
 <SidebarToggleButton
 	id="show_right_sidebar"
 	controls="right_sidebar"
-	label="Show page contents"
+	label={SHOW_PAGE_CONTENTS_LABEL[lang]}
 	side="right"
 	hidden
 	class="fixed right-0 top-navbar z-30 bg-surface"
@@ -32,7 +32,7 @@ const { lang, tree } = Astro.props;
 		<SidebarToggleButton
 			id="toggle_right_sidebar"
 			controls="right_sidebar"
-			label="Hide page contents"
+			label={HIDE_PAGE_CONTENTS_LABEL[lang]}
 			side="right"
 			expanded
 		/>
