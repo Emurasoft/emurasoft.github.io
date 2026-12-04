@@ -13,7 +13,7 @@ import { languageLinks } from '../lib/language-links';
 import { breadcrumbTrail, previousNext, sidebarState } from '../lib/nav';
 import { buildPageToc, buildPageTocTree } from '../lib/page-toc';
 import { getSiteDataSync } from '../lib/site';
-import { MODES, THEME_STORAGE_KEY } from '../lib/theme';
+import { MODES, THEME_STORAGE_KEY, themeBootstrapScript } from '../lib/theme';
 import { translationLinks, xDefaultHref } from '../lib/translations';
 import '../styles/global.css';
 
@@ -161,29 +161,8 @@ if (indexable) {
 		/>
 		<script
 			is:inline
-			define:vars={{ key: THEME_STORAGE_KEY, modes: MODES }}
-		>
-			(function () {
-				let mode = null;
-				try {
-					mode = localStorage.getItem(key);
-				} catch {
-					// Storage may be unavailable in private or restricted contexts.
-				}
-				if (mode !== null && modes.indexOf(mode) === -1) {
-					mode = null;
-				}
-				if (mode === null) {
-					if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-						mode = 'dark';
-					} else {
-						mode = 'light';
-					}
-				}
-				// Only the toggle saves a choice; until then follow the system setting.
-				document.documentElement.dataset.mode = mode;
-			})();
-		</script>
+			set:html={themeBootstrapScript(THEME_STORAGE_KEY, MODES)}
+		/>
 	</head>
 	<body
 		data-dark_mode_code_blocks="true"
@@ -195,6 +174,7 @@ if (indexable) {
 			showSearch={showSearch}
 		/>
 		<Sidebar
+			lang={lang}
 			nav={site.nav}
 			state={state}
 			docname={docname}

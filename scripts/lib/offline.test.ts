@@ -3,6 +3,8 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { parse } from 'node-html-parser';
+import { servedHref } from '../../src/lib/help-url';
+import { filterSidebarNavSource, parseSidebarNavSource } from '../../src/lib/sidebar-nav';
 import {
 	type OfflineContext,
 	type OfflineProblem,
@@ -254,5 +256,20 @@ describe('rewriteCss', () => {
 	test('leaves non-SVG and missing references alone when inlining', () => {
 		const css = '.a{mask-image:url(../_images/picture.png)}.b{mask-image:url(../_static/missing.svg)}';
 		expect(inlineSvgUrls(css, join(root, 'en', '_astro', 'x.css'))).toBe(css);
+	});
+});
+
+describe('sidebar nav filter for local Help', () => {
+	test('removes the license page while keeping the runtime and other links', () => {
+		const source = [
+			'window.__HELP_NAV={"/en/about/":[["Third-Party Licenses","/en/about/thirdPartyLicenses"]],"/en/cmd/":[["Align Center","/en/cmd/csv/align_center"]]};',
+			'runtime',
+			'',
+		].join('\n');
+		const filtered = filterSidebarNavSource(source, servedHref('en', 'about/thirdPartyLicenses'));
+		const sections = parseSidebarNavSource(filtered);
+		expect(sections['/en/about/']).toEqual([]);
+		expect(sections['/en/cmd/']).toEqual([['Align Center', '/en/cmd/csv/align_center']]);
+		expect(filtered.slice(filtered.indexOf(';\n'))).toBe(source.slice(source.indexOf(';\n')));
 	});
 });

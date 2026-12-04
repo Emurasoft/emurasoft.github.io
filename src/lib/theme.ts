@@ -28,3 +28,14 @@ export const resolveThemeMode = (stored: string | null, prefersDark: boolean): T
 	}
 	return 'light';
 };
+
+/**
+ * The pre-paint script that applies the saved or system mode before the first
+ * frame. It is kept minified because it is repeated in every one of the
+ * 11,000+ pages; the formatted version added about 400 bytes per page.
+ */
+export const themeBootstrapScript = (key: string, modes: readonly string[]): string => {
+	const storedKey = JSON.stringify(key);
+	const modeList = JSON.stringify(modes);
+	return `(function(){var m=null;try{m=localStorage.getItem(${storedKey})}catch(e){}var a=${modeList};if(m!==null&&a.indexOf(m)===-1){m=null}if(m===null){m="light";if(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches){m="dark"}}document.documentElement.dataset.mode=m})();`;
+};

@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { isThemeMode, nextThemeMode, resolveThemeMode } from './theme';
+import { isThemeMode, nextThemeMode, resolveThemeMode, themeBootstrapScript } from './theme';
 
 describe('isThemeMode', () => {
 	test('accepts the three modes', () => {
@@ -39,5 +39,24 @@ describe('resolveThemeMode', () => {
 	test('treats an invalid stored value as absent', () => {
 		expect(resolveThemeMode('sepia', true)).toBe('dark');
 		expect(resolveThemeMode('sepia', false)).toBe('light');
+	});
+});
+
+describe('themeBootstrapScript', () => {
+	test('reads the storage key and validates against the mode list', () => {
+		const script = themeBootstrapScript('piccoloThemeMode', ['light', 'dark', 'darkest']);
+		expect(script).toContain('localStorage.getItem("piccoloThemeMode")');
+		expect(script).toContain('["light","dark","darkest"]');
+	});
+
+	test('falls back to the system preference and sets the document mode', () => {
+		const script = themeBootstrapScript('piccoloThemeMode', ['light', 'dark', 'darkest']);
+		expect(script).toContain('(prefers-color-scheme: dark)');
+		expect(script).toContain('document.documentElement.dataset.mode=m');
+	});
+
+	test('is minified to a single line', () => {
+		const script = themeBootstrapScript('piccoloThemeMode', ['light', 'dark', 'darkest']);
+		expect(script).not.toContain('\n');
 	});
 });

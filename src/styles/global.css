@@ -85,6 +85,36 @@
 }
 
 @layer components {
+	.page_toc li {
+		@apply text-[0.9rem] leading-[1.2];
+	}
+
+	.page_toc a {
+		@apply block box-border px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link;
+	}
+
+	.footer {
+		@apply box-border pb-[3.125rem] pt-8 text-center text-[0.7rem] uppercase text-ink-faint;
+	}
+
+	.skip-link {
+		@apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-[0.2rem] focus:bg-canvas focus:px-4 focus:py-2 focus:text-link focus:outline-solid focus:outline-2 focus:outline-offset-2 focus:outline-link;
+	}
+
+	.theme-icon {
+		@apply block size-5 bg-nav-ink mask-contain mask-center mask-no-repeat;
+		@apply mode-light:[mask-image:url(/_static/mode_toggle_light.svg)] mode-dark:[mask-image:url(/_static/mode_toggle_dark.svg)] mode-darkest:[mask-image:url(/_static/mode_toggle_darkest.svg)];
+	}
+
+	.page-contents {
+		@apply fixed inset-y-0 right-0 z-50 h-full w-sidebar box-border overflow-y-auto border-l border-line bg-surface pb-4 pl-4 pr-0 pt-navbar;
+		@apply max-site:static max-site:mt-navbar max-site:h-auto max-site:max-h-[70svh] max-site:w-full max-site:border-l-0 max-site:border-b max-site:pt-0 max-site:z-auto max-site:hidden;
+	}
+
+	.search-field {
+		@apply mr-[0.2rem] block grow box-border rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
+	}
+
 	.body :where(h1, h2, h3, h4, h5, h6, b, strong) {
 		@apply font-bold;
 	}
