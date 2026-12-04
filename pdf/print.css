@@ -13,6 +13,20 @@
 }
 
 @font-face {
+	font-family: 'Noto Sans SC';
+	src: url('../fonts/NotoSansSC-Regular.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Noto Sans TC';
+	src: url('../fonts/NotoSansTC-Regular.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
 	font-family: 'Symbola';
 	src: url('../fonts/Symbola.ttf') format('truetype');
 	font-weight: normal;
@@ -67,6 +81,16 @@ html {
 	font-size: 10.5pt;
 	line-height: 1.35;
 	color: #000;
+}
+
+/* The Chinese pages use their regional faces so shared characters take the
+   Simplified or Traditional glyph forms instead of the Japanese ones. */
+html[lang='zh-CN'] {
+	font-family: 'Noto Sans', 'Noto Sans SC', 'Noto Serif CJK JP', 'Symbola', sans-serif;
+}
+
+html[lang='zh-TW'] {
+	font-family: 'Noto Sans', 'Noto Sans TC', 'Noto Serif CJK JP', 'Symbola', sans-serif;
 }
 
 body {
