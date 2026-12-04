@@ -279,12 +279,19 @@ test('the page contents panel starts closed on mobile and open on desktop', asyn
 	await expect(panel).toHaveCSS('width', '240px');
 });
 
-test('the page contents hide button sits at the panel left edge', async ({ page }) => {
+test('the page contents hide button sits at the panel right edge on mobile and left edge on desktop', async ({
+	page,
+}) => {
 	const panel = page.locator('#right_sidebar');
 	const showButton = page.locator('#show_right_sidebar');
 	const hideButton = page.locator('#toggle_right_sidebar');
 
-	for (const viewport of [MOBILE_VIEWPORT, DESKTOP_VIEWPORT]) {
+	const placements = [
+		{ viewport: MOBILE_VIEWPORT, edge: 'right' },
+		{ viewport: DESKTOP_VIEWPORT, edge: 'left' },
+	] as const;
+
+	for (const { viewport, edge } of placements) {
 		await page.setViewportSize(viewport);
 		await page.goto('/en/cmd/csv/align_center');
 		if (!(await panel.isVisible())) {
@@ -299,9 +306,16 @@ test('the page contents hide button sits at the panel left edge', async ({ page 
 		if (panelBox === null || hideBox === null) {
 			throw new Error('Expected the page contents panel and hide button bounding boxes');
 		}
-		// The hide button hugs the panel's left edge, inside its own padding.
-		expect(hideBox.x).toBeGreaterThanOrEqual(panelBox.x);
-		expect(hideBox.x - panelBox.x).toBeLessThanOrEqual(24);
+		// The full-width mobile panel keeps the icon at its right edge, under the
+		// show button; the desktop rail hugs its left edge instead.
+		if (edge === 'right') {
+			const rightGap = panelBox.x + panelBox.width - (hideBox.x + hideBox.width);
+			expect(rightGap).toBeGreaterThanOrEqual(0);
+			expect(rightGap).toBeLessThanOrEqual(24);
+		} else {
+			expect(hideBox.x).toBeGreaterThanOrEqual(panelBox.x);
+			expect(hideBox.x - panelBox.x).toBeLessThanOrEqual(24);
+		}
 
 		await hideButton.click();
 		const showBox = await showButton.boundingBox();
@@ -309,7 +323,7 @@ test('the page contents hide button sits at the panel left edge', async ({ page 
 			throw new Error('Expected the page contents show button bounding box');
 		}
 		// Hiding does not move the icon vertically, and the show button waits
-		// at the opposite edge, where the panel used to be.
+		// at the right edge, where the fixed icon lives on mobile.
 		expect(Math.abs(hideBox.y - showBox.y)).toBeLessThanOrEqual(1);
 		expect(showBox.x).toBeGreaterThan(panelBox.x + panelBox.width / 2);
 	}
