@@ -13,7 +13,7 @@ import { localSearchHref, webSearchHref } from '../lib/search-links';
 interface ResultData {
 	url: string;
 	excerpt: string;
-	meta: Record<string, string>;
+	meta: Partial<Record<string, string>>;
 }
 
 interface Result {
@@ -300,7 +300,7 @@ async function loadLocalData(pageLang: Lang): Promise<Lang[]> {
 	if (files === undefined) {
 		return [pageLang];
 	}
-	return wanted.filter((lang) => files[lang] !== undefined);
+	return wanted.filter((lang) => Object.hasOwn(files, lang));
 }
 
 function loadScript(src: string): Promise<void> {
@@ -324,7 +324,7 @@ function installFetchShim(): void {
 	fetchPatched = true;
 	const original = window.fetch.bind(window);
 	const origin = new URL(LOCAL_ORIGIN).origin;
-	const shim = async (input: RequestInfo | URL, init?: RequestInit): Promise<Response> => {
+	async function shim(input: RequestInfo | URL, init?: RequestInit): Promise<Response> {
 		let raw = '';
 		if (typeof input === 'string') {
 			raw = input;
@@ -346,7 +346,7 @@ function installFetchShim(): void {
 			return new Response(null, { status: 404 });
 		}
 		return new Response(decodeBase64(encoded));
-	};
+	}
 	window.fetch = Object.assign(shim, { preconnect: window.fetch.preconnect });
 }
 
@@ -366,21 +366,22 @@ function clearResults(): void {
 }
 
 async function renderResults(results: RankedResult[], query: string, total: number, requestId: number): Promise<void> {
-	if (page === null) {
+	const state = page;
+	if (state === null) {
 		return;
 	}
-	page.list.replaceChildren();
+	state.list.replaceChildren();
 	for (const entry of results) {
 		const data = await entry.result.data();
-		if (requestId !== currentRequest || page === null) {
+		if (requestId !== currentRequest) {
 			return;
 		}
-		page.list.appendChild(renderItem(page.lang, entry.lang, data));
+		state.list.appendChild(renderItem(state.lang, entry.lang, data));
 	}
-	if (requestId !== currentRequest || page === null) {
+	if (requestId !== currentRequest) {
 		return;
 	}
-	page.status.textContent = statusText(page.lang, query, total);
+	state.status.textContent = statusText(state.lang, query, total);
 }
 
 function renderItem(pageLang: Lang, resultLang: Lang, data: ResultData): HTMLElement {
