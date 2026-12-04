@@ -1,0 +1,468 @@
+import { copyFileSync, existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { parse } from 'node-html-parser';
+import { readVersion } from '../../src/i18n/substitutions';
+import type { ContentIndexItem } from '../../src/lib/content-index';
+import { HELP_ORIGIN, servedHref } from '../../src/lib/help-url';
+import { renderHelpPageFile } from '../../src/lib/markdown/render';
+import { buildChildren } from '../../src/lib/nav';
+import { getSiteDataSync, helpPageFilePath, type LanguageSite } from '../../src/lib/site';
+import { resolveToctreeTarget, type ToctreeEntry } from '../../src/lib/toctree';
+
+export interface PdfBookOptions {
+	lang: 'en';
+	limit: number | null;
+}
+
+export interface PdfBookPage {
+	docname: string;
+	title: string;
+	depth: number;
+	chapter: boolean;
+	anchor: string;
+}
+
+export interface BookStructure {
+	pages: PdfBookPage[];
+	chapters: PdfBookPage[];
+}
+
+/** Pages that never belong in the printed book. */
+const EXCLUDED_DOCNAMES = new Set(['index', 'about/thirdPartyLicenses']);
+
+/** Paths in `book.html` for the copied assets. */
+const IMAGE_PREFIX = 'images/';
+const STATIC_PREFIX = '_static/';
+
+/** The section id for a 1-based position in the book. */
+export function pageAnchor(position: number): string {
+	return `page-${String(position).padStart(4, '0')}`;
+}
+
+/**
+ * A top-level sidebar entry is a chapter unless another top-level page reaches
+ * it through a regular (non-leading) toctree. Leading-block entries are hoisted
+ * by `buildNav` and do not appear in `buildChildren`, so they stay chapters.
+ */
+export function deriveChapterDocnames(
+	topLevel: readonly (string | null)[],
+	childrenOf: (docname: string) => readonly (string | null)[],
+): string[] {
+	const regular = new Set<string>();
+	for (const docname of topLevel) {
+		if (docname === null) {
+			continue;
+		}
+		const stack: string[] = [];
+		for (const child of childrenOf(docname)) {
+			if (child !== null) {
+				stack.push(child);
+			}
+		}
+		while (stack.length > 0) {
+			const child = stack.pop() as string;
+			if (regular.has(child)) {
+				continue;
+			}
+			regular.add(child);
+			for (const grandchild of childrenOf(child)) {
+				if (grandchild !== null && !regular.has(grandchild)) {
+					stack.push(grandchild);
+				}
+			}
+		}
+	}
+	const chapters: string[] = [];
+	for (const docname of topLevel) {
+		if (docname !== null && !regular.has(docname)) {
+			chapters.push(docname);
+		}
+	}
+	return chapters;
+}
+
+/** The heading level of a page: 1 for a chapter, otherwise its toctree nesting. */
+export function pageDepth(parents: ReadonlyMap<string, string | null>, docname: string, chapter: boolean): number {
+	if (chapter) {
+		return 1;
+	}
+	let depth = 1;
+	let current = parents.get(docname) ?? null;
+	while (current !== null && current !== 'index') {
+		depth++;
+		current = parents.get(current) ?? null;
+	}
+	if (depth > 4) {
+		throw new Error(`Help page ${docname} is ${depth} levels deep; the PDF layout supports 1 to 4`);
+	}
+	return depth;
+}
+
+/**
+ * The page order the Sphinx LaTeX build used: toctree order, except that a
+ * toctree before the page's first heading is inlined before that page. The
+ * sidebar hoists such entries too, so the chapter order in the TOC matches
+ * the page order and the printed chapter numbers.
+ */
+export function buildBookOrder(site: LanguageSite): string[] {
+	const order: string[] = [];
+	const visited = new Set<string>();
+
+	function visitEntries(fromDocname: string, entries: readonly ToctreeEntry[]): void {
+		for (const entry of entries) {
+			if (!entry.external) {
+				visitPage(resolveToctreeTarget(fromDocname, entry.target));
+			}
+		}
+	}
+
+	function visitPage(docname: string): void {
+		if (visited.has(docname)) {
+			return;
+		}
+		visited.add(docname);
+		const page = site.pages.get(docname);
+		if (page !== undefined) {
+			for (const block of page.blocks) {
+				if (block.beforeFirstHeading) {
+					visitEntries(docname, block.entries);
+				}
+			}
+		}
+		order.push(docname);
+		if (page !== undefined) {
+			for (const block of page.blocks) {
+				if (!block.beforeFirstHeading) {
+					visitEntries(docname, block.entries);
+				}
+			}
+		}
+	}
+
+	visitPage('index');
+	return order;
+}
+
+/** Select the book's pages in toctree order, with chapters and depth. */
+export function buildBookStructure(options: PdfBookOptions): BookStructure {
+	const site = getSiteDataSync(options.lang);
+	const { index, nav, pages } = site;
+	const chapterDocnames = new Set(
+		deriveChapterDocnames(
+			nav.topLevel.map((node) => node.docname),
+			(docname) => buildChildren(options.lang, index, pages, docname).map((node) => node.docname),
+		),
+	);
+	const ordered = buildBookOrder(site).filter((docname) => !EXCLUDED_DOCNAMES.has(docname));
+	const selected = options.limit === null ? ordered : ordered.slice(0, options.limit);
+	const bookPages = selected.map((docname, position) => {
+		const chapter = chapterDocnames.has(docname);
+		return {
+			docname,
+			title: pageTitle(index, docname),
+			depth: pageDepth(nav.parents, docname, chapter),
+			chapter,
+			anchor: pageAnchor(position + 1),
+		};
+	});
+	const chapterPages: PdfBookPage[] = [];
+	for (const node of nav.topLevel) {
+		if (node.docname === null || !chapterDocnames.has(node.docname)) {
+			continue;
+		}
+		const page = bookPages.find((candidate) => candidate.docname === node.docname);
+		if (page !== undefined) {
+			chapterPages.push(page);
+		}
+	}
+	return { pages: bookPages, chapters: chapterPages };
+}
+
+function pageTitle(index: ReadonlyMap<string, ContentIndexItem>, docname: string): string {
+	const item = index.get(docname);
+	if (item === undefined) {
+		throw new Error(`Help page ${docname} is missing from the content index`);
+	}
+	return item.title;
+}
+
+export interface PageTarget {
+	anchor: string;
+	ids: ReadonlySet<string>;
+}
+
+export interface RewrittenPage {
+	html: string;
+	ids: Set<string>;
+	images: string[];
+	staticFiles: string[];
+}
+
+/**
+ * Make a rendered page safe to concatenate with every other page: prefix its
+ * ids, point in-page fragments at the prefixed ids, and make asset URLs
+ * relative to the book.
+ */
+export function rewritePageHtml(html: string, page: PdfBookPage): RewrittenPage {
+	const root = parse(html);
+	const prefix = `${page.anchor}-`;
+	const ids = new Set<string>();
+	for (const element of root.querySelectorAll('*')) {
+		const id = element.getAttribute('id');
+		if (id !== undefined && id !== '') {
+			element.setAttribute('id', `${prefix}${id}`);
+			ids.add(id);
+		}
+		if (element.tagName === 'A') {
+			const name = element.getAttribute('name');
+			if (name !== undefined && name !== '') {
+				element.removeAttribute('name');
+				if (element.getAttribute('id') === undefined) {
+					element.setAttribute('id', `${prefix}${name}`);
+					ids.add(name);
+				}
+			}
+		}
+	}
+	const images = new Set<string>();
+	const staticFiles = new Set<string>();
+	for (const element of root.querySelectorAll('*')) {
+		if (element.tagName === 'A') {
+			const href = element.getAttribute('href');
+			if (href !== undefined) {
+				const next = rewriteFragment(href, page.anchor, ids) ?? rewriteAssetUrl(href, staticFiles);
+				if (next !== null) {
+					element.setAttribute('href', next);
+				}
+			}
+		}
+		if (element.tagName === 'IMG') {
+			const src = element.getAttribute('src');
+			if (src !== undefined) {
+				const next = rewriteAssetUrl(src, staticFiles);
+				if (next !== null) {
+					element.setAttribute('src', next);
+					if (next.startsWith(IMAGE_PREFIX)) {
+						images.add(next.slice(IMAGE_PREFIX.length));
+					}
+				}
+			}
+		}
+	}
+	return { html: root.innerHTML, ids, images: [...images], staticFiles: [...staticFiles] };
+}
+
+function rewriteFragment(href: string, anchor: string, ids: ReadonlySet<string>): string | null {
+	if (!href.startsWith('#') || href.length === 1) {
+		return null;
+	}
+	const fragment = decodeFragment(href.slice(1));
+	if (ids.has(fragment)) {
+		return `#${anchor}-${fragment}`;
+	}
+	return `#${anchor}`;
+}
+
+/** Rewrite a served `_images` or `_static` URL to the book's local copy. */
+function rewriteAssetUrl(value: string, staticFiles: Set<string>): string | null {
+	if (value.startsWith('/en/_images/')) {
+		return `${IMAGE_PREFIX}${value.slice('/en/_images/'.length)}`;
+	}
+	if (value.startsWith('/en/_static/')) {
+		const file = value.slice('/en/_static/'.length);
+		staticFiles.add(file);
+		return `${STATIC_PREFIX}${file}`;
+	}
+	if (value.startsWith(STATIC_PREFIX)) {
+		staticFiles.add(value.slice(STATIC_PREFIX.length));
+		return value;
+	}
+	return null;
+}
+
+/**
+ * Point root-absolute Help links at the book's page anchors. Links to pages
+ * outside the book (dropped by `--limit` or not in the book at all) become
+ * absolute site URLs so they still work.
+ */
+export function rewriteCrossPageLinks(html: string, targets: ReadonlyMap<string, PageTarget>): string {
+	const root = parse(html);
+	for (const element of root.querySelectorAll('a')) {
+		const href = element.getAttribute('href');
+		if (href === undefined) {
+			continue;
+		}
+		const next = resolveBookLink(href, targets);
+		if (next !== null) {
+			element.setAttribute('href', next);
+		}
+	}
+	return root.innerHTML;
+}
+
+function resolveBookLink(href: string, targets: ReadonlyMap<string, PageTarget>): string | null {
+	if (!href.startsWith('/en/')) {
+		return null;
+	}
+	const hash = href.indexOf('#');
+	const fragment = hash >= 0 ? href.slice(hash + 1) : null;
+	const withoutHash = hash >= 0 ? href.slice(0, hash) : href;
+	const query = withoutHash.indexOf('?');
+	const path = query >= 0 ? withoutHash.slice(0, query) : withoutHash;
+	if (path === '/en/') {
+		return '#toc';
+	}
+	if (path === '/en/search' || path === '/en/genindex') {
+		return `${HELP_ORIGIN}${href}`;
+	}
+	const target = targets.get(path);
+	if (target === undefined) {
+		return `${HELP_ORIGIN}${href}`;
+	}
+	if (fragment === null || fragment === '') {
+		return `#${target.anchor}`;
+	}
+	const decoded = decodeFragment(fragment);
+	if (target.ids.has(decoded)) {
+		return `#${target.anchor}-${decoded}`;
+	}
+	return `#${target.anchor}`;
+}
+
+function decodeFragment(value: string): string {
+	try {
+		return decodeURIComponent(value);
+	} catch {
+		return value;
+	}
+}
+
+export interface RenderedBook {
+	html: string;
+	images: string[];
+	staticFiles: string[];
+}
+
+/** Render every page, rewrite its links, and assemble the print document. */
+export function renderBookHtml(structure: BookStructure): RenderedBook {
+	const pages: { page: PdfBookPage; rewritten: RewrittenPage }[] = [];
+	for (const page of structure.pages) {
+		pages.push({ page, rewritten: rewritePageHtml(renderPageBody(page), page) });
+	}
+	const targets = new Map<string, PageTarget>();
+	for (const item of pages) {
+		targets.set(servedHref('en', item.page.docname), { anchor: item.page.anchor, ids: item.rewritten.ids });
+	}
+	const images = new Set<string>();
+	const staticFiles = new Set<string>();
+	const sections: string[] = [];
+	for (const item of pages) {
+		for (const image of item.rewritten.images) {
+			images.add(image);
+		}
+		for (const file of item.rewritten.staticFiles) {
+			staticFiles.add(file);
+		}
+		const body = rewriteCrossPageLinks(item.rewritten.html, targets);
+		sections.push(
+			`<section class="page level-${item.page.depth}" id="${item.page.anchor}" data-docname="${escapeHtml(item.page.docname)}">\n${body}</section>`,
+		);
+	}
+	const version = readVersion();
+	const cover = [
+		'<section class="cover">',
+		'<p class="cover-title">EmEditor</p>',
+		'<p class="cover-publisher">Emurasoft</p>',
+		`<p class="cover-date">${formatCoverDate(new Date())}</p>`,
+		'</section>',
+	].join('\n');
+	const toc = [
+		'<section class="toc" id="toc">',
+		'<h1 class="toc-title">Contents</h1>',
+		'<ol class="toc-list">',
+		...structure.chapters.map(
+			(chapter, index) =>
+				`<li><span class="toc-ordinal">${index + 1}.</span> <a href="#${chapter.anchor}">${escapeHtml(chapter.title)}</a></li>`,
+		),
+		'</ol>',
+		'</section>',
+	].join('\n');
+	const html = [
+		'<!doctype html>',
+		'<html lang="en">',
+		'<head>',
+		'<meta charset="utf-8">',
+		'<title>EmEditor</title>',
+		'<meta name="author" content="Emurasoft">',
+		`<meta name="description" content="EmEditor Help ${escapeHtml(version)}">`,
+		'<meta name="generator" content="EmEditor Help PDF">',
+		'</head>',
+		'<body>',
+		cover,
+		toc,
+		'<main class="book">',
+		...sections,
+		'</main>',
+		'</body>',
+		'</html>',
+		'',
+	].join('\n');
+	return { html, images: [...images].toSorted(), staticFiles: [...staticFiles].toSorted() };
+}
+
+/** The cover date, formatted the way the current PDF shows it. */
+export function formatCoverDate(date: Date): string {
+	return new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'short', day: 'numeric' }).format(date);
+}
+
+function renderPageBody(page: PdfBookPage): string {
+	try {
+		return renderHelpPageFile(helpPageFilePath('en', page.docname)).html;
+	} catch (error) {
+		const message = error instanceof Error ? error.message : String(error);
+		throw new Error(`Failed to render ${page.docname}.md for the PDF: ${message}`, { cause: error });
+	}
+}
+
+export interface WrittenBook {
+	htmlPath: string;
+	imagesDirectory: string;
+	staticDirectory: string;
+}
+
+/**
+ * Write `book.html` and the images it references. Every `_images` file is
+ * copied, so a page that references an image only from raw HTML still finds it.
+ */
+export function writeBookHtml(structure: BookStructure, outputDirectory: string): WrittenBook {
+	const book = renderBookHtml(structure);
+	const imagesDirectory = join(outputDirectory, 'images');
+	const staticDirectory = join(outputDirectory, '_static');
+	mkdirSync(imagesDirectory, { recursive: true });
+	const sourceRoot = resolve(import.meta.dir, '..', '..');
+	const imageSource = join(sourceRoot, 'public', 'en', '_images');
+	if (existsSync(imageSource)) {
+		for (const item of readdirSync(imageSource, { withFileTypes: true })) {
+			if (item.isFile()) {
+				copyFileSync(join(imageSource, item.name), join(imagesDirectory, item.name));
+			}
+		}
+	}
+	const staticSource = join(sourceRoot, 'public', 'en', '_static');
+	for (const file of book.staticFiles) {
+		const source = join(staticSource, file);
+		if (!existsSync(source)) {
+			continue;
+		}
+		const destination = join(staticDirectory, file);
+		mkdirSync(dirname(destination), { recursive: true });
+		copyFileSync(source, destination);
+	}
+	const htmlPath = join(outputDirectory, 'book.html');
+	writeFileSync(htmlPath, book.html, 'utf8');
+	return { htmlPath, imagesDirectory, staticDirectory };
+}
+
+function escapeHtml(value: string): string {
+	return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+}
