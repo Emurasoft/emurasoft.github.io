@@ -85,7 +85,7 @@
 
 	.page_toc a,
 	.sphinxsidebar a {
-		@apply box-border px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link;
+		@apply px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link;
 	}
 
 	.page_toc a {
@@ -102,7 +102,7 @@
 	}
 
 	.footer {
-		@apply box-border pb-[3.125rem] pt-8 text-center text-[0.7rem] uppercase text-ink-faint;
+		@apply pb-[3.125rem] pt-8 text-center text-[0.7rem] uppercase text-ink-faint;
 	}
 
 	.skip-link {
@@ -135,12 +135,12 @@
 	}
 
 	.page-contents {
-		@apply fixed inset-y-0 right-0 z-50 h-full w-sidebar box-border overflow-y-auto border-l border-line bg-surface pb-4 pl-4 pr-0 pt-navbar;
+		@apply fixed inset-y-0 right-0 z-50 h-full w-sidebar overflow-y-auto border-l border-line bg-surface pb-4 pl-4 pr-0 pt-navbar;
 		@apply max-site:static max-site:mt-navbar max-site:h-auto max-site:max-h-[70svh] max-site:w-full max-site:border-l-0 max-site:border-b max-site:pt-0 max-site:z-auto max-site:hidden;
 	}
 
 	.search-field {
-		@apply mr-[0.2rem] block grow box-border rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
+		@apply mr-[0.2rem] block grow rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
 	}
 
 	.body :where(h1, h2, h3, h4, h5, h6, b, strong) {
@@ -221,7 +221,7 @@
 	}
 
 	.body :where(th, td) {
-		@apply box-border border border-line p-2 px-4;
+		@apply border border-line p-2 px-4;
 	}
 
 	.body :where(th) {
@@ -237,7 +237,7 @@
 	}
 
 	.body :where(pre) {
-		@apply box-border relative mb-8 w-full overflow-auto rounded-md border border-line bg-code p-6 font-mono text-xs leading-loose normal-case;
+		@apply relative mb-8 w-full overflow-auto rounded-md border border-line bg-code p-6 font-mono text-xs leading-loose normal-case;
 	}
 
 	/* Shiki writes light-dark() colors inline; the scheme picks the theme. */
