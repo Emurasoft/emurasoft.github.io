@@ -44,7 +44,7 @@ describe('normalizeTitleSeparator', () => {
 
 describe('DELIBERATE_EXCLUSIONS', () => {
 	test('records the differences the baseline README declares deliberate', () => {
-		expect(DELIBERATE_EXCLUSIONS).toHaveLength(5);
+		expect(DELIBERATE_EXCLUSIONS).toHaveLength(6);
 	});
 
 	test('excludes only the named fields', () => {
@@ -55,6 +55,8 @@ describe('DELIBERATE_EXCLUSIONS', () => {
 		expect(isExcluded('root page', 'canonical')).toBe(false);
 		expect(isExcluded('sitemap', 'alternates')).toBe(true);
 		expect(isExcluded('sitemap', 'existingAlternates')).toBe(false);
+		expect(isExcluded('genindex page', 'noindex')).toBe(true);
+		expect(isExcluded('genindex page', 'title')).toBe(false);
 		expect(isExcluded('redirect', 'targetRaw')).toBe(true);
 		expect(isExcluded('redirect', 'target')).toBe(false);
 		expect(isExcluded('home page', 'images')).toBe(true);

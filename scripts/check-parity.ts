@@ -9,6 +9,7 @@ import { loadBaseline, type BaselineData } from './parity/baseline';
 import {
 	compareField,
 	formatProblem,
+	isExcluded,
 	normalizeFooterText,
 	normalizeTitleSeparator,
 	resolveHeadingIds,
@@ -238,6 +239,9 @@ const checkGenerated = async (rootDir: string, lang: Lang, data: BaselineData): 
 	const actual = extractGenerated(search, genindex);
 	for (const name of ['search', 'genindex'] as const) {
 		for (const field of GENERATED_FIELDS) {
+			if (isExcluded(`${name} page`, field)) {
+				continue;
+			}
 			if (field === 'title') {
 				compareField(
 					problems,
