@@ -6,8 +6,7 @@ Changes properties for all configurations.
 
 ## Description
 
-Displays the **[Configuration \**
-**Properties](../../dlg/properties/index)** dialog box for all configurations.
+Displays the **[Configuration Properties](../../dlg/properties/index)** dialog box for all configurations.
 
 ## How to Run
 
