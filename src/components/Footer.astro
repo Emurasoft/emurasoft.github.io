@@ -1,18 +1,13 @@
 ---
-import { copyrightText, footerText } from '../lib/footer';
+import { copyrightText } from '../lib/footer';
 import type { Lang } from '../lib/langs';
 
 interface Props {
 	lang: Lang;
-	docname: string;
-	showLastUpdated?: boolean;
 }
 
-const { lang, docname, showLastUpdated = true } = Astro.props;
-let footer = copyrightText(lang);
-if (showLastUpdated) {
-	footer = await footerText(lang, docname);
-}
+const { lang } = Astro.props;
+const footer = copyrightText(lang);
 ---
 
 <div
