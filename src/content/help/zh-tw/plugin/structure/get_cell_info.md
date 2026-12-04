@@ -16,7 +16,7 @@ typedef struct _GET_CELL_INFO {
 
 _cch_
 
-指定要復制到緩沖區的字元的最大數目 ( [Editor\_GetCell](../macro/editor_getcell) 的 szString 參數或 lParam of [EE\_GET\_CELL](../message/ee_get_cell) 消息的 1Param 包括空字元)。 如果指定的值為零，那么通過 Editor\_GetCell 巨集或 EE\_GET\_CELL 消息所返回的值是一個緩沖區能接收文字的必需的大小，以字元為單位。然而，如果 iColumn 欄位上的值是 -1，這個值會被忽略。
+指定要復制到緩沖區的字元的最大數目 ( [Editor\_GetCell](../macro/editor_getcell) 的 szString 參數或 lParam of [EE\_GET\_CELL](../message/ee_get_cell) 消息的 1Param 包括空字元)。 如果指定的值為零，那么通過 Editor\_GetCell 巨集或 EE\_GET\_CELL 消息所返回的值是一個緩沖區能接收文字的必需的大小，以字元為單位。然而，如果 iColumn 欄位上的值是 -1，這個值會被忽略。
 
 _標志_
 

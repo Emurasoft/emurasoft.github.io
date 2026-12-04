@@ -111,25 +111,25 @@ Shift を押しながら A を押して、そのあと Shift を押さないで 
 ### \[JavaScript\]
 
 ```javascript
-shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  // スクリーン座標 (10,20) で、マウスの左ボタンｎをクリックします。
-shell.SendKeys( "{MOVETO, 30 , 40}" );      // マウスをスクリーン座標 (30,40) に移動します。
-shell.SendKeys( "abc~" );                   // "abc" と入力して Enter を押します。
-shell.SendKeys( "%fo" );                    // Alt を押しながら F を押し、その後 Alt を押さないで O を押します 。
-shell.SendKeys( "{~}~" );                   // "~" と入力して Enter を押します。
-shell.SendKeys( "{VK25}" );                 // 漢字キーを押します (VK\KANJI = 25)。
-shell.SendKeys( "{VK65 DOWN}" );            // A キーを押し続けます (A キー = 65)。
+shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  // スクリーン座標 (10,20) で、マウスの左ボタンｎをクリックします。
+shell.SendKeys( "{MOVETO, 30 , 40}" );      // マウスをスクリーン座標 (30,40) に移動します。
+shell.SendKeys( "abc~" );                   // "abc" と入力して Enter を押します。
+shell.SendKeys( "%fo" );                    // Alt を押しながら F を押し、その後 Alt を押さないで O を押します 。
+shell.SendKeys( "{~}~" );                   // "~" と入力して Enter を押します。
+shell.SendKeys( "{VK25}" );                 // 漢字キーを押します (VK\KANJI = 25)。
+shell.SendKeys( "{VK65 DOWN}" );            // A キーを押し続けます (A キー = 65)。
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.SendKeys "{CLICK LEFT, 10 , 20}"      // スクリーン座標 (10,20) で、マウスの左ボタンｎをクリックします。
-shell.SendKeys "{MOVETO, 30 , 40}"          // マウスをスクリーン座標 (30,40) に移動します。
-shell.SendKeys "abc~"                       // "abc" と入力して Enter を押します。
-shell.SendKeys "%fo"                        // Alt を押しながら F を押し、その後 Alt を押さないで O を押します 。
-shell.SendKeys "{~}~"                       // "~" と入力して Enter を押します。
-shell.SendKeys "{VK25}"                     // 漢字キーを押します (VK\KANJI = 25)。
-shell.SendKeys "{VK65 DOWN}"                // A キーを押し続けます (A キー = 65)。
+shell.SendKeys "{CLICK LEFT, 10 , 20}"      // スクリーン座標 (10,20) で、マウスの左ボタンｎをクリックします。
+shell.SendKeys "{MOVETO, 30 , 40}"          // マウスをスクリーン座標 (30,40) に移動します。
+shell.SendKeys "abc~"                       // "abc" と入力して Enter を押します。
+shell.SendKeys "%fo"                        // Alt を押しながら F を押し、その後 Alt を押さないで O を押します 。
+shell.SendKeys "{~}~"                       // "~" と入力して Enter を押します。
+shell.SendKeys "{VK25}"                     // 漢字キーを押します (VK\KANJI = 25)。
+shell.SendKeys "{VK65 DOWN}"                // A キーを押し続けます (A キー = 65)。
 ```
 
 ## バージョン

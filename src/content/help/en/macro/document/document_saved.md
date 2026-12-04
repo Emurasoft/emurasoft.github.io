@@ -22,8 +22,8 @@ document.Saved = bSaved
 ### \[JavaScript\]
 
 ```javascript
-if( document.Saved )  alert( "The document is not changed." );
-else  alert( "The document is changed." );
+if( document.Saved )  alert( "The document is not changed." );
+else  alert( "The document is changed." );
 ```
 
 ### \[VBScript\]

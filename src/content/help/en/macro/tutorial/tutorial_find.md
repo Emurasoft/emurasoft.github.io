@@ -12,7 +12,7 @@ document.selection.CharLeft( false, 12 );
 document.selection.DeleteLeft( 15 );
 document.selection.CharRight( true, 9 );
 document.selection.ChangeCase( eeCaseUpperCase );
-if( document.selection.Find( "Em", eeFindPrevious ) )  alert( "Found!");
+if( document.selection.Find( "Em", eeFindPrevious ) )  alert( "Found!");
 ```
 
 ### \[VBScript\]
@@ -56,14 +56,14 @@ The following code will do it:
 ### \[JavaScript\]
 
 ```javascript
-if( !document.selection.Find( "xx", eeFindPrevious ) )  throw new
+if( !document.selection.Find( "xx", eeFindPrevious ) )  throw new
 Error("Cannot find xx");
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise
+If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise
 vbObjectError + 1, "Find Error", "Cannot find xx"
 ```
 Also, if you use [FindRepeat Method](../selection/selection_findrepeat),

@@ -32,11 +32,11 @@ EEID_FILE_RELOAD_DEFINED から EEID_FILE_RELOAD_DEFINED + 255 まで (6656 か�
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(6656 + i);  // i は 0 から 255 までの整数
+editor.ExecuteCommandByID(6656 + i);  // i は 0 から 255 までの整数
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 6656 + i  ' i は 0 から 255 までの整数
+editor.ExecuteCommandByID 6656 + i  ' i は 0 から 255 までの整数
 ```

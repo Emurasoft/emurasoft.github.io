@@ -16,7 +16,7 @@ _hwnd_
 
 _pLoadFileInfo_
 
-指针指向一个 [LOAD\_FILE\_INFO](../structure/load_file_info) 结构。如果该参数为空 (NULL)，Editor\_LoadFileA 会通过属性中预设的方式打开一个文件。
+指针指向一个 [LOAD\_FILE\_INFO](../structure/load_file_info) 结构。如果该参数为空 (NULL)，Editor\_LoadFileA 会通过属性中预设的方式打开一个文件。
 
 _szFileName_
 

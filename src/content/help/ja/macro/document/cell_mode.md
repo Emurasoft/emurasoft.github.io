@@ -21,8 +21,8 @@ document.CellMode = b
 ### \[JavaScript\]
 
 ```javascript
-if( document.CellMode )  alert( "セル選択モードです" );
-else  alert( "セル選択モードではありません" );
+if( document.CellMode )  alert( "セル選択モードです" );
+else  alert( "セル選択モードではありません" );
 ```
 
 ### \[VBScript\]

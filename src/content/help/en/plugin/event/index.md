@@ -5,7 +5,7 @@
 | EVENT\_CARET\_MOVED | The cursor position has been moved. |
 | EVENT\_CHANGE | The text has been altered. |
 | EVENT\_CHAR | A character has been inserted. The LOWORD (lParam) represents the inserted Unicode character code. |
-| EVENT\_CLOSE | Called immediately before closing EmEditor or the plug-in may be freed. A plug-in should release the resource and make the DLL file available to be removed. The first parameter hwnd of the [OnEvents function](../exports/index) will be NULL. This event does not mean that the plug-in will actually be freed. |
+| EVENT\_CLOSE | Called immediately before closing EmEditor or the plug-in may be freed. A plug-in should release the resource and make the DLL file available to be removed. The first parameter hwnd of the [OnEvents function](../exports/index) will be NULL. This event does not mean that the plug-in will actually be freed. |
 | EVENT\_CLOSE\_FRAME | Called when an EmEditor frame window is being closed. (Supported in EmEditor Version 5.00 or later) |
 | EVENT\_CONFIG\_CHANGED | The property of the current configuration has been changed. |
 | EVENT\_CREATE | Called immediately after starting EmEditor or the plug-in has been loaded. LOWORD(lParam) represents the command ID of the plug-in itself. |

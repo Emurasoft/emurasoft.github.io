@@ -12,7 +12,7 @@ Synchronize Cursor Positions between two documents being compared.
 
 - Default Menu: **Compare** \> **Synchronize Cursor Positions**
 - [All Commands](../tools/all_commands): **Compare** \> **Synchronize Cursor Positions**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

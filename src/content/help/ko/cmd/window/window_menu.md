@@ -28,13 +28,13 @@ From EEID_WINDOW_MENU through EEID_WINDOW_MENU + 255 (from 5376 through 5376 + 2
 ## \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(5376 + i);  // i is an integer from 0
+editor.ExecuteCommandByID(5376 + i);  // i is an integer from 0
 through 255
 ```
 
 ## \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 5376 + i   ' i is an integer from 0
+editor.ExecuteCommandByID 5376 + i   ' i is an integer from 0
 through 255
 ```

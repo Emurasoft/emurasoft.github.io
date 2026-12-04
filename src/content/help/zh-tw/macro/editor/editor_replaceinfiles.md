@@ -54,11 +54,11 @@ _nEncoding_
 
 _strFilesToIgnore_
 
-如果 _nFlags_ 包括 eeFindReplaceIgnoreFiles，指定要忽略的檔案或資料夾名稱。它能包括通配符，例如 \* 和 ?。要指定多個檔案，用分號 (;) 來隔開檔案。
+如果 _nFlags_ 包括 eeFindReplaceIgnoreFiles，指定要忽略的檔案或資料夾名稱。它能包括通配符，例如 \* 和 ?。要指定多個檔案，用分號 (;) 來隔開檔案。
 
 _strBackupPath_
 
-指定備份資料夾如果 _nFlags_ 指定 eeReplaceBackup。
+指定備份資料夾如果 _nFlags_ 指定 eeReplaceBackup。
 
 _nExFlags_
 
@@ -82,7 +82,7 @@ _nLimit_
 
 ## 備註
 
-這個動作不能被復原除非 _nFlags_ 指定 eeReplaceKeepOpen。建議您把 eeReplaceBackup 指定為 _nFlags_ 並儲存備份。如果相同的檔案名稱存在在備份資料夾中，那么新的備份會覆寫舊的檔案。
+這個動作不能被復原除非 _nFlags_ 指定 eeReplaceKeepOpen。建議您把 eeReplaceBackup 指定為 _nFlags_ 並儲存備份。如果相同的檔案名稱存在在備份資料夾中，那么新的備份會覆寫舊的檔案。
 
 ## 版本
 

@@ -12,7 +12,7 @@ Ignores cases when comparing documents (makes comparison non-case-sensitive).
 
 - Default Menu: **Compare** \> **Ignore Case**
 - [All Commands](../tools/all_commands): **Compare** \> **Ignore Case**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

@@ -5,13 +5,13 @@ Searches the specified string for the regular expression and returns a [**Matche
 ### \[JavaScript\]
 
 ```javascript
-match  = reg.Find( strText );
+match  = reg.Find( strText );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-match  = reg.Find( strText )
+match  = reg.Find( strText )
 ```
 
 ## Parameters

@@ -1,6 +1,6 @@
 # Jump dialog box
 
-This dialog box appears when the [**Jump** command](../../cmd/edit/jump) is selected. You can specify a line number to which you would like to
+This dialog box appears when the [**Jump** command](../../cmd/edit/jump) is selected. You can specify a line number to which you would like to
 jump.
 
 ## Line text box

@@ -128,7 +128,7 @@ Select the encoding. If you select **Configured Encoding**, the encoding associa
 ## Detect all checkbox
 
 Statistically detects code page from all available code pages. The detection can make
-mistakes especially when the file is very small. This option does not include HTML/XML charset detection.
+mistakes especially when the file is very small. This option does not include HTML/XML charset detection.
 
 ## Detect HTML/XML charset checkbox
 

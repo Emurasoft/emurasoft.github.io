@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-b  = reg.Test( strText );
+b  = reg.Test( strText );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b  = reg.Test( strText )
+b  = reg.Test( strText )
 ```
 
 ## 参数

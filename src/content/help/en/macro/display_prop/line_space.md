@@ -1,6 +1,6 @@
 # LineSpace Property (DisplayProp Object)
 
-Corresponds to the **Line**
+Corresponds to the **Line**
 **Space** text box in the
 [**Display** page](../../dlg/properties/display/index) of Configuration Properties.
 

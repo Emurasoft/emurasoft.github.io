@@ -1,4 +1,4 @@
-# To Open Japanese JIS or  EUC Coded Files
+# To Open Japanese JIS or  EUC Coded Files
 
 1. Click ![Properties for Current Configuration](../../images/properties.webp)
 to display the File page.

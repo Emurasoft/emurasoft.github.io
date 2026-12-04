@@ -5,13 +5,13 @@ Tests the regular expression is successfully matched against the specified strin
 ### \[JavaScript\]
 
 ```javascript
-b  = reg.Test( strText );
+b  = reg.Test( strText );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b  = reg.Test( strText )
+b  = reg.Test( strText )
 ```
 
 ## Parameters

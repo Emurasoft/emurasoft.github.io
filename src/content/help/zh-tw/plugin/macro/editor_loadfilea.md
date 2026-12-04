@@ -16,7 +16,7 @@ _hwnd_
 
 _pLoadFileInfo_
 
-指標至一個 [LOAD\_FILE\_INFO](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileA 會通過屬性中預設的方式打開一個檔案。
+指標至一個 [LOAD\_FILE\_INFO](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileA 會通過屬性中預設的方式打開一個檔案。
 
 _szFileName_
 

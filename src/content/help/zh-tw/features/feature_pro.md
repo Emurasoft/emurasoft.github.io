@@ -91,7 +91,7 @@
 - 添加了一個快捷鍵來顯示 **系統匣圖示** 菜單。在預設情況下，它是 ALT + CTRL + N。您也可以在 [**自訂系統匣圖示** 對話方塊](../dlg/tray/index) 中的 **模擬鼠標左鍵的快捷鍵** 文本框中自訂快捷方式。
 - 添加了一個快捷鍵來啟動一個焦點在編輯框中的 EmEditor 窗口。原先的編輯框會充滿 EmEditor 內容當 EmEditor 窗口關閉時。這個快捷鍵的預設設定是 ALT + CTRL + X。您也可以在 [**自訂系統匣圖示** 對話方塊](../dlg/tray/index) 中的 **使用 EmEditor 抓取文本的快捷鍵** 文本框中自訂快捷方式。
 - 當保存一個檔案時，提示消息 "該文檔含有 Unicode 格式的字符 ... 是否繼續？" 會出現，按 **「取消」** 按鈕跳至不能被轉換為要保存的編碼的字符，并且高亮 Unicode 字符。
-- 添加了新的開關 /bk, /eh, /fu, /fn, /ko, /mf, /rc, /rd, /ri,  還有 /rw 到 [命令行選項](../howto/file/file_commandline) 中。
+- 添加了新的開關 /bk, /eh, /fu, /fn, /ko, /mf, /rc, /rd, /ri,  還有 /rw 到 [命令行選項](../howto/file/file_commandline) 中。
 - 替換表達式包括小寫/大小以及半角/全角轉換。
 - EmEditor Professional 為 Pentium 4 CPU 提供最優化的版本(您仍然可以在別的處理器上運行EmEditor Professional )。
 - 敬請期待更多功能被添加到 EmEditor Professional 中。

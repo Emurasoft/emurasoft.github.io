@@ -7,7 +7,7 @@ Saves the current file using a specified encoding (multiple items).
 ## Description
 
 This command consists of multiple menu items, from which you can select predefined
-encodings. If the document is titled, this command saves the current file using the specified encoding. If  the document is untitled, the **Save As** dialog box appears, which allows you to enter a file name to save the file as.
+encodings. If the document is titled, this command saves the current file using the specified encoding. If  the document is untitled, the **Save As** dialog box appears, which allows you to enter a file name to save the file as.
 
 ## How to Run
 
@@ -28,13 +28,13 @@ through 7680 + 255)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(7680 + i);  // i is an integer from 0
+editor.ExecuteCommandByID(7680 + i);  // i is an integer from 0
 through 255
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 7680  + i  ' i is an integer from 0
+editor.ExecuteCommandByID 7680  + i  ' i is an integer from 0
 through 255
 ```

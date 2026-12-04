@@ -13,7 +13,7 @@ file will not be created until you select the [**Save** command](file_save) or t
 By default, this command uses the Text configuration. You can change the
 default configuration at the
 [**Define Configurations** dialog box](../../dlg/configurations/index). By default, the Text
-configuration uses the [system default encoding](../../glossary/index), CR+LF  (Windows) as the newline characters,
+configuration uses the [system default encoding](../../glossary/index), CR+LF  (Windows) as the newline characters,
 usually Western European as the font category on the English version of
 Windows, and does not use a template. You can change the default settings in
 the [**New File** **Details** dialog box](../../dlg/properties/file/new_details/index), which can be accessed by clicking the

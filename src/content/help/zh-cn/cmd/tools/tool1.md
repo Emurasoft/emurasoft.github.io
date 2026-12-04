@@ -27,11 +27,11 @@ From EEID_TOOL1 through EEID_TOOL1 + 255 （从 8192 到 8192 + 255）
 ## \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(8192+i);  // i 是从 0 到 255 的整数
+editor.ExecuteCommandByID(8192+i);  // i 是从 0 到 255 的整数
 ```
 
 ## \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 8192+i  ' i 是从 0 到 255 的整数
+editor.ExecuteCommandByID 8192+i  ' i 是从 0 到 255 的整数
 ```

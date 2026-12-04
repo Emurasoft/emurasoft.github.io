@@ -9,8 +9,8 @@ point.
 
 Alternatively, you can use the following shortcut keys.
 
-- **CTRL+ RIGHT** Move one word to the right.
-- **CTRL+ LEFT** Move one word to the left.
+- **CTRL+ RIGHT** Move one word to the right.
+- **CTRL+ LEFT** Move one word to the left.
 - **HOME** Move to the start of the current line.
 - **ALT+ HOME** Move to the start of the current logical line.
 - **END** Move to the end of the current line.

@@ -13,7 +13,7 @@
 ## 実行方法
 
 - 既定のメニュー: なし
-- [すべてのコマンド](../../glossary/allcommands): \[表示\] \- \[フォント\]  \- \[最近使ったフォント\] \- (最近使ったフォント)
+- [すべてのコマンド](../../glossary/allcommands): \[表示\] \- \[フォント\]  \- \[最近使ったフォント\] \- (最近使ったフォント)
 - ツール バー: ![フォントの一覧](../../images/fontpopup.webp) (右端の矢印部分) \-
 (最近使ったフォント)
 - ステータス バー: なし
@@ -36,5 +36,5 @@ editor.ExecuteCommandByID(4736 + i); // i は 0 から 63 までの整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 4736 + i   ' i は 0 から 63 までの整数
+editor.ExecuteCommandByID 4736 + i   ' i は 0 から 63 までの整数
 ```

@@ -14,7 +14,7 @@ Documents in Fast View mode can also be displayed.
 
 - Default Menu: **Compare** \> **Split View**
 - [All Commands](../tools/all_commands): **Compare** \> **Split View**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

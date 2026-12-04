@@ -43,7 +43,7 @@ _nCmd_
 | EI\_GET\_NEXT\_BOOKMARK | 查找下一个书签位置。 | (int)yLine<br> 指定一个要搜索的起始逻辑行位置。-1 会从文档开始处搜索。 | (int)yLine<br> 返回被搜索的逻辑行。-1 会被返回如果没有被查找到任何匹配结果的话。 |
 | EI\_GET\_HILITE\_FIND | 检索被搜索的字符串是否被高亮。 | 不使用。 | (BOOL)bShowFindHilite |
 | EI\_SET\_HILITE\_FIND | 设置被搜索的字符串是否被高亮。 | (BOOL)bShowFindHilite | 不使用。 |
-| EI\_GET\_APP\_VERSIONA | 检索版本名称为一个 ANSI　字符串。 | (LPSTR)szVersionName<br> 指定一个指针指向一个缓冲区来检索版本字符串。缓存区必须是 MAX\_PATH 字符长度包括终止空字符。 | 不使用。 |
+| EI\_GET\_APP\_VERSIONA | 检索版本名称为一个 ANSI 字符串。 | (LPSTR)szVersionName<br> 指定一个指针指向一个缓冲区来检索版本字符串。缓存区必须是 MAX\_PATH 字符长度包括终止空字符。 | 不使用。 |
 | EI\_GET\_APP\_VERSIONW | 检索版本名称为一个 Unicode 字符串。 | (LPWSTR)szVersionName<br> 指定一个指针指向一个缓冲区来检索版本字符串。缓存区必须是 MAX\_PATH 字符长度，包括终止空字符。 | 不使用。 |
 | EI\_GET\_READ\_ONLY | 检索文档是否为只读模式。 | 不使用。 | (BOOL)bReadOnly |
 | EI\_IS\_WINDOW\_COMBINED | 检索窗口是否被合并。 | 不使用。 | (BOOL)bCombined |

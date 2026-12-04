@@ -19,13 +19,13 @@ _id_
 ### \[JavaScript\]
 ```javascript
 #status = 3979
-editor.ExecuteCommandByID(3979);   // 3979 = EEID_AUTO_COPY
+editor.ExecuteCommandByID(3979);   // 3979 = EEID_AUTO_COPY
 ```
 
 ### \[VBScript\]
 ```vbscript
 #status = 3979
-editor.ExecuteCommandByID 3979   ' 3979 = EEID_AUTO_COPY
+editor.ExecuteCommandByID 3979   ' 3979 = EEID_AUTO_COPY
 ```
 
 ## バージョン

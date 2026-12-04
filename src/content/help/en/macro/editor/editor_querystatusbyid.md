@@ -12,7 +12,7 @@ nStatus = editor.QueryStatusByID( nID );
 ### \[VBScript\]
 
 ```vbscript
-nStatus = editor.QueryStatusByID( nID )
+nStatus = editor.QueryStatusByID( nID )
 ```
 
 ## Parameters

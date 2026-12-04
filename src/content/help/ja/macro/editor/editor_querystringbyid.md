@@ -11,7 +11,7 @@ str = editor.QueryStringByID( nID );
 ### \[VBScript\]
 
 ```vbscript
-str = editor.QueryStringByID( nID )
+str = editor.QueryStringByID( nID )
 ```
 
 ## パラメーター

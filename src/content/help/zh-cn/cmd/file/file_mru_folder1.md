@@ -30,11 +30,11 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(4992 + i);  // i 是一个从 0 到 63 的整数
+editor.ExecuteCommandByID(4992 + i);  // i 是一个从 0 到 63 的整数
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 4992 + i   ' i 是一个从 0 到 63 的整数
+editor.ExecuteCommandByID 4992 + i   ' i 是一个从 0 到 63 的整数
 ```

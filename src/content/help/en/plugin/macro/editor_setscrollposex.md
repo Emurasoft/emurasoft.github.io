@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 _pptPos_
 
-Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the scroll bar positions. The
+Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the scroll bar positions. The
 cursor position will not be changed.
 
 _bCanMoveCursor_

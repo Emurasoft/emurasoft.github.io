@@ -40,8 +40,8 @@ _strSepCount_
 以下示例将固定宽度的列转换为逗号分隔的 CSV 格式。原始的固定列宽格式为：
 
 ```
-Madrid Spain   100
-Paris  France  101
+Madrid Spain   100
+Paris  France  101
 ```
 
 目标 CSV 文档会变为：

@@ -87,7 +87,7 @@
 | [Editor\_Info](editor_info) | 檢索或設置用於 EmEditor 的信息參數之一的值。 |
 | [Editor\_InsertA](editor_inserta) | 把一個 ANSI 字串插入到目前的游標位置處。 |
 | [Editor\_InsertClip](editor_insertclip) | 在剪貼簿記錄上的指定位置處插入文字。 |
-| [Editor\_InsertFileA](editor_insertfilea) | 在游標處插入指定檔案內容　(ANSI)。 |
+| [Editor\_InsertFileA](editor_insertfilea) | 在游標處插入指定檔案內容 (ANSI)。 |
 | [Editor\_InsertFileW](editor_insertfilew) | 在游標處插入指定檔案內容 (Unicode)。 |
 | [Editor\_InsertStringA](editor_insertstringa) | 把一個 ANSI 字串插入到目前的游標位置處。取決于目前的屬性，這可能會覆寫已存在的字串。 |
 | [Editor\_InsertStringW](editor_insertstringw) | 把一個 Unicode 字串插入到目前的游標位置處。取決于目前的屬性，這可能會覆寫已存在的字串。 |
@@ -99,8 +99,8 @@
 | [Editor\_LineIndex](editor_lineindex) | 檢索在 EmEditor 中一個指定行的第一個字元的字元索引。 |
 | [Editor\_LoadConfigA](editor_loadconfiga) | 重新載入由一個 ANSI 字串指定名稱的組態。 |
 | [Editor\_LoadConfigW](editor_loadconfigw) | 重新載入由一個 Unicode 字串指定名稱的組態。 |
-| [Editor\_LoadFileA](editor_loadfilea) | 把一個指定檔案載入到 EmEditor 中　(ANSI)。 |
-| [Editor\_LoadFileW](editor_loadfilew) | 把一個指定檔案載入到 EmEditor 中　(Unicode)。 |
+| [Editor\_LoadFileA](editor_loadfilea) | 把一個指定檔案載入到 EmEditor 中 (ANSI)。 |
+| [Editor\_LoadFileW](editor_loadfilew) | 把一個指定檔案載入到 EmEditor 中 (Unicode)。 |
 | [Editor\_LogicalToSerial](editor_logicaltoserial) | 把邏輯坐標轉換為序列位置。 |
 | [Editor\_LogicalToView](editor_logicaltoview) | 把邏輯坐標轉換為顯示坐標。 |
 | [Editor\_ManageDuplicates](editor_manageduplicates) | 刪除或把重複行設為書籤。 |

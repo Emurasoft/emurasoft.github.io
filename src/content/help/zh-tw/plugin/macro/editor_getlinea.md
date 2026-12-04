@@ -22,4 +22,4 @@ _szString_
 
 ## 返回值
 
-如果 _pGetLineInfo->cch_  為零，必須要有以位元為單位的返回值來表示接收文字的緩沖區。如果 _pGetLineInfo->cch_ 非零，不使用返回值。
+如果 _pGetLineInfo->cch_  為零，必須要有以位元為單位的返回值來表示接收文字的緩沖區。如果 _pGetLineInfo->cch_ 非零，不使用返回值。

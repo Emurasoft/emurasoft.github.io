@@ -144,7 +144,7 @@ Enables [fuzzy matching options](../fuzzy_options/index). If **Fuzzy matching** 
 
 ## Backup folder text box
 
-If the **Save backups** checkbox is checked, it will specify the file to copy the original.
+If the **Save backups** checkbox is checked, it will specify the file to copy the original.
 
 ## Encoding drop-down list box
 
@@ -153,7 +153,7 @@ Select the encoding. If you select **Configured Encoding**, the encoding associa
 ## Detect all checkbox
 
 Statistically detects code page from all available code pages. The detection can make
-mistakes especially when the file is very small. This option does not include HTML/XML charset detection.
+mistakes especially when the file is very small. This option does not include HTML/XML charset detection.
 
 ## Detect HTML/XML charset checkbox
 

@@ -74,7 +74,7 @@ _flags_
 
 ## 时间格式示例 {#time-format-example}
 
-例如，如果匹配的日期/时间是   "2022-03-31 21:30":（示例的语言环境是英语（美国））<table><tbody><tr><th>替换表达式</th><th>结果</th></tr><tr><td>\DM/d/yyyy</td><td>3/31/2022</td></tr><tr><td>\DMMMM,d,yyyy</td><td>March31,2022</td></tr><tr><td>\D'month='M'day='d\THH:mm</td><td>month=3day=3121:30</td></tr></tbody></table>
+例如，如果匹配的日期/时间是   "2022-03-31 21:30":（示例的语言环境是英语（美国））<table><tbody><tr><th>替换表达式</th><th>结果</th></tr><tr><td>\DM/d/yyyy</td><td>3/31/2022</td></tr><tr><td>\DMMMM,d,yyyy</td><td>March31,2022</td></tr><tr><td>\D'month='M'day='d\THH:mm</td><td>month=3day=3121:30</td></tr></tbody></table>
 
 ## 注意
 

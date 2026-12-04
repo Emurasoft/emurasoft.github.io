@@ -40,8 +40,8 @@ _strSepCount_
 次の例は、固定幅列フォーマットをカンマ区切り CSV フォーマットに変換します。元の固定幅列フォーマット:
 
 ```
-Madrid Spain   100
-Paris  France  101
+Madrid Spain   100
+Paris  France  101
 ```
 
 変換先の CSV 文書:

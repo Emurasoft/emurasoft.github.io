@@ -21,8 +21,8 @@ document.CellMode = b
 ### \[JavaScript\]
 
 ```javascript
-if( document.CellMode )  alert( "单元格选择模式." );
-else  alert( "不是单元格选择模式." );
+if( document.CellMode )  alert( "单元格选择模式." );
+else  alert( "不是单元格选择模式." );
 ```
 
 ### \[VBScript\]

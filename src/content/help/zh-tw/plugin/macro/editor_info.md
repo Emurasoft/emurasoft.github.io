@@ -36,7 +36,7 @@ _nCmd_
 | EI\_GET\_NEXT\_BOOKMARK | 尋找下一個書籤位置。 | (int)yLine<br> 指定一個要搜尋的起始邏輯行位置。-1 會從文檔開始處搜尋。 | (int)yLine<br> 返回被搜尋的邏輯行。-1 會被返回如果沒有被尋找到任何符合的結果的話。 |
 | EI\_GET\_HILITE\_FIND | 檢索被搜尋的字串是否被亮顯。 | 不使用。 | (BOOL)bShowFindHilite |
 | EI\_SET\_HILITE\_FIND | 設置被搜尋的字串是否被亮顯。 | (BOOL)bShowFindHilite | 不使用。 |
-| EI\_GET\_APP\_VERSIONA | 檢索版本名稱為一個 ANSI　字串。 | (LPSTR)szVersionName<br> 指定一個指標至一個緩沖區來檢索版本字串。緩存區必須是 MAX\_PATH 字元長度包括終止空字元。 | 不使用。 |
+| EI\_GET\_APP\_VERSIONA | 檢索版本名稱為一個 ANSI 字串。 | (LPSTR)szVersionName<br> 指定一個指標至一個緩沖區來檢索版本字串。緩存區必須是 MAX\_PATH 字元長度包括終止空字元。 | 不使用。 |
 | EI\_GET\_APP\_VERSIONW | 檢索版本名稱為一個 Unicode 字串。 | (LPWSTR)szVersionName<br> 指定一個指標至一個緩沖區來檢索版本字串。緩存區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
 | EI\_GET\_READ\_ONLY | 檢索文檔是否為唯讀模式。 | 不使用。 | (BOOL)bReadOnly |
 | EI\_IS\_WINDOW\_COMBINED | 檢索視窗是否被合併。 | 不使用。 | (BOOL)bCombined |

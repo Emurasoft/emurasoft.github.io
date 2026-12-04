@@ -12,7 +12,7 @@ Ignores encodings when comparing documents.
 
 - Default Menu: **Compare** \> **Ignore Encodings**
 - [All Commands](../tools/all_commands): **Compare** \> **Ignore Encodings**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

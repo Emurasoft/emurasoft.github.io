@@ -12,7 +12,7 @@ Synchronizes scrolling of the two most recently viewed documents without specify
 
 - Default Menu: **Compare** \> **Synchronize Scrolling Directly**
 - [All Commands](../tools/all_commands): **Compare** \> **Synchronize Scrolling Directly**
-- Toolbar: ![Synchronize Scrolling](../../images/sync24x16.webp)
+- Toolbar: ![Synchronize Scrolling](../../images/sync24x16.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

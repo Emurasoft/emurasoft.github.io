@@ -14,7 +14,7 @@ lParam = (LPARAM) (LPCSTR) szFileName;
 
 _pLoadFileInfo_
 
-Pointer to a [LOAD\_FILE\_INFO](../structure/load_file_info) structure. If this parameter is NULL, EE\_INSERT\_FILEA will
+Pointer to a [LOAD\_FILE\_INFO](../structure/load_file_info) structure. If this parameter is NULL, EE\_INSERT\_FILEA will
 open a file by a method predefined by the properties.
 
 _szFileName_

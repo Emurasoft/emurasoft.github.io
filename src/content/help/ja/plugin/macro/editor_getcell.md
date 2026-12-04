@@ -23,4 +23,4 @@ _szString_
 ## 戻り値
 
 _pGetLineInfo->cch_ に 0 を指定した場合、バッファーに必要なサイズを文字単位で返します。 _pGetLineInfo->cch_
-が 0　以外の場合は利用されません。 _pGetLineInfo->cch_ に -1 を指定した場合、列の数を返します。
+が 0 以外の場合は利用されません。 _pGetLineInfo->cch_ に -1 を指定した場合、列の数を返します。

@@ -2,7 +2,7 @@
 
 Retrieves the information of a specified selection when multiple selections
 are available. You can send this message
-explicitly or use the [Editor\_GetMultiSel](../macro/editor_getmultisel) inline function.
+explicitly or use the [Editor\_GetMultiSel](../macro/editor_getmultisel) inline function.
 
 ```cpp
 EE_GET_MULTI_SEL

@@ -1,6 +1,6 @@
 # 外部ツールの定義例
 
--  インターネット エクスプローラーを開く
+-  インターネット エクスプローラーを開く
 
 \[コマンド\] C:\\Program Files\\Internet Explorer\\iexplore.exe
 

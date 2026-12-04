@@ -20,7 +20,7 @@ _szString_
 
 _bKeepDestReturnType_
 
-指定保持目標換行方式 (僅　CR，僅　LF，或　CR 和 LF) 。當該參數被省略時，EmEditor　會保持在　szString 參數中指定的換行方式。
+指定保持目標換行方式 (僅 CR，僅 LF，或 CR 和 LF) 。當該參數被省略時，EmEditor 會保持在 szString 參數中指定的換行方式。
 
 ## 返回值
 
@@ -28,4 +28,4 @@ _bKeepDestReturnType_
 
 ## 支持版本
 
-bKeepDestReturnType 標志支持　EmEditor 7.00 或之後的版本。
+bKeepDestReturnType 標志支持 EmEditor 7.00 或之後的版本。

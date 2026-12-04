@@ -12,7 +12,7 @@ Generates a report file based on the current comparison result.
 
 - Default Menu: **Compare** \> **Generate Report**
 - [All Commands](../tools/all_commands): **Compare** \> **Generate Report**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

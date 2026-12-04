@@ -21,8 +21,8 @@ document.HideQuotes = b
 ### \[JavaScript\]
 
 ```javascript
-if( document.HideQuotes )  alert( "Hide Quotes Temporarily enabled." );
-else  alert( "Hide Quotes Temporarily disabled." );
+if( document.HideQuotes )  alert( "Hide Quotes Temporarily enabled." );
+else  alert( "Hide Quotes Temporarily disabled." );
 ```
 
 ### \[VBScript\]

@@ -1,6 +1,6 @@
 # Detect All Result dialog box
 
-This dialog box appears when a file is opened while the Detect All option is enabled for encoding selection. You can specify an encoding to open the file with.
+This dialog box appears when a file is opened while the Detect All option is enabled for encoding selection. You can specify an encoding to open the file with.
 
 ## Encoding list box
 

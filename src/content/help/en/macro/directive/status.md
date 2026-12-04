@@ -19,13 +19,13 @@ This macro mimics the Auto Copy command (ID = 3979). The macro menu and toolbar 
 ### \[JavaScript\]
 ```javascript
 #status = 3979
-editor.ExecuteCommandByID(3979);   // 3979 = EEID_AUTO_COPY
+editor.ExecuteCommandByID(3979);   // 3979 = EEID_AUTO_COPY
 ```
 
 ### \[VBScript\]
 ```vbscript
 #status = 3979
-editor.ExecuteCommandByID 3979   ' 3979 = EEID_AUTO_COPY
+editor.ExecuteCommandByID 3979   ' 3979 = EEID_AUTO_COPY
 ```
 
 ## Version

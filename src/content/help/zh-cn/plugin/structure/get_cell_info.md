@@ -16,7 +16,7 @@ typedef struct _GET_CELL_INFO {
 
 _cch_
 
-指定要复制到缓冲区的字符的最大数目 ( [Editor\_GetCell](../macro/editor_getcell) 的 szString 参数或 lParam of [EE\_GET\_CELL](../message/ee_get_cell) 消息的 1Param 包括空字符)。 如果指定的值为零，那么通过 Editor\_GetCell 宏或 EE\_GET\_CELL 消息所返回的值是一个缓冲区能接收文本的必需的大小，以字符为单位。然而，如果 iColumn 字段上的值是 -1，这个值会被忽略。
+指定要复制到缓冲区的字符的最大数目 ( [Editor\_GetCell](../macro/editor_getcell) 的 szString 参数或 lParam of [EE\_GET\_CELL](../message/ee_get_cell) 消息的 1Param 包括空字符)。 如果指定的值为零，那么通过 Editor\_GetCell 宏或 EE\_GET\_CELL 消息所返回的值是一个缓冲区能接收文本的必需的大小，以字符为单位。然而，如果 iColumn 字段上的值是 -1，这个值会被忽略。
 
 _标志_
 

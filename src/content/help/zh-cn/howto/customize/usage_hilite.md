@@ -1,6 +1,6 @@
 # 高亮指定的字符串
 
-1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
+1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
 （如果你只想更改当前配置）或
 ![Properties for All Configuration](../../images/allproperties.webp)
 （如果你想要更改所有配置）并到 **高亮(1)** 页面上。

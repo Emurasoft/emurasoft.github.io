@@ -12,7 +12,7 @@ Jumps to the next changed character when in comparison mode.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Compare** \> **Next Changed Character**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+F7
 

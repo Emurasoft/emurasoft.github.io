@@ -1,6 +1,6 @@
 # To Highlight Specified Strings
 
-1. Click ![Properties for Current Configuration](../../images/properties.webp)
+1. Click ![Properties for Current Configuration](../../images/properties.webp)
 (if you want to change only the current configuration) or
 ![Properties for All Configuration](../../images/allproperties.webp)
 (if you want to change all configurations) to display the **Highlight (1)** page in Properties.

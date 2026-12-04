@@ -74,7 +74,7 @@ _flags_
 
 ## 時間格式範例 {#time-format-example}
 
-例如，如果符合的日期/時間是   "2022-03-31 21:30":（範例的語言環境是英語（美國））<table><tbody><tr><th>取代運算式</th><th>結果</th></tr><tr><td>\THH:mm</td><td>21:30</td></tr><tr><td>\Th:mmtt</td><td>9:30PM</td></tr><tr><td>\THH:mm\D-yyyy-MM-dd</td><td>21:30-2022-03-31</td></tr></tbody></table>
+例如，如果符合的日期/時間是   "2022-03-31 21:30":（範例的語言環境是英語（美國））<table><tbody><tr><th>取代運算式</th><th>結果</th></tr><tr><td>\THH:mm</td><td>21:30</td></tr><tr><td>\Th:mmtt</td><td>9:30PM</td></tr><tr><td>\THH:mm\D-yyyy-MM-dd</td><td>21:30-2022-03-31</td></tr></tbody></table>
 
 ## 註意
 

@@ -28,7 +28,7 @@ For instance,
 | \[1/1/2021 , 12/31/2022\] | matches dates 1/1/2021 ... 12/31/2022. |
 | \[1/1/2021 , 12/31/2022 "M/d/yyyy" \] | matches dates 1/1/2021 ... 12/31/2022 using the "M/d/yyyy" format. |
 | \[13:00:00 , 18:59:59 "HH:mm:ss" \] | matches times 13:00:00 ... 18:59:59 using the "HH:mm:ss" format. |
-| \[2021-01-01 00:00:00 , 2022-12-31 23:59:59 "yyyy-MM-dd HH:mm:ss" \] | matches dates and times 2021-01-01 00:00:00<br> ... 2022-12-31 23:59:59 using the "yyyy-MM-dd HH:mm:ss" format. |
+| \[2021-01-01 00:00:00 , 2022-12-31 23:59:59 "yyyy-MM-dd HH:mm:ss" \] | matches dates and times 2021-01-01 00:00:00<br> ... 2022-12-31 23:59:59 using the "yyyy-MM-dd HH:mm:ss" format. |
 
 ## Date and Time formats
 

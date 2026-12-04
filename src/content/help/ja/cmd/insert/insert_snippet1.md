@@ -33,5 +33,5 @@ editor.ExecuteCommandByID(30208 + i); // i は 0 から 1023 までの整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 30208 + i   ' i は 0 から 1023 までの整数
+editor.ExecuteCommandByID 30208 + i   ' i は 0 から 1023 までの整数
 ```

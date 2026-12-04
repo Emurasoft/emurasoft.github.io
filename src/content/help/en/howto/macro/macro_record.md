@@ -1,6 +1,6 @@
 # To Record or Run Macro
 
-1. Click ![Start/Stop Macro Record](../../images/macrorecord.webp)
+1. Click ![Start/Stop Macro Record](../../images/macrorecord.webp)
 on the Toolbar.
 2. Do the operations you want recorded.
 3. Finish recording by clicking

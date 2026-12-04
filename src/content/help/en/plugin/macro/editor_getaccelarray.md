@@ -23,7 +23,7 @@ Specifies the pointer to the buffer that receives the array of the ACCEL structu
 
 ## Return Values
 
-The return value is the size of the buffer, in ACCEL, that is needed to  receive the shortcut key arrays.
+The return value is the size of the buffer, in ACCEL, that is needed to  receive the shortcut key arrays.
 
 ## Version
 

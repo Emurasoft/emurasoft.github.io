@@ -33,5 +33,5 @@ editor.ExecuteCommandByID(30208 + i); // i is an integer from 0 through 1023
 ## \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 30208 + i   ' i is an integer from 0 through 1023
+editor.ExecuteCommandByID 30208 + i   ' i is an integer from 0 through 1023
 ```

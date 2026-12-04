@@ -12,7 +12,7 @@ Ignores leading spaces at each line when comparing documents.
 
 - Default Menu: **Compare** \> **Ignore Leading Spaces**
 - [All Commands](../tools/all_commands): **Compare** \> **Ignore Leading Spaces**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

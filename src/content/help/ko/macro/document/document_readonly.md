@@ -21,8 +21,8 @@ document.ReadOnly = bReadOnly
 ### \[JavaScript\]
 
 ```javascript
-if( document.ReadOnly )  alert( "The document is read-only" );
-else  alert( "The document is not read-only." );
+if( document.ReadOnly )  alert( "The document is read-only" );
+else  alert( "The document is not read-only." );
 ```
 
 ### \[VBScript\]

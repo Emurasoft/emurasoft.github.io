@@ -1,6 +1,6 @@
 # Using Command Line Options
 
-Command line options can be specified in the Run dialog box on the Start menu or a Command Prompt window.
+Command line options can be specified in the Run dialog box on the Start menu or a Command Prompt window.
 
 ## Syntax
 
@@ -142,8 +142,8 @@ This command is called from the Tray Icon when the shortcut key to grab text wit
 | `/cl ColumnNumber` | logical column number. A negative number means the number of characters from the end of the line. |
 | `/clw` | clears the workspace. |
 | `/cmp` | compares two files. |
-| `/cp Encoding` | sets an encoding to open as. An encoding can be one of [Encoding Constants](../../macro/const/const_encoding). A combination with following values can be specified.<br><table><tr><td>`131072`</td><td>Detects Unicode signature (BOM).</td></tr><tr><td>`262144`</td><td>Detects UTF-8.</td></tr><tr><td>`524288`</td><td>Detects HTML/XML Charset.</td></tr><tr><td>`1048576`</td><td>Detects all encodings.</td></tr></table> |
-| `/cps Encoding` | sets an encoding to save as.  An encoding can be one of [Encoding Constants](../../macro/const/const_encoding). |
+| `/cp Encoding` | sets an encoding to open as. An encoding can be one of [Encoding Constants](../../macro/const/const_encoding). A combination with following values can be specified.<br><table><tr><td>`131072`</td><td>Detects Unicode signature (BOM).</td></tr><tr><td>`262144`</td><td>Detects UTF-8.</td></tr><tr><td>`524288`</td><td>Detects HTML/XML Charset.</td></tr><tr><td>`1048576`</td><td>Detects all encodings.</td></tr></table> |
+| `/cps Encoding` | sets an encoding to save as.  An encoding can be one of [Encoding Constants](../../macro/const/const_encoding). |
 | `/csv "CSVName"` | sets the initial CSV mode, and the CSV detection is disabled. _CSVName_ can be the name of the CSV format or the index number. If 0 is specified, the normal mode is used. |
 | `/di "Folder"` | specifies the working folder when creating a new document. Used internally by EmEditor. |
 | `/eh` | grabs a text box contents. |

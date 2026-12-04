@@ -6,7 +6,7 @@ Sets the current word or selection as the replace string.
 
 ## Description
 
-Sets the word at the cursor position to the replace string for the [**Replace Next** command](replace_next).  After running this command, if you
+Sets the word at the cursor position to the replace string for the [**Replace Next** command](replace_next).  After running this command, if you
 select the [**Replace Next** command](replace_next), it will
 immediately replace the next query word with the word specified with this command. If the
 Custom is selected for the **\> button**, the [**Replace** dialog box](../../dlg/replace/index)

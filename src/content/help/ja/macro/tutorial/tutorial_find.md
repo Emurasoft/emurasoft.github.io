@@ -12,7 +12,7 @@ document.selection.CharLeft( false, 12 );
 document.selection.DeleteLeft( 15 );
 document.selection.CharRight( true, 9 );
 document.selection.ChangeCase( eeCaseUpperCase );
-if( document.selection.Find( "Em", eeFindPrevious ) )  alert( "見つかりました！");
+if( document.selection.Find( "Em", eeFindPrevious ) )  alert( "見つかりました！");
 ```
 
 ### \[VBScript\]
@@ -43,14 +43,14 @@ If document.selection.Find( "Em", eeFindPrevious ) Then alert "見つかりま�
 ### \[JavaScript\]
 
 ```javascript
-if( !document.selection.Find( "xx", eeFindPrevious ) )  throw new
+if( !document.selection.Find( "xx", eeFindPrevious ) )  throw new
 Error("Cannot find xx");
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise
+If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise
 vbObjectError + 1, "Find Error", "Cannot find xx"
 ```
 

@@ -26,11 +26,11 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(5376 + i);  // i是一个从0到255的整数
+editor.ExecuteCommandByID(5376 + i);  // i是一个从0到255的整数
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 5376 + i   ' i是一个从0到255的整数
+editor.ExecuteCommandByID 5376 + i   ' i是一个从0到255的整数
 ```

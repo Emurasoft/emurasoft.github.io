@@ -6,7 +6,7 @@ Splits the active window into panes.
 
 ## Description
 
-This command splits the current window into four panes.  Use the mouse
+This command splits the current window into four panes.  Use the mouse
 to control the split position. Click to set the split to a fixed position
 (you can change the orientation later as necessary).
 

@@ -12,7 +12,7 @@ Copies this change in this document to the other document.
 
 - Default Menu: **Compare** \> **Copy to Other**
 - [All Commands](../tools/all_commands): **Compare** \> **Copy to Other**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 
