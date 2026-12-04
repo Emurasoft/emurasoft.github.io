@@ -14,6 +14,7 @@ import {
 	type OfflineProblem,
 	bundleModuleChunk,
 	inlineSvgUrls,
+	minifyPageHtml,
 	rewriteCss,
 	rewriteHtml,
 	URL_ATTRIBUTES,
@@ -26,7 +27,7 @@ const DIST_ROOT = join(ROOT, 'dist', 'web');
 const OUT_ROOT = join(ROOT, 'dist', 'local-help');
 const HELP_ROOT = join(OUT_ROOT, 'Help');
 const MAX_REPORTED = 100;
-const ZIP_LEVEL = 6;
+const ZIP_LEVEL = 9;
 const COPY_CONCURRENCY = 8;
 
 const fail: (message: string) => never = (message: string): never => {
@@ -80,7 +81,7 @@ const copyLanguage = async (lang: Lang, problems: OfflineProblem[], ctx: Offline
 		if (withinLanguage === 'search.html') {
 			output = injectSearchScripts(rewritten);
 		}
-		await Bun.write(target, output);
+		await Bun.write(target, minifyPageHtml(output));
 	});
 };
 

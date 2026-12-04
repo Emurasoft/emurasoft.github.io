@@ -1,9 +1,12 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, posix, resolve } from 'node:path';
+import minifyHtml from '@minify-html/node';
 import { type HTMLElement, parse } from 'node-html-parser';
 import { isExternalHref } from '../../src/lib/help-url';
 import { toPosixPath } from './paths';
 import { outputFileForUrl, pageUrlForOutputFile } from './served-output';
+
+const { minify } = minifyHtml;
 
 /** One URL that could not be turned into a working offline link. */
 export interface OfflineProblem {
@@ -69,6 +72,20 @@ export const relativeHref = (sourceWithinLang: string, targetWithinLang: string)
 		return posix.basename(targetWithinLang);
 	}
 	return relative;
+};
+
+/**
+ * Shrink a rewritten offline page. The rewrite re-serializes the parsed DOM,
+ * which restores the quoted attributes and inter-tag whitespace that the
+ * build's minifier had already removed.
+ */
+export const minifyPageHtml = (html: string): string => {
+	return minify(Buffer.from(html), {
+		keep_closing_tags: true,
+		keep_html_and_head_opening_tags: true,
+		minify_css: false,
+		minify_js: false,
+	}).toString('utf8');
 };
 
 /** A head tag that only means something on the deployed site. */

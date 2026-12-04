@@ -9,6 +9,7 @@ import {
 	type OfflineContext,
 	type OfflineProblem,
 	inlineSvgUrls,
+	minifyPageHtml,
 	offlineTargetFor,
 	relativeHref,
 	rewriteCss,
@@ -78,6 +79,28 @@ describe('path helpers', () => {
 		expect(relativeHref('index.html', 'cmd/index.html')).toBe('cmd/index.html');
 		expect(relativeHref('cmd/csv/align_center.html', 'cmd/index.html')).toBe('../index.html');
 		expect(relativeHref('cmd/csv/align_center.html', 'cmd/csv/align_center.html')).toBe('align_center.html');
+	});
+});
+
+describe('minifyPageHtml', () => {
+	test('removes optional quotes and whitespace but keeps preformatted and script content', () => {
+		const html = [
+			'<html><head><title>T</title></head><body>',
+			'<a href="x.html" title="a b">link</a>',
+			'<p class="q">  x  </p>',
+			'<pre class="shiki">  a\n    b</pre>',
+			'<script>var x = 1;</script>',
+			'</body></html>',
+		].join('\n');
+		const output = minifyPageHtml(html);
+		expect(output).toContain('href=x.html');
+		expect(output).not.toContain('href="x.html"');
+		expect(output).toContain('title="a b"');
+		expect(output).toContain('<p class=q>x</p>');
+		expect(output).toContain('<pre class=shiki>  a\n    b</pre>');
+		expect(output).toContain('<script>var x = 1;</script>');
+		expect(output.endsWith('</html>')).toBe(true);
+		expect(output.length).toBeLessThan(html.length);
 	});
 });
 
