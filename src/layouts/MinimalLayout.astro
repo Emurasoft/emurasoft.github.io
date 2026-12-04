@@ -1,5 +1,5 @@
 ---
-import { HTML_LANG, TITLE_SUFFIX } from '../i18n/ui';
+import { HTML_LANG, TITLE_SEPARATOR, TITLE_SUFFIX } from '../i18n/ui';
 import type { Lang } from '../lib/langs';
 
 interface Props {
@@ -18,7 +18,7 @@ const { lang, title } = Astro.props;
 			name="viewport"
 			content="width=device-width, initial-scale=1"
 		/>
-		<title>{title} — {TITLE_SUFFIX[lang]}</title>
+		<title>{title}{TITLE_SEPARATOR}{TITLE_SUFFIX[lang]}</title>
 	</head>
 	<body>
 		<slot />

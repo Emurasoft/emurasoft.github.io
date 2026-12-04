@@ -9,7 +9,7 @@ describe('extractAstroRedirect', () => {
 			target: '/ja/new/',
 			htmlLang: 'ja',
 			noindex: true,
-			title: 'リダイレクト中 — EmEditor ヘルプ',
+			title: 'リダイレクト中 – EmEditor ヘルプ',
 			linkText: '続行',
 		});
 	});
@@ -20,7 +20,7 @@ describe('extractAstroRedirect', () => {
 			target: '/en/new/',
 			htmlLang: 'en',
 			noindex: true,
-			title: 'Redirecting — EmEditor Help',
+			title: 'Redirecting – EmEditor Help',
 			linkText: 'Continue',
 		});
 	});

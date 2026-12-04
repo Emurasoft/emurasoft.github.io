@@ -1,4 +1,4 @@
-import { HTML_LANG, REDIRECT_LINK_TEXT, REDIRECT_TITLE_PREFIX, TITLE_SUFFIX } from '../i18n/ui';
+import { HTML_LANG, REDIRECT_LINK_TEXT, REDIRECT_TITLE_PREFIX, TITLE_SEPARATOR, TITLE_SUFFIX } from '../i18n/ui';
 import { servedUrl } from './help-url';
 import type { Lang } from './langs';
 
@@ -51,7 +51,7 @@ export const redirectOutputFile = (redirect: LegacyRedirect): string => {
 /** Render a standalone meta-refresh page with a visible fallback link. */
 export const renderRedirectPage = (redirect: LegacyRedirect): string => {
 	const target = escapeAttribute(redirect.target);
-	const title = `${REDIRECT_TITLE_PREFIX[redirect.lang]} — ${TITLE_SUFFIX[redirect.lang]}`;
+	const title = `${REDIRECT_TITLE_PREFIX[redirect.lang]}${TITLE_SEPARATOR}${TITLE_SUFFIX[redirect.lang]}`;
 	return [
 		'<!doctype html>',
 		`<html lang="${HTML_LANG[redirect.lang]}">`,

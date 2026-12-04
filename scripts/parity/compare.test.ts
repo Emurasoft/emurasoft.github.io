@@ -5,6 +5,7 @@ import {
 	formatProblem,
 	isExcluded,
 	normalizeFooterText,
+	normalizeTitleSeparator,
 	resolveHeadingIds,
 	type HeadingFact,
 	type ParityProblem,
@@ -24,6 +25,20 @@ describe('normalizeFooterText', () => {
 
 	test('collapses whitespace', () => {
 		expect(normalizeFooterText('  ©   Copyright\n2025   Emurasoft.  ')).toBe('© Copyright YEAR Emurasoft.');
+	});
+});
+
+describe('normalizeTitleSeparator', () => {
+	test('maps the baseline em dash to the site en dash', () => {
+		expect(normalizeTitleSeparator('Search — EmEditor Help')).toBe('Search – EmEditor Help');
+	});
+
+	test('leaves the site en dash unchanged', () => {
+		expect(normalizeTitleSeparator('Search – EmEditor Help')).toBe('Search – EmEditor Help');
+	});
+
+	test('leaves an unspaced en dash alone', () => {
+		expect(normalizeTitleSeparator('26–4 release')).toBe('26–4 release');
 	});
 });
 

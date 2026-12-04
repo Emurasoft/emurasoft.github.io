@@ -1,3 +1,4 @@
+import { TITLE_SEPARATOR } from '../../src/i18n/ui';
 import { normalizeText } from '../baseline/nav';
 
 /** The differences the baseline README declares deliberate, so parity skips them. */
@@ -28,6 +29,11 @@ export const isExcluded = (record: string, field: string): boolean => {
 /** Collapse whitespace and stamp the copyright year so parity survives a rollover. */
 export const normalizeFooterText = (text: string): string => {
 	return normalizeText(text).replaceAll(/\b\d{4}(?= Emurasoft)/g, 'YEAR');
+};
+
+/** Map the frozen baseline's em dash to the en dash the site now uses in titles and descriptions. */
+export const normalizeTitleSeparator = (text: string): string => {
+	return text.replaceAll(' — ', TITLE_SEPARATOR);
 };
 
 export interface HeadingFact {

@@ -2,7 +2,7 @@ import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
 import legacyRedirectsData from '../src/data/legacy-redirects.json';
-import { REDIRECT_LINK_TEXT, REDIRECT_TITLE_PREFIX, TITLE_SUFFIX } from '../src/i18n/ui';
+import { REDIRECT_LINK_TEXT, REDIRECT_TITLE_PREFIX, TITLE_SEPARATOR, TITLE_SUFFIX } from '../src/i18n/ui';
 import { redirectOutputFile, type LegacyRedirect } from '../src/lib/legacy-redirects';
 import { extractGenerated, extractLocalized, extractSitemap } from './baseline/extract';
 import { readSidebar } from './baseline/nav';
@@ -13,6 +13,7 @@ import {
 	compareField,
 	formatProblem,
 	normalizeFooterText,
+	normalizeTitleSeparator,
 	resolveHeadingIds,
 	type ParityProblem,
 } from './parity/compare';
@@ -112,6 +113,16 @@ const checkPages = async (rootDir: string, lang: Lang, pages: readonly PageFact[
 						field,
 						normalizeImages(expected.images),
 						normalizeImages(actual.images),
+					);
+					continue;
+				}
+				if (field === 'title' || field === 'description') {
+					compareField(
+						problems,
+						expected.outputFile,
+						field,
+						normalizeTitleSeparator(expected[field]),
+						normalizeTitleSeparator(actual[field]),
 					);
 					continue;
 				}
@@ -216,6 +227,16 @@ const checkGenerated = async (rootDir: string, lang: Lang, data: BaselineData): 
 	const actual = extractGenerated(search, genindex);
 	for (const name of ['search', 'genindex'] as const) {
 		for (const field of GENERATED_FIELDS) {
+			if (field === 'title') {
+				compareField(
+					problems,
+					`${lang}/${name}.html`,
+					field,
+					normalizeTitleSeparator(data.generated[lang][name][field]),
+					normalizeTitleSeparator(actual[name][field]),
+				);
+				continue;
+			}
 			compareField(problems, `${lang}/${name}.html`, field, data.generated[lang][name][field], actual[name][field]);
 		}
 	}
@@ -261,6 +282,14 @@ const checkLocalized = async (rootDir: string, lang: Lang, data: BaselineData): 
 					normalizeFooterText(data.localized[lang][field]),
 					normalizeFooterText(actual[field]),
 				);
+			} else if (field === 'searchTitle' || field === 'indexTitle') {
+				compareField(
+					problems,
+					`${lang}/index.html`,
+					field,
+					normalizeTitleSeparator(data.localized[lang][field]),
+					normalizeTitleSeparator(actual[field]),
+				);
 			} else {
 				compareField(problems, `${lang}/index.html`, field, data.localized[lang][field], actual[field]);
 			}
@@ -288,7 +317,13 @@ const checkRedirects = async (rootDir: string, lang: Lang): Promise<ParityProble
 			compareField(problems, file, 'target', redirect.target, actual.target);
 			compareField(problems, file, 'htmlLang', htmlLangOf(lang), actual.htmlLang);
 			compareField(problems, file, 'noindex', true, actual.noindex);
-			compareField(problems, file, 'title', `${REDIRECT_TITLE_PREFIX[lang]} — ${TITLE_SUFFIX[lang]}`, actual.title);
+			compareField(
+				problems,
+				file,
+				'title',
+				`${REDIRECT_TITLE_PREFIX[lang]}${TITLE_SEPARATOR}${TITLE_SUFFIX[lang]}`,
+				actual.title,
+			);
 			compareField(problems, file, 'linkText', REDIRECT_LINK_TEXT[lang], actual.linkText);
 		} catch (error) {
 			extractionProblem(problems, file, error);
@@ -347,7 +382,13 @@ const checkRoot = async (rootDir: string, data: BaselineData): Promise<ParityPro
 			data.root.rootRedirect.defaultLanguage,
 			actual.defaultLanguage,
 		);
-		compareField(problems, '404.html', 'title', data.root.root404.title, actual.root404.title);
+		compareField(
+			problems,
+			'404.html',
+			'title',
+			normalizeTitleSeparator(data.root.root404.title),
+			normalizeTitleSeparator(actual.root404.title),
+		);
 		compareField(problems, '404.html', 'canonical', data.root.root404.canonical, actual.root404.canonical);
 		compareField(problems, '404.html', 'htmlLang', data.root.root404.htmlLang, actual.root404.htmlLang);
 	} catch (error) {
