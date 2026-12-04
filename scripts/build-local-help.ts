@@ -15,7 +15,15 @@ import {
 	rewriteCss,
 	rewriteHtml,
 	URL_ATTRIBUTES,
+	wrapModuleChunk,
 } from './lib/offline';
+import {
+	buildConfigScript,
+	buildDataScript,
+	buildRuntimeScript,
+	injectSearchScripts,
+	isIndexFile,
+} from './lib/search-offline';
 
 const ROOT = resolve(import.meta.dir, '..');
 const DIST_ROOT = join(ROOT, 'dist', 'web');
@@ -43,6 +51,10 @@ function fail(message: string): never {
 }
 
 function isExcluded(lang: Lang, relative: string): boolean {
+	if (relative === 'pagefind' || relative.startsWith('pagefind/')) {
+		// The archive ships the embedded runtime and index instead.
+		return true;
+	}
 	return REDIRECTS.has(`${lang}/${relative}`) || relative === '404.html' || relative === 'sitemap.xml';
 }
 
@@ -67,11 +79,64 @@ async function copyLanguage(lang: Lang, problems: OfflineProblem[], ctx: Offline
 		if (withinLanguage.endsWith('.html')) {
 			const html = await Bun.file(source).text();
 			const rewritten = rewriteHtml(html, `${lang}/${withinLanguage}`, ctx, problems);
-			await Bun.write(target, rewritten);
+			// Inject after rewriting: the generated scripts do not exist in the
+			// build output, so the rewriter must not try to resolve them.
+			const output = withinLanguage === 'search.html' ? injectSearchScripts(rewritten) : rewritten;
+			await Bun.write(target, output);
 		} else {
 			copyFileSync(source, target);
 		}
 	}
+}
+
+/**
+ * Write the embedded search scripts beside `search.html`: the Pagefind runtime
+ * as a classic script, this language's index bytes, and the language list.
+ */
+async function writeOfflineSearch(lang: Lang): Promise<void> {
+	const bundleRoot = join(DIST_ROOT, lang, 'pagefind');
+	if (!existsSync(bundleRoot)) {
+		fail(`missing Pagefind bundle: dist/web/${lang}/pagefind (run bun run build)`);
+	}
+	const runtimeSource = join(bundleRoot, 'pagefind.js');
+	if (!existsSync(runtimeSource)) {
+		fail(`missing Pagefind runtime: dist/web/${lang}/pagefind/pagefind.js (run bun run build)`);
+	}
+	let runtime: string;
+	try {
+		runtime = buildRuntimeScript(await Bun.file(runtimeSource).text());
+	} catch (error) {
+		const message = error instanceof Error ? error.message : String(error);
+		fail(message.replace(/^local-help: /, ''));
+	}
+	const files: Record<string, string> = {};
+	for await (const relative of new Glob('**/*').scan({ cwd: bundleRoot, onlyFiles: true })) {
+		const within = normalize(relative);
+		if (!isIndexFile(within)) {
+			continue;
+		}
+		const bytes = await Bun.file(join(bundleRoot, relative)).arrayBuffer();
+		files[within] = Buffer.from(bytes).toString('base64');
+	}
+	const names = Object.keys(files);
+	if (!names.includes('pagefind-entry.json')) {
+		fail(`missing Pagefind index file pagefind-entry.json in dist/web/${lang}/pagefind (run bun run build)`);
+	}
+	if (!names.some((name) => name.startsWith('wasm.') && name.endsWith('.pagefind'))) {
+		fail(`missing Pagefind WebAssembly module in dist/web/${lang}/pagefind (run bun run build)`);
+	}
+	if (!names.some((name) => name.endsWith('.pf_meta'))) {
+		fail(`missing Pagefind metadata in dist/web/${lang}/pagefind (run bun run build)`);
+	}
+	await writeLanguageFile(lang, 'pagefind-runtime.js', runtime);
+	await writeLanguageFile(lang, 'pagefind-offline-data.js', buildDataScript(lang, files));
+	await writeLanguageFile(lang, 'local-search-config.js', buildConfigScript(LANGS));
+}
+
+async function writeLanguageFile(lang: Lang, name: string, content: string): Promise<void> {
+	const target = targetPath(lang, name);
+	ensureParent(target);
+	await Bun.write(target, content);
 }
 
 async function copySharedAssets(problems: OfflineProblem[], allowlist: ReadonlySet<string>): Promise<void> {
@@ -93,6 +158,11 @@ async function copySharedAssets(problems: OfflineProblem[], allowlist: ReadonlyS
 					const css = await Bun.file(source).text();
 					const rewritten = rewriteCss(css, `${lang}/${directory}/${within}`, ctx, problems);
 					await Bun.write(target, inlineSvgUrls(rewritten, target));
+				} else if (within.endsWith('.js')) {
+					// The HTML rewrite turns each module script into a classic
+					// deferred script, so the chunk must not share names globally.
+					const js = await Bun.file(source).text();
+					await Bun.write(target, wrapModuleChunk(js));
 				} else {
 					copyFileSync(source, target);
 				}
@@ -183,6 +253,7 @@ async function main(): Promise<void> {
 	for (const lang of LANGS) {
 		const ctx: OfflineContext = { distRoot: DIST_ROOT, lang, allowlist };
 		await copyLanguage(lang, problems, ctx);
+		await writeOfflineSearch(lang);
 	}
 	await copySharedAssets(problems, allowlist);
 	problems.push(...(await validateOfflineTree(allowlist)));

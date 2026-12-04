@@ -12,6 +12,7 @@ import {
 	rewriteCss,
 	rewriteHtml,
 	withinLanguage,
+	wrapModuleChunk,
 } from './offline';
 
 const ALLOWLIST = new Set(['$2', '${2:url}', 'url']);
@@ -172,6 +173,12 @@ describe('rewriteHtml', () => {
 		expect(parse(html).querySelector('#languageDropdown')).toBeNull();
 		expect(parse(html).querySelector('p')?.textContent).toBe('body');
 		expect(problems).toEqual([]);
+	});
+});
+
+describe('wrapModuleChunk', () => {
+	test('keeps a chunk local to one strict function scope', () => {
+		expect(wrapModuleChunk('const a = 1;\na();')).toBe('(function(){"use strict";\nconst a = 1;\na();\n})();\n');
 	});
 });
 
