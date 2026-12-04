@@ -12,9 +12,7 @@ const { nodes, nested = false } = Astro.props;
 <ul class:list={['list-none p-0', { 'pl-4': nested }]}>
 	{nodes.map((node) => (
 		<li>
-			<a href={node.href}>
-				{node.text}
-			</a>
+			<a href={node.href}>{node.text}</a>
 			{node.children.length > 0 && (
 				<Astro.self
 					nodes={node.children}
