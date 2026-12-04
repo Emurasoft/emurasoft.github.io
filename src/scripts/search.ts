@@ -59,7 +59,7 @@ let currentRequest = 0;
 let debounceTimer: number | null = null;
 let fetchPatched = false;
 
-function start(): void {
+const start = (): void => {
 	const form = document.getElementById('search-form');
 	const input = document.getElementById('search-page-input');
 	const status = document.getElementById('search-status');
@@ -102,16 +102,16 @@ function start(): void {
 		input.value = initial;
 		void search(initial.trim());
 	}
-}
+};
 
-function cancelDebounce(): void {
+const cancelDebounce = (): void => {
 	if (debounceTimer !== null) {
 		clearTimeout(debounceTimer);
 		debounceTimer = null;
 	}
-}
+};
 
-function initialQuery(): string {
+const initialQuery = (): string => {
 	const fromSearch = new URLSearchParams(location.search).get('q');
 	if (fromSearch !== null && fromSearch.trim() !== '') {
 		return fromSearch;
@@ -121,13 +121,13 @@ function initialQuery(): string {
 		return fromHash;
 	}
 	return '';
-}
+};
 
-function isLocal(): boolean {
+const isLocal = (): boolean => {
 	return location.protocol === 'file:';
-}
+};
 
-function updateUrl(query: string): void {
+const updateUrl = (query: string): void => {
 	if (isLocal()) {
 		// History on file:// is unreliable in Chromium, and the page reads the
 		// query from the input once it is open.
@@ -140,9 +140,9 @@ function updateUrl(query: string): void {
 		url.searchParams.set('q', query);
 	}
 	history.replaceState(null, '', url);
-}
+};
 
-async function search(query: string): Promise<void> {
+const search = async (query: string): Promise<void> => {
 	if (page === null) {
 		return;
 	}
@@ -172,9 +172,9 @@ async function search(query: string): Promise<void> {
 		clearResults();
 		page.status.textContent = SEARCH_UNAVAILABLE[page.lang];
 	}
-}
+};
 
-function getEnvironment(lang: Lang): Promise<Instance> {
+const getEnvironment = (lang: Lang): Promise<Instance> => {
 	if (environment === null) {
 		environment = createEnvironment(lang).catch((error: unknown) => {
 			environment = null;
@@ -182,9 +182,9 @@ function getEnvironment(lang: Lang): Promise<Instance> {
 		});
 	}
 	return environment;
-}
+};
 
-async function createEnvironment(lang: Lang): Promise<Instance> {
+const createEnvironment = async (lang: Lang): Promise<Instance> => {
 	const runtime = await loadRuntime(lang);
 	if (runtime === null) {
 		throw new Error('Pagefind runtime is unavailable');
@@ -203,9 +203,9 @@ async function createEnvironment(lang: Lang): Promise<Instance> {
 		list.dataset.searchLanguages = lang;
 	}
 	return instance;
-}
+};
 
-async function loadRuntime(lang: Lang): Promise<Runtime | null> {
+const loadRuntime = async (lang: Lang): Promise<Runtime | null> => {
 	if (isLocal()) {
 		return window.__pagefindRuntime ?? null;
 	}
@@ -216,9 +216,9 @@ async function loadRuntime(lang: Lang): Promise<Runtime | null> {
 	} catch {
 		return null;
 	}
-}
+};
 
-function createInstance(runtime: Runtime, lang: Lang): Instance {
+const createInstance = (runtime: Runtime, lang: Lang): Instance => {
 	const root = document.documentElement;
 	const previous = root.getAttribute('lang');
 	root.setAttribute('lang', HTML_LANG[lang]);
@@ -237,16 +237,16 @@ function createInstance(runtime: Runtime, lang: Lang): Instance {
 			root.setAttribute('lang', previous);
 		}
 	}
-}
+};
 
-function installFetchShim(): void {
+const installFetchShim = (): void => {
 	if (fetchPatched) {
 		return;
 	}
 	fetchPatched = true;
 	const original = window.fetch.bind(window);
 	const origin = new URL(LOCAL_ORIGIN).origin;
-	async function shim(input: RequestInfo | URL, init?: RequestInit): Promise<Response> {
+	const shim = async (input: RequestInfo | URL, init?: RequestInit): Promise<Response> => {
 		let raw = '';
 		if (typeof input === 'string') {
 			raw = input;
@@ -268,26 +268,26 @@ function installFetchShim(): void {
 			return new Response(null, { status: 404 });
 		}
 		return new Response(decodeBase64(encoded));
-	}
+	};
 	window.fetch = Object.assign(shim, { preconnect: window.fetch.preconnect });
-}
+};
 
-function decodeBase64(value: string): Uint8Array<ArrayBuffer> {
+const decodeBase64 = (value: string): Uint8Array<ArrayBuffer> => {
 	const binary = atob(value);
 	const bytes = new Uint8Array(binary.length);
 	for (let index = 0; index < binary.length; index += 1) {
 		bytes[index] = binary.charCodeAt(index);
 	}
 	return bytes;
-}
+};
 
-function clearResults(): void {
+const clearResults = (): void => {
 	if (page !== null) {
 		page.list.replaceChildren();
 	}
-}
+};
 
-async function renderResults(results: Result[], query: string, total: number, requestId: number): Promise<void> {
+const renderResults = async (results: Result[], query: string, total: number, requestId: number): Promise<void> => {
 	const state = page;
 	if (state === null) {
 		return;
@@ -304,9 +304,9 @@ async function renderResults(results: Result[], query: string, total: number, re
 		return;
 	}
 	state.status.textContent = statusText(state.lang, query, total);
-}
+};
 
-function renderItem(lang: Lang, data: ResultData): HTMLElement {
+const renderItem = (lang: Lang, data: ResultData): HTMLElement => {
 	const item = document.createElement('li');
 	item.className = 'border-b border-line py-3';
 
@@ -326,9 +326,9 @@ function renderItem(lang: Lang, data: ResultData): HTMLElement {
 
 	item.append(link, excerpt);
 	return item;
-}
+};
 
-function statusText(lang: Lang, query: string, total: number): string {
+const statusText = (lang: Lang, query: string, total: number): string => {
 	if (total === 0) {
 		return fill(SEARCH_STATUS_NO_RESULTS[lang], { query });
 	}
@@ -340,16 +340,16 @@ function statusText(lang: Lang, query: string, total: number): string {
 		});
 	}
 	return fill(SEARCH_STATUS_RESULTS[lang], { query, count: String(total) });
-}
+};
 
 /** Fill placeholders with replacement functions so `$&` in a query stays literal. */
-function fill(template: string, values: Record<string, string>): string {
+const fill = (template: string, values: Record<string, string>): string => {
 	let output = template;
 	for (const [key, value] of Object.entries(values)) {
 		output = output.replace(`{${key}}`, () => value);
 	}
 	return output;
-}
+};
 
 if (document.readyState === 'loading') {
 	document.addEventListener('DOMContentLoaded', start, { once: true });

@@ -6,31 +6,31 @@ import type { ParsedToctrees, ToctreeBlock, ToctreeEntry } from './toctree';
 
 const EN: Lang = 'en';
 
-function entry(target: string, text: string | null = null, external = false): ToctreeEntry {
+const entry = (target: string, text: string | null = null, external = false): ToctreeEntry => {
 	return { text, target, external };
-}
+};
 
-function block(targets: string[], beforeFirstHeading = false): ToctreeBlock {
+const block = (targets: string[], beforeFirstHeading = false): ToctreeBlock => {
 	return { hidden: false, maxDepth: null, beforeFirstHeading, entries: targets.map((target) => entry(target)) };
-}
+};
 
-function makeIndex(titles: Record<string, string>): Map<string, ContentIndexItem> {
+const makeIndex = (titles: Record<string, string>): Map<string, ContentIndexItem> => {
 	const index = new Map<string, ContentIndexItem>();
 	for (const [docname, title] of Object.entries(titles)) {
 		index.set(docname, { lang: EN, docname, title, orphan: false, sourcePath: `en/${docname}.md` });
 	}
 	return index;
-}
+};
 
-function makePages(definitions: Record<string, ToctreeBlock[]>): Map<string, ParsedToctrees> {
+const makePages = (definitions: Record<string, ToctreeBlock[]>): Map<string, ParsedToctrees> => {
 	const pages = new Map<string, ParsedToctrees>();
 	for (const [docname, blocks] of Object.entries(definitions)) {
 		pages.set(docname, { blocks, hasLeadingBlock: blocks.some((item) => item.beforeFirstHeading) });
 	}
 	return pages;
-}
+};
 
-function siteNav(): Nav {
+const siteNav = (): Nav => {
 	const index = makeIndex({
 		index: 'Home',
 		'notice/index': 'Notices',
@@ -56,7 +56,7 @@ function siteNav(): Nav {
 		orphan: [],
 	});
 	return buildNav(EN, index, pages);
-}
+};
 
 describe('buildNav', () => {
 	test('promotes a leading toctree before its parent', () => {
@@ -212,7 +212,7 @@ describe('showsPrevNext', () => {
 	});
 });
 
-function macroNav(): { nav: Nav; index: Map<string, ContentIndexItem> } {
+const macroNav = (): { nav: Nav; index: Map<string, ContentIndexItem> } => {
 	const index = makeIndex({
 		index: 'Home',
 		'macro/index': 'Macro Reference',
@@ -232,7 +232,7 @@ function macroNav(): { nav: Nav; index: Map<string, ContentIndexItem> } {
 		'macro/auto_save_prop': [],
 	});
 	return { nav: buildNav(EN, index, pages), index };
-}
+};
 
 describe('previousNext', () => {
 	test('uses the global depth-first order including section pages', () => {

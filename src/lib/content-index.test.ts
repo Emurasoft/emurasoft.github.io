@@ -16,12 +16,12 @@ interface BaselinePage {
 	orphan: boolean;
 }
 
-function readBaseline(lang: Lang): BaselinePage[] {
+const readBaseline = (lang: Lang): BaselinePage[] => {
 	const lines = readFileSync(join(BASELINE_PAGES, `${lang}.jsonl`), 'utf8')
 		.trim()
 		.split('\n');
 	return lines.map((line) => JSON.parse(line) as BaselinePage);
-}
+};
 
 describe('parseEntryId', () => {
 	test('splits the language and docname', () => {

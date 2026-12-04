@@ -10,7 +10,7 @@ const MANIFEST_PATH = join(ROOT, 'src/data/legacy-redirects.json');
 const BASELINE_PATH = join(ROOT, 'tests/fixtures/baseline/redirects.json');
 const PAGES_ROOT = join(ROOT, 'tests/fixtures/baseline/pages');
 
-function main(): void {
+const main = (): void => {
 	const redirects = readRedirects();
 	verifyAgainstBaseline(redirects);
 	const problems = findRedirectProblems(redirects, readRealOutputs());
@@ -20,9 +20,9 @@ function main(): void {
 	writeFileSync(MANIFEST_PATH, `${JSON.stringify(redirects, null, '\t')}\n`);
 	const counts = LANGS.map((lang) => `${lang} ${countByLang(redirects).get(lang) ?? 0}`).join(', ');
 	console.log(`Wrote ${redirects.length} legacy redirects to src/data/legacy-redirects.json (${counts}).`);
-}
+};
 
-function readRedirects(): LegacyRedirect[] {
+const readRedirects = (): LegacyRedirect[] => {
 	if (!existsSync(SOURCE_ROOT)) {
 		throw new Error(
 			'Missing legacy redirect source tree: _add_to_build. Step 9 generates the manifest once; the committed manifest is the build input.',
@@ -46,9 +46,9 @@ function readRedirects(): LegacyRedirect[] {
 		}
 	}
 	return redirects;
-}
+};
 
-function verifyAgainstBaseline(redirects: readonly LegacyRedirect[]): void {
+const verifyAgainstBaseline = (redirects: readonly LegacyRedirect[]): void => {
 	const baseline = JSON.parse(readFileSync(BASELINE_PATH, 'utf8')) as RedirectFact[];
 	const expected = new Map(baseline.map((item) => [item.sourceUrlWithHtml, item]));
 	if (expected.size !== redirects.length) {
@@ -74,9 +74,9 @@ function verifyAgainstBaseline(redirects: readonly LegacyRedirect[]): void {
 	if (expected.size > 0) {
 		throw new Error(`Baseline redirect missing from manifest: ${[...expected.keys()][0]}`);
 	}
-}
+};
 
-function readRealOutputs(): Set<string> {
+const readRealOutputs = (): Set<string> => {
 	const outputs = new Set<string>();
 	for (const lang of LANGS) {
 		const path = join(PAGES_ROOT, `${lang}.jsonl`);
@@ -89,21 +89,21 @@ function readRealOutputs(): Set<string> {
 		}
 	}
 	return outputs;
-}
+};
 
-function countByLang(redirects: readonly LegacyRedirect[]): Map<Lang, number> {
+const countByLang = (redirects: readonly LegacyRedirect[]): Map<Lang, number> => {
 	const counts = new Map<Lang, number>();
 	for (const redirect of redirects) {
 		counts.set(redirect.lang, (counts.get(redirect.lang) ?? 0) + 1);
 	}
 	return counts;
-}
+};
 
-function errorMessage(error: unknown): string {
+const errorMessage = (error: unknown): string => {
 	if (error instanceof Error) {
 		return error.message;
 	}
 	return String(error);
-}
+};
 
 main();

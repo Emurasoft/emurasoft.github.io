@@ -13,7 +13,7 @@ export interface AstroRedirectFact {
 }
 
 /** Extract the facts a legacy redirect page must preserve from its built HTML. */
-export function extractAstroRedirect(html: string): AstroRedirectFact {
+export const extractAstroRedirect = (html: string): AstroRedirectFact => {
 	const root = parse(html, { comment: false });
 	const robots = root.querySelector('meta[name="robots"]')?.getAttribute('content') ?? '';
 	return {
@@ -23,7 +23,7 @@ export function extractAstroRedirect(html: string): AstroRedirectFact {
 		title: normalizeText(root.querySelector('title')?.text ?? ''),
 		linkText: normalizeText(root.querySelector('a')?.text ?? ''),
 	};
-}
+};
 
 export interface AstroRootFacts {
 	noscriptRefresh: string;
@@ -33,7 +33,7 @@ export interface AstroRootFacts {
 }
 
 /** Extract the root redirect and 404 facts from the built root files. */
-export function extractAstroRoot(indexHtml: string, notFoundHtml: string): AstroRootFacts {
+export const extractAstroRoot = (indexHtml: string, notFoundHtml: string): AstroRootFacts => {
 	const noscript = /<noscript>[\s\S]*?content="0;url=([^"]+)"/i.exec(indexHtml);
 	if (noscript === null) {
 		throw new Error('index.html: no noscript refresh');
@@ -57,9 +57,9 @@ export function extractAstroRoot(indexHtml: string, notFoundHtml: string): Astro
 		defaultLanguage: defaultMatch[1],
 		root404: readNotFound(notFoundHtml),
 	};
-}
+};
 
-function readNotFound(html: string): AstroRootFacts['root404'] {
+const readNotFound = (html: string): AstroRootFacts['root404'] => {
 	const root = parse(html, { comment: false });
 	const robots = root.querySelector('meta[name="robots"]')?.getAttribute('content') ?? '';
 	return {
@@ -68,10 +68,10 @@ function readNotFound(html: string): AstroRootFacts['root404'] {
 		htmlLang: root.querySelector('html')?.getAttribute('lang') ?? '',
 		noindex: robots.toLowerCase().includes('noindex'),
 	};
-}
+};
 
 /** Extract one built content page with the same rules as the baseline capture. */
-export function extractAstroPage(lang: Lang, outputFile: string, html: string, orphan: boolean): PageFact {
+export const extractAstroPage = (lang: Lang, outputFile: string, html: string, orphan: boolean): PageFact => {
 	// The ported layout puts heading ids on the heading elements instead of
 	// wrapping each section in `<section id>` the way Sphinx did, and it wraps
 	// the content in a `<main>` element instead of Sphinx's `<div>`.
@@ -80,4 +80,4 @@ export function extractAstroPage(lang: Lang, outputFile: string, html: string, o
 		contentMarker: '<main class="body',
 		contentTag: 'main',
 	}).fact;
-}
+};

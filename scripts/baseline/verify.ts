@@ -49,39 +49,42 @@ const ROOT_FILES = ['index.html', '404.html', 'robots.txt', 'sitemap_index.xml',
 // oxlint-disable-next-line typescript/no-explicit-any
 type JsonValue = any;
 
-async function readText(path: string): Promise<string> {
+const readText = async (path: string): Promise<string> => {
 	const file = Bun.file(path);
 	if (!(await file.exists())) {
 		throw new Error(`missing file: ${path}`);
 	}
 	return file.text();
-}
+};
 
-async function readJson<T>(path: string): Promise<T> {
+const readJson = async <T>(path: string): Promise<T> => {
 	const text = await readText(path);
 	try {
 		return JSON.parse(text) as T;
 	} catch (error) {
 		throw new Error(`${path}: invalid JSON: ${(error as Error).message}`, { cause: error });
 	}
-}
+};
 
-function assert(condition: unknown, message: string): asserts condition {
+const assert: (condition: unknown, message: string) => asserts condition = (
+	condition: unknown,
+	message: string,
+): asserts condition => {
 	if (!condition) {
 		throw new Error(message);
 	}
-}
+};
 
-function assertKeys(record: Record<string, unknown>, keys: string[], where: string): void {
+const assertKeys = (record: Record<string, unknown>, keys: string[], where: string): void => {
 	const actual = Object.keys(record).toSorted();
 	const expected = keys.toSorted();
 	assert(
 		JSON.stringify(actual) === JSON.stringify(expected),
 		`${where}: expected keys ${expected.join(', ')}, found ${actual.join(', ')}`,
 	);
-}
+};
 
-function docnameFromLoc(loc: string, lang: Lang): string | null {
+const docnameFromLoc = (loc: string, lang: Lang): string | null => {
 	const prefix = `${ORIGIN}/${lang}/`;
 	if (!loc.startsWith(prefix)) {
 		return null;
@@ -91,9 +94,9 @@ function docnameFromLoc(loc: string, lang: Lang): string | null {
 		rest += 'index';
 	}
 	return rest;
-}
+};
 
-export async function verifyFixture(root: string): Promise<void> {
+export const verifyFixture = async (root: string): Promise<void> => {
 	const freeze = await readJson<JsonValue>(`${root}/freeze.json`);
 	verifyFreeze(freeze);
 
@@ -111,9 +114,9 @@ export async function verifyFixture(root: string): Promise<void> {
 
 	await verifyRedirects(root);
 	await verifyRoot(root);
-}
+};
 
-function verifyFreeze(freeze: JsonValue): void {
+const verifyFreeze = (freeze: JsonValue): void => {
 	assert(
 		typeof freeze.commit === 'string' && /^[0-9a-f]{40}$/.test(freeze.commit),
 		'freeze.json: commit is not a full commit hash',
@@ -134,14 +137,16 @@ function verifyFreeze(freeze: JsonValue): void {
 		);
 	}
 	assert(freeze.expectedOrphans === EXPECTED_ORPHANS, `freeze.json: expectedOrphans is not ${EXPECTED_ORPHANS}`);
-}
+};
 
-async function readPages(root: string): Promise<{
+const readPages = async (
+	root: string,
+): Promise<{
 	pages: Record<Lang, PageFact[]>;
 	docnames: Record<Lang, Set<string>>;
 	totalPages: number;
 	totalOrphans: number;
-}> {
+}> => {
 	let totalPages = 0;
 	let totalOrphans = 0;
 	const pages: Record<Lang, PageFact[]> = {} as Record<Lang, PageFact[]>;
@@ -183,9 +188,9 @@ async function readPages(root: string): Promise<{
 		docnames[lang] = names;
 	}
 	return { pages, docnames, totalPages, totalOrphans };
-}
+};
 
-async function verifyNav(root: string, lang: Lang, pages: Record<Lang, PageFact[]>): Promise<void> {
+const verifyNav = async (root: string, lang: Lang, pages: Record<Lang, PageFact[]>): Promise<void> => {
 	const nav = await readJson<JsonValue>(`${root}/nav/${lang}.json`);
 	assert(Array.isArray(nav.topLevel) && nav.topLevel.length > 0, `${lang}: empty nav top level`);
 	assert(nav.sections && typeof nav.sections === 'object', `${lang}: nav has no sections`);
@@ -199,14 +204,14 @@ async function verifyNav(root: string, lang: Lang, pages: Record<Lang, PageFact[
 			`${lang}/${page.docname}: sidebar section ${page.sidebar.section} is not in nav sections`,
 		);
 	}
-}
+};
 
-async function verifySitemap(
+const verifySitemap = async (
 	root: string,
 	lang: Lang,
 	pages: Record<Lang, PageFact[]>,
 	docnames: Record<Lang, Set<string>>,
-): Promise<void> {
+): Promise<void> => {
 	const sitemap = await readJson<JsonValue>(`${root}/sitemaps/${lang}.json`);
 	assert(Array.isArray(sitemap.urls), `${lang}: sitemap urls is not an array`);
 	assert(
@@ -244,24 +249,24 @@ async function verifySitemap(
 		assert(lastmodByLoc.has(loc), `sitemap ${lang}: no entry for ${loc}`);
 		assert(lastmodByLoc.get(loc) !== null, `sitemap ${lang}: no lastmod for ${loc}`);
 	}
-}
+};
 
-async function verifyGenerated(root: string, lang: Lang): Promise<void> {
+const verifyGenerated = async (root: string, lang: Lang): Promise<void> => {
 	const generated = await readJson<JsonValue>(`${root}/generated/${lang}.json`);
 	for (const name of ['search', 'genindex']) {
 		assert(generated[name], `generated ${lang}: missing ${name}`);
 		assertKeys(generated[name], GENERATED_KEYS, `generated ${lang}/${name}`);
 	}
-}
+};
 
-async function verifyLocalized(root: string, lang: Lang): Promise<void> {
+const verifyLocalized = async (root: string, lang: Lang): Promise<void> => {
 	const localized = await readJson<JsonValue>(`${root}/localized.json`);
 	assertKeys(localized[lang], LOCALIZED_KEYS, `localized/${lang}`);
 	assert(localized[lang].titleSuffix.length > 0, `localized/${lang}: empty titleSuffix`);
 	assert(localized[lang].homeFooterText.length > 0, `localized/${lang}: empty homeFooterText`);
-}
+};
 
-async function verifyRedirects(root: string): Promise<void> {
+const verifyRedirects = async (root: string): Promise<void> => {
 	const redirects = await readJson<JsonValue[]>(`${root}/redirects.json`);
 	assert(Array.isArray(redirects), 'redirects.json is not an array');
 	const redirectCounts = new Map<string, number>();
@@ -290,9 +295,9 @@ async function verifyRedirects(root: string): Promise<void> {
 		assert(found === EXPECTED_REDIRECTS[lang], `redirects ${lang}: ${found}, expected ${EXPECTED_REDIRECTS[lang]}`);
 	}
 	assert(external === 5, `redirects: ${external} external targets, expected 5`);
-}
+};
 
-async function verifyRoot(root: string): Promise<void> {
+const verifyRoot = async (root: string): Promise<void> => {
 	const rootFact = await readJson<JsonValue>(`${root}/root.json`);
 	assert(rootFact.files && typeof rootFact.files === 'object', 'root.json: no files');
 	assertKeys(rootFact.files, ROOT_FILES, 'root.json files');
@@ -315,4 +320,4 @@ async function verifyRoot(root: string): Promise<void> {
 		'root.json: no noscript refresh',
 	);
 	assertKeys(rootFact.root404, ['title', 'canonical', 'htmlLang', 'noindex'], 'root.json root404');
-}
+};

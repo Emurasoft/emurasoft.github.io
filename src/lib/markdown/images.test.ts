@@ -1,9 +1,9 @@
 import { describe, expect, test } from 'bun:test';
 import { imageAssetUrl, rewriteImageUrl } from './images';
 
-function rewrite(src: string, options: { allowlist?: Set<string>; exists?: boolean } = {}): string {
+const rewrite = (src: string, options: { allowlist?: Set<string>; exists?: boolean } = {}): string => {
 	return rewriteImageUrl(src, 'en', 'guide/page', options.allowlist ?? new Set<string>(), () => options.exists ?? true);
-}
+};
 
 describe('rewriteImageUrl', () => {
 	test('rewrites a relative image to the served directory', () => {

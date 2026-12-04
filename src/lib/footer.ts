@@ -22,7 +22,7 @@ const COPYRIGHT_TEMPLATES: Record<Lang, string> = {
 const ENGLISH_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 /** The footer text with the build year and the page's baseline last-updated date. */
-export function footerText(lang: Lang, docname: string, now = new Date()): string {
+export const footerText = (lang: Lang, docname: string, now = new Date()): string => {
 	const dates = LASTMOD[lang];
 	if (!Object.hasOwn(dates, docname)) {
 		throw new Error(`Missing lastmod date for ${lang}/${docname}`);
@@ -31,14 +31,14 @@ export function footerText(lang: Lang, docname: string, now = new Date()): strin
 	return FOOTER_TEMPLATES[lang]
 		.replaceAll('{year}', String(now.getUTCFullYear()))
 		.replaceAll('{date}', formatDate(lang, date));
-}
+};
 
 /** The copyright line for generated pages that have no last-updated date. */
-export function copyrightText(lang: Lang, now = new Date()): string {
+export const copyrightText = (lang: Lang, now = new Date()): string => {
 	return COPYRIGHT_TEMPLATES[lang].replaceAll('{year}', String(now.getUTCFullYear()));
-}
+};
 
-function formatDate(lang: Lang, date: string): string {
+const formatDate = (lang: Lang, date: string): string => {
 	const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date);
 	if (match === null) {
 		throw new Error(`Invalid lastmod date for ${lang}: ${date}`);
@@ -56,4 +56,4 @@ function formatDate(lang: Lang, date: string): string {
 		return `${year}년 ${month}월 ${day}일`;
 	}
 	return `${year} 年 ${month} 月 ${day} 日`;
-}
+};

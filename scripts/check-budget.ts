@@ -24,7 +24,7 @@ interface Options {
 	timeFile: string | null;
 }
 
-function parseArgs(argv: string[]): Options | null {
+const parseArgs = (argv: string[]): Options | null => {
 	let root = DEFAULT_ROOT;
 	let timeFile: string | null = null;
 	for (let index = 0; index < argv.length; index++) {
@@ -42,9 +42,9 @@ function parseArgs(argv: string[]): Options | null {
 		root = arg;
 	}
 	return { root, timeFile };
-}
+};
 
-function readCeiling(): number | null {
+const readCeiling = (): number | null => {
 	const raw = process.env.HELP_MAX_ASSETS;
 	if (raw === undefined || raw === '') {
 		return DEFAULT_MAX_ASSETS;
@@ -55,10 +55,10 @@ function readCeiling(): number | null {
 		return null;
 	}
 	return value;
-}
+};
 
 /** Read the fields GNU `time -v` writes, when the file contains them. */
-function parseTiming(text: string): Timing {
+const parseTiming = (text: string): Timing => {
 	const elapsed = /Elapsed \(wall clock\) time \([^)]*\):\s*(.+)$/m.exec(text)?.[1].trim() ?? null;
 	const rss = /Maximum resident set size \(kbytes\):\s*(\d+)/.exec(text)?.[1];
 	let maxRssKb: number | null = null;
@@ -66,9 +66,9 @@ function parseTiming(text: string): Timing {
 		maxRssKb = Number.parseInt(rss, 10);
 	}
 	return { elapsed, maxRssKb };
-}
+};
 
-async function countFiles(rootDir: string): Promise<Counts> {
+const countFiles = async (rootDir: string): Promise<Counts> => {
 	const counts: Counts = { contentPages: 0, redirectPages: 0, images: 0, otherAssets: 0 };
 	for await (const relative of new Glob('**/*').scan({ cwd: rootDir, onlyFiles: true })) {
 		if (relative.toLowerCase().endsWith('.html')) {
@@ -87,9 +87,9 @@ async function countFiles(rootDir: string): Promise<Counts> {
 		counts.otherAssets++;
 	}
 	return counts;
-}
+};
 
-async function main(): Promise<void> {
+const main = async (): Promise<void> => {
 	const options = parseArgs(process.argv.slice(2));
 	if (options === null) {
 		process.exitCode = 1;
@@ -135,6 +135,6 @@ async function main(): Promise<void> {
 		);
 		process.exitCode = 1;
 	}
-}
+};
 
 void main();

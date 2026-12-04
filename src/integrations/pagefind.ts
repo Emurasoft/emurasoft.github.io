@@ -16,7 +16,7 @@ const MAX_FRAGMENTS = 50;
  * and Chinese/Japanese segmentation, and write the bundle inside the language
  * folder. The hook runs last because it must see the final page layout.
  */
-export function pagefindIntegration(): AstroIntegration {
+export const pagefindIntegration = (): AstroIntegration => {
 	return {
 		name: 'help-pagefind',
 		hooks: {
@@ -46,4 +46,4 @@ export function pagefindIntegration(): AstroIntegration {
 			},
 		},
 	};
-}
+};

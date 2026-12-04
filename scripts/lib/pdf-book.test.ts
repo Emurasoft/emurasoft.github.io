@@ -11,9 +11,9 @@ import {
 
 const PAGE = { docname: 'notice/index', title: 'Notices', depth: 1, chapter: true, anchor: 'page-0001' };
 
-function target(anchor: string, ids: readonly string[]): PageTarget {
+const target = (anchor: string, ids: readonly string[]): PageTarget => {
 	return { anchor, ids: new Set(ids) };
-}
+};
 
 describe('deriveChapterDocnames', () => {
 	test('demotes a top-level page reachable through a regular child', () => {
@@ -213,9 +213,9 @@ describe('rewriteCrossPageLinks', () => {
 		['/en/notice/range', target('page-0002', ['range'])],
 	]);
 
-	function rewrite(source: string): string {
+	const rewrite = (source: string): string => {
 		return rewriteCrossPageLinks(source, targets);
-	}
+	};
 
 	test('resolves cross-page fragments, page links, and unknown fragments', () => {
 		expect(

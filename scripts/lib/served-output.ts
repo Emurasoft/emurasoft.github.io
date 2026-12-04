@@ -8,7 +8,7 @@ const SCHEME = /^[A-Za-z][A-Za-z0-9+.-]*:/;
 export type UrlResolution = { status: 'external' } | { status: 'missing' } | { status: 'found'; file: string };
 
 /** The served URL for a built HTML file, used as the base for relative links. */
-export function pageUrlForOutputFile(file: string): string {
+export const pageUrlForOutputFile = (file: string): string => {
 	const normalized = file.split('\\').join('/');
 	let pathname: string;
 	if (normalized === 'index.html') {
@@ -21,13 +21,13 @@ export function pageUrlForOutputFile(file: string): string {
 		pathname = `/${normalized}`;
 	}
 	return `${HELP_ORIGIN}${encodeURI(pathname)}`;
-}
+};
 
 /**
  * Resolve a link or image URL from a built page to a file under the output
  * root. External URLs, opaque schemes, fragments, and `/mcp` are skipped.
  */
-export function outputFileForUrl(root: string, url: string, pageUrl: string): UrlResolution {
+export const outputFileForUrl = (root: string, url: string, pageUrl: string): UrlResolution => {
 	const trimmed = url.trim();
 	if (trimmed.startsWith('#')) {
 		return { status: 'external' };
@@ -55,9 +55,9 @@ export function outputFileForUrl(root: string, url: string, pageUrl: string): Ur
 		return { status: 'external' };
 	}
 	return resolvePath(root, parsed.pathname);
-}
+};
 
-function resolvePath(root: string, pathname: string): UrlResolution {
+const resolvePath = (root: string, pathname: string): UrlResolution => {
 	const decoded = pathname.split('/').map(decodeSegment).join('/');
 	const relative = decoded.replace(/^\/+/, '');
 	const candidates = candidatesFor(relative, decoded.endsWith('/'));
@@ -67,9 +67,9 @@ function resolvePath(root: string, pathname: string): UrlResolution {
 		}
 	}
 	return { status: 'missing' };
-}
+};
 
-function candidatesFor(relative: string, trailingSlash: boolean): string[] {
+const candidatesFor = (relative: string, trailingSlash: boolean): string[] => {
 	if (relative === '') {
 		return ['index.html'];
 	}
@@ -80,12 +80,12 @@ function candidatesFor(relative: string, trailingSlash: boolean): string[] {
 		return [relative];
 	}
 	return [`${relative}.html`, `${relative}/index.html`, relative];
-}
+};
 
-function decodeSegment(segment: string): string {
+const decodeSegment = (segment: string): string => {
 	try {
 		return decodeURIComponent(segment);
 	} catch {
 		return segment;
 	}
-}
+};

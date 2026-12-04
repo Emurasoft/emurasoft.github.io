@@ -19,16 +19,16 @@ export interface SitemapUrl {
 const RESERVED: readonly string[] = RESERVED_ROUTES;
 
 /** Every URL a language's sitemap lists, sorted by `loc`. */
-export function sitemapUrls(lang: Lang): SitemapUrl[] {
+export const sitemapUrls = (lang: Lang): SitemapUrl[] => {
 	const docnames = getDocnames(lang).list.filter((docname) => docname !== '404');
 	for (const route of RESERVED) {
 		docnames.push(route);
 	}
 	const urls = docnames.map((docname) => buildUrl(lang, docname));
 	return urls.toSorted((a, b) => compareLoc(a.loc, b.loc));
-}
+};
 
-function buildUrl(lang: Lang, docname: string): SitemapUrl {
+const buildUrl = (lang: Lang, docname: string): SitemapUrl => {
 	const alternates: SitemapAlternate[] = [];
 	for (const other of LANGS) {
 		if (RESERVED.includes(docname) || hasDocname(other, docname)) {
@@ -40,9 +40,9 @@ function buildUrl(lang: Lang, docname: string): SitemapUrl {
 		lastmod: readLastmod(lang, docname),
 		alternates,
 	};
-}
+};
 
-function readLastmod(lang: Lang, docname: string): string | null {
+const readLastmod = (lang: Lang, docname: string): string | null => {
 	if (RESERVED.includes(docname)) {
 		return null;
 	}
@@ -51,9 +51,9 @@ function readLastmod(lang: Lang, docname: string): string | null {
 		throw new Error(`Missing sitemap lastmod for ${lang}/${docname}`);
 	}
 	return dates[docname];
-}
+};
 
-function compareLoc(a: string, b: string): number {
+const compareLoc = (a: string, b: string): number => {
 	if (a < b) {
 		return -1;
 	}
@@ -61,9 +61,9 @@ function compareLoc(a: string, b: string): number {
 		return 1;
 	}
 	return 0;
-}
+};
 
-export function renderSitemap(urls: readonly SitemapUrl[]): string {
+export const renderSitemap = (urls: readonly SitemapUrl[]): string => {
 	const lines = [
 		'<?xml version="1.0" encoding="UTF-8"?>',
 		'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
@@ -83,13 +83,13 @@ export function renderSitemap(urls: readonly SitemapUrl[]): string {
 	}
 	lines.push('</urlset>');
 	return `${lines.join('\n')}\n`;
-}
+};
 
-function escapeXml(value: string): string {
+const escapeXml = (value: string): string => {
 	return value
 		.replaceAll('&', '&amp;')
 		.replaceAll('<', '&lt;')
 		.replaceAll('>', '&gt;')
 		.replaceAll('"', '&quot;')
 		.replaceAll("'", '&apos;');
-}
+};

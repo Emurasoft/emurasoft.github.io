@@ -20,12 +20,12 @@ interface Options {
 	docker: boolean;
 }
 
-function fail(message: string): never {
+const fail: (message: string) => never = (message: string): never => {
 	console.error(message);
 	process.exit(1);
-}
+};
 
-function parseArgs(args: readonly string[]): Options {
+const parseArgs = (args: readonly string[]): Options => {
 	let limit: number | null = null;
 	let htmlOnly = false;
 	let docker = false;
@@ -56,22 +56,22 @@ function parseArgs(args: readonly string[]): Options {
 		fail('PDF generation supports only English (en) for now.');
 	}
 	return { lang: 'en', limit, htmlOnly, docker };
-}
+};
 
-function succeeds(command: string, args: readonly string[]): boolean {
+const succeeds = (command: string, args: readonly string[]): boolean => {
 	const result = spawnSync(command, args, { stdio: 'ignore', cwd: ROOT });
 	return result.error === undefined && result.status === 0;
-}
+};
 
-function run(command: string, args: readonly string[]): number {
+const run = (command: string, args: readonly string[]): number => {
 	const result = spawnSync(command, args, { stdio: 'inherit', cwd: ROOT });
 	if (result.error !== undefined) {
 		fail(`${command}: ${result.error.message}`);
 	}
 	return result.status ?? 1;
-}
+};
 
-function selectRenderer(forceDocker: boolean): 'native' | 'docker' {
+const selectRenderer = (forceDocker: boolean): 'native' | 'docker' => {
 	if (forceDocker) {
 		if (!succeeds('docker', ['info'])) {
 			fail(WEASYPRINT_MISSING);
@@ -85,16 +85,16 @@ function selectRenderer(forceDocker: boolean): 'native' | 'docker' {
 		return 'docker';
 	}
 	fail(WEASYPRINT_MISSING);
-}
+};
 
-function renderWithNative(): void {
+const renderWithNative = (): void => {
 	const status = run('weasyprint', ['-s', STYLESHEET_PATH, HTML_PATH, PDF_PATH]);
 	if (status !== 0) {
 		fail(`WeasyPrint exited with exit code ${status}.`);
 	}
-}
+};
 
-function renderWithDocker(): void {
+const renderWithDocker = (): void => {
 	if (!succeeds('docker', ['image', 'inspect', DOCKER_IMAGE])) {
 		console.log(`pdf: building the ${DOCKER_IMAGE} image`);
 		const status = run('docker', ['build', '-t', DOCKER_IMAGE, '-f', 'pdf/Dockerfile', 'pdf']);
@@ -120,9 +120,9 @@ function renderWithDocker(): void {
 	if (status !== 0) {
 		fail(`WeasyPrint exited with exit code ${status}.`);
 	}
-}
+};
 
-function verifyPdf(): void {
+const verifyPdf = (): void => {
 	const path = resolve(ROOT, PDF_PATH);
 	if (!existsSync(path)) {
 		fail(`WeasyPrint did not write ${PDF_PATH}.`);
@@ -138,9 +138,9 @@ function verifyPdf(): void {
 		}
 	}
 	console.log(`pdf: wrote ${PDF_PATH}`);
-}
+};
 
-function main(): void {
+const main = (): void => {
 	const options = parseArgs(process.argv.slice(2));
 	const startedAt = performance.now();
 	const structure = buildBookStructure({ lang: options.lang, limit: options.limit });
@@ -163,6 +163,6 @@ function main(): void {
 	const renderSeconds = ((performance.now() - renderStartedAt) / 1000).toFixed(1);
 	const totalSeconds = ((performance.now() - startedAt) / 1000).toFixed(1);
 	console.log(`pdf: rendered in ${renderSeconds}s (total ${totalSeconds}s)`);
-}
+};
 
 main();

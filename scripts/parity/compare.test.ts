@@ -47,13 +47,13 @@ describe('DELIBERATE_EXCLUSIONS', () => {
 	});
 });
 
-function heading(level: number, text: string, id: string | null): HeadingFact {
+const heading = (level: number, text: string, id: string | null): HeadingFact => {
 	return { level, text, id };
-}
+};
 
-function toc(level: number, text: string, href: string): TocFact {
+const toc = (level: number, text: string, href: string): TocFact => {
 	return { level, text, href };
-}
+};
 
 describe('resolveHeadingIds', () => {
 	test('keeps an id the capture recorded', () => {

@@ -22,7 +22,7 @@ const CHECKS: Check[] = [
 	{ script: 'check:parity', args: ['dist/web'] },
 ];
 
-async function runCheck(check: Check): Promise<CheckResult> {
+const runCheck = async (check: Check): Promise<CheckResult> => {
 	try {
 		const child = Bun.spawn(['bun', 'run', check.script, ...check.args], {
 			stdout: 'pipe',
@@ -41,16 +41,16 @@ async function runCheck(check: Check): Promise<CheckResult> {
 		const stderr = `check-all: ${check.script} could not start: ${message}\n`;
 		return { script: check.script, stdout: '', stderr, ok: false };
 	}
-}
+};
 
-function write(text: string, stream: { write(chunk: string): unknown }): void {
+const write = (text: string, stream: { write(chunk: string): unknown }): void => {
 	if (text.length === 0) {
 		return;
 	}
 	stream.write(text.endsWith('\n') ? text : `${text}\n`);
-}
+};
 
-function print(result: CheckResult, grouped: boolean): void {
+const printResult = (result: CheckResult, grouped: boolean): void => {
 	if (grouped) {
 		console.log(`::group::${result.script}`);
 	}
@@ -59,19 +59,19 @@ function print(result: CheckResult, grouped: boolean): void {
 	if (grouped) {
 		console.log('::endgroup::');
 	}
-}
+};
 
-async function main(): Promise<void> {
+const main = async (): Promise<void> => {
 	const results = await Promise.all(CHECKS.map((check) => runCheck(check)));
 	const grouped = process.env.GITHUB_ACTIONS === 'true';
 	for (const result of results) {
-		print(result, grouped);
+		printResult(result, grouped);
 	}
 	const failed = results.filter((result) => !result.ok).length;
 	if (failed > 0) {
 		console.error(`check-all: ${failed} of ${CHECKS.length} checks failed`);
 		process.exitCode = 1;
 	}
-}
+};
 
 void main();

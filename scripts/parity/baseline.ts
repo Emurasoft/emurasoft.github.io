@@ -20,24 +20,24 @@ export interface BaselineData {
 	root: RootFact;
 }
 
-async function readText(path: string): Promise<string> {
+const readText = async (path: string): Promise<string> => {
 	const file = Bun.file(path);
 	if (!(await file.exists())) {
 		throw new Error(`missing baseline file: ${path}`);
 	}
 	return file.text();
-}
+};
 
-async function readJson<T>(path: string): Promise<T> {
+const readJson = async <T>(path: string): Promise<T> => {
 	const text = await readText(path);
 	try {
 		return JSON.parse(text) as T;
 	} catch (error) {
 		throw new Error(`${path}: invalid JSON: ${(error as Error).message}`, { cause: error });
 	}
-}
+};
 
-async function readPages(lang: Lang, path: string): Promise<PageFact[]> {
+const readPages = async (lang: Lang, path: string): Promise<PageFact[]> => {
 	const text = await readText(path);
 	const pages: PageFact[] = [];
 	for (const line of text.split(/\r?\n/)) {
@@ -47,10 +47,10 @@ async function readPages(lang: Lang, path: string): Promise<PageFact[]> {
 		pages.push(JSON.parse(line) as PageFact);
 	}
 	return pages;
-}
+};
 
 /** Load every file in the baseline fixture. */
-export async function loadBaseline(directory: string): Promise<BaselineData> {
+export const loadBaseline = async (directory: string): Promise<BaselineData> => {
 	const pages = {} as Record<Lang, PageFact[]>;
 	const nav = {} as Record<Lang, NavFact>;
 	const sitemaps = {} as Record<Lang, SitemapFact>;
@@ -71,4 +71,4 @@ export async function loadBaseline(directory: string): Promise<BaselineData> {
 		localized,
 		root: await readJson<RootFact>(`${directory}/root.json`),
 	};
-}
+};

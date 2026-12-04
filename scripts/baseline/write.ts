@@ -23,11 +23,11 @@ export interface FixtureData {
 	root: RootFact;
 }
 
-export function json(value: unknown): string {
+export const json = (value: unknown): string => {
 	return `${JSON.stringify(value, null, 2)}\n`;
-}
+};
 
-export async function writeFixture(directory: string, data: FixtureData): Promise<void> {
+export const writeFixture = async (directory: string, data: FixtureData): Promise<void> => {
 	await rm(directory, { recursive: true, force: true });
 	for (const sub of ['pages', 'nav', 'sitemaps', 'generated']) {
 		await mkdir(`${directory}/${sub}`, { recursive: true });
@@ -46,9 +46,9 @@ export async function writeFixture(directory: string, data: FixtureData): Promis
 		await Bun.write(`${directory}/sitemaps/${lang}.json`, json(data.sitemaps[lang]));
 		await Bun.write(`${directory}/generated/${lang}.json`, json(data.generated[lang]));
 	}
-}
+};
 
-async function listFiles(directory: string, prefix = ''): Promise<string[]> {
+const listFiles = async (directory: string, prefix = ''): Promise<string[]> => {
 	let entries;
 	try {
 		entries = await readdir(directory, { withFileTypes: true });
@@ -65,9 +65,9 @@ async function listFiles(directory: string, prefix = ''): Promise<string[]> {
 		}
 	}
 	return files.toSorted();
-}
+};
 
-export async function directoriesEqual(a: string, b: string): Promise<boolean> {
+export const directoriesEqual = async (a: string, b: string): Promise<boolean> => {
 	const aStat = await stat(a).catch(() => null);
 	const bStat = await stat(b).catch(() => null);
 	if (!aStat || !bStat) {
@@ -89,14 +89,14 @@ export async function directoriesEqual(a: string, b: string): Promise<boolean> {
 		}
 	}
 	return true;
-}
+};
 
-export async function replaceDirectory(temp: string, target: string): Promise<void> {
+export const replaceDirectory = async (temp: string, target: string): Promise<void> => {
 	await rm(target, { recursive: true, force: true });
 	await rename(temp, target);
-}
+};
 
-export function buildReadme(freeze: FreezeFact): string {
+export const buildReadme = (freeze: FreezeFact): string => {
 	const pageRows = LANGS.map((lang) => `| ${lang} | ${freeze.expectedPages[lang].toLocaleString('en-US')} |`).join(
 		'\n',
 	);
@@ -181,4 +181,4 @@ These are recorded as Sphinx produced them, but later steps intentionally change
 - The five hreflang alternates emitted for every URL even when a translation is missing; \`existingAlternates\` is the derived, existence-filtered view and is not Sphinx output.
 - The redirect \`.html\` hop in \`targetRaw\` (the main plan's D8 normalizes it).
 `;
-}
+};

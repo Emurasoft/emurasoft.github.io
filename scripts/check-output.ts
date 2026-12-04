@@ -19,11 +19,11 @@ const ROOT_FILES = ['index.html', '404.html', 'robots.txt', 'sitemap_index.xml',
 const SITEMAP_FILES = LANGS.map((lang) => `${lang}/sitemap.xml`);
 const REDIRECTS = legacyRedirectsData as LegacyRedirect[];
 
-function normalize(path: string): string {
+const normalize = (path: string): string => {
 	return path.split('\\').join('/');
-}
+};
 
-async function listExpectedOutputs(): Promise<Set<string>> {
+const listExpectedOutputs = async (): Promise<Set<string>> => {
 	const expected = new Set<string>();
 	for (const lang of LANGS) {
 		const contentRoot = `src/content/help/${lang}`;
@@ -38,9 +38,9 @@ async function listExpectedOutputs(): Promise<Set<string>> {
 		expected.add(redirectOutputFile(redirect));
 	}
 	return expected;
-}
+};
 
-async function listActualOutputs(): Promise<Set<string>> {
+const listActualOutputs = async (): Promise<Set<string>> => {
 	const actual = new Set<string>();
 	for (const lang of LANGS) {
 		const directory = join(ROOT, OUT_DIR, lang);
@@ -52,17 +52,17 @@ async function listActualOutputs(): Promise<Set<string>> {
 		}
 	}
 	return actual;
-}
+};
 
-function checkFiles(files: string[], problems: string[]): void {
+const checkFiles = (files: string[], problems: string[]): void => {
 	for (const file of files) {
 		if (!existsSync(join(ROOT, OUT_DIR, file))) {
 			problems.push(`missing output: ${file}`);
 		}
 	}
-}
+};
 
-async function main(): Promise<void> {
+const main = async (): Promise<void> => {
 	const problems: string[] = [];
 	const expected = await listExpectedOutputs();
 	const actual = await listActualOutputs();
@@ -90,6 +90,6 @@ async function main(): Promise<void> {
 	console.log(
 		`Checked ${pageCount} content pages, ${REDIRECTS.length} redirect pages, ${ROOT_FILES.length} root files, and ${SITEMAP_FILES.length} sitemaps.`,
 	);
-}
+};
 
 void main();

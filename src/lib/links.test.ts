@@ -2,6 +2,14 @@ import { describe, expect, test } from 'bun:test';
 import type { ContentIndexItem } from './content-index';
 import { resolveHelpLink } from './links';
 
+const makeIndex = (docnames: string[]): Map<string, ContentIndexItem> => {
+	const index = new Map<string, ContentIndexItem>();
+	for (const docname of docnames) {
+		index.set(docname, { lang: 'en', docname, title: docname, orphan: false, sourcePath: `en/${docname}.md` });
+	}
+	return index;
+};
+
 const INDEX = makeIndex([
 	'index',
 	'cmd/index',
@@ -10,14 +18,6 @@ const INDEX = makeIndex([
 	'howto/index',
 	'howto/file/index',
 ]);
-
-function makeIndex(docnames: string[]): Map<string, ContentIndexItem> {
-	const index = new Map<string, ContentIndexItem>();
-	for (const docname of docnames) {
-		index.set(docname, { lang: 'en', docname, title: docname, orphan: false, sourcePath: `en/${docname}.md` });
-	}
-	return index;
-}
 
 describe('resolveHelpLink', () => {
 	test('resolves a same-page link', () => {

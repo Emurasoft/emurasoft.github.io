@@ -11,15 +11,15 @@ export const MODES = ['light', 'dark', 'darkest'] as const;
 
 export type ThemeMode = (typeof MODES)[number];
 
-export function isThemeMode(value: string | null | undefined): value is ThemeMode {
+export const isThemeMode = (value: string | null | undefined): value is ThemeMode => {
 	return MODES.some((mode) => mode === value);
-}
+};
 
-export function nextThemeMode(mode: ThemeMode): ThemeMode {
+export const nextThemeMode = (mode: ThemeMode): ThemeMode => {
 	return MODES[(MODES.indexOf(mode) + 1) % MODES.length];
-}
+};
 
-export function resolveThemeMode(stored: string | null, prefersDark: boolean): ThemeMode {
+export const resolveThemeMode = (stored: string | null, prefersDark: boolean): ThemeMode => {
 	if (isThemeMode(stored)) {
 		return stored;
 	}
@@ -27,4 +27,4 @@ export function resolveThemeMode(stored: string | null, prefersDark: boolean): T
 		return 'dark';
 	}
 	return 'light';
-}
+};

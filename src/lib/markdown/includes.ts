@@ -19,7 +19,7 @@ const OPTION = /^\s*:[A-Za-z0-9_-]+:/;
  * Shift included ATX headings so the first one nests under the last page
  * heading. The included file keeps its own relative structure.
  */
-export function normalizeIncludedHeadings(text: string, currentDepth: number): IncludedText {
+export const normalizeIncludedHeadings = (text: string, currentDepth: number): IncludedText => {
 	const lines = text.split(/\r?\n/);
 	const stack: number[] = [];
 	let lastDepth = currentDepth;
@@ -52,7 +52,7 @@ export function normalizeIncludedHeadings(text: string, currentDepth: number): I
 		lastDepth = depth;
 	}
 	return { text: lines.join('\n'), lastDepth };
-}
+};
 
 /**
  * Splice top-level `{include}` fences into the mdast tree as raw Markdown.
@@ -89,12 +89,12 @@ export const helpIncludesPlugin = defineMdastPlugin({
 	},
 });
 
-export function expandInclude(
+export const expandInclude = (
 	node: Code,
 	pageDirectory: string,
 	sourcePath: string,
 	currentDepth: number,
-): IncludedText {
+): IncludedText => {
 	const includePath = node.meta?.trim() ?? '';
 	if (includePath === '') {
 		throw new Error(`Include directive is missing a file path in ${sourcePath}`);
@@ -110,4 +110,4 @@ export function expandInclude(
 		throw new Error(`Missing include file "${includePath}" in ${sourcePath}`);
 	}
 	return normalizeIncludedHeadings(contents, currentDepth);
-}
+};

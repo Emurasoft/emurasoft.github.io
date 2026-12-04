@@ -21,14 +21,14 @@ export const DELIBERATE_EXCLUSIONS = [
 	},
 ] as const;
 
-export function isExcluded(record: string, field: string): boolean {
+export const isExcluded = (record: string, field: string): boolean => {
 	return DELIBERATE_EXCLUSIONS.some((entry) => entry.record === record && entry.fields.some((name) => name === field));
-}
+};
 
 /** Collapse whitespace and stamp the copyright year so parity survives a rollover. */
-export function normalizeFooterText(text: string): string {
+export const normalizeFooterText = (text: string): string => {
 	return normalizeText(text).replaceAll(/\b\d{4}(?= Emurasoft)/g, 'YEAR');
-}
+};
 
 export interface HeadingFact {
 	level: number;
@@ -52,11 +52,11 @@ export interface TocFact {
  * its own and its id is not compared. Without a page TOC, only a missing id is
  * accepted from the built page.
  */
-export function resolveHeadingIds(
+export const resolveHeadingIds = (
 	expected: readonly HeadingFact[],
 	actual: readonly HeadingFact[],
 	pageToc: readonly TocFact[] | null,
-): HeadingFact[] {
+): HeadingFact[] => {
 	const resolved = expected.map((heading) => ({ ...heading }));
 	if (pageToc === null) {
 		for (let index = 0; index < resolved.length; index++) {
@@ -89,9 +89,9 @@ export function resolveHeadingIds(
 		heading.id = actual[index]?.id ?? null;
 	}
 	return resolved;
-}
+};
 
-function findTocEntry(pageToc: readonly TocFact[], start: number, heading: HeadingFact): number {
+const findTocEntry = (pageToc: readonly TocFact[], start: number, heading: HeadingFact): number => {
 	for (let index = start; index < pageToc.length; index++) {
 		const entry = pageToc[index];
 		if (entry.level === heading.level && entry.text === heading.text) {
@@ -99,7 +99,7 @@ function findTocEntry(pageToc: readonly TocFact[], start: number, heading: Headi
 		}
 	}
 	return -1;
-}
+};
 
 export interface ParityProblem {
 	where: string;
@@ -108,18 +108,18 @@ export interface ParityProblem {
 	actual: unknown;
 }
 
-export function compareField(
+export const compareField = (
 	problems: ParityProblem[],
 	where: string,
 	field: string,
 	expected: unknown,
 	actual: unknown,
-): void {
+): void => {
 	if (JSON.stringify(expected) !== JSON.stringify(actual)) {
 		problems.push({ where, field, expected, actual });
 	}
-}
+};
 
-export function formatProblem(problem: ParityProblem): string {
+export const formatProblem = (problem: ParityProblem): string => {
 	return `check-parity: ${problem.where} ${problem.field}: expected ${JSON.stringify(problem.expected)}, got ${JSON.stringify(problem.actual)}`;
-}
+};

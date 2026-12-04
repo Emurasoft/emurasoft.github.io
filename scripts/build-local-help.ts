@@ -28,39 +28,39 @@ const ZIP_LEVEL = 6;
 
 const REDIRECTS = new Set((legacyRedirectsData as LegacyRedirect[]).map(redirectOutputFile));
 
-function normalize(path: string): string {
+const normalize = (path: string): string => {
 	return path.split('\\').join('/');
-}
+};
 
-function loadAllowlist(): ReadonlySet<string> {
+const loadAllowlist = (): ReadonlySet<string> => {
 	if (!Array.isArray(allowlistData) || !allowlistData.every((item) => typeof item === 'string')) {
 		throw new Error('Invalid link allowlist');
 	}
 	return new Set(allowlistData);
-}
+};
 
-function fail(message: string): never {
+const fail: (message: string) => never = (message: string): never => {
 	console.error(`local-help: ${message}`);
 	process.exit(1);
-}
+};
 
-function isExcluded(lang: Lang, relative: string): boolean {
+const isExcluded = (lang: Lang, relative: string): boolean => {
 	if (relative === 'pagefind' || relative.startsWith('pagefind/')) {
 		// The archive ships the embedded runtime and index instead.
 		return true;
 	}
 	return REDIRECTS.has(`${lang}/${relative}`) || relative === '404.html' || relative === 'sitemap.xml';
-}
+};
 
-function targetPath(lang: Lang, relative: string): string {
+const targetPath = (lang: Lang, relative: string): string => {
 	return join(HELP_ROOT, lang, relative);
-}
+};
 
-function ensureParent(path: string): void {
+const ensureParent = (path: string): void => {
 	mkdirSync(dirname(path), { recursive: true });
-}
+};
 
-async function copyLanguage(lang: Lang, problems: OfflineProblem[], ctx: OfflineContext): Promise<void> {
+const copyLanguage = async (lang: Lang, problems: OfflineProblem[], ctx: OfflineContext): Promise<void> => {
 	const sourceRoot = join(DIST_ROOT, lang);
 	for await (const relative of new Glob('**/*').scan({ cwd: sourceRoot, onlyFiles: true })) {
 		const withinLanguage = normalize(relative);
@@ -81,13 +81,13 @@ async function copyLanguage(lang: Lang, problems: OfflineProblem[], ctx: Offline
 			copyFileSync(source, target);
 		}
 	}
-}
+};
 
 /**
  * Write the embedded search scripts beside `search.html`: the Pagefind runtime
  * as a classic script and this language's index bytes.
  */
-async function writeOfflineSearch(lang: Lang): Promise<void> {
+const writeOfflineSearch = async (lang: Lang): Promise<void> => {
 	const bundleRoot = join(DIST_ROOT, lang, 'pagefind');
 	if (!existsSync(bundleRoot)) {
 		fail(`missing Pagefind bundle: dist/web/${lang}/pagefind (run bun run build)`);
@@ -124,15 +124,15 @@ async function writeOfflineSearch(lang: Lang): Promise<void> {
 	}
 	await writeLanguageFile(lang, 'pagefind-runtime.js', runtime);
 	await writeLanguageFile(lang, 'pagefind-offline-data.js', buildDataScript(lang, files));
-}
+};
 
-async function writeLanguageFile(lang: Lang, name: string, content: string): Promise<void> {
+const writeLanguageFile = async (lang: Lang, name: string, content: string): Promise<void> => {
 	const target = targetPath(lang, name);
 	ensureParent(target);
 	await Bun.write(target, content);
-}
+};
 
-async function copySharedAssets(problems: OfflineProblem[], allowlist: ReadonlySet<string>): Promise<void> {
+const copySharedAssets = async (problems: OfflineProblem[], allowlist: ReadonlySet<string>): Promise<void> => {
 	// The icons are copied before the stylesheets that reference them, so the
 	// SVG inlining below finds its targets.
 	for (const directory of ['_static', '_astro']) {
@@ -162,9 +162,9 @@ async function copySharedAssets(problems: OfflineProblem[], allowlist: ReadonlyS
 			}
 		}
 	}
-}
+};
 
-async function validateOfflineTree(allowlist: ReadonlySet<string>): Promise<OfflineProblem[]> {
+const validateOfflineTree = async (allowlist: ReadonlySet<string>): Promise<OfflineProblem[]> => {
 	const problems: OfflineProblem[] = [];
 	for (const lang of LANGS) {
 		const base = join(HELP_ROOT, lang);
@@ -189,9 +189,9 @@ async function validateOfflineTree(allowlist: ReadonlySet<string>): Promise<Offl
 		}
 	}
 	return problems;
-}
+};
 
-function isInternalRelative(value: string, allowlist: ReadonlySet<string>): boolean {
+const isInternalRelative = (value: string, allowlist: ReadonlySet<string>): boolean => {
 	const trimmed = value.trim();
 	if (trimmed === '' || trimmed.startsWith('#') || trimmed.startsWith('/')) {
 		return false;
@@ -200,9 +200,9 @@ function isInternalRelative(value: string, allowlist: ReadonlySet<string>): bool
 		return false;
 	}
 	return !isExternalHref(trimmed);
-}
+};
 
-function reportProblems(problems: OfflineProblem[]): void {
+const reportProblems = (problems: OfflineProblem[]): void => {
 	for (const problem of problems.slice(0, MAX_REPORTED)) {
 		if (problem.reason === 'inline-module') {
 			console.error(`local-help: ${problem.file}: inline module script cannot run from file://`);
@@ -215,9 +215,9 @@ function reportProblems(problems: OfflineProblem[]): void {
 	if (problems.length > MAX_REPORTED) {
 		console.error(`local-help: ... ${problems.length - MAX_REPORTED} more problems`);
 	}
-}
+};
 
-async function languageEntries(lang: Lang): Promise<Zippable> {
+const languageEntries = async (lang: Lang): Promise<Zippable> => {
 	const entries: Zippable = {};
 	const base = join(HELP_ROOT, lang);
 	for await (const relative of new Glob('**/*').scan({ cwd: base, onlyFiles: true })) {
@@ -225,16 +225,16 @@ async function languageEntries(lang: Lang): Promise<Zippable> {
 		entries[`Help/${lang}/${within}`] = new Uint8Array(await Bun.file(join(base, relative)).arrayBuffer());
 	}
 	return entries;
-}
+};
 
-async function writeArchive(name: string, entries: Zippable): Promise<void> {
+const writeArchive = async (name: string, entries: Zippable): Promise<void> => {
 	const data = zipSync(entries, { level: ZIP_LEVEL });
 	await Bun.write(join(OUT_ROOT, `${name}.zip`), data);
 	const size = (data.byteLength / 1024 / 1024).toFixed(1);
 	console.log(`local-help: ${name}.zip (${size} MiB)`);
-}
+};
 
-async function main(): Promise<void> {
+const main = async (): Promise<void> => {
 	if (!existsSync(DIST_ROOT)) {
 		fail('dist/web does not exist; run bun run build first');
 	}
@@ -263,6 +263,6 @@ async function main(): Promise<void> {
 		Object.assign(combined, await languageEntries(lang));
 	}
 	await writeArchive('archive', combined);
-}
+};
 
 void main();

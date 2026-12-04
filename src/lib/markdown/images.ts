@@ -7,7 +7,7 @@ import { helpPageInfo, imageFileExists, loadAllowlist } from './context';
  * Resolve a relative path to the served `_images` URL when the file exists in
  * `public/<lang>/_images`. Returns null for anything else.
  */
-export function imageAssetUrl(path: string, lang: Lang, imageExists: (basename: string) => boolean): string | null {
+export const imageAssetUrl = (path: string, lang: Lang, imageExists: (basename: string) => boolean): string | null => {
 	const trimmed = path.trim();
 	if (trimmed === '' || trimmed.startsWith('/') || trimmed.startsWith('#') || isExternalHref(trimmed)) {
 		return null;
@@ -18,19 +18,19 @@ export function imageAssetUrl(path: string, lang: Lang, imageExists: (basename: 
 		return null;
 	}
 	return `/${lang}/_images/${basename}${suffix}`;
-}
+};
 
 /**
  * Rewrite a Markdown image source to the served `_images` URL. Images that
  * are missing from `public/<lang>/_images` fail unless allowlisted.
  */
-export function rewriteImageUrl(
+export const rewriteImageUrl = (
 	src: string,
 	lang: Lang,
 	docname: string,
 	allowlist: ReadonlySet<string>,
 	imageExists: (basename: string) => boolean,
-): string {
+): string => {
 	const trimmed = src.trim();
 	if (trimmed === '' || trimmed.startsWith('/') || trimmed.startsWith('#') || isExternalHref(trimmed)) {
 		return src;
@@ -43,7 +43,7 @@ export function rewriteImageUrl(
 		return src;
 	}
 	throw new Error(`Unresolved internal image "${src}" in ${lang}/${docname}.md`);
-}
+};
 
 /**
  * Runs before Sätteri's collect-images plugin. Rewriting to a root-absolute
@@ -66,7 +66,7 @@ export const helpImagesPlugin = defineMdastPlugin({
 	},
 });
 
-function splitSuffix(src: string): { path: string; suffix: string } {
+const splitSuffix = (src: string): { path: string; suffix: string } => {
 	let path = src;
 	let suffix = '';
 	const hash = path.indexOf('#');
@@ -80,9 +80,9 @@ function splitSuffix(src: string): { path: string; suffix: string } {
 		path = path.slice(0, question);
 	}
 	return { path, suffix };
-}
+};
 
-function basenameOf(path: string): string {
+const basenameOf = (path: string): string => {
 	const slash = path.lastIndexOf('/');
 	const raw = slash >= 0 ? path.slice(slash + 1) : path;
 	try {
@@ -90,4 +90,4 @@ function basenameOf(path: string): string {
 	} catch {
 		return raw;
 	}
-}
+};

@@ -12,9 +12,9 @@ export const ROOT_REDIRECTS: Readonly<Record<string, string>> = {
 
 export const DEFAULT_ROOT_REDIRECT = '/en/';
 
-export function rootRedirectTarget(language: string | undefined): string {
+export const rootRedirectTarget = (language: string | undefined): string => {
 	if (language === undefined) {
 		return DEFAULT_ROOT_REDIRECT;
 	}
 	return ROOT_REDIRECTS[language] ?? DEFAULT_ROOT_REDIRECT;
-}
+};

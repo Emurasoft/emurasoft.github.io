@@ -52,21 +52,21 @@ const LOCALIZED_FIELDS = [
 	'searchPlaceholder',
 ] as const;
 
-async function readOutput(rootDir: string, file: string): Promise<string | null> {
+const readOutput = async (rootDir: string, file: string): Promise<string | null> => {
 	if (!existsSync(join(rootDir, file))) {
 		return null;
 	}
 	return Bun.file(join(rootDir, file)).text();
-}
+};
 
-function missingOutput(problems: ParityProblem[], file: string): void {
+const missingOutput = (problems: ParityProblem[], file: string): void => {
 	problems.push({ where: file, field: 'outputFile', expected: 'a built HTML file', actual: null });
-}
+};
 
-function extractionProblem(problems: ParityProblem[], file: string, error: unknown): void {
+const extractionProblem = (problems: ParityProblem[], file: string, error: unknown): void => {
 	const message = error instanceof Error ? error.message : String(error);
 	problems.push({ where: file, field: 'extract', expected: 'a parsable page', actual: message });
-}
+};
 
 /**
  * The Sphinx capture gave the homepage logo, which had no alt text, its file
@@ -75,16 +75,16 @@ function extractionProblem(problems: ParityProblem[], file: string, error: unkno
  */
 const PLACEHOLDER_ALT_SOURCE = /\/_static\/logo-minified-margins\.svg$/;
 
-function normalizeImages(images: PageFact['images']): PageFact['images'] {
+const normalizeImages = (images: PageFact['images']): PageFact['images'] => {
 	return images.map((image) => {
 		if (PLACEHOLDER_ALT_SOURCE.test(image.src)) {
 			return { src: image.src, alt: '' };
 		}
 		return image;
 	});
-}
+};
 
-async function checkPages(rootDir: string, lang: Lang, pages: readonly PageFact[]): Promise<ParityProblem[]> {
+const checkPages = async (rootDir: string, lang: Lang, pages: readonly PageFact[]): Promise<ParityProblem[]> => {
 	const problems: ParityProblem[] = [];
 	for (const expected of pages) {
 		const html = await readOutput(rootDir, expected.outputFile);
@@ -129,9 +129,9 @@ async function checkPages(rootDir: string, lang: Lang, pages: readonly PageFact[
 		}
 	}
 	return problems;
-}
+};
 
-async function checkNav(rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> {
+const checkNav = async (rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> => {
 	const problems: ParityProblem[] = [];
 	const homeFile = `${lang}/index.html`;
 	const homeHtml = await readOutput(rootDir, homeFile);
@@ -165,17 +165,17 @@ async function checkNav(rootDir: string, lang: Lang, data: BaselineData): Promis
 		}
 	}
 	return problems;
-}
+};
 
-function docnameSets(data: BaselineData): Record<Lang, Set<string>> {
+const docnameSets = (data: BaselineData): Record<Lang, Set<string>> => {
 	const sets = {} as Record<Lang, Set<string>>;
 	for (const lang of LANGS) {
 		sets[lang] = new Set(data.pages[lang].map((page) => page.docname));
 	}
 	return sets;
-}
+};
 
-async function checkSitemap(rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> {
+const checkSitemap = async (rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> => {
 	const problems: ParityProblem[] = [];
 	const file = `${lang}/sitemap.xml`;
 	const xml = await readOutput(rootDir, file);
@@ -203,9 +203,9 @@ async function checkSitemap(rootDir: string, lang: Lang, data: BaselineData): Pr
 		);
 	}
 	return problems;
-}
+};
 
-async function checkGenerated(rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> {
+const checkGenerated = async (rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> => {
 	const problems: ParityProblem[] = [];
 	const search = await readOutput(rootDir, `${lang}/search.html`);
 	const genindex = await readOutput(rootDir, `${lang}/genindex.html`);
@@ -220,13 +220,13 @@ async function checkGenerated(rootDir: string, lang: Lang, data: BaselineData): 
 		}
 	}
 	return problems;
-}
+};
 
-function findTutorial(pages: readonly PageFact[]): PageFact | null {
+const findTutorial = (pages: readonly PageFact[]): PageFact | null => {
 	return pages.find((page) => page.docname.startsWith('macro/tutorial/') && page.prevNext !== null) ?? null;
-}
+};
 
-async function checkLocalized(rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> {
+const checkLocalized = async (rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> => {
 	const problems: ParityProblem[] = [];
 	const home = await readOutput(rootDir, `${lang}/index.html`);
 	const search = await readOutput(rootDir, `${lang}/search.html`);
@@ -269,9 +269,9 @@ async function checkLocalized(rootDir: string, lang: Lang, data: BaselineData): 
 		extractionProblem(problems, `${lang}/index.html`, error);
 	}
 	return problems;
-}
+};
 
-async function checkRedirects(rootDir: string, lang: Lang): Promise<ParityProblem[]> {
+const checkRedirects = async (rootDir: string, lang: Lang): Promise<ParityProblem[]> => {
 	const problems: ParityProblem[] = [];
 	for (const redirect of REDIRECTS) {
 		if (redirect.lang !== lang) {
@@ -295,9 +295,9 @@ async function checkRedirects(rootDir: string, lang: Lang): Promise<ParityProble
 		}
 	}
 	return problems;
-}
+};
 
-function htmlLangOf(lang: Lang): string {
+const htmlLangOf = (lang: Lang): string => {
 	const HTML_LANG: Record<Lang, string> = {
 		en: 'en',
 		ja: 'ja',
@@ -306,17 +306,17 @@ function htmlLangOf(lang: Lang): string {
 		'zh-tw': 'zh-TW',
 	};
 	return HTML_LANG[lang];
-}
+};
 
-function toPath(value: string): string {
+const toPath = (value: string): string => {
 	return new URL(value, 'https://help.emeditor.com').pathname;
-}
+};
 
-function linesOf(text: string): string[] {
+const linesOf = (text: string): string[] => {
 	return text.replaceAll('\r\n', '\n').split('\n');
-}
+};
 
-async function checkRoot(rootDir: string, data: BaselineData): Promise<ParityProblem[]> {
+const checkRoot = async (rootDir: string, data: BaselineData): Promise<ParityProblem[]> => {
 	const problems: ParityProblem[] = [];
 	const indexHtml = await readOutput(rootDir, 'index.html');
 	const notFoundHtml = await readOutput(rootDir, '404.html');
@@ -362,9 +362,9 @@ async function checkRoot(rootDir: string, data: BaselineData): Promise<ParityPro
 		linesOf(sitemapIndex),
 	);
 	return problems;
-}
+};
 
-async function checkLanguage(rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> {
+const checkLanguage = async (rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> => {
 	const problems: ParityProblem[] = [];
 	problems.push(...(await checkPages(rootDir, lang, data.pages[lang])));
 	problems.push(...(await checkNav(rootDir, lang, data)));
@@ -373,9 +373,9 @@ async function checkLanguage(rootDir: string, lang: Lang, data: BaselineData): P
 	problems.push(...(await checkLocalized(rootDir, lang, data)));
 	problems.push(...(await checkRedirects(rootDir, lang)));
 	return problems;
-}
+};
 
-function parseArgs(argv: string[]): { rootDir: string; lang: Lang | null } | null {
+const parseArgs = (argv: string[]): { rootDir: string; lang: Lang | null } | null => {
 	let rootArg = DEFAULT_ROOT;
 	let lang: Lang | null = null;
 	for (let index = 0; index < argv.length; index++) {
@@ -394,9 +394,9 @@ function parseArgs(argv: string[]): { rootDir: string; lang: Lang | null } | nul
 		rootArg = arg;
 	}
 	return { rootDir: resolve(process.cwd(), rootArg), lang };
-}
+};
 
-async function main(): Promise<void> {
+const main = async (): Promise<void> => {
 	const args = parseArgs(process.argv.slice(2));
 	if (args === null) {
 		process.exitCode = 2;
@@ -434,6 +434,6 @@ async function main(): Promise<void> {
 		return;
 	}
 	console.log(`check-parity: ${langs.join(', ')} match the baseline.`);
-}
+};
 
 void main();

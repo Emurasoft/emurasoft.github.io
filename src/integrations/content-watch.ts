@@ -14,7 +14,7 @@ const DEBOUNCE_MS = 100;
  * reload the browser. Adding or deleting a file still needs a dev-server
  * restart because Astro caches the route list; edits reload in place.
  */
-export function contentWatchIntegration(): AstroIntegration {
+export const contentWatchIntegration = (): AstroIntegration => {
 	return {
 		name: 'help-content-watch',
 		hooks: {
@@ -32,7 +32,7 @@ export function contentWatchIntegration(): AstroIntegration {
 									const watchers: FSWatcher[] = [];
 									let timer: ReturnType<typeof setTimeout> | undefined;
 									let warned = false;
-									function reload(): void {
+									const reload = (): void => {
 										if (timer !== undefined) {
 											clearTimeout(timer);
 										}
@@ -41,7 +41,7 @@ export function contentWatchIntegration(): AstroIntegration {
 											clearSiteCache();
 											sendFullReload(server);
 										}, DEBOUNCE_MS);
-									}
+									};
 									for (const lang of LANGS) {
 										try {
 											watchers.push(watch(resolve(contentRoot, lang), { recursive: true }, reload));
@@ -54,7 +54,7 @@ export function contentWatchIntegration(): AstroIntegration {
 											}
 										}
 									}
-									function close(): void {
+									const close = (): void => {
 										if (timer !== undefined) {
 											clearTimeout(timer);
 											timer = undefined;
@@ -62,7 +62,7 @@ export function contentWatchIntegration(): AstroIntegration {
 										for (const watcher of watchers) {
 											watcher.close();
 										}
-									}
+									};
 									server.httpServer?.once('close', close);
 								},
 							},
@@ -72,8 +72,8 @@ export function contentWatchIntegration(): AstroIntegration {
 			},
 		},
 	};
-}
+};
 
-function sendFullReload(server: ViteDevServer): void {
+const sendFullReload = (server: ViteDevServer): void => {
 	server.hot.send({ type: 'full-reload' });
-}
+};

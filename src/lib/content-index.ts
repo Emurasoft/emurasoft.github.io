@@ -22,7 +22,7 @@ export interface ParsedEntryId {
 
 const NON_BREAKING_SPACE = ' ';
 
-export function parseEntryId(id: string): ParsedEntryId {
+export const parseEntryId = (id: string): ParsedEntryId => {
 	const separator = id.indexOf('/');
 	if (separator <= 0 || separator === id.length - 1) {
 		throw new Error(`Invalid Help entry id: ${id}`);
@@ -33,18 +33,21 @@ export function parseEntryId(id: string): ParsedEntryId {
 		throw new Error(`Unknown Help language in entry id: ${id}`);
 	}
 	return { lang, docname };
-}
+};
 
-export function extractTitle(markdown: string, sourcePath?: string): string {
+export const extractTitle = (markdown: string, sourcePath?: string): string => {
 	const heading = findFirstHeading(markdown);
 	if (heading === null) {
 		const location = sourcePath ?? 'Help page';
 		throw new Error(`${location} has no level-1 heading`);
 	}
 	return normalizeHeading(heading);
-}
+};
 
-export function buildContentIndex(lang: Lang, sources: readonly ContentIndexSource[]): Map<string, ContentIndexItem> {
+export const buildContentIndex = (
+	lang: Lang,
+	sources: readonly ContentIndexSource[],
+): Map<string, ContentIndexItem> => {
 	const index = new Map<string, ContentIndexItem>();
 	for (const source of sources) {
 		const parsed = parseEntryId(source.id);
@@ -64,9 +67,9 @@ export function buildContentIndex(lang: Lang, sources: readonly ContentIndexSour
 		});
 	}
 	return index;
-}
+};
 
-function findFirstHeading(markdown: string): string | null {
+const findFirstHeading = (markdown: string): string | null => {
 	const lines = markdown.split(/\r?\n/);
 	let index = consumeFrontmatter(lines);
 	let fenceMarker: string | null = null;
@@ -91,9 +94,9 @@ function findFirstHeading(markdown: string): string | null {
 		}
 	}
 	return null;
-}
+};
 
-function consumeFrontmatter(lines: readonly string[]): number {
+const consumeFrontmatter = (lines: readonly string[]): number => {
 	if (lines[0].replace(/^﻿/, '').trim() !== '---') {
 		return 0;
 	}
@@ -104,17 +107,17 @@ function consumeFrontmatter(lines: readonly string[]): number {
 		}
 	}
 	return 0;
-}
+};
 
-function normalizeHeading(text: string): string {
+const normalizeHeading = (text: string): string => {
 	return unescapeMarkdown(decodeEntities(text))
 		.replaceAll(NON_BREAKING_SPACE, ' ')
 		.replaceAll('\t', ' ')
 		.replaceAll(/ +/g, ' ')
 		.trim();
-}
+};
 
-function decodeEntities(text: string): string {
+const decodeEntities = (text: string): string => {
 	return text
 		.replaceAll(/&#x([0-9a-fA-F]+);/g, (_match: string, hex: string) => String.fromCodePoint(Number.parseInt(hex, 16)))
 		.replaceAll(/&#([0-9]+);/g, (_match: string, decimal: string) => String.fromCodePoint(Number.parseInt(decimal, 10)))
@@ -124,15 +127,15 @@ function decodeEntities(text: string): string {
 		.replaceAll('&gt;', '>')
 		.replaceAll('&quot;', '"')
 		.replaceAll('&#39;', "'");
-}
+};
 
-function unescapeMarkdown(text: string): string {
+const unescapeMarkdown = (text: string): string => {
 	return text.replaceAll(/\\(.)/g, (match: string, character: string) =>
 		isAsciiPunctuation(character) ? character : match,
 	);
-}
+};
 
-function isAsciiPunctuation(character: string): boolean {
+const isAsciiPunctuation = (character: string): boolean => {
 	const code = character.charCodeAt(0);
 	if (code < 33 || code > 126) {
 		return false;
@@ -141,4 +144,4 @@ function isAsciiPunctuation(character: string): boolean {
 	const isUpper = code >= 65 && code <= 90;
 	const isLower = code >= 97 && code <= 122;
 	return !isDigit && !isUpper && !isLower;
-}
+};

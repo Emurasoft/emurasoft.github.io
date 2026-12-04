@@ -55,18 +55,18 @@ export interface PageHeading {
 	id: string;
 }
 
-export function makeHeadingId(text: string): string {
+export const makeHeadingId = (text: string): string => {
 	const translated = translate(text.toLowerCase());
 	const ascii = translated.normalize('NFKD').replaceAll(/[^\p{ASCII}]/gu, '');
 	const normalized = ascii.trim().split(/\s+/).join(' ');
 	return normalized.replaceAll(NON_ID_CHARS, '-').replaceAll(NON_ID_AT_ENDS, '');
-}
+};
 
 /**
  * Assign IDs in document order with one shared fallback counter, mirroring
  * docutils' set_id() with Sphinx's auto_id_prefix of "id".
  */
-export function assignHeadingIds(texts: readonly string[]): string[] {
+export const assignHeadingIds = (texts: readonly string[]): string[] => {
 	const used = new Set<string>();
 	const ids: string[] = [];
 	let counter = 0;
@@ -84,7 +84,7 @@ export function assignHeadingIds(texts: readonly string[]): string[] {
 		ids.push(id);
 	}
 	return ids;
-}
+};
 
 export interface HeadingTargetItem {
 	text: string;
@@ -107,11 +107,11 @@ export interface HeadingTargetAssignment {
  * heading text yields no identifier; otherwise the target gets a span and the
  * heading keeps its generated ID.
  */
-export function assignHeadingIdsWithTargets(items: readonly HeadingTargetItem[]): HeadingTargetAssignment[] {
+export const assignHeadingIdsWithTargets = (items: readonly HeadingTargetItem[]): HeadingTargetAssignment[] => {
 	const used = new Set<string>();
 	const assignments: HeadingTargetAssignment[] = [];
 	let counter = 0;
-	function fallback(): string {
+	const fallback = (): string => {
 		let candidate: string;
 		do {
 			counter += 1;
@@ -119,7 +119,7 @@ export function assignHeadingIdsWithTargets(items: readonly HeadingTargetItem[])
 		} while (used.has(candidate));
 		used.add(candidate);
 		return candidate;
-	}
+	};
 	for (const item of items) {
 		const auto = makeHeadingId(item.text);
 		const target = item.target === null ? '' : makeHeadingId(item.target);
@@ -145,9 +145,9 @@ export function assignHeadingIdsWithTargets(items: readonly HeadingTargetItem[])
 		assignments.push({ id, spanId: null, targetId });
 	}
 	return assignments;
-}
+};
 
-function translate(text: string): string {
+const translate = (text: string): string => {
 	let out = '';
 	for (const character of text) {
 		const code = character.codePointAt(0);
@@ -167,4 +167,4 @@ function translate(text: string): string {
 		out += character;
 	}
 	return out;
-}
+};

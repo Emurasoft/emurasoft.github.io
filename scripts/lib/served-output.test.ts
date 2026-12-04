@@ -8,15 +8,15 @@ const PAGE_URL = 'https://help.emeditor.com/en/cmd/csv/align_center';
 
 let root: string;
 
-function createFile(relative: string): void {
+const createFile = (relative: string): void => {
 	const path = join(root, relative);
 	mkdirSync(dirname(path), { recursive: true });
 	writeFileSync(path, '');
-}
+};
 
-function resolve(url: string, pageUrl = PAGE_URL): ReturnType<typeof outputFileForUrl> {
+const resolve = (url: string, pageUrl = PAGE_URL): ReturnType<typeof outputFileForUrl> => {
 	return outputFileForUrl(root, url, pageUrl);
-}
+};
 
 beforeEach(() => {
 	root = mkdtempSync(join(tmpdir(), 'served-output-'));

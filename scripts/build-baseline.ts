@@ -50,11 +50,11 @@ interface RunResult {
 	exitCode: number;
 }
 
-async function run(
+const run = async (
 	command: string,
 	args: string[],
 	options: { cwd?: string; env?: Record<string, string>; inherit?: boolean } = {},
-): Promise<RunResult> {
+): Promise<RunResult> => {
 	const proc = Bun.spawn([command, ...args], {
 		cwd: options.cwd ?? ROOT,
 		env: options.env ? { ...process.env, ...options.env } : process.env,
@@ -65,21 +65,21 @@ async function run(
 	const stdout = options.inherit === true ? '' : await new Response(proc.stdout as ReadableStream).text();
 	const stderr = options.inherit === true ? '' : await new Response(proc.stderr as ReadableStream).text();
 	return { stdout, stderr, exitCode };
-}
+};
 
-async function git(args: string[]): Promise<string> {
+const git = async (args: string[]): Promise<string> => {
 	const result = await run('git', args);
 	if (result.exitCode !== 0) {
 		throw new Error(`git ${args.join(' ')} failed: ${result.stderr.trim()}`);
 	}
 	return result.stdout.trim();
-}
+};
 
-function format(value: number): string {
+const format = (value: number): string => {
 	return value.toLocaleString('en-US');
-}
+};
 
-async function preflight(): Promise<void> {
+const preflight = async (): Promise<void> => {
 	const dirty = await git(['status', '--porcelain', '--', ...CONTENT_PATHS]);
 	if (dirty.length > 0) {
 		throw new Error(DIRTY_MESSAGE);
@@ -96,17 +96,17 @@ async function preflight(): Promise<void> {
 	if (sphinx.exitCode !== 0 || version !== '8.2.3') {
 		throw new Error(`expected Sphinx 8.2.3, found ${version || 'none'}`);
 	}
-}
+};
 
-async function toolVersion(args: string[]): Promise<string> {
+const toolVersion = async (args: string[]): Promise<string> => {
 	const result = await run(PYTHON, args);
 	if (result.exitCode !== 0) {
 		throw new Error(result.stderr.trim());
 	}
 	return result.stdout.trim();
-}
+};
 
-async function buildFreeze(): Promise<FreezeFact> {
+const buildFreeze = async (): Promise<FreezeFact> => {
 	const [tagCommit, commit, commitDate, pythonVersion, mystParser] = await Promise.all([
 		git(['rev-list', '-n1', FREEZE_TAG]),
 		git(['rev-parse', 'HEAD']),
@@ -133,9 +133,9 @@ async function buildFreeze(): Promise<FreezeFact> {
 		expectedRedirects: EXPECTED_REDIRECTS,
 		expectedSitemaps: EXPECTED_SITEMAPS,
 	};
-}
+};
 
-async function buildLanguages(): Promise<void> {
+const buildLanguages = async (): Promise<void> => {
 	await rm(BUILD_ROOT, { recursive: true, force: true });
 	const versionFile = `${ROOT}/version`;
 	const original = Buffer.from(await Bun.file(versionFile).arrayBuffer());
@@ -171,20 +171,22 @@ async function buildLanguages(): Promise<void> {
 	} finally {
 		await Bun.write(versionFile, original);
 	}
-}
+};
 
-async function listHtml(directory: string): Promise<string[]> {
+const listHtml = async (directory: string): Promise<string[]> => {
 	const files: string[] = [];
 	for await (const relative of new Glob('**/*.html').scan({ cwd: directory })) {
 		files.push(relative.split('\\').join('/'));
 	}
 	return files.toSorted();
-}
+};
 
-async function extractLanguage(lang: Lang): Promise<{
+const extractLanguage = async (
+	lang: Lang,
+): Promise<{
 	pages: PageFact[];
 	samples: PageExtraction['sample'][];
-}> {
+}> => {
 	const languageRoot = `${BUILD_ROOT}/${lang}`;
 	const outputs = (await listHtml(languageRoot)).filter((file) => file !== 'search.html' && file !== 'genindex.html');
 	const pages: PageFact[] = [];
@@ -205,9 +207,9 @@ async function extractLanguage(lang: Lang): Promise<{
 		pages: order.map((item) => item.page),
 		samples: order.map((item) => item.sample),
 	};
-}
+};
 
-async function checkRawTree(pages: Record<Lang, PageFact[]>): Promise<void> {
+const checkRawTree = async (pages: Record<Lang, PageFact[]>): Promise<void> => {
 	for (const lang of LANGS) {
 		for (const page of pages[lang]) {
 			if (!(await Bun.file(`${BUILD_ROOT}/${page.outputFile}`).exists())) {
@@ -223,9 +225,9 @@ async function checkRawTree(pages: Record<Lang, PageFact[]>): Promise<void> {
 			}
 		}
 	}
-}
+};
 
-async function extractRedirects(docnames: Record<Lang, Set<string>>): Promise<RedirectFact[]> {
+const extractRedirects = async (docnames: Record<Lang, Set<string>>): Promise<RedirectFact[]> => {
 	const redirects: RedirectFact[] = [];
 	for (const lang of LANGS) {
 		const directory = `${ROOT}/_add_to_build/${lang}`;
@@ -241,9 +243,9 @@ async function extractRedirects(docnames: Record<Lang, Set<string>>): Promise<Re
 		}
 	}
 	return redirects;
-}
+};
 
-async function findTutorialHtml(lang: Lang, pages: PageFact[]): Promise<string> {
+const findTutorialHtml = async (lang: Lang, pages: PageFact[]): Promise<string> => {
 	for (const page of pages) {
 		if (!page.docname.startsWith('macro/tutorial/') || page.docname === 'macro/tutorial/index') {
 			continue;
@@ -254,13 +256,13 @@ async function findTutorialHtml(lang: Lang, pages: PageFact[]): Promise<string> 
 		}
 	}
 	throw new Error(`${lang}: no macro tutorial page with a next/previous block`);
-}
+};
 
-function logCaptureSummary(
+const logCaptureSummary = (
 	pages: Record<Lang, PageFact[]>,
 	redirects: RedirectFact[],
 	sitemaps: FixtureData['sitemaps'],
-): void {
+): void => {
 	const totalPages = LANGS.reduce((sum, lang) => sum + pages[lang].length, 0);
 	const pageCounts = LANGS.map((lang) => `${lang} ${format(pages[lang].length)}`).join(', ');
 	console.log(`baseline: pages ${format(totalPages)} (${pageCounts})`);
@@ -273,9 +275,9 @@ function logCaptureSummary(
 	const external = redirects.filter((redirect) => redirect.external).length;
 	console.log(`baseline: redirects ${format(redirects.length)} (${redirectCounts}), ${external} external`);
 	console.log(`baseline: sitemaps ${LANGS.map((lang) => format(sitemaps[lang].urls.length)).join(' / ')}`);
-}
+};
 
-async function capture(): Promise<void> {
+const capture = async (): Promise<void> => {
 	await preflight();
 	const freeze = await buildFreeze();
 	console.log(`baseline: freeze ${freeze.commit.slice(0, 9)} (pre-move HEAD), version ${freeze.version}`);
@@ -342,17 +344,17 @@ async function capture(): Promise<void> {
 		throw error;
 	}
 	console.log('baseline: verified');
-}
+};
 
-function usage(): void {
+const usage = (): void => {
 	console.log(`Usage: bun run baseline [--verify]
 
   (no flags)  Build all five languages and capture tests/fixtures/baseline
   --verify    Check the committed fixture without building
   --help      Show this help`);
-}
+};
 
-async function main(): Promise<void> {
+const main = async (): Promise<void> => {
 	const args = process.argv.slice(2);
 	if (args.includes('--help')) {
 		usage();
@@ -384,6 +386,6 @@ async function main(): Promise<void> {
 		console.error(`baseline: ${(error as Error).message}`);
 		process.exitCode = 1;
 	}
-}
+};
 
 void main();

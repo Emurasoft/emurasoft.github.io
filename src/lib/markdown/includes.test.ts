@@ -7,9 +7,9 @@ import type { Code } from 'mdast';
 import { markdownToHtml } from 'satteri';
 import { expandInclude, helpIncludesPlugin, normalizeIncludedHeadings } from './includes';
 
-function includeNode(meta: string | null, value = ''): Code {
+const includeNode = (meta: string | null, value = ''): Code => {
 	return { type: 'code', lang: '{include}', meta, value };
-}
+};
 
 describe('normalizeIncludedHeadings', () => {
 	test('nests the first heading under the page heading', () => {
