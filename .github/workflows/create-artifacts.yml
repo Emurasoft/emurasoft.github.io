@@ -38,7 +38,7 @@ jobs:
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.4.4
+          bun-version-file: .bun-version
       - name: Cache Bun packages
         uses: actions/cache@v6
         with:
