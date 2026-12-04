@@ -103,6 +103,12 @@ export interface PageExtractOptions {
 	contentMarker?: string;
 	/** The tag that encloses the content region. Defaults to `div`. */
 	contentTag?: string;
+	/**
+	 * Read the current link from this attribute on the sidebar element instead
+	 * of from `li.current` inside the branch, whose markup the Astro layout
+	 * draws at runtime instead of server-rendering.
+	 */
+	sidebarCurrentAttribute?: string;
 }
 
 const walkHeadings = (node: HTMLElement, out: HTMLElement[]): void => {
@@ -274,6 +280,28 @@ const readVisibleToctrees = (body: HTMLElement, outputFile: string): NavEntry[] 
 	return entries;
 };
 
+const readSidebarSample = (
+	sidebarElement: HTMLElement,
+	outputFile: string,
+	url: string,
+	currentAttribute: string | undefined,
+): SidebarSample => {
+	const sample = readSidebar(sidebarElement, outputFile, url);
+	if (currentAttribute === undefined) {
+		return sample;
+	}
+	const sidebarRoot = sidebarElement.querySelector('.sphinxsidebar');
+	if (sidebarRoot === null) {
+		throw new Error(`${outputFile}: no sidebar element`);
+	}
+	const value = (sidebarRoot.getAttribute(currentAttribute) ?? '').trim();
+	let current: string | null = value;
+	if (value === '') {
+		current = null;
+	}
+	return { ...sample, current };
+};
+
 export interface PageExtraction {
 	fact: PageFact;
 	sample: SidebarSample;
@@ -335,7 +363,7 @@ export const extractPage = (
 	if (!sidebarElement) {
 		throw new Error(`${outputFile}: no sidebar`);
 	}
-	const sample = readSidebar(sidebarElement, outputFile, url);
+	const sample = readSidebarSample(sidebarElement, outputFile, url, options.sidebarCurrentAttribute);
 
 	const fact: PageFact = {
 		docname,

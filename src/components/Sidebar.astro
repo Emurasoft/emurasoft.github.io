@@ -1,17 +1,19 @@
 ---
+import type { Lang } from '../lib/langs';
 import type { Nav, NavNode, SidebarState } from '../lib/nav';
+import { sidebarNavSource, sidebarNavSrc } from '../lib/sidebar-nav';
 import SidebarToggleButton from './SidebarToggleButton.astro';
 
 interface Props {
+	lang: Lang;
 	nav: Nav;
 	state: SidebarState;
 	docname: string;
 }
 
-const { nav, state, docname } = Astro.props;
+const { lang, nav, state, docname } = Astro.props;
 const section = state.section;
 const current = state.current;
-const children = section === null ? [] : nav.sections[section.href];
 
 const isSectionCurrent = (node: NavNode): boolean => {
 	return section !== null && node.href === section.href;
@@ -19,10 +21,6 @@ const isSectionCurrent = (node: NavNode): boolean => {
 
 const isAnchorCurrent = (node: NavNode): boolean => {
 	return node.docname !== null && node.docname === docname;
-};
-
-const isChildCurrent = (node: NavNode): boolean => {
-	return current !== null && node.href === current.href;
 };
 
 const currentAttribute = (node: NavNode): 'page' | undefined => {
@@ -47,6 +45,8 @@ const currentAttribute = (node: NavNode): 'page' | undefined => {
 	id="sidebar"
 	data-side="left"
 	data-breakpoint="768"
+	data-nav-section={section?.href ?? ''}
+	data-nav-current={current?.href ?? ''}
 >
 	<nav
 		class="bg-surface border-line pt-navbar pb-4 pl-4 pr-0"
@@ -71,23 +71,22 @@ const currentAttribute = (node: NavNode): 'page' | undefined => {
 						>
 							<span>{node.text}</span>
 						</a>
-						{isSectionCurrent(node) && children.length > 0 && (
-							<ul class:list={['list-none p-0 pl-4', { current: current !== null }]}>
-								{children.map((child) => (
-									<li class:list={['toctree-l2', { current: isChildCurrent(child) }]}>
-										<a
-											href={child.href}
-											aria-current={currentAttribute(child)}
-										>
-											<span>{child.text}</span>
-										</a>
-									</li>
-								))}
-							</ul>
-						)}
 					</li>
 				))}
 			</ul>
 		</section>
 	</nav>
+	{import.meta.env.DEV && (
+		<script
+			is:inline
+			set:html={sidebarNavSource(lang)}
+		></script>
+	)}
+	{!import.meta.env.DEV && (
+		<script
+			is:inline
+			src={sidebarNavSrc(lang)}
+			defer
+		></script>
+	)}
 </div>

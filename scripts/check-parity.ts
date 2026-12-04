@@ -1,9 +1,10 @@
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
+import { parseSidebarNavSource, type SidebarNode } from '../src/lib/sidebar-nav';
 import { extractGenerated, extractLocalized, extractSitemap } from './baseline/extract';
 import { readSidebar } from './baseline/nav';
-import { LANGS, type Lang, type PageFact } from './baseline/types';
+import { LANGS, type Lang, type NavEntry, type PageFact } from './baseline/types';
 import { extractAstroPage, extractAstroRoot } from './parity/astro-extract';
 import { loadBaseline, type BaselineData } from './parity/baseline';
 import {
@@ -141,6 +142,56 @@ const checkPages = async (rootDir: string, lang: Lang, pages: readonly PageFact[
 	return problems;
 };
 
+const toNavEntries = (nodes: readonly SidebarNode[]): NavEntry[] => {
+	return nodes.map((node) => {
+		const entry: NavEntry = { text: node[0], href: node[1], external: node.length === 3, children: [] };
+		return entry;
+	});
+};
+
+interface NavSectionsFact {
+	file: string;
+	sections: Record<string, NavEntry[]>;
+}
+
+/** Read the shared nav payload the home page links. */
+const readNavAsset = async (
+	rootDir: string,
+	homeFile: string,
+	homeHtml: string,
+	problems: ParityProblem[],
+): Promise<NavSectionsFact | null> => {
+	const tag = /<script[^>]+src="([^"]*sidebar-nav-[^"]+\.js)"/.exec(homeHtml);
+	if (tag === null) {
+		problems.push({ where: homeFile, field: 'nav.asset', expected: 'a shared sidebar nav script', actual: null });
+		return null;
+	}
+	const file = tag[1].startsWith('/') ? tag[1].slice(1) : tag[1];
+	const source = await readOutput(rootDir, file);
+	if (source === null) {
+		missingOutput(problems, file);
+		return null;
+	}
+	try {
+		const sections: Record<string, NavEntry[]> = {};
+		for (const [key, nodes] of Object.entries(parseSidebarNavSource(source))) {
+			sections[key] = toNavEntries(nodes);
+		}
+		return { file, sections };
+	} catch (error) {
+		extractionProblem(problems, file, error);
+		return null;
+	}
+};
+
+const sidebarAttribute = (html: string, name: string): string | null => {
+	const sidebar = parse(html, { comment: false }).querySelector('#sidebar');
+	if (sidebar === null) {
+		return null;
+	}
+	return (sidebar.getAttribute(name) ?? '').trim();
+};
+
 const checkNav = async (rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> => {
 	const problems: ParityProblem[] = [];
 	const homeFile = `${lang}/index.html`;
@@ -155,8 +206,25 @@ const checkNav = async (rootDir: string, lang: Lang, data: BaselineData): Promis
 			extractionProblem(problems, homeFile, error);
 		}
 	}
+
+	const expectedSections = data.nav[lang].sections;
+	const asset = homeHtml === null ? null : await readNavAsset(rootDir, homeFile, homeHtml, problems);
+	if (asset !== null) {
+		for (const [sectionKey, branch] of Object.entries(asset.sections)) {
+			const expected = expectedSections[sectionKey] ?? null;
+			compareField(problems, asset.file, `nav.sections[${sectionKey}]`, expected, branch);
+		}
+		for (const [sectionKey, branch] of Object.entries(expectedSections)) {
+			// Branches without children are left out of the payload on purpose.
+			if (branch.length === 0 || Object.hasOwn(asset.sections, sectionKey)) {
+				continue;
+			}
+			problems.push({ where: asset.file, field: `nav.sections[${sectionKey}]`, expected: branch, actual: null });
+		}
+	}
+
 	const pageByUrl = new Map(data.pages[lang].map((page) => [page.url, page]));
-	for (const [sectionKey, branch] of Object.entries(data.nav[lang].sections)) {
+	for (const sectionKey of Object.keys(expectedSections)) {
 		const page = pageByUrl.get(sectionKey);
 		if (page === undefined) {
 			problems.push({ where: sectionKey, field: 'nav.sections', expected: 'a section page', actual: null });
@@ -168,8 +236,14 @@ const checkNav = async (rootDir: string, lang: Lang, data: BaselineData): Promis
 			continue;
 		}
 		try {
-			const sample = readSidebar(parse(html, { comment: false }), page.outputFile, page.url);
-			compareField(problems, page.outputFile, `nav.sections[${sectionKey}]`, branch, sample.branch);
+			compareField(
+				problems,
+				page.outputFile,
+				'data-nav-section',
+				sectionKey,
+				sidebarAttribute(html, 'data-nav-section'),
+			);
+			compareField(problems, page.outputFile, 'data-nav-current', '', sidebarAttribute(html, 'data-nav-current'));
 		} catch (error) {
 			extractionProblem(problems, page.outputFile, error);
 		}

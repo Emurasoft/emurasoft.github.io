@@ -57,5 +57,6 @@ export const extractAstroPage = (lang: Lang, outputFile: string, html: string, o
 		headingIdFallback: true,
 		contentMarker: '<main class="body',
 		contentTag: 'main',
+		sidebarCurrentAttribute: 'data-nav-current',
 	}).fact;
 };
