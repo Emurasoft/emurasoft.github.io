@@ -16,7 +16,7 @@ file. If you want to change the encoding and reload the file, select the
 - Default Menu: **View** \> **Font Category** > **Cyrillic**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Cyrillic**
-- Toolbar: ![](../../images/fontpopup.webp)
+- Toolbar: ![Cyrillic Font](../../images/fontpopup.webp)
 (on the arrow) > **Font Category** \> **Cyrillic**
 - Status Bar: None
 - Default Shortcut Key: None

@@ -14,7 +14,7 @@ icon will be displayed on the Windows Task Bar.
 - Default Menu: **Window** \> **Enable Tabs**
 - [All Commands](../tools/all_commands): **Window**
 \> **Enable Tabs** \> **Enable Tabs**
-- Toolbar: ![](../../images/windowcombine.webp)
+- Toolbar: ![Enable Tabs](../../images/windowcombine.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -20,7 +20,7 @@ If the document is in Fast View mode and has edits, EmEditor asks whether to mer
 - Default Menu: **File** \> **Save**
 - [All Commands](../tools/all_commands): **File** \> **Save**
 \> **Save**
-- Toolbar: ![](../../images/filesave.webp)
+- Toolbar: ![Save button](../../images/filesave.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+S
 

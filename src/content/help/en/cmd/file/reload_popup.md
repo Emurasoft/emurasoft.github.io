@@ -19,7 +19,7 @@ will abort reloading and will allow you to continue editing the document.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **File** \> **Reload** \> **Pop-up Menu**
-- Toolbar: ![](../../images/reload.webp) (on
+- Toolbar: ![Reload button](../../images/reload.webp) (on
 the arrow)
 - Status Bar: double-click on Encodings
 - Default Shortcut Key: None

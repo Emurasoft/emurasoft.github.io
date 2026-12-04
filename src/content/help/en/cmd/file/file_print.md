@@ -15,7 +15,7 @@ start the printing.
 
 - Default Menu: **File** \> **Print**
 - [All Commands](../tools/all_commands): **File** \> **Print** \> **Print**
-- Toolbar: ![](../../images/fileprint.webp)
+- Toolbar: ![Print button](../../images/fileprint.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+P
 

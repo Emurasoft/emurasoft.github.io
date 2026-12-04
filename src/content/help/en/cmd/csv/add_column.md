@@ -12,7 +12,7 @@ Adds a new column at the right side of the last column in the separated value do
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Add Column**
-- Toolbar: ![](../../images/columns_separators.webp) \+ **Add Column**
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ **Add Column**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

@@ -14,7 +14,7 @@ Documents in Fast View mode can also be compared, after all the lines of the doc
 
 - Default Menu: **Compare** \> **Compare Directly**
 - [All Commands](../tools/all_commands): **Compare** \> **Compare Directly**
-- Toolbar: ![](../../images/compare24x16.webp)
+- Toolbar: ![Compare button](../../images/compare24x16.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

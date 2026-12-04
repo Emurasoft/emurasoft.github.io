@@ -7,7 +7,7 @@ on the Toolbar.
 ![Start/Stop Macro Record](../../images/macrorecord.webp)
 again on the Toolbar.
 4. To run the recorded macro, click
-![](../../images/macrorun.webp) on
+![Run Macro](../../images/macrorun.webp) on
 the Toolbar.
 
 ## Tips

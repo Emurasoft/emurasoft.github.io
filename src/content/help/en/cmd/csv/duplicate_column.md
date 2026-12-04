@@ -12,7 +12,7 @@ Duplicates selected columns of the CSV document.
 
 - Default Menu: **CSV** \> **Columns** \> **Duplicate Columns**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Duplicate Columns**
-- Toolbar: ![](../../images/columns_separators.webp) \+ **Duplicate Columns**
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ **Duplicate Columns**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

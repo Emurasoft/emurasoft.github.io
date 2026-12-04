@@ -12,7 +12,7 @@ Inserts a line break.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Line Break**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Line Break**
-- Toolbar: ![](../../images/markdown_line_break.webp)
+- Toolbar: ![Line Break](../../images/markdown_line_break.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

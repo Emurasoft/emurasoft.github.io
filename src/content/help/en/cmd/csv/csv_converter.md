@@ -12,7 +12,7 @@ Shows or hides the CSV Converter.
 
 - Default Menu: **CSV** \> **CSV Converter**
 - [All Commands](../tools/all_commands): **CSV** \> **CSV Converter**
-- Toolbar: ![](../../images/convert_to.webp)
+- Toolbar: ![Convert To](../../images/convert_to.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

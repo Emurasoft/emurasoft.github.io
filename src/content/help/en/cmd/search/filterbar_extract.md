@@ -14,7 +14,7 @@ This command can also be used in Fast View mode. If the filter is still running,
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Extract All Lines**
-- Toolbar: ![](../../images/extract_all.webp) (Filter toolbar) > **Extract All Lines**
+- Toolbar: ![Extract All](../../images/extract_all.webp) (Filter toolbar) > **Extract All Lines**
 - Status Bar: None
 - Default Shortcut Key: None
 

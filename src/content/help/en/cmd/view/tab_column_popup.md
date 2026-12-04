@@ -13,7 +13,7 @@ Displays a popup menu to select tab columns.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **View** \> **Tab/Indent** \> **Tab Columns**
 - Toolbar:
-![](../../images/tab_column24x16.webp)
+![Tab Columns](../../images/tab_column24x16.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

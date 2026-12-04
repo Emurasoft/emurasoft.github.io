@@ -12,7 +12,7 @@ Selects the current column without headings as vertical selection mode in the CS
 
 - Default Menu: **CSV** \> **Columns** \> **Select Column without Headings**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Select Column without Headings**
-- Toolbar: ![](../../images/columns_separators.webp) \+ Select Column without Headings
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ Select Column without Headings
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

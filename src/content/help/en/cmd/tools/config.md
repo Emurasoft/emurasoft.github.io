@@ -15,7 +15,7 @@ current and selected configurations.
 - Default Menu: **Tools** \> **Select Configuration** \> **Define Configurations**
 - [All Commands](all_commands): **Tools** >
 **Select Configuration** \> **Define Configurations**
-- Toolbar: ![](../../images/configpopup.webp) (not
+- Toolbar: ![Define Configurations](../../images/configpopup.webp) (not
 on the arrow)
 - Status Bar: (double-click on configuration name) > **Define Configurations**
 - Default Shortcut Key: None

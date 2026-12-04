@@ -13,7 +13,7 @@ configurations.
 
 - Default Menu: **Convert** \> **Comment**
 - [All Commands](../tools/all_commands): **Convert** \> **Comment**
-- Toolbar: ![](../../images/editcomment.webp)
+- Toolbar: ![Comment button](../../images/editcomment.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

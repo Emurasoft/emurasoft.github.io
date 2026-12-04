@@ -12,7 +12,7 @@ Removes comment marks at the beginning of each line at the selected area. If the
 
 - Default Menu: **Convert** \> **Uncomment**
 - [All Commands](../tools/all_commands): **Convert** \> **Uncomment**
-- Toolbar: ![](../../images/edituncomment.webp)
+- Toolbar: ![Uncomment button](../../images/edituncomment.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

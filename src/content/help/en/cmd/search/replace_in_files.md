@@ -17,7 +17,7 @@ to search, and other options, will start replacing in files. If the
 
 - Default Menu: **Search** \> **Replace in Files**
 - [All Commands](../tools/all_commands): **Search** \> **Find/Replace in Files** \> **Replace in Files**
-- Toolbar: ![](../../images/replaceinfiles.webp)
+- Toolbar: ![Replace in Files](../../images/replaceinfiles.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+H
 

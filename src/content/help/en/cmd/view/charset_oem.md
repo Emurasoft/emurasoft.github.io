@@ -17,7 +17,7 @@ file. If you want to change the encoding and reload the file, select the
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category**
 \> **OEM/DOS**
-- Toolbar: ![](../../images/fontpopup.webp)
+- Toolbar: ![OEM/DOS Font](../../images/fontpopup.webp)
 (on the arrow) > **Font Category** \> **OEM/DOS**
 - Status Bar: None
 - Default Shortcut Key: None

@@ -13,7 +13,7 @@ Enables or disables the auto indent. When auto indent is enabled, EmEditor will 
 - Default Menu: **View** \> **Tab/Indent** \> **Auto Indent**
 - [All Commands](../tools/all_commands): **View** \> **Tab/Indent** \> **Auto Indent**
 - Toolbar:
-![](../../images/auto_indent24x16.webp)
+![Auto Indent](../../images/auto_indent24x16.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -12,7 +12,7 @@ Finds the previous occurrence using the Find toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Find Previous**
-- Toolbar: ![](../../images/editrepeatback.webp) (Find toolbar)
+- Toolbar: ![Find Previous](../../images/editrepeatback.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

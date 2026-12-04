@@ -12,7 +12,7 @@ Browses regular expressions or escape sequences for the Filter string used in th
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Browse Filter Expressions**
-- Toolbar: ![](../../images/find_browse_exp.webp) (Filter toolbar)
+- Toolbar: ![Browse Filter Expressions](../../images/find_browse_exp.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -13,7 +13,7 @@ will be displayed upon executing this command, where you can set options.
 
 - Default Menu: **CSV** \> **Advanced** \> **Extract Columns**
 - [All Commands](../tools/all_commands): **CSV** \> **Advanced** \> **Extract Columns**
-- Toolbar: ![](../../images/extract_columns.webp)
+- Toolbar: ![Extract Columns](../../images/extract_columns.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

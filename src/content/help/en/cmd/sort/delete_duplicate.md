@@ -12,7 +12,7 @@ Deletes duplicate lines in the selection or in the entire document. The first in
 
 - Default Menu: **Sort** \> **Delete Duplicate Lines**
 - [All Commands](../tools/all_commands): **Sort** \> **Delete Duplicate Lines**
-- Toolbar: ![](../../images/deleteduplicatelines.webp)
+- Toolbar: ![Delete Duplicate Lines](../../images/deleteduplicatelines.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

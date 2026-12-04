@@ -13,7 +13,7 @@ will be displayed upon executing this command, where you can set options.
 
 - Default Menu: **CSV** \> **Advanced** \> **Join**
 - [All Commands](../tools/all_commands): **CSV** \> **Advanced** \> **Join**
-- Toolbar: ![](../../images/join_csv.webp)
+- Toolbar: ![Join CSV](../../images/join_csv.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

@@ -12,7 +12,7 @@ Inserts an Image.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Image**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Image**
-- Toolbar: ![](../../images/image.webp)
+- Toolbar: ![Image button](../../images/image.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

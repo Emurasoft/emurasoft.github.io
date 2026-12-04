@@ -20,7 +20,7 @@ this command on the menu.
 - Default Menu: **Macros** \> **Run**
 - [All Commands](../tools/all_commands): **Macros**
 \> **Run**
-- Toolbar: ![](../../images/quickmacrorun.webp)
+- Toolbar: ![Run Macro](../../images/quickmacrorun.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+P
 

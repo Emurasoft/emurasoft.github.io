@@ -15,7 +15,7 @@ This command displays the **Save As** dialog box, and allows you to enter a file
 - Default Menu: **Macros** \> **Save As**
 - [All Commands](../tools/all_commands): **Macros**
 \> **Save As**
-- Toolbar: ![](../../images/macrosave.webp)
+- Toolbar: ![Save Macro](../../images/macrosave.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

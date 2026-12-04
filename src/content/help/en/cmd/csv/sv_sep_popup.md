@@ -11,7 +11,7 @@ Shows a popup menu to work with columns or separators.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **CSV** \> **Separators** \> **Columns/Separators (Pop-up Menu)**
-- Toolbar: ![](../../images/columns_separators.webp)
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

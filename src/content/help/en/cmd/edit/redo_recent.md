@@ -12,7 +12,7 @@ Redo through the specified action.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Redo** \> **Redo Recent (multiple items)**
-- Toolbar: ![](../../images/editredo.webp) (on the arrow)
+- Toolbar: ![Redo arrow](../../images/editredo.webp) (on the arrow)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

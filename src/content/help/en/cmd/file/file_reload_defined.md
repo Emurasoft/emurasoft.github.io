@@ -19,7 +19,7 @@ will allow you to continue editing the document.
 
 - Default Menu: **File** \> **Reload** \> **(encoding)**
 - [All Commands](../tools/all_commands): **File** \> **Reload** \> **(encoding)**
-- Toolbar: ![](../../images/reload.webp) (on
+- Toolbar: ![Reload button](../../images/reload.webp) (on
 the arrow) -
 (encoding)
 - Status Bar: double-click on Encodings - (encoding)

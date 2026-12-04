@@ -12,7 +12,7 @@ Toggles the Replace >> button on the Find toolbar. This will display the **Repla
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Replace >>**
-- Toolbar: ![](../../images/find_replace_dlg.webp) (Find toolbar)
+- Toolbar: ![Replace dialog](../../images/find_replace_dlg.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

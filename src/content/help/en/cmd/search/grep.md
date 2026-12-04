@@ -17,7 +17,7 @@ number the search query occurs on. Using the [**Tag Jump** command](../edit/tag_
 
 - Default Menu: **Search** \> **Find in Files**
 - [All Commands](../tools/all_commands): **Search** \> **Find/Replace in Files** \> **Find in Files**
-- Toolbar: ![](../../images/grep.webp)
+- Toolbar: ![Find in Files](../../images/grep.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+F
 

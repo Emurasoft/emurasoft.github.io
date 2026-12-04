@@ -13,7 +13,7 @@ Copies the selected text and moves it to the Clipboard. After this command, you 
 - Default Menu: **Edit** \> **Copy**
 - [All Commands](../tools/all_commands): **Edit** \> **Copy**
 \> **Copy**
-- Toolbar: ![](../../images/copy.webp)
+- Toolbar: ![Copy button](../../images/copy.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+C or CTRL+INSERT
 

@@ -16,7 +16,7 @@ file. If you want to change the encoding and reload the file, select the
 - Default Menu: **View** \> **Font Category** > **Vietnamese**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Vietnamese**
-- Toolbar: ![](../../images/fontpopup.webp)
+- Toolbar: ![Vietnamese Font](../../images/fontpopup.webp)
 (on the arrow) > **Font Category** \> **Vietnamese**
 - Status Bar: None
 - Default Shortcut Key: None

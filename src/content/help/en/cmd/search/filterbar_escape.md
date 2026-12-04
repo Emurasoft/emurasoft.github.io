@@ -13,7 +13,7 @@ Toggles the Use Escape Sequence button on the Filter toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Use Escape Sequence**
-- Toolbar: ![](../../images/find_escape.webp) (Filter toolbar)
+- Toolbar: ![Use Escape Sequence](../../images/find_escape.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

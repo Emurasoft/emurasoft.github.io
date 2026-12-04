@@ -12,7 +12,7 @@ Sorts the document by multiple columns or with advanced options.
 
 - Default Menu: **Sort** \> **Advanced Sort**
 - [All Commands](../tools/all_commands): **Sort** \> **Advanced Sort**
-- Toolbar: ![](../../images/sortbymultiple.webp)
+- Toolbar: ![Advanced Sort](../../images/sortbymultiple.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

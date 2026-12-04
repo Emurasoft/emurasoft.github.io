@@ -11,7 +11,7 @@ Resets comparison or synchronized scrolling mode and clears comparison results (
 
 - Default Menu: **Compare** \> **Reset to Normal Mode**
 - [All Commands](../tools/all_commands): **Compare** \> **Reset to Normal Mode**
-- Toolbar: ![](../../images/reset24x16.webp)
+- Toolbar: ![Reset button](../../images/reset24x16.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

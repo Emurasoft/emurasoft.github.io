@@ -14,7 +14,7 @@ the [**Edit Macro** command](macro_edit), and the [**Run Macro** command](quick_
 - Default Menu: **Macros** \> **Select**
 - [All Commands](../tools/all_commands): **Macros**
 \> **Select**
-- Toolbar: ![](../../images/macroselect.webp)
+- Toolbar: ![Select Macro](../../images/macroselect.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -13,7 +13,7 @@ or beginning of the document is reached during a **Find Next** or **Find Previou
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Wrap Around**
-- Toolbar: ![](../../images/find_around.webp) (Find toolbar)
+- Toolbar: ![Wrap Around](../../images/find_around.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

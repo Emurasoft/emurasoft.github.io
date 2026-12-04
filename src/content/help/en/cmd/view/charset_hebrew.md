@@ -16,7 +16,7 @@ file. If you want to change the encoding and reload the file, select the
 - Default Menu: **View** \> **Font Category** > **Hebrew**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Hebrew**
-- Toolbar: ![](../../images/fontpopup.webp)
+- Toolbar: ![Hebrew Font](../../images/fontpopup.webp)
 (on the arrow) > **Font Category** \> **Hebrew**
 - Status Bar: None
 - Default Shortcut Key: None

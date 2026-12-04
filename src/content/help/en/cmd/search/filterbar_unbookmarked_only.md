@@ -13,7 +13,7 @@ Toggles the Unbookmarked Lines Only button on the Filter toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Unbookmarked Lines Only**
-- Toolbar: ![](../../images/unbookmarked_lines_only.webp) (Filter toolbar)
+- Toolbar: ![Unbookmarked Lines Only](../../images/unbookmarked_lines_only.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

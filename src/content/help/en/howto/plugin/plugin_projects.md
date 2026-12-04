@@ -4,7 +4,7 @@ The **Projects** plug-in is installed by default with EmEditor Professional. Thi
 
 To create a new project using the **Projects** plug-in:
 
-1. Click **![](../../images/projects.webp)** on the **Projects** bar. Or on the **Tools** menu, point to **Plug-ins**, and then click **Projects**. The **Projects** custom bar will appear.
+1. Click **![Projects button](../../images/projects.webp)** on the **Projects** bar. Or on the **Tools** menu, point to **Plug-ins**, and then click **Projects**. The **Projects** custom bar will appear.
 2. Right-click in the **Projects** bar, and select **New Projects**.
 3. Right-click on **Untitled Project**, and select **Add Existing Files**.
 4. Select all files you want to include in the project.
@@ -58,16 +58,16 @@ Right clicking on the Projects bar shows the following options:
 
 |     |     |
 | --- | --- |
-| **![](../../images/newsolution.webp) New Solution** | creates a new solution. |
-| **![](../../images/opensolution.webp) Open Solution** | opens an existing solution. |
-| **![](../../images/runsolution.webp) Run Solution** | runs the open solution. |
-| **![](../../images/parameterinformation.webp) Parameter Information** | displays the parameter information. |
-| **![](../../images/gotodefinition.webp) Go to Definition** | causes the cursor to jump to definitions. |
-| **![](../../images/popbrowsecontent.webp) Pop Browse Context** | causes the cursor to return to the previous. |
-| **![](../../images/symbollist.webp) Symbol List** | displays a list of symbols. |
-| **![](../../images/propertiesforcurrentsolutiontemplate.webp) Properties for Current Solution Template** | displays the customizable properties for the current solution template. The General tab includes the Solution Format, File Extension, and Read-Only option. The Configurations tab includes Configurations, Platforms, and Macros. The Symbols tab includes, Refresh All Symbol Lists Automatically and Additional Parameters to Ctags. The Tools tab includes customizable tools. The Keyboard page includes the option to assign commands to keyboard shortcuts for this plug-in. |
-| **![](../../images/solutiontemplates.webp) Solution Templates** | displays the **Solution Template** dialog box. |
-| **![](../../images/pluginproperties.webp) Plug-in Properties** | displays the plug-in Properties. |
+| **![New Solution](../../images/newsolution.webp) New Solution** | creates a new solution. |
+| **![Open Solution](../../images/opensolution.webp) Open Solution** | opens an existing solution. |
+| **![Run Solution](../../images/runsolution.webp) Run Solution** | runs the open solution. |
+| **![Parameter Information](../../images/parameterinformation.webp) Parameter Information** | displays the parameter information. |
+| **![Go to Definition](../../images/gotodefinition.webp) Go to Definition** | causes the cursor to jump to definitions. |
+| **![Pop Browse Context](../../images/popbrowsecontent.webp) Pop Browse Context** | causes the cursor to return to the previous. |
+| **![Symbol List](../../images/symbollist.webp) Symbol List** | displays a list of symbols. |
+| **![Properties for Current Solution Template](../../images/propertiesforcurrentsolutiontemplate.webp) Properties for Current Solution Template** | displays the customizable properties for the current solution template. The General tab includes the Solution Format, File Extension, and Read-Only option. The Configurations tab includes Configurations, Platforms, and Macros. The Symbols tab includes, Refresh All Symbol Lists Automatically and Additional Parameters to Ctags. The Tools tab includes customizable tools. The Keyboard page includes the option to assign commands to keyboard shortcuts for this plug-in. |
+| **![Solution Templates](../../images/solutiontemplates.webp) Solution Templates** | displays the **Solution Template** dialog box. |
+| **![Plug-in Properties](../../images/pluginproperties.webp) Plug-in Properties** | displays the plug-in Properties. |
 
 ### Solution Templates
 
@@ -76,7 +76,7 @@ When you open a solution file, a solution template associated with the file exte
 
 ### Solution Templates dialog box
 
-This dialog box appears when you click the ![](../../images/solutiontemplates.webp) button. Available solution templates are displayed in the list. Click the Properties button to display the properties of the selected solution template.
+This dialog box appears when you click the ![Solution Templates button](../../images/solutiontemplates.webp) button. Available solution templates are displayed in the list. Click the Properties button to display the properties of the selected solution template.
 
 ### Solution Template Properties
 
