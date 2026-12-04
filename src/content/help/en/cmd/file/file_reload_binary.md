@@ -18,7 +18,7 @@ editing the document.
 - Default Menu: **File** \> **Reload** \> **Binary (ASCII View)**
 - [All Commands](../tools/all_commands): **File** \> **Reload**
 \> **Binary (ASCII View)**
-- Toolbar: ![](../../images/reload.png) (on
+- Toolbar: ![](../../images/reload.webp) (on
 the arrow) > **System Default**
 - Status Bar: (double-click on **Encodings**) \> **Binary (ASCII View)**
 - Default Shortcut Key: None

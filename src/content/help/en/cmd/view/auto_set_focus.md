@@ -13,7 +13,7 @@ Automatically sets focus to the cell toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **View** >
 **Toolbars** \> **Cell Toolbar Options** \> **Automatically Set Focus**
-- Toolbar: ![](../../images/commonsettings.png) (Cell toolbar) + Automatically Set Focus
+- Toolbar: ![](../../images/commonsettings.webp) (Cell toolbar) + Automatically Set Focus
 - Status Bar: None
 - Default Shortcut Key: None
 

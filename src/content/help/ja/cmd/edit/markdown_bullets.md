@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[編集\] \- \[Markdown/HTML\] \- \[箇条書き\]
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[Markdown/HTML\] \- \[箇条書き\]
-- ツール バー: ![](../../images/bullets.png)
+- ツール バー: ![](../../images/bullets.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

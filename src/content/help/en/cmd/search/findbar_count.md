@@ -12,7 +12,7 @@ Toggles the Count Matches button on the Find toolbar. When this command is toggl
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Count Matches**
-- Toolbar: ![](../../images/find_count.png) (Find toolbar)
+- Toolbar: ![](../../images/find_count.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[変換\] \- \[コメント解除\]
 - [すべてのコマンド](../../glossary/allcommands): \[変換\] \- \[コメント解除\]
-- ツール バー: ![](../../images/edituncomment.png)
+- ツール バー: ![](../../images/edituncomment.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

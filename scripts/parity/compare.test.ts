@@ -5,6 +5,7 @@ import {
 	formatProblem,
 	isExcluded,
 	normalizeFooterText,
+	normalizeImageSrc,
 	normalizeTitleSeparator,
 	resolveHeadingIds,
 	type HeadingFact,
@@ -39,6 +40,34 @@ describe('normalizeTitleSeparator', () => {
 
 	test('leaves an unspaced en dash alone', () => {
 		expect(normalizeTitleSeparator('26–4 release')).toBe('26–4 release');
+	});
+});
+
+describe('normalizeImageSrc', () => {
+	test('maps every raster extension under _images to WebP', () => {
+		expect(normalizeImageSrc('/en/_images/shot.png')).toBe('/en/_images/shot.webp');
+		expect(normalizeImageSrc('/ja/_images/photo.jpg')).toBe('/ja/_images/photo.webp');
+		expect(normalizeImageSrc('/ko/_images/photo.jpeg')).toBe('/ko/_images/photo.webp');
+	});
+
+	test('ignores the case of the extension', () => {
+		expect(normalizeImageSrc('/en/_images/shot.PNG')).toBe('/en/_images/shot.webp');
+	});
+
+	test('keeps a query and a fragment', () => {
+		expect(normalizeImageSrc('/en/_images/shot.png?v=1')).toBe('/en/_images/shot.webp?v=1');
+		expect(normalizeImageSrc('/en/_images/shot.png#part')).toBe('/en/_images/shot.webp#part');
+		expect(normalizeImageSrc('/en/_images/shot.jpg?v=1#part')).toBe('/en/_images/shot.webp?v=1#part');
+	});
+
+	test('leaves an image that is already WebP alone', () => {
+		expect(normalizeImageSrc('/en/_images/shot.webp')).toBe('/en/_images/shot.webp');
+	});
+
+	test('leaves SVGs, external URLs, and paths without _images alone', () => {
+		expect(normalizeImageSrc('/en/_images/logo.svg')).toBe('/en/_images/logo.svg');
+		expect(normalizeImageSrc('https://example.com/shot.png')).toBe('https://example.com/shot.png');
+		expect(normalizeImageSrc('/media/shot.png')).toBe('/media/shot.png');
 	});
 });
 

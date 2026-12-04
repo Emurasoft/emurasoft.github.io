@@ -84,3 +84,4 @@ These are recorded as Sphinx produced them, but later steps intentionally change
 - The redirect `.html` hop in `targetRaw` (the main plan's D8 normalizes it).
 - Last-updated dates: Sphinx recorded the Git author date at the freeze commit, while the Astro build derives it from the build checkout. Parity masks the date in footer text and does not compare sitemap `lastmod` values; every other footer character and every remaining sitemap URL and alternate is still compared.
 - The homepage logo alt text: Sphinx repeated the image's file path, while the Astro content describes it as `EmEditor`, so parity compares that image by source only.
+- Image file extensions: the baseline records the `.png` and `.jpg` URLs Sphinx served, while the site now serves WebP under the same names, so parity compares every `/_images/` source with its raster extension normalized to `.webp`; the baseline data files are unchanged.

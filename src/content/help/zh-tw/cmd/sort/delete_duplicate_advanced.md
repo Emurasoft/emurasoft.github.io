@@ -12,7 +12,7 @@
 
 - 預設功能表: **排序** \> **刪除/把重複行設為書籤 (進階)**
 - [全部命令](../tools/all_commands): **排序** \> **刪除/把重複行設為書籤 (進階)**
-- 工具列: ![](../../images/deleteduplicatelines_advanced.png)
+- 工具列: ![](../../images/deleteduplicatelines_advanced.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

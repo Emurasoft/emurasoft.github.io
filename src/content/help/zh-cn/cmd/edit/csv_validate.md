@@ -12,7 +12,7 @@
 
 - 默认菜单: 无
 - [所有命令](../tools/all_commands): **编辑** \> **语法检查**
-- 工具栏: ![](../../images/csv_validate.png)
+- 工具栏: ![](../../images/csv_validate.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

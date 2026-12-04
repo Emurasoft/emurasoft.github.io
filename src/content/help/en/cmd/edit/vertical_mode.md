@@ -14,7 +14,7 @@ Toggles the sticky vertical mode. When Sticky Vertical Mode is active, dragging 
 \> **Sticky Vertical Mode**
 - [All Commands](../tools/all_commands): **Edit** \> **Selection Mode**
 \> **Sticky Vertical Mode**
-- Toolbar: ![](../../images/sticky.png)
+- Toolbar: ![](../../images/sticky.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

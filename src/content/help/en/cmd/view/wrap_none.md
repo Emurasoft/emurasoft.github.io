@@ -17,7 +17,7 @@ of **[Configuration Properties](../../dlg/properties/index)** dialog box.
 - Default Menu: **View** \> **No Wrap**
 - [All Commands](../tools/all_commands): **View** >
 **No Wrap**
-- Toolbar: ![](../../images/wrapnone.png)
+- Toolbar: ![](../../images/wrapnone.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+1
 

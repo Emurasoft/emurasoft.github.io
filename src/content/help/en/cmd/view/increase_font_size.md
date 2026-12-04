@@ -14,7 +14,7 @@ specified on the [**Customize Font** dialog box](../../dlg/properties/font/index
 - Default Menu: None
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Increase Font Size**
-- Toolbar: ![](../../images/increasefontsize.png)
+- Toolbar: ![](../../images/increasefontsize.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -17,7 +17,7 @@ checked on the [**Edit** page](../../dlg/customize/edit/index) of the [**Customi
 
 - Default Menu: **Edit** \> **Undo**
 - [All Commands](../tools/all_commands): **Edit** \> **Undo**
-- Toolbar: ![](../../images/editundo.png)
+- Toolbar: ![](../../images/editundo.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+Z or ALT+BACKSPACE
 

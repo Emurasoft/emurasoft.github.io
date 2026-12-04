@@ -13,7 +13,7 @@
 - 默认菜单: **搜索** \> **上一个**
 - [所有命令](../tools/all_commands): **搜索** \> **查找/替换** \> **上一个**
 - 工具栏:
-![](../../images/editrepeatback.png)
+![](../../images/editrepeatback.webp)
 - 状态栏: 无
 - 默认快捷键: SHIFT+F3
 

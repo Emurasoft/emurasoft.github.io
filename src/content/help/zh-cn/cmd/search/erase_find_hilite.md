@@ -13,7 +13,7 @@
 - 默认菜单: **搜索** \> **取消高亮**
 - [所有命令](../tools/all_commands): **搜索** \> **查找/替换** \> **取消查找突出显示**
 - 工具栏:
-![](../../images/erasefindhilite.png)
+![](../../images/erasefindhilite.webp)
 - 状态栏: 无
 - 默认快捷键: ALT+F3
 

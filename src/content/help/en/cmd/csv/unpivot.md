@@ -12,7 +12,7 @@ This command displays the [**Unpivot** dialog box](../../dlg/unpivot/index), and
 
 - Default Menu: **CSV** \> **Advanced** \> **Unpivot**
 - [All Commands](../tools/all_commands): **CSV** \> **Advanced** \> **Unpivot**
-- Toolbar: ![](../../images/unpivot.png)
+- Toolbar: ![](../../images/unpivot.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

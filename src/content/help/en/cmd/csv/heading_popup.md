@@ -11,7 +11,7 @@ Shows a popup menu to set headings.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **CSV** \> **Headings (Freeze Panes)** \> **Heading (Pop-up Menu)**
-- Toolbar: ![](../../images/heading.png)
+- Toolbar: ![](../../images/heading.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

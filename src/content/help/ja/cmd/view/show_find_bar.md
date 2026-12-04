@@ -13,7 +13,7 @@
 - 既定のメニュー: \[表示\] \- \[ツール バー\] \- \[検索\]
 - [すべてのコマンド](../../glossary/allcommands): \[表示\] \- \[ツール バー\] \- \[検索\]
 - ツール バー:
-![](../../images/emeditor12_toggle_find_bar_button.png)
+![](../../images/emeditor12_toggle_find_bar_button.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

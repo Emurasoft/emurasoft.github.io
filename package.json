@@ -25,7 +25,9 @@
 		"check:budget": "bun run scripts/check-budget.ts",
 		"redirects": "bun run scripts/build-redirects.ts",
 		"baseline": "bun run scripts/build-baseline.ts",
-		"baseline:verify": "bun run scripts/build-baseline.ts --verify"
+		"baseline:verify": "bun run scripts/build-baseline.ts --verify",
+		"webp": "bun tools/webp-converter/convert.ts",
+		"webp:refs": "bun tools/webp-converter/rewrite-references.ts"
 	},
 	"dependencies": {
 		"@lucide/astro": "^1.84.0",
@@ -40,6 +42,7 @@
 	"devDependencies": {
 		"@playwright/test": "^1.65.1",
 		"@types/bun": "^1.4.5",
+		"axe-core": "^4.14.1",
 		"fast-xml-parser": "^5.3.2",
 		"fflate": "^0.8.2",
 		"node-html-parser": "^7.0.1",
@@ -47,6 +50,7 @@
 		"oxlint": "^1.96.0",
 		"oxlint-tsgolint": "^7.0.2009",
 		"pagefind": "1.6.0",
+		"sharp": "0.35.5",
 		"typescript": "^7.0.2",
 		"wrangler": "^4.169.1"
 	},

@@ -14,7 +14,7 @@ multiple lines are selected, this command is equivalent to the
 
 - Default Menu: **Convert** \> **Increase Line Indent**
 - [All Commands](../tools/all_commands): **Convert** \> **Increase Line Indent**
-- Toolbar: ![](../../images/indent.png)
+- Toolbar: ![](../../images/indent.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

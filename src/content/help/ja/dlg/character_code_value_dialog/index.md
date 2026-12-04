@@ -4,7 +4,7 @@
 
 \[文字コード値\] ダイアログ ボックスは、次の情報を表示します。
 
-![Screenshot of the Character Code Value dialog box with labled line numbers.](../../images/characterCodeValueDialog.png)
+![Screenshot of the Character Code Value dialog box with labled line numbers.](../../images/characterCodeValueDialog.webp)
 
 1行目: 文字
 

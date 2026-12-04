@@ -12,7 +12,7 @@
 
 - 預設功能表: **巨集** \> **開始/停止記錄**
 - [全部命令](../tools/all_commands): **巨集** \> **開始/停止錄製**
-- 工具列: ![](../../images/quickmacrorecord.png)
+- 工具列: ![](../../images/quickmacrorecord.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+SHIFT+R
 

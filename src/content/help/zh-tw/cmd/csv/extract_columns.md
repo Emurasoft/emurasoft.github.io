@@ -12,7 +12,7 @@
 
 - 預設功能表: **CSV** \> **進階** \> **擷取欄**
 - [全部命令](../tools/all_commands): **CSV** \> **進階** \> **擷取欄**
-- 工具列: ![](../../images/extract_columns.png)
+- 工具列: ![](../../images/extract_columns.webp)
 - 狀態列: 無
 - 預設快速鍵: 無
 

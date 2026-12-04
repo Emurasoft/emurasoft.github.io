@@ -25,13 +25,56 @@ const jpegBytes = (width: number, height: number): Uint8Array => {
 	return bytes;
 };
 
+/** A 30-byte RIFF container whose first chunk has the given four-character type. */
+const webpContainer = (chunkType: string): { bytes: Uint8Array; view: DataView } => {
+	const bytes = new Uint8Array(30);
+	bytes.set([0x52, 0x49, 0x46, 0x46], 0);
+	bytes.set([0x57, 0x45, 0x42, 0x50], 8);
+	for (let index = 0; index < 4; index++) {
+		bytes[12 + index] = chunkType.charCodeAt(index);
+	}
+	return { bytes, view: new DataView(bytes.buffer) };
+};
+
+const setUint24LE = (bytes: Uint8Array, offset: number, value: number): void => {
+	bytes[offset] = value & 0xff;
+	bytes[offset + 1] = (value >>> 8) & 0xff;
+	bytes[offset + 2] = (value >>> 16) & 0xff;
+};
+
+const webpVp8lBytes = (width: number, height: number): Uint8Array => {
+	const { bytes, view } = webpContainer('VP8L');
+	view.setUint32(16, 5, true);
+	bytes[20] = 0x2f;
+	const bits = ((width - 1) & 0x3fff) | (((height - 1) & 0x3fff) << 14);
+	view.setUint32(21, bits, true);
+	return bytes;
+};
+
+const webpVp8xBytes = (width: number, height: number): Uint8Array => {
+	const { bytes, view } = webpContainer('VP8X');
+	view.setUint32(16, 10, true);
+	setUint24LE(bytes, 24, width - 1);
+	setUint24LE(bytes, 27, height - 1);
+	return bytes;
+};
+
+const webpVp8Bytes = (width: number, height: number): Uint8Array => {
+	const { bytes, view } = webpContainer('VP8 ');
+	view.setUint32(16, 10, true);
+	bytes.set([0x9d, 0x01, 0x2a], 23);
+	view.setUint16(26, width, true);
+	view.setUint16(28, height, true);
+	return bytes;
+};
+
 describe('readImageSize', () => {
 	test('reads a PNG header', () => {
 		expect(readImageSize(pngBytes(640, 480))).toEqual({ width: 640, height: 480 });
 	});
 
-	test('reads a real PNG', () => {
-		const size = readImageSize(readFileSync(publicImage('en', 'bookmarkclear.png')));
+	test('reads a real WebP', () => {
+		const size = readImageSize(readFileSync(publicImage('en', 'bookmarkclear.webp')));
 		expect(size).not.toBeNull();
 		expect(size?.width).toBeGreaterThan(0);
 		expect(size?.height).toBeGreaterThan(0);
@@ -41,8 +84,8 @@ describe('readImageSize', () => {
 		expect(readImageSize(jpegBytes(300, 140))).toEqual({ width: 300, height: 140 });
 	});
 
-	test('reads a real JPEG', () => {
-		expect(readImageSize(readFileSync(publicImage('ko', 'ie_run.jpg')))).toEqual({ width: 300, height: 140 });
+	test('reads a real JPEG-sourced WebP', () => {
+		expect(readImageSize(readFileSync(publicImage('ko', 'ie_run.webp')))).toEqual({ width: 300, height: 140 });
 	});
 
 	test('returns null for a truncated PNG', () => {
@@ -53,6 +96,43 @@ describe('readImageSize', () => {
 		expect(readImageSize(jpegBytes(300, 140).slice(0, 6))).toBeNull();
 	});
 
+	test('reads a VP8L WebP header', () => {
+		expect(readImageSize(webpVp8lBytes(640, 480))).toEqual({ width: 640, height: 480 });
+	});
+
+	test('reads a VP8X WebP header', () => {
+		expect(readImageSize(webpVp8xBytes(640, 480))).toEqual({ width: 640, height: 480 });
+	});
+
+	test('reads a VP8 WebP header', () => {
+		expect(readImageSize(webpVp8Bytes(300, 140))).toEqual({ width: 300, height: 140 });
+	});
+
+	test('returns null for a truncated WebP', () => {
+		expect(readImageSize(webpVp8lBytes(640, 480).slice(0, 29))).toBeNull();
+	});
+
+	test('returns null for an unknown WebP chunk', () => {
+		const { bytes } = webpContainer('ANIM');
+		expect(readImageSize(bytes)).toBeNull();
+	});
+
+	test('returns null for a VP8L chunk without its signature', () => {
+		const bytes = webpVp8lBytes(640, 480);
+		bytes[20] = 0x00;
+		expect(readImageSize(bytes)).toBeNull();
+	});
+
+	test('returns null for a VP8 chunk without its start code', () => {
+		const bytes = webpVp8Bytes(300, 140);
+		bytes[23] = 0x00;
+		expect(readImageSize(bytes)).toBeNull();
+	});
+
+	test('returns null for a VP8 frame with a zero dimension', () => {
+		expect(readImageSize(webpVp8Bytes(0, 140))).toBeNull();
+	});
+
 	test('returns null for an unknown format', () => {
 		expect(readImageSize(new Uint8Array([0x47, 0x49, 0x46, 0x38, 0x39, 0x61]))).toBeNull();
 	});
@@ -60,15 +140,15 @@ describe('readImageSize', () => {
 
 describe('imageFileSize', () => {
 	test('reads and caches a real image', () => {
-		const first = imageFileSize('en', 'bookmarkclear.png');
-		const second = imageFileSize('en', 'bookmarkclear.png');
+		const first = imageFileSize('en', 'bookmarkclear.webp');
+		const second = imageFileSize('en', 'bookmarkclear.webp');
 		expect(first).toEqual(second);
 		expect(first.width).toBeGreaterThan(0);
 	});
 
 	test('fails on a missing image', () => {
-		expect(() => imageFileSize('en', 'missing-image-size-test.png')).toThrow(
-			'Cannot read the image file "en/_images/missing-image-size-test.png"',
+		expect(() => imageFileSize('en', 'missing-image-size-test.webp')).toThrow(
+			'Cannot read the image file "en/_images/missing-image-size-test.webp"',
 		);
 	});
 });

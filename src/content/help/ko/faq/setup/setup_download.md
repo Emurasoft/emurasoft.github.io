@@ -21,15 +21,15 @@
 
 5\. 다운로드를 위한 링크를 클릭할 때, **파일 다운로드 \- 보안 경고** 대화 상자가 나타납니다:
 
-![파일 Download - Security Warning](../../images/emeditor_file_download.png)
+![파일 Download - Security Warning](../../images/emeditor_file_download.webp)
 
 6\. **실행하기** 버튼을 클릭하게 되면 다운로드를 시작해야 하며, **인터넷 익스플로러 \- 보안 경고** 대화 상자가 나타납니다:
 
-![Internet Explorer - Security Warning](../../images/emeditor_file_security.png)
+![Internet Explorer - Security Warning](../../images/emeditor_file_security.webp)
 
 7\. **발행인: Emurasoft, Inc.** 을 클릭하십시오.
 
-![Digital Signature Details](../../images/signature_details.png)
+![Digital Signature Details](../../images/signature_details.webp)
 
 8\. **디지털 서명의 자세한 사항** 대화에서 **이 디지털 서명은 OK 입니다** 를 읽었는지 반드시 확인하십시오.
 만일 이 구가 대화상자에서 나타나지 않을 경우, 다운로드 파일은 손상을 입게 되며,

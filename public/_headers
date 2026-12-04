@@ -7,7 +7,7 @@
 
 # Screenshots, icons, and theme images keep their filenames when replaced, so
 # avoid a long immutable cache. One day of browser caching is safe.
-/*.png
+/*.webp
   ! Cache-Control
   Cache-Control: public, max-age=86400
 

@@ -12,7 +12,7 @@ Displays the Markdown design view.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Markdown Design View**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Markdown Design View**
-- Toolbar: ![](../../images/markdown_view.png)
+- Toolbar: ![](../../images/markdown_view.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

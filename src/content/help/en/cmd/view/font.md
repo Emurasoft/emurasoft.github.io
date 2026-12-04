@@ -14,7 +14,7 @@ where you can set the display font and the print font.
 - Default Menu: **View** \> **Font**
 - [All Commands](../tools/all_commands): **View** >
 **Font** \> **Font**
-- Toolbar: ![](../../images/fontpopup.png) (not
+- Toolbar: ![](../../images/fontpopup.webp) (not
 on the arrow)
 - Status Bar: None
 - Default Shortcut Key: None

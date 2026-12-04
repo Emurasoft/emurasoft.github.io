@@ -13,7 +13,7 @@ Decodes the selected text from Universal Character Names into the equivalent Uni
 - Default Menu: **Convert** \> **Encode/Decode** \> **Universal Character Names to Unicode**
 - [All Commands](../tools/all_commands): **Convert** \> **Encode/Decode Selection** \> **Universal Character Names to Unicode**
 - Toolbar:
-![](../../images/ucs2uni24x16.png)
+![](../../images/ucs2uni24x16.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

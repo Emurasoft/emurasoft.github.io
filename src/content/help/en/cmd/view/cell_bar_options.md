@@ -11,7 +11,7 @@ Shows a popup menu to set options for the cell toolbar.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **View** \> **Toolbars** \> **Cell Toolbar Options** \> **Cell Toolbar Options (Pop-up Menu)**
-- Toolbar: ![](../../images/commonsettings.png) (Cell toolbar)
+- Toolbar: ![](../../images/commonsettings.webp) (Cell toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

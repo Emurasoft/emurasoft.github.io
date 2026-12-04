@@ -13,7 +13,7 @@ Saves the changes to, and closes the current document.
 - Default Menu: **File** \> **Save and Close**
 - [All Commands](../tools/all_commands): **File** \> **Close**
 \> **Save and Close**
-- Toolbar: ![](../../images/filesaveexit.png)
+- Toolbar: ![](../../images/filesaveexit.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+E
 

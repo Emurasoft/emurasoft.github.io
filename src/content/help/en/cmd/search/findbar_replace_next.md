@@ -12,7 +12,7 @@ Replaces the next matched string using the Find toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Replace Next**
-- Toolbar: ![](../../images/replace.png) (Find toolbar)
+- Toolbar: ![](../../images/replace.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -12,7 +12,7 @@ Selects the TSV (Tab-separated) mode.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): None
-- Toolbar: ![](../../images/tsv.png)
+- Toolbar: ![](../../images/tsv.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

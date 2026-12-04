@@ -11,7 +11,7 @@ Toggles the Search All Open Documents button on the Find toolbar. Using the **Fi
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search** \> **Find Toolbar** \> **Search All Documents in the Group**
-- Toolbar: ![](../../images/find_open_doc.png) (Find toolbar)
+- Toolbar: ![](../../images/find_open_doc.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

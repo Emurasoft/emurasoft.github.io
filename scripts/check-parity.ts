@@ -12,6 +12,7 @@ import {
 	formatProblem,
 	isExcluded,
 	normalizeFooterText,
+	normalizeImageSrc,
 	normalizeTitleSeparator,
 	resolveHeadingIds,
 	type ParityProblem,
@@ -78,10 +79,11 @@ const PLACEHOLDER_ALT_SOURCE = /\/_static\/logo-minified-margins\.svg$/;
 
 const normalizeImages = (images: PageFact['images']): PageFact['images'] => {
 	return images.map((image) => {
-		if (PLACEHOLDER_ALT_SOURCE.test(image.src)) {
-			return { src: image.src, alt: '' };
+		const src = normalizeImageSrc(image.src);
+		if (PLACEHOLDER_ALT_SOURCE.test(src)) {
+			return { src, alt: '' };
 		}
-		return image;
+		return { src, alt: image.alt };
 	});
 };
 

@@ -21,11 +21,24 @@ const JPEG_SOF_LAST = 0xcf;
 // 0xC4, 0xC8, and 0xCC share the start-of-frame range but are not frames.
 const JPEG_NON_FRAME_MARKERS = new Set([0xc4, 0xc8, 0xcc]);
 
+// A WebP file is a RIFF container: `RIFF`, a little-endian size, `WEBP`, then
+// one or more chunks. The first chunk names the encoding.
+const WEBP_MIN_LENGTH = 30;
+const WEBP_VP8X = 'VP8X';
+const WEBP_VP8L = 'VP8L';
+const WEBP_VP8 = 'VP8 ';
+const WEBP_VP8L_SIGNATURE = 0x2f;
+// The VP8 frame header starts with a fixed start code after its keyframe tag.
+const WEBP_VP8_START_CODE = [0x9d, 0x01, 0x2a];
+const WEBP_VP8_WIDTH_OFFSET = 26;
+const WEBP_VP8_HEIGHT_OFFSET = 28;
+const WEBP_DIMENSION_MASK = 0x3fff;
+
 const sizeCache = new Map<string, ImageSize>();
 
 /**
- * Read the intrinsic pixel dimensions of a PNG or JPEG header. Returns null
- * for every other format and for a truncated or implausible header.
+ * Read the intrinsic pixel dimensions of a PNG, JPEG, or WebP header. Returns
+ * null for every other format and for a truncated or implausible header.
  */
 export const readImageSize = (data: Uint8Array): ImageSize | null => {
 	const view = new DataView(data.buffer, data.byteOffset, data.byteLength);
@@ -33,7 +46,11 @@ export const readImageSize = (data: Uint8Array): ImageSize | null => {
 	if (png !== null) {
 		return png;
 	}
-	return readJpegSize(view, data.byteLength);
+	const jpeg = readJpegSize(view, data.byteLength);
+	if (jpeg !== null) {
+		return jpeg;
+	}
+	return readWebpSize(view, data.byteLength);
 };
 
 /**
@@ -125,6 +142,56 @@ const readJpegSize = (view: DataView, length: number): ImageSize | null => {
 		offset = lengthOffset + segmentLength;
 	}
 	return null;
+};
+
+const readWebpSize = (view: DataView, length: number): ImageSize | null => {
+	if (length < WEBP_MIN_LENGTH) {
+		return null;
+	}
+	if (!hasAscii(view, 0, 'RIFF') || !hasAscii(view, 8, 'WEBP')) {
+		return null;
+	}
+	const chunkType = String.fromCharCode(view.getUint8(12), view.getUint8(13), view.getUint8(14), view.getUint8(15));
+	if (chunkType === WEBP_VP8X) {
+		// The canvas size is stored as the dimension minus one, 24 bits little-endian.
+		const width = readUint24LE(view, 24) + 1;
+		const height = readUint24LE(view, 27) + 1;
+		return { width, height };
+	}
+	if (chunkType === WEBP_VP8L) {
+		if (view.getUint8(20) !== WEBP_VP8L_SIGNATURE) {
+			return null;
+		}
+		const bits = view.getUint32(21, true);
+		const width = (bits & WEBP_DIMENSION_MASK) + 1;
+		const height = ((bits >>> 14) & WEBP_DIMENSION_MASK) + 1;
+		return { width, height };
+	}
+	if (chunkType === WEBP_VP8) {
+		if (!WEBP_VP8_START_CODE.every((byte, index) => view.getUint8(23 + index) === byte)) {
+			return null;
+		}
+		const width = view.getUint16(WEBP_VP8_WIDTH_OFFSET, true) & WEBP_DIMENSION_MASK;
+		const height = view.getUint16(WEBP_VP8_HEIGHT_OFFSET, true) & WEBP_DIMENSION_MASK;
+		if (width === 0 || height === 0) {
+			return null;
+		}
+		return { width, height };
+	}
+	return null;
+};
+
+const hasAscii = (view: DataView, offset: number, text: string): boolean => {
+	for (let index = 0; index < text.length; index++) {
+		if (view.getUint8(offset + index) !== text.charCodeAt(index)) {
+			return false;
+		}
+	}
+	return true;
+};
+
+const readUint24LE = (view: DataView, offset: number): number => {
+	return view.getUint8(offset) | (view.getUint8(offset + 1) << 8) | (view.getUint8(offset + 2) << 16);
 };
 
 const isStandaloneMarker = (marker: number): boolean => {

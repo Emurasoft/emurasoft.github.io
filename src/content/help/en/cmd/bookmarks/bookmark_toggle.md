@@ -13,7 +13,7 @@ set.
 
 - Default Menu: **Bookmarks** \> **Toggle Bookmark**
 - [All Commands](../tools/all_commands): **Bookmarks** \> **Toggle Bookmark**
-- Toolbar: ![](../../images/bookmarktoggle.png)
+- Toolbar: ![](../../images/bookmarktoggle.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+F2
 

@@ -1,8 +1,8 @@
 # To Adjust Space Between Lines
 
-1. Click ![Properties for Current Configuration](../../images/properties.png)
+1. Click ![Properties for Current Configuration](../../images/properties.webp)
 (if you want to change only the current configuration) or
-![Properties for All Configuration](../../images/allproperties.png)
+![Properties for All Configuration](../../images/allproperties.webp)
 (if you want to change all configurations) to
 display the **Display** page.
 2. Change **Line Space** to adjust the space between lines.

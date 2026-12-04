@@ -13,7 +13,7 @@ Refreshes the document with the current filter settings.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Refresh**
-- Toolbar: ![](../../images/refresh.png) (Filter toolbar)
+- Toolbar: ![](../../images/refresh.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -13,7 +13,7 @@ Inserts one of the contents from the Clipboard history (recently copied items) a
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Paste**
 \> **Cycle Clipboard Ring**
-- Toolbar: ![](../../images/cycle_clipboard_ring.png)
+- Toolbar: ![](../../images/cycle_clipboard_ring.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

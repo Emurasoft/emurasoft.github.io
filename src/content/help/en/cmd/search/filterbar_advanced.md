@@ -13,7 +13,7 @@ Shows the Advanced Filter dialog box.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Advanced Filter**
-- Toolbar: ![](../../images/filterbar_advanced.png) (filter toolbar)
+- Toolbar: ![](../../images/filterbar_advanced.webp) (filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

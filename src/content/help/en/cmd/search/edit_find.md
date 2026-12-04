@@ -14,7 +14,7 @@ and other options will start finding the specified string.
 
 - Default Menu: **Search** \> **Find**
 - [All Commands](../tools/all_commands): **Search** \> **Find/Replace** \> **Find**
-- Toolbar: ![](../../images/editfind.png)
+- Toolbar: ![](../../images/editfind.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+F
 

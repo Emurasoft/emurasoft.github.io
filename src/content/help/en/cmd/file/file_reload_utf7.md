@@ -18,7 +18,7 @@ editing the document.
 - Default Menu: **File** \> **Reload** \> **UTF-7**
 - [All Commands](../tools/all_commands): **File** \> **Reload**
 \> **UTF-7**
-- Toolbar: ![](../../images/reload.png) (on
+- Toolbar: ![](../../images/reload.webp) (on
 the arrow) > **System Default**
 - Status Bar: (double-click on **Encodings**) \> **UTF-7**
 - Default Shortcut Key: None

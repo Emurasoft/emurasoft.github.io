@@ -14,7 +14,7 @@ specified.
 - Default Menu: **Edit** \> **Jump**
 - [All Commands](../tools/all_commands): **Edit** \> **Advanced**
 \> **Jump**
-- Toolbar: ![](../../images/jump.png)
+- Toolbar: ![](../../images/jump.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+G
 

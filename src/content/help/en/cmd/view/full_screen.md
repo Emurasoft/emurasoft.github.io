@@ -11,7 +11,7 @@ Toggles Layout 1 (Focus Mode by default).
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): None
-- Toolbar: ![](../../images/full_screen.png)
+- Toolbar: ![](../../images/full_screen.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

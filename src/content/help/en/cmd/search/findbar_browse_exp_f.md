@@ -12,7 +12,7 @@ Browses regular expressions or escape sequences for the Find string used in the 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Browse Find Expressions**
-- Toolbar: ![](../../images/find_browse_exp.png) (Find toolbar)
+- Toolbar: ![](../../images/find_browse_exp.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -13,7 +13,7 @@ Displays a popup menu to select indent columns.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **View** \> **Tab/Indent** \> **Indent Column**
 - Toolbar:
-![](../../images/indent_column24x16.png)
+![](../../images/indent_column24x16.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

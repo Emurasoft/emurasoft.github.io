@@ -12,7 +12,7 @@
 
 - 既定のメニュー: なし
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[構文チェック\]
-- ツール バー: ![](../../images/csv_validate.png)
+- ツール バー: ![](../../images/csv_validate.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 
