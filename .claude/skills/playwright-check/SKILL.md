@@ -137,7 +137,7 @@ Check one component at two widths in a single run. `viewport` resizes the page i
 }
 ```
 
-Read visible text and link targets for a section. The page content sits in `div.body[role="main"]`; there is no `<main>` element, so scope content selectors to `.body`:
+Read visible text and link targets for a section. The page content sits in `main.body`; it is the only `<main>` element, so scope content selectors to `.body`:
 
 ```json
 {
