@@ -26,7 +26,6 @@ interface Props {
 	showSearch?: boolean;
 	canonical?: string;
 	noindex?: boolean;
-	showLastUpdated?: boolean;
 }
 
 const {
@@ -37,7 +36,6 @@ const {
 	showSearch = true,
 	canonical,
 	noindex = false,
-	showLastUpdated = true,
 } = Astro.props;
 const links = languageLinks(docname);
 const site = getSiteDataSync(lang);
@@ -219,11 +217,7 @@ if (indexable) {
 				/>
 			</div>
 		</div>
-		<Footer
-			lang={lang}
-			docname={docname}
-			showLastUpdated={showLastUpdated}
-		/>
+		<Footer lang={lang} />
 		<script>
 			import '../scripts/help';
 		</script>
