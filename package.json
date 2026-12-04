@@ -54,6 +54,5 @@
 		"sharp": "0.35.5",
 		"typescript": "^7.0.2",
 		"wrangler": "^4.170.0"
-	},
-	"packageManager": "bun@1.4.4"
+	}
 }
