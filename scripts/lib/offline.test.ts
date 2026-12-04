@@ -1,0 +1,202 @@
+import { afterAll, beforeAll, describe, expect, test } from 'bun:test';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
+import { parse } from 'node-html-parser';
+import {
+	type OfflineContext,
+	type OfflineProblem,
+	offlineTargetFor,
+	relativeHref,
+	rewriteCss,
+	rewriteHtml,
+	withinLanguage,
+} from './offline';
+
+const ALLOWLIST = new Set(['$2', '${2:url}', 'url']);
+
+let root: string;
+let ctx: OfflineContext;
+
+function addFile(file: string): void {
+	const path = join(root, file);
+	mkdirSync(dirname(path), { recursive: true });
+	writeFileSync(path, '');
+}
+
+function rewriteLink(href: string, source: string): { href: string; problems: OfflineProblem[] } {
+	const problems: OfflineProblem[] = [];
+	const html = rewriteHtml(`<a href="${href}">link</a>`, source, ctx, problems);
+	const anchor = parse(html).querySelector('a');
+	if (anchor === null) {
+		throw new Error('rewritten HTML lost its anchor');
+	}
+	return { href: anchor.getAttribute('href') ?? '', problems };
+}
+
+beforeAll(() => {
+	root = mkdtempSync(join(tmpdir(), 'offline-test-'));
+	for (const file of [
+		'en/index.html',
+		'en/cmd/index.html',
+		'en/cmd/csv/align_center.html',
+		'en/cmd/tools/all_commands.html',
+		'en/search.html',
+		'en/_images/picture.png',
+		'en/_static/logo.svg',
+		'_astro/x.css',
+		'_astro/app.js',
+		'_static/x.svg',
+		'robots.txt',
+	]) {
+		addFile(file);
+	}
+	ctx = { distRoot: root, lang: 'en', allowlist: ALLOWLIST };
+});
+
+afterAll(() => {
+	rmSync(root, { recursive: true, force: true });
+});
+
+describe('path helpers', () => {
+	test('strips the language prefix', () => {
+		expect(withinLanguage('en/cmd/index.html', 'en')).toBe('cmd/index.html');
+		expect(withinLanguage('_astro/x.css', 'en')).toBe('_astro/x.css');
+	});
+
+	test('maps build files into the language folder', () => {
+		expect(offlineTargetFor('en/cmd/index.html', 'en')).toBe('cmd/index.html');
+		expect(offlineTargetFor('_astro/x.css', 'en')).toBe('_astro/x.css');
+		expect(offlineTargetFor('_static/x.svg', 'en')).toBe('_static/x.svg');
+		expect(offlineTargetFor('robots.txt', 'en')).toBeNull();
+	});
+
+	test('computes a path from one language file to another', () => {
+		expect(relativeHref('index.html', 'cmd/index.html')).toBe('cmd/index.html');
+		expect(relativeHref('cmd/csv/align_center.html', 'cmd/index.html')).toBe('../index.html');
+		expect(relativeHref('cmd/csv/align_center.html', 'cmd/csv/align_center.html')).toBe('align_center.html');
+	});
+});
+
+describe('rewriteHtml', () => {
+	test('links a section page from a leaf page', () => {
+		expect(rewriteLink('/en/cmd/', 'en/cmd/csv/align_center.html').href).toBe('../index.html');
+	});
+
+	test('links a section page from the language home', () => {
+		expect(rewriteLink('/en/cmd/', 'en/index.html').href).toBe('cmd/index.html');
+	});
+
+	test('links a leaf page to another leaf page', () => {
+		expect(rewriteLink('/en/cmd/tools/all_commands', 'en/cmd/csv/align_center.html').href).toBe(
+			'../tools/all_commands.html',
+		);
+	});
+
+	test('rewrites hashed assets to the language copy', () => {
+		expect(rewriteLink('/_astro/x.css', 'en/cmd/csv/align_center.html').href).toBe('../../_astro/x.css');
+		expect(rewriteLink('/_astro/x.css', 'en/index.html').href).toBe('_astro/x.css');
+	});
+
+	test('rewrites theme icons to the language copy', () => {
+		expect(rewriteLink('/_static/x.svg', 'en/cmd/csv/align_center.html').href).toBe('../../_static/x.svg');
+	});
+
+	test('rewrites images inside the language', () => {
+		expect(rewriteLink('/en/_images/picture.png', 'en/cmd/csv/align_center.html').href).toBe(
+			'../../_images/picture.png',
+		);
+	});
+
+	test('rewrites relative image and asset paths', () => {
+		expect(rewriteLink('_static/logo.svg', 'en/index.html').href).toBe('_static/logo.svg');
+	});
+
+	test('keeps the query and fragment', () => {
+		expect(rewriteLink('/en/cmd/?q=1#top', 'en/cmd/csv/align_center.html')).toEqual({
+			href: '../index.html?q=1#top',
+			problems: [],
+		});
+	});
+
+	test('leaves external and placeholder URLs alone', () => {
+		for (const href of [
+			'https://example.com/x',
+			'//example.com/x',
+			'mailto:a@example.com',
+			'data:text/plain,x',
+			'#top',
+			'$2',
+		]) {
+			expect(rewriteLink(href, 'en/index.html')).toEqual({ href, problems: [] });
+		}
+	});
+
+	test('reports an unresolved target', () => {
+		expect(rewriteLink('/en/missing', 'en/index.html').problems).toEqual([
+			{ file: 'en/index.html', url: '/en/missing', reason: 'unresolved' },
+		]);
+	});
+
+	test('reports a target that is not shipped', () => {
+		expect(rewriteLink('/robots.txt', 'en/index.html').problems).toEqual([
+			{ file: 'en/index.html', url: '/robots.txt', reason: 'unshipped' },
+		]);
+	});
+
+	test('converts an external module script to a classic script', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml('<script type="module" src="/_astro/app.js"></script>', 'en/index.html', ctx, problems);
+		const script = parse(html).querySelector('script');
+		expect(script?.getAttribute('type')).toBeUndefined();
+		expect(script?.getAttribute('defer')).toBe('');
+		expect(script?.getAttribute('src')).toBe('_astro/app.js');
+		expect(problems).toEqual([]);
+	});
+
+	test('reports an inline module script', () => {
+		const problems: OfflineProblem[] = [];
+		rewriteHtml('<script type="module">let x = 1;</script>', 'en/index.html', ctx, problems);
+		expect(problems).toEqual([{ file: 'en/index.html', url: '', reason: 'inline-module' }]);
+	});
+
+	test('removes the language dropdown', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(
+			'<div id="languageDropdown"><a href="/en/">English</a></div><p>body</p>',
+			'en/index.html',
+			ctx,
+			problems,
+		);
+		expect(parse(html).querySelector('#languageDropdown')).toBeNull();
+		expect(parse(html).querySelector('p')?.textContent).toBe('body');
+		expect(problems).toEqual([]);
+	});
+});
+
+describe('rewriteCss', () => {
+	test('rewrites a root asset reference', () => {
+		const problems: OfflineProblem[] = [];
+		expect(rewriteCss('.a{background:url(/_static/x.svg)}', 'en/_astro/x.css', ctx, problems)).toBe(
+			'.a{background:url(../_static/x.svg)}',
+		);
+		expect(problems).toEqual([]);
+	});
+
+	test('keeps quoted URLs and data URLs', () => {
+		const problems: OfflineProblem[] = [];
+		expect(rewriteCss('.a{background:url("/_static/x.svg")}', 'en/_astro/x.css', ctx, problems)).toBe(
+			'.a{background:url("../_static/x.svg")}',
+		);
+		expect(rewriteCss('.b{background:url(data:image/png;base64,AAA)}', 'en/_astro/x.css', ctx, problems)).toBe(
+			'.b{background:url(data:image/png;base64,AAA)}',
+		);
+		expect(problems).toEqual([]);
+	});
+
+	test('reports an unresolved CSS URL', () => {
+		const problems: OfflineProblem[] = [];
+		rewriteCss('.a{background:url(/_static/missing.svg)}', 'en/_astro/x.css', ctx, problems);
+		expect(problems).toEqual([{ file: 'en/_astro/x.css', url: '/_static/missing.svg', reason: 'unresolved' }]);
+	});
+});

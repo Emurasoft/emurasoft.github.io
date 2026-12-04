@@ -1,0 +1,153 @@
+import { posix } from 'node:path';
+import { parse } from 'node-html-parser';
+import { isExternalHref } from '../../src/lib/help-url';
+import { outputFileForUrl, pageUrlForOutputFile } from './served-output';
+
+/** One URL that could not be turned into a working offline link. */
+export interface OfflineProblem {
+	file: string;
+	url: string;
+	reason: 'unresolved' | 'unshipped' | 'inline-module';
+}
+
+export interface OfflineContext {
+	/** The production build root, passed to the shared URL resolver. */
+	distRoot: string;
+	lang: string;
+	/** Values that are placeholders rather than real URLs. */
+	allowlist: ReadonlySet<string>;
+}
+
+/** The attributes whose value is a URL, paired with the selector that finds them. */
+const URL_ATTRIBUTES: readonly { selector: string; attribute: string }[] = [
+	{ selector: 'a[href]', attribute: 'href' },
+	{ selector: 'area[href]', attribute: 'href' },
+	{ selector: 'link[href]', attribute: 'href' },
+	{ selector: 'img[src]', attribute: 'src' },
+	{ selector: 'script[src]', attribute: 'src' },
+	{ selector: 'source[src]', attribute: 'src' },
+	{ selector: 'form[action]', attribute: 'action' },
+	{ selector: 'iframe[src]', attribute: 'src' },
+	{ selector: 'audio[src]', attribute: 'src' },
+	{ selector: 'video[src]', attribute: 'src' },
+];
+
+const CSS_URL = /url\(\s*(['"]?)([^'")]*)\1\s*\)/g;
+
+/** Convert a build path to the path it has inside one language folder. */
+export function withinLanguage(relative: string, lang: string): string {
+	const normalized = normalize(relative);
+	const prefix = `${lang}/`;
+	if (normalized.startsWith(prefix)) {
+		return normalized.slice(prefix.length);
+	}
+	return normalized;
+}
+
+/**
+ * Map a file under the build root to its path inside the language folder.
+ * Root-level shared assets are copied next to every language, so `_astro/`
+ * and `_static/` keep their names. Other root-level files are not shipped.
+ */
+export function offlineTargetFor(targetRel: string, lang: string): string | null {
+	const normalized = normalize(targetRel);
+	if (normalized.startsWith(`${lang}/`)) {
+		return normalized.slice(lang.length + 1);
+	}
+	if (normalized.startsWith('_astro/') || normalized.startsWith('_static/')) {
+		return normalized;
+	}
+	return null;
+}
+
+/** A page-relative URL from one file in a language folder to another. */
+export function relativeHref(sourceWithinLang: string, targetWithinLang: string): string {
+	const relative = posix.relative(posix.dirname(sourceWithinLang), targetWithinLang);
+	if (relative === '') {
+		return posix.basename(targetWithinLang);
+	}
+	return relative;
+}
+
+/**
+ * Rewrite every URL in one built page to a relative path that resolves from
+ * disk, remove the language dropdown, and make the client script load as a
+ * classic script. Problems are appended to the caller's list.
+ */
+export function rewriteHtml(html: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string {
+	const source = normalize(sourceRel);
+	const root = parse(html);
+	root.querySelector('#languageDropdown')?.remove();
+
+	for (const { selector, attribute } of URL_ATTRIBUTES) {
+		for (const element of root.querySelectorAll(selector)) {
+			const value = element.getAttribute(attribute);
+			if (value === undefined) {
+				continue;
+			}
+			const rewritten = rewriteUrl(value, source, ctx, problems);
+			if (rewritten !== value) {
+				element.setAttribute(attribute, rewritten);
+			}
+		}
+	}
+
+	for (const script of root.querySelectorAll('script[type="module"]')) {
+		if (script.getAttribute('src') === undefined) {
+			problems.push({ file: source, url: '', reason: 'inline-module' });
+			continue;
+		}
+		script.removeAttribute('type');
+		if (script.getAttribute('defer') === undefined) {
+			script.setAttribute('defer', '');
+		}
+	}
+
+	return root.toString();
+}
+
+/** Rewrite `url(...)` references in one built stylesheet. */
+export function rewriteCss(css: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string {
+	const source = normalize(sourceRel);
+	return css.replaceAll(CSS_URL, (match, quote: string, value: string) => {
+		const rewritten = rewriteUrl(value, source, ctx, problems);
+		if (rewritten === value) {
+			return match;
+		}
+		return `url(${quote}${rewritten}${quote})`;
+	});
+}
+
+function rewriteUrl(value: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string {
+	const trimmed = value.trim();
+	if (trimmed === '' || trimmed.startsWith('#')) {
+		return value;
+	}
+	if (ctx.allowlist.has(value) || ctx.allowlist.has(trimmed)) {
+		return value;
+	}
+	if (isExternalHref(trimmed)) {
+		return value;
+	}
+	const pageUrl = pageUrlForOutputFile(sourceRel);
+	const resolution = outputFileForUrl(ctx.distRoot, trimmed, pageUrl);
+	if (resolution.status === 'external') {
+		return value;
+	}
+	if (resolution.status === 'missing') {
+		problems.push({ file: sourceRel, url: value, reason: 'unresolved' });
+		return value;
+	}
+	const targetWithinLang = offlineTargetFor(resolution.file, ctx.lang);
+	if (targetWithinLang === null) {
+		problems.push({ file: sourceRel, url: value, reason: 'unshipped' });
+		return value;
+	}
+	const parsed = new URL(trimmed, pageUrl);
+	const relative = relativeHref(withinLanguage(sourceRel, ctx.lang), targetWithinLang);
+	return `${relative}${parsed.search}${parsed.hash}`;
+}
+
+function normalize(path: string): string {
+	return path.split('\\').join('/');
+}
