@@ -25,7 +25,7 @@ import { NOT_FOUND_TITLE } from '../i18n/ui';
 			}
 		};
 
-		// The static page is English, the baseline the Help is checked against.
+		// The static page is English, the default language for the Help.
 		// A 404 for a prefixed URL opens in that language, and one without a
 		// prefix follows the browser, so the visitor reads the message.
 		const segment = location.pathname.split('/')[1] ?? '';

@@ -5,7 +5,7 @@ import { LANGS, type Lang } from './langs';
 const NOW = new Date('2026-12-02T00:00:00Z');
 
 describe('copyrightText', () => {
-	test('matches the baseline copyright for every language', () => {
+	test('matches the expected copyright for every language', () => {
 		const expected: Record<Lang, string> = {
 			en: '© Copyright 2026 Emurasoft.',
 			ja: '© 著作権 2026 Emurasoft.',

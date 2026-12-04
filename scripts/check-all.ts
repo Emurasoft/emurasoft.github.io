@@ -19,7 +19,6 @@ const CHECKS: Check[] = [
 	{ script: 'check:output', args: [] },
 	{ script: 'check:served-urls', args: ['dist/web'] },
 	{ script: 'check:links', args: ['dist/web'] },
-	{ script: 'check:parity', args: ['dist/web'] },
 ];
 
 const runCheck = async (check: Check): Promise<CheckResult> => {

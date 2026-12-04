@@ -2,7 +2,7 @@ import { describe, expect, test } from 'bun:test';
 import { DEFAULT_ROOT_REDIRECT, ROOT_REDIRECTS, acceptLanguageTarget, rootRedirectTarget } from './root-redirect';
 
 describe('rootRedirectTarget', () => {
-	test('maps every baseline browser language', () => {
+	test('maps every supported browser language', () => {
 		const expected: Record<string, string> = {
 			ja: '/ja/',
 			'ja-JP': '/ja/',

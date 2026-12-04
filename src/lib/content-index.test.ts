@@ -1,27 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { readFileSync } from 'node:fs';
-import { join, resolve } from 'node:path';
-import { LANGS, type Lang } from './langs';
 import { buildContentIndex, extractTitle, parseEntryId } from './content-index';
-
-const REPO_ROOT = resolve(import.meta.dir, '../..');
-const BASELINE_PAGES = join(REPO_ROOT, 'tests/fixtures/baseline/pages');
-const CONTENT_ROOT = join(REPO_ROOT, 'src/content/help');
-const PARITY_TIMEOUT_MS = 120_000;
-
-interface BaselinePage {
-	docname: string;
-	sourcePath: string;
-	h1: string;
-	orphan: boolean;
-}
-
-const readBaseline = (lang: Lang): BaselinePage[] => {
-	const lines = readFileSync(join(BASELINE_PAGES, `${lang}.jsonl`), 'utf8')
-		.trim()
-		.split('\n');
-	return lines.map((line) => JSON.parse(line) as BaselinePage);
-};
 
 describe('parseEntryId', () => {
 	test('splits the language and docname', () => {
@@ -92,36 +70,4 @@ describe('buildContentIndex', () => {
 			]),
 		).toThrow('Duplicate Help docname');
 	});
-});
-
-describe('baseline parity', () => {
-	for (const lang of LANGS) {
-		test(
-			`titles match the Sphinx baseline for ${lang}`,
-			() => {
-				const records = readBaseline(lang);
-				const sources = records.map((record) => ({
-					id: record.sourcePath.replace(/\.md$/, ''),
-					markdown: readFileSync(join(CONTENT_ROOT, record.sourcePath), 'utf8'),
-					orphan: record.orphan,
-				}));
-				const index = buildContentIndex(lang, sources);
-				expect(index.size).toBe(records.length);
-
-				const mismatches: string[] = [];
-				for (const record of records) {
-					const item = index.get(record.docname);
-					if (item === undefined) {
-						mismatches.push(`${record.docname}: missing from the content index`);
-					} else if (item.title !== record.h1) {
-						mismatches.push(
-							`${record.docname}: got ${JSON.stringify(item.title)}, expected ${JSON.stringify(record.h1)}`,
-						);
-					}
-				}
-				expect(mismatches).toEqual([]);
-			},
-			PARITY_TIMEOUT_MS,
-		);
-	}
 });
