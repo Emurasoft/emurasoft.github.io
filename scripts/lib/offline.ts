@@ -107,6 +107,17 @@ export function rewriteHtml(html: string, sourceRel: string, ctx: OfflineContext
 	return root.toString();
 }
 
+/**
+ * Wrap one emitted ES module chunk so it runs as a classic script without
+ * leaking its minified top-level names. Classic scripts share the global
+ * object, so a page that loads two chunks would otherwise have the later
+ * chunk's names overwrite the earlier one's. Module code is always strict, so
+ * the wrapper keeps the same strictness.
+ */
+export function wrapModuleChunk(source: string): string {
+	return `(function(){"use strict";\n${source}\n})();\n`;
+}
+
 /** Rewrite `url(...)` references in one built stylesheet. */
 export function rewriteCss(css: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string {
 	const source = normalize(sourceRel);

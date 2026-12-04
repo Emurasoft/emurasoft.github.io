@@ -165,6 +165,46 @@ export const SEARCH_UNAVAILABLE: Record<Lang, string> = {
 	'zh-tw': '搜尋暫時無法使用。',
 };
 
+export const SEARCH_PAGE_PLACEHOLDER: Record<Lang, string> = {
+	en: 'Search the Help',
+	ja: 'ヘルプを検索',
+	ko: '도움말 검색',
+	'zh-cn': '搜索帮助',
+	'zh-tw': '搜尋說明',
+};
+
+export const SEARCH_STATUS_LOADING: Record<Lang, string> = {
+	en: 'Searching…',
+	ja: '検索中…',
+	ko: '검색 중…',
+	'zh-cn': '正在搜索…',
+	'zh-tw': '正在搜尋…',
+};
+
+export const SEARCH_STATUS_NO_RESULTS: Record<Lang, string> = {
+	en: 'No results for “{query}”.',
+	ja: '「{query}」の結果はありません。',
+	ko: '“{query}”에 대한 결과가 없습니다.',
+	'zh-cn': '未找到“{query}”的结果。',
+	'zh-tw': '找不到「{query}」的結果。',
+};
+
+export const SEARCH_STATUS_RESULTS: Record<Lang, string> = {
+	en: '{count} results for “{query}”',
+	ja: '「{query}」の結果 {count} 件',
+	ko: '“{query}” 결과 {count}개',
+	'zh-cn': '“{query}”的搜索结果：{count} 条',
+	'zh-tw': '「{query}」的搜尋結果：{count} 筆',
+};
+
+export const SEARCH_STATUS_TRUNCATED: Record<Lang, string> = {
+	en: 'Showing the first {shown} of {total} results for “{query}”',
+	ja: '「{query}」の結果 {total} 件のうち最初の {shown} 件を表示',
+	ko: '“{query}” 결과 {total}개 중 처음 {shown}개 표시',
+	'zh-cn': '显示“{query}”的 {total} 条结果中的前 {shown} 条',
+	'zh-tw': '顯示「{query}」的 {total} 筆結果中的前 {shown} 筆',
+};
+
 /** The title prefix on a legacy redirect page. */
 export const REDIRECT_TITLE_PREFIX: Record<Lang, string> = {
 	en: 'Redirecting',

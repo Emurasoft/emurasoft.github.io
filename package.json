@@ -45,6 +45,7 @@
 		"oxfmt": "^0.81.0",
 		"oxlint": "^1.96.0",
 		"oxlint-tsgolint": "^7.0.2009",
+		"pagefind": "1.6.0",
 		"typescript": "^7.0.2",
 		"wrangler": "^4.169.1"
 	},

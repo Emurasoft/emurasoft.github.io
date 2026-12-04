@@ -1,4 +1,5 @@
 import { test as base, expect } from '@playwright/test';
+import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { SKIP_TO_CONTENT_LABEL } from '../../src/i18n/ui';
@@ -104,6 +105,57 @@ test('the search form points at the offline search page', async ({ page }) => {
 	expect(action).toBe('../../search.html');
 	await page.goto(offlineUrl('en', 'index.html'));
 	await expect(page.locator('#searchbox form')).toHaveAttribute('action', 'search.html');
+});
+
+test('the English search page finds and opens pages from disk', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'search.html'));
+	const input = page.locator('#search-page-input');
+	await input.fill('command');
+	await input.press('Enter');
+
+	const first = page.locator('#search-results li a').first();
+	await expect(first).toBeVisible({ timeout: 30_000 });
+	await expect(first).toHaveAttribute('href', /\.html$/);
+	const href = await first.getAttribute('href');
+	expect(href?.startsWith('../')).toBe(false);
+	// The status is written after every excerpt has loaded, so leaving the page
+	// from here does not abort an in-flight fragment request.
+	await expect(page.locator('#search-status')).toContainText('results', { timeout: 30_000 });
+	await first.click();
+	// Results stay in the page language, so the link opens an English page.
+	await page.waitForURL((url) => !url.pathname.endsWith('/search.html'));
+	await expect(page.locator('.body h1')).toBeVisible();
+});
+
+test('the top-bar search opens the local Search page with the query', async ({ page }) => {
+	const width = page.viewportSize()?.width ?? 0;
+	test.skip(width < 800, 'the search box is hidden below the site breakpoint');
+	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));
+	const input = page.locator('#search-input');
+	await expect(input).toBeVisible();
+	await input.fill('command');
+	await input.press('Enter');
+	await expect(page).toHaveURL(/search\.html#q=command$/);
+	await expect(page.locator('#search-results li').first()).toBeVisible({ timeout: 30_000 });
+});
+
+test('a query with no matches shows the no-results message on disk', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'search.html'));
+	const input = page.locator('#search-page-input');
+	await input.fill('"zxqv pagefindnomatch"');
+	await input.press('Enter');
+	await expect(page.locator('#search-status')).toContainText('No results', { timeout: 30_000 });
+	await expect(page.locator('#search-results li')).toHaveCount(0);
+});
+
+test('the offline tree embeds the search scripts instead of the raw bundle', () => {
+	const names = ['pagefind-runtime.js', 'pagefind-offline-data.js'];
+	for (const lang of LANGS) {
+		for (const name of names) {
+			expect(existsSync(resolve(HELP_ROOT, lang, name)), `${lang}/${name}`).toBe(true);
+		}
+		expect(existsSync(resolve(HELP_ROOT, lang, 'pagefind')), `${lang}/pagefind`).toBe(false);
+	}
 });
 
 test('the skip link moves focus to the content from disk', async ({ page }) => {

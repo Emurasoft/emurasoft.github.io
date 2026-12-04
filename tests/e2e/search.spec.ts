@@ -1,18 +1,59 @@
-import { SEARCH_PAGE_TITLE, SEARCH_UNAVAILABLE, TITLE_SUFFIX } from '../../src/i18n/ui';
-import { LANGS } from '../../src/lib/langs';
+import { SEARCH_PAGE_TITLE, TITLE_SUFFIX } from '../../src/i18n/ui';
+import { LANGS, type Lang } from '../../src/lib/langs';
 import { expect, test } from './helpers';
 
+const TERMS: Record<Lang, string> = {
+	en: 'command',
+	ja: 'マクロ',
+	ko: '명령',
+	'zh-cn': '命令',
+	'zh-tw': '命令',
+};
+
 for (const lang of LANGS) {
-	test(`the ${lang} search page shows its unavailable message`, async ({ page }) => {
-		const response = await page.goto(`/${lang}/search?q=test`);
+	test(`the ${lang} search page finds pages in its language`, async ({ page }) => {
+		const term = TERMS[lang];
+		const response = await page.goto(`/${lang}/search?q=${encodeURIComponent(term)}`);
 		expect(response?.status()).toBe(200);
 		await expect(page).toHaveTitle(`${SEARCH_PAGE_TITLE[lang]} — ${TITLE_SUFFIX[lang]}`);
 		await expect(page.locator('#search-documentation')).toHaveText(SEARCH_PAGE_TITLE[lang]);
-		await expect(page.locator('.body')).toContainText(SEARCH_UNAVAILABLE[lang]);
 		await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
 		await expect(page.locator('.searchbox_wrapper')).toHaveCount(0);
+
+		await expect(page.locator('#search-results li').first()).toBeVisible({ timeout: 30_000 });
+		await expect(page.locator('#search-status')).toContainText(term);
+		await expect(page.locator('#search-results')).toHaveAttribute('data-search-languages', lang);
+		await expect(page.locator('#search-results li span')).toHaveCount(0);
+		const hrefs = await page
+			.locator('#search-results li a')
+			.evaluateAll((links) => links.map((link) => link.getAttribute('href') ?? ''));
+		for (const href of hrefs) {
+			expect(href.startsWith(`/${lang}/`)).toBe(true);
+		}
 	});
 }
+
+test('an English search opens a served English page', async ({ page }) => {
+	await page.goto(`/en/search?q=${encodeURIComponent('command')}`);
+	const first = page.locator('#search-results li a').first();
+	await expect(first).toBeVisible({ timeout: 30_000 });
+	// The status is written after every excerpt has loaded, so leaving the page
+	// from here does not abort an in-flight fragment request.
+	await expect(page.locator('#search-status')).toContainText('results', { timeout: 30_000 });
+	await expect(first).toHaveAttribute('href', /^\/en\//);
+	await first.click();
+	await expect(page).toHaveURL(/\/en\//);
+	expect(page.url()).not.toContain('.html');
+	await expect(page.locator('.body h1')).toBeVisible();
+});
+
+test('a query with no matches shows the no-results message', async ({ page }) => {
+	// Quoted phrases skip the typo tolerance that a single nonsense word gets.
+	const query = '"zxqv pagefindnomatch"';
+	await page.goto(`/en/search?q=${encodeURIComponent(query)}`);
+	await expect(page.locator('#search-status')).toContainText('No results', { timeout: 30_000 });
+	await expect(page.locator('#search-results li')).toHaveCount(0);
+});
 
 test('the search box sits left of the language picker in a centered bar', async ({ page }) => {
 	const width = page.viewportSize()?.width ?? 0;

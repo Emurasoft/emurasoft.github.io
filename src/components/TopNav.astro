@@ -27,7 +27,10 @@ const { lang, links, showSearch = true } = Astro.props;
 	</a>
 	<nav class="box-border h-navbar bg-nav">
 		<div class="mx-auto flex h-full w-full max-w-header items-center px-6 site:px-10">
-			<h1 class="m-0 grow text-[1.2rem] font-bold leading-none">
+			<div
+				id="site_title"
+				class="m-0 grow text-[1.2rem] font-bold leading-none"
+			>
 				<a
 					href={`/${lang}/`}
 					title="Go to homepage"
@@ -35,7 +38,7 @@ const { lang, links, showSearch = true } = Astro.props;
 				>
 					{TITLE_SUFFIX[lang]}
 				</a>
-			</h1>
+			</div>
 			<div class="flex shrink-0 items-center gap-4">
 				{showSearch && (
 					<div class="searchbox_wrapper max-site:hidden">

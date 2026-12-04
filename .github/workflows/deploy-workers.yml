@@ -46,6 +46,10 @@ jobs:
         run: bun run check:output
       - name: Check served URLs
         run: bun run check:served-urls
+      # The Pagefind bundles add files to every language. Fail here, before the
+      # deploy, rather than letting Wrangler reject the asset count.
+      - name: Check asset budget
+        run: bun run check:budget
       - name: Deploy to Cloudflare Workers
         id: deploy
         uses: cloudflare/wrangler-action@v4
