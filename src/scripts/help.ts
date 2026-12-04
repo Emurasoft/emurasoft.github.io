@@ -29,6 +29,30 @@ export function initHelp(): void {
 	hideEmptyTableHeaders();
 	openExternalLinksInNewTabs();
 	setupLanguageMenuHover();
+	setupLocalSearchForm();
+}
+
+/**
+ * A form submission on `file://` replaces the document instead of sending a
+ * GET request, so carry the query in the hash and let the Search page read it.
+ * The website keeps its normal navigation to `/<lang>/search?q=...`.
+ */
+function setupLocalSearchForm(): void {
+	if (location.protocol !== 'file:') {
+		return;
+	}
+	const form = document.querySelector<HTMLFormElement>('#searchbox form');
+	if (form === null) {
+		return;
+	}
+	form.addEventListener('submit', (event) => {
+		event.preventDefault();
+		const input = form.querySelector<HTMLInputElement>('input[name="q"]');
+		const value = input === null ? '' : input.value.trim();
+		const target = new URL(form.action, location.href);
+		target.hash = `q=${encodeURIComponent(value)}`;
+		location.href = target.href;
+	});
 }
 
 function setupThemeToggle(): void {

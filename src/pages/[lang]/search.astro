@@ -1,6 +1,13 @@
 ---
-import { SEARCH_PAGE_TITLE, SEARCH_UNAVAILABLE } from '../../i18n/ui';
+import {
+	SEARCH_BUTTON,
+	SEARCH_LABEL,
+	SEARCH_PAGE_PLACEHOLDER,
+	SEARCH_PAGE_TITLE,
+	SEARCH_UNAVAILABLE,
+} from '../../i18n/ui';
 import HelpLayout from '../../layouts/HelpLayout.astro';
+import { servedHref } from '../../lib/help-url';
 import { LANGS, isLang } from '../../lib/langs';
 
 interface StaticPath {
@@ -27,5 +34,55 @@ if (!isLang(lang)) {
 	showLastUpdated={false}
 >
 	<h1 id="search-documentation">{SEARCH_PAGE_TITLE[lang]}</h1>
-	<p>{SEARCH_UNAVAILABLE[lang]}</p>
+	<form
+		id="search-form"
+		role="search"
+		action={servedHref(lang, 'search')}
+		method="get"
+		data-lang={lang}
+		class="flex flex-col gap-2 site:flex-row"
+	>
+		<label
+			for="search-page-input"
+			class="sr-only"
+		>
+			{SEARCH_LABEL[lang]}
+		</label>
+		<input
+			id="search-page-input"
+			type="search"
+			name="q"
+			autocomplete="off"
+			autocorrect="off"
+			autocapitalize="off"
+			spellcheck="false"
+			placeholder={SEARCH_PAGE_PLACEHOLDER[lang]}
+			class="grow rounded border border-field-border bg-field p-2 text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link"
+		/>
+		<button
+			class="btn"
+			type="submit"
+		>
+			{SEARCH_BUTTON[lang]}
+		</button>
+	</form>
+	<p
+		id="search-status"
+		role="status"
+		aria-live="polite"
+		class="m-0 mt-4"
+	>
+	</p>
+	<ul
+		id="search-results"
+		data-search-languages=""
+		class="list-none p-0"
+	>
+	</ul>
+	<noscript>
+		<p class="m-0 mt-4">{SEARCH_UNAVAILABLE[lang]}</p>
+	</noscript>
+	<script>
+		import '../../scripts/search';
+	</script>
 </HelpLayout>
