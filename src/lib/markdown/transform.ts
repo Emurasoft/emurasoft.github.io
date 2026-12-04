@@ -5,7 +5,7 @@ import { buildChildren, nodeForEntry, type NavNode } from '../nav';
 import { parseToctreeBody } from '../toctree';
 import type { HelpTransformContext } from './context';
 import { highlightCodeBlocks } from './highlight';
-import { rewriteImageUrl, imageAssetUrl } from './images';
+import { rewriteImageUrl, imageAssetUrl, servedImageBasename } from './images';
 
 export interface HelpHastNode {
 	type: string;
@@ -29,8 +29,11 @@ const TARGET = /^\(([^()]+)\)=$/;
 const DIRECTIVE_CLASS = /^language-\{(.+)\}$/;
 const HEADING_TAG = /^h[1-6]$/;
 const IMG_TAG = /<img\b([^>]*)>/gi;
-const ALT_ATTRIBUTE = /\balt\s*=/i;
-const SRC_ATTRIBUTE = /\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i;
+const ALT_ATTRIBUTE = /(?:^|\s)alt\s*=/i;
+const LOADING_ATTRIBUTE = /(?:^|\s)loading\s*=/i;
+const WIDTH_ATTRIBUTE = /(?:^|\s)width\s*=/i;
+const HEIGHT_ATTRIBUTE = /(?:^|\s)height\s*=/i;
+const SRC_ATTRIBUTE = /(?:^|\s)src\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i;
 
 export interface HelpTransformResult {
 	html: string;
@@ -45,7 +48,7 @@ export const transformHelpTree = (tree: HelpHastTree, context: HelpTransformCont
 	applySubstitutions(tree, context);
 	resolveLinks(tree, context);
 	rewriteImages(tree, context);
-	fillRawImageAlt(tree);
+	fillRawImageAttributes(tree, context);
 	renderDirectives(tree, context);
 	highlightCodeBlocks(tree, context.page.sourcePath);
 	const headings = assignHeadingIds(tree);
@@ -145,10 +148,11 @@ const rewriteImages = (parent: HelpHastNode, context: HelpTransformContext): voi
 		if (child.tagName === 'img') {
 			const src = child.properties?.src;
 			if (typeof src === 'string') {
+				const properties: Record<string, unknown> = { ...child.properties };
 				// Docutils gives an image without an alt attribute the source URI
 				// as its alt text; Markdown images always carry an alt value.
-				if (child.properties?.alt === undefined) {
-					child.properties = { ...child.properties, alt: src };
+				if (properties.alt === undefined) {
+					properties.alt = src;
 				}
 				const rewritten = rewriteImageUrl(
 					src,
@@ -157,36 +161,53 @@ const rewriteImages = (parent: HelpHastNode, context: HelpTransformContext): voi
 					context.allowlist,
 					context.imageExists,
 				);
-				if (rewritten !== src) {
-					child.properties = { ...child.properties, src: rewritten };
+				properties.src = rewritten;
+				properties.loading = 'lazy';
+				const basename = servedImageBasename(rewritten, context.page.lang);
+				if (basename !== null) {
+					const size = context.imageSize(basename);
+					properties.width = size.width;
+					properties.height = size.height;
 				}
+				child.properties = properties;
 			}
 		}
 		rewriteImages(child, context);
 	}
 };
 
-/** Add the same missing alt text to raw HTML images the Markdown parser passes through. */
-const fillRawImageAlt = (node: HelpHastNode): void => {
+/** Add lazy loading, missing alt text, and required dimensions to raw HTML images. */
+const fillRawImageAttributes = (node: HelpHastNode, context: HelpTransformContext): void => {
 	if (node.type === 'raw' && typeof node.value === 'string' && node.value.includes('<img')) {
-		node.value = addMissingAlt(node.value);
+		node.value = addMissingImageAttributes(node.value, context);
 	}
 	for (const child of node.children ?? []) {
-		fillRawImageAlt(child);
+		fillRawImageAttributes(child, context);
 	}
 };
 
-const addMissingAlt = (html: string): string => {
+const addMissingImageAttributes = (html: string, context: HelpTransformContext): string => {
 	return html.replaceAll(IMG_TAG, (tag, attributes: string) => {
-		if (ALT_ATTRIBUTE.test(attributes)) {
+		// A raw source cannot be resolved to an `_images` file for measurement,
+		// so the author must declare both dimensions to reserve the space.
+		if (!WIDTH_ATTRIBUTE.test(attributes) || !HEIGHT_ATTRIBUTE.test(attributes)) {
+			throw new Error(`Raw HTML image in ${context.page.sourcePath} must declare width and height`);
+		}
+		const additions: string[] = [];
+		if (!LOADING_ATTRIBUTE.test(attributes)) {
+			additions.push('loading="lazy"');
+		}
+		if (!ALT_ATTRIBUTE.test(attributes)) {
+			const src = SRC_ATTRIBUTE.exec(attributes);
+			const value = src?.[1] ?? src?.[2] ?? src?.[3];
+			if (value !== undefined) {
+				additions.push(`alt="${escapeHtml(value)}"`);
+			}
+		}
+		if (additions.length === 0) {
 			return tag;
 		}
-		const src = SRC_ATTRIBUTE.exec(attributes);
-		const value = src?.[1] ?? src?.[2] ?? src?.[3];
-		if (value === undefined) {
-			return tag;
-		}
-		return `<img alt="${escapeHtml(value)}"${attributes}>`;
+		return `<img ${additions.join(' ')}${attributes}>`;
 	});
 };
 

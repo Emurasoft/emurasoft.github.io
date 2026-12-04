@@ -21,6 +21,24 @@ export const imageAssetUrl = (path: string, lang: Lang, imageExists: (basename: 
 };
 
 /**
+ * The basename of a served `_images` URL for the given language, or null for
+ * anything else. Accepts both the rewritten relative images and an author's
+ * root-absolute image in the page's own language.
+ */
+export const servedImageBasename = (src: string, lang: Lang): string | null => {
+	const { path } = splitSuffix(src.trim());
+	const prefix = `/${lang}/_images/`;
+	if (!path.startsWith(prefix)) {
+		return null;
+	}
+	const raw = path.slice(prefix.length);
+	if (raw === '' || raw.includes('/')) {
+		return null;
+	}
+	return basenameOf(raw);
+};
+
+/**
  * Rewrite a Markdown image source to the served `_images` URL. Images that
  * are missing from `public/<lang>/_images` fail unless allowlisted.
  */

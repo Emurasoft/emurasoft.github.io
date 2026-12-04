@@ -6,6 +6,7 @@ import type { ContentIndexItem } from '../content-index';
 import { isLang, type Lang } from '../langs';
 import { getSiteDataSync } from '../site';
 import type { ParsedToctrees } from '../toctree';
+import { imageFileSize, type ImageSize } from './image-size';
 
 export interface HelpPageInfo {
 	lang: Lang;
@@ -21,6 +22,7 @@ export interface HelpTransformContext {
 	labels: SubstitutionLabels;
 	allowlist: ReadonlySet<string>;
 	imageExists: (basename: string) => boolean;
+	imageSize: (basename: string) => ImageSize;
 }
 
 const CONTENT_ROOT = resolve(process.cwd(), 'src/content/help');
@@ -70,6 +72,7 @@ export const createHelpContext = (fileURL: URL | undefined): HelpTransformContex
 		labels: getSubstitutionLabels(page.lang),
 		allowlist: loadAllowlist(),
 		imageExists: (basename) => imageFileExists(page.lang, basename),
+		imageSize: (basename) => imageFileSize(page.lang, basename),
 	};
 };
 
