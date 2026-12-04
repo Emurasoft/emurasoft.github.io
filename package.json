@@ -42,6 +42,7 @@
 		"fflate": "^0.8.2",
 		"node-html-parser": "^7.0.1",
 		"oxfmt": "^0.81.0",
+		"pagefind": "1.6.0",
 		"oxlint": "^1.96.0",
 		"oxlint-tsgolint": "^7.0.2009",
 		"typescript": "^7.0.2",

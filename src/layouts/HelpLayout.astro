@@ -44,6 +44,14 @@ const trail = breadcrumbTrail(site.nav, site.index, docname);
 const prevNext = previousNext(site.nav, site.index, docname);
 const tocTree = buildPageTocTree(buildPageToc(headings));
 const showToc = headings.length > 1;
+// Pagefind indexes only `data-pagefind-body`, so the navigation and footer
+// stay out of the index. The Search, index, and 404 pages have no searchable
+// content of their own.
+const indexable = !['search', 'genindex', '404'].includes(docname);
+const bodyAttributes: Record<string, string> = {};
+if (indexable) {
+	bodyAttributes['data-pagefind-body'] = '';
+}
 ---
 
 <!doctype html>
@@ -132,6 +140,7 @@ const showToc = headings.length > 1;
 					<div
 						class="body"
 						role="main"
+						{...bodyAttributes}
 					>
 						<slot />
 					</div>
