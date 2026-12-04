@@ -8,11 +8,18 @@ import { filterSidebarNavSource, parseSidebarNavSource } from '../../src/lib/sid
 import {
 	type OfflineContext,
 	type OfflineProblem,
+	THEME_SCRIPT_NAME,
+	THEME_SCRIPT_SOURCE,
+	chromeScript,
 	inlineSvgUrls,
+	minifyPageHtml,
+	minifyScript,
+	minifySidebarNavSource,
 	offlineTargetFor,
 	relativeHref,
 	rewriteCss,
 	rewriteHtml,
+	shikiCss,
 	withinLanguage,
 } from './offline';
 
@@ -54,7 +61,13 @@ beforeAll(() => {
 	]) {
 		addFile(file);
 	}
-	ctx = { distRoot: root, lang: 'en', allowlist: ALLOWLIST };
+	ctx = {
+		distRoot: root,
+		lang: 'en',
+		allowlist: ALLOWLIST,
+		shikiRules: new Map(),
+		chromeVariants: new Map(),
+	};
 });
 
 afterAll(() => {
@@ -78,6 +91,158 @@ describe('path helpers', () => {
 		expect(relativeHref('index.html', 'cmd/index.html')).toBe('cmd/index.html');
 		expect(relativeHref('cmd/csv/align_center.html', 'cmd/index.html')).toBe('../index.html');
 		expect(relativeHref('cmd/csv/align_center.html', 'cmd/csv/align_center.html')).toBe('align_center.html');
+	});
+});
+
+describe('minifyPageHtml', () => {
+	test('removes optional quotes and whitespace but keeps preformatted and script content', () => {
+		const html = [
+			'<html><head><title>T</title></head><body>',
+			'<a href="x.html" title="a b">link</a>',
+			'<p class="q">  x  </p>',
+			'<pre class="shiki">  a\n    b</pre>',
+			'<script>var x = 1;</script>',
+			'</body></html>',
+		].join('\n');
+		const output = minifyPageHtml(html);
+		expect(output).toContain('href=x.html');
+		expect(output).not.toContain('href="x.html"');
+		expect(output).toContain('title="a b"');
+		expect(output).toContain('<p class=q>x</p>');
+		expect(output).toContain('<pre class=shiki>  a\n    b</pre>');
+		expect(output).toContain('<script>var x = 1;</script>');
+		expect(output.endsWith('</html>')).toBe(true);
+		expect(output.length).toBeLessThan(html.length);
+	});
+});
+
+describe('shared theme script', () => {
+	test('replaces the inline bootstrap with the shared file', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(
+			`<head><script>${THEME_SCRIPT_SOURCE}</script></head><body></body>`,
+			'en/index.html',
+			ctx,
+			problems,
+		);
+		const script = parse(html).querySelector('head script');
+		expect(script?.getAttribute('src')).toBe(`_astro/${THEME_SCRIPT_NAME}`);
+		expect(script?.textContent).toBe('');
+		expect(script?.getAttribute('defer')).toBeUndefined();
+		expect(problems).toEqual([]);
+	});
+
+	test('links the shared file from a nested page', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(
+			`<head><script>${THEME_SCRIPT_SOURCE}</script></head>`,
+			'en/cmd/csv/align_center.html',
+			ctx,
+			problems,
+		);
+		expect(parse(html).querySelector('head script')?.getAttribute('src')).toBe(`../../_astro/${THEME_SCRIPT_NAME}`);
+	});
+
+	test('leaves other inline scripts alone', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml('<head><script>let x = 1;</script></head>', 'en/index.html', ctx, problems);
+		const script = parse(html).querySelector('head script');
+		expect(script?.getAttribute('src')).toBeUndefined();
+		expect(script?.textContent).toBe('let x = 1;');
+	});
+});
+
+describe('convertShikiStyles', () => {
+	const PRE_STYLE =
+		'background-color:light-dark(#fff, #24292e);--shiki-light-bg:#fff;--shiki-dark-bg:#24292e;color:light-dark(#24292e, #e1e4e8);--shiki-light:#24292e;--shiki-dark:#e1e4e8';
+	const TOKEN_STYLE = 'color:light-dark(#24292E, #E1E4E8);--shiki-light:#24292E;--shiki-dark:#E1E4E8';
+	const page = [
+		`<pre class="shiki shiki-themes github-light github-dark" style="${PRE_STYLE}" tabindex=0><code><span class=line>`,
+		`<span style="${TOKEN_STYLE}">a</span>`,
+		'<span style="color:red;font-weight:bold">b</span>',
+		'</span></code></pre>',
+	].join('');
+
+	test('moves matching styles to classes and records their rules', () => {
+		const problems: OfflineProblem[] = [];
+		const rules = new Map<string, string>();
+		const html = rewriteHtml(page, 'en/index.html', { ...ctx, shikiRules: rules }, problems);
+		expect(html).toMatch(/<pre class="shiki shiki-themes github-light github-dark p[0-9a-f]{8}"/);
+		expect(html).toContain('<span class="s');
+		expect(html).not.toContain('--shiki-light');
+		expect(html).not.toContain('--shiki-dark');
+		expect(html).toContain('<span style="color:red;font-weight:bold">b</span>');
+		expect(rules.size).toBe(2);
+		const css = shikiCss(rules);
+		expect(css).toContain('.body pre.p');
+		expect(css).toContain('.body .s');
+		expect(css).toContain('background-color:light-dark(#fff,#24292e)');
+		expect(problems).toEqual([]);
+	});
+
+	test('leaves an unexpected style on the element', () => {
+		const problems: OfflineProblem[] = [];
+		const rules = new Map<string, string>();
+		const html = rewriteHtml(
+			`<pre class="shiki" style="color:red"><span style="color:blue">x</span></pre>`,
+			'en/index.html',
+			{ ...ctx, shikiRules: rules },
+			problems,
+		);
+		expect(html).toContain('<pre class="shiki" style="color:red">');
+		expect(html).toContain('<span style="color:blue">x</span>');
+		expect(rules.size).toBe(0);
+	});
+
+	test('sorts the collected rules by class name', () => {
+		expect(
+			shikiCss(
+				new Map([
+					['b', 'B'],
+					['a', 'A'],
+				]),
+			),
+		).toBe('AB');
+	});
+});
+
+describe('shared chrome', () => {
+	const page = [
+		'<body>',
+		'<header id="top_nav"><a href="#main-content">Skip</a></header>',
+		'<div id="sidebar"><section class="sphinxsidebarwrapper"><ul><li><a href="/en/cmd">Command</a></li></ul></section></div>',
+		'<div class="content"><div id="right_sidebar"><div aria-label="Page contents"><div class="page_toc"></div></div></div></div>',
+		'<div class="footer">Footer</div>',
+		'</body>',
+	].join('');
+
+	test('moves the repeated blocks into script slots', () => {
+		const problems: OfflineProblem[] = [];
+		const chromeVariants = new Map<string, Map<string, string>>();
+		const html = rewriteHtml(page, 'en/index.html', { ...ctx, chromeVariants }, problems);
+		expect(html.match(/data-slot="[hntf]"/g)).toHaveLength(4);
+		expect(html).not.toContain('<header');
+		expect(html).not.toContain('<ul>');
+		expect(html).not.toContain('Page contents');
+		expect(html).not.toContain('Footer');
+		expect(chromeVariants.get('h')?.size).toBe(1);
+		expect([...(chromeVariants.get('n')?.values() ?? [])][0]).toContain('cmd/index.html');
+		expect([...(chromeVariants.get('t')?.values() ?? [])][0]).toContain('page_toc');
+		expect([...(chromeVariants.get('f')?.values() ?? [])][0]).toContain('Footer');
+		expect(problems).toEqual([]);
+	});
+
+	test('links the chrome script from a nested page', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(page, 'en/cmd/csv/align_center.html', { ...ctx, chromeVariants: new Map() }, problems);
+		expect(html).toContain('src="../../_astro/chrome.js"');
+	});
+
+	test('the chrome script inserts the variant at the slot', () => {
+		const script = chromeScript({ h: { abc: '<b>x</b>' } });
+		expect(script).toContain('document.currentScript');
+		expect(script).toContain('insertAdjacentHTML');
+		expect(script).toContain('"abc":"<b>x</b>"');
 	});
 });
 
@@ -259,6 +424,32 @@ describe('rewriteCss', () => {
 	test('leaves non-SVG and missing references alone when inlining', () => {
 		const css = '.a{mask-image:url(../_images/picture.png)}.b{mask-image:url(../_static/missing.svg)}';
 		expect(inlineSvgUrls(css, join(root, 'en', '_astro', 'x.css'))).toBe(css);
+	});
+});
+
+describe('generated script minification', () => {
+	test('minifies a classic script', () => {
+		expect(minifyScript('function f() {\n\treturn 1;\n}\n')).toBe('function f(){return 1}');
+	});
+
+	test('minifies the sidebar runtime but keeps the payload parseable', () => {
+		const source = [
+			'window.__HELP_NAV={"/en/about/":[]};',
+			'(function () {',
+			'\tvar data = window.__HELP_NAV;',
+			'\treturn data;',
+			'})();',
+			'',
+		].join('\n');
+		const minified = minifySidebarNavSource(source);
+		expect(minified.startsWith('window.__HELP_NAV={"/en/about/":[]};\n')).toBe(true);
+		expect(parseSidebarNavSource(minified)).toEqual({ '/en/about/': [] });
+		expect(minified).not.toContain('\n\tvar');
+		expect(minified.length).toBeLessThan(source.length);
+	});
+
+	test('rejects a sidebar source without a payload', () => {
+		expect(() => minifySidebarNavSource('runtime only')).toThrow();
 	});
 });
 

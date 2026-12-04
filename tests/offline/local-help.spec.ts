@@ -98,6 +98,18 @@ test('the theme toggle works without a server', async ({ page }) => {
 	await expect(html).toHaveAttribute('data-mode', 'light');
 });
 
+test('highlighted code keeps its light and dark colors on disk', async ({ page }) => {
+	await page.emulateMedia({ colorScheme: 'light' });
+	await page.goto(offlineUrl('en', 'plugin/structure/active_string_info.html'));
+	const token = page.locator('pre.shiki span[class^="s"]').first();
+	await expect(token).toHaveCount(1);
+	const light = await token.evaluate((element) => getComputedStyle(element).color);
+	await page.locator('#mode_toggle').click();
+	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
+	const dark = await token.evaluate((element) => getComputedStyle(element).color);
+	expect(dark).not.toBe(light);
+});
+
 test('a sidebar link opens a section page', async ({ page }) => {
 	await page.goto(offlineUrl('en', 'index.html'));
 	const showButton = page.locator('#show_sidebar');
@@ -186,6 +198,24 @@ test('the offline archive leaves out the third-party license page', () => {
 test('the About page sidebar has no license link on disk', async ({ page }) => {
 	await page.goto(offlineUrl('en', 'about/index.html'));
 	await expect(page.locator('#sidebar a[href*="thirdPartyLicenses"]')).toHaveCount(0);
+});
+
+test('the shared chrome script draws the page around the content', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));
+	await expect(page.locator('#top_nav')).toHaveCount(1);
+	await expect(page.locator('.sphinxsidebarwrapper > ul')).toHaveCount(1);
+	await expect(page.locator('#right_sidebar .page_toc')).toHaveCount(1);
+	// The contents list is built when the deferred bundle evaluates, so it
+	// proves the injected shell was in place before that point.
+	await expect(page.locator('#right_sidebar .page_toc a').first()).toHaveCount(1);
+	await expect(page.locator('div.footer')).toHaveCount(1);
+	await expect(page.locator('#mode_toggle')).toBeVisible();
+});
+
+test('the search page header has no search box', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'search.html'));
+	await expect(page.locator('#top_nav')).toHaveCount(1);
+	await expect(page.locator('#searchbox')).toHaveCount(0);
 });
 
 test('the sidebar draws the current branch from the shared script on disk', async ({ page }) => {
