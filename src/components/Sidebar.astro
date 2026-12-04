@@ -44,22 +44,24 @@ function currentAttribute(node: NavNode): 'page' | undefined {
 	id="show_sidebar"
 	controls="sidebar"
 	label="Show sidebar"
+	side="left"
 	hidden
 	class="fixed left-0 top-navbar z-30 bg-surface"
 />
 
 <div
 	id="sidebar"
-	class="sphinxsidebar fixed inset-y-0 left-0 w-sidebar box-border border-r border-line bg-surface px-4 pb-4 pt-navbar max-site:static max-site:mt-navbar max-site:w-full max-site:max-h-[70svh] max-site:overflow-y-auto max-site:border-r-0 max-site:border-b max-site:pt-2 max-site:hidden"
+	class="sphinxsidebar fixed inset-y-0 left-0 w-sidebar box-border border-r border-line bg-surface pb-4 pl-4 pr-0 pt-navbar max-site:static max-site:mt-navbar max-site:w-full max-site:max-h-[70svh] max-site:overflow-y-auto max-site:border-r-0 max-site:border-b max-site:pt-0 max-site:hidden"
 	role="navigation"
 	aria-label="Main"
 >
 	<div class="sphinxsidebarwrapper h-full overflow-y-auto max-site:h-auto max-site:overflow-visible">
-		<div class="flex justify-end pb-2 max-site:-mx-4 max-site:-mt-2 max-site:justify-start">
+		<div class="sticky top-0 z-10 flex justify-end bg-surface pb-2 max-site:-ml-4 max-site:justify-start">
 			<SidebarToggleButton
 				id="toggle_sidebar"
 				controls="sidebar"
 				label="Hide sidebar"
+				side="left"
 				expanded
 			/>
 		</div>

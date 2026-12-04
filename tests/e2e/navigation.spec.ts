@@ -116,6 +116,62 @@ test('the mobile sidebar closes again', async ({ page }) => {
 	await expect(showButton).toBeVisible();
 });
 
+test('the navigation hide button stays put while the list scrolls', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/');
+	const hideButton = page.locator('#toggle_sidebar');
+	const wrapper = page.locator('.sphinxsidebarwrapper');
+
+	const before = await hideButton.boundingBox();
+	if (before === null) {
+		throw new Error('Expected the sidebar hide button bounding box');
+	}
+	await wrapper.evaluate((element) => {
+		element.scrollTop = 120;
+	});
+	expect(await wrapper.evaluate((element) => element.scrollTop)).toBeGreaterThan(0);
+
+	const after = await hideButton.boundingBox();
+	if (after === null) {
+		throw new Error('Expected the sidebar hide button bounding box');
+	}
+	expect(Math.abs(after.x - before.x)).toBeLessThanOrEqual(1);
+	expect(Math.abs(after.y - before.y)).toBeLessThanOrEqual(1);
+});
+
+test('the mobile navigation hide button stays put while the list scrolls', async ({ page }) => {
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.goto('/en/cmd/');
+	const sidebar = page.locator('#sidebar');
+	const hideButton = page.locator('#toggle_sidebar');
+	await page.locator('#show_sidebar').click();
+	await expect(sidebar).toBeVisible();
+	// Wait for the in-flow height animation to clear its inline height, so the
+	// panel's scroll range is final before it is measured.
+	await expect.poll(() => sidebar.evaluate((element) => element.style.height)).toBe('');
+
+	const before = await hideButton.boundingBox();
+	if (before === null) {
+		throw new Error('Expected the sidebar hide button bounding box');
+	}
+	await sidebar.evaluate((element) => {
+		element.scrollTop = 120;
+	});
+	expect(await sidebar.evaluate((element) => element.scrollTop)).toBeGreaterThan(0);
+
+	const after = await hideButton.boundingBox();
+	if (after === null) {
+		throw new Error('Expected the sidebar hide button bounding box');
+	}
+	expect(Math.abs(after.x - before.x)).toBeLessThanOrEqual(1);
+	expect(Math.abs(after.y - before.y)).toBeLessThanOrEqual(1);
+});
+
+test('the navigation sidebar has no right padding', async ({ page }) => {
+	await page.goto('/en/cmd/');
+	await expect(page.locator('#sidebar')).toHaveCSS('padding-right', '0px');
+});
+
 test('opening the mobile sidebar while scrolled down brings it into view', async ({ page }) => {
 	const sidebar = page.locator('#sidebar');
 	const showButton = page.locator('#show_sidebar');
@@ -178,6 +234,24 @@ test('resizing the window does not change the sidebar state', async ({ page }) =
 	await expect(sidebar).toHaveCSS('position', 'fixed');
 });
 
+test('widening after opening on mobile keeps the desktop content clear of the sidebar', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/');
+	const sidebar = page.locator('#sidebar');
+	const content = page.locator('.document');
+
+	await page.locator('#toggle_sidebar').click();
+	await expect(sidebar).toBeHidden();
+
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.locator('#show_sidebar').click();
+	await expect(sidebar).toBeVisible();
+
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await expect(sidebar).toHaveCSS('position', 'fixed');
+	await expect(content).toHaveCSS('margin-left', '240px');
+});
+
 test('the page contents toggle hides and shows the panel', async ({ page }) => {
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.goto('/en/cmd/csv/align_center');
@@ -225,6 +299,9 @@ test('the page contents hide button sits at the panel left edge', async ({ page 
 		if (!(await panel.isVisible())) {
 			await showButton.click();
 		}
+		// Let the slide settle before measuring; the two boxes below are read
+		// at different moments, and a moving panel would skew their relation.
+		await expect(panel).toHaveCSS('transform', 'none');
 
 		const panelBox = await panel.boundingBox();
 		const hideBox = await hideButton.boundingBox();
@@ -245,6 +322,36 @@ test('the page contents hide button sits at the panel left edge', async ({ page 
 		expect(Math.abs(hideBox.y - showBox.y)).toBeLessThanOrEqual(1);
 		expect(showBox.x).toBeGreaterThan(panelBox.x + panelBox.width / 2);
 	}
+});
+
+test('the page contents hide button stays put while the list scrolls', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/dlg/replace_in_files/');
+	const panel = page.locator('#right_sidebar');
+	const hideButton = page.locator('#toggle_right_sidebar');
+	await expect(panel).toBeVisible();
+	await expect(panel).toHaveCSS('transform', 'none');
+
+	const before = await hideButton.boundingBox();
+	if (before === null) {
+		throw new Error('Expected the page contents hide button bounding box');
+	}
+	await panel.evaluate((element) => {
+		element.scrollTop = 120;
+	});
+	expect(await panel.evaluate((element) => element.scrollTop)).toBeGreaterThan(0);
+
+	const after = await hideButton.boundingBox();
+	if (after === null) {
+		throw new Error('Expected the page contents hide button bounding box');
+	}
+	expect(Math.abs(after.x - before.x)).toBeLessThanOrEqual(1);
+	expect(Math.abs(after.y - before.y)).toBeLessThanOrEqual(1);
+});
+
+test('the page contents sidebar has no right padding', async ({ page }) => {
+	await page.goto('/en/dlg/replace_in_files/');
+	await expect(page.locator('#right_sidebar')).toHaveCSS('padding-right', '0px');
 });
 
 test('resizing the window does not change the page contents state', async ({ page }) => {
@@ -330,6 +437,54 @@ test('the page contents controls announce whether the panel is open', async ({ p
 	await showButton.click();
 	await expect(panel).toBeVisible();
 	await expect(hideButton).toHaveAttribute('aria-expanded', 'true');
+});
+
+test('closing the desktop sidebar lets the content fill the space', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/');
+	const sidebar = page.locator('#sidebar');
+	const content = page.locator('.document');
+
+	await expect(content).toHaveCSS('margin-left', '240px');
+	await page.locator('#toggle_sidebar').click();
+	await expect(sidebar).toBeHidden();
+	await expect(content).toHaveCSS('margin-left', '0px');
+
+	await page.locator('#show_sidebar').click();
+	await expect(sidebar).toBeVisible();
+	await expect(content).toHaveCSS('margin-left', '240px');
+});
+
+test('closing the page contents panel lets the content fill the space', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/csv/align_center');
+	const panel = page.locator('#right_sidebar');
+	const content = page.locator('.document');
+
+	await expect(content).toHaveCSS('margin-right', '240px');
+	await page.locator('#toggle_right_sidebar').click();
+	await expect(panel).toBeHidden();
+	await expect(content).toHaveCSS('margin-right', '0px');
+
+	await page.locator('#show_right_sidebar').click();
+	await expect(panel).toBeVisible();
+	await expect(content).toHaveCSS('margin-right', '240px');
+});
+
+test('reduced motion toggles the sidebar instantly', async ({ page }) => {
+	await page.emulateMedia({ reducedMotion: 'reduce' });
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/');
+	const sidebar = page.locator('#sidebar');
+	const content = page.locator('.document');
+
+	await page.locator('#toggle_sidebar').click();
+	expect(await sidebar.isHidden()).toBe(true);
+	expect(await content.evaluate((element) => window.getComputedStyle(element).marginLeft)).toBe('0px');
+
+	await page.locator('#show_sidebar').click();
+	expect(await sidebar.isVisible()).toBe(true);
+	expect(await content.evaluate((element) => window.getComputedStyle(element).marginLeft)).toBe('240px');
 });
 
 test('the sidebar marks the current page', async ({ page }) => {

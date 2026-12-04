@@ -1,6 +1,7 @@
 import 'basecoat-css/basecoat';
 import 'basecoat-css/dropdown-menu';
 import { isThemeMode, nextThemeMode, THEME_STORAGE_KEY, type ThemeMode } from '../lib/theme';
+import { createPanelAnimator, type PanelSide } from './sidebar-animation';
 
 const HOVER_CLOSE_DELAY = 120;
 
@@ -14,8 +15,8 @@ document.addEventListener('DOMContentLoaded', initHelp);
 
 export function initHelp(): void {
 	setupThemeToggle();
-	setupPanelToggle('sidebar', 'show_sidebar', 'toggle_sidebar');
-	setupPanelToggle('right_sidebar', 'show_right_sidebar', 'toggle_right_sidebar');
+	setupPanelToggle('sidebar', 'show_sidebar', 'toggle_sidebar', 'left');
+	setupPanelToggle('right_sidebar', 'show_right_sidebar', 'toggle_right_sidebar', 'right');
 	scrollToCurrent();
 	hideEmptyTableHeaders();
 	openExternalLinksInNewTabs();
@@ -62,7 +63,7 @@ function applyThemeLabel(toggle: HTMLElement, mode: ThemeMode): void {
 	toggle.setAttribute('aria-label', label);
 }
 
-function setupPanelToggle(panelId: string, showId: string, hideId: string): void {
+function setupPanelToggle(panelId: string, showId: string, hideId: string, side: PanelSide): void {
 	const element = document.getElementById(panelId);
 	if (element === null) {
 		return;
@@ -75,8 +76,9 @@ function setupPanelToggle(panelId: string, showId: string, hideId: string): void
 	// breakpoint, open above it. Pinning that result as an inline style keeps
 	// later window resizes from changing it, so only a click can toggle it.
 	let open = window.getComputedStyle(panel).display !== 'none';
-	function apply(): void {
-		panel.style.display = open ? 'block' : 'none';
+	const content = document.querySelector<HTMLElement>('.document');
+	const animator = createPanelAnimator(panel, content, side, open);
+	function applyButtons(): void {
 		if (showButton !== null) {
 			showButton.hidden = open;
 			showButton.setAttribute('aria-expanded', String(open));
@@ -87,17 +89,24 @@ function setupPanelToggle(panelId: string, showId: string, hideId: string): void
 	}
 	hideButton?.addEventListener('click', () => {
 		open = false;
-		apply();
+		applyButtons();
+		animator.close();
 	});
 	showButton?.addEventListener('click', () => {
 		open = true;
-		apply();
+		applyButtons();
+		animator.open();
 		// In flow on mobile, the panel opens above the current scroll position.
 		if (window.getComputedStyle(panel).position === 'static') {
 			window.scrollTo({ top: 0 });
 		}
 	});
-	apply();
+	if (open) {
+		panel.style.display = 'block';
+	} else {
+		panel.style.display = 'none';
+	}
+	applyButtons();
 }
 
 function scrollToCurrent(): void {
