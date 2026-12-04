@@ -43,22 +43,25 @@ test('the palette follows the selected mode', async ({ page }) => {
 	await page.goto('/en/');
 	const body = page.locator('body');
 	const nav = page.locator('#top_nav nav');
+	const link = page.locator('.body a').first();
 
 	await expect(body).toHaveCSS('background-color', 'rgb(255, 255, 255)');
-	await expect(body).toHaveCSS('color', 'rgb(37, 38, 48)');
-	await expect(nav).toHaveCSS('background-color', 'rgb(248, 248, 248)');
+	await expect(body).toHaveCSS('color', 'rgb(34, 34, 34)');
+	await expect(nav).toHaveCSS('background-color', 'rgb(250, 250, 250)');
+	await expect(link).toHaveCSS('color', 'rgb(220, 42, 0)');
 
 	await page.locator('#mode_toggle').click();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
 	await expect(body).toHaveCSS('background-color', 'rgb(36, 36, 41)');
 	await expect(body).toHaveCSS('color', 'rgb(255, 255, 255)');
-	await expect(nav).toHaveCSS('background-color', 'rgb(248, 248, 248)');
+	await expect(nav).toHaveCSS('background-color', 'rgb(250, 250, 250)');
+	await expect(link).toHaveCSS('color', 'rgb(49, 155, 224)');
 
 	await page.locator('#mode_toggle').click();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'darkest');
 	await expect(body).toHaveCSS('background-color', 'rgb(0, 0, 0)');
 	await expect(body).toHaveCSS('color', 'rgb(255, 255, 255)');
-	await expect(nav).toHaveCSS('background-color', 'rgb(248, 248, 248)');
+	await expect(nav).toHaveCSS('background-color', 'rgb(250, 250, 250)');
 });
 
 test('the chosen mode survives a reload', async ({ page }) => {

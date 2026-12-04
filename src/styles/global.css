@@ -18,15 +18,20 @@
 	--font-sans: 'Segoe UI', system-ui, sans-serif;
 	--font-mono: 'Consolas', 'Courier New', monospace;
 
+	/*
+	 * The light colors mirror emeditor-site-new's src/styles/theme.css: link is
+	 * its primary, nav and code are its surface, button is its card-muted, line
+	 * and field-border are its border, and ink is its heading.
+	 */
 	--color-canvas: #ffffff;
 	--color-surface: #ffffff;
-	--color-code: #f8f8f8;
-	--color-code-inline: #f8f8f8;
-	--color-ink: #252630;
+	--color-code: #fafafa;
+	--color-code-inline: #fafafa;
+	--color-ink: #222222;
 	--color-ink-faint: rgb(0 0 0 / 0.6);
-	--color-line: rgb(0 0 0 / 0.08);
-	--color-link: #e32d00;
-	--color-nav: #f8f8f8;
+	--color-line: #e1e1e1;
+	--color-link: #dc2a00;
+	--color-nav: #fafafa;
 	--color-nav-ink: #333333;
 	--color-notice: #176bb0;
 	--color-mark: #fff150;
@@ -41,8 +46,8 @@
 	--color-danger: #e6a39a;
 	--color-warning: #e7b486;
 	--color-field: #ffffff;
-	--color-field-border: #eaeaea;
-	--color-button: #f2f2f2;
+	--color-field-border: #e1e1e1;
+	--color-button: #eeeeee;
 	/* Referenced by Basecoat's breadcrumb focus ring. */
 	--color-ring: var(--color-link);
 
