@@ -1,9 +1,11 @@
 # Cloudflare Workers static asset headers for help.emeditor.com.
 #
 # Documentation pages built from Markdown, plus any file without a more
-# specific rule below, may be reused for 10 minutes before revalidating.
+# specific rule below, stay in the browser for 10 minutes and at the Cloudflare
+# edge for an hour. A stale copy may be served for a day while it revalidates in
+# the background.
 /*
-  Cache-Control: public, max-age=600
+  Cache-Control: public, max-age=600, s-maxage=3600, stale-while-revalidate=86400
 
 # Screenshots, icons, and theme images keep their filenames when replaced, so
 # avoid a long immutable cache. One day of browser caching is safe.
