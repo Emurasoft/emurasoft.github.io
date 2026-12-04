@@ -73,8 +73,8 @@ describe('readImageSize', () => {
 		expect(readImageSize(pngBytes(640, 480))).toEqual({ width: 640, height: 480 });
 	});
 
-	test('reads a real PNG', () => {
-		const size = readImageSize(readFileSync(publicImage('en', 'bookmarkclear.png')));
+	test('reads a real WebP', () => {
+		const size = readImageSize(readFileSync(publicImage('en', 'bookmarkclear.webp')));
 		expect(size).not.toBeNull();
 		expect(size?.width).toBeGreaterThan(0);
 		expect(size?.height).toBeGreaterThan(0);
@@ -84,8 +84,8 @@ describe('readImageSize', () => {
 		expect(readImageSize(jpegBytes(300, 140))).toEqual({ width: 300, height: 140 });
 	});
 
-	test('reads a real JPEG', () => {
-		expect(readImageSize(readFileSync(publicImage('ko', 'ie_run.jpg')))).toEqual({ width: 300, height: 140 });
+	test('reads a real JPEG-sourced WebP', () => {
+		expect(readImageSize(readFileSync(publicImage('ko', 'ie_run.webp')))).toEqual({ width: 300, height: 140 });
 	});
 
 	test('returns null for a truncated PNG', () => {
@@ -140,15 +140,15 @@ describe('readImageSize', () => {
 
 describe('imageFileSize', () => {
 	test('reads and caches a real image', () => {
-		const first = imageFileSize('en', 'bookmarkclear.png');
-		const second = imageFileSize('en', 'bookmarkclear.png');
+		const first = imageFileSize('en', 'bookmarkclear.webp');
+		const second = imageFileSize('en', 'bookmarkclear.webp');
 		expect(first).toEqual(second);
 		expect(first.width).toBeGreaterThan(0);
 	});
 
 	test('fails on a missing image', () => {
-		expect(() => imageFileSize('en', 'missing-image-size-test.png')).toThrow(
-			'Cannot read the image file "en/_images/missing-image-size-test.png"',
+		expect(() => imageFileSize('en', 'missing-image-size-test.webp')).toThrow(
+			'Cannot read the image file "en/_images/missing-image-size-test.webp"',
 		);
 	});
 });
