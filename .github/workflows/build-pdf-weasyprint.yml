@@ -1,0 +1,60 @@
+name: Build PDF with WeasyPrint
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-pdf-weasyprint-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pdfEnglish:
+    name: English PDF
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.4
+      - name: Cache Bun packages
+        uses: actions/cache@v6
+        with:
+          path: ~/.bun/install/cache
+          key: ${{ runner.os }}-bun-${{ hashFiles('bun.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-bun-
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: pdf/requirements.txt
+      - name: Install WeasyPrint system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz0b libharfbuzz-subset0 libgdk-pixbuf-2.0-0 fonts-dejavu-core poppler-utils
+      - name: Install WeasyPrint
+        run: pip install -r pdf/requirements.txt
+      - name: Set version
+        run: printf '%s\n' "$GITHUB_REF_NAME" > version
+      - name: Build PDF
+        run: bun run pdf
+      - name: Verify PDF
+        run: |
+          test -s dist/pdf/en/emeditor-en.pdf
+          pdfinfo dist/pdf/en/emeditor-en.pdf
+      - name: Upload PDF
+        uses: actions/upload-artifact@v6
+        with:
+          name: emeditor-pdf-en-weasyprint
+          path: dist/pdf/en/emeditor-en.pdf
