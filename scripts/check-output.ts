@@ -3,6 +3,8 @@ import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { entryOutputFile } from '../src/lib/help-url';
 import { LANGS } from '../src/lib/langs';
+import { getDocnames } from '../src/lib/site';
+import { toPosixPath } from './lib/paths';
 
 const ROOT = resolve(import.meta.dir, '..');
 const OUT_DIR = 'dist/web';
@@ -16,16 +18,10 @@ const SAMPLE_FILES = [
 const ROOT_FILES = ['index.html', '404.html', 'robots.txt', 'sitemap_index.xml', '_headers'];
 const SITEMAP_FILES = LANGS.map((lang) => `${lang}/sitemap.xml`);
 
-const normalize = (path: string): string => {
-	return path.split('\\').join('/');
-};
-
-const listExpectedOutputs = async (): Promise<Set<string>> => {
+const listExpectedOutputs = (): Set<string> => {
 	const expected = new Set<string>();
 	for (const lang of LANGS) {
-		const contentRoot = `src/content/help/${lang}`;
-		for await (const relative of new Glob('**/*.md').scan({ cwd: join(ROOT, contentRoot) })) {
-			const docname = normalize(relative).slice(0, -'.md'.length);
+		for (const docname of getDocnames(lang).list) {
 			expected.add(entryOutputFile(lang, docname));
 		}
 		expected.add(`${lang}/search.html`);
@@ -42,7 +38,7 @@ const listActualOutputs = async (): Promise<Set<string>> => {
 			continue;
 		}
 		for await (const relative of new Glob('**/*.html').scan({ cwd: directory })) {
-			actual.add(`${lang}/${normalize(relative)}`);
+			actual.add(`${lang}/${toPosixPath(relative)}`);
 		}
 	}
 	return actual;
@@ -58,7 +54,7 @@ const checkFiles = (files: string[], problems: string[]): void => {
 
 const main = async (): Promise<void> => {
 	const problems: string[] = [];
-	const expected = await listExpectedOutputs();
+	const expected = listExpectedOutputs();
 	const actual = await listActualOutputs();
 	for (const file of expected) {
 		if (!actual.has(file)) {

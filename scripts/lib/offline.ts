@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { dirname, posix, resolve } from 'node:path';
 import { type HTMLElement, parse } from 'node-html-parser';
 import { isExternalHref } from '../../src/lib/help-url';
+import { toPosixPath } from './paths';
 import { outputFileForUrl, pageUrlForOutputFile } from './served-output';
 
 /** One URL that could not be turned into a working offline link. */
@@ -37,7 +38,7 @@ const CSS_URL = /url\(\s*(['"]?)([^'")]*)\1\s*\)/g;
 
 /** Convert a build path to the path it has inside one language folder. */
 export const withinLanguage = (relative: string, lang: string): string => {
-	const normalized = normalize(relative);
+	const normalized = toPosixPath(relative);
 	const prefix = `${lang}/`;
 	if (normalized.startsWith(prefix)) {
 		return normalized.slice(prefix.length);
@@ -51,7 +52,7 @@ export const withinLanguage = (relative: string, lang: string): string => {
  * and `_static/` keep their names. Other root-level files are not shipped.
  */
 export const offlineTargetFor = (targetRel: string, lang: string): string | null => {
-	const normalized = normalize(targetRel);
+	const normalized = toPosixPath(targetRel);
 	if (normalized.startsWith(`${lang}/`)) {
 		return normalized.slice(lang.length + 1);
 	}
@@ -112,7 +113,7 @@ export const rewriteHtml = (
 	ctx: OfflineContext,
 	problems: OfflineProblem[],
 ): string => {
-	const source = normalize(sourceRel);
+	const source = toPosixPath(sourceRel);
 	const root = parse(html);
 	root.querySelector('#languageDropdown')?.remove();
 	removeWebOnlyHeadTags(root);
@@ -157,7 +158,7 @@ export const wrapModuleChunk = (source: string): string => {
 
 /** Rewrite `url(...)` references in one built stylesheet. */
 export const rewriteCss = (css: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string => {
-	const source = normalize(sourceRel);
+	const source = toPosixPath(sourceRel);
 	return css.replaceAll(CSS_URL, (match, quote: string, value: string) => {
 		const rewritten = rewriteUrl(value, source, ctx, problems);
 		if (rewritten === value) {
@@ -222,8 +223,4 @@ const rewriteUrl = (value: string, sourceRel: string, ctx: OfflineContext, probl
 	const parsed = new URL(trimmed, pageUrl);
 	const relative = relativeHref(withinLanguage(sourceRel, ctx.lang), targetWithinLang);
 	return `${relative}${parsed.search}${parsed.hash}`;
-};
-
-const normalize = (path: string): string => {
-	return path.split('\\').join('/');
 };

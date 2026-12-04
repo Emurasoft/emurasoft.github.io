@@ -2,19 +2,15 @@ import { Glob } from 'bun';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
+import { HELP_HOST } from '../src/lib/origin';
+import { toPosixPath } from './lib/paths';
 
 const DEFAULT_ROOT = 'dist/web';
-const SITE_HOST = 'help.emeditor.com';
-const OPAQUE_SCHEMES = ['data', 'javascript', 'mailto'];
 
 interface Problem {
 	file: string;
 	link: string;
 }
-
-const normalize = (path: string): string => {
-	return path.split('\\').join('/');
-};
 
 /** A served link must not name a `.html` file. */
 const isHtmlLink = (value: string): boolean => {
@@ -24,15 +20,11 @@ const isHtmlLink = (value: string): boolean => {
 	}
 	let link: URL;
 	try {
-		link = new URL(trimmed, `http://${SITE_HOST}/`);
+		link = new URL(trimmed, `http://${HELP_HOST}/`);
 	} catch {
 		return false;
 	}
-	const scheme = link.protocol.slice(0, -1);
-	if (OPAQUE_SCHEMES.some((opaque) => opaque === scheme)) {
-		return false;
-	}
-	if (link.hostname !== SITE_HOST) {
+	if (link.hostname !== HELP_HOST) {
 		return false;
 	}
 	return link.pathname.toLowerCase().endsWith('.html');
@@ -75,7 +67,10 @@ const noindexCanonical = (text: string): string | null => {
 		return null;
 	}
 	const canonical = root.querySelector('link[rel="canonical"]')?.getAttribute('href')?.trim() ?? '';
-	return canonical === '' ? null : canonical;
+	if (canonical === '') {
+		return null;
+	}
+	return canonical;
 };
 
 const htmlLinks = (text: string): string[] => {
@@ -103,7 +98,7 @@ export const findProblems = async (
 		sitemaps++;
 		const text = await Bun.file(join(rootDir, relative)).text();
 		if (text.includes('.html')) {
-			problems.push({ file: normalize(relative), link: 'sitemap contains a .html URL' });
+			problems.push({ file: toPosixPath(relative), link: 'sitemap contains a .html URL' });
 		}
 		for (const loc of sitemapPageUrls(text)) {
 			sitemapUrls.add(loc);
@@ -112,7 +107,7 @@ export const findProblems = async (
 	let htmlFiles = 0;
 	for await (const relative of new Glob('**/*.html').scan({ cwd: rootDir })) {
 		htmlFiles++;
-		const file = normalize(relative);
+		const file = toPosixPath(relative);
 		const text = await Bun.file(join(rootDir, relative)).text();
 		const noindex = noindexCanonical(text);
 		if (noindex !== null && sitemapUrls.has(noindex)) {

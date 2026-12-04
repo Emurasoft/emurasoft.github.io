@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { describeError } from '../lib/errors';
 import { LANGS, type Lang } from '../lib/langs';
 
 /** Every leaf path that each `src/i18n/<lang>.toml` file must define. */
@@ -55,7 +56,11 @@ const isRecord = (value: unknown): value is Record<string, unknown> => {
 const flatten = (value: unknown, prefix: string, into: Map<string, unknown>): void => {
 	if (isRecord(value)) {
 		for (const [key, child] of Object.entries(value)) {
-			flatten(child, prefix === '' ? key : `${prefix}.${key}`, into);
+			let path = key;
+			if (prefix !== '') {
+				path = `${prefix}.${key}`;
+			}
+			flatten(child, path, into);
 		}
 		return;
 	}
@@ -67,13 +72,6 @@ const readToml = (directory: string, file: string): Map<string, unknown> => {
 	const leaves = new Map<string, unknown>();
 	flatten(Bun.TOML.parse(source), '', leaves);
 	return leaves;
-};
-
-const messageOf = (error: unknown): string => {
-	if (error instanceof Error) {
-		return error.message;
-	}
-	return String(error);
 };
 
 const placeholderTokens = (value: string): Set<string> => {
@@ -163,7 +161,7 @@ const validateShared = (directory: string): string[] => {
 	try {
 		leaves = readToml(directory, file);
 	} catch (error) {
-		return [`${file}: ${messageOf(error)}`];
+		return [`${file}: ${describeError(error)}`];
 	}
 	const errors = comparePaths(file, leaves, SHARED_PATHS);
 	for (const path of SHARED_PATHS) {
@@ -189,7 +187,7 @@ export const validateI18n = (directory: string = import.meta.dir): string[] => {
 		try {
 			leaves = readToml(directory, file);
 		} catch (error) {
-			errors.push(`${file}: ${messageOf(error)}`);
+			errors.push(`${file}: ${describeError(error)}`);
 			continue;
 		}
 		catalogs.set(lang, leaves);

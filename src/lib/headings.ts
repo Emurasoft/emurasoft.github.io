@@ -62,7 +62,15 @@ export const makeHeadingId = (text: string): string => {
 	return normalized.replaceAll(NON_ID_CHARS, '-').replaceAll(NON_ID_AT_ENDS, '');
 };
 
-interface HeadingTargetItem {
+/**
+ * Assign IDs in document order with one shared fallback counter, producing
+ * `id1`, `id2`, … for empty or duplicate slugs.
+ */
+export const assignHeadingIds = (texts: readonly string[]): string[] => {
+	return assignHeadingIdsWithTargets(texts.map((text) => ({ text, target: null }))).map((assignment) => assignment.id);
+};
+
+export interface HeadingTargetItem {
 	text: string;
 	/** An explicit target normalized with makeHeadingId, or null when absent. */
 	target: string | null;
@@ -98,7 +106,10 @@ export const assignHeadingIdsWithTargets = (items: readonly HeadingTargetItem[])
 	};
 	for (const item of items) {
 		const auto = makeHeadingId(item.text);
-		const target = item.target === null ? '' : makeHeadingId(item.target);
+		let target = '';
+		if (item.target !== null) {
+			target = makeHeadingId(item.target);
+		}
 		// An equal target names the section; so does any target when the heading
 		// text itself yields no identifier. Docutils then keeps the generated
 		// idN as an extra span.

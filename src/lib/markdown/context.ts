@@ -1,9 +1,10 @@
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { isAbsolute, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getSubstitutionLabels, readVersion, type SubstitutionLabels } from '../../i18n/substitutions';
 import type { ContentIndexItem } from '../content-index';
 import { isLang, type Lang } from '../langs';
+import { loadAllowlist } from '../link-allowlist';
 import { getSiteDataSync } from '../site';
 import type { ParsedToctrees } from '../toctree';
 import { imageFileSize, type ImageSize } from './image-size';
@@ -26,9 +27,7 @@ export interface HelpTransformContext {
 }
 
 const CONTENT_ROOT = resolve(process.cwd(), 'src/content/help');
-const ALLOWLIST_PATH = resolve(process.cwd(), 'src/data/link-allowlist.json');
 
-let allowlist: ReadonlySet<string> | null = null;
 let version: string | null = null;
 
 /** The Help page a file URL belongs to, or null outside the content root. */
@@ -74,18 +73,6 @@ export const createHelpContext = (fileURL: URL | undefined): HelpTransformContex
 		imageExists: (basename) => imageFileExists(page.lang, basename),
 		imageSize: (basename) => imageFileSize(page.lang, basename),
 	};
-};
-
-export const loadAllowlist = (): ReadonlySet<string> => {
-	if (allowlist !== null) {
-		return allowlist;
-	}
-	const parsed: unknown = JSON.parse(readFileSync(ALLOWLIST_PATH, 'utf8'));
-	if (!Array.isArray(parsed) || !parsed.every((item) => typeof item === 'string')) {
-		throw new Error(`Invalid link allowlist: ${ALLOWLIST_PATH}`);
-	}
-	allowlist = new Set(parsed);
-	return allowlist;
 };
 
 export const imageFileExists = (lang: Lang, basename: string): boolean => {

@@ -1,4 +1,5 @@
 import { readFile } from 'node:fs/promises';
+import { describeError } from '../lib/errors';
 // Astro is launched through its Node shebang by `bun run build`, so
 // `Bun.TOML` is not available in this transform. `smol-toml` is installed as
 // a dependency of Astro; the same files are parsed by `Bun.TOML` in
@@ -35,7 +36,6 @@ const parseToml = (source: string, file: string): unknown => {
 	try {
 		return parse(source.replace(/^﻿/, ''));
 	} catch (error) {
-		const message = error instanceof Error ? error.message : String(error);
-		throw new Error(`Invalid TOML in ${file}: ${message}`, { cause: error });
+		throw new Error(`Invalid TOML in ${file}: ${describeError(error)}`, { cause: error });
 	}
 };

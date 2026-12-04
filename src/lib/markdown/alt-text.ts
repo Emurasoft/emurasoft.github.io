@@ -14,10 +14,7 @@ export interface EmptyAltImage {
 }
 
 const markRange = (mask: Uint8Array, start: number, end: number): void => {
-	const stop = Math.min(end, mask.length);
-	for (let index = start; index < stop; index++) {
-		mask[index] = 1;
-	}
+	mask.fill(1, start, end);
 };
 
 /** Ignore everything inside a fenced code block, including the opening and closing fences. */
@@ -53,7 +50,10 @@ const markHtmlComments = (source: string, mask: Uint8Array): void => {
 			return;
 		}
 		const close = source.indexOf('-->', start + 4);
-		const end = close === -1 ? source.length : close + 3;
+		let end = close + 3;
+		if (close === -1) {
+			end = source.length;
+		}
 		markRange(mask, start, end);
 		index = end;
 	}
@@ -61,10 +61,11 @@ const markHtmlComments = (source: string, mask: Uint8Array): void => {
 
 /** Ignore inline code spans, pairing backtick runs of the same length on one line. */
 const markInlineCode = (source: string, mask: Uint8Array): void => {
+	const pattern = /`+/g;
 	let lineStart = 0;
 	for (const line of source.split('\n')) {
 		const runs: { start: number; length: number }[] = [];
-		const pattern = /`+/g;
+		pattern.lastIndex = 0;
 		let match: RegExpExecArray | null = pattern.exec(line);
 		while (match !== null) {
 			runs.push({ start: lineStart + match.index, length: match[0].length });

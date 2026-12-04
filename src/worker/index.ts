@@ -1,7 +1,6 @@
+import { HELP_ORIGIN } from '../lib/origin';
 import { acceptLanguageTarget } from '../lib/root-redirect';
 import { LEGACY_REDIRECTS } from './redirect-map';
-
-const HELP_ORIGIN = 'https://help.emeditor.com';
 
 interface Env {
 	ASSETS: { fetch(request: Request): Promise<Response> };

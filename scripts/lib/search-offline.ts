@@ -4,6 +4,8 @@
  * classic scripts that the Search page loads with `<script src>`.
  */
 
+import { toPosixPath } from './paths';
+
 const RUNTIME_URL = 'https://help-local.invalid/pagefind.js';
 
 /**
@@ -44,7 +46,7 @@ export const buildRuntimeScript = (source: string): string => {
 
 /** Whether one file in a Pagefind bundle must be embedded for offline search. */
 export const isIndexFile = (relative: string): boolean => {
-	const path = relative.split('\\').join('/');
+	const path = toPosixPath(relative);
 	if (path === 'pagefind-entry.json') {
 		return true;
 	}

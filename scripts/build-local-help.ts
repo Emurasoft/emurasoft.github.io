@@ -3,9 +3,11 @@ import { zipSync, type Zippable } from 'fflate';
 import { copyFileSync, existsSync, mkdirSync, rmSync, statSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
-import allowlistData from '../src/data/link-allowlist.json';
+import { mapConcurrent } from '../src/lib/concurrency';
+import { describeError } from '../src/lib/errors';
 import { isExternalHref, servedHref } from '../src/lib/help-url';
 import { LANGS, type Lang } from '../src/lib/langs';
+import { loadAllowlist } from '../src/lib/link-allowlist';
 import { filterSidebarNavSource, parseSidebarNavSource } from '../src/lib/sidebar-nav';
 import {
 	type OfflineContext,
@@ -16,6 +18,7 @@ import {
 	URL_ATTRIBUTES,
 	wrapModuleChunk,
 } from './lib/offline';
+import { toPosixPath } from './lib/paths';
 import { buildDataScript, buildRuntimeScript, injectSearchScripts, isIndexFile } from './lib/search-offline';
 
 const ROOT = resolve(import.meta.dir, '..');
@@ -24,24 +27,14 @@ const OUT_ROOT = join(ROOT, 'dist', 'local-help');
 const HELP_ROOT = join(OUT_ROOT, 'Help');
 const MAX_REPORTED = 100;
 const ZIP_LEVEL = 6;
-
-const normalize = (path: string): string => {
-	return path.split('\\').join('/');
-};
-
-const loadAllowlist = (): ReadonlySet<string> => {
-	if (!Array.isArray(allowlistData) || !allowlistData.every((item) => typeof item === 'string')) {
-		throw new Error('Invalid link allowlist');
-	}
-	return new Set(allowlistData);
-};
+const COPY_CONCURRENCY = 8;
 
 const fail: (message: string) => never = (message: string): never => {
 	console.error(`local-help: ${message}`);
 	process.exit(1);
 };
 
-const isExcluded = (lang: Lang, relative: string): boolean => {
+const isExcluded = (relative: string): boolean => {
 	if (relative === 'pagefind' || relative.startsWith('pagefind/')) {
 		// The archive ships the embedded runtime and index instead.
 		return true;
@@ -63,25 +56,32 @@ const ensureParent = (path: string): void => {
 
 const copyLanguage = async (lang: Lang, problems: OfflineProblem[], ctx: OfflineContext): Promise<void> => {
 	const sourceRoot = join(DIST_ROOT, lang);
+	const files: string[] = [];
 	for await (const relative of new Glob('**/*').scan({ cwd: sourceRoot, onlyFiles: true })) {
-		const withinLanguage = normalize(relative);
-		if (isExcluded(lang, withinLanguage)) {
-			continue;
+		files.push(relative);
+	}
+	await mapConcurrent(files, COPY_CONCURRENCY, async (relative) => {
+		const withinLanguage = toPosixPath(relative);
+		if (isExcluded(withinLanguage)) {
+			return;
 		}
 		const source = join(sourceRoot, relative);
 		const target = targetPath(lang, withinLanguage);
 		ensureParent(target);
-		if (withinLanguage.endsWith('.html')) {
-			const html = await Bun.file(source).text();
-			const rewritten = rewriteHtml(html, `${lang}/${withinLanguage}`, ctx, problems);
-			// Inject after rewriting: the generated scripts do not exist in the
-			// build output, so the rewriter must not try to resolve them.
-			const output = withinLanguage === 'search.html' ? injectSearchScripts(rewritten) : rewritten;
-			await Bun.write(target, output);
-		} else {
+		if (!withinLanguage.endsWith('.html')) {
 			copyFileSync(source, target);
+			return;
 		}
-	}
+		const html = await Bun.file(source).text();
+		const rewritten = rewriteHtml(html, `${lang}/${withinLanguage}`, ctx, problems);
+		// Inject after rewriting: the generated scripts do not exist in the
+		// build output, so the rewriter must not try to resolve them.
+		let output = rewritten;
+		if (withinLanguage === 'search.html') {
+			output = injectSearchScripts(rewritten);
+		}
+		await Bun.write(target, output);
+	});
 };
 
 /**
@@ -101,12 +101,11 @@ const writeOfflineSearch = async (lang: Lang): Promise<void> => {
 	try {
 		runtime = buildRuntimeScript(await Bun.file(runtimeSource).text());
 	} catch (error) {
-		const message = error instanceof Error ? error.message : String(error);
-		fail(message.replace(/^local-help: /, ''));
+		fail(describeError(error).replace(/^local-help: /, ''));
 	}
 	const files: Record<string, string> = {};
 	for await (const relative of new Glob('**/*').scan({ cwd: bundleRoot, onlyFiles: true })) {
-		const within = normalize(relative);
+		const within = toPosixPath(relative);
 		if (!isIndexFile(within)) {
 			continue;
 		}
@@ -144,7 +143,7 @@ const copySharedAssets = async (problems: OfflineProblem[], allowlist: ReadonlyS
 		for (const lang of LANGS) {
 			const ctx: OfflineContext = { distRoot: DIST_ROOT, lang, allowlist };
 			for await (const relative of new Glob('**/*').scan({ cwd: sourceRoot, onlyFiles: true })) {
-				const within = normalize(relative);
+				const within = toPosixPath(relative);
 				const source = join(sourceRoot, relative);
 				const target = targetPath(lang, `${directory}/${within}`);
 				ensureParent(target);
@@ -178,7 +177,7 @@ const validateOfflineTree = async (allowlist: ReadonlySet<string>): Promise<Offl
 		const base = join(HELP_ROOT, lang);
 		for await (const relative of new Glob('**/*.html').scan({ cwd: base, onlyFiles: true })) {
 			const file = join(base, relative);
-			const sourceRel = `${lang}/${normalize(relative)}`;
+			const sourceRel = `${lang}/${toPosixPath(relative)}`;
 			const text = await Bun.file(file).text();
 			const root = parse(text);
 			for (const { selector, attribute } of URL_ATTRIBUTES) {
@@ -188,7 +187,10 @@ const validateOfflineTree = async (allowlist: ReadonlySet<string>): Promise<Offl
 						continue;
 					}
 					const path = value.split('#')[0].split('?')[0];
-					const target = path === '' ? file : resolve(dirname(file), path);
+					let target = file;
+					if (path !== '') {
+						target = resolve(dirname(file), path);
+					}
 					if (!existsSync(target) || !statSync(target).isFile()) {
 						problems.push({ file: sourceRel, url: value, reason: 'unresolved' });
 					}
@@ -224,7 +226,7 @@ const validateSidebarNav = async (problems: OfflineProblem[]): Promise<void> => 
 			cwd: languageRoot,
 			onlyFiles: true,
 		})) {
-			const within = normalize(relative);
+			const within = toPosixPath(relative);
 			const source = await Bun.file(join(languageRoot, within)).text();
 			for (const nodes of Object.values(parseSidebarNavSource(source))) {
 				for (const node of nodes) {
@@ -271,7 +273,7 @@ const languageEntries = async (lang: Lang): Promise<Zippable> => {
 	const entries: Zippable = {};
 	const base = join(HELP_ROOT, lang);
 	for await (const relative of new Glob('**/*').scan({ cwd: base, onlyFiles: true })) {
-		const within = normalize(relative);
+		const within = toPosixPath(relative);
 		entries[`Help/${lang}/${within}`] = new Uint8Array(await Bun.file(join(base, relative)).arrayBuffer());
 	}
 	return entries;
@@ -310,8 +312,9 @@ const main = async (): Promise<void> => {
 
 	const combined: Zippable = {};
 	for (const lang of LANGS) {
-		await writeArchive(lang, await languageEntries(lang));
-		Object.assign(combined, await languageEntries(lang));
+		const entries = await languageEntries(lang);
+		await writeArchive(lang, entries);
+		Object.assign(combined, entries);
 	}
 	await writeArchive('archive', combined);
 };

@@ -1,4 +1,5 @@
 import { posix } from 'node:path';
+import { consumeFrontmatter } from './frontmatter';
 import { isExternalHref } from './help-url';
 
 export interface ToctreeEntry {
@@ -148,17 +149,4 @@ const isClosingFence = (line: string, marker: string): boolean => {
 		return false;
 	}
 	return match[1][0] === marker;
-};
-
-const consumeFrontmatter = (lines: readonly string[]): number => {
-	if (lines[0].replace(/^﻿/, '').trim() !== '---') {
-		return 0;
-	}
-	for (let index = 1; index < lines.length; index++) {
-		const line = lines[index].trim();
-		if (line === '---' || line === '...') {
-			return index + 1;
-		}
-	}
-	return 0;
 };

@@ -9,8 +9,8 @@ interface Props {
 }
 
 const { lang, links } = Astro.props;
-const prev = links === null ? null : links.prev;
-const next = links === null ? null : links.next;
+const prev = links?.prev ?? null;
+const next = links?.next ?? null;
 ---
 
 {prev !== null && next !== null && (
