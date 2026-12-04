@@ -149,10 +149,10 @@ describe('headings', () => {
 		expect(html).not.toContain('id1');
 	});
 
-	test('keeps an adjacent target when the heading is dropped', () => {
-		const html = render('(foo)=\n##\n');
-		expect(html).toContain('<span id="foo"></span>');
+	test('drops an empty heading that carries a written ID', () => {
+		const html = render('## {#foo}\n');
 		expect(html).not.toContain('<h2');
+		expect(html).not.toContain('foo');
 	});
 
 	test('keeps a heading that holds only an image', () => {
@@ -161,25 +161,31 @@ describe('headings', () => {
 		expect(html).toContain('<img');
 	});
 
-	test('uses an equal adjacent target and emits an idN span', () => {
-		const html = render('(foo)=\n## foo\n');
-		expect(html).toContain('<span id="id1"></span><h2 id="foo">foo</h2>');
+	test('uses a written ID instead of the generated one', () => {
+		const html = render('## Options {#commandline-options}\n');
+		expect(html).toContain('<h2 id="commandline-options">Options</h2>');
 	});
 
-	test('keeps a differing adjacent target as a span', () => {
-		const html = render('(commandline_options)=\n## Options\n');
-		expect(html).toContain('<span id="commandline-options"></span><h2 id="options">Options</h2>');
+	test('uses a written ID for a non-ASCII heading', () => {
+		const html = render('## 制限事項 {#fast-view-limitations}\n');
+		expect(html).toContain('<h2 id="fast-view-limitations">制限事項</h2>');
+		expect(html).not.toContain('id1');
 	});
 
-	test('keeps a separated target at its own location', () => {
-		const html = render('(fast-view-limitations)=\n\n## Limitations\n');
-		expect(html).toContain('<span id="fast-view-limitations"></span>');
-		expect(html).toContain('<h2 id="limitations">');
+	test('keeps a substitution in a heading with a written ID', () => {
+		const html = render('## Features {{pro}} {#features}\n');
+		expect(html).toContain('<h2 id="features">');
+		expect(html).toContain('[P]</sup>');
 	});
 
-	test('uses a separated target as the id when the heading text has none', () => {
-		const html = render('(fast-view-limitations)=\n\n## 限制\n');
-		expect(html).toContain('<span id="id1"></span><h2 id="fast-view-limitations">限制</h2>');
+	test('falls back for a duplicate written ID', () => {
+		const html = render('## First {#dup}\n\n## Second {#dup}\n');
+		expect(html).toContain('<h2 id="dup">First</h2>');
+		expect(html).toContain('<h2 id="second">Second</h2>');
+	});
+
+	test('leaves braces in prose alone', () => {
+		expect(render('Use {n} times.\n')).toContain('Use {n} times.');
 	});
 });
 

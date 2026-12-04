@@ -36,8 +36,7 @@ the **Replace** dialog box and in the **Replace in Files** dialog box.
 | $(Lines) | Number of lines (cannot be used in **Replace in Files**). |
 | $(CsvColumns) | Number of CSV columns (cannot be used in **Replace in Files**). |
 
-(cell-function-beta)=
-## cell function (beta)
+## cell function (beta) {#cell-function-beta}
 
 The **cell** function can be used in JavaScript if **\\J** is also specified. This function retrieves the text in the specified CSV cell.
 
@@ -72,13 +71,11 @@ Specifies a combination of the following values. 0, 1, and 2 cannot be used toge
 | 2 | The returned text may include surrounded double-quotes and delimiters. |
 | 8 | _iColumn_ and _yLine_ parameters are expressed in 1-based absolute values. |
 
-(date-format-example)=
-## Date format example
+## Date format example {#date-format-example}
 
 If the matched date/time is "2022-03-31 21:30": <table><tbody><tr><th>Replacement Expression</th><th>Result</th></tr><tr><td>\DM/d/yyyy</td><td>3/31/2022</td></tr><tr><!-- cspell:disable-next-line --><td>\DMMMM, d, yyyy</td><td>March 31, 2022</td></tr><tr><td>\D'month='M 'day='d \THH:mm</td><td>month=3 day=31 21:30</td></tr></tbody></table>
 
-(time-format-example)=
-## Time format example
+## Time format example {#time-format-example}
 
 If the matched date/time is "2022-03-31 21:30": <table><tbody><tr><th>Replacement Expression</th><th>Result</th></tr><tr><td>\THH:mm</td><td>21:30</td></tr><tr><td>\Th:mm tt</td><td>9:30 PM</td></tr><tr><td>\THH:mm\D-yyyy-MM-dd</td><td>21:30-2022-03-31</td></tr></tbody></table>
 

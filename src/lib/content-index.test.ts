@@ -38,7 +38,7 @@ describe('extractTitle', () => {
 	});
 
 	test('skips frontmatter', () => {
-		expect(extractTitle('---\norphan: true\n---\n\n# Page title')).toBe('Page title');
+		expect(extractTitle('---\ntitle: Placeholder\n---\n\n# Page title')).toBe('Page title');
 	});
 
 	test('handles CRLF input', () => {
@@ -52,12 +52,11 @@ describe('extractTitle', () => {
 
 describe('buildContentIndex', () => {
 	test('keys entries by docname and records the source path', () => {
-		const index = buildContentIndex('en', [{ id: 'en/index', markdown: '# Home', orphan: false }]);
+		const index = buildContentIndex('en', [{ id: 'en/index', markdown: '# Home' }]);
 		expect(index.get('index')).toEqual({
 			lang: 'en',
 			docname: 'index',
 			title: 'Home',
-			orphan: false,
 			sourcePath: 'en/index.md',
 		});
 	});
@@ -65,8 +64,8 @@ describe('buildContentIndex', () => {
 	test('rejects duplicate docnames', () => {
 		expect(() =>
 			buildContentIndex('en', [
-				{ id: 'en/index', markdown: '# One', orphan: false },
-				{ id: 'en/index', markdown: '# Two', orphan: false },
+				{ id: 'en/index', markdown: '# One' },
+				{ id: 'en/index', markdown: '# Two' },
 			]),
 		).toThrow('Duplicate Help docname');
 	});

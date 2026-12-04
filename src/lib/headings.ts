@@ -62,38 +62,20 @@ export const makeHeadingId = (text: string): string => {
 	return normalized.replaceAll(NON_ID_CHARS, '-').replaceAll(NON_ID_AT_ENDS, '');
 };
 
+export interface HeadingItem {
+	text: string;
+	/** The ID written as `{#id}` on the heading, or null when absent. */
+	explicitId: string | null;
+}
+
 /**
  * Assign IDs in document order with one shared fallback counter, producing
- * `id1`, `id2`, … for empty or duplicate slugs.
+ * `id1`, `id2`, … for empty or duplicate slugs. A written ID wins verbatim and
+ * reserves its name, so a later heading that would generate it gets a fallback.
  */
-export const assignHeadingIds = (texts: readonly string[]): string[] => {
-	return assignHeadingIdsWithTargets(texts.map((text) => ({ text, target: null }))).map((assignment) => assignment.id);
-};
-
-export interface HeadingTargetItem {
-	text: string;
-	/** An explicit target normalized with makeHeadingId, or null when absent. */
-	target: string | null;
-}
-
-interface HeadingTargetAssignment {
-	id: string;
-	/** A generated `idN` span emitted before the heading. */
-	spanId: string | null;
-	/** An explicit target span emitted before the heading. */
-	targetId: string | null;
-}
-
-/**
- * Assign IDs to headings that may carry an explicit MyST target. The rules
- * mirror docutils: a target with the same normalized name becomes the heading
- * ID and still consumes an `idN` fallback, and so does any target when the
- * heading text yields no identifier; otherwise the target gets a span and the
- * heading keeps its generated ID.
- */
-export const assignHeadingIdsWithTargets = (items: readonly HeadingTargetItem[]): HeadingTargetAssignment[] => {
+export const assignHeadingIds = (items: readonly HeadingItem[]): string[] => {
 	const used = new Set<string>();
-	const assignments: HeadingTargetAssignment[] = [];
+	const ids: string[] = [];
 	let counter = 0;
 	const fallback = (): string => {
 		let candidate: string;
@@ -105,33 +87,20 @@ export const assignHeadingIdsWithTargets = (items: readonly HeadingTargetItem[])
 		return candidate;
 	};
 	for (const item of items) {
-		const auto = makeHeadingId(item.text);
-		let target = '';
-		if (item.target !== null) {
-			target = makeHeadingId(item.target);
-		}
-		// An equal target names the section; so does any target when the heading
-		// text itself yields no identifier. Docutils then keeps the generated
-		// idN as an extra span.
-		if (target !== '' && (auto === '' || target === auto)) {
-			used.add(target);
-			assignments.push({ id: target, spanId: fallback(), targetId: null });
+		if (item.explicitId !== null && item.explicitId !== '' && !used.has(item.explicitId)) {
+			used.add(item.explicitId);
+			ids.push(item.explicitId);
 			continue;
 		}
-		let id = auto;
-		if (id === '' || used.has(id)) {
-			id = fallback();
-		} else {
-			used.add(id);
+		const auto = makeHeadingId(item.text);
+		if (auto === '' || used.has(auto)) {
+			ids.push(fallback());
+			continue;
 		}
-		let targetId: string | null = null;
-		if (target !== '') {
-			used.add(target);
-			targetId = target;
-		}
-		assignments.push({ id, spanId: null, targetId });
+		used.add(auto);
+		ids.push(auto);
 	}
-	return assignments;
+	return ids;
 };
 
 const translate = (text: string): string => {

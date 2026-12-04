@@ -40,7 +40,7 @@ describe('parseToctrees', () => {
 	});
 
 	test('skips frontmatter', () => {
-		const parsed = parseToctrees('---\norphan: true\n---\n\n```{toctree}\nchild\n```\n');
+		const parsed = parseToctrees('---\ntitle: Placeholder\n---\n\n```{toctree}\nchild\n```\n');
 		expect(parsed.blocks[0].beforeFirstHeading).toBe(true);
 	});
 

@@ -1,6 +1,3 @@
----
-orphan: true
----
 # Optimized to Open Large Files
 
 EmEditor allows you to easily open very large files - up to 16 TB or 1,099 billion lines - with only a little memory. EmEditor optimizes the speed to open a very large file, so it can open a very large file very quickly, even more so than previous

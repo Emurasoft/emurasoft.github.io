@@ -17,7 +17,7 @@ const block = (targets: string[], beforeFirstHeading = false): ToctreeBlock => {
 const makeIndex = (titles: Record<string, string>): Map<string, ContentIndexItem> => {
 	const index = new Map<string, ContentIndexItem>();
 	for (const [docname, title] of Object.entries(titles)) {
-		index.set(docname, { lang: EN, docname, title, orphan: false, sourcePath: `en/${docname}.md` });
+		index.set(docname, { lang: EN, docname, title, sourcePath: `en/${docname}.md` });
 	}
 	return index;
 };

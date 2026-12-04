@@ -5,7 +5,7 @@ import { resolveHelpLink } from './links';
 const makeIndex = (docnames: string[]): Map<string, ContentIndexItem> => {
 	const index = new Map<string, ContentIndexItem>();
 	for (const docname of docnames) {
-		index.set(docname, { lang: 'en', docname, title: docname, orphan: false, sourcePath: `en/${docname}.md` });
+		index.set(docname, { lang: 'en', docname, title: docname, sourcePath: `en/${docname}.md` });
 	}
 	return index;
 };

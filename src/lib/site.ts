@@ -90,7 +90,7 @@ const loadLanguage = (lang: Lang): LanguageSite => {
 	for (const file of listMarkdownFiles(languageRoot)) {
 		const docname = toDocname(languageRoot, file);
 		const markdown = readFileSync(file, 'utf8');
-		sources.push({ id: `${lang}/${docname}`, markdown, orphan: hasOrphanFlag(markdown) });
+		sources.push({ id: `${lang}/${docname}`, markdown });
 		pages.set(docname, parseToctrees(markdown, `${lang}/${docname}.md`));
 	}
 	const index = buildContentIndex(lang, sources);
@@ -127,12 +127,4 @@ const listMarkdownFiles = (directory: string): string[] => {
 const toDocname = (languageRoot: string, file: string): string => {
 	const relativePath = relative(languageRoot, file);
 	return relativePath.split(sep).join('/').replace(/\.md$/, '');
-};
-
-const hasOrphanFlag = (markdown: string): boolean => {
-	const block = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(markdown.replace(/^﻿/, ''));
-	if (block === null) {
-		return false;
-	}
-	return /^\s*orphan:\s*true\s*$/m.test(block[1]);
 };

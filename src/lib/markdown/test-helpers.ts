@@ -2,6 +2,7 @@ import { markdownToHast } from 'satteri';
 import type { ContentIndexItem } from '../content-index';
 import type { ParsedToctrees } from '../toctree';
 import type { HelpTransformContext } from './context';
+import { HELP_MARKDOWN_FEATURES } from './plugins';
 import type { HelpHastTree } from './transform';
 
 const DOCNAMES = ['index', 'guide/index', 'guide/page', 'guide/other', 'guide/parent', 'guide/child'];
@@ -13,7 +14,6 @@ export const makeContext = (overrides: Partial<HelpTransformContext> = {}): Help
 			lang: 'en',
 			docname,
 			title: docname,
-			orphan: false,
 			sourcePath: `en/${docname}.md`,
 		});
 	}
@@ -35,5 +35,5 @@ export const makeContext = (overrides: Partial<HelpTransformContext> = {}): Help
 };
 
 export const hastTree = (markdown: string): HelpHastTree => {
-	return markdownToHast(markdown) as unknown as HelpHastTree;
+	return markdownToHast(markdown, { features: HELP_MARKDOWN_FEATURES }) as unknown as HelpHastTree;
 };
