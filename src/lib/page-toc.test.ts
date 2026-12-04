@@ -120,6 +120,24 @@ describe('removeEmptyTocEntries', () => {
 		]);
 	});
 
+	test('keeps a later sibling of an empty entry at its own depth', () => {
+		const items = [
+			toc(1, 'Page', '#'),
+			toc(2, 'Examples', '#examples'),
+			toc(3, 'JavaScript', '#javascript'),
+			toc(2, '', '#id1'),
+			toc(3, 'VBScript', '#vbscript'),
+			toc(2, 'Version', '#version'),
+		];
+		expect(removeEmptyTocEntries(items)).toEqual([
+			toc(1, 'Page', '#'),
+			toc(2, 'Examples', '#examples'),
+			toc(3, 'JavaScript', '#javascript'),
+			toc(3, 'VBScript', '#vbscript'),
+			toc(2, 'Version', '#version'),
+		]);
+	});
+
 	test('promotes a child by one level per removed ancestor', () => {
 		const items = [
 			toc(1, 'Page', '#'),
