@@ -21,6 +21,15 @@
 }
 
 @layer components {
+	/*
+	 * Basecoat's sidebar list applies outline-hidden to these links, so keyboard
+	 * focus has no ring. The inset offset stays inside the scrolling section,
+	 * whose overflow clips an outside ring.
+	 */
+	.sphinxsidebar a {
+		@apply focus-visible:outline-solid focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-link;
+	}
+
 	@media (prefers-reduced-motion: reduce) {
 		.sidebar > nav,
 		.sidebar + * {
