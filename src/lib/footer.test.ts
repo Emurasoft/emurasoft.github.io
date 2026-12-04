@@ -53,7 +53,7 @@ describe('footerText', () => {
 		} catch (error) {
 			message = error instanceof Error ? error.message : String(error);
 		}
-		expect(message).toBe('Missing Git date for en/no/such/page. Commit the file or stage it first.');
+		expect(message).toBe('Missing Git date for en/no/such/page. Commit the file first.');
 	});
 });
 

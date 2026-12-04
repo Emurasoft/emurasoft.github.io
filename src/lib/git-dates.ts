@@ -237,7 +237,7 @@ const includeTimestamps = async (
 		const result = requireSuccess(logs[index]);
 		const date = parseGitDates(result.stdout, [{ key: path, paths: [path] }]).get(path);
 		if (date === undefined) {
-			throw new Error(`Missing Git date for ${path}. Commit the file or stage it first.`);
+			throw new Error(`Missing Git date for ${path}. Commit the file first.`);
 		}
 		datesByTarget.set(path, date);
 	}
@@ -287,7 +287,7 @@ const modifiedTime = (lang: Lang, docname: string): string => {
 };
 
 const missingDate = (lang: Lang, docname: string): Error => {
-	return new Error(`Missing Git date for ${lang}/${docname}. Commit the file or stage it first.`);
+	return new Error(`Missing Git date for ${lang}/${docname}. Commit the file first.`);
 };
 
 export const formatTimestamp = (timestamp: number): string => {
