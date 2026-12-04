@@ -4,7 +4,7 @@ import { extname, join, resolve } from 'node:path';
 
 const DEFAULT_ROOT = 'dist/web';
 const DEFAULT_MAX_ASSETS = 25000;
-const IMAGE_EXTENSIONS = new Set(['.png', '.svg', '.ico']);
+const IMAGE_EXTENSIONS = new Set(['.png', '.svg', '.ico', '.webp']);
 const REFRESH_PATTERN = /<meta[^>]+http-equiv\s*=\s*["']?refresh/i;
 
 interface Counts {

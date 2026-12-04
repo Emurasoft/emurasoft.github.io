@@ -52,6 +52,18 @@ export const normalizeTitleSeparator = (text: string): string => {
 	return text.replaceAll(' — ', TITLE_SEPARATOR);
 };
 
+/**
+ * The baseline records the raster URLs the Sphinx build served. The site now
+ * serves WebP under the same names, so an `_images` source is compared with
+ * its raster extension replaced by `.webp`; any query or fragment is kept.
+ * Sources without `/_images/` are left alone.
+ */
+const SERVED_RASTER_IMAGE = /(\/_images\/[^?#]*?)\.(?:png|jpe?g)(?=([?#]|$))/i;
+
+export const normalizeImageSrc = (src: string): string => {
+	return src.replace(SERVED_RASTER_IMAGE, '$1.webp');
+};
+
 export interface HeadingFact {
 	level: number;
 	text: string;
