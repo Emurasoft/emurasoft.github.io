@@ -6,13 +6,13 @@ Jumps to a tag at the cursor.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.TagJump();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.TagJump
 ```
 

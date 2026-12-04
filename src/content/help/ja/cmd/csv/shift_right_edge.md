@@ -25,12 +25,12 @@ EEID_SHIFT_RIGHT_EDGE (4021)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4021);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4021
 ```

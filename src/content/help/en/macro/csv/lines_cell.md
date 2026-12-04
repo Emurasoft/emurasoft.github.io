@@ -6,14 +6,14 @@ Corresponds to the **Max newlines in a cell** text box in the [**CSV** page](../
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.LinesCell;
 object.LinesCell = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.LinesCell
 object.LinesCell = n
 ```

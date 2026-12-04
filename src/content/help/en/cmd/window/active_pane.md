@@ -27,12 +27,12 @@ EEID_ACTIVE_PANE (4409)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4409);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4409
 ```

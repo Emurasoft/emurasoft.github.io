@@ -27,12 +27,12 @@ EEID_FILE_NEW_CONFIG から ID_FILE_NEW_CONFIG + 255 まで (7168 から 7168 + 
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(7168 + i);  // i は 0 から 255 までの整数
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 7168 + i  ' i は 0 から 255 までの整数
 ```

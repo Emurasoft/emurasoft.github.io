@@ -25,12 +25,12 @@ EEID_FINDBAR_CASE (4573)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4573);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4573
 ```

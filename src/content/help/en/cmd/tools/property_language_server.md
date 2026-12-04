@@ -28,12 +28,12 @@ EEID_PROPERTY_LANGUAGE_SERVER (8982)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8982);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8982
 ```

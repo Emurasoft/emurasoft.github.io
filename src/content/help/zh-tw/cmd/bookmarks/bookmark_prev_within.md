@@ -26,12 +26,12 @@ EEID_BOOKMARK_PREV_WITHIN (4352)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.PreviousBookmark();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.PreviousBookmark
 ```

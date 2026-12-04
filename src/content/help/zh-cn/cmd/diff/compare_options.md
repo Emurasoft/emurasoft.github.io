@@ -28,12 +28,12 @@ EEID_COMPARE_OPTIONS (4493)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4493);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4493
 ```

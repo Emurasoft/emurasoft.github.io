@@ -25,12 +25,12 @@ EEID_FILTERBAR_ESCAPE (3909)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3909);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3909
 ```

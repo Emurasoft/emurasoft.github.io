@@ -2,7 +2,7 @@
 
 與 EI\_GET\_FAST\_VIEW\_DIFF\_PATH 一起用於 [EE\_INFO 消息](../message/ee_info)。
 
-```
+```cpp
 typedef struct _FAST_VIEW_DIFF_PATH_INFO {
 	UINT cbSize;
 	LPCWSTR pszFile;

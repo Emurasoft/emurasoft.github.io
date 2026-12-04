@@ -6,13 +6,13 @@ Tests the regular expression is successfully matched against the specified strin
 
 ### \[JavaScript\]
 
-```
+```javascript
 b  = reg.Test( strText );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b  = reg.Test( strText )
 ```
 
@@ -30,7 +30,7 @@ Returns True if the regular expression is successfully matched against the speci
 
 ### \[JavaScript\]
 
-```
+```javascript
 re = editor.regex;
 re.Engine = eeExFindRegexOnigmo;
 re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\\.[A-Z]{2,}$";
@@ -41,7 +41,7 @@ if( b ) alert( "the regular expression matched" );
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
 re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$"

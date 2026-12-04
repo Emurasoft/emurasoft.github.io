@@ -13,7 +13,7 @@ Windows 集合提供了視窗對象的集合。
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnds = new Enumerator( shell.windows );
 for( ; !wnds .atEnd(); wnds.moveNext() ){
 wnd = wnds.item();
@@ -26,7 +26,7 @@ break;
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each wnd In shell.windows
 If wnd.Caption = "Calculator" Then
 alert "Found Calculator window"

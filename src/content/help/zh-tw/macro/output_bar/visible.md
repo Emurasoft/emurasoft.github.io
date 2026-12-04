@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bVisible = OutputBar.Visible;
 OutputBar.Visible = bVisible;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bVisible = OutputBar.Visible;
 OutputBar.Visible = bVisible;
 ```

@@ -6,13 +6,13 @@ Converts spaces to tabs in the selection.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Tabify();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Tabify
 ```
 

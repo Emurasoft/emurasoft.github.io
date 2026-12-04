@@ -2,7 +2,7 @@
 
 用于 [EE\_INFO 消息](../message/ee_info) 中。
 
-```
+```cpp
 typedef struct _STRING_BUF {
 	LPWSTR pBuf;
 	UINT cchBuf;

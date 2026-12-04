@@ -26,12 +26,12 @@ EEID_VIEW_WEB (23243)
 
 ### \[JavaScript\]
 
-```
+```javascript
 WebBar.Visible = !WebBar.Visible;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 WebBar.Visible = Not WebBar.Visible
 ```

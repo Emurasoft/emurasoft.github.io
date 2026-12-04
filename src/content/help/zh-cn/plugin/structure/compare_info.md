@@ -2,7 +2,7 @@
 
 用于 [EE\_COMPARE](../message/ee_compare) 消息。
 
-```
+```cpp
 typedef struct _COMPARE_INFO {
 	UINT cbSize;
 	UINT flags;

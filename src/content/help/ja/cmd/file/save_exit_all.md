@@ -26,12 +26,12 @@ EEID_SAVE_EXIT_ALL （4118）
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4118);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4118
 ```

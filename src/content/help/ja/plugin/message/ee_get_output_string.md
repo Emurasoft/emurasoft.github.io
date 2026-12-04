@@ -3,7 +3,7 @@
 アウトプット バーにあるテキストを取得します。このメッセージを直接送るか、または
 [Editor\_GetOutputString インライン関数](../macro/editor_getoutputstring) を使うことができます。
 
-```
+```cpp
 EE_GET_OUTPUT_STRING
 wParam = (WPARAM) (UINT) cchBuf;
 lParam = (LPARAM) (LPWSTR) pBuf;

@@ -25,12 +25,12 @@ EEID_SELECT_COLUMN (4461)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4461);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4461
 ```

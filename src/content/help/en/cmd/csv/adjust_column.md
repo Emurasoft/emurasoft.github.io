@@ -26,12 +26,12 @@ EEID_ADJUST_COLUMN (4460)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4460);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4460
 ```

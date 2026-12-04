@@ -4,7 +4,7 @@
 [Editor\_ViewToLogical](../macro/editor_viewtological)
 內嵌函式。
 
-```
+```cpp
 EE_VIEW_TO_LOGICAL
 wParam = (WPARAM) (POINT_PTR*) pptView;
 lParam = (LPARAM) (POINT_PTR*) pptLogical;

@@ -6,13 +6,13 @@ Runs a program in a new process.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, strFolder );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, strFolder )
 ```
 
@@ -50,13 +50,13 @@ Specifies an initial directory. This parameter can be omitted.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nAttr = shell.Run( "C:\\\\Windows\\\\calc.exe", 1 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nAttr = shell.Run( "C:\\Test\\file.txt" )
 ```
 

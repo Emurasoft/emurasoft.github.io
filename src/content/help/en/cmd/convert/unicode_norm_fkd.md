@@ -26,12 +26,12 @@ EEID_UNICODE_NORM_FKD (4056)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4056);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4056
 ```

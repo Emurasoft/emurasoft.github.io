@@ -6,13 +6,13 @@ Retrieves a flag indicating whether the document is untitled.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = document.Untitled;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = document.Untitled
 ```
 

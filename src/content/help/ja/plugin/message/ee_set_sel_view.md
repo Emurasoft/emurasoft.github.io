@@ -3,7 +3,7 @@
 選択テキストの開始位置と終了位置を設定します。このメッセージを直接送るか、または
 [Editor\_SetSelView インライン関数](../macro/editor_setselview) を使うことができます。
 
-```
+```cpp
 EE_SET_SEL_VIEW
 wParam = (WPARAM) (POINT_PTR*) pptSelStart;
 lParam = (LPARAM) (POINT_PTR*) pptSelEnd;

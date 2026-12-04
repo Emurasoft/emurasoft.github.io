@@ -25,12 +25,12 @@ EEID_BOOKMARK_SET (4353)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SetBookmark();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SetBookmark
 ```

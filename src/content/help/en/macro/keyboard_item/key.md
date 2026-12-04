@@ -6,14 +6,14 @@ Specifies the key of the object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 key = item.Key;
 item.Key = key;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 key = item.Key
 item.Key = key
 ```

@@ -25,12 +25,12 @@ EEID_RESTORE_DELETED (4419)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID (4419);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4419
 ```

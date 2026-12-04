@@ -26,12 +26,12 @@ EEID_MODE_TSV (4471)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4471);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4471
 ```

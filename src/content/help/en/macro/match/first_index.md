@@ -6,13 +6,13 @@ A read-only value that contains the zero-based position within the original stri
 
 ### \[JavaScript\]
 
-```
+```javascript
 i = m.FirstIndex;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 i = m.FirstIndex;
 ```
 

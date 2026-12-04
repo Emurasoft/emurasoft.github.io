@@ -7,13 +7,13 @@ levels.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Indent( [ nCount ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Indent [ nCount ]
 ```
 

@@ -25,12 +25,12 @@ EEID_MINIMAP_ZOOM_OUT (3977)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3977);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3977
 ```

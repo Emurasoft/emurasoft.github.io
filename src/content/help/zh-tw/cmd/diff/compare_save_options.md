@@ -25,12 +25,12 @@ EEID_COMPARE_SAVE_OPTIONS (4508)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4508);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4508
 ```

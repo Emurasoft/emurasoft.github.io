@@ -26,12 +26,12 @@ EEID_MOVE_COLUMN_RIGHT (3994)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3994);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3994
 ```

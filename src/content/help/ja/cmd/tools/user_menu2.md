@@ -25,12 +25,12 @@ EEID_USER_MENU2 (4430)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4430);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4430
 ```

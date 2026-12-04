@@ -26,12 +26,12 @@ EEID_FINDBAR_ESCAPE (4575)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4575);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4575
 ```

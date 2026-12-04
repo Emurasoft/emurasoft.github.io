@@ -25,12 +25,12 @@ EEID_IGNORE_TRAIL_SPACE (4499)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4499);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4499
 ```

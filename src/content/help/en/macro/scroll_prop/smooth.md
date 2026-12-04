@@ -6,14 +6,14 @@ Corresponds to the **Smooth Scroll** check box in the [**Scroll** page](../../dl
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Smooth;
 object.Smooth = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Smooth
 object.Smooth = b
 ```

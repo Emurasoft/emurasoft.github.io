@@ -6,14 +6,14 @@ Retrieves or sets the name for the current Csv object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.Name;
 object.Name = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.Name
 object.Name = s
 ```

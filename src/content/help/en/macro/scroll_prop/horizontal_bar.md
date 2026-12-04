@@ -6,14 +6,14 @@ Corresponds to the **Horizontal Scroll Bar drop-down** list box in the [**Scroll
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.HorizontalBar;
 object.HorizontalBar = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.HorizontalBar
 object.HorizontalBar = n
 ```

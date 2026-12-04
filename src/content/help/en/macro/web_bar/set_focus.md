@@ -6,13 +6,13 @@ Sets the keyboard focus to the Web Browser.
 
 ### \[JavaScript\]
 
-```
+```javascript
 WebBar.SetFocus();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 WebBar.SetFocus
 ```
 

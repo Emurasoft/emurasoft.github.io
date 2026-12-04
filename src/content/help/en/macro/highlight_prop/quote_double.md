@@ -7,14 +7,14 @@ Corresponds to the **String**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.QuoteDouble;
 object.QuoteDouble = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.QuoteDouble
 object.QuoteDouble = b
 ```

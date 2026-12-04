@@ -26,12 +26,12 @@ EEID_SHIFT_LOGICAL_END (4183)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.EndOfLine(true,eeLineLogical);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.EndOfLine(true,eeLineLogical);
 ```

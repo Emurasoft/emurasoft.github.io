@@ -25,12 +25,12 @@ EEID_SHOW_TOOLS_BAR (4319)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4319);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4319
 ```

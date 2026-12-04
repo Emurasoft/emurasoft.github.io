@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_SYNC (9060)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9060);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9060
 ```

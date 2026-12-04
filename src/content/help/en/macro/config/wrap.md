@@ -6,13 +6,13 @@ Retrieves the [WrapProp object](../wrap_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Wrap;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Wrap
 ```
 

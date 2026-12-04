@@ -2,7 +2,7 @@
 
 頻出文字列を抽出して新規文書を作成します。このメッセージを直接送るか、または [Editor\_ExtractFrequent インライン関数](../macro/editor_extractfrequent) 使うことができます。
 
-```
+```cpp
 EE_EXTRACT_FREQUENT
 wParam = (WPARAM)(EXTRACT_FREQUENT_INFO*)pInfo;
 lParam = 0;

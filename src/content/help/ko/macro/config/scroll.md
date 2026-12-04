@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Scroll;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 obj = object.Scroll
 ```
 

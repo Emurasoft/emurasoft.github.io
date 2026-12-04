@@ -7,13 +7,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.write("EmEditor supports macros.");
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.write "EmEditor supports macros."
 ```
 上面任一脚本都会产生同样的结果；[Text 属性](../selection/selection_text) 以及[write 方法](../document/document_write) 的行为是一致的。

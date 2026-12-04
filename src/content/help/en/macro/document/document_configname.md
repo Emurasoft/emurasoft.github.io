@@ -6,14 +6,14 @@ Retrieves or sets the current configuration name.
 
 ### \[JavaScript\]
 
-```
+```javascript
 strName = document.ConfigName;
 document.ConfigName = strName;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strName = document.ConfigName
 document.ConfigName = strName
 ```

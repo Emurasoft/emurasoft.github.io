@@ -24,12 +24,12 @@ EEID_MINIMAP_TOGGLE (3975)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3975);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3975
 ```

@@ -6,7 +6,7 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text = "EmEditor supports macros.";
 document.selection.NewLine();
 document.selection.Text = "\\tEmEditor is a text editor.";
@@ -20,7 +20,7 @@ if( document.selection.Find( "Em", eeFindPrevious ) )  alert( "Found!"
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text = "EmEditor supports macros."
 document.selection.NewLine
 document.selection.Text = Chr(9) & "EmEditor is a text editor."
@@ -62,14 +62,14 @@ If document.selection.Find( "Em", eeFindPrevious ) Then alert "Found!"
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( !document.selection.Find( "xx", eeFindPrevious ) )  throw new
 Error("Cannot find xx");
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise
 vbObjectError + 1, "Find Error", "Cannot find xx"
 ```

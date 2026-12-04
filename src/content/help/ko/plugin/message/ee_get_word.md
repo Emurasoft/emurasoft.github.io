@@ -3,7 +3,7 @@
 커서 위치에 단어를 검색합니다. 이 메시지를 명시적으로 또는
 [Editor\_GetWord](../macro/editor_getword) 인라인 함수를 사용하여 보낼 수 있습니다.
 
-```
+```cpp
 EE_GET_WORD
 wParam = (WPARAM) (UINT) nBufferSize;
 lParam = (LPARAM) (LPWSTR) szBuffer;

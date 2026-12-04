@@ -25,12 +25,12 @@ EEID_REPEAT_LAST_COMMAND (3846)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID (3846);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3846
 ```

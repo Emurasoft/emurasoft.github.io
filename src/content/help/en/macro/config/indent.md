@@ -6,13 +6,13 @@ Retrieves the [IndentProp object](../indent_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Indent;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Indent
 ```
 

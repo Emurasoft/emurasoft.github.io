@@ -28,12 +28,12 @@ EEID_TABIFY (4356)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Tabify();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Tabify
 ```

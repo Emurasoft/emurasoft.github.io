@@ -26,12 +26,12 @@ EEID_PROPERTY_FILE_SAVE (8979)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8979);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8979
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Delete( [[ nCount ], bComplete ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Delete [[ nCount ], bComplete ]
 ```
 

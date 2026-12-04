@@ -25,12 +25,12 @@ EEID_UNHIDE_COLUMN (4088)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4088);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4088
 ```

@@ -4,7 +4,7 @@ Inserts the specified file contents at the cursor. The file name is specified
 as a Unicode string. You can send this message explicitly or use the
 [Editor\_InsertFileW](../macro/editor_insertfilew) inline function.
 
-```
+```cpp
 EE_INSERT_FILEW
 wParam = (WPARAM) (LOAD_FILE_INFO*) pLoadFileInfo;
 lParam = (LPARAM) (LPCWSTR) szFileName;

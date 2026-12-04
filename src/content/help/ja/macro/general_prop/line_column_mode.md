@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.LineColumnMode;
 object.LineColumnMode = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.LineColumnMode
 object.LineColumnMode = b
 ```

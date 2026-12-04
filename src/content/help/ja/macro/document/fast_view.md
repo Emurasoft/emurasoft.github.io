@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bFastView = document.FastView;
 document.FastView = bFastView;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bFastView = document.FastView
 document.FastView = bFastView
 ```
@@ -32,7 +32,7 @@ document.FastView = bFastView
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.FastView )  alert( "文書は高速ビュー モードです" );
 else  alert( "文書は高速ビュー モードではありません" );
 document.FastView = true;
@@ -40,7 +40,7 @@ document.FastView = true;
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.FastView Then
 alert( "文書は高速ビュー モードです" )
 Else

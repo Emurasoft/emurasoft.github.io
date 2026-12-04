@@ -6,13 +6,13 @@ Sets a bookmark at the cursor position.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SetBookmark();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SetBookmark
 ```
 

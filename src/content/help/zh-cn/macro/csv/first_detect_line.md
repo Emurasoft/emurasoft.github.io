@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.FirstDetectLine;
 object.FirstDetectLine = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.FirstDetectLine
 object.FirstDetectLine = n
 ```

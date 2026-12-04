@@ -31,12 +31,12 @@ EEID_CHARSET_CHINESE_TRADITIONAL (8709)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8709);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8709
 ```

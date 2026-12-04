@@ -17,14 +17,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = obj.Flags;
 obj.Flags = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = obj.Flags;
 obj.Flags = n;
 ```

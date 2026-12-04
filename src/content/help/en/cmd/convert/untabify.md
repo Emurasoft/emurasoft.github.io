@@ -27,12 +27,12 @@ EEID_UNTABIFY (4357)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Untabify();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Untabify
 ```

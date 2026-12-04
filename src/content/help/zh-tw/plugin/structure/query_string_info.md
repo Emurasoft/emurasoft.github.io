@@ -2,7 +2,7 @@
 
 用於 [EE\_QUERY\_STRING\_EX 消息](../message/ee_query_string_ex) 中。
 
-```
+```cpp
 typedef struct _QUERY_STRING_INFO {
 	UINT cbSize;
 	UINT nCmdID;

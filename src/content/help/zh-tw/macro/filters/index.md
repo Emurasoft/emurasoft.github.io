@@ -27,7 +27,7 @@ Filters 集合提供 [Filter 對象](../filter/index) 的集合。
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.filters );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -37,7 +37,7 @@ alert( item.Value );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.filters
 alert item.Value
 Next

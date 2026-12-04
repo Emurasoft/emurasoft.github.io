@@ -26,12 +26,12 @@ EEID_SHIFT_RIGHT_WORD (4174)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.WordRight(true,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.WordRight true,1
 ```

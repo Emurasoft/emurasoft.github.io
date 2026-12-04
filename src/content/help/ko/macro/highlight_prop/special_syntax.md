@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.SpecialSyntax;
 object.SpecialSyntax = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.SpecialSyntax
 object.SpecialSyntax = n
 ```

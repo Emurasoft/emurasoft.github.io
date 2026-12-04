@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Column;
 item.Column = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Column
 item.Column = n
 ```

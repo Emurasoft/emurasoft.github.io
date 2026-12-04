@@ -26,12 +26,12 @@ EEID_OUTLINE_COLLAPSE_LINE (4413)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4413);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4413
 ```

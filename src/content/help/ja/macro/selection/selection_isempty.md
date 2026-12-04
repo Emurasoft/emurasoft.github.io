@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bEmpty = document.selection.IsEmpty;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bEmpty = document.selection.IsEmpty
 ```
 

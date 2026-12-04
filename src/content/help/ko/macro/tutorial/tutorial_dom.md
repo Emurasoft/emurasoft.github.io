@@ -11,13 +11,13 @@ Window 개체의 **[document 속성](../window/window_document)** 입니다.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.write("EmEditor supports macros.");
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.write "EmEditor supports macros."
 ```
 위의 예제들은 같은 결과를 생성합니다;

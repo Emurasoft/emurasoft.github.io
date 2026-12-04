@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd.SetForeground();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd.SetForeground
 ```
 

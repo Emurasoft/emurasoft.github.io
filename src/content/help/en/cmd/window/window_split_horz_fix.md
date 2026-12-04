@@ -27,12 +27,12 @@ EEID_WINDOW_SPLIT_HORZ_FIX (4335)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4335);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4335
 ```

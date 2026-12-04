@@ -7,14 +7,14 @@ Corresponds to the **Recognize**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DBCharURL;
 object.DBCharURL = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DBCharURL
 object.DBCharURL = b
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Copy( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Copy nFlags
 ```
 

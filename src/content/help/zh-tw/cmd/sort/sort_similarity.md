@@ -25,12 +25,12 @@ EEID_SORT_SIMILARITY (23286)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23286);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23286
 ```

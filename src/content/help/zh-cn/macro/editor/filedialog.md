@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDefFilterIndex [, strDefPath [, strDefFolder [, strDefExt ]]]]]]] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDefFilterIndex [, strDefPath [, strDefFolder [, strDefExt ]]]]]]] )
 ```
 

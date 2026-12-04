@@ -6,14 +6,14 @@ Sets or retrieves a flag indicating whether the Hide Quotes Temporarily mode is 
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = document.HideQuotes;
 document.HideQuotes = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = document.HideQuotes
 document.HideQuotes = b
 ```
@@ -22,14 +22,14 @@ document.HideQuotes = b
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.HideQuotes )  alert( "Hide Quotes Temporarily enabled." );
 else  alert( "Hide Quotes Temporarily disabled." );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.HideQuotes Then
 alert( "Hide Quotes Temporarily enabled." )
 Else

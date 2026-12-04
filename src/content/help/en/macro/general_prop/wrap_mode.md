@@ -8,14 +8,14 @@ Corresponds to the
 
 ### \[JavaScript\]
 
-```
+```javascript
 nMode = object.WrapMode;
 object.WrapMode = nMode;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nMode = object.WrapMode
 object.WrapMode = nMode
 ```

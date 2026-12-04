@@ -47,7 +47,7 @@ The **cell** function can be used in JavaScript if **\\J** is also specified. Th
 
 #### \[JavaScript\]
 
-```
+```javascript
 str = cell( iColumn [, yLine [, flags ] ] );
 ```
 

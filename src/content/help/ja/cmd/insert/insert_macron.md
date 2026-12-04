@@ -26,12 +26,12 @@ EEID_INSERT_MACRON (3861)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3861);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3861
 ```

@@ -8,14 +8,14 @@ Corresponds to the **Not**
 
 ### \[JavaScript\]
 
-```
+```javascript
 str =status;
 status = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str =status
 status = str
 ```

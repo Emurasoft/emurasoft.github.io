@@ -25,12 +25,12 @@ EEID_HAN_TO_ZEN (4152)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.ChangeWidth(eeWidthFullWidth | eeWidthAllTypes);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.ChangeWidth eeWidthFullWidth Or eeWidthAllTypes
 ```

@@ -6,14 +6,14 @@ Determines whether to highlight the searched strings.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bHighlightFind = document.HighlightFind;
 document.HighlightFind = bHighlightFind;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bHighlightFind = document.HighlightFind
 document.HighlightFind = bHighlightFind
 ```

@@ -25,12 +25,12 @@ EEID_ADD_NEXT_OCCURRENCE (4604)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4604);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4604
 ```

@@ -6,13 +6,13 @@ Resets the fuzzy options to default values.
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj.Reset();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 obj.Reset
 ```
 

@@ -26,12 +26,12 @@ EEID_PROPERTY_AI_ASSIST (8983)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8983);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8983
 ```

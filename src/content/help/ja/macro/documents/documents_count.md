@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCount = editor.Documents.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCount = editor.Documents.Count
 ```
 
@@ -20,13 +20,13 @@ nCount = editor.Documents.Count
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "文書の数: " + editor.Documents.Count );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "文書の数: " & editor.Documents.Count
 ```
 

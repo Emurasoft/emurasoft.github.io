@@ -5,7 +5,7 @@
 內嵌函式 ( [EE\_LOAD\_FILEA](../message/ee_load_filea) 和
 [EE\_LOAD\_FILEW](../message/ee_load_filew) 消息) 中。
 
-```
+```cpp
 typedef struct _LOAD_FILE_INFO_EX {
 	UINT cbSize;
 	UINT nCP;

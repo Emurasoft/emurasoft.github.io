@@ -8,14 +8,14 @@ Corresponds to the **Changed**
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.CheckFileChanged;
 object.CheckFileChanged = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.CheckFileChanged
 object.CheckFileChanged = n
 ```

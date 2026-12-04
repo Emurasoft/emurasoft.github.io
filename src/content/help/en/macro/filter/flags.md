@@ -15,14 +15,14 @@ Specifies a combination of the following values.
 
 ### \[JavaScript\]
 
-```
+```javascript
 flag = item.Flags;
 item.Flags = flags;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Flags
 item.Flags = n
 ```

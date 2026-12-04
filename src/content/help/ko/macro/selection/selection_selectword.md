@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectWord();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectWord
 ```
 

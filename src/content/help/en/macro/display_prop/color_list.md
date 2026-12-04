@@ -6,13 +6,13 @@ Retrieves the [**DisplayList** collection](../display_list/index) for the color 
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = object.ColorList;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list = object.ColorList
 ```
 

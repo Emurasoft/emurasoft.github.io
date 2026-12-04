@@ -7,14 +7,14 @@ Corresponds to the **Always Enable 1 Page Horizontal Scroll** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.HorizontalPage;
 object.HorizontalPage = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.HorizontalPage
 object.HorizontalPage = b
 ```

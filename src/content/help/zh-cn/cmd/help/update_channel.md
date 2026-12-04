@@ -25,12 +25,12 @@ EEID_UPDATE_CHANNEL (3950)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3950);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3950
 ```

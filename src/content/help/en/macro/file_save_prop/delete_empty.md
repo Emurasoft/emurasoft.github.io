@@ -8,14 +8,14 @@ Corresponds to the **Delete**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DeleteEmpty;
 object.DeleteEmpty = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DeleteEmpty
 object.DeleteEmpty = b
 ```

@@ -26,12 +26,12 @@ EEID_BOOKMARK_TOGGLE (4320)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4320);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4320
 ```

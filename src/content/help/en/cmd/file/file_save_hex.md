@@ -28,12 +28,12 @@ EEID_FILE_SAVE_HEX (4441)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4441);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4441
 ```

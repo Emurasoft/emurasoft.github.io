@@ -3,7 +3,7 @@
 為指定的多行設置大綱級別。您能明確地發送該消息或用
 [Editor\_SetOutlineArray](../macro/editor_setoutlinearray) 內嵌函式。
 
-```
+```cpp
 EE_SET_OUTLINE_ARRAY
 wParam = (WPARAM) 0;
 lParam = (LPARAM) (OUTLINE_ARRAY_INFO*) pOutlineArrayInfo;

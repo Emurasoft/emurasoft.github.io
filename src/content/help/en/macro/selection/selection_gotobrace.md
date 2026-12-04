@@ -6,13 +6,13 @@ Moves the cursor to the corresponding bracket / brace.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.GoToBrace( [ bExtend ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.GoToBrace [ bExtend ]
 ```
 

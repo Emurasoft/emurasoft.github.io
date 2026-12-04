@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nFound = document.selection.Find( strFind, nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nFound = document.selection.Find( strFind, nFlags )
 ```
 

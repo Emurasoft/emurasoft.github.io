@@ -8,7 +8,7 @@ The following example code uses regular expressions to determine whether or not 
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = "info@emurasoft.com";
 re = new RegExp(
 "^[\a-z0-9-]+(\\\.[\a-z0-9-]+)\*@[a-z0-9-]+(\\\.[a-z0-9-]+)\*(\\\.[a-z]{2,4})$", "i"
@@ -24,7 +24,7 @@ alert( "The email address is invalid." );
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = "info@emurasoft.com"
 Set regEx = New RegExp
 regEx.Pattern = "^[\a-z0-9-]+(\\.[\a-z0-9-]+)\*@[a-z0-9-]+(\\.[a-z0-9-]+)\*(\\.[a-z]{2,4})$"

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nFound = document.selection.Replace( strFind, strReplace,
 nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nFound = document.selection.Replace( strFind, strReplace,
 nFlags )
 ```

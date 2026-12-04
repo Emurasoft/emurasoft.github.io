@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 strAnswer =prompt( strMessage, strDefault);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strAnswer =prompt( strMessage, strDefault )
 ```
 

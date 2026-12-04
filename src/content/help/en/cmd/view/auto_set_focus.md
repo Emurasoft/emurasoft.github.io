@@ -27,12 +27,12 @@ EEID_CELL_BAR_AUTO_FOCUS (3970)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3970);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3970
 ```

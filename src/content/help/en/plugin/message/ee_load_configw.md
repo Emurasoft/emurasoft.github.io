@@ -5,7 +5,7 @@ can send this message explicitly or use the
 [Editor\_LoadConfigW](../macro/editor_loadconfigw)
 inline function.
 
-```
+```cpp
 EE_LOAD_CONFIGW
 wParam = 0;
 lParam = (LPARAM) (LPCWSTR) szConfigName;

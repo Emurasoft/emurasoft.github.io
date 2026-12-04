@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Mark;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Mark
 ```
 

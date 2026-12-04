@@ -26,12 +26,12 @@ EEID_ADD_REMOVE_SEPARATOR (3884)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3884);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3884
 ```

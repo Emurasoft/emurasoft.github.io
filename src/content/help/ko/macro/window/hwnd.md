@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 h = wnd.hWnd;
 wnd.hWnd = h;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 h = wnd.hWnd
 wnd.hWnd = h
 ```

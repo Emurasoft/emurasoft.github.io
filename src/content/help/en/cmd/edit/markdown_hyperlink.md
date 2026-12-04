@@ -26,12 +26,12 @@ EEID_MARKDOWN_HYPERLINK (23271)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23271);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23271
 ```

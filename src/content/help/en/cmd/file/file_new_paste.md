@@ -26,12 +26,12 @@ EEID_FILE_NEW_PASTE (4123)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4123);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4123
 ```

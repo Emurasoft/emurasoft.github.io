@@ -2,7 +2,7 @@
 
 指定するプラグインを開放します。このメッセージを直接送るか、または [Editor\_Free インライン関数](../macro/editor_free) を使うことができます。通常、EmEditorのプラグイン設定ダイアログ ボックスで使用されます。
 
-```
+```cpp
 EE_FREE
 wParam = 0;
 lParam = (LPARAM)(ATOM)atom;

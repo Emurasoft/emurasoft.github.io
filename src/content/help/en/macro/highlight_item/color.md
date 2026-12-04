@@ -6,14 +6,14 @@ Specifies the color of the object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Color;
 item.Color = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Color
 item.Color = n
 ```

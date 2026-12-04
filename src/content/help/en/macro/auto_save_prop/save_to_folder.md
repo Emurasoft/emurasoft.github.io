@@ -7,14 +7,14 @@ Corresponds to the **Save to Auto Save Folder** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.SaveToFolder;
 object.SaveToFolder = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.SaveToFolder
 object.SaveToFolder = b
 ```

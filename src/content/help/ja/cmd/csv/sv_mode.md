@@ -26,12 +26,12 @@ EEID_SV_MODE から EEID_SV_MODE + 63 まで (22528 から 22528 + 63 まで)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(22528 + i);  // i は 0 から 63 までの整数
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 22528 + i  ' i は 0 から 63 までの整数
 ```

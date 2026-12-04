@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 strAnswer = prompt( strMessage, strDefault, flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strAnswer = prompt( strMessage, strDefault, flags )
 ```
 

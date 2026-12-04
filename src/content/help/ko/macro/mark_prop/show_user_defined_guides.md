@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowUserDefinedGuides;
 object.ShowUserDefinedGuides = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowUserDefinedGuides
 object.ShowUserDefinedGuides = b
 ```

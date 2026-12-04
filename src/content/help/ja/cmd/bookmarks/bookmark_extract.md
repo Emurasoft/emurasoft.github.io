@@ -25,12 +25,12 @@ EEID_BOOKMARK_EXTRACT (4590)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4590);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4590
 ```

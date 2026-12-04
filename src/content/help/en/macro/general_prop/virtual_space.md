@@ -7,14 +7,14 @@ Corresponds to the **Enable Virtual Space** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.VirtualSpace;
 object.VirtualSpace = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.VirtualSpace
 object.VirtualSpace = b
 ```

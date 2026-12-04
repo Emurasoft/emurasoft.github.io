@@ -25,12 +25,12 @@ EEID_ERASE_WORKSPACE (4450)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4450);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4450
 ```

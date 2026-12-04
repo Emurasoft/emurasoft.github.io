@@ -4,7 +4,7 @@
 [Editor\_GetMultiSel](../macro/editor_getmultisel)
 內嵌函式 ( [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) 消息)。
 
-```
+```cpp
 typedef struct _SEL_INFO {
 	size_t cbSize;
 	POINT_PTR ptStart;

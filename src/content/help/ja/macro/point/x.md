@@ -6,14 +6,14 @@ Point オブジェクトの水平方向の (または文字) 位置を表現し�
 
 ### \[JavaScript\]
 
-```
+```javascript
 x = point.x;
 point.x = x;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 x = point.x
 point.x = x
 ```

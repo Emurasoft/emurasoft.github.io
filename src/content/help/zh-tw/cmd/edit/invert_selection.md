@@ -25,12 +25,12 @@ EEID_INVERT_SELECTION (4065)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4065);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4065
 ```

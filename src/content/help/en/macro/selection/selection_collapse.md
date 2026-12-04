@@ -6,13 +6,13 @@ Collapses the selection to the active point.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Collapse();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Collapse
 ```
 

@@ -2,7 +2,7 @@
 
 Converts columns into rows by flattening the CSV data. You can send this message explicitly or use the [Editor\_Unpivot](../macro/editor_unpivot) inline function.
 
-```
+```cpp
 EE_UNPIVOT
 wParam = (WPARAM)(UNPIVOT*)pInfo;
 lParam = 0;

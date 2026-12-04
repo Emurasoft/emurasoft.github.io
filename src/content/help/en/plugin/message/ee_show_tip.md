@@ -3,7 +3,7 @@
 Shows or hides the tooltip. You can send this message
 explicitly or use the [Editor\_ShowTip](../macro/editor_showtip) inline function.
 
-```
+```cpp
 EE_SHOW_TIP
 wParam = (WPARAM) 0;
 lParam = (LPARAM) (TIP_INFO*) pTipInfo;

@@ -2,7 +2,7 @@
 
 用于 [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 消息。
 
-```
+```cpp
 typedef struct _EXTRACT_FREQUENT_INFO {
 	UINT cbSize;
 	UINT nType;

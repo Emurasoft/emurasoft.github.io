@@ -6,13 +6,13 @@ Sets the size and position of the window.
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd.SetPosition( x, y, width, height );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd.SetPosition x, y, width, height
 ```
 

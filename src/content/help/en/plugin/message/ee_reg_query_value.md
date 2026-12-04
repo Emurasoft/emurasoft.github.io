@@ -3,7 +3,7 @@
 Retrieves the data for the specified value from the Registry or an INI file depending on the EmEditor settings. You can send this message explicitly or
 by using the [Editor\_RegQueryValue](../macro/editor_regqueryvalue) inline function.
 
-```
+```cpp
 EE_REG_QUERY_VALUE
 wParam = 0;
 (REG_QUERY_VALUE_INFO*)lParam = pRegQueryValueInfo;

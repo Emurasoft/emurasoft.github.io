@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj.Load();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 obj.Load
 ```
 

@@ -27,12 +27,12 @@ EEID_RIGHT (4156)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.CharRight(false,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.CharRight false,1
 ```

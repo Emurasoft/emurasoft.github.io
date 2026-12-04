@@ -7,14 +7,14 @@ Corresponds to the **Show Ruler** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowRuler;
 object.ShowRuler = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowRuler
 object.ShowRuler = b
 ```

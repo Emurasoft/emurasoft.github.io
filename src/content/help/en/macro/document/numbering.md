@@ -6,13 +6,13 @@ Inserts numbering at the cursor position or vertical selection.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Numbering( strFirst, strInc, nMaxLines [, nFlags ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 ```
 

@@ -25,12 +25,12 @@ EEID_MAKE_UPPER (4149)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.ChangeCase(eeCaseUpperCase);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.ChangeCase eeCaseUpperCase
 ```

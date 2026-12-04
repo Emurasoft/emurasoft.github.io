@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DoubleLineScroll;
 object.DoubleLineScroll = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DoubleLineScroll
 object.DoubleLineScroll = b
 ```

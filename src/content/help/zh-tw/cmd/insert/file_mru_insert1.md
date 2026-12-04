@@ -27,12 +27,12 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4864 + i); // i 是一個從 0 到 63 的整數
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4864 + i   ' i 是一個從 0 到 63 的整數
 ```

@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.PromptUnicode;
 object.PromptUnicode = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.PromptUnicode
 object.PromptUnicode = b
 ```

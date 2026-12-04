@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Clear();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Clear
 ```
 

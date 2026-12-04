@@ -4,7 +4,7 @@
 [Editor\_SetSelView](../macro/editor_setselview)
 內嵌函式。
 
-```
+```cpp
 EE_SET_SEL_VIEW
 wParam = (WPARAM) (POINT_PTR*) pptSelStart;
 lParam = (LPARAM) (POINT_PTR*) pptSelEnd;

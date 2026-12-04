@@ -2,7 +2,7 @@
 
 [EE\_FILTER](../message/ee_filter) メッセージと [EE\_GET\_FILTER](../message/ee_get_filter) メッセージで使用します。
 
-```
+```cpp
 typedef struct _FILTER_INFO_EX {
 	UINT cbSize;
 	UINT64 flags;

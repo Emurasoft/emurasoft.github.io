@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.FastCursorMove;
 object.FastCursorMove = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.FastCursorMove
 object.FastCursorMove = b
 ```

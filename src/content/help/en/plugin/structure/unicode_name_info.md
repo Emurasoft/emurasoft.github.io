@@ -3,7 +3,7 @@
 Used by
 [EE\_GET\_UNICODE\_NAME message](../message/ee_get_unicode_name).
 
-```
+```cpp
 typedef struct _UNICODE_NAME_INFO {
 	UINT cbSize;
 	int cchBuf;

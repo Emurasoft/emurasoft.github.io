@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.SaveToFolder;
 object.SaveToFolder = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.SaveToFolder
 object.SaveToFolder = b
 ```

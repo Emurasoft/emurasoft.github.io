@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.ChangeWidth( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.ChangeWidth nFlags
 ```
 

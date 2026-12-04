@@ -32,12 +32,12 @@ EEID_CHARSET_CHINESE_SIMPLIFIED (8708)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8708);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8708
 ```

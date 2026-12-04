@@ -26,12 +26,12 @@ EEID_CUSTOMIZE_MARKDOWN (9075)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9075);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9075
 ```

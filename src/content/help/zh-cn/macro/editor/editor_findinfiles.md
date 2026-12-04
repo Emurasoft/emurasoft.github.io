@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nFound = editor.FindInFiles strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ]
 ```
 

@@ -3,7 +3,7 @@
 檢索最近拖放的檔案。您能明確地發送該消息或用
 [Editor\_GetDroppedFile](../macro/editor_getdroppedfile) 內嵌函式。
 
-```
+```cpp
 EE_GET_DROPPED_FILE
 wParam = (WPARAM) (int) nIndex;
 lParam = (LPARAM) (LPWSTR) pszBuf;

@@ -26,12 +26,12 @@ EEID_PROPERTY_SCROLL (8961)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8961);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8961
 ```

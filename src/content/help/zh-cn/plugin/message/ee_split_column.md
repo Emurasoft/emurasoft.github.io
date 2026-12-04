@@ -2,7 +2,7 @@
 
 分割当前 CSV 文档的指定列。你能明确地发送该消息或用 [Editor\_SplitColumn](../macro/editor_splitcolumn) 内联函数。
 
-```
+```cpp
 EE_SPLIT_COLUMN
 wParam = (WPARAM)(SPLIT_COLUMN_INFO*)pInfo;
 lParam = 0;

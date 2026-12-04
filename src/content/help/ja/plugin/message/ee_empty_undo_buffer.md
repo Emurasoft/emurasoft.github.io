@@ -3,7 +3,7 @@
 元に戻す、やり直しのバッファーを空にします。このメッセージを直接送るか、または
 [Editor\_EmptyUndoBuffer インライン関数](../macro/editor_emptyundobuffer) を使うことができます。
 
-```
+```cpp
 EE_EMPTY_UNDO_BUFFER
 wParam = 0;
 lParam = 0;

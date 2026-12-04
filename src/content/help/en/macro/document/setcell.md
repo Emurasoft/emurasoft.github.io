@@ -6,13 +6,13 @@ Sets the text on the specified cell in a CSV mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.SetCell( yLine, iColumn, str, flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.SetCell( yLine, iColumn, str, flags )
 ```
 
@@ -46,7 +46,7 @@ The following example inserts an empty column on the left side of the third colu
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.InsertColumn( 3 );
 nLines = document.GetLines() - 1;
 for( y = 1; y <= nLines; y++ ) {
@@ -59,7 +59,7 @@ document.SetCell( y, 3, s3, eeAutoQuote );
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.InsertColumn 3
 nLines = document.GetLines() - 1
 For y = 1 To nLines

@@ -2,7 +2,7 @@
 
 用于 [EE\_CONVERT\_EX](../message/ee_convert_ex) 消息。
 
-```
+```cpp
 typedef struct _CONVERT_INFO {
 	UINT cbSize;
 	UINT nFlags;

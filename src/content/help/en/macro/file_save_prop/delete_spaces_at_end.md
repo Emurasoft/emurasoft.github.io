@@ -7,14 +7,14 @@ Corresponds to the **Delete**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DeleteSpacesAtEnd;
 object.DeleteSpacesAtEnd = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DeleteSpacesAtEnd
 object.DeleteSpacesAtEnd = b
 ```

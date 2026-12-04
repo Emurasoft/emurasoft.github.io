@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.SmoothSpeed;
 object.SmoothSpeed = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.SmoothSpeed
 object.SmoothSpeed = n
 ```

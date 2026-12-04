@@ -6,14 +6,14 @@ Corresponds to the **Detect Unicode Signature (BOM)** check box in the [**File**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DetectUnicodeSignature;
 object.DetectUnicodeSignature = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DetectUnicodeSignature
 object.DetectUnicodeSignature = b
 ```

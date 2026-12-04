@@ -27,12 +27,12 @@ EEID_FONT_POPUP (4282)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4282);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4282
 ```

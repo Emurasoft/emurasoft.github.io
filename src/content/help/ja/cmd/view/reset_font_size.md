@@ -25,12 +25,12 @@ EEID_RESET_FONT_SIZE (3876)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3876);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3876
 ```

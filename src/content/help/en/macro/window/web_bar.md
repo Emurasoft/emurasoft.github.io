@@ -6,13 +6,13 @@ Returns the [WebBar Object](../web_bar/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 bar = WebBar;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set bar = WebBar
 ```
 

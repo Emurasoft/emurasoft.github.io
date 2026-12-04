@@ -6,7 +6,7 @@ To delete characters, add the fifth line to our tutorial macro:
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text = "EmEditor supports macros.";
 document.selection.NewLine();
 document.selection.Text = "\tEmEditor is a text editor.";
@@ -16,7 +16,7 @@ document.selection.DeleteLeft( 15 );
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text = "EmEditor supports macros."
 document.selection.NewLine
 document.selection.Text = Chr(9) & "EmEditor is a text editor."

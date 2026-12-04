@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
 ```
 

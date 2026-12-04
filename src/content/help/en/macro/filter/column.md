@@ -6,14 +6,14 @@ Specifies the one-based index of the column of the text you want to search, 0 if
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Column;
 item.Column = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Column
 item.Column = n
 ```

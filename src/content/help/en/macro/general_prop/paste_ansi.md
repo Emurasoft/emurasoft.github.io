@@ -6,14 +6,14 @@ Corresponds to the **Always Paste as ANSI** check box in the [**General** page](
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.PasteAnsi;
 object.PasteAnsi = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.PasteAnsi
 object.PasteAnsi = b
 ```

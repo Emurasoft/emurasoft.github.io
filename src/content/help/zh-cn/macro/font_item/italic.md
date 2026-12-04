@@ -6,14 +6,14 @@ True 如果字体的格式被设置为斜体。
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.Italic;
 item.Italic = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.Italic
 item.Italic = b
 ```

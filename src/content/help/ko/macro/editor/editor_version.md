@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 strVersion = editor.Version;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strVersion = editor.Version
 ```
 

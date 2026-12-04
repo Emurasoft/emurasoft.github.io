@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = shell.GetEnv( strName );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = shell.GetEnv( strName )
 ```
 
@@ -26,13 +26,13 @@ _strFile_
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = shell.GetEnv( "OPENAI_API_KEY" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = shell.GetEnv( "OPENAI_API_KEY" )
 ```
 

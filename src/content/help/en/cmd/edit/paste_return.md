@@ -31,12 +31,12 @@ EEID_PASTE_RETURN (4133)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Paste(eeCopyNL);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Paste eeCopyNL
 ```

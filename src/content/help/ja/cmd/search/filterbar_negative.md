@@ -25,12 +25,12 @@ EEID_FILTERBAR_NEGATIVE (3916)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3916);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3916
 ```

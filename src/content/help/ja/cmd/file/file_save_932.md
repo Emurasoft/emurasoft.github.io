@@ -29,12 +29,12 @@ EEID_FILE_SAVE_932 (4265)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4265);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4265
 ```

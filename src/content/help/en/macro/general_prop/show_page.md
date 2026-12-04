@@ -7,14 +7,14 @@ Corresponds to the **Show Page Numbers** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowPage;
 object.ShowPage = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowPage
 object.ShowPage = b
 ```

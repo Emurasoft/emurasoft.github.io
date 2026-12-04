@@ -28,12 +28,12 @@ EEID_CONTEXT_MENU (4301)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4301);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4301
 ```

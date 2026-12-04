@@ -2,7 +2,7 @@
 
 [Editor\_GetCell](../macro/editor_getcell) インライン関数、 [Editor\_SetCell](../macro/editor_setcell) インライン関数 ( [EE\_GET\_CELL](../message/ee_get_cell) メッセージ、 [EE\_SET\_CELL](../message/ee_set_cell) メッセージ) で使用します。
 
-```
+```cpp
 typedef struct _GET_CELL_INFO {
 	UINT_PTR cch;
 	UINT flags;

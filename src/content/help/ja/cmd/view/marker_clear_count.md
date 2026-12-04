@@ -25,12 +25,12 @@ EEID_MARKER_CLEAR_COUNT (4043)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4043);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4043
 ```

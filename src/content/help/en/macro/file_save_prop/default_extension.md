@@ -7,14 +7,14 @@ Corresponds to the **Default**
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.DefaultExtension;
 object.DefaultExtension = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.DefaultExtension
 object.DefaultExtension = s
 ```

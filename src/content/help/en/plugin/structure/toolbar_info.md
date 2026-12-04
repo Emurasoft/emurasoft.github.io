@@ -2,7 +2,7 @@
 
 Used by [Editor\_ToolbarOpen inline function](../macro/editor_toolbaropen) ( [EE\_TOOLBAR\_OPEN message](../message/ee_toolbar_open)) and events related to custom toolbars.
 
-```
+```cpp
 typedef struct _TOOLBAR_INFO {
 	size_t cbSize;
 	HWND hwndRebar;

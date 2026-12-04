@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bFound = document.selection.NextBookmark();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bFound = document.selection.NextBookmark
 ```
 

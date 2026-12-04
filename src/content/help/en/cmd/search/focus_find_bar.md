@@ -25,12 +25,12 @@ EEID_FOCUS_FIND_BAR (4565)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4565);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4565
 ```

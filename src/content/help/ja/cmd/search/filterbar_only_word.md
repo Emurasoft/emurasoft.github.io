@@ -25,12 +25,12 @@ EEID_FILTERBAR_ONLY_WORD (3910)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3910);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3910
 ```

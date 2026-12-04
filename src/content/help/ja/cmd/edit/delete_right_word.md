@@ -25,14 +25,14 @@ EEID_DELETE_RIGHT_WORD (4275)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.WordRight(true,1);
 document.selection.Delete(1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.WordRight true,1
 document.selection.Delete 1
 ```

@@ -25,12 +25,12 @@ EEID_PLUG_IN1 から EEID_PLUG_IN1 + 255 まで (5632 から 5632 + 255 まで)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(5632+i);  // i は 0 から 255 までの整数
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 5632+i  ' i は 0 から 255 までの整数
 ```

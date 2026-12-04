@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.Case;
 item.Case = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.Case
 item.Case = b
 ```

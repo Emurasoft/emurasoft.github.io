@@ -26,12 +26,12 @@ EEID_OUTLINE_EXPAND_ALL (4411)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4411);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4411
 ```

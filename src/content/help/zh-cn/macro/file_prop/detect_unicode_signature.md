@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DetectUnicodeSignature;
 object.DetectUnicodeSignature = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DetectUnicodeSignature
 object.DetectUnicodeSignature = b
 ```

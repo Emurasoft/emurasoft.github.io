@@ -4,7 +4,7 @@ Loads a specified file into EmEditor. The file name is specified by an ANSI
 string. You can send this message explicitly or use the
 [Editor\_LoadFileA](../macro/editor_loadfilea) inline function.
 
-```
+```cpp
 EE_LOAD_FILEA
 wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
 lParam = (LPARAM) (LPCSTR) szFileName;

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = OutputBar.Text;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = OutputBar.Text
 ```
 

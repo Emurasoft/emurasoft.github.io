@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.EndOfDocument( [ bExtend ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.EndOfDocument [ bExtend ]
 ```
 

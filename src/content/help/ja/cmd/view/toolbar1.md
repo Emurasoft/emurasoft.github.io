@@ -25,12 +25,12 @@ EEID_TOOLBAR1 から EEID_TOOLBAR1 + 255 まで (22976 から 22976 + 255 まで
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(22976 + i);  // i は 0 から 255 までの整数
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 22976 + i  ' i は 0 から 255 までの整数
 ```

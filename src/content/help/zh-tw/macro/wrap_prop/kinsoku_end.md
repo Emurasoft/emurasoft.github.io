@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str =status;
 status = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str =status
 status = str
 ```

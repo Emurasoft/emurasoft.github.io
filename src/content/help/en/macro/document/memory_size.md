@@ -6,14 +6,14 @@ Retrieves or sets the maximum memory size per large chunk for the document. The 
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = document.MemorySize;
 document.MemorySize = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = document.MemorySize
 document.MemorySize = n
 ```

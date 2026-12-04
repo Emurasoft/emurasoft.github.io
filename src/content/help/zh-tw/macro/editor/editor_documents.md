@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 docs = editor.Documents;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set docs = editor.Documents
 ```
 

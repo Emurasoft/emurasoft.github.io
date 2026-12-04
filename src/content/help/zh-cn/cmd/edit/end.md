@@ -26,12 +26,12 @@ EEID_END (4166)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.EndOfLine(false,eeLineView);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.EndOfLine false,eeLineView
 ```

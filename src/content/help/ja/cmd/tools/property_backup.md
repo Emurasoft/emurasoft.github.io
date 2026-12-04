@@ -26,12 +26,12 @@ EEID_PROPERTY_BACKUP (8963)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8963);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8963
 ```

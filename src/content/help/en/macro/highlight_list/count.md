@@ -6,13 +6,13 @@ Retrieves the number of items.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = list.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = list.Count
 ```
 

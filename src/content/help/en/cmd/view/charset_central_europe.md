@@ -32,12 +32,12 @@ EEID_CHARSET_CENTRAL_EUROPE (8707)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8707);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8707
 ```

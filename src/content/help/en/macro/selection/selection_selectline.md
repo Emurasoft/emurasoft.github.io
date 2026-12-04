@@ -6,13 +6,13 @@ Selects a line at the cursor.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectLine();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectLine
 ```
 

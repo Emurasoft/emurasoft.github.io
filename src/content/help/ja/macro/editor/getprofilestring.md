@@ -6,13 +6,13 @@ EmEditor の設定に応じて、レジストリまたは INI ファイルから
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = editor.GetProfileInt( nKey, strConfig, strEntry, strDefault );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = editor.GetProfileInt( nKey, strConfig, strEntry, strDefault )
 ```
 

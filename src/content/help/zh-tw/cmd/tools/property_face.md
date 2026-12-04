@@ -25,12 +25,12 @@ EEID_PROPERTY_FACE (8967)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8967);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8967
 ```

@@ -25,12 +25,12 @@ EEID_SORT_IPV6_A (4036)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4036);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4036
 ```

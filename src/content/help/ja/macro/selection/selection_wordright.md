@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.WordRight( [ bExtend [, nCount ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.WordRight [ bExtend [, nCount ] ]
 ```
 

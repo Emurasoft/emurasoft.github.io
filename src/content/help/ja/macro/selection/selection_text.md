@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = document.selection.Text;
 document.selection.Text = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = document.selection.Text
 document.selection.Text = str
 ```
@@ -22,7 +22,7 @@ document.selection.Text = str
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = document.selection.Text;
 alert( "選択されていたテキストは " + str );
 document.selection.Text = "こんにちは";
@@ -30,7 +30,7 @@ document.selection.Text = "こんにちは";
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = document.selection.Text
 alert "選択されていたテキストは " & str
 document.selection.Text = "こんにちは"

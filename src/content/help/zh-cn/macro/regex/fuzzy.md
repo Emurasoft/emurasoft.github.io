@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = reg.Fuzzy;
 reg.Fuzzy = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = reg.Fuzzy;
 reg.Fuzzy = b;
 ```

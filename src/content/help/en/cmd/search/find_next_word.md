@@ -26,12 +26,12 @@ EEID_FIND_NEXT_WORD (4204)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.FindRepeat(eeFindRepeatNext | eeFindRepeatWord);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.FindRepeat eeFindRepeatNext Or eeFindRepeatWord
 ```

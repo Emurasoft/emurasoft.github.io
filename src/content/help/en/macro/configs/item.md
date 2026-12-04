@@ -6,13 +6,13 @@ Retrieves the [**Config** object](../config/index) for the configuration of the 
 
 ### \[JavaScript\]
 
-```
+```javascript
 doc = editor.Configs.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 doc = editor.Configs.Item( Index )
 ```
 
@@ -26,13 +26,13 @@ Specifies the index of the configuration as a one-based integer.
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "Name for the first configuration: " + editor.Configs.Item(1).Name );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "Name for the first configuration: " & editor.Configs.Item(1).Name
 ```
 

@@ -4,13 +4,13 @@
 
 ## \[JavaScript\]
 
-```
+```javascript
 l = m.Length;
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 l = m.Length;
 ```
 

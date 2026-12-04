@@ -5,7 +5,7 @@ explicitly or use the
 [Editor\_GetScrollPos](../macro/editor_getscrollpos)
 inline function.
 
-```
+```cpp
 EE_GET_SCROLL_POS
 wParam = 0;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

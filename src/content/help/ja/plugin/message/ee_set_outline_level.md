@@ -3,7 +3,7 @@
 指定する論理行のアウトラインのレベルを設定します。このメッセージを直接送るか、または
 [Editor\_SetOutlineLevel インライン関数](../macro/editor_setoutlinelevel) を使うことができます。
 
-```
+```cpp
 EE_SET_OUTLINE_LEVEL
 wParam = (WPARAM) (INT_PTR) nLogicalLine;
 lParam = (LPARAM) (int) nLevel;

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.MinDetectDelimiter;
 object.MinDetectDelimiter = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.MinDetectDelimiter
 object.MinDetectDelimiter = n
 ```

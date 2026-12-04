@@ -2,7 +2,7 @@
 
 選択テキストの長さを取得します。このメッセージを直接送るか、または [Editor\_GetSelLength インライン関数](../macro/editor_getsellength) を使うことができます。
 
-```
+```cpp
 EE_GET_SEL_LENGTH
 wParam = (WPARAM)0
 lParam = (LPARAM)0

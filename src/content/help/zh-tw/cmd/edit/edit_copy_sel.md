@@ -25,12 +25,12 @@ EEID_EDIT_COPY_SEL (4445)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4445);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4445
 ```

@@ -25,12 +25,12 @@ EEID_SPLIT_VIEW_DIRECT (4085)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4085);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4085
 ```

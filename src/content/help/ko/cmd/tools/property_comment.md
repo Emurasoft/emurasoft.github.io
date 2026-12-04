@@ -27,12 +27,12 @@ EEID_PROPERTY_COMMENT (8969)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8969);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8969
 ```

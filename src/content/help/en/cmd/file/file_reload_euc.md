@@ -35,12 +35,12 @@ EEID_FILE_RELOAD_EUC (4112)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4112);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4112
 ```

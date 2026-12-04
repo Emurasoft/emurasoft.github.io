@@ -6,14 +6,14 @@ Sets or retrieves the global flag.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = reg.Global;
 reg.Global = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = reg.Global;
 reg.Global = b;
 ```

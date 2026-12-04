@@ -6,13 +6,13 @@ Retrieves the registered name.
 
 ### \[JavaScript\]
 
-```
+```javascript
 szName = editor.RegisteredName;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set szName = editor.RegisteredName
 ```
 

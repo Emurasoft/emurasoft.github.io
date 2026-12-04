@@ -5,7 +5,7 @@ explicitly or use the
 [Editor\_SetSelLength](../macro/editor_setsellength)
 inline function.
 
-```
+```cpp
 EE_SET_SEL_LENGTH
 wParam = (WPARAM) (UINT) nLen;
 lParam = 0;

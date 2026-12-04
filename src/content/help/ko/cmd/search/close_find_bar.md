@@ -25,12 +25,12 @@ EEID_CLOSE_FIND_BAR (4584)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4584);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4584
 ```

@@ -28,12 +28,12 @@ EEID_NEW_CONFIG_POPUP (4281)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4281);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4281
 ```

@@ -26,12 +26,12 @@ EEID_CUSTOMIZE_JUMP_LIST (4455)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4455);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4455
 ```

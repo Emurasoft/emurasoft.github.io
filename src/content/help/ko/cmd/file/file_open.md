@@ -29,12 +29,12 @@ EEID_FILE_OPEN (4097)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4097);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4097
 ```

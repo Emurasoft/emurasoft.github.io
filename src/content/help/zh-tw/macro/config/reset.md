@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 object.Reset( [ strName ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 object.Reset [ strName ]
 ```
 

@@ -6,14 +6,14 @@ Retrieves or sets the delimiter for the current Csv object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.Delimiter;
 object.Delimiter = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.Delimiter
 object.Delimiter = s
 ```

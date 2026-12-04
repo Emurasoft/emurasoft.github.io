@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.write( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.write str
 ```
 
@@ -26,13 +26,13 @@ _str_
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.write( "Hello" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.write "Hello"
 ```
 

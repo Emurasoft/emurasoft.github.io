@@ -4,7 +4,7 @@ Sets the outline levels for the specified multiple lines. You can send this mess
 explicitly or use the
 [Editor\_SetOutlineArray](../macro/editor_setoutlinearray) inline function.
 
-```
+```cpp
 EE_SET_OUTLINE_ARRAY
 wParam = (WPARAM) 0;
 lParam = (LPARAM) (OUTLINE_ARRAY_INFO*) pOutlineArrayInfo;

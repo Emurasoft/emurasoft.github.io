@@ -2,7 +2,7 @@
 
 選択状態の種類を設定します。このメッセージを直接送るか、または [Editor\_SetSelType インライン関数](../macro/editor_setseltype) または [Editor\_SetSelTypeEx インライン関数](../macro/editor_setseltypeex) を使うことができます。
 
-```
+```cpp
 EE_SET_SEL_TYPE
 wParam = (WPARAM) (BOOL) bNeedAlways;
 lParam = (LPARAM) nSelType;

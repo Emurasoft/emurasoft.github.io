@@ -6,13 +6,13 @@ CSV モードで指定する列位置に新しい列を挿入します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.InsertColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.InsertColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines )
 ```
 
@@ -54,7 +54,7 @@ _yLines_
 
 ### \[JavaScript\]
 
-```
+```javascript
 nLines = document.GetLines() - 1;
 s3 = "";
 for( y = 1; y <= nLines; y++ ) {
@@ -70,7 +70,7 @@ document.InsertColumn( 3, s3, "\n", eeAutoQuote );
 
 ### \[VBScript\]
 
-```
+```vbscript
 nLines = document.GetLines() - 1
 s3 = ""
 For y = 1 To nLines

@@ -3,7 +3,7 @@
 Used by
 [EE\_INFO message](../message/ee_info) with EI\_GET\_FAST\_VIEW\_DIFF\_PATH.
 
-```
+```cpp
 typedef struct _FAST_VIEW_DIFF_PATH_INFO {
 	UINT cbSize;
 	LPCWSTR pszFile;

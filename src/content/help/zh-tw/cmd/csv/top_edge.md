@@ -26,12 +26,12 @@ EEID_TOP_EDGE (4019)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4019);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4019
 ```

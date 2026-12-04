@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_NOTIFICATIONS (9063)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9063);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9063
 ```

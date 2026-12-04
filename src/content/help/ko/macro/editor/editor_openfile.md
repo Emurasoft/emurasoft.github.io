@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.OpenFile( strFileName, nEncoding, nFlags
 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.OpenFile strFileName, nEncoding, nFlags
 ```
 

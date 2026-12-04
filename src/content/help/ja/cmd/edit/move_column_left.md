@@ -25,12 +25,12 @@ ID_MOVE_COLUMN_LEFT (3995)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3995);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3995
 ```

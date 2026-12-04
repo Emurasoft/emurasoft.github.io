@@ -25,12 +25,12 @@ EEID_SORT_IPV4_A (4034)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4034);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4034
 ```

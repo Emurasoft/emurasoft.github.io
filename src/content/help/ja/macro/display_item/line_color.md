@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 rgb = item.LineColor;
 item.LineColor = rgb;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 rgb = item.LineColor;
 item.LineColor = rgb;
 ```

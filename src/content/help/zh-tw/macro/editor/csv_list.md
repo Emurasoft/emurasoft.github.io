@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 csvs = editor.CsvList;
 editor.CsvList = csvs;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set csvs = editor.CsvList
 editor.CsvList = csvs
 ```

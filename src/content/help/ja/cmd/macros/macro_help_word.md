@@ -25,12 +25,12 @@ EEID_MACRO_HELP_WORD (4361)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4361);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4361
 ```

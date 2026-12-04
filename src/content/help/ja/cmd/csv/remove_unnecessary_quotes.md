@@ -25,12 +25,12 @@ EEID_REMOVE_UNNECESSARY_QUOTES (3902)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3902);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3902
 ```

@@ -6,13 +6,13 @@ Moves to the next bookmark in the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bFound = document.selection.NextBookmark();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bFound = document.selection.NextBookmark
 ```
 

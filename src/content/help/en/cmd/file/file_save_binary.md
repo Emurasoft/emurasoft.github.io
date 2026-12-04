@@ -28,12 +28,12 @@ EEID_FILE_SAVE_BINARY (4440)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4440);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4440
 ```

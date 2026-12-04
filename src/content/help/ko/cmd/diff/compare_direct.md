@@ -27,12 +27,12 @@ EEID_COMPARE_DIRECT (4492)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4492);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4492
 ```

@@ -25,12 +25,12 @@ EEID_RESET_COLUMN_WIDTH (4052)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4052);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4052
 ```

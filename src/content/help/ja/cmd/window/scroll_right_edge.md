@@ -25,12 +25,12 @@ EEID_SCROLL_RIGHT_EDGE (3871)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3871);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3871
 ```

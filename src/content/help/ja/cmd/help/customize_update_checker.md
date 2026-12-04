@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_UPDATE_CHECKER (4482)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4482);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4482
 ```

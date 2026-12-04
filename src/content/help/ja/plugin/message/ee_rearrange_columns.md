@@ -2,7 +2,7 @@
 
 CSV 列を再配置します。このメッセージを直接送るか、または [Editor\_RearrangeColumns インライン関数](../macro/editor_rearrangecolumns) を使うことができます。
 
-```
+```cpp
 EE_REARRANGE_COLUMNS
 wParam = (WPARAM) (REARRANGE_COLULMNS_INFO*)pInfo;
 lParam = 0;

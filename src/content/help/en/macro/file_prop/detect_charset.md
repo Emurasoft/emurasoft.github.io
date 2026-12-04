@@ -7,14 +7,14 @@ check box in the [**File** page](../../dlg/properties/file/index) of Configurati
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DetectCharset;
 object.DetectCharset = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DetectCharset
 object.DetectCharset = b
 ```

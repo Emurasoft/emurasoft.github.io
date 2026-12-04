@@ -25,12 +25,12 @@ EEID_WINDOW_TILE_HORZ (4242)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4242);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4242
 ```

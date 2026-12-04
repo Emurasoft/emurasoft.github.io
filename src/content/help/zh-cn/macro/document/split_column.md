@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.SplitColumn( strColumns, strSeparator, nType, strSortType, nFlags, nLimit, strLocale );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimit, strLocale
 ```
 
@@ -108,13 +108,13 @@ _strLocale_
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.SplitColumn( "1", ";", eeSplitIntoLines );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.SplitColumn "1", ";", eeSplitIntoLines
 ```
 

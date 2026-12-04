@@ -2,7 +2,7 @@
 
 折り返し桁数を返します。このメッセージを直接送るか、または [Editor\_GetMargin インライン関数](../macro/editor_getmargin) を使うことができます。
 
-```
+```cpp
 EE_GET_MARGIN
 wParam = 0;
 lParam = 0;

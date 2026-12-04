@@ -2,7 +2,7 @@
 
 用於 [Editor\_ToolbarOpen 內嵌函式](../macro/editor_toolbaropen) ( [EE\_TOOLBAR\_OPEN 消息](../message/ee_toolbar_open)) 以及與自訂工具列相關的事件中。
 
-```
+```cpp
 typedef struct _TOOLBAR_INFO {
 	size_t cbSize;
 	HWND hwndRebar;

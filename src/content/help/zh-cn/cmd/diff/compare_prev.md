@@ -25,12 +25,12 @@ EEID_COMPARE_PREV (4509)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4509);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4509
 ```

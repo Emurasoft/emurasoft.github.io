@@ -26,12 +26,12 @@ EEID_EDIT_SELECT_ALL (4136)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectAll();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectAll
 ```

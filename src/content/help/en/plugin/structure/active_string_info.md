@@ -2,7 +2,7 @@
 
 Used by [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) message.
 
-```
+```cpp
 typedef struct _ACTIVE_STRING_INFO {
 	UINT cbSize;
 	LPWSTR pBuf;

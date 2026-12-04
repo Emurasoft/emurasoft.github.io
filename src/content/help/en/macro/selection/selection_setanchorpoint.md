@@ -6,14 +6,14 @@ Sets the origin point of the selection.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SetAnchorPoint( nFlags, xPos, yPos
 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SetAnchorPoint nFlags, xPos, yPos
 ```
 

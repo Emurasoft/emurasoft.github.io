@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.FontCategory;
 object.FontCategory = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.FontCategory
 object.FontCategory = n
 ```

@@ -34,12 +34,12 @@ EEID_FILE_SAVE (4099)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4099);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4099
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = shell.FolderExists( strFolder );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = shell.FolderExists( strFolder )
 ```
 
@@ -26,13 +26,13 @@ _strFolder_
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = shell.FolderExists( "C:\\\\Test\\\\folder" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = shell.FolderExists( "C:\\Test\\folder" )
 ```
 

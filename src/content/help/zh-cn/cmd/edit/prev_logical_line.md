@@ -26,12 +26,12 @@ EEID_PREV_LOGICAL_LINE (4269)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4269);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4269
 ```

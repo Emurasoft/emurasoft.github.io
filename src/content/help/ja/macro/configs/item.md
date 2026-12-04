@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 cfg = editor.Configs.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 cfg = editor.Configs.Item( Index )
 ```
 
@@ -26,13 +26,13 @@ _Index_
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "最初の設定の名前: " + editor.Configs.Item(1).Name );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "最初の設定の名前: " & editor.Configs.Item(1).Name
 ```
 

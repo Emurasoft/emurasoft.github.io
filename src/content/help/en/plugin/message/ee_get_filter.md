@@ -3,7 +3,7 @@
 Retrieves the filter strings and settings for the current document. You can send this message explicitly or use
 the [Editor\_GetFilter](../macro/editor_filter) inline function.
 
-```
+```cpp
 EE_GET_FILTER
 wParam = (WPARAM) (FILTER_INFO_EX*) pFilterInfo;
 lParam = (LPARAM)(int)iFilter;

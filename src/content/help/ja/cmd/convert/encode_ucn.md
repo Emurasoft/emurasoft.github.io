@@ -25,12 +25,12 @@ EEID_ENCODE_UCN (4527)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4527);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4527
 ```

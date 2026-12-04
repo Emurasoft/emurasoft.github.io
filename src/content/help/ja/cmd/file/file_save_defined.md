@@ -27,12 +27,12 @@ EEID_FILE_SAVE_DEFINED から ID_FILE_SAVE_DEFINED + 255 (7680 から 7680 + 255
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(7680 + i);  // i は 0 から 255 までの整数
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 7680  + i  ' i は 0 から 255 までの整数
 ```

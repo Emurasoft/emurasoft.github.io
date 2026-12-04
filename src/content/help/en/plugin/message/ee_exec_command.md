@@ -3,7 +3,7 @@
 Executes a specified command. You can send this message explicitly or use
 the [Editor\_ExecCommand](../macro/editor_execcommand) inline function.
 
-```
+```cpp
 EE_EXEC_COMMAND
 wParam = (WPARAM) (UINT) nCmdID;
 lParam = 0;

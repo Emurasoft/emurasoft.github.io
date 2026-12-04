@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nStatus = editor.QueryStatusByID( nID );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nStatus = editor.QueryStatusByID( nID )
 ```
 

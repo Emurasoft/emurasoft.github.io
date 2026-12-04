@@ -6,13 +6,13 @@ CSV文書の正当性を確認してエラーを出力し、オプションに�
 
 ### \[JavaScript\]
 
-```
+```javascript
 nResults = document.ValidateCsv( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nResults = document.ValidateCsv( nFlags )
 ```
 
@@ -49,7 +49,7 @@ _nFlags_
 
 ### \[JavaScript\]
 
-```
+```javascript
 nResults = document.ValidateCsv( eeValidateQuiet );
 if( nResults != 0 ) {
     if( nResults & eeCsvAbort ) {
@@ -78,7 +78,7 @@ else {
 
 ### \[VBScript\]
 
-```
+```vbscript
 nResults = document.ValidateCsv( eeValidateQuiet )
 If nResults <> 0 Then
 If nResults And eeCsvAbort Then

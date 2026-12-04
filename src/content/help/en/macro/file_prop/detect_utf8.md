@@ -8,14 +8,14 @@ Corresponds to the **Detect**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DetectUTF8;
 object.DetectUTF8 = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DetectUTF8
 object.DetectUTF8 = b
 ```

@@ -26,12 +26,12 @@ EEID_FINDBAR_REPLACE_ALL (4582)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4582);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4582
 ```

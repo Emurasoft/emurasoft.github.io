@@ -38,12 +38,12 @@ EEID_FIND_NEXT_UNICODE (4375)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4375);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4375
 ```

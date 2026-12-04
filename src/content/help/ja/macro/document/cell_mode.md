@@ -6,14 +6,14 @@ CSV セル選択モードかどうかを示すフラグを取得、または設�
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = document.CellMode;
 document.CellMode = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = document.CellMode
 document.CellMode = b
 ```
@@ -22,14 +22,14 @@ document.CellMode = b
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.CellMode )  alert( "セル選択モードです" );
 else  alert( "セル選択モードではありません" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.CellMode Then
 alert( "セル選択モードです" )
 Else

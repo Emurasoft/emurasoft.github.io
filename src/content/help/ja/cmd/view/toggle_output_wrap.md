@@ -25,12 +25,12 @@ EEID_TOGGLE_OUTPUT_WRAP (3949)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3949);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3949
 ```

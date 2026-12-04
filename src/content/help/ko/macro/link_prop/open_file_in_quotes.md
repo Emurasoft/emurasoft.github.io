@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.OpenFileInQuotes;
 object.OpenFileInQuotes = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.OpenFileInQuotes
 object.OpenFileInQuotes = b
 ```

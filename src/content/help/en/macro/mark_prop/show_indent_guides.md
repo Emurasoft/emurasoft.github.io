@@ -6,7 +6,7 @@ Corresponds to the Show Indent Guides check box in the Mark tab of Configuration
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowIndentGuides;
 object.ShowIndentGuides
 = b;
@@ -14,7 +14,7 @@ object.ShowIndentGuides
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowIndentGuides
 object.ShowIndentGuides
 = b

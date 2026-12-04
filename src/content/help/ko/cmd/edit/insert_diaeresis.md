@@ -28,12 +28,12 @@ EEID_INSERT_DIAERESIS (4307)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4307);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4307
 ```

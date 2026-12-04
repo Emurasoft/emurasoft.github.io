@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = document.selection.Text;
 document.selection.Text = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = document.selection.Text
 document.selection.Text = str
 ```
@@ -22,7 +22,7 @@ document.selection.Text = str
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = document.selection.Text;
 alert( "The selected text is " + str );
 document.selection.Text = "Hello";
@@ -30,7 +30,7 @@ document.selection.Text = "Hello";
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = document.selection.Text
 alert "The selected text is " & str
 document.selection.Text = "Hello"

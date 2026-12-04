@@ -26,12 +26,12 @@ EEID_CSV_CONVERTER (3891)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3891);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3891
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 popupmenu.Add( strText, id, [ flags ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 popupmenu.Add strText, id, [ flags ]
 ```
 

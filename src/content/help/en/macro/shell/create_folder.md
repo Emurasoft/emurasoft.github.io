@@ -6,13 +6,13 @@ Creates a folder.
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.CreateFolder( strFolder );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.CreateFolder strFolder
 ```
 
@@ -26,13 +26,13 @@ Specifies a folder to create.
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.CreateFolder( "C:\\\\Test" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.CreateFolder "C:\\Test"
 ```
 

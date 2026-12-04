@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 Sleep( nMilliseconds);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Sleep nMilliseconds
 ```
 

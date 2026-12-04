@@ -27,12 +27,12 @@ EEID_CONFIG_POPUP (4220)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4220);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4220
 ```

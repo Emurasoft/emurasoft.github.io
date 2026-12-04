@@ -25,12 +25,12 @@ EEID_SHIFT_NEXT_TAG (4602)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4602);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4602
 ```

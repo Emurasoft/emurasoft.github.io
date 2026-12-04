@@ -26,12 +26,12 @@ EEID_ADJUST_COLUMN_VISIBLE (3901)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3901);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3901
 ```

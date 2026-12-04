@@ -4,7 +4,7 @@ Used by [Editor\_ToolbarOpen 인라인 함수](../macro/editor_toolbaropen)
 ( [EE\_TOOLBAR\_OPEN 메시지](../message/ee_toolbar_open))와 사용자 지정 도구 모음에 관련된
 이벤트에 의해 사용됩니다.
 
-```
+```cpp
 typedef struct _TOOLBAR_INFO {
 	size_t cbSize;
 	HWND hwndRebar;

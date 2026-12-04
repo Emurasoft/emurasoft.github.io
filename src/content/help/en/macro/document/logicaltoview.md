@@ -6,13 +6,13 @@ Converts the logical coordinates of a specified position to the display coordina
 
 ### \[JavaScript\]
 
-```
+```javascript
 point = document.LogicalView( x, y );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 point = document.LogicalView( x, y )
 ```
 
@@ -30,7 +30,7 @@ Specifies the one-based vertical (line) position.
 
 ### \[JavaScript\]
 
-```
+```javascript
 point = document.LogicalToView( 10, 1 );
 x = point.x;
 y = point.y;
@@ -38,7 +38,7 @@ y = point.y;
 
 ### \[VBScript\]
 
-```
+```vbscript
 point = document.LogicalToView( 10, 1 )
 x = point.x
 y = point.y

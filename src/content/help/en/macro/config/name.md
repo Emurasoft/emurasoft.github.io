@@ -6,13 +6,13 @@ Retrieves the name for the current configuration object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.Name;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.Name
 ```
 

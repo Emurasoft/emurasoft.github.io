@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Reset();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Reset
 ```
 

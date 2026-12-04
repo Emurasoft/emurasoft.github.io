@@ -6,13 +6,13 @@ Returns the vertical position of the cursor passed by a supported plug-in.
 
 ### \[JavaScript\]
 
-```
+```javascript
 y = Interface.y;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 y = Interface.y
 ```
 

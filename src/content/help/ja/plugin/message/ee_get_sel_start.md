@@ -2,7 +2,7 @@
 
 選択テキストの開始位置を取得します。このメッセージを直接送るか、または [Editor\_GetSelStart インライン関数](../macro/editor_getselstart) を使うことができます。
 
-```
+```cpp
 EE_GET_SEL_START
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

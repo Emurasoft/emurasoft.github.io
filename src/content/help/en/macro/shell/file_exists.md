@@ -6,13 +6,13 @@ Returns true if a specified file exists; false if it does not.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = shell.FileExists( strFile );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = shell.FileExists( strFile )
 ```
 
@@ -26,13 +26,13 @@ The name of the file whose existance is to be determined.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = shell.FileExists( "C:\\\\Test\\\\file.txt" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = shell.FileExists( "C:\\Test\\file.txt" )
 ```
 

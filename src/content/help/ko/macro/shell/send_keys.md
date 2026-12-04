@@ -9,13 +9,13 @@ Send Keys 메서드는 마우스 활동 또한 에뮬레이트 할 수 있습니
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.SendKeys( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.SendKeys str
 ```
 
@@ -90,7 +90,7 @@ A를 누른 채 SHIFT를 누른 후 (SHIFT 없이) B를 따로 누르면 "+ab"�
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  //
 화면 좌표 (10,20)에서 마우스 왼쪽 버튼을 클릭합니다.
 shell.SendKeys( "{MOVETO, 30 , 40}" );      //
@@ -103,7 +103,7 @@ ALT를 누른 채 F를 누른 후 ALT 없이 0을 누릅니다.
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.SendKeys "{CLICK LEFT, 10 , 20}"      //
 화면 좌표 (10,20)에서 마우스 왼쪽 버튼을 클릭합니다.
 shell.SendKeys "{MOVETO, 30 , 40}"          //

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.RegExp;
 item.RegExp = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.RegExp
 item.RegExp = b
 ```

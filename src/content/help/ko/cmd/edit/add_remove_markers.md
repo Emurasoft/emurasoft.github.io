@@ -26,12 +26,12 @@ EEID_ADD_REMOVE_MARKERS (4591)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4591);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4591
 ```

@@ -26,12 +26,12 @@ EEID_SORT_TEXT_A (4477)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4477);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4477
 ```

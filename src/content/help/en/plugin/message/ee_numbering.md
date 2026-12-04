@@ -2,7 +2,7 @@
 
 Inserts numbering at the cursor position or vertical selection. You can send this message explicitly or use the [Editor\_Numbering inline function](../macro/editor_numbering).
 
-```
+```cpp
 EE_NUMBERING
 wParam = (WPARAM)(NUMBERING_INFO*)pNI;
 lParam = 0;

@@ -2,7 +2,7 @@
 
 Converts the CSV format of the current document. You can send this message explicitly or use the [Editor\_ConvertCsv](../macro/editor_convertcsv) inline function.
 
-```
+```cpp
 EE_CONVERT_CSV
 wParam = (WPARAM)(CONVERT_CSV_INFO*)pInfo;
 lParam = 0;

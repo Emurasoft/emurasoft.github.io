@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 y = Interface.y;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 y = Interface.y
 ```
 

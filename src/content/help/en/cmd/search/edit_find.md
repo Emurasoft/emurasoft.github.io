@@ -28,12 +28,12 @@ EEID_EDIT_FIND (4200)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4200);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4200
 ```

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = document.HideQuotes;
 document.HideQuotes = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = document.HideQuotes
 document.HideQuotes = b
 ```
@@ -22,14 +22,14 @@ document.HideQuotes = b
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.HideQuotes )  alert( "Unquoted/Unescaped View." );
 else  alert( "Not Unquoted/Unescaped View." );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.HideQuotes Then
 alert( "Unquoted/Unescaped View." )
 Else

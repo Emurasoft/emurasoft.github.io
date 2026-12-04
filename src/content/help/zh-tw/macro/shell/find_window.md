@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd = shell.FindWindow( strClass, strCaption );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd = shell.FindWindow( strClass, strCaption )
 ```
 
@@ -30,14 +30,14 @@ _strCaption_
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd = shell.FindWindow( "", "Calculator" );
 wnd.SetForeground();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd = shell.FindWindow( "", "Calculator" )
 wnd.SetForeground
 ```

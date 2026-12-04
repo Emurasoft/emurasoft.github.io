@@ -26,12 +26,12 @@ EEID_SORT_LENGTH_D (3918)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3918);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3918
 ```

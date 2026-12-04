@@ -6,13 +6,13 @@ Returns the [**clipboardData** Object](../clipboarddata/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 clip = clipboardData;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set clip = clipboardData
 ```
 

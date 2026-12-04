@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 ranges = obj.CharacterRanges;
 obj.CharacterRanges = ranges;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 ranges = obj.CharacterRanges
 obj.CharacterRanges = ranges
 ```

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.Name;
 object.Name = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.Name
 object.Name = s
 ```

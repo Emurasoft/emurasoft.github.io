@@ -26,12 +26,12 @@ EEID_SHIFT_BOTTOM_EDGE (4024)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4024);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4024
 ```

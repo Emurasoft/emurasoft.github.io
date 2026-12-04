@@ -2,7 +2,7 @@
 
 用于 [EE\_GET\_UNICODE\_NAME 消息](../message/ee_get_unicode_name)。
 
-```
+```cpp
 typedef struct _UNICODE_NAME_INFO {
 	UINT cbSize;
 	int cchBuf;

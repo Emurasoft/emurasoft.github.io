@@ -25,12 +25,12 @@ EEID_CLOSE_FILTER_BAR (3913)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3913);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3913
 ```

@@ -6,13 +6,13 @@ Searches for multiple strings.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nFound = document.selection.BatchFind( filters, nFlags, nExFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nFound = document.selection.BatchFind( filters, nFlags, nExFlags )
 ```
 

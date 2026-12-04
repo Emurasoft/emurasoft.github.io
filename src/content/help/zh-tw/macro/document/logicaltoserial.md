@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nSerialPos = document.LogicalToSerial( x, y );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nSerialPos = document.LogicalToSerial( x, y )
 ```
 
@@ -30,13 +30,13 @@ _y_
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = document.LogicalToSerial( 5, 1 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = document.LogicalToSerial( 5, 1 )
 ```
 

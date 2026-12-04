@@ -7,14 +7,14 @@ Corresponds to the **Double Line Scroll** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DoubleLineScroll;
 object.DoubleLineScroll = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DoubleLineScroll
 object.DoubleLineScroll = b
 ```

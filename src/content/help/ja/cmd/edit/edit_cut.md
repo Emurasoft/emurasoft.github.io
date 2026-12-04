@@ -25,12 +25,12 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.cut();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Cut
 ```

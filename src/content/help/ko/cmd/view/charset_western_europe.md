@@ -31,12 +31,12 @@ EEID_CHARSET_WESTERN_EUROPE (8718)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8718);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8718
 ```

@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.PromptRename;
 object.PromptRename = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.PromptRename
 object.PromptRename = b
 ```

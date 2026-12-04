@@ -6,14 +6,14 @@ Webブラウザーの表示/非表示を切り替えます。
 
 ### \[JavaScript\]
 
-```
+```javascript
 bVisible = WebBar.Visible;
 WebBar.Visible = bVisible;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bVisible = WebBar.Visible;
 WebBar.Visible = bVisible;
 ```

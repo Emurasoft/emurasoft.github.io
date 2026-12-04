@@ -25,12 +25,12 @@ EEID_SPELL_SCRIPT (4517)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4517);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4517
 ```

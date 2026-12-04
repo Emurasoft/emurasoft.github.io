@@ -13,7 +13,7 @@ DroppedFiles 컬렉션은 프레임 창에 삭제된 파일의 이름 컬렉션�
 
 ### \[JavaScript\]
 
-```
+```javascript
 files = new Enumerator( DroppedFiles );
 for( ; !files.atEnd(); files.moveNext() ){
 alert( files.item() );
@@ -22,7 +22,7 @@ alert( files.item() );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each str In DroppedFiles
 alert str
 Next

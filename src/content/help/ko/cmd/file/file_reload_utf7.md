@@ -28,12 +28,12 @@ EEID_FILE_RELOAD_UTF7 (4259)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4259);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4259
 ```

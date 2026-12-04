@@ -25,12 +25,12 @@ EEID_FINDBAR_NUMBER_RANGE (4014)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4014);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4014
 ```

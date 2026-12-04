@@ -26,12 +26,12 @@ EEID_HTML_TO_TEXT (23283)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23283);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23283
 ```

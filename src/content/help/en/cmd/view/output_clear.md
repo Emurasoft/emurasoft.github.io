@@ -27,12 +27,12 @@ EEID_OUTPUT_CLEAR (4452)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4452);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4452
 ```

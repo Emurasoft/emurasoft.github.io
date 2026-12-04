@@ -28,12 +28,12 @@ EEID_SHOW_PLUGINS_BAR (4285)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4285);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4285
 ```

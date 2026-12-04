@@ -2,7 +2,7 @@
 
 设置一列文本。你能明确地发送这条消息或用 [Editor\_SetColumn](../macro/editor_setcolumn) 内联函数。
 
-```
+```cpp
 EE_SET_COLUMN
 wParam = (WPARAM) 0;
 lParam = (LPARAM) (COLUMN_STRUCT*) pColumnStruct;

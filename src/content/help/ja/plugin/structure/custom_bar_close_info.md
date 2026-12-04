@@ -2,7 +2,7 @@
 
 [EVENT\_CUSTOM\_BAR\_CLOSED イベント](../event/index) で使用します。
 
-```
+```cpp
 typedef struct _CUSTOM_BAR_CLOSE_INFO {
 	UINT nID;
 	int iPos;

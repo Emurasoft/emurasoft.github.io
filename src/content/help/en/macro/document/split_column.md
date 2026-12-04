@@ -6,13 +6,13 @@ Splits columns by a specified separator and put them into right columns or lines
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.SplitColumn( strColumns, strSeparator, nType, strSortType, nFlags, nLimit, strLocale );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimit, strLocale
 ```
 
@@ -108,13 +108,13 @@ The following example splits column 1 by a semicolon, and put them into the line
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.SplitColumn( "1", ";", eeSplitIntoLines );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.SplitColumn "1", ";", eeSplitIntoLines
 ```
 

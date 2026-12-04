@@ -25,12 +25,12 @@ EEID_BOOKMARK_COPY (3853)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3853);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3853
 ```

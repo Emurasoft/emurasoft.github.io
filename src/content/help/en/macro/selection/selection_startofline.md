@@ -6,14 +6,14 @@ Moves the cursor to the start of the line.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.StartOfLine( [ bExtend [, nFlags ] ]
 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.StartOfLine [ bExtend [, nFlags ] ]
 ```
 

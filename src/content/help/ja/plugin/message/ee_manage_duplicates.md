@@ -3,7 +3,7 @@
 重複行を削除またはブックマークします。このメッセージを直接送るか、または
 [Editor\_ManageDuplicates インライン関数](../macro/editor_manageduplicates) を使うことができます。
 
-```
+```cpp
 EE_MANAGE_DUPLICATES
 wParam = 0;
 lParam = (LPARAM) (MANAGE_DUPLICATES_INFO*) pManageDuplicatesInfo;

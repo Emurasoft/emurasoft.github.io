@@ -26,12 +26,12 @@ EEID_FORMAT_DOCUMENT (23244)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23244);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23244
 ```

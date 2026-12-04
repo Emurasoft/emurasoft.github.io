@@ -26,12 +26,12 @@ EEID_INSERT_REGISTERED (4315)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text="®";
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text="®"
 ```

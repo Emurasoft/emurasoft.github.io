@@ -25,12 +25,12 @@ EEID_FOCUS_LEFT_BAR (4425)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4425);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID(4425)
 ```

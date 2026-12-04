@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.SaveAll();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.SaveAll
 ```
 

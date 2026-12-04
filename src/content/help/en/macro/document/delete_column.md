@@ -6,13 +6,13 @@ Deletes specified columns in a CSV mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.DeleteColumn( iColumn, [ iColumn2 ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.DeleteColumn iColumn, [ iColumn2 ]
 ```
 
@@ -32,13 +32,13 @@ The following example deletes columns 3 through 5.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.DeleteColumn( 3, 5 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.DeleteColumn 3, 5
 ```
 

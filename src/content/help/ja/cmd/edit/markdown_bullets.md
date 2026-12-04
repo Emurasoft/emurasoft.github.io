@@ -26,12 +26,12 @@ EEID_MARKDOWN_BULLETS (23266)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23266);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23266
 ```

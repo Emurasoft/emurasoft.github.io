@@ -126,19 +126,19 @@ snippet, the first cursor position is at `$1`, and pressing TAB will forward the
 
 For instance, the following snippet inserts a hyperlink in HTML, and the first cursor position is at `$1`. While the cursor is at `$1`, if the user presses the TAB key, the cursor jumps to `$2`, and then to `$0`.
 
-```
+```html
 <a target="$1" href="$2">$0</a>
 ```
 
 Snippets can include default values. The following snippet inserts a hyperlink with a default value.
 
-```
+```html
 <a target="${1:_blank}" href="${2:url}">$0</a>
 ```
 
 You can include a placeholder within a placeholder. The following snippet inserts a hyperlink tag with the `target` parameter selected. A user can decide to overtype the argument, delete it, or press the TAB key again to proceed to the next placeholder.
 
-```
+```html
 <a ${1: target="${2:_blank}"} href="${3:url}">$0</a>
 ```
 
@@ -147,7 +147,7 @@ You can include a placeholder within a placeholder. The following snippet insert
 If you use the same placeholder index, all the values in these placeholders become the same or mirrored. The following snippet inserts a `for` loop. In this case, the value `i` is the default value for the placeholder `$2`, and placeholders with the same index are used in two other places. While the
 cursor is at `${2:i}`, changing the value of `i` will be mirrored into the other places.
 
-```
+```javascript
 for( ${1:int} ${2:i} = ${3:0}; $2 != ${4:10}; $2++ ){
     $0
 }
@@ -307,7 +307,7 @@ The clipboard contains `# Interface.write( clipboardData.getData("") );`.
 
 The placeholder default values can contain parameters, shell code or a macro. The following snippet inserts a `<p>` tag with the selected text between `<p>` and `</p>` if a selection exists.
 
-```
+```html
 <p>${0:${SelText}}</p>
 ```
 

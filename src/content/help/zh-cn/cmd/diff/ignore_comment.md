@@ -25,12 +25,12 @@ EEID_IGNORE_COMMENT (4503)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4503);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4503
 ```

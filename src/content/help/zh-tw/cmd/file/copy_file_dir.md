@@ -25,12 +25,12 @@ EEID_COPY_FILE_DIR (4327)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.CopyPath();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.CopyPath
 ```

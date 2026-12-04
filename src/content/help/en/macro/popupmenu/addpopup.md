@@ -6,13 +6,13 @@ Adds a new submenu to the end of the menu.
 
 ### \[JavaScript\]
 
-```
+```javascript
 popupmenu.AddPopup( strText, submenu);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 popupmenu.AddPopup strText, submenu
 ```
 

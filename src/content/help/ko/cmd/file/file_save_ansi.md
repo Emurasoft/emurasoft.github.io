@@ -27,12 +27,12 @@ EEID_FILE_SAVE_ANSI (4102)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4102);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4102
 ```

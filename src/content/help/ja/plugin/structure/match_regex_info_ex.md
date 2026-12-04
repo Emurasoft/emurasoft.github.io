@@ -2,7 +2,7 @@
 
 [Editor\_MatchRegex インライン関数](../macro/editor_matchregex) で （ [EE\_MATCH\_REGEX メッセージ](../message/ee_match_regex)） で使用します。
 
-```
+```cpp
 typedef struct _MATCH_REGEX_INFO_EX {
 	size_t cbSize; // sizeof( MATCH_REGEX_INFO_EX )
 	UINT64 nFlags;

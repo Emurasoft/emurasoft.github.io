@@ -25,12 +25,12 @@ EEID_WINDOW_SCROLL_LEFT (4474)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4474);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4474
 ```

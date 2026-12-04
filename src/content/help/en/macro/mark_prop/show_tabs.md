@@ -6,14 +6,14 @@ Corresponds to the **Show Tabs** check box in the [**Marks** page](../../dlg/pro
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowTabs;
 object.ShowTabs = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowTabs
 object.ShowTabs = b
 ```

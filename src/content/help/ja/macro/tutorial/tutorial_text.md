@@ -6,14 +6,14 @@
 
 ## \[JavaScript\]
 
-```
+```javascript
 str = document.selection.Text;
 alert( str );
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 str = document.selection.Text
 alert str
 ```

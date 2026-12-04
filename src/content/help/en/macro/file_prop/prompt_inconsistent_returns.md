@@ -8,14 +8,14 @@ Corresponds to the **Prompt**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.PromptInconsistentReturns;
 object.PromptInconsistentReturns = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.PromptInconsistentReturns
 object.PromptInconsistentReturns = b
 ```

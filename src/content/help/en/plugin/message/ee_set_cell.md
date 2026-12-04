@@ -3,7 +3,7 @@
 Sets the text on the specified cell. You can send this message explicitly or use the
 [Editor\_SetCell](../macro/editor_setcell) inline function.
 
-```
+```cpp
 EE_SET_CELL
 wParam = (WPARAM) (GET_CELL_INFO*) pGetCellInfo;
 lParam = (LPARAM) (LPWSTR) szString;

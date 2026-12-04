@@ -4,7 +4,7 @@ Retrieves a page size. You can send this message explicitly or use the
 [Editor\_GetPageSize](../macro/editor_getpagesize)
 inline function.
 
-```
+```cpp
 EE_GET_PAGE_SIZE
 wParam = 0;
 lParam = (LPARAM) (SIZE_PTR*) psizePage;

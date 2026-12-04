@@ -33,12 +33,12 @@ EEID_FILE_SAVE_EUC (4104)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4104);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4104
 ```

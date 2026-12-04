@@ -7,14 +7,14 @@ Corresponds to the **Normal Line Margin** text box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.MarginNormal;
 object.MarginNormal = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.MarginNormal
 object.MarginNormal = b
 ```

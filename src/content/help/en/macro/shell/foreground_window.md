@@ -6,13 +6,13 @@ Retrieves the current foreground window.
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd = shell.ForegroundWindow;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd = shell.ForegroundWindow
 ```
 
@@ -20,7 +20,7 @@ wnd = shell.ForegroundWindow
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd = shell.ForegroundWindow;
 str = wnd.Caption;
 alert( str );
@@ -28,7 +28,7 @@ alert( str );
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd = shell.ForegroundWindow
 str = wnd.Caption
 alert str

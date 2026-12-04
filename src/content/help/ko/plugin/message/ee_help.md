@@ -3,7 +3,7 @@
 도움말의 지정된 페이지를 표시합니다. 이 메시지를 명시적으로 또는
 [Editor\_Help](../macro/editor_help) 인라인 함수를 사용하여 보낼 수 있습니다.
 
-```
+```cpp
 EE_HELP
 wParam = 0
 (LPCTSTR)lParam = szPageURL

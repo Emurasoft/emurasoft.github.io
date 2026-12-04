@@ -25,12 +25,12 @@ EEID_COMPARE_GENERATE_REPORT (3996)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3996);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3996
 ```

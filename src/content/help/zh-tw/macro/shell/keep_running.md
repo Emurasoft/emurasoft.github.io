@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = shell.KeepRunning;
 shell.KeepRunning = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = shell.KeepRunning
 shell.KeepRunning = b
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = object.PrintList;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list = object.PrintList
 ```
 

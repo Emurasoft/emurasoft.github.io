@@ -2,7 +2,7 @@
 
 1ページのサイズを取得します。このメッセージを直接送るか、または [Editor\_GetPageSize インライン関数](../macro/editor_getpagesize) を使うことができます。
 
-```
+```cpp
 EE_GET_PAGE_SIZE
 wParam = 0;
 lParam = (LPARAM) (SIZE_PTR*) psizePage;

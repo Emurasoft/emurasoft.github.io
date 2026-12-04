@@ -26,12 +26,12 @@ EEID_ADD_COLUMN (3888)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3888);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3888
 ```

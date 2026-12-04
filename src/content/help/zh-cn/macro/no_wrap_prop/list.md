@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = object.List;
 object.List = list;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list = object.List
 object.List = list
 ```

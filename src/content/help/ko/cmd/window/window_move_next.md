@@ -27,12 +27,12 @@ EEID_MOVE_NEXT (4382)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4382);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4382
 ```

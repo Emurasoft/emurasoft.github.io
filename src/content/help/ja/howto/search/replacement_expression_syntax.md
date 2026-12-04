@@ -47,7 +47,7 @@
 
 #### \[JavaScript\]
 
-```
+```javascript
 str = cell( iColumn [, yLine [, flags ] ] );
 ```
 

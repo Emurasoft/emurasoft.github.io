@@ -6,14 +6,14 @@ Corresponds to the **Show hover tooltip** check box in the [**Language Server** 
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowTooltip;
 object.ShowTooltip = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowTooltip
 object.ShowTooltip = b
 ```

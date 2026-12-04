@@ -7,14 +7,14 @@ Corresponds to the **Save to Backup Folder if Recycle Bin not Available** check 
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.SaveToFolderIfRecycleFailed;
 object.SaveToFolderIfRecycleFailed = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.SaveToFolderIfRecycleFailed
 object.SaveToFolderIfRecycleFailed = b
 ```

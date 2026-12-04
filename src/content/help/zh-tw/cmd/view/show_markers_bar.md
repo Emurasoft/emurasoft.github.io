@@ -25,12 +25,12 @@ EEID_SHOW_MARKERS_BAR (4561)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4561);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4561
 ```

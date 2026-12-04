@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.NamedEntity;
 object.NamedEntity = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.NamedEntity
 object.NamedEntity = b
 ```

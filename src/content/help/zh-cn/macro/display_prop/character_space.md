@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.CharacterSpace;
 object.CharacterSpace = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.CharacterSpace
 object.CharacterSpace = n
 ```

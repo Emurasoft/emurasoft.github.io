@@ -25,12 +25,12 @@ EEID_HEADER_ZERO_BASE (3988)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3988);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3988
 ```

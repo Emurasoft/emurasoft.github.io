@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_SHORTCUT (9048)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9048);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9048
 ```

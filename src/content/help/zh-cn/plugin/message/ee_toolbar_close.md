@@ -2,7 +2,7 @@
 
 关闭一个自定义工具栏。你能明确地发送该消息或用 [Editor\_ToolbarClose](../macro/editor_toolbarclose) 内联函数。
 
-```
+```cpp
 EE_TOOLBAR_CLOSE
 (UINT)wParam = nToolbarID
 ```

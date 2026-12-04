@@ -2,7 +2,7 @@
 
 對 CSV 文檔執行自動填滿或快速填入操作。你可以明確地發送該消息或用 [Editor\_AutoFill](../macro/editor_autofill) 內嵌函式。
 
-```
+```cpp
 EE_AUTOFILL
 wParam = 0;
 lParam = (LPARAM) (AUTOFILL_INFO*) pInfo;

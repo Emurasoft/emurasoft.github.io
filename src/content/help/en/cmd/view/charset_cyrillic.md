@@ -31,12 +31,12 @@ EEID_CHARSET_CYRILLIC (8710)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8710);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8710
 ```

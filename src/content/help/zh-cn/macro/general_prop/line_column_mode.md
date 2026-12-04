@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n Mode = object.LineColumnMode;
 object.LineColumnMode = nMode;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nMode = object.LineColumnMode
 object.LineColumnMode = nMode
 ```

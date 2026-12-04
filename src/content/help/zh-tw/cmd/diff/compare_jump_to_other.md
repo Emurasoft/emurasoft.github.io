@@ -25,12 +25,12 @@ EEID_COMPARE_JUMP_TO_OTHER (4048)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4048);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4048
 ```

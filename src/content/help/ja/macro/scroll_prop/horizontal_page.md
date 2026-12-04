@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.HorizontalPage;
 object.HorizontalPage = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.HorizontalPage
 object.HorizontalPage = b
 ```

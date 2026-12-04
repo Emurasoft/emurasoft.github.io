@@ -25,12 +25,12 @@ EEID_READ_ONLY_HEADINGS (3900)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3900);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3900
 ```

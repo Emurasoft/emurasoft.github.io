@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 height = wnd.Height;
 wnd.Height = height;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 height = wnd.Height
 wnd.Height = height
 ```

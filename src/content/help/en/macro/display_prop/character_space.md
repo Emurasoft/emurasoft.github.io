@@ -8,14 +8,14 @@ Corresponds to the **Character**
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.CharacterSpace;
 object.CharacterSpace = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.CharacterSpace
 object.CharacterSpace = n
 ```

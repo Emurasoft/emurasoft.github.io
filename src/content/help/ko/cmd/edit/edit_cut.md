@@ -28,12 +28,12 @@ EEID_EDIT_CUT (4126)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.cut();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Cut
 ```

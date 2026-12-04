@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bGreater = document.selection.IsActiveEndGreater;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bGreater = document.selection.IsActiveEndGreater
 ```
 

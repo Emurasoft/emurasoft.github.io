@@ -8,7 +8,7 @@
 [EE\_INSERT\_FILEA](../message/ee_insert_filea),
 [EE\_INSERT\_FILEW](../message/ee_insert_filew) メッセージ) で使用します。
 
-```
+```cpp
 typedef struct _LOAD_FILE_INFO_EX {
 	size_t cbSize;
 	UINT nCP;

@@ -26,12 +26,12 @@ EEID_AUTO_ADD_SEPARATORS (3885)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3885);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3885
 ```

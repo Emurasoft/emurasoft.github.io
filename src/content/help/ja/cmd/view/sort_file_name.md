@@ -25,12 +25,12 @@ EEID_SORT_FILE_NAME (4398)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4398);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4398
 ```

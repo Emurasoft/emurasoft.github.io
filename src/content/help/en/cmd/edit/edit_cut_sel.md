@@ -28,12 +28,12 @@ EEID_EDIT_CUT_SEL (4444)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4444);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4444
 ```

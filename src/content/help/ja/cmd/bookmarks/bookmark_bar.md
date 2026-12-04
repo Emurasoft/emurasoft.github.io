@@ -25,12 +25,12 @@ EEID_BOOKMARK_BAR (23285)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23285);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23285
 ```

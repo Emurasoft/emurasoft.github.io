@@ -25,12 +25,12 @@ EEID_SPELL_TAGS (4518)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4518);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4518
 ```

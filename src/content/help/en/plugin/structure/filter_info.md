@@ -3,7 +3,7 @@
 Used by [EE\_FILTER](../message/ee_filter) message. This structure is
 obsolete. New plug-ins should use the [FILTER\_INFO\_EX](filter_info_ex) structure instead.
 
-```
+```cpp
 typedef struct _FILTER_INFO {
 	UINT cbSize;
 	UINT flags;

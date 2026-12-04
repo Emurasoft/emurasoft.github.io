@@ -6,13 +6,13 @@ Retrieves the Unicode name of the specified character or string.
 
 ### \[JavaScript\]
 
-```
+```javascript
 strName = editor.GetUnicodeName( strChar );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strName = editor.GetUnicodeName( strChar )
 ```
 

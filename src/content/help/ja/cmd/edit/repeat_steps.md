@@ -25,12 +25,12 @@ EEID_REPEAT_STEPS (4075)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4075);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4075
 ```

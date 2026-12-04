@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.MarginQuote;
 object.MarginQuote = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.MarginQuote
 object.MarginQuote = b
 ```

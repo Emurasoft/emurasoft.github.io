@@ -25,12 +25,12 @@ EEID_IGNORE_CASES (4501)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4501);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4501
 ```

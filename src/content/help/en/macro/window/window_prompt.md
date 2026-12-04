@@ -6,13 +6,13 @@ Displays a dialog box to enter a string.
 
 ### \[JavaScript\]
 
-```
+```javascript
 strAnswer = prompt( strMessage, strDefault, flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strAnswer = prompt( strMessage, strDefault, flags )
 ```
 

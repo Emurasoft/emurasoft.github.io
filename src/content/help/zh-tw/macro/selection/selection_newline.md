@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.NewLine( [ nCount ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.NewLine [ nCount ]
 ```
 

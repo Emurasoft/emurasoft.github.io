@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Cut();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Cut
 ```
 

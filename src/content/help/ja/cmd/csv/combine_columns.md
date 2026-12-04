@@ -25,12 +25,12 @@ EEID_COMBINE_COLUMNS (4047)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4047);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4047
 ```

@@ -25,12 +25,12 @@ EEID_MARKDOWN_CODEBLOCK (23264)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23264);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23264
 ```

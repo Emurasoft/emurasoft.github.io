@@ -2,7 +2,7 @@
 
 [Editor\_FindRegex インライン関数](../macro/editor_findregex) ( [EE\_FIND\_REGEX メッセージ](../message/ee_find_regex)) で使用します。
 
-```
+```cpp
 typedef struct _FIND_REGEX_INFO_EX {
 	size_t cbSize; // sizeof( FIND_REGEX_INFO_EX )
 	UINT64 nFlags;

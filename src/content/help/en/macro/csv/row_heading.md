@@ -6,14 +6,14 @@ Corresponds to the **Row headings** text box in the [**CSV** page](../../dlg/cus
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.RowHeading;
 object.RowHeading = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.RowHeading
 object.RowHeading = n
 ```

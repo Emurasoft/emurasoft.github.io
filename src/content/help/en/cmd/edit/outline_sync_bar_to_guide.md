@@ -28,12 +28,12 @@ EEID_OUTLINE_SYNC_BAR_TO_GUIDE (3879)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3879);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3879
 ```

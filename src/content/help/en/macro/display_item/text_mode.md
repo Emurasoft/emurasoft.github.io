@@ -6,14 +6,14 @@ Specifies the text color mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nMode = item.TextMode;
 item.TextMode = nMode;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nMode = item.TextMode
 item.TextMode = nMode
 ```

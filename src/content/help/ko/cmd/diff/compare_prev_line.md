@@ -25,12 +25,12 @@ EEID_COMPARE_PREV_LINE (4556)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4556);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4556
 ```

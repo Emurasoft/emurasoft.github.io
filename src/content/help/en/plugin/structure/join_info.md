@@ -2,7 +2,7 @@
 
 Used by [EE\_JOIN](../message/ee_join) message.
 
-```
+```cpp
 typedef struct _JOIN_INFO {
 	UINT cbSize;
 	UINT flags;

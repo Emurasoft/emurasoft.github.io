@@ -7,14 +7,14 @@ Corresponds to the **Backup Folder** text box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.Folder;
 object.Folder = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.Folder
 object.Folder = s
 ```

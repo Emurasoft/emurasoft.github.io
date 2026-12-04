@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd = shell.windows.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd = shell.windows.Item( Index )
 ```
 
@@ -26,13 +26,13 @@ _Index_
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "最初のウィンドウの名前: " + shell.windows.Item(1).Caption );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "最初のウィンドウの名前: " & shell.windows.Item(1).Caption
 ```
 

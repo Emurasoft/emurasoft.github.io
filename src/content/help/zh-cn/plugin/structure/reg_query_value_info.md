@@ -2,7 +2,7 @@
 
 用于 [EE\_REG\_QUERY\_VALUE 消息](../message/ee_reg_query_value) 中。
 
-```
+```cpp
 typedef struct _REG_QUERY_VALUE_INFO {
 	size_t cbSize;
 	DWORD dwKey;

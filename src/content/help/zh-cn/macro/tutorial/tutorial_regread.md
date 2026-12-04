@@ -8,7 +8,7 @@
 
 ### \[JavaScript (JScript)\]
 
-```
+```javascript
 WshShell = new ActiveXObject( "WScript.Shell" );
 str = WshShell.RegRead( "HKCU\\\Software\\\EmSoft\\\EmEditor v3\\\Common\\\MacroFile");
 alert( str );
@@ -16,7 +16,7 @@ alert( str );
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set WshShell = CreateObject( "WScript.Shell" )
 str = WshShell.RegRead( "HKCU\\Software\\EmSoft\\EmEditor v3\\Common\\MacroFile" )
 alert str

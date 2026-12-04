@@ -7,13 +7,13 @@ depending on the EmEditor settings.
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.WriteProfileString( nKey, strConfig, strEntry, strData [ , nType ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 ```
 
@@ -60,7 +60,7 @@ This example explains how to write a 64-bit integer value.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nLow = 0x02000183;
 nHigh = 0x00000004;
 s64 = "0x" + nHigh.toString(16) + ("00000000" + nLow.toString(16)).slice(-8);

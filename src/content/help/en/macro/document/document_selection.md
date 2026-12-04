@@ -6,13 +6,13 @@ Retrieves the [Selection Object](../selection/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 sel = document.selection;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set sel = document.selection
 ```
 

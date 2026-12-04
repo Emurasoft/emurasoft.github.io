@@ -6,13 +6,13 @@ CSV 文書の上下隣の重複したセルを結合します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale )
 ```
 

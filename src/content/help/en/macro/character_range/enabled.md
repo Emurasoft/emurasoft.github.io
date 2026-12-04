@@ -6,14 +6,14 @@ Specifies the flag indicating whether the object is enabled.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.Enabled;
 item.Enabled = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.Enabled
 item.Enabled = b
 ```

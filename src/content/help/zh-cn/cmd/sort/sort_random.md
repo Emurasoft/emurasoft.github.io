@@ -25,12 +25,12 @@ EEID_SORT_RANDOM (4003)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4003);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4003
 ```

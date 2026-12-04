@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowOnlyActive;
 object.ShowOnlyActive = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowOnlyActive
 object.ShowOnlyActive = b
 ```

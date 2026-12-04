@@ -28,12 +28,12 @@ EEID_LEFT (4157)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.CharLeft(false,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.CharLeft false,1
 ```

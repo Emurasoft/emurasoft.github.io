@@ -4,7 +4,7 @@
 [Editor\_SetSelLength](../macro/editor_setsellength) 인라인 함수를 사용할 수
 있습니다.
 
-```
+```cpp
 EE_SET_SEL_LENGTH
 wParam = (WPARAM) (UINT) nLen;
 lParam = 0;

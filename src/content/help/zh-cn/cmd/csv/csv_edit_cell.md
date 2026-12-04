@@ -25,12 +25,12 @@ EEID_CSV_EDIT_CELL (3960)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3960);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3960
 ```

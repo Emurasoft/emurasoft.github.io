@@ -29,12 +29,12 @@ EEID_MRU_FONT1 から ID_MRU_FONT1 + 63 まで (4736 から 4736 + 63 まで)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4736 + i); // i は 0 から 63 までの整数
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4736 + i   ' i は 0 から 63 までの整数
 ```

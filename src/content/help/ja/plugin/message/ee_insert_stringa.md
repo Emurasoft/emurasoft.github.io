@@ -3,7 +3,7 @@
 カーソル位置にANSI文字列を挿入します。このメッセージを直接送るか、または
 [Editor\_InsertStringA インライン関数](../macro/editor_insertstringa)、 [Editor\_InsertA インライン関数](../macro/editor_inserta)、または [Editor\_OverwriteA インライン関数](../macro/editor_overwritea) を使うことができます。
 
-```
+```cpp
 EE_INSERT_STRINGA
 wParam = nInsertType;
 lParam = (LPARAM) (LPCSTR) szString;

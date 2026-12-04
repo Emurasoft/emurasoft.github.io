@@ -26,12 +26,12 @@ EEID_DECODE_PERCENT_UTF8 (3856)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3856);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3856
 ```

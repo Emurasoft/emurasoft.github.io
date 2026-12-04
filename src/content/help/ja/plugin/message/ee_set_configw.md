@@ -3,7 +3,7 @@
 選択されている設定の名前をUnicode文字列で取得します。このメッセージを直接送るか、または
 [Editor\_SetConfigW インライン関数](../macro/editor_setconfigw) を使うことができます。
 
-```
+```cpp
 EE_SET_CONFIGW
 wParam = MAKEWPARAM(0, (iDoc)+1);
 lParam = (LPARAM) (LPCWSTR) szConfigName;

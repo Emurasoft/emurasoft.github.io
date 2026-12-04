@@ -3,7 +3,7 @@
 Executes a specified plug-in. You can send this message explicitly or use
 the [Editor\_ExecPlugin](../macro/editor_execplugin) inline function.
 
-```
+```cpp
 EE_EXEC_PLUGIN
 wParam = (WPARAM) (EXEC_PLUGIN_INFO*) pPluginInfo;
 lParam = 0;

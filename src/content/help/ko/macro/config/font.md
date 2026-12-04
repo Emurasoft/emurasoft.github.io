@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Font;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 obj = object.Font
 ```
 

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 close();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 close
 ```
 

@@ -26,12 +26,12 @@ EEID_SHIFT_BOTTOM (4185)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.EndOfDocument(true);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.EndOfDocument true
 ```

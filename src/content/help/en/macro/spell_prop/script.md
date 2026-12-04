@@ -6,14 +6,14 @@ Corresponds to the **Script** check box in the [**Spelling** page](../../dlg/pro
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Script;
 object.Script = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Script
 object.Script = b
 ```

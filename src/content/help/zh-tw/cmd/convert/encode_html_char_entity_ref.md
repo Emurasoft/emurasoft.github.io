@@ -26,12 +26,12 @@ EEID_ENCODE_HTML_CHAR_ENTITY_REF (4563)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4563);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4563
 ```

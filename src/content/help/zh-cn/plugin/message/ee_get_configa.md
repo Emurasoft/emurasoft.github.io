@@ -3,7 +3,7 @@
 检索所选取的配置名称为 ANSI 字符串。你能明确地发送该消息或用
 [Editor\_GetConfigA](../macro/editor_getconfiga) 内联函数。
 
-```
+```cpp
 EE_GET_CONFIGA
 wParam = 0;
 lParam = (LPARAM) (LPSTR) szConfigName;

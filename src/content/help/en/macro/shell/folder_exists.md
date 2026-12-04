@@ -6,13 +6,13 @@ Returns true if a specified folder exists; false if it does not.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = shell.FolderExists( strFolder );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = shell.FolderExists( strFolder )
 ```
 
@@ -26,13 +26,13 @@ The name of the folder whose existance is to be determined.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = shell.FolderExists( "C:\\\\Test\\\\folder" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = shell.FolderExists( "C:\\Test\\folder" )
 ```
 

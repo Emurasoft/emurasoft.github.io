@@ -26,12 +26,12 @@ EEID_EDIT_CUT_LINE (4193)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4193);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4193
 ```

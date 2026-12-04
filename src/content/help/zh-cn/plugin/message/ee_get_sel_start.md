@@ -4,7 +4,7 @@
 [Editor\_GetSelStart](../macro/editor_getselstart)
 内联函数。
 
-```
+```cpp
 EE_GET_SEL_START
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

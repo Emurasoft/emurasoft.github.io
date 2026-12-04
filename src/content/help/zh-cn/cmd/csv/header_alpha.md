@@ -25,12 +25,12 @@ EEID_HEADER_ALPHA (3987)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3987);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3987
 ```

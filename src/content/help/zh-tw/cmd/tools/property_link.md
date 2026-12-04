@@ -25,12 +25,12 @@ EEID_PROPERTY_LINK (8973)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8973);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8973
 ```

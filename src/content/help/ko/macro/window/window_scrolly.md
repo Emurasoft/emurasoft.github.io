@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 yPos =scrollY;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 yPos =scrollY
 ```
 

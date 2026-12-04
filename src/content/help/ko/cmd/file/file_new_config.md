@@ -28,13 +28,13 @@ EEID_FILE_NEW_CONFIG 부터 ID_FILE_NEW_CONFIG 까지 + 255 (7168 부터
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(7168 + i);  // i is an integer from 0
 through 255
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 7168 + i  ' i is an integer from 0 through 255
 ```

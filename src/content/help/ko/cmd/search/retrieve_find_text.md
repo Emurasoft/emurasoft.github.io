@@ -28,12 +28,12 @@ EEID_RETRIEVE_FIND_TEXT (4325)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4325);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4325
 ```

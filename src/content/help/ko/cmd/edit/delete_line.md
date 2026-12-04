@@ -25,14 +25,14 @@ EEID_DELETE_LINE (4190)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectLine();
 document.selection.Delete(1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectLine
 document.selection.Delete 1
 ```

@@ -26,12 +26,12 @@ EEID_SELECT_COLUMN_WITH_HEADINGS (3931)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3931);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3931
 ```

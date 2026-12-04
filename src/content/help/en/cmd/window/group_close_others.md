@@ -26,12 +26,12 @@ EEID_GROUP_CLOSE_OTHERS (4388)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4388);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4388
 ```

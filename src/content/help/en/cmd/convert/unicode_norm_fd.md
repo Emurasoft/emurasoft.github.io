@@ -25,12 +25,12 @@ EEID_UNICODE_NORM_FD (4054)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4054);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4054
 ```

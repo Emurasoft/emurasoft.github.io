@@ -25,12 +25,12 @@ EEID_FINDBAR_INCREMENTAL (4571)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4571);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4571
 ```

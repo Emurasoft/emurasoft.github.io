@@ -2,7 +2,7 @@
 
 Used by [**EE\_INFO\_EX** message](../message/ee_info_ex).
 
-```
+```cpp
 typedef struct _INFO_EX_DATA {
 	UINT cbSize;
 	UINT nCmd;

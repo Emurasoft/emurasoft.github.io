@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 c = item.TreatAs;
 item.TreatAs = c;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 c = item.TreatAs
 item.TreatAs = c
 ```

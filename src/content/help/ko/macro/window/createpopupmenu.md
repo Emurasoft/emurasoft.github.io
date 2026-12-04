@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 popupmenu =CreatePopupMenu();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set popupmenu =CreatePopupMenu
 ```
 

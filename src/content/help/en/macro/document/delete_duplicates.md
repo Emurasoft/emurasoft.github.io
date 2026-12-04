@@ -6,13 +6,13 @@ Deletes duplicate lines, or sets bookmarks on duplicate lines.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCount = document.DeleteDuplicates( [ strColumns, [ flags ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCount = document.DeleteDuplicates( [ strColumns, [ flags ] ] )
 ```
 

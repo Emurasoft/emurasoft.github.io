@@ -25,12 +25,12 @@ EEID_GROUP_CLOSE_ALL (4387)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4387);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4387
 ```

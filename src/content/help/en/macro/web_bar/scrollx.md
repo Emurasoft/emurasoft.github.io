@@ -6,13 +6,13 @@ Returns the horizontal position of the scroll bar.
 
 ### \[JavaScript\]
 
-```
+```javascript
 xPos = WebBar.scrollX;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 xPos = WebBar.scrollX
 ```
 

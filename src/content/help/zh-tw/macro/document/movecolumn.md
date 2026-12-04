@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.MoveColumn( iColumn, iColumn2, iColumnTo [ , nFlags ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.MoveColumn iColumn, iColumn2, iColumnTo [ , nFlags ]
 ```
 
@@ -45,13 +45,13 @@ _nFlags_
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.MoveColumn( 3, 3, 1 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.MoveColumn 3, 3, 1
 ```
 

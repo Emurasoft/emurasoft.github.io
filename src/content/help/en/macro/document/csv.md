@@ -6,13 +6,13 @@ Retrieves the [**Csv** Object](../csv/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 mycsv = document.Csv;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set mycsv = document.Csv
 ```
 

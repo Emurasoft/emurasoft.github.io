@@ -25,12 +25,12 @@ EEID_BOOKMARK_GROUP_INVERT (4595)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4595);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4595
 ```

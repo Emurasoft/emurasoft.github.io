@@ -6,13 +6,13 @@ Retrieves only the file name of the currently running macro file.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = ScriptName;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = ScriptName
 ```
 

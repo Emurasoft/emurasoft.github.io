@@ -27,12 +27,12 @@ EEID_FILTERBAR_EXTRACT_MATCHES (4084)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4084);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4084
 ```

@@ -25,12 +25,12 @@ EEID_BOOKMARK_RESET (4354)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.ClearBookmark();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.ClearBookmark
 ```

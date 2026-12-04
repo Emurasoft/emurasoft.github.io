@@ -6,7 +6,7 @@
 [Editor\_LogicalToSerial](../macro/editor_logicaltoserial) 인라인 함수를
 사용할 수 있습니다.
 
-```
+```cpp
 EE_LOGICAL_TO_SERIAL
 wParam = 0;
 lParam = (LPARAM) (POINT_PTR*) pptLogical

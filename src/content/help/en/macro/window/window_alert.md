@@ -6,13 +6,13 @@ Displays a message in a simple dialog box with the OK button.
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( strMessage, strMessage2 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert strMessage, strMessage2
 ```
 

@@ -25,12 +25,12 @@ EEID_EXTRACT_FREQUENT (4041)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4041);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4041
 ```

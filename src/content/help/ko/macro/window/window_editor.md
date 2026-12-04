@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 app =editor;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set app =editor
 ```
 

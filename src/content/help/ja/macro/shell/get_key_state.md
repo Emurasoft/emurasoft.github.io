@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nStatus = shell.GetKeyState( nVirtKey );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nStatus = shell.GetKeyState( nVirtKey )
 ```
 
@@ -26,7 +26,7 @@ _nVirtKey_
 
 ### \[JavaScript\]
 
-```
+```javascript
 nStatus = shell.GetKeyState( 0x11 );  // CTRL key
 if( nStatus < 0 ) {
    alert( "the CTRL key is pressed" );
@@ -35,7 +35,7 @@ if( nStatus < 0 ) {
 
 ### \[VBScript\]
 
-```
+```vbscript
 nStatus = shell.GetKeyState( &H11 )  // CTRL key
 If nStatus < 0 Then
    alert "the CTRL key is pressed"

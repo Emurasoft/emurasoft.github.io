@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.SendKeys( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.SendKeys str
 ```
 
@@ -112,7 +112,7 @@ y: Y 屏幕坐标值
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  // 在屏幕坐标 (10,20) 处点击鼠标左键。
 shell.SendKeys( "{MOVETO, 30 , 40}" );      // 把鼠标移到屏幕坐标 (30,40) 处。
 shell.SendKeys( "abc~" );                   // 输入 "abc" 并按 Enter。
@@ -124,7 +124,7 @@ shell.SendKeys( "{VK65 DOWN}" );            // 按下 A 键，并按
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.SendKeys "{CLICK LEFT, 10 , 20}"      // 在屏幕坐标 (10,20) 处点击鼠标左键。
 shell.SendKeys "{MOVETO, 30 , 40}"          // 把鼠标移到屏幕坐标 (30,40) 处。
 shell.SendKeys "abc~"                       // 输入 "abc" 并按 Enter。

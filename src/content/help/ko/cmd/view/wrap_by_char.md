@@ -31,12 +31,12 @@ EEID_WRAP_BY_CHAR (4209)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4209);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4209
 ```

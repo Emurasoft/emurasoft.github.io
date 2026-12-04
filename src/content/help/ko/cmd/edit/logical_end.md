@@ -25,12 +25,12 @@ EEID_LOGICAL_END (4167)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.EndOfLine(false,eeLineLogical);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.EndOfLine false,eeLineLogical
 ```

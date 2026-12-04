@@ -6,14 +6,14 @@ CSV セル選択モードで、一時的に引用符を非表示にするかど�
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = document.HideQuotes;
 document.HideQuotes = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = document.HideQuotes
 document.HideQuotes = b
 ```
@@ -22,14 +22,14 @@ document.HideQuotes = b
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.HideQuotes )  alert( "一時的に引用符を非表示しています" );
 else  alert( "一時的に引用符を非表示していません" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.HideQuotes Then
 alert( "一時的に引用符を非表示しています" )
 Else

@@ -3,7 +3,7 @@
 關閉自訂分欄。您能明確地發送該消息或用
 [Editor\_CustomBarClose](../macro/editor_custombarclose) 內嵌函式。
 
-```
+```cpp
 EE_CUSTOM_BAR_CLOSE
 wParam = nCustomBarID;
 lParam = 0;

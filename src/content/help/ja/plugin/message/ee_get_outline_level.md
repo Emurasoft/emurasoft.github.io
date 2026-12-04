@@ -3,7 +3,7 @@
 指定する論理行のアウトラインのレベルを取得します。このメッセージを直接送るか、または
 [Editor\_GetOutlineLevel インライン関数](../macro/editor_getoutlinelevel) を使うことができます。
 
-```
+```cpp
 EE_GET_OUTLINE_LEVEL
 wParam = (WPARAM) (INT_PTR) nLogicalLine;
 lParam = 0;

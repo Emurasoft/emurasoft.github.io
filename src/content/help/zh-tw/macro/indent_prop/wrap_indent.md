@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.WrapIndent;
 object.WrapIndent = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.WrapIndent
 object.WrapIndent = b
 ```

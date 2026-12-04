@@ -25,12 +25,12 @@ EEID_CAPITALIZE (4381)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.ChangeCase(eeCaseCapitalize);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.ChangeCase eeCaseCapitalize
 ```

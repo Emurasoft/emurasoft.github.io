@@ -25,12 +25,12 @@ EEID_COMPARE_BOOKMARK (4593)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4593);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4593
 ```

@@ -26,12 +26,12 @@ From EEID_INSERT_SNIPPET1 through EEID_INSERT_SNIPPET1 + 1023 (from 30208 throug
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(30208 + i); // i is an integer from 0 through 1023
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 30208 + i   ' i is an integer from 0 through 1023
 ```

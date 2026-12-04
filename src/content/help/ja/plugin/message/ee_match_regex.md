@@ -2,7 +2,7 @@
 
 正規表現で指定する文字列が一致するかどうかを調べます。このメッセージを直接送るか、または [Editor\_MatchRegex インライン関数](../macro/editor_matchregex) を使うことができます。
 
-```
+```cpp
 EE_MATCH_REGEX
 wParam = 0;
 lParam = (LPARAM) (MATCH_REGEX_INFO_EX*) pMatchRegexInfo;

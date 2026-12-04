@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.InsertDate( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.InsertDate [ nFlags ]
 ```
 

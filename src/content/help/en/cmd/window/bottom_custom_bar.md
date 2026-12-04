@@ -26,12 +26,12 @@ EEID_FOCUS_BOTTOM_BAR (4428)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4428);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4428
 ```

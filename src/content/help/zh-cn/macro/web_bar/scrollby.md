@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 WebBar.scrollBy( dx, dy );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 WebBar.scrollBy dx, dy
 ```
 

@@ -13,7 +13,7 @@ Documents collection provides a collection of document objects in a frame window
 
 ### \[JavaScript\]
 
-```
+```javascript
 docs = new Enumerator( editor.Documents );
 for( ; !docs.atEnd(); docs.moveNext() ){
 doc = docs.item();
@@ -23,7 +23,7 @@ alert( doc.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each doc In editor.Documents
 alert doc.FullName
 Next

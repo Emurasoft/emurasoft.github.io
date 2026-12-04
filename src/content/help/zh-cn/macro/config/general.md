@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.General;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.General
 ```
 

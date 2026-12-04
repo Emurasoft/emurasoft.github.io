@@ -7,13 +7,13 @@ directory, and the name of a file to open.
 
 ### \[JavaScript\]
 
-```
+```javascript
 strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDefFilterIndex [, strDefPath [, strDefFolder [, strDefExt ]]]]]]] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDefFilterIndex [, strDefPath [, strDefFolder [, strDefExt ]]]]]]] )
 ```
 

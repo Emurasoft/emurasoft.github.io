@@ -25,12 +25,12 @@ EEID_HIDE_COLUMN (4087)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4087);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4087
 ```

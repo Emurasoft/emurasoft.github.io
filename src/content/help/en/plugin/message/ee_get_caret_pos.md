@@ -3,7 +3,7 @@
 Retrieves the current cursor position. You can send this message explicitly
 or by using the [Editor\_GetCaretPos](../macro/editor_getcaretpos) inline function.
 
-```
+```cpp
 EE_GET_CARET_POS
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 cfgs = editor.Configs;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set cfgs = editor.Configs
 ```
 

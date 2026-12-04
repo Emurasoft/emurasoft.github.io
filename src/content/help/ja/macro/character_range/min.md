@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 c = obj.Min;
 obj.Min = c;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 c = obj.Min;
 obj.Min = c;
 ```

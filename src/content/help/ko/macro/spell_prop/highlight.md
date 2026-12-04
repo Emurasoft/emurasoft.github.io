@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Highlight;
 object.Highlight = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Highlight
 object.Highlight = b
 ```

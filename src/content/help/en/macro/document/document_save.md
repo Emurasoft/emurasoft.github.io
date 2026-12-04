@@ -6,13 +6,13 @@ Saves the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Save( [ strName ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Save [ strName ]
 ```
 

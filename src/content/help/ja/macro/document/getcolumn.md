@@ -6,13 +6,13 @@ CSV モードで指定する列の文字列を取得します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 ```
 
@@ -51,7 +51,7 @@ _yLines_
 
 ### \[JavaScript\]
 
-```
+```javascript
 s1 = document.GetColumn( 1, "\n", eeCellIncludeNone );
 sLines = s1.split("\n");
 s2 = "";
@@ -67,7 +67,7 @@ document.InsertColumn( 2, s2, "\n", eeDontQuote );
 
 ### \[VBScript\]
 
-```
+```vbscript
 s1 = document.GetColumn( 1, Chr(10), eeCellIncludeNone )
 sLines = Split( s1, Chr(10) )
 s2 = ""

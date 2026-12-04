@@ -4,7 +4,7 @@ Returns the version number. You can send this message explicitly or by using
 the [Editor\_GetVersion](../macro/editor_getversion)
 inline function.
 
-```
+```cpp
 EE_GET_VERSION
 wParam = pnProductType;
 lParam = 0;

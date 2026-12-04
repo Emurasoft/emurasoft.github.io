@@ -25,12 +25,12 @@ EEID_FILTER_COLUMN (3983)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3983);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3983
 ```

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.UndoBufferSize;
 object.UndoBufferSize = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.UndoBufferSize
 object.UndoBufferSize = b
 ```

@@ -27,12 +27,12 @@ EEID_ERASE_FIND_HILITE (4206)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.HighlightFind=false;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.HighlightFind=false
 ```

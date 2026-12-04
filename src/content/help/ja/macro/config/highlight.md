@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Highlight;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Highlight
 ```
 

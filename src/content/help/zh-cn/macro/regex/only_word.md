@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = reg.OnlyWord;
 reg.OnlyWord = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = reg.OnlyWord;
 reg.OnlyWord = b;
 ```

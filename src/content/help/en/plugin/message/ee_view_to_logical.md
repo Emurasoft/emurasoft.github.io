@@ -5,7 +5,7 @@ coordinates. You can send this message explicitly or use the
 [Editor\_ViewToLogical](../macro/editor_viewtological)
 inline function.
 
-```
+```cpp
 EE_VIEW_TO_LOGICAL
 wParam = (WPARAM) (POINT_PTR*) pptView;
 lParam = (LPARAM) (POINT_PTR*) pptLogical;

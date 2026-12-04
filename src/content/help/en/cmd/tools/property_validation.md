@@ -28,12 +28,12 @@ EEID_PROPERTY_VALIDATION (8980)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8980);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8980
 ```

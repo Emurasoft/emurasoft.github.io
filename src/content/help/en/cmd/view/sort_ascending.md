@@ -26,12 +26,12 @@ EEID_SORT_ASCENDING (4402)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4402);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4402
 ```

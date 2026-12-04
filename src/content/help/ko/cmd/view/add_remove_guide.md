@@ -26,12 +26,12 @@ EEID_ADD_REMOVE_GUIDE (3862)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3862);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3862
 ```

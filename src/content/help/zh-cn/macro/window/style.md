@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = wnd.Style;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = wnd.Style
 ```
 

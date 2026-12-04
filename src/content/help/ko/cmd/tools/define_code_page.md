@@ -26,12 +26,12 @@ EEID_DEFINE_CODE_PAGE (4264)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4264);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4264
 ```

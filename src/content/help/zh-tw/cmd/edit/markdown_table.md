@@ -26,12 +26,12 @@ EEID_MARKDOWN_TABLE (23273)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23273);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23273
 ```

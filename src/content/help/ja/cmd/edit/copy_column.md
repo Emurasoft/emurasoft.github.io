@@ -25,12 +25,12 @@ EEID_COPY_COLUMN (3964)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3964);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3964
 ```

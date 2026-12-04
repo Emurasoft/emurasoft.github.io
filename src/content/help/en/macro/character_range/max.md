@@ -6,14 +6,14 @@ Specifies the maximum character of the object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 c = item.Max;
 item.Max = c;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 c = item.Max
 item.Max = c
 ```

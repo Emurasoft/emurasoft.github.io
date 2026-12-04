@@ -26,12 +26,12 @@ EEID_SHIFT_NEXT_PAREN (4277)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.GoToBrace(true);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.GoToBrace true
 ```

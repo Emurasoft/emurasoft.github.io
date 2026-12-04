@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.CopyPath();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.CopyPath
 ```
 

@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_URI_SCHEMES (9065)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9065);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9065
 ```

@@ -25,12 +25,12 @@ EEID_IGNORE_ENCODING (4504)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4504);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4504
 ```

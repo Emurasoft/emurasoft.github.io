@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 popupmenu.Track( flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 popupmenu.Track flags
 ```
 

@@ -27,12 +27,12 @@ EEID_INSERT_STROKE (4311)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4311);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4311
 ```

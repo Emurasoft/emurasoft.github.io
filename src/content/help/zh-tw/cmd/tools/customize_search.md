@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_SEARCH (9041)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9041);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9041
 ```

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.SetInitialFolder;
 object.SetInitialFolder = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.SetInitialFolder
 object.SetInitialFolder = b
 ```

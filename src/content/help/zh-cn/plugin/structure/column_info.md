@@ -2,7 +2,7 @@
 
 用于 [SORT\_INFO 结构](sort_info)。
 
-```
+```cpp
 typedef struct _COLUMN_INFO {
 	int iCol;
 	UINT nFlags;

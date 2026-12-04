@@ -2,7 +2,7 @@
 
 最近ドロップされたファイルを取得します。このメッセージを直接送るか、 [Editor\_GetDroppedFile インライン関数](../macro/editor_getdroppedfile) を使うことができます。
 
-```
+```cpp
 EE_GET_DROPPED_FILE
 wParam = (WPARAM) (int) nIndex;
 lParam = (LPARAM) (LPWSTR) pszBuf;

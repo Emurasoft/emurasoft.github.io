@@ -13,7 +13,7 @@ Configs 컬렉션은 [**Config** 개체](../config/index) 의 컬렉션을 제�
 
 ### \[JavaScript\]
 
-```
+```javascript
 cfgs = new Enumerator( editor.Configs );
 for( ; !cfgs.atEnd(); cfgs.moveNext() ){
 cfg = cfgs.item();
@@ -23,7 +23,7 @@ alert( cfg.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each cfg In editor.Configs
 alert cfg.Name
 Next

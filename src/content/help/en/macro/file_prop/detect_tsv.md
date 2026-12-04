@@ -7,14 +7,14 @@ Corresponds to the **Detect TSV (Tab-Separated)** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DetectTSV;
 object.DetectTSV = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DetectTSV
 object.DetectTSV = b
 ```

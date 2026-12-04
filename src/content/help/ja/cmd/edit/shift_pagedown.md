@@ -26,12 +26,12 @@ EEID_SHIFT_PAGEDOWN (4179)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.PageDown(true,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.PageDown true,1
 ```

@@ -6,13 +6,13 @@ Returns the caption text for the window.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = wnd.Caption;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = wnd.Caption
 ```
 

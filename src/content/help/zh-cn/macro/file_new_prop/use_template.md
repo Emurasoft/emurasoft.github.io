@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.UseTemplate;
 object.UseTemplate = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.UseTemplate
 object.UseTemplate = b
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.CreateFolder( strFolder );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.CreateFolder strFolder
 ```
 
@@ -26,13 +26,13 @@ _strFolder_
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.CreateFolder( "C:\\\\Test" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.CreateFolder "C:\\Test"
 ```
 

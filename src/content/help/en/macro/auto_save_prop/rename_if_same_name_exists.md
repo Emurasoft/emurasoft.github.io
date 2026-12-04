@@ -8,14 +8,14 @@ Corresponds to the **Rename**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.RenameIfSameNameExists;
 object.RenameIfSameNameExists = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.RenameIfSameNameExists
 object.RenameIfSameNameExists = b
 ```

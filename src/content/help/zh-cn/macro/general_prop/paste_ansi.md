@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.PasteAnsi;
 object.PasteAnsi = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.PasteAnsi
 object.PasteAnsi = b
 ```

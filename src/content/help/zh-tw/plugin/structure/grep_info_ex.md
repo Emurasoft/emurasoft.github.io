@@ -3,7 +3,7 @@
 用於 [Editor\_FindInFiles 巨集](../macro/editor_findinfilesw)，
 [Editor\_ReplaceInFiles 巨集](../macro/editor_replaceinfilesw) ( [EE\_FIND\_IN\_FILESW 消息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 消息](../message/ee_replace_in_filesw)) 中。
 
-```
+```cpp
 typedef struct _GREP_INFOW {
 	size_t cbSize;
 	UINT nCP;

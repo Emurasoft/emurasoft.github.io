@@ -6,13 +6,13 @@ Saves the configuration.
 
 ### \[JavaScript\]
 
-```
+```javascript
 object.Save( [ strName ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 object.Save [ strName ]
 ```
 

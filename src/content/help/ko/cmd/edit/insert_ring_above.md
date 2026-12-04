@@ -26,12 +26,12 @@ EEID_INSERT_RING_ABOVE (4308)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4308);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4308
 ```

@@ -8,7 +8,7 @@ The following example code creates a shortcut on the desktop to an opened file.
 
 ### \[JavaScript (JScript)\]
 
-```
+```javascript
 if( document.FullName == "" ) {
     alert( "The file is untitled." );
 }
@@ -26,7 +26,7 @@ else {
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.FullName = "" Then
 alert "The file is untitled."
 Else

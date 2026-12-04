@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Collapse();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Collapse
 ```
 

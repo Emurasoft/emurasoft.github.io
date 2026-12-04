@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nNewlineCode = document.NewlineCode;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nNewlineCode = document.NewlineCode
 ```
 

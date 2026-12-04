@@ -28,12 +28,12 @@ EEID_FILE_SAVE_RENAME (4252)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4252);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4252
 ```

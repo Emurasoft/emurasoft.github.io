@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.LanguageServer;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.LanguageServer
 ```
 

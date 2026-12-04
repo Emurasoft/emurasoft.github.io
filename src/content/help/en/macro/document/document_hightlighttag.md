@@ -6,14 +6,14 @@ Determines whether to highlight tags.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bHighlightTag = document.HighlightTag;
 document.HighlightTag = bHighlightTag;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bHighlightTag = document.HighlightTag
 document.HighlightTag = bHighlightTag
 ```

@@ -7,14 +7,14 @@ Corresponds to the **Highlight**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.RightSide;
 item.RightSide = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.RightSide
 item.RightSide = b
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.SetColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.SetColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines )
 ```
 
@@ -54,7 +54,7 @@ _yLines_
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.InsertColumn( 3 );
 nLines = document.GetLines() - 1;
 s3 = "";
@@ -71,7 +71,7 @@ document.SetColumn( 3, s3, "\n", eeAutoQuote );
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.InsertColumn 3
 nLines = document.GetLines() - 1
 s3 = ""

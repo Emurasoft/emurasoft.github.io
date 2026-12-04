@@ -4,7 +4,7 @@ Retrieves the text and background colors and style for the specified part. You c
 this message explicitly or use the
 [Editor\_GetColor](../macro/editor_getcolor) inline function.
 
-```
+```cpp
 EE_GET_COLOR
 wParam = 0;
 lParam = (LPARAM) (GET_COLOR_INFO*) pGetColorInfo;

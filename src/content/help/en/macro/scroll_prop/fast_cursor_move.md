@@ -7,14 +7,14 @@ Corresponds to the **Faster Cursor Movement** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.FastCursorMove;
 object.FastCursorMove = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.FastCursorMove
 object.FastCursorMove = b
 ```

@@ -25,12 +25,12 @@ EEID_FILTERBAR_UNBOOKMARKED_ONLY (4005)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4005);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4005
 ```

@@ -3,7 +3,7 @@
 Shows or hides the outline. You can send this message
 explicitly or use the [Editor\_ShowOutline](../macro/editor_showoutline) inline function.
 
-```
+```cpp
 EE_SHOW_OUTLINE
 wParam = (WPARAM) (INT_PTR) nFlags;
 lParam = 0;

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 reg = editor.regex;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set reg = editor.regex
 ```
 

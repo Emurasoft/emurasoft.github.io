@@ -25,12 +25,12 @@ EEID_UP (4160)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.LineUp(false,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.LineUp false,1
 ```

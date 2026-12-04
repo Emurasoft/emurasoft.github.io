@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.SaveToFolderIfRecycleFailed;
 object.SaveToFolderIfRecycleFailed = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.SaveToFolderIfRecycleFailed
 object.SaveToFolderIfRecycleFailed = b
 ```

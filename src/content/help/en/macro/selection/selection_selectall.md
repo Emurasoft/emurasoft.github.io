@@ -6,13 +6,13 @@ Selects the entire document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectAll();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectAll
 ```
 

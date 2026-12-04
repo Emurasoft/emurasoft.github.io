@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SetBookmark();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SetBookmark
 ```
 

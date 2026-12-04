@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.EndOfStatement;
 object.EndOfStatement = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.EndOfStatement
 object.EndOfStatement = s
 ```

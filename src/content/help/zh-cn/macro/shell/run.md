@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, strFolder );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, strFolder )
 ```
 
@@ -50,13 +50,13 @@ _strFolder_
 
 ### \[JavaScript\]
 
-```
+```javascript
 nAttr = shell.Run( "C:\\\\Windows\\\\calc.exe", 1 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nAttr = shell.Run( "C:\\Test\\file.txt" )
 ```
 

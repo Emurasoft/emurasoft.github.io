@@ -27,12 +27,12 @@ EEID_EDIT_REPEAT (4202)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.FindRepeat(eeFindRepeatNext);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.FindRepeat eeFindRepeatNext
 ```

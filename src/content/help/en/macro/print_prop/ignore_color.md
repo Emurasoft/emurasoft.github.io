@@ -8,14 +8,14 @@ Corresponds to the **Ignore**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.IgnoreColor;
 object.IgnoreColor = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.IgnoreColor
 object.IgnoreColor = b
 ```

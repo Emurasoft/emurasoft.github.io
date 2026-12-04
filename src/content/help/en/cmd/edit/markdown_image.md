@@ -26,12 +26,12 @@ EEID_MARKDOWN_IMAGE (23277)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23277);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23277
 ```

@@ -6,7 +6,7 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowIndentGuides;
 object.ShowIndentGuides
 = b;
@@ -14,7 +14,7 @@ object.ShowIndentGuides
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowIndentGuides
 object.ShowIndentGuides
 = b

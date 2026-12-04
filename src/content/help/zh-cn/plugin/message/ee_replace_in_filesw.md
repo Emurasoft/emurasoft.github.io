@@ -3,7 +3,7 @@
 在指定路径的多个文件中替换一个 Unicode 字符串。你能明确地发送该消息或用
 [Editor\_ReplaceInFilesW](../macro/editor_replaceinfilesw) 或 [Editor\_BatchReplaceInFiles](../macro/editor_batchreplaceinfiles) 内联函数。
 
-```
+```cpp
 EE_REPLACE_IN_FILESW
 wParam = 0;
 lParam = (LPARAM) (GREP_INFO_EX*) pGrepInfo;
@@ -11,7 +11,7 @@ lParam = (LPARAM) (GREP_INFO_EX*) pGrepInfo;
 
 或
 
-```
+```cpp
 EE_REPLACE_IN_FILESW
 wParam = (WPARAM) (BATCH_GREP_INFO*) pBatchGrepInfo;
 lParam = (LPARAM) (FIND_REPLACE_INFO*) pBatchArray;

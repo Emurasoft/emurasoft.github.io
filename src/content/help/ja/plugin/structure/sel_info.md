@@ -3,7 +3,7 @@
 [EE\_GET\_MULTI\_SEL](../message/ee_get_attr) メッセージ ( [Editor\_GetMultiSel](../macro/editor_getmultisel)
 インライン関数) で使用します。
 
-```
+```cpp
 typedef struct _SEL_INFO {
 	size_t cbSize;
 	POINT_PTR ptStart;

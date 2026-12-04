@@ -26,12 +26,12 @@ EEID_FILE_PRINT_DIRECT (4115)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4115);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4115
 ```

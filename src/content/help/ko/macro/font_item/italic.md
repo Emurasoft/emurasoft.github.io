@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.Italic;
 item.Italic = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.Italic
 item.Italic = b
 ```

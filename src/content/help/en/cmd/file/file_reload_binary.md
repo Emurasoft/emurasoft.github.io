@@ -33,12 +33,12 @@ EEID_FILE_RELOAD_BINARY (4438)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4438);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4438
 ```

@@ -26,12 +26,12 @@ EEID_INDENT_COLUMN_POPUP (4551)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4551);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4551
 ```

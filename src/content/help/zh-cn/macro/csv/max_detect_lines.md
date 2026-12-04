@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.MaxDetectLines;
 object.MaxDetectLines = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.MaxDetectLines
 object.MaxDetectLines = n
 ```

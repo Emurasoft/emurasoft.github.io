@@ -6,13 +6,13 @@ Assigns data in a specified format to the Clipboard.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bSuccess = clipboardData.setData( sDataFormat, sData, iPos );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bSuccess = clipboardData.setData( sDataFormat, sData, iPos )
 ```
 
@@ -40,13 +40,13 @@ Optional. Specifies the position in the Clipboard history if you want to set old
 
 ### \[JavaScript\]
 
-```
+```javascript
 clipboardData.setData("Text", "Hello!");
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 clipboardData.setData "Text", "Hello!"
 ```
 

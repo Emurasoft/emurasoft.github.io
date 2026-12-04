@@ -6,13 +6,13 @@ Returns the attributes of a specified file or folder.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nAttr = shell.GetFileAttributes( strFile );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nAttr = shell.GetFileAttributes( strFile )
 ```
 
@@ -26,13 +26,13 @@ The full path and name of a file or folder to retrieve the attributes.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nAttr = shell.GetFileAttributes( "C:\\\\Test\\\\file.txt" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" )
 ```
 

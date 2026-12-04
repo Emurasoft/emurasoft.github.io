@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.CopyFullName();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.CopyFullName
 ```
 

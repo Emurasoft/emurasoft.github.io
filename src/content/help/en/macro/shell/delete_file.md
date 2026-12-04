@@ -6,13 +6,13 @@ Deletes one or more specified files.
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.DeleteFile( strFile );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.DeleteFile strFile
 ```
 
@@ -26,13 +26,13 @@ The name of the file to delete. It can contain wildard characters in the last pa
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.DeleteFile( "C:\\\\Test\\\\\*.txt" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.DeleteFile "C:\\Test\\\*.txt"
 ```
 

@@ -27,12 +27,12 @@ EEID_DECODE_PERCENT (3854)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3854);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3854
 ```

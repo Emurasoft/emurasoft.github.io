@@ -26,12 +26,12 @@ EEID_PREV_ZORDER_DOC (4545)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4545);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4545
 ```

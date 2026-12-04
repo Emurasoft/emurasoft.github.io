@@ -26,12 +26,12 @@ EEID_TOGGLE_WRAP_INDENT (4542)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4542);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4542
 ```

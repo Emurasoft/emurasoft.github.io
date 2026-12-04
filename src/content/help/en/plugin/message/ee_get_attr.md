@@ -2,7 +2,7 @@
 
 Retrieves the configurations and attributes at the specified position. You can send this message explicitly or by using the [Editor\_GetAttr](../macro/editor_getattr) inline function.
 
-```
+```cpp
 EE_GET_ATTR
 wParam = 0;
 lParam = (LPARAM) (ATTR_INFO) pAI;

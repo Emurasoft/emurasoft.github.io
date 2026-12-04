@@ -25,12 +25,12 @@ EEID_ESCAPE (4187)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Collapse();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Collapse
 ```

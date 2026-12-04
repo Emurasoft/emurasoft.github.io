@@ -8,7 +8,7 @@
 
 ### \[JavaScript (JScript)\]
 
-```
+```javascript
 WshShell = new ActiveXObject( "WScript.Shell" );
 WshShell.Run( "calc.exe" );
 Sleep( 1000 );
@@ -25,7 +25,7 @@ shell.SendKeys( "=" );
 
 ### \[JavaScript (V8)\]
 
-```
+```javascript
 shell.Run( "calc.exe" );
 Sleep( 1000 );
 wnd = shell.FindWindow( "", "Calculator" );
@@ -41,7 +41,7 @@ shell.SendKeys( "=" );
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set WshShell = CreateObject( "WScript.Shell" )
 WshShell.Run "calc.exe"
 Sleep 1000

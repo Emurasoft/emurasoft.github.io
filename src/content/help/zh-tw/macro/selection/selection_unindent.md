@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.UnIndent( [ nCount ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.UnIndent [ nCount ]
 ```
 

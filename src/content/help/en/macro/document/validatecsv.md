@@ -6,13 +6,13 @@ Validates the CSV document and output errors, and optionally adjusts separator p
 
 ### \[JavaScript\]
 
-```
+```javascript
 nResults = document.ValidateCsv( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nResults = document.ValidateCsv( nFlags )
 ```
 
@@ -49,7 +49,7 @@ Return values are combination of following values. The return value of 0 means t
 
 ### \[JavaScript\]
 
-```
+```javascript
 nResults = document.ValidateCsv( eeValidateQuiet );
 if( nResults != 0 ) {
     if( nResults & eeCsvAbort ) {
@@ -78,7 +78,7 @@ else {
 
 ### \[VBScript\]
 
-```
+```vbscript
 nResults = document.ValidateCsv( eeValidateQuiet )
 If nResults <> 0 Then
 If nResults And eeCsvAbort Then

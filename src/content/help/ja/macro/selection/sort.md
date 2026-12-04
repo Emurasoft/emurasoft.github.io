@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Sort( strSeparator, strSortType, nFlags, strLocale );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Sort strSeparator, strSortType, nFlags, strLocale
 ```
 

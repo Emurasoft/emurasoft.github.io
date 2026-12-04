@@ -26,12 +26,12 @@ EEID_FAVORITE_FILE1 (28928)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(28928);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 28928
 ```

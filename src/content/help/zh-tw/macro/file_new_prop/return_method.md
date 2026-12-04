@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.ReturnMethod;
 object.ReturnMethod = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.ReturnMethod
 object.ReturnMethod = n
 ```

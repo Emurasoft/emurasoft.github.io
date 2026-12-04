@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj =Interface;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj =Interface
 ```
 

@@ -6,13 +6,13 @@ OK 버튼과 취소 버튼을 가진 간단한 대화 상자에 메시지를 표
 
 ### \[JavaScript\]
 
-```
+```javascript
 bAnswer =confirm( strQuestion);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bAnswer =confirm( strQuestion )
 ```
 

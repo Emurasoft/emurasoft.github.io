@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.TemplateFile;
 object.TemplateFile = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.TemplateFile
 object.TemplateFile = s
 ```

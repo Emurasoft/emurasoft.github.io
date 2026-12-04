@@ -6,13 +6,13 @@ Retrieves the string indicating the current version of EmEditor.
 
 ### \[JavaScript\]
 
-```
+```javascript
 strVersion = editor.Version;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strVersion = editor.Version
 ```
 

@@ -2,7 +2,7 @@
 
 [EE\_GET\_COLOR メッセージ](../message/ee_get_color) で使用します。
 
-```
+```cpp
 typedef struct _GET_COLOR_INFO {
 	UINT cbSize;
 	BOOL bFind;

@@ -6,13 +6,13 @@ Retrieves the [LanguageServerProp object](../language_server_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.LanguageServer;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.LanguageServer
 ```
 

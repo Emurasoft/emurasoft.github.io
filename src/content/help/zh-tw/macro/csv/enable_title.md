@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.EnableTitle;
 object.EnableTitle = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.EnableTitle
 object.EnableTitle = b
 ```

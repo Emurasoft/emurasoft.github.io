@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowReturns;
 object.ShowReturns = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowReturns
 object.ShowReturns = b
 ```

@@ -3,7 +3,7 @@
 用于 [Editor\_GetCell](../macro/editor_getcell) 和 [Editor\_SetCell](../macro/editor_setcell)
 内联函数 ( [EE\_GET\_CELL](../message/ee_get_cell) 和 [EE\_SET\_CELL](../message/ee_set_cell) 消息) 中。
 
-```
+```cpp
 typedef struct _GET_CELL_INFO {
 	UINT_PTR cch;
 	UINT flags;

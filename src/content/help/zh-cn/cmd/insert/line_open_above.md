@@ -25,12 +25,12 @@ EEID_LINE_OPEN_ABOVE (4195)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.LineOpen(true);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.LineOpen true
 ```

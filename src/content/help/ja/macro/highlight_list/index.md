@@ -20,7 +20,7 @@ HighlightList コレクションは [HighlightItem オブジェクトのコレ�
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.Config.Highlight.List );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -30,7 +30,7 @@ alert( item.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.Highlight.List
 alert item.Name
 Next

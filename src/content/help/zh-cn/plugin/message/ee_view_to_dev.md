@@ -3,7 +3,7 @@
 把显示指定位置的显示坐标转换为设备（客户端）坐标。你能明确地发送该消息或用
 [Editor\_ViewToDev](../macro/editor_viewtodev) 内联函数。
 
-```
+```cpp
 EE_VIEW_TO_DEV
 wParam = (WPARAM) (POINT_PTR*) pptView;
 lParam = (LPARAM) (POINT_PTR*) pptDev;

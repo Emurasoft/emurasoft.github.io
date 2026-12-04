@@ -7,13 +7,13 @@ number of characters to the left of the cursor.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.DeleteLeft( [ nCount ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.DeleteLeft [ nCount ]
 ```
 

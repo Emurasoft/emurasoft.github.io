@@ -3,7 +3,7 @@
 Used by
 [EE\_CONVERT\_EX](../message/ee_convert_ex) message.
 
-```
+```cpp
 typedef struct _CONVERT_INFO {
 	UINT cbSize;
 	UINT nFlags;

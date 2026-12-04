@@ -27,12 +27,12 @@ EEID_CELL_BAR_AUTO_HEIGHT (3971)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3971);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3971
 ```

@@ -25,12 +25,12 @@ EEID_CONFIG_ASSOCIATE (3847)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3847);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3847
 ```

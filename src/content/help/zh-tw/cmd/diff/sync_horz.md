@@ -25,12 +25,12 @@ EEID_SYNC_HORZ (4506)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4506);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4506
 ```

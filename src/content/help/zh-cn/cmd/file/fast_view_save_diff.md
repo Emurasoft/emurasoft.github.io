@@ -30,12 +30,12 @@ EEID_FAST_VIEW_SAVE_DIFF (23291)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23291);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23291
 ```

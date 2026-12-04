@@ -26,12 +26,12 @@ From EEID_SV_MODE through EEID_SV_MODE + 63 (from 22528 through 22528 + 63)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(22528 + i); //i is an integer from 0 through 63
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 22528 + i 'i is an integer from 0 through 63
 ```

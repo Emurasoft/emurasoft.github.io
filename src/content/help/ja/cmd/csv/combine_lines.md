@@ -25,12 +25,12 @@ EEID_COMBINE_LINES (4060)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4060);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4060
 ```

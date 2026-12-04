@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Hyperlink;
 object.Hyperlink = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Hyperlink
 object.Hyperlink = b
 ```

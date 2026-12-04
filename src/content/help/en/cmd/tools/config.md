@@ -30,12 +30,12 @@ EEID_CONFIG (4221)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4221);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4221
 ```

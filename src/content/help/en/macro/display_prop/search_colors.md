@@ -7,14 +7,14 @@ Corresponds to the **Search**
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.SearchColors;
 object.SearchColors = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.SearchColors
 object.SearchColors = n
 ```

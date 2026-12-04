@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_OPTIMIZATION (9061)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9061);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9061
 ```

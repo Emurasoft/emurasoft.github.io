@@ -6,13 +6,13 @@ Returns the identifier of the thread that created the window.
 
 ### \[JavaScript\]
 
-```
+```javascript
 id = wnd.ThreadID;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 id = wnd.ThreadID
 ```
 

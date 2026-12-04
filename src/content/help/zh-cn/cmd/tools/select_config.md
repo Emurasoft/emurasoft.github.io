@@ -27,7 +27,7 @@ From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 （从 5120 到 5120 + 
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(5120 + i);  // i 是从 0 到 255 的整数
 ```
 
@@ -37,7 +37,7 @@ document.ConfigName = "（配置名称）";
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 5120 + i   ' i 是从 0 到 255 的整数
 ```
 

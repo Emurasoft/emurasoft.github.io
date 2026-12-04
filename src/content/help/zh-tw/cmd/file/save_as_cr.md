@@ -25,12 +25,12 @@ EEID_SAVE_AS_CR (4106)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4106);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4106
 ```

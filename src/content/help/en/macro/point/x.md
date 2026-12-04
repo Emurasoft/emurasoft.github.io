@@ -6,14 +6,14 @@ Represents the horizontal (or character) position of the Point object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 x = point.x;
 point.x = x;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 x = point.x
 point.x = x
 ```

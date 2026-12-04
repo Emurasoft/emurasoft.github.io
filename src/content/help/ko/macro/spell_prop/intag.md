@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.InTag;
 object.InTag = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.InTag
 object.InTag = b
 ```

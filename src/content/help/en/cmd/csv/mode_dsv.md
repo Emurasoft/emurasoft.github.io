@@ -25,12 +25,12 @@ EEID_MODE_DSV (4476)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4476);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4476
 ```

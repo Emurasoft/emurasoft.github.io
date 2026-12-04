@@ -6,14 +6,14 @@ Corresponds to the **Always Enable 1 Page Vertical Scroll** check box in the [**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.VerticalPage ;
 object.VerticalPage  = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.VerticalPage
 object.VerticalPage  = b
 ```

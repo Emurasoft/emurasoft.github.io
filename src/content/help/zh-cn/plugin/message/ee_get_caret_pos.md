@@ -2,7 +2,7 @@
 
 检索当前光标位置。你能明确地发送该消息或用 [Editor\_GetCaretPos](../macro/editor_getcaretpos) 内联函数。
 
-```
+```cpp
 EE_GET_CARET_POS
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

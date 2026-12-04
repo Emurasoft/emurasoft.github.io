@@ -4,7 +4,7 @@ Retrieves the margin size. You can send this message explicitly or by using
 the [Editor\_GetMargin](../macro/editor_getmargin)
 inline function.
 
-```
+```cpp
 EE_GET_MARGIN
 wParam = 0;
 lParam = 0;

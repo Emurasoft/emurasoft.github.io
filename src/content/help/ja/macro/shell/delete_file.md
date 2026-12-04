@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.DeleteFile( strFolder );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.DeleteFile strFolder
 ```
 
@@ -26,13 +26,13 @@ _strFile_
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.DeleteFile( "C:\\\\Test\\\\\*.txt" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.DeleteFile "C:\\Test\\\*.txt"
 ```
 

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.StartOfLine( [ bExtend [, nFlags ] ]
 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.StartOfLine [ bExtend [, nFlags ] ]
 ```
 

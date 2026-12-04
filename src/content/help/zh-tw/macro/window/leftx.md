@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 x = wnd.LeftX;
 wnd.LeftX = x;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 x = wnd.LeftX
 wnd.LeftX = x
 ```

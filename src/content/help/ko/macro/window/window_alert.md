@@ -6,13 +6,13 @@ OK 버튼을 가진 간단한 대화 상자에 메시지를 표시합니다.
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( strMessage );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert strMessage
 ```
 

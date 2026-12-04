@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 sData = clipboardData.getData( sDataFormat, iPos );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 sData = clipboardData.getData( sDataFormat, iPos )
 ```
 
@@ -38,20 +38,20 @@ _iPos_
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = clipboardData.getData("Text");
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = clipboardData.getData("Text")
 다음의 매크로는 클립보드 기록을 표시하며 텍스트에 삽입될 항목을 선택합니다.
 ```
 
 ### \[JavaScript\]
 
-```
+```javascript
 menu = CreatePopupMenu();
 i = 0;
 do {
@@ -71,7 +71,7 @@ document.write( s );
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = clipboardData.getData("html");
 document.selection.Text = str;
 ```

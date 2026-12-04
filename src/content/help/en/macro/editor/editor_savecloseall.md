@@ -6,13 +6,13 @@ Saves and Closes all open files.
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.SaveCloseAll();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.SaveCloseAll
 ```
 

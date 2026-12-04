@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b  = reg.Test( strText );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b  = reg.Test( strText )
 ```
 
@@ -30,7 +30,7 @@ _strText_
 
 ### \[JavaScript\]
 
-```
+```javascript
 re = editor.regex;
 re.Engine = eeExFindRegexOnigmo;
 re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\\.[A-Z]{2,}$";
@@ -41,7 +41,7 @@ if( b ) alert( "規則運算式符合" );
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
 re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$"

@@ -24,12 +24,12 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.EnableTab = true;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.EnableTab = True
 ```

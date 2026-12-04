@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.NotepadDiary;
 object.NotepadDiary = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.NotepadDiary
 object.NotepadDiary = b
 ```

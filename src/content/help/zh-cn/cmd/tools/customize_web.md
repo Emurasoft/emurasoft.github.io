@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_WEB (9069)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9069);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9069
 ```

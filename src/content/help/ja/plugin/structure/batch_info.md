@@ -2,7 +2,7 @@
 
 [EE\_FIND\_REPLACE メッセージ](../message/ee_find_replace) で使用します。
 
-```
+```cpp
 typedef struct _BATCH_INFO {
 	UINT cbSize;
 	UINT nBatchCount;

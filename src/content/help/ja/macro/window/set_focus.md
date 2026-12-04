@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd.SetFocus();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd.SetFocus
 ```
 

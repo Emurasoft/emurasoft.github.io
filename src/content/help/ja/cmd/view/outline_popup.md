@@ -25,12 +25,12 @@ EEID_OUTLINE_POPUP (3875)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3875);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3875
 ```

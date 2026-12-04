@@ -28,12 +28,12 @@ EEID_GREP (4207)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4207);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4207
 ```

@@ -8,13 +8,13 @@ tutorial.jsee または tutorial.vbee というファイルを開くことにな
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text="EmEditor supports macros.";
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text="EmEditor supports macros."
 ```
 これは、現在の文書のカーソル位置に "EmEditor supports macros." という文字列を挿入しなさい、という意味になり、 [Text プロパティ](../selection/selection_text) を利用しています。

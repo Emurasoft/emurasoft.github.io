@@ -25,12 +25,12 @@ EEID_SELECT_CHAR (4153)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4153);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4153
 ```

@@ -6,13 +6,13 @@ Moves the cursor the specified number of characters to the left.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.CharLeft( [ bExtend [, nCount ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.CharLeft [ bExtend [, nCount ] ]
 ```
 

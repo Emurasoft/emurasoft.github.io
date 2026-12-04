@@ -28,12 +28,12 @@ EEID_PASTE_PREFIX_RETURN (4134)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Paste(eeCopyQuotes | eeCopyNL);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Paste eeCopyQuotes Or eeCopyNL
 ```

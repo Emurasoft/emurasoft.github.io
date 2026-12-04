@@ -25,12 +25,12 @@ EEID_MAKE_COLUMNS_SAME (3993)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3993);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3993
 ```

@@ -2,7 +2,7 @@
 
 搜索或取代一個字串。你能明確地發送該消息或用 [Editor\_FindReplace](../macro/editor_findreplace) 或 [Editor\_BatchFindReplace](../macro/editor_batchfindreplace) 內嵌函式。
 
-```
+```cpp
 EE_FIND_REPLACE
 wParam = (WPARAM) (BATCH_INFO*) pBatchInfo;
 lParam = (LPARAM) (FIND_REPLACE_INFO*) pFindReplaceInfo;

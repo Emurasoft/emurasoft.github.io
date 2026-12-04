@@ -7,13 +7,13 @@ specified number of characters to the right of the cursor.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Delete( [[ nCount ], bComplete ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Delete [[ nCount ], bComplete ]
 ```
 

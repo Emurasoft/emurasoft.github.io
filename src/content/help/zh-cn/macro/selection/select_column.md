@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectColumn( iColumn, [ [ iColumn2 ], nFlags ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 ```
 

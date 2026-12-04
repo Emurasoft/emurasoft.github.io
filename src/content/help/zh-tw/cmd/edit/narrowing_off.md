@@ -25,12 +25,12 @@ EEID_NARROWING_OFF (4458)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4458);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4458
 ```

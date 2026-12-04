@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 reg = editor.FuzzyOptions;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set reg = editor.FuzzyOptions
 ```
 

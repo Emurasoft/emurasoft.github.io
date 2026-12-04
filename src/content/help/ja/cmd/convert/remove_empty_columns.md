@@ -25,12 +25,12 @@ EEID_REMOVE_EMPTY_COLUMNS (4062)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4062);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4062
 ```

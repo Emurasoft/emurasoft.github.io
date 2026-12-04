@@ -6,13 +6,13 @@ Returns the class name for the window.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = wnd.ClassName;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = wnd.ClassName
 ```
 

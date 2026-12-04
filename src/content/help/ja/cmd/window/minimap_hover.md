@@ -25,12 +25,12 @@ EEID_MINIMAP_HOVER (4044)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4044);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4044
 ```

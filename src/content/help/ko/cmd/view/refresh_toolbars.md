@@ -26,12 +26,12 @@ EEID_REFRESH_도구 모음S (4422)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4422);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4422
 ```

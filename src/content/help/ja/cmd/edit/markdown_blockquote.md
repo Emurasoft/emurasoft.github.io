@@ -25,12 +25,12 @@ EEID_MARKDOWN_BLOCKQUOTE (23263)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23263);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23263
 ```

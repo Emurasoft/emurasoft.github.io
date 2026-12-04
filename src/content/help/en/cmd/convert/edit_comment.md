@@ -27,12 +27,12 @@ EEID_EDIT_COMMENT (4371)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4371);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4371
 ```

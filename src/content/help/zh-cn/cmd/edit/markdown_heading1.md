@@ -26,12 +26,12 @@ EEID_MARKDOWN_HEADING1 (23257)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23257);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23257
 ```

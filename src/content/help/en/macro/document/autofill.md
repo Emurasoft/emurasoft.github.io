@@ -6,13 +6,13 @@ Performs the AutoFill or Flash Fill action on the CSV document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCellEnd, xDestCellStart, yDestCellStart, xDestCellEnd, yDestCellEnd, nFlags, nIncrement );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCellEnd, xDestCellStart, yDestCellStart, xDestCellEnd, yDestCellEnd, nFlags, nIncrement )
 ```
 
@@ -81,7 +81,7 @@ The return value can be a combination of the following values if the method succ
 
 ### \[JavaScript\]
 
-```
+```javascript
 nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries | eeFillDontOverwrite );
 if( nResults >= 0 ) {
 alert( "Success" );
@@ -90,7 +90,7 @@ alert( "Success" );
 
 ### \[VBScript\]
 
-```
+```vbscript
 nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries Or eeFillDontOverwrite );
 If nResults >= 0 Then
 alert "Success"

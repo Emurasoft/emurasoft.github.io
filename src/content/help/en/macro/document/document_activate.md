@@ -6,13 +6,13 @@ Activates the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Activate();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Activate
 ```
 

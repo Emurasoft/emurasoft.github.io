@@ -3,7 +3,7 @@
 文書が更新されているかどうかのフラグを取得します。このメッセージを直接送るか、 [Editor\_DocGetModified インライン関数](../macro/editor_docgetmodified)、または
 [Editor\_GetModified インライン関数](../macro/editor_getmodified) を使うことができます。
 
-```
+```cpp
 EE_GET_MODIFIED
 wParam = (WPARAM) MAKEWPARAM(0, (iDoc)+1);
 lParam = hDoc;

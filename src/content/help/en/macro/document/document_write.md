@@ -6,13 +6,13 @@ Inserts or overwrites a string at the current cursor position.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.write( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.write str
 ```
 
@@ -26,13 +26,13 @@ Specifies the string to be inserted or overwritten.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.write( "Hello" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.write "Hello"
 ```
 

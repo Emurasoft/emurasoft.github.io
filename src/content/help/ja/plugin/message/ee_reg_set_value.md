@@ -2,7 +2,7 @@
 
 EmEditor の設定に応じて、レジストリまたは INI ファイルに、値を設定します。このメッセージを直接送るか、または [Editor\_RegSetValue インライン関数](../macro/editor_regsetvalue) を使うことができます。
 
-```
+```cpp
 EE_REG_SET_VALUE
 wParam = 0;
 (REG_SET_VALUE_INFO*)lParam = pRegSetValueInfo;

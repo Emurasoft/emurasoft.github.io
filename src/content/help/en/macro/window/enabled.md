@@ -6,13 +6,13 @@ Returns whether the window is enabled for mouse and keyboard input.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = wnd.Enabled;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = wnd.Enabled
 ```
 

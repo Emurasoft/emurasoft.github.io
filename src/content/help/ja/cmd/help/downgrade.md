@@ -25,12 +25,12 @@ EEID_HELP_DOWNGRADE (3844)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3844);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3844
 ```

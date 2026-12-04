@@ -6,13 +6,13 @@ Moves or copies specified columns in a CSV mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.MoveColumn( iColumn, iColumn2, iColumnTo [ , nFlags ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.MoveColumn iColumn, iColumn2, iColumnTo [ , nFlags ]
 ```
 
@@ -45,13 +45,13 @@ The following example moves column 3 to the left edge.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.MoveColumn( 3, 3, 1 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.MoveColumn 3, 3, 1
 ```
 

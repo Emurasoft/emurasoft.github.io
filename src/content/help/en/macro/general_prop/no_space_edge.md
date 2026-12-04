@@ -6,14 +6,14 @@ Corresponds to the **No Space at Left Edge of Window** check box in the [**Gener
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.NoSpaceEdge;
 object.NoSpaceEdge = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.NoSpaceEdge
 object.NoSpaceEdge = b
 ```

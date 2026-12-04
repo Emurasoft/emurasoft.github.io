@@ -6,13 +6,13 @@ Sets the current directory for the Output Bar. This information is necessary if 
 
 ### \[JavaScript\]
 
-```
+```javascript
 OutputBar.CurrentDirectory = szCurrDir;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 OutputBar.CurrentDirectory = szCurrDir
 ```
 

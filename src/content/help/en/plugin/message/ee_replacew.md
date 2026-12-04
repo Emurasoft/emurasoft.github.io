@@ -4,7 +4,7 @@ Replaces a Unicode string. This message is obsolete. The newer plug-in should us
 the [Editor\_ReplaceW](../macro/editor_replacew)
 inline function.
 
-```
+```cpp
 EE_REPLACEW
 wParam = (WPARAM) (UINT) nFlags;
 lParam = (LPARAM) (LPCWSTR) szFindReplace;

@@ -26,12 +26,12 @@ EEID_BOOKMARK_PREV_AROUND (4000)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4000);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4000
 ```

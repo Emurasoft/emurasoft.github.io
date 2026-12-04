@@ -26,12 +26,12 @@ EEID_FINDBAR_COUNT (4578)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4578);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4578
 ```

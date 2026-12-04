@@ -25,12 +25,12 @@ EEID_PROPERTY_HILITE (8968)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8968);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8968
 ```

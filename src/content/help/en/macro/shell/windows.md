@@ -6,13 +6,13 @@ Returns the top-level [Windows collection](../windows/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnds = shell.windows;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnds = shell.windows
 ```
 

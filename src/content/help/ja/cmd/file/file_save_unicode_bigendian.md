@@ -27,12 +27,12 @@ EEID_FILE_SAVE_UNICODE_BIGENDIAN (4260)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4260);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4260
 ```

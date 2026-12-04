@@ -26,12 +26,12 @@ EEID_VIEW_CHAT_AI (23254)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23254);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23254
 ```

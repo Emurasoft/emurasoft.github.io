@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.MoveCursorScroll;
 object.MoveCursorScroll = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.MoveCursorScroll
 object.MoveCursorScroll = b
 ```

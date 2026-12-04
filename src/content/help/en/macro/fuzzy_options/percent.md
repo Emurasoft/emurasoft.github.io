@@ -6,14 +6,14 @@ Sets or retrieves the percent value of similarity.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = obj.Percent;
 obj.Percent = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = obj.Percent;
 obj.Percent = n;
 ```

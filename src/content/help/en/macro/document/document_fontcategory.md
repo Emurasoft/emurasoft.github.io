@@ -6,14 +6,14 @@ Retrieves or sets the current font category.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCategory = document.FontCategory;
 document.FontCategory = nCategory;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCategory = document.FontCategory
 document.FontCategory = nCategory
 ```

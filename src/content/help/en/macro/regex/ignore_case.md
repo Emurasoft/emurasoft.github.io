@@ -6,14 +6,14 @@ Sets or retrieves whether the regular expression ignores cases.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = reg.IgnoreCase;
 reg.IgnoreCase = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = reg.IgnoreCase;
 reg.IgnoreCase = b;
 ```

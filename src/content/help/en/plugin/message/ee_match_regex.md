@@ -3,7 +3,7 @@
 Determines whether a string matches a specified regular expression. You can send this message
 explicitly or use the [Editor\_MatchRegex](../macro/editor_matchregex) inline function.
 
-```
+```cpp
 EE_MATCH_REGEX
 wParam = 0;
 lParam = (LPARAM) (MATCH_REGEX_INFO_EX*) pMatchRegexInfo;

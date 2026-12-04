@@ -13,13 +13,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text="EmEditor supports macros.";
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text="EmEditor supports macros."
 ```
 위의 코드는[Text 속성](../selection/selection_text) 을 사용하고 엠에디터의

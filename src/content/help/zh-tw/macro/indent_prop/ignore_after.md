@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.IgnoreAfter;
 object.IgnoreAfter = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.IgnoreAfter
 object.IgnoreAfter = s
 ```

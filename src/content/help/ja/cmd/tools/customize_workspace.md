@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_WORKSPACE (9059)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9059);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9059
 ```

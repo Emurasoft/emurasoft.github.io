@@ -6,13 +6,13 @@ Extracts the specified columns of the CSV document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.ExtractColumns( strColumns );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.ExtractColumns strColumns
 ```
 

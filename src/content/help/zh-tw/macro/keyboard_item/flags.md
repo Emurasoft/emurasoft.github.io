@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Flags;
 item.Flags = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Flags
 item.Flags = n
 ```

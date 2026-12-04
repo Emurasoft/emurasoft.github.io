@@ -8,14 +8,14 @@ Corresponds to the **Wrap**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Kinsoku;
 object.Kinsoku = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Kinsoku
 object.Kinsoku = b
 ```

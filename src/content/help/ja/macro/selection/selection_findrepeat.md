@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.FindRepeat( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.FindRepeat nFlags
 ```
 

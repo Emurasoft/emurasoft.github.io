@@ -25,12 +25,12 @@ EEID_LEFT_EDGE (4018)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4018);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4018
 ```

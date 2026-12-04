@@ -7,14 +7,14 @@ count the last portion of the text and specify as _End_. The _Column_ property m
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Begin;
 item.Begin = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Begin
 item.Begin = n
 ```

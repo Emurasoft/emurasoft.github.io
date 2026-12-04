@@ -2,7 +2,7 @@
 
 在指定单元格内检索 Unicode 文本。你能明确地发送这条消息或用 [Editor\_GetCell](../macro/editor_getcell) 内联函数。
 
-```
+```cpp
 EE_GET_CELL
 wParam = (WPARAM) (GET_CELL_INFO*) pGetCellInfo;
 lParam = (LPARAM) (LPWSTR) szString;

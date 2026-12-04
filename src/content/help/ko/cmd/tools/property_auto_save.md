@@ -27,12 +27,12 @@ EEID_PROPERTY_AUTO_SAVE (8964)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8964);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8964
 ```

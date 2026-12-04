@@ -7,13 +7,13 @@ settings.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault )
 ```
 
@@ -53,7 +53,7 @@ This example explains how to retrieve a 64-bit integer value.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nHigh = 0;
 nLow = 0;
 s = editor.GetProfileString( eeRegCommon, "", "FindFlag", "0" );

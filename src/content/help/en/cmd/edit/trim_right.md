@@ -26,12 +26,12 @@ EEID_TRIM_RIGHT (4278)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4278);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4278
 ```

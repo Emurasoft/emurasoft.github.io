@@ -6,13 +6,13 @@
 
 ## \[JavaScript\]
 
-```
+```javascript
 len = document.selection.TextLength;
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 len = document.selection.TextLength
 ```
 

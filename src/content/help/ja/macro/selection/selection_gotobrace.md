@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.GoToBrace( [ bExtend ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.GoToBrace [ bExtend ]
 ```
 

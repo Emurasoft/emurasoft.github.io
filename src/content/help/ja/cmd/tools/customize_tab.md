@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_TAB (9044)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9044);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9044
 ```

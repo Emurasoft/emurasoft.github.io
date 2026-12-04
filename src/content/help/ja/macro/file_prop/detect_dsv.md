@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DetectDSV;
 object.DetectDSV = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DetectDSV
 object.DetectDSV = b
 ```

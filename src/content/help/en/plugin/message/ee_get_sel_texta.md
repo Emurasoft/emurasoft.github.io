@@ -3,7 +3,7 @@
 Retrieves the selected ANSI text. You can send this message explicitly or by
 using the [Editor\_GetSelTextA](../macro/editor_getseltexta) inline function.
 
-```
+```cpp
 EE_GET_SEL_TEXTA
 wParam = (WPARAM) (UINT) nBufferSize;
 lParam = (LPARAM) (LPSTR) szBuffer;

@@ -6,13 +6,13 @@ Scrolls the window by the specified relative amount.
 
 ### \[JavaScript\]
 
-```
+```javascript
 scrollBy( dx, dy );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 scrollBy dx, dy
 ```
 

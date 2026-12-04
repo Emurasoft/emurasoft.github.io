@@ -4,7 +4,7 @@ Retrieves the ending character position of the selection. You can send this
 message explicitly or use the
 [Editor\_GetSelEnd](../macro/editor_getselend) inline function.
 
-```
+```cpp
 EE_GET_SEL_END
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

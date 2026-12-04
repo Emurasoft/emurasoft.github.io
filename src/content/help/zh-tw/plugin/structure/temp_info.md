@@ -2,7 +2,7 @@
 
 用於 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息以及 [EVENT\_TEMP\_SAVING 事件](../event/index) 中。
 
-```
+```cpp
 typedef struct _TEMP_INFO {
 	size_t cbSize;
 	LPCWSTR pszTempText;

@@ -26,12 +26,12 @@ EEID_SHOW_SNIPPETS_BAR (23287)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23287);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23287
 ```

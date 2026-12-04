@@ -27,12 +27,12 @@ EEID_SHOW_BAR_TITLE (4340)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4340);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4340
 ```

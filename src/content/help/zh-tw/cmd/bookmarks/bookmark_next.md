@@ -26,12 +26,12 @@ EEID_BOOKMARK_NEXT (4321)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4321);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4321
 ```

@@ -6,13 +6,13 @@ Inserts a column of text in CSV mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.InsertColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.InsertColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines )
 ```
 
@@ -54,7 +54,7 @@ The following example inserts an empty column on the left side of the third colu
 
 ### \[JavaScript\]
 
-```
+```javascript
 nLines = document.GetLines() - 1;
 s3 = "";
 for( y = 1; y <= nLines; y++ ) {
@@ -70,7 +70,7 @@ document.InsertColumn( 3, s3, "\n", eeAutoQuote );
 
 ### \[VBScript\]
 
-```
+```vbscript
 nLines = document.GetLines() - 1
 s3 = ""
 For y = 1 To nLines

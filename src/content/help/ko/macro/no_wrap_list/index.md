@@ -20,7 +20,7 @@ NoWrapList 컬렉션은 [NoWrapItem 개체](../no_wrap_item/index) 의 컬렉션
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.Config.NoWrap.List );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -30,7 +30,7 @@ alert( item.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.NoWrap.List
 alert item.Name
 Next

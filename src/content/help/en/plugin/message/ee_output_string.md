@@ -3,7 +3,7 @@
 Appends a string to the Output Bar. You can send this
 message explicitly or use the [Editor\_OutputString](../macro/editor_outputstring) inline function.
 
-```
+```cpp
 EE_OUTPUT_STRING
 wParam = nFlags;
 lParam = (LPARAM) (LPCWSTR) szString;

@@ -6,13 +6,13 @@ Writes a string to standard error.
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.Stderr( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.Stderr str
 ```
 

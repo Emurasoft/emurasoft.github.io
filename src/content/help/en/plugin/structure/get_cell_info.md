@@ -3,7 +3,7 @@
 Used by [Editor\_GetCell](../macro/editor_getcell) and [Editor\_SetCell](../macro/editor_setcell)
 inline functions ( [EE\_GET\_CELL](../message/ee_get_cell) and [EE\_SET\_CELL](../message/ee_set_cell) messages).
 
-```
+```cpp
 typedef struct _GET_CELL_INFO {
 	UINT_PTR cch;
 	UINT flags;

@@ -6,14 +6,14 @@ Specifies a string to replace with.
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = item.Replace;
 item.Replace = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = item.Replace
 item.Replace = s
 ```

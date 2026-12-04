@@ -25,12 +25,12 @@ EEID_CLOSE_TAB (23246)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23246);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23246
 ```

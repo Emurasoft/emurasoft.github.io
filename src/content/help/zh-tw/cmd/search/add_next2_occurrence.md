@@ -25,12 +25,12 @@ EEID_ADD_NEXT2_OCCURRENCE (4605)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4605);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4605
 ```

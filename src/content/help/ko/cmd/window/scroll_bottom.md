@@ -25,12 +25,12 @@ EEID_SCROLL_BOTTOM (3865)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3865);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3865
 ```

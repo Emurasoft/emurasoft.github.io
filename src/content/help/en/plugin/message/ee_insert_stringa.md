@@ -5,7 +5,7 @@ message explicitly or use the
 [Editor\_InsertStringA macro](../macro/editor_insertstringa), [Editor\_InsertA macro](../macro/editor_inserta), or
 [Editor\_OverwriteA](../macro/editor_overwritea) inline function.
 
-```
+```cpp
 EE_INSERT_STRINGA
 wParam = nInsertType;
 lParam = (LPARAM) (LPCSTR) szString;

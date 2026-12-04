@@ -31,12 +31,12 @@ EEID_SELECT_LOGICAL_LINE (4437)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4437);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4437
 ```

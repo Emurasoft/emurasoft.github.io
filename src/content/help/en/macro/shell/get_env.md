@@ -6,13 +6,13 @@ Retrieves an environment variable.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = shell.GetEnv( strName );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = shell.GetEnv( strName )
 ```
 
@@ -26,13 +26,13 @@ The name of the environment variable.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = shell.GetEnv( "OPENAI_API_KEY" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = shell.GetEnv( "OPENAI_API_KEY" )
 ```
 

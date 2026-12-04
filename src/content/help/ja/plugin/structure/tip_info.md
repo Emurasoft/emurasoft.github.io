@@ -2,7 +2,7 @@
 
 [EE\_SHOW\_TIP](../message/ee_show_tip) メッセージで使用します。
 
-```
+```cpp
 typedef struct _TIP_INFO {
 	UINT cbSize;
 	LPCWSTR pszTip;

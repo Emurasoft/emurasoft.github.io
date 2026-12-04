@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bOverwrite = document.selection.OverwriteMode;
 document.selection.OverwriteMode = bOverwrite;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bOverwrite = document.selection.OverwriteMode
 document.selection.OverwriteMode = bOverwrite
 ```

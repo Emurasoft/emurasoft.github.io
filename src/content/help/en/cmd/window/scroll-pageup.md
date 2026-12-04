@@ -25,12 +25,12 @@ EEID_SCROLL_PAGE_UP (3866)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3866);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3866
 ```

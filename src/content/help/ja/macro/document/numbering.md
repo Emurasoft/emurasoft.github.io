@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.Numbering( strFirst, strInc, nMaxLines [, nFlags ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 ```
 

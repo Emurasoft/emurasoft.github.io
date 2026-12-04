@@ -6,14 +6,14 @@ Retrieves or sets the flag to keep running the macro while using V8.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = shell.KeepRunning;
 shell.KeepRunning = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = shell.KeepRunning
 shell.KeepRunning = b
 ```

@@ -25,12 +25,12 @@ EEID_VIEW_CR_LF_SEPARATE (4537)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4537);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4537
 ```

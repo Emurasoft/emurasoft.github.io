@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.AddFind( strFind, nFlags, nExFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.AddFind( strFind, nFlags, nExFlags )
 ```
 

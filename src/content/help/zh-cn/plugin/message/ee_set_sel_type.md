@@ -2,7 +2,7 @@
 
 设置选区状态的类型。你能明确地发送该消息或用 [Editor\_SetSelType](../macro/editor_setseltype) 内联函数或 [Editor\_SetSelTypeEx](../macro/editor_setseltypeex) 内联函数。
 
-```
+```cpp
 EE_SET_SEL_TYPE
 wParam = (WPARAM) (BOOL) bNeedAlways;
 lParam = (LPARAM) nSelType;

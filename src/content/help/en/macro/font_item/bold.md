@@ -6,14 +6,14 @@ True if the font is formatted as Bold.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.Bold;
 item.Bold = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.Bold
 item.Bold = b
 ```

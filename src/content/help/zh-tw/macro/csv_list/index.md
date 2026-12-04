@@ -22,7 +22,7 @@ CsvList 集合提供 [**Csv** 對象](../csv/index) 的集合。
 
 ### \[JavaScript\]
 
-```
+```javascript
 csvs = new Enumerator( editor.CsvList );
 for( ; !csvs.atEnd(); csvs.moveNext() ){
 item = csvs.item();
@@ -32,7 +32,7 @@ alert( item.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In editor.CsvList
 alert item.Name
 Next

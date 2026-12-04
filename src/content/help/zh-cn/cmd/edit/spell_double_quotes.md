@@ -25,12 +25,12 @@ EEID_SPELL_DOUBLE_QUOTES (4515)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4515);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4515
 ```

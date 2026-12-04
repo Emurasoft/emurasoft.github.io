@@ -27,12 +27,12 @@ EEID_ENCODE_HTML_CHAR_REF (4525)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4525);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4525
 ```

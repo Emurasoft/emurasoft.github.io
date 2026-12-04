@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = object.ColorList;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list = object.ColorList
 ```
 

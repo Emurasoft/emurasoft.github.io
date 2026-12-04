@@ -25,12 +25,12 @@ From EEID_PLUG_IN1 through EEID_PLUG_IN1 + 255 （从 5632 到 5632 + 255）```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(5632+i);  // i 是从 0 到 255 的整数
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 5632+i  ' i 是从 0 到 255 的整数
 ```

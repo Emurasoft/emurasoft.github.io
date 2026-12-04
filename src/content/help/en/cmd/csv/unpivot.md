@@ -26,12 +26,12 @@ EEID_UNPIVOT (4083)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4083);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4083
 ```

@@ -11,14 +11,14 @@ The variable n is assigned the value 6 if YES button is selected, 7 if NO button
 
 ### \[JavaScript (JScript)\]
 
-```
+```javascript
 WshShell = new ActiveXObject( "WScript.Shell" );
 n = WshShell.Popup( "Continue?", 0, "EmEditor", 3 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set WshShell = CreateObject( "WScript.Shell" )
 n = WshShell.Popup( "Continue?", 0, "EmEditor", 3 )
 ```

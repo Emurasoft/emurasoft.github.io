@@ -6,14 +6,14 @@ Returns or sets the width of the window.
 
 ### \[JavaScript\]
 
-```
+```javascript
 width = wnd.Width;
 wnd.Width = width;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 width = wnd.Width
 wnd.Width = width
 ```

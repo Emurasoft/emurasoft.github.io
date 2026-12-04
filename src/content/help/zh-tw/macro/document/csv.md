@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 mycsv = document.Csv;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set mycsv = document.Csv
 ```
 

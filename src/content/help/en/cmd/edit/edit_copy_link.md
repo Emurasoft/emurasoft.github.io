@@ -28,12 +28,12 @@ EEID_EDIT_COPY_LINK (4140)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.CopyLink();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.CopyLink
 ```

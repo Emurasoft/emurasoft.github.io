@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.NoWrap;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 obj = object.NoWrap
 ```
 

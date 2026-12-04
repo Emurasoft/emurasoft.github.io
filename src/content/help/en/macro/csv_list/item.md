@@ -6,13 +6,13 @@ Retrieves the [**Csv** object](../csv/index) of the specified index.
 
 ### \[JavaScript\]
 
-```
+```javascript
 doc = editor.CsvList.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 doc = editor.CsvList.Item( Index )
 ```
 
@@ -26,13 +26,13 @@ Specifies the index of the Csv object as a one-based integer.
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "Name for the first Csv object: " + editor.CsvList.Item(1).Name );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "Name for the first Csv object: " & editor.CsvList.Item(1).Name
 ```
 

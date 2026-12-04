@@ -7,14 +7,14 @@ Corresponds to the **Show Scroll Bars Only in Active Pane** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowOnlyActive;
 object.ShowOnlyActive = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowOnlyActive
 object.ShowOnlyActive = b
 ```

@@ -6,13 +6,13 @@ A read-only value that contains the matched value or text.
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = m.Value;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = m.Value;
 ```
 

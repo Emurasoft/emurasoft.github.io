@@ -27,12 +27,12 @@ EEID_WRAP_BY_WINDOW (4210)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4210);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4210
 ```

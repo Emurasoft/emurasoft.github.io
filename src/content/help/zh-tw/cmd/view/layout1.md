@@ -25,12 +25,12 @@ EEID_LAYOUT1 (22592)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(22592);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 22592
 ```

@@ -25,12 +25,12 @@ EEID_FINDBAR_FIND_DLG (4070)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4070);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4070
 ```

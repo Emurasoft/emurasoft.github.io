@@ -29,12 +29,12 @@ EEID_LOCK_도구 모음S (4341)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4341);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4341
 ```

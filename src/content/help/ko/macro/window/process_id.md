@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 id = wnd.ProcessID;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 id = wnd.ProcessID
 ```
 

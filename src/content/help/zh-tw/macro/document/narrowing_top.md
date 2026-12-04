@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = document.NarrowingTop;
 document.NarrowingTop = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = document.NarrowingTop
 document.NarrowingTop = n
 ```

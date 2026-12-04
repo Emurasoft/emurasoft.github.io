@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_VALIDATION (9062)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9062);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9062
 ```

@@ -2,7 +2,7 @@
 
 检索活动字符串。你能明确地发送该消息或用 [Editor\_GetActiveString](../macro/editor_getactivestring) 内联函数。
 
-```
+```cpp
 EE_GET_ACTIVE_STRING
 wParam = (WPARAM) 0;
 lParam = (LPARAM) (ACTIVE_STRING_INFO*) pInfo;

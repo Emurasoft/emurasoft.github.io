@@ -6,14 +6,14 @@ Sets or retrieves a flag indicating the overwrite or insert mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bOverwrite = document.selection.OverwriteMode;
 document.selection.OverwriteMode = bOverwrite;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bOverwrite = document.selection.OverwriteMode
 document.selection.OverwriteMode = bOverwrite
 ```

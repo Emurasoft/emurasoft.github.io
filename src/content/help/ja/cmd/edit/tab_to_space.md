@@ -27,12 +27,12 @@ EEID_TAB_TO_SPACE (4253)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4253);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4253
 ```

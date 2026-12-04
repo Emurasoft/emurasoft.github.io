@@ -27,12 +27,12 @@ EEID_SAVE_WORKSPACE_EXIT_ALL (4331)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4331);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4331
 ```

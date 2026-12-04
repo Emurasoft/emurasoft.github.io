@@ -26,12 +26,12 @@ EEID_VIEW_LINE_NUMBERS (4530)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4530);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4530
 ```

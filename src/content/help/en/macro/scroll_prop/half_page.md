@@ -7,14 +7,14 @@ Corresponds to the **Scroll Half Page** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.HalfPage;
 object.HalfPage = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.HalfPage
 object.HalfPage = b
 ```

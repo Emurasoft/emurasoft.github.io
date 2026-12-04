@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_FORMAT (9056)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9056);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9056
 ```

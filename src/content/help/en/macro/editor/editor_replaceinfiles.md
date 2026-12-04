@@ -6,13 +6,13 @@ Replaces text in multiple files.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nFound = editor.ReplaceInFiles strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ]
 ```
 

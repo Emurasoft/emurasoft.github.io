@@ -26,12 +26,12 @@ EEID_ADD_QUOTES (3966)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3966);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3966
 ```

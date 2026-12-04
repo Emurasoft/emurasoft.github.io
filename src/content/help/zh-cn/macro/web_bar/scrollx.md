@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 xPos = WebBar.scrollX;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 xPos = WebBar.scrollX
 ```
 

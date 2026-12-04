@@ -28,12 +28,12 @@ EEID_UNINDENT (4359)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.UnIndent();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.UnIndent
 ```

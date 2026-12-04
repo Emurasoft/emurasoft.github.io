@@ -2,7 +2,7 @@
 
 顯示或隱藏大綱。您能明確地發送該消息或用 [Editor\_ShowOutline](../macro/editor_showoutline) 內嵌函式。
 
-```
+```cpp
 EE_SHOW_OUTLINE
 wParam = (WPARAM) (INT_PTR) nFlags;
 lParam = 0;

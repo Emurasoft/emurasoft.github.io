@@ -4,7 +4,7 @@ Sets the origin point of the selection. You can send this message explicitly or 
 using the [Editor\_SetAnchorPos](../macro/editor_setanchorpos)
 inline function.
 
-```
+```cpp
 EE_SET_ANCHOR_POS
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

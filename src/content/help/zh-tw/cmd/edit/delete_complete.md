@@ -25,12 +25,12 @@ EEID_DELETE_COMPLETE (3961)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3961);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3961
 ```

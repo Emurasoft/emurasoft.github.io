@@ -25,12 +25,12 @@ EEID_SHIFT_PAGEUP (4178)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.PageUp(true,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.PageUp true,1
 ```

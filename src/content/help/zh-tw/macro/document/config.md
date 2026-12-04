@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 cfg = document.Config;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set cfg = document.Config
 ```
 

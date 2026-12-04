@@ -6,13 +6,13 @@ Replaces a string in the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 ```
 

@@ -6,13 +6,13 @@ Retrieves the data in the specified format from the Clipboard.
 
 ### \[JavaScript\]
 
-```
+```javascript
 sData = clipboardData.getData( sDataFormat, iPos );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 sData = clipboardData.getData( sDataFormat, iPos )
 ```
 
@@ -37,13 +37,13 @@ Optional. Specifies the position in the Clipboard history if you want to retriev
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = clipboardData.getData("Text");
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = clipboardData.getData("Text")
 ```
 
@@ -52,7 +52,7 @@ The following macro displays the clipboard history, and selecting an item will i
 
 ### \[JavaScript\]
 
-```
+```javascript
 menu = CreatePopupMenu();
 i = 0;
 do {
@@ -73,7 +73,7 @@ The following macro pastes the clipboard contents as HTML format.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = clipboardData.getData("html");
 document.selection.Text = str;
 ```

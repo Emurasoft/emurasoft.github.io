@@ -7,14 +7,14 @@ Corresponds to the **Word**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.WordWrap;
 object.WordWrap = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = object.WordWrap
 object.WordWrap = str
 ```

@@ -26,12 +26,12 @@ EEID_EDIT_COPY_DESELECT (4128)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4128);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4128
 ```

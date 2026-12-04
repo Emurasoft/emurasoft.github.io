@@ -6,13 +6,13 @@ Closes the window.
 
 ### \[JavaScript\]
 
-```
+```javascript
 close();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 close
 ```
 

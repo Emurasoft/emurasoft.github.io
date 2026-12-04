@@ -8,14 +8,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 WshNetwork = new ActiveXObject( "WScript.Network" );
 alert( "User Name = " + WshNetwork.UserName );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set WshNetwork = CreateObject( "WScript.Network" )
 alert "User Name = " & WshNetwork.UserName
 ```

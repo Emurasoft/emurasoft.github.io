@@ -13,7 +13,7 @@ Configs 集合提供 [**Config** 对象](../config/index) 的集合。
 
 ### \[JavaScript\]
 
-```
+```javascript
 cfgs = new Enumerator( editor.Configs );
 for( ; !cfgs.atEnd(); cfgs.moveNext() ){
 cfg = cfgs.item();
@@ -23,7 +23,7 @@ alert( cfg.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each cfg In editor.Configs
 alert cfg.Name
 Next

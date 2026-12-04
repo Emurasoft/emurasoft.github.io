@@ -26,12 +26,12 @@ EEID_CUSTOMIZE_AI_LIST (9073)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9073);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9073
 ```

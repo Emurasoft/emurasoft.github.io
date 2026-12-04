@@ -6,13 +6,13 @@ Retrieves the string associated with the specified command.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = editor.QueryStringByID( nID );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = editor.QueryStringByID( nID )
 ```
 

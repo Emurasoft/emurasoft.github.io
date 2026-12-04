@@ -26,12 +26,12 @@ EEID_FILTERBAR_BOOKMARK (3927)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3927);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3927
 ```

@@ -26,12 +26,12 @@ EEID_FILTERBAR_REG_EXP(3908)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3908);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3908
 ```

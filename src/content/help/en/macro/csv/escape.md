@@ -6,14 +6,14 @@ Corresponds to the **Use Escape Character** check box in the [**CSV** page](../.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Escape;
 object.Escape = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Escape
 object.Escape = b
 ```

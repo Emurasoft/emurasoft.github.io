@@ -26,12 +26,12 @@ EEID_WINDOW_BOTTOM (4293)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4293);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4293
 ```

@@ -28,12 +28,12 @@ EEID_DECREASE_FONT_SIZE (4374)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4374);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4374
 ```

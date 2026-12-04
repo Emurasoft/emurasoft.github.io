@@ -27,12 +27,12 @@ EEID_NEW_GROUP_VERT (4395)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4395);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4395
 ```

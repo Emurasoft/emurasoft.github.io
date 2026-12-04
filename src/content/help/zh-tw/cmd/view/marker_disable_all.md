@@ -25,12 +25,12 @@ EEID_MARKER_DISABLE_ALL (4586)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4586);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4586
 ```

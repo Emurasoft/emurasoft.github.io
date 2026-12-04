@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 c = item.Max;
 item.Max = c;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 c = item.Max
 item.Max = c
 ```

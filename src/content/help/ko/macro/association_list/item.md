@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 item = list.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 item = list.Item( Index )
 ```
 

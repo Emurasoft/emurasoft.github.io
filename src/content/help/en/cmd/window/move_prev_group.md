@@ -26,12 +26,12 @@ EEID_MOVE_PREV_GROUP (4396)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4396);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4396
 ```

@@ -26,12 +26,12 @@ EEID_FINDBAR_BROWSE_EXP_R (4568)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4568);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4568
 ```

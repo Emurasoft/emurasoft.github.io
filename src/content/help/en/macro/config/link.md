@@ -6,13 +6,13 @@ Retrieves the [LinkProp object](../link_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Link;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Link
 ```
 

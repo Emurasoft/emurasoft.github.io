@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.IgnoreColor;
 object.IgnoreColor = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.IgnoreColor
 object.IgnoreColor = b
 ```

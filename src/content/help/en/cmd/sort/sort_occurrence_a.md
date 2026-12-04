@@ -25,12 +25,12 @@ EEID_SORT_OCCURRENCE_A (4001)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4001);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4001
 ```

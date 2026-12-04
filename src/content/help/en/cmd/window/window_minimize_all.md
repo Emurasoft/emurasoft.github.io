@@ -26,12 +26,12 @@ EEID_WINDOW_MINIMIZE_ALL (4244)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4244);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4244
 ```

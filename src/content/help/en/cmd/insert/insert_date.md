@@ -27,12 +27,12 @@ EEID_INSERT_DATE (4137)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 document.selection.InsertDate(eeDateTimeDate);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 document.selection.InsertDate eeDateTimeDate
 ```

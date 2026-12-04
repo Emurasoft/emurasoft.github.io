@@ -7,14 +7,14 @@ Corresponds to the **Detect CSV (Comma-Separated)** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DetectCSV;
 object.DetectCSV = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DetectCSV
 object.DetectCSV = b
 ```

@@ -25,12 +25,12 @@ EEID_SELECT_ALL_OCCURRENCES (4603)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4603);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4603
 ```

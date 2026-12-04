@@ -6,13 +6,13 @@ Deletes one or more specified folders and their contents. The specified folder i
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.DeleteFolder( strFolder );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.DeleteFolder strFolder
 ```
 
@@ -26,13 +26,13 @@ The name of the folder to delete. It can contain wildard characters in the last 
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.DeleteFolder( "C:\\\\Test\\\\folder" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.DeleteFolder "C:\\Test\\folder"
 ```
 

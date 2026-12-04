@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowRuler;
 object.ShowRuler = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowRuler
 object.ShowRuler = b
 ```

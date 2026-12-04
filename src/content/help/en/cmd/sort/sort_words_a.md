@@ -25,12 +25,12 @@ EEID_SORT_WORDS_A (3945)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3945);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3945
 ```

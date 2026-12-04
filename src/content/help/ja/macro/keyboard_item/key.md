@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 key = item.Key;
 item.Key = key;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 key = item.Key
 item.Key = key
 ```

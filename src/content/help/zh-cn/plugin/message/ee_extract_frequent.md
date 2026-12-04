@@ -2,7 +2,7 @@
 
 将常用字符串提取到新文档中。你可以明确地发送该消息或用 [Editor\_ExtractFrequent](../macro/editor_extractfrequent) 内联函数。
 
-```
+```cpp
 EE_EXTRACT_FREQUENT
 wParam = (WPARAM) (EXTRACT_FREQUENT_INFO*) pInfo;
 lParam = 0;

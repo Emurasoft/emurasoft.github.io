@@ -6,13 +6,13 @@ Imports a TSV file to the collection.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Import( strFileName[, bAppend ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Import strFileName[, bAppend ]
 ```
 
@@ -30,7 +30,7 @@ Specifies whether the method imports a file and appends the filters to the exist
 
 ### \[JavaScript\]
 
-```
+```javascript
 var filters = document.filters;
 filters.Import( "E:\\Test\\filter.tsv" );
 document.filters = filters;
@@ -38,7 +38,7 @@ document.filters = filters;
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set filters = document.filters
 filters.Import "E:\\Test\\filter.tsv"
 document.filters = filters

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.LineOpen( [ bAbove ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.LineOpen [ bAbove ]
 ```
 

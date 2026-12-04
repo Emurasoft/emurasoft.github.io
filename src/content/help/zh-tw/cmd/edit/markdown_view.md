@@ -26,12 +26,12 @@ EEID_MARKDOWN_VIEW (23255)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23255);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23255
 ```

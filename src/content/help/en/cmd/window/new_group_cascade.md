@@ -26,12 +26,12 @@ EEID_NEW_GROUP_CASCADE (4393)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4393);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4393
 ```

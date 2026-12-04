@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = wnd.ClassName;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = wnd.ClassName
 ```
 

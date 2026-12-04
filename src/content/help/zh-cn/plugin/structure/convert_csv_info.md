@@ -2,7 +2,7 @@
 
 用于 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 消息。
 
-```
+```cpp
 typedef struct _CONVERT_CSV_INFO {
 	UINT cbSize;
 	int iDestMode;

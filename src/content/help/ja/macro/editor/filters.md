@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 f = editor.filters;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set f = editor.filters
 ```
 

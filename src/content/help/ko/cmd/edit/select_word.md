@@ -26,12 +26,12 @@ EEID_SELECT_WORD (4251)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectWord();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectWord
 ```

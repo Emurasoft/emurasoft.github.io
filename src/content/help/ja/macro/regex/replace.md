@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 strResult = reg.Replace( strText, strReplace );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strResult = reg.Replace( strText, strReplace )
 ```
 
@@ -34,7 +34,7 @@ _strReplace_
 
 ### \[JavaScript\]
 
-```
+```javascript
 re = editor.regex;
 re.Engine = eeExFindRegexOnigmo;
 re.Pattern = "([A-Z0-9.\%+-]+)@([A-Z0-9.-]+\\\.[A-Z]{2,})";
@@ -49,7 +49,7 @@ alert( strNew );
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
 re.Pattern = "([A-Z0-9.\%+-]+)@([A-Z0-9.-]+\\.[A-Z]{2,})"

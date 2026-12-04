@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_HELP (9070)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9070);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9070
 ```

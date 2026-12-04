@@ -7,14 +7,14 @@ Corresponds to the **Monitor Interval** text box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.MonitorInterval;
 object.MonitorInterval = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.MonitorInterval
 object.MonitorInterval = n
 ```

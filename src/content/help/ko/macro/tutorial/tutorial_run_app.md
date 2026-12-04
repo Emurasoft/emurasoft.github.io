@@ -8,7 +8,7 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 WshShell = new ActiveXObject( "WScript.Shell" );
 WshShell.Run( "calc.exe" );
 Sleep( 1000 );
@@ -25,7 +25,7 @@ shell.SendKeys( "=" );
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set WshShell = CreateObject( "WScript.Shell" )
 WshShell.Run "calc.exe"
 Sleep 1000

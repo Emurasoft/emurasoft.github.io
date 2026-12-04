@@ -30,12 +30,12 @@ EEID_CHARSET_ARABIC (8705)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8705);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8705
 ```

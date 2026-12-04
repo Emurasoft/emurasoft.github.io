@@ -25,12 +25,12 @@ EEID_COMPARE_NEXT_CHAR (4090)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4090);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4090
 ```

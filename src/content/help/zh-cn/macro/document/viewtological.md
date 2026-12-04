@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 point = document.ViewToLogical( x, y );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 point = document.ViewToLogical( x, y )
 ```
 
@@ -30,7 +30,7 @@ _y_
 
 ### \[JavaScript\]
 
-```
+```javascript
 point = document.ViewToLogical( 10, 1 );
 x = point.x;
 y = point.y;
@@ -38,7 +38,7 @@ y = point.y;
 
 ### \[VBScript\]
 
-```
+```vbscript
 point = document.ViewToLogical( 10, 1 )
 x = point.x
 y = point.y

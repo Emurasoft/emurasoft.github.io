@@ -7,14 +7,14 @@ Corresponds to the **Comments**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.CommentEnd;
 object.CommentEnd = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.CommentEnd
 object.CommentEnd = b
 ```

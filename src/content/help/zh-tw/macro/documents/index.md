@@ -13,7 +13,7 @@ Documents 集合在一個框架視窗中提供文檔對象的集合。
 
 ### \[JavaScript\]
 
-```
+```javascript
 docs = new Enumerator( editor.Documents );
 for( ; !docs.atEnd(); docs.moveNext() ){
 doc = docs.item();
@@ -23,7 +23,7 @@ alert( doc.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each doc In editor.Documents
 alert doc.FullName
 Next

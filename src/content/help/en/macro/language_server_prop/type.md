@@ -6,14 +6,14 @@ Corresponds to the **Document Type** drop-down list box in the [**Language Serve
 
 ### \[JavaScript\]
 
-```
+```javascript
 type = object.Type;
 object.Type = type;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 type = object.Type
 object.Type = type
 ```

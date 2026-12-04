@@ -26,12 +26,12 @@ EEID_CUSTOMIZE_FAVORITES (9072)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9072);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9072
 ```

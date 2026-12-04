@@ -6,13 +6,13 @@ PrintList 개체를 검색합니다.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = object.PrintList;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list = object.PrintList
 ```
 

@@ -26,12 +26,12 @@ EEID_DELETE_DUPLICATE (4564)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.DeleteDuplicates("",0);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.DeleteDuplicates "",0
 ```

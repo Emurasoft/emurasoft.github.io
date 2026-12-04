@@ -6,13 +6,13 @@ Moves the cursor the specified number of characters to the right.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.CharRight( [ bExtend [, nCount ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.CharRight [ bExtend [, nCount ] ]
 ```
 

@@ -15,14 +15,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = reg.Engine;
 reg.Engine = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = reg.Engine;
 reg.Engine = n;
 ```

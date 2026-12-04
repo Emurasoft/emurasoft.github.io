@@ -2,7 +2,7 @@
 
 蚚衾 [EVENT\_HISTORY 奀潔](../event/index) 笢﹝
 
-```
+```cpp
 typedef struct _HISTORY_INFO {
 	size_t cbSize;
 	UINT nFlags;

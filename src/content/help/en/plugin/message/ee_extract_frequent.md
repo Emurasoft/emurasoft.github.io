@@ -3,7 +3,7 @@
 Extracts frequently used strings into a new document. You can send this message
 explicitly or use the [Editor\_ExtractFrequent](../macro/editor_extractfrequent) inline function.
 
-```
+```cpp
 EE_EXTRACT_FREQUENT
 wParam = (WPARAM) (EXTRACT_FREQUENT_INFO*) pInfo;
 lParam = 0;

@@ -26,12 +26,12 @@ EEID_MARKDOWN_REMOVE_HYPERLINKS (23272)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23272);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23272
 ```

@@ -22,7 +22,7 @@ CsvList collection provides a collection of [**Csv** objects](../csv/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 csvs = new Enumerator( editor.CsvList );
 for( ; !csvs.atEnd(); csvs.moveNext() ){
 item = csvs.item();
@@ -32,7 +32,7 @@ alert( item.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In editor.CsvList
 alert item.Name
 Next

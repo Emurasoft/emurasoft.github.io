@@ -7,13 +7,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Display;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Display
 ```
 

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd = wnd.Parent;
 wnd.Parent = wnd;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd = wnd.Parent
 wnd.Parent = wnd
 ```

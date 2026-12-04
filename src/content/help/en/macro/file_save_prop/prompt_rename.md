@@ -6,14 +6,14 @@ Corresponds to the **Prompt before Deleting an Old File when Renaming** check bo
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.PromptRename;
 object.PromptRename = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.PromptRename
 object.PromptRename = b
 ```

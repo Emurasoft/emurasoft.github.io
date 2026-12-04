@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = object.KinsokuBegin;
 object.KinsokuBegin = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = object.KinsokuBegin
 object.KinsokuBegin = str
 ```

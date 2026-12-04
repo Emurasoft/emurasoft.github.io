@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.LineNumbersZeroBase;
 object.LineNumbersZeroBase = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.LineNumbersZeroBase
 object.LineNumbersZeroBase = b
 ```

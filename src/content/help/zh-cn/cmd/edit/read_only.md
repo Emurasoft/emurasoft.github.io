@@ -28,7 +28,7 @@ EEID_READ_ONLY (4113)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.ReadOnly=true;
 或
 document.ReadOnly=false;
@@ -36,7 +36,7 @@ document.ReadOnly=false;
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.ReadOnly=true
 或
 document.ReadOnly=false

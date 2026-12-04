@@ -28,12 +28,12 @@ EEID_FIND_PREV_UNICODE (4376)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4376);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4376
 ```

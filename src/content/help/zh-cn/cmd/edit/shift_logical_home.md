@@ -26,12 +26,12 @@ EEID_SHIFT_LOGICAL_HOME (4181)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 document.selection.StartOfLine(true,eeLineLogical);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 document.selection.StartOfLine true,eeLineLogical
 ```

@@ -25,12 +25,12 @@ EEID_FORMAT_SELECTION (23245)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23245);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23245
 ```

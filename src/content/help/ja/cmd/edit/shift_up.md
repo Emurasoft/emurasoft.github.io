@@ -25,12 +25,12 @@ EEID_SHIFT_UP (4176)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 document.selection.LineUp(true,1);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 document.selection.LineUp true,1
 ```

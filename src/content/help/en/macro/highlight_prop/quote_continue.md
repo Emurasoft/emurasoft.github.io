@@ -7,14 +7,14 @@ in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Config
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.QuoteContinue;
 object.QuoteContinue = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.QuoteContinue
 object.QuoteContinue = b
 ```

@@ -2,7 +2,7 @@
 
 [EE\_EDIT\_TEMP](../message/ee_edit_temp) メッセージ と [EVENT\_TEMP\_SAVING イベント](../event/index) で使用します。
 
-```
+```cpp
 typedef struct _TEMP_INFO {
 	size_t cbSize;
 	LPCWSTR pszTempText;

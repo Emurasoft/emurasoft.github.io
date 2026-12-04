@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.CopyLink();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.CopyLink
 ```
 

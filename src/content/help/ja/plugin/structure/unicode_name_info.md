@@ -2,7 +2,7 @@
 
 [EE\_GET\_UNICODE\_NAME メッセージ](../message/ee_get_unicode_name) で使用します。
 
-```
+```cpp
 typedef struct _UNICODE_NAME_INFO {
 	UINT cbSize;
 	int cchBuf;

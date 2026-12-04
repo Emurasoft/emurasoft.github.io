@@ -7,14 +7,14 @@ after the tab is enabled or disabled.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bEnableTab = editor.EnableTab;
 editor.EnableTab = bEnableTab;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bEnableTab = editor.EnableTab
 editor.EnableTab = bEnableTab
 ```

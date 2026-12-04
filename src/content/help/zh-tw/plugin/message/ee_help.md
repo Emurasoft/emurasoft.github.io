@@ -2,7 +2,7 @@
 
 顯示說明中的指定頁面。您能明確地發送該消息或用 [Editor\_Help](../macro/editor_help) 內嵌函式。
 
-```
+```cpp
 EE_HELP
 wParam = 0
 (LPCTSTR)lParam = szPageURL

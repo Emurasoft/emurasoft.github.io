@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.NoSpaceEdge;
 object.NoSpaceEdge = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.NoSpaceEdge
 object.NoSpaceEdge = b
 ```

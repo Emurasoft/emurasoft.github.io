@@ -2,7 +2,7 @@
 
 [EE\_REG\_QUERY\_VALUE メッセージ](../message/ee_reg_query_value) で使用します。
 
-```
+```cpp
 typedef struct _REG_QUERY_VALUE_INFO {
 	size_t cbSize;
 	DWORD dwKey;

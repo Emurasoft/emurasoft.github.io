@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = ScriptFullName;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = ScriptFullName
 ```
 

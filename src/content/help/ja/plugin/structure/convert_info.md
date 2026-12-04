@@ -2,7 +2,7 @@
 
 [EE\_CONVERT\_EX メッセージ](../message/ee_convert_ex) で使用します。
 
-```
+```cpp
 typedef struct _CONVERT_INFO {
 	UINT cbSize;
 	UINT nFlags;

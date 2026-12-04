@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = wnd.Valid;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = wnd.Valid
 ```
 

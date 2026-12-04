@@ -25,12 +25,12 @@ EEID_NEXT_ZORDER_DOC (4544)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4544);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4544
 ```

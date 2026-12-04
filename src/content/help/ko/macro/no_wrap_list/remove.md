@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Remove( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Remove Index
 ```
 

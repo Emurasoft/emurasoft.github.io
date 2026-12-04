@@ -27,12 +27,12 @@ EEID_NEW_PASTE_PREFIX_RETURN (4272)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4272);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4272
 ```

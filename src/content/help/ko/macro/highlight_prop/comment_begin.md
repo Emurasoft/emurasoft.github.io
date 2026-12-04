@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = object.CommentBegin;
 object.CommentBegin = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = object.CommentBegin
 object.CommentBegin = str
 ```

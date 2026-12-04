@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = CombineHistory;
 CombineHistory = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = CombineHistory
 CombineHistory = b;
 ```
@@ -22,7 +22,7 @@ CombineHistory = b;
 
 ### \[JavaScript\]
 
-```
+```javascript
 CombineHistory = true;
 document.writeln( "ABC" );
 document.writeln( "DEF" );
@@ -31,7 +31,7 @@ CombineHistory = false;
 
 ### \[VBScript\]
 
-```
+```vbscript
 CombineHistory = True
 document.writeln "ABC"
 document.writeln "DEF"

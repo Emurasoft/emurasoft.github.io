@@ -29,12 +29,12 @@ EEID_FILE_SAVE_JIS (4103)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4103);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4103
 ```

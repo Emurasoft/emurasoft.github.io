@@ -25,12 +25,12 @@ EEID_REMOVE_EMPTY_LINES (4029)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4029);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4029
 ```

@@ -2,7 +2,7 @@
 
 检索指定字符或字符串的 Unicode 名。你能明确地发送该消息或用 [Editor\_GetUnicodeName 内联函数](../macro/editor_getunicodename)。
 
-```
+```cpp
 EE_GET_UNICODE_NAME
 wParam = (WPARAM)(UNICODE_NAME_INFO*)pUNI;
 lParam = 0;

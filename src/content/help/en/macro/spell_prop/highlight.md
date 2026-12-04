@@ -7,14 +7,14 @@ Corresponds to the **Highlight** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Highlight;
 object.Highlight = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Highlight
 object.Highlight = b
 ```

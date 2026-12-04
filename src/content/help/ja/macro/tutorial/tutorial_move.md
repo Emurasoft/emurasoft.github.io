@@ -6,7 +6,7 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text = "EmEditor supports macros.";
 document.selection.NewLine();
 document.selection.Text = "\tEmEditor is a text editor.";
@@ -15,7 +15,7 @@ document.selection.CharLeft( false, 12 );
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text = "EmEditor supports macros."
 document.selection.NewLine
 document.selection.Text = Chr(9) & "EmEditor is a text editor."

@@ -26,12 +26,12 @@ EEID_FINDBAR_FIND_NEXT (4570)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4570);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4570
 ```

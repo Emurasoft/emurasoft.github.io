@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Link;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Link
 ```
 

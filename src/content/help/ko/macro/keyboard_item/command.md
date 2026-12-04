@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Command;
 item.Command = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Command
 item.Command = n
 ```

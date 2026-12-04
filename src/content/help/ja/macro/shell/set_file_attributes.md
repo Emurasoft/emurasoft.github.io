@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.SetFileAttributes( strFile, nAttr );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.SetFileAttributes strFile, nAttr
 ```
 
@@ -39,13 +39,13 @@ _nAttr_
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.SetFileAttributes( "C:\\\\Test\\\\file.txt" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.SetFileAttributes "C:\\Test\\file.txt"
 ```
 

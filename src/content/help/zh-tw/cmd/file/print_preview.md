@@ -26,12 +26,12 @@ EEID_PRINT_PREVIEW (4286)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4286);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4286
 ```

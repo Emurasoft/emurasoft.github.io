@@ -27,12 +27,12 @@ EEID_NEXT_PAREN (4276)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.GoToBrace(false);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.GoToBrace false
 ```

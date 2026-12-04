@@ -26,12 +26,12 @@ EEID_VIEW_ALL_MARKS (4040)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4040);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4040
 ```

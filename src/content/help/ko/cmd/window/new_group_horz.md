@@ -25,12 +25,12 @@ EEID_NEW_GROUP_HORZ (4394)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4394);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4394
 ```

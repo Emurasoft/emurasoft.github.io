@@ -6,13 +6,13 @@ EmEditor の設定に応じて、レジストリまたは INI ファイルに、
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.WriteProfileInt( nKey, strConfig, strEntry, nData );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.WriteProfileInt nKey, strConfig, strEntry, nData
 ```
 

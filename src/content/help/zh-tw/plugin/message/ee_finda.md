@@ -3,7 +3,7 @@
 搜尋一個 ANSI 字符串。您能明確地發送該消息或用
 [Editor\_FindA](../macro/editor_finda) 內嵌函式。
 
-```
+```cpp
 EE_FINDA
 wParam = (WPARAM) (UINT) nFlags;
 lParam = (LPARAM) (LPCSTR) szFind;

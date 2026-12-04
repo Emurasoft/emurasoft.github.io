@@ -25,12 +25,12 @@ EEID_PROPERTY_SPELL (8975)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8975);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8975
 ```

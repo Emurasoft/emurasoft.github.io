@@ -8,14 +8,14 @@ commands. Not all commands may be available or supported.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Command;
 item.Command = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Command
 item.Command = n
 ```

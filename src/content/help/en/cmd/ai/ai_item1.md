@@ -25,13 +25,13 @@ From EEID_AI_ITEM1 through EEID_AI_ITEM1 + 1023 (from 29184 through 29184 + 1023
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(29184+i);  // i is an integer from 0 through
 1023
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 29184+i  ' i is an integer from 0 through 1023
 ```

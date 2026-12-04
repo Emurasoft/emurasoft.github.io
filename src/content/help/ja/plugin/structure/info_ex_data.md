@@ -2,7 +2,7 @@
 
 [EE\_INFO\_EX メッセージ](../message/ee_info_ex) で使用します。
 
-```
+```cpp
 typedef struct _INFO_EX_DATA {
 	UINT cbSize;
 	UINT nCmd;

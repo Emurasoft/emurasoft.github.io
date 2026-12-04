@@ -6,13 +6,13 @@ Retrieves the status of the specified virtual key.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nStatus = shell.GetKeyState( nVirtKey );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nStatus = shell.GetKeyState( nVirtKey )
 ```
 
@@ -26,7 +26,7 @@ A virtual key. If the desired virtual key is a letter or digit (A through Z, a t
 
 ### \[JavaScript\]
 
-```
+```javascript
 nStatus = shell.GetKeyState( 0x11 );  // CTRL key
 if( nStatus < 0 ) {
    alert( "the CTRL key is pressed" );
@@ -35,7 +35,7 @@ if( nStatus < 0 ) {
 
 ### \[VBScript\]
 
-```
+```vbscript
 nStatus = shell.GetKeyState( &H11 )  // CTRL key
 If nStatus < 0 Then
    alert "the CTRL key is pressed"

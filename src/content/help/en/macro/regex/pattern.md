@@ -6,14 +6,14 @@ Sets or retrieves the regular expression pattern.
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = reg.Pattern;
 reg.Pattern = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = reg.Pattern
 reg.Pattern = s
 ```

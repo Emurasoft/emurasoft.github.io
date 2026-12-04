@@ -6,13 +6,13 @@ Removes all items in the collection.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Clear();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Clear
 ```
 

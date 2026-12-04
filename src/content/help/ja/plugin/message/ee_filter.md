@@ -3,7 +3,7 @@
 指定する文字列と設定で文書にフィルターをかけます。このメッセージを直接送るか、または
 [Editor\_Filter インライン関数](../macro/editor_filter) を使うことができます。
 
-```
+```cpp
 EE_FILTER
 wParam = (WPARAM) (FILTER_INFO_EX*) pFilterInfo;
 lParam = 0;

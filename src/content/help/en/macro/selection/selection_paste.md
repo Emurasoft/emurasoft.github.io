@@ -6,13 +6,13 @@ Inserts the Clipboard contents at the cursor.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Paste( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Paste nFlags
 ```
 

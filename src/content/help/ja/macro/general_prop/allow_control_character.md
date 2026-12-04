@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.AllowControlCharacter;
 object.AllowControlCharacter = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.AllowControlCharacter
 object.AllowControlCharacter = b
 ```

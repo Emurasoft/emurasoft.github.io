@@ -26,12 +26,12 @@ EEID_UNICODE_NORM_FC (4053)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4053);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4053
 ```

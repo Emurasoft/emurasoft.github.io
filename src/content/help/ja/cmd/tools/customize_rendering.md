@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_RENDERING (9058)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9058);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9058
 ```

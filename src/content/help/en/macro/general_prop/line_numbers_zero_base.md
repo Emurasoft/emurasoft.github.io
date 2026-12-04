@@ -7,14 +7,14 @@ Corresponds to the **Show zero-based line/column numbers checkbox** check box in
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.LineNumbersZeroBase;
 object.LineNumbersZeroBase = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.LineNumbersZeroBase
 object.LineNumbersZeroBase = b
 ```

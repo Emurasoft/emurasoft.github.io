@@ -6,13 +6,13 @@ Changes the case of the selected text.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.ChangeCase( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.ChangeCase nFlags
 ```
 

@@ -26,12 +26,12 @@ EEID_INSERT_CONTROL (4197)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4197);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4197
 ```

@@ -20,7 +20,7 @@ NoWrapList collection provides a collection of [NoWrapItem objects](../no_wrap_i
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.Config.NoWrap.List );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -30,7 +30,7 @@ alert( item.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.NoWrap.List
 alert item.Name
 Next

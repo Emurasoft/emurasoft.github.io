@@ -28,12 +28,12 @@ EEID_VIEW_MARKS (4370)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4370);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4370
 ```

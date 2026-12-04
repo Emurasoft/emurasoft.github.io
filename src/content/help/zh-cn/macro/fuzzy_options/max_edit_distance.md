@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = obj.MaxEditDistance;
 obj.MaxEditDistance = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = obj.MaxEditDistance;
 obj.MaxEditDistance = n;
 ```

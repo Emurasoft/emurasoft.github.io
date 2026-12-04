@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.AddCharacterRange( nMin, nMax, sProperties, sTreatAs );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.AddCharacterRange nMin, nMax, sProperties, sTreatAs
 ```
 

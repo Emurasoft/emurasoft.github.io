@@ -6,13 +6,13 @@ Replaces multiple strings.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nFound = document.selection.BatchReplace( filters, nFlags, nExFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 ```
 

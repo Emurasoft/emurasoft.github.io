@@ -25,12 +25,12 @@ EEID_SHIFT_END (4182)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.EndOfLine(true,eeLineView);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.EndOfLine(true,eeLineView);
 ```

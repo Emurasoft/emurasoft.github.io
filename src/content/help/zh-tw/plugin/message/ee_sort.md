@@ -2,7 +2,7 @@
 
 排序文檔。你可以明確地發送該消息或用 [Editor\_Sort](../macro/editor_sort) 內嵌函式。
 
-```
+```cpp
 EE_SORT
 wParam = 0;
 lParam = (LPARAM) (SORT_INFO*) pSortInfo;
