@@ -89,8 +89,8 @@ describe('pageDepth', () => {
 });
 
 describe('English book structure', () => {
-	test('lists the 13 chapters in sidebar order', () => {
-		const { chapters } = buildBookStructure({ lang: 'en', limit: null });
+	test('lists the 13 chapters in toctree order', () => {
+		const { pages, chapters } = buildBookStructure({ lang: 'en', limit: null });
 		expect(chapters.map((chapter) => chapter.docname)).toEqual([
 			'notice/index',
 			'howto/index',
@@ -122,6 +122,11 @@ describe('English book structure', () => {
 			'About EmEditor Help',
 		]);
 		expect(chapters.every((chapter) => chapter.depth === 1)).toBe(true);
+
+		// The printed chapter numbers come from the page order, so the TOC
+		// order must follow it too.
+		const positions = chapters.map((chapter) => pages.findIndex((page) => page.docname === chapter.docname));
+		expect(positions).toEqual(positions.toSorted((left, right) => left - right));
 	});
 
 	test('orders every body page and excludes the home and license pages', () => {
@@ -132,6 +137,9 @@ describe('English book structure', () => {
 		expect(docnames.has('index')).toBe(false);
 		expect(docnames.has('about/thirdPartyLicenses')).toBe(false);
 		expect(docnames.has('404')).toBe(false);
+		const supportPosition = pages.findIndex((page) => page.docname === 'support/index');
+		expect(pages[supportPosition - 2]?.docname).toBe('support/registered_devices');
+		expect(pages[supportPosition - 1]?.docname).toBe('support/subscriptions');
 		expect(pages.map((page) => page.anchor)).toEqual(
 			pages.map((_, position) => `page-${String(position + 1).padStart(4, '0')}`),
 		);

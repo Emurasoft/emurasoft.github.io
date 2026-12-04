@@ -6,7 +6,8 @@ import type { ContentIndexItem } from '../../src/lib/content-index';
 import { HELP_ORIGIN, servedHref } from '../../src/lib/help-url';
 import { renderHelpPageFile } from '../../src/lib/markdown/render';
 import { buildChildren } from '../../src/lib/nav';
-import { getSiteDataSync, helpPageFilePath } from '../../src/lib/site';
+import { getSiteDataSync, helpPageFilePath, type LanguageSite } from '../../src/lib/site';
+import { resolveToctreeTarget, type ToctreeEntry } from '../../src/lib/toctree';
 
 export interface PdfBookOptions {
 	lang: 'en';
@@ -97,6 +98,51 @@ export function pageDepth(parents: ReadonlyMap<string, string | null>, docname: 
 	return depth;
 }
 
+/**
+ * The page order the Sphinx LaTeX build used: toctree order, except that a
+ * toctree before the page's first heading is inlined before that page. The
+ * sidebar hoists such entries too, so the chapter order in the TOC matches
+ * the page order and the printed chapter numbers.
+ */
+export function buildBookOrder(site: LanguageSite): string[] {
+	const order: string[] = [];
+	const visited = new Set<string>();
+
+	function visitEntries(fromDocname: string, entries: readonly ToctreeEntry[]): void {
+		for (const entry of entries) {
+			if (!entry.external) {
+				visitPage(resolveToctreeTarget(fromDocname, entry.target));
+			}
+		}
+	}
+
+	function visitPage(docname: string): void {
+		if (visited.has(docname)) {
+			return;
+		}
+		visited.add(docname);
+		const page = site.pages.get(docname);
+		if (page !== undefined) {
+			for (const block of page.blocks) {
+				if (block.beforeFirstHeading) {
+					visitEntries(docname, block.entries);
+				}
+			}
+		}
+		order.push(docname);
+		if (page !== undefined) {
+			for (const block of page.blocks) {
+				if (!block.beforeFirstHeading) {
+					visitEntries(docname, block.entries);
+				}
+			}
+		}
+	}
+
+	visitPage('index');
+	return order;
+}
+
 /** Select the book's pages in toctree order, with chapters and depth. */
 export function buildBookStructure(options: PdfBookOptions): BookStructure {
 	const site = getSiteDataSync(options.lang);
@@ -107,7 +153,7 @@ export function buildBookStructure(options: PdfBookOptions): BookStructure {
 			(docname) => buildChildren(options.lang, index, pages, docname).map((node) => node.docname),
 		),
 	);
-	const ordered = nav.order.filter((docname) => !EXCLUDED_DOCNAMES.has(docname));
+	const ordered = buildBookOrder(site).filter((docname) => !EXCLUDED_DOCNAMES.has(docname));
 	const selected = options.limit === null ? ordered : ordered.slice(0, options.limit);
 	const bookPages = selected.map((docname, position) => {
 		const chapter = chapterDocnames.has(docname);
