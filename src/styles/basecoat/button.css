@@ -12,7 +12,15 @@
 
 @layer components {
 	.btn {
-		@apply cursor-pointer rounded-[0.2rem] border-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink;
+		@apply cursor-pointer rounded-[0.2rem] border-0 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
+	}
+
+	/*
+	 * The top bar keeps its light nav surface in every mode, so the link accent
+	 * drops to 2.9:1 there in dark and darkest modes. nav-ink stays at 12:1.
+	 */
+	#top_nav .btn:focus-visible {
+		outline-color: var(--color-nav-ink);
 	}
 
 	/* The compact text size shared by the search button and language picker. */
