@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { assignHeadingIdsWithTargets, makeHeadingId } from './headings';
+import { assignHeadingIds, makeHeadingId } from './headings';
 
 describe('makeHeadingId', () => {
 	test('mirrors the docutils examples', () => {
@@ -30,40 +30,48 @@ describe('makeHeadingId', () => {
 	});
 });
 
-describe('assignHeadingIdsWithTargets', () => {
-	test('assigns a base ID without a target', () => {
-		expect(assignHeadingIdsWithTargets([{ text: 'Title', target: null }])).toEqual([
-			{ id: 'title', spanId: null, targetId: null },
+describe('assignHeadingIds', () => {
+	test('assigns a generated ID without an explicit one', () => {
+		expect(assignHeadingIds([{ text: 'Title', explicitId: null }])).toEqual(['title']);
+	});
+
+	test('uses a written ID verbatim instead of the generated one', () => {
+		expect(assignHeadingIds([{ text: 'Cell function (beta)', explicitId: 'cell-function-beta' }])).toEqual([
+			'cell-function-beta',
 		]);
 	});
 
-	test('uses an equal target and advances the fallback', () => {
-		expect(assignHeadingIdsWithTargets([{ text: 'Cell function (beta)', target: 'cell-function-beta' }])).toEqual([
-			{ id: 'cell-function-beta', spanId: 'id1', targetId: null },
-		]);
-	});
-
-	test('keeps a differing target as a span without advancing the fallback', () => {
+	test('reserves a written ID name for later headings', () => {
 		expect(
-			assignHeadingIdsWithTargets([
-				{ text: 'Options', target: 'commandline_options' },
-				{ text: '', target: null },
+			assignHeadingIds([
+				{ text: 'Options', explicitId: 'commandline-options' },
+				{ text: 'commandline-options', explicitId: null },
 			]),
-		).toEqual([
-			{ id: 'options', spanId: null, targetId: 'commandline-options' },
-			{ id: 'id1', spanId: null, targetId: null },
+		).toEqual(['commandline-options', 'id1']);
+	});
+
+	test('falls back for a duplicate written ID', () => {
+		expect(
+			assignHeadingIds([
+				{ text: 'First', explicitId: 'first' },
+				{ text: 'Second', explicitId: 'first' },
+			]),
+		).toEqual(['first', 'second']);
+	});
+
+	test('keeps a written ID for a non-ASCII heading', () => {
+		expect(assignHeadingIds([{ text: '制限事項', explicitId: 'fast-view-limitations' }])).toEqual([
+			'fast-view-limitations',
 		]);
 	});
 
-	test('uses the target as the ID when the text yields no identifier', () => {
+	test('advances the fallback for an empty heading', () => {
 		expect(
-			assignHeadingIdsWithTargets([
-				{ text: '各オプションの説明', target: 'commandline_options' },
-				{ text: '例', target: null },
+			assignHeadingIds([
+				{ text: '', explicitId: null },
+				{ text: 'Same', explicitId: null },
+				{ text: 'Same', explicitId: null },
 			]),
-		).toEqual([
-			{ id: 'commandline-options', spanId: 'id1', targetId: null },
-			{ id: 'id2', spanId: null, targetId: null },
-		]);
+		).toEqual(['id1', 'same', 'id2']);
 	});
 });

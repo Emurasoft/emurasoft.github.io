@@ -35,8 +35,7 @@
 | $(Lines) | 行数（不能用于 **在文件中替换**）。 |
 | $(CsvColumns) | CSV 列数（不能用于 **在文件中替换**）。 |
 
-(cell-function-beta)=
-## cell 函数 (beta)
+## cell 函数 (beta) {#cell-function-beta}
 
 如果指定了 **\\J**，则可以在 JavaScript 中使用 **cell** 函数。此函数检索指定 CSV 单元格中的文本。
 
@@ -71,13 +70,11 @@ _flags_
 | 2 | 返回的文本可以包括包围的双引号和分隔符。 |
 | 8 | _iColumn_ 和 _yLine_ 参数以 1 为基础的绝对值表示。 |
 
-(date-format-example)=
-## 日期格式示例
+## 日期格式示例 {#date-format-example}
 
 例如，如果匹配的日期/时间是 "2022-03-31 21:30":（示例的语言环境是英语（美国））<table><tbody><tr><th>替换表达式</th><th>结果</th></tr><tr><td>\DM/d/yyyy</td><td>3/31/2022</td></tr><tr><td>\DMMMM,d,yyyy</td><td>March31,2022</td></tr><tr><td>\D'month='M'day='d\THH:mm</td><td>month=3day=3121:30</td></tr></tbody></table>
 
-(time-format-example)=
-## 时间格式示例
+## 时间格式示例 {#time-format-example}
 
 例如，如果匹配的日期/时间是   "2022-03-31 21:30":（示例的语言环境是英语（美国））<table><tbody><tr><th>替换表达式</th><th>结果</th></tr><tr><td>\DM/d/yyyy</td><td>3/31/2022</td></tr><tr><td>\DMMMM,d,yyyy</td><td>March31,2022</td></tr><tr><td>\D'month='M'day='d\THH:mm</td><td>month=3day=3121:30</td></tr></tbody></table>
 

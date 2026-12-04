@@ -50,9 +50,7 @@ A diff file stores your edits to a file and the positions of its lines, so that 
 
 Documents in Fast View mode are included in workspaces. When a workspace is saved, the line positions of each unmodified document are saved too, so the workspace opens without finding the lines again. Unsaved edits are saved in the workspace, and the document is restored as modified.
 
-(fast-view-limitations)=
-
-## Limitations
+## Limitations {#fast-view-limitations}
 
 - Each document can have up to 100,000 bookmarks, and the vertical scroll bar shows up to 100,000 found string markers.
 - The **Prompt if a null character is found** and **Prompt if an invalid character is found** options check only the beginning of the file. For details, see the [**File** page](../../dlg/properties/file/index) of the **Properties** dialog box.

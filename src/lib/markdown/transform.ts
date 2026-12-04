@@ -1,5 +1,5 @@
 import { hastToHtml, type HastNode } from 'satteri';
-import { assignHeadingIdsWithTargets, makeHeadingId, type PageHeading } from '../headings';
+import { assignHeadingIds, type PageHeading } from '../headings';
 import { resolveHelpLink } from '../links';
 import { buildChildren, nodeForEntry, type NavNode } from '../nav';
 import { isBoilerplateSearchHeading } from '../search-headings';
@@ -27,7 +27,6 @@ export interface HelpHastTree {
 }
 
 const SUBSTITUTION = /\{\{([A-Za-z0-9_-]+)\}\}/g;
-const TARGET = /^\(([^()]+)\)=$/;
 const DIRECTIVE_CLASS = /^language-\{(.+)\}$/;
 const HEADING_TAG = /^h[1-6]$/;
 const IMG_TAG = /<img\b([^>]*)>/gi;
@@ -44,7 +43,8 @@ export interface HelpTransformResult {
 
 /**
  * Turn a cloned hast tree into the final page HTML: substitutions, links,
- * images, directives and toctrees, then heading IDs and explicit targets.
+ * images, directives and toctrees, then heading IDs, honoring any ID written
+ * as a heading attribute.
  */
 export const transformHelpTree = (tree: HelpHastTree, context: HelpTransformContext): HelpTransformResult => {
 	applySubstitutions(tree, context);
@@ -53,7 +53,7 @@ export const transformHelpTree = (tree: HelpHastTree, context: HelpTransformCont
 	fillRawImageAttributes(tree, context);
 	renderDirectives(tree, context);
 	highlightCodeBlocks(tree, context.page.sourcePath);
-	const headings = assignHeadingIds(tree);
+	const headings = applyHeadingIds(tree);
 	return { html: hastToHtml(tree as unknown as HastNode), headings };
 };
 
@@ -302,42 +302,25 @@ const allowsChildren = (depth: number, maxDepth: number | null): boolean => {
 	return depth < maxDepth;
 };
 
-const assignHeadingIds = (tree: HelpHastTree): PageHeading[] => {
+const applyHeadingIds = (tree: HelpHastTree): PageHeading[] => {
 	const records: HeadingRecord[] = [];
-	const attached = new Map<HelpHastNode, string>();
-	walkHeadings(tree, records, attached);
-	const assignments = assignHeadingIdsWithTargets(
-		records.map((record) => ({ text: record.text, target: record.target })),
-	);
+	walkHeadings(tree, records);
+	removeDroppedHeadings(tree, records);
+	const ids = assignHeadingIds(records.map((record) => ({ text: record.text, explicitId: record.explicitId })));
 	const headings: PageHeading[] = [];
 	for (let index = 0; index < records.length; index++) {
 		const record = records[index];
 		if (record.dropped) {
 			continue;
 		}
-		const assignment = assignments[index];
+		const id = ids[index];
 		const level = headingLevel(record.node);
-		const properties: Record<string, unknown> = { ...record.node.properties, id: assignment.id };
+		const properties: Record<string, unknown> = { ...record.node.properties, id };
 		if (isBoilerplateSearchHeading(record.text, level)) {
 			properties['data-pagefind-ignore'] = '';
 		}
 		record.node.properties = properties;
-		headings.push({ level, text: record.text, id: assignment.id });
-		const spanIds: string[] = [];
-		if (assignment.spanId !== null) {
-			spanIds.push(assignment.spanId);
-		}
-		if (assignment.targetId !== null) {
-			spanIds.push(assignment.targetId);
-		}
-		if (spanIds.length === 0) {
-			continue;
-		}
-		const children = record.parent.children ?? [];
-		const position = children.indexOf(record.node);
-		if (position >= 0) {
-			children.splice(position, 0, ...spanIds.map((id) => spanElement(id)));
-		}
+		headings.push({ level, text: record.text, id });
 	}
 	return headings;
 };
@@ -348,57 +331,45 @@ const headingLevel = (node: HelpHastNode): number => {
 
 interface HeadingRecord {
 	node: HelpHastNode;
-	parent: HelpHastNode;
 	text: string;
-	target: string | null;
+	/** The ID written as `{#id}` on the heading, or null when absent. */
+	explicitId: string | null;
 	/** An empty heading is kept in the record list for ID numbering but not rendered. */
 	dropped: boolean;
 }
 
-const walkHeadings = (parent: HelpHastNode, records: HeadingRecord[], attached: Map<HelpHastNode, string>): void => {
-	const children = parent.children ?? [];
-	const out: HelpHastNode[] = [];
-	for (let index = 0; index < children.length; index++) {
-		const child = children[index];
-		const target = targetName(child);
-		if (target !== null) {
-			const heading = nextHeading(children, index);
-			if (heading !== null) {
-				attached.set(heading, target);
-				continue;
-			}
-			out.push(spanElement(target));
-			continue;
-		}
+const walkHeadings = (parent: HelpHastNode, records: HeadingRecord[]): void => {
+	for (const child of parent.children ?? []) {
 		if (isHeading(child)) {
 			const text = nodeText(child);
-			const headingTarget = attached.get(child) ?? null;
-			const dropped = text.trim() === '' && !containsImage(child);
 			records.push({
 				node: child,
-				parent,
 				text,
-				target: headingTarget,
-				dropped,
+				explicitId: attributeId(child),
+				dropped: text.trim() === '' && !containsImage(child),
 			});
-			if (dropped) {
-				if (headingTarget !== null) {
-					const id = makeHeadingId(headingTarget);
-					if (id !== '') {
-						out.push(spanElement(id));
-					}
-				}
-			} else {
-				out.push(child);
-			}
 			continue;
 		}
 		if (child.type === 'element' && child.tagName !== 'pre' && child.tagName !== 'code') {
-			walkHeadings(child, records, attached);
+			walkHeadings(child, records);
 		}
-		out.push(child);
 	}
-	parent.children = out;
+};
+
+const removeDroppedHeadings = (parent: HelpHastNode, records: readonly HeadingRecord[]): void => {
+	const dropped = new Set(records.filter((record) => record.dropped).map((record) => record.node));
+	parent.children = (parent.children ?? []).filter((child) => !dropped.has(child));
+	for (const child of parent.children) {
+		removeDroppedHeadings(child, records);
+	}
+};
+
+const attributeId = (node: HelpHastNode): string | null => {
+	const id = node.properties?.id;
+	if (typeof id === 'string' && id !== '') {
+		return id;
+	}
+	return null;
 };
 
 const containsImage = (node: HelpHastNode): boolean => {
@@ -408,47 +379,8 @@ const containsImage = (node: HelpHastNode): boolean => {
 	return (node.children ?? []).some(containsImage);
 };
 
-const targetName = (node: HelpHastNode): string | null => {
-	if (node.type !== 'element' || node.tagName !== 'p') {
-		return null;
-	}
-	const match = TARGET.exec(nodeText(node).trim());
-	if (match === null) {
-		return null;
-	}
-	const name = match[1].trim();
-	if (name === '') {
-		return null;
-	}
-	return name;
-};
-
-const nextHeading = (children: readonly HelpHastNode[], start: number): HelpHastNode | null => {
-	for (let index = start + 1; index < children.length; index++) {
-		const child = children[index];
-		if (isHeading(child)) {
-			return child;
-		}
-		if (child.type === 'text' && (child.value ?? '').trim() === '') {
-			continue;
-		}
-		if (child.type === 'comment') {
-			continue;
-		}
-		if (child.type === 'raw' && (child.value ?? '').trim() === '') {
-			continue;
-		}
-		return null;
-	}
-	return null;
-};
-
 const isHeading = (node: HelpHastNode): boolean => {
 	return node.type === 'element' && HEADING_TAG.test(node.tagName ?? '');
-};
-
-const spanElement = (id: string): HelpHastNode => {
-	return { type: 'element', tagName: 'span', properties: { id }, children: [] };
 };
 
 const nodeText = (node: HelpHastNode): string => {

@@ -17,10 +17,10 @@ describe('renderHelpPage', () => {
 		expect(result.html).toContain('<h3 id="detail">');
 	});
 
-	test('uses the assigned ID for an explicit target', () => {
-		const result = renderHelpPage('(commandline_options)=\n## Options\n', pageURL);
-		expect(result.headings).toEqual([{ level: 2, text: 'Options', id: 'options' }]);
-		expect(result.html).toContain('<span id="commandline-options"></span><h2 id="options">Options</h2>');
+	test('uses a written heading ID', () => {
+		const result = renderHelpPage('## Options {#commandline-options}\n', pageURL);
+		expect(result.headings).toEqual([{ level: 2, text: 'Options', id: 'commandline-options' }]);
+		expect(result.html).toContain('<h2 id="commandline-options">Options</h2>');
 	});
 
 	test('ends the document with one newline, matching the Astro content renderer', () => {

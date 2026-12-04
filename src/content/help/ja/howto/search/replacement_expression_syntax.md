@@ -36,8 +36,7 @@
 | $(Lines) | 行数 (ファイルから置換では使用できません) |
 | $(CsvColumns) | CSV 列数 (ファイルから置換では使用できません) |
 
-(cell-function-beta)=
-## cell 関数 (beta)
+## cell 関数 (beta) {#cell-function-beta}
 
 \\J が指定されている場合、JavaScript で cell 関数が使用できます。この関数は CSV モードで指定するセルのテキストを取得します。
 
@@ -72,13 +71,11 @@ _flags_
 | 2 | 出力テキストには囲む2重引用符も区切り文字列も含まれます。 |
 | 8 | _yLine_ と _iColumn_ パラメーターは 1 から始まる絶対値で指定します。 |
 
-(date-format-example)=
-## 日付フォーマット例
+## 日付フォーマット例 {#date-format-example}
 
 例えば、一致した日付/時刻が「2022-03-31 21:30」の場合:<table><tbody><tr><th>置換表現</th><th>結果</th></tr><tr><td>\DM/d/yyyy</td><td>3/31/2022</td></tr><tr><td>\Dyyyy年M月d日</td><td>&nbsp;2022年3月31日</td></tr><tr><td>\D'month='M'day='d\THH:mm</td><td>month=3day=3121:30</td></tr></tbody></table>
 
-(time-format-example)=
-## 時刻フォーマット例
+## 時刻フォーマット例 {#time-format-example}
 
 例えば、一致した日付/時刻が「2022-03-31 21:30」の場合:<table><tbody><tr><th>置換表現</th><th>結果</th></tr><tr><td>\THH:mm</td><td>21:30</td></tr><tr><td>\Th:mmtt</td><td>9:30PM</td></tr><tr><td>\THH:mm\D-yyyy-MM-dd</td><td>21:30-2022-03-31</td></tr></tbody></table>
 
