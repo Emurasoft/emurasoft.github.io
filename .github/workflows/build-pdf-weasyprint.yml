@@ -11,10 +11,14 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  pdfEnglish:
-    name: English PDF
+  pdf:
+    name: PDF (${{ matrix.lang }})
     runs-on: ubuntu-24.04
     timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [en, ja, zh-cn, zh-tw]
     steps:
       - name: Check out repository
         uses: actions/checkout@v6
@@ -48,13 +52,13 @@ jobs:
       - name: Set version
         run: printf '%s\n' "$GITHUB_REF_NAME" > version
       - name: Build PDF
-        run: bun run pdf
+        run: bun run pdf ${{ matrix.lang }}
       - name: Verify PDF
         run: |
-          test -s dist/pdf/en/emeditor-en.pdf
-          pdfinfo dist/pdf/en/emeditor-en.pdf
+          test -s dist/pdf/${{ matrix.lang }}/emeditor-${{ matrix.lang }}.pdf
+          pdfinfo dist/pdf/${{ matrix.lang }}/emeditor-${{ matrix.lang }}.pdf
       - name: Upload PDF
         uses: actions/upload-artifact@v6
         with:
-          name: emeditor-pdf-en-weasyprint
-          path: dist/pdf/en/emeditor-en.pdf
+          name: emeditor-pdf-${{ matrix.lang }}-weasyprint
+          path: dist/pdf/${{ matrix.lang }}/emeditor-${{ matrix.lang }}.pdf
