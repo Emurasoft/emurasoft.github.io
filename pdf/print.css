@@ -1,0 +1,319 @@
+@font-face {
+	font-family: 'Noto Sans';
+	src: url('../fonts/NotoSans-VariableFont.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Noto Serif CJK JP';
+	src: url('../fonts/NotoSerifCJKjp-VF.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Symbola';
+	src: url('../fonts/Symbola.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+/* The Segoe UI Emoji font cannot be listed in a font stack: Pango then uses
+   its COLR glyphs for all text, which WeasyPrint 70 renders blank. Symbola
+   and Noto provide the non-Latin glyphs instead. */
+
+@page {
+	size: letter;
+	margin: 1in;
+
+	@top-center {
+		content: 'EmEditor';
+		font-family: 'Noto Sans', 'Noto Serif CJK JP', sans-serif;
+		font-size: 9pt;
+		color: #000;
+	}
+
+	@bottom-center {
+		content: counter(page);
+		font-family: 'Noto Sans', 'Noto Serif CJK JP', sans-serif;
+		font-size: 9pt;
+		color: #000;
+	}
+}
+
+@page cover {
+	@top-center {
+		content: none;
+	}
+
+	@bottom-center {
+		content: none;
+	}
+}
+
+@page toc {
+	@top-center {
+		content: none;
+	}
+
+	@bottom-center {
+		content: counter(page, lower-roman);
+	}
+}
+
+html {
+	font-family: 'Noto Sans', 'Noto Serif CJK JP', 'Symbola', sans-serif;
+	font-size: 10.5pt;
+	line-height: 1.35;
+	color: #000;
+}
+
+body {
+	margin: 0;
+}
+
+p {
+	margin: 0 0 6pt;
+	text-align: justify;
+	hyphens: auto;
+	orphans: 2;
+	widows: 2;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	break-after: avoid;
+	font-weight: 700;
+	line-height: 1.2;
+
+	/* Only page H1s become bookmarks (see .page h1). Without this, the
+	   user agent stylesheet bookmarks every heading down to h6. */
+	bookmark-level: none;
+}
+
+h1 {
+	font-size: 17pt;
+	margin: 0 0 10pt;
+}
+
+h2 {
+	font-size: 13pt;
+	margin: 14pt 0 6pt;
+}
+
+h3 {
+	font-size: 11.5pt;
+	margin: 12pt 0 5pt;
+}
+
+h4,
+h5,
+h6 {
+	font-size: 10.5pt;
+	margin: 10pt 0 4pt;
+}
+
+a {
+	color: #000;
+	text-decoration: none;
+}
+
+ul,
+ol {
+	margin: 0 0 6pt;
+	padding-left: 18pt;
+}
+
+li {
+	margin: 0 0 3pt;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+table {
+	width: 100%;
+	margin: 8pt 0;
+	border-collapse: collapse;
+	font-size: 9pt;
+}
+
+th,
+td {
+	border: 0.5pt solid #808080;
+	padding: 2.5pt 4pt;
+	text-align: left;
+	vertical-align: top;
+}
+
+th {
+	font-weight: 700;
+}
+
+thead {
+	display: table-header-group;
+}
+
+/* Many command tables use an empty header row only to satisfy Markdown's
+   table syntax. Collapse it instead of drawing an empty bordered row. */
+thead th:empty {
+	border: 0;
+	padding: 0;
+}
+
+tr {
+	break-inside: avoid;
+}
+
+pre {
+	margin: 6pt 0 8pt;
+	padding: 4pt 6pt;
+	border: 0.5pt solid #c0c0c0;
+	font-family: 'DejaVu Sans Mono', monospace;
+	font-size: 9pt;
+	line-height: 1.3;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+	break-inside: avoid;
+}
+
+code {
+	font-family: 'DejaVu Sans Mono', monospace;
+	font-size: 9pt;
+}
+
+pre,
+pre code,
+pre span,
+code span {
+	color: #000 !important;
+	background: transparent !important;
+}
+
+blockquote {
+	margin: 6pt 0 6pt 16pt;
+	padding-left: 8pt;
+	border-left: 1pt solid #808080;
+}
+
+.cover {
+	page: cover;
+	break-after: page;
+	padding-top: 2.5in;
+	text-align: center;
+}
+
+.cover-title {
+	font-size: 40pt;
+	font-weight: 700;
+	line-height: 1.1;
+	margin: 0 0 14pt;
+	text-align: center;
+}
+
+.cover-publisher {
+	font-size: 16pt;
+	margin: 0 0 6pt;
+	text-align: center;
+}
+
+.cover-date {
+	font-size: 11pt;
+	margin: 0;
+	text-align: center;
+}
+
+.toc {
+	page: toc;
+}
+
+@page :nth(1 of toc) {
+	counter-reset: page 1;
+}
+
+.toc-title {
+	font-size: 20pt;
+	margin: 0 0 18pt;
+}
+
+.toc-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.toc-list li {
+	margin: 0 0 5pt;
+}
+
+.toc-ordinal {
+	display: inline-block;
+	min-width: 2em;
+}
+
+.toc-list a {
+	color: #000;
+	text-decoration: none;
+}
+
+.toc-list a::after {
+	content: leader('.') target-counter(attr(href), page);
+}
+
+.book {
+	page: book;
+	break-before: page;
+	counter-reset: level1 0 level2 0 level3 0 level4 0;
+}
+
+@page :nth(1 of book) {
+	counter-reset: page 1;
+}
+
+.page.level-1 {
+	counter-increment: level1;
+	counter-reset: level2 0 level3 0 level4 0;
+	break-before: page;
+}
+
+.page.level-2 {
+	counter-increment: level2;
+	counter-reset: level3 0 level4 0;
+}
+
+.page.level-3 {
+	counter-increment: level3;
+	counter-reset: level4 0;
+}
+
+.page.level-4 {
+	counter-increment: level4;
+}
+
+.page.level-1 h1::before {
+	content: counter(level1) ' ';
+}
+
+.page.level-2 h1::before {
+	content: counter(level1) '.' counter(level2) ' ';
+}
+
+.page.level-3 h1::before {
+	content: counter(level1) '.' counter(level2) '.' counter(level3) ' ';
+}
+
+.page.level-4 h1::before {
+	content: counter(level1) '.' counter(level2) '.' counter(level3) '.' counter(level4) ' ';
+}
+
+.page h1 {
+	bookmark-level: 1;
+	bookmark-label: content(text);
+}

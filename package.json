@@ -15,6 +15,8 @@
 		"test:local-help": "playwright test --config playwright.offline.config.ts",
 		"local-help": "bun run scripts/build-local-help.ts",
 		"build:local-help": "bun run build && bun run local-help",
+		"pdf": "bun run scripts/build-pdf.ts en",
+		"pdf:html": "bun run scripts/build-pdf.ts en --html-only",
 		"check:output": "bun run scripts/check-output.ts",
 		"check:served-urls": "bun run scripts/check-served-urls.ts dist/web",
 		"check:links": "bun run scripts/check-links.ts dist/web",
