@@ -4,8 +4,9 @@ import { copyFileSync, existsSync, mkdirSync, rmSync, statSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
 import allowlistData from '../src/data/link-allowlist.json';
-import { isExternalHref } from '../src/lib/help-url';
+import { isExternalHref, servedHref } from '../src/lib/help-url';
 import { LANGS, type Lang } from '../src/lib/langs';
+import { filterSidebarNavSource, parseSidebarNavSource } from '../src/lib/sidebar-nav';
 import {
 	type OfflineContext,
 	type OfflineProblem,
@@ -43,6 +44,10 @@ const fail: (message: string) => never = (message: string): never => {
 const isExcluded = (lang: Lang, relative: string): boolean => {
 	if (relative === 'pagefind' || relative.startsWith('pagefind/')) {
 		// The archive ships the embedded runtime and index instead.
+		return true;
+	}
+	if (relative === 'about/thirdPartyLicenses.html') {
+		// The license page stays on the website; the archive does not carry it.
 		return true;
 	}
 	return relative === '404.html' || relative === 'sitemap.xml';
@@ -148,10 +153,17 @@ const copySharedAssets = async (problems: OfflineProblem[], allowlist: ReadonlyS
 					const rewritten = rewriteCss(css, `${lang}/${directory}/${within}`, ctx, problems);
 					await Bun.write(target, inlineSvgUrls(rewritten, target));
 				} else if (within.endsWith('.js')) {
-					// The HTML rewrite turns each module script into a classic
-					// deferred script, so the chunk must not share names globally.
 					const js = await Bun.file(source).text();
-					await Bun.write(target, wrapModuleChunk(js));
+					if (within.startsWith('sidebar-nav-')) {
+						// Drop the license page the archive does not carry, or the
+						// offline sidebar would link to a missing file.
+						const removed = servedHref(lang, 'about/thirdPartyLicenses');
+						await Bun.write(target, filterSidebarNavSource(js, removed));
+					} else {
+						// The HTML rewrite turns each module script into a classic
+						// deferred script, so the chunk must not share names globally.
+						await Bun.write(target, wrapModuleChunk(js));
+					}
 				} else {
 					copyFileSync(source, target);
 				}
@@ -185,6 +197,48 @@ const validateOfflineTree = async (allowlist: ReadonlySet<string>): Promise<Offl
 		}
 	}
 	return problems;
+};
+
+/** The file one served nav link points at inside its language folder. */
+const servedNavTarget = (lang: Lang, href: string): string | null => {
+	const prefix = `/${lang}/`;
+	if (!href.startsWith(prefix)) {
+		return null;
+	}
+	const rest = decodeURIComponent(href.slice(prefix.length));
+	if (rest === '' || rest.endsWith('/')) {
+		return `${rest}index.html`;
+	}
+	return `${rest}.html`;
+};
+
+/**
+ * Check every link in the copied sidebar payload. The filter above removes the
+ * license page; this catches a link that points at any other absent file, such
+ * as one whose page is excluded for a different reason.
+ */
+const validateSidebarNav = async (problems: OfflineProblem[]): Promise<void> => {
+	for (const lang of LANGS) {
+		const languageRoot = join(HELP_ROOT, lang);
+		for await (const relative of new Glob(`_astro/sidebar-nav-${lang}.*.js`).scan({
+			cwd: languageRoot,
+			onlyFiles: true,
+		})) {
+			const within = normalize(relative);
+			const source = await Bun.file(join(languageRoot, within)).text();
+			for (const nodes of Object.values(parseSidebarNavSource(source))) {
+				for (const node of nodes) {
+					if (node.length === 3) {
+						continue;
+					}
+					const target = servedNavTarget(lang, node[1]);
+					if (target === null || !existsSync(join(languageRoot, target))) {
+						problems.push({ file: `${lang}/${within}`, url: node[1], reason: 'unresolved' });
+					}
+				}
+			}
+		}
+	}
 };
 
 const isInternalRelative = (value: string, allowlist: ReadonlySet<string>): boolean => {
@@ -245,6 +299,7 @@ const main = async (): Promise<void> => {
 		await writeOfflineSearch(lang);
 	}
 	await copySharedAssets(problems, allowlist);
+	await validateSidebarNav(problems);
 	problems.push(...(await validateOfflineTree(allowlist)));
 	if (problems.length > 0) {
 		reportProblems(problems);

@@ -158,6 +158,25 @@ test('the offline tree embeds the search scripts instead of the raw bundle', () 
 	}
 });
 
+test('the offline archive leaves out the third-party license page', () => {
+	for (const lang of LANGS) {
+		expect(existsSync(resolve(HELP_ROOT, lang, 'about/thirdPartyLicenses.html')), lang).toBe(false);
+	}
+	expect(existsSync(resolve(HELP_ROOT, 'en', 'about/index.html'))).toBe(true);
+});
+
+test('the About page sidebar has no license link on disk', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'about/index.html'));
+	await expect(page.locator('#sidebar a[href*="thirdPartyLicenses"]')).toHaveCount(0);
+});
+
+test('the sidebar draws the current branch from the shared script on disk', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));
+	const current = page.locator('#sidebar a[aria-current="page"]');
+	await expect(current).toHaveCount(1);
+	await expect(current).toHaveAttribute('href', /\/Help\/en\/cmd\/csv\/index\.html$/);
+});
+
 test('the skip link moves focus to the content from disk', async ({ page }) => {
 	await page.goto(offlineUrl('en', 'index.html'));
 	await page.keyboard.press('Tab');
