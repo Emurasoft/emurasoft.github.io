@@ -29,6 +29,8 @@ jobs:
     name: PDF (${{ matrix.lang }})
     runs-on: ubuntu-24.04
     timeout-minutes: 180
+    # Branch pushes build only English; releases build every language.
+    if: ${{ github.ref_type == 'tag' || matrix.lang == 'en' }}
     strategy:
       fail-fast: false
       matrix:
