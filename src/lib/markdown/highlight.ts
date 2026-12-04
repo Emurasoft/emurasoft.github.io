@@ -1,6 +1,9 @@
+import cpp from '@shikijs/langs/cpp';
+import html from '@shikijs/langs/html';
 import javascript from '@shikijs/langs/javascript';
 import json from '@shikijs/langs/json';
 import powershell from '@shikijs/langs/powershell';
+import vb from '@shikijs/langs/vb';
 import githubDark from '@shikijs/themes/github-dark';
 import githubLight from '@shikijs/themes/github-light';
 import { createHighlighterCoreSync } from 'shiki/core';
@@ -10,6 +13,8 @@ import { classNames } from './hast';
 import type { HelpHastNode, HelpHastTree } from './transform';
 
 const PLAIN_LANGUAGES = new Set(['text', 'plaintext', 'txt', 'plain']);
+// Shiki calls VBScript `vb`; the Help content uses the `vbscript` fence name.
+const LANGUAGE_ALIASES: Record<string, string> = { vbscript: 'vb' };
 const THEMES = { light: 'github-light', dark: 'github-dark' };
 const LANGUAGE_CLASS = /^language-(.+)$/;
 const SIMPLE_LANGUAGE = /^[a-z0-9+#.-]+$/i;
@@ -78,7 +83,7 @@ const getHighlighter = (): ReturnType<typeof createHighlighterCoreSync> => {
 	if (highlighter === undefined) {
 		highlighter = createHighlighterCoreSync({
 			themes: [githubLight, githubDark],
-			langs: [javascript, json, powershell],
+			langs: [cpp, html, javascript, json, powershell, vb],
 			engine: createJavaScriptRegexEngine(),
 		});
 	}
@@ -103,6 +108,10 @@ const codeLanguage = (code: HelpHastNode): string | null => {
 	const normalized = language.trim().toLowerCase();
 	if (!SIMPLE_LANGUAGE.test(normalized)) {
 		return null;
+	}
+	const alias = LANGUAGE_ALIASES[normalized];
+	if (alias !== undefined) {
+		return alias;
 	}
 	return normalized;
 };

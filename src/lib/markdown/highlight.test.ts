@@ -23,9 +23,25 @@ describe('highlightCodeBlocks', () => {
 	});
 
 	test('leaves a language that is not loaded alone', () => {
-		const html = render('```vbscript\nDim x\n```\n');
-		expect(html).toContain('<pre><code class="language-vbscript">');
+		const html = render('```ruby\nputs "hi"\n```\n');
+		expect(html).toContain('<pre><code class="language-ruby">');
 		expect(html).not.toContain('shiki');
+	});
+
+	test('highlights a vbscript fence through the vb grammar', () => {
+		const html = render('```vbscript\nDim x\n```\n');
+		expect(html).toContain('class="shiki');
+		expect(html).toBe(render('```vb\nDim x\n```\n'));
+	});
+
+	test('highlights a cpp fence', () => {
+		const html = render('```cpp\nint main() { return 0; }\n```\n');
+		expect(html).toContain('class="shiki');
+	});
+
+	test('highlights an html fence', () => {
+		const html = render('```html\n<p>x</p>\n```\n');
+		expect(html).toContain('class="shiki');
 	});
 
 	test('accepts plaintext fences', () => {
