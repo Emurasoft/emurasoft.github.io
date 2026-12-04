@@ -5,7 +5,7 @@ import type { Code } from 'mdast';
 import { defineMdastPlugin } from 'satteri';
 import { helpPageInfo } from './context';
 
-export interface IncludedText {
+interface IncludedText {
 	text: string;
 	lastDepth: number;
 }

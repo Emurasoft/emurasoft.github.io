@@ -4,15 +4,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import sharp from 'sharp';
 import type { RawPixels } from './media-key';
-import {
-	byteKey,
-	isAnimatedWebp,
-	mapPool,
-	pixelKey,
-	pixelKeyFromRaw,
-	sniffFormat,
-	writeFileAtomic,
-} from './media-key';
+import { byteKey, isAnimatedWebp, mapPool, pixelKey, pixelKeyFromRaw, sniffFormat, writeFileAtomic } from './media-key';
 
 interface Rgba {
 	r: number;

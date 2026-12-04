@@ -14,7 +14,7 @@ import sharp from 'sharp';
 import type { RawPixels } from './media-key';
 
 /** The maximum number of palette entries, which is also libimagequant's limit. */
-export const QUANTIZE_COLOURS = 256;
+const QUANTIZE_COLOURS = 256;
 
 /** The largest share of pixels that may change without the source being large. */
 export const QUANTIZE_MAX_CHANGED_FRACTION = 0.05;

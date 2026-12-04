@@ -23,7 +23,7 @@ const encodeSegment = (segment: string): string => {
 	return out;
 };
 
-export const encodePath = (path: string): string => {
+const encodePath = (path: string): string => {
 	return path.split('/').map(encodeSegment).join('/');
 };
 

@@ -19,21 +19,21 @@ import type { QuantizeOutcome, QuantizeRejection } from './quantize';
 import { isLosslessWebp, optimizeLosslessWebp } from './quantize';
 
 /** The WebP settings for a lossless source. */
-export interface LosslessWebpOptions {
+interface LosslessWebpOptions {
 	lossless: true;
 	effort: 6;
 }
 
 /** The WebP settings for a photograph, which tolerates lossy compression. */
-export interface LossyWebpOptions {
+interface LossyWebpOptions {
 	quality: 60;
 	effort: 4;
 }
 
-export type WebpOptions = LosslessWebpOptions | LossyWebpOptions;
+type WebpOptions = LosslessWebpOptions | LossyWebpOptions;
 
 /** The metadata fields the converter reads; sharp reports more. */
-export interface ImageMetadata {
+interface ImageMetadata {
 	width?: number;
 	height?: number;
 	format?: string;
@@ -63,7 +63,7 @@ export interface PreparedImage {
 }
 
 /** A source the converter cannot turn into a WebP or copy through. */
-export class ImageError extends Error {
+class ImageError extends Error {
 	constructor(message: string) {
 		super(message);
 		this.name = 'ImageError';

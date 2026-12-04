@@ -62,13 +62,13 @@ export const makeHeadingId = (text: string): string => {
 	return normalized.replaceAll(NON_ID_CHARS, '-').replaceAll(NON_ID_AT_ENDS, '');
 };
 
-export interface HeadingTargetItem {
+interface HeadingTargetItem {
 	text: string;
 	/** An explicit target normalized with makeHeadingId, or null when absent. */
 	target: string | null;
 }
 
-export interface HeadingTargetAssignment {
+interface HeadingTargetAssignment {
 	id: string;
 	/** A generated `idN` span emitted before the heading. */
 	spanId: string | null;

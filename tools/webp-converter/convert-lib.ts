@@ -18,7 +18,7 @@ import type { PreparedImage } from './media-encode';
 import { prepareImage } from './media-encode';
 import { compareText, describeError, formatBytes, isInside, walkFiles } from './media-shared';
 
-export interface ConvertDirectoryOptions {
+interface ConvertDirectoryOptions {
 	/** The repository root. */
 	root: string;
 	/** Absolute directories to convert; each must be inside `<root>/public`. */
@@ -26,7 +26,7 @@ export interface ConvertDirectoryOptions {
 	onDiagnostic?: Diagnostic;
 }
 
-export interface DirectoryResult {
+interface DirectoryResult {
 	/** The directory relative to the repository root, with forward slashes. */
 	directory: string;
 	converted: number;

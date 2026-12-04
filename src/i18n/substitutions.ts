@@ -2,11 +2,11 @@ import { readFileSync } from 'node:fs';
 import type { Lang } from '../lib/langs';
 import { readByLang } from './read';
 
-export interface VersionOptions {
+interface VersionOptions {
 	release?: boolean;
 }
 
-export interface SubstitutionLabel {
+interface SubstitutionLabel {
 	title: string;
 	label: string;
 }

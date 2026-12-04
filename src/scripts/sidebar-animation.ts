@@ -11,7 +11,7 @@ import { animate } from 'motion';
  */
 export type PanelSide = 'left' | 'right';
 
-export interface PanelAnimator {
+interface PanelAnimator {
 	open(): void;
 	close(): void;
 }

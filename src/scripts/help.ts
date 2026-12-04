@@ -19,7 +19,7 @@ interface SidebarRoot extends HTMLElement {
 	toggle?: () => void;
 }
 
-export const initHelp = (): void => {
+const initHelp = (): void => {
 	setupThemeToggle();
 	setupSidebarToggle();
 	setupPanelToggle('right_sidebar', 'show_right_sidebar', 'toggle_right_sidebar', 'right');

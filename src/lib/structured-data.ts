@@ -1,7 +1,7 @@
 import { HELP_ORIGIN } from './help-url';
 import type { BreadcrumbTrail } from './nav';
 
-export interface BreadcrumbListItem {
+interface BreadcrumbListItem {
 	'@type': 'ListItem';
 	position: number;
 	name: string;

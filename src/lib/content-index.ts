@@ -15,7 +15,7 @@ export interface ContentIndexItem {
 	sourcePath: string;
 }
 
-export interface ParsedEntryId {
+interface ParsedEntryId {
 	lang: Lang;
 	docname: string;
 }

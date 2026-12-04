@@ -55,7 +55,7 @@ export type MediaFormat = (typeof MEDIA_FORMATS)[number];
 /** How an image is identified: by its pixels, or by its exact bytes. */
 export type KeyKind = 'pixel' | 'byte';
 
-export interface PixelKeyResult {
+interface PixelKeyResult {
 	key: string;
 	width: number;
 	height: number;
@@ -192,7 +192,7 @@ export const pixelKey = async (input: Buffer): Promise<PixelKeyResult> => {
 
 export const byteKey = (input: Buffer): string => `b:${createHash('sha256').update(input).digest('hex')}`;
 
-export const errorCode = (error: unknown): string | undefined => {
+const errorCode = (error: unknown): string | undefined => {
 	if (error instanceof Error && 'code' in error) {
 		const code: unknown = error.code;
 		if (typeof code === 'string') {
