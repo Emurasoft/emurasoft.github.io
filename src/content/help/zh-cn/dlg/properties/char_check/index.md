@@ -46,7 +46,6 @@
 
 [**字符范围**对话框](char_range/index)（选择 **「添加」** 按钮）
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

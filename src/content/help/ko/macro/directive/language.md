@@ -24,20 +24,17 @@ ProgID를 사용하여 스크립트 언어를 지정합니다. 이 스크립트�
 $Window->document->write( 'Hello!' );
 ```
 
-
 ### \[PHPScript\]
 ```php
 #language = "PHPScript"
 $Window->document->write( "Hello!" );
 ```
 
-
 ### \[Python\]
 ```python
 #language = "Python"
 Window.document.write( 'Hello' );
 ```
-
 
 ### \[RubyScript\]
 ```ruby

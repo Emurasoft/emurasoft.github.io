@@ -83,7 +83,6 @@
 | [前のセル](../csv/prev_cell) | CSV文書で前のセルにジャンプします。 |
 | [CSVモード (ポップアップ メニュー)](../csv/sv_popup) | ポップアップ メニューを表示して、CSV モードを選択します。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

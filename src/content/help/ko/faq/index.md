@@ -1,6 +1,5 @@
 # 자주 묻는 질문
 
-
 ```{toctree}
 :maxdepth: 2
 customize/index

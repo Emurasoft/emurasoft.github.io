@@ -22,7 +22,6 @@ This macro mimics the Auto Copy command (ID = 3979). The macro menu and toolbar 
 editor.ExecuteCommandByID(3979);   // 3979 = EEID_AUTO_COPY
 ```
 
-
 ### \[VBScript\]
 ```vbscript
 #status = 3979

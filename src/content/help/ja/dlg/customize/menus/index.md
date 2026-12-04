@@ -55,7 +55,6 @@
 [\[メニューのプロパティ\] ダイアログ ボックス](properties/index) (\[プロパティ\]
 ボタンを選択)
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

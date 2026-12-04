@@ -47,7 +47,6 @@ str = clipboardData.getData("Text")
 
 The following macro displays the clipboard history, and selecting an item will insert that text.
 
-
 ### \[JavaScript\]
 
 ```javascript

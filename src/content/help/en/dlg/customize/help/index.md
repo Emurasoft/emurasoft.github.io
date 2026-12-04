@@ -16,7 +16,7 @@ Specifies that the Web Browser within EmEditor should be used to view Help.
 
 ## Prompt when viewing help checkbox
 
-Specifies that a prompt dialog box should be displayed to select how to display Help. 
+Specifies that a prompt dialog box should be displayed to select how to display Help.
 
 ## Reset button
 

@@ -73,7 +73,6 @@
 | **[Move Previous](window_move_prev)** | Moves the current document to the previous tab position. |
 | **[Documents List](window_menu)** | Switches to the specified document (multiple items). |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

@@ -20,7 +20,6 @@
 | **[Registration Information](registration_info)** | Shows registration information. |
 | **[About EmEditor](app_about)** | Displays version information. |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

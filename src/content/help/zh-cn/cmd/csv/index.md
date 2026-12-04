@@ -81,7 +81,6 @@
 | **[上一单元格](../csv/prev_cell)** | CSV、TSV或DSV模式下跳转至上一单元格。 |
 | **[CSV 模式 (弹出菜单)](../csv/sv_popup)** | 显示弹出式菜单来选择 CSV 模式。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

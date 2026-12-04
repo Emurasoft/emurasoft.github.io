@@ -6,7 +6,7 @@ Closes the selected tab.
 
 ## Description
 
-This command closes the selected tab. 
+This command closes the selected tab.
 
 ## How to Run
 

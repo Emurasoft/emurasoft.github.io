@@ -71,7 +71,7 @@ Scrolls only half a page when normally a whole page is scrolled.
 
 ## Horizontal Grid checkbox
 
-Displays horizontal grid. 
+Displays horizontal grid.
 
 ## Always show one line above/below cursor checkbox
 

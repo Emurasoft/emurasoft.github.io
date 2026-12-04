@@ -37,7 +37,6 @@ WebBar.SetFocus
 
 Supported on EmEditor Professional Version 23.0 or later.
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

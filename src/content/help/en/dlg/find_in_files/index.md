@@ -119,7 +119,7 @@ Enables [number range expressions](../../howto/search/number_range_syntax).
 
 ## **Fuzzy matching** checkbox
 
-Enables [fuzzy matching options](../fuzzy_options/index). If **Fuzzy matching** is already selected, clicking **...** button on the right will open the [**Fuzzy Matching Options**](../fuzzy_options/index) dialog box. 
+Enables [fuzzy matching options](../fuzzy_options/index). If **Fuzzy matching** is already selected, clicking **...** button on the right will open the [**Fuzzy Matching Options**](../fuzzy_options/index) dialog box.
 
 ## Encoding drop-down list box
 

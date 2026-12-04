@@ -76,7 +76,6 @@ windows/index
 wrap_prop/index
 ```
 
-
 ## 定数と指示子
 
 ```{toctree}

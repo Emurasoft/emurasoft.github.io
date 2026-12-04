@@ -22,13 +22,11 @@ Inserts "Hello!" at the cursor position by using various script languages.
 document.write( "Hello!" );
 ```
 
-
 ### \[JavaScript (V8)\]
 ```javascript
 #language = "V8"
 document.write( "Hello!" );
 ```
-
 
 ### \[PerlScript\]
 ```perl
@@ -36,13 +34,11 @@ document.write( "Hello!" );
 $Window->document->write( 'Hello!' );
 ```
 
-
 ### \[PHPScript\]
 ```php
 #language = "PHPScript"
 $Window->document->write( "Hello!" );
 ```
-
 
 ### \[Python\]
 ```python
@@ -50,13 +46,11 @@ $Window->document->write( "Hello!" );
 Window.document.write( 'Hello' );
 ```
 
-
 ### \[RubyScript\]
 ```ruby
 #language = "RubyScript"
 Window.document.write( "Hello!" );
 ```
-
 
 ### \[VBScript\]
 ```vbscript

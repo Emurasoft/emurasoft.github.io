@@ -10,7 +10,6 @@
 | **[New Prompt](new_prompt)** | Creates a new prompt to ask AI. |
 | **[AI Prompts](ai_item1)** | Asks a specified AI prompt (multiple items). |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

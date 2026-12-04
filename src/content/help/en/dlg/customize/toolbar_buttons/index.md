@@ -40,7 +40,7 @@ Resets to default settings.
 
 ## New Toolbar button
 
-Click this button to create a new toolbar. 
+Click this button to create a new toolbar.
 
 ## Reset All button
 

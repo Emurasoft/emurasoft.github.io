@@ -32,7 +32,6 @@ Next
 
 Supported on EmEditor Professional Version 8.00 or later.
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

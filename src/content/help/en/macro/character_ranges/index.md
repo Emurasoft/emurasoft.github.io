@@ -21,7 +21,6 @@ CharacterRanges collection provides a collection of [**CharacterRange** objects]
 
 Supported on EmEditor Professional Version 22.0 or later.
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

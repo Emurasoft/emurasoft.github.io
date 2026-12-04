@@ -45,7 +45,7 @@ Displays a dialog box to prompt users when EmEditor cannot open the Clipboard.
 
 After you insert a string and move the cursor up or down, this option allows the cursor position to return to the same horizontal position as the position before inserting the string.
 
-## Undo character by character checkbox (need to restart emeditor) 
+## Undo character by character checkbox (need to restart emeditor)
 
 If this box is checked, the [**Undo** command](../../../cmd/edit/edit_undo) will undo the word, character by character.
 This action will also affect macros which record an insert command, character by character. To activate the new settings, you need to restart EmEditor.

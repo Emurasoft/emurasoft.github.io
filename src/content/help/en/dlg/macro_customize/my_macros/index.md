@@ -46,7 +46,6 @@ The following dialog box is also available through this dialog box.
 
 [**Select Events** dialog box](select_events/index) (Select **Events** button)
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

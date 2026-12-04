@@ -2,8 +2,6 @@
 
 ## EmEditor 官方网站
 
-
-
 EmEditor 用户的网站
 
  \- AutoAppend，ColorPicker，以及 CopyOnSelect 插件。

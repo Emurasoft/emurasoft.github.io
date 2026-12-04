@@ -23,7 +23,6 @@
 从 EEID_FILE_MRU_INSERT1 到 EEID_FILE_MRU_INSERT1 + 63 (从 4864 到 4864 + 63)
 ```
 
-
 ## 宏
 
 ### \[JavaScript\]

@@ -39,7 +39,6 @@
 
 [**外部工具属性**对话框](properties/index)（选择 **「属性」** 按钮）
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

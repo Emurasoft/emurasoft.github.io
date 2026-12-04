@@ -2,8 +2,6 @@
 
 ## EmEditor 官方網站
 
-
-
 EmEditor 用戶的網站
 
  \- AutoAppend，ColorPicker，以及 CopyOnSelect 外掛程式。

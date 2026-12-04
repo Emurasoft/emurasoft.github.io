@@ -2,7 +2,6 @@
 
 You can develop plug-ins that extend EmEditor functions by using the C++ programming language.
 
-
 ```{toctree}
 :maxdepth: 1
 How To Create Plugins for EmEditor <https://github.com/Emurasoft/tutorial>

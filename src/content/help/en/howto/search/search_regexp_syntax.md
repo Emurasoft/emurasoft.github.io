@@ -101,8 +101,6 @@ The following property names can be used. For instance, "\\p{alnum}" is any alph
 | Han | Any Han character. (Onigmo only) |
 | Hangul | Any Hangul character. (Onigmo only) |
 
-
-
 ## Single character escape sequences
 
 The following escape sequences are aliases for single characters:

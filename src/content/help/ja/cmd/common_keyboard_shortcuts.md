@@ -22,7 +22,7 @@
 
 | | |
 --|--
-垂直選択| Alt+E,E 
+垂直選択| Alt+E,E
 箱型選択範囲を1行上へ|Alt+Ctrl+Up
 箱型選択範囲を1行下へ|Alt+Ctrl+Down
 複数選択から文末の選択を解除|Alt+Ctrl+Shift+Up

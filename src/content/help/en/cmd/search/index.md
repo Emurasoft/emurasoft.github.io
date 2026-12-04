@@ -75,7 +75,6 @@
 | **[Find Shortest Line/Cell](find_empty_or_shortest)** | Finds the shortest line in a non-CSV document or the shortest cell in the current column of a CSV document. |
 | **[Search Symbols](ql_symbols)** | Displays the **Quick Launch** window and selects **Symbols** mode. |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

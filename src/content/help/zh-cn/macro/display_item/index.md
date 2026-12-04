@@ -15,7 +15,6 @@
 
 支持 EmEditor 19.1 或之后的版本。
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

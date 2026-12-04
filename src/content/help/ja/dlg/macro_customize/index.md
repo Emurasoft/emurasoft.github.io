@@ -4,7 +4,6 @@
 
 設定のプロパティには、次のページが存在します。
 
-
 ```{toctree}
 :maxdepth: 1
 my_macros/index

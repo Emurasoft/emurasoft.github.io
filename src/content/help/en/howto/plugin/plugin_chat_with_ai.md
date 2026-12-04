@@ -98,7 +98,7 @@ To start using Chat with AI, create and copy an API key from one of these AI pro
   - Adjust parameters for AI generation.
   - Chat completion and reasoning models are supported.
   - Read the providers' documentation for more details about each setting.
-    - [Anthropic](https://platform.claude.com/docs/en/api/typescript/messages/create) 
+    - [Anthropic](https://platform.claude.com/docs/en/api/typescript/messages/create)
     - [Deepseek](https://api-docs.deepseek.com/api/create-chat-completion)
     - [Google](https://ai.google.dev/api/generate-content)
     - [OpenAI](https://platform.openai.com/docs/api-reference/chat/create)
@@ -139,7 +139,7 @@ The LM Studio integration requires initial setup. Follow these steps to set up L
 5. Open the **Settings** next to the switch. **Enable CORS**.
 6. Open **Chat with AI** and open **Settings**.
 7. In the **AI Connection** page, set the **Provider** to "LM Studio/OpenAI compatible". Leave the **API key** field empty.
-8. Go to the **AI Parameters** page. Under **Model**, select the model you downloaded. 
+8. Go to the **AI Parameters** page. Under **Model**, select the model you downloaded.
    - If it is not listed, verify that CORS is enabled in LM Studio. You can manually enter the model name by selecting "Other".
 9. Go back to **AI Connection**, and click **Test Connection** to ensure that it can connect to LM Studio.
 

@@ -22,7 +22,6 @@ _id_
 editor.ExecuteCommandByID(3979);   // 3979 = EEID_AUTO_COPY
 ```
 
-
 ### \[VBScript\]
 ```vbscript
 #status = 3979

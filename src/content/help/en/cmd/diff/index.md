@@ -33,7 +33,6 @@
 | **[Copy to Other](copy_to_other)** | Copies this change in this document to the other document. |
 | **[Copy All to Other](copy_all_to_other)** | Copies all changes in this document to the other document. |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

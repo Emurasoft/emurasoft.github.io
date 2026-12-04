@@ -34,7 +34,6 @@
 | [他へコピー](copy_to_other) | この文書のこの変更を他の文書へコピーします。 |
 | [すべて他へコピー](copy_all_to_other) | この文書のすべての変更を他の文書へコピーします。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

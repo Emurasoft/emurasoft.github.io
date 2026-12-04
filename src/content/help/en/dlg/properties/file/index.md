@@ -112,9 +112,7 @@ You can also move to the following dialog box from this page.
 
  [**New File Details** dialog box](new_details/index) (Select **New Files** button)
 
-
 [**Save Details** dialog box](save_details/index) (Select **Savings** button)
-
 
 ```{toctree}
 :maxdepth: 1

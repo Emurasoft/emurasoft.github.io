@@ -75,7 +75,6 @@
 | **[仅限于选区内 (查找工具栏)](findbar_sel_only)** | 切换查找工具栏上「仅限于选区内」按钮的状态。 |
 | **[搜索符号](../search/ql_symbols)** | 打开快速启动窗口并选择符号。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

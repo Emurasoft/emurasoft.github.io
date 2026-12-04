@@ -38,7 +38,6 @@ The following dialog box is also available through this dialog box.
 
 [**External Tool Properties** Dialog Box](properties/index) (Select **Properties** button)
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:
