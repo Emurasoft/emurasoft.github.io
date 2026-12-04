@@ -62,30 +62,6 @@ export const makeHeadingId = (text: string): string => {
 	return normalized.replaceAll(NON_ID_CHARS, '-').replaceAll(NON_ID_AT_ENDS, '');
 };
 
-/**
- * Assign IDs in document order with one shared fallback counter, mirroring
- * docutils' set_id() with Sphinx's auto_id_prefix of "id".
- */
-export const assignHeadingIds = (texts: readonly string[]): string[] => {
-	const used = new Set<string>();
-	const ids: string[] = [];
-	let counter = 0;
-	for (const text of texts) {
-		let id = makeHeadingId(text);
-		if (id === '' || used.has(id)) {
-			let candidate: string;
-			do {
-				counter += 1;
-				candidate = `id${counter}`;
-			} while (used.has(candidate));
-			id = candidate;
-		}
-		used.add(id);
-		ids.push(id);
-	}
-	return ids;
-};
-
 export interface HeadingTargetItem {
 	text: string;
 	/** An explicit target normalized with makeHeadingId, or null when absent. */

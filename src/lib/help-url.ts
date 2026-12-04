@@ -1,4 +1,3 @@
-import { parseEntryId } from './content-index';
 import type { Lang } from './langs';
 
 export const HELP_ORIGIN = 'https://help.emeditor.com';
@@ -84,10 +83,6 @@ export const routeParam = (docname: string): string => {
 		return docname.slice(0, -'/index'.length);
 	}
 	return docname;
-};
-
-export const docnameFromEntryId = (id: string): string => {
-	return parseEntryId(id).docname;
 };
 
 /** Fail when a docname would collide with a route the site generates itself. */

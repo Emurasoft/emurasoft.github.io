@@ -2,7 +2,6 @@ import { describe, expect, test } from 'bun:test';
 import {
 	assertRoutable,
 	canonicalUrl,
-	docnameFromEntryId,
 	entryOutputFile,
 	isExternalHref,
 	servedHref,
@@ -68,12 +67,6 @@ describe('entryOutputFile', () => {
 		expect(entryOutputFile('en', 'index')).toBe('en/index.html');
 		expect(entryOutputFile('en', 'cmd/index')).toBe('en/cmd/index.html');
 		expect(entryOutputFile('en', 'cmd/csv/align_center')).toBe('en/cmd/csv/align_center.html');
-	});
-});
-
-describe('docnameFromEntryId', () => {
-	test('strips the language', () => {
-		expect(docnameFromEntryId('en/cmd/index')).toBe('cmd/index');
 	});
 });
 

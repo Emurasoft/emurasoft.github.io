@@ -112,13 +112,6 @@ const changedPixels = (before: RawPixels, after: RawPixels): number => {
 };
 
 /**
- * The share of pixels that differ between two images, counted by decoded
- * pixels so the container and the compression cannot matter.
- */
-export const changedPixelFraction = async (left: Buffer, right: Buffer): Promise<number> =>
-	changedPixels(await rawPixels(left), await rawPixels(right));
-
-/**
  * The candidate's pixels reduced to a palette. A palette PNG is sharp's only
  * route to libimagequant, because WebP output has no palette option of its own.
  * It is built from already-decoded pixels so the baseline is not decoded again.

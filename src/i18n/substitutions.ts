@@ -2,18 +2,7 @@ import { readFileSync } from 'node:fs';
 import type { Lang } from '../lib/langs';
 import { readByLang } from './read';
 
-export interface Substitutions {
-	version: string;
-	pro: string;
-	profree: string;
-}
-
 export interface VersionOptions {
-	release?: boolean;
-}
-
-export interface SubstitutionOptions {
-	version?: string;
 	release?: boolean;
 }
 
@@ -53,23 +42,9 @@ export const getSubstitutionLabels = (lang: Lang): SubstitutionLabels => {
 	};
 };
 
-export const getSubstitutions = (lang: Lang, options: SubstitutionOptions = {}): Substitutions => {
-	const version = options.version ?? readVersion('version', { release: options.release });
-	const labels = getSubstitutionLabels(lang);
-	return {
-		version,
-		pro: wrapper(labels.pro),
-		profree: wrapper(labels.profree),
-	};
-};
-
 const missingVersion = (path: string, options: VersionOptions): string => {
 	if (options.release === true) {
 		throw new Error(`Missing required version file: ${path}`);
 	}
 	return DEFAULT_VERSION;
-};
-
-const wrapper = (label: SubstitutionLabel): string => {
-	return `<sup title="${label.title}" class="cursor-help">${label.label}</sup>`;
 };

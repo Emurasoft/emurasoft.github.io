@@ -2,24 +2,7 @@ import { describe, expect, test } from 'bun:test';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { LANGS } from '../lib/langs';
-import { getSubstitutionLabels, getSubstitutions, readVersion } from './substitutions';
-
-describe('getSubstitutions', () => {
-	test('builds the wrappers for every language', () => {
-		for (const lang of LANGS) {
-			const substitutions = getSubstitutions(lang, { version: '26.4.1' });
-			expect(substitutions.version).toBe('26.4.1');
-			expect(substitutions.pro).toContain('class="cursor-help">[P]</sup>');
-			expect(substitutions.profree).toContain('class="cursor-help">[PF]</sup>');
-		}
-	});
-
-	test('uses the English tooltips', () => {
-		const substitutions = getSubstitutions('en', { version: '1.0.0' });
-		expect(substitutions.pro).toBe('<sup title="EmEditor Professional only" class="cursor-help">[P]</sup>');
-	});
-});
+import { getSubstitutionLabels, readVersion } from './substitutions';
 
 describe('getSubstitutionLabels', () => {
 	test('exposes the tooltip and label for each substitution', () => {

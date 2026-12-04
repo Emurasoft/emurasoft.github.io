@@ -31,12 +31,6 @@ const ensureTrailingNewline = (html: string): string => {
 	return `${html}\n`;
 };
 
-/** Render a Help page and return only its HTML. */
-export const renderHelpMarkdown = (source: string, fileURL: URL): string => {
-	const result = renderHelpPage(source, fileURL);
-	return result.html;
-};
-
 /**
  * Render a Help page's Markdown source file. Routes call this once per page so
  * invalid content fails the build and the page gets both its HTML and headings

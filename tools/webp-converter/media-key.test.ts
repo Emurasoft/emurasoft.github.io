@@ -7,7 +7,6 @@ import type { RawPixels } from './media-key';
 import {
 	byteKey,
 	isAnimatedWebp,
-	keyForBytes,
 	mapPool,
 	pixelKey,
 	pixelKeyFromRaw,
@@ -161,27 +160,6 @@ describe('byteKey', () => {
 		expect(byteKey(first)).toBe(byteKey(second));
 		expect(byteKey(first)).not.toBe(byteKey(other));
 		expect(byteKey(first).startsWith('b:')).toBe(true);
-	});
-});
-
-describe('keyForBytes', () => {
-	test('keys an SVG by its bytes', () => {
-		const svg = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg"></svg>');
-		expect(keyForBytes(svg, 'svg')).resolves.toBe(byteKey(svg));
-	});
-
-	test('keys an animated WebP by its bytes', async () => {
-		const animated = webpHeader(0x02);
-		expect(await keyForBytes(animated, 'webp')).toBe(byteKey(animated));
-	});
-
-	test('keys a still WebP by its pixels', async () => {
-		const webp = await solidImage(8, 4, standardColor, 'webp');
-		expect(await keyForBytes(webp, 'webp')).toBe((await pixelKey(webp)).key);
-	});
-
-	test('returns no key for bytes it cannot decode', async () => {
-		expect(await keyForBytes(Buffer.from('not an image at all'), 'png')).toBeUndefined();
 	});
 });
 

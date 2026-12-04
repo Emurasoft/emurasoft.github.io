@@ -192,22 +192,6 @@ export const pixelKey = async (input: Buffer): Promise<PixelKeyResult> => {
 
 export const byteKey = (input: Buffer): string => `b:${createHash('sha256').update(input).digest('hex')}`;
 
-/**
- * The identity key for the bytes of an image in a known format. An SVG or an
- * animated WebP is identified by its bytes, everything else by its decoded
- * pixels, and a failed decode yields no key.
- */
-export const keyForBytes = async (bytes: Buffer, format: MediaFormat): Promise<string | undefined> => {
-	if (format === 'svg' || (format === 'webp' && isAnimatedWebp(bytes))) {
-		return byteKey(bytes);
-	}
-	try {
-		return (await pixelKey(bytes)).key;
-	} catch {
-		return undefined;
-	}
-};
-
 export const errorCode = (error: unknown): string | undefined => {
 	if (error instanceof Error && 'code' in error) {
 		const code: unknown = error.code;
