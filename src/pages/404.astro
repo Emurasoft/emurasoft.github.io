@@ -47,13 +47,7 @@ import { NOT_FOUND_TITLE } from '../i18n/ui';
 			if (heading !== null) {
 				heading.textContent = title;
 			}
-			for (const selector of [
-				'meta[name="description"]',
-				'meta[property="og:title"]',
-				'meta[property="og:description"]',
-				'meta[name="twitter:title"]',
-				'meta[name="twitter:description"]',
-			]) {
+			for (const selector of ['meta[name="description"]', 'meta[property="og:title"]']) {
 				setMetaContent(selector, fullTitle);
 			}
 			setMetaContent('meta[property="og:site_name"]', TITLE_SUFFIX[lang]);
