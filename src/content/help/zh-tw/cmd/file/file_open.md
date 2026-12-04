@@ -12,7 +12,7 @@
 
 - 預設功能表: **檔案** \> **開啟**
 - [全部命令](../tools/all_commands): **檔案** \> **開啟** \> **開啟**
-- 工具列: ![](../../images/fileopen.webp)
+- 工具列: ![開啟按鈕](../../images/fileopen.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+O
 

@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[表示\] \- \[DirectWriteを使用\]
 - [すべてのコマンド](../../glossary/allcommands): \[表示\] \- \[フォント\] \- \[DirectWriteを使用\]
-- ツール バー: ![](../../images/fontpopup.webp) (右端の矢印部分) \-
+- ツール バー: ![DirectWriteを使用](../../images/fontpopup.webp) (右端の矢印部分) \-
 \[DirectWrite を使用\]
 - ステータス バー: なし
 - 既定のショートカット: なし

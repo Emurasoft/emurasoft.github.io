@@ -12,7 +12,7 @@
 
 - 默认菜单: **排序** \> **删除/把重复行设为书签 (高级)**
 - [所有命令](../tools/all_commands): **排序** \> **删除/把重复行设为书签 (高级)**
-- 工具栏: ![](../../images/deleteduplicatelines_advanced.webp)
+- 工具栏: ![删除/把重复行设为书签（高级）按钮](../../images/deleteduplicatelines_advanced.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

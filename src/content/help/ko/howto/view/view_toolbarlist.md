@@ -99,7 +99,7 @@
 | ![](../../images/htmlbar.webp)[HTMLBar](../plugin/plugin_htmlbar) | HTMLBar 플러그인 |
 | **![Open Documents](../../images/plugin_opendocuments.webp)**[문서 열기](../plugin/plugin_opendocuments) | 문서 열기 플러그인 |
 | **![Outline](../../images/plugin_outline.webp)**[윤곽](../plugin/plugin_outlinetext) | 윤곽 플러그 인 |
-| **![](../../images/projects.webp)**[프로젝트](../plugin/plugin_projects) | 프로젝트 플러그인 |
+| **![프로젝트](../../images/projects.webp)**[프로젝트](../plugin/plugin_projects) | 프로젝트 플러그인 |
 | **![Search](../../images/plugin_search.webp)**[찾기](../plugin/plugin_search) | 찾기 플러그인 |
 | **![Snippets](../../images/plugin_snippets.webp)**[코드 조각](../plugin/plugin_snippets) | 코드 조각 플러그인 |
 | ![Web Preview](../../images/plugin_webpreview.webp)[웹 미리보기](../plugin/plugin_webpreview) | 웹 미리보기 플러그인 |

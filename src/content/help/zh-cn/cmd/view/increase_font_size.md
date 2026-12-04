@@ -12,7 +12,7 @@
 
 - 默认菜单: 无
 - [所有命令](../tools/all_commands): **查看** \> **字体** \> **增大字体大小**
-- 工具栏: ![](../../images/increasefontsize.webp)
+- 工具栏: ![增大字体按钮](../../images/increasefontsize.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

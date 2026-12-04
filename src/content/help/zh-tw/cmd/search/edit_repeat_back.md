@@ -13,7 +13,7 @@
 - 預設功能表: **搜尋** \> **上一個**
 - [全部命令](../tools/all_commands): **搜尋** \> **尋找/取代** \> **上一個**
 - Toolbar:
-![](../../images/editrepeatback.webp)
+![尋找上一個](../../images/editrepeatback.webp)
 - 狀態列: 無
 - 預設捷徑: SHIFT+F3
 

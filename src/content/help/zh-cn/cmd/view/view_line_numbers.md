@@ -14,7 +14,7 @@
 - [所有命令](../tools/all_commands): **查看** >
 **行号**
 - 工具栏:
-![](../../images/line_number24x16.webp)
+![行号](../../images/line_number24x16.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

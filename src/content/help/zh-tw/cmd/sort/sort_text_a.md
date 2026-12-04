@@ -12,7 +12,7 @@
 
 - 預設功能表: **排序** \> **A 到 Z 排序**
 - [全部命令](../tools/all_commands): **排序** \> **A 到 Z 排序**
-- 工具列: ![](../../images/sortinga-z.webp)
+- 工具列: ![按字母升序排序](../../images/sortinga-z.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

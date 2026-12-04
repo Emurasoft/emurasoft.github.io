@@ -13,7 +13,7 @@
 - 默认菜单: **文件** \> **保存并全部关闭**
 - [所有命令](../tools/all_commands): **文件** \> **关闭**
 \> **保存并全部关闭**
-- 工具栏: ![](../../images/saveexitall.webp)
+- 工具栏: ![保存并全部关闭按钮](../../images/saveexitall.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+E
 

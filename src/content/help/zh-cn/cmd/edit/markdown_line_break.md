@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **换行符**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **换行符**
-- 工具栏: ![](../../images/markdown_line_break.webp)
+- 工具栏: ![换行符按钮](../../images/markdown_line_break.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

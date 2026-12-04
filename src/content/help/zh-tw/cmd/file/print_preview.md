@@ -12,7 +12,7 @@
 
 - 預設功能表: **檔案** \> **列印預覽**
 - [全部命令](../tools/all_commands): **檔案** \> **列印** \> **預覽列印**
-- 工具列: ![](../../images/printpreview.webp)
+- 工具列: ![列印預覽](../../images/printpreview.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

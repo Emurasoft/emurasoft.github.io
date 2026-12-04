@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **水平线**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **水平线**
-- 工具栏: ![](../../images/hr.webp)
+- 工具栏: ![水平线按钮](../../images/hr.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

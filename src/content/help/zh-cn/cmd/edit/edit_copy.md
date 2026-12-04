@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **复制**
 - [所有命令](../tools/all_commands): **编辑** \> **复制** \> **复制**
-- 工具栏: ![](../../images/copy.webp)
+- 工具栏: ![复制按钮](../../images/copy.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+C 或 CTRL+INSERT
 

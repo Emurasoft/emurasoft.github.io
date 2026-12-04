@@ -12,7 +12,7 @@
 
 - 預設功能表: 無
 - [全部命令](../tools/all_commands): 無
-- 工具列: ![](../../images/dsv.webp)
+- 工具列: ![使用者自訂的 DSV 模式](../../images/dsv.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

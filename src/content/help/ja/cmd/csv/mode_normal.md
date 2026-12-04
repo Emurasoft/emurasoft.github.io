@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[CSV\] - \[通常モード\]
 - [すべてのコマンド](../../glossary/allcommands): \[CSV\] - \[通常モード\]
-- ツール バー: ![](../../images/default_mode.webp)
+- ツール バー: ![通常モード](../../images/default_mode.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

@@ -13,7 +13,7 @@
 - 默认菜单: 无
 - [所有命令](../tools/all_commands): **搜索**
 \> **筛选工具栏** \> **匹配整个字符串**
-- 工具栏:  ![](../../images/filterbar_whole_string.webp) (筛选工具栏)
+- 工具栏:  ![匹配整个字符串按钮](../../images/filterbar_whole_string.webp) (筛选工具栏)
 - 状态栏: 无
 - 默认快捷键: 无
 

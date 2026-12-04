@@ -5,7 +5,7 @@
 3. 完成錄制通過在工具列上再次點擊
 ![Start/Stop Macro Record](../../images/macrorecord.webp) 。
 4. 要運行錄制的巨集，點擊工具列上的
-![](../../images/macrorun.webp) 。
+![執行巨集](../../images/macrorun.webp) 。
 
 ## 提示
 

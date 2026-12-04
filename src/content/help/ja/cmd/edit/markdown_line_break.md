@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[編集\] \- \[Markdown/HTML\] \- \[改行\]
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[Markdown/HTML\] \- \[改行\]
-- ツール バー: ![](../../images/markdown_line_break.webp)
+- ツール バー: ![改行](../../images/markdown_line_break.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

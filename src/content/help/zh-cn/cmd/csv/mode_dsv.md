@@ -12,7 +12,7 @@
 
 - 默认菜单: 无
 - [所有命令](../tools/all_commands): 无
-- 工具栏: ![](../../images/dsv.webp)
+- 工具栏: ![用户定义的 DSV 模式](../../images/dsv.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **斜体**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **斜体**
-- 工具栏: ![](../../images/italic.webp)
+- 工具栏: ![斜体按钮](../../images/italic.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 
