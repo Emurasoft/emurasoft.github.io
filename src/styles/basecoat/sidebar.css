@@ -1,0 +1,30 @@
+/*
+ * Basecoat sidebar: the left navigation rail and its mobile sheet.
+ *
+ * Only the structural component file is imported and the site keeps its own
+ * palette. The structural file reads the library's width variables and
+ * transition-details helper, so the two widths are defined here instead of
+ * importing Basecoat's base stylesheet.
+ *
+ * Basecoat's structural file transitions the rail and the adjacent content
+ * margin over 300ms with no reduced-motion guard. The site previously turned
+ * the sidebar animation off for reduced-motion users, so that guard is kept.
+ *
+ * global.css imports this module, so it compiles inside the global entry and
+ * sees the theme; it must not use `@reference`.
+ */
+@import 'basecoat-css/components/sidebar';
+
+:root {
+	--sidebar-width: 16rem;
+	--sidebar-mobile-width: 18rem;
+}
+
+@layer components {
+	@media (prefers-reduced-motion: reduce) {
+		.sidebar > nav,
+		.sidebar + * {
+			transition: none;
+		}
+	}
+}
