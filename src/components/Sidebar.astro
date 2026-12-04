@@ -25,13 +25,6 @@ const isChildCurrent = (node: NavNode): boolean => {
 	return current !== null && node.href === current.href;
 };
 
-const referenceKind = (node: NavNode): string => {
-	if (node.external) {
-		return 'external';
-	}
-	return 'internal';
-};
-
 const currentAttribute = (node: NavNode): 'page' | undefined => {
 	if (isAnchorCurrent(node)) {
 		return 'page';
@@ -71,14 +64,8 @@ const currentAttribute = (node: NavNode): 'page' | undefined => {
 		<section class="sphinxsidebarwrapper">
 			<ul class:list={['list-none p-0', { current: section !== null }]}>
 				{nav.topLevel.map((node) => (
-					<li class:list={['toctree-l1 text-[0.9rem] leading-[1.2]', { current: isSectionCurrent(node) }]}>
+					<li class:list={['toctree-l1', { current: isSectionCurrent(node) }]}>
 						<a
-							class:list={[
-								'reference',
-								referenceKind(node),
-								'box-border px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link',
-								{ current: isAnchorCurrent(node) },
-							]}
 							href={node.href}
 							aria-current={currentAttribute(node)}
 						>
@@ -87,14 +74,8 @@ const currentAttribute = (node: NavNode): 'page' | undefined => {
 						{isSectionCurrent(node) && children.length > 0 && (
 							<ul class:list={['list-none p-0 pl-4', { current: current !== null }]}>
 								{children.map((child) => (
-									<li class:list={['toctree-l2 text-[0.9rem] leading-[1.2]', { current: isChildCurrent(child) }]}>
+									<li class:list={['toctree-l2', { current: isChildCurrent(child) }]}>
 										<a
-											class:list={[
-												'reference',
-												referenceKind(child),
-												'box-border px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link',
-												{ current: isAnchorCurrent(child) },
-											]}
 											href={child.href}
 											aria-current={currentAttribute(child)}
 										>

@@ -21,7 +21,7 @@ const { lang, links, showSearch = true } = Astro.props;
 >
 	<a
 		href="#main-content"
-		class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-[0.2rem] focus:bg-canvas focus:px-4 focus:py-2 focus:text-link focus:outline-solid focus:outline-2 focus:outline-offset-2 focus:outline-link"
+		class="skip-link"
 	>
 		{SKIP_TO_CONTENT_LABEL[lang]}
 	</a>
@@ -68,7 +68,7 @@ const { lang, links, showSearch = true } = Astro.props;
 										autocapitalize="off"
 										spellcheck="false"
 										placeholder={SEARCH_PLACEHOLDER[lang]}
-										class="mr-[0.2rem] block grow box-border rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link"
+										class="search-field"
 									/>
 									<button class="btn">{SEARCH_BUTTON[lang]}</button>
 								</form>
