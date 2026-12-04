@@ -11,13 +11,15 @@ interface CheckResult {
 }
 
 /**
- * The post-build checks all read the finished `dist/web` and share no state,
- * so they run at the same time. The list order is the order the results are
- * printed in, which keeps the log layout stable.
+ * The post-build checks share no state, so they run at the same time.
+ * check:alt-text reads the Markdown sources; the others read the finished
+ * `dist/web`. The list order is the order the results are printed in, which
+ * keeps the log layout stable.
  */
 const CHECKS: Check[] = [
 	{ script: 'check:output', args: [] },
 	{ script: 'check:served-urls', args: ['dist/web'] },
+	{ script: 'check:alt-text', args: [] },
 	{ script: 'check:links', args: ['dist/web'] },
 ];
 
