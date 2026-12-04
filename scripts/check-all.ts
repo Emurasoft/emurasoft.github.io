@@ -22,6 +22,7 @@ const CHECKS: Check[] = [
 	{ script: 'check:output', args: [] },
 	{ script: 'check:served-urls', args: ['dist/web'] },
 	{ script: 'check:alt-text', args: [] },
+	{ script: 'check:markdown', args: [] },
 	{ script: 'check:links', args: ['dist/web'] },
 ];
 
