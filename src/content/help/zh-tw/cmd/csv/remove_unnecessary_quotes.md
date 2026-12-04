@@ -25,7 +25,7 @@
 ### \[JavaScript\]
 
 ```javascript
->editor.ExecuteCommandByID(3902);
+editor.ExecuteCommandByID(3902);
 ```
 
 ### \[VBScript\]

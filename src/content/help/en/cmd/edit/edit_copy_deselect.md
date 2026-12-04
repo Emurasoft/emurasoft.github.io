@@ -15,7 +15,7 @@ and running the [**Paste** command](edit_paste).
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Copy**
-> **Copy and Deselect**
+\> **Copy and Deselect**
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None

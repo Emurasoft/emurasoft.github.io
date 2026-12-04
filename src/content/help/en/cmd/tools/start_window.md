@@ -12,7 +12,7 @@ Displays the Start window.
 
 - Default Menu: None
 - [All Commands](all_commands): **Tools**
-> **Start Window**
+\> **Start Window**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None

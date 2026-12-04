@@ -12,7 +12,7 @@ Opens the **[Combine Files Wizard](../../dlg/combine_files/index)**, which allow
 
 - Default Menu: **Tools** \> **Combine Files**
 - [All Commands](all_commands): **Tools**
-> **Split/Combine** \> **Combine Files**
+\> **Split/Combine** \> **Combine Files**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None

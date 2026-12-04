@@ -13,7 +13,7 @@ either every certain number of lines or before every bookmarked line. It also al
 
 - Default Menu: **Tools** \> **Split a File**
 - [All Commands](all_commands): **Tools**
-> **Split/Combine** \> **Split a File**
+\> **Split/Combine** \> **Split a File**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None
