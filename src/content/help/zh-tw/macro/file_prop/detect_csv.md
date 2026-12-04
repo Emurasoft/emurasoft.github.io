@@ -2,8 +2,6 @@
 
 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測 CSV (逗號分隔)** 的核取方塊相對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

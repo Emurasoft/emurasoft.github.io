@@ -19,7 +19,8 @@ Checks spelling in hyperlinks. Misspelled words will be underlined in red.
 ## Plug-in Command ID
 
 ```
-EEID_SPELL_HYPERLINK (4520)```
+EEID_SPELL_HYPERLINK (4520)
+```
 
 ## Macros
 

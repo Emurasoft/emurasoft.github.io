@@ -2,8 +2,6 @@
 
 从剪贴板上删除一个或多个数据格式。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

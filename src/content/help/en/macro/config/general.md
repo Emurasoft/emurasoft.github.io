@@ -2,8 +2,6 @@
 
 Retrieves the [GeneralProp object](../general_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -3,8 +3,6 @@
 設定のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の
 \[カーソル移動の高速化\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

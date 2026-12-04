@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CLOSE_FILTER_BAR (3913)```
+EEID_CLOSE_FILTER_BAR (3913)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FOCUS_TOP_BAR (4426)```
+EEID_FOCUS_TOP_BAR (4426)
+```
 
 ## マクロ
 

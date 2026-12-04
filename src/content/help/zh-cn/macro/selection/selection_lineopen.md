@@ -2,8 +2,6 @@
 
 在两行之间插入一个空行。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

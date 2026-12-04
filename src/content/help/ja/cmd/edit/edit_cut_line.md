@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_EDIT_CUT_LINE (4193)```
+EEID_EDIT_CUT_LINE (4193)
+```
 
 ## マクロ
 

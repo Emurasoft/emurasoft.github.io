@@ -11,8 +11,6 @@ Specifies a combination of the following values.
 | eeFindReplaceOnlyWord | Matches only whole words. |
 | eeFindReplaceRegExp | Uses a regular expression for the searched string. Cannot be combined with eeFindReplaceEscSeq. |
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

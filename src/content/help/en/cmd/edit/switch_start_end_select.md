@@ -20,7 +20,8 @@ Moves the cursor to the opposite end of the selection (i.e., if the cursor is cu
 ## Plug-in Command ID
 
 ```
-EEID_SWITCH_START_END_SELECT (3850)```
+EEID_SWITCH_START_END_SELECT (3850)
+```
 
 ## Macros
 

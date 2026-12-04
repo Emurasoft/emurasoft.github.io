@@ -2,8 +2,6 @@
 
 Combines specified columns in a CSV mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

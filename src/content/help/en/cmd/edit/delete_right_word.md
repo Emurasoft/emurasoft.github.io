@@ -22,7 +22,8 @@ This command does delete white space.
 ## Plug-in Command ID
 
 ```
-EEID_DELETE_RIGHT_WORD (4275)```
+EEID_DELETE_RIGHT_WORD (4275)
+```
 
 ## Macros
 

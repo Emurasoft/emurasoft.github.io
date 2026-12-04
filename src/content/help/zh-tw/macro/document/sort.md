@@ -2,8 +2,6 @@
 
 排序文檔。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_NARROWING_ON (4457)```
+EEID_NARROWING_ON (4457)
+```
 
 ## 매크로
 

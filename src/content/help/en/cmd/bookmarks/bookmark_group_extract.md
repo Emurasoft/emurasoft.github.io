@@ -19,7 +19,8 @@ Extracts all bookmarked lines in this group and copies to a new document. This c
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_GROUP_EXTRACT (4592)```
+EEID_BOOKMARK_GROUP_EXTRACT (4592)
+```
 
 ## Macros
 

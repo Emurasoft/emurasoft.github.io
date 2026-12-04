@@ -3,8 +3,6 @@
 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
 \[メモ帳互換の日誌作成\] チェック ボックス に相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

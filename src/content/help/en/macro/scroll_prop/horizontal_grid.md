@@ -3,8 +3,6 @@
 Corresponds to the **Horizontal Grid** check box in the
 [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

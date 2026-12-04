@@ -21,7 +21,8 @@ dialog box.
 ## Plug-in Command ID
 
 ```
-EEID_PROPERTY_AUTO_SAVE (8964)```
+EEID_PROPERTY_AUTO_SAVE (8964)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@ Zooms out the minimap.
 ## Plug-in Command ID
 
 ```
-EEID_MINIMAP_ZOOM_OUT (3977)```
+EEID_MINIMAP_ZOOM_OUT (3977)
+```
 
 ## Macros
 

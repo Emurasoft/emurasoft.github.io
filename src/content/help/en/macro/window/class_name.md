@@ -2,8 +2,6 @@
 
 Returns the class name for the window.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

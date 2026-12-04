@@ -2,8 +2,6 @@
 
 Resets the fuzzy options to default values.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

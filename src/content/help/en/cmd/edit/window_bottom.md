@@ -21,7 +21,8 @@ the vertical scroll position.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_BOTTOM (4293)```
+EEID_WINDOW_BOTTOM (4293)
+```
 
 ## Macros
 

@@ -2,8 +2,6 @@
 
 显示或隐藏输出栏。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

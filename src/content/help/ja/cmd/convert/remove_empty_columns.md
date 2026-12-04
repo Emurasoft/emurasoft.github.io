@@ -19,7 +19,8 @@ CSV文書から空列を削除します。空列とは、列のすべてのセ�
 ## プラグイン コマンド ID
 
 ```
-EEID_REMOVE_EMPTY_COLUMNS (4062)```
+EEID_REMOVE_EMPTY_COLUMNS (4062)
+```
 
 ## マクロ
 

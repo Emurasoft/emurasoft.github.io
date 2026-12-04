@@ -2,8 +2,6 @@
 
 複製游標處的超連結到剪貼簿上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

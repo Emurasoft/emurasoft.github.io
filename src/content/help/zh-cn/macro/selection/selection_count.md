@@ -2,8 +2,6 @@
 
 获取在当前文档中所选取的数目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

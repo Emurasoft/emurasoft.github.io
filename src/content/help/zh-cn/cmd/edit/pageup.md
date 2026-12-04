@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_PAGEUP (4162)```
+EEID_PAGEUP (4162)
+```
 
 ## 宏
 

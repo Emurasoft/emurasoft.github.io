@@ -4,8 +4,6 @@ Retrieves the number of selections in the current document. This property
 always returns 0 if it is not in the multiple selection mode even if a normal
 selection exists.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

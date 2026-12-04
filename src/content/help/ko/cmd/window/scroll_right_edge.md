@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SCROLL_RIGHT_EDGE```
+EEID_SCROLL_RIGHT_EDGE
+```
 (3871)
 
 ## 매크로

@@ -20,7 +20,8 @@ Displays a popup menu to set the custom bar options.
 ## Plug-in Command ID
 
 ```
-EEID_PANE_MENU (23284)```
+EEID_PANE_MENU (23284)
+```
 
 ## Macros
 

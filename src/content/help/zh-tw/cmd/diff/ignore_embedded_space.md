@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_IGNORE_EMBEDDED_SPACE (4500)```
+EEID_IGNORE_EMBEDDED_SPACE (4500)
+```
 
 ## 巨集
 

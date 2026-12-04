@@ -2,8 +2,6 @@
 
 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **備份資料夾** 文字方塊對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

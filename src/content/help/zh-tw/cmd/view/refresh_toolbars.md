@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_REFRESH_TOOLBARS (4422)```
+EEID_REFRESH_TOOLBARS (4422)
+```
 
 ## 巨集
 

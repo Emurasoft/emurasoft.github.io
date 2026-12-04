@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_ALIGN_RIGHT (23234)```
+EEID_ALIGN_RIGHT (23234)
+```
 
 ## 宏
 

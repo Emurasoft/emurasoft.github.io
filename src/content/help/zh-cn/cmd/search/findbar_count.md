@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_FINDBAR_COUNT (4578)```
+EEID_FINDBAR_COUNT (4578)
+```
 
 ## 宏
 

@@ -22,7 +22,8 @@ is not checked, this command is called once.
 ## Plug-in Command ID
 
 ```
-EEID_SORT_FILE_NAME (4398)```
+EEID_SORT_FILE_NAME (4398)
+```
 
 ## Macros
 

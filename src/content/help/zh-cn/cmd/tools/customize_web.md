@@ -21,7 +21,8 @@
 ## 插件命令 ID
 
 ```
-EEID_CUSTOMIZE_WEB (9069)```
+EEID_CUSTOMIZE_WEB (9069)
+```
 
 ## 宏
 

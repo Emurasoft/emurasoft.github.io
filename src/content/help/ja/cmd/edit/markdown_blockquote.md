@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MARKDOWN_BLOCKQUOTE (23263)```
+EEID_MARKDOWN_BLOCKQUOTE (23263)
+```
 
 ## マクロ
 

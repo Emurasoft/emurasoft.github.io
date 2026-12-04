@@ -2,8 +2,6 @@
 
 检索项目数量。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

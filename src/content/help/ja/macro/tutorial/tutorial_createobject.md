@@ -6,8 +6,6 @@
 
 この例では、WScript.Shell というオブジェクトを利用し、カレント ディレクトリを表示します。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

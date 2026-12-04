@@ -20,7 +20,8 @@ a, e, i, o, u, A, E, I, O, U, \`, "を続けて低アクセント付文字を挿
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_GRAVE (4303)```
+EEID_INSERT_GRAVE (4303)
+```
 
 ## マクロ
 

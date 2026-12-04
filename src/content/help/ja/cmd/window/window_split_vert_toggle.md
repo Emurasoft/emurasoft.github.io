@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_SPLIT_VERT_TOGGLE (4386)```
+EEID_WINDOW_SPLIT_VERT_TOGGLE (4386)
+```
 
 ## マクロ
 

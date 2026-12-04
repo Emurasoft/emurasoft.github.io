@@ -22,7 +22,8 @@ where you can define common application settings.
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_SYNC (9060)```
+EEID_CUSTOMIZE_SYNC (9060)
+```
 
 ## Macros
 

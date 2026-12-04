@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-从 EEID_SPELL_SUGGEST 到 EEID_SPELL_SUGGEST + 31 (从 8768 到 8768 + 31)```
+从 EEID_SPELL_SUGGEST 到 EEID_SPELL_SUGGEST + 31 (从 8768 到 8768 + 31)
+```
 
 ## 宏
 

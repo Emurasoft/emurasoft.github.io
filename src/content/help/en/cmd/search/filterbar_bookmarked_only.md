@@ -20,7 +20,8 @@ Toggles the Bookmarked Lines Only button on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_BOOKMARKED_ONLY (4004)```
+EEID_FILTERBAR_BOOKMARKED_ONLY (4004)
+```
 
 ## Macros
 

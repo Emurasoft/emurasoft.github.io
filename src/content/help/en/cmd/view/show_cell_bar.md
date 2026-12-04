@@ -19,7 +19,8 @@ Shows or hides the cell toolbar. The cell toolbar allows you to edit the selecte
 ## Plug-in Command ID
 
 ```
-EEID_SHOW_CELL_BAR (3967)```
+EEID_SHOW_CELL_BAR (3967)
+```
 
 ## Macros
 

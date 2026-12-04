@@ -4,8 +4,6 @@ Corresponds to the **Show**
 **Double-Byte Spaces** check box in the
 [**Marks** tab](../../dlg/properties/marks/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

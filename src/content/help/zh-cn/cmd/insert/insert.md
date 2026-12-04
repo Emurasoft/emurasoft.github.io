@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_INSERT (4142)```
+EEID_INSERT (4142)
+```
 
 ## 宏
 

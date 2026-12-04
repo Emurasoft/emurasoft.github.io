@@ -2,8 +2,6 @@
 
 添加一個新的項目到功能表末尾。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

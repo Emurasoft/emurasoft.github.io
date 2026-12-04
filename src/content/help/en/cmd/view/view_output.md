@@ -21,7 +21,8 @@ Shows or hides the Output Bar. The Output Bar is displayed when an external tool
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_OUTPUT (4420)```
+EEID_VIEW_OUTPUT (4420)
+```
 
 ## Macros
 

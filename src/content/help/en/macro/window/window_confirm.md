@@ -3,8 +3,6 @@
 Displays a message in a simple dialog box with the OK button and the Cancel
 button.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

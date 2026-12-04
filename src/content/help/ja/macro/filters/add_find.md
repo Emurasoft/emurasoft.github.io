@@ -2,8 +2,6 @@
 
 検索するアイテムを追加します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

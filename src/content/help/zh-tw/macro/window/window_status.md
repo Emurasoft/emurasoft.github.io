@@ -2,8 +2,6 @@
 
 檢索或設置在狀態列上顯示的一個字串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

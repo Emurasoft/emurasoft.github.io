@@ -2,8 +2,6 @@
 
 [LinkProp オブジェクト](../link_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

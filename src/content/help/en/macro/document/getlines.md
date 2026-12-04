@@ -2,8 +2,6 @@
 
 Retrieves the number of the lines in the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

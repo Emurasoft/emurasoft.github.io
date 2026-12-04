@@ -2,8 +2,6 @@
 
 把鍵盤焦點設置到該視窗中。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

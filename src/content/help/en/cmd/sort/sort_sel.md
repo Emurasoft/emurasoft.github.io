@@ -19,7 +19,8 @@ Sorts or removes duplicate split strings in the selection. The [**Sort Selection
 ## Plug-in Command ID
 
 ```
-EEID_SORT_SEL (23237)```
+EEID_SORT_SEL (23237)
+```
 
 ## Macros
 

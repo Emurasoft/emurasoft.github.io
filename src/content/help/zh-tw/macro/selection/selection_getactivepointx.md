@@ -2,8 +2,6 @@
 
 返回游標位置處的列號。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

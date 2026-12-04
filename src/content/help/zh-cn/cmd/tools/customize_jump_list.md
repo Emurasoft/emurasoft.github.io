@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_JUMP_LIST (4455)```
+EEID_CUSTOMIZE_JUMP_LIST (4455)
+```
 
 ## 宏
 

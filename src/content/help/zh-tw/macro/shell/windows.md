@@ -2,8 +2,6 @@
 
 返回頂層視窗集合。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

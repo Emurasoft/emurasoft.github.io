@@ -2,8 +2,6 @@
 
 \[カスタマイズ\] ダイアログ ボックスの [\[CSV\] ページ](../../dlg/customize/csv/index) の \[検出最大行数\] テキスト ボックス に相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 检索 [FileSaveProp 对象](../file_save_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

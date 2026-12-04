@@ -20,7 +20,8 @@ will become ä, and Λ will become λ.
 ## Plug-in Command ID
 
 ```
-EEID_MAKE_LOWER (4150)```
+EEID_MAKE_LOWER (4150)
+```
 
 ## Macros
 

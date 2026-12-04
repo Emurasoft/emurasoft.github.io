@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_HELP_DOWNGRADE (3844)```
+EEID_HELP_DOWNGRADE (3844)
+```
 
 ## 매크로
 

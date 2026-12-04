@@ -2,8 +2,6 @@
 
 Retrieves or sets the number of lines for headings (non-scrollable area).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

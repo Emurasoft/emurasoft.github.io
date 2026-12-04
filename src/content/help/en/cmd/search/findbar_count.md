@@ -19,7 +19,8 @@ Toggles the Count Matches button on the Find toolbar. When this command is toggl
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_COUNT (4578)```
+EEID_FINDBAR_COUNT (4578)
+```
 
 ## Macros
 

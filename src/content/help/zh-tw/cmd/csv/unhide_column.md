@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_UNHIDE_COLUMN (4088)```
+EEID_UNHIDE_COLUMN (4088)
+```
 
 ## 巨集
 

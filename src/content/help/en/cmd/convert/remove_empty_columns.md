@@ -19,7 +19,8 @@ Removes empty columns in the CSV document. An empty column means that all the ce
 ## Plug-in Command ID
 
 ```
-EEID_REMOVE_EMPTY_COLUMNS (4062)```
+EEID_REMOVE_EMPTY_COLUMNS (4062)
+```
 
 ## Macros
 

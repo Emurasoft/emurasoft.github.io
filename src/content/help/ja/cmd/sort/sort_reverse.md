@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SORT_REVERSE (4039)```
+EEID_SORT_REVERSE (4039)
+```
 
 ## マクロ
 

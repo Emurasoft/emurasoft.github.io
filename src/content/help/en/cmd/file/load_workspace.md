@@ -21,7 +21,8 @@ state set by the [**Save Default Workspace** command](save_workspace).
 ## Plug-in Command ID
 
 ```
-EEID_LOAD_WORKSPACE (4329)```
+EEID_LOAD_WORKSPACE (4329)
+```
 
 ## Macros
 

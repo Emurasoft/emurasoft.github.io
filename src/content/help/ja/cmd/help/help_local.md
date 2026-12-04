@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_HELP_LOCAL (3933)```
+EEID_HELP_LOCAL (3933)
+```
 
 ## マクロ
 

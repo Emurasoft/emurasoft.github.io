@@ -2,8 +2,6 @@
 
 Clears a bookmark on the current line.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

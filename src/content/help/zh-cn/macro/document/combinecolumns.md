@@ -2,8 +2,6 @@
 
 在 CSV 模式下合并指定列。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

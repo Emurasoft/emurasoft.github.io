@@ -2,8 +2,6 @@
 
 既存のファイルを開きます。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -21,7 +21,8 @@ when prompted, then minimizing the new window.
 ## Plug-in Command ID
 
 ```
-EEID_NEW_GROUP_MINIMIZE (4392)```
+EEID_NEW_GROUP_MINIMIZE (4392)
+```
 
 ## Macros
 

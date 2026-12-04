@@ -19,7 +19,8 @@ Decodes the selected Base64 encoded text to plain text using the UTF-8 encoding.
 ## Plug-in Command ID
 
 ```
-EEID_DECODE_BASE64_UTF8 (3941)```
+EEID_DECODE_BASE64_UTF8 (3941)
+```
 
 ## Macros
 

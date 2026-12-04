@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SEARCH_ALL_COMMANDS (4608)```
+EEID_SEARCH_ALL_COMMANDS (4608)
+```
 
 ## 巨集
 

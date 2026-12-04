@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_RESET_FONT_SIZE (3876)```
+EEID_RESET_FONT_SIZE (3876)
+```
 
 ## 巨集
 

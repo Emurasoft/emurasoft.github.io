@@ -2,8 +2,6 @@
 
 Retrieves only the file name of the currently running macro file.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 在一個簡單的對話方塊中顯示一條消息和「OK」按鈕。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Combines two CSV documents specifying key columns, using a method similar to JOIN operations, and creates a new document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

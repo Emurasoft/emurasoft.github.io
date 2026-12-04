@@ -2,8 +2,6 @@
 
 すべての EmEditor で開かれているファイルを保存します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 指定したインデックスの [Match オブジェクト](../match/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

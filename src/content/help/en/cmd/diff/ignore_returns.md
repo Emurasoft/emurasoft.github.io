@@ -19,7 +19,8 @@ Ignores newline characters at each line when comparing documents.
 ## Plug-in Command ID
 
 ```
-EEID_IGNORE_RETURNS (4502)```
+EEID_IGNORE_RETURNS (4502)
+```
 
 ## Macros
 

@@ -2,8 +2,6 @@
 
 新規にファイルを作成します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -3,8 +3,6 @@
 Corresponds to the **Detect DSV (User-Defined Delimiter-Separated)** check box in the
 [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

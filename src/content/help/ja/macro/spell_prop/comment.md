@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[コメント\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

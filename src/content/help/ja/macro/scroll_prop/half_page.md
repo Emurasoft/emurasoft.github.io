@@ -3,8 +3,6 @@
 設定のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の
 \[半ページ スクロール\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

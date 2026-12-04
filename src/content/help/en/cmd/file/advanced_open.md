@@ -19,7 +19,8 @@ This command displays the [**Advanced Open** dialog box](../../dlg/advanced_open
 ## Plug-in Command ID
 
 ```
-EEID_ADVANCED_OPEN (4051)```
+EEID_ADVANCED_OPEN (4051)
+```
 
 ## Macros
 

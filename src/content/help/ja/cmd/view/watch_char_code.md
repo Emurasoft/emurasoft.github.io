@@ -21,7 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WATCH_CHAR_CODE (4213)```
+EEID_WATCH_CHAR_CODE (4213)
+```
 
 ## マクロ
 

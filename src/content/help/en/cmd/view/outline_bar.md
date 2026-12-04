@@ -18,7 +18,8 @@ Shows or hides the outline bar.
 ## Plug-in Command ID
 
 ```
-EEID_OUTLINE_BAR (3872)```
+EEID_OUTLINE_BAR (3872)
+```
 
 ## Macros
 

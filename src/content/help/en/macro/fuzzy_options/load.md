@@ -2,8 +2,6 @@
 
 Loads the fuzzy options from the app data folder.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

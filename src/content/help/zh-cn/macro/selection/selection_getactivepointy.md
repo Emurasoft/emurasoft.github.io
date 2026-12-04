@@ -2,8 +2,6 @@
 
 返回光标位置处的行号。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

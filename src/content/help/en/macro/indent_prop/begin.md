@@ -2,8 +2,6 @@
 
 Corresponds to the **Begin Indent** text box in the [**Tab/Index** dialog box](../../dlg/properties/general/indent/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -3,8 +3,6 @@
 設定のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
 \[折り返し方法\] ドロップダウン リスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

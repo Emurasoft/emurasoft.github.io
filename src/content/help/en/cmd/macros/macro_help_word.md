@@ -20,7 +20,8 @@ Finds Help topics for the selected macro keyword in EmEditor Help.
 ## Plug-in Command ID
 
 ```
-EEID_MACRO_HELP_WORD (4361)```
+EEID_MACRO_HELP_WORD (4361)
+```
 
 ## Macros
 

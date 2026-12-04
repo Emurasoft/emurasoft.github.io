@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_MARKERS (4562)```
+EEID_CUSTOMIZE_MARKERS (4562)
+```
 
 ## 宏
 

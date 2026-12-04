@@ -2,8 +2,6 @@
 
 设置选定内容的原点。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

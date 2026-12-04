@@ -2,8 +2,6 @@
 
 최상위 Windows 컬렉션을 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

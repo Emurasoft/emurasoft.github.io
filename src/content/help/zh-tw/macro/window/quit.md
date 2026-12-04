@@ -2,8 +2,6 @@
 
 終止執行巨集。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

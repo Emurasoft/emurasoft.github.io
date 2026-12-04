@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_HEADER_TOGGLE (3985)```
+EEID_HEADER_TOGGLE (3985)
+```
 
 ## 巨集
 

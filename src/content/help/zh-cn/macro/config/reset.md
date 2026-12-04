@@ -2,8 +2,6 @@
 
 重设当前配置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@ Shows or hides indent guides.
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_INDENT_GUIDES (4539)```
+EEID_VIEW_INDENT_GUIDES (4539)
+```
 
 ## Macros
 

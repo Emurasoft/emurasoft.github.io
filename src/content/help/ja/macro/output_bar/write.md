@@ -2,8 +2,6 @@
 
 アウトプット バーに文字列を追加します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

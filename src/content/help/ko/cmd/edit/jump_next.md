@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_JUMP_NEXT (4442)```
+EEID_JUMP_NEXT (4442)
+```
 
 ## 매크로
 

@@ -2,8 +2,6 @@
 
 Returns or sets the width of the window.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

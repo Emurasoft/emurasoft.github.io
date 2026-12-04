@@ -2,8 +2,6 @@
 
 把光标向右移动指定的字符数。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

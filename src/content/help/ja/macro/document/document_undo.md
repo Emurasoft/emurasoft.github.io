@@ -2,8 +2,6 @@
 
 直前の操作を元に戻します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

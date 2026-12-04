@@ -20,7 +20,8 @@ Jumps to the previous location in the Output Bar.
 ## Plug-in Command ID
 
 ```
-EEID_JUMP_PREV (4443)```
+EEID_JUMP_PREV (4443)
+```
 
 ## Macros
 

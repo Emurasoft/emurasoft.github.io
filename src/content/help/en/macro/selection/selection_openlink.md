@@ -2,8 +2,6 @@
 
 Opens the hyperlink at the cursor.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

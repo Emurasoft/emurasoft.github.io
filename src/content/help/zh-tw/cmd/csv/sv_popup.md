@@ -31,5 +31,5 @@ editor.ExecuteCommandByID(3899);
 ## \[VBScript\]
 
 ```vbscript
->editor.ExecuteCommandByID 3899
+editor.ExecuteCommandByID 3899
 ```

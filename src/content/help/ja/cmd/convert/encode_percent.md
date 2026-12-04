@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_ENCODE_PERCENT (3855)```
+EEID_ENCODE_PERCENT (3855)
+```
 
 ## マクロ
 

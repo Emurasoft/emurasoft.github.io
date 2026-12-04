@@ -20,7 +20,8 @@ set in **Devices and Printers (Windows 8, 7, and Vista), Printers and Faxes (Win
 ## Plug-in Command ID
 
 ```
-EEID_FILE_PRINT_DIRECT (4115)```
+EEID_FILE_PRINT_DIRECT (4115)
+```
 
 ## Macros
 

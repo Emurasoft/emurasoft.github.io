@@ -22,7 +22,8 @@ documents. This command is equivalent to the [Save Workspace command](save_works
 ## Plug-in Command ID
 
 ```
-EEID_SAVE_WORKSPACE_QUIT_ALL (4332)```
+EEID_SAVE_WORKSPACE_QUIT_ALL (4332)
+```
 
 ## Macros
 

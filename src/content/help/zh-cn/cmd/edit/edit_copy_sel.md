@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_EDIT_COPY_SEL (4445)```
+EEID_EDIT_COPY_SEL (4445)
+```
 
 ## 宏
 

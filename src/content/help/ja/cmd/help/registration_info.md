@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_HELP_REGISTRATION_INFO (23249)```
+EEID_HELP_REGISTRATION_INFO (23249)
+```
 
 ## マクロ
 

@@ -2,8 +2,6 @@
 
 [IndentProp 개체](../indent_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

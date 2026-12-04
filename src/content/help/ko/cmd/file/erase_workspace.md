@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_ERASE_WORKSPACE (4450)```
+EEID_ERASE_WORKSPACE (4450)
+```
 
 ## 매크로
 

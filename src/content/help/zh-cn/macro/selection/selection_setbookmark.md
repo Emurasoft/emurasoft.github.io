@@ -2,8 +2,6 @@
 
 在光标位置处设一个书签。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

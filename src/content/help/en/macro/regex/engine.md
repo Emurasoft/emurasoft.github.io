@@ -11,8 +11,6 @@ The value must be one of the following values.
 | eeExFindRegexOnigmo | Uses Onigmo as the regular expression engine, using the Ruby syntax. |
 | eeExFindRegexOnigmoPerl | Uses Onigmo as the regular expression engine, using the Perl syntax. |
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

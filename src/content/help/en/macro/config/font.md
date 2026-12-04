@@ -2,8 +2,6 @@
 
 Retrieves the [FontProp object](../font_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

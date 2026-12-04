@@ -19,7 +19,8 @@ Sets the first two columns headings and non-scrollable.
 ## Plug-in Command ID
 
 ```
-EEID_ROW_HEADING_2 (4093)```
+EEID_ROW_HEADING_2 (4093)
+```
 
 ## Macros
 

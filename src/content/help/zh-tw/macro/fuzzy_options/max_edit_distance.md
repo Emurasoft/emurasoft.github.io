@@ -2,8 +2,6 @@
 
 檢索或設定最大編輯距離。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

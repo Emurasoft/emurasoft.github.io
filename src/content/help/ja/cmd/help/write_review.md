@@ -19,7 +19,8 @@ EmEditorについてのレビューを書きます。
 ## プラグイン コマンド ID
 
 ```
-EEID_WRITE_REVIEW (4059)```
+EEID_WRITE_REVIEW (4059)
+```
 
 ## マクロ
 

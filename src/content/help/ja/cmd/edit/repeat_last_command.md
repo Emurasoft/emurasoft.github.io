@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_REPEAT_LAST_COMMAND (3846)```
+EEID_REPEAT_LAST_COMMAND (3846)
+```
 
 ## マクロ
 

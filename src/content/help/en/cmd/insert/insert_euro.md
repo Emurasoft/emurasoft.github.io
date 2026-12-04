@@ -19,7 +19,8 @@ Inserts an euro symbol (€) at the cursor.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_EURO (4317)```
+EEID_INSERT_EURO (4317)
+```
 
 ## Macros
 

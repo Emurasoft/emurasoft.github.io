@@ -2,8 +2,6 @@
 
 設定をロードします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

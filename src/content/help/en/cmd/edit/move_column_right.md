@@ -20,7 +20,8 @@ Moves the selected columns or the current column of the CSV document right one c
 ## Plug-in Command ID
 
 ```
-EEID_MOVE_COLUMN_RIGHT (3994)```
+EEID_MOVE_COLUMN_RIGHT (3994)
+```
 
 ## Macros
 

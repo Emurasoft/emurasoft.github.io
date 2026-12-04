@@ -19,7 +19,8 @@ Sorts date and time at the current column in descending order.
 ## Plug-in Command ID
 
 ```
-EEID_SORT_DATE_D (3973)```
+EEID_SORT_DATE_D (3973)
+```
 
 ## Macros
 

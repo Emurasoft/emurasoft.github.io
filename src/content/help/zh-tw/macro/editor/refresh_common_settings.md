@@ -2,8 +2,6 @@
 
 加載常用設置並重新整理 EmEditor 視窗。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

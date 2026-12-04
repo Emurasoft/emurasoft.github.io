@@ -2,8 +2,6 @@
 
 True 如果字体的格式被设置为斜体。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

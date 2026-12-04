@@ -19,7 +19,8 @@ Opens the **Quick Launch** window and selects the **Commands** mode.
 ## Plug-in Command ID
 
 ```
-EEID_QL_COMMANDS (3951)```
+EEID_QL_COMMANDS (3951)
+```
 
 ## Macros
 

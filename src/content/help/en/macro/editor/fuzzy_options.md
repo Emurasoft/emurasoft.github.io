@@ -2,8 +2,6 @@
 
 Retrieves the [**FuzzyOptions** Object](../fuzzy_options/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

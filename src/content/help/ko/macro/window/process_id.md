@@ -2,8 +2,6 @@
 
 프로세스 식별자를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

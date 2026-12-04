@@ -19,7 +19,8 @@ Sorts by occurrence in the current column, in ascending order.
 ## Plug-in Command ID
 
 ```
-EEID_SORT_OCCURRENCE_A (4001)```
+EEID_SORT_OCCURRENCE_A (4001)
+```
 
 ## Macros
 

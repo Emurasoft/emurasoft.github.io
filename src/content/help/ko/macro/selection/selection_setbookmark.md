@@ -2,8 +2,6 @@
 
 커서 위치에 책갈피를 설정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

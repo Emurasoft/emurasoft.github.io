@@ -20,7 +20,8 @@ Extends the selection to the end of the current logical line.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_LOGICAL_END (4183)```
+EEID_SHIFT_LOGICAL_END (4183)
+```
 
 ## Macros
 

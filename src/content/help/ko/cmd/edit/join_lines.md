@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_JOIN_LINES (4378)```
+EEID_JOIN_LINES (4378)
+```
 
 ## 매크로
 

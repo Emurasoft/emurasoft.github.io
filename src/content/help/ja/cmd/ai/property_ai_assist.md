@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PROPERTY_AI_ASSIST (8983)```
+EEID_PROPERTY_AI_ASSIST (8983)
+```
 
 ## マクロ
 

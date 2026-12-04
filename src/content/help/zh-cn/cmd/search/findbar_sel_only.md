@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_FINDBAR_SEL_ONLY (4580)```
+EEID_FINDBAR_SEL_ONLY (4580)
+```
 
 ## 宏
 

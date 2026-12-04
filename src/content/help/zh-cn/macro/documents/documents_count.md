@@ -2,8 +2,6 @@
 
 检索文档的数目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

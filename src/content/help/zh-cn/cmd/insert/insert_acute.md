@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_INSERT_ACUTE (4304)```
+EEID_INSERT_ACUTE (4304)
+```
 
 ## 宏
 

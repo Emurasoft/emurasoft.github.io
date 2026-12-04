@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_DELETE_PANES (4284)```
+EEID_DELETE_PANES (4284)
+```
 
 ## マクロ
 

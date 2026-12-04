@@ -2,8 +2,6 @@
 
 添加一个要替换的项目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

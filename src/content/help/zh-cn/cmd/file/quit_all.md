@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_QUIT_ALL (4363)```
+EEID_QUIT_ALL (4363)
+```
 
 ## 宏
 

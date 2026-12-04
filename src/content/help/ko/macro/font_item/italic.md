@@ -2,8 +2,6 @@
 
 글꼴이 기울게 포맷된 경우 트루입니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

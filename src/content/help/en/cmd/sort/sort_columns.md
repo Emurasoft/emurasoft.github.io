@@ -19,7 +19,8 @@ Sorts columns of the CSV document. The [**Sort Columns** dialog box](../../dlg/s
 ## Plug-in Command ID
 
 ```
-EEID_SORT_COLUMNS (23238)```
+EEID_SORT_COLUMNS (23238)
+```
 
 ## Macros
 

@@ -2,8 +2,6 @@
 
 新建一个文件。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_NEW_GROUP_MINIMIZE (4392)```
+EEID_NEW_GROUP_MINIMIZE (4392)
+```
 
 ## マクロ
 

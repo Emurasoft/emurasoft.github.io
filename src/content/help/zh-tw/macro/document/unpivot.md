@@ -2,8 +2,6 @@
 
 通過壓平合併 CSV 數據將欄轉換為列。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

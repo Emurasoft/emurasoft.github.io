@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_ACTIVE_STRING (9057)```
+EEID_CUSTOMIZE_ACTIVE_STRING (9057)
+```
 
 ## マクロ
 

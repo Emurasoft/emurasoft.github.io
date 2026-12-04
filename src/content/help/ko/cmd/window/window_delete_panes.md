@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_DELETE_PANES (4284)```
+EEID_DELETE_PANES (4284)
+```
 
 ## 매크로
 

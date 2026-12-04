@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SHIFT_END (4182)```
+EEID_SHIFT_END (4182)
+```
 
 ## マクロ
 

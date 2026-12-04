@@ -2,8 +2,6 @@
 
 Creates a new file.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

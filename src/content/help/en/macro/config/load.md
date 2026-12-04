@@ -2,8 +2,6 @@
 
 Loads a configuration.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

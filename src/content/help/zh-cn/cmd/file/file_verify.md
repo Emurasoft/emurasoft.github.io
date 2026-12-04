@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_FILE_VERIFY (23279)```
+EEID_FILE_VERIFY (23279)
+```
 
 ## 宏
 

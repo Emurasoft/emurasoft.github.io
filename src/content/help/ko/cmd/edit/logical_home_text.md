@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_LOGICAL_HOME_TEXT (4333)```
+EEID_LOGICAL_HOME_TEXT (4333)
+```
 
 ## 매크로
 

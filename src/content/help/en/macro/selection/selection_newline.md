@@ -2,8 +2,6 @@
 
 Inserts the specified number of newline characters at the cursor.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@ Synchronizes horizontal scrolling of split windows.
 ## Plug-in Command ID
 
 ```
-EEID_SYNC_HORZ_SCROLL_SPLIT (4523)```
+EEID_SYNC_HORZ_SCROLL_SPLIT (4523)
+```
 
 ## Macros
 

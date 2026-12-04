@@ -20,7 +20,8 @@ Moves the cursor to the beginning/top of the document.
 ## Plug-in Command ID
 
 ```
-EEID_TOP (4168)```
+EEID_TOP (4168)
+```
 
 ## Macros
 

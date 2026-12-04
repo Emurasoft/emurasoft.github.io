@@ -21,7 +21,8 @@ Arranges tabs by time of last modification (most recently modified appears to th
 ## Plug-in Command ID
 
 ```
-EEID_SORT_MODIFIED (4400)```
+EEID_SORT_MODIFIED (4400)
+```
 
 ## Macros
 

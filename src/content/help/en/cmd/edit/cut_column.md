@@ -19,7 +19,8 @@ Cuts the selected columns or current column and moves it to the Clipboard.
 ## Plug-in Command ID
 
 ```
-EEID_CUT_COLUMN (3963)```
+EEID_CUT_COLUMN (3963)
+```
 
 ## Macros
 

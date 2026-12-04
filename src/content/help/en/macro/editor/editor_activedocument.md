@@ -2,8 +2,6 @@
 
 Retrieves the [Document Object](../document/index) for the current document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_TERMINATE_TOOL (4451)```
+EEID_TERMINATE_TOOL (4451)
+```
 
 ## 巨集
 

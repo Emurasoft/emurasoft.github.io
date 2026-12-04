@@ -2,8 +2,6 @@
 
 [HighlightList コレクション](../highlight_list/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

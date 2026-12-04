@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_OUTLINE_COLLAPSE_LINE (4413)```
+EEID_OUTLINE_COLLAPSE_LINE (4413)
+```
 
 ## マクロ
 

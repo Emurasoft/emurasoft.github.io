@@ -2,8 +2,6 @@
 
 Retrieves or sets the [**CsvList** Collection](../csv_list/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

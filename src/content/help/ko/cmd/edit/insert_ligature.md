@@ -21,7 +21,8 @@ s를 입력하면 (ß)를 삽입합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_LIGATURE (4309)```
+EEID_INSERT_LIGATURE (4309)
+```
 
 ## 매크로
 

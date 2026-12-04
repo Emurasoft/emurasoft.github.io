@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_PROPERTY_VALIDATION (8980)```
+EEID_PROPERTY_VALIDATION (8980)
+```
 
 ## 巨集
 

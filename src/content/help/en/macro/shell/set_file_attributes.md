@@ -2,8 +2,6 @@
 
 Sets the attributes of a specified file or folder.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

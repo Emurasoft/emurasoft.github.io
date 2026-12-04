@@ -23,7 +23,8 @@ The Update Checker is retired after March 31, 2027 (UTC). After that date, this 
 ## Plug-in Command ID
 
 ```
-EEID_CHECK_UPDATES (4481)```
+EEID_CHECK_UPDATES (4481)
+```
 
 ## Macros
 

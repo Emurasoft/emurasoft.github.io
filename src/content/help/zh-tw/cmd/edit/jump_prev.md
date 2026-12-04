@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_JUMP_PREV (4443)```
+EEID_JUMP_PREV (4443)
+```
 
 ## 巨集
 

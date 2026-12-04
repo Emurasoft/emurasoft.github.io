@@ -2,8 +2,6 @@
 
 指定要取代為的字串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

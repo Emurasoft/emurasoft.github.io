@@ -19,7 +19,8 @@ Opens a hyperlink at the cursor.
 ## Plug-in Command ID
 
 ```
-EEID_LINK_OPEN (4141)```
+EEID_LINK_OPEN (4141)
+```
 
 ## Macros
 

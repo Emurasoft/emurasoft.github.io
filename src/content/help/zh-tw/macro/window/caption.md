@@ -2,8 +2,6 @@
 
 返回視窗的描述文字。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

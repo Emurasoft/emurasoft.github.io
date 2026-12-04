@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_TRAY (4273)```
+EEID_CUSTOMIZE_TRAY (4273)
+```
 
 ## 매크로
 

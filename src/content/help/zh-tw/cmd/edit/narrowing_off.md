@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_NARROWING_OFF (4458)```
+EEID_NARROWING_OFF (4458)
+```
 
 ## 巨集
 

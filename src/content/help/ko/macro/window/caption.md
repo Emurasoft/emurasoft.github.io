@@ -2,8 +2,6 @@
 
 창의 캡션 텍스트를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

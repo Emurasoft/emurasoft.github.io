@@ -20,7 +20,8 @@ Finds the longest line in a non-CSV document or longest cell in the current colu
 ## Plug-in Command ID
 
 ```
-EEID_FIND_LONGEST (4049)```
+EEID_FIND_LONGEST (4049)
+```
 
 ## Macros
 

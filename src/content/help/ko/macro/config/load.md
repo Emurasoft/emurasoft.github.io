@@ -2,8 +2,6 @@
 
 구성을 로드합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

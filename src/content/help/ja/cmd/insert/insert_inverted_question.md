@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_INVERTED_QUESTION (4312)```
+EEID_INSERT_INVERTED_QUESTION (4312)
+```
 
 ## マクロ
 

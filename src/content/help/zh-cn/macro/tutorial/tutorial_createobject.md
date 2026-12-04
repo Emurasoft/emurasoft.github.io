@@ -4,8 +4,6 @@
 
 下面的例子用 WScript.Shell 对象来显示当前目录。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 检索标示文档是否无标题的标志。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

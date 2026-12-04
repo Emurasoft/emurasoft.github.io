@@ -2,8 +2,6 @@
 
 [Filters コレクション](../filters/index) を取得、または設定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

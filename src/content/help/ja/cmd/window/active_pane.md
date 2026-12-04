@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_ACTIVE_PANE (4409)```
+EEID_ACTIVE_PANE (4409)
+```
 
 ## マクロ
 

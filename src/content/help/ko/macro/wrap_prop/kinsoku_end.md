@@ -2,8 +2,6 @@
 
 구성 속성의 [**배치** 탭](../../dlg/properties/wrap/index) 의 **줄 끝 점에서 불가능** 텍스트 박스에 해당합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

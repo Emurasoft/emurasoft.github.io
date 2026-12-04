@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SAVE_WORKSPACE_EXIT_ALL (4331)```
+EEID_SAVE_WORKSPACE_EXIT_ALL (4331)
+```
 
 ## 宏
 

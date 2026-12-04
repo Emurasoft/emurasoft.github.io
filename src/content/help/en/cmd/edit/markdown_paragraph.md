@@ -19,7 +19,8 @@ Sets the current line as a single paragraph.
 ## Plug-in Command ID
 
 ```
-EEID_MARKDOWN_PARAGRAPH (23256)```
+EEID_MARKDOWN_PARAGRAPH (23256)
+```
 
 ## Macros
 

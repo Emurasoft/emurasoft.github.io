@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_TOGGLE_OUTPUT_SHORTCUTS (4549)```
+EEID_TOGGLE_OUTPUT_SHORTCUTS (4549)
+```
 
 ## 巨集
 

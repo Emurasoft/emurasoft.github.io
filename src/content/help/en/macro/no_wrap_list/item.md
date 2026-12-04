@@ -2,8 +2,6 @@
 
 Retrieves the [NoWrapItem object](../no_wrap_item/index) for the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

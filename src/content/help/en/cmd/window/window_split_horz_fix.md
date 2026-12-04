@@ -21,7 +21,8 @@ at the center of the window immediately.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_SPLIT_HORZ_FIX (4335)```
+EEID_WINDOW_SPLIT_HORZ_FIX (4335)
+```
 
 ## Macros
 

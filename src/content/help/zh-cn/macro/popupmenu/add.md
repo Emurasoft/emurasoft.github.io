@@ -2,8 +2,6 @@
 
 添加一个新的项目到菜单末尾。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

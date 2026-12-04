@@ -19,7 +19,8 @@ Shows or hides the Tools toolbar. The Tools toolbar displays all external tools 
 ## Plug-in Command ID
 
 ```
-EEID_SHOW_TOOLS_BAR (4319)```
+EEID_SHOW_TOOLS_BAR (4319)
+```
 
 ## Macros
 

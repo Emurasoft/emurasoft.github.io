@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_APP_ABOUT (4250)```
+EEID_APP_ABOUT (4250)
+```
 
 ## 매크로
 

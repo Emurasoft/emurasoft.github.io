@@ -2,8 +2,6 @@
 
 把光标下移指定的行数。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

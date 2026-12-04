@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MACRO_HELP_WORD (4361)```
+EEID_MACRO_HELP_WORD (4361)
+```
 
 ## マクロ
 

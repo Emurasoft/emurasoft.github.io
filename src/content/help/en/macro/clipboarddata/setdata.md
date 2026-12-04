@@ -2,8 +2,6 @@
 
 Assigns data in a specified format to the Clipboard.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

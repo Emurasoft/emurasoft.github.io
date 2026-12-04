@@ -19,7 +19,8 @@ a, n, o, A, N, O を続けてティルデ付文字を挿入します。
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_TILDE (4306)```
+EEID_INSERT_TILDE (4306)
+```
 
 ## マクロ
 

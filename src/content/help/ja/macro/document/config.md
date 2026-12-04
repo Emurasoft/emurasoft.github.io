@@ -2,8 +2,6 @@
 
 [Config オブジェクト](../config/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

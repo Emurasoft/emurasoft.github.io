@@ -2,8 +2,6 @@
 
 刪除重複行，或把重複行設為書籤。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

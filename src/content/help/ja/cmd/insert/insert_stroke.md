@@ -19,7 +19,8 @@ o, O, c を続けて斜線付文字を挿入します。
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_STROKE (4311)```
+EEID_INSERT_STROKE (4311)
+```
 
 ## マクロ
 

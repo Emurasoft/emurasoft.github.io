@@ -2,8 +2,6 @@
 
 [**Interface** オブジェクト](../interface/index) を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

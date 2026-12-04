@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_RENDERING (9058)```
+EEID_CUSTOMIZE_RENDERING (9058)
+```
 
 ## 宏
 

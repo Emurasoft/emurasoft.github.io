@@ -2,8 +2,6 @@
 
 Returns the [**Shell** Object](../shell/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

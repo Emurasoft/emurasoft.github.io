@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_BOOKMARK_RESET (4354)```
+EEID_BOOKMARK_RESET (4354)
+```
 
 ## マクロ
 

@@ -20,7 +20,8 @@ Toggles the Use Regular Expressions button on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_REG_EXP(3908)```
+EEID_FILTERBAR_REG_EXP(3908)
+```
 
 ## Macros
 

@@ -18,7 +18,8 @@ Shows a popup menu to select a CSV mode.
 ## Plug-in Command ID
 
 ```
-EEID_SV_POPUP (3899)```
+EEID_SV_POPUP (3899)
+```
 
 ## Macros
 
@@ -31,5 +32,5 @@ editor.ExecuteCommandByID(3899);
 ### \[VBScript\]
 
 ```vbscript
->editor.ExecuteCommandByID 3899
+editor.ExecuteCommandByID 3899
 ```

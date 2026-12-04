@@ -2,8 +2,6 @@
 
 Moves the cursor to the end of the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

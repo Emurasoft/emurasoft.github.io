@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_HELP_LOCAL (3933)```
+EEID_HELP_LOCAL (3933)
+```
 
 ## 巨集
 

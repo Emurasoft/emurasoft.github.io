@@ -19,7 +19,8 @@ Ignores leading spaces at each line when comparing documents.
 ## Plug-in Command ID
 
 ```
-EEID_IGNORE_LEAD_SPACE (4498)```
+EEID_IGNORE_LEAD_SPACE (4498)
+```
 
 ## Macros
 

@@ -20,7 +20,8 @@ Selecting this command will display the **Quick Launch** window, where you can s
 ## Plug-in Command ID
 
 ```
-EEID_SEARCH_ALL_COMMANDS (4608)```
+EEID_SEARCH_ALL_COMMANDS (4608)
+```
 
 ## Macros
 

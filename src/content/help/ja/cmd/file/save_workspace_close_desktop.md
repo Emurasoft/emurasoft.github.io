@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SAVE_WORKSPACE_CLOSE_DESKTOP (3937)```
+EEID_SAVE_WORKSPACE_CLOSE_DESKTOP (3937)
+```
 
 ## マクロ
 

@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_TRAY (4273)```
+EEID_CUSTOMIZE_TRAY (4273)
+```
 
 ## 巨集
 

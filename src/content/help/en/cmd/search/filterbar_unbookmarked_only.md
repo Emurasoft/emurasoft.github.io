@@ -20,7 +20,8 @@ Toggles the Unbookmarked Lines Only button on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_UNBOOKMARKED_ONLY (4005)```
+EEID_FILTERBAR_UNBOOKMARKED_ONLY (4005)
+```
 
 ## Macros
 

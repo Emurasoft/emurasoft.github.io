@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_ALIGN_CENTER (23233)```
+EEID_ALIGN_CENTER (23233)
+```
 
 ## マクロ
 

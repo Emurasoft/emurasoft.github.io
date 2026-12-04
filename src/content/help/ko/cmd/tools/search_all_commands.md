@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SEARCH_ALL_COMMANDS (4608)```
+EEID_SEARCH_ALL_COMMANDS (4608)
+```
 
 ## 매크로
 

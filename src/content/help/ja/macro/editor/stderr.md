@@ -2,8 +2,6 @@
 
 文字列を標準エラー出力に出力します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

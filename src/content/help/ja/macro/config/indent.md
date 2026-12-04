@@ -2,8 +2,6 @@
 
 [IndentProp オブジェクト](../indent_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

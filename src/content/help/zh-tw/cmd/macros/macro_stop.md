@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_MACRO_STOP (4066)```
+EEID_MACRO_STOP (4066)
+```
 
 ## 巨集
 

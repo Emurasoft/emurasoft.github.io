@@ -20,7 +20,8 @@ When the cursor is placed at an opening/closing tag in an XML or XHTML document,
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_NEXT_TAG (4602)```
+EEID_SHIFT_NEXT_TAG (4602)
+```
 
 ## Macros
 

@@ -2,8 +2,6 @@
 
 指定したインデックスの [Filter オブジェクト](../filter/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

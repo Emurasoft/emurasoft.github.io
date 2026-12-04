@@ -19,7 +19,8 @@ This command displays the [**Combine Columns** dialog box](../../dlg/combine_col
 ## Plug-in Command ID
 
 ```
-EEID_COMBINE_COLUMNS (4047)```
+EEID_COMBINE_COLUMNS (4047)
+```
 
 ## Macros
 

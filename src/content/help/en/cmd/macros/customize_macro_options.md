@@ -19,7 +19,8 @@ Displays the [**Customize Macros** dialog box](../../dlg/macro_customize/index),
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_MACRO_OPTIONS (3955)```
+EEID_CUSTOMIZE_MACRO_OPTIONS (3955)
+```
 
 ## Macros
 

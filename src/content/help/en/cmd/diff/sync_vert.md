@@ -19,7 +19,8 @@ Synchronizes vertical scrolling between two documents being compared.
 ## Plug-in Command ID
 
 ```
-EEID_SYNC_VERT (4505)```
+EEID_SYNC_VERT (4505)
+```
 
 ## Macros
 

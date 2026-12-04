@@ -19,7 +19,8 @@ Zooms in the minimap.
 ## Plug-in Command ID
 
 ```
-EEID_MINIMAP_ZOOM_IN (3976)```
+EEID_MINIMAP_ZOOM_IN (3976)
+```
 
 ## Macros
 

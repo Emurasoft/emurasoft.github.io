@@ -2,8 +2,6 @@
 
 指定する URL の Webサイトを開きます。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

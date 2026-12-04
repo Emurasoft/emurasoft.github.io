@@ -2,8 +2,6 @@
 
 Returns the caption text for the window.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_BOOKMARK_SET (4353)```
+EEID_BOOKMARK_SET (4353)
+```
 
 ## 巨集
 

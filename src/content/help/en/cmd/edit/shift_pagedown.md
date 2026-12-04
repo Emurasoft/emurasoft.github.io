@@ -20,7 +20,8 @@ Extends the selection down one page. The cursor moves a half page if the **Scrol
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_PAGEDOWN (4179)```
+EEID_SHIFT_PAGEDOWN (4179)
+```
 
 ## Macros
 

@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FINDBAR_AROUND (4577)```
+EEID_FINDBAR_AROUND (4577)
+```
 
 ## 매크로
 

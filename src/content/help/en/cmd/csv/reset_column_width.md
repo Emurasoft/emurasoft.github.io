@@ -19,7 +19,8 @@ Resets the width of the selected columns of the CSV document.
 ## Plug-in Command ID
 
 ```
-EEID_RESET_COLUMN_WIDTH (4052)```
+EEID_RESET_COLUMN_WIDTH (4052)
+```
 
 ## Macros
 

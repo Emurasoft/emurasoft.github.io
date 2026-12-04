@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_TERMINATE_TOOL (4451)```
+EEID_TERMINATE_TOOL (4451)
+```
 
 ## 매크로
 

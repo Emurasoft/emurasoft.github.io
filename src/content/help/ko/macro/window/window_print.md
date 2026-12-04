@@ -2,8 +2,6 @@
 
 인쇄 대화 상자를 표시합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

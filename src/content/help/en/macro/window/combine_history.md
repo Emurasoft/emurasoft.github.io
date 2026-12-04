@@ -2,8 +2,6 @@
 
 Specifies the undo/redo history to be combined or not combined.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

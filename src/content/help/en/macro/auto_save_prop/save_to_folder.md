@@ -3,8 +3,6 @@
 Corresponds to the **Save to Auto Save Folder** check box in the
 [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

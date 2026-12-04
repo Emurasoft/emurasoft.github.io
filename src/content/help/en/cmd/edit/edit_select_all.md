@@ -20,7 +20,8 @@ Selects all characters in the current document.
 ## Plug-in Command ID
 
 ```
-EEID_EDIT_SELECT_ALL (4136)```
+EEID_EDIT_SELECT_ALL (4136)
+```
 
 ## Macros
 

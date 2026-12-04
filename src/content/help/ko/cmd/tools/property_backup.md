@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_PROPERTY_BACKUP (8963)```
+EEID_PROPERTY_BACKUP (8963)
+```
 
 ## 매크로
 

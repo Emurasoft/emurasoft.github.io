@@ -21,7 +21,8 @@ access.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_CASCADE (4241)```
+EEID_WINDOW_CASCADE (4241)
+```
 
 ## Macros
 

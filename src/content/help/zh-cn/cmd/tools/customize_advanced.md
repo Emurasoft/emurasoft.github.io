@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_ADVANCED (9046)```
+EEID_CUSTOMIZE_ADVANCED (9046)
+```
 
 ## 宏
 

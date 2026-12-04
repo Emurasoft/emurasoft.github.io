@@ -2,8 +2,6 @@
 
 設置關閉位置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

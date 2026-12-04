@@ -26,7 +26,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FILE_SAVE_RENAME (4252)```
+EEID_FILE_SAVE_RENAME (4252)
+```
 
 ## 매크로
 

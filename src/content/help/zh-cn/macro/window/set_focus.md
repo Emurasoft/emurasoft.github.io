@@ -2,8 +2,6 @@
 
 把键盘焦点设置到该窗口中。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

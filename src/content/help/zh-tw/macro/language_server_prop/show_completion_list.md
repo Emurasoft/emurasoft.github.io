@@ -2,8 +2,6 @@
 
 與**顯示完成清單**核取方塊相對應，該核取方塊在組態屬性對話方塊中的[**語言服務器**頁面](../../dlg/properties/language_server/index)上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@ Markdown/HTML ツール バーの表示/非表示を切り替えます。
 ## プラグイン コマンド ID
 
 ```
-EEID_SHOW_MARKDOWN_BAR (23274)```
+EEID_SHOW_MARKDOWN_BAR (23274)
+```
 
 ## マクロ
 

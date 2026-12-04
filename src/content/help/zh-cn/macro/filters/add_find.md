@@ -2,8 +2,6 @@
 
 添加一个要搜索的项目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

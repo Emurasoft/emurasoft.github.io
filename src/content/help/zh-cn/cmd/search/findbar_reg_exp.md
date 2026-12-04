@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_FINDBAR_REG_EXP (4574)```
+EEID_FINDBAR_REG_EXP (4574)
+```
 
 ## 宏
 

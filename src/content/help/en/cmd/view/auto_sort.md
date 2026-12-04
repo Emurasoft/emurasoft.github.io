@@ -20,7 +20,8 @@ If this command is checked, EmEditor arranges tabs automatically.
 ## Plug-in Command ID
 
 ```
-EEID_AUTO_SORT (4404)```
+EEID_AUTO_SORT (4404)
+```
 
 ## Macros
 

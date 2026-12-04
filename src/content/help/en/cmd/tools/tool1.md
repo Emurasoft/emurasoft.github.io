@@ -22,7 +22,8 @@ specified tool. The available tools can be defined in the
 ## Plug-in Command ID
 
 ```
-From EEID_TOOL1 through EEID_TOOL1 + 255 (from 8192 through 8192 + 255)```
+From EEID_TOOL1 through EEID_TOOL1 + 255 (from 8192 through 8192 + 255)
+```
 
 ## Macros
 

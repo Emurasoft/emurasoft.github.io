@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_CLIPBOARD (9066)```
+EEID_CUSTOMIZE_CLIPBOARD (9066)
+```
 
 ## 巨集
 

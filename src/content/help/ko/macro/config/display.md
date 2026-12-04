@@ -2,8 +2,6 @@
 
 [DisplayProp 개체](../display_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

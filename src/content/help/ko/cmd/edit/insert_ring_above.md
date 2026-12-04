@@ -20,7 +20,8 @@ Ring 발음 구별 부호로 문자를 삽입합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_RING_ABOVE (4308)```
+EEID_INSERT_RING_ABOVE (4308)
+```
 
 ## 매크로
 

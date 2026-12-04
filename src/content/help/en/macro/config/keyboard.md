@@ -2,8 +2,6 @@
 
 Retrieves the [KeyboardProp object](../keyboard_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

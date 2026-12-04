@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SHOW_PLUGINS_BAR (4285)```
+EEID_SHOW_PLUGINS_BAR (4285)
+```
 
 ## 巨集
 

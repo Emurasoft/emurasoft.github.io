@@ -2,8 +2,6 @@
 
 為當前打開的文檔，檢索 [Documents 集合](../documents/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

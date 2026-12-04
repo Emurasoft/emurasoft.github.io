@@ -21,7 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_READ_ONLY (4113)```
+EEID_READ_ONLY (4113)
+```
 
 ## マクロ
 

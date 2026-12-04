@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_ADD_REMOVE_MARKER (4591)```
+EEID_ADD_REMOVE_MARKER (4591)
+```
 
 ## 宏
 

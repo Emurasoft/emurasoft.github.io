@@ -20,7 +20,8 @@ Toggles the Negative button on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_NEGATIVE (3916)```
+EEID_FILTERBAR_NEGATIVE (3916)
+```
 
 ## Macros
 

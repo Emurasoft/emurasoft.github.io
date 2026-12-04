@@ -19,7 +19,8 @@ Sets the current line as a blockquote.
 ## Plug-in Command ID
 
 ```
-EEID_MARKDOWN_BLOCKQUOTE (23263)```
+EEID_MARKDOWN_BLOCKQUOTE (23263)
+```
 
 ## Macros
 

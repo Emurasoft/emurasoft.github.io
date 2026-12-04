@@ -2,8 +2,6 @@
 
 Removes an item.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

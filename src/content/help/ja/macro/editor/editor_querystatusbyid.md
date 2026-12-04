@@ -2,8 +2,6 @@
 
 EmEditor のコマンドが実行できるかどうか、またチェックされているかどうかを取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

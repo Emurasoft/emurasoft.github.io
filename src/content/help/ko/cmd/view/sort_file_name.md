@@ -24,7 +24,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SORT_FILE_NAME (4398)```
+EEID_SORT_FILE_NAME (4398)
+```
 
 ## 매크로
 

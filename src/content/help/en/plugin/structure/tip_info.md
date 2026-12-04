@@ -20,7 +20,7 @@ Size of this data structure, in bytes. Set this member to sizeof( TIP\_INFO ) be
 
 _pszTip_
 
-Specifies the text to display in the tooltip. The length of the text must be no more than 3,999 characters long. The string may include clickable text specified in this form: "<a href="url">clickable text</a>".
+Specifies the text to display in the tooltip. The length of the text must be no more than 3,999 characters long. The string may include clickable text specified in this form: "\<a href="url"\>clickable text\</a\>".
 
 _ptCaret_
 

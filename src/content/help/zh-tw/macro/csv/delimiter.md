@@ -2,8 +2,6 @@
 
 檢索或設置目前的 Csv 對象的分隔符號。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

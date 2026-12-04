@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SORT_OCCURRENCE_D (4002)```
+EEID_SORT_OCCURRENCE_D (4002)
+```
 
 ## 巨集
 

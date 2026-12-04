@@ -19,7 +19,8 @@ Shows the minimap while the mouse is hovered on the vertical scroll bar.
 ## Plug-in Command ID
 
 ```
-EEID_MINIMAP_HOVER (4044)```
+EEID_MINIMAP_HOVER (4044)
+```
 
 ## Macros
 

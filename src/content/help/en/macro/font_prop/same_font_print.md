@@ -3,8 +3,6 @@
 Corresponds to the **Use Display Font as Printer Font** check box in the
 [**Customize Font** dialog box](../../dlg/properties/font/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

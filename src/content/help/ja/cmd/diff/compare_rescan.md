@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_COMPARE_RESCAN (4494)```
+EEID_COMPARE_RESCAN (4494)
+```
 
 ## マクロ
 

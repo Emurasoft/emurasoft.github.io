@@ -2,8 +2,6 @@
 
 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **平滑滚动滑块** 相对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

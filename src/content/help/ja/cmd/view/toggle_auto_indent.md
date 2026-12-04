@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_TOGGLE_AUTO_INDENT (4540)```
+EEID_TOGGLE_AUTO_INDENT (4540)
+```
 
 ## マクロ
 

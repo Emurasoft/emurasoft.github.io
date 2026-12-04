@@ -20,7 +20,8 @@ Saves the workspace, saves and closes all open files in the current virtual desk
 ## Plug-in Command ID
 
 ```
-EEID_SAVE_WORKSPACE_CLOSE_DESKTOP (3937)```
+EEID_SAVE_WORKSPACE_CLOSE_DESKTOP (3937)
+```
 
 ## Macros
 

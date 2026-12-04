@@ -2,8 +2,6 @@
 
 Shows or hides the Output Bar.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 檢索 [LanguageServerProp 對象](../language_server_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

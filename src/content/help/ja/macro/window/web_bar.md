@@ -2,8 +2,6 @@
 
 [WebBar オブジェクト](../web_bar/index) を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FIND_PREV_WORD (4205)```
+EEID_FIND_PREV_WORD (4205)
+```
 
 ## 매크로
 

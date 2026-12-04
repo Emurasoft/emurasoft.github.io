@@ -2,8 +2,6 @@
 
 Retrieves the current foreground window.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

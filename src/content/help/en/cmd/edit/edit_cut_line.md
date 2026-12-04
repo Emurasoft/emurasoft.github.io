@@ -20,7 +20,8 @@ this command, you can place the line by moving the cursor to a different locatio
 ## Plug-in Command ID
 
 ```
-EEID_EDIT_CUT_LINE (4193)```
+EEID_EDIT_CUT_LINE (4193)
+```
 
 ## Macros
 

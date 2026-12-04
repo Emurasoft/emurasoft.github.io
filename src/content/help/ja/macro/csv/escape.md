@@ -2,8 +2,6 @@
 
 \[カスタマイズ\] ダイアログ ボックスの [\[CSV\] ページ](../../dlg/customize/csv/index) の \[エスケープ文字を使用\] チェック ボックス に相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

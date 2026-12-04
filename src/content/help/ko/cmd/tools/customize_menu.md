@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_MENU (4266)```
+EEID_CUSTOMIZE_MENU (4266)
+```
 
 ## 매크로
 

@@ -20,7 +20,8 @@ Switches to the document to the right of the current open document on the tab ba
 ## Plug-in Command ID
 
 ```
-EEID_RIGHT_DOC (4547)```
+EEID_RIGHT_DOC (4547)
+```
 
 ## Macros
 

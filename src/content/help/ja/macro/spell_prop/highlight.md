@@ -3,8 +3,6 @@
 設定のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の
 \[強調文字列\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

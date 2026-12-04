@@ -18,7 +18,8 @@ Toggles the Match Whole String button on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_WHOLE_STRING (4032)```
+EEID_FILTERBAR_WHOLE_STRING (4032)
+```
 
 ## Macros
 

@@ -2,8 +2,6 @@
 
 Returns the extended styles of the specified window.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

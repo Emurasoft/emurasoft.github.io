@@ -2,8 +2,6 @@
 
 设置或检索全局标志。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

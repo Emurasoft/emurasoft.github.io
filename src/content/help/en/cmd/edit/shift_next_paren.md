@@ -20,7 +20,8 @@ command will extend the selection to the corresponding closing/opening bracket.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_NEXT_PAREN (4277)```
+EEID_SHIFT_NEXT_PAREN (4277)
+```
 
 ## Macros
 

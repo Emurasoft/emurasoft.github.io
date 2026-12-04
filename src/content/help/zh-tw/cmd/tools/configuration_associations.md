@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CONFIG_ASSOCIATE (3847)```
+EEID_CONFIG_ASSOCIATE (3847)
+```
 
 ## 巨集
 

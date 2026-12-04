@@ -2,8 +2,6 @@
 
 Performs the AutoFill or Flash Fill action on the CSV document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

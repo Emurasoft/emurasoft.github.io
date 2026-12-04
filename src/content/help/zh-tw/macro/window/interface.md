@@ -2,8 +2,6 @@
 
 返回 [**Interface** 對象](../interface/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

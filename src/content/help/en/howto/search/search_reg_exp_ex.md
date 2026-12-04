@@ -56,7 +56,7 @@ Replace with:
 Find: \\((.\*?)\\)
 
 Replace: \\\[\\1\\\]
-- Replace <H3 ...> with <H4 ...>
+- Replace \<H3 ...\> with \<H4 ...\>
 
 Find: <H3(.\*?)>
 

@@ -18,7 +18,8 @@ Restores original window/tab positions when comparison or synchronization is can
 ## Plug-in Command ID
 
 ```
-EEID_SYNC_RESTORE_POS (4546)```
+EEID_SYNC_RESTORE_POS (4546)
+```
 
 ## Macros
 

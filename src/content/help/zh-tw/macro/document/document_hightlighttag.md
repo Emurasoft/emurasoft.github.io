@@ -2,8 +2,6 @@
 
 決定是否要高亮標簽。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

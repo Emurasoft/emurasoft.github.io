@@ -2,8 +2,6 @@
 
 지정된 상대적인 양만큼 창을 스크롤합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

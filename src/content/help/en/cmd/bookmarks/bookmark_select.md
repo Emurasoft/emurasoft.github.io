@@ -19,7 +19,8 @@ Selects all bookmarked lines in the current document.
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_SELECT (3851)```
+EEID_BOOKMARK_SELECT (3851)
+```
 
 ## Macros
 

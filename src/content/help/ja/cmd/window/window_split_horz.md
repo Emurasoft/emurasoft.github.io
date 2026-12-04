@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_SPLIT_HORZ (4299)```
+EEID_WINDOW_SPLIT_HORZ (4299)
+```
 
 ## マクロ
 

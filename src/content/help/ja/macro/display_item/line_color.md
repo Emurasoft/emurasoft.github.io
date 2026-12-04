@@ -2,8 +2,6 @@
 
 オブジェクトの下線の色を指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

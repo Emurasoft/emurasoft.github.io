@@ -19,7 +19,8 @@ EmEditor マクロ リファレンスの目次のタブを表示します。
 ## プラグイン コマンド ID
 
 ```
-EEID_MACRO_HELP (4360)```
+EEID_MACRO_HELP (4360)
+```
 
 ## マクロ
 

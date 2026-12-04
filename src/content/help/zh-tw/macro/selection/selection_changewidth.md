@@ -2,8 +2,6 @@
 
 變更所選取的文字的寬度。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

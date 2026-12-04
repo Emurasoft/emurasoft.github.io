@@ -2,8 +2,6 @@
 
 지정된 창의 확장 스타일을 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

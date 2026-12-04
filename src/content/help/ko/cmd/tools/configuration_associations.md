@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CONFIG_ASSOCIATE (3847)```
+EEID_CONFIG_ASSOCIATE (3847)
+```
 
 ## 매크로
 

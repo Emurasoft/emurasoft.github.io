@@ -2,8 +2,6 @@
 
 檢索文檔中的書籤數。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

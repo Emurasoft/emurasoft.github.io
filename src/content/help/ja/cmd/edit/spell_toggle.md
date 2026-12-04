@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SPELL_TOGGLE (4512)```
+EEID_SPELL_TOGGLE (4512)
+```
 
 ## マクロ
 

@@ -2,8 +2,6 @@
 
 カーソル位置に改行コードを挿入します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

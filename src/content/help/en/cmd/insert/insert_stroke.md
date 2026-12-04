@@ -20,7 +20,8 @@ O, or a cent symbol (¢) by typing c.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_STROKE (4311)```
+EEID_INSERT_STROKE (4311)
+```
 
 ## Macros
 

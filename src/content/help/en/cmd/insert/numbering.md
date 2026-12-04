@@ -20,7 +20,8 @@ will be displayed upon executing this command, where you can specify numbers to 
 ## Plug-in Command ID
 
 ```
-EEID_NUMBERING (4558)```
+EEID_NUMBERING (4558)
+```
 
 ## Macros
 

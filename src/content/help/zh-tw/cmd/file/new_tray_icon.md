@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_NEW_TRAY_ICON (4121)```
+EEID_NEW_TRAY_ICON (4121)
+```
 
 ## 巨集
 

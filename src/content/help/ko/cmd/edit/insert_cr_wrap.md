@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_CR_WRAP (4143)```
+EEID_INSERT_CR_WRAP (4143)
+```
 
 ## 매크로
 

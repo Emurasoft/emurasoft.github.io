@@ -4,8 +4,6 @@ Searches multiple files for multiple strings. The resultant list of the
 searched files will be displayed on the current window. If the document is not
 saved, this method will display the prompt message whether to save the file.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

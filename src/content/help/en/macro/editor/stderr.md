@@ -2,8 +2,6 @@
 
 Writes a string to standard error.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -20,7 +20,8 @@ Pastes Clipboard contents as the HTML format.
 ## Plug-in Command ID
 
 ```
-EEID_PASTE_HTML (4071)```
+EEID_PASTE_HTML (4071)
+```
 
 ## Macros
 

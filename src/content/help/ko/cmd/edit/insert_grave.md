@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_GRAVE (4303)```
+EEID_INSERT_GRAVE (4303)
+```
 
 ## 매크로
 

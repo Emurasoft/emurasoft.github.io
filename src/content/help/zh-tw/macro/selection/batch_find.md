@@ -2,8 +2,6 @@
 
 搜索多個字串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

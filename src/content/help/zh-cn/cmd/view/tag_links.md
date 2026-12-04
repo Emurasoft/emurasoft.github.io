@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_TAG_LINKS (23241)```
+EEID_TAG_LINKS (23241)
+```
 
 ## 宏
 

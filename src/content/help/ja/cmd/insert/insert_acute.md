@@ -19,7 +19,8 @@ a, d, e, i, o, u, y, A, D, E, I, O, U, Y, ', "を続けて鋭アクセント付�
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_ACUTE (4304)```
+EEID_INSERT_ACUTE (4304)
+```
 
 ## マクロ
 

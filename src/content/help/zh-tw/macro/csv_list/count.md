@@ -2,8 +2,6 @@
 
 檢索 Csv 對象的數目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 在光标处插入剪贴板内容。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

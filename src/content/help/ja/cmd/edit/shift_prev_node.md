@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SHIFT_PREV_NODE (4418)```
+EEID_SHIFT_PREV_NODE (4418)
+```
 
 ## マクロ
 

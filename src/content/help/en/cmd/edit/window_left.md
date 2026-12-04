@@ -21,7 +21,8 @@ the horizontal scroll position.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_LEFT (4295)```
+EEID_WINDOW_LEFT (4295)
+```
 
 ## Macros
 

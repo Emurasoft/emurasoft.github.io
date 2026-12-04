@@ -20,7 +20,8 @@ None
 ## Plug-in Command ID
 
 ```
-EEID_HTML_TO_MARKDOWN (23281)```
+EEID_HTML_TO_MARKDOWN (23281)
+```
 
 ## Macros
 

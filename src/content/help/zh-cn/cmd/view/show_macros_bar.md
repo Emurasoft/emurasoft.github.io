@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHOW_MACROS_BAR (4421)```
+EEID_SHOW_MACROS_BAR (4421)
+```
 
 ## 宏
 

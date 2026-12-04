@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_PREV_PANE_OR_BAR (4554)```
+EEID_PREV_PANE_OR_BAR (4554)
+```
 
 ## 매크로
 

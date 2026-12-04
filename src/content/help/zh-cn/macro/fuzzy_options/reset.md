@@ -2,8 +2,6 @@
 
 将模糊选项重置为默认值。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

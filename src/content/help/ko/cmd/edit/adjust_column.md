@@ -19,7 +19,8 @@ CSV/TSV/DSV 문서 안의 모든 구분 기호 위치를 조정합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_ADJUST_COLUMN (4460)```
+EEID_ADJUST_COLUMN (4460)
+```
 
 ## 매크로
 

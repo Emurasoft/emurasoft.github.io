@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_STATUS (9045)```
+EEID_CUSTOMIZE_STATUS (9045)
+```
 
 ## マクロ
 

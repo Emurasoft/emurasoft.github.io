@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SORT_OCCURRENCE_A (4001)```
+EEID_SORT_OCCURRENCE_A (4001)
+```
 
 ## マクロ
 

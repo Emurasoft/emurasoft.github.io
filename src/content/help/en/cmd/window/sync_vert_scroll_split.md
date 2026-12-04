@@ -19,7 +19,8 @@ Synchronizes vertical scrolling of split windows.
 ## Plug-in Command ID
 
 ```
-EEID_SYNC_VERT_SCROLL_SPLIT (4524)```
+EEID_SYNC_VERT_SCROLL_SPLIT (4524)
+```
 
 ## Macros
 

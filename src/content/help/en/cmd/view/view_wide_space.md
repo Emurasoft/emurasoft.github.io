@@ -20,7 +20,8 @@ Shows or hides wide space marks. By default, EmEditor does not display wide spac
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_WIDE_SPACE (4536)```
+EEID_VIEW_WIDE_SPACE (4536)
+```
 
 ## Macros
 

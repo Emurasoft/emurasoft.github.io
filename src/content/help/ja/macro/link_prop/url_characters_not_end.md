@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[最後に認識されない文字\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

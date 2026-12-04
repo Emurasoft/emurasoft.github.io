@@ -2,8 +2,6 @@
 
 Displays a tooltip.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript
@@ -20,7 +18,7 @@ ShowTip strTip, flags
 
 _strTip_
 
-Specifies the text to display in the tooltip. The length of the text must be no more than 3,999 characters long. The string may include clickable text specified in this format: "<a href="url">clickable text</a>".
+Specifies the text to display in the tooltip. The length of the text must be no more than 3,999 characters long. The string may include clickable text specified in this format: "\<a href="url"\>clickable text\</a\>".
 
 _flags_
 

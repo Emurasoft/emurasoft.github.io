@@ -20,7 +20,8 @@ Arranges non-combined EmEditor windows vertically as non-overlapping tiles.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_TILE_VERT (4243)```
+EEID_WINDOW_TILE_VERT (4243)
+```
 
 ## Macros
 

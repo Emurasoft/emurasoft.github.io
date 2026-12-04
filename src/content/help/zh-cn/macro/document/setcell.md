@@ -2,8 +2,6 @@
 
 在 CSV 模式下指定的单元格中设置文本。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

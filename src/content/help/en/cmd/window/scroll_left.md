@@ -19,7 +19,8 @@ Scrolls the document left by one character.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_SCROLL_LEFT (4474)```
+EEID_WINDOW_SCROLL_LEFT (4474)
+```
 
 ## Macros
 

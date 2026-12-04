@@ -2,8 +2,6 @@
 
 要用巨集來插入字元，用 **[Text 屬性](../selection/selection_text)**。您可以按下列步驟修改教程檔案:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

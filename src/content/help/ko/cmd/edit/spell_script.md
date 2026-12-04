@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SPELL_SCRIPT (4517)```
+EEID_SPELL_SCRIPT (4517)
+```
 
 ## 매크로
 

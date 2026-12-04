@@ -19,7 +19,8 @@ Inverts all bookmarks in the current document, bookmarking lines that were not b
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_INVERT (4588)```
+EEID_BOOKMARK_INVERT (4588)
+```
 
 ## Macros
 

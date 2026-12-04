@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_MINIMIZE_ALL (4244)```
+EEID_WINDOW_MINIMIZE_ALL (4244)
+```
 
 ## マクロ
 

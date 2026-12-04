@@ -20,7 +20,8 @@ Sets the current file as the current macro. On the menu of [**Run Macro** comman
 ## Plug-in Command ID
 
 ```
-EEID_MACRO_SELECT_THIS (4349)```
+EEID_MACRO_SELECT_THIS (4349)
+```
 
 ## Macros
 

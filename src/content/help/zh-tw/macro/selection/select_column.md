@@ -2,8 +2,6 @@
 
 在 CSV 模式中選擇指定的欄。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

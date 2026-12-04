@@ -2,8 +2,6 @@
 
 Sets the text on the specified cell in a CSV mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

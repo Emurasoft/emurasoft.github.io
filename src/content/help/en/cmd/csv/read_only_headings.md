@@ -19,7 +19,8 @@ Toggle the option to make the column headings as read-only.
 ## Plug-in Command ID
 
 ```
-EEID_READ_ONLY_HEADINGS (3900)```
+EEID_READ_ONLY_HEADINGS (3900)
+```
 
 ## Macros
 

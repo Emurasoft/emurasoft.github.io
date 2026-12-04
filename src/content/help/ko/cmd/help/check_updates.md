@@ -22,7 +22,8 @@ Emurasoft 서버에 연결하여 엠에디터 새로운 버전의 업데이트�
 ## 플러그인 명령 ID
 
 ```
-EEID_CHECK_UPDATES (4481)```
+EEID_CHECK_UPDATES (4481)
+```
 
 ## 매크로
 

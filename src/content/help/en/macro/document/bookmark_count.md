@@ -2,8 +2,6 @@
 
 Retrieves the number of bookmarks in the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

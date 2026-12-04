@@ -2,8 +2,6 @@
 
 指定するフォルダーが存在すれば true を、存在しなければ false を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

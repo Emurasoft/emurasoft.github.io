@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_RETRIEVE_REPLACE_TEXT (4446)```
+EEID_RETRIEVE_REPLACE_TEXT (4446)
+```
 
 ## マクロ
 

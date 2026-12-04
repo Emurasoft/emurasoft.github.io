@@ -2,8 +2,6 @@
 
 オブジェクトのフラグを指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

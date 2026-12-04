@@ -2,8 +2,6 @@
 
 返回創建視窗的線程的標識符。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

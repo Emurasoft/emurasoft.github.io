@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHIFT_RIGHT_WORD (4174)```
+EEID_SHIFT_RIGHT_WORD (4174)
+```
 
 ## 宏
 

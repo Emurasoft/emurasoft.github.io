@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CAPITALIZE (4381)```
+EEID_CAPITALIZE (4381)
+```
 
 ## 巨集
 

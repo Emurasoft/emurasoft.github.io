@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHOW_PLUGINS_BAR (4285)```
+EEID_SHOW_PLUGINS_BAR (4285)
+```
 
 ## 宏
 

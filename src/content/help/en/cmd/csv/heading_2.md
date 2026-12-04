@@ -19,7 +19,8 @@ Sets the first two lines headings and non-scrollable.
 ## Plug-in Command ID
 
 ```
-EEID_HEADING_2 (3895)```
+EEID_HEADING_2 (3895)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_RETRIEVE_REPLACE_TEXT (4446)```
+EEID_RETRIEVE_REPLACE_TEXT (4446)
+```
 
 ## 宏
 

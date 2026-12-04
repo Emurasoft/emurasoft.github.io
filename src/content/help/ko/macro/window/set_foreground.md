@@ -2,8 +2,6 @@
 
 전경 창을 제공합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

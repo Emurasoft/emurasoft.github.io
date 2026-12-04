@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_ADVANCED_OPEN (4051)```
+EEID_ADVANCED_OPEN (4051)
+```
 
 ## マクロ
 

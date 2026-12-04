@@ -19,7 +19,8 @@ Shows or hides space marks. By default, EmEditor does not display space marks (b
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_SPACE (4535)```
+EEID_VIEW_SPACE (4535)
+```
 
 ## Macros
 

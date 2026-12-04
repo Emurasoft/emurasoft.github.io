@@ -19,7 +19,8 @@ Starts Synchronize Scrolling Wizard to synchronize scrolling between the two mos
 ## Plug-in Command ID
 
 ```
-EEID_SYNC_SCROLL_OPTIONS (4496)```
+EEID_SYNC_SCROLL_OPTIONS (4496)
+```
 
 ## Macros
 

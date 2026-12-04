@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_MOUSE (9052)```
+EEID_CUSTOMIZE_MOUSE (9052)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_COMPARE_BOOKMARK (4593)```
+EEID_COMPARE_BOOKMARK (4593)
+```
 
 ## 宏
 

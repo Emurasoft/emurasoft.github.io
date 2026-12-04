@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_IGNORE_CASES (4501)```
+EEID_IGNORE_CASES (4501)
+```
 
 ## 宏
 

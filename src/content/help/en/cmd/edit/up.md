@@ -20,7 +20,8 @@ Moves the cursor up one line. Equivalent to pushing the UP ARROW key once.
 ## Plug-in Command ID
 
 ```
-EEID_UP (4160)```
+EEID_UP (4160)
+```
 
 ## Macros
 

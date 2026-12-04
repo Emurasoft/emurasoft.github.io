@@ -2,8 +2,6 @@
 
 Specifies the text color mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

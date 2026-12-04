@@ -20,7 +20,8 @@ Shows the syntax checker bar and check syntax, or hides the syntax checker bar.
 ## Plug-in Command ID
 
 ```
-EEID_TOGGLE_VALIDATION_BAR (4038)```
+EEID_TOGGLE_VALIDATION_BAR (4038)
+```
 
 ## Macros
 

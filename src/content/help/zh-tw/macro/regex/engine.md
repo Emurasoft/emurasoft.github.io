@@ -11,8 +11,6 @@
 | eeExFindRegexOnigmo | 把 Onigmo 作為規則運算式引擎，Ruby 語法。 |
 | eeExFindRegexOnigmoPerl | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 창을 생성한 스레드의 식별자를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

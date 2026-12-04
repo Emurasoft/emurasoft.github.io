@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_COMPARE_NEXT_LINE (4557)```
+EEID_COMPARE_NEXT_LINE (4557)
+```
 
 ## 매크로
 

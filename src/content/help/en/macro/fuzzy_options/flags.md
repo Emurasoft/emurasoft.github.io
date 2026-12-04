@@ -13,8 +13,6 @@ The value must be zero or a combination of the following values.
 | eeFuzzyIgnoreVS | Variation Selectors are ignored. |
 | eeFuzzyIgnoreWidth | the difference between half-width and full-width characters is ignored. The full-width form is a formatting distinction used in Chinese and Japanese scripts. |
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FINDBAR_OPEN_DOC (4572)```
+EEID_FINDBAR_OPEN_DOC (4572)
+```
 
 ## 매크로
 

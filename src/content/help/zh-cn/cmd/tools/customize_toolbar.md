@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_TOOLBAR (4224)```
+EEID_CUSTOMIZE_TOOLBAR (4224)
+```
 
 ## 宏
 

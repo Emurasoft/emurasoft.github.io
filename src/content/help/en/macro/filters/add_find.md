@@ -2,8 +2,6 @@
 
 Adds an item for a search.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

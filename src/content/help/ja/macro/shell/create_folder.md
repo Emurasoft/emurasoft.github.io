@@ -2,8 +2,6 @@
 
 フォルダーを作成します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

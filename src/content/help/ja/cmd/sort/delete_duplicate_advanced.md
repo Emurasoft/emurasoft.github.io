@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_DELETE_DUPLICATE_ADVANCED (3920)```
+EEID_DELETE_DUPLICATE_ADVANCED (3920)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@ This command is equivalent to the [**New Text** command](file_new) followed by t
 ## Plug-in Command ID
 
 ```
-EEID_NEW_PASTE_PREFIX_RETURN (4272)```
+EEID_NEW_PASTE_PREFIX_RETURN (4272)
+```
 
 ## Macros
 

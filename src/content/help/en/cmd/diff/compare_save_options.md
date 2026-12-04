@@ -19,7 +19,8 @@ Saves the set of options specified for the current comparison or synchronization
 ## Plug-in Command ID
 
 ```
-EEID_COMPARE_SAVE_OPTIONS (4508)```
+EEID_COMPARE_SAVE_OPTIONS (4508)
+```
 
 ## Macros
 

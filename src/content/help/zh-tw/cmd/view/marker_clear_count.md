@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_MARKER_CLEAR_COUNT (4043)```
+EEID_MARKER_CLEAR_COUNT (4043)
+```
 
 ## 巨集
 

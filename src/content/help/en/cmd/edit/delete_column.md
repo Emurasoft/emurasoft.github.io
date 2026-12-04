@@ -20,7 +20,8 @@ Deletes the selected columns or the current column.
 ## Plug-in Command ID
 
 ```
-EEID_DELETE_COLUMN (3962)```
+EEID_DELETE_COLUMN (3962)
+```
 
 ## Macros
 

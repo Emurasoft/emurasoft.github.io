@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_IGNORE_ENCODING (4504)```
+EEID_IGNORE_ENCODING (4504)
+```
 
 ## 巨集
 

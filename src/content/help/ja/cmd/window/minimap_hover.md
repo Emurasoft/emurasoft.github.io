@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MINIMAP_HOVER (4044)```
+EEID_MINIMAP_HOVER (4044)
+```
 
 ## マクロ
 

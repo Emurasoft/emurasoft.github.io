@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_HEADING_TOGGLE (3880)```
+EEID_HEADING_TOGGLE (3880)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_NEXT_PANE (4214)```
+EEID_NEXT_PANE (4214)
+```
 
 ## 매크로
 

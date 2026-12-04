@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_EDIT_COPY_DESELECT (4128)```
+EEID_EDIT_COPY_DESELECT (4128)
+```
 
 ## 宏
 

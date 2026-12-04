@@ -2,8 +2,6 @@
 
 把光标向右移指定的单词数。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

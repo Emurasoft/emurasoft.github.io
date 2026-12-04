@@ -2,8 +2,6 @@
 
 [ScrollProp 개체](../scroll_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

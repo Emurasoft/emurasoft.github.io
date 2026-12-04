@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_MOST_RECENT_CLOSED_FILE (4583)```
+EEID_MOST_RECENT_CLOSED_FILE (4583)
+```
 
 ## 宏
 

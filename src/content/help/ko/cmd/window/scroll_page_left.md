@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SCROLL_PAGE_LEFT (3868)```
+EEID_SCROLL_PAGE_LEFT (3868)
+```
 
 ## 매크로
 

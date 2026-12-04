@@ -2,8 +2,6 @@
 
 Retrieves the [**CharacterRange** object](../character_range/index) for the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_SEND_FEEDBACK (4058)```
+EEID_SEND_FEEDBACK (4058)
+```
 
 ## 宏
 

@@ -21,7 +21,8 @@ reads the selected file and inserts its contents at the cursor position.
 ## Plug-in Command ID
 
 ```
-EEID_FILE_INSERT (4108)```
+EEID_FILE_INSERT (4108)
+```
 
 ## Macros
 

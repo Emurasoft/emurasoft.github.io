@@ -2,8 +2,6 @@
 
 Sets or retrieves a flag indicating whether the Hide Quotes Temporarily mode is enabled in the CSV cell selection mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

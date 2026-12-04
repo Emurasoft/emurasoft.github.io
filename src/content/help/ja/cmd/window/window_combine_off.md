@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_COMBINE_OFF (4408)```
+EEID_WINDOW_COMBINE_OFF (4408)
+```
 
 ## マクロ
 

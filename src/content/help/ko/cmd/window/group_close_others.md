@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_GROUP_CLOSE_OTHERS (4388)```
+EEID_GROUP_CLOSE_OTHERS (4388)
+```
 
 ## 매크로
 

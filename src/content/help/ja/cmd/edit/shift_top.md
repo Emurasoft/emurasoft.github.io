@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SHIFT_TOP (4184)```
+EEID_SHIFT_TOP (4184)
+```
 
 ## マクロ
 

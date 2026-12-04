@@ -2,8 +2,6 @@
 
 把游標移到文檔末尾。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

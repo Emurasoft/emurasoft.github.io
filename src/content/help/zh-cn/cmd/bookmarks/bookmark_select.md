@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_BOOKMARK_SELECT (3851)```
+EEID_BOOKMARK_SELECT (3851)
+```
 
 ## 宏
 

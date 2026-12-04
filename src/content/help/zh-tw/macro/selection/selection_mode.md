@@ -2,8 +2,6 @@
 
 設置或檢索表示選取模式的標志。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

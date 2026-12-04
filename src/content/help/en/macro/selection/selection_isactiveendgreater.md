@@ -2,8 +2,6 @@
 
 Indicates whether the active point is equal to the bottom point.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

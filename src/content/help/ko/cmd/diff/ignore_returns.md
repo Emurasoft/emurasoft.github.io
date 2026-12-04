@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_IGNORE_RETURNS (4502)```
+EEID_IGNORE_RETURNS (4502)
+```
 
 ## 매크로
 

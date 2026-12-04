@@ -2,8 +2,6 @@
 
 複数の文字列を置き換えます。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

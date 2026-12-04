@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_TOGGLE_IME (4198)```
+EEID_TOGGLE_IME (4198)
+```
 
 ## 매크로
 

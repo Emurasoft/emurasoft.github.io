@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SPLIT_TO_FILES (4606)```
+EEID_SPLIT_TO_FILES (4606)
+```
 
 ## 宏
 

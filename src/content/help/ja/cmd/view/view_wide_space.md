@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_VIEW_WIDE_SPACE (4536)```
+EEID_VIEW_WIDE_SPACE (4536)
+```
 
 ## マクロ
 

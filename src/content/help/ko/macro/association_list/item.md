@@ -2,8 +2,6 @@
 
 지정된 인덱스의 [AssociationItem 개체](../association_item/index) 를 검사합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

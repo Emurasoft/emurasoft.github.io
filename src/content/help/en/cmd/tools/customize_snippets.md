@@ -20,7 +20,8 @@ where you can define common application settings.
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_SNIPPETS (9081)```
+EEID_CUSTOMIZE_SNIPPETS (9081)
+```
 
 ## Macros
 

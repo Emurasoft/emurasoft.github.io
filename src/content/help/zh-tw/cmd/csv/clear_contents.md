@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CLEAR_CONTENTS (4033)```
+EEID_CLEAR_CONTENTS (4033)
+```
 
 ## 巨集
 

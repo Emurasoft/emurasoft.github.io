@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_LEFT (4295)```
+EEID_WINDOW_LEFT (4295)
+```
 
 ## 매크로
 

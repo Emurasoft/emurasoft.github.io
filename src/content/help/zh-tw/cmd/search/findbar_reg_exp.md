@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FINDBAR_REG_EXP (4574)```
+EEID_FINDBAR_REG_EXP (4574)
+```
 
 ## 巨集
 

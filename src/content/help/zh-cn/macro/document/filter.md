@@ -2,8 +2,6 @@
 
 用指定的字符串以及设定来筛选文档。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

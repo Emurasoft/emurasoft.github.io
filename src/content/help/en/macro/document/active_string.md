@@ -2,8 +2,6 @@
 
 Retrieves the active string where the mouse pointer is hovered.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

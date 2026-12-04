@@ -2,8 +2,6 @@
 
 [**HighlightList** 컬렉션](../highlight_list/index) 을 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 アウトプット バーの中身をクリアします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_MOVE_NEXT (4382)```
+EEID_MOVE_NEXT (4382)
+```
 
 ## 매크로
 

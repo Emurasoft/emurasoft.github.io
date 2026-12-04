@@ -2,8 +2,6 @@
 
 Extracts the specified columns of the CSV document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

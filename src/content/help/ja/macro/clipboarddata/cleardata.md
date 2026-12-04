@@ -2,8 +2,6 @@
 
 クリップボードを空にします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

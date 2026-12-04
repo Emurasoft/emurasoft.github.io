@@ -19,7 +19,8 @@ Jumps to the next cell in CSV mode.
 ## Plug-in Command ID
 
 ```
-EEID_NEXT_CELL (4490)```
+EEID_NEXT_CELL (4490)
+```
 
 ## Macros
 

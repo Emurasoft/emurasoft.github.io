@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_AUTO_SORT (4404)```
+EEID_AUTO_SORT (4404)
+```
 
 ## 매크로
 

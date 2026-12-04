@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SHIFT_NEXT_PAREN (4277)```
+EEID_SHIFT_NEXT_PAREN (4277)
+```
 
 ## 巨集
 

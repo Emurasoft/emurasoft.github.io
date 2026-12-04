@@ -19,7 +19,8 @@ Replaces all the matched strings using the Find toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_REPLACE_ALL (4582)```
+EEID_FINDBAR_REPLACE_ALL (4582)
+```
 
 ## Macros
 

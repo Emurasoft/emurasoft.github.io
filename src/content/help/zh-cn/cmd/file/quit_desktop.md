@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_QUIT_DESKTOP (3936)```
+EEID_QUIT_DESKTOP (3936)
+```
 
 ## 宏
 

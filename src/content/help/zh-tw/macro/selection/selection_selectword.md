@@ -2,8 +2,6 @@
 
 選擇游標處的整個單字。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

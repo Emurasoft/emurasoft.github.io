@@ -2,8 +2,6 @@
 
 매크로 실행을 종료합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

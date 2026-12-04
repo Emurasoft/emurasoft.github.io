@@ -2,8 +2,6 @@
 
 把游標向右移動指定的字元數。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

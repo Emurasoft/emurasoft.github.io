@@ -2,8 +2,6 @@
 
 현재 문서의 [Document 개체](../document/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 指定するインデックスのウィンドウの Window オブジェクトを取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

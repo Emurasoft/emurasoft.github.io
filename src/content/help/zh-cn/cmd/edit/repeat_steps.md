@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_REPEAT_STEPS (4075)```
+EEID_REPEAT_STEPS (4075)
+```
 
 ## 宏
 

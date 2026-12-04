@@ -2,8 +2,6 @@
 
 문서를 저장합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

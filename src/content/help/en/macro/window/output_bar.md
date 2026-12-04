@@ -2,8 +2,6 @@
 
 Returns the [OutputBar Object](../output_bar/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

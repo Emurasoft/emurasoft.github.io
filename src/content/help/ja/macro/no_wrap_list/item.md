@@ -2,8 +2,6 @@
 
 指定したインデックスの [NoWrapItem オブジェクト](../no_wrap_item/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

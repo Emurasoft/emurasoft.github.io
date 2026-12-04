@@ -3,8 +3,6 @@
 Retrieves the
 [DisplayProp object](../display_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

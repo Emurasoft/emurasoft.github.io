@@ -2,8 +2,6 @@
 
 オブジェクトの形式を指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

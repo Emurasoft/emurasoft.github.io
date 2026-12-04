@@ -2,8 +2,6 @@
 
 문서를 활성화합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

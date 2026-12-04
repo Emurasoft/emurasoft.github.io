@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_EDIT_COPY_PREFIX_DESELECT (4131)```
+EEID_EDIT_COPY_PREFIX_DESELECT (4131)
+```
 
 ## マクロ
 

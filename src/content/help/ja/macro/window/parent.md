@@ -2,8 +2,6 @@
 
 親の Window オブジェクトを返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

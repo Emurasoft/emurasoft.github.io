@@ -13,8 +13,6 @@
 | eeFuzzyIgnoreVS | 忽略变体选择符。 |
 | eeFuzzyIgnoreWidth | 忽略忽略半角和全角字符的区别。全角形式是中文和日文脚本中使用的独特格式。 |
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

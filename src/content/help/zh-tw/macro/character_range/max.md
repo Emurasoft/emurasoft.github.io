@@ -2,8 +2,6 @@
 
 指定對象的最大字元。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

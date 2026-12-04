@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FINDBAR_COUNT (4578)```
+EEID_FINDBAR_COUNT (4578)
+```
 
 ## 巨集
 

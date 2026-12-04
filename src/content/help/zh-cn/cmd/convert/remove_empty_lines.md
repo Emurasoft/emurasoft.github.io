@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_REMOVE_EMPTY_LINES (4029)```
+EEID_REMOVE_EMPTY_LINES (4029)
+```
 
 ## 宏
 

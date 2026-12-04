@@ -2,8 +2,6 @@
 
 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **打印时按页面换行** 复选框相对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

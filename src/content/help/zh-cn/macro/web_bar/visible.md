@@ -2,8 +2,6 @@
 
 显示或隐藏网页浏览器。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

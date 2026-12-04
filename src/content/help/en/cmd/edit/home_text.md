@@ -14,7 +14,7 @@ first non-white space character.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Move Cursor Horizontally**
->  **Home or Start of Text**
+\>  **Home or Start of Text**
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: HOME
@@ -22,7 +22,8 @@ first non-white space character.
 ## Plug-in Command ID
 
 ```
-EEID_HOME_TEXT (4296)```
+EEID_HOME_TEXT (4296)
+```
 
 ## Macros
 

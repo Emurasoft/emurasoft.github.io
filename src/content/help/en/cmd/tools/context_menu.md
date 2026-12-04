@@ -22,7 +22,8 @@ mouse button is clicked.
 ## Plug-in Command ID
 
 ```
-EEID_CONTEXT_MENU (4301)```
+EEID_CONTEXT_MENU (4301)
+```
 
 ## Macros
 

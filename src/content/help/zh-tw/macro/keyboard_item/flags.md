@@ -2,8 +2,6 @@
 
 指定對象的標志。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

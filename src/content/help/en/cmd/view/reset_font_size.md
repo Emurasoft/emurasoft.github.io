@@ -20,7 +20,8 @@ Resets the display font size.
 ## Plug-in Command ID
 
 ```
-EEID_RESET_FONT_SIZE (3876)```
+EEID_RESET_FONT_SIZE (3876)
+```
 
 ## Macros
 

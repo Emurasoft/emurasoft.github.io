@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_JUMP_NEXT (4442)```
+EEID_JUMP_NEXT (4442)
+```
 
 ## 宏
 

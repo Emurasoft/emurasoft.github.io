@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_IGNORE_TRAIL_SPACE (4499)```
+EEID_IGNORE_TRAIL_SPACE (4499)
+```
 
 ## 宏
 

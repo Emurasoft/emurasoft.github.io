@@ -20,7 +20,8 @@ Moves the selected columns or the current column of the CSV document left one co
 ## Plug-in Command ID
 
 ```
-EEID_MOVE_COLUMN_LEFT (3995)```
+EEID_MOVE_COLUMN_LEFT (3995)
+```
 
 ## Macros
 

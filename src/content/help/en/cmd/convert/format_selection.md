@@ -19,7 +19,8 @@ Formats the selection using the Language Server Protocol.
 ## Plug-in Command ID
 
 ```
-EEID_FORMAT_SELECTION (23245)```
+EEID_FORMAT_SELECTION (23245)
+```
 
 ## Macros
 

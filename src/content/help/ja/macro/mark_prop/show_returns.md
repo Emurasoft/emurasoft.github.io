@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[改行コード表示\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

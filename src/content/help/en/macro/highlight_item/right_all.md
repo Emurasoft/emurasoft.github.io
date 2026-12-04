@@ -4,8 +4,6 @@ Corresponds to the **Highlight**
 **Right All** check box in the
 [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

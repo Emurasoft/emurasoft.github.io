@@ -2,8 +2,6 @@
 
 以指定格式分配數據到剪貼簿上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

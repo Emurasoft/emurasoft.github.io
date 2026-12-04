@@ -2,8 +2,6 @@
 
 為指定索引的組態檢索 [**Config** 對象](../config/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

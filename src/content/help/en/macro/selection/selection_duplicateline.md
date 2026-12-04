@@ -2,8 +2,6 @@
 
 Duplicates the current line.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

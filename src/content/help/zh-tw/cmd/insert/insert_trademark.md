@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_INSERT_TRADEMARK (4316)```
+EEID_INSERT_TRADEMARK (4316)
+```
 
 ## 巨集
 

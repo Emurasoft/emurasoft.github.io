@@ -2,8 +2,6 @@
 
 Converts the logical coordinates of a specified position to the one-based serial position.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

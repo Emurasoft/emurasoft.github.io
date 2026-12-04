@@ -2,8 +2,6 @@
 
 移动到文档中的下一个书签处。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 返回 [**DroppedFiles** 對象](../dropped_files/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

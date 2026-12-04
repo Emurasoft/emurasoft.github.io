@@ -2,8 +2,6 @@
 
 Returns the [**DroppedFiles** Object](../dropped_files/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -20,7 +20,8 @@ Switches to the custom bar on right if available.
 ## Plug-in Command ID
 
 ```
-EEID_FOCUS_RIGHT_BAR (4427)```
+EEID_FOCUS_RIGHT_BAR (4427)
+```
 
 ## Macros
 

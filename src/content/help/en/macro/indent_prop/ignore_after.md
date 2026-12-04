@@ -2,8 +2,6 @@
 
 Corresponds to the **Ignore After (Regular Expression)** text box in the [**Tab/Index** dialog box](../../dlg/properties/general/indent/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 現在の Csv オブジェクトの名前を取得、または設定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -4,8 +4,6 @@ Corresponds to the **End**
 **of Statement** text box in the
 [**Tab/Index** dialog box](../../dlg/properties/general/indent/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

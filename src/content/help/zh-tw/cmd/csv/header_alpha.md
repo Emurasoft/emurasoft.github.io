@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_HEADER_ALPHA (3987)```
+EEID_HEADER_ALPHA (3987)
+```
 
 ## 巨集
 

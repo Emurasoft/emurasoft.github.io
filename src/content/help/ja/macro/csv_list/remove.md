@@ -2,8 +2,6 @@
 
 アイテムを削除します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

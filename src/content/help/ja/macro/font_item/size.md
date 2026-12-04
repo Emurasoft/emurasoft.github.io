@@ -2,8 +2,6 @@
 
 フォントを適当なサイズで指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

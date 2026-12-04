@@ -2,8 +2,6 @@
 
 Moves to the previous bookmark in the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

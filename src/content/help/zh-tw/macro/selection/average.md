@@ -2,8 +2,6 @@
 
 檢索所選內容中包含的數字的平均值。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

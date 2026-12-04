@@ -22,7 +22,8 @@ to control the split position. Click to set the split to a fixed position
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_SPLIT (4240)```
+EEID_WINDOW_SPLIT (4240)
+```
 
 ## Macros
 

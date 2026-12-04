@@ -2,8 +2,6 @@
 
 指定表示對象是否被啟用的標志。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

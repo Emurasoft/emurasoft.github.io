@@ -2,8 +2,6 @@
 
 Moves the cursor the specified number of characters to the left.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

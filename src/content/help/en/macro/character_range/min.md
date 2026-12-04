@@ -2,8 +2,6 @@
 
 Specifies the minimum character of the object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

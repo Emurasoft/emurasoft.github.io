@@ -2,8 +2,6 @@
 
 将窗口滚动到指定的位置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_RIGHT_WORD (4158)```
+EEID_RIGHT_WORD (4158)
+```
 
 ## 매크로
 

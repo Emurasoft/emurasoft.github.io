@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_URI_SCHEMES (9065)```
+EEID_CUSTOMIZE_URI_SCHEMES (9065)
+```
 
 ## 宏
 

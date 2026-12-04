@@ -2,8 +2,6 @@
 
 返回窗口的类名。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

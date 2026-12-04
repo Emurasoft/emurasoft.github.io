@@ -2,8 +2,6 @@
 
 文書全体の行数を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 决定是否要高亮标签。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

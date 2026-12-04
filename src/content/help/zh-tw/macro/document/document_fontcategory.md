@@ -2,8 +2,6 @@
 
 檢索或設置當前字體類別。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

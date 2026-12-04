@@ -2,8 +2,6 @@
 
 为指定的索引检索 [FontItem 对象](../font_item/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

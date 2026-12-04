@@ -21,7 +21,8 @@ Closes all documents in the current group.
 ## Plug-in Command ID
 
 ```
-EEID_GROUP_CLOSE_ALL (4387)```
+EEID_GROUP_CLOSE_ALL (4387)
+```
 
 ## Macros
 

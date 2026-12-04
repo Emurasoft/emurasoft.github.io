@@ -2,8 +2,6 @@
 
 サブ メニューを追加します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

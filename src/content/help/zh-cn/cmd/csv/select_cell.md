@@ -19,7 +19,8 @@ CSV、TSV或DSV模式下选择当前光标所在位置的单元格。
 ## 插件命令ID
 
 ```
-EEID_SELECT_CELL (4489)```
+EEID_SELECT_CELL (4489)
+```
 
 ## 宏
 

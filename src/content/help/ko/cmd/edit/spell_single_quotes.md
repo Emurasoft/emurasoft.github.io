@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SPELL_SINGLE_QUOTES (4514)```
+EEID_SPELL_SINGLE_QUOTES (4514)
+```
 
 ## 매크로
 

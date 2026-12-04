@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SPELL_HILITE (4519)```
+EEID_SPELL_HILITE (4519)
+```
 
 ## 매크로
 

@@ -2,8 +2,6 @@
 
 [NoWrapProp 개체](../no_wrap_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

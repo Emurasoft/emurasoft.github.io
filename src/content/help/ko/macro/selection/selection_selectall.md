@@ -2,8 +2,6 @@
 
 문서 전체를 선택합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

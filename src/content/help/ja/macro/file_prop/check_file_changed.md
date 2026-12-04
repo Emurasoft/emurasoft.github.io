@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[外部で変更された時\] ドロップダウン リスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

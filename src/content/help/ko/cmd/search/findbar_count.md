@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FINDBAR_COUNT (4578)```
+EEID_FINDBAR_COUNT (4578)
+```
 
 ## 매크로
 

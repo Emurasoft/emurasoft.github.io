@@ -2,8 +2,6 @@
 
 現在行のブックマークを解除します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

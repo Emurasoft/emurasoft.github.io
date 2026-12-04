@@ -22,7 +22,8 @@ Equivalent to pushing the LEFT ARROW key once.
 ## Plug-in Command ID
 
 ```
-EEID_LEFT (4157)```
+EEID_LEFT (4157)
+```
 
 ## Macros
 

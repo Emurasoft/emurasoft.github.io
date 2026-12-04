@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の \[文書タイプ\] ドロップダウン リスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

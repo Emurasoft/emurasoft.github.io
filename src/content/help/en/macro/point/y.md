@@ -2,8 +2,6 @@
 
 Represents the vertical (or line) position of the Point object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

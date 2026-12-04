@@ -19,7 +19,8 @@ Jumps to previous misspelling in this document.
 ## Plug-in Command ID
 
 ```
-EEID_SPELL_PREV (4555)```
+EEID_SPELL_PREV (4555)
+```
 
 ## Macros
 

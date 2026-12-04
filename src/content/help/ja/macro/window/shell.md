@@ -2,8 +2,6 @@
 
 現在開いている [Shell オブジェクト](../shell/index) を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

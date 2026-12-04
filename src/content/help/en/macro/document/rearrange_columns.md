@@ -2,8 +2,6 @@
 
 Rearranges CSV columns.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

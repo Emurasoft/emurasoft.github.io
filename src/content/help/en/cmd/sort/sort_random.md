@@ -19,7 +19,8 @@ Sorts randomly in the current column.
 ## Plug-in Command ID
 
 ```
-EEID_SORT_RANDOM (4003)```
+EEID_SORT_RANDOM (4003)
+```
 
 ## Macros
 

@@ -2,8 +2,6 @@
 
 Appends a string and a newline character to the Output Bar.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

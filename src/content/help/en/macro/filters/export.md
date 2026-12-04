@@ -2,8 +2,6 @@
 
 Exports the collection to a TSV file.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

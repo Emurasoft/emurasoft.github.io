@@ -2,8 +2,6 @@
 
 为指定索引检索 [DisplayItem 对象](../display_item/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

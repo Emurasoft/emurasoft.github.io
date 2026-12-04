@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_DELETE_LINE (4190)```
+EEID_DELETE_LINE (4190)
+```
 
 ## マクロ
 

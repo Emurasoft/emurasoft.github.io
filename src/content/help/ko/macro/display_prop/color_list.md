@@ -2,8 +2,6 @@
 
 색상 목록을 위해 [**DisplayList** 개체](../display_item/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

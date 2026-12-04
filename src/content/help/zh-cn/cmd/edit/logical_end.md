@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_LOGICAL_END (4167)```
+EEID_LOGICAL_END (4167)
+```
 
 ## 宏
 

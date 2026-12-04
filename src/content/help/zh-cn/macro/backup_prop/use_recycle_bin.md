@@ -2,8 +2,6 @@
 
 与配置属性中 [**备份** 页面](../../dlg/properties/backup/index) 上的 **使用回收站进行备份** 复选框对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

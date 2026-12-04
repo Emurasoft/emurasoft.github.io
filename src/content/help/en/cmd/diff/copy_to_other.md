@@ -19,7 +19,8 @@ Copies this change in this document to the other document.
 ## Plug-in Command ID
 
 ```
-EEID_COPY_TO_OTHER (23247)```
+EEID_COPY_TO_OTHER (23247)
+```
 
 ## Macros
 

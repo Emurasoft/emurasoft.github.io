@@ -2,8 +2,6 @@
 
 Runs a program in a new process.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

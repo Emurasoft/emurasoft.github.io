@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_NEW_PASTE_PREFIX (4271)```
+EEID_NEW_PASTE_PREFIX (4271)
+```
 
 ## 宏
 

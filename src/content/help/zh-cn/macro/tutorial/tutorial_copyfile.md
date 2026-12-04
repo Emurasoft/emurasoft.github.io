@@ -4,8 +4,6 @@
 
 下面的示例代码会创建一个打开文件的备份。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

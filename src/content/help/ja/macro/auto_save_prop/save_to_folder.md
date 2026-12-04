@@ -3,8 +3,6 @@
 設定のプロパティの [\[自動保存\] ページ](../../dlg/properties/autosave/index) の
 \[自動保存フォルダーに保存\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

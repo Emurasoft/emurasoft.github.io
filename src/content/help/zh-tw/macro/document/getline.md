@@ -2,8 +2,6 @@
 
 檢索指定行上的文字。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

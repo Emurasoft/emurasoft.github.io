@@ -2,8 +2,6 @@
 
 Returns the [**clipboardData** Object](../clipboarddata/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

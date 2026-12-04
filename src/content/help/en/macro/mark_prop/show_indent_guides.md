@@ -2,8 +2,6 @@
 
 Corresponds to the Show Indent Guides check box in the Mark tab of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_BOOKMARK_RESET (4354)```
+EEID_BOOKMARK_RESET (4354)
+```
 
 ## 巨集
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SAVE_AS_CRLF (4105)```
+EEID_SAVE_AS_CRLF (4105)
+```
 
 ## 宏
 

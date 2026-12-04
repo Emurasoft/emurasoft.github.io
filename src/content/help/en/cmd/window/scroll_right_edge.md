@@ -19,7 +19,8 @@ Scrolls the document to the right edge of the document.
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_RIGHT_EDGE (3871)```
+EEID_SCROLL_RIGHT_EDGE (3871)
+```
 
 ## Macros
 

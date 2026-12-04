@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_TAB_TO_SPACE (4253)```
+EEID_TAB_TO_SPACE (4253)
+```
 
 ## 宏
 

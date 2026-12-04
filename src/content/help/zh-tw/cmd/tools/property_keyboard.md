@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_PROPERTY_KEYBOARD (8974)```
+EEID_PROPERTY_KEYBOARD (8974)
+```
 
 ## 巨集
 

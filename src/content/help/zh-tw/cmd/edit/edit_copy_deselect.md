@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_EDIT_COPY_DESELECT (4128)```
+EEID_EDIT_COPY_DESELECT (4128)
+```
 
 ## 巨集
 

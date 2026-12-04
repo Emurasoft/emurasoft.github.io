@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_JUMP_LIST (4455)```
+EEID_CUSTOMIZE_JUMP_LIST (4455)
+```
 
 ## 매크로
 

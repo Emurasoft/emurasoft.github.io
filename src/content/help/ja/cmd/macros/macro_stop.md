@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MACRO_STOP (4066)```
+EEID_MACRO_STOP (4066)
+```
 
 ## マクロ
 

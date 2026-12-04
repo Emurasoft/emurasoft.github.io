@@ -2,8 +2,6 @@
 
 跳转到光标所在的标签。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

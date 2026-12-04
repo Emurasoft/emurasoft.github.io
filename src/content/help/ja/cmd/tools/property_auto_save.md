@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PROPERTY_AUTO_SAVE (8964)```
+EEID_PROPERTY_AUTO_SAVE (8964)
+```
 
 ## マクロ
 

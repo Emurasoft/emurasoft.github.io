@@ -2,8 +2,6 @@
 
 關閉視窗。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@ Sets or resets lines above and columns left of the current cell non-scrollable.
 ## Plug-in Command ID
 
 ```
-EEID_HEADING_TOGGLE (3880)```
+EEID_HEADING_TOGGLE (3880)
+```
 
 ## Macros
 

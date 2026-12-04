@@ -19,7 +19,8 @@ Sets the focus to the Find toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FOCUS_FIND_BAR (4565)```
+EEID_FOCUS_FIND_BAR (4565)
+```
 
 ## Macros
 

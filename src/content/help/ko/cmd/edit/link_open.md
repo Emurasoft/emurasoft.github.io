@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_LINK_OPEN (4141)```
+EEID_LINK_OPEN (4141)
+```
 
 ## 매크로
 

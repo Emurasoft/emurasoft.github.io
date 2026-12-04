@@ -2,8 +2,6 @@
 
 指定字型的腳本。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 设置或检索是否正则表达式忽略大小写。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

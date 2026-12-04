@@ -22,7 +22,8 @@ where you can define common application settings.
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_URI_SCHEMES (9065)```
+EEID_CUSTOMIZE_URI_SCHEMES (9065)
+```
 
 ## Macros
 

@@ -2,8 +2,6 @@
 
 返回 [OutputBar 對象](../output_bar/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

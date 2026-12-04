@@ -20,7 +20,8 @@ Arranges non-combined EmEditor windows horizontally as non-overlapping tiles.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_TILE_HORZ (4242)```
+EEID_WINDOW_TILE_HORZ (4242)
+```
 
 ## Macros
 

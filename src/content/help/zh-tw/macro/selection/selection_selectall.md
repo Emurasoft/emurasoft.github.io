@@ -2,8 +2,6 @@
 
 選擇整個文檔。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

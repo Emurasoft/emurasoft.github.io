@@ -2,8 +2,6 @@
 
 检索 [Filters 集合](../filters/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

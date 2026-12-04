@@ -2,8 +2,6 @@
 
 以指定格式分配数据到剪贴板上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

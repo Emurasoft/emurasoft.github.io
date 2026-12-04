@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_LOGICAL_HOME_TEXT (4333)```
+EEID_LOGICAL_HOME_TEXT (4333)
+```
 
 ## 宏
 

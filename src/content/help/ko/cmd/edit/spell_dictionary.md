@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-From EEID_SELECT_DICTIONARY through EEID_SELECT_DICTIONARY + 255 (from 22016 through 22016 + 255)```
+From EEID_SELECT_DICTIONARY through EEID_SELECT_DICTIONARY + 255 (from 22016 through 22016 + 255)
+```
 
 ## 매크로
 

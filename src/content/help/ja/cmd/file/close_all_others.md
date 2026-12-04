@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CLOSE_ALL_OTHERS (4384)```
+EEID_CLOSE_ALL_OTHERS (4384)
+```
 
 ## マクロ
 

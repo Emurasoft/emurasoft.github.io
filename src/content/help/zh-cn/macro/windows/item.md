@@ -2,8 +2,6 @@
 
 为指定索引的窗口检索窗口对象。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

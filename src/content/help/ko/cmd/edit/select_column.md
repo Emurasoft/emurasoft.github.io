@@ -19,7 +19,8 @@ CSV/TSV/DSV 문서 안에서 수직 선택 모드로 현재 열을 선택합니�
 ## 플러그인 명령 ID
 
 ```
-EEID_SELECT_COLUMN (4461)```
+EEID_SELECT_COLUMN (4461)
+```
 
 ## 매크로
 

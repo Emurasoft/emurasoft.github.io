@@ -22,7 +22,8 @@
 ## 插件命令ID
 
 ```
-EEID_FILE_SAVE_RENAME (4252)```
+EEID_FILE_SAVE_RENAME (4252)
+```
 
 ## 宏
 

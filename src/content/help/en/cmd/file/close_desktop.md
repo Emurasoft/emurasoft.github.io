@@ -20,7 +20,8 @@ Closes all open files in the current virtual desktop.
 ## Plug-in Command ID
 
 ```
-EEID_CLOSE_DESKTOP (3935)```
+EEID_CLOSE_DESKTOP (3935)
+```
 
 ## Macros
 

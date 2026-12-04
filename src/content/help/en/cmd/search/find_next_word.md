@@ -20,7 +20,8 @@ Otherwise, finds the next occurrence of the word at the cursor position.
 ## Plug-in Command ID
 
 ```
-EEID_FIND_NEXT_WORD (4204)```
+EEID_FIND_NEXT_WORD (4204)
+```
 
 ## Macros
 

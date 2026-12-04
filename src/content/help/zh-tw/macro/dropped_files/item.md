@@ -2,8 +2,6 @@
 
 檢索指定索引下的被拖放的檔案名稱。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

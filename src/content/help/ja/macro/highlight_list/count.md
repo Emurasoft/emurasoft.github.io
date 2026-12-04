@@ -2,8 +2,6 @@
 
 アイテムの数を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

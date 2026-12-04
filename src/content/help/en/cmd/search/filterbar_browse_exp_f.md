@@ -19,7 +19,8 @@ Browses regular expressions or escape sequences for the Filter string used in th
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_BROWSE_EXP_F (3904)```
+EEID_FILTERBAR_BROWSE_EXP_F (3904)
+```
 
 ## Macros
 

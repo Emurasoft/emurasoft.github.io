@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_QL_OPTIONS (3952)```
+EEID_QL_OPTIONS (3952)
+```
 
 ## マクロ
 

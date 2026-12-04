@@ -2,8 +2,6 @@
 
 Retrieves the window object for the window of the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

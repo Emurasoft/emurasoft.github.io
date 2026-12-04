@@ -19,7 +19,8 @@ Displays Local Help.
 ## Plug-in Command ID
 
 ```
-EEID_HELP_LOCAL (3933)```
+EEID_HELP_LOCAL (3933)
+```
 
 ## Macros
 

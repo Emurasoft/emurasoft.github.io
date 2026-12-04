@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_IGNORE_RETURNS (4502)```
+EEID_IGNORE_RETURNS (4502)
+```
 
 ## マクロ
 

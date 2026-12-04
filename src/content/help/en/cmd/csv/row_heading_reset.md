@@ -19,7 +19,8 @@ Resets row headings.
 ## Plug-in Command ID
 
 ```
-EEID_ROW_HEADING_RESET (4091)```
+EEID_ROW_HEADING_RESET (4091)
+```
 
 ## Macros
 

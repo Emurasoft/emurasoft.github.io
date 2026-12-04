@@ -2,8 +2,6 @@
 
 지정된 인덱스의 문서를 위한 document 개체를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

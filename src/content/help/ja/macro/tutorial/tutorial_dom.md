@@ -4,8 +4,6 @@ EmEditor のマクロの仕様 (ドキュメント オブジェクト モデル)
 document は、Window オブジェクトの [document プロパティ](../window/window_document) を示しています。これは、ウェブ
 ブラウザーで使用されるスクリプトと同様です。もし、Webブラウザーに対するスクリプトに慣れている人の場合、次のように書く方が見やすいかもしれません。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

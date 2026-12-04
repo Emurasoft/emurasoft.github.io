@@ -2,8 +2,6 @@
 
 Resets the configuration.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

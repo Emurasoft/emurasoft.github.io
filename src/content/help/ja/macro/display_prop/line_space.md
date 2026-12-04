@@ -3,8 +3,6 @@
 設定のプロパティの [\[表示\] ページ](../../dlg/properties/display/index) の
 \[行間\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

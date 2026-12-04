@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_VIEW_USER_DEFINED_GUIDES (3863)```
+EEID_VIEW_USER_DEFINED_GUIDES (3863)
+```
 
 ## 매크로
 

@@ -19,7 +19,8 @@ Sets the focus to the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FOCUS_FILTER_BAR (3912)```
+EEID_FOCUS_FILTER_BAR (3912)
+```
 
 ## Macros
 

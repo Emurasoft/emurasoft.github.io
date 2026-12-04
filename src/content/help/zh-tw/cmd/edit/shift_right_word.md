@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SHIFT_RIGHT_WORD (4174)```
+EEID_SHIFT_RIGHT_WORD (4174)
+```
 
 ## 巨集
 

@@ -2,8 +2,6 @@
 
 在当前光标位置处插入或改写一个字符串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

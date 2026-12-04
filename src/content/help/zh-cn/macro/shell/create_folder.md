@@ -2,8 +2,6 @@
 
 创建一个文件夹。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

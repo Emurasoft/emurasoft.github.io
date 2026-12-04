@@ -2,8 +2,6 @@
 
 커서 위치에 하이퍼링크를 엽니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

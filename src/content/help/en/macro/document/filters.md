@@ -2,8 +2,6 @@
 
 Retrieves or sets the [**Filters** Collection](../filters/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

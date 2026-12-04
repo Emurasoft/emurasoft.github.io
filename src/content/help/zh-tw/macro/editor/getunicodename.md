@@ -2,8 +2,6 @@
 
 檢索指定字元或字串的 Unicode 名。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

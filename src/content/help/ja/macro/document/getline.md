@@ -2,8 +2,6 @@
 
 指定する行のテキストを取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

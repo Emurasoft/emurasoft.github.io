@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_VIEW_FUNCTION_BAR (4448)```
+EEID_VIEW_FUNCTION_BAR (4448)
+```
 
 ## 巨集
 

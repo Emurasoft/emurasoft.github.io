@@ -2,8 +2,6 @@
 
 문자열을 입력하는 대화 상자를 표시합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

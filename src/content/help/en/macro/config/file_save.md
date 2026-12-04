@@ -2,8 +2,6 @@
 
 Retrieves the [FileSaveProp object](../file_save_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

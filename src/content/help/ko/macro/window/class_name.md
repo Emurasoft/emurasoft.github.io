@@ -2,8 +2,6 @@
 
 창의 클래스 이름을 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

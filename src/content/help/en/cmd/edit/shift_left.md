@@ -22,7 +22,8 @@ previous line.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_LEFT (4173)```
+EEID_SHIFT_LEFT (4173)
+```
 
 ## Macros
 

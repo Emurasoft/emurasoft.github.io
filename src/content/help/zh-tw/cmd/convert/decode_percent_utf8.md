@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_DECODE_PERCENT_UTF8 (3856)```
+EEID_DECODE_PERCENT_UTF8 (3856)
+```
 
 ## 巨集
 

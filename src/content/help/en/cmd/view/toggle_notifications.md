@@ -18,7 +18,8 @@ Shows or hides Notifications.
 ## Plug-in Command ID
 
 ```
-EEID_TOGGLE_NOTIFICATIONS (4061)```
+EEID_TOGGLE_NOTIFICATIONS (4061)
+```
 
 ## Macros
 

@@ -20,7 +20,8 @@ Closes the Find Toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_CLOSE_FIND_BAR (4584)```
+EEID_CLOSE_FIND_BAR (4584)
+```
 
 ## Macros
 

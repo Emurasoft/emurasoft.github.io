@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_DATE (4137)```
+EEID_INSERT_DATE (4137)
+```
 
 ## 매크로
 

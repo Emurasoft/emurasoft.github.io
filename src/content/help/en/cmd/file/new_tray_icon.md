@@ -20,7 +20,8 @@ already exists.
 ## Plug-in Command ID
 
 ```
-EEID_NEW_TRAY_ICON (4121)```
+EEID_NEW_TRAY_ICON (4121)
+```
 
 ## Macros
 

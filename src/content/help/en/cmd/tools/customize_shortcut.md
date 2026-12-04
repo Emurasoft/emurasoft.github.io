@@ -22,7 +22,8 @@ where you can define common application settings.
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_SHORTCUT (9048)```
+EEID_CUSTOMIZE_SHORTCUT (9048)
+```
 
 ## Macros
 

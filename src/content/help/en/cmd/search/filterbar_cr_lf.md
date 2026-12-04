@@ -19,7 +19,8 @@ Toggles the CR and LF command on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_CR_LF (4009)```
+EEID_FILTERBAR_CR_LF (4009)
+```
 
 ## Macros
 

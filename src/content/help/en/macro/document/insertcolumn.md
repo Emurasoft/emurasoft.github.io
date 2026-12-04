@@ -2,8 +2,6 @@
 
 Inserts a column of text in CSV mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

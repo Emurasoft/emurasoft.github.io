@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SHIFT_UP (4176)```
+EEID_SHIFT_UP (4176)
+```
 
 ## 巨集
 

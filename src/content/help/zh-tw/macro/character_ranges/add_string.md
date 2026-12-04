@@ -2,8 +2,6 @@
 
 添加一個字串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

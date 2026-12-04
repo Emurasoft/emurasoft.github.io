@@ -20,7 +20,8 @@ Clears the visited URLs, Email addresses, and tag history.
 ## Plug-in Command ID
 
 ```
-EEID_CLEAR_VISIT_HISTORY (3947)```
+EEID_CLEAR_VISIT_HISTORY (3947)
+```
 
 ## Macros
 

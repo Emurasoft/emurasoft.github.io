@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_DELETE_CR_WRAP (4144)```
+EEID_DELETE_CR_WRAP (4144)
+```
 
 ## 巨集
 

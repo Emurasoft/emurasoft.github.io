@@ -2,8 +2,6 @@
 
 Corresponds to the **Vertical Scroll Bar drop-down** list box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

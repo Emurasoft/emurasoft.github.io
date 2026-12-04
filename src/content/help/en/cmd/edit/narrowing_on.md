@@ -19,7 +19,8 @@ Sets only the selection (whole logical lines including the selection) as editabl
 ## Plug-in Command ID
 
 ```
-EEID_NARROWING_ON (4457)```
+EEID_NARROWING_ON (4457)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SHIFT_HOME (4180)```
+EEID_SHIFT_HOME (4180)
+```
 
 ## マクロ
 

@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の \[行の右を強調\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

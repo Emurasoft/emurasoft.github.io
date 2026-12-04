@@ -18,7 +18,8 @@ Deletes all bookmarked lines in the current document.
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_DELETE (4589)```
+EEID_BOOKMARK_DELETE (4589)
+```
 
 ## Macros
 

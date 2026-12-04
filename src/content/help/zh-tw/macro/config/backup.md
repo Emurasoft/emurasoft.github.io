@@ -3,8 +3,6 @@
 檢索
 [BackupProp 對象](../backup_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

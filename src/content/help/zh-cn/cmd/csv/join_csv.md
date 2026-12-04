@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_JOIN_CSV (3921)```
+EEID_JOIN_CSV (3921)
+```
 
 ## 宏
 

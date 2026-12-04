@@ -19,7 +19,8 @@ EmEditor のすべての設定をリセットして EmEditor を再起動しま�
 ## プラグイン コマンド ID
 
 ```
-EEID_RESET_ALL (3860)```
+EEID_RESET_ALL (3860)
+```
 
 ## マクロ
 

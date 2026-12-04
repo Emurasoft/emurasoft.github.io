@@ -20,7 +20,8 @@ CR 및 LF를 다른 마크로 표시합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_VIEW_CR_LF_SEPARATE (4537)```
+EEID_VIEW_CR_LF_SEPARATE (4537)
+```
 
 ## 매크로
 

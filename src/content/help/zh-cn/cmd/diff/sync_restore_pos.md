@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SYNC_RESTORE_POS (4546)```
+EEID_SYNC_RESTORE_POS (4546)
+```
 
 ## 宏
 

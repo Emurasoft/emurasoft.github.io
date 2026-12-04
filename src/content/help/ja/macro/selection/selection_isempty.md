@@ -2,8 +2,6 @@
 
 選択範囲が空かどうかを示します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

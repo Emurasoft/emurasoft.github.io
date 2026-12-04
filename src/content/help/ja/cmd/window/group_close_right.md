@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_GROUP_CLOSE_RIGHT (4390)```
+EEID_GROUP_CLOSE_RIGHT (4390)
+```
 
 ## マクロ
 

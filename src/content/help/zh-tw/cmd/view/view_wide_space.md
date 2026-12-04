@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_VIEW_WIDE_SPACE (4536)```
+EEID_VIEW_WIDE_SPACE (4536)
+```
 
 ## 巨集
 

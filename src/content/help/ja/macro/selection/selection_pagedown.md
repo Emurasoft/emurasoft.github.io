@@ -2,8 +2,6 @@
 
 1 ページ下へ移動します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

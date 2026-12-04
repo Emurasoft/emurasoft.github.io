@@ -4,8 +4,6 @@
 
 下面的示例演示了如何獲取目前的電腦使用者的名稱:
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

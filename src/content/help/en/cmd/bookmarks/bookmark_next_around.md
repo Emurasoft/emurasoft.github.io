@@ -19,7 +19,8 @@ Goes to the next bookmark in this document, or goes to the first bookmark in thi
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_NEXT_AROUND (3999)```
+EEID_BOOKMARK_NEXT_AROUND (3999)
+```
 
 ## Macros
 

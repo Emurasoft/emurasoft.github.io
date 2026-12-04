@@ -19,7 +19,8 @@ Jumps to the previous difference when in comparison mode.
 ## Plug-in Command ID
 
 ```
-EEID_COMPARE_PREV (4509)```
+EEID_COMPARE_PREV (4509)
+```
 
 ## Macros
 

@@ -2,8 +2,6 @@
 
 用規則運算式搜尋指定的字串并返回一個 [**Matches** 集合](../matches/index) 如果發現符合。如果設定的是 **Global** 屬性，這個方法能重複用同樣的參數來檢索幾個符合。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

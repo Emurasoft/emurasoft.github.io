@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SAVE_UTF8_SIGN (4487)```
+EEID_SAVE_UTF8_SIGN (4487)
+```
 
 ## 宏
 

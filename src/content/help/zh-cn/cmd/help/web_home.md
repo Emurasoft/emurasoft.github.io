@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_WEB_HOME (4249)```
+EEID_WEB_HOME (4249)
+```
 
 ## 宏
 

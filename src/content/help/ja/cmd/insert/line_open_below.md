@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_LINE_OPEN_BELOW (4196)```
+EEID_LINE_OPEN_BELOW (4196)
+```
 
 ## マクロ
 

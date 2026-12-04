@@ -2,8 +2,6 @@
 
 返回是否視窗可見。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

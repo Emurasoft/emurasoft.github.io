@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHOW_SV_BAR (3890)```
+EEID_SHOW_SV_BAR (3890)
+```
 
 ## 宏
 

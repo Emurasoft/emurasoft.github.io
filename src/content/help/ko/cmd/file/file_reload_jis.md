@@ -24,7 +24,8 @@ Japanese JIS 인코딩을 사용하여 현재 파일을 다시로드 합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_FILE_RELOAD_JIS (4111)```
+EEID_FILE_RELOAD_JIS (4111)
+```
 
 ## 매크로
 

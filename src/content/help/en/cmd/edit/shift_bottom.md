@@ -20,7 +20,8 @@ Extends the selection to the bottom of the file.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_BOTTOM (4185)```
+EEID_SHIFT_BOTTOM (4185)
+```
 
 ## Macros
 

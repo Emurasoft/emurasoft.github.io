@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_JOIN_LINES (4378)```
+EEID_JOIN_LINES (4378)
+```
 
 ## 宏
 

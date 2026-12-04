@@ -19,7 +19,8 @@ Moves the cursor to the start of the next logical line.
 ## Plug-in Command ID
 
 ```
-EEID_NEXT_LOGICAL_LINE (4268)```
+EEID_NEXT_LOGICAL_LINE (4268)
+```
 
 ## Macros
 

@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_MACRO_HELP_WORD (4361)```
+EEID_MACRO_HELP_WORD (4361)
+```
 
 ## 宏
 

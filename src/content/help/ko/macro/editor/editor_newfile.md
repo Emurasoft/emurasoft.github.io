@@ -2,8 +2,6 @@
 
 새로운 파일을 생성합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

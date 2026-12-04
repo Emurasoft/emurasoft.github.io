@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FOCUS_BOTTOM_BAR (4428)```
+EEID_FOCUS_BOTTOM_BAR (4428)
+```
 
 ## 매크로
 

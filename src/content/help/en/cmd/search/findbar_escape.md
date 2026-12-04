@@ -19,7 +19,8 @@ Toggles the Use Escape Sequence button on the Find toolbar. When this command is
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_ESCAPE (4575)```
+EEID_FINDBAR_ESCAPE (4575)
+```
 
 ## Macros
 

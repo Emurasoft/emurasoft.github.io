@@ -19,7 +19,8 @@ Shows or hides newline characters. By default, EmEditor displays newline charact
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_RETURN (4532)```
+EEID_VIEW_RETURN (4532)
+```
 
 ## Macros
 

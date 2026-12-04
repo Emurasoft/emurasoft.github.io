@@ -2,8 +2,6 @@
 
 Retrieves the status of the specified virtual key.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

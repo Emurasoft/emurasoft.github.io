@@ -2,8 +2,6 @@
 
 창이 보이는지 여부를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

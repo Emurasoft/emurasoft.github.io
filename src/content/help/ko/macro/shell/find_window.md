@@ -2,8 +2,6 @@
 
 클래스 이름 및/또는 창 제목으로 최상위 [Window 개체](../window/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@ Shows CR and LF with different marks. By default, EmEditor displays CR and LF wi
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_CR_LF_SEPARATE (4537)```
+EEID_VIEW_CR_LF_SEPARATE (4537)
+```
 
 ## Macros
 

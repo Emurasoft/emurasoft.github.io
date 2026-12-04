@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_TOOLS (4324)```
+EEID_CUSTOMIZE_TOOLS (4324)
+```
 
 ## 巨集
 

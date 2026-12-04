@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_BOTTOM (4293)```
+EEID_WINDOW_BOTTOM (4293)
+```
 
 ## マクロ
 

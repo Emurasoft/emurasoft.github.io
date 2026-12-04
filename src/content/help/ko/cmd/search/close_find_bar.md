@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CLOSE_FIND_BAR (4584)```
+EEID_CLOSE_FIND_BAR (4584)
+```
 
 ## 매크로
 

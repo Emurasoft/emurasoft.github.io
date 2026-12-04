@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_BOOKMARK_GROUP_DELETE (4596)```
+EEID_BOOKMARK_GROUP_DELETE (4596)
+```
 
 ## 巨集
 

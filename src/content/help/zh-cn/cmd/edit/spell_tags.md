@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SPELL_TAGS (4518)```
+EEID_SPELL_TAGS (4518)
+```
 
 ## 宏
 

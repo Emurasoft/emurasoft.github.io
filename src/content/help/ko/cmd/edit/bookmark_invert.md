@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_BOOKMARK_INVERT (4588)```
+EEID_BOOKMARK_INVERT (4588)
+```
 
 ## 매크로
 

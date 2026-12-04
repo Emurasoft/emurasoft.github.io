@@ -2,8 +2,6 @@
 
 출력 모음을 보이거나 숨깁니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

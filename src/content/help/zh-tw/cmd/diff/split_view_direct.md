@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SPLIT_VIEW_DIRECT (4085)```
+EEID_SPLIT_VIEW_DIRECT (4085)
+```
 
 ## 巨集
 

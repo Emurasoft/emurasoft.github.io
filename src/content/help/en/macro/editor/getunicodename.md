@@ -2,8 +2,6 @@
 
 Retrieves the Unicode name of the specified character or string.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_MENU から EEID_WINDOW_MENU + 255 まで (5376 から 5376 + 255 )```
+EEID_WINDOW_MENU から EEID_WINDOW_MENU + 255 まで (5376 から 5376 + 255 )
+```
 
 ## マクロ
 

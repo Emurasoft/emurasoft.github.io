@@ -2,8 +2,6 @@
 
 Corresponds to the **總是啟用 1 頁水平捲動** 核取方塊相對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

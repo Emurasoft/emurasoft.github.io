@@ -2,8 +2,6 @@
 
 [FontPtop オブジェクト](../font_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 检索指定索引的 [**Csv** 对象](../csv/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@ Hides the selected columns or current column.
 ## Plug-in Command ID
 
 ```
-EEID_HIDE_COLUMN (4087)```
+EEID_HIDE_COLUMN (4087)
+```
 
 ## Macros
 

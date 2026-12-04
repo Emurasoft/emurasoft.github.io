@@ -19,7 +19,8 @@ CSV文書の選択列の幅をリセットします。
 ## プラグイン コマンド ID
 
 ```
-EEID_RESET_COLUMN_WIDTH (4052)```
+EEID_RESET_COLUMN_WIDTH (4052)
+```
 
 ## マクロ
 

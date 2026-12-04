@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_FINDBAR_CASE (4573)```
+EEID_FINDBAR_CASE (4573)
+```
 
 ## 宏
 

@@ -2,8 +2,6 @@
 
 [**Interface** 개체](../interface/index) 를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

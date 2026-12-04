@@ -4,8 +4,6 @@
 
 この例では、電卓を実行して、1+2= という計算を実行します。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

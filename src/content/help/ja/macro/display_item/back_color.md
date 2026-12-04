@@ -2,8 +2,6 @@
 
 オブジェクトの背景色を指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

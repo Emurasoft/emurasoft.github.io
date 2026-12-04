@@ -2,8 +2,6 @@
 
 印刷ダイアログ ボックスを表示します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

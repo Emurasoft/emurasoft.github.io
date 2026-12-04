@@ -21,7 +21,8 @@ Disables always on top.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_ALWAYS_TOP_OFF (4344)```
+EEID_WINDOW_ALWAYS_TOP_OFF (4344)
+```
 
 ## Macros
 

@@ -21,7 +21,8 @@ start of each line selected.
 ## Plug-in Command ID
 
 ```
-EEID_TAB (4188)```
+EEID_TAB (4188)
+```
 
 ## Macros
 

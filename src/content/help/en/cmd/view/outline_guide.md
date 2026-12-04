@@ -20,7 +20,8 @@ Shows or hides the outline guide.
 ## Plug-in Command ID
 
 ```
-EEID_OUTLINE_GUIDE (3873)```
+EEID_OUTLINE_GUIDE (3873)
+```
 
 ## Macros
 

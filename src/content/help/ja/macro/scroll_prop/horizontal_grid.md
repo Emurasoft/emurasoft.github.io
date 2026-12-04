@@ -3,8 +3,6 @@
 設定のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の
 \[水平グリッド\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

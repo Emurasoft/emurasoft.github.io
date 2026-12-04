@@ -20,7 +20,8 @@ Scrolls the document down by one line. However, the window scrolls two lines if 
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_DOWN (4171)```
+EEID_SCROLL_DOWN (4171)
+```
 
 ## Macros
 

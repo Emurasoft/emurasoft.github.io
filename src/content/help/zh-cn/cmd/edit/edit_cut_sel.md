@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_EDIT_CUT_SEL (4444)```
+EEID_EDIT_CUT_SEL (4444)
+```
 
 ## 宏
 

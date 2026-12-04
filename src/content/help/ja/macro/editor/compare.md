@@ -2,8 +2,6 @@
 
 2個の文書を比較します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

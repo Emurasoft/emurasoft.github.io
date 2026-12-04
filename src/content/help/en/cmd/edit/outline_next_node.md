@@ -19,7 +19,8 @@ Moves the cursor to the next node while outlining is displayed. A plug-in for ou
 ## Plug-in Command ID
 
 ```
-EEID_OUTLINE_NEXT_NODE (4415)```
+EEID_OUTLINE_NEXT_NODE (4415)
+```
 
 ## Macros
 

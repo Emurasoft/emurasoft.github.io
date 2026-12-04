@@ -2,8 +2,6 @@
 
 儲存并關閉所有打開的檔案。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

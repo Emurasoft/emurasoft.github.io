@@ -20,7 +20,8 @@ This command displays the **[Import and Export Wizard](../../dlg/import_export/i
 ## Plug-in Command ID
 
 ```
-EEID_IMPORT_EXPORT (4380)```
+EEID_IMPORT_EXPORT (4380)
+```
 
 ## Macros
 

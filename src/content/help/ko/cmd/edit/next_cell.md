@@ -19,7 +19,8 @@ CSV, TSV, 또는 DSV 모드에서 다음 셀로 점프합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_NEXT_CELL (4490)```
+EEID_NEXT_CELL (4490)
+```
 
 ## 매크로
 

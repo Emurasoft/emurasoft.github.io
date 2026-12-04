@@ -2,8 +2,6 @@
 
 Returns the line number of the top of the selection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

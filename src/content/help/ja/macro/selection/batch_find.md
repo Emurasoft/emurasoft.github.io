@@ -2,8 +2,6 @@
 
 複数の文字列を検索します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

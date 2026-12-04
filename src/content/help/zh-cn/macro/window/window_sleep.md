@@ -2,8 +2,6 @@
 
 在以毫秒为单位的指定时间内暂停执行宏。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 [GeneralProp オブジェクト](../general_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

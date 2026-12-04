@@ -2,8 +2,6 @@
 
 检索 [**KeyboardList** 集合](../keyboard_list/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

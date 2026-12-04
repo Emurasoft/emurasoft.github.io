@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_ERASE_WORKSPACE (4450)```
+EEID_ERASE_WORKSPACE (4450)
+```
 
 ## 宏
 

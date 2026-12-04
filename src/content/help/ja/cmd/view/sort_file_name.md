@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SORT_FILE_NAME (4398)```
+EEID_SORT_FILE_NAME (4398)
+```
 
 ## マクロ
 

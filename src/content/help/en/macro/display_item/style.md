@@ -2,8 +2,6 @@
 
 Specifies the style of the object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

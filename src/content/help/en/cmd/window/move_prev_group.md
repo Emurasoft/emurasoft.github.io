@@ -20,7 +20,8 @@ Moves the current document to the previous group (recombines into one window).
 ## Plug-in Command ID
 
 ```
-EEID_MOVE_PREV_GROUP (4396)```
+EEID_MOVE_PREV_GROUP (4396)
+```
 
 ## Macros
 

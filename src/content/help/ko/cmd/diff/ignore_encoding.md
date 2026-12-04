@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_IGNORE_ENCODING (4504)```
+EEID_IGNORE_ENCODING (4504)
+```
 
 ## 매크로
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SYNC_HORZ_SCROLL_SPLIT (4523)```
+EEID_SYNC_HORZ_SCROLL_SPLIT (4523)
+```
 
 ## マクロ
 

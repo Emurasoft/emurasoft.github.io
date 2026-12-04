@@ -2,8 +2,6 @@
 
 Retrieves the [SpellProp object](../spell_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

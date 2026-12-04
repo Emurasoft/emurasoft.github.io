@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_INSERT_DATE_TIME (4138)```
+EEID_INSERT_DATE_TIME (4138)
+```
 
 ## 宏
 

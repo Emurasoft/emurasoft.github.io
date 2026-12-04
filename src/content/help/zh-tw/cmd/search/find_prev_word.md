@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FIND_PREV_WORD (4205)```
+EEID_FIND_PREV_WORD (4205)
+```
 
 ## 巨集
 

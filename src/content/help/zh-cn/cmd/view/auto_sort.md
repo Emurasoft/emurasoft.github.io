@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_AUTO_SORT (4404)```
+EEID_AUTO_SORT (4404)
+```
 
 ## 宏
 

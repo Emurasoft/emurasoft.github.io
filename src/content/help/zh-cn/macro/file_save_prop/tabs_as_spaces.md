@@ -2,8 +2,6 @@
 
 与 [**把 Tab 保存为空格** 复选框](../../dlg/properties/file/save_details/index) 相对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

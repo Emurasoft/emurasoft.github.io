@@ -2,8 +2,6 @@
 
 TSV ファイルをコレクションにインポートします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

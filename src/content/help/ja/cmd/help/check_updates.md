@@ -21,7 +21,8 @@ Emurasoft サーバーに接続して利用可能な新バージョンをチェ�
 ## プラグイン コマンド ID
 
 ```
-EEID_CHECK_UPDATES (4481)```
+EEID_CHECK_UPDATES (4481)
+```
 
 ## マクロ
 

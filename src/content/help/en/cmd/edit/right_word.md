@@ -22,7 +22,8 @@ the next word in the current line.
 ## Plug-in Command ID
 
 ```
-EEID_RIGHT_WORD (4158)```
+EEID_RIGHT_WORD (4158)
+```
 
 ## Macros
 

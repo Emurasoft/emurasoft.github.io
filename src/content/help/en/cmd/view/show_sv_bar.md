@@ -19,7 +19,8 @@ Shows or hides the CSV toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_SHOW_SV_BAR (3890)```
+EEID_SHOW_SV_BAR (3890)
+```
 
 ## Macros
 

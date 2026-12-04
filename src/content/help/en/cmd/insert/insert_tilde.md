@@ -19,7 +19,8 @@ After selecting this command, insert a character with a tilde (ã, ñ, õ, ẽ, 
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_TILDE (4306)```
+EEID_INSERT_TILDE (4306)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_UNHIDE_COLUMN (4088)```
+EEID_UNHIDE_COLUMN (4088)
+```
 
 ## マクロ
 

@@ -2,8 +2,6 @@
 
 從剪貼簿上用指定的格式檢索數據。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Converts tabs to spaces in the selection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

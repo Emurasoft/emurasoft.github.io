@@ -2,8 +2,6 @@
 
 Determines whether to highlight the searched strings.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

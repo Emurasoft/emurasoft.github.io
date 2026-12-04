@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_DELETE_RIGHT_WORD (4275)```
+EEID_DELETE_RIGHT_WORD (4275)
+```
 
 ## マクロ
 

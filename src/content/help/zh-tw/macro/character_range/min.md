@@ -2,8 +2,6 @@
 
 指定對象的最小字元。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

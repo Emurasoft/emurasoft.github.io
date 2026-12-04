@@ -20,7 +20,8 @@ Wraps lines according to window size in the Output Bar.
 ## Plug-in Command ID
 
 ```
-EEID_TOGGLE_OUTPUT_WRAP (3949)```
+EEID_TOGGLE_OUTPUT_WRAP (3949)
+```
 
 ## Macros
 

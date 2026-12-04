@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_VIEW_STATUS_BAR (4212)```
+EEID_VIEW_STATUS_BAR (4212)
+```
 
 ## 매크로
 

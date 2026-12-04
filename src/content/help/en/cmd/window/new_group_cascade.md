@@ -20,7 +20,8 @@ Detaches the current document from combined windows as a new group, and arrange 
 ## Plug-in Command ID
 
 ```
-EEID_NEW_GROUP_CASCADE (4393)```
+EEID_NEW_GROUP_CASCADE (4393)
+```
 
 ## Macros
 

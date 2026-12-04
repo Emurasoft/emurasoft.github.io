@@ -19,7 +19,8 @@ Uses alphabetical characters for the column header. This command is equivalent t
 ## Plug-in Command ID
 
 ```
-EEID_HEADER_ALPHA (3987)```
+EEID_HEADER_ALPHA (3987)
+```
 
 ## Macros
 

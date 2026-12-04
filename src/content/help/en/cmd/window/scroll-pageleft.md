@@ -19,7 +19,8 @@ Scrolls the document left by one page.
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_PAGE_LEFT (3868)```
+EEID_SCROLL_PAGE_LEFT (3868)
+```
 
 ## Macros
 

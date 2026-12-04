@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_SPLIT_VERT_TOGGLE (4386)```
+EEID_WINDOW_SPLIT_VERT_TOGGLE (4386)
+```
 
 ## 매크로
 

@@ -2,8 +2,6 @@
 
 Selects a line at the cursor.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

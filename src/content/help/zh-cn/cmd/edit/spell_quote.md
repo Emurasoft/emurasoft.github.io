@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SPELL_QUOTE (4513)```
+EEID_SPELL_QUOTE (4513)
+```
 
 ## 宏
 

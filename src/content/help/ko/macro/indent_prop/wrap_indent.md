@@ -2,8 +2,6 @@
 
 [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index) 의 **줄 바꿔서 들여쓰기** 체크 박스에 해당합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 \[カスタマイズ\] ダイアログ ボックスの [\[CSV\] ページ](../../dlg/customize/csv/index) の \[検出最小区切り文字数\] テキスト ボックス に相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

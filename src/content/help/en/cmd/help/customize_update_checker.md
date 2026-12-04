@@ -22,7 +22,8 @@ The Update Checker for EmEditor (MSI) is retired after March 31, 2027 (UTC). Aft
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_UPDATE_CHECKER (4482)```
+EEID_CUSTOMIZE_UPDATE_CHECKER (4482)
+```
 
 ## Macros
 

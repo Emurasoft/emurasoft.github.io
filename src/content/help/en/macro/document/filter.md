@@ -2,8 +2,6 @@
 
 Filters the document with the specified string and settings.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

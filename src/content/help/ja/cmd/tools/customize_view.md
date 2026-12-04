@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_VIEW (9051)```
+EEID_CUSTOMIZE_VIEW (9051)
+```
 
 ## マクロ
 

@@ -2,8 +2,6 @@
 
 重複行を削除またはブックマークします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

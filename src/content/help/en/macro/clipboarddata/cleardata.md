@@ -2,8 +2,6 @@
 
 Removes one or more data formats from the Clipboard.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

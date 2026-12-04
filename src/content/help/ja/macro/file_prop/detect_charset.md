@@ -4,8 +4,6 @@
 \[HTML/XMLのCharsetを検出\]
 チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

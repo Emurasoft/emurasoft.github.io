@@ -2,8 +2,6 @@
 
 지원되는 플러그 인에 문자열을 전달합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

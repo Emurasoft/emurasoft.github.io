@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_TOGGLE_IME (4198)```
+EEID_TOGGLE_IME (4198)
+```
 
 ## 巨集
 

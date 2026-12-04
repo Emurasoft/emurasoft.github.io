@@ -2,8 +2,6 @@
 
 Scrolls the window to the specified position.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

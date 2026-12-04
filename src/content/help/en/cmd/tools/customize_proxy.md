@@ -20,7 +20,8 @@ where you can define common application settings.
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_PROXY (9076)```
+EEID_CUSTOMIZE_PROXY (9076)
+```
 
 ## Macros
 

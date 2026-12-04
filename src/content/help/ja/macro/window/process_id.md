@@ -2,8 +2,6 @@
 
 プロセス ID を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

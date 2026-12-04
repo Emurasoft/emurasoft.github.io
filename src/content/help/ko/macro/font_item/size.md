@@ -2,8 +2,6 @@
 
 글꼴의 크기를 포인트로 지정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

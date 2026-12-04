@@ -20,7 +20,8 @@ I，O，U 或 Y。
 ## 插件命令ID
 
 ```
-EEID_INSERT_DIAERESIS (4307)```
+EEID_INSERT_DIAERESIS (4307)
+```
 
 ## 宏
 

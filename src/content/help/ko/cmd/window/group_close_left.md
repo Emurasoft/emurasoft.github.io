@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_GROUP_CLOSE_LEFT (4389)```
+EEID_GROUP_CLOSE_LEFT (4389)
+```
 
 ## 매크로
 

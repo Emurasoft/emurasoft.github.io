@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_IGNORE_EMBEDDED_SPACE (4500)```
+EEID_IGNORE_EMBEDDED_SPACE (4500)
+```
 
 ## 매크로
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_NUMBERING (4558)```
+EEID_NUMBERING (4558)
+```
 
 ## 宏
 

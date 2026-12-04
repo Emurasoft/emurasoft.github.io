@@ -20,7 +20,8 @@ None
 ## Plug-in Command ID
 
 ```
-EEID_DECODE_BASE64 (3939)```
+EEID_DECODE_BASE64 (3939)
+```
 
 ## Macros
 

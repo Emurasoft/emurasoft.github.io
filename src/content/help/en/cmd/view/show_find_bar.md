@@ -20,7 +20,8 @@ Shows or hides the Find toolbar. The Find toolbar allows you to find or replace 
 ## Plug-in Command ID
 
 ```
-EEID_SHOW_FIND_BAR (4559)```
+EEID_SHOW_FIND_BAR (4559)
+```
 
 ## Macros
 

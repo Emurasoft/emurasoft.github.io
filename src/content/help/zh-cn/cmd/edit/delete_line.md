@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_DELETE_LINE (4190)```
+EEID_DELETE_LINE (4190)
+```
 
 ## 宏
 

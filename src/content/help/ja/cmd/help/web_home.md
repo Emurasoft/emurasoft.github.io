@@ -19,7 +19,8 @@ EmEditor ホームページを表示します。
 ## プラグイン コマンド ID
 
 ```
-EEID_WEB_HOME (4249)```
+EEID_WEB_HOME (4249)
+```
 
 ## マクロ
 

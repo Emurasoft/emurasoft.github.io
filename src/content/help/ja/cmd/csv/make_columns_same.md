@@ -19,7 +19,8 @@ CSV文書の列数をそろえます。
 ## プラグイン コマンド ID
 
 ```
-EEID_MAKE_COLUMNS_SAME (3993)```
+EEID_MAKE_COLUMNS_SAME (3993)
+```
 
 ## マクロ
 

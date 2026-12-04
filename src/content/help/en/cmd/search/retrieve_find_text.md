@@ -23,7 +23,8 @@ will display the word specified by this command as default.
 ## Plug-in Command ID
 
 ```
-EEID_RETRIEVE_FIND_TEXT (4325)```
+EEID_RETRIEVE_FIND_TEXT (4325)
+```
 
 ## Macros
 

@@ -21,7 +21,8 @@ Clears the contents of the Output Bar.
 ## Plug-in Command ID
 
 ```
-EEID_OUTPUT_CLEAR (4452)```
+EEID_OUTPUT_CLEAR (4452)
+```
 
 ## Macros
 

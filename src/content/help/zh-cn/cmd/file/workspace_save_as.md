@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_WORKSPACE_SAVE_AS (3925)```
+EEID_WORKSPACE_SAVE_AS (3925)
+```
 
 ## 宏
 

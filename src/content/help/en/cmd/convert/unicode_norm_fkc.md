@@ -20,7 +20,8 @@ None
 ## Plug-in Command ID
 
 ```
-EEID_UNICODE_NORM_FKC (4055)```
+EEID_UNICODE_NORM_FKC (4055)
+```
 
 ## Macros
 

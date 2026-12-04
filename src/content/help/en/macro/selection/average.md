@@ -2,8 +2,6 @@
 
 Retrieves the average of the numbers contained in the selection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -22,7 +22,8 @@ This command does not delete white space before a word.
 ## Plug-in Command ID
 
 ```
-EEID_DELETE_LEFT_WORD (4280)```
+EEID_DELETE_LEFT_WORD (4280)
+```
 
 ## Macros
 

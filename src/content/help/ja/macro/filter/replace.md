@@ -2,8 +2,6 @@
 
 置換後の文字列を指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

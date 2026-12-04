@@ -2,8 +2,6 @@
 
 指定したインデックスの [FontItem オブジェクト](../font_item/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_HELP_LOCAL (3933)```
+EEID_HELP_LOCAL (3933)
+```
 
 ## 宏
 

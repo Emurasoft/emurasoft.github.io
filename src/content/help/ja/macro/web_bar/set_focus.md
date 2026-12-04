@@ -2,8 +2,6 @@
 
 Webブラウザーにキーボード フォーカスを設定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

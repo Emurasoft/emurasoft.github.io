@@ -20,7 +20,8 @@ Extracts frequently used strings into a new document. This command displays the 
 ## Plug-in Command ID
 
 ```
-EEID_EXTRACT_FREQUENT (4041)```
+EEID_EXTRACT_FREQUENT (4041)
+```
 
 ## Macros
 

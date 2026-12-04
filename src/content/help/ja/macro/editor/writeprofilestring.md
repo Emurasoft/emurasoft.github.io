@@ -2,8 +2,6 @@
 
 EmEditor の設定に応じて、レジストリまたは INI ファイルに、文字列値を設定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

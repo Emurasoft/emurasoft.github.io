@@ -20,7 +20,8 @@ Moves the cursor to the end of the current line.
 ## Plug-in Command ID
 
 ```
-EEID_END (4166)```
+EEID_END (4166)
+```
 
 ## Macros
 

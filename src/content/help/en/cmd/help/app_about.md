@@ -21,7 +21,8 @@ where you can confirm the version information about EmEditor.
 ## Plug-in Command ID
 
 ```
-EEID_APP_ABOUT (4250)```
+EEID_APP_ABOUT (4250)
+```
 
 ## Macros
 

@@ -2,8 +2,6 @@
 
 하위 창을 나타내는 [**Windows** 컬렉션](../windows/index) 을 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

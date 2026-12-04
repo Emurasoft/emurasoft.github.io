@@ -2,8 +2,6 @@
 
 Collapses the selection to the active point.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

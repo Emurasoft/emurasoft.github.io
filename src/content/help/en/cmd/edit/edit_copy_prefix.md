@@ -21,7 +21,8 @@ and running the [**Paste** command](edit_paste).
 ## Plug-in Command ID
 
 ```
-EEID_EDIT_COPY_PREFIX (4130)```
+EEID_EDIT_COPY_PREFIX (4130)
+```
 
 ## Macros
 

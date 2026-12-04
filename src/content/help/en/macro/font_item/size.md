@@ -2,8 +2,6 @@
 
 Specifies the font size in points.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

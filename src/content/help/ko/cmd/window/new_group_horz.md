@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_NEW_GROUP_HORZ (4394)```
+EEID_NEW_GROUP_HORZ (4394)
+```
 
 ## 매크로
 

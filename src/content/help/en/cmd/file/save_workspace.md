@@ -23,7 +23,8 @@ restore the positions and settings saved by this command.
 ## Plug-in Command ID
 
 ```
-EEID_SAVE_WORKSPACE (4330)```
+EEID_SAVE_WORKSPACE (4330)
+```
 
 ## Macros
 

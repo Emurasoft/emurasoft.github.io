@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SORT_ASCENDING (4402)```
+EEID_SORT_ASCENDING (4402)
+```
 
 ## マクロ
 

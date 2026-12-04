@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CONFIG_ASSOCIATE (3847)```
+EEID_CONFIG_ASSOCIATE (3847)
+```
 
 ## マクロ
 

@@ -2,8 +2,6 @@
 
 附加一個字串到輸出列上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

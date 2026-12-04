@@ -2,8 +2,6 @@
 
 关闭文档。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

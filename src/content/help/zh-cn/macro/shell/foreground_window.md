@@ -2,8 +2,6 @@
 
 检索当前置前窗口。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

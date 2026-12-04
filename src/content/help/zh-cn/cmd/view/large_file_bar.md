@@ -22,7 +22,8 @@
 ## 插件命令ID
 
 ```
-EEID_LARGE_FILE_BAR (4449)```
+EEID_LARGE_FILE_BAR (4449)
+```
 
 ## 宏
 

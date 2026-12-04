@@ -2,8 +2,6 @@
 
 检索 [**Regex** 对象](../regex/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@ Inserts an inverted question mark (¿) at the cursor.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_INVERTED_QUESTION (4312)```
+EEID_INSERT_INVERTED_QUESTION (4312)
+```
 
 ## Macros
 

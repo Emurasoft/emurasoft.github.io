@@ -19,7 +19,8 @@ EmEditor開発チームにフィードバックを送信します。
 ## プラグイン コマンド ID
 
 ```
-EEID_SEND_FEEDBACK (4058)```
+EEID_SEND_FEEDBACK (4058)
+```
 
 ## マクロ
 

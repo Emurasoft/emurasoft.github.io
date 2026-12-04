@@ -19,7 +19,8 @@ Toggles the Use Number Range button on the Find toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_NUMBER_RANGE (4014)```
+EEID_FINDBAR_NUMBER_RANGE (4014)
+```
 
 ## Macros
 

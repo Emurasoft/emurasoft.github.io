@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[スクロールでカーソルも移動\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

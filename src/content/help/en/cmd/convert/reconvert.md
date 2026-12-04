@@ -20,7 +20,8 @@ capable of re-conversion, typically found in Japanese IME.
 ## Plug-in Command ID
 
 ```
-EEID_RECONVERT (4199)```
+EEID_RECONVERT (4199)
+```
 
 ## Macros
 

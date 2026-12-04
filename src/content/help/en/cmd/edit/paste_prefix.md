@@ -24,7 +24,8 @@ This command uses the [**system default encoding**](../../glossary/systemdefault
 ## Plug-in Command ID
 
 ```
-EEID_PASTE_PREFIX (4132)```
+EEID_PASTE_PREFIX (4132)
+```
 
 ## Macros
 

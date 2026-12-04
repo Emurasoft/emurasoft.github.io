@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_SCROLL_RIGHT (4475)```
+EEID_WINDOW_SCROLL_RIGHT (4475)
+```
 
 ## 매크로
 

@@ -2,8 +2,6 @@
 
 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **標準行邊距** 文字方塊相對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

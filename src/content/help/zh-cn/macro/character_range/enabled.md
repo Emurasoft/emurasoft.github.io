@@ -2,8 +2,6 @@
 
 指定是否启用对象的标志。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

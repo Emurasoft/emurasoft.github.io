@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_ADD_NEXT_OCCURRENCE (4604)```
+EEID_ADD_NEXT_OCCURRENCE (4604)
+```
 
 ## 宏
 

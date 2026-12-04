@@ -20,7 +20,8 @@ Removes embedded newlines in CSV documents.
 ## Plug-in Command ID
 
 ```
-EEID_REMOVE_EMBEDDED_NL (3922)```
+EEID_REMOVE_EMBEDDED_NL (3922)
+```
 
 ## Macros
 

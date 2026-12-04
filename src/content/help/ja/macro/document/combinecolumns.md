@@ -2,8 +2,6 @@
 
 CSV モードで指定された列を結合します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

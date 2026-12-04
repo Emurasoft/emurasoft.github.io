@@ -2,8 +2,6 @@
 
 Imports a TSV file to the collection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

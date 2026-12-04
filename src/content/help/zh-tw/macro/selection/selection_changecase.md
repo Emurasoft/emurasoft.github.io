@@ -2,8 +2,6 @@
 
 變更所選取的文字的大小寫。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Retrieves an environment variable.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

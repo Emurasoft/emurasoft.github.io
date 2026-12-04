@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_TABIFY (4356)```
+EEID_TABIFY (4356)
+```
 
 ## 宏
 

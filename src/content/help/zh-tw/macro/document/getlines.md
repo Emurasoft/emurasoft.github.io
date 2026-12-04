@@ -2,8 +2,6 @@
 
 檢索文檔中的行數。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

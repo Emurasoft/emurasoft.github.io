@@ -2,8 +2,6 @@
 
 比較兩個文檔。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

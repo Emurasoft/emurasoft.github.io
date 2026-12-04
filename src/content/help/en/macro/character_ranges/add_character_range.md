@@ -2,8 +2,6 @@
 
 Adds a character range.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

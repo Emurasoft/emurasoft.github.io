@@ -2,8 +2,6 @@
 
 选择光标处的整个单词。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

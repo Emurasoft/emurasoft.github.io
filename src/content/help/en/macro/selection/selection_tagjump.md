@@ -2,8 +2,6 @@
 
 Jumps to a tag at the cursor.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

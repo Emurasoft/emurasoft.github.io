@@ -2,8 +2,6 @@
 
 EmEditor のコマンドを整数の ID で指定して実行します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

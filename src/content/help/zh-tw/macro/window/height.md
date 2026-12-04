@@ -2,8 +2,6 @@
 
 返回或設置視窗高度。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

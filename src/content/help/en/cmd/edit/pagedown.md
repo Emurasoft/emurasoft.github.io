@@ -22,7 +22,8 @@ page if the **Scroll Half Page** check box is checked on the
 ## Plug-in Command ID
 
 ```
-EEID_PAGEDOWN (4163)```
+EEID_PAGEDOWN (4163)
+```
 
 ## Macros
 

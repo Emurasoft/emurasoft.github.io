@@ -2,8 +2,6 @@
 
 檢索注冊名。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

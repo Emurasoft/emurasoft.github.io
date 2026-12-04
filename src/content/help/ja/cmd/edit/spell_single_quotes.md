@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SPELL_SINGLE_QUOTES (4514)```
+EEID_SPELL_SINGLE_QUOTES (4514)
+```
 
 ## マクロ
 

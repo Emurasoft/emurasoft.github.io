@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SORT_RANDOM (4003)```
+EEID_SORT_RANDOM (4003)
+```
 
 ## 巨集
 

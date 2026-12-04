@@ -19,7 +19,8 @@ Checks spelling in quoted lines. Misspelled words will be underlined in red.
 ## Plug-in Command ID
 
 ```
-EEID_SPELL_QUOTE (4513)```
+EEID_SPELL_QUOTE (4513)
+```
 
 ## Macros
 

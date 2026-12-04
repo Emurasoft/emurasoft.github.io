@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SAVE_AS_CR (4106)```
+EEID_SAVE_AS_CR (4106)
+```
 
 ## 宏
 

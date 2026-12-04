@@ -2,8 +2,6 @@
 
 执行一个指定的插件。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

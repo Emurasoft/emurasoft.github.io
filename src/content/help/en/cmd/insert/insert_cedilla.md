@@ -19,7 +19,8 @@ After selecting this command, Insert a cedilla (ç or Ç) at the cursor by typin
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_CEDILLA (4310)```
+EEID_INSERT_CEDILLA (4310)
+```
 
 ## Macros
 

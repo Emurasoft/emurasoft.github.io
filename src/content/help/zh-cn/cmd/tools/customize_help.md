@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_HELP (9070)```
+EEID_CUSTOMIZE_HELP (9070)
+```
 
 ## 宏
 

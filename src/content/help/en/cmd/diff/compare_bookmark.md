@@ -19,7 +19,8 @@ Bookmark all changed lines in comparison mode.
 ## Plug-in Command ID
 
 ```
-EEID_COMPARE_BOOKMARK (4593)```
+EEID_COMPARE_BOOKMARK (4593)
+```
 
 ## Macros
 

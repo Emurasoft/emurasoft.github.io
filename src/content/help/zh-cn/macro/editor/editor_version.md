@@ -2,8 +2,6 @@
 
 检索 表示当前 EmEditor 版本的字符串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

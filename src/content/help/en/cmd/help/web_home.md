@@ -19,7 +19,8 @@ Opens the EmEditor web site in your default internet browser.
 ## Plug-in Command ID
 
 ```
-EEID_WEB_HOME (4249)```
+EEID_WEB_HOME (4249)
+```
 
 ## Macros
 

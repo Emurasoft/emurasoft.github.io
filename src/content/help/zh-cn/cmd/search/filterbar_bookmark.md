@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_FILTERBAR_BOOKMARK (3927)```
+EEID_FILTERBAR_BOOKMARK (3927)
+```
 
 ## 宏
 

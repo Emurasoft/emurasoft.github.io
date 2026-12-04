@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CANCEL_TOP_SEL (4030)```
+EEID_CANCEL_TOP_SEL (4030)
+```
 
 ## マクロ
 

@@ -2,8 +2,6 @@
 
 检索 EmEditor 可执行文件 (emeditor.exe) 的完整规格，包括路径。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

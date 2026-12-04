@@ -2,8 +2,6 @@
 
 Deletes one or more specified files.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@ Shows or hides the Web Browser.
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_WEB (23243)```
+EEID_VIEW_WEB (23243)
+```
 
 ## Macros
 

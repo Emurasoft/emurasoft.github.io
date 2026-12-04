@@ -21,7 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_CR_LF (4274)```
+EEID_INSERT_CR_LF (4274)
+```
 
 ## マクロ
 

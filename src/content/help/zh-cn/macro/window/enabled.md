@@ -2,8 +2,6 @@
 
 返回是否窗口启用了鼠标和键盘输入。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

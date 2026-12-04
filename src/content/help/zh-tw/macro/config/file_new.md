@@ -2,8 +2,6 @@
 
 檢索 [FileNewProp 對象](../file_new_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

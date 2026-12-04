@@ -20,7 +20,8 @@ This command restores the tabbed window to the previously saved position.
 ## Plug-in Command ID
 
 ```
-EEID_RESTORE_COMBINED_POS (4543)```
+EEID_RESTORE_COMBINED_POS (4543)
+```
 
 ## Macros
 

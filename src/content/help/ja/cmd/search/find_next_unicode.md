@@ -22,7 +22,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FIND_NEXT_UNICODE (4375)```
+EEID_FIND_NEXT_UNICODE (4375)
+```
 
 ## マクロ
 

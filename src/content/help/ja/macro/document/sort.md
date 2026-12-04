@@ -2,8 +2,6 @@
 
 文書を並べ替えます。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

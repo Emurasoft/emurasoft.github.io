@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_MOVE_COLUMN_LEFT (3995)```
+EEID_MOVE_COLUMN_LEFT (3995)
+```
 
 ## 宏
 

@@ -2,8 +2,6 @@
 
 表示活動點是否與錨點相同。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

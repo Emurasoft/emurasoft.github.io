@@ -2,8 +2,6 @@
 
 把鍵盤焦點設置到輸出列上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SYNC_HORZ_SCROLL_SPLIT (4523)```
+EEID_SYNC_HORZ_SCROLL_SPLIT (4523)
+```
 
 ## 매크로
 

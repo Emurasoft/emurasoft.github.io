@@ -19,7 +19,8 @@ Clears all bookmarks in this group.
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_GROUP_CLEAR (4594)```
+EEID_BOOKMARK_GROUP_CLEAR (4594)
+```
 
 ## Macros
 

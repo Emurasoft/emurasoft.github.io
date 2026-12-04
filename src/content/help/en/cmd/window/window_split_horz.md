@@ -22,7 +22,8 @@ position (you can change the orientation later as necessary).
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_SPLIT_HORZ (4299)```
+EEID_WINDOW_SPLIT_HORZ (4299)
+```
 
 ## Macros
 

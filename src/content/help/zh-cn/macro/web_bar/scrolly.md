@@ -2,8 +2,6 @@
 
 返回滚动条的垂直位置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

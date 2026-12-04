@@ -19,7 +19,8 @@ Extends the selection to the right edge of the current data region.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_RIGHT_EDGE (4021)```
+EEID_SHIFT_RIGHT_EDGE (4021)
+```
 
 ## Macros
 

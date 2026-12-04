@@ -7,8 +7,6 @@
 Window 개체의 **[document 속성](../window/window_document)** 입니다.
 웹 브라우서 스크립에 익숙한 사용자들에게는 다음과 같은 코드가 더 친근할 것입니다:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

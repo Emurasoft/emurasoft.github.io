@@ -20,7 +20,8 @@ CR+LF로 저장합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_SAVE_AS_CRLF (4105)```
+EEID_SAVE_AS_CRLF (4105)
+```
 
 ## 매크로
 

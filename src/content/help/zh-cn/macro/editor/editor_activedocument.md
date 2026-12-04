@@ -2,8 +2,6 @@
 
 为当前文档，检索 [Document 对象](../document/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

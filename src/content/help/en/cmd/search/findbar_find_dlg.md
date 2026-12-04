@@ -19,7 +19,8 @@ Toggles the << Find button on the Find toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_FIND_DLG (4070)```
+EEID_FINDBAR_FIND_DLG (4070)
+```
 
 ## Macros
 

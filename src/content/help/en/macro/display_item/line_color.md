@@ -2,8 +2,6 @@
 
 Specifies the underline color of the object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

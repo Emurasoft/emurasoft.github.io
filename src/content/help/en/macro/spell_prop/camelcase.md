@@ -2,8 +2,6 @@
 
 Corresponds to the **Support Camel Case** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@ Copies all bookmarked lines in the current document and pastes them to the Clipb
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_COPY (3853)```
+EEID_BOOKMARK_COPY (3853)
+```
 
 ## Macros
 

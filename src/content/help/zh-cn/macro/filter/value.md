@@ -2,8 +2,6 @@
 
 指定要搜索的字符串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 커서 위치에 단어 전체를 선택합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

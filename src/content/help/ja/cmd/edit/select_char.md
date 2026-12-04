@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SELECT_CHAR (4153)```
+EEID_SELECT_CHAR (4153)
+```
 
 ## マクロ
 

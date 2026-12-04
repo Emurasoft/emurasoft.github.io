@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_WINDOW (9043)```
+EEID_CUSTOMIZE_WINDOW (9043)
+```
 
 ## マクロ
 

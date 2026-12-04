@@ -2,8 +2,6 @@
 
 コマンド ID を指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

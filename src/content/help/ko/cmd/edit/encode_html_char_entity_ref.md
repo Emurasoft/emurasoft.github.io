@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_ENCODE_HTML_CHAR_ENTITY_REF (4563)```
+EEID_ENCODE_HTML_CHAR_ENTITY_REF (4563)
+```
 
 ## 매크로
 

@@ -2,8 +2,6 @@
 
 Combines vertical adjacent duplicate cells of the CSV document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

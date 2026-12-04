@@ -20,7 +20,8 @@ Moves the cursor to the end of the document.
 ## Plug-in Command ID
 
 ```
-EEID_BOTTOM (4169)```
+EEID_BOTTOM (4169)
+```
 
 ## Macros
 

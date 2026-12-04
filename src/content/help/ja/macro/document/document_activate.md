@@ -2,8 +2,6 @@
 
 文書をアクティブにします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

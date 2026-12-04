@@ -2,8 +2,6 @@
 
 クリップボードからデータを取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

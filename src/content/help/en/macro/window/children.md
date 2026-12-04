@@ -2,8 +2,6 @@
 
 Returns the [**Windows** collection](../windows/index) that represents child windows.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

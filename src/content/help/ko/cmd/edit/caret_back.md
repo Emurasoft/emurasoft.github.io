@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CARET_BACK (4597)```
+EEID_CARET_BACK (4597)
+```
 
 ## 매크로
 

@@ -20,7 +20,8 @@ Switches to the custom bar on bottom if available.
 ## Plug-in Command ID
 
 ```
-EEID_FOCUS_BOTTOM_BAR (4428)```
+EEID_FOCUS_BOTTOM_BAR (4428)
+```
 
 ## Macros
 

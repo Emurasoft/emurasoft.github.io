@@ -2,8 +2,6 @@
 
 문서 내 문자열을 대체합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

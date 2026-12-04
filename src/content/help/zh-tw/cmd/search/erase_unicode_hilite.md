@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_ERASE_UNICODE_HILITE (4377)```
+EEID_ERASE_UNICODE_HILITE (4377)
+```
 
 ## 巨集
 

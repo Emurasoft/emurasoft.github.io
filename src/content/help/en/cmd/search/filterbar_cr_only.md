@@ -19,7 +19,8 @@ Toggles the CR Only command on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_CR_ONLY (4007)```
+EEID_FILTERBAR_CR_ONLY (4007)
+```
 
 ## Macros
 

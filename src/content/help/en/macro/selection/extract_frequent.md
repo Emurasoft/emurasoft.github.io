@@ -2,8 +2,6 @@
 
 Extracts frequently used strings into a new document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

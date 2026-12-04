@@ -20,7 +20,8 @@ Toggles the Incremental Search button on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_INCREMENTAL (3906)```
+EEID_FILTERBAR_INCREMENTAL (3906)
+```
 
 ## Macros
 

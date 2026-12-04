@@ -3,8 +3,6 @@
 Retrieves the full specification of the EmEditor executable file (emeditor.exe),
 including the path.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

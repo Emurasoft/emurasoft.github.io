@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_HELP_REGIST (4248)```
+EEID_HELP_REGIST (4248)
+```
 
 ## 매크로
 

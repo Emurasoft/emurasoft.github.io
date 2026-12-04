@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PROPERTY_CHAR_CHECK (8981)```
+EEID_PROPERTY_CHAR_CHECK (8981)
+```
 
 ## マクロ
 

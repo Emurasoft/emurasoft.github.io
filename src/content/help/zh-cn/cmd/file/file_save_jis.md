@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_FILE_SAVE_JIS (4103)```
+EEID_FILE_SAVE_JIS (4103)
+```
 
 ## 宏
 

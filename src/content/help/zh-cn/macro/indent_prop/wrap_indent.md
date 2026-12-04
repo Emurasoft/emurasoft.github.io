@@ -2,8 +2,6 @@
 
 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **换行缩进** 复选框相对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 検索色のリストの [DisplayList コレクション](../display_list/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

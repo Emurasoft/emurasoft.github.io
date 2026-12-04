@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SHOW_CELL_BAR (3967)```
+EEID_SHOW_CELL_BAR (3967)
+```
 
 ## 巨集
 

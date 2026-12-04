@@ -19,7 +19,8 @@ Sets lines above and columns left of the current cell non-scrollable.
 ## Plug-in Command ID
 
 ```
-EEID_HEADING_SET (3881)```
+EEID_HEADING_SET (3881)
+```
 
 ## Macros
 

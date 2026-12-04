@@ -2,8 +2,6 @@
 
 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **要检测的最少分隔符数** 文本框对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

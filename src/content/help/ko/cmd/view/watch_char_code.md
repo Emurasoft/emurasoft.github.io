@@ -22,7 +22,8 @@ xxxx가 숫자 결합을 나타내는 U+xxxx 형식은 16 진수 유니코드 �
 ## 플러그인 명령 ID
 
 ```
-EEID_WATCH_CHAR_CODE (4213)```
+EEID_WATCH_CHAR_CODE (4213)
+```
 
 ## 매크로
 

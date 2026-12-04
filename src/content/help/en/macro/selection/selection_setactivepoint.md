@@ -2,8 +2,6 @@
 
 Sets the cursor position.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

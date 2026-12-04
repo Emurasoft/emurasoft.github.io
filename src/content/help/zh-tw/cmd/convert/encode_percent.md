@@ -20,7 +20,8 @@ None
 ## 外掛程式命令ID
 
 ```
-EEID_ENCODE_PERCENT (3855)```
+EEID_ENCODE_PERCENT (3855)
+```
 
 ## 巨集
 

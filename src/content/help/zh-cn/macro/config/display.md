@@ -3,8 +3,6 @@
 检索
 [DisplayProp 对象](../display_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

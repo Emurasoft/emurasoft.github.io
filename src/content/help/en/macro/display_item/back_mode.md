@@ -2,8 +2,6 @@
 
 Specifies the background color mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

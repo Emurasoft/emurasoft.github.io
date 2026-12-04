@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CAPITALIZE (4381)```
+EEID_CAPITALIZE (4381)
+```
 
 ## マクロ
 

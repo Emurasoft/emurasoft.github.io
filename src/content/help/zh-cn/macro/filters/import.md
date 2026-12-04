@@ -2,8 +2,6 @@
 
 把 TSV 文件导入到集合中。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

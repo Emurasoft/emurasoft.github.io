@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_RIGHT_WORD (4158)```
+EEID_RIGHT_WORD (4158)
+```
 
 ## 宏
 

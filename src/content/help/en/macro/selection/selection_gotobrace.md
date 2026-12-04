@@ -2,8 +2,6 @@
 
 Moves the cursor to the corresponding bracket / brace.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

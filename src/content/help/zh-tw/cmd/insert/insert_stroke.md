@@ -20,7 +20,8 @@ O，或一個美分標記 (¢) 通過輸入 c。
 ## 外掛程式命令ID
 
 ```
-EEID_INSERT_STROKE (4311)```
+EEID_INSERT_STROKE (4311)
+```
 
 ## 巨集
 

@@ -2,8 +2,6 @@
 
 Selects the entire document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 保存文档。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

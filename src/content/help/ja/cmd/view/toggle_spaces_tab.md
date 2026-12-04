@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_TOGGLE_SPACES_TAB  (4541)```
+EEID_TOGGLE_SPACES_TAB  (4541)
+```
 
 ## マクロ
 

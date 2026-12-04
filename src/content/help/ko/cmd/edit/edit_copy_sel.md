@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_EDIT_COPY_SEL (4445)```
+EEID_EDIT_COPY_SEL (4445)
+```
 
 ## 매크로
 

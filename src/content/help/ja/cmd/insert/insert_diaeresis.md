@@ -20,7 +20,8 @@ a, e, i, o, u, y, A, E, I, O, U, Y を続けてウムラウト付文字を挿入
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_DIAERESIS (4307)```
+EEID_INSERT_DIAERESIS (4307)
+```
 
 ## マクロ
 

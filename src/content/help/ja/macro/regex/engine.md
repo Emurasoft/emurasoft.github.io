@@ -11,8 +11,6 @@
 | eeExFindRegexOnigmo | 正規表現エンジンとして Onigmo を使用し、Ruby 構文を使用します。 |
 | eeExFindRegexOnigmoPerl | 正規表現エンジンとして Onigmo を使用し、Perl 構文を使用します。 |
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

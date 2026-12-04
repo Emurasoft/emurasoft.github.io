@@ -2,8 +2,6 @@
 
 Loads common settings and refreshes the EmEditor window.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

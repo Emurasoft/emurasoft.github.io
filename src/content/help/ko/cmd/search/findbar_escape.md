@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FINDBAR_ESCAPE (4575)```
+EEID_FINDBAR_ESCAPE (4575)
+```
 
 ## 매크로
 

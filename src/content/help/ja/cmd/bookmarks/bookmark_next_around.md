@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_BOOKMARK_NEXT_AROUND (3999)```
+EEID_BOOKMARK_NEXT_AROUND (3999)
+```
 
 ## マクロ
 

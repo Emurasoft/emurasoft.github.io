@@ -2,8 +2,6 @@
 
 [**Config** 개체](../config/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_CASCADE (4241)```
+EEID_WINDOW_CASCADE (4241)
+```
 
 ## マクロ
 

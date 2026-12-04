@@ -2,8 +2,6 @@
 
 [AutoSaveProp 개체](../auto_save_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -20,7 +20,8 @@ Moves the cursor back to the position where the most recent editing occurred in 
 ## Plug-in Command ID
 
 ```
-EEID_MOVE_LAST_EDIT (4345)```
+EEID_MOVE_LAST_EDIT (4345)
+```
 
 ## Macros
 

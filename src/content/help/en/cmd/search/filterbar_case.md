@@ -20,7 +20,8 @@ Toggles the Match Case button on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_CASE (3907)```
+EEID_FILTERBAR_CASE (3907)
+```
 
 ## Macros
 

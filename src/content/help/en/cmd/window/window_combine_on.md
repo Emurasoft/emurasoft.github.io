@@ -21,7 +21,8 @@ icon will be displayed on the Windows Task Bar.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_COMBINE_ON (4407)```
+EEID_WINDOW_COMBINE_ON (4407)
+```
 
 ## Macros
 

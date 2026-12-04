@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SHIFT_LEFT (4173)```
+EEID_SHIFT_LEFT (4173)
+```
 
 ## 巨集
 

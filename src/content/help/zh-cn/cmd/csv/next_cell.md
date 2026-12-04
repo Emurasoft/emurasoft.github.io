@@ -19,7 +19,8 @@ CSV、TSV或DSV模式下跳转至下一单元格。
 ## 插件命令ID
 
 ```
-EEID_NEXT_CELL (4490)```
+EEID_NEXT_CELL (4490)
+```
 
 ## 宏
 

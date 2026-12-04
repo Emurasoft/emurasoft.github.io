@@ -2,8 +2,6 @@
 
 Saves the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

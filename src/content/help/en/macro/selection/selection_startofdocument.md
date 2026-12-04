@@ -2,8 +2,6 @@
 
 Moves the cursor to the start of the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

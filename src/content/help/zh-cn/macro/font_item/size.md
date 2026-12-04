@@ -2,8 +2,6 @@
 
 用点数(pt)指定字体大小。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

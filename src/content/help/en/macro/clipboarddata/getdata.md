@@ -2,8 +2,6 @@
 
 Retrieves the data in the specified format from the Clipboard.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_WORKSPACE (9059)```
+EEID_CUSTOMIZE_WORKSPACE (9059)
+```
 
 ## 宏
 

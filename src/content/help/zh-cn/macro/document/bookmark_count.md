@@ -2,8 +2,6 @@
 
 检索文档中的书签数。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

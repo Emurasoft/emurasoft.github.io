@@ -2,8 +2,6 @@
 
 Inserts an item.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

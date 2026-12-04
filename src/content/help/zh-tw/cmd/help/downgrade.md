@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_HELP_DOWNGRADE (3844)```
+EEID_HELP_DOWNGRADE (3844)
+```
 
 ## 巨集
 

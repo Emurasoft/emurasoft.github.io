@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_ACTIVE_PANE (4409)```
+EEID_ACTIVE_PANE (4409)
+```
 
 ## 매크로
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SPELL_ALL (4522)```
+EEID_SPELL_ALL (4522)
+```
 
 ## 巨集
 

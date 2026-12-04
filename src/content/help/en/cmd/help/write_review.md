@@ -20,7 +20,8 @@ Writes a review about EmEditor.
 ## Plug-in Command ID
 
 ```
-EEID_WRITE_REVIEW (4059)```
+EEID_WRITE_REVIEW (4059)
+```
 
 ## Macros
 

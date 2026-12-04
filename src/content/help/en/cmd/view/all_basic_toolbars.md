@@ -20,7 +20,8 @@ Shows or hides all basic toolbars.
 ## Plug-in Command ID
 
 ```
-EEID_ALL_BASIC_TOOLBARS (4068)```
+EEID_ALL_BASIC_TOOLBARS (4068)
+```
 
 ## Macros
 

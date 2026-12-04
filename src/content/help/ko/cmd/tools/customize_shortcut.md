@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_SHORTCUT (9048)```
+EEID_CUSTOMIZE_SHORTCUT (9048)
+```
 
 ## 매크로
 

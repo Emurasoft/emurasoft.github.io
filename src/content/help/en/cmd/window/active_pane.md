@@ -21,7 +21,8 @@ Switches to the active pane when a custom bar is displayed.
 ## Plug-in Command ID
 
 ```
-EEID_ACTIVE_PANE (4409)```
+EEID_ACTIVE_PANE (4409)
+```
 
 ## Macros
 

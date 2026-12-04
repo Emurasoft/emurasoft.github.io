@@ -2,8 +2,6 @@
 
 Retrieves the [Documents Collection](../documents/index) for the currently opened documents.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -20,7 +20,8 @@ of the **Customize** dialog box defines how full-width characters are counted.
 ## Plug-in Command ID
 
 ```
-EEID_SORT_LENGTH_A (3917)```
+EEID_SORT_LENGTH_A (3917)
+```
 
 ## Macros
 

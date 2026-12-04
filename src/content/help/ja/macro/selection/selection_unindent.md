@@ -2,8 +2,6 @@
 
 選択範囲の逆インデントを行います。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

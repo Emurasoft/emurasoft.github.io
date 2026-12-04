@@ -2,8 +2,6 @@
 
 为当前配置对象检索名称。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

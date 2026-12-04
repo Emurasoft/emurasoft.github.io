@@ -2,8 +2,6 @@
 
 Terminates the macro execution.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

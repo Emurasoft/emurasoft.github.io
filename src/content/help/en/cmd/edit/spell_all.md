@@ -19,7 +19,8 @@ Checks spelling in the entire document. Misspelled words will be underlined in r
 ## Plug-in Command ID
 
 ```
-EEID_SPELL_ALL (4522)```
+EEID_SPELL_ALL (4522)
+```
 
 ## Macros
 

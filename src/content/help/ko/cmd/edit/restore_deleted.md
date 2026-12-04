@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_RESTORE_DELETED (4419)```
+EEID_RESTORE_DELETED (4419)
+```
 
 ## 매크로
 

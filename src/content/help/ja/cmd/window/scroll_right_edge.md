@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SCROLL_RIGHT_EDGE (3871)```
+EEID_SCROLL_RIGHT_EDGE (3871)
+```
 
 ## マクロ
 

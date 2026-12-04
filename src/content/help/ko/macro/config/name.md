@@ -2,8 +2,6 @@
 
 현재 구성 개체의 이름을 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

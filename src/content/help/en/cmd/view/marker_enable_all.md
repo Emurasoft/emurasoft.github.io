@@ -20,7 +20,8 @@ Enables all markers.
 ## Plug-in Command ID
 
 ```
-EEID_MARKER_ENABLE_ALL (4585)```
+EEID_MARKER_ENABLE_ALL (4585)
+```
 
 ## Macros
 

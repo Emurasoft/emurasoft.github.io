@@ -19,7 +19,8 @@ Moves, copies, deletes, or sorts columns of the CSV document. The [**Manage Colu
 ## Plug-in Command ID
 
 ```
-EEID_MANAGE_COLUMNS (23239)```
+EEID_MANAGE_COLUMNS (23239)
+```
 
 ## Macros
 

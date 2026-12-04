@@ -2,8 +2,6 @@
 
 返回 [**clipboardData** 对象](../clipboarddata/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

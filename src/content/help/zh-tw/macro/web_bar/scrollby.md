@@ -2,8 +2,6 @@
 
 依指定的相對距離捲動視窗。
 
-##
-
 ### \[JavaScript\]
 
 ```javascript

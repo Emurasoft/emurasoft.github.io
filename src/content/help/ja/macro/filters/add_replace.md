@@ -2,8 +2,6 @@
 
 置換するアイテムを追加します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

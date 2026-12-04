@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_MINIMIZE_ALL (4244)```
+EEID_WINDOW_MINIMIZE_ALL (4244)
+```
 
 ## 매크로
 

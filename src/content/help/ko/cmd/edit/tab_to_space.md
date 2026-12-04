@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_TAB_TO_SPACE (4253)```
+EEID_TAB_TO_SPACE (4253)
+```
 
 ## 매크로
 

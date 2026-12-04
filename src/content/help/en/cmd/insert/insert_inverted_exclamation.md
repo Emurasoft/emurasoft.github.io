@@ -19,7 +19,8 @@ Inserts an inverted exclamation mark (¡) at the cursor.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_INVERTED_EXCLAMATION (4313)```
+EEID_INSERT_INVERTED_EXCLAMATION (4313)
+```
 
 ## Macros
 

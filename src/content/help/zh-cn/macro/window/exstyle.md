@@ -2,8 +2,6 @@
 
 返回指定窗口的扩展样式。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

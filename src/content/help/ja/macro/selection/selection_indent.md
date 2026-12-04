@@ -2,8 +2,6 @@
 
 選択範囲をインデントします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

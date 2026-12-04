@@ -18,7 +18,8 @@ Toggles the Use Number Range button on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_NUMBER_RANGE (4013)```
+EEID_FILTERBAR_NUMBER_RANGE (4013)
+```
 
 ## Macros
 

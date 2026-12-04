@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_SORT (9053)```
+EEID_CUSTOMIZE_SORT (9053)
+```
 
 ## 宏
 

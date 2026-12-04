@@ -2,8 +2,6 @@
 
 检索配置的数目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

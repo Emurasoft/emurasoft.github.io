@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_PROPERTY_FACE (8967)```
+EEID_PROPERTY_FACE (8967)
+```
 
 ## 巨集
 

@@ -3,8 +3,6 @@
 [**세부 정보 저장** 대화 상자](../../dlg/properties/file/save_details/index) 의
 **유니코드를 ANSI로 저장할 때 확인** 체크 박스에 해당합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

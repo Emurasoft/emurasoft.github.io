@@ -2,8 +2,6 @@
 
 Corresponds to the **Enable Language Server Protocol** check box in the [**Language Server** page](../../dlg/properties/language_server/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

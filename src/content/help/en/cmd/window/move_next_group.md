@@ -20,7 +20,8 @@ Moves the current document to the next group.
 ## Plug-in Command ID
 
 ```
-EEID_MOVE_NEXT_GROUP (4397)```
+EEID_MOVE_NEXT_GROUP (4397)
+```
 
 ## Macros
 

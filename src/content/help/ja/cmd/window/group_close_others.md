@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_GROUP_CLOSE_OTHERS (4388)```
+EEID_GROUP_CLOSE_OTHERS (4388)
+```
 
 ## マクロ
 

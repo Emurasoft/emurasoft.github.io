@@ -20,7 +20,8 @@ Shows or hides a specified toolbar (multiple items).
 ## Plug-in Command ID
 
 ```
-From EEID_TOOLBAR1 through EEID_TOOLBAR1 + 255 (from 22976 through 22976 + 255)```
+From EEID_TOOLBAR1 through EEID_TOOLBAR1 + 255 (from 22976 through 22976 + 255)
+```
 
 ## Macros
 

@@ -12,7 +12,7 @@ Extends the selection to the top of the document.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Extend Selection**
-> **Top Extend**
+\> **Top Extend**
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+HOME
@@ -20,7 +20,8 @@ Extends the selection to the top of the document.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_TOP (4184)```
+EEID_SHIFT_TOP (4184)
+```
 
 ## Macros
 

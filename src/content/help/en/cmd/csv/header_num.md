@@ -19,7 +19,8 @@ Uses one-based numerical characters for the column header. This command is equiv
 ## Plug-in Command ID
 
 ```
-EEID_HEADER_NUM (3986)```
+EEID_HEADER_NUM (3986)
+```
 
 ## Macros
 

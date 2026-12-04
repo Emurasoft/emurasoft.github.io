@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_PROPERTY_COMMENT (8969)```
+EEID_PROPERTY_COMMENT (8969)
+```
 
 ## 巨集
 

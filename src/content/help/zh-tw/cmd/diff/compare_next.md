@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_COMPARE_NEXT (4510)```
+EEID_COMPARE_NEXT (4510)
+```
 
 ## 巨集
 

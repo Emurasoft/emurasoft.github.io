@@ -19,7 +19,8 @@ Jumps to the cell above in the CSV document.
 ## Plug-in Command ID
 
 ```
-EEID_CSV_UP (4079)```
+EEID_CSV_UP (4079)
+```
 
 ## Macros
 

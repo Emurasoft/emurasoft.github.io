@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_PROPERTY_HILITE (8968)```
+EEID_PROPERTY_HILITE (8968)
+```
 
 ## 宏
 

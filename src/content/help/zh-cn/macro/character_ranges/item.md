@@ -2,8 +2,6 @@
 
 为指定索引检索 [**CharacterRange** 对象](../character_range/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

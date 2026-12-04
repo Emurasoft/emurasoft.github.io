@@ -2,8 +2,6 @@
 
 在游標位置處設一個書籤。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **只在活动窗格中显示滚动条** 复选框相对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

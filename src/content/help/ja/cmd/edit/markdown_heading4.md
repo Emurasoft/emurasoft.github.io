@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MARKDOWN_HEADING4 (23260)```
+EEID_MARKDOWN_HEADING4 (23260)
+```
 
 ## マクロ
 

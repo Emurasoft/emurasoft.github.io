@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_DELETE_DUPLICATE (4564)```
+EEID_DELETE_DUPLICATE (4564)
+```
 
 ## 매크로
 

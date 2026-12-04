@@ -2,8 +2,6 @@
 
 Returns the process identifier.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

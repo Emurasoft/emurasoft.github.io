@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_ERASE_UNICODE_HILITE (4377)```
+EEID_ERASE_UNICODE_HILITE (4377)
+```
 
 ## 매크로
 

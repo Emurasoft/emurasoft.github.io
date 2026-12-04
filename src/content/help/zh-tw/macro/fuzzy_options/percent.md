@@ -2,8 +2,6 @@
 
 設定或檢索相似度的百分比值。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -7,8 +7,6 @@ To display more complex text in a message box, use Popup Method of WshShell Obje
 The following example code displays the text Continue? and then YES, NO, and CANCEL buttons.
 The variable n is assigned the value 6 if YES button is selected, 7 if NO button is selected, or 2 if CANCEL button is selected.
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

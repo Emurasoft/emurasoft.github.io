@@ -2,8 +2,6 @@
 
 移動到文檔中的上一個書籤處。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

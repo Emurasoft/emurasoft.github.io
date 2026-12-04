@@ -2,8 +2,6 @@
 
 檢索拖放的檔案的數目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

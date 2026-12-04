@@ -2,8 +2,6 @@
 
 设置或检索正则表达式是否分开处理 CR 以及 LF。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

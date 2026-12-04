@@ -19,7 +19,8 @@ Toggles insert/overwrite mode. EmEditor usually starts with the insert mode. Whe
 ## Plug-in Command ID
 
 ```
-EEID_INSERT (4142)```
+EEID_INSERT (4142)
+```
 
 ## Macros
 

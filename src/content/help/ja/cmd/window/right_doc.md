@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_RIGHT_DOC (4547)```
+EEID_RIGHT_DOC (4547)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@ Uses zero-based numerical characters for the column header. This command is equi
 ## Plug-in Command ID
 
 ```
-EEID_HEADER_ZERO_BASE (3988)```
+EEID_HEADER_ZERO_BASE (3988)
+```
 
 ## Macros
 

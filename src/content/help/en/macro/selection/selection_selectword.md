@@ -2,8 +2,6 @@
 
 Selects an entire word at the cursor.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

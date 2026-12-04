@@ -2,8 +2,6 @@
 
 設置或檢索規則運算式模式。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

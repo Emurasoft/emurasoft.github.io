@@ -2,8 +2,6 @@
 
 複製目前的行。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

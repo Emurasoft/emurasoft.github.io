@@ -2,8 +2,6 @@
 
 창의 위치와 크기를 설정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

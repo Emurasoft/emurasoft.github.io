@@ -2,8 +2,6 @@
 
 オブジェクトの名前を指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

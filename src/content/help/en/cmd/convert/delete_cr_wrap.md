@@ -20,7 +20,8 @@ insert a space at each line at wrap points.
 ## Plug-in Command ID
 
 ```
-EEID_DELETE_CR_WRAP (4144)```
+EEID_DELETE_CR_WRAP (4144)
+```
 
 ## Macros
 

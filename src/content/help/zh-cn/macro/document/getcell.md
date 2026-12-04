@@ -2,8 +2,6 @@
 
 在 CSV 模式中指定的单元格中检索文本。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -21,7 +21,8 @@ command cannot be selected if the document is untitled.
 ## Plug-in Command ID
 
 ```
-EEID_COPY_FILE_DIR (4327)```
+EEID_COPY_FILE_DIR (4327)
+```
 
 ## Macros
 

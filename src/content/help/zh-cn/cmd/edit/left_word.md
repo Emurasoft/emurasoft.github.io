@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_LEFT_WORD (4159)```
+EEID_LEFT_WORD (4159)
+```
 
 ## 宏
 

@@ -2,8 +2,6 @@
 
 Returns the horizontal position of the scroll bar.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 返回是否視窗啟用了游標和鍵盤輸入。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

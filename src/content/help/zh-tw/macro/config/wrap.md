@@ -2,8 +2,6 @@
 
 檢索 [WrapProp 對象](../wrap_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

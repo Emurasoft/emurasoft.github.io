@@ -2,8 +2,6 @@
 
 구성 속성 [**파일** 탭](../../dlg/properties/file/index) 의 **HTML/XML 문자 집합 검색** 체크 박스에 해당합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

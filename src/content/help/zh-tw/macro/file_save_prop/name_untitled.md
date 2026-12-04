@@ -2,8 +2,6 @@
 
 與 [**儲存詳細信息** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **自動為無標題文檔命名** 核取方塊相對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_ADVANCED_OPEN (4051)```
+EEID_ADVANCED_OPEN (4051)
+```
 
 ## 宏
 

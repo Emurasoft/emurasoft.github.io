@@ -19,7 +19,8 @@ Extracts all bookmarked lines in the current document and copies to a new docume
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_EXTRACT (4590)```
+EEID_BOOKMARK_EXTRACT (4590)
+```
 
 ## Macros
 

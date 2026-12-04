@@ -2,8 +2,6 @@
 
 Displays the popup menu, and retrieves the identifier of the selected menu item.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

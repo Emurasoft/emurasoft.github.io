@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_LOCK_TOOLBARS (4341)```
+EEID_LOCK_TOOLBARS (4341)
+```
 
 ## マクロ
 

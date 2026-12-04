@@ -2,8 +2,6 @@
 
 Returns the top-level [Windows collection](../windows/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

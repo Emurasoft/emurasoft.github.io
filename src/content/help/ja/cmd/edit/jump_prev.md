@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_JUMP_PREV (4443)```
+EEID_JUMP_PREV (4443)
+```
 
 ## マクロ
 

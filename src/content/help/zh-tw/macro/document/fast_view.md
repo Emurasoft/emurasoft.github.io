@@ -2,8 +2,6 @@
 
 獲取或設定文檔是否處於快速檢視模式。
 
-##
-
 ### \[JavaScript\]
 
 ```javascript

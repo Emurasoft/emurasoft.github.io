@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CANCEL_BOTTOM_SEL (4031)```
+EEID_CANCEL_BOTTOM_SEL (4031)
+```
 
 ## 巨集
 

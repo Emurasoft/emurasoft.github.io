@@ -2,8 +2,6 @@
 
 ウィンドウのクラス名を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

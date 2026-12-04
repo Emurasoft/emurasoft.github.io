@@ -20,7 +20,8 @@ EmEditor의 모든 설정을 초기화하고 EmEditor를 다시 시작합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_TOOLS (3860)```
+EEID_CUSTOMIZE_TOOLS (3860)
+```
 
 ## 매크로
 

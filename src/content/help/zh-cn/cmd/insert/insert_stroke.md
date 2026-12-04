@@ -20,7 +20,8 @@ O，或一个美分标记 (¢) 通过输入 c。
 ## 插件命令ID
 
 ```
-EEID_INSERT_STROKE (4311)```
+EEID_INSERT_STROKE (4311)
+```
 
 ## 宏
 

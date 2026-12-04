@@ -2,8 +2,6 @@
 
 Closes the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

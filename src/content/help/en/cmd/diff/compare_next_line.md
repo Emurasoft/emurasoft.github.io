@@ -19,7 +19,8 @@ Jumps to the next changed line when in comparison mode.
 ## Plug-in Command ID
 
 ```
-EEID_COMPARE_NEXT_LINE (4557)```
+EEID_COMPARE_NEXT_LINE (4557)
+```
 
 ## Macros
 

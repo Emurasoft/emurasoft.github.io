@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_MACRO (4350)```
+EEID_CUSTOMIZE_MACRO (4350)
+```
 
 ## 巨集
 

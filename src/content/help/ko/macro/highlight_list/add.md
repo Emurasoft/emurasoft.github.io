@@ -2,8 +2,6 @@
 
 항목을 추가합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

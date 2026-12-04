@@ -3,8 +3,6 @@
 設定のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の
 \[スクリプト\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

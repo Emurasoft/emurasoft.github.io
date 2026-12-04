@@ -19,7 +19,8 @@ CSV文書の選択列または現在の列を右へ1列移動します。
 ## プラグイン コマンド ID
 
 ```
-ID_MOVE_COLUMN_RIGHT (3994)```
+ID_MOVE_COLUMN_RIGHT (3994)
+```
 
 ## マクロ
 

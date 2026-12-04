@@ -19,7 +19,8 @@ a, A, スペースを続けて輪付文字を挿入します。
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_RING_ABOVE (4308)```
+EEID_INSERT_RING_ABOVE (4308)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SHIFT_RIGHT (4172)```
+EEID_SHIFT_RIGHT (4172)
+```
 
 ## マクロ
 

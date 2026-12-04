@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[水平罫線\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

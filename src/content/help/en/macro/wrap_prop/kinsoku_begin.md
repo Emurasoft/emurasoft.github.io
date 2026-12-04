@@ -4,8 +4,6 @@ Corresponds to the **Not**
 **Allowed at Line Head** text box in the
 [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

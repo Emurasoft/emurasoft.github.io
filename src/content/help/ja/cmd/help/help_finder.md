@@ -19,7 +19,8 @@ EmEditor のヘルプ トピックを表示します。
 ## プラグイン コマンド ID
 
 ```
-EEID_HELP_FINDER (4247)```
+EEID_HELP_FINDER (4247)
+```
 
 ## マクロ
 

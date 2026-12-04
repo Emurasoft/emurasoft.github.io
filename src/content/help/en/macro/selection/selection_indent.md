@@ -3,8 +3,6 @@
 Indents the selected lines by the specified number of indentation
 levels.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

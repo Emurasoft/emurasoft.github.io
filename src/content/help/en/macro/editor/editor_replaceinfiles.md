@@ -2,8 +2,6 @@
 
 Replaces text in multiple files.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

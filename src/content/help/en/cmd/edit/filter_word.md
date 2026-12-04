@@ -19,7 +19,8 @@ Filters the document with the selected text or the word at cursor.
 ## Plug-in Command ID
 
 ```
-EEID_FILTER_WORD (3929)```
+EEID_FILTER_WORD (3929)
+```
 
 ## Macros
 

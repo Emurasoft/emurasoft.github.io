@@ -2,8 +2,6 @@
 
 按 EmEditor 設定，設置一個字串值到注冊表或一個 INI 檔案中。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

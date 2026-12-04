@@ -21,7 +21,8 @@ for the time and date can be configured in Windows by selecting the **Regional &
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_DATE_TIME (4138)```
+EEID_INSERT_DATE_TIME (4138)
+```
 
 ## Macros
 

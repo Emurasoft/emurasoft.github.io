@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-ID_MOVE_LINE_DOWN (3859)```
+ID_MOVE_LINE_DOWN (3859)
+```
 
 ## マクロ
 

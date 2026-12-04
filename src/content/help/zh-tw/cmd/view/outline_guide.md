@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_OUTLINE_GUIDE (3873)```
+EEID_OUTLINE_GUIDE (3873)
+```
 
 ## 巨集
 

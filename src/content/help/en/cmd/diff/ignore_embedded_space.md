@@ -19,7 +19,8 @@ Ignores embedded spaces in each line when comparing documents.
 ## Plug-in Command ID
 
 ```
-EEID_IGNORE_EMBEDDED_SPACE (4500)```
+EEID_IGNORE_EMBEDDED_SPACE (4500)
+```
 
 ## Macros
 

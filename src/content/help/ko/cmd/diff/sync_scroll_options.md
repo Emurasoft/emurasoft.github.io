@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SYNC_SCROLL_옵션 (4496)```
+EEID_SYNC_SCROLL_옵션 (4496)
+```
 
 ## 매크로
 

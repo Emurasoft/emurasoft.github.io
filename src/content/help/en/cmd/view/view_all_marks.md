@@ -20,7 +20,8 @@ Shows or hides all marks.
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_ALL_MARKS (4040)```
+EEID_VIEW_ALL_MARKS (4040)
+```
 
 ## Macros
 

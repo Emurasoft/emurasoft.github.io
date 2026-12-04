@@ -2,8 +2,6 @@
 
 将模糊选项保存到应用数据文件夹。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

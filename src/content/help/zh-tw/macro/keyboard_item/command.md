@@ -2,8 +2,6 @@
 
 指定命令 ID。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@ Scrolls the document to the bottom of the document.
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_BOTTOM (3865)```
+EEID_SCROLL_BOTTOM (3865)
+```
 
 ## Macros
 

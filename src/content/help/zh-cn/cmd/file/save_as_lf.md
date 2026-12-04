@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SAVE_AS_LF (4107)```
+EEID_SAVE_AS_LF (4107)
+```
 
 ## 宏
 

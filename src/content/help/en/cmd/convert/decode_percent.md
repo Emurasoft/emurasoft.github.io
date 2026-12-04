@@ -20,7 +20,8 @@ None
 ## Plug-in Command ID
 
 ```
-EEID_DECODE_PERCENT (3854)```
+EEID_DECODE_PERCENT (3854)
+```
 
 ## Macros
 

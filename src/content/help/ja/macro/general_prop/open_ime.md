@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の \[かな漢字変換を起動\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

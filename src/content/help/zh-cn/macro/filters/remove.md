@@ -2,8 +2,6 @@
 
 删除一个项目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -22,7 +22,8 @@ tags, it will be placed inside at the corresponding tag.
 ## Plug-in Command ID
 
 ```
-EEID_NEXT_TAG (4601)```
+EEID_NEXT_TAG (4601)
+```
 
 ## Macros
 

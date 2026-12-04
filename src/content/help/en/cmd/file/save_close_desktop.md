@@ -20,7 +20,8 @@ Saves and closes all open files in the current virtual desktop.
 ## Plug-in Command ID
 
 ```
-EEID_SAVE_CLOSE_DESKTOP (3934)```
+EEID_SAVE_CLOSE_DESKTOP (3934)
+```
 
 ## Macros
 

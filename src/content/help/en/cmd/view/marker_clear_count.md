@@ -20,7 +20,8 @@ Clears match counts of all markers in the current document.
 ## Plug-in Command ID
 
 ```
-EEID_MARKER_CLEAR_COUNT (4043)```
+EEID_MARKER_CLEAR_COUNT (4043)
+```
 
 ## Macros
 

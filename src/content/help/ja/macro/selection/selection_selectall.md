@@ -2,8 +2,6 @@
 
 開いている文書の全体を選択します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

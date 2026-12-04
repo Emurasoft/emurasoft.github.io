@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_REPEAT_LAST_COMMAND (3846)```
+EEID_REPEAT_LAST_COMMAND (3846)
+```
 
 ## 宏
 

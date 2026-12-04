@@ -2,8 +2,6 @@
 
 将常用字符串提取到新文档中。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

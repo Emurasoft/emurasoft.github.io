@@ -2,8 +2,6 @@
 
 清除輸出列的內容。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

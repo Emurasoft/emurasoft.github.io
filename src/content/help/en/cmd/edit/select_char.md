@@ -27,7 +27,8 @@ down any of the arrow keys.
 ## Plug-in Command ID
 
 ```
-EEID_SELECT_CHAR (4153)```
+EEID_SELECT_CHAR (4153)
+```
 
 ## Macros
 

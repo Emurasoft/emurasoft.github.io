@@ -4,8 +4,6 @@
 
 この例では、現在のコンピューターのユーザー名を取得して表示します。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

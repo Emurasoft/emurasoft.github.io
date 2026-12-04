@@ -4,8 +4,6 @@ Corresponds to the **Detect**
 **UTF-8** check box in the
 [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

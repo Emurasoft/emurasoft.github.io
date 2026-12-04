@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CLOSE_FIND_BAR (4584)```
+EEID_CLOSE_FIND_BAR (4584)
+```
 
 ## 巨集
 

@@ -2,8 +2,6 @@
 
 [Selection オブジェクト](../selection/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

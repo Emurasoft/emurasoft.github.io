@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_ADD_NEXT_OCCURRENCE (4604)```
+EEID_ADD_NEXT_OCCURRENCE (4604)
+```
 
 ## 매크로
 

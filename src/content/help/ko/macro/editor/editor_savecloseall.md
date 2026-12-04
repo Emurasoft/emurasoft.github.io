@@ -2,8 +2,6 @@
 
 열려있는 모든 파일을 저장하고 닫습니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

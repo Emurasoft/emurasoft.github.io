@@ -2,8 +2,6 @@
 
 把視窗捲動至指定的位置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

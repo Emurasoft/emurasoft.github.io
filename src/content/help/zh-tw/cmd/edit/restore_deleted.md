@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_RESTORE_DELETED (4419)```
+EEID_RESTORE_DELETED (4419)
+```
 
 ## 巨集
 

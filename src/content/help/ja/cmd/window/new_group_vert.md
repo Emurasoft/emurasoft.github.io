@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_NEW_GROUP_VERT (4395)```
+EEID_NEW_GROUP_VERT (4395)
+```
 
 ## マクロ
 

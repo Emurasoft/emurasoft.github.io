@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_LOAD_WORKSPACE (4329)```
+EEID_LOAD_WORKSPACE (4329)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_COPY_FILE_DIR (4327)```
+EEID_COPY_FILE_DIR (4327)
+```
 
 ## 巨集
 

@@ -2,8 +2,6 @@
 
 フォントがイタリック体に設定されていたらTrueです。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

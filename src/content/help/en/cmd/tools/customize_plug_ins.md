@@ -19,7 +19,8 @@ Displays the [**Customize Plug-ins** dialog box](../../dlg/plugins/index), where
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_PLUG_INS (4238)```
+EEID_CUSTOMIZE_PLUG_INS (4238)
+```
 
 ## Macros
 

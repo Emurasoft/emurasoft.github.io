@@ -2,8 +2,6 @@
 
 Corresponds to the **Quote Character** text box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

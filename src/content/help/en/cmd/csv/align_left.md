@@ -19,7 +19,8 @@ Align text in the selected columns or current column left.
 ## Plug-in Command ID
 
 ```
-EEID_ALIGN_LEFT (23232)```
+EEID_ALIGN_LEFT (23232)
+```
 
 ## Macros
 

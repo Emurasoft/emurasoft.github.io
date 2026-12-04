@@ -19,7 +19,8 @@ Copies the selected columns or current column and pastes it to the Clipboard.
 ## Plug-in Command ID
 
 ```
-EEID_COPY_COLUMN (3964)```
+EEID_COPY_COLUMN (3964)
+```
 
 ## Macros
 

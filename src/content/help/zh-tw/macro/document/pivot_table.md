@@ -2,8 +2,6 @@
 
 在 CSV 文檔中建立樞紐分析表。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

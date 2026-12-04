@@ -22,7 +22,8 @@ dialog box.
 ## Plug-in Command ID
 
 ```
-EEID_PROPERTY_KINSOKU (8966)```
+EEID_PROPERTY_KINSOKU (8966)
+```
 
 ## Macros
 

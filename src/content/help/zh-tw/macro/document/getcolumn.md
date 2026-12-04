@@ -2,8 +2,6 @@
 
 在 CSV 模式中檢索文字欄。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

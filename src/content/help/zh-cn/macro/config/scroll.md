@@ -2,8 +2,6 @@
 
 检索 [ScrollProp 对象](../scroll_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

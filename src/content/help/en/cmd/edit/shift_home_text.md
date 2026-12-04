@@ -21,7 +21,8 @@ character at the beginning of the current line.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_HOME_TEXT (4297)```
+EEID_SHIFT_HOME_TEXT (4297)
+```
 
 ## Macros
 

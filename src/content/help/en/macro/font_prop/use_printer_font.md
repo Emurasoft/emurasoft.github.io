@@ -4,8 +4,6 @@ Corresponds to the **Include**
 **Default Printer Fonts in Lists Below** check box in the
 [**Customize Font** dialog box](../../dlg/properties/font/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

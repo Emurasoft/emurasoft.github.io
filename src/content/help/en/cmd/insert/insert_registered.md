@@ -19,7 +19,8 @@ Inserts a registered symbol (®) at the cursor.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_REGISTERED (4315)```
+EEID_INSERT_REGISTERED (4315)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_MANAGE_COLUMNS (23239)```
+EEID_MANAGE_COLUMNS (23239)
+```
 
 ## 巨集
 

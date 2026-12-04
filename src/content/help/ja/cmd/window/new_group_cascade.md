@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_NEW_GROUP_CASCADE (4393)```
+EEID_NEW_GROUP_CASCADE (4393)
+```
 
 ## マクロ
 

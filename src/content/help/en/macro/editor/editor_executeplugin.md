@@ -2,8 +2,6 @@
 
 Executes a specified plug-in.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

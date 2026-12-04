@@ -2,8 +2,6 @@
 
 决定是否要高亮搜索字符串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

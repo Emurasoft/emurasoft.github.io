@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MINIMAP_TOGGLE (3975)```
+EEID_MINIMAP_TOGGLE (3975)
+```
 
 ## マクロ
 

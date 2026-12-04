@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_DECODE_HTML_CHAR_REF (4526)```
+EEID_DECODE_HTML_CHAR_REF (4526)
+```
 
 ## マクロ
 

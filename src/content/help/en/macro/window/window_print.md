@@ -2,8 +2,6 @@
 
 Displays the Print dialog box.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

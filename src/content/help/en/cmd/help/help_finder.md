@@ -20,7 +20,8 @@ Opens the EmEditor Help module, and allows you to browse or search Help topics.
 ## Plug-in Command ID
 
 ```
-EEID_HELP_FINDER (4247)```
+EEID_HELP_FINDER (4247)
+```
 
 ## Macros
 

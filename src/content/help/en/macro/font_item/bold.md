@@ -2,8 +2,6 @@
 
 True if the font is formatted as Bold.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

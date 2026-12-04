@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_DECODE_PERCENT_UTF8 (3856)```
+EEID_DECODE_PERCENT_UTF8 (3856)
+```
 
 ## 매크로
 

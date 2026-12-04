@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_MOVE_LINE_DOWN (3859)```
+EEID_MOVE_LINE_DOWN (3859)
+```
 
 ## 宏
 

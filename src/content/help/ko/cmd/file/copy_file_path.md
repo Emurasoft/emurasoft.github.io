@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_COPY_FILE_PATH (4326)```
+EEID_COPY_FILE_PATH (4326)
+```
 
 ## 매크로
 

@@ -2,8 +2,6 @@
 
 检索 [MarkProp 对象](../mark_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

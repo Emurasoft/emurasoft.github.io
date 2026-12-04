@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_PLUG_INS (4238)```
+EEID_CUSTOMIZE_PLUG_INS (4238)
+```
 
 ## 매크로
 

@@ -2,8 +2,6 @@
 
 Retrieves the [Filter object](../filter/index) for the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

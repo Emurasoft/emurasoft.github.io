@@ -2,8 +2,6 @@
 
 Retrieves the [**Configs** Collection](../configs/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

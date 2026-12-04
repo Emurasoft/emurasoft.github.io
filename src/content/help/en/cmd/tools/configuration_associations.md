@@ -19,7 +19,8 @@ Displays the
 ## Plug-in Command ID
 
 ```
-EEID_CONFIG_ASSOCIATE (3847)```
+EEID_CONFIG_ASSOCIATE (3847)
+```
 
 ## Macros
 

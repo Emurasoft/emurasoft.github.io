@@ -2,8 +2,6 @@
 
 返回 [**Document** 对象](../document/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

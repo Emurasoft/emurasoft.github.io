@@ -2,8 +2,6 @@
 
 檢索 [LinkProp 對象](../link_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

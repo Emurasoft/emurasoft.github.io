@@ -2,8 +2,6 @@
 
 Specifies a string representing Unicode Script and/or Unicode General Category properties of the object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

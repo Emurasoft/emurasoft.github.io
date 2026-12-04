@@ -19,7 +19,8 @@ Shows or hides the function bar at the bottom of the EmEditor window.
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_FUNCTION_BAR (4448)```
+EEID_VIEW_FUNCTION_BAR (4448)
+```
 
 ## Macros
 

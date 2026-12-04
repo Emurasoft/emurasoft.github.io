@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_LOGICAL_HOME_TEXT (4333)```
+EEID_LOGICAL_HOME_TEXT (4333)
+```
 
 ## マクロ
 

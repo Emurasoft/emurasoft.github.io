@@ -2,8 +2,6 @@
 
 Corresponds to the **总是启用 1 页水平滚动** 复选框相对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

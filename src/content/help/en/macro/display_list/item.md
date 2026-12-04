@@ -2,8 +2,6 @@
 
 Retrieves the [DisplayItem object](../display_item/index) for the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 [\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の \[初期フォルダー\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

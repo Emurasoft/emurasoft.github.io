@@ -2,8 +2,6 @@
 
 SQL においての JOIN 操作と同様な方法を使って、2個の CSV 文書を結合して新規文書を作成します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

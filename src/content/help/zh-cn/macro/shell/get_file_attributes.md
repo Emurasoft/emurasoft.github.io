@@ -2,8 +2,6 @@
 
 返回指定文件或文件夹的属性。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

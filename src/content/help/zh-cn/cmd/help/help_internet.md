@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_HELP_INTERNET (3932)```
+EEID_HELP_INTERNET (3932)
+```
 
 ## 宏
 

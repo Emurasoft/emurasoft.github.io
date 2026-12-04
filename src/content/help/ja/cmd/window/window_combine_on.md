@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_COMBINE_ON (4407)```
+EEID_WINDOW_COMBINE_ON (4407)
+```
 
 ## マクロ
 

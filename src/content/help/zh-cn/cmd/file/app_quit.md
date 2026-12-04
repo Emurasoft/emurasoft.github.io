@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_APP_QUIT (4120)```
+EEID_APP_QUIT (4120)
+```
 
 ## 宏
 

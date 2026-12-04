@@ -2,8 +2,6 @@
 
 커서 위치를 설정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

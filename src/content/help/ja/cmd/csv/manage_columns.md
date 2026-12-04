@@ -19,7 +19,8 @@ CSV文書の列の移動、コピー、削除、並べ替えを行います。�
 ## プラグイン コマンド ID
 
 ```
-EEID_MANAGE_COLUMNS (23239)```
+EEID_MANAGE_COLUMNS (23239)
+```
 
 ## マクロ
 

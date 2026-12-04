@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PREV_PANE_OR_BAR (4553)```
+EEID_PREV_PANE_OR_BAR (4553)
+```
 
 ## マクロ
 

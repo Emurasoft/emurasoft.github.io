@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SPELL_TAGS (4518)```
+EEID_SPELL_TAGS (4518)
+```
 
 ## マクロ
 

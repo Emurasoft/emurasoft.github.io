@@ -2,8 +2,6 @@
 
 커서 위치에 태크로 점프합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

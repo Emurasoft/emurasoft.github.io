@@ -2,8 +2,6 @@
 
 設定指定檔案或資料夾的屬性。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

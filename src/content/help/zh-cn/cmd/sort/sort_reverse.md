@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SORT_REVERSE (4039)```
+EEID_SORT_REVERSE (4039)
+```
 
 ## 宏
 

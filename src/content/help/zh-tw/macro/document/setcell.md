@@ -2,8 +2,6 @@
 
 在 CSV 模式下指定的儲存格中設置文字。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

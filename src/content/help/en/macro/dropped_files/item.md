@@ -2,8 +2,6 @@
 
 Retrieves the file names for the dropped file of the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 구성 속성 [**인쇄** 탭](../../dlg/properties/print/index) 의 **바닥글** 텍스트 박스에 해당합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

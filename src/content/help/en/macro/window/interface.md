@@ -2,8 +2,6 @@
 
 Returns the [**Interface** Object](../interface/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

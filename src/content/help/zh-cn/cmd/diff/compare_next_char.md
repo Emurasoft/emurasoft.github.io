@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_COMPARE_NEXT_CHAR (4090)```
+EEID_COMPARE_NEXT_CHAR (4090)
+```
 
 ## 宏
 

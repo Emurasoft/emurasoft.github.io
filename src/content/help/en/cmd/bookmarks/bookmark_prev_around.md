@@ -19,7 +19,8 @@ Goes to the previous bookmark in this document, or goes to the last bookmark in 
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_PREV_AROUND (4000)```
+EEID_BOOKMARK_PREV_AROUND (4000)
+```
 
 ## Macros
 

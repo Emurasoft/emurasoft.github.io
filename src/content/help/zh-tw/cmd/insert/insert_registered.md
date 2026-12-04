@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_INSERT_REGISTERED (4315)```
+EEID_INSERT_REGISTERED (4315)
+```
 
 ## 巨集
 

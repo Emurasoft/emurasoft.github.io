@@ -2,8 +2,6 @@
 
 檢索在目前的文檔中所選取的數目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

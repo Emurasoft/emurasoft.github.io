@@ -2,8 +2,6 @@
 
 環境変数を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

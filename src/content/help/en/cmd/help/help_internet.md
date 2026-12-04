@@ -18,7 +18,8 @@ Displays online help.
 ## Plug-in Command ID
 
 ```
-EEID_HELP_INTERNET (3932)```
+EEID_HELP_INTERNET (3932)
+```
 
 ## Macros
 

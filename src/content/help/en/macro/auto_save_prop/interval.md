@@ -2,8 +2,6 @@
 
 Corresponds to the Minutes text box in the Auto Save page of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

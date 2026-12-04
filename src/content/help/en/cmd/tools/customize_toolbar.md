@@ -19,7 +19,8 @@ Displays the [**Toolbar Buttons**](../../dlg/customize/toolbar_buttons/index) pa
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_TOOLBAR (4224)```
+EEID_CUSTOMIZE_TOOLBAR (4224)
+```
 
 ## Macros
 

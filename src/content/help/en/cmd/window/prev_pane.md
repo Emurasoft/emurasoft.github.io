@@ -12,7 +12,7 @@ Moves the cursor to the previous pane, if the window is split into multiple pane
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Window**
-> **Panes** \> **Previous Pane**
+\> **Panes** \> **Previous Pane**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: SHIFT+F6
@@ -20,7 +20,8 @@ Moves the cursor to the previous pane, if the window is split into multiple pane
 ## Plug-in Command ID
 
 ```
-EEID_PREV_PANE (4215)```
+EEID_PREV_PANE (4215)
+```
 
 ## Macros
 

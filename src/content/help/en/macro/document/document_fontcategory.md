@@ -2,8 +2,6 @@
 
 Retrieves or sets the current font category.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

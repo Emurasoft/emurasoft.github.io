@@ -2,8 +2,6 @@
 
 지정된 인덱스의 창을 위한 window 개체를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

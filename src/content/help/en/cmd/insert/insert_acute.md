@@ -21,7 +21,8 @@ After selecting this command, insert a character with an acute accent mark (á, 
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_ACUTE (4304)```
+EEID_INSERT_ACUTE (4304)
+```
 
 ## Macros
 

@@ -2,8 +2,6 @@
 
 Corresponds to the **Allow newlines in quotes** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

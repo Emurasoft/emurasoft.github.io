@@ -2,8 +2,6 @@
 
 Deletes specified columns in a CSV mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

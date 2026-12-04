@@ -2,8 +2,6 @@
 
 Specifies the flags of the object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

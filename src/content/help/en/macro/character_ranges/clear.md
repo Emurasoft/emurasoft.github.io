@@ -2,8 +2,6 @@
 
 Removes all items in the collection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SPELL_TAGS (4518)```
+EEID_SPELL_TAGS (4518)
+```
 
 ## 巨集
 

@@ -2,8 +2,6 @@
 
 指定对象的最大字符。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

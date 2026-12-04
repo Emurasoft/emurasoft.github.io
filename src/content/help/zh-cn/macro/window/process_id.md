@@ -2,8 +2,6 @@
 
 返回进程标识符。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

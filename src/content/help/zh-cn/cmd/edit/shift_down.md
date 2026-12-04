@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHIFT_DOWN (4177)```
+EEID_SHIFT_DOWN (4177)
+```
 
 ## 宏
 

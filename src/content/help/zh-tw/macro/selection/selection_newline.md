@@ -2,8 +2,6 @@
 
 在游標處插入指定的新行數。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 檢索 [**FuzzyOptions** 對象](../fuzzy_options/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

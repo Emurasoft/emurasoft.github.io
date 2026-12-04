@@ -2,8 +2,6 @@
 
 [Regex オブジェクト](../regex/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

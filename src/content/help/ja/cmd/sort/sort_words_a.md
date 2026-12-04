@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SORT_WORDS_A (3945)```
+EEID_SORT_WORDS_A (3945)
+```
 
 ## マクロ
 

@@ -3,8 +3,6 @@
 設定のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
 \[引用行の文字数\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

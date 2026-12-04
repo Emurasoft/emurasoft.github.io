@@ -21,7 +21,8 @@ Selects the beginning of lines in the selection for vertical selection editing. 
 ## Plug-in Command ID
 
 ```
-EEID_SELECT_BEGIN_LINES```
+EEID_SELECT_BEGIN_LINES
+```
 
 ## Macros
 

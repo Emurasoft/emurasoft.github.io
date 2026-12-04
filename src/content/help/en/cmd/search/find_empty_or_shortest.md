@@ -20,7 +20,8 @@ Finds the shortest line in a non-CSV document or shortest cell in the current co
 ## Plug-in Command ID
 
 ```
-EEID_FIND_EMPTY_OR_SHORTEST (4064)```
+EEID_FIND_EMPTY_OR_SHORTEST (4064)
+```
 
 ## Macros
 

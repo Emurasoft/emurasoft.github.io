@@ -2,8 +2,6 @@
 
 Moves or copies specified columns in a CSV mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

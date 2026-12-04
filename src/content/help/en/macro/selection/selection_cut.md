@@ -3,8 +3,6 @@
 Copies the selected text to the Clipboard and deletes it from its
 original location.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

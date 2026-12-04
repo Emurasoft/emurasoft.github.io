@@ -2,8 +2,6 @@
 
 Changes the width of the selected text.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

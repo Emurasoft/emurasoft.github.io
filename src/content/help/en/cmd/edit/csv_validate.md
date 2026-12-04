@@ -19,7 +19,8 @@ Check syntax of the current document and shows the results.
 ## Plug-in Command ID
 
 ```
-EEID_CSV_VALIDATE (3990)```
+EEID_CSV_VALIDATE (3990)
+```
 
 ## Macros
 

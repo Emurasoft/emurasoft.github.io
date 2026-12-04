@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FOCUS_LEFT_BAR (4425)```
+EEID_FOCUS_LEFT_BAR (4425)
+```
 
 ## マクロ
 

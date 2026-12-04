@@ -2,8 +2,6 @@
 
 現在開いている Document オブジェクトを返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

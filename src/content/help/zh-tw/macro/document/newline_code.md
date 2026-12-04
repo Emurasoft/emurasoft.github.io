@@ -2,8 +2,6 @@
 
 檢索文檔的目前的新行字元碼。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

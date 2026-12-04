@@ -19,7 +19,8 @@ CRとLFを異なる記号で表示します。
 ## プラグイン コマンド ID
 
 ```
-EEID_VIEW_CR_LF_SEPARATE (4537)```
+EEID_VIEW_CR_LF_SEPARATE (4537)
+```
 
 ## マクロ
 

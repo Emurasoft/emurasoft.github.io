@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_HEADING_SET (3881)```
+EEID_HEADING_SET (3881)
+```
 
 ## マクロ
 

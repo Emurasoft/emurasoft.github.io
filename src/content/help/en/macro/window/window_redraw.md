@@ -2,8 +2,6 @@
 
 Allows changes in EmEditor to be redrawn or prevents changes in EmEditor from being redrawn.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

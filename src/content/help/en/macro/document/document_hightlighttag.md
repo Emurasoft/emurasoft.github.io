@@ -2,8 +2,6 @@
 
 Determines whether to highlight tags.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

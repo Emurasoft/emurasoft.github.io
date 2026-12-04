@@ -20,7 +20,8 @@ Extends the selection up one line. If no text is selected, this command will sel
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_UP (4176)```
+EEID_SHIFT_UP (4176)
+```
 
 ## Macros
 

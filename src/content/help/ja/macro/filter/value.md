@@ -2,8 +2,6 @@
 
 検索する文字列を指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 指定するインデックスの文書の Document オブジェクトを取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

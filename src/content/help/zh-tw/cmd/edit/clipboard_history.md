@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CLIPBOARD_HISTORY (4045)```
+EEID_CLIPBOARD_HISTORY (4045)
+```
 
 ## 巨集
 

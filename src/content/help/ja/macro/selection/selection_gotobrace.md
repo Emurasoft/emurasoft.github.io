@@ -2,8 +2,6 @@
 
 対応する括弧へ移動します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

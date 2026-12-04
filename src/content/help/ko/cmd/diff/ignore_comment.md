@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_IGNORE_COMMENT (4503)```
+EEID_IGNORE_COMMENT (4503)
+```
 
 ## 매크로
 

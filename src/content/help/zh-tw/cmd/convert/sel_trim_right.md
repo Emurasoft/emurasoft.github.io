@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SEL_TRIM_RIGHT (4016)```
+EEID_SEL_TRIM_RIGHT (4016)
+```
 
 ## 巨集
 

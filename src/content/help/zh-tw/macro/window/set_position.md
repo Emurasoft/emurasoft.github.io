@@ -2,8 +2,6 @@
 
 設置視窗的大小和位置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

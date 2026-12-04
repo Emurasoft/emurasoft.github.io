@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_TAB (9044)```
+EEID_CUSTOMIZE_TAB (9044)
+```
 
 ## 宏
 

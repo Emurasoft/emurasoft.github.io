@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_VIEW (9051)```
+EEID_CUSTOMIZE_VIEW (9051)
+```
 
 ## 巨集
 

@@ -19,7 +19,8 @@ Removes unnecessary double-quotes in CSV documents.
 ## Plug-in Command ID
 
 ```
-EEID_REMOVE_UNNECESSARY_QUOTES (3902)```
+EEID_REMOVE_UNNECESSARY_QUOTES (3902)
+```
 
 ## Macros
 

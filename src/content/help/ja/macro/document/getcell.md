@@ -2,8 +2,6 @@
 
 CSV モードで指定するセルのテキストを取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

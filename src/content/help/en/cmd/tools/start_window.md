@@ -12,7 +12,7 @@ Displays the Start window.
 
 - Default Menu: None
 - [All Commands](all_commands): **Tools**
-> **Start Window**
+\> **Start Window**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None
@@ -20,7 +20,8 @@ Displays the Start window.
 ## Plug-in Command ID
 
 ```
-EEID_START_WINDOW (3948)```
+EEID_START_WINDOW (3948)
+```
 
 ## Macros
 

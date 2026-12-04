@@ -2,8 +2,6 @@
 
 ウィンドウを閉じます。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

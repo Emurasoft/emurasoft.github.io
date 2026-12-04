@@ -2,8 +2,6 @@
 
 获取或设置文档是否处于快速查看模式。
 
-##
-
 ### \[JavaScript\]
 
 ```javascript

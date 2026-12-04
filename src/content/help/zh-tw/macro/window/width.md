@@ -2,8 +2,6 @@
 
 返回或設置視窗的寬度。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

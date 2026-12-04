@@ -2,8 +2,6 @@
 
 把光标移动到文档的开始位置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

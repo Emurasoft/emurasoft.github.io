@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_DECODE_UCN (4528)```
+EEID_DECODE_UCN (4528)
+```
 
 ## マクロ
 

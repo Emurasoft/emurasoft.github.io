@@ -21,7 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_EDIT_COPY_LINE (4192)```
+EEID_EDIT_COPY_LINE (4192)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SYNC_HORZ (4506)```
+EEID_SYNC_HORZ (4506)
+```
 
 ## 매크로
 

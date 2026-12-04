@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_PROPERTY_VALIDATION (8980)```
+EEID_PROPERTY_VALIDATION (8980)
+```
 
 ## 宏
 

@@ -2,8 +2,6 @@
 
 Retrieves the path of the diff file of Fast View mode for the specified file.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

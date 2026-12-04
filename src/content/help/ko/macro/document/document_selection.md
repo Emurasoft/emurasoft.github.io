@@ -2,8 +2,6 @@
 
 [Selection 개체](../selection/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

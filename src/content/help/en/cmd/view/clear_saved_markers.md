@@ -19,7 +19,8 @@ Clears all markers indicating saved lines.
 ## Plug-in Command ID
 
 ```
-EEID_CLEAR_SAVED_MARKERS (4011)```
+EEID_CLEAR_SAVED_MARKERS (4011)
+```
 
 ## Macros
 

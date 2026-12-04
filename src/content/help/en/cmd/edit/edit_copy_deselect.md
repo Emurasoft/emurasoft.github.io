@@ -15,7 +15,7 @@ and running the [**Paste** command](edit_paste).
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Copy**
-> **Copy and Deselect**
+\> **Copy and Deselect**
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
@@ -23,7 +23,8 @@ and running the [**Paste** command](edit_paste).
 ## Plug-in Command ID
 
 ```
-EEID_EDIT_COPY_DESELECT (4128)```
+EEID_EDIT_COPY_DESELECT (4128)
+```
 
 ## Macros
 

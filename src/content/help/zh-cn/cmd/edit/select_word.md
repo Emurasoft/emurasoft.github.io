@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SELECT_WORD (4251)```
+EEID_SELECT_WORD (4251)
+```
 
 ## 宏
 

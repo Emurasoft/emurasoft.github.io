@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_ALWAYS_TOP_ON (4343)```
+EEID_WINDOW_ALWAYS_TOP_ON (4343)
+```
 
 ## 매크로
 

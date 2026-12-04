@@ -2,8 +2,6 @@
 
 打开指定 URL 的网站。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

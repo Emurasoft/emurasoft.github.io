@@ -2,8 +2,6 @@
 
 論理座標をシリアル位置に変換します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

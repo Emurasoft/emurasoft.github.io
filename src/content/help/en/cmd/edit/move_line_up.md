@@ -20,7 +20,8 @@ Moves the selected lines or the current line up one line.
 ## Plug-in Command ID
 
 ```
-EEID_MOVE_LINE_UP (3858)```
+EEID_MOVE_LINE_UP (3858)
+```
 
 ## Macros
 

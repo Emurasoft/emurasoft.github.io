@@ -2,8 +2,6 @@
 
 檢索指定檔案的快速檢視模式差異檔路徑。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

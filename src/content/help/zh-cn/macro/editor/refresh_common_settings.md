@@ -2,8 +2,6 @@
 
 加载常用设置并刷新 EmEditor 窗口。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

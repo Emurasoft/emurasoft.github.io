@@ -2,8 +2,6 @@
 
 在文档中替换一个字符串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

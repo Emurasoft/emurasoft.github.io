@@ -19,7 +19,8 @@ Shows or hides the end of file mark. By default, EmEditor displays the EOF mark 
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_EOF (4533)```
+EEID_VIEW_EOF (4533)
+```
 
 ## Macros
 

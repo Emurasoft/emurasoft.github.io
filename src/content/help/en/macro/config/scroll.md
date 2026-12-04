@@ -2,8 +2,6 @@
 
 Retrieves the [ScrollProp object](../scroll_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

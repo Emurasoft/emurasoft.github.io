@@ -2,8 +2,6 @@
 
 检索文档文本的长度。如果文档包含超过 0x7fffffff 个 UTF-16 字符，则该属性会被截断为该长度。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript
