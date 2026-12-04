@@ -19,6 +19,8 @@ Styling uses Tailwind CSS v4 through the `@tailwindcss/vite` plugin. Compose uti
 
 The site is built with Bun: run `bun install --frozen-lockfile`, then `bun run build`, which writes `dist/web`.
 
+The build also writes one `_astro/sidebar-nav-<lang>.<hash>.js` per language. `src/lib/sidebar-nav.ts` serializes that language's section links, and `src/integrations/sidebar-nav.ts` writes the file in `astro:build:done`; the integration must stay registered before the Pagefind integration. Every page loads the script to draw the current section's sidebar branch, and `bun run local-help` filters the omitted third-party license link out of its payload.
+
 The Sphinx steps below are legacy. They are kept because the Python sources remain in the repository, but no workflow calls them anymore.
 
 1. Install Python, then clone this repo.
