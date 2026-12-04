@@ -1,4 +1,3 @@
-import { createHash } from 'node:crypto';
 import { XMLParser } from 'fast-xml-parser';
 import { NodeType, parse, type HTMLElement } from 'node-html-parser';
 import {
@@ -10,18 +9,13 @@ import {
 	type LocalizedFact,
 	type NavEntry,
 	type PageFact,
-	type RedirectFact,
-	type RootFact,
 	type SidebarSample,
 	type SitemapFact,
 	type SitemapUrl,
 	type TocEntry,
 } from './types';
-import { docnameFromOutput, isExternalHref, resolveToServedUrl, servedPath, servedUrl } from './served-url';
+import { docnameFromOutput, isExternalHref, resolveToServedUrl, servedPath } from './served-url';
 import { directChildren, firstChild, normalizeText, readSidebar, tagOf } from './nav';
-
-const FRONTMATTER = /^---\r?\n([\s\S]*?)\r?\n---/;
-const META_REFRESH = /<meta[^>]*http-equiv=["']?refresh["']?[^>]*>/i;
 
 export const parseHtml = (html: string): HTMLElement => {
 	return parse(html, { comment: false });
@@ -60,18 +54,6 @@ export const parseElement = (html: string, marker: string, tag = 'div'): HTMLEle
 		return null;
 	}
 	return parseHtml(fragment);
-};
-
-export const readOrphan = async (repoRoot: string, sourcePath: string): Promise<boolean> => {
-	const file = Bun.file(`${repoRoot}/${sourcePath}`);
-	if (!(await file.exists())) {
-		return false;
-	}
-	const match = FRONTMATTER.exec(await file.text());
-	if (!match) {
-		return false;
-	}
-	return /^orphan\s*:\s*true\s*$/m.test(match[1]);
 };
 
 const nearestSectionId = (element: HTMLElement | null): string | null => {
@@ -492,145 +474,6 @@ export const extractGenerated = (searchHtml: string, genindexHtml: string): Gene
 		search: extractGeneratedPage(searchHtml),
 		genindex: extractGeneratedPage(genindexHtml),
 	};
-};
-
-export const extractRedirect = (lang: Lang, sourceFile: string, html: string, docnames: Set<string>): RedirectFact => {
-	const meta = META_REFRESH.exec(html);
-	if (!meta) {
-		throw new Error(`${sourceFile}: no meta refresh`);
-	}
-	const urlMatch = /url=([^"'\s>]+)/i.exec(meta[0]);
-	if (!urlMatch) {
-		throw new Error(`${sourceFile}: no url= in meta refresh`);
-	}
-	const targetRaw = urlMatch[1];
-	const external = !targetRaw.startsWith(`${ORIGIN}/`);
-	let target = targetRaw;
-	let targetExists: boolean | null = null;
-	if (!external) {
-		target = servedUrl(targetRaw);
-		const match = new RegExp(`^${ORIGIN.replaceAll('.', '\\.')}/${lang}/(.*)$`).exec(target);
-		if (match) {
-			let docname = match[1];
-			if (docname === '' || docname.endsWith('/')) {
-				docname += 'index';
-			}
-			targetExists = docnames.has(docname);
-		} else {
-			targetExists = false;
-		}
-	}
-	return {
-		lang,
-		sourceFile,
-		sourceUrl: `/${servedUrl(sourceFile)}`,
-		sourceUrlWithHtml: `/${sourceFile}`,
-		targetRaw,
-		target,
-		external,
-		targetExists,
-	};
-};
-
-export const sha256 = (content: string): string => {
-	return createHash('sha256').update(content, 'utf8').digest('hex');
-};
-
-const ROOT_FILES = ['index.html', '404.html', 'robots.txt', 'sitemap_index.xml', '_headers'];
-
-export const extractRoot = async (repoRoot: string): Promise<RootFact> => {
-	const files: Record<string, { content: string; sha256: string }> = {};
-	for (const name of ROOT_FILES) {
-		const content = await Bun.file(`${repoRoot}/_add_to_build/${name}`).text();
-		files[name] = { content, sha256: sha256(content) };
-	}
-
-	const indexText = files['index.html'].content;
-	const noscript = /<noscript>[\s\S]*?content="0;url=([^"]+)"/i.exec(indexText);
-	if (!noscript) {
-		throw new Error('_add_to_build/index.html: no noscript refresh');
-	}
-	const noscriptRefresh = noscript[1];
-
-	const { languageMap, defaultLanguage } = readLanguageMap(indexText);
-
-	const indexRoot = parseHtml(indexText);
-	const body = indexRoot.querySelector('body');
-	const visibleText = body ? normalizeText(body.text) : '';
-	const hasVisibleFallback = visibleText.length > 0 || Boolean(indexRoot.querySelector('a'));
-
-	const notFoundRoot = parseHtml(files['404.html'].content);
-	const notFoundTitle = notFoundRoot.querySelector('title');
-	const notFoundCanonical = notFoundRoot.querySelector('link[rel="canonical"]');
-	const notFoundHtml = notFoundRoot.querySelector('html');
-	const notFoundRobots = notFoundRoot.querySelector('meta[name="robots"]');
-	const root404 = {
-		title: notFoundTitle ? normalizeText(notFoundTitle.text) : '',
-		canonical: notFoundCanonical ? (notFoundCanonical.getAttribute('href') ?? '').trim() : '',
-		htmlLang: notFoundHtml?.getAttribute('lang') ?? '',
-		noindex: (notFoundRobots?.getAttribute('content') ?? '').toLowerCase().includes('noindex'),
-	};
-
-	return {
-		files,
-		rootRedirect: {
-			noscriptRefresh,
-			languageMap,
-			defaultLanguage,
-			hasVisibleFallback,
-		},
-		root404,
-	};
-};
-
-const readLanguageMap = (
-	indexText: string,
-): {
-	languageMap: Record<string, string>;
-	defaultLanguage: string;
-} => {
-	const switchBody = /switch\s*\(language\)\s*\{([\s\S]*?)\n\s*\}/.exec(indexText);
-	if (!switchBody) {
-		throw new Error('_add_to_build/index.html: no language switch');
-	}
-	const languageMap: Record<string, string> = {};
-	let pending: string[] = [];
-	const token = /case\s+"([^"]+)":|return\s+"([^"]+)";/g;
-	let match: RegExpExecArray | null;
-	while ((match = token.exec(switchBody[1])) !== null) {
-		if (match[1]) {
-			pending.push(match[1]);
-		} else {
-			for (const key of pending) {
-				languageMap[key] = match[2];
-			}
-			pending = [];
-		}
-	}
-
-	const fallback = /return\s+"(https:\/\/help\.emeditor\.com\/[^"]+)"/.exec(
-		indexText.slice(switchBody.index + switchBody[0].length),
-	);
-	if (!fallback) {
-		throw new Error('_add_to_build/index.html: no default language return');
-	}
-	const defaultUrl = fallback[1];
-	const defaultMatch = /^https:\/\/help\.emeditor\.com\/([^/]+)\/$/.exec(defaultUrl);
-	if (!defaultMatch) {
-		throw new Error(`_add_to_build/index.html: unparsable default URL: ${defaultUrl}`);
-	}
-	const defaultLanguage = defaultMatch[1];
-
-	const requiredKeys = ['ja', 'ja-JP', 'ko', 'zh', 'zh-cn', 'zh-hans', 'zh-tw', 'zh-hant'];
-	for (const key of requiredKeys) {
-		if (!(key in languageMap)) {
-			throw new Error(`_add_to_build/index.html: language map is missing ${key}`);
-		}
-	}
-	if (defaultLanguage !== 'en') {
-		throw new Error(`_add_to_build/index.html: default language is ${defaultLanguage}, expected en`);
-	}
-	return { languageMap, defaultLanguage };
 };
 
 export const extractLocalized = (
