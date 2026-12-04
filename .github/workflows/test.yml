@@ -19,6 +19,8 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v6
         with:
+          # The shallow checkout keeps this workflow fast; footer and sitemap
+          # dates are approximate here, while deploy builds exact dates.
           persist-credentials: false
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2

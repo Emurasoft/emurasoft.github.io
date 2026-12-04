@@ -12,8 +12,42 @@ export interface IncludedText {
 
 const FENCE_OPEN = /^ {0,3}(`{3,}|~{3,})/;
 const FENCE_CLOSE = /^ {0,3}(`{3,}|~{3,})\s*$/;
+const INCLUDE_OPEN = /^ {0,3}(`{3,}|~{3,})\{include\}(?:[ \t]+(.*?))?[ \t]*$/;
 const HEADING = /^( {0,3})(#{1,6})(?=\s|$)/;
 const OPTION = /^\s*:[A-Za-z0-9_-]+:/;
+
+/**
+ * Absolute paths of the top-level `{include}` targets in a page's Markdown.
+ * This follows the fence rule the mdast plugin applies to root-level code
+ * nodes, so directives shown inside another fence are skipped.
+ */
+export const includeTargets = (markdown: string, pageDirectory: string): string[] => {
+	const targets: string[] = [];
+	let fence: { marker: string; length: number } | null = null;
+	for (const line of markdown.split(/\r?\n/)) {
+		if (fence !== null) {
+			const closing = FENCE_CLOSE.exec(line);
+			if (closing !== null && closing[1][0] === fence.marker && closing[1].length >= fence.length) {
+				fence = null;
+			}
+			continue;
+		}
+		const include = INCLUDE_OPEN.exec(line);
+		if (include !== null) {
+			const target = (include.at(2) ?? '').trim();
+			if (target !== '') {
+				targets.push(resolve(pageDirectory, target));
+			}
+			fence = { marker: include[1][0], length: include[1].length };
+			continue;
+		}
+		const opening = FENCE_OPEN.exec(line);
+		if (opening !== null) {
+			fence = { marker: opening[1][0], length: opening[1].length };
+		}
+	}
+	return targets;
+};
 
 /**
  * Shift included ATX headings so the first one nests under the last page

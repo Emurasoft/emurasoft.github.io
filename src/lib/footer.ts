@@ -1,7 +1,5 @@
-import lastmodData from '../data/lastmod.json';
+import { lastmodFor } from './git-dates';
 import type { Lang } from './langs';
-
-const LASTMOD = lastmodData as Record<Lang, Record<string, string>>;
 
 const FOOTER_TEMPLATES: Record<Lang, string> = {
 	en: '© Copyright {year} Emurasoft. Last updated on {date}.',
@@ -21,13 +19,14 @@ const COPYRIGHT_TEMPLATES: Record<Lang, string> = {
 
 const ENGLISH_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
-/** The footer text with the build year and the page's baseline last-updated date. */
-export const footerText = (lang: Lang, docname: string, now = new Date()): string => {
-	const dates = LASTMOD[lang];
-	if (!Object.hasOwn(dates, docname)) {
-		throw new Error(`Missing lastmod date for ${lang}/${docname}`);
-	}
-	const date = dates[docname].slice(0, 10);
+/** The footer text with the build year and the page's last-updated date. */
+export const footerText = async (lang: Lang, docname: string, now = new Date()): Promise<string> => {
+	return footerTextFromDate(lang, await lastmodFor(lang, docname), now);
+};
+
+/** Format a Git timestamp (`YYYY-MM-DDTHH:MM:SSZ`) as the localized footer line. */
+export const footerTextFromDate = (lang: Lang, timestamp: string, now = new Date()): string => {
+	const date = timestamp.slice(0, 10);
 	return FOOTER_TEMPLATES[lang]
 		.replaceAll('{year}', String(now.getUTCFullYear()))
 		.replaceAll('{date}', formatDate(lang, date));

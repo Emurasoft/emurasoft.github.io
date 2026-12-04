@@ -18,6 +18,8 @@ import {
 const DEFAULT_ROOT = 'dist/web';
 const FIXTURE = resolve(import.meta.dir, '../tests/fixtures/baseline');
 const MAX_REPORTED = 25;
+const ISO_TIMESTAMP = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
+const RESERVED_DOCNAMES = ['search', 'genindex'];
 
 const PAGE_FIELDS = [
 	'docname',
@@ -191,7 +193,7 @@ const checkSitemap = async (rootDir: string, lang: Lang, data: BaselineData): Pr
 		return problems;
 	}
 	const expected = data.sitemaps[lang];
-	const actual = extractSitemap(xml, docnameSets(data), new Set(['search', 'genindex']));
+	const actual = extractSitemap(xml, docnameSets(data), new Set(RESERVED_DOCNAMES));
 	compareField(problems, file, 'urls.length', expected.urls.length, actual.urls.length);
 	const actualByLoc = new Map(actual.urls.map((entry) => [entry.loc, entry]));
 	for (const entry of expected.urls) {
@@ -200,7 +202,6 @@ const checkSitemap = async (rootDir: string, lang: Lang, data: BaselineData): Pr
 			problems.push({ where: file, field: `urls[${entry.loc}]`, expected: entry.loc, actual: null });
 			continue;
 		}
-		compareField(problems, file, `urls[${entry.loc}].lastmod`, entry.lastmod, found.lastmod);
 		compareField(
 			problems,
 			file,
@@ -209,7 +210,21 @@ const checkSitemap = async (rootDir: string, lang: Lang, data: BaselineData): Pr
 			found.existingAlternates,
 		);
 	}
+	for (const entry of actual.urls) {
+		const field = `urls[${entry.loc}].lastmod`;
+		if (isReservedLoc(entry.loc)) {
+			compareField(problems, file, field, null, entry.lastmod);
+			continue;
+		}
+		if (entry.lastmod === null || !ISO_TIMESTAMP.test(entry.lastmod)) {
+			problems.push({ where: file, field, expected: 'an ISO timestamp', actual: entry.lastmod });
+		}
+	}
 	return problems;
+};
+
+const isReservedLoc = (loc: string): boolean => {
+	return RESERVED_DOCNAMES.some((docname) => loc.endsWith(`/${docname}`));
 };
 
 const checkGenerated = async (rootDir: string, lang: Lang, data: BaselineData): Promise<ParityProblem[]> => {

@@ -26,9 +26,24 @@ export const isExcluded = (record: string, field: string): boolean => {
 	return DELIBERATE_EXCLUSIONS.some((entry) => entry.record === record && entry.fields.some((name) => name === field));
 };
 
-/** Collapse whitespace and stamp the copyright year so parity survives a rollover. */
+const LAST_UPDATED_DATE_PATTERNS = [
+	/\b[A-Z][a-z]{2} \d{1,2}, \d{4}\b/g,
+	/\d{4}年\d{2}月\d{2}日/g,
+	/\d{4}년 \d{2}월 \d{2}일/g,
+	/\d{4} 年 \d{2} 月 \d{2} 日/g,
+];
+
+/**
+ * Collapse whitespace, then stamp the copyright year and the last-updated date
+ * so parity survives a rollover and the build's Git dates. The label and
+ * punctuation stay comparable in every language.
+ */
 export const normalizeFooterText = (text: string): string => {
-	return normalizeText(text).replaceAll(/\b\d{4}(?= Emurasoft)/g, 'YEAR');
+	let normalized = normalizeText(text).replaceAll(/\b\d{4}(?= Emurasoft)/g, 'YEAR');
+	for (const pattern of LAST_UPDATED_DATE_PATTERNS) {
+		normalized = normalized.replaceAll(pattern, 'DATE');
+	}
+	return normalized;
 };
 
 /** Map the frozen baseline's em dash to the en dash the site now uses in titles and descriptions. */

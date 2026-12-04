@@ -1,9 +1,7 @@
-import lastmodData from '../data/lastmod.json';
+import { lastmodFor } from './git-dates';
 import { canonicalUrl, RESERVED_ROUTES } from './help-url';
 import { LANGS, type Lang } from './langs';
 import { getDocnames, hasDocname } from './site';
-
-const LASTMOD = lastmodData as Record<Lang, Record<string, string>>;
 
 export interface SitemapAlternate {
 	lang: Lang;
@@ -19,16 +17,19 @@ export interface SitemapUrl {
 const RESERVED: readonly string[] = RESERVED_ROUTES;
 
 /** Every URL a language's sitemap lists, sorted by `loc`. */
-export const sitemapUrls = (lang: Lang): SitemapUrl[] => {
+export const sitemapUrls = async (lang: Lang): Promise<SitemapUrl[]> => {
 	const docnames = getDocnames(lang).list.filter((docname) => docname !== '404');
 	for (const route of RESERVED) {
 		docnames.push(route);
 	}
-	const urls = docnames.map((docname) => buildUrl(lang, docname));
+	const urls: SitemapUrl[] = [];
+	for (const docname of docnames) {
+		urls.push(await buildUrl(lang, docname));
+	}
 	return urls.toSorted((a, b) => compareLoc(a.loc, b.loc));
 };
 
-const buildUrl = (lang: Lang, docname: string): SitemapUrl => {
+const buildUrl = async (lang: Lang, docname: string): Promise<SitemapUrl> => {
 	const alternates: SitemapAlternate[] = [];
 	for (const other of LANGS) {
 		if (RESERVED.includes(docname) || hasDocname(other, docname)) {
@@ -37,20 +38,16 @@ const buildUrl = (lang: Lang, docname: string): SitemapUrl => {
 	}
 	return {
 		loc: canonicalUrl(lang, docname),
-		lastmod: readLastmod(lang, docname),
+		lastmod: await readLastmod(lang, docname),
 		alternates,
 	};
 };
 
-const readLastmod = (lang: Lang, docname: string): string | null => {
+const readLastmod = async (lang: Lang, docname: string): Promise<string | null> => {
 	if (RESERVED.includes(docname)) {
 		return null;
 	}
-	const dates = LASTMOD[lang];
-	if (!Object.hasOwn(dates, docname)) {
-		throw new Error(`Missing sitemap lastmod for ${lang}/${docname}`);
-	}
-	return dates[docname];
+	return lastmodFor(lang, docname);
 };
 
 const compareLoc = (a: string, b: string): number => {
