@@ -77,12 +77,28 @@
 }
 
 @layer components {
-	.page_toc li {
+	.page_toc li,
+	.sphinxsidebarwrapper .toctree-l1,
+	.sphinxsidebarwrapper .toctree-l2 {
 		@apply text-[0.9rem] leading-[1.2];
 	}
 
+	.page_toc a,
+	.sphinxsidebar a {
+		@apply box-border px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link;
+	}
+
 	.page_toc a {
-		@apply block box-border px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link;
+		@apply block;
+	}
+
+	/*
+	 * Basecoat's sidebar list applies outline-hidden to these links, so keyboard
+	 * focus has no ring. The inset offset stays inside the scrolling section,
+	 * whose overflow clips an outside ring.
+	 */
+	.sphinxsidebar a {
+		@apply focus-visible:outline-solid focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-link;
 	}
 
 	.footer {
