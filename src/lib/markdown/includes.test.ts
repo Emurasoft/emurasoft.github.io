@@ -1,11 +1,11 @@
 import { describe, expect, test } from 'bun:test';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import type { Code } from 'mdast';
 import { markdownToHtml } from 'satteri';
-import { expandInclude, helpIncludesPlugin, normalizeIncludedHeadings } from './includes';
+import { expandInclude, helpIncludesPlugin, includeTargets, normalizeIncludedHeadings } from './includes';
 
 const includeNode = (meta: string | null, value = ''): Code => {
 	return { type: 'code', lang: '{include}', meta, value };
@@ -59,6 +59,35 @@ describe('expandInclude', () => {
 		expect(() => expandInclude(includeNode('missing.txt'), '.', 'en/page.md', 0)).toThrow(
 			'Missing include file "missing.txt" in en/page.md',
 		);
+	});
+});
+
+describe('includeTargets', () => {
+	const directory = resolve('/', 'help', 'en', 'about');
+
+	test('resolves each directive relative to the page', () => {
+		const markdown = '```{include} ../../thirdPartyLicenses.txt\n```\n';
+		expect(includeTargets(markdown, directory)).toEqual([resolve(directory, '../../thirdPartyLicenses.txt')]);
+	});
+
+	test('collects multiple directives', () => {
+		const markdown = '```{include} one.txt\n```\n\n```{include} two.txt\n```\n';
+		expect(includeTargets(markdown, directory)).toEqual([resolve(directory, 'one.txt'), resolve(directory, 'two.txt')]);
+	});
+
+	test('ignores a directive inside another fence', () => {
+		const markdown = '```md\n```{include} inc.txt\n```\n```\n';
+		expect(includeTargets(markdown, directory)).toEqual([]);
+	});
+
+	test('handles tilde fences and CRLF', () => {
+		const markdown = '~~~{include} inc.txt\r\n~~~\r\n';
+		expect(includeTargets(markdown, directory)).toEqual([resolve(directory, 'inc.txt')]);
+	});
+
+	test('ignores an indented fence and an empty path', () => {
+		expect(includeTargets('    ```{include} inc.txt\n', directory)).toEqual([]);
+		expect(includeTargets('```{include}\n```\n', directory)).toEqual([]);
 	});
 });
 
