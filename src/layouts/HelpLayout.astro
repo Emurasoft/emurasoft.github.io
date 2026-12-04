@@ -48,6 +48,10 @@ const showToc = headings.length > 1;
 // stay out of the index. The Search, index, and 404 pages have no searchable
 // content of their own.
 const indexable = !['search', 'genindex', '404'].includes(docname);
+// Keep the 404 page out of search-engine indexes as well as Pagefind. The
+// Search and General Index pages have their own behavior: Search passes the
+// noindex prop, and General Index remains indexable.
+const noindexPage = noindex || docname === '404';
 const bodyAttributes: Record<string, string> = {};
 if (indexable) {
 	bodyAttributes['data-pagefind-body'] = '';
@@ -70,7 +74,7 @@ if (indexable) {
 			name="description"
 			content={`${title}${TITLE_SEPARATOR}${TITLE_SUFFIX[lang]}`}
 		/>
-		{noindex && (
+		{noindexPage && (
 			<meta
 				name="robots"
 				content="noindex"

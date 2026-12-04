@@ -9,6 +9,7 @@ import { loadBaseline, type BaselineData } from './parity/baseline';
 import {
 	compareField,
 	formatProblem,
+	isExcluded,
 	normalizeFooterText,
 	normalizeTitleSeparator,
 	resolveHeadingIds,
@@ -192,11 +193,11 @@ const checkSitemap = async (rootDir: string, lang: Lang, data: BaselineData): Pr
 		missingOutput(problems, file);
 		return problems;
 	}
-	const expected = data.sitemaps[lang];
+	const expectedUrls = data.sitemaps[lang].urls.filter((entry) => !isReservedLoc(entry.loc));
 	const actual = extractSitemap(xml, docnameSets(data), new Set(RESERVED_DOCNAMES));
-	compareField(problems, file, 'urls.length', expected.urls.length, actual.urls.length);
+	compareField(problems, file, 'urls.length', expectedUrls.length, actual.urls.length);
 	const actualByLoc = new Map(actual.urls.map((entry) => [entry.loc, entry]));
-	for (const entry of expected.urls) {
+	for (const entry of expectedUrls) {
 		const found = actualByLoc.get(entry.loc);
 		if (found === undefined) {
 			problems.push({ where: file, field: `urls[${entry.loc}]`, expected: entry.loc, actual: null });
@@ -213,7 +214,7 @@ const checkSitemap = async (rootDir: string, lang: Lang, data: BaselineData): Pr
 	for (const entry of actual.urls) {
 		const field = `urls[${entry.loc}].lastmod`;
 		if (isReservedLoc(entry.loc)) {
-			compareField(problems, file, field, null, entry.lastmod);
+			problems.push({ where: file, field: `urls[${entry.loc}]`, expected: 'a content page', actual: entry.loc });
 			continue;
 		}
 		if (entry.lastmod === null || !ISO_TIMESTAMP.test(entry.lastmod)) {
@@ -238,6 +239,9 @@ const checkGenerated = async (rootDir: string, lang: Lang, data: BaselineData): 
 	const actual = extractGenerated(search, genindex);
 	for (const name of ['search', 'genindex'] as const) {
 		for (const field of GENERATED_FIELDS) {
+			if (isExcluded(`${name} page`, field)) {
+				continue;
+			}
 			if (field === 'title') {
 				compareField(
 					problems,

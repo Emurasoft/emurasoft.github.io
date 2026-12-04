@@ -38,6 +38,46 @@ const isHtmlLink = (value: string): boolean => {
 	return link.pathname.toLowerCase().endsWith('.html');
 };
 
+const XML_ENTITIES: Record<string, string> = {
+	'&amp;': '&',
+	'&lt;': '<',
+	'&gt;': '>',
+	'&quot;': '"',
+	'&apos;': "'",
+};
+
+const unescapeXml = (value: string): string => {
+	return value.replaceAll(/&(?:amp|lt|gt|quot|apos);/g, (entity) => XML_ENTITIES[entity] ?? entity);
+};
+
+/** The page URLs a sitemap lists, ignoring child sitemap URLs in an index. */
+const sitemapPageUrls = (text: string): string[] => {
+	const locs: string[] = [];
+	for (const match of text.matchAll(/<loc>([^<]*)<\/loc>/g)) {
+		const loc = unescapeXml(match[1]).trim();
+		const path = loc.split(/[?#]/, 1)[0].toLowerCase();
+		if (loc !== '' && !path.endsWith('.xml')) {
+			locs.push(loc);
+		}
+	}
+	return locs;
+};
+
+/** The canonical URL of a page that carries a `noindex` robots meta tag. */
+const noindexCanonical = (text: string): string | null => {
+	if (!text.includes('noindex')) {
+		return null;
+	}
+	const root = parse(text);
+	const robots = root.querySelector('meta[name="robots"]');
+	const content = robots?.getAttribute('content') ?? '';
+	if (!/\bnoindex\b/.test(content)) {
+		return null;
+	}
+	const canonical = root.querySelector('link[rel="canonical"]')?.getAttribute('href')?.trim() ?? '';
+	return canonical === '' ? null : canonical;
+};
+
 const htmlLinks = (text: string): string[] => {
 	const links: string[] = [];
 	for (const element of parse(text).querySelectorAll('[href], [action]')) {
@@ -53,13 +93,31 @@ const htmlLinks = (text: string): string[] => {
 	return links;
 };
 
-const findProblems = async (rootDir: string): Promise<{ problems: Problem[]; htmlFiles: number; sitemaps: number }> => {
+export const findProblems = async (
+	rootDir: string,
+): Promise<{ problems: Problem[]; htmlFiles: number; sitemaps: number }> => {
 	const problems: Problem[] = [];
+	const sitemapUrls = new Set<string>();
+	let sitemaps = 0;
+	for await (const relative of new Glob('**/sitemap*.xml').scan({ cwd: rootDir })) {
+		sitemaps++;
+		const text = await Bun.file(join(rootDir, relative)).text();
+		if (text.includes('.html')) {
+			problems.push({ file: normalize(relative), link: 'sitemap contains a .html URL' });
+		}
+		for (const loc of sitemapPageUrls(text)) {
+			sitemapUrls.add(loc);
+		}
+	}
 	let htmlFiles = 0;
 	for await (const relative of new Glob('**/*.html').scan({ cwd: rootDir })) {
 		htmlFiles++;
 		const file = normalize(relative);
 		const text = await Bun.file(join(rootDir, relative)).text();
+		const noindex = noindexCanonical(text);
+		if (noindex !== null && sitemapUrls.has(noindex)) {
+			problems.push({ file, link: `sitemap lists a noindex page: ${noindex}` });
+		}
 		if (!text.toLowerCase().includes('.html')) {
 			continue;
 		}
@@ -67,14 +125,6 @@ const findProblems = async (rootDir: string): Promise<{ problems: Problem[]; htm
 			if (isHtmlLink(link)) {
 				problems.push({ file, link });
 			}
-		}
-	}
-	let sitemaps = 0;
-	for await (const relative of new Glob('**/sitemap*.xml').scan({ cwd: rootDir })) {
-		sitemaps++;
-		const text = await Bun.file(join(rootDir, relative)).text();
-		if (text.includes('.html')) {
-			problems.push({ file: normalize(relative), link: 'sitemap contains a .html URL' });
 		}
 	}
 	return { problems, htmlFiles, sitemaps };
@@ -98,4 +148,6 @@ const main = async (): Promise<void> => {
 	}
 };
 
-void main();
+if (import.meta.main) {
+	void main();
+}

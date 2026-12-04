@@ -10,6 +10,7 @@ export const DELIBERATE_EXCLUSIONS = [
 		reason: 'the root 404 adds noindex and the root adds a visible fallback link',
 	},
 	{ record: 'sitemap', fields: ['alternates'], reason: 'the raw hreflang map mixes in missing translations' },
+	{ record: 'genindex page', fields: ['noindex'], reason: 'the empty index page is noindex until it has content' },
 	{
 		record: 'redirect',
 		fields: ['targetRaw'],
