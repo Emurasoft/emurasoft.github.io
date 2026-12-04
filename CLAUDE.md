@@ -46,7 +46,7 @@ The deploy requires the repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scrip
 
 The workflow runs only on manual dispatch; pushes to `main` and tags do not deploy. Dispatch a release tag so the `version` written into the About page is the release number; dispatching a branch writes the branch name.
 
-`create-artifacts.yml` and `build-pdf.yml`, which publish the local Help ZIP archives and PDFs, are retired. They stay in the repository unused and still invoke Sphinx and Python if dispatched, which would fail because the Markdown source no longer sits at the Sphinx root. They do not participate in the site deploy.
+`create-artifacts.yml` builds the local Help ZIP archives with Bun from the Astro output and attaches them to the GitHub release on a tag push; a branch dispatch only uploads `archive.zip` as an Actions artifact. Run `bun run build`, then `bun run local-help`, to reproduce the archives locally. The command rewrites `dist/web` into the self-contained tree `dist/local-help/Help/<lang>/` and writes `archive.zip` plus one ZIP per language beside it; it never modifies `dist/web`. `bun run test:local-help` checks the tree over `file://` with Playwright. `build-pdf.yml`, which published PDFs, remains retired because the PDFs still need Sphinx and Python.
 
 The Worker attaches `help.emeditor.com` as a Custom Domain through the `routes` entry in `wrangler.jsonc`, so the site is served at that hostname and at https://emeditor-help.makoto-679.workers.dev. Cloudflare manages the DNS record and certificate for the hostname. A Custom Domain cannot be created while a CNAME exists for the hostname, so if the domain is ever re-pointed, delete the existing DNS record first.
 
