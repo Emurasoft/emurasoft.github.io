@@ -6,7 +6,7 @@ import type { HelpHastTree } from './transform';
 
 const DOCNAMES = ['index', 'guide/index', 'guide/page', 'guide/other', 'guide/parent', 'guide/child'];
 
-export function makeContext(overrides: Partial<HelpTransformContext> = {}): HelpTransformContext {
+export const makeContext = (overrides: Partial<HelpTransformContext> = {}): HelpTransformContext => {
 	const index = new Map<string, ContentIndexItem>();
 	for (const docname of DOCNAMES) {
 		index.set(docname, {
@@ -31,8 +31,8 @@ export function makeContext(overrides: Partial<HelpTransformContext> = {}): Help
 		imageExists: () => true,
 		...overrides,
 	};
-}
+};
 
-export function hastTree(markdown: string): HelpHastTree {
+export const hastTree = (markdown: string): HelpHastTree => {
 	return markdownToHast(markdown) as unknown as HelpHastTree;
-}
+};

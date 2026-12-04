@@ -12,7 +12,7 @@ const RUNTIME_URL = 'https://help-local.invalid/pagefind.js';
  * `export` statement and uses `import.meta`, which is a syntax error in a
  * classic script, so both must be rewritten.
  */
-export function buildRuntimeScript(source: string): string {
+export const buildRuntimeScript = (source: string): string => {
 	const exports = [...source.matchAll(/export\s*\{([^}]*)\}/g)];
 	if (exports.length !== 1) {
 		throw new Error('local-help: unsupported Pagefind runtime (expected one export statement)');
@@ -40,10 +40,10 @@ export function buildRuntimeScript(source: string): string {
 		throw new Error('local-help: unsupported Pagefind runtime (exports were not rewritten)');
 	}
 	return `(function(){"use strict";\n${body}\n})();\n`;
-}
+};
 
 /** Whether one file in a Pagefind bundle must be embedded for offline search. */
-export function isIndexFile(relative: string): boolean {
+export const isIndexFile = (relative: string): boolean => {
 	const path = relative.split('\\').join('/');
 	if (path === 'pagefind-entry.json') {
 		return true;
@@ -61,15 +61,15 @@ export function isIndexFile(relative: string): boolean {
 		return true;
 	}
 	return false;
-}
+};
 
 /** One classic script holding a language's index bytes, keyed by path. */
-export function buildDataScript(lang: string, files: Record<string, string>): string {
+export const buildDataScript = (lang: string, files: Record<string, string>): string => {
 	return `globalThis.__PAGEFIND_LOCAL_FILES=Object.assign(globalThis.__PAGEFIND_LOCAL_FILES||{},${JSON.stringify({ [lang]: files })});\n`;
-}
+};
 
 /** Load the offline runtime and the current language's data. */
-export function injectSearchScripts(html: string): string {
+export const injectSearchScripts = (html: string): string => {
 	const match = /<\/head>/i.exec(html);
 	if (match === null) {
 		throw new Error('local-help: search page has no </head>');
@@ -79,4 +79,4 @@ export function injectSearchScripts(html: string): string {
 		'<script defer src="pagefind-offline-data.js"></script>',
 	].join('\n');
 	return `${html.slice(0, match.index)}${tags}\n${html.slice(match.index)}`;
-}
+};

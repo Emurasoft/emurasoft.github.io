@@ -20,18 +20,18 @@ interface ScanResult {
 	problems: Problem[];
 }
 
-function normalize(path: string): string {
+const normalize = (path: string): string => {
 	return path.split('\\').join('/');
-}
+};
 
-function loadAllowlist(): ReadonlySet<string> {
+const loadAllowlist = (): ReadonlySet<string> => {
 	if (!Array.isArray(allowlistData) || !allowlistData.every((item) => typeof item === 'string')) {
 		throw new Error('Invalid link allowlist');
 	}
 	return new Set(allowlistData);
-}
+};
 
-async function scan(rootDir: string): Promise<ScanResult> {
+const scan = async (rootDir: string): Promise<ScanResult> => {
 	const allowlist = loadAllowlist();
 	const problems: Problem[] = [];
 	let htmlFiles = 0;
@@ -62,9 +62,9 @@ async function scan(rootDir: string): Promise<ScanResult> {
 		}
 	}
 	return { htmlFiles, links, problems };
-}
+};
 
-async function main(): Promise<void> {
+const main = async (): Promise<void> => {
 	const rootArg = process.argv[2] ?? DEFAULT_ROOT;
 	const rootDir = resolve(process.cwd(), rootArg);
 	if (!existsSync(rootDir)) {
@@ -83,6 +83,6 @@ async function main(): Promise<void> {
 	if (problems.length > 0) {
 		process.exitCode = 1;
 	}
-}
+};
 
 void main();

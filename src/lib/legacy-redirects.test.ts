@@ -34,12 +34,12 @@ const EXPECTED_COUNTS: Record<Lang, number> = {
 	'zh-tw': 2490,
 };
 
-function baseline(): BaselineRedirect[] {
+const baseline = (): BaselineRedirect[] => {
 	const path = resolve(process.cwd(), 'tests/fixtures/baseline/redirects.json');
 	return JSON.parse(readFileSync(path, 'utf8')) as BaselineRedirect[];
-}
+};
 
-function realPageOutputs(): Set<string> {
+const realPageOutputs = (): Set<string> => {
 	const outputs = new Set<string>();
 	for (const lang of LANGS) {
 		const path = resolve(process.cwd(), `tests/fixtures/baseline/pages/${lang}.jsonl`);
@@ -51,7 +51,7 @@ function realPageOutputs(): Set<string> {
 		}
 	}
 	return outputs;
-}
+};
 
 describe('legacy redirect manifest', () => {
 	test('has the baseline size and per-language counts', () => {

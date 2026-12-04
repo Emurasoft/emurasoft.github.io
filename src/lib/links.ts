@@ -9,13 +9,13 @@ interface SplitHref {
 	fragment: string;
 }
 
-export function resolveHelpLink(
+export const resolveHelpLink = (
 	fromDocname: string,
 	href: string,
 	lang: Lang,
 	index: Map<string, ContentIndexItem>,
 	allowlist?: ReadonlySet<string>,
-): string {
+): string => {
 	const trimmed = href.trim();
 	if (trimmed === '' || trimmed.startsWith('#') || trimmed.startsWith('/') || isExternalHref(trimmed)) {
 		return href;
@@ -41,17 +41,17 @@ export function resolveHelpLink(
 		}
 	}
 	return `${servedHref(lang, docname)}${parts.query}${parts.fragment}`;
-}
+};
 
-function sectionIndex(docname: string): string {
+const sectionIndex = (docname: string): string => {
 	const trimmed = docname.replace(/\/+$/, '');
 	if (trimmed === '' || trimmed === '.') {
 		return 'index';
 	}
 	return `${trimmed}/index`;
-}
+};
 
-function splitHref(href: string): SplitHref {
+const splitHref = (href: string): SplitHref => {
 	let path = href;
 	let fragment = '';
 	const hash = path.indexOf('#');
@@ -66,4 +66,4 @@ function splitHref(href: string): SplitHref {
 		path = path.slice(0, question);
 	}
 	return { path, query, fragment };
-}
+};

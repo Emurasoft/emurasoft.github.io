@@ -30,34 +30,34 @@ const MONTHS: Record<string, string | undefined> = {
 	Dec: '12',
 };
 
-function readPages(lang: Lang): PageRecord[] {
+const readPages = (lang: Lang): PageRecord[] => {
 	const path = resolve(ROOT, `tests/fixtures/baseline/pages/${lang}.jsonl`);
 	return readFileSync(path, 'utf8')
 		.split(/\r?\n/)
 		.filter((line) => line.length > 0)
 		.map((line) => JSON.parse(line) as PageRecord);
-}
+};
 
-function readSitemap(lang: Lang): Sitemap {
+const readSitemap = (lang: Lang): Sitemap => {
 	const path = resolve(ROOT, `tests/fixtures/baseline/sitemaps/${lang}.json`);
 	return JSON.parse(readFileSync(path, 'utf8')) as Sitemap;
-}
+};
 
-function isReserved(lang: Lang, loc: string): boolean {
+const isReserved = (lang: Lang, loc: string): boolean => {
 	return RESERVED_ROUTES.some((route) => loc === canonicalUrl(lang, route));
-}
+};
 
 const TIMESTAMP = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
 
 /** Keep the baseline timestamp so the sitemap can reproduce it verbatim. */
-function readTimestamp(lastmod: string | undefined, loc: string): string {
+const readTimestamp = (lastmod: string | undefined, loc: string): string => {
 	if (lastmod === undefined || !TIMESTAMP.test(lastmod)) {
 		throw new Error(`Invalid sitemap lastmod for ${loc}: ${String(lastmod)}`);
 	}
 	return lastmod;
-}
+};
 
-function dateFromEnglishFooter(footer: string): string {
+const dateFromEnglishFooter = (footer: string): string => {
 	const match = /Last updated on ([A-Z][a-z]{2}) (\d{1,2}), (\d{4})\./.exec(footer);
 	if (match === null) {
 		throw new Error(`Cannot read the 404 lastmod date from its footer: ${footer}`);
@@ -67,9 +67,9 @@ function dateFromEnglishFooter(footer: string): string {
 		throw new Error(`Unknown month in the 404 footer: ${footer}`);
 	}
 	return `${match[3]}-${month}-${match[2].padStart(2, '0')}`;
-}
+};
 
-function buildLanguageDates(lang: Lang): Record<string, string> {
+const buildLanguageDates = (lang: Lang): Record<string, string> => {
 	const pages = readPages(lang);
 	const urlToDocname = new Map<string, string>();
 	for (const page of pages) {
@@ -97,15 +97,15 @@ function buildLanguageDates(lang: Lang): Record<string, string> {
 		throw new Error(`Missing lastmod date for ${lang}/${page.docname}`);
 	}
 	return dates;
-}
+};
 
-function sortKeys(values: Record<string, string>): Record<string, string> {
+const sortKeys = (values: Record<string, string>): Record<string, string> => {
 	const sorted: Record<string, string> = {};
 	for (const key of Object.keys(values).toSorted()) {
 		sorted[key] = values[key];
 	}
 	return sorted;
-}
+};
 
 const lastmod = {} as Record<Lang, Record<string, string>>;
 for (const lang of LANGS) {

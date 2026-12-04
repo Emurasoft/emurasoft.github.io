@@ -23,7 +23,7 @@ const WRITE_LIMIT = 32;
  * generated once from `_add_to_build`; this build only expands the committed
  * data, so the source tree is no longer part of the build input.
  */
-export function redirectsIntegration(): AstroIntegration {
+export const redirectsIntegration = (): AstroIntegration => {
 	return {
 		name: 'help-redirects',
 		hooks: {
@@ -53,9 +53,9 @@ export function redirectsIntegration(): AstroIntegration {
 			},
 		},
 	};
-}
+};
 
-function collectRealOutputs(): Set<string> {
+const collectRealOutputs = (): Set<string> => {
 	const outputs = new Set<string>(['index.html', '404.html']);
 	for (const lang of LANGS) {
 		outputs.add(`${lang}/index.html`);
@@ -66,4 +66,4 @@ function collectRealOutputs(): Set<string> {
 		}
 	}
 	return outputs;
-}
+};

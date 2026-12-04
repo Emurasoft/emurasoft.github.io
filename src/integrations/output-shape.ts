@@ -11,7 +11,7 @@ import { listSectionDocnames } from '../lib/site';
  * `en/index.html` and `en/cmd/index.html`. Move the files into place after the
  * build so the output shape matches the Worker's URL handling.
  */
-export function outputShapeIntegration(): AstroIntegration {
+export const outputShapeIntegration = (): AstroIntegration => {
 	return {
 		name: 'help-output-shape',
 		hooks: {
@@ -31,9 +31,9 @@ export function outputShapeIntegration(): AstroIntegration {
 			},
 		},
 	};
-}
+};
 
-function moveOutput(from: string, to: string): void {
+const moveOutput = (from: string, to: string): void => {
 	if (!existsSync(from)) {
 		throw new Error(`Expected build output is missing: ${from}`);
 	}
@@ -42,4 +42,4 @@ function moveOutput(from: string, to: string): void {
 	}
 	mkdirSync(dirname(to), { recursive: true });
 	renameSync(from, to);
-}
+};

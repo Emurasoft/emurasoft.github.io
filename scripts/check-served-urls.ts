@@ -12,12 +12,12 @@ interface Problem {
 	link: string;
 }
 
-function normalize(path: string): string {
+const normalize = (path: string): string => {
 	return path.split('\\').join('/');
-}
+};
 
 /** Match the check in help_urls.py: a served link must not name a `.html` file. */
-function isHtmlLink(value: string): boolean {
+const isHtmlLink = (value: string): boolean => {
 	const trimmed = value.trim();
 	if (trimmed.length === 0 || trimmed.startsWith('#')) {
 		return false;
@@ -36,9 +36,9 @@ function isHtmlLink(value: string): boolean {
 		return false;
 	}
 	return link.pathname.toLowerCase().endsWith('.html');
-}
+};
 
-function htmlLinks(text: string): string[] {
+const htmlLinks = (text: string): string[] => {
 	const links: string[] = [];
 	for (const element of parse(text).querySelectorAll('[href], [action]')) {
 		const href = element.getAttribute('href');
@@ -51,9 +51,9 @@ function htmlLinks(text: string): string[] {
 		}
 	}
 	return links;
-}
+};
 
-async function findProblems(rootDir: string): Promise<{ problems: Problem[]; htmlFiles: number; sitemaps: number }> {
+const findProblems = async (rootDir: string): Promise<{ problems: Problem[]; htmlFiles: number; sitemaps: number }> => {
 	const problems: Problem[] = [];
 	let htmlFiles = 0;
 	for await (const relative of new Glob('**/*.html').scan({ cwd: rootDir })) {
@@ -78,9 +78,9 @@ async function findProblems(rootDir: string): Promise<{ problems: Problem[]; htm
 		}
 	}
 	return { problems, htmlFiles, sitemaps };
-}
+};
 
-async function main(): Promise<void> {
+const main = async (): Promise<void> => {
 	const rootArg = process.argv[2] ?? DEFAULT_ROOT;
 	const rootDir = resolve(process.cwd(), rootArg);
 	if (!existsSync(rootDir)) {
@@ -96,6 +96,6 @@ async function main(): Promise<void> {
 	if (problems.length > 0) {
 		process.exitCode = 1;
 	}
-}
+};
 
 void main();

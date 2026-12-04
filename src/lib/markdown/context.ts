@@ -30,7 +30,7 @@ let allowlist: ReadonlySet<string> | null = null;
 let version: string | null = null;
 
 /** The Help page a file URL belongs to, or null outside the content root. */
-export function helpPageInfo(fileURL: URL | undefined): HelpPageInfo | null {
+export const helpPageInfo = (fileURL: URL | undefined): HelpPageInfo | null => {
 	if (fileURL === undefined) {
 		return null;
 	}
@@ -53,10 +53,10 @@ export function helpPageInfo(fileURL: URL | undefined): HelpPageInfo | null {
 	}
 	const docname = parts.slice(1).join('/').replace(/\.md$/, '');
 	return { lang, docname, sourcePath: `${lang}/${docname}.md` };
-}
+};
 
 /** Build the transform context for a Help page, or null outside the content root. */
-export function createHelpContext(fileURL: URL | undefined): HelpTransformContext | null {
+export const createHelpContext = (fileURL: URL | undefined): HelpTransformContext | null => {
 	const page = helpPageInfo(fileURL);
 	if (page === null) {
 		return null;
@@ -71,9 +71,9 @@ export function createHelpContext(fileURL: URL | undefined): HelpTransformContex
 		allowlist: loadAllowlist(),
 		imageExists: (basename) => imageFileExists(page.lang, basename),
 	};
-}
+};
 
-export function loadAllowlist(): ReadonlySet<string> {
+export const loadAllowlist = (): ReadonlySet<string> => {
 	if (allowlist !== null) {
 		return allowlist;
 	}
@@ -83,15 +83,15 @@ export function loadAllowlist(): ReadonlySet<string> {
 	}
 	allowlist = new Set(parsed);
 	return allowlist;
-}
+};
 
-export function imageFileExists(lang: Lang, basename: string): boolean {
+export const imageFileExists = (lang: Lang, basename: string): boolean => {
 	return existsSync(resolve(process.cwd(), 'public', lang, '_images', basename));
-}
+};
 
-function readHelpVersion(): string {
+const readHelpVersion = (): string => {
 	if (version === null) {
 		version = readVersion('version');
 	}
 	return version;
-}
+};

@@ -15,7 +15,7 @@ export interface PageTocNode extends PageTocItem {
  * in the document outline rather than by the Markdown heading level, so a
  * skipped level (an h3 directly after the h1) becomes the first section level.
  */
-export function buildPageToc(headings: readonly PageHeading[]): PageTocItem[] {
+export const buildPageToc = (headings: readonly PageHeading[]): PageTocItem[] => {
 	const items: PageTocItem[] = [];
 	const openLevels: number[] = [];
 	for (const heading of headings) {
@@ -34,10 +34,10 @@ export function buildPageToc(headings: readonly PageHeading[]): PageTocItem[] {
 		items.push({ level, text: normalizeHeadingText(heading.text), href });
 	}
 	return items;
-}
+};
 
 /** Nest a flat page contents list by section level, matching Sphinx's tree. */
-export function buildPageTocTree(items: readonly PageTocItem[]): PageTocNode[] {
+export const buildPageTocTree = (items: readonly PageTocItem[]): PageTocNode[] => {
 	const roots: PageTocNode[] = [];
 	const stack: PageTocNode[] = [];
 	for (const item of items) {
@@ -53,8 +53,8 @@ export function buildPageTocTree(items: readonly PageTocItem[]): PageTocNode[] {
 		stack.push(node);
 	}
 	return roots;
-}
+};
 
-function normalizeHeadingText(text: string): string {
+const normalizeHeadingText = (text: string): string => {
 	return text.replaceAll(/\s+/g, ' ').trim();
-}
+};

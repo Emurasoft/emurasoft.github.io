@@ -123,33 +123,33 @@ interface FailedRequestEntry {
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../..');
 
-function round(value: number): number {
+const round = (value: number): number => {
 	return Math.round(value * 100) / 100;
-}
+};
 
-function printJson(value: unknown): void {
+const printJson = (value: unknown): void => {
 	console.log(JSON.stringify(value, null, 2));
-}
+};
 
-function isSameViewport(left: Viewport, right: Viewport): boolean {
+const isSameViewport = (left: Viewport, right: Viewport): boolean => {
 	return left.width === right.width && left.height === right.height;
-}
+};
 
-function roundBox(box: Box): Box {
+const roundBox = (box: Box): Box => {
 	return {
 		x: round(box.x),
 		y: round(box.y),
 		width: round(box.width),
 		height: round(box.height),
 	};
-}
+};
 
-function truncate(value: string, maxLength: number): string {
+const truncate = (value: string, maxLength: number): string => {
 	if (value.length <= maxLength) {
 		return value;
 	}
 	return `${value.slice(0, maxLength)}…`;
-}
+};
 
 interface ServerProbe {
 	listening: boolean;
@@ -161,7 +161,7 @@ interface ServerProbe {
  * is running but failing, which is a different situation from "nothing is
  * there": starting a second dev server in that case only trips Astro's lock.
  */
-async function probeServer(baseUrl: string): Promise<ServerProbe> {
+const probeServer = async (baseUrl: string): Promise<ServerProbe> => {
 	try {
 		const response = await fetch(baseUrl, { signal: AbortSignal.timeout(2000) });
 		// Only the status matters; release the connection instead of streaming a page.
@@ -170,13 +170,13 @@ async function probeServer(baseUrl: string): Promise<ServerProbe> {
 	} catch {
 		return { listening: false, status: null };
 	}
-}
+};
 
-function isHealthy(probe: ServerProbe): boolean {
+const isHealthy = (probe: ServerProbe): boolean => {
 	return probe.listening && probe.status !== null && probe.status < UNHEALTHY_STATUS;
-}
+};
 
-async function waitForHealthy(baseUrl: string, timeoutMs: number): Promise<ServerProbe> {
+const waitForHealthy = async (baseUrl: string, timeoutMs: number): Promise<ServerProbe> => {
 	const deadline = Date.now() + timeoutMs;
 	let probe = await probeServer(baseUrl);
 	while (Date.now() < deadline && !isHealthy(probe)) {
@@ -184,25 +184,25 @@ async function waitForHealthy(baseUrl: string, timeoutMs: number): Promise<Serve
 		probe = await probeServer(baseUrl);
 	}
 	return probe;
-}
+};
 
-async function readLogTail(logFile: string): Promise<string> {
+const readLogTail = async (logFile: string): Promise<string> => {
 	try {
 		const content = await readFile(logFile, 'utf8');
 		return content.slice(-2000);
 	} catch {
 		return '';
 	}
-}
+};
 
-function describeStartFailure(tail: string): string {
+const describeStartFailure = (tail: string): string => {
 	if (tail.includes('Another astro dev server is already running')) {
 		return `Astro refused to start because another dev server already holds the lock. Stop it with "bun run astro dev stop", or set "baseUrl" in the plan to the server that is running.\n${tail}`;
 	}
 	return `The dev server exited before it was ready.\n${tail}`;
-}
+};
 
-async function ensureServer(baseUrl: string): Promise<ServerInfo> {
+const ensureServer = async (baseUrl: string): Promise<ServerInfo> => {
 	const existing = await probeServer(baseUrl);
 	if (existing.listening) {
 		if (isHealthy(existing)) {
@@ -258,9 +258,9 @@ async function ensureServer(baseUrl: string): Promise<ServerInfo> {
 
 	const tail = await readLogTail(logFile);
 	throw new Error(`The dev server did not become ready at ${baseUrl}.\n${tail}`);
-}
+};
 
-async function readPidFile(): Promise<number | null> {
+const readPidFile = async (): Promise<number | null> => {
 	try {
 		const pid = Number.parseInt((await readFile(PID_FILE, 'utf8')).trim(), 10);
 		if (Number.isInteger(pid) && pid > 0) {
@@ -270,18 +270,18 @@ async function readPidFile(): Promise<number | null> {
 	} catch {
 		return null;
 	}
-}
+};
 
-function isRunning(pid: number): boolean {
+const isRunning = (pid: number): boolean => {
 	try {
 		process.kill(pid, 0);
 		return true;
 	} catch {
 		return false;
 	}
-}
+};
 
-function killTree(pid: number): void {
+const killTree = (pid: number): void => {
 	// Astro runs as a child of the process started here, so the whole tree has
 	// to go or the port stays bound.
 	if (process.platform === 'win32') {
@@ -289,14 +289,14 @@ function killTree(pid: number): void {
 		return;
 	}
 	process.kill(pid);
-}
+};
 
 /*
  * Stop is the only way to stop this server. Because it started with
  * --ignore-lock, `bun run astro dev stop` would stop the developer's server
  * instead.
  */
-async function stopServer(): Promise<void> {
+const stopServer = async (): Promise<void> => {
 	const probe = await probeServer(DEFAULT_BASE_URL);
 	if (!probe.listening) {
 		printJson({ stopped: false, reason: `Nothing is listening on port ${SERVER_PORT}.` });
@@ -313,7 +313,7 @@ async function stopServer(): Promise<void> {
 	killTree(pid);
 	await rm(PID_FILE, { force: true });
 	printJson({ stopped: true, pid, port: SERVER_PORT });
-}
+};
 
 /** The selector's matches, and which of them a read action should look at. */
 interface Selection {
@@ -329,7 +329,7 @@ interface Selection {
  * not showing, and the result reports both counts, because a selector that
  * matched several hidden elements is itself worth knowing about.
  */
-async function selectElements(locator: Locator, limit: number, visibleOnly: boolean): Promise<Selection> {
+const selectElements = async (locator: Locator, limit: number, visibleOnly: boolean): Promise<Selection> => {
 	const matches = await locator.count();
 	if (!visibleOnly) {
 		const shown = Math.min(matches, limit);
@@ -359,14 +359,14 @@ async function selectElements(locator: Locator, limit: number, visibleOnly: bool
 		}
 	}
 	return { matches, visibleMatches, indices };
-}
+};
 
-async function collectSelected<T>(
+const collectSelected = async <T>(
 	locator: Locator,
 	limit: number,
 	visibleOnly: boolean,
 	map: (item: Locator) => Promise<T>,
-): Promise<Collected<T>> {
+): Promise<Collected<T>> => {
 	const selection = await selectElements(locator, limit, visibleOnly);
 	// Reads do not depend on each other, so gather them together rather than one
 	// browser round trip at a time. Promise.all keeps the selector's order.
@@ -375,17 +375,17 @@ async function collectSelected<T>(
 		return { matches: selection.matches, values };
 	}
 	return { matches: selection.matches, visibleMatches: selection.visibleMatches, values };
-}
+};
 
 interface ElementInfo {
 	visible: boolean;
 	box: Box | null;
 }
 
-async function describeElements(
+const describeElements = async (
 	locator: Locator,
 	limit: number,
-): Promise<{ matches: number; elements: ElementInfo[] }> {
+): Promise<{ matches: number; elements: ElementInfo[] }> => {
 	const { matches, values } = await collectSelected(locator, limit, false, async (item) => {
 		const visible = await item.isVisible();
 		const box = await item.boundingBox();
@@ -395,14 +395,14 @@ async function describeElements(
 		return { visible, box: roundBox(box) };
 	});
 	return { matches, elements: values };
-}
+};
 
-function collectStyles(
+const collectStyles = (
 	locator: Locator,
 	limit: number,
 	properties: string[],
 	pseudo: string | undefined,
-): Promise<Collected<Record<string, string>>> {
+): Promise<Collected<Record<string, string>>> => {
 	return collectSelected(locator, limit, false, (item) =>
 		item.evaluate(
 			(element, options) => {
@@ -416,14 +416,14 @@ function collectStyles(
 			{ properties, pseudo },
 		),
 	);
-}
+};
 
-function collectText(
+const collectText = (
 	locator: Locator,
 	limit: number,
 	mode: 'innerText' | 'textContent',
 	visibleOnly: boolean,
-): Promise<Collected<string>> {
+): Promise<Collected<string>> => {
 	return collectSelected(locator, limit, visibleOnly, async (item) => {
 		const value: string = await item.evaluate((element, textMode) => {
 			if (textMode === 'innerText') {
@@ -433,15 +433,15 @@ function collectText(
 		}, mode);
 		return value.trim();
 	});
-}
+};
 
-function collectHtml(
+const collectHtml = (
 	locator: Locator,
 	limit: number,
 	mode: 'inner' | 'outer',
 	maxLength: number,
 	visibleOnly: boolean,
-): Promise<Collected<string>> {
+): Promise<Collected<string>> => {
 	return collectSelected(locator, limit, visibleOnly, async (item) => {
 		const value: string = await item.evaluate((element, htmlMode) => {
 			if (htmlMode === 'outer') {
@@ -451,14 +451,14 @@ function collectHtml(
 		}, mode);
 		return truncate(value, maxLength);
 	});
-}
+};
 
-function collectAttributes(
+const collectAttributes = (
 	locator: Locator,
 	limit: number,
 	names: string[],
 	visibleOnly: boolean,
-): Promise<Collected<Record<string, string | null>>> {
+): Promise<Collected<Record<string, string | null>>> => {
 	return collectSelected(locator, limit, visibleOnly, async (item) => {
 		const entry: Record<string, string | null> = {};
 		for (const name of names) {
@@ -466,16 +466,16 @@ function collectAttributes(
 		}
 		return entry;
 	});
-}
+};
 
-function collectAria(locator: Locator, limit: number): Promise<Collected<string>> {
+const collectAria = (locator: Locator, limit: number): Promise<Collected<string>> => {
 	return collectSelected(locator, limit, false, (item) => item.ariaSnapshot());
-}
+};
 
-function defaultScreenshotPath(): string {
+const defaultScreenshotPath = (): string => {
 	const stamp = new Date().toISOString().replaceAll(/[:.]/g, '-');
 	return path.join(SCREENSHOT_DIR, `shot-${stamp}.png`);
-}
+};
 
 type InteractionAction = Extract<Action, { type: 'click' | 'hover' | 'focus' | 'press' | 'wait' | 'goto' }>;
 
@@ -489,12 +489,12 @@ interface RunState {
 	pointer: { selector: string; index: number } | null;
 }
 
-async function runInteraction(
+const runInteraction = async (
 	page: Page,
 	action: InteractionAction,
 	state: RunState,
 	context: Context,
-): Promise<Record<string, unknown>> {
+): Promise<Record<string, unknown>> => {
 	switch (action.type) {
 		case 'click': {
 			const index = action.index ?? 0;
@@ -544,12 +544,12 @@ async function runInteraction(
 			return { url: page.url() };
 		}
 	}
-}
+};
 
-async function runScreenshot(
+const runScreenshot = async (
 	page: Page,
 	action: Extract<Action, { type: 'screenshot' }>,
-): Promise<Record<string, unknown>> {
+): Promise<Record<string, unknown>> => {
 	const outputPath = action.path ?? defaultScreenshotPath();
 	await mkdir(path.dirname(outputPath), { recursive: true });
 	if (action.selector !== undefined) {
@@ -568,14 +568,14 @@ async function runScreenshot(
 	}
 	await page.screenshot({ path: outputPath, fullPage: action.fullPage ?? false });
 	return { path: path.resolve(outputPath) };
-}
+};
 
 type ReadAction = Extract<
 	Action,
 	{ type: 'measure' | 'styles' | 'text' | 'html' | 'attr' | 'count' | 'exists' | 'aria' }
 >;
 
-async function runRead(page: Page, action: ReadAction, limit: number): Promise<Record<string, unknown>> {
+const runRead = async (page: Page, action: ReadAction, limit: number): Promise<Record<string, unknown>> => {
 	switch (action.type) {
 		case 'measure': {
 			const result = await describeElements(page.locator(action.selector), limit);
@@ -626,14 +626,14 @@ async function runRead(page: Page, action: ReadAction, limit: number): Promise<R
 			return { selector: action.selector, ...collected };
 		}
 	}
-}
+};
 
 /*
  * An empty result is ambiguous on its own: a mistyped selector and an element
  * that is genuinely absent look identical. Say which one the caller is looking
  * at, because deciding whether an element exists is usually the point of the run.
  */
-function withMatchNote(result: Record<string, unknown>): Record<string, unknown> {
+const withMatchNote = (result: Record<string, unknown>): Record<string, unknown> => {
 	const matched = result.matches;
 	if (typeof matched === 'number' && matched === 0) {
 		return { ...result, note: 'No element matched; check the selector before concluding it is absent.' };
@@ -646,14 +646,14 @@ function withMatchNote(result: Record<string, unknown>): Record<string, unknown>
 		};
 	}
 	return result;
-}
+};
 
-async function runAction(
+const runAction = async (
 	page: Page,
 	action: Action,
 	state: RunState,
 	context: Context,
-): Promise<Record<string, unknown>> {
+): Promise<Record<string, unknown>> => {
 	let limit = DEFAULT_LIMIT;
 	if ('limit' in action && action.limit !== undefined) {
 		limit = action.limit;
@@ -712,15 +712,15 @@ async function runAction(
 			throw new Error(`Unsupported action: ${JSON.stringify(action)}`);
 		}
 	}
-}
+};
 
-function attachListeners(
+const attachListeners = (
 	page: Page,
 	consoleMode: 'none' | 'errors' | 'all',
 	messages: ConsoleEntry[],
 	errors: PageErrorEntry[],
 	failedRequests: FailedRequestEntry[],
-): void {
+): void => {
 	page.on('console', (message) => {
 		if (consoleMode === 'none' || messages.length >= MAX_MESSAGES) {
 			return;
@@ -747,9 +747,9 @@ function attachListeners(
 			failure: failure === null ? 'unknown' : failure.errorText,
 		});
 	});
-}
+};
 
-function printUsage(): void {
+const printUsage = (): void => {
 	console.error(`Usage: bun .claude/skills/playwright-check/scripts/probe.ts <plan.json>
        bun .claude/skills/playwright-check/scripts/probe.ts --stop
 
@@ -783,25 +783,25 @@ The skill measures its own dev server on port 4330, beside any server on 4321.
 Stop it with --stop.
 
 Results are printed as JSON on stdout; diagnostics go to stderr.`);
-}
+};
 
-function errorMessage(error: unknown): string {
+const errorMessage = (error: unknown): string => {
 	if (error instanceof Error) {
 		return error.message;
 	}
 	return String(error);
-}
+};
 
 /*
  * Playwright error messages carry a multi-line, ANSI-coloured call log. A
  * restored-pointer failure is a footnote to the viewport action, not the
  * failure the caller is reading the plan for, so keep its first line only.
  */
-function summarizeError(error: unknown): string {
+const summarizeError = (error: unknown): string => {
 	return truncate(errorMessage(error).split('\n', 1)[0].trim(), 200);
-}
+};
 
-async function runPlan(planPath: string): Promise<void> {
+const runPlan = async (planPath: string): Promise<void> => {
 	const plan = JSON.parse(await readFile(planPath, 'utf8')) as Plan;
 	if (!Array.isArray(plan.actions)) {
 		throw new Error('The plan must include an "actions" array.');
@@ -870,9 +870,9 @@ async function runPlan(planPath: string): Promise<void> {
 	} finally {
 		await browser.close();
 	}
-}
+};
 
-async function main(): Promise<void> {
+const main = async (): Promise<void> => {
 	try {
 		if (process.argv.includes('--stop')) {
 			await stopServer();
@@ -890,6 +890,6 @@ async function main(): Promise<void> {
 		printJson({ error: errorMessage(error) });
 		process.exitCode = 1;
 	}
-}
+};
 
 await main();

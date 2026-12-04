@@ -73,7 +73,7 @@ describe('baseline parity', () => {
 	}
 });
 
-function loadLanguage(lang: Lang): LoadedLanguage {
+const loadLanguage = (lang: Lang): LoadedLanguage => {
 	const records = readPages(lang);
 	const sources: ContentIndexSource[] = [];
 	const pages = new Map<string, ParsedToctrees>();
@@ -85,30 +85,30 @@ function loadLanguage(lang: Lang): LoadedLanguage {
 	const index = buildContentIndex(lang, sources);
 	const nav = buildNav(lang, index, pages);
 	return { nav, index, records };
-}
+};
 
-function readPages(lang: Lang): BaselinePage[] {
+const readPages = (lang: Lang): BaselinePage[] => {
 	const text = readFileSync(join(BASELINE_ROOT, 'pages', `${lang}.jsonl`), 'utf8');
 	return text
 		.trim()
 		.split('\n')
 		.map((line) => JSON.parse(line) as BaselinePage);
-}
+};
 
-function readNav(lang: Lang): BaselineNav {
+const readNav = (lang: Lang): BaselineNav => {
 	return JSON.parse(readFileSync(join(BASELINE_ROOT, 'nav', `${lang}.json`), 'utf8')) as BaselineNav;
-}
+};
 
-function compareTopLevel(lang: Lang, loaded: LoadedLanguage): string[] {
+const compareTopLevel = (lang: Lang, loaded: LoadedLanguage): string[] => {
 	const baseline = readNav(lang).topLevel;
 	return compareEntries(`${lang} topLevel`, baseline, loaded.nav.topLevel);
-}
+};
 
-function compareEntries(
+const compareEntries = (
 	scope: string,
 	baseline: BaselineNavEntry[],
 	actual: { text: string; href: string; external: boolean }[],
-): string[] {
+): string[] => {
 	if (baseline.length !== actual.length) {
 		return [`${scope}: expected ${baseline.length} entries, got ${actual.length}`];
 	}
@@ -127,9 +127,9 @@ function compareEntries(
 		}
 	}
 	return mismatches;
-}
+};
 
-function compareSections(lang: Lang, loaded: LoadedLanguage): string[] {
+const compareSections = (lang: Lang, loaded: LoadedLanguage): string[] => {
 	const baseline = readNav(lang).sections;
 	const expectedKeys = Object.keys(baseline).toSorted();
 	const actualKeys = Object.keys(loaded.nav.sections).toSorted();
@@ -144,9 +144,9 @@ function compareSections(lang: Lang, loaded: LoadedLanguage): string[] {
 		mismatches.push(...compareEntries(`${lang} ${key}`, baseline[key], loaded.nav.sections[key]));
 	}
 	return mismatches;
-}
+};
 
-function comparePages(lang: Lang, loaded: LoadedLanguage): string[] {
+const comparePages = (lang: Lang, loaded: LoadedLanguage): string[] => {
 	const mismatches: string[] = [];
 	for (const record of loaded.records) {
 		const sidebar = sidebarState(loaded.nav, record.docname);
@@ -175,35 +175,35 @@ function comparePages(lang: Lang, loaded: LoadedLanguage): string[] {
 		}
 	}
 	return mismatches;
-}
+};
 
-function samePrevNext(expected: BaselinePrevNext | null, actual: BaselinePrevNext | null): boolean {
+const samePrevNext = (expected: BaselinePrevNext | null, actual: BaselinePrevNext | null): boolean => {
 	if (expected === null || actual === null) {
 		return expected === actual;
 	}
 	return sameLink(expected.prev, actual.prev) && sameLink(expected.next, actual.next);
-}
+};
 
-function sameLink(
+const sameLink = (
 	expected: { href: string; title: string } | null,
 	actual: { href: string; title: string } | null,
-): boolean {
+): boolean => {
 	if (expected === null || actual === null) {
 		return expected === actual;
 	}
 	return expected.href === actual.href && expected.title === actual.title;
-}
+};
 
-function sameSidebar(expected: BaselineSidebar | null, actual: BaselineSidebar): boolean {
+const sameSidebar = (expected: BaselineSidebar | null, actual: BaselineSidebar): boolean => {
 	if (expected === null) {
 		return actual.section === null && actual.current === null;
 	}
 	return expected.section === actual.section && expected.current === actual.current;
-}
+};
 
-function toTrail(
+const toTrail = (
 	trail: { parents: { text: string; href: string }[]; current: string } | null,
-): BaselineBreadcrumbs | null {
+): BaselineBreadcrumbs | null => {
 	if (trail === null) {
 		return null;
 	}
@@ -211,11 +211,11 @@ function toTrail(
 		parents: trail.parents.map((node) => ({ text: node.text, href: node.href })),
 		current: trail.current,
 	};
-}
+};
 
-function toPrevNext(
+const toPrevNext = (
 	links: { prev: { text: string; href: string } | null; next: { text: string; href: string } | null } | null,
-): BaselinePrevNext | null {
+): BaselinePrevNext | null => {
 	if (links === null) {
 		return null;
 	}
@@ -228,4 +228,4 @@ function toPrevNext(
 		next = { href: links.next.href, title: links.next.text };
 	}
 	return { prev, next };
-}
+};

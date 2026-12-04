@@ -14,7 +14,7 @@ interface StaticPath {
 	props: Props;
 }
 
-export async function getStaticPaths(): Promise<StaticPath[]> {
+export const getStaticPaths = async (): Promise<StaticPath[]> => {
 	const paths: StaticPath[] = [];
 	for (const lang of LANGS) {
 		for (const docname of getDocnames(lang).list) {
@@ -29,7 +29,7 @@ export async function getStaticPaths(): Promise<StaticPath[]> {
 		}
 	}
 	return paths;
-}
+};
 
 const { lang, path } = Astro.params;
 const { docname } = Astro.props;

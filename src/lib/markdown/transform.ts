@@ -41,7 +41,7 @@ export interface HelpTransformResult {
  * Turn a cloned hast tree into the final page HTML: substitutions, links,
  * images, directives and toctrees, then heading IDs and explicit targets.
  */
-export function transformHelpTree(tree: HelpHastTree, context: HelpTransformContext): HelpTransformResult {
+export const transformHelpTree = (tree: HelpHastTree, context: HelpTransformContext): HelpTransformResult => {
 	applySubstitutions(tree, context);
 	resolveLinks(tree, context);
 	rewriteImages(tree, context);
@@ -50,9 +50,9 @@ export function transformHelpTree(tree: HelpHastTree, context: HelpTransformCont
 	highlightCodeBlocks(tree, context.page.sourcePath);
 	const headings = assignHeadingIds(tree);
 	return { html: hastToHtml(tree as unknown as HastNode), headings };
-}
+};
 
-function applySubstitutions(parent: HelpHastNode, context: HelpTransformContext): void {
+const applySubstitutions = (parent: HelpHastNode, context: HelpTransformContext): void => {
 	const children = parent.children ?? [];
 	const out: HelpHastNode[] = [];
 	for (const child of children) {
@@ -70,9 +70,9 @@ function applySubstitutions(parent: HelpHastNode, context: HelpTransformContext)
 		out.push(child);
 	}
 	parent.children = out;
-}
+};
 
-function substituteText(node: HelpHastNode, context: HelpTransformContext): HelpHastNode[] {
+const substituteText = (node: HelpHastNode, context: HelpTransformContext): HelpHastNode[] => {
 	const value = node.value ?? '';
 	const out: HelpHastNode[] = [];
 	let last = 0;
@@ -91,9 +91,9 @@ function substituteText(node: HelpHastNode, context: HelpTransformContext): Help
 		out.push({ type: 'text', value: value.slice(last) });
 	}
 	return out;
-}
+};
 
-function substitutionNode(name: string, context: HelpTransformContext): HelpHastNode {
+const substitutionNode = (name: string, context: HelpTransformContext): HelpHastNode => {
 	if (name === 'version') {
 		return { type: 'text', value: context.version };
 	}
@@ -104,18 +104,18 @@ function substitutionNode(name: string, context: HelpTransformContext): HelpHast
 		return supElement(context.labels.profree.title, context.labels.profree.label);
 	}
 	throw new Error(`Unknown substitution "{{${name}}}" in ${context.page.sourcePath}`);
-}
+};
 
-function supElement(title: string, label: string): HelpHastNode {
+const supElement = (title: string, label: string): HelpHastNode => {
 	return {
 		type: 'element',
 		tagName: 'sup',
 		properties: { title, className: 'cursor-help' },
 		children: [{ type: 'text', value: label }],
 	};
-}
+};
 
-function resolveLinks(parent: HelpHastNode, context: HelpTransformContext): void {
+const resolveLinks = (parent: HelpHastNode, context: HelpTransformContext): void => {
 	for (const child of parent.children ?? []) {
 		if (child.type !== 'element') {
 			continue;
@@ -135,9 +135,9 @@ function resolveLinks(parent: HelpHastNode, context: HelpTransformContext): void
 		}
 		resolveLinks(child, context);
 	}
-}
+};
 
-function rewriteImages(parent: HelpHastNode, context: HelpTransformContext): void {
+const rewriteImages = (parent: HelpHastNode, context: HelpTransformContext): void => {
 	for (const child of parent.children ?? []) {
 		if (child.type !== 'element') {
 			continue;
@@ -164,19 +164,19 @@ function rewriteImages(parent: HelpHastNode, context: HelpTransformContext): voi
 		}
 		rewriteImages(child, context);
 	}
-}
+};
 
 /** Add the same missing alt text to raw HTML images the Markdown parser passes through. */
-function fillRawImageAlt(node: HelpHastNode): void {
+const fillRawImageAlt = (node: HelpHastNode): void => {
 	if (node.type === 'raw' && typeof node.value === 'string' && node.value.includes('<img')) {
 		node.value = addMissingAlt(node.value);
 	}
 	for (const child of node.children ?? []) {
 		fillRawImageAlt(child);
 	}
-}
+};
 
-function addMissingAlt(html: string): string {
+const addMissingAlt = (html: string): string => {
 	return html.replaceAll(IMG_TAG, (tag, attributes: string) => {
 		if (ALT_ATTRIBUTE.test(attributes)) {
 			return tag;
@@ -188,9 +188,9 @@ function addMissingAlt(html: string): string {
 		}
 		return `<img alt="${escapeHtml(value)}"${attributes}>`;
 	});
-}
+};
 
-function renderDirectives(parent: HelpHastNode, context: HelpTransformContext): void {
+const renderDirectives = (parent: HelpHastNode, context: HelpTransformContext): void => {
 	const out: HelpHastNode[] = [];
 	for (const child of parent.children ?? []) {
 		if (child.type === 'element' && child.tagName === 'pre') {
@@ -212,9 +212,9 @@ function renderDirectives(parent: HelpHastNode, context: HelpTransformContext): 
 		out.push(child);
 	}
 	parent.children = out;
-}
+};
 
-function directiveName(pre: HelpHastNode): string | null {
+const directiveName = (pre: HelpHastNode): string | null => {
 	const code = (pre.children ?? []).find((child) => child.type === 'element' && child.tagName === 'code');
 	if (code === undefined) {
 		return null;
@@ -228,9 +228,9 @@ function directiveName(pre: HelpHastNode): string | null {
 		}
 	}
 	return null;
-}
+};
 
-function classNames(value: unknown): string[] {
+const classNames = (value: unknown): string[] => {
 	if (Array.isArray(value)) {
 		return value.filter((item): item is string => typeof item === 'string');
 	}
@@ -238,9 +238,9 @@ function classNames(value: unknown): string[] {
 		return value.split(/\s+/);
 	}
 	return [];
-}
+};
 
-function renderToctree(body: string, context: HelpTransformContext): string {
+const renderToctree = (body: string, context: HelpTransformContext): string => {
 	const parsed = parseToctreeBody(body, context.page.sourcePath);
 	if (parsed.hidden) {
 		return '';
@@ -250,15 +250,15 @@ function renderToctree(body: string, context: HelpTransformContext): string {
 	);
 	const visiting = new Set<string>([context.page.docname]);
 	return `<div class="toctree-wrapper compound">\n${renderNodes(nodes, 1, parsed.maxDepth, context, visiting)}\n</div>`;
-}
+};
 
-function renderNodes(
+const renderNodes = (
 	nodes: readonly NavNode[],
 	depth: number,
 	maxDepth: number | null,
 	context: HelpTransformContext,
 	visiting: Set<string>,
-): string {
+): string => {
 	const lines = ['<ul>'];
 	for (const node of nodes) {
 		const reference = node.external ? 'external' : 'internal';
@@ -276,16 +276,16 @@ function renderNodes(
 	}
 	lines.push('</ul>');
 	return lines.join('\n');
-}
+};
 
-function allowsChildren(depth: number, maxDepth: number | null): boolean {
+const allowsChildren = (depth: number, maxDepth: number | null): boolean => {
 	if (maxDepth === null || maxDepth === 0) {
 		return true;
 	}
 	return depth < maxDepth;
-}
+};
 
-function assignHeadingIds(tree: HelpHastTree): PageHeading[] {
+const assignHeadingIds = (tree: HelpHastTree): PageHeading[] => {
 	const records: HeadingRecord[] = [];
 	const attached = new Map<HelpHastNode, string>();
 	walkHeadings(tree, records, attached);
@@ -315,11 +315,11 @@ function assignHeadingIds(tree: HelpHastTree): PageHeading[] {
 		}
 	}
 	return headings;
-}
+};
 
-function headingLevel(node: HelpHastNode): number {
+const headingLevel = (node: HelpHastNode): number => {
 	return Number((node.tagName ?? '').slice(1));
-}
+};
 
 interface HeadingRecord {
 	node: HelpHastNode;
@@ -328,7 +328,7 @@ interface HeadingRecord {
 	target: string | null;
 }
 
-function walkHeadings(parent: HelpHastNode, records: HeadingRecord[], attached: Map<HelpHastNode, string>): void {
+const walkHeadings = (parent: HelpHastNode, records: HeadingRecord[], attached: Map<HelpHastNode, string>): void => {
 	const children = parent.children ?? [];
 	const out: HelpHastNode[] = [];
 	for (let index = 0; index < children.length; index++) {
@@ -359,9 +359,9 @@ function walkHeadings(parent: HelpHastNode, records: HeadingRecord[], attached: 
 		out.push(child);
 	}
 	parent.children = out;
-}
+};
 
-function targetName(node: HelpHastNode): string | null {
+const targetName = (node: HelpHastNode): string | null => {
 	if (node.type !== 'element' || node.tagName !== 'p') {
 		return null;
 	}
@@ -374,9 +374,9 @@ function targetName(node: HelpHastNode): string | null {
 		return null;
 	}
 	return name;
-}
+};
 
-function nextHeading(children: readonly HelpHastNode[], start: number): HelpHastNode | null {
+const nextHeading = (children: readonly HelpHastNode[], start: number): HelpHastNode | null => {
 	for (let index = start + 1; index < children.length; index++) {
 		const child = children[index];
 		if (isHeading(child)) {
@@ -394,17 +394,17 @@ function nextHeading(children: readonly HelpHastNode[], start: number): HelpHast
 		return null;
 	}
 	return null;
-}
+};
 
-function isHeading(node: HelpHastNode): boolean {
+const isHeading = (node: HelpHastNode): boolean => {
 	return node.type === 'element' && HEADING_TAG.test(node.tagName ?? '');
-}
+};
 
-function spanElement(id: string): HelpHastNode {
+const spanElement = (id: string): HelpHastNode => {
 	return { type: 'element', tagName: 'span', properties: { id }, children: [] };
-}
+};
 
-function nodeText(node: HelpHastNode): string {
+const nodeText = (node: HelpHastNode): string => {
 	if (node.type === 'text') {
 		return node.value ?? '';
 	}
@@ -419,8 +419,8 @@ function nodeText(node: HelpHastNode): string {
 		return typeof alt === 'string' ? alt : '';
 	}
 	return (node.children ?? []).map(nodeText).join('');
-}
+};
 
-function escapeHtml(value: string): string {
+const escapeHtml = (value: string): string => {
 	return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
-}
+};

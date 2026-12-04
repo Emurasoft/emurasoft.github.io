@@ -15,7 +15,7 @@ const META_REFRESH = /<meta[^>]*http-equiv=["']?refresh["']?[^>]*>/i;
 const REFRESH_URL = /url=([^"'\s>]+)/i;
 
 /** Read the target URL from a legacy meta-refresh stub. */
-export function parseLegacyTarget(html: string): string {
+export const parseLegacyTarget = (html: string): string => {
 	const meta = META_REFRESH.exec(html);
 	if (meta === null) {
 		throw new Error('no meta refresh');
@@ -25,10 +25,10 @@ export function parseLegacyTarget(html: string): string {
 		throw new Error('no url= in meta refresh');
 	}
 	return match[1];
-}
+};
 
 /** Build the manifest entry for one checked-in stub. */
-export function toLegacyRedirect(lang: Lang, sourceFile: string, html: string): LegacyRedirect {
+export const toLegacyRedirect = (lang: Lang, sourceFile: string, html: string): LegacyRedirect => {
 	const targetRaw = parseLegacyTarget(html);
 	const external = !targetRaw.startsWith(HELP_ORIGIN);
 	return {
@@ -37,19 +37,19 @@ export function toLegacyRedirect(lang: Lang, sourceFile: string, html: string): 
 		target: external ? targetRaw : servedUrl(targetRaw),
 		external,
 	};
-}
+};
 
 /** The build output path for a redirect, relative to the output directory. */
-export function redirectOutputFile(redirect: LegacyRedirect): string {
+export const redirectOutputFile = (redirect: LegacyRedirect): string => {
 	const prefix = `/${redirect.lang}/`;
 	if (!redirect.source.startsWith(prefix) || !redirect.source.endsWith('.html')) {
 		throw new Error(`Invalid legacy redirect source: ${redirect.source}`);
 	}
 	return redirect.source.slice(1);
-}
+};
 
 /** Render a standalone meta-refresh page with a visible fallback link. */
-export function renderRedirectPage(redirect: LegacyRedirect): string {
+export const renderRedirectPage = (redirect: LegacyRedirect): string => {
 	const target = escapeAttribute(redirect.target);
 	const title = `${REDIRECT_TITLE_PREFIX[redirect.lang]} — ${TITLE_SUFFIX[redirect.lang]}`;
 	return [
@@ -68,10 +68,13 @@ export function renderRedirectPage(redirect: LegacyRedirect): string {
 		'</html>',
 		'',
 	].join('\n');
-}
+};
 
 /** Report manifest or output problems; an empty list means the set is valid. */
-export function findRedirectProblems(redirects: readonly LegacyRedirect[], realOutputs: ReadonlySet<string>): string[] {
+export const findRedirectProblems = (
+	redirects: readonly LegacyRedirect[],
+	realOutputs: ReadonlySet<string>,
+): string[] => {
 	const problems: string[] = [];
 	const sources = new Set<string>();
 	const outputs = new Set<string>();
@@ -100,8 +103,8 @@ export function findRedirectProblems(redirects: readonly LegacyRedirect[], realO
 		}
 	}
 	return problems;
-}
+};
 
-function escapeAttribute(value: string): string {
+const escapeAttribute = (value: string): string => {
 	return value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
-}
+};

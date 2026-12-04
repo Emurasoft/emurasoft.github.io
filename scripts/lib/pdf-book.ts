@@ -35,19 +35,19 @@ const IMAGE_PREFIX = 'images/';
 const STATIC_PREFIX = '_static/';
 
 /** The section id for a 1-based position in the book. */
-export function pageAnchor(position: number): string {
+export const pageAnchor = (position: number): string => {
 	return `page-${String(position).padStart(4, '0')}`;
-}
+};
 
 /**
  * A top-level sidebar entry is a chapter unless another top-level page reaches
  * it through a regular (non-leading) toctree. Leading-block entries are hoisted
  * by `buildNav` and do not appear in `buildChildren`, so they stay chapters.
  */
-export function deriveChapterDocnames(
+export const deriveChapterDocnames = (
 	topLevel: readonly (string | null)[],
 	childrenOf: (docname: string) => readonly (string | null)[],
-): string[] {
+): string[] => {
 	const regular = new Set<string>();
 	for (const docname of topLevel) {
 		if (docname === null) {
@@ -79,10 +79,10 @@ export function deriveChapterDocnames(
 		}
 	}
 	return chapters;
-}
+};
 
 /** The heading level of a page: 1 for a chapter, otherwise its toctree nesting. */
-export function pageDepth(parents: ReadonlyMap<string, string | null>, docname: string, chapter: boolean): number {
+export const pageDepth = (parents: ReadonlyMap<string, string | null>, docname: string, chapter: boolean): number => {
 	if (chapter) {
 		return 1;
 	}
@@ -96,7 +96,7 @@ export function pageDepth(parents: ReadonlyMap<string, string | null>, docname: 
 		throw new Error(`Help page ${docname} is ${depth} levels deep; the PDF layout supports 1 to 4`);
 	}
 	return depth;
-}
+};
 
 /**
  * The page order the Sphinx LaTeX build used: toctree order, except that a
@@ -104,19 +104,19 @@ export function pageDepth(parents: ReadonlyMap<string, string | null>, docname: 
  * sidebar hoists such entries too, so the chapter order in the TOC matches
  * the page order and the printed chapter numbers.
  */
-export function buildBookOrder(site: LanguageSite): string[] {
+export const buildBookOrder = (site: LanguageSite): string[] => {
 	const order: string[] = [];
 	const visited = new Set<string>();
 
-	function visitEntries(fromDocname: string, entries: readonly ToctreeEntry[]): void {
+	const visitEntries = (fromDocname: string, entries: readonly ToctreeEntry[]): void => {
 		for (const entry of entries) {
 			if (!entry.external) {
 				visitPage(resolveToctreeTarget(fromDocname, entry.target));
 			}
 		}
-	}
+	};
 
-	function visitPage(docname: string): void {
+	const visitPage = (docname: string): void => {
 		if (visited.has(docname)) {
 			return;
 		}
@@ -137,14 +137,14 @@ export function buildBookOrder(site: LanguageSite): string[] {
 				}
 			}
 		}
-	}
+	};
 
 	visitPage('index');
 	return order;
-}
+};
 
 /** Select the book's pages in toctree order, with chapters and depth. */
-export function buildBookStructure(options: PdfBookOptions): BookStructure {
+export const buildBookStructure = (options: PdfBookOptions): BookStructure => {
 	const site = getSiteDataSync(options.lang);
 	const { index, nav, pages } = site;
 	const chapterDocnames = new Set(
@@ -176,15 +176,15 @@ export function buildBookStructure(options: PdfBookOptions): BookStructure {
 		}
 	}
 	return { pages: bookPages, chapters: chapterPages };
-}
+};
 
-function pageTitle(index: ReadonlyMap<string, ContentIndexItem>, docname: string): string {
+const pageTitle = (index: ReadonlyMap<string, ContentIndexItem>, docname: string): string => {
 	const item = index.get(docname);
 	if (item === undefined) {
 		throw new Error(`Help page ${docname} is missing from the content index`);
 	}
 	return item.title;
-}
+};
 
 export interface PageTarget {
 	anchor: string;
@@ -203,7 +203,7 @@ export interface RewrittenPage {
  * ids, point in-page fragments at the prefixed ids, and make asset URLs
  * relative to the book.
  */
-export function rewritePageHtml(html: string, page: PdfBookPage): RewrittenPage {
+export const rewritePageHtml = (html: string, page: PdfBookPage): RewrittenPage => {
 	const root = parse(html);
 	const prefix = `${page.anchor}-`;
 	const ids = new Set<string>();
@@ -250,9 +250,9 @@ export function rewritePageHtml(html: string, page: PdfBookPage): RewrittenPage 
 		}
 	}
 	return { html: root.innerHTML, ids, images: [...images], staticFiles: [...staticFiles] };
-}
+};
 
-function rewriteFragment(href: string, anchor: string, ids: ReadonlySet<string>): string | null {
+const rewriteFragment = (href: string, anchor: string, ids: ReadonlySet<string>): string | null => {
 	if (!href.startsWith('#') || href.length === 1) {
 		return null;
 	}
@@ -261,10 +261,10 @@ function rewriteFragment(href: string, anchor: string, ids: ReadonlySet<string>)
 		return `#${anchor}-${fragment}`;
 	}
 	return `#${anchor}`;
-}
+};
 
 /** Rewrite a served `_images` or `_static` URL to the book's local copy. */
-function rewriteAssetUrl(value: string, staticFiles: Set<string>): string | null {
+const rewriteAssetUrl = (value: string, staticFiles: Set<string>): string | null => {
 	if (value.startsWith('/en/_images/')) {
 		return `${IMAGE_PREFIX}${value.slice('/en/_images/'.length)}`;
 	}
@@ -278,14 +278,14 @@ function rewriteAssetUrl(value: string, staticFiles: Set<string>): string | null
 		return value;
 	}
 	return null;
-}
+};
 
 /**
  * Point root-absolute Help links at the book's page anchors. Links to pages
  * outside the book (dropped by `--limit` or not in the book at all) become
  * absolute site URLs so they still work.
  */
-export function rewriteCrossPageLinks(html: string, targets: ReadonlyMap<string, PageTarget>): string {
+export const rewriteCrossPageLinks = (html: string, targets: ReadonlyMap<string, PageTarget>): string => {
 	const root = parse(html);
 	for (const element of root.querySelectorAll('a')) {
 		const href = element.getAttribute('href');
@@ -298,9 +298,9 @@ export function rewriteCrossPageLinks(html: string, targets: ReadonlyMap<string,
 		}
 	}
 	return root.innerHTML;
-}
+};
 
-function resolveBookLink(href: string, targets: ReadonlyMap<string, PageTarget>): string | null {
+const resolveBookLink = (href: string, targets: ReadonlyMap<string, PageTarget>): string | null => {
 	if (!href.startsWith('/en/')) {
 		return null;
 	}
@@ -327,15 +327,15 @@ function resolveBookLink(href: string, targets: ReadonlyMap<string, PageTarget>)
 		return `#${target.anchor}-${decoded}`;
 	}
 	return `#${target.anchor}`;
-}
+};
 
-function decodeFragment(value: string): string {
+const decodeFragment = (value: string): string => {
 	try {
 		return decodeURIComponent(value);
 	} catch {
 		return value;
 	}
-}
+};
 
 export interface RenderedBook {
 	html: string;
@@ -344,7 +344,7 @@ export interface RenderedBook {
 }
 
 /** Render every page, rewrite its links, and assemble the print document. */
-export function renderBookHtml(structure: BookStructure): RenderedBook {
+export const renderBookHtml = (structure: BookStructure): RenderedBook => {
 	const pages: { page: PdfBookPage; rewritten: RewrittenPage }[] = [];
 	for (const page of structure.pages) {
 		pages.push({ page, rewritten: rewritePageHtml(renderPageBody(page), page) });
@@ -408,21 +408,21 @@ export function renderBookHtml(structure: BookStructure): RenderedBook {
 		'',
 	].join('\n');
 	return { html, images: [...images].toSorted(), staticFiles: [...staticFiles].toSorted() };
-}
+};
 
 /** The cover date, formatted the way the current PDF shows it. */
-export function formatCoverDate(date: Date): string {
+export const formatCoverDate = (date: Date): string => {
 	return new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'short', day: 'numeric' }).format(date);
-}
+};
 
-function renderPageBody(page: PdfBookPage): string {
+const renderPageBody = (page: PdfBookPage): string => {
 	try {
 		return renderHelpPageFile(helpPageFilePath('en', page.docname)).html;
 	} catch (error) {
 		const message = error instanceof Error ? error.message : String(error);
 		throw new Error(`Failed to render ${page.docname}.md for the PDF: ${message}`, { cause: error });
 	}
-}
+};
 
 export interface WrittenBook {
 	htmlPath: string;
@@ -434,7 +434,7 @@ export interface WrittenBook {
  * Write `book.html` and the images it references. Every `_images` file is
  * copied, so a page that references an image only from raw HTML still finds it.
  */
-export function writeBookHtml(structure: BookStructure, outputDirectory: string): WrittenBook {
+export const writeBookHtml = (structure: BookStructure, outputDirectory: string): WrittenBook => {
 	const book = renderBookHtml(structure);
 	const imagesDirectory = join(outputDirectory, 'images');
 	const staticDirectory = join(outputDirectory, '_static');
@@ -461,8 +461,8 @@ export function writeBookHtml(structure: BookStructure, outputDirectory: string)
 	const htmlPath = join(outputDirectory, 'book.html');
 	writeFileSync(htmlPath, book.html, 'utf8');
 	return { htmlPath, imagesDirectory, staticDirectory };
-}
+};
 
-function escapeHtml(value: string): string {
+const escapeHtml = (value: string): string => {
 	return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
-}
+};

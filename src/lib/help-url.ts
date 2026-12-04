@@ -10,7 +10,7 @@ const SCHEME = /^[A-Za-z][A-Za-z0-9+.-]*:/;
 const EXTERNAL_SCHEMES = ['mailto:', 'javascript:', 'data:'];
 
 /** Percent-encode one path segment the way Python's quote() does. */
-function encodeSegment(segment: string): string {
+const encodeSegment = (segment: string): string => {
 	const bytes = new TextEncoder().encode(segment);
 	let out = '';
 	for (const byte of bytes) {
@@ -22,14 +22,14 @@ function encodeSegment(segment: string): string {
 		}
 	}
 	return out;
-}
+};
 
-export function encodePath(path: string): string {
+export const encodePath = (path: string): string => {
 	return path.split('/').map(encodeSegment).join('/');
-}
+};
 
 /** Mirror help_urls.served_path(). */
-export function servedPath(docname: string): string {
+export const servedPath = (docname: string): string => {
 	if (docname === 'index') {
 		return '';
 	}
@@ -37,10 +37,10 @@ export function servedPath(docname: string): string {
 		return encodePath(docname.slice(0, -'index'.length));
 	}
 	return encodePath(docname);
-}
+};
 
 /** Mirror help_urls.served_url(). */
-export function servedUrl(url: string): string {
+export const servedUrl = (url: string): string => {
 	if (url.endsWith('/index.html')) {
 		return url.slice(0, -'index.html'.length);
 	}
@@ -48,9 +48,9 @@ export function servedUrl(url: string): string {
 		return url.slice(0, -'.html'.length);
 	}
 	return url;
-}
+};
 
-export function isExternalHref(href: string): boolean {
+export const isExternalHref = (href: string): boolean => {
 	if (href.startsWith('//')) {
 		return true;
 	}
@@ -58,41 +58,41 @@ export function isExternalHref(href: string): boolean {
 		return true;
 	}
 	return SCHEME.test(href);
-}
+};
 
 /** The URL path the Worker serves for a docname. */
-export function servedHref(lang: Lang, docname: string): string {
+export const servedHref = (lang: Lang, docname: string): string => {
 	return `/${lang}/${servedPath(docname)}`;
-}
+};
 
-export function canonicalUrl(lang: Lang, docname: string): string {
+export const canonicalUrl = (lang: Lang, docname: string): string => {
 	return `${HELP_ORIGIN}${servedHref(lang, docname)}`;
-}
+};
 
 /** The build output file for a docname, relative to the output directory. */
-export function entryOutputFile(lang: Lang, docname: string): string {
+export const entryOutputFile = (lang: Lang, docname: string): string => {
 	return `${lang}/${docname}.html`;
-}
+};
 
 /**
  * The catch-all route parameter for a docname. Astro's `file` build format
  * writes `cmd.html` for a section page, so the trailing `index` is dropped;
  * the build integration moves it to `cmd/index.html` afterwards.
  */
-export function routeParam(docname: string): string {
+export const routeParam = (docname: string): string => {
 	if (docname.endsWith('/index')) {
 		return docname.slice(0, -'/index'.length);
 	}
 	return docname;
-}
+};
 
-export function docnameFromEntryId(id: string): string {
+export const docnameFromEntryId = (id: string): string => {
 	return parseEntryId(id).docname;
-}
+};
 
 /** Fail when a docname would collide with a route the site generates itself. */
-export function assertRoutable(lang: Lang, docname: string): void {
+export const assertRoutable = (lang: Lang, docname: string): void => {
 	if (RESERVED_ROUTES.some((route) => route === docname)) {
 		throw new Error(`Reserved Help route: ${lang}/${docname}`);
 	}
-}
+};

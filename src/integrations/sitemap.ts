@@ -10,7 +10,7 @@ import { renderSitemap, sitemapUrls } from '../lib/sitemap';
  * only the languages whose pages render in this build, because the cutover
  * ships the complete sitemap surface.
  */
-export function sitemapIntegration(): AstroIntegration {
+export const sitemapIntegration = (): AstroIntegration => {
 	return {
 		name: 'help-sitemap',
 		hooks: {
@@ -26,4 +26,4 @@ export function sitemapIntegration(): AstroIntegration {
 			},
 		},
 	};
-}
+};

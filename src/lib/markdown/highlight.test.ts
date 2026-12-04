@@ -3,11 +3,11 @@ import { hastToHtml, type HastNode } from 'satteri';
 import { highlightCodeBlocks } from './highlight';
 import { hastTree } from './test-helpers';
 
-function render(markdown: string): string {
+const render = (markdown: string): string => {
 	const tree = hastTree(markdown);
 	highlightCodeBlocks(tree, 'en/guide/page.md');
 	return hastToHtml(tree as unknown as HastNode);
-}
+};
 
 describe('highlightCodeBlocks', () => {
 	test('highlights a json fence with both themes', () => {

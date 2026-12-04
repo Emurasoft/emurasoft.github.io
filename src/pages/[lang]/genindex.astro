@@ -7,9 +7,9 @@ interface StaticPath {
 	params: { lang: string };
 }
 
-export function getStaticPaths(): StaticPath[] {
+export const getStaticPaths = (): StaticPath[] => {
 	return LANGS.map((lang) => ({ params: { lang } }));
-}
+};
 
 const { lang } = Astro.params;
 if (!isLang(lang)) {

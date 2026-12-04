@@ -4,9 +4,9 @@ import type { HelpTransformContext } from './context';
 import { hastTree, makeContext } from './test-helpers';
 import { transformHelpTree } from './transform';
 
-function render(markdown: string, overrides: Partial<HelpTransformContext> = {}): string {
+const render = (markdown: string, overrides: Partial<HelpTransformContext> = {}): string => {
 	return transformHelpTree(hastTree(markdown), makeContext(overrides)).html;
-}
+};
 
 describe('substitutions', () => {
 	test('renders the pro and profree labels as superscripts', () => {

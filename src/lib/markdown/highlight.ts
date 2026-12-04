@@ -19,11 +19,11 @@ let highlighter: ReturnType<typeof createHighlighterCoreSync> | undefined;
  * without a language, or with a language that is not loaded, keep their plain
  * `<pre><code>` markup.
  */
-export function highlightCodeBlocks(tree: HelpHastTree, sourcePath: string): void {
+export const highlightCodeBlocks = (tree: HelpHastTree, sourcePath: string): void => {
 	highlightChildren(tree, sourcePath);
-}
+};
 
-function highlightChildren(parent: HelpHastNode, sourcePath: string): void {
+const highlightChildren = (parent: HelpHastNode, sourcePath: string): void => {
 	const children = parent.children ?? [];
 	for (let index = 0; index < children.length; index++) {
 		const child = children[index];
@@ -39,9 +39,9 @@ function highlightChildren(parent: HelpHastNode, sourcePath: string): void {
 		}
 		highlightChildren(child, sourcePath);
 	}
-}
+};
 
-function highlightPre(pre: HelpHastNode, sourcePath: string): HelpHastNode | null {
+const highlightPre = (pre: HelpHastNode, sourcePath: string): HelpHastNode | null => {
 	const code = (pre.children ?? []).find((child) => child.type === 'element' && child.tagName === 'code');
 	if (code === undefined) {
 		return null;
@@ -70,9 +70,9 @@ function highlightPre(pre: HelpHastNode, sourcePath: string): HelpHastNode | nul
 			cause: error,
 		});
 	}
-}
+};
 
-function getHighlighter(): ReturnType<typeof createHighlighterCoreSync> {
+const getHighlighter = (): ReturnType<typeof createHighlighterCoreSync> => {
 	if (highlighter === undefined) {
 		highlighter = createHighlighterCoreSync({
 			themes: [githubLight, githubDark],
@@ -81,9 +81,9 @@ function getHighlighter(): ReturnType<typeof createHighlighterCoreSync> {
 		});
 	}
 	return highlighter;
-}
+};
 
-function codeLanguage(code: HelpHastNode): string | null {
+const codeLanguage = (code: HelpHastNode): string | null => {
 	const data = (code as CodeNode).data;
 	let language = data?.lang;
 	if (typeof language !== 'string') {
@@ -103,13 +103,13 @@ function codeLanguage(code: HelpHastNode): string | null {
 		return null;
 	}
 	return normalized;
-}
+};
 
 interface CodeNode extends HelpHastNode {
 	data?: Record<string, unknown>;
 }
 
-function classNames(value: unknown): string[] {
+const classNames = (value: unknown): string[] => {
 	if (Array.isArray(value)) {
 		return value.filter((item): item is string => typeof item === 'string');
 	}
@@ -117,9 +117,9 @@ function classNames(value: unknown): string[] {
 		return value.split(/\s+/);
 	}
 	return [];
-}
+};
 
-function textContent(node: HelpHastNode): string {
+const textContent = (node: HelpHastNode): string => {
 	if (node.type === 'text') {
 		return node.value ?? '';
 	}
@@ -127,20 +127,20 @@ function textContent(node: HelpHastNode): string {
 		return '';
 	}
 	return (node.children ?? []).map(textContent).join('');
-}
+};
 
 // satteri includes the fence's final newline in the code text. Shiki turns it
 // into an extra empty line, so remove exactly one.
-function stripFinalNewline(value: string): string {
+const stripFinalNewline = (value: string): string => {
 	if (!value.endsWith('\n')) {
 		return value;
 	}
 	return value.slice(0, -1);
-}
+};
 
-function errorMessage(error: unknown): string {
+const errorMessage = (error: unknown): string => {
 	if (error instanceof Error) {
 		return error.message;
 	}
 	return String(error);
-}
+};

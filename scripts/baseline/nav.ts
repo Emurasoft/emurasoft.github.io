@@ -2,35 +2,40 @@ import type { HTMLElement } from 'node-html-parser';
 import type { Lang, NavEntry, NavFact, SidebarSample } from './types';
 import { outputDir, resolveHref, resolveToServedUrl, toServedUrl } from './served-url';
 
-export function normalizeText(text: string): string {
+export const normalizeText = (text: string): string => {
 	return text.replaceAll(/\s+/g, ' ').trim();
-}
+};
 
-export function tagOf(element: HTMLElement): string {
+export const tagOf = (element: HTMLElement): string => {
 	return element.tagName ? element.tagName.toUpperCase() : '';
-}
+};
 
-export function directChildren(element: HTMLElement, tag: string): HTMLElement[] {
+export const directChildren = (element: HTMLElement, tag: string): HTMLElement[] => {
 	return element.childNodes.filter(
 		(node): node is HTMLElement =>
 			'tagName' in node && typeof node.tagName === 'string' && node.tagName.toUpperCase() === tag,
 	);
-}
+};
 
-export function firstChild(element: HTMLElement, tag: string): HTMLElement | null {
+export const firstChild = (element: HTMLElement, tag: string): HTMLElement | null => {
 	return directChildren(element, tag)[0] ?? null;
-}
+};
 
-function anchorOf(li: HTMLElement): HTMLElement | null {
+const anchorOf = (li: HTMLElement): HTMLElement | null => {
 	const direct = firstChild(li, 'A');
 	if (direct) {
 		return direct;
 	}
 	return li.querySelector('a');
-}
+};
 
 /** Build one nav entry from an anchor, resolving the href to a served URL. */
-export function navEntryOf(anchor: HTMLElement, outputFile: string, pageUrl: string, withChildren: boolean): NavEntry {
+export const navEntryOf = (
+	anchor: HTMLElement,
+	outputFile: string,
+	pageUrl: string,
+	withChildren: boolean,
+): NavEntry => {
 	const text = normalizeText(anchor.text);
 	const href = (anchor.getAttribute('href') ?? '').trim();
 	const entry: NavEntry = { text, href, external: false, children: [] };
@@ -52,9 +57,9 @@ export function navEntryOf(anchor: HTMLElement, outputFile: string, pageUrl: str
 		entry.children = [];
 	}
 	return entry;
-}
+};
 
-function resolveCurrentHref(anchor: HTMLElement, outputFile: string, pageUrl: string): string | null {
+const resolveCurrentHref = (anchor: HTMLElement, outputFile: string, pageUrl: string): string | null => {
 	const href = (anchor.getAttribute('href') ?? '').trim();
 	if (href === '#' || href === '') {
 		return pageUrl;
@@ -67,9 +72,9 @@ function resolveCurrentHref(anchor: HTMLElement, outputFile: string, pageUrl: st
 		return null;
 	}
 	return served;
-}
+};
 
-function branchOf(sectionLi: HTMLElement, outputFile: string, pageUrl: string): NavEntry[] {
+const branchOf = (sectionLi: HTMLElement, outputFile: string, pageUrl: string): NavEntry[] => {
 	const branchUl = firstChild(sectionLi, 'UL');
 	if (!branchUl) {
 		return [];
@@ -81,9 +86,9 @@ function branchOf(sectionLi: HTMLElement, outputFile: string, pageUrl: string): 
 		}
 		return navEntryOf(anchor, outputFile, pageUrl, false);
 	});
-}
+};
 
-export function readSidebar(root: HTMLElement, outputFile: string, pageUrl: string): SidebarSample {
+export const readSidebar = (root: HTMLElement, outputFile: string, pageUrl: string): SidebarSample => {
 	const wrapper = root.querySelector('.sphinxsidebarwrapper');
 	if (!wrapper) {
 		throw new Error(`${outputFile}: no sidebar`);
@@ -139,13 +144,13 @@ export function readSidebar(root: HTMLElement, outputFile: string, pageUrl: stri
 	}
 
 	return { outputFile, pageUrl, topLevel, sectionKey, branch, current };
-}
+};
 
-function equalEntries(a: NavEntry[], b: NavEntry[]): boolean {
+const equalEntries = (a: NavEntry[], b: NavEntry[]): boolean => {
 	return JSON.stringify(a) === JSON.stringify(b);
-}
+};
 
-export function buildNav(lang: Lang, samples: SidebarSample[]): NavFact {
+export const buildNav = (lang: Lang, samples: SidebarSample[]): NavFact => {
 	if (samples.length === 0) {
 		throw new Error(`${lang}: no sidebar samples`);
 	}
@@ -170,6 +175,6 @@ export function buildNav(lang: Lang, samples: SidebarSample[]): NavFact {
 	}
 
 	return { topLevel, sections: Object.fromEntries(sections) };
-}
+};
 
 export { resolveHref, toServedUrl };

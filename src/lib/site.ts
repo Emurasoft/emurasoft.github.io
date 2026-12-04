@@ -26,7 +26,7 @@ interface SiteCaches {
 // separate module instances; the dev watcher clears them through this key.
 const CACHE_KEY = Symbol.for('emeditor.help.siteCaches');
 
-function caches(): SiteCaches {
+const caches = (): SiteCaches => {
 	const store = globalThis as Record<symbol, SiteCaches | undefined>;
 	const existing = store[CACHE_KEY];
 	if (existing !== undefined) {
@@ -35,21 +35,21 @@ function caches(): SiteCaches {
 	const created: SiteCaches = { sites: new Map(), docnames: new Map() };
 	store[CACHE_KEY] = created;
 	return created;
-}
+};
 
 /** Drop every cached language. Used by the dev watcher after content changes. */
-export function clearSiteCache(): void {
+export const clearSiteCache = (): void => {
 	const cache = caches();
 	cache.sites.clear();
 	cache.docnames.clear();
-}
+};
 
-export function getSiteData(lang: Lang): Promise<LanguageSite> {
+export const getSiteData = (lang: Lang): Promise<LanguageSite> => {
 	return Promise.resolve(getSiteDataSync(lang));
-}
+};
 
 /** Synchronous access for Markdown plugins, which cannot await site loading. */
-export function getSiteDataSync(lang: Lang): LanguageSite {
+export const getSiteDataSync = (lang: Lang): LanguageSite => {
 	const cache = caches().sites;
 	const cached = cache.get(lang);
 	if (cached !== undefined) {
@@ -58,7 +58,7 @@ export function getSiteDataSync(lang: Lang): LanguageSite {
 	const site = loadLanguage(lang);
 	cache.set(lang, site);
 	return site;
-}
+};
 
 export interface DocnameIndex {
 	list: readonly string[];
@@ -70,7 +70,7 @@ export interface DocnameIndex {
  * enumeration and cross-language checks only need file names, so this avoids
  * loading the full content index for every language.
  */
-export function getDocnames(lang: Lang): DocnameIndex {
+export const getDocnames = (lang: Lang): DocnameIndex => {
 	const cache = caches().docnames;
 	const cached = cache.get(lang);
 	if (cached !== undefined) {
@@ -81,13 +81,13 @@ export function getDocnames(lang: Lang): DocnameIndex {
 	const index: DocnameIndex = { list, set: new Set(list) };
 	cache.set(lang, index);
 	return index;
-}
+};
 
-export function hasDocname(lang: Lang, docname: string): boolean {
+export const hasDocname = (lang: Lang, docname: string): boolean => {
 	return getDocnames(lang).set.has(docname);
-}
+};
 
-function loadLanguage(lang: Lang): LanguageSite {
+const loadLanguage = (lang: Lang): LanguageSite => {
 	const languageRoot = resolve(process.cwd(), CONTENT_ROOT, lang);
 	const sources: ContentIndexSource[] = [];
 	const pages = new Map<string, ParsedToctrees>();
@@ -103,19 +103,19 @@ function loadLanguage(lang: Lang): LanguageSite {
 	}
 	const nav = buildNav(lang, index, pages);
 	return { lang, index, pages, nav };
-}
+};
 
 /** Absolute path of a Help page's Markdown source. */
-export function helpPageFilePath(lang: Lang, docname: string): string {
+export const helpPageFilePath = (lang: Lang, docname: string): string => {
 	return resolve(process.cwd(), CONTENT_ROOT, lang, `${docname}.md`);
-}
+};
 
 /** Section docnames such as `cmd/index`, excluding the language home. */
-export function listSectionDocnames(lang: Lang): string[] {
+export const listSectionDocnames = (lang: Lang): string[] => {
 	return getDocnames(lang).list.filter((docname) => docname.endsWith('/index'));
-}
+};
 
-function listMarkdownFiles(directory: string): string[] {
+const listMarkdownFiles = (directory: string): string[] => {
 	const files: string[] = [];
 	for (const item of readdirSync(directory, { withFileTypes: true })) {
 		const path = join(directory, item.name);
@@ -126,17 +126,17 @@ function listMarkdownFiles(directory: string): string[] {
 		}
 	}
 	return files.toSorted();
-}
+};
 
-function toDocname(languageRoot: string, file: string): string {
+const toDocname = (languageRoot: string, file: string): string => {
 	const relativePath = relative(languageRoot, file);
 	return relativePath.split(sep).join('/').replace(/\.md$/, '');
-}
+};
 
-function hasOrphanFlag(markdown: string): boolean {
+const hasOrphanFlag = (markdown: string): boolean => {
 	const block = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(markdown.replace(/^﻿/, ''));
 	if (block === null) {
 		return false;
 	}
 	return /^\s*orphan:\s*true\s*$/m.test(block[1]);
-}
+};

@@ -11,10 +11,10 @@ const SIDEBAR_BREAKPOINT = 768;
  * The visible rail's left edge. A missing box reports NaN so a poll keeps
  * waiting instead of comparing against a made-up number.
  */
-async function navigationX(nav: Locator): Promise<number> {
+const navigationX = async (nav: Locator): Promise<number> => {
 	const box = await nav.boundingBox();
 	return box === null ? Number.NaN : box.x;
-}
+};
 
 test('the sidebar toggle hides and shows the sidebar', async ({ page }) => {
 	await page.goto('/en/cmd/');

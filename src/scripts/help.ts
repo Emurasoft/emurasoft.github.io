@@ -19,9 +19,7 @@ interface SidebarRoot extends HTMLElement {
 	toggle?: () => void;
 }
 
-document.addEventListener('DOMContentLoaded', initHelp);
-
-export function initHelp(): void {
+export const initHelp = (): void => {
 	setupThemeToggle();
 	setupSidebarToggle();
 	setupPanelToggle('right_sidebar', 'show_right_sidebar', 'toggle_right_sidebar', 'right');
@@ -30,14 +28,16 @@ export function initHelp(): void {
 	openExternalLinksInNewTabs();
 	setupLanguageMenuHover();
 	setupLocalSearchForm();
-}
+};
+
+document.addEventListener('DOMContentLoaded', initHelp);
 
 /**
  * A form submission on `file://` replaces the document instead of sending a
  * GET request, so carry the query in the hash and let the Search page read it.
  * The website keeps its normal navigation to `/<lang>/search?q=...`.
  */
-function setupLocalSearchForm(): void {
+const setupLocalSearchForm = (): void => {
 	if (location.protocol !== 'file:') {
 		return;
 	}
@@ -53,9 +53,9 @@ function setupLocalSearchForm(): void {
 		target.hash = `q=${encodeURIComponent(value)}`;
 		location.href = target.href;
 	});
-}
+};
 
-function setupThemeToggle(): void {
+const setupThemeToggle = (): void => {
 	const toggle = document.getElementById('mode_toggle');
 	if (toggle === null) {
 		return;
@@ -71,17 +71,17 @@ function setupThemeToggle(): void {
 		}
 		applyThemeLabel(toggle, mode);
 	});
-}
+};
 
-function currentMode(): ThemeMode {
+const currentMode = (): ThemeMode => {
 	const mode = document.documentElement.dataset.mode;
 	if (isThemeMode(mode)) {
 		return mode;
 	}
 	return 'light';
-}
+};
 
-function applyThemeLabel(toggle: HTMLElement, mode: ThemeMode): void {
+const applyThemeLabel = (toggle: HTMLElement, mode: ThemeMode): void => {
 	let label = toggle.dataset.labelLight ?? null;
 	if (mode === 'dark') {
 		label = toggle.dataset.labelDark ?? null;
@@ -93,7 +93,7 @@ function applyThemeLabel(toggle: HTMLElement, mode: ThemeMode): void {
 	}
 	toggle.setAttribute('title', label);
 	toggle.setAttribute('aria-label', label);
-}
+};
 
 /**
  * Drives the left navigation through Basecoat's sidebar component and keeps
@@ -102,7 +102,7 @@ function applyThemeLabel(toggle: HTMLElement, mode: ThemeMode): void {
  * backdrop tap, so the buttons follow the root's `aria-hidden` attribute
  * rather than tracking a separate state.
  */
-function setupSidebarToggle(): void {
+const setupSidebarToggle = (): void => {
 	const element = document.getElementById('sidebar');
 	if (element === null) {
 		return;
@@ -111,7 +111,7 @@ function setupSidebarToggle(): void {
 	window.basecoat?.init('sidebar');
 	const showButton = document.getElementById('show_sidebar');
 	const hideButton = document.getElementById('toggle_sidebar');
-	function applyButtons(): void {
+	const applyButtons = (): void => {
 		const open = root.getAttribute('aria-hidden') !== 'true';
 		if (showButton !== null) {
 			showButton.hidden = open;
@@ -120,7 +120,7 @@ function setupSidebarToggle(): void {
 		if (hideButton !== null) {
 			hideButton.setAttribute('aria-expanded', String(open));
 		}
-	}
+	};
 	hideButton?.addEventListener('click', () => {
 		root.close?.();
 	});
@@ -134,9 +134,9 @@ function setupSidebarToggle(): void {
 		attributeFilter: ['aria-hidden'],
 	});
 	applyButtons();
-}
+};
 
-function setupPanelToggle(panelId: string, showId: string, hideId: string, side: PanelSide): void {
+const setupPanelToggle = (panelId: string, showId: string, hideId: string, side: PanelSide): void => {
 	const element = document.getElementById(panelId);
 	if (element === null) {
 		return;
@@ -151,7 +151,7 @@ function setupPanelToggle(panelId: string, showId: string, hideId: string, side:
 	let open = window.getComputedStyle(panel).display !== 'none';
 	const content = document.querySelector<HTMLElement>('.document');
 	const animator = createPanelAnimator(panel, content, side, open);
-	function applyButtons(): void {
+	const applyButtons = (): void => {
 		if (showButton !== null) {
 			showButton.hidden = open;
 			showButton.setAttribute('aria-expanded', String(open));
@@ -159,7 +159,7 @@ function setupPanelToggle(panelId: string, showId: string, hideId: string, side:
 		if (hideButton !== null) {
 			hideButton.setAttribute('aria-expanded', String(open));
 		}
-	}
+	};
 	hideButton?.addEventListener('click', () => {
 		open = false;
 		applyButtons();
@@ -180,9 +180,9 @@ function setupPanelToggle(panelId: string, showId: string, hideId: string, side:
 		panel.style.display = 'none';
 	}
 	applyButtons();
-}
+};
 
-function scrollToCurrent(): void {
+const scrollToCurrent = (): void => {
 	const items = document.querySelectorAll<HTMLElement>('li.current');
 	if (items.length === 0) {
 		return;
@@ -193,28 +193,28 @@ function scrollToCurrent(): void {
 		target = last.firstElementChild;
 	}
 	target.scrollIntoView({ block: 'center' });
-}
+};
 
-function hideEmptyTableHeaders(): void {
+const hideEmptyTableHeaders = (): void => {
 	for (const cell of document.querySelectorAll<HTMLTableCellElement>('thead th, th.head')) {
 		if (cell.textContent.trim() === '') {
 			cell.style.display = 'none';
 		}
 	}
-}
+};
 
-function openExternalLinksInNewTabs(): void {
+const openExternalLinksInNewTabs = (): void => {
 	for (const link of document.querySelectorAll<HTMLAnchorElement>('a[href^="https://"]')) {
 		link.setAttribute('target', '_blank');
 	}
-}
+};
 
 /**
  * Opens the language menu on hover, as the language menu on the main site does.
  * Basecoat owns clicks, outside clicks, Escape, and keyboard navigation; this
  * layer only adds pointer enter and leave around them.
  */
-function setupLanguageMenuHover(): void {
+const setupLanguageMenuHover = (): void => {
 	const root = document.getElementById('languageDropdown');
 	if (root === null) {
 		return;
@@ -225,24 +225,24 @@ function setupLanguageMenuHover(): void {
 		return;
 	}
 	attachLanguageMenuHover(root, trigger, popover);
-}
+};
 
-function attachLanguageMenuHover(dropdown: DropdownRoot, trigger: HTMLButtonElement, popover: HTMLElement): void {
+const attachLanguageMenuHover = (dropdown: DropdownRoot, trigger: HTMLButtonElement, popover: HTMLElement): void => {
 	let hoverOpened = false;
 	let closeTimer: ReturnType<typeof setTimeout> | null = null;
 
-	function clearCloseTimer(): void {
+	const clearCloseTimer = (): void => {
 		if (closeTimer !== null) {
 			clearTimeout(closeTimer);
 			closeTimer = null;
 		}
-	}
+	};
 
-	function closeNow(): void {
+	const closeNow = (): void => {
 		clearCloseTimer();
 		hoverOpened = false;
 		dropdown.close?.(false);
-	}
+	};
 
 	dropdown.addEventListener('pointerenter', (event) => {
 		if (event.pointerType !== 'mouse') {
@@ -286,18 +286,18 @@ function attachLanguageMenuHover(dropdown: DropdownRoot, trigger: HTMLButtonElem
 			closeNow();
 		}
 	});
-}
+};
 
 /**
  * A mouse click on the trigger should not toggle the panel the hover just
  * opened, so Basecoat's click handler never sees it. A panel opened another
  * way, such as with the keyboard, keeps Basecoat's normal click toggle.
  */
-function attachMouseClickGuard(
+const attachMouseClickGuard = (
 	trigger: HTMLButtonElement,
 	isHoverOpened: () => boolean,
 	cancelClose: () => void,
-): void {
+): void => {
 	let lastPointerType = '';
 	document.addEventListener(
 		'pointerdown',
@@ -324,4 +324,4 @@ function attachMouseClickGuard(
 		},
 		true,
 	);
-}
+};

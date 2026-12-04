@@ -20,13 +20,13 @@ const ALLOWLIST = new Set(['$2', '${2:url}', 'url']);
 let root: string;
 let ctx: OfflineContext;
 
-function addFile(file: string): void {
+const addFile = (file: string): void => {
 	const path = join(root, file);
 	mkdirSync(dirname(path), { recursive: true });
 	writeFileSync(path, '');
-}
+};
 
-function rewriteLink(href: string, source: string): { href: string; problems: OfflineProblem[] } {
+const rewriteLink = (href: string, source: string): { href: string; problems: OfflineProblem[] } => {
 	const problems: OfflineProblem[] = [];
 	const html = rewriteHtml(`<a href="${href}">link</a>`, source, ctx, problems);
 	const anchor = parse(html).querySelector('a');
@@ -34,7 +34,7 @@ function rewriteLink(href: string, source: string): { href: string; problems: Of
 		throw new Error('rewritten HTML lost its anchor');
 	}
 	return { href: anchor.getAttribute('href') ?? '', problems };
-}
+};
 
 beforeAll(() => {
 	root = mkdtempSync(join(tmpdir(), 'offline-test-'));

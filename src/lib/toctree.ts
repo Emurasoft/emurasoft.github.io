@@ -37,7 +37,7 @@ const EXPLICIT_TARGET = /^(.*?)\s*<([^<>]+)>$/;
 const OPTION = /^:[A-Za-z0-9_-]+:/;
 const MAX_DEPTH = /^:maxdepth:\s*(\d+)$/;
 
-export function parseToctrees(markdown: string, sourcePath = 'Help page'): ParsedToctrees {
+export const parseToctrees = (markdown: string, sourcePath = 'Help page'): ParsedToctrees => {
 	const lines = markdown.split(/\r?\n/);
 	const blocks: ToctreeBlock[] = [];
 	let seenHeading = false;
@@ -64,9 +64,9 @@ export function parseToctrees(markdown: string, sourcePath = 'Help page'): Parse
 		index = body.next;
 	}
 	return { blocks, hasLeadingBlock: blocks.some((block) => block.beforeFirstHeading) };
-}
+};
 
-export function resolveToctreeTarget(fromDocname: string, target: string): string {
+export const resolveToctreeTarget = (fromDocname: string, target: string): string => {
 	let path = target;
 	if (path.endsWith('.md')) {
 		path = path.slice(0, -'.md'.length);
@@ -81,16 +81,16 @@ export function resolveToctreeTarget(fromDocname: string, target: string): strin
 		return 'index';
 	}
 	return `${resolved}/index`;
-}
+};
 
 /** Parse the body of a `{toctree}` directive found outside a Markdown fence. */
-export function parseToctreeBody(value: string, sourcePath = 'Help page'): ToctreeBody {
+export const parseToctreeBody = (value: string, sourcePath = 'Help page'): ToctreeBody => {
 	const lines = value.split(/\r?\n/);
 	lines.push('```');
 	return readToctree(lines, 0, '`', sourcePath).block;
-}
+};
 
-function readToctree(lines: readonly string[], start: number, marker: string, sourcePath: string): ToctreeRead {
+const readToctree = (lines: readonly string[], start: number, marker: string, sourcePath: string): ToctreeRead => {
 	let hidden = false;
 	let maxDepth: number | null = null;
 	const entries: ToctreeEntry[] = [];
@@ -118,9 +118,9 @@ function readToctree(lines: readonly string[], start: number, marker: string, so
 		entries.push(parseEntry(trimmed));
 	}
 	throw new Error(`Unterminated {toctree} block in ${sourcePath}`);
-}
+};
 
-function parseEntry(line: string): ToctreeEntry {
+const parseEntry = (line: string): ToctreeEntry => {
 	const explicit = EXPLICIT_TARGET.exec(line);
 	if (explicit === null) {
 		return { text: null, target: line, external: isExternalHref(line) };
@@ -131,26 +131,26 @@ function parseEntry(line: string): ToctreeEntry {
 		text = null;
 	}
 	return { text, target, external: isExternalHref(target) };
-}
+};
 
-function skipFence(lines: readonly string[], start: number, marker: string): number {
+const skipFence = (lines: readonly string[], start: number, marker: string): number => {
 	for (let index = start; index < lines.length; index++) {
 		if (isClosingFence(lines[index], marker)) {
 			return index + 1;
 		}
 	}
 	return lines.length;
-}
+};
 
-function isClosingFence(line: string, marker: string): boolean {
+const isClosingFence = (line: string, marker: string): boolean => {
 	const match = CLOSING_FENCE.exec(line);
 	if (match === null) {
 		return false;
 	}
 	return match[1][0] === marker;
-}
+};
 
-function consumeFrontmatter(lines: readonly string[]): number {
+const consumeFrontmatter = (lines: readonly string[]): number => {
 	if (lines[0].replace(/^﻿/, '').trim() !== '---') {
 		return 0;
 	}
@@ -161,4 +161,4 @@ function consumeFrontmatter(lines: readonly string[]): number {
 		}
 	}
 	return 0;
-}
+};

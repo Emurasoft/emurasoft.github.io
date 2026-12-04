@@ -36,21 +36,21 @@ export const URL_ATTRIBUTES: readonly { selector: string; attribute: string }[] 
 const CSS_URL = /url\(\s*(['"]?)([^'")]*)\1\s*\)/g;
 
 /** Convert a build path to the path it has inside one language folder. */
-export function withinLanguage(relative: string, lang: string): string {
+export const withinLanguage = (relative: string, lang: string): string => {
 	const normalized = normalize(relative);
 	const prefix = `${lang}/`;
 	if (normalized.startsWith(prefix)) {
 		return normalized.slice(prefix.length);
 	}
 	return normalized;
-}
+};
 
 /**
  * Map a file under the build root to its path inside the language folder.
  * Root-level shared assets are copied next to every language, so `_astro/`
  * and `_static/` keep their names. Other root-level files are not shipped.
  */
-export function offlineTargetFor(targetRel: string, lang: string): string | null {
+export const offlineTargetFor = (targetRel: string, lang: string): string | null => {
 	const normalized = normalize(targetRel);
 	if (normalized.startsWith(`${lang}/`)) {
 		return normalized.slice(lang.length + 1);
@@ -59,23 +59,28 @@ export function offlineTargetFor(targetRel: string, lang: string): string | null
 		return normalized;
 	}
 	return null;
-}
+};
 
 /** A page-relative URL from one file in a language folder to another. */
-export function relativeHref(sourceWithinLang: string, targetWithinLang: string): string {
+export const relativeHref = (sourceWithinLang: string, targetWithinLang: string): string => {
 	const relative = posix.relative(posix.dirname(sourceWithinLang), targetWithinLang);
 	if (relative === '') {
 		return posix.basename(targetWithinLang);
 	}
 	return relative;
-}
+};
 
 /**
  * Rewrite every URL in one built page to a relative path that resolves from
  * disk, remove the language dropdown, and make the client script load as a
  * classic script. Problems are appended to the caller's list.
  */
-export function rewriteHtml(html: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string {
+export const rewriteHtml = (
+	html: string,
+	sourceRel: string,
+	ctx: OfflineContext,
+	problems: OfflineProblem[],
+): string => {
 	const source = normalize(sourceRel);
 	const root = parse(html);
 	root.querySelector('#languageDropdown')?.remove();
@@ -105,7 +110,7 @@ export function rewriteHtml(html: string, sourceRel: string, ctx: OfflineContext
 	}
 
 	return root.toString();
-}
+};
 
 /**
  * Wrap one emitted ES module chunk so it runs as a classic script without
@@ -114,12 +119,12 @@ export function rewriteHtml(html: string, sourceRel: string, ctx: OfflineContext
  * chunk's names overwrite the earlier one's. Module code is always strict, so
  * the wrapper keeps the same strictness.
  */
-export function wrapModuleChunk(source: string): string {
+export const wrapModuleChunk = (source: string): string => {
 	return `(function(){"use strict";\n${source}\n})();\n`;
-}
+};
 
 /** Rewrite `url(...)` references in one built stylesheet. */
-export function rewriteCss(css: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string {
+export const rewriteCss = (css: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string => {
 	const source = normalize(sourceRel);
 	return css.replaceAll(CSS_URL, (match, quote: string, value: string) => {
 		const rewritten = rewriteUrl(value, source, ctx, problems);
@@ -128,7 +133,7 @@ export function rewriteCss(css: string, sourceRel: string, ctx: OfflineContext, 
 		}
 		return `url(${quote}${rewritten}${quote})`;
 	});
-}
+};
 
 const SVG_PATH = /\.svg$/i;
 
@@ -138,7 +143,7 @@ const SVG_PATH = /\.svg$/i;
  * so a masked SVG icon would otherwise not appear when the Help is opened
  * from disk. Everything else keeps its relative path.
  */
-export function inlineSvgUrls(css: string, cssFile: string): string {
+export const inlineSvgUrls = (css: string, cssFile: string): string => {
 	return css.replaceAll(CSS_URL, (match, quote: string, value: string) => {
 		const trimmed = value.trim();
 		if (trimmed === '' || trimmed.startsWith('#') || isExternalHref(trimmed)) {
@@ -155,9 +160,9 @@ export function inlineSvgUrls(css: string, cssFile: string): string {
 		const data = readFileSync(target).toString('base64');
 		return `url("data:image/svg+xml;base64,${data}")`;
 	});
-}
+};
 
-function rewriteUrl(value: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string {
+const rewriteUrl = (value: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string => {
 	const trimmed = value.trim();
 	if (trimmed === '' || trimmed.startsWith('#')) {
 		return value;
@@ -185,8 +190,8 @@ function rewriteUrl(value: string, sourceRel: string, ctx: OfflineContext, probl
 	const parsed = new URL(trimmed, pageUrl);
 	const relative = relativeHref(withinLanguage(sourceRel, ctx.lang), targetWithinLang);
 	return `${relative}${parsed.search}${parsed.hash}`;
-}
+};
 
-function normalize(path: string): string {
+const normalize = (path: string): string => {
 	return path.split('\\').join('/');
-}
+};

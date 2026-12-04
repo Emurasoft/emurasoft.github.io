@@ -2,9 +2,9 @@ import { describe, expect, test } from 'bun:test';
 import type { PageHeading } from './headings';
 import { buildPageToc, buildPageTocTree } from './page-toc';
 
-function heading(level: number, text: string, id: string): PageHeading {
+const heading = (level: number, text: string, id: string): PageHeading => {
 	return { level, text, id };
-}
+};
 
 describe('buildPageToc', () => {
 	test('uses # for the document title and #id for later headings', () => {

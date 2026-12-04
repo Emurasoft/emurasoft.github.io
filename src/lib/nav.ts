@@ -36,7 +36,7 @@ export interface PreviousNext {
 type HelpIndex = Map<string, ContentIndexItem>;
 type PageMap = Map<string, ParsedToctrees>;
 
-export function buildNav(lang: Lang, index: HelpIndex, pages: PageMap): Nav {
+export const buildNav = (lang: Lang, index: HelpIndex, pages: PageMap): Nav => {
 	const topLevel = buildTopLevel(lang, index, pages);
 	const sections: Record<string, NavNode[]> = {};
 	for (const node of topLevel) {
@@ -47,9 +47,9 @@ export function buildNav(lang: Lang, index: HelpIndex, pages: PageMap): Nav {
 	}
 	const graph = buildGraph(lang, index, pages);
 	return { topLevel, sections, parents: graph.parents, order: graph.order };
-}
+};
 
-export function sidebarState(nav: Nav, docname: string): SidebarState {
+export const sidebarState = (nav: Nav, docname: string): SidebarState => {
 	const topLevel = topLevelMap(nav);
 	const self = topLevel.get(docname);
 	if (self !== undefined) {
@@ -70,9 +70,9 @@ export function sidebarState(nav: Nav, docname: string): SidebarState {
 		parent = nav.parents.get(parent);
 	}
 	return { section: null, current: null };
-}
+};
 
-export function breadcrumbTrail(nav: Nav, index: HelpIndex, docname: string): BreadcrumbTrail | null {
+export const breadcrumbTrail = (nav: Nav, index: HelpIndex, docname: string): BreadcrumbTrail | null => {
 	const parent = nav.parents.get(docname);
 	if (parent === undefined) {
 		return null;
@@ -94,16 +94,16 @@ export function breadcrumbTrail(nav: Nav, index: HelpIndex, docname: string): Br
 		throw new Error(`Help page ${docname} is missing from the content index`);
 	}
 	return { parents: chain.map((name) => nodeForDocname(index, name)), current: item.title };
-}
+};
 
-export function showsPrevNext(docname: string): boolean {
+export const showsPrevNext = (docname: string): boolean => {
 	if (docname === 'macro/features/index' || docname === 'macro/tutorial/index') {
 		return false;
 	}
 	return docname.startsWith('macro/features/') || docname.startsWith('macro/tutorial/');
-}
+};
 
-export function previousNext(nav: Nav, index: HelpIndex, docname: string): PreviousNext | null {
+export const previousNext = (nav: Nav, index: HelpIndex, docname: string): PreviousNext | null => {
 	if (!showsPrevNext(docname)) {
 		return null;
 	}
@@ -120,9 +120,9 @@ export function previousNext(nav: Nav, index: HelpIndex, docname: string): Previ
 		next = nodeForDocname(index, nav.order[position + 1]);
 	}
 	return { prev, next };
-}
+};
 
-function buildTopLevel(lang: Lang, index: HelpIndex, pages: PageMap): NavNode[] {
+const buildTopLevel = (lang: Lang, index: HelpIndex, pages: PageMap): NavNode[] => {
 	if (!pages.has('index')) {
 		throw new Error(`Help language ${lang} has no home page`);
 	}
@@ -135,9 +135,9 @@ function buildTopLevel(lang: Lang, index: HelpIndex, pages: PageMap): NavNode[] 
 		}
 	}
 	return nodes;
-}
+};
 
-function appendTopLevel(
+const appendTopLevel = (
 	lang: Lang,
 	index: HelpIndex,
 	pages: PageMap,
@@ -146,7 +146,7 @@ function appendTopLevel(
 	nodes: NavNode[],
 	emitted: Set<string>,
 	visiting: Set<string>,
-): void {
+): void => {
 	if (entry.external) {
 		nodes.push(externalNode(fromDocname, entry));
 		return;
@@ -173,9 +173,9 @@ function appendTopLevel(
 	}
 	emitted.add(docname);
 	nodes.push(internalNode(lang, index, fromDocname, entry, docname));
-}
+};
 
-export function buildChildren(lang: Lang, index: HelpIndex, pages: PageMap, docname: string): NavNode[] {
+export const buildChildren = (lang: Lang, index: HelpIndex, pages: PageMap, docname: string): NavNode[] => {
 	const nodes: NavNode[] = [];
 	for (const block of requirePage(pages, docname).blocks) {
 		if (block.beforeFirstHeading) {
@@ -186,20 +186,20 @@ export function buildChildren(lang: Lang, index: HelpIndex, pages: PageMap, docn
 		}
 	}
 	return nodes;
-}
+};
 
-function buildGraph(
+const buildGraph = (
 	lang: Lang,
 	index: HelpIndex,
 	pages: PageMap,
-): { parents: Map<string, string | null>; order: string[] } {
+): { parents: Map<string, string | null>; order: string[] } => {
 	const parents = new Map<string, string | null>();
 	const order: string[] = [];
 	visit(lang, index, pages, parents, order, 'index', null);
 	return { parents, order };
-}
+};
 
-function visit(
+const visit = (
 	lang: Lang,
 	index: HelpIndex,
 	pages: PageMap,
@@ -207,7 +207,7 @@ function visit(
 	order: string[],
 	docname: string,
 	parent: string | null,
-): void {
+): void => {
 	if (parents.has(docname)) {
 		return;
 	}
@@ -229,23 +229,23 @@ function visit(
 			visit(lang, index, pages, parents, order, target, docname);
 		}
 	}
-}
+};
 
-export function nodeForEntry(lang: Lang, index: HelpIndex, fromDocname: string, entry: ToctreeEntry): NavNode {
+export const nodeForEntry = (lang: Lang, index: HelpIndex, fromDocname: string, entry: ToctreeEntry): NavNode => {
 	if (entry.external) {
 		return externalNode(fromDocname, entry);
 	}
 	const docname = resolveToctreeTarget(fromDocname, entry.target);
 	return internalNode(lang, index, fromDocname, entry, docname);
-}
+};
 
-function internalNode(
+const internalNode = (
 	lang: Lang,
 	index: HelpIndex,
 	fromDocname: string,
 	entry: ToctreeEntry,
 	docname: string,
-): NavNode {
+): NavNode => {
 	const item = index.get(docname);
 	if (item === undefined) {
 		throw new Error(`Missing toctree target "${entry.target}" in ${lang}/${fromDocname}.md`);
@@ -255,32 +255,32 @@ function internalNode(
 		text = item.title;
 	}
 	return { text, href: servedHref(lang, docname), external: false, docname };
-}
+};
 
-function externalNode(fromDocname: string, entry: ToctreeEntry): NavNode {
+const externalNode = (fromDocname: string, entry: ToctreeEntry): NavNode => {
 	if (entry.text === null) {
 		throw new Error(`Missing toctree title for external entry "${entry.target}" in ${fromDocname}.md`);
 	}
 	return { text: entry.text, href: entry.target, external: true, docname: null };
-}
+};
 
-function nodeForDocname(index: HelpIndex, docname: string): NavNode {
+const nodeForDocname = (index: HelpIndex, docname: string): NavNode => {
 	const item = index.get(docname);
 	if (item === undefined) {
 		throw new Error(`Help page ${docname} is missing from the content index`);
 	}
 	return { text: item.title, href: servedHref(item.lang, docname), external: false, docname };
-}
+};
 
-function requirePage(pages: PageMap, docname: string): ParsedToctrees {
+const requirePage = (pages: PageMap, docname: string): ParsedToctrees => {
 	const page = pages.get(docname);
 	if (page === undefined) {
 		throw new Error(`Help page ${docname} has no parsed toctrees`);
 	}
 	return page;
-}
+};
 
-function topLevelMap(nav: Nav): Map<string, NavNode> {
+const topLevelMap = (nav: Nav): Map<string, NavNode> => {
 	const map = new Map<string, NavNode>();
 	for (const node of nav.topLevel) {
 		if (node.docname !== null) {
@@ -288,9 +288,9 @@ function topLevelMap(nav: Nav): Map<string, NavNode> {
 		}
 	}
 	return map;
-}
+};
 
-function findNode(nodes: readonly NavNode[] | undefined, docname: string): NavNode | null {
+const findNode = (nodes: readonly NavNode[] | undefined, docname: string): NavNode | null => {
 	if (nodes === undefined) {
 		return null;
 	}
@@ -300,4 +300,4 @@ function findNode(nodes: readonly NavNode[] | undefined, docname: string): NavNo
 		}
 	}
 	return null;
-}
+};

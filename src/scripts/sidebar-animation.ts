@@ -34,12 +34,12 @@ const PANEL_DURATION = 0.25;
 const PANEL_EASE: [number, number, number, number] = [0.4, 0, 0.2, 1];
 const PANEL_TRANSITION = { duration: PANEL_DURATION, ease: PANEL_EASE };
 
-export function createPanelAnimator(
+export const createPanelAnimator = (
 	panel: HTMLElement,
 	content: HTMLElement | null,
 	side: PanelSide,
 	initiallyOpen: boolean,
-): PanelAnimator {
+): PanelAnimator => {
 	const subject: PanelSubject = { panel, content, side };
 	const state: AnimatorState = {
 		isOpen: initiallyOpen,
@@ -54,9 +54,9 @@ export function createPanelAnimator(
 			closePanel(subject, state);
 		},
 	};
-}
+};
 
-function openPanel(subject: PanelSubject, state: AnimatorState): void {
+const openPanel = (subject: PanelSubject, state: AnimatorState): void => {
 	if (state.isOpen) {
 		return;
 	}
@@ -78,9 +78,9 @@ function openPanel(subject: PanelSubject, state: AnimatorState): void {
 	} else {
 		openFixed(subject, state, interrupted);
 	}
-}
+};
 
-function closePanel(subject: PanelSubject, state: AnimatorState): void {
+const closePanel = (subject: PanelSubject, state: AnimatorState): void => {
 	if (!state.isOpen) {
 		return;
 	}
@@ -95,9 +95,9 @@ function closePanel(subject: PanelSubject, state: AnimatorState): void {
 	} else {
 		closeFixed(subject, state);
 	}
-}
+};
 
-function stopAnimations(state: AnimatorState): void {
+const stopAnimations = (state: AnimatorState): void => {
 	if (state.panelAnimation !== null) {
 		state.panelAnimation.stop();
 		state.panelAnimation = null;
@@ -106,9 +106,9 @@ function stopAnimations(state: AnimatorState): void {
 		state.contentAnimation.stop();
 		state.contentAnimation = null;
 	}
-}
+};
 
-function openFixed(subject: PanelSubject, state: AnimatorState, interrupted: boolean): void {
+const openFixed = (subject: PanelSubject, state: AnimatorState, interrupted: boolean): void => {
 	const { panel } = subject;
 	panel.style.display = 'block';
 	let start = offscreenPosition(subject);
@@ -128,9 +128,9 @@ function openFixed(subject: PanelSubject, state: AnimatorState, interrupted: boo
 			},
 		},
 	);
-}
+};
 
-function closeFixed(subject: PanelSubject, state: AnimatorState): void {
+const closeFixed = (subject: PanelSubject, state: AnimatorState): void => {
 	const { panel } = subject;
 	panel.style.transform = `translateX(${currentTranslateX(panel)}px)`;
 	animateContentMargin(subject, state, 0);
@@ -146,9 +146,9 @@ function closeFixed(subject: PanelSubject, state: AnimatorState): void {
 			},
 		},
 	);
-}
+};
 
-function openInFlow(subject: PanelSubject, state: AnimatorState, interrupted: boolean): void {
+const openInFlow = (subject: PanelSubject, state: AnimatorState, interrupted: boolean): void => {
 	const { panel } = subject;
 	panel.style.display = 'block';
 	panel.style.opacity = '1';
@@ -169,9 +169,9 @@ function openInFlow(subject: PanelSubject, state: AnimatorState, interrupted: bo
 			},
 		},
 	);
-}
+};
 
-function closeInFlow(subject: PanelSubject, state: AnimatorState): void {
+const closeInFlow = (subject: PanelSubject, state: AnimatorState): void => {
 	const { panel } = subject;
 	// The opacity fades the strip the panel's padding leaves behind when the
 	// height reaches zero, before the display jumps to none.
@@ -188,9 +188,9 @@ function closeInFlow(subject: PanelSubject, state: AnimatorState): void {
 			},
 		},
 	);
-}
+};
 
-function animateContentMargin(subject: PanelSubject, state: AnimatorState, target: number): void {
+const animateContentMargin = (subject: PanelSubject, state: AnimatorState, target: number): void => {
 	const { content } = subject;
 	if (content === null || railWidth(subject) <= 0) {
 		return;
@@ -207,9 +207,9 @@ function animateContentMargin(subject: PanelSubject, state: AnimatorState, targe
 			state.contentAnimation = null;
 		},
 	});
-}
+};
 
-function applyInstant(subject: PanelSubject, open: boolean): void {
+const applyInstant = (subject: PanelSubject, open: boolean): void => {
 	const { panel, content } = subject;
 	panel.style.transform = '';
 	panel.style.height = '';
@@ -228,7 +228,7 @@ function applyInstant(subject: PanelSubject, open: boolean): void {
 	} else {
 		content.style[property] = '0px';
 	}
-}
+};
 
 /**
  * Reads the margin the stylesheet gives the content at the current width,
@@ -236,7 +236,7 @@ function applyInstant(subject: PanelSubject, open: boolean): void {
  * inline value first finds the stylesheet value even after a close pinned it
  * to zero; the inline value returns before the browser paints.
  */
-function railWidth(subject: PanelSubject): number {
+const railWidth = (subject: PanelSubject): number => {
 	const { content } = subject;
 	if (content === null) {
 		return 0;
@@ -247,48 +247,48 @@ function railWidth(subject: PanelSubject): number {
 	const computed = window.getComputedStyle(content)[property];
 	content.style[property] = inlineValue;
 	return Number.parseFloat(computed) || 0;
-}
+};
 
-function contentMarginProperty(side: PanelSide): 'marginLeft' | 'marginRight' {
+const contentMarginProperty = (side: PanelSide): 'marginLeft' | 'marginRight' => {
 	if (side === 'left') {
 		return 'marginLeft';
 	}
 	return 'marginRight';
-}
+};
 
-function clearContentMargin(subject: PanelSubject): void {
+const clearContentMargin = (subject: PanelSubject): void => {
 	if (subject.content === null) {
 		return;
 	}
 	subject.content.style[contentMarginProperty(subject.side)] = '';
-}
+};
 
-function marginKeyframes(side: PanelSide, target: number): { marginLeft: number } | { marginRight: number } {
+const marginKeyframes = (side: PanelSide, target: number): { marginLeft: number } | { marginRight: number } => {
 	if (side === 'left') {
 		return { marginLeft: target };
 	}
 	return { marginRight: target };
-}
+};
 
-function offscreenPosition(subject: PanelSubject): number {
+const offscreenPosition = (subject: PanelSubject): number => {
 	if (subject.side === 'left') {
 		return -subject.panel.offsetWidth;
 	}
 	return subject.panel.offsetWidth;
-}
+};
 
-function isInFlow(panel: HTMLElement): boolean {
+const isInFlow = (panel: HTMLElement): boolean => {
 	return window.getComputedStyle(panel).position === 'static';
-}
+};
 
-function prefersReducedMotion(): boolean {
+const prefersReducedMotion = (): boolean => {
 	return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-}
+};
 
-function currentTranslateX(element: HTMLElement): number {
+const currentTranslateX = (element: HTMLElement): number => {
 	const transform = window.getComputedStyle(element).transform;
 	if (transform === 'none') {
 		return 0;
 	}
 	return new DOMMatrixReadOnly(transform).m41;
-}
+};

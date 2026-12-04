@@ -13,31 +13,31 @@ const section = state.section;
 const current = state.current;
 const children = section === null ? [] : nav.sections[section.href];
 
-function isSectionCurrent(node: NavNode): boolean {
+const isSectionCurrent = (node: NavNode): boolean => {
 	return section !== null && node.href === section.href;
-}
+};
 
-function isAnchorCurrent(node: NavNode): boolean {
+const isAnchorCurrent = (node: NavNode): boolean => {
 	return node.docname !== null && node.docname === docname;
-}
+};
 
-function isChildCurrent(node: NavNode): boolean {
+const isChildCurrent = (node: NavNode): boolean => {
 	return current !== null && node.href === current.href;
-}
+};
 
-function referenceKind(node: NavNode): string {
+const referenceKind = (node: NavNode): string => {
 	if (node.external) {
 		return 'external';
 	}
 	return 'internal';
-}
+};
 
-function currentAttribute(node: NavNode): 'page' | undefined {
+const currentAttribute = (node: NavNode): 'page' | undefined => {
 	if (isAnchorCurrent(node)) {
 		return 'page';
 	}
 	return undefined;
-}
+};
 ---
 
 <SidebarToggleButton

@@ -10,10 +10,10 @@ interface BaselineUrl {
 	existingAlternates: Record<string, string>;
 }
 
-function baseline(lang: Lang): BaselineUrl[] {
+const baseline = (lang: Lang): BaselineUrl[] => {
 	const path = resolve(process.cwd(), `tests/fixtures/baseline/sitemaps/${lang}.json`);
 	return (JSON.parse(readFileSync(path, 'utf8')) as { urls: BaselineUrl[] }).urls;
-}
+};
 
 describe('sitemapUrls', () => {
 	for (const lang of LANGS) {

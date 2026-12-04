@@ -6,20 +6,20 @@ import type { Lang } from './langs';
  * serves. Pagefind keeps the indexed shape, with `index.html` stripped for
  * section pages and `.html` kept on leaf pages.
  */
-export function webSearchHref(lang: Lang, rawUrl: string): string {
+export const webSearchHref = (lang: Lang, rawUrl: string): string => {
 	return `/${lang}${servedUrl(rawUrl)}`;
-}
+};
 
 /**
  * Map a Pagefind result URL to a file inside the offline Help tree. The
  * relative form is only correct because `search.html` sits at the language
  * root and results stay in that language; do not move the Search page.
  */
-export function localSearchHref(rawUrl: string): string {
+export const localSearchHref = (rawUrl: string): string => {
 	return localFileFor(rawUrl.replace(/^\/+/, ''));
-}
+};
 
-function localFileFor(path: string): string {
+const localFileFor = (path: string): string => {
 	if (path === '') {
 		return 'index.html';
 	}
@@ -30,4 +30,4 @@ function localFileFor(path: string): string {
 		return path;
 	}
 	return `${path}.html`;
-}
+};

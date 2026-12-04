@@ -23,16 +23,16 @@ import { directChildren, firstChild, normalizeText, readSidebar, tagOf } from '.
 const FRONTMATTER = /^---\r?\n([\s\S]*?)\r?\n---/;
 const META_REFRESH = /<meta[^>]*http-equiv=["']?refresh["']?[^>]*>/i;
 
-export function parseHtml(html: string): HTMLElement {
+export const parseHtml = (html: string): HTMLElement => {
 	return parse(html, { comment: false });
-}
+};
 
 /**
  * Return the outermost element that starts at `marker`, scanning by tag
  * balance. node-html-parser can mis-nest a whole page when an element inside
  * a table is unbalanced, so each content region is parsed on its own.
  */
-export function sliceElement(html: string, marker: string, tag = 'div'): string | null {
+export const sliceElement = (html: string, marker: string, tag = 'div'): string | null => {
 	const start = html.indexOf(marker);
 	if (start === -1) {
 		return null;
@@ -52,17 +52,17 @@ export function sliceElement(html: string, marker: string, tag = 'div'): string 
 		}
 	}
 	return null;
-}
+};
 
-export function parseElement(html: string, marker: string, tag = 'div'): HTMLElement | null {
+export const parseElement = (html: string, marker: string, tag = 'div'): HTMLElement | null => {
 	const fragment = sliceElement(html, marker, tag);
 	if (fragment === null) {
 		return null;
 	}
 	return parseHtml(fragment);
-}
+};
 
-export async function readOrphan(repoRoot: string, sourcePath: string): Promise<boolean> {
+export const readOrphan = async (repoRoot: string, sourcePath: string): Promise<boolean> => {
 	const file = Bun.file(`${repoRoot}/${sourcePath}`);
 	if (!(await file.exists())) {
 		return false;
@@ -72,9 +72,9 @@ export async function readOrphan(repoRoot: string, sourcePath: string): Promise<
 		return false;
 	}
 	return /^orphan\s*:\s*true\s*$/m.test(match[1]);
-}
+};
 
-function nearestSectionId(element: HTMLElement | null): string | null {
+const nearestSectionId = (element: HTMLElement | null): string | null => {
 	let node = element;
 	while (node !== null) {
 		if (tagOf(node) === 'SECTION') {
@@ -86,15 +86,15 @@ function nearestSectionId(element: HTMLElement | null): string | null {
 		node = node.parentNode as HTMLElement | null;
 	}
 	return null;
-}
+};
 
-function ownHeadingId(heading: HTMLElement): string | null {
+const ownHeadingId = (heading: HTMLElement): string | null => {
 	const id = heading.getAttribute('id');
 	if (id === undefined || id === '') {
 		return null;
 	}
 	return id;
-}
+};
 
 export interface PageExtractOptions {
 	/** Use the heading's own id when no enclosing section carries one. */
@@ -105,7 +105,7 @@ export interface PageExtractOptions {
 	contentTag?: string;
 }
 
-function walkHeadings(node: HTMLElement, out: HTMLElement[]): void {
+const walkHeadings = (node: HTMLElement, out: HTMLElement[]): void => {
 	for (const child of node.childNodes) {
 		if (!('tagName' in child) || typeof child.tagName !== 'string') {
 			continue;
@@ -117,19 +117,19 @@ function walkHeadings(node: HTMLElement, out: HTMLElement[]): void {
 		}
 		walkHeadings(element, out);
 	}
-}
+};
 
-function collectHeadings(element: HTMLElement): HTMLElement[] {
+const collectHeadings = (element: HTMLElement): HTMLElement[] => {
 	const out: HTMLElement[] = [];
 	walkHeadings(element, out);
 	return out;
-}
+};
 
-function headingText(heading: HTMLElement): string {
+const headingText = (heading: HTMLElement): string => {
 	return normalizeText(heading.text);
-}
+};
 
-function flattenToc(ul: HTMLElement, level: number, out: TocEntry[]): void {
+const flattenToc = (ul: HTMLElement, level: number, out: TocEntry[]): void => {
 	for (const li of directChildren(ul, 'LI')) {
 		const anchor = firstChild(li, 'A') ?? li.querySelector('a');
 		if (anchor) {
@@ -144,16 +144,16 @@ function flattenToc(ul: HTMLElement, level: number, out: TocEntry[]): void {
 			flattenToc(childUl, level + 1, out);
 		}
 	}
-}
+};
 
-function plainTextNodes(element: HTMLElement): string {
+const plainTextNodes = (element: HTMLElement): string => {
 	return element.childNodes
 		.filter((node) => node.nodeType === NodeType.TEXT_NODE)
 		.map((node) => node.text)
 		.join(' ');
-}
+};
 
-function readBreadcrumbs(container: HTMLElement | null, outputFile: string): PageFact['breadcrumbs'] {
+const readBreadcrumbs = (container: HTMLElement | null, outputFile: string): PageFact['breadcrumbs'] => {
 	if (!container) {
 		return null;
 	}
@@ -182,9 +182,9 @@ function readBreadcrumbs(container: HTMLElement | null, outputFile: string): Pag
 		current = normalizeText(currentElement.text);
 	}
 	return { parents, current };
-}
+};
 
-function splitLabelAndTitle(text: string): { label: string; title: string } {
+const splitLabelAndTitle = (text: string): { label: string; title: string } => {
 	const separator = text.indexOf(': ');
 	if (separator === -1) {
 		return { label: '', title: text };
@@ -193,9 +193,9 @@ function splitLabelAndTitle(text: string): { label: string; title: string } {
 		label: text.slice(0, separator),
 		title: text.slice(separator + 2),
 	};
-}
+};
 
-function readPrevNext(container: HTMLElement | null, outputFile: string): PageFact['prevNext'] {
+const readPrevNext = (container: HTMLElement | null, outputFile: string): PageFact['prevNext'] => {
 	if (!container) {
 		return null;
 	}
@@ -203,7 +203,7 @@ function readPrevNext(container: HTMLElement | null, outputFile: string): PageFa
 	if (paragraphs.length < 2) {
 		throw new Error(`${outputFile}: incomplete next/previous block`);
 	}
-	function read(index: number): { label: string; title: string; href: string } {
+	const read = (index: number): { label: string; title: string; href: string } => {
 		const anchor = paragraphs[index].querySelector('a');
 		if (!anchor) {
 			throw new Error(`${outputFile}: next/previous link without an anchor`);
@@ -215,19 +215,19 @@ function readPrevNext(container: HTMLElement | null, outputFile: string): PageFa
 		}
 		const { label, title } = splitLabelAndTitle(normalizeText(anchor.text));
 		return { label, title, href: served };
-	}
+	};
 	return { prev: read(0), next: read(1) };
-}
+};
 
-function readImages(body: HTMLElement, outputFile: string): PageFact['images'] {
+const readImages = (body: HTMLElement, outputFile: string): PageFact['images'] => {
 	return body.querySelectorAll('img').map((img) => {
 		const raw = (img.getAttribute('src') ?? '').trim();
 		const served = resolveToServedUrl(outputFile, raw);
 		return { src: served ?? raw, alt: img.getAttribute('alt') ?? '' };
 	});
-}
+};
 
-function toctreeEntries(ul: HTMLElement, outputFile: string): NavEntry[] {
+const toctreeEntries = (ul: HTMLElement, outputFile: string): NavEntry[] => {
 	return directChildren(ul, 'LI').map((li) => {
 		const anchor = firstChild(li, 'A') ?? li.querySelector('a');
 		const childUl = firstChild(li, 'UL');
@@ -259,9 +259,9 @@ function toctreeEntries(ul: HTMLElement, outputFile: string): NavEntry[] {
 		entry.href = served;
 		return entry;
 	});
-}
+};
 
-function readVisibleToctrees(body: HTMLElement, outputFile: string): NavEntry[] {
+const readVisibleToctrees = (body: HTMLElement, outputFile: string): NavEntry[] => {
 	const entries: NavEntry[] = [];
 	for (const wrapper of body.querySelectorAll('.toctree-wrapper')) {
 		const ul = wrapper.querySelector('ul');
@@ -272,20 +272,20 @@ function readVisibleToctrees(body: HTMLElement, outputFile: string): NavEntry[] 
 		entries.push(...toctreeEntries(ul, outputFile));
 	}
 	return entries;
-}
+};
 
 export interface PageExtraction {
 	fact: PageFact;
 	sample: SidebarSample;
 }
 
-export function extractPage(
+export const extractPage = (
 	lang: Lang,
 	outputFile: string,
 	html: string,
 	orphan: boolean,
 	options: PageExtractOptions = {},
-): PageExtraction {
+): PageExtraction => {
 	const root = parseHtml(html);
 	const docname = docnameFromOutput(outputFile);
 	const url = `/${lang}/${servedPath(docname)}`;
@@ -359,9 +359,9 @@ export function extractPage(
 	};
 
 	return { fact, sample };
-}
+};
 
-function readPageToc(html: string): TocEntry[] | null {
+const readPageToc = (html: string): TocEntry[] | null => {
 	const pageTocElement = parseElement(html, '<div id="right_sidebar"')?.querySelector('.page_toc') ?? null;
 	if (!pageTocElement) {
 		return null;
@@ -373,14 +373,14 @@ function readPageToc(html: string): TocEntry[] | null {
 	const pageToc: TocEntry[] = [];
 	flattenToc(topUl, 1, pageToc);
 	return pageToc;
-}
+};
 
-function arrayify<T>(value: T | T[] | undefined | null): T[] {
+const arrayify = <T>(value: T | T[] | undefined | null): T[] => {
 	if (value === undefined || value === null) {
 		return [];
 	}
 	return Array.isArray(value) ? value : [value];
-}
+};
 
 interface RawSitemapLink {
 	'@_hreflang'?: string;
@@ -393,11 +393,11 @@ interface RawSitemapEntry {
 	link?: RawSitemapLink | RawSitemapLink[];
 }
 
-export function extractSitemap(
+export const extractSitemap = (
 	xml: string,
 	docnames: Record<Lang, Set<string>>,
 	generatedDocnames: Set<string>,
-): SitemapFact {
+): SitemapFact => {
 	const parser = new XMLParser({
 		ignoreAttributes: false,
 		attributeNamePrefix: '@_',
@@ -442,9 +442,9 @@ export function extractSitemap(
 
 	urls.sort((a, b) => (a.loc < b.loc ? -1 : a.loc > b.loc ? 1 : 0));
 	return { urls };
-}
+};
 
-export function extractGeneratedPage(html: string): GeneratedPageFact {
+export const extractGeneratedPage = (html: string): GeneratedPageFact => {
 	const root = parseHtml(html);
 	const titleElement = root.querySelector('title');
 	const canonicalElement = root.querySelector('link[rel="canonical"]');
@@ -457,16 +457,16 @@ export function extractGeneratedPage(html: string): GeneratedPageFact {
 		htmlLang: htmlElement?.getAttribute('lang') ?? '',
 		noindex: robotsContent.toLowerCase().includes('noindex'),
 	};
-}
+};
 
-export function extractGenerated(searchHtml: string, genindexHtml: string): GeneratedFact {
+export const extractGenerated = (searchHtml: string, genindexHtml: string): GeneratedFact => {
 	return {
 		search: extractGeneratedPage(searchHtml),
 		genindex: extractGeneratedPage(genindexHtml),
 	};
-}
+};
 
-export function extractRedirect(lang: Lang, sourceFile: string, html: string, docnames: Set<string>): RedirectFact {
+export const extractRedirect = (lang: Lang, sourceFile: string, html: string, docnames: Set<string>): RedirectFact => {
 	const meta = META_REFRESH.exec(html);
 	if (!meta) {
 		throw new Error(`${sourceFile}: no meta refresh`);
@@ -502,15 +502,15 @@ export function extractRedirect(lang: Lang, sourceFile: string, html: string, do
 		external,
 		targetExists,
 	};
-}
+};
 
-export function sha256(content: string): string {
+export const sha256 = (content: string): string => {
 	return createHash('sha256').update(content, 'utf8').digest('hex');
-}
+};
 
 const ROOT_FILES = ['index.html', '404.html', 'robots.txt', 'sitemap_index.xml', '_headers'];
 
-export async function extractRoot(repoRoot: string): Promise<RootFact> {
+export const extractRoot = async (repoRoot: string): Promise<RootFact> => {
 	const files: Record<string, { content: string; sha256: string }> = {};
 	for (const name of ROOT_FILES) {
 		const content = await Bun.file(`${repoRoot}/_add_to_build/${name}`).text();
@@ -553,12 +553,14 @@ export async function extractRoot(repoRoot: string): Promise<RootFact> {
 		},
 		root404,
 	};
-}
+};
 
-function readLanguageMap(indexText: string): {
+const readLanguageMap = (
+	indexText: string,
+): {
 	languageMap: Record<string, string>;
 	defaultLanguage: string;
-} {
+} => {
 	const switchBody = /switch\s*\(language\)\s*\{([\s\S]*?)\n\s*\}/.exec(indexText);
 	if (!switchBody) {
 		throw new Error('_add_to_build/index.html: no language switch');
@@ -601,14 +603,14 @@ function readLanguageMap(indexText: string): {
 		throw new Error(`_add_to_build/index.html: default language is ${defaultLanguage}, expected en`);
 	}
 	return { languageMap, defaultLanguage };
-}
+};
 
-export function extractLocalized(
+export const extractLocalized = (
 	homeHtml: string,
 	tutorialHtml: string,
 	searchHtml: string,
 	genindexHtml: string,
-): LocalizedFact {
+): LocalizedFact => {
 	const home = parseHtml(homeHtml);
 	const titleElement = home.querySelector('title');
 	const title = titleElement ? normalizeText(titleElement.text) : '';
@@ -648,4 +650,4 @@ export function extractLocalized(
 		indexTitle,
 		searchPlaceholder,
 	};
-}
+};

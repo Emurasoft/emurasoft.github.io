@@ -56,7 +56,7 @@ const TOOLTIPS: Record<Lang, Tooltips> = {
 	},
 };
 
-export function readVersion(path = 'version', options: VersionOptions = {}): string {
+export const readVersion = (path = 'version', options: VersionOptions = {}): string => {
 	let contents: string;
 	try {
 		contents = readFileSync(path, 'utf8');
@@ -68,17 +68,17 @@ export function readVersion(path = 'version', options: VersionOptions = {}): str
 		return missingVersion(path, options);
 	}
 	return version;
-}
+};
 
-export function getSubstitutionLabels(lang: Lang): SubstitutionLabels {
+export const getSubstitutionLabels = (lang: Lang): SubstitutionLabels => {
 	const tooltips = TOOLTIPS[lang];
 	return {
 		pro: { title: tooltips.pro, label: '[P]' },
 		profree: { title: tooltips.profree, label: '[PF]' },
 	};
-}
+};
 
-export function getSubstitutions(lang: Lang, options: SubstitutionOptions = {}): Substitutions {
+export const getSubstitutions = (lang: Lang, options: SubstitutionOptions = {}): Substitutions => {
 	const version = options.version ?? readVersion('version', { release: options.release });
 	const labels = getSubstitutionLabels(lang);
 	return {
@@ -86,15 +86,15 @@ export function getSubstitutions(lang: Lang, options: SubstitutionOptions = {}):
 		pro: wrapper(labels.pro),
 		profree: wrapper(labels.profree),
 	};
-}
+};
 
-function missingVersion(path: string, options: VersionOptions): string {
+const missingVersion = (path: string, options: VersionOptions): string => {
 	if (options.release === true) {
 		throw new Error(`Missing required version file: ${path}`);
 	}
 	return DEFAULT_VERSION;
-}
+};
 
-function wrapper(label: SubstitutionLabel): string {
+const wrapper = (label: SubstitutionLabel): string => {
 	return `<sup title="${label.title}" class="cursor-help">${label.label}</sup>`;
-}
+};

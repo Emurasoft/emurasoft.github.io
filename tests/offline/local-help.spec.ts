@@ -8,9 +8,9 @@ import { LANGS } from '../../src/lib/langs';
 const HELP_ROOT = resolve('dist/local-help/Help');
 
 /** The file:// URL of one page in the unpacked offline tree. */
-function offlineUrl(lang: string, relative: string): string {
+const offlineUrl = (lang: string, relative: string): string => {
 	return pathToFileURL(resolve(HELP_ROOT, lang, relative)).href;
-}
+};
 
 /**
  * Fail a test when the page logs an error or raises an uncaught exception,
