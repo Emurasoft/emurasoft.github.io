@@ -8,7 +8,8 @@ import { getDocnames, helpPageFilePath } from './site';
 const CONTENT_ROOT = 'src/content/help';
 const CACHE_KEY = Symbol.for('emeditor.help.gitDates');
 const GIT_REQUIRED = 'Git is required to compute last-modified dates.';
-const SHALLOW = 'Git history is shallow. Fetch the full history (fetch-depth: 0) before building.';
+const SHALLOW_WARNING =
+	'Git history is shallow; last-updated dates are approximate. Fetch the full history (fetch-depth: 0) for exact dates.';
 
 export interface DateSource {
 	key: string;
@@ -67,20 +68,24 @@ const datesPromise = (): Promise<Map<string, string>> => {
 };
 
 const buildDates = async (): Promise<Map<string, string>> => {
-	await assertFullHistory();
+	const fallback = await shallowDateFallback();
 	const logPromise = runGit(logArgs());
 	const grepPromise = runGit(['grep', '-l', '--fixed-strings', '{include}', '--', CONTENT_ROOT]);
 	const sources = dateSources();
 	const [log, grep] = await Promise.all([logPromise, grepPromise]);
 	requireSuccess(log);
 	const dates = parseGitDates(log.stdout, sources);
+	if (fallback !== null) {
+		console.warn(SHALLOW_WARNING);
+		fillMissingDates(dates, sources, fallback);
+	}
 	const pageKeys = new Map<string, string>();
 	for (const source of sources) {
 		for (const path of source.paths) {
 			pageKeys.set(path, source.key);
 		}
 	}
-	const included = await includeTimestamps(requireSuccess(grep, true).stdout, pageKeys);
+	const included = await includeTimestamps(requireSuccess(grep, true).stdout, pageKeys, fallback);
 	for (const [key, date] of included) {
 		const own = dates.get(key);
 		if (own === undefined || date > own) {
@@ -90,11 +95,38 @@ const buildDates = async (): Promise<Map<string, string>> => {
 	return dates;
 };
 
-const assertFullHistory = async (): Promise<void> => {
-	const result = requireSuccess(await runGit(['rev-parse', '--is-shallow-repository']));
-	if (result.stdout.trim() === 'true') {
-		throw new Error(SHALLOW);
+const fillMissingDates = (dates: Map<string, string>, sources: readonly DateSource[], fallback: string): void => {
+	for (const source of sources) {
+		if (!dates.has(source.key)) {
+			dates.set(source.key, fallback);
+		}
 	}
+};
+
+const isShallowRepository = async (): Promise<boolean> => {
+	const result = requireSuccess(await runGit(['rev-parse', '--is-shallow-repository']));
+	return result.stdout.trim() === 'true';
+};
+
+/**
+ * The tip commit's author date, used for pages a shallow clone cannot date.
+ * Returns null when the repository has its full history, so a missing date
+ * stays an error in normal builds.
+ */
+export const shallowDateFallback = async (): Promise<string | null> => {
+	if (!(await isShallowRepository())) {
+		return null;
+	}
+	return headTimestamp();
+};
+
+const headTimestamp = async (): Promise<string> => {
+	const result = requireSuccess(await runGit(['log', '-1', '--format=%at']));
+	const seconds = Number(result.stdout.trim());
+	if (!Number.isFinite(seconds)) {
+		throw new Error(GIT_REQUIRED);
+	}
+	return formatTimestamp(seconds);
 };
 
 const logArgs = (): string[] => {
@@ -205,6 +237,7 @@ const resolveKeys = (keys: ReadonlySet<string>, timestamp: number, state: ParseS
 const includeTimestamps = async (
 	grepOutput: string,
 	pageKeys: ReadonlyMap<string, string>,
+	fallback: string | null,
 ): Promise<Map<string, string>> => {
 	const targetsByKey = new Map<string, Set<string>>();
 	const targets = new Set<string>();
@@ -236,7 +269,11 @@ const includeTimestamps = async (
 		const result = requireSuccess(logs[index]);
 		const date = parseGitDates(result.stdout, [{ key: path, paths: [path] }]).get(path);
 		if (date === undefined) {
-			throw new Error(`Missing Git date for ${path}. Commit the file first.`);
+			if (fallback === null) {
+				throw new Error(`Missing Git date for ${path}. Commit the file first.`);
+			}
+			datesByTarget.set(path, fallback);
+			continue;
 		}
 		datesByTarget.set(path, date);
 	}

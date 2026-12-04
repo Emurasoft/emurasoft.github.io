@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'bun:test';
 import { execFileSync } from 'node:child_process';
-import { formatTimestamp, lastmodFor, parseGitDates, type DateSource } from './git-dates';
+import { formatTimestamp, lastmodFor, parseGitDates, shallowDateFallback, type DateSource } from './git-dates';
 import { LANGS } from './langs';
 import { getDocnames } from './site';
 
@@ -102,9 +102,13 @@ describe('lastmodFor', () => {
 			['log', '--follow', '--pretty=format:C %at', '--name-status', '-M', '--no-color', '--', includePath],
 			{ encoding: 'utf8' },
 		);
-		const includeDate = parseGitDates(output, [source('include', includePath)]).get('include');
+		let includeDate = parseGitDates(output, [source('include', includePath)]).get('include');
 		if (includeDate === undefined) {
-			throw new Error(`No Git date for ${includePath}`);
+			const fallback = await shallowDateFallback();
+			if (fallback === null) {
+				throw new Error(`No Git date for ${includePath}`);
+			}
+			includeDate = fallback;
 		}
 		for (const lang of ['en', 'ja', 'zh-cn', 'zh-tw'] as const) {
 			const date = await lastmodFor(lang, 'about/thirdPartyLicenses');
