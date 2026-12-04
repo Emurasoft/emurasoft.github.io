@@ -1,6 +1,6 @@
 import type { Page } from '@playwright/test';
-import { HTML_LANG, LANGUAGE_NAMES, OG_LOCALE, TITLE_SUFFIX } from '../../src/i18n/ui';
 import { LANGS, type Lang } from '../../src/lib/langs';
+import { testMessages } from '../i18n';
 import { expect, test } from './helpers';
 
 interface BreadcrumbListJsonLd {
@@ -40,31 +40,33 @@ const HOMES: HomeCase[] = [
 
 for (const home of HOMES) {
 	test(`the ${home.lang} home page loads`, async ({ page }) => {
+		const messages = testMessages(home.lang);
 		const response = await page.goto(`/${home.lang}/`);
 		expect(response?.status()).toBe(200);
-		await expect(page.locator('html')).toHaveAttribute('lang', HTML_LANG[home.lang]);
-		await expect(page).toHaveTitle(`${home.heading} – ${TITLE_SUFFIX[home.lang]}`);
+		await expect(page.locator('html')).toHaveAttribute('lang', messages.html.lang);
+		await expect(page).toHaveTitle(`${home.heading} – ${messages.site.title_suffix}`);
 		await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
 			'href',
 			`https://help.emeditor.com/${home.lang}/`,
 		);
 		await expect(page.locator('.body h1').first()).toHaveText(home.heading);
 		await expect(page.locator('.sphinxsidebar')).toHaveCount(1);
-		await expect(page.locator('#languageDropdown-title')).toHaveText(LANGUAGE_NAMES[home.lang]);
+		await expect(page.locator('#languageDropdown-title')).toHaveText(messages.language.name);
 	});
 }
 
 for (const home of HOMES) {
 	test(`the ${home.lang} home page declares its translations and preview`, async ({ page }) => {
+		const messages = testMessages(home.lang);
 		await page.goto(`/${home.lang}/`);
 		const canonical = `https://help.emeditor.com/${home.lang}/`;
-		const fullTitle = `${home.heading} – ${TITLE_SUFFIX[home.lang]}`;
-		await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute('content', TITLE_SUFFIX[home.lang]);
+		const fullTitle = `${home.heading} – ${messages.site.title_suffix}`;
+		await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute('content', messages.site.title_suffix);
 		await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', fullTitle);
 		await expect(page.locator('meta[property="og:description"]')).toHaveAttribute('content', fullTitle);
 		await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content', 'website');
 		await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', canonical);
-		await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute('content', OG_LOCALE[home.lang]);
+		await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute('content', messages.html.og_locale);
 		await expect(page.locator('meta[property="og:locale:alternate"]')).toHaveCount(LANGS.length - 1);
 		await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute('content', 'summary');
 		await expect(page.locator('meta[name="twitter:title"]')).toHaveAttribute('content', fullTitle);
@@ -84,7 +86,13 @@ test('a page without every translation lists only the languages that have it', a
 	const hreflangs = await page
 		.locator('link[rel="alternate"][hreflang]')
 		.evaluateAll((links) => links.map((link) => link.getAttribute('hreflang')));
-	expect(hreflangs).toEqual(['en', 'ja', HTML_LANG['zh-cn'], HTML_LANG['zh-tw'], 'x-default']);
+	expect(hreflangs).toEqual([
+		'en',
+		'ja',
+		testMessages('zh-cn').html.lang,
+		testMessages('zh-tw').html.lang,
+		'x-default',
+	]);
 });
 
 test('a nested page declares its breadcrumb trail as structured data', async ({ page }) => {
@@ -140,10 +148,11 @@ const PAGES: PageCase[] = [
 
 for (const item of PAGES) {
 	test(`${item.path} loads without page errors`, async ({ page }) => {
+		const messages = testMessages(item.lang);
 		const response = await page.goto(item.path);
 		expect(response?.status()).toBe(200);
-		await expect(page.locator('html')).toHaveAttribute('lang', HTML_LANG[item.lang]);
-		await expect(page).toHaveTitle(new RegExp(`– ${TITLE_SUFFIX[item.lang]}$`));
+		await expect(page.locator('html')).toHaveAttribute('lang', messages.html.lang);
+		await expect(page).toHaveTitle(new RegExp(`– ${messages.site.title_suffix}$`));
 		await expect(page.locator('.body h1').first()).toBeVisible();
 		await expect(page.locator('.sphinxsidebar')).toHaveCount(1);
 	});

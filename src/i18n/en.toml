@@ -1,0 +1,62 @@
+# English UI strings. Every key in this file must also exist in the other four
+# language files; `bun run check:i18n` enforces that.
+
+[html]
+lang = "en"
+og_locale = "en_US"
+
+[site]
+title_suffix = "EmEditor Help"
+
+[book]
+contents = "Contents"
+
+[language]
+name = "English"
+
+[theme]
+toggle = "Switch color mode"
+
+[theme.modes]
+light = "Color mode: Light. Switch to dark."
+dark = "Color mode: Dark. Switch to darkest."
+darkest = "Color mode: Darkest. Switch to light."
+
+[nav]
+previous = "Previous topic"
+next = "Next topic"
+breadcrumb = "Breadcrumb"
+page_contents = "Page contents"
+home = "Go to homepage"
+main = "Main"
+show_sidebar = "Show sidebar"
+hide_sidebar = "Hide sidebar"
+show_page_contents = "Show page contents"
+hide_page_contents = "Hide page contents"
+skip_to_content = "Skip to content"
+topic_nav = "Topic navigation"
+
+[not_found]
+title = "404 page not found"
+
+[search]
+placeholder = "Search"
+label = "Quick search"
+button = "Search"
+page_title = "Search"
+index_title = "Index"
+page_placeholder = "Search the Help"
+unavailable = "Search is temporarily unavailable."
+
+[search.status]
+loading = "Searching…"
+no_results = "No results for “{query}”."
+results = "{count} results for “{query}”"
+truncated = "Showing the first {shown} of {total} results for “{query}”"
+
+[substitution]
+pro = "EmEditor Professional only"
+profree = "EmEditor Professional and EmEditor Free"
+
+[footer]
+copyright = "© Copyright {year} Emurasoft."

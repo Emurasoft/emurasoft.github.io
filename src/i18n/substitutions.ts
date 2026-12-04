@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import type { Lang } from '../lib/langs';
+import { readByLang } from './read';
 
 export interface Substitutions {
 	version: string;
@@ -26,35 +27,9 @@ export interface SubstitutionLabels {
 	profree: SubstitutionLabel;
 }
 
-interface Tooltips {
-	pro: string;
-	profree: string;
-}
-
 const DEFAULT_VERSION = 'dev';
 
-const TOOLTIPS: Record<Lang, Tooltips> = {
-	en: {
-		pro: 'EmEditor Professional only',
-		profree: 'EmEditor Professional and EmEditor Free',
-	},
-	ja: {
-		pro: 'EmEditor Professional のみ',
-		profree: 'EmEditor Professional と EmEditor Free',
-	},
-	ko: {
-		pro: 'EmEditor Professional 전용',
-		profree: 'EmEditor Professional 및 EmEditor Free',
-	},
-	'zh-cn': {
-		pro: '仅限 EmEditor 专业版',
-		profree: 'EmEditor 专业版和 EmEditor 免费版',
-	},
-	'zh-tw': {
-		pro: '僅限 EmEditor 專業版',
-		profree: 'EmEditor 專業版和 EmEditor 免費版',
-	},
-};
+const TOOLTIPS = readByLang((messages) => messages.substitution);
 
 export const readVersion = (path = 'version', options: VersionOptions = {}): string => {
 	let contents: string;

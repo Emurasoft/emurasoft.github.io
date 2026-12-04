@@ -2,6 +2,7 @@
 // The deployed Worker answers `/` from Accept-Language. This page is the
 // fallback when dist/web is served without the Worker: astro dev, astro
 // preview, or the offline Help archive.
+import { ROOT_PAGE_CONTINUE, ROOT_PAGE_TITLE } from '../i18n/ui';
 import { DEFAULT_ROOT_REDIRECT, ROOT_REDIRECTS } from '../lib/root-redirect';
 ---
 
@@ -13,7 +14,7 @@ import { DEFAULT_ROOT_REDIRECT, ROOT_REDIRECTS } from '../lib/root-redirect';
 			name="viewport"
 			content="width=device-width, initial-scale=1"
 		/>
-		<title>EmEditor Help</title>
+		<title>{ROOT_PAGE_TITLE}</title>
 		<noscript>
 			<meta
 				http-equiv="refresh"
@@ -30,7 +31,7 @@ import { DEFAULT_ROOT_REDIRECT, ROOT_REDIRECTS } from '../lib/root-redirect';
 	<body>
 		<noscript>
 			<p>
-				<a href={DEFAULT_ROOT_REDIRECT}>Continue to EmEditor Help</a>
+				<a href={DEFAULT_ROOT_REDIRECT}>{ROOT_PAGE_CONTINUE}</a>
 			</p>
 		</noscript>
 	</body>

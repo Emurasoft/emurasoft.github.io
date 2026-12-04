@@ -4,10 +4,12 @@
 	"type": "module",
 	"scripts": {
 		"dev": "astro dev",
+		"prebuild": "bun run check:i18n",
 		"build": "astro build",
 		"preview": "astro preview",
 		"astro": "astro",
 		"check": "astro sync && tsc --noEmit",
+		"check:i18n": "bun run scripts/check-i18n.ts",
 		"lint": "oxlint --format=github && oxfmt --check",
 		"lint:fix": "oxlint --fix && oxfmt",
 		"test": "bun test --path-ignore-patterns=\"tests/**\"",

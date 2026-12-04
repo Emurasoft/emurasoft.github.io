@@ -15,6 +15,10 @@ Styling uses Tailwind CSS v4 through the `@tailwindcss/vite` plugin. Compose uti
 - Markdown-rendered content is styled by the `.body` prose layer in `src/styles/global.css`. Edit that layer instead of adding classes to Markdown files.
 - Keep the ids and classes that `src/scripts/help.ts` and the Playwright tests select.
 
+# Localization
+
+UI strings (everything except the Help Markdown) live in `src/i18n/<lang>.toml`, one file per language, plus `src/i18n/shared.toml` for values that are not keyed by page language. Add or change a key in all five language files, then run `bun run check:i18n`; `bun run build` runs the same validator through the `prebuild` script.
+
 # Build instructions
 
 The site is built with Bun: run `bun install --frozen-lockfile`, then `bun run build`, which writes `dist/web`.
