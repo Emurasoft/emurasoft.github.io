@@ -1,24 +1,34 @@
 import { spawnSync } from 'node:child_process';
 import { existsSync, rmSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { clearSiteCache } from '../src/lib/site';
 import { buildBookStructure, writeBookHtml } from './lib/pdf-book';
 
 const ROOT = resolve(import.meta.dir, '..');
-const OUTPUT_DIRECTORY = 'dist/pdf/en';
-const HTML_PATH = `${OUTPUT_DIRECTORY}/book.html`;
-const PDF_PATH = `${OUTPUT_DIRECTORY}/emeditor-en.pdf`;
 const STYLESHEET_PATH = 'pdf/print.css';
 const DOCKER_IMAGE = 'emeditor-help-pdf';
-const USAGE = 'Usage: bun run pdf -- [en] [--limit N] [--html-only] [--docker]';
+const PDF_LANGS = ['en', 'ja', 'zh-cn', 'zh-tw'] as const;
+const PDF_LANGUAGE_LIST = 'en, ja, zh-cn, and zh-tw';
+const USAGE = 'Usage: bun run pdf -- [en|ja|zh-cn|zh-tw ...] [--limit N] [--html-only] [--docker]';
 const WEASYPRINT_MISSING =
 	'PDF generation needs WeasyPrint. Install it from pdf/requirements.txt, or start Docker Desktop for the local fallback. Use "bun run pdf:html" to assemble the print HTML without rendering.';
 
+type PdfLang = (typeof PDF_LANGS)[number];
+
 interface Options {
-	lang: 'en';
+	langs: readonly PdfLang[];
 	limit: number | null;
 	htmlOnly: boolean;
 	docker: boolean;
 }
+
+const isPdfLang = (value: string): value is PdfLang => {
+	return PDF_LANGS.some((lang) => lang === value);
+};
+
+const outputDirectory = (lang: PdfLang): string => `dist/pdf/${lang}`;
+const htmlPath = (lang: PdfLang): string => `${outputDirectory(lang)}/book.html`;
+const pdfPath = (lang: PdfLang): string => `${outputDirectory(lang)}/emeditor-${lang}.pdf`;
 
 const fail: (message: string) => never = (message: string): never => {
 	console.error(message);
@@ -52,10 +62,19 @@ const parseArgs = (args: readonly string[]): Options => {
 			positional.push(arg);
 		}
 	}
-	if (positional.length > 1 || (positional.length === 1 && positional[0] !== 'en')) {
-		fail('PDF generation supports only English (en) for now.');
+	if (positional.length === 0) {
+		return { langs: PDF_LANGS, limit, htmlOnly, docker };
 	}
-	return { lang: 'en', limit, htmlOnly, docker };
+	const langs: PdfLang[] = [];
+	for (const value of positional) {
+		if (!isPdfLang(value)) {
+			fail(`PDF builds support ${PDF_LANGUAGE_LIST}. Unsupported language: ${value}.`);
+		}
+		if (!langs.includes(value)) {
+			langs.push(value);
+		}
+	}
+	return { langs, limit, htmlOnly, docker };
 };
 
 const succeeds = (command: string, args: readonly string[]): boolean => {
@@ -87,14 +106,14 @@ const selectRenderer = (forceDocker: boolean): 'native' | 'docker' => {
 	fail(WEASYPRINT_MISSING);
 };
 
-const renderWithNative = (): void => {
-	const status = run('weasyprint', ['-s', STYLESHEET_PATH, HTML_PATH, PDF_PATH]);
+const renderWithNative = (lang: PdfLang): void => {
+	const status = run('weasyprint', ['-s', STYLESHEET_PATH, htmlPath(lang), pdfPath(lang)]);
 	if (status !== 0) {
-		fail(`WeasyPrint exited with exit code ${status}.`);
+		fail(`WeasyPrint exited with exit code ${status} for ${lang}.`);
 	}
 };
 
-const renderWithDocker = (): void => {
+const renderWithDocker = (lang: PdfLang): void => {
 	if (!succeeds('docker', ['image', 'inspect', DOCKER_IMAGE])) {
 		console.log(`pdf: building the ${DOCKER_IMAGE} image`);
 		const status = run('docker', ['build', '-t', DOCKER_IMAGE, '-f', 'pdf/Dockerfile', 'pdf']);
@@ -114,55 +133,61 @@ const renderWithDocker = (): void => {
 		DOCKER_IMAGE,
 		'-s',
 		STYLESHEET_PATH,
-		HTML_PATH,
-		PDF_PATH,
+		htmlPath(lang),
+		pdfPath(lang),
 	]);
 	if (status !== 0) {
-		fail(`WeasyPrint exited with exit code ${status}.`);
+		fail(`WeasyPrint exited with exit code ${status} for ${lang}.`);
 	}
 };
 
-const verifyPdf = (): void => {
-	const path = resolve(ROOT, PDF_PATH);
+const verifyPdf = (lang: PdfLang): void => {
+	const path = resolve(ROOT, pdfPath(lang));
 	if (!existsSync(path)) {
-		fail(`WeasyPrint did not write ${PDF_PATH}.`);
+		fail(`WeasyPrint did not write ${pdfPath(lang)}.`);
 	}
 	if (statSync(path).size === 0) {
-		fail(`WeasyPrint wrote an empty ${PDF_PATH}.`);
+		fail(`WeasyPrint wrote an empty ${pdfPath(lang)}.`);
 	}
 	const info = spawnSync('pdfinfo', [path], { encoding: 'utf8' });
 	if (info.error === undefined && info.status === 0) {
 		const pages = /^Pages:\s+(\d+)/m.exec(info.stdout);
 		if (pages !== null) {
-			console.log(`pdf: ${pages[1]} PDF pages`);
+			console.log(`pdf[${lang}]: ${pages[1]} PDF pages`);
 		}
 	}
-	console.log(`pdf: wrote ${PDF_PATH}`);
+	console.log(`pdf[${lang}]: wrote ${pdfPath(lang)}`);
 };
 
 const main = (): void => {
 	const options = parseArgs(process.argv.slice(2));
 	const startedAt = performance.now();
-	const structure = buildBookStructure({ lang: options.lang, limit: options.limit });
-	writeBookHtml(structure, resolve(ROOT, OUTPUT_DIRECTORY));
-	console.log(`pdf: ${structure.pages.length} Help pages, ${structure.chapters.length} chapters`);
-	console.log(`pdf: wrote ${HTML_PATH}`);
-	if (options.htmlOnly) {
-		return;
+	let renderer: 'native' | 'docker' | null = null;
+	if (!options.htmlOnly) {
+		renderer = selectRenderer(options.docker);
+		console.log(`pdf: rendering with ${renderer === 'native' ? 'WeasyPrint' : 'Docker'}`);
 	}
-	const renderer = selectRenderer(options.docker);
-	rmSync(resolve(ROOT, PDF_PATH), { force: true });
-	console.log(`pdf: rendering with ${renderer === 'native' ? 'WeasyPrint' : 'Docker'}`);
-	const renderStartedAt = performance.now();
-	if (renderer === 'native') {
-		renderWithNative();
-	} else {
-		renderWithDocker();
+	for (const lang of options.langs) {
+		const structure = buildBookStructure({ lang, limit: options.limit });
+		writeBookHtml(structure, resolve(ROOT, outputDirectory(lang)));
+		console.log(`pdf[${lang}]: ${structure.pages.length} Help pages, ${structure.chapters.length} chapters`);
+		console.log(`pdf[${lang}]: wrote ${htmlPath(lang)}`);
+		if (renderer !== null) {
+			rmSync(resolve(ROOT, pdfPath(lang)), { force: true });
+			const renderStartedAt = performance.now();
+			if (renderer === 'native') {
+				renderWithNative(lang);
+			} else {
+				renderWithDocker(lang);
+			}
+			verifyPdf(lang);
+			const renderSeconds = ((performance.now() - renderStartedAt) / 1000).toFixed(1);
+			console.log(`pdf[${lang}]: rendered in ${renderSeconds}s`);
+		}
+		clearSiteCache();
 	}
-	verifyPdf();
-	const renderSeconds = ((performance.now() - renderStartedAt) / 1000).toFixed(1);
 	const totalSeconds = ((performance.now() - startedAt) / 1000).toFixed(1);
-	console.log(`pdf: rendered in ${renderSeconds}s (total ${totalSeconds}s)`);
+	console.log(`pdf: total ${totalSeconds}s`);
 };
 
 main();

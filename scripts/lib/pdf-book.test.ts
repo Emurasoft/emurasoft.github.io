@@ -90,7 +90,8 @@ describe('pageDepth', () => {
 
 describe('English book structure', () => {
 	test('lists the 13 chapters in toctree order', () => {
-		const { pages, chapters } = buildBookStructure({ lang: 'en', limit: null });
+		const { lang, pages, chapters } = buildBookStructure({ lang: 'en', limit: null });
+		expect(lang).toBe('en');
 		expect(chapters.map((chapter) => chapter.docname)).toEqual([
 			'notice/index',
 			'howto/index',
@@ -177,6 +178,7 @@ describe('rewritePageHtml', () => {
 		const { html, ids } = rewritePageHtml(
 			'<h1 id="notices">Notices</h1><a href="#notices">a</a><a href="#missing">b</a><a name="target"></a><a href="#target">c</a>',
 			PAGE,
+			'en',
 		);
 		expect(html).toContain('id="page-0001-notices"');
 		expect(html).toContain('href="#page-0001-notices"');
@@ -191,6 +193,7 @@ describe('rewritePageHtml', () => {
 		const { html, images, staticFiles } = rewritePageHtml(
 			'<img src="/en/_images/foo.png" alt=""><img src="/en/_static/nav.js" alt=""><a href="/en/_images/foo.png">a</a><img src="https://example.com/a.png" alt="">',
 			PAGE,
+			'en',
 		);
 		expect(html).toContain('src="images/foo.png"');
 		expect(html).toContain('src="_static/nav.js"');
@@ -200,10 +203,23 @@ describe('rewritePageHtml', () => {
 		expect(staticFiles).toEqual(['nav.js']);
 	});
 
+	test('rewrites the assets of the book language', () => {
+		const { html, images, staticFiles } = rewritePageHtml(
+			'<img src="/zh-cn/_images/foo.png" alt=""><img src="/zh-cn/_static/nav.js" alt=""><img src="/en/_images/bar.png" alt="">',
+			PAGE,
+			'zh-cn',
+		);
+		expect(html).toContain('src="images/foo.png"');
+		expect(html).toContain('src="_static/nav.js"');
+		expect(html).toContain('src="/en/_images/bar.png"');
+		expect(images).toEqual(['foo.png']);
+		expect(staticFiles).toEqual(['nav.js']);
+	});
+
 	test('leaves external, protocol-relative, and mail links alone', () => {
 		const source =
 			'<a href="https://example.com/">a</a><a href="//example.com/">b</a><a href="mailto:help@example.com">c</a>';
-		expect(rewritePageHtml(source, PAGE).html).toBe(source);
+		expect(rewritePageHtml(source, PAGE, 'en').html).toBe(source);
 	});
 });
 
@@ -214,7 +230,7 @@ describe('rewriteCrossPageLinks', () => {
 	]);
 
 	const rewrite = (source: string): string => {
-		return rewriteCrossPageLinks(source, targets);
+		return rewriteCrossPageLinks(source, targets, 'en');
 	};
 
 	test('resolves cross-page fragments, page links, and unknown fragments', () => {
@@ -241,10 +257,25 @@ describe('rewriteCrossPageLinks', () => {
 		const source = '<a href="https://example.com/en/">a</a><a href="#local">b</a><a href="relative">c</a>';
 		expect(rewrite(source)).toBe(source);
 	});
+
+	test('resolves links for the book language', () => {
+		const jaTargets = new Map<string, PageTarget>([['/ja/notice/range', target('page-0002', ['range'])]]);
+		expect(
+			rewriteCrossPageLinks(
+				'<a href="/ja/">a</a><a href="/ja/notice/range#range">b</a><a href="/ja/search">c</a>',
+				jaTargets,
+				'ja',
+			),
+		).toBe('<a href="#toc">a</a><a href="#page-0002-range">b</a><a href="https://help.emeditor.com/ja/search">c</a>');
+	});
 });
 
 describe('formatCoverDate', () => {
 	test('matches the short month format', () => {
-		expect(formatCoverDate(new Date(2026, 10, 19))).toBe('Nov 19, 2026');
+		expect(formatCoverDate(new Date(2026, 10, 19), 'en')).toBe('Nov 19, 2026');
+	});
+
+	test('uses the language locale', () => {
+		expect(formatCoverDate(new Date(2026, 10, 19), 'ja')).toBe('2026/11/19');
 	});
 });
