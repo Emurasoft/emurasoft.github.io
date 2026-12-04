@@ -140,7 +140,12 @@
 	}
 
 	.body :where(img) {
-		@apply max-w-full;
+		@apply inline-block max-w-full align-middle;
+	}
+
+	/* Screenshots alone in a paragraph keep their block layout. */
+	.body :where(p > img:only-child) {
+		@apply block;
 	}
 
 	.body :where(hr) {
