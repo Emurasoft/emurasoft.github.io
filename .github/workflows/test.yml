@@ -50,4 +50,4 @@ jobs:
           set -o pipefail
           bun run check:budget --time-file build-metrics.txt | tee -a "$GITHUB_STEP_SUMMARY"
       - name: End-to-end tests
-        run: bunx playwright test
+        run: bunx playwright test --workers=4
