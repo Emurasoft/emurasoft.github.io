@@ -1,43 +1,67 @@
 import { expect, test } from './helpers';
 
 interface RedirectCase {
-	language: string;
+	locale: string;
 	path: string;
 	htmlLang: string;
 }
 
 const CASES: RedirectCase[] = [
-	{ language: 'ja-JP', path: '/ja/', htmlLang: 'ja' },
-	{ language: 'ko', path: '/ko/', htmlLang: 'ko' },
-	{ language: 'zh-cn', path: '/zh-cn/', htmlLang: 'zh-CN' },
-	{ language: 'zh-hant', path: '/zh-tw/', htmlLang: 'zh-TW' },
-	{ language: 'fr-FR', path: '/en/', htmlLang: 'en' },
+	{ locale: 'ja-JP', path: '/ja/', htmlLang: 'ja' },
+	{ locale: 'ko-KR', path: '/ko/', htmlLang: 'ko' },
+	{ locale: 'zh-CN', path: '/zh-cn/', htmlLang: 'zh-CN' },
+	{ locale: 'zh-TW', path: '/zh-tw/', htmlLang: 'zh-TW' },
+	{ locale: 'fr-FR', path: '/en/', htmlLang: 'en' },
 ];
 
 for (const item of CASES) {
-	test(`a ${item.language} browser reaches ${item.path}`, async ({ page }) => {
-		await page.addInitScript((language) => {
-			Object.defineProperty(navigator, 'language', { get: () => language });
-		}, item.language);
-		await page.goto('/', { waitUntil: 'commit' });
-		await page.waitForURL(item.path);
-		await expect(page.locator('html')).toHaveAttribute('lang', item.htmlLang);
+	test.describe(item.locale, () => {
+		test.use({ locale: item.locale });
+
+		test(`a ${item.locale} browser reaches ${item.path}`, async ({ page }) => {
+			await page.goto('/');
+			await page.waitForURL(item.path);
+			await expect(page.locator('html')).toHaveAttribute('lang', item.htmlLang);
+		});
 	});
 }
 
-test('the root page offers a noscript refresh and fallback link', async ({ request }) => {
-	const response = await request.get('/');
-	const html = await response.text();
-	expect(html).toContain('<meta http-equiv="refresh" content="0;url=/en/">');
-	expect(html).toContain('<a href="/en/">Continue to EmEditor Help</a>');
+test('a weighted header reaches the highest weighted supported language', async ({ request }) => {
+	const response = await request.get('/', {
+		headers: { 'Accept-Language': 'fr-FR,fr;q=0.9,ja;q=0.5' },
+		maxRedirects: 0,
+	});
+	expect(response.status()).toBe(302);
+	expect(new URL(response.headers().location, 'http://127.0.0.1:8787').pathname).toBe('/ja/');
+});
+
+test('the root responds with a temporary redirect that varies by language', async ({ request }) => {
+	const response = await request.get('/', {
+		headers: { 'Accept-Language': 'ja-JP' },
+		maxRedirects: 0,
+	});
+	expect(response.status()).toBe(302);
+	const location = new URL(response.headers().location, 'http://127.0.0.1:8787');
+	expect(location.pathname).toBe('/ja/');
+	expect(response.headers().vary).toContain('Accept-Language');
+});
+
+test('the root redirect drops the query string', async ({ request }) => {
+	const response = await request.get('/?from=x', {
+		headers: { 'Accept-Language': 'ja' },
+		maxRedirects: 0,
+	});
+	const location = new URL(response.headers().location, 'http://127.0.0.1:8787');
+	expect(location.pathname).toBe('/ja/');
+	expect(location.search).toBe('');
 });
 
 test.describe('without JavaScript', () => {
-	test.use({ javaScriptEnabled: false });
+	test.use({ javaScriptEnabled: false, locale: 'ja-JP' });
 
-	test('the noscript refresh reaches the default language', async ({ page }) => {
-		await page.goto('/', { waitUntil: 'commit' });
-		await page.waitForURL('/en/');
-		await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+	test('the server sends the browser to its language', async ({ page }) => {
+		await page.goto('/');
+		await page.waitForURL('/ja/');
+		await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
 	});
 });
