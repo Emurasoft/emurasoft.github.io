@@ -14,7 +14,7 @@ where you can define common application settings.
 - Default Menu: **Tools** \> **Customize**
 - [All Commands](all_commands): **Tools** >
 **Customize** \> **Customize**
-- Toolbar: ![](../../images/commonsettings.webp)
+- Toolbar: ![Customize button](../../images/commonsettings.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

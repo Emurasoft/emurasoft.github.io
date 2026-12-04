@@ -13,7 +13,7 @@ Encodes the selected text to HTML/XML Numeric Character Reference.
 - Default Menu: **Convert** \> **Encode/Decode** \> **Unicode to HTML/XML Numeric Character Reference**
 - [All Commands](../tools/all_commands): **Convert** \> **Encode/Decode Selection** \> **Unicode to HTML/XML Numeric Character Reference**
 - Toolbar:
-![](../../images/uni2html24x16.webp)
+![Unicode to HTML/XML Numeric Character Reference](../../images/uni2html24x16.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

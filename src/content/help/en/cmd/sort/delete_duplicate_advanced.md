@@ -13,7 +13,7 @@ will be displayed upon executing this command, where you can set options.
 
 - Default Menu: **Sort** \> **Delete/Bookmark Duplicate Lines (Advanced)**
 - [All Commands](../tools/all_commands): **Sort** \> **Delete/Bookmark Duplicate Lines (Advanced)**
-- Toolbar: ![](../../images/deleteduplicatelines_advanced.webp)
+- Toolbar: ![Delete/Bookmark Duplicate Lines (Advanced)](../../images/deleteduplicatelines_advanced.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

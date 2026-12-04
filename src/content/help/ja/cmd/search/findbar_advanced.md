@@ -12,7 +12,7 @@
 
 - 既定のメニュー: なし
 - [すべてのコマンド](../../glossary/allcommands): \[検索\] \- \[検索ツール バー\] \- \[高度\]
-- ツール バー: ![](../../images/commonsettings.webp)
+- ツール バー: ![高度ボタン](../../images/commonsettings.webp)
 (検索ツール バー)
 - ステータス バー: なし
 - 既定のショートカット: なし

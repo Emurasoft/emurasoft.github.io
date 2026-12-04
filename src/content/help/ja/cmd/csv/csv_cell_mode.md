@@ -12,7 +12,7 @@ CSV文書でセル選択モードのオン/オフを切り替えます。
 
 - 既定のメニュー: \[CSV\] - \[セル選択モード\]
 - [すべてのコマンド](../../glossary/allcommands): \[CSV\] - \[セル選択モード\]
-- ツール バー: ![](../../images/cell_selection_mode.webp)
+- ツール バー: ![セル選択モード](../../images/cell_selection_mode.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

@@ -12,7 +12,7 @@
 
 - 既定のメニュー: なし
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[削除\] \- \[右を1文字削除\]
-- ツール バー: ![](../../images/delete.webp)
+- ツール バー: ![削除ボタン](../../images/delete.webp)
 - ステータス バー: なし
 - 既定のショートカット: Shift+Backspace または Delete
 

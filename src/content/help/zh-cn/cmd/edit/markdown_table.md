@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **表格**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **表格**
-- 工具栏: ![](../../images/table.webp)
+- 工具栏: ![表格按钮](../../images/table.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

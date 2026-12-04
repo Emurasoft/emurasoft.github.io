@@ -11,7 +11,7 @@ Toggles the Match Whole String button on the Filter toolbar.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search** \> **Filter Toolbar** \> **Match Whole String**
-- Toolbar: ![](../../images/filterbar_whole_string.webp) (Filter toolbar)
+- Toolbar: ![Match Whole String](../../images/filterbar_whole_string.webp) (Filter toolbar)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

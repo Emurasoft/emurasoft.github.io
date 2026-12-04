@@ -12,7 +12,7 @@
 
 - 預設功能表: **檔案** \> **儲存並關閉**
 - [全部命令](../tools/all_commands): **檔案** \> **關閉** \> **儲存並關閉**
-- 工具列: ![](../../images/filesaveexit.webp)
+- 工具列: ![儲存並關閉](../../images/filesaveexit.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+E
 

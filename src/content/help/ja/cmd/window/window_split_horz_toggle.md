@@ -13,7 +13,7 @@
 
 - 既定のメニュー: なし
 - [すべてのコマンド](../../glossary/allcommands): \[ウィンドウ\] \- \[分割\] \- \[上下分割の切り替え\]
-- ツール バー: ![](../../images/windowsplithorzfix.webp)
+- ツール バー: ![上下分割の切り替え](../../images/windowsplithorzfix.webp)
 - ステータス バー: なし
 - 既定のショートカット: Ctrl+-
 

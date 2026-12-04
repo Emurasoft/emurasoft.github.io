@@ -12,7 +12,7 @@ Removes bold and italic formatting from the selected text.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Clear All Formatting**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Clear All Formatting**
-- Toolbar: ![](../../images/markdown_clear.webp)
+- Toolbar: ![Clear All Formatting](../../images/markdown_clear.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

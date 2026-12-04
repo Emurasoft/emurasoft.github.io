@@ -13,7 +13,7 @@ Aborts filtering and empties the filter string.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Abort**
-- Toolbar: ![](../../images/abort.webp) (Filter toolbar)
+- Toolbar: ![Abort button](../../images/abort.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

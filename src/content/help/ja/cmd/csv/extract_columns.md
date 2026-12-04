@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[CSV\] \- \[高度\] \- \[列を抽出\]
 - [すべてのコマンド](../../glossary/allcommands): \[CSV\] \- \[高度\] \- \[列を抽出\]
-- ツール バー: ![](../../images/extract_columns.webp)
+- ツール バー: ![列を抽出](../../images/extract_columns.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

@@ -12,7 +12,7 @@
 
 - 預設功能表: **檢視** > **工具列** \> **篩選**
 - [全部命令](../tools/all_commands): **檢視** > **工具列** \> **篩選**
-- 工具列: ![](../../images/togglefilterbar.webp)
+- 工具列: ![篩選工具列](../../images/togglefilterbar.webp)
 - 狀態列: 無
 - 預設快速鍵: 無
 

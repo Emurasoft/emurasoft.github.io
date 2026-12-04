@@ -14,7 +14,7 @@ message appears to select whether you want to save the changes or not.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **File** \> **Close**
 \> **Close All**
-- Toolbar: ![](../../images/exitall.webp)
+- Toolbar: ![Close All](../../images/exitall.webp)
 - Status Bar: None
 - Default Shortcut Key: ALT+SHIFT+X
 

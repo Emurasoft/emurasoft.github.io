@@ -13,7 +13,7 @@ used to further specify search strings.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Use Regular Expressions**
-- Toolbar: ![](../../images/find_reg_exp.webp) (Find toolbar)
+- Toolbar: ![Use Regular Expressions](../../images/find_reg_exp.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

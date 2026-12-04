@@ -13,7 +13,7 @@
 - 默认菜单: **编辑** \> **删除**
 - [所有命令](../tools/all_commands): **编辑** \> **删除**
 \> **删除右侧字符**
-- 工具栏: ![](../../images/delete.webp)
+- 工具栏: ![删除按钮](../../images/delete.webp)
 - 状态栏: 无
 - 默认快捷键: SHIFT+BACKSPACE 或 DELETE
 

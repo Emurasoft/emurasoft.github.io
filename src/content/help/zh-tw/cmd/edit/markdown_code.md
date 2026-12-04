@@ -12,7 +12,7 @@
 
 - 預設功能表: **編輯** \> **Markdown/HTML** \> **程式碼**
 - [全部命令](../tools/all_commands): **編輯** \> **Markdown/HTML** \> **程式碼**
-- 工具列: ![](../../images/markdown_code.webp)
+- 工具列: ![程式碼按鈕](../../images/markdown_code.webp)
 - 狀態列: 無
 - 預設快速鍵: 無
 

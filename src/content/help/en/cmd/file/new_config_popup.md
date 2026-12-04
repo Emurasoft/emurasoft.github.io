@@ -25,7 +25,7 @@ button.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **File** \> **New** \> **New (Pop-up Menu)**
-- Toolbar: ![](../../images/filenew.webp) (on
+- Toolbar: ![New Text](../../images/filenew.webp) (on
 the arrow)
 - Status Bar: None
 - Default Shortcut Key: None

@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **清除所有格式**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **清除所有格式**
-- 工具栏: ![](../../images/markdown_clear.webp)
+- 工具栏: ![清除所有格式按钮](../../images/markdown_clear.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

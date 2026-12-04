@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[編集\] \- \[Markdown/HTML\] \- \[斜体\]
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[Markdown/HTML\] \- \[斜体\]
-- ツール バー: ![](../../images/italic.webp)
+- ツール バー: ![斜体ボタン](../../images/italic.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

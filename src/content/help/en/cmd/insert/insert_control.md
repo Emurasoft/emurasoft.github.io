@@ -13,7 +13,7 @@ Inserts a special character at the cursor. This command will display the
 
 - Default Menu: **Insert** \> **Special Character**
 - [All Commands](../tools/all_commands): **Insert** \> **Special Character**
-- Toolbar: ![](../../images/insertcontrol.webp)
+- Toolbar: ![Insert Special Character](../../images/insertcontrol.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL + SHIFT + I
 

@@ -15,7 +15,7 @@ the **Save As** dialog box appears, which allows you to enter a file name to sav
 - [All Commands](../tools/all_commands): **File** \> **Save**
 \> **Save All**
 - Toolbar:
-![](../../images/filesaveall.webp)
+![Save All](../../images/filesaveall.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

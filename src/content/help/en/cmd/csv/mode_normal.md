@@ -12,7 +12,7 @@ Clears the separated value view mode.
 
 - Default Menu: **CSV** \> **Normal Mode**
 - [All Commands](../tools/all_commands): **CSV** \> **Normal Mode**
-- Toolbar: ![](../../images/default_mode.webp)
+- Toolbar: ![Normal Mode](../../images/default_mode.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

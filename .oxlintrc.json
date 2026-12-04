@@ -14,7 +14,6 @@
 		"_static",
 		"_add_to_build",
 		"automation-test",
-		"unneeded-html-remover",
 		"tests/fixtures",
 		"src/worker/redirect-map.ts"
 	],

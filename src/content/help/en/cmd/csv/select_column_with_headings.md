@@ -12,7 +12,7 @@ Selects the current column with headings as vertical selection mode in the CSV d
 
 - Default Menu: **CSV** \> **Columns** \> **Select Column with Headings**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Select Column with Headings**
-- Toolbar: ![](../../images/columns_separators.webp) \+ Select Column with Headings
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ Select Column with Headings
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

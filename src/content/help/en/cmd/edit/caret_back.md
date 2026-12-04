@@ -13,7 +13,7 @@ Moves the cursor to the previous position.
 - Default Menu: **Edit** \> **Back**
 - [All Commands](../tools/all_commands): **Edit** \> **Advanced** \> **Back**
 - Toolbar:
-![](../../images/emeditor12_back_button.webp)
+![Back button](../../images/emeditor12_back_button.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT + LEFT
 

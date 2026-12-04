@@ -13,7 +13,7 @@ Sets a bookmark on every filtered line.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Bookmark All**
-- Toolbar:  ![](../../images/bookmark_all.webp) (Filter toolbar)
+- Toolbar:  ![Bookmark All](../../images/bookmark_all.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

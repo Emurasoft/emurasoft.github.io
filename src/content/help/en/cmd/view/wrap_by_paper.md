@@ -17,7 +17,7 @@ of the **[Configuration Properties](../../dlg/properties/index)** dialog box.
 - Default Menu: **View** \> **Wrap by Page**
 - [All Commands](../tools/all_commands): **View** >
 **Wrap by Page**
-- Toolbar: ![](../../images/wrapbypage.webp)
+- Toolbar: ![Wrap by Page](../../images/wrapbypage.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+4
 

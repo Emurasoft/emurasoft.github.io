@@ -12,7 +12,7 @@
 
 - 預設功能表: 無
 - [全部命令](../tools/all_commands): **檢視** \> **字型** \> **放大字型**
-- 工具列: ![](../../images/increasefontsize.webp)
+- 工具列: ![增大字型大小](../../images/increasefontsize.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

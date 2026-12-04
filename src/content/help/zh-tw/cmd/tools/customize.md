@@ -12,7 +12,7 @@
 
 - 預設功能表: **工具** \> **目前的組態屬性**
 - [所有命令](all_commands): **工具** \> **目前的組態屬性** \> **屬性**
-- 工具列: ![](../../images/properties.webp)
+- 工具列: ![目前的組態屬性](../../images/properties.webp)
 - 狀態列: 無
 - 預設捷徑: ALT+ENTER
 

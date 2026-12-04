@@ -12,7 +12,7 @@ Sort text at the current column in ascending order. If the text does not contain
 
 - Default Menu: **Sort** \> **Sort A to Z**
 - [All Commands](../tools/all_commands): **Sort** \> **Sort A to Z**
-- Toolbar: ![](../../images/sortinga-z.webp)
+- Toolbar: ![Sort A to Z](../../images/sortinga-z.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

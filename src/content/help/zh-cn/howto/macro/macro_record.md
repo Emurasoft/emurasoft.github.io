@@ -5,7 +5,7 @@
 3. 完成录制通过在工具栏上再次点击
 ![Start/Stop Macro Record](../../images/macrorecord.webp) 。
 4. 要运行录制的宏，点击工具栏上的
-![](../../images/macrorun.webp) 。
+![运行宏](../../images/macrorun.webp) 。
 
 ## 提示
 

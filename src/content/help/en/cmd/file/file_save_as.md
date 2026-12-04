@@ -17,7 +17,7 @@ If you want to save a titled file under the same name immediately, use the
 - Default Menu: **File** \> **Save As**
 - [All Commands](../tools/all_commands): **File** \> **Save**
 \> **Save As**
-- Toolbar: ![](../../images/save_as.webp)
+- Toolbar: ![Save As](../../images/save_as.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

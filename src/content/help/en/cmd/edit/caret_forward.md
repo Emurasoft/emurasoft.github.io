@@ -13,7 +13,7 @@ Moves the cursor to the next position.
 - Default Menu: **Edit** \> **Forward**
 - [All Commands](../tools/all_commands): **Edit** \> **Advanced** \> **Forward**
 - Toolbar:
-![](../../images/emeditor12_forward_button.webp)
+![Forward button](../../images/emeditor12_forward_button.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT + RIGHT
 

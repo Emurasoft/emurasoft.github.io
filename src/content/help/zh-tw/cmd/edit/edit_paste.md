@@ -15,7 +15,7 @@
 - 預設功能表: **編輯** \> **貼上**
 - [全部命令](../tools/all_commands): **編輯** \> **貼上**
 \> **貼上**
-- 工具列: ![](../../images/paste.webp)
+- 工具列: ![貼上按鈕](../../images/paste.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+V 或 Shift+Insert
 

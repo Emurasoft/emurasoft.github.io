@@ -102,10 +102,10 @@ export const pageDepth = (parents: ReadonlyMap<string, string | null>, docname: 
 };
 
 /**
- * The page order the Sphinx LaTeX build used: toctree order, except that a
- * toctree before the page's first heading is inlined before that page. The
- * sidebar hoists such entries too, so the chapter order in the TOC matches
- * the page order and the printed chapter numbers.
+ * The page order used for the PDF: toctree order, except that a toctree before
+ * the page's first heading is inlined before that page. The sidebar hoists
+ * such entries too, so the chapter order in the TOC matches the page order
+ * and the printed chapter numbers.
  */
 const buildBookOrder = (site: LanguageSite): string[] => {
 	const order: string[] = [];

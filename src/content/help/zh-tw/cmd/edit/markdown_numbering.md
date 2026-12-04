@@ -12,7 +12,7 @@
 
 - 預設功能表: **編輯** \> **Markdown/HTML** \> **編號**
 - [全部命令](../tools/all_commands): **編輯** \> **Markdown/HTML** \> **編號**
-- 工具列: ![](../../images/numbering.webp)
+- 工具列: ![編號按鈕](../../images/numbering.webp)
 - 狀態列: 無
 - 預設快速鍵: 無
 

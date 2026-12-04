@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[編集\] \- \[Markdown/HTML\] \- \[ハイパーリンク\]
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[Markdown/HTML\] \- \[ハイパーリンク\]
-- ツール バー: ![](../../images/hyperlink.webp)
+- ツール バー: ![ハイパーリンク ボタン](../../images/hyperlink.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

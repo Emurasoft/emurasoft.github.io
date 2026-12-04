@@ -13,7 +13,7 @@ Toggles the Use Regular Expressions button on the Filter toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Use Regular Expressions**
-- Toolbar: ![](../../images/find_reg_exp.webp) (Filter toolbar)
+- Toolbar: ![Use Regular Expressions](../../images/find_reg_exp.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

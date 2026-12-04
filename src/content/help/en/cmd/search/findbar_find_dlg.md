@@ -12,7 +12,7 @@ Toggles the << Find button on the Find toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **<< Find**
-- Toolbar: ![](../../images/findbar_find_dlg.webp) (Find toolbar)
+- Toolbar: ![Find dialog](../../images/findbar_find_dlg.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

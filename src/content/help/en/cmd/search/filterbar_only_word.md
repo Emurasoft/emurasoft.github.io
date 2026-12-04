@@ -13,7 +13,7 @@ Toggles the Match Whole Word button on the Filter toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Match Whole Word**
-- Toolbar: ![](../../images/find_only_word.webp) (Filter toolbar)
+- Toolbar: ![Match Whole Word](../../images/find_only_word.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -12,7 +12,7 @@
 
 - 默认菜单: **CSV** \> **单元格选择模式**
 - [所有命令](../tools/all_commands): **CSV** \> **单元格选择模式**
-- 工具栏: ![](../../images/cell_selection_mode.webp)
+- 工具栏: ![单元格选择模式按钮](../../images/cell_selection_mode.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

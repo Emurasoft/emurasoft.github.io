@@ -13,7 +13,7 @@ Decodes the selected text from HTML/XML Character Reference into the Unicode equ
 - Default Menu: **Convert** \> **Encode/Decode** \> **HTML/XML Character Reference to Unicode**
 - [All Commands](../tools/all_commands): **Convert** \> **Encode/Decode Selection** \> **HTML/XML Character Reference to Unicode**
 - Toolbar:
-![](../../images/html2uni24x16.webp)
+![HTML/XML Character Reference to Unicode](../../images/html2uni24x16.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

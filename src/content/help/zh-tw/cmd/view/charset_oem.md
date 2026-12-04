@@ -12,7 +12,7 @@ OEM/DOS字型顯示檔案。
 
 - 預設功能表: **檢視** \> **字型類型** \> **OEM/DOS**
 - [全部命令](../tools/all_commands): **檢視** \> **字型** \> **字型類別目錄** \> **OEM/DOS**
-- 工具列: ![](../../images/fontpopup.webp) (點擊箭頭) \> **字型分類** \> **OEM/DOS**
+- 工具列: ![OEM/DOS 字型](../../images/fontpopup.webp) (點擊箭頭) \> **字型分類** \> **OEM/DOS**
 - 狀態列: 無
 - 預設捷徑: 無
 

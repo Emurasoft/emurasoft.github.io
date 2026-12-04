@@ -13,7 +13,7 @@ selection) as editable area and make the rest inaccessible.
 
 - Default Menu: **Edit** \> **Narrowing**
 - [All Commands](../tools/all_commands): **Edit** \> **Narrowing** \> **Toggle Narrowing**
-- Toolbar: ![](../../images/narrowing.webp)
+- Toolbar: ![Toggle Narrowing](../../images/narrowing.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

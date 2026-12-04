@@ -14,7 +14,7 @@ Toggles the Block Multiline Changes button on the Filter toolbar.
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Block Multiline Changes**
 - Toolbar:
-![](../../images/blockmultilinechanges.webp) (Filter toolbar)
+![Block Multiline Changes](../../images/blockmultilinechanges.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

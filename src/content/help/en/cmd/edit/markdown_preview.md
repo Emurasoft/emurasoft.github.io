@@ -11,7 +11,7 @@ Displays the Markdown preview of the current document.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Preview**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Preview**
-- Toolbar: ![](../../images/plugin_webpreview.webp)
+- Toolbar: ![Markdown/HTML Preview](../../images/plugin_webpreview.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

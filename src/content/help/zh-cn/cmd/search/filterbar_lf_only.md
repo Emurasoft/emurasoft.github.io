@@ -12,7 +12,7 @@
 
 - 默认菜单: 无
 - [所有命令](../tools/all_commands): **搜索** \> **筛选工具栏** \> **仅 LF**
-- 工具栏:  ![](../../images/match_newline_characters.webp) \+ 仅 LF (筛选工具栏)
+- 工具栏:  ![仅 LF 换行符选项](../../images/match_newline_characters.webp) \+ 仅 LF (筛选工具栏)
 - 状态栏: 无
 - 默认快捷键: 无
 

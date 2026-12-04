@@ -15,7 +15,7 @@
 - 默认菜单: **编辑** \> **粘贴**
 - [所有命令](../tools/all_commands): **编辑** \> **粘贴**
 \> **粘贴**
-- 工具栏: ![](../../images/paste.webp)
+- 工具栏: ![粘贴按钮](../../images/paste.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+V 或 Shift+Insert
 

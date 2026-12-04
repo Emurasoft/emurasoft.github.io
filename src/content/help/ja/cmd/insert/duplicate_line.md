@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[挿入\] \- \[行の2重化\]
 - [すべてのコマンド](../../glossary/allcommands): \[挿入\] \- \[行の2重化\]
-- ツール バー: ![](../../images/duplicateline.webp)
+- ツール バー: ![行の2重化](../../images/duplicateline.webp)
 - ステータス バー: なし
 - 既定のショートカット: Ctrl+Shift+Y
 

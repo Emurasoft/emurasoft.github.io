@@ -18,7 +18,7 @@ editing the document.
 - Default Menu: **File** \> **Reload** \> **Binary (Hexadecimal View)**
 - [All Commands](../tools/all_commands): **File** \> **Reload**
 \> **Binary (Hexadecimal View)**
-- Toolbar: ![](../../images/reload.webp) (on
+- Toolbar: ![Reload button](../../images/reload.webp) (on
 the arrow) > **System Default**
 - Status Bar: (double-click on **Encodings**) \> **Binary (Hexadecimal View)**
 - Default Shortcut Key: None

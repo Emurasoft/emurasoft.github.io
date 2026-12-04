@@ -12,7 +12,7 @@ Selects the CSV (Comma-separated) mode.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): None
-- Toolbar: ![](../../images/csv.webp)
+- Toolbar: ![CSV Mode](../../images/csv.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

@@ -15,7 +15,7 @@
 - 預設功能表: 無
 - [全部命令](../tools/all_commands): **檔案** \> **開啟** \> **關閉並開啟**
 - 工具列:
-![](../../images/filecloseopen.webp)
+![關閉和開啟](../../images/filecloseopen.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

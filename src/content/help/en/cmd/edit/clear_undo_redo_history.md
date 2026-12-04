@@ -12,7 +12,7 @@ Clears all the undo and redo history.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Undo** \> **Clear All Undo/Redo History**
-- Toolbar: ![](../../images/editundo.webp) (on the arrow) / ![](../../images/editredo.webp) (on the arrow)
+- Toolbar: ![Undo arrow](../../images/editundo.webp) (on the arrow) / ![Redo arrow](../../images/editredo.webp) (on the arrow)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

@@ -11,9 +11,9 @@ export interface PageTocNode extends PageTocItem {
 }
 
 /**
- * Page contents entries up to level 4. Sphinx renders sections by their depth
- * in the document outline rather than by the Markdown heading level, so a
- * skipped level (an h3 directly after the h1) becomes the first section level.
+ * Page contents entries up to level 4. Sections are ranked by their depth in
+ * the document outline rather than by the Markdown heading level, so a skipped
+ * level (an h3 directly after the h1) becomes the first section level.
  */
 export const buildPageToc = (headings: readonly PageHeading[]): PageTocItem[] => {
 	const items: PageTocItem[] = [];
@@ -36,7 +36,7 @@ export const buildPageToc = (headings: readonly PageHeading[]): PageTocItem[] =>
 	return items;
 };
 
-/** Nest a flat page contents list by section level, matching Sphinx's tree. */
+/** Nest a flat page contents list by section level. */
 export const buildPageTocTree = (items: readonly PageTocItem[]): PageTocNode[] => {
 	const roots: PageTocNode[] = [];
 	const stack: PageTocNode[] = [];
