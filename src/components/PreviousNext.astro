@@ -14,12 +14,12 @@ const next = links === null ? null : links.next;
 ---
 
 {prev !== null && next !== null && (
-	<div class="nextprevious flex justify-between">
+	<div class="nextprevious mx-auto flex w-full max-w-header box-border justify-between px-6 site:px-10">
 		<nav
 			aria-label={TOPIC_NAV_LABEL[lang]}
 			class="flex w-full justify-between"
 		>
-			<p class="mx-5">
+			<p>
 				<a
 					href={prev.href}
 					class="btn"
@@ -29,7 +29,7 @@ const next = links === null ? null : links.next;
 					{PREVIOUS_TOPIC_LABEL[lang]}: {prev.text}
 				</a>
 			</p>
-			<p class="mx-5">
+			<p>
 				<a
 					href={next.href}
 					class="btn"

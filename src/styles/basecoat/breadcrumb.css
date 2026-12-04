@@ -2,8 +2,9 @@
  * Basecoat breadcrumb: the trail above the page body.
  *
  * Only the structural component file is imported and the spacing and colors
- * come from the site tokens. The wrapper sits inside the document wrapper, so
- * the trail shares the page margins.
+ * come from the site tokens. The wrapper spans the content column with the
+ * top bar's container, so the trail shares the top bar's margins instead of
+ * the narrower document wrapper's.
  *
  * global.css imports this module, so it compiles inside the global entry and
  * sees the theme; it must not use `@reference`.
@@ -11,11 +12,11 @@
 @import 'basecoat-css/components/breadcrumb';
 
 @layer components {
-	/* The document wrapper's padding replaces the old top margin. Keep the
-	 * gap to the heading: 1rem trail margin + 1rem wrapper padding + 0.8rem
-	 * heading top margin, with the heading margin collapsing into it. */
+	/* The wrapper's padding supplies the spacing: 1rem above the trail and
+	 * 1rem below it, with the document wrapper's 1rem top padding and the
+	 * heading's 0.8rem top margin keeping the gap to the heading intact. */
 	.breadcrumbs .breadcrumb > ol {
-		@apply mt-0 mb-[2.8rem] gap-1;
+		@apply my-0 gap-1;
 	}
 
 	.breadcrumbs .breadcrumb a {

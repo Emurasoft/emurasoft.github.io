@@ -13,7 +13,7 @@ const { lang, trail } = Astro.props;
 ---
 
 {trail !== null && (
-	<div class="breadcrumbs">
+	<div class="breadcrumbs mx-auto w-full max-w-header box-border px-6 pt-4 pb-4 site:px-10">
 		<nav
 			class="breadcrumb"
 			aria-label={BREADCRUMB_LABEL[lang]}

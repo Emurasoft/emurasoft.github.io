@@ -117,11 +117,11 @@ const showToc = headings.length > 1;
 			docname={docname}
 		/>
 		<div class="document mx-sidebar mb-20 mt-8 grow pt-navbar max-site:mx-0">
+			<Breadcrumbs
+				lang={lang}
+				trail={trail}
+			/>
 			<div class="documentwrapper mx-auto box-border max-w-content grow p-4">
-				<Breadcrumbs
-					lang={lang}
-					trail={trail}
-				/>
 				<div
 					class="body"
 					role="main"
