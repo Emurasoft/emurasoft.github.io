@@ -28,15 +28,7 @@ interface Props {
 	noindex?: boolean;
 }
 
-const {
-	lang,
-	title,
-	docname,
-	headings,
-	showSearch = true,
-	canonical,
-	noindex = false,
-} = Astro.props;
+const { lang, title, docname, headings, showSearch = true, canonical, noindex = false } = Astro.props;
 const links = languageLinks(docname);
 const site = getSiteDataSync(lang);
 const state = sidebarState(site.nav, docname);
