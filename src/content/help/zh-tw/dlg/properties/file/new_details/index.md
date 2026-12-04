@@ -47,4 +47,3 @@ with the specified initial folder. Notes that if a **已知的資料夾** (例�
 ## 「重設」按鈕
 
 重設為預設設定。 [**重設** 對話方塊](../../reset/index) 會被顯示并讓您能從另一個組態複製設定。
-

@@ -13,4 +13,3 @@ Copies settings from another configuration.
 ## Configurations list box
 
 Selects a configuration to copy from.
-

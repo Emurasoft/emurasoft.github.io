@@ -33,4 +33,3 @@ Resets to default settings. The [**Reset** dialog box](../reset/index) will be d
 ## Select All button
 
 Selects the entire list.
-

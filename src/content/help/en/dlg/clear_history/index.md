@@ -10,4 +10,3 @@ Shows the list of history items to clear.
 ## Enable/Disable All checkbox
 
 Enables or disables all items in the list.
-

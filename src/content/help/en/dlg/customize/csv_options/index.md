@@ -93,4 +93,3 @@ Specifies the maximum value of column width when columns are automatically adjus
 ## Reset button
 
 Resets to default settings.
-

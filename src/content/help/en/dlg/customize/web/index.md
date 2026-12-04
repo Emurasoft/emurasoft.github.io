@@ -29,4 +29,3 @@ Deletes browsing data from the web browser.
 ## Reset button
 
 Resets to default settings.
-

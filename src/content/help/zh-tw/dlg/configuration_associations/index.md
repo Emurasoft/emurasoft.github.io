@@ -55,4 +55,3 @@
 下面的對話方塊同樣能夠通過該對話方塊訪問。
 
 [**與 EmEditor 關聯**對話方塊](../../dlg/file_associate/index) (選擇 **「關聯到 EmEditor」** 按鈕)
-

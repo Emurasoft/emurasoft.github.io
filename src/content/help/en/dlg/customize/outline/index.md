@@ -29,4 +29,3 @@ Specifies whether pressing the ENTER key or selecting GO command should close th
 ## Reset button
 
 Resets to default settings.
-

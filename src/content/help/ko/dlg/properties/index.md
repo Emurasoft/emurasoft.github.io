@@ -43,4 +43,3 @@ associate/index
 ( [**디스플레이** 탭](display/index) 또는 [**인쇄** 탭](print/index) 의 **글꼴** 버튼 선택)
 
 (각 페이지 또는 대화 상자)
- 

@@ -25,4 +25,3 @@ Sorts the all items in the list.
 ## Reset button
 
 Click this button to reset all items to default settings.
-

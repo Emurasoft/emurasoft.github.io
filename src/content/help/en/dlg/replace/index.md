@@ -208,4 +208,3 @@ The following dialog boxes are also available through this dialog box.
 [**Extract Options** dialog box](../extract_options/index) (Select **Extract Options**)
 
 [**Batch Options** dialog box](../batch_options/index) (Select **Batch Options**)
-

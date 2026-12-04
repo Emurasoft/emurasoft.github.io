@@ -55,4 +55,3 @@ Displays the [**Associate with EmEditor** dialog box](../../dlg/file_associate/i
 The following dialog box is also available through this dialog box.
 
 [**Associate with EmEditor** dialog box](../../dlg/file_associate/index) (Select **Associate with EmEditor** button)
-

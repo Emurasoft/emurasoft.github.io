@@ -21,4 +21,3 @@ Specifies that a prompt dialog box should be displayed to select how to display 
 ## Reset button
 
 Resets to default settings.
-

@@ -43,4 +43,3 @@ EmEditor 內置了這些服務器。以下清單提供了指向其源存儲庫�
 - HTML，CSS 和 JSON： [VSCode extensions](https://github.com/microsoft/vscode)
 - JavaScript： [TypeScript Language Server](https://github.com/typescript-language-server/typescript-language-server)
 - Perl： [Perl Navigator Language Server](https://github.com/bscan/PerlNavigator)
-

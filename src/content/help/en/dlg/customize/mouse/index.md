@@ -70,4 +70,3 @@ If this box is checked, clicking the left edge of a line number toggles the book
 ## Reset button
 
 Resets to default settings.
-

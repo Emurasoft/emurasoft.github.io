@@ -1,1 +1,2 @@
 * -text
+src/content/help/**/*.md text eol=crlf

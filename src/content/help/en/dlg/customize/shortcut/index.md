@@ -51,4 +51,3 @@ Resets to default settings.
 The following dialog box is also available through this dialog box.
 
 [**Customize Tray Icon** dialog box](../../tray/index) (Select **Customize tray icon** button)
-

@@ -13,4 +13,3 @@ Displays the preview of the file encoded with the selected encoding.
 ## Open US-ASCII as the system default encoding
 
 When the selected encoding is US-ASCII, this option opens the file as the system default encoding.
-

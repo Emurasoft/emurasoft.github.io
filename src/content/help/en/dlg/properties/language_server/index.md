@@ -43,4 +43,3 @@ These servers are built-in with EmEditor. The following list provides links to t
 - HTML, CSS, and JSON: [VSCode extensions](https://github.com/microsoft/vscode)
 - JavaScript: [TypeScript Language Server](https://github.com/typescript-language-server/typescript-language-server)
 - Perl: [Perl Navigator Language Server](https://github.com/bscan/PerlNavigator)
-

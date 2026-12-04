@@ -17,4 +17,3 @@ Go to this URL with a Web browser.
 The following dialog box is also available through this dialog box.
 
 [**How to Purchase** dialog box](../opening/index) (Select the **How to Purchase** button)
-

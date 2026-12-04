@@ -78,4 +78,3 @@ By clicking this button, and checking the **Restore window position** checkbox o
 ## Reset button
 
 Resets to default settings.
-
