@@ -48,6 +48,14 @@ test('an English search opens a served English page', async ({ page }) => {
 	await expect(page.locator('.body h1')).toBeVisible();
 });
 
+test('an exact command title ranks its page first', async ({ page }) => {
+	const query = 'Clear All Bookmarks in This Document command';
+	await page.goto(`/en/search?q=${encodeURIComponent(query)}`);
+	const first = page.locator('#search-results li a').first();
+	await expect(first).toBeVisible({ timeout: 30_000 });
+	await expect(first).toHaveAttribute('href', '/en/cmd/bookmarks/bookmark_clear');
+});
+
 test('a query with no matches shows the no-results message', async ({ page }) => {
 	// Quoted phrases skip the typo tolerance that a single nonsense word gets.
 	const query = '"zxqv pagefindnomatch"';

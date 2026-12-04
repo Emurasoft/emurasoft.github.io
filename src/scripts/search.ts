@@ -24,8 +24,18 @@ interface SearchResponse {
 	unfilteredResultCount: number;
 }
 
+interface RankingOptions {
+	termFrequency?: number;
+	termSimilarity?: number;
+	pageLength?: number;
+	termSaturation?: number;
+	diacriticSimilarity?: number;
+	metaWeights?: Record<string, number>;
+}
+
 interface Instance {
 	init(): Promise<void>;
+	options(options: { ranking?: RankingOptions }): Promise<void>;
 	search(query: string): Promise<SearchResponse>;
 }
 
@@ -44,6 +54,16 @@ const DEBOUNCE_MS = 250;
 const RESULT_LIMIT = 20;
 /** A host Pagefind never fetches from the network; the compiled index answers it. */
 const LOCAL_ORIGIN = 'https://help-local.invalid/';
+/**
+ * Pagefind's defaults favor short pages and count a title match at 5. Command
+ * pages are short, so an unrelated command can outrank the page a query names.
+ * Doubling the title weight and lowering `pageLength` reduce that bias;
+ * command-page boilerplate headings are left out of the index at build time.
+ */
+const SEARCH_RANKING: RankingOptions = {
+	metaWeights: { title: 10 },
+	pageLength: 0.4,
+};
 
 interface PageState {
 	lang: Lang;
@@ -198,6 +218,7 @@ const createEnvironment = async (lang: Lang): Promise<Instance> => {
 	}
 	const instance = createInstance(runtime, lang);
 	await instance.init();
+	await instance.options({ ranking: SEARCH_RANKING });
 	const list = document.getElementById('search-results');
 	if (list !== null) {
 		list.dataset.searchLanguages = lang;
