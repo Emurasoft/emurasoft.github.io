@@ -1,6 +1,3 @@
----
-orphan: true
----
 # 更多新增功能
 
 其他 Version 8 的功能包括:
