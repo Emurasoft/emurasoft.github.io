@@ -51,7 +51,11 @@ for (const lang of LANGS) {
 
 		const image = page.locator('img[src="_static/logo-minified-margins.svg"]');
 		await expect(image).toBeVisible();
-		expect(await image.evaluate((element) => element.complete && element.naturalWidth > 0)).toBe(true);
+		const loaded = await image.evaluate((element) => {
+			const imageElement = element as HTMLImageElement;
+			return imageElement.complete && imageElement.naturalWidth > 0;
+		});
+		expect(loaded).toBe(true);
 	});
 
 	test(`${lang}: the language menu is removed`, async ({ page }) => {
