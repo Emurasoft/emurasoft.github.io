@@ -14,7 +14,8 @@ const createEnv = (calls: Request[]): StubEnv => ({
 	},
 });
 
-const request = (path: string, origin = 'http://127.0.0.1:8787'): Request => new Request(`${origin}${path}`);
+const request = (path: string, origin = 'http://127.0.0.1:8787', init?: RequestInit): Request =>
+	new Request(`${origin}${path}`, init);
 
 describe('redirect worker', () => {
 	test('redirects a legacy flat URL to its same-origin target', async () => {
@@ -62,6 +63,77 @@ describe('redirect worker', () => {
 	test('serves the asset for a path without .html', async () => {
 		const calls: Request[] = [];
 		const incoming = request('/en/cmd/csv/align_center');
+		const response = await worker.fetch(incoming, createEnv(calls));
+		expect(await response.text()).toBe('asset');
+		expect(calls).toEqual([incoming]);
+	});
+});
+
+describe('root redirect', () => {
+	test('redirects the root by Accept-Language', async () => {
+		const calls: Request[] = [];
+		const response = await worker.fetch(
+			request('/', 'http://127.0.0.1:8787', { headers: { 'Accept-Language': 'ja-JP' } }),
+			createEnv(calls),
+		);
+		expect(response.status).toBe(302);
+		expect(response.headers.get('location')).toBe('http://127.0.0.1:8787/ja/');
+		expect(response.headers.get('vary')).toContain('Accept-Language');
+		expect(calls).toEqual([]);
+	});
+
+	test('uses the highest weighted supported language', async () => {
+		const response = await worker.fetch(
+			request('/', 'http://127.0.0.1:8787', {
+				headers: { 'Accept-Language': 'fr-FR,fr;q=0.9,ja;q=0.5' },
+			}),
+			createEnv([]),
+		);
+		expect(response.headers.get('location')).toBe('http://127.0.0.1:8787/ja/');
+	});
+
+	test('keeps the production host', async () => {
+		const response = await worker.fetch(
+			request('/', 'https://help.emeditor.com', { headers: { 'Accept-Language': 'zh-Hant-HK' } }),
+			createEnv([]),
+		);
+		expect(response.status).toBe(302);
+		expect(response.headers.get('location')).toBe('https://help.emeditor.com/zh-tw/');
+	});
+
+	test('falls back to English without a usable language', async () => {
+		const noHeader = await worker.fetch(request('/'), createEnv([]));
+		expect(noHeader.headers.get('location')).toBe('http://127.0.0.1:8787/en/');
+		const unsupported = await worker.fetch(
+			request('/', 'http://127.0.0.1:8787', { headers: { 'Accept-Language': 'fr-FR' } }),
+			createEnv([]),
+		);
+		expect(unsupported.headers.get('location')).toBe('http://127.0.0.1:8787/en/');
+	});
+
+	test('drops the root query string', async () => {
+		const response = await worker.fetch(
+			request('/?from=x', 'http://127.0.0.1:8787', { headers: { 'Accept-Language': 'ja' } }),
+			createEnv([]),
+		);
+		expect(response.headers.get('location')).toBe('http://127.0.0.1:8787/ja/');
+	});
+
+	test('answers HEAD with the redirect', async () => {
+		const response = await worker.fetch(
+			request('/', 'http://127.0.0.1:8787', {
+				method: 'HEAD',
+				headers: { 'Accept-Language': 'ko' },
+			}),
+			createEnv([]),
+		);
+		expect(response.status).toBe(302);
+		expect(response.headers.get('location')).toBe('http://127.0.0.1:8787/ko/');
+	});
+
+	test('falls through for other methods', async () => {
+		const calls: Request[] = [];
+		const incoming = request('/', 'http://127.0.0.1:8787', { method: 'POST' });
 		const response = await worker.fetch(incoming, createEnv(calls));
 		expect(await response.text()).toBe('asset');
 		expect(calls).toEqual([incoming]);
