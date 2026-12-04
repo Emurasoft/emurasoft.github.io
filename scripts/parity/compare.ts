@@ -27,24 +27,18 @@ export const isExcluded = (record: string, field: string): boolean => {
 	return DELIBERATE_EXCLUSIONS.some((entry) => entry.record === record && entry.fields.some((name) => name === field));
 };
 
-const LAST_UPDATED_DATE_PATTERNS = [
-	/\b[A-Z][a-z]{2} \d{1,2}, \d{4}\b/g,
-	/\d{4}年\d{2}月\d{2}日/g,
-	/\d{4}년 \d{2}월 \d{2}일/g,
-	/\d{4} 年 \d{2} 月 \d{2} 日/g,
-];
+const LAST_UPDATED_CLAUSE = /\s*(?:Last updated on|最終更新:|최종 업데이트:|最后更新于|最後更新於).*$/u;
 
 /**
- * Collapse whitespace, then stamp the copyright year and the last-updated date
- * so parity survives a rollover and the build's Git dates. The label and
- * punctuation stay comparable in every language.
+ * Collapse whitespace, remove the last-updated clause the site no longer
+ * renders, and stamp the copyright year so parity survives a rollover. The
+ * baseline still records the clause; the copyright text and punctuation stay
+ * comparable in every language.
  */
 export const normalizeFooterText = (text: string): string => {
-	let normalized = normalizeText(text).replaceAll(/\b\d{4}(?= Emurasoft)/g, 'YEAR');
-	for (const pattern of LAST_UPDATED_DATE_PATTERNS) {
-		normalized = normalized.replaceAll(pattern, 'DATE');
-	}
-	return normalized;
+	return normalizeText(text)
+		.replace(LAST_UPDATED_CLAUSE, '')
+		.replaceAll(/\b\d{4}(?= Emurasoft)/g, 'YEAR');
 };
 
 /** Map the frozen baseline's em dash to the en dash the site now uses in titles and descriptions. */

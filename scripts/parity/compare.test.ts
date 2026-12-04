@@ -17,7 +17,27 @@ describe('normalizeFooterText', () => {
 	test('masks the copyright year so a calendar rollover does not fail parity', () => {
 		const older = normalizeFooterText('© Copyright 2025 Emurasoft. Last updated on Jan 1, 2024.');
 		const newer = normalizeFooterText('© Copyright 2026 Emurasoft. Last updated on Jan 1, 2024.');
-		expect(older).toBe(newer);
+		expect(older).toBe('© Copyright YEAR Emurasoft.');
+		expect(newer).toBe(older);
+	});
+
+	test('removes the last-updated clause from every baseline language', () => {
+		const pairs: [string, string][] = [
+			['© Copyright 2026 Emurasoft. Last updated on Nov 28, 2023.', '© Copyright 2026 Emurasoft.'],
+			['© 著作権 2026 Emurasoft. 最終更新: 2024年08月29日', '© 著作権 2026 Emurasoft.'],
+			['© 저작권 2026 Emurasoft. 최종 업데이트: 2023년 11월 28일', '© 저작권 2026 Emurasoft.'],
+			['© 版权所有 2026 Emurasoft. 最后更新于 2024 年 08 月 29 日.', '© 版权所有 2026 Emurasoft.'],
+			['© 版權所有 2026 Emurasoft. 最後更新於 2024 年 08 月 29 日。', '© 版權所有 2026 Emurasoft.'],
+		];
+		for (const [baseline, copyrightOnly] of pairs) {
+			expect(normalizeFooterText(baseline)).toBe(normalizeFooterText(copyrightOnly));
+		}
+	});
+
+	test('keeps a different copyright distinct', () => {
+		expect(normalizeFooterText('© Copyright 2026 Emurasoft Inc.')).not.toBe(
+			normalizeFooterText('© Copyright 2026 Emurasoft.'),
+		);
 	});
 
 	test('leaves other four-digit numbers alone', () => {
