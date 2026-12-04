@@ -132,8 +132,33 @@ describe('headings', () => {
 		expect(html).toContain('<h1 id="id1">');
 	});
 
-	test('falls back for an empty heading', () => {
-		expect(render('##\n')).toContain('<h2 id="id1">');
+	test('drops an empty heading', () => {
+		const html = render('##\n');
+		expect(html).not.toContain('<h2');
+		expect(html).not.toContain('id1');
+	});
+
+	test('drops a whitespace-only heading', () => {
+		expect(render('##   \n')).not.toContain('<h2');
+	});
+
+	test('keeps the ID numbering of headings after a dropped one', () => {
+		const html = render('##\n\n## Same\n\n## Same\n');
+		expect(html).toContain('<h2 id="same">');
+		expect(html).toContain('<h2 id="id2">');
+		expect(html).not.toContain('id1');
+	});
+
+	test('keeps an adjacent target when the heading is dropped', () => {
+		const html = render('(foo)=\n##\n');
+		expect(html).toContain('<span id="foo"></span>');
+		expect(html).not.toContain('<h2');
+	});
+
+	test('keeps a heading that holds only an image', () => {
+		const html = render('## ![](../../images/foo.png)\n', { imageSize: () => ({ width: 16, height: 16 }) });
+		expect(html).toContain('<h2 id="id1">');
+		expect(html).toContain('<img');
 	});
 
 	test('uses an equal adjacent target and emits an idN span', () => {
