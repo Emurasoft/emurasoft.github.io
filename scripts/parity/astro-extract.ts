@@ -73,6 +73,11 @@ function readNotFound(html: string): AstroRootFacts['root404'] {
 /** Extract one built content page with the same rules as the baseline capture. */
 export function extractAstroPage(lang: Lang, outputFile: string, html: string, orphan: boolean): PageFact {
 	// The ported layout puts heading ids on the heading elements instead of
-	// wrapping each section in `<section id>` the way Sphinx did.
-	return extractPage(lang, outputFile, html, orphan, { headingIdFallback: true }).fact;
+	// wrapping each section in `<section id>` the way Sphinx did, and it wraps
+	// the content in a `<main>` element instead of Sphinx's `<div>`.
+	return extractPage(lang, outputFile, html, orphan, {
+		headingIdFallback: true,
+		contentMarker: '<main class="body"',
+		contentTag: 'main',
+	}).fact;
 }

@@ -54,8 +54,8 @@ export function sliceElement(html: string, marker: string, tag = 'div'): string 
 	return null;
 }
 
-export function parseElement(html: string, marker: string): HTMLElement | null {
-	const fragment = sliceElement(html, marker);
+export function parseElement(html: string, marker: string, tag = 'div'): HTMLElement | null {
+	const fragment = sliceElement(html, marker, tag);
 	if (fragment === null) {
 		return null;
 	}
@@ -99,6 +99,10 @@ function ownHeadingId(heading: HTMLElement): string | null {
 export interface PageExtractOptions {
 	/** Use the heading's own id when no enclosing section carries one. */
 	headingIdFallback?: boolean;
+	/** The opening tag of the content region. Defaults to the Sphinx markup. */
+	contentMarker?: string;
+	/** The tag that encloses the content region. Defaults to `div`. */
+	contentTag?: string;
 }
 
 function walkHeadings(node: HTMLElement, out: HTMLElement[]): void {
@@ -289,7 +293,9 @@ export function extractPage(
 	const htmlElement = root.querySelector('html');
 	const htmlLang = htmlElement?.getAttribute('lang') ?? '';
 
-	const body = parseElement(html, '<div class="body" role="main">');
+	const bodyMarker = options.contentMarker ?? '<div class="body" role="main">';
+	const bodyTag = options.contentTag ?? 'div';
+	const body = parseElement(html, bodyMarker, bodyTag);
 	if (!body) {
 		throw new Error(`${outputFile}: no content body`);
 	}
