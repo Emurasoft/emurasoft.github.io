@@ -1,5 +1,4 @@
 ---
-import Globe from '@lucide/astro/icons/globe';
 import { LANGUAGE_NAMES } from '../i18n/ui';
 import type { Lang } from '../lib/langs';
 import type { LanguageLink } from '../lib/language-links';
@@ -25,11 +24,10 @@ const { lang, links } = Astro.props;
 		class="btn text-nav-ink"
 		data-variant="ghost"
 	>
-		<Globe
+		<span
 			aria-hidden="true"
-			size={14}
-			class="shrink-0"
-		/>
+			class="icon icon-globe shrink-0"
+		></span>
 		{LANGUAGE_NAMES[lang]}
 	</button>
 	<div

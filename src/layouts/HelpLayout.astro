@@ -11,7 +11,6 @@ import type { PageHeading } from '../lib/headings';
 import type { Lang } from '../lib/langs';
 import { languageLinks } from '../lib/language-links';
 import { breadcrumbTrail, previousNext, sidebarState } from '../lib/nav';
-import { buildPageToc, buildPageTocTree } from '../lib/page-toc';
 import { getSiteDataSync } from '../lib/site';
 import { breadcrumbListJsonLd, serializeJsonLd } from '../lib/structured-data';
 import { MODES, THEME_STORAGE_KEY, themeBootstrapScript } from '../lib/theme';
@@ -34,7 +33,6 @@ const site = getSiteDataSync(lang);
 const state = sidebarState(site.nav, docname);
 const trail = breadcrumbTrail(site.nav, site.index, docname);
 const prevNext = previousNext(site.nav, site.index, docname);
-const tocTree = buildPageTocTree(buildPageToc(headings));
 const showToc = headings.length > 1;
 // Pagefind indexes only `data-pagefind-body`, so the navigation and footer
 // stay out of the index. The Search, index, and 404 pages have no searchable
@@ -124,10 +122,6 @@ if (indexable) {
 			content={fullTitle}
 		/>
 		<meta
-			property="og:description"
-			content={fullTitle}
-		/>
-		<meta
 			property="og:type"
 			content={ogType}
 		/>
@@ -148,14 +142,6 @@ if (indexable) {
 		<meta
 			name="twitter:card"
 			content="summary"
-		/>
-		<meta
-			name="twitter:title"
-			content={fullTitle}
-		/>
-		<meta
-			name="twitter:description"
-			content={fullTitle}
 		/>
 		<link
 			rel="icon"
@@ -179,12 +165,7 @@ if (indexable) {
 			docname={docname}
 		/>
 		<div class="content grow min-w-0">
-			{showToc && (
-				<PageToc
-					lang={lang}
-					tree={tocTree}
-				/>
-			)}
+			{showToc && <PageToc lang={lang} />}
 			<div class="document mr-sidebar mb-20 mt-8 grow pt-navbar max-site:mr-0">
 				<Breadcrumbs
 					lang={lang}

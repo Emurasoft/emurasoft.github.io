@@ -71,10 +71,13 @@ export const relativeHref = (sourceWithinLang: string, targetWithinLang: string)
 	return relative;
 };
 
-/** A social metadata tag, which addresses the live site only. */
+/** A head tag that only means something on the deployed site. */
 const isWebOnlyMeta = (element: HTMLElement): boolean => {
 	const property = element.getAttribute('property') ?? '';
 	const name = element.getAttribute('name') ?? '';
+	if (name === 'description' || name === 'robots') {
+		return true;
+	}
 	return property.startsWith('og:') || name.startsWith('twitter:');
 };
 
@@ -99,6 +102,20 @@ const removeWebOnlyHeadTags = (root: HTMLElement): void => {
 			link.remove();
 		}
 	}
+	for (const script of root.querySelectorAll('script[type="application/ld+json"]')) {
+		script.remove();
+	}
+};
+
+/**
+ * Pagefind's attributes are only read while indexing the website. The archive
+ * ships a prepared index instead, so they carry no information on disk.
+ */
+const removePagefindAttributes = (root: HTMLElement): void => {
+	for (const element of root.querySelectorAll('*')) {
+		element.removeAttribute('data-pagefind-body');
+		element.removeAttribute('data-pagefind-ignore');
+	}
 };
 
 /**
@@ -117,6 +134,7 @@ export const rewriteHtml = (
 	const root = parse(html);
 	root.querySelector('#languageDropdown')?.remove();
 	removeWebOnlyHeadTags(root);
+	removePagefindAttributes(root);
 
 	for (const { selector, attribute } of URL_ATTRIBUTES) {
 		for (const element of root.querySelectorAll(selector)) {
@@ -145,15 +163,36 @@ export const rewriteHtml = (
 	return root.toString();
 };
 
+const moduleBundleCache = new Map<string, Promise<string>>();
+
 /**
- * Wrap one emitted ES module chunk so it runs as a classic script without
- * leaking its minified top-level names. Classic scripts share the global
- * object, so a page that loads two chunks would otherwise have the later
- * chunk's names overwrite the earlier one's. Module code is always strict, so
- * the wrapper keeps the same strictness.
+ * Turn one emitted module chunk into a classic script. Astro may split shared
+ * modules into another chunk, and a classic script cannot use a static import,
+ * so bundle the chunk and its imports instead of only wrapping the source.
+ * Bundling also keeps the chunk's top-level names out of the global scope.
  */
-export const wrapModuleChunk = (source: string): string => {
-	return `(function(){"use strict";\n${source}\n})();\n`;
+export const bundleModuleChunk = (sourcePath: string): Promise<string> => {
+	const cached = moduleBundleCache.get(sourcePath);
+	if (cached !== undefined) {
+		return cached;
+	}
+	const bundle = (async (): Promise<string> => {
+		const result = await Bun.build({
+			entrypoints: [sourcePath],
+			format: 'iife',
+			target: 'browser',
+			minify: true,
+			write: false,
+			// The installed bun-types omit `write`, which the runtime accepts.
+		} as Bun.BuildConfig);
+		if (!result.success || result.outputs.length !== 1) {
+			const messages = result.logs.map((log) => log.message).join('; ');
+			throw new Error(`local-help: could not bundle ${sourcePath}: ${messages}`);
+		}
+		return result.outputs[0].text();
+	})();
+	moduleBundleCache.set(sourcePath, bundle);
+	return bundle;
 };
 
 /** Rewrite `url(...)` references in one built stylesheet. */

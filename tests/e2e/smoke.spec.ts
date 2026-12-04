@@ -63,14 +63,14 @@ for (const home of HOMES) {
 		const fullTitle = `${home.heading} – ${messages.site.title_suffix}`;
 		await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute('content', messages.site.title_suffix);
 		await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', fullTitle);
-		await expect(page.locator('meta[property="og:description"]')).toHaveAttribute('content', fullTitle);
 		await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content', 'website');
 		await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', canonical);
 		await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute('content', messages.html.og_locale);
 		await expect(page.locator('meta[property="og:locale:alternate"]')).toHaveCount(LANGS.length - 1);
 		await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute('content', 'summary');
-		await expect(page.locator('meta[name="twitter:title"]')).toHaveAttribute('content', fullTitle);
-		await expect(page.locator('meta[name="twitter:description"]')).toHaveAttribute('content', fullTitle);
+		await expect(page.locator('meta[property="og:description"]')).toHaveCount(0);
+		await expect(page.locator('meta[name="twitter:title"]')).toHaveCount(0);
+		await expect(page.locator('meta[name="twitter:description"]')).toHaveCount(0);
 		await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(LANGS.length + 1);
 		await expect(page.locator('link[rel="alternate"][hreflang="x-default"]')).toHaveAttribute(
 			'href',

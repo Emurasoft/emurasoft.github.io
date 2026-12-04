@@ -1,16 +1,13 @@
 ---
 import { HIDE_PAGE_CONTENTS_LABEL, PAGE_CONTENTS_LABEL, SHOW_PAGE_CONTENTS_LABEL } from '../i18n/ui';
 import type { Lang } from '../lib/langs';
-import type { PageTocNode } from '../lib/page-toc';
-import PageTocList from './PageTocList.astro';
 import SidebarToggleButton from './SidebarToggleButton.astro';
 
 interface Props {
 	lang: Lang;
-	tree: PageTocNode[];
 }
 
-const { lang, tree } = Astro.props;
+const { lang } = Astro.props;
 ---
 
 <SidebarToggleButton
@@ -37,7 +34,5 @@ const { lang, tree } = Astro.props;
 			expanded
 		/>
 	</div>
-	<div class="page_toc">
-		<PageTocList nodes={tree} />
-	</div>
+	<div class="page_toc"></div>
 </div>

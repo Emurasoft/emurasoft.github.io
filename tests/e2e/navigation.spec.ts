@@ -321,6 +321,17 @@ test('the page contents toggle hides and shows the panel', async ({ page }) => {
 	await expect(showButton).toBeHidden();
 });
 
+test('the page contents panel lists the page headings', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/csv/align_center');
+	const toc = page.locator('#right_sidebar .page_toc');
+
+	await expect(toc.locator('a[href="#"]')).toHaveText('Align Center command');
+	await expect(toc.locator('a[href="#summary"]')).toHaveText('Summary');
+	await expect(toc.locator('a[href="#macros"]')).toHaveText('Macros');
+	await expect(toc.locator('a[href="#javascript"]')).toHaveText('[JavaScript]');
+});
+
 test('the page contents panel starts closed on mobile and open on desktop', async ({ page }) => {
 	const panel = page.locator('#right_sidebar');
 	const showButton = page.locator('#show_right_sidebar');

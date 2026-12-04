@@ -1,6 +1,8 @@
 import 'basecoat-css/basecoat';
 import 'basecoat-css/dropdown-menu';
 import 'basecoat-css/sidebar';
+import type { PageHeading } from '../lib/headings';
+import { buildPageToc, buildPageTocTree, type PageTocNode } from '../lib/page-toc';
 import { isThemeMode, nextThemeMode, THEME_STORAGE_KEY, type ThemeMode } from '../lib/theme';
 import { createPanelAnimator, type PanelSide } from './sidebar-animation';
 
@@ -31,6 +33,50 @@ const initHelp = (): void => {
 };
 
 document.addEventListener('DOMContentLoaded', initHelp);
+
+/**
+ * The page contents list used to be rendered with the page. Building it from
+ * the headings already in the document keeps the same ranking rules in
+ * `page-toc.ts` without repeating every heading in the HTML.
+ */
+const buildPageContents = (): void => {
+	const panel = document.querySelector<HTMLElement>('#right_sidebar .page_toc');
+	const main = document.getElementById('main-content');
+	if (panel === null || main === null) {
+		return;
+	}
+	const headings: PageHeading[] = [];
+	for (const element of main.querySelectorAll<HTMLHeadingElement>('h1, h2, h3, h4, h5, h6')) {
+		headings.push({
+			level: Number(element.tagName.slice(1)),
+			text: element.textContent,
+			id: element.id,
+		});
+	}
+	panel.replaceChildren(renderPageContents(buildPageTocTree(buildPageToc(headings)), false));
+};
+
+const renderPageContents = (nodes: readonly PageTocNode[], nested: boolean): HTMLUListElement => {
+	const list = document.createElement('ul');
+	list.className = 'list-none p-0';
+	if (nested) {
+		list.className = 'list-none p-0 pl-4';
+	}
+	for (const node of nodes) {
+		const item = document.createElement('li');
+		const anchor = document.createElement('a');
+		anchor.setAttribute('href', node.href);
+		anchor.textContent = node.text;
+		item.appendChild(anchor);
+		if (node.children.length > 0) {
+			item.appendChild(renderPageContents(node.children, true));
+		}
+		list.appendChild(item);
+	}
+	return list;
+};
+
+buildPageContents();
 
 /**
  * A form submission on `file://` replaces the document instead of sending a

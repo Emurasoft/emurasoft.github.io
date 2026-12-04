@@ -1,5 +1,4 @@
 ---
-import ChevronRight from '@lucide/astro/icons/chevron-right';
 import { BREADCRUMB_LABEL } from '../i18n/ui';
 import type { Lang } from '../lib/langs';
 import type { BreadcrumbTrail } from '../lib/nav';
@@ -30,7 +29,7 @@ const { lang, trail } = Astro.props;
 							</a>
 						</li>
 						<li aria-hidden="true">
-							<ChevronRight size={14} />
+							<span class="icon icon-chevron-right"></span>
 						</li>
 					</>
 				))}
