@@ -4,5 +4,5 @@
 		"types": ["bun", "vite/client"]
 	},
 	"include": [".astro/types.d.ts", "**/*"],
-	"exclude": ["dist", "node_modules", "automation-test", "unneeded-html-remover"]
+	"exclude": ["dist", "node_modules", "automation-test"]
 }
