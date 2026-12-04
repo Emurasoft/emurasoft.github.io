@@ -40,7 +40,9 @@ Both scripts take an optional Sphinx builder name and use `html` when none is gi
 
 The help site is deployed to Cloudflare Workers as static assets by `.github/workflows/deploy-workers.yml`. One Bun job installs dependencies, writes `version` from the dispatched ref, runs `bun run build` into `dist/web`, runs `bun run check:output` and `bun run check:served-urls`, and then runs `wrangler deploy` using `wrangler.jsonc`. The job uses no Python, Sphinx, `_build/`, `help_pages/`, `_add_to_build/`, `.doctrees`, or minifier.
 
-`check:served-urls` fails the deploy if a page or a sitemap still points at a `.html` URL, which would only reach the visitor through the Worker's redirect. It is the TypeScript replacement for `check_served_urls.py`.
+The Worker script `src/worker/index.ts` handles the legacy flat Help URLs. It looks up the request path in the generated map `src/worker/redirect-map.ts` and answers a match with a 301 to the current page; a miss falls through to `env.ASSETS.fetch`, which serves `dist/web` with its normal trailing-slash and 404 behavior. `assets.run_worker_first` in `wrangler.jsonc` limits the Worker to `/*.html` requests, so pages, images, stylesheets, and search requests keep the static-asset path. `bun run redirects` regenerates the map from the `_add_to_build` tree and checks it against the Sphinx baseline.
+
+`check:served-urls` fails the deploy if a page or a sitemap still points at a `.html` URL, which would only reach the visitor through an extensionless redirect. It is the TypeScript replacement for `check_served_urls.py`.
 
 The deploy requires the repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts: Edit, Workers Routes: Edit, and Account Settings: Read) and `CLOUDFLARE_ACCOUNT_ID`.
 

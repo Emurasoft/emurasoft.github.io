@@ -207,21 +207,3 @@ export const SEARCH_STATUS_TRUNCATED: Record<Lang, string> = {
 	'zh-cn': '显示“{query}”的 {total} 条结果中的前 {shown} 条',
 	'zh-tw': '顯示「{query}」的 {total} 筆結果中的前 {shown} 筆',
 };
-
-/** The title prefix on a legacy redirect page. */
-export const REDIRECT_TITLE_PREFIX: Record<Lang, string> = {
-	en: 'Redirecting',
-	ja: 'リダイレクト中',
-	ko: '리디렉션 중',
-	'zh-cn': '正在重定向',
-	'zh-tw': '正在重新導向',
-};
-
-/** The fallback link text on a legacy redirect page. */
-export const REDIRECT_LINK_TEXT: Record<Lang, string> = {
-	en: 'Continue',
-	ja: '続行',
-	ko: '계속',
-	'zh-cn': '继续',
-	'zh-tw': '繼續',
-};

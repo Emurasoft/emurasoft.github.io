@@ -1,30 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { renderRedirectPage, type LegacyRedirect } from '../../src/lib/legacy-redirects';
-import { extractAstroRedirect, extractAstroRoot } from './astro-extract';
-
-describe('extractAstroRedirect', () => {
-	test('reads the target, language, title, and fallback link', () => {
-		const redirect: LegacyRedirect = { lang: 'ja', source: '/ja/old.html', target: '/ja/new/', external: false };
-		expect(extractAstroRedirect(renderRedirectPage(redirect))).toEqual({
-			target: '/ja/new/',
-			htmlLang: 'ja',
-			noindex: true,
-			title: 'リダイレクト中 – EmEditor ヘルプ',
-			linkText: '続行',
-		});
-	});
-
-	test('reads an English redirect', () => {
-		const redirect: LegacyRedirect = { lang: 'en', source: '/en/old.html', target: '/en/new/', external: false };
-		expect(extractAstroRedirect(renderRedirectPage(redirect))).toEqual({
-			target: '/en/new/',
-			htmlLang: 'en',
-			noindex: true,
-			title: 'Redirecting – EmEditor Help',
-			linkText: 'Continue',
-		});
-	});
-});
+import { extractAstroRoot } from './astro-extract';
 
 const INDEX_HTML = `<!doctype html>
 <html lang="en">

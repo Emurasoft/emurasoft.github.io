@@ -1,13 +1,10 @@
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
-import legacyRedirectsData from '../src/data/legacy-redirects.json';
-import { REDIRECT_LINK_TEXT, REDIRECT_TITLE_PREFIX, TITLE_SEPARATOR, TITLE_SUFFIX } from '../src/i18n/ui';
-import { redirectOutputFile, type LegacyRedirect } from '../src/lib/legacy-redirects';
 import { extractGenerated, extractLocalized, extractSitemap } from './baseline/extract';
 import { readSidebar } from './baseline/nav';
 import { LANGS, type Lang, type PageFact } from './baseline/types';
-import { extractAstroPage, extractAstroRedirect, extractAstroRoot } from './parity/astro-extract';
+import { extractAstroPage, extractAstroRoot } from './parity/astro-extract';
 import { loadBaseline, type BaselineData } from './parity/baseline';
 import {
 	compareField,
@@ -21,7 +18,6 @@ import {
 const DEFAULT_ROOT = 'dist/web';
 const FIXTURE = resolve(import.meta.dir, '../tests/fixtures/baseline');
 const MAX_REPORTED = 25;
-const REDIRECTS = legacyRedirectsData as LegacyRedirect[];
 
 const PAGE_FIELDS = [
 	'docname',
@@ -300,49 +296,6 @@ const checkLocalized = async (rootDir: string, lang: Lang, data: BaselineData): 
 	return problems;
 };
 
-const checkRedirects = async (rootDir: string, lang: Lang): Promise<ParityProblem[]> => {
-	const problems: ParityProblem[] = [];
-	for (const redirect of REDIRECTS) {
-		if (redirect.lang !== lang) {
-			continue;
-		}
-		const file = redirectOutputFile(redirect);
-		const html = await readOutput(rootDir, file);
-		if (html === null) {
-			missingOutput(problems, file);
-			continue;
-		}
-		try {
-			const actual = extractAstroRedirect(html);
-			compareField(problems, file, 'target', redirect.target, actual.target);
-			compareField(problems, file, 'htmlLang', htmlLangOf(lang), actual.htmlLang);
-			compareField(problems, file, 'noindex', true, actual.noindex);
-			compareField(
-				problems,
-				file,
-				'title',
-				`${REDIRECT_TITLE_PREFIX[lang]}${TITLE_SEPARATOR}${TITLE_SUFFIX[lang]}`,
-				actual.title,
-			);
-			compareField(problems, file, 'linkText', REDIRECT_LINK_TEXT[lang], actual.linkText);
-		} catch (error) {
-			extractionProblem(problems, file, error);
-		}
-	}
-	return problems;
-};
-
-const htmlLangOf = (lang: Lang): string => {
-	const HTML_LANG: Record<Lang, string> = {
-		en: 'en',
-		ja: 'ja',
-		ko: 'ko',
-		'zh-cn': 'zh-CN',
-		'zh-tw': 'zh-TW',
-	};
-	return HTML_LANG[lang];
-};
-
 const toPath = (value: string): string => {
 	return new URL(value, 'https://help.emeditor.com').pathname;
 };
@@ -412,7 +365,6 @@ const checkLanguage = async (rootDir: string, lang: Lang, data: BaselineData): P
 	problems.push(...(await checkSitemap(rootDir, lang, data)));
 	problems.push(...(await checkGenerated(rootDir, lang, data)));
 	problems.push(...(await checkLocalized(rootDir, lang, data)));
-	problems.push(...(await checkRedirects(rootDir, lang)));
 	return problems;
 };
 

@@ -4,10 +4,8 @@ import { copyFileSync, existsSync, mkdirSync, rmSync, statSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
 import allowlistData from '../src/data/link-allowlist.json';
-import legacyRedirectsData from '../src/data/legacy-redirects.json';
 import { isExternalHref } from '../src/lib/help-url';
 import { LANGS, type Lang } from '../src/lib/langs';
-import { redirectOutputFile, type LegacyRedirect } from '../src/lib/legacy-redirects';
 import {
 	type OfflineContext,
 	type OfflineProblem,
@@ -25,8 +23,6 @@ const OUT_ROOT = join(ROOT, 'dist', 'local-help');
 const HELP_ROOT = join(OUT_ROOT, 'Help');
 const MAX_REPORTED = 100;
 const ZIP_LEVEL = 6;
-
-const REDIRECTS = new Set((legacyRedirectsData as LegacyRedirect[]).map(redirectOutputFile));
 
 const normalize = (path: string): string => {
 	return path.split('\\').join('/');
@@ -49,7 +45,7 @@ const isExcluded = (lang: Lang, relative: string): boolean => {
 		// The archive ships the embedded runtime and index instead.
 		return true;
 	}
-	return REDIRECTS.has(`${lang}/${relative}`) || relative === '404.html' || relative === 'sitemap.xml';
+	return relative === '404.html' || relative === 'sitemap.xml';
 };
 
 const targetPath = (lang: Lang, relative: string): string => {

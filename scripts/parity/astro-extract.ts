@@ -2,28 +2,6 @@ import { parse } from 'node-html-parser';
 import { normalizeText } from '../baseline/nav';
 import type { Lang, PageFact, RootFact } from '../baseline/types';
 import { extractPage } from '../baseline/extract';
-import { parseLegacyTarget } from '../../src/lib/legacy-redirects';
-
-export interface AstroRedirectFact {
-	target: string;
-	htmlLang: string;
-	noindex: boolean;
-	title: string;
-	linkText: string;
-}
-
-/** Extract the facts a legacy redirect page must preserve from its built HTML. */
-export const extractAstroRedirect = (html: string): AstroRedirectFact => {
-	const root = parse(html, { comment: false });
-	const robots = root.querySelector('meta[name="robots"]')?.getAttribute('content') ?? '';
-	return {
-		target: parseLegacyTarget(html),
-		htmlLang: root.querySelector('html')?.getAttribute('lang') ?? '',
-		noindex: robots.toLowerCase().includes('noindex'),
-		title: normalizeText(root.querySelector('title')?.text ?? ''),
-		linkText: normalizeText(root.querySelector('a')?.text ?? ''),
-	};
-};
 
 export interface AstroRootFacts {
 	noscriptRefresh: string;
