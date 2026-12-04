@@ -5,24 +5,25 @@ interface Props {
 	id: string;
 	controls: string;
 	label: string;
+	expanded?: boolean;
 	hidden?: boolean;
 	class?: string;
 }
 
-const { id, controls, label, hidden = false, class: className } = Astro.props;
+const { id, controls, label, expanded = false, hidden = false, class: className } = Astro.props;
 ---
 
 <button
 	id={id}
 	type="button"
 	aria-controls={controls}
+	aria-expanded={String(expanded)}
 	aria-label={label}
 	title={label}
 	hidden={hidden}
-	class:list={[
-		'inline-flex cursor-pointer items-center justify-center border-0 text-ink hover:text-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink',
-		className,
-	]}
+	class:list={['btn', className]}
+	data-variant="ghost"
+	data-size="icon-sm"
 >
 	<Menu
 		aria-hidden="true"

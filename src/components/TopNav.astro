@@ -38,12 +38,12 @@ const { lang, links, showSearch = true } = Astro.props;
 							role="search"
 							class="flex flex-row-reverse items-center"
 						>
-							<h3
-								id="searchlabel"
-								class="hidden"
+							<label
+								for="search-input"
+								class="sr-only"
 							>
 								{SEARCH_LABEL[lang]}
-							</h3>
+							</label>
 							<div class="searchformwrapper">
 								<form
 									class="search flex flex-row"
@@ -51,19 +51,17 @@ const { lang, links, showSearch = true } = Astro.props;
 									method="get"
 								>
 									<input
+										id="search-input"
 										type="text"
 										name="q"
-										aria-labelledby="searchlabel"
 										autocomplete="off"
 										autocorrect="off"
 										autocapitalize="off"
 										spellcheck="false"
 										placeholder={SEARCH_PLACEHOLDER[lang]}
-										class="mr-[0.2rem] block grow box-border rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-xs text-nav-ink placeholder:text-black/60"
+										class="mr-[0.2rem] block grow box-border rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link"
 									/>
-									<button class="grow-0 cursor-pointer rounded-[0.2rem] border-0 bg-button px-3 py-1.5 text-xs text-nav-ink">
-										{SEARCH_BUTTON[lang]}
-									</button>
+									<button class="btn">{SEARCH_BUTTON[lang]}</button>
 								</form>
 							</div>
 						</div>

@@ -1,4 +1,6 @@
 @import 'tailwindcss' source(none);
+@import './basecoat/button.css';
+@import './basecoat/breadcrumb.css';
 @import './basecoat/dropdown-menu.css';
 
 @source '../components/**/*.astro';
@@ -41,6 +43,8 @@
 	--color-field: #ffffff;
 	--color-field-border: #eaeaea;
 	--color-button: #f2f2f2;
+	/* Referenced by Basecoat's breadcrumb focus ring. */
+	--color-ring: var(--color-link);
 
 	--spacing-navbar: 1.875rem;
 	--spacing-sidebar: 15rem;

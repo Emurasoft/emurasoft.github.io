@@ -117,7 +117,10 @@ const showToc = headings.length > 1;
 			docname={docname}
 		/>
 		<div class="document mx-sidebar mb-20 mt-8 grow pt-navbar max-site:mx-0">
-			<Breadcrumbs trail={trail} />
+			<Breadcrumbs
+				lang={lang}
+				trail={trail}
+			/>
 			<div class="documentwrapper mx-auto box-border max-w-content grow p-4">
 				<div
 					class="body"
@@ -126,7 +129,12 @@ const showToc = headings.length > 1;
 					<slot />
 				</div>
 			</div>
-			{showToc && <PageToc tree={tocTree} />}
+			{showToc && (
+				<PageToc
+					lang={lang}
+					tree={tocTree}
+				/>
+			)}
 			<PreviousNext
 				lang={lang}
 				links={prevNext}
