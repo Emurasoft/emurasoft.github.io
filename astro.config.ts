@@ -5,6 +5,7 @@ import { outputShapeIntegration } from './src/integrations/output-shape';
 import { pagefindIntegration } from './src/integrations/pagefind';
 import { sidebarNavIntegration } from './src/integrations/sidebar-nav';
 import { sitemapIntegration } from './src/integrations/sitemap';
+import { tomlPlugin } from './src/integrations/toml';
 
 // https://astro.build/config
 export default defineConfig({
@@ -34,7 +35,7 @@ export default defineConfig({
 		enabled: false,
 	},
 	vite: {
-		plugins: [tailwindcss()],
+		plugins: [tomlPlugin(), tailwindcss()],
 		server: {
 			watch: {
 				// The dev server registers an fs watcher for every file under the

@@ -1,0 +1,62 @@
+# Korean UI strings. Every key in this file must also exist in the other four
+# language files; `bun run check:i18n` enforces that.
+
+[html]
+lang = "ko"
+og_locale = "ko_KR"
+
+[site]
+title_suffix = "EmEditor 문서"
+
+[book]
+contents = "목차"
+
+[language]
+name = "한국어"
+
+[theme]
+toggle = "색 모드 전환"
+
+[theme.modes]
+light = "색 모드: 라이트. 다크로 전환."
+dark = "색 모드: 다크. 가장 어두운 모드로 전환."
+darkest = "색 모드: 가장 어두운 모드. 라이트로 전환."
+
+[nav]
+previous = "이전 항목"
+next = "다음 항목"
+breadcrumb = "이동 경로"
+page_contents = "페이지 내용"
+home = "홈페이지로 이동"
+main = "메인"
+show_sidebar = "사이드바 표시"
+hide_sidebar = "사이드바 숨기기"
+show_page_contents = "페이지 내용 표시"
+hide_page_contents = "페이지 내용 숨기기"
+skip_to_content = "본문으로 건너뛰기"
+topic_nav = "항목 탐색"
+
+[not_found]
+title = "404 페이지를 찾을 수 없습니다"
+
+[search]
+placeholder = "이동"
+label = "빠른 검색"
+button = "검색"
+page_title = "검색"
+index_title = "색인"
+page_placeholder = "도움말 검색"
+unavailable = "검색을 일시적으로 사용할 수 없습니다."
+
+[search.status]
+loading = "검색 중…"
+no_results = "“{query}”에 대한 결과가 없습니다."
+results = "“{query}” 결과 {count}개"
+truncated = "“{query}” 결과 {total}개 중 처음 {shown}개 표시"
+
+[substitution]
+pro = "EmEditor Professional 전용"
+profree = "EmEditor Professional 및 EmEditor Free"
+
+[footer]
+copyright = "© 저작권 {year} Emurasoft."

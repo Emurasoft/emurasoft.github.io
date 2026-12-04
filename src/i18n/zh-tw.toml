@@ -1,0 +1,62 @@
+# Traditional Chinese UI strings. Every key in this file must also exist in the
+# other four language files; `bun run check:i18n` enforces that.
+
+[html]
+lang = "zh-TW"
+og_locale = "zh_TW"
+
+[site]
+title_suffix = "EmEditor 說明"
+
+[book]
+contents = "目錄"
+
+[language]
+name = "繁體中文"
+
+[theme]
+toggle = "切換顏色模式"
+
+[theme.modes]
+light = "顏色模式：淺色。切換到深色。"
+dark = "顏色模式：深色。切換到極暗。"
+darkest = "顏色模式：極暗。切換到淺色。"
+
+[nav]
+previous = "上個主題"
+next = "下個主題"
+breadcrumb = "麵包屑導覽"
+page_contents = "頁面內容"
+home = "前往首頁"
+main = "主導覽"
+show_sidebar = "顯示側邊欄"
+hide_sidebar = "隱藏側邊欄"
+show_page_contents = "顯示頁面內容"
+hide_page_contents = "隱藏頁面內容"
+skip_to_content = "跳至主要內容"
+topic_nav = "主題導覽"
+
+[not_found]
+title = "404 找不到頁面"
+
+[search]
+placeholder = ""
+label = "快速搜尋"
+button = "搜尋"
+page_title = "搜尋"
+index_title = "索引"
+page_placeholder = "搜尋說明"
+unavailable = "搜尋暫時無法使用。"
+
+[search.status]
+loading = "正在搜尋…"
+no_results = "找不到「{query}」的結果。"
+results = "「{query}」的搜尋結果：{count} 筆"
+truncated = "顯示「{query}」的 {total} 筆結果中的前 {shown} 筆"
+
+[substitution]
+pro = "僅限 EmEditor 專業版"
+profree = "EmEditor 專業版和 EmEditor 免費版"
+
+[footer]
+copyright = "© 版權所有 {year} Emurasoft."

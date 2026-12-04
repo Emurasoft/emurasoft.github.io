@@ -1,0 +1,10 @@
+# Values that are not keyed by page language. The title separator is the same
+# character for every language, and the root page is the English fallback shown
+# only when the deployed Worker does not answer `/`.
+
+[shared]
+title_separator = " – "
+
+[root]
+title = "EmEditor Help"
+continue = "Continue to EmEditor Help"

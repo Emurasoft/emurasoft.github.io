@@ -1,0 +1,62 @@
+# Japanese UI strings. Every key in this file must also exist in the other four
+# language files; `bun run check:i18n` enforces that.
+
+[html]
+lang = "ja"
+og_locale = "ja_JP"
+
+[site]
+title_suffix = "EmEditor ヘルプ"
+
+[book]
+contents = "目次"
+
+[language]
+name = "日本語"
+
+[theme]
+toggle = "カラーモードを切り替え"
+
+[theme.modes]
+light = "カラーモード: ライト。ダークに切り替え。"
+dark = "カラーモード: ダーク。最も暗いモードに切り替え。"
+darkest = "カラーモード: 最も暗いモード。ライトに切り替え。"
+
+[nav]
+previous = "前のトピックへ"
+next = "次のトピックへ"
+breadcrumb = "パンくずリスト"
+page_contents = "ページ内容"
+home = "ホームページへ移動"
+main = "メイン"
+show_sidebar = "サイドバーを表示"
+hide_sidebar = "サイドバーを非表示"
+show_page_contents = "ページ内容を表示"
+hide_page_contents = "ページ内容を非表示"
+skip_to_content = "コンテンツへスキップ"
+topic_nav = "トピックナビゲーション"
+
+[not_found]
+title = "404 ページが見つかりません"
+
+[search]
+placeholder = "検索"
+label = "クイック検索"
+button = "検索"
+page_title = "検索"
+index_title = "索引"
+page_placeholder = "ヘルプを検索"
+unavailable = "検索は一時的に利用できません。"
+
+[search.status]
+loading = "検索中…"
+no_results = "「{query}」の結果はありません。"
+results = "「{query}」の結果 {count} 件"
+truncated = "「{query}」の結果 {total} 件のうち最初の {shown} 件を表示"
+
+[substitution]
+pro = "EmEditor Professional のみ"
+profree = "EmEditor Professional と EmEditor Free"
+
+[footer]
+copyright = "© 著作権 {year} Emurasoft."
