@@ -18,6 +18,17 @@ const THEME_SCRIPT_HASH = createHash('sha256').update(THEME_SCRIPT_SOURCE, 'utf8
 /** The `_astro` file that carries {@link THEME_SCRIPT_SOURCE} in the archive. */
 export const THEME_SCRIPT_NAME = `theme.${THEME_SCRIPT_HASH}.js`;
 
+/** The shared script that draws the chrome around the page content. */
+export const CHROME_SCRIPT_NAME = 'chrome.js';
+
+/** The blocks whose markup moves out of the page into the chrome script. */
+export const CHROME_SLOTS: readonly { slot: string; selector: string }[] = [
+	{ slot: 'h', selector: 'header#top_nav' },
+	{ slot: 'n', selector: '.sphinxsidebarwrapper > ul' },
+	{ slot: 't', selector: 'div[aria-label="Page contents"]' },
+	{ slot: 'f', selector: '.footer' },
+];
+
 /** One URL that could not be turned into a working offline link. */
 export interface OfflineProblem {
 	file: string;
@@ -33,6 +44,8 @@ export interface OfflineContext {
 	allowlist: ReadonlySet<string>;
 	/** The Shiki rules collected while rewriting this language's pages. */
 	shikiRules: Map<string, string>;
+	/** The chrome markup variants collected from this language's pages. */
+	chromeVariants: Map<string, Map<string, string>>;
 }
 
 /** The attributes whose value is a URL, paired with the selector that finds them. */
@@ -233,6 +246,37 @@ export const shikiCss = (rules: ReadonlyMap<string, string>): string => {
 };
 
 /**
+ * Move the repeated header, sidebar top-level list, page contents shell, and
+ * footer into one shared per-language script. A blocking script at each slot
+ * inserts its variant while the page is parsed, before the deferred bundle
+ * builds the page contents list and scrolls the sidebar to the current page.
+ */
+const extractChrome = (root: HTMLElement, source: string, ctx: OfflineContext): void => {
+	const src = relativeHref(withinLanguage(source, ctx.lang), `_astro/${CHROME_SCRIPT_NAME}`);
+	for (const { slot, selector } of CHROME_SLOTS) {
+		const block = root.querySelector(selector);
+		if (block === null) {
+			continue;
+		}
+		const html = minifyPageHtml(block.outerHTML);
+		const variant = createHash('sha1').update(html, 'utf8').digest('hex').slice(0, 8);
+		let entries = ctx.chromeVariants.get(slot);
+		if (entries === undefined) {
+			entries = new Map();
+			ctx.chromeVariants.set(slot, entries);
+		}
+		entries.set(variant, html);
+		block.insertAdjacentHTML('beforebegin', `<script src="${src}" data-slot="${slot}" data-v="${variant}"></script>`);
+		block.remove();
+	}
+};
+
+/** The shared chrome script: insert the variant named by the slot's attributes. */
+export const chromeScript = (variants: Record<string, Record<string, string>>): string => {
+	return `(function(){var s=document.currentScript;if(!s)return;var m=${JSON.stringify(variants)};var slot=m[s.getAttribute("data-slot")];var html=null;if(slot){html=slot[s.getAttribute("data-v")]||null}if(html){s.insertAdjacentHTML("beforebegin",html)}})();`;
+};
+
+/**
  * Rewrite every URL in one built page to a relative path that resolves from
  * disk, remove the language dropdown and the head tags that point at the live
  * site, and make the client script load as a classic script. Problems are
@@ -277,6 +321,7 @@ export const rewriteHtml = (
 	// After the URL pass: the shared theme file is written later, so the
 	// rewriter must not try to resolve its new src against the build output.
 	shareThemeScript(root, source, ctx);
+	extractChrome(root, source, ctx);
 
 	return convertShikiStyles(root.toString(), ctx.shikiRules);
 };

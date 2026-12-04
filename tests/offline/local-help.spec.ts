@@ -200,6 +200,21 @@ test('the About page sidebar has no license link on disk', async ({ page }) => {
 	await expect(page.locator('#sidebar a[href*="thirdPartyLicenses"]')).toHaveCount(0);
 });
 
+test('the shared chrome script draws the page around the content', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));
+	await expect(page.locator('#top_nav')).toHaveCount(1);
+	await expect(page.locator('.sphinxsidebarwrapper > ul')).toHaveCount(1);
+	await expect(page.locator('#right_sidebar .page_toc')).toHaveCount(1);
+	await expect(page.locator('div.footer')).toHaveCount(1);
+	await expect(page.locator('#mode_toggle')).toBeVisible();
+});
+
+test('the search page header has no search box', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'search.html'));
+	await expect(page.locator('#top_nav')).toHaveCount(1);
+	await expect(page.locator('#searchbox')).toHaveCount(0);
+});
+
 test('the sidebar draws the current branch from the shared script on disk', async ({ page }) => {
 	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));
 	const current = page.locator('#sidebar a[aria-current="page"]');

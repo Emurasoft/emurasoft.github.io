@@ -12,9 +12,12 @@ import { filterSidebarNavSource, parseSidebarNavSource } from '../src/lib/sideba
 import {
 	type OfflineContext,
 	type OfflineProblem,
+	CHROME_SCRIPT_NAME,
+	CHROME_SLOTS,
 	THEME_SCRIPT_NAME,
 	THEME_SCRIPT_SOURCE,
 	bundleModuleChunk,
+	chromeScript,
 	inlineSvgUrls,
 	minifyPageHtml,
 	minifyScript,
@@ -156,7 +159,13 @@ const copySharedAssets = async (
 			fail(`missing build directory: dist/web/${directory}`);
 		}
 		for (const lang of LANGS) {
-			const ctx: OfflineContext = { distRoot: DIST_ROOT, lang, allowlist, shikiRules: new Map() };
+			const ctx: OfflineContext = {
+				distRoot: DIST_ROOT,
+				lang,
+				allowlist,
+				shikiRules: new Map(),
+				chromeVariants: new Map(),
+			};
 			for await (const relative of new Glob('**/*').scan({ cwd: sourceRoot, onlyFiles: true })) {
 				const within = toPosixPath(relative);
 				const source = join(sourceRoot, relative);
@@ -310,6 +319,27 @@ const writeArchive = async (name: string, entries: Zippable): Promise<void> => {
 	console.log(`local-help: ${name}.zip (${size} MiB)`);
 };
 
+const writeChromeScript = async (
+	lang: Lang,
+	variants: ReadonlyMap<string, ReadonlyMap<string, string>>,
+): Promise<void> => {
+	const registry: Record<string, Record<string, string>> = {};
+	for (const { slot } of CHROME_SLOTS) {
+		const entries = variants.get(slot);
+		if (entries === undefined) {
+			// A selector no longer matches any page, so the pages would build
+			// without their shared chrome. Fail rather than ship a silent regression.
+			fail(`no "${slot}" chrome block found in ${lang} pages`);
+		}
+		const record: Record<string, string> = {};
+		for (const [variant, html] of [...entries].toSorted(([left], [right]) => left.localeCompare(right))) {
+			record[variant] = html;
+		}
+		registry[slot] = record;
+	}
+	await writeLanguageFile(lang, `_astro/${CHROME_SCRIPT_NAME}`, chromeScript(registry));
+};
+
 const main = async (): Promise<void> => {
 	if (!existsSync(DIST_ROOT)) {
 		fail('dist/web does not exist; run bun run build first');
@@ -322,10 +352,18 @@ const main = async (): Promise<void> => {
 	const shikiRules = new Map<Lang, Map<string, string>>();
 	for (const lang of LANGS) {
 		const rules = new Map<string, string>();
+		const chromeVariants = new Map<string, Map<string, string>>();
 		shikiRules.set(lang, rules);
-		const ctx: OfflineContext = { distRoot: DIST_ROOT, lang, allowlist, shikiRules: rules };
+		const ctx: OfflineContext = {
+			distRoot: DIST_ROOT,
+			lang,
+			allowlist,
+			shikiRules: rules,
+			chromeVariants,
+		};
 		await copyLanguage(lang, problems, ctx);
 		await writeOfflineSearch(lang);
+		await writeChromeScript(lang, chromeVariants);
 	}
 	await copySharedAssets(problems, allowlist, shikiRules);
 	await validateSidebarNav(problems);

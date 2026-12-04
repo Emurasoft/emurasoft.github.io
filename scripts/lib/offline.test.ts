@@ -10,6 +10,7 @@ import {
 	type OfflineProblem,
 	THEME_SCRIPT_NAME,
 	THEME_SCRIPT_SOURCE,
+	chromeScript,
 	inlineSvgUrls,
 	minifyPageHtml,
 	minifyScript,
@@ -60,7 +61,13 @@ beforeAll(() => {
 	]) {
 		addFile(file);
 	}
-	ctx = { distRoot: root, lang: 'en', allowlist: ALLOWLIST, shikiRules: new Map() };
+	ctx = {
+		distRoot: root,
+		lang: 'en',
+		allowlist: ALLOWLIST,
+		shikiRules: new Map(),
+		chromeVariants: new Map(),
+	};
 });
 
 afterAll(() => {
@@ -196,6 +203,46 @@ describe('convertShikiStyles', () => {
 				]),
 			),
 		).toBe('AB');
+	});
+});
+
+describe('shared chrome', () => {
+	const page = [
+		'<body>',
+		'<header id="top_nav"><a href="#main-content">Skip</a></header>',
+		'<div id="sidebar"><section class="sphinxsidebarwrapper"><ul><li><a href="/en/cmd">Command</a></li></ul></section></div>',
+		'<div class="content"><div id="right_sidebar"><div aria-label="Page contents"><div class="page_toc"></div></div></div></div>',
+		'<div class="footer">Footer</div>',
+		'</body>',
+	].join('');
+
+	test('moves the repeated blocks into script slots', () => {
+		const problems: OfflineProblem[] = [];
+		const chromeVariants = new Map<string, Map<string, string>>();
+		const html = rewriteHtml(page, 'en/index.html', { ...ctx, chromeVariants }, problems);
+		expect(html.match(/data-slot="[hntf]"/g)).toHaveLength(4);
+		expect(html).not.toContain('<header');
+		expect(html).not.toContain('<ul>');
+		expect(html).not.toContain('Page contents');
+		expect(html).not.toContain('Footer');
+		expect(chromeVariants.get('h')?.size).toBe(1);
+		expect([...(chromeVariants.get('n')?.values() ?? [])][0]).toContain('cmd/index.html');
+		expect([...(chromeVariants.get('t')?.values() ?? [])][0]).toContain('page_toc');
+		expect([...(chromeVariants.get('f')?.values() ?? [])][0]).toContain('Footer');
+		expect(problems).toEqual([]);
+	});
+
+	test('links the chrome script from a nested page', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(page, 'en/cmd/csv/align_center.html', { ...ctx, chromeVariants: new Map() }, problems);
+		expect(html).toContain('src="../../_astro/chrome.js"');
+	});
+
+	test('the chrome script inserts the variant at the slot', () => {
+		const script = chromeScript({ h: { abc: '<b>x</b>' } });
+		expect(script).toContain('document.currentScript');
+		expect(script).toContain('insertAdjacentHTML');
+		expect(script).toContain('"abc":"<b>x</b>"');
 	});
 });
 
