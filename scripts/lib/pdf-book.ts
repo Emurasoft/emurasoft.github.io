@@ -2,15 +2,17 @@ import { copyFileSync, existsSync, mkdirSync, readdirSync, writeFileSync } from 
 import { dirname, join, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
 import { readVersion } from '../../src/i18n/substitutions';
+import { CONTENTS_LABEL, HTML_LANG, TITLE_SUFFIX } from '../../src/i18n/ui';
 import type { ContentIndexItem } from '../../src/lib/content-index';
 import { HELP_ORIGIN, servedHref } from '../../src/lib/help-url';
+import type { Lang } from '../../src/lib/langs';
 import { renderHelpPageFile } from '../../src/lib/markdown/render';
 import { buildChildren } from '../../src/lib/nav';
 import { getSiteDataSync, helpPageFilePath, type LanguageSite } from '../../src/lib/site';
 import { resolveToctreeTarget, type ToctreeEntry } from '../../src/lib/toctree';
 
 export interface PdfBookOptions {
-	lang: 'en';
+	lang: Lang;
 	limit: number | null;
 }
 
@@ -23,6 +25,7 @@ export interface PdfBookPage {
 }
 
 export interface BookStructure {
+	lang: Lang;
 	pages: PdfBookPage[];
 	chapters: PdfBookPage[];
 }
@@ -175,7 +178,7 @@ export const buildBookStructure = (options: PdfBookOptions): BookStructure => {
 			chapterPages.push(page);
 		}
 	}
-	return { pages: bookPages, chapters: chapterPages };
+	return { lang: options.lang, pages: bookPages, chapters: chapterPages };
 };
 
 const pageTitle = (index: ReadonlyMap<string, ContentIndexItem>, docname: string): string => {
@@ -203,7 +206,7 @@ export interface RewrittenPage {
  * ids, point in-page fragments at the prefixed ids, and make asset URLs
  * relative to the book.
  */
-export const rewritePageHtml = (html: string, page: PdfBookPage): RewrittenPage => {
+export const rewritePageHtml = (html: string, page: PdfBookPage, lang: Lang): RewrittenPage => {
 	const root = parse(html);
 	const prefix = `${page.anchor}-`;
 	const ids = new Set<string>();
@@ -230,7 +233,7 @@ export const rewritePageHtml = (html: string, page: PdfBookPage): RewrittenPage 
 		if (element.tagName === 'A') {
 			const href = element.getAttribute('href');
 			if (href !== undefined) {
-				const next = rewriteFragment(href, page.anchor, ids) ?? rewriteAssetUrl(href, staticFiles);
+				const next = rewriteFragment(href, page.anchor, ids) ?? rewriteAssetUrl(href, lang, staticFiles);
 				if (next !== null) {
 					element.setAttribute('href', next);
 				}
@@ -239,7 +242,7 @@ export const rewritePageHtml = (html: string, page: PdfBookPage): RewrittenPage 
 		if (element.tagName === 'IMG') {
 			const src = element.getAttribute('src');
 			if (src !== undefined) {
-				const next = rewriteAssetUrl(src, staticFiles);
+				const next = rewriteAssetUrl(src, lang, staticFiles);
 				if (next !== null) {
 					element.setAttribute('src', next);
 					if (next.startsWith(IMAGE_PREFIX)) {
@@ -264,12 +267,14 @@ const rewriteFragment = (href: string, anchor: string, ids: ReadonlySet<string>)
 };
 
 /** Rewrite a served `_images` or `_static` URL to the book's local copy. */
-const rewriteAssetUrl = (value: string, staticFiles: Set<string>): string | null => {
-	if (value.startsWith('/en/_images/')) {
-		return `${IMAGE_PREFIX}${value.slice('/en/_images/'.length)}`;
+const rewriteAssetUrl = (value: string, lang: Lang, staticFiles: Set<string>): string | null => {
+	const imagesPrefix = `/${lang}/_images/`;
+	const staticPrefix = `/${lang}/_static/`;
+	if (value.startsWith(imagesPrefix)) {
+		return `${IMAGE_PREFIX}${value.slice(imagesPrefix.length)}`;
 	}
-	if (value.startsWith('/en/_static/')) {
-		const file = value.slice('/en/_static/'.length);
+	if (value.startsWith(staticPrefix)) {
+		const file = value.slice(staticPrefix.length);
 		staticFiles.add(file);
 		return `${STATIC_PREFIX}${file}`;
 	}
@@ -285,14 +290,14 @@ const rewriteAssetUrl = (value: string, staticFiles: Set<string>): string | null
  * outside the book (dropped by `--limit` or not in the book at all) become
  * absolute site URLs so they still work.
  */
-export const rewriteCrossPageLinks = (html: string, targets: ReadonlyMap<string, PageTarget>): string => {
+export const rewriteCrossPageLinks = (html: string, targets: ReadonlyMap<string, PageTarget>, lang: Lang): string => {
 	const root = parse(html);
 	for (const element of root.querySelectorAll('a')) {
 		const href = element.getAttribute('href');
 		if (href === undefined) {
 			continue;
 		}
-		const next = resolveBookLink(href, targets);
+		const next = resolveBookLink(href, targets, lang);
 		if (next !== null) {
 			element.setAttribute('href', next);
 		}
@@ -300,8 +305,9 @@ export const rewriteCrossPageLinks = (html: string, targets: ReadonlyMap<string,
 	return root.innerHTML;
 };
 
-const resolveBookLink = (href: string, targets: ReadonlyMap<string, PageTarget>): string | null => {
-	if (!href.startsWith('/en/')) {
+const resolveBookLink = (href: string, targets: ReadonlyMap<string, PageTarget>, lang: Lang): string | null => {
+	const home = `/${lang}/`;
+	if (!href.startsWith(home)) {
 		return null;
 	}
 	const hash = href.indexOf('#');
@@ -309,10 +315,10 @@ const resolveBookLink = (href: string, targets: ReadonlyMap<string, PageTarget>)
 	const withoutHash = hash >= 0 ? href.slice(0, hash) : href;
 	const query = withoutHash.indexOf('?');
 	const path = query >= 0 ? withoutHash.slice(0, query) : withoutHash;
-	if (path === '/en/') {
+	if (path === home) {
 		return '#toc';
 	}
-	if (path === '/en/search' || path === '/en/genindex') {
+	if (path === `${home}search` || path === `${home}genindex`) {
 		return `${HELP_ORIGIN}${href}`;
 	}
 	const target = targets.get(path);
@@ -347,11 +353,14 @@ export interface RenderedBook {
 export const renderBookHtml = (structure: BookStructure): RenderedBook => {
 	const pages: { page: PdfBookPage; rewritten: RewrittenPage }[] = [];
 	for (const page of structure.pages) {
-		pages.push({ page, rewritten: rewritePageHtml(renderPageBody(page), page) });
+		pages.push({ page, rewritten: rewritePageHtml(renderPageBody(page, structure.lang), page, structure.lang) });
 	}
 	const targets = new Map<string, PageTarget>();
 	for (const item of pages) {
-		targets.set(servedHref('en', item.page.docname), { anchor: item.page.anchor, ids: item.rewritten.ids });
+		targets.set(servedHref(structure.lang, item.page.docname), {
+			anchor: item.page.anchor,
+			ids: item.rewritten.ids,
+		});
 	}
 	const images = new Set<string>();
 	const staticFiles = new Set<string>();
@@ -363,22 +372,23 @@ export const renderBookHtml = (structure: BookStructure): RenderedBook => {
 		for (const file of item.rewritten.staticFiles) {
 			staticFiles.add(file);
 		}
-		const body = rewriteCrossPageLinks(item.rewritten.html, targets);
+		const body = rewriteCrossPageLinks(item.rewritten.html, targets, structure.lang);
 		sections.push(
 			`<section class="page level-${item.page.depth}" id="${item.page.anchor}" data-docname="${escapeHtml(item.page.docname)}">\n${body}</section>`,
 		);
 	}
 	const version = readVersion();
+	const lang = structure.lang;
 	const cover = [
 		'<section class="cover">',
 		'<p class="cover-title">EmEditor</p>',
 		'<p class="cover-publisher">Emurasoft</p>',
-		`<p class="cover-date">${formatCoverDate(new Date())}</p>`,
+		`<p class="cover-date">${formatCoverDate(new Date(), lang)}</p>`,
 		'</section>',
 	].join('\n');
 	const toc = [
 		'<section class="toc" id="toc">',
-		'<h1 class="toc-title">Contents</h1>',
+		`<h1 class="toc-title">${CONTENTS_LABEL[lang]}</h1>`,
 		'<ol class="toc-list">',
 		...structure.chapters.map(
 			(chapter, index) =>
@@ -389,12 +399,12 @@ export const renderBookHtml = (structure: BookStructure): RenderedBook => {
 	].join('\n');
 	const html = [
 		'<!doctype html>',
-		'<html lang="en">',
+		`<html lang="${HTML_LANG[lang]}">`,
 		'<head>',
 		'<meta charset="utf-8">',
-		'<title>EmEditor</title>',
+		`<title>${TITLE_SUFFIX[lang]}</title>`,
 		'<meta name="author" content="Emurasoft">',
-		`<meta name="description" content="EmEditor Help ${escapeHtml(version)}">`,
+		`<meta name="description" content="${TITLE_SUFFIX[lang]} ${escapeHtml(version)}">`,
 		'<meta name="generator" content="EmEditor Help PDF">',
 		'</head>',
 		'<body>',
@@ -411,13 +421,13 @@ export const renderBookHtml = (structure: BookStructure): RenderedBook => {
 };
 
 /** The cover date, formatted the way the current PDF shows it. */
-export const formatCoverDate = (date: Date): string => {
-	return new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'short', day: 'numeric' }).format(date);
+export const formatCoverDate = (date: Date, lang: Lang): string => {
+	return new Intl.DateTimeFormat(HTML_LANG[lang], { dateStyle: 'medium' }).format(date);
 };
 
-const renderPageBody = (page: PdfBookPage): string => {
+const renderPageBody = (page: PdfBookPage, lang: Lang): string => {
 	try {
-		return renderHelpPageFile(helpPageFilePath('en', page.docname)).html;
+		return renderHelpPageFile(helpPageFilePath(lang, page.docname)).html;
 	} catch (error) {
 		const message = error instanceof Error ? error.message : String(error);
 		throw new Error(`Failed to render ${page.docname}.md for the PDF: ${message}`, { cause: error });
@@ -440,7 +450,7 @@ export const writeBookHtml = (structure: BookStructure, outputDirectory: string)
 	const staticDirectory = join(outputDirectory, '_static');
 	mkdirSync(imagesDirectory, { recursive: true });
 	const sourceRoot = resolve(import.meta.dir, '..', '..');
-	const imageSource = join(sourceRoot, 'public', 'en', '_images');
+	const imageSource = join(sourceRoot, 'public', structure.lang, '_images');
 	if (existsSync(imageSource)) {
 		for (const item of readdirSync(imageSource, { withFileTypes: true })) {
 			if (item.isFile()) {
@@ -448,7 +458,7 @@ export const writeBookHtml = (structure: BookStructure, outputDirectory: string)
 			}
 		}
 	}
-	const staticSource = join(sourceRoot, 'public', 'en', '_static');
+	const staticSource = join(sourceRoot, 'public', structure.lang, '_static');
 	for (const file of book.staticFiles) {
 		const source = join(staticSource, file);
 		if (!existsSync(source)) {

@@ -22,6 +22,15 @@ export const TITLE_SUFFIX: Record<Lang, string> = {
 	'zh-tw': 'EmEditor 說明',
 };
 
+/** The heading of the print book's table of contents. */
+export const CONTENTS_LABEL: Record<Lang, string> = {
+	en: 'Contents',
+	ja: '目次',
+	ko: '목차',
+	'zh-cn': '目录',
+	'zh-tw': '目錄',
+};
+
 export const LANGUAGE_NAMES: Record<Lang, string> = {
 	en: 'English',
 	ja: '日本語',
