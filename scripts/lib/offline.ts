@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, posix, resolve } from 'node:path';
-import { parse } from 'node-html-parser';
+import { type HTMLElement, parse } from 'node-html-parser';
 import { isExternalHref } from '../../src/lib/help-url';
 import { outputFileForUrl, pageUrlForOutputFile } from './served-output';
 
@@ -70,10 +70,41 @@ export const relativeHref = (sourceWithinLang: string, targetWithinLang: string)
 	return relative;
 };
 
+/** A social metadata tag, which addresses the live site only. */
+const isWebOnlyMeta = (element: HTMLElement): boolean => {
+	const property = element.getAttribute('property') ?? '';
+	const name = element.getAttribute('name') ?? '';
+	return property.startsWith('og:') || name.startsWith('twitter:');
+};
+
+/** A canonical or hreflang link, which names an absolute URL on the live site. */
+const isWebOnlyLink = (element: HTMLElement): boolean => {
+	const rels = (element.getAttribute('rel') ?? '').toLowerCase().split(/\s+/);
+	if (rels.includes('canonical')) {
+		return true;
+	}
+	return rels.includes('alternate') && element.getAttribute('hreflang') !== undefined;
+};
+
+/** Remove the head tags that mean nothing outside the deployed site. */
+const removeWebOnlyHeadTags = (root: HTMLElement): void => {
+	for (const meta of root.querySelectorAll('meta')) {
+		if (isWebOnlyMeta(meta)) {
+			meta.remove();
+		}
+	}
+	for (const link of root.querySelectorAll('link')) {
+		if (isWebOnlyLink(link)) {
+			link.remove();
+		}
+	}
+};
+
 /**
  * Rewrite every URL in one built page to a relative path that resolves from
- * disk, remove the language dropdown, and make the client script load as a
- * classic script. Problems are appended to the caller's list.
+ * disk, remove the language dropdown and the head tags that point at the live
+ * site, and make the client script load as a classic script. Problems are
+ * appended to the caller's list.
  */
 export const rewriteHtml = (
 	html: string,
@@ -84,6 +115,7 @@ export const rewriteHtml = (
 	const source = normalize(sourceRel);
 	const root = parse(html);
 	root.querySelector('#languageDropdown')?.remove();
+	removeWebOnlyHeadTags(root);
 
 	for (const { selector, attribute } of URL_ATTRIBUTES) {
 		for (const element of root.querySelectorAll(selector)) {
