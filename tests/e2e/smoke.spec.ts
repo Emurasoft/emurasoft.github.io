@@ -1,6 +1,29 @@
+import type { Page } from '@playwright/test';
 import { HTML_LANG, LANGUAGE_NAMES, OG_LOCALE, TITLE_SUFFIX } from '../../src/i18n/ui';
 import { LANGS, type Lang } from '../../src/lib/langs';
 import { expect, test } from './helpers';
+
+interface BreadcrumbListJsonLd {
+	'@context': string;
+	'@type': string;
+	itemListElement: {
+		'@type': string;
+		position: number;
+		name: string;
+		item: string;
+	}[];
+}
+
+const readBreadcrumbJsonLd = async (page: Page): Promise<BreadcrumbListJsonLd | null> => {
+	const scripts = await page
+		.locator('head script[type="application/ld+json"]')
+		.evaluateAll((nodes) => nodes.map((node) => node.textContent));
+	expect(scripts.length).toBeLessThanOrEqual(1);
+	if (scripts.length === 0) {
+		return null;
+	}
+	return JSON.parse(scripts[0]) as BreadcrumbListJsonLd;
+};
 
 interface HomeCase {
 	lang: Lang;
@@ -62,6 +85,43 @@ test('a page without every translation lists only the languages that have it', a
 		.locator('link[rel="alternate"][hreflang]')
 		.evaluateAll((links) => links.map((link) => link.getAttribute('hreflang')));
 	expect(hreflangs).toEqual(['en', 'ja', HTML_LANG['zh-cn'], HTML_LANG['zh-tw'], 'x-default']);
+});
+
+test('a nested page declares its breadcrumb trail as structured data', async ({ page }) => {
+	await page.goto('/en/cmd/csv/align_center');
+	const schema = await readBreadcrumbJsonLd(page);
+	expect(schema).not.toBeNull();
+	if (schema === null) {
+		return;
+	}
+	expect(schema['@context']).toBe('https://schema.org');
+	expect(schema['@type']).toBe('BreadcrumbList');
+	const positions = schema.itemListElement.map((item) => item.position);
+	expect(positions).toEqual([1, 2, 3]);
+	expect(schema.itemListElement.at(-1)?.item).toBe('https://help.emeditor.com/en/cmd/csv/align_center');
+	for (const item of schema.itemListElement) {
+		expect(item.item.startsWith('https://help.emeditor.com/')).toBe(true);
+	}
+	const visibleLinks = page.locator('.breadcrumbs ol > li > a');
+	expect(schema.itemListElement).toHaveLength((await visibleLinks.count()) + 1);
+});
+
+test('breadcrumb structured data uses the page language', async ({ page }) => {
+	await page.goto('/ja/cmd/bookmarks/bookmark_toggle');
+	const schema = await readBreadcrumbJsonLd(page);
+	expect(schema).not.toBeNull();
+	if (schema === null) {
+		return;
+	}
+	const visibleNames = await page.locator('.breadcrumbs ol > li > a').allTextContents();
+	expect(schema.itemListElement.map((item) => item.name).slice(0, -1)).toEqual(visibleNames.map((name) => name.trim()));
+	const heading = await page.locator('.body h1').first().textContent();
+	expect(schema.itemListElement.at(-1)?.name).toBe(heading?.trim());
+});
+
+test('the home page declares no breadcrumb structured data', async ({ page }) => {
+	await page.goto('/en/');
+	expect(await page.locator('head script[type="application/ld+json"]').count()).toBe(0);
 });
 
 interface PageCase {
