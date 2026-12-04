@@ -55,6 +55,30 @@ export const buildPageTocTree = (items: readonly PageTocItem[]): PageTocNode[] =
 	return roots;
 };
 
+/**
+ * Drop entries with no text and give the surviving entries the levels they
+ * would have if the empty headings had never been in the outline. A dropped
+ * entry still opens one structural level, so each of its descendants moves up
+ * exactly one level per removed ancestor.
+ */
+export const removeEmptyTocEntries = (items: readonly PageTocItem[]): PageTocItem[] => {
+	const out: PageTocItem[] = [];
+	const open: { level: number; kept: boolean }[] = [];
+	for (const item of items) {
+		while (open.length > 0 && open[open.length - 1].level >= item.level) {
+			open.pop();
+		}
+		if (normalizeHeadingText(item.text) === '') {
+			open.push({ level: item.level, kept: false });
+			continue;
+		}
+		const level = open.filter((entry) => entry.kept).length + 1;
+		out.push({ level, text: item.text, href: item.href });
+		open.push({ level: item.level, kept: true });
+	}
+	return out;
+};
+
 const normalizeHeadingText = (text: string): string => {
 	return text.replaceAll(/\s+/g, ' ').trim();
 };
