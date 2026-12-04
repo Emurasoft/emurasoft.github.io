@@ -23,7 +23,6 @@
 		"check:parity": "bun run scripts/check-parity.ts dist/web",
 		"check:all": "bun run scripts/check-all.ts",
 		"check:budget": "bun run scripts/check-budget.ts",
-		"lastmod": "bun run scripts/build-lastmod.ts",
 		"redirects": "bun run scripts/build-redirects.ts",
 		"baseline": "bun run scripts/build-baseline.ts",
 		"baseline:verify": "bun run scripts/build-baseline.ts --verify"

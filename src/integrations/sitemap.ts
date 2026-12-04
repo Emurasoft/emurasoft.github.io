@@ -14,12 +14,12 @@ export const sitemapIntegration = (): AstroIntegration => {
 	return {
 		name: 'help-sitemap',
 		hooks: {
-			'astro:build:done': ({ dir, logger }) => {
+			'astro:build:done': async ({ dir, logger }) => {
 				const root = fileURLToPath(dir);
 				for (const lang of LANGS) {
 					const languageDir = join(root, lang);
 					mkdirSync(languageDir, { recursive: true });
-					const urls = sitemapUrls(lang);
+					const urls = await sitemapUrls(lang);
 					writeFileSync(join(languageDir, 'sitemap.xml'), renderSitemap(urls));
 					logger.info(`Wrote ${lang}/sitemap.xml with ${urls.length} URLs.`);
 				}

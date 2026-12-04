@@ -10,27 +10,40 @@ interface BaselineUrl {
 	existingAlternates: Record<string, string>;
 }
 
+const ISO_TIMESTAMP = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
+const RESERVED = ['search', 'genindex'];
+
 const baseline = (lang: Lang): BaselineUrl[] => {
 	const path = resolve(process.cwd(), `tests/fixtures/baseline/sitemaps/${lang}.json`);
 	return (JSON.parse(readFileSync(path, 'utf8')) as { urls: BaselineUrl[] }).urls;
 };
 
+const isReserved = (loc: string): boolean => {
+	return RESERVED.some((docname) => loc.endsWith(`/${docname}`));
+};
+
 describe('sitemapUrls', () => {
 	for (const lang of LANGS) {
-		test(`matches the ${lang} baseline URLs, lastmod values, and alternates`, () => {
+		test(`matches the ${lang} baseline URLs and alternates`, async () => {
 			const expected = baseline(lang);
-			const actual = sitemapUrls(lang);
+			const actual = await sitemapUrls(lang);
 			expect(actual.map((url) => url.loc)).toEqual(expected.map((url) => url.loc));
-			expect(actual.map((url) => url.lastmod)).toEqual(expected.map((url) => url.lastmod ?? null));
 			for (const [index, url] of actual.entries()) {
 				const alternates = Object.fromEntries(url.alternates.map((item) => [item.lang, item.href]));
 				expect(alternates).toEqual(expected[index].existingAlternates);
 			}
+			for (const url of actual) {
+				if (isReserved(url.loc)) {
+					expect(url.lastmod).toBeNull();
+					continue;
+				}
+				expect(url.lastmod).toMatch(ISO_TIMESTAMP);
+			}
 		});
 	}
 
-	test('includes search and genindex but excludes 404', () => {
-		const urls = sitemapUrls('en');
+	test('includes search and genindex but excludes 404', async () => {
+		const urls = await sitemapUrls('en');
 		const locs = urls.map((url) => url.loc);
 		expect(locs).toContain('https://help.emeditor.com/en/search');
 		expect(locs).toContain('https://help.emeditor.com/en/genindex');

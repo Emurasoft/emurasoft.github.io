@@ -80,4 +80,5 @@ These are recorded as Sphinx produced them, but later steps intentionally change
 - Root 404 `noindex` and the visible root fallback (the main plan's D8 adds both).
 - The five hreflang alternates emitted for every URL even when a translation is missing; `existingAlternates` is the derived, existence-filtered view and is not Sphinx output.
 - The redirect `.html` hop in `targetRaw` (the main plan's D8 normalizes it).
+- Last-updated dates: Sphinx recorded the Git author date at the freeze commit, while the Astro build derives it from the build checkout. Parity masks the date in footer text and does not compare sitemap `lastmod` values; every other footer character, URL, and alternate is still compared.
 - The homepage logo alt text: Sphinx repeated the image's file path, while the Astro content describes it as `EmEditor`, so parity compares that image by source only.
