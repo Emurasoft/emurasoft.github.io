@@ -35,8 +35,6 @@ const initHelp = (): void => {
 	document.documentElement.dataset.helpReady = 'true';
 };
 
-document.addEventListener('DOMContentLoaded', initHelp);
-
 /**
  * The page contents list used to be rendered with the page. Building it from
  * the headings already in the document keeps the same ranking rules in
@@ -375,3 +373,25 @@ const attachMouseClickGuard = (
 		true,
 	);
 };
+
+/**
+ * The production build loads this module after DOMContentLoaded, when
+ * Basecoat's own listener has already run without any components registered.
+ * Initializing here repeats the order Basecoat produces on its own: every
+ * component first, then the explicit sidebar init in `setupSidebarToggle`.
+ *
+ * Keep this block at the end of the module: the minifier turns the
+ * arrow-function definitions into ordered assignments, so a synchronous start
+ * placed before them would call an undefined value.
+ */
+const bootHelp = (): void => {
+	window.basecoat?.initAll();
+	window.basecoat?.start();
+	initHelp();
+};
+
+if (document.readyState === 'loading') {
+	document.addEventListener('DOMContentLoaded', initHelp);
+} else {
+	bootHelp();
+}

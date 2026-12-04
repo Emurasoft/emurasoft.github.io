@@ -1,6 +1,7 @@
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'astro/config';
 import { contentWatchIntegration } from './src/integrations/content-watch';
+import { deferredScriptsIntegration } from './src/integrations/deferred-scripts';
 import { minifyHtmlIntegration } from './src/integrations/minify-html';
 import { outputShapeIntegration } from './src/integrations/output-shape';
 import { pagefindIntegration } from './src/integrations/pagefind';
@@ -73,6 +74,9 @@ export default defineConfig({
 		outputShapeIntegration(),
 		sitemapIntegration(),
 		sidebarNavIntegration(),
+		// The loader must exist before the minifier sees the page, and the
+		// sidebar script must be written before the pages that reference it.
+		deferredScriptsIntegration(),
 		minifyHtmlIntegration(),
 		// The hook order is the array order, so Pagefind must stay last: it
 		// indexes the final page layout, not the pre-shape build output.

@@ -5,5 +5,7 @@ declare module 'basecoat-css/sidebar';
 interface Window {
 	basecoat?: {
 		init(component: string): void;
+		initAll(): void;
+		start(): void;
 	};
 }
