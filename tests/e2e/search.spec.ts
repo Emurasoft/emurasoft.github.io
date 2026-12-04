@@ -22,20 +22,26 @@ for (const lang of LANGS) {
 
 		await expect(page.locator('#search-results li').first()).toBeVisible({ timeout: 30_000 });
 		await expect(page.locator('#search-status')).toContainText(term);
-		await expect(page.locator('#search-results')).toHaveAttribute('data-search-languages', LANGS.join(','));
+		await expect(page.locator('#search-results')).toHaveAttribute('data-search-languages', lang);
+		const hrefs = await page
+			.locator('#search-results li a')
+			.evaluateAll((links) => links.map((link) => link.getAttribute('href') ?? ''));
+		for (const href of hrefs) {
+			expect(href.startsWith(`/${lang}/`)).toBe(true);
+		}
 	});
 }
 
-test('an English search can return and open a Japanese page', async ({ page }) => {
-	await page.goto(`/en/search?q=${encodeURIComponent('マクロ')}`);
+test('an English search opens a served English page', async ({ page }) => {
+	await page.goto(`/en/search?q=${encodeURIComponent('command')}`);
 	const first = page.locator('#search-results li a').first();
 	await expect(first).toBeVisible({ timeout: 30_000 });
 	// The status is written after every excerpt has loaded, so leaving the page
 	// from here does not abort an in-flight fragment request.
 	await expect(page.locator('#search-status')).toContainText('results', { timeout: 30_000 });
-	await expect(first).toHaveAttribute('href', /^\/ja\//);
+	await expect(first).toHaveAttribute('href', /^\/en\//);
 	await first.click();
-	await expect(page).toHaveURL(/\/ja\//);
+	await expect(page).toHaveURL(/\/en\//);
 	expect(page.url()).not.toContain('.html');
 	await expect(page.locator('.body h1')).toBeVisible();
 });

@@ -117,26 +117,14 @@ test('the English search page finds and opens pages from disk', async ({ page })
 	const first = page.locator('#search-results li a').first();
 	await expect(first).toBeVisible({ timeout: 30_000 });
 	await expect(first).toHaveAttribute('href', /\.html$/);
+	const href = await first.getAttribute('href');
+	expect(href?.startsWith('../')).toBe(false);
 	// The status is written after every excerpt has loaded, so leaving the page
 	// from here does not abort an in-flight fragment request.
 	await expect(page.locator('#search-status')).toContainText('results', { timeout: 30_000 });
 	await first.click();
-	// The top result can be in any language, so only require a content page.
+	// Results stay in the page language, so the link opens an English page.
 	await page.waitForURL((url) => !url.pathname.endsWith('/search.html'));
-	await expect(page.locator('.body h1')).toBeVisible();
-});
-
-test('an English search on disk can open a Japanese page', async ({ page }) => {
-	await page.goto(offlineUrl('en', 'search.html'));
-	const input = page.locator('#search-page-input');
-	await input.fill('マクロ');
-	await input.press('Enter');
-
-	const link = page.locator('#search-results li a[href^="../ja/"]').first();
-	await expect(link).toBeVisible({ timeout: 30_000 });
-	await expect(page.locator('#search-status')).toContainText('results', { timeout: 30_000 });
-	await link.click();
-	await expect(page).toHaveURL(/\/Help\/ja\//);
 	await expect(page.locator('.body h1')).toBeVisible();
 });
 
