@@ -56,7 +56,7 @@ export const getSiteDataSync = (lang: Lang): LanguageSite => {
 	return site;
 };
 
-export interface DocnameIndex {
+interface DocnameIndex {
 	list: readonly string[];
 	set: ReadonlySet<string>;
 }

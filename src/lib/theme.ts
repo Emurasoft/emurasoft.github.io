@@ -19,16 +19,6 @@ export const nextThemeMode = (mode: ThemeMode): ThemeMode => {
 	return MODES[(MODES.indexOf(mode) + 1) % MODES.length];
 };
 
-export const resolveThemeMode = (stored: string | null, prefersDark: boolean): ThemeMode => {
-	if (isThemeMode(stored)) {
-		return stored;
-	}
-	if (prefersDark) {
-		return 'dark';
-	}
-	return 'light';
-};
-
 /**
  * The pre-paint script that applies the saved or system mode before the first
  * frame. It is kept minified because it is repeated in every one of the

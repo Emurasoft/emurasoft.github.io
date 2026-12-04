@@ -1,4 +1,3 @@
-import { parseEntryId } from './content-index';
 import type { Lang } from './langs';
 import { HELP_ORIGIN } from './origin';
 
@@ -24,7 +23,7 @@ const encodeSegment = (segment: string): string => {
 	return out;
 };
 
-export const encodePath = (path: string): string => {
+const encodePath = (path: string): string => {
 	return path.split('/').map(encodeSegment).join('/');
 };
 
@@ -81,10 +80,6 @@ export const routeParam = (docname: string): string => {
 		return docname.slice(0, -'/index'.length);
 	}
 	return docname;
-};
-
-export const docnameFromEntryId = (id: string): string => {
-	return parseEntryId(id).docname;
 };
 
 /** Whether a docname collides with a route the site generates itself. */

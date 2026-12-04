@@ -14,7 +14,7 @@ import sharp from 'sharp';
 import type { RawPixels } from './media-key';
 
 /** The maximum number of palette entries, which is also libimagequant's limit. */
-export const QUANTIZE_COLOURS = 256;
+const QUANTIZE_COLOURS = 256;
 
 /** The largest share of pixels that may change without the source being large. */
 export const QUANTIZE_MAX_CHANGED_FRACTION = 0.05;
@@ -110,13 +110,6 @@ const changedPixels = (before: RawPixels, after: RawPixels): number => {
 	}
 	return changed / pixels;
 };
-
-/**
- * The share of pixels that differ between two images, counted by decoded
- * pixels so the container and the compression cannot matter.
- */
-export const changedPixelFraction = async (left: Buffer, right: Buffer): Promise<number> =>
-	changedPixels(await rawPixels(left), await rawPixels(right));
 
 /**
  * The candidate's pixels reduced to a palette. A palette PNG is sharp's only

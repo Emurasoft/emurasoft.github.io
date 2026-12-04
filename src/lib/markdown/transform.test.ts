@@ -183,10 +183,33 @@ describe('headings', () => {
 	});
 });
 
+describe('search headings', () => {
+	test('leaves a boilerplate heading out of the search index', () => {
+		expect(render('## Macros\n\nBody.\n')).toContain('<h2 id="macros" data-pagefind-ignore="">Macros</h2>');
+		expect(render('### \\[JavaScript\\]\n')).toContain('<h3 id="javascript" data-pagefind-ignore="">[JavaScript]</h3>');
+		expect(render('### \\[VBScript\\]\n')).toContain('<h3 id="vbscript" data-pagefind-ignore="">[VBScript]</h3>');
+	});
+
+	test('leaves the localized Macros heading out of the search index', () => {
+		for (const text of ['マクロ', '매크로', '宏', '巨集']) {
+			expect(render(`## ${text}\n`)).toContain('data-pagefind-ignore');
+		}
+	});
+
+	test('keeps an h1 that reads like a boilerplate label', () => {
+		expect(render('# Macros\n')).toContain('<h1 id="macros">Macros</h1>');
+		expect(render('# マクロ\n')).not.toContain('data-pagefind-ignore');
+	});
+
+	test('keeps a topical heading in the search index', () => {
+		expect(render('## Summary\n')).toContain('<h2 id="summary">Summary</h2>');
+	});
+});
+
 describe('toctrees', () => {
 	test('renders a visible toctree', () => {
 		const html = render('# Page\n\n```{toctree}\n:maxdepth: 1\nother\n```\n');
-		expect(html).toContain('<div class="toctree-wrapper compound">');
+		expect(html).toContain('<div class="toctree-wrapper compound" data-pagefind-ignore>');
 		expect(html).toContain(
 			'<li class="toctree-l1"><a class="reference internal" href="/en/guide/other">guide/other</a></li>',
 		);

@@ -2,6 +2,7 @@ import { hastToHtml, type HastNode } from 'satteri';
 import { assignHeadingIdsWithTargets, makeHeadingId, type PageHeading } from '../headings';
 import { resolveHelpLink } from '../links';
 import { buildChildren, nodeForEntry, type NavNode } from '../nav';
+import { isBoilerplateSearchHeading } from '../search-headings';
 import { parseToctreeBody } from '../toctree';
 import type { HelpTransformContext } from './context';
 import { classNames, escapeHtml } from './hast';
@@ -260,7 +261,9 @@ const renderToctree = (body: string, context: HelpTransformContext): string => {
 		nodeForEntry(context.page.lang, context.index, context.page.docname, entry),
 	);
 	const visiting = new Set<string>([context.page.docname]);
-	return `<div class="toctree-wrapper compound">\n${renderNodes(nodes, 1, parsed.maxDepth, context, visiting)}\n</div>`;
+	// The generated list repeats child page titles, so a section page would
+	// compete with the pages it links to; those pages stay indexed themselves.
+	return `<div class="toctree-wrapper compound" data-pagefind-ignore>\n${renderNodes(nodes, 1, parsed.maxDepth, context, visiting)}\n</div>`;
 };
 
 const renderNodes = (
@@ -313,8 +316,13 @@ const assignHeadingIds = (tree: HelpHastTree): PageHeading[] => {
 			continue;
 		}
 		const assignment = assignments[index];
-		record.node.properties = { ...record.node.properties, id: assignment.id };
-		headings.push({ level: headingLevel(record.node), text: record.text, id: assignment.id });
+		const level = headingLevel(record.node);
+		const properties: Record<string, unknown> = { ...record.node.properties, id: assignment.id };
+		if (isBoilerplateSearchHeading(record.text, level)) {
+			properties['data-pagefind-ignore'] = '';
+		}
+		record.node.properties = properties;
+		headings.push({ level, text: record.text, id: assignment.id });
 		const spanIds: string[] = [];
 		if (assignment.spanId !== null) {
 			spanIds.push(assignment.spanId);

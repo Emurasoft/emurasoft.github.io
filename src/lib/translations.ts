@@ -2,7 +2,7 @@ import { canonicalUrl } from './help-url';
 import { LANGS, type Lang } from './langs';
 import { hasDocname } from './site';
 
-export interface TranslationLink {
+interface TranslationLink {
 	lang: Lang;
 	href: string;
 }

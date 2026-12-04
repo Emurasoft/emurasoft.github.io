@@ -8,10 +8,10 @@ import { getSiteDataSync } from './site';
  * and `[text, href, 1]` for an external one. The third element keeps the flag
  * from taking a whole key, because the payload is repeated for every language.
  */
-export type SidebarNode = [text: string, href: string] | [text: string, href: string, external: 1];
+type SidebarNode = [text: string, href: string] | [text: string, href: string, external: 1];
 
 /** The expanded branch of every section, keyed by the served section URL. */
-export type SidebarSections = Record<string, SidebarNode[]>;
+type SidebarSections = Record<string, SidebarNode[]>;
 
 const NAV_GLOBAL = 'window.__HELP_NAV';
 

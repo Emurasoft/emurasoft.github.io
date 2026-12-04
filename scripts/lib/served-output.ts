@@ -6,7 +6,7 @@ import { toPosixPath } from './paths';
 const SITE_HOST = HELP_HOST;
 const SCHEME = /^[A-Za-z][A-Za-z0-9+.-]*:/;
 
-export type UrlResolution = { status: 'external' } | { status: 'missing' } | { status: 'found'; file: string };
+type UrlResolution = { status: 'external' } | { status: 'missing' } | { status: 'found'; file: string };
 
 /** The served URL for a built HTML file, used as the base for relative links. */
 export const pageUrlForOutputFile = (file: string): string => {

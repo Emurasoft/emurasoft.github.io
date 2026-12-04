@@ -76,7 +76,7 @@ export interface HeadingTargetItem {
 	target: string | null;
 }
 
-export interface HeadingTargetAssignment {
+interface HeadingTargetAssignment {
 	id: string;
 	/** A generated `idN` span emitted before the heading. */
 	spanId: string | null;

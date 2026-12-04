@@ -20,7 +20,7 @@ export interface ParsedToctrees {
 	hasLeadingBlock: boolean;
 }
 
-export interface ToctreeBody {
+interface ToctreeBody {
 	hidden: boolean;
 	maxDepth: number | null;
 	entries: ToctreeEntry[];

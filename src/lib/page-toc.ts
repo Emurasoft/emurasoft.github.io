@@ -1,6 +1,6 @@
 import type { PageHeading } from './headings';
 
-export interface PageTocItem {
+interface PageTocItem {
 	level: number;
 	text: string;
 	href: string;

@@ -13,12 +13,12 @@ import { buildChildren } from '../../src/lib/nav';
 import { getSiteDataSync, helpPageFilePath, type LanguageSite } from '../../src/lib/site';
 import { resolveToctreeTarget, type ToctreeEntry } from '../../src/lib/toctree';
 
-export interface PdfBookOptions {
+interface PdfBookOptions {
 	lang: Lang;
 	limit: number | null;
 }
 
-export interface PdfBookPage {
+interface PdfBookPage {
 	docname: string;
 	title: string;
 	depth: number;
@@ -26,7 +26,7 @@ export interface PdfBookPage {
 	anchor: string;
 }
 
-export interface BookStructure {
+interface BookStructure {
 	lang: Lang;
 	pages: PdfBookPage[];
 	chapters: PdfBookPage[];
@@ -40,7 +40,7 @@ const IMAGE_PREFIX = 'images/';
 const STATIC_PREFIX = '_static/';
 
 /** The section id for a 1-based position in the book. */
-export const pageAnchor = (position: number): string => {
+const pageAnchor = (position: number): string => {
 	return `page-${String(position).padStart(4, '0')}`;
 };
 
@@ -109,7 +109,7 @@ export const pageDepth = (parents: ReadonlyMap<string, string | null>, docname: 
  * such entries too, so the chapter order in the TOC matches the page order
  * and the printed chapter numbers.
  */
-export const buildBookOrder = (site: LanguageSite): string[] => {
+const buildBookOrder = (site: LanguageSite): string[] => {
 	const order: string[] = [];
 	const visited = new Set<string>();
 
@@ -199,7 +199,7 @@ export interface PageTarget {
 	ids: ReadonlySet<string>;
 }
 
-export interface RewrittenPage {
+interface RewrittenPage {
 	html: string;
 	ids: Set<string>;
 	images: string[];
@@ -355,14 +355,14 @@ const decodeFragment = (value: string): string => {
 	}
 };
 
-export interface RenderedBook {
+interface RenderedBook {
 	html: string;
 	images: string[];
 	staticFiles: string[];
 }
 
 /** Render every page, rewrite its links, and assemble the print document. */
-export const renderBookHtml = (structure: BookStructure): RenderedBook => {
+const renderBookHtml = (structure: BookStructure): RenderedBook => {
 	const pages: { page: PdfBookPage; rewritten: RewrittenPage }[] = [];
 	for (const page of structure.pages) {
 		pages.push({ page, rewritten: rewritePageHtml(renderPageBody(page, structure.lang), page, structure.lang) });
@@ -445,7 +445,7 @@ const renderPageBody = (page: PdfBookPage, lang: Lang): string => {
 	}
 };
 
-export interface WrittenBook {
+interface WrittenBook {
 	htmlPath: string;
 	imagesDirectory: string;
 	staticDirectory: string;
