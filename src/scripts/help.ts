@@ -48,7 +48,10 @@ const setupLocalSearchForm = (): void => {
 	form.addEventListener('submit', (event) => {
 		event.preventDefault();
 		const input = form.querySelector<HTMLInputElement>('input[name="q"]');
-		const value = input === null ? '' : input.value.trim();
+		let value = '';
+		if (input !== null) {
+			value = input.value.trim();
+		}
 		const target = new URL(form.action, location.href);
 		target.hash = `q=${encodeURIComponent(value)}`;
 		location.href = target.href;
@@ -82,17 +85,28 @@ const currentMode = (): ThemeMode => {
 };
 
 const applyThemeLabel = (toggle: HTMLElement, mode: ThemeMode): void => {
-	let label = toggle.dataset.labelLight ?? null;
-	if (mode === 'dark') {
-		label = toggle.dataset.labelDark ?? null;
-	} else if (mode === 'darkest') {
-		label = toggle.dataset.labelDarkest ?? null;
-	}
-	if (label === null) {
+	const labels: Record<ThemeMode, string | undefined> = {
+		light: toggle.dataset.labelLight,
+		dark: toggle.dataset.labelDark,
+		darkest: toggle.dataset.labelDarkest,
+	};
+	const label = labels[mode];
+	if (label === undefined) {
 		return;
 	}
 	toggle.setAttribute('title', label);
 	toggle.setAttribute('aria-label', label);
+};
+
+/** Show or hide one toggle button and update the expanded state on both. */
+const applyToggleButtons = (showButton: HTMLElement | null, hideButton: HTMLElement | null, open: boolean): void => {
+	if (showButton !== null) {
+		showButton.hidden = open;
+		showButton.setAttribute('aria-expanded', String(open));
+	}
+	if (hideButton !== null) {
+		hideButton.setAttribute('aria-expanded', String(open));
+	}
 };
 
 /**
@@ -112,14 +126,7 @@ const setupSidebarToggle = (): void => {
 	const showButton = document.getElementById('show_sidebar');
 	const hideButton = document.getElementById('toggle_sidebar');
 	const applyButtons = (): void => {
-		const open = root.getAttribute('aria-hidden') !== 'true';
-		if (showButton !== null) {
-			showButton.hidden = open;
-			showButton.setAttribute('aria-expanded', String(open));
-		}
-		if (hideButton !== null) {
-			hideButton.setAttribute('aria-expanded', String(open));
-		}
+		applyToggleButtons(showButton, hideButton, root.getAttribute('aria-hidden') !== 'true');
 	};
 	hideButton?.addEventListener('click', () => {
 		root.close?.();
@@ -152,13 +159,7 @@ const setupPanelToggle = (panelId: string, showId: string, hideId: string, side:
 	const content = document.querySelector<HTMLElement>('.document');
 	const animator = createPanelAnimator(panel, content, side, open);
 	const applyButtons = (): void => {
-		if (showButton !== null) {
-			showButton.hidden = open;
-			showButton.setAttribute('aria-expanded', String(open));
-		}
-		if (hideButton !== null) {
-			hideButton.setAttribute('aria-expanded', String(open));
-		}
+		applyToggleButtons(showButton, hideButton, open);
 	};
 	hideButton?.addEventListener('click', () => {
 		open = false;

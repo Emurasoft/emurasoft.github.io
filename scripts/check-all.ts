@@ -1,3 +1,5 @@
+import { describeError } from '../src/lib/errors';
+
 interface Check {
 	script: string;
 	args: string[];
@@ -38,8 +40,7 @@ const runCheck = async (check: Check): Promise<CheckResult> => {
 		]);
 		return { script: check.script, stdout, stderr, ok: exitCode === 0 };
 	} catch (error) {
-		const message = error instanceof Error ? error.message : String(error);
-		const stderr = `check-all: ${check.script} could not start: ${message}\n`;
+		const stderr = `check-all: ${check.script} could not start: ${describeError(error)}\n`;
 		return { script: check.script, stdout: '', stderr, ok: false };
 	}
 };
@@ -48,7 +49,11 @@ const write = (text: string, stream: { write(chunk: string): unknown }): void =>
 	if (text.length === 0) {
 		return;
 	}
-	stream.write(text.endsWith('\n') ? text : `${text}\n`);
+	if (text.endsWith('\n')) {
+		stream.write(text);
+	} else {
+		stream.write(`${text}\n`);
+	}
 };
 
 const printResult = (result: CheckResult, grouped: boolean): void => {

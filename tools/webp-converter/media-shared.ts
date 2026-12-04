@@ -7,14 +7,9 @@
  */
 import { readdirSync } from 'node:fs';
 import { isAbsolute, join, relative, sep } from 'node:path';
+import { describeError } from '../../src/lib/errors';
 
-/** Returns the message of an error, or the string form of anything else. */
-export const describeError = (error: unknown): string => {
-	if (error instanceof Error) {
-		return error.message;
-	}
-	return String(error);
-};
+export { describeError };
 
 /** Orders strings by code unit, the order every directory scan uses. */
 export const compareText = (left: string, right: string): number => {

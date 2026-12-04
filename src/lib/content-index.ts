@@ -1,3 +1,4 @@
+import { consumeFrontmatter } from './frontmatter';
 import type { Lang } from './langs';
 import { isLang } from './langs';
 
@@ -96,19 +97,6 @@ const findFirstHeading = (markdown: string): string | null => {
 	return null;
 };
 
-const consumeFrontmatter = (lines: readonly string[]): number => {
-	if (lines[0].replace(/^﻿/, '').trim() !== '---') {
-		return 0;
-	}
-	for (let index = 1; index < lines.length; index++) {
-		const line = lines[index].trim();
-		if (line === '---' || line === '...') {
-			return index + 1;
-		}
-	}
-	return 0;
-};
-
 const normalizeHeading = (text: string): string => {
 	return unescapeMarkdown(decodeEntities(text))
 		.replaceAll(NON_BREAKING_SPACE, ' ')
@@ -130,9 +118,12 @@ const decodeEntities = (text: string): string => {
 };
 
 const unescapeMarkdown = (text: string): string => {
-	return text.replaceAll(/\\(.)/g, (match: string, character: string) =>
-		isAsciiPunctuation(character) ? character : match,
-	);
+	return text.replaceAll(/\\(.)/g, (match: string, character: string) => {
+		if (isAsciiPunctuation(character)) {
+			return character;
+		}
+		return match;
+	});
 };
 
 const isAsciiPunctuation = (character: string): boolean => {

@@ -250,10 +250,7 @@ const internalNode = (
 	if (item === undefined) {
 		throw new Error(`Missing toctree target "${entry.target}" in ${lang}/${fromDocname}.md`);
 	}
-	let text = entry.text;
-	if (text === null) {
-		text = item.title;
-	}
+	const text = entry.text ?? item.title;
 	return { text, href: servedHref(lang, docname), external: false, docname };
 };
 

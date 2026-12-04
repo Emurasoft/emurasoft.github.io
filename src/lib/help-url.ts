@@ -1,13 +1,13 @@
 import { parseEntryId } from './content-index';
 import type { Lang } from './langs';
+import { HELP_ORIGIN } from './origin';
 
-export const HELP_ORIGIN = 'https://help.emeditor.com';
+export { HELP_ORIGIN } from './origin';
 
 export const RESERVED_ROUTES = ['search', 'genindex'] as const;
 
 const SAFE = /[A-Za-z0-9_.~-]/;
 const SCHEME = /^[A-Za-z][A-Za-z0-9+.-]*:/;
-const EXTERNAL_SCHEMES = ['mailto:', 'javascript:', 'data:'];
 
 /** Percent-encode one path segment the way Python's quote() does. */
 const encodeSegment = (segment: string): string => {
@@ -54,9 +54,6 @@ export const isExternalHref = (href: string): boolean => {
 	if (href.startsWith('//')) {
 		return true;
 	}
-	if (EXTERNAL_SCHEMES.some((scheme) => href.startsWith(scheme))) {
-		return true;
-	}
 	return SCHEME.test(href);
 };
 
@@ -90,9 +87,14 @@ export const docnameFromEntryId = (id: string): string => {
 	return parseEntryId(id).docname;
 };
 
+/** Whether a docname collides with a route the site generates itself. */
+export const isReservedRoute = (docname: string): boolean => {
+	return RESERVED_ROUTES.some((route) => route === docname);
+};
+
 /** Fail when a docname would collide with a route the site generates itself. */
 export const assertRoutable = (lang: Lang, docname: string): void => {
-	if (RESERVED_ROUTES.some((route) => route === docname)) {
+	if (isReservedRoute(docname)) {
 		throw new Error(`Reserved Help route: ${lang}/${docname}`);
 	}
 };

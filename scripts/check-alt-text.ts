@@ -1,19 +1,12 @@
-import { Glob } from 'bun';
-import { join, resolve } from 'node:path';
 import { LANGS } from '../src/lib/langs';
 import { scanEmptyAltImages } from '../src/lib/markdown/alt-text';
-
-const CONTENT = resolve(import.meta.dir, '../src/content/help');
+import { getDocnames, helpPageFilePath } from '../src/lib/site';
 
 interface Problem {
 	file: string;
 	line: number;
 	src: string;
 }
-
-const normalize = (path: string): string => {
-	return path.split('\\').join('/');
-};
 
 const plural = (count: number, singular: string): string => {
 	if (count === 1) {
@@ -26,9 +19,9 @@ const plural = (count: number, singular: string): string => {
 export const findProblems = async (): Promise<Problem[]> => {
 	const problems: Problem[] = [];
 	for (const lang of LANGS) {
-		for await (const relative of new Glob('**/*.md').scan({ cwd: join(CONTENT, lang) })) {
-			const file = `${lang}/${normalize(relative)}`;
-			const text = await Bun.file(join(CONTENT, lang, relative)).text();
+		for (const docname of getDocnames(lang).list) {
+			const file = `${lang}/${docname}.md`;
+			const text = await Bun.file(helpPageFilePath(lang, docname)).text();
 			for (const image of scanEmptyAltImages(text)) {
 				if (!image.decorative) {
 					problems.push({ file, line: image.line, src: image.src });

@@ -101,7 +101,10 @@ export const helpIncludesPlugin = defineMdastPlugin({
 		}
 		const page = helpPageInfo(ctx.fileURL);
 		const pagePath = fileURLToPath(ctx.fileURL);
-		const sourcePath = page === null ? pagePath : page.sourcePath;
+		let sourcePath = pagePath;
+		if (page !== null) {
+			sourcePath = page.sourcePath;
+		}
 		const pageDirectory = dirname(pagePath);
 		const replacements: { node: Code; text: string }[] = [];
 		let currentDepth = 0;

@@ -112,13 +112,11 @@ const cancelDebounce = (): void => {
 };
 
 const initialQuery = (): string => {
-	const fromSearch = new URLSearchParams(location.search).get('q');
-	if (fromSearch !== null && fromSearch.trim() !== '') {
-		return fromSearch;
-	}
-	const fromHash = new URLSearchParams(location.hash.slice(1)).get('q');
-	if (fromHash !== null && fromHash.trim() !== '') {
-		return fromHash;
+	for (const source of [location.search, location.hash.slice(1)]) {
+		const value = new URLSearchParams(source).get('q');
+		if (value !== null && value.trim() !== '') {
+			return value;
+		}
 	}
 	return '';
 };
@@ -225,8 +223,12 @@ const createInstance = (runtime: Runtime, lang: Lang): Instance => {
 	try {
 		// The runtime reads `<html lang>` synchronously here; no await may run
 		// between setting and restoring it.
+		let basePath = `/${lang}/pagefind/`;
+		if (isLocal()) {
+			basePath = `${LOCAL_ORIGIN}${lang}/`;
+		}
 		return runtime.createInstance({
-			basePath: isLocal() ? `${LOCAL_ORIGIN}${lang}/` : `/${lang}/pagefind/`,
+			basePath,
 			baseUrl: '/',
 			noWorker: true,
 		});
@@ -261,8 +263,12 @@ const installFetchShim = (): void => {
 		}
 		const path = target.pathname.replace(/^\//, '');
 		const slash = path.indexOf('/');
-		const lang = slash === -1 ? path : path.slice(0, slash);
-		const file = slash === -1 ? '' : path.slice(slash + 1);
+		let lang = path;
+		let file = '';
+		if (slash !== -1) {
+			lang = path.slice(0, slash);
+			file = path.slice(slash + 1);
+		}
 		const encoded = window.__PAGEFIND_LOCAL_FILES?.[lang]?.[file];
 		if (encoded === undefined) {
 			return new Response(null, { status: 404 });
@@ -292,17 +298,11 @@ const renderResults = async (results: Result[], query: string, total: number, re
 	if (state === null) {
 		return;
 	}
-	state.list.replaceChildren();
-	for (const result of results) {
-		const data = await result.data();
-		if (requestId !== currentRequest) {
-			return;
-		}
-		state.list.appendChild(renderItem(state.lang, data));
-	}
+	const data = await Promise.all(results.map((result) => result.data()));
 	if (requestId !== currentRequest) {
 		return;
 	}
+	state.list.replaceChildren(...data.map((item) => renderItem(state.lang, item)));
 	state.status.textContent = statusText(state.lang, query, total);
 };
 

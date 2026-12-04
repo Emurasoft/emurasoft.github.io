@@ -1,7 +1,8 @@
 import { defineMdastPlugin } from 'satteri';
 import { isExternalHref } from '../help-url';
 import type { Lang } from '../langs';
-import { helpPageInfo, imageFileExists, loadAllowlist } from './context';
+import { loadAllowlist } from '../link-allowlist';
+import { helpPageInfo, imageFileExists } from './context';
 
 /**
  * Resolve a relative path to the served `_images` URL when the file exists in
@@ -101,8 +102,7 @@ const splitSuffix = (src: string): { path: string; suffix: string } => {
 };
 
 const basenameOf = (path: string): string => {
-	const slash = path.lastIndexOf('/');
-	const raw = slash >= 0 ? path.slice(slash + 1) : path;
+	const raw = path.slice(path.lastIndexOf('/') + 1);
 	try {
 		return decodeURIComponent(raw);
 	} catch {

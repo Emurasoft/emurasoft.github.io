@@ -6,6 +6,8 @@ import {
 	toLegacyRedirect,
 	type LegacyRedirect,
 } from '../src/lib/legacy-redirects';
+import { describeError } from '../src/lib/errors';
+import { entryOutputFile } from '../src/lib/help-url';
 import { isLang, LANGS, type Lang } from '../src/lib/langs';
 import { getDocnames } from '../src/lib/site';
 
@@ -71,7 +73,7 @@ const readRedirects = (): LegacyRedirect[] => {
 			try {
 				redirects.push(toLegacyRedirect(lang, sourceFile, html));
 			} catch (error) {
-				throw new Error(`${sourceFile}: ${errorMessage(error)}`, { cause: error });
+				throw new Error(`${sourceFile}: ${describeError(error)}`, { cause: error });
 			}
 		}
 	}
@@ -120,7 +122,7 @@ const readRealOutputs = (): Set<string> => {
 	const outputs = new Set<string>();
 	for (const lang of LANGS) {
 		for (const docname of getDocnames(lang).list) {
-			outputs.add(`${lang}/${docname}.html`);
+			outputs.add(entryOutputFile(lang, docname));
 		}
 	}
 	return outputs;
@@ -132,13 +134,6 @@ const countByLang = (redirects: readonly LegacyRedirect[]): Map<Lang, number> =>
 		counts.set(redirect.lang, (counts.get(redirect.lang) ?? 0) + 1);
 	}
 	return counts;
-};
-
-const errorMessage = (error: unknown): string => {
-	if (error instanceof Error) {
-		return error.message;
-	}
-	return String(error);
 };
 
 main();

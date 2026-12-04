@@ -67,23 +67,7 @@ export const makeHeadingId = (text: string): string => {
  * `id1`, `id2`, … for empty or duplicate slugs.
  */
 export const assignHeadingIds = (texts: readonly string[]): string[] => {
-	const used = new Set<string>();
-	const ids: string[] = [];
-	let counter = 0;
-	for (const text of texts) {
-		let id = makeHeadingId(text);
-		if (id === '' || used.has(id)) {
-			let candidate: string;
-			do {
-				counter += 1;
-				candidate = `id${counter}`;
-			} while (used.has(candidate));
-			id = candidate;
-		}
-		used.add(id);
-		ids.push(id);
-	}
-	return ids;
+	return assignHeadingIdsWithTargets(texts.map((text) => ({ text, target: null }))).map((assignment) => assignment.id);
 };
 
 export interface HeadingTargetItem {
@@ -122,7 +106,10 @@ export const assignHeadingIdsWithTargets = (items: readonly HeadingTargetItem[])
 	};
 	for (const item of items) {
 		const auto = makeHeadingId(item.text);
-		const target = item.target === null ? '' : makeHeadingId(item.target);
+		let target = '';
+		if (item.target !== null) {
+			target = makeHeadingId(item.target);
+		}
 		// An equal target names the section; so does any target when the heading
 		// text itself yields no identifier. Docutils then keeps the generated
 		// idN as an extra span.

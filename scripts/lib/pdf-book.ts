@@ -4,8 +4,10 @@ import { parse } from 'node-html-parser';
 import { readVersion } from '../../src/i18n/substitutions';
 import { CONTENTS_LABEL, HTML_LANG, TITLE_SUFFIX } from '../../src/i18n/ui';
 import type { ContentIndexItem } from '../../src/lib/content-index';
+import { describeError } from '../../src/lib/errors';
 import { HELP_ORIGIN, servedHref } from '../../src/lib/help-url';
 import type { Lang } from '../../src/lib/langs';
+import { escapeHtml } from '../../src/lib/markdown/hast';
 import { renderHelpPageFile } from '../../src/lib/markdown/render';
 import { buildChildren } from '../../src/lib/nav';
 import { getSiteDataSync, helpPageFilePath, type LanguageSite } from '../../src/lib/site';
@@ -157,7 +159,10 @@ export const buildBookStructure = (options: PdfBookOptions): BookStructure => {
 		),
 	);
 	const ordered = buildBookOrder(site).filter((docname) => !EXCLUDED_DOCNAMES.has(docname));
-	const selected = options.limit === null ? ordered : ordered.slice(0, options.limit);
+	let selected = ordered;
+	if (options.limit !== null) {
+		selected = ordered.slice(0, options.limit);
+	}
 	const bookPages = selected.map((docname, position) => {
 		const chapter = chapterDocnames.has(docname);
 		return {
@@ -311,10 +316,17 @@ const resolveBookLink = (href: string, targets: ReadonlyMap<string, PageTarget>,
 		return null;
 	}
 	const hash = href.indexOf('#');
-	const fragment = hash >= 0 ? href.slice(hash + 1) : null;
-	const withoutHash = hash >= 0 ? href.slice(0, hash) : href;
+	let fragment: string | null = null;
+	let withoutHash = href;
+	if (hash >= 0) {
+		fragment = href.slice(hash + 1);
+		withoutHash = href.slice(0, hash);
+	}
 	const query = withoutHash.indexOf('?');
-	const path = query >= 0 ? withoutHash.slice(0, query) : withoutHash;
+	let path = withoutHash;
+	if (query >= 0) {
+		path = withoutHash.slice(0, query);
+	}
 	if (path === home) {
 		return '#toc';
 	}
@@ -429,8 +441,7 @@ const renderPageBody = (page: PdfBookPage, lang: Lang): string => {
 	try {
 		return renderHelpPageFile(helpPageFilePath(lang, page.docname)).html;
 	} catch (error) {
-		const message = error instanceof Error ? error.message : String(error);
-		throw new Error(`Failed to render ${page.docname}.md for the PDF: ${message}`, { cause: error });
+		throw new Error(`Failed to render ${page.docname}.md for the PDF: ${describeError(error)}`, { cause: error });
 	}
 };
 
@@ -471,8 +482,4 @@ export const writeBookHtml = (structure: BookStructure, outputDirectory: string)
 	const htmlPath = join(outputDirectory, 'book.html');
 	writeFileSync(htmlPath, book.html, 'utf8');
 	return { htmlPath, imagesDirectory, staticDirectory };
-};
-
-const escapeHtml = (value: string): string => {
-	return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 };

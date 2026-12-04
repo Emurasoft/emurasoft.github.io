@@ -1,7 +1,7 @@
-import { posix } from 'node:path';
 import type { ContentIndexItem } from './content-index';
 import { isExternalHref, servedHref } from './help-url';
 import type { Lang } from './langs';
+import { resolveToctreeTarget } from './toctree';
 
 interface SplitHref {
 	path: string;
@@ -21,15 +21,7 @@ export const resolveHelpLink = (
 		return href;
 	}
 	const parts = splitHref(trimmed);
-	let target = parts.path;
-	if (target.endsWith('.md')) {
-		target = target.slice(0, -'.md'.length);
-	}
-	const directory = target === '' || target === '.' || target === './' || target.endsWith('/');
-	let docname = posix.normalize(posix.join(posix.dirname(fromDocname), target));
-	if (directory) {
-		docname = sectionIndex(docname);
-	}
+	let docname = resolveToctreeTarget(fromDocname, parts.path);
 	if (!index.has(docname)) {
 		const section = `${docname}/index`;
 		if (index.has(section)) {
@@ -41,14 +33,6 @@ export const resolveHelpLink = (
 		}
 	}
 	return `${servedHref(lang, docname)}${parts.query}${parts.fragment}`;
-};
-
-const sectionIndex = (docname: string): string => {
-	const trimmed = docname.replace(/\/+$/, '');
-	if (trimmed === '' || trimmed === '.') {
-		return 'index';
-	}
-	return `${trimmed}/index`;
 };
 
 const splitHref = (href: string): SplitHref => {

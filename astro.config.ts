@@ -6,11 +6,12 @@ import { pagefindIntegration } from './src/integrations/pagefind';
 import { sidebarNavIntegration } from './src/integrations/sidebar-nav';
 import { sitemapIntegration } from './src/integrations/sitemap';
 import { tomlPlugin } from './src/integrations/toml';
+import { HELP_ORIGIN } from './src/lib/origin';
 
 // https://astro.build/config
 export default defineConfig({
 	// Canonical URLs and the sitemap (added in later steps) use this origin.
-	site: 'https://help.emeditor.com',
+	site: HELP_ORIGIN,
 	// The current site serves section pages at `/cmd/` and leaf pages without a
 	// trailing slash. `ignore` leaves both shapes alone; `always` would add a
 	// slash to every leaf URL and enlarge the redirect surface.

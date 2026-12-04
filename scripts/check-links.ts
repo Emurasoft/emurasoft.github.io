@@ -2,12 +2,13 @@ import { Glob } from 'bun';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
-import allowlistData from '../src/data/link-allowlist.json';
+import { isMetaRefreshPage } from '../src/lib/legacy-redirects';
+import { loadAllowlist } from '../src/lib/link-allowlist';
 import { outputFileForUrl, pageUrlForOutputFile } from './lib/served-output';
+import { toPosixPath } from './lib/paths';
 
 const DEFAULT_ROOT = 'dist/web';
 const MAX_REPORTED = 100;
-const META_REFRESH = /<meta[^>]*http-equiv=["']?refresh["']?[^>]*>/i;
 
 interface Problem {
 	file: string;
@@ -20,26 +21,15 @@ interface ScanResult {
 	problems: Problem[];
 }
 
-const normalize = (path: string): string => {
-	return path.split('\\').join('/');
-};
-
-const loadAllowlist = (): ReadonlySet<string> => {
-	if (!Array.isArray(allowlistData) || !allowlistData.every((item) => typeof item === 'string')) {
-		throw new Error('Invalid link allowlist');
-	}
-	return new Set(allowlistData);
-};
-
 const scan = async (rootDir: string): Promise<ScanResult> => {
 	const allowlist = loadAllowlist();
 	const problems: Problem[] = [];
 	let htmlFiles = 0;
 	let links = 0;
 	for await (const relative of new Glob('**/*.html').scan({ cwd: rootDir })) {
-		const file = normalize(relative);
+		const file = toPosixPath(relative);
 		const text = await Bun.file(join(rootDir, relative)).text();
-		if (META_REFRESH.test(text)) {
+		if (isMetaRefreshPage(text)) {
 			continue;
 		}
 		htmlFiles++;

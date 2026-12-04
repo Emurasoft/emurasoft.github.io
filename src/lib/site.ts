@@ -44,10 +44,6 @@ export const clearSiteCache = (): void => {
 	cache.docnames.clear();
 };
 
-export const getSiteData = (lang: Lang): Promise<LanguageSite> => {
-	return Promise.resolve(getSiteDataSync(lang));
-};
-
 /** Synchronous access for Markdown plugins, which cannot await site loading. */
 export const getSiteDataSync = (lang: Lang): LanguageSite => {
 	const cache = caches().sites;

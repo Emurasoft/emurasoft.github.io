@@ -5,6 +5,8 @@ import githubDark from '@shikijs/themes/github-dark';
 import githubLight from '@shikijs/themes/github-light';
 import { createHighlighterCoreSync } from 'shiki/core';
 import { createJavaScriptRegexEngine } from 'shiki/engine/javascript';
+import { describeError } from '../errors';
+import { classNames } from './hast';
 import type { HelpHastNode, HelpHastTree } from './transform';
 
 const PLAIN_LANGUAGES = new Set(['text', 'plaintext', 'txt', 'plain']);
@@ -66,7 +68,7 @@ const highlightPre = (pre: HelpHastNode, sourcePath: string): HelpHastNode | nul
 		}
 		return highlighted;
 	} catch (error) {
-		throw new Error(`Failed to highlight "${language}" code block in ${sourcePath}: ${errorMessage(error)}`, {
+		throw new Error(`Failed to highlight "${language}" code block in ${sourcePath}: ${describeError(error)}`, {
 			cause: error,
 		});
 	}
@@ -109,16 +111,6 @@ interface CodeNode extends HelpHastNode {
 	data?: Record<string, unknown>;
 }
 
-const classNames = (value: unknown): string[] => {
-	if (Array.isArray(value)) {
-		return value.filter((item): item is string => typeof item === 'string');
-	}
-	if (typeof value === 'string') {
-		return value.split(/\s+/);
-	}
-	return [];
-};
-
 const textContent = (node: HelpHastNode): string => {
 	if (node.type === 'text') {
 		return node.value ?? '';
@@ -136,11 +128,4 @@ const stripFinalNewline = (value: string): string => {
 		return value;
 	}
 	return value.slice(0, -1);
-};
-
-const errorMessage = (error: unknown): string => {
-	if (error instanceof Error) {
-		return error.message;
-	}
-	return String(error);
 };

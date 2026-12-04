@@ -1,15 +1,16 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { HELP_ORIGIN } from '../../src/lib/help-url';
+import { HELP_HOST, HELP_ORIGIN } from '../../src/lib/origin';
+import { toPosixPath } from './paths';
 
-const SITE_HOST = new URL(HELP_ORIGIN).hostname;
+const SITE_HOST = HELP_HOST;
 const SCHEME = /^[A-Za-z][A-Za-z0-9+.-]*:/;
 
 export type UrlResolution = { status: 'external' } | { status: 'missing' } | { status: 'found'; file: string };
 
 /** The served URL for a built HTML file, used as the base for relative links. */
 export const pageUrlForOutputFile = (file: string): string => {
-	const normalized = file.split('\\').join('/');
+	const normalized = toPosixPath(file);
 	let pathname: string;
 	if (normalized === 'index.html') {
 		pathname = '/';

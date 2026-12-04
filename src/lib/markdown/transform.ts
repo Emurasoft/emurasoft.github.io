@@ -4,6 +4,7 @@ import { resolveHelpLink } from '../links';
 import { buildChildren, nodeForEntry, type NavNode } from '../nav';
 import { parseToctreeBody } from '../toctree';
 import type { HelpTransformContext } from './context';
+import { classNames, escapeHtml } from './hast';
 import { highlightCodeBlocks } from './highlight';
 import { rewriteImageUrl, imageAssetUrl, servedImageBasename } from './images';
 
@@ -212,27 +213,26 @@ const addMissingImageAttributes = (html: string, context: HelpTransformContext):
 };
 
 const renderDirectives = (parent: HelpHastNode, context: HelpTransformContext): void => {
-	const out: HelpHastNode[] = [];
-	for (const child of parent.children ?? []) {
+	const children = parent.children ?? [];
+	for (let index = 0; index < children.length; index++) {
+		const child = children[index];
 		if (child.type === 'element' && child.tagName === 'pre') {
 			const name = directiveName(child);
+			if (name === 'toctree') {
+				children[index] = { type: 'raw', value: renderToctree(nodeText(child), context) };
+				continue;
+			}
+			if (name === 'include') {
+				throw new Error(`Unsupported nested {include} directive in ${context.page.sourcePath}`);
+			}
 			if (name !== null) {
-				if (name === 'toctree') {
-					out.push({ type: 'raw', value: renderToctree(nodeText(child), context) });
-					continue;
-				}
-				if (name === 'include') {
-					throw new Error(`Unsupported nested {include} directive in ${context.page.sourcePath}`);
-				}
 				throw new Error(`Unsupported directive "{${name}}" in ${context.page.sourcePath}`);
 			}
 		}
 		if (child.type === 'element') {
 			renderDirectives(child, context);
 		}
-		out.push(child);
 	}
-	parent.children = out;
 };
 
 const directiveName = (pre: HelpHastNode): string | null => {
@@ -249,16 +249,6 @@ const directiveName = (pre: HelpHastNode): string | null => {
 		}
 	}
 	return null;
-};
-
-const classNames = (value: unknown): string[] => {
-	if (Array.isArray(value)) {
-		return value.filter((item): item is string => typeof item === 'string');
-	}
-	if (typeof value === 'string') {
-		return value.split(/\s+/);
-	}
-	return [];
 };
 
 const renderToctree = (body: string, context: HelpTransformContext): string => {
@@ -282,7 +272,10 @@ const renderNodes = (
 ): string => {
 	const lines = ['<ul>'];
 	for (const node of nodes) {
-		const reference = node.external ? 'external' : 'internal';
+		let reference = 'internal';
+		if (node.external) {
+			reference = 'external';
+		}
 		let line = `<li class="toctree-l${depth}"><a class="reference ${reference}" href="${escapeHtml(node.href)}">${escapeHtml(node.text)}</a>`;
 		if (!node.external && node.docname !== null && allowsChildren(depth, maxDepth) && !visiting.has(node.docname)) {
 			visiting.add(node.docname);
@@ -462,11 +455,10 @@ const nodeText = (node: HelpHastNode): string => {
 	}
 	if (node.tagName === 'img') {
 		const alt = node.properties?.alt;
-		return typeof alt === 'string' ? alt : '';
+		if (typeof alt === 'string') {
+			return alt;
+		}
+		return '';
 	}
 	return (node.children ?? []).map(nodeText).join('');
-};
-
-const escapeHtml = (value: string): string => {
-	return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 };

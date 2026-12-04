@@ -3,6 +3,7 @@ import { existsSync, rmSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { clearSiteCache } from '../src/lib/site';
 import { buildBookStructure, writeBookHtml } from './lib/pdf-book';
+import { toPosixPath } from './lib/paths';
 
 const ROOT = resolve(import.meta.dir, '..');
 const STYLESHEET_PATH = 'pdf/print.css';
@@ -121,7 +122,7 @@ const renderWithDocker = (lang: PdfLang): void => {
 			fail(`Docker image build failed with exit code ${status}.`);
 		}
 	}
-	const source = ROOT.split('\\').join('/');
+	const source = toPosixPath(ROOT);
 	const mount = `type=bind,source=${source},target=/work`;
 	const status = run('docker', [
 		'run',
@@ -165,7 +166,11 @@ const main = (): void => {
 	let renderer: 'native' | 'docker' | null = null;
 	if (!options.htmlOnly) {
 		renderer = selectRenderer(options.docker);
-		console.log(`pdf: rendering with ${renderer === 'native' ? 'WeasyPrint' : 'Docker'}`);
+		let rendererName = 'Docker';
+		if (renderer === 'native') {
+			rendererName = 'WeasyPrint';
+		}
+		console.log(`pdf: rendering with ${rendererName}`);
 	}
 	for (const lang of options.langs) {
 		const structure = buildBookStructure({ lang, limit: options.limit });
