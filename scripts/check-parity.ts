@@ -68,6 +68,22 @@ function extractionProblem(problems: ParityProblem[], file: string, error: unkno
 	problems.push({ where: file, field: 'extract', expected: 'a parsable page', actual: message });
 }
 
+/**
+ * The Sphinx capture gave the homepage logo, which had no alt text, its file
+ * path as the alt. The content now describes the image, so parity compares
+ * that one image by source and still compares every other alt text.
+ */
+const PLACEHOLDER_ALT_SOURCE = /\/_static\/logo-minified-margins\.svg$/;
+
+function normalizeImages(images: PageFact['images']): PageFact['images'] {
+	return images.map((image) => {
+		if (PLACEHOLDER_ALT_SOURCE.test(image.src)) {
+			return { src: image.src, alt: '' };
+		}
+		return image;
+	});
+}
+
 async function checkPages(rootDir: string, lang: Lang, pages: readonly PageFact[]): Promise<ParityProblem[]> {
 	const problems: ParityProblem[] = [];
 	for (const expected of pages) {
@@ -86,6 +102,16 @@ async function checkPages(rootDir: string, lang: Lang, pages: readonly PageFact[
 						field,
 						resolveHeadingIds(expected.headings, actual.headings, expected.pageToc),
 						actual.headings,
+					);
+					continue;
+				}
+				if (field === 'images') {
+					compareField(
+						problems,
+						expected.outputFile,
+						field,
+						normalizeImages(expected.images),
+						normalizeImages(actual.images),
 					);
 					continue;
 				}
