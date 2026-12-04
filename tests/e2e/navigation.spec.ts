@@ -178,6 +178,24 @@ test('resizing the window does not change the sidebar state', async ({ page }) =
 	await expect(sidebar).toHaveCSS('position', 'fixed');
 });
 
+test('widening after opening on mobile keeps the desktop content clear of the sidebar', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/');
+	const sidebar = page.locator('#sidebar');
+	const content = page.locator('.document');
+
+	await page.locator('#toggle_sidebar').click();
+	await expect(sidebar).toBeHidden();
+
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.locator('#show_sidebar').click();
+	await expect(sidebar).toBeVisible();
+
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await expect(sidebar).toHaveCSS('position', 'fixed');
+	await expect(content).toHaveCSS('margin-left', '240px');
+});
+
 test('the page contents toggle hides and shows the panel', async ({ page }) => {
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.goto('/en/cmd/csv/align_center');

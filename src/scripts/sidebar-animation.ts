@@ -67,6 +67,12 @@ function openPanel(subject: PanelSubject, state: AnimatorState): void {
 		applyInstant(subject, true);
 		return;
 	}
+	// Below the rail breakpoint the content has no gutter, so an inline margin
+	// left by a desktop close must not survive and overlap the open panel after
+	// the window widens again.
+	if (railWidth(subject) <= 0) {
+		clearContentMargin(subject);
+	}
 	if (isInFlow(subject.panel)) {
 		openInFlow(subject, state, interrupted);
 	} else {
@@ -248,6 +254,13 @@ function contentMarginProperty(side: PanelSide): 'marginLeft' | 'marginRight' {
 		return 'marginLeft';
 	}
 	return 'marginRight';
+}
+
+function clearContentMargin(subject: PanelSubject): void {
+	if (subject.content === null) {
+		return;
+	}
+	subject.content.style[contentMarginProperty(subject.side)] = '';
 }
 
 function marginKeyframes(side: PanelSide, target: number): { marginLeft: number } | { marginRight: number } {
