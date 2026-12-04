@@ -19,6 +19,7 @@ import {
 	minifyPageHtml,
 	rewriteCss,
 	rewriteHtml,
+	shikiCss,
 	URL_ATTRIBUTES,
 } from './lib/offline';
 import { toPosixPath } from './lib/paths';
@@ -135,7 +136,11 @@ const writeLanguageFile = async (lang: Lang, name: string, content: string): Pro
 	await Bun.write(target, content);
 };
 
-const copySharedAssets = async (problems: OfflineProblem[], allowlist: ReadonlySet<string>): Promise<void> => {
+const copySharedAssets = async (
+	problems: OfflineProblem[],
+	allowlist: ReadonlySet<string>,
+	shikiRules: ReadonlyMap<Lang, ReadonlyMap<string, string>>,
+): Promise<void> => {
 	// Every page draws its theme from this one pre-paint script instead of
 	// carrying a copy of it inline.
 	for (const lang of LANGS) {
@@ -149,7 +154,7 @@ const copySharedAssets = async (problems: OfflineProblem[], allowlist: ReadonlyS
 			fail(`missing build directory: dist/web/${directory}`);
 		}
 		for (const lang of LANGS) {
-			const ctx: OfflineContext = { distRoot: DIST_ROOT, lang, allowlist };
+			const ctx: OfflineContext = { distRoot: DIST_ROOT, lang, allowlist, shikiRules: new Map() };
 			for await (const relative of new Glob('**/*').scan({ cwd: sourceRoot, onlyFiles: true })) {
 				const within = toPosixPath(relative);
 				const source = join(sourceRoot, relative);
@@ -158,7 +163,9 @@ const copySharedAssets = async (problems: OfflineProblem[], allowlist: ReadonlyS
 				if (within.endsWith('.css')) {
 					const css = await Bun.file(source).text();
 					const rewritten = rewriteCss(css, `${lang}/${directory}/${within}`, ctx, problems);
-					await Bun.write(target, inlineSvgUrls(rewritten, target));
+					// Append the Shiki rules collected from this language's pages.
+					const rules = shikiCss(shikiRules.get(lang) ?? new Map());
+					await Bun.write(target, inlineSvgUrls(rewritten, target) + rules);
 				} else if (within.endsWith('.js')) {
 					const sidebarLang = /^sidebar-nav-([^.]+)\./.exec(within);
 					if (sidebarLang !== null && sidebarLang[1] !== lang) {
@@ -309,12 +316,15 @@ const main = async (): Promise<void> => {
 	rmSync(OUT_ROOT, { recursive: true, force: true });
 	mkdirSync(HELP_ROOT, { recursive: true });
 
+	const shikiRules = new Map<Lang, Map<string, string>>();
 	for (const lang of LANGS) {
-		const ctx: OfflineContext = { distRoot: DIST_ROOT, lang, allowlist };
+		const rules = new Map<string, string>();
+		shikiRules.set(lang, rules);
+		const ctx: OfflineContext = { distRoot: DIST_ROOT, lang, allowlist, shikiRules: rules };
 		await copyLanguage(lang, problems, ctx);
 		await writeOfflineSearch(lang);
 	}
-	await copySharedAssets(problems, allowlist);
+	await copySharedAssets(problems, allowlist, shikiRules);
 	await validateSidebarNav(problems);
 	problems.push(...(await validateOfflineTree(allowlist)));
 	if (problems.length > 0) {

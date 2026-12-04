@@ -98,6 +98,18 @@ test('the theme toggle works without a server', async ({ page }) => {
 	await expect(html).toHaveAttribute('data-mode', 'light');
 });
 
+test('highlighted code keeps its light and dark colors on disk', async ({ page }) => {
+	await page.emulateMedia({ colorScheme: 'light' });
+	await page.goto(offlineUrl('en', 'plugin/structure/active_string_info.html'));
+	const token = page.locator('pre.shiki span[class^="s"]').first();
+	await expect(token).toHaveCount(1);
+	const light = await token.evaluate((element) => getComputedStyle(element).color);
+	await page.locator('#mode_toggle').click();
+	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
+	const dark = await token.evaluate((element) => getComputedStyle(element).color);
+	expect(dark).not.toBe(light);
+});
+
 test('a sidebar link opens a section page', async ({ page }) => {
 	await page.goto(offlineUrl('en', 'index.html'));
 	const showButton = page.locator('#show_sidebar');

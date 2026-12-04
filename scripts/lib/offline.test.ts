@@ -16,6 +16,7 @@ import {
 	relativeHref,
 	rewriteCss,
 	rewriteHtml,
+	shikiCss,
 	withinLanguage,
 } from './offline';
 
@@ -57,7 +58,7 @@ beforeAll(() => {
 	]) {
 		addFile(file);
 	}
-	ctx = { distRoot: root, lang: 'en', allowlist: ALLOWLIST };
+	ctx = { distRoot: root, lang: 'en', allowlist: ALLOWLIST, shikiRules: new Map() };
 });
 
 afterAll(() => {
@@ -130,9 +131,7 @@ describe('shared theme script', () => {
 			ctx,
 			problems,
 		);
-		expect(parse(html).querySelector('head script')?.getAttribute('src')).toBe(
-			`../../_astro/${THEME_SCRIPT_NAME}`,
-		);
+		expect(parse(html).querySelector('head script')?.getAttribute('src')).toBe(`../../_astro/${THEME_SCRIPT_NAME}`);
 	});
 
 	test('leaves other inline scripts alone', () => {
@@ -141,6 +140,60 @@ describe('shared theme script', () => {
 		const script = parse(html).querySelector('head script');
 		expect(script?.getAttribute('src')).toBeUndefined();
 		expect(script?.textContent).toBe('let x = 1;');
+	});
+});
+
+describe('convertShikiStyles', () => {
+	const PRE_STYLE =
+		'background-color:light-dark(#fff, #24292e);--shiki-light-bg:#fff;--shiki-dark-bg:#24292e;color:light-dark(#24292e, #e1e4e8);--shiki-light:#24292e;--shiki-dark:#e1e4e8';
+	const TOKEN_STYLE = 'color:light-dark(#24292E, #E1E4E8);--shiki-light:#24292E;--shiki-dark:#E1E4E8';
+	const page = [
+		`<pre class="shiki shiki-themes github-light github-dark" style="${PRE_STYLE}" tabindex=0><code><span class=line>`,
+		`<span style="${TOKEN_STYLE}">a</span>`,
+		'<span style="color:red;font-weight:bold">b</span>',
+		'</span></code></pre>',
+	].join('');
+
+	test('moves matching styles to classes and records their rules', () => {
+		const problems: OfflineProblem[] = [];
+		const rules = new Map<string, string>();
+		const html = rewriteHtml(page, 'en/index.html', { ...ctx, shikiRules: rules }, problems);
+		expect(html).toMatch(/<pre class="shiki shiki-themes github-light github-dark p[0-9a-f]{8}"/);
+		expect(html).toContain('<span class="s');
+		expect(html).not.toContain('--shiki-light');
+		expect(html).not.toContain('--shiki-dark');
+		expect(html).toContain('<span style="color:red;font-weight:bold">b</span>');
+		expect(rules.size).toBe(2);
+		const css = shikiCss(rules);
+		expect(css).toContain('.body pre.p');
+		expect(css).toContain('.body .s');
+		expect(css).toContain('background-color:light-dark(#fff,#24292e)');
+		expect(problems).toEqual([]);
+	});
+
+	test('leaves an unexpected style on the element', () => {
+		const problems: OfflineProblem[] = [];
+		const rules = new Map<string, string>();
+		const html = rewriteHtml(
+			`<pre class="shiki" style="color:red"><span style="color:blue">x</span></pre>`,
+			'en/index.html',
+			{ ...ctx, shikiRules: rules },
+			problems,
+		);
+		expect(html).toContain('<pre class="shiki" style="color:red">');
+		expect(html).toContain('<span style="color:blue">x</span>');
+		expect(rules.size).toBe(0);
+	});
+
+	test('sorts the collected rules by class name', () => {
+		expect(
+			shikiCss(
+				new Map([
+					['b', 'B'],
+					['a', 'A'],
+				]),
+			),
+		).toBe('AB');
 	});
 });
 
