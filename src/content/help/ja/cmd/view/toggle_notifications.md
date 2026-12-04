@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_TOGGLE_NOTIFICATIONS (4061)```
+EEID_TOGGLE_NOTIFICATIONS (4061)
+```
 
 ## マクロ
 

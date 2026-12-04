@@ -20,7 +20,8 @@ Shows the Advanced Filter dialog box.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_ADVANCED (3919)```
+EEID_FILTERBAR_ADVANCED (3919)
+```
 
 ## Macros
 

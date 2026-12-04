@@ -19,7 +19,8 @@ Selects this suggestion for the correct spelling, and replaces the misspelled wo
 ## Plug-in Command ID
 
 ```
-From EEID_SPELL_SUGGEST through EEID_SPELL_SUGGEST + 31 (from 8768 through 8768 + 31)```
+From EEID_SPELL_SUGGEST through EEID_SPELL_SUGGEST + 31 (from 8768 through 8768 + 31)
+```
 
 ## Macros
 

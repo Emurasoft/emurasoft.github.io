@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SORT_WORDS_D (3946)```
+EEID_SORT_WORDS_D (3946)
+```
 
 ## 巨集
 

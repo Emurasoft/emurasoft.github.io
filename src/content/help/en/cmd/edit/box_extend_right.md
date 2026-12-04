@@ -20,7 +20,8 @@ Extends the vertical selection one character to the right.
 ## Plug-in Command ID
 
 ```
-EEID_BOX_EXTEND_RIGHT (4025)```
+EEID_BOX_EXTEND_RIGHT (4025)
+```
 
 ## Macros
 

@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_PROPERTY_MARGIN (8960)```
+EEID_PROPERTY_MARGIN (8960)
+```
 
 ## 宏
 

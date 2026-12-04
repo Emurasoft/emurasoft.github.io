@@ -21,7 +21,8 @@ This command can also be used in Fast View mode. If the filter is still running,
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_EXTRACT (3928)```
+EEID_FILTERBAR_EXTRACT (3928)
+```
 
 ## Macros
 

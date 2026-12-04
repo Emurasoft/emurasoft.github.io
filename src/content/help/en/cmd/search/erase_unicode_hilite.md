@@ -21,7 +21,8 @@ that is set by the [**Find Next Unicode** command](find_next_unicode) or [**Find
 ## Plug-in Command ID
 
 ```
-EEID_ERASE_UNICODE_HILITE (4377)```
+EEID_ERASE_UNICODE_HILITE (4377)
+```
 
 ## Macros
 

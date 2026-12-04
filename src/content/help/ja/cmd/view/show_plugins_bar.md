@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SHOW_PLUGINS_BAR (4285)```
+EEID_SHOW_PLUGINS_BAR (4285)
+```
 
 ## マクロ
 

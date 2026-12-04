@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_EURO (4317)```
+EEID_INSERT_EURO (4317)
+```
 
 ## 매크로
 

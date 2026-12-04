@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_OUTLINE_COLLAPSE_LINE (4413)```
+EEID_OUTLINE_COLLAPSE_LINE (4413)
+```
 
 ## 巨集
 

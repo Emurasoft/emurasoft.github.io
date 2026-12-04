@@ -22,7 +22,8 @@
 ## 插件命令ID
 
 ```
-EEID_FILE_RELOAD_EUC (4112)```
+EEID_FILE_RELOAD_EUC (4112)
+```
 
 ## 宏
 

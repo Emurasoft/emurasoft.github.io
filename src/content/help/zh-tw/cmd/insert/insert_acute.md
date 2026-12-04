@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_INSERT_ACUTE (4304)```
+EEID_INSERT_ACUTE (4304)
+```
 
 ## 巨集
 

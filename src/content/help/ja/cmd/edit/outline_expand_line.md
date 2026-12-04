@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_OUTLINE_EXPAND_LINE (4414)```
+EEID_OUTLINE_EXPAND_LINE (4414)
+```
 
 ## マクロ
 

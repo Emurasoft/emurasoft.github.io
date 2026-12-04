@@ -21,7 +21,8 @@ dialog box.
 ## Plug-in Command ID
 
 ```
-EEID_PROPERTY_BACKUP (8963)```
+EEID_PROPERTY_BACKUP (8963)
+```
 
 ## Macros
 

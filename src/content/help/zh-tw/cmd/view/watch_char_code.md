@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_WATCH_CHAR_CODE (4213)```
+EEID_WATCH_CHAR_CODE (4213)
+```
 
 ## 巨集
 

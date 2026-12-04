@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FINDBAR_REPLACE_DLG (4579)```
+EEID_FINDBAR_REPLACE_DLG (4579)
+```
 
 ## 매크로
 

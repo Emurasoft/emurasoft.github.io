@@ -19,7 +19,8 @@ Extends the selection to the previous node while outlining is displayed. A plug-
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_PREV_NODE (4418)```
+EEID_SHIFT_PREV_NODE (4418)
+```
 
 ## Macros
 

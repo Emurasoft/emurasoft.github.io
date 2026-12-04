@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_OUTLINE_EXPAND_LINE (4414)```
+EEID_OUTLINE_EXPAND_LINE (4414)
+```
 
 ## 宏
 

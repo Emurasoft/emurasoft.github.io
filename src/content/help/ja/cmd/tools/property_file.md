@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PROPERTY_FILE (8962)```
+EEID_PROPERTY_FILE (8962)
+```
 
 ## マクロ
 

@@ -21,7 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SAVE_UTF16BE_SIGN (4485)```
+EEID_SAVE_UTF16BE_SIGN (4485)
+```
 
 ## マクロ
 

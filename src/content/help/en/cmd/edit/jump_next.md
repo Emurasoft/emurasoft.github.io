@@ -20,7 +20,8 @@ Jumps to the next location in the Output Bar.
 ## Plug-in Command ID
 
 ```
-EEID_JUMP_NEXT (4442)```
+EEID_JUMP_NEXT (4442)
+```
 
 ## Macros
 

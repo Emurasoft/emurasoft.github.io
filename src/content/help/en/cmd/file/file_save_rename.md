@@ -30,7 +30,8 @@ delete the previous file, use the [**Save As** command](file_save_as) instead.
 ## Plug-in Command ID
 
 ```
-EEID_FILE_SAVE_RENAME (4252)```
+EEID_FILE_SAVE_RENAME (4252)
+```
 
 ## Macros
 

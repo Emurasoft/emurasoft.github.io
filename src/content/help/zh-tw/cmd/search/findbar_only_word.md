@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FINDBAR_ONLY_WORD (4576)```
+EEID_FINDBAR_ONLY_WORD (4576)
+```
 
 ## 巨集
 

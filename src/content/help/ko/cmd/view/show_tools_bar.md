@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SHOW_TOOLS_BAR (4319)```
+EEID_SHOW_TOOLS_BAR (4319)
+```
 
 ## 매크로
 

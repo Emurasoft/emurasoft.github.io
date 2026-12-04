@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_WATCH_CHAR_CODE (4213)```
+EEID_WATCH_CHAR_CODE (4213)
+```
 
 ## 宏
 

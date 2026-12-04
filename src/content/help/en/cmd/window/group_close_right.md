@@ -20,7 +20,8 @@ Closes all documents with tabs to the left of the active document in the current
 ## Plug-in Command ID
 
 ```
-EEID_GROUP_CLOSE_RIGHT (4390)```
+EEID_GROUP_CLOSE_RIGHT (4390)
+```
 
 ## Macros
 

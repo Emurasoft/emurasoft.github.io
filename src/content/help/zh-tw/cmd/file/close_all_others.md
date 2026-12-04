@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CLOSE_ALL_OTHERS (4384)```
+EEID_CLOSE_ALL_OTHERS (4384)
+```
 
 ## 巨集
 

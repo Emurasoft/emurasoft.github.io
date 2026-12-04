@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_TOOLS (4324)```
+EEID_CUSTOMIZE_TOOLS (4324)
+```
 
 ## 宏
 

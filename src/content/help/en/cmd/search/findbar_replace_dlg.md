@@ -19,7 +19,8 @@ Toggles the Replace >> button on the Find toolbar. This will display the **Repla
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_REPLACE_DLG (4579)```
+EEID_FINDBAR_REPLACE_DLG (4579)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SHOW_FAVORITES_BAR (23251)```
+EEID_SHOW_FAVORITES_BAR (23251)
+```
 
 ## マクロ
 

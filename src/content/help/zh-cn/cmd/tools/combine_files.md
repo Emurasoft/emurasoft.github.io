@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_COMBINE_FILES (4607)```
+EEID_COMBINE_FILES (4607)
+```
 
 ## 宏
 

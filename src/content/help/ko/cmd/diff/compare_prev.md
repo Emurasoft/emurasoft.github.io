@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_COMPARE_PREV (4509)```
+EEID_COMPARE_PREV (4509)
+```
 
 ## 매크로
 

@@ -21,7 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_EDIT_PASTE_ANSI (4262)```
+EEID_EDIT_PASTE_ANSI (4262)
+```
 
 ## マクロ
 

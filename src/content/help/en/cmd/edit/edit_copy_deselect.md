@@ -23,7 +23,8 @@ and running the [**Paste** command](edit_paste).
 ## Plug-in Command ID
 
 ```
-EEID_EDIT_COPY_DESELECT (4128)```
+EEID_EDIT_COPY_DESELECT (4128)
+```
 
 ## Macros
 

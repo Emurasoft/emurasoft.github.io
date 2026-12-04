@@ -22,7 +22,8 @@ I, O, U 또는 Y를 입력하면 커서 위치에 움라우트라고도 불리�
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_DIAERESIS (4307)```
+EEID_INSERT_DIAERESIS (4307)
+```
 
 ## 매크로
 

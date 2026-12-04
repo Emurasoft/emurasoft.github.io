@@ -19,7 +19,8 @@ Displays the list of bookmarks in the Bookmarks custom bar.
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_BAR (23285)```
+EEID_BOOKMARK_BAR (23285)
+```
 
 ## Macros
 

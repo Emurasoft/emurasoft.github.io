@@ -19,7 +19,8 @@ Shows or hides the markers toolbar. The markers toolbar displays all defined mar
 ## Plug-in Command ID
 
 ```
-EEID_SHOW_MARKERS_BAR (4561)```
+EEID_SHOW_MARKERS_BAR (4561)
+```
 
 ## Macros
 

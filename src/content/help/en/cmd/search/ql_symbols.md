@@ -19,7 +19,8 @@ Opens the **Quick Launch** window and selects the **Symbols** mode.
 ## Plug-in Command ID
 
 ```
-EEID_QL_SYMBOLS (3953)```
+EEID_QL_SYMBOLS (3953)
+```
 
 ## Macros
 

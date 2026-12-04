@@ -25,7 +25,8 @@ on the [**General** page](../../dlg/properties/general/index) of the Properties 
 ## Plug-in Command ID
 
 ```
-EEID_PASTE_RETURN (4133)```
+EEID_PASTE_RETURN (4133)
+```
 
 ## Macros
 

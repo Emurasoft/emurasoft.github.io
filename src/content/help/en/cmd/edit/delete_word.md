@@ -20,7 +20,8 @@ Deletes any text at the cursor position between two white space characters. This
 ## Plug-in Command ID
 
 ```
-EEID_DELETE_WORD (4194)```
+EEID_DELETE_WORD (4194)
+```
 
 ## Macros
 

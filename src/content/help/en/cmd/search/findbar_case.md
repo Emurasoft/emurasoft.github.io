@@ -19,7 +19,8 @@ Toggles the Match Case button on the Find toolbar. When this command is toggled,
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_CASE (4573)```
+EEID_FINDBAR_CASE (4573)
+```
 
 ## Macros
 

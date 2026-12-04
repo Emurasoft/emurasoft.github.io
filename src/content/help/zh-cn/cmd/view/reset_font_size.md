@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_RESET_FONT_SIZE (3876)```
+EEID_RESET_FONT_SIZE (3876)
+```
 
 ## 宏
 

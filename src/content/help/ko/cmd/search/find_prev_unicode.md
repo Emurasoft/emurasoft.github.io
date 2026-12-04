@@ -32,7 +32,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FIND_PREV_UNICODE (4376)```
+EEID_FIND_PREV_UNICODE (4376)
+```
 
 ## 매크로
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FILE_VERIFY (23279)```
+EEID_FILE_VERIFY (23279)
+```
 
 ## マクロ
 

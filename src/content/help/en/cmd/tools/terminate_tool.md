@@ -20,7 +20,8 @@ Terminates the currently running tool job. This command terminates all processes
 ## Plug-in Command ID
 
 ```
-EEID_TERMINATE_TOOL (4451)```
+EEID_TERMINATE_TOOL (4451)
+```
 
 ## Macros
 

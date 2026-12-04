@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_DELETE_LEFT_WORD (4280)```
+EEID_DELETE_LEFT_WORD (4280)
+```
 
 ## 매크로
 

@@ -19,7 +19,8 @@ Jumps to the other document that the current document is comparing with or scrol
 ## Plug-in Command ID
 
 ```
-EEID_COMPARE_JUMP_TO_OTHER (4048)```
+EEID_COMPARE_JUMP_TO_OTHER (4048)
+```
 
 ## Macros
 

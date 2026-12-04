@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_BOOKMARK_GROUP_EXTRACT (4592)```
+EEID_BOOKMARK_GROUP_EXTRACT (4592)
+```
 
 ## 매크로
 

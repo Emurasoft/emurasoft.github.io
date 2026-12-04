@@ -19,7 +19,8 @@ This command consists of multiple menu items. You can run this command to ask an
 ## Plug-in Command ID
 
 ```
-From EEID_AI_ITEM1 through EEID_AI_ITEM1 + 1023 (from 29184 through 29184 + 1023)```
+From EEID_AI_ITEM1 through EEID_AI_ITEM1 + 1023 (from 29184 through 29184 + 1023)
+```
 
 ## Macros
 

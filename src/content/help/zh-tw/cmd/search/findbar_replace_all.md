@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FINDBAR_REPLACE_ALL (4582)```
+EEID_FINDBAR_REPLACE_ALL (4582)
+```
 
 ## 巨集
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_FINDBAR_OPEN_DOC (4572)```
+EEID_FINDBAR_OPEN_DOC (4572)
+```
 
 ## 宏
 

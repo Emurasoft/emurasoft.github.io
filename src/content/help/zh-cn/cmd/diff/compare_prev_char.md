@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_COMPARE_PREV_CHAR (4089)```
+EEID_COMPARE_PREV_CHAR (4089)
+```
 
 ## 宏
 

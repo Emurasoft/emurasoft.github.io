@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_RIGHT (4294)```
+EEID_WINDOW_RIGHT (4294)
+```
 
 ## マクロ
 

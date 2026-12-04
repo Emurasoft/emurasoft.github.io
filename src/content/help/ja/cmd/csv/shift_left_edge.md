@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SHIFT_LEFT_EDGE (4022)```
+EEID_SHIFT_LEFT_EDGE (4022)
+```
 
 ## マクロ
 

@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_PROPERTY_HILITE (8968)```
+EEID_PROPERTY_HILITE (8968)
+```
 
 ## 매크로
 

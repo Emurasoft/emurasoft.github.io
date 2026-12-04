@@ -20,7 +20,8 @@ Adds the selected text to the Markers list.
 ## Plug-in Command ID
 
 ```
-EEID_ADD_TO_MARKERS (4560)```
+EEID_ADD_TO_MARKERS (4560)
+```
 
 ## Macros
 

@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_LINE_OPEN_BELOW (4196)```
+EEID_LINE_OPEN_BELOW (4196)
+```
 
 ## 매크로
 

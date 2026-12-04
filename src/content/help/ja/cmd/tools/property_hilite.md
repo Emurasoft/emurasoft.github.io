@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PROPERTY_HILITE (8968)```
+EEID_PROPERTY_HILITE (8968)
+```
 
 ## マクロ
 

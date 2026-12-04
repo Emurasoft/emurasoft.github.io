@@ -19,7 +19,8 @@ Sets the first one column heading and non-scrollable.
 ## Plug-in Command ID
 
 ```
-EEID_ROW_HEADING_1 (4092)```
+EEID_ROW_HEADING_1 (4092)
+```
 
 ## Macros
 

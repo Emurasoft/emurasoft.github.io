@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_MARKS (9050)```
+EEID_CUSTOMIZE_MARKS (9050)
+```
 
 ## 宏
 

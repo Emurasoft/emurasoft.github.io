@@ -22,7 +22,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CHECK_UPDATES (4481)```
+EEID_CHECK_UPDATES (4481)
+```
 
 ## 巨集
 

@@ -20,7 +20,8 @@ Filters the document in the current column with the selected text or the word at
 ## Plug-in Command ID
 
 ```
-EEID_FILTER_COLUMN (3983)```
+EEID_FILTER_COLUMN (3983)
+```
 
 ## Macros
 

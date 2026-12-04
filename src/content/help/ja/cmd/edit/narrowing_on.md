@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_NARROWING_ON (4457)```
+EEID_NARROWING_ON (4457)
+```
 
 ## マクロ
 

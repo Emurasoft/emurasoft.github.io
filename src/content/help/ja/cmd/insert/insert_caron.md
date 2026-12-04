@@ -20,7 +20,8 @@ a, i, o, u, A, I, O, U を続けてキャロン付文字を挿入します。
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_CARON (4369)```
+EEID_INSERT_CARON (4369)
+```
 
 ## マクロ
 

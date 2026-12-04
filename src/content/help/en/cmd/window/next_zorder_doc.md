@@ -19,7 +19,8 @@ Switches to the last accessed document.
 ## Plug-in Command ID
 
 ```
-EEID_NEXT_ZORDER_DOC (4544)```
+EEID_NEXT_ZORDER_DOC (4544)
+```
 
 ## Macros
 

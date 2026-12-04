@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SYNC_VERT (4505)```
+EEID_SYNC_VERT (4505)
+```
 
 ## 宏
 

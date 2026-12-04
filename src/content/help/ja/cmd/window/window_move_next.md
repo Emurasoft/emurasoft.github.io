@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_MOVE_NEXT (4382)```
+EEID_WINDOW_MOVE_NEXT (4382)
+```
 
 ## マクロ
 

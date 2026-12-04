@@ -21,7 +21,8 @@ Selects the ending of lines in the selection for vertical selection editing. The
 ## Plug-in Command ID
 
 ```
-EEID_SELECT_END_LINES (3849)```
+EEID_SELECT_END_LINES (3849)
+```
 
 ## Macros
 

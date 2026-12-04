@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_HELP_FINDER (4247)```
+EEID_HELP_FINDER (4247)
+```
 
 ## 宏
 

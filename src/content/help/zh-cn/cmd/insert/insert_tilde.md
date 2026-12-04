@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_INSERT_TILDE (4306)```
+EEID_INSERT_TILDE (4306)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_BOTTOM (4293)```
+EEID_WINDOW_BOTTOM (4293)
+```
 
 ## 매크로
 

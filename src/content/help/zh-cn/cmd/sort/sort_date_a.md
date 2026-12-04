@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SORT_DATE_A (3972)```
+EEID_SORT_DATE_A (3972)
+```
 
 ## 宏
 

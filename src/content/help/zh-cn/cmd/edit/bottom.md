@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_BOTTOM (4169)```
+EEID_BOTTOM (4169)
+```
 
 ## 宏
 

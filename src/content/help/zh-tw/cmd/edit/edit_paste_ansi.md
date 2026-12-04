@@ -22,7 +22,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_EDIT_PASTE_ANSI (4262)```
+EEID_EDIT_PASTE_ANSI (4262)
+```
 
 ## 巨集
 

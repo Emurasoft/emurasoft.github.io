@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MARKER_COUNT_MATCHES (4042)```
+EEID_MARKER_COUNT_MATCHES (4042)
+```
 
 ## マクロ
 

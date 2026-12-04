@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_BOOKMARK_GROUP_DELETE (4596)```
+EEID_BOOKMARK_GROUP_DELETE (4596)
+```
 
 ## 매크로
 

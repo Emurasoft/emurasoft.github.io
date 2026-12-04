@@ -19,7 +19,8 @@ Deletes all bookmarked lines in this group.
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_GROUP_DELETE (4596)```
+EEID_BOOKMARK_GROUP_DELETE (4596)
+```
 
 ## Macros
 

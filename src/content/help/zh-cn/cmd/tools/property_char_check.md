@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_PROPERTY_CHAR_CHECK (8981)```
+EEID_PROPERTY_CHAR_CHECK (8981)
+```
 
 ## 宏
 

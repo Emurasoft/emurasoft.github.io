@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHIFT_TAB (4189)```
+EEID_SHIFT_TAB (4189)
+```
 
 ## 宏
 

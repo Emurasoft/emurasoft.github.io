@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SORT_ASCENDING (4402)```
+EEID_SORT_ASCENDING (4402)
+```
 
 ## 宏
 

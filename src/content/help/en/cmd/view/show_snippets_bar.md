@@ -19,7 +19,8 @@ Shows or hides the Snippets toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_SHOW_SNIPPETS_BAR (23287)```
+EEID_SHOW_SNIPPETS_BAR (23287)
+```
 
 ## Macros
 

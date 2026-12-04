@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FIND_LONGEST (4049)```
+EEID_FIND_LONGEST (4049)
+```
 
 ## マクロ
 

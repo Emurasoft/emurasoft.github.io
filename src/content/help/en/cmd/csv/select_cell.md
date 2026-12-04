@@ -19,7 +19,8 @@ Selects the cell of the current cursor position in CSV mode.
 ## Plug-in Command ID
 
 ```
-EEID_SELECT_CELL (4489)```
+EEID_SELECT_CELL (4489)
+```
 
 ## Macros
 

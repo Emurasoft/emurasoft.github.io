@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_BOOKMARK_CUT (3852)```
+EEID_BOOKMARK_CUT (3852)
+```
 
 ## マクロ
 

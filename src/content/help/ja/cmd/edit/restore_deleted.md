@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_RESTORE_DELETED (4419)```
+EEID_RESTORE_DELETED (4419)
+```
 
 ## マクロ
 

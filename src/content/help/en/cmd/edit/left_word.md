@@ -21,7 +21,8 @@ and moves the cursor to the beginning of the previous word in the current line.
 ## Plug-in Command ID
 
 ```
-EEID_LEFT_WORD (4159)```
+EEID_LEFT_WORD (4159)
+```
 
 ## Macros
 

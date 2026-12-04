@@ -21,7 +21,8 @@ CR+LF (Windows 形式) で保存します。
 ## プラグイン コマンド ID
 
 ```
-EEID_SAVE_AS_CRLF (4105)```
+EEID_SAVE_AS_CRLF (4105)
+```
 
 ## マクロ
 

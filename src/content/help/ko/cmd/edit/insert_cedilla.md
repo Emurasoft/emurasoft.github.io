@@ -20,7 +20,8 @@ c/C 문자를 갈고리형 부호로 삽입합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_CEDILLA (4310)```
+EEID_INSERT_CEDILLA (4310)
+```
 
 ## 매크로
 

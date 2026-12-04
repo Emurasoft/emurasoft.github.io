@@ -19,7 +19,8 @@ This command displays the [**Move/Copy Columns** dialog box](../../dlg/move_colu
 ## Plug-in Command ID
 
 ```
-EEID_MOVE_COLUMN (4046)```
+EEID_MOVE_COLUMN (4046)
+```
 
 ## Macros
 

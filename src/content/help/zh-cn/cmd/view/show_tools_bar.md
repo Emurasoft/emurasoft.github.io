@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHOW_TOOLS_BAR (4319)```
+EEID_SHOW_TOOLS_BAR (4319)
+```
 
 ## 宏
 

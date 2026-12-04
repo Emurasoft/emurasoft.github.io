@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_MACRO_SELECT_THIS (4349)```
+EEID_MACRO_SELECT_THIS (4349)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SEL_TRIM_RIGHT (4016)```
+EEID_SEL_TRIM_RIGHT (4016)
+```
 
 ## マクロ
 

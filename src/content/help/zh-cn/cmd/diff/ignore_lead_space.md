@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_IGNORE_LEAD_SPACE (4498)```
+EEID_IGNORE_LEAD_SPACE (4498)
+```
 
 ## 宏
 

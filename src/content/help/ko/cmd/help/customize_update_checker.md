@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_UPDATE_CHECKER (4482)```
+EEID_CUSTOMIZE_UPDATE_CHECKER (4482)
+```
 
 ## 매크로
 

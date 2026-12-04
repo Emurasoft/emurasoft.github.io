@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_BOOKMARK_RESET (4354)```
+EEID_BOOKMARK_RESET (4354)
+```
 
 ## 매크로
 

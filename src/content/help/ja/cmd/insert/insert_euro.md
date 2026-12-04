@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_EURO (4317)```
+EEID_INSERT_EURO (4317)
+```
 
 ## マクロ
 

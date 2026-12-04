@@ -22,7 +22,8 @@ In order to use this command, the opened documents that you wish to save with th
 ## Plug-in Command ID
 
 ```
-EEID_FILE_SAVE_ALL_AS (3843)```
+EEID_FILE_SAVE_ALL_AS (3843)
+```
 
 ## Macros
 

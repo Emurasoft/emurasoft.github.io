@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_INSERT_CR_WRAP (4143)```
+EEID_INSERT_CR_WRAP (4143)
+```
 
 ## 宏
 

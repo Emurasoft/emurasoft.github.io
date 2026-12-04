@@ -19,7 +19,8 @@
 ## 插件命令 ID
 
 ```
-EEID_VIEW_WEB (23243)```
+EEID_VIEW_WEB (23243)
+```
 
 ## 宏
 

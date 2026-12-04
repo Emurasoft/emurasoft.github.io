@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FINDBAR_NUMBER_RANGE (4014)```
+EEID_FINDBAR_NUMBER_RANGE (4014)
+```
 
 ## 巨集
 

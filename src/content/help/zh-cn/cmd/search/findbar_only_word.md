@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_FINDBAR_ONLY_WORD (4576)```
+EEID_FINDBAR_ONLY_WORD (4576)
+```
 
 ## 宏
 

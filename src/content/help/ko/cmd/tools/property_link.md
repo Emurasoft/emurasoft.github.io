@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_PROPERTY_LINK (8973)```
+EEID_PROPERTY_LINK (8973)
+```
 
 ## 매크로
 

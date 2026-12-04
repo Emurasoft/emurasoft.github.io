@@ -21,7 +21,8 @@ can be set in the [**Tab/Indent** dialog box](../../dlg/properties/general/inden
 ## Plug-in Command ID
 
 ```
-EEID_UNTABIFY (4357)```
+EEID_UNTABIFY (4357)
+```
 
 ## Macros
 

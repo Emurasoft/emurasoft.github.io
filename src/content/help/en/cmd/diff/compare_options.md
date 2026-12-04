@@ -21,7 +21,8 @@ Documents in Fast View mode can also be compared, after all the lines of the doc
 ## Plug-in Command ID
 
 ```
-EEID_COMPARE_OPTIONS (4493)```
+EEID_COMPARE_OPTIONS (4493)
+```
 
 ## Macros
 

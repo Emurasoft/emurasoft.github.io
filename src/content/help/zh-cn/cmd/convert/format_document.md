@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_FORMAT_DOCUMENT (23244)```
+EEID_FORMAT_DOCUMENT (23244)
+```
 
 ## 宏
 

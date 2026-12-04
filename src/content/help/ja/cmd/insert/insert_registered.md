@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_REGISTERED (4315)```
+EEID_INSERT_REGISTERED (4315)
+```
 
 ## マクロ
 

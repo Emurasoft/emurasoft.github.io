@@ -19,7 +19,8 @@ Checks spelling in string enclosed by double quotation marks. Misspelled words w
 ## Plug-in Command ID
 
 ```
-EEID_SPELL_DOUBLE_QUOTES (4515)```
+EEID_SPELL_DOUBLE_QUOTES (4515)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_INSERT_CR (4145)```
+EEID_INSERT_CR (4145)
+```
 
 ## 巨集
 

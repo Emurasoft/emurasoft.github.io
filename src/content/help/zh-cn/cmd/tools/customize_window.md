@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_WINDOW (9043)```
+EEID_CUSTOMIZE_WINDOW (9043)
+```
 
 ## 宏
 

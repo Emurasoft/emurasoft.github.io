@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_INSERT_EURO (4317)```
+EEID_INSERT_EURO (4317)
+```
 
 ## 巨集
 

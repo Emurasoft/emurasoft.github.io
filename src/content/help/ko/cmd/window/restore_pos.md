@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_RESTORE_POS (4406)```
+EEID_RESTORE_POS (4406)
+```
 
 ## 매크로
 

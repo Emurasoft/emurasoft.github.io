@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MAKE_LOWER (4150)```
+EEID_MAKE_LOWER (4150)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_CSV_EDIT_CELL (3960)```
+EEID_CSV_EDIT_CELL (3960)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_ROW_HEADING_4 (4095)```
+EEID_ROW_HEADING_4 (4095)
+```
 
 ## マクロ
 

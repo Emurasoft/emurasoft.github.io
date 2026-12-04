@@ -21,7 +21,8 @@ where the user can specify which file extensions to associate with EmEditor.
 ## Plug-in Command ID
 
 ```
-EEID_FILE_ASSOCIATE (4223)```
+EEID_FILE_ASSOCIATE (4223)
+```
 
 ## Macros
 

@@ -20,7 +20,8 @@ Moves the cursor to the start of the current logical line.
 ## Plug-in Command ID
 
 ```
-EEID_LOGICAL_HOME (4165)```
+EEID_LOGICAL_HOME (4165)
+```
 
 ## Macros
 

@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_RESET_ALL (3860)```
+EEID_RESET_ALL (3860)
+```
 
 ## 宏
 

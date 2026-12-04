@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_VALIDATION (9062)```
+EEID_CUSTOMIZE_VALIDATION (9062)
+```
 
 ## 巨集
 

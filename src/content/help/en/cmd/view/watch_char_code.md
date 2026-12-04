@@ -20,7 +20,8 @@ This command displays the [**Character Code Value** dialog box](../../dlg/charac
 ## Plug-in Command ID
 
 ```
-EEID_WATCH_CHAR_CODE (4213)```
+EEID_WATCH_CHAR_CODE (4213)
+```
 
 ## Macros
 

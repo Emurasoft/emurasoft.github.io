@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SPLIT_VIEW_DIRECT (4085)```
+EEID_SPLIT_VIEW_DIRECT (4085)
+```
 
 ## マクロ
 

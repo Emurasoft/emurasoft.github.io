@@ -20,7 +20,8 @@ Toggles the auto copy mode.
 ## Plug-in Command ID
 
 ```
-EEID_AUTO_COPY (3979)```
+EEID_AUTO_COPY (3979)
+```
 
 ## Macros
 

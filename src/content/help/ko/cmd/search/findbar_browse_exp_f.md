@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FINDBAR_BROWSE_EXP_F (4567)```
+EEID_FINDBAR_BROWSE_EXP_F (4567)
+```
 
 ## 매크로
 

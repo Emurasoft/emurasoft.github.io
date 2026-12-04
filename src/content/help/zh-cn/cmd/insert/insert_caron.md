@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_INSERT_CARON (4369)```
+EEID_INSERT_CARON (4369)
+```
 
 ## 宏
 

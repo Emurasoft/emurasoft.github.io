@@ -27,7 +27,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FIND_PREV_UNICODE (4376)```
+EEID_FIND_PREV_UNICODE (4376)
+```
 
 ## 巨集
 

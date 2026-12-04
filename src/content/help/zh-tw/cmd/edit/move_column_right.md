@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_MOVE_COLUMN_RIGHT (3994)```
+EEID_MOVE_COLUMN_RIGHT (3994)
+```
 
 ## 巨集
 

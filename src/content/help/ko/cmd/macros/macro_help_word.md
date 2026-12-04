@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_MACRO_HELP_WORD (4361)```
+EEID_MACRO_HELP_WORD (4361)
+```
 
 ## 매크로
 

@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_FILE_SAVE_EUC (4104)```
+EEID_FILE_SAVE_EUC (4104)
+```
 
 ## 宏
 

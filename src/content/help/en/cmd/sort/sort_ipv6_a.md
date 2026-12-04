@@ -19,7 +19,8 @@ Sorts IPv6 addresses in the current column, in ascending order. An IPv6 address 
 ## Plug-in Command ID
 
 ```
-EEID_SORT_IPV6_A (4036)```
+EEID_SORT_IPV6_A (4036)
+```
 
 ## Macros
 

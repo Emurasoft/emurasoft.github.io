@@ -19,7 +19,8 @@ After selecting this command, insert a character with a ring (å or Å) at the c
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_RING_ABOVE (4308)```
+EEID_INSERT_RING_ABOVE (4308)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@ CSV文書の選択列を結合します。
 ## プラグイン コマンド ID
 
 ```
-EEID_COMBINE_COLUMNS (4047)```
+EEID_COMBINE_COLUMNS (4047)
+```
 
 ## マクロ
 

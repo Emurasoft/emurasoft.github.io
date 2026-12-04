@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_FIND_SHORTEST (4050)```
+EEID_FIND_SHORTEST (4050)
+```
 
 ## 宏
 

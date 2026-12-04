@@ -19,7 +19,8 @@ Displays the [**New Prompt** dialog box](../../dlg/new_prompt/index) to create a
 ## Plug-in Command ID
 
 ```
-EEID_NEW_PROMPT (23252)```
+EEID_NEW_PROMPT (23252)
+```
 
 ## Macros
 

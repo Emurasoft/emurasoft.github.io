@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_VIEW (9051)```
+EEID_CUSTOMIZE_VIEW (9051)
+```
 
 ## 매크로
 

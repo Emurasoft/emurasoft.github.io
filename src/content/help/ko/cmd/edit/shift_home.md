@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SHIFT_HOME (4180)```
+EEID_SHIFT_HOME (4180)
+```
 
 ## 매크로
 

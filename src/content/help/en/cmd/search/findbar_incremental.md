@@ -19,7 +19,8 @@ Toggles the Incremental Search button on the Find toolbar. When Incremental Sear
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_INCREMENTAL (4571)```
+EEID_FINDBAR_INCREMENTAL (4571)
+```
 
 ## Macros
 

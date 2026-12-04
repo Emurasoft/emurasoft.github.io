@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_MARKER_DISABLE_ALL (4586)```
+EEID_MARKER_DISABLE_ALL (4586)
+```
 
 ## 매크로
 

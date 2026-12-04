@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_SPLIT (4240)```
+EEID_WINDOW_SPLIT (4240)
+```
 
 ## マクロ
 

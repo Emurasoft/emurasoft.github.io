@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FINDBAR_REG_EXP (4574)```
+EEID_FINDBAR_REG_EXP (4574)
+```
 
 ## マクロ
 

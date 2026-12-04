@@ -20,7 +20,8 @@ Sets a bookmark on every filtered line.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_BOOKMARK (3927)```
+EEID_FILTERBAR_BOOKMARK (3927)
+```
 
 ## Macros
 

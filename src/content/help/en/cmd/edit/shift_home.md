@@ -20,7 +20,8 @@ Extends the selection to the beginning of the current line.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_HOME (4180)```
+EEID_SHIFT_HOME (4180)
+```
 
 ## Macros
 

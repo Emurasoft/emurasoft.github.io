@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SPELL_SCRIPT (4517)```
+EEID_SPELL_SCRIPT (4517)
+```
 
 ## マクロ
 

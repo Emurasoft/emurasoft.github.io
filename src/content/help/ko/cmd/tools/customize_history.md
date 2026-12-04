@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_HISTORY (9042)```
+EEID_CUSTOMIZE_HISTORY (9042)
+```
 
 ## 매크로
 

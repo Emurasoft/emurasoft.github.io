@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_HEADER_ZERO_BASE (3988)```
+EEID_HEADER_ZERO_BASE (3988)
+```
 
 ## マクロ
 

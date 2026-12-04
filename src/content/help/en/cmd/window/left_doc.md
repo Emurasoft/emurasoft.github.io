@@ -21,7 +21,8 @@ Switches to the document to the left of the current open document on the tab bar
 ## Plug-in Command ID
 
 ```
-EEID_LEFT_DOC (4548)```
+EEID_LEFT_DOC (4548)
+```
 
 ## Macros
 

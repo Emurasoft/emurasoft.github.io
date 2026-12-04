@@ -20,7 +20,8 @@ This command is equivalent to the [**New Text** command](file_new) followed by t
 ## Plug-in Command ID
 
 ```
-EEID_FILE_NEW_PASTE (4123)```
+EEID_FILE_NEW_PASTE (4123)
+```
 
 ## Macros
 

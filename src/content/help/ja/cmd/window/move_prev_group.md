@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MOVE_PREV_GROUP (4396)```
+EEID_MOVE_PREV_GROUP (4396)
+```
 
 ## マクロ
 

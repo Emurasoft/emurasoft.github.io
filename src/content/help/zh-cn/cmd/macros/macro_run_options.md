@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_MACRO_RUN_OPTIONS (4364)```
+EEID_MACRO_RUN_OPTIONS (4364)
+```
 
 ## 宏
 

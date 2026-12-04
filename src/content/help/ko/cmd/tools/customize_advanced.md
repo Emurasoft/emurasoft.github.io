@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_ADVANCED (9046)```
+EEID_CUSTOMIZE_ADVANCED (9046)
+```
 
 ## 매크로
 

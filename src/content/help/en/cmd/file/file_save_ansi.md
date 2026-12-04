@@ -25,7 +25,8 @@ which allows you to enter a file name to save as.
 ## Plug-in Command ID
 
 ```
-EEID_FILE_SAVE_ANSI (4102)```
+EEID_FILE_SAVE_ANSI (4102)
+```
 
 ## Macros
 

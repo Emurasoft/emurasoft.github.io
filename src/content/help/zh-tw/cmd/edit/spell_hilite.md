@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SPELL_HILITE (4519)```
+EEID_SPELL_HILITE (4519)
+```
 
 ## 巨集
 

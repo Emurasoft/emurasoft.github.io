@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PROPERTY_LANGUAGE_SERVER (8982)```
+EEID_PROPERTY_LANGUAGE_SERVER (8982)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SORT_TYPE (4399)```
+EEID_SORT_TYPE (4399)
+```
 
 ## 巨集
 

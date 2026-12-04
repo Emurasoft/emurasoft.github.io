@@ -21,7 +21,8 @@ of a line, this command moves the selection to the start of the next line.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_RIGHT (4172)```
+EEID_SHIFT_RIGHT (4172)
+```
 
 ## Macros
 

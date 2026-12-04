@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_BOOKMARK_EXTRACT (4590)```
+EEID_BOOKMARK_EXTRACT (4590)
+```
 
 ## 宏
 

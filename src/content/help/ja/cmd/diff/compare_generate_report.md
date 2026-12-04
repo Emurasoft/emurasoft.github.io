@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_COMPARE_GENERATE_REPORT (3996)```
+EEID_COMPARE_GENERATE_REPORT (3996)
+```
 
 ## マクロ
 

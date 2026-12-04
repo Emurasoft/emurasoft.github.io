@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_HEADER_ZERO_BASE (3988)```
+EEID_HEADER_ZERO_BASE (3988)
+```
 
 ## 巨集
 

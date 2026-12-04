@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_QL_OPTIONS (3952)```
+EEID_QL_OPTIONS (3952)
+```
 
 ## 宏
 

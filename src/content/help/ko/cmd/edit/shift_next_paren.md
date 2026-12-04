@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SHIFT_NEXT_PAREN (4277)```
+EEID_SHIFT_NEXT_PAREN (4277)
+```
 
 ## 매크로
 

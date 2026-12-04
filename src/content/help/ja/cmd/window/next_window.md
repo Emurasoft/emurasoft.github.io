@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_NEXT_WINDOW (4245)```
+EEID_NEXT_WINDOW (4245)
+```
 
 ## マクロ
 

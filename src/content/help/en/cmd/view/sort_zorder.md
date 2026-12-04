@@ -21,7 +21,8 @@ Arranges tabs by most recently active (most recently active appears to the left)
 ## Plug-in Command ID
 
 ```
-EEID_SORT_ZORDER (4401)```
+EEID_SORT_ZORDER (4401)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_HEADER_NUM (3986)```
+EEID_HEADER_NUM (3986)
+```
 
 ## 宏
 

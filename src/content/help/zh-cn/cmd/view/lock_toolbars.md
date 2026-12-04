@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_LOCK_TOOLBARS (4341)```
+EEID_LOCK_TOOLBARS (4341)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_COPY_FILE_PATH (4326)```
+EEID_COPY_FILE_PATH (4326)
+```
 
 ## マクロ
 

@@ -22,7 +22,8 @@ where you can define common application settings.
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_SEARCH (9041)```
+EEID_CUSTOMIZE_SEARCH (9041)
+```
 
 ## Macros
 

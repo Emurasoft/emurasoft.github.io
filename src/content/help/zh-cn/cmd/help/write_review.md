@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_WRITE_REVIEW (4059)```
+EEID_WRITE_REVIEW (4059)
+```
 
 ## 宏
 

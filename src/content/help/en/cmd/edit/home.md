@@ -20,7 +20,8 @@ Moves the cursor to the start of the current line.
 ## Plug-in Command ID
 
 ```
-EEID_HOME (4164)```
+EEID_HOME (4164)
+```
 
 ## Macros
 

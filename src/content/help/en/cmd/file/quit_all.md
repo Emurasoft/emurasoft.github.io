@@ -20,7 +20,8 @@ This command closes all opened windows without saving. All changes will be disca
 ## Plug-in Command ID
 
 ```
-EEID_QUIT_ALL (4363)```
+EEID_QUIT_ALL (4363)
+```
 
 ## Macros
 

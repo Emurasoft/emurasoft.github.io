@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_WINDOW_RIGHT (4294)```
+EEID_WINDOW_RIGHT (4294)
+```
 
 ## 巨集
 

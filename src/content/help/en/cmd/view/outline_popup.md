@@ -18,7 +18,8 @@ Shows a popup menu to specify outline settings.
 ## Plug-in Command ID
 
 ```
-EEID_OUTLINE_POPUP (3875)```
+EEID_OUTLINE_POPUP (3875)
+```
 
 ## Macros
 

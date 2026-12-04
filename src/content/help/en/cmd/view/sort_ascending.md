@@ -20,7 +20,8 @@ until the arrange order is specified next time.
 ## Plug-in Command ID
 
 ```
-EEID_SORT_ASCENDING (4402)```
+EEID_SORT_ASCENDING (4402)
+```
 
 ## Macros
 

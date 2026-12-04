@@ -19,7 +19,8 @@ Sets the first three lines headings and non-scrollable.
 ## Plug-in Command ID
 
 ```
-EEID_HEADING_3 (3896)```
+EEID_HEADING_3 (3896)
+```
 
 ## Macros
 

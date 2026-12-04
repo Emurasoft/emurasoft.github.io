@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MOST_RECENT_CLOSED_FILE (4583)```
+EEID_MOST_RECENT_CLOSED_FILE (4583)
+```
 
 ## マクロ
 

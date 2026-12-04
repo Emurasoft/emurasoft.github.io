@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_DELETE_LEFT_LINE (4302)```
+EEID_DELETE_LEFT_LINE (4302)
+```
 
 ## 매크로
 

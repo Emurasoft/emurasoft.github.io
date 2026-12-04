@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_FILE_SAVE_ALL_AS (3843)```
+EEID_FILE_SAVE_ALL_AS (3843)
+```
 
 ## 宏
 

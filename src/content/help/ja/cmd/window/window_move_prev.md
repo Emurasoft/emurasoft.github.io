@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_MOVE_PREV (4383)```
+EEID_WINDOW_MOVE_PREV (4383)
+```
 
 ## マクロ
 

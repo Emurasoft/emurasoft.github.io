@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_INSERT_TILDE (4306)```
+EEID_INSERT_TILDE (4306)
+```
 
 ## 巨集
 

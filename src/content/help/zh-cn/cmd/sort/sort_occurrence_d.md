@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SORT_OCCURRENCE_D (4002)```
+EEID_SORT_OCCURRENCE_D (4002)
+```
 
 ## 宏
 

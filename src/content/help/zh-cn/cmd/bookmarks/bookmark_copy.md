@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_BOOKMARK_COPY (3853)```
+EEID_BOOKMARK_COPY (3853)
+```
 
 ## 宏
 

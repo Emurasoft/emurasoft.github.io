@@ -19,7 +19,8 @@ button at the left side of a text line. A plug-in for outlining is necessary to 
 ## Plug-in Command ID
 
 ```
-EEID_OUTLINE_TOGGLE_LINE (4412)```
+EEID_OUTLINE_TOGGLE_LINE (4412)
+```
 
 ## Macros
 

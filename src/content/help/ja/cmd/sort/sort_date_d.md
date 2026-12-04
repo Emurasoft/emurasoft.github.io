@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SORT_DATE_D (3973)```
+EEID_SORT_DATE_D (3973)
+```
 
 ## マクロ
 

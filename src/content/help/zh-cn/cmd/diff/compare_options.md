@@ -22,7 +22,8 @@
 ## 插件命令ID
 
 ```
-EEID_COMPARE_OPTIONS (4493)```
+EEID_COMPARE_OPTIONS (4493)
+```
 
 ## 宏
 

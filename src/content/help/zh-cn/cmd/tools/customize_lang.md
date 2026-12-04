@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_LANG (9047)```
+EEID_CUSTOMIZE_LANG (9047)
+```
 
 ## 宏
 

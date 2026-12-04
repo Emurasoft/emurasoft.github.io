@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_HEADING_RESET (3882)```
+EEID_HEADING_RESET (3882)
+```
 
 ## マクロ
 

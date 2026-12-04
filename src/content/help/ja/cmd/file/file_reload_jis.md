@@ -24,7 +24,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FILE_RELOAD_JIS (4111)```
+EEID_FILE_RELOAD_JIS (4111)
+```
 
 ## マクロ
 

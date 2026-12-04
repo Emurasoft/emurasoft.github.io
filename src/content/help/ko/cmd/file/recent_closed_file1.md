@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-From EEID_RECENT_CLOSED_FILE1 through EEID_RECENT_CLOSED_FILE1 + 63 (from 4800 through 4800 + 63)```
+From EEID_RECENT_CLOSED_FILE1 through EEID_RECENT_CLOSED_FILE1 + 63 (from 4800 through 4800 + 63)
+```
 
 ## 매크로
 

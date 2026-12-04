@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_NEW_PASTE_PREFIX (4271)```
+EEID_NEW_PASTE_PREFIX (4271)
+```
 
 ## マクロ
 

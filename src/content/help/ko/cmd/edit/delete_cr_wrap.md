@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_DELETE_CR_WRAP (4144)```
+EEID_DELETE_CR_WRAP (4144)
+```
 
 ## 매크로
 

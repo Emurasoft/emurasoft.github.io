@@ -19,7 +19,8 @@ Shows or hides the macros toolbar. The macros toolbar displays all defined My Ma
 ## Plug-in Command ID
 
 ```
-EEID_SHOW_MACROS_BAR (4421)```
+EEID_SHOW_MACROS_BAR (4421)
+```
 
 ## Macros
 

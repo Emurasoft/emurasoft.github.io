@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_PROPERTY_SPELL (8975)```
+EEID_PROPERTY_SPELL (8975)
+```
 
 ## 巨集
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_EXTRACT_COLUMNS (3930)```
+EEID_EXTRACT_COLUMNS (3930)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SYNC_VERT (4505)```
+EEID_SYNC_VERT (4505)
+```
 
 ## 매크로
 

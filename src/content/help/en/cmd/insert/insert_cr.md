@@ -23,7 +23,8 @@ current line.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_CR (4145)```
+EEID_INSERT_CR (4145)
+```
 
 ## Macros
 

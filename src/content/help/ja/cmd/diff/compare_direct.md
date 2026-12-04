@@ -21,7 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_COMPARE_DIRECT (4492)```
+EEID_COMPARE_DIRECT (4492)
+```
 
 ## マクロ
 

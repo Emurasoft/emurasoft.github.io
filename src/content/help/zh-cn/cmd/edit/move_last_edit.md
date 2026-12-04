@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_MOVE_LAST_EDIT (4345)```
+EEID_MOVE_LAST_EDIT (4345)
+```
 
 ## 宏
 

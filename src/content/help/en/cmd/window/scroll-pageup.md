@@ -19,7 +19,8 @@ Scrolls the document up by one page.
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_PAGE_UP (3866)```
+EEID_SCROLL_PAGE_UP (3866)
+```
 
 ## Macros
 

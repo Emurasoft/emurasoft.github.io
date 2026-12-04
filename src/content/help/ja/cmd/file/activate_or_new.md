@@ -19,7 +19,8 @@ EmEditorをアクティブにするか、または新規にファイルを作成
 ## プラグイン コマンド ID
 
 ```
-EEID_SAVE_WORKSPACE_QUIT_ALL（4332）```
+EEID_SAVE_WORKSPACE_QUIT_ALL（4332）
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SEL_TRIM_RIGHT (4016)```
+EEID_SEL_TRIM_RIGHT (4016)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_REMOVE_EMPTY_COLUMNS (4062)```
+EEID_REMOVE_EMPTY_COLUMNS (4062)
+```
 
 ## 巨集
 

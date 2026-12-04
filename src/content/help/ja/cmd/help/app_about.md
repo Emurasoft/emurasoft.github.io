@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_APP_ABOUT (4250)```
+EEID_APP_ABOUT (4250)
+```
 
 ## マクロ
 

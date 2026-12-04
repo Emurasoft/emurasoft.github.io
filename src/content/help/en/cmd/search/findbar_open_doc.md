@@ -18,7 +18,8 @@ Toggles the Search All Open Documents button on the Find toolbar. Using the **Fi
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_OPEN_DOC (4572)```
+EEID_FINDBAR_OPEN_DOC (4572)
+```
 
 ## Macros
 

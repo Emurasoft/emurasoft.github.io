@@ -20,7 +20,8 @@ Counts matches of all markers in the current document.
 ## Plug-in Command ID
 
 ```
-EEID_MARKER_COUNT_MATCHES (4042)```
+EEID_MARKER_COUNT_MATCHES (4042)
+```
 
 ## Macros
 

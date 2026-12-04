@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_NEW_PASTE_PREFIX (4271)```
+EEID_NEW_PASTE_PREFIX (4271)
+```
 
 ## 매크로
 

@@ -19,7 +19,8 @@ Moves to the left edge of the current data region.
 ## Plug-in Command ID
 
 ```
-EEID_LEFT_EDGE (4018)```
+EEID_LEFT_EDGE (4018)
+```
 
 ## Macros
 

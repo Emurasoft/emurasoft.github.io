@@ -23,7 +23,8 @@ entire document, but this command does not extend the selection.
 ## Plug-in Command ID
 
 ```
-EEID_TAB_TO_SPACE (4253)```
+EEID_TAB_TO_SPACE (4253)
+```
 
 ## Macros
 

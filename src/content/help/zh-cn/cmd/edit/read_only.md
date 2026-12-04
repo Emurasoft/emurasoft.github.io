@@ -22,7 +22,8 @@
 ## 插件命令ID
 
 ```
-EEID_READ_ONLY (4113)```
+EEID_READ_ONLY (4113)
+```
 
 ## 宏
 

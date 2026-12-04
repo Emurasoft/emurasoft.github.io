@@ -20,7 +20,8 @@ Specifies options for the Extract Matched Strings command.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_EXTRACT_OPTIONS (4086)```
+EEID_FILTERBAR_EXTRACT_OPTIONS (4086)
+```
 
 ## Macros
 

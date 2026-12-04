@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_UNICODE_NORM_FKD (4056)```
+EEID_UNICODE_NORM_FKD (4056)
+```
 
 ## マクロ
 

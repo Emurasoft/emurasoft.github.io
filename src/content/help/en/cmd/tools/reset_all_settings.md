@@ -20,7 +20,8 @@ Resets all EmEditor settings and restarts EmEditor.
 ## Plug-in Command ID
 
 ```
-EEID_RESET_ALL (3860)```
+EEID_RESET_ALL (3860)
+```
 
 ## Macros
 

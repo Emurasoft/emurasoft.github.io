@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_NEW_GROUP_CASCADE (4393)```
+EEID_NEW_GROUP_CASCADE (4393)
+```
 
 ## 매크로
 

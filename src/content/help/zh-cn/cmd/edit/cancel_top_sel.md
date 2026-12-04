@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_CANCEL_TOP_SEL (4030)```
+EEID_CANCEL_TOP_SEL (4030)
+```
 
 ## 宏
 

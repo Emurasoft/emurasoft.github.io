@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_VIEW_STATUS_BAR (4212)```
+EEID_VIEW_STATUS_BAR (4212)
+```
 
 ## 巨集
 

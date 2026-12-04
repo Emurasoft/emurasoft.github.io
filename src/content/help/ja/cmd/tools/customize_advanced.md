@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_ADVANCED (9046)```
+EEID_CUSTOMIZE_ADVANCED (9046)
+```
 
 ## マクロ
 

@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-From EEID_FILE_MRU_FILE1 through EEID_FILE_MRU_FILE1 + 63 (from 4609```
+From EEID_FILE_MRU_FILE1 through EEID_FILE_MRU_FILE1 + 63 (from 4609
+```
 through 4609 + 63)
 
 ## 매크로

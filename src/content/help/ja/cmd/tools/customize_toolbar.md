@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_TOOLBAR (4224)```
+EEID_CUSTOMIZE_TOOLBAR (4224)
+```
 
 ## マクロ
 

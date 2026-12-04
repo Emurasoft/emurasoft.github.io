@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_REMOVE_EMPTY_COLUMNS (4062)```
+EEID_REMOVE_EMPTY_COLUMNS (4062)
+```
 
 ## 宏
 

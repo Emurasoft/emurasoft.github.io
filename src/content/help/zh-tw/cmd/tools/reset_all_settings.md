@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_RESET_ALL (3860)```
+EEID_RESET_ALL (3860)
+```
 
 ## 巨集
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_MOUSE (9052)```
+EEID_CUSTOMIZE_MOUSE (9052)
+```
 
 ## 巨集
 

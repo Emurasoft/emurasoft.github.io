@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_MOUSE (9052)```
+EEID_CUSTOMIZE_MOUSE (9052)
+```
 
 ## 매크로
 

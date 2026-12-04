@@ -20,7 +20,8 @@ Extends the vertical selection down one line.
 ## Plug-in Command ID
 
 ```
-EEID_BOX_EXTEND_DOWN (4028)```
+EEID_BOX_EXTEND_DOWN (4028)
+```
 
 ## Macros
 

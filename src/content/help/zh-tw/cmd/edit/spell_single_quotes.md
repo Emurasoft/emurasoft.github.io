@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SPELL_SINGLE_QUOTES (4514)```
+EEID_SPELL_SINGLE_QUOTES (4514)
+```
 
 ## 巨集
 

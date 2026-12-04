@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SHIFT_LOGICAL_HOME_TEXT (4334)```
+EEID_SHIFT_LOGICAL_HOME_TEXT (4334)
+```
 
 ## 巨集
 

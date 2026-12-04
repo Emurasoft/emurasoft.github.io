@@ -19,7 +19,8 @@ Shows the entire minimap.
 ## Plug-in Command ID
 
 ```
-EEID_MINIMAP_ENTIRE_MAP (3978)```
+EEID_MINIMAP_ENTIRE_MAP (3978)
+```
 
 ## Macros
 

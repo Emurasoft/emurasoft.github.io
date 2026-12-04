@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_CLEAR_VISIT_HISTORY (3947)```
+EEID_CLEAR_VISIT_HISTORY (3947)
+```
 
 ## 宏
 

@@ -22,7 +22,8 @@ only or CR+LF. This command always inserts CR+LF no matter what newline characte
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_CR_LF (4274)```
+EEID_INSERT_CR_LF (4274)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_VERTICAL_SELECTION (3889)```
+EEID_VERTICAL_SELECTION (3889)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@ CSV文書の上下隣の重複したセルを結合します。
 ## プラグイン コマンド ID
 
 ```
-EEID_COMBINE_LINES (4060)```
+EEID_COMBINE_LINES (4060)
+```
 
 ## マクロ
 

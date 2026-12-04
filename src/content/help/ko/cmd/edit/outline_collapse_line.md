@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_OUTLINE_COLLAPSE_LINE (4413)```
+EEID_OUTLINE_COLLAPSE_LINE (4413)
+```
 
 ## 매크로
 

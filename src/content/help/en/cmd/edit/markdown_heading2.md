@@ -19,7 +19,8 @@ Sets the current line as heading level 2.
 ## Plug-in Command ID
 
 ```
-EEID_MARKDOWN_HEADING2 (23258)```
+EEID_MARKDOWN_HEADING2 (23258)
+```
 
 ## Macros
 

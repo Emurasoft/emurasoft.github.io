@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SYNC_VERT (4505)```
+EEID_SYNC_VERT (4505)
+```
 
 ## 巨集
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SYNC_SCROLL_OPTIONS (4496)```
+EEID_SYNC_SCROLL_OPTIONS (4496)
+```
 
 ## マクロ
 

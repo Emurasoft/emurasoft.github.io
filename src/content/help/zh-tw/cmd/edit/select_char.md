@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SELECT_CHAR (4153)```
+EEID_SELECT_CHAR (4153)
+```
 
 ## 巨集
 

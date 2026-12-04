@@ -22,7 +22,8 @@ only selected if the cursor is placed before the white space.
 ## Plug-in Command ID
 
 ```
-EEID_SELECT_WORD (4251)```
+EEID_SELECT_WORD (4251)
+```
 
 ## Macros
 

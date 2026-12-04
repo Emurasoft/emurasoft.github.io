@@ -39,7 +39,8 @@ file will be the encoding displayed in the status bar.
 ## Plug-in Command ID
 
 ```
-EEID_FIND_NEXT_UNICODE (4375)```
+EEID_FIND_NEXT_UNICODE (4375)
+```
 
 ## Macros
 

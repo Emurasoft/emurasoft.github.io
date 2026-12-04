@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_BOX_EXTEND_LEFT (4026)```
+EEID_BOX_EXTEND_LEFT (4026)
+```
 
 ## マクロ
 

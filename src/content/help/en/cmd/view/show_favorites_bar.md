@@ -19,7 +19,8 @@ Shows or hides the favorites toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_SHOW_FAVORITES_BAR (23251)```
+EEID_SHOW_FAVORITES_BAR (23251)
+```
 
 ## Macros
 

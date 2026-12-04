@@ -20,7 +20,8 @@ or beginning of the document is reached during a **Find Next** or **Find Previou
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_AROUND (4577)```
+EEID_FINDBAR_AROUND (4577)
+```
 
 ## Macros
 

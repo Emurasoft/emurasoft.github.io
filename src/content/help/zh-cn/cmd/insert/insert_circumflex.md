@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_INSERT_CIRCUMFLEX (4305)```
+EEID_INSERT_CIRCUMFLEX (4305)
+```
 
 ## 宏
 

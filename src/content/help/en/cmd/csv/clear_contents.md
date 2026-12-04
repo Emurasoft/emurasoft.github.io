@@ -19,7 +19,8 @@ Clear the contents of the selection in the CSV document.
 ## Plug-in Command ID
 
 ```
-EEID_CLEAR_CONTENTS (4033)```
+EEID_CLEAR_CONTENTS (4033)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@ Extends the selection to the next node while outlining is displayed. A plug-in f
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_NEXT_NODE (4417)```
+EEID_SHIFT_NEXT_NODE (4417)
+```
 
 ## Macros
 

@@ -21,7 +21,8 @@ dialog box.
 ## Plug-in Command ID
 
 ```
-EEID_PROPERTY_FILE_NEW (8978)```
+EEID_PROPERTY_FILE_NEW (8978)
+```
 
 ## Macros
 

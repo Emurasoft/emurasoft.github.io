@@ -19,7 +19,8 @@ Sorts by similarity to the current line of the current column.
 ## Plug-in Command ID
 
 ```
-EEID_SORT_SIMILARITY (23286)```
+EEID_SORT_SIMILARITY (23286)
+```
 
 ## Macros
 

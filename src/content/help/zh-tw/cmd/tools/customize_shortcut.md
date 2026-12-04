@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_SHORTCUT (9048)```
+EEID_CUSTOMIZE_SHORTCUT (9048)
+```
 
 ## 巨集
 

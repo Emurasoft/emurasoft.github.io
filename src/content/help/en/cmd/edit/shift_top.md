@@ -20,7 +20,8 @@ Extends the selection to the top of the document.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_TOP (4184)```
+EEID_SHIFT_TOP (4184)
+```
 
 ## Macros
 

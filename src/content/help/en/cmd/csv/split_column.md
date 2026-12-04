@@ -19,7 +19,8 @@ This command displays the [**Split Columns** dialog box](../../dlg/split_column/
 ## Plug-in Command ID
 
 ```
-EEID_SPLIT_COLUMN (4057)```
+EEID_SPLIT_COLUMN (4057)
+```
 
 ## Macros
 

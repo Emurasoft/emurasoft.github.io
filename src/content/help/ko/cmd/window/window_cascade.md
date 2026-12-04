@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_CASCADE (4241)```
+EEID_WINDOW_CASCADE (4241)
+```
 
 ## 매크로
 

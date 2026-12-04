@@ -19,7 +19,8 @@ Resets column headings.
 ## Plug-in Command ID
 
 ```
-EEID_HEADING_RESET (3882)```
+EEID_HEADING_RESET (3882)
+```
 
 ## Macros
 

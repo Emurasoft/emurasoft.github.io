@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_SPELL_SUGGEST 到 EEID_SPELL_SUGGEST + 31 (從 8768 到 8768 + 31)```
+從 EEID_SPELL_SUGGEST 到 EEID_SPELL_SUGGEST + 31 (從 8768 到 8768 + 31)
+```
 
 ## 巨集
 

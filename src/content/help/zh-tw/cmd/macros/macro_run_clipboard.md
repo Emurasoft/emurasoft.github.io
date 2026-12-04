@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_MACRO_RUN_CLIPBOARD (4074)```
+EEID_MACRO_RUN_CLIPBOARD (4074)
+```
 
 ## 巨集
 

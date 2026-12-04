@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SHOW_MARKERS_BAR (4561)```
+EEID_SHOW_MARKERS_BAR (4561)
+```
 
 ## 巨集
 

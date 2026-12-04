@@ -20,7 +20,8 @@ This command opens a workspace file to restore the full path names, the cursor p
 ## Plug-in Command ID
 
 ```
-EEID_WORKSPACE_OPEN (3924)```
+EEID_WORKSPACE_OPEN (3924)
+```
 
 ## Macros
 

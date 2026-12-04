@@ -21,7 +21,8 @@ the
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_UP (4170)```
+EEID_SCROLL_UP (4170)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@ Displays the Markers page of the [**Customize** dialog box](../../dlg/customize/
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_MARKERS (4562)```
+EEID_CUSTOMIZE_MARKERS (4562)
+```
 
 ## Macros
 

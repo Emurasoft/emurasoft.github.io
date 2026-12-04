@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SORT_ZORDER (4401)```
+EEID_SORT_ZORDER (4401)
+```
 
 ## マクロ
 

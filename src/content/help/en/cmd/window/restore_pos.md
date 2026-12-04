@@ -23,7 +23,8 @@ This command restores the window to the previously saved position. Before this c
 ## Plug-in Command ID
 
 ```
-EEID_RESTORE_POS (4406)```
+EEID_RESTORE_POS (4406)
+```
 
 ## Macros
 

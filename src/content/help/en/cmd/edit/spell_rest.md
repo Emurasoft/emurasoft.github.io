@@ -20,7 +20,8 @@ Checks spelling in the rest of the document. Misspelled words will be underlined
 ## Plug-in Command ID
 
 ```
-EEID_SPELL_REST (4521)```
+EEID_SPELL_REST (4521)
+```
 
 ## Macros
 

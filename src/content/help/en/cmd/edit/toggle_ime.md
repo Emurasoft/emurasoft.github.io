@@ -19,7 +19,8 @@ Enables or disables the Input Method Editor for Far East languages.
 ## Plug-in Command ID
 
 ```
-EEID_TOGGLE_IME (4198)```
+EEID_TOGGLE_IME (4198)
+```
 
 ## Macros
 

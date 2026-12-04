@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SORT_SIMILARITY (23286)```
+EEID_SORT_SIMILARITY (23286)
+```
 
 ## 宏
 

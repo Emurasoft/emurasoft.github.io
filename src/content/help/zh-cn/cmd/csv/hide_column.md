@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_HIDE_COLUMN (4087)```
+EEID_HIDE_COLUMN (4087)
+```
 
 ## 宏
 

@@ -20,7 +20,8 @@ Inverts the selection.
 ## Plug-in Command ID
 
 ```
-EEID_INVERT_SELECTION (4065)```
+EEID_INVERT_SELECTION (4065)
+```
 
 ## Macros
 

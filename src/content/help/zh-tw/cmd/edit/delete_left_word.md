@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_DELETE_LEFT_WORD (4280)```
+EEID_DELETE_LEFT_WORD (4280)
+```
 
 ## 巨集
 

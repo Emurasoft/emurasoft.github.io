@@ -20,7 +20,8 @@ match to the method used at the current line.
 ## Plug-in Command ID
 
 ```
-EEID_SPLIT_LINES (4379)```
+EEID_SPLIT_LINES (4379)
+```
 
 ## Macros
 

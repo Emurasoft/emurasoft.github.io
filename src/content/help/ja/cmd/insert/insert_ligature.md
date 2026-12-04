@@ -19,7 +19,8 @@ a, o, s, A, O を続けて合字を挿入します。
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_LIGATURE (4309)```
+EEID_INSERT_LIGATURE (4309)
+```
 
 ## マクロ
 

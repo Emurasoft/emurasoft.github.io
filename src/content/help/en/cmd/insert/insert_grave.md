@@ -22,7 +22,8 @@ by typing \`; or a double quotation mark (“) by typing ".
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_GRAVE (4303)```
+EEID_INSERT_GRAVE (4303)
+```
 
 ## Macros
 

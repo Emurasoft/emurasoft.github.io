@@ -19,7 +19,8 @@ S현재 창을 수평으로 분할한 후 분할된 위치를 고정합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_SPLIT_HORZ_FIX (4335)```
+EEID_WINDOW_SPLIT_HORZ_FIX (4335)
+```
 
 ## 매크로
 

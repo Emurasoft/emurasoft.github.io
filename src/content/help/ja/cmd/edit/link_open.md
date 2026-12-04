@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_LINK_OPEN (4141)```
+EEID_LINK_OPEN (4141)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@ Apply Unicode Normalization Form D (Canonical Decomposition) defined in " [Unico
 ## Plug-in Command ID
 
 ```
-EEID_UNICODE_NORM_FD (4054)```
+EEID_UNICODE_NORM_FD (4054)
+```
 
 ## Macros
 

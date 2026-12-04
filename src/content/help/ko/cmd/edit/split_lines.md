@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SPLIT_LINES (4379)```
+EEID_SPLIT_LINES (4379)
+```
 
 ## 매크로
 

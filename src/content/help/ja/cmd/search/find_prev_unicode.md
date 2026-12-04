@@ -22,7 +22,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FIND_PREV_UNICODE (4376)```
+EEID_FIND_PREV_UNICODE (4376)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@ Checks spelling in tags. Misspelled words will be underlined in red.
 ## Plug-in Command ID
 
 ```
-EEID_SPELL_TAGS (4518)```
+EEID_SPELL_TAGS (4518)
+```
 
 ## Macros
 

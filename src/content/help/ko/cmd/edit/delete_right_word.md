@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_DELETE_RIGHT_WORD (4275)```
+EEID_DELETE_RIGHT_WORD (4275)
+```
 
 ## 매크로
 

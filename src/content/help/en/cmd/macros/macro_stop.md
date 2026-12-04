@@ -20,7 +20,8 @@ Stops macro.
 ## Plug-in Command ID
 
 ```
-EEID_MACRO_STOP (4066)```
+EEID_MACRO_STOP (4066)
+```
 
 ## Macros
 

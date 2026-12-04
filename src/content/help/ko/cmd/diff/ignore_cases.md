@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_IGNORE_CASES (4501)```
+EEID_IGNORE_CASES (4501)
+```
 
 ## 매크로
 

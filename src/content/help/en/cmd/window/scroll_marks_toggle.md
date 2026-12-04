@@ -19,7 +19,8 @@ Toggles the markers on the vertical scroll bar.
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_MARKS_TOGGLE (3989)```
+EEID_SCROLL_MARKS_TOGGLE (3989)
+```
 
 ## Macros
 

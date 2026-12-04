@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_OUTLINE_BAR (3872)```
+EEID_OUTLINE_BAR (3872)
+```
 
 ## マクロ
 

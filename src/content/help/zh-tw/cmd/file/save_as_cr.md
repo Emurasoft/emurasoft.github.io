@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SAVE_AS_CR (4106)```
+EEID_SAVE_AS_CR (4106)
+```
 
 ## 巨集
 

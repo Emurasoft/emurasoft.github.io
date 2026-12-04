@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_TOGGLE_OUTPUT_SHORTCUTS (4549)```
+EEID_TOGGLE_OUTPUT_SHORTCUTS (4549)
+```
 
 ## マクロ
 

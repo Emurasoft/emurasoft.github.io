@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_NEW_TRAY_ICON (4121)```
+EEID_NEW_TRAY_ICON (4121)
+```
 
 ## 매크로
 

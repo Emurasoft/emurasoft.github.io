@@ -20,7 +20,8 @@ Displays the [**Customize Tray Icon** dialog box](../../dlg/tray/index), where y
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_TRAY (4273)```
+EEID_CUSTOMIZE_TRAY (4273)
+```
 
 ## Macros
 

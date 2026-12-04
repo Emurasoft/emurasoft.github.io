@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_SPLIT (4240)```
+EEID_WINDOW_SPLIT (4240)
+```
 
 ## 매크로
 

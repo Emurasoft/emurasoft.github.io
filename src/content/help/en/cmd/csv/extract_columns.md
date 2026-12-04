@@ -20,7 +20,8 @@ will be displayed upon executing this command, where you can set options.
 ## Plug-in Command ID
 
 ```
-EEID_EXTRACT_COLUMNS (3930)```
+EEID_EXTRACT_COLUMNS (3930)
+```
 
 ## Macros
 

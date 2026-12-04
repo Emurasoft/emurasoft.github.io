@@ -20,7 +20,8 @@ I, O, U or Y.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_DIAERESIS (4307)```
+EEID_INSERT_DIAERESIS (4307)
+```
 
 ## Macros
 

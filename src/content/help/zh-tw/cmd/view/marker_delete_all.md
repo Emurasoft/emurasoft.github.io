@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_MARKER_DELETE_ALL (4587)```
+EEID_MARKER_DELETE_ALL (4587)
+```
 
 ## 巨集
 

@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_LANG (9047)```
+EEID_CUSTOMIZE_LANG (9047)
+```
 
 ## 매크로
 

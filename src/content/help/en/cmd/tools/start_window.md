@@ -20,7 +20,8 @@ Displays the Start window.
 ## Plug-in Command ID
 
 ```
-EEID_START_WINDOW (3948)```
+EEID_START_WINDOW (3948)
+```
 
 ## Macros
 

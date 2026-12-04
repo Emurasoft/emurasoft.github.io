@@ -19,7 +19,8 @@ HTMLフォーマットで貼り付けます。
 ## プラグイン コマンド ID
 
 ```
-EEID_PASTE_HTML (4071)```
+EEID_PASTE_HTML (4071)
+```
 
 ## マクロ
 

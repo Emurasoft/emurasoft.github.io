@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FINDBAR_CASE (4573)```
+EEID_FINDBAR_CASE (4573)
+```
 
 ## 매크로
 

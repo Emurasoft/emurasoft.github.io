@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_BOOKMARK_COPY (3853)```
+EEID_BOOKMARK_COPY (3853)
+```
 
 ## 매크로
 

@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_COPYRIGHT (4314)```
+EEID_INSERT_COPYRIGHT (4314)
+```
 
 ## 매크로
 

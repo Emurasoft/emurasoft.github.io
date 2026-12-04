@@ -22,7 +22,8 @@ a tab, which can be set in the [**Tab/Indent** dialog box](../../dlg/properties/
 ## Plug-in Command ID
 
 ```
-EEID_SPACE_TO_TAB (4355)```
+EEID_SPACE_TO_TAB (4355)
+```
 
 ## Macros
 

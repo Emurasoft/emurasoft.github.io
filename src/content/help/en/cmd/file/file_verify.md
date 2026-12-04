@@ -19,7 +19,8 @@ This command displays the **[File Verification Results](../../dlg/file_verify_re
 ## Plug-in Command ID
 
 ```
-EEID_FILE_VERIFY (23279)```
+EEID_FILE_VERIFY (23279)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@ Shows hyperlinks to tags. If you **Find in Files** and save the result file, and
 ## Plug-in Command ID
 
 ```
-EEID_TAG_LINKS (23241)```
+EEID_TAG_LINKS (23241)
+```
 
 ## Macros
 

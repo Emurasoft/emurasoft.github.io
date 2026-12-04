@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_MACRO (4350)```
+EEID_CUSTOMIZE_MACRO (4350)
+```
 
 ## マクロ
 

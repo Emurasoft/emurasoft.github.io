@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_PREV_WINDOW (4246)```
+EEID_PREV_WINDOW (4246)
+```
 
 ## 매크로
 

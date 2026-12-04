@@ -19,7 +19,8 @@ Shows or hides the Markdown/HTML toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_SHOW_MARKDOWN_BAR (23274)```
+EEID_SHOW_MARKDOWN_BAR (23274)
+```
 
 ## Macros
 

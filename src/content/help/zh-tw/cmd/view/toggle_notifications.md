@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_TOGGLE_NOTIFICATIONS (4061)```
+EEID_TOGGLE_NOTIFICATIONS (4061)
+```
 
 ## 巨集
 

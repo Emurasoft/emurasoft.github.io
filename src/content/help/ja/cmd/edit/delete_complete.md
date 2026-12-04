@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_DELETE_COMPLETE (3961)```
+EEID_DELETE_COMPLETE (3961)
+```
 
 ## マクロ
 

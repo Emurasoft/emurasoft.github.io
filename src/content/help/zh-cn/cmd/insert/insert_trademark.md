@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_INSERT_TRADEMARK (4316)```
+EEID_INSERT_TRADEMARK (4316)
+```
 
 ## 宏
 

@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_EDIT_CUT_SEL (4444)```
+EEID_EDIT_CUT_SEL (4444)
+```
 
 ## 매크로
 

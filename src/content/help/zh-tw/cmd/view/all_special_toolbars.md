@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_ALL_SPECIAL_TOOLBARS (4069)```
+EEID_ALL_SPECIAL_TOOLBARS (4069)
+```
 
 ## 巨集
 

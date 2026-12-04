@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PROPERTY_SPELL (8975)```
+EEID_PROPERTY_SPELL (8975)
+```
 
 ## マクロ
 

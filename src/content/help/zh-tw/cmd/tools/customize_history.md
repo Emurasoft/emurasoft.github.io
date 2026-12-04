@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_HISTORY (9042)```
+EEID_CUSTOMIZE_HISTORY (9042)
+```
 
 ## 巨集
 

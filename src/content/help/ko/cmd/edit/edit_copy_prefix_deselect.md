@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_EDIT_COPY_PREFIX_DESELECT (4131)```
+EEID_EDIT_COPY_PREFIX_DESELECT (4131)
+```
 
 ## 매크로
 

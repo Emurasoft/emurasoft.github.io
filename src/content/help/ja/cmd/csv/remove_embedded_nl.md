@@ -19,7 +19,8 @@ CSV文書の埋め込み改行コードを削除します。
 ## プラグイン コマンド ID
 
 ```
-EEID_REMOVE_EMBEDDED_NL (3922)```
+EEID_REMOVE_EMBEDDED_NL (3922)
+```
 
 ## マクロ
 

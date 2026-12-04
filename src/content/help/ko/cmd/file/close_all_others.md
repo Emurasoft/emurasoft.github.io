@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CLOSE_ALL_OTHERS (4384)```
+EEID_CLOSE_ALL_OTHERS (4384)
+```
 
 ## 매크로
 

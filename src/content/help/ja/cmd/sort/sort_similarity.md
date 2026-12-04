@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SORT_SIMILARITY (23286)```
+EEID_SORT_SIMILARITY (23286)
+```
 
 ## マクロ
 

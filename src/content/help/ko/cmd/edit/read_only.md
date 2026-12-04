@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_READ_ONLY (4113)```
+EEID_READ_ONLY (4113)
+```
 
 ## 매크로
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_VIEW_EOF (4533)```
+EEID_VIEW_EOF (4533)
+```
 
 ## 宏
 

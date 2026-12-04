@@ -19,7 +19,8 @@ Selects all the occurrences of the specified text in the current document.
 ## Plug-in Command ID
 
 ```
-EEID_SELECT_ALL_OCCURRENCES (4603)```
+EEID_SELECT_ALL_OCCURRENCES (4603)
+```
 
 ## Macros
 

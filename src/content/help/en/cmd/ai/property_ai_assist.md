@@ -19,7 +19,8 @@ Displays the [**AI Assist** page](../../dlg/properties/ai_assist/index) of the *
 ## Plug-in Command ID
 
 ```
-EEID_PROPERTY_AI_ASSIST (8983)```
+EEID_PROPERTY_AI_ASSIST (8983)
+```
 
 ## Macros
 

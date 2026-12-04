@@ -23,7 +23,8 @@ characters and the selection.
 ## Plug-in Command ID
 
 ```
-EEID_CONVERT (4148)```
+EEID_CONVERT (4148)
+```
 
 ## Macros
 

@@ -21,7 +21,8 @@ CR のみ (Macintosh 形式) で保存します。
 ## プラグイン コマンド ID
 
 ```
-EEID_SAVE_AS_CR (4106)```
+EEID_SAVE_AS_CR (4106)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@ Unhides the selected columns or current column.
 ## Plug-in Command ID
 
 ```
-EEID_UNHIDE_COLUMN (4088)```
+EEID_UNHIDE_COLUMN (4088)
+```
 
 ## Macros
 

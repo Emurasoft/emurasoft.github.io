@@ -21,7 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PREV_WINDOW (4246)```
+EEID_PREV_WINDOW (4246)
+```
 
 ## マクロ
 

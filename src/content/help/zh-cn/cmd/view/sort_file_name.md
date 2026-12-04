@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SORT_FILE_NAME (4398)```
+EEID_SORT_FILE_NAME (4398)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_CLOSE_DESKTOP (3935)```
+EEID_CLOSE_DESKTOP (3935)
+```
 
 ## 宏
 

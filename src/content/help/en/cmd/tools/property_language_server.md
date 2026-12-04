@@ -22,7 +22,8 @@ dialog box.
 ## Plug-in Command ID
 
 ```
-EEID_PROPERTY_LANGUAGE_SERVER (8982)```
+EEID_PROPERTY_LANGUAGE_SERVER (8982)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@ CSV文書の選択列を分割します。
 ## プラグイン コマンド ID
 
 ```
-EEID_SPLIT_COLUMN (4057)```
+EEID_SPLIT_COLUMN (4057)
+```
 
 ## マクロ
 

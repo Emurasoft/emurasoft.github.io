@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_BOOKMARK_GROUP_INVERT (4595)```
+EEID_BOOKMARK_GROUP_INVERT (4595)
+```
 
 ## 巨集
 

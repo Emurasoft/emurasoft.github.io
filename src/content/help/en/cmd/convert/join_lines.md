@@ -19,7 +19,8 @@ Removes newline characters at wrap points in the selection. Similar to [**Remove
 ## Plug-in Command ID
 
 ```
-EEID_JOIN_LINES (4378)```
+EEID_JOIN_LINES (4378)
+```
 
 ## Macros
 

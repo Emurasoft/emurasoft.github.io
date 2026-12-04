@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_ACUTE (4304)```
+EEID_INSERT_ACUTE (4304)
+```
 
 ## 매크로
 

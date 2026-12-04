@@ -22,7 +22,8 @@ Shows or hides the toolbar titles. The Toolbar titles include **Plug-ins**,
 ## Plug-in Command ID
 
 ```
-EEID_SHOW_BAR_TITLE (4340)```
+EEID_SHOW_BAR_TITLE (4340)
+```
 
 ## Macros
 

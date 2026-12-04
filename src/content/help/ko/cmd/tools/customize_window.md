@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_WINDOW (9043)```
+EEID_CUSTOMIZE_WINDOW (9043)
+```
 
 ## 매크로
 

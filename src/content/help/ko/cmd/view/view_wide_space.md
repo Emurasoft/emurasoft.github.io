@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_VIEW_WIDE_SPACE (4536)```
+EEID_VIEW_WIDE_SPACE (4536)
+```
 
 ## 매크로
 

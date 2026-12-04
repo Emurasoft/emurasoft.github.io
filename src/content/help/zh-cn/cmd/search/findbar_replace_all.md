@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_FINDBAR_REPLACE_ALL (4582)```
+EEID_FINDBAR_REPLACE_ALL (4582)
+```
 
 ## 宏
 

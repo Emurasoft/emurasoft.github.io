@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_MACRO (4350)```
+EEID_CUSTOMIZE_MACRO (4350)
+```
 
 ## 宏
 

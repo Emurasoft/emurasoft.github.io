@@ -20,7 +20,8 @@ Deletes any whitespace characters between the last non-whitespace character and 
 ## Plug-in Command ID
 
 ```
-EEID_TRIM_RIGHT (4278)```
+EEID_TRIM_RIGHT (4278)
+```
 
 ## Macros
 

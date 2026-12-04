@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_PROPERTY_KEYBOARD (8974)```
+EEID_PROPERTY_KEYBOARD (8974)
+```
 
 ## 매크로
 

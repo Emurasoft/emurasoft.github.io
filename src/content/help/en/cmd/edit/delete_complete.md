@@ -19,7 +19,8 @@ Deletes the selection completely.
 ## Plug-in Command ID
 
 ```
-EEID_DELETE_COMPLETE (3961)```
+EEID_DELETE_COMPLETE (3961)
+```
 
 ## Macros
 

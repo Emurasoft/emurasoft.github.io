@@ -21,7 +21,8 @@ Moves the cursor to the previous pane, if the window is split into multiple pane
 ## Plug-in Command ID
 
 ```
-EEID_PREV_PANE_OR_BAR (4553)```
+EEID_PREV_PANE_OR_BAR (4553)
+```
 
 ## Macros
 

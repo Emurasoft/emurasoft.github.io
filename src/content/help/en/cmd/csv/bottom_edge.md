@@ -19,7 +19,8 @@ Moves to the bottom edge of the current data region.
 ## Plug-in Command ID
 
 ```
-EEID_BOTTOM_EDGE (4020)```
+EEID_BOTTOM_EDGE (4020)
+```
 
 ## Macros
 

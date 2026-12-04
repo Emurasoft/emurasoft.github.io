@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_MACRON (3861)```
+EEID_INSERT_MACRON (3861)
+```
 
 ## マクロ
 

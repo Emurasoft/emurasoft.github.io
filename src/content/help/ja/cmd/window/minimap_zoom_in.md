@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MINIMAP_ZOOM_IN (3976)```
+EEID_MINIMAP_ZOOM_IN (3976)
+```
 
 ## マクロ
 

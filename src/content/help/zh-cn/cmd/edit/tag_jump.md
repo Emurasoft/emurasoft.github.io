@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_TAG_JUMP (4147)```
+EEID_TAG_JUMP (4147)
+```
 
 ## 宏
 

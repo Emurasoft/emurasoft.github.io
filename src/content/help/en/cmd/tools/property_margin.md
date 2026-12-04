@@ -21,7 +21,8 @@ dialog box.
 ## Plug-in Command ID
 
 ```
-EEID_PROPERTY_MARGIN (8960)```
+EEID_PROPERTY_MARGIN (8960)
+```
 
 ## Macros
 

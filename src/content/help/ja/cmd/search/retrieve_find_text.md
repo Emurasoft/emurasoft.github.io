@@ -21,7 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_RETRIEVE_FIND_TEXT (4325)```
+EEID_RETRIEVE_FIND_TEXT (4325)
+```
 
 ## マクロ
 

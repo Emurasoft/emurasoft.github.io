@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_BOTTOM_EDGE (4020)```
+EEID_BOTTOM_EDGE (4020)
+```
 
 ## マクロ
 

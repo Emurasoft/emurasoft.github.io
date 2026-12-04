@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_EDIT_COPY_LINK (4140)```
+EEID_EDIT_COPY_LINK (4140)
+```
 
 ## 매크로
 

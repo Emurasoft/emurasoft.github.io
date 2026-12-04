@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_BOOKMARK_PREV_AROUND (4000)```
+EEID_BOOKMARK_PREV_AROUND (4000)
+```
 
 ## 巨集
 

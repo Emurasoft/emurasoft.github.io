@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_ESCAPE (4187)```
+EEID_ESCAPE (4187)
+```
 
 ## 宏
 

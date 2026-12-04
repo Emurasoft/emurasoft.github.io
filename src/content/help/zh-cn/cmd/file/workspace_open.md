@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_WORKSPACE_OPEN (3924)```
+EEID_WORKSPACE_OPEN (3924)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@ Cuts all bookmarked lines in the current document and moves them to the Clipboar
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_CUT (3852)```
+EEID_BOOKMARK_CUT (3852)
+```
 
 ## Macros
 

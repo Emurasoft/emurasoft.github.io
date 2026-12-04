@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_FORMAT_SELECTION (23245)```
+EEID_FORMAT_SELECTION (23245)
+```
 
 ## 宏
 

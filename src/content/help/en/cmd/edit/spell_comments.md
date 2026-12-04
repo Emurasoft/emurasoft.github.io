@@ -19,7 +19,8 @@ Checks spelling in comments. Misspelled words will be underlined in red.
 ## Plug-in Command ID
 
 ```
-EEID_SPELL_COMMENTS (4516)```
+EEID_SPELL_COMMENTS (4516)
+```
 
 ## Macros
 

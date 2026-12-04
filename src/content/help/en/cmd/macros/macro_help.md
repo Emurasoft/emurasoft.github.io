@@ -20,7 +20,8 @@ Displays the Macro Reference page of EmEditor Help.
 ## Plug-in Command ID
 
 ```
-EEID_MACRO_HELP (4360)```
+EEID_MACRO_HELP (4360)
+```
 
 ## Macros
 

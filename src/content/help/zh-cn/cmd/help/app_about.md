@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_APP_ABOUT (4250)```
+EEID_APP_ABOUT (4250)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_HOME_TEXT (4296)```
+EEID_HOME_TEXT (4296)
+```
 
 ## 巨集
 

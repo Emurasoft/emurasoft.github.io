@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_TERMINATE_TOOL (4451)```
+EEID_TERMINATE_TOOL (4451)
+```
 
 ## マクロ
 

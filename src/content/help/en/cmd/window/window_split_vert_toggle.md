@@ -24,7 +24,8 @@ current window.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_SPLIT_VERT_TOGGLE (4386)```
+EEID_WINDOW_SPLIT_VERT_TOGGLE (4386)
+```
 
 ## Macros
 

@@ -23,7 +23,8 @@ if the **Scroll**
 ## Plug-in Command ID
 
 ```
-EEID_PAGEUP (4162)```
+EEID_PAGEUP (4162)
+```
 
 ## Macros
 

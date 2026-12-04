@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_MOVE_PREV_GROUP (4396)```
+EEID_MOVE_PREV_GROUP (4396)
+```
 
 ## 매크로
 

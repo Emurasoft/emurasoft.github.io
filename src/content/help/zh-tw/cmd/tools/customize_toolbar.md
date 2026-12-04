@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_TOOLBAR (4224)```
+EEID_CUSTOMIZE_TOOLBAR (4224)
+```
 
 ## 巨集
 

@@ -20,7 +20,8 @@ which allows you to enter a file name to save the file as.
 ## Plug-in Command ID
 
 ```
-EEID_SAVE_AS_CR (4106)```
+EEID_SAVE_AS_CR (4106)
+```
 
 ## Macros
 

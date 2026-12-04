@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_TOGGLE_OUTPUT_SHORTCUTS (4549)```
+EEID_TOGGLE_OUTPUT_SHORTCUTS (4549)
+```
 
 ## 매크로
 

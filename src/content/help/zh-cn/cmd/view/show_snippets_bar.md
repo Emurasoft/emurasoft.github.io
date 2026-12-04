@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHOW_SNIPPETS_BAR (23287)```
+EEID_SHOW_SNIPPETS_BAR (23287)
+```
 
 ## 宏
 

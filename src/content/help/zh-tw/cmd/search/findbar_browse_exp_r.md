@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FINDBAR_BROWSE_EXP_R (4568)```
+EEID_FINDBAR_BROWSE_EXP_R (4568)
+```
 
 ## 巨集
 

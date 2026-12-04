@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_BOOKMARK_INVERT (4588)```
+EEID_BOOKMARK_INVERT (4588)
+```
 
 ## マクロ
 

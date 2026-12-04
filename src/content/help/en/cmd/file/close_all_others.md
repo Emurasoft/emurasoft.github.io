@@ -20,7 +20,8 @@ This command closes all opened files except the currently working file. If a mod
 ## Plug-in Command ID
 
 ```
-EEID_CLOSE_ALL_OTHERS (4384)```
+EEID_CLOSE_ALL_OTHERS (4384)
+```
 
 ## Macros
 

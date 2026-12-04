@@ -19,7 +19,8 @@ Sets a bookmark on the current line.
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_SET (4353)```
+EEID_BOOKMARK_SET (4353)
+```
 
 ## Macros
 

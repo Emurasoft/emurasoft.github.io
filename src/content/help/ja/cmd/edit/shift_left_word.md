@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SHIFT_LEFT_WORD (4175)```
+EEID_SHIFT_LEFT_WORD (4175)
+```
 
 ## マクロ
 

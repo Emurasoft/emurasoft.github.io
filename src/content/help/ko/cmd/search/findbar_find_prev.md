@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FINDBAR_FIND_PREV (4569)```
+EEID_FINDBAR_FIND_PREV (4569)
+```
 
 ## 매크로
 

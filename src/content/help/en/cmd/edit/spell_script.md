@@ -19,7 +19,8 @@ Checks spelling in script. Misspelled words will be underlined in red.
 ## Plug-in Command ID
 
 ```
-EEID_SPELL_SCRIPT (4517)```
+EEID_SPELL_SCRIPT (4517)
+```
 
 ## Macros
 

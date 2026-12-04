@@ -22,7 +22,8 @@ will start replacing the specified string.
 ## Plug-in Command ID
 
 ```
-EEID_EDIT_REPLACE (4201)```
+EEID_EDIT_REPLACE (4201)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@ Shows or hides user-defined guides.
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_USER_DEFINED_GUIDES (3863)```
+EEID_VIEW_USER_DEFINED_GUIDES (3863)
+```
 
 ## Macros
 

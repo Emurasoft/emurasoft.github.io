@@ -19,7 +19,8 @@
 ## 外掛程式命令 ID
 
 ```
-EEID_CUSTOMIZE_AI (9071)```
+EEID_CUSTOMIZE_AI (9071)
+```
 
 ## 巨集
 

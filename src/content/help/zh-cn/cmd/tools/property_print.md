@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_PROPERTY_PRINT (8972)```
+EEID_PROPERTY_PRINT (8972)
+```
 
 ## 宏
 

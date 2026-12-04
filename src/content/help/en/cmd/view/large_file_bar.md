@@ -22,7 +22,8 @@ If the **Fast View mode** check box is selected, the **Apply**, **Next**, and **
 ## Plug-in Command ID
 
 ```
-EEID_LARGE_FILE_BAR (4449)```
+EEID_LARGE_FILE_BAR (4449)
+```
 
 ## Macros
 

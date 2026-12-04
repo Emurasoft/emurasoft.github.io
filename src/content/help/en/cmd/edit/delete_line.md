@@ -20,7 +20,8 @@ Deletes the selected lines or one logical line at the cursor.
 ## Plug-in Command ID
 
 ```
-EEID_DELETE_LINE (4190)```
+EEID_DELETE_LINE (4190)
+```
 
 ## Macros
 

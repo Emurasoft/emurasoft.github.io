@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_LAYOUTS (9067)```
+EEID_CUSTOMIZE_LAYOUTS (9067)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PREV_LOGICAL_LINE (4269)```
+EEID_PREV_LOGICAL_LINE (4269)
+```
 
 ## マクロ
 

@@ -21,7 +21,8 @@ either every certain number of lines or before every bookmarked line. It also al
 ## Plug-in Command ID
 
 ```
-EEID_SPLIT_TO_FILES (4606)```
+EEID_SPLIT_TO_FILES (4606)
+```
 
 ## Macros
 

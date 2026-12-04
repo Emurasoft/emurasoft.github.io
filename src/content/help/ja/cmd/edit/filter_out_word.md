@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FILTER_OUT_WORD (3974)```
+EEID_FILTER_OUT_WORD (3974)
+```
 
 ## マクロ
 

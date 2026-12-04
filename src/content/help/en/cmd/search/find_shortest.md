@@ -20,7 +20,8 @@ Finds the non-empty shortest line in a non-CSV document or non-empty shortest ce
 ## Plug-in Command ID
 
 ```
-EEID_FIND_SHORTEST (4050)```
+EEID_FIND_SHORTEST (4050)
+```
 
 ## Macros
 

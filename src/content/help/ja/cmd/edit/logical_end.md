@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_LOGICAL_END (4167)```
+EEID_LOGICAL_END (4167)
+```
 
 ## マクロ
 

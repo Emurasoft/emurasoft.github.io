@@ -20,7 +20,8 @@ Sets the current font size as the default size.
 ## Plug-in Command ID
 
 ```
-EEID_SET_DEFAULT_FONT_SIZE (3877)```
+EEID_SET_DEFAULT_FONT_SIZE (3877)
+```
 
 ## Macros
 

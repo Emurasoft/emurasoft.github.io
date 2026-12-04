@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_PREV_LOGICAL_LINE (4269)```
+EEID_PREV_LOGICAL_LINE (4269)
+```
 
 ## 매크로
 

@@ -21,7 +21,8 @@ None
 ## Plug-in Command ID
 
 ```
-EEID_MOST_RECENT_CLOSED_FILE (4583)```
+EEID_MOST_RECENT_CLOSED_FILE (4583)
+```
 
 ## Macros
 

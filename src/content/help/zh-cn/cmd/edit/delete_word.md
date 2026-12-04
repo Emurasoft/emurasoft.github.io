@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_DELETE_WORD (4194)```
+EEID_DELETE_WORD (4194)
+```
 
 ## 宏
 

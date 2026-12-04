@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SPELL_HYPERLINK (4520)```
+EEID_SPELL_HYPERLINK (4520)
+```
 
 ## マクロ
 

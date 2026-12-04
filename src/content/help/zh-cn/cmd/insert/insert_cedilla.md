@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_INSERT_CEDILLA (4310)```
+EEID_INSERT_CEDILLA (4310)
+```
 
 ## 宏
 

@@ -20,7 +20,8 @@ where you can define common application settings.
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_AI (9071)```
+EEID_CUSTOMIZE_AI (9071)
+```
 
 ## Macros
 

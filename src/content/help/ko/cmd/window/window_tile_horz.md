@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_TILE_HORZ (4242)```
+EEID_WINDOW_TILE_HORZ (4242)
+```
 
 ## 매크로
 

@@ -19,7 +19,8 @@ Scrolls the document down by one page.
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_PAGE_DOWN (3867)```
+EEID_SCROLL_PAGE_DOWN (3867)
+```
 
 ## Macros
 

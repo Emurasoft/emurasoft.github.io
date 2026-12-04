@@ -20,7 +20,8 @@ Adds the selected text to the Markers list or removes the selected text from the
 ## Plug-in Command ID
 
 ```
-EEID_ADD_REMOVE_MARKER (4591)```
+EEID_ADD_REMOVE_MARKER (4591)
+```
 
 ## Macros
 

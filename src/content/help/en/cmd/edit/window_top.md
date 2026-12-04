@@ -21,7 +21,8 @@ vertical scroll position.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_TOP (4292)```
+EEID_WINDOW_TOP (4292)
+```
 
 ## Macros
 

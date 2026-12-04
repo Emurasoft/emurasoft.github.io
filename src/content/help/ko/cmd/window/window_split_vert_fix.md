@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_SPLIT_VERT_FIX (4336)```
+EEID_WINDOW_SPLIT_VERT_FIX (4336)
+```
 
 ## 매크로
 

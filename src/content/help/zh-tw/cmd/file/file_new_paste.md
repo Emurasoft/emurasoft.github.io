@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FILE_NEW_PASTE (4123)```
+EEID_FILE_NEW_PASTE (4123)
+```
 
 ## 巨集
 

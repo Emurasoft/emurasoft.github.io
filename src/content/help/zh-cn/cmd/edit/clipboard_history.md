@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_CLIPBOARD_HISTORY (4045)```
+EEID_CLIPBOARD_HISTORY (4045)
+```
 
 ## 宏
 

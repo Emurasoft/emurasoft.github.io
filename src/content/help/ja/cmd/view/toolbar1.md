@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_TOOLBAR1 から EEID_TOOLBAR1 + 255 まで (22976 から 22976 + 255 まで)```
+EEID_TOOLBAR1 から EEID_TOOLBAR1 + 255 まで (22976 から 22976 + 255 まで)
+```
 
 ## マクロ
 

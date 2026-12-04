@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_RECORD_NO_MOUSE (4424)```
+EEID_RECORD_NO_MOUSE (4424)
+```
 
 ## 宏
 

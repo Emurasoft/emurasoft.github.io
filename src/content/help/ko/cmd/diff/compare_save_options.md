@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_COMPARE_SAVE_옵션 (4508)```
+EEID_COMPARE_SAVE_옵션 (4508)
+```
 
 ## 매크로
 

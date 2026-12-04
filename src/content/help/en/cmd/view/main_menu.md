@@ -20,7 +20,8 @@ Shows or hides the main menu.
 ## Plug-in Command ID
 
 ```
-EEID_MAIN_MENU (4072)```
+EEID_MAIN_MENU (4072)
+```
 
 ## Macros
 

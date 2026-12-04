@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_MAKE_LOWER (4150)```
+EEID_MAKE_LOWER (4150)
+```
 
 ## 宏
 

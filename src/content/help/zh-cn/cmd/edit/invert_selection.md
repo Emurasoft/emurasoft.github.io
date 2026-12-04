@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_INVERT_SELECTION (4065)```
+EEID_INVERT_SELECTION (4065)
+```
 
 ## 宏
 

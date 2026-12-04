@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_REFRESH_TOOLBARS (4422)```
+EEID_REFRESH_TOOLBARS (4422)
+```
 
 ## マクロ
 

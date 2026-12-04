@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHIFT_UP (4176)```
+EEID_SHIFT_UP (4176)
+```
 
 ## 宏
 

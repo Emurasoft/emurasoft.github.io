@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_PROPERTY_AUTO_SAVE (8964)```
+EEID_PROPERTY_AUTO_SAVE (8964)
+```
 
 ## 매크로
 

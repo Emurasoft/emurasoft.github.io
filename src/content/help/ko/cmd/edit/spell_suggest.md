@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-From EEID_SPELL_SUGGEST through EEID_SPELL_SUGGEST + 31 (from 8768 through 8768 + 31)```
+From EEID_SPELL_SUGGEST through EEID_SPELL_SUGGEST + 31 (from 8768 through 8768 + 31)
+```
 
 ## 매크로
 

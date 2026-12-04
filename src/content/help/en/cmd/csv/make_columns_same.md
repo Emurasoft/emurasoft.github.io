@@ -19,7 +19,8 @@ Makes the number of columns same in a CSV document.
 ## Plug-in Command ID
 
 ```
-EEID_MAKE_COLUMNS_SAME (3993)```
+EEID_MAKE_COLUMNS_SAME (3993)
+```
 
 ## Macros
 

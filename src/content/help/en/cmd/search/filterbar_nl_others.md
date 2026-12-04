@@ -19,7 +19,8 @@ Toggles the Others command on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_NL_OTHERS (4010)```
+EEID_FILTERBAR_NL_OTHERS (4010)
+```
 
 ## Macros
 

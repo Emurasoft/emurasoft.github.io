@@ -20,7 +20,8 @@ options.
 ## Plug-in Command ID
 
 ```
-EEID_REPLACE_NEXT (4447)```
+EEID_REPLACE_NEXT (4447)
+```
 
 ## Macros
 

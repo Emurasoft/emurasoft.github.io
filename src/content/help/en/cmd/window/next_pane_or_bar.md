@@ -21,7 +21,8 @@ Moves the cursor to the next pane, if the window is split into multiple panes, o
 ## Plug-in Command ID
 
 ```
-EEID_NEXT_PANE_OR_BAR (4552)```
+EEID_NEXT_PANE_OR_BAR (4552)
+```
 
 ## Macros
 

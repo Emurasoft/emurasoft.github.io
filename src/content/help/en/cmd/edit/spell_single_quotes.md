@@ -19,7 +19,8 @@ Checks spelling in string enclosed by single quotation marks. Misspelled words w
 ## Plug-in Command ID
 
 ```
-EEID_SPELL_SINGLE_QUOTES (4514)```
+EEID_SPELL_SINGLE_QUOTES (4514)
+```
 
 ## Macros
 

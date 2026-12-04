@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_NEW_GROUP_MINIMIZE (4392)```
+EEID_NEW_GROUP_MINIMIZE (4392)
+```
 
 ## 매크로
 

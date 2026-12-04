@@ -21,7 +21,8 @@ where you can customize external tools.
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_TOOLS (4324)```
+EEID_CUSTOMIZE_TOOLS (4324)
+```
 
 ## Macros
 

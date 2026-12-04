@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_BOOKMARK_EXTRACT (4590)```
+EEID_BOOKMARK_EXTRACT (4590)
+```
 
 ## 巨集
 

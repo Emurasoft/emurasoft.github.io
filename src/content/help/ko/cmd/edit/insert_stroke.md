@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_INSERT_STROKE (4311)```
+EEID_INSERT_STROKE (4311)
+```
 
 ## 매크로
 

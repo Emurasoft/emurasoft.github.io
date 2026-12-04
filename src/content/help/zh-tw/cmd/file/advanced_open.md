@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_ADVANCED_OPEN (4051)```
+EEID_ADVANCED_OPEN (4051)
+```
 
 ## 巨集
 

@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_USER_MENU5 (4433)```
+EEID_USER_MENU5 (4433)
+```
 
 ## 宏
 

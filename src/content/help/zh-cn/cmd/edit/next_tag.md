@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_NEXT_TAG (4601)```
+EEID_NEXT_TAG (4601)
+```
 
 ## 宏
 

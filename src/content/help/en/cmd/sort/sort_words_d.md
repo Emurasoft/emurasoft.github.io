@@ -19,7 +19,8 @@ Sorts text at the current column by the number of words in descending order.
 ## Plug-in Command ID
 
 ```
-EEID_SORT_WORDS_D (3946)```
+EEID_SORT_WORDS_D (3946)
+```
 
 ## Macros
 

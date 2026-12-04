@@ -32,7 +32,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FIND_NEXT_UNICODE (4375)```
+EEID_FIND_NEXT_UNICODE (4375)
+```
 
 ## 매크로
 

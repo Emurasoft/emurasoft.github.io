@@ -19,7 +19,8 @@ Clears bookmarks on the current line.
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_RESET (4354)```
+EEID_BOOKMARK_RESET (4354)
+```
 
 ## Macros
 

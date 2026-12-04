@@ -22,7 +22,8 @@ after the word, this command extends the selection to the start of the next word
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_RIGHT_WORD (4174)```
+EEID_SHIFT_RIGHT_WORD (4174)
+```
 
 ## Macros
 

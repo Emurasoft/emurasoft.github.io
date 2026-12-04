@@ -19,7 +19,8 @@ Toggles the In the Selection Only button on the Find toolbar. When this command 
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_SEL_ONLY (4580)```
+EEID_FINDBAR_SEL_ONLY (4580)
+```
 
 ## Macros
 

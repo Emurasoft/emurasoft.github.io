@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_FINDBAR_AROUND (4577)```
+EEID_FINDBAR_AROUND (4577)
+```
 
 ## 宏
 

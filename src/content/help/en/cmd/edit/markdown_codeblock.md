@@ -19,7 +19,8 @@ Sets the current line as a code block.
 ## Plug-in Command ID
 
 ```
-EEID_MARKDOWN_CODEBLOCK (23264)```
+EEID_MARKDOWN_CODEBLOCK (23264)
+```
 
 ## Macros
 

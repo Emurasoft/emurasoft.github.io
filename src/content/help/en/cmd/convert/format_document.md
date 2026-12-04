@@ -19,7 +19,8 @@ Formats the entire document using the Language Server Protocol.
 ## Plug-in Command ID
 
 ```
-EEID_FORMAT_DOCUMENT (23244)```
+EEID_FORMAT_DOCUMENT (23244)
+```
 
 ## Macros
 

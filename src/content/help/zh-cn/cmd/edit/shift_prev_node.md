@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHIFT_PREV_NODE (4418)```
+EEID_SHIFT_PREV_NODE (4418)
+```
 
 ## 宏
 

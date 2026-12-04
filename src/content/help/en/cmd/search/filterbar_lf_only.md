@@ -19,7 +19,8 @@ Toggles the LF Only command on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_LF_ONLY (4008)```
+EEID_FILTERBAR_LF_ONLY (4008)
+```
 
 ## Macros
 

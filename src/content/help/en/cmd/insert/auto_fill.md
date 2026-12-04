@@ -19,7 +19,8 @@ Continues a series or pattern into neighboring cells.
 ## Plug-in Command ID
 
 ```
-EEID_AUTO_FILL (3992)```
+EEID_AUTO_FILL (3992)
+```
 
 ## Macros
 

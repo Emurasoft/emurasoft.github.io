@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_MARKER_COUNT_MATCHES (4042)```
+EEID_MARKER_COUNT_MATCHES (4042)
+```
 
 ## 宏
 

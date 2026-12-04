@@ -20,7 +20,8 @@ This command saves the workspace and all open documents, then closes all open do
 ## Plug-in Command ID
 
 ```
-EEID_SAVE_WORKSPACE_EXIT_ALL (4331)```
+EEID_SAVE_WORKSPACE_EXIT_ALL (4331)
+```
 
 ## Macros
 

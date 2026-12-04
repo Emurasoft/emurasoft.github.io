@@ -22,7 +22,8 @@ selected line.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_TAB (4189)```
+EEID_SHIFT_TAB (4189)
+```
 
 ## Macros
 

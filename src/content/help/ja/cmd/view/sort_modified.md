@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SORT_MODIFIED (4400)```
+EEID_SORT_MODIFIED (4400)
+```
 
 ## マクロ
 

@@ -22,7 +22,8 @@ where you can define advanced application settings.
 ## Plug-in Command ID
 
 ```
-EEID_CUSTOMIZE_ADVANCED (9046)```
+EEID_CUSTOMIZE_ADVANCED (9046)
+```
 
 ## Macros
 

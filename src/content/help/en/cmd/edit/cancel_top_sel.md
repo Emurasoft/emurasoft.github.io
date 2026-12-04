@@ -20,7 +20,8 @@ Deselects the top selection from multiple selections.
 ## Plug-in Command ID
 
 ```
-EEID_CANCEL_TOP_SEL (4030)```
+EEID_CANCEL_TOP_SEL (4030)
+```
 
 ## Macros
 

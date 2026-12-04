@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MAIN_MENU (4072)```
+EEID_MAIN_MENU (4072)
+```
 
 ## マクロ
 

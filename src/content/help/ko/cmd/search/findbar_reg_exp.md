@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FINDBAR_REG_EXP (4574)```
+EEID_FINDBAR_REG_EXP (4574)
+```
 
 ## 매크로
 

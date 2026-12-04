@@ -19,7 +19,8 @@ Browses regular expressions or escape sequences for the Find string used in the 
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_BROWSE_EXP_F (4567)```
+EEID_FINDBAR_BROWSE_EXP_F (4567)
+```
 
 ## Macros
 

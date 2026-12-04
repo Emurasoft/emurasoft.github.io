@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_TILE_VERT (4243)```
+EEID_WINDOW_TILE_VERT (4243)
+```
 
 ## マクロ
 

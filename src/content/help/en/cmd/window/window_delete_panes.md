@@ -20,7 +20,8 @@ Removes all window splits from the current document.
 ## Plug-in Command ID
 
 ```
-EEID_DELETE_PANES (4284)```
+EEID_DELETE_PANES (4284)
+```
 
 ## Macros
 

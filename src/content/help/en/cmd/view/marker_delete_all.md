@@ -20,7 +20,8 @@ Deletes all markers.
 ## Plug-in Command ID
 
 ```
-EEID_MARKER_DELETE_ALL (4587)```
+EEID_MARKER_DELETE_ALL (4587)
+```
 
 ## Macros
 

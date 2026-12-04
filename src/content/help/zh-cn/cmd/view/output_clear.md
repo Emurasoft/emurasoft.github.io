@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_OUTPUT_CLEAR (4452)```
+EEID_OUTPUT_CLEAR (4452)
+```
 
 ## 宏
 

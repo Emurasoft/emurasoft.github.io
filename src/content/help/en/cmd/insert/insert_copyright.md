@@ -19,7 +19,8 @@ Inserts a copyright symbol (©) at the cursor.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_COPYRIGHT (4314)```
+EEID_INSERT_COPYRIGHT (4314)
+```
 
 ## Macros
 

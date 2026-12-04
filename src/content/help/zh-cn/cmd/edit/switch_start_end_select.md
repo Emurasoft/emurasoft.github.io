@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SWITCH_START_END_SELECT (3850)```
+EEID_SWITCH_START_END_SELECT (3850)
+```
 
 ## 宏
 

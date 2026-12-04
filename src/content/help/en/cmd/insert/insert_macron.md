@@ -19,7 +19,8 @@ After selecting this command, Insert a character with a macron (ā, ē, ī, ō, 
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_MACRON (3861)```
+EEID_INSERT_MACRON (3861)
+```
 
 ## Macros
 

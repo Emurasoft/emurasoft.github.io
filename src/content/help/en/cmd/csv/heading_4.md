@@ -19,7 +19,8 @@ Sets the first four lines headings and non-scrollable.
 ## Plug-in Command ID
 
 ```
-EEID_HEADING_4 (3897)```
+EEID_HEADING_4 (3897)
+```
 
 ## Macros
 

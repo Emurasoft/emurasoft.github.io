@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_NEXT_PANE (4214)```
+EEID_NEXT_PANE (4214)
+```
 
 ## マクロ
 

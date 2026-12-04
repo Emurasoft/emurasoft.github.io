@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_BOOKMARK_DELETE (4589)```
+EEID_BOOKMARK_DELETE (4589)
+```
 
 ## マクロ
 

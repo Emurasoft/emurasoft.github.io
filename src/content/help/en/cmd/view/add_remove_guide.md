@@ -20,7 +20,8 @@ Add or remove user-defined guide at the cursor position (or at the pointed posit
 ## Plug-in Command ID
 
 ```
-EEID_ADD_REMOVE_GUIDE (3862)```
+EEID_ADD_REMOVE_GUIDE (3862)
+```
 
 ## Macros
 

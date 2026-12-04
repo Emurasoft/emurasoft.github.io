@@ -19,7 +19,8 @@ Synchronizes horizontal scrolling between two documents being compared.
 ## Plug-in Command ID
 
 ```
-EEID_SYNC_HORZ (4506)```
+EEID_SYNC_HORZ (4506)
+```
 
 ## Macros
 

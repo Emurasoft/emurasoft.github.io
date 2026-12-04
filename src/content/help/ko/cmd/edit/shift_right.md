@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SHIFT_RIGHT (4172)```
+EEID_SHIFT_RIGHT (4172)
+```
 
 ## 매크로
 

@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_FILE_SAVE_932 (4265)```
+EEID_FILE_SAVE_932 (4265)
+```
 
 ## 宏
 

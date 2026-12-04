@@ -19,7 +19,8 @@ Converts the first letter of each word in the selection to uppercase letters, an
 ## Plug-in Command ID
 
 ```
-EEID_CAPITALIZE (4381)```
+EEID_CAPITALIZE (4381)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@ This command displays the [**Combine Lines** dialog box](../../dlg/combine_lines
 ## Plug-in Command ID
 
 ```
-EEID_COMBINE_LINES (4060)```
+EEID_COMBINE_LINES (4060)
+```
 
 ## Macros
 

@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_FINDBAR_BROWSE_EXP_F (4567)```
+EEID_FINDBAR_BROWSE_EXP_F (4567)
+```
 
 ## 宏
 

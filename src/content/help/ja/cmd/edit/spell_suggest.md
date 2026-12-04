@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SPELL_SUGGEST から EEID_SPELL_SUGGEST + 31 まで (8768 から 8768 + 31 まで)```
+EEID_SPELL_SUGGEST から EEID_SPELL_SUGGEST + 31 まで (8768 から 8768 + 31 まで)
+```
 
 ## マクロ
 

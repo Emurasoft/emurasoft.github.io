@@ -19,7 +19,8 @@ c, C を続けてセディーユ付文字を挿入します。
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_CEDILLA (4310)```
+EEID_INSERT_CEDILLA (4310)
+```
 
 ## マクロ
 

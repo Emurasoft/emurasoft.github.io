@@ -20,7 +20,8 @@ FAX\] で設定されている「通常使うプリンター」です。
 ## プラグイン コマンド ID
 
 ```
-EEID_FILE_PRINT_DIRECT (4115)```
+EEID_FILE_PRINT_DIRECT (4115)
+```
 
 ## マクロ
 

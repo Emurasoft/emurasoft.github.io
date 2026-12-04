@@ -20,7 +20,8 @@ Moves the selected lines or the current line down one line.
 ## Plug-in Command ID
 
 ```
-EEID_MOVE_LINE_DOWN (3859)```
+EEID_MOVE_LINE_DOWN (3859)
+```
 
 ## Macros
 

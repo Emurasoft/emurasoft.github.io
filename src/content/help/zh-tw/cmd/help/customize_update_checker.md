@@ -22,7 +22,8 @@ EmEditor（MSI）的更新檢查程式將在 2027 年 3 月 31 日（UTC）之�
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_UPDATE_CHECKER (4482)```
+EEID_CUSTOMIZE_UPDATE_CHECKER (4482)
+```
 
 ## 巨集
 

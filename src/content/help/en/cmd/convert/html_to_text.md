@@ -19,7 +19,8 @@ Converts the selected text from HTML to plain text.
 ## Plug-in Command ID
 
 ```
-EEID_HTML_TO_TEXT (23283)```
+EEID_HTML_TO_TEXT (23283)
+```
 
 ## Macros
 

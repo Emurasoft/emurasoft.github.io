@@ -19,7 +19,8 @@ Detaches the current document from combined windows as a new group, and arranges
 ## Plug-in Command ID
 
 ```
-EEID_NEW_GROUP_HORZ (4394)```
+EEID_NEW_GROUP_HORZ (4394)
+```
 
 ## Macros
 

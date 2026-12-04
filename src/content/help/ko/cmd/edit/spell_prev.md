@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SPELL_PREV (4555)```
+EEID_SPELL_PREV (4555)
+```
 
 ## 매크로
 

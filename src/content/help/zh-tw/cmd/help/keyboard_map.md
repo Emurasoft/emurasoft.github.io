@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_KEYBOARD_MAP (4298)```
+EEID_KEYBOARD_MAP (4298)
+```
 
 ## 巨集
 

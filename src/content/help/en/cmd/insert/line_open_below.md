@@ -19,7 +19,8 @@ Inserts a new line below the line the cursor is currently located in.
 ## Plug-in Command ID
 
 ```
-EEID_LINE_OPEN_BELOW (4196)```
+EEID_LINE_OPEN_BELOW (4196)
+```
 
 ## Macros
 

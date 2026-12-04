@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SELECT_CHAR (4153)```
+EEID_SELECT_CHAR (4153)
+```
 
 ## 매크로
 

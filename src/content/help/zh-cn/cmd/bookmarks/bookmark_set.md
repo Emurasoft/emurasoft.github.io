@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_BOOKMARK_SET (4353)```
+EEID_BOOKMARK_SET (4353)
+```
 
 ## 宏
 

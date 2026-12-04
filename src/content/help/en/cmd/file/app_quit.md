@@ -19,7 +19,8 @@ discarded.
 ## Plug-in Command ID
 
 ```
-EEID_APP_QUIT (4120)```
+EEID_APP_QUIT (4120)
+```
 
 ## Macros
 

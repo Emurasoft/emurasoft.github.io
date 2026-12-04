@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FINDBAR_CASE (4573)```
+EEID_FINDBAR_CASE (4573)
+```
 
 ## 巨集
 

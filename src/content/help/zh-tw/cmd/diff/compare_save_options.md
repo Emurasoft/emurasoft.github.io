@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_COMPARE_SAVE_OPTIONS (4508)```
+EEID_COMPARE_SAVE_OPTIONS (4508)
+```
 
 ## 巨集
 

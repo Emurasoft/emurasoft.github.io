@@ -19,7 +19,8 @@ Sorts reverse in the current column.
 ## Plug-in Command ID
 
 ```
-EEID_SORT_REVERSE (4039)```
+EEID_SORT_REVERSE (4039)
+```
 
 ## Macros
 

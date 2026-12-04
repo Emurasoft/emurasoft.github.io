@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_CLEAR_CONTENTS (4033)```
+EEID_CLEAR_CONTENTS (4033)
+```
 
 ## 宏
 

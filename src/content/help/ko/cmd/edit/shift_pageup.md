@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SHIFT_PAGEUP (4178)```
+EEID_SHIFT_PAGEUP (4178)
+```
 
 ## 매크로
 

@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_CUSTOMIZE_SORT (9053)```
+EEID_CUSTOMIZE_SORT (9053)
+```
 
 ## 매크로
 

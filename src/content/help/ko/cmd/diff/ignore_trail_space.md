@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_IGNORE_TRAIL_SPACE (4499)```
+EEID_IGNORE_TRAIL_SPACE (4499)
+```
 
 ## 매크로
 

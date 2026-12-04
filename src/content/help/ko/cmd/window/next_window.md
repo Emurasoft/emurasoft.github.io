@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_NEXT_WINDOW (4245)```
+EEID_NEXT_WINDOW (4245)
+```
 
 ## 매크로
 

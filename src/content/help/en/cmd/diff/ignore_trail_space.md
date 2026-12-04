@@ -19,7 +19,8 @@ Ignores trailing spaces at each line when comparing documents.
 ## Plug-in Command ID
 
 ```
-EEID_IGNORE_TRAIL_SPACE (4499)```
+EEID_IGNORE_TRAIL_SPACE (4499)
+```
 
 ## Macros
 

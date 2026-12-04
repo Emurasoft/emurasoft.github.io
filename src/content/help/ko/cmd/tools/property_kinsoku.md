@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_PROPERTY_KINSOKU (8966)```
+EEID_PROPERTY_KINSOKU (8966)
+```
 
 ## 매크로
 

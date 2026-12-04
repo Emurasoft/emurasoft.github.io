@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_LOGICAL_HOME (4165)```
+EEID_LOGICAL_HOME (4165)
+```
 
 ## 매크로
 

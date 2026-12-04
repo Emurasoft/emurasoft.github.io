@@ -19,7 +19,8 @@ After selecting this command, Insert a character with a caron (ǎ, ǐ, ǒ, ǔ, �
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_CARON (4369)```
+EEID_INSERT_CARON (4369)
+```
 
 ## Macros
 

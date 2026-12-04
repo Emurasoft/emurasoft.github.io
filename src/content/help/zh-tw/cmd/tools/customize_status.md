@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_STATUS (9045)```
+EEID_CUSTOMIZE_STATUS (9045)
+```
 
 ## 巨集
 

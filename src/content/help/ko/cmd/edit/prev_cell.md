@@ -19,7 +19,8 @@ CSV, TSV, 또는 DSV 모드에서 이전 셀로 점프합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_PREV_CELL (4491)```
+EEID_PREV_CELL (4491)
+```
 
 ## 매크로
 

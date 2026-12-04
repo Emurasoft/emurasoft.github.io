@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_INSERT_LIGATURE (4309)```
+EEID_INSERT_LIGATURE (4309)
+```
 
 ## 宏
 

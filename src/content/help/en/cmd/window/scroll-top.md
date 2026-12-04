@@ -19,7 +19,8 @@ Scrolls the document to the top of the document.
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_TOP (3864)```
+EEID_SCROLL_TOP (3864)
+```
 
 ## Macros
 

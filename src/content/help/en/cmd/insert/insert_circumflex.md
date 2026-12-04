@@ -20,7 +20,8 @@ After selecting this commands, insert a character with a circumflex accent mark 
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_CIRCUMFLEX (4305)```
+EEID_INSERT_CIRCUMFLEX (4305)
+```
 
 ## Macros
 

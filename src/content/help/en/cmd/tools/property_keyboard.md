@@ -22,7 +22,8 @@ dialog box.
 ## Plug-in Command ID
 
 ```
-EEID_PROPERTY_KEYBOARD (8974)```
+EEID_PROPERTY_KEYBOARD (8974)
+```
 
 ## Macros
 

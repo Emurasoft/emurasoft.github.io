@@ -20,7 +20,8 @@ Minimizes all open EmEditor windows.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_MINIMIZE_ALL (4244)```
+EEID_WINDOW_MINIMIZE_ALL (4244)
+```
 
 ## Macros
 

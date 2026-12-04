@@ -20,7 +20,8 @@ left side of a text line. A plug-in for outlining is necessary to display the ou
 ## Plug-in Command ID
 
 ```
-EEID_OUTLINE_EXPAND_LINE (4414)```
+EEID_OUTLINE_EXPAND_LINE (4414)
+```
 
 ## Macros
 

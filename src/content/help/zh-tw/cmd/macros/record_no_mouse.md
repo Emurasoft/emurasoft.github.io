@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_RECORD_NO_MOUSE (4424)```
+EEID_RECORD_NO_MOUSE (4424)
+```
 
 ## 巨集
 

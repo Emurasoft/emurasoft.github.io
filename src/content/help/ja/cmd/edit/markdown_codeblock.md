@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MARKDOWN_CODEBLOCK (23264)```
+EEID_MARKDOWN_CODEBLOCK (23264)
+```
 
 ## マクロ
 

@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FINDBAR_SEL_ONLY (4580)```
+EEID_FINDBAR_SEL_ONLY (4580)
+```
 
 ## 매크로
 

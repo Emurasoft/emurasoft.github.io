@@ -20,7 +20,8 @@ a, e, i, o, u, A, E, I, O, U を続けて曲折アクセント付文字を挿入
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_CIRCUMFLEX (4305)```
+EEID_INSERT_CIRCUMFLEX (4305)
+```
 
 ## マクロ
 

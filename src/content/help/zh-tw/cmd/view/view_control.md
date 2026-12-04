@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_VIEW_CONTROL (4538)```
+EEID_VIEW_CONTROL (4538)
+```
 
 ## 巨集
 

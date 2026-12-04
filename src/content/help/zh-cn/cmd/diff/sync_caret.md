@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SYNC_CARET (4507)```
+EEID_SYNC_CARET (4507)
+```
 
 ## 宏
 

@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_HOME_TEXT (4296)```
+EEID_HOME_TEXT (4296)
+```
 
 ## 宏
 

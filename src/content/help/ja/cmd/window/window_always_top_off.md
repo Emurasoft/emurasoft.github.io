@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_ALWAYS_TOP_OFF (4344)```
+EEID_WINDOW_ALWAYS_TOP_OFF (4344)
+```
 
 ## マクロ
 

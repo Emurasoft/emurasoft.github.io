@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FINDBAR_AROUND (4577)```
+EEID_FINDBAR_AROUND (4577)
+```
 
 ## マクロ
 

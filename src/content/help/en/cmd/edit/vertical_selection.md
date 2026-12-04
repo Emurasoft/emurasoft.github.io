@@ -19,7 +19,8 @@ Inserts the vertical selection at the cursor position (or at the pointed positio
 ## Plug-in Command ID
 
 ```
-EEID_VERTICAL_SELECTION (3889)```
+EEID_VERTICAL_SELECTION (3889)
+```
 
 ## Macros
 

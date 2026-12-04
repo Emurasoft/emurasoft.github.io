@@ -20,7 +20,8 @@ Closes all open files without saving in the current virtual desktop.
 ## Plug-in Command ID
 
 ```
-EEID_QUIT_DESKTOP (3936)```
+EEID_QUIT_DESKTOP (3936)
+```
 
 ## Macros
 

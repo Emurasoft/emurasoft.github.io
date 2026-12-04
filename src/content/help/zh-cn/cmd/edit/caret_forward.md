@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_CARET_FORWARD (4598)```
+EEID_CARET_FORWARD (4598)
+```
 
 ## 宏
 

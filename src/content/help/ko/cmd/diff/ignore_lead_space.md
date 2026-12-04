@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_IGNORE_LEAD_SPACE (4498)```
+EEID_IGNORE_LEAD_SPACE (4498)
+```
 
 ## 매크로
 

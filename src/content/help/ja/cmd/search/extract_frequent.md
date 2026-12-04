@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_EXTRACT_FREQUENT (4041)```
+EEID_EXTRACT_FREQUENT (4041)
+```
 
 ## マクロ
 

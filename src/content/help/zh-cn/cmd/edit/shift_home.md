@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHIFT_HOME (4180)```
+EEID_SHIFT_HOME (4180)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FILE_MRU_INSERT1 から EEID_FILE_MRU_INSERT1 + 63 まで (4864 から 4864 + 63 まで)```
+EEID_FILE_MRU_INSERT1 から EEID_FILE_MRU_INSERT1 + 63 まで (4864 から 4864 + 63 まで)
+```
 
 ## マクロ
 

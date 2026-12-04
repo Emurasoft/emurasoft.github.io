@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_MAIN_MENU (4072)```
+EEID_MAIN_MENU (4072)
+```
 
 ## 巨集
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SORT_MODIFIED (4400)```
+EEID_SORT_MODIFIED (4400)
+```
 
 ## 巨集
 

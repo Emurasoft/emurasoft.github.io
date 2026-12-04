@@ -22,7 +22,8 @@ Equivalent to pushing the RIGHT ARROW key once.
 ## Plug-in Command ID
 
 ```
-EEID_RIGHT (4156)```
+EEID_RIGHT (4156)
+```
 
 ## Macros
 

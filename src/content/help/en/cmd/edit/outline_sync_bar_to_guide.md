@@ -22,7 +22,8 @@ Outline Guide.
 ## Plug-in Command ID
 
 ```
-EEID_OUTLINE_SYNC_BAR_TO_GUIDE (3879)```
+EEID_OUTLINE_SYNC_BAR_TO_GUIDE (3879)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_APP_QUIT (4120)```
+EEID_APP_QUIT (4120)
+```
 
 ## 巨集
 

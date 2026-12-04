@@ -20,7 +20,8 @@ Displays the list of available commands with the keyboard shortcuts.
 ## Plug-in Command ID
 
 ```
-EEID_KEYBOARD_MAP (4298)```
+EEID_KEYBOARD_MAP (4298)
+```
 
 ## Macros
 

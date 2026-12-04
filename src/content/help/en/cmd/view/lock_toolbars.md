@@ -26,7 +26,8 @@ grips on the left-hand edge of each toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_LOCK_TOOLBARS (4341)```
+EEID_LOCK_TOOLBARS (4341)
+```
 
 ## Macros
 

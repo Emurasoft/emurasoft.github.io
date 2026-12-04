@@ -19,7 +19,8 @@ Jumps to the previous changed character when in comparison mode.
 ## Plug-in Command ID
 
 ```
-EEID_COMPARE_PREV_CHAR (4089)```
+EEID_COMPARE_PREV_CHAR (4089)
+```
 
 ## Macros
 

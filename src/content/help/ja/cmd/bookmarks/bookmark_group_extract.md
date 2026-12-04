@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_BOOKMARK_GROUP_EXTRACT (4592)```
+EEID_BOOKMARK_GROUP_EXTRACT (4592)
+```
 
 ## マクロ
 

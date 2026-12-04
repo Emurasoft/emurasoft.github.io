@@ -20,7 +20,8 @@ Deletes text from the cursor position to the beginning of the logical line.
 ## Plug-in Command ID
 
 ```
-EEID_DELETE_LEFT_LINE (4302)```
+EEID_DELETE_LEFT_LINE (4302)
+```
 
 ## Macros
 

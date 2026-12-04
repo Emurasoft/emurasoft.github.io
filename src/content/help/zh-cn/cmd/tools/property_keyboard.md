@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_PROPERTY_KEYBOARD (8974)```
+EEID_PROPERTY_KEYBOARD (8974)
+```
 
 ## 宏
 

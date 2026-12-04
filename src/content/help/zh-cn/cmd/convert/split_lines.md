@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SPLIT_LINES (4379)```
+EEID_SPLIT_LINES (4379)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_COMPARE_RESET (4497)```
+EEID_COMPARE_RESET (4497)
+```
 
 ## マクロ
 

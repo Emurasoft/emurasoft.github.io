@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_SPELL_REST (4521)```
+EEID_SPELL_REST (4521)
+```
 
 ## 宏
 

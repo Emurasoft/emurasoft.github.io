@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_LANG (9047)```
+EEID_CUSTOMIZE_LANG (9047)
+```
 
 ## 巨集
 

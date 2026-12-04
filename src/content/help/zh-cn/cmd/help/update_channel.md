@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_UPDATE_CHANNEL (3950)```
+EEID_UPDATE_CHANNEL (3950)
+```
 
 ## 宏
 

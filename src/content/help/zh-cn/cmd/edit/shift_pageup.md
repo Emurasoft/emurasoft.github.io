@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHIFT_PAGEUP (4178)```
+EEID_SHIFT_PAGEUP (4178)
+```
 
 ## 宏
 

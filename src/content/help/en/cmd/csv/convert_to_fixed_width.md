@@ -19,7 +19,8 @@ Converts the current separated value document to the fixed width columns using t
 ## Plug-in Command ID
 
 ```
-EEID_CONVERT_TO_FIXED_WIDTH (3883)```
+EEID_CONVERT_TO_FIXED_WIDTH (3883)
+```
 
 ## Macros
 

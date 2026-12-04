@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_HTML_TO_TEXT (23283)```
+EEID_HTML_TO_TEXT (23283)
+```
 
 ## マクロ
 

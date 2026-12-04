@@ -20,7 +20,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_WINDOW_COMBINE_OFF (4408)```
+EEID_WINDOW_COMBINE_OFF (4408)
+```
 
 ## 매크로
 

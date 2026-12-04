@@ -19,7 +19,8 @@ Converts the selected text from Markdown to plain text.
 ## Plug-in Command ID
 
 ```
-EEID_MARKDOWN_TO_TEXT (23282)```
+EEID_MARKDOWN_TO_TEXT (23282)
+```
 
 ## Macros
 

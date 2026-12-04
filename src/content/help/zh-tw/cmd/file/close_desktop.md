@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CLOSE_DESKTOP (3935)```
+EEID_CLOSE_DESKTOP (3935)
+```
 
 ## 巨集
 

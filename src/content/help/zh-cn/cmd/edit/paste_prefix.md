@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_PASTE_PREFIX (4132)```
+EEID_PASTE_PREFIX (4132)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@ CSV, TSV, 또는 DSV 모드에서 현재 커서 위치의 셀을 선택합니다
 ## 플러그인 명령 ID
 
 ```
-EEID_SELECT_CELL (4489)```
+EEID_SELECT_CELL (4489)
+```
 
 ## 매크로
 

@@ -19,7 +19,8 @@ Inverts all bookmarks in this group, bookmarking lines that were not bookmarked,
 ## Plug-in Command ID
 
 ```
-EEID_BOOKMARK_GROUP_INVERT (4595)```
+EEID_BOOKMARK_GROUP_INVERT (4595)
+```
 
 ## Macros
 

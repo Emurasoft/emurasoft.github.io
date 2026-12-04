@@ -20,7 +20,8 @@ Scrolls the document right by one character.
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_SCROLL_RIGHT (4475)```
+EEID_WINDOW_SCROLL_RIGHT (4475)
+```
 
 ## Macros
 

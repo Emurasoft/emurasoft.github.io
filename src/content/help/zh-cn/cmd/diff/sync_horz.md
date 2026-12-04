@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_SYNC_HORZ (4506)```
+EEID_SYNC_HORZ (4506)
+```
 
 ## 宏
 

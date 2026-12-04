@@ -23,7 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SELECT_BOX (4155)```
+EEID_SELECT_BOX (4155)
+```
 
 ## 매크로
 

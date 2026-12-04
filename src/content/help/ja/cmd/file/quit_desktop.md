@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_QUIT_DESKTOP (3936)```
+EEID_QUIT_DESKTOP (3936)
+```
 
 ## マクロ
 

@@ -19,7 +19,8 @@ Inserts a tab at the current cursor position.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_TAB (3878)```
+EEID_INSERT_TAB (3878)
+```
 
 ## Macros
 

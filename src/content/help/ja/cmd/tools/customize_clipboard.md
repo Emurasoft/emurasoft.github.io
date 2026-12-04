@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_CLIPBOARD (9066)```
+EEID_CUSTOMIZE_CLIPBOARD (9066)
+```
 
 ## マクロ
 

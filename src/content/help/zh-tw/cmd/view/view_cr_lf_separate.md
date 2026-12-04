@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_VIEW_CR_LF_SEPARATE (4537)```
+EEID_VIEW_CR_LF_SEPARATE (4537)
+```
 
 ## 巨集
 

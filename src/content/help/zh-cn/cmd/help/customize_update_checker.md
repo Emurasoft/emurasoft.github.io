@@ -21,7 +21,8 @@ EmEditor (MSI) 的更新检查器将于 2027 年 3 月 31 日 (UTC) 之后停用
 ## 插件命令ID
 
 ```
-EEID_CUSTOMIZE_UPDATE_CHECKER (4482)```
+EEID_CUSTOMIZE_UPDATE_CHECKER (4482)
+```
 
 ## 宏
 

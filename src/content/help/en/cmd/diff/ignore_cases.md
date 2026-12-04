@@ -19,7 +19,8 @@ Ignores cases when comparing documents (makes comparison non-case-sensitive).
 ## Plug-in Command ID
 
 ```
-EEID_IGNORE_CASES (4501)```
+EEID_IGNORE_CASES (4501)
+```
 
 ## Macros
 

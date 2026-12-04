@@ -18,7 +18,8 @@ Toggles the minimap.
 ## Plug-in Command ID
 
 ```
-EEID_MINIMAP_TOGGLE (3975)```
+EEID_MINIMAP_TOGGLE (3975)
+```
 
 ## Macros
 

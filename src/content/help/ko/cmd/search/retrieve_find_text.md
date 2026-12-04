@@ -22,7 +22,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_RETRIEVE_FIND_TEXT (4325)```
+EEID_RETRIEVE_FIND_TEXT (4325)
+```
 
 ## 매크로
 

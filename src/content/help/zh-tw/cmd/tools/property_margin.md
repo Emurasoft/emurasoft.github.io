@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_PROPERTY_MARGIN (8960)```
+EEID_PROPERTY_MARGIN (8960)
+```
 
 ## 巨集
 

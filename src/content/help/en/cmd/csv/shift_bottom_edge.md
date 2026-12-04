@@ -19,7 +19,8 @@ Extends the selection to the bottom edge of the current data region.
 ## Plug-in Command ID
 
 ```
-EEID_SHIFT_BOTTOM_EDGE (4024)```
+EEID_SHIFT_BOTTOM_EDGE (4024)
+```
 
 ## Macros
 

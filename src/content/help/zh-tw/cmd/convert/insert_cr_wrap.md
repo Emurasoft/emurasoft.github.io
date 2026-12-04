@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_INSERT_CR_WRAP (4143)```
+EEID_INSERT_CR_WRAP (4143)
+```
 
 ## 巨集
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_WINDOW_SPLIT_VERT_FIX (4336)```
+EEID_WINDOW_SPLIT_VERT_FIX (4336)
+```
 
 ## マクロ
 

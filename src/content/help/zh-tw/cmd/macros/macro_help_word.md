@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_MACRO_HELP_WORD (4361)```
+EEID_MACRO_HELP_WORD (4361)
+```
 
 ## 巨集
 

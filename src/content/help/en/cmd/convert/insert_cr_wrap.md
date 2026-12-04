@@ -21,7 +21,8 @@ match to the newline character used at the current line.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_CR_WRAP (4143)```
+EEID_INSERT_CR_WRAP (4143)
+```
 
 ## Macros
 

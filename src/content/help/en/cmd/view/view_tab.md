@@ -19,7 +19,8 @@ Shows or hides the tab mark. By default, EmEditor does not display tab marks (bl
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_TAB (4534)```
+EEID_VIEW_TAB (4534)
+```
 
 ## Macros
 

@@ -20,7 +20,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_LOGICAL_HOME (4165)```
+EEID_LOGICAL_HOME (4165)
+```
 
 ## 巨集
 

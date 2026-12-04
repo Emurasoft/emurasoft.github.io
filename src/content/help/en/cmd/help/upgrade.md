@@ -21,7 +21,8 @@ Upgrades this product to EmEditor Professional. This command is not available in
 ## Plug-in Command ID
 
 ```
-EEID_HELP_UPGRADE (3845)```
+EEID_HELP_UPGRADE (3845)
+```
 
 ## Macros
 

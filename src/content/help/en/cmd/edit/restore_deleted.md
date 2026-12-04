@@ -19,7 +19,8 @@ Restores the most recently deleted string at the cursor position.
 ## Plug-in Command ID
 
 ```
-EEID_RESTORE_DELETED (4419)```
+EEID_RESTORE_DELETED (4419)
+```
 
 ## Macros
 

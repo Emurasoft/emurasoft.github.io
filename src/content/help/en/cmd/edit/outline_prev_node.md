@@ -19,7 +19,8 @@ Moves the cursor to the previous node while outlining is displayed. A plug-in fo
 ## Plug-in Command ID
 
 ```
-EEID_OUTLINE_PREV_NODE (4416)```
+EEID_OUTLINE_PREV_NODE (4416)
+```
 
 ## Macros
 

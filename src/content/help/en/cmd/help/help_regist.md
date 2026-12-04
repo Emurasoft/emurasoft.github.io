@@ -20,7 +20,8 @@ Opens the How to Purchase section in EmEditor Help.
 ## Plug-in Command ID
 
 ```
-EEID_HELP_REGIST (4248)```
+EEID_HELP_REGIST (4248)
+```
 
 ## Macros
 

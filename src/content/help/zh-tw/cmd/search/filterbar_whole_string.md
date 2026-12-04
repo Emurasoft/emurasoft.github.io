@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_FILTERBAR_WHOLE_STRING (4032)```
+EEID_FILTERBAR_WHOLE_STRING (4032)
+```
 
 ## 巨集
 

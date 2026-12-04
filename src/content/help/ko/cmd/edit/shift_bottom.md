@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SHIFT_BOTTOM (4185)```
+EEID_SHIFT_BOTTOM (4185)
+```
 
 ## 매크로
 

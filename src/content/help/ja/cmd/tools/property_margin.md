@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PROPERTY_MARGIN (8960)```
+EEID_PROPERTY_MARGIN (8960)
+```
 
 ## マクロ
 

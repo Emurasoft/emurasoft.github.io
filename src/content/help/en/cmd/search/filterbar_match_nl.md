@@ -20,7 +20,8 @@ Toggles the Match Newline Characters button on the Filter toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_MATCH_NL (4006)```
+EEID_FILTERBAR_MATCH_NL (4006)
+```
 
 ## Macros
 

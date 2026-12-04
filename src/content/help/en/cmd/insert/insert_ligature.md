@@ -20,7 +20,8 @@ or a sharp s (ß) by typing s.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_LIGATURE (4309)```
+EEID_INSERT_LIGATURE (4309)
+```
 
 ## Macros
 

@@ -20,7 +20,8 @@ Moves the cursor to the previous position.
 ## Plug-in Command ID
 
 ```
-EEID_CARET_BACK (4597)```
+EEID_CARET_BACK (4597)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SHOW_TOOLS_BAR (4319)```
+EEID_SHOW_TOOLS_BAR (4319)
+```
 
 ## 巨集
 

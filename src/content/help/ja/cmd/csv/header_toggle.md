@@ -19,7 +19,8 @@ CSV用の列ヘッダーの表示/非表示を切り替えます。
 ## プラグイン コマンド ID
 
 ```
-EEID_HEADER_TOGGLE (3985)```
+EEID_HEADER_TOGGLE (3985)
+```
 
 ## マクロ
 

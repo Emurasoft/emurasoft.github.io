@@ -19,7 +19,8 @@ Edits the current cell in the CSV document.
 ## Plug-in Command ID
 
 ```
-EEID_CSV_EDIT_CELL (3960)```
+EEID_CSV_EDIT_CELL (3960)
+```
 
 ## Macros
 

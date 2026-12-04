@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_PROPERTY_MARGIN (8960)```
+EEID_PROPERTY_MARGIN (8960)
+```
 
 ## 매크로
 

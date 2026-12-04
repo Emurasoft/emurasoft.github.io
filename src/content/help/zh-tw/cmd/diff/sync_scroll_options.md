@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_SYNC_SCROLL_OPTIONS (4496)```
+EEID_SYNC_SCROLL_OPTIONS (4496)
+```
 
 ## 巨集
 

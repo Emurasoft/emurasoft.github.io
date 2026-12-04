@@ -19,7 +19,8 @@ Scrolls the document right by one page.
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_PAGE_RIGHT (3869)```
+EEID_SCROLL_PAGE_RIGHT (3869)
+```
 
 ## Macros
 

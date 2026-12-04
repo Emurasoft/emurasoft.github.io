@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_APP_ABOUT (4250)```
+EEID_APP_ABOUT (4250)
+```
 
 ## 巨集
 

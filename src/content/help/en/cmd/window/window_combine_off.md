@@ -20,7 +20,8 @@ Disables the tabs to separate all windows. When the tabs are disabled, each open
 ## Plug-in Command ID
 
 ```
-EEID_WINDOW_COMBINE_OFF (4408)```
+EEID_WINDOW_COMBINE_OFF (4408)
+```
 
 ## Macros
 

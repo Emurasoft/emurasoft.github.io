@@ -20,7 +20,8 @@ used to further specify search strings.
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_REG_EXP (4574)```
+EEID_FINDBAR_REG_EXP (4574)
+```
 
 ## Macros
 

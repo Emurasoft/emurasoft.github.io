@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_SYNC (9060)```
+EEID_CUSTOMIZE_SYNC (9060)
+```
 
 ## マクロ
 

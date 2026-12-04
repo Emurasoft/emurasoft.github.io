@@ -26,7 +26,8 @@ is checked on the [**General** page](../../dlg/properties/general/index) of the 
 ## Plug-in Command ID
 
 ```
-EEID_EDIT_PASTE_ANSI (4262)```
+EEID_EDIT_PASTE_ANSI (4262)
+```
 
 ## Macros
 

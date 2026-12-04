@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_NEW_GROUP_VERT (4395)```
+EEID_NEW_GROUP_VERT (4395)
+```
 
 ## 매크로
 

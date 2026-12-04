@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_CUSTOMIZE_MARKS (9050)```
+EEID_CUSTOMIZE_MARKS (9050)
+```
 
 ## 巨集
 

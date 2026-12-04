@@ -19,7 +19,8 @@ Adds the occurrence after the next occurrence of the specified text to the selec
 ## Plug-in Command ID
 
 ```
-EEID_ADD_NEXT2_OCCURRENCE (4605)```
+EEID_ADD_NEXT2_OCCURRENCE (4605)
+```
 
 ## Macros
 

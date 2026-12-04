@@ -19,7 +19,8 @@ Inserts a trademark symbol (™) at the cursor.
 ## Plug-in Command ID
 
 ```
-EEID_INSERT_TRADEMARK (4316)```
+EEID_INSERT_TRADEMARK (4316)
+```
 
 ## Macros
 

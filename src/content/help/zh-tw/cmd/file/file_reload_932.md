@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_FILE_RELOAD_932 (4263)```
+EEID_FILE_RELOAD_932 (4263)
+```
 
 ## 宏
 

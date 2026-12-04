@@ -19,7 +19,8 @@ Removes leading spaces, tabs, and full-width spaces in the selection.
 ## Plug-in Command ID
 
 ```
-EEID_SEL_TRIM_LEFT (4015)```
+EEID_SEL_TRIM_LEFT (4015)
+```
 
 ## Macros
 

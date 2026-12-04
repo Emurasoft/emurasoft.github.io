@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-从 EEID_TOOLBAR1 到 EEID_TOOLBAR1 + 255（从 22976 到 22976 + 255）```
+从 EEID_TOOLBAR1 到 EEID_TOOLBAR1 + 255（从 22976 到 22976 + 255）
+```
 
 ## 宏
 

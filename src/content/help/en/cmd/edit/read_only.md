@@ -22,7 +22,8 @@ In Fast View mode, turning on Read-Only also turns off editing, and turning it o
 ## Plug-in Command ID
 
 ```
-EEID_READ_ONLY (4113)```
+EEID_READ_ONLY (4113)
+```
 
 ## Macros
 

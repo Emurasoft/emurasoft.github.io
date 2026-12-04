@@ -20,7 +20,8 @@ Enables or disables shortcut keys in the Output Bar.
 ## Plug-in Command ID
 
 ```
-EEID_TOGGLE_OUTPUT_SHORTCUTS (4549)```
+EEID_TOGGLE_OUTPUT_SHORTCUTS (4549)
+```
 
 ## Macros
 

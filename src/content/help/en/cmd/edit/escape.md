@@ -20,7 +20,8 @@ Unselects any selection on the current document.
 ## Plug-in Command ID
 
 ```
-EEID_ESCAPE (4187)```
+EEID_ESCAPE (4187)
+```
 
 ## Macros
 

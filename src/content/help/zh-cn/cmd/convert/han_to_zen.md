@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_HAN_TO_ZEN (4152)```
+EEID_HAN_TO_ZEN (4152)
+```
 
 ## 宏
 

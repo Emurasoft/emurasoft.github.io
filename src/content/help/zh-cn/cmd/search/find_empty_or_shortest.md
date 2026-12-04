@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_FIND_EMPTY_OR_SHORTEST (4064)```
+EEID_FIND_EMPTY_OR_SHORTEST (4064)
+```
 
 ## 宏
 

@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_COMPARE_BOOKMARK (4593)```
+EEID_COMPARE_BOOKMARK (4593)
+```
 
 ## 매크로
 

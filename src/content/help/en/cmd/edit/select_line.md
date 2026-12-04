@@ -25,7 +25,8 @@ mode.
 ## Plug-in Command ID
 
 ```
-EEID_SELECT_LINE (4154)```
+EEID_SELECT_LINE (4154)
+```
 
 ## Macros
 

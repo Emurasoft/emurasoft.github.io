@@ -19,7 +19,8 @@ Scrolls the document to the left edge of the document.
 ## Plug-in Command ID
 
 ```
-EEID_SCROLL_LEFT_EDGE (3870)```
+EEID_SCROLL_LEFT_EDGE (3870)
+```
 
 ## Macros
 

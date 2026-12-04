@@ -21,7 +21,8 @@ shortcuts. User Menus can be customized in the [**Menus** page](../../dlg/custom
 ## Plug-in Command ID
 
 ```
-EEID_USER_MENU2 (4430)```
+EEID_USER_MENU2 (4430)
+```
 
 ## Macros
 

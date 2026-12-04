@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_INSERT_GRAVE (4303)```
+EEID_INSERT_GRAVE (4303)
+```
 
 ## 巨集
 

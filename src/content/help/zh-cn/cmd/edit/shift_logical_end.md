@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_SHIFT_LOGICAL_END (4183)```
+EEID_SHIFT_LOGICAL_END (4183)
+```
 
 ## 宏
 

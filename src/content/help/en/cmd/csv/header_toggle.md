@@ -19,7 +19,8 @@ Shows or hides the column header. EmEditor displays the column header automatica
 ## Plug-in Command ID
 
 ```
-EEID_HEADER_TOGGLE (3985)```
+EEID_HEADER_TOGGLE (3985)
+```
 
 ## Macros
 

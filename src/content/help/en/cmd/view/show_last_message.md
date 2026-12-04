@@ -20,7 +20,8 @@ toast disappears, the last received message can be still retrieved by using this
 ## Plug-in Command ID
 
 ```
-None```
+None
+```
 
 ## Macros
 

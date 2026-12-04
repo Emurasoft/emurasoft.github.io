@@ -20,7 +20,8 @@ Filters the document in the current column without the selected text or the word
 ## Plug-in Command ID
 
 ```
-EEID_FILTER_OUT_COLUMN (4012)```
+EEID_FILTER_OUT_COLUMN (4012)
+```
 
 ## Macros
 

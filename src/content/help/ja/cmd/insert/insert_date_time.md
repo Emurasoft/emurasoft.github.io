@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_DATE_TIME (4138)```
+EEID_INSERT_DATE_TIME (4138)
+```
 
 ## マクロ
 

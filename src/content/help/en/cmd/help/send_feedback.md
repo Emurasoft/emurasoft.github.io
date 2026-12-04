@@ -20,7 +20,8 @@ Sends feedback to the EmEditor developer team.
 ## Plug-in Command ID
 
 ```
-EEID_SEND_FEEDBACK (4058)```
+EEID_SEND_FEEDBACK (4058)
+```
 
 ## Macros
 

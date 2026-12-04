@@ -20,7 +20,8 @@ None
 ## Plug-in Command ID
 
 ```
-EEID_ENCODE_BASE64_UTF8 (3942)```
+EEID_ENCODE_BASE64_UTF8 (3942)
+```
 
 ## Macros
 

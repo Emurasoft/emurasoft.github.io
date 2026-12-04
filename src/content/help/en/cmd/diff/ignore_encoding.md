@@ -19,7 +19,8 @@ Ignores encodings when comparing documents.
 ## Plug-in Command ID
 
 ```
-EEID_IGNORE_ENCODING (4504)```
+EEID_IGNORE_ENCODING (4504)
+```
 
 ## Macros
 

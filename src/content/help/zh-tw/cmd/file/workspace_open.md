@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_WORKSPACE_OPEN (3924)```
+EEID_WORKSPACE_OPEN (3924)
+```
 
 ## 巨集
 

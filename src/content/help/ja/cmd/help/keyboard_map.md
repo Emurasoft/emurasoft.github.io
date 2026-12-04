@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_KEYBOARD_MAP (4298)```
+EEID_KEYBOARD_MAP (4298)
+```
 
 ## マクロ
 

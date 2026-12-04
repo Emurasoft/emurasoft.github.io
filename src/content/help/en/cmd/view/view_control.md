@@ -19,7 +19,8 @@ Shows or hides control character marks.
 ## Plug-in Command ID
 
 ```
-EEID_VIEW_CONTROL (4538)```
+EEID_VIEW_CONTROL (4538)
+```
 
 ## Macros
 

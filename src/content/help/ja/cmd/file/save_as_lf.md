@@ -21,7 +21,8 @@ LF のみ (Unix 形式) で保存します。
 ## プラグイン コマンド ID
 
 ```
-EEID_SAVE_AS_LF (4107)```
+EEID_SAVE_AS_LF (4107)
+```
 
 ## マクロ
 

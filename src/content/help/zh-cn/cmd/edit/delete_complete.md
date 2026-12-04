@@ -19,7 +19,8 @@
 ## 插件命令ID
 
 ```
-EEID_DELETE_COMPLETE (3961)```
+EEID_DELETE_COMPLETE (3961)
+```
 
 ## 宏
 

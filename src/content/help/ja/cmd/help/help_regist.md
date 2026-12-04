@@ -19,7 +19,8 @@ EmEditor の購入方法を表示します。
 ## プラグイン コマンド ID
 
 ```
-EEID_HELP_REGIST (4248)```
+EEID_HELP_REGIST (4248)
+```
 
 ## マクロ
 

@@ -20,7 +20,8 @@ Moves the cursor to the end of the current logical line.
 ## Plug-in Command ID
 
 ```
-EEID_LOGICAL_END (4167)```
+EEID_LOGICAL_END (4167)
+```
 
 ## Macros
 

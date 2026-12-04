@@ -20,7 +20,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_TRAY (4273)```
+EEID_CUSTOMIZE_TRAY (4273)
+```
 
 ## マクロ
 

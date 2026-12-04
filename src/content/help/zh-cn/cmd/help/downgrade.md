@@ -21,7 +21,8 @@
 ## 插件命令ID
 
 ```
-EEID_HELP_DOWNGRADE (3844)```
+EEID_HELP_DOWNGRADE (3844)
+```
 
 ## 宏
 

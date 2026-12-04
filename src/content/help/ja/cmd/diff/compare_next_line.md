@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_COMPARE_NEXT_LINE (4557)```
+EEID_COMPARE_NEXT_LINE (4557)
+```
 
 ## マクロ
 

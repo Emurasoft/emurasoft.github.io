@@ -19,7 +19,8 @@ Toggles the Fuzzy Matching button on the Find toolbar.
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_FUZZY (23236)```
+EEID_FINDBAR_FUZZY (23236)
+```
 
 ## Macros
 

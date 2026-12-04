@@ -23,7 +23,8 @@ a temporary macro, saved in the Registry. The [**Run Macro** command](quick_macr
 ## Plug-in Command ID
 
 ```
-EEID_RECORD_NO_MOUSE (4424)```
+EEID_RECORD_NO_MOUSE (4424)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_BOOKMARK_BAR (23285)```
+EEID_BOOKMARK_BAR (23285)
+```
 
 ## マクロ
 

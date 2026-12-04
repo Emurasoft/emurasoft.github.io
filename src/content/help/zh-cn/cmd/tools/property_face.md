@@ -20,7 +20,8 @@
 ## 插件命令ID
 
 ```
-EEID_PROPERTY_FACE (8967)```
+EEID_PROPERTY_FACE (8967)
+```
 
 ## 宏
 

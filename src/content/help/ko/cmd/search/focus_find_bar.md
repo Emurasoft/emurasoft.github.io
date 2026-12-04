@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_FOCUS_FIND_BAR (4565)```
+EEID_FOCUS_FIND_BAR (4565)
+```
 
 ## 매크로
 

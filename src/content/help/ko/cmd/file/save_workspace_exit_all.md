@@ -21,7 +21,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_SAVE_WORKSPACE_EXIT_ALL (4331)```
+EEID_SAVE_WORKSPACE_EXIT_ALL (4331)
+```
 
 ## 매크로
 

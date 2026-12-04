@@ -21,7 +21,8 @@ left of the cursor if no text is selected.
 ## Plug-in Command ID
 
 ```
-EEID_BACK (4186)```
+EEID_BACK (4186)
+```
 
 ## Macros
 

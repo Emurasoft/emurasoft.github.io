@@ -19,7 +19,8 @@ Toggles the Match Whole Word button on the Find toolbar. When this command is to
 ## Plug-in Command ID
 
 ```
-EEID_FINDBAR_ONLY_WORD (4576)```
+EEID_FINDBAR_ONLY_WORD (4576)
+```
 
 ## Macros
 

@@ -19,7 +19,8 @@ Displays the [**Repeat** dialog box](../../dlg/repeat_count/index) to repeat spe
 ## Plug-in Command ID
 
 ```
-EEID_REPEAT_STEPS (4075)```
+EEID_REPEAT_STEPS (4075)
+```
 
 ## Macros
 

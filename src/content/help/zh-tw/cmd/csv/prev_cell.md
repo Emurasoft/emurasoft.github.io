@@ -19,7 +19,8 @@ CSV、TSV 或DSV 模式下跳躍至上一儲存格。
 ## 外掛程式命令ID
 
 ```
-EEID_PREV_CELL (4491)```
+EEID_PREV_CELL (4491)
+```
 
 ## 巨集
 

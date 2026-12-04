@@ -19,7 +19,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_PROPERTY_KINSOKU (8966)```
+EEID_PROPERTY_KINSOKU (8966)
+```
 
 ## 巨集
 

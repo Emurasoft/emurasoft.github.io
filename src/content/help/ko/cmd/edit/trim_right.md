@@ -19,7 +19,8 @@
 ## 플러그인 명령 ID
 
 ```
-EEID_TRIM_RIGHT (4278)```
+EEID_TRIM_RIGHT (4278)
+```
 
 ## 매크로
 

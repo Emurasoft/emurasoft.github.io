@@ -19,7 +19,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FINDBAR_NUMBER_RANGE (4014)```
+EEID_FINDBAR_NUMBER_RANGE (4014)
+```
 
 ## マクロ
 

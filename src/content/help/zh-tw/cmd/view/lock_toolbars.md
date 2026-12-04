@@ -21,7 +21,8 @@
 ## 外掛程式命令ID
 
 ```
-EEID_LOCK_TOOLBARS (4341)```
+EEID_LOCK_TOOLBARS (4341)
+```
 
 ## 巨集
 

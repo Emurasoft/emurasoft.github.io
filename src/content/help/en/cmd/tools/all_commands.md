@@ -19,7 +19,8 @@ Displays a pop-up menu with all available EmEditor commands.
 ## Plug-in Command ID
 
 ```
-EEID_ALL_COMMANDS (4267)```
+EEID_ALL_COMMANDS (4267)
+```
 
 ## Macros
 

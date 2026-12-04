@@ -24,7 +24,8 @@ Japanese JIS 인코딩을 사용하여 현재 파일을 저장합니다.
 ## 플러그인 명령 ID
 
 ```
-EEID_FILE_SAVE_JIS (4103)```
+EEID_FILE_SAVE_JIS (4103)
+```
 
 ## 매크로
 

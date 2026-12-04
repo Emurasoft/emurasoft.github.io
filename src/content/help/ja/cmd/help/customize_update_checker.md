@@ -21,7 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CUSTOMIZE_UPDATE_CHECKER (4482)```
+EEID_CUSTOMIZE_UPDATE_CHECKER (4482)
+```
 
 ## マクロ
 
