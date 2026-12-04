@@ -1,5 +1,5 @@
 import { lastmodFor } from './git-dates';
-import { canonicalUrl, RESERVED_ROUTES } from './help-url';
+import { canonicalUrl } from './help-url';
 import { LANGS, type Lang } from './langs';
 import { getDocnames, hasDocname } from './site';
 
@@ -14,14 +14,9 @@ export interface SitemapUrl {
 	alternates: SitemapAlternate[];
 }
 
-const RESERVED: readonly string[] = RESERVED_ROUTES;
-
 /** Every URL a language's sitemap lists, sorted by `loc`. */
 export const sitemapUrls = async (lang: Lang): Promise<SitemapUrl[]> => {
 	const docnames = getDocnames(lang).list.filter((docname) => docname !== '404');
-	for (const route of RESERVED) {
-		docnames.push(route);
-	}
 	const urls: SitemapUrl[] = [];
 	for (const docname of docnames) {
 		urls.push(await buildUrl(lang, docname));
@@ -32,22 +27,15 @@ export const sitemapUrls = async (lang: Lang): Promise<SitemapUrl[]> => {
 const buildUrl = async (lang: Lang, docname: string): Promise<SitemapUrl> => {
 	const alternates: SitemapAlternate[] = [];
 	for (const other of LANGS) {
-		if (RESERVED.includes(docname) || hasDocname(other, docname)) {
+		if (hasDocname(other, docname)) {
 			alternates.push({ lang: other, href: canonicalUrl(other, docname) });
 		}
 	}
 	return {
 		loc: canonicalUrl(lang, docname),
-		lastmod: await readLastmod(lang, docname),
+		lastmod: await lastmodFor(lang, docname),
 		alternates,
 	};
-};
-
-const readLastmod = async (lang: Lang, docname: string): Promise<string | null> => {
-	if (RESERVED.includes(docname)) {
-		return null;
-	}
-	return lastmodFor(lang, docname);
 };
 
 const compareLoc = (a: string, b: string): number => {

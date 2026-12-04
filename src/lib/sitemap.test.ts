@@ -25,7 +25,7 @@ const isReserved = (loc: string): boolean => {
 describe('sitemapUrls', () => {
 	for (const lang of LANGS) {
 		test(`matches the ${lang} baseline URLs and alternates`, async () => {
-			const expected = baseline(lang);
+			const expected = baseline(lang).filter((url) => !isReserved(url.loc));
 			const actual = await sitemapUrls(lang);
 			expect(actual.map((url) => url.loc)).toEqual(expected.map((url) => url.loc));
 			for (const [index, url] of actual.entries()) {
@@ -33,23 +33,17 @@ describe('sitemapUrls', () => {
 				expect(alternates).toEqual(expected[index].existingAlternates);
 			}
 			for (const url of actual) {
-				if (isReserved(url.loc)) {
-					expect(url.lastmod).toBeNull();
-					continue;
-				}
 				expect(url.lastmod).toMatch(ISO_TIMESTAMP);
 			}
 		});
 	}
 
-	test('includes search and genindex but excludes 404', async () => {
-		const urls = await sitemapUrls('en');
-		const locs = urls.map((url) => url.loc);
-		expect(locs).toContain('https://help.emeditor.com/en/search');
-		expect(locs).toContain('https://help.emeditor.com/en/genindex');
+	test('excludes search, genindex, and 404', async () => {
+		const locs = (await sitemapUrls('en')).map((url) => url.loc);
+		expect(locs).not.toContain('https://help.emeditor.com/en/search');
+		expect(locs).not.toContain('https://help.emeditor.com/en/genindex');
 		expect(locs).not.toContain('https://help.emeditor.com/en/404');
-		expect(urls.find((url) => url.loc.endsWith('/search'))?.lastmod).toBeNull();
-		expect(urls.find((url) => url.loc.endsWith('/genindex'))?.lastmod).toBeNull();
+		expect(locs).toContain('https://help.emeditor.com/en/cmd/csv/align_center');
 	});
 });
 
