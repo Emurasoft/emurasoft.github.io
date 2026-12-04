@@ -19,12 +19,6 @@
   ! Cache-Control
   Cache-Control: public, max-age=86400
 
-# Sphinx appends ?v=<content hash> to its stylesheets, so the URL changes
-# whenever the file changes. A one-year immutable cache is safe.
-/*.css
-  ! Cache-Control
-  Cache-Control: public, max-age=31536000, immutable
-
 # Astro hashes the filenames under /_astro/, so the URL changes whenever a
 # file changes. A one-year immutable cache is safe.
 /_astro/*
