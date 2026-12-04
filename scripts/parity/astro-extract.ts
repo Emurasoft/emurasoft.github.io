@@ -77,7 +77,7 @@ export function extractAstroPage(lang: Lang, outputFile: string, html: string, o
 	// the content in a `<main>` element instead of Sphinx's `<div>`.
 	return extractPage(lang, outputFile, html, orphan, {
 		headingIdFallback: true,
-		contentMarker: '<main class="body"',
+		contentMarker: '<main class="body',
 		contentTag: 'main',
 	}).fact;
 }
