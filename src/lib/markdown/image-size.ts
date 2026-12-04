@@ -68,12 +68,7 @@ const readPngSize = (view: DataView, length: number): ImageSize | null => {
 	if (!PNG_SIGNATURE.every((byte, index) => view.getUint8(index) === byte)) {
 		return null;
 	}
-	const chunkType = String.fromCharCode(
-		view.getUint8(12),
-		view.getUint8(13),
-		view.getUint8(14),
-		view.getUint8(15),
-	);
+	const chunkType = String.fromCharCode(view.getUint8(12), view.getUint8(13), view.getUint8(14), view.getUint8(15));
 	if (chunkType !== PNG_IHDR) {
 		return null;
 	}

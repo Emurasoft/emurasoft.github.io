@@ -148,10 +148,11 @@ const rewriteImages = (parent: HelpHastNode, context: HelpTransformContext): voi
 		if (child.tagName === 'img') {
 			const src = child.properties?.src;
 			if (typeof src === 'string') {
+				const properties: Record<string, unknown> = { ...child.properties };
 				// Docutils gives an image without an alt attribute the source URI
 				// as its alt text; Markdown images always carry an alt value.
-				if (child.properties?.alt === undefined) {
-					child.properties = { ...child.properties, alt: src };
+				if (properties.alt === undefined) {
+					properties.alt = src;
 				}
 				const rewritten = rewriteImageUrl(
 					src,
@@ -160,11 +161,8 @@ const rewriteImages = (parent: HelpHastNode, context: HelpTransformContext): voi
 					context.allowlist,
 					context.imageExists,
 				);
-				const properties: Record<string, unknown> = {
-					...(child.properties ?? {}),
-					src: rewritten,
-					loading: 'lazy',
-				};
+				properties.src = rewritten;
+				properties.loading = 'lazy';
 				const basename = servedImageBasename(rewritten, context.page.lang);
 				if (basename !== null) {
 					const size = context.imageSize(basename);
