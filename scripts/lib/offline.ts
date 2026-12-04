@@ -25,7 +25,7 @@ export const CHROME_SCRIPT_NAME = 'chrome.js';
 export const CHROME_SLOTS: readonly { slot: string; selector: string }[] = [
 	{ slot: 'h', selector: 'header#top_nav' },
 	{ slot: 'n', selector: '.sphinxsidebarwrapper > ul' },
-	{ slot: 't', selector: 'div[aria-label="Page contents"]' },
+	{ slot: 't', selector: '#right_sidebar' },
 	{ slot: 'f', selector: '.footer' },
 ];
 
