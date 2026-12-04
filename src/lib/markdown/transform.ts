@@ -1,5 +1,5 @@
 import { hastToHtml, type HastNode } from 'satteri';
-import { assignHeadingIdsWithTargets, type PageHeading } from '../headings';
+import { assignHeadingIdsWithTargets, makeHeadingId, type PageHeading } from '../headings';
 import { resolveHelpLink } from '../links';
 import { buildChildren, nodeForEntry, type NavNode } from '../nav';
 import { parseToctreeBody } from '../toctree';
@@ -316,6 +316,9 @@ const assignHeadingIds = (tree: HelpHastTree): PageHeading[] => {
 	const headings: PageHeading[] = [];
 	for (let index = 0; index < records.length; index++) {
 		const record = records[index];
+		if (record.dropped) {
+			continue;
+		}
 		const assignment = assignments[index];
 		record.node.properties = { ...record.node.properties, id: assignment.id };
 		headings.push({ level: headingLevel(record.node), text: record.text, id: assignment.id });
@@ -347,6 +350,8 @@ interface HeadingRecord {
 	parent: HelpHastNode;
 	text: string;
 	target: string | null;
+	/** An empty heading is kept in the record list for ID numbering but not rendered. */
+	dropped: boolean;
 }
 
 const walkHeadings = (parent: HelpHastNode, records: HeadingRecord[], attached: Map<HelpHastNode, string>): void => {
@@ -365,13 +370,26 @@ const walkHeadings = (parent: HelpHastNode, records: HeadingRecord[], attached: 
 			continue;
 		}
 		if (isHeading(child)) {
+			const text = nodeText(child);
+			const headingTarget = attached.get(child) ?? null;
+			const dropped = text.trim() === '' && !containsImage(child);
 			records.push({
 				node: child,
 				parent,
-				text: nodeText(child),
-				target: attached.get(child) ?? null,
+				text,
+				target: headingTarget,
+				dropped,
 			});
-			out.push(child);
+			if (dropped) {
+				if (headingTarget !== null) {
+					const id = makeHeadingId(headingTarget);
+					if (id !== '') {
+						out.push(spanElement(id));
+					}
+				}
+			} else {
+				out.push(child);
+			}
 			continue;
 		}
 		if (child.type === 'element' && child.tagName !== 'pre' && child.tagName !== 'code') {
@@ -380,6 +398,13 @@ const walkHeadings = (parent: HelpHastNode, records: HeadingRecord[], attached: 
 		out.push(child);
 	}
 	parent.children = out;
+};
+
+const containsImage = (node: HelpHastNode): boolean => {
+	if (node.type === 'element' && node.tagName === 'img') {
+		return true;
+	}
+	return (node.children ?? []).some(containsImage);
 };
 
 const targetName = (node: HelpHastNode): string | null => {

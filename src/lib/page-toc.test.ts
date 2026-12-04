@@ -1,9 +1,13 @@
 import { describe, expect, test } from 'bun:test';
 import type { PageHeading } from './headings';
-import { buildPageToc, buildPageTocTree } from './page-toc';
+import { buildPageToc, buildPageTocTree, removeEmptyTocEntries, type PageTocItem } from './page-toc';
 
 const heading = (level: number, text: string, id: string): PageHeading => {
 	return { level, text, id };
+};
+
+const toc = (level: number, text: string, href: string): PageTocItem => {
+	return { level, text, href };
 };
 
 describe('buildPageToc', () => {
@@ -96,5 +100,68 @@ describe('buildPageTocTree', () => {
 
 	test('returns an empty list for no items', () => {
 		expect(buildPageTocTree([])).toEqual([]);
+	});
+});
+
+describe('removeEmptyTocEntries', () => {
+	test('drops an empty entry and promotes its children one level', () => {
+		const items = [
+			toc(1, 'Page', '#'),
+			toc(2, '', '#id1'),
+			toc(3, 'JavaScript', '#javascript'),
+			toc(3, 'VBScript', '#vbscript'),
+			toc(2, 'Version', '#version'),
+		];
+		expect(removeEmptyTocEntries(items)).toEqual([
+			toc(1, 'Page', '#'),
+			toc(2, 'JavaScript', '#javascript'),
+			toc(2, 'VBScript', '#vbscript'),
+			toc(2, 'Version', '#version'),
+		]);
+	});
+
+	test('keeps a later sibling of an empty entry at its own depth', () => {
+		const items = [
+			toc(1, 'Page', '#'),
+			toc(2, 'Examples', '#examples'),
+			toc(3, 'JavaScript', '#javascript'),
+			toc(2, '', '#id1'),
+			toc(3, 'VBScript', '#vbscript'),
+			toc(2, 'Version', '#version'),
+		];
+		expect(removeEmptyTocEntries(items)).toEqual([
+			toc(1, 'Page', '#'),
+			toc(2, 'Examples', '#examples'),
+			toc(3, 'JavaScript', '#javascript'),
+			toc(3, 'VBScript', '#vbscript'),
+			toc(2, 'Version', '#version'),
+		]);
+	});
+
+	test('promotes a child by one level per removed ancestor', () => {
+		const items = [
+			toc(1, 'Page', '#'),
+			toc(2, '', '#id1'),
+			toc(3, '  ', '#id2'),
+			toc(4, 'Detail', '#detail'),
+			toc(2, 'Version', '#version'),
+		];
+		expect(removeEmptyTocEntries(items)).toEqual([
+			toc(1, 'Page', '#'),
+			toc(2, 'Detail', '#detail'),
+			toc(2, 'Version', '#version'),
+		]);
+	});
+
+	test('leaves a list without empty entries unchanged', () => {
+		const items = [toc(1, 'Page', '#'), toc(2, 'Summary', '#summary'), toc(3, 'Detail', '#detail')];
+		expect(removeEmptyTocEntries(items)).toEqual(items);
+	});
+
+	test('does not mutate the input', () => {
+		const items = [toc(1, 'Page', '#'), toc(2, '', '#id1'), toc(3, 'Detail', '#detail')];
+		const snapshot = JSON.parse(JSON.stringify(items)) as PageTocItem[];
+		removeEmptyTocEntries(items);
+		expect(items).toEqual(snapshot);
 	});
 });
