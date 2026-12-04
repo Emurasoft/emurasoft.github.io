@@ -38,6 +38,7 @@
 		"zh-cn",
 		"zh-tw",
 		"tests/fixtures",
+		"src/worker/redirect-map.ts",
 		"bun.lock",
 		"wrangler.jsonc",
 		"*.toml",

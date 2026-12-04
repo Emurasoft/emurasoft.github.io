@@ -18,7 +18,8 @@
 		"_add_to_build",
 		"automation-test",
 		"unneeded-html-remover",
-		"tests/fixtures"
+		"tests/fixtures",
+		"src/worker/redirect-map.ts"
 	],
 	"categories": {
 		"correctness": "error",
