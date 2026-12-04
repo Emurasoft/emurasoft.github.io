@@ -23,6 +23,7 @@ for (const lang of LANGS) {
 		await expect(page.locator('#search-results li').first()).toBeVisible({ timeout: 30_000 });
 		await expect(page.locator('#search-status')).toContainText(term);
 		await expect(page.locator('#search-results')).toHaveAttribute('data-search-languages', lang);
+		await expect(page.locator('#search-results li span')).toHaveCount(0);
 		const hrefs = await page
 			.locator('#search-results li a')
 			.evaluateAll((links) => links.map((link) => link.getAttribute('href') ?? ''));
