@@ -3,7 +3,6 @@ import { defineConfig } from 'astro/config';
 import { contentWatchIntegration } from './src/integrations/content-watch';
 import { outputShapeIntegration } from './src/integrations/output-shape';
 import { pagefindIntegration } from './src/integrations/pagefind';
-import { redirectsIntegration } from './src/integrations/redirects';
 import { sitemapIntegration } from './src/integrations/sitemap';
 
 // https://astro.build/config
@@ -69,7 +68,6 @@ export default defineConfig({
 		contentWatchIntegration(),
 		outputShapeIntegration(),
 		sitemapIntegration(),
-		redirectsIntegration(),
 		// The hook order is the array order, so Pagefind must stay last: it
 		// indexes the final page layout, not the pre-shape build output.
 		pagefindIntegration(),

@@ -16,3 +16,8 @@ test('a legacy flat URL redirects to its target', async ({ request, page }) => {
 	await page.waitForURL('**/en/cmd/csv/align_center');
 	await expect(page.locator('.body h1').first()).toHaveText('Align Center command');
 });
+
+test('an extensionless legacy URL is not redirected', async ({ request }) => {
+	const response = await request.get('/en/cmd_csv_align_center', { maxRedirects: 0 });
+	expect(response.status()).toBe(404);
+});

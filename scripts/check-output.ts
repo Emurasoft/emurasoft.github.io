@@ -1,9 +1,7 @@
 import { Glob } from 'bun';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import legacyRedirectsData from '../src/data/legacy-redirects.json';
 import { entryOutputFile } from '../src/lib/help-url';
-import { redirectOutputFile, type LegacyRedirect } from '../src/lib/legacy-redirects';
 import { LANGS } from '../src/lib/langs';
 
 const ROOT = resolve(import.meta.dir, '..');
@@ -17,7 +15,6 @@ const SAMPLE_FILES = [
 ];
 const ROOT_FILES = ['index.html', '404.html', 'robots.txt', 'sitemap_index.xml', '_headers'];
 const SITEMAP_FILES = LANGS.map((lang) => `${lang}/sitemap.xml`);
-const REDIRECTS = legacyRedirectsData as LegacyRedirect[];
 
 const normalize = (path: string): string => {
 	return path.split('\\').join('/');
@@ -33,9 +30,6 @@ const listExpectedOutputs = async (): Promise<Set<string>> => {
 		}
 		expected.add(`${lang}/search.html`);
 		expected.add(`${lang}/genindex.html`);
-	}
-	for (const redirect of REDIRECTS) {
-		expected.add(redirectOutputFile(redirect));
 	}
 	return expected;
 };
@@ -86,9 +80,8 @@ const main = async (): Promise<void> => {
 		process.exitCode = 1;
 		return;
 	}
-	const pageCount = expected.size - REDIRECTS.length;
 	console.log(
-		`Checked ${pageCount} content pages, ${REDIRECTS.length} redirect pages, ${ROOT_FILES.length} root files, and ${SITEMAP_FILES.length} sitemaps.`,
+		`Checked ${expected.size} content pages, ${ROOT_FILES.length} root files, and ${SITEMAP_FILES.length} sitemaps.`,
 	);
 };
 
