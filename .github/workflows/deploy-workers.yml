@@ -1,7 +1,9 @@
 name: Deploy to Cloudflare Workers
 
 on:
-  workflow_dispatch:
+  push:
+    tags:
+      - '*'
 
 permissions:
   contents: read

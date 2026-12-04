@@ -1,7 +1,11 @@
 name: Build PDF with WeasyPrint
 
 on:
-  workflow_dispatch:
+  push:
+    tags:
+      - '*'
+    branches:
+      - '**'
 
 permissions:
   contents: read
