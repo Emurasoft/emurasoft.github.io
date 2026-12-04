@@ -68,12 +68,7 @@ export function buildDataScript(lang: string, files: Record<string, string>): st
 	return `globalThis.__PAGEFIND_LOCAL_FILES=Object.assign(globalThis.__PAGEFIND_LOCAL_FILES||{},${JSON.stringify({ [lang]: files })});\n`;
 }
 
-/** One classic script listing the languages this archive can search. */
-export function buildConfigScript(langs: readonly string[]): string {
-	return `globalThis.__PAGEFIND_LOCAL_LANGUAGES=${JSON.stringify(langs)};\n`;
-}
-
-/** Load the offline runtime, the current language's data, and the config first. */
+/** Load the offline runtime and the current language's data. */
 export function injectSearchScripts(html: string): string {
 	const match = /<\/head>/i.exec(html);
 	if (match === null) {
@@ -82,7 +77,6 @@ export function injectSearchScripts(html: string): string {
 	const tags = [
 		'<script defer src="pagefind-runtime.js"></script>',
 		'<script defer src="pagefind-offline-data.js"></script>',
-		'<script defer src="local-search-config.js"></script>',
 	].join('\n');
 	return `${html.slice(0, match.index)}${tags}\n${html.slice(match.index)}`;
 }

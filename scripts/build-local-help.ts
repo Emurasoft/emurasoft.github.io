@@ -17,13 +17,7 @@ import {
 	URL_ATTRIBUTES,
 	wrapModuleChunk,
 } from './lib/offline';
-import {
-	buildConfigScript,
-	buildDataScript,
-	buildRuntimeScript,
-	injectSearchScripts,
-	isIndexFile,
-} from './lib/search-offline';
+import { buildDataScript, buildRuntimeScript, injectSearchScripts, isIndexFile } from './lib/search-offline';
 
 const ROOT = resolve(import.meta.dir, '..');
 const DIST_ROOT = join(ROOT, 'dist', 'web');
@@ -91,7 +85,7 @@ async function copyLanguage(lang: Lang, problems: OfflineProblem[], ctx: Offline
 
 /**
  * Write the embedded search scripts beside `search.html`: the Pagefind runtime
- * as a classic script, this language's index bytes, and the language list.
+ * as a classic script and this language's index bytes.
  */
 async function writeOfflineSearch(lang: Lang): Promise<void> {
 	const bundleRoot = join(DIST_ROOT, lang, 'pagefind');
@@ -130,7 +124,6 @@ async function writeOfflineSearch(lang: Lang): Promise<void> {
 	}
 	await writeLanguageFile(lang, 'pagefind-runtime.js', runtime);
 	await writeLanguageFile(lang, 'pagefind-offline-data.js', buildDataScript(lang, files));
-	await writeLanguageFile(lang, 'local-search-config.js', buildConfigScript(LANGS));
 }
 
 async function writeLanguageFile(lang: Lang, name: string, content: string): Promise<void> {
@@ -224,16 +217,13 @@ function reportProblems(problems: OfflineProblem[]): void {
 	}
 }
 
-async function languageEntries(lang: Lang, configLangs: readonly Lang[]): Promise<Zippable> {
+async function languageEntries(lang: Lang): Promise<Zippable> {
 	const entries: Zippable = {};
 	const base = join(HELP_ROOT, lang);
 	for await (const relative of new Glob('**/*').scan({ cwd: base, onlyFiles: true })) {
 		const within = normalize(relative);
 		entries[`Help/${lang}/${within}`] = new Uint8Array(await Bun.file(join(base, relative)).arrayBuffer());
 	}
-	// A per-language ZIP holds no sibling folders, so its Search page must not
-	// try to load them; the combined archive keeps all five.
-	entries[`Help/${lang}/local-search-config.js`] = new TextEncoder().encode(buildConfigScript(configLangs));
 	return entries;
 }
 
@@ -269,8 +259,8 @@ async function main(): Promise<void> {
 
 	const combined: Zippable = {};
 	for (const lang of LANGS) {
-		await writeArchive(lang, await languageEntries(lang, [lang]));
-		Object.assign(combined, await languageEntries(lang, LANGS));
+		await writeArchive(lang, await languageEntries(lang));
+		Object.assign(combined, await languageEntries(lang));
 	}
 	await writeArchive('archive', combined);
 }

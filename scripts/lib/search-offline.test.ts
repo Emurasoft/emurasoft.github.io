@@ -1,11 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import {
-	buildConfigScript,
-	buildDataScript,
-	buildRuntimeScript,
-	injectSearchScripts,
-	isIndexFile,
-} from './search-offline';
+import { buildDataScript, buildRuntimeScript, injectSearchScripts, isIndexFile } from './search-offline';
 
 const RUNTIME =
 	'const createInstance = () => {};\nconst search = () => {};\nconst url = import.meta.url;\nexport{createInstance,search};\n';
@@ -75,19 +69,12 @@ describe('buildDataScript', () => {
 	});
 });
 
-describe('buildConfigScript', () => {
-	test('lists the languages as JSON', () => {
-		expect(buildConfigScript(['en', 'ja'])).toBe('globalThis.__PAGEFIND_LOCAL_LANGUAGES=["en","ja"];\n');
-	});
-});
-
 describe('injectSearchScripts', () => {
-	test('loads the runtime, data, and config before the page scripts', () => {
+	test('loads the runtime and data before the page scripts', () => {
 		const html = injectSearchScripts('<html><head><title>x</title></head><body></body></html>');
 		expect(html).toBe(
 			'<html><head><title>x</title><script defer src="pagefind-runtime.js"></script>\n' +
 				'<script defer src="pagefind-offline-data.js"></script>\n' +
-				'<script defer src="local-search-config.js"></script>\n' +
 				'</head><body></body></html>',
 		);
 	});
