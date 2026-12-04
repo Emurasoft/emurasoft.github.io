@@ -1,5 +1,5 @@
-import { SEARCH_PAGE_TITLE, TITLE_SUFFIX } from '../../src/i18n/ui';
 import { LANGS, type Lang } from '../../src/lib/langs';
+import { testMessages } from '../i18n';
 import { expect, test } from './helpers';
 
 const TERMS: Record<Lang, string> = {
@@ -12,11 +12,12 @@ const TERMS: Record<Lang, string> = {
 
 for (const lang of LANGS) {
 	test(`the ${lang} search page finds pages in its language`, async ({ page }) => {
+		const messages = testMessages(lang);
 		const term = TERMS[lang];
 		const response = await page.goto(`/${lang}/search?q=${encodeURIComponent(term)}`);
 		expect(response?.status()).toBe(200);
-		await expect(page).toHaveTitle(`${SEARCH_PAGE_TITLE[lang]} – ${TITLE_SUFFIX[lang]}`);
-		await expect(page.locator('#search-documentation')).toHaveText(SEARCH_PAGE_TITLE[lang]);
+		await expect(page).toHaveTitle(`${messages.search.page_title} – ${messages.site.title_suffix}`);
+		await expect(page.locator('#search-documentation')).toHaveText(messages.search.page_title);
 		await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
 		await expect(page.locator('.searchbox_wrapper')).toHaveCount(0);
 

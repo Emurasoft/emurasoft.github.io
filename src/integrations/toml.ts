@@ -1,4 +1,9 @@
 import { readFile } from 'node:fs/promises';
+// Astro is launched through its Node shebang by `bun run build`, so
+// `Bun.TOML` is not available in this transform. `smol-toml` is installed as
+// a dependency of Astro; the same files are parsed by `Bun.TOML` in
+// `scripts/check-i18n.ts` and `bun test`.
+import { parse } from 'smol-toml';
 
 interface TomlPlugin {
 	name: string;
@@ -8,8 +13,7 @@ interface TomlPlugin {
 
 /**
  * Import `.toml` files as ES modules so `src/i18n/messages.ts` can read the
- * message catalogs. The Astro CLI runs under Bun, so `Bun.TOML.parse` is
- * available without a parser dependency.
+ * message catalogs.
  */
 export const tomlPlugin = (): TomlPlugin => ({
 	name: 'help-toml',
@@ -28,11 +32,8 @@ export const tomlPlugin = (): TomlPlugin => ({
 });
 
 const parseToml = (source: string, file: string): unknown => {
-	if (typeof Bun === 'undefined') {
-		throw new Error(`Cannot load ${file}: TOML imports require the Bun runtime. Start Astro with \`bun run\`.`);
-	}
 	try {
-		return Bun.TOML.parse(source.replace(/^﻿/, ''));
+		return parse(source.replace(/^﻿/, ''));
 	} catch (error) {
 		const message = error instanceof Error ? error.message : String(error);
 		throw new Error(`Invalid TOML in ${file}: ${message}`, { cause: error });
