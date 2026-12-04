@@ -95,8 +95,8 @@ This dialog box appears when you click the ![Solution Templates button](../../im
 
 |     |     |
 | --- | --- |
-| **Configurations** | selects a defined configuration. Selecting <New> allows you to define a new configuration. Selecting <Edit> allows you to delete a configuration. |
-| **Platforms** | selects a defined platform. Selecting <New> allows you to define a new platform. Selecting <Edit> allows you to delete a platform. |
+| **Configurations** | selects a defined configuration. Selecting \<New\> allows you to define a new configuration. Selecting \<Edit\> allows you to delete a configuration. |
+| **Platforms** | selects a defined platform. Selecting \<New\> allows you to define a new platform. Selecting \<Edit\> allows you to delete a platform. |
 | **Macros** | displays the list of defined macros. It allows you to specify a value for each macro and for the combination of each configuration and platform. |
 | **New** | creates a new macro. |
 | **Delete** | deletes a selected macro. |
@@ -135,7 +135,7 @@ This dialog box appears when you click the ![Solution Templates button](../../im
 
 Under Configurations properties in the Properties for Current Solution Template dialog box, you can create new and edit configurations and macros. To create a new configuration:
 
-1. Click <Default> under configurations, then click <New>.
+1. Click \<Default\> under configurations, then click \<New\>.
 2. You can specify the configuration name. For example, create a configuration named, Debug.
 3. You can create macros for each configuration.
 4. Under macros, click New. Name the macro OPTIONS and specify its value as /D \_Debug.

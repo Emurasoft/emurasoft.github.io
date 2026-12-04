@@ -10,7 +10,7 @@ the **Replace** dialog box and in the **Replace in Files** dialog box.
 | \\0 | Indicates a back reference to the entire regular expression. |
 | \\1 - \\9 | Indicates a back reference - a back reference is a reference to a previous sub-expression that has already been matched. The reference is to what the sub-expression matched, not to the expression itself. A back reference consists of the escape character "\\" followed by a digit "1" to "9", "\\1" refers to the first sub-expression, "\\2" to the second etc. |
 | $10, $11, $12, ... | Indicates a back reference more than 9. Equivalent to \\k<10>, \\k<11>, \\k<12>, .... |
-| \\k<name> | Indicates a named back reference. A named back reference is a reference to a previously matched named capturing group using this form: (?<name>expression). If "name" is a number, it indicates a numbered back reference, equivalent to \\1, \\2, \\3, ... |
+| \\k\<name\> | Indicates a named back reference. A named back reference is a reference to a previously matched named capturing group using this form: (?\<name\>expression). If "name" is a number, it indicates a numbered back reference, equivalent to \\1, \\2, \\3, ... |
 | \\n | A newline character. |
 | \\r | A carriage return in case of **Replace in Files**. See also [To Specify newline characters](search_nl). |
 | \\t | A tab. |
