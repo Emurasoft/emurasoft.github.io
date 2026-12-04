@@ -671,7 +671,7 @@ test('the breadcrumb and topic navigation use the top bar margins', async ({ pag
 	for (const { viewport, shift } of placements) {
 		await page.setViewportSize(viewport);
 		await page.goto('/en/macro/features/macro_ide');
-		const logoBox = await page.locator('#top_nav h1 a').boundingBox();
+		const logoBox = await page.locator('#site_title a').boundingBox();
 		const breadcrumbBox = await page.getByRole('navigation', { name: 'Breadcrumb' }).boundingBox();
 		const prevBox = await page.locator('.nextprevious a').first().boundingBox();
 		const nextBox = await page.locator('.nextprevious a').last().boundingBox();
