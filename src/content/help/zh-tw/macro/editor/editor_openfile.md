@@ -2,8 +2,6 @@
 
 打開一個已存在的檔案。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

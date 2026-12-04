@@ -4,8 +4,6 @@ To run an external application, use the Run Method of WshShell Object.
 
 The following example code runs the Windows calculator and sends it keystrokes to execute a simple calculation 1+2=.
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

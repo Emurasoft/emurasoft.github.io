@@ -2,8 +2,6 @@
 
 顯示工具提示。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

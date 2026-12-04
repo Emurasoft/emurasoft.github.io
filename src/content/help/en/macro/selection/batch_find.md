@@ -2,8 +2,6 @@
 
 Searches for multiple strings.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 為顏色清單檢索 [DisplayList 集合](../display_list/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

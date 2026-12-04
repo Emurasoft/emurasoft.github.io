@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップをバックアップ フォルダーに保存\] に相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

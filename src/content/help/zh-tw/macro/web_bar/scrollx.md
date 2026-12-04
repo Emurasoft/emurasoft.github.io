@@ -2,8 +2,6 @@
 
 傳回捲動條的水平位置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

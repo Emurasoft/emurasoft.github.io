@@ -2,8 +2,6 @@
 
 [LanguageServerProp オブジェクト](../language_server_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

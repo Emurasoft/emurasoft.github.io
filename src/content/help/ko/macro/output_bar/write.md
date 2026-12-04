@@ -2,8 +2,6 @@
 
 출력 모음에 문자열을 추가합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

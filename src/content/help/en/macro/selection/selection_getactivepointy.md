@@ -2,8 +2,6 @@
 
 Returns the line number of the cursor position.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

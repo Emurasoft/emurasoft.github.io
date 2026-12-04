@@ -2,8 +2,6 @@
 
 检索或设置标志以在使用 V8 时继续运行宏。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

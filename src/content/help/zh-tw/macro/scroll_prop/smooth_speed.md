@@ -2,8 +2,6 @@
 
 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **平滑捲動滑塊** 相對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

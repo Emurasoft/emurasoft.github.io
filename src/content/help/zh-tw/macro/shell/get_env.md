@@ -2,8 +2,6 @@
 
 檢索環境變數。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -13,8 +13,6 @@
 | eeFuzzyIgnoreVS | 異字体セレクターは無視されます。 |
 | eeFuzzyIgnoreWidth | 半角文字と全角文字の違いは無視されます。 |
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

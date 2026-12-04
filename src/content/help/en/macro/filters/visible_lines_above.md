@@ -2,8 +2,6 @@
 
 Specifies the number of visible lines above the matched lines.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

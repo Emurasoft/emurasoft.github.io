@@ -2,8 +2,6 @@
 
 返回進程標識符。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

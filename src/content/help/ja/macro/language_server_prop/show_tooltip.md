@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の \[ポイントした時、ツール チップを表示する\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

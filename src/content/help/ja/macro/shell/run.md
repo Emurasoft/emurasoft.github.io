@@ -2,8 +2,6 @@
 
 新規プロセスでプログラムを実行します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

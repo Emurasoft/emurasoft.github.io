@@ -2,8 +2,6 @@
 
 [MarkProp オブジェクト](../mark_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

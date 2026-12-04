@@ -4,8 +4,6 @@ To manipulate the registry, use the RegRead Method, RegWrite Method, and RegDele
 
 The following example code reads the file name of a running macro from the registry, and displays it.
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

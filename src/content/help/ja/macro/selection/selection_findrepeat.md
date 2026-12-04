@@ -2,8 +2,6 @@
 
 前回検索した文字列を再度検索します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

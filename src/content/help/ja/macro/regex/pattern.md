@@ -2,8 +2,6 @@
 
 正規表現を設定または取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

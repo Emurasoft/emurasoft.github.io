@@ -2,8 +2,6 @@
 
 删除集合中的所有项目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

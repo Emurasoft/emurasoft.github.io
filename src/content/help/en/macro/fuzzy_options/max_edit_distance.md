@@ -2,8 +2,6 @@
 
 Sets or retrieves the maximum edit distance.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

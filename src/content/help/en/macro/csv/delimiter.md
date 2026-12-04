@@ -2,8 +2,6 @@
 
 Retrieves or sets the delimiter for the current Csv object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

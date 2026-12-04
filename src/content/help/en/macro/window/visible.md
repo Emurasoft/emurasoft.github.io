@@ -2,8 +2,6 @@
 
 Returns whether the window is visible.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

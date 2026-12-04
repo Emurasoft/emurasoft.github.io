@@ -2,8 +2,6 @@
 
 對同一個字串重複上一次搜尋。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

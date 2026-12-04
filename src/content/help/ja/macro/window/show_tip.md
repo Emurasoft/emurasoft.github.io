@@ -2,8 +2,6 @@
 
 ツール チップを表示します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

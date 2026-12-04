@@ -2,8 +2,6 @@
 
 [**clipboardData** 개체](../clipboarddata/index) 를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

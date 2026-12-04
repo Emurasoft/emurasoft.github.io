@@ -2,8 +2,6 @@
 
 返回创建窗口的线程的标识符。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

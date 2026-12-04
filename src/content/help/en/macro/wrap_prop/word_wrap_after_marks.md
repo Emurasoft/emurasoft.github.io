@@ -4,8 +4,6 @@ Corresponds to the **Enable**
 **Word Wrap After Marks** check box in the
 [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

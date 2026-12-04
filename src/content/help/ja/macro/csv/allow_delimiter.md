@@ -2,8 +2,6 @@
 
 \[カスタマイズ\] ダイアログ ボックスの [\[CSV\] ページ](../../dlg/customize/csv/index) の \[引用符内の区切り文字を許可\] チェック ボックス に相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

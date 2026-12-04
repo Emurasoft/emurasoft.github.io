@@ -2,8 +2,6 @@
 
 為指定索引的文檔檢索文檔對象。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

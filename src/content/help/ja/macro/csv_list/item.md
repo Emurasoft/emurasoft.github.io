@@ -2,8 +2,6 @@
 
 指定したインデックスの [Csv オブジェクト](../csv/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

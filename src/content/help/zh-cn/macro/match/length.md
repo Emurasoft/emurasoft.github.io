@@ -2,8 +2,6 @@
 
 一个包含匹配字符串总长度的只读值。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

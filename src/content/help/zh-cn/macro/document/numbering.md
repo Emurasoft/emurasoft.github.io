@@ -2,8 +2,6 @@
 
 在鼠标位置或垂直选择处，插入编号。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 检索或设置窗口的句柄值。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

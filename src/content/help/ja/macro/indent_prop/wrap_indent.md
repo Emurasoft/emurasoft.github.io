@@ -3,8 +3,6 @@
 [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の
 \[折り返しインデント\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

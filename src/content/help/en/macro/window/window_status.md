@@ -2,8 +2,6 @@
 
 Retrieves or sets a string displayed on the status bar.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 複製選定內容到剪貼簿上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

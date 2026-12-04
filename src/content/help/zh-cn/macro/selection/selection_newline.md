@@ -2,8 +2,6 @@
 
 在光标处插入指定的新行数。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

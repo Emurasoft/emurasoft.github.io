@@ -2,8 +2,6 @@
 
 Undo the last action.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

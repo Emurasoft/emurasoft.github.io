@@ -2,8 +2,6 @@
 
 检索 [**HighlightList** 集合](../highlight_list/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Moves the cursor down a specified number of lines.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

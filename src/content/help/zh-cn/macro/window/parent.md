@@ -2,8 +2,6 @@
 
 返回父窗口对象。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

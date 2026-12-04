@@ -2,8 +2,6 @@
 
 Returns whether the window handle is valid.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

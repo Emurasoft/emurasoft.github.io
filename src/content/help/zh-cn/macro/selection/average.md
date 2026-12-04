@@ -2,8 +2,6 @@
 
 获取所选内容中包含的数字的平均值。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

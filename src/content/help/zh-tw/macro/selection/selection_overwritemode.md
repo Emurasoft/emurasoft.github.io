@@ -2,8 +2,6 @@
 
 設置或檢索表示覆寫或插入模式的標志。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Returns the [WebBar Object](../web_bar/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

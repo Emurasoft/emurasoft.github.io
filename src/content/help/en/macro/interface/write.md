@@ -2,8 +2,6 @@
 
 Passes a string to a supported plug-in.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -4,8 +4,6 @@
 
 下面的示例代码会从注册表上读取一个运行的宏的文件名称，并显示它。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

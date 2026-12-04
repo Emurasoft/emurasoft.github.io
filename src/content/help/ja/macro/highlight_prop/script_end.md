@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[スクリプト\] グループ \- \[終了\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

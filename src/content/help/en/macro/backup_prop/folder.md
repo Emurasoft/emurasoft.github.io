@@ -3,8 +3,6 @@
 Corresponds to the **Backup Folder** text box in the
 [**Backup** page](../../dlg/properties/backup/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

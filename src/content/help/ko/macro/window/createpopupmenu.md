@@ -2,8 +2,6 @@
 
 팝업 메뉴를 생성합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

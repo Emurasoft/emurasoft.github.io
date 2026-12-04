@@ -3,8 +3,6 @@
 Corresponds to the **Use Regular Expressions** check box in the
 [**Tab/Index** dialog box](../../dlg/properties/general/indent/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 항목의 수를 검사합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

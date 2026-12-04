@@ -2,8 +2,6 @@
 
 Retrieves the [NoWrapList collection](../no_wrap_list/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

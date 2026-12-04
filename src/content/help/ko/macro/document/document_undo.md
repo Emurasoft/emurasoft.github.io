@@ -2,8 +2,6 @@
 
 마지막 동작을 실행 취소합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 如果指定文件夹存在则返回 true；如果没有，则为 false。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

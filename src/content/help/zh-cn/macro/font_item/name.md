@@ -2,8 +2,6 @@
 
 指定对象的名称。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

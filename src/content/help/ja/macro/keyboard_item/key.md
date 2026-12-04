@@ -2,8 +2,6 @@
 
 オブジェクトのキーを指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

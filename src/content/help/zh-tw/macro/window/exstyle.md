@@ -2,8 +2,6 @@
 
 返回指定視窗的延伸樣式。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

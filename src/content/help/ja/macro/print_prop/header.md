@@ -3,8 +3,6 @@
 設定のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の
 \[ヘッダー\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

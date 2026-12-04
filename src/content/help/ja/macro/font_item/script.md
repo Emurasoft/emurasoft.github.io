@@ -2,8 +2,6 @@
 
 フォントのスクリプトを指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

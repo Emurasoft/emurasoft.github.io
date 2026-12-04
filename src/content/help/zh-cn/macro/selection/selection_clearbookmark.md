@@ -2,8 +2,6 @@
 
 清除当前行上的书签。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

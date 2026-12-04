@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の \[行番号を表示\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

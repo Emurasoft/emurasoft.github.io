@@ -9,8 +9,6 @@ To create a new project using the **Projects** plug-in:
 3. Right-click on **Untitled Project**, and select **Add Existing Files**.
 4. Select all files you want to include in the project.
 
-## 
-
 ### The Projects Plug-in Commands
 
 Right clicking on the Projects bar shows the following options:

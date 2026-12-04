@@ -2,8 +2,6 @@
 
 지정된 인덱스를 위한 [DisplayItem 개체](../display_item/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

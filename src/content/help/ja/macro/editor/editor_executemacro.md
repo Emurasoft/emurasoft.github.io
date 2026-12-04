@@ -2,8 +2,6 @@
 
 指定するマクロを実行します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

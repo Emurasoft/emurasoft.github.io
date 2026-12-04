@@ -2,8 +2,6 @@
 
 無題かどうかを示すフラグを取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

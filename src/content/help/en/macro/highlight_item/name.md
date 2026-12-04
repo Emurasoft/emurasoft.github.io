@@ -2,8 +2,6 @@
 
 Specifies the name of the object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

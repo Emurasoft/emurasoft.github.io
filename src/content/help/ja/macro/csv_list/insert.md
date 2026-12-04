@@ -2,8 +2,6 @@
 
 アイテムを挿入します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

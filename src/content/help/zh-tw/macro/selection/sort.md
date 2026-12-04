@@ -2,8 +2,6 @@
 
 排序或刪除選區內的重複的分割字串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

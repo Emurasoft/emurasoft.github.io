@@ -2,8 +2,6 @@
 
 檢索當前置前視窗。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

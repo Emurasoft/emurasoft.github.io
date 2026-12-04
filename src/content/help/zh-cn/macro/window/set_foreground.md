@@ -2,8 +2,6 @@
 
 将窗口置前。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

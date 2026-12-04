@@ -2,8 +2,6 @@
 
 지정된 줄의 텍스트를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

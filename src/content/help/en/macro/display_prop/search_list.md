@@ -2,8 +2,6 @@
 
 Retrieves [**DisplayList** collection](../display_list/index) for the search color list.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

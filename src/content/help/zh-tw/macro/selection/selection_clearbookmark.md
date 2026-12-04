@@ -2,8 +2,6 @@
 
 清除目前的行上的書籤。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

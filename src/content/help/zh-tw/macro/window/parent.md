@@ -2,8 +2,6 @@
 
 返回父視窗對象。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Corresponds to the **No Space at Left Edge of Window** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

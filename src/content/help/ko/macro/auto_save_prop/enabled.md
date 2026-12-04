@@ -2,8 +2,6 @@
 
 구성 속성 [**자동 저장** 탭](../../dlg/properties/autosave/index) 의 **자동 저장** 체크 박스에 해당합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

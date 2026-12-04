@@ -2,8 +2,6 @@
 
 創建一個彈出菜單。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

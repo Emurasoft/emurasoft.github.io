@@ -4,8 +4,6 @@ Corresponds to the
 **Wrap by** drop-down list box in the
 [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

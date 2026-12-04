@@ -2,8 +2,6 @@
 
 插入一個項目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 指定するファイルを削除します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

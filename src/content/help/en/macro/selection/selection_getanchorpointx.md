@@ -2,8 +2,6 @@
 
 Returns the column number of the origin point of the selection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

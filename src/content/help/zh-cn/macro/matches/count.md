@@ -2,8 +2,6 @@
 
 检索项目的总数。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

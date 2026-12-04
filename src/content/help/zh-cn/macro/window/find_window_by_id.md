@@ -2,8 +2,6 @@
 
 通过窗口标识符查找子 Window 对象。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

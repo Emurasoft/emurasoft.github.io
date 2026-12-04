@@ -2,8 +2,6 @@
 
 ウィンドウのサイズと位置を設定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

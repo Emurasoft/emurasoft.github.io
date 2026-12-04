@@ -2,8 +2,6 @@
 
 指定のインデックスの [DisplayItem オブジェクト](../display_item/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

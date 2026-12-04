@@ -2,8 +2,6 @@
 
 [NoWrapProp オブジェクト](../no_wrap_prop/index) 取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

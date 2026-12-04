@@ -2,8 +2,6 @@
 
 加載一個組態。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Retrieves the [**Regex** Object](../regex/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

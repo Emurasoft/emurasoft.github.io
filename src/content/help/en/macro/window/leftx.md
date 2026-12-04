@@ -2,8 +2,6 @@
 
 Returns or sets the horizontal position of the specified window, in pixels.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

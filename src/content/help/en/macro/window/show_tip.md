@@ -2,8 +2,6 @@
 
 Displays a tooltip.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

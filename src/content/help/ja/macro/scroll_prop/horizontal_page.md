@@ -3,8 +3,6 @@
 設定のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の
 \[1頁の水平スクロールを常に有効\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

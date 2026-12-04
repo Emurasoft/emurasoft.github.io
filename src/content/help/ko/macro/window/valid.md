@@ -2,8 +2,6 @@
 
 창 핸들이 유효한지 여부를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

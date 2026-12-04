@@ -8,8 +8,6 @@ Object,
 which applies to scripts used for web browsers. For those who are familiar with web browser scripting,
 the following code might look more familiar:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

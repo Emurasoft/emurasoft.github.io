@@ -2,8 +2,6 @@
 
 与配置属性中 [**备份** 页面](../../dlg/properties/backup/index) 上的 **重命名文件，文件名已存在** 复选框对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

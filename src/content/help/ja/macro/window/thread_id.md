@@ -2,8 +2,6 @@
 
 ウィンドウを作成したスレッド ID を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

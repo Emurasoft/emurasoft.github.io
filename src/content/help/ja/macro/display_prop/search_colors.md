@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[表示\] ページ](../../dlg/properties/display/index) の \[検索色\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 測試規則運算式是否與指定字串成功符合。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

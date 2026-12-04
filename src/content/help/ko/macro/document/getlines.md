@@ -2,8 +2,6 @@
 
 문서의 줄 수를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

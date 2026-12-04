@@ -2,8 +2,6 @@
 
 コレクションを TSV ファイルにエクスポートします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

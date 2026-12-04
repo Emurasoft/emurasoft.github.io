@@ -2,8 +2,6 @@
 
 插入当前时间和日期。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -3,8 +3,6 @@
 This dialog box appears when the
 [**Extract Frequent Strings** command](../../cmd/search/extract_frequent) is selected. It creates a list of frequently used strings as a CSV document.
 
-## 
-
 ### Whole Lines radio button
 
 Creates a list of frequent lines.

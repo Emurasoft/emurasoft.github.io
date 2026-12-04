@@ -2,8 +2,6 @@
 
 [FileNewProp オブジェクト](../file_new_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

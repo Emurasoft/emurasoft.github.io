@@ -3,8 +3,6 @@
 Deletes the selected text. If the selection is empty, deletes the
 specified number of characters to the right of the cursor.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

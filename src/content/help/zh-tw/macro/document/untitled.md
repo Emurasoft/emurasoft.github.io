@@ -2,8 +2,6 @@
 
 檢索標示文檔是否未命名的標志。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

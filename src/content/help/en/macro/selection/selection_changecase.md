@@ -2,8 +2,6 @@
 
 Changes the case of the selected text.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

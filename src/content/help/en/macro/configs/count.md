@@ -2,8 +2,6 @@
 
 Retrieves the number of configurations.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

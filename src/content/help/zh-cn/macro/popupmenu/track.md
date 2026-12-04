@@ -2,8 +2,6 @@
 
 显示弹出菜单，检索所选菜单项的标识符。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

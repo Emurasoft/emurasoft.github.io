@@ -2,8 +2,6 @@
 
 将键盘焦点设置到网页浏览器。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

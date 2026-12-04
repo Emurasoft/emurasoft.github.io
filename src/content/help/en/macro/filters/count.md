@@ -2,8 +2,6 @@
 
 Retrieves the number of items.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

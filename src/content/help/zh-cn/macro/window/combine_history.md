@@ -2,8 +2,6 @@
 
 指定要不要合并撤消/重做记录。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

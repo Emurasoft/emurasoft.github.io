@@ -2,8 +2,6 @@
 
 Sets the origin point of the selection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

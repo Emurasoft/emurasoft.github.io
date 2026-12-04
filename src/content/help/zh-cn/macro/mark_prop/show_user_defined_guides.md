@@ -2,8 +2,6 @@
 
 与配置属性中 [**标记** 页面](../../dlg/properties/marks/index) 上的 **显示用户自定义参考线** 复选框相对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

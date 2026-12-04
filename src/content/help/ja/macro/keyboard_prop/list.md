@@ -2,8 +2,6 @@
 
 [KeyboardList コレクション](../keyboard_list/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

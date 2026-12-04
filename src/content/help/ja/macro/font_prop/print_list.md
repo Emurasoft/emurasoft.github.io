@@ -2,8 +2,6 @@
 
 印刷用フォントの [FontList コレクション](../font_list/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

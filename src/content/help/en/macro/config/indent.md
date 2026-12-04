@@ -2,8 +2,6 @@
 
 Retrieves the [IndentProp object](../indent_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -4,8 +4,6 @@ Corresponds to the **Prompt**
 **at Inconsistent Returns** check box in the
 [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

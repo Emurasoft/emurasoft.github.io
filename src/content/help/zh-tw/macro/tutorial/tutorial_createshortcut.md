@@ -4,8 +4,6 @@
 
 下面的示例代碼在桌面上創建一個已打開的檔案的捷徑。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

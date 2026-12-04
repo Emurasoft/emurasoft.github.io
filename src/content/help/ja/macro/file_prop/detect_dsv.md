@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[DSV (ユーザー定義区切り) を検出\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

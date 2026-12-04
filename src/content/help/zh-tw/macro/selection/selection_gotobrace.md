@@ -2,8 +2,6 @@
 
 把游標移動到相對應的括號處。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

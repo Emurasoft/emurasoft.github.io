@@ -2,8 +2,6 @@
 
 현재 줄의 끝 지점으로 커서를 이동합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

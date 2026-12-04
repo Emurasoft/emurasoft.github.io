@@ -2,8 +2,6 @@
 
 커서 위치에 열 번호를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

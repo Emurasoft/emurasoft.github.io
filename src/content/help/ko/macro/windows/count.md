@@ -2,8 +2,6 @@
 
 창의 수를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

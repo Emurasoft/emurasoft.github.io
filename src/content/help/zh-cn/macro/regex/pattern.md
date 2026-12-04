@@ -2,8 +2,6 @@
 
 设置或检索正则表达式模式。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

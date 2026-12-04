@@ -2,8 +2,6 @@
 
 指定する ID に対するテキストを取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

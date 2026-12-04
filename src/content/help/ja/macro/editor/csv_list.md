@@ -2,8 +2,6 @@
 
 [**CsvList** コレクション](../csv_list/index) を取得、または設定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

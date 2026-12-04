@@ -2,8 +2,6 @@
 
 追加一个字符串到输出栏上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

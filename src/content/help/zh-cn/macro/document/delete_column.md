@@ -2,8 +2,6 @@
 
 删除 CSV 模式中指定的列。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

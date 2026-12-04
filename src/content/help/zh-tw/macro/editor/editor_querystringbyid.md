@@ -2,8 +2,6 @@
 
 檢索與指定命令相關聯的字串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 현재의 줄을 중복되게 합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Retrieves the name for the current configuration object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

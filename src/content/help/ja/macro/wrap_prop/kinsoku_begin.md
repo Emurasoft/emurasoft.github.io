@@ -3,8 +3,6 @@
 設定のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の
 \[行頭禁則文字\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

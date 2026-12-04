@@ -2,8 +2,6 @@
 
 [PrintProp オブジェクト](../print_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 在 CSV 模式下移動或複製指定欄。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Returns whether the window is enabled for mouse and keyboard input.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

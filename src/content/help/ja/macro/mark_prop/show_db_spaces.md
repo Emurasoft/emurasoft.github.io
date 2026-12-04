@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[全角空白表示\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

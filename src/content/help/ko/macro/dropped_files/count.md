@@ -2,8 +2,6 @@
 
 삭제된 파일의 이름을 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

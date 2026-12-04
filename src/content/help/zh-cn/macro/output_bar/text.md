@@ -2,8 +2,6 @@
 
 在输出栏中检索整个文本。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

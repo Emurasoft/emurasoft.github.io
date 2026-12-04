@@ -2,8 +2,6 @@
 
 检索 FontList 对象。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

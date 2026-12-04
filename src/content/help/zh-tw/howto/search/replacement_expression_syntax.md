@@ -41,8 +41,6 @@
 
 <table><tbody><tr><th>取代運算式</th><th>含義</th></tr><tr><td>\J &quot;\0&quot; + &quot;abc&quot;</td><td>串連符合到的字串和 「abc」</td></tr><tr><td>\J &quot;\0&quot;.substr( 0, 5 );</td><td>返回符合字串的前 5 個字元</td></tr><tr><td>\J \0 * 100;</td><td>將符合到的數字乘以100</td></tr><tr><td>\J parseFloat( \0 ).toFixed(2);</td><td>將符合到的數字保留兩位小數</td></tr><tr><td>\J cell( -1 )</td><td>返回符合儲存格左側相鄰儲存格的文字</td></tr><tr><td>\J parseFloat( cell( -1 ) ) <br>+ parseFloat( cell( -2 ) ) </td><td>返回左側兩個相鄰儲存格的總和</td></tr></tbody></table>
 
-### 
-
 #### \[JavaScript\]
 
 ```javascript

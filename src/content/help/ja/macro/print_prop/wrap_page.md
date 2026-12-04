@@ -3,8 +3,6 @@
 設定のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の
 \[印刷時ページの右端で折り返す\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

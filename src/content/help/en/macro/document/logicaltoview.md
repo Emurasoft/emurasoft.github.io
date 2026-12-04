@@ -2,8 +2,6 @@
 
 Converts the logical coordinates of a specified position to the display coordinates, and retrieves the position in the [**Point** object](../point/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

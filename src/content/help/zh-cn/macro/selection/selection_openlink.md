@@ -2,8 +2,6 @@
 
 打开光标处的超链接。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

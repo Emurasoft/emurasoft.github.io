@@ -2,8 +2,6 @@
 
 檢索 [NoWrapProp 對象](../no_wrap_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 添加字元範圍。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

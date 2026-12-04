@@ -42,8 +42,6 @@ The **cell** function can be used in JavaScript if **\\J** is also specified. Th
 
 <table><tbody><tr><th>Replacement Expression</th><th>Meaning</th></tr><tr><td>\J &quot;\0&quot; + &quot;abc&quot;</td><td>joins the matched string and &quot;abc&quot;</td></tr><tr><td>\J &quot;\0&quot;.substr( 0, 5 );</td><td>returns the first 5 characters of the matched string</td></tr><tr><td>\J \0 * 100;</td><td>multiply a matched number with 100</td></tr><tr><td>\J parseFloat( \0 ).toFixed(2);</td><td>rounds a matched number to 2 decimal places</td></tr><tr><td>\J cell( -1 )</td><td>returns the text in the left neighbor cell, relative to the matched cell.</td></tr><tr><td>\J parseFloat( cell( -1 ) ) <br>+ parseFloat( cell( -2 ) ) </td><td>returns the sum of the two neighboring cells on the left</td></tr></tbody></table>
 
-### 
-
 #### \[JavaScript\]
 
 ```javascript

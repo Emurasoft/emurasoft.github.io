@@ -2,8 +2,6 @@
 
 Inserts or overwrites a string at the current cursor position.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

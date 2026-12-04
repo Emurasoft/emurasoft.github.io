@@ -2,8 +2,6 @@
 
 设置或获取表示选取模式的标志。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

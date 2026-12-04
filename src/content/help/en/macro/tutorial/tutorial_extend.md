@@ -2,8 +2,6 @@
 
 To change Selection Range, add the sixth line to our tutorial macro:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

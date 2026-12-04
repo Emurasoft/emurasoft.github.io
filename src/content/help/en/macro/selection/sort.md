@@ -2,8 +2,6 @@
 
 Sorts or removes duplicate split strings in the selection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

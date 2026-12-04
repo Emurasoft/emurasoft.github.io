@@ -2,8 +2,6 @@
 
 執行一個指定的巨集。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

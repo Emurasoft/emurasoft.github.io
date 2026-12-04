@@ -2,8 +2,6 @@
 
 检索或设置 [**CsvList** 集合](../csv_list/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

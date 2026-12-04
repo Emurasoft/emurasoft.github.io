@@ -2,8 +2,6 @@
 
 設定プロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップをごみ箱に保存\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

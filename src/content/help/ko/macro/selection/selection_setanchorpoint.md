@@ -2,8 +2,6 @@
 
 선택 영역의 원점을 설정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

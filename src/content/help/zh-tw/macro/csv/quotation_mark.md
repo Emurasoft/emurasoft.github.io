@@ -2,8 +2,6 @@
 
 檢索或設定目前的 Csv 對象的引號標記。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

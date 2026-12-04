@@ -2,8 +2,6 @@
 
 返回滚动栏的水平位置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 执行一个指定的宏。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

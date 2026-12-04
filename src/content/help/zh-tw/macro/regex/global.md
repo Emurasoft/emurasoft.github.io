@@ -2,8 +2,6 @@
 
 設置或檢索全域標幟。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

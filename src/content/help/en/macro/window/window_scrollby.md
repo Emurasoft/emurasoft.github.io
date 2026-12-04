@@ -2,8 +2,6 @@
 
 Scrolls the window by the specified relative amount.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

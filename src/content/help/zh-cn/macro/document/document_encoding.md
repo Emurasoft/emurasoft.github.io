@@ -2,8 +2,6 @@
 
 检索或设置打开的文件的当前编码。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

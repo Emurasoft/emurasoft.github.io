@@ -2,8 +2,6 @@
 
 Saves the configuration.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

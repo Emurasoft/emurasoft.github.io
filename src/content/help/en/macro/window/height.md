@@ -2,8 +2,6 @@
 
 Returns or sets the height of the window.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[全角文字をURLとして認識する\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

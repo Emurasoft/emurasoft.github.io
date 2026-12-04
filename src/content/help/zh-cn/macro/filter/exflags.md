@@ -6,8 +6,6 @@
 | --- | --- |
 | eeExFindNumberRange | 匹配 [数字范围表达式](../../howto/search/number_range_syntax)。此标志不能与 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 合用。 |
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

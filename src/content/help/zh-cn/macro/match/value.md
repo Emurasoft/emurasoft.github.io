@@ -2,8 +2,6 @@
 
 一个包含匹配值或文本的只读值。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

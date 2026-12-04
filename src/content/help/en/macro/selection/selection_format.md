@@ -2,8 +2,6 @@
 
 Inserts or deletes newline characters in the selection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 檢索或設定標志以在使用 V8 時繼續運行巨集。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

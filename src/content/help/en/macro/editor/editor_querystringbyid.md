@@ -2,8 +2,6 @@
 
 Retrieves the string associated with the specified command.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

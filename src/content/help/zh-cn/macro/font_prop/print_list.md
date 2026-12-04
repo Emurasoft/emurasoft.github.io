@@ -2,8 +2,6 @@
 
 检索 PrintList 对象。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

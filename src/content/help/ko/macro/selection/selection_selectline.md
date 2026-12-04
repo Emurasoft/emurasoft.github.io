@@ -2,8 +2,6 @@
 
 커서 위치에 줄을 선택합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

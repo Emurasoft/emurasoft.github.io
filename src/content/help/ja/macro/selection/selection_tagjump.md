@@ -2,8 +2,6 @@
 
 現在行のタグにジャンプします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

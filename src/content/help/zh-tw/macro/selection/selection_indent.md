@@ -2,8 +2,6 @@
 
 按指定的縮排等級數來縮排被選取的行。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Returns the parent window object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

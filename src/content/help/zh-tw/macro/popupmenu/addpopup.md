@@ -2,8 +2,6 @@
 
 添加一個新的子功能表到功能表末尾。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

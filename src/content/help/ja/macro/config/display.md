@@ -2,8 +2,6 @@
 
 [DisplayProp オブジェクト](../display_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

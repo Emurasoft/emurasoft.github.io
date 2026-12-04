@@ -2,8 +2,6 @@
 
 선택 영역의 하단의 줄 번호를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

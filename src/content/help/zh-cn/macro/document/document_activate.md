@@ -2,8 +2,6 @@
 
 激活文档。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

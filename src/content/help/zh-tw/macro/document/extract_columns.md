@@ -2,8 +2,6 @@
 
 抽出 CSV 文檔中的指定欄。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

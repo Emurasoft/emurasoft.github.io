@@ -2,8 +2,6 @@
 
 Sets or retrieves a flag indicating the selection mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Returns the line number of the origin point of the selection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

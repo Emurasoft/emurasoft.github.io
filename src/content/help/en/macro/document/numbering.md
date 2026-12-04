@@ -2,8 +2,6 @@
 
 Inserts numbering at the cursor position or vertical selection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

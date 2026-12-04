@@ -2,8 +2,6 @@
 
 将字符串写入标准错误。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 显示“打印”对话框。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

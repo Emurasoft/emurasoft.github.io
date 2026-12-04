@@ -2,8 +2,6 @@
 
 현재 구성을 저장합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

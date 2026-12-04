@@ -2,8 +2,6 @@
 
 检索或设置文档是否为只读。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

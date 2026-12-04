@@ -2,8 +2,6 @@
 
 终止执行宏。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

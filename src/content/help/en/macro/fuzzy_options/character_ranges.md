@@ -2,8 +2,6 @@
 
 Retrieves or sets the [**CharacterRanges** collection](../character_ranges/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

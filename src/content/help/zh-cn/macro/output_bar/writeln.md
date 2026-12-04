@@ -2,8 +2,6 @@
 
 追加一个字符串和一个新行到输出栏上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

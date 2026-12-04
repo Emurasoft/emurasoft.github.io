@@ -2,8 +2,6 @@
 
 刪除一個項目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

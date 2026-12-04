@@ -2,8 +2,6 @@
 
 將模糊選項儲存到應用數據資料夾。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

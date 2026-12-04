@@ -2,8 +2,6 @@
 
 Finds the child [Window object](../window/index) by a class name and/or by a window title.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

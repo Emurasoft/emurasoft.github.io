@@ -4,8 +4,6 @@ Corresponds to the **Changed**
 **by Another Program drop-down** list box in the
 [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

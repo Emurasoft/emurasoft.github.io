@@ -2,8 +2,6 @@
 
 Sets or retrieves whether the regular expression ignores cases.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

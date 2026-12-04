@@ -4,8 +4,6 @@ To copy a file, CopyFile Method of a FileSystemObject.
 
 The following example code creates a backup of an open file.
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

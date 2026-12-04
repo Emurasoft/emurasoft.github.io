@@ -2,8 +2,6 @@
 
 在游標位置處插入指定檔案的內容。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

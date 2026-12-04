@@ -2,8 +2,6 @@
 
 Activates the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

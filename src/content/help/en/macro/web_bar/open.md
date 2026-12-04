@@ -2,8 +2,6 @@
 
 Opens a web site of the specified URL.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Retrieves the current newline character code of the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

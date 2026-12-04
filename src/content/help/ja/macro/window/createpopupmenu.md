@@ -2,8 +2,6 @@
 
 ポップアップ メニューを作成します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

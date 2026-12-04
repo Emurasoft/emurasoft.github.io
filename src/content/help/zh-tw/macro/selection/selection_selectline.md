@@ -2,8 +2,6 @@
 
 在游標處選擇一行。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

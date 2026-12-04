@@ -2,8 +2,6 @@
 
 检索文档的当前换行字符码。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

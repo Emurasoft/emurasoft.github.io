@@ -2,8 +2,6 @@
 
 Inserts text, overwriting the existing text.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

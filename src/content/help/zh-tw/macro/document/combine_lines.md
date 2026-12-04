@@ -2,8 +2,6 @@
 
 合併 CSV 文檔中垂直相鄰的重複儲存格。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

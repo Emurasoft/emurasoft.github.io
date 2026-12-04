@@ -2,8 +2,6 @@
 
 指定表示對象的 Unicode 腳本和/或 Unicode 常規類別屬性的字串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

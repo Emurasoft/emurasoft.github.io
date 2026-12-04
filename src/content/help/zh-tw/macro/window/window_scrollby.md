@@ -2,8 +2,6 @@
 
 通過指定的相對數量捲動視窗。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

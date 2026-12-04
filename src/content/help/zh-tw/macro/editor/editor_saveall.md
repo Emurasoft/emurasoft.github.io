@@ -2,8 +2,6 @@
 
 儲存所有目前的打開的檔案。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 檢索 [SpellProp 對象](../spell_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Retrieves the [**KeyboardList** collection](../keyboard_list/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

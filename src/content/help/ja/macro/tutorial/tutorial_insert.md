@@ -2,8 +2,6 @@
 
 マクロを使って文字を挿入するには、 [Text プロパティ](../selection/selection_text) を利用します。チュートリアルで保存されたファイルを次のように書き換えてみます。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Specifies a string to search for.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 代表 Point 對象的垂直（或行）位置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

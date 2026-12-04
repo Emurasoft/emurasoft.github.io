@@ -4,8 +4,6 @@
 
 下面的示例代碼會從注冊表上讀取一個運行的巨集的檔案名稱，并顯示它。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 論理座標を表示座標に変換します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

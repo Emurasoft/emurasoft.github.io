@@ -2,8 +2,6 @@
 
 与在自定义对话框中 [**CSV 格式** 页面](../../dlg/customize/csv/index) 上的 **列标题** 文本框对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

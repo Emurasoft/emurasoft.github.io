@@ -2,8 +2,6 @@
 
 在光标处选择一行。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

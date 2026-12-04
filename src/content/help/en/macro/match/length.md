@@ -2,8 +2,6 @@
 
 A read-only value that contains the total length of the matched string.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

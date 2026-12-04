@@ -2,8 +2,6 @@
 
 Sets or retrieves whether the regular expression treats CR and LF separately.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

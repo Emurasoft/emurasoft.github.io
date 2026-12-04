@@ -11,8 +11,6 @@
 | eeFindReplaceOnlyWord | 整個單字需符合。 |
 | eeFindReplaceRegExp | 使用規則運算式搜索字串。不能與 eeFindReplaceEscSeq 合用。 |
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

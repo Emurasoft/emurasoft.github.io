@@ -2,8 +2,6 @@
 
 刪除一個或多個指定的檔案。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 擷取或設置 [**Filters** 集合](../filters/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

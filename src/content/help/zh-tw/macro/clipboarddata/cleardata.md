@@ -2,8 +2,6 @@
 
 從剪貼簿上刪除一個或多個數據格式。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

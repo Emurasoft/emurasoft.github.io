@@ -2,8 +2,6 @@
 
 This dialog box appears when the **Properties** button on the **External Tools** dialog box is selected.
 
-## 
-
 ### Title text box
 
 The name of the tool or command that will appear on the **External Tools**

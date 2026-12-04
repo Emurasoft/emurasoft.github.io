@@ -2,8 +2,6 @@
 
 현재 문서의 파일 이름만을 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

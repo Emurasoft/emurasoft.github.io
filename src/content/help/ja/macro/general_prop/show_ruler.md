@@ -3,8 +3,6 @@
 設定のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
 \[ルーラーを表示\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

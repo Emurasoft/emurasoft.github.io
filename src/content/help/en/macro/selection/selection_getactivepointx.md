@@ -2,8 +2,6 @@
 
 Returns the column number of the cursor position.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

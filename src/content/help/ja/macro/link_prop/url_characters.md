@@ -3,8 +3,6 @@
 設定のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の
 \[認識する文字\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

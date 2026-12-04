@@ -2,8 +2,6 @@
 
 Inserts the Clipboard contents at the cursor.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

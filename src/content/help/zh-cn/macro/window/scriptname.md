@@ -2,8 +2,6 @@
 
 仅检索当前运行的宏文件的文件名。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

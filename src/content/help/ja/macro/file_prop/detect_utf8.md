@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[UTF-8を自動検出\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

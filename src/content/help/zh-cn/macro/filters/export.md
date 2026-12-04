@@ -2,8 +2,6 @@
 
 把集合导出到 TSV 文件中。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

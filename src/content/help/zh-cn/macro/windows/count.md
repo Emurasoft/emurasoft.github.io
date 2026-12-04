@@ -2,8 +2,6 @@
 
 检索窗口数目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

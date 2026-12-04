@@ -2,8 +2,6 @@
 
 Repeats the previous search for the same string.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

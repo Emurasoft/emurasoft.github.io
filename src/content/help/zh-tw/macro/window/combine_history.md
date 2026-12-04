@@ -2,8 +2,6 @@
 
 指定要不要合併復原/重做記錄。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

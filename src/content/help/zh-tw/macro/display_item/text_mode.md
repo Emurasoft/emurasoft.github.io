@@ -2,8 +2,6 @@
 
 指定文字顏色模式。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

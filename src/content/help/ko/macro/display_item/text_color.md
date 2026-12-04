@@ -2,8 +2,6 @@
 
 개체의 텍스트 색상을 지정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

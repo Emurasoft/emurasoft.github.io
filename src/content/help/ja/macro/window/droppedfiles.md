@@ -2,8 +2,6 @@
 
 [DroppedFiles コレクション](../dropped_files/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

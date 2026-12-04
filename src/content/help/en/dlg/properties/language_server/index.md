@@ -2,8 +2,6 @@
 
 The **Language Server** page allows you to set properties related to language server.
 
-## 
-
 ### Enable Language Server Protocol checkbox
 
 Enabling Language Server Protocol turns on the following features:

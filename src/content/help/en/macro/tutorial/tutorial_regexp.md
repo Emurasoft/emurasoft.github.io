@@ -4,8 +4,6 @@ To use regular expressions, use the RegExp Object.
 
 The following example code uses regular expressions to determine whether or not the specified string is an email address.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

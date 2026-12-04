@@ -2,8 +2,6 @@
 
 Displays a dialog box to enter a string.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

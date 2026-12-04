@@ -2,8 +2,6 @@
 
 Inserts the current time and date.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

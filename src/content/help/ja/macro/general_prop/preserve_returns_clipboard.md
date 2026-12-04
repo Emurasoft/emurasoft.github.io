@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の \[クリップボードで改行コードを保持\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

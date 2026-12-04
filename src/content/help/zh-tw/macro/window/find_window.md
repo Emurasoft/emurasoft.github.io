@@ -2,8 +2,6 @@
 
 通過類名和/或一個視窗標題尋找子 [Window 對象](../window/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 返回視窗的類名。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

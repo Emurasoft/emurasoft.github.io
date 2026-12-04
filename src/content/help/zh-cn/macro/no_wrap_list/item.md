@@ -2,8 +2,6 @@
 
 为指定索引检索 [NoWrapItem 对象](../no_wrap_item/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

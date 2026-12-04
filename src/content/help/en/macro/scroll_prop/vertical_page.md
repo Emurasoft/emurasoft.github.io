@@ -2,8 +2,6 @@
 
 Corresponds to the **Always Enable 1 Page Vertical Scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

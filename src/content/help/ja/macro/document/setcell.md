@@ -2,8 +2,6 @@
 
 CSV モードで指定するセルに文字列を設定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

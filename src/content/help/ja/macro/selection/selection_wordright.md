@@ -2,8 +2,6 @@
 
 カーソル位置を単語の右に移動します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

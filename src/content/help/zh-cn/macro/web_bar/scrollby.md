@@ -2,8 +2,6 @@
 
 按指定的相对距离滚动窗口。
 
-##
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 在文檔中，把游標下移指定的頁數。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

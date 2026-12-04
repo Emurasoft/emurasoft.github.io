@@ -2,8 +2,6 @@
 
 返回指定窗口的样式。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

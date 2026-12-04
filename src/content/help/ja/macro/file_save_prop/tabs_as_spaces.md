@@ -3,8 +3,6 @@
 [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の
 \[保存時、タブをスペースに変換\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

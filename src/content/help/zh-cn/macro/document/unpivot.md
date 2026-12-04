@@ -2,8 +2,6 @@
 
 通过平展 CSV 数据将列转换为行。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

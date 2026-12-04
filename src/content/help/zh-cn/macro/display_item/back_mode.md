@@ -2,8 +2,6 @@
 
 指定背景颜色模式。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

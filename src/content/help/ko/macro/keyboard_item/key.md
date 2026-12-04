@@ -2,8 +2,6 @@
 
 개체의 키를 지정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

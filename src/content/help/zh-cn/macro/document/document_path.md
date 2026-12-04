@@ -2,8 +2,6 @@
 
 仅检索当前文档的路径，不检索路径。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

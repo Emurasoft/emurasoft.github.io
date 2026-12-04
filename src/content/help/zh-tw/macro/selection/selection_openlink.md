@@ -2,8 +2,6 @@
 
 打開游標處的超連結。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

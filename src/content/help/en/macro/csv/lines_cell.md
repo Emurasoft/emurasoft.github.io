@@ -2,8 +2,6 @@
 
 Corresponds to the **Max newlines in a cell** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

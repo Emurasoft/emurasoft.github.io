@@ -2,8 +2,6 @@
 
 執行由一個表示命令 ID 整數標識的命令。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

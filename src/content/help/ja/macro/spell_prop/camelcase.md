@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[キャメル ケースに対応\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

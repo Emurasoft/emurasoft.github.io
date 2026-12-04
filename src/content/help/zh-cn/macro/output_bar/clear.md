@@ -2,8 +2,6 @@
 
 清除输出栏的内容。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

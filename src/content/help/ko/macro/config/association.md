@@ -2,8 +2,6 @@
 
 [AssociationProp 개체](../association_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

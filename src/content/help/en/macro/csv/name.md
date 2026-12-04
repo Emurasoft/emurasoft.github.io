@@ -2,8 +2,6 @@
 
 Retrieves or sets the name for the current Csv object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

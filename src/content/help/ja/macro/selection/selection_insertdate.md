@@ -2,8 +2,6 @@
 
 時刻と日付を挿入します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

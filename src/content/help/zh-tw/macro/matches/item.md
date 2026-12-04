@@ -2,8 +2,6 @@
 
 按指定索引檢索 [Match 對象](../match/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

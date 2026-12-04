@@ -2,8 +2,6 @@
 
 撤消上一次的動作。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

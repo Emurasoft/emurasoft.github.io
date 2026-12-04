@@ -2,8 +2,6 @@
 
 CSV文書でピボット テーブルを作成します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

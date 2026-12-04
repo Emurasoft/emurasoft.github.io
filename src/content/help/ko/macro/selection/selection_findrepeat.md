@@ -2,8 +2,6 @@
 
 같은 문자열로 이전 검색을 반복합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

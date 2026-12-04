@@ -2,8 +2,6 @@
 
 Retrieves or sets whether the document is in Fast View mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

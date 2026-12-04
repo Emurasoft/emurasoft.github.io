@@ -2,8 +2,6 @@
 
 Moves the cursor the specified number of pages down in the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

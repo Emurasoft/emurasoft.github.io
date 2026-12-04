@@ -42,8 +42,6 @@
 
 例えば、<table><tbody><tr><th>置換表現</th><th>意味</th></tr><tr><td>\J&quot;\0&quot;+&quot;abc&quot;</td><td>一致した文字列の最後に&quot;abc&quot;を追加します。</td></tr><tr><td>\J&quot;\0&quot;.substr(0,5);</td><td>一致した文字列の最初の5桁を返します。</td></tr><tr><td>\J\0*100;</td><td>一致した数字に100を掛けます。</td></tr><tr><td>\JparseFloat(\0).toFixed(2);</td><td>一致した数字の小数点以下第2位に四捨五入します。</td></tr><tr><td>\Jcell(-1)</td><td>左隣のセル内のテキストを返します。</td></tr><tr><td>\JparseFloat(cell(-1))<br>+parseFloat(cell(-2))</td><td>左隣の2個の小数の合計を返します。</td></tr></tbody></table>
 
-### 
-
 #### \[JavaScript\]
 
 ```javascript

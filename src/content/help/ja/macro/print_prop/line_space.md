@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[行間隔\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

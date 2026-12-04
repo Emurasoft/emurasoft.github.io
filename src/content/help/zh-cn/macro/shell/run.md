@@ -2,8 +2,6 @@
 
 在新进程中运行程序。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

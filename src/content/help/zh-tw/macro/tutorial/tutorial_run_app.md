@@ -4,8 +4,6 @@
 
 下面的示例代碼會運行 Windows 中的計算器并給它發送鍵擊來執行一個簡單的運算 1+2=。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

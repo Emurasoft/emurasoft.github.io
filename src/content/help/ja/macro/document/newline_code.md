@@ -2,8 +2,6 @@
 
 文書の改行コードを取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Retrieves the [KeyboardItem object](../keyboard_item/index) for the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

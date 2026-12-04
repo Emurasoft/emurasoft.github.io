@@ -2,8 +2,6 @@
 
 在光标位置处插入指定文件的内容。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 This dialog box helps you to create a [number range expression](../../howto/search/number_range_syntax). This dialog box appears when you select the **Number Range** radio button in the **Find**, **Replace**, **Find in Files**, **Replace in Files**, or **Advanced Filter** dialog box.
 
-## 
-
 ### Minimum number text box
 
 Specifies the minimum value of a number range. This value should not include the decimal point if the **Integers Only** checkbox is set.

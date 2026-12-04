@@ -4,8 +4,6 @@
 
 下面的示例代码在桌面上创建一个已打开的文件的快捷方式。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

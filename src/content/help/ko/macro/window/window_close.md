@@ -2,8 +2,6 @@
 
 창을 닫습니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

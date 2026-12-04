@@ -2,8 +2,6 @@
 
 Retrieves the number of Csv objects.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

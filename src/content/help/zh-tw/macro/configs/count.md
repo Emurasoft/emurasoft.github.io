@@ -2,8 +2,6 @@
 
 檢索組態的數目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

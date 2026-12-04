@@ -41,8 +41,6 @@
 
 <table><tbody><tr><th>替换表达式</th><th>含义</th></tr><tr><td>\J &quot;\0&quot; + &quot;abc&quot;</td><td>连接匹配到的字符串和“abc”</td></tr><tr><td>\J &quot;\0&quot;.substr( 0, 5 );</td><td>返回匹配字符串的前 5 个字符</td></tr><tr><td>\J \0 * 100;</td><td>将匹配到的数字乘以100</td></tr><tr><td>\J parseFloat( \0 ).toFixed(2);</td><td>将匹配到的数字保留两位小数</td></tr><tr><td>\J cell( -1 )</td><td>返回匹配单元格左侧相邻单元格的文本</td></tr><tr><td>\J parseFloat( cell( -1 ) ) <br>+ parseFloat( cell( -2 ) ) </td><td>返回左侧两个相邻单元格的总和</td></tr></tbody></table>
 
-### 
-
 #### \[JavaScript\]
 
 ```javascript

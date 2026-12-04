@@ -2,8 +2,6 @@
 
 插入或刪除選定內容中的新行。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

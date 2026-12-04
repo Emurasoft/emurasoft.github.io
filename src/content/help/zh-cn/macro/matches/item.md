@@ -2,8 +2,6 @@
 
 为指导索引检索 [Match 对象](../match/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

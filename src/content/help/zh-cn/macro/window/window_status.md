@@ -2,8 +2,6 @@
 
 检索或设置在状态栏上显示的一个字符串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

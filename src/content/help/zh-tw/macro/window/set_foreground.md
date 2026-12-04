@@ -2,8 +2,6 @@
 
 將視窗置前。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

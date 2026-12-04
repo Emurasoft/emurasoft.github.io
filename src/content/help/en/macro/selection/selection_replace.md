@@ -2,8 +2,6 @@
 
 Replaces a string in the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

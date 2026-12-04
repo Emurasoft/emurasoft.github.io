@@ -4,8 +4,6 @@
 \[Unicodeサイン(BOM)を検出\] チェック
 ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

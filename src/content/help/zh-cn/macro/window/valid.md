@@ -2,8 +2,6 @@
 
 返回是否窗口句柄还有效。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

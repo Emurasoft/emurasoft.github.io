@@ -2,8 +2,6 @@
 
 Retrieves the [FontItem object](../font_item/index) for the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 為指定索引的視窗檢索視窗對象。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

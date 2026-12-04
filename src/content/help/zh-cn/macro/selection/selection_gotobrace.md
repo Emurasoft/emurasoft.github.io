@@ -2,8 +2,6 @@
 
 把光标移动到相对应的括号处。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

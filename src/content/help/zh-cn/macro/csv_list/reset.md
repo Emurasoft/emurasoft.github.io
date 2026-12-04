@@ -2,8 +2,6 @@
 
 将集合重置为默认值。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

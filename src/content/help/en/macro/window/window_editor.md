@@ -2,8 +2,6 @@
 
 Returns the [Editor Object](../editor/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

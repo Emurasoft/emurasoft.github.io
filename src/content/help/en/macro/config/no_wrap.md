@@ -2,8 +2,6 @@
 
 Retrieves the [NoWrapProp object](../no_wrap_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

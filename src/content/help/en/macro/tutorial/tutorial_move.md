@@ -2,8 +2,6 @@
 
 To move the cursor, add the fourth line to our tutorial macro as follows:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

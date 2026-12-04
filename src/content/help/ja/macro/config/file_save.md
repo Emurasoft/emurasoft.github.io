@@ -2,8 +2,6 @@
 
 [FileSave オブジェクト](../file_save_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

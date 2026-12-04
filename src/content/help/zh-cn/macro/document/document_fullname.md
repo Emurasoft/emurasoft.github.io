@@ -2,8 +2,6 @@
 
 检索文档的完整路径以及文件名称。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

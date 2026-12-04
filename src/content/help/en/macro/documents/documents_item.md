@@ -2,8 +2,6 @@
 
 Retrieves the document object for the document of the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

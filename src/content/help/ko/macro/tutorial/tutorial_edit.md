@@ -9,8 +9,6 @@
 매크로를 편집할 수 있습니다. 이 튜토리얼에서는, tutorial.jsee 또는 tutorial.vbee을 편집합니다.
 그 파일 중 하나를 열었을 때, 다음과 같은 텍스트가 나타납니다:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

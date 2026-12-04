@@ -2,8 +2,6 @@
 
 Sets the size and position of the window.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

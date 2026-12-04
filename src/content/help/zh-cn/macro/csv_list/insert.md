@@ -2,8 +2,6 @@
 
 插入一个项目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

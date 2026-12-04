@@ -2,8 +2,6 @@
 
 [FontProp 개체](../font_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

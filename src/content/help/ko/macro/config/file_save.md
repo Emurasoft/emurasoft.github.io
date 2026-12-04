@@ -2,8 +2,6 @@
 
 [FileSaveProp 개체](../file_save_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

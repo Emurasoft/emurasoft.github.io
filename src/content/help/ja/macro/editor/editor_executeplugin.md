@@ -2,8 +2,6 @@
 
 指定するプラグインを実行します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

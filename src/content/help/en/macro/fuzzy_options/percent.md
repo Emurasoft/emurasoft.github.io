@@ -2,8 +2,6 @@
 
 Sets or retrieves the percent value of similarity.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

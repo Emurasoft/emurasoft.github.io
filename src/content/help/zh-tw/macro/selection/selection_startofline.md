@@ -2,8 +2,6 @@
 
 把游標移動到行首。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

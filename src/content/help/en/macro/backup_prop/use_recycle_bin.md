@@ -4,8 +4,6 @@ Corresponds to the **Use**
 **Recycle Bin to Backup** check box in the
 [**Backup** page](../../dlg/properties/backup/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

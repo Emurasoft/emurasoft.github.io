@@ -2,8 +2,6 @@
 
 창의 너비를 설정하거나 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

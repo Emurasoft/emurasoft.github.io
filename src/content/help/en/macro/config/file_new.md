@@ -2,8 +2,6 @@
 
 Retrieves the [FileNewProp object](../file_new_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

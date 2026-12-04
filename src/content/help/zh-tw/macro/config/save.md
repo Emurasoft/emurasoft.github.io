@@ -2,8 +2,6 @@
 
 儲存目前的組態。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

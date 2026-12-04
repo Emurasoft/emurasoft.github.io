@@ -3,8 +3,6 @@
 Retrieves the string value for the specified entry from the Registry or an INI file depending on the EmEditor
 settings.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

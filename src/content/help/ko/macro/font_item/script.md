@@ -2,8 +2,6 @@
 
 글꼴의 스크립트를 지정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

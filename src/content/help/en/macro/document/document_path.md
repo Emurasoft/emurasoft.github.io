@@ -2,8 +2,6 @@
 
 Retrieves the path of the document without the file name.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

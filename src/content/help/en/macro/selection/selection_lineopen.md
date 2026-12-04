@@ -2,8 +2,6 @@
 
 Inserts a empty line between two lines.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

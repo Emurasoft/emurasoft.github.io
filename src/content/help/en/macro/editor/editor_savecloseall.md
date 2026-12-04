@@ -2,8 +2,6 @@
 
 Saves and Closes all open files.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

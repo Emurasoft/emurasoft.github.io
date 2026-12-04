@@ -2,8 +2,6 @@
 
 [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[インデントの桁数\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

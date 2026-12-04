@@ -2,8 +2,6 @@
 
 To delete characters, add the fifth line to our tutorial macro:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

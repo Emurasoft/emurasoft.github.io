@@ -2,8 +2,6 @@
 
 Specifies the key of the object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

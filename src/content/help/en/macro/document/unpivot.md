@@ -2,8 +2,6 @@
 
 Converts columns into rows by flattening the CSV data.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

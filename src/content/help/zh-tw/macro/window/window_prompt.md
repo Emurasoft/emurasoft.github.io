@@ -2,8 +2,6 @@
 
 顯示一個對話方塊來輸入字串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

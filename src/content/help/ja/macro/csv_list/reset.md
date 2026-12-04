@@ -2,8 +2,6 @@
 
 コレクションをリセットします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

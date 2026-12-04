@@ -2,8 +2,6 @@
 
 [clipboardData オブジェクト](../clipboarddata/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

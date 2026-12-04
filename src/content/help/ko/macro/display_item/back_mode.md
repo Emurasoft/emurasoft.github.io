@@ -2,8 +2,6 @@
 
 배경 색상 모드를 지정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

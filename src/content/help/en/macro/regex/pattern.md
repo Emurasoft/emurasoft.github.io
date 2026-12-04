@@ -2,8 +2,6 @@
 
 Sets or retrieves the regular expression pattern.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

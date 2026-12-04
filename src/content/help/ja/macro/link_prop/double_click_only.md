@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[ダブル クリックのみ有効\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

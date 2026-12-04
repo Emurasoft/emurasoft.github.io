@@ -2,8 +2,6 @@
 
 Retrieves the [MarkProp object](../mark_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

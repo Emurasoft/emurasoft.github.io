@@ -2,8 +2,6 @@
 
 Corresponds to the **Use Escape Character** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

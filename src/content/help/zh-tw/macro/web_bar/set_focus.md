@@ -2,8 +2,6 @@
 
 將鍵盤焦點設定到網頁瀏覽器。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

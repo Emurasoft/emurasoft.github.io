@@ -2,8 +2,6 @@
 
 指定對象的按鍵。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 检索 [HighlightProp 对象](../highlight_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

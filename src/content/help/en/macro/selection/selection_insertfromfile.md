@@ -2,8 +2,6 @@
 
 Inserts the contents of the specified file at the cursor position.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

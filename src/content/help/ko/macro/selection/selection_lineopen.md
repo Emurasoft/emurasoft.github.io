@@ -2,8 +2,6 @@
 
 두 줄 사이에 빈 줄을 삽입합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 插入或删除选定内容中的换行符。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

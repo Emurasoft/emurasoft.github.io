@@ -2,8 +2,6 @@
 
 把键盘焦点设置到输出栏上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

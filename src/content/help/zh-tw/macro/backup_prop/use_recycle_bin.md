@@ -2,8 +2,6 @@
 
 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **使用回收站進行備份** 核取方塊對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

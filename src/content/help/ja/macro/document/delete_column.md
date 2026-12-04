@@ -2,8 +2,6 @@
 
 CSV モードで指定された列を削除します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 返回或设置窗口的宽度。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

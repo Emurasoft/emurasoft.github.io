@@ -2,8 +2,6 @@
 
 為目前的組態對象檢索名稱。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

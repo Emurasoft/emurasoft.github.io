@@ -2,8 +2,6 @@
 
 返回選定內容原點的列號。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

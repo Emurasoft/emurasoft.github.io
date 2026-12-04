@@ -2,8 +2,6 @@
 
 與 [**Tab/縮排** 對話方塊](../../dlg/properties/general/indent/index) 上的 **縮排列** 文字方塊相對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

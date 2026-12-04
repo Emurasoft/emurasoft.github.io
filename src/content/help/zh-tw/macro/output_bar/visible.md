@@ -2,8 +2,6 @@
 
 顯示或隱藏輸出列。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

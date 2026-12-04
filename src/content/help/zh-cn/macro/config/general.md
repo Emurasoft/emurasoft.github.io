@@ -2,8 +2,6 @@
 
 检索 [GeneralProp 对象](../general_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

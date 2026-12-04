@@ -2,8 +2,6 @@
 
 加载一个配置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

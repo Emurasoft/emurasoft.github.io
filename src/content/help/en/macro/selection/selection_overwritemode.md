@@ -2,8 +2,6 @@
 
 Sets or retrieves a flag indicating the overwrite or insert mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

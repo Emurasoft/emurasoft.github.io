@@ -2,8 +2,6 @@
 
 与配置属性中 [**换行** 页面](../../dlg/properties/wrap/index) 上的 **自动换行** 复选框相对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

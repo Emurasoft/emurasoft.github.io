@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[監視間隔\] テキスト ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

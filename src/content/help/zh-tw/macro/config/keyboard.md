@@ -2,8 +2,6 @@
 
 檢索 [KeyboardProp 對象](../keyboard_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

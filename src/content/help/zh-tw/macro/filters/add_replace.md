@@ -2,8 +2,6 @@
 
 添加一個要取代的項目。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

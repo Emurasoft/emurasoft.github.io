@@ -2,8 +2,6 @@
 
 オブジェクトの色を指定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

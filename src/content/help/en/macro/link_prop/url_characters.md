@@ -4,8 +4,6 @@ Corresponds to the **Recognize**
 **These Characters** text box in the
 [**Link** page](../../dlg/properties/link/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

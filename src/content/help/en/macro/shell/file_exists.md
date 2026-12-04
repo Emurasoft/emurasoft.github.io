@@ -2,8 +2,6 @@
 
 Returns true if a specified file exists; false if it does not.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

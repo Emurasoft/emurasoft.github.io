@@ -2,8 +2,6 @@
 
 插入文本，覆盖已存在的文本。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

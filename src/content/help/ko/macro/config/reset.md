@@ -2,8 +2,6 @@
 
 현재 구성을 초기화합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

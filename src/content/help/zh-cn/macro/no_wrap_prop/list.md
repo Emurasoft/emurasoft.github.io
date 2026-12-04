@@ -2,8 +2,6 @@
 
 检索 [NoWrapList 集合](../no_wrap_list/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

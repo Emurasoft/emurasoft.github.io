@@ -2,8 +2,6 @@
 
 附加一個字串和一個新行到輸出列上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

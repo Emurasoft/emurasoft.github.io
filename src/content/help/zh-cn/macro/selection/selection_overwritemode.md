@@ -2,8 +2,6 @@
 
 设置或获取表示改写或插入模式的标志。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

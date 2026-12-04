@@ -2,8 +2,6 @@
 
 [KeyboardProp 개체](../keyboard_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

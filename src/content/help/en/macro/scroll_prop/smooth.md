@@ -2,8 +2,6 @@
 
 Corresponds to the **Smooth Scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

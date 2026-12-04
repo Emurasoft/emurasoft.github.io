@@ -2,8 +2,6 @@
 
 문서의 읽기 전용 상태를 설정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

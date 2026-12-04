@@ -3,8 +3,6 @@
 Removes indents from the selected text by the specified number of
 indentation levels.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

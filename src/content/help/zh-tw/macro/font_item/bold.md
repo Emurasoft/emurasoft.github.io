@@ -2,8 +2,6 @@
 
 True 如果字型的格式被設置為粗體。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

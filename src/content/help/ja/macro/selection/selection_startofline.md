@@ -2,8 +2,6 @@
 
 カーソル位置を行の最初に移動します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

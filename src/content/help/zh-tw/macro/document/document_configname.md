@@ -2,8 +2,6 @@
 
 檢索或設置當前配置名稱。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

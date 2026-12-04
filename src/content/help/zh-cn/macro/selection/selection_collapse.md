@@ -2,8 +2,6 @@
 
 折叠所选的部分到活动点。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

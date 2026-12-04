@@ -2,8 +2,6 @@
 
 检索指定虚拟按键的状态。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

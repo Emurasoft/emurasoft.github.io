@@ -2,8 +2,6 @@
 
 클립보드에 문서의 경로만을 복사합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

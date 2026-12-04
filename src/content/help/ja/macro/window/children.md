@@ -2,8 +2,6 @@
 
 子ウィンドウを表現する [Windows コレクション](../windows/index) を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

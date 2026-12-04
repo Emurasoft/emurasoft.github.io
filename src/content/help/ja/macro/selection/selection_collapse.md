@@ -2,8 +2,6 @@
 
 選択を解除します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

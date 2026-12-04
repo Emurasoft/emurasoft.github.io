@@ -2,8 +2,6 @@
 
 Validates the CSV document and output errors, and optionally adjusts separator positions.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

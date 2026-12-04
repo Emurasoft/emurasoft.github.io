@@ -2,8 +2,6 @@
 
 指定對象的顏色。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

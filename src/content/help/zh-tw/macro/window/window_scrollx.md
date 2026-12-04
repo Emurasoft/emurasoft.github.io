@@ -2,8 +2,6 @@
 
 返回捲軸的水平位置。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

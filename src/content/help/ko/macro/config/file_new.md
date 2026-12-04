@@ -2,8 +2,6 @@
 
 [FileNewProp 개체](../file_new_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

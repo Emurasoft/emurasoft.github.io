@@ -2,8 +2,6 @@
 
 현재 줄에 책갈피를 지웁니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

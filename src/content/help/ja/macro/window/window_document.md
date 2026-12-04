@@ -2,8 +2,6 @@
 
 現在開いている [Document オブジェクト](../document/index) を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 선택 영역의 공백을 탭으로 변환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

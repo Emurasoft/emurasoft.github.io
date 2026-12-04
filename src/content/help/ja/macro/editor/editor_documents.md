@@ -2,8 +2,6 @@
 
 現在開いている文書のコレクションを示す [Documents コレクション](../documents/index) を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

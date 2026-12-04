@@ -2,8 +2,6 @@
 
 [FuzzyOptions オブジェクト](../fuzzy_options/index) を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

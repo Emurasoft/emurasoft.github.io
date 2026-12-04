@@ -2,8 +2,6 @@
 
 Brings the window to foreground.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

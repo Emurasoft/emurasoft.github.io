@@ -2,8 +2,6 @@
 
 Clears the contents of the Output Bar.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

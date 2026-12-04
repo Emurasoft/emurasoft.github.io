@@ -2,8 +2,6 @@
 
 Copies the hyperlink at the cursor to the Clipboard.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

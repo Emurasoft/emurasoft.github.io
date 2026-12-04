@@ -2,8 +2,6 @@
 
 Point オブジェクトの水平方向の (または文字) 位置を表現します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

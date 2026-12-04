@@ -2,8 +2,6 @@
 
 返回 [Editor 对象](../editor/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

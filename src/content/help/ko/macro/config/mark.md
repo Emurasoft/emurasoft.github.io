@@ -2,8 +2,6 @@
 
 [MarkProp 개체](../mark_prop/index) 를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

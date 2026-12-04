@@ -4,8 +4,6 @@
 
 この例では、開いているファイルのバックアップを作成します。
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

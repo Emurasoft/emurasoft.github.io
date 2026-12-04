@@ -2,8 +2,6 @@
 
 CSVデータを平らにして行に変換します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

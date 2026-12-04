@@ -2,8 +2,6 @@
 
 항목을 제거합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

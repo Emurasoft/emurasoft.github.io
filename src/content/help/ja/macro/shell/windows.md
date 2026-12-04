@@ -2,8 +2,6 @@
 
 トップ レベルの Windows コレクションを返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

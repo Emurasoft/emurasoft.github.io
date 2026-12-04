@@ -2,8 +2,6 @@
 
 檢索 [**Configs** 集合](../configs/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

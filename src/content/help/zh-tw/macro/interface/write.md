@@ -2,8 +2,6 @@
 
 把一個字串傳遞到一個支持的外掛程式中。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

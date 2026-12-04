@@ -2,8 +2,6 @@
 
 Moves the cursor the specified number of words to the right.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

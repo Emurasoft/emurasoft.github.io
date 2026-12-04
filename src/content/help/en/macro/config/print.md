@@ -2,8 +2,6 @@
 
 Retrieves the [PrintProp object](../print_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

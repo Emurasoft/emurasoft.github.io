@@ -2,8 +2,6 @@
 
 检索 [FontProp 对象](../font_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

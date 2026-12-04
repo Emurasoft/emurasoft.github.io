@@ -3,8 +3,6 @@
 매크로를 사용하여 문자를 삽입하려면, **[Text 속성](../selection/selection_text)** 을
 사용합니다. 튜토리얼 파일을 다음과 같이 변경해 봅니다:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

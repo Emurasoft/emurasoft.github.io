@@ -2,8 +2,6 @@
 
 在文档中，把光标下移指定的页数。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

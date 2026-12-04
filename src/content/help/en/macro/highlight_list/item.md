@@ -2,8 +2,6 @@
 
 Retrieves the [HighlightItem object](../highlight_item/index) for the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

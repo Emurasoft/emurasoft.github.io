@@ -2,8 +2,6 @@
 
 在 CSV 模式下設置文字列。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

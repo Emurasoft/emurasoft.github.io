@@ -2,8 +2,6 @@
 
 Sets or retrieves the global flag.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

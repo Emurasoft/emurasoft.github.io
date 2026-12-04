@@ -2,8 +2,6 @@
 
 返回選定內容頂部的行號。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

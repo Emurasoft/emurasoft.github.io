@@ -2,8 +2,6 @@
 
 在游標處插入剪貼簿內容。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

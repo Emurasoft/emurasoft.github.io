@@ -2,8 +2,6 @@
 
 Retrieves the text on the specified line.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

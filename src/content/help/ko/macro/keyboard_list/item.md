@@ -2,8 +2,6 @@
 
 지정된 인덱스를 위해 KeyboardItem 개체를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

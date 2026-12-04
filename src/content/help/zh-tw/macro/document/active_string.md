@@ -2,8 +2,6 @@
 
 在游標懸停處檢索主動字串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

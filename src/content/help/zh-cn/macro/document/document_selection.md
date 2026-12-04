@@ -2,8 +2,6 @@
 
 检索 [Selection 对象](../selection/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

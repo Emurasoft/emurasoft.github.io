@@ -2,8 +2,6 @@
 
 設置或檢索規則運算式是否分開處理 CR 以及 LF。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

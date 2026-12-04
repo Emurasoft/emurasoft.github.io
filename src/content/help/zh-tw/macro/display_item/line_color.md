@@ -2,8 +2,6 @@
 
 指定對象的下劃線顏色。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

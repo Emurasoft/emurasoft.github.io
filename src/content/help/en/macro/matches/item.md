@@ -2,8 +2,6 @@
 
 Retrieves the [Match object](../match/index) for the specified index.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

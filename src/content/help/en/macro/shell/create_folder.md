@@ -2,8 +2,6 @@
 
 Creates a folder.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

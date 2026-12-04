@@ -2,8 +2,6 @@
 
 按指定的缩进等级数来缩进被选取的行。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 从剪贴板上用指定的格式检索数据。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

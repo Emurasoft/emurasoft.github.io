@@ -2,8 +2,6 @@
 
 檢索 [AutoSaveProp 對象](../auto_save_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

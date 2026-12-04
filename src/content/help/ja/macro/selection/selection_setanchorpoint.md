@@ -2,8 +2,6 @@
 
 選択範囲の開始位置を設定します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

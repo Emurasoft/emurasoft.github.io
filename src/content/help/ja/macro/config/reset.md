@@ -2,8 +2,6 @@
 
 現在の設定をリセットします。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

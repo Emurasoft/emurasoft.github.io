@@ -2,8 +2,6 @@
 
 [Configs コレクション](configs) を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

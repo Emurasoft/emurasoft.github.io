@@ -2,8 +2,6 @@
 
 Sets or retrieves a flag indicating whether the selection mode is cell selection mode.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

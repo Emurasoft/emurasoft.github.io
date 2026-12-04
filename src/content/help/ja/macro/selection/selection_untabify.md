@@ -2,8 +2,6 @@
 
 選択範囲の Tab を空白に変換します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

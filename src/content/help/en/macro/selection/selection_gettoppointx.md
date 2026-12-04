@@ -2,8 +2,6 @@
 
 Returns the column number of the top of the selection.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

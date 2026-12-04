@@ -2,8 +2,6 @@
 
 檢索 [IndentProp 對象](../indent_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

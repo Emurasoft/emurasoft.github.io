@@ -2,8 +2,6 @@
 
 返回选定内容底部的行号。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

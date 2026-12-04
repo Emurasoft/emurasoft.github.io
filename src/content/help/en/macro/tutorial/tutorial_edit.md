@@ -11,8 +11,6 @@ macro by selecting the
 tutorial.vbee.
 Upon opening one of the files, the following text should appear:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

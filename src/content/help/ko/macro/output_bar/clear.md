@@ -2,8 +2,6 @@
 
 출력 모음의 내용을 지웁니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

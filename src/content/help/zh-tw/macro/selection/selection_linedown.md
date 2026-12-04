@@ -2,8 +2,6 @@
 
 把游標下移指定的行數。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

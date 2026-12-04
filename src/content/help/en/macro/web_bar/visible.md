@@ -2,8 +2,6 @@
 
 Shows or hides the Web Browser.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

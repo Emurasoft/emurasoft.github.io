@@ -2,8 +2,6 @@
 
 與 [**把 Tab 儲存為空格** 核取方塊](../../dlg/properties/file/save_details/index) 相對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

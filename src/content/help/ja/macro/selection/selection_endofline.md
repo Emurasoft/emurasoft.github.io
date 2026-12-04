@@ -2,8 +2,6 @@
 
 現在行の最後に移動します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

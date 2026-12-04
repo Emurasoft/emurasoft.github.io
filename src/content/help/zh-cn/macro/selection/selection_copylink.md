@@ -2,8 +2,6 @@
 
 复制光标处的超链接到剪贴板上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

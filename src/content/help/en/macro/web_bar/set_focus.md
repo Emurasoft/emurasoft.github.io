@@ -2,8 +2,6 @@
 
 Sets the keyboard focus to the Web Browser.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

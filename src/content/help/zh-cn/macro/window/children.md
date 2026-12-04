@@ -2,8 +2,6 @@
 
 返回代表子窗口的 [**Windows** 集合](../windows/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

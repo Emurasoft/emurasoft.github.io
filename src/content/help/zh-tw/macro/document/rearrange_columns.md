@@ -2,8 +2,6 @@
 
 重排 CSV 欄。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

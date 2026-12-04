@@ -2,8 +2,6 @@
 
 用 [**Undo** 命令](../../cmd/edit/edit_undo) 重做上次撤消的動作。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

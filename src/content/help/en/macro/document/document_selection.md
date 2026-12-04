@@ -2,8 +2,6 @@
 
 Retrieves the [Selection Object](../selection/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

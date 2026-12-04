@@ -4,8 +4,6 @@ Corresponds to the **Use**
 **Template** check box in the
 [**New File Details** dialog box](../../dlg/properties/file/new_details/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

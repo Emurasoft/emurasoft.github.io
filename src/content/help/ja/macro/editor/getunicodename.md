@@ -2,8 +2,6 @@
 
 指定された文字または文字列のUnicode名を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

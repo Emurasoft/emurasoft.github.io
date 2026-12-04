@@ -2,8 +2,6 @@
 
 개체의 플래그를 지정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

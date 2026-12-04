@@ -2,8 +2,6 @@
 
 Copies the selection to the Clipboard.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

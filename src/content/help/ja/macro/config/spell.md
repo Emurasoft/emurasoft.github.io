@@ -2,8 +2,6 @@
 
 [SpellProp オブジェクト](../spell_prop/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

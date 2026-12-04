@@ -3,8 +3,6 @@
 Retrieves the
 [BackupProp object](../backup_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

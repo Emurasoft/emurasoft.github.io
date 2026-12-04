@@ -36,6 +36,4 @@ editor.ExecuteCommandByID(4019);
 editor.ExecuteCommandByID 4019
 ```
 
-### 
-
 #### CopyTop © 2003-2023 by Emurasoft, Inc.

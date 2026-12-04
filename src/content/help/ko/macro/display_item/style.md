@@ -2,8 +2,6 @@
 
 개체의 스타일을 지정합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 為指定的索引檢索 [Filter 對象](../filter/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

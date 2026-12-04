@@ -2,8 +2,6 @@
 
 CSV形式を変換します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

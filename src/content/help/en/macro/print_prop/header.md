@@ -3,8 +3,6 @@
 Corresponds to the **Header** text box in the
 [**Print** page](../../dlg/properties/print/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

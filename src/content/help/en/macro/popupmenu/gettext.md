@@ -2,8 +2,6 @@
 
 Retrieves the text string of the menu item specified by the identifier.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

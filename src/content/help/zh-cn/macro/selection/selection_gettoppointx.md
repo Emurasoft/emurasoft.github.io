@@ -2,8 +2,6 @@
 
 返回选定内容顶部的列号。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

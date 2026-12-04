@@ -2,8 +2,6 @@
 
 창 식별자로 하위 Window 개체를 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

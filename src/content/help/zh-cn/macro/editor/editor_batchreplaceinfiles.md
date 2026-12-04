@@ -2,8 +2,6 @@
 
 在多个文件中替换多个字符串。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Sets a bookmark at the cursor position.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

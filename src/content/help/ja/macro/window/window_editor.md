@@ -2,8 +2,6 @@
 
 [Editor オブジェクト](../editor/index) を返します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

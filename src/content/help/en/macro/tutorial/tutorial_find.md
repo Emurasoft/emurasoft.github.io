@@ -2,8 +2,6 @@
 
 To find a string in files, add the eighth line to our tutorial macro:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

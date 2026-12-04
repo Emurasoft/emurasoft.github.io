@@ -2,8 +2,6 @@
 
 Corresponds to the **Document Type** drop-down list box in the [**Language Server** page](../../dlg/properties/language_server/index) of Configuration Properties.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 返回 [WebBar 對象](../web_bar/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

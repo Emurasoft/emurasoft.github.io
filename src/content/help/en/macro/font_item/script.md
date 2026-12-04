@@ -2,8 +2,6 @@
 
 Specifies the script of the font.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

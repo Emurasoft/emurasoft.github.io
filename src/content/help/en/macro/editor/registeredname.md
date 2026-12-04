@@ -2,8 +2,6 @@
 
 Retrieves the registered name.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の \[引用マーク\] テキスト ボックス相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

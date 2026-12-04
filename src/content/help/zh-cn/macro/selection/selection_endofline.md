@@ -2,8 +2,6 @@
 
 把光标移到当前行的尾端。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

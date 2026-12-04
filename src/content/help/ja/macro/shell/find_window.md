@@ -2,8 +2,6 @@
 
 クラス名またはウィンドウ タイトルでトップ レベルの [Window オブジェクト](../window/index) を検索します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

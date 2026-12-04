@@ -2,8 +2,6 @@
 
 Retrieves the [HighlightList Collection](../highlight_list/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 A read-only value that contains the matched value or text.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

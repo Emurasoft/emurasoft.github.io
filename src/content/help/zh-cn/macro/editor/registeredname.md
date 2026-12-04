@@ -2,8 +2,6 @@
 
 检索注册名。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

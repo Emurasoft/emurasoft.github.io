@@ -2,8 +2,6 @@
 
 檢索 [PrintProp 對象](../print_prop/index)。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

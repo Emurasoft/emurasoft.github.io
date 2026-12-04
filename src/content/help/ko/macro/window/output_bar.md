@@ -2,8 +2,6 @@
 
 [OutputBar 개체](../output_bar/index) 를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

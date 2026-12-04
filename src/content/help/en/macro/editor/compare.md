@@ -2,8 +2,6 @@
 
 Compares two open documents.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

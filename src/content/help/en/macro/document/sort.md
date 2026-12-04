@@ -2,8 +2,6 @@
 
 Sorts the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

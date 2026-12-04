@@ -2,8 +2,6 @@
 
 把选定内容中的空格转换为 tab。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

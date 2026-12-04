@@ -3,8 +3,6 @@
 Retrieves or sets the flag to indicate whether EmEditor adds the Unicode
 signature (BOM) next time it saves the document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

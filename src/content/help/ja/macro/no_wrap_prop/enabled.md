@@ -3,8 +3,6 @@
 設定のプロパティの [\[分割禁止単語\] ページ](../../dlg/properties/no_wrap/index) の
 \[分割禁止単語の処理を有効にする\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

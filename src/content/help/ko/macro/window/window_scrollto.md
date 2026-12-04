@@ -2,8 +2,6 @@
 
 지정된 위치로 창을 스크롤합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

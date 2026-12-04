@@ -2,8 +2,6 @@
 
 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **水平捲軸** 下拉清單方塊相對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

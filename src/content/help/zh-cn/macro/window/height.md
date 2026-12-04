@@ -2,8 +2,6 @@
 
 返回或设置窗口高度。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

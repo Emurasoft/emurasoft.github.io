@@ -4,8 +4,6 @@ To create a shortcut, use the CreateShortcut Method of a WshShell Object.
 
 The following example code creates a shortcut on the desktop to an opened file.
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

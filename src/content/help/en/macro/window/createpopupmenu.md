@@ -2,8 +2,6 @@
 
 Creates a popup menu.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

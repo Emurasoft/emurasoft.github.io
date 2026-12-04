@@ -2,8 +2,6 @@
 
 Creates a pivot table in the CSV document.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

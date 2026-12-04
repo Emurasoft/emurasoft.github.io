@@ -2,8 +2,6 @@
 
 仅复制文档的路径到剪贴板上。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

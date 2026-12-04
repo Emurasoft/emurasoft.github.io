@@ -3,8 +3,6 @@
 設定のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の
 \[禁則処理を行う\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

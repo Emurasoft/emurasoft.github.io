@@ -2,8 +2,6 @@
 
 Adds a new item to the end of the menu.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

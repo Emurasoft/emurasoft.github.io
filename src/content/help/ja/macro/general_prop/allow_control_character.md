@@ -3,8 +3,6 @@
 設定のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
 \[制御文字の入力を許可\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 [**DroppedFiles** 개체](../dropped_files/index) 를 반환합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 要用宏来插入字符，用 **[Text 属性](../selection/selection_text)**。你可以按下列步骤修改教程文件:
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

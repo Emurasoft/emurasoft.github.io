@@ -2,8 +2,6 @@
 
 從應用數據資料夾加載模糊選項。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

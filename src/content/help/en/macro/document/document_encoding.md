@@ -2,8 +2,6 @@
 
 Retrieves or sets the current encoding of the opened file.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

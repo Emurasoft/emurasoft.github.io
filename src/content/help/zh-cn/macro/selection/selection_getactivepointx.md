@@ -2,8 +2,6 @@
 
 返回光标位置处的列号。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

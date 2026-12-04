@@ -2,8 +2,6 @@
 
 Retrieves the [LinkProp object](../link_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

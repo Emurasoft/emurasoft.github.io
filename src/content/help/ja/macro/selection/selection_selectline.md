@@ -2,8 +2,6 @@
 
 カーソル位置の論理行を選択します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

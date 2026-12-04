@@ -2,8 +2,6 @@
 
 Retrieves or sets the quotation mark for the current Csv object.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

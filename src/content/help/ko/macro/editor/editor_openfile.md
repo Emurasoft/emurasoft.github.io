@@ -2,8 +2,6 @@
 
 기존 파일을 엽니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[引用マークで始まる行\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 把游標向左移指定的單字數。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

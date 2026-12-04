@@ -4,8 +4,6 @@ To get the name of a computer user, use the UserName Property of WshNetwork Obje
 
 The following example demonstrates how to get the name of a current computer user:
 
-## 
-
 ### \[JavaScript (JScript)\]
 
 ```javascript

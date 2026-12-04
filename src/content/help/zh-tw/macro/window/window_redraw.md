@@ -2,8 +2,6 @@
 
 在 EmEditor 中允許或禁止重繪變更。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

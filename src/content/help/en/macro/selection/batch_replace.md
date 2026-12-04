@@ -2,8 +2,6 @@
 
 Replaces multiple strings.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

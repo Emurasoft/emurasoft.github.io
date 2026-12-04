@@ -2,8 +2,6 @@
 
 Tests the regular expression is successfully matched against the specified string.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

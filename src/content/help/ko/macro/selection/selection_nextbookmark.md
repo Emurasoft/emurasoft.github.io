@@ -2,8 +2,6 @@
 
 문서 내에서 다음 책갈피로 이동합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

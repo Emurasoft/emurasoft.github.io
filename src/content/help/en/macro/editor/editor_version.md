@@ -2,8 +2,6 @@
 
 Retrieves the string indicating the current version of EmEditor.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

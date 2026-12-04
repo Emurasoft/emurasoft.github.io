@@ -2,8 +2,6 @@
 
 [NoWrapList コレクション](../no_wrap_list/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

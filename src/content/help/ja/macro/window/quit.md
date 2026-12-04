@@ -2,8 +2,6 @@
 
 マクロの実行を停止します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

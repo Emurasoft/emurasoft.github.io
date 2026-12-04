@@ -2,8 +2,6 @@
 
 通過視窗標識符尋找子 Window 對象。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

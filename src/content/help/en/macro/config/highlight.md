@@ -2,8 +2,6 @@
 
 Retrieves the [HighlightProp object](../highlight_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

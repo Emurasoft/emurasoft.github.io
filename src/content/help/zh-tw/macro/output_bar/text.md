@@ -2,8 +2,6 @@
 
 在匯出欄中檢索整個文字。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 一個包含符合字串總長度的唯讀值。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

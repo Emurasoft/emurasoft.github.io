@@ -2,8 +2,6 @@
 
 與組態屬性中 [**自動儲存** 頁面](../../dlg/properties/autosave/index) 上的 **自動儲存** 核取方塊對應。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **忽略颜色与下划线** 复选框相对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 Retrieves the [LanguageServerProp object](../language_server_prop/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

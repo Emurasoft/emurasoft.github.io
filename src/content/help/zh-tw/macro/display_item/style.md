@@ -2,8 +2,6 @@
 
 指定對象的樣式。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

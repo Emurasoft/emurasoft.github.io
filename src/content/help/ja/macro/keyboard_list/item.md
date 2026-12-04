@@ -2,8 +2,6 @@
 
 指定したインデックスの [KeyboardItem オブジェクト](../keyboard_item/index) を取得します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

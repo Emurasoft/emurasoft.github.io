@@ -2,8 +2,6 @@
 
 表示活動點是否與底部點相同。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

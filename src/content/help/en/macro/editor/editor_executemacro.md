@@ -2,8 +2,6 @@
 
 Executes a specified macro.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

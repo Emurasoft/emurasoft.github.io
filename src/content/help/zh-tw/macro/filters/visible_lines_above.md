@@ -2,8 +2,6 @@
 
 指定符合行以上可見行的行數。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

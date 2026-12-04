@@ -2,8 +2,6 @@
 
 메뉴의 마지막에 새로운 항목을 추가합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

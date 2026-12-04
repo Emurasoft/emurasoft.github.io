@@ -2,8 +2,6 @@
 
 表示活动点是否与锚点相同。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

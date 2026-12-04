@@ -2,8 +2,6 @@
 
 在游標位置或垂直選擇處，插入編號。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

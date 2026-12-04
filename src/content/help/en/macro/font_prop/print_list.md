@@ -2,8 +2,6 @@
 
 Retrieves the [FontList collection](../font_list/index) for print.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

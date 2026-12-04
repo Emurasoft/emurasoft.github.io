@@ -2,8 +2,6 @@
 
 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **允许在引号内换行** 复选框对应。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

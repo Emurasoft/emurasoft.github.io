@@ -2,8 +2,6 @@
 
 顯示「列印」對話方塊。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

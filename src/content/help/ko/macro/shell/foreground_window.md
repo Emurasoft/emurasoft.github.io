@@ -2,8 +2,6 @@
 
 현재 전경 창을 검색합니다.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

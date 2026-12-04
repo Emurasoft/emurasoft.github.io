@@ -2,8 +2,6 @@
 
 Retrieves or sets the handle value of the window.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

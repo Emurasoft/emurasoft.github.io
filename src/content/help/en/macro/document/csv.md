@@ -2,8 +2,6 @@
 
 Retrieves the [**Csv** Object](../csv/index).
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

@@ -2,8 +2,6 @@
 
 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[ファイル名をフルパスで表示\] チェック ボックスに相当します。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

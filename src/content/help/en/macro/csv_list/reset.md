@@ -2,8 +2,6 @@
 
 Resets the collection to default.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

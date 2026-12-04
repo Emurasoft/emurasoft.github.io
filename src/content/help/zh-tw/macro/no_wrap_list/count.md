@@ -2,8 +2,6 @@
 
 檢索項目的總數。
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript

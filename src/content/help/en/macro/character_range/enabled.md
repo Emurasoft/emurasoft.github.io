@@ -2,8 +2,6 @@
 
 Specifies the flag indicating whether the object is enabled.
 
-## 
-
 ### \[JavaScript\]
 
 ```javascript
