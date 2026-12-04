@@ -196,7 +196,7 @@ const scrollToCurrent = (): void => {
 };
 
 const hideEmptyTableHeaders = (): void => {
-	for (const cell of document.querySelectorAll<HTMLTableCellElement>('thead th, th.head')) {
+	for (const cell of document.querySelectorAll<HTMLTableCellElement>('thead th')) {
 		if (cell.textContent.trim() === '') {
 			cell.style.display = 'none';
 		}
