@@ -6,6 +6,10 @@ const heading = (level: number, text: string, id: string): PageHeading => {
 	return { level, text, id };
 };
 
+const toc = (level: number, text: string, href: string): PageTocItem => {
+	return { level, text, href };
+};
+
 describe('buildPageToc', () => {
 	test('uses # for the document title and #id for later headings', () => {
 		const items = buildPageToc([heading(1, 'Page', 'page'), heading(2, 'Summary', 'summary')]);
@@ -100,10 +104,6 @@ describe('buildPageTocTree', () => {
 });
 
 describe('removeEmptyTocEntries', () => {
-	const toc = (level: number, text: string, href: string): PageTocItem => {
-		return { level, text, href };
-	};
-
 	test('drops an empty entry and promotes its children one level', () => {
 		const items = [
 			toc(1, 'Page', '#'),
