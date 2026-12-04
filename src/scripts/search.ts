@@ -1,13 +1,12 @@
 import {
 	HTML_LANG,
-	LANGUAGE_NAMES,
 	SEARCH_STATUS_LOADING,
 	SEARCH_STATUS_NO_RESULTS,
 	SEARCH_STATUS_RESULTS,
 	SEARCH_STATUS_TRUNCATED,
 	SEARCH_UNAVAILABLE,
 } from '../i18n/ui';
-import { LANGS, isLang, type Lang } from '../lib/langs';
+import { isLang, type Lang } from '../lib/langs';
 import { localSearchHref, webSearchHref } from '../lib/search-links';
 
 interface ResultData {
@@ -17,7 +16,6 @@ interface ResultData {
 }
 
 interface Result {
-	score: number;
 	data(): Promise<ResultData>;
 }
 
@@ -39,7 +37,6 @@ declare global {
 	interface Window {
 		__pagefindRuntime?: Runtime;
 		__PAGEFIND_LOCAL_FILES?: Record<string, Record<string, string>>;
-		__PAGEFIND_LOCAL_LANGUAGES?: string[];
 	}
 }
 
@@ -56,18 +53,8 @@ interface PageState {
 	list: HTMLElement;
 }
 
-interface Initialized {
-	lang: Lang;
-	instance: Instance;
-}
-
-interface RankedResult {
-	lang: Lang;
-	result: Result;
-}
-
 let page: PageState | null = null;
-let environment: Promise<Initialized[]> | null = null;
+let environment: Promise<Instance> | null = null;
 let currentRequest = 0;
 let debounceTimer: number | null = null;
 let fetchPatched = false;
@@ -169,25 +156,15 @@ async function search(query: string): Promise<void> {
 	page.status.textContent = SEARCH_STATUS_LOADING[page.lang];
 	clearResults();
 	try {
-		const instances = await getEnvironment(page.lang);
+		const instance = await getEnvironment(page.lang);
 		if (requestId !== currentRequest) {
 			return;
 		}
-		const responses = await Promise.all(instances.map((item) => item.instance.search(query)));
+		const response = await instance.search(query);
 		if (requestId !== currentRequest) {
 			return;
 		}
-		const ranked: RankedResult[] = [];
-		let total = 0;
-		for (let index = 0; index < responses.length; index += 1) {
-			const response = responses[index];
-			total += response.unfilteredResultCount;
-			for (const result of response.results) {
-				ranked.push({ lang: instances[index].lang, result });
-			}
-		}
-		ranked.sort((left, right) => right.result.score - left.result.score);
-		await renderResults(ranked.slice(0, RESULT_LIMIT), query, total, requestId);
+		await renderResults(response.results.slice(0, RESULT_LIMIT), query, response.unfilteredResultCount, requestId);
 	} catch {
 		if (requestId !== currentRequest) {
 			return;
@@ -197,7 +174,7 @@ async function search(query: string): Promise<void> {
 	}
 }
 
-function getEnvironment(lang: Lang): Promise<Initialized[]> {
+function getEnvironment(lang: Lang): Promise<Instance> {
 	if (environment === null) {
 		environment = createEnvironment(lang).catch((error: unknown) => {
 			environment = null;
@@ -207,44 +184,25 @@ function getEnvironment(lang: Lang): Promise<Initialized[]> {
 	return environment;
 }
 
-async function createEnvironment(pageLang: Lang): Promise<Initialized[]> {
-	const runtime = await loadRuntime(pageLang);
+async function createEnvironment(lang: Lang): Promise<Instance> {
+	const runtime = await loadRuntime(lang);
 	if (runtime === null) {
 		throw new Error('Pagefind runtime is unavailable');
 	}
-	let languages: Lang[];
 	if (isLocal()) {
-		languages = await loadLocalData(pageLang);
-		installFetchShim();
-	} else {
-		languages = [...LANGS];
-	}
-	// Initialization must run one language at a time: Pagefind's instances share
-	// a single WASM module, and concurrent first loads each create their own
-	// WebAssembly instance, leaving earlier indexes pointing into a replaced
-	// memory. Creating an instance starts that load immediately, and `init()`
-	// resolves before it finishes, so wait for the instance to answer an empty
-	// query before creating the next one. Searches may run in parallel once
-	// every instance is initialized.
-	const initialized: Initialized[] = [];
-	for (const lang of languages) {
-		try {
-			const instance = createInstance(runtime, lang);
-			await instance.init();
-			await instance.search('');
-			initialized.push({ lang, instance });
-		} catch {
-			// Skip a language that failed; the others still search.
+		const files = window.__PAGEFIND_LOCAL_FILES;
+		if (files === undefined || !Object.hasOwn(files, lang)) {
+			throw new Error(`No offline Pagefind data for ${lang}`);
 		}
+		installFetchShim();
 	}
-	if (initialized.length === 0) {
-		throw new Error('No Pagefind language initialized');
-	}
+	const instance = createInstance(runtime, lang);
+	await instance.init();
 	const list = document.getElementById('search-results');
 	if (list !== null) {
-		list.dataset.searchLanguages = initialized.map((item) => item.lang).join(',');
+		list.dataset.searchLanguages = lang;
 	}
-	return initialized;
+	return instance;
 }
 
 async function loadRuntime(lang: Lang): Promise<Runtime | null> {
@@ -279,42 +237,6 @@ function createInstance(runtime: Runtime, lang: Lang): Instance {
 			root.setAttribute('lang', previous);
 		}
 	}
-}
-
-async function loadLocalData(pageLang: Lang): Promise<Lang[]> {
-	const configured = window.__PAGEFIND_LOCAL_LANGUAGES;
-	const wanted: Lang[] = [];
-	if (Array.isArray(configured)) {
-		for (const value of configured) {
-			if (isLang(value) && !wanted.includes(value)) {
-				wanted.push(value);
-			}
-		}
-	}
-	if (!wanted.includes(pageLang)) {
-		wanted.push(pageLang);
-	}
-	const siblings = wanted.filter((lang) => lang !== pageLang);
-	await Promise.allSettled(siblings.map((lang) => loadScript(`../${lang}/pagefind-offline-data.js`)));
-	const files = window.__PAGEFIND_LOCAL_FILES;
-	if (files === undefined) {
-		return [pageLang];
-	}
-	return wanted.filter((lang) => Object.hasOwn(files, lang));
-}
-
-function loadScript(src: string): Promise<void> {
-	return new Promise((resolve, reject) => {
-		const script = document.createElement('script');
-		script.src = src;
-		script.addEventListener('load', () => {
-			resolve();
-		});
-		script.addEventListener('error', () => {
-			reject(new Error(`Could not load ${src}`));
-		});
-		document.head.appendChild(script);
-	});
 }
 
 function installFetchShim(): void {
@@ -365,18 +287,18 @@ function clearResults(): void {
 	}
 }
 
-async function renderResults(results: RankedResult[], query: string, total: number, requestId: number): Promise<void> {
+async function renderResults(results: Result[], query: string, total: number, requestId: number): Promise<void> {
 	const state = page;
 	if (state === null) {
 		return;
 	}
 	state.list.replaceChildren();
-	for (const entry of results) {
-		const data = await entry.result.data();
+	for (const result of results) {
+		const data = await result.data();
 		if (requestId !== currentRequest) {
 			return;
 		}
-		state.list.appendChild(renderItem(state.lang, entry.lang, data));
+		state.list.appendChild(renderItem(state.lang, data));
 	}
 	if (requestId !== currentRequest) {
 		return;
@@ -384,32 +306,25 @@ async function renderResults(results: RankedResult[], query: string, total: numb
 	state.status.textContent = statusText(state.lang, query, total);
 }
 
-function renderItem(pageLang: Lang, resultLang: Lang, data: ResultData): HTMLElement {
+function renderItem(lang: Lang, data: ResultData): HTMLElement {
 	const item = document.createElement('li');
 	item.className = 'border-b border-line py-3';
 
-	const heading = document.createElement('div');
-	heading.className = 'flex flex-wrap items-baseline gap-2';
-
 	const link = document.createElement('a');
-	link.className = 'font-bold text-link';
-	link.href = isLocal() ? localSearchHref(pageLang, resultLang, data.url) : webSearchHref(resultLang, data.url);
+	link.className = 'block font-bold text-link';
+	if (isLocal()) {
+		link.href = localSearchHref(data.url);
+	} else {
+		link.href = webSearchHref(lang, data.url);
+	}
 	link.textContent = data.meta.title ?? data.url;
-	heading.appendChild(link);
-
-	const badge = document.createElement('span');
-	// Pair the badge with the same ink as Basecoat's button: `bg-button` stays
-	// light in dark mode, so `text-ink-faint` would fade into it.
-	badge.className = 'rounded bg-button px-1.5 py-0.5 text-xs text-nav-ink';
-	badge.textContent = LANGUAGE_NAMES[resultLang];
-	heading.appendChild(badge);
 
 	const excerpt = document.createElement('p');
 	excerpt.className = 'm-0 mt-1 text-ink-faint [&_mark]:bg-mark [&_mark]:text-ink';
 	// Pagefind escapes the indexed text and emits only `<mark>` elements.
 	excerpt.innerHTML = data.excerpt;
 
-	item.append(heading, excerpt);
+	item.append(link, excerpt);
 	return item;
 }
 

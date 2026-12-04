@@ -25,29 +25,22 @@ describe('webSearchHref', () => {
 
 describe('localSearchHref', () => {
 	test('maps a leaf page inside the language folder', () => {
-		expect(localSearchHref('en', 'en', '/cmd/foo.html')).toBe('cmd/foo.html');
+		expect(localSearchHref('/cmd/foo.html')).toBe('cmd/foo.html');
 	});
 
 	test('maps a section page to its index file', () => {
-		expect(localSearchHref('en', 'en', '/cmd/')).toBe('cmd/index.html');
+		expect(localSearchHref('/cmd/')).toBe('cmd/index.html');
 	});
 
 	test('maps the language root to its index file', () => {
-		expect(localSearchHref('en', 'en', '/')).toBe('index.html');
+		expect(localSearchHref('/')).toBe('index.html');
 	});
 
 	test('adds the extension to an extensionless URL', () => {
-		expect(localSearchHref('en', 'en', '/cmd/foo')).toBe('cmd/foo.html');
-	});
-
-	test('prefixes another language folder', () => {
-		expect(localSearchHref('en', 'ja', '/cmd/foo.html')).toBe('../ja/cmd/foo.html');
-		expect(localSearchHref('en', 'ja', '/cmd/')).toBe('../ja/cmd/index.html');
-		expect(localSearchHref('en', 'ja', '/')).toBe('../ja/index.html');
-		expect(localSearchHref('en', 'ja', '/cmd/foo')).toBe('../ja/cmd/foo.html');
+		expect(localSearchHref('/cmd/foo')).toBe('cmd/foo.html');
 	});
 
 	test('keeps percent-encoded segments', () => {
-		expect(localSearchHref('en', 'en', '/cmd/%E6%97%A5%E6%9C%AC.html')).toBe('cmd/%E6%97%A5%E6%9C%AC.html');
+		expect(localSearchHref('/cmd/%E6%97%A5%E6%9C%AC.html')).toBe('cmd/%E6%97%A5%E6%9C%AC.html');
 	});
 });
