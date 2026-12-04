@@ -614,12 +614,12 @@ export const extractLocalized = (
 	const home = parseHtml(homeHtml);
 	const titleElement = home.querySelector('title');
 	const title = titleElement ? normalizeText(titleElement.text) : '';
-	const separator = ' — ';
-	const separatorIndex = title.indexOf(separator);
-	if (separatorIndex === -1) {
-		throw new Error(`home title has no "${separator}" separator: ${title}`);
+	const separator = / [—–] /;
+	const match = separator.exec(title);
+	if (match === null) {
+		throw new Error(`home title has no title separator: ${title}`);
 	}
-	const titleSuffix = title.slice(separatorIndex + separator.length);
+	const titleSuffix = title.slice(match.index + match[0].length);
 	const sidebar = home.querySelector('#searchbox input');
 	const searchPlaceholder = sidebar?.getAttribute('placeholder') ?? '';
 	const footer = parseElement(homeHtml, '<div class="footer');

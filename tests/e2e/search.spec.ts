@@ -15,7 +15,7 @@ for (const lang of LANGS) {
 		const term = TERMS[lang];
 		const response = await page.goto(`/${lang}/search?q=${encodeURIComponent(term)}`);
 		expect(response?.status()).toBe(200);
-		await expect(page).toHaveTitle(`${SEARCH_PAGE_TITLE[lang]} — ${TITLE_SUFFIX[lang]}`);
+		await expect(page).toHaveTitle(`${SEARCH_PAGE_TITLE[lang]} – ${TITLE_SUFFIX[lang]}`);
 		await expect(page.locator('#search-documentation')).toHaveText(SEARCH_PAGE_TITLE[lang]);
 		await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
 		await expect(page.locator('.searchbox_wrapper')).toHaveCount(0);

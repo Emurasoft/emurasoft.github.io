@@ -5,7 +5,7 @@ import PageToc from '../components/PageToc.astro';
 import PreviousNext from '../components/PreviousNext.astro';
 import Sidebar from '../components/Sidebar.astro';
 import TopNav from '../components/TopNav.astro';
-import { HTML_LANG, TITLE_SUFFIX } from '../i18n/ui';
+import { HTML_LANG, TITLE_SEPARATOR, TITLE_SUFFIX } from '../i18n/ui';
 import { canonicalUrl } from '../lib/help-url';
 import type { PageHeading } from '../lib/headings';
 import type { Lang } from '../lib/langs';
@@ -65,10 +65,10 @@ if (indexable) {
 			name="viewport"
 			content="width=device-width, initial-scale=1.0"
 		/>
-		<title>{title} — {TITLE_SUFFIX[lang]}</title>
+		<title>{title}{TITLE_SEPARATOR}{TITLE_SUFFIX[lang]}</title>
 		<meta
 			name="description"
-			content={`${title} — ${TITLE_SUFFIX[lang]}`}
+			content={`${title}${TITLE_SEPARATOR}${TITLE_SUFFIX[lang]}`}
 		/>
 		{noindex && (
 			<meta

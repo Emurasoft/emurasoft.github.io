@@ -2,7 +2,7 @@ import { describe, expect, test } from 'bun:test';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import manifestData from '../data/legacy-redirects.json';
-import { REDIRECT_LINK_TEXT, REDIRECT_TITLE_PREFIX, TITLE_SUFFIX } from '../i18n/ui';
+import { REDIRECT_LINK_TEXT, REDIRECT_TITLE_PREFIX, TITLE_SEPARATOR, TITLE_SUFFIX } from '../i18n/ui';
 import {
 	findRedirectProblems,
 	parseLegacyTarget,
@@ -177,7 +177,7 @@ describe('renderRedirectPage', () => {
 			'<meta http-equiv="refresh" content="0;url=https://help.emeditor.com/en/cmd/csv/align_center" />',
 		);
 		expect(html).toContain('<a href="https://help.emeditor.com/en/cmd/csv/align_center">Continue</a>');
-		expect(html).toContain('<title>Redirecting — EmEditor Help</title>');
+		expect(html).toContain('<title>Redirecting – EmEditor Help</title>');
 		expect(html).not.toContain('<script');
 	});
 
@@ -189,7 +189,7 @@ describe('renderRedirectPage', () => {
 				target: 'https://help.emeditor.com/en/example',
 				external: false,
 			});
-			expect(html).toContain(`<title>${REDIRECT_TITLE_PREFIX[lang]} — ${TITLE_SUFFIX[lang]}</title>`);
+			expect(html).toContain(`<title>${REDIRECT_TITLE_PREFIX[lang]}${TITLE_SEPARATOR}${TITLE_SUFFIX[lang]}</title>`);
 			expect(html).toContain(`>${REDIRECT_LINK_TEXT[lang]}</a>`);
 		}
 	});

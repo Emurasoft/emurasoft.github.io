@@ -10,6 +10,9 @@ export const HTML_LANG: Record<Lang, string> = {
 	'zh-tw': 'zh-TW',
 };
 
+/** The separator between the page title and the site name in browser titles. */
+export const TITLE_SEPARATOR = ' – ';
+
 /** The suffix after the page H1 in the browser title. */
 export const TITLE_SUFFIX: Record<Lang, string> = {
 	en: 'EmEditor Help',

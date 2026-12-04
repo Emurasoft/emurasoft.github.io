@@ -20,7 +20,7 @@ for (const home of HOMES) {
 		const response = await page.goto(`/${home.lang}/`);
 		expect(response?.status()).toBe(200);
 		await expect(page.locator('html')).toHaveAttribute('lang', HTML_LANG[home.lang]);
-		await expect(page).toHaveTitle(`${home.heading} — ${TITLE_SUFFIX[home.lang]}`);
+		await expect(page).toHaveTitle(`${home.heading} – ${TITLE_SUFFIX[home.lang]}`);
 		await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
 			'href',
 			`https://help.emeditor.com/${home.lang}/`,
@@ -50,7 +50,7 @@ for (const item of PAGES) {
 		const response = await page.goto(item.path);
 		expect(response?.status()).toBe(200);
 		await expect(page.locator('html')).toHaveAttribute('lang', HTML_LANG[item.lang]);
-		await expect(page).toHaveTitle(new RegExp(`— ${TITLE_SUFFIX[item.lang]}$`));
+		await expect(page).toHaveTitle(new RegExp(`– ${TITLE_SUFFIX[item.lang]}$`));
 		await expect(page.locator('.body h1').first()).toBeVisible();
 		await expect(page.locator('.sphinxsidebar')).toHaveCount(1);
 	});
