@@ -12,6 +12,8 @@ import {
 	THEME_SCRIPT_SOURCE,
 	inlineSvgUrls,
 	minifyPageHtml,
+	minifyScript,
+	minifySidebarNavSource,
 	offlineTargetFor,
 	relativeHref,
 	rewriteCss,
@@ -375,6 +377,32 @@ describe('rewriteCss', () => {
 	test('leaves non-SVG and missing references alone when inlining', () => {
 		const css = '.a{mask-image:url(../_images/picture.png)}.b{mask-image:url(../_static/missing.svg)}';
 		expect(inlineSvgUrls(css, join(root, 'en', '_astro', 'x.css'))).toBe(css);
+	});
+});
+
+describe('generated script minification', () => {
+	test('minifies a classic script', () => {
+		expect(minifyScript('function f() {\n\treturn 1;\n}\n')).toBe('function f(){return 1}');
+	});
+
+	test('minifies the sidebar runtime but keeps the payload parseable', () => {
+		const source = [
+			'window.__HELP_NAV={"/en/about/":[]};',
+			'(function () {',
+			'\tvar data = window.__HELP_NAV;',
+			'\treturn data;',
+			'})();',
+			'',
+		].join('\n');
+		const minified = minifySidebarNavSource(source);
+		expect(minified.startsWith('window.__HELP_NAV={"/en/about/":[]};\n')).toBe(true);
+		expect(parseSidebarNavSource(minified)).toEqual({ '/en/about/': [] });
+		expect(minified).not.toContain('\n\tvar');
+		expect(minified.length).toBeLessThan(source.length);
+	});
+
+	test('rejects a sidebar source without a payload', () => {
+		expect(() => minifySidebarNavSource('runtime only')).toThrow();
 	});
 });
 

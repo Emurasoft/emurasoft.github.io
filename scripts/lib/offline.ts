@@ -313,8 +313,43 @@ export const bundleModuleChunk = (sourcePath: string): Promise<string> => {
 	return bundle;
 };
 
-/** Rewrite `url(...)` references in one built stylesheet. */
-export const rewriteCss = (css: string, sourceRel: string, ctx: OfflineContext, problems: OfflineProblem[]): string => {
+const scriptMinifier = new Bun.Transpiler({
+	loader: 'js',
+	minifyWhitespace: true,
+	minifySyntax: true,
+	// The installed bun-types omit the minify options, which the runtime accepts.
+} as Bun.TranspilerOptions);
+
+/** Minify one generated classic script without changing its syntax level. */
+export const minifyScript = (source: string): string => {
+	return scriptMinifier.transformSync(source);
+};
+
+/**
+ * Minify the runtime half of a sidebar script. The `window.__HELP_NAV=`
+ * payload line stays byte-identical because the sidebar validators parse it.
+ */
+export const minifySidebarNavSource = (source: string): string => {
+	const owner = 'window.__HELP_NAV=';
+	const terminator = ';\n';
+	const ownerIndex = source.indexOf(owner);
+	if (ownerIndex === -1) {
+		throw new Error('local-help: sidebar script has no payload');
+	}
+	const end = source.indexOf(terminator, ownerIndex + owner.length);
+	if (end === -1) {
+		throw new Error('local-help: sidebar script has no payload terminator');
+	}
+	const payload = source.slice(0, end + terminator.length);
+	return payload + minifyScript(source.slice(payload.length));
+};
+
+/** Rewrite `url(...)` references in one built stylesheet. */ export const rewriteCss = (
+	css: string,
+	sourceRel: string,
+	ctx: OfflineContext,
+	problems: OfflineProblem[],
+): string => {
 	const source = toPosixPath(sourceRel);
 	return css.replaceAll(CSS_URL, (match, quote: string, value: string) => {
 		const rewritten = rewriteUrl(value, source, ctx, problems);

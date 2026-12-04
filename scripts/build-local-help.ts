@@ -17,6 +17,8 @@ import {
 	bundleModuleChunk,
 	inlineSvgUrls,
 	minifyPageHtml,
+	minifyScript,
+	minifySidebarNavSource,
 	rewriteCss,
 	rewriteHtml,
 	shikiCss,
@@ -103,7 +105,7 @@ const writeOfflineSearch = async (lang: Lang): Promise<void> => {
 	}
 	let runtime: string;
 	try {
-		runtime = buildRuntimeScript(await Bun.file(runtimeSource).text());
+		runtime = minifyScript(buildRuntimeScript(await Bun.file(runtimeSource).text()));
 	} catch (error) {
 		fail(describeError(error).replace(/^local-help: /, ''));
 	}
@@ -175,10 +177,11 @@ const copySharedAssets = async (
 					}
 					if (within.startsWith('sidebar-nav-')) {
 						// Drop the license page the archive does not carry, or the
-						// offline sidebar would link to a missing file.
+						// offline sidebar would link to a missing file. Only the
+						// runtime is minified; the payload line stays as generated.
 						const js = await Bun.file(source).text();
 						const removed = servedHref(lang, 'about/thirdPartyLicenses');
-						await Bun.write(target, filterSidebarNavSource(js, removed));
+						await Bun.write(target, minifySidebarNavSource(filterSidebarNavSource(js, removed)));
 					} else {
 						// The HTML rewrite turns each module script into a classic
 						// deferred script, so the chunk's imports must be bundled in.
