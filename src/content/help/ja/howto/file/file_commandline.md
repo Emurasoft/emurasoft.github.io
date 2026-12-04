@@ -177,7 +177,7 @@ Unicode サイン (BOM) を付けて保存しない場合は、/ss+
 | `/nr` | 最近使ったファイルにファイル パスを追加しません。 |
 | `/od` | 開くファイルを選択するために \[ファイルを開く\] ダイアログ ボックスを表示します。 |
 | `/ol "licenseFilePath"` | [オフライン ライセンス](../offline_registration/index)を利用して製品登録を行います。`licenseFilePath` はライセンス ファイルのパスです。ライセンス情報は、デスクトップインストールの場合は `HKEY_CURRENT_USER` に書き込まれ、ポータブル版の場合は `eeCommon.ini` に書き込まれます。|
-| `/ola "licenseFilePath"` | [オフライン ライセンス](../offline_registration/index)を利用して製品登録を行います。`licenseFilePath` はライセンス ファイルのパスです。ライセンス情報は `HKEY_LOCAL_MACHINE` に書き込まれます。これには管理者権限が必要です。
+| `/ola "licenseFilePath"` | [オフライン ライセンス](../offline_registration/index)を利用して製品登録を行います。`licenseFilePath` はライセンス ファイルのパスです。ライセンス情報は `HKEY_LOCAL_MACHINE` に書き込まれます。これには管理者権限が必要です。 |
 | `/p` | 印刷 |
 | `/pos left top right bottom` | ウィンドウの表示位置を 4 つの整数で指定 (左、上、右、下) |
 | `/r` | 書き換え禁止 |

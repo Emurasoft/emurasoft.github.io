@@ -166,7 +166,7 @@ ${n/regexp/replace_format/option}
 | `regexp` | 検索する正規表現 |
 | `replace_format` | 置換フォーマット |
 | `option` | **i** : 大文字と小文字を区別しない |
-| | **g** | 全体オプション |
+| | **g** : 全体オプション |
 
 となります。
 
