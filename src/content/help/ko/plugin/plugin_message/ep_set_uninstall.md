@@ -2,13 +2,12 @@
 
 플러그 인을 제거합니다.
 
-EP\_SET\_UNINSTALL
-
+```
+EP_SET_UNINSTALL
 hwnd = hwndParent;
-
 wParam = (WPARAM) (LPTSTR) pszUninstallCommand;
-
 lParam = (LPARAM) (LPTSTR) pszUninstallParam;
+```
 
 ## 매개 변수
 

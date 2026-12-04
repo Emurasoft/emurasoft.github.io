@@ -2,8 +2,10 @@
 
 用指定的字符串以及设定来筛选文档。你能用这个内联函数或明确地发送 [EE\_FILTER](../message/ee_filter) 消息。
 
-Editor\_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT nFlags,
-INT\_PTR xBegin, INT\_PTR xEnd );
+```cpp
+Editor_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT nFlags,
+INT_PTR xBegin, INT_PTR xEnd );
+```
 
 ## 参数
 

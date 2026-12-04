@@ -2,7 +2,9 @@
 
 将所选配置名称检索为 Unicode 字符串。你能直接用该内联函数或明确地发送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 消息。
 
-Editor\_GetConfigW( HWND hwnd, LPWSTR szConfigName );
+```cpp
+Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
+```
 
 ## 参数
 

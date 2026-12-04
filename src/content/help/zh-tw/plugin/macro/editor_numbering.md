@@ -2,7 +2,9 @@
 
 在游標位置或垂直選擇處，插入編號。你能直接用該內嵌函式或明確地發送 [EE\_NUMBERING](../message/ee_numbering) 消息。
 
-HRESULT Editor\_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMaxLines, UINT nFlags );
+```cpp
+HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMaxLines, UINT nFlags );
+```
 
 ## 參數
 

@@ -3,7 +3,9 @@
 ステータス バーに表示されている文字列をANSIで取得します。このインライン関数を使うか、または
 [EE\_GET\_STATUSA](../message/ee_get_statusa) メッセージを直接送ることができます。
 
-Editor\_GetStatusA( HWND hwnd, LPSTR szStatus, UINT\_PTR nBufSize );
+```cpp
+Editor_GetStatusA( HWND hwnd, LPSTR szStatus, UINT_PTR nBufSize );
+```
 
 ## パラメーター
 

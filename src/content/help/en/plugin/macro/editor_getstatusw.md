@@ -3,7 +3,9 @@
 Retrieves the Unicode text displayed on the status bar. You can use this
 inline function or explicitly send the [EE\_GET\_STATUSW message](../message/ee_get_statusw).
 
-Editor\_GetStatusW( HWND hwnd, LPWSTR szStatus, UINT nBufSize );
+```cpp
+Editor_GetStatusW( HWND hwnd, LPWSTR szStatus, UINT nBufSize );
+```
 
 ## Parameters
 

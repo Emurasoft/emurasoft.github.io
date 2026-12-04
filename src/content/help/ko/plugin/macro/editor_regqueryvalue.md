@@ -2,7 +2,9 @@
 
 EmEditor 설정에 따라 레지스트리 또는 INI 파일로부터 값을 검색합니다. 이 인라인 함수를 사용하거나 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE\* lpData, DWORD\* lpcbData, DWORD dwFlags );
+```cpp
+Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
+```
 
 ## 매개 변수
 

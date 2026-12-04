@@ -2,7 +2,9 @@
 
 检索被选取的 Unicode 文本。你能直接用该内联函数或明确地发送 [EE\_GET\_SEL\_TEXTW](../message/ee_get_sel_textw) 消息。
 
-Editor\_GetSelTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+```cpp
+Editor_GetSelTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+```
 
 ## 参数
 

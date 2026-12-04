@@ -3,7 +3,9 @@
 사용자 지정 도구 모음을 보이거나 숨깁니다. 이 인라인 함수를 사용하거나 [EE\_TOOLBAR\_SHOW](../message/ee_toolbar_show)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+```cpp
+Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+```
 
 ## 매개 변수
 

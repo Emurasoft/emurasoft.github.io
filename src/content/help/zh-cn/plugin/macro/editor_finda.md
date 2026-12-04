@@ -3,7 +3,9 @@
 搜索一个 ANSI 字符串。你能直接用该内联函数或明确地发送
 [EE\_FINDA](../message/ee_finda) 消息。
 
-Editor\_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+```cpp
+Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+```
 
 ## 参数
 

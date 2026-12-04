@@ -3,7 +3,9 @@
 Replaces an ANSI string. This inline function is obsolete. Newer plug-ins should use the Editor\_FindReplace inline function instead. You can use this inline function or explicitly send the
 [EE\_REPLACEA](../message/ee_replacea) message.
 
-Editor\_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+```cpp
+Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+```
 
 ## Parameters
 

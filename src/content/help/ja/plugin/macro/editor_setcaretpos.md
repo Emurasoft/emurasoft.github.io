@@ -2,7 +2,9 @@
 
 カーソル位置を設定します。このインライン関数を使うか、または [EE\_SET\_CARET\_POS メッセージ](../message/ee_set_caret_pos) を直接送ることができます。
 
-Editor\_SetCaretPos( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## パラメーター
 

@@ -2,8 +2,10 @@
 
 Moves the cursor position and optionally extends the selection. You can use this inline function or explicitly send the [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) message.
 
-Editor\_SetCaretPosEx( HWND hwnd, int nLogical, POINT\_PTR\* pptPos,
+```cpp
+Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos,
 BOOL bExtend );
+```
 
 ## Parameters
 

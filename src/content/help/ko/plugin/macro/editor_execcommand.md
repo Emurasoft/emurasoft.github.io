@@ -3,7 +3,9 @@
 지정된 명령을 실행합니다. 이 인라인 함수를 사용하거나 [EE\_EXEC\_COMMAND](../message/ee_exec_command)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_ExecCommand( HWND hwnd, UINT nCmdID );
+```cpp
+Editor_ExecCommand( HWND hwnd, UINT nCmdID );
+```
 
 ## 매개 변수
 

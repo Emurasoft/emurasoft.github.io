@@ -2,7 +2,9 @@
 
 重新載入由一個 Unicode 字串指定名稱的組態。您能直接用該內嵌函式或明確地發送 [EE\_LOAD\_CONFIGW](../message/ee_load_configw) 消息。
 
-Editor\_LoadConfigW( HWND hwnd, LPCWSTR szConfigName );
+```cpp
+Editor_LoadConfigW( HWND hwnd, LPCWSTR szConfigName );
+```
 
 ## 參數
 

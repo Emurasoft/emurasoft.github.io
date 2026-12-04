@@ -4,7 +4,9 @@ Displays the specified page of the Help. You can use this inline function or exp
 the [EE\_HELP](../message/ee_help)
 message.
 
-Editor\_Help( HWND hwnd, LPCTSTR szPageURL );
+```cpp
+Editor_Help( HWND hwnd, LPCTSTR szPageURL );
+```
 
 ## Parameters
 

@@ -4,13 +4,12 @@
 이 기능은 구성 속성 [**강조 표시 (2)** 탭](../../dlg/properties/highlight2/index) 의
 **표시 일치 괄호 강조하기** 체크 박스에 의해 정의됩니다.
 
-EP\_DISABLE\_AUTO\_COMPLETE
-
+```
+EP_DISABLE_AUTO_COMPLETE
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 매개 변수
 

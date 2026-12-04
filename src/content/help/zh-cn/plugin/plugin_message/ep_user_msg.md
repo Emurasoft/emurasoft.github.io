@@ -2,13 +2,12 @@
 
 发送插件的用户定义消息。
 
-EP\_USER\_MSG
-
+```
+EP_USER_MSG
 hwnd = hwndView;
-
 wParam = wParam;
-
 lParam = lParam;
+```
 
 ## 参数
 

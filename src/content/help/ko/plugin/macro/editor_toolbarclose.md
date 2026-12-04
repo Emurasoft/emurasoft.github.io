@@ -3,7 +3,9 @@
 사용자 지정 도구 모음을 닫습니다. 이 인라인 함수를 사용하거나 [EE\_TOOLBAR\_CLOSE](../message/ee_toolbar_close)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+```cpp
+Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+```
 
 ## 매개 변수
 

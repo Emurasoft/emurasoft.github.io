@@ -2,7 +2,9 @@
 
 ウィンドウの再描画を行うかどうかを指定します。このインライン関数を使うか、または [EE\_REDRAW メッセージ](../message/ee_redraw) を直接送ることができます。
 
-Editor\_Redraw( HWND hwnd, BOOL bRedraw );
+```cpp
+Editor_Redraw( HWND hwnd, BOOL bRedraw );
+```
 
 ## パラメーター
 

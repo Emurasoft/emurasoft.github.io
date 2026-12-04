@@ -2,7 +2,9 @@
 
 指定滚动栏位置。你能直接用该内联函数或明确地发送 [EE\_SET\_SCROLL\_POS](../message/ee_set_scroll_pos) 消息。
 
-Editor\_SetScrollPos( HWND hwnd, POINT\* pptPos, BOOL bCanMoveCursor );
+```cpp
+Editor_SetScrollPos( HWND hwnd, POINT* pptPos, BOOL bCanMoveCursor );
+```
 
 ## 参数
 

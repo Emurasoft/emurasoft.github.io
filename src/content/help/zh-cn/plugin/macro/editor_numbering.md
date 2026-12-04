@@ -2,7 +2,9 @@
 
 在鼠标位置或垂直选择处，插入编号。你能直接用该内联函数或明确地发送 [EE\_NUMBERING](../message/ee_numbering) 消息。
 
-HRESULT Editor\_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMaxLines, UINT nFlags );
+```cpp
+HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMaxLines, UINT nFlags );
+```
 
 ## 参数
 

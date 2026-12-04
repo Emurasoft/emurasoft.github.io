@@ -2,7 +2,9 @@
 
 논리 좌표를 표시 좌표로 변환합니다. 이 인라인 함수를 사용하거나 [EE\_LOGICAL\_TO\_VIEW](../message/ee_logical_to_view) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_LogicalToView( HWND hwnd, POINT\_PTR\* pptLogical, POINT\_PTR\* pptView );
+```cpp
+Editor_LogicalToView( HWND hwnd, POINT_PTR* pptLogical, POINT_PTR* pptView );
+```
 
 ## 매개 변수
 

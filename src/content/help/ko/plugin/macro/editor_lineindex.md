@@ -4,7 +4,9 @@ EmEditor에서 지정된 줄의 첫 문자의 문자 인덱스를 검색합니�
 인덱스 입니다. 이 인라인 함수를 사용하거나 [EE\_LINE\_INDEX](../message/ee_line_index)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_LineIndex( HWND hwnd, BOOL bLogical, int yLine );
+```cpp
+Editor_LineIndex( HWND hwnd, BOOL bLogical, int yLine );
+```
 
 ## 매개 변수
 

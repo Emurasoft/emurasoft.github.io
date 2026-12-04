@@ -2,7 +2,9 @@
 
 刷新工具栏，窗口标题，标签页及其他。你能直接用该内联函数或明确地发送 [EE\_DO\_IDLE](../message/ee_do_idle) 消息。
 
-Editor\_DoIdle( HWND hwnd, BOOL bResetTab );
+```cpp
+Editor_DoIdle( HWND hwnd, BOOL bResetTab );
+```
 
 ## 参数
 

@@ -4,7 +4,9 @@
 [EE\_GET\_SCROLL\_POS](../message/ee_get_scroll_pos)
 消息。
 
-Editor\_GetScrollPos( HWND hwnd, POINT\_PTR\* pptPos );
+```cpp
+Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
+```
 
 ## 參數
 

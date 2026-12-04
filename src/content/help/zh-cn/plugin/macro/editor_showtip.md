@@ -2,7 +2,9 @@
 
 显示或隐藏工具提示。你能直接用该内联函数或明确地发送 [EE\_SHOW\_TIP](../message/ee_show_tip) 消息。
 
-Editor\_ShowTip( HWND hwnd, TIP\_INFO\* pTipInfo );
+```cpp
+Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
+```
 
 ## 参数
 

@@ -2,7 +2,9 @@
 
 지정된 정규식에 문자열이 일치하는지 여부를 확인합니다. 이 인라인 함수를 사용하거나 [EE\_MATCH\_REGEX](../message/ee_match_regex) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_MatchRegex( HWND hwnd, MATCH\_REGEX\_INFO\* pMatchRegexInfo );
+```cpp
+Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
+```
 
 ## 매개 변수
 

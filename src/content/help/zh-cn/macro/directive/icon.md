@@ -2,7 +2,9 @@
 
 指定要使用的工具栏按钮的图标。这个指令必须在上述主代码的脚本的第一行中指定。
 
+```
 #icon = "_filename_", _index_
+```
 
 ## 参数
 
@@ -18,7 +20,9 @@ _index_
 
 用计算器图标 (calc.exe)
 
+```
 #icon = "C:\\WINDOWS\\system32\\calc.exe",0
+```
 
 ## 版本
 

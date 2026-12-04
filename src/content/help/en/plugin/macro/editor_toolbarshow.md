@@ -4,7 +4,9 @@ Shows or hides a custom toolbar. You can use this inline function or explicitly 
 the [EE\_TOOLBAR\_SHOW](../message/ee_toolbar_show)
 message.
 
-Editor\_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+```cpp
+Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+```
 
 ## Parameters
 

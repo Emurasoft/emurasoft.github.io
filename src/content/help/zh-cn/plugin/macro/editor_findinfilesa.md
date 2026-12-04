@@ -3,7 +3,9 @@
 在指定路径的多个文件中搜索一个 ANSI 字符串。被搜索的文件列表会显示在当前窗口内。如果当前文档被修改，EmEditor 会显示是否将更改保存到当前文件的提示消息框。你能直接用该内联函数或明确地发送
 [EE\_FIND\_IN\_FILESA](../message/ee_find_in_filesa) 消息。
 
-Editor\_FindInFilesA( HWND hwnd, GREP\_INFOA pGrepInfo );
+```cpp
+Editor_FindInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+```
 
 ## 参数
 

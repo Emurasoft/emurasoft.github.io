@@ -2,7 +2,9 @@
 
 在指定的多個檔案中取代一個 Unicode 字串。你能直接用該內嵌函式或明確地發送 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 消息。
 
-Editor\_ReplaceInFiles( HWND hwnd, GREP\_INFO\_EX\* pGrepInfo );
+```cpp
+Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
+```
 
 ## 參數
 

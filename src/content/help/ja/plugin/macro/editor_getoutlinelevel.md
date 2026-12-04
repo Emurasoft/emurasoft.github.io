@@ -3,7 +3,9 @@
 指定する論理行のアウトラインのレベルを取得します。このインライン関数を使うか、または
 [EE\_GET\_OUTLINE\_LEVEL](../message/ee_get_outline_level) メッセージを直接送ることができます。
 
-Editor\_GetOutlineLevel( HWND hwnd, INT\_PTR nLogicalLine );
+```cpp
+Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
+```
 
 ## パラメーター
 

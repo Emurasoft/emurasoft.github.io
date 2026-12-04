@@ -2,7 +2,9 @@
 
 명령이 활성화 되어있는지 여부와 명령이 체크 상태인지 여부에 대한 명령의 상태를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_QUERY\_STATUS](../message/ee_query_status) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_QueryStatus( HWND hwnd, UINT nCmdID, BOOL\* pbChecked );
+```cpp
+Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
+```
 
 ## 매개 변수
 

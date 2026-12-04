@@ -2,13 +2,12 @@
 
 查詢外掛程式是否被卸載。
 
-EP\_QUERY\_UNINSTALL
-
+```
+EP_QUERY_UNINSTALL
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 參數
 

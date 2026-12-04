@@ -2,7 +2,9 @@
 
 释放一个指定的插件。你能直接用该内联函数或明确地发送 [EE\_FREE](../message/ee_free) 消息。
 
-Editor\_Free( HWND hwnd, ATOM atom );
+```cpp
+Editor_Free( HWND hwnd, ATOM atom );
+```
 
 ## 参数
 

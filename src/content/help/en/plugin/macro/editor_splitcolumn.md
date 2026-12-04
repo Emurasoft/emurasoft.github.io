@@ -2,7 +2,9 @@
 
 Splits specified columns of the current CSV document. You can use this inline function or explicitly send the [EE\_SPLIT\_COLUMN](../message/ee_split_column) message.
 
-HRESULT Editor\_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int\* anColumns, int nNumOfColumns, int nLimit, LPCWSTR pszSeparator, LPCWSTR pszLocale );
+```cpp
+HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, int nNumOfColumns, int nLimit, LPCWSTR pszSeparator, LPCWSTR pszLocale );
+```
 
 ## Parameters
 

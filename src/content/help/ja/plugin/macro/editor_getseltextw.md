@@ -3,7 +3,9 @@
 選択されているUnicodeテキストを取得します。このインライン関数を使うか、または
 [EE\_GET\_SEL\_TEXTW メッセージ](../message/ee_get_sel_textw) を直接送ることができます。
 
-Editor\_GetSelTextW( HWND hwnd, UINT\_PTR nBufferSize, LPWSTR szBuffer );
+```cpp
+Editor_GetSelTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
+```
 
 ## パラメーター
 

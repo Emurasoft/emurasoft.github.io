@@ -2,7 +2,9 @@
 
 CSV モードで指定する列に文字列を設定します。このインライン関数を使うか、または [EE\_GET\_COLUMN](../message/ee_get_column) メッセージを直接送ることができます。
 
-Editor\_GetColumn( HWND hwnd, COLUMN\_STRUCT\* pColumnStruct );
+```cpp
+Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
+```
 
 ## パラメーター
 

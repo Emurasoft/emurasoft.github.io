@@ -2,7 +2,9 @@
 
 Converts columns into rows by flattening the CSV data. You can use this inline function or explicitly send the [EE\_UNPIVOT](../message/ee_unpivot) message.
 
-HRESULT Editor\_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );
+```cpp
+HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );
+```
 
 ## Parameters
 

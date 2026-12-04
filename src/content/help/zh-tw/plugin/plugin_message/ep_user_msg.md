@@ -2,13 +2,12 @@
 
 發送外掛程式的使用者定義消息。
 
-EP\_USER\_MSG
-
+```
+EP_USER_MSG
 hwnd = hwndView;
-
 wParam = wParam;
-
 lParam = lParam;
+```
 
 ## 參數
 

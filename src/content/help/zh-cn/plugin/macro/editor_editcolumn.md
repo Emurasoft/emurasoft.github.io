@@ -2,7 +2,9 @@
 
 移动，复制，删除，或合并当前 CSV 文档中的指定列。你能直接用该内联函数或明确地发送 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 消息。
 
-HRESULT Editor\_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPWSTR pszLocale = NULL  );
+```cpp
+HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPWSTR pszLocale = NULL  );
+```
 
 ## 参数
 

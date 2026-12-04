@@ -2,7 +2,9 @@
 
 執行一個指定的外掛程式。你能直接用該內嵌函式或明確地發送 [EE\_EXEC\_PLUGIN](../message/ee_exec_plugin) 消息。
 
-HRESULT Editor\_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wParam, LPARAM lParam, LONG\_PTR\* pnResult );
+```cpp
+HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wParam, LPARAM lParam, LONG_PTR* pnResult );
+```
 
 ## 參數
 

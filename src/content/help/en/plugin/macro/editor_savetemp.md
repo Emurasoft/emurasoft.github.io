@@ -3,7 +3,9 @@
 Saves the temporary text. You can use this inline function or explicitly send the [EE\_EDIT\_TEMP](../message/ee_edit_temp)
 message.
 
-Editor\_SaveTemp( HWND hwnd, UINT nEditID );
+```cpp
+Editor_SaveTemp( HWND hwnd, UINT nEditID );
+```
 
 ## Parameters
 

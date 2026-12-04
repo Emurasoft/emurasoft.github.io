@@ -2,7 +2,9 @@
 
 포함 할 파일을 지정합니다. 이 지침서는 메인 기본 코드 위 스크립트의 첫 줄에 지정되어야 합니다.
 
+```
 #include " _filename_"
+```
 
 ## 매개 변수
 
@@ -15,7 +17,9 @@ _filename_
 
 library.jsee 파일을 포함합니다.
 
+```
 #include "library.jsee"
+```
 
 ## 버전
 

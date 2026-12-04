@@ -2,9 +2,10 @@
 
 Retrieves the modified state of the text of the specified document. You can use this inline function or explicitly send the [EE\_GET\_MODIFIED](../message/ee_get_modified) message.
 
-Editor\_DocGetModified( HWND hwnd, int iDoc );
-
-Editor\_DocGetModified( HWND hwnd, HEEDOC hDoc );
+```cpp
+Editor_DocGetModified( HWND hwnd, int iDoc );
+Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
+```
 
 ## Parameters
 

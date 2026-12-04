@@ -2,7 +2,9 @@
 
 檢索文本的修改狀態。您能直接用該內嵌函式或明確地發送 [EE\_GET\_MODIFIED](../message/ee_get_modified) 消息。
 
-Editor\_GetModified( HWND hwnd );
+```cpp
+Editor_GetModified( HWND hwnd );
+```
 
 ## 參數
 

@@ -3,7 +3,9 @@
 設置一列文字。你能用該內嵌函式或明確地發送
 [EE\_SET\_COLUMN](../message/ee_set_column) 消息。
 
-Editor\_SetColumn( HWND hwnd, SET\_COLUMN\_INFO\* pSetColumnInfo );
+```cpp
+Editor_SetColumn( HWND hwnd, SET_COLUMN_INFO* pSetColumnInfo );
+```
 
 ## 參數
 

@@ -3,7 +3,9 @@
 檢索或設定用於 EmEditor 的信息參數之一的值。你能直接用該內嵌函式或明確地發送
 [EE\_INFO\_EX 消息](../message/ee_info_ex)。
 
-Editor\_DocInfoEx( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
+```cpp
+Editor_DocInfoEx( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
+```
 
 ## 參數
 

@@ -2,7 +2,9 @@
 
 선택 영역의 마지막 문자 위치를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_SEL\_END](../message/ee_get_sel_end) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetSelEnd( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_GetSelEnd( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## 매개 변수
 

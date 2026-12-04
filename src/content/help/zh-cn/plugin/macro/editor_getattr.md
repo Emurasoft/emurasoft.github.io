@@ -3,7 +3,9 @@
 在剪贴板记录中的指定位置处删除文本。你能直接用该内联函数或明确地发送 [EE\_GET\_ATTR](../message/ee_get_attr)
 消息。
 
-Editor\_GetAttr( HWND hwnd, ATTR\_INFO\* pAI );
+```cpp
+Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
+```
 
 ## 参数
 

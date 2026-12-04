@@ -3,7 +3,9 @@
 플러그 인 command ID를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_CMD\_ID](../message/ee_get_cmd_id)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+```cpp
+Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+```
 
 ## 매개 변수
 

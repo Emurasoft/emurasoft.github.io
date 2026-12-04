@@ -2,7 +2,9 @@
 
 排序文檔。你能用這個內嵌函式或明確地發送 [EE\_SORT](../message/ee_sort) 消息。
 
-Editor\_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN\_INFO\* anColumns, BOOL\* pbModified );
+```cpp
+Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN_INFO* anColumns, BOOL* pbModified );
+```
 
 ## 參數
 

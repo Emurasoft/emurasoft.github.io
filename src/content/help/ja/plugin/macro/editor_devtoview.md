@@ -3,7 +3,9 @@
 デバイス座標 (クライアント座標) を表示座標に変換します。このインライン関数を使うか、または
 [EE\_DEV\_TO\_VIEW](../message/ee_dev_to_view) メッセージを直接送ることができます。
 
-Editor\_DevToView( HWND hwnd, POINT\_PTR\* pptDev, POINT\_PTR\* pptView );
+```cpp
+Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
+```
 
 ## パラメーター
 

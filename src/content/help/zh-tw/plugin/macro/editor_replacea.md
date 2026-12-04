@@ -3,7 +3,9 @@
 取代一個 ANSI 字串。R您能直接用該內嵌函式或明確地發送
 [EE\_REPLACEA](../message/ee_replacea) 消息。
 
-Editor\_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+```cpp
+Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+```
 
 ## 參數
 

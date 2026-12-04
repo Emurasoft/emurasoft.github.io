@@ -3,7 +3,9 @@
 매크로를 실행합니다. 이 인라인 함수를 사용하거나 [EE\_RUN\_MACRO](../message/ee_run_macro)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszMacroFile_, LPCWSTR _pszText_, POINT\_PTR\* _pptOrgPos_, POINT\_PTR\* _pptCodePos_, POINT\_PTR\* _pptErrorPos_, HGLOBAL\* _phstrResult_ );
+```cpp
+Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszMacroFile_, LPCWSTR _pszText_, POINT_PTR* _pptOrgPos_, POINT_PTR* _pptCodePos_, POINT_PTR* _pptErrorPos_, HGLOBAL* _phstrResult_ );
+```
 
 ## 매개 변수
 

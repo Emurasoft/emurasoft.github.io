@@ -2,13 +2,12 @@
 
 檢索有關外掛程式的信息。
 
-EP\_GET\_INFO
-
+```
+EP_GET_INFO
 hwnd = hwndParent;
-
 wParam = flag;
-
 lParam = 0;
+```
 
 ## 參數
 

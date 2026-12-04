@@ -2,7 +2,9 @@
 
 Obtains the type of selection status. You can use this inline function or explicitly send the [EE\_GET\_SEL\_TYPE](../message/ee_get_sel_type) message.
 
-Editor\_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
+```cpp
+Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
+```
 
 ## Parameters
 

@@ -2,7 +2,9 @@
 
 将常用字符串提取到新文档中。你能直接用该内联函数或明确地发送 [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 消息。
 
-Editor\_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
+```cpp
+Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
+```
 
 ## 参数
 

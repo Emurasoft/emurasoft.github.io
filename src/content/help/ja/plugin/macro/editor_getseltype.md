@@ -2,7 +2,9 @@
 
 選択状態の種類を取得します。このインライン関数を使うか、または [EE\_GET\_SEL\_TYPE メッセージ](../message/ee_get_sel_type) を直接送ることができます。
 
-Editor\_GetSelType( HWND hwnd );
+```cpp
+Editor_GetSelType( HWND hwnd );
+```
 
 ## パラメーター
 

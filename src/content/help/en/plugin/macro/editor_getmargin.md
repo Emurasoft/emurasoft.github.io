@@ -4,7 +4,9 @@ Retrieves the margin size. You can use this inline function or explicitly send
 the [EE\_GET\_MARGIN](../message/ee_get_margin)
 message.
 
-Editor\_Convert( HWND hwnd );
+```cpp
+Editor_Convert( HWND hwnd );
+```
 
 ## Parameters
 

@@ -2,7 +2,9 @@
 
 检索指定字符或字符串的 Unicode 名。你能直接用该内联函数或明确地发送 [EE\_GET\_UNICODE\_NAME](../message/ee_get_unicode_name) 消息。
 
-int Editor\_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, int cchSrc );
+```cpp
+int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, int cchSrc );
+```
 
 ## 参数
 

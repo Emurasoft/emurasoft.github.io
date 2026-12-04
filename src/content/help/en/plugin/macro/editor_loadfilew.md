@@ -4,8 +4,10 @@ Loads a specified file into EmEditor. The file name is specified as a Unicode
 string. You can use this inline function or explicitly send the
 [EE\_LOAD\_FILEW](../message/ee_load_filew) message.
 
-Editor\_LoadFileW( HWND hwnd, LOAD\_FILE\_INFO\_EX\* pLoadFileInfo, LPCWSTR szFileName
+```cpp
+Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCWSTR szFileName
 );
+```
 
 ## Parameters
 

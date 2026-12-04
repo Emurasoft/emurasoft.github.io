@@ -4,7 +4,9 @@
 [EE\_INSERT\_STRINGA](../message/ee_insert_stringa)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## 매개 변수
 

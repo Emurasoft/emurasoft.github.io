@@ -3,7 +3,9 @@
 実行中の EmEditor または指定するドキュメントに関する情報を取得または設定を行います。このインライン関数を使うか、または
 [EE\_INFO\_EX メッセージ](../message/ee_info_ex) を直接送ることができます。
 
-Editor\_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
+```cpp
+Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
+```
 
 ## パラメーター
 

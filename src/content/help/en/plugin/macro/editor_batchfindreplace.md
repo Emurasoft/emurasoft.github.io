@@ -2,7 +2,9 @@
 
 Searches or replaces multiple strings. You can use this inline function or explicitly send the [EE\_FIND\_REPLACE](../message/ee_find_replace) message.
 
-HRESULT Editor\_BatchFindReplace( HWND hwnd, FIND\_REPLACE\_INFO\* pBatchArray, UINT nBatchCount, UINT64 nBatchFlags, UINT64\* pnTotalCount );
+```cpp
+HRESULT Editor_BatchFindReplace( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, UINT nBatchCount, UINT64 nBatchFlags, UINT64* pnTotalCount );
+```
 
 ## Parameters
 

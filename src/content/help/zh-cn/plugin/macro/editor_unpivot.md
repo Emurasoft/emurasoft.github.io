@@ -2,7 +2,9 @@
 
 通过平展 CSV 数据将列转换为行。你能直接用该内联函数或明确地发送 [EE\_UNPIVOT](../message/ee_unpivot) 消息。
 
-HRESULT Editor\_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );
+```cpp
+HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );
+```
 
 ## 参数
 

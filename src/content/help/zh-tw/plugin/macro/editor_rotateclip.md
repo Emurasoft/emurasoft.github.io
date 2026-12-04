@@ -3,7 +3,9 @@
 在剪貼簿記錄上旋轉目前的位置。您能直接用該內嵌函式或明確地發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 消息。
 
-Editor\_RotateClip( HWND hwnd, int iDirection );
+```cpp
+Editor_RotateClip( HWND hwnd, int iDirection );
+```
 
 ## 參數
 

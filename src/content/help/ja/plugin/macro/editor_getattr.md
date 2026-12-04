@@ -2,7 +2,9 @@
 
 クリップボード履歴にある特定の位置のテキストを消去します。このインライン関数を使うか、または [EE\_GET\_ATTR](../message/ee_get_attr) メッセージを直接送ることができます。
 
-Editor\_GetAttr( HWND hwnd, ATTR\_INFO\* pAI );
+```cpp
+Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
+```
 
 ## パラメーター
 

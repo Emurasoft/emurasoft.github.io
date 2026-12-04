@@ -3,7 +3,9 @@
 儲存指定文檔中的文字到另一個指定的檔案中。檔案名稱被指定為一個 Unicode 字串。您能直接用該內嵌函式或明確地發送
 [EE\_SAVE\_FILEW](../message/ee_save_filew) 消息。
 
-Editor\_SaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
+```cpp
+Editor_SaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
+```
 
 ## 參數
 

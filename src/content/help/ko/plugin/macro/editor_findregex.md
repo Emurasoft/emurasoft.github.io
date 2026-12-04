@@ -2,7 +2,9 @@
 
 정규식의 문자열을 검색합니다. 이 인라인 함수를 사용하거나 [EE\_FIND\_REGEX](../message/ee_find_regex) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_FindRegex( HWND hwnd, FIND\_REGEX\_INFO\* pFindRegexInfo );
+```cpp
+Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
+```
 
 ## 매개 변수
 

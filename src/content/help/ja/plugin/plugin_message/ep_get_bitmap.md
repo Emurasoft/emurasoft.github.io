@@ -2,13 +2,12 @@
 
 ツールバーに表示される様々なサイズと色数のプラグイン ボタンのビットマップのリソースIDを取得します。
 
-EP\_GET\_BITMAP
-
+```
+EP_GET_BITMAP
 hwnd = hwndParent;
-
 wParam = flags;
-
 lParam = 0;
+```
 
 ## パラメーター
 

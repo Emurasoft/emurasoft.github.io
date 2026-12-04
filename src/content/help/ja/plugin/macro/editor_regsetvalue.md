@@ -3,7 +3,9 @@
 EmEditor の設定に応じて、レジストリまたは INI ファイルに、値を設定します。このインライン関数を使うか、または
 [EE\_REG\_SET\_VALUE メッセージ](../message/ee_reg_set_value) を直接送ることができます。
 
-Editor\_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE\* lpData, DWORD cbData, DWORD dwFlags );
+```cpp
+Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE* lpData, DWORD cbData, DWORD dwFlags );
+```
 
 ## パラメーター
 

@@ -2,13 +2,12 @@
 
 为在工具栏上的插件按钮检索过滤色。
 
-EP\_GET\_MASK
-
+```
+EP_GET_MASK
 hwnd = hwndParent;
-
 wParam = flags;
-
 lParam = 0;
+```
 
 ## 参数
 

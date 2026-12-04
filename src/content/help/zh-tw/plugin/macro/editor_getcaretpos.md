@@ -2,7 +2,9 @@
 
 檢索目前的游標位置。您能直接用該內嵌函式或明確地發送 [EE\_GET\_CARET\_POS](../message/ee_get_caret_pos) 消息。
 
-Editor\_GetCaretPos( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## 參數
 

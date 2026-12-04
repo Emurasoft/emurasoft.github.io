@@ -2,7 +2,9 @@
 
 CSV 文書に対してオートフィル、またはフラッシュ フィルを実行します。このインライン関数を使うか、または [EE\_AUTOFILL](../message/ee_autofill) メッセージを直接送ることができます。
 
-Editor\_AutoFill( HWND hwnd, AUTOFILL\_INFO\* pInfo );
+```cpp
+Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
+```
 
 ## パラメーター
 

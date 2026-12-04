@@ -2,7 +2,9 @@
 
 为指定的逻辑行设置大纲级别。你能直接用该内联函数或明确地发送 [EE\_SET\_OUTLINE\_LEVEL](../message/ee_set_outline_level) 消息。
 
-Editor\_SetOutlineLevel( HWND hwnd, INT\_PTR nLogicalLine, int nLevel );
+```cpp
+Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );
+```
 
 ## 参数
 

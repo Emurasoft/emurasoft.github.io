@@ -2,7 +2,9 @@
 
 将所选配置名称检索为 ANSI 字符串。你能直接用该内联函数或明确地发送 [EE\_GET\_CONFIGA](../message/ee_get_configa) 消息。
 
-Editor\_GetConfigA( HWND hwnd, LPSTR szConfigName );
+```cpp
+Editor_GetConfigA( HWND hwnd, LPSTR szConfigName );
+```
 
 ## 参数
 

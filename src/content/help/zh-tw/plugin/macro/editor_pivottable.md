@@ -2,7 +2,9 @@
 
 在 CSV 文檔中建立樞紐分析表。你能直接用該內嵌函式或明確地發送 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 消息。
 
-HRESULT Editor\_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );
+```cpp
+HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );
+```
 
 ## 參數
 

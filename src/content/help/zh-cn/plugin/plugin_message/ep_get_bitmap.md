@@ -2,13 +2,12 @@
 
 为显示在工具栏上的插件检索位图资源 ID 的各种大小与颜色深度。
 
-EP\_GET\_BITMAP
-
+```
+EP_GET_BITMAP
 hwnd = hwndParent;
-
 wParam = flags;
-
 lParam = 0;
+```
 
 ## 参数
 

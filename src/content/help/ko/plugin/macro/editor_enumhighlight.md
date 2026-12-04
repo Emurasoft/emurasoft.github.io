@@ -2,7 +2,9 @@
 
 강조 표시된 문자열을 열거합니다. 이 인라인 함수를 사용하거나 [EE\_ENUM\_HIGHLIGHT](../message/ee_enum_highlight) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_EnumHighlight( HWND hwnd, LPWSTR pBuf, size\_t cchBuf );
+```cpp
+Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+```
 
 ## 매개 변수
 

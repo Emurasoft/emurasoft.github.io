@@ -3,7 +3,9 @@
 지정된 파일에 텍스트를 저장합니다. 파일 이름이 유니코드 문자열에 의해 지정됩니다. 이 인라인 함수를 사용하거나
 [EE\_SAVE\_FILEW](../message/ee_save_filew) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
+```cpp
+Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
+```
 
 ## 매개 변수
 

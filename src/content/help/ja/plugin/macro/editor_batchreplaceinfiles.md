@@ -3,7 +3,9 @@
 指定するパスの複数のファイルから複数の文字列を置換します。このメッセージを直接送るか、または
 [EE\_REPLACE\_IN\_FILESW メッセージ](../message/ee_replace_in_filesw) を使うことができます。
 
-Editor\_BatchReplaceInFiles( HWND hwnd, FIND\_REPLACE\_INFO\* pBatchArray, BATCH\_GREP\_INFO\* pGrepInfo );
+```cpp
+Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
+```
 
 ## パラメーター
 

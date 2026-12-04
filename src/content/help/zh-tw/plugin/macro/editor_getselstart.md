@@ -2,7 +2,9 @@
 
 檢索選區的開始字元位置。您能直接用該內嵌函式或明確地發送 [EE\_GET\_SEL\_START](../message/ee_get_sel_start) 消息。
 
-Editor\_GetSelStart( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_GetSelStart( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## 參數
 

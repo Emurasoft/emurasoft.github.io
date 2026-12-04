@@ -2,7 +2,9 @@
 
 유니코드 문자열을 대체합니다. 이 인라인 함수를 사용하거나 [EE\_REPLACEW](../message/ee_replacew) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+```cpp
+Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+```
 
 ## 매개 변수
 

@@ -3,7 +3,9 @@
 Compares two files. You can use this inline function or explicitly send
 the [EE\_COMPARE](../message/ee_compare) message.
 
-Editor\_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
+```cpp
+Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
+```
 
 ## Parameters
 

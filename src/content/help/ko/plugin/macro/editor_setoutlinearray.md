@@ -3,7 +3,9 @@
 지정된 여러 줄에 대한 개요 수준을 설정합니다. 이 인라인 함수를 사용하거나
 [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_SetOutlineArray( HWND hwnd, INT\_PTR nStartLine, INT\_PTR nCount, BYTE\* pLevelData );
+```cpp
+Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLevelData );
+```
 
 ## 매개 변수
 

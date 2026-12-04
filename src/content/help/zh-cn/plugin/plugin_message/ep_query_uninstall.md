@@ -2,13 +2,12 @@
 
 查询插件是否被卸载。
 
-EP\_QUERY\_UNINSTALL
-
+```
+EP_QUERY_UNINSTALL
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 参数
 

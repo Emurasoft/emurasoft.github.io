@@ -2,7 +2,9 @@
 
 Retrieves the number of the lines for the current document. You can use this inline function or explicitly send the [EE\_GET\_LINES](../message/ee_get_lines) message.
 
-Editor\_GetLines( HWND hwnd, int nLogical );
+```cpp
+Editor_GetLines( HWND hwnd, int nLogical );
+```
 
 ## Parameters
 

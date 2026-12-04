@@ -2,7 +2,9 @@
 
 列舉可用的組態。您能直接用該內嵌函式或明確地發送 [EE\_ENUM\_CONFIG](../message/ee_enum_config) 消息。
 
-Editor\_EnumConfig( HWND hwnd, LPWSTR pBuf, size\_t cchBuf );
+```cpp
+Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+```
 
 ## 參數
 

@@ -3,7 +3,9 @@
 检索输出栏中的文本。你能直接用该内联函数或明确地发送 [EE\_GET\_OUTPUT\_STRING](../message/ee_get_output_string)
 消息。
 
-Editor\_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
+```cpp
+Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
+```
 
 ## 参数
 

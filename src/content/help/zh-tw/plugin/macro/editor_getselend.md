@@ -2,7 +2,9 @@
 
 檢索選區的結尾字元位置。您能直接用該內嵌函式或明確地發送 [EE\_GET\_SEL\_END](../message/ee_get_sel_end) 消息。
 
-Editor\_GetSelEnd( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_GetSelEnd( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## 參數
 

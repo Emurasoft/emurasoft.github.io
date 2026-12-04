@@ -2,7 +2,9 @@
 
 カスタム ツール バーを閉じます。このインライン関数を使うか、または [EE\_TOOLBAR\_CLOSE メッセージ](../message/ee_toolbar_close) を直接送ることができます。
 
-Editor\_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+```cpp
+Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+```
 
 ## パラメーター
 

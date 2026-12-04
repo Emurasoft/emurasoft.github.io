@@ -3,7 +3,9 @@
 指定する複数行のアウトラインのレベルを設定します。このインライン関数を使うか、または
 [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) メッセージを直接送ることができます。
 
-Editor\_SetOutlineArray( HWND hwnd, INT\_PTR nStartLine, INT\_PTR nCount, BYTE\* pLevelData );
+```cpp
+Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLevelData );
+```
 
 ## パラメーター
 

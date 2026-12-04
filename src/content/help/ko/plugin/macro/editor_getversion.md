@@ -3,9 +3,10 @@
 버젼 번호를 반환합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_VERSION](../message/ee_get_version)
 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetVersion( HWND hwnd );
-
-Editor\_GetVersionEx( HWND hwnd, int\* pnProductType );
+```cpp
+Editor_GetVersion( HWND hwnd );
+Editor_GetVersionEx( HWND hwnd, int* pnProductType );
+```
 
 ## 매개 변수
 

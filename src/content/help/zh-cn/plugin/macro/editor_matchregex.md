@@ -2,7 +2,9 @@
 
 决定一个字符串是否与一个指定的正则表达式相匹配。你能直接用该内联函数或明确地发送 [EE\_MATCH\_REGEX](../message/ee_match_regex) 消息。
 
-Editor\_MatchRegex( HWND hwnd, MATCH\_REGEX\_INFO\* pMatchRegexInfo );
+```cpp
+Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
+```
 
 ## 参数
 

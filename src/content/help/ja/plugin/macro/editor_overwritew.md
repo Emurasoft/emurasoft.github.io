@@ -3,7 +3,9 @@
 カーソル位置にUnicode文字列を上書きします。このインライン関数を使うか、または
 [EE\_INSERT\_STRINGWメッセージ](../message/ee_insert_stringw) を直接送ることができます。
 
-Editor\_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## パラメーター
 

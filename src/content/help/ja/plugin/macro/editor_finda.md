@@ -3,7 +3,9 @@
 ANSI文字列を検索します。このインライン関数を使うか、または [EE\_FINDA](../message/ee_finda)
 メッセージを直接送ることができます。
 
-Editor\_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+```cpp
+Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+```
 
 ## パラメーター
 

@@ -3,7 +3,9 @@
 사용자 지정 표시줄을 엽니다. 이 메시지를 보내기 이전에 사용자 지정 표시줄이 이미 열려있는 경우, EmEditor는 사용자 지정 표시줄을
 닫고 새로운 사용자 지정 표시줄을 엽니다. 이 인라인 함수를 사용하거나 [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_CustomBarOpen( HWND hwnd, CUSTOM\_BAR\_INFO\* pCustomBarInfo );
+```cpp
+Editor_CustomBarOpen( HWND hwnd, CUSTOM_BAR_INFO* pCustomBarInfo );
+```
 
 ## 매개 변수
 

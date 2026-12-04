@@ -5,7 +5,9 @@
 [EE\_LOGICAL\_TO\_SERIAL](../message/ee_logical_to_serial)
 消息。
 
-Editor\_LogicalToSerial( HWND hwnd, POINT\_PTR\* pptLogical );
+```cpp
+Editor_LogicalToSerial( HWND hwnd, POINT_PTR* pptLogical );
+```
 
 ## 參數
 

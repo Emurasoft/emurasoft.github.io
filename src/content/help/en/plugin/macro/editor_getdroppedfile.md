@@ -3,7 +3,9 @@
 Retrieves the most recently dropped file. You can use this inline function or explicitly send the [EE\_GET\_DROPPED\_FILE](../message/ee_get_dropped_file)
 message.
 
-Editor\_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
+```cpp
+Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
+```
 
 ## Parameters
 

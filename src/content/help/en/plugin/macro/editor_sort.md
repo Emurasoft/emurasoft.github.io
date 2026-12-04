@@ -3,7 +3,9 @@
 Sorts the document. You can use this inline function or explicitly send
 the [EE\_SORT](../message/ee_sort) message.
 
-Editor\_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN\_INFO\* anColumns, BOOL\* pbModified );
+```cpp
+Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN_INFO* anColumns, BOOL* pbModified );
+```
 
 ## Parameters
 

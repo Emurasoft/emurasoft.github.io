@@ -3,7 +3,9 @@
 检索最近拖放的文件。你能直接用该内联函数或明确地发送 [EE\_GET\_DROPPED\_FILE](../message/ee_get_dropped_file)
 消息。
 
-Editor\_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
+```cpp
+Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
+```
 
 ## 参数
 

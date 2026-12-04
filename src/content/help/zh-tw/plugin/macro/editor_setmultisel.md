@@ -2,7 +2,9 @@
 
 當多個選取內容可用時，設定指定的選取內容的信息。你能直接用該內嵌函式或明確地發送 [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 消息。
 
-Editor\_SetMultiSel( HWND hwnd, UINT\_PTR iSel, const SEL\_INFO\* pSelInfo );
+```cpp
+Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo );
+```
 
 ## 參數
 

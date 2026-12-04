@@ -3,7 +3,9 @@
 打开自定义工具栏。你能直接用该内联函数或明确地发送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open)
 消息。
 
-Editor\_ToolbarOpen( HWND hwnd, TOOLBAR\_INFO\* pToolbarInfo );
+```cpp
+Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
+```
 
 ## 参数
 

@@ -2,7 +2,9 @@
 
 출력 표시줄을 위해 현재 디렉토리를 설정합니다. 이 인라인 함수를 사용하거나 [EE\_OUTPUT\_DIR](../message/ee_output_dir) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
+```cpp
+Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
+```
 
 ## 매개 변수
 

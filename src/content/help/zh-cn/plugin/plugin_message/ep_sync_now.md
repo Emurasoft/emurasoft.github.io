@@ -2,13 +2,12 @@
 
 如果支持同步功能，则指示插件立即同步。
 
-EP\_SYNC\_NOW
-
+```
+EP_SYNC_NOW
 hwnd = hwndView;
-
 wParam = nFlags;
-
 lParam = 0;
+```
 
 ## 参数
 

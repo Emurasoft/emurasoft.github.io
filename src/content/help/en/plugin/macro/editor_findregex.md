@@ -2,7 +2,9 @@
 
 Searches a string for a regular expression. You can use this inline function or explicitly send the [EE\_FIND\_REGEX](../message/ee_find_regex) message.
 
-Editor\_FindRegex( HWND hwnd, FIND\_REGEX\_INFO\_EX\* pFindRegexInfo );
+```cpp
+Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO_EX* pFindRegexInfo );
+```
 
 ## Parameters
 

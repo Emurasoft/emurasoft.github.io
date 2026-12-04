@@ -2,8 +2,10 @@
 
 指定する文字列と設定で文書にフィルターをかけます。このインライン関数を使うか、または [EE\_FILTER](../message/ee_filter) メッセージを直接送ることができます。
 
-Editor\_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT nFlags,
-INT\_PTR xBegin, INT\_PTR xEnd );
+```cpp
+Editor_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT nFlags,
+INT_PTR xBegin, INT_PTR xEnd );
+```
 
 ## パラメーター
 

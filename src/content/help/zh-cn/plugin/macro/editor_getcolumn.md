@@ -2,7 +2,9 @@
 
 在 CSV 模式中获取一列文本。你能用该内联函数或明确地发送 [EE\_GET\_COLUMN](../message/ee_get_column) 消息。
 
-Editor\_GetColumn( HWND hwnd, COLUMN\_STRUCT\* pColumnStruct );
+```cpp
+Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
+```
 
 ## 参数
 

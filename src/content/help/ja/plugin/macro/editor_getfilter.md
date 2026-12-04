@@ -2,7 +2,9 @@
 
 現在の文書にかけられているフィルターの文字列と設定を取得します。このインライン関数を使うか、または [EE\_GET\_FILTER](../message/ee_get_filter) メッセージを直接送ることができます。
 
-Editor\_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int\* piColumn, UINT64\* pnFlags, INT\_PTR\* pxBegin, INT\_PTR\* pxEnd );
+```cpp
+Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, UINT64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd );
+```
 
 ## パラメーター
 

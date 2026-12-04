@@ -3,7 +3,9 @@
 지정된 문자가 반자인지 전자인지 여부를 검색합니다. 이 인라인 함수를 사용하거나
 [EE\_IS\_CHAR\_HALF\_OR\_FULL](../message/ee_is_char_half_or_full) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
+```cpp
+Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
+```
 
 ## 매개 변수
 

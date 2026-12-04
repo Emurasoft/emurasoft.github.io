@@ -2,7 +2,9 @@
 
 檢索主動字串。你能用這個內嵌函式或明確地發送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息。
 
-Editor\_GetActiveString( HWND hwnd, ACTIVE\_STRING\_INFO\* pInfo );
+```cpp
+Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
+```
 
 ## 參數
 

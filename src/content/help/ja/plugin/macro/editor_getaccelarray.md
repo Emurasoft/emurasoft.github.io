@@ -2,7 +2,9 @@
 
 ショートカット キーの配列を取得します。このインライン関数を使うか、または [EE\_GET\_ACCEL\_ARRAY メッセージ](../message/ee_get_accel_array) を直接送ることができます。
 
-Editor\_GetAccelArray( HWND hwnd, ACCEL\* pAccel, UINT nBufSize );
+```cpp
+Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
+```
 
 ## パラメーター
 

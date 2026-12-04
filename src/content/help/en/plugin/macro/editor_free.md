@@ -3,7 +3,9 @@
 Frees a specified plug-in. You can use this inline function or explicitly send
 the [EE\_FREE](../message/ee_free) message.
 
-Editor\_Free( HWND hwnd, ATOM atom );
+```cpp
+Editor_Free( HWND hwnd, ATOM atom );
+```
 
 ## Parameters
 

@@ -3,7 +3,9 @@
 替换一个 Unicode 字符串。你能直接用该内联函数或明确地发送
 the [EE\_REPLACEW](../message/ee_replacew) 消息。
 
-Editor\_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+```cpp
+Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+```
 
 ## 参数
 

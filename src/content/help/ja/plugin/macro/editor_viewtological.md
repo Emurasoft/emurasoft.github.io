@@ -2,7 +2,9 @@
 
 表示座標を論理座標に変換します。このインライン関数を使うか、または [EE\_VIEW\_TO\_LOGICAL メッセージ](../message/ee_view_to_logical) を直接送ることができます。
 
-Editor\_ViewToLogical( HWND hwnd, POINT\_PTR\* pptView, POINT\_PTR\* pptLogical );
+```cpp
+Editor_ViewToLogical( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptLogical );
+```
 
 ## パラメーター
 

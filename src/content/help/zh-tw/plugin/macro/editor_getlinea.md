@@ -2,7 +2,9 @@
 
 在指定行檢索 ANSI 文字。您能直接用該內嵌函式或明確地發送 [EE\_GET\_LINEA](../message/ee_get_linea) 消息。
 
-Editor\_GetLineA( HWND hwnd, GET\_LINE\_INFO\* pGetLineInfo, LPSTR szString );
+```cpp
+Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString );
+```
 
 ## 參數
 

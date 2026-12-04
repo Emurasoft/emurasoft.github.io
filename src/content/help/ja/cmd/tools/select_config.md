@@ -34,7 +34,9 @@ editor.ExecuteCommandByID(5120 + i);  // i は 0 から 255 までの整数
 
 ### または
 
+```javascript
 document.ConfigName = "(設定名)";
+```
 
 ### \[VBScript\]
 
@@ -44,4 +46,6 @@ editor.ExecuteCommandByID 5120 + i   ' i は 0 から 255 までの整数
 
 ### または
 
+```vbscript
 document.ConfigName = "(設定名)"
+```

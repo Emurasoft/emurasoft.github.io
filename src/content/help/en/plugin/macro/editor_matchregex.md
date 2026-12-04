@@ -2,7 +2,9 @@
 
 Determines whether a string matches a specified regular expression. You can use this inline function or explicitly send the [EE\_MATCH\_REGEX](../message/ee_match_regex) message.
 
-Editor\_MatchRegex( HWND hwnd, MATCH\_REGEX\_INFO\_EX\* pMatchRegexInfo );
+```cpp
+Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO_EX* pMatchRegexInfo );
+```
 
 ## Parameters
 

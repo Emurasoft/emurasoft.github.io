@@ -2,13 +2,12 @@
 
 查询属性是否被启用。
 
-EP\_QUERY\_PROPERTIES
-
+```
+EP_QUERY_PROPERTIES
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 参数
 

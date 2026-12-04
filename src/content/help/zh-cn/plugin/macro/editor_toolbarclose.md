@@ -3,7 +3,9 @@
 关闭一个自定义工具栏。你能直接用该内联函数或明确地发送 [EE\_TOOLBAR\_CLOSE](../message/ee_toolbar_close)
 消息。
 
-Editor\_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+```cpp
+Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+```
 
 ## 参数
 

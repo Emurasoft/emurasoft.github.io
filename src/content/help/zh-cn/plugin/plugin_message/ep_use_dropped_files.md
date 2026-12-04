@@ -2,13 +2,12 @@
 
 查询插件是否想要用删除的文件。
 
-EP\_USE\_DROPPED\_FILES
-
+```
+EP_USE_DROPPED_FILES
 hwnd = hwndView;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 参数
 

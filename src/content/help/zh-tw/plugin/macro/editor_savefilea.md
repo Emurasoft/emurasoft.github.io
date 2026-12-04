@@ -3,7 +3,9 @@
 儲存文字到一個指定的檔案中。檔案名稱被指定為一個 ANSI 字串。您能直接用該內嵌函式或明確地發送
 [EE\_SAVE\_FILEA](../message/ee_save_filea) 消息。
 
-Editor\_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
+```cpp
+Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
+```
 
 ## 參數
 

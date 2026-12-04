@@ -4,7 +4,9 @@ Retrieves the current positions of the scroll bars. You can use this inline func
 [EE\_GET\_SCROLL\_POS](../message/ee_get_scroll_pos)
 message.
 
-Editor\_GetScrollPos( HWND hwnd, POINT\_PTR\* pptPos );
+```cpp
+Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
+```
 
 ## Parameters
 

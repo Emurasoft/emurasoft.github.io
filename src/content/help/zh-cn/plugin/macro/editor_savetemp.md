@@ -3,7 +3,9 @@
 保存临时文本。你能直接用该内联函数或明确地发送 [EE\_EDIT\_TEMP](../message/ee_edit_temp)
 消息。
 
-Editor\_SaveTemp( HWND hwnd, UINT nEditID );
+```cpp
+Editor_SaveTemp( HWND hwnd, UINT nEditID );
+```
 
 ## 参数
 

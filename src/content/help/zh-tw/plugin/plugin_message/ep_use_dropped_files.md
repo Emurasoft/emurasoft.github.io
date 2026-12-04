@@ -2,13 +2,12 @@
 
 查詢外掛程式是否想要用刪除的檔案。
 
-EP\_USE\_DROPPED\_FILES
-
+```
+EP_USE_DROPPED_FILES
 hwnd = hwndView;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 參數
 

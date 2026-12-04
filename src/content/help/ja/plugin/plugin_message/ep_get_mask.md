@@ -2,13 +2,12 @@
 
 ツールバーに表示されるプラグイン ボタンのマスク カラーを取得します。
 
-EP\_GET\_MASK
-
+```
+EP_GET_MASK
 hwnd = hwndParent;
-
 wParam = flags;
-
 lParam = 0;
+```
 
 ## パラメーター
 

@@ -2,7 +2,9 @@
 
 Enumerates available configurations. You can use this inline function or explicitly send the [EE\_ENUM\_CONFIG](../message/ee_enum_config) message.
 
-Editor\_EnumConfig( HWND hwnd, LPWSTR pBuf, size\_t cchBuf );
+```cpp
+Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+```
 
 ## Parameters
 

@@ -2,7 +2,9 @@
 
 變更選區的開始和結束位置。您能直接用該內嵌函式或明確地發送 [EE\_SET\_SEL\_VIEW](../message/ee_set_sel_view) 消息。
 
-Editor\_SetSelView( HWND hwnd, POINT\_PTR\* pptSelStart, POINT\_PTR\* pptSelEnd );
+```cpp
+Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd );
+```
 
 ## 參數
 

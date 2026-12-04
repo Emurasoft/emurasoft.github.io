@@ -2,7 +2,9 @@
 
 ANSI文字列で指定する設定を読み直します。このインライン関数を使うか、または [EE\_LOAD\_CONFIGA メッセージ](../message/ee_load_configa) を直接送ることができます。
 
-Editor\_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+```cpp
+Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+```
 
 ## パラメーター
 

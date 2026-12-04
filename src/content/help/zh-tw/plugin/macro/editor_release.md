@@ -2,7 +2,9 @@
 
 遞減外掛程式的引用號。您能直接用該內嵌函式或明確地發送 [EE\_RELEASE](../message/ee_release) 消息。
 
-Editor\_Release( HWND hwnd, HINSTANCE hInstance );
+```cpp
+Editor_Release( HWND hwnd, HINSTANCE hInstance );
+```
 
 ## 參數
 

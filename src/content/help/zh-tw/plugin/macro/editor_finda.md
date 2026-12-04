@@ -3,7 +3,9 @@
 搜尋一個 ANSI 字串。您能直接用該內嵌函式或明確地發送
 [EE\_FINDA](../message/ee_finda) 消息。
 
-Editor\_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+```cpp
+Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+```
 
 ## 參數
 

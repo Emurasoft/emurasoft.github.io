@@ -3,7 +3,9 @@
 現在の文書のCSV形式を変換します。このインライン関数を使うか、または [EE\_CONVERT\_CSV](../message/ee_convert_csv)
 メッセージを直接送ることができます。
 
-HRESULT Editor\_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCount = 0, const int\* pcxSepWidths = NULL );
+```cpp
+HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCount = 0, const int* pcxSepWidths = NULL );
+```
 
 ## パラメーター
 

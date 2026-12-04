@@ -3,7 +3,9 @@
 アウトプット バーにカレント ディレクトリを設定します。このインライン関数を使うか、または
 [EE\_OUTPUT\_DIRメッセージ](../message/ee_output_dir) を直接送ることができます。
 
-Editor\_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
+```cpp
+Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
+```
 
 ## パラメーター
 

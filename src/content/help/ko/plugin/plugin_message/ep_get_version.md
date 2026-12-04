@@ -2,13 +2,12 @@
 
 플러그 인 버전을 검색합니다.
 
-EP\_GET\_VERSION
-
+```
+EP_GET_VERSION
 hwnd = hwndParent;
-
 wParam = cb;
-
 lParam = szVersion;
+```
 
 ## 매개 변수
 

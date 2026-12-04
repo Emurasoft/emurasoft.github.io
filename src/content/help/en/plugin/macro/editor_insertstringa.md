@@ -3,7 +3,9 @@
 Inserts an ANSI string into the current cursor position. This may overwrite
 the existing string depending on the current Properties. You can use this inline function or explicitly send the [EE\_INSERT\_STRINGA](../message/ee_insert_stringa) message.
 
-Editor\_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## Parameters
 

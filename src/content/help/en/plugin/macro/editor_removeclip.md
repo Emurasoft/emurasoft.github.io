@@ -3,7 +3,9 @@
 Removes text at the specified position in the Clipboard history. You can use this inline function or explicitly send the [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 message.
 
-Editor\_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
+```cpp
+Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
+```
 
 ## Parameters
 

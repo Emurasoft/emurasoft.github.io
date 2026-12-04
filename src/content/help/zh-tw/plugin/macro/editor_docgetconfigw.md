@@ -2,7 +2,9 @@
 
 為指定的文檔檢索選取的組態名稱并把它作為一個 Unicode 字串。您能直接用該內嵌函式或明確地發送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 消息。
 
-Editor\_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
+```cpp
+Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
+```
 
 ## 參數
 

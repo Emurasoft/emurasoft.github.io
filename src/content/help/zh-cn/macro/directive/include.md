@@ -2,7 +2,9 @@
 
 指定要包括的文件。该指令必须在脚本的第一行，即主代码上面指定。
 
+```
 #include "_filename_"
+```
 
 ## 参数
 
@@ -14,7 +16,9 @@ _filename_
 
 包括文件 library.jsee
 
+```
 #include "library.jsee"
+```
 
 ## 版本
 

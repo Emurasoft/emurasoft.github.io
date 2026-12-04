@@ -2,7 +2,9 @@
 
 对 CSV 文档执行自动填充或快速填充操作。你能直接用该内联函数或明确地发送 [EE\_AUTOFILL](../message/ee_add_ref) 消息。
 
-Editor\_AutoFill( HWND hwnd, AUTOFILL\_INFO\* pInfo );
+```cpp
+Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
+```
 
 ## 参数
 

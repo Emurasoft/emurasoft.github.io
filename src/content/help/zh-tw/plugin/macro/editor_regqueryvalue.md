@@ -2,7 +2,9 @@
 
 根據 EmEditor 的設定，從注冊表或一個 INI 檔案中檢索數據的特定值。您能直接用該內嵌函式或明確地發送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 消息。
 
-Editor\_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE\* lpData, DWORD\* lpcbData, DWORD dwFlags );
+```cpp
+Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
+```
 
 ## 參數
 

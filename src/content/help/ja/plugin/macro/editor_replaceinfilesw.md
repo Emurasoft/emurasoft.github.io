@@ -3,7 +3,9 @@
 指定するパスの複数のファイルから Unicode 文字列を置換します。このインライン関数は使用されなくなります。新しいプラグインは、 [Editor\_ReplaceInFiles インライン関数](editor_replaceinfiles) を使用してください。このメッセージを直接送るか、または
 [EE\_REPLACE\_IN\_FILESW メッセージ](../message/ee_replace_in_filesw) を使うことができます。
 
-Editor\_ReplaceInFilesW( HWND hwnd, GREP\_INFOW pGrepInfo );
+```cpp
+Editor_ReplaceInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
+```
 
 ## パラメーター
 

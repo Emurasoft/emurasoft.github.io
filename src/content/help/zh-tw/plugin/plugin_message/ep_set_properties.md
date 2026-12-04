@@ -2,13 +2,12 @@
 
 請求外掛程式顯示屬性。
 
-EP\_SET\_PROPERTIES
-
+```
+EP_SET_PROPERTIES
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 參數
 

@@ -2,7 +2,9 @@
 
 关闭自定义分栏。你能直接用该内联函数或明确地发送 [EE\_CUSTOM\_BAR\_CLOSE](../message/ee_custom_bar_close) 消息。
 
-Editor\_CustomBarClose( HWND hwnd, UINT nCustomBarID );
+```cpp
+Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
+```
 
 ## 参数
 

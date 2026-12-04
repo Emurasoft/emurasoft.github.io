@@ -2,7 +2,9 @@
 
 指定目前的巨集的狀態（是否啟用巨集以及是否勾選）應該模擬由 ID 指定的命令。 巨集功能表以及巨集工具列根據這個指定的命令狀態更新巨集狀態。 此指示詞必須在腳本的第一行，即主程式碼上面指定。
 
+```
 #status = _id_
+```
 
 ## 參數
 
@@ -15,24 +17,17 @@ _id_
 該巨集模擬自動復制命令 (ID = 3979)。當啟用自動復制功能時，會選中巨集功能表和工具列上的按鈕。當關閉自動復制功能時，不會選中巨集功能表和工具列上的按鈕。
 
 ### \[JavaScript\]
-
-```
-```
-
+```javascript
 #status = 3979
+editor.ExecuteCommandByID(3979);   // 3979 = EEID_AUTO_COPY
+```
 
-editor.ExecuteCommandByID(3979);   // 3979 = EEID\_AUTO\_COPY
-
-## 
 
 ### \[VBScript\]
-
-```
-```
-
+```vbscript
 #status = 3979
-
-editor.ExecuteCommandByID 3979   ' 3979 = EEID\_AUTO\_COPY
+editor.ExecuteCommandByID 3979   ' 3979 = EEID_AUTO_COPY
+```
 
 ## 版本
 

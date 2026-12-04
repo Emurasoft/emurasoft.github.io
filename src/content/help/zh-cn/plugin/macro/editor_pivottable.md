@@ -2,7 +2,9 @@
 
 在 CSV 文档中创建数据透视表。你能直接用该内联函数或明确地发送 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 消息。
 
-HRESULT Editor\_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );
+```cpp
+HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );
+```
 
 ## 参数
 

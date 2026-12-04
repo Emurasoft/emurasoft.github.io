@@ -2,13 +2,12 @@
 
 检索有关插件的信息。
 
-EP\_GET\_INFO
-
+```
+EP_GET_INFO
 hwnd = hwndParent;
-
 wParam = flag;
-
 lParam = 0;
+```
 
 ## 参数
 

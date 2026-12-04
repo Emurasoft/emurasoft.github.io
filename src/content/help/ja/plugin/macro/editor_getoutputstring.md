@@ -2,7 +2,9 @@
 
 アウトプット バーにあるテキストを取得します。このインライン関数を使うか、または [EE\_GET\_OUTPUT\_STRING](../message/ee_get_output_string) メッセージを直接送ることができます。
 
-Editor\_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
+```cpp
+Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
+```
 
 ## パラメーター
 

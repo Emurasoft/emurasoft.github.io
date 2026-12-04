@@ -3,7 +3,9 @@
 Performs the AutoFill or Flash Fill action on the CSV document. You can use this inline function or explicitly send the [EE\_AUTOFILL](../message/ee_autofill)
 message.
 
-Editor\_AutoFill( HWND hwnd, AUTOFILL\_INFO\* pInfo );
+```cpp
+Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
+```
 
 ## Parameters
 

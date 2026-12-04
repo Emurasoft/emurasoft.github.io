@@ -2,7 +2,9 @@
 
 現在の文書の行数を取得します。このインライン関数を使うか、または [EE\_GET\_LINES](../message/ee_get_lines) メッセージを直接送ることができます。
 
-Editor\_GetLines( HWND hwnd, int nLogical );
+```cpp
+Editor_GetLines( HWND hwnd, int nLogical );
+```
 
 ## パラメーター
 

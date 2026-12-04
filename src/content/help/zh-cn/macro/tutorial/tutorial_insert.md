@@ -57,7 +57,9 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 
 行尾端以一个 \\r (CR) 和一个 \\n (LF) 的组合结尾。CR 和 LF 使用不同方式。例如，如果你写:
 
-document.selection.Text = "\\n";
+```javascript
+document.selection.Text = "\n";
+```
 
 插入的仅仅是回车符 (LF)，而不是 Windows 行尾端的惯例。当你在 EmEditor 中按回车键时，EmEditor 会插入该行所用的行尾端方式（仅 CR，仅 LF，或 CR+LF）。如果你想要在按回车键时与在 EmEditor 中有相同的行为，我们建议你用
 **[NewLine 方法](../selection/selection_newline)**

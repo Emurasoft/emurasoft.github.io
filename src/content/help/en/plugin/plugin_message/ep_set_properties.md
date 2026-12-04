@@ -2,13 +2,12 @@
 
 Requests the plug-in to display the properties.
 
-EP\_SET\_PROPERTIES
-
+```
+EP_SET_PROPERTIES
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## Parameters
 

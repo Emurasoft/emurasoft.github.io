@@ -2,7 +2,9 @@
 
 折り返し桁数を返します。このインライン関数を使うか、または [EE\_GET\_MARGIN](../message/ee_get_margin) メッセージを直接送ることができます。
 
-Editor\_Convert( HWND hwnd );
+```cpp
+Editor_Convert( HWND hwnd );
+```
 
 ## パラメーター
 

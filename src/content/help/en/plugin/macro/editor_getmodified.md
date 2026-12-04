@@ -2,7 +2,9 @@
 
 Retrieves the modified state of the text. You can use this inline function or explicitly send the [EE\_GET\_MODIFIED](../message/ee_get_modified) message.
 
-Editor\_GetModified( HWND hwnd );
+```cpp
+Editor_GetModified( HWND hwnd );
+```
 
 ## Parameters
 

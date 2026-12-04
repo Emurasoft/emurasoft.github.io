@@ -2,7 +2,9 @@
 
 シリアル位置を論理座標に変換します。このインライン関数を使うか、または [EE\_SERIAL\_TO\_LOGICAL メッセージ](../message/ee_serial_to_logical) を直接送ることができます。
 
-Editor\_SerialToLogical( HWND hwnd, UINT nSerial, POINT\_PTR\* pptLogical );
+```cpp
+Editor_SerialToLogical( HWND hwnd, UINT nSerial, POINT_PTR* pptLogical );
+```
 
 ## パラメーター
 

@@ -3,7 +3,9 @@
 アウトプット バーに文字列を追加します。このインライン関数を使うか、または
 [EE\_OUTPUT\_STRINGメッセージ](../message/ee_output_string) を直接送ることができます。
 
-Editor\_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
+```cpp
+Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
+```
 
 ## パラメーター
 

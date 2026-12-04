@@ -26,8 +26,8 @@ the arrow) >
 
 ```
 From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 (from 5120
-```
 through 5120 + 255)
+```
 
 ## Macros
 
@@ -40,7 +40,9 @@ through 255
 
 ## or
 
+```javascript
 document.ConfigName = "(configuration name)";
+```
 
 ## \[VBScript\]
 
@@ -51,4 +53,6 @@ through 255
 
 ## or
 
+```vbscript
 document.ConfigName = "(configuration name)"
+```

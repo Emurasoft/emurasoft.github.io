@@ -3,8 +3,10 @@
 在游標處插入指定檔案內容。檔案名用一個 Unicode 字串指定。您能直接用該內嵌函式或明確地發送
 [EE\_INSERT\_FILEW 消息](../message/ee_insert_filew)。
 
-Editor\_InsertFileW( HWND hwnd, LOAD\_FILE\_INFO\* pLoadFileInfo, LPCWSTR
+```cpp
+Editor_InsertFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR
 szFileName );
+```
 
 ## 參數
 

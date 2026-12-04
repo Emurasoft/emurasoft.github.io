@@ -2,7 +2,9 @@
 
 检索活动字符串。你能用这个内联函数或明确地发送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息。
 
-Editor\_GetActiveString( HWND hwnd, ACTIVE\_STRING\_INFO\* pInfo );
+```cpp
+Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
+```
 
 ## 参数
 

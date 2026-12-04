@@ -2,7 +2,9 @@
 
 Inserts numbering at the cursor position or vertical selection. You can use this inline function or explicitly send the [EE\_NUMBERING](../message/ee_numbering) message.
 
-HRESULT Editor\_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMaxLines, UINT nFlags );
+```cpp
+HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMaxLines, UINT nFlags );
+```
 
 ## Parameters
 

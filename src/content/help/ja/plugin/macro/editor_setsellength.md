@@ -2,7 +2,9 @@
 
 選択テキストの長さを設定します。このインライン関数を使うか、または [EE\_SET\_SEL\_LENGTH メッセージ](../message/ee_set_sel_length) を直接送ることができます。
 
-Editor\_SetSelLength( HWND hwnd, UINT nLen );
+```cpp
+Editor_SetSelLength( HWND hwnd, UINT nLen );
+```
 
 ## パラメーター
 

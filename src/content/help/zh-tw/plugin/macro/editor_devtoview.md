@@ -3,7 +3,9 @@
 轉換指定位置的設備 (客戶端) 坐標來顯示坐標。您能直接用該內嵌函式或明確地發送
 [EE\_DEV\_TO\_VIEW](../message/ee_dev_to_view) 消息。
 
-Editor\_DevToView( HWND hwnd, POINT\_PTR\* pptDev, POINT\_PTR\* pptView );
+```cpp
+Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
+```
 
 ## 參數
 

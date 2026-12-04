@@ -2,7 +2,9 @@
 
 指定した行番号のシリアル位置を返します。このインライン関数を使うか、または [EE\_LINE\_INDEX メッセージ](../message/ee_line_index) を直接送ることができます。
 
-Editor\_LineIndex( HWND hwnd, BOOL bLogical, UINT\_PTR yLine );
+```cpp
+Editor_LineIndex( HWND hwnd, BOOL bLogical, UINT_PTR yLine );
+```
 
 ## パラメーター
 

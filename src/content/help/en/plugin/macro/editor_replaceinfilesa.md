@@ -2,7 +2,9 @@
 
 Replaces an ANSI string in multiple files in the specified location. You can use this inline function or explicitly send the [EE\_REPLACE\_IN\_FILESA message](../message/ee_replace_in_filesa).
 
-Editor\_ReplaceInFilesA( HWND hwnd, GREP\_INFOA pGrepInfo );
+```cpp
+Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+```
 
 ## Parameters
 

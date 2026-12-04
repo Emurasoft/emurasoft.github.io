@@ -2,7 +2,9 @@
 
 指定游標位置。您能直接用該內嵌函式或明確地發送 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 消息。
 
-Editor\_SetCaretPos( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## 參數
 

@@ -2,7 +2,9 @@
 
 检索指定逻辑行的大纲级别。你能直接用该内联函数或明确地发送 [EE\_GET\_OUTLINE\_LEVEL](../message/ee_get_outline_level) 消息。
 
-Editor\_GetOutlineLevel( HWND hwnd, INT\_PTR nLogicalLine );
+```cpp
+Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
+```
 
 ## 参数
 

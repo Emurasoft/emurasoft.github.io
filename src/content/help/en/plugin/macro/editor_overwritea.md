@@ -5,7 +5,9 @@ existing string. You can use this inline function or explicitly send the
 [EE\_INSERT\_STRINGA](../message/ee_insert_stringa)
 message.
 
-Editor\_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## Parameters
 

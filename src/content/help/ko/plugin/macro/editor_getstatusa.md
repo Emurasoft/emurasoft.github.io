@@ -2,7 +2,9 @@
 
 상태 표시줄에 표시된 ANSI 텍스트를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_STATUSA](../message/ee_get_statusa) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_GetStatusA( HWND hwnd, LPSTR szStatus, UINT nBufSize );
+```cpp
+Editor_GetStatusA( HWND hwnd, LPSTR szStatus, UINT nBufSize );
+```
 
 ## 매개 변수
 

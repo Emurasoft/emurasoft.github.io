@@ -2,13 +2,12 @@
 
 プラグインがドロップされたファイルを使用したいかどうかを取得します。
 
-EP\_USE\_DROPPED\_FILES
-
+```
+EP_USE_DROPPED_FILES
 hwnd = hwndView;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## パラメーター
 

@@ -2,7 +2,9 @@
 
 根據 EmEditor 的設定，設一個值到注冊表或一個 INI 檔案中。您能直接用該內嵌函式或明確地發送 [EE\_REG\_SET\_VALUE](../message/ee_reg_set_value) 消息。
 
-Editor\_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE\* lpData, DWORD cbData, DWORD dwFlags );
+```cpp
+Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE* lpData, DWORD cbData, DWORD dwFlags );
+```
 
 ## 參數
 

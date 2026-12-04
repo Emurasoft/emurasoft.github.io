@@ -2,7 +2,9 @@
 
 把一個 ANSI 字串插入到目前的游標位置處。取決于目前的屬性，這可能會覆寫已存在的字串。您能直接用該內嵌函式或明確地發送 [EE\_INSERT\_STRINGA](../message/ee_insert_stringa) 消息。
 
-Editor\_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## 參數
 

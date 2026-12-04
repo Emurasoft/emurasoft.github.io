@@ -2,7 +2,9 @@
 
 지정된 위치의 다중 파일에 ANSI 문자열을 교체합니다. 이 인라인 함수를 사용하거나 [EE\_REPLACE\_IN\_FILESA](../message/ee_replace_in_filesa) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_ReplaceInFilesA( HWND hwnd, GREP\_INFOA pGrepInfo );
+```cpp
+Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+```
 
 ## 매개 변수
 

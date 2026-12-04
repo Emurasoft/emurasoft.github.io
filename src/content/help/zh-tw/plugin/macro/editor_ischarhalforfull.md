@@ -3,11 +3,11 @@
 決定以（1）UTF-16字元值或（2）縮放器值表示的指定字元是半形還是全形字元。（3）它也可以計算指定字串的總寬度。你能直接用該內嵌函式或明確地發送
 [EE\_IS\_CHAR\_HALF\_OR\_FULL](../message/ee_is_char_half_or_full) 消息。
 
-(1) Editor\_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
-
-(2) Editor\_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
-
-(3) Editor\_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT\_PTR cchStr )
+```cpp
+(1) Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
+(2) Editor_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
+(3) Editor_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT_PTR cchStr )
+```
 
 ## 參數
 

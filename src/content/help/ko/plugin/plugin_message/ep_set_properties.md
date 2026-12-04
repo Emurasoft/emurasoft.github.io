@@ -2,13 +2,12 @@
 
 속성을 나타내기위해 플러그 인을 요청합니다.
 
-EP\_SET\_PROPERTIES
-
+```
+EP_SET_PROPERTIES
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 매개 변수
 

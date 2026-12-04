@@ -4,7 +4,9 @@
 파일의 변경을 저장할 지 여부를 묻는 확인 메시지 박스가 나타납니다. 이 인라인 함수를 사용하거나
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_FindInFilesW( HWND hwnd, GREP\_INFOW pGrepInfo );
+```cpp
+Editor_FindInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
+```
 
 ## 매개 변수
 

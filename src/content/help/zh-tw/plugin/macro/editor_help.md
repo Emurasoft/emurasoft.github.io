@@ -3,7 +3,9 @@
 顯示說明中的指定頁面。您能直接用該內嵌函式或明確地發送 [EE\_HELP](../message/ee_help)
 消息。
 
-Editor\_Help( HWND hwnd, LPCTSTR szPageURL );
+```cpp
+Editor_Help( HWND hwnd, LPCTSTR szPageURL );
+```
 
 ## 參數
 

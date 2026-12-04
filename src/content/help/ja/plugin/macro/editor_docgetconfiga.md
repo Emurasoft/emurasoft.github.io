@@ -3,7 +3,9 @@
 指定する文書に選択されている設定の名前をANSI文字列で取得します。このインライン関数を使うか、または
 [EE\_GET\_CONFIGA](../message/ee_get_configa) メッセージを直接送ることができます。
 
-Editor\_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
+```cpp
+Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
+```
 
 ## パラメーター
 

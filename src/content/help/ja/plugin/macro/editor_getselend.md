@@ -2,7 +2,9 @@
 
 選択テキストの終了位置を取得します。このインライン関数を使うか、または [EE\_GET\_SEL\_END](../message/ee_get_sel_end) メッセージを直接送ることができます。
 
-Editor\_GetSelEnd( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_GetSelEnd( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## パラメーター
 

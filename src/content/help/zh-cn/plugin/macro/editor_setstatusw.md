@@ -2,7 +2,9 @@
 
 在状态栏上显示一条 Unicode 消息。你能直接用该内联函数或明确地发送 [EE\_SET\_STATUSW](../message/ee_set_statusw) 消息。
 
-Editor\_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
+```cpp
+Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
+```
 
 ## 参数
 

@@ -2,7 +2,9 @@
 
 把指定文檔變更為一個用 Unicode 字串指定的組態。您能直接用該內嵌函式或明確地發送 [EE\_SET\_CONFIGW](../message/ee_set_configw) 消息。
 
-Editor\_SetConfigW( HWND hwnd, int iDoc, LPCWSTR szConfigName );
+```cpp
+Editor_SetConfigW( HWND hwnd, int iDoc, LPCWSTR szConfigName );
+```
 
 ## 參數
 

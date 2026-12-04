@@ -2,7 +2,9 @@
 
 출력 표시줄에 문자열을 추가합니다. 이 인라인 함수를 사용하거나 [EE\_OUTPUT\_STRING](../message/ee_output_string) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
+```cpp
+Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
+```
 
 ## 매개 변수
 

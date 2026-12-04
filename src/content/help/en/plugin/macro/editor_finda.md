@@ -3,7 +3,9 @@
 Searches an ANSI string. This inline function is obsolete. Newer plug-ins should use the Editor\_FindReplace inline function instead. You can use this inline function or explicitly send the
 [EE\_FINDA](../message/ee_finda) message.
 
-Editor\_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+```cpp
+Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+```
 
 ## Parameters
 

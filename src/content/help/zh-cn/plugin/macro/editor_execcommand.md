@@ -3,7 +3,9 @@
 执行一个指定的命令。你能直接用该内联函数或明确地发送 [EE\_EXEC\_COMMAND](../message/ee_exec_command)
 消息。
 
-Editor\_ExecCommand( HWND hwnd, UINT nCmdID );
+```cpp
+Editor_ExecCommand( HWND hwnd, UINT nCmdID );
+```
 
 ## 参数
 

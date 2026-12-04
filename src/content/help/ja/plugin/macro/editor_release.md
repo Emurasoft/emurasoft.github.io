@@ -2,7 +2,9 @@
 
 プラグインの参照数を1つ減少させます。このインライン関数を使うか、または [EE\_RELEASE メッセージ](../message/ee_release) を直接送ることができます。
 
-Editor\_Release( HWND hwnd, HINSTANCE hInstance );
+```cpp
+Editor_Release( HWND hwnd, HINSTANCE hInstance );
+```
 
 ## パラメーター
 

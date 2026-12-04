@@ -2,7 +2,9 @@
 
 文書を並べ替えます。このインライン関数を使うか、または [EE\_SORT](../message/ee_sort) メッセージを直接送ることができます。
 
-Editor\_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN\_INFO\* anColumns, BOOL\* pbModified );
+```cpp
+Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN_INFO* anColumns, BOOL* pbModified );
+```
 
 ## パラメーター
 

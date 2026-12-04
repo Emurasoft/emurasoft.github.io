@@ -3,7 +3,9 @@
 獲得外掛程式命令 ID。您能直接用該內嵌函式或明確地發送 [EE\_GET\_CMD\_ID](../message/ee_get_cmd_id)
 消息。
 
-Editor\_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+```cpp
+Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+```
 
 ## 參數
 

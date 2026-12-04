@@ -2,13 +2,12 @@
 
 Uninstalls the plug-in.
 
-EP\_SET\_UNINSTALL
-
+```
+EP_SET_UNINSTALL
 hwnd = hwndParent;
-
 wParam = (WPARAM) (LPTSTR) pszUninstallCommand;
-
 lParam = (LPARAM) (LPTSTR) pszUninstallParam;
+```
 
 ## Parameters
 

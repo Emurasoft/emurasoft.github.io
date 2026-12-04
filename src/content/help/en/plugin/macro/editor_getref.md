@@ -2,7 +2,9 @@
 
 Retrieves the reference number of a specified plug-in. You can send this inline function or explicitly send the [EE\_GET\_REF](../message/ee_get_ref) message.
 
-Editor\_GetRef( HWND hwnd, ATOM atom );
+```cpp
+Editor_GetRef( HWND hwnd, ATOM atom );
+```
 
 ## Parameters
 

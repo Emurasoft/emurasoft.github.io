@@ -3,7 +3,9 @@
 문자를 변환합니다. 이 인라인 함수를 사용하거나
 [EE\_CONVERT](../message/ee_convert) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_Convert( HWND hwnd, UINT nFlags );
+```cpp
+Editor_Convert( HWND hwnd, UINT nFlags );
+```
 
 ## 매개 변수
 

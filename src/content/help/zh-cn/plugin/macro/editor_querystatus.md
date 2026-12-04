@@ -2,7 +2,9 @@
 
 查询命令的状态，无论命令是否被启用，也不管命令是否处于被选中的状态。你能直接用该内联函数或明确地发送 [EE\_QUERY\_STATUS](../message/ee_query_status) 消息。
 
-Editor\_QueryStatus( HWND hwnd, UINT nCmdID, BOOL\* pbChecked );
+```cpp
+Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
+```
 
 ## 参数
 

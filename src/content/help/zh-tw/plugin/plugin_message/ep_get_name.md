@@ -2,13 +2,12 @@
 
 檢索外掛程式名稱。
 
-EP\_GET\_NAME
-
+```
+EP_GET_NAME
 hwnd = hwndParent;
-
 wParam = cb;
-
 lParam = szName;
+```
 
 ## 參數
 

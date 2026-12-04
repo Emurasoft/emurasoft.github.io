@@ -3,7 +3,9 @@
 指定するヘルプのページを表示します。このインライン関数を使うか、または
 [EE\_\_HELP メッセージ](../message/ee_help) を直接送ることができます。
 
-Editor\_Help( HWND hwnd, LPCTSTR szPageURL );
+```cpp
+Editor_Help( HWND hwnd, LPCTSTR szPageURL );
+```
 
 ## パラメーター
 

@@ -3,7 +3,9 @@
 设置选区状态的类型。你能直接用该内联函数或明确地发送
 the [EE\_SET\_SEL\_TYPE message](../message/ee_set_sel_type).
 
-Editor\_SetSelType( hwnd, nSelType );
+```cpp
+Editor_SetSelType( hwnd, nSelType );
+```
 
 ## 参数
 

@@ -2,7 +2,9 @@
 
 检索一个指定插件的引用号。你能直接用该内联函数或明确地发送 [EE\_GET\_REF](../message/ee_get_ref) 消息。
 
-Editor\_GetRef( HWND hwnd, ATOM atom );
+```cpp
+Editor_GetRef( HWND hwnd, ATOM atom );
+```
 
 ## 参数
 

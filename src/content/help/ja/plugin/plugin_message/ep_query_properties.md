@@ -2,13 +2,12 @@
 
 プロパティが利用可能かどうかを調べます。
 
-EP\_QUERY\_PROPERTIES
-
+```
+EP_QUERY_PROPERTIES
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## パラメーター
 

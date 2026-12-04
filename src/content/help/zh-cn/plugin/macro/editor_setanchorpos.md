@@ -2,7 +2,9 @@
 
 设置选区的原点。你能直接用该内联函数或明确地发送 [EE\_SET\_ANCHOR\_POS](../message/ee_set_anchor_pos) 消息。
 
-Editor\_SetAnchorPos( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## 参数
 

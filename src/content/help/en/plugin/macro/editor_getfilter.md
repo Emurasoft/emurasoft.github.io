@@ -3,7 +3,9 @@
 Retrieves the filter strings and settings for the current document. You can use this inline function or explicitly send
 the [EE\_GET\_FILTER](../message/ee_filter) message.
 
-Editor\_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int\* piColumn, UINT64\* pnFlags, INT\_PTR\* pxBegin, INT\_PTR\* pxEnd )
+```cpp
+Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, UINT64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd )
+```
 
 ## Parameters
 

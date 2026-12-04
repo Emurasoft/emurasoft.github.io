@@ -2,7 +2,9 @@
 
 複数選択が利用可能な場合、指定する選択の情報を設定します。このインライン関数を使うか、または [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) メッセージを直接送ることができます。
 
-Editor\_SetMultiSel( HWND hwnd, UINT\_PTR iSel, const SEL\_INFO\* pSelInfo );
+```cpp
+Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo );
+```
 
 ## パラメーター
 

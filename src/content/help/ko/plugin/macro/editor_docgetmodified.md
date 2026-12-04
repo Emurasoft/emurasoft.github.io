@@ -2,7 +2,9 @@
 
 지정된 문서의 텍스트 수정 상태를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_MODIFIED](../message/ee_get_modified) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_DocGetModified( HWND hwnd, int iDoc );
+```cpp
+Editor_DocGetModified( HWND hwnd, int iDoc );
+```
 
 ## 매개 변수
 

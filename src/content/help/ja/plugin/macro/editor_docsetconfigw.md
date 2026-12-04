@@ -3,7 +3,9 @@
 指定する文書に選択されている設定の名前をUnicode文字列で設定します。このインライン関数を使うか、または
 [EE\_SET\_CONFIGW メッセージ](../message/ee_set_configw) を直接送ることができます。
 
-Editor\_SetConfigW( HWND hwnd, int iDoc, LPCWSTR szConfigName );
+```cpp
+Editor_SetConfigW( HWND hwnd, int iDoc, LPCWSTR szConfigName );
+```
 
 ## パラメーター
 

@@ -2,13 +2,12 @@
 
 도구 모음에 표시되는 플러그 인의 다양한 크기와 색 농도를 위해 비트맵 resource IDs를 검색합니다.
 
-EP\_GET\_BITMAP
-
+```
+EP_GET_BITMAP
 hwnd = hwndParent;
-
 wParam = flags;
-
 lParam = 0;
+```
 
 ## 매개 변수
 

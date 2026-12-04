@@ -2,7 +2,9 @@
 
 指定するプラグインの参照数を返します。このインライン関数を使うか、または [EE\_GET\_REF](../message/ee_get_ref) メッセージを直接送ることができます。通常、EmEditorのプラグイン設定ダイアログ ボックスで使用されます。
 
-Editor\_GetRef( HWND hwnd, ATOM atom );
+```cpp
+Editor_GetRef( HWND hwnd, ATOM atom );
+```
 
 ## パラメーター
 

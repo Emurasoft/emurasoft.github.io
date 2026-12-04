@@ -3,8 +3,10 @@
 文書を指定するファイルから読みこんで表示します。ファイル名は、Unicode文字列で指定します。このインライン関数を使うか、または
 [EE\_LOAD\_FILEW メッセージ](../message/ee_load_filew) を直接送ることができます。
 
-Editor\_LoadFileW( HWND hwnd, LOAD\_FILE\_INFO\_EX\* pLoadFileInfoEx, LPCWSTR szFileName
+```cpp
+Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfoEx, LPCWSTR szFileName
 );
+```
 
 ## パラメーター
 

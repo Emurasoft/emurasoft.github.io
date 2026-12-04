@@ -2,9 +2,10 @@
 
 指定する文書の全体の行数を取得します。このインライン関数を使うか、または [EE\_GET\_LINES](../message/ee_get_lines) メッセージを直接送ることができます。
 
-Editor\_DocGetLines( HWND hwnd, int iDoc, int nLogical );
-
-Editor\_GetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
+```cpp
+Editor_DocGetLines( HWND hwnd, int iDoc, int nLogical );
+Editor_GetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
+```
 
 ## パラメーター
 

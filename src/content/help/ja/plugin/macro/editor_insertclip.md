@@ -2,7 +2,9 @@
 
 クリップボード履歴にある特定の位置にテキストを入力します。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
 
-Editor\_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
+```cpp
+Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
+```
 
 ## パラメーター
 

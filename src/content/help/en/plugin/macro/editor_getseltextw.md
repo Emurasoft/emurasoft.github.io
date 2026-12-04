@@ -2,7 +2,9 @@
 
 Retrieves the selected Unicode text. You can use this inline function or explicitly send the [EE\_GET\_SEL\_TEXTW](../message/ee_get_sel_textw) message.
 
-Editor\_GetSelTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+```cpp
+Editor_GetSelTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+```
 
 ## Parameters
 

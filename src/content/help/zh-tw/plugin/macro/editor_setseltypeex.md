@@ -3,7 +3,9 @@
 設置選區狀態的類型。您能直接用該內嵌函式或明確地發送
 the [EE\_SET\_SEL\_TYPE message](../message/ee_set_sel_type).
 
-Editor\_SetSelTypeEx( hwnd, bNeedAlways, nSelType );
+```cpp
+Editor_SetSelTypeEx( hwnd, bNeedAlways, nSelType );
+```
 
 ## 參數
 

@@ -4,7 +4,9 @@
 [EE\_VIEW\_TO\_LOGICAL](../message/ee_view_to_logical)
 消息。
 
-Editor\_ViewToLogical( HWND hwnd, POINT\_PTR\* pptView, POINT\_PTR\* pptLogical );
+```cpp
+Editor_ViewToLogical( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptLogical );
+```
 
 ## 参数
 

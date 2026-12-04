@@ -2,7 +2,9 @@
 
 比较两个文件。你能直接用该内联函数或明确地发送 [EE\_COMPARE](../message/ee_compare) 消息。
 
-Editor\_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
+```cpp
+Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
+```
 
 ## 参数
 

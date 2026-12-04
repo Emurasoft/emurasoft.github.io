@@ -3,7 +3,9 @@
 現在の CSV 文書の指定された列を分割します。このインライン関数を使うか、または
 [EE\_SPLIT\_COLUMN](../message/ee_split_column) メッセージを直接送ることができます。
 
-Editor\_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert );
+```cpp
+Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert );
+```
 
 ## パラメーター
 

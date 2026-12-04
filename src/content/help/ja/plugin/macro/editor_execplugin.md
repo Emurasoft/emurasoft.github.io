@@ -2,7 +2,9 @@
 
 指定するプラグインを実行します。このインライン関数を使うか、または [EE\_EXEC\_PLUGIN](../message/ee_exec_plugin) メッセージを直接送ることができます。
 
-HRESULT Editor\_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wParam, LPARAM lParam, LONG\_PTR\* pnResult );
+```cpp
+HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wParam, LPARAM lParam, LONG_PTR* pnResult );
+```
 
 ## パラメーター
 

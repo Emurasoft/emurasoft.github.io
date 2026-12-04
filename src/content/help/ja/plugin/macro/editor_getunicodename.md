@@ -3,7 +3,9 @@
 指定された文字または文字列のUnicode名を取得します。このインライン関数を使うか、または
 [EE\_GET\_UNICODE\_NAME](../message/ee_get_unicode_name) メッセージを直接送ることができます。
 
-int Editor\_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, int cchSrc );
+```cpp
+int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, int cchSrc );
+```
 
 ## パラメーター
 

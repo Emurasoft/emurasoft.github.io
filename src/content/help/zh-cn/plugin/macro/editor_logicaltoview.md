@@ -2,7 +2,9 @@
 
 把逻辑坐标转换为显示坐标。你能直接用该内联函数或明确地发送 [EE\_LOGICAL\_TO\_VIEW](../message/ee_logical_to_view) 消息。
 
-Editor\_LogicalToView( HWND hwnd, POINT\_PTR\* pptLogical, POINT\_PTR\* pptView );
+```cpp
+Editor_LogicalToView( HWND hwnd, POINT_PTR* pptLogical, POINT_PTR* pptView );
+```
 
 ## 参数
 

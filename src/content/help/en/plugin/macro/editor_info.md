@@ -4,7 +4,9 @@ Retrieves or sets the value of one of the information parameters used by
 EmEditor. You can use this inline function or explicitly send the
 [EE\_INFO](../message/ee_info) message.
 
-Editor\_Info( HWND hwnd, int nCmd, LPARAM lParam );
+```cpp
+Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
+```
 
 ## Parameters
 

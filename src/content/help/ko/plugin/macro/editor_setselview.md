@@ -2,7 +2,9 @@
 
 선택 영역의 시작 위치와 끝 위치를 변경합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_SEL\_VIEW](../message/ee_set_sel_view) 메시지를 명시적으로 보낼 수 있습니다.
 
-Editor\_SetSelView( HWND hwnd, POINT\_PTR\* pptSelStart, POINT\_PTR\* pptSelEnd );
+```cpp
+Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd );
+```
 
 ## 매개 변수
 

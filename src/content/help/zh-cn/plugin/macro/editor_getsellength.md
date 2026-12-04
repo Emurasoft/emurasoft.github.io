@@ -2,7 +2,9 @@
 
 检索所选文本的长度。你可以使用此内联函数，或显式发送 [EE_GET_SEL_LENGTH](../message/ee_get_sel_length) 消息。
 
+```cpp
 nLen = Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
+```
 
 ## 参数
 

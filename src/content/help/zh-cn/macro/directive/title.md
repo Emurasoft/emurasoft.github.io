@@ -4,7 +4,9 @@
 
 注意：要在“基本”工具栏上的按钮中显示标题，必须在“自定义”对话框的“[工具栏选项](../../dlg/customize/toolbar_options/index.md)”页面中选取“在基本工具栏上显示宏标题”复选框。
 
+```
 #title = "_title_"
+```
 
 ## 参数
 
@@ -16,7 +18,9 @@ _title_
 
 显示 "Calculation" 在工具栏按钮上。
 
+```
 #title = "calculation"
+```
 
 ## 版本
 

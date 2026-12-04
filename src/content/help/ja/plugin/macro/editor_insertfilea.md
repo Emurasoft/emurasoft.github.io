@@ -3,8 +3,10 @@
 指定するファイルの中身をカーソル位置に挿入します。ファイル名は、ANSI文字列で指定します。このインライン関数を使うか、または
 [EE\_INSERT\_FILEA メッセージ](../message/ee_insert_filea) を直接送ることができます。
 
-Editor\_InsertFileA( HWND hwnd, LOAD\_FILE\_INFO\_EX\* pLoadFileInfoEx, LPCSTR
+```cpp
+Editor_InsertFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfoEx, LPCSTR
 szFileName );
+```
 
 ## パラメーター
 

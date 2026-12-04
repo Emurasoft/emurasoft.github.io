@@ -3,7 +3,9 @@
 Sets the outline levels for the specified multiple lines. You can use this inline function or explicitly send the
 [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) message.
 
-Editor\_SetOutlineArray( HWND hwnd, INT\_PTR nStartLine, INT\_PTR nCount, BYTE\* pLevelData );
+```cpp
+Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLevelData );
+```
 
 ## Parameters
 

@@ -3,13 +3,12 @@
 Retrieves bitmap resource IDs for various sizes and color depths for the
 plug-in displayed on a toolbar.
 
-EP\_GET\_BITMAP
-
+```
+EP_GET_BITMAP
 hwnd = hwndParent;
-
 wParam = flags;
-
 lParam = 0;
+```
 
 ## Parameters
 

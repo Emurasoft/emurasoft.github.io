@@ -3,7 +3,9 @@
 現在アクティブな選択されている設定の名前をUnicode文字列で取得します。このインライン関数を使うか、または
 [EE\_GET\_CONFIGW](../message/ee_get_configw) メッセージを直接送ることができます。
 
-Editor\_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
+```cpp
+Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
+```
 
 ## パラメーター
 

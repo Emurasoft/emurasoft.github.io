@@ -3,7 +3,9 @@
 Searches an Unicode string. This inline function is obsolete. Newer plug-ins should use the Editor\_FindReplace inline function instead. You can use this inline function or explicitly send
 the [EE\_FINDW](../message/ee_findw) message.
 
-Editor\_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind )
+```cpp
+Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind )
+```
 
 ## Parameters
 

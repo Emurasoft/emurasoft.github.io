@@ -2,7 +2,9 @@
 
 檢索所選取文字的長度。您可以使用此內嵌函式，或明確傳送 [EE_GET_SEL_LENGTH](../message/ee_get_sel_length) 訊息。
 
+```cpp
 nLen = Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
+```
 
 ## 參數
 

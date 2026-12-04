@@ -4,7 +4,9 @@
 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw)
 消息。
 
-Editor\_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```cpp
+Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+```
 
 ## 參數
 

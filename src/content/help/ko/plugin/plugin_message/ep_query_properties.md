@@ -2,13 +2,12 @@
 
 속성이 활성화 되어 있는지 여부를 검색합니다.
 
-EP\_QUERY\_PROPERTIES
-
+```
+EP_QUERY_PROPERTIES
 hwnd = hwndParent;
-
 wParam = 0;
-
 lParam = 0;
+```
 
 ## 매개 변수
 

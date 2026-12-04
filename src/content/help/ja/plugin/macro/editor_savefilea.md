@@ -3,7 +3,9 @@
 現在アクティブな文書を指定するファイルに保存します。ファイル名は、ANSI文字列で指定します。このインライン関数を使うか、または
 [EE\_SAVE\_FILEA メッセージ](../message/ee_save_filea) を直接送ることができます。
 
-Editor\_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
+```cpp
+Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
+```
 
 ## パラメーター
 

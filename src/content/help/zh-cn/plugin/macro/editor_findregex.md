@@ -2,7 +2,9 @@
 
 用正则表达式搜索一个字符串。你能直接用该内联函数或明确地发送 [EE\_FIND\_REGEX](../message/ee_find_regex) 消息。
 
-Editor\_FindRegex( HWND hwnd, FIND\_REGEX\_INFO\* pFindRegexInfo );
+```cpp
+Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
+```
 
 ## 参数
 

@@ -4,7 +4,9 @@
 [EE\_SET\_SEL\_LENGTH](../message/ee_set_sel_length)
 消息。
 
-Editor\_SetSelLength( HWND hwnd, UINT nLen );
+```cpp
+Editor_SetSelLength( HWND hwnd, UINT nLen );
+```
 
 ## 参数
 

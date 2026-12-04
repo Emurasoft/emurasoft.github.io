@@ -3,7 +3,9 @@
 実行中の EmEditor または現在アクティブなドキュメントに関する情報を取得または設定を行います。このインライン関数を使うか、または
 [EE\_INFO メッセージ](../message/ee_info) を直接送ることができます。
 
-Editor\_Info( HWND hwnd, int nCmd, LPARAM lParam );
+```cpp
+Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
+```
 
 ## パラメーター
 

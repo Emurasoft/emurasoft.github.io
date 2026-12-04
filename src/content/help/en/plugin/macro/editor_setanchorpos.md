@@ -2,7 +2,9 @@
 
 Sets the origin point of the selection. You can use this inline function or explicitly send the [EE\_SET\_ANCHOR\_POS](../message/ee_set_anchor_pos) message.
 
-Editor\_SetAnchorPos( HWND hwnd, int nLogical, POINT\_PTR\* pptPos );
+```cpp
+Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+```
 
 ## Parameters
 
