@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_VIEW (9051)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9051);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9051
 ```

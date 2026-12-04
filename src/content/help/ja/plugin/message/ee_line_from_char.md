@@ -3,7 +3,7 @@
 指定したシリアル位置の行番号を返します。このメッセージを直接送るか、または
 [Editor\_LineFromChar インライン関数](../macro/editor_linefromchar) を使うことができます。
 
-```
+```cpp
 EE_LINE_FROM_CHAR
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (UINT_PTR) nSerialIndex;

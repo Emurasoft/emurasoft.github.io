@@ -6,13 +6,13 @@ Repeats the previous search for the same string.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.FindRepeat( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.FindRepeat nFlags
 ```
 

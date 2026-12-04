@@ -25,12 +25,12 @@ EEID_SHIFT_NEXT_NODE (4417)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4417);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4417
 ```

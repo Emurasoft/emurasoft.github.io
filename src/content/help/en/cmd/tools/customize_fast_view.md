@@ -29,12 +29,12 @@ EEID_CUSTOMIZE_FAST_VIEW (9082)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9082);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9082
 ```

@@ -3,7 +3,7 @@
 Used by
 [EE\_NUMBERING message](../message/ee_numbering).
 
-```
+```cpp
 typedef struct _NUMBERING_INFO {
 	UINT cbSize;
 	UINT nFlags;

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.WriteProfileString( nKey, strConfig, strEntry, strData );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.WriteProfileString nKey, strConfig, strEntry, strData
 ```
 

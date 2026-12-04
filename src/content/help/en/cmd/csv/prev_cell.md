@@ -25,12 +25,12 @@ EEID_PREV_CELL (4491)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4491);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4491
 ```

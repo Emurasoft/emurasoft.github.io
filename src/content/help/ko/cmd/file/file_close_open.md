@@ -32,12 +32,12 @@ EEID_FILE_CLOSE_OPEN (4098)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4098);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4098
 ```

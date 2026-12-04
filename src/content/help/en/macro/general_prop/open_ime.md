@@ -7,14 +7,14 @@ Corresponds to the **Run Input Method Editor** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.OpenIME;
 object.OpenIME = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.OpenIME
 object.OpenIME = b
 ```

@@ -25,12 +25,12 @@ EEID_FINDBAR_OPEN_DOC  (4572)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4572);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4572
 ```

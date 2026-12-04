@@ -4,7 +4,7 @@
 [Editor\_GetScrollPos](../macro/editor_getscrollpos)
 内联函数。
 
-```
+```cpp
 EE_GET_SCROLL_POS
 wParam = 0;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

@@ -7,14 +7,14 @@ Corresponds to the **Initial Folder** text box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.InitialFolder;
 object.InitialFolder = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.InitialFolder
 object.InitialFolder = s
 ```

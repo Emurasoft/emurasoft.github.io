@@ -27,12 +27,12 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4109);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4109
 ```

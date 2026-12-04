@@ -4,7 +4,7 @@
 [Editor\_ViewToLogical](../macro/editor_viewtological) 인라인 함수를 사용할
 수 있습니다.
 
-```
+```cpp
 EE_VIEW_TO_LOGICAL
 wParam = (WPARAM) (POINT_PTR*) pptView;
 lParam = (LPARAM) (POINT_PTR*) pptLogical;

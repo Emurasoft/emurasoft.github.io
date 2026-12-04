@@ -4,7 +4,7 @@
 [Editor\_LineFromChar](../macro/editor_linefromchar)
 内联函数。
 
-```
+```cpp
 EE_LINE_FROM_CHAR
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (UINT) nSerialIndex;

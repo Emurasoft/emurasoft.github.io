@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 strName = document.FullName;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strName = document.FullName
 ```
 
@@ -20,13 +20,13 @@ strName = document.FullName
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( document.FullName );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert document.FullName
 ```
 

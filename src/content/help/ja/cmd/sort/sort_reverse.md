@@ -25,12 +25,12 @@ EEID_SORT_REVERSE (4039)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4039);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4039
 ```

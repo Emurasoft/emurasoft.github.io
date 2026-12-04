@@ -8,14 +8,14 @@ Corresponds to the **Indent**
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.IndentColumns;
 object.IndentColumns = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.IndentColumns
 object.IndentColumns = n
 ```

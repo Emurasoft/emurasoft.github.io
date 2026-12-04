@@ -2,7 +2,7 @@
 
 在指定行檢索 ANSI 文本。您能明確地發送該消息或用 [Editor\_GetLineA](../macro/editor_getlinea) 內嵌函式。
 
-```
+```cpp
 EE_GET_LINEA
 wParam = (WPARAM) (GET_LINE_INFO*) pGetLineInfo;
 lParam = (LPARAM) (LPSTR) szString;

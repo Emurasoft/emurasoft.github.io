@@ -25,12 +25,12 @@ EEID_SHOW_SV_BAR (3890)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3890);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3890
 ```

@@ -2,7 +2,7 @@
 
 [EE\_AUTOFILL](../message/ee_autofill) メッセージで使用します。
 
-```
+```cpp
 typedef struct _AUTOFILL_INFO {
 	UINT cbSize;
 	POINT_PTR ptSrcCellStart;

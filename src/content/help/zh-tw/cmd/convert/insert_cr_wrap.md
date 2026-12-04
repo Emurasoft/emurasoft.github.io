@@ -25,12 +25,12 @@ EEID_INSERT_CR_WRAP (4143)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Format(eeFormatInsertNL);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Format eeFormatInsertNL
 ```

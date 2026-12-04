@@ -6,14 +6,14 @@ Corresponds to the Minutes text box in the Auto Save page of Configuration Prope
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.Interval;
 object.Interval = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.Interval
 object.Interval = n
 ```

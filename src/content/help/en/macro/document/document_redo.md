@@ -6,13 +6,13 @@ Redo the last action undone with the [**Undo** command](../../cmd/edit/edit_undo
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Redo();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Redo
 ```
 

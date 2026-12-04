@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.FileNew;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.FileNew
 ```
 

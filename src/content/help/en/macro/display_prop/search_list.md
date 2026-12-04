@@ -6,13 +6,13 @@ Retrieves [**DisplayList** collection](../display_list/index) for the search col
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = object.SearchList;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list = object.SearchList
 ```
 

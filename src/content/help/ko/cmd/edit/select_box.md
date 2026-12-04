@@ -29,12 +29,12 @@ EEID_SELECT_BOX (4155)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4155);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4155
 ```

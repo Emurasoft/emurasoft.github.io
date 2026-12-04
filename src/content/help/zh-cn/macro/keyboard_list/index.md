@@ -20,7 +20,7 @@ KeyboardList 集合提供了 [KeyboardItem 对象](../keyboard_item/index) 的�
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.Config.Keyboard.List );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -30,7 +30,7 @@ alert( item.Key );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.Keyboard.List
 alert item.Key
 Next

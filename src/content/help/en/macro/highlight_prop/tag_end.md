@@ -8,14 +8,14 @@ Corresponds to the **End**
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = object.TagEnd;
 object.TagEnd = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = object.TagEnd
 object.TagEnd = str
 ```

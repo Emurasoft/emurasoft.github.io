@@ -25,12 +25,12 @@ EEID_SHOW_FAVORITES_BAR (23251)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23251);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23251
 ```

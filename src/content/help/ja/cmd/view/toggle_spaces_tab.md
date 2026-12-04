@@ -25,12 +25,12 @@ EEID_TOGGLE_SPACES_TAB  (4541)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4541);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4541
 ```

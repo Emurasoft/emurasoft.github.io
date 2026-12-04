@@ -2,7 +2,7 @@
 
 Used by [Editor\_FindRegex inline function](../macro/editor_findregex) ( [EE\_FIND\_REGEX message](../message/ee_find_regex)).
 
-```
+```cpp
 typedef struct _FIND_REGEX_INFO_EX {
 	size_t cbSize; // sizeof( FIND_REGEX_INFO_EX )
 	UINT64 nFlags;

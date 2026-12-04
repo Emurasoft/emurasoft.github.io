@@ -3,7 +3,7 @@
 Used by
 [EE\_CONVERT\_CSV](../message/ee_convert_csv) message.
 
-```
+```cpp
 typedef struct _CONVERT_CSV_INFO {
 	UINT cbSize;
 	int iDestMode;

@@ -2,7 +2,7 @@
 
 [EE\_NUMBERING メッセージ](../message/ee_numbering) で使用します。
 
-```
+```cpp
 typedef struct _NUMBERING_INFO {
 	UINT cbSize;
 	UINT nFlags;

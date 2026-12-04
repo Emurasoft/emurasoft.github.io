@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.WordWrapAfterMarks;
 object.WordWrapAfterMarks = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.WordWrapAfterMarks
 object.WordWrapAfterMarks = b
 ```

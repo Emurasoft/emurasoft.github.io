@@ -2,7 +2,7 @@
 
 [Editor\_GetColumn](../macro/editor_getcolumn) インライン関数 ( [EE\_GET\_COLUMN](../message/ee_get_column) メッセージ) または [Editor\_SetColumn](../macro/editor_setcolumn) インライン関数 ( [EE\_SET\_COLUMN](../message/ee_set_column) メッセージ) で使用します。
 
-```
+```cpp
 typedef struct _COLUMN_STRUCT {
 	UINT cbSize;
 	int iColumn;

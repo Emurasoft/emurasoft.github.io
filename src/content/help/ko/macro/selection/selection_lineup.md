@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.LineUp( [ bExtend [, nCount ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.LineUp [ bExtend [, nCount ] ]
 ```
 

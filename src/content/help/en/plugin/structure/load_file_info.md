@@ -5,7 +5,7 @@ and [Editor\_LoadFileW](../macro/editor_loadfilew)
 inline functions ( [EE\_LOAD\_FILEA](../message/ee_load_filea) and
 [EE\_LOAD\_FILEW](../message/ee_load_filew) messages).
 
-```
+```cpp
 typedef struct _LOAD_FILE_INFO_EX {
 	UINT cbSize;
 	UINT nCP;

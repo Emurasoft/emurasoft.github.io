@@ -6,14 +6,14 @@ Corresponds to the **Smooth Scroll slider** in the [**Scroll** page](../../dlg/p
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.SmoothSpeed;
 object.SmoothSpeed = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.SmoothSpeed
 object.SmoothSpeed = n
 ```

@@ -26,12 +26,12 @@ EEID_JOIN_LINES (4378)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Format(eeFormatJoinLines);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Format eeFormatJoinLines
 ```

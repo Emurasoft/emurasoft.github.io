@@ -6,13 +6,13 @@ Extracts frequently used strings into a new document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.ExtractFrequent( nType, nFlags, nCsvFormat, nNumOfLines, sIgnore );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.ExtractFrequent nType, nFlags, nCsvFormat, nNumOfLines, sIgnore
 ```
 

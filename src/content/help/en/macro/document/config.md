@@ -6,13 +6,13 @@ Retrieves the [**Config** Object](../config/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 cfg = document.Config;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set cfg = document.Config
 ```
 

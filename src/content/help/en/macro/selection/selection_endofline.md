@@ -6,13 +6,13 @@ Moves the cursor to the end of the current line.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.EndOfLine( [ bExtend [, nFlags ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.EndOfLine [ bExtend [, nFlags ] ]
 ```
 

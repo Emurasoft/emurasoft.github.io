@@ -25,12 +25,12 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.EnableTab = false;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.EnableTab = False
 ```

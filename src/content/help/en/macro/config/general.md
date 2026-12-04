@@ -6,13 +6,13 @@ Retrieves the [GeneralProp object](../general_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.General;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.General
 ```
 

@@ -25,12 +25,12 @@ From EEID_SPELL_SUGGEST through EEID_SPELL_SUGGEST + 31 (from 8768 through 8768 
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8768 + i);  // i is an integer from 0 through 31
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8768 + i  ' i is an integer from 0 through 31
 ```

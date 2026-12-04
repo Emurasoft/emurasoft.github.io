@@ -6,13 +6,13 @@ Combines specified columns in a CSV mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.CombineColumns( iColumn1, iColumn2, nFlags, strInsert, strSortType, nCombineFlags, strLocale );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCombineFlags, strLocale
 ```
 
@@ -108,13 +108,13 @@ The following example concatenates columns 1 and 2 into one column.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.CombineColumns( 1, 2 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.CombineColumns 1, 2
 ```
 

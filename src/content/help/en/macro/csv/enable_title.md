@@ -6,14 +6,14 @@ Corresponds to the **Toolbar button title** check box in the [**CSV** page](../.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.EnableTitle;
 object.EnableTitle = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.EnableTitle
 object.EnableTitle = b
 ```

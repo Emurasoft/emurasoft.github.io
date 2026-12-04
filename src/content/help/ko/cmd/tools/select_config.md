@@ -32,7 +32,7 @@ through 5120 + 255)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(5120 + i);  // i is an integer from 0
 through 255
 ```
@@ -43,7 +43,7 @@ document.ConfigName = "(configuration name)";
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 5120 + i   ' i is an integer from 0
 through 255
 ```

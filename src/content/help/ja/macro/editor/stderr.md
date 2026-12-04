@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.Stderr( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.Stderr str
 ```
 

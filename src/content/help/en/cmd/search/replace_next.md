@@ -26,12 +26,12 @@ EEID_REPLACE_NEXT (4447)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4447);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4447
 ```

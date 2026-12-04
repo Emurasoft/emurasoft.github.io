@@ -2,7 +2,7 @@
 
 Used by [Editor\_MatchRegex inline function](../macro/editor_matchregex) ( [EE\_MATCH\_REGEX message](../message/ee_match_regex)).
 
-```
+```cpp
 typedef struct _MATCH_REGEX_INFO_EX {
 	size_t cbSize; // sizeof( MATCH_REGEX_INFO_EX )
 	UINT64 nFlags;

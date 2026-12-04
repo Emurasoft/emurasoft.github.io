@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 doc =document;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set doc =document
 ```
 

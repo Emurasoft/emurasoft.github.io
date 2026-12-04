@@ -26,12 +26,12 @@ From EEID_AI_ITEM1 through EEID_AI_ITEM1 + 1023 (从 29184 到 29184 + 1023)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(29184+i);  // i 是一个从 0 到 1023 的整数
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 29184+i  ' i 是一个从 0 到 1023 的整数
 ```

@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_ACTIVE_STRING (9057)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9057);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9057
 ```

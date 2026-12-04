@@ -4,7 +4,7 @@ Converts the device (client) coordinates of a specified position to the
 display coordinates. You can send this message explicitly or use the
 [Editor\_DevToView](../macro/editor_devtoview) inline function.
 
-```
+```cpp
 EE_DEV_TO_VIEW
 wParam = (WPARAM) (POINT_PTR*) pptDev;
 lParam = (LPARAM) (POINT_PTR*) pptView;

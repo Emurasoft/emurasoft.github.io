@@ -25,12 +25,12 @@ EEID_COMPARE_옵션 (4493)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4493);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4493
 ```

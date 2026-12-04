@@ -26,12 +26,12 @@ EEID_WINDOW_SPLIT (4240)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4240);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4240
 ```

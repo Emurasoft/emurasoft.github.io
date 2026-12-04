@@ -27,12 +27,12 @@ EEID_GROUP_CLOSE_LEFT (4389)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4389);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4389
 ```

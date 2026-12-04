@@ -4,7 +4,7 @@
 [Editor\_RemoveClip](../macro/editor_removeclip), [Editor\_RotateClip](../macro/editor_rotateclip),
 및 [Editor\_SetClipPos](../macro/editor_setclippos) 인라인 함수를 사용하여 보낼 수 있습니다.
 
-```
+```cpp
 EE_CLIP_HISTORY
 wParam = 0;
 lParam = (LPARAM) (CLIP_INFO) pCI;

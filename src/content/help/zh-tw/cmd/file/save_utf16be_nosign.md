@@ -25,12 +25,12 @@ EEID_SAVE_UTF16BE_NOSIGN (4486)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4486);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4486
 ```

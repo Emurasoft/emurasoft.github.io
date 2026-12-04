@@ -28,12 +28,12 @@ EEID_CUSTOMIZE_LAYOUTS (9067)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9067);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9067
 ```

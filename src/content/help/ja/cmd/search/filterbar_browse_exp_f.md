@@ -25,12 +25,12 @@ EEID_FILTERBAR_BROWSE_EXP_F (3904)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3904);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3904
 ```

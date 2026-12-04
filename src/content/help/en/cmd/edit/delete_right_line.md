@@ -27,12 +27,12 @@ EEID_DELETE_RIGHT_LINE (4191)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4191);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4191
 ```

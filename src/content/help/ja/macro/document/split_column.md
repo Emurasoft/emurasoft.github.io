@@ -6,13 +6,13 @@ CSV モードで指定された列を区切り文字で分割して右の列ま�
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.SplitColumn( strColumns, strSeparator, strSeparator, nType, strSortType, nFlags, nLimit, BSTR strLocale );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.SplitColumn strColumns, strSeparator, strSeparator, nType, strSortType, nFlags, nLimit, BSTR strLocale
 ```
 
@@ -107,13 +107,13 @@ _strLocale_
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.SplitColumn( "1", ";", eeSplitIntoLines );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.SplitColumn "1", ";", eeSplitIntoLines
 ```
 

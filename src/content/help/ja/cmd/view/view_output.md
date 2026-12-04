@@ -25,12 +25,12 @@ EEID_VIEW_OUTPUT (4420)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4420);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4420
 ```

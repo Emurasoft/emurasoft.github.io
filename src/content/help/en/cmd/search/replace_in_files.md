@@ -31,12 +31,12 @@ EEID_REPLACE_IN_FILES (4362)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4362);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4362
 ```

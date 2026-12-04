@@ -6,13 +6,13 @@ Retrieves the number of the lines in the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nLines = document.GetLines( [ nFlags ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nLines = document.GetLines( [ nFlags ] )
 ```
 

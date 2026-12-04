@@ -6,13 +6,13 @@ Retrieves the [FontItem object](../font_item/index) for the specified index.
 
 ### \[JavaScript\]
 
-```
+```javascript
 item = List.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 item = List.Item( Index )
 ```
 

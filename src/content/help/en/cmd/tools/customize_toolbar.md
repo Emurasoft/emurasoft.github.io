@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_TOOLBAR (4224)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4224);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4224
 ```

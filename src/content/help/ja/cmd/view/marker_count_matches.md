@@ -25,12 +25,12 @@ EEID_MARKER_COUNT_MATCHES (4042)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4042);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4042
 ```

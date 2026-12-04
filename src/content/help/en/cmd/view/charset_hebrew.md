@@ -31,12 +31,12 @@ EEID_CHARSET_HEBREW (8712)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8712);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8712
 ```

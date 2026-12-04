@@ -26,12 +26,12 @@ EEID_SHOW_FILTER_BAR (3911)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3911);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3911
 ```

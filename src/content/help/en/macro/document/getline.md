@@ -6,13 +6,13 @@ Retrieves the text on the specified line.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = document.GetLine( yLine [, nFlags ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = document.GetLine( yLine [, nFlags ] )
 ```
 

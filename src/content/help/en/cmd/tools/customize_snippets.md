@@ -26,12 +26,12 @@ EEID_CUSTOMIZE_SNIPPETS (9081)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9081);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9081
 ```

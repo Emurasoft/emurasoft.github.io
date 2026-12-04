@@ -28,12 +28,12 @@ EEID_INSERT_CR_LF (4274)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4274);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4274
 ```

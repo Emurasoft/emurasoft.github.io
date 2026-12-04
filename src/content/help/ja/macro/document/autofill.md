@@ -6,13 +6,13 @@ CSV 文書に対してオートフィル、またはフラッシュ フィルを
 
 ### \[JavaScript\]
 
-```
+```javascript
 nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCellEnd, xDestCellStart, yDestCellStart, xDestCellEnd, yDestCellEnd, nFlags, nIncrement );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCellEnd, xDestCellStart, yDestCellStart, xDestCellEnd, yDestCellEnd, nFlags, nIncrement )
 ```
 
@@ -81,7 +81,7 @@ _nIncrement_
 
 ### \[JavaScript\]
 
-```
+```javascript
 nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries \| eeFillDontOverwrite );
 if( nResults >= 0 ) {
 alert( "Success" );
@@ -90,7 +90,7 @@ alert( "Success" );
 
 ### \[VBScript\]
 
-```
+```vbscript
 nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries \| eeFillDontOverwrite );
 If nResults >= 0 Then
 alert "Success"

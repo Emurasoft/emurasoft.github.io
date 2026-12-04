@@ -26,12 +26,12 @@ EEID_LINK_OPEN (4141)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.OpenLink();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.OpenLink
 ```

@@ -25,12 +25,12 @@ EEID_WORKSPACE_OPEN (3924)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3924);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3924
 ```

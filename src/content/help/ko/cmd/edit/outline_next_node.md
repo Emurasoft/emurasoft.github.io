@@ -25,12 +25,12 @@ EEID_OUTLINE_NEXT_NODE (4415)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4415);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4415
 ```

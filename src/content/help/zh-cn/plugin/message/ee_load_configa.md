@@ -4,7 +4,7 @@
 [Editor\_LoadConfigA](../macro/editor_loadconfiga)
 内联函数。
 
-```
+```cpp
 EE_LOAD_CONFIGA
 wParam = 0;
 lParam = (LPARAM) (LPCSTR) szConfigName;

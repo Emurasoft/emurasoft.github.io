@@ -27,12 +27,12 @@ EEID_CHARSET_BALTIC (8706)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8706);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8706
 ```

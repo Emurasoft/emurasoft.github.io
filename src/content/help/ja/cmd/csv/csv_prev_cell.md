@@ -25,12 +25,12 @@ EEID_CSV_PREV_CELL (4078)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4078);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4078
 ```

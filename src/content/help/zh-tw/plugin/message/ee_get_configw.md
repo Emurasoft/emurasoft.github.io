@@ -4,7 +4,7 @@
 [Editor\_GetConfigW](../macro/editor_getconfigw)
 內嵌函式。
 
-```
+```cpp
 EE_GET_CONFIGW
 wParam = MAKEWPARAM(0, (iDoc)+1);
 lParam = (LPARAM) (LPWSTR) szConfigName;

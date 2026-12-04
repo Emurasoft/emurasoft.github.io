@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 shl =shell;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set shl =shell
 ```
 

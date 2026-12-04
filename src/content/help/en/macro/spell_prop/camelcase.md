@@ -6,14 +6,14 @@ Corresponds to the **Support Camel Case** check box in the [**Spelling** page](.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.CamelCase;
 object.CamelCase = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.CamelCase
 object.CamelCase = b
 ```

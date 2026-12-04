@@ -6,13 +6,13 @@ Adds an item.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Add( sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 ```
 

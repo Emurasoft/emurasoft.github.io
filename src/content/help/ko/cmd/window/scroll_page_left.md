@@ -25,12 +25,12 @@ EEID_SCROLL_PAGE_LEFT (3868)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3868);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3868
 ```

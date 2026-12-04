@@ -6,14 +6,14 @@ Corresponds to the **Hyperlinks** check box in the [**Spelling** page](../../dlg
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Hyperlink;
 object.Hyperlink = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Hyperlink
 object.Hyperlink = b
 ```

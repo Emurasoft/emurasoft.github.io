@@ -31,12 +31,12 @@ EEID_CHARSET_JAPANESE (8713)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8713);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8713
 ```

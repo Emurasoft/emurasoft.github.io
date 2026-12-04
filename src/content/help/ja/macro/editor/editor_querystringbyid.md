@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = editor.QueryStringByID( nID );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = editor.QueryStringByID( nID )
 ```
 

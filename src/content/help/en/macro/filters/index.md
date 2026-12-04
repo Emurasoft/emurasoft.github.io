@@ -27,7 +27,7 @@ Filters collection provides a collection of [Filter objects](../filter/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.filters );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -37,7 +37,7 @@ alert( item.Value );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.filters
 alert item.Value
 Next

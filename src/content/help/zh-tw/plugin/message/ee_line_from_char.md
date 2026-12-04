@@ -4,7 +4,7 @@
 [Editor\_LineFromChar](../macro/editor_linefromchar)
 內嵌函式。
 
-```
+```cpp
 EE_LINE_FROM_CHAR
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (UINT) nSerialIndex;

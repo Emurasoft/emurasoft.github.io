@@ -26,12 +26,12 @@ EEID_CUSTOMIZE_MARKERS (4562)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4562);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4562
 ```

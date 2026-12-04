@@ -2,7 +2,7 @@
 
 用於 [EE\_FIND\_REPLACE 消息](../message/ee_find_replace) 中。
 
-```
+```cpp
 typedef struct _FIND_REPLACE_INFO {
 	UINT cbSize;
 	UINT64 nFlags;

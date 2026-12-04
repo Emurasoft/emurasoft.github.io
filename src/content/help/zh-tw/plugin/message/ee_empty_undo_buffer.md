@@ -4,7 +4,7 @@
 [Editor\_EmptyUndoBuffer](../macro/editor_emptyundobuffer)
 內嵌函式。
 
-```
+```cpp
 EE_EMPTY_UNDO_BUFFER
 wParam = 0;
 lParam = 0;

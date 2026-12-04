@@ -6,13 +6,13 @@ Retrieves the length of the selected text. If the length exceeds 0x7fffffff in U
 
 ## \[JavaScript\]
 
-```
+```javascript
 len = document.selection.TextLength;
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 len = document.selection.TextLength
 ```
 

@@ -6,13 +6,13 @@ Retrieves the [**CharacterRange** object](../character_range/index) for the spec
 
 ### \[JavaScript\]
 
-```
+```javascript
 item = list.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 item = list.Item( Index )
 ```
 

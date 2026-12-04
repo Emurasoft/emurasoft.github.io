@@ -6,14 +6,14 @@ Corresponds to the **总是启用 1 页水平滚动** 复选框相对应。
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.HorizontalPage;
 object.HorizontalPage = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.HorizontalPage
 object.HorizontalPage = b
 ```

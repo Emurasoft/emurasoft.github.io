@@ -3,7 +3,7 @@
 [EE\_SET\_OUTILNE\_ARRAY](../message/ee_set_outline_array) メッセージ ( [Editor\_SetOutlineArray](../macro/editor_setoutlinearray)
 インライン関数) で使用します。
 
-```
+```cpp
 typedef struct _OUTLINE_ARRAY_INFO {
 	int nVersion;
 	UINT nFlags;

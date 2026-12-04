@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.LinesCell;
 object.LinesCell = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.LinesCell
 object.LinesCell = n
 ```

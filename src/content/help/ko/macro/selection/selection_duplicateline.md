@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.DuplicateLine();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.DuplicateLine
 ```
 

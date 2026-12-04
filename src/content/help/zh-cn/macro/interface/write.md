@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 Interface.write( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Interface.write str
 ```
 
@@ -26,13 +26,13 @@ _str_
 
 ### \[JavaScript\]
 
-```
+```javascript
 Interface.write( "Hello" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Interface.write "Hello"
 ```
 

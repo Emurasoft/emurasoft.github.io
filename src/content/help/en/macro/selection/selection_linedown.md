@@ -6,13 +6,13 @@ Moves the cursor down a specified number of lines.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.LineDown( [ bExtend [, nCount ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.LineDown [ bExtend [, nCount ] ]
 ```
 

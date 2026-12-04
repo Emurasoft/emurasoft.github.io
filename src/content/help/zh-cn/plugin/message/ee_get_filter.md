@@ -2,7 +2,7 @@
 
 检索当前文档的筛选字符串及设定。你能明确地发送该消息或用 [Editor\_GetFilter](../macro/editor_filter) 内联函数。
 
-```
+```cpp
 EE_GET_FILTER
 wParam = (WPARAM) (FILTER_INFO_EX*) pFilterInfo;
 lParam = (LPARAM)(int)iFilter;

@@ -6,14 +6,14 @@ Corresponds to the **Min delimiters to detect** text box in the [**CSV** page](.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.MinDetectDelimiter;
 object.MinDetectDelimiter = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.MinDetectDelimiter
 object.MinDetectDelimiter = n
 ```

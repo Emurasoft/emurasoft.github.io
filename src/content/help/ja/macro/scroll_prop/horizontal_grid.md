@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.HorizontalGrid;
 object.HorizontalGrid = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.HorizontalGrid
 object.HorizontalGrid = b
 ```

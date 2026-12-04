@@ -25,12 +25,12 @@ EEID_ROW_HEADING_2 (4093)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4093);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4093
 ```

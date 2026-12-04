@@ -26,12 +26,12 @@ EEID_CLEAR_VISIT_HISTORY (3947)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3947);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3947
 ```

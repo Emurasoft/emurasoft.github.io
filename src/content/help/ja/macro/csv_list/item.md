@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 doc = editor.CsvList.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 doc = editor.CsvList.Item( Index )
 ```
 
@@ -26,13 +26,13 @@ Csv オブジェクトのインデックスを 1 から始まる整数として�
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "Name for the first Csv object: " + editor.CsvList.Item(1).Name );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "Name for the first Csv object: " & editor.CsvList.Item(1).Name
 ```
 

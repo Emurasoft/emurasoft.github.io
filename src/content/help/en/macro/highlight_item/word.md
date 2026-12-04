@@ -8,14 +8,14 @@ Corresponds to the **Whole**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.Word;
 item.Word = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.Word
 item.Word = b
 ```

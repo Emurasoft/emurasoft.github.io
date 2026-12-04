@@ -6,13 +6,13 @@ Sets the attributes of a specified file or folder.
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.SetFileAttributes( strFile, nAttr );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.SetFileAttributes strFile, nAttr
 ```
 
@@ -39,13 +39,13 @@ A combination of the following values.
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.SetFileAttributes( "C:\\\\Test\\\\file.txt", 1 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.SetFileAttributes "C:\\Test\\file.txt", 1
 ```
 

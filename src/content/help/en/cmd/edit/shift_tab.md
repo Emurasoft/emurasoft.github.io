@@ -28,12 +28,12 @@ EEID_SHIFT_TAB (4189)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4189);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4189
 ```

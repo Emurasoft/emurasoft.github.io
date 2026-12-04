@@ -2,7 +2,7 @@
 
 [SORT\_INFO 構造体](sort_info) で使用します。
 
-```
+```cpp
 typedef struct _COLUMN_INFO {
 	int iCol;
 	UINT nFlags;

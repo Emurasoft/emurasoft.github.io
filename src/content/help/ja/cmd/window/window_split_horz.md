@@ -26,12 +26,12 @@ EEID_WINDOW_SPLIT_HORZ (4299)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4299);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4299
 ```

@@ -26,12 +26,12 @@ EEID_RIGHT_DOC (4547)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4547);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4547
 ```

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = list.VisibleLinesAbove;
 list.VisibleLinesAbove = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = list.VisibleLinesAbove
 list.VisibleLinesAbove = n
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = DroppedFiles.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = DroppedFiles.Item( Index )
 ```
 

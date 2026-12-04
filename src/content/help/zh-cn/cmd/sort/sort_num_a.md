@@ -26,12 +26,12 @@ EEID_SORT_NUM_A (4479)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4479);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4479
 ```

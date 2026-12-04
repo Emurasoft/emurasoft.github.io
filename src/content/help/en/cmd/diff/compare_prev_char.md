@@ -25,12 +25,12 @@ EEID_COMPARE_PREV_CHAR (4089)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4089);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4089
 ```

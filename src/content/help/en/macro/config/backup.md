@@ -7,13 +7,13 @@ Retrieves the
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Backup;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Backup
 ```
 

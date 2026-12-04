@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.Interval;
 object.Interval = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.Interval
 object.Interval = n
 ```

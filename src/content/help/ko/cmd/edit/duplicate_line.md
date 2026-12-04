@@ -28,12 +28,12 @@ EEID_DUPLICATE_LINE (4328)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.DuplicateLine();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.DuplicateLine
 ```

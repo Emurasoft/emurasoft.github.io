@@ -26,12 +26,12 @@ EEID_SCROLL_DOWN (4171)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4171);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4171
 ```

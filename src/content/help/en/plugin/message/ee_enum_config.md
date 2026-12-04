@@ -3,7 +3,7 @@
 Enumerates available configurations. You can send this message
 explicitly or use the [Editor\_EnumConfig](../macro/editor_enumconfig) inline function.
 
-```
+```cpp
 EE_ENUM_CONFIG
 wParam = (WPARAM) (size_t) cchBuf;
 lParam = (LPARAM) (LPWSTR) pBuf;

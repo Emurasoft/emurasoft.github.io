@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 WebBar.scrollTo( x, y );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 WebBar.scrollTo x, y
 ```
 

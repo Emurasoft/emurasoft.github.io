@@ -6,7 +6,7 @@
 [Editor\_EditTemp](../macro/editor_edittemp), 및 [Editor\_SaveTemp](../macro/editor_savetemp) 인라인 함수를
 사용하여 보낼 수 있습니다.
 
-```
+```cpp
 EE_EDIT_TEMP
 wParam = 0;
 lParam = (LPARAM) (TEMP_INFO) pTI;

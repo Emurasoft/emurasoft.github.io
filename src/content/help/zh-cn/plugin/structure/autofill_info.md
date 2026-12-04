@@ -2,7 +2,7 @@
 
 用于 [EE\_AUTOFILL](../message/ee_autofill) 消息。
 
-```
+```cpp
 typedef struct _AUTOFILL_INFO {
 	UINT cbSize;
 	POINT_PTR ptSrcCellStart;

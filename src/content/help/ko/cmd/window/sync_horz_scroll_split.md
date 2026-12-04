@@ -25,12 +25,12 @@ EEID_SYNC_HORZ_SCROLL_SPLIT (4523)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4523);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4523
 ```

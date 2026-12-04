@@ -25,12 +25,12 @@ EEID_OUTLINE_GUIDE (3873)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3873);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3873
 ```

@@ -4,7 +4,7 @@
 [Editor\_SetSelView](../macro/editor_setselview) 인라인 함수를 사용할 수
 있습니다.
 
-```
+```cpp
 EE_SET_SEL_VIEW
 wParam = (WPARAM) (POINT_PTR*) pptSelStart;
 lParam = (LPARAM) (POINT_PTR*) pptSelEnd;

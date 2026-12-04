@@ -6,13 +6,13 @@ Returns the extended styles of the specified window.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = wnd.ExStyle;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = wnd.ExStyle
 ```
 

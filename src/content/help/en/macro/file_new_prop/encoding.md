@@ -7,14 +7,14 @@ Corresponds to the **Encoding drop-down** list box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.Encoding;
 object.Encoding = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.Encoding
 object.Encoding = n
 ```

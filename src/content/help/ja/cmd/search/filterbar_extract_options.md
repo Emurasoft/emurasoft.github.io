@@ -25,12 +25,12 @@ EEID_FILTERBAR_EXTRACT_OPTIONS (4086)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4086);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4086
 ```

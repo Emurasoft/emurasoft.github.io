@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_MENU (4266)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4266);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4266
 ```

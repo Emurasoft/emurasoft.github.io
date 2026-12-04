@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.Folder;
 object.Folder = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.Folder
 object.Folder = s
 ```

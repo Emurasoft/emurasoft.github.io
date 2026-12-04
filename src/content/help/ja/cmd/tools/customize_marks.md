@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_MARKS (9050)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9050);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9050
 ```

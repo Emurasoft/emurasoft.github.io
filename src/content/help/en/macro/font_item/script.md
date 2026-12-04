@@ -6,14 +6,14 @@ Specifies the script of the font.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Script;
 item.Script = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Script
 item.Script = n
 ```

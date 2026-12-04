@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = document.HeadingLines;
 document.HeadingLines = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = document.HeadingLines
 document.HeadingLines = n
 ```

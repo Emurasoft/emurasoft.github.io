@@ -28,12 +28,12 @@ EEID_CUSTOMIZE_ADVANCED (9046)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9046);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9046
 ```

@@ -26,12 +26,12 @@ EEID_FILTERBAR_CASE (3907)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3907);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3907
 ```

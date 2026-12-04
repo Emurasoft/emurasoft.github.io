@@ -3,7 +3,7 @@
 Used by
 [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) message.
 
-```
+```cpp
 typedef struct _REARRANGE_COLUMNS_INFO {
 	UINT cbSize;
 	UINT nColumnArraySize;

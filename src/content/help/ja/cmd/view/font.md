@@ -26,12 +26,12 @@ EEID_FONT (4218)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4218);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4218
 ```

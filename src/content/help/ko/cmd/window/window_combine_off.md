@@ -26,12 +26,12 @@ EEID_WINDOW_COMBINE_OFF (4408)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.EnableTab = false;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.EnableTab = False
 ```

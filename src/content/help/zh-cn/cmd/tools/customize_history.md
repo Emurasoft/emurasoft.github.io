@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_HISTORY (9042)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9042);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9042
 ```

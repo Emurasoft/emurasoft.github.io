@@ -3,7 +3,7 @@
 用于
 [EE\_SPLIT\_COLUMN](../message/ee_split_column) 消息。
 
-```
+```cpp
 typedef struct _SPLIT_COLUMN_INFO {
 	UINT cbSize;
 	UINT nType;

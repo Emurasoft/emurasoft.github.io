@@ -2,7 +2,7 @@
 
 刪除或把重複行設為書籤。你可以明確地發送該消息或用 [Editor\_ManageDuplicates](../macro/editor_manageduplicates) 內嵌函式。
 
-```
+```cpp
 EE_MANAGE_DUPLICATES
 wParam = 0;
 lParam = (LPARAM) (MANAGE_DUPLICATES_INFO*) pManageDuplicatesInfo;

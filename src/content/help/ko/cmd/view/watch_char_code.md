@@ -28,12 +28,12 @@ EEID_WATCH_CHAR_CODE (4213)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4213);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4213
 ```

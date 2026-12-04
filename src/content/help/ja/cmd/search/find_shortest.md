@@ -25,12 +25,12 @@ EEID_FIND_SHORTEST (4050)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4050);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4050
 ```

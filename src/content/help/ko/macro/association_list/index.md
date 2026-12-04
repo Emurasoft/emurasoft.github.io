@@ -20,7 +20,7 @@ AssociationList 컬렉션은 [AssociationItem 개체](../association_item/index)
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.Config.Association.List );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -30,7 +30,7 @@ alert( item.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.Association.List
 alert item.Name
 Next

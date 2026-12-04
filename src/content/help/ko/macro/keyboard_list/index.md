@@ -20,7 +20,7 @@ KeyboardList 컬렉션은 [KeyboardItem 개체](../keyboard_item/index) 의 컬�
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.Config.Keyboard.List );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -30,7 +30,7 @@ alert( item.Key );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.Keyboard.List
 alert item.Key
 Next

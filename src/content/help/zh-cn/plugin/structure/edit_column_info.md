@@ -2,7 +2,7 @@
 
 用于 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 消息。
 
-```
+```cpp
 typedef struct _EDIT_COLUMN_INFO {
 	UINT cbSize;
 	UINT nFlags;

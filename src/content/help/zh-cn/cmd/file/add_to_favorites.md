@@ -26,12 +26,12 @@ EEID_ADD_TO_FAVORITES (23250)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23250);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23250
 ```

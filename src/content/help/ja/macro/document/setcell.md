@@ -6,13 +6,13 @@ CSV モードで指定するセルに文字列を設定します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.SetCell( yLine, iColumn, str, flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.SetCell( yLine, iColumn, str, flags )
 ```
 
@@ -46,7 +46,7 @@ _flags_
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.InsertColumn( 3 );
 nLines = document.GetLines() - 1;
 for( y = 1; y <= nLines; y++ ) {
@@ -59,7 +59,7 @@ document.SetCell( y, 3, s3, eeAutoQuote );
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.InsertColumn 3
 nLines = document.GetLines() - 1
 For y = 1 To nLines

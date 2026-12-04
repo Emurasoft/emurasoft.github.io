@@ -6,13 +6,13 @@ Opens the hyperlink at the cursor.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.OpenLink();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.OpenLink
 ```
 

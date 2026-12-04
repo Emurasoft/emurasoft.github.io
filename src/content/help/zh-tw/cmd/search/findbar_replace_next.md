@@ -27,12 +27,12 @@ EEID_FINDBAR_REPLACE_NEXT (4581)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4581);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4581
 ```

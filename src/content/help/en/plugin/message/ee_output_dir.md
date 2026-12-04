@@ -3,7 +3,7 @@
 Sets the current directory for the Output Bar. You can send this
 message explicitly or use the [Editor\_OutputDir](../macro/editor_outputdir) inline function.
 
-```
+```cpp
 EE_OUTPUT_DIR
 wParam = 0;
 lParam = (LPARAM) (LPCWSTR) szCurrDir;

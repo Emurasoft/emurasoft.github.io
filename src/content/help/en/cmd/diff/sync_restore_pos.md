@@ -24,12 +24,12 @@ EEID_SYNC_RESTORE_POS (4546)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4546);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4546
 ```

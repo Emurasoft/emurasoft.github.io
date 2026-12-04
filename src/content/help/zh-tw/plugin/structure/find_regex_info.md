@@ -2,7 +2,7 @@
 
 用於 [Editor\_FindRegex 內嵌函式](../macro/editor_findregex) ( [EE\_FIND\_REGEX 消息](../message/ee_find_regex)) 中。此結構已經過時了。新外掛應使用 [FIND\_REGEX\_INFO\_EX 結構](find_regex_info_ex)。
 
-```
+```cpp
 typedef struct _FIND_REGEX_INFO {
 	size_t cbSize; // sizeof( FIND_REGEX_INFO )
 	UINT nFlags;

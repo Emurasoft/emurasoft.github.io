@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.AutoIndent;
 object.AutoIndent = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.AutoIndent
 object.AutoIndent = b
 ```

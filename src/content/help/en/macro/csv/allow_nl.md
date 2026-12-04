@@ -6,14 +6,14 @@ Corresponds to the **Allow newlines in quotes** check box in the [**CSV** page](
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.AllowNL;
 object.AllowNL = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.AllowNL
 object.AllowNL = b
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = wnd.Caption;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = wnd.Caption
 ```
 

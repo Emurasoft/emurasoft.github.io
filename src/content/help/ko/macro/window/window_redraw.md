@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b =Redraw;
 Redraw = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b =Redraw
 Redraw = b;
 ```

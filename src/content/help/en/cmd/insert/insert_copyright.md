@@ -25,12 +25,12 @@ EEID_INSERT_COPYRIGHT (4314)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text="©";
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text="©"
 ```

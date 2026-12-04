@@ -25,12 +25,12 @@ EEID_COMPARE_NEXT (4510)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4510);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4510
 ```

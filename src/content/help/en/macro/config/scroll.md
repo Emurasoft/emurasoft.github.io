@@ -6,13 +6,13 @@ Retrieves the [ScrollProp object](../scroll_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Scroll;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Scroll
 ```
 

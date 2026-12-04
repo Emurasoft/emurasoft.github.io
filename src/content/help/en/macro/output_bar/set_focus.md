@@ -6,13 +6,13 @@ Sets the keyboard focus to the Output Bar.
 
 ### \[JavaScript\]
 
-```
+```javascript
 OutputBar.SetFocus();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 OutputBar.SetFocus
 ```
 

@@ -29,12 +29,12 @@ EEID_BOOKMARK_PREV (4322)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4322);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4322
 ```

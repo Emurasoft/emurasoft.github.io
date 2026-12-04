@@ -7,14 +7,14 @@ Corresponds to the **Detect DSV (User-Defined Delimiter-Separated)** check box i
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DetectDSV;
 object.DetectDSV = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DetectDSV
 object.DetectDSV = b
 ```

@@ -30,12 +30,12 @@ EEID_EDIT_PASTE (4129)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Paste(eeCopyUnicode);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Paste eeCopyUnicode
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCount = editor.Configs.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCount = editor.Configs.Count
 ```
 
@@ -20,13 +20,13 @@ nCount = editor.Configs.Count
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "設定の数: " + editor.Configs.Count );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "設定の数: " & editor.Configs.Count
 ```
 

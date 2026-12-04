@@ -25,12 +25,12 @@ EEID_NEXT_LOGICAL_LINE (4268)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4268);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4268
 ```

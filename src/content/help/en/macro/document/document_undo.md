@@ -6,13 +6,13 @@ Undo the last action.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Undo();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Undo
 ```
 

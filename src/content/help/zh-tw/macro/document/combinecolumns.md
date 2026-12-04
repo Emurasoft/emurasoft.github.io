@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.CombineColumns( iColumn1, iColumn2, nFlags, strInsert, strSortType, nCombineFlags, strLocale );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCombineFlags, strLocale
 ```
 
@@ -108,13 +108,13 @@ _strLocale_
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.CombineColumns( 1, 2 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.CombineColumns 1, 2
 ```
 

@@ -26,12 +26,12 @@ EEID_EDIT_UNCOMMENT (4372)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4372);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4372
 ```

@@ -7,14 +7,14 @@ Corresponds to the **Automatically Name Untitled Document** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.NameUntitled;
 object.NameUntitled = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.NameUntitled
 object.NameUntitled = b
 ```

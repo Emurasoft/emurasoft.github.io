@@ -27,12 +27,12 @@ EEID_EDIT_PASTE_ANSI (4262)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Paste(eeCopySystemDefault);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Paste eeCopySystemDefault
 ```

@@ -28,12 +28,12 @@ EEID_FILE_RELOAD_ANSI (4110)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4110);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4110
 ```

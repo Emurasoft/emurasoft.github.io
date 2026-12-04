@@ -26,12 +26,12 @@ EEID_PROPERTY_KEYBOARD (8974)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8974);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8974
 ```

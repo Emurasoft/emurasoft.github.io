@@ -2,7 +2,7 @@
 
 カーソル位置を取得します。このメッセージを直接送るか、または [Editor\_GetCaretPos インライン関数](../macro/editor_getcaretpos) を使うことができます。
 
-```
+```cpp
 EE_GET_CARET_POS
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

@@ -28,12 +28,12 @@ EEID_APP_EXIT (4117)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.close();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.close
 ```

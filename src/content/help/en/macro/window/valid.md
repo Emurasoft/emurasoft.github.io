@@ -6,13 +6,13 @@ Returns whether the window handle is valid.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = wnd.Valid;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = wnd.Valid
 ```
 

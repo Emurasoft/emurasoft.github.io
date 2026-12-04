@@ -28,12 +28,12 @@ EEID_PREV_WINDOW (4246)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4246);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4246
 ```

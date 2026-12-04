@@ -3,7 +3,7 @@
 指定するコマンドに関連する文字列を取得します。このメッセージを直接送るか、または
 [Editor\_QueryString インライン関数](../macro/editor_querystring) を使うことができます。
 
-```
+```cpp
 EE_QUERY_STRING
 wParam = (WPARAM) MAKEWPARAM( nCmdID, bShortTitle );
 lParam = (LPARAM) (LPWSTR) psz;

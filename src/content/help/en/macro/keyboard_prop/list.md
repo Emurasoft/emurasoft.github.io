@@ -6,13 +6,13 @@ Retrieves the [**KeyboardList** collection](../keyboard_list/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = object.List;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list = object.List
 ```
 

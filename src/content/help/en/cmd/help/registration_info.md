@@ -26,12 +26,12 @@ EEID_HELP_REGISTRATION_INFO (23249)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23249);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23249
 ```

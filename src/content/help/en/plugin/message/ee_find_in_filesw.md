@@ -6,7 +6,7 @@ document is modified, displays the prompt message box whether to save the
 changes to the current file. You can send this message explicitly or use the
 [Editor\_FindInFilesW](../macro/editor_findinfilesw) or [Editor\_BatchFindInFiles](../macro/editor_batchfindinfiles) inline function.
 
-```
+```cpp
 EE_FIND_IN_FILESW
 wParam = 0;
 lParam = (LPARAM) (GREP_INFO_EX*) pGrepInfo;

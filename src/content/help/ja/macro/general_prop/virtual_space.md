@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.VirtualSpace;
 object.VirtualSpace = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.VirtualSpace
 object.VirtualSpace = b
 ```

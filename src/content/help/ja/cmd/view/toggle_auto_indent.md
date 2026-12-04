@@ -25,12 +25,12 @@ EEID_TOGGLE_AUTO_INDENT (4540)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4540);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4540
 ```

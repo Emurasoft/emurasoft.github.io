@@ -25,12 +25,12 @@ EEID_SHIFT_LEFT_EDGE (4022)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4022);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4022
 ```

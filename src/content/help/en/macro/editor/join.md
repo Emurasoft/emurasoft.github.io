@@ -6,13 +6,13 @@ Combines two CSV documents specifying key columns, using a method similar to JOI
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect, strSeparator, nLimit );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect, strSeparator, nLimit)
 ```
 

@@ -25,12 +25,12 @@ EEID_SV_SEP_POPUP (3893)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3893);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3893
 ```

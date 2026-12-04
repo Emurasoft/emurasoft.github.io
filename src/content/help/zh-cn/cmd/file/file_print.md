@@ -26,12 +26,12 @@ EEID_FILE_PRINT (4114)
 
 ## \[JavaScript\]
 
-```
+```javascript
 window.print();
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 window.print
 ```

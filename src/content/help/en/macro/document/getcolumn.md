@@ -6,13 +6,13 @@ Retrieves a column of text in CSV mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 ```
 
@@ -51,7 +51,7 @@ The following example retrieves the first column, and insert a new column with t
 
 ### \[JavaScript\]
 
-```
+```javascript
 s1 = document.GetColumn( 1, "\n", eeCellIncludeNone );
 sLines = s1.split("\n");
 s2 = "";
@@ -67,7 +67,7 @@ document.InsertColumn( 2, s2, "\n", eeDontQuote );
 
 ### \[VBScript\]
 
-```
+```vbscript
 s1 = document.GetColumn( 1, Chr(10), eeCellIncludeNone )
 sLines = Split( s1, Chr(10) )
 s2 = ""

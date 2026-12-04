@@ -2,7 +2,7 @@
 
 [EE\_CONVERT\_CSV](../message/ee_convert_csv) メッセージで使用します。
 
-```
+```cpp
 typedef struct _CONVERT_CSV_INFO {
 	UINT cbSize;
 	int iDestMode;

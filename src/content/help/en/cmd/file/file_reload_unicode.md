@@ -30,12 +30,12 @@ EEID_FILE_RELOAD_UNICODE (4257)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4257);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4257
 ```

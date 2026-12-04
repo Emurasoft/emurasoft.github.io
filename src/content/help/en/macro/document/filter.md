@@ -6,13 +6,13 @@ Filters the document with the specified string and settings.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ , nVisibleLinesAbove[ , nVisibleLinesBelow]]]]] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ , nVisibleLinesAbove[ , nVisibleLinesBelow]]]]] )
 ```
 

@@ -6,13 +6,13 @@ Retrieves the text string of the menu item specified by the identifier.
 
 ### \[JavaScript\]
 
-```
+```javascript
 strText = popupmenu.GetText( id );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strText = popupmenu.GetText( id )
 ```
 

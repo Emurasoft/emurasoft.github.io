@@ -6,13 +6,13 @@ Adds an item.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Add( strName, strDelimiter );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Add strName, strDelimiter
 ```
 

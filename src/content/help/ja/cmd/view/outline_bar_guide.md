@@ -26,12 +26,12 @@ EEID_OUTLINE_BAR_GUIDE (3874)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3874);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3874
 ```

@@ -26,12 +26,12 @@ EEID_CLEAR_UNDO_REDO_HISTORY (4063)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4063);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4063
 ```

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Smooth;
 object.Smooth = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Smooth
 object.Smooth = b
 ```

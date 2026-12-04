@@ -15,13 +15,13 @@ Upon opening one of the files, the following text should appear:
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text="EmEditor supports macros.";
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text="EmEditor supports macros."
 ```
 The above code uses the[Text Property](../selection/selection_text) and tells EmEditor to insert the text "EmEditor supports macros ."

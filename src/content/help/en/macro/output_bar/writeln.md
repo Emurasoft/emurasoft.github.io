@@ -6,13 +6,13 @@ Appends a string and a newline character to the Output Bar.
 
 ### \[JavaScript\]
 
-```
+```javascript
 OutputBar.writeln( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 OutputBar.writeln str
 ```
 

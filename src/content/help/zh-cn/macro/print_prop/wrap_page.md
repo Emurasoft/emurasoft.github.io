@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.WrapPage;
 object.WrapPage = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.WrapPage
 object.WrapPage = b
 ```

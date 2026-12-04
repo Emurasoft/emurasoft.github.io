@@ -6,14 +6,14 @@ Retrieves or sets the handle value of the window.
 
 ### \[JavaScript\]
 
-```
+```javascript
 h = wnd.hWnd;
 wnd.hWnd = h;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 h = wnd.hWnd
 wnd.hWnd = h
 ```

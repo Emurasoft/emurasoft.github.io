@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowSpaces;
 object.ShowSpaces = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowSpaces
 object.ShowSpaces = b
 ```

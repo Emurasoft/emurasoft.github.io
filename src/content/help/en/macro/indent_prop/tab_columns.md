@@ -8,14 +8,14 @@ Corresponds to the **Tab**
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.TabColumns;
 object.TabColumns = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.TabColumns
 object.TabColumns = n
 ```

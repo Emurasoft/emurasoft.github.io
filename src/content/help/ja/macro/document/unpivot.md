@@ -6,13 +6,13 @@ CSVデータを平らにして行に変換します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Unpivot( strSelect, strAttrLabel, strValueLabel, nFooter );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Unpivot strSelect, strAttrLabel, strValueLabel, nFooter
 ```
 
@@ -40,13 +40,13 @@ _nFooter_
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Unpivot( "2-", "Attribute", "Value", 1 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Unpivot( "2-", "Attribute", "Value", 1 )
 ```
 

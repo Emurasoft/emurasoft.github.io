@@ -25,12 +25,12 @@ EEID_SEL_TRIM_LEFT (4015)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4015);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4015
 ```

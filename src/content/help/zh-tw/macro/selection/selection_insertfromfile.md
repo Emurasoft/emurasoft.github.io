@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.InsertFromFile( strFileName, nEncoding, nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.InsertFromFile strFileName, nEncoding, nFlags
 ```
 

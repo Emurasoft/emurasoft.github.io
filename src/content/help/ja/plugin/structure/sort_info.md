@@ -2,7 +2,7 @@
 
 [EE\_SORT](../message/ee_sort) メッセージで使用します。
 
-```
+```cpp
 typedef struct _SORT_INFO {
 	UINT nVer;
 	UINT nFlags;

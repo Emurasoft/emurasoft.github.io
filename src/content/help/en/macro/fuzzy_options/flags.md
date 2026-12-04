@@ -17,14 +17,14 @@ The value must be zero or a combination of the following values.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = obj.Flags;
 obj.Flags = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = obj.Flags;
 obj.Flags = n;
 ```

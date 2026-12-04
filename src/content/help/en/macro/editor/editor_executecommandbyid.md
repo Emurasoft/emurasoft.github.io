@@ -6,13 +6,13 @@ Executes the command identified by an integer indicating the Command ID.
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID( nID );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID nID
 ```
 

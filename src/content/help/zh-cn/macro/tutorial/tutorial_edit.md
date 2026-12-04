@@ -6,13 +6,13 @@ EmEditor 会自动把最后的宏作为默认宏。所有，如果要编辑默�
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text="EmEditor supports macros.";
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text="EmEditor supports macros."
 ```
 上面的代码用[Text 属性](../selection/selection_text) 告诉 EmEditor 在当前光标位置处插入 "EmEditor supports macros." 文本。

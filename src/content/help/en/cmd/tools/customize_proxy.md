@@ -26,12 +26,12 @@ EEID_CUSTOMIZE_PROXY (9076)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9076);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9076
 ```

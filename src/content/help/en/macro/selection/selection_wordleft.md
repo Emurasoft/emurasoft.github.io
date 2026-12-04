@@ -6,13 +6,13 @@ Moves the cursor the specified number of words to the left.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.WordLeft( [ bExtend [, nCount ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.WordLeft [ bExtend [, nCount ] ]
 ```
 

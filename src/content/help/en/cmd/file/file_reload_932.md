@@ -36,12 +36,12 @@ EEID_FILE_RELOAD_932 (4263)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4263);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4263
 ```

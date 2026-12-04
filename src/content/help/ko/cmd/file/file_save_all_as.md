@@ -29,12 +29,12 @@ EEID_FILE_SAVE_ALL_AS (3843)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3843);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3843
 ```

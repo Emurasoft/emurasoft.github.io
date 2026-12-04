@@ -26,12 +26,12 @@ EEID_SET_DEFAULT_FONT_SIZE (3877)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3877);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3877
 ```

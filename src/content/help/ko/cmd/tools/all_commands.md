@@ -27,12 +27,12 @@ EEID_ALL_COMMANDS (4267)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4267);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4267
 ```

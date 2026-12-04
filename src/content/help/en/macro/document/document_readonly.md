@@ -6,14 +6,14 @@ Retrieves or sets whether the document is read-only.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bReadOnly = document.ReadOnly;
 document.ReadOnly = bReadOnly;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bReadOnly = document.ReadOnly
 document.ReadOnly = bReadOnly
 ```
@@ -22,14 +22,14 @@ document.ReadOnly = bReadOnly
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.ReadOnly )  alert( "The document is read-only" );
 else  alert( "The document is not read-only." );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.ReadOnly Then
 alert( "The document is read-only" )
 Else

@@ -4,7 +4,7 @@
 [Editor\_SetSelLength](../macro/editor_setsellength)
 內嵌函式。
 
-```
+```cpp
 EE_SET_SEL_LENGTH
 wParam = (WPARAM) (UINT) nLen;
 lParam = 0;

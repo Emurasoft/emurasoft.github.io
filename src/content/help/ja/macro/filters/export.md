@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Export( strFileName );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Export strFileName
 ```
 
@@ -26,7 +26,7 @@ TSV ファイルの完全パスを含むファイル名を指定します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 var filters = document.filters;
 if( filters.Count > 0 ) {
 filters.Export( "E:\\Test\\filter.tsv" );
@@ -35,7 +35,7 @@ filters.Export( "E:\\Test\\filter.tsv" );
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set filters = document.filters
 If filters.Count > 0 Then
 filters.Export "E:\\Test\\filter.tsv"

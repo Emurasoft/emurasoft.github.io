@@ -26,12 +26,12 @@ EEID_MARKDOWN_CLEAR (23276)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23276);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23276
 ```

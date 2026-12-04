@@ -25,12 +25,12 @@ EEID_ENCODE_BASE64_UTF8 (3942)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3942);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3942
 ```

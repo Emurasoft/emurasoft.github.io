@@ -25,12 +25,12 @@ EEID_FILTER_OUT_COLUMN (4012)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4012);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4012
 ```

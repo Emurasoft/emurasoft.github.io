@@ -29,12 +29,12 @@ EEID_RETRIEVE_REPLACE_TEXT (4446)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4446);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4446
 ```

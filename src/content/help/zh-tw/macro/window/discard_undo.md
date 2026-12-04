@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = DiscardUndo;
 DiscardUndo = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = DiscardUndo
 DiscardUndo = b
 ```

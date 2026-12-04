@@ -26,12 +26,12 @@ EEID_SAVE_AS_CRLF (4105)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4105);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4105
 ```

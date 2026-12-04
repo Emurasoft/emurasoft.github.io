@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = reg.SeparateCrLf;
 reg.SeparateCrLf = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = reg.SeparateCrLf;
 reg.SeparateCrLf = b;
 ```

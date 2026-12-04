@@ -3,7 +3,7 @@
 [Editor\_FindRegex 인라인 함수](../macro/editor_findregex)
 ( [EE\_FIND\_REGEX 메시지](../message/ee_find_regex))에 의해 사용됩니다.
 
-```
+```cpp
 typedef struct _FIND_REGEX_INFO {
 	size_t cbSize; // sizeof( FIND_REGEX_INFO )
 	UINT nFlags;

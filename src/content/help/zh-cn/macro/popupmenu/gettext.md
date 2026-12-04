@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 strText = popupmenu.GetText( id );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strText = popupmenu.GetText( id )
 ```
 

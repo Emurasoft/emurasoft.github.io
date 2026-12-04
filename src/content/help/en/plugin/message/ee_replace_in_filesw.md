@@ -4,7 +4,7 @@ Replaces a Unicode string in multiple files in the specified path. You can
 send this message explicitly or use the
 [Editor\_ReplaceInFilesW](../macro/editor_replaceinfilesw) or [Editor\_BatchReplaceInFiles](../macro/editor_batchreplaceinfiles) inline function.
 
-```
+```cpp
 EE_REPLACE_IN_FILESW
 wParam = 0;
 lParam = (LPARAM) (GREP_INFO_EX*) pGrepInfo;
@@ -12,7 +12,7 @@ lParam = (LPARAM) (GREP_INFO_EX*) pGrepInfo;
 
 Or
 
-```
+```cpp
 EE_REPLACE_IN_FILESW
 wParam = (WPARAM) (BATCH_GREP_INFO*) pBatchGrepInfo;
 lParam = (LPARAM) (FIND_REPLACE_INFO*) pBatchArray;

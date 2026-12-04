@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 doc = editor.Documents.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 doc = editor.Documents.Item( Index )
 ```
 
@@ -26,13 +26,13 @@ _Index_
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "Full Name for the first document: " + editor.Documents.Item(1).FullName );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "Full Name for the first document: " & editor.Documents.Item(1).FullName
 ```
 

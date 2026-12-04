@@ -3,7 +3,7 @@
 Runs a macro. You can send this message explicitly or by using the [Editor\_RunMacro](../macro/editor_runmacro)
 inline function.
 
-```
+```cpp
 EE_RUN_MACRO
 wParam = 0;
 lParam = (LPARAM) (RUN_MACRO_INFO*) pRMI;

@@ -2,7 +2,7 @@
 
 Used by [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) messages.
 
-```
+```cpp
 typedef struct _MANAGE_DUPLICATES_INFO {
 	UINT nVer;
 	UINT nFlags;

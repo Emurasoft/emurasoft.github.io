@@ -25,12 +25,12 @@ EEID_TAG_LINKS (23241)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.HighlightTag = !document.HighlightTag;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.HighlightTag = Not document.HighlightTag
 ```

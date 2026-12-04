@@ -3,7 +3,7 @@
 檢索選區的結尾字符位置。您能明確地發送該消息或用
 [Editor\_GetSelEnd](../macro/editor_getselend) 內嵌函式。
 
-```
+```cpp
 EE_GET_SEL_END
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

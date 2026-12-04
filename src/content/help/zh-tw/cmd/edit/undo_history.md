@@ -26,12 +26,12 @@ EEID_UNDO_HISTORY (3982)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3982);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3982
 ```

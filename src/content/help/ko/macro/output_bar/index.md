@@ -20,7 +20,7 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 OutputBar.Clear();
 OutputBar.writeln( "Hello!" );
 OutputBar.Visible = true;
@@ -29,7 +29,7 @@ OutputBar.SetFocus();
 
 ### \[VBScript\]
 
-```
+```vbscript
 OutputBar.Clear
 OutputBar.writeln "Hello!"
 OutputBar.Visible = True

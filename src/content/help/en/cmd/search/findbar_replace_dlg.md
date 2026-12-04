@@ -25,12 +25,12 @@ EEID_FINDBAR_REPLACE_DLG (4579)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4579);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4579
 ```

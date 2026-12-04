@@ -25,12 +25,12 @@ EEID_NEW_GROUP_MINIMIZE (4392)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4392);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4392
 ```

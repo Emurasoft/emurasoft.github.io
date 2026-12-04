@@ -25,12 +25,12 @@ EEID_MINIMAP_ENTIRE_MAP (3978)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3978);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3978
 ```

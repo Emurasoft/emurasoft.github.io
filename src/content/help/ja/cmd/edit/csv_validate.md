@@ -25,12 +25,12 @@ EEID_CSV_VALIDATE (3990)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3990);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3990
 ```

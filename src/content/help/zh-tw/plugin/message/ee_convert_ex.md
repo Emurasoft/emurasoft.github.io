@@ -2,7 +2,7 @@
 
 轉換字元。你能明確地發送該消息或用 [Editor\_Convert](../macro/editor_convert) 內嵌函式。
 
-```
+```cpp
 EE_CONVERT_EX
 wParam = (WPARAM) (CONVERT_INFO*)pInfo;
 lParam = 0;

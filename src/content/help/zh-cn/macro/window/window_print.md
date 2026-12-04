@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 print();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 print
 ```
 

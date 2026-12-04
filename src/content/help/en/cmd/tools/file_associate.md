@@ -27,12 +27,12 @@ EEID_FILE_ASSOCIATE (4223)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4223);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4223
 ```

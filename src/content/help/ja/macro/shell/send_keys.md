@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.SendKeys( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.SendKeys str
 ```
 
@@ -112,7 +112,7 @@ Shift を押しながら A を押して、そのあと Shift を押さないで 
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  // スクリーン座標 (10,20) で、マウスの左ボタンｎをクリックします。
 shell.SendKeys( "{MOVETO, 30 , 40}" );      // マウスをスクリーン座標 (30,40) に移動します。
 shell.SendKeys( "abc~" );                   // "abc" と入力して Enter を押します。
@@ -124,7 +124,7 @@ shell.SendKeys( "{VK65 DOWN}" );            // A キーを押し続�
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.SendKeys "{CLICK LEFT, 10 , 20}"      // スクリーン座標 (10,20) で、マウスの左ボタンｎをクリックします。
 shell.SendKeys "{MOVETO, 30 , 40}"          // マウスをスクリーン座標 (30,40) に移動します。
 shell.SendKeys "abc~"                       // "abc" と入力して Enter を押します。

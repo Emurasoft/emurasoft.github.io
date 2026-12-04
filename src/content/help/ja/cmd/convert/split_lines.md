@@ -26,12 +26,12 @@ EEID_SPLIT_LINES (4379)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Format(eeFormatSplitLines);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Format eeFormatSplitLines
 ```

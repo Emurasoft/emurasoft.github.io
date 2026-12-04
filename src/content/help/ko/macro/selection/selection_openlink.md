@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.OpenLink();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.OpenLink
 ```
 

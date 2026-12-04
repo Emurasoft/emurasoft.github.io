@@ -6,14 +6,14 @@ True if the font is formatted as Italic.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.Italic;
 item.Italic = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.Italic
 item.Italic = b
 ```

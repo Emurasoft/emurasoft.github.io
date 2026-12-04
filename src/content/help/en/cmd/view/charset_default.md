@@ -31,12 +31,12 @@ EEID_CHARSET_DEFAULT (8704)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8704);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8704
 ```

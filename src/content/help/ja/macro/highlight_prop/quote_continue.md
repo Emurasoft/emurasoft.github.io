@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.QuoteContinue;
 object.QuoteContinue = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.QuoteContinue
 object.QuoteContinue = b
 ```

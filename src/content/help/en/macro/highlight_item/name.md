@@ -6,14 +6,14 @@ Specifies the name of the object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.Name;
 item.Name = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.Name
 item.Name = b
 ```

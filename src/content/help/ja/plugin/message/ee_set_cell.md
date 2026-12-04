@@ -3,7 +3,7 @@
 CSV モードで指定するセルに文字列を設定します。このメッセージを直接送るか、または
 [Editor\_SetCell インライン関数](../macro/editor_setcell) を使うことができます。
 
-```
+```cpp
 EE_SET_CELL
 wParam = (WPARAM) (GET_CELL_INFO*) pGetCellInfo;
 lParam = (LPARAM) (LPWSTR) szString;

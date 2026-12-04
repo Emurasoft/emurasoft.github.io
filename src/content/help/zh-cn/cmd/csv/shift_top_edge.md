@@ -26,12 +26,12 @@ EEID_SHIFT_TOP_EDGE (4023)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4023);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4023
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCount = shell.windows.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCount = shell.windows.Count
 ```
 
@@ -20,13 +20,13 @@ nCount = shell.windows.Count
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "ウィンドウの数: " + shell.windows.Count );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "ウィンドウの数: " & shell.windows.Count
 ```
 

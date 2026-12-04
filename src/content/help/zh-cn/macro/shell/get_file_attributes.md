@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nAttr = shell.GetFileAttributes( strFile );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nAttr = shell.GetFileAttributes( strFile )
 ```
 
@@ -26,13 +26,13 @@ _strFile_
 
 ### \[JavaScript\]
 
-```
+```javascript
 nAttr = shell.GetFileAttributes( "C:\\\\Test\\\\file.txt" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" )
 ```
 

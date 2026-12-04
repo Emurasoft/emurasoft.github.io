@@ -6,13 +6,13 @@ Retrieves the number of Csv objects.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCount = editor.CsvList.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCount = editor.CsvList.Count
 ```
 
@@ -20,13 +20,13 @@ nCount = editor.CsvList.Count
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "Number of Csv objects: " + editor.CsvList.Count );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "Number of Csv objects: " & editor.CsvList.Count
 ```
 

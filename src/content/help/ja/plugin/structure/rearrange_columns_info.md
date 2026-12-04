@@ -2,7 +2,7 @@
 
 [EE\_REARRANGE\_COLUMNS メッセージ](../message/ee_rearrange_columns) で使用します。
 
-```
+```cpp
 typedef struct _REARRANGE_COLUMNS_INFO {
 	UINT cbSize;
 	UINT nColumnArraySize;

@@ -20,7 +20,7 @@ NoWrapList 集合提供一個集合的 [NoWrapItem 對象](../no_wrap_item/index
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.Config.NoWrap.List );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -30,7 +30,7 @@ alert( item.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.NoWrap.List
 alert item.Name
 Next

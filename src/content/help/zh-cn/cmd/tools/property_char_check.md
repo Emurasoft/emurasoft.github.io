@@ -26,12 +26,12 @@ EEID_PROPERTY_CHAR_CHECK (8981)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8981);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8981
 ```

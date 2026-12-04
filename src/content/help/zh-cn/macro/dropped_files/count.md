@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCount = DroppedFiles.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCount = DroppedFiles.Count
 ```
 

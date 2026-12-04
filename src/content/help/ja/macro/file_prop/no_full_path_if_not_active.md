@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.NoFullPathIfNotActiveProperty;
 object.NoFullPathIfNotActiveProperty = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.NoFullPathIfNotActiveProperty
 object.NoFullPathIfNotActiveProperty = b
 ```

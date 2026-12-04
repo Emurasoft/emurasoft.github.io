@@ -6,13 +6,13 @@ Retrieves the active string where the mouse pointer is hovered.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.ActiveString;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.ActiveString
 ```
 

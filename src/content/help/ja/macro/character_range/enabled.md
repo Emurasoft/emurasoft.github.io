@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = obj.Enabled;
 obj.Enabled = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = obj.Enabled;
 obj.Enabled = n;
 ```

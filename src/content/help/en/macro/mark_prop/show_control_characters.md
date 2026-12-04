@@ -8,14 +8,14 @@ Corresponds to the **Show**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowControlCharacters;
 object.ShowControlCharacters = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowControlCharacters
 object.ShowControlCharacters = b
 ```

@@ -26,12 +26,12 @@ EEID_NARROWING_TOGGLE (4456)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4456);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4456
 ```

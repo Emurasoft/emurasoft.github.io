@@ -13,7 +13,7 @@ FontList 集合提供 [FontItem 對象](../font_item/index) 的集合。
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.Config.Font.DisplayList );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -23,7 +23,7 @@ alert( item.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.Font.DisplayList
 alert item.Name
 Next

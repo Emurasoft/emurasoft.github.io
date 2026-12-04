@@ -13,7 +13,7 @@ DroppedFiles 集合在一個框架視窗中提供拖放的檔案名稱的集合�
 
 ### \[JavaScript\]
 
-```
+```javascript
 files = new Enumerator( DroppedFiles );
 for( ; !files.atEnd(); files.moveNext() ){
 alert( files.item() );
@@ -22,7 +22,7 @@ alert( files.item() );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each str In DroppedFiles
 alert str
 Next

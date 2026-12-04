@@ -25,12 +25,12 @@ EEID_PROPERTY_MARGIN (8960)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8960);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8960
 ```

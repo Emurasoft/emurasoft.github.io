@@ -10,14 +10,14 @@ VBScript에서 CreateObject 기능을 사용합니다.
 
 ### \[JavaScript\]
 
-```
+```javascript
 WshShell = new ActiveXObject( "WScript.Shell" );
 alert( WshShell.CurrentDirectory );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set WshShell = CreateObject( "WScript.Shell" )
 alert WshShell.CurrentDirectory
 ```

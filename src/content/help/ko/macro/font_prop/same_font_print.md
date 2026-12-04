@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.SameFontPrint;
 object.SameFontPrint = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.SameFontPrint
 object.SameFontPrint = b
 ```

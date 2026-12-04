@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 id = wnd.ThreadID;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 id = wnd.ThreadID
 ```
 

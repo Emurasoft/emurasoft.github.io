@@ -26,12 +26,12 @@ EEID_DOWN (4161)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.LineDown(false,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.LineDown false,1
 ```

@@ -26,12 +26,12 @@ EEID_EXTRACT_COLUMNS (3930)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3930);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3930
 ```

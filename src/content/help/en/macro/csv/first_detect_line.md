@@ -6,14 +6,14 @@ Corresponds to the **First line to detect** text box in the [**CSV** page](../..
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.FirstDetectLine;
 object.FirstDetectLine = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.FirstDetectLine
 object.FirstDetectLine = n
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 wndChild = wnd.FindWindow( strClass, strCaption );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wndChild = wnd.FindWindow( strClass, strCaption )
 ```
 
@@ -30,14 +30,14 @@ _strCaption_
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd = FindWindow( "EmEditorView", "" );
 alert( wnd.Caption );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd = FindWindow( "EmEditorView", "" )
 alert wnd.Caption
 ```

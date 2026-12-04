@@ -3,7 +3,7 @@
 Searches a string for a regular expression. You can send this message
 explicitly or use the [Editor\_FindRegex](../macro/editor_findregex) inline function.
 
-```
+```cpp
 EE_FIND_REGEX
 wParam = 0;
 lParam = (LPARAM) (FIND_REGEX_INFO_EX*) pFindRegexInfo;

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bSaved = document.Saved;
 document.Saved = bSaved;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bSaved = document.Saved
 document.Saved = bSaved
 ```
@@ -22,14 +22,14 @@ document.Saved = bSaved
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.Saved )  alert( "文書は変更されていません" );
 else  alert( "文書は変更されています" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.Saved Then
 alert( "文書は変更されていません" )
 Else

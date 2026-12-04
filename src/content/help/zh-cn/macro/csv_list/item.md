@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 doc = editor.CsvList.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 doc = editor.CsvList.Item( Index )
 ```
 
@@ -26,13 +26,13 @@ _Index_
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "第一个 Csv 对象的名称：" + editor.CsvList.Item(1).Name );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "第一个 Csv 对象的名称：" & editor.CsvList.Item(1).Name
 ```
 

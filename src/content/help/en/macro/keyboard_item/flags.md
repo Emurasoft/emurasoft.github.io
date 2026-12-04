@@ -6,14 +6,14 @@ Specifies the flags of the object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Flags;
 item.Flags = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Flags
 item.Flags = n
 ```

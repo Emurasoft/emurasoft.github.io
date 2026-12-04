@@ -6,13 +6,13 @@ Moves the cursor to the start of the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.StartOfDocument( [ bExtend ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.StartOfDocument [ bExtend ]
 ```
 

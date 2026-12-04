@@ -3,7 +3,7 @@
 檢索邊距大小。您能明確地發送該消息或用 [Editor\_GetMargin](../macro/editor_getmargin)
 內嵌函式。
 
-```
+```cpp
 EE_GET_MARGIN
 wParam = 0;
 lParam = 0;

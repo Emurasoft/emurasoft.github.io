@@ -7,13 +7,13 @@ including the path.
 
 ### \[JavaScript\]
 
-```
+```javascript
 strName = editor.FullName;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strName = editor.FullName
 ```
 
@@ -21,14 +21,14 @@ strName = editor.FullName
 
 ### \[JavaScript\]
 
-```
+```javascript
 strName = editor.FullName;
 alert( "The full name of EmEditor is " + strName + "." );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strName = editor.FullName
 alert "The full name of EmEditor is" & strName & "."
 ```

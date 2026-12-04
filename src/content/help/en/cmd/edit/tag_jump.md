@@ -29,12 +29,12 @@ EEID_TAG_JUMP (4147)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4147);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4147
 ```

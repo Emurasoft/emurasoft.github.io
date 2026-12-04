@@ -26,12 +26,12 @@ EEID_NEW_PROMPT (23252)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23252);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23252
 ```

@@ -8,14 +8,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bEnableTab = editor.EnableTab;
 editor.EnableTab = bEnableTab;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bEnableTab = editor.EnableTab
 editor.EnableTab = bEnableTab
 ```

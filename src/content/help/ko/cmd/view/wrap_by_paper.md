@@ -31,12 +31,12 @@ EEID_WRAP_BY_PAPER (4318)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4318);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4318
 ```

@@ -6,7 +6,7 @@ You can send this message explicitly or use the
 [Editor\_LogicalToSerial](../macro/editor_logicaltoserial)
 inline function.
 
-```
+```cpp
 EE_LOGICAL_TO_SERIAL
 wParam = 0;
 lParam = (LPARAM) (POINT_PTR*) pptLogical

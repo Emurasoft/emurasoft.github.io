@@ -6,13 +6,13 @@ EmEditor の実行ファイル emeditor.exe の完全パスとファイル名を
 
 ### \[JavaScript\]
 
-```
+```javascript
 strName = editor.FullName;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strName = editor.FullName
 ```
 
@@ -20,14 +20,14 @@ strName = editor.FullName
 
 ### \[JavaScript\]
 
-```
+```javascript
 strName = editor.FullName;
 alert( "EmEditor の完全パスは" + strName + "です。" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strName = editor.FullName
 alert "EmEditor の完全パスは" & strName & "です。"
 ```

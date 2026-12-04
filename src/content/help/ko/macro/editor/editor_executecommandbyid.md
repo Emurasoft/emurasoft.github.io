@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID( nID );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strName = editor.ExecuteCommandByID nID
 ```
 

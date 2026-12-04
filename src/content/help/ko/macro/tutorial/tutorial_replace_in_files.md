@@ -8,14 +8,14 @@
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ReplaceInFiles( "<H3>(.\*?)</H3>", "<H4>\\\1<H4>", "C:\\\web\\\\*.htm", eeFindReplaceRegExp
 \| eeReplaceBackup, eeEncodingSystemDefault, "\*.bak", "C:\\\Backup" );
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ReplaceInFiles "<H3>(.\*?)</H3>", "<H4>\\1<H4>", "C:\\web\\\*.htm", eeFindReplaceRegExp
 Or eeReplaceBackup, eeEncodingSystemDefault, "\*.bak", "C:\\Backup"
 ```

@@ -2,7 +2,7 @@
 
 Retrieves the text in the Output Bar. You can send this message explicitly or by using the [Editor\_GetOutputString](../macro/editor_getoutputstring) inline function.
 
-```
+```cpp
 EE_GET_OUTPUT_STRING
 wParam = (WPARAM) (UINT) cchBuf;
 lParam = (LPARAM) (LPWSTR) pBuf;

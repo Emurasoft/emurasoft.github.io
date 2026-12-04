@@ -25,12 +25,12 @@ EEID_ADD_TO_MARKERS (4560)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4560);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4560
 ```

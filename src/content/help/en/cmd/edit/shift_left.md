@@ -28,12 +28,12 @@ EEID_SHIFT_LEFT (4173)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.CharLeft(true,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.CharLeft true,1
 ```

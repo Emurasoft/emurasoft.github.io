@@ -13,7 +13,7 @@ Configs コレクションは、設定 ( [Config オブジェクト](../config/i
 
 ### \[JavaScript\]
 
-```
+```javascript
 cfgs = new Enumerator( editor.Configs );
 for( ; !cfgs.atEnd(); cfgs.moveNext() ){
 cfg = cfgs.item();
@@ -23,7 +23,7 @@ alert( cfg.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each cfg In editor.Configs
 alert cfg.Name
 Next

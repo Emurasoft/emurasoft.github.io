@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.DestructiveInsert( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.DestructiveInsert str
 ```
 

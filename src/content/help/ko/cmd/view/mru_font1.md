@@ -32,13 +32,13 @@ From EEID_MRU_FONT1 through ID_MRU_FONT1 + 63 (from 4736 through 4736 +
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4736 + i); // i is an integer from 0 through 63
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4736 + i   ' i is an integer from 0
 through 63
 ```

@@ -6,14 +6,14 @@ Corresponds to the **Show User-Defined Guides** check box in the [**Marks** page
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowUserDefinedGuides;
 object.ShowUserDefinedGuides = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowUserDefinedGuides
 object.ShowUserDefinedGuides = b
 ```

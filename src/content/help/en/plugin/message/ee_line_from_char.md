@@ -7,7 +7,7 @@ explicitly or use the
 [Editor\_LineFromChar](../macro/editor_linefromchar)
 inline function.
 
-```
+```cpp
 EE_LINE_FROM_CHAR
 wParam = (WPARAM) (int) nLogical;
 lParam = (LPARAM) (UINT) nSerialIndex;

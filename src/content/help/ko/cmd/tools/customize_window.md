@@ -29,12 +29,12 @@ EEID_CUSTOMIZE_WINDOW (9043)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9043);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9043
 ```

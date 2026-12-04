@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.NewFile();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.NewFile
 ```
 

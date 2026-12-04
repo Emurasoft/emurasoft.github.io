@@ -6,13 +6,13 @@ Retrieves the [**Regex** Object](../regex/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 reg = editor.regex;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set reg = editor.regex
 ```
 

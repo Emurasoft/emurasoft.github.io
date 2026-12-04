@@ -6,13 +6,13 @@ SQL においての JOIN 操作と同様な方法を使って、2個の CSV 文�
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect )
 ```
 

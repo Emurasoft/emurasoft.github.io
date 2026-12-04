@@ -26,12 +26,12 @@ EEID_INSERT_GRAVE (4303)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4303);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4303
 ```

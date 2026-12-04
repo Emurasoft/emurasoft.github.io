@@ -26,12 +26,12 @@ EEID_SEND_FEEDBACK (4058)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4058);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4058
 ```

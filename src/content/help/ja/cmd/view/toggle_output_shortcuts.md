@@ -25,12 +25,12 @@ EEID_TOGGLE_OUTPUT_SHORTCUTS (4549)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4549);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4549
 ```

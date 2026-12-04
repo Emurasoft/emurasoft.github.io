@@ -7,14 +7,14 @@ Corresponds to the **Check Spelling** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Enabled;
 object.Enabled = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Enabled
 object.Enabled = b
 ```

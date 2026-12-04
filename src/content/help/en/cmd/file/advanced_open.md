@@ -25,12 +25,12 @@ EEID_ADVANCED_OPEN (4051)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4051);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4051
 ```

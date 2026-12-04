@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = document.CellMode;
 document.CellMode = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = document.CellMode
 document.CellMode = b
 ```
@@ -22,14 +22,14 @@ document.CellMode = b
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.CellMode )  alert( "单元格选择模式." );
 else  alert( "不是单元格选择模式." );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.CellMode Then
 alert( "单元格选择模式." )
 Else

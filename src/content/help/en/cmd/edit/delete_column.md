@@ -26,12 +26,12 @@ EEID_DELETE_COLUMN (3962)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3962);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3962
 ```

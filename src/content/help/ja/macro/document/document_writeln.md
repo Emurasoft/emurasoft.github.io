@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.writeln( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.writeln str
 ```
 
@@ -26,13 +26,13 @@ _str_
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.writeln( "こんにちは" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.writeln "こんにちは"
 ```
 

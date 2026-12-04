@@ -24,12 +24,12 @@ EEID_HELP_INTERNET (3932)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3932);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3932
 ```

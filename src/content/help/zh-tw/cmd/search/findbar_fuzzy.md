@@ -26,12 +26,12 @@ EEID_FINDBAR_FUZZY (23236)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23236);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23236
 ```

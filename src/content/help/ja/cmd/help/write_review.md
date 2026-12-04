@@ -25,12 +25,12 @@ EEID_WRITE_REVIEW (4059)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4059);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4059
 ```

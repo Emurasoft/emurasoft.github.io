@@ -28,12 +28,12 @@ EEID_CUSTOMIZE_CSV_OPTIONS (9068)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9068);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9068
 ```

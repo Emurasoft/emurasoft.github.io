@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_MOUSE (9052)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9052);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9052
 ```

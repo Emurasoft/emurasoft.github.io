@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.AlwaysEnabled;
 object.AlwaysEnabled = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.AlwaysEnabled
 object.AlwaysEnabled = b
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = List.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = List.Count
 ```
 

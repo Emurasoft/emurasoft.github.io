@@ -6,13 +6,13 @@ Returns the column number of the cursor position.
 
 ### \[JavaScript\]
 
-```
+```javascript
 xPos = document.selection.GetActivePointX( nFlags [, iSel ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 xPos = document.selection.GetActivePointX( nFlags [, iSel ] )
 ```
 

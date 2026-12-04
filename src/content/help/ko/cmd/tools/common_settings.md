@@ -28,12 +28,12 @@ EEID_COMMON_SETTINGS (4222)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4222);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4222
 ```

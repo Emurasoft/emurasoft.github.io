@@ -25,12 +25,12 @@ EEID_SHIFT_RIGHT (4172)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.CharRight(true,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.CharRight true,1
 ```

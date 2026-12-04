@@ -25,12 +25,12 @@ EEID_SPELL_HYPERLINK (4520)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4520);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4520
 ```

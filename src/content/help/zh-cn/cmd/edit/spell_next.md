@@ -25,12 +25,12 @@ EEID_SPELL_NEXT (4554)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4554);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4554
 ```

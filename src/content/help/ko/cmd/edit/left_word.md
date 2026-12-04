@@ -25,12 +25,12 @@ EEID_LEFT_WORD (4159)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.WordLeft(false,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.WordLeft false,1
 ```

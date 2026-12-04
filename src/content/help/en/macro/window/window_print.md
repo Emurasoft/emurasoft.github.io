@@ -6,13 +6,13 @@ Displays the Print dialog box.
 
 ### \[JavaScript\]
 
-```
+```javascript
 print();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 print
 ```
 

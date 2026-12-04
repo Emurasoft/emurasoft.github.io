@@ -3,7 +3,7 @@
 [Editor\_MatchRegex 인라인 함수](../macro/editor_matchregex)
 ( [EE\_MATCH\_REGEX 메시지](../message/ee_match_regex))에 의해 사용됩니다.
 
-```
+```cpp
 typedef struct _MATCH_REGEX_INFO {
 	size_t cbSize; // sizeof( MATCH_REGEX_INFO )
 	UINT nFlags;

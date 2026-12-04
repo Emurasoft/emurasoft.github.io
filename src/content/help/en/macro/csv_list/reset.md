@@ -6,13 +6,13 @@ Resets the collection to default.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Reset();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Reset
 ```
 

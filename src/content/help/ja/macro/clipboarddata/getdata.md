@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 sData = clipboardData.getData( sDataFormat, [ iPos ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 sData = clipboardData.getData( sDataFormat, [ iPos ] )
 ```
 
@@ -37,13 +37,13 @@ _iPos_
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = clipboardData.getData("Text");
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = clipboardData.getData("Text")
 ```
 
@@ -51,7 +51,7 @@ str = clipboardData.getData("Text")
 
 ### \[JavaScript\]
 
-```
+```javascript
 menu = CreatePopupMenu();
 i = 0;
 do {
@@ -72,7 +72,7 @@ document.write( s );
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = clipboardData.getData("html");
 document.selection.Text = str;
 ```

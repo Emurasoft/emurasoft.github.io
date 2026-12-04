@@ -26,12 +26,12 @@ EEID_BOX_EXTEND_RIGHT (4025)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4025);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4025
 ```

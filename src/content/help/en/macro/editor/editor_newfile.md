@@ -6,13 +6,13 @@ Creates a new file.
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.NewFile();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.NewFile
 ```
 

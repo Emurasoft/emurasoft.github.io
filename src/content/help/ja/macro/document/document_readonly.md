@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bReadOnly = document.ReadOnly;
 document.ReadOnly = bReadOnly;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bReadOnly = document.ReadOnly
 document.ReadOnly = bReadOnly
 ```
@@ -22,14 +22,14 @@ document.ReadOnly = bReadOnly
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.ReadOnly )  alert( "文書は書き換え禁止です" );
 else  alert( "文書は書き換え禁止ではありません" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.ReadOnly Then
 alert( "文書は書き換え禁止です" )
 Else

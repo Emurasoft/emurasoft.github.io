@@ -29,12 +29,12 @@ From EEID_SELECT_DICTIONARY through EEID_SELECT_DICTIONARY + 255 (from 22016 thr
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(22016 + i);  // i is an integer from 0 through 255
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 22016 + i  ' i is an integer from 0 through 255
 ```

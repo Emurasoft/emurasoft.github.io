@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 OutputBar.writeln( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 OutputBar.writeln str
 ```
 

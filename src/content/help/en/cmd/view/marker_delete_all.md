@@ -26,12 +26,12 @@ EEID_MARKER_DELETE_ALL (4587)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4587);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4587
 ```

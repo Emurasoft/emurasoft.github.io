@@ -25,12 +25,12 @@ EEID_FILTERBAR_ADVANCED (3919)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3919);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3919
 ```

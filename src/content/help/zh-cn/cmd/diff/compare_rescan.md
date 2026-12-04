@@ -26,12 +26,12 @@ EEID_COMPARE_RESCAN (4494)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4494);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4494
 ```

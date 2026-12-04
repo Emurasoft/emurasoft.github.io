@@ -26,12 +26,12 @@ EEID_CLOSE_DESKTOP (3935)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3935);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3935
 ```

@@ -25,12 +25,12 @@ EEID_CONVERT_TO_FIXED_WIDTH (3883)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3883);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3883
 ```

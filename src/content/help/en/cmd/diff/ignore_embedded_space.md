@@ -25,12 +25,12 @@ EEID_IGNORE_EMBEDDED_SPACE (4500)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4500);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4500
 ```

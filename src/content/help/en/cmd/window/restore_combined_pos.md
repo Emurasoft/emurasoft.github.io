@@ -26,12 +26,12 @@ EEID_RESTORE_COMBINED_POS (4543)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4543);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4543
 ```

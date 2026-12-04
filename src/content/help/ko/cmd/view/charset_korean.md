@@ -31,12 +31,12 @@ EEID_CHARSET_KOREAN (8714)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8714);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8714
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.RefreshCommonSettings();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.RefreshCommonSettings
 ```
 

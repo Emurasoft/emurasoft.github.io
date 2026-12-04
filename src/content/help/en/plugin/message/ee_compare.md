@@ -3,7 +3,7 @@
 Compares two files. You can send this message explicitly or use
 the [Editor\_Compare](../macro/editor_compare) inline function.
 
-```
+```cpp
 EE_COMPARE
 wParam = (WPARAM) (COMPARE_INFO*) pCompareInfo;
 lParam = 0;

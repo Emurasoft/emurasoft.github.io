@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault )
 ```
 

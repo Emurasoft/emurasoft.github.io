@@ -6,13 +6,13 @@ Retrieves the [**FuzzyOptions** Object](../fuzzy_options/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 reg = editor.FuzzyOptions;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set reg = editor.FuzzyOptions
 ```
 

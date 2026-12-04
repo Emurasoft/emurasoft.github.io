@@ -6,14 +6,14 @@ Corresponds to the **Vertical Scroll Bar drop-down** list box in the [**Scroll**
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.VerticalBar;
 object.VerticalBar  = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.VerticalBar
 object.VerticalBar  = n
 ```

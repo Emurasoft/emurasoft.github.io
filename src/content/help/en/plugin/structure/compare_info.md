@@ -2,7 +2,7 @@
 
 Used by [EE\_COMPARE](../message/ee_compare) message.
 
-```
+```cpp
 typedef struct _COMPARE_INFO {
 	UINT cbSize;
 	UINT flags;

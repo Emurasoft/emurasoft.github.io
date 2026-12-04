@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.PreserveReturnsClipboard;
 object.PreserveReturnsClipboard = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.PreserveReturnsClipboard
 object.PreserveReturnsClipboard = b
 ```

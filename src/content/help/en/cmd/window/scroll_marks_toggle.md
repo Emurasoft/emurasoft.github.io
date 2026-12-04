@@ -25,12 +25,12 @@ EEID_SCROLL_MARKS_TOGGLE (3989)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3989);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3989
 ```

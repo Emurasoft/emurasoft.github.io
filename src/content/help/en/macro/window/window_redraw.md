@@ -6,14 +6,14 @@ Allows changes in EmEditor to be redrawn or prevents changes in EmEditor from be
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = Redraw;
 Redraw = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = Redraw
 Redraw = b;
 ```

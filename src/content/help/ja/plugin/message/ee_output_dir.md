@@ -3,7 +3,7 @@
 アウトプット バーにカレント ディレクトリを設定します。このメッセージを直接送るか、または
 [Editor\_OutputDir インライン関数](../macro/editor_outputdir) を使うことができます。
 
-```
+```cpp
 EE_OUTPUT_DIR
 wParam = 0;
 lParam = (LPARAM) (LPCWSTR) szCurrDir;

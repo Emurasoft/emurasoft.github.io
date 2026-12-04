@@ -7,14 +7,14 @@ Corresponds to the **Rename if the Same File Name Exists** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.RenameIfSameNameExists;
 object.RenameIfSameNameExists = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.RenameIfSameNameExists
 object.RenameIfSameNameExists = b
 ```

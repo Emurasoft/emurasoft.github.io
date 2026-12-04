@@ -35,14 +35,14 @@ From EEID_FILE_MRU_FILE1 through EEID_FILE_MRU_FILE1 + 63 (from 4609 through 460
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID (4609 + i);  // i is an integer from 0
 through 63
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4609 + i  ' i is an integer from 0 through
 63
 ```

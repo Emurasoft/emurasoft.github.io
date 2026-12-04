@@ -28,12 +28,12 @@ EEID_RIGHT_WORD (4158)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.WordRight(false,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.WordRight false,1
 ```

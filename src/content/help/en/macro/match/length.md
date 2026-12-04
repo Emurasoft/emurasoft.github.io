@@ -6,13 +6,13 @@ A read-only value that contains the total length of the matched string.
 
 ### \[JavaScript\]
 
-```
+```javascript
 l = m.Length;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 l = m.Length;
 ```
 

@@ -2,7 +2,7 @@
 
 用於 [EE\_REG\_SET\_VALUE 消息](../message/ee_reg_set_value)。
 
-```
+```cpp
 typedef struct _REG_SET_VALUE_INFO {
 	size_t cbSize;
 	DWORD dwKey;

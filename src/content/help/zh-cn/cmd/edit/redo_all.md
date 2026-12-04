@@ -26,12 +26,12 @@ EEID_REDO_ALL (3981)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3981);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3981
 ```

@@ -7,14 +7,14 @@ Corresponds to the **Tags** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.InTag;
 object.InTag = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.InTag
 object.InTag = b
 ```

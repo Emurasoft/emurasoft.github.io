@@ -7,14 +7,14 @@ signature (BOM) next time it saves the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bUnicodeSignature = document.UnicodeSignature;
 document.UnicodeSignature = bUnicodeSignature;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bUnicodeSignature = document.UnicodeSignature
 document.UnicodeSignature = bUnicodeSignature
 ```

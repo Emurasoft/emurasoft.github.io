@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Redo();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Redo
 ```
 

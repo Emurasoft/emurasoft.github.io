@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Format( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Format nFlags
 ```
 

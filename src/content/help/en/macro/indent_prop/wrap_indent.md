@@ -6,14 +6,14 @@ Corresponds to the **Wrap Indent** check box in the **[Tab/Index](../../dlg/prop
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.WrapIndent;
 object.WrapIndent = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.WrapIndent
 object.WrapIndent = b
 ```

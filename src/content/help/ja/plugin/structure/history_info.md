@@ -2,7 +2,7 @@
 
 [EVENT\_HISTORY イベント](../event/index) で使用します。
 
-```
+```cpp
 typedef struct _HISTORY_INFO {
 	size_t cbSize;
 	UINT nFlags;

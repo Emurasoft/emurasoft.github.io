@@ -25,12 +25,12 @@ EEID_INSERT_CEDILLA (4310)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4310);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4310
 ```

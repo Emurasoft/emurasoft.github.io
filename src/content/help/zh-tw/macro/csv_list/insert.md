@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Insert( Index, obj );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Insert Index, obj
 ```
 

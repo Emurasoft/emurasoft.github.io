@@ -25,12 +25,12 @@ EEID_PAGEDOWN (4163)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.PageDown(false,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.PageDown false,1
 ```

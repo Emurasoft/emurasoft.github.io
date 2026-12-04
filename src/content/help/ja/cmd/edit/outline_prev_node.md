@@ -25,12 +25,12 @@ EEID_OUTLINE_PREV_NODE (4416)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4416);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4416
 ```

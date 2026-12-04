@@ -3,7 +3,7 @@
 カーソル位置または垂直選択に番号を挿入します。このメッセージを直接送るか、または
 [Editor\_Numbering インライン関数](../macro/editor_numbering) を使うことができます。
 
-```
+```cpp
 EE_NUMBERING
 wParam = (WPARAM)(NUMBERING_INFO*)pNI;
 lParam = 0;

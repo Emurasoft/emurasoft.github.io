@@ -25,12 +25,12 @@ EEID_SHIFT_DOWN (4177)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.LineDown(true,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.LineDown true,1
 ```

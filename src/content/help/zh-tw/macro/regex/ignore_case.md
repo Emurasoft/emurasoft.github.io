@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = reg.IgnoreCase;
 reg.IgnoreCase = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = reg.IgnoreCase;
 reg.IgnoreCase = b;
 ```

@@ -25,12 +25,12 @@ EEID_SAVE_AS_LF (4107)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4107);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4107
 ```

@@ -25,12 +25,12 @@ EEID_PROPERTY_PRINT (8972)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8972);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8972
 ```

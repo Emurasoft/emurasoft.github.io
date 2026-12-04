@@ -2,7 +2,7 @@
 
 指定するコマンドIDを実行します。このメッセージを直接送るか、または [Editor\_ExecCommand インライン関数](../macro/editor_execcommand) を使うことができます。
 
-```
+```cpp
 EE_EXEC_COMMAND
 wParam = (WPARAM) (UINT) nCmdID;
 lParam = 0;

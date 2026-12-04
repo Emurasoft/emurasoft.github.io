@@ -27,12 +27,12 @@ EEID_FINDBAR_REG_EXP (4574)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4574);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4574
 ```

@@ -7,14 +7,14 @@ Corresponds to the **Allow Insert Control Character** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.AllowControlCharacter;
 object.AllowControlCharacter = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.AllowControlCharacter
 object.AllowControlCharacter = b
 ```

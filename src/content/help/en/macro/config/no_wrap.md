@@ -6,13 +6,13 @@ Retrieves the [NoWrapProp object](../no_wrap_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.NoWrap;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.NoWrap
 ```
 

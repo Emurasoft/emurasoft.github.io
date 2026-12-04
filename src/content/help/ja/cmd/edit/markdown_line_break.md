@@ -26,12 +26,12 @@ EEID_MARKDOWN_LINE_BREAK (23268)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23268);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23268
 ```

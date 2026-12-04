@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.NameUntitled;
 object.NameUntitled = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.NameUntitled
 object.NameUntitled = b
 ```

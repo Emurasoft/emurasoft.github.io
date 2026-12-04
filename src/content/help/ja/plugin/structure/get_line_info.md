@@ -4,7 +4,7 @@
 [Editor\_GetLineW](../macro/editor_getlinew) インライン関数 ( [EE\_GET\_LINEA](../message/ee_get_linea),
 [EE\_GET\_LINEW](../message/ee_get_linew) メッセージ) で使用します。
 
-```
+```cpp
 typedef struct _GET_LINE_INFO {
 	UINT_PTR cch;
 	UINT flags;

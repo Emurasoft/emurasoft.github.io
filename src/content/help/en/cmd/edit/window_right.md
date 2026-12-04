@@ -27,12 +27,12 @@ EEID_WINDOW_RIGHT (4294)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4294);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4294
 ```

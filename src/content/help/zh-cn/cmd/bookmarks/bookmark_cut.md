@@ -25,12 +25,12 @@ EEID_BOOKMARK_CUT (3852)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3852);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3852
 ```

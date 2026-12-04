@@ -2,7 +2,7 @@
 
 用于 [EE\_GET\_COLOR](../message/ee_get_color) 消息。
 
-```
+```cpp
 typedef struct _GET_COLOR_INFO {
 	UINT cbSize;
 	BOOL bFind;

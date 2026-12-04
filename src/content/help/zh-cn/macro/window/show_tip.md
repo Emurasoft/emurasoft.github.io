@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 ShowTip( strTip, flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 ShowTip strTip, flags
 ```
 

@@ -6,13 +6,13 @@ EmEditor の設定に応じて、レジストリまたは INI ファイルから
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = editor.GetProfileInt( nKey, strConfig, strEntry, nDefault );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = editor.GetProfileInt( nKey, strConfig, strEntry, nDefault )
 ```
 
@@ -50,7 +50,7 @@ _nDefault_
 
 ### \[JavaScript\]
 
-```
+```javascript
 nHigh = 0;
 nLow = 0;
 s = editor.GetProfileString( eeRegCommon, "", "FindFlag", "0" );

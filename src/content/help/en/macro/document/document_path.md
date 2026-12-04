@@ -6,13 +6,13 @@ Retrieves the path of the document without the file name.
 
 ### \[JavaScript\]
 
-```
+```javascript
 strPath = document.Path;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strPath = document.Path
 ```
 
@@ -20,13 +20,13 @@ strPath = document.Path
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( document.Path );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert document.Path
 ```
 

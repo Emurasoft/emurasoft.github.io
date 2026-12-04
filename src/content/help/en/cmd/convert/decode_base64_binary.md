@@ -26,12 +26,12 @@ EEID_DECODE_BASE64_BINARY (3943)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3943);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3943
 ```

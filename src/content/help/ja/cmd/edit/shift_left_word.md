@@ -26,12 +26,12 @@ EEID_SHIFT_LEFT_WORD (4175)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.WordLeft(true,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.WordLeft true,1
 ```

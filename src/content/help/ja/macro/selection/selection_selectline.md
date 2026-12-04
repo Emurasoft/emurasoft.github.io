@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectLine();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectLine
 ```
 

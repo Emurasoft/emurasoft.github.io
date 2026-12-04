@@ -25,12 +25,12 @@ EEID_LOCK_TOOLBARS (4341)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4341);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4341
 ```

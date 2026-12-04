@@ -2,7 +2,7 @@
 
 [Editor\_FindInFiles インライン関数](../macro/editor_findinfiles)、 [Editor\_ReplaceInFiles インライン関数](../macro/editor_replaceinfiles) ( [EE\_FIND\_IN\_FILESW メッセージ](../message/ee_find_in_filesw)、 [EE\_REPLACE\_IN\_FILESW メッセージ](../message/ee_replace_in_filesw)) で使用します。
 
-```
+```cpp
 typedef struct _GREP_INFO_EX {
 	size_t cbSize;
 	UINT nCP;

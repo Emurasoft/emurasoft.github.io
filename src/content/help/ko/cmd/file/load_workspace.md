@@ -27,12 +27,12 @@ EEID_LOAD_WORKSPACE (4329)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4329);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4329
 ```

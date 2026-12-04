@@ -25,12 +25,12 @@ EEID_TOGGLE_NOTIFICATIONS (4061)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4061);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4061
 ```

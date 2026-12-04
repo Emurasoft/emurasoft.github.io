@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.MailTo;
 object.MailTo = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.MailTo
 object.MailTo = b
 ```

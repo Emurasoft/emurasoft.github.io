@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 WebBar.SetFocus();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 WebBar.SetFocus
 ```
 

@@ -30,7 +30,7 @@ EEID_FAST_VIEW (23289)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.FastView = true;
 or
 document.FastView = false;
@@ -38,7 +38,7 @@ document.FastView = false;
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.FastView = True
 or
 document.FastView = False

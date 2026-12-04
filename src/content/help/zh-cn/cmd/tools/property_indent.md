@@ -26,12 +26,12 @@ EEID_PROPERTY_INDENT (8977)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8977);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8977
 ```

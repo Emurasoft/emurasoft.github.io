@@ -7,14 +7,14 @@ Corresponds to the **Show Line Numbers** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowLineNumbers;
 object.ShowLineNumbers = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowLineNumbers
 object.ShowLineNumbers = b
 ```

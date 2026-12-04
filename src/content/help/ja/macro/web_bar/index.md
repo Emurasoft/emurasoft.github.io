@@ -21,14 +21,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 WebBar.Open( "https://www.emeditor.com/" );
 WebBar.SetFocus();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 WebBar.Open "https://www.emeditor.com/"
 WebBar.SetFocus
 ```

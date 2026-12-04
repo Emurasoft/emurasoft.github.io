@@ -8,13 +8,13 @@ selection exists.
 
 ### \[JavaScript\]
 
-```
+```javascript
 NumOfSelections = document.selection.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 NumOfSelections = document.selection.Count
 ```
 

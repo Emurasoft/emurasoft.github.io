@@ -3,7 +3,7 @@
 Used by
 [EE\_UNPIVOT](../message/ee_unpivot) message.
 
-```
+```cpp
 typedef struct _UNPIVOT_INFO {
 	UINT cbSize;
 	UINT nFlags;

@@ -8,14 +8,14 @@ Corresponds to the **Line**
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.LineSpace;
 object.LineSpace = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.LineSpace
 object.LineSpace = n
 ```

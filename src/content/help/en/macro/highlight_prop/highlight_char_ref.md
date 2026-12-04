@@ -7,14 +7,14 @@ Corresponds to the **Highlight HTML/XML Character Reference and UCN** check box 
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.HighlightCharRef;
 object.HighlightCharRef = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.HighlightCharRef
 object.HighlightCharRef = b
 ```

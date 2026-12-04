@@ -27,12 +27,12 @@ EEID_NEXT_PANE_OR_BAR (4552)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4552);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4552
 ```

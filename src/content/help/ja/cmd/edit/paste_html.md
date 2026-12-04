@@ -25,12 +25,12 @@ EEID_PASTE_HTML (4071)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Paste(eeCopyHTML);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Paste eeCopyHTML
 ```

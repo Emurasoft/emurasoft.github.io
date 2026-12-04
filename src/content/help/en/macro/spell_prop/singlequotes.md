@@ -7,14 +7,14 @@ Corresponds to the **String Enclosed by Single Quotation Marks** check box in th
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.SingleQuotes;
 object.SingleQuotes = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.SingleQuotes
 object.SingleQuotes = b
 ```

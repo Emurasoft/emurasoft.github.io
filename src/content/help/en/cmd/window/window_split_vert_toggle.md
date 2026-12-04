@@ -30,12 +30,12 @@ EEID_WINDOW_SPLIT_VERT_TOGGLE (4386)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4386);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4386
 ```

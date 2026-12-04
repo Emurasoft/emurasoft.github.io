@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = object.EscapeCharacter;
 object.EscapeCharacter = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = object.EscapeCharacter
 object.EscapeCharacter = str
 ```

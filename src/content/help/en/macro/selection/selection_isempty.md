@@ -6,13 +6,13 @@ Indicates whether the anchor point is equal to the active point.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bEmpty = document.selection.IsEmpty;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bEmpty = document.selection.IsEmpty
 ```
 

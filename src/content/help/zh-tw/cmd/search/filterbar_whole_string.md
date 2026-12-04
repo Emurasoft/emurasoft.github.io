@@ -25,12 +25,12 @@ EEID_FILTERBAR_WHOLE_STRING (4032)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4032);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4032
 ```

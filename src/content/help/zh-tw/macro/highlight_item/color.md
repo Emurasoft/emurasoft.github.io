@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Color;
 item.Color = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Color
 item.Color = n
 ```

@@ -13,7 +13,7 @@ Documents 컬렉션은 프레임 창에 document 개체의 컬렉션을 제공�
 
 ### \[JavaScript\]
 
-```
+```javascript
 docs = new Enumerator( editor.Documents );
 for( ; !docs.atEnd(); docs.moveNext() ){
 doc = docs.item();
@@ -23,7 +23,7 @@ alert( doc.Name );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each doc In editor.Documents
 alert doc.FullName
 Next

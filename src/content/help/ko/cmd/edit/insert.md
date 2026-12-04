@@ -29,12 +29,12 @@ EEID_INSERT (4142)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.OverwriteMode = !document.selection.OverwriteMode;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.OverwriteMode = NOT document.selection.OverwriteMode
 ```

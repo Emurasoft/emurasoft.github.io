@@ -6,13 +6,13 @@ Returns the [**Windows** collection](../windows/index) that represents child win
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnds = wnd.Children;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnds = wnd.Children
 ```
 

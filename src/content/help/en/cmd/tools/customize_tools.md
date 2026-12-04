@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_TOOLS (4324)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4324);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4324
 ```

@@ -6,13 +6,13 @@ CSV 文書から指定する列を抽出して新規文書を作成します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.ExtractColumns( strColumns );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.ExtractColumns strColumns
 ```
 

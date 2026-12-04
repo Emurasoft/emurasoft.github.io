@@ -3,7 +3,7 @@
 지정된 위치의 표시 좌표를 장치 (클라이언트) 좌표로 변환합니다. 이 메시지를 명시적으로 보내거나
 [Editor\_ViewToDev](../macro/editor_viewtodev) 인라인 함수를 사용할 수 있습니다.
 
-```
+```cpp
 EE_VIEW_TO_DEV
 wParam = (WPARAM) (POINT_PTR*) pptView;
 lParam = (LPARAM) (POINT_PTR*) pptDev;

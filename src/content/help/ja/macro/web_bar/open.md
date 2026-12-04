@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 WebBar.Open( sURL );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 WebBar.Open sURL
 ```
 

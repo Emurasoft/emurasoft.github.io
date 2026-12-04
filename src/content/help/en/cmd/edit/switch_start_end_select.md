@@ -26,12 +26,12 @@ EEID_SWITCH_START_END_SELECT (3850)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3850);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3850
 ```

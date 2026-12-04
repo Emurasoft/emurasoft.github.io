@@ -2,7 +2,7 @@
 
 Retrieves the array of the shortcut keys. You can send this message explicitly or by using the [Editor\_GetAccelArray](../macro/editor_getaccelarray) inline function.
 
-```
+```cpp
 EE_GET_ACCEL_ARRAY
 wParam = (UINT) nBufSize;
 lParam = (ACCEL*) pAccel;

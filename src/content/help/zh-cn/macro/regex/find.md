@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 match  = reg.Find( strText );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 match  = reg.Find( strText )
 ```
 
@@ -30,7 +30,7 @@ _strText_
 
 ### \[JavaScript\]
 
-```
+```javascript
 re = editor.regex;
 re.Engine = eeExFindRegexOnigmo;
 re.Pattern = "[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\\.[A-Z]{2,}";
@@ -45,7 +45,7 @@ alert( "Found: FirstIndex = " + match.FirstIndex + " , Length = " + match.Length
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
 re.Pattern = "[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}"

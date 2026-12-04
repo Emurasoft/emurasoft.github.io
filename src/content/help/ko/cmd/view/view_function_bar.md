@@ -26,12 +26,12 @@ EEID_VIEW_FUNCTION_BAR (4448)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4448);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4448
 ```

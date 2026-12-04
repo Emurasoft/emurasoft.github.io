@@ -4,7 +4,7 @@ Used by
 [Editor\_GetMultiSel](../macro/editor_getmultisel)
 inline function ( [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) message).
 
-```
+```cpp
 typedef struct _SEL_INFO {
 	size_t cbSize;
 	POINT_PTR ptStart;

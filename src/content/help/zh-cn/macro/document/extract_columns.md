@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.ExtractColumns( strColumns );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.ExtractColumns strColumns
 ```
 

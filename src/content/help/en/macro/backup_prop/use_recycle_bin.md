@@ -8,14 +8,14 @@ Corresponds to the **Use**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.UseRecycleBin;
 object.UseRecycleBin = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.UseRecycleBin
 object.UseRecycleBin = b
 ```

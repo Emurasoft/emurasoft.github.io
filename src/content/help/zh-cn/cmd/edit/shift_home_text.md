@@ -26,12 +26,12 @@ EEID_SHIFT_HOME_TEXT (4297)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.StartOfLine(true,eeLineView | eeLineHomeText);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.StartOfLine true,eeLineView Or eeLineHomeText
 ```

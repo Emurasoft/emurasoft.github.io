@@ -3,7 +3,7 @@
 지정된 줄에 ANSI 텍스트를 검색합니다. 이 메시지를 명시적으로 보내거나
 [Editor\_GetLineA](../macro/editor_getlinea) 인라인 함수를 사용 할 수 있습니다.
 
-```
+```cpp
 EE_GET_LINEA
 wParam = (WPARAM) (GET_LINE_INFO*) pGetLineInfo;
 lParam = (LPARAM) (LPSTR) szString;

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 strDiffPath = editor.GetFastViewDiffPath( strFile );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strDiffPath = editor.GetFastViewDiffPath( strFile )
 ```
 
@@ -34,7 +34,7 @@ _strFile_
 
 ### \[JavaScript\]
 
-```
+```javascript
 sDiff = editor.GetFastViewDiffPath( document.FullName );
 fso = new ActiveXObject( "Scripting.FileSystemObject" );
 if( fso.FileExists( sDiff ) )  alert( "The diff file exists: " + sDiff );
@@ -42,7 +42,7 @@ if( fso.FileExists( sDiff ) )  alert( "The diff file exists: " + sDiff );
 
 ### \[VBScript\]
 
-```
+```vbscript
 sDiff = editor.GetFastViewDiffPath( document.FullName )
 Set fso = CreateObject( "Scripting.FileSystemObject" )
 If fso.FileExists( sDiff ) Then alert( "The diff file exists: " & sDiff )

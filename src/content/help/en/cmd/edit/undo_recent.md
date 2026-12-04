@@ -26,12 +26,12 @@ From EEID_UNDO_RECENT through EEID_UNDO_RECENT + 63 (from 22848 through 22848 + 
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(22848 + i); //i is an integer from 0 through 63
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 22848 + i 'i is an integer from 0 through 63
 ```

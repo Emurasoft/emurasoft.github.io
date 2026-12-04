@@ -31,12 +31,12 @@ EEID_WRAP_NONE (4208)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4208);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4208
 ```

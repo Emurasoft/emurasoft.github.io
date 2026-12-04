@@ -26,12 +26,12 @@ EEID_MOST_RECENT_CLOSED_FILE (4583)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4583);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4583
 ```

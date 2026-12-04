@@ -2,7 +2,7 @@
 
 Used by [Editor\_MatchRegex inline function](../macro/editor_matchregex) ( [EE\_MATCH\_REGEX message](../message/ee_match_regex)). This structure is obsolete. Newer plug-ins should use the [MATCH\_REGEX\_INFO\_EX structure](match_regex_info_ex) instead.
 
-```
+```cpp
 typedef struct _MATCH_REGEX_INFO {
 	size_t cbSize; // sizeof( MATCH_REGEX_INFO )
 	UINT nFlags;

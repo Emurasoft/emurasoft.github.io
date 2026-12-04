@@ -25,12 +25,12 @@ EEID_INSERT_SNIPPET1 から EEID_INSERT_SNIPPET1 + 1023 まで (30208 から 302
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(30208 + i); // i は 0 から 1023 までの整数
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 30208 + i   ' i は 0 から 1023 までの整数
 ```

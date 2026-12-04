@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 NumOfLines = document.selection.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 NumOfLines = document.selection.Count
 ```
 

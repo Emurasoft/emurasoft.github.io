@@ -26,12 +26,12 @@ EEID_FINDBAR_SEL_ONLY (4580)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4580);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4580
 ```

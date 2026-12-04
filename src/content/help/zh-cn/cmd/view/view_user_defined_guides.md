@@ -25,12 +25,12 @@ EEID_VIEW_USER_DEFINED_GUIDES (3863)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3863);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3863
 ```

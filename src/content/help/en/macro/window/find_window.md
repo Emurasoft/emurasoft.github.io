@@ -6,13 +6,13 @@ Finds the child [Window object](../window/index) by a class name and/or by a win
 
 ### \[JavaScript\]
 
-```
+```javascript
 wndChild = wnd.FindWindow( strClass, strCaption );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wndChild = wnd.FindWindow( strClass, strCaption )
 ```
 
@@ -30,14 +30,14 @@ Specifies the window name (title). If this parameter is empty, all window names 
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd = FindWindow( "EmEditorView", "" );
 alert( wnd.Caption );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd = FindWindow( "EmEditorView", "" )
 alert wnd.Caption
 ```

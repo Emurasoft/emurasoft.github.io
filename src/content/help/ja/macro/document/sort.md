@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Sort( strColumns, flags, strLocale );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Sort strColumns, flags, strLocale
 ```
 

@@ -28,12 +28,12 @@ EEID_INDENT (4358)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Indent();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Indent
 ```

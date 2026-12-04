@@ -28,12 +28,12 @@ EEID_CUSTOMIZE_OUTLINE (9054)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9054);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9054
 ```

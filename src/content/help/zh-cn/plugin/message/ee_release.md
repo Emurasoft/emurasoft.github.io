@@ -2,7 +2,7 @@
 
 递减插件的引用号。你能明确地发送该消息或用 [Editor\_Release](../macro/editor_release) 内联函数。
 
-```
+```cpp
 EE_RELEASE
 wParam = 0;
 lParam = (LPARAM)(HINSTANCE)hInstance;

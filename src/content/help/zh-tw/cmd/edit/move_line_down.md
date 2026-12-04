@@ -25,12 +25,12 @@ EEID_MOVE_LINE_DOWN (3859)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3859);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3859
 ```

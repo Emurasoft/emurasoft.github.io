@@ -27,14 +27,14 @@ EEID_EDIT_COPY_LINE (4192)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectLine();
 document.selection.Copy(eeCopyUnicode);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectLine
 document.selection.Copy eeCopyUnicode
 ```

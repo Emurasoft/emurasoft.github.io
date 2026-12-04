@@ -26,12 +26,12 @@ EEID_INSERT_CIRCUMFLEX (4305)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID (4305);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4305
 ```

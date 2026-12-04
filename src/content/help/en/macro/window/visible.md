@@ -6,13 +6,13 @@ Returns whether the window is visible.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = wnd.Visible;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = wnd.Visible
 ```
 

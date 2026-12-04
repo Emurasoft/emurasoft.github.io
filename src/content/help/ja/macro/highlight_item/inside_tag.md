@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.InsideTag;
 item.InsideTag = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.InsideTag
 item.InsideTag = b
 ```

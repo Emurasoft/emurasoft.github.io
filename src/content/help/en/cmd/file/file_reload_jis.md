@@ -35,12 +35,12 @@ EEID_FILE_RELOAD_JIS (4111)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4111);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4111
 ```

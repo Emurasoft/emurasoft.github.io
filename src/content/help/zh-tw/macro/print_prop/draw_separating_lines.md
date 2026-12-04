@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DrawSeparatingLines;
 object.DrawSeparatingLines = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DrawSeparatingLines
 object.DrawSeparatingLines = b
 ```

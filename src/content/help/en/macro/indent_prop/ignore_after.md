@@ -6,14 +6,14 @@ Corresponds to the **Ignore After (Regular Expression)** text box in the [**Tab/
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.IgnoreAfter;
 object.IgnoreAfter = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.IgnoreAfter
 object.IgnoreAfter = s
 ```

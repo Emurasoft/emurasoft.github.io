@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.SingleQuotes;
 object.SingleQuotes = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.SingleQuotes
 object.SingleQuotes = b
 ```

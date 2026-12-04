@@ -2,7 +2,7 @@
 
 カスタム ツール バーを開きます。このメッセージを直接送るか、または [Editor\_ToolbarOpen インライン関数](../macro/editor_toolbaropen) を使うことができます。
 
-```
+```cpp
 EE_TOOLBAR_OPEN
 wParam = 0;
 lParam = (LPARAM) (TOOLBAR_INFO*) pToolbarInfo;

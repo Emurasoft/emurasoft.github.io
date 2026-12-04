@@ -6,13 +6,13 @@ Moves the cursor the specified number of pages up in the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.PageUp( [ bExtend [, nCount ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.PageUp [ bExtend [, nCount ] ]
 ```
 

@@ -6,7 +6,7 @@
 [Editor\_OverwriteW](../macro/editor_overwritew) 인라인 함수를 사용할 수
 있습니다..
 
-```
+```cpp
 EE_INSERT_STRINGW
 wParam = nInsertType;
 lParam = (LPARAM) (LPCWSTR) szString;

@@ -2,7 +2,7 @@
 
 Used by [EE\_FIND\_REPLACE message](../message/ee_find_replace).
 
-```
+```cpp
 typedef struct _FIND_REPLACE_INFO {
 	UINT cbSize;
 	UINT64 nFlags;

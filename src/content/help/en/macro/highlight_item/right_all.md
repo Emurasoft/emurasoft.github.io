@@ -8,14 +8,14 @@ Corresponds to the **Highlight**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = item.RightAll;
 item.RightAll = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = item.RightAll
 item.RightAll = b
 ```

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 fs = document.filters;
 document.filters = fs;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set fs = document.filters
 document.filters = fs
 ```

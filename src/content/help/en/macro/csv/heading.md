@@ -6,14 +6,14 @@ Corresponds to the **Lines of headings** text box in the [**CSV** page](../../dl
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.Heading;
 object.Heading = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.Heading
 object.Heading = n
 ```

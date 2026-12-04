@@ -6,14 +6,14 @@ Retrieves or sets the number of lines for headings (non-scrollable area).
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = document.HeadingLines;
 document.HeadingLines = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = document.HeadingLines
 document.HeadingLines = n
 ```

@@ -26,12 +26,12 @@ EEID_SHIFT_TOP (4184)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.StartOfDocument(true);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.StartOfDocument true
 ```

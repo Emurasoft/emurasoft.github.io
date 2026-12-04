@@ -2,7 +2,7 @@
 
 重排 CSV 欄。你能明確地發送該消息或用 [Editor\_RearrangeColumns](../macro/editor_rearrangecolumns) 內嵌函式。
 
-```
+```cpp
 EE_REARRANGE_COLUMNS
 wParam = (WPARAM) (REARRANGE_COLULMNS_INFO*)pInfo;
 lParam = 0;

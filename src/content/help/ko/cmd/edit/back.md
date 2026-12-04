@@ -25,12 +25,12 @@ EEID_BACK (4186)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.DeleteLeft(1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.DeleteLeft 1
 ```

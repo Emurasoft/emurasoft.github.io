@@ -3,7 +3,7 @@
 스크롤 바 위치를 지정합니다. 이 메시지를 명시적으로 또는 [Editor\_SetScrollPos](../macro/editor_setscrollpos) 인라인 함수나 [Editor\_SetScrollPosEx](../macro/editor_setscrollposex) 인라인 함수를
 사용하여 보낼 수 있습니다.
 
-```
+```cpp
 EE_SET_SCROLL_POS
 wParam = (WPARAM) (BOOL) bCanMoveCursor;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

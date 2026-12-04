@@ -26,12 +26,12 @@ EEID_BOOKMARK_CLEAR (4323)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4323);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4323
 ```

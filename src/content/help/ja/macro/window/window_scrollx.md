@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 xPos = scrollX;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 xPos = scrollX
 ```
 

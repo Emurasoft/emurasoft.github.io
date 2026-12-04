@@ -2,7 +2,7 @@
 
 Used by [EE\_FILTER](../message/ee_filter) and [EE\_GET\_FILTER](../message/ee_get_filter) messages.
 
-```
+```cpp
 typedef struct _FILTER_INFO_EX {
 	UINT cbSize;
 	UINT64 flags;

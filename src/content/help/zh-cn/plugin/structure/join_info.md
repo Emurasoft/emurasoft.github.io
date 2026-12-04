@@ -2,7 +2,7 @@
 
 用于 [EE\_JOIN](../message/ee_join) 消息。
 
-```
+```cpp
 typedef struct _JOIN_INFO {
 	UINT cbSize;
 	UINT flags;

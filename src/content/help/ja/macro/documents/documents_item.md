@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 doc = editor.Documents.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 doc = editor.Documents.Item( Index )
 ```
 
@@ -26,13 +26,13 @@ _Index_
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "最初の文書のフルパス: " + editor.Documents.Item(1).FullName );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "最初の文書のフルパス: " & editor.Documents.Item(1).FullName
 ```
 

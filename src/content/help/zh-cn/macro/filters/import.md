@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Import( strFileName[, bAppend ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Import strFileName[, bAppend ]
 ```
 
@@ -30,7 +30,7 @@ _bAppend_
 
 ### \[JavaScript\]
 
-```
+```javascript
 var filters = document.filters;
 filters.Import( "E:\\Test\\filter.tsv" );
 document.filters = filters;
@@ -38,7 +38,7 @@ document.filters = filters;
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set filters = document.filters
 filters.Import "E:\\Test\\filter.tsv"
 document.filters = filters

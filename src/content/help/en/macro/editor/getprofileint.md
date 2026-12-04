@@ -7,13 +7,13 @@ settings.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = editor.GetProfileInt( nKey, strConfig, strEntry, nDefault );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = editor.GetProfileInt( nKey, strConfig, strEntry, nDefault )
 ```
 

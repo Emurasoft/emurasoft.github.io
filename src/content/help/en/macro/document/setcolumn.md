@@ -6,13 +6,13 @@ Sets a column of text in a CSV mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.SetColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.SetColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines )
 ```
 
@@ -55,7 +55,7 @@ the first and second columns and set as third column. A CSV document must be act
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.InsertColumn( 3 );
 nLines = document.GetLines() - 1;
 s3 = "";
@@ -72,7 +72,7 @@ document.SetColumn( 3, s3, "\n", eeAutoQuote );
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.InsertColumn 3
 nLines = document.GetLines() - 1
 s3 = ""

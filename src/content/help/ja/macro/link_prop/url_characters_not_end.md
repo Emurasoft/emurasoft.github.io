@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.URLCharactersNotEnd;
 object.URLCharactersNotEnd = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.URLCharacters
 object.URLCharacters = s
 ```

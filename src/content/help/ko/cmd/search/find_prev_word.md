@@ -26,12 +26,12 @@ EEID_FIND_PREV_WORD (4205)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.FindRepeat(eeFindRepeatPrevious \| eeFindRepeatWord);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.FindRepeat eeFindRepeatPrevious 또는 eeFindRepeatWord
 ```

@@ -2,7 +2,7 @@
 
 Used by [EE\_GET\_ATTR](../message/ee_get_attr) message.
 
-```
+```cpp
 typedef struct _ATTR_INFO {
 	size_t cbSize; // in
 	POINT_PTR ptLogical; // in

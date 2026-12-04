@@ -25,14 +25,14 @@ EEID_DELETE_RIGHT_LINE (4191)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.EndOfLine(true,eeLineLogical);
 document.selection.Delete(1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.EndOfLine true,eeLineLogical
 document.selection.Delete 1
 ```

@@ -28,12 +28,12 @@ EEID_PASTE_HISTORY (4454)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID (4454);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4454
 ```

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DoubleClickOnly;
 object.DoubleClickOnly = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DoubleClickOnly
 object.DoubleClickOnly = b
 ```

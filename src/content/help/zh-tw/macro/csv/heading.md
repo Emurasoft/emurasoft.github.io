@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.Heading;
 object.Heading = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.Heading
 object.Heading = n
 ```

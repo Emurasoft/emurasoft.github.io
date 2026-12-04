@@ -15,7 +15,7 @@ FontList コレクションは [FontItem オブジェクト](../font_item/index)
 
 次の例は、現在のフォントを "Consolas", 15 に設定します。
 
-```
+```javascript
 cfg = document.Config;
 fontprop = cfg.Font;
 displaylist = fontprop.DisplayList;
@@ -30,7 +30,7 @@ cfg.Save();
 
 次の例は、現在のフォントの名前とサイズを取得して表示します。
 
-```
+```javascript
 cfg = document.Config;
 fontprop = cfg.Font;
 displaylist = fontprop.DisplayList;
@@ -42,7 +42,7 @@ alert( ft.Name + ", " + ft.Size );
 次の例は、各フォント カテゴリーに対するフォントを取得します。
 The following retrieves the font for each font category.
 
-```
+```javascript
 list = new Enumerator( document.Config.Font.DisplayList );
 for( ; !list.atEnd(); list.moveNext() ){
     item = list.item();
@@ -52,7 +52,7 @@ for( ; !list.atEnd(); list.moveNext() ){
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.Font.DisplayList
     alert item.Name
 Next

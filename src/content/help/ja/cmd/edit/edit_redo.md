@@ -27,12 +27,12 @@ EEID_EDIT_REDO (4125)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Redo();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Redo
 ```

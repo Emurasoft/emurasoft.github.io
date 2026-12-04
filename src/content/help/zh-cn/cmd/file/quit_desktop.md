@@ -25,12 +25,12 @@ EEID_QUIT_DESKTOP (3936)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3936);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3936
 ```

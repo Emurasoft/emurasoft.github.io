@@ -25,12 +25,12 @@ EEID_TOGGLE_VALIDATION_BAR (4038)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4038);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4038
 ```

@@ -25,12 +25,12 @@ EEID_CSV_NEXT_CELL (4077)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4077);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4077
 ```

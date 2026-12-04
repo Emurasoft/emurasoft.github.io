@@ -2,7 +2,7 @@
 
 用於 [EE\_RUN\_MACRO](../message/ee_run_macro) 消息。
 
-```
+```cpp
 typedef struct _RUN_MACRO_INFO {
 	size_t cbSize;
 	LPCWSTR pszMacroFile;

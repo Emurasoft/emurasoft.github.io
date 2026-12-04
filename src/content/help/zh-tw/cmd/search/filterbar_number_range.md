@@ -25,12 +25,12 @@ EEID_FILTERBAR_NUMBER_RANGE (4013)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4013);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4013
 ```

@@ -29,6 +29,6 @@ editor.ExecuteCommandByID(3969);
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3969
 ```

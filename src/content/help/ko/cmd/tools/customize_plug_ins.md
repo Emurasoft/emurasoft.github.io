@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_PLUG_INS (4238)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4238);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4238
 ```

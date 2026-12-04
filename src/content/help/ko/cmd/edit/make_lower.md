@@ -25,12 +25,12 @@ EEID_MAKE_LOWER (4150)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.ChangeCase(eeCaseLowerCase);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.ChangeCase eeCaseLowerCase
 ```

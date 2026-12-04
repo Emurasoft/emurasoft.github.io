@@ -26,7 +26,7 @@ EEID_READ_ONLY (4113)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.ReadOnly=true;
 or
 document.ReadOnly=false;
@@ -34,7 +34,7 @@ document.ReadOnly=false;
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.ReadOnly=true
 or
 document.ReadOnly=false

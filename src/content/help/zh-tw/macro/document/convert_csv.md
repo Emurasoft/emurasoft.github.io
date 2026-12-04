@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.ConvertCsv( iDestMode, nFlags, strSepPos );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.ConvertCsv( iDestMode, nFlags, strSepPos );
 ```
 
@@ -55,13 +55,13 @@ Paris,France,101
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.ConvertCsv( 1, 0, "7,8" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.ConvertCsv 1, 0, "7,8"
 ```
 

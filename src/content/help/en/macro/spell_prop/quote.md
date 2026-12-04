@@ -7,14 +7,14 @@ Corresponds to the **Quoted Lines** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Quote;
 object.Quote = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Quote
 object.Quote = b
 ```

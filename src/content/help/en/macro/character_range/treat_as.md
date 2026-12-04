@@ -6,14 +6,14 @@ Specifies the character to be substituted for. If -1 is specified, the specified
 
 ### \[JavaScript\]
 
-```
+```javascript
 c = item.TreatAs;
 item.TreatAs = c;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 c = item.TreatAs
 item.TreatAs = c
 ```

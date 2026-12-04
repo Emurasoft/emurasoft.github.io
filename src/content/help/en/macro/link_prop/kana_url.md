@@ -7,14 +7,14 @@ Corresponds to the **Recognize**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.KanaURL;
 object.KanaURL = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.KanaURL
 object.KanaURL = b
 ```

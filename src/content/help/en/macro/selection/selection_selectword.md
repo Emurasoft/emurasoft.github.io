@@ -6,13 +6,13 @@ Selects an entire word at the cursor.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectWord();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectWord
 ```
 

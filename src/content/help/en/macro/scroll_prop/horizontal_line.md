@@ -6,14 +6,14 @@ Corresponds to the **Horizontal Line** check box in the [**Scroll** page](../../
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.HorizontalLine;
 object.HorizontalLine = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.HorizontalLine
 object.HorizontalLine = b
 ```

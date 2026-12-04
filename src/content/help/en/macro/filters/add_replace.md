@@ -6,13 +6,13 @@ Adds an item for a replace.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.AddReplace( strFind, strReplace, nFlags, nExFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.AddReplace( strFind, strReplace, nFlags, nExFlags )
 ```
 

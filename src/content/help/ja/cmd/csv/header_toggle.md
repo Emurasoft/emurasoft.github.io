@@ -25,12 +25,12 @@ EEID_HEADER_TOGGLE (3985)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3985);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3985
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Association;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 obj = object.Association
 ```
 

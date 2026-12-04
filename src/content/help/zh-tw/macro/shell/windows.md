@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnds = shell.windows;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnds = shell.windows
 ```
 

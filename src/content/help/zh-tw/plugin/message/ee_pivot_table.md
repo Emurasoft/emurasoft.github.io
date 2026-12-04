@@ -2,7 +2,7 @@
 
 在 CSV 文檔中建立樞紐分析表。你能明確地發送該消息或用 [Editor\_PivotTable](../macro/editor_pivottable) 內嵌函式。
 
-```
+```cpp
 EE_PIVOT_TABLE
 wParam = (WPARAM)(PIVOT_TABLE_INFO*)pInfo;
 lParam = 0;

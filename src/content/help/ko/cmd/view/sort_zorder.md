@@ -29,12 +29,12 @@ EEID_SORT_ZORDER (4401)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4401);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4401
 ```

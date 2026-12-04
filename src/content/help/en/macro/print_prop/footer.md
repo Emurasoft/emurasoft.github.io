@@ -6,14 +6,14 @@ Corresponds to the **Footer** text box in the [**Print** page](../../dlg/proper
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.Footer;
 object.Footer = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.Footer
 object.Footer = s
 ```

@@ -6,13 +6,13 @@ CSV モードで指定された列を削除します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.DeleteColumn( iColumn, [ iColumn2 ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.DeleteColumn iColumn, [ iColumn2 ]
 ```
 
@@ -32,13 +32,13 @@ _iColumn2_
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.DeleteColumn( 3, 5 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.DeleteColumn 3, 5
 ```
 

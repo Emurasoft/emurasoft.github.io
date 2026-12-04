@@ -7,14 +7,14 @@ Corresponds to the **Header** text box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.Header;
 object.Header = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.Header
 object.Header = s
 ```

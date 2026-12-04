@@ -25,12 +25,12 @@ EEID_VIEW_RETURN (4532)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4532);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4532
 ```

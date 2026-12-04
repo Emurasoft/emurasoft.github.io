@@ -5,7 +5,7 @@ this message explicitly or use the
 [Editor\_SetSelView](../macro/editor_setselview)
 inline function.
 
-```
+```cpp
 EE_SET_SEL_VIEW
 wParam = (WPARAM) (POINT_PTR*) pptSelStart;
 lParam = (LPARAM) (POINT_PTR*) pptSelEnd;

@@ -26,12 +26,12 @@ EEID_SORT_MULTI (3903)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3903);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3903
 ```

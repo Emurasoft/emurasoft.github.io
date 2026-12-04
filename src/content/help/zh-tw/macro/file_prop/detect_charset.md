@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DetectCharset;
 object.DetectCharset = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DetectCharset
 object.DetectCharset = b
 ```

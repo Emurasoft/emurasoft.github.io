@@ -6,13 +6,13 @@ Opens a web site of the specified URL.
 
 ### \[JavaScript\]
 
-```
+```javascript
 WebBar.Open( sURL );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 WebBar.Open sURL
 ```
 

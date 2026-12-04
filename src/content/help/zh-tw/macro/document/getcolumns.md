@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = document.GetColumns();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = document.GetColumns()
 ```
 

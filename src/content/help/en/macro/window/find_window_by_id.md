@@ -6,13 +6,13 @@ Finds the child window object by the window identifier.
 
 ### \[JavaScript\]
 
-```
+```javascript
 wndChild = wnd.FindWindowByID( id );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wndChild = wnd.FindWindowByID( id )
 ```
 

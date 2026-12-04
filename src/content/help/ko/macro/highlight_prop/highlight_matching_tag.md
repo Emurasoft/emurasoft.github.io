@@ -7,14 +7,14 @@ Corresponds to the **Highlight**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.HighlightMatchingTag;
 object.HighlightMatchingTag = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.HighlightMatchingTag
 object.HighlightMatchingTag = b
 ```

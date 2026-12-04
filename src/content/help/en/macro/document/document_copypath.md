@@ -6,13 +6,13 @@ Copies the path of the document without its file name to the Clipboard.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.CopyPath();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.CopyPath
 ```
 

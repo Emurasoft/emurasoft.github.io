@@ -4,7 +4,7 @@
 [Editor\_InsertStringA 巨集](../macro/editor_insertstringa)， [Editor\_InsertA 巨集](../macro/editor_inserta)，或
 [Editor\_OverwriteA](../macro/editor_overwritea) 內嵌函式。
 
-```
+```cpp
 EE_INSERT_STRINGA
 wParam = nInsertType;
 lParam = (LPARAM) (LPCSTR) szString;

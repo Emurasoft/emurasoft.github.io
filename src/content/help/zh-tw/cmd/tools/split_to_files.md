@@ -25,12 +25,12 @@ EEID_SPLIT_TO_FILES (4606)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4606);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4606
 ```

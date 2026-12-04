@@ -26,12 +26,12 @@ EEID_VIEW_STATUS_BAR (4212)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4212);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4212
 ```

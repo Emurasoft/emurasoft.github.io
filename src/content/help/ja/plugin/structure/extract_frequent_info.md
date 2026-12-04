@@ -2,7 +2,7 @@
 
 [EE\_EXTRACT\_FREQUENT メッセージ](../message/ee_extract_frequent) で使用します。
 
-```
+```cpp
 typedef struct _EXTRACT_FREQUENT_INFO {
 	UINT cbSize;
 	UINT nType;

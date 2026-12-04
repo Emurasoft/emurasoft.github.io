@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( strMessage, strMessage2 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert strMessage, strMessage2
 ```
 

@@ -6,13 +6,13 @@ EmEditor の設定に応じて、レジストリまたは INI ファイルに、
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.WriteProfileString( nKey, strConfig, strEntry, strData );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.WriteProfileString nKey, strConfig, strEntry, strData
 ```
 
@@ -58,7 +58,7 @@ _nType_
 
 ### \[JavaScript\]
 
-```
+```javascript
 nLow = 0x02000183;
 nHigh = 0x00000004;
 s64 = "0x" + nHigh.toString(16) + ("00000000" + nLow.toString(16)).slice(-8);

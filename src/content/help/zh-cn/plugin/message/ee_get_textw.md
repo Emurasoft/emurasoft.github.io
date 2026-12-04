@@ -2,7 +2,7 @@
 
 检索文档文本。如果文档包含超过 `0x7ffffffe` 个 UTF-16 代码单元，则文本会被截断为该长度。你可以显式发送此消息，或使用 [Editor_GetTextW](../macro/editor_gettextw) 内联函数。
 
-```
+```cpp
 EE_GET_TEXTW
 wParam = (WPARAM) (UINT) nBufferSize;
 lParam = (LPARAM) (LPWSTR) szBuffer;

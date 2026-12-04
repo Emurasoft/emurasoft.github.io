@@ -25,12 +25,12 @@ EEID_FILTERBAR_FUZZY (23235)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23235);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23235
 ```

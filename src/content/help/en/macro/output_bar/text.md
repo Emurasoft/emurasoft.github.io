@@ -6,13 +6,13 @@ Retrieves the entire text in the Output Bar.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = OutputBar.Text;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = OutputBar.Text
 ```
 

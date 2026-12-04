@@ -26,12 +26,12 @@ EEID_SAVE_WORKSPACE_QUIT_DESKTOP (3938)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3938);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3938
 ```

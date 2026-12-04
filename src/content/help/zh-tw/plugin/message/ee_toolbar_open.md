@@ -2,7 +2,7 @@
 
 打開自訂工具列。您能明確地發送該消息或用 [Editor\_ToolbarOpen](../macro/editor_toolbaropen) 內嵌函式。
 
-```
+```cpp
 EE_TOOLBAR_OPEN
 wParam = 0;
 lParam = (LPARAM) (TOOLBAR_INFO*) pToolbarInfo;

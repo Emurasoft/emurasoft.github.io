@@ -6,13 +6,13 @@ Inserts the contents of the specified file at the cursor position.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.InsertFromFile( strFileName, nEncoding, nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.InsertFromFile strFileName, nEncoding, nFlags
 ```
 

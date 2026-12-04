@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 outbar = OutputBar;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set outbar = OutputBar
 ```
 

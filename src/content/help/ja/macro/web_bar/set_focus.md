@@ -6,13 +6,13 @@ Webブラウザーにキーボード フォーカスを設定します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 WebBar.SetFocus();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 WebBar.SetFocus
 ```
 

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Keyboard;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 obj = object.Keyboard
 ```
 

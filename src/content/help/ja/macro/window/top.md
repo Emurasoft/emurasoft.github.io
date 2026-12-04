@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 y = wnd.Top;
 wnd.Top = y;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 y = wnd.Top
 wnd.Top = y
 ```

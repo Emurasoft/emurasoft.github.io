@@ -6,13 +6,13 @@ Scrolls the window to the specified position.
 
 ### \[JavaScript\]
 
-```
+```javascript
 scrollTo( x, y);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 scrollTo x, y
 ```
 

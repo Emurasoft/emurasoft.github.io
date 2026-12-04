@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.URL;
 object.URL = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.URL
 object.URL = b
 ```

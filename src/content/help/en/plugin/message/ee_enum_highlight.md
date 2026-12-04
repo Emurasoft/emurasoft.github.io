@@ -3,7 +3,7 @@
 Enumerates highlighted strings. You can send this message
 explicitly or use the [Editor\_EnumHighlight](../macro/editor_enumhighlight) inline function.
 
-```
+```cpp
 EE_ENUM_HIGHLIGHT
 wParam = (WPARAM) (size_t) cchBuf;
 lParam = (LPARAM) (LPWSTR) pBuf;

@@ -6,13 +6,13 @@ Returns the [**DroppedFiles** Object](../dropped_files/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = DroppedFiles;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = DroppedFiles
 ```
 

@@ -26,12 +26,12 @@ EEID_SHOW_MARKDOWN_BAR (23274)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23274);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23274
 ```

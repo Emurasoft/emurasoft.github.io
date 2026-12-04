@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_UPDATE (9064)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9064);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9064
 ```

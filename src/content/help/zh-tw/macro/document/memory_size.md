@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = document.MemorySize;
 document.MemorySize = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = document.MemorySize
 document.MemorySize = n
 ```

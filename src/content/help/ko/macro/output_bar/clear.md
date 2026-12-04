@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 OutputBar.Clear();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 OutputBar.Clear
 ```
 

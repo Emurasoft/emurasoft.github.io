@@ -6,14 +6,14 @@ Sets or retrieves the fuzzy matching flag. This special flag uses fuzzy matching
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = reg.Fuzzy;
 reg.Fuzzy = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = reg.Fuzzy;
 reg.Fuzzy = b;
 ```

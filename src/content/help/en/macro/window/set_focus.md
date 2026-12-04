@@ -6,13 +6,13 @@ Sets the keyboard focus to the window.
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd.SetFocus();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd.SetFocus
 ```
 

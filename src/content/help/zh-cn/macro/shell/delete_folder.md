@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.DeleteFolder( strFolder );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.DeleteFolder strFolder
 ```
 
@@ -26,13 +26,13 @@ _strFolder_
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.DeleteFolder( "C:\\\\Test\\\\folder" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.DeleteFolder "C:\\Test\\folder"
 ```
 

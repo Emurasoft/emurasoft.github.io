@@ -25,12 +25,12 @@ EEID_INSERT_TILDE (4306)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4306);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4306
 ```

@@ -7,14 +7,14 @@ Corresponds to the **Unspecified Text** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Rest;
 object.Rest = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Rest
 object.Rest = b
 ```

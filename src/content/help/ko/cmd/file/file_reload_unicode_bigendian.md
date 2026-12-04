@@ -28,12 +28,12 @@ EEID_FILE_RELOAD_UNICODE_BIGENDIAN (4261)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4261);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4261
 ```

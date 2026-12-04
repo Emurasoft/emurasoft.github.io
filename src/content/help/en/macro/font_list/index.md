@@ -15,7 +15,7 @@ FontList collection provides a collection of [FontItem objects](../font_item/ind
 
 The following example sets the current font as "Consolas", 15.
 
-```
+```javascript
 cfg = document.Config;
 fontprop = cfg.Font;
 displaylist = fontprop.DisplayList;
@@ -30,7 +30,7 @@ cfg.Save();
 
 The following example retrieves and displays the current font name and size.
 
-```
+```javascript
 cfg = document.Config;
 fontprop = cfg.Font;
 displaylist = fontprop.DisplayList;
@@ -41,7 +41,7 @@ alert( ft.Name + ", " + ft.Size );
 
 The following retrieves the font for each font category.
 
-```
+```javascript
 list = new Enumerator( document.Config.Font.DisplayList );
 for( ; !list.atEnd(); list.moveNext() ){
     item = list.item();
@@ -53,7 +53,7 @@ for( ; !list.atEnd(); list.moveNext() ){
 
 The following retrieves the font for each font category.
 
-```
+```vbscript
 For Each item In document.Config.Font.DisplayList
     alert item.Name
 Next

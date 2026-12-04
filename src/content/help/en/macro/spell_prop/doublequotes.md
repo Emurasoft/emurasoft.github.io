@@ -7,14 +7,14 @@ Corresponds to the **String Enclosed by Double Quotation Marks** check box in th
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DoubleQuotes;
 object.DoubleQuotes = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DoubleQuotes
 object.DoubleQuotes = b
 ```

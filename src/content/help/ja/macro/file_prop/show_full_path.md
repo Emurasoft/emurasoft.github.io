@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowFullPath;
 object.ShowFullPath = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.ShowFullPath
 object.ShowFullPath = b
 ```

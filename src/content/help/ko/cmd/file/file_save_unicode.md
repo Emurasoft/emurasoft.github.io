@@ -27,12 +27,12 @@ EEID_FILE_SAVE_UNICODE (4254)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4254);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4254
 ```

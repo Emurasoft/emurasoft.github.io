@@ -25,12 +25,12 @@ EEID_WINDOW_ALWAYS_TOP_OFF (4344)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4344);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4344
 ```

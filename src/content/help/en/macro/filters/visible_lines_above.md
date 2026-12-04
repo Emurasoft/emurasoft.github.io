@@ -6,14 +6,14 @@ Specifies the number of visible lines above the matched lines.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = list.VisibleLinesAbove;
 list.VisibleLinesAbove = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = list.VisibleLinesAbove
 list.VisibleLinesAbove = n
 ```

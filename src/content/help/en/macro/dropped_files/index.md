@@ -13,7 +13,7 @@ DroppedFiles collection provides a collection of the names of dropped files in a
 
 ### \[JavaScript\]
 
-```
+```javascript
 files = new Enumerator( DroppedFiles );
 for( ; !files.atEnd(); files.moveNext() ){
 alert( files.item() );
@@ -22,7 +22,7 @@ alert( files.item() );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each str In DroppedFiles
 alert str
 Next

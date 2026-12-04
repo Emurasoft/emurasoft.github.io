@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Untabify();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Untabify
 ```
 

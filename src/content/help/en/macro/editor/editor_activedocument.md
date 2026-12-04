@@ -6,13 +6,13 @@ Retrieves the [Document Object](../document/index) for the current document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 doc = editor.ActiveDocument;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set doc = editor.ActiveDocument
 ```
 

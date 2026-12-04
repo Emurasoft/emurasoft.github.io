@@ -2,7 +2,7 @@
 
 用于 [EE\_FIND\_REPLACE 消息](../message/ee_find_replace)。
 
-```
+```cpp
 typedef struct _BATCH_INFO {
 	UINT cbSize;
 	UINT nBatchCount;

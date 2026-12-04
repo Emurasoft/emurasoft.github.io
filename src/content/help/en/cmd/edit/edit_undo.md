@@ -31,12 +31,12 @@ EEID_EDIT_UNDO (4124)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Undo();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Undo
 ```

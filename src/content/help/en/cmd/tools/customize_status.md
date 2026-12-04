@@ -28,12 +28,12 @@ EEID_CUSTOMIZE_STATUS (9045)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9045);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9045
 ```

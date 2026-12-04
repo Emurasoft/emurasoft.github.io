@@ -25,12 +25,12 @@ EEID_CONVERT_TO_SV から EEID_CONVERT_TO_SV + 63 まで (22656 から 22656 + 6
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(22656 + i);  // i は 0 から 63 までの整数
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 22656  ' i は 0 から 63 までの整数
 ```

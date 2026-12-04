@@ -14,7 +14,7 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 menu = CreatePopupMenu();
 submenu = CreatePopupMenu();
 menu.Add( "menu 1", 1 );
@@ -31,7 +31,7 @@ alert( menu.GetText( result ) );
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set menu = CreatePopupMenu
 Set submenu = CreatePopupMenu
 menu.Add "menu 1", 1

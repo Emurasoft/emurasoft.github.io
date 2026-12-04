@@ -8,14 +8,14 @@ Corresponds to the **Characters**
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.URLCharactersNotEnd;
 object.URLCharactersNotEnd = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.URLCharactersNotEnd
 object.URLCharactersNotEnd = s
 ```

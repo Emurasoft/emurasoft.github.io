@@ -28,12 +28,12 @@ EEID_FAST_VIEW_DISCARD_DIFF (23293)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23293);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23293
 ```

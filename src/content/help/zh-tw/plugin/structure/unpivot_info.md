@@ -2,7 +2,7 @@
 
 用於 [EE\_UNPIVOT](../message/ee_unpivot) 消息中。
 
-```
+```cpp
 typedef struct _UNPIVOT_INFO {
 	UINT cbSize;
 	UINT nFlags;

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 yPos = document.selection.GetBottomPointY( nFlags [, iSel ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 yPos = document.selection.GetBottomPointY( nFlags [, iSel ] )
 ```
 

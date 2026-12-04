@@ -2,7 +2,7 @@
 
 [Editor\_CustomBarOpen インライン関数](../macro/editor_custombaropen) ( [EE\_CUSTOM\_BAR\_OPEN メッセージ](../message/ee_custom_bar_open)) で使用します。
 
-```
+```cpp
 typedef struct _CUSTOM_BAR_INFO {
 	size_t cbSize;
 	HWND hwndCustomBar;

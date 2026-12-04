@@ -6,13 +6,13 @@ Retrieves the length of the document text. If the document contains more than 0x
 
 ### \[JavaScript\]
 
-```
+```javascript
 len = document.TextLength;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 len = document.TextLength
 ```
 

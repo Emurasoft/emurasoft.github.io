@@ -27,12 +27,12 @@ EEID_CHARSET_TURKISH (8716)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8716);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8716
 ```

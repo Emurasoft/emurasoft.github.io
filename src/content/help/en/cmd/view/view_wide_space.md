@@ -26,12 +26,12 @@ EEID_VIEW_WIDE_SPACE (4536)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4536);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4536
 ```

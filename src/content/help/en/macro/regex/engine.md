@@ -15,14 +15,14 @@ The value must be one of the following values.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = reg.Engine;
 reg.Engine = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = reg.Engine;
 reg.Engine = n;
 ```

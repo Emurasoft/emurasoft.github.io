@@ -25,12 +25,12 @@ EEID_BOOKMARK_NEXT_AROUND (3999)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3999);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3999
 ```

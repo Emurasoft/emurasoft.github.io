@@ -29,12 +29,12 @@ EEID_PAGEUP (4162)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.PageUp(false,1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.PageUp false,1
 ```

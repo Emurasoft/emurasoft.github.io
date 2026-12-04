@@ -25,12 +25,12 @@ EEID_HEADING_POPUP (3898)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3898);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3898
 ```

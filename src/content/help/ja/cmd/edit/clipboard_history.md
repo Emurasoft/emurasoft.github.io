@@ -25,12 +25,12 @@ EEID_CLIPBOARD_HISTORY (4045)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4045);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4045
 ```

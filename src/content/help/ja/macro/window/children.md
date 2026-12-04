@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnds = wnd.Children;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnds = wnd.Children
 ```
 

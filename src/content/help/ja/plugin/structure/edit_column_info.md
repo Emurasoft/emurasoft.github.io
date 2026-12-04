@@ -2,7 +2,7 @@
 
 [EE\_EDIT\_COLUMN メッセージ](../message/ee_edit_column) で使用します。
 
-```
+```cpp
 typedef struct _EDIT_COLUMN_INFO {
 	UINT cbSize;
 	UINT nFlags;

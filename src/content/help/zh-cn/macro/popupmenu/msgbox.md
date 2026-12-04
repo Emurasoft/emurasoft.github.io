@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 id = popupmenu.MsgBox( message, message2, flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 id = popupmenu.MsgBox( message, message2, flags )
 ```
 
@@ -43,7 +43,7 @@ _flags_
 
 ### \[JavaScript\]
 
-```
+```javascript
 menu = CreatePopupMenu();
 menu.Add( "Button 1", 1, eeMenuChecked );
 menu.Add( "Button 2", 2 );
@@ -57,7 +57,7 @@ if( result != 0 ) alert( menu.GetText( result ) );
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set menu = CreatePopupMenu()
 menu.Add "Button 1", 1, eeMenuChecked
 menu.Add "Button 2", 2

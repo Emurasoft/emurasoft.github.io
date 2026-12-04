@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nMode = item.BackMode;
 item.BackMode = nMode;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nMode = item.BackMode
 item.BackMode = nMode
 ```

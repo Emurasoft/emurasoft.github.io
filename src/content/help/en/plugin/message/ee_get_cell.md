@@ -4,7 +4,7 @@ Retrieves the Unicode text on the specified cell. You can send this message
 explicitly or use the
 [Editor\_GetCell](../macro/editor_getcell) inline function.
 
-```
+```cpp
 EE_GET_CELL
 wParam = (WPARAM) (GET_CELL_INFO*) pGetCellInfo;
 lParam = (LPARAM) (LPWSTR) szString;

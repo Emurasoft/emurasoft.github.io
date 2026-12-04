@@ -6,13 +6,13 @@ Displays the popup menu, and retrieves the identifier of the selected menu item.
 
 ### \[JavaScript\]
 
-```
+```javascript
 id = popupmenu.Track( flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 id = popupmenu.Track( flags )
 ```
 

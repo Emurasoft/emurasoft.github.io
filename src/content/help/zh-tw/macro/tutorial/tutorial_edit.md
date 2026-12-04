@@ -6,13 +6,13 @@ EmEditor 會自動把最后的巨集作為預設巨集。所有，如果要編�
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text="EmEditor supports macros.";
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text="EmEditor supports macros."
 ```
 上面的代碼用[Text 屬性](../selection/selection_text) 告訴 EmEditor 在目前的游標位置處插入 "EmEditor supports macros." 文字。

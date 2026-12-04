@@ -2,7 +2,7 @@
 
 列举可用的配置。你能明确地发送该消息或用 [Editor\_EnumConfig](../macro/editor_enumconfig) 内联函数。
 
-```
+```cpp
 EE_ENUM_CONFIG
 wParam = (WPARAM) (size_t) cchBuf;
 lParam = (LPARAM) (LPWSTR) pBuf;

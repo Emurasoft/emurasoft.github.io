@@ -6,14 +6,14 @@ Retrieves or sets whether the document is in Fast View mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bFastView = document.FastView;
 document.FastView = bFastView;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bFastView = document.FastView
 document.FastView = bFastView
 ```
@@ -32,7 +32,7 @@ See [To Open and Edit Very Large Files in Fast View Mode](../../howto/file/file_
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.FastView )  alert( "The document is in Fast View mode." );
 else  alert( "The document is not in Fast View mode." );
 document.FastView = true;
@@ -40,7 +40,7 @@ document.FastView = true;
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.FastView Then
 alert( "The document is in Fast View mode." )
 Else

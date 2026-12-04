@@ -25,12 +25,12 @@ EEID_FILTER_OUT_WORD (3974)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3974);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3974
 ```

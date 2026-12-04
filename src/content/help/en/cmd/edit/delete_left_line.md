@@ -26,12 +26,12 @@ EEID_DELETE_LEFT_LINE (4302)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4302);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4302
 ```

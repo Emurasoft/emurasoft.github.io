@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.RearrangeColumns( strColumns );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.RearrangeColumns strColumns
 ```
 

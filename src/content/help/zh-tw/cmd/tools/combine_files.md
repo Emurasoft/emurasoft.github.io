@@ -26,12 +26,12 @@ EEID_COMBINE_FILES (4607)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4607);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4607
 ```

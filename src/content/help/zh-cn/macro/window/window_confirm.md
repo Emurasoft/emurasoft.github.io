@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bAnswer = confirm( strQuestion, strMessage2 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bAnswer = confirm( strQuestion, strMessage2 )
 ```
 

@@ -3,7 +3,7 @@
 Used by
 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) message.
 
-```
+```cpp
 typedef struct _PIVOT_TABLE_INFO {
 	UINT cbSize;
 	int iRow;

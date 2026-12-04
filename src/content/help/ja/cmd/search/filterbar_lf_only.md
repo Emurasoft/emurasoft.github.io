@@ -25,12 +25,12 @@ EEID_FILTERBAR_LF_ONLY (4008)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4008);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4008
 ```

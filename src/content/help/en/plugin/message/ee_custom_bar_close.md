@@ -3,7 +3,7 @@
 Closes a custom bar. You can send this message
 explicitly or use the [Editor\_CustomBarClose](../macro/editor_custombarclose) inline function.
 
-```
+```cpp
 EE_CUSTOM_BAR_CLOSE
 wParam = nCustomBarID;
 lParam = 0;

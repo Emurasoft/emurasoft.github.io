@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.SelectInQuotes;
 object.SelectInQuotes = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.SelectInQuotes
 object.SelectInQuotes = b
 ```

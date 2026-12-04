@@ -2,7 +2,7 @@
 
 Used by [EE\_EDIT\_TEMP](../message/ee_edit_temp) message and [EVENT\_TEMP\_SAVING event](../event/index).
 
-```
+```cpp
 typedef struct _TEMP_INFO {
 	size_t cbSize;
 	LPCWSTR pszTempText;

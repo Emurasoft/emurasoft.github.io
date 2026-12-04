@@ -25,12 +25,12 @@ EEID_INSERT_INVERTED_EXCLAMATION (4313)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text="¡";
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text="¡"
 ```

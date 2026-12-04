@@ -3,7 +3,7 @@
 Deletes or bookmarks duplicate lines. You can send this message explicitly or use
 the [Editor\_ManageDuplicates](../macro/editor_manageduplicates) inline function.
 
-```
+```cpp
 EE_MANAGE_DUPLICATES
 wParam = 0;
 lParam = (LPARAM) (MANAGE_DUPLICATES_INFO*) pManageDuplicatesInfo;

@@ -7,13 +7,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Delete( [ nCount ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Delete [ nCount ]
 ```
 

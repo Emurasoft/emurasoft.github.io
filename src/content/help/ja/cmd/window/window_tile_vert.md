@@ -25,12 +25,12 @@ EEID_WINDOW_TILE_VERT (4243)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4243);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4243
 ```

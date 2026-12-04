@@ -6,13 +6,13 @@ Retrieves the number of configurations.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCount = editor.Configs.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCount = editor.Configs.Count
 ```
 
@@ -20,13 +20,13 @@ nCount = editor.Configs.Count
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "Number of Configurations: " + editor.Configs.Count );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "Number of Configurations: " & editor.Configs.Count
 ```
 

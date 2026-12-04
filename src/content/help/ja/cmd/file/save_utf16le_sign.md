@@ -27,12 +27,12 @@ EEID_SAVE_UTF16LE_SIGN (4483)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4483);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4483
 ```

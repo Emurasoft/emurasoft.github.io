@@ -2,7 +2,7 @@
 
 スクロールバーの位置を取得します。このメッセージを直接送るか、または [Editor\_GetScrollPos インライン関数](../macro/editor_getscrollpos) を使うことができます。
 
-```
+```cpp
 EE_GET_SCROLL_POS
 wParam = 0;
 lParam = (LPARAM) (POINT_PTR*) pptPos;

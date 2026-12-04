@@ -6,13 +6,13 @@ Returns the [OutputBar Object](../output_bar/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 outbar = OutputBar;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set outbar = OutputBar
 ```
 

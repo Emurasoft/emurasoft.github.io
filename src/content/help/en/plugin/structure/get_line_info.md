@@ -5,7 +5,7 @@ and [Editor\_GetLineW](../macro/editor_getlinew)
 inline functions ( [EE\_GET\_LINEA](../message/ee_get_linea) and
 [EE\_GET\_LINEW](../message/ee_get_linew) messages).
 
-```
+```cpp
 typedef struct _GET_LINE_INFO {
 	UINT cch;
 	UINT flags;

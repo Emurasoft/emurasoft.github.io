@@ -34,12 +34,12 @@ EEID_RELOAD_POPUP (4283)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4283);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4283
 ```

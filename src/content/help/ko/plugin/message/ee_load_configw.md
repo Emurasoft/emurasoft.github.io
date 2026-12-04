@@ -4,7 +4,7 @@
 [Editor\_LoadConfigW](../macro/editor_loadconfigw) 인라인 함수를 사용할 수
 있습니다.
 
-```
+```cpp
 EE_LOAD_CONFIGW
 wParam = 0;
 lParam = (LPARAM) (LPCWSTR) szConfigName;

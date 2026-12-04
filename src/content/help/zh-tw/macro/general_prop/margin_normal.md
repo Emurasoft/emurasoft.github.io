@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.MarginNormal;
 object.MarginNormal = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.MarginNormal
 object.MarginNormal = b
 ```

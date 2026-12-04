@@ -6,13 +6,13 @@ Compares two open documents.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 ```
 

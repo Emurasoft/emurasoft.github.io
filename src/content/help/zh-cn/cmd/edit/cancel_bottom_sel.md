@@ -26,12 +26,12 @@ EEID_CANCEL_BOTTOM_SEL (4031)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4031);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4031
 ```

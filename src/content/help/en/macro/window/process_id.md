@@ -6,13 +6,13 @@ Returns the process identifier.
 
 ### \[JavaScript\]
 
-```
+```javascript
 id = wnd.ProcessID;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 id = wnd.ProcessID
 ```
 

@@ -6,13 +6,13 @@ Removes one or more data formats from the Clipboard.
 
 ### \[JavaScript\]
 
-```
+```javascript
 clipboardData.clearData( [ sDataFormat, [ iPos ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 clipboardData.clearData [ sDataFormat, [ iPos ] ]
 ```
 
@@ -36,13 +36,13 @@ Optional. Specifies the position in the Clipboard history if you want to remove 
 
 ### \[JavaScript\]
 
-```
+```javascript
 clipboardData.clearData();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 clipboardData.clearData
 ```
 

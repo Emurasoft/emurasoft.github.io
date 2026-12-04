@@ -6,14 +6,14 @@ Retrieves or sets the bottom position (y-axis) of the narrowing (editable area).
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = document.NarrowingBottom;
 document.NarrowingBottom = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = document.NarrowingBottom
 document.NarrowingBottom = n
 ```

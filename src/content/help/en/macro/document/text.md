@@ -6,13 +6,13 @@ Retrieves the document text. If the text is too long, the property fails. The ma
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = document.Text;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = document.Text
 ```
 

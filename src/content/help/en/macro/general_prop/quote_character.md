@@ -6,14 +6,14 @@ Corresponds to the **Quote Character** text box in the [**General** page](../../
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = object.QuoteCharacter;
 object.QuoteCharacter = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = object.QuoteCharacter
 object.QuoteCharacter = str
 ```

@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = object.WordWrapAfterMarks;
 object.WordWrapAfterMarks = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = object.WordWrapAfterMarks
 object.WordWrapAfterMarks = str
 ```

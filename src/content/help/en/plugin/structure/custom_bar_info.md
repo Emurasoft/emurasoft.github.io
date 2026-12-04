@@ -2,7 +2,7 @@
 
 Used by [Editor\_CustomBarOpen](../macro/editor_custombaropen) inline function ( [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) message).
 
-```
+```cpp
 typedef struct _CUSTOM_BAR_INFO {
 	size_t cbSize;
 	HWND hwndCustomBar;

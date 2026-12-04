@@ -6,13 +6,13 @@ Adds an item for a search.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.AddFind( strFind, nFlags, nExFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.AddFind( strFind, nFlags, nExFlags )
 ```
 

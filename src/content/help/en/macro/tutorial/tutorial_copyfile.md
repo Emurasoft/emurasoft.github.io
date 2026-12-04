@@ -8,7 +8,7 @@ The following example code creates a backup of an open file.
 
 ### \[JavaScript (JScript)\]
 
-```
+```javascript
 if( document.FullName == '' ){
     alert( "The file is untitled." );
 }
@@ -20,7 +20,7 @@ else {
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.FullName = "" Then
 alert "The file is untitled."
 Else

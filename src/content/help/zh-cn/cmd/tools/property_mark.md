@@ -25,12 +25,12 @@ EEID_PROPERTY_MARK (8971)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8971);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8971
 ```

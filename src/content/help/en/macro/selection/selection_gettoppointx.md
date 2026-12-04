@@ -6,13 +6,13 @@ Returns the column number of the top of the selection.
 
 ### \[JavaScript\]
 
-```
+```javascript
 xPos = document.selection.GetTopPointX( nFlags [, iSel ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 xPos = document.selection.GetTopPointX( nFlags [, iSel ] )
 ```
 

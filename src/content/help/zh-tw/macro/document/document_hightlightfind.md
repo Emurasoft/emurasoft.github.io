@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bHighlightFind = document.HighlightFind;
 document.HighlightFind = bHighlightFind;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bHighlightFind = document.HighlightFind
 document.HighlightFind = bHighlightFind
 ```

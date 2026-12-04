@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 len = document.TextLength;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 len = document.TextLength
 ```
 

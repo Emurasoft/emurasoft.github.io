@@ -6,14 +6,14 @@ Sets or retrieves the maximum edit distance.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = obj.MaxEditDistance;
 obj.MaxEditDistance = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = obj.MaxEditDistance;
 obj.MaxEditDistance = n;
 ```

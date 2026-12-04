@@ -4,7 +4,7 @@
 [Editor\_KeyboardProp](../macro/editor_keyboardprop) 인라인 함수를 사용할 수
 있습니다.
 
-```
+```cpp
 EE_KEYBOARD_PROP
 wParam = (WPARAM)(UINT)nCmdID;
 lParam = (LPARAM)(LPCWSTR)pszConfigName;

@@ -26,12 +26,12 @@ EEID_CHARSET_VIETNAMESE (8717)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8717);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8717
 ```

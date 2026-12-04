@@ -6,13 +6,13 @@ Inserts a empty line between two lines.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.LineOpen( [ bAbove ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.LineOpen [ bAbove ]
 ```
 

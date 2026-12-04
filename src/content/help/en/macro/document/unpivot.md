@@ -6,13 +6,13 @@ Converts columns into rows by flattening the CSV data.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Unpivot( strSelect, strAttrLabel, strValueLabel, nFooter );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Unpivot strSelect, strAttrLabel, strValueLabel, nFooter
 ```
 
@@ -40,13 +40,13 @@ Unpivots all columns except the first column. The last one row is ignored.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Unpivot( "2-", "Attribute", "Value", 1 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Unpivot( "2-", "Attribute", "Value", 1 )
 ```
 

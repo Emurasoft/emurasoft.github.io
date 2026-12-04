@@ -2,7 +2,7 @@
 
 EI\_GET\_FAST\_VIEW\_DIFF\_PATH を指定した [EE\_INFO メッセージ](../message/ee_info)で使用します。
 
-```
+```cpp
 typedef struct _FAST_VIEW_DIFF_PATH_INFO {
 	UINT cbSize;
 	LPCWSTR pszFile;

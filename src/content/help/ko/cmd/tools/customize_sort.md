@@ -29,12 +29,12 @@ EEID_CUSTOMIZE_SORT (9053)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9053);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9053
 ```

@@ -6,14 +6,14 @@ Retrieves the [NoWrapList collection](../no_wrap_list/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = object.List;
 object.List = list;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list = object.List
 object.List = list
 ```

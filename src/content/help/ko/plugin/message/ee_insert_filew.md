@@ -4,7 +4,7 @@
 이 메시지를 명시적으로 보내거나
 [Editor\_InsertFileW](../macro/editor_insertfilew) 인라인 함수를 사용할 수 있습니다.
 
-```
+```cpp
 EE_INSERT_FILEW
 wParam = (WPARAM) (LOAD_FILE_INFO*) pLoadFileInfo;
 lParam = (LPARAM) (LPCWSTR) szFileName;

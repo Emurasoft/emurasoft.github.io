@@ -26,12 +26,12 @@ EEID_ENCODE_PERCENT (3855)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3855);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3855
 ```

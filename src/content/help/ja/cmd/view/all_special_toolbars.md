@@ -25,12 +25,12 @@ EEID_ALL_SPECIAL_TOOLBARS (4069)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4069);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4069
 ```

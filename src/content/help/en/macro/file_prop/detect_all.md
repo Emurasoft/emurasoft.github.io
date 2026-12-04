@@ -7,14 +7,14 @@ Corresponds to the **Detect**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.DetectAll;
 object.DetectAll = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.DetectAll
 object.DetectAll = b
 ```

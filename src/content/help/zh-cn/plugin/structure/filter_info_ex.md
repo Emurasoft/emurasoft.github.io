@@ -2,7 +2,7 @@
 
 用于 [EE\_FILTER](../message/ee_filter) 和 [EE\_GET\_FILTER](../message/ee_get_filter) 消息。
 
-```
+```cpp
 typedef struct _FILTER_INFO_EX {
 	UINT cbSize;
 	UINT64 flags;

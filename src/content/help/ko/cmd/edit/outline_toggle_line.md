@@ -27,12 +27,12 @@ EEID_OUTLINE_TOGGLE_LINE (4412)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4412);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4412
 ```

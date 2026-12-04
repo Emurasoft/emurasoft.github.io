@@ -6,13 +6,13 @@ Retrieves the [FontList collection](../font_list/index) for print.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = object.PrintList;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list = object.PrintList
 ```
 

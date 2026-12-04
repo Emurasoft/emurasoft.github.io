@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = document.Untitled;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = document.Untitled
 ```
 

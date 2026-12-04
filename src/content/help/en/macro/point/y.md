@@ -6,14 +6,14 @@ Represents the vertical (or line) position of the Point object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 y = point.y;
 point.y = y;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 y = point.y
 point.y = y
 ```

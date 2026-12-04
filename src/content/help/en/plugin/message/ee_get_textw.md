@@ -3,7 +3,7 @@
 Retrieves the document text. If the document contains more than `0x7ffffffe` UTF-16 code units, the text is truncated to that length. You can send this message explicitly or
 by using the [Editor\_GetTextW](../macro/editor_gettextw) inline function.
 
-```
+```cpp
 EE_GET_TEXTW
 wParam = (WPARAM) (UINT) nBufferSize;
 lParam = (LPARAM) (LPWSTR) szBuffer;

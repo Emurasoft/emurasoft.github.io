@@ -26,12 +26,12 @@ EEID_FIND_LONGEST (4049)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4049);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4049
 ```

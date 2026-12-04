@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.ActiveString;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.ActiveString
 ```
 

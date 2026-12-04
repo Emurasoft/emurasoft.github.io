@@ -27,12 +27,12 @@ EEID_FINDBAR_ADVANCED (3923)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3923);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3923
 ```

@@ -7,14 +7,14 @@ Corresponds to the **Quoted Line Margin** text box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.MarginQuote;
 object.MarginQuote = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.MarginQuote
 object.MarginQuote = b
 ```

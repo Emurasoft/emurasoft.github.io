@@ -25,12 +25,12 @@ EEID_CUSTOMIZE_FILE (9040)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9040);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9040
 ```

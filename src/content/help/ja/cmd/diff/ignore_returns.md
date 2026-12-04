@@ -25,12 +25,12 @@ EEID_IGNORE_RETURNS (4502)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4502);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4502
 ```

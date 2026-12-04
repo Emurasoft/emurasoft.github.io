@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 ```
 
@@ -54,7 +54,7 @@ _strParam_
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 0, "<${1:p}>${2:${SelText}}</$1>$0" );
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 1, "General\\\\Date");
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 2, "/General/Date" );
@@ -62,7 +62,7 @@ editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 2, "/General/Date" );
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecutePlugin "Snippets.dll", eePluginUserMessage, 0, "<${1:p}>${2:${SelText}}</$1>$0"
 editor.ExecutePlugin "Snippets.dll", eePluginUserMessage, 1, "General" & Chr(92) & "Date"
 editor.ExecutePlugin "Snippets.dll", eePluginUserMessage, 2, "/General/Date"

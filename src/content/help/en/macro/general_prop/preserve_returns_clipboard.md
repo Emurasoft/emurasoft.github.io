@@ -7,14 +7,14 @@ Corresponds to the **Preserve (CR/LF) returns on Clipboard** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.PreserveReturnsClipboard;
 object.PreserveReturnsClipboard = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.PreserveReturnsClipboard
 object.PreserveReturnsClipboard = b
 ```

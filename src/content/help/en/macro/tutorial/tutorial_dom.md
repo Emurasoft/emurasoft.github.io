@@ -12,13 +12,13 @@ the following code might look more familiar:
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.write("EmEditor supports macros.");
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.write "EmEditor supports macros."
 ```
 Either of the above examples produces the same result; the behaviors of [Text Property](../selection/selection_text) and that of [write Method](../document/document_write) are identical.

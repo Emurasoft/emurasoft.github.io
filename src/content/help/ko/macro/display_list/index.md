@@ -13,7 +13,7 @@ DisplayList 컬렉션은 [DisplayItem 개체](../display_item/index) 의 컬렉�
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.Config.Display.ColorList );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -23,7 +23,7 @@ alert( item.TextColor );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.Display.ColorList
 alert item.TextColor
 Next

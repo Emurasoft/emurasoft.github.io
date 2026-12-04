@@ -6,13 +6,13 @@ Brings the window to foreground.
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd.SetForeground();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd.SetForeground
 ```
 

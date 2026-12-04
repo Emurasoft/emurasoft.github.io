@@ -6,13 +6,13 @@ Retrieves the current newline character code of the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nNewlineCode = document.NewlineCode;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nNewlineCode = document.NewlineCode
 ```
 

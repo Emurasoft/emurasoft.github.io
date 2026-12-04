@@ -25,12 +25,12 @@ EEID_COPY_ALL_TO_OTHER (23248)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23248);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23248
 ```

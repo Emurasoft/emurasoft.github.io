@@ -7,13 +7,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 OutputBar.CurrentDirectory = szCurrDir;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 OutputBar.CurrentDirectory = szCurrDir
 ```
 

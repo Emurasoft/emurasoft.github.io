@@ -25,12 +25,12 @@ EEID_SPLIT_COLUMN (4057)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4057);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4057
 ```

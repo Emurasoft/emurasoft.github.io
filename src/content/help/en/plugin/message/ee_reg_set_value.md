@@ -3,7 +3,7 @@
 Sets a value into the Registry or an INI file depending on the EmEditor settings. You can send this message explicitly or
 by using the [Editor\_RegSetValue](../macro/editor_regsetvalue) inline function.
 
-```
+```cpp
 EE_REG_SET_VALUE
 wParam = 0;
 (REG_SET_VALUE_INFO*)lParam = pRegSetValueInfo;

@@ -2,7 +2,7 @@
 
 Unicode文字列で指定する設定を読み直します。このメッセージを直接送るか、または [Editor\_LoadConfigW インライン関数](../macro/editor_loadconfigw) を使うことができます。
 
-```
+```cpp
 EE_LOAD_CONFIGW
 wParam = 0;
 lParam = (LPARAM) (LPCWSTR) szConfigName;

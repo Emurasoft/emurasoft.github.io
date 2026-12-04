@@ -6,14 +6,14 @@ Corresponds to the **Auto-Complete Brackets/Quotation Marks** check box in the [
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.AutoCompleteBrackets;
 object.AutoCompleteBrackets = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.AutoCompleteBrackets
 object.AutoCompleteBrackets = b
 ```

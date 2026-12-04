@@ -26,12 +26,12 @@ EEID_UNDO_ALL (3980)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3980);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3980
 ```

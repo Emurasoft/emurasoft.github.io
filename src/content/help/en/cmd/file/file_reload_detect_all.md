@@ -36,12 +36,12 @@ EEID_FILE_RELOAD_DETECT_ALL (4279)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4279);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4279
 ```

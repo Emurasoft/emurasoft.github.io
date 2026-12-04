@@ -7,13 +7,13 @@ settings.
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.WriteProfileInt( nKey, strConfig, strEntry, nData );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.WriteProfileInt nKey, strConfig, strEntry, nData
 ```
 

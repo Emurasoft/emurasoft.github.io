@@ -6,13 +6,13 @@ Loads a configuration.
 
 ### \[JavaScript\]
 
-```
+```javascript
 object.Load( [ strName ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 object.Load [ strName ]
 ```
 

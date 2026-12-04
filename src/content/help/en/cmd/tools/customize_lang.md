@@ -28,12 +28,12 @@ EEID_CUSTOMIZE_LANG (9047)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9047);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9047
 ```

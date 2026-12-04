@@ -6,13 +6,13 @@ Retrieves the text on the specified cell in a CSV mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = document.GetCell( yLine, iColumn, flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = document.GetCell( yLine, iColumn, flags )
 ```
 

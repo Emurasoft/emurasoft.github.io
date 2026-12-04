@@ -25,12 +25,12 @@ EEID_TOGGLE_IME (4198)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4198);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4198
 ```

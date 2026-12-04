@@ -6,13 +6,13 @@ Terminates the macro execution.
 
 ### \[JavaScript\]
 
-```
+```javascript
 Quit();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Quit
 ```
 

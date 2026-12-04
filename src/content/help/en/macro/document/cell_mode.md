@@ -6,14 +6,14 @@ Sets or retrieves a flag indicating whether the selection mode is cell selection
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = document.CellMode;
 document.CellMode = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = document.CellMode
 document.CellMode = b
 ```
@@ -22,14 +22,14 @@ document.CellMode = b
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.CellMode )  alert( "Cell selection mode." );
 else  alert( "Not cell selection mode." );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.CellMode Then
 alert( "Cell selection mode." )
 Else

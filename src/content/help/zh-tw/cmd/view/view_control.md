@@ -25,12 +25,12 @@ EEID_VIEW_CONTROL (4538)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4538);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4538
 ```

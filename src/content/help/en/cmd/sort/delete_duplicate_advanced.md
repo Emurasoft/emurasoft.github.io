@@ -27,12 +27,12 @@ EEID_DELETE_DUPLICATE_ADVANCED (3920)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3920);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3920
 ```

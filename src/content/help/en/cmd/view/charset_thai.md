@@ -31,12 +31,12 @@ EEID_CHARSET_THAI (8715)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8715);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8715
 ```

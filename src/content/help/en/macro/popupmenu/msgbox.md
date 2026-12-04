@@ -6,13 +6,13 @@ Displays the dialog box based on the information provided by the object, and ret
 
 ### \[JavaScript\]
 
-```
+```javascript
 id = popupmenu.MsgBox( message, message2, flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 id = popupmenu.MsgBox( message, message2, flags )
 ```
 
@@ -43,7 +43,7 @@ Optional. Specifies a combination of the following values. eeCommandLinks and ee
 
 ### \[JavaScript\]
 
-```
+```javascript
 menu = CreatePopupMenu();
 menu.Add( "Button 1", 1, eeMenuChecked );
 menu.Add( "Button 2", 2 );
@@ -57,7 +57,7 @@ if( result != 0 ) alert( menu.GetText( result ) );
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set menu = CreatePopupMenu()
 menu.Add "Button 1", 1, eeMenuChecked
 menu.Add "Button 2", 2

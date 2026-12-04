@@ -3,7 +3,7 @@
 指定された文字または文字列のUnicode名を取得します。このメッセージを直接送るか、または
 [Editor\_GetUnicodeName インライン関数](../macro/editor_getunicodename) を使うことができます。
 
-```
+```cpp
 EE_GET_UNICODE_NAME
 wParam = (WPARAM)(UNICODE_NAME_INFO*)pUNI;
 lParam = 0;

@@ -2,7 +2,7 @@
 
 [EE\_RUN\_MACRO](../message/ee_run_macro) メッセージで使用します。
 
-```
+```cpp
 typedef struct _RUN_MACRO_INFO {
 	size_t cbSize;
 	LPCWSTR pszMacroFile;

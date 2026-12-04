@@ -27,12 +27,12 @@ EEID_EDIT_COPY (4127)
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Copy(eeCopyUnicode);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Copy eeCopyUnicode
 ```

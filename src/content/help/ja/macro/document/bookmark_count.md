@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = document.BookmarkCount;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = document.BookmarkCount
 ```
 

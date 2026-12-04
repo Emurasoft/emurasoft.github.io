@@ -4,7 +4,7 @@
 [Editor\_SetConfigW](../macro/editor_setconfigw)
 内联函数。
 
-```
+```cpp
 EE_SET_CONFIGW
 wParam = 0;
 lParam = (LPARAM) (LPCWSTR) szConfigName;

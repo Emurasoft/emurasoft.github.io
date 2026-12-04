@@ -26,13 +26,13 @@ EEID_BOX_EXTEND_DOWN (4028)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4028);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4028
 ```
 

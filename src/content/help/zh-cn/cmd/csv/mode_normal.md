@@ -26,12 +26,12 @@ EEID_MODE_NORMAL (4472)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4472);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4472
 ```

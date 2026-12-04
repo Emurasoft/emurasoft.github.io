@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 v = document.selection.Average;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 v = document.selection.Average
 ```
 

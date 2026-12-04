@@ -6,14 +6,14 @@ Retrieves or sets the [**CharacterRanges** collection](../character_ranges/index
 
 ### \[JavaScript\]
 
-```
+```javascript
 ranges = obj.CharacterRanges;
 obj.CharacterRanges = ranges;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 ranges = obj.CharacterRanges
 obj.CharacterRanges = ranges
 ```

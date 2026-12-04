@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.PromptNull;
 object.PromptNull = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.PromptNull
 object.PromptNull = b
 ```

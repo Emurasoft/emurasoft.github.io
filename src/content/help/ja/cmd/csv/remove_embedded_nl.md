@@ -25,12 +25,12 @@ EEID_REMOVE_EMBEDDED_NL (3922)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3922);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3922
 ```

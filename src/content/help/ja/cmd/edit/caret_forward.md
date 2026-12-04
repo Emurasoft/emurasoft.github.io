@@ -25,12 +25,12 @@ EEID_CARET_FORWARD (4598)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4598);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4598
 ```

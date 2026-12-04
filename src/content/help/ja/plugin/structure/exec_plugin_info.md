@@ -2,7 +2,7 @@
 
 [EE\_EXEC\_PLUGIN](../message/ee_filter) メッセージで使用します。
 
-```
+```cpp
 typedef struct _EXEC_PLUGIN_INFO {
 	UINT cbSize;
 	LONG nFlags;

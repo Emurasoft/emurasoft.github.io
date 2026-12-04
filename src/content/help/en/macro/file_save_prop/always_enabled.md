@@ -7,14 +7,14 @@ Corresponds to the **Always Enable Saving** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.AlwaysEnabled;
 object.AlwaysEnabled = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.AlwaysEnabled
 object.AlwaysEnabled = b
 ```

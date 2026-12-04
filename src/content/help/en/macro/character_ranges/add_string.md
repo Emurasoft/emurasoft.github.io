@@ -6,13 +6,13 @@ Adds a string.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.AddString( sFind, sTreatAs );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.AddString sFind, sTreatAs
 ```
 

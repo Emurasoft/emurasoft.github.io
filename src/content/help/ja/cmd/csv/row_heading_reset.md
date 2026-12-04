@@ -25,12 +25,12 @@ EEID_ROW_HEADING_RESET (4091)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4091);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4091
 ```

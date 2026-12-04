@@ -6,13 +6,13 @@ Retrieves the [MarkProp object](../mark_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Mark;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Mark
 ```
 

@@ -3,7 +3,7 @@
 Used by
 [EE\_FIND\_REPLACE](../message/ee_find_replace) message.
 
-```
+```cpp
 typedef struct _BATCH_INFO {
 	UINT cbSize;
 	UINT nBatchCount;

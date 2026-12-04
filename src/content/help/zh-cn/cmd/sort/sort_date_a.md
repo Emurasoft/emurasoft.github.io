@@ -25,12 +25,12 @@ EEID_SORT_DATE_A (3972)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3972);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3972
 ```

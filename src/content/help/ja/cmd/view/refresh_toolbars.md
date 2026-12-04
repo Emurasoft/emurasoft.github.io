@@ -25,12 +25,12 @@ EEID_REFRESH_TOOLBARS (4422)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4422);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4422
 ```

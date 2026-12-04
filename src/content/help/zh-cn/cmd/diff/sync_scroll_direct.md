@@ -26,12 +26,12 @@ EEID_SYNC_SCROLL_DIRECT (4495)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4495);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4495
 ```

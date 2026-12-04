@@ -26,12 +26,12 @@ EEID_INSERT_INVERTED_QUESTION (4312)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text="¿";
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text="¿"
 ```

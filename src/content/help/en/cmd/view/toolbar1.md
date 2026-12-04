@@ -26,12 +26,12 @@ From EEID_TOOLBAR1 through EEID_TOOLBAR1 + 255 (from 22976 through 22976 + 255)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(22976 + i);  // i is an integer from 0 through 255
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 22976 + i  ' i is an integer from 0 through 255
 ```

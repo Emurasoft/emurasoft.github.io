@@ -2,7 +2,7 @@
 
 ステータスメッセージにUnicode文字列を設定します。このメッセージを直接送るか、または [Editor\_SetStatusW インライン関数](../macro/editor_setstatusw) を使うことができます。
 
-```
+```cpp
 EE_SET_STATUSW
 wParam = (WPARAM) (UINT) nFlags;
 lParam = (LPARAM) (LPCWSTR) szStatus;

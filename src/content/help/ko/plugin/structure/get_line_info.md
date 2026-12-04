@@ -3,7 +3,7 @@
 Editor\_GetLineA 와 Editor\_GetLineW 인라인 함수 (EE\_GET\_LINEA,
 EE\_GET\_LINEW 메시지)에 의해 사용됩니다.
 
-```
+```cpp
 typedef struct _GET_LINE_INFO {
 	UINT cch;
 	UINT flags;

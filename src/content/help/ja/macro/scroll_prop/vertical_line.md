@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.VerticalLine ;
 object.VerticalLine  = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.VerticalLine
 object.VerticalLine  = b
 ```

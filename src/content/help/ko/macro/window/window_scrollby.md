@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 scrollBy( dx, dy);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 scrollBy dx, dy
 ```
 

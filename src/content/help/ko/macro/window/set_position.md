@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 wnd.SetPosition( x, y, width, height );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 wnd.SetPosition x, y, width, height
 ```
 

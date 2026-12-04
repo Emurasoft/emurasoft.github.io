@@ -2,7 +2,7 @@
 
 [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージで使用します。
 
-```
+```cpp
 typedef struct _CLIP_INFO {
 	size_t cbSize;
 	LPWSTR pszBuf;

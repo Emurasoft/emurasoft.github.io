@@ -25,12 +25,12 @@ EEID_VIEW_INDENT_GUIDES (4539)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4539);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4539
 ```

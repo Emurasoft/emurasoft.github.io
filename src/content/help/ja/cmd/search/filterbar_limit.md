@@ -26,12 +26,12 @@ EEID_FILTERBAR_LIMIT (3915)
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3915);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3915
 ```

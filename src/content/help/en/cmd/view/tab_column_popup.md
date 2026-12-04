@@ -27,12 +27,12 @@ EEID_TAB_COLUMN_POPUP (4550)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4550);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4550
 ```

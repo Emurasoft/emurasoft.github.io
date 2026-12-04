@@ -6,13 +6,13 @@ Moves the cursor the specified number of pages down in the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.PageDown( [ bExtend [, nCount ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.PageDown [ bExtend [, nCount ] ]
 ```
 

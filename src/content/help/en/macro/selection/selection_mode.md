@@ -6,14 +6,14 @@ Sets or retrieves a flag indicating the selection mode.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nMode = document.selection.Mode;
 document.selection.Mode = nMode;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nMode = document.selection.Mode
 document.selection.Mode = nMode
 ```
@@ -41,7 +41,7 @@ eeModeBox.  When setting the property, eeModeSelected will be ignored.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nMode = document.selection.Mode;
 switch( nMode & eeModeMask ) {
 case eeModeStream:
@@ -60,7 +60,7 @@ selection mode." );
 
 ### \[VBScript\]
 
-```
+```vbscript
 nMode = document.selection.Mode
 Select Case nMode And eeModeMask
 Case eeModeStream

@@ -2,7 +2,7 @@
 
 [EE\_UNPIVOT メッセージ](../message/ee_unpivot) で使用します。
 
-```
+```cpp
 typedef struct _UNPIVOT_INFO {
 	UINT cbSize;
 	UINT nFlags;

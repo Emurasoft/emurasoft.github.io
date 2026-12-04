@@ -26,12 +26,12 @@ EEID_MOVE_LAST_EDIT (4345)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4345);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4345
 ```

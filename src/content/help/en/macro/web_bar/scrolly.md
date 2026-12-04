@@ -6,13 +6,13 @@ Returns the vertical position of the scroll bar.
 
 ### \[JavaScript\]
 
-```
+```javascript
 yPos = WebBar.scrollY;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 yPos = WebBar.scrollY
 ```
 

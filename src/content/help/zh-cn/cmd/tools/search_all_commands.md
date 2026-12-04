@@ -26,12 +26,12 @@ EEID_SEARCH_ALL_COMMANDS (4608)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4608);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4608
 ```

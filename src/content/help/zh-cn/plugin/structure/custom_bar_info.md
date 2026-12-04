@@ -2,7 +2,7 @@
 
 用于 [Editor\_CustomBarOpen](../macro/editor_custombaropen) 内联函数 ( [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) 消息) 中。
 
-```
+```cpp
 typedef struct _CUSTOM_BAR_INFO {
 	size_t cbSize;
 	HWND hwndCustomBar;

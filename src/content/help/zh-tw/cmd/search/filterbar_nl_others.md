@@ -25,12 +25,12 @@ EEID_FILTERBAR_NL_OTHERS (4010)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4010);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4010
 ```

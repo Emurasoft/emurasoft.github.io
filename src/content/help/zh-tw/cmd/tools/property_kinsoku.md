@@ -25,12 +25,12 @@ EEID_PROPERTY_KINSOKU (8966)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8966);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8966
 ```

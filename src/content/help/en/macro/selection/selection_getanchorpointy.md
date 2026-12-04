@@ -6,13 +6,13 @@ Returns the line number of the origin point of the selection.
 
 ### \[JavaScript\]
 
-```
+```javascript
 yPos = document.selection.GetAnchorPointY( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 yPos = document.selection.GetAnchorPointY( nFlags )
 ```
 

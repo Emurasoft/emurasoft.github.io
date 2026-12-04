@@ -7,13 +7,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.FindInFiles( strFind, strPath, nFlags, nEncoding, strFilesToIgnore  );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.FindInFiles strFind, strPath, nFlags, nEncoding, strFilesToIgnore
 ```
 

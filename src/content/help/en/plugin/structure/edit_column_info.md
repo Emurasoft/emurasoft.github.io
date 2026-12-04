@@ -3,7 +3,7 @@
 Used by
 [EE\_EDIT\_COLUMN](../message/ee_edit_column) message.
 
-```
+```cpp
 typedef struct _EDIT_COLUMN_INFO {
 	UINT cbSize;
 	UINT nFlags;

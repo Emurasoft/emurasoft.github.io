@@ -25,12 +25,12 @@ EEID_CUT_COLUMN (3963)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3963);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3963
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.ShowCompletionList;
 object.ShowCompletionList = b;
 ```
 
 ### \[VBScript\]
-```
+```vbscript
 b = object.ShowCompletionList
 object.ShowCompletionList = b
 ```

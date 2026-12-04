@@ -26,12 +26,12 @@ EEID_DUPLICATE_COLUMN (3998)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3998);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3998
 ```

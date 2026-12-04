@@ -8,14 +8,14 @@ Corresponds to the **String**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.QuoteSingle;
 object.QuoteSingle = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.QuoteSingle
 object.QuoteSingle = b
 ```

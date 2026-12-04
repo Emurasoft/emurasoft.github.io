@@ -8,14 +8,14 @@ Corresponds to the **Script**
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = object.ScriptBegin;
 object.ScriptBegin = str;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = object.ScriptBegin
 object.ScriptBegin = str
 ```

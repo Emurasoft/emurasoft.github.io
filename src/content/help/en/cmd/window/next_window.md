@@ -29,12 +29,12 @@ EEID_NEXT_WINDOW (4245)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4245);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4245
 ```

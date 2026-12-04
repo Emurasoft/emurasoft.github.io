@@ -6,13 +6,13 @@ Moves the cursor up a specified number of lines.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.LineUp( [ bExtend [, nCount ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.LineUp [ bExtend [, nCount ] ]
 ```
 

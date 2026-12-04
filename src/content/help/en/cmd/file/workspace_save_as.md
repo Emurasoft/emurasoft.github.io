@@ -28,12 +28,12 @@ EEID_WORKSPACE_SAVE_AS (3925)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3925);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3925
 ```

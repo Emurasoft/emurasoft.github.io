@@ -3,7 +3,7 @@
 運行一個巨集。您能明確地發送該消息或用 [Editor\_RunMacro](../macro/editor_runmacro)
 內嵌函式。
 
-```
+```cpp
 EE_RUN_MACRO
 wParam = 0;
 lParam = (LPARAM) (RUN_MACRO_INFO*) pRMI;

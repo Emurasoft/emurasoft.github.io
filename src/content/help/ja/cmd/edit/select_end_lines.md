@@ -26,12 +26,12 @@ EEID_SELECT_END_LINES (3849)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3849);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3849
 ```

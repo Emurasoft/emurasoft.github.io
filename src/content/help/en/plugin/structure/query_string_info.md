@@ -2,7 +2,7 @@
 
 Used by [EE\_QUERY\_STRING\_EX message](../message/ee_query_string_ex).
 
-```
+```cpp
 typedef struct _QUERY_STRING_INFO {
 	UINT cbSize;
 	UINT nCmdID;

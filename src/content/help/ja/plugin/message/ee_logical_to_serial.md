@@ -3,7 +3,7 @@
 論理座標をシリアル位置に変換します。このメッセージを直接送るか、または
 [Editor\_LogicalToSerial インライン関数](../macro/editor_logicaltoserial) を使うことができます。
 
-```
+```cpp
 EE_LOGICAL_TO_SERIAL
 wParam = 0;
 lParam = (LPARAM) (POINT_PTR*) pptLogical

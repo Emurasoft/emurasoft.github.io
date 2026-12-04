@@ -6,13 +6,13 @@ Retrieves the [FileProp object](../file_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.File;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.File
 ```
 

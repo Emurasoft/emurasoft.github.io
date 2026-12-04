@@ -3,7 +3,7 @@
 Retrieves the outline level for the specified logical line. You can send this message
 explicitly or use the [Editor\_GetOutlineLevel](../macro/editor_getoutlinelevel) inline function.
 
-```
+```cpp
 EE_GET_OUTLINE_LEVEL
 wParam = (WPARAM) (INT_PTR) nLogicalLine;
 lParam = 0;

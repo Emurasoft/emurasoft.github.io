@@ -25,12 +25,12 @@ EEID_SYNC_VERT_SCROLL_SPLIT (4524)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4524);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4524
 ```

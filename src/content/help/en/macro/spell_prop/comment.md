@@ -7,14 +7,14 @@ Corresponds to the **Comments** check box in the
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.Comment;
 object.Comment = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.Comment
 object.Comment = b
 ```

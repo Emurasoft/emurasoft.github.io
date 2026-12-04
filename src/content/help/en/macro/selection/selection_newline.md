@@ -6,13 +6,13 @@ Inserts the specified number of newline characters at the cursor.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.NewLine( [ nCount ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.NewLine [ nCount ]
 ```
 

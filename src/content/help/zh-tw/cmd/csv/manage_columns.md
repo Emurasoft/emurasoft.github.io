@@ -25,12 +25,12 @@ EEID_MANAGE_COLUMNS (23239)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23239);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23239
 ```

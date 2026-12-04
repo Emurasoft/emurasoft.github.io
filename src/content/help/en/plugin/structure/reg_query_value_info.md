@@ -2,7 +2,7 @@
 
 Used by [EE\_REG\_QUERY\_VALUE message](../message/ee_reg_query_value).
 
-```
+```cpp
 typedef struct _REG_QUERY_VALUE_INFO {
 	size_t cbSize;
 	DWORD dwKey;

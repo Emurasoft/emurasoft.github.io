@@ -26,13 +26,13 @@ EEID_CANCEL_TOP_SEL (4030)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4030);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4030
 ```
 

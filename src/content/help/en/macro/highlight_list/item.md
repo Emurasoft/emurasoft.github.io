@@ -6,13 +6,13 @@ Retrieves the [HighlightItem object](../highlight_item/index) for the specified 
 
 ### \[JavaScript\]
 
-```
+```javascript
 item = list.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 item = list.Item( Index )
 ```
 

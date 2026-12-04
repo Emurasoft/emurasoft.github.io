@@ -25,12 +25,12 @@ EEID_HELP_LOCAL (3933)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3933);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3933
 ```

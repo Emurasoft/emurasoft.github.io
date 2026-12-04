@@ -2,7 +2,7 @@
 
 Used by [EE\_EXEC\_PLUGIN](../message/ee_exec_plugin) message.
 
-```
+```cpp
 typedef struct _EXEC_PLUGIN_INFO {
 	UINT cbSize;
 	LONG nFlags;

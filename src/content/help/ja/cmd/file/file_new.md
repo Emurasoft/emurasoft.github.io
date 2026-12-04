@@ -34,12 +34,12 @@ EEID_FILE_NEW (4096)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4096);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4096
 ```

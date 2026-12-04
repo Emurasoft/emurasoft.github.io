@@ -25,12 +25,12 @@ From EEID_CONVERT_TO_SV through EEID_CONVERT_TO_SV + 63 (from 22656 through 2265
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(22656 + i); //i is an integer from 0 through 63
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 22656 + i 'i is an integer from 0 through 63
 ```

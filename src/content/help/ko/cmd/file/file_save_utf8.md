@@ -27,12 +27,12 @@ EEID_FILE_SAVE_UTF8 (4255)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4255);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4255
 ```

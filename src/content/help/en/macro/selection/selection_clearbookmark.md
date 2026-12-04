@@ -6,13 +6,13 @@ Clears a bookmark on the current line.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.ClearBookmark();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.ClearBookmark
 ```
 

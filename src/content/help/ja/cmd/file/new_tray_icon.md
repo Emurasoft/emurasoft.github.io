@@ -26,12 +26,12 @@ EEID_NEW_TRAY_ICON (4121)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4121);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4121
 ```

@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.HighlightCharRef;
 object.HighlightCharRef = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.HighlightCharRef
 object.HighlightCharRef = b
 ```

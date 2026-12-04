@@ -3,7 +3,7 @@
 轉換指定位置的設備 (客戶端) 坐標來顯示坐標。您能明確地發送該消息或用
 [Editor\_DevToView](../macro/editor_devtoview) 內嵌函式。
 
-```
+```cpp
 EE_DEV_TO_VIEW
 wParam = (WPARAM) (POINT_PTR*) pptDev;
 lParam = (LPARAM) (POINT_PTR*) pptView;

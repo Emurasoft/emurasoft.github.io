@@ -6,13 +6,13 @@ Passes a string to a supported plug-in.
 
 ### \[JavaScript\]
 
-```
+```javascript
 Interface.write( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Interface.write str
 ```
 
@@ -26,13 +26,13 @@ Specifies the string to be passed.
 
 ### \[JavaScript\]
 
-```
+```javascript
 Interface.write( "Hello" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Interface.write "Hello"
 ```
 

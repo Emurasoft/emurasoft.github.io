@@ -2,7 +2,7 @@
 
 CSV 文書のピボット テーブルを作成します。このメッセージを直接送るか、または [Editor\_PivotTable インライン関数](../macro/editor_pivottable) を使うことができます。
 
-```
+```cpp
 EE_PIVOT_TABLE
 wParam = (WPARAM)(PIVOT_TABLE_INFO*)pInfo;
 lParam = 0;

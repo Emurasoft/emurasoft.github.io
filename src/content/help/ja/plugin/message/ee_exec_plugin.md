@@ -3,7 +3,7 @@
 指定するプラグインを実行します。このメッセージを直接送るか、または
 [Editor\_ExecPlugin インライン関数](../macro/editor_execplugin) を使うことができます。
 
-```
+```cpp
 EE_EXEC_PLUGIN
 wParam = (WPARAM) (EXEC_PLUGIN_INFO*) pPluginInfo;
 lParam = 0;

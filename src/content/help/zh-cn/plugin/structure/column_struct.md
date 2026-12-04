@@ -3,7 +3,7 @@
 用于 [Editor\_SetColumn](../macro/editor_setcolumn)
 内联函数 ( [EE\_SET\_COLUMN](../message/ee_set_column) 消息) 中。
 
-```
+```cpp
 typedef struct _COLUMN_STRUCT {
 	UINT cbSize;
 	int iColumn;

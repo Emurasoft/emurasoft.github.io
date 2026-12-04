@@ -27,12 +27,12 @@ EEID_NEW_PASTE_PREFIX (4271)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4271);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4271
 ```

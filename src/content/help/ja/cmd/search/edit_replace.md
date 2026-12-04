@@ -26,12 +26,12 @@ EEID_EDIT_REPLACE (4201)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4201);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4201
 ```

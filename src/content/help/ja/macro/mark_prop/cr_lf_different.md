@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.CrLfDifferent;
 object.CrLfDifferent = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.CrLfDifferent
 object.CrLfDifferent = b
 ```

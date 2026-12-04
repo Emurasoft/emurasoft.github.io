@@ -27,12 +27,12 @@ EEID_SORT_MODIFIED (4400)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4400);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4400
 ```

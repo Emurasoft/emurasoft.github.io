@@ -26,12 +26,12 @@ EEID_BOTTOM_EDGE (4020)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4020);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4020
 ```

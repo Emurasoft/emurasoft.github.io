@@ -25,12 +25,12 @@ EEID_FILE_VERIFY (23279)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23279);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23279
 ```

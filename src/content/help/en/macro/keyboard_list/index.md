@@ -20,7 +20,7 @@ KeyboardList collection provides a collection of [KeyboardItem objects](../keybo
 
 ### \[JavaScript\]
 
-```
+```javascript
 list = new Enumerator( document.Config.Keyboard.List );
 for( ; !list.atEnd(); list.moveNext() ){
 item = list.item();
@@ -30,7 +30,7 @@ alert( item.Key );
 
 ### \[VBScript\]
 
-```
+```vbscript
 For Each item In document.Config.Keyboard.List
 alert item.Key
 Next

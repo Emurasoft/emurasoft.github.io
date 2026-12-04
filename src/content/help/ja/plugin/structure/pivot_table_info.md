@@ -2,7 +2,7 @@
 
 [EE\_PIVOT\_TABLE メッセージ](../message/ee_pivot_table) で使用します。
 
-```
+```cpp
 typedef struct _PIVOT_TABLE_INFO {
 	UINT cbSize;
 	int iRow;

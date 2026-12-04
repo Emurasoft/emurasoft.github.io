@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 strName = editor.GetUnicodeName( strChar );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 strName = editor.GetUnicodeName( strChar )
 ```
 

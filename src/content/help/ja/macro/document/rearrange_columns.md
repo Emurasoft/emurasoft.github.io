@@ -6,13 +6,13 @@ CSV 列を再配置します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.RearrangeColumns( strColumns );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.RearrangeColumns strColumns
 ```
 

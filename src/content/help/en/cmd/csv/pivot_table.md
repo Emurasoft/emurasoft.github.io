@@ -26,12 +26,12 @@ EEID_PIVOT_TABLE (4081)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4081);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4081
 ```

@@ -4,7 +4,7 @@ Used by [Editor\_GetColumn](../macro/editor_getcolumn)
 inline function ( [EE\_GET\_COLUMN](../message/ee_get_column) message) or [Editor\_SetColumn](../macro/editor_setcolumn)
 inline function ( [EE\_SET\_COLUMN](../message/ee_set_column) message).
 
-```
+```cpp
 typedef struct _COLUMN_STRUCT {
 	UINT cbSize;
 	int iColumn;

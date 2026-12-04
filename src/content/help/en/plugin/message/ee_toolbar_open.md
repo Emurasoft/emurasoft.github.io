@@ -3,7 +3,7 @@
 Opens a custom toolbar. You can send this message explicitly or
 by using the [Editor\_ToolbarOpen](../macro/editor_toolbaropen) inline function.
 
-```
+```cpp
 EE_TOOLBAR_OPEN
 wParam = 0;
 lParam = (LPARAM) (TOOLBAR_INFO*) pToolbarInfo;

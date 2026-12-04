@@ -6,13 +6,13 @@ Retrieves the [KeyboardProp object](../keyboard_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Keyboard;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Keyboard
 ```
 

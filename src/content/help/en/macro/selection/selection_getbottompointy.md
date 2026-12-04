@@ -6,13 +6,13 @@ Returns the line number of the bottom of the selection.
 
 ### \[JavaScript\]
 
-```
+```javascript
 yPos = document.selection.GetBottomPointY( nFlags [, iSel ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 yPos = document.selection.GetBottomPointY( nFlags [, iSel ] )
 ```
 

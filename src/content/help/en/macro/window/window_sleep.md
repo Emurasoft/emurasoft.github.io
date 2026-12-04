@@ -6,13 +6,13 @@ Pauses the macro execution for the specified time in milliseconds.
 
 ### \[JavaScript\]
 
-```
+```javascript
 Sleep( nMilliseconds);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Sleep nMilliseconds
 ```
 

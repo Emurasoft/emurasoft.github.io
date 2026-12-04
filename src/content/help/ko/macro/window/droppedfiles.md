@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj =DroppedFiles;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj =DroppedFiles
 ```
 

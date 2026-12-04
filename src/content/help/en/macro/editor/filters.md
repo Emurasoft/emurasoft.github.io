@@ -6,13 +6,13 @@ Retrieves the [Filters collection](../filters/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 f = editor.filters;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set f = editor.filters
 ```
 

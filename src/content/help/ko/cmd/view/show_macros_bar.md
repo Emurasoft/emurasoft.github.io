@@ -28,12 +28,12 @@ EEID_SHOW_매크로_BAR (4421)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4421);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4421
 ```

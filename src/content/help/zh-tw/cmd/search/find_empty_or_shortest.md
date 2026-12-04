@@ -25,12 +25,12 @@ EEID_FIND_EMPTY_OR_SHORTEST (4064)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4064);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4064
 ```

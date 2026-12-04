@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.AutoCompleteBrackets;
 object.AutoCompleteBrackets = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.AutoCompleteBrackets
 object.AutoCompleteBrackets = b
 ```

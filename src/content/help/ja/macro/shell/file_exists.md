@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 shell.FileExists( strFile );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 shell.FileExists strFile
 ```
 
@@ -26,13 +26,13 @@ _strFile_
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = shell.FileExists( "C:\\\Test\\\file.txt" );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = shell.FileExists( "C:\\Test\\file.txt" )
 ```
 

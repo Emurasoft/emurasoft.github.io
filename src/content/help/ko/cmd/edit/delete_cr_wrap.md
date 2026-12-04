@@ -26,12 +26,12 @@ EEID_DELETE_CR_WRAP (4144)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Format(eeFormatDeleteNL);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Format eeFormatDeleteNL
 ```

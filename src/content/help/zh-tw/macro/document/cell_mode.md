@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = document.CellMode;
 document.CellMode = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = document.CellMode
 document.CellMode = b
 ```
@@ -22,14 +22,14 @@ document.CellMode = b
 
 ### \[JavaScript\]
 
-```
+```javascript
 if( document.CellMode )  alert( "儲存格選擇模式." );
 else  alert( "不是儲存格選擇模式." );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 If document.CellMode Then
 alert( "儲存格選擇模式." )
 Else

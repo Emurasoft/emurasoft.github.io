@@ -6,13 +6,13 @@ Retrieves the number of columns in a CSV mode. If the document is not a CSV mode
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = document.GetColumns();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = document.GetColumns()
 ```
 

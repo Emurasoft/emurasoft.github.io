@@ -27,12 +27,12 @@ EEID_WINDOW_ALWAYS_TOP (4239)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4239);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4239
 ```

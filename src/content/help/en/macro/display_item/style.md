@@ -6,14 +6,14 @@ Specifies the style of the object.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.Style;
 item.Style = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.Style
 item.Style = n
 ```

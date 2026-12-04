@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 scrollTo( x, y);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 scrollTo x, y
 ```
 

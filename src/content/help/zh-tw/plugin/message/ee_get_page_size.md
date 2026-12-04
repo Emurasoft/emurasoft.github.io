@@ -4,7 +4,7 @@
 [Editor\_GetPageSize](../macro/editor_getpagesize)
 內嵌函式。
 
-```
+```cpp
 EE_GET_PAGE_SIZE
 wParam = 0;
 lParam = (LPARAM) (SIZE_PTR*) psizePage;

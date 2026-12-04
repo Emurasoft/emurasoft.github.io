@@ -27,12 +27,12 @@ EEID_ERASE_UNICODE_HILITE (4377)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4377);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4377
 ```

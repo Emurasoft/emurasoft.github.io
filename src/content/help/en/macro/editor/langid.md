@@ -6,13 +6,13 @@ Retrieves the currently selected language ID. This is one of the [Locale IDs Ass
 
 ### \[JavaScript\]
 
-```
+```javascript
 nID = editor.LangID;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nID = editor.LangID
 ```
 

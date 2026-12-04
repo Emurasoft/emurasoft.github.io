@@ -29,12 +29,12 @@ EEID_SHOW_FIND_BAR (4559)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4559);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4559
 ```

@@ -6,13 +6,13 @@ Retrieves the [FontProp object](../font_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Font;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Font
 ```
 

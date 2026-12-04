@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.StartOfDocument( [ bExtend ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.StartOfDocument [ bExtend ]
 ```
 

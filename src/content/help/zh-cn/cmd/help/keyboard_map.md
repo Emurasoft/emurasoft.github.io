@@ -25,12 +25,12 @@ EEID_KEYBOARD_MAP (4298)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4298);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4298
 ```

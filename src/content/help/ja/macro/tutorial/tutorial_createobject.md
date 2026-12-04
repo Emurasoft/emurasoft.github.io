@@ -10,14 +10,14 @@
 
 ### \[JavaScript (JScript)\]
 
-```
+```javascript
 WshShell = new ActiveXObject( "WScript.Shell" );
 alert( WshShell.CurrentDirectory );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set WshShell = CreateObject( "WScript.Shell" )
 alert WshShell.CurrentDirectory
 ```

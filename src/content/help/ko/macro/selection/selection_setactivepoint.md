@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SetActivePoint( nFlags, xPos, yPos, bExtend
 );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SetActivePoint nFlags, xPos, yPos, bExtend
 ```
 

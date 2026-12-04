@@ -25,12 +25,12 @@ EEID_SPELL_HILITE (4519)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4519);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4519
 ```

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.AddReplace( strFind, strReplace, nFlags, nExFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.AddReplace( strFind, strReplace, nFlags, nExFlags )
 ```
 

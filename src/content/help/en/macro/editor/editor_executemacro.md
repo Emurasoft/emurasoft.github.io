@@ -6,13 +6,13 @@ Executes a specified macro.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nResult = editor.ExecuteMacro( strMacroFileName, nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nResult = editor.ExecuteMacro( strMacroFileName, nFlags )
 ```
 
@@ -43,14 +43,14 @@ The return value is not used.
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteMacro( "E:\\\Macros\\\Macro.jsee", eeRunFile | eeMacroLangJScript );
 editor.ExecuteMacro( "alert('Hello')", eeRunText | eeMacroLangJScript );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteMacro "E:\\Macros\\Macro.jsee", eeRunFile Or eeMacroLangJScript
 editor.ExecuteMacro "alert('Hello')", eeRunText Or eeMacroLangJScript
 ```

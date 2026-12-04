@@ -26,12 +26,12 @@ EEID_MOVE_LINE_UP (3858)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3858);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3858
 ```

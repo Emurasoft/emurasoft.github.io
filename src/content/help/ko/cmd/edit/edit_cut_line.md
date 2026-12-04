@@ -27,14 +27,14 @@ EEID_EDIT_CUT_LINE (4193)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectLine()
 document.selection.Cut();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectLine
 document.selection.Cut
 ```

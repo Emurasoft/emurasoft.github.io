@@ -3,7 +3,7 @@
 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지와
 [EVENT\_TEMP\_SAVING 이벤트](../event/index) 에 의해 사용됩니다.
 
-```
+```cpp
 typedef struct _TEMP_INFO {
 	size_t cbSize;
 	LPCWSTR pszTempText;

@@ -6,13 +6,13 @@ CSV モードで指定するセルのテキストを取得します。
 
 ### \[JavaScript\]
 
-```
+```javascript
 str = document.GetCell( yLine, iColumn, flags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 str = document.GetCell( yLine, iColumn, flags )
 ```
 

@@ -6,13 +6,13 @@ Inserts text, overwriting the existing text.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.DestructiveInsert( str );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.DestructiveInsert str
 ```
 

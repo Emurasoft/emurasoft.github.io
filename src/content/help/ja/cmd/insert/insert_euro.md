@@ -25,12 +25,12 @@ EEID_INSERT_EURO (4317)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Text="€";
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Text="€"
 ```

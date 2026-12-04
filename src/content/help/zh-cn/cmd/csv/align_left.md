@@ -25,12 +25,12 @@ EEID_ALIGN_LEFT (23232)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23232);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23232
 ```

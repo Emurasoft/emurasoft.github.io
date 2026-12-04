@@ -2,7 +2,7 @@
 
 Performs the AutoFill or Flash Fill action on the CSV document. You can send this message explicitly or by using the [Editor\_AutoFill](../macro/editor_autofill) inline function.
 
-```
+```cpp
 EE_AUTOFILL
 wParam = 0;
 lParam = (LPARAM) (AUTOFILL_INFO*) pInfo;

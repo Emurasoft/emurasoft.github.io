@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 xPos = document.selection.GetAnchorPointX( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 xPos = document.selection.GetAnchorPointX( nFlags )
 ```
 

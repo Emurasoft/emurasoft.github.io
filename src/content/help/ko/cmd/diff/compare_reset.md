@@ -26,12 +26,12 @@ EEID_COMPARE_RESET (4497)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4497);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4497
 ```

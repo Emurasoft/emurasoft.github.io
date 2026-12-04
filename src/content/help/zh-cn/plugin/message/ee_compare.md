@@ -2,7 +2,7 @@
 
 比较两个文件。你能明确地发送该消息或用 [Editor\_Compare](../macro/editor_compare) 内联函数。
 
-```
+```cpp
 EE_COMPARE
 wParam = (WPARAM) (COMPARE_INFO*) pCompareInfo;
 lParam = 0;

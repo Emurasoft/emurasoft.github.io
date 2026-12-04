@@ -6,13 +6,13 @@ Retrieves the [FileNewProp object](../file_new_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.FileNew;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.FileNew
 ```
 

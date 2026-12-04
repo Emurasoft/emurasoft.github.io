@@ -26,12 +26,12 @@ EEID_TERMINATE_TOOL (4451)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4451);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4451
 ```

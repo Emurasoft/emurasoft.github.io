@@ -2,7 +2,7 @@
 
 バージョン番号を返します。このメッセージを直接送るか、または [Editor\_GetVersion インライン関数](../macro/editor_getversion) を使うことができます。
 
-```
+```cpp
 EE_GET_VERSION
 wParam = pnProductType;
 lParam = 0;

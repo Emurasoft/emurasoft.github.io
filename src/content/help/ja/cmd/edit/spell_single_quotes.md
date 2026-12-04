@@ -26,12 +26,12 @@ EEID_SPELL_SINGLE_QUOTES (4514)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4514);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4514
 ```

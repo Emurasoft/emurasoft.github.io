@@ -26,12 +26,12 @@ EEID_VERTICAL_MODE (4473)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4473);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID(4473);
 ```

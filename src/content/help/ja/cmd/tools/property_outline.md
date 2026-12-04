@@ -26,12 +26,12 @@ EEID_PROPERTY_OUTLINE (8976)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8976);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8976
 ```

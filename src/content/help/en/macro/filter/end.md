@@ -7,14 +7,14 @@ all the rest of the text. The _Column_ property must be -1 to enable this field.
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = item.End;
 item.End = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = item.End
 item.End = n
 ```

@@ -2,7 +2,7 @@
 
 Rearranges CSV columns. You can send this message explicitly or use the [Editor\_RearrangeColumns](../macro/editor_rearrangecolumns) inline function.
 
-```
+```cpp
 EE_REARRANGE_COLUMNS
 wParam = (WPARAM) (REARRANGE_COLULMNS_INFO*)pInfo;
 lParam = 0;

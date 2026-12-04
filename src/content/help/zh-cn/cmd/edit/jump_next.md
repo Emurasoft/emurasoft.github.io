@@ -25,12 +25,12 @@ EEID_JUMP_NEXT (4442)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4442);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4442
 ```

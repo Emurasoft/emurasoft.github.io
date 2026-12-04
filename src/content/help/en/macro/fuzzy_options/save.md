@@ -6,13 +6,13 @@ Saves the fuzzy options to the app data folder.
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj.Save();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 obj.Save
 ```
 

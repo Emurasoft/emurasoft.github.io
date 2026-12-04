@@ -26,12 +26,12 @@ EEID_FILTERBAR_MATCH_NL (4006)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4006);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4006
 ```

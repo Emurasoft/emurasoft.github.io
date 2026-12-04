@@ -2,7 +2,7 @@
 
 [Editor\_ToolbarOpen インライン関数](../macro/editor_toolbaropen) （ [EE\_TOOLBAR\_OPEN メッセージ](../message/ee_toolbar_open)） とカスタム ツール バーに関連したイベントで使用します。
 
-```
+```cpp
 typedef struct _TOOLBAR_INFO {
 	size_t cbSize;
 	HWND hwndRebar;

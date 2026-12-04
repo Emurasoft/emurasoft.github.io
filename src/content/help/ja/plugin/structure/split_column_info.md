@@ -2,7 +2,7 @@
 
 [EE\_SPLIT\_COLUMN メッセージ](../message/ee_split_column) で使用します。
 
-```
+```cpp
 typedef struct _SPLIT_COLUMN_INFO {
 	UINT cbSize;
 	UINT nType;

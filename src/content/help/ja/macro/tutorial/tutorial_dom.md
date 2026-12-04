@@ -8,13 +8,13 @@ document は、Window オブジェクトの [document プロパティ](../window
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.write("EmEditor supports macros.");
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.write "EmEditor supports macros."
 ```
 上記でもまったく同じ動作になります。つまり、 [Text プロパティ](../selection/selection_text) の設定の動作は、 [write メソッド](../document/document_write) の動作とまったく同じです。

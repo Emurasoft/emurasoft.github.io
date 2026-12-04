@@ -2,7 +2,7 @@
 
 顯示或隱藏工具提示。你能明確地發送該消息或用 [Editor\_ShowTip](../macro/editor_showtip) 內嵌函式。
 
-```
+```cpp
 EE_SHOW_TIP
 wParam = (WPARAM) 0;
 lParam = (LPARAM) (TIP_INFO*) pTipInfo;

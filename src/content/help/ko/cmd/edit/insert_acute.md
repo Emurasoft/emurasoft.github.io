@@ -28,12 +28,12 @@ EEID_INSERT_ACUTE (4304)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID (4304);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4304
 ```

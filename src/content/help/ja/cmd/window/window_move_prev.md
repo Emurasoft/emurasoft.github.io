@@ -25,12 +25,12 @@ EEID_WINDOW_MOVE_PREV (4383)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4383);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4383
 ```

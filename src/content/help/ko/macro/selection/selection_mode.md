@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nMode = document.selection.Mode;
 document.selection.Mode = nMode;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nMode = document.selection.Mode
 document.selection.Mode = nMode
 ```
@@ -39,7 +39,7 @@ _nMode_
 
 ### \[JavaScript\]
 
-```
+```javascript
 nMode = document.selection.Mode;
 switch( nMode & eeModeMask ) {
 case eeModeStream:
@@ -58,7 +58,7 @@ selection mode." );
 
 ### \[VBScript\]
 
-```
+```vbscript
 nMode = document.selection.Mode
 Select Case nMode And eeModeMask
 Case eeModeStream

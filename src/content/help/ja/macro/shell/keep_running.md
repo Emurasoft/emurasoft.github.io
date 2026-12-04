@@ -6,14 +6,14 @@ V8 を使用中、マクロを継続して実行するかどうかのフラグ�
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = shell.KeepRunning;
 shell.KeepRunning = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = shell.KeepRunning
 shell.KeepRunning = b
 ```

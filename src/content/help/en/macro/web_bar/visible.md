@@ -6,14 +6,14 @@ Shows or hides the Web Browser.
 
 ### \[JavaScript\]
 
-```
+```javascript
 bVisible = WebBar.Visible;
 WebBar.Visible = bVisible;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bVisible = WebBar.Visible;
 WebBar.Visible = bVisible;
 ```

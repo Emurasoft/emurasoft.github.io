@@ -28,12 +28,12 @@ EEID_ALL_PROP (4270)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4270);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4270
 ```

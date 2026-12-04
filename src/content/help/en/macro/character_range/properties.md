@@ -6,14 +6,14 @@ Specifies a string representing Unicode Script and/or Unicode General Category p
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = item.Properties;
 item.Properties = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = item.Properties
 item.Properties = s
 ```

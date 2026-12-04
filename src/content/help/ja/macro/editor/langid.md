@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nID = editor.LangID;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nID = editor.LangID
 ```
 

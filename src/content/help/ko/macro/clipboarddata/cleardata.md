@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 clipboardData.clearData( [ sDataFormat, [ iPos ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 clipboardData.clearData [ sDataFormat, [ iPos ] ]
 ```
 
@@ -38,13 +38,13 @@ _iPos_
 
 ### \[JavaScript\]
 
-```
+```javascript
 clipboardData.clearData();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 clipboardData.clearData
 ```
 

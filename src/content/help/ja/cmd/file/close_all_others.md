@@ -26,12 +26,12 @@ EEID_CLOSE_ALL_OTHERS (4384)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID (4384);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4384
 ```

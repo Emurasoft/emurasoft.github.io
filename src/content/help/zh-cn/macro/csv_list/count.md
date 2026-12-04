@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 nCount = editor.CsvList.Count;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nCount = editor.CsvList.Count
 ```
 
@@ -20,13 +20,13 @@ nCount = editor.CsvList.Count
 
 ### \[JavaScript\]
 
-```
+```javascript
 alert( "Csv 对象数： " + editor.CsvList.Count );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 alert "Csv 对象数： " & editor.CsvList.Count
 ```
 

@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 i = m.FirstIndex;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 i = m.FirstIndex;
 ```
 

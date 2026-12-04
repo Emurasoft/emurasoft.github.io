@@ -26,12 +26,12 @@ EEID_BOTTOM (4169)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 document.selection.EndOfDocument(false);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 document.selection.EndOfDocument false
 ```

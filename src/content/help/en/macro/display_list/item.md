@@ -6,13 +6,13 @@ Retrieves the [DisplayItem object](../display_item/index) for the specified inde
 
 ### \[JavaScript\]
 
-```
+```javascript
 item = list.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 item = list.Item( Index )
 ```
 

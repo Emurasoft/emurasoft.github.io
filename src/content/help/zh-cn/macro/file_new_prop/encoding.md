@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 n = object.Encoding;
 object.Encoding = n;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 n = object.Encoding
 object.Encoding = n
 ```

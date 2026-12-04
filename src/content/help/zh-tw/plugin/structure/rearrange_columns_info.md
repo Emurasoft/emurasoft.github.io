@@ -2,7 +2,7 @@
 
 用於 [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) 消息中。
 
-```
+```cpp
 typedef struct _REARRANGE_COLUMNS_INFO {
 	UINT cbSize;
 	UINT nColumnArraySize;

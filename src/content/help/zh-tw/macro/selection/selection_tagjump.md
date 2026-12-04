@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.TagJump();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.TagJump
 ```
 

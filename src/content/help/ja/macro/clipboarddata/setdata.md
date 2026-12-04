@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 bSuccess = clipboardData.setData( sDataFormat, sData, [ iPos ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 bSuccess = clipboardData.setData( sDataFormat, sData, [ iPos ] )
 ```
 
@@ -40,13 +40,13 @@ _iPos_
 
 ### \[JavaScript\]
 
-```
+```javascript
 clipboardData.setData("Text", "Hello!");
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 clipboardData.setData "Text", "Hello!"
 ```
 

@@ -26,12 +26,12 @@ EEID_CHARSET_OEM (8719)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8719);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8719
 ```

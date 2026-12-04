@@ -2,7 +2,7 @@
 
 检索所选文本的长度。你可以显式发送此消息，或使用 [Editor_GetSelLength](../macro/editor_getsellength) 内联函数。
 
-```
+```cpp
 EE_GET_SEL_LENGTH
 wParam = (WPARAM) (size_t) nMaxLen
 lParam = (LPARAM)0

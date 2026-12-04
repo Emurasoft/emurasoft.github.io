@@ -6,13 +6,13 @@ Inserts or deletes newline characters in the selection.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Format( nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Format nFlags
 ```
 

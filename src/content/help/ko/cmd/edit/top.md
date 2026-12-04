@@ -25,12 +25,12 @@ EEID_TOP (4168)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.StartOfDocument(false);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.StartOfDocument false
 ```

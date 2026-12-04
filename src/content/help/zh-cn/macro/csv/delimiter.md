@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 s = object.Delimiter;
 object.Delimiter = s;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 s = object.Delimiter
 object.Delimiter = s
 ```

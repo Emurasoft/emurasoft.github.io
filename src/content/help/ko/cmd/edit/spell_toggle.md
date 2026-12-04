@@ -28,12 +28,12 @@ EEID_SPELL_TOGGLE (4512)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4512);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4512
 ```

@@ -8,13 +8,13 @@ saved, this method will display the prompt message whether to save the file.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] )
 ```
 

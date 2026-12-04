@@ -2,7 +2,7 @@
 
 在指定位置檢索配置與屬性。您能明確地發送該消息或用 [Editor\_GetAttr](../macro/editor_getattr) 內嵌函式。
 
-```
+```cpp
 EE_GET_ATTR
 wParam = 0;
 lParam = (LPARAM) (ATTR_INFO) pAI;

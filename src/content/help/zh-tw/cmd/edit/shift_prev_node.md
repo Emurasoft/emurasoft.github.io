@@ -25,12 +25,12 @@ EEID_SHIFT_PREV_NODE (4418)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4418);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4418
 ```

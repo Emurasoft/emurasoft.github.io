@@ -27,12 +27,12 @@ EEID_CUSTOMIZE_CLIPBOARD (9066)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(9066);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 9066
 ```

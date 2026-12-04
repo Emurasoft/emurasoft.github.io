@@ -6,13 +6,13 @@ Converts a serial position to the logical coordinates, and retrieves the positio
 
 ### \[JavaScript\]
 
-```
+```javascript
 point = document.SerialToLogical( nSerialPos );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 point = document.SerialToLogical( nSerialPos )
 ```
 
@@ -26,7 +26,7 @@ Specifies the serial position, which is one-based index of the character from th
 
 ### \[JavaScript\]
 
-```
+```javascript
 point = document.SerialToLogical( 10 );
 x = point.x;
 y = point.y;
@@ -34,7 +34,7 @@ y = point.y;
 
 ### \[VBScript\]
 
-```
+```vbscript
 point = document.SerialToLogical( 10 )
 x = point.x
 y = point.y

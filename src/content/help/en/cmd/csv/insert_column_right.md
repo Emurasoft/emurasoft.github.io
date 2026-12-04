@@ -26,12 +26,12 @@ EEID_INSERT_COLUMN_RIGHT (3965)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3965);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3965
 ```

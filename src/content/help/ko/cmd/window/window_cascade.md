@@ -25,12 +25,12 @@ EEID_WINDOW_CASCADE (4241)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4241);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4241
 ```

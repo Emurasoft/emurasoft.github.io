@@ -26,12 +26,12 @@ EEID_EDIT_COPY_LINK (4140)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID (4140);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4140
 ```

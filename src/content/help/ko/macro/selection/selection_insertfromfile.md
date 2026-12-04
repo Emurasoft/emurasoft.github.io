@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.InsertFromFile( strFileName, nEncoding, nFlags );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.InsertFromFile strFileName, nEncoding, nFlags
 strFileName
 열 파일의 이름과 전체 경로를 지정합니다.

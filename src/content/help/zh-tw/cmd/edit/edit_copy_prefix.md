@@ -25,12 +25,12 @@ EEID_EDIT_COPY_PREFIX (4130)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.Copy(eeCopyQuotes);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.Copy eeCopyQuotes
 ```

@@ -25,12 +25,12 @@ EEID_HELP_UPGRADE (3845)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3845);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3845
 ```

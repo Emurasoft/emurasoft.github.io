@@ -5,7 +5,7 @@ message explicitly or use the
 [Editor\_SetConfigA](../macro/editor_setconfiga)
 inline function.
 
-```
+```cpp
 EE_SET_CONFIGA
 wParam = 0;
 lParam = (LPARAM) (LPCSTR) szConfigName;

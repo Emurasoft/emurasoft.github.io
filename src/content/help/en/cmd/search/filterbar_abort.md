@@ -27,12 +27,12 @@ EEID_FILTERBAR_ABORT (3914)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3914);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3914
 ```

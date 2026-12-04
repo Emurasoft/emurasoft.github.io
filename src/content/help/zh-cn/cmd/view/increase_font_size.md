@@ -26,12 +26,12 @@ EEID_INCREASE_FONT_SIZE (4373)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4373);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4373
 ```

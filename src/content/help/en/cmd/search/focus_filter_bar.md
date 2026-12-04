@@ -25,12 +25,12 @@ EEID_FOCUS_FILTER_BAR (3912)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3912);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3912
 ```

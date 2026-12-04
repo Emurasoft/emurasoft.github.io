@@ -6,13 +6,13 @@ Loads the fuzzy options from the app data folder.
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj.Load();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 obj.Load
 ```
 

@@ -28,12 +28,12 @@ EEID_LARGE_FILE_BAR (4449)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4449);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4449
 ```

@@ -26,12 +26,12 @@ EEID_CSV_HIDE_QUOTES (4067)
 
 ## \[JavaScript\]
 
-```
+```javascript
 document.HideQuotes = true;
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 document.HideQuotes = True
 ```

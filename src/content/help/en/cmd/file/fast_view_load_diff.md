@@ -30,12 +30,12 @@ EEID_FAST_VIEW_LOAD_DIFF (23292)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23292);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23292
 ```

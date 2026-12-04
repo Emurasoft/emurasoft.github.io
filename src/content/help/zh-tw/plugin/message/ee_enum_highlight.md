@@ -2,7 +2,7 @@
 
 列舉高亮的字符串。您能明確地發送該消息或用 [Editor\_EnumHighlight](../macro/editor_enumhighlight) 內嵌函式。
 
-```
+```cpp
 EE_ENUM_HIGHLIGHT
 wParam = (WPARAM) (size_t) cchBuf;
 lParam = (LPARAM) (LPWSTR) pBuf;

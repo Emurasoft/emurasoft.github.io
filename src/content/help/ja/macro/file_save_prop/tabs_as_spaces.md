@@ -7,14 +7,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.TabsAsSpaces;
 object.TabsAsSpaces = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.TabsAsSpaces
 object.TabsAsSpaces = b
 ```

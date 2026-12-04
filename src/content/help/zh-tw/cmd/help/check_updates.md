@@ -28,12 +28,12 @@ EEID_CHECK_UPDATES (4481)```
 
 ## \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4481);
 ```
 
 ## \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4481
 ```

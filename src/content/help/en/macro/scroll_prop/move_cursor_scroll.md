@@ -6,14 +6,14 @@ Corresponds to the **Move Cursor by Scrolling** check box in the [**Scroll** pag
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.MoveCursorScroll;
 object.MoveCursorScroll = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.MoveCursorScroll
 object.MoveCursorScroll = b
 ```

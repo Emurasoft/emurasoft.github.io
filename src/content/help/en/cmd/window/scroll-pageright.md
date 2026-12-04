@@ -25,12 +25,12 @@ EEID_SCROLL_PAGE_RIGHT (3869)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3869);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3869
 ```

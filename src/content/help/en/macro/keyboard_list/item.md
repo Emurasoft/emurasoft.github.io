@@ -6,13 +6,13 @@ Retrieves the [KeyboardItem object](../keyboard_item/index) for the specified in
 
 ### \[JavaScript\]
 
-```
+```javascript
 item = list.Item( Index );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 item = list.Item( Index )
 ```
 

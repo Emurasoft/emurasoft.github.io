@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Indent;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 obj = object.Indent
 ```
 

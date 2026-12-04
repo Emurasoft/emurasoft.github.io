@@ -25,12 +25,12 @@ EEID_SHOW_CELL_BAR (3967)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3967);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3967
 ```

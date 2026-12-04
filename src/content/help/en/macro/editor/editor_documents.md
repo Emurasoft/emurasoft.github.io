@@ -6,13 +6,13 @@ Retrieves the [Documents Collection](../documents/index) for the currently opene
 
 ### \[JavaScript\]
 
-```
+```javascript
 docs = editor.Documents;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set docs = editor.Documents
 ```
 

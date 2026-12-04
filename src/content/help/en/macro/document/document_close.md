@@ -6,13 +6,13 @@ Closes the document.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.Close();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.Close
 ```
 

@@ -27,12 +27,12 @@ EEID_USE_DIRECT_WRITE (3997)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3997);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3997
 ```

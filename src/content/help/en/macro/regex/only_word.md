@@ -6,14 +6,14 @@ Sets or retrieves whether the regular expression matches only whole words.
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = reg.OnlyWord;
 reg.OnlyWord = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = reg.OnlyWord;
 reg.OnlyWord = b;
 ```

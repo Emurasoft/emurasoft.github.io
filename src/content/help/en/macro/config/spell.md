@@ -6,13 +6,13 @@ Retrieves the [SpellProp object](../spell_prop/index).
 
 ### \[JavaScript\]
 
-```
+```javascript
 obj = object.Spell;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 Set obj = object.Spell
 ```
 

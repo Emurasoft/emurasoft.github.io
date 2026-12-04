@@ -25,14 +25,14 @@ EEID_DELETE_WORD (4194)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.SelectWord();
 document.selection.Delete(1);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.SelectWord
 document.selection.Delete 1
 ```

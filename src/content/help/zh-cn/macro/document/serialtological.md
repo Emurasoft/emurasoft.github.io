@@ -6,13 +6,13 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 point = document.SerialToLogical( nSerialPos );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 point = document.SerialToLogical( nSerialPos )
 ```
 
@@ -26,7 +26,7 @@ _nSerialPos_
 
 ### \[JavaScript\]
 
-```
+```javascript
 point = document.SerialToLogical( 10 );
 x = point.x;
 y = point.y;
@@ -34,7 +34,7 @@ y = point.y;
 
 ### \[VBScript\]
 
-```
+```vbscript
 point = document.SerialToLogical( 10 )
 x = point.x
 y = point.y

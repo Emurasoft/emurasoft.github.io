@@ -2,7 +2,7 @@
 
 用于 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 消息。
 
-```
+```cpp
 typedef struct _PIVOT_TABLE_INFO {
 	UINT cbSize;
 	int iRow;

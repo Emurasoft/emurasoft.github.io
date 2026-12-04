@@ -8,14 +8,14 @@ Corresponds to the **Prompt**
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.PromptInvalid;
 object.PromptInvalid = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.PromptInvalid
 object.PromptInvalid = b
 ```

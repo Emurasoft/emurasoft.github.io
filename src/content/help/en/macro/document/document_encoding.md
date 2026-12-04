@@ -6,14 +6,14 @@ Retrieves or sets the current encoding of the opened file.
 
 ### \[JavaScript\]
 
-```
+```javascript
 nEncoding = document.Encoding;
 document.Encoding = nEncoding;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 nEncoding = document.Encoding
 document.Encoding = nEncoding
 ```

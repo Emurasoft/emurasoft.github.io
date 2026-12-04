@@ -33,12 +33,12 @@ EEID_FILE_RELOAD_HEX (4439)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4439);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4439
 ```

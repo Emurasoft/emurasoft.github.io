@@ -6,13 +6,13 @@ Duplicates the current line.
 
 ### \[JavaScript\]
 
-```
+```javascript
 document.selection.DuplicateLine();
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 document.selection.DuplicateLine
 ```
 

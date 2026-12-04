@@ -6,13 +6,13 @@ Adds an item.
 
 ### \[JavaScript\]
 
-```
+```javascript
 list.Add( nKey, nFlags, nCommand );
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 list.Add nKey, nFlags, nCommand
 ```
 

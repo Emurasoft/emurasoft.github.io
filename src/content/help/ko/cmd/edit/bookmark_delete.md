@@ -25,12 +25,12 @@ EEID_BOOKMARK_DELETE (4589)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(4589);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 4589
 ```

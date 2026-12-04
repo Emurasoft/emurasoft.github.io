@@ -3,7 +3,7 @@
 Retrieves the Unicode text displayed on the status bar. You can send this
 message explicitly or use the [Editor\_GetStatusW](../macro/editor_getstatusw) inline function.
 
-```
+```cpp
 EE_GET_STATUSW
 wParam = nBufSize;
 lParam = (LPARAM) (LPWSTR) szStatus;

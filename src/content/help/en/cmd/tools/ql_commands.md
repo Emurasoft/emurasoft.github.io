@@ -25,12 +25,12 @@ EEID_QL_COMMANDS (3951)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3951);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3951
 ```

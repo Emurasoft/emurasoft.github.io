@@ -6,14 +6,14 @@
 
 ### \[JavaScript\]
 
-```
+```javascript
 b = object.OpenIME;
 object.OpenIME = b;
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 b = object.OpenIME
 object.OpenIME = b
 ```

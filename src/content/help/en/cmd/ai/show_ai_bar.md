@@ -26,12 +26,12 @@ EEID_SHOW_AI_BAR (23253)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(23253);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 23253
 ```

@@ -31,12 +31,12 @@ EEID_CHARSET_GREEK (8711)
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(8711);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 8711
 ```

@@ -26,12 +26,12 @@ EEID_FILTERBAR_INCREMENTAL (3906)```
 
 ### \[JavaScript\]
 
-```
+```javascript
 editor.ExecuteCommandByID(3906);
 ```
 
 ### \[VBScript\]
 
-```
+```vbscript
 editor.ExecuteCommandByID 3906
 ```
