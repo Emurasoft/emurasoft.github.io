@@ -67,9 +67,9 @@ EmEditor は、Perl の正規表現構文に基づいています。
 
 \\p{property-name}
 
-\\P{property-name}  (否定)
+\\P{property-name}  (否定)
 
-\\p{^property-name}  (否定)  (Onigmo のみ)
+\\p{^property-name}  (否定)  (Onigmo のみ)
 
 次の文字プロパティ名が使用できます。例えば、"\\p{alnum}"
 は任意の英数字を表し、"\\P{alnum}" はその否定形です。
@@ -95,8 +95,6 @@ EmEditor は、Perl の正規表現構文に基づいています。
 | Katakana | カタカナ。(Onigmo のみ) |
 | Han | 漢字。(Onigmo のみ) |
 | Hangul | ハングル。(Onigmo のみ) |
-
-
 
 ## 1 文字エスケープ シーケンス
 

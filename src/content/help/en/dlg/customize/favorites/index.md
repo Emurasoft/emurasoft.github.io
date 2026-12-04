@@ -63,4 +63,3 @@ Specifies the column number of the initial cursor position when this file is ope
 ## Reset button
 
 Resets to default settings.
-

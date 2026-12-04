@@ -6,7 +6,7 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.FindInFiles( strFind, strPath, nFlags, nEncoding, strFilesToIgnore  );
+editor.FindInFiles( strFind, strPath, nFlags, nEncoding, strFilesToIgnore  );
 ```
 
 ### \[VBScript\]

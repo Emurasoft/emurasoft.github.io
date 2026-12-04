@@ -54,4 +54,3 @@ covered by previous controls.
 ## Reset button
 
 Resets to default settings. The [**Reset** dialog box](../reset/index) will be displayed and will allow you to copy from another configuration.
-

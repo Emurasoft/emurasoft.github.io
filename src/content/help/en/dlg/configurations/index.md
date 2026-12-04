@@ -53,7 +53,6 @@ The following dialog boxes are also available through this dialog box.
 
 [ **Configuration Associations** dialog box](../configuration_associations/index) (Select **Associations** button)
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

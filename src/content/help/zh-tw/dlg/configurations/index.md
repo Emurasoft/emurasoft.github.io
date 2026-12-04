@@ -52,7 +52,6 @@
 
 [**檔案關聯組態**對話方塊](../configuration_associations/index) (選擇 **「關聯」** 按鈕)
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

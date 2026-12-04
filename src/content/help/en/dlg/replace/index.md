@@ -92,7 +92,7 @@ Enables [number range expressions](../../howto/search/number_range_syntax).
 
 ## **Fuzzy matching** checkbox
 
-Enables [fuzzy matching options](../fuzzy_options/index). If **Fuzzy matching** is already selected, clicking the **...** button on the right will open the [**Fuzzy Matching Options**](../fuzzy_options/index) dialog box. 
+Enables [fuzzy matching options](../fuzzy_options/index). If **Fuzzy matching** is already selected, clicking the **...** button on the right will open the [**Fuzzy Matching Options**](../fuzzy_options/index) dialog box.
 
 ## Find Next button
 
@@ -208,4 +208,3 @@ The following dialog boxes are also available through this dialog box.
 [**Extract Options** dialog box](../extract_options/index) (Select **Extract Options**)
 
 [**Batch Options** dialog box](../batch_options/index) (Select **Batch Options**)
-

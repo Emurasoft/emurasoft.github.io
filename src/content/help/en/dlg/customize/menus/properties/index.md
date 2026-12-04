@@ -29,4 +29,3 @@ Displays the description for the selected command.
 ## Name text box
 
 Specifies a menu name. Use the & mark to specify a shortcut key.
-

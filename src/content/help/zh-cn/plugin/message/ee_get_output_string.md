@@ -1,6 +1,6 @@
 # EE\_GET\_OUTPUT\_STRING
 
-检索输出栏中的文本。你能明确地发送该消息或用 [Editor\_GetOutputString](../macro/editor_getoutputstring) 内联函数。
+检索输出栏中的文本。你能明确地发送该消息或用 [Editor\_GetOutputString](../macro/editor_getoutputstring) 内联函数。
 
 ```cpp
 EE_GET_OUTPUT_STRING

@@ -1,6 +1,5 @@
 # \[ファイルを分割\] ウィザード
 
-
 ```{toctree}
 :maxdepth: 1
 split_files

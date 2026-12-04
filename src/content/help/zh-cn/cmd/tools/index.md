@@ -91,7 +91,6 @@
 | **[合并文件](combine_files)** | 将打开的文档合并至一个文件。 |
 | **[重置所有设定](reset_all_settings)** | 重置所有 EmEditor 设置并重启 EmEditor。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

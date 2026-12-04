@@ -1,6 +1,6 @@
 # 录制或运行宏
 
-1. 在工具栏上点击 ![Start/Stop Macro Record](../../images/macrorecord.webp) 。
+1. 在工具栏上点击 ![Start/Stop Macro Record](../../images/macrorecord.webp) 。
 2. 进行你想要录制的操作。
 3. 完成录制通过在工具栏上再次点击
 ![Start/Stop Macro Record](../../images/macrorecord.webp) 。

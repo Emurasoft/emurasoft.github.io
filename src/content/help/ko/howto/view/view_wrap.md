@@ -2,7 +2,7 @@
 
 줄 바꾸기 모드를 하지 않기 위해서 도구 모음의
 ![No Wrap](../../images/wrapnone.webp)
-를 클릭하고,  일정 개수의 문자로 줄바꾸기 하기 위해서는
+를 클릭하고,  일정 개수의 문자로 줄바꾸기 하기 위해서는
 ![Wrap by Characters](../../images/wrapbychar.webp) 를 클릭하고,
 창의 크기에 맞춰서 줄 바꾸기 하려면
 ![Wrap by Window](../../images/wrapbywindow.webp)를 클릭하고

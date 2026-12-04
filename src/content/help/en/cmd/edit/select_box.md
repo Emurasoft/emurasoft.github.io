@@ -7,7 +7,7 @@ Toggles vertical selection mode.
 ## Description
 
 Toggles column selection mode. This command allows you to highlight multiple
-columns of characters with the keyboard.  Moving the cursor with the
+columns of characters with the keyboard.  Moving the cursor with the
 arrow keys will expand or contract the selection. Selecting the
 [**Copy** command](edit_copy) or the
 [**Cut** command](edit_cut) will end column selection

@@ -2,7 +2,6 @@
 
 C++ プログラミング言語を使って、EmEditor の機能を拡張できるプラグインを開発することができます。
 
-
 ```{toctree}
 :maxdepth: 1
 member_variables/index

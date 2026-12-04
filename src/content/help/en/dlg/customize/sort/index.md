@@ -77,4 +77,3 @@ Specifies that the date formats derived from the current locale should be used. 
 ## Reset button
 
 Resets to default settings.
-

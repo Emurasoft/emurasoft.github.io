@@ -121,7 +121,6 @@ Charset 検出を含みません。
 [\[保存時の詳細\] ダイアログ ボックス](save_details/index) (\[保存時\]
 ボタンを選択)
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

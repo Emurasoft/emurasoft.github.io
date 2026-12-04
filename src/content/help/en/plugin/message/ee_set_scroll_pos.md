@@ -18,7 +18,7 @@ If this parameter is TRUE and if the
 
 _pptPos_
 
-Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the scroll bar positions. The
+Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the scroll bar positions. The
 cursor position will not be changed.
 
 ## Return Values

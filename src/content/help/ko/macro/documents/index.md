@@ -33,7 +33,6 @@ Next
 
 엠에디터 프로페셔널 버전 5.00 이상에서만 지원됩니다.
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

@@ -1,6 +1,6 @@
 # 亮顯指定的字串
 
-1. 點擊 ![Properties for Current Configuration](../../images/properties.webp)
+1. 點擊 ![Properties for Current Configuration](../../images/properties.webp)
 (如果您只想更改目前的組態) 或
 ![Properties for All Configuration](../../images/allproperties.webp)
 (如果您想要更改所有組態) 并到 **亮顯 (1)** 頁面上。

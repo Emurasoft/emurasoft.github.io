@@ -95,7 +95,7 @@
   - 調整 AI 生成的相關參數。
   - 支持聊天補全和推理模型。
   - 詳細設定請參考各提供商的文檔：
-    - [Anthropic](https://platform.claude.com/docs/en/api/typescript/messages/create) 
+    - [Anthropic](https://platform.claude.com/docs/en/api/typescript/messages/create)
     - [Deepseek](https://api-docs.deepseek.com/api/create-chat-completion)
     - [Google](https://ai.google.dev/api/generate-content)
     - [OpenAI](https://platform.openai.com/docs/api-reference/chat/create)

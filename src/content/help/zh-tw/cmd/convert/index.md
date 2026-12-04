@@ -22,8 +22,8 @@
 | **[刪除空行](../convert/remove_empty_lines)** | 刪除選區內或整個文件中的空行。 |
 | **[刪除空欄](../convert/remove_empty_columns)** | 刪除 CSV 文件中的空欄。 |
 | **[重新轉換](../convert/reconvert)** | 使用可以進行重新轉換的輸入法進行重新轉換。 |
-| **[格式化文件](format_document.md)** | 用語言伺服器通訊協定格式化整個文件。 |
-| **[格式化選區](format_selection.md)** | 用語言伺服器通訊協定格式化選取區域。 |
+| **[格式化文件](format_document)** | 用語言伺服器通訊協定格式化整個文件。 |
+| **[格式化選區](format_selection)** | 用語言伺服器通訊協定格式化選取區域。 |
 | **[將 HTML/XML 字元參考轉換為 Unicode](../convert/decode_html_char_ref)** | 將選中的文字視為HTML/XML 字元參考進行解碼。 |
 | **[將 Unicode 轉換為 HTML/XML 字元值參照](../convert/encode_html_char_ref)** | 將已選中的文字編碼為 HTML/XML 字元值參照的格式。 |
 | **[Unicode 轉成 HTML 字元實體參照](../convert/encode_html_char_entity_ref)** | 將選取內容轉成 HTML 字元實體參照。 |

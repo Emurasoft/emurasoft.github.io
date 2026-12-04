@@ -7,7 +7,7 @@ Inserts a character with a circumflex accent by typing a, e, i, o, u, A, E, I, O
 ## Description
 
 After selecting this commands, insert a character with a circumflex accent mark (â, ê, î, ô, û, Â, Ê, Î,
-Ô or Û) at the cursor by typing  a, e, i, o, u, A, E, I, O or U.
+Ô or Û) at the cursor by typing  a, e, i, o, u, A, E, I, O or U.
 
 ## How to Run
 

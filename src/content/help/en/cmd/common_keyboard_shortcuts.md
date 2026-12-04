@@ -22,7 +22,7 @@ Move Line Up|Ctrl+Shift+🠉
 
 | | |
 --|--
-Vertical selection | Alt+E,E 
+Vertical selection | Alt+E,E
 Line Up Extend (Vertical Mode)|Alt+Ctrl+🠉
 Line Down Extend (Vertical Mode)|Alt+Ctrl+🠋
 Deselect Bottom Selection from Multiple Selections|Alt+Ctrl+Shift+🠉

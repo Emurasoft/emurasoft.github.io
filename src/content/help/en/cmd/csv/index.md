@@ -82,7 +82,6 @@
 | **[Previous Cell](prev_cell)** | Jumps to the previous cell in CSV, TSV, or DSV mode. |
 | **[CSV (Pop-up Menu)](sv_popup)** | Shows a pop-up menu to select a CSV mode. |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

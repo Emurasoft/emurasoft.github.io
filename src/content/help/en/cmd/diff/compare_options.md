@@ -14,7 +14,7 @@ Documents in Fast View mode can also be compared, after all the lines of the doc
 
 - Default Menu: **Compare** \> **Compare with Options**
 - [All Commands](../tools/all_commands): **Compare** \> **Compare with Options**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

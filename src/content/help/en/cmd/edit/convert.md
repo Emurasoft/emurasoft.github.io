@@ -7,7 +7,7 @@ Converts the selection between half-width and full-width characters.
 ## Description
 
 This command converts half-width characters to full-width characters, or
-converts full-width characters to half-width characters.  The
+converts full-width characters to half-width characters.  The
 [**Half-Width/Full-Width Conversion** dialog box](../../dlg/convert/index)
 will be displayed upon executing this command, where you can set types of
 characters and the selection.

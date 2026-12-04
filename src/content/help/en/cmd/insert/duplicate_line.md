@@ -6,7 +6,7 @@ Duplicates the current logical line.
 
 ## Description
 
-Inserts a copy of the current logical line below the current cursor position.
+Inserts a copy of the current logical line below the current cursor position.
 
 ## How to Run
 

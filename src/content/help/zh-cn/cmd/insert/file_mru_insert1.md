@@ -23,7 +23,6 @@
 从 EEID_FILE_MRU_INSERT1 到 EEID_FILE_MRU_INSERT1 + 63 (从 4864 到 4864 + 63)
 ```
 
-
 ## 宏
 
 ### \[JavaScript\]
@@ -35,5 +34,5 @@ editor.ExecuteCommandByID(4864 + i); // i 是一个从 0 到 63 的整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 4864 + i   ' i 是一个从 0 到 63 的整数
+editor.ExecuteCommandByID 4864 + i   ' i 是一个从 0 到 63 的整数
 ```

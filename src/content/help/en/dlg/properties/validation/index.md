@@ -21,4 +21,3 @@ Specifies the document type to check syntax. Notes that syntax check will be ena
 ## Reset button
 
 Resets to default settings. The [**Reset** dialog box](../reset/index) will be displayed and will allow you to copy from another configuration.
-

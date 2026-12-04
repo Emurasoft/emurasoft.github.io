@@ -6,7 +6,7 @@ Moves the cursor down one line.
 
 ## Description
 
-Moves the cursor down one line.  Equivalent to pushing the DOWN ARROW
+Moves the cursor down one line.  Equivalent to pushing the DOWN ARROW
 key once.
 
 ## How to Run

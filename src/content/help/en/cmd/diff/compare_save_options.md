@@ -12,7 +12,7 @@ Saves the set of options specified for the current comparison or synchronization
 
 - Default Menu: **Compare** \> **Save Options**
 - [All Commands](../tools/all_commands): **Compare** \> **Save Options**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

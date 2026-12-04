@@ -11,7 +11,7 @@ nStatus = editor.QueryStatusByID( nID );
 ### \[VBScript\]
 
 ```vbscript
-nStatus = editor.QueryStatusByID( nID )
+nStatus = editor.QueryStatusByID( nID )
 ```
 
 ## 매개 변수

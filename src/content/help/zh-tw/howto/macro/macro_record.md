@@ -1,6 +1,6 @@
 # 錄制或運行巨集
 
-1. 在工具列上點擊 ![Start/Stop Macro Record](../../images/macrorecord.webp) 。
+1. 在工具列上點擊 ![Start/Stop Macro Record](../../images/macrorecord.webp) 。
 2. 進行您想要錄制的操作。
 3. 完成錄制通過在工具列上再次點擊
 ![Start/Stop Macro Record](../../images/macrorecord.webp) 。

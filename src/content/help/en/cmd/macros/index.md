@@ -19,7 +19,6 @@
 | **[Find Macro Keyword](macro_help_word)** | Searches help topics for the selected macro keyword. |
 | **[Macros List](macro1)** | Runs a specified macro in My Macros list (multiple items). |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

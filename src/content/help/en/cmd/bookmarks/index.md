@@ -24,7 +24,6 @@
 | **[Extract Bookmarked Lines in This Group to New File](../bookmarks/bookmark_group_extract)** | Extracts all bookmarked lines in this group and copies them to a new document. |
 | **[Bookmarks](../bookmarks/bookmark_bar)** | Displays the list of bookmarks in the Bookmarks custom bar. |
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

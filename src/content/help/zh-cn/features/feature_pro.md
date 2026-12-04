@@ -91,7 +91,7 @@
 - 添加了一个快捷键来显示 **托盘图标** 菜单。在默认情况下，它是 ALT + CTRL + N。你也可以在 [**自定义托盘图标** 对话框](../dlg/tray/index) 中的 **模拟鼠标左键的快捷键** 文本框中自定义快捷方式。
 - 添加了一个快捷键来启动一个焦点在编辑框中的 EmEditor 窗口。原先的编辑框会充满 EmEditor 内容当 EmEditor 窗口关闭时。这个快捷键的默认设定是 ALT + CTRL + X。你也可以在 [**自定义托盘图标** 对话框](../dlg/tray/index) 中的 **使用 EmEditor 抓取文本的快捷键** 文本框中自定义快捷方式。
 - 当保存一个文件时，提示消息 "该文档含有 Unicode 格式的字符 ... 是否继续？" 会出现，按 **「取消」** 按钮跳至不能被转换为要保存的编码的字符，并且高亮 Unicode 字符。
-- 添加了新的开关 /bk, /eh, /fu, /fn, /ko, /mf, /rc, /rd, /ri,  还有 /rw 到 [命令行选项](../howto/file/file_commandline) 中。
+- 添加了新的开关 /bk, /eh, /fu, /fn, /ko, /mf, /rc, /rd, /ri,  还有 /rw 到 [命令行选项](../howto/file/file_commandline) 中。
 - 替换表达式包括小写/大小以及半角/全角转换。
 - EmEditor Professional 为 Pentium 4 CPU 提供最优化的版本(你仍然可以在别的处理器上运行EmEditor Professional )。
 - 敬请期待更多功能被添加到 EmEditor Professional 中。

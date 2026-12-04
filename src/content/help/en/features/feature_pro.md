@@ -118,7 +118,7 @@ Continue?" appears, pressing the **Cancel** button jumps to characters
 that
 cannot be converted to the encoding for saving, and also highlights the
 Unicode characters.
-- Added new switches /bk, /eh, /fu, /fn, /ko, /mf, /rc, /rd, /ri,  and /rw to the
+- Added new switches /bk, /eh, /fu, /fn, /ko, /mf, /rc, /rd, /ri,  and /rw to the
 [Command Line Options](../howto/file/file_commandline).
 - Replacement expressions including lowercase/uppercase
 and half-width/full-width conversions.

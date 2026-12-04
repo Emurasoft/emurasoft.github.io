@@ -36,7 +36,7 @@ Specifies the password to use to connect. You can click on o-o to show or hide t
 
 ### Proxy URL text box
 
-This field displays the URL that encodes all settings specified above. You can click on o-o to show or hide the URL. EmEditor will use this URL to connect to the proxy. 
+This field displays the URL that encodes all settings specified above. You can click on o-o to show or hide the URL. EmEditor will use this URL to connect to the proxy.
 
 ## Check connection button
 

@@ -11,7 +11,7 @@ Restores original window/tab positions when comparison or synchronization is can
 
 - Default Menu: **Compare** \> **Restore Window Positions When Finished**
 - [All Commands](../tools/all_commands): **Compare** \> **Restore Window Positions When Finished**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

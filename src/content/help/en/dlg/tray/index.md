@@ -31,4 +31,3 @@ Specifies the shortcut key to launch an EmEditor window with the contents of the
 ## Reset button
 
 Resets to default settings.
-

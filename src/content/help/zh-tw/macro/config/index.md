@@ -37,7 +37,6 @@
 
 支持 EmEditor 7.00 或之後的版本。
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

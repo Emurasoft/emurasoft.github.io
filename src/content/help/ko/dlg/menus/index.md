@@ -51,7 +51,6 @@
 
 [**메뉴 속성** 대화 상자](properties/index) (**속성** 버튼 선택)
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

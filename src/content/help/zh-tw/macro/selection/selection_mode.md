@@ -50,7 +50,7 @@ case eeModeBox:
 alert( "Vertical selection mode.");
 break;
 }
-if( nMode & eeModeKeyboard )  alert( "And also the keyboard
+if( nMode & eeModeKeyboard )  alert( "And also the keyboard
 selection mode." );
 ```
 

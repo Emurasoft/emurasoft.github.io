@@ -1,6 +1,6 @@
 # Half-Width/Full-Width Conversion dialog box
 
-This dialog box appears when the [**Half-Width/Full-Width Conversion** command](../../cmd/edit/convert) is selected. You can specify types of characters to convert and how to convert them.
+This dialog box appears when the [**Half-Width/Full-Width Conversion** command](../../cmd/edit/convert) is selected. You can specify types of characters to convert and how to convert them.
 
 ## Katakana checkbox
 
@@ -53,4 +53,3 @@ Allows you to set or clear options.
 ## Set Options as Default button
 
 Saves these options as default to be used in the **[Half-Width](../../cmd/convert/zen_to_han)** and **[Full-Width](../../cmd/convert/han_to_zen)** commands.
-

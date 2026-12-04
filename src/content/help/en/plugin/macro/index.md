@@ -163,7 +163,6 @@
 | [Editor\_ViewToDev](editor_viewtodev) | Converts the display coordinates of a specified position to the device (client) coordinates. |
 | [Editor\_ViewToLogical](editor_viewtological) | Converts the display coordinates of a specified position to the logical coordinates. |
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

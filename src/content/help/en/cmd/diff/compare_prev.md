@@ -12,7 +12,7 @@ Jumps to the previous difference when in comparison mode.
 
 - Default Menu: **Compare** \> **Previous Change**
 - [All Commands](../tools/all_commands): **Compare** \> **Previous Change**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+F7
 

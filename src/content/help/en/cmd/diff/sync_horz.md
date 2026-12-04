@@ -12,7 +12,7 @@ Synchronizes horizontal scrolling between two documents being compared.
 
 - Default Menu: **Compare** \> **Synchronize Horizontal Scrolling**
 - [All Commands](../tools/all_commands): **Compare** \> **Synchronize Horizontal Scrolling**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

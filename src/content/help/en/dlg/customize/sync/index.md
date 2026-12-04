@@ -43,4 +43,3 @@ Receives all settings from the shared folder. The settings on this computer are 
 ## Reset button
 
 Resets to default settings.
-

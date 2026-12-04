@@ -21,8 +21,8 @@ document.HideQuotes = b
 ### \[JavaScript\]
 
 ```javascript
-if( document.HideQuotes )  alert( "Unquoted/Unescaped View." );
-else  alert( "Not Unquoted/Unescaped View." );
+if( document.HideQuotes )  alert( "Unquoted/Unescaped View." );
+else  alert( "Not Unquoted/Unescaped View." );
 ```
 
 ### \[VBScript\]

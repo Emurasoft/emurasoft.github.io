@@ -54,4 +54,3 @@ Displays the list of defined sort conditions.
 | Sort IPv6 Addresses Descending | Sorts IPv6 addresses in strings, in descending order. |
 | Sort Randomly | Sorts strings randomly. |
 | Sort Reverse | Sorts strings in reverse order. |
-

@@ -54,13 +54,13 @@ or specify any code page used in the Windows Operating System. If 0 is specified
 
 _strFilesToIgnore_
 
-If _nFlags_  includes eeFindReplaceIgnoreFiles, specifies the file or
+If _nFlags_  includes eeFindReplaceIgnoreFiles, specifies the file or
 folder names to ignore. It can include wild cards such as \* and ?. To specify
 multiple files, use semicolons (;) to separate them.
 
 _strBackupPath_
 
-Specifies the backup folder if _nFlags_  specifies eeReplaceBackup.
+Specifies the backup folder if _nFlags_  specifies eeReplaceBackup.
 
 _nExFlags_
 
@@ -84,8 +84,8 @@ The return value is the total number of replaced strings in all the searched fil
 
 ## Remarks
 
-This action cannot be undone unless _nFlags_  specifies eeReplaceKeepOpen.
-It is recommended to specify eeReplaceBackup as _nFlags_  and saves backups.
+This action cannot be undone unless _nFlags_  specifies eeReplaceKeepOpen.
+It is recommended to specify eeReplaceBackup as _nFlags_  and saves backups.
 If the same file name exists in the backup folder, the new backup will overwrite
 the old file.
 

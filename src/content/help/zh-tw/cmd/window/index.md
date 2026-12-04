@@ -73,7 +73,6 @@
 | **[移動到上一個](window_move_prev)** | 移動目前的文件到上一索引標籤位置。 |
 | **[文檔清單](window_menu)** | 切換到指定的文檔 (多個項目) 。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

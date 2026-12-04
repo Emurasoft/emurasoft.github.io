@@ -20,7 +20,6 @@
 | **[註冊資訊](registration_info)** | 顯示註冊資訊。 |
 | **[關於EmEditor](app_about)** | 顯示版本資訊。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

@@ -6,7 +6,7 @@ Sets the current word or selection as the find string.
 
 ## Description
 
-Sets the word at the cursor position to the query string for the [**Find Next** command](edit_repeat).  After running this command, if you
+Sets the word at the cursor position to the query string for the [**Find Next** command](edit_repeat).  After running this command, if you
 select the [**Find Next** command](edit_repeat), it will
 immediately find the next instances of the word specified with this command. If the
 Word at Cursor is not checked in the menu displayed upon clicking the **\> button**, the [**Find** dialog box](../../dlg/find/index)

@@ -51,7 +51,6 @@
 
 [**이벤트 선택** 대화 상자](select_events/index) (**이벤트** 버튼 선택)
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

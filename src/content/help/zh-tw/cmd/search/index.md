@@ -75,7 +75,6 @@
 | **[僅限於選擇的範圍內 (搜尋工具列)](findbar_sel_only)** | 切換搜尋工具列上[僅限於選擇的範圍內]按鈕的狀態。 |
 | **[搜尋符號](../search/ql_symbols)** | 打開快速啟動視窗并選擇符號。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

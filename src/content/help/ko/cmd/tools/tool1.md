@@ -31,12 +31,12 @@ From EEID_TOOL1 through EEID_TOOL1 + 255 (from 8192 through 8192 + 255)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(8192+i);  // i is an integer from 0 through
+editor.ExecuteCommandByID(8192+i);  // i is an integer from 0 through
 255
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 8192+i  ' i is an integer from 0 through 255
+editor.ExecuteCommandByID 8192+i  ' i is an integer from 0 through 255
 ```

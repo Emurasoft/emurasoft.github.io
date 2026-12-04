@@ -12,7 +12,7 @@ Ignores trailing spaces at each line when comparing documents.
 
 - Default Menu: **Compare** \> **Ignore Trailing Spaces**
 - [All Commands](../tools/all_commands): **Compare** \> **Ignore Trailing Spaces**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

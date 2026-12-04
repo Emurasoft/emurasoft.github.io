@@ -21,8 +21,8 @@ document.CellMode = b
 ### \[JavaScript\]
 
 ```javascript
-if( document.CellMode )  alert( "儲存格選擇模式." );
-else  alert( "不是儲存格選擇模式." );
+if( document.CellMode )  alert( "儲存格選擇模式." );
+else  alert( "不是儲存格選擇模式." );
 ```
 
 ### \[VBScript\]

@@ -7,7 +7,7 @@ Selects the word to the right of the cursor.
 ## Description
 
 Selects the word right of the current cursor position. This command selects
-all text characters between two white space characters.  White space is
+all text characters between two white space characters.  White space is
 only selected if the cursor is placed before the white space.
 
 ## How to Run

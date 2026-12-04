@@ -49,4 +49,3 @@ List of icons you can use and the current icon selected.
 ## Reset button
 
 Resets the settings to default.
-

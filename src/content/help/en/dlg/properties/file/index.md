@@ -53,7 +53,7 @@ Finds "charset=..." from HTML files, "encoding=..." from XML files, or "#coding=
 
 ## Detect all checkbox
 
-Statistically detects code page from all available code pages. The detection can make mistakes especially when the file is very small. This option does not include HTML/XML charset detection.
+Statistically detects code page from all available code pages. The detection can make mistakes especially when the file is very small. This option does not include HTML/XML charset detection.
 
 ## Detect Unicode signature (BOM) checkbox
 
@@ -86,7 +86,7 @@ Selects what to do if the file you are editing is changed by another program.
 | Ignore | Does not reload the file even if the file is modified by another program. This option does not change the read-only status of EmEditor even if the read-only attribute of the file is changed. |
 | Prompt | Displays a message box to ask whether it is OK to reload the file. This option allows changes to the read-only status of EmEditor when the read-only attribute of the file is changed. |
 | Auto-Reload | Always reloads the file unless it has been modified. This option allows changes to the read-only status of EmEditor when the read-only attribute of the file is changed. |
-| Keep Locked | Exclusively opens the file with EmEditor and prohibits another program to write the file while the file is open. This option  allows changes to the read-only status of EmEditor when the read-only attribute of the file is changed. |
+| Keep Locked | Exclusively opens the file with EmEditor and prohibits another program to write the file while the file is open. This option  allows changes to the read-only status of EmEditor when the read-only attribute of the file is changed. |
 
 ## Default extension text box
 
@@ -112,9 +112,7 @@ You can also move to the following dialog box from this page.
 
  [**New File Details** dialog box](new_details/index) (Select **New Files** button)
 
-
 [**Save Details** dialog box](save_details/index) (Select **Savings** button)
-
 
 ```{toctree}
 :maxdepth: 1

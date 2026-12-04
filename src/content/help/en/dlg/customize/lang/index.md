@@ -34,4 +34,3 @@ Specifies EmEditor's icon. Note: The Store version of EmEditor cannot change the
 ## Reset button
 
 Resets to default settings.
-

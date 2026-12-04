@@ -7,7 +7,7 @@ Toggles logical line selection mode.
 ## Description
 
 Toggles logical line selection mode. This command allows you to highlight multiple
-lines with the keyboard.  Moving the cursor with the arrow keys will
+lines with the keyboard.  Moving the cursor with the arrow keys will
 expand or contract the selection. Selecting the
 [**Copy** command](edit_copy) or the
 [**Cut** command](edit_cut) will end the selection

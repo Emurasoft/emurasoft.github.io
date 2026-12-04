@@ -112,25 +112,25 @@ When the SHIFT is held down while A is pressed, followed by a lone B (with no SH
 ### \[JavaScript\]
 
 ```javascript
-shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  // Click Left Mouse Button at screen coordinate (10,20).
-shell.SendKeys( "{MOVETO, 30 , 40}" );      // Move Mouse to screen coordinate (30,40).
-shell.SendKeys( "abc~" );                   // Type "abc" and then press Enter.
-shell.SendKeys( "%fo" );                    // While ALT is held down, press F, and then press O without ALT.
-shell.SendKeys( "{~}~" );                   // Type "~" and then press Enter.
-shell.SendKeys( "{VK25}" );                 // Press the KANJI key (VK\KANJI = 25).
-shell.SendKeys( "{VK65 DOWN}" );            // Press the A key, and hold it down (A key = 65).
+shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  // Click Left Mouse Button at screen coordinate (10,20).
+shell.SendKeys( "{MOVETO, 30 , 40}" );      // Move Mouse to screen coordinate (30,40).
+shell.SendKeys( "abc~" );                   // Type "abc" and then press Enter.
+shell.SendKeys( "%fo" );                    // While ALT is held down, press F, and then press O without ALT.
+shell.SendKeys( "{~}~" );                   // Type "~" and then press Enter.
+shell.SendKeys( "{VK25}" );                 // Press the KANJI key (VK\KANJI = 25).
+shell.SendKeys( "{VK65 DOWN}" );            // Press the A key, and hold it down (A key = 65).
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.SendKeys "{CLICK LEFT, 10 , 20}"      // Click Left Mouse Button at screen coordinate (10,20).
-shell.SendKeys "{MOVETO, 30 , 40}"          // Move Mouse to screen coordinate (30,40).
-shell.SendKeys "abc~"                       // Type "abc" and then press Enter.
-shell.SendKeys "%fo"                        // While ALT is held down, press F, and then press O without ALT.
-shell.SendKeys "{~}~"                       // Type "~" and then press Enter.
-shell.SendKeys "{VK25}"                     // Press the KANJI key (VK\KANJI = 25).
-shell.SendKeys "{VK65 DOWN}"                // Press the A key, and hold it down (A key = 65).
+shell.SendKeys "{CLICK LEFT, 10 , 20}"      // Click Left Mouse Button at screen coordinate (10,20).
+shell.SendKeys "{MOVETO, 30 , 40}"          // Move Mouse to screen coordinate (30,40).
+shell.SendKeys "abc~"                       // Type "abc" and then press Enter.
+shell.SendKeys "%fo"                        // While ALT is held down, press F, and then press O without ALT.
+shell.SendKeys "{~}~"                       // Type "~" and then press Enter.
+shell.SendKeys "{VK25}"                     // Press the KANJI key (VK\KANJI = 25).
+shell.SendKeys "{VK65 DOWN}"                // Press the A key, and hold it down (A key = 65).
 ```
 
 ## Version

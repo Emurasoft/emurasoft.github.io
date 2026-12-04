@@ -1,6 +1,6 @@
 # 启用换行缩进
 
-1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
+1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
 （如果你只想更改当前配置）或
 ![Properties for All Configuration](../../images/allproperties.webp)
 （如果你想要更改所有配置）并到 **常规** 页面上。

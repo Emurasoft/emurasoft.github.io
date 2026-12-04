@@ -22,8 +22,8 @@
 | **[删除空行](../convert/remove_empty_lines)** | 删除选区内或整个文档中的空行。 |
 | **[删除空列](../convert/remove_empty_columns)** | 删除 CSV 文档中的空列。 |
 | **[重新转换](../convert/reconvert)** | 使用可以进行重新转换的输入法进行重新转换。 |
-| **[格式化文档](format_document.md)** | 用语言服务器协议格式化整个文档。 |
-| **[格式化选区](format_selection.md)** | 用语言服务器协议格式化选取区域。 |
+| **[格式化文档](format_document)** | 用语言服务器协议格式化整个文档。 |
+| **[格式化选区](format_selection)** | 用语言服务器协议格式化选取区域。 |
 | **[将 HTML/XML 字符引用转换为 Unicode](../convert/decode_html_char_ref)** | 解码选中的 HTML/XML 字符引用文本。 |
 | **[将 Unicode 转换为 HTML/XML 数字字符引用](../convert/encode_html_char_ref)** | 将已选中的文本用 HTML/XML 数字字符引用编码。 |
 | **[将 Unicode 转换为 HTML 字符实体引用](../convert/encode_html_char_entity_ref)** | 将已选中的文本用 HTML 字符实体引用编码。 |

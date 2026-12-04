@@ -36,7 +36,7 @@ Pointer to the buffer that will receive the text.
 
 _cchBuf_
 
-Specifies the maximum number of characters to copy to the buffer specified by the _pBuf_ parameter. If zero is specified,
+Specifies the maximum number of characters to copy to the buffer specified by the _pBuf_ parameter. If zero is specified,
 the return value is the
 required size, in characters, for the buffer that can receive the text.
 

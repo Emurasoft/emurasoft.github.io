@@ -140,11 +140,11 @@ Enables [number range expressions](../../howto/search/number_range_syntax).
 
 ## **Fuzzy matching** checkbox
 
-Enables [fuzzy matching options](../fuzzy_options/index). If **Fuzzy matching** is already selected, clicking the **...** button on the right will open the [**Fuzzy Matching Options**](../fuzzy_options/index) dialog box. 
+Enables [fuzzy matching options](../fuzzy_options/index). If **Fuzzy matching** is already selected, clicking the **...** button on the right will open the [**Fuzzy Matching Options**](../fuzzy_options/index) dialog box.
 
 ## Backup folder text box
 
-If the **Save backups** checkbox is checked, it will specify the file to copy the original.
+If the **Save backups** checkbox is checked, it will specify the file to copy the original.
 
 ## Encoding drop-down list box
 
@@ -153,7 +153,7 @@ Select the encoding. If you select **Configured Encoding**, the encoding associa
 ## Detect all checkbox
 
 Statistically detects code page from all available code pages. The detection can make
-mistakes especially when the file is very small. This option does not include HTML/XML charset detection.
+mistakes especially when the file is very small. This option does not include HTML/XML charset detection.
 
 ## Detect HTML/XML charset checkbox
 
@@ -270,4 +270,3 @@ The following dialog boxes are also available through this dialog box.
 [**Extract Options** dialog box](../extract_options/index) (Select **Extract Options**)
 
 [**Batch Options** dialog box](../batch_options/index) (Select **Batch Options**)
-

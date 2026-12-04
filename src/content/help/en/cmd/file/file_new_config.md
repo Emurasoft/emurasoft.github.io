@@ -32,12 +32,12 @@ through 7168 + 255)
 ## \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(7168 + i);  // i is an integer from 0
+editor.ExecuteCommandByID(7168 + i);  // i is an integer from 0
 through 255
 ```
 
 ## \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 7168 + i  ' i is an integer from 0 through 255
+editor.ExecuteCommandByID 7168 + i  ' i is an integer from 0 through 255
 ```

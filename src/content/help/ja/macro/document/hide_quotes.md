@@ -21,8 +21,8 @@ document.HideQuotes = b
 ### \[JavaScript\]
 
 ```javascript
-if( document.HideQuotes )  alert( "一時的に引用符を非表示しています" );
-else  alert( "一時的に引用符を非表示していません" );
+if( document.HideQuotes )  alert( "一時的に引用符を非表示しています" );
+else  alert( "一時的に引用符を非表示していません" );
 ```
 
 ### \[VBScript\]

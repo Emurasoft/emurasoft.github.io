@@ -1,6 +1,6 @@
 # Supported File Types
 
-EmEditor can open and edit any text files written with Unicode, Unicode big endian, UTF-8, UTF-7,  Baltic, Central European, Chinese Simplified,
+EmEditor can open and edit any text files written with Unicode, Unicode big endian, UTF-8, UTF-7,  Baltic, Central European, Chinese Simplified,
 Chinese Traditional, Cyrillic, Greek, Japanese (Shift-JIS), Japanese (JIS), Japanese (EUC), Korean, Thai, Turkish,
 Vietnamese, Western European, or any other encodings available on Windows.
 

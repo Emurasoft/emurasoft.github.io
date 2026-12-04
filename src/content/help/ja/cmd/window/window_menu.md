@@ -27,11 +27,11 @@ EEID_WINDOW_MENU から EEID_WINDOW_MENU + 255 まで (5376 から 5376 + 255 )
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(5376 + i);  // i は 0 から 255 までの整数
+editor.ExecuteCommandByID(5376 + i);  // i は 0 から 255 までの整数
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 5376 + i   ' i は 0 から 255 までの整数
+editor.ExecuteCommandByID 5376 + i   ' i は 0 から 255 までの整数
 ```

@@ -52,7 +52,6 @@
 
 [**文件关联配置**对话框](../configuration_associations/index)（选择 **「关联」** 按钮）
 
-
 ```{toctree}
 :maxdepth: 1
 new_config/index

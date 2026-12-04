@@ -11,7 +11,7 @@ Removes all window splits from the current document.
 ## How to Run
 
 - Default Menu: **Window** \> **Remove Split**
-- [All Commands](../tools/all_commands): **Window**  \>
+- [All Commands](../tools/all_commands): **Window**  \>
 **Split** \> **Remove Split**
 - Toolbar: None
 - Status Bar: None

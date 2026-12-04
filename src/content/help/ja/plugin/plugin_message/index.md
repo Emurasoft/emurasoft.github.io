@@ -22,7 +22,6 @@
 
 これらの定数は、ヘッダー (plugin.h) で定義されています。
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

@@ -23,7 +23,6 @@
 | **[Delete/Bookmark Duplicate Lines (Advanced)](../sort/delete_duplicate_advanced)** | Displays a dialog box to specify settings and deletes or bookmarks duplicate lines in the selection or the entire document. |
 | [**Sort/Remove Duplicate Split Strings in Selection**](sort_sel) | Sorts or removes duplicate split strings in the selection. |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

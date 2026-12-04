@@ -27,4 +27,3 @@ EmEditor.exe /ol "C:\Users\Example\emeditorLicenseFile-a7PT7Au3TOelfK1w.txt"
 ## 技术信息
 
 关于离线注册的内部细节可以[在这里](https://www.emeditor.com/general/new-validation-system-explained/)查看。
-

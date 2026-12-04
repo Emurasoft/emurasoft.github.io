@@ -81,7 +81,6 @@
 | **[上一儲存格](../csv/prev_cell)** | CSV、TSV 或DSV 模式下跳躍至上一儲存格。 |
 | **[CSV 模式 (快顯功能表)](../csv/sv_popup)** | 顯示快顯功能表來選擇 CSV 模式。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

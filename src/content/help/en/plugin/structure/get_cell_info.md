@@ -17,7 +17,7 @@ typedef struct _GET_CELL_INFO {
 _cch_
 
 If used with the Editor\_GetCell inline function or EE\_GET\_CELL message, this field specifies the maximum number of characters to copy to the buffer (szString
-parameter of [Editor\_GetCell](../macro/editor_getcell) or lParam of [EE\_GET\_CELL](../message/ee_get_cell) message including the NULL character). If zero is specified,
+parameter of [Editor\_GetCell](../macro/editor_getcell) or lParam of [EE\_GET\_CELL](../message/ee_get_cell) message including the NULL character). If zero is specified,
 the return value by Editor\_GetCell macro or EE\_GET\_CELL message is the
 required size, in characters, for a buffer that can receive the text. However, if the iColumn field is -1, this value is ignored. This field is not used if used with the Editor\_SetCell inline function or EE\_SET\_CELL message.
 

@@ -12,7 +12,7 @@ Jumps to the next changed line when in comparison mode.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Compare** \> **Next Changed Line**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

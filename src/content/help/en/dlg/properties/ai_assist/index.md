@@ -4,7 +4,7 @@ The **AI Assist** page allows you to set properties related to AI assisted writi
 
 ## Enable AI-assisted writing checkbox
 
-If this is checked, EmEditor will enable AI assisted writing. 
+If this is checked, EmEditor will enable AI assisted writing.
 
 ## Show suggestions only with Ctrl+Space checkbox
 

@@ -111,25 +111,25 @@ y: Y 屏幕坐標值
 ### \[JavaScript\]
 
 ```javascript
-shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  // 在屏幕座標 (10,20) 處點擊滑鼠左鍵。
-shell.SendKeys( "{MOVETO, 30 , 40}" );      // 把滑鼠移到屏幕座標 (30,40) 處。
-shell.SendKeys( "abc~" );                   // 輸入 "abc" 並按 Enter。
-shell.SendKeys( "%fo" );                    // 按住 ALT 不放的同時，按下 F，然後放開 ALT，按下 O。
-shell.SendKeys( "{~}~" );                   // 輸入 "~" 然後按 Enter。
-shell.SendKeys( "{VK25}" );                 // 按下 KANJI 鍵 (VK\KANJI = 25)。
-shell.SendKeys( "{VK65 DOWN}" );            // 按下 A 鍵，並按住不放 （A 鍵 = 65）。
+shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  // 在屏幕座標 (10,20) 處點擊滑鼠左鍵。
+shell.SendKeys( "{MOVETO, 30 , 40}" );      // 把滑鼠移到屏幕座標 (30,40) 處。
+shell.SendKeys( "abc~" );                   // 輸入 "abc" 並按 Enter。
+shell.SendKeys( "%fo" );                    // 按住 ALT 不放的同時，按下 F，然後放開 ALT，按下 O。
+shell.SendKeys( "{~}~" );                   // 輸入 "~" 然後按 Enter。
+shell.SendKeys( "{VK25}" );                 // 按下 KANJI 鍵 (VK\KANJI = 25)。
+shell.SendKeys( "{VK65 DOWN}" );            // 按下 A 鍵，並按住不放 （A 鍵 = 65）。
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.SendKeys "{CLICK LEFT, 10 , 20}"      // 在屏幕座標 (10,20) 處點擊滑鼠左鍵。
-shell.SendKeys "{MOVETO, 30 , 40}"          // 把滑鼠移到屏幕座標 (30,40) 處。
-shell.SendKeys "abc~"                       // 輸入 "abc" 並按 Enter。
-shell.SendKeys "%fo"                        // 按住 ALT 不放的同時，按下 F，然後放開 ALT，按下 O。
-shell.SendKeys "{~}~"                       // 輸入 "~" 然後按 Enter。
-shell.SendKeys "{VK25}"                     // 按下 KANJI 鍵 (VK\KANJI = 25)。
-shell.SendKeys "{VK65 DOWN}"                // 按下 A 鍵，並按住不放 （A 鍵 = 65）。
+shell.SendKeys "{CLICK LEFT, 10 , 20}"      // 在屏幕座標 (10,20) 處點擊滑鼠左鍵。
+shell.SendKeys "{MOVETO, 30 , 40}"          // 把滑鼠移到屏幕座標 (30,40) 處。
+shell.SendKeys "abc~"                       // 輸入 "abc" 並按 Enter。
+shell.SendKeys "%fo"                        // 按住 ALT 不放的同時，按下 F，然後放開 ALT，按下 O。
+shell.SendKeys "{~}~"                       // 輸入 "~" 然後按 Enter。
+shell.SendKeys "{VK25}"                     // 按下 KANJI 鍵 (VK\KANJI = 25)。
+shell.SendKeys "{VK65 DOWN}"                // 按下 A 鍵，並按住不放 （A 鍵 = 65）。
 ```
 
 ## 版本

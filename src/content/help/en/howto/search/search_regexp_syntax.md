@@ -23,15 +23,15 @@ The following tables contain the complete list of metacharacters
 | $ | Matches the position at the end of the input string. For example, "e$" matches any "e" that ends a string. |
 | \* | Matches the preceding character or sub-expression zero or more times. For example, zo\* matches "z" and "zoo". \* is equivalent to {0,}. |
 | + | Matches the preceding character or sub-expression one or more times. For example, 'zo+' matches "zo" and "zoo" , but not "z". + is equivalent to {1,}. |
-| ? | Matches the preceding character or sub-expression zero or one time. For example, "do(es)?" matches the "do" in  "do"or "does".? is equivalent to {0,1} |
+| ? | Matches the preceding character or sub-expression zero or one time. For example, "do(es)?" matches the "do" in  "do"or "does".? is equivalent to {0,1} |
 | {n} | n is a nonnegative integer. Matches exactly n times. For example, 'o{2}' does not match the "o" in "Bob" but matches the two o's in "food". |
-| {n,} | n is a nonnegative integer. Matches at least n times. For example, 'o{2,}' does not match "o" in "Bob" and matches all the o's in "foooood". "o{1,}" is equivalent to 'o+'. 'o{0,}' is equivalent to 'o\*'. |
+| {n,} | n is a nonnegative integer. Matches at least n times. For example, 'o{2,}' does not match "o" in "Bob" and matches all the o's in "foooood". "o{1,}" is equivalent to 'o+'. 'o{0,}' is equivalent to 'o\*'. |
 | {n,m} | m and n are nonnegative integers, where n <= m. Matches at least n and at most m times. For example, "o{1,3}" matches the first three o's in "fooooood". 'o{0,1}' is equivalent to 'o?'. Note that you cannot put a space between the comma and the numbers. |
 | ? | When this character immediately follows any of the other quantifiers (\*, +, ?, {n}, {n,}, {n,m}), the matching pattern is non-greedy. A non-greedy pattern matches as little of the searched string as possible, whereas the default greedy pattern matches as much of the searched string as possible. For example, in the string "oooo", 'o+?' matches a single "o", while 'o+' matches all 'o's. |
 | . | Matches any single character. For example, ".e" will match text where any character precedes an "e", like "he", "we", or "me". In EmEditor Professional, it matches a newline character within the range specified in the **Additional Lines to Search for Regular Expressions** text box if the<br> **Regular Expression "." Can Match Newline Characters** check box is checked. |
 | (pattern) | Parentheses serve two purposes: to group a pattern into a sub-expression and to capture what generated the match. For example the expression "(ab)\*" would match all of the string "ababab". Each sub-expression match is captured as a back reference (see below) numbered from left to right. To match parentheses characters ( ), use '\\(' or '\\)'. |
 | (?\<name\>pattern) | Captures the string matched by "pattern" into the group "name". |
-| \\1 - \\9 | Indicates a back reference - a back reference is a reference to a previous sub-expression that has already been matched. The reference is to what the sub-expression matched, not to the expression itself. A back reference consists of the escape character "\\" followed by a digit "1" to "9", "\\1" refers to the first sub-expression, "\\2" to the second etc. For example, "(a)\\1" would capture "a" as the first back reference and match any text "aa". Back references can also be used when using the **Replace** feature under the **Search** menu. Use regular expressions to locate a text pattern, and the matching text can be replaced by a specified back reference. For example, "(h)(e)" will find "he", and putting "\\1" in the **Replace With** box will replace "he" with "h" whereas "\\2\\1" will replace "he" with "eh". |
+| \\1 - \\9 | Indicates a back reference - a back reference is a reference to a previous sub-expression that has already been matched. The reference is to what the sub-expression matched, not to the expression itself. A back reference consists of the escape character "\\" followed by a digit "1" to "9", "\\1" refers to the first sub-expression, "\\2" to the second etc. For example, "(a)\\1" would capture "a" as the first back reference and match any text "aa". Back references can also be used when using the **Replace** feature under the **Search** menu. Use regular expressions to locate a text pattern, and the matching text can be replaced by a specified back reference. For example, "(h)(e)" will find "he", and putting "\\1" in the **Replace With** box will replace "he" with "h" whereas "\\2\\1" will replace "he" with "eh". |
 | \\k\<name\> | Indicates a named back reference. A named back reference is a reference to a previous named capturing group using this form: (?\<name\>expression). If "name" is a number, it indicates a numbered back reference, equivalent to \\1, \\2, \\3, ... |
 | (?:pattern) | A subexpression that matches pattern but does not capture the match, that is, it is a non-capturing match that is not stored for possible later use with back references. This is useful for combining parts of a pattern with the "or" character (\|). For example, 'industr(?:y\|ies) is a more economical expression than 'industry\|industries'. |
 | (?=pattern) | A subexpression that performs a positive lookahead search, which matches the string at any point where a string matching pattern begins. For example, "x(?=abc)" matches an "x"only if it is followed by the expression "abc". This is a non-capturing match, that is, the match is not captured for possible later use with back references. pattern cannot contain a newline character. |
@@ -73,9 +73,9 @@ Syntax:
 
 \\p{property-name}
 
-\\P{property-name}  (negative)
+\\P{property-name}  (negative)
 
-\\p{^property-name}  (negative)  (Onigmo only)
+\\p{^property-name}  (negative)  (Onigmo only)
 
 The following property names can be used. For instance, "\\p{alnum}" is any alphanumeric character, and "\\P{alnum}" is its negative form.
 
@@ -100,8 +100,6 @@ The following property names can be used. For instance, "\\p{alnum}" is any alph
 | Katakana | Any Katakana character. (Onigmo only) |
 | Han | Any Han character. (Onigmo only) |
 | Hangul | Any Hangul character. (Onigmo only) |
-
-
 
 ## Single character escape sequences
 

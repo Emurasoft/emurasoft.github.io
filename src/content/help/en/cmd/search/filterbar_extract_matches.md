@@ -15,7 +15,7 @@ This command can also be used in Fast View mode. If the filter is still running,
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Extract Matched Strings**
-- Toolbar: ![Extract Matched Strings](../../images/extract_all.webp) (Filter toolbar) >  **Extract Matched Strings**
+- Toolbar: ![Extract Matched Strings](../../images/extract_all.webp) (Filter toolbar) >  **Extract Matched Strings**
 - Status Bar: None
 - Default Shortcut Key: None
 

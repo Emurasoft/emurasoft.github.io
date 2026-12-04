@@ -21,4 +21,3 @@
  \- EmEditor プラグイン。
 
  \- EmEditor マクロ。
-

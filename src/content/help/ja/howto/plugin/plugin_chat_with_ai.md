@@ -96,7 +96,7 @@ AIとチャットを利用するには、以下のいずれかのAIプロバイ�
   - AI生成のパラメーターを調整できます。
   - チャット補完や推論モデルに対応しています。
   - 各設定の詳細はプロバイダーのドキュメントを参照してください。
-    - [Anthropic](https://platform.claude.com/docs/en/api/typescript/messages/create) 
+    - [Anthropic](https://platform.claude.com/docs/en/api/typescript/messages/create)
     - [Deepseek](https://api-docs.deepseek.com/api/create-chat-completion)
     - [Google](https://ai.google.dev/api/generate-content)
     - [OpenAI](https://platform.openai.com/docs/api-reference/chat/create)

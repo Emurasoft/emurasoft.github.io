@@ -24,7 +24,7 @@ Specifies a combination of the following values: However, eeModeStream, eeModeLi
 and eeModeBox
 cannot be combined. Only eeModeKeyboard can be combined with eeModeStream, eeModeLine,
 or
-eeModeBox.  When setting the property, eeModeSelected will be ignored.
+eeModeBox.  When setting the property, eeModeSelected will be ignored.
 
 |     |     |
 | --- | --- |
@@ -52,7 +52,7 @@ case eeModeBox:
 alert( "Vertical selection mode.");
 break;
 }
-if( nMode & eeModeKeyboard )  alert( "And also the keyboard
+if( nMode & eeModeKeyboard )  alert( "And also the keyboard
 selection mode." );
 ```
 

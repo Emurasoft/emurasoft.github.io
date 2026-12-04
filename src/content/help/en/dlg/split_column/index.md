@@ -66,4 +66,3 @@ Specifies the maximum number of splits per cell.
 ## Discard extra strings checkbox
 
 Discards extra strings.
-

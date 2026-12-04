@@ -36,13 +36,13 @@ From EEID_RECENT_CLOSED_FILE1 through EEID_RECENT_CLOSED_FILE1 + 63 (from 4800 t
 ## \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (4800 + i);  // i is an integer from 0
+editor.ExecuteCommandByID (4800 + i);  // i is an integer from 0
 through 63
 ```
 
 ## \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 4800 + i  ' i is an integer from 0 through
+editor.ExecuteCommandByID 4800 + i  ' i is an integer from 0 through
 63
 ```

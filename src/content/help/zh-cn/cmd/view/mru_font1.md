@@ -34,6 +34,6 @@ editor.ExecuteCommandByID(4736 + i); // i是从0到63的整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 4736 + i   '
+editor.ExecuteCommandByID 4736 + i   '
 i是从0到63的整数
 ```

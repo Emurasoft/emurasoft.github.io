@@ -18,7 +18,7 @@ _szString_
 
 _bKeepDestReturnType_
 
-指定保持目标换行方式（仅　CR，仅　ＬＦ　或 CR 以及　LF）。当该参数被省略时，EmEditor 会保持在 szString 参数中指定的换行方式。
+指定保持目标换行方式（仅 CR，仅 ＬＦ 或 CR 以及 LF）。当该参数被省略时，EmEditor 会保持在 szString 参数中指定的换行方式。
 
 ## 返回值
 

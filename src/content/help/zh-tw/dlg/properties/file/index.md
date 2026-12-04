@@ -112,7 +112,6 @@
 
 [**儲存詳細信息**對話方塊](save_details/index) (選擇 **「儲存中」** 按鈕)
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

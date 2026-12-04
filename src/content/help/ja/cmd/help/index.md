@@ -21,7 +21,6 @@
 | [登録情報](registration_info) | 登録情報を表示します。 |
 | [バージョン情報](app_about) | バージョン情報を表示します。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

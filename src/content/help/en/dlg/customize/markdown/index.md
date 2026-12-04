@@ -25,4 +25,3 @@ Specifies whether to escape specified characters in Markdown files. If you choos
 ## Reset button
 
 Resets to default settings.
-

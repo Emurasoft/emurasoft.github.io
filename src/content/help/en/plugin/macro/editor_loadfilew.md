@@ -17,7 +17,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 _pLoadFileInfo_
 
-Pointer to a [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) structure. If this parameter is NULL, Editor\_LoadFileW will
+Pointer to a [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) structure. If this parameter is NULL, Editor\_LoadFileW will
 open a file by a method predefined by the properties.
 
 _szFileName_

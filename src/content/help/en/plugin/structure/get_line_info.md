@@ -21,7 +21,7 @@ _cch_
 
 Specifies the maximum number of characters to copy to the buffer (szString
 parameter of [Editor\_GetLine](../macro/editor_getlinea)
-macro or lParam of [EE\_GET\_LINE](../message/ee_get_linea) message including the NULL character). If zero is specified,
+macro or lParam of [EE\_GET\_LINE](../message/ee_get_linea) message including the NULL character). If zero is specified,
 the return value by Editor\_GetLine macro or EE\_GET\_LINE message is the
 required size, in characters, for a buffer that can receive the text.
 

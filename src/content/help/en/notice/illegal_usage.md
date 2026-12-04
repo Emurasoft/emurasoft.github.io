@@ -1,6 +1,6 @@
 # Copyright & Illegal Usage policy
 
-We have made our best effort to create a high quality product.  Emurasoft
+We have made our best effort to create a high quality product.  Emurasoft
 Inc, EmSoft k.k., resellers, and any affiliated groups or individuals are
 not responsible for any losses or damages resulting from the use or installation
 of the software.

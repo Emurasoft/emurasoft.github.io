@@ -2,8 +2,6 @@
 
 ## Official EmEditor Website
 
-
-
 EmEditor Users' Websites
 
  \- AutoAppend, ColorPicker, and CopyOnSelect plug-ins.
@@ -12,4 +10,3 @@ EmEditor Users' Websites
 for webmasters.
 
  \- A community for Help & Manual Users.
-

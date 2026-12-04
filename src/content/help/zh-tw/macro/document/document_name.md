@@ -12,7 +12,7 @@ document.Name = strName;
 ### \[VBScript\]
 
 ```vbscript
-strName = document.Name 
+strName = document.Name
 document.Name = strName
 ```
 

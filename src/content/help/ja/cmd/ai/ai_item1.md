@@ -27,11 +27,11 @@ EEID_AI_ITEM1 から EEID_AI_ITEM1 + 1023 まで (29184 から 29184 + 1023 ま�
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(29184+i);  // i は 0 から 1023 までの整数
+editor.ExecuteCommandByID(29184+i);  // i は 0 から 1023 までの整数
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 29184+i  ' i は 0 から 1023 までの整数
+editor.ExecuteCommandByID 29184+i  ' i は 0 から 1023 までの整数
 ```

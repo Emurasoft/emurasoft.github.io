@@ -14,7 +14,7 @@ CTRL + \` (grave accent), the letter
 
 CTRL + ' (apostrophe), the letter
 
-**A letter with a circumflex**  â ê î ô û Â Ê Î Ô Û Ĉ, ĉ, Ĝ, ĝ, Ĥ, ĥ, Ĵ, ĵ, Ŝ, ŝ, Ŵ, ŵ, Ŷ, ŷ
+**A letter with a circumflex**  â ê î ô û Â Ê Î Ô Û Ĉ, ĉ, Ĝ, ĝ, Ĥ, ĥ, Ĵ, ĵ, Ŝ, ŝ, Ŵ, ŵ, Ŷ, ŷ
 
 CTRL + SHIFT + 6, the letter
 
@@ -22,25 +22,25 @@ CTRL + SHIFT + 6, the letter
 
 CTRL + SHIFT + \` (grave accent), the letter
 
-**A letter with a diaeresis**  ä ë ï ö ü ÿ Ä Ë Ï Ö Ü Ÿ Ẅ, ẅ, Ẍ, ẍ, ẗ, ¨
+**A letter with a diaeresis**  ä ë ï ö ü ÿ Ä Ë Ï Ö Ü Ÿ Ẅ, ẅ, Ẍ, ẍ, ẗ, ¨
 
 CTRL + SHIFT + ; (semi colon), the letter
 
 (On many keyboards, Shift + ; represents : (colon))
 
-**A letter with a diaeresis and a grave**  Ǜ, ǜ
+**A letter with a diaeresis and a grave**  Ǜ, ǜ
 
 CTRL + SHIFT + : (colon), CTRL + ' (apostrophe), the letter
 
-**A letter with a diaeresis and an acute**  Ǘ, ǘ, Ḯ, ḯ
+**A letter with a diaeresis and an acute**  Ǘ, ǘ, Ḯ, ḯ
 
 CTRL + SHIFT + : (colon), CTRL + ' (apostrophe), the letter
 
-**A letter with a diaeresis and a caron**  Ǚ, ǚ
+**A letter with a diaeresis and a caron**  Ǚ, ǚ
 
 CTRL + SHIFT + : (colon), ALT + SHIFT + ^ (caret), the letter
 
-**A letter with a diaeresis and a macron**  Ǖ, ǖ, Ǟ, ǟ, Ȫ, ȫ
+**A letter with a diaeresis and a macron**  Ǖ, ǖ, Ǟ, ǟ, Ȫ, ȫ
 
 CTRL + SHIFT + : (colon), ALT + - (hyphen), the letter
 
@@ -86,19 +86,19 @@ ALT + -, the letter
 
 CTRL + /, c
 
-**An inverted question mark**  ¿
+**An inverted question mark**  ¿
 
 ALT + CTRL + SHIFT + /
 
 (On many keyboards, Shift + / represents ?)
 
-**An inverted exclamation mark**  ¡
+**An inverted exclamation mark**  ¡
 
 ALT + CTRL + SHIFT + 1
 
 (On many keyboards, Shift + 1 represents !)
 
-**A degree sign**  °
+**A degree sign**  °
 
 CTRL + SHIFT + 2, space
 
@@ -108,7 +108,7 @@ CTRL + SHIFT + 2, space
 
 ALT + CTRL + C
 
-**A registered sign**  ®
+**A registered sign**  ®
 
 ALT + CTRL + R
 

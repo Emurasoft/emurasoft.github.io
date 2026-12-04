@@ -64,7 +64,7 @@ or specify any code page used in the Windows Operating System. If 0 is specified
 
 _strFilesToIgnore_
 
-If _nFlags_  includes eeFindReplaceIgnoreFiles, specify the file or
+If _nFlags_  includes eeFindReplaceIgnoreFiles, specify the file or
 folder names to ignore. It can include wild cards such as \* and ?. To specify
 multiple files, use semicolons (;) to separate them.
 

@@ -1,6 +1,6 @@
 # 創建備份
 
-1. 在工具列上點擊 ![Properties for Current Configuration](../../images/properties.webp)
+1. 在工具列上點擊 ![Properties for Current Configuration](../../images/properties.webp)
 (如果您只想變更目前的組態) 或者
 ![Properties for All Configuration](../../images/allproperties.webp)
 (如果您想要改變所有組態) 來

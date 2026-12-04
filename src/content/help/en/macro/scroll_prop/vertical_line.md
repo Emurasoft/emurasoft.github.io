@@ -7,14 +7,14 @@ Corresponds to the **Vertical Line** check box in the
 
 ```javascript
 b = object.VerticalLine ;
-object.VerticalLine  = b;
+object.VerticalLine  = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 b = object.VerticalLine
-object.VerticalLine  = b
+object.VerticalLine  = b
 ```
 
 ## Version

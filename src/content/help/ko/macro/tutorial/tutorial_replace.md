@@ -12,7 +12,7 @@ document.selection.CharLeft( false, 12 );
 document.selection.DeleteLeft( 15 );
 document.selection.CharRight( true, 9 );
 document.selection.ChangeCase( eeCaseUpperCase );
-if( document.selection.Find( "Em", eeFindPrevious ) )  alert( "Found!"
+if( document.selection.Find( "Em", eeFindPrevious ) )  alert( "Found!"
 );
 n = document.selection.Replace( "editor", "######", eeReplaceAll );
 alert( n + " strings found!" );

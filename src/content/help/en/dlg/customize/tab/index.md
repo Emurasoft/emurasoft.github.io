@@ -102,4 +102,3 @@ Specifies the color to highlight the active tab when the **Highlight active tab*
 ## Reset button
 
 Resets to default settings.
-

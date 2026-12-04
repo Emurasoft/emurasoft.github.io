@@ -12,7 +12,7 @@ Toggles the Fuzzy Matching button on the Find toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Fuzzy Matching**
-- Toolbar:  (Find toolbar)
+- Toolbar:  (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -5,7 +5,7 @@ CSV 文書に対してオートフィル、またはフラッシュ フィルを
 ```cpp
 EE_AUTOFILL
 wParam = 0;
-lParam = (LPARAM) (AUTOFILL_INFO*) pInfo;
+lParam = (LPARAM) (AUTOFILL_INFO*) pInfo;
 ```
 
 ## パラメーター

@@ -187,7 +187,6 @@
 | **[Syntax Check](csv_validate)** | Checks the syntax of the current document and shows the results. |
 | **[Force Clipboard Format to Text](force_clipboard_text)** | Forces the clipboard format to text only (available only in the tray icon). |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

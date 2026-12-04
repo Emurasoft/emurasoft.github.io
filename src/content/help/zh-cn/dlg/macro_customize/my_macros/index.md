@@ -50,7 +50,6 @@
 
 [**选择事件**对话框](select_events/index)（选择 **「事件」** 按钮）
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

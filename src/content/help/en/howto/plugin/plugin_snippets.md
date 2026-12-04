@@ -162,7 +162,7 @@ You can transform the value of one placeholder into another by using a regular e
 | `n` | the index of the placeholder |
 | `regexp` | regular expression to search for |
 | `replace_format` | replace format |
-| `option` | **i** : ignore cases |
+| `option` | **i** : ignore cases |
 | | **g** : global option |
 
 The following example copies characters entered in the first line to the second line, except the first character is capitalized.

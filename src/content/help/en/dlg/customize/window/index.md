@@ -53,7 +53,7 @@ If this is checked, the **Always on Top** status is saved when the [**Always on 
 
 ## Link new horizontal/vertical groups checkbox
 
-If this is checked, a new group window will bond to the other window when you select the **New Horizontal Group** or **New Vertical Group** command. Bonded windows will keep the same z-level when they are minimized or restored. For instance, if you minimize one window, the other bonded window will also minimize. If you bring one window foreground, the other bonded window will also be brought foreground. This option will also affect the default behavior of comparison result windows.
+If this is checked, a new group window will bond to the other window when you select the **New Horizontal Group** or **New Vertical Group** command. Bonded windows will keep the same z-level when they are minimized or restored. For instance, if you minimize one window, the other bonded window will also minimize. If you bring one window foreground, the other bonded window will also be brought foreground. This option will also affect the default behavior of comparison result windows.
 
 ## Show the modification mark on the left side of the file name checkbox
 
@@ -78,4 +78,3 @@ By clicking this button, and checking the **Restore window position** checkbox o
 ## Reset button
 
 Resets to default settings.
-

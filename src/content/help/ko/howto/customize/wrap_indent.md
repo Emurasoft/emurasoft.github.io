@@ -1,6 +1,6 @@
 # 줄 바꿔서 들여쓰기 활성화하기
 
-1. **일반** 탭을 디스플레이 하기 위해서 Click ![Properties for Current Configuration](../../images/properties.webp)
+1. **일반** 탭을 디스플레이 하기 위해서 Click ![Properties for Current Configuration](../../images/properties.webp)
 (현재 구성만을 바꾸려면) 또는
 ![Properties for All Configuration](../../images/allproperties.webp)
 (모든 구성을 바꾸려면)를 클릭해 주십시오.

@@ -113,4 +113,3 @@ Resets to default settings.
 The following dialog box is also available through this dialog box.
 
 [**Associate with EmEditor** dialog box](../../file_associate/index) (Select **Associate with EmEditor** button)
-

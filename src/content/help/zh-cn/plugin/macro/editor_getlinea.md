@@ -22,4 +22,4 @@ _szString_
 
 ## 返回值
 
-如果 _pGetLineInfo->cch_  为零，必须要有以字节为单位的返回值来表示接收文本的缓冲区。如果 _pGetLineInfo->cch_ 非零，不使用返回值。
+如果 _pGetLineInfo->cch_  为零，必须要有以字节为单位的返回值来表示接收文本的缓冲区。如果 _pGetLineInfo->cch_ 非零，不使用返回值。

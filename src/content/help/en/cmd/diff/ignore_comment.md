@@ -12,7 +12,7 @@ Ignores comments when comparing documents.
 
 - Default Menu: **Compare** \> **Ignore Comments**
 - [All Commands](../tools/all_commands): **Compare** \> **Ignore Comments**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

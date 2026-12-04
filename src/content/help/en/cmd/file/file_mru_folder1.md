@@ -37,13 +37,13 @@ through 4992 + 63)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(4992 + i);  // i is an integer from 0
+editor.ExecuteCommandByID(4992 + i);  // i is an integer from 0
 through 63
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 4992 + i   ' i is an integer from 0
+editor.ExecuteCommandByID 4992 + i   ' i is an integer from 0
 through 63
 ```

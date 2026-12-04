@@ -56,7 +56,6 @@
 
 [**구성 연결** 대화 상자](../configuration_associations/index) (**연결** 버튼 선택)
 
-
 ```{toctree}
 :maxdepth: 1
 :hidden:

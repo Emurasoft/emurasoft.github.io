@@ -49,7 +49,7 @@ case eeModeBox:
 alert( "箱型選択です。");
 break;
 }
-if( nMode & eeModeKeyboard )  alert( "しかも、キーボード選択の状態です。" );
+if( nMode & eeModeKeyboard )  alert( "しかも、キーボード選択の状態です。" );
 ```
 
 ### \[VBScript\]

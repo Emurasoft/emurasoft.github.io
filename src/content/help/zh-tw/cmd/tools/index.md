@@ -91,7 +91,6 @@
 | **[合併檔案](combine_files)** | 將開啟的文件合併至一個檔案。 |
 | **[重設所有設定](reset_all_settings)** | 重設所有 EmEditor 設定並重啟 EmEditor。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

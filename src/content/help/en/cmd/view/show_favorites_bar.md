@@ -6,7 +6,7 @@ Shows or hides the favorites toolbar.
 
 ## Description
 
-Shows or hides the favorites toolbar. 
+Shows or hides the favorites toolbar.
 
 ## How to Run
 

@@ -12,7 +12,7 @@ Starts Synchronize Scrolling Wizard to synchronize scrolling between the two mos
 
 - Default Menu: **Compare** \> **Synchronize Scrolling with Options**
 - [All Commands](../tools/all_commands): **Compare** \> **Synchronize Scrolling with Options**
-- Toolbar: None
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

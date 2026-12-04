@@ -40,8 +40,8 @@ If the current document is a non-CSV document, and if you want to convert the cu
 The following example converts a fixed-width columns to a comma-separated CSV format. The original fixed-width format is:
 
 ```
-Madrid Spain   100
-Paris  France  101
+Madrid Spain   100
+Paris  France  101
 ```
 
 The destination CSV document will be:

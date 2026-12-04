@@ -1,6 +1,6 @@
 # EE\_GET\_REDRAW
 
-检索在 EmEditor 中允许或禁止重绘变更的标志。你能明确地发送该消息或用 [Editor\_GetRedraw inline function](../macro/editor_getredraw).
+检索在 EmEditor 中允许或禁止重绘变更的标志。你能明确地发送该消息或用 [Editor\_GetRedraw inline function](../macro/editor_getredraw).
 
 ```cpp
 EE_GET_REDRAW

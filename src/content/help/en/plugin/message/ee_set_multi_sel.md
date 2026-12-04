@@ -2,7 +2,7 @@
 
 Sets the information of a specified selection when multiple selections
 are available. You can send this message
-explicitly or use the [Editor\_SetMultiSel](../macro/editor_setmultisel) inline function.
+explicitly or use the [Editor\_SetMultiSel](../macro/editor_setmultisel) inline function.
 
 ```cpp
 EE_SET_MULTI_SEL

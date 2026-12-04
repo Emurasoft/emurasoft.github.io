@@ -55,7 +55,7 @@
 | [EE\_GET\_REF](ee_get_ref) | Retrieves the reference number of a specified plug-in. |
 | [EE\_GET\_SCROLL\_POS](ee_get_scroll_pos) | Retrieves the current positions of the scroll bars. |
 | [EE\_GET\_SEL\_END](ee_get_sel_end) | Retrieves the ending character position of the selection. |
-| [EE\_GET\_SEL\_LENGTH](ee_get_sel_length) | Retrieves the length of the selected text.
+| [EE\_GET\_SEL\_LENGTH](ee_get_sel_length) | Retrieves the length of the selected text. |
 | [EE\_GET\_SEL\_START](ee_get_sel_start) | Retrieves the starting character position of the selection. |
 | [EE\_GET\_SEL\_TEXTA](ee_get_sel_texta) | Retrieves the selected ANSI text. |
 | [EE\_GET\_SEL\_TEXTW](ee_get_sel_textw) | Retrieves the selected Unicode text. |
@@ -156,7 +156,6 @@ more information on these messages.
 | WM\_PASTE | Copies the current content of the clipboard at the current cursor position. |
 | WM\_SETTEXT | Sets the entire document. |
 | WM\_UNDO | Undo the last operation. |
-
 
 ```{toctree}
 :maxdepth: 1

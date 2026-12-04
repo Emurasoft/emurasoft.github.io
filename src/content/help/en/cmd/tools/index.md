@@ -91,7 +91,6 @@
 | **[Combine Files](combine_files)** | Combines open documents into a single file. |
 | **[Reset All Settings](reset_all_settings)** | Resets all EmEditor settings and restarts EmEditor. |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

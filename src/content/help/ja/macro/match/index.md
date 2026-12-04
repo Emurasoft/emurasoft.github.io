@@ -12,7 +12,6 @@
 
 EmEditor Professional Version 15.9 以上で利用できます。
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

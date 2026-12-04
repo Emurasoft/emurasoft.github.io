@@ -21,8 +21,8 @@ document.ReadOnly = bReadOnly
 ### \[JavaScript\]
 
 ```javascript
-if( document.ReadOnly )  alert( "文書は書き換え禁止です" );
-else  alert( "文書は書き換え禁止ではありません" );
+if( document.ReadOnly )  alert( "文書は書き換え禁止です" );
+else  alert( "文書は書き換え禁止ではありません" );
 ```
 
 ### \[VBScript\]

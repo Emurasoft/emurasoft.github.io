@@ -10,7 +10,6 @@
 | **[新提示](new_prompt)** | 輸入一個新提示來詢問 AI。 |
 | **[AI 提示](ai_item1)** | 詢問指定的 AI 提示(多個項目)。 |
 
-
 ```{toctree}
 :hidden:
 :maxdepth: 1

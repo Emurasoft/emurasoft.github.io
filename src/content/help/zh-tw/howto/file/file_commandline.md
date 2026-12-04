@@ -175,8 +175,8 @@
 | `/ng` | 總是建立一個新的群組視窗。 |
 | `/nr` | 不添加檔案路徑到最近檔案清單中。 |
 | `/od` | 顯示「打開」對話方塊來選擇要打開的檔案。 |
-| `/ol "licenseFilePath"` | 使用[離線授權](../offline_registration/index.md)來註冊 EmEditor。`licenseFilePath` 是授權檔案的路徑。對於桌面安裝，授權信息寫入 `HKEY_CURRENT_USER`；對於可攜式版本，授權信息寫入 `eeCommon.ini`。 |
-| `/ola "licenseFilePath"` | 使用[離線授權](../offline_registration/index.md)來註冊 EmEditor。 `licenseFilePath` 是授權檔案的路徑。授權信息寫入 `HKEY_LOCAL_MACHINE`，這需要系統管理員權限。 |
+| `/ol "licenseFilePath"` | 使用[離線授權](../offline_registration/index)來註冊 EmEditor。`licenseFilePath` 是授權檔案的路徑。對於桌面安裝，授權信息寫入 `HKEY_CURRENT_USER`；對於可攜式版本，授權信息寫入 `eeCommon.ini`。 |
+| `/ola "licenseFilePath"` | 使用[離線授權](../offline_registration/index)來註冊 EmEditor。 `licenseFilePath` 是授權檔案的路徑。授權信息寫入 `HKEY_LOCAL_MACHINE`，這需要系統管理員權限。 |
 | `/p` | 列印檔案。 |
 | `/pos left top right bottom` | 用四個整數指定視窗位置 (左，頂，右，底) 。 |
 | `/r` | 唯讀模式。 |

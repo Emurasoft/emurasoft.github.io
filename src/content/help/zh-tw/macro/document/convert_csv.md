@@ -40,8 +40,8 @@ _strSepCount_
 以下範例將固定寬度的欄轉換為逗號分隔的 CSV 格式。原始的固定欄寬格式為：
 
 ```
-Madrid Spain   100
-Paris  France  101
+Madrid Spain   100
+Paris  France  101
 ```
 
 目標 CSV 文檔會變為：
