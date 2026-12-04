@@ -29,11 +29,11 @@ const TARGET = /^\(([^()]+)\)=$/;
 const DIRECTIVE_CLASS = /^language-\{(.+)\}$/;
 const HEADING_TAG = /^h[1-6]$/;
 const IMG_TAG = /<img\b([^>]*)>/gi;
-const ALT_ATTRIBUTE = /\balt\s*=/i;
-const LOADING_ATTRIBUTE = /\bloading\s*=/i;
-const WIDTH_ATTRIBUTE = /\bwidth\s*=/i;
-const HEIGHT_ATTRIBUTE = /\bheight\s*=/i;
-const SRC_ATTRIBUTE = /\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i;
+const ALT_ATTRIBUTE = /(?:^|\s)alt\s*=/i;
+const LOADING_ATTRIBUTE = /(?:^|\s)loading\s*=/i;
+const WIDTH_ATTRIBUTE = /(?:^|\s)width\s*=/i;
+const HEIGHT_ATTRIBUTE = /(?:^|\s)height\s*=/i;
+const SRC_ATTRIBUTE = /(?:^|\s)src\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i;
 
 export interface HelpTransformResult {
 	html: string;

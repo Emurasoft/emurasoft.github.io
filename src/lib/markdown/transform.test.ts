@@ -252,6 +252,12 @@ describe('Markdown features', () => {
 		);
 	});
 
+	test('ignores data- attributes that end with a known attribute name', () => {
+		expect(render('<img src="_static/logo.svg" data-loading="x" width="300" height="109">\n')).toContain(
+			'<img loading="lazy" alt="_static/logo.svg" src="_static/logo.svg" data-loading="x" width="300" height="109">',
+		);
+	});
+
 	test('fails on a raw image without width and height', () => {
 		expect(() => render('<img src="_static/logo.svg" width="300">\n')).toThrow(
 			'Raw HTML image in en/guide/page.md must declare width and height',
