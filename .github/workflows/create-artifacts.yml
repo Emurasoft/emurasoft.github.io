@@ -15,6 +15,7 @@ on:
       - 'playwright.offline.config.ts'
       - 'package.json'
       - 'bun.lock'
+      - '.bun-version'
 
 permissions:
   contents: write

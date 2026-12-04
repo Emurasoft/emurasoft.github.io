@@ -16,6 +16,7 @@ on:
       - 'scripts/lib/paths.ts'
       - 'package.json'
       - 'bun.lock'
+      - '.bun-version'
 
 permissions:
   contents: read
