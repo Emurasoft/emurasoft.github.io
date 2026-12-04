@@ -68,11 +68,10 @@ const datesPromise = (): Promise<Map<string, string>> => {
 
 const buildDates = async (): Promise<Map<string, string>> => {
 	await assertFullHistory();
+	const logPromise = runGit(logArgs());
+	const grepPromise = runGit(['grep', '-l', '--fixed-strings', '{include}', '--', CONTENT_ROOT]);
 	const sources = dateSources();
-	const [log, grep] = await Promise.all([
-		runGit(logArgs()),
-		runGit(['grep', '-l', '--fixed-strings', '{include}', '--', CONTENT_ROOT]),
-	]);
+	const [log, grep] = await Promise.all([logPromise, grepPromise]);
 	requireSuccess(log);
 	const dates = parseGitDates(log.stdout, sources);
 	const pageKeys = new Map<string, string>();
