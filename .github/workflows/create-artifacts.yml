@@ -6,6 +6,15 @@ on:
       - '*'
     branches:
       - '**'
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'scripts/**'
+      - 'tests/offline/**'
+      - 'astro.config.ts'
+      - 'playwright.offline.config.ts'
+      - 'package.json'
+      - 'bun.lock'
 
 permissions:
   contents: write
