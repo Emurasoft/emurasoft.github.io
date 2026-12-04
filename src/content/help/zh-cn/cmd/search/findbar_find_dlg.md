@@ -12,7 +12,7 @@
 
 - 默认菜单: 无
 - [所有命令](../tools/all_commands): **搜索** \> **查找工具栏** \> **<< 查找**
-- 工具栏: ![](../../images/findbar_find_dlg.webp) (查找工具栏)
+- 工具栏: ![查找对话框](../../images/findbar_find_dlg.webp) (查找工具栏)
 - 状态栏: 无
 - 默认快捷键: 无
 

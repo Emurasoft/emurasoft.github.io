@@ -12,7 +12,7 @@
 
 - 默认菜单: **CSV** \> **标准模式**
 - [所有命令](../tools/all_commands): **CSV** \> **标准模式**
-- 工具栏: ![](../../images/default_mode.webp)
+- 工具栏: ![标准模式](../../images/default_mode.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **有序列表**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **有序列表**
-- 工具栏: ![](../../images/numbering.webp)
+- 工具栏: ![有序列表按钮](../../images/numbering.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

@@ -16,7 +16,7 @@ file. If you want to change the encoding and reload the file, select the
 - Default Menu: **View** \> **Font Category** > **Normal**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** \> **Normal**
-- Toolbar: ![](../../images/fontpopup.webp)
+- Toolbar: ![Normal Font](../../images/fontpopup.webp)
 (on the arrow) > **Font Category** \> **Normal**
 - Status Bar: None
 - Default Shortcut Key: None

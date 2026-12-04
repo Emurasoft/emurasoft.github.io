@@ -12,7 +12,7 @@
 
 - 默认菜单: **排序** \> **删除重复行**
 - [所有命令](../tools/all_commands): **排序** \> **删除重复行**
-- 工具栏: ![](../../images/deleteduplicatelines.webp)
+- 工具栏: ![删除重复行按钮](../../images/deleteduplicatelines.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

@@ -17,7 +17,7 @@ file. If you want to change the encoding and reload the file, select the
 - Default Menu: **View** \> **Font Category** > **Simplified Chinese**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Simplified Chinese**
-- Toolbar: ![](../../images/fontpopup.webp)
+- Toolbar: ![Simplified Chinese Font](../../images/fontpopup.webp)
 (on the arrow) > **Font Category** \> **Simplified Chinese**
 - Status Bar: None
 - Default Shortcut Key: None

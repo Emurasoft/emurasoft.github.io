@@ -12,7 +12,7 @@
 
 - 既定のメニュー: なし
 - [すべてのコマンド](../../glossary/allcommands): \[表示\] \- \[フォント\]  \- \[大きいフォント サイズ\]
-- ツール バー: ![](../../images/increasefontsize.webp)
+- ツール バー: ![大きいフォント サイズ](../../images/increasefontsize.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

@@ -13,7 +13,7 @@ Toggles always on top status. When always on top is enabled, the EmEditor window
 - Default Menu: **Window** \> **Always on Top**
 - [All Commands](../tools/all_commands): **Window**
 \> **Always on Top** \> **Always on Top**
-- Toolbar: ![](../../images/windowalwaystop.webp)
+- Toolbar: ![Always on Top](../../images/windowalwaystop.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

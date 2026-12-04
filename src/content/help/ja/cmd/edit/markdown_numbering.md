@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[編集\] \- \[Markdown/HTML\] \- \[段落番号\]
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[Markdown/HTML\] \- \[段落番号\]
-- ツール バー: ![](../../images/numbering.webp)
+- ツール バー: ![段落番号ボタン](../../images/numbering.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

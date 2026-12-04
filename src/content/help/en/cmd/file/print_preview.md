@@ -14,7 +14,7 @@ From the **Print Preview** window, you can print or set options for printing.
 - Default Menu: **File** \> **Print Preview**
 - [All Commands](../tools/all_commands): **File** \> **Print**
 \> **Print Preview**
-- Toolbar: ![](../../images/printpreview.webp)
+- Toolbar: ![Print Preview](../../images/printpreview.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

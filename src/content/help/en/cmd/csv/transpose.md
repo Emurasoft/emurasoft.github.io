@@ -12,7 +12,7 @@ Switches the rows and columns of the CSV document.
 
 - Default Menu: **CSV** \> **Advanced** \> **Transpose**
 - [All Commands](../tools/all_commands): **CSV** \> **Advanced** \> **Transpose**
-- Toolbar: ![](../../images/transpose.webp)
+- Toolbar: ![Transpose button](../../images/transpose.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

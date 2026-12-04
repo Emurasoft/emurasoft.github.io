@@ -13,7 +13,7 @@
 - 기본 메뉴: **편집** \> **고급** \> **앞으로**
 - [모든 명령](../tools/all_commands): **편집** \> **고급** \> **앞으로**
 - 도구 모음:
-![](../../images/emeditor12_forward_button.webp)
+![앞으로 버튼](../../images/emeditor12_forward_button.webp)
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: ALT + RIGHT
 

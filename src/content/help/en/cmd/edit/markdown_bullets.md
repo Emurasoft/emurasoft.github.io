@@ -12,7 +12,7 @@ Inserts an unordered list.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Bullets**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Bullets**
-- Toolbar: ![](../../images/bullets.webp)
+- Toolbar: ![Bullets button](../../images/bullets.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

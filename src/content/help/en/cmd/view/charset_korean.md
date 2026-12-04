@@ -16,7 +16,7 @@ file. If you want to change the encoding and reload the file, select the
 - Default Menu: **View** \> **Font Category** > **Korean**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Korean**
-- Toolbar: ![](../../images/fontpopup.webp)
+- Toolbar: ![Korean Font](../../images/fontpopup.webp)
 (on the arrow) > **Font Category** \> **Korean**
 - Status Bar: None
 - Default Shortcut Key: None

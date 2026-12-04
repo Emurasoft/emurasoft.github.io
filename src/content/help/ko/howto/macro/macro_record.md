@@ -6,7 +6,7 @@
 3. 도구 모음에서
 ![Start/Stop Macro Record](../../images/macrorecord.webp)
 를 다시 클릭해서 기록을 끝내세요.
-4. 도구 모음에서 매크로를 기록하기 위해서 ![](../../images/macrorun.webp) 를 클릭해 주십시오.
+4. 도구 모음에서 매크로를 기록하기 위해서 ![매크로 실행](../../images/macrorun.webp) 를 클릭해 주십시오.
 
 ## 팁
 

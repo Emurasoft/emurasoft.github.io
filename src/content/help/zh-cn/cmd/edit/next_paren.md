@@ -13,7 +13,7 @@
 - 默认菜单: 无
 - [所有命令](../tools/all_commands): **编辑** \> **水平移动光标**
 \> **查找配对的括号**
-- 工具栏: ![](../../images/nextparen.webp)
+- 工具栏: ![查找配对的括号按钮](../../images/nextparen.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+\]
 

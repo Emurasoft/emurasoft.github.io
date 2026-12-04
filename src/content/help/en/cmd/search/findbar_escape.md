@@ -12,7 +12,7 @@ Toggles the Use Escape Sequence button on the Find toolbar. When this command is
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Use Escape Sequence**
-- Toolbar: ![](../../images/find_escape.webp) (Find toolbar)
+- Toolbar: ![Use Escape Sequence](../../images/find_escape.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

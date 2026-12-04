@@ -12,7 +12,7 @@ Toggles a code style.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Code**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Code**
-- Toolbar: ![](../../images/markdown_code.webp)
+- Toolbar: ![Code button](../../images/markdown_code.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

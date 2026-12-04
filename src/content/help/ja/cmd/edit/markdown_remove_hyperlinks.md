@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[編集\] \- \[Markdown/HTML\] \- \[ハイパーリンクの削除\]
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[Markdown/HTML\] \- \[ハイパーリンクの削除\]
-- ツール バー: ![](../../images/remove_hyperlinks.webp)
+- ツール バー: ![ハイパーリンクの削除](../../images/remove_hyperlinks.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

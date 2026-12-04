@@ -12,7 +12,7 @@
 
 - 預設功能表: **CSV** \> **進階** \> **快速填入**
 - [全部命令](../tools/all_commands): **CSV** \> **進階** \> **快速填入**
-- 工具列: ![](../../images/flash_fill.webp)
+- 工具列: ![快速填入](../../images/flash_fill.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

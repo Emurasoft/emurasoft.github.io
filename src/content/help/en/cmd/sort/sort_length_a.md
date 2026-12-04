@@ -13,7 +13,7 @@ of the **Customize** dialog box defines how full-width characters are counted.
 
 - Default Menu: **Sort** \> **Sort Shortest to Longest**
 - [All Commands](../tools/all_commands): **Sort** \> **Sort Shortest to Longest**
-- Toolbar: ![](../../images/sort_length_a.webp)
+- Toolbar: ![Sort Shortest to Longest](../../images/sort_length_a.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

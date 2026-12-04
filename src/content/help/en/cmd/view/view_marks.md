@@ -14,7 +14,7 @@ the **[Configuration Properties](../../dlg/properties/index)** dialog box.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **View** \> **Marks** \> **Marks (Newline Characters, EOF and Tabs)**
-- Toolbar: ![](../../images/marks.webp)
+- Toolbar: ![Marks toggle](../../images/marks.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

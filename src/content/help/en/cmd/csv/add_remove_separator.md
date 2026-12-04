@@ -12,7 +12,7 @@ Adds or removes a separator at the cursor position (or at the pointed position o
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **CSV** > **Separators** \> **Add/Remove Separator**
-- Toolbar: ![](../../images/columns_separators.webp) \+ Add/Remove Separator
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ Add/Remove Separator
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

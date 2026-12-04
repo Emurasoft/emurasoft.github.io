@@ -15,7 +15,7 @@ configuration. You can edit, delete, or add configurations in the
 
 - Default Menu: **File** \> **New** \> **(configuration name)**
 - [All Commands](../tools/all_commands): **File** \> **New > (configuration name)**
-- Toolbar: ![](../../images/filenew.webp) (on
+- Toolbar: ![New Text](../../images/filenew.webp) (on
 the arrow) + (configuration name)
 - Status Bar: None
 - Default Shortcut Key: None

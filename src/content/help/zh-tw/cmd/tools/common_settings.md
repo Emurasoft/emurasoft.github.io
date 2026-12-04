@@ -13,7 +13,7 @@
 - 預設功能表: **工具** \> **自訂**
 - [所有命令](all_commands): **工具** >
 **自訂** \> **自訂**
-- 工具列: ![](../../images/commonsettings.webp)
+- 工具列: ![自訂按鈕](../../images/commonsettings.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

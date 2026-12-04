@@ -12,7 +12,7 @@
 
 - 既定のメニュー: なし
 - [すべてのコマンド](../../glossary/allcommands): \[検索\] \- \[フィルター ツール バー\] \- \[LFのみ\]
-- ツール バー: ![](../../images/match_newline_characters.webp) \+ \[LFのみ\] (フィルター ツール バー)
+- ツール バー: ![改行コードの LFのみ](../../images/match_newline_characters.webp) \+ \[LFのみ\] (フィルター ツール バー)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

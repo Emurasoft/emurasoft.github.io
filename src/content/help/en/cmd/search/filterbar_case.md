@@ -13,7 +13,7 @@ Toggles the Match Case button on the Filter toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Match Case**
-- Toolbar: ![](../../images/find_case.webp) (Filter toolbar)
+- Toolbar: ![Match Case](../../images/find_case.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

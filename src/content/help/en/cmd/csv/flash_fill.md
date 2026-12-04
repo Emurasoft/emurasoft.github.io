@@ -12,7 +12,7 @@ Automatically fills values in the entire column of the CSV document.
 
 - Default Menu: **CSV** \> **Advanced** \> **Flash Fill**
 - [All Commands](../tools/all_commands): **CSV** \> **Advanced** \> **Flash Fill**
-- Toolbar: ![](../../images/flash_fill.webp)
+- Toolbar: ![Flash Fill](../../images/flash_fill.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

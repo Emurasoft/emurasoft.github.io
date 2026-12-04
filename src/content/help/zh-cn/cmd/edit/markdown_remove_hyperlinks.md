@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **删除超链接**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **删除超链接**
-- 工具栏: ![](../../images/remove_hyperlinks.webp)
+- 工具栏: ![移除超链接按钮](../../images/remove_hyperlinks.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

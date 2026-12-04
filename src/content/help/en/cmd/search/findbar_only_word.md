@@ -12,7 +12,7 @@ Toggles the Match Whole Word button on the Find toolbar. When this command is to
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search** \> **Find Toolbar** \> **Match Whole Word**
-- Toolbar: ![](../../images/find_only_word.webp) (Find toolbar)
+- Toolbar: ![Match Whole Word](../../images/find_only_word.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

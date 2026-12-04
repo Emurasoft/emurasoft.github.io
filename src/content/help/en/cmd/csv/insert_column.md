@@ -12,7 +12,7 @@ Inserts a new column at the left side of the current column in the separated val
 
 - Default Menu: **CSV** \> **Columns** \> **Insert Column Left**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Insert Column Left**
-- Toolbar: ![](../../images/columns_separators.webp) \+ **Insert Column Left**
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ **Insert Column Left**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

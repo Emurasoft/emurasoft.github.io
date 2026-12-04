@@ -12,7 +12,7 @@
 
 - 既定のメニュー: なし
 - [すべてのコマンド](../../glossary/allcommands): なし
-- ツール バー: ![](../../images/full_screen.webp)
+- ツール バー: ![集中モード](../../images/full_screen.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

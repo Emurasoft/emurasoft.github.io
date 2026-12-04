@@ -12,7 +12,7 @@ Shows the document as the specified separated value mode.
 
 - Default Menu: **CSV** \> **(CSV)**
 - [All Commands](../tools/all_commands): **CSV** \> **(CSV)**
-- Toolbar: ![](../../images/csv_mode.webp) (CSV)
+- Toolbar: ![CSV button](../../images/csv_mode.webp) (CSV)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

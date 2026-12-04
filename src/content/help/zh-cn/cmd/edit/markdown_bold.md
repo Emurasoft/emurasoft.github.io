@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **粗体**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **粗体**
-- 工具栏: ![](../../images/bold.webp)
+- 工具栏: ![粗体按钮](../../images/bold.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+B
 

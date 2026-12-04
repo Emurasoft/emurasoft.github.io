@@ -13,7 +13,7 @@
 - 默认菜单: **查看** \> **制表符/缩进** \> **自动缩进**
 - [所有命令](../tools/all_commands): **查看** \> **制表符/缩进** \> **自动缩进**
 - Toolbar:
-![](../../images/auto_indent24x16.webp)
+![自动缩进](../../images/auto_indent24x16.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[CSV\] - (CSV)
 - [すべてのコマンド](../../glossary/allcommands): \[CSV\] - (CSV)
-- ツール バー: ![](../../images/csv_mode.webp) (CSV)
+- ツール バー: ![CSVボタン](../../images/csv_mode.webp) (CSV)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

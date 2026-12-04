@@ -12,7 +12,7 @@ Inserts an ordered list.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Numbering**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Numbering**
-- Toolbar: ![](../../images/numbering.webp)
+- Toolbar: ![Numbering button](../../images/numbering.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

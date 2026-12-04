@@ -17,7 +17,7 @@ current window.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Window**
 \> **Split** \> **Toggle Horizontal Split**
-- Toolbar: ![](../../images/windowsplithorzfix.webp)
+- Toolbar: ![Toggle Horizontal Split](../../images/windowsplithorzfix.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL + -
 

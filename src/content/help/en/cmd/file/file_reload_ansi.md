@@ -19,7 +19,7 @@ editing the document.
 - Default Menu: **File** \> **Reload** \> **System Default**
 - [All Commands](../tools/all_commands): **File** \> **Reload**
 \> **System Default**
-- Toolbar: ![](../../images/reload.webp) (on
+- Toolbar: ![Reload button](../../images/reload.webp) (on
 the arrow) > **System Default**
 - Status Bar: (double-click on **Encodings**) \> **System Default**
 - Default Shortcut Key: None

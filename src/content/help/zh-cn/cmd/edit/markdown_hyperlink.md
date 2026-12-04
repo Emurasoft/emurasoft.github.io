@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **超链接**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **超链接**
-- 工具栏: ![](../../images/hyperlink.webp)
+- 工具栏: ![超链接按钮](../../images/hyperlink.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

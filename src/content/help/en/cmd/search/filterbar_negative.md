@@ -13,7 +13,7 @@ Toggles the Negative button on the Filter toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Negative**
-- Toolbar: ![](../../images/filterbar_negative.webp) (Filter toolbar)
+- Toolbar: ![Negative filter option](../../images/filterbar_negative.webp) (Filter toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

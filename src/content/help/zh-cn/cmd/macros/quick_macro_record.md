@@ -13,7 +13,7 @@
 - 默认菜单: **宏** \> **开始/停止录制**
 - [所有命令](../tools/all_commands): **宏**
 \> **开始/停止录制**
-- 工具栏: ![](../../images/quickmacrorecord.webp)
+- 工具栏: ![开始/停止宏录制按钮](../../images/quickmacrorecord.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+R
 

@@ -12,7 +12,7 @@
 
 - 預設功能表: 無
 - [全部命令](../tools/all_commands): **編輯** \> **語法檢查**
-- 工具列: ![](../../images/csv_validate.webp)
+- 工具列: ![語法檢查](../../images/csv_validate.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

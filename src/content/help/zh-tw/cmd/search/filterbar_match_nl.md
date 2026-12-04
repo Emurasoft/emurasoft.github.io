@@ -12,7 +12,7 @@
 
 - 預設功能表: 無
 - [全部命令](../tools/all_commands): **搜尋** \> **篩選工具列** \> **符合換行字元**
-- 工具列:  ![](../../images/match_newline_characters.webp) \+ 符合換行符號 (篩選工具列)
+- 工具列:  ![符合換行字元](../../images/match_newline_characters.webp) \+ 符合換行符號 (篩選工具列)
 - 狀態列: 無
 - 預設捷徑: 無
 

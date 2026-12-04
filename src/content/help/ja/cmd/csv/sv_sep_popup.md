@@ -12,7 +12,7 @@
 
 - 既定のメニュー: なし
 - [すべてのコマンド](../../glossary/allcommands): \[CSV\] - \[セパレーター\] - \[列/セパレーター (ポップアップ メニュー)\]
-- ツール バー: ![](../../images/columns_separators.webp)
+- ツール バー: ![列/セパレーター ボタン](../../images/columns_separators.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

@@ -12,7 +12,7 @@ Replaces all the matched strings using the Find toolbar.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **Replace All**
-- Toolbar: ![](../../images/find_replace_all.webp) (Find toolbar)
+- Toolbar: ![Replace All](../../images/find_replace_all.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

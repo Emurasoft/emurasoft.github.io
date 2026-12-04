@@ -12,7 +12,7 @@ Automatically detects and adds separators while in the normal mode to prepare fo
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **CSV** > **Separators** \> **Automatically Add Separators**
-- Toolbar: ![](../../images/columns_separators.webp) \+ Automatically Add Separators
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ Automatically Add Separators
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

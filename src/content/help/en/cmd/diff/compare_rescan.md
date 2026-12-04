@@ -12,7 +12,7 @@ Rescans the compared documents and refreshes the results.
 
 - Default Menu: **Compare** \> **Rescan**
 - [All Commands](../tools/all_commands): **Compare** \> **Rescan**
-- Toolbar: ![](../../images/rescan24x16.webp)
+- Toolbar: ![Rescan button](../../images/rescan24x16.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: **F5**
 

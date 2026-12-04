@@ -14,7 +14,7 @@ to the [**Tab Left or Decrease Line Indent** command](../edit/shift_tab).
 
 - Default Menu: **Convert** \> **Decrease Line Indent**
 - [All Commands](../tools/all_commands): **Convert** \> **Decrease Line Indent**
-- Toolbar: ![](../../images/unindent.webp)
+- Toolbar: ![Decrease Line Indent](../../images/unindent.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT + TAB
 

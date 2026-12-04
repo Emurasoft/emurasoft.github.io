@@ -13,7 +13,7 @@ document, this command will not move the cursor.
 
 - Default Menu: **Bookmarks** \> **Next Bookmark**
 - [All Commands](../tools/all_commands): **Bookmarks** \> **Next Bookmark**
-- Toolbar: ![](../../images/bookmarknextwithin.webp)
+- Toolbar: ![Next Bookmark in Document](../../images/bookmarknextwithin.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

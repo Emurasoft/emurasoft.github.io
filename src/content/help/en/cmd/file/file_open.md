@@ -14,7 +14,7 @@ tab if the current tab is untitled and no characters have been typed. If you wis
 - Default Menu: **File** \> **Open**
 - [All Commands](../tools/all_commands): **File** \> **Open**
 \> **Open**
-- Toolbar: ![](../../images/fileopen.webp)
+- Toolbar: ![Open button](../../images/fileopen.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+O
 

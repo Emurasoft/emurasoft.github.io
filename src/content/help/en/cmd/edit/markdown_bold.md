@@ -12,7 +12,7 @@ Toggles a bold style.
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Bold**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Bold**
-- Toolbar: ![](../../images/bold.webp)
+- Toolbar: ![Bold button](../../images/bold.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+B
 

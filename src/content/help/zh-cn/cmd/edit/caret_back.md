@@ -13,7 +13,7 @@
 - 默认菜单: **编辑** \> **后退**
 - [所有命令](../tools/all_commands): **编辑** \> **高级** \> **后退**
 - 工具栏:
-![](../../images/emeditor12_back_button.webp)
+![后退按钮](../../images/emeditor12_back_button.webp)
 - 状态栏: 无
 - 默认快捷键: ALT + LEFT
 

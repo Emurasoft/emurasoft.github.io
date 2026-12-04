@@ -12,7 +12,7 @@ Toggles the In the Selection Only button on the Find toolbar. When this command 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Find Toolbar** \> **In the Selection Only**
-- Toolbar: ![](../../images/find_sel_only.webp) (Find toolbar)
+- Toolbar: ![In the Selection Only](../../images/find_sel_only.webp) (Find toolbar)
 - Status Bar: None
 - Default Shortcut Key: None
 

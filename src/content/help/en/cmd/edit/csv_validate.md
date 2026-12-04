@@ -12,7 +12,7 @@ Check syntax of the current document and shows the results.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Syntax Check**
-- Toolbar: ![](../../images/csv_validate.webp)
+- Toolbar: ![Syntax Check](../../images/csv_validate.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

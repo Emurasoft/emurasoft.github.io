@@ -13,7 +13,7 @@
 - 默认菜单: 无
 - [所有命令](../tools/all_commands): **搜索**
 \> **查找工具栏** \> **替换全部**
-- 工具栏: ![](../../images/find_replace_all.webp) (查找工具栏)
+- 工具栏: ![替换全部按钮](../../images/find_replace_all.webp) (查找工具栏)
 - 状态栏: 无
 - 默认快捷键: 无
 

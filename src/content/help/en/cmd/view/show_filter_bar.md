@@ -12,7 +12,7 @@ Shows or hides the filter toolbar.
 
 - Default Menu: **View** > **Toolbars** \> **Filter**
 - [All Commands](../tools/all_commands): **View** > **Toolbars** \> **Filter**
-- Toolbar: ![](../../images/togglefilterbar.webp)
+- Toolbar: ![Filter Toolbar](../../images/togglefilterbar.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

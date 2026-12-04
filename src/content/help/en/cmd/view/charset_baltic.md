@@ -16,7 +16,7 @@ file. If you want to change the encoding and reload the file, select the
 - Default Menu: **View** \> **Font Category** > **Baltic**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Baltic**
-- Toolbar: ![](../../images/fontpopup.webp)
+- Toolbar: ![Baltic Font](../../images/fontpopup.webp)
 (on the arrow) > **Font Category** \> **Baltic**
 - Status Bar: None
 - Default Shortcut Key: None

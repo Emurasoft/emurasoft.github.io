@@ -14,7 +14,7 @@ parenthesis/bracket. If it is inside of the area about by the parentheses/bracke
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Move Cursor Horizontally** \> **Find Matching Parenthesis/Bracket**
-- Toolbar: ![](../../images/nextparen.webp)
+- Toolbar: ![Find Matching Parenthesis/Bracket](../../images/nextparen.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+\]
 

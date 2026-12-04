@@ -11,7 +11,7 @@ Toggles the Fuzzy Matching button on the Filter toolbar.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search** \> **Filter Toolbar** \> **Fuzzy Matching**
-- Toolbar: ![](../../images/fuzzy.webp) (Filter toolbar)
+- Toolbar: ![Fuzzy Matching](../../images/fuzzy.webp) (Filter toolbar)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

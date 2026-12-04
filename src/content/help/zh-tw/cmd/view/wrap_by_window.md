@@ -13,7 +13,7 @@
 - 預設功能表: **檢視** \> **按視窗換行**
 - [全部命令](../tools/all_commands): **檢視** >
 **按視窗換行**
-- 工具列: ![](../../images/wrapbywindow.webp)
+- 工具列: ![按視窗換行](../../images/wrapbywindow.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+3
 

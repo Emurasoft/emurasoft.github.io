@@ -13,7 +13,7 @@ Specifies options for the Extract Matched Strings command.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Search**
 \> **Filter Toolbar** \> **Extract Options**
-- Toolbar: ![](../../images/extract_all.webp) (Filter toolbar) >  **Extract Options**
+- Toolbar: ![Extract Options](../../images/extract_all.webp) (Filter toolbar) >  **Extract Options**
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -13,7 +13,7 @@ Cuts the selected text and moves it to the Clipboard. After this command, you ca
 - Default Menu: **Edit** \> **Cut**
 - [All Commands](../tools/all_commands): **Edit** \> **Cut**
 \> **Cut**
-- Toolbar: ![](../../images/cut.webp)
+- Toolbar: ![Cut button](../../images/cut.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+X or SHIFT+DELETE
 
