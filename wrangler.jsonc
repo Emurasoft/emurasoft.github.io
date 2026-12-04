@@ -1,11 +1,15 @@
-// Assets-only Worker serving the Astro build in dist/web. There is no Worker
-// script. deploy-workers.yml builds the site with Bun and deploys this
-// directory.
+// Worker script for legacy redirects plus the Astro build in dist/web as static
+// assets. The Worker runs first for .html requests and redirects the legacy
+// flat URLs before falling back to the assets binding. deploy-workers.yml
+// builds the site with Bun and deploys this directory.
 {
   "name": "emeditor-help",
+  "main": "src/worker/index.ts",
   "compatibility_date": "2026-11-17",
   "assets": {
     "directory": "./dist/web",
+    "binding": "ASSETS",
+    "run_worker_first": ["/*.html"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
