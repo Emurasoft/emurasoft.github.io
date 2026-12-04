@@ -23,8 +23,12 @@
 	 * The light colors mirror emeditor-site-new's src/styles/theme.css: link is
 	 * its primary, nav and code are its surface, button is its card-muted, line
 	 * and field-border are its border, and ink is its heading.
+	 *
+	 * nav, nav-ink, field, field-border, and button keep their light values in
+	 * every mode because the top bar and its menu keep the light palette. code,
+	 * code-inline, and line repeat the light values of nav and field-border but
+	 * diverge in dark mode, so they are not duplicates.
 	 */
-	--color-canvas: #ffffff;
 	--color-surface: #ffffff;
 	--color-code: #fafafa;
 	--color-code-inline: #fafafa;
@@ -34,18 +38,10 @@
 	--color-link: #dc2a00;
 	--color-nav: #fafafa;
 	--color-nav-ink: #333333;
-	--color-notice: #176bb0;
 	--color-mark: #fff150;
+	/* Referenced with accent-foreground by Basecoat's pre-initialization menu hover. */
 	--color-accent: #3889ce;
-	/* Referenced by Basecoat's pre-initialization hover rule on the hidden menu. */
 	--color-accent-foreground: #ffffff;
-	--color-code-blue: #0000ff;
-	--color-code-green: #008000;
-	--color-brand: #ed2f00;
-	--color-tip: #56b79c;
-	--color-note: #587f9f;
-	--color-danger: #e6a39a;
-	--color-warning: #e7b486;
 	--color-field: #ffffff;
 	--color-field-border: #e1e1e1;
 	--color-button: #eeeeee;
@@ -66,39 +62,51 @@
 	--color-line: rgb(255 255 255 / 0.1);
 	--color-link: #319be0;
 	--color-mark: #fe8e04;
-	--color-code-blue: #77baff;
-	--color-code-green: #38c038;
 }
 
 :root[data-mode='dark'] {
-	--color-canvas: #242429;
 	--color-surface: #242429;
 	--color-code: rgb(0 0 0 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.06);
 }
 
 :root[data-mode='darkest'] {
-	--color-canvas: #000000;
 	--color-surface: #000000;
 	--color-code: rgb(255 255 255 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.1);
 }
 
 @layer components {
-	.page_toc li {
-		@apply text-[0.9rem] leading-[1.2];
+	.page_toc li,
+	.sphinxsidebarwrapper .toctree-l1,
+	.sphinxsidebarwrapper .toctree-l2 {
+		@apply text-sm leading-tight;
+	}
+
+	.page_toc a,
+	.sphinxsidebar a {
+		@apply px-1 pb-2.5 text-ink no-underline hover:text-link;
 	}
 
 	.page_toc a {
-		@apply block box-border px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link;
+		@apply block;
+	}
+
+	/*
+	 * Basecoat's sidebar list applies outline-hidden to these links, so keyboard
+	 * focus has no ring. The inset offset stays inside the scrolling section,
+	 * whose overflow clips an outside ring.
+	 */
+	.sphinxsidebar a {
+		@apply focus-visible:outline-solid focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-link;
 	}
 
 	.footer {
-		@apply box-border pb-[3.125rem] pt-8 text-center text-[0.7rem] uppercase text-ink-faint;
+		@apply pb-12.5 pt-8 text-center text-xs uppercase text-ink-faint;
 	}
 
 	.skip-link {
-		@apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-[0.2rem] focus:bg-canvas focus:px-4 focus:py-2 focus:text-link focus:outline-solid focus:outline-2 focus:outline-offset-2 focus:outline-link;
+		@apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-200 focus:rounded-sm focus:bg-surface focus:px-4 focus:py-2 focus:text-link focus:outline-solid focus:outline-2 focus:outline-offset-2 focus:outline-link;
 	}
 
 	.theme-icon {
@@ -111,28 +119,28 @@
 	}
 
 	.icon-panel-left {
-		@apply size-[1.125rem] [mask-image:url(/_static/panel_left.svg)];
+		@apply size-4.5 [mask-image:url(/_static/panel_left.svg)];
 	}
 
 	.icon-panel-right {
-		@apply size-[1.125rem] [mask-image:url(/_static/panel_right.svg)];
+		@apply size-4.5 [mask-image:url(/_static/panel_right.svg)];
 	}
 
 	.icon-chevron-right {
-		@apply size-[0.875rem] [mask-image:url(/_static/chevron_right.svg)];
+		@apply size-3.5 [mask-image:url(/_static/chevron_right.svg)];
 	}
 
 	.icon-globe {
-		@apply size-[0.875rem] [mask-image:url(/_static/globe.svg)];
+		@apply size-3.5 [mask-image:url(/_static/globe.svg)];
 	}
 
 	.page-contents {
-		@apply fixed inset-y-0 right-0 z-50 h-full w-sidebar box-border overflow-y-auto border-l border-line bg-surface pb-4 pl-4 pr-0 pt-navbar;
+		@apply fixed inset-y-0 right-0 z-50 h-full w-sidebar overflow-y-auto border-l border-line bg-surface pb-4 pl-4 pr-0 pt-navbar;
 		@apply max-site:static max-site:mt-navbar max-site:h-auto max-site:max-h-[70svh] max-site:w-full max-site:border-l-0 max-site:border-b max-site:pt-0 max-site:z-auto max-site:hidden;
 	}
 
 	.search-field {
-		@apply mr-[0.2rem] block grow box-border rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
+		@apply mr-1 block grow rounded-sm border border-field-border bg-field p-1 text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
 	}
 
 	.body :where(h1, h2, h3, h4, h5, h6, b, strong) {
@@ -140,7 +148,7 @@
 	}
 
 	.body :where(h1) {
-		@apply mt-[0.8rem] mb-2 text-[2rem];
+		@apply mt-3 mb-2 text-[2rem];
 	}
 
 	.body :where(h2) {
@@ -152,7 +160,7 @@
 	}
 
 	.body :where(h3) {
-		@apply mt-8 mb-2 text-[1.17rem];
+		@apply mt-8 mb-2 text-lg;
 	}
 
 	.body :where(h4, h5, h6) {
@@ -213,7 +221,7 @@
 	}
 
 	.body :where(th, td) {
-		@apply box-border border border-line p-2 px-4;
+		@apply border border-line p-2 px-4;
 	}
 
 	.body :where(th) {
@@ -221,7 +229,7 @@
 	}
 
 	.body :where(th p, td p, th ul, td ul) {
-		@apply my-[0.3rem];
+		@apply my-1;
 	}
 
 	.body :where(th ul, td ul) {
@@ -229,7 +237,7 @@
 	}
 
 	.body :where(pre) {
-		@apply box-border relative mb-8 w-full overflow-auto rounded-md border border-line bg-code p-6 font-mono text-xs leading-loose normal-case;
+		@apply relative mb-8 w-full overflow-auto rounded-md border border-line bg-code p-6 font-mono text-xs leading-loose normal-case;
 	}
 
 	/* Shiki writes light-dark() colors inline; the scheme picks the theme. */
@@ -247,6 +255,6 @@
 	}
 
 	.body :where(:not(pre) > code) {
-		@apply rounded-[0.2rem] bg-code-inline px-1 py-0.5 font-mono text-[0.9em];
+		@apply rounded-sm bg-code-inline px-1 py-0.5 font-mono text-[0.9em];
 	}
 }

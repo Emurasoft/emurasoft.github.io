@@ -14,11 +14,11 @@
 
 @layer components {
 	.dropdown-menu > [data-popover] {
-		@apply flex min-w-[6.25rem] flex-col rounded-[0.25rem] border border-field-border bg-nav p-1 text-nav-ink shadow-md motion-reduce:transition-none;
+		@apply flex min-w-25 flex-col rounded-sm border border-field-border bg-nav p-1 text-nav-ink shadow-md motion-reduce:transition-none;
 	}
 
 	.dropdown-menu :is([role='menuitem'], [role='menuitemcheckbox'], [role='menuitemradio']) {
-		@apply relative flex w-full cursor-pointer items-center gap-2 truncate rounded-[0.15rem] px-2 py-1.5 text-sm leading-normal text-nav-ink no-underline select-none;
+		@apply relative flex w-full cursor-pointer items-center gap-2 truncate rounded-xs px-2 py-1.5 text-sm leading-normal text-nav-ink no-underline select-none;
 	}
 
 	.dropdown-menu :is([role='menuitem'], [role='menuitemcheckbox'], [role='menuitemradio']):is(:hover, .active) {
