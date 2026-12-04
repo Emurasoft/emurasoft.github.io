@@ -398,7 +398,9 @@ function renderItem(pageLang: Lang, resultLang: Lang, data: ResultData): HTMLEle
 	heading.appendChild(link);
 
 	const badge = document.createElement('span');
-	badge.className = 'rounded bg-button px-1.5 py-0.5 text-xs text-ink-faint';
+	// Pair the badge with the same ink as Basecoat's button: `bg-button` stays
+	// light in dark mode, so `text-ink-faint` would fade into it.
+	badge.className = 'rounded bg-button px-1.5 py-0.5 text-xs text-nav-ink';
 	badge.textContent = LANGUAGE_NAMES[resultLang];
 	heading.appendChild(badge);
 
