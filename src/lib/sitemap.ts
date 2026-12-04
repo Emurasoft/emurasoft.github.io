@@ -4,7 +4,7 @@ import { type Lang } from './langs';
 import { getDocnames } from './site';
 import { translationLinks, xDefaultHref } from './translations';
 
-export interface SitemapAlternate {
+interface SitemapAlternate {
 	lang: Lang | 'x-default';
 	href: string;
 }

@@ -47,20 +47,20 @@ class UsageError extends Error {
 	}
 }
 
-export interface UnmatchedReference {
+interface UnmatchedReference {
 	/** The content file relative to the repository root. */
 	file: string;
 	/** The destination that has no WebP counterpart. */
 	url: string;
 }
 
-export interface LanguageSummary {
+interface LanguageSummary {
 	lang: string;
 	files: number;
 	references: number;
 }
 
-export interface ReferenceResult {
+interface ReferenceResult {
 	filesChanged: number;
 	referencesChanged: number;
 	unmatched: UnmatchedReference[];
@@ -68,7 +68,7 @@ export interface ReferenceResult {
 	perLanguage: LanguageSummary[];
 }
 
-export interface RewriteOptions {
+interface RewriteOptions {
 	root: string;
 	onDiagnostic?: Diagnostic;
 }

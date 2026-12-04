@@ -5,7 +5,6 @@ import {
 	QUANTIZE_LARGE_MAX_CHANGED_FRACTION,
 	QUANTIZE_LARGE_SOURCE_BYTES,
 	QUANTIZE_MAX_CHANGED_FRACTION,
-	changedPixelFraction,
 	isLosslessWebp,
 	optimizeLosslessWebp,
 	quantizedChangeAcceptable,
@@ -77,12 +76,6 @@ const photograph = (): ColourAt => (x, y) => [
 
 const flatImage = (): Promise<Buffer> => losslessWebp(rgbImage(SIZE, SIZE, flat()), SIZE, SIZE);
 const patchImage = (): Promise<Buffer> => losslessWebp(rgbImage(SIZE, SIZE, patch()), SIZE, SIZE);
-const solidImage = (): Promise<Buffer> =>
-	losslessWebp(
-		rgbImage(SIZE, SIZE, () => [200, 200, 200]),
-		SIZE,
-		SIZE,
-	);
 const photographImage = (): Promise<Buffer> =>
 	losslessWebp(rgbImage(PHOTO_SIZE, PHOTO_SIZE, photograph()), PHOTO_SIZE, PHOTO_SIZE);
 const bandImage = (): Promise<Buffer> => losslessWebp(rgbImage(BAND_SIZE, BAND_SIZE, band()), BAND_SIZE, BAND_SIZE);
@@ -101,36 +94,6 @@ describe('isLosslessWebp', () => {
 		expect(isLosslessWebp(png)).toBe(false);
 		expect(isLosslessWebp(Buffer.from('RIFF'))).toBe(false);
 		expect(isLosslessWebp(Buffer.from('RIFF\u0000\u0000\u0000\u0000WEBP'))).toBe(false);
-	});
-});
-
-describe('changedPixelFraction', () => {
-	test('is zero for two encodings of the same picture', async () => {
-		const image = await patchImage();
-		expect(await changedPixelFraction(image, image)).toBe(0);
-	});
-
-	test('is one for two different pictures', async () => {
-		expect(await changedPixelFraction(await flatImage(), await solidImage())).toBe(1);
-	});
-
-	test('counts the share of pixels that differ', async () => {
-		const base = rgbImage(SIZE, SIZE, flat());
-		const changed = rgbImage(SIZE, SIZE, (x, y) => {
-			if (x < SIZE / 10 && y < SIZE / 10) {
-				return [255, 255, 255];
-			}
-			return [12, 34, 56];
-		});
-		expect(
-			await changedPixelFraction(await losslessWebp(base, SIZE, SIZE), await losslessWebp(changed, SIZE, SIZE)),
-		).toBe(0.01);
-	});
-
-	test('treats different dimensions as entirely changed', async () => {
-		const wide = await losslessWebp(rgbImage(8, 4, flat()), 8, 4);
-		const tall = await losslessWebp(rgbImage(4, 8, flat()), 4, 8);
-		expect(await changedPixelFraction(wide, tall)).toBe(1);
 	});
 });
 

@@ -19,7 +19,7 @@ interface SidebarRoot extends HTMLElement {
 	toggle?: () => void;
 }
 
-export const initHelp = (): void => {
+const initHelp = (): void => {
 	setupThemeToggle();
 	setupSidebarToggle();
 	setupPanelToggle('right_sidebar', 'show_right_sidebar', 'toggle_right_sidebar', 'right');
@@ -196,7 +196,7 @@ const scrollToCurrent = (): void => {
 };
 
 const hideEmptyTableHeaders = (): void => {
-	for (const cell of document.querySelectorAll<HTMLTableCellElement>('thead th, th.head')) {
+	for (const cell of document.querySelectorAll<HTMLTableCellElement>('thead th')) {
 		if (cell.textContent.trim() === '') {
 			cell.style.display = 'none';
 		}

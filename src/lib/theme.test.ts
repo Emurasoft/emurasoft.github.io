@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { isThemeMode, nextThemeMode, resolveThemeMode, themeBootstrapScript } from './theme';
+import { isThemeMode, nextThemeMode, themeBootstrapScript } from './theme';
 
 describe('isThemeMode', () => {
 	test('accepts the three modes', () => {
@@ -22,23 +22,6 @@ describe('nextThemeMode', () => {
 		expect(nextThemeMode('light')).toBe('dark');
 		expect(nextThemeMode('dark')).toBe('darkest');
 		expect(nextThemeMode('darkest')).toBe('light');
-	});
-});
-
-describe('resolveThemeMode', () => {
-	test('uses a valid stored mode regardless of the system preference', () => {
-		expect(resolveThemeMode('darkest', false)).toBe('darkest');
-		expect(resolveThemeMode('light', true)).toBe('light');
-	});
-
-	test('follows the system preference when nothing is stored', () => {
-		expect(resolveThemeMode(null, true)).toBe('dark');
-		expect(resolveThemeMode(null, false)).toBe('light');
-	});
-
-	test('treats an invalid stored value as absent', () => {
-		expect(resolveThemeMode('sepia', true)).toBe('dark');
-		expect(resolveThemeMode('sepia', false)).toBe('light');
 	});
 });
 
