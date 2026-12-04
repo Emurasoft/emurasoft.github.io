@@ -14,7 +14,6 @@ export const makeContext = (overrides: Partial<HelpTransformContext> = {}): Help
 			lang: 'en',
 			docname,
 			title: docname,
-			orphan: false,
 			sourcePath: `en/${docname}.md`,
 		});
 	}

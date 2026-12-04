@@ -5,14 +5,12 @@ import { isLang } from './langs';
 export interface ContentIndexSource {
 	id: string;
 	markdown: string;
-	orphan: boolean;
 }
 
 export interface ContentIndexItem {
 	lang: Lang;
 	docname: string;
 	title: string;
-	orphan: boolean;
 	sourcePath: string;
 }
 
@@ -63,7 +61,6 @@ export const buildContentIndex = (
 			lang: parsed.lang,
 			docname: parsed.docname,
 			title: extractTitle(source.markdown, sourcePath),
-			orphan: source.orphan,
 			sourcePath,
 		});
 	}
