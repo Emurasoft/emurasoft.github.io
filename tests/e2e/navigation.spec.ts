@@ -324,6 +324,36 @@ test('the page contents hide button sits at the panel left edge', async ({ page 
 	}
 });
 
+test('the page contents hide button stays put while the list scrolls', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/dlg/replace_in_files/');
+	const panel = page.locator('#right_sidebar');
+	const hideButton = page.locator('#toggle_right_sidebar');
+	await expect(panel).toBeVisible();
+	await expect(panel).toHaveCSS('transform', 'none');
+
+	const before = await hideButton.boundingBox();
+	if (before === null) {
+		throw new Error('Expected the page contents hide button bounding box');
+	}
+	await panel.evaluate((element) => {
+		element.scrollTop = 120;
+	});
+	expect(await panel.evaluate((element) => element.scrollTop)).toBeGreaterThan(0);
+
+	const after = await hideButton.boundingBox();
+	if (after === null) {
+		throw new Error('Expected the page contents hide button bounding box');
+	}
+	expect(Math.abs(after.x - before.x)).toBeLessThanOrEqual(1);
+	expect(Math.abs(after.y - before.y)).toBeLessThanOrEqual(1);
+});
+
+test('the page contents sidebar has no right padding', async ({ page }) => {
+	await page.goto('/en/dlg/replace_in_files/');
+	await expect(page.locator('#right_sidebar')).toHaveCSS('padding-right', '0px');
+});
+
 test('resizing the window does not change the page contents state', async ({ page }) => {
 	const panel = page.locator('#right_sidebar');
 	const showButton = page.locator('#show_right_sidebar');
