@@ -196,6 +196,11 @@ describe('search headings', () => {
 		}
 	});
 
+	test('keeps an h1 that reads like a boilerplate label', () => {
+		expect(render('# Macros\n')).toContain('<h1 id="macros">Macros</h1>');
+		expect(render('# マクロ\n')).not.toContain('data-pagefind-ignore');
+	});
+
 	test('keeps a topical heading in the search index', () => {
 		expect(render('## Summary\n')).toContain('<h2 id="summary">Summary</h2>');
 	});

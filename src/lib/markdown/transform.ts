@@ -323,12 +323,13 @@ const assignHeadingIds = (tree: HelpHastTree): PageHeading[] => {
 			continue;
 		}
 		const assignment = assignments[index];
+		const level = headingLevel(record.node);
 		const properties: Record<string, unknown> = { ...record.node.properties, id: assignment.id };
-		if (isBoilerplateSearchHeading(record.text)) {
+		if (isBoilerplateSearchHeading(record.text, level)) {
 			properties['data-pagefind-ignore'] = '';
 		}
 		record.node.properties = properties;
-		headings.push({ level: headingLevel(record.node), text: record.text, id: assignment.id });
+		headings.push({ level, text: record.text, id: assignment.id });
 		const spanIds: string[] = [];
 		if (assignment.spanId !== null) {
 			spanIds.push(assignment.spanId);
