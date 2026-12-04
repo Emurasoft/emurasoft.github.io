@@ -54,7 +54,7 @@ const unescapeXml = (value: string): string => {
 const sitemapPageUrls = (text: string): string[] => {
 	const locs: string[] = [];
 	for (const match of text.matchAll(/<loc>([^<]*)<\/loc>/g)) {
-		const loc = unescapeXml(match[1] ?? '').trim();
+		const loc = unescapeXml(match[1]).trim();
 		const path = loc.split(/[?#]/, 1)[0].toLowerCase();
 		if (loc !== '' && !path.endsWith('.xml')) {
 			locs.push(loc);

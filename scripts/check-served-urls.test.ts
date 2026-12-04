@@ -32,10 +32,7 @@ afterEach(() => {
 
 describe('findProblems', () => {
 	test('reports a sitemap entry that points at a noindex page', async () => {
-		write(
-			'en/sitemap.xml',
-			sitemap(['https://help.emeditor.com/en/foo', 'https://help.emeditor.com/en/search']),
-		);
+		write('en/sitemap.xml', sitemap(['https://help.emeditor.com/en/foo', 'https://help.emeditor.com/en/search']));
 		write('en/foo.html', page('https://help.emeditor.com/en/foo'));
 		write('en/search.html', page('https://help.emeditor.com/en/search', true));
 
@@ -58,10 +55,7 @@ describe('findProblems', () => {
 	});
 
 	test('still reports a served link that names a .html file', async () => {
-		write(
-			'en/page.html',
-			page('https://help.emeditor.com/en/page', false, '<a href="/en/other.html">Other</a>'),
-		);
+		write('en/page.html', page('https://help.emeditor.com/en/page', false, '<a href="/en/other.html">Other</a>'));
 
 		const { problems } = await findProblems(root);
 
