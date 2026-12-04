@@ -19,6 +19,8 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v6
         with:
+          # Last-updated dates come from Git history; a shallow clone has none.
+          fetch-depth: 0
           persist-credentials: false
       - name: Set up Bun
         uses: oven-sh/setup-bun@v2
