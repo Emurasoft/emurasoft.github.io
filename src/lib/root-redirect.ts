@@ -20,6 +20,7 @@ export const rootRedirectTarget = (language: string | undefined): string => {
 };
 
 const TRADITIONAL_CHINESE_SUBTAGS = new Set(['hant', 'tw', 'hk', 'mo']);
+const QUALITY_PARAMETER = /^\s*q\s*=\s*(.*)$/i;
 
 /** Map one BCP 47 language tag to a Help language prefix, or null when the Help does not serve it. */
 const langTagTarget = (tag: string): string | null => {
@@ -34,7 +35,7 @@ const langTagTarget = (tag: string): string | null => {
 		return '/en/';
 	}
 	if (primary === 'zh') {
-		if (second !== undefined && TRADITIONAL_CHINESE_SUBTAGS.has(second)) {
+		if (TRADITIONAL_CHINESE_SUBTAGS.has(second)) {
 			return '/zh-tw/';
 		}
 		return '/zh-cn/';
@@ -56,11 +57,11 @@ const parsePreference = (entry: string, order: number): LanguagePreference | nul
 	}
 	let quality = 1;
 	for (const parameter of parameters) {
-		const [rawName, rawValue] = parameter.split('=');
-		if (rawName.trim().toLowerCase() !== 'q') {
+		const match = QUALITY_PARAMETER.exec(parameter);
+		if (match === null) {
 			continue;
 		}
-		const parsed = Number.parseFloat((rawValue ?? '').trim());
+		const parsed = Number.parseFloat(match[1].trim());
 		if (Number.isFinite(parsed)) {
 			quality = parsed;
 		}

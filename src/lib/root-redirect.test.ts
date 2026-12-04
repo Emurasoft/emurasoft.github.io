@@ -1,10 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import {
-	DEFAULT_ROOT_REDIRECT,
-	ROOT_REDIRECTS,
-	acceptLanguageTarget,
-	rootRedirectTarget,
-} from './root-redirect';
+import { DEFAULT_ROOT_REDIRECT, ROOT_REDIRECTS, acceptLanguageTarget, rootRedirectTarget } from './root-redirect';
 
 describe('rootRedirectTarget', () => {
 	test('maps every baseline browser language', () => {
@@ -40,7 +35,7 @@ describe('acceptLanguageTarget', () => {
 	});
 
 	test('maps exact and regional language tags', () => {
-		const cases: Array<[string, string]> = [
+		const cases: [string, string][] = [
 			['ja', '/ja/'],
 			['ja-JP', '/ja/'],
 			['ja-JP-mac', '/ja/'],
