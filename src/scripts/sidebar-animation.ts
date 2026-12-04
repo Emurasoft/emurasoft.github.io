@@ -3,9 +3,9 @@ import { animate } from 'motion';
 /**
  * Slides a navigation panel between its open and closed states.
  *
- * The app lays out the two panels differently. The left rail is fixed on wide
- * screens and sits in normal flow above the content on phones; the right rail
- * is fixed at every width. A fixed panel slides horizontally and the article
+ * The app lays out the two panels differently. The left rail is fixed at every
+ * width; the right rail is fixed on wide screens and sits in normal flow above
+ * the content on phones. A fixed panel slides horizontally and the article
  * refills the space it leaves; the in-flow panel expands by height so the
  * content below moves with it.
  */
