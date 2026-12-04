@@ -162,6 +162,37 @@ describe('rewriteHtml', () => {
 		expect(problems).toEqual([{ file: 'en/index.html', url: '', reason: 'inline-module' }]);
 	});
 
+	test('removes the head tags that point at the live site', () => {
+		const problems: OfflineProblem[] = [];
+		const head = [
+			'<meta charset="utf-8">',
+			'<meta name="viewport" content="width=device-width, initial-scale=1.0">',
+			'<meta name="description" content="Page – EmEditor Help">',
+			'<meta name="robots" content="noindex">',
+			'<link rel="canonical" href="https://help.emeditor.com/en/index">',
+			'<link rel="alternate" hreflang="en" href="https://help.emeditor.com/en/index">',
+			'<link rel="alternate" hreflang="x-default" href="https://help.emeditor.com/en/index">',
+			'<meta property="og:title" content="Page – EmEditor Help">',
+			'<meta property="og:locale:alternate" content="ja_JP">',
+			'<meta name="twitter:card" content="summary">',
+			'<link rel="icon" href="/en/_static/logo.svg">',
+			'<link rel="stylesheet" href="/_astro/x.css">',
+		].join('');
+		const html = rewriteHtml(`<head>${head}</head>`, 'en/index.html', ctx, problems);
+		const root = parse(html);
+		const metas = root.querySelectorAll('meta');
+		expect(metas.some((meta) => (meta.getAttribute('property') ?? '').startsWith('og:'))).toBe(false);
+		expect(metas.some((meta) => (meta.getAttribute('name') ?? '').startsWith('twitter:'))).toBe(false);
+		const links = root.querySelectorAll('link');
+		expect(links.some((link) => link.getAttribute('rel') === 'canonical')).toBe(false);
+		expect(links.some((link) => link.getAttribute('rel') === 'alternate')).toBe(false);
+		expect(root.querySelector('meta[name="description"]')).not.toBeNull();
+		expect(root.querySelector('meta[name="robots"]')).not.toBeNull();
+		expect(root.querySelector('link[rel="icon"]')?.getAttribute('href')).toBe('_static/logo.svg');
+		expect(root.querySelector('link[rel="stylesheet"]')?.getAttribute('href')).toBe('_astro/x.css');
+		expect(problems).toEqual([]);
+	});
+
 	test('removes the language dropdown', () => {
 		const problems: OfflineProblem[] = [];
 		const html = rewriteHtml(

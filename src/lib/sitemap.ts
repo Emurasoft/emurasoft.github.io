@@ -1,10 +1,11 @@
 import { lastmodFor } from './git-dates';
 import { canonicalUrl } from './help-url';
-import { LANGS, type Lang } from './langs';
-import { getDocnames, hasDocname } from './site';
+import { type Lang } from './langs';
+import { getDocnames } from './site';
+import { translationLinks, xDefaultHref } from './translations';
 
 export interface SitemapAlternate {
-	lang: Lang;
+	lang: Lang | 'x-default';
 	href: string;
 }
 
@@ -25,11 +26,13 @@ export const sitemapUrls = async (lang: Lang): Promise<SitemapUrl[]> => {
 };
 
 const buildUrl = async (lang: Lang, docname: string): Promise<SitemapUrl> => {
-	const alternates: SitemapAlternate[] = [];
-	for (const other of LANGS) {
-		if (hasDocname(other, docname)) {
-			alternates.push({ lang: other, href: canonicalUrl(other, docname) });
-		}
+	const alternates: SitemapAlternate[] = translationLinks(docname).map((translation) => ({
+		lang: translation.lang,
+		href: translation.href,
+	}));
+	const xDefault = xDefaultHref(docname);
+	if (xDefault !== null) {
+		alternates.push({ lang: 'x-default', href: xDefault });
 	}
 	return {
 		loc: canonicalUrl(lang, docname),
