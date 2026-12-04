@@ -14,7 +14,7 @@ import type { HelpHastNode, HelpHastTree } from './transform';
 
 const PLAIN_LANGUAGES = new Set(['text', 'plaintext', 'txt', 'plain']);
 // Shiki calls VBScript `vb`; the Help content uses the `vbscript` fence name.
-const LANGUAGE_ALIASES: Record<string, string> = { vbscript: 'vb' };
+const LANGUAGE_ALIASES: Record<string, string | undefined> = { vbscript: 'vb' };
 const THEMES = { light: 'github-light', dark: 'github-dark' };
 const LANGUAGE_CLASS = /^language-(.+)$/;
 const SIMPLE_LANGUAGE = /^[a-z0-9+#.-]+$/i;
