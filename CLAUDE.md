@@ -19,6 +19,14 @@ Styling uses Tailwind CSS v4 through the `@tailwindcss/vite` plugin. Compose uti
 
 UI strings (everything except the Help Markdown) live in `src/i18n/<lang>.toml`, one file per language, plus `src/i18n/shared.toml` for values that are not keyed by page language. Add or change a key in all five language files, then run `bun run check:i18n`; `bun run build` runs the same validator through the `prebuild` script.
 
+# Markdown images
+
+Every Markdown image must have alt text. Write `![Clear All Bookmarks](../../images/bookmarkclear.webp)`, never `![](...)`, and make the text a short phrase in the page's language that describes the command, dialog box, or screenshot rather than the file name or the image pixels.
+
+The one exception is a decorative icon that sits immediately before its command link, such as `![](../../images/filenew.webp)[New Text](../../cmd/file/file_new)`. Leave its alt empty so a screen reader does not announce the command twice.
+
+`bun run check:alt-text` fails when a Markdown image has an empty alt and is not immediately followed by a link.
+
 # Build instructions
 
 The site is built with Bun: run `bun install --frozen-lockfile`, then `bun run build`, which writes `dist/web`.
