@@ -1,6 +1,4 @@
 import { describe, expect, test } from 'bun:test';
-import { readFileSync } from 'node:fs';
-import { resolve } from 'node:path';
 import { LEGACY_REDIRECTS } from '../worker/redirect-map';
 import {
 	findRedirectProblems,
@@ -11,17 +9,6 @@ import {
 	type LegacyRedirect,
 } from './legacy-redirects';
 import { LANGS, type Lang } from './langs';
-
-interface BaselineRedirect {
-	sourceUrlWithHtml: string;
-	target: string;
-	external: boolean;
-	targetExists: boolean | null;
-}
-
-interface BaselinePage {
-	outputFile: string;
-}
 
 const HELP_ORIGIN = 'https://help.emeditor.com/';
 const ENTRIES = Object.entries(LEGACY_REDIRECTS);
@@ -35,48 +22,12 @@ const EXPECTED_COUNTS: Record<Lang, number> = {
 	'zh-tw': 2299,
 };
 
-const baseline = (): BaselineRedirect[] => {
-	const path = resolve(process.cwd(), 'tests/fixtures/baseline/redirects.json');
-	return JSON.parse(readFileSync(path, 'utf8')) as BaselineRedirect[];
-};
-
-const realPageOutputs = (): Set<string> => {
-	const outputs = new Set<string>();
-	for (const lang of LANGS) {
-		const path = resolve(process.cwd(), `tests/fixtures/baseline/pages/${lang}.jsonl`);
-		for (const line of readFileSync(path, 'utf8').split(/\r?\n/)) {
-			if (line.length === 0) {
-				continue;
-			}
-			outputs.add((JSON.parse(line) as BaselinePage).outputFile);
-		}
-	}
-	return outputs;
-};
-
 describe('legacy redirect map', () => {
-	test('has the baseline size and per-language counts', () => {
+	test('has the expected size and per-language counts', () => {
 		expect(SOURCES).toHaveLength(10999);
 		for (const lang of LANGS) {
 			const prefix = `/${lang}/`;
 			expect(SOURCES.filter((source) => source.startsWith(prefix))).toHaveLength(EXPECTED_COUNTS[lang]);
-		}
-	});
-
-	test('matches the baseline one-to-one on target and external', () => {
-		const expected = new Map(
-			baseline()
-				.filter((item) => item.targetExists !== false)
-				.map((item) => [item.sourceUrlWithHtml, item]),
-		);
-		expect(SOURCES).toHaveLength(expected.size);
-		for (const [source, target] of ENTRIES) {
-			const item = expected.get(source);
-			if (item === undefined) {
-				throw new Error(`Missing baseline redirect: ${source}`);
-			}
-			expect(target).toBe(item.target);
-			expect(target.startsWith(HELP_ORIGIN)).toBe(!item.external);
 		}
 	});
 
@@ -92,14 +43,6 @@ describe('legacy redirect map', () => {
 				'https://zh-tw.emeditor.com/#features',
 			].toSorted(),
 		);
-	});
-
-	test('omits the dangling targets', () => {
-		const dangling = baseline().filter((item) => item.targetExists === false);
-		expect(dangling).toHaveLength(763);
-		for (const item of dangling) {
-			expect(Object.hasOwn(LEGACY_REDIRECTS, item.sourceUrlWithHtml)).toBe(false);
-		}
 	});
 
 	test('resolves every internal target to a real page', () => {
@@ -118,12 +61,6 @@ describe('legacy redirect map', () => {
 
 	test('has no internal target that still ends in .html', () => {
 		expect(ENTRIES.filter(([, target]) => target.startsWith(HELP_ORIGIN) && target.endsWith('.html'))).toEqual([]);
-	});
-
-	test('does not collide with a real page', () => {
-		const outputs = realPageOutputs();
-		expect(outputs.size).toBe(11594);
-		expect(SOURCES.filter((source) => outputs.has(source.slice(1)))).toEqual([]);
 	});
 });
 

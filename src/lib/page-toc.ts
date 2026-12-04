@@ -55,29 +55,6 @@ export const buildPageTocTree = (items: readonly PageTocItem[]): PageTocNode[] =
 	return roots;
 };
 
-/**
- * Drop entries with no text and give the surviving entries the levels they
- * would have if the empty headings had never been in the document. The
- * surviving entries keep their relative order, so the outline stack runs over
- * their original levels just as it did when the list was built.
- */
-export const removeEmptyTocEntries = (items: readonly PageTocItem[]): PageTocItem[] => {
-	const out: PageTocItem[] = [];
-	const openLevels: number[] = [];
-	for (const item of items) {
-		if (normalizeHeadingText(item.text) === '') {
-			continue;
-		}
-		while (openLevels.length > 0 && openLevels[openLevels.length - 1] >= item.level) {
-			openLevels.pop();
-		}
-		const level = openLevels.length + 1;
-		openLevels.push(item.level);
-		out.push({ level, text: item.text, href: item.href });
-	}
-	return out;
-};
-
 const normalizeHeadingText = (text: string): string => {
 	return text.replaceAll(/\s+/g, ' ').trim();
 };
