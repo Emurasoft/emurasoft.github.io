@@ -1,8 +1,13 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
-import { EXPECTED_REDIRECTS, type PageFact, type RedirectFact } from './baseline/types';
-import { findRedirectProblems, toLegacyRedirect, type LegacyRedirect } from '../src/lib/legacy-redirects';
-import { LANGS, type Lang } from '../src/lib/langs';
+import { type PageFact, type RedirectFact } from './baseline/types';
+import {
+	findRedirectProblems,
+	legacyTargetExists,
+	toLegacyRedirect,
+	type LegacyRedirect,
+} from '../src/lib/legacy-redirects';
+import { isLang, LANGS, type Lang } from '../src/lib/langs';
 
 const ROOT = resolve(import.meta.dir, '..');
 const SOURCE_ROOT = join(ROOT, '_add_to_build');
@@ -13,7 +18,8 @@ const BASELINE_PATH = join(ROOT, 'tests/fixtures/baseline/redirects.json');
 const PAGES_ROOT = join(ROOT, 'tests/fixtures/baseline/pages');
 
 const main = (): void => {
-	const redirects = readRedirects();
+	const all = readRedirects();
+	const redirects = all.filter((redirect) => legacyTargetExists(redirect.target));
 	verifyAgainstBaseline(redirects);
 	const problems = findRedirectProblems(redirects, readRealOutputs());
 	if (problems.length > 0) {
@@ -22,7 +28,10 @@ const main = (): void => {
 	mkdirSync(dirname(MAP_PATH), { recursive: true });
 	writeFileSync(MAP_PATH, renderMap(redirects));
 	const counts = LANGS.map((lang) => `${lang} ${countByLang(redirects).get(lang) ?? 0}`).join(', ');
-	console.log(`Wrote ${redirects.length} legacy redirects to src/worker/redirect-map.ts (${counts}).`);
+	const dropped = all.length - redirects.length;
+	console.log(
+		`Wrote ${redirects.length} legacy redirects to src/worker/redirect-map.ts (${counts}; dropped ${dropped} with missing targets).`,
+	);
 };
 
 const renderMap = (redirects: readonly LegacyRedirect[]): string => {
@@ -33,9 +42,12 @@ const renderMap = (redirects: readonly LegacyRedirect[]): string => {
 };
 
 const readRedirects = (): LegacyRedirect[] => {
+	if (process.argv.includes('--from-baseline')) {
+		return readBaselineRedirects();
+	}
 	if (!existsSync(SOURCE_ROOT)) {
 		throw new Error(
-			'Missing legacy redirect source tree: _add_to_build. Step 9 generates the map once; the committed map is the build input.',
+			'Missing legacy redirect source tree: _add_to_build. Pass --from-baseline to rebuild from tests/fixtures/baseline/redirects.json.',
 		);
 	}
 	const redirects: LegacyRedirect[] = [];
@@ -58,19 +70,26 @@ const readRedirects = (): LegacyRedirect[] => {
 	return redirects;
 };
 
+/** Rebuild the redirect set from the frozen Sphinx baseline instead of `_add_to_build`. */
+const readBaselineRedirects = (): LegacyRedirect[] => {
+	const baseline = JSON.parse(readFileSync(BASELINE_PATH, 'utf8')) as RedirectFact[];
+	return baseline.map((item) => {
+		if (!isLang(item.lang)) {
+			throw new Error(`Unknown language in baseline redirect: ${item.lang}`);
+		}
+		return {
+			lang: item.lang,
+			source: item.sourceUrlWithHtml,
+			target: item.target,
+			external: item.external,
+		};
+	});
+};
+
 const verifyAgainstBaseline = (redirects: readonly LegacyRedirect[]): void => {
 	const baseline = JSON.parse(readFileSync(BASELINE_PATH, 'utf8')) as RedirectFact[];
 	const expected = new Map(baseline.map((item) => [item.sourceUrlWithHtml, item]));
-	if (expected.size !== redirects.length) {
-		throw new Error(`Legacy redirect count ${redirects.length}, baseline ${expected.size}`);
-	}
-	const counts = countByLang(redirects);
-	for (const lang of LANGS) {
-		const actual = counts.get(lang) ?? 0;
-		if (actual !== EXPECTED_REDIRECTS[lang]) {
-			throw new Error(`Legacy redirects ${lang}: ${actual}, expected ${EXPECTED_REDIRECTS[lang]}`);
-		}
-	}
+	const generated = new Set<string>();
 	for (const redirect of redirects) {
 		const item = expected.get(redirect.source);
 		if (item === undefined) {
@@ -79,10 +98,13 @@ const verifyAgainstBaseline = (redirects: readonly LegacyRedirect[]): void => {
 		if (item.target !== redirect.target || item.external !== redirect.external) {
 			throw new Error(`Legacy redirect differs from baseline: ${redirect.source}`);
 		}
-		expected.delete(redirect.source);
+		generated.add(redirect.source);
 	}
-	if (expected.size > 0) {
-		throw new Error(`Baseline redirect missing from manifest: ${[...expected.keys()][0]}`);
+	// Entries the baseline marks as missing may still be kept when the content
+	// tree has the page, so only require the known-good entries to be present.
+	const missing = baseline.find((item) => item.targetExists !== false && !generated.has(item.sourceUrlWithHtml));
+	if (missing !== undefined) {
+		throw new Error(`Baseline redirect missing from manifest: ${missing.sourceUrlWithHtml}`);
 	}
 };
 

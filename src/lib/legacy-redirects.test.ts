@@ -2,7 +2,14 @@ import { describe, expect, test } from 'bun:test';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { LEGACY_REDIRECTS } from '../worker/redirect-map';
-import { findRedirectProblems, parseLegacyTarget, toLegacyRedirect, type LegacyRedirect } from './legacy-redirects';
+import {
+	findRedirectProblems,
+	internalTargetDocname,
+	legacyTargetExists,
+	parseLegacyTarget,
+	toLegacyRedirect,
+	type LegacyRedirect,
+} from './legacy-redirects';
 import { LANGS, type Lang } from './langs';
 
 interface BaselineRedirect {
@@ -21,11 +28,11 @@ const ENTRIES = Object.entries(LEGACY_REDIRECTS);
 const SOURCES = Object.keys(LEGACY_REDIRECTS);
 
 const EXPECTED_COUNTS: Record<Lang, number> = {
-	en: 2489,
-	ja: 2489,
+	en: 2299,
+	ja: 2299,
 	ko: 1805,
-	'zh-cn': 2489,
-	'zh-tw': 2490,
+	'zh-cn': 2297,
+	'zh-tw': 2299,
 };
 
 const baseline = (): BaselineRedirect[] => {
@@ -49,7 +56,7 @@ const realPageOutputs = (): Set<string> => {
 
 describe('legacy redirect map', () => {
 	test('has the baseline size and per-language counts', () => {
-		expect(SOURCES).toHaveLength(11762);
+		expect(SOURCES).toHaveLength(10999);
 		for (const lang of LANGS) {
 			const prefix = `/${lang}/`;
 			expect(SOURCES.filter((source) => source.startsWith(prefix))).toHaveLength(EXPECTED_COUNTS[lang]);
@@ -57,7 +64,11 @@ describe('legacy redirect map', () => {
 	});
 
 	test('matches the baseline one-to-one on target and external', () => {
-		const expected = new Map(baseline().map((item) => [item.sourceUrlWithHtml, item]));
+		const expected = new Map(
+			baseline()
+				.filter((item) => item.targetExists !== false)
+				.map((item) => [item.sourceUrlWithHtml, item]),
+		);
 		expect(SOURCES).toHaveLength(expected.size);
 		for (const [source, target] of ENTRIES) {
 			const item = expected.get(source);
@@ -83,11 +94,20 @@ describe('legacy redirect map', () => {
 		);
 	});
 
-	test('preserves the dangling targets', () => {
+	test('omits the dangling targets', () => {
 		const dangling = baseline().filter((item) => item.targetExists === false);
 		expect(dangling).toHaveLength(763);
 		for (const item of dangling) {
-			expect(Object.hasOwn(LEGACY_REDIRECTS, item.sourceUrlWithHtml)).toBe(true);
+			expect(Object.hasOwn(LEGACY_REDIRECTS, item.sourceUrlWithHtml)).toBe(false);
+		}
+	});
+
+	test('resolves every internal target to a real page', () => {
+		for (const [, target] of ENTRIES) {
+			if (!target.startsWith(HELP_ORIGIN)) {
+				continue;
+			}
+			expect(legacyTargetExists(target)).toBe(true);
 		}
 	});
 
@@ -152,6 +172,56 @@ describe('toLegacyRedirect', () => {
 
 	test('rejects a meta refresh with no url', () => {
 		expect(() => parseLegacyTarget('<meta http-equiv="refresh" content="0">')).toThrow('no url= in meta refresh');
+	});
+});
+
+describe('legacyTargetExists', () => {
+	test('keeps an external target', () => {
+		expect(legacyTargetExists('https://zh-cn.emeditor.com/#features')).toBe(true);
+	});
+
+	test('accepts an existing leaf page', () => {
+		expect(legacyTargetExists('https://help.emeditor.com/en/cmd/csv/align_center')).toBe(true);
+	});
+
+	test('rejects a missing page', () => {
+		expect(legacyTargetExists('https://help.emeditor.com/en/cmd/edit/right_word_end')).toBe(false);
+	});
+
+	test('accepts a section page with a trailing slash', () => {
+		expect(legacyTargetExists('https://help.emeditor.com/en/cmd/bookmarks/')).toBe(true);
+	});
+
+	test('accepts a language home page', () => {
+		expect(legacyTargetExists('https://help.emeditor.com/en/')).toBe(true);
+	});
+
+	test('accepts a reserved route', () => {
+		expect(legacyTargetExists('https://help.emeditor.com/en/search')).toBe(true);
+	});
+});
+
+describe('internalTargetDocname', () => {
+	test('maps a leaf target to its docname', () => {
+		expect(internalTargetDocname('https://help.emeditor.com/en/cmd/csv/align_center')).toEqual({
+			lang: 'en',
+			docname: 'cmd/csv/align_center',
+		});
+	});
+
+	test('maps a section target to its index docname', () => {
+		expect(internalTargetDocname('https://help.emeditor.com/ja/cmd/bookmarks/')).toEqual({
+			lang: 'ja',
+			docname: 'cmd/bookmarks/index',
+		});
+	});
+
+	test('maps a language home to index', () => {
+		expect(internalTargetDocname('https://help.emeditor.com/en/')).toEqual({ lang: 'en', docname: 'index' });
+	});
+
+	test('returns null for an external target', () => {
+		expect(internalTargetDocname('https://zh-cn.emeditor.com/#features')).toBeNull();
 	});
 });
 
