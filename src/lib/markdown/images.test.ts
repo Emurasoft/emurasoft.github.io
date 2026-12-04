@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { imageAssetUrl, rewriteImageUrl } from './images';
+import { imageAssetUrl, rewriteImageUrl, servedImageBasename } from './images';
 
 const rewrite = (src: string, options: { allowlist?: Set<string>; exists?: boolean } = {}): string => {
 	return rewriteImageUrl(src, 'en', 'guide/page', options.allowlist ?? new Set<string>(), () => options.exists ?? true);
@@ -53,5 +53,27 @@ describe('imageAssetUrl', () => {
 		expect(imageAssetUrl('../page', 'en', () => true)).toBeNull();
 		expect(imageAssetUrl('https://example.com/foo.png', 'en', () => true)).toBeNull();
 		expect(imageAssetUrl('/en/_images/foo.png', 'en', () => true)).toBeNull();
+	});
+});
+
+describe('servedImageBasename', () => {
+	test('returns the basename for the page language', () => {
+		expect(servedImageBasename('/en/_images/foo.png', 'en')).toBe('foo.png');
+	});
+
+	test('strips query and fragment', () => {
+		expect(servedImageBasename('/en/_images/foo.png?v=1#part', 'en')).toBe('foo.png');
+	});
+
+	test('decodes an encoded name', () => {
+		expect(servedImageBasename('/en/_images/foo%20bar.png', 'en')).toBe('foo bar.png');
+	});
+
+	test('returns null for another language, an external URL, a relative path, and a nested path', () => {
+		expect(servedImageBasename('/ja/_images/foo.png', 'en')).toBeNull();
+		expect(servedImageBasename('https://example.com/foo.png', 'en')).toBeNull();
+		expect(servedImageBasename('../../images/foo.png', 'en')).toBeNull();
+		expect(servedImageBasename('/en/_images/sub/foo.png', 'en')).toBeNull();
+		expect(servedImageBasename('/en/_images/', 'en')).toBeNull();
 	});
 });
