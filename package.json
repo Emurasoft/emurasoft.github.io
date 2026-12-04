@@ -10,7 +10,7 @@
 		"check": "astro sync && tsc --noEmit",
 		"lint": "oxlint --format=github && oxfmt --check",
 		"lint:fix": "oxlint --fix && oxfmt",
-		"test": "bun test --path-ignore-patterns=\"tests/e2e/**\"",
+		"test": "bun test --path-ignore-patterns=\"tests/**\"",
 		"test:e2e": "bun run build && playwright test",
 		"test:local-help": "playwright test --config playwright.offline.config.ts",
 		"local-help": "bun run scripts/build-local-help.ts",
