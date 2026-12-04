@@ -1,6 +1,7 @@
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { parse } from 'node-html-parser';
+import { removeEmptyTocEntries } from '../src/lib/page-toc';
 import { parseSidebarNavSource, type SidebarNode } from '../src/lib/sidebar-nav';
 import { extractGenerated, extractLocalized, extractSitemap } from './baseline/extract';
 import { readSidebar } from './baseline/nav';
@@ -99,13 +100,25 @@ const checkPages = async (rootDir: string, lang: Lang, pages: readonly PageFact[
 			const actual = extractAstroPage(lang, expected.outputFile, html, expected.orphan);
 			for (const field of PAGE_FIELDS) {
 				if (field === 'headings') {
+					// Sphinx rendered a heading for a `##` line with no text; the
+					// pipeline drops it, so the expected list is filtered first and
+					// the arrays stay aligned position by position.
+					const expectedHeadings = expected.headings.filter((heading) => heading.text !== '');
 					compareField(
 						problems,
 						expected.outputFile,
 						field,
-						resolveHeadingIds(expected.headings, actual.headings, expected.pageToc),
+						resolveHeadingIds(expectedHeadings, actual.headings, expected.pageToc),
 						actual.headings,
 					);
+					continue;
+				}
+				if (field === 'pageToc') {
+					let expectedToc = expected.pageToc;
+					if (expectedToc !== null) {
+						expectedToc = removeEmptyTocEntries(expectedToc);
+					}
+					compareField(problems, expected.outputFile, field, expectedToc, actual.pageToc);
 					continue;
 				}
 				if (field === 'images') {
