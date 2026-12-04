@@ -1,5 +1,19 @@
 import { describe, expect, test } from 'bun:test';
-import { buildBookStructure, deriveChapterDocnames, pageDepth } from './pdf-book';
+import {
+	buildBookStructure,
+	deriveChapterDocnames,
+	formatCoverDate,
+	pageDepth,
+	type PageTarget,
+	rewriteCrossPageLinks,
+	rewritePageHtml,
+} from './pdf-book';
+
+const PAGE = { docname: 'notice/index', title: 'Notices', depth: 1, chapter: true, anchor: 'page-0001' };
+
+function target(anchor: string, ids: readonly string[]): PageTarget {
+	return { anchor, ids: new Set(ids) };
+}
 
 describe('deriveChapterDocnames', () => {
 	test('demotes a top-level page reachable through a regular child', () => {
@@ -147,5 +161,82 @@ describe('English book structure', () => {
 		]);
 		expect(pages.map((page) => page.anchor)).toEqual(['page-0001', 'page-0002', 'page-0003', 'page-0004', 'page-0005']);
 		expect(chapters.map((chapter) => chapter.docname)).toEqual(['notice/index', 'howto/index']);
+	});
+});
+
+describe('rewritePageHtml', () => {
+	test('prefixes ids and retargets fragments', () => {
+		const { html, ids } = rewritePageHtml(
+			'<h1 id="notices">Notices</h1><a href="#notices">a</a><a href="#missing">b</a><a name="target"></a><a href="#target">c</a>',
+			PAGE,
+		);
+		expect(html).toContain('id="page-0001-notices"');
+		expect(html).toContain('href="#page-0001-notices"');
+		expect(html).toContain('href="#page-0001"');
+		expect(html).toContain('id="page-0001-target"');
+		expect(html).not.toContain('name="target"');
+		expect(ids.has('notices')).toBe(true);
+		expect(ids.has('target')).toBe(true);
+	});
+
+	test('makes images and static files relative to the book', () => {
+		const { html, images, staticFiles } = rewritePageHtml(
+			'<img src="/en/_images/foo.png" alt=""><img src="/en/_static/nav.js" alt=""><a href="/en/_images/foo.png">a</a><img src="https://example.com/a.png" alt="">',
+			PAGE,
+		);
+		expect(html).toContain('src="images/foo.png"');
+		expect(html).toContain('src="_static/nav.js"');
+		expect(html).toContain('href="images/foo.png"');
+		expect(html).toContain('src="https://example.com/a.png"');
+		expect(images).toEqual(['foo.png']);
+		expect(staticFiles).toEqual(['nav.js']);
+	});
+
+	test('leaves external, protocol-relative, and mail links alone', () => {
+		const source =
+			'<a href="https://example.com/">a</a><a href="//example.com/">b</a><a href="mailto:help@example.com">c</a>';
+		expect(rewritePageHtml(source, PAGE).html).toBe(source);
+	});
+});
+
+describe('rewriteCrossPageLinks', () => {
+	const targets = new Map<string, PageTarget>([
+		['/en/notice/index', target('page-0001', ['notices', 'target'])],
+		['/en/notice/range', target('page-0002', ['range'])],
+	]);
+
+	function rewrite(source: string): string {
+		return rewriteCrossPageLinks(source, targets);
+	}
+
+	test('resolves cross-page fragments, page links, and unknown fragments', () => {
+		expect(
+			rewrite(
+				'<a href="/en/notice/range#range">a</a><a href="/en/notice/index#missing">b</a><a href="/en/notice/index">c</a>',
+			),
+		).toBe('<a href="#page-0002-range">a</a><a href="#page-0001">b</a><a href="#page-0001">c</a>');
+	});
+
+	test('maps the language home to the table of contents', () => {
+		expect(rewrite('<a href="/en/">home</a>')).toBe('<a href="#toc">home</a>');
+	});
+
+	test('sends reserved and omitted pages to the live site', () => {
+		expect(rewrite('<a href="/en/search">a</a><a href="/en/genindex#x">b</a><a href="/en/404">c</a>')).toBe(
+			'<a href="https://help.emeditor.com/en/search">a</a>' +
+				'<a href="https://help.emeditor.com/en/genindex#x">b</a>' +
+				'<a href="https://help.emeditor.com/en/404">c</a>',
+		);
+	});
+
+	test('leaves non-Help links unchanged', () => {
+		const source = '<a href="https://example.com/en/">a</a><a href="#local">b</a><a href="relative">c</a>';
+		expect(rewrite(source)).toBe(source);
+	});
+});
+
+describe('formatCoverDate', () => {
+	test('matches the short month format', () => {
+		expect(formatCoverDate(new Date(2026, 10, 19))).toBe('Nov 19, 2026');
 	});
 });
