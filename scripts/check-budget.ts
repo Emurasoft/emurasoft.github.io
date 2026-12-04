@@ -1,5 +1,5 @@
 import { Glob } from 'bun';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import { extname, join, resolve } from 'node:path';
 
 const DEFAULT_ROOT = 'dist/web';
@@ -12,6 +12,7 @@ interface Counts {
 	redirectPages: number;
 	images: number;
 	otherAssets: number;
+	htmlBytes: number;
 }
 
 interface Timing {
@@ -69,10 +70,12 @@ const parseTiming = (text: string): Timing => {
 };
 
 const countFiles = async (rootDir: string): Promise<Counts> => {
-	const counts: Counts = { contentPages: 0, redirectPages: 0, images: 0, otherAssets: 0 };
+	const counts: Counts = { contentPages: 0, redirectPages: 0, images: 0, otherAssets: 0, htmlBytes: 0 };
 	for await (const relative of new Glob('**/*').scan({ cwd: rootDir, onlyFiles: true })) {
 		if (relative.toLowerCase().endsWith('.html')) {
-			const text = await Bun.file(join(rootDir, relative)).text();
+			const path = join(rootDir, relative);
+			counts.htmlBytes += statSync(path).size;
+			const text = await Bun.file(path).text();
 			if (REFRESH_PATTERN.test(text)) {
 				counts.redirectPages++;
 			} else {
@@ -122,6 +125,10 @@ const main = async (): Promise<void> => {
 	console.log(`Redirect pages: ${counts.redirectPages}`);
 	console.log(`Images: ${counts.images}`);
 	console.log(`Other assets: ${counts.otherAssets}`);
+	console.log(`HTML bytes: ${counts.htmlBytes}`);
+	if (counts.contentPages > 0) {
+		console.log(`Average HTML bytes per content page: ${Math.round(counts.htmlBytes / counts.contentPages)}`);
+	}
 	console.log(`Total files: ${total} (ceiling ${ceiling})`);
 	if (timing.elapsed !== null) {
 		console.log(`Build time: ${timing.elapsed}`);
