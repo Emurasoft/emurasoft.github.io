@@ -1,52 +1,74 @@
 import { expect, test } from './helpers';
+import type { Locator } from '@playwright/test';
 
 const MOBILE_VIEWPORT = { width: 412, height: 915 };
 const DESKTOP_VIEWPORT = { width: 1280, height: 800 };
+const SIDEBAR_WIDTH = 256;
+const SIDEBAR_MOBILE_WIDTH = 288;
+const SIDEBAR_BREAKPOINT = 768;
+
+/**
+ * The visible rail's left edge. A missing box reports NaN so a poll keeps
+ * waiting instead of comparing against a made-up number.
+ */
+async function navigationX(nav: Locator): Promise<number> {
+	const box = await nav.boundingBox();
+	return box === null ? Number.NaN : box.x;
+}
 
 test('the sidebar toggle hides and shows the sidebar', async ({ page }) => {
 	await page.goto('/en/cmd/');
 	const sidebar = page.locator('#sidebar');
+	const nav = page.locator('#sidebar > nav');
 	const showButton = page.locator('#show_sidebar');
-	if (await sidebar.isVisible()) {
+	if ((await sidebar.getAttribute('aria-hidden')) === 'false') {
 		await expect(showButton).toBeHidden();
 		await page.locator('#toggle_sidebar').click();
 	}
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
+	await expect(sidebar).toHaveAttribute('inert', '');
 	await expect(showButton).toBeVisible();
+	await expect.poll(() => navigationX(nav)).toBeLessThan(0);
 	await showButton.click();
-	await expect(sidebar).toBeVisible();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	await expect(sidebar).not.toHaveAttribute('inert');
 	await expect(showButton).toBeHidden();
+	await expect.poll(async () => Math.abs(await navigationX(nav))).toBeLessThanOrEqual(1);
 	await page.locator('#toggle_sidebar').click();
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 });
 
 test('the sidebar starts closed on mobile and open on desktop', async ({ page }) => {
 	const sidebar = page.locator('#sidebar');
+	const nav = page.locator('#sidebar > nav');
 	const showButton = page.locator('#show_sidebar');
+	const hideButton = page.locator('#toggle_sidebar');
 
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await page.goto('/en/cmd/');
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
+	await expect(sidebar).toHaveAttribute('inert', '');
 	await expect(showButton).toBeVisible();
 
-	// The opened mobile panel is a fixed drawer, not an in-flow panel.
+	// The opened mobile panel is a fixed sheet, not an in-flow panel.
 	await showButton.click();
-	await expect(sidebar).toBeVisible();
-	await expect(sidebar).toHaveCSS('position', 'fixed');
-	await expect(sidebar).toHaveCSS('width', '240px');
-	await page.locator('#toggle_sidebar').click();
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	await expect(nav).toHaveCSS('position', 'fixed');
+	await expect(nav).toHaveCSS('width', `${SIDEBAR_MOBILE_WIDTH}px`);
+	await expect.poll(async () => Math.abs(await navigationX(nav))).toBeLessThanOrEqual(1);
+	await hideButton.click();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.reload();
-	await expect(sidebar).toBeVisible();
-	await expect(sidebar).toHaveCSS('position', 'fixed');
-	await expect(sidebar).toHaveCSS('width', '240px');
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	await expect(nav).toHaveCSS('position', 'fixed');
+	await expect(nav).toHaveCSS('width', `${SIDEBAR_WIDTH}px`);
 	await expect(showButton).toBeHidden();
 
 	// The desktop rail keeps the hide button at the right of the panel.
-	const sidebarBox = await sidebar.boundingBox();
-	const hideBox = await page.locator('#toggle_sidebar').boundingBox();
+	const sidebarBox = await nav.boundingBox();
+	const hideBox = await hideButton.boundingBox();
 	if (sidebarBox === null || hideBox === null) {
 		throw new Error('Expected the sidebar and hide button bounding boxes');
 	}
@@ -55,6 +77,7 @@ test('the sidebar starts closed on mobile and open on desktop', async ({ page })
 
 test('the navigation opens over the content on mobile', async ({ page }) => {
 	const sidebar = page.locator('#sidebar');
+	const nav = page.locator('#sidebar > nav');
 	const showButton = page.locator('#show_sidebar');
 	const hideButton = page.locator('#toggle_sidebar');
 
@@ -66,26 +89,26 @@ test('the navigation opens over the content on mobile', async ({ page }) => {
 	}
 	await showButton.click();
 
-	await expect(sidebar).toBeVisible();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await expect(showButton).toBeHidden();
-	await expect(sidebar).toHaveCSS('position', 'fixed');
-	await expect(sidebar).toHaveCSS('width', '240px');
-	await expect(sidebar).toHaveCSS('border-right-width', '1px');
-	await expect(sidebar).toHaveCSS('border-bottom-width', '0px');
+	await expect(nav).toHaveCSS('position', 'fixed');
+	await expect(nav).toHaveCSS('width', `${SIDEBAR_MOBILE_WIDTH}px`);
+	await expect(nav).toHaveCSS('border-right-width', '1px');
+	await expect(nav).toHaveCSS('border-bottom-width', '0px');
 	// Let the slide settle before measuring, so the box is at its open position.
-	await expect(sidebar).toHaveCSS('transform', 'none');
+	await expect.poll(async () => Math.abs(await navigationX(nav))).toBeLessThanOrEqual(1);
 
-	const sidebarBox = await sidebar.boundingBox();
+	const sidebarBox = await nav.boundingBox();
 	const contentAfter = await page.locator('.document').boundingBox();
 	if (sidebarBox === null || contentAfter === null) {
 		throw new Error('Expected the sidebar and document bounding boxes');
 	}
 	expect(Math.abs(sidebarBox.x)).toBeLessThanOrEqual(1);
 	expect(sidebarBox.height).toBeGreaterThanOrEqual(MOBILE_VIEWPORT.height - 30);
-	// The drawer covers the page instead of pushing the article down.
+	// The sheet covers the page instead of pushing the article down.
 	expect(Math.abs(contentAfter.y - contentBefore.y)).toBeLessThanOrEqual(1);
 
-	// The hide button sits at the drawer's inner edge, on its right half.
+	// The hide button sits at the sheet's inner edge, on its right half.
 	const hideBox = await hideButton.boundingBox();
 	if (hideBox === null) {
 		throw new Error('Expected the hide button bounding box');
@@ -100,11 +123,47 @@ test('the mobile sidebar closes again', async ({ page }) => {
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await page.goto('/en/cmd/');
 	await showButton.click();
-	await expect(sidebar).toBeVisible();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 
 	await page.locator('#toggle_sidebar').click();
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await expect(showButton).toBeVisible();
+});
+
+test('tapping the mobile backdrop closes the navigation', async ({ page }) => {
+	const sidebar = page.locator('#sidebar');
+	const showButton = page.locator('#show_sidebar');
+
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.goto('/en/cmd/');
+	await showButton.click();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+
+	// The sheet is narrower than the viewport, so this lands on its backdrop.
+	await page.mouse.click(SIDEBAR_MOBILE_WIDTH + 60, 500);
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
+	await expect(showButton).toBeVisible();
+});
+
+test('the sidebar switches at the basecoat breakpoint', async ({ page }) => {
+	const sidebar = page.locator('#sidebar');
+	const nav = page.locator('#sidebar > nav');
+	const content = page.locator('.content');
+	const document = page.locator('.document');
+
+	await page.setViewportSize({ width: SIDEBAR_BREAKPOINT - 1, height: 900 });
+	await page.goto('/en/cmd/');
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
+	await expect(nav).toHaveCSS('width', `${SIDEBAR_MOBILE_WIDTH}px`);
+
+	await page.setViewportSize({ width: SIDEBAR_BREAKPOINT, height: 900 });
+	await page.reload();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	await expect(nav).toHaveCSS('width', `${SIDEBAR_WIDTH}px`);
+	await expect(content).toHaveCSS('margin-left', `${SIDEBAR_WIDTH}px`);
+	// The page contents panel still uses the site breakpoint, so its gutter is
+	// already gone at this width.
+	await expect(document).toHaveCSS('margin-right', '0px');
 });
 
 test('the navigation hide button stays put while the list scrolls', async ({ page }) => {
@@ -137,9 +196,9 @@ test('the mobile navigation hide button stays put while the list scrolls', async
 	const hideButton = page.locator('#toggle_sidebar');
 	const wrapper = page.locator('.sphinxsidebarwrapper');
 	await page.locator('#show_sidebar').click();
-	await expect(sidebar).toBeVisible();
-	// The drawer is fixed, so only its wrapper scrolls.
-	await expect(sidebar).toHaveCSS('transform', 'none');
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	// The rail is fixed, so only its wrapper scrolls.
+	await expect.poll(async () => Math.abs(await navigationX(page.locator('#sidebar > nav')))).toBeLessThanOrEqual(1);
 
 	const before = await hideButton.boundingBox();
 	if (before === null) {
@@ -160,7 +219,7 @@ test('the mobile navigation hide button stays put while the list scrolls', async
 
 test('the navigation sidebar has no right padding', async ({ page }) => {
 	await page.goto('/en/cmd/');
-	await expect(page.locator('#sidebar')).toHaveCSS('padding-right', '0px');
+	await expect(page.locator('#sidebar > nav')).toHaveCSS('padding-right', '0px');
 });
 
 test('opening the mobile page contents while scrolled down brings it into view', async ({ page }) => {
@@ -184,63 +243,64 @@ test('opening the mobile page contents while scrolled down brings it into view',
 
 test('resizing the window does not change the sidebar state', async ({ page }) => {
 	const sidebar = page.locator('#sidebar');
+	const nav = page.locator('#sidebar > nav');
 	const showButton = page.locator('#show_sidebar');
 
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await page.goto('/en/cmd/');
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 
 	// Closed on mobile stays closed when the window widens and narrows again.
 	await page.setViewportSize(DESKTOP_VIEWPORT);
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await expect(showButton).toBeVisible();
 	await page.setViewportSize(MOBILE_VIEWPORT);
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 
 	// Opened on mobile stays open when widened to the fixed rail and narrowed again.
 	await showButton.click();
-	await expect(sidebar).toBeVisible();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await page.setViewportSize(DESKTOP_VIEWPORT);
-	await expect(sidebar).toBeVisible();
-	await expect(sidebar).toHaveCSS('position', 'fixed');
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	await expect(nav).toHaveCSS('position', 'fixed');
 	await page.setViewportSize(MOBILE_VIEWPORT);
-	await expect(sidebar).toBeVisible();
-	await expect(sidebar).toHaveCSS('position', 'fixed');
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	await expect(nav).toHaveCSS('position', 'fixed');
 
 	// Hidden on mobile stays hidden when widened.
 	await page.locator('#toggle_sidebar').click();
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await page.setViewportSize(DESKTOP_VIEWPORT);
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await expect(showButton).toBeVisible();
 
 	// A desktop load opens it, and narrowing keeps it open.
 	await page.reload();
-	await expect(sidebar).toBeVisible();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await page.setViewportSize(MOBILE_VIEWPORT);
-	await expect(sidebar).toBeVisible();
-	await expect(sidebar).toHaveCSS('position', 'fixed');
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	await expect(nav).toHaveCSS('position', 'fixed');
 	await page.setViewportSize(DESKTOP_VIEWPORT);
-	await expect(sidebar).toBeVisible();
-	await expect(sidebar).toHaveCSS('position', 'fixed');
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	await expect(nav).toHaveCSS('position', 'fixed');
 });
 
 test('widening after opening on mobile keeps the desktop content clear of the sidebar', async ({ page }) => {
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.goto('/en/cmd/');
 	const sidebar = page.locator('#sidebar');
-	const content = page.locator('.document');
+	const content = page.locator('.content');
 
 	await page.locator('#toggle_sidebar').click();
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await page.locator('#show_sidebar').click();
-	await expect(sidebar).toBeVisible();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 
 	await page.setViewportSize(DESKTOP_VIEWPORT);
-	await expect(sidebar).toHaveCSS('position', 'fixed');
-	await expect(content).toHaveCSS('margin-left', '240px');
+	await expect(page.locator('#sidebar > nav')).toHaveCSS('position', 'fixed');
+	await expect(content).toHaveCSS('margin-left', `${SIDEBAR_WIDTH}px`);
 });
 
 test('the page contents toggle hides and shows the panel', async ({ page }) => {
@@ -415,11 +475,13 @@ test('the open navigation drawer covers the page contents panel', async ({ page 
 
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await page.goto('/en/cmd/csv/align_center');
-	await page.locator('#show_sidebar').click();
+	// Open the page contents first: the navigation backdrop covers the page,
+	// so its show button could not be tapped afterward.
 	await page.locator('#show_right_sidebar').click();
-	await expect(sidebar).toBeVisible();
+	await page.locator('#show_sidebar').click();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await expect(page.locator('#right_sidebar')).toBeVisible();
-	await expect(sidebar).toHaveCSS('transform', 'none');
+	await expect.poll(async () => (await page.locator('#sidebar > nav').boundingBox())?.x ?? -1).toBeLessThanOrEqual(1);
 
 	const drawerHit = await page.evaluate(() => {
 		const panel = document.getElementById('sidebar');
@@ -466,10 +528,11 @@ test('the navigation and page contents panels can both be open', async ({ page }
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await page.goto('/en/cmd/csv/align_center');
 
-	await page.locator('#show_sidebar').click();
+	// The navigation backdrop covers the page, so open the page contents first.
 	await page.locator('#show_right_sidebar').click();
+	await page.locator('#show_sidebar').click();
 
-	await expect(page.locator('#sidebar')).toBeVisible();
+	await expect(page.locator('#sidebar')).toHaveAttribute('aria-hidden', 'false');
 	await expect(page.locator('#right_sidebar')).toBeVisible();
 });
 
@@ -493,15 +556,15 @@ test('the sidebar controls announce whether the panel is open', async ({ page })
 	const showButton = page.locator('#show_sidebar');
 	const hideButton = page.locator('#toggle_sidebar');
 
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await expect(showButton).toHaveAttribute('aria-expanded', 'false');
 
 	await showButton.click();
-	await expect(sidebar).toBeVisible();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await expect(hideButton).toHaveAttribute('aria-expanded', 'true');
 
 	await hideButton.click();
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await expect(showButton).toHaveAttribute('aria-expanded', 'false');
 });
 
@@ -528,16 +591,16 @@ test('closing the desktop sidebar lets the content fill the space', async ({ pag
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.goto('/en/cmd/');
 	const sidebar = page.locator('#sidebar');
-	const content = page.locator('.document');
+	const content = page.locator('.content');
 
-	await expect(content).toHaveCSS('margin-left', '240px');
+	await expect(content).toHaveCSS('margin-left', `${SIDEBAR_WIDTH}px`);
 	await page.locator('#toggle_sidebar').click();
-	await expect(sidebar).toBeHidden();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await expect(content).toHaveCSS('margin-left', '0px');
 
 	await page.locator('#show_sidebar').click();
-	await expect(sidebar).toBeVisible();
-	await expect(content).toHaveCSS('margin-left', '240px');
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	await expect(content).toHaveCSS('margin-left', `${SIDEBAR_WIDTH}px`);
 });
 
 test('closing the page contents panel lets the content fill the space', async ({ page }) => {
@@ -561,15 +624,15 @@ test('reduced motion toggles the sidebar instantly', async ({ page }) => {
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.goto('/en/cmd/');
 	const sidebar = page.locator('#sidebar');
-	const content = page.locator('.document');
+	const content = page.locator('.content');
 
 	await page.locator('#toggle_sidebar').click();
-	expect(await sidebar.isHidden()).toBe(true);
+	expect(await sidebar.getAttribute('aria-hidden')).toBe('true');
 	expect(await content.evaluate((element) => window.getComputedStyle(element).marginLeft)).toBe('0px');
 
 	await page.locator('#show_sidebar').click();
-	expect(await sidebar.isVisible()).toBe(true);
-	expect(await content.evaluate((element) => window.getComputedStyle(element).marginLeft)).toBe('240px');
+	expect(await sidebar.getAttribute('aria-hidden')).toBe('false');
+	expect(await content.evaluate((element) => window.getComputedStyle(element).marginLeft)).toBe(`${SIDEBAR_WIDTH}px`);
 });
 
 test('the sidebar marks the current page', async ({ page }) => {
@@ -597,10 +660,15 @@ test('the breadcrumb trail is a labeled navigation region', async ({ page }) => 
 });
 
 test('the breadcrumb and topic navigation use the top bar margins', async ({ page }) => {
-	for (const viewport of [
-		{ width: 1920, height: 1080 },
-		{ width: 412, height: 915 },
-	]) {
+	// The left rail is 16px wider than the 240px page contents panel, so above
+	// the site breakpoint the article column sits 8px right of the viewport
+	// center that the top bar uses.
+	const ARTICLE_SHIFT = (SIDEBAR_WIDTH - 240) / 2;
+	const placements = [
+		{ viewport: { width: 1920, height: 1080 }, shift: ARTICLE_SHIFT },
+		{ viewport: { width: 412, height: 915 }, shift: 0 },
+	];
+	for (const { viewport, shift } of placements) {
 		await page.setViewportSize(viewport);
 		await page.goto('/en/macro/features/macro_ide');
 		const logoBox = await page.locator('#top_nav h1 a').boundingBox();
@@ -611,9 +679,9 @@ test('the breadcrumb and topic navigation use the top bar margins', async ({ pag
 		if (logoBox === null || breadcrumbBox === null || prevBox === null || nextBox === null || themeBox === null) {
 			throw new Error('Expected the top bar, breadcrumb, and topic link boxes');
 		}
-		expect(Math.abs(breadcrumbBox.x - logoBox.x)).toBeLessThanOrEqual(1);
-		expect(Math.abs(prevBox.x - logoBox.x)).toBeLessThanOrEqual(1);
-		expect(Math.abs(nextBox.x + nextBox.width - themeBox.x - themeBox.width)).toBeLessThanOrEqual(1);
+		expect(Math.abs(breadcrumbBox.x - logoBox.x - shift)).toBeLessThanOrEqual(1);
+		expect(Math.abs(prevBox.x - logoBox.x - shift)).toBeLessThanOrEqual(1);
+		expect(Math.abs(nextBox.x + nextBox.width - themeBox.x - themeBox.width - shift)).toBeLessThanOrEqual(1);
 	}
 });
 

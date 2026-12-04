@@ -1,5 +1,6 @@
 import 'basecoat-css/basecoat';
 import 'basecoat-css/dropdown-menu';
+import 'basecoat-css/sidebar';
 import { isThemeMode, nextThemeMode, THEME_STORAGE_KEY, type ThemeMode } from '../lib/theme';
 import { createPanelAnimator, type PanelSide } from './sidebar-animation';
 
@@ -11,11 +12,18 @@ interface DropdownRoot extends HTMLElement {
 	close?: (focusOnTrigger?: boolean) => void;
 }
 
+/** The methods Basecoat attaches to an initialized sidebar root. */
+interface SidebarRoot extends HTMLElement {
+	open?: () => void;
+	close?: () => void;
+	toggle?: () => void;
+}
+
 document.addEventListener('DOMContentLoaded', initHelp);
 
 export function initHelp(): void {
 	setupThemeToggle();
-	setupPanelToggle('sidebar', 'show_sidebar', 'toggle_sidebar', 'left');
+	setupSidebarToggle();
 	setupPanelToggle('right_sidebar', 'show_right_sidebar', 'toggle_right_sidebar', 'right');
 	scrollToCurrent();
 	hideEmptyTableHeaders();
@@ -61,6 +69,47 @@ function applyThemeLabel(toggle: HTMLElement, mode: ThemeMode): void {
 	}
 	toggle.setAttribute('title', label);
 	toggle.setAttribute('aria-label', label);
+}
+
+/**
+ * Drives the left navigation through Basecoat's sidebar component and keeps
+ * the show/hide buttons in step with it. Basecoat owns the open state, the
+ * mobile backdrop, `inert`, and the automatic close on a mobile link or
+ * backdrop tap, so the buttons follow the root's `aria-hidden` attribute
+ * rather than tracking a separate state.
+ */
+function setupSidebarToggle(): void {
+	const element = document.getElementById('sidebar');
+	if (element === null) {
+		return;
+	}
+	const root = element as SidebarRoot;
+	window.basecoat?.init('sidebar');
+	const showButton = document.getElementById('show_sidebar');
+	const hideButton = document.getElementById('toggle_sidebar');
+	function applyButtons(): void {
+		const open = root.getAttribute('aria-hidden') !== 'true';
+		if (showButton !== null) {
+			showButton.hidden = open;
+			showButton.setAttribute('aria-expanded', String(open));
+		}
+		if (hideButton !== null) {
+			hideButton.setAttribute('aria-expanded', String(open));
+		}
+	}
+	hideButton?.addEventListener('click', () => {
+		root.close?.();
+	});
+	showButton?.addEventListener('click', () => {
+		root.open?.();
+	});
+	// A backdrop tap, a mobile link tap, or Basecoat's own Hide handling
+	// changes `aria-hidden` without running the handlers above.
+	new MutationObserver(applyButtons).observe(root, {
+		attributes: true,
+		attributeFilter: ['aria-hidden'],
+	});
+	applyButtons();
 }
 
 function setupPanelToggle(panelId: string, showId: string, hideId: string, side: PanelSide): void {

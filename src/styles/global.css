@@ -2,6 +2,7 @@
 @import './basecoat/button.css';
 @import './basecoat/breadcrumb.css';
 @import './basecoat/dropdown-menu.css';
+@import './basecoat/sidebar.css';
 
 @source '../components/**/*.astro';
 @source '../layouts/**/*.astro';

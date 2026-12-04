@@ -124,15 +124,15 @@ Measure the top bar and the search field in one run:
 }
 ```
 
-Check one component at two widths in a single run. `viewport` resizes the page in place, so the second measurement sees the same page state at a different width rather than a fresh load. It moves the pointer back onto the element the plan hovered or clicked last, because the old mouse position no longer sits on it after a resize; the result reports `rehovered`, or `rehoverFailed` when the element is no longer reachable at the new width. The sidebar is hidden below the site breakpoint of 50rem, so the narrow measurement below reports `visible: false` while still matching:
+Check one component at two widths in a single run. `viewport` resizes the page in place, so the second measurement sees the same page state at a different width rather than a fresh load. It moves the pointer back onto the element the plan hovered or clicked last, because the old mouse position no longer sits on it after a resize; the result reports `rehovered`, or `rehoverFailed` when the element is no longer reachable at the new width. The navigation rail is `#sidebar > nav`. It switches at 48rem (768px): above that the nav is a fixed 256px rail, and below that it is a 288px sheet. A closed sheet is translated off-screen but still rendered, so the narrow measurement reports a negative `x` rather than a hidden element:
 
 ```json
 {
   "url": "/en/cmd/",
   "actions": [
-    { "type": "measure", "selector": ".sphinxsidebar" },
+    { "type": "measure", "selector": "#sidebar > nav" },
     { "type": "viewport", "width": 375, "height": 800 },
-    { "type": "measure", "selector": ".sphinxsidebar" }
+    { "type": "measure", "selector": "#sidebar > nav" }
   ]
 }
 ```
