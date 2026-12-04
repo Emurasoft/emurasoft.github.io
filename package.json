@@ -27,6 +27,7 @@
 		"@tailwindcss/vite": "^4.3.5",
 		"astro": "^7.4.13",
 		"basecoat-css": "1.2.1",
+		"motion": "^14.14.0",
 		"satteri": "^0.11.7",
 		"shiki": "^4.6.0",
 		"tailwindcss": "^4.3.5"
