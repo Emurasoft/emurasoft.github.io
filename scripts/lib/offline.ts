@@ -1,12 +1,22 @@
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, posix, resolve } from 'node:path';
 import minifyHtml from '@minify-html/node';
 import { type HTMLElement, parse } from 'node-html-parser';
 import { isExternalHref } from '../../src/lib/help-url';
+import { MODES, THEME_STORAGE_KEY, themeBootstrapScript } from '../../src/lib/theme';
 import { toPosixPath } from './paths';
 import { outputFileForUrl, pageUrlForOutputFile } from './served-output';
 
 const { minify } = minifyHtml;
+
+/** The pre-paint theme script every page carries inline in the site build. */
+export const THEME_SCRIPT_SOURCE = themeBootstrapScript(THEME_STORAGE_KEY, MODES);
+
+const THEME_SCRIPT_HASH = createHash('sha256').update(THEME_SCRIPT_SOURCE, 'utf8').digest('hex').slice(0, 12);
+
+/** The `_astro` file that carries {@link THEME_SCRIPT_SOURCE} in the archive. */
+export const THEME_SCRIPT_NAME = `theme.${THEME_SCRIPT_HASH}.js`;
 
 /** One URL that could not be turned into a working offline link. */
 export interface OfflineProblem {
@@ -136,6 +146,22 @@ const removePagefindAttributes = (root: HTMLElement): void => {
 };
 
 /**
+ * Replace the inline theme bootstrap, repeated in every page, with one shared
+ * blocking script. It stays in the head and stays synchronous so the saved
+ * mode is applied before the first frame.
+ */
+const shareThemeScript = (root: HTMLElement, source: string, ctx: OfflineContext): void => {
+	const themeScript = root
+		.querySelectorAll('head script')
+		.find((script) => script.textContent === THEME_SCRIPT_SOURCE);
+	if (themeScript === undefined) {
+		return;
+	}
+	themeScript.set_content('');
+	themeScript.setAttribute('src', relativeHref(withinLanguage(source, ctx.lang), `_astro/${THEME_SCRIPT_NAME}`));
+};
+
+/**
  * Rewrite every URL in one built page to a relative path that resolves from
  * disk, remove the language dropdown and the head tags that point at the live
  * site, and make the client script load as a classic script. Problems are
@@ -176,6 +202,10 @@ export const rewriteHtml = (
 			script.setAttribute('defer', '');
 		}
 	}
+
+	// After the URL pass: the shared theme file is written later, so the
+	// rewriter must not try to resolve its new src against the build output.
+	shareThemeScript(root, source, ctx);
 
 	return root.toString();
 };

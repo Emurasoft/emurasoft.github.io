@@ -8,6 +8,8 @@ import { filterSidebarNavSource, parseSidebarNavSource } from '../../src/lib/sid
 import {
 	type OfflineContext,
 	type OfflineProblem,
+	THEME_SCRIPT_NAME,
+	THEME_SCRIPT_SOURCE,
 	inlineSvgUrls,
 	minifyPageHtml,
 	offlineTargetFor,
@@ -101,6 +103,44 @@ describe('minifyPageHtml', () => {
 		expect(output).toContain('<script>var x = 1;</script>');
 		expect(output.endsWith('</html>')).toBe(true);
 		expect(output.length).toBeLessThan(html.length);
+	});
+});
+
+describe('shared theme script', () => {
+	test('replaces the inline bootstrap with the shared file', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(
+			`<head><script>${THEME_SCRIPT_SOURCE}</script></head><body></body>`,
+			'en/index.html',
+			ctx,
+			problems,
+		);
+		const script = parse(html).querySelector('head script');
+		expect(script?.getAttribute('src')).toBe(`_astro/${THEME_SCRIPT_NAME}`);
+		expect(script?.textContent).toBe('');
+		expect(script?.getAttribute('defer')).toBeUndefined();
+		expect(problems).toEqual([]);
+	});
+
+	test('links the shared file from a nested page', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(
+			`<head><script>${THEME_SCRIPT_SOURCE}</script></head>`,
+			'en/cmd/csv/align_center.html',
+			ctx,
+			problems,
+		);
+		expect(parse(html).querySelector('head script')?.getAttribute('src')).toBe(
+			`../../_astro/${THEME_SCRIPT_NAME}`,
+		);
+	});
+
+	test('leaves other inline scripts alone', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml('<head><script>let x = 1;</script></head>', 'en/index.html', ctx, problems);
+		const script = parse(html).querySelector('head script');
+		expect(script?.getAttribute('src')).toBeUndefined();
+		expect(script?.textContent).toBe('let x = 1;');
 	});
 });
 

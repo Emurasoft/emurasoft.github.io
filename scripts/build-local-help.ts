@@ -12,6 +12,8 @@ import { filterSidebarNavSource, parseSidebarNavSource } from '../src/lib/sideba
 import {
 	type OfflineContext,
 	type OfflineProblem,
+	THEME_SCRIPT_NAME,
+	THEME_SCRIPT_SOURCE,
 	bundleModuleChunk,
 	inlineSvgUrls,
 	minifyPageHtml,
@@ -134,6 +136,11 @@ const writeLanguageFile = async (lang: Lang, name: string, content: string): Pro
 };
 
 const copySharedAssets = async (problems: OfflineProblem[], allowlist: ReadonlySet<string>): Promise<void> => {
+	// Every page draws its theme from this one pre-paint script instead of
+	// carrying a copy of it inline.
+	for (const lang of LANGS) {
+		await writeLanguageFile(lang, `_astro/${THEME_SCRIPT_NAME}`, THEME_SCRIPT_SOURCE);
+	}
 	// The icons are copied before the stylesheets that reference them, so the
 	// SVG inlining below finds its targets.
 	for (const directory of ['_static', '_astro']) {
