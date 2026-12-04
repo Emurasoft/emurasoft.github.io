@@ -289,7 +289,9 @@ export function extractPage(
 	const htmlElement = root.querySelector('html');
 	const htmlLang = htmlElement?.getAttribute('lang') ?? '';
 
-	const body = parseElement(html, '<div class="body" role="main">');
+	// The marker stops before `>`, so extra attributes (such as the search
+	// index marker) do not hide the body element.
+	const body = parseElement(html, '<div class="body" role="main"');
 	if (!body) {
 		throw new Error(`${outputFile}: no content body`);
 	}
