@@ -35,6 +35,7 @@
 		"zh-cn",
 		"zh-tw",
 		"tests/fixtures",
+		"scripts/data",
 		"src/worker/redirect-map.ts",
 		"bun.lock",
 		"wrangler.jsonc",
