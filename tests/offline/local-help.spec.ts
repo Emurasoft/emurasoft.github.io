@@ -71,10 +71,18 @@ for (const lang of LANGS) {
 		await expect(page.locator('meta[name^="twitter:"]')).toHaveCount(0);
 		await expect(page.locator('link[rel="canonical"]')).toHaveCount(0);
 		await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
-		await expect(page.locator('meta[name="description"]')).toHaveCount(1);
+		await expect(page.locator('meta[name="description"]')).toHaveCount(0);
+		await expect(page.locator('script[type="application/ld+json"]')).toHaveCount(0);
 		await expect(page.locator('link[rel="icon"]')).toHaveCount(1);
 	});
 }
+
+test('the offline pages drop structured data and Pagefind attributes', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));
+	await expect(page.locator('script[type="application/ld+json"]')).toHaveCount(0);
+	await expect(page.locator('[data-pagefind-body]')).toHaveCount(0);
+	await expect(page.locator('[data-pagefind-ignore]')).toHaveCount(0);
+});
 
 test('the theme toggle works without a server', async ({ page }) => {
 	await page.emulateMedia({ colorScheme: 'light' });

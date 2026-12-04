@@ -12,11 +12,11 @@ import { filterSidebarNavSource, parseSidebarNavSource } from '../src/lib/sideba
 import {
 	type OfflineContext,
 	type OfflineProblem,
+	bundleModuleChunk,
 	inlineSvgUrls,
 	rewriteCss,
 	rewriteHtml,
 	URL_ATTRIBUTES,
-	wrapModuleChunk,
 } from './lib/offline';
 import { toPosixPath } from './lib/paths';
 import { buildDataScript, buildRuntimeScript, injectSearchScripts, isIndexFile } from './lib/search-offline';
@@ -152,16 +152,22 @@ const copySharedAssets = async (problems: OfflineProblem[], allowlist: ReadonlyS
 					const rewritten = rewriteCss(css, `${lang}/${directory}/${within}`, ctx, problems);
 					await Bun.write(target, inlineSvgUrls(rewritten, target));
 				} else if (within.endsWith('.js')) {
-					const js = await Bun.file(source).text();
+					const sidebarLang = /^sidebar-nav-([^.]+)\./.exec(within);
+					if (sidebarLang !== null && sidebarLang[1] !== lang) {
+						// Pages load only their own language's sidebar script, so
+						// the other languages' copies would never be requested.
+						continue;
+					}
 					if (within.startsWith('sidebar-nav-')) {
 						// Drop the license page the archive does not carry, or the
 						// offline sidebar would link to a missing file.
+						const js = await Bun.file(source).text();
 						const removed = servedHref(lang, 'about/thirdPartyLicenses');
 						await Bun.write(target, filterSidebarNavSource(js, removed));
 					} else {
 						// The HTML rewrite turns each module script into a classic
-						// deferred script, so the chunk must not share names globally.
-						await Bun.write(target, wrapModuleChunk(js));
+						// deferred script, so the chunk's imports must be bundled in.
+						await Bun.write(target, await bundleModuleChunk(source));
 					}
 				} else {
 					copyFileSync(source, target);

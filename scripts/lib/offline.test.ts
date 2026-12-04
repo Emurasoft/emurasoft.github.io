@@ -14,7 +14,6 @@ import {
 	rewriteCss,
 	rewriteHtml,
 	withinLanguage,
-	wrapModuleChunk,
 } from './offline';
 
 const ALLOWLIST = new Set(['$2', '${2:url}', 'url']);
@@ -179,8 +178,14 @@ describe('rewriteHtml', () => {
 			'<meta name="twitter:card" content="summary">',
 			'<link rel="icon" href="/en/_static/logo.svg">',
 			'<link rel="stylesheet" href="/_astro/x.css">',
+			'<script type="application/ld+json">{"@type":"Thing"}</script>',
 		].join('');
-		const html = rewriteHtml(`<head>${head}</head>`, 'en/index.html', ctx, problems);
+		const html = rewriteHtml(
+			`<head>${head}</head><body><main data-pagefind-body data-pagefind-ignore="all"><p>x</p></main></body>`,
+			'en/index.html',
+			ctx,
+			problems,
+		);
 		const root = parse(html);
 		const metas = root.querySelectorAll('meta');
 		expect(metas.some((meta) => (meta.getAttribute('property') ?? '').startsWith('og:'))).toBe(false);
@@ -188,8 +193,12 @@ describe('rewriteHtml', () => {
 		const links = root.querySelectorAll('link');
 		expect(links.some((link) => link.getAttribute('rel') === 'canonical')).toBe(false);
 		expect(links.some((link) => link.getAttribute('rel') === 'alternate')).toBe(false);
-		expect(root.querySelector('meta[name="description"]')).not.toBeNull();
-		expect(root.querySelector('meta[name="robots"]')).not.toBeNull();
+		expect(root.querySelector('meta[name="description"]')).toBeNull();
+		expect(root.querySelector('meta[name="robots"]')).toBeNull();
+		expect(root.querySelector('script[type="application/ld+json"]')).toBeNull();
+		const main = root.querySelector('main');
+		expect(main?.getAttribute('data-pagefind-body')).toBeUndefined();
+		expect(main?.getAttribute('data-pagefind-ignore')).toBeUndefined();
 		expect(root.querySelector('link[rel="icon"]')?.getAttribute('href')).toBe('_static/logo.svg');
 		expect(root.querySelector('link[rel="stylesheet"]')?.getAttribute('href')).toBe('_astro/x.css');
 		expect(problems).toEqual([]);
@@ -206,12 +215,6 @@ describe('rewriteHtml', () => {
 		expect(parse(html).querySelector('#languageDropdown')).toBeNull();
 		expect(parse(html).querySelector('p')?.textContent).toBe('body');
 		expect(problems).toEqual([]);
-	});
-});
-
-describe('wrapModuleChunk', () => {
-	test('keeps a chunk local to one strict function scope', () => {
-		expect(wrapModuleChunk('const a = 1;\na();')).toBe('(function(){"use strict";\nconst a = 1;\na();\n})();\n');
 	});
 });
 
