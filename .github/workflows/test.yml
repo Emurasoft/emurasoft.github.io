@@ -34,7 +34,7 @@ jobs:
       - name: Install dependencies
         run: bun install --frozen-lockfile
       - name: Install Playwright Chromium
-        run: bunx playwright install --with-deps chromium
+        run: bunx playwright install --only-shell chromium
       - name: Lint
         run: bun run lint
       - name: Typecheck
@@ -44,16 +44,10 @@ jobs:
       - name: Build
         run: /usr/bin/time -v -o build-metrics.txt bun run build
       - name: Check build output
-        run: bun run check:output
-      - name: Check served URLs
-        run: bun run check:served-urls
-      - name: Check internal links and images
-        run: bun run check:links
-      - name: Check content parity against the Sphinx baseline
-        run: bun run check:parity
+        run: bun run check:all
       - name: Check build budget
         run: |
           set -o pipefail
           bun run check:budget --time-file build-metrics.txt | tee -a "$GITHUB_STEP_SUMMARY"
       - name: End-to-end tests
-        run: bunx playwright test
+        run: bunx playwright test --workers=4

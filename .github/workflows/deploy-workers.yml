@@ -52,7 +52,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          wranglerVersion: '4.164.0'
+          packageManager: bun
           command: deploy
       - name: Show deployment URL
         run: echo "Deployed to ${{ steps.deploy.outputs.deployment-url }}"
