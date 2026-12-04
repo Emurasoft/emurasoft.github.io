@@ -12,8 +12,8 @@ interface Props {
 const { lang, trail } = Astro.props;
 ---
 
-<div class="breadcrumbs ml-[2vw]">
-	{trail !== null && (
+{trail !== null && (
+	<div class="breadcrumbs">
 		<nav
 			class="breadcrumb"
 			aria-label={BREADCRUMB_LABEL[lang]}
@@ -39,5 +39,5 @@ const { lang, trail } = Astro.props;
 				</li>
 			</ol>
 		</nav>
-	)}
-</div>
+	</div>
+)}

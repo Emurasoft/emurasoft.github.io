@@ -511,6 +511,16 @@ test('the breadcrumb trail is a labeled navigation region', async ({ page }) => 
 	await expect(page.getByRole('navigation', { name: 'パンくずリスト' })).toBeVisible();
 });
 
+test('the breadcrumb trail shares the page content margins', async ({ page }) => {
+	await page.goto('/en/cmd/csv/align_center');
+	const breadcrumbBox = await page.getByRole('navigation', { name: 'Breadcrumb' }).boundingBox();
+	const bodyBox = await page.locator('.documentwrapper .body').boundingBox();
+	if (breadcrumbBox === null || bodyBox === null) {
+		throw new Error('Expected the breadcrumb and body bounding boxes');
+	}
+	expect(Math.abs(breadcrumbBox.x - bodyBox.x)).toBeLessThanOrEqual(1);
+});
+
 test('the search field has an accessible label', async ({ page }) => {
 	const width = page.viewportSize()?.width ?? 0;
 	test.skip(width < 800, 'the search box is hidden below the site breakpoint');
