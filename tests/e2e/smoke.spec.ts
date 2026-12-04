@@ -1,5 +1,5 @@
-import { HTML_LANG, LANGUAGE_NAMES, TITLE_SUFFIX } from '../../src/i18n/ui';
-import type { Lang } from '../../src/lib/langs';
+import { HTML_LANG, LANGUAGE_NAMES, OG_LOCALE, TITLE_SUFFIX } from '../../src/i18n/ui';
+import { LANGS, type Lang } from '../../src/lib/langs';
 import { expect, test } from './helpers';
 
 interface HomeCase {
@@ -30,6 +30,39 @@ for (const home of HOMES) {
 		await expect(page.locator('#languageDropdown-title')).toHaveText(LANGUAGE_NAMES[home.lang]);
 	});
 }
+
+for (const home of HOMES) {
+	test(`the ${home.lang} home page declares its translations and preview`, async ({ page }) => {
+		await page.goto(`/${home.lang}/`);
+		const canonical = `https://help.emeditor.com/${home.lang}/`;
+		const fullTitle = `${home.heading} – ${TITLE_SUFFIX[home.lang]}`;
+		await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute('content', TITLE_SUFFIX[home.lang]);
+		await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', fullTitle);
+		await expect(page.locator('meta[property="og:description"]')).toHaveAttribute('content', fullTitle);
+		await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content', 'website');
+		await expect(page.locator('meta[property="og:url"]')).toHaveAttribute('content', canonical);
+		await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute('content', OG_LOCALE[home.lang]);
+		await expect(page.locator('meta[property="og:locale:alternate"]')).toHaveCount(LANGS.length - 1);
+		await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute('content', 'summary');
+		await expect(page.locator('meta[name="twitter:title"]')).toHaveAttribute('content', fullTitle);
+		await expect(page.locator('meta[name="twitter:description"]')).toHaveAttribute('content', fullTitle);
+		await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(LANGS.length + 1);
+		await expect(page.locator('link[rel="alternate"][hreflang="x-default"]')).toHaveAttribute(
+			'href',
+			'https://help.emeditor.com/en/',
+		);
+		await expect(page.locator('meta[property^="og:image"]')).toHaveCount(0);
+	});
+}
+
+test('a page without every translation lists only the languages that have it', async ({ page }) => {
+	await page.goto('/en/cmd/csv/align_center');
+	await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content', 'article');
+	const hreflangs = await page
+		.locator('link[rel="alternate"][hreflang]')
+		.evaluateAll((links) => links.map((link) => link.getAttribute('hreflang')));
+	expect(hreflangs).toEqual(['en', 'ja', HTML_LANG['zh-cn'], HTML_LANG['zh-tw'], 'x-default']);
+});
 
 interface PageCase {
 	lang: Lang;
