@@ -6,6 +6,16 @@ on:
       - '*'
     branches:
       - '**'
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'pdf/**'
+      - 'fonts/**'
+      - 'scripts/build-pdf.ts'
+      - 'scripts/lib/pdf-book.ts'
+      - 'scripts/lib/paths.ts'
+      - 'package.json'
+      - 'bun.lock'
 
 permissions:
   contents: read
