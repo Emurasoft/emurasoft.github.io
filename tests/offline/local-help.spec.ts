@@ -2,6 +2,7 @@ import { test as base, expect } from '@playwright/test';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { SKIP_TO_CONTENT_LABEL } from '../../src/i18n/ui';
 import { LANGS } from '../../src/lib/langs';
 
 const HELP_ROOT = resolve('dist/local-help/Help');
@@ -155,4 +156,14 @@ test('the offline tree embeds the search scripts instead of the raw bundle', () 
 		}
 		expect(existsSync(resolve(HELP_ROOT, lang, 'pagefind')), `${lang}/pagefind`).toBe(false);
 	}
+});
+
+test('the skip link moves focus to the content from disk', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'index.html'));
+	await page.keyboard.press('Tab');
+	const link = page.locator('a[href="#main-content"]');
+	await expect(link).toBeFocused();
+	await expect(link).toHaveText(SKIP_TO_CONTENT_LABEL.en);
+	await page.keyboard.press('Enter');
+	await expect(page.locator('#main-content')).toBeFocused();
 });

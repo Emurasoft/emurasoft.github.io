@@ -99,6 +99,15 @@ export const PAGE_CONTENTS_LABEL: Record<Lang, string> = {
 	'zh-tw': '頁面內容',
 };
 
+/** The label of the first link, which moves keyboard focus to the main content. */
+export const SKIP_TO_CONTENT_LABEL: Record<Lang, string> = {
+	en: 'Skip to content',
+	ja: 'コンテンツへスキップ',
+	ko: '본문으로 건너뛰기',
+	'zh-cn': '跳转到主要内容',
+	'zh-tw': '跳至主要內容',
+};
+
 /** The accessible name of the previous and next topic region. */
 export const TOPIC_NAV_LABEL: Record<Lang, string> = {
 	en: 'Topic navigation',

@@ -1,6 +1,6 @@
 import { normalizeText } from '../baseline/nav';
 
-/** The four differences the baseline README declares deliberate, so parity skips them. */
+/** The differences the baseline README declares deliberate, so parity skips them. */
 export const DELIBERATE_EXCLUSIONS = [
 	{ record: 'search page', fields: ['body'], reason: 'the interim message replaces the Sphinx search results' },
 	{
@@ -13,6 +13,11 @@ export const DELIBERATE_EXCLUSIONS = [
 		record: 'redirect',
 		fields: ['targetRaw'],
 		reason: 'the legacy target keeps a .html hop that the normal target removes',
+	},
+	{
+		record: 'home page',
+		fields: ['images'],
+		reason: 'the logo image now has descriptive alt text where Sphinx repeated the file path',
 	},
 ] as const;
 

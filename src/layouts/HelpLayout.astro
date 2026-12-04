@@ -137,13 +137,14 @@ if (indexable) {
 					trail={trail}
 				/>
 				<div class="documentwrapper mx-auto box-border max-w-content grow p-4">
-					<div
-						class="body"
-						role="main"
+					<main
+						class="body focus:outline-none"
+						id="main-content"
+						tabindex="-1"
 						{...bodyAttributes}
 					>
 						<slot />
-					</div>
+					</main>
 				</div>
 				<PreviousNext
 					lang={lang}

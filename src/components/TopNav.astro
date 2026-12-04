@@ -1,5 +1,5 @@
 ---
-import { SEARCH_BUTTON, SEARCH_LABEL, SEARCH_PLACEHOLDER, TITLE_SUFFIX } from '../i18n/ui';
+import { SEARCH_BUTTON, SEARCH_LABEL, SEARCH_PLACEHOLDER, SKIP_TO_CONTENT_LABEL, TITLE_SUFFIX } from '../i18n/ui';
 import { servedHref } from '../lib/help-url';
 import type { Lang } from '../lib/langs';
 import type { LanguageLink } from '../lib/language-links';
@@ -15,10 +15,16 @@ interface Props {
 const { lang, links, showSearch = true } = Astro.props;
 ---
 
-<div
+<header
 	id="top_nav"
 	class="fixed inset-x-0 top-0 z-[100] text-nav-ink"
 >
+	<a
+		href="#main-content"
+		class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-[0.2rem] focus:bg-canvas focus:px-4 focus:py-2 focus:text-link focus:outline-solid focus:outline-2 focus:outline-offset-2 focus:outline-link"
+	>
+		{SKIP_TO_CONTENT_LABEL[lang]}
+	</a>
 	<nav class="box-border h-navbar bg-nav">
 		<div class="mx-auto flex h-full w-full max-w-header items-center px-6 site:px-10">
 			<div
@@ -78,4 +84,4 @@ const { lang, links, showSearch = true } = Astro.props;
 			</div>
 		</div>
 	</nav>
-</div>
+</header>
