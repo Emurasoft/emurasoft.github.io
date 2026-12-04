@@ -12,7 +12,7 @@
 
 @layer components {
 	.btn {
-		@apply cursor-pointer rounded-[0.2rem] border-0 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
+		@apply cursor-pointer rounded-sm border-0 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
 	}
 
 	/*

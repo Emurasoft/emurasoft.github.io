@@ -80,12 +80,12 @@
 	.page_toc li,
 	.sphinxsidebarwrapper .toctree-l1,
 	.sphinxsidebarwrapper .toctree-l2 {
-		@apply text-[0.9rem] leading-[1.2];
+		@apply text-sm leading-tight;
 	}
 
 	.page_toc a,
 	.sphinxsidebar a {
-		@apply px-[0.2rem] pb-[0.6rem] text-ink no-underline hover:text-link;
+		@apply px-1 pb-2.5 text-ink no-underline hover:text-link;
 	}
 
 	.page_toc a {
@@ -102,11 +102,11 @@
 	}
 
 	.footer {
-		@apply pb-[3.125rem] pt-8 text-center text-[0.7rem] uppercase text-ink-faint;
+		@apply pb-12.5 pt-8 text-center text-xs uppercase text-ink-faint;
 	}
 
 	.skip-link {
-		@apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-[0.2rem] focus:bg-surface focus:px-4 focus:py-2 focus:text-link focus:outline-solid focus:outline-2 focus:outline-offset-2 focus:outline-link;
+		@apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-200 focus:rounded-sm focus:bg-surface focus:px-4 focus:py-2 focus:text-link focus:outline-solid focus:outline-2 focus:outline-offset-2 focus:outline-link;
 	}
 
 	.theme-icon {
@@ -119,19 +119,19 @@
 	}
 
 	.icon-panel-left {
-		@apply size-[1.125rem] [mask-image:url(/_static/panel_left.svg)];
+		@apply size-4.5 [mask-image:url(/_static/panel_left.svg)];
 	}
 
 	.icon-panel-right {
-		@apply size-[1.125rem] [mask-image:url(/_static/panel_right.svg)];
+		@apply size-4.5 [mask-image:url(/_static/panel_right.svg)];
 	}
 
 	.icon-chevron-right {
-		@apply size-[0.875rem] [mask-image:url(/_static/chevron_right.svg)];
+		@apply size-3.5 [mask-image:url(/_static/chevron_right.svg)];
 	}
 
 	.icon-globe {
-		@apply size-[0.875rem] [mask-image:url(/_static/globe.svg)];
+		@apply size-3.5 [mask-image:url(/_static/globe.svg)];
 	}
 
 	.page-contents {
@@ -140,7 +140,7 @@
 	}
 
 	.search-field {
-		@apply mr-[0.2rem] block grow rounded-[0.2rem] border border-field-border bg-field p-[0.3rem] text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
+		@apply mr-1 block grow rounded-sm border border-field-border bg-field p-1 text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
 	}
 
 	.body :where(h1, h2, h3, h4, h5, h6, b, strong) {
@@ -148,7 +148,7 @@
 	}
 
 	.body :where(h1) {
-		@apply mt-[0.8rem] mb-2 text-[2rem];
+		@apply mt-3 mb-2 text-[2rem];
 	}
 
 	.body :where(h2) {
@@ -160,7 +160,7 @@
 	}
 
 	.body :where(h3) {
-		@apply mt-8 mb-2 text-[1.17rem];
+		@apply mt-8 mb-2 text-lg;
 	}
 
 	.body :where(h4, h5, h6) {
@@ -229,7 +229,7 @@
 	}
 
 	.body :where(th p, td p, th ul, td ul) {
-		@apply my-[0.3rem];
+		@apply my-1;
 	}
 
 	.body :where(th ul, td ul) {
@@ -255,6 +255,6 @@
 	}
 
 	.body :where(:not(pre) > code) {
-		@apply rounded-[0.2rem] bg-code-inline px-1 py-0.5 font-mono text-[0.9em];
+		@apply rounded-sm bg-code-inline px-1 py-0.5 font-mono text-[0.9em];
 	}
 }

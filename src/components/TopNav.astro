@@ -24,7 +24,7 @@ const { lang, links, showSearch = true } = Astro.props;
 
 <header
 	id="top_nav"
-	class="fixed inset-x-0 top-0 z-[100] text-nav-ink"
+	class="fixed inset-x-0 top-0 z-100 text-nav-ink"
 >
 	<a
 		href="#main-content"
@@ -36,7 +36,7 @@ const { lang, links, showSearch = true } = Astro.props;
 		<div class="mx-auto flex h-full w-full max-w-header items-center px-6 site:px-10">
 			<div
 				id="site_title"
-				class="m-0 grow text-[1.2rem] font-bold leading-none"
+				class="m-0 grow text-xl font-bold leading-none"
 			>
 				<a
 					href={`/${lang}/`}
