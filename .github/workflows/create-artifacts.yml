@@ -4,7 +4,8 @@ on:
   push:
     tags:
       - '*'
-  workflow_dispatch:
+    branches:
+      - '**'
 
 permissions:
   contents: write

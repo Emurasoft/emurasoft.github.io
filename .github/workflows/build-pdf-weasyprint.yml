@@ -1,7 +1,11 @@
 name: Build PDF with WeasyPrint
 
 on:
-  workflow_dispatch:
+  push:
+    tags:
+      - '*'
+    branches:
+      - '**'
 
 permissions:
   contents: read
@@ -40,7 +44,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
-          python-version: '3.13'
+          python-version: '3.15'
           cache: pip
           cache-dependency-path: pdf/requirements.txt
       - name: Install WeasyPrint system libraries
