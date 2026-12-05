@@ -10,12 +10,27 @@ Answer questions about the rendered site with facts from the browser instead of 
 ## Workflow
 
 1. Pick the page and the question. Use a site path for `url`, such as `/en/`, `/en/cmd/`, or `/en/cmd/csv/align_center`; the script resolves it against the dev server. Every route starts with a language code (`en`, `ja`, `ko`, `zh-cn`, `zh-tw`). The root `/` is a client-side redirect to one of them, so name the language route you mean. Section pages end with `/` and leaf pages do not, and both load as written.
-2. Write a JSON plan. Put it under `%TEMP%\playwright-check\` with the Write tool so decimal points, quotes, and braces never pass through PowerShell quoting.
-3. Run it from the repository root:
+2. Run the helper from the repository root with the PowerShell tool to get a plan path unique to this run:
+
+   ```powershell
+   pwsh -NoProfile -File .claude/skills/scripts/new-temp-plan.ps1 playwright-check
+   ```
+
+   It prints an absolute path such as `C:\Users\<you>\AppData\Local\Temp\playwright-check-k3m7\plan.json`. Write the JSON plan to that exact path with the Write tool, so decimal points, quotes, and braces never pass through PowerShell quoting. Do not shorten it to `%TEMP%` or any other shorthand. A follow-up plan gets a new path: run the helper again rather than reusing a previous one.
+3. Run it from the repository root, using the path printed in step 2 in place of `<printed path>`:
 
 ```powershell
-bun .claude/skills/playwright-check/scripts/probe.ts "$env:TEMP\playwright-check\plan.json"
+bun .claude/skills/playwright-check/scripts/probe.ts "<printed path>"
 ```
+
+   After the run succeeds, delete the temporary plan file and its now-empty folder:
+
+   ```powershell
+   Remove-Item -LiteralPath "<printed path>"
+   Remove-Item -LiteralPath (Split-Path -Parent "<printed path>")
+   ```
+
+   If the probe fails, keep the folder and report its path so the plan can be inspected.
 
 4. Read the JSON from stdout. It includes the resolved page URL, one entry per action, console errors, page errors, and failed requests. Ask a follow-up plan only when the first answer leaves something open; a new run is fast. When the answer settles the question and no further check is coming, stop the server as described under [Dev server](#dev-server).
 
