@@ -16,7 +16,7 @@ Interface.writeln str
 
 ## パラメーター
 
-_str_
+`str`
 
 Specifies the string to be passed.
 

@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 參數
 
-_pInfo_
+`pInfo`
 
 指定指向 [PIVOT\_TABLE\_INFO](../structure/pivot_table_info) 結構的指針。
 

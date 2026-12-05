@@ -16,11 +16,11 @@ document.selection.EndOfLine [ bExtend [, nFlags ] ]
 
 ## 매개 변수
 
-_bExtend_
+`bExtend`
 
 선택 사항입니다. 이동한 텍스트가 축소하였는지 아닌지의 여부를 지정합니다. 기본값은 false이고 이동한 텍스트는 축소됩니다.
 
-_nFlags_
+`nFlags`
 
 선택 사항입니다. 다음의 값들의 결합을 지정합니다:
 

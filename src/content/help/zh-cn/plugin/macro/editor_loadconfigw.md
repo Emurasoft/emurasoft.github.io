@@ -8,11 +8,11 @@ Editor_LoadConfigW( HWND hwnd, LPCWSTR szConfigName );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_szConfigName_
+`szConfigName`
 
 指定要重新载入的配置名称。
 

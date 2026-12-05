@@ -11,7 +11,7 @@ lParam = (LPARAM) (UINT_PTR) nSerialIndex;
 
 ## パラメーター
 
-_nLogical_
+`nLogical`
 
 次のうちのいずれかを指定します。
 
@@ -21,7 +21,7 @@ _nLogical_
 | POS\_LOGICAL\_A | 論理座標 (2バイト文字を 2 と数えます) |
 | POS\_LOGICAL\_W | 論理座標 (2バイト文字を 1 と数えます) |
 
-_nSerialIndex_
+`nSerialIndex`
 
 シリアル位置を指定します。このパラメーターに (UINT\_PTR)(-1) を指定すると、EE\_LINE\_EROM\_CHAR は、現在行 (カーソル位置の行) の行番号を返します。
 

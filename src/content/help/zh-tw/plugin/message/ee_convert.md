@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szChars;
 
 ## 參數
 
-_nFlags_
+`nFlags`
 
 您能指定下列數值的組合。
 
@@ -37,7 +37,7 @@ _nFlags_
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | 將 U+0027（縮寫符號）轉換為 U+2019（右單引號），反之亦然。 |
 | FLAG\_RIGHT\_DOUBLE\_QUOTATION | 將 U+0022（引號）轉換為 U+201D（右雙引號），反之亦然。 |
 
-_szChars_
+`szChars`
 
 如果指定了 FLAG\_CONVERT\_CUSTOM，則可以設定要轉換的單個全形字元的組合。 如果不使用，請將此參數設定為 NULL。
 

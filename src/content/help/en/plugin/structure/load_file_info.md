@@ -19,11 +19,11 @@ typedef struct _LOAD_FILE_INFO_EX {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Must be sizeof(LOAD\_FILE\_INFO\_EX).
 
-_nCP_
+`nCP`
 
 Specifies a code page by which a file is opened.
 
@@ -42,23 +42,23 @@ Specifies a code page by which a file is opened.
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Converts from Japanese Shift JIS、JIS、EUC. |
 | Others | All code pages you can use by system. |
 
-_bDetectUnicode_
+`bDetectUnicode`
 
 If TRUE, Unicode will be detected.
 
-_bDetectAll_
+`bDetectAll`
 
 If TRUE, all code pages will be detected.
 
-_bDetectCharset_
+`bDetectCharset`
 
 If TRUE, HTML/XML Charset will be detected.
 
-_bDetectUTF8_
+`bDetectUTF8`
 
 If TRUE, UTF-8 will be detected.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 

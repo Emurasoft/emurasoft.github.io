@@ -10,11 +10,11 @@ lParam = (LPARAM) (int) nLevel;
 
 ## 参数
 
-_nLogicalLine_
+`nLogicalLine`
 
 指定一个逻辑行。
 
-_nLevel_
+`nLevel`
 
 指定一个大纲级别。
 

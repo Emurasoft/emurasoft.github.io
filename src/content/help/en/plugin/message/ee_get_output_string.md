@@ -10,11 +10,11 @@ lParam = (LPARAM) (LPWSTR) pBuf;
 
 ## Parameters
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters including the terminating NULL character.
 
-_pBuf_
+`pBuf`
 
 Specifies the pointer to the buffer that receives the text.
 

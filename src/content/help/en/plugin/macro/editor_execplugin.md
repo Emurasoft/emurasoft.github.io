@@ -9,15 +9,15 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pszName_
+`pszName`
 
 Specifies the plug-in file name.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values. PLUGIN\_FLAG\_EXEC\_COMMAND, PLUGIN\_FLAG\_USER\_MSG, and PLUGIN\_FLAG\_QUERY\_STATUSmust be mutually exclusively specified.
 
@@ -28,11 +28,11 @@ Specifies a combination of the following values. PLUGIN\_FLAG\_EXEC\_COMMAND, PL
 | PLUGIN\_FLAG\_QUERY\_STATUS | Retrieves the plug-in status. The wParam and lParam parameters are ignored when this is specified. |
 | PLUGIN\_FLAG\_ABSOLUTE\_PATH | The pszName contains the full path to the file. If this flag is not specified, the plug-in must exist in the default plug-in folder, which is PlugIns subfolder of the EmEditor install folder. |
 
-_wParam_
+`wParam`
 
 Specifies the first parameter to send to the plug-in. The meaning of the parameter depends on each plug-in.
 
-_lParam_
+`lParam`
 
 Specifies the second parameter to send to the plug-in. The meaning of the parameter depends on each plug-in.
 

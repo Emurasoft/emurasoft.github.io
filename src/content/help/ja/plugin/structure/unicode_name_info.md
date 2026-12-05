@@ -14,25 +14,25 @@ typedef struct _UNICODE_NAME_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のサイズ、sizeof( UNICODE\_NAME\_INFO )を指定します。
 
-_cchBuf_
+`cchBuf`
 
 終端 NULL 文字を含めた文字のバッファーのサイズを指定します。
 
-_pBuf_
+`pBuf`
 
 Unicode名を取得するバッファーを指定します。
 
-_pstrSrc_
+`pstrSrc`
 
 ソース文字または文字列を指定します。
 
-_cchSrc_
+`cchSrc`
 
-_pstrSrc_ で指定された文字数を指定します。
+`pstrSrc` で指定された文字数を指定します。
 
 ## バージョン
 

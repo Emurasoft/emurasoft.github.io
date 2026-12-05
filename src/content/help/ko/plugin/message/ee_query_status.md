@@ -11,12 +11,12 @@ lParam = (LPARAM) (BOOL*) pbChecked;
 
 ## 매개 변수
 
-_nCmdID_
+`nCmdID`
 
 상태가 검색된 명령의 식별자입니다.
 [Command IDs](../cmdid/index) 를 참고하십시오.
 
-_pbChecked_
+`pbChecked`
 
 체크된 상태를 수신하는 변수에 대한 포인터입니다.
 (TRUE는 명령이 체크된 것을 나타내고, FALSE는 명령이 체크되지 않은 것을 나타냅니다).

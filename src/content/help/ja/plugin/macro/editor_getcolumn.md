@@ -8,11 +8,11 @@ Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pColumnStruct_
+`pColumnStruct`
 
 [COLUMN\_STRUCT](../structure/column_struct) 構造体へのポインターを指定します。
 

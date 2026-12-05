@@ -11,11 +11,11 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 ## パラメーター
 
-_nSerial_
+`nSerial`
 
 シリアル位置を指定します。
 
-_pptLogical_
+`pptLogical`
 
 論理座標を格納するための [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 

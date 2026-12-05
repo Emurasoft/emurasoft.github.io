@@ -9,11 +9,11 @@ Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nLogical_
+`nLogical`
 
 Specifies one of the following values.
 
@@ -23,7 +23,7 @@ Specifies one of the following values.
 | POS\_LOGICAL\_A | Logical Coordinates (Count double-byte characters as two) |
 | POS\_LOGICAL\_W | Logical Coordinates (Count double-byte characters as one) |
 
-_pptPos_
+`pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive the current cursor position.
 

@@ -16,7 +16,7 @@ list.Remove Index
 
 ## 参数
 
-_Index_
+`Index`
 
 将项目的索引指定为基于 1 的整数。
 

@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 參數
 
-_hwndParent_
+`hwndParent`
 
 EmEditor 框架視窗的視窗控制代碼。
 

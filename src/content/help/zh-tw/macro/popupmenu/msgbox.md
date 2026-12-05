@@ -16,15 +16,15 @@ id = popupmenu.MsgBox( message, message2, flags )
 
 ## 參數
 
-_strMessage_
+`strMessage`
 
 指定要顯示的消息。
 
-_strMessage2_
+`strMessage2`
 
 可選。指定要在第一條消息下方顯示的附加消息。
 
-_flags_
+`flags`
 
 可選。指定以下值的組合。eeCommandLinks 和 eeRadioButtons 不能合用。
 

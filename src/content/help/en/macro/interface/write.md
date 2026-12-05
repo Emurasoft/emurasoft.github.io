@@ -16,7 +16,7 @@ Interface.write str
 
 ## Parameters
 
-_str_
+`str`
 
 Specifies the string to be passed.
 

@@ -10,11 +10,11 @@ Editor_FindInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_pGrepInfo_
+`pGrepInfo`
 
 [GREP\_INFOA 구조](../structure/grep_infoa) 에 대한 포인터를 지정합니다.
 

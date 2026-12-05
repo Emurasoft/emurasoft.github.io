@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## 매개 변수
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정합니다.
 
@@ -22,7 +22,7 @@ _nFlags_
 | FLAG\_FOCUS\_OUTPUT | 키보드 포커스를 출력 표시줄에 설정합니다. |
 | FLAG\_CLEAR\_OUTPUT | 출력 표시줄의 내용을 지웁니다. |
 
-_szString_
+`szString`
 
 추가할 문자열을 지정합니다.
 

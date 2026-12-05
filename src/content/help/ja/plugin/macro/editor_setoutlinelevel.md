@@ -10,15 +10,15 @@ nLevel );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nLogicalLine_
+`nLogicalLine`
 
 アウトラインのレベルを設定したい論理行を指定します。
 
-_nLevel_
+`nLevel`
 
 アウトラインのレベルを指定します。
 

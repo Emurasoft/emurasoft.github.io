@@ -8,23 +8,23 @@ HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCW
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控點。
 
-_pszSelect_
+`pszSelect`
 
 指定用於選擇要取消樞紐的欄的字串。例如，"2-5", "3-", "1,3,5"。此欄位不能為空。
 
-_pszAttrLabel_
+`pszAttrLabel`
 
 指定要建立的屬性欄的標題標籤。
 
-_pszValueLabel_
+`pszValueLabel`
 
 指定要建立的值欄的標題標籤。
 
-_nFooter_
+`nFooter`
 
 指定頁腳中的列數。頁腳列不會被轉換。
 

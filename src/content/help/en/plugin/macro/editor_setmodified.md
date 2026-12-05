@@ -9,11 +9,11 @@ Editor_SetModified( HWND hwnd, BOOL bModified );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_bModified_
+`bModified`
 
 TRUE to change the state as modified, or FALSE to change the state as
 unmodified.

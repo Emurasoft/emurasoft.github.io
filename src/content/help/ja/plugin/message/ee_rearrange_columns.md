@@ -10,7 +10,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [REARRANGE\_COLUMNS\_INFO 構造体](../structure/rearrange_columns_info) へのポインターを指定します。
 

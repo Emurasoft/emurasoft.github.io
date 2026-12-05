@@ -9,11 +9,11 @@ Editor_SetClipPos( HWND hwnd, int iPos );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_iPos_
+`iPos`
 
 在剪贴板记录上指定新位置。
 

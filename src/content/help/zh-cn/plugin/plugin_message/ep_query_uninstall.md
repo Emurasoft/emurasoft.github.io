@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 参数
 
-_hwndParent_
+`hwndParent`
 
 插件设置对话框的窗口句柄。
 

@@ -17,17 +17,17 @@ editor.OpenFile strFileName, nEncoding, nFlags
 
 ## 매개 변수
 
-_strFileName_
+`strFileName`
 
 열 파일의 이름과 전체 경로를 지정합니다.
 
-_nEncoding_
+`nEncoding`
 
 **[인코딩 상수](../const/const_encoding)** 에서 선택하거나,
 Windows 운영 체제에서 사용되는 인코딩을 지정합니다.
 0이 지정되거나 생략되면, 이 메서드는 속성에 의해 미리 정의된 인코딩으로 파일을 엽니다.
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정합니다.
 nEncoding이 0 이거나 생략된 경우, eeOpenAllowNewWindow를 제외한 모든 값은 무시됩니다.

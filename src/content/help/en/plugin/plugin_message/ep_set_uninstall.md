@@ -11,15 +11,15 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 ## Parameters
 
-_hwndParent_
+`hwndParent`
 
 The window handle of the Plug-ins Settings dialog box.
 
-_pszUninstallCommand_
+`pszUninstallCommand`
 
 Specifies the command to run when the return value is UNINSTALL\_RUN\_COMMAND.
 
-_pszUninstallParam_
+`pszUninstallParam`
 
 Specifies the parameter for the command to run when the return value is UNINSTALL\_RUN\_COMMAND.
 

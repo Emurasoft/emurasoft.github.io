@@ -8,11 +8,11 @@ Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nType_
+`nType`
 
 次のいずれかの値を指定します。
 
@@ -26,15 +26,15 @@ _nType_
 | FREQ\_TYPE\_URI | 頻出するURIの一覧を作成します。 |
 | FREQ\_TYPE\_EMAIL | 頻出するメール アドレスの一覧を作成します。 |
 
-_nNumOfLines_
+`nNumOfLines`
 
 抽出する文字列の最大数を指定します。実際の出力は、同じ頻度だけ検出された複数の文字列をすべて含めるため、この数を超える場合があります。
 
-_iCsvFormat_
+`iCsvFormat`
 
 表示に使用する CSV フォーマットを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値を組み合わせて指定します。
 
@@ -44,7 +44,7 @@ _nFlags_
 | FLAG\_FIND\_OPEN\_DOC | 同じフレーム ウィンドウ内に開いているすべての文書から検索します。 |
 | FLAG\_FIND\_SEL\_ONLY | 選択範囲のみ検索します。 |
 
-_pszIgnore_
+`pszIgnore`
 
 頻出文字列を数える間、無視する文字列の一覧を指定します。複数の文字列は、LF (\\n) で区切る必要があります。
 

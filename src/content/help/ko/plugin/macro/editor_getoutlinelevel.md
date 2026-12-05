@@ -8,11 +8,11 @@ Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nLogicalLine_
+`nLogicalLine`
 
 논리 줄을 지정합니다.
 

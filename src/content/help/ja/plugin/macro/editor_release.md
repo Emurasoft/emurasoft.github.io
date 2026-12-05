@@ -8,11 +8,11 @@ Editor_Release( HWND hwnd, HINSTANCE hInstance );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_hInstance_
+`hInstance`
 
 プラグインのインスタンス ハンドルを指定します。
 

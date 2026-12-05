@@ -11,11 +11,11 @@ lParam = 0;
 
 ## 参数
 
-_hwndView_
+`hwndView`
 
 EmEditor 视图的窗口句柄。如果无法确定活动视图，则此值可以为 NULL。
 
-_nFlags_
+`nFlags`
 
 此标志可以包括以下值的组合。SYNC\_SETTINGS\_SEND 和 SYNC\_SETTINGS\_RECEIVE 不能同时指定。
 

@@ -8,11 +8,11 @@ Editor_CustomBarOpen( HWND hwnd, CUSTOM_BAR_INFO* pCustomBarInfo );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウハンドルを指定します。
 
-_pCustomBarInfo_
+`pCustomBarInfo`
 
 [CUSTOM\_BAR\_INFO 構造体](../structure/custom_bar_info) へのポインターを指定します。
 

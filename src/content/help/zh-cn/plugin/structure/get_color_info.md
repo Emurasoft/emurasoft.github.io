@@ -15,19 +15,19 @@ typedef struct _GET_COLOR_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 \[In\] 以字节为单位的数据结构大小。在发送 [EE\_GET\_COLOR](../message/ee_get_color) 消息之前，把该成员设为 sizeof( GET\_COLOR\_INFO )。
 
-_bFind_
+`bFind`
 
 \[in\] 指定 TRUE 如果检索查找的颜色，或 FALSE 如果检索其他部分的颜色。
 
-_nIndex_
+`nIndex`
 
 \[in\] 指定索引来检索颜色。如果 bFind 是 FALSE，索引必须低于 MAX\_SMART\_COLOR。
 
-_clrText_
+`clrText`
 
 \[out\] 该成员包含文本颜色在从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后。该值可以是一个颜色的 RGB 值或下列的值之一。
 
@@ -36,7 +36,7 @@ _clrText_
 | DEFAULT\_COLOR | 使用 Windows 系统颜色。 |
 | TRANSPARENT\_COLOR | 颜色是透明的。 |
 
-_clrBack_
+`clrBack`
 
 \[out\] 该成员包含背景颜色在从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后。该值可以是一个颜色的 RGB 值或下列的值之一。
 
@@ -45,7 +45,7 @@ _clrBack_
 | DEFAULT\_COLOR | 使用 Windows 系统颜色。 |
 | TRANSPARENT\_COLOR | 颜色是透明的。 |
 
-_nAttr_
+`nAttr`
 
 \[out\] 该成员包含样式在从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后。该值可以是一个颜色的 RGB 值或下列的值之一。
 

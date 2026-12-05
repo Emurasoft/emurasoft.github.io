@@ -9,19 +9,19 @@ Editor_GetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_iDoc_
+`iDoc`
 
 指定目標文檔的索引。如果指定值為 -1，目前的活動文檔會被設為目標文檔。
 
-_hDoc_
+`hDoc`
 
 指定目標文件的控點。如果指定 NULL，則目前使用中的文件將成為目標。
 
-_nLogical_
+`nLogical`
 
 指定下列值之一。
 

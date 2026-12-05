@@ -16,7 +16,7 @@ nLines = document.GetLines( [ nFlags ] )
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Optional. You can specify the following value. If no value is specified, the logical coordinates are specified.
 

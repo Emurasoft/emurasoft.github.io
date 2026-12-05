@@ -10,15 +10,15 @@ Editor_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false 
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_szString_
+`szString`
 
 指定要插入的字符串。
 
-_bKeepDestReturnType_
+`bKeepDestReturnType`
 
 指定保持目标换行方式（仅 CR，仅 LF，或 CR 和 LF）。当该参数被省略时，EmEditor 会保持在 szString 参数中指定的换行方式。
 

@@ -11,19 +11,19 @@ lParam = (LPARAM) (LPWSTR) szBuffer;
 
 ## Parameters
 
-_nBufferSize_
+`nBufferSize`
 
 Specifies the maximum number of characters in characters to copy to the buffer,
 including the NULL character.
 
-_szBuffer_
+`szBuffer`
 
 Pointer to the buffer that will receive the text.
 
 ## Return Values
 
-If _nBufferSize_. is zero, the return value is the required size, in characters,
-for a buffer that can receive the text. If _nBufferSize_ is not zero, the return value is not used.
+If `nBufferSize`. is zero, the return value is the required size, in characters,
+for a buffer that can receive the text. If `nBufferSize` is not zero, the return value is not used.
 
 ## Version
 

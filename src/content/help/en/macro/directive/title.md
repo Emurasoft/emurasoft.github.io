@@ -10,7 +10,7 @@ Note: To display titles on buttons on the Basic toolbar, the **Display macro tit
 
 ## Parameters
 
-_title_
+`title`
 
 Specifies the title string displayed on the toolbar button. Only icon would be displayed on the button if an empty string was specified.
 

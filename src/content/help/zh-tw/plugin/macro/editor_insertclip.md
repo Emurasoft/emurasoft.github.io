@@ -9,19 +9,19 @@ Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pszText_
+`pszText`
 
 指定要插入的文字。
 
-_iPos_
+`iPos`
 
 在剪貼簿記錄上指定舊的位置。
 
-_nFlags_
+`nFlags`
 
 指定要插入或刪除的剪貼簿的格式。
 

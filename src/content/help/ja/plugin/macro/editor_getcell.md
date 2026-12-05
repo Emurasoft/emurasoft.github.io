@@ -8,15 +8,15 @@ Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pGetLineInfo_
+`pGetLineInfo`
 
 [GET\_CELL\_INFO 構造体](../structure/get_cell_info) へのポインターを指定します。
 
-_szString_
+`szString`
 
 テキストを取得するバッファーへのポインターを指定します。
 

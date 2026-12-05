@@ -18,35 +18,35 @@ typedef struct _COLUMN_STRUCT {
 
 ## 欄位
 
-_cbSize_
+`cbSize`
 
 指定此結構的大小 (以字節為單位)，sizeof(COLUMN\_STRUCT)。
 
-_iColumn_
+`iColumn`
 
 指定列的索引。
 
-_yLineTop_
+`yLineTop`
 
 指定要設置的第一行的行號。
 
-_yLines_
+`yLines`
 
 限制要設置的行數。如果為零，則不指定限制。
 
-_pBuf_
+`pBuf`
 
 指定要設置或插入的字串。字串可以用在 strDelimiter 中指定的分隔符分隔開。
 
-_cchBuf_
+`cchBuf`
 
 不使用。
 
-_pszDelimiter_
+`pszDelimiter`
 
-指定用於 _pBuf_ 中分隔字串的分隔符。如果空著或省略該參數，同樣的字串會用於列中的每一個儲存格上。
+指定用於 `pBuf` 中分隔字串的分隔符。如果空著或省略該參數，同樣的字串會用於列中的每一個儲存格上。
 
-_flags_
+`flags`
 
 指定下列值之一。
 

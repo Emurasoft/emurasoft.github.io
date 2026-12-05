@@ -10,13 +10,13 @@ lParam = 0;
 
 ## 參數
 
-_pUNI_
+`pUNI`
 
 指定指針指向 [UNICODE\_NAME\_INFO 結構](../structure/unicode_name_info)。
 
 ## 返回值
 
-如果 UNICODE\_NAME\_INFO 結構的 _cchBuf_ 欄位是零，那返回值則是用字元數表示的一個會接收文字的緩衝區的必需大小。
+如果 UNICODE\_NAME\_INFO 結構的 `cchBuf` 欄位是零，那返回值則是用字元數表示的一個會接收文字的緩衝區的必需大小。
 
 ## 版本
 

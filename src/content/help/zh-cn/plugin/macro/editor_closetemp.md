@@ -9,11 +9,11 @@ Editor_CloseTemp( HWND hwnd, UINT nEditID );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nEditID_
+`nEditID`
 
 指定你想要关闭的临时文本 ID。
 

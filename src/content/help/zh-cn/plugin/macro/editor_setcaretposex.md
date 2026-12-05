@@ -9,11 +9,11 @@ BOOL bExtend );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nLogical_
+`nLogical`
 
 指定下列值之一。
 
@@ -27,13 +27,13 @@ _nLogical_
 | POS\_SCROLL\_DONT\_CARE | 光标位置成为滚动变得最小的地方。 |
 | POS\_SCROLL\_TOP | 光标位置成为窗口的顶部。 |
 
-_pptPos_
+`pptPos`
 
 指针指向一个指定光标位置的 [POINT\_PTR 结构](../structure/point_ptr)。
 
-_bExtend_
+`bExtend`
 
-决定是否要延伸当前选区。如果 _bExtend_ 是 TRUE，那么选区活动尾端会移动到指定位置，而定位端仍会呆在原来的位置。否则，两端都会被移动到指定的位置。
+决定是否要延伸当前选区。如果 `bExtend` 是 TRUE，那么选区活动尾端会移动到指定位置，而定位端仍会呆在原来的位置。否则，两端都会被移动到指定的位置。
 
 ## 返回值
 

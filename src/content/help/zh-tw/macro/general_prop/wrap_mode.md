@@ -18,7 +18,7 @@ object.WrapMode = nMode
 
 ## 參數
 
-_nMode_
+`nMode`
 
 從下列值中選擇。
 

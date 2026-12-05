@@ -10,7 +10,7 @@ wParam = 0
 
 ## パラメーター
 
-_szPageURL_
+`szPageURL`
 
 表示するヘルプのページのURLを指定します。
 

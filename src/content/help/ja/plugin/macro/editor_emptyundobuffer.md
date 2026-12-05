@@ -10,7 +10,7 @@ Editor_EmptyUndoBuffer( HWND hwnd );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 

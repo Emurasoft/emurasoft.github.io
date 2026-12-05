@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 ## 參數
 
-_szConfigName_
+`szConfigName`
 
 用 ANSI 字符串指定一個配置。
 

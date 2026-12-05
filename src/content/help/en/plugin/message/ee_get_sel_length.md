@@ -11,7 +11,7 @@ lParam = (LPARAM)0
 
 ## Parameters
 
-_nMaxLen_
+`nMaxLen`
 
 Specifies the maximum length. If the length exceeds this value, this value is returned.
 

@@ -11,7 +11,7 @@ lParam = (LPARAM) (FIND_REGEX_INFO_EX*) pFindRegexInfo;
 
 ## Parameters
 
-_pFindRegexInfo_
+`pFindRegexInfo`
 
 Pointer to the [FIND\_REGEX\_INFO\_EX structure](../structure/find_regex_info_ex) or [FIND\_REGEX\_INFO structure](../structure/find_regex_info).
 

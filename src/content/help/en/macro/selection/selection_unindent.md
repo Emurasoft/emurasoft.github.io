@@ -17,7 +17,7 @@ document.selection.UnIndent [ nCount ]
 
 ## Parameters
 
-_nCount_
+`nCount`
 
 Optional. Specifies the number of indentation
 levels. The default is 1. If

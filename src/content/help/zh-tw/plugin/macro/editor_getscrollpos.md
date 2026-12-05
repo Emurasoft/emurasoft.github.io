@@ -10,11 +10,11 @@ Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pptPos_
+`pptPos`
 
 指標至一個會接收捲軸位置的 [POINT\_PTR 結構](../structure/point_ptr)。
 

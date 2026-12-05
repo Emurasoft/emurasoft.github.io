@@ -17,11 +17,11 @@ typedef struct _REG_SET_VALUE_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 Size of this data structure, in bytes. Set this member to sizeof( REG\_SET\_VALUE\_INFO ).
 
-_dwKey_
+`dwKey`
 
 Specifies one of the following values to specify a key. EEREG\_CONFIG and EEREG\_EMEDITORPLUGIN require the pszConfig parameter to specify the key.
 
@@ -35,15 +35,15 @@ Specifies one of the following values to specify a key. EEREG\_CONFIG and EEREG\
 | EEREG\_EMEDITORPLUGIN | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) or eePlugin.ini\\\[(pszConfig)\] |
 | EEREG\_EMEDITORUSERS | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) or eeUsers.ini\\\[(pszConfig)\] |
 
-_pszConfig_
+`pszConfig`
 
 Specifies an additional string to specify the key when EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN, or EEREG\_EMEDITORUSERS is selected.
 
-_pszValue_
+`pszValue`
 
 Specifies the name of the value to be set. If this parameter is NULL and the dwType parameter is REG\_SZ, the entire key pointed to by dwKey and pszConfig parameters, including all entries within the key, is deleted.
 
-_dwType_
+`dwType`
 
 Specifies one of the following values to specify the type of data pointed to by the lpData parameter.
 
@@ -53,15 +53,15 @@ Specifies one of the following values to specify the type of data pointed to by 
 | REG\_DWORD | A 32-bit number. |
 | REG\_SZ | A null-terminated Unicode string. |
 
-_lpData_
+`lpData`
 
 The data to be stored. For the REG\_SZ type, the string must be null-terminated.
 
-_cbData_
+`cbData`
 
 The size of the information pointed to by the lpData parameter, in bytes. If the data is of type REG\_SZ, cbData must include the size of the terminating null character.
 
-_dwFlags_
+`dwFlags`
 
 This parameter can be EE\_REG\_VARIABLE\_SIZE if the binary data is of a variable size. Otherwise, it must be zero.
 

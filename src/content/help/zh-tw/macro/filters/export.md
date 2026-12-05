@@ -16,7 +16,7 @@ list.Export strFileName
 
 ## 參數
 
-_strFileName_
+`strFileName`
 
 指定包括 TSV 檔案的完整路徑的檔案名。
 

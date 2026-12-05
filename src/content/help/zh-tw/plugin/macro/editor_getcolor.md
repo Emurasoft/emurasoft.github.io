@@ -8,19 +8,19 @@ Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORRE
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_bFind_
+`bFind`
 
 指定 TRUE 如果檢索的顏色是尋找顏色；如果檢索的是其他部分的顏色，指定 FALSE。
 
-_nIndex_
+`nIndex`
 
 指定要檢索顏色的索引。如果 bFind 是 FALSE，那么索引一定小于 MAX\_SMART\_COLOR 值。
 
-_pclrText_
+`pclrText`
 
 指定一個指標來檢索文字顏色。它可以是一個 RGB 值或下列的值之一。
 
@@ -29,7 +29,7 @@ _pclrText_
 | DEFAULT\_COLOR | 使用 Windows 系統顏色。 |
 | TRANSPARENT\_COLOR | 顏色透明。 |
 
-_pclrBack_
+`pclrBack`
 
 指定一個指標來檢索背景顏色。它可以是一個 RGB 值或下列的值之一。
 
@@ -38,7 +38,7 @@ _pclrBack_
 | DEFAULT\_COLOR | 使用 Windows 系統顏色。 |
 | TRANSPARENT\_COLOR | 顏色透明。 |
 
-_pnAttr_
+`pnAttr`
 
 指定一個要檢索樣式的指標。它可以是下列的值之一。
 

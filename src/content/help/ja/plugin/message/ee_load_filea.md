@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPCSTR) szFileName;
 
 ## パラメーター
 
-_pLoadFileInfoEx_
+`pLoadFileInfoEx`
 
 [LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULLを指定すると、プロパティで設定された既定値で開きます。
 
-_szFileName_
+`szFileName`
 
 読み込むファイル名をフルパスで指定します。存在しないファイル名を指定すると、エラーが発生します。
 

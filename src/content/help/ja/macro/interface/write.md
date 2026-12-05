@@ -16,7 +16,7 @@ Interface.write str
 
 ## パラメーター
 
-_str_
+`str`
 
 渡す文字列を指定します。
 

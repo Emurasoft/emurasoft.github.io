@@ -19,7 +19,7 @@ object.WrapMode = nMode
 
 ## パラメーター
 
-_nMode_
+`nMode`
 
 次の値から選択します。
 

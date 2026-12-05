@@ -8,11 +8,11 @@ Editor_GetRef( HWND hwnd, ATOM atom );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_atom_
+`atom`
 
 指定一个指定插件文件名的 atom。
 

@@ -16,11 +16,11 @@ WebBar.scrollBy dx, dy
 
 ## 參數
 
-_dx_
+`dx`
 
 指定要捲動的水平距離。
 
-_dy_
+`dy`
 
 指定要捲動的垂直距離。
 

@@ -16,19 +16,19 @@ wnd.SetPosition x, y, width, height
 
 ## Parameters
 
-_x_
+`x`
 
 Specifies the horizontal position of the window, in pixels.
 
-_y_
+`y`
 
 Specifies the vertical position of the window, in pixels.
 
-_width_
+`width`
 
 Specifies the width of the window, in pixels.
 
-_height_
+`height`
 
 Specifies the height of the window, in pixels.
 

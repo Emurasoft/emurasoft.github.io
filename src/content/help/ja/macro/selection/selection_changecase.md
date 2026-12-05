@@ -16,7 +16,7 @@ document.selection.ChangeCase nFlags
 
 ## パラメーター
 
-_nFlags_
+`nFlags`
 
 次の中から選択して指定ます。
 

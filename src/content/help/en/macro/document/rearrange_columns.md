@@ -16,7 +16,7 @@ document.RearrangeColumns strColumns
 
 ## Parameters
 
-_strColumns_
+`strColumns`
 
 Specifies a string indicating the order of columns to be rearranged. For instance, "1, 3, 5" indicates the result will include the first, third, and fifth columns of the original CSV document.
 

@@ -16,7 +16,7 @@ bSuccess = clipboardData.setData( sDataFormat, sData, iPos )
 
 ## 参数
 
-_sDataFormat_
+`sDataFormat`
 
 指定一个或多个下列数据格式值得字符串。
 
@@ -26,11 +26,11 @@ _sDataFormat_
 | LineText | 指定行文本格式。 |
 | BoxText | 指定框文本格式。 |
 
-_sData_
+`sData`
 
 把文本数据指定为字符串。
 
-_iPos_
+`iPos`
 
 可选。指定剪贴板记录中的位置如果你想要设置更旧的剪贴板数据。如果该值是零或被省略，会分配当前数据。
 

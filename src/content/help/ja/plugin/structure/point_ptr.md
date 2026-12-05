@@ -11,10 +11,10 @@ typedef struct tagPOINT_PTR {
 
 ## フィールド
 
-_x_
+`x`
 
 水平方向の値を指定します。
 
-_y_
+`y`
 
 垂直方向の値を指定します。

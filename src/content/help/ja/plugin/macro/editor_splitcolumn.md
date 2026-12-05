@@ -9,11 +9,11 @@ Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, i
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nType_
+`nType`
 
 次の値のいずれかを指定することができます。
 
@@ -23,7 +23,7 @@ _nType_
 | COLUMN\_SPLIT\_TO\_LINES | 指定した列を、区切り文字で分割して下の行に置きます。 |
 | COLUMN\_SPLIT\_TO\_NONE | 指定した列を、区切り文字で分割しませんが、並べ替えまたは分割後の重複文字列を削除します。 |
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。分割文字列を並べ替えるには SORT\_ENABLED を指定する必要があり、他のフラグと組み合わせて並べ替えの動作を指定します。重複した分割文字列を削除するには SORT\_DELETE\_DUPLICATE を指定する必要があります。
 
@@ -55,23 +55,23 @@ _nFlags_
 | SORT\_TEXT | テキストを並べ替えます。 |
 | SORT\_WORDS | 単語数で並べ替えます。 |
 
-_anColumns_
+`anColumns`
 
 0 で始まるインデックスを含む整数の配列を指定します。
 
-_nNumOfColumns_
+`nNumOfColumns`
 
 anColumns で指定した列の数を指定します。
 
-_nLimitTo_
+`nLimitTo`
 
 セル毎の分割の最大数を指定します。
 
-_pszSeparator_
+`pszSeparator`
 
 列を分割する際に使用する区切り文字列を指定します。
 
-_pszLocale_
+`pszLocale`
 
 並べ替えで使用するロケールを指定します。これが空の場合、カスタマイズ ダイアログ ボックスで指定されているロケールを使用します。
 

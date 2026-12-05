@@ -18,19 +18,19 @@ typedef struct _RUN_MACRO_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 Size of this data structure, in bytes. Set this member to sizeof( RUN\_MACRO\_INFO ) before sending the EE\_RUN\_MACRO message.
 
-_pszMacroFile_
+`pszMacroFile`
 
 Specifies the path and file name of the macro file you want to run.
 
-_pszText_
+`pszText`
 
 Specifies a macro text on memory that you want to run.
 
-_nFlags_
+`nFlags`
 
 Specifies one of the following values.
 
@@ -39,7 +39,7 @@ Specifies one of the following values.
 | RUN\_FILE | pszMacroFile parameter is valid. |
 | RUN\_TEXT | pszText parameter is valid. |
 
-_nDefMacroLang_
+`nDefMacroLang`
 
 Specifies a combination of the following values.
 
@@ -51,19 +51,19 @@ Specifies a combination of the following values.
 | MACRO\_LANG\_UNKNOWN | The macro language is unknown. |
 | MACRO\_SYNC\_ONLY | Executes the macro synchronously. |
 
-_ptOrgPos_
+`ptOrgPos`
 
 Specifies the original position of the macro.
 
-_ptCodePos_
+`ptCodePos`
 
 Specifies the code position of the macro.
 
-_ptErrorPos_
+`ptErrorPos`
 
 Specifies the error position of the macro.
 
-_hstrResult_
+`hstrResult`
 
 Output. Receives the handle to the output string that the macro returns. The caller is responsible to free this handle by using the GlobalFree function.
 

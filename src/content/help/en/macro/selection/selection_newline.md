@@ -16,7 +16,7 @@ document.selection.NewLine [ nCount ]
 
 ## Parameters
 
-_nCount_
+`nCount`
 
 Optional. Specifies the number of newline characters at the cursor position. The
 default is 1.

@@ -16,7 +16,7 @@ sData = clipboardData.getData( sDataFormat, iPos )
 
 ## Parameters
 
-_sDataFormat_
+`sDataFormat`
 
 String that specifies one or more of the following data format values.
 
@@ -27,9 +27,9 @@ String that specifies one or more of the following data format values.
 | BoxText | Specifies the box text format. |
 | html | Specifies the HTML format. |
 
-_iPos_
+`iPos`
 
-Optional. Specifies the position in the Clipboard history if you want to retrieve older clipboard data. If this is -1 or omitted, the current data is retrieved. This value must be 0 or -1 if "html" is specified in the _sDataFormat_ parameter.
+Optional. Specifies the position in the Clipboard history if you want to retrieve older clipboard data. If this is -1 or omitted, the current data is retrieved. This value must be 0 or -1 if "html" is specified in the `sDataFormat` parameter.
 
 ## Examples
 

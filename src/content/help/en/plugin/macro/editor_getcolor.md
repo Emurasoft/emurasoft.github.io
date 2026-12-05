@@ -8,19 +8,19 @@ Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORRE
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_bFind_
+`bFind`
 
 Specifies TRUE if retrieving colors for Find, or FALSE if retrieving colors for one of other parts.
 
-_nIndex_
+`nIndex`
 
 Specifies the index to retrieve colors. If bFind is FALSE, the index must be less than MAX\_SMART\_COLOR.
 
-_pclrText_
+`pclrText`
 
 Specifies a pointer to retrieve the text color. It is an RGB value of the color or one of the following values.
 
@@ -29,7 +29,7 @@ Specifies a pointer to retrieve the text color. It is an RGB value of the color 
 | DEFAULT\_COLOR | The Windows system color is used. |
 | TRANSPARENT\_COLOR | The color is transparent. |
 
-_pclrBack_
+`pclrBack`
 
 Specifies a pointer to retrieve the background color. It is an RGB value of the color or one of the following values.
 
@@ -38,7 +38,7 @@ Specifies a pointer to retrieve the background color. It is an RGB value of the 
 | DEFAULT\_COLOR | The Windows system color is used. |
 | TRANSPARENT\_COLOR | The color is transparent. |
 
-_pnAttr_
+`pnAttr`
 
 Specifies a pointer to retrieve the style. It is one of the following values.
 

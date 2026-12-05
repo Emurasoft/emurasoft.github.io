@@ -16,7 +16,7 @@ strText = popupmenu.GetText( id )
 
 ## 매개 변수
 
-_id_
+`id`
 
 [Add 메서드](add) 에 의해 지정된 메뉴 항목의 정수 식별자 입니다.
 

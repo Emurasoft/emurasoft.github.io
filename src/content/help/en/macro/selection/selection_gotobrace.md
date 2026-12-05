@@ -16,7 +16,7 @@ document.selection.GoToBrace [ bExtend ]
 
 ## Parameters
 
-_bExtend_
+`bExtend`
 
 Optional. Specifies whether the moved text is collapsed or not. The default
 is false and the moved text is collapsed.

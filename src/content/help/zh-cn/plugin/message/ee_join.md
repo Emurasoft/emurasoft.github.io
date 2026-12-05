@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 参数
 
-_pJoinInfo_
+`pJoinInfo`
 
 指针指向 [JOIN\_INFO](../structure/join_info) 结构｡
 

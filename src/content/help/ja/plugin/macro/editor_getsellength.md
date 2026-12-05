@@ -8,11 +8,11 @@ nLen = Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nMaxLen_
+`nMaxLen`
 
 最大の長さを指定します。長さがこの値を超える場合は、この値が返されます。
 

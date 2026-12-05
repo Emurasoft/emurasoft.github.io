@@ -9,7 +9,7 @@ Editor_GetClipPos( HWND hwnd );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 

@@ -9,15 +9,15 @@ Editor_SetSelTypeEx( hwnd, bNeedAlways, nSelType );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_bNeedAlways_
+`bNeedAlways`
 
 如果该参数是 TRUE，你能设置选区状态的类型即使没有选取任何文本。如果该参数是 FALSE，SEL\_TYPE\_NONE 将会取消对选择部分的选取。
 
-_nSelType_
+`nSelType`
 
 你能指定一个下列值的组合。 However,
 SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX cannot be

@@ -18,39 +18,39 @@ typedef struct _TEMP_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 Size of this data structure, in bytes. Set this member to sizeof( TEMP\_INFO ) before sending the [EE\_EDIT\_TEMP](../message/ee_edit_temp) message.
 
-_pszTempText_
+`pszTempText`
 
 Specifies temporary text on memory that you want to open as a new document.
 
-_pszTitle_
+`pszTitle`
 
 Specifies the title of the new document.
 
-_pszIconPath_
+`pszIconPath`
 
 Specifies the path and file name of the icon that you want to use as a new document.
 
-_pszConfig_
+`pszConfig`
 
 Specifies the name of the configuration that the new document should use.
 
-_ptInitialCaret_
+`ptInitialCaret`
 
 Specifies the initial cursor position.
 
-_nID_
+`nID`
 
 Specifies an ID when you want to activate or close the temporary text.
 
-_nEncoding_
+`nEncoding`
 
 Specifies the encoding of the file.
 
-_nFlags_
+`nFlags`
 
 Specifies one of the following values.
 

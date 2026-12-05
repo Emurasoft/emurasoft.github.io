@@ -17,7 +17,7 @@ document.selection.Delete [ nCount ]
 
 ## 매개 변수
 
-_nCount_
+`nCount`
 
 선택 사항입니다.
 커서의 오른쪽으로 삭제할 문자의 수를 지정합니다. 기본 값은 1입니다.

@@ -16,7 +16,7 @@ match  = reg.Find( strText )
 
 ## 参数
 
-_strText_
+`strText`
 
 指定要用正则表达式搜索的字符串。
 

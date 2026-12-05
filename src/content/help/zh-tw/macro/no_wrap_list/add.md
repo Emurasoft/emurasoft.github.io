@@ -16,11 +16,11 @@ list.Add sName, bEnabled
 
 ## 參數
 
-_sName_
+`sName`
 
 指定要添加的項目名稱。
 
-_bEnabled_
+`bEnabled`
 
 指定是否啟用項目。
 

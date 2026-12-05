@@ -8,15 +8,15 @@ Editor_GetStatusW( HWND hwnd, LPWSTR szStatus, UINT nBufSize );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nBufSize_
+`nBufSize`
 
-用字符数指定缓冲区的大小，包括终止空字符。你能指定 0 如果 _szStatus_ 为空。如果缓冲区大小不够， _szStatus_ 不会检索任何字符串。
+用字符数指定缓冲区的大小，包括终止空字符。你能指定 0 如果 `szStatus` 为空。如果缓冲区大小不够， `szStatus` 不会检索任何字符串。
 
-_szStatus_
+`szStatus`
 
 指定要检索字符串的缓冲区。如果指定值为是空 (NULL)，返回足够的缓冲区大小来检索字符串。
 

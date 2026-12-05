@@ -9,15 +9,15 @@ Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_iDoc_
+`iDoc`
 
 Specifies the index of the target document. If -1 is specified, the currently active document will be targeted.
 
-_hDoc_
+`hDoc`
 
 Specifies the handle to the target document. If NULL is specified, the currently active document will be targeted.
 

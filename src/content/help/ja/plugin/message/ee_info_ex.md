@@ -10,7 +10,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [INFO\_EX\_DATA 構造体](../structure/info_ex_data) へのポインターを指定します。
 

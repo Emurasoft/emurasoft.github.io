@@ -11,11 +11,11 @@ lParam = 0;
 
 ## 參數
 
-_hwndParent_
+`hwndParent`
 
 EmEditor 框架視窗的視窗控制代碼。
 
-_flags_
+`flags`
 
 指定要檢索的一個位圖的位圖大小和顏色深度。它可以是下列標志的組合。
 

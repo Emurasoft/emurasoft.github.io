@@ -15,25 +15,25 @@ typedef struct _UNICODE_NAME_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies sizeof( UNICODE\_NAME\_INFO ).
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters including the terminating NULL.
 
-_pBuf_
+`pBuf`
 
 Specifies the pointer to the buffer to retrieve the Unicode name.
 
-_pstrSrc_
+`pstrSrc`
 
 Specifies the source character or string.
 
-_cchSrc_
+`cchSrc`
 
-Specifies the number of characters specified in _pstrSrc_.
+Specifies the number of characters specified in `pstrSrc`.
 
 ## Version
 

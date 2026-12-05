@@ -16,11 +16,11 @@ strResult = reg.Replace( strText, strReplace )
 
 ## Parameters
 
-_strText_
+`strText`
 
 Specifies a string to search for the regular expression.
 
-_strReplace_
+`strReplace`
 
 Specifies a string to replace with.
 

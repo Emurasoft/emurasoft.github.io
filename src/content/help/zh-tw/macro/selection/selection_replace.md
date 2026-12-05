@@ -16,22 +16,22 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 
 ## 參數
 
-_strFind_
+`strFind`
 
 指定一個要搜索的字串。如果指定 eeExFindNumberRange，此字串是以區間表示的數字範圍。
 
-_strReplace_
+`strReplace`
 
 Specifies a string to replace with.
 
-_nFlags_
+`nFlags`
 
 指定一個下列值的組合:
 
 |     |     |
 | --- | --- |
 | eeFindAround | 到達文檔末尾時，移至文檔開頭再搜尋。 |
-| eeFindExtract | 如果在 _nExFlags_ 中未指定 eeExFindInsertColumn，則此方法使用規則運算式將尋找結果抽出到新文檔中。eeFindReplaceRegExp 必須在 nFlags 中指定，並且 _strReplace_ 不能為空。<br>如果在 _nExFlags_ 中指定 eeExFindInsertColumn，則 CSV 文檔必須處於活動狀態，並且一個 或更多列必須被選擇。此外，如果在 _nFlags_ 中未指定 eeFindReplaceRegExp，則該方法將插入具有符合字串的新列。如果在 _nFlags_ 中指定了 eeFindReplaceRegExp，則該方法將使用規則運算式插入帶有取代運算式的新列。 |
+| eeFindExtract | 如果在 `nExFlags` 中未指定 eeExFindInsertColumn，則此方法使用規則運算式將尋找結果抽出到新文檔中。eeFindReplaceRegExp 必須在 nFlags 中指定，並且 `strReplace` 不能為空。<br>如果在 `nExFlags` 中指定 eeExFindInsertColumn，則 CSV 文檔必須處於活動狀態，並且一個 或更多列必須被選擇。此外，如果在 `nFlags` 中未指定 eeFindReplaceRegExp，則該方法將插入具有符合字串的新列。如果在 `nFlags` 中指定了 eeFindReplaceRegExp，則該方法將使用規則運算式插入帶有取代運算式的新列。 |
 | eeFindMatchDotNL | 規則運算式 "." 符合新行字元。 |
 | eeFindOutput | 將抽出結果顯示為輸出列中的清單。必須與 eeFindExtract 結合使用。 |
 | eeFindReplaceCase | 區分大小寫。 |
@@ -46,7 +46,7 @@ _nFlags_
 | eeReplaceAll | 立即取代全部。 |
 | eeReplaceSelOnly | 僅取代選定內容。 |
 
-_nExFlags_
+`nExFlags`
 
 指定一個下列值的組合。但是，eeExFindRegexBoost，eeExFindRegexOnigmo 和 eeExFindRegexOnigmoPerl 中只能指定一個。如果不指定，那么會使用預設的規則運算式引擎。
 

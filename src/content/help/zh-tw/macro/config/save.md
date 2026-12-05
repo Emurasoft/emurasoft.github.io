@@ -16,7 +16,7 @@ object.Save [ strName ]
 
 ## 參數
 
-_strName_
+`strName`
 
 可選。指定要儲存的組態名稱。如果省略，名稱將不會更改。
 

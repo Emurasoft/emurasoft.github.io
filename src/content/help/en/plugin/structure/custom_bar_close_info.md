@@ -12,11 +12,11 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 ## Members
 
-_nID_
+`nID`
 
 \[in\] The custom bar ID.
 
-_iPos_
+`iPos`
 
 \[in\] The position of the custom bar immediately before it is closed.
 
@@ -27,7 +27,7 @@ _iPos_
 | 2 | The right side of the window. |
 | 3 | The bottom of the window. |
 
-_dwFlags_
+`dwFlags`
 
 \[out\] The reason that the custom bar is closed.
 

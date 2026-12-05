@@ -9,11 +9,11 @@ Editor_ExecCommand( HWND hwnd, UINT nCmdID );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nCmdID_
+`nCmdID`
 
 要執行的命令的識別符。請檢視 [命令 ID](../cmdid/index)。
 

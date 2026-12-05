@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 参数
 
-_pnProductType_
+`pnProductType`
 
 指定一个指针指向整数值。这个消息返回下列值之一。
 

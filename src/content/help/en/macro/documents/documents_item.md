@@ -16,7 +16,7 @@ doc = editor.Documents.Item( Index )
 
 ## Parameters
 
-_Index_
+`Index`
 
 Specifies the index of the document as a one-based integer.
 

@@ -16,7 +16,7 @@ document.selection.LineOpen [ bAbove ]
 
 ## 매개 변수
 
-_bAbove_
+`bAbove`
 
 선택 사항입니다.
 true가 지정되면 현재 줄의 시작점에 새로운 줄을 삽입합니다.

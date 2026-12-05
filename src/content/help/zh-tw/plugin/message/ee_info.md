@@ -19,7 +19,7 @@ lParam = (LPARAM)lParam;
 
 ## 參數
 
-_nCmd_
+`nCmd`
 
 指定要檢索或設置的參數。這個參數可以是下面表格中所列的值之一。
 
@@ -145,11 +145,11 @@ _nCmd_
 | EI\_GET\_FAST\_VIEW | 獲取文檔是否處於快速檢視模式（僅限 EmEditor Professional 26.3 或更高版本）。 | 不使用。 | (BOOL)bFastView<br> 如果文檔處於快速檢視模式，則為 TRUE。 |
 | EI\_GET\_FAST\_VIEW\_DIFF\_PATH | 檢索檔案的快速檢視模式差異檔路徑（僅限 EmEditor Professional 26.4 或更高版本）。如果找不到該檔案的差異檔，則檢索 **儲存差異** 命令將會儲存差異檔的路徑。 | (FAST\_VIEW\_DIFF\_PATH\_INFO\*)pInfo<br> 指定一個指針指向 [FAST\_VIEW\_DIFF\_PATH\_INFO](../structure/fast_view_diff_path_info) 結構。 | (size\_t)cch<br> 路徑的長度（以字元為單位，不包括終止空字元），失敗時為 0。 |
 
-_iDoc_
+`iDoc`
 
 指定目標文件的索引。指定目標文件的索引。應當指定一個從 1 開始的索引在 wParam 參數的高字處。如果 wParam 參數的高字處指定了 0，那么目前使用中的文件就會成為目標文件。根據不同的 nCmd，這個參數也有可能不被使用。如果是這個情況，那么 wParam 的高字一定是 0。
 
-_lParam_
+`lParam`
 
 取決于指定的參數。
 

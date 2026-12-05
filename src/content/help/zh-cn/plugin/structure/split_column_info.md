@@ -18,11 +18,11 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 ## 字段
 
-_cbSize_
+`cbSize`
 
 指定 sizeof( SPLIT\_COLUMN\_INFO )。
 
-_nType_
+`nType`
 
 你可以指定下列值之一。
 
@@ -32,7 +32,7 @@ _nType_
 | COLUMN\_SPLIT\_TO\_LINES | 按分隔符拆分指定的列并将其放到下方的行中。 |
 | COLUMN\_SPLIT\_TO\_NONE | 不拆分但按分隔符在指定列中排序或删除重复字符串。 |
 
-_nFlags_
+`nFlags`
 
 你可以指定以下值的组合。必须指定 SORT\_ENABLED 来对拆分字符串进行排序，并与其他标志结合以指定排序行为。必须指定 SORT\_DELETE\_DUPLICATE 才能删除重复的拆分字符串。
 
@@ -62,25 +62,25 @@ _nFlags_
 | SORT\_STRINGSORT | 标点符号被视为与符号相同。 |
 | SORT\_TEXT | 对文本进行排序。 |
 | SORT\_WORDS | 按字数对字符串进行排序。 |
-| SPLIT\_DONT\_DISCARD\_EXTRA | 当 _nLimit_ 不为 0 时，不丢弃多余的拆分字符串。 |
+| SPLIT\_DONT\_DISCARD\_EXTRA | 当 `nLimit` 不为 0 时，不丢弃多余的拆分字符串。 |
 
-_anColumns_
+`anColumns`
 
 指定包含从 0 开始的列的索引的整数数组。
 
-_nNumOfColumns_
+`nNumOfColumns`
 
-指定在 _anColulmns_ 中指定的列数。
+指定在 `anColulmns` 中指定的列数。
 
-_nLimit_
+`nLimit`
 
 指定每个单元格的最大拆分数。
 
-_pszSeparator_
+`pszSeparator`
 
 当拆分列时，指定一个字符串为分隔符。
 
-_pszLocale_
+`pszLocale`
 
 指定用于排序的区域设置信息。 如果为空，则使用“自定义”对话框中指定的区域设置。
 

@@ -10,7 +10,7 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 ## パラメーター
 
-_szConfigName_
+`szConfigName`
 
 設定の名前を指定します。
 

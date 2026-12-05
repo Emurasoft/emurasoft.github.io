@@ -10,7 +10,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## 参数
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合。
 
@@ -21,7 +21,7 @@ _nFlags_
 | FLAG\_FOCUS\_OUTPUT | 把键盘焦点设置到输出栏上。 |
 | FLAG\_CLEAR\_OUTPUT | 清除输出栏中的内容。 |
 
-_szString_
+`szString`
 
 指定要被追加的字符串。
 

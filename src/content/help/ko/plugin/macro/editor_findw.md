@@ -8,11 +8,11 @@ Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind )
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정할 수 있습니다.
 
@@ -32,7 +32,7 @@ _nFlags_
 | FLAG\_FIND\_SAVE\_HISTORY | 반복 검색을 위해 검색할 문자열을 저장합니다. |
 | FLAG\_FIND\_SELECT\_ALL | 일치하는 문자열을 모두 검색합니다. |
 
-_szFind_
+`szFind`
 
 검색할 문자열을 지정합니다.
 

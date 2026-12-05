@@ -23,11 +23,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 \[in\] Size of this data structure, in bytes. Set this member to sizeof( FIND\_REGEX\_INFO\_EX ) before sending the EE\_FIND\_REGEX message.
 
-_nFlags_
+`nFlags`
 
 \[in\] Specifies a combination of the following values.
 
@@ -41,51 +41,51 @@ _nFlags_
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | Uses Onigmo as the regular expression engine, using the Perl syntax. |
 | FLAG\_FIND\_SEPARATE\_CRLF | Treats CR and LF separately. |
 
-_pszRegex_
+`pszRegex`
 
 \[in\] Specifies a regular expression to search for.
 
-_pszText_
+`pszText`
 
 \[in\] Specifies a string to search.
 
-_ppszStart_
+`ppszStart`
 
 \[out\] The pointer at the beginning of the string where the regular expression matches.
 
-_ppszEnd_
+`ppszEnd`
 
 \[out\] The pointer at the end of the string where the regular expression matches.
 
-_ppszNext_
+`ppszNext`
 
 \[out\] The pointer at the position of the string where the next regular expression search should occur if necessary.
 
-_pszReplace_
+`pszReplace`
 
 \[in\] Specifies a replace expression.
 
-_pszResult_
+`pszResult`
 
 \[out\] Specifies a pointer to the buffer to receive the replaced string.
 
-_cchResult_
+`cchResult`
 
 \[in\] Specifies the size of the buffer in characters.
 
-_pszStartAt_
+`pszStartAt`
 
 \[in\] Specifies the starting position where the search begins. If this is NULL, the search starts at the beginning of the string (pszText).
 
-_nBackRefResult_
+`nBackRefResult`
 
 \[out\] Returns the number of backreferences stored in the BackRef field.
 
-_nBackRefBuf_
+`nBackRefBuf`
 
 \[in\] This field should be MAX\_BACK\_REF if you want to receive backreferences, or 0 if you don't need to receive backreferences.
 
-_BackRef_
+`BackRef`
 
 \[out\] Returns backreferences. For example, BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>.
 

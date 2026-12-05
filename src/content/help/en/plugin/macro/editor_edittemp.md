@@ -9,35 +9,35 @@ Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR pszIc
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pszTempText_
+`pszTempText`
 
 Specifies temporary text on memory that you want to open as a new document.
 
-_pszTitle_
+`pszTitle`
 
 Specifies the title of the new document.
 
-_pszIconPath_
+`pszIconPath`
 
 Specifies the path and file name of the icon that you want to use as a new document.
 
-_pszConfig_
+`pszConfig`
 
 Specifies the name of the configuration that the new document should use.
 
-_nEncoding_
+`nEncoding`
 
 Specifies the encoding of the file. The encoding constants are listed in ["EmEditor Macro Reference: Encoding Constants".](../../macro/const/const_encoding)
 
-_pptInitialCaret_
+`pptInitialCaret`
 
 Specifies the initial cursor position.
 
-_nFlags_
+`nFlags`
 
 Specifies one of the following values.
 

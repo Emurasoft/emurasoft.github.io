@@ -10,11 +10,11 @@ lParam = (LPARAM) (FIND_REPLACE_INFO*) pFindReplaceInfo;
 
 ## パラメーター
 
-_pBatchInfo_
+`pBatchInfo`
 
 [BATCH\_INFO 構造体](../structure/batch_info) へのポインターを指定します。連続検索を指定しない場合、このパラメーターは NULL にすることができます。
 
-_pFindReplaceInfo_
+`pFindReplaceInfo`
 
 [FIND\_REPLACE\_INFO 構造体](../structure/find_replace_info) へのポインターを指定します。pBatchInfo が NULL でない場合、このパラメーターは FIND\_REPLACE\_INFO 構造体の配列を指定します。
 

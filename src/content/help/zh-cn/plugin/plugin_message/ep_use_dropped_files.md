@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 参数
 
-_hwndView_
+`hwndView`
 
 EmEditor 查看的窗口句柄。
 

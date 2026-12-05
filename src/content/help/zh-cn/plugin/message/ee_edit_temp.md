@@ -11,7 +11,7 @@ lParam = (LPARAM) (TEMP_INFO) pTI;
 
 ## 参数
 
-_pTI_
+`pTI`
 
 指针指向 [TEMP\_INFO](../structure/temp_info) 结构。
 

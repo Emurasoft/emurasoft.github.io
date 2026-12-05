@@ -10,11 +10,11 @@ Editor_SetSelLength( HWND hwnd, UINT nLen );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nLen_
+`nLen`
 
 Specifies the character length of the selection.
 

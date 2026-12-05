@@ -15,24 +15,24 @@ typedef struct _CLIP_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 Size of this data structure, in bytes. Set this member to sizeof( CLIP\_INFO ) before sending the [EE\_CLIP\_HISTORY](../message/ee_clip_history) message.
 
-_pszBuf_
+`pszBuf`
 
 Specifies the buffer that receives the text, or the text to be inserted.
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters including the terminating NULL character.
 
-_iPos_
+`iPos`
 
-Specifies a position in the Clipboard history. If (UINT)-1 is specified while _nAction_ specifies CI\_GET\_CLIP, the actual clipboard contents are retrieved rather than getting from the
+Specifies a position in the Clipboard history. If (UINT)-1 is specified while `nAction` specifies CI\_GET\_CLIP, the actual clipboard contents are retrieved rather than getting from the
 Clipboard history.
 
-_nAction_
+`nAction`
 
 Specifies one of the following values. However, only CI\_INSERT\_CLIP can be combined with CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP.
 
@@ -47,7 +47,7 @@ Specifies one of the following values. However, only CI\_INSERT\_CLIP can be com
 | CI\_MOVE\_CLIP | Moves the specified position in the Clipboard history to another position. |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | Prevents the current real Clipboard contents replaced by the Clipboard History. This value can be used in combination with CI\_INSERT\_CLIP. |
 
-_nFlags_
+`nFlags`
 
 When nAction is CI\_INSERT\_CLIP or CI\_REMOVE\_CLIP, this value specifies the format of the Clipboard to be inserted or removed. When nAction is CI\_GET\_CLIP, this value is filled with the actual Clipboard format. When nAction is CI\_MOVE\_CLIP, this value is the destination position. Otherwise this value is ignored, and it must be zero. If this value is needed, it is one of the following values.
 

@@ -10,11 +10,11 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 参数
 
-_bCanMoveCursor_
+`bCanMoveCursor`
 
 如果该参数是 TRUE 并且 [**通过滚动位置移动光标** 复选框](../../dlg/properties/scroll/index) 被勾选，光标位置也会被移动。如果该参数是 FALSE，光标位置则不会被移动。
 
-_pptPos_
+`pptPos`
 
 指针指向一个指定滚动栏位置的 [POINT\_PTR 结构](../structure/point_ptr)。光标位置将不会被改变。
 

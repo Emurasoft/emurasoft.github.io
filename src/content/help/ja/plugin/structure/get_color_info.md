@@ -15,19 +15,19 @@ typedef struct _GET_COLOR_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 \[In\] データ構造体をバイト単位で指定します。 [EE\_GET\_COLOR](../message/ee_get_color) メッセージを送信する前に、sizeof( GET\_COLOR\_INFO ) を指定します。
 
-_bFind_
+`bFind`
 
 \[in\] 検索の色を取得する場合には TRUE を、それ以外の部分の色を取得する場合には FALSE を指定します。
 
-_nIndex_
+`nIndex`
 
 \[in\] 色を取得するインデックスを指定します。bFind が FALSE の場合、インデックスは MAX\_SMART\_COLOR より小さい値である必要があります。
 
-_clrText_
+`clrText`
 
 \[out\] [EE\_GET\_COLOR](../message/ee_get_color) メッセージから戻ると、このフィールドには文字色が格納されます。この値は、RGB値、または次のいずれかの値になります。
 
@@ -36,7 +36,7 @@ _clrText_
 | DEFAULT\_COLOR | Windows システム色が使用されます。 |
 | TRANSPARENT\_COLOR | 透明色です。 |
 
-_clrBack_
+`clrBack`
 
 \[out\] [EE\_GET\_COLOR](../message/ee_get_color) メッセージから戻ると、このフィールドには背景色が格納されます。この値は、RGB値、または次のいずれかの値になります。
 
@@ -45,7 +45,7 @@ _clrBack_
 | DEFAULT\_COLOR | Windows システム色が使用されます。 |
 | TRANSPARENT\_COLOR | 透明色です。 |
 
-_nAttr_
+`nAttr`
 
 \[out\] [EE\_GET\_COLOR](../message/ee_get_color) メッセージから戻ると、このフィールドにはスタイルが格納されます。この値は、次のいずれかの値になります。
 

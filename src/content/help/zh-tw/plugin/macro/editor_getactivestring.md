@@ -8,11 +8,11 @@ Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pTipInfo_
+`pTipInfo`
 
 指針指向 [ACTIVE\_STRING\_INFO](../structure/active_string_info) 結構。
 

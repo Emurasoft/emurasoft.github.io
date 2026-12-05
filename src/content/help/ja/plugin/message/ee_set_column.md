@@ -11,7 +11,7 @@ lParam = (LPARAM)(SET_COLUMN_INFO*) pColumnStruct;
 
 ## パラメーター
 
-_pColumnStruct_
+`pColumnStruct`
 
 [COLUMN\_STRUCT](../structure/column_struct) 構造体へのポインターを指定します。
 

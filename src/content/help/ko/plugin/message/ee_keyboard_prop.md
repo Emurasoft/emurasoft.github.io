@@ -12,11 +12,11 @@ lParam = (LPARAM)(LPCWSTR)pszConfigName;
 
 ## 매개 변수
 
-_nCmdID_
+`nCmdID`
 
 키보드 속성에 초기 선택의 command ID를 지정합니다.
 
-_pszConfigName_
+`pszConfigName`
 
 EmEditor가 키보드 속성을 표시하는 구성을 지정합니다.
 

@@ -10,7 +10,7 @@ lParam = (LPARAM) (AUTOFILL_INFO*) pInfo;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Pointer to the [AUTOFILL\_INFO](../structure/autofill_info) structure.
 

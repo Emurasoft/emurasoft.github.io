@@ -9,11 +9,11 @@ Editor_FindInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pGrepInfo_
+`pGrepInfo`
 
 指定一個指標至 [GREP\_INFOA 結構](../structure/grep_infoa)。
 

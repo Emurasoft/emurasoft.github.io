@@ -11,7 +11,7 @@ lParam = (LPARAM) (OUTLINE_ARRAY_INFO*) pOutlineArrayInfo;
 
 ## パラメーター
 
-_pOutlineArrayInfo_
+`pOutlineArrayInfo`
 
 [OUTLINE\_ARRAY\_INFO](../structure/outline_array_info) 構造体へのポインターを指定します。
 

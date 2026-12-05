@@ -8,15 +8,15 @@ Editor_GetStatusW( HWND hwnd, LPWSTR szStatus, UINT nBufSize );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nBufSize_
+`nBufSize`
 
-用字元數指定緩沖區的大小，包括終止空字元。您能指定 0 如果 _szStatus_ 為空。如果緩沖區大小不夠， _szStatus_ 不會檢索任何字串。
+用字元數指定緩沖區的大小，包括終止空字元。您能指定 0 如果 `szStatus` 為空。如果緩沖區大小不夠， `szStatus` 不會檢索任何字串。
 
-_szStatus_
+`szStatus`
 
 指定要檢索字串的緩沖區。如果指定值為是空 (NULL)，返回足夠的緩沖區大小來檢索字串。
 

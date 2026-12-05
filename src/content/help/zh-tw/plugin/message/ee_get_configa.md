@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPSTR) szConfigName;
 
 ## 參數
 
-_szConfigName_
+`szConfigName`
 
 指定會接收配置名稱的一個緩沖區。緩沖區大小必須至少是 MAX\_CONFIG\_NAME 所標示的位元數。
 

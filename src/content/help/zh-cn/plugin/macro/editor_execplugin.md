@@ -8,15 +8,15 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pszName_
+`pszName`
 
 指定插件文件名。
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合。PLUGIN\_FLAG\_EXEC\_COMMAND，PLUGIN\_FLAG\_USER\_MSG，和 PLUGIN\_FLAG\_QUERY\_STATUS 一定要专门指定。
 
@@ -27,11 +27,11 @@ _nFlags_
 | PLUGIN\_FLAG\_QUERY\_STATUS | 检索插件状态。如果指定该值，那么忽略 wParam 和 lParam 参数。 |
 | PLUGIN\_FLAG\_ABSOLUTE\_PATH | pszName 包含文件的完整路径。如果不指定这个标志，插件一定要在默认插件文件夹中，即 EmEditor 安装文件夹中的 PlugIns 子文件夹中。 |
 
-_wParam_
+`wParam`
 
 指定第一个送至插件的参数。参数的含义取决于插件。
 
-_lParam_
+`lParam`
 
 指定第二个送至插件的参数。参数的含义取决于插件。
 

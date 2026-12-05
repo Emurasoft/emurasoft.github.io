@@ -16,7 +16,7 @@ document.selection.ExtractFrequent nType, nFlags, nCsvFormat, nNumOfLines, sIgno
 
 ## 參數
 
-_nType_
+`nType`
 
 指定以下值之一。如果省略，則使用 eeFreqTypeLines。
 
@@ -30,15 +30,15 @@ _nType_
 | eeFreqTypeUri | 創建一個常用 URI 的清單。 |
 | eeFreqTypeEmail | 創建一個常用電子郵件地址清單。 |
 
-_nNumOfLines_
+`nNumOfLines`
 
 指定要抽出的最大字串數。實際匯出可能會超過此數字，以便包括所有同一頻率檢測到的多個字串。如果省略，則使用預設值。
 
-_iCsvFormat_
+`iCsvFormat`
 
 指定要顯示的 CSV 格式。如果省略，則使用第一個定義的 CSV 格式。
 
-_nFlags_
+`nFlags`
 
 指定以下值的組合。如果省略，則使用 0。
 
@@ -48,7 +48,7 @@ _nFlags_
 | eeFindReplaceOpenDoc | 在同一個框架視窗中，搜索所有打開的文檔。 |
 | eeFindReplaceSelOnly | 僅在選區內搜索。 |
 
-_pszIgnore_
+`pszIgnore`
 
 指定在計算常用字串時要忽略的字串。多個字串必須用換行符號 (\\n) 分隔。 如果省略，則使用空字串。
 

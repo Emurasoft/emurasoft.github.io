@@ -9,11 +9,11 @@ Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSepar
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nFlags_
+`nFlags`
 
 You can specify a combination of the following values.
 
@@ -39,15 +39,15 @@ You can specify a combination of the following values.
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | Converts U+0027 (APOSTROPHE) to U+2019 (RIGHT SINGLE QUOTATION MARK), and vice versa. |
 | FLAG\_RIGHT\_DOUBLE\_QUOTATION | Converts U+0022 (QUOTATION MARK) to U+201D (RIGHT DOUBLE QUOTATION MARK), and vice versa. |
 
-_szChars_
+`szChars`
 
 You can set a combination of individual full-width characters you want to convert if FLAG\_CONVERT\_CUSTOM is specified. Set this parameter NULL if not used.
 
-_pszSeparator_
+`pszSeparator`
 
 Specifies a string as a separator when splitting columns.
 
-_nSortFlags_
+`nSortFlags`
 
 You can specify a combination of the following values. SORT\_ENABLED must be specified to sort split strings, and combine with other flags to specify the sort behavior. SORT\_DELETE\_DUPLICATE must be specified to remove duplicate split strings.
 
@@ -77,9 +77,9 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_STRINGSORT | Punctuation marks are treated the same as symbols. |
 | SORT\_TEXT | Sorts text. |
 | SORT\_WORDS | Sorts strings by the number of words. |
-| SPLIT\_DONT\_DISCARD\_EXTRA | Does not discard extra split strings when _nLimit_ is not 0. |
+| SPLIT\_DONT\_DISCARD\_EXTRA | Does not discard extra split strings when `nLimit` is not 0. |
 
-_pszLocale_
+`pszLocale`
 
 Specifies the locale used to sort. If this is empty, the locale specified in the Customize dialog box is used.
 

@@ -16,7 +16,7 @@ wndChild = wnd.FindWindowByID( id )
 
 ## パラメーター
 
-_id_
+`id`
 
 ウィンドウ ID を指定します。
 

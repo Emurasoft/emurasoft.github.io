@@ -14,23 +14,23 @@ typedef struct _CUSTOM_BAR_INFO {
 
 ## 成员
 
-_cbSize_
+`cbSize`
 
 \[in\] 以字节为单位的数据结构大小。在发送 EE\_CUSTOM\_BAR\_OPEN 消息之前，把这个成员设为 sizeof( CUSTOM\_BAR\_INFO )。
 
-_hwndCustomBar_
+`hwndCustomBar`
 
 \[out\] 当 EE\_CUSTOM\_BAR\_OPEN 消息成功时，到自定义分栏窗口上的句柄会被储存。
 
-_hwndClient_
+`hwndClient`
 
 \[in\] 到客户端窗口上的句柄。
 
-_pszTitle_
+`pszTitle`
 
 \[in\] 用于自定义分栏标题的字符串。
 
-_iPos_
+`iPos`
 
 \[in\] 自定义分栏的起始位置。
 

@@ -15,19 +15,19 @@ typedef struct _OUTLINE_ARRAY_INFO {
 
 ## フィールド
 
-_nVersion_
+`nVersion`
 
 予約済み。1 を指定する必要があります。
 
-_nFlags_
+`nFlags`
 
 予約済み。0 を指定する必要があります。
 
-_nCount_
+`nCount`
 
 複数行の行数を指定します。
 
-_pLevelData_
+`pLevelData`
 
 アウトライン レベルを指定する BYTE 配列を指定します。
 

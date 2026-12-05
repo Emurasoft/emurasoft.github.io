@@ -16,18 +16,18 @@ editor.ExecuteMacro strMacroFileName [, nFlags ]
 
 ## パラメーター
 
-_strMacroFileName_
+`strMacroFileName`
 
 起動したいマクロ ファイルのパスとファイル名、またはメモリのマクロ テキストを指定します。
 
-_nFlags_
+`nFlags`
 
-次の値の組み合わせを指定します。省略すると、 _strMacroFileName_ パラメーターは、マクロ ファイルのパスとファイル名を指定し、マクロの種類はファイルの拡張子より検出されます。
+次の値の組み合わせを指定します。省略すると、 `strMacroFileName` パラメーターは、マクロ ファイルのパスとファイル名を指定し、マクロの種類はファイルの拡張子より検出されます。
 
 |     |     |
 | --- | --- |
-| eeRunFile | _strMacroFileName_ パラメーターは、マクロ ファイルのパスとファイル名を指定します。 |
-| eeRunText | _strMacroFileName_ パラメーターは、メモリのマクロ テキストを指定します。 |
+| eeRunFile | `strMacroFileName` パラメーターは、マクロ ファイルのパスとファイル名を指定します。 |
+| eeRunText | `strMacroFileName` パラメーターは、メモリのマクロ テキストを指定します。 |
 | eeMacroLangJScript | マクロは JScript です。 |
 | eeMacroLangV8 | マクロは V8 です。 |
 | eeMacroLangVBScript | マクロは VBScript です。 |

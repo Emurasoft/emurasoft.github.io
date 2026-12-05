@@ -9,11 +9,11 @@ Editor_SetModified( HWND hwnd, BOOL bModified );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_bModified_
+`bModified`
 
 更新されている状態にするには TRUE を、更新されていない状態にするには FALSE を指定します。
 

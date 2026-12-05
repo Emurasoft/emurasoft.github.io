@@ -12,7 +12,7 @@ lParam = 0;
 
 ## Parameters
 
-_pnProductType_
+`pnProductType`
 
 Specifies a pointer to an integer value. This message returns one of the
 following values.

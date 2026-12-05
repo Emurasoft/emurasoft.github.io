@@ -10,11 +10,11 @@ Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pptPos_
+`pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive the scroll bar positions.
 

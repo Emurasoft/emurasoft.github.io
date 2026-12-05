@@ -11,7 +11,7 @@ wParam = 0;
 
 ## Parameters
 
-_pRegSetValueInfo_
+`pRegSetValueInfo`
 
 Pointer to the [REG\_QUERY\_VALUE\_INFO structure](../structure/reg_query_value_info).
 

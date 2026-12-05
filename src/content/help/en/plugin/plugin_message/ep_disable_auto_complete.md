@@ -13,7 +13,7 @@ lParam = 0;
 
 ## Parameters
 
-_hwndParent_
+`hwndParent`
 
 The window handle of the Plug-ins Settings dialog box.
 

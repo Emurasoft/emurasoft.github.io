@@ -13,12 +13,12 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 ## Parameters
 
-_pptView_
+`pptView`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the display coordinates to be
 converted.
 
-_pptLogical_
+`pptLogical`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive the converted logical
 coordinates.

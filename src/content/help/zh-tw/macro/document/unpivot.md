@@ -16,19 +16,19 @@ document.Unpivot strSelect, strAttrLabel, strValueLabel, nFooter
 
 ## 參數
 
-_strSelect_
+`strSelect`
 
 指定用於選擇要取消樞紐的列的字串。例如，"2-5"，"3-"，"1,3,5"。如果該參數為空或省略，則會體現為 "2-"。
 
-_strAttrLabel_
+`strAttrLabel`
 
 指定要建立的屬性欄的標題標籤。
 
-_strValueLabel_
+`strValueLabel`
 
 指定要建立的值欄的標題標籤。
 
-_nFooter_
+`nFooter`
 
 指定頁腳中的列數。頁腳列不會被轉換。
 

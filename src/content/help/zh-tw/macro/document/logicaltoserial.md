@@ -16,11 +16,11 @@ nSerialPos = document.LogicalToSerial( x, y )
 
 ## 參數
 
-_x_
+`x`
 
 指定基于單個的水平（字元）位置。
 
-_y_
+`y`
 
 指定基于單個的垂直（行）位置。
 

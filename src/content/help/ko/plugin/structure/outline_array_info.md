@@ -15,19 +15,19 @@ typedef struct _OUTLINE_ARRAY_INFO {
 
 ## 필드
 
-_nVersion_
+`nVersion`
 
 예정되어 있습니다. 반드시 1이어야 합니다.
 
-_nFlags_
+`nFlags`
 
 예정되어 있습니다. 반드시 0이어야 합니다.
 
-_nCount_
+`nCount`
 
 다중 선의 수를 지정합니다.
 
-_pLevelData_
+`pLevelData`
 
 개요 수준을 지정하는 BYTE의 배열을 지정합니다.
 

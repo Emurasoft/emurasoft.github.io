@@ -10,7 +10,7 @@ lParam = (LPCTSTR) (LPCTSTR) pCustomBarInfo;
 
 ## パラメーター
 
-_pCustomBarInfo_
+`pCustomBarInfo`
 
 [CUSTOM\_BAR\_INFO 構造体](../structure/custom_bar_info) へのポインターを指定します。
 

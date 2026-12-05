@@ -14,23 +14,23 @@ typedef struct _CUSTOM_BAR_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 \[in\] Size of this data structure, in bytes. Set this member to sizeof( CUSTOM\_BAR\_INFO ) before sending the EE\_CUSTOM\_BAR\_OPEN message.
 
-_hwndCustomBar_
+`hwndCustomBar`
 
 \[out\] The handle to the custom bar window will be stored when the EE\_CUSTOM\_BAR\_OPEN message succeeds.
 
-_hwndClient_
+`hwndClient`
 
 \[in\] The handle to the Client window.
 
-_pszTitle_
+`pszTitle`
 
 \[in\] The string used for the custom bar title.
 
-_iPos_
+`iPos`
 
 \[in\] The custom bar initial position.
 

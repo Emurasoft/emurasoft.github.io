@@ -14,23 +14,23 @@ typedef struct _TIP_INFO {
 
 ## 成員
 
-_cbSize_
+`cbSize`
 
 以字節為單位的數據結構大小。在發送 [EE\_SHOW\_TIP](../message/ee_show_tip) 消息之前，把這個成員設為sizeof ( TIP\_INFO )。
 
-_pszTip_
+`pszTip`
 
 指定在工具提示中顯示的文字。文字長度不能超過 3,999 個字元。該字串可包含以這種格式指定的可點擊文字："\<a href="url"\>可點擊文字\</a\>"。
 
-_ptCaret_
+`ptCaret`
 
 目前不使用。
 
-_ptDev_
+`ptDev`
 
 目前不使用。
 
-_nFlags_
+`nFlags`
 
 指定一個下列值的組合。
 

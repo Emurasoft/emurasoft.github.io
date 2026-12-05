@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 參數
 
-_pnProductType_
+`pnProductType`
 
 指定一個指針指向整數值。這個消息返回下列值之一。
 

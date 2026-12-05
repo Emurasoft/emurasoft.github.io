@@ -8,11 +8,11 @@ Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUM
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nFlags_
+`nFlags`
 
 指定下列值的組合。
 
@@ -49,19 +49,19 @@ _nFlags_
 | SORT\_UNQUOTE\_CELLS | 比較 CSV 文檔儲存格中未加引號的字串。例如，當儲存格字串是 _"a""b"_ 時，要比較的實際字串將是 _a"b_。 |
 | SORT\_WORDS | 按字數對字串排序。 |
 
-_pszLocale_
+`pszLocale`
 
 指定排序的區域設置信息。如果該值為空，將使用在自訂對話方塊中指定的區域設置。
 
-_bModified_
+`bModified`
 
 如果在處理消息時修改文檔，則此欄位將設置為 TRUE，否則將設置為 FALSE。
 
-_nNumOfColumns_
+`nNumOfColumns`
 
-指定在 _anColulmns_ 欄位中指定的列數。
+指定在 `anColulmns` 欄位中指定的列數。
 
-_anColumns_
+`anColumns`
 
 指定一個 [COLUMN\_INFO 結構](../structure/column_info) 數組，每個結構包含要排序的列和要使用的標志。此欄位不能為NULL。
 

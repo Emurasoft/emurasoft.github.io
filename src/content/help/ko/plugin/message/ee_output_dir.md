@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szCurrDir;
 
 ## 매개 변수
 
-_szCurrDir_
+`szCurrDir`
 
 현재 디렉토리를 지정합니다. 이 정보는 텍스트가 현재 디렉토리에서만 이동이 가능한 클릭할 수 있는 상대 경로를 포함한 경우에 필요합니다.
 

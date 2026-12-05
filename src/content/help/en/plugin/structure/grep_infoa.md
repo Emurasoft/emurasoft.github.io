@@ -18,11 +18,11 @@ typedef struct _GREP_INFOA {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies size of (GREP\_INFOA).
 
-_nCP_
+`nCP`
 
 Specifies a code page by which a file is opened.
 
@@ -44,7 +44,7 @@ Specifies a code page by which a file is opened.
 | CODEPAGE\_DETECT\_CHARSET | Detects HTML/XML Charset. Can be combined with another value. |
 | CODEPAGE\_DETECT\_ALL | Detects all code pages. Can be combined with another value. |
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 
@@ -53,7 +53,7 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_CASE | Matches cases. |
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. Cannot be combined with FLAG\_FIND\_REG\_EXP. |
 | FLAG\_FIND\_FILENAMES\_ONLY | Only file names will be displayed and the whole lines containing the searched string will not be displayed as results. Cannot combine with FLAG\_FIND\_LINE\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. |
-| FLAG\_FIND\_IGNORE\_FILES | Ignores the files or folders specified by _pszFilesToIgnore_. |
+| FLAG\_FIND\_IGNORE\_FILES | Ignores the files or folders specified by `pszFilesToIgnore`. |
 | FLAG\_FIND\_LINE\_ONLY | Only the whole lines containing the searched string will be displayed as results. Cannot combine with FLAG\_FIND\_FILENAMES\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. |
 | FLAG\_FIND\_MATCHED\_ONLY | Only the matched strings will be displayed as results. Cannot combine with FLAG\_FIND\_FILENAMES\_ONLY or FLAG\_FIND\_LINE\_ONLY. |
 | FLAG\_FIND\_ONLY\_WORD | Searches only words. |
@@ -65,27 +65,27 @@ Specifies a combination of the following values.
 | FLAG\_REPLACE\_BACKUP | Saves the backups. Cannot be combined with FLAG\_REPLACE\_KEEP\_OPEN. |
 | FLAG\_REPLACE\_KEEP\_OPEN | Keeps the modified files open. Cannot combine with eeReplaceBackup. Cannot be combined with FLAG\_REPLACE\_BACKUP. |
 
-_pszFind_
+`pszFind`
 
 Specifies a string to search for.
 
-_pszReplace_
+`pszReplace`
 
 When replacing in files, specifies a string to replace with.
 
-_pszPath_
+`pszPath`
 
 Specifies a path to search from. It can include wild cards such as \* and
 ?.
 
-_pszBackupPath_
+`pszBackupPath`
 
-When replacing in files, specifies the backup folder, if _nFlags_
+When replacing in files, specifies the backup folder, if `nFlags`
 includes FLAG\_REPLACE\_BACKUP.
 
-_pszFilesToIgnore_
+`pszFilesToIgnore`
 
-If _nFlags_ includes FLAG\_FIND\_IGNORE\_FILES, specifies the file or
+If `nFlags` includes FLAG\_FIND\_IGNORE\_FILES, specifies the file or
 folder names to ignore. It can include wild cards such as \* and ?. To
 specify multiple files, use semicolons (;) to separate them.
 

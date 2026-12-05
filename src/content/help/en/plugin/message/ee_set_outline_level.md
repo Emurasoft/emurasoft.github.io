@@ -11,11 +11,11 @@ lParam = (LPARAM) (int) nLevel;
 
 ## Parameters
 
-_nLogicalLine_
+`nLogicalLine`
 
 Specifies a logical line.
 
-_nLevel_
+`nLevel`
 
 Specifies an outline level.
 

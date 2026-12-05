@@ -16,7 +16,7 @@ document.selection.NewLine [ nCount ]
 
 ## 參數
 
-_nCount_
+`nCount`
 
 可選項。指定游標位置處的新行數。預設值是 1。
 

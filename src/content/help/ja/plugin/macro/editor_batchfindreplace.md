@@ -8,19 +8,19 @@ HRESULT Editor_BatchFindReplace( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, UINT
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pBatchArray_
+`pBatchArray`
 
 [FIND\_REPLACE\_INFO 構造体](../structure/find_replace_info) の配列へのポインターを指定します。
 
-_nBatchCount_
+`nBatchCount`
 
-_pBatchArray_ パラメーターで指定された FIND\_REPLACE\_INFO 構造体の数を指定します。
+`pBatchArray` パラメーターで指定された FIND\_REPLACE\_INFO 構造体の数を指定します。
 
-_nBatchFlags_
+`nBatchFlags`
 
 \[in\] 次の値の組み合わせになります。
 
@@ -49,7 +49,7 @@ _nBatchFlags_
 | FLAG\_REPLACE\_ALL | すべて置換します。 |
 | FLAG\_REPLACE\_SEL\_ONLY | すべて置換の場合に選択範囲のテキストのみを対象とします。FLAG\_REPLACE\_ALL とともに指定する必要があります。 |
 
-_pnTotalCount_
+`pnTotalCount`
 
 \[out\] nBatchFlags が FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT または FLAG\_FIND\_FILTER を含んでいる場合、見つかった文字列の数を受け取る変数へのポインターを指定します。
 

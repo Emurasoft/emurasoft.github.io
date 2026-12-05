@@ -10,7 +10,7 @@ lParam = hDoc;
 
 ## 参数
 
-_nLogical_
+`nLogical`
 
 指定下列值之一。
 
@@ -20,11 +20,11 @@ _nLogical_
 | POS\_LOGICAL\_A | 逻辑坐标（把双字节字符计为两个） |
 | POS\_LOGICAL\_W | 逻辑坐标（把双字节字符计为一个） |
 
-_iDoc_
+`iDoc`
 
 指定目标文档的索引。应当指定一个以 1 为基准的索引在 wParam 参数的高字处。如果 wParam 参数的高字处指定了 0，那么当前活动的文档就会成为目标文档。
 
-_hDoc_
+`hDoc`
 
 （可选）指定目标文档的句柄。如果指定此参数，iDoc 必须为 0。
 

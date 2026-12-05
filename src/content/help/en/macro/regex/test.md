@@ -16,7 +16,7 @@ b  = reg.Test( strText )
 
 ## Parameters
 
-_strText_
+`strText`
 
 Specifies a string to test.
 

@@ -16,7 +16,7 @@ document.selection.ChangeWidth nFlags [, szChars ]
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values: Cannot combine eeWidthFullWidth
 and eeWidthHalfWidth together.
@@ -37,7 +37,7 @@ and eeWidthHalfWidth together.
 | eeWidthRightSingleQuotation | Converts U+0027 (APOSTROPHE) to U+2019 (RIGHT SINGLE QUOTATION MARK), and vice versa. |
 | eeWidthRightDoubleQuotation | Converts U+0022 (QUOTATION MARK) to U+201D (RIGHT DOUBLE QUOTATION MARK), and vice versa. |
 
-_szChars_
+`szChars`
 
 You can set a combination of individual full-width characters you want to convert if eeWidthCustom is specified. You can omit this parameter if not used.
 

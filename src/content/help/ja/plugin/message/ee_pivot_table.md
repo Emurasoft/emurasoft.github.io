@@ -10,7 +10,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [PIVOT\_TABLE\_INFO 構造体](../structure/pivot_table_info) へのポインターを指定します。
 

@@ -10,7 +10,7 @@ lParam = (LPARAM) (QUERY_STRING_INFO*) pInfo;
 
 ## 参数
 
-_pInfo_
+`pInfo`
 
 指定一个指针指向 [**QUERY\_STRING\_INFO** 结构](../structure/query_string_info)。
 

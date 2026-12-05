@@ -10,7 +10,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## 參數
 
-_nFlags_
+`nFlags`
 
 從如下值中指定一個組合。
 
@@ -21,7 +21,7 @@ _nFlags_
 | FLAG\_FOCUS\_OUTPUT | 把鍵盤焦點設置到輸出列上。 |
 | FLAG\_CLEAR\_OUTPUT | 清除輸出列中的內容。 |
 
-_szString_
+`szString`
 
 指定要被追加的字符串。
 

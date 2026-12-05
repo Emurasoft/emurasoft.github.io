@@ -10,7 +10,7 @@ lParam = 0;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Specifies the pointer to the [SPLIT\_COLUMN\_INFO](../structure/split_column_info) structure.
 

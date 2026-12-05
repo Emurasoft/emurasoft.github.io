@@ -17,7 +17,7 @@ nStatus = editor.QueryStatusByID( nID )
 
 ## Parameters
 
-_nID_
+`nID`
 
 Specifies an integer indicating the Command ID to execute. See the
 **[Command Reference](../../cmd/index)** for the list of available

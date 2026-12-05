@@ -16,11 +16,11 @@ wnd = shell.FindWindow( strClass, strCaption )
 
 ## 매개 변수
 
-_strClass_
+`strClass`
 
 창의 클래스 이름을 지정합니다. 매개 변수가 비어있는 경우, 모든 클래스 이름이 일치합니다.
 
-_strCaption_
+`strCaption`
 
 창 이름 (제목)을 지정합니다. 매개 변수가 비어있는 경우에는 모든 클래스 이름이 일치합니다.
 

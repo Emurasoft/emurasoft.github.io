@@ -10,7 +10,7 @@ lParam = (LPARAM) (ACTIVE_STRING_INFO*) pInfo;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [ACTIVE\_STRING\_INFO 構造体](../structure/active_string_info) へのポインターを指定します。
 

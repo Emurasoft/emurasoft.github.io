@@ -10,11 +10,11 @@ lParam = (LPARAM) (LPWSTR) pBuf;
 
 ## 参数
 
-_cchBuf_
+`cchBuf`
 
 用字节数指定缓冲区大小，包括终止空字符。
 
-_pBuf_
+`pBuf`
 
 指定指针指向接收文本的缓冲区。
 

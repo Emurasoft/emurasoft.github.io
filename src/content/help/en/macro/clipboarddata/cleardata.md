@@ -16,7 +16,7 @@ clipboardData.clearData [ sDataFormat, [ iPos ] ]
 
 ## Parameters
 
-_sDataFormat_
+`sDataFormat`
 
 Optional. String that specifies one or more of the following data format values. If omitted, all available formats will be removed.
 
@@ -26,7 +26,7 @@ Optional. String that specifies one or more of the following data format values.
 | LineText | Removes the line text format. |
 | BoxText | Removes the box text format. |
 
-_iPos_
+`iPos`
 
 Optional. Specifies the position in the Clipboard history if you want to remove older clipboard data. If this is zero or omitted, the current data is removed.
 

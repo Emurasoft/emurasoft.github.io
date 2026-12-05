@@ -16,7 +16,7 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Specifies 0 or the following value:
 

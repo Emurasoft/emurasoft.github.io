@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 參數
 
-_pCompareInfo_
+`pCompareInfo`
 
 指針指向 [COMPARE\_INFO](../structure/compare_info) 結構。
 

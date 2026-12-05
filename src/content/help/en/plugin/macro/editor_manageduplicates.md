@@ -9,11 +9,11 @@ Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColum
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 
@@ -29,31 +29,31 @@ Specifies a combination of the following values.
 | MANAGE\_DUPLICATES\_INSPECT\_SEL\_ONLY | Inspects only the selected strings when vertical selection or multiple selections exist. |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | Inspects only the selected lines. |
 
-_nNumOfColumns_
+`nNumOfColumns`
 
 Specifies the number of columns specified in anColumns field. If this is zero, the whole lines are inspected.
 
-_anColumns_
+`anColumns`
 
-Specifies the array of zero-based indexes of columns to be inspected for duplicate lines. This field can be NULL if the _nNumOfColumns_ parameter is 0.
+Specifies the array of zero-based indexes of columns to be inspected for duplicate lines. This field can be NULL if the `nNumOfColumns` parameter is 0.
 
-_pnFound_
+`pnFound`
 
 The function sets the number of the lines deleted or bookmarked (including lines already bookmarked).
 
-_nNumOfColumnsToCombine_
+`nNumOfColumnsToCombine`
 
-Specifies the number of columns specified in the _anColumnsToCombine_ field.
+Specifies the number of columns specified in the `anColumnsToCombine` field.
 
-_anColumnsToCombine_
+`anColumnsToCombine`
 
-Specifies the array of zero-based indexes of columns to be combined. This field can be NULL if the _nNumOfColumnsToCombine_ field is 0.
+Specifies the array of zero-based indexes of columns to be combined. This field can be NULL if the `nNumOfColumnsToCombine` field is 0.
 
-_pszInsert_
+`pszInsert`
 
 Specifies the string to insert when combining vertical adjacent duplicate cells of the CSV document.
 
-_nCombineFlags_
+`nCombineFlags`
 
 You can specify a combination of the following values. SORT\_ENABLED must be specified to sort strings, and combine with other flags to specify the sort behavior. SORT\_DELETE\_DUPLICATE must be specified to remove duplicate strings.
 
@@ -85,7 +85,7 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_TEXT | Sorts text. |
 | SORT\_WORDS | Sorts strings by the number of words. |
 
-_pszLocale_
+`pszLocale`
 
 Specifies the locale used to sort. If this is empty, the locale specified in the Customize dialog box is used.
 

@@ -11,11 +11,11 @@ lParam = 0;
 
 ## Parameters
 
-_hwndParent_
+`hwndParent`
 
 The window handle of the EmEditor frame window.
 
-_flag_
+`flag`
 
 Specifies the type of information requested. It is one of the following values.
 

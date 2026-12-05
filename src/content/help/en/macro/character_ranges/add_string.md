@@ -16,11 +16,11 @@ list.AddString sFind, sTreatAs
 
 ## Parameters
 
-_sFind_
+`sFind`
 
 Specifies a string to search for.
 
-_sTreatAs_
+`sTreatAs`
 
 Specifies a string to be substituted for. If an empty string is specified, the specified range will be ignored.
 

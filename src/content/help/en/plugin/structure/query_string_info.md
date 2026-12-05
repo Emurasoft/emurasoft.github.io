@@ -14,11 +14,11 @@ typedef struct _QUERY_STRING_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 Size of this data structure, in bytes. Set this member to sizeof( QUERY\_STRING\_INFO ).
 
-_nCmdID_
+`nCmdID`
 
 Specifies an integer indicating the Command ID to execute. Only following commands can be used. See the
 **[Command Reference](../../cmd/index)** for details.
@@ -35,7 +35,7 @@ Specifies an integer indicating the Command ID to execute. Only following comman
 | 7680 through 7680 + 255 | [**List of Encodings to Save**](../../cmd/file/file_save_defined) | encoding name |
 | 9216 through 9216 + 1023 | **[Macros List command](../../cmd/macros/macro1)** | macro path and name |
 
-_nFlags_
+`nFlags`
 
 Specifies one of the following values.
 
@@ -44,11 +44,11 @@ Specifies one of the following values.
 | QUERY\_STRING\_LONG\_TITLE | Specifies the long version of the string is needed. |
 | QUERY\_STRING\_SHORT\_TITLE | Specifies the short version of the string is needed. |
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters.
 
-_pBuf_
+`pBuf`
 
 Specifies the buffer to retrieve the string.
 

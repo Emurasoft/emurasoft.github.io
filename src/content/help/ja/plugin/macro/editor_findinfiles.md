@@ -9,11 +9,11 @@ Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウハンドルを指定します。
 
-_pGrepInfo_
+`pGrepInfo`
 
 [GREP\_INFO\_EX 構造体](../structure/grep_infow) へのポインターを指定します。
 

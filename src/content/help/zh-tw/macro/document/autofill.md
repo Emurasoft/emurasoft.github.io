@@ -16,39 +16,39 @@ nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCel
 
 ## 參數
 
-_xSrcCellStart_
+`xSrcCellStart`
 
 指定源儲存格起始位置的欄號。
 
-_ySrcCellStart_
+`ySrcCellStart`
 
 指定源儲存格起始位置的行號。
 
-_xSrcCellEnd_
+`xSrcCellEnd`
 
 指定源儲存格結束位置的欄號。
 
-_ySrcCellEnd_
+`ySrcCellEnd`
 
 指定源儲存格結束位置的行號。
 
-_xDestCellStart_
+`xDestCellStart`
 
 指定目標儲存格起始位置的欄號。
 
-_yDestCellStart_
+`yDestCellStart`
 
 指定目標儲存格起始位置的行號。
 
-_xDestCellEnd_
+`xDestCellEnd`
 
 指定目標儲存格結束位置的欄號。
 
-_yDestCellEnd_
+`yDestCellEnd`
 
 指定目標儲存格結束位置的行號。
 
-_nFlags_
+`nFlags`
 
 指定一個下列值的組合。如果省略，將會自動指定 `eeFillDefault`。
 
@@ -61,9 +61,9 @@ _nFlags_
 | eeFillDontOverwrite | 自動填滿操作不會覆寫目標範圍中的現有儲存格。不能與 eeFlashFill 結合使用。 |
 | eeFillRepeat | 自動填滿操作將在非空儲存格上重複顯示新的值。不能與 eeFlashFill 結合使用。 |
 
-_nIncrement_
+`nIncrement`
 
-如果源範圍只指定了一個儲存格，並且 `eeFillSeries` 被指定為 _nFlags_ 的參數，那么可以在這指定數列的增量數。如果省略，將指定 1。
+如果源範圍只指定了一個儲存格，並且 `eeFillSeries` 被指定為 `nFlags` 的參數，那么可以在這指定數列的增量數。如果省略，將指定 1。
 
 ## 返回值
 

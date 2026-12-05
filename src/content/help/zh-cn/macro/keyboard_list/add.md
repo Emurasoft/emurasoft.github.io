@@ -16,11 +16,11 @@ list.Add nKey, nFlags, nCommand
 
 ## 参数
 
-_nKey_
+`nKey`
 
 指定要添加的项目的按键。
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合。
 
@@ -31,7 +31,7 @@ _nFlags_
 | eeCtrl | 指定必须按下 CTRL 键当按下加速键时。 |
 | eeAlt | 指定必须按下 ALT 键当按下加速键时。 |
 
-_nCommand_
+`nCommand`
 
 指定要添加的项目的命令 ID。
 

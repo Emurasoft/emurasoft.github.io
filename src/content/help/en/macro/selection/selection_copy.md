@@ -16,7 +16,7 @@ document.selection.Copy nFlags
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values:
 

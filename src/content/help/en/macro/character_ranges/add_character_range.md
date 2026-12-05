@@ -16,19 +16,19 @@ list.AddCharacterRange nMin, nMax, sProperties, sTreatAs
 
 ## Parameters
 
-_nMin_
+`nMin`
 
 Specifies the minimum character of a range.
 
-_nMax_
+`nMax`
 
 Specifies the maximum character of a range.
 
-_sProperties_
+`sProperties`
 
 Specifies a string representing Unicode Script and/or Unicode General Category properties.
 
-_sTreatAs_
+`sTreatAs`
 
 Specifies a string to be substituted for. If an empty string is specified, the specified range will be ignored.
 

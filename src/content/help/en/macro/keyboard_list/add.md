@@ -16,11 +16,11 @@ list.Add nKey, nFlags, nCommand
 
 ## Parameters
 
-_nKey_
+`nKey`
 
 Specifies the key of the item to add.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 
@@ -31,7 +31,7 @@ Specifies a combination of the following values.
 | eeCtrl | Specifies the CTRL key must be held down when the accelerator key is pressed. |
 | eeAlt | Specifies the ALT key must be held down when the accelerator key is pressed. |
 
-_nCommand_
+`nCommand`
 
 Specifies the command ID of the item to add.
 

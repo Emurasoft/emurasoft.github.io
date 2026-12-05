@@ -18,7 +18,7 @@ document.selection.Mode = nMode
 
 ## パラメーター
 
-_nMode_
+`nMode`
 
 次の値の組み合わせになります。ただし、eeModeStream、eeModeLine、および eeModeBox
 は一緒に組み合わせて使用することができません。eeModeKeyboard は、eeModeStream、eeModeLine、または eeModeBox と組み合わせて使用できます。プロパティを設定時、eeModeSelected は無視されます。

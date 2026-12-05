@@ -11,15 +11,15 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 ## 參數
 
-_hwndParent_
+`hwndParent`
 
 外掛程式設定對話方塊的視窗處理。
 
-_pszUninstallCommand_
+`pszUninstallCommand`
 
 指定要運行的指令當返回值是 UNINSTALL\_RUN\_COMMAND 時。
 
-_pszUninstallParam_
+`pszUninstallParam`
 
 指定要運行的命令的參數當返回值是 UNINSTALL\_RUN\_COMMAND 時。
 

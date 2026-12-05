@@ -18,7 +18,7 @@ lParam = (LPARAM)lParam;
 
 ## パラメーター
 
-_nCmd_
+`nCmd`
 
 取得または設定する情報の種類を指定します。次のうちのいずれかとなります。
 
@@ -142,11 +142,11 @@ _nCmd_
 | EI\_GET\_FAST\_VIEW | 文書が高速ビュー モードかどうかを取得します (EmEditor Professional 26.3 以上のみ)。 | 使用されません。 | (BOOL)bFastView<br> TRUEなら高速ビュー モードです。 |
 | EI\_GET\_FAST\_VIEW\_DIFF\_PATH | ファイルの高速ビュー モードの差分ファイルのパスを取得します (EmEditor Professional 26.4 以上のみ)。ファイルの差分ファイルが見つからない場合は、\[差分を保存\] コマンドが差分ファイルを保存するパスを取得します。 | (FAST\_VIEW\_DIFF\_PATH\_INFO\*)pInfo<br> [FAST\_VIEW\_DIFF\_PATH\_INFO](../structure/fast_view_diff_path_info) 構造体へのポインターを指定します。 | (size\_t)cch<br> 終端の NULL を含まない、パスの文字数。失敗した場合は 0 です。 |
 
-_iDoc_
+`iDoc`
 
 操作対象のドキュメントのインデックスを指定します。wParamの上位ワードには、1 を基底とするインデックスを指定します。 wParam の上位ワードに 0 を指定すると、現在アクティブなドキュメントが操作対象になります。nCmd によっては、使用されないこともあります。その場合は、wParam の上位ワードに 0 を指定する必要があります。
 
-_lParam_
+`lParam`
 
 nCmd によって意味が異なります。
 

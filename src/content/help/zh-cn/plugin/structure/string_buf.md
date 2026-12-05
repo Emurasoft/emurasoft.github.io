@@ -11,11 +11,11 @@ typedef struct _STRING_BUF {
 
 ## 成员
 
-_pBuf_
+`pBuf`
 
 指定用于检索字符串的缓冲区。
 
-_cchBuf_
+`cchBuf`
 
 指定以字符为单位的缓冲区大小。
 

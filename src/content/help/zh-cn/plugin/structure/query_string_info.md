@@ -14,11 +14,11 @@ typedef struct _QUERY_STRING_INFO {
 
 ## 成员
 
-_cbSize_
+`cbSize`
 
 以字节为单位的数据结构大小。把这个成员设为 sizeof( QUERY\_STRING\_INFO )。
 
-_nCmdID_
+`nCmdID`
 
 指定一个表示要执行的命令 ID 的整数。只能使用下列命令。详细信息请访问
 **[命令参考](../../cmd/index)**。
@@ -35,7 +35,7 @@ _nCmdID_
 | 7680 到 7680 + 255 | [**要保存的编码列表**](../../cmd/file/file_save_defined) | 编码名称 |
 | 9216 到 9216 + 1023 | **[宏列表命令](../../cmd/macros/macro1)** | 宏路径和名称 |
 
-_nFlags_
+`nFlags`
 
 指定以下值之一。
 
@@ -44,11 +44,11 @@ _nFlags_
 | QUERY\_STRING\_LONG\_TITLE | 指定需要该字符串的长版本。 |
 | QUERY\_STRING\_SHORT\_TITLE | 指定需要该字符串的简短版本。 |
 
-_cchBuf_
+`cchBuf`
 
 指定以字符为单位的缓冲区大小。
 
-_pBuf_
+`pBuf`
 
 指定用于检索字符串的缓冲区。
 

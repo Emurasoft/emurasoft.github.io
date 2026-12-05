@@ -10,11 +10,11 @@ Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nToolbarID_
+`nToolbarID`
 
 Specifies the toolbar to close. This is the return value from the EE\_TOOLBAR\_OPEN message.
 

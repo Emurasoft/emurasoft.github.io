@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 参数
 
-_nCmdID_
+`nCmdID`
 
 状态被询问的命令的识别符。查看
 [命令 ID](../cmdid/index)。

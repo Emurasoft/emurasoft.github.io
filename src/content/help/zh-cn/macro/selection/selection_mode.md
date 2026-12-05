@@ -18,7 +18,7 @@ document.selection.Mode = nMode
 
 ## 参数
 
-_nMode_
+`nMode`
 
 指定一个下列值的组合: 但是，eeModeStream，eeModeLine，以及 eeModeBox
 不能组合使用。只有 eeModeKeyboard 可以与 eeModeStream，eeModeLine，或

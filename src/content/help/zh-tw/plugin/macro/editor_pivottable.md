@@ -8,23 +8,23 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控點。
 
-_iRow_
+`iRow`
 
 指定 CSV 文檔的資料欄的索引，用於延伸到新樞紐分析表中的行。
 
-_iColumn_
+`iColumn`
 
 指定 CSV 文檔的資料欄的索引，用於延伸到新樞紐分析表中的資料欄。
 
-_iValue_
+`iValue`
 
 指定 CSV 文檔的資料欄的索引，用於延伸到新樞紐分析表中的值。
 
-_nFlags_
+`nFlags`
 
 指定下面的值的組合。
 
@@ -38,7 +38,7 @@ _nFlags_
 | PIVOT\_FLAG\_TOTAL\_ROW | 顯示列的總值。 |
 | PIVOT\_FLAG\_TOTAL\_COL | 顯示欄的總值。 |
 
-_nSortRow_
+`nSortRow`
 
 指定應用於行的排序標志組合。如果此項為 0，則不會執行排序。
 
@@ -66,23 +66,23 @@ _nSortRow_
 | SORT\_TEXT | 對文字進行排序。 |
 | SORT\_WORDS | 按單字數對字串進行排序。 |
 
-_nSortColumn_
+`nSortColumn`
 
-指定包含要應用於資料欄的排序標志的組合。如果此項為 0，則不會執行排序。這些標志與 _nSortRow_ 參數相同。
+指定包含要應用於資料欄的排序標志的組合。如果此項為 0，則不會執行排序。這些標志與 `nSortRow` 參數相同。
 
-_pszLocale_
+`pszLocale`
 
 指定用於排序的語言環境，例如：「en-US」。如果此項為空或省略，則使用在 **自訂** 對話方塊的 **排序** 頁面中指定的區域設定。
 
-_pszTotalRowLabel_
+`pszTotalRowLabel`
 
-指定列的總值的標題標籤。只有在 _nFlags_ 參數中指定 PIVOT\_FLAG\_TOTAL\_ROW 時才使用此參數。
+指定列的總值的標題標籤。只有在 `nFlags` 參數中指定 PIVOT\_FLAG\_TOTAL\_ROW 時才使用此參數。
 
-_pszTotalColLabel_
+`pszTotalColLabel`
 
-指定欄的總值的標題標籤。只有在 _nFlags_ 參數中指定 PIVOT\_FLAG\_TOTAL\_COL 時才使用此參數。
+指定欄的總值的標題標籤。只有在 `nFlags` 參數中指定 PIVOT\_FLAG\_TOTAL\_COL 時才使用此參數。
 
-_nDecimalPlaces_
+`nDecimalPlaces`
 
 指定值的小數位數。
 

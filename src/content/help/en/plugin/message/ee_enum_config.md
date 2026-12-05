@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPWSTR) pBuf;
 
 ## Parameters
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters. Note that two null characters will be added at the end of the list of configurations. If 0 is specified, this message returns the size necessary to retrieve the list of configurations.
 
-_pBuf_
+`pBuf`
 
 Specifies the pointer to the buffer to retrieve the list of configurations. In this buffer, the list of available configurations each separated by a null character will be retrieved. Two null characters will be added at the end of the list of
 configurations. If 0 is specified, pBuf can be NULL.

@@ -16,7 +16,7 @@ document.selection.DestructiveInsert str
 
 ## 引数
 
-_str_
+`str`
 
 上書きして挿入するテキストを指定します。
 

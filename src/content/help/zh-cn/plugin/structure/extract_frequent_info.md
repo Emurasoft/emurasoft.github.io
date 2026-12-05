@@ -15,11 +15,11 @@ typedef struct _EXTRACT_FREQUENT_INFO {
 
 ## 字段
 
-_cbSize_
+`cbSize`
 
 指定 sizeof( EXTRACT\_FREQUENT\_INFO )。
 
-_nType_
+`nType`
 
 指定下列值之一。
 
@@ -33,15 +33,15 @@ _nType_
 | FREQ\_TYPE\_URI | 创建一个常用 URI 的列表。 |
 | FREQ\_TYPE\_EMAIL | 创建一个常用电子邮件地址列表。 |
 
-_nNumOfLines_
+`nNumOfLines`
 
 指定要提取的最大字符串数。实际输出可能会超过此数字，以便包括所有同一频率检测到的多个字符串。
 
-_iCsvFormat_
+`iCsvFormat`
 
 指定要显示的 CSV 格式。
 
-_nFlags_
+`nFlags`
 
 指定以下值的组合。
 
@@ -51,7 +51,7 @@ _nFlags_
 | FLAG\_FIND\_OPEN\_DOC | 在同一个框架窗口中，搜索所有打开的文档。 |
 | FLAG\_FIND\_SEL\_ONLY | 仅在选区内搜索。 |
 
-_pszIgnore_
+`pszIgnore`
 
 指定在计算常用字符串时要忽略的字符串。多个字符串必须用换行符 (\\n) 分隔。
 

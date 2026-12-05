@@ -14,15 +14,15 @@ selection.InsertFromFile( strFileName, nEncoding, nFlags );
 selection.InsertFromFile strFileName, nEncoding, nFlags
 ```
 
-_strFileName_
+`strFileName`
 
 開く既存のファイル名を完全パスで指定します。
 
-_nEncoding_
+`nEncoding`
 
 開くファイルのエンコードを指定します。 [エンコード定数](../const/const_encoding)から選択するか、または Windows で使用されるエンコードを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 

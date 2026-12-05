@@ -16,7 +16,7 @@ strName = editor.GetUnicodeName( strChar )
 
 ## パラメーター
 
-_strChar_
+`strChar`
 
 ソース文字または文字列を指定します。
 

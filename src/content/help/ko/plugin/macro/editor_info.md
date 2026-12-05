@@ -9,7 +9,7 @@ Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
 
 ## 매개 변수
 
-_nCmd_
+`nCmd`
 
 검색하거나 설정할 매개 변수를 지정합니다.
 이 매개 변수는 다음 테이블 값들 중 하나가 될 수 있습니다.
@@ -70,7 +70,7 @@ _nCmd_
 | EI\_GET\_RES\_DLL\_INSTANCE | 리소스 DLL의 인스턴스 핸들을 검색합니다. | 사용되지 않습니다. | (HINSTANCE)hinstRes<br> 리소스 DLL의 인스턴스 핸들을 반환합니다.. |
 | EI\_GET\_CMD\_LIST\_SIZE | 지정된 다중-메뉴 명령에 사용 가능한 항목의 수를 검색합니다. | 다중-메뉴 comman ID의 첫번째 항목입니다. | (int)nCount<br>사용 가능한 항목의 수를 반환합니다. |
 
-_lParam_
+`lParam`
 
 지정된 매개 변수에 의해 결정됩니다.
 

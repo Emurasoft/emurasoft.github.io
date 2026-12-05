@@ -9,7 +9,7 @@ EE_TOOLBAR_CLOSE
 
 ## 參數
 
-_nToolbarID_
+`nToolbarID`
 
 指定要關閉的工具列。這會是 EE\_TOOLBAR\_OPEN 消息的返回值。
 

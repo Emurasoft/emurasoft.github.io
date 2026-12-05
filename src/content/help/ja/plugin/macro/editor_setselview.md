@@ -8,15 +8,15 @@ Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pptSelStart_
+`pptSelStart`
 
 選択テキストの開始位置を表す [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。位置は表示座標になります。
 
-_pptSelEnd_
+`pptSelEnd`
 
 選択テキストの終了位置を表す [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。位置は表示座標になります。
 

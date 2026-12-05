@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 매개 변수
 
-_bModified_
+`bModified`
 
 수정됨으로 상태를 변경하려면 TRUE를, 수정되지 않음으로 상태를 변경하려면 FALSE입니다.
 

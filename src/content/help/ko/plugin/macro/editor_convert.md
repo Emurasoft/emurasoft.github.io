@@ -9,11 +9,11 @@ Editor_Convert( HWND hwnd, UINT nFlags );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정할 수 있습니다.
 

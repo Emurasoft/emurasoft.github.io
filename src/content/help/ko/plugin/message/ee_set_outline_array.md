@@ -12,7 +12,7 @@ lParam = (LPARAM) (OUTLINE_ARRAY_INFO*) pOutlineArrayInfo;
 
 ## 매개 변수
 
-_pOutlineArrayInfo_
+`pOutlineArrayInfo`
 
 [OUTLINE\_ARRAY\_INFO](../structure/outline_array_info) 구조에 대한 포인터입니다.
 

@@ -16,7 +16,7 @@ document.Save [ strName ]
 
 ## Parameters
 
-_strName_
+`strName`
 
 Optional. Specifies the full path name of the files to be saved. If omitted, the **Save As** dialog box will appear.
 

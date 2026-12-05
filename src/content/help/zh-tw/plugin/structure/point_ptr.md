@@ -11,7 +11,7 @@ typedef struct tagPOINT_PTR {
 
 ## Fields
 
-_x_
+`x`
 
 指定一個 x 軸值。
 

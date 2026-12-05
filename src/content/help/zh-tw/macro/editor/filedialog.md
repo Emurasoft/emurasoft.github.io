@@ -16,7 +16,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 ## 參數
 
-_nType_
+`nType`
 
 指定下列值之一:
 
@@ -25,7 +25,7 @@ _nType_
 | eeFileDialogOpen | 創建一個「打開」對話方塊。 |
 | eeFileDialogSaveAs | 創建一個「另存為」對話方塊。 |
 
-_nFlags_
+`nFlags`
 
 可選項。指定一個下列對話方塊的組合。
 
@@ -44,11 +44,11 @@ _nFlags_
 | eeFileDialogPathMustExist | 指定用戶能輸入僅有效的路徑以及檔案名。 |
 | eeFileDialogShareAware | 指定如果由于網絡共享沖突導致函數失敗，忽略錯誤并且對話方塊會返回選擇的檔案名。 |
 
-_strTitle_
+`strTitle`
 
 可選項。指定對話方塊的標題。如果這是一個空的字符串，會使用預設的標題 (**打開** 或 **另存為**) 。
 
-_strFilter_
+`strFilter`
 
 可選項。指定過濾器。字符串必須是以下格式:
 
@@ -56,19 +56,19 @@ _strFilter_
 
 如果這是一個空字符串，不使用過濾器。
 
-_nDefFilterIndex_
+`nDefFilterIndex`
 
 可選項。指定最初選擇的過濾器的以 1 為基準的索引。
 
-_strDefPath_
+`strDefPath`
 
 可選項。指定最初選擇的路徑。
 
-_strDefFolder_
+`strDefFolder`
 
 可選項。指定最初選擇的資料夾。
 
-_strDefExt_
+`strDefExt`
 
 可選項。指定預設檔案擴展名。
 

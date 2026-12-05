@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 ## Parameters
 
-_pGetCellInfo_
+`pGetCellInfo`
 
 Pointer to the [GET\_CELL\_INFO](../structure/get_cell_info) structure.
 
-_szString_
+`szString`
 
 Specifies a string to set.
 

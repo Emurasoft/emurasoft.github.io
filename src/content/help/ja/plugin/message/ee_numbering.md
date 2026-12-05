@@ -11,7 +11,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pUNI_
+`pUNI`
 
 [NUMBERING\_INFO 構造体](../structure/numbering_info) へのポインターを指定します。
 

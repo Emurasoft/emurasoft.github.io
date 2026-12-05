@@ -14,15 +14,15 @@ typedef struct _CONVERT_CSV_INFO {
 
 ## 欄位
 
-_cbSize_
+`cbSize`
 
 指定 sizeof( CONVERT\_CSV\_INFO )。
 
-_iDestMode_
+`iDestMode`
 
 指定要將目前的文檔轉換為 CSV 格式的索引。0 表示固定寬度的欄格式（非 CSV）。1 表示**「自訂」**對話方塊中 **「CSV 格式」**頁面上的第一個定義的格式（預設情況下是「逗號分隔」）。
 
-_nFlags_
+`nFlags`
 
 你能指定一個以下值的組合。
 
@@ -33,13 +33,13 @@ _nFlags_
 | CSV_TRUNCATE_UNFIT | 截斷字串如果字串長於欄寬。 |
 | CSV_PROMPT_INVALID | 發出警告如果偵測到無效格式。 |
 
-_nSepCount_
+`nSepCount`
 
-如果目前的文檔是非 CSV 文檔，並且要將目前的固定欄寬的文檔轉換為 CSV 文檔，則此參數指定分隔符號數，並且它必須與在 _pcxSepWidths_ 參數中指定的陣列大小相同。如果目前的文檔是 CSV 文檔，則可忽略此參數。
+如果目前的文檔是非 CSV 文檔，並且要將目前的固定欄寬的文檔轉換為 CSV 文檔，則此參數指定分隔符號數，並且它必須與在 `pcxSepWidths` 參數中指定的陣列大小相同。如果目前的文檔是 CSV 文檔，則可忽略此參數。
 
-_pcxSepWidths_
+`pcxSepWidths`
 
-如果 _nSepCount_ 參數不是零，則指定表示分隔符號之間的寬度的整數陣列。
+如果 `nSepCount` 參數不是零，則指定表示分隔符號之間的寬度的整數陣列。
 
 ## 版本
 

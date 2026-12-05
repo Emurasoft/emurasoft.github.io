@@ -16,7 +16,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 ## パラメーター
 
-_nType_
+`nType`
 
 以下の値のいずれかの値を指定します。
 
@@ -25,7 +25,7 @@ _nType_
 | eeFileDialogOpen | ファイルを開くダイアログ ボックスを作成します。 |
 | eeFileDialogSaveAs | 名前を付けて保存ダイアログ ボックスを作成します。 |
 
-_nFlags_
+`nFlags`
 
 省略可能。次の値の組み合わせを指定します。
 
@@ -44,11 +44,11 @@ _nFlags_
 | eeFileDialogPathMustExist | ユーザーが正しいパスとファイル名のみを入力できることを指定します。 |
 | eeFileDialogShareAware | ネットワーク共有違反で関数が失敗しても、エラーが無視され選択されたファイルが返されることを指定します。 |
 
-_strTitle_
+`strTitle`
 
 省略可能。ダイアログ ボックスのタイトルを指定します。空の文字列を指定すると、既定のタイトル (\[ファイルを開く\] または \[名前を付けて保存\]) が使用されます。
 
-_strFilter_
+`strFilter`
 
 省略可能。フィルターを指定します。文字列は次の形式である必要があります。
 
@@ -56,19 +56,19 @@ _strFilter_
 
 空の文字列が指定されると、フィルターは使用されません。
 
-_nDefFilterIndex_
+`nDefFilterIndex`
 
 省略可能。初期状態で選択されるフィルターを 1 を基底とするインデックスで指定します。
 
-_strDefPath_
+`strDefPath`
 
 省略可能。初期状態で選択されるパスを指定します。
 
-_strDefFolder_
+`strDefFolder`
 
 省略可能。初期状態で選択されるフォルダーを指定します。
 
-_strDefExt_
+`strDefExt`
 
 省略可能。既定のファイル拡張子を指定します。
 

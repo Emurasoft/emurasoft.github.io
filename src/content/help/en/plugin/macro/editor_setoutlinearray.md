@@ -9,19 +9,19 @@ Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLe
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nStartLine_
+`nStartLine`
 
 Specifies the first line of multiple lines.
 
-_nCount_
+`nCount`
 
 Specifies the number of multiple lines.
 
-_pLevelData_
+`pLevelData`
 
 Specifies an array of BYTE that specifies the outline levels.
 

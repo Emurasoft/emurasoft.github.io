@@ -8,29 +8,29 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pBuf_
+`pBuf`
 
 指定指針指向的能檢索 Unicode 名的緩衝區。
 
-_cchBuf_
+`cchBuf`
 
 以字節為單位指定緩衝區大小，包括終止空字元。
 
-_pstrSrc_
+`pstrSrc`
 
 指定源字元或字串。
 
-_cchSrc_
+`cchSrc`
 
-指定在 _pstrSrc_ 中指定的字元數。
+指定在 `pstrSrc` 中指定的字元數。
 
 ## 返回值
 
-如果 UNICODE\_NAME\_INFO 結構的 _cchBuf_ 欄位是零，那返回值則是用字元數表示的一個會接收文字的緩衝區的必需大小。
+如果 UNICODE\_NAME\_INFO 結構的 `cchBuf` 欄位是零，那返回值則是用字元數表示的一個會接收文字的緩衝區的必需大小。
 
 ## 版本
 

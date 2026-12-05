@@ -23,30 +23,30 @@ character. (3) It can also count the total widths of the specified string. You c
 
 ## Parameters
 
-_ch_
+`ch`
 
 The Unicode character to be queried.
 
-_ch_
+`ch`
 
 (1) The Unicode character to be queried expressed as a UTF-16 character value.
 
-_nScaler_
+`nScaler`
 
 (2) The Unicode character to be queried expressed as a scaler value.
 
-_pStr_
+`pStr`
 
 (3) The UTF-16 string to be queried.
 
-_cchStr_
+`cchStr`
 
 (3) The length of the string in characters to be queried.
 
 ## Return Values
 
-(1) Returns 1 if _ch_ is a halfwidth character, or returns 2 if _ch_ is a fullwidth or a high or low surrogate character. It may return 0 if the specified character does not advance the character position.
+(1) Returns 1 if `ch` is a halfwidth character, or returns 2 if `ch` is a fullwidth or a high or low surrogate character. It may return 0 if the specified character does not advance the character position.
 
-(2) Returns 1 if _nScaler_ is a halfwidth character, or returns 2 if _nScaler_ is a fullwidth character. It may return 0 if the specified character does not advance the character position.
+(2) Returns 1 if `nScaler` is a halfwidth character, or returns 2 if `nScaler` is a fullwidth character. It may return 0 if the specified character does not advance the character position.
 
 (3) Returns the total number of widths of the specified string and length.

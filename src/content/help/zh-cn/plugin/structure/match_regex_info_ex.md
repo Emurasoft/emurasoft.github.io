@@ -16,11 +16,11 @@ typedef struct _MATCH_REGEX_INFO_EX {
 
 ## 成员
 
-_cbSize_
+`cbSize`
 
 \[in\] 这个数据结构的大小，以字节为单位。在发送 EE\_MATCH\_REGEX 消息之前，把这个构成设为 sizeof( MATCH\_REGEX\_INFO\_EX ) 。
 
-_nFlags_
+`nFlags`
 
 \[in\] 指定一个下列值的组合。
 
@@ -33,23 +33,23 @@ _nFlags_
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作为正则表达式引擎，Perl 语法。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 区分 CR 和 LF 。 |
 
-_pszRegex_
+`pszRegex`
 
 \[in\] 指定要搜索的正则表达式。
 
-_pszText_
+`pszText`
 
 \[in\] 指定要搜索的字符串。
 
-_pszReplace_
+`pszReplace`
 
 \[in\] 指定一个替换表达式。
 
-_pszResult_
+`pszResult`
 
 \[out\] 指定一个指针指向要接收被替换的字符串的缓冲区。
 
-_cchResult_
+`cchResult`
 
 \[in\] 指定以字符为单位的缓冲区大小。
 

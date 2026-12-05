@@ -11,7 +11,7 @@ lParam = (LPARAM) (QUERY_STRING_INFO*) pInfo;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Specifies a pointer to the [`QUERY_STRING_INFO` structure](../structure/query_string_info).
 

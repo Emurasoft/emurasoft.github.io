@@ -9,11 +9,11 @@ Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_szStatus_
+`szStatus`
 
 ステータスバーに表示するメッセージ文字列を指定します。
 

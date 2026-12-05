@@ -18,16 +18,16 @@ editor.OpenFile strFileName, [ nEncoding, [ nFlags ] ]
 
 ## パラメーター
 
-_strFileName_
+`strFileName`
 
 開く既存のファイル名を完全パスで指定します。
 
-_nEncoding_
+`nEncoding`
 
 開くファイルのエンコードを指定します。 [エンコード定数](../const/const_encoding) から選択するか、または
 Windows で使用されるエンコードを指定します。0 を指定するか、または省略すると、開くファイルの拡張子に関連付けられた設定のプロパティで指定されているエンコードで開きます。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。nEncoding が 0 または省略されている場合は、eeOpenAllowNewWindow 以外の値は無視されます。
 

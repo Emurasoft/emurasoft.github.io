@@ -11,16 +11,16 @@ Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCWSTR szFileNam
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pLoadFileInfo_
+`pLoadFileInfo`
 
 Pointer to a [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) structure. If this parameter is NULL, Editor\_LoadFileW will
 open a file by a method predefined by the properties.
 
-_szFileName_
+`szFileName`
 
 Specifies a full path file name in bytes. If a non-existing file is
 specified, Editor\_LoadFileW will fail.

@@ -9,15 +9,15 @@ Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pGetCellInfo_
+`pGetCellInfo`
 
 Pointer to the [GET\_CELL\_INFO](../structure/get_cell_info) structure.
 
-_szString_
+`szString`
 
 Pointer to the buffer that will receive the text.
 

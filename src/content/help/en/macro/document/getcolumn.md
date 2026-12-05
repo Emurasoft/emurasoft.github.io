@@ -16,15 +16,15 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 
 ## Parameters
 
-_iColumn_
+`iColumn`
 
 Specifies the index of the column.
 
-_strDelimiter_
+`strDelimiter`
 
 Specifies the delimiter to separate the string for the output. This parameter cannot be empty.
 
-_flags_
+`flags`
 
 Specifies one of the following values. The eeCellDontCheckDelimiter can be combined with one of the other flags.
 
@@ -35,11 +35,11 @@ Specifies one of the following values. The eeCellDontCheckDelimiter can be combi
 | eeCellIncludeQuotesAndDelimiter | The returned text may include surrounded double-quotes and delimiters. |
 | eeCellDontCheckDelimiter | Specifies that the method should fail if each cell contains the delimiter. If this is not specified, the method will not check whether each cell contains the delimiter. |
 
-_yTop_
+`yTop`
 
 Specifies a line number of the first line to set. If omitted, the first line is specified.
 
-_yLines_
+`yLines`
 
 Specifies the number of lines to set as a limit. If this is zero or omitted, no limit is specified.
 

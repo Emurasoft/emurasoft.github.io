@@ -10,7 +10,7 @@ wParam = 0
 
 ## 参数
 
-_szPageURL_
+`szPageURL`
 
 指定要显示的帮助页面的 URL。
 

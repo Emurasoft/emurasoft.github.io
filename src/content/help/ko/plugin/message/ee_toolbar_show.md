@@ -11,11 +11,11 @@ EE_TOOLBAR_SHOW
 
 ## 매개 변수
 
-_nToolbarID_
+`nToolbarID`
 
 닫을 도구 모음을 지정합니다. EE\_TOOLBAR\_OPEN 메시지로부터의 반환 값입니다.
 
-_bVisible_
+`bVisible`
 
 도구 모음이 보여야 한다면 TRUE를 지정하고, 도구 모음이 숨겨져야 한다면 FALSE를 지정합니다.
 

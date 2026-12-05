@@ -8,15 +8,15 @@ Editor_SetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPCWSTR szString );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pGetCellInfo_
+`pGetCellInfo`
 
 [GET\_CELL\_INFO 構造体](../structure/get_cell_info) へのポインターを指定します。
 
-_szString_
+`szString`
 
 設定する文字列を指定します。
 

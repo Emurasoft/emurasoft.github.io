@@ -17,11 +17,11 @@ document.selection.StartOfLine [ bExtend [, nFlags ] ]
 
 ## 参数
 
-_bExtend_
+`bExtend`
 
 可选项。指定是否折叠被移动的文本。默认的值为 false，并且所移动的文本被折叠。
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合:
 

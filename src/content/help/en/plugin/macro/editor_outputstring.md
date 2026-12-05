@@ -8,15 +8,15 @@ Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_szString_
+`szString`
 
 Specifies the string to be appended.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 

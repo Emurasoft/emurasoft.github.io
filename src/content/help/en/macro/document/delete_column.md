@@ -16,13 +16,13 @@ document.DeleteColumn iColumn, [ iColumn2 ]
 
 ## Parameters
 
-_iColumn1_
+`iColumn1`
 
 Specifies the first column to delete.
 
-_iColumn2_
+`iColumn2`
 
-Specifies the last column to delete. If omitted, only one column specified by _iColumn1_ will be deleted.
+Specifies the last column to delete. If omitted, only one column specified by `iColumn1` will be deleted.
 
 ## Examples
 

@@ -16,19 +16,19 @@ typedef struct _OUTLINE_ARRAY_INFO {
 
 ## 欄位
 
-_nVersion_
+`nVersion`
 
 已保留。必須是 1。
 
-_nFlags_
+`nFlags`
 
 已保留。必須是 0。
 
-_nCount_
+`nCount`
 
 指定多行的行數。
 
-_pLevelData_
+`pLevelData`
 
 指定一個決定大綱級別的位元數組。
 

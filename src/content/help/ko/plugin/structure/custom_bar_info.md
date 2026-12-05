@@ -15,23 +15,23 @@ typedef struct _CUSTOM_BAR_INFO {
 
 ## 멤버
 
-_cbSize_
+`cbSize`
 
 \[입력\] 바이트로 나타낸 데이터 구조의 크기입니다. EE\_CUSTOM\_BAR\_OPEN 메시지를 보내기 이전에 이 멤버를 sizeof( CUSTOM\_BAR\_INFO )로 설정합니다.
 
-_hwndCustomBar_
+`hwndCustomBar`
 
 \[출력\] EE\_CUSTOM\_BAR\_OPEN 메시지가 성공했을 때 사용자 지정 모음 창에 대한 핸들이 저장됩니다.
 
-_hwndClient_
+`hwndClient`
 
 \[입력\] 클라이언트 창에 대한 핸들입니다.
 
-_pszTitle_
+`pszTitle`
 
 \[입력\] 사용자 지정 모음 제목에 사용되는 문자열입니다.
 
-_iPos_
+`iPos`
 
 \[입력\] 사용자 지정 모음 초기 위치
 

@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 매개 변수
 
-_hwndView_
+`hwndView`
 
 EmEditor 보기를 위한 창 핸들입니다.
 

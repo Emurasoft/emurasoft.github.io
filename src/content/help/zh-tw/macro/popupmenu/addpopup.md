@@ -16,11 +16,11 @@ popupmenu.AddPopup strText, submenu
 
 ## 參數
 
-_strText_
+`strText`
 
 指定要顯示的文字。
 
-_submenu_
+`submenu`
 
 指定一個分隔的 [PopupMenu 對象](index) 來作為一個新的子功能表顯示。
 

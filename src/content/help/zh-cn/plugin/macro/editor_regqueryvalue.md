@@ -8,11 +8,11 @@ Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValu
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_dwKey_
+`dwKey`
 
 用下列值之一来指定一个密钥。EEREG\_CONFIG 和 EEREG\_EMEDITORPLUGIN 需要 pszConfig 参数来指定密钥。
 
@@ -26,15 +26,15 @@ _dwKey_
 | EEREG\_EMEDITORPLUGIN | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) or eePlugins.ini\\\[(pszConfig)\] |
 | EEREG\_EMEDITORUSERS | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) or eeUsers.ini\\\[(pszConfig)\] |
 
-_pszConfig_
+`pszConfig`
 
 用一个额外的字符串来指定密钥当 EEREG\_CONFIG，EEREG\_EMEDITORPLUGIN，或 EEREG\_EMEDITORUSERS 被选取时。
 
-_pszValue_
+`pszValue`
 
 指定要检索的值的名称。
 
-_dwType_
+`dwType`
 
 按 lpData 参数用下列值之一来指定被指向的数据类型。
 
@@ -44,15 +44,15 @@ _dwType_
 | REG\_DWORD | 一个 32 位数字。 |
 | REG\_SZ | 一个以 null 结尾的 Unicode 字符串。 |
 
-_lpData_
+`lpData`
 
 一个指针指向接收指定值的数据的缓冲区。只有当数据是 REG\_BINARY 时，这个参数可以是 NULL。
 
-_lpcbData_
+`lpcbData`
 
 一个指针指向一个变量，这个变量以字节为单位表示由 lpData 参数指定的缓冲区的大小。当函数返回时，这个变量包含被复制到 lpData 上的数据大小。
 
-_dwFlags_
+`dwFlags`
 
 该参数被预留，并且必须是零。
 

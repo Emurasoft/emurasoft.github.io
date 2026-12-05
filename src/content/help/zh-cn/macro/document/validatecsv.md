@@ -16,7 +16,7 @@ nResults = document.ValidateCsv( nFlags )
 
 ## 参数
 
-_nFlags_
+`nFlags`
 
 指定以下值的组合。 如果省略，将不指定任何标志。
 

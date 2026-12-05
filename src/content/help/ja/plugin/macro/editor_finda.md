@@ -9,11 +9,11 @@ Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウハンドルを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせになります。
 
@@ -37,7 +37,7 @@ _nFlags_
 | FLAG\_FIND\_SELECT\_ALL | 一致する文字列をすべて選択します。 |
 | FLAG\_FIND\_SEL\_ONLY | 選択範囲のみ検索します。 |
 
-_szFind_
+`szFind`
 
 検索する文字列 を指定します。
 

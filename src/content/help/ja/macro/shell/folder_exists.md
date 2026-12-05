@@ -16,7 +16,7 @@ shell.FolderExists strFolder
 
 ## パラメーター
 
-_strFolder_
+`strFolder`
 
 存在するかどうかを調べるフォルダーの名前を指定します。
 

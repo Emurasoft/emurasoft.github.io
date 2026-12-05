@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szChars;
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 You can specify a combination of the following values.
 
@@ -37,7 +37,7 @@ You can specify a combination of the following values.
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | Converts U+0027 (APOSTROPHE) to U+2019 (RIGHT SINGLE QUOTATION MARK), and vice versa. |
 | FLAG\_RIGHT\_DOUBLE\_QUOTATION | Converts U+0022 (QUOTATION MARK) to U+201D (RIGHT DOUBLE QUOTATION MARK), and vice versa. |
 
-_szChars_
+`szChars`
 
 You can set a combination of individual full-width characters you want to convert if FLAG\_CONVERT\_CUSTOM is specified. Set this parameter NULL if not used.
 

@@ -9,11 +9,11 @@ Editor_Redraw( HWND hwnd, BOOL bRedraw );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_bRedraw_
+`bRedraw`
 
 指定重绘状态。如果该参数是 TRUE，内容会在发生变更之后被重绘。如果该参数是 FALSE，内容将不能在发生变更之后被重绘。
 

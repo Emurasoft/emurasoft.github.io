@@ -17,7 +17,7 @@ shell.SendKeys str
 
 ## Parameters
 
-_str_
+`str`
 
 Specifies a string indicating the keystrokes you want to send. It can also include the mouse activities. To send special characters or mouse activities, use the following table:
 

@@ -11,10 +11,10 @@ typedef struct tagSIZE_PTR {
 
 ## フィールド
 
-_cx_
+`cx`
 
 水平方向の値を指定します。
 
-_cy_
+`cy`
 
 垂直方向の値を指定します。

@@ -8,11 +8,11 @@ Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nCmdID_
+`nCmdID`
 
 Specifies the Plug-in instance handle.
 

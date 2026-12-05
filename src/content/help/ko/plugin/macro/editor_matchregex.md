@@ -8,11 +8,11 @@ Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_pMatchRegexInfo_
+`pMatchRegexInfo`
 
 [MATCH\_REGEX\_INFO 구조](../structure/match_regex_info) 에 대한 포인터입니다.
 

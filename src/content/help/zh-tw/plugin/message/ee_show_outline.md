@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 參數
 
-_nFlags_
+`nFlags`
 
 指定下列值之一。
 

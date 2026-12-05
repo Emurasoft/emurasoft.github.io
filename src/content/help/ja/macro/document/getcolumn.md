@@ -16,15 +16,15 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 
 ## パラメーター
 
-_iColumn_
+`iColumn`
 
 列のインデックスを指定します。
 
-_strDelimiter_
+`strDelimiter`
 
 出力文字列を区切るための区切り文字列を指定します。このパラメーターには空の文字列を指定することはできません。
 
-_flags_
+`flags`
 
 次のいずれかの値を指定します。eeCellDontCheckDelimiter は、他の1個のフラグを組み合わせて指定できます。
 
@@ -35,11 +35,11 @@ _flags_
 | eeCellIncludeQuotesAndDelimiter | 出力テキストには囲む2重引用符も区切り文字列も含まれます。 |
 | eeCellDontCheckDelimiter | 各セルが区切り文字列を含んでいるとメソッドが失敗するべきであることを指定します。これが指定されていない場合、メソッドは各セルが区切り文字列を含んでいるかどうかを調べません。 |
 
-_yTop_
+`yTop`
 
 設定する最初の行の行番号を指定します。0 または省略すると、最初の行を指定します。
 
-_yLines_
+`yLines`
 
 行数を制限として指定します。0 または省略すると、制限は指定されません。
 

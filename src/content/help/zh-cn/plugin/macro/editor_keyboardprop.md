@@ -8,15 +8,15 @@ Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nCmdID_
+`nCmdID`
 
 给键盘属性上的初始选区指定命令 ID。
 
-_pszConfigName_
+`pszConfigName`
 
 指定 EmEditor 显示键盘属性的配置。
 

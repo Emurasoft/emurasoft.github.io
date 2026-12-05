@@ -16,7 +16,7 @@ b = shell.FileExists( strFile )
 
 ## Parameters
 
-_strFile_
+`strFile`
 
 The name of the file whose existance is to be determined.
 

@@ -8,11 +8,11 @@ Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pInfo_
+`pInfo`
 
 [AUTOFILL\_INFO 構造体](../structure/autofill_info) へのポインターを指定します。
 

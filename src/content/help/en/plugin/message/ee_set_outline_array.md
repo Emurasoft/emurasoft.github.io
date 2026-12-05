@@ -12,7 +12,7 @@ lParam = (LPARAM) (OUTLINE_ARRAY_INFO*) pOutlineArrayInfo;
 
 ## Parameters
 
-_pOutlineArrayInfo_
+`pOutlineArrayInfo`
 
 Pointer to an [OUTLINE\_ARRAY\_INFO](../structure/outline_array_info) structure.
 

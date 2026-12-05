@@ -9,16 +9,16 @@ Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nCmdID_
+`nCmdID`
 
 The identifier of the command on which the status is queried. See
 [Command IDs](../cmdid/index).
 
-_pbChecked_
+`pbChecked`
 
 Pointer to a variable that receives a status check (TRUE indicates the
 command is checked, FALSE indicates the command is not checked).

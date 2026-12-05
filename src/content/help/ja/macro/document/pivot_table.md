@@ -16,19 +16,19 @@ document.PivotTable iRow, iColumn, iValue, nFlags, strSortRow, nSortRowFlags, st
 
 ## パラメーター
 
-_iRow_
+`iRow`
 
 新規ピボット テーブルで行に展開する CSV 文書の列のインデックスを指定します。
 
-_iColumn_
+`iColumn`
 
 新規ピボット テーブルで列に展開する CSV 文書の列のインデックスを指定します。
 
-_iValue_
+`iValue`
 
 新規ピボット テーブルで値に展開する CSV 文書の列のインデックスを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -42,7 +42,7 @@ _nFlags_
 | eePivotTotalRows | 行の合計を表示します。 |
 | eePivotTotalColumns | 列の合計を表示します。 |
 
-_strSortRow_
+`strSortRow`
 
 行に適用するフラグを指定する文字列を指定します。省略すると、並べ替えは行われません。フォーマットは以下の通りです。
 
@@ -77,9 +77,9 @@ option: 以下のテーブルから並べ替えオプションを選択します
 | A+ | テキストを昇順で並べ替えます。 |
 | N- | 数字を降順で並べ替えます。 |
 
-_nSortRowFlags_
+`nSortRowFlags`
 
-行に適用する並べ替えのためのフラグの組み合わせを指定します。これらのフラグは _strSortRow_ が空でない場合のみ指定できます。このパラメーターは省略できます。
+行に適用する並べ替えのためのフラグの組み合わせを指定します。これらのフラグは `strSortRow` が空でない場合のみ指定できます。このパラメーターは省略できます。
 
 |     |     |
 | --- | --- |
@@ -96,27 +96,27 @@ _nSortRowFlags_
 | eeSortStable | 常に順位の位置関係を保ったままソートを行います。このフラグが指定されていると、指定されていない場合に比べて、通常、遅くなります。 |
 | eeSortStringSort | 句読点が記号と同様に扱われます。 |
 
-_strSortColumn_
+`strSortColumn`
 
-列に適用するフラグを指定する文字列を指定します。省略すると、並べ替えは行われません。フォーマットは _strSortRow_ パラメーターと同じです。
+列に適用するフラグを指定する文字列を指定します。省略すると、並べ替えは行われません。フォーマットは `strSortRow` パラメーターと同じです。
 
-_nSortColumnFlags_
+`nSortColumnFlags`
 
-列に適用する並べ替えのためのフラグの組み合わせを指定します。これらのフラグは _strSortColulmn_ が空でない場合のみ指定できます。このパラメーターは省略できます。
+列に適用する並べ替えのためのフラグの組み合わせを指定します。これらのフラグは `strSortColulmn` が空でない場合のみ指定できます。このパラメーターは省略できます。
 
-_strLocale_
+`strLocale`
 
 並べ替えで使用するロケールを指定します。これが空の場合、\[カスタマイズ\] ダイアログ ボックスで \[並べ替え\] ページで指定されているロケールを使用します。
 
-_strTotalRowLabel_
+`strTotalRowLabel`
 
-行の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 _nFlags_ パラメーターに eePivotTotalRows が指定されている場合のみ使用されます。
+行の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 `nFlags` パラメーターに eePivotTotalRows が指定されている場合のみ使用されます。
 
-_strTotalColLabel_
+`strTotalColLabel`
 
-列の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 _nFlags_ パラメーターに eePivotTotalColumns が指定されている場合のみ使用されます。
+列の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 `nFlags` パラメーターに eePivotTotalColumns が指定されている場合のみ使用されます。
 
-_nDecimalPlaces_
+`nDecimalPlaces`
 
 値の小数点以下の桁数を指定します。
 

@@ -8,11 +8,11 @@ Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nCustomBarID_
+`nCustomBarID`
 
 Specifies the custom bar to close. This is the return value from the Editor\_CustomBarOpen inline function.
 

@@ -16,11 +16,11 @@ wndChild = wnd.FindWindow( strClass, strCaption )
 
 ## 参数
 
-_strClass_
+`strClass`
 
 指定窗口的类名。如果此参数为空，所有类名相匹配。
 
-_strCaption_
+`strCaption`
 
 指定窗口名称（标题）。如果此参数为空，所有窗口名称相匹配。
 

@@ -16,7 +16,7 @@ nNewlineCode = document.NewlineCode
 
 ## 參數
 
-_nNewlineCode_
+`nNewlineCode`
 
 指定下列其中一個值。
 

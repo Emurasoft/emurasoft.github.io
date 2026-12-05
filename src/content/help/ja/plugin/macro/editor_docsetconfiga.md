@@ -9,15 +9,15 @@ Editor_DocSetConfigA( HWND hwnd, int iDoc, LPCSTR szConfigName );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_iDoc_
+`iDoc`
 
 対象となる文書の 0 を基底とするインデックスを指定します。-1 を指定すると、現在アクティブな文書を対象とします。
 
-_szConfigName_
+`szConfigName`
 
 設定の名前を指定します。
 

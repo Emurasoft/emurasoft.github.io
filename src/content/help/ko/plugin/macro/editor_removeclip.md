@@ -9,15 +9,15 @@ Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_iPos_
+`iPos`
 
 클립보드 기록 내 위치를 지정합니다.
 
-_nFlags_
+`nFlags`
 
 제거할 클립보드의 유형을 지정합니다.
 

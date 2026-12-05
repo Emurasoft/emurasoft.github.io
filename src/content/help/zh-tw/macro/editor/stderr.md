@@ -16,7 +16,7 @@ editor.Stderr str
 
 ## Parameters
 
-_str_
+`str`
 
 指定要寫入標準錯誤的字串。
 

@@ -10,7 +10,7 @@ lParam = 0;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Specifies the pointer to the [EDIT\_COLUMN\_INFO](../structure/edit_column_info) structure.
 

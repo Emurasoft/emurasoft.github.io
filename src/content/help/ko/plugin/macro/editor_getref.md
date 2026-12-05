@@ -9,11 +9,11 @@ Editor_GetRef( HWND hwnd, ATOM atom );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_atom_
+`atom`
 
 지정된 플러그 인 파일 이름의 atom을 지정합니다.
 

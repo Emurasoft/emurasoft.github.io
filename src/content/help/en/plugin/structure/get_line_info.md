@@ -17,7 +17,7 @@ typedef struct _GET_LINE_INFO {
 
 ## Fields
 
-_cch_
+`cch`
 
 Specifies the maximum number of characters to copy to the buffer (szString
 parameter of [Editor\_GetLine](../macro/editor_getlinea)
@@ -25,26 +25,26 @@ macro or lParam of [EE\_GET\_LINE](../message/ee_get_linea) message including th
 the return value by Editor\_GetLine macro or EE\_GET\_LINE message is the
 required size, in characters, for a buffer that can receive the text.
 
-_flags_
+`flags`
 
 The low word of this parameter is a combination of the following values.
 
 |     |     |
 | --- | --- |
-| FLAG\_LOGICAL | Specifies _yLine_ field by logical coordinates _yLine_. |
+| FLAG\_LOGICAL | Specifies `yLine` field by logical coordinates `yLine`. |
 | FLAG\_WITH\_CRLF | Adds return codes to the text. |
-| FLAG\_GET\_CRLF\_BYTE | Instructs the _byteCrLf_ field to be filled with the flag indicating the newline characters. FLAG\_LOGICAL must also be specified. |
+| FLAG\_GET\_CRLF\_BYTE | Instructs the `byteCrLf` field to be filled with the flag indicating the newline characters. FLAG\_LOGICAL must also be specified. |
 
 The high word of this parameter is the index of the target document. A one-based index should be specified at the higher word of flags. If 0 is specified at the higher word of flags, the currently active document will
-be targeted. If USE\_HDOC is specified at the higher word of flags, the _hDoc_ field specifies the handle to the target document.
+be targeted. If USE\_HDOC is specified at the higher word of flags, the `hDoc` field specifies the handle to the target document.
 
-_yLine_
+`yLine`
 
 Specifies a line number of the text to retrieve.
 
-_byteCrLf_
+`byteCrLf`
 
-Receives the flag indicating the newline characters of the specified line. This field is used only when both FLAG\_LOGICAL and FLAG\_GET\_CRLF\_BYTE are specified in the _flags_ field. It will become one of the following values.
+Receives the flag indicating the newline characters of the specified line. This field is used only when both FLAG\_LOGICAL and FLAG\_GET\_CRLF\_BYTE are specified in the `flags` field. It will become one of the following values.
 
 |     |     |
 | --- | --- |
@@ -52,6 +52,6 @@ Receives the flag indicating the newline characters of the specified line. This 
 | FLAG\_CR\_ONLY | CR only. |
 | FLAG\_LF\_ONLY | LF only. |
 
-_hDoc_
+`hDoc`
 
-Specifies the handle to the target document. This field is used only if USE\_HDOC is specified at the higher word of the _flags_ field.
+Specifies the handle to the target document. This field is used only if USE\_HDOC is specified at the higher word of the `flags` field.

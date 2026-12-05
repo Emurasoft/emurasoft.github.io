@@ -8,11 +8,11 @@ Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pFindRegexInfo_
+`pFindRegexInfo`
 
 指针指向 [FIND\_REGEX\_INFO 结构](../structure/find_regex_info)。
 

@@ -10,7 +10,7 @@ wParam = 0;
 
 ## 參數
 
-_pRegSetValueInfo_
+`pRegSetValueInfo`
 
 指針指向 [REG\_QUERY\_VALUE\_INFO 結構](../structure/reg_query_value_info)。
 

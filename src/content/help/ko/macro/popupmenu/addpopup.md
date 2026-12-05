@@ -16,11 +16,11 @@ popupmenu.AddPopup strText, submenu
 
 ## 매개 변수
 
-_strText_
+`strText`
 
 표시할 텍스트를 지정합니다.
 
-_submenu_
+`submenu`
 
 새로운 하위 메뉴로 나타내기 위해 분할된 [PopupMenu 개체](index) 를 지정합니다.
 

@@ -13,11 +13,11 @@ typedef struct _MATCH_REGEX_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 sizeof( FIND\_REGEX\_INFO ) を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -25,11 +25,11 @@ _nFlags_
 | --- | --- |
 | FLAG\_FIND\_CASE | 大文字と小文字を区別して検索します。 |
 
-_pszRegex_
+`pszRegex`
 
 検索する正規表現文字列を指定します。
 
-_pszText_
+`pszText`
 
 検索する対象の文字列を指定します。
 

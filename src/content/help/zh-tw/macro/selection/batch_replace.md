@@ -16,11 +16,11 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 
 ## 參數
 
-_filters_
+`filters`
 
 指定包含搜索和取代字串和標志的 [`Filters` 集合](../filters/index)。
 
-_nFlags_
+`nFlags`
 
 指定一個以下值的組合:
 
@@ -40,7 +40,7 @@ _nFlags_
 | eeFindSaveHistory | 為重複搜索儲存搜索過的字串。 |
 | eeReplaceAll | 一次性全部取代。 |
 
-_nExFlags_
+`nExFlags`
 
 指定一個以下值的組合。但是，eeExFindRegexBoost，eeExFindRegexOnigmo 和 eeExFindRegexOnigmoPerl 中只能指定一個。如果不指定，那么會使用預設的規則運算式引擎。
 

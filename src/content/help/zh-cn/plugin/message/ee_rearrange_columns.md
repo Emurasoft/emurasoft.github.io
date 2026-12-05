@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 参数
 
-_pInfo_
+`pInfo`
 
 指定指针指向 [REARRANGE\_COLUMNS\_INFO](../structure/rearrange_columns_info) 结构。
 

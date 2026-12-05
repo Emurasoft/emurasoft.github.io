@@ -16,7 +16,7 @@ nResults = document.ValidateCsv( nFlags )
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values. If omitted, no flags will be specified.
 

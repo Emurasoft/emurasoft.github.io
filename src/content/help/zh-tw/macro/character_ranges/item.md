@@ -16,7 +16,7 @@ item = list.Item( Index )
 
 ## 參數
 
-_Index_
+`Index`
 
 將項目的索引指定為從零開始的整數。
 

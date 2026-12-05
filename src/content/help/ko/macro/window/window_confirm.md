@@ -16,7 +16,7 @@ bAnswer =confirm( strQuestion )
 
 ## 매개 변수
 
-_strQuestion_
+`strQuestion`
 
 표시할 메시지를 지정합니다.
 

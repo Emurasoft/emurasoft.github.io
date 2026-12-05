@@ -16,7 +16,7 @@ xPos = document.selection.GetTopPointX( nFlags [, iSel ] )
 
 ## 引数
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -27,9 +27,9 @@ _nFlags_
 | eePosLogicalA | eePosLogical と同じですが、全角文字を 2 と数えます。 |
 | eePosCell | CSV セル単位 |
 
-_iSel_
+`iSel`
 
-省略可能。複数選択の場合、1 から始まる選択のインデックスを指定します。0 を指定するか省略すると、通常の選択を指定します。1 以上を指定した場合、 _nFlags_ には eePosLogical を指定する必要があります。
+省略可能。複数選択の場合、1 から始まる選択のインデックスを指定します。0 を指定するか省略すると、通常の選択を指定します。1 以上を指定した場合、 `nFlags` には eePosLogical を指定する必要があります。
 
 ## バージョン
 

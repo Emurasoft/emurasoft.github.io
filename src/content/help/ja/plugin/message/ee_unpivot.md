@@ -10,7 +10,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [UNPIVOT\_INFO 構造体](../structure/unpivot_info) へのポインターを指定します。
 

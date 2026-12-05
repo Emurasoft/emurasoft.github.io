@@ -12,11 +12,11 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 ## 構成
 
-_nID_
+`nID`
 
 \[in\] 自訂分欄 ID。
 
-_iPos_
+`iPos`
 
 \[in\] 在關閉自訂分欄之前的位置。
 
@@ -27,7 +27,7 @@ _iPos_
 | 2 | 視窗的右邊。 |
 | 3 | 視窗的底部。 |
 
-_dwFlags_
+`dwFlags`
 
 \[out\] 自訂分欄被關閉的原因。
 

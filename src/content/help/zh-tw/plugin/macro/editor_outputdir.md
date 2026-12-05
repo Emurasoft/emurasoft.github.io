@@ -8,11 +8,11 @@ Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_szCurrDir_
+`szCurrDir`
 
 指定目前的目錄。該信息是必需的如果文字含有一個只能從目前的目錄上跳轉的、可點擊的相對路徑。
 

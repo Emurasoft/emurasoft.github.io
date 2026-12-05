@@ -10,7 +10,7 @@ wParam = 0;
 
 ## パラメーター
 
-_pRegSetValueInfo_
+`pRegSetValueInfo`
 
 [REG\_QUERY\_VALUE\_INFO 構造体](../structure/reg_query_value_info) へのポインター。
 

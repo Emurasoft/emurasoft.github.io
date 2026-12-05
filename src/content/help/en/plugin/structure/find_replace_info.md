@@ -15,11 +15,11 @@ typedef struct _FIND_REPLACE_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 \[in\] Size of this data structure, in bytes. Set this member to sizeof( FIND\_REPLACE\_INFO ) before sending the EE\_FIND\_REPLACE message.
 
-_nFlags_
+`nFlags`
 
 \[in\] Specifies a combination of the following values.
 
@@ -55,19 +55,19 @@ _nFlags_
 | FLAG\_REPLACE\_ALL | Replaces all occurrences. |
 | FLAG\_REPLACE\_SEL\_ONLY | Replaces only in the selection when specified with FLAG\_REPLACE\_ALL. |
 
-_pszFind_
+`pszFind`
 
 \[in\] Specifies a string to search for.
 
-_pszReplace_
+`pszReplace`
 
 \[in\] Specifies a string to replace with. This value must be NULL if not replacing.
 
-_nCount_
+`nCount`
 
 \[out\] Returns the number of occurrences when nFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER, or FLAG\_REPLACE\_ALL.
 
-_nMatchedLines_
+`nMatchedLines`
 
 \[out\] Returns the number of matched lines when nFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER, or FLAG\_REPLACE\_ALL.
 

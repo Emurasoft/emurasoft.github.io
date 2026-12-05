@@ -8,15 +8,15 @@ Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_iSel_
+`iSel`
 
 将设置其信息的选取内容的索引。
 
-_pSelInfo_
+`pSelInfo`
 
 指针指向
 [SEL\_INFO](../structure/sel_info) 结构。

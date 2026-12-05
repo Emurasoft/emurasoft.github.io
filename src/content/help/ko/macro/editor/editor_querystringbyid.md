@@ -16,7 +16,7 @@ str = editor.QueryStringByID( nID )
 
 ## 매개 변수
 
-_nID_
+`nID`
 
 실행할 명령 ID를 나타내는 정수를 지정합니다. 다음의 명령만을 사용할 수 있습니다.
 자세한 내용은 **[명령 참조](../../cmd/index)** 를 참고하십시오.

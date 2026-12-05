@@ -8,19 +8,19 @@ Editor_GetSelTextA( HWND hwnd, UINT_PTR nBufferSize, LPSTR szBuffer );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nBufferSize_
+`nBufferSize`
 
 テキストを取得するバッファーのサイズをバイト単位で指定します。文字列終端のヌル文字を含めます。
 
-_szBuffer_
+`szBuffer`
 
 テキストを取得するバッファーへのポインターを指定します。
 
 ## 戻り値
 
-_nBufferSize_ に 0 を指定した場合、バッファーに必要なサイズをバイト単位で返します。 _nBufferSize_
+`nBufferSize` に 0 を指定した場合、バッファーに必要なサイズをバイト単位で返します。 `nBufferSize`
 が 0 以外の場合は利用されません。

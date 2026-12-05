@@ -16,11 +16,11 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 ## 參數
 
-_strPluginFileName_
+`strPluginFileName`
 
 指定外掛程式檔案名。
 
-_nFlags_
+`nFlags`
 
 指定下列值的組合。不能同時指定 eePluginExecuteCommand，eePluginUserMessage，和 eePluginQueryStatus。
 
@@ -31,11 +31,11 @@ _nFlags_
 | eePluginQueryStatus | 檢索外掛程式狀態。指定此參數時，將忽略 nParam 和 strParam 參數。 |
 | eePluginAbsolutePath | strPluginFileName 包含檔案的完整路徑。如果未指定此標志，則外掛程式必須存在于預設外掛程式資料夾中，即 EmEditor 安裝資料夾中的 PlugIns 子資料夾。 |
 
-_nParam_
+`nParam`
 
 指定要發送到外掛程式的整數參數。參數的含義取決于每個外掛程式。如果省略，則 0 會被指定。
 
-_strParam_
+`strParam`
 
 指定要發送到外掛程式的字串參數。參數的含義取決于每個外掛程式。如果省略，則空字串會被指定。
 

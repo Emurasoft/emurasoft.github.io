@@ -13,19 +13,19 @@ typedef struct _ACTIVE_STRING_INFO {
 
 ## 成員
 
-_cbSize_
+`cbSize`
 
 以字節為單位的數據結構大小。在發送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息之前，把這個成員設為 sizeof( ACTIVE\_STRING\_INFO )。
 
-_pBuf_
+`pBuf`
 
 指定要接收主動字串的緩衝區。
 
-_cchBuf_
+`cchBuf`
 
 用字元數指定緩衝區大小。
 
-_nFlags_
+`nFlags`
 
 目前不使用。
 

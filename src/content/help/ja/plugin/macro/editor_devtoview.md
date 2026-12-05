@@ -9,15 +9,15 @@ Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウハンドルを指定します。
 
-_pptDev_
+`pptDev`
 
 デバイス座標を指定した [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 
-_pptView_
+`pptView`
 
 表示座標を指定した [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 

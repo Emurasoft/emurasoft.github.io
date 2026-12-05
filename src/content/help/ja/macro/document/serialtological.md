@@ -16,7 +16,7 @@ point = document.SerialToLogical( nSerialPos )
 
 ## パラメーター
 
-_nSerialPos_
+`nSerialPos`
 
 シリアル位置を指定します。シリアル位置は、1を基底とするテキスト全体の最初からの文字位置です。
 

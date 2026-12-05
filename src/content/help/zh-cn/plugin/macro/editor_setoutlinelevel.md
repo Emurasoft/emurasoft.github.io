@@ -8,15 +8,15 @@ Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nLogicalLine_
+`nLogicalLine`
 
 指定一个逻辑行。
 
-_nLevel_
+`nLevel`
 
 指定一个大纲级别。
 

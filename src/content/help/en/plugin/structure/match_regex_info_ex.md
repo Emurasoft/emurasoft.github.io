@@ -16,11 +16,11 @@ typedef struct _MATCH_REGEX_INFO_EX {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 \[in\] Size of this data structure, in bytes. Set this member to sizeof( MATCH\_REGEX\_INFO\_EX ) before sending the EE\_MATCH\_REGEX message.
 
-_nFlags_
+`nFlags`
 
 \[in\] Specifies a combination of the following values.
 
@@ -33,23 +33,23 @@ _nFlags_
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | Uses Onigmo as the regular expression engine, using the Perl syntax. |
 | FLAG\_FIND\_SEPARATE\_CRLF | Treats CR and LF separately. |
 
-_pszRegex_
+`pszRegex`
 
 \[in\] Specifies a regular expression to search for.
 
-_pszText_
+`pszText`
 
 \[in\] Specifies a string to search.
 
-_pszReplace_
+`pszReplace`
 
 \[in\] Specifies a replace expression.
 
-_pszResult_
+`pszResult`
 
 \[out\] Specifies a pointer to the buffer to receive the replaced string.
 
-_cchResult_
+`cchResult`
 
 \[in\] Specifies the size of the buffer in characters.
 

@@ -16,15 +16,15 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 ## 參數
 
-_strFilter_
+`strFilter`
 
 指定一個要搜索的字串。如果指定了空字串且ExFlags為0，則將中止目前的篩選。
 
-_iColumn_
+`iColumn`
 
-指定您想要搜尋的以 1 為基準文字的欄位的索引；如果您要搜尋整行，可以指定 0 ；如果您要用字元數把開始以及結束的文字指定為 _xBegin_ 和 _xEnd_，可以指定 -1。
+指定您想要搜尋的以 1 為基準文字的欄位的索引；如果您要搜尋整行，可以指定 0 ；如果您要用字元數把開始以及結束的文字指定為 `xBegin` 和 `xEnd`，可以指定 -1。
 
-_flags_
+`flags`
 
 從如下值中指定一個組合。
 
@@ -41,15 +41,15 @@ _flags_
 | eeFindReplaceRegExp | 使用規則運算式搜尋字串。不能與 eeFindReplaceEscSeq 或 eeExFindNumberRange 合用。 |
 | eeFindWholeString | 符合整個字串。 |
 
-_xBegin_
+`xBegin`
 
-指定您想要搜尋的文字的欄位開始的索引 (用邏輯字元數) ；您也可以指定 0 如果您想要把文字的最後一部分作為 _xEnd_。要使這個欄位有效， _iColumn_ 值必須是 -1。
+指定您想要搜尋的文字的欄位開始的索引 (用邏輯字元數) ；您也可以指定 0 如果您想要把文字的最後一部分作為 `xEnd`。要使這個欄位有效， `iColumn` 值必須是 -1。
 
-_xEnd_
+`xEnd`
 
-指定您想要搜尋的文字的欄位結束的索引 (用邏輯字元數) ；您也可以指定 0 如果您想要搜尋所有剩下的文字。要使這個欄位有效， _iColumn_ 值必須是 -1。
+指定您想要搜尋的文字的欄位結束的索引 (用邏輯字元數) ；您也可以指定 0 如果您想要搜尋所有剩下的文字。要使這個欄位有效， `iColumn` 值必須是 -1。
 
-_ExFlags_
+`ExFlags`
 
 指定一個下列值的組合。
 
@@ -60,7 +60,7 @@ _ExFlags_
 | eeExFindCrOnly | 符合換行符號為「僅 CR」的行。此標志必須與 eeExFindMatchNL 結合使用。 |
 | eeExFindFuzzy | 使用模糊比對。 |
 | eeExFindLfOnly | 符合換行符號為「僅 LF」的行。此標志必須與 eeExFindMatchNL 結合使用。 |
-| eeExFindLinkFile | 指定 _strFilter_ 是連結檔案的檔案路徑，該連結檔案包含多個由換行符分隔的搜索字串。如果一行中包含 Tab，則搜索字串是第一個不包含 Tab的字串。 _strFilter_ 可能是 EmEditor 安裝路徑的相對路徑。它可能包含環境變數，例如 %USERPROFILE%。 |
+| eeExFindLinkFile | 指定 `strFilter` 是連結檔案的檔案路徑，該連結檔案包含多個由換行符分隔的搜索字串。如果一行中包含 Tab，則搜索字串是第一個不包含 Tab的字串。 `strFilter` 可能是 EmEditor 安裝路徑的相對路徑。它可能包含環境變數，例如 %USERPROFILE%。 |
 | eeExFindMatchNL | 符合指定的換行符號。此標志應與 eeExFindCrLf，eeExFindCrOnly，eeExFindLfOnly，和/或 eeExFindNLOthers 結合使用。 |
 | eeExFindNLOthers | 符合沒有換行符號的行。這些行包括檔案的最後一行以及非常長的行，例如繼續到下一行而沒有換行符號的行。此標志必須與 eeExFindMatchNL 結合使用。 |
 | eeExFindNumberRange | 符合 [數字範圍運算式](../../howto/search/number_range_syntax)。此標志不能與 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 結合使用。 |
@@ -68,11 +68,11 @@ _ExFlags_
 | eeExFilterBegin | 指定一個開始篩選。此標志不能與 eeExFilterEnd 合用。 |
 | eeExFilterEnd | 指定一個結束篩選。此標志不能與 eeExFilterBegin 合用。 |
 
-_nVisibleLinesAbove_
+`nVisibleLinesAbove`
 
 指定要在符合的行上方顯示的額外的可見行數。如果指定了 -1，則使用先前使用的值。
 
-_nVisibleLinesBelow_
+`nVisibleLinesBelow`
 
 指定要在符合的行下方顯示的額外的可見行數。如果指定了 -1，則使用先前使用的值。
 

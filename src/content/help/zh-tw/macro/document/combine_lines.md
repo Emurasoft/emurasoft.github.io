@@ -16,19 +16,19 @@ nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strIns
 
 ## 參數
 
-_strColumns_
+`strColumns`
 
 指定一個字串，該字串包含用逗號分隔的，以 1 為基準的索引的欄。例如，"1,3,5" 表示欄 1，3，和 5。指定的欄會被檢查是否有重複。
 
-_strColumnsToCombine_
+`strColumnsToCombine`
 
 指定一個字串，該字串包含用逗號分隔的，以 1 為基準的索引的欄。例如，"1,3,5" 表示欄 1，3，和 5。指定的欄會被合併。
 
-_strInsert_
+`strInsert`
 
 指定字串作為分隔符號。如果省略，則使用空字串。
 
-_strSortType_
+`strSortType`
 
 指定包含標志的字串。如果為空或省略，將不進行排序。
 
@@ -65,9 +65,9 @@ option: 從下表中選擇一種排序選項：
 | A+ | 按升序對文字進行排序。 |
 | N- | 按降序對數字進行排序。 |
 
-_nFlags_
+`nFlags`
 
-你可以指定以下值的組合。要刪除重複的字串，一定要指定 eeRemoveDuplicates。僅當 _strSortType_ 不為空時，才能指定其他標志。不能省略此參數。
+你可以指定以下值的組合。要刪除重複的字串，一定要指定 eeRemoveDuplicates。僅當 `strSortType` 不為空時，才能指定其他標志。不能省略此參數。
 
 |     |     |
 | --- | --- |
@@ -87,7 +87,7 @@ _nFlags_
 | eeSortStable | 使用平穩排序來維持相同記錄的相對順序。平穩排序的速度會較慢。 |
 | eeSortStringSort | 連字號和所有格符號被視為普通字元。 |
 
-_strLocale_
+`strLocale`
 
 指定排序的地區設定資訊，例如："en-US"。如果該值為空或被省略，將使用在自訂對話方塊中「排序」頁面上指定的地區設定資訊。
 

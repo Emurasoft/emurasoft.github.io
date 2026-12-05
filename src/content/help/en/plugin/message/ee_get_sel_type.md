@@ -11,7 +11,7 @@ lParam = (LPARAM)0;
 
 ## Parameters
 
-_bNeedAlways_
+`bNeedAlways`
 
 If this parameter is TRUE, EE\_GET\_SEL\_TYPE returns the type of selection status even if none is selected. If this parameter is FALSE, EE\_GET\_SEL\_TYPE returns SEL\_TYPE\_NONE if none is selected.
 

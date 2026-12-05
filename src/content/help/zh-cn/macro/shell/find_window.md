@@ -16,11 +16,11 @@ wnd = shell.FindWindow( strClass, strCaption )
 
 ## 参数
 
-_strClass_
+`strClass`
 
 指定窗口类名。如果这个参数为空，所有类名都匹配。
 
-_strCaption_
+`strCaption`
 
 指定窗口名称（标题）。如果该参数为空，所有窗口名称都匹配。
 

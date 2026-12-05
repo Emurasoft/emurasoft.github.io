@@ -16,11 +16,11 @@ document.selection.Delete [[ nCount ], bComplete ]
 
 ## 引数
 
-_nCount_
+`nCount`
 
 省略可能。右側に削除する文字数を指定します。省略すると、1 を指定することになります。0 より小さい数を指定すると、 [DeleteLeft メソッド](selection_deleteleft) のように動作します。0 を指定すると、1 を指定したように動作します。
 
-_bComplete_
+`bComplete`
 
 省略可能。CSV セルモードの場合、区切り文字も含めて完全に削除するかどうかを指定します。省略すると、False を指定することになります。
 

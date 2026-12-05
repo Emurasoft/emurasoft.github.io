@@ -16,7 +16,7 @@ document.selection.DestructiveInsert str
 
 ## 參數
 
-_str_
+`str`
 
 指定要插入的字串，覆蓋已存在的文字。
 

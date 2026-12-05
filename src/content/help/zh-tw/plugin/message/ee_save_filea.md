@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPSTR) szFileName;
 
 ## 參數
 
-_bReplace_
+`bReplace`
 
 指定 TRUE 如果文本用一個指定的名稱保存，并且 EmEditor 保留該檔案名。另外，顯示在 EmEditor 視窗上的標題也會被改變。指定 FALSE 如果保存了該文本的副本，并且 EmEditor 所保留的檔案名稱將不會被改變。
 
-_szFileName_
+`szFileName`
 
 用位元指定一個完整的路徑檔案名稱。
 

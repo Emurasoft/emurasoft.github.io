@@ -13,19 +13,19 @@ typedef struct _ACTIVE_STRING_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 Size of this data structure, in bytes. Set this member to sizeof( ACTIVE\_STRING\_INFO ) before sending the [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) message.
 
-_pBuf_
+`pBuf`
 
 Specifies the buffer to receive the active string.
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters.
 
-_nFlags_
+`nFlags`
 
 Currently not used.
 

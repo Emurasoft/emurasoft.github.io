@@ -16,7 +16,7 @@ shell.CreateFolder strFolder
 
 ## 參數
 
-_strFolder_
+`strFolder`
 
 指定要創建的資料夾。
 

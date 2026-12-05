@@ -12,7 +12,7 @@ lParam = (LPARAM) (GREP_INFOA) pGrepInfo;
 
 ## 매개 변수
 
-_pGrepInfo_
+`pGrepInfo`
 
 [GREP\_INFOA 구조](../structure/grep_infoa) 에 대한 포인터를 지정합니다.
 

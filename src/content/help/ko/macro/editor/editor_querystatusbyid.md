@@ -16,7 +16,7 @@ nStatus = editor.QueryStatusByID( nID )
 
 ## 매개 변수
 
-_nID_
+`nID`
 
 실행할 명령 ID를 나타내는 정수를 지정합니다.
 가능한 명령의 목록을 위해 **[명령 참조](../../cmd/index)** 를 참고하십시오.

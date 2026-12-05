@@ -9,15 +9,15 @@ Editor_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
 
 ## 参数
 
-_nCmd_
+`nCmd`
 
 指定要检索或设置的参数。命令条目请参考 [EE\_INFO](../message/ee_info) 消息。
 
-_iDoc_
+`iDoc`
 
 指定从零开始的目标文档的索引。如果指定值为 -1，则当前活动文档将被设为目标文档。
 
-_lParam_
+`lParam`
 
 取决于指定的参数。
 

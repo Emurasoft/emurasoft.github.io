@@ -10,12 +10,12 @@ lParam = (LPARAM) (BOOL*) pbChecked;
 
 ## 参数
 
-_nCmdID_
+`nCmdID`
 
 状态被查询的命令的标识符。请参考
 [命令 ID](../cmdid/index)。
 
-_pbChecked_
+`pbChecked`
 
 指针指向一个接收勾选状态的变量（TRUE 表示所选命令已被选中，FALSE 则表示所选命令没有被勾选）。
 

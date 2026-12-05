@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCSTR) szString;
 
 ## パラメーター
 
-_nInsertType_
+`nInsertType`
 
 次の値の組み合わせを指定します。
 
@@ -23,7 +23,7 @@ _nInsertType_
 | KEEP\_SOURCE\_RETURN\_TYPE | szString パラメーターで指定されている改行コード (CR のみ、LF のみ、または CR+LF) を保持します。 |
 | KEEP\_DEST\_RETURN\_TYPE | 挿入先のカーソル位置の改行コードを保持します。 |
 
-_szString_
+`szString`
 
 挿入する文字列を指定します。
 

@@ -9,11 +9,11 @@ Editor_SaveTemp( HWND hwnd, UINT nEditID );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nEditID_
+`nEditID`
 
 저장하기 원하는 임시 텍스트의 ID를 지정합니다.
 

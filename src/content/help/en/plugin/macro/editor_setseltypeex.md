@@ -9,15 +9,15 @@ Editor_SetSelTypeEx( hwnd, bNeedAlways, nSelType );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_bNeedAlways_
+`bNeedAlways`
 
 If this parameter is TRUE, the type of selection status can be set even if none is selected. If this parameter is FALSE, SEL\_TYPE\_NONE will cancel the selection.
 
-_nSelType_
+`nSelType`
 
 You can specify a combination of the following values. However,
 SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX cannot be

@@ -8,20 +8,20 @@ Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_iSel_
+`iSel`
 
 정보가 검색되는 선택 영역의 인덱스입니다. -1이 지정된 경우, 선택 영역의 수가 반환됩니다.
 
-_pSelInfo_
+`pSelInfo`
 
 [SEL\_INFO](../../plugin/structure/sel_info) 구조에 대한 포인터입니다.
 
 ## 반환 값
 
-_iSel_ 이 -1인 경우, 반환 값은 선택 영역의 수 입니다.
+`iSel` 이 -1인 경우, 반환 값은 선택 영역의 수 입니다.
 그렇지 않으면, 지정된 선택 정보가 검색된 경우 TRUE를 반환합니다. 선택 영역이
 다중 선택 모드가 아니거나 기능에서 오류가 발생하는 경우, 반환 값은 FALSE입니다.

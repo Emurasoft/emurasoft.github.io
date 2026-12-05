@@ -8,11 +8,11 @@ Editor_Redraw( HWND hwnd, BOOL bRedraw );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_bRedraw_
+`bRedraw`
 
 FALSE を指定すると、それ以降、再び TRUE を指定して呼び出すまで、ウィンドウの再描画を行わなくなります。
 

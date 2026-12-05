@@ -8,15 +8,15 @@ Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nToolbarID_
+`nToolbarID`
 
 閉じるツール バーを指定します。EE\_TOOLBAR\_OPEN メッセージからの戻り値になります。
 
-_bVisible_
+`bVisible`
 
 TRUE を指定するとツール バーが表示され、FALSE を指定するとツール バーが非表示になります。
 

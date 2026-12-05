@@ -10,7 +10,7 @@ lParam = 0;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Specifies the pointer to the [UNPIVOT\_INFO](../structure/unpivot_info) structure.
 

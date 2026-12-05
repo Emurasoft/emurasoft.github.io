@@ -9,19 +9,19 @@ Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLe
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nStartLine_
+`nStartLine`
 
 다중 선의 첫번째 선을 지정합니다.
 
-_nCount_
+`nCount`
 
 다중 선의 번호를 지정합니다.
 
-_pLevelData_
+`pLevelData`
 
 개요 수준을 지정하는 BYTE의 배열을 지정합니다.
 

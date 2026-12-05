@@ -10,7 +10,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [CONVERT\_CSV\_INFO 構造体](../structure/convert_csv_info) へのポインターを指定します。
 

@@ -11,7 +11,7 @@ lParam = (LPARAM)0;
 
 ## 参数
 
-_bRedraw_
+`bRedraw`
 
 指定重绘状态。如果该参数是 TRUE，内容会在发生变更之后被重绘。如果该参数是 FALSE，内容将不能在发生变更之后被重绘。
 

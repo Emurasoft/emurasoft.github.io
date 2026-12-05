@@ -8,11 +8,11 @@ Editor_GetLines( HWND hwnd, int nLogical );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nLogical_
+`nLogical`
 
 次のうちのいずれかを指定します。
 

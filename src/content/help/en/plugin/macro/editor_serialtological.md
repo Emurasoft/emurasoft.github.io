@@ -12,15 +12,15 @@ Editor_SerialToLogical( HWND hwnd, UINT nSerial, POINT_PTR* pptLogical );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nSerial_
+`nSerial`
 
 Specifies a serial position to be converted.
 
-_pptLogical_
+`pptLogical`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive the converted logical
 coordinates.

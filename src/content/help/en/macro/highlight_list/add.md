@@ -16,38 +16,38 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 ## Parameters
 
-_sName_
+`sName`
 
 Specifies the name of the item to add.
 
-_nColor_
+`nColor`
 
 Specifies the color of the highlighted string.
 
-_bWord_
+`bWord`
 
 Corresponds to the **Whole**
 **Word Only** check box in the
 [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
-_bRightAll_
+`bRightAll`
 
 Corresponds to the **Highlight**
 **Right Side** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
-_bCase_
+`bCase`
 
 Corresponds to the **Match**
 **Case** check box in the
 [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
-_bInsideTag_
+`bInsideTag`
 
 Corresponds to the **Inside**
 **Tag Only** check box in the
 [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
-_bRegExp_
+`bRegExp`
 
 Corresponds to the **Regular**
 **Expression** check box in the

@@ -11,7 +11,7 @@ lParam = (LPARAM)(ATOM)atom;
 
 ## 参数
 
-_atom_
+`atom`
 
 指定一个指定插件文件名的 atom。
 

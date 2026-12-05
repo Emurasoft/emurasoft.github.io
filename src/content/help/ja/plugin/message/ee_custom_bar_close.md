@@ -10,7 +10,7 @@ lParam = 0;
 
 ## パラメーター
 
-_nCustomBarID_
+`nCustomBarID`
 
 カスタム バー ID を指定します。この値は、EE\_CUSTOM\_BAR\_OPEN メッセージを送ったときの戻り値です。
 

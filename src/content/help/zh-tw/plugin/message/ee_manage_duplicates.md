@@ -10,7 +10,7 @@ lParam = (LPARAM) (MANAGE_DUPLICATES_INFO*) pManageDuplicatesInfo;
 
 ## 參數
 
-_pManageDuplicatesInfo_
+`pManageDuplicatesInfo`
 
 指向 [MANAGE\_DUPLICATES\_INFO](../structure/manage_duplicates_info) 結構。
 

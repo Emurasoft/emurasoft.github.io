@@ -16,7 +16,7 @@ document.selection.InsertDate [ nFlags ]
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values:
 

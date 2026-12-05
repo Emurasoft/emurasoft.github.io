@@ -11,15 +11,15 @@ lParam = lParam;
 
 ## 参数
 
-_hwndView_
+`hwndView`
 
 EmEditor 视图的窗口句柄。
 
-_wParam_
+`wParam`
 
 第一个参数。该参数的含义取决于插件。
 
-_lParam_
+`lParam`
 
 第二个插件。该参数的含义取决于插件。
 

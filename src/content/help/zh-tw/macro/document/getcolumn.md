@@ -16,15 +16,15 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 
 ## 參數
 
-_iColumn_
+`iColumn`
 
 指定欄的索引。
 
-_strDelimiter_
+`strDelimiter`
 
 指定分隔符來分隔輸出的字串。 此參數不能為空。
 
-_flags_
+`flags`
 
 指定下列值之一。eeCellDontCheckDelimiter 可以與其他標志之一組合使用。
 
@@ -35,11 +35,11 @@ _flags_
 | eeCellIncludeQuotesAndDelimiter | 返回的文字可以包括加在文字上的雙引號以及分隔符。 |
 | eeCellDontCheckDelimiter | 設定如果每個儲存格包含這個分隔符，該方法會失敗。如果未指定，則該方法不會檢查每個儲存格是否包含分隔符。 |
 
-_yTop_
+`yTop`
 
 指定要設置的第一行的行號。如果省略，會預設為檔案的首行。
 
-_yLines_
+`yLines`
 
 指定要設置為限制的行數。 如果為零或省略，則不指定限制。
 

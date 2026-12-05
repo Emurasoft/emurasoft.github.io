@@ -8,11 +8,11 @@ Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColum
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nFlags_
+`nFlags`
 
 指定下列值的組合。
 
@@ -26,35 +26,35 @@ _nFlags_
 | MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 當存在垂直選擇或多重選擇時，僅檢查選取的字串。 |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | 僅檢查選取的部分。 |
 
-_nFound_
+`nFound`
 
 該函數設定刪除或標為書籤的行的總數 (包括已標為書籤的行)。
 
-_nNumOfColumns_
+`nNumOfColumns`
 
-指定在 _anColulmns_ 欄位中指定的欄數。如果值為 0，會檢查所有行。
+指定在 `anColulmns` 欄位中指定的欄數。如果值為 0，會檢查所有行。
 
-_anColumns_
+`anColumns`
 
-指定要檢查重複行的，從 0 開始索引的欄的陣列。 如果 _nNumOfColumns_ 參數為 0，則此欄位可以為NULL。
+指定要檢查重複行的，從 0 開始索引的欄的陣列。 如果 `nNumOfColumns` 參數為 0，則此欄位可以為NULL。
 
-_pnFound_
+`pnFound`
 
 該函數設定刪除或標為書籤的行的總數 (包括已標為書籤的行)。
 
-_nNumOfColumnsToCombine_
+`nNumOfColumnsToCombine`
 
-指定在 _anColumnsToCombine_ 欄位中指定的欄數。
+指定在 `anColumnsToCombine` 欄位中指定的欄數。
 
-_anColumnsToCombine_
+`anColumnsToCombine`
 
-指定要合併的，從 0 開始索引的欄的陣列。該欄位可以是 NULL如果 _nNumOfColumnsToCombine_ 欄位為 0。
+指定要合併的，從 0 開始索引的欄的陣列。該欄位可以是 NULL如果 `nNumOfColumnsToCombine` 欄位為 0。
 
-_pszInsert_
+`pszInsert`
 
 指定在合併 CSV 文檔中垂直相鄰的重複儲存格時要插入的字串。
 
-_nCombineFlags_
+`nCombineFlags`
 
 你可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他標志結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。
 
@@ -86,7 +86,7 @@ _nCombineFlags_
 | SORT\_TEXT | 對文字進行排序。 |
 | SORT\_WORDS | 按字數排序字串。 |
 
-_pszLocale_
+`pszLocale`
 
 指定排序的地區設定資訊。如果該值為空或被省略，將使用在自訂對話方塊中「排序」索引標籤上指定的地區設定資訊。
 

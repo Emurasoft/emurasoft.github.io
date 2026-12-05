@@ -8,11 +8,11 @@ Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pTipInfo_
+`pTipInfo`
 
 Pointer to the [TIP\_INFO](../structure/tip_info) structure.
 

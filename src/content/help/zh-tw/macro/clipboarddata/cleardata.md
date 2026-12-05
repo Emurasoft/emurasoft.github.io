@@ -16,7 +16,7 @@ clipboardData.clearData [ sDataFormat, [ iPos ] ]
 
 ## 參數
 
-_sDataFormat_
+`sDataFormat`
 
 可選項。指定一個或多個下列數據格式值的字符串。如果省略，所有可用的格式都會被刪除。
 
@@ -26,7 +26,7 @@ _sDataFormat_
 | LineText | 刪除行文本格式。 |
 | BoxText | 刪除框文本格式。 |
 
-_iPos_
+`iPos`
 
 可選項。在剪貼簿記錄中指定位置如果您想要刪除舊的剪貼簿記錄。如果這個參數是零或被省略，當前的數據會被刪除。
 

@@ -9,23 +9,23 @@ Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int*
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pszFilter_
+`pszFilter`
 
 指定一個緩衝區來檢索篩選字串。
 
-_cchFilter_
+`cchFilter`
 
 用字元數指定檢索篩選字串的緩衝區的大小。
 
-_piColumn_
+`piColumn`
 
 指定指針指向整數來檢索用篩選器過濾的文字的列索引。如果篩選文檔的所有列，即搜索「一整行」而非特定的列，那么這個索引值是 -1。
 
-_pnFlags_
+`pnFlags`
 
 指定指針指向 64-bit 的整數來檢索標志。檢索的標志會是下列值的組合。
 
@@ -38,11 +38,11 @@ _pnFlags_
 | FLAG\_FIND\_ONLY\_WORD | 整個單字需符合。 |
 | FLAG\_FIND\_REG\_EXP | 使用規則運算式。 |
 
-_pxBegin_
+`pxBegin`
 
-指定指針指向整數來檢索要搜索的文字的起始欄的索引（用邏輯字元數）；這個值可以是 -1，如果文字的最后一部分被作為 _xEnd_。
+指定指針指向整數來檢索要搜索的文字的起始欄的索引（用邏輯字元數）；這個值可以是 -1，如果文字的最后一部分被作為 `xEnd`。
 
-_pxEnd_
+`pxEnd`
 
 指定指針指向整數來檢索要搜索的文字的末尾欄的索引（用邏輯字元數）；這個值可以是 -1，如果要搜索剩余的文字。
 

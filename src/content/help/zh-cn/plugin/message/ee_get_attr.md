@@ -10,7 +10,7 @@ lParam = (LPARAM) (ATTR_INFO) pAI;
 
 ## 参数
 
-_pAI_
+`pAI`
 
 指针指向 [ATTR\_INFO](../structure/attr_info) 结构。
 

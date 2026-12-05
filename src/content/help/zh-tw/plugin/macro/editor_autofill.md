@@ -8,11 +8,11 @@ Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控點。
 
-_hInstance_
+`hInstance`
 
 指針指向 [AUTOFILL\_INFO](../structure/autofill_info) 結構。
 

@@ -18,11 +18,11 @@ typedef struct _FILTER_INFO_EX {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 この構造体のサイズ、sizeof( FILTER\_INFO\_EX ) を指定します。
 
-_flags_
+`flags`
 
 次の値を組み合わせて指定します。
 
@@ -38,7 +38,7 @@ _flags_
 | FLAG\_FIND\_KEEP\_PREVIOUS | この EE\_FILTER メッセージによって既存のフィルターをクリアしないことを示します。このフラグは複数レベルのフィルターを作成する時に使用します。 |
 | FLAG\_FIND\_LOGICAL\_OR | 複数レベルのフィルターの場合、以前のレベルに論理和 (論理 OR) でフィルターを実行します。 |
 | FLAG\_FIND\_LF\_ONLY | 改行コードが LF のみの行に一致します。このフラグは、FLAG\_FIND\_MATCH\_NL と一緒に指定する必要があります。 |
-| FLAG\_FIND\_LINK\_FILE | _pszFilter_ が改行で分割された複数の検索文字列を含むリンク ファイルへのファイルのパスであることを指定します。行にタブ文字が含まれている場合、検索文字列はタブを含まない最初の文字列になります。 _pszFilter_ は EmEditor インストール パスからの相対パスにすることができます。%USERPROFILE% などの環境変数を含むこともできます。 |
+| FLAG\_FIND\_LINK\_FILE | `pszFilter` が改行で分割された複数の検索文字列を含むリンク ファイルへのファイルのパスであることを指定します。行にタブ文字が含まれている場合、検索文字列はタブを含まない最初の文字列になります。 `pszFilter` は EmEditor インストール パスからの相対パスにすることができます。%USERPROFILE% などの環境変数を含むこともできます。 |
 | FLAG\_FIND\_MATCH\_NL | 指定する改行コードに一致します。このフラグは、FLAG\_FIND\_CR\_LF、FLAG\_FIND\_CR\_ONLY、FLAG\_FIND\_LF\_ONLY、または FLAG\_FIND\_NL\_OTHERS と一緒に指定します。 |
 | FLAG\_FIND\_NEGATIVE | フィルター ツール バーを表示して指定する文字列に一致する行を除外します。 |
 | FLAG\_FIND\_NL\_OTHERS | 改行コードが存在しない行に一致します。これらの行には、ファイルの最終行、および改行コードなしで次の行に続く非常に長い行が含まれます。このフラグは、FLAG\_FIND\_MATCH\_NL と一緒に指定する必要があります。 |
@@ -50,33 +50,33 @@ _flags_
 | FLAG\_FILTER\_BEGIN | 開始フィルターを指定します。このフラグは FLAG\_FILTER\_END と一緒に指定することはできません。 |
 | FLAG\_FILTER\_END | 終了フィルターを指定します。このフラグは FLAG\_FILTER\_BEGIN と一緒に指定することはできません。 |
 
-_iColumn_
+`iColumn`
 
 検索したい列のインデックスを指定します。-1 を指定すると行全体から検索します。-2 を指定すると xBegin と xEnd
 フィールドによってテキストの開始位置と終了位置を指定します。
 
-_pszFilter_
+`pszFilter`
 
 検索する文字列を指定します。
 
-_xBegin_
+`xBegin`
 
 検索したいテキストの開始位置のインデックスを論理文字単位で指定します。テキストの最後から数えて xEnd で指定する場合には -1
 を指定します。このフィールドを有効にするには iColumn フィールドに -2 を指定する必要があります。
 
-_xEnd_
+`xEnd`
 
 検索したいテキストの終了位置のインデックスを論理文字単位で指定します。最後まで全部を検索する場合には -1
 を指定します。このフィールドを有効にするには iColumn フィールドに -2 を指定する必要があります。
 
-_cchFilter_
+`cchFilter`
 
 取得する文字列を格納するバッファーのサイズを文字単位で指定します。
 
-_nVisibleLinesAbove_
+`nVisibleLinesAbove`
 
 一致した行の上に表示する追加の行数を指定します。-1 を指定すると以前に使用されていた値を使用します。
 
-_nVisibleLinesBelow_
+`nVisibleLinesBelow`
 
 一致した行の下に表示する追加の行数を指定します。-1 を指定すると以前に使用されていた値を使用します。

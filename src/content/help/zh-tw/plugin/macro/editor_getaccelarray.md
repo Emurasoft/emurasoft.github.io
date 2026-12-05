@@ -8,15 +8,15 @@ Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nBufSize_
+`nBufSize`
 
 在會檢索快速鍵數列的 ACCEL 中，指定緩沖區的大小。
 
-_pAccel_
+`pAccel`
 
 指定指標至檢索 ACCEL 結構數列的緩沖區。
 

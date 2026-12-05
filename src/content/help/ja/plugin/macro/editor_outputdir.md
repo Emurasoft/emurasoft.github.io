@@ -9,11 +9,11 @@ Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_szCurrDir_
+`szCurrDir`
 
 カレント ディレクトリを指定します。この情報は、テキストがカレント ディレクトリからしかジャンプできない相対パスを含む場合に必要です。
 

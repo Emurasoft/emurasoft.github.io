@@ -8,23 +8,23 @@ HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCW
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pszSelect_
+`pszSelect`
 
 Specifies the string to select which columns to be unpivot. Examples are "2-5", "3-", "1,3,5". This field cannot be empty.
 
-_pszAttrLabel_
+`pszAttrLabel`
 
 Specifies the heading label for the attribute column to be created.
 
-_pszValueLabel_
+`pszValueLabel`
 
 Specifies the heading label for the value column to be created.
 
-_nFooter_
+`nFooter`
 
 Specifies the number of rows in the footer. The footer rows are not converted.
 

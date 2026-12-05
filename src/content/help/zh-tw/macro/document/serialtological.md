@@ -16,7 +16,7 @@ point = document.SerialToLogical( nSerialPos )
 
 ## 參數
 
-_nSerialPos_
+`nSerialPos`
 
 指定串行位置，它是從整個文字開頭的字元的基于一個索引。
 

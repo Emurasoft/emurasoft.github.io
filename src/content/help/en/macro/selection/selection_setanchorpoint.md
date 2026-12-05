@@ -17,7 +17,7 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values:
 
@@ -29,11 +29,11 @@ Specifies a combination of the following values:
 | eePosCellLogical | CSV cell unit in logical coordinates. |
 | eePosCellView | CSV cell unit in view coordinates. |
 
-_xPos_
+`xPos`
 
 Specifies the column number of the origin point of the selection.
 
-_yPos_
+`yPos`
 
 Specifies the line number of the origin point of the selection.
 

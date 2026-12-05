@@ -16,19 +16,19 @@ typedef struct _OUTLINE_ARRAY_INFO {
 
 ## Fields
 
-_nVersion_
+`nVersion`
 
 Reserved. Must be 1.
 
-_nFlags_
+`nFlags`
 
 Reserved. Must be 0.
 
-_nCount_
+`nCount`
 
 Specifies the number of multiple lines.
 
-_pLevelData_
+`pLevelData`
 
 Specifies an array of BYTE that specifies the outline levels.
 

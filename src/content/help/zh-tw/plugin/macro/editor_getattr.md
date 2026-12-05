@@ -9,7 +9,7 @@ Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
 
 ## 參數
 
-_pAI_
+`pAI`
 
 指標至 [ATTR\_INFO](../structure/attr_info) 結構。
 

@@ -13,20 +13,20 @@ typedef struct _INFO_EX_DATA {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Must be sizeof(INFO\_EX\_DATA).
 
-_nCmd_
+`nCmd`
 
 Specifies a parameter to retrieve or set. Please see the
 [`EE_INFO` message](../message/ee_info) for the list of commands.
 
-_hDoc_
+`hDoc`
 
-Specifies the handle to the target document. If NULL is specified, the currently active document will be targeted. This field may not be used depending on _nCmd_.
+Specifies the handle to the target document. If NULL is specified, the currently active document will be targeted. This field may not be used depending on `nCmd`.
 
-_lParam_
+`lParam`
 
 Depends on the parameter specified.
 

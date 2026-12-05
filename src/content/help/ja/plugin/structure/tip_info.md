@@ -14,23 +14,23 @@ typedef struct _TIP_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のサイズ、sizeof( TIP\_INFO )を指定します。
 
-_pszTip_
+`pszTip`
 
 ツール チップに表示するテキストを指定します。テキストの長さは 3,999 文字を超えることができません。文字列には、次の形式を使用して、クリック可能なテキストを含めることができます: "\<a href="url"\>clickable text\</a\>"
 
-_ptCaret_
+`ptCaret`
 
 現在、使用されていません。
 
-_ptDev_
+`ptDev`
 
 現在、使用されていません。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 

@@ -10,11 +10,11 @@ Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pptPos_
+`pptPos`
 
 指针指向一个会接收滚动条位置的 [POINT\_PTR 结构](../structure/point_ptr)。
 

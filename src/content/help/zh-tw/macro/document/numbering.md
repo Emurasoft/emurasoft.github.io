@@ -16,19 +16,19 @@ editor.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 
 ## 參數
 
-_strFirst_
+`strFirst`
 
-指定要在第一行插入的初始值或字元。除非為 _nFlags_ 參數指定了 `eeNumOther`，否則此文字可包含非數字首碼和/或尾碼。
+指定要在第一行插入的初始值或字元。除非為 `nFlags` 參數指定了 `eeNumOther`，否則此文字可包含非數字首碼和/或尾碼。
 
-_strInc_
+`strInc`
 
 指定十進位形式的增量。這是第一行和第二行之間的值的變化。
 
-_nMaxLines_
+`nMaxLines`
 
 指定十進位形式的行數。
 
-_nFlags_
+`nFlags`
 
 你可以指定以下值的組合。如果指定或省略0，則此方法會以十進位形式插入數字。
 
@@ -41,7 +41,7 @@ _nFlags_
 | eeNumHexadecimal | 以十六進位形式插入數字。 |
 | eeNumOctal | 以八進位形式插入數字。 |
 | eeNumBinary | 以二進位形式插入數字。 |
-| eeNumOther | 插入字元而不是數字。從 _pszFirst_ 參數中指定的數字開始，此選項插入用在 _pszInc_ 參數中指定的 Unicode 值的增量的連續字元。每行只能插入一個字元。 |
+| eeNumOther | 插入字元而不是數字。從 `pszFirst` 參數中指定的數字開始，此選項插入用在 `pszInc` 參數中指定的 Unicode 值的增量的連續字元。每行只能插入一個字元。 |
 
 ## 版本
 

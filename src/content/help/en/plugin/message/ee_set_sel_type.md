@@ -11,11 +11,11 @@ lParam = (LPARAM) nSelType;
 
 ## Parameters
 
-_bNeedAlways_
+`bNeedAlways`
 
 If this parameter is TRUE, the type of selection status can be set even if none is selected. If this parameter is FALSE, SEL\_TYPE\_NONE will cancel the selection.
 
-_nSelType_
+`nSelType`
 
 You can specify a combination of the following values. However, SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX cannot be
 combined. Only SEL\_TYPE\_KEYBOARD can be combined with SEL\_TYPE\_NONE,

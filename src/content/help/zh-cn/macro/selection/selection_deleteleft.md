@@ -16,7 +16,7 @@ document.selection.DeleteLeft [ nCount ]
 
 ## 参数
 
-_nCount_
+`nCount`
 
 可选项。指定光标左边要删除的字符数。默认值为 1。如果指定的是负数，那这个方法与 [**Delete** 方法](selection_delete) 的行为相同。如果指定的是 0，会删除光标往左的 1 个字符数。
 

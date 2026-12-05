@@ -16,7 +16,7 @@ strName = editor.GetUnicodeName( strChar )
 
 ## 參數
 
-_strChar_
+`strChar`
 
 指定源字元或字串。
 

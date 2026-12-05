@@ -8,29 +8,29 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pBuf_
+`pBuf`
 
 指定指针指向的能检索 Unicode 名的缓冲区。
 
-_cchBuf_
+`cchBuf`
 
 以字节为单位指定缓冲区大小，包括终止空字符。
 
-_pstrSrc_
+`pstrSrc`
 
 指定源字符或字符串。
 
-_cchSrc_
+`cchSrc`
 
-指定在 _pstrSrc_ 中指定的字符数。
+指定在 `pstrSrc` 中指定的字符数。
 
 ## 返回值
 
-如果 UNICODE\_NAME\_INFO 结构的 _cchBuf_ 字段是零，那返回值则是用字符数表示的一个会接收文本的缓冲区的必需大小。
+如果 UNICODE\_NAME\_INFO 结构的 `cchBuf` 字段是零，那返回值则是用字符数表示的一个会接收文本的缓冲区的必需大小。
 
 ## 版本
 

@@ -16,15 +16,15 @@ nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFi
 
 ## 參數
 
-_filters_
+`filters`
 
 指定包含搜索字串和標志的 [`Filters` 集合](../filters/index)。
 
-_strPath_
+`strPath`
 
 指定要搜索的路徑。它可以包括通配符，例如\\* 以及 ?。
 
-_nFlags_
+`nFlags`
 
 指定一個以下值的組合。
 
@@ -34,7 +34,7 @@ _nFlags_
 | eeFindOpenFilter | 直接打開包含指定字串的文檔，並將指定字串設為篩選。不能與 eeFindOpenDirect 或 eeFindOutput 合用。 |
 | eeFindOutput | 在匯出欄中以清單形式顯示「多檔尋找」結果。不能與 eeFindOpenDirect 或 eeFindOpenFilter 合用。 |
 | eeFindRecursive | 在指定路徑的子資料夾中搜索。 |
-| eeFindReplaceIgnoreFiles | 忽略由 _strFilesToIgnore_ 指定的檔案或資料夾。 |
+| eeFindReplaceIgnoreFiles | 忽略由 `strFilesToIgnore` 指定的檔案或資料夾。 |
 | eeOpenDetectAll | 檢測所有編碼。 |
 | eeOpenDetectCharset | 檢測 HTML/XML 字元集。 |
 | eeOpenDetectUnicode | 檢測 Unicode 簽名 (BOM)。 |
@@ -50,15 +50,15 @@ _nFlags_
 | eeFindLineOnly | 搜索結果僅顯示包含搜索字串的整行。 |
 | eeFindMatchedOnly | 搜索結果僅顯示符合的字串。 |
 
-_nEncoding_
+`nEncoding`
 
 從 **[編碼常數](../const/const_encoding)** 中選擇或指定任何用於 Windows 操作系統的程式碼頁。如果指定 0 或省略，將使用與搜索的檔案名關聯的組態屬性中指定的編碼。
 
-_strFilesToIgnore_
+`strFilesToIgnore`
 
-如果 _nFlags_ 包括 eeFindReplaceIgnoreFiles，指定要忽略的檔案或資料夾名稱。它可以包括通配符，例如 \* 和 ?。要指定多個檔案，用分號 (;) 來隔開檔案。
+如果 `nFlags` 包括 eeFindReplaceIgnoreFiles，指定要忽略的檔案或資料夾名稱。它可以包括通配符，例如 \* 和 ?。要指定多個檔案，用分號 (;) 來隔開檔案。
 
-_nExFlags_
+`nExFlags`
 
 指定以下值的組合。但是，只能指定 eeExFindRegexBoost，eeExFindRegexOnigmo 和 eeExFindRegexOnigmoPerl 中的一個。如果不指定，則使用預設的規則運算式引擎。
 
@@ -71,7 +71,7 @@ _nExFlags_
 | eeExFindRegexOnigmo | 使用 Onigmo 作為規則運算式引擎，Ruby 語法。 |
 | eeExFindRegexOnigmoPerl | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |
 
-_nLimit_
+`nLimit`
 
 當符合數達到此數字時，EmEditor 將停止搜索檔案。 如果指定 0，則 EmEditor 不會停止搜索檔案。
 

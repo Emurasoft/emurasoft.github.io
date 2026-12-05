@@ -16,11 +16,11 @@ strResult = reg.Replace( strText, strReplace )
 
 ## 参数
 
-_strText_
+`strText`
 
 指定要用正则表达式搜索的字符串。
 
-_strReplace_
+`strReplace`
 
 指定要替换为的字符串。
 

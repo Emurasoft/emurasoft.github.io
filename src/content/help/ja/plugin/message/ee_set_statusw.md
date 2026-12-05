@@ -10,11 +10,11 @@ lParam = (LPARAM) (LPCWSTR) szStatus;
 
 ## パラメーター
 
-_szStatus_
+`szStatus`
 
 ステータスバーに表示するメッセージ文字列を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 

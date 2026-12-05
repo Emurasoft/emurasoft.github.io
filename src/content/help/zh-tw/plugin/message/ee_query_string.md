@@ -10,7 +10,7 @@ lParam = (LPARAM) (LPWSTR) psz;
 
 ## 參數
 
-_nCmdID_
+`nCmdID`
 
 指定一個表示要執行的命令 ID 的整數。只能使用下列命令。詳細信息請訪問 **[命令參考](../../cmd/index)**。
 
@@ -26,11 +26,11 @@ _nCmdID_
 | 7680 到 7680 + 255 | [**要儲存的編碼清單**](../../cmd/file/file_save_defined) | 編碼名稱 |
 | 9216 到 9216 + 1023 | **[巨集清單命令](../../cmd/macros/macro1)** | 巨集路徑和名稱 |
 
-_bShortTitle_
+`bShortTitle`
 
 指定是否在特定命令中需要字串的簡短版本。
 
-_psz_
+`psz`
 
 指定要檢索字串的緩沖區。
 

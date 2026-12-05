@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 参数
 
-_hwndParent_
+`hwndParent`
 
 EmEditor 框架窗口的窗口句柄。
 

@@ -11,7 +11,7 @@ typedef struct tagSIZE_PTR {
 
 ## 欄位
 
-_x_
+`x`
 
 指定一個 x 軸值。
 

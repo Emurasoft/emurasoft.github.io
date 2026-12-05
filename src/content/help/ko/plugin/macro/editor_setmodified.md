@@ -8,11 +8,11 @@ Editor_SetModified( HWND hwnd, BOOL bModified );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_bModified_
+`bModified`
 
 수정됨으로 상태를 변경하려면 TRUE를, 수정되지 않음으로 상태를 변경하려면 FALSE입니다.
 

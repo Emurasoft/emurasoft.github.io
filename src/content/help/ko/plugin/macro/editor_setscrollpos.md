@@ -8,11 +8,11 @@ Editor_SetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_pptPos_
+`pptPos`
 
 스크롤 바 위치를 지정하는 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터입니다.
 커서 위치는 변경되지 않습니다.

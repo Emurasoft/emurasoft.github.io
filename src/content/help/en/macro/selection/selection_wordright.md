@@ -16,12 +16,12 @@ document.selection.WordRight [ bExtend [, nCount ] ]
 
 ## Parameters
 
-_bExtend_
+`bExtend`
 
 Optional. Specifies whether the moved text is collapsed or not. The default
 is false and the moved text is collapsed.
 
-_nCount_
+`nCount`
 
 Optional. Specifies the number of characters to move to the right. The
 default is 1. If negative, the method acts like the

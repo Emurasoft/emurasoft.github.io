@@ -8,7 +8,7 @@ Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
 
 ## パラメーター
 
-_pAI_
+`pAI`
 
 [ATTR\_INFO](../structure/attr_info) 構造体へポインターします。
 

@@ -8,11 +8,11 @@ Editor_ExecCommand( HWND hwnd, UINT nCmdID );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nCmdID_
+`nCmdID`
 
 実行するIDの [コマンドID](../cmdid/index) を指定します。
 

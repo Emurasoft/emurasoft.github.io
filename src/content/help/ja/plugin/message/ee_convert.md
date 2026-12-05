@@ -10,7 +10,7 @@ lParam = (LPARAM) (LPCWSTR) szChars;
 
 ## パラメーター
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせになります。
 
@@ -36,7 +36,7 @@ _nFlags_
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | U+0027 (APOSTROPHE) を U+2019 (RIGHT SINGLE QUOTATION MARK) に変換します。逆も同じです。 |
 | FLAG\_RIGHT\_DOUBLE\_QUOTATION | U+0022 (QUOTATION MARK) を U+201D (RIGHT DOUBLE QUOTATION MARK) に変換します。逆も同じです。 |
 
-_szChars_
+`szChars`
 
 FLAG\_CONVERT\_CUSTOM が指定されている場合、変換する個々の全角文字の組み合わせを設定できます。使用しない場合は、このパラメーターを NULL に設定します。
 

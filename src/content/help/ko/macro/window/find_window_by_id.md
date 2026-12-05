@@ -16,7 +16,7 @@ wndChild = wnd.FindWindowByID( id )
 
 ## 매개 변수
 
-_id_
+`id`
 
 창 식별자를 지정합니다.
 

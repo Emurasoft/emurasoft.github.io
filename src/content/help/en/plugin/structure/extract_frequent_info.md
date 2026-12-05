@@ -16,11 +16,11 @@ typedef struct _EXTRACT_FREQUENT_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies sizeof( EXTRACT\_FREQUENT\_INFO ).
 
-_nType_
+`nType`
 
 Specifies one of the following values.
 
@@ -34,15 +34,15 @@ Specifies one of the following values.
 | FREQ\_TYPE\_URI | Creates a list of frequent URIs. |
 | FREQ\_TYPE\_EMAIL | Creates a list of frequent email addresses. |
 
-_nNumOfLines_
+`nNumOfLines`
 
 Specifies the maximum number of strings to be extracted. The actual output may exceed this number in order to include all multiple strings detected for the same frequency.
 
-_iCsvFormat_
+`iCsvFormat`
 
 Specifies the CSV format to display as.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 
@@ -52,7 +52,7 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_OPEN\_DOC | Searches all open documents in the same frame window. |
 | FLAG\_FIND\_SEL\_ONLY | Searches only in the selection. |
 
-_pszIgnore_
+`pszIgnore`
 
 Specifies strings to be ignored while counting frequent strings. Multiple strings must be separated by a line-feed (\\n).
 

@@ -15,15 +15,15 @@ lParam = (LPARAM) (LPSTR) szFileName;
 
 ## パラメーター
 
-_bReplace_
+`bReplace`
 
 名前をつけて保存する場合は TRUE を、コピーを保存する場合は FALSE を指定します。
 
-_iDoc_
+`iDoc`
 
 対象となる文書のインデックスを指定します。wParam の上位ワードには 1 を基底とするインデックスを指定します。wParam の上位ワードが 0 の場合、現在アクティブな文書を対象とします。
 
-_szFileName_
+`szFileName`
 
 保存するファイル名をフルパスで指定します。
 

@@ -16,7 +16,7 @@ document.writeln str
 
 ## 参数
 
-_str_
+`str`
 
 指定要插入或改写为的字符串。
 

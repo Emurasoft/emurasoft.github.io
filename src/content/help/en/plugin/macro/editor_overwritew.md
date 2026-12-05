@@ -11,15 +11,15 @@ Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_szString_
+`szString`
 
 Specifies the string to be inserted.
 
-_bKeepDestReturnType_
+`bKeepDestReturnType`
 
 Specifies that the destination return type (CR only, LF only or both CR and LF) should be kept. When this parameter is omitted, EmEditor keeps the return type specified in the szString parameter.
 

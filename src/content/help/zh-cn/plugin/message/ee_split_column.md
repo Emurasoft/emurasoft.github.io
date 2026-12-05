@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 参数
 
-_pInfo_
+`pInfo`
 
 指定指针指向 [SPLIT\_COLUMN\_INFO](../structure/split_column_info) 结构。
 

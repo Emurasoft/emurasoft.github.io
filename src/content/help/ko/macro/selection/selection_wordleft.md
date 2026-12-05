@@ -16,11 +16,11 @@ document.selection.WordLeft [ bExtend [, nCount ] ]
 
 ## 매개 변수
 
-_bExtend_
+`bExtend`
 
 선택 사항입니다. 이동한 텍스트가 축소하였는지 아닌지의 여부를 지정합니다. 기본값은 false이고 이동한 텍스트는 축소됩니다.
 
-_nCount_
+`nCount`
 
 선택 사항입니다.
 왼쪽으로 이동할 단어의 수를 지정합니다. 기본값은 1입니다.

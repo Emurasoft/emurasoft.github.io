@@ -8,11 +8,11 @@ Editor_SetModified( HWND hwnd, BOOL bModified );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_bModified_
+`bModified`
 
 TRUE，把狀態變更為修改過，或 FALSE，把狀態變更為未經修改。
 

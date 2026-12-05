@@ -14,23 +14,23 @@ typedef struct _TIP_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 Size of this data structure, in bytes. Set this member to sizeof( TIP\_INFO ) before sending the [EE\_SHOW\_TIP](../message/ee_show_tip) message.
 
-_pszTip_
+`pszTip`
 
 Specifies the text to display in the tooltip. The length of the text must be no more than 3,999 characters long. The string may include clickable text specified in this form: "\<a href="url"\>clickable text\</a\>".
 
-_ptCaret_
+`ptCaret`
 
 Currently not used.
 
-_ptDev_
+`ptDev`
 
 Currently not used.
 
-_nFlags_
+`nFlags`
 
 Specifies one of the following values.
 

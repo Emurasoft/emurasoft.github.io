@@ -16,15 +16,15 @@ nCount = document.DeleteDuplicates( [ strColumns, [ flags ] ] )
 
 ## 參數
 
-_strColumns_
+`strColumns`
 
 指定一個字串，如果 CSV 文檔處于活動狀態，則包含以逗號分隔的、基于 1 的列的索引。例如，"1,3,5" 表示第 1 列，第 3 列和第 5 列。刪除或設重複行為書籤時，將檢查指定的列。 如果字串為空，則檢查整個行。如果非 CSV 文檔處于活動狀態，則此值必須為空。 如果省略，則檢查整行。
 
-_flags_
+`flags`
 
 指定一個要搜索的字串。
 
-_iColumn_
+`iColumn`
 
 指定下列值的組合。如果省略，則不指定標志。
 

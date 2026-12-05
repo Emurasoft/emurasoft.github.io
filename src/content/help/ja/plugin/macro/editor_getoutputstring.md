@@ -8,11 +8,11 @@ Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
 
 ## パラメーター
 
-_cchBuf_
+`cchBuf`
 
 終端 NULL 文字を含めた文字のバッファーのサイズを指定します。
 
-_pBuf_
+`pBuf`
 
 テキストを格納するバッファーへのポインターを指定します。
 

@@ -8,11 +8,11 @@ Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo);
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nCmdID_
+`nCmdID`
 
 [TOOLBAR\_INFO 構造体](../structure/toolbar_info) へのポインターを指定します。
 

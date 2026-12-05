@@ -16,13 +16,13 @@ document.DeleteColumn iColumn, [ iColumn2 ]
 
 ## 参数
 
-_iColumn1_
+`iColumn1`
 
 指定要删除的第一列。
 
-_iColumn2_
+`iColumn2`
 
-指定要删除的最后一列。如果省略，只有 _iColumn1_ 指定的列会被删除。
+指定要删除的最后一列。如果省略，只有 `iColumn1` 指定的列会被删除。
 
 ## 示例
 

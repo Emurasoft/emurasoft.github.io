@@ -11,7 +11,7 @@ lParam = (LPARAM) (TOOLBAR_INFO*) pToolbarInfo;
 
 ## Parameters
 
-_pToolbarInfo_
+`pToolbarInfo`
 
 Pointer to the [TOOLBAR\_INFO structure](../structure/toolbar_info).
 

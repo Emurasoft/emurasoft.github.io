@@ -11,11 +11,11 @@ lParam = (LPARAM) (POINT_PTR*) pptDev;
 
 ## 參數
 
-_pptView_
+`pptView`
 
 指針指向一個指定要被轉換的顯示坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
-_pptDev_
+`pptDev`
 
 指針指向一個要接收轉換后的設備坐標的 [POINT\_PTR 結構](../structure/point_ptr)。這個結構的 x 或 y 值可能會變為 LONG\_PTR\_MIN 或 LONG\_PTR\_MAX，當指定位置無效或指定位置離屏幕矩形太遠。
 

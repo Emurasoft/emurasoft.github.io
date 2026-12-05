@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 
@@ -22,7 +22,7 @@ Specifies a combination of the following values.
 | FLAG\_FOCUS\_OUTPUT | Sets the keyboard focus to the Output Bar. |
 | FLAG\_CLEAR\_OUTPUT | Clears the contents of the Output Bar. |
 
-_szString_
+`szString`
 
 Specifies the string to be appended.
 

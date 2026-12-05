@@ -9,11 +9,11 @@ Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind )
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nFlags_
+`nFlags`
 
 你能指定一个下列值的组合。
 
@@ -33,7 +33,7 @@ _nFlags_
 | FLAG\_FIND\_SAVE\_HISTORY | 为重复搜索保存搜索过的字符串。 |
 | FLAG\_FIND\_SELECT\_ALL | 选择所有匹配的字符串。 |
 
-_szFind_
+`szFind`
 
 指定一个要搜索的字符串。
 

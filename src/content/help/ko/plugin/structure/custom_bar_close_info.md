@@ -12,11 +12,11 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 ## 멤버
 
-_nID_
+`nID`
 
 \[입력\] custom bar ID (사용자 지정 모음 ID).
 
-_iPos_
+`iPos`
 
 \[입력\] 닫히기 바로 직전 사용자 지정 모음의 위치
 
@@ -27,7 +27,7 @@ _iPos_
 | 2 | 창의 오른쪽 |
 | 3 | 창의 하단 |
 
-_dwFlags_
+`dwFlags`
 
 \[출력\] 사용자 지정 모음이 닫히게 된 원인.
 

@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCSTR) szStatus;
 
 ## パラメーター
 
-_szStatus_
+`szStatus`
 
 ステータスバーに表示するメッセージ文字列を指定します。
 

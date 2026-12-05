@@ -10,7 +10,7 @@ lParam = (LPARAM) (FIND_REGEX_INFO_EX*) pFindRegexInfo;
 
 ## パラメーター
 
-_pFindRegexInfo_
+`pFindRegexInfo`
 
 [FIND\_REGEX\_INFO\_EX 構造体](../structure/find_regex_info_ex)、または [FIND\_REGEX\_INFO 構造体](../structure/find_regex_info) へのポインターを指定します。
 

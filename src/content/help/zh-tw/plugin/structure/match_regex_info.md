@@ -13,11 +13,11 @@ typedef struct _MATCH_REGEX_INFO {
 
 ## 構成
 
-_cbSize_
+`cbSize`
 
 \[in\] 以位元為單位的數據結構大小。在發送 EE\_FIND\_REGEX 消息之前，把該成員設為sizeof( FIND\_REGEX\_INFO )。
 
-_nFlags_
+`nFlags`
 
 \[in\] 指定一個下列值得組合。
 
@@ -25,11 +25,11 @@ _nFlags_
 | --- | --- |
 | FLAG\_FIND\_CASE | 區分大小寫。 |
 
-_pszRegex_
+`pszRegex`
 
 \[in\] 指定一個要搜尋的規則運算式。
 
-_pszText_
+`pszText`
 
 \[in\] 指定一個要搜尋的字符串。
 

@@ -8,11 +8,11 @@ Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nLogical_
+`nLogical`
 
 Specifies one of the following values.
 
@@ -26,7 +26,7 @@ Specifies one of the following values.
 | POS\_SCROLL\_DONT\_CARE | The cursor position becomes where the scrolling becomes minimum. |
 | POS\_SCROLL\_TOP | The cursor position becomes the top of the window. |
 
-_pptPos_
+`pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specified the cursor position.
 

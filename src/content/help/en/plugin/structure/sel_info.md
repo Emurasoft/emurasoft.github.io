@@ -15,19 +15,19 @@ typedef struct _SEL_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Must specify sizeof( SEL\_INFO ).
 
-_ptStart_
+`ptStart`
 
 Specifies the starting position of the selection.
 
-_ptEnd_
+`ptEnd`
 
 Specifies the ending position of the selection.
 
-_ptCaret_
+`ptCaret`
 
 Specifies the cursor position of the selection.
 

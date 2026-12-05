@@ -8,11 +8,11 @@ Editor_Free( HWND hwnd, ATOM atom );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 通过被查询的 Unicode 指定字符代码。S
 
-_atom_
+`atom`
 
 指定一个指定插件文件名的 atom。
 

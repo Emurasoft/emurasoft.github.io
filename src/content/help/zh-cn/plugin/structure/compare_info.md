@@ -14,11 +14,11 @@ typedef struct _COMPARE_INFO {
 
 ## 字段
 
-_cbSize_
+`cbSize`
 
 指定结构的大小，sizeof( COMPARE\_INFO )。
 
-_flags_
+`flags`
 
 指定以下值的组合。
 
@@ -54,15 +54,15 @@ _flags_
 | COMPARE\_TILE\_HORZ | 水平平铺文件。 |
 | COMPARE\_TILE\_VERT | 垂直平铺文件。 |
 
-_pszDocument1_
+`pszDocument1`
 
 指定用于标识第一个文档的字符串。该值可以是文件名，带完整路径的文件名或一个冒号 (:) 后跟当前组中的文档索引。例如，"filename.csv"，"C:\\data\\filename.csv"，或 ":2"。
 
-_pszDocument2_
+`pszDocument2`
 
 指定用于标识第二个文档的字符串。该值的格式与 strDocument1 相同。
 
-_pszResultFileName_
+`pszResultFileName`
 
 如果在 flags 字段指定了 COMPARE\_GENERATE\_REPORT，EmEditor 会用指定的文件名保存比较报告。
 

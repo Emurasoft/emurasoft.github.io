@@ -16,11 +16,11 @@ bAnswer = confirm( strQuestion, strMessage2 )
 
 ## パラメーター
 
-_strQuestion_
+`strQuestion`
 
 表示する文字列を指定します。
 
-_strMessage2_
+`strMessage2`
 
 省略可能。最初のメッセージの下に表示する追加の文字列を指定します。
 

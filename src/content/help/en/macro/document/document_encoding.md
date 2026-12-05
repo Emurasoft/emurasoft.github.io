@@ -18,7 +18,7 @@ document.Encoding = nEncoding
 
 ## Parameters
 
-_nEncoding_
+`nEncoding`
 
 Select from the **[Encoding Constants](../const/const_encoding)**,
 or specify any code page used in the Windows Operating System.

@@ -16,7 +16,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 
 ## 参数
 
-_nFlags_
+`nFlags`
 
 你可以指定以下值的组合。
 
@@ -52,15 +52,15 @@ _nFlags_
 | eeIgnoreNewlines | 忽略换行符的差异。 |
 | eeIgnoreTrailingSpaces | 忽略一行中最后一个非空格字符后的空格。 |
 
-_strDocument1_
+`strDocument1`
 
 指定用于标识第一个文档的字符串。该值可以是文件名，带完整路径的文件名或一个冒号 (:) 后跟当前组中的文档索引。 例如，"filename.csv"，"C:\\data\\filename.csv" (在 JavaScript 中是"C:\\\\data\\\\filename.csv")，或 ":2"。
 
-_strDocument2_
+`strDocument2`
 
 指定用于标识第二个文档的字符串。该值的格式与 strDocument1 相同。
 
-_strResultFileName_
+`strResultFileName`
 
 如果指定了此参数和 eeCompareGenerateReport，EmEditor 会保存比较报告到此路径，包括名称。
 

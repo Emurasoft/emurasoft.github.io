@@ -9,11 +9,11 @@ Editor_RotateClip( HWND hwnd, int iDirection );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_iDirection_
+`iDirection`
 
 Specifies the direction you want to rotate the current position in the Clipboard history.
 

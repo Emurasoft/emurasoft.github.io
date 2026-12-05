@@ -16,11 +16,11 @@ list.Insert Index, obj
 
 ## パラメーター
 
-_Index_
+`Index`
 
 アイテムのインデックスを 1 から始まる整数として指定します。
 
-_obj_
+`obj`
 
 アイテムを指定します。
 

@@ -18,11 +18,11 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 ## 欄位
 
-_cbSize_
+`cbSize`
 
 指定 sizeof( SPLIT\_COLUMN\_INFO )。
 
-_nType_
+`nType`
 
 你可以指定以下值之一。
 
@@ -32,7 +32,7 @@ _nType_
 | COLUMN\_SPLIT\_TO\_LINES | 按分隔符號分割指定的欄並將其放到下方的行中。 |
 | COLUMN\_SPLIT\_TO\_NONE | 不分割但按分隔符號在指定欄中排序或刪除重複字串。 |
 
-_nFlags_
+`nFlags`
 
 你可以指定以下值的組合。必須指定 SORT\_ENABLED 來對拆分字串進行排序，並與其他標志結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的拆分字串。
 
@@ -62,25 +62,25 @@ _nFlags_
 | SORT\_STRINGSORT | 標點符號被視為與符號相同。 |
 | SORT\_TEXT | 對文字進行排序。 |
 | SORT\_WORDS | 按字數對字串進行排序。 |
-| SPLIT\_DONT\_DISCARD\_EXTRA | 當 _nLimit_ 不為 0 時，不丟棄多余的分割字串。 |
+| SPLIT\_DONT\_DISCARD\_EXTRA | 當 `nLimit` 不為 0 時，不丟棄多余的分割字串。 |
 
-_anColumns_
+`anColumns`
 
 指定包含從 0 開始的欄的索引的整數陣列。
 
-_nNumOfColumns_
+`nNumOfColumns`
 
-指定在 _anColulmns_ 中指定的欄數。
+指定在 `anColulmns` 中指定的欄數。
 
-_nLimit_
+`nLimit`
 
 指定每個儲存格的最大分割數。
 
-_pszSeparator_
+`pszSeparator`
 
 當分割欄時，指定一個字串為分隔符號。
 
-_pszLocale_
+`pszLocale`
 
 指定用於排序的區域設定信息。 如果為空，則使用「自訂」對話方塊中指定的區域設定。
 

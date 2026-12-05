@@ -10,7 +10,7 @@ lParam = (LPARAM)(ATOM)atom;
 
 ## パラメーター
 
-_atom_
+`atom`
 
 プラグインのファイル名のアトムを指定します。
 

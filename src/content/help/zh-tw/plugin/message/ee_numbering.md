@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 參數
 
-_pUNI_
+`pUNI`
 
 指定指針指向 [NUMBERING\_INFO 結構](../structure/numbering_info)。
 

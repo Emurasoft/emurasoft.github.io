@@ -18,39 +18,39 @@ typedef struct _TEMP_INFO {
 
 ## 成员
 
-_cbSize_
+`cbSize`
 
 用字节数表示该数据结构的大小。把这个构成部分设为 sizeof( TEMP\_INFO ) 在发送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息前。
 
-_pszTempText_
+`pszTempText`
 
 指定要打开一个新文档的内存中的临时文本。
 
-_pszTitle_
+`pszTitle`
 
 指定新文档的标题。
 
-_pszIconPath_
+`pszIconPath`
 
 指定你想要用作新文档的图标路径以及文件名。
 
-_pszConfig_
+`pszConfig`
 
 指定新文档应使用的配置名称。
 
-_ptInitialCaret_
+`ptInitialCaret`
 
 指定初始光标位置。
 
-_nID_
+`nID`
 
 指定一个 ID 当你想要激活或关闭临时文本时。
 
-_nEncoding_
+`nEncoding`
 
 指定文件的编码。
 
-_nFlags_
+`nFlags`
 
 指定下列值之一。
 

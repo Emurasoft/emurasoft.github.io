@@ -16,11 +16,11 @@ list.Import strFileName[, bAppend ]
 
 ## パラメーター
 
-_strFileName_
+`strFileName`
 
 TSV ファイルの完全パスを含むファイル名を指定します。
 
-_bAppend_
+`bAppend`
 
 メソッドがファイルをインポートして既存のフィルターにフィルターを追加するかどうかを指定します。省略すると False が指定されます。
 

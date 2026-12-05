@@ -9,23 +9,23 @@ Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int*
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pszFilter_
+`pszFilter`
 
 Specifies a buffer to retrieve the filter string.
 
-_cchFilter_
+`cchFilter`
 
 Specifies the size of the buffer in characters to retrieve the filter string.
 
-_piColumn_
+`piColumn`
 
 Specifies the pointer to the integer to retrieve the index of the column of the text where the filter is applied. This index becomes -1 if the whole lines are searched for the filter.
 
-_pnFlags_
+`pnFlags`
 
 Specifies the pointer to the 64-bit integer to retrieve the flags. The retrieved flags can be a combination of the following values.
 
@@ -38,11 +38,11 @@ Specifies the pointer to the 64-bit integer to retrieve the flags. The retrieved
 | FLAG\_FIND\_ONLY\_WORD | Searches only words. |
 | FLAG\_FIND\_REG\_EXP | Uses a regular expression. |
 
-_pxBegin_
+`pxBegin`
 
-Specifies the pointer to the integer to retrieve the index of beginning of the column (in logical characters) of the text to be searched. This value can be -1 if the last portion of the text should be counted as specified as _xEnd_.
+Specifies the pointer to the integer to retrieve the index of beginning of the column (in logical characters) of the text to be searched. This value can be -1 if the last portion of the text should be counted as specified as `xEnd`.
 
-_pxEnd_
+`pxEnd`
 
 Specifies the pointer to the integer to retrieve the index of ending of the column (in logical characters) of the text to be searched. This value can be -1 if all the rest of the text should be searched.
 

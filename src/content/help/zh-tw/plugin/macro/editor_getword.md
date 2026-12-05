@@ -8,21 +8,21 @@ Editor_GetWord( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nBufferSize_
+`nBufferSize`
 
 用字元數指定複製到緩沖區的最大字元數，包括空字元。
 
-_szBuffer_
+`szBuffer`
 
 指標至會接收文字的緩沖區。
 
 ## 返回值
 
-如果 _nBufferSize_ 是零，返回值是能接收文字的緩沖區的必需的大小字元數。如果 _nBufferSize_ 不是零，不使用返回值。
+如果 `nBufferSize` 是零，返回值是能接收文字的緩沖區的必需的大小字元數。如果 `nBufferSize` 不是零，不使用返回值。
 
 ## 支持版本
 

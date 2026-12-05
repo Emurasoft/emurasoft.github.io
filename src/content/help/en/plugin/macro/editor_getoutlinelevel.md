@@ -8,11 +8,11 @@ Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nLogicalLine_
+`nLogicalLine`
 
 Specifies a logical line.
 

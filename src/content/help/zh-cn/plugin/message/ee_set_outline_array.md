@@ -11,7 +11,7 @@ lParam = (LPARAM) (OUTLINE_ARRAY_INFO*) pOutlineArrayInfo;
 
 ## 参数
 
-_pOutlineArrayInfo_
+`pOutlineArrayInfo`
 
 指针指向一个 [OUTLINE\_ARRAY\_INFO](../structure/outline_array_info) 结构。
 

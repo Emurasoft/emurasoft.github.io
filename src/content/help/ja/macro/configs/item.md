@@ -16,7 +16,7 @@ cfg = editor.Configs.Item( Index )
 
 ## パラメーター
 
-_Index_
+`Index`
 
 設定のインデックスを 1 を基底とする整数で指定します。
 

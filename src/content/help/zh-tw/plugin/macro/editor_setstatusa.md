@@ -8,11 +8,11 @@ Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_szStatus_
+`szStatus`
 
 指定要顯示在狀態列上的消息文字。
 

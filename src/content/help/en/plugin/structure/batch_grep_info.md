@@ -20,22 +20,22 @@ typedef struct _BATCH_GREP_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies size\_of(BATCH\_GREP\_INFO).
 
-_nBatchCount_
+`nBatchCount`
 
-Specifies the number of FIND\_REPLACE\_INFO structures specified in _lParam_.
+Specifies the number of FIND\_REPLACE\_INFO structures specified in `lParam`.
 
-_nBatchFlags_
+`nBatchFlags`
 
 Specifies a combination of the following values.
 
 |     |     |
 | --- | --- |
 | FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the results. Must combine with FLAG\_FIND\_OUTPUT\_DISPLAY. |
-| FLAG\_FIND\_IGNORE\_FILES | Ignores the files or folders specified by _pszFilesToIgnore_. |
+| FLAG\_FIND\_IGNORE\_FILES | Ignores the files or folders specified by `pszFilesToIgnore`. |
 | FLAG\_FIND\_RECURSIVE | Searches in subfolders of the specified path. |
 | FLAG\_FIND\_REGEX\_BOOST | Uses Boost.Regex as the regular expression engine. |
 | FLAG\_FIND\_REGEX\_ONIGMO | Uses Onigmo as the regular expression engine, using the Ruby syntax. |
@@ -58,35 +58,35 @@ Additionally, you may specify one of the following values.
 | FLAG\_FIND\_LINE\_ONLY | Only the whole lines containing the searched string will be displayed as results. |
 | FLAG\_FIND\_MATCHED\_ONLY | Only the matched strings will be displayed as results. |
 
-_nTotalCount_
+`nTotalCount`
 
 On return, this field will contain the total number of the occurrences of the matched string in all the searched files. If this is not used for replacing in files, the return value is the total number of lines containing matched strings in all the searched files.
 
-_pszFind_
+`pszFind`
 
 Specifies a string to search for.
 
-_pszReplace_
+`pszReplace`
 
 When replacing in files, specifies a string to replace with.
 
-_pszPath_
+`pszPath`
 
 Specifies a path to search from. It can include wild cards such as \* and
 ?.
 
-_pszBackupPath_
+`pszBackupPath`
 
-When replacing in files, specifies the backup folder, if _nFlags_
+When replacing in files, specifies the backup folder, if `nFlags`
 includes FLAG\_REPLACE\_BACKUP.
 
-_pszFilesToIgnore_
+`pszFilesToIgnore`
 
-If _nFlags_ includes FLAG\_FIND\_IGNORE\_FILES, specifies the file or
+If `nFlags` includes FLAG\_FIND\_IGNORE\_FILES, specifies the file or
 folder names to ignore. It can include wild cards such as \* and ?. To
 specify multiple files, use semicolons (;) to separate them.
 
-_nCP_
+`nCP`
 
 Specifies a code page by which a file is opened.
 
@@ -108,11 +108,11 @@ Specifies a code page by which a file is opened.
 | CODEPAGE\_DETECT\_CHARSET | Detects HTML/XML Charset. Can be combined with another value. |
 | CODEPAGE\_DETECT\_ALL | Detects all code pages. Can be combined with another value. |
 
-_nLimit_
+`nLimit`
 
 EmEditor stops searching files when the number of matches reaches this number. If 0 is specified, EmEditor does not stop searching files.
 
-_hr_
+`hr`
 
 This field will be filled with the result value where the negative value indicates an error. Error values include the following values.
 

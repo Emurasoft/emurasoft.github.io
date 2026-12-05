@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPSTR) szConfigName;
 
 ## Parameters
 
-_szConfigName_
+`szConfigName`
 
 Specifies a buffer that will receive the configuration name. The buffer
 size must be at least MAX\_CONFIG\_NAME bytes.

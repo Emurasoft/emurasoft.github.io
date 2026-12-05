@@ -16,19 +16,19 @@ document.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 
 ## Parameters
 
-_strFirst_
+`strFirst`
 
-Specifies an initial value or character to insert at the first line. This text may include non-number prefix and/or suffix unless the `eeNumOther` is specified for the _nFlags_ parameter.
+Specifies an initial value or character to insert at the first line. This text may include non-number prefix and/or suffix unless the `eeNumOther` is specified for the `nFlags` parameter.
 
-_strInc_
+`strInc`
 
 Specifies an increment in the decimal notation. This is the change in value between the first line and the second line.
 
-_nMaxLines_
+`nMaxLines`
 
 Specifies the number of lines in the decimal notation.
 
-_nFlags_
+`nFlags`
 
 You can specify a combination of the following values. If 0 is specified or omitted, this method inserts numbering in decimal notation.
 
@@ -41,7 +41,7 @@ You can specify a combination of the following values. If 0 is specified or omit
 | eeNumHexadecimal | Inserts numbers in hexadecimal notation. |
 | eeNumOctal | Inserts numbers in octal notation. |
 | eeNumBinary | Inserts numbers in binary notation. |
-| eeNumOther | Inserts characters instead of numbers. Starting with the number specified in <br>the _pszFirst_ parameter, this option inserts sequential characters using the <br>increment of the Unicode value specified in the _pszInc_ parameter. Only one <br>character can be inserted at each line. |
+| eeNumOther | Inserts characters instead of numbers. Starting with the number specified in <br>the `pszFirst` parameter, this option inserts sequential characters using the <br>increment of the Unicode value specified in the `pszInc` parameter. Only one <br>character can be inserted at each line. |
 
 ## Version
 

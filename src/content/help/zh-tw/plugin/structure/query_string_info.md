@@ -14,11 +14,11 @@ typedef struct _QUERY_STRING_INFO {
 
 ## 成員
 
-_cbSize_
+`cbSize`
 
 以位元組為單位的數據結構大小。把這個成員設為 sizeof( QUERY\_STRING\_INFO )。
 
-_nCmdID_
+`nCmdID`
 
 指定一個表示要執行的命令 ID 的整數。只能使用下列命令。詳細信息請訪問
 **[命令參考](../../cmd/index)**。
@@ -35,7 +35,7 @@ _nCmdID_
 | 7680 到 7680 + 255 | [**要儲存的編碼清單**](../../cmd/file/file_save_defined) | 編碼名稱 |
 | 9216 到 9216 + 1023 | **[巨集清單命令](../../cmd/macros/macro1)** | 巨集路徑和名稱 |
 
-_nFlags_
+`nFlags`
 
 指定以下值之一。
 
@@ -44,11 +44,11 @@ _nFlags_
 | QUERY\_STRING\_LONG\_TITLE | 指定需要該字串的長版本。 |
 | QUERY\_STRING\_SHORT\_TITLE | 指定需要該字串的簡短版本。 |
 
-_cchBuf_
+`cchBuf`
 
 指定以字元為單位的緩沖區大小。
 
-_pBuf_
+`pBuf`
 
 指定用於檢索字串的緩沖區。
 

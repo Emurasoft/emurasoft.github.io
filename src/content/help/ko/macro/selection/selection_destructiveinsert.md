@@ -16,7 +16,7 @@ document.selection.DestructiveInsert str
 
 ## 매개 변수
 
-_str_
+`str`
 
 기존의 텍스트에 덮어쓰기하여 삽입할 문자열을 지정합니다.
 

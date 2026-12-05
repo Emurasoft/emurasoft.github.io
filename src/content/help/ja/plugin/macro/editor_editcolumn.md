@@ -9,43 +9,43 @@ Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, i
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値のいずれかを指定することができます。
 
 | 値 | 意味 |
 | --- | --- |
-| COLUMN\_MOVE | _iColumn1_ から _iCollumn2_ までの列を _iColumnTo_ の前に移動します。 |
-| COLUMN\_COPY | _iColumn1_ から _iCollumn2_ までの列を _iColumnTo_ の前にコピーします。 |
-| COLUMN\_CONCAT | _iColumn1_ から _iCollumn2_ までの列を連結します。オプションとして _pszInsert_ を区切りとして使用することができます。 |
-| COLUMN\_COALESCE | _iColumn1_ から _iCollumn2_ までの列を、最初の空でない値を使用して、結合します。 |
-| COLUMN\_DELETE | _iColumn1_ から _iColumn2_ までの列を削除します。 |
-| COLUMN\_SELECT | _iColumn1_ から _iColumn2_ までの列を選択します。 |
-| COLUMN\_SELECT\_NO\_HEADINGS | _iColumn1_ から _iColumn2_ までの列をヘディングを除き選択します。 |
+| COLUMN\_MOVE | `iColumn1` から `iCollumn2` までの列を `iColumnTo` の前に移動します。 |
+| COLUMN\_COPY | `iColumn1` から `iCollumn2` までの列を `iColumnTo` の前にコピーします。 |
+| COLUMN\_CONCAT | `iColumn1` から `iCollumn2` までの列を連結します。オプションとして `pszInsert` を区切りとして使用することができます。 |
+| COLUMN\_COALESCE | `iColumn1` から `iCollumn2` までの列を、最初の空でない値を使用して、結合します。 |
+| COLUMN\_DELETE | `iColumn1` から `iColumn2` までの列を削除します。 |
+| COLUMN\_SELECT | `iColumn1` から `iColumn2` までの列を選択します。 |
+| COLUMN\_SELECT\_NO\_HEADINGS | `iColumn1` から `iColumn2` までの列をヘディングを除き選択します。 |
 
-_iColumn1_
+`iColumn1`
 
 メッセージを適用する最初の列を指定します。
 
-_iColumn2_
+`iColumn2`
 
 メッセージを適用する最後の列を指定します。
 
-_iColumnTo_
+`iColumnTo`
 
 COLUMN\_MOVE または COLUMN\_COPY が指定されていると、どの列の前に移動またはコピーするかを指定します。このフィールドは COLUMN\_MOVE、または COLUMN\_COPY が選択されている場合のみ使用されます。
 
-_pszInsert_
+`pszInsert`
 
 列を連結する際に使用する区切り文字列を指定します。このフィールドは COLUMN\_CONCAT が選択されている場合のみ使用されます。
 
-_nCombineFlags_
+`nCombineFlags`
 
-次の値の組み合わせを指定します。文字列を並べ替えるには SORT\_ENABLED を指定する必要があり、他のフラグと組み合わせて並べ替えの動作を指定します。重複した文字列を削除するには SORT\_DELETE\_DUPLICATE を指定する必要があります。このパラメーターは、 _nFlags_ パラメーターに COLUMN\_CONCAT を指定したときのみ使用されます。このパラメーターは省略できます。
+次の値の組み合わせを指定します。文字列を並べ替えるには SORT\_ENABLED を指定する必要があり、他のフラグと組み合わせて並べ替えの動作を指定します。重複した文字列を削除するには SORT\_DELETE\_DUPLICATE を指定する必要があります。このパラメーターは、 `nFlags` パラメーターに COLUMN\_CONCAT を指定したときのみ使用されます。このパラメーターは省略できます。
 
 |     |     |
 | --- | --- |
@@ -76,7 +76,7 @@ _nCombineFlags_
 | SORT\_TEXT | テキストを並べ替えます。 |
 | SORT\_WORDS | 単語数で並べ替えます。 |
 
-_pszLocale_
+`pszLocale`
 
 並べ替えで使用するロケールを指定します。これが空の場合、カスタマイズ ダイアログ ボックスで指定されているロケールを使用します。
 

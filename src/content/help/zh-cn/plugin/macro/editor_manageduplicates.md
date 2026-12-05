@@ -8,11 +8,11 @@ Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColum
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nFlags_
+`nFlags`
 
 指定下列值的组合。
 
@@ -26,35 +26,35 @@ _nFlags_
 | MANAGE\_DUPLICATES\_INSPECT\_SEL\_ONLY | 当存在垂直选择或多重选择时，仅检查选取的字符串。 |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | 仅检查选取的部分。 |
 
-_nFound_
+`nFound`
 
 该函数设置删除或标为书签的行的总数 (包括已标为书签的行)。
 
-_nNumOfColumns_
+`nNumOfColumns`
 
-指定在 _anColulmns_ 字段中指定的列数。如果值为 0，会检查所有行。
+指定在 `anColulmns` 字段中指定的列数。如果值为 0，会检查所有行。
 
-_anColumns_
+`anColumns`
 
-指定要检查重复行的，从 0 开始索引的列的数组。 如果 _nNumOfColumns_ 参数为 0，则此字段可以为 NULL。
+指定要检查重复行的，从 0 开始索引的列的数组。 如果 `nNumOfColumns` 参数为 0，则此字段可以为 NULL。
 
-_pnFound_
+`pnFound`
 
 该函数设置删除或标为书签的行的总数 (包括已标为书签的行)。
 
-_nNumOfColumnsToCombine_
+`nNumOfColumnsToCombine`
 
-指定在 _anColumnsToCombine_ 字段中指定的列数。
+指定在 `anColumnsToCombine` 字段中指定的列数。
 
-_anColumnsToCombine_
+`anColumnsToCombine`
 
-指定要合并的，从 0 开始索引的列的数组。该字段可以是 NULL 如果 _nNumOfColumnsToCombine_ 字段为 0。
+指定要合并的，从 0 开始索引的列的数组。该字段可以是 NULL 如果 `nNumOfColumnsToCombine` 字段为 0。
 
-_pszInsert_
+`pszInsert`
 
 指定在合并 CSV 文档中垂直相邻的重复单元格时要插入的字符串。
 
-_nCombineFlags_
+`nCombineFlags`
 
 你可以指定以下值的组合。必须指定 SORT\_ENABLED 对字符串进行排序，并与其他标志结合以指定排序行为。必须指定 SORT\_DELETE\_DUPLICATE 才能删除重复的字符串。
 
@@ -86,7 +86,7 @@ _nCombineFlags_
 | SORT\_TEXT | 对文本进行排序。 |
 | SORT\_WORDS | 按字数排序字符串。 |
 
-_pszLocale_
+`pszLocale`
 
 指定用于排序的区域设置。如果该值为空或被省略，将使用在自定义对话框中“排序”选项卡上指定的区域设置。
 

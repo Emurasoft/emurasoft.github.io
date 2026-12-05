@@ -11,7 +11,7 @@ lParam = 0;
 
 ## パラメーター
 
-_bModified_
+`bModified`
 
 更新されている状態にするには TRUE を、更新されていない状態にするには FALSE を指定します。
 

@@ -16,11 +16,11 @@ typedef struct _MATCH_REGEX_INFO_EX {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 sizeof( MATCH\_REGEX\_INFO\_EX ) を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -33,23 +33,23 @@ _nFlags_
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 正規表現エンジンとして Onigmo を使用し、Perl 構文を使用します。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | CR と LF を区別します。 |
 
-_pszRegex_
+`pszRegex`
 
 検索する正規表現文字列を指定します。
 
-_pszText_
+`pszText`
 
 検索する対象の文字列を指定します。
 
-_pszReplace_
+`pszReplace`
 
 \[in\] 置換表現を指定します。
 
-_pszResult_
+`pszResult`
 
 \[out\] 置換後の文字列を受け取るバッファーへのポインターを指定します。
 
-_cchResult_
+`cchResult`
 
 \[in\] バッファーのサイズを文字数で指定します。
 

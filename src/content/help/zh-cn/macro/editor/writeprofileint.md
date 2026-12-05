@@ -16,10 +16,10 @@ editor.WriteProfileInt nKey, strConfig, strEntry, nData
 
 ## 参数
 
-_nKey_
+`nKey`
 
 用下列值之一来指定一个键值。eeRegConfig
-和 eeRegEmEditorPlugin 需要 _pszConfig_ 参数来指定键值。
+和 eeRegEmEditorPlugin 需要 `pszConfig` 参数来指定键值。
 
 |     |     |
 | --- | --- |
@@ -31,15 +31,15 @@ _nKey_
 | eeRegEmEditorPlugins | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) 或 eePlugins.ini\\\[(pszConfig)\] |
 | eeRegEmEditorUsers | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) 或 eeUsers.ini\\\[(pszConfig)\] |
 
-_strConfig_
+`strConfig`
 
 用另一个字符串来指定键值当 eeRegConfig，eeRegEmEditorPlugin，或 eeRegEmEditorUsers 被选取。
 
-_strEntry_
+`strEntry`
 
 指定要检索的值的名称。
 
-_nData_
+`nData`
 
 指定要储存的数据。
 

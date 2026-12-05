@@ -9,11 +9,11 @@ Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
 
 ## 參數
 
-_cchBuf_
+`cchBuf`
 
 以位元為單位指定緩沖區大小，包括終止空字元。
 
-_pBuf_
+`pBuf`
 
 指定指標至接收文字的緩沖區。
 

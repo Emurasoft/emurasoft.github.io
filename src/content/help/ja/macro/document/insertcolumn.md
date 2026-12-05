@@ -16,19 +16,19 @@ document.InsertColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines )
 
 ## パラメーター
 
-_iColumn_
+`iColumn`
 
 列のインデックスを指定します。
 
-_strInsert_
+`strInsert`
 
 挿入する文字列を指定します。文字列は、strDelimiter で指定される区切り文字で区切ることができます。
 
-_strDelimiter_
+`strDelimiter`
 
 strInsert で指定された文字列を区切る区切り文字列を指定します。これが空の場合、列のすべてのセルで同じ文字列が使用されます。
 
-_flags_
+`flags`
 
 次のいずれかの値を指定します。
 
@@ -38,11 +38,11 @@ _flags_
 | eeDontQuote | 上の処理を行いません。 |
 | eeAlwaysQuote | 常に引用符を追加します。 |
 
-_yTop_
+`yTop`
 
 挿入する最初の行の行番号を指定します。0 または省略すると、最初の行を指定します。
 
-_yLines_
+`yLines`
 
 行数を制限として指定します。0 または省略すると、制限は指定されません。
 

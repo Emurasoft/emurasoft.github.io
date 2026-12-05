@@ -8,11 +8,11 @@ Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue,
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_dwKey_
+`dwKey`
 
 키를 지정하려면 다음의 값들 중 하나를 지정합니다. EEREG\_CONFIG와 EEREG\_EMEDITORPLUGIN는 키를 지정하기 위해 pszConfig
 매개 변수를 필요로 합니다.
@@ -27,18 +27,18 @@ _dwKey_
 | EEREG\_EMEDITORPLUGIN | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) 또는 eePlugins.ini\\\[(pszConfig)\] |
 | EEREG\_EMEDITORUSERS | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) 또는 eeUsers.ini\\\[(pszConfig)\] |
 
-_pszConfig_
+`pszConfig`
 
 EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN, 또는 EEREG\_EMEDITORUSERS가 선택되었을 때
 키를 지정하기 위해 추가할 문자열을 지정합니다.
 
-_pszValue_
+`pszValue`
 
 설정 할 값의 이름을 지정합니다.
 이 매개 변수가 NULL이고, dwType 매개 변수가 REG\_SZ인 경우
 키 내의 모든 엔트리를 포함한 dwKey 와 pszConfig 매개 변수에 의해 포인트된 전체 키는 삭제됩니다.
 
-_dwType_
+`dwType`
 
 lpData 매개 변수에 의해 가리키는 데이터의 유형을 지정할 다음의 값들 중 하나를 지정합니다.
 
@@ -48,17 +48,17 @@ lpData 매개 변수에 의해 가리키는 데이터의 유형을 지정할 다
 | REG\_DWORD | 32 비트 숫자. |
 | REG\_SZ | null로 종료되는 유니코드 문자열 |
 
-_lpData_
+`lpData`
 
 저장될 데이터입니다. REG\_SZ 유형을 위해, 문자열은 반드시 null로 종료되어야 합니다.
 이 매개 변수가 NULL인 경우, pszValue 매개 변수에 의해 포인트된 값은 삭제됩니다.
 
-_cbData_
+`cbData`
 
 바이트로 lpData 매개 변수에 의해 포인트 된 정보의 크기입니다.
 데이터가 REG\_SZ 유형인 경우, cbData는 종료된 null 문자의 크기를 포함해야 합니다.
 
-_dwFlags_
+`dwFlags`
 
 바이너리 데이터가 다양한 크기일 경우, 이 매개 변수는 EE\_REG\_VARIABLE\_SIZE가 될 수 있습니다.
 그렇지 않으면, 0이어야 합니다.

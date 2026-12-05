@@ -11,13 +11,13 @@ lParam = 0;
 
 ## パラメーター
 
-_pUNI_
+`pUNI`
 
 [UNICODE\_NAME\_INFO 構造体](../structure/unicode_name_info) へのポインターを指定します。
 
 ## 戻り値
 
-UNICODE\_NAME\_INFO 構造体の _cchBuf_ に 0 を指定した場合、バッファーに必要なサイズを文字単位で返します。
+UNICODE\_NAME\_INFO 構造体の `cchBuf` に 0 を指定した場合、バッファーに必要なサイズを文字単位で返します。
 
 ## バージョン
 

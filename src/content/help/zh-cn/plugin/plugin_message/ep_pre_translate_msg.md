@@ -11,11 +11,11 @@ lParam = (LPARAM) (MSG*) pMsg;
 
 ## 参数
 
-_hwndView_
+`hwndView`
 
 EmEditor 查看的窗口句柄。
 
-_pMsg_
+`pMsg`
 
 指针指向窗口消息在被翻译之前。
 

@@ -8,11 +8,11 @@ Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pMatchRegexInfo_
+`pMatchRegexInfo`
 
 指针指向 [MATCH\_REGEX\_INFO 结构](../structure/match_regex_info)。
 

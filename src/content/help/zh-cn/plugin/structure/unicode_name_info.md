@@ -14,25 +14,25 @@ typedef struct _UNICODE_NAME_INFO {
 
 ## 字段
 
-_cbSize_
+`cbSize`
 
 指定这个结构的大小，sizeof( UNICODE\_NAME\_INFO )。
 
-_cchBuf_
+`cchBuf`
 
 以字节为单位指定缓冲区大小，包括终止空字符。
 
-_pBuf_
+`pBuf`
 
 指定指针指向的能检索 Unicode 名的缓冲区。
 
-_pstrSrc_
+`pstrSrc`
 
 指定源字符或字符串。
 
-_cchSrc_
+`cchSrc`
 
-指定在 _pstrSrc_ 中指定的字符数。
+指定在 `pstrSrc` 中指定的字符数。
 
 ## 版本
 

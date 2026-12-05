@@ -9,11 +9,11 @@ Editor_RotateClip( HWND hwnd, int iDirection );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_iDirection_
+`iDirection`
 
 指定您想要在剪貼簿記錄上旋轉目前的位置的方向。
 

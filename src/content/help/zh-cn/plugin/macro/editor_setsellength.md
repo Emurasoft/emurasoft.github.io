@@ -10,11 +10,11 @@ Editor_SetSelLength( HWND hwnd, UINT nLen );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nLen_
+`nLen`
 
 指定所选内容的字符长度。
 

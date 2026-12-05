@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCWSTR) szConfigName;
 
 ## 參數
 
-_szConfigName_
+`szConfigName`
 
 用 Unicode 字符串指定一個配置。
 

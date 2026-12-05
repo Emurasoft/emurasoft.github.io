@@ -9,23 +9,23 @@ Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags 
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pszBuf_
+`pszBuf`
 
 Specifies the buffer that receives the text
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters including the terminating NULL character.
 
-_iPos_
+`iPos`
 
 Specifies the position in the Clipboard history. If (UINT)-1 is specified, the actual clipboard contents are retrieved rather than getting from the Clipboard history.
 
-_nFlags_
+`nFlags`
 
 This value is filled with the actual Clipboard format.
 

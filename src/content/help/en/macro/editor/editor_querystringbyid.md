@@ -16,7 +16,7 @@ str = editor.QueryStringByID( nID )
 
 ## Parameters
 
-_nID_
+`nID`
 
 Specifies an integer indicating the Command ID to execute. Only following commands can be used. See the
 **[Command Reference](../../cmd/index)** for details.

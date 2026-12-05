@@ -8,11 +8,11 @@ Editor_SetConfigW( HWND hwnd, LPCWSTR szConfigName );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_szConfigName_
+`szConfigName`
 
 用 Unicode 字串指定一個組態。
 

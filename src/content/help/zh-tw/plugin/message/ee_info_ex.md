@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 參數
 
-_pInfo_
+`pInfo`
 
 指針指向 [**INFO\_EX\_DATA** 結構](../structure/info_ex_data)。
 

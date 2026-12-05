@@ -9,15 +9,15 @@ Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_bReplace_
+`bReplace`
 
 名前をつけて保存する場合は TRUE を、コピーを保存する場合は FALSE を指定します。
 
-_szFileName_
+`szFileName`
 
 保存するファイル名をフルパスで指定します。
 

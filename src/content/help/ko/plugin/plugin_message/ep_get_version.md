@@ -11,15 +11,15 @@ lParam = szVersion;
 
 ## 매개 변수
 
-_hwndParent_
+`hwndParent`
 
 플러그 인 설정 대화 상자의 창 핸들입니다.
 
-_cb_
+`cb`
 
 NULL문자를 포함하여 버퍼에 복사하려는 문자의 최대 수를 지정합니다.
 
-_szVersion_
+`szVersion`
 
 텍스트를 수신할 버퍼에 대한 포인터입니다.
 

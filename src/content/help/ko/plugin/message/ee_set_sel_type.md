@@ -11,12 +11,12 @@ lParam = (LPARAM) nSelType;
 
 ## 매개 변수
 
-_bNeedAlways_
+`bNeedAlways`
 
 매개 변수가 TRUE인 경우, 선택 상태의 유형은 선택된 곳이 없는 경우라도 설정될 수 있습니다.
 매개 변수가 FALSE인 경우, SEL\_TYPE\_NONE이 선택 영역을 취소합니다.
 
-_nSelType_
+`nSelType`
 
 다음의 값들의 결합을 지정할 수 있습니다. 하지만, SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE,
 SEL\_TYPE\_BOX는 결합될 수 없습니다. SEL\_TYPE\_KEYBOARD만 SEL\_TYPE\_NONE,

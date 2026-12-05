@@ -19,40 +19,40 @@ typedef struct _TEMP_INFO {
 
 ## 멤버
 
-_cbSize_
+`cbSize`
 
 바이트로 나타낸 데이터 구조의 크기입니다. [EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지를 보내기 이전에 이 멤버를
 sizeof( TEMP\_INFO )로 설정합니다.
 
-_pszTempText_
+`pszTempText`
 
 새로운 문서로 열기 원하는 메모리에 임시 텍스트를 지정합니다.
 
-_pszTitle_
+`pszTitle`
 
 새로운 문서의 제목을 지정합니다.
 
-_pszIconPath_
+`pszIconPath`
 
 새로운 문서로 사용하기 원하는 아이콘의 경로와 파일 이름을 지정합니다.
 
-_pszConfig_
+`pszConfig`
 
 새로운 문서가 사용되어야 하는 구성의 이름을 지정합니다.
 
-_ptInitialCaret_
+`ptInitialCaret`
 
 초기 커서 위치를 지정합니다.
 
-_nID_
+`nID`
 
 임시 텍스트를 활성화하거나 닫기 원할 때 ID를 지정합니다.
 
-_nEncoding_
+`nEncoding`
 
 파일의 인코딩을 지정합니다.
 
-_nFlags_
+`nFlags`
 
 다음의 값 중 하나를 지정합니다.
 

@@ -14,19 +14,19 @@ typedef struct _SEL_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 sizeof( SEL\_INFO ) を指定する必要があります。
 
-_ptStart_
+`ptStart`
 
 選択開始位置を指定します。
 
-_ptEnd_
+`ptEnd`
 
 選択終了位置を指定します。
 
-_ptEnd_
+`ptEnd`
 
 カーソル位置を指定します。
 

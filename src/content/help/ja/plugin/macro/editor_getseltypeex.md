@@ -8,11 +8,11 @@ Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_bNeedAlways_
+`bNeedAlways`
 
 TRUE の場合は、選択されていなくても、選択状態の種類を返します。FALSE の場合は、選択されていない場合は、選択状態を返さず SEL\_TYPE\_NONE を返します。
 

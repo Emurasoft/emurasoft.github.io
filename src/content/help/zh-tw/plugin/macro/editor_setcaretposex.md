@@ -9,11 +9,11 @@ BOOL bExtend );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nLogical_
+`nLogical`
 
 指定下列值之一。
 
@@ -27,13 +27,13 @@ _nLogical_
 | POS\_SCROLL\_DONT\_CARE | 游標位置成為捲動變得最小的地方。 |
 | POS\_SCROLL\_TOP | 游標位置成為視窗的頂部。 |
 
-_pptPos_
+`pptPos`
 
 指標至一個指定游標位置的 [POINT\_PTR 結構](../structure/point_ptr)。
 
-_bExtend_
+`bExtend`
 
-決定是否要延伸目前的選區。如果 _bExtend_ 是 TRUE，那么選區活動尾端會移動到指定位置，而定位端仍會呆在原來的位置。否則，兩端都會被移動到指定的位置。
+決定是否要延伸目前的選區。如果 `bExtend` 是 TRUE，那么選區活動尾端會移動到指定位置，而定位端仍會呆在原來的位置。否則，兩端都會被移動到指定的位置。
 
 ## 返回值
 

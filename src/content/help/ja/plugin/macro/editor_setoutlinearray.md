@@ -9,19 +9,19 @@ Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLe
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nStartLine_
+`nStartLine`
 
 複数行の最初の行を指定します。
 
-_nCount_
+`nCount`
 
 複数行の行数を指定します。
 
-_pLevelData_
+`pLevelData`
 
 アウトライン レベルを指定する BYTE の配列を指定します。
 

@@ -8,15 +8,15 @@ Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_iDoc_
+`iDoc`
 
 Specifies the index of the target document. If -1 is specified, the currently active document will be targeted.
 
-_szConfigName_
+`szConfigName`
 
 Specifies a buffer that will receive the configuration name. The buffer
 size must be at least MAX\_CONFIG\_NAME bytes.

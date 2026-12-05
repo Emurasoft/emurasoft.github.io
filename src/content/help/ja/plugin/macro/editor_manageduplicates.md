@@ -8,11 +8,11 @@ Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColum
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値を組み合わせて指定します。
 
@@ -28,39 +28,39 @@ _nFlags_
 | MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 箱型選択または複数選択が存在する時、選択された文字列のみを調べます。 |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | 選択範囲のみ調べます。 |
 
-_nNumOfColumns_
+`nNumOfColumns`
 
-_anColumns_ パラメーターに指定されているカラムの数を指定します。これが 0 だと行全体が指定されることになります。
+`anColumns` パラメーターに指定されているカラムの数を指定します。これが 0 だと行全体が指定されることになります。
 
-_anColumns_
+`anColumns`
 
-重複行を調べる列の 0 を基底とするインデックスの配列を指定します。 _nNumOfColumns_ パラメーターが 0 の場合 NULL を指定することができます。
+重複行を調べる列の 0 を基底とするインデックスの配列を指定します。 `nNumOfColumns` パラメーターが 0 の場合 NULL を指定することができます。
 
-_pnFound_
+`pnFound`
 
 削除またはブックマークされた (既にブックマークされている行も含む) 行数が格納されます。
 
-_nNumOfColumns_
+`nNumOfColumns`
 
-_anColumns_ フィールドに指定されているカラムの数を指定します。これが 0 だと行全体が指定されることになります。
+`anColumns` フィールドに指定されているカラムの数を指定します。これが 0 だと行全体が指定されることになります。
 
-_anColumns_
+`anColumns`
 
-重複行を調べるカラムの 0 を基底とするインデックスの配列を指定します。 _nNumOfColumns_ フィールドが 0 の場合 NULL を指定することができます。
+重複行を調べるカラムの 0 を基底とするインデックスの配列を指定します。 `nNumOfColumns` フィールドが 0 の場合 NULL を指定することができます。
 
-_nNumOfColumnsToCombine_
+`nNumOfColumnsToCombine`
 
-_anColumnsToCombine_ フィールドに指定されているカラムの数を指定します。
+`anColumnsToCombine` フィールドに指定されているカラムの数を指定します。
 
-_anColumnsToCombine_
+`anColumnsToCombine`
 
-結合するカラムの 0 を基底とするインデックスの配列を指定します。 _nNumOfColumns_ フィールドが 0 の場合 NULL を指定することができます。
+結合するカラムの 0 を基底とするインデックスの配列を指定します。 `nNumOfColumns` フィールドが 0 の場合 NULL を指定することができます。
 
-_pszInsert_
+`pszInsert`
 
 CSV 文書の上下隣の重複したセルを結合する時に挿入する文字列を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。文字列を並べ替えるには SORT\_ENABLED を指定する必要があり、他のフラグと組み合わせて並べ替えの動作を指定します。重複した文字列を削除するには SORT\_DELETE\_DUPLICATE を指定する必要があります。
 
@@ -93,7 +93,7 @@ _nFlags_
 | SORT\_TEXT | テキストを並べ替えます。 |
 | SORT\_WORDS | 単語数で並べ替えます。 |
 
-_pszLocale_
+`pszLocale`
 
 並べ替えで使用するロケールを指定します。これが空の場合、カスタマイズ ダイアログ ボックスで指定されているロケールを使用します。
 

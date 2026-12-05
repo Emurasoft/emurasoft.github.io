@@ -8,7 +8,7 @@ Specifies the tooltip string displayed when a mouse is placed on the toolbar but
 
 ## Parameters
 
-_tooltip_
+`tooltip`
 
 Specifies the tooltip string displayed when a mouse is placed on the toolbar button. The tooltip would not be displayed if an empty string was specified.
 

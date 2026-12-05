@@ -16,7 +16,7 @@ b  = reg.Test( strText )
 
 ## 參數
 
-_strText_
+`strText`
 
 指定一個要測試的字串。
 

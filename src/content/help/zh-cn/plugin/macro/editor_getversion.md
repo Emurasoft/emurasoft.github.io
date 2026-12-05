@@ -10,11 +10,11 @@ Editor_GetVersionEx( HWND hwnd, int* pnProductType );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pnProductType_
+`pnProductType`
 
 指定一个指针指向整数值。这个消息返回下列值之一。
 

@@ -16,7 +16,7 @@ doc = editor.Documents.Item( Index )
 
 ## パラメーター
 
-_Index_
+`Index`
 
 文書のインデックスを 1 を基底とする整数で指定します。
 

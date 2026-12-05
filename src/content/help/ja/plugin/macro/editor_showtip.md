@@ -8,11 +8,11 @@ Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pFilterInfo_
+`pFilterInfo`
 
 [TIP\_INFO 構造体](../structure/tip_info) へのポインターを指定します。
 

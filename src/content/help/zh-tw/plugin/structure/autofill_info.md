@@ -16,27 +16,27 @@ typedef struct _AUTOFILL_INFO {
 
 ## 成員
 
-_cbSize_
+`cbSize`
 
 以字節為單位的數據結構大小。在發送 [EE\_AUTOFILL](../message/ee_autofill) 消息之前，把這個成員設為 sizeof ( AUTOFILL\_INFO )。
 
-_ptSrcCellStart_
+`ptSrcCellStart`
 
 指定源儲存格的起始位置。
 
-_ptSrcCellEnd_
+`ptSrcCellEnd`
 
 指定源儲存格的結束位置。
 
-_ptDestCellStart_
+`ptDestCellStart`
 
 指定目標儲存格的起始位置。
 
-_ptDestCellEnd_
+`ptDestCellEnd`
 
 指定目標儲存格的結束位置。
 
-_dwFlags_
+`dwFlags`
 
 指定一個下列值的組合。
 
@@ -49,9 +49,9 @@ _dwFlags_
 | FLAG\_FILL\_DONT\_OVERWRITE | 自動填滿操作不會覆寫目標範圍中的現有儲存格。不能與 eeFlashFill 結合使用。 |
 | FLAG\_FILL\_REPEAT | 自動填滿操作將在非空儲存格上重複顯示新的值。不能與 eeFlashFill 結合使用。 |
 
-_nIncrement_
+`nIncrement`
 
-如果源範圍只指定了一個儲存格，並且 **FLAG\_FILL\_SERIES** 被指定為 _dwFlags_ 的參數，那么可以在這指定數列的增量數。
+如果源範圍只指定了一個儲存格，並且 **FLAG\_FILL\_SERIES** 被指定為 `dwFlags` 的參數，那么可以在這指定數列的增量數。
 
 ## 版本
 

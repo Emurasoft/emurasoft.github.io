@@ -16,11 +16,11 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 
 ## Parameters
 
-_filters_
+`filters`
 
 Specifies a [`Filters` Collection](../filters/index) which contains search and replace strings and flags.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values:
 
@@ -40,7 +40,7 @@ Specifies a combination of the following values:
 | eeFindSaveHistory | Saves the searched string for repeated search. |
 | eeReplaceAll | Replaces all at once. |
 
-_nExFlags_
+`nExFlags`
 
 Specifies a combination of the following values. However, only one of eeExFindRegexBoost, eeExFindRegexOnigmo, and eeExFindRegexOnigmoPerl can be specified. If none of them is specified, the default regular expression engine is used.
 

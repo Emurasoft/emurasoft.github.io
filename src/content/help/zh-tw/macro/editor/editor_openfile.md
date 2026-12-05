@@ -16,15 +16,15 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 
 ## 參數
 
-_strFileName_
+`strFileName`
 
 指定要打開的檔案的完整路徑和名稱。
 
-_nEncoding_
+`nEncoding`
 
 從 **[編碼常數](../const/const_encoding)** 中選擇或指定任一用於 Windows 操作系統的編碼。如果 0 被指定或省略，這個方法會用屬性預設的編碼打開檔案。
 
-_nFlags_
+`nFlags`
 
 指定一個下列對話方塊的組合。 如 nEncoding 是 0 或被省略，所有除了 eeOpenAllowNewWindow 的值會被忽略。
 

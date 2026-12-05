@@ -8,11 +8,11 @@ Editor_LoadConfigW( HWND hwnd, LPCWSTR szConfigName );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_szConfigName_
+`szConfigName`
 
 Specifies the name of a configuration to be reloaded.
 

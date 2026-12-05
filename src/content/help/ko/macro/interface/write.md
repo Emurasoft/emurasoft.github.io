@@ -16,7 +16,7 @@ Interface.write str
 
 ## 매개 변수
 
-_str_
+`str`
 
 전달될 문자열을 지정합니다.
 

@@ -16,19 +16,19 @@ document.PivotTable iRow, iColumn, iValue, nFlags, strSortRow, nSortRowFlags, st
 
 ## 参数
 
-_iRow_
+`iRow`
 
 指定 CSV 文档的列的索引，用于扩展到新数据透视表中的行。
 
-_iColumn_
+`iColumn`
 
 指定 CSV 文档的列的索引，用于扩展到新数据透视表中的列。
 
-_iValue_
+`iValue`
 
 指定 CSV 文档的列的索引，用于扩展到新数据透视表中的值。
 
-_nFlags_
+`nFlags`
 
 指定以下值的组合。
 
@@ -42,7 +42,7 @@ _nFlags_
 | eePivotTotalRows | 显示行的总值。 |
 | eePivotTotalColumns | 显示列的总值。 |
 
-_strSortRow_
+`strSortRow`
 
 指定包含要应用于行的标志的字符串。如果此项为空或省略，则不会执行排序。
 
@@ -77,9 +77,9 @@ option：从下表中选择一种排序选项：
 | A+ | 按升序对文本进行排序。 |
 | N- | 按降序对数字进行排序。 |
 
-_nSortRowFlags_
+`nSortRowFlags`
 
-您可以指定要应用于该行的以下值的组合。仅当 _strSortRow_ 不为空时，才能指定这些标志。该参数可以省略。
+您可以指定要应用于该行的以下值的组合。仅当 `strSortRow` 不为空时，才能指定这些标志。该参数可以省略。
 
 |     |     |
 | --- | --- |
@@ -96,27 +96,27 @@ _nSortRowFlags_
 | eeSortStable | 使用稳定排序来维护相同记录的相对顺序。稳定排序会比较慢。 |
 | eeSortStringSort | 视连字符和撇号为正常字符。 |
 
-_strSortColumn_
+`strSortColumn`
 
-指定包含要应用于列的标志的字符串。格式与 _strSortRow_ 参数相同。如果此项为空或省略，则不会执行排序。
+指定包含要应用于列的标志的字符串。格式与 `strSortRow` 参数相同。如果此项为空或省略，则不会执行排序。
 
-_nSortColumnFlags_
+`nSortColumnFlags`
 
-您可以指定要应用于该列的值。这些标志与 _nSortRowFlags_ 相同，只有在 _strSortColumn_ 不为空时才能指定。该参数可以省略。
+您可以指定要应用于该列的值。这些标志与 `nSortRowFlags` 相同，只有在 `strSortColumn` 不为空时才能指定。该参数可以省略。
 
-_strLocale_
+`strLocale`
 
 指定用于排序的语言环境，例如：“en-US”。如果此项为空或省略，则使用在“自定义”对话框的“排序”选项卡中指定的区域设置。
 
-_strTotalRowLabel_
+`strTotalRowLabel`
 
-指定行的总值的标题标签。只有在 _nFlags_ 参数中指定了 `eePivotTotalRows` 时，才使用此参数。
+指定行的总值的标题标签。只有在 `nFlags` 参数中指定了 `eePivotTotalRows` 时，才使用此参数。
 
-_strTotalColLabel_
+`strTotalColLabel`
 
-指定列的总值的标题标签。只有在 _nFlags_ 参数中指定了 `eePivotTotalColumns` 时才使用此参数。
+指定列的总值的标题标签。只有在 `nFlags` 参数中指定了 `eePivotTotalColumns` 时才使用此参数。
 
-_nDecimalPlaces_
+`nDecimalPlaces`
 
 指定值的小数位数。
 

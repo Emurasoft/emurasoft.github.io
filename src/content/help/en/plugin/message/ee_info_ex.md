@@ -12,7 +12,7 @@ lParam = 0;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Pointer to a [`INFO_EX_DATA` structure](../structure/info_ex_data).
 

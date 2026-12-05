@@ -11,7 +11,7 @@ lParam = (LPCTSTR) (LPCTSTR) pCustomBarInfo;
 
 ## Parameters
 
-_pCustomBarInfo_
+`pCustomBarInfo`
 
 Pointer to the [CUSTOM\_BAR\_INFO structure](../structure/custom_bar_info).
 

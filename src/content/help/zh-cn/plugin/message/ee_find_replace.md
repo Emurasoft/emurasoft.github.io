@@ -10,11 +10,11 @@ lParam = (LPARAM) (FIND_REPLACE_INFO*) pFindReplaceInfo;
 
 ## 参数
 
-_pBatchInfo_
+`pBatchInfo`
 
 指针指向 [BATCH\_INFO 结构](../structure/batch_info)。此参数可以是 NULL 如果没有指定批次搜索。
 
-_pFindReplaceInfo_
+`pFindReplaceInfo`
 
 指针指向 [FIND\_REPLACE\_INFO 结构](../structure/find_replace_info)。如果 pBatchInfo 不是 NULL，此参数能指定 FIND\_REPLACE\_INFO 结构的数组。
 

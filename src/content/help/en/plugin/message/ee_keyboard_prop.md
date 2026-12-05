@@ -11,11 +11,11 @@ lParam = (LPARAM)(LPCWSTR)pszConfigName;
 
 ## Parameters
 
-_nCmdID_
+`nCmdID`
 
 Specifies the command ID for the initial selection on the Keyboard Properties.
 
-_pszConfigName_
+`pszConfigName`
 
 Specifies the configuration for which EmEditor displays the Keyboard Properties.
 

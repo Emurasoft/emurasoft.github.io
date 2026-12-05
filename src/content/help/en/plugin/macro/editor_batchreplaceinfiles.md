@@ -10,15 +10,15 @@ Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GRE
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pBatchArray_
+`pBatchArray`
 
 Specifies a pointer to the array of [FIND\_REPLACE\_INFO structures](../structure/find_replace_info).
 
-_pBatchGrepInfo_
+`pBatchGrepInfo`
 
 Specifies a pointer to the [BATCH\_GREP\_INFO structure](../structure/batch_grep_info).
 

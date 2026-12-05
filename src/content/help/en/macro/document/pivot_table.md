@@ -16,19 +16,19 @@ document.PivotTable iRow, iColumn, iValue, nFlags, strSortRow, nSortRowFlags, st
 
 ## Parameters
 
-_iRow_
+`iRow`
 
 Specifies the index of the column of the CSV document to be extended to the rows in a new pivot table.
 
-_iColumn_
+`iColumn`
 
 Specifies the index of the column of the CSV document to be extended to the columns in a new pivot table.
 
-_iValue_
+`iValue`
 
 Specifies the index of the column of the CSV document to be extended to the values in a new pivot table.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of following values.
 
@@ -42,7 +42,7 @@ Specifies a combination of following values.
 | eePivotTotalRows | Displays the total row values. |
 | eePivotTotalColumns | Displays the total column values. |
 
-_strSortRow_
+`strSortRow`
 
 Specifies a string containing a flag to be applied to the row. If this is empty or omitted, no sort will be performed.
 
@@ -77,9 +77,9 @@ For example:
 | A+ | Sorts text in ascending order. |
 | N- | Sorts numbers in descending order. |
 
-_nSortRowFlags_
+`nSortRowFlags`
 
-You can specify a combination of the following values to be applied to the row. These flags can be specified only if _strSortRow_ is not empty. This parameter can be omitted.
+You can specify a combination of the following values to be applied to the row. These flags can be specified only if `strSortRow` is not empty. This parameter can be omitted.
 
 |     |     |
 | --- | --- |
@@ -96,27 +96,27 @@ You can specify a combination of the following values to be applied to the row. 
 | eeSortStable | Use stable sort to maintain the relative order of identical records. Stable sorting is slower. |
 | eeSortStringSort | Hyphen and apostrophe are treated as normal characters. |
 
-_strSortColumn_
+`strSortColumn`
 
-Specifies a string containing a flag to be applied to the column. The format is the same as the _strSortRow_ parameter. If this is empty or omitted, no sort will be performed.
+Specifies a string containing a flag to be applied to the column. The format is the same as the `strSortRow` parameter. If this is empty or omitted, no sort will be performed.
 
-_nSortColumnFlags_
+`nSortColumnFlags`
 
-You can specify values to be applied to the column. These flags are the same as _nSortRowFlags_, and can be specified only if _strSortColumn_ is not empty. This parameter can be omitted.
+You can specify values to be applied to the column. These flags are the same as `nSortRowFlags`, and can be specified only if `strSortColumn` is not empty. This parameter can be omitted.
 
-_strLocale_
+`strLocale`
 
 Specifies the locale used for sorting, for example: "en-US". If this is empty or omitted, the locale specified in the "Sort" tab in the Customize dialog box is used.
 
-_strTotalRowLabel_
+`strTotalRowLabel`
 
-Specifies the heading label for the total row values. This parameter is used only if `eePivotTotalRows` is specified in the _nFlags_ parameter.
+Specifies the heading label for the total row values. This parameter is used only if `eePivotTotalRows` is specified in the `nFlags` parameter.
 
-_strTotalColLabel_
+`strTotalColLabel`
 
-Specifies the heading label for the total column values. This parameter is used only if `eePivotTotalColumns` is specified in the _nFlags_ parameter.
+Specifies the heading label for the total column values. This parameter is used only if `eePivotTotalColumns` is specified in the `nFlags` parameter.
 
-_nDecimalPlaces_
+`nDecimalPlaces`
 
 Specifies the decimal places of the values.
 

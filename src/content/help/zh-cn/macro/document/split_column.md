@@ -16,25 +16,25 @@ document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimi
 
 ## Parameters
 
-_strColumns_
+`strColumns`
 
 指定一个字符串，该字符串包含用逗号分隔的，从 1 开始的索引的列。例如，"1,3,5" 表示列 1，3，和 5。指定的列会被拆分。
 
-_strSeparator_
+`strSeparator`
 
 在拆分列时，将一个字符串指定为分隔符。此参数不能为空。
 
-_nType_
+`nType`
 
 您可以指定以下值之一。 如果省略，则默认使用 eeSplitIntoColumns。
 
 |     |     |
 | --- | --- |
-| eeSplitIntoColumns | 按分隔符拆分从 _iColumn1_ 到 _iColumn2_ 的列并将其放到右边的列中。 |
-| eeSplitIntoLines | 按分隔符拆分从 _iColumn1_ 到 _iColumn2_ 的列并将其放到下方的行中。 |
-| eeSplitIntoNone | 不拆分但按分隔符在从 _iColumn1_ 到 _iColumn2_ 的列中排序或删除重复字符串。 |
+| eeSplitIntoColumns | 按分隔符拆分从 `iColumn1` 到 `iColumn2` 的列并将其放到右边的列中。 |
+| eeSplitIntoLines | 按分隔符拆分从 `iColumn1` 到 `iColumn2` 的列并将其放到下方的行中。 |
+| eeSplitIntoNone | 不拆分但按分隔符在从 `iColumn1` 到 `iColumn2` 的列中排序或删除重复字符串。 |
 
-_strSortType_
+`strSortType`
 
 指定包含标志的字符串。如果为空或省略，则拆分后将不执行任何排序。
 
@@ -71,13 +71,13 @@ option：从下表中选择一种排序选项：
 | A+ | 按升序对文本进行排序。 |
 | N- | 按降序对数字进行排序。 |
 
-_nFlags_
+`nFlags`
 
-你可以指定以下值的组合。要删除重复的拆分字符串，必须指定eeRemoveDuplicates。仅当 _strSortType_ 不为空时，才能指定其他标志。 此参数可以省略。
+你可以指定以下值的组合。要删除重复的拆分字符串，必须指定eeRemoveDuplicates。仅当 `strSortType` 不为空时，才能指定其他标志。 此参数可以省略。
 
 |     |     |
 | --- | --- |
-| eeDontDiscardExtra | 当 _nLimit_ 不为 0 时，不丢弃多余的拆分字符串。 |
+| eeDontDiscardExtra | 当 `nLimit` 不为 0 时，不丢弃多余的拆分字符串。 |
 | eeRemoveDuplicates | 删除重复的拆分字符串。 |
 | eeSortBinaryComparison | 用忽略区域设置信息的快速二进制排序算法进行排序。 |
 | eeSortDigitsAsNumbers | 即使按字母顺序排序，数字也会按数字大小进行排序。前导负号和前导小数点不属于数字。 |
@@ -92,11 +92,11 @@ _nFlags_
 | eeSortStable | 使用稳定排序来维持相同记录的相对顺序。稳定排序的速度会较慢。 |
 | eeSortStringSort | 连字符和撇号被视为普通字符。 |
 
-_nLimit_
+`nLimit`
 
 指定每个单元格的最大拆分次数。如果省略或指定 0，则此方法将不限制拆分次数。
 
-_strLocale_
+`strLocale`
 
 指定排序的区域设置信息，例如："en-US"。如果该值为空或被省略，将使用在自定义对话框中“排序”选项卡上指定的区域设置。
 

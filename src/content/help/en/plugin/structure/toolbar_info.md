@@ -23,23 +23,23 @@ typedef struct _TOOLBAR_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 Size of this data structure, in bytes. Set this member to sizeof( TOOLBAR\_INFO ) before sending the TOOLBAR\_INFO message.
 
-_hwndRebar_
+`hwndRebar`
 
 EmEditor stores the handle to the rebar window when the toolbar is created inside the EE\_TOOLBAR\_OPEN message handler.
 
-_hwndClient_
+`hwndClient`
 
 Specifies the handle to the client toolbar window.
 
-_pszTitle_
+`pszTitle`
 
 Specifies a title string for the toolbar.
 
-_nMask_
+`nMask`
 
 Specifies a combination of the following values.
 
@@ -57,11 +57,11 @@ Specifies a combination of the following values.
 | TIM\_BAND | nBand parameter is valid. |
 | TIM\_PLUG\_IN\_CMD\_ID | wPlugInCmdID parameter is valid. |
 
-_nID_
+`nID`
 
 Specifies an ID for the toolbar.
 
-_nFlags_
+`nFlags`
 
 The reason that the toolbar is closed.
 
@@ -70,31 +70,31 @@ The reason that the toolbar is closed.
 | 0 | The toolbar is closed by a user. |
 | CLOSED\_FRAME\_WINDOW | The frame window is being closed. |
 
-_fStyle_
+`fStyle`
 
 Flags that specify the band style. Include RBBS\_HIDDEN to hide the toolbar. This parameter is identical to the fStyle parameter of the REBARBANDINFO structure.
 
-_cxMinChild_
+`cxMinChild`
 
 Minimum width of the child window, in pixels. This parameter is identical to the cxMinChild parameter of the REBARBANDINFO structure.
 
-_cyMinChild_
+`cyMinChild`
 
 Minimum height of the child window, in pixels. This parameter is identical to the cyMinChild parameter of the REBARBANDINFO structure.
 
-_cx_
+`cx`
 
 Length of the band, in pixels. This parameter is identical to the cx parameter of the REBARBANDINFO structure.
 
-_cxIdeal_
+`cxIdeal`
 
 Ideal width of the band, in pixels. This parameter is identical to the cxIdeal parameter of the REBARBANDINFO structure.
 
-_nBand_
+`nBand`
 
 Zero-based index of the location where the band will be inserted. If you set this parameter to -1, the rebar control will add the new band at the last location.
 
-_wPlugInCmdID_
+`wPlugInCmdID`
 
 The command ID of the plug-in.
 

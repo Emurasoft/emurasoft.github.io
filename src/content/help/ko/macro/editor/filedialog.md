@@ -16,7 +16,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 ## 매개 변수
 
-_nType_
+`nType`
 
 다음의 값 중 하나를 지정합니다.
 
@@ -25,7 +25,7 @@ _nType_
 | eeFileDialogOpen | 열기 대화 상자를 생성합니다. |
 | eeFileDialogSaveAs | 다른 이름으로 저장 대화 상자를 생성합니다. |
 
-_nFlags_
+`nFlags`
 
 선택 사항입니다. 다음의 값들의 결합을 지정합니다.
 
@@ -44,12 +44,12 @@ _nFlags_
 | eeFileDialogPathMustExist | 사용자가 유효한 경로와 파일 이름만을 입력할수 있도록 지정합니다. |
 | eeFileDialogShareAware | 기능이 네트워크 공유 위반 때문에 실패한 경우, 오류를 무시하고 대화상자가<br> 선택된 파일 이름을 반환하도록 지정합니다. |
 
-_strTitle_
+`strTitle`
 
 선택 사항입니다. 대화 상자의 제목을 지정합니다. 빈 문자열인 경우, 기본 제목
 (**열기** 또는 **다른 이름으로 저장**)이 사용됩니다.
 
-_strFilter_
+`strFilter`
 
 선택 사항입니다. 필터를 지정합니다. 문자열을 반드시 다음과 같은 형식이어야 합니다:
 
@@ -57,19 +57,19 @@ _strFilter_
 
 빈 문자열인 경우, 필터가 사용되지 않습니다.
 
-_nDefFilterIndex_
+`nDefFilterIndex`
 
 선택 사항입니다. 처음에 선택한 필터의 한 기본 색인을 지정합니다.
 
-_strDefPath_
+`strDefPath`
 
 선택 사항입니다. 처음에 선택한 경로를 지정합니다.
 
-_strDefFolder_
+`strDefFolder`
 
 선택 사항입니다. 처음에 선택한 폴더를 지정합니다.
 
-_strDefExt_
+`strDefExt`
 
 선택 사항입니다. 기본 파일 확장자를 지정합니다.
 

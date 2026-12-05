@@ -16,7 +16,7 @@ Sleep nMilliseconds
 
 ## 参数
 
-_nMilliseconds_
+`nMilliseconds`
 
 指定以毫秒为单位的暂停时间。
 

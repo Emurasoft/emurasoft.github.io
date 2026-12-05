@@ -9,11 +9,11 @@ Editor_Free( HWND hwnd, ATOM atom );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the character code by Unicode to be queried.
 
-_atom_
+`atom`
 
 Specifies the atom of an specified plug-in file name.
 

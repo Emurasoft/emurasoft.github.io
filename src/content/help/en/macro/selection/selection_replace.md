@@ -16,22 +16,22 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 
 ## Parameters
 
-_strFind_
+`strFind`
 
 Specifies a string to search for. If eeExFindNumberRange is specified, this string is a number range in interval notation.
 
-_strReplace_
+`strReplace`
 
 Specifies a string to replace with.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values:
 
 |     |     |
 | --- | --- |
 | eeFindAround | Moves to the start of the document when reaches the end of the document. |
-| eeFindExtract | If eeExFindInsertColumn is not specified in _nExFlags_, this method extracts find results to a new document using a regular expression. eeFindReplaceRegExp must be specified in nFlags, and _strReplace_ must not be empty.<br>If eeExFindInsertColumn is specified in _nExFlags_, a CSV document must be active, and one or more columns must be selected. Moreover, if eeFindReplaceRegExp is not specified in _nFlags_, the method inserts a new column with the matched strings. if eeFindReplaceRegExp is specified in _nFlags_, the method inserts a new column with the replacement expressions using a regular expression. |
+| eeFindExtract | If eeExFindInsertColumn is not specified in `nExFlags`, this method extracts find results to a new document using a regular expression. eeFindReplaceRegExp must be specified in nFlags, and `strReplace` must not be empty.<br>If eeExFindInsertColumn is specified in `nExFlags`, a CSV document must be active, and one or more columns must be selected. Moreover, if eeFindReplaceRegExp is not specified in `nFlags`, the method inserts a new column with the matched strings. if eeFindReplaceRegExp is specified in `nFlags`, the method inserts a new column with the replacement expressions using a regular expression. |
 | eeFindMatchDotNL | The regular expression "." can match newline characters. |
 | eeFindOutput | Displays the extract results as a list in the Output Bar. Must combine with eeFindExtract. |
 | eeFindReplaceCase | Matches cases. |
@@ -46,7 +46,7 @@ Specifies a combination of the following values:
 | eeReplaceAll | Replaces all at once. |
 | eeReplaceSelOnly | Replaces only in the selection. (same as eeFindReplaceSelOnly) |
 
-_nExFlags_
+`nExFlags`
 
 Specifies a combination of the following values. However, only one of eeExFindRegexBoost, eeExFindRegexOnigmo, and eeExFindRegexOnigmoPerl can be specified. If none of them is specified, the default regular expression engine is used.
 

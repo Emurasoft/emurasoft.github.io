@@ -10,7 +10,7 @@ lParam = (LPARAM) (LPCSTR) szStatus;
 
 ## 参数
 
-_szStatus_
+`szStatus`
 
 指定要显示在状态栏上的消息文本。
 

@@ -8,11 +8,11 @@ Editor_DoIdle( HWND hwnd, BOOL bResetTab );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_bResetTab_
+`bResetTab`
 
 刷新标签页。
 

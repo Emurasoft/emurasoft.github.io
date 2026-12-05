@@ -16,7 +16,7 @@ sData = clipboardData.getData( sDataFormat, iPos )
 
 ## 参数
 
-_sDataFormat_
+`sDataFormat`
 
 指定一个或多个下列数据格式值的字符串。
 
@@ -27,9 +27,9 @@ _sDataFormat_
 | BoxText | 指定框文本格式。 |
 | html | 指定 HTML 格式。 |
 
-_iPos_
+`iPos`
 
-可选项。在剪贴板记录中指定位置如果你想要检索旧的剪贴板记录。如果该参数值是 -1 或被省略，当前数据会被检索。该值必须是 0 或 -1 如果 "html" 被指定为 _sDataFormat_ 参数。
+可选项。在剪贴板记录中指定位置如果你想要检索旧的剪贴板记录。如果该参数值是 -1 或被省略，当前数据会被检索。该值必须是 0 或 -1 如果 "html" 被指定为 `sDataFormat` 参数。
 
 ## 示例
 

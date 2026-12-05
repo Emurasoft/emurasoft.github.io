@@ -16,7 +16,7 @@ list.Export strFileName
 
 ## パラメーター
 
-_strFileName_
+`strFileName`
 
 TSV ファイルの完全パスを含むファイル名を指定します。
 

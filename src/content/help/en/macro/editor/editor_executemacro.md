@@ -16,18 +16,18 @@ nResult = editor.ExecuteMacro( strMacroFileName, nFlags )
 
 ## Parameters
 
-_strMacroFileName_
+`strMacroFileName`
 
 Specifies the path and file name of the macro file you want to run, or a macro text on memory that you want to run.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 
 |     |     |
 | --- | --- |
-| eeRunFile | The _strMacroFileName_ parameter specifies the path and file name of the macro file. |
-| eeRunText | The _strMacroFileName_ parameter specifies a macro text on memory. |
+| eeRunFile | The `strMacroFileName` parameter specifies the path and file name of the macro file. |
+| eeRunText | The `strMacroFileName` parameter specifies a macro text on memory. |
 | eeMacroLangJScript | The macro is JScript. |
 | eeMacroLangV8 | The macro is V8. |
 | eeMacroLangVBScript | The macro is VBScript. |

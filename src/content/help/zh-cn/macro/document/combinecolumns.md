@@ -16,28 +16,28 @@ document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCom
 
 ## 参数
 
-_iColumn1_
+`iColumn1`
 
 指定要合并的首列。
 
-_iColumn2_
+`iColumn2`
 
 指定要合并的最后一列。
 
-_nFlags_
+`nFlags`
 
 你可以指定以下值之一。如果省略，则会用 eeColumnConcat。
 
 | 值 | 含义 |
 | --- | --- |
-| eeColumnConcat | 连接从 _iColumn1_ 到 _iColumn2_ 的列，可以选择使用 _pszInsert_ 作为分隔符。 |
-| eeColumnCoalesce | 用第一个非空置把从 _iColumn1_ 到 _iColumn2_ 的列合并为一列。 |
+| eeColumnConcat | 连接从 `iColumn1` 到 `iColumn2` 的列，可以选择使用 `pszInsert` 作为分隔符。 |
+| eeColumnCoalesce | 用第一个非空置把从 `iColumn1` 到 `iColumn2` 的列合并为一列。 |
 
-_strInsert_
+`strInsert`
 
 当连接列时，指定一个字符串作为分隔符。如果省略，则会用空字符串。
 
-_strSortType_
+`strSortType`
 
 指定包含标志的字符串。如果此项为空或省略，则不会执行排序。
 
@@ -74,9 +74,9 @@ option: 从下表中选择一种排序选项：
 | A+ | 按升序对文本进行排序。 |
 | N- | 按降序对数字进行排序。 |
 
-_nCombineFlags_
+`nCombineFlags`
 
-你可以指定以下值的组合。要删除重复字符串，一定要指定 eeRemoveDuplicates。仅当 _strSortType_ 不为空时，才能指定其他标志。不能省略此参数。
+你可以指定以下值的组合。要删除重复字符串，一定要指定 eeRemoveDuplicates。仅当 `strSortType` 不为空时，才能指定其他标志。不能省略此参数。
 
 |     |     |
 | --- | --- |
@@ -96,7 +96,7 @@ _nCombineFlags_
 | eeSortStable | 使用稳定排序来维持相同记录的相对顺序。稳定排序的速度会较慢。 |
 | eeSortStringSort | 连字符和撇号被视为普通字符。 |
 
-_strLocale_
+`strLocale`
 
 指定用于排序的区域设置，例如："en-US"。如果该值为空或被省略，将使用在自定义对话框中“排序”页面上指定的区域设置。
 

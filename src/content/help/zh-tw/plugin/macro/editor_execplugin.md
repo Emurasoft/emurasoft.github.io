@@ -8,15 +8,15 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或方塊架的視窗控制代碼。
 
-_pszName_
+`pszName`
 
 指定外掛程式檔案名。
 
-_nFlags_
+`nFlags`
 
 指定一個下列值的組合。PLUGIN\_FLAG\_EXEC\_COMMAND，PLUGIN\_FLAG\_USER\_MSG，和 PLUGIN\_FLAG\_QUERY\_STATUS 一定要專門指定。
 
@@ -27,11 +27,11 @@ _nFlags_
 | PLUGIN\_FLAG\_QUERY\_STATUS | 檢索外掛程式狀態。如果指定該值，那么忽略 wParam 和 lParam 參數。 |
 | PLUGIN\_FLAG\_ABSOLUTE\_PATH | pszName 包含檔案的完整路徑。如果不指定這個標志，外掛程式一定要在預設外掛程式資料夾中，即 EmEditor 安裝資料夾中的 PlugIns 子資料夾中。 |
 
-_wParam_
+`wParam`
 
 指定第一個送至外掛程式的參數。參數的含義取決于外掛程式。
 
-_lParam_
+`lParam`
 
 指定第二個送至外掛程式的參數。參數的含義取決于外掛程式。
 

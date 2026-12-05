@@ -16,19 +16,19 @@ wnd.SetPosition x, y, width, height
 
 ## 参数
 
-_x_
+`x`
 
 以像素为单位指定窗口的水平位置。
 
-_y_
+`y`
 
 以像素为单位指定窗口的垂直位置。
 
-_width_
+`width`
 
 以像素为单位指定窗口的宽度。
 
-_height_
+`height`
 
 以像素为单位指定窗口的高度。
 

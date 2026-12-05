@@ -10,7 +10,7 @@ lParam = (LPARAM) (FIND_REGEX_INFO*) pFindRegexInfo;
 
 ## 參數
 
-_pFindRegexInfo_
+`pFindRegexInfo`
 
 Pointer to the [FIND\_REGEX\_INFO structure](../structure/find_regex_info).
 

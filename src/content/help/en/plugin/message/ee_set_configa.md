@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 ## Parameters
 
-_szConfigName_
+`szConfigName`
 
 Specifies a configuration by an ANSI string.
 

@@ -9,11 +9,11 @@ Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocumen
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 
@@ -49,16 +49,16 @@ Specifies a combination of the following values.
 | COMPARE\_TILE\_HORZ | Tiles documents horizontally. |
 | COMPARE\_TILE\_VERT | Tiles documents vertically. |
 
-_pszDocument1_
+`pszDocument1`
 
 Specifies the string to identify the first document. This value can be a file name, file name with the full path, or a colon (:) followed by the index of the document in the current group. For
 example, "filename.csv", "C:\\data\\filename.csv", or ":2".
 
-_pszDocument2_
+`pszDocument2`
 
 Specifies the string to identify the second document. The format of this value is the same as pszDocument1.
 
-_pszResultFileName_
+`pszResultFileName`
 
 If COMPARE\_GENERATE\_REPORT is specified in the nFlags parameter, EmEditor saves a comparison report as the specified file name.
 

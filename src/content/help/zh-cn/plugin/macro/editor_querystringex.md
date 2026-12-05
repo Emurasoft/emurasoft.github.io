@@ -8,11 +8,11 @@ Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlag
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nCmdID_
+`nCmdID`
 
 指定一个表示要执行的命令 ID 的整数。只能使用下列命令。详细信息请访问
 **[命令参考](../../cmd/index)**。
@@ -29,15 +29,15 @@ _nCmdID_
 | 7680 到 7680 + 255 | [**要保存的编码列表**](../../cmd/file/file_save_defined) | 编码名称 |
 | 9216 到 9216 + 1023 | **[宏列表命令](../../cmd/macros/macro1)** | 宏路径和名称 |
 
-_pBuf_
+`pBuf`
 
 指定用于检索字符串的缓冲区。
 
-_cchBuf_
+`cchBuf`
 
 指定以字符为单位的缓冲区大小。
 
-_nFlags_
+`nFlags`
 
 指定以下值之一。
 

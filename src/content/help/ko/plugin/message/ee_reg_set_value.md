@@ -11,7 +11,7 @@ wParam = 0;
 
 ## 매개 변수
 
-_pRegSetValueInfo_
+`pRegSetValueInfo`
 
 [REG\_SET\_VALUE\_INFO 구조](../structure/reg_set_value_info) 에 대한 포인터입니다.
 

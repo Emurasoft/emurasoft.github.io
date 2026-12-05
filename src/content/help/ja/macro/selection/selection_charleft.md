@@ -16,11 +16,11 @@ document.selection.CharLeft [ bExtend [, nCount ] ]
 
 ## パラメーター
 
-_bExtend_
+`bExtend`
 
 省略可能。選択範囲を解除するかどうかを指定します。省略すると、選択範囲を解除して移動します。
 
-_nCount_
+`nCount`
 
 省略可能。左に移動する文字数を指定します。省略すると、1 文字だけ左に移動します。0 より小さい数を指定すると、 [CharRight メソッド](selection_charright) のように動作します。0 を指定すると、1 を指定したように動作します。
 

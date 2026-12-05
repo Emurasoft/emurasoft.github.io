@@ -16,7 +16,7 @@ list.Remove Index
 
 ## 參數
 
-_Index_
+`Index`
 
 指定以 1 為基準的整數為該項目的索引。
 

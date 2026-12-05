@@ -16,15 +16,15 @@ str = document.GetCell( yLine, iColumn, flags )
 
 ## パラメーター
 
-_yLine_
+`yLine`
 
 取得するテキストの行番号を指定します。
 
-_iColumn_
+`iColumn`
 
 取得するテキストの列のインデックスを指定します。
 
-_flags_
+`flags`
 
 次のいずれかの値を指定します。
 

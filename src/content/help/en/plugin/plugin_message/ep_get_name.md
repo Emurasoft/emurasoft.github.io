@@ -11,16 +11,16 @@ lParam = szName;
 
 ## Parameters
 
-_hwndParent_
+`hwndParent`
 
 The window handle of the Plug-ins Settings dialog box.
 
-_cb_
+`cb`
 
 Specifies the maximum number of characters to copy to the buffer, including
 the NULL character.
 
-_szName_
+`szName`
 
 Pointer to the buffer that will receive the text.
 

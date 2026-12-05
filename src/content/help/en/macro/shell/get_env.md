@@ -16,7 +16,7 @@ str = shell.GetEnv( strName )
 
 ## Parameters
 
-_strName_
+`strName`
 
 The name of the environment variable.
 

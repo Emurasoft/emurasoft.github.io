@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Specifies the pointer to the [CONVERT\_INFO](../structure/convert_info) structure.
 

@@ -16,11 +16,11 @@ shell.SetFileAttributes strFile, nAttr
 
 ## Parameters
 
-_strFile_
+`strFile`
 
 The full path and name of a file or folder to set the attributes.
 
-_nAttr_
+`nAttr`
 
 A combination of the following values.
 

@@ -11,7 +11,7 @@ lParam = (LPARAM) (FIND_REGEX_INFO*) pFindRegexInfo;
 
 ## 매개 변수
 
-_pFindRegexInfo_
+`pFindRegexInfo`
 
 [FIND\_REGEX\_INFO 구조](../structure/find_regex_info) 에 대한 포인터입니다.
 

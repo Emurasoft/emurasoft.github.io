@@ -8,11 +8,11 @@ Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_bNeedAlways_
+`bNeedAlways`
 
 If this parameter is TRUE, EE\_GET\_SEL\_TYPE returns the type of selection status even if none is selected. If this parameter is FALSE, EE\_GET\_SEL\_TYPE returns SEL\_TYPE\_NONE if none is selected.
 

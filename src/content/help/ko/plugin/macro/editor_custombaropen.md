@@ -9,7 +9,7 @@ Editor_CustomBarOpen( HWND hwnd, CUSTOM_BAR_INFO* pCustomBarInfo );
 
 ## 매개 변수
 
-_pCustomBarInfo_
+`pCustomBarInfo`
 
 [CUSTOM\_BAR\_INFO 구조](../structure/custom_bar_info) 에 대한 포인터
 입니다.

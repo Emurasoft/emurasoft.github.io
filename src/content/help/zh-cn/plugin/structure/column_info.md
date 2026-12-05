@@ -11,11 +11,11 @@ typedef struct _COLUMN_INFO {
 
 ## 字段
 
-_iCol_
+`iCol`
 
 指定要排序的列。
 
-_nFlags_
+`nFlags`
 
 指定下列值的组合。
 

@@ -12,11 +12,11 @@ Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pGrepInfo_
+`pGrepInfo`
 
 Specifies a pointer to the [GREP\_INFO\_EX Structure](../structure/grep_info_ex).
 

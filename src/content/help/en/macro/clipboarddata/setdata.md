@@ -16,7 +16,7 @@ bSuccess = clipboardData.setData( sDataFormat, sData, iPos )
 
 ## Parameters
 
-_sDataFormat_
+`sDataFormat`
 
 String that specifies one or more of the following data format values.
 
@@ -26,11 +26,11 @@ String that specifies one or more of the following data format values.
 | LineText | Specifies the line text format. |
 | BoxText | Specifies the box text format. |
 
-_sData_
+`sData`
 
 Specifies text data as string.
 
-_iPos_
+`iPos`
 
 Optional. Specifies the position in the Clipboard history if you want to set older clipboard data. If this is zero or omitted, the current data is assigned.
 

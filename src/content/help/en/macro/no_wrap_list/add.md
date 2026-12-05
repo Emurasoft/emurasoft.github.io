@@ -16,11 +16,11 @@ list.Add sName, bEnabled
 
 ## Parameters
 
-_sName_
+`sName`
 
 Specifies the name of the item to add.
 
-_bEnabled_
+`bEnabled`
 
 Specifies whether the item is enabled.
 

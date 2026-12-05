@@ -16,7 +16,7 @@ document.selection.ChangeCase nFlags
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Specifies one of the following values:
 

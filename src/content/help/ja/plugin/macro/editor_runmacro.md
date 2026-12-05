@@ -8,11 +8,11 @@ Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszM
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値のいずれかを指定します。
 
@@ -21,7 +21,7 @@ _nFlags_
 | RUN\_FILE | pszMacroFile パラメーターは有効です。 |
 | RUN\_TEXT | pszText パラメーターは有効です。 |
 
-_nDefMacroLang_
+`nDefMacroLang`
 
 次の値の組み合わせを指定します。
 
@@ -33,27 +33,27 @@ _nDefMacroLang_
 | MACRO\_LANG\_UNKNOWN | マクロ言語は不明です。 |
 | MACRO\_SYNC\_ONLY | マクロを同期実行します。 |
 
-_pszMacroFile_
+`pszMacroFile`
 
 起動したいマクロ ファイルのパスと名前を指定します。
 
-_pszText_
+`pszText`
 
 起動したいメモリのマクロ テキストを指定します。
 
-_pptOrgPos_
+`pptOrgPos`
 
 マクロの既定位置を指定します。
 
-_pptCodePos_
+`pptCodePos`
 
 マクロのコード位置を指定します。
 
-_pptErrorPos_
+`pptErrorPos`
 
 マクロのエラー位置を受信します。
 
-_phstrResult_
+`phstrResult`
 
 マクロが戻る出力文字列へのハンドルを受信します。発信者が GlobalFree 機能を使用することでこのハンドルをフリーにできます。
 

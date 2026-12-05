@@ -16,7 +16,7 @@ point = document.SerialToLogical( nSerialPos )
 
 ## Parameters
 
-_nSerialPos_
+`nSerialPos`
 
 Specifies the serial position, which is one-based index of the character from the beginning of the entire text.
 

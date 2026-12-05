@@ -9,15 +9,15 @@ Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nCmdID_
+`nCmdID`
 
 実行するIDの [コマンドID](../cmdid/index) を指定します。
 
-_pbChecked_
+`pbChecked`
 
 チェックされた状態かを示します。
 

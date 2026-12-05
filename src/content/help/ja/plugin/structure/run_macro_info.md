@@ -18,19 +18,19 @@ typedef struct _RUN_MACRO_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のバイトのサイズ。 [EE\_RUN\_MACRO](../message/ee_run_macro) メッセージを送る前にこのメンバーを sizeof( RUN\_MACRO\_INFO ) に設定します。
 
-_pszMacroFile_
+`pszMacroFile`
 
 起動したいマクロ ファイルのパスとファイル名を指定します。
 
-_pszText_
+`pszText`
 
 起動したいメモリのマクロ テキストを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値のいずれかを指定します。
 
@@ -39,7 +39,7 @@ _nFlags_
 | RUN\_FILE | pszMacroFile パラメーターは有効です。 |
 | RUN\_TEXT | pszText パラメーターは有効です。 |
 
-_nDefMacroLang_
+`nDefMacroLang`
 
 次の値の組み合わせを指定します。
 
@@ -51,19 +51,19 @@ _nDefMacroLang_
 | MACRO\_LANG\_UNKNOWN | マクロ言語は不明です。 |
 | MACRO\_SYNC\_ONLY | マクロを同期実行します。 |
 
-_ptOrgPos_
+`ptOrgPos`
 
 マクロの既定位置を指定します。
 
-_ptCodePos_
+`ptCodePos`
 
 マクロのコード位置を指定します。
 
-_ptErrorPos_
+`ptErrorPos`
 
 マクロのエラー位置を指定します。
 
-_hstrResult_
+`hstrResult`
 
 出力。マクロが戻る出力の文字列へのハンドルを受信します。発信者は GlobalFree 機能を使用して、このハンドルをフリーにすることができます。
 

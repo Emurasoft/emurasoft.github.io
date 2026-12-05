@@ -9,7 +9,7 @@ Editor_GetClipPos( HWND hwnd );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 

@@ -16,7 +16,7 @@ wndChild = wnd.FindWindowByID( id )
 
 ## 参数
 
-_id_
+`id`
 
 指定窗口标识符。
 

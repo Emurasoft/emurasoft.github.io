@@ -8,11 +8,11 @@ Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pTipInfo_
+`pTipInfo`
 
 指針指向 [TIP\_INFO](../structure/tip_info) 結構。
 

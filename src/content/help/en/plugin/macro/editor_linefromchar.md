@@ -12,11 +12,11 @@ Editor_LineFromChar( HWND hwnd, int nLogical, UINT nSerialIndex );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nLogical_
+`nLogical`
 
 Specify one of the following values.
 
@@ -26,7 +26,7 @@ Specify one of the following values.
 | POS\_LOGICAL\_A | Logical Coordinates (Count double-byte characters as two) |
 | POS\_LOGICAL\_W | Logical Coordinates (Count double-byte characters as one) |
 
-_nSerialIndex_
+`nSerialIndex`
 
 Specifies the character index of the character contained in the line whose
 number is to be retrieved. If this parameter is -1, EE\_LINE\_FROM\_CHAR
@@ -36,4 +36,4 @@ cursor).
 ## Return Values
 
 The return value is the zero-based line number of the line containing the
-character index specified by _nSerialIndex_.
+character index specified by `nSerialIndex`.

@@ -16,7 +16,7 @@ document.selection.ChangeCase nFlags
 
 ## 매개 변수
 
-_nFlags_
+`nFlags`
 
 다음의 값들 중 하나를 지정합니다:
 

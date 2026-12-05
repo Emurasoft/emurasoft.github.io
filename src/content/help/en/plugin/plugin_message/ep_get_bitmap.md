@@ -12,11 +12,11 @@ lParam = 0;
 
 ## Parameters
 
-_hwndParent_
+`hwndParent`
 
 The window handle of the EmEditor frame window.
 
-_flags_
+`flags`
 
 Specifies the bitmap size and color depth for a bitmap to retrieve. It is a
 combination of the following flags.

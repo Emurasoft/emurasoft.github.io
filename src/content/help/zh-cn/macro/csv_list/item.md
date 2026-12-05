@@ -16,7 +16,7 @@ doc = editor.CsvList.Item( Index )
 
 ## 示例
 
-_Index_
+`Index`
 
 将 Csv 对象的索引指定为基于 1 的整数。
 

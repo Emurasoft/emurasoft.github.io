@@ -10,11 +10,11 @@ lParam = (LPARAM) (LPSTR) szMessage;
 
 ## 参数
 
-_nBufLen_
+`nBufLen`
 
-用字符数指定缓冲区的大小，包括终止空字符。你能指定 0 如果 _szMessage_ 为空。如果缓冲区大小不够， _szMessage_ 不会检索任何字符串。
+用字符数指定缓冲区的大小，包括终止空字符。你能指定 0 如果 `szMessage` 为空。如果缓冲区大小不够， `szMessage` 不会检索任何字符串。
 
-_szMessage_
+`szMessage`
 
 指定要检索字符串的缓冲区。如果指定的是空 (NULL)，返回足够的缓冲区大小来检索字符串。
 

@@ -8,11 +8,11 @@ Editor_SetConfigW( HWND hwnd, LPCWSTR szConfigName );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_szConfigName_
+`szConfigName`
 
 用 Unicode 字符串指定一个配置。
 

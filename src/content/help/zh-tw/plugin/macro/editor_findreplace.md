@@ -8,11 +8,11 @@ HRESULT Editor_FindReplace( HWND hwnd, UINT64 nFlags, LPCWSTR pszFind, LPCWSTR p
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nFlags_
+`nFlags`
 
 \[in\] 指定一個下列值的組合。
 
@@ -42,19 +42,19 @@ _nFlags_
 | FLAG\_REPLACE\_ALL | 取代所有符合結果。 |
 | FLAG\_REPLACE\_SEL\_ONLY | 當被用 FLAG\_REPLACE\_ALL 指定時，僅在選區中取代。 |
 
-_pszFind_
+`pszFind`
 
 \[in\] 指定要搜索的字串。
 
-_pszReplace_
+`pszReplace`
 
 \[in\] 指定要取代的字串。如果不取代的話，這個值必須是 NULL 。
 
-_pnCount_
+`pnCount`
 
 \[out\] 指定指針指向接收符合次數的值，當 nFlags 包括 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT 或 FLAG\_FIND\_FILTER。
 
-_pnMatchedLines_
+`pnMatchedLines`
 
 \[out\] 指定指針指向接收符合行數的值當 nFlags 包括 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT 或 FLAG\_FIND\_FILTER。
 

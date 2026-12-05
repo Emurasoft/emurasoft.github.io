@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szFind;
 
 ## 參數
 
-_nFlags_
+`nFlags`
 
 您能從如下值中指定一個組合。
 
@@ -31,7 +31,7 @@ _nFlags_
 | FLAG\_FIND\_SAVE\_HISTORY | 為重復搜尋保存搜尋過的字符串。 |
 | FLAG\_FIND\_SELECT\_ALL | 選擇所有匹配的字符串。 |
 
-_szFind_
+`szFind`
 
 指定一個要搜尋的字符串。
 

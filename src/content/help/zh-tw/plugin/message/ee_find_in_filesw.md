@@ -15,15 +15,15 @@ lParam = (LPARAM) (FIND_REPLACE_INFO*) pBatchArray;
 
 ## 參數
 
-_pGrepInfo_
+`pGrepInfo`
 
 如果未指定批次搜索，則此參數指定指針指向 [GREP\_INFO\_EX 結構](../structure/grep_info_ex) 或 [GREP\_INFOW 結構](../structure/grep_infow)。較新的外掛程式應使用 [GREP\_INFO\_EX 結構](../structure/grep_info_ex)。
 
-_pBatchGrepInfo_
+`pBatchGrepInfo`
 
 如果指定了批次搜索，則此參數指定指針指向 [BATCH\_GREP\_INFO 結構](../structure/batch_grep_info)。
 
-_pBatchArray_
+`pBatchArray`
 
 如果指定了批次搜索，則此參數指定指針指向 [FIND\_REPLACE\_INFO 結構](../structure/find_replace_info) 的陣列。
 

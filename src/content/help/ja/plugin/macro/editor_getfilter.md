@@ -8,23 +8,23 @@ Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int*
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pszFilter_
+`pszFilter`
 
 フィルター文字列を取得するバッファーを指定します。
 
-_cchFilter_
+`cchFilter`
 
 フィルター文字列を取得するバッファーのサイズを文字単位で指定します。
 
-_piColumn_
+`piColumn`
 
 取得するテキストの列のインデックスを格納する整数へのポインターを指定します。行全体から検索する場合、このインデックスは -1 になります。
 
-_pnFlags_
+`pnFlags`
 
 フラグを取得する 64-bit 整数へのポインターを指定します。取得されるフラグは次の値の組み合わせになります。
 
@@ -37,12 +37,12 @@ _pnFlags_
 | FLAG\_FIND\_ONLY\_WORD | 単語のみを検索します。 |
 | FLAG\_FIND\_REG\_EXP | 文字列を正規表現で指定します。 |
 
-_pxBegin_
+`pxBegin`
 
 検索したいテキストの開始位置が論理文字単位で指定されるインデックスを取得する整数へのポインターを指定します。テキストの最後から数えて \*pxEnd で指定する場合には -1
 になります。
 
-_pxEnd_
+`pxEnd`
 
 検索したいテキストの終了位置が論理文字単位で指定されるインデックスを取得する整数へのポインターを指定します。最後まで全部を検索する場合には -1
 になります。

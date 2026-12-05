@@ -16,19 +16,19 @@ document.SetCell( yLine, iColumn, str, flags )
 
 ## パラメーター
 
-_yLine_
+`yLine`
 
 行番号を指定します。
 
-_iColumn_
+`iColumn`
 
 列のインデックスを指定します。
 
-_str_
+`str`
 
 設定するテキストを指定します。
 
-_flags_
+`flags`
 
 次のいずれかの値を指定します。
 

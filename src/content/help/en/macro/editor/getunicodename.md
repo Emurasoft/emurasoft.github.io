@@ -16,7 +16,7 @@ strName = editor.GetUnicodeName( strChar )
 
 ## Parameters
 
-_strChar_
+`strChar`
 
 Specifies the source character or string.
 

@@ -11,7 +11,7 @@ lParam = (LPARAM) (GREP_INFOW) pGrepInfo;
 
 ## パラメーター
 
-_pGrepInfo_
+`pGrepInfo`
 
 [GREP\_INFOW 構造体](../structure/grep_infow) へのポインターを指定します。
 

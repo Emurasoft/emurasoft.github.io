@@ -12,11 +12,11 @@ lParam = (LPARAM) (POINT_PTR*) pptSelEnd;
 
 ## 매개 변수
 
-_pptSelStart_
+`pptSelStart`
 
 선택 영역의 시작 위치를 지정하는 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터입니다.
 
-_pptSelEnd_
+`pptSelEnd`
 
 선택 영역의 끝 위치를 지정하는 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터입니다.
 

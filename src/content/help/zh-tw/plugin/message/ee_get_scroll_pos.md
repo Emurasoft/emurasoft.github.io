@@ -12,7 +12,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 參數
 
-_pptPos_
+`pptPos`
 
 指針指向一個會接收滾動條位置的 [POINT\_PTR 結構](../structure/point_ptr)。
 

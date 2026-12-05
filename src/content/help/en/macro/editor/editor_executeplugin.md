@@ -16,11 +16,11 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 ## Parameters
 
-_strPluginFileName_
+`strPluginFileName`
 
 Specifies the plug-in file name.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values. eePluginExecuteCommand, eePluginUserMessage, and eePluginQueryStatus must be mutually exclusively specified.
 
@@ -31,11 +31,11 @@ Specifies a combination of the following values. eePluginExecuteCommand, eePlugi
 | eePluginQueryStatus | Retrieves the plug-in status. The nParam and strParam parameters are ignored when this is specified. |
 | eePluginAbsolutePath | The strPluginFileName contains the full path to the file. If this flag is not specified, the plug-in must exist in the default plug-in folder, which is PlugIns subfolder of the EmEditor install folder. |
 
-_nParam_
+`nParam`
 
 Specifies the integer parameter to send to the plug-in. The meaning of the parameter depends on each plug-in. If this is omitted, 0 is specified.
 
-_strParam_
+`strParam`
 
 Specifies the string parameter to send to the plug-in. The meaning of the parameter depends on each plug-in. If this is omitted, an empty string is specified.
 

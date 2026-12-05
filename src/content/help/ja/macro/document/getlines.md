@@ -16,7 +16,7 @@ nLines = document.GetLines( [ nFlags] )
 
 ## パラメーター
 
-_nFlags_
+`nFlags`
 
 省略可能。次の値を指定することができます。何も値が指定されていない場合は、論理座標が指定されることになります。
 

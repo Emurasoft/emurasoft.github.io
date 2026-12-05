@@ -8,11 +8,11 @@ Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValu
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_dwKey_
+`dwKey`
 
 用下列值之一來指定一個金鑰。EEREG\_CONFIG 和 EEREG\_EMEDITORPLUGIN 需要 pszConfig 參數來指定金鑰。
 
@@ -26,15 +26,15 @@ _dwKey_
 | EEREG\_EMEDITORPLUGIN | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) or eePlugins.ini\\\[(pszConfig)\] |
 | EEREG\_EMEDITORUSERS | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) or eeUsers.ini\\\[(pszConfig)\] |
 
-_pszConfig_
+`pszConfig`
 
 用一個額外的字串來指定金鑰當 EEREG\_CONFIG，EEREG\_EMEDITORPLUGIN，或 EEREG\_EMEDITORUSERS 被選取時。
 
-_pszValue_
+`pszValue`
 
 指定要檢索的值的名稱。
 
-_dwType_
+`dwType`
 
 按 lpData 參數用下列值之一來指定被指向的數據類型。
 
@@ -44,15 +44,15 @@ _dwType_
 | REG\_DWORD | 一個 32 位數字。 |
 | REG\_SZ | 一個以 null 結尾的 Unicode 字串。 |
 
-_lpData_
+`lpData`
 
 一個指標至接收指定值的數據的緩沖區。只有當數據是 REG\_BINARY 時，這個參數可以是 NULL。
 
-_lpcbData_
+`lpcbData`
 
 一個指標至一個變量，這個變量以位元為單位表示由 lpData 參數指定的緩沖區的大小。當函數返回時，這個變量包含被複製到 lpData 上的數據大小。
 
-_dwFlags_
+`dwFlags`
 
 該參數被預留，并且必須是零。
 

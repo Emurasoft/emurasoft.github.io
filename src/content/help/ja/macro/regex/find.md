@@ -16,7 +16,7 @@ match  = reg.Find( strText )
 
 ## パラメーター
 
-_strText_
+`strText`
 
 正規表現が検索される文字列を指定します。
 

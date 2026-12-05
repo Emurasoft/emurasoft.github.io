@@ -10,11 +10,11 @@ lParam = (LPARAM)(LPCWSTR)pszConfigName;
 
 ## パラメーター
 
-_nCmdID_
+`nCmdID`
 
 キーボード プロパティで最初に選択するコマンド ID を指定します。
 
-_pszConfigName_
+`pszConfigName`
 
 EmEditor が表示するキーボード プロパティの設定を指定します。
 

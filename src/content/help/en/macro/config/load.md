@@ -16,7 +16,7 @@ object.Load [ strName ]
 
 ## Parameters
 
-_strName_
+`strName`
 
 Optional. Specifies the name of the configuration to be loaded. If omitted, the name will not be changed.
 

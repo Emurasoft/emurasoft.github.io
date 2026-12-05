@@ -10,11 +10,11 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 ## 参数
 
-_pGetCellInfo_
+`pGetCellInfo`
 
 指针指向 [GET\_CELL\_INFO](../structure/get_cell_info) 结构。
 
-_szString_
+`szString`
 
 指针指向要接收文本的缓冲区。
 

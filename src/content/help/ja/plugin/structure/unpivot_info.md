@@ -15,27 +15,27 @@ typedef struct _UNPIVOT_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のサイズ、sizeof( UNPIVOT\_INFO )を指定します。
 
-_nFlags_
+`nFlags`
 
 使用されません。0 である必要があります。
 
-_pszSelect_
+`pszSelect`
 
 ピボット解除する列を選択する文字列を指定します。例: "2-5"、"3-"、"1,3,5"。このフィールドは空にすることができません。
 
-_pszAttrLabel_
+`pszAttrLabel`
 
 属性として作成される列のヘディングのラベルを指定します。
 
-_pszValueLabel_
+`pszValueLabel`
 
 値として作成される列のヘディングのラベルを指定します。
 
-_nFooter_
+`nFooter`
 
 フッターの行数を指定します。フッターの領域は変換されません。
 

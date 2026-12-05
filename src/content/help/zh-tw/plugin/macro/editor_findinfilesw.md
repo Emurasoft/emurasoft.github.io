@@ -9,11 +9,11 @@ Editor_FindInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pGrepInfo_
+`pGrepInfo`
 
 指定一個指標至 [GREP\_INFOW 結構](../structure/grep_infow)。
 

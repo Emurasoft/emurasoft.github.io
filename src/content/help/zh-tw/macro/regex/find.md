@@ -16,7 +16,7 @@ match  = reg.Find( strText )
 
 ## 參數
 
-_strText_
+`strText`
 
 指定要用規則運算式搜尋的字串。
 

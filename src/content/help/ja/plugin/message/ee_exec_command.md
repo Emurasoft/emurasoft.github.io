@@ -10,7 +10,7 @@ lParam = 0;
 
 ## パラメーター
 
-_nCmdID_
+`nCmdID`
 
 実行するIDの [コマンドID](../cmdid/index) を指定します。
 

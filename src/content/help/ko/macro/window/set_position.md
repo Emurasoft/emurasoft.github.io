@@ -16,19 +16,19 @@ wnd.SetPosition x, y, width, height
 
 ## 매개 변수
 
-_x_
+`x`
 
 창의 수평 위치를 픽셀로 지정합니다.
 
-_y_
+`y`
 
 창의 수직 위치를 픽셀로 지정합니다.
 
-_width_
+`width`
 
 창의 너비를 픽셀로 지정합니다.
 
-_height_
+`height`
 
 창의 높이를 픽셀로 지정합니다.
 

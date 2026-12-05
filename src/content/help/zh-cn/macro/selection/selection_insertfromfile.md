@@ -16,14 +16,14 @@ document.selection.InsertFromFile strFileName, nEncoding, nFlags
 
 ## 参数
 
-_strFileName_
+`strFileName`
 
 指定要打开的文件的完整路径以及名称。
-_nEncoding_
+`nEncoding`
 
 从[编码常数](../const/const_encoding)中选择或指定任何用于 Windows 操作系统的代码页。
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合:
 |     |     |

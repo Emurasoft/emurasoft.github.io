@@ -16,15 +16,15 @@ strAnswer = prompt( strMessage, strDefault, flags )
 
 ## Parameters
 
-_strMessage_
+`strMessage`
 
 Specifies a message to be displayed.
 
-_strDefault_
+`strDefault`
 
 Specifies a default string to be displayed in the text box.
 
-_flags_
+`flags`
 
 Optional. Specifies one of following values. If omitted, 0 is specified.
 

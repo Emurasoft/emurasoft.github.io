@@ -16,11 +16,11 @@ list.Add strName, strDelimiter
 
 ## Parameters
 
-_strName_
+`strName`
 
 Specifies a name.
 
-_strDelimiter_
+`strDelimiter`
 
 Specifies a delimiter.
 

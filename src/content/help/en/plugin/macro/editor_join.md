@@ -9,11 +9,11 @@ Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, L
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nFlags_
+`nFlags`
 
 You can specify a combination of the following values.
 
@@ -24,7 +24,7 @@ You can specify a combination of the following values.
 | JOIN\_FLAG\_INCLUDE\_ALL\_1 | All lines in the first document should be included in the output. The output document will contain empty cells if lines in the first document do not have matches. |
 | JOIN\_FLAG\_INCLUDE\_ALL\_2 | All lines in the second document should be included in the output. The output document will contain empty cells if lines in the second document do not have matches. |
 | JOIN\_FLAG\_MATCH\_CASE | Matches cases. |
-| JOIN\_FLAG\_SIMPLE\_JOIN | Merge two documents without comparing keys. If this is specified, _pszColumn1_ and _pszColumn2_ parameters are ignored. |
+| JOIN\_FLAG\_SIMPLE\_JOIN | Merge two documents without comparing keys. If this is specified, `pszColumn1` and `pszColumn2` parameters are ignored. |
 | JOIN\_FLAG\_IGNORE\_HEADINGS\_1 | Ignore headings in the first document so that headings from the first document are retained in the merged document. |
 | JOIN\_FLAG\_IGNORE\_HEADINGS\_2 | Ignore headings in the second document. |
 | JOIN\_FLAG\_CONTAIN | Key1 contains Key2. |
@@ -35,30 +35,30 @@ You can specify a combination of the following values.
 | JOIN\_FLAG\_FUZZY | Uses fuzzy matching. This flag cannot be combined with JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH, or JOIN\_FLAG\_MATCH\_SPLIT\_ONE. This flag makes the process slower. |
 | JOIN\_FLAG\_SWAP | Swaps Key1 and Key2 if JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH, or JOIN\_FLAG\_END\_WITH is also specified. |
 
-_pszDocument1_
+`pszDocument1`
 
 Specifies the string to identify the first document. This value can be a file name, file name with the full path, or a colon (:) followed by the index of the document in the current group. For
 example, "filename.csv", "C:\\data\\filename.csv", or ":2".
 
-_pszColumn1_
+`pszColumn1`
 
 Specifies the string to identify the key column of the first document. This value can be either the first line of the column or a colon (:) followed by the index of the
 column. For
 example, "first\_name" or ":5".
 
-_pszDocument2_
+`pszDocument2`
 
 Specifies the string to identify the second document. The format of this value is the same as pszDocument1.
 
-_pszColumn2_
+`pszColumn2`
 
 Specifies the string to identify the key column of the second document. The format of this value is the same as pszColumn1.
 
-_pszSelect_
+`pszSelect`
 
 Specifies the string to select which columns to include in the output document. For example, "file1.csv>column1,file2.csv>column2".
 
-_piDocument3_
+`piDocument3`
 
 This field will be filled with the index of the output document when the function returns. If this is NULL, this field will be ignored.
 

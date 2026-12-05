@@ -11,7 +11,7 @@ lParam = (LPARAM) (ACTIVE_STRING_INFO*) pInfo;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Pointer to the [ACTIVE\_STRING\_INFO](../structure/active_string_info) structure.
 

@@ -11,7 +11,7 @@ lParam = (LPARAM) (MANAGE_DUPLICATES_INFO*) pManageDuplicatesInfo;
 
 ## パラメーター
 
-_pManageDuplicatesInfo_
+`pManageDuplicatesInfo`
 
 [MANAGE\_DUPLICATES\_INFO 構造体](../structure/manage_duplicates_info) へのポインターを指定します。
 

@@ -16,7 +16,7 @@ shell.DeleteFolder strFolder
 
 ## 參數
 
-_strFolder_
+`strFolder`
 
 要刪除的資料夾的名稱。它可以在最後一個路徑組件中包含通配符。
 

@@ -10,11 +10,11 @@ Editor_Help( HWND hwnd, LPCTSTR szPageURL );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_szPageURL_
+`szPageURL`
 
 Specifies the URL of the Help page to display.
 

@@ -8,11 +8,11 @@ Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pColumnStruct_
+`pColumnStruct`
 
 指針指向 [COLUMN\_STRUCT](../structure/column_struct) 結構。
 

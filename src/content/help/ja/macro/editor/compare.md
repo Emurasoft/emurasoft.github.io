@@ -16,7 +16,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2, strResultFileName )
 
 ## パラメーター
 
-_nFlags_
+`nFlags`
 
 次の値を組み合わせて指定します。
 
@@ -52,15 +52,15 @@ _nFlags_
 | eeIgnoreNewlines | 改行コードの違いを無視します。 |
 | eeIgnoreTrailingSpaces | 行末の空白を無視します。 |
 
-_strDocument1_
+`strDocument1`
 
 第1文書を特定する文字列を指定します。この値は、ファイル名、完全パスの付いたファイル名、またはコロン (:) で始まる現在のグループ内の文書のインデックスになります。例えば、"filename.csv"、"C:\\data\\filename.csv" (JavaScript の場合は、"C:\\\\data\\\\filename.csv") 、または ":2" と指定することができます。strDocument1 と strDocument2 の両方が空の文字列の場合、EmEditor は最近使用された 2 個のファイルを選択します。
 
-_strDocument2_
+`strDocument2`
 
 第2文書を特定する文字列を指定します。この値のフォーマットは strDocument1 と同じです。
 
-_strResultFileName_
+`strResultFileName`
 
 nFlags パラメーターに COMPARE\_GENERATE\_REPORT が指定されていると、EmEditor は比較のレポートを指定するファイル名で保存します。
 

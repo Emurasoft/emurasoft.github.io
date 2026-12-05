@@ -9,11 +9,11 @@ Editor_SetClipPos( HWND hwnd, int iPos );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_iPos_
+`iPos`
 
 在剪貼簿記錄上指定新位置。
 

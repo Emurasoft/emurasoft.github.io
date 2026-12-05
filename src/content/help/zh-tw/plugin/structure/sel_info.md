@@ -15,19 +15,19 @@ typedef struct _SEL_INFO {
 
 ## 欄位
 
-_cbSize_
+`cbSize`
 
 必須指定 sizeof( SEL\_INFO )。
 
-_ptStart_
+`ptStart`
 
 指定所選內容的開始位置。
 
-_ptEnd_
+`ptEnd`
 
 指定所選內容的結束位置。
 
-_ptCaret_
+`ptCaret`
 
 指定所選內容的游標位置。
 

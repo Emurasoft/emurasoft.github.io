@@ -11,7 +11,7 @@ lParam = (LPARAM) (MATCH_REGEX_INFO*) pMatchRegexInfo;
 
 ## 매개 변수
 
-_pMatchRegexInfo_
+`pMatchRegexInfo`
 
 [MATCH\_REGEX\_INFO 구조](../structure/match_regex_info) 에 대한 포인터입니다.
 

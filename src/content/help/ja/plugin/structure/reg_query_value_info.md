@@ -17,11 +17,11 @@ typedef struct _REG_QUERY_VALUE_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のサイズをバイト数で指定します。sizeof( REG\_QUERY\_VALUE\_INFO ) を指定します。
 
-_dwKey_
+`dwKey`
 
 以下の値のいずれかを指定して、キーを指定します。EEREG\_CONFIG および EEREG\_EMEDITORPLUGIN には pszConfig パラメーターが必要です。
 
@@ -35,15 +35,15 @@ _dwKey_
 | EEREG\_EMEDITORPLUGIN | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) または eePlugins.ini\\\[(pszConfig)\] |
 | EEREG\_EMEDITORUSERS | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) または eeUsers.ini\\\[(pszConfig)\] |
 
-_pszConfig_
+`pszConfig`
 
 EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN または EEREG\_EMEDITORUSERS が選択されたとき、キーを指定するための追加の文字列を指定します。
 
-_pszValue_
+`pszValue`
 
 取得する値の名前を指定します。
 
-_dwType_
+`dwType`
 
 以下の値のいずれかを選択し、lpData パラメーターのデータの種類を指定します。
 
@@ -53,15 +53,15 @@ _dwType_
 | REG\_DWORD | 32 ビット数. |
 | REG\_SZ | ヌル文字で終了する Unicode 文字列 |
 
-_lpData_
+`lpData`
 
 値のデータを受け取るバッファーへのポインターです。このパラメーターは、データが REG\_BINARY の種類のときのみヌルにすることができます。
 
-_lpcbData_
+`lpcbData`
 
 lpData パラメーターで指定されたバッファーのサイズをバイト数で指定する変数へのポインターです。関数から戻ると、この変数には lpData に保存されたデータのサイズを保存します。
 
-_dwFlags_
+`dwFlags`
 
 このパラメーターは予約されており、0 を指定する必要があります。
 

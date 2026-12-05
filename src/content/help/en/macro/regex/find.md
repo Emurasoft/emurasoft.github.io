@@ -16,7 +16,7 @@ match  = reg.Find( strText )
 
 ## Parameters
 
-_strText_
+`strText`
 
 Specifies a string to search for the regular expression.
 

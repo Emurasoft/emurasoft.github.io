@@ -18,7 +18,7 @@ item.Flags = n
 
 ## Parameters
 
-_n_
+`n`
 
 Select a combination of the following values.
 

@@ -13,12 +13,12 @@ typedef struct _GET_CELL_INFO {
 
 ## フィールド
 
-_cch_
+`cch`
 
-[Editor\_GetCell](../macro/editor_getcell) インライン関数 ( [EE\_GET\_CELL](../message/ee_get_cell) メッセージ) で使用する場合、 [Editor\_GetCell マクロ](../macro/editor_getlinea) の _szString_ パラメーター、または [EE\_GET\_CELL メッセージ](../message/ee_get_linea) の _lParam_ パラメーターで、テキストを取得するバッファーに格納することができる文字列の文字数を終端 Null
-文字を含めて指定します。0 を指定すると、バッファーに必要な文字数を返すように指定することになります。 _iColumn_ フィールドが -1 の場合、この値は無視されます。 [Editor\_SetCell](../macro/editor_setcell) インライン関数 ( [EE\_SET\_CELL](../message/ee_set_cell) メッセージ) で使用する場合、この値は無視されます。
+[Editor\_GetCell](../macro/editor_getcell) インライン関数 ( [EE\_GET\_CELL](../message/ee_get_cell) メッセージ) で使用する場合、 [Editor\_GetCell マクロ](../macro/editor_getlinea) の `szString` パラメーター、または [EE\_GET\_CELL メッセージ](../message/ee_get_linea) の `lParam` パラメーターで、テキストを取得するバッファーに格納することができる文字列の文字数を終端 Null
+文字を含めて指定します。0 を指定すると、バッファーに必要な文字数を返すように指定することになります。 `iColumn` フィールドが -1 の場合、この値は無視されます。 [Editor\_SetCell](../macro/editor_setcell) インライン関数 ( [EE\_SET\_CELL](../message/ee_set_cell) メッセージ) で使用する場合、この値は無視されます。
 
-_flags_
+`flags`
 
 [Editor\_GetCell](../macro/editor_getcell) インライン関数 ( [EE\_GET\_CELL](../message/ee_get_cell) メッセージ) で使用する場合、次のいずれかの値を指定します。
 
@@ -36,10 +36,10 @@ _flags_
 | DONT\_QUOTE | 上の処理を行いません。 |
 | ALWAYS\_QUOTE | 常に引用符を追加します。 |
 
-_yLine_
+`yLine`
 
 取得したいテキストの行番号を指定します。
 
-_iColumn_
+`iColumn`
 
 取得したい列のインデックスを指定します。

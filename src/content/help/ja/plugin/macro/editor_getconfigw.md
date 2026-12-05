@@ -9,11 +9,11 @@ Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_szConfigName_
+`szConfigName`
 
 設定の名前を取得するバッファーを指定します。バッファーは、ヌル文字 ('\\0') を含めて MAX\_CONFIG\_NAME の長さ(文字数)を確保します。
 

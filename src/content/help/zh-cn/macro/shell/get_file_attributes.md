@@ -16,7 +16,7 @@ nAttr = shell.GetFileAttributes( strFile )
 
 ## 参数
 
-_strFile_
+`strFile`
 
 用于检索属性的文件或文件夹的完整路径和名称。
 

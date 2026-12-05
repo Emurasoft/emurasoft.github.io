@@ -16,7 +16,7 @@ doc = editor.CsvList.Item( Index )
 
 ## パラメーター
 
-_Index_
+`Index`
 
 Csv オブジェクトのインデックスを 1 から始まる整数として指定します。
 

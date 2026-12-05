@@ -13,15 +13,15 @@ typedef struct _REARRANGE_COLUMNS_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies sizeof( REARRANGE\_COLUMNS\_INFO ).
 
-_nSize_
+`nSize`
 
-Specifies the number of columns specified in the _piColumn_ field.
+Specifies the number of columns specified in the `piColumn` field.
 
-_piColumn_
+`piColumn`
 
 Specifies an array of integers, indicating the order of columns to be rearranged. For instance, "0, 2, 4" indicates the result will include the first, third, and fifth columns of the original CSV document.
 

@@ -16,7 +16,7 @@ xPos = document.selection.GetActivePointX( nFlags )
 
 ## 매개 변수
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정합니다:
 

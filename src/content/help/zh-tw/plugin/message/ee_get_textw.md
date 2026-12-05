@@ -10,11 +10,11 @@ lParam = (LPARAM) (LPWSTR) szBuffer;
 
 ## 參數
 
-_nBufferSize_
+`nBufferSize`
 
 緩衝區的容量，以 `WCHAR` 元素數表示，包含終止的空字元（null）所需的空間。
 
-_szBuffer_
+`szBuffer`
 
 指向接收文件文字之緩衝區的指標。
 

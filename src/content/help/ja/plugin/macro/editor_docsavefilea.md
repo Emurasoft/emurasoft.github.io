@@ -9,19 +9,19 @@ Editor_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_iDoc_
+`iDoc`
 
 対象となる文書の 0 を基底とするインデックスを指定します。-1 を指定すると、現在アクティブな文書を対象とします。
 
-_bReplace_
+`bReplace`
 
 名前をつけて保存する場合は TRUE を、コピーを保存する場合は FALSE を指定します。
 
-_szFileName_
+`szFileName`
 
 保存するファイル名をフルパスで指定します。
 

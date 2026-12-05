@@ -10,7 +10,7 @@ lParam = (LPARAM)0;
 
 ## 參數
 
-_bNeedAlways_
+`bNeedAlways`
 
 如果參數是 TRUE，EE\_GET\_SEL\_TYPE 返回選區狀態的類型，即使沒有選取。如果參數是 FALSE, EE\_GET\_SEL\_TYPE 返回 SEL\_TYPE\_NONE 如果沒有選取的話。
 

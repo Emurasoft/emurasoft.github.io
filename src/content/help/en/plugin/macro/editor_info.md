@@ -10,16 +10,16 @@ Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nCmd_
+`nCmd`
 
 Specifies a parameter to retrieve or set. Please see the
 [EE\_INFO](../message/ee_info) message for the list of commands.
 
-_lParam_
+`lParam`
 
 Depends on the parameter specified.
 

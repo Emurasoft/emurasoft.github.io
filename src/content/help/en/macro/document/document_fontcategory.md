@@ -18,7 +18,7 @@ document.FontCategory = nCategory
 
 ## Parameters
 
-_nCategory_
+`nCategory`
 
 Select from the following values.
 

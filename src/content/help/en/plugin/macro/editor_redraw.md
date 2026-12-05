@@ -10,11 +10,11 @@ Editor_Redraw( HWND hwnd, BOOL bRedraw );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_bRedraw_
+`bRedraw`
 
 Specifies the redraw state. If this parameter is TRUE, the content can be
 redrawn after a change. If this parameter is FALSE, the content cannot be

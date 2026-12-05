@@ -14,7 +14,7 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical
 
 ## Parameters
 
-_pptLogical_
+`pptLogical`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the logical coordinates to be
 converted.

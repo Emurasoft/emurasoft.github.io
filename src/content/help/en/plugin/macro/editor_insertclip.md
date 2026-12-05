@@ -9,19 +9,19 @@ Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pszText_
+`pszText`
 
 Specifies the text to be inserted.
 
-_iPos_
+`iPos`
 
 Specifies the old position in the Clipboard history.
 
-_nFlags_
+`nFlags`
 
 Specifies the format of the Clipboard to be inserted or removed.
 

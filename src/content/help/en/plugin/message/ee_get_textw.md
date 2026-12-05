@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPWSTR) szBuffer;
 
 ## Parameters
 
-_nBufferSize_
+`nBufferSize`
 
 The capacity of the buffer, in `WCHAR` elements, including space for the terminating null character.
 
-_szBuffer_
+`szBuffer`
 
 A pointer to the buffer that receives the document text.
 

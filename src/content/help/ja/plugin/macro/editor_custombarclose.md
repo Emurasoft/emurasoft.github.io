@@ -8,11 +8,11 @@ Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウハンドルを指定します。
 
-_nCustomBarID_
+`nCustomBarID`
 
 カスタム バー ID を指定します。この値は、Editor\_CustomBarOpen インライン関数を送ったときの戻り値です。
 

@@ -9,11 +9,11 @@ Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSepar
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nFlags_
+`nFlags`
 
 你能指定一个下列值的组合。
 
@@ -39,15 +39,15 @@ _nFlags_
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | 将 U+0027（撇号）转换为 U+2019（右单引号），反之亦然。 |
 | FLAG\_RIGHT\_DOUBLE\_QUOTATION | 将 U+0022（引号）转换为 U+201D（右双引号），反之亦然。 |
 
-_szChars_
+`szChars`
 
 如果指定了 FLAG\_CONVERT\_CUSTOM，则可以设置要转换的单个全角字符的组合。如果不使用，请将此参数设置为 NULL。
 
-_pszSeparator_
+`pszSeparator`
 
 指定一个字符串作为拆分列时的分隔符。
 
-_nSortFlags_
+`nSortFlags`
 
 你可以指定以下值的组合。必须指定 SORT\_ENABLED 以对拆分字符串进行排序，可以与其他标志合用来指定排序行为。必须指定 SORT\_DELETE\_DUPLICATE 以删除重复的拆分字符串。
 
@@ -77,9 +77,9 @@ _nSortFlags_
 | SORT\_STRINGSORT | 把标点符号视为符号。 |
 | SORT\_TEXT | 对文本进行排序。 |
 | SORT\_WORDS | 按字数对字符串排序。 |
-| SPLIT\_DONT\_DISCARD\_EXTRA | 当 _nLimit_ 不为 0 时，不丢弃多余的拆分字符串。 |
+| SPLIT\_DONT\_DISCARD\_EXTRA | 当 `nLimit` 不为 0 时，不丢弃多余的拆分字符串。 |
 
-_pszLocale_
+`pszLocale`
 
 指定排序的区域设置信息。如果该值为空，将使用在自定义对话框中“排序”选项卡上指定的区域设置。
 

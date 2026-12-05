@@ -11,16 +11,16 @@ szFileName );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pLoadFileInfo_
+`pLoadFileInfo`
 
 Pointer to a [LOAD\_FILE\_INFO](../structure/load_file_info) structure. If this parameter is NULL, Editor\_InsertFileW
 will open a file by a method predefined by the properties.
 
-_szFileName_
+`szFileName`
 
 Specifies a full path file name. If a non-existing file is specified, Editor\_InsertFileW
 will fail.

@@ -11,7 +11,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 매개 변수
 
-_pptPos_
+`pptPos`
 
 스크롤 바 위치를 수신 할 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터입니다.
 

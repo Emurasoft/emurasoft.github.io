@@ -16,11 +16,11 @@ list.AddString sFind, sTreatAs
 
 ## パラメーター
 
-_sFind_
+`sFind`
 
 検索する文字列を指定します。
 
-_sTreatAs_
+`sTreatAs`
 
 代替文字を指定します。空の文字列を指定すると、指定した範囲は無視されます。
 

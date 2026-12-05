@@ -8,15 +8,15 @@ Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_iDoc_
+`iDoc`
 
 指定目标文档的索引。如果指定值为 -1，当前活动文档会被设为目标文档。
 
-_szConfigName_
+`szConfigName`
 
 指定会接收配置名称的一个缓冲区。缓冲区大小必须至少是MAX\_CONFIG\_NAME 字节。
 

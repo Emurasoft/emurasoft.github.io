@@ -9,29 +9,29 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pBuf_
+`pBuf`
 
 Unicode名を取得するバッファーを指定します。
 
-_cchBuf_
+`cchBuf`
 
 終端 NULL 文字を含めた文字のバッファーのサイズを指定します。
 
-_pstrSrc_
+`pstrSrc`
 
 ソース文字または文字列を指定します。
 
-_cchSrc_
+`cchSrc`
 
-_pstrSrc_ で指定された文字数を指定します。
+`pstrSrc` で指定された文字数を指定します。
 
 ## 戻り値
 
-UNICODE\_NAME\_INFO 構造体の _cchBuf_ に 0 を指定した場合、バッファーに必要なサイズを文字単位で返します。
+UNICODE\_NAME\_INFO 構造体の `cchBuf` に 0 を指定した場合、バッファーに必要なサイズを文字単位で返します。
 
 ## バージョン
 

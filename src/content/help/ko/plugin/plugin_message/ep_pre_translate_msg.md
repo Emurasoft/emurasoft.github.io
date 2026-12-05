@@ -11,11 +11,11 @@ lParam = (LPARAM) (MSG*) pMsg;
 
 ## 매개 변수
 
-_hwndView_
+`hwndView`
 
 EmEditor 보기를 위한 창 핸들입니다.
 
-_pMsg_
+`pMsg`
 
 번역되기 전 창 메시지에 대한 포인터입니다.
 

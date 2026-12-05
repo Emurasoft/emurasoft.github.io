@@ -10,7 +10,7 @@ lParam = (LPARAM) (HINSTANCE) hInstance
 
 ## パラメーター
 
-_hInstance_
+`hInstance`
 
 プラグインのインスタンス ハンドルを指定します。
 

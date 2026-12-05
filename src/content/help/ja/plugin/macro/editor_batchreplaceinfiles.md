@@ -9,15 +9,15 @@ Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GRE
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウハンドルを指定します。
 
-_pBatchArray_
+`pBatchArray`
 
 [FIND\_REPLACE\_INFO 構造体](../structure/find_replace_info) の配列へのポインターを指定します。
 
-_pBatchGrepInfo_
+`pBatchGrepInfo`
 
 [BATCH\_GREP\_INFO 構造体へのポインターを指定します。](../structure/batch_grep_info)
 

@@ -11,11 +11,11 @@ lParam = 0;
 
 ## パラメーター
 
-_hwndView_
+`hwndView`
 
 EmEditor ビューのウィンドウ ハンドルが格納されています。この値は、アクティブなビューが決定できない場合には、0 になる可能性があります。
 
-_nFlags_
+`nFlags`
 
 このフラグには、次の値の組み合わせが含まれます。SYNC\_SETTINGS\_SEND と SYNC\_SETTINGS\_RECEIVE の両方が含まれることはありません。
 

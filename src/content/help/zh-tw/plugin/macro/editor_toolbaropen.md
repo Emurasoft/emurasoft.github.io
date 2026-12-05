@@ -9,11 +9,11 @@ Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pToolbarInfo_
+`pToolbarInfo`
 
 指標至 TOOLBAR\_INFO 結構。
 

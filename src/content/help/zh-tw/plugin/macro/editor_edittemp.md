@@ -9,35 +9,35 @@ Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR pszIc
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pszTempText_
+`pszTempText`
 
 指定您想要作為一個新文檔打開的內存上的臨時文字。
 
-_pszTitle_
+`pszTitle`
 
 指定新文檔的標題。
 
-_pszIconPath_
+`pszIconPath`
 
 指定您想要用作新文檔的圖示的路徑和檔案名稱。
 
-_pszConfig_
+`pszConfig`
 
 指定新文檔應使用的組態名稱。
 
-_nEncoding_
+`nEncoding`
 
 指定檔案的編碼。
 
-_pptInitialCaret_
+`pptInitialCaret`
 
 指定初始游標位置。
 
-_nFlags_
+`nFlags`
 
 指定以下值之一。
 

@@ -16,7 +16,7 @@ item = List.Item( Index )
 
 ## 參數
 
-_Index_
+`Index`
 
 把項目的索引指定為以 1 為基準的整數。
 

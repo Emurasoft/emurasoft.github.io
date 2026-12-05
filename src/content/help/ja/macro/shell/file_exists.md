@@ -16,7 +16,7 @@ shell.FileExists strFile
 
 ## パラメーター
 
-_strFile_
+`strFile`
 
 存在するかどうかを調べるファイルの名前を指定します。
 

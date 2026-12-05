@@ -8,11 +8,11 @@ Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_bNeedAlways_
+`bNeedAlways`
 
 이 매개 변수가 TRUE인 경우, 선택된 곳이 없다 하더라도 EE\_GET\_SEL\_TYPE이 선택 상태의 유형을 반환합니다.
 이 매개 변수가 FALSE인 경우에는, 선택된 곳이 없다 하더라도 EE\_GET\_SEL\_TYPE은 SEL\_TYPE\_NONE을 반환합니다.

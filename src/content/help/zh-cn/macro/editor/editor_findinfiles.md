@@ -16,15 +16,15 @@ nFound = editor.FindInFiles strFind, strPath, nFlags, [ nEncoding, [ strFilesToI
 
 ## 参数
 
-_strFind_
+`strFind`
 
 指定一个要搜索的字符串。
 
-_strPath_
+`strPath`
 
 指定要搜索的路径。它包括通配符，例如\\* 以及 ?。
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合。
 
@@ -36,7 +36,7 @@ _nFlags_
 | eeFindRecursive | 在指定路径的子文件夹中搜索。 |
 | eeFindReplaceCase | 大小写需符合。 |
 | eeFindReplaceEscSeq | 使用转义序列。不能与 eeFindReplaceRegExp 联用。 |
-| eeFindReplaceIgnoreFiles | 忽略由 _strFilesToIgnore_ 指定的文件或文件夹。 |
+| eeFindReplaceIgnoreFiles | 忽略由 `strFilesToIgnore` 指定的文件或文件夹。 |
 | eeFindReplaceOnlyWord | 匹配整个单词。 |
 | eeFindReplaceRegExp | 使用正则表达式。不能与 eeFindReplaceEscSeq 联用。 |
 | eeOpenDetectAll | 检测所有编码。 |
@@ -55,15 +55,15 @@ _nFlags_
 | eeFindLineOnly | 搜索结果仅显示包含搜索字符串的整行。 |
 | eeFindMatchedOnly | 搜索结果仅显示匹配的字符串。 |
 
-_nEncoding_
+`nEncoding`
 
 从 **[编码常数](../const/const_encoding)** 中选择或指定任何用于 Windows 操作系统的代码页。
 
-_strFilesToIgnore_
+`strFilesToIgnore`
 
-如果 _nFlags_ 包括 eeFindReplaceIgnoreFiles，指定要忽略的文件或文件夹名称。它能包括通配符，例如 \* 和 ?。要指定多个文件，用分号 (;) 来隔开文件。
+如果 `nFlags` 包括 eeFindReplaceIgnoreFiles，指定要忽略的文件或文件夹名称。它能包括通配符，例如 \* 和 ?。要指定多个文件，用分号 (;) 来隔开文件。
 
-_nExFlags_
+`nExFlags`
 
 指定下列值的组合。但是，只能指定 eeExFindRegexBoost，eeExFindRegexOnigmo 和 eeExFindRegexOnigmoPerl 中的一个。如果不指定，则使用默认的正则表达式引擎。
 
@@ -77,7 +77,7 @@ _nExFlags_
 | eeExFindRegexOnigmo | 使用 Onigmo 作为正则表达式引擎，Ruby 语法。 |
 | eeExFindRegexOnigmoPerl | 使用 Onigmo 作为正则表达式引擎，Perl 语法。 |
 
-_nLimit_
+`nLimit`
 
 当匹配数达到此数字时，EmEditor 停止搜索文件。 如果指定 0，则 EmEditor 不会停止搜索文件。
 

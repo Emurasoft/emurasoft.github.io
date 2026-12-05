@@ -11,7 +11,7 @@ lParam = 0;
 
 ## パラメーター
 
-_nCmdID_
+`nCmdID`
 
 実行するIDのコマンドIDを指定します。
 

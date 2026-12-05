@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 매개 변수
 
-_hwndParent_
+`hwndParent`
 
 플러그 인 설정 대화 상자의 창 핸들입니다.
 

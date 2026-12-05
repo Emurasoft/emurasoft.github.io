@@ -16,39 +16,39 @@ nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCel
 
 ## Parameters
 
-_xSrcCellStart_
+`xSrcCellStart`
 
 元のセルの開始位置の列番号を指定します。
 
-_ySrcCellStart_
+`ySrcCellStart`
 
 元のセルの開始位置の行番号を指定します。
 
-_xSrcCellEnd_
+`xSrcCellEnd`
 
 元のセルの終了位置の列番号を指定します。
 
-_ySrcCellEnd_
+`ySrcCellEnd`
 
 元のセルの終了位置の行番号を指定します。
 
-_xDestCellStart_
+`xDestCellStart`
 
 目標のセルの開始位置の列番号を指定します。
 
-_yDestCellStart_
+`yDestCellStart`
 
 目標のセルの開始位置の行番号を指定します。
 
-_xDestCellEnd_
+`xDestCellEnd`
 
 目標のセルの終了位置の列番号を指定します。
 
-_yDestCellEnd_
+`yDestCellEnd`
 
 目標のセルの終了位置の行番号を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。省略すると、eeFillDefault が指定されることになります。
 
@@ -61,9 +61,9 @@ _nFlags_
 | eeFillDontOverwrite | オートフィルの動作はターゲット範囲にある既存のセルを上書きしないこととします。これは eeFlashFill と共に使用することはできません。 |
 | eeFillRepeat | オートフィルの動作は最終行まで空でないセルの値を使用して繰り返されます。これは eeFlashFill と共に使用することはできません。 |
 
-_nIncrement_
+`nIncrement`
 
-単一のセルのみ選択されていて、 _dwFlags_ フィールドに eeFlashFill が指定されている場合、連番の増加数を指定します。省略すると 1 が指定されることになります。
+単一のセルのみ選択されていて、 `dwFlags` フィールドに eeFlashFill が指定されている場合、連番の増加数を指定します。省略すると 1 が指定されることになります。
 
 ## 戻り値
 

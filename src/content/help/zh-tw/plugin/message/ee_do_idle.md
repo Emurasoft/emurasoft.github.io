@@ -11,7 +11,7 @@ lParam = (LPARAM) 0;
 
 ## 參數
 
-_bResetTab_
+`bResetTab`
 
 重設標簽。
 

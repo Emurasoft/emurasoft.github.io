@@ -16,15 +16,15 @@ nFound = editor.FindInFiles strFind, strPath, nFlags, [ nEncoding, [ strFilesToI
 
 ## パラメーター
 
-_strFind_
+`strFind`
 
 検索する文字列を指定します。
 
-_strPath_
+`strPath`
 
 検索するパスを指定します。ここには、\\* または ? のワイルド カードを含めて指定することができます。複数のファイルを指定する場合は、; で区切ります。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -36,7 +36,7 @@ _nFlags_
 | eeFindRecursive | サブフォルダーも検索します。 |
 | eeFindReplaceCase | 大文字と小文字を区別して検索します。 |
 | eeFindReplaceEscSeq | 文字列をエスケープ シーケンスで指定します。eeFindReplaceRegExp と組み合わせて指定できません。 |
-| eeFindReplaceIgnoreFiles | _strFilesToIgnore_ で指定する名前のファイルまたはフォルダーを無視します。 |
+| eeFindReplaceIgnoreFiles | `strFilesToIgnore` で指定する名前のファイルまたはフォルダーを無視します。 |
 | eeFindReplaceOnlyWord | 単語のみを検索します。 |
 | eeFindReplaceRegExp | 文字列を正規表現で指定します。eeFindReplaceEscSeq と組み合わせて指定できません。 |
 | eeFindSaveHistory | 検索した文字列を履歴に保存します。 |
@@ -56,18 +56,18 @@ _nFlags_
 | eeFindLineOnly | 検索した文字列を含む行の内容だけが結果として表示されます。 |
 | eeFindMatchedOnly | 一致した文字列のみが結果として表示されます。 |
 
-_nEncoding_
+`nEncoding`
 
 開くファイルのエンコードを指定します。 [エンコード定数](../const/const_encoding) から選択するか、または
 Windows で使用されるエンコードを指定します。0 を指定するか省略すると、検索されたファイル名に関連付けられている設定のプロパティに指定されているエンコードが使用されます。
 
-_strFilesToIgnore_
+`strFilesToIgnore`
 
-_nFlags_ に eeFindReplaceIgnoreFiles
+`nFlags` に eeFindReplaceIgnoreFiles
 を指定した場合、無視するファイルまたはフォルダーの名前を指定します。ここには、\\* または ? のワイルド
 カードを含めて指定することができます。複数のファイルを指定する場合は、; で区切ります。
 
-_nExFlags_
+`nExFlags`
 
 次の値の組み合わせを指定します。ただし、eeExFindRegexBoost、eeExFindRegexOnigmo、eeExFindRegexOnigmoPerl は、どれか1個のみ指定できます。どれも指定されない場合には、既定の正規表現エンジンを使用します。
 
@@ -81,7 +81,7 @@ _nExFlags_
 | eeExFindRegexOnigmo | 正規表現エンジンとして Onigmo を使用し、Ruby 構文を使用します。 |
 | eeExFindRegexOnigmoPerl | 正規表現エンジンとして Onigmo を使用し、Perl 構文を使用します。 |
 
-_nLimit_
+`nLimit`
 
 一致の数がこの数字に到達すると、EmEditor はファイルの検索を終了します。0 を指定するか省略すると、EmEditor はファイルの検索を終了しません。
 

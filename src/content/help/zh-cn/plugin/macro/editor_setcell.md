@@ -9,15 +9,15 @@ Editor_SetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPCWSTR szString );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pGetCellInfo_
+`pGetCellInfo`
 
 指针指向 [GET\_CELL\_INFO](../structure/get_cell_info) 结构。
 
-_szString_
+`szString`
 
 指定要设置的字符串。
 

@@ -18,11 +18,11 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies sizeof( SPLIT\_COLUMN\_INFO ).
 
-_nType_
+`nType`
 
 You can specify one of the following values.
 
@@ -32,7 +32,7 @@ You can specify one of the following values.
 | COLUMN\_SPLIT\_TO\_LINES | Splits specified columns by the separator and put them into the lines beneath. |
 | COLUMN\_SPLIT\_TO\_NONE | Does not split but sort or remove duplicate split strings in specified columns. |
 
-_nFlags_
+`nFlags`
 
 You can specify a combination of the following values. SORT\_ENABLED must be specified to sort split strings, and combine with other flags to specify the sort behavior. SORT\_DELETE\_DUPLICATE must be specified to remove duplicate split strings.
 
@@ -62,25 +62,25 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_STRINGSORT | Punctuation marks are treated the same as symbols. |
 | SORT\_TEXT | Sorts text. |
 | SORT\_WORDS | Sorts strings by the number of words. |
-| SPLIT\_DONT\_DISCARD\_EXTRA | Does not discard extra split strings when _nLimit_ is not 0. |
+| SPLIT\_DONT\_DISCARD\_EXTRA | Does not discard extra split strings when `nLimit` is not 0. |
 
-_anColumns_
+`anColumns`
 
 Specifies the array of integers containing zero-based column indexes.
 
-_nNumOfColumns_
+`nNumOfColumns`
 
-Specifies the number of columns specified in _anColumns_.
+Specifies the number of columns specified in `anColumns`.
 
-_nLimit_
+`nLimit`
 
 Specifies the maximum number of splits per cell.
 
-_pszSeparator_
+`pszSeparator`
 
 Specifies a string as a separator when splitting columns.
 
-_pszLocale_
+`pszLocale`
 
 Specifies the locale used to sort. If this is empty, the locale specified in the Customize dialog box is used.
 

@@ -14,15 +14,15 @@ typedef struct _BATCH_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies sizeof( BATCH\_INFO ).
 
-_nBatchCount_
+`nBatchCount`
 
-Specifies the number of FIND\_REPLACE\_INFO structures specified in _lParam_.
+Specifies the number of FIND\_REPLACE\_INFO structures specified in `lParam`.
 
-_nBatchFlags_
+`nBatchFlags`
 
 \[in\] Specifies a combination of the following values.
 
@@ -51,7 +51,7 @@ _nBatchFlags_
 | FLAG\_REPLACE\_ALL | Replaces all occurrences. |
 | FLAG\_REPLACE\_SEL\_ONLY | Replaces only in the selection when specified with FLAG\_REPLACE\_ALL. |
 
-_nCount_
+`nCount`
 
 \[out\] Returns the number of occurrences when nBatchFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER, or FLAG\_REPLACE\_ALL.
 

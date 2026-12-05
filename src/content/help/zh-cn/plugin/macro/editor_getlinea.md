@@ -8,15 +8,15 @@ Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pGetLineInfo_
+`pGetLineInfo`
 
 指针指向 [GET\_LINE\_INFO](../structure/get_line_info) 结构。
 
-_szString_
+`szString`
 
 指针指向会接收文本的缓冲区。
 

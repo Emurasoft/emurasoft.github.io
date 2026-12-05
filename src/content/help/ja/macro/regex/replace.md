@@ -16,11 +16,11 @@ strResult = reg.Replace( strText, strReplace )
 
 ### パラメーター
 
-_strText_
+`strText`
 
 正規表現が検索される文字列を指定します。
 
-_strReplace_
+`strReplace`
 
 置換する文字列を指定します。
 

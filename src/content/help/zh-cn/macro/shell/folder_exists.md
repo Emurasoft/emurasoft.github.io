@@ -16,7 +16,7 @@ b = shell.FolderExists( strFolder )
 
 ## 参数
 
-_strFolder_
+`strFolder`
 
 要确定其存在的文件夹的名称。
 

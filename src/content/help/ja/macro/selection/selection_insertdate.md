@@ -16,7 +16,7 @@ document.selection.InsertDate [ nFlags ]
 
 ## 引数
 
-_nFlags_
+`nFlags`
 
 次の値のいずれかを指定します。
 

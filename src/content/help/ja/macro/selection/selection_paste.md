@@ -16,7 +16,7 @@ document.selection.Paste nFlags
 
 ## 引数
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせになります。
 

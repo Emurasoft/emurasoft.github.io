@@ -9,11 +9,11 @@ Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或方塊架的視窗控點。
 
-_nCmd_
+`nCmd`
 
 指定要檢索或設置的參數。這個參數可以是下面表格中所列的值之一。
 
@@ -77,7 +77,7 @@ _nCmd_
 | EI\_GET\_PRINT\_PAGES | 檢索目前指定列印的頁數。僅允許激活的文檔。 | (BOOL)bSelOnly<br>指定是否僅計算選取區域的頁數。 | (int)nPages |
 | EI\_GET\_COMBINE\_HISTORY | 檢索能顯示是否要在復原記錄中把下個變更與上一個變更合并為一個的標志。 | 不使用。 | (BOOL)bCombine |
 
-_lParam_
+`lParam`
 
 取決于指定的參數。
 

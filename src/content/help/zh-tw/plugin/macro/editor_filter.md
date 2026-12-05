@@ -9,19 +9,19 @@ INT_PTR xBegin, INT_PTR xEnd );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或方塊架的視窗控點。
 
-_szFilter_
+`szFilter`
 
 指定一個要搜尋的字串。
 
-_iColumn_
+`iColumn`
 
 指定您想要搜尋的文字的欄位索引，或指定 -1 如果您想要搜尋整行。
 
-_nFlags_
+`nFlags`
 
 從如下值中指定一個組合。
 
@@ -37,7 +37,7 @@ _nFlags_
 | FLAG\_FIND\_KEEP\_PREVIOUS | 指定 EE\_FILTER 消息不會在應用新篩選前清除已存在的篩選記錄。你可以在你要進行多個級別的篩選時，使用這個標志。 |
 | FLAG\_FIND\_LOGICAL\_OR | 指定一個運算邏輯分離 (logical OR) 到之前的層級上在多層級篩選的情況下。 |
 | FLAG\_FIND\_LF\_ONLY | 符合換行符為僅 LF 的行。此標志必須與 FLAG\_FIND\_MATCH\_NL 合用。 |
-| FLAG\_FIND\_LINK\_FILE | 指定 _pszFilter_ 是連結檔案的檔案路徑，該連結檔案包含多個由換行符分隔的搜索字串。如果一行中包含 Tab，則搜索字串是第一個不包含 Tab的字串。 _pszFilter_ 可能是 EmEditor 安裝路徑的相對路徑。它可能包含環境變數，例如 %USERPROFILE%。 |
+| FLAG\_FIND\_LINK\_FILE | 指定 `pszFilter` 是連結檔案的檔案路徑，該連結檔案包含多個由換行符分隔的搜索字串。如果一行中包含 Tab，則搜索字串是第一個不包含 Tab的字串。 `pszFilter` 可能是 EmEditor 安裝路徑的相對路徑。它可能包含環境變數，例如 %USERPROFILE%。 |
 | FLAG\_FIND\_MATCH\_NL | 符合指定的換行符。此標志應與 FLAG\_FIND\_CR\_LF，FLAG\_FIND\_CR\_ONLY，FLAG\_FIND\_LF\_ONLY，和/或 FLAG\_FIND\_NL\_OTHERS 合用。 |
 | FLAG\_FIND\_NEGATIVE | 顯示篩選工具列並排除與指定字串符合的行。 |
 | FLAG\_FIND\_NL\_OTHERS | 符合沒有換行符的行。這些行包括檔案的最後一行以及非常長的，繼續到下一行而沒有換行符行。此標志必須與 FLAG\_FIND\_MATCH\_NL 合用。 |
@@ -48,11 +48,11 @@ _nFlags_
 | FLAG\_FIND\_UNBOOKMARKED\_ONLY | 僅符合未標記書籤的行。此標志不能與 FLAG\_FIND\_BOOKMARKED\_ONLY 合用。 |
 | FLAG\_FIND\_WHOLE\_STRING | 符合整個字串。 |
 
-_xBegin_
+`xBegin`
 
-指定您想要搜尋的文字的欄位開始的索引 (用邏輯字元數) ；您也可以指定 -1 如果您想要把文字的最後一部分作為 _xEnd_。
+指定您想要搜尋的文字的欄位開始的索引 (用邏輯字元數) ；您也可以指定 -1 如果您想要把文字的最後一部分作為 `xEnd`。
 
-_xEnd_
+`xEnd`
 
 指定您想要搜尋的文字的欄位結束的索引 (用邏輯字元數) ；您也可以指定 -1 如果您想要搜尋所有剩下的文字。
 

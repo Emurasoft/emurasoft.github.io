@@ -22,11 +22,11 @@ typedef struct _LOAD_FILE_INFO_EX {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 sizeof(LOAD\_FILE\_INFO\_EX) を指定します。
 
-_nCP_
+`nCP`
 
 開く時に指定するCODEPAGE\_ で始まるコードページを指定します。
 
@@ -45,23 +45,23 @@ _nCP_
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 日本語 Shift JIS、JIS、EUC から自動検出 |
 | その他 | システムで利用できるコードページが使えます |
 
-_bDetectUnicode_
+`bDetectUnicode`
 
 TRUEなら、Unicodeを検出します。
 
-_bDetectAll_
+`bDetectAll`
 
 TRUEなら、すべてのコードページを検出します。
 
-_bDetectCharset_
+`bDetectCharset`
 
 TRUEなら、HTML/XMLのCharsetを検出します。
 
-_bDetectUTF8_
+`bDetectUTF8`
 
 TRUEなら、UTF-8を検出します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせで指定します。
 

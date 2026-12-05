@@ -8,11 +8,11 @@ Editor_SetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pptPos_
+`pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the scroll bar positions. The
 cursor position will not be changed.

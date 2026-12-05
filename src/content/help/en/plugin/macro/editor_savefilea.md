@@ -10,18 +10,18 @@ Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_bReplace_
+`bReplace`
 
 Specifies TRUE if the text will be saved under a specified name; the
 file name EmEditor holds and the title shown on the EmEditor Window will be
 changed. Specifies FALSE if a copy of the text is saved; the file name
 EmEditor holds will not be changed.
 
-_szFileName_
+`szFileName`
 
 Specifies a full path file name in bytes.
 

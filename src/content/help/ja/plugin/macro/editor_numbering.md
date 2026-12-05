@@ -9,23 +9,23 @@ HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMa
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pszFirst_
+`pszFirst`
 
 最初の行に挿入する初期値または文字を指定します。
 
-_pszInc_
+`pszInc`
 
 増加量を 10 進数で指定します。これは最初の行と 2 番目の行の値の差になります。
 
-_nMaxLines_
+`nMaxLines`
 
 行数を 10 進数で指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定することができます。
 

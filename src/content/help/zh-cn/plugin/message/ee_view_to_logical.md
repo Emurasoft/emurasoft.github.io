@@ -12,11 +12,11 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 ## 参数
 
-_pptView_
+`pptView`
 
 指针指向一个指定要被转换的显示坐标的 [POINT\_PTR 结构](../structure/point_ptr)。
 
-_pptLogical_
+`pptLogical`
 
 指针指向一个要接收转换后的显示坐标的 [POINT\_PTR 结构](../structure/point_ptr)。
 

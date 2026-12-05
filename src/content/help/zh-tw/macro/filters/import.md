@@ -16,11 +16,11 @@ list.Import strFileName[, bAppend ]
 
 ## 參數
 
-_strFileName_
+`strFileName`
 
 指定包括 TSV 檔案的完整路徑的檔案名。
 
-_bAppend_
+`bAppend`
 
 指定方法是否匯入檔案并將篩選條件附加到現有篩選條件上。 如果省略，則假定為 False。
 

@@ -18,11 +18,11 @@ typedef struct _FILTER_INFO_EX {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies the size of this structure, sizeof( FILTER\_INFO\_EX ).
 
-_flags_
+`flags`
 
 Specifies a combination of the following values.
 
@@ -38,7 +38,7 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_KEEP\_PREVIOUS | Specifies the EE\_FILTER message should not clear the existing filter before applying the new filter. This flag is used when you want to create multiple levels of the filter. |
 | FLAG\_FIND\_LOGICAL\_OR | Specifies a logical disjunction (logical OR) to the previous level in case of multiple levels of the filter. |
 | FLAG\_FIND\_LF\_ONLY | Matches lines of which the newline character is LF only. This flag must be combined with FLAG\_FIND\_MATCH\_NL. |
-| FLAG\_FIND\_LINK\_FILE | Specifies _pszFilter_ is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. _pszFilter_ may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. |
+| FLAG\_FIND\_LINK\_FILE | Specifies `pszFilter` is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. `pszFilter` may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. |
 | FLAG\_FIND\_MATCH\_NL | Matches specified newline characters. This flag should be combined with FLAG\_FIND\_CR\_LF, FLAG\_FIND\_CR\_ONLY, FLAG\_FIND\_LF\_ONLY, and/or FLAG\_FIND\_NL\_OTHERS. |
 | FLAG\_FIND\_NEGATIVE | Shows the Filter toolbar and excludes the lines that match the specified string. |
 | FLAG\_FIND\_NL\_OTHERS | Matches lines without a newline character. These lines includes the last line of the file and very long lines that continue to the next line without a newline character. This flag must be combined with FLAG\_FIND\_MATCH\_NL. |
@@ -50,33 +50,33 @@ Specifies a combination of the following values.
 | FLAG\_FILTER\_BEGIN | Specifies a begin filter. This flag cannot be combined with FLAG\_FILTER\_END. |
 | FLAG\_FILTER\_END | Specifies an end filter. This flag cannot be combined with FLAG\_FILTER\_BEGIN. |
 
-_iColumn_
+`iColumn`
 
-Specifies the index of the column of the text you want to search, or -1 if you want to search whole lines, or -2 if you want to specify the beginning and end of the text in characters as _xBegin_ and _xEnd_.
+Specifies the index of the column of the text you want to search, or -1 if you want to search whole lines, or -2 if you want to specify the beginning and end of the text in characters as `xBegin` and `xEnd`.
 
-_pszFilter_
+`pszFilter`
 
 Specifies a string to search for.
 
-_xBegin_
+`xBegin`
 
 Specifies the index of beginning of the column (in logical characters) of the text you want to search, or -1 if you want to
-count the last portion of the text and specify as _xEnd_. The _iColumn_ must be -2 to enable this field.
+count the last portion of the text and specify as `xEnd`. The `iColumn` must be -2 to enable this field.
 
-_xEnd_
+`xEnd`
 
 Specifies the index of ending of the column (in logical characters) of the text you want to search, or -1 if you want to search
-all the rest of the text. The _iColumn_ must be -2 to enable this field.
+all the rest of the text. The `iColumn` must be -2 to enable this field.
 
-_cchFilter_
+`cchFilter`
 
 Specifies the buffer size in characters for the string to retrieve.
 
-_nVisibleLinesAbove_
+`nVisibleLinesAbove`
 
 Specifies the number of additional lines to display above matched lines. Uses the previously used value if -1 is specified.
 
-_nVisibleLinesBelow_
+`nVisibleLinesBelow`
 
 Specifies the number of additional lines to display below matched lines. Uses the previously used value if -1 is specified.
 

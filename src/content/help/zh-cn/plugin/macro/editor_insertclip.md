@@ -9,19 +9,19 @@ Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pszText_
+`pszText`
 
 指定要插入的文本。
 
-_iPos_
+`iPos`
 
 在剪贴板记录上指定旧的位置。
 
-_nFlags_
+`nFlags`
 
 指定要插入或删除的剪贴板的格式。
 

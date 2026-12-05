@@ -8,11 +8,11 @@ Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlag
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控點。
 
-_nCmdID_
+`nCmdID`
 
 指定一個表示要執行的命令 ID 的整數。只能使用以下命令。詳細信息請訪問
 **[命令參考](../../cmd/index)**。
@@ -29,15 +29,15 @@ _nCmdID_
 | 7680 到 7680 + 255 | [**要儲存的編碼清單**](../../cmd/file/file_save_defined) | 編碼名稱 |
 | 9216 到 9216 + 1023 | **[巨集清單命令](../../cmd/macros/macro1)** | 巨集路徑和名稱 |
 
-_pBuf_
+`pBuf`
 
 指定用於檢索字串的緩沖區。
 
-_cchBuf_
+`cchBuf`
 
 指定以字元為單位的緩沖區大小。
 
-_nFlags_
+`nFlags`
 
 指定以下值之一。
 

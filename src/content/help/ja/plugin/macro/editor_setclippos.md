@@ -8,11 +8,11 @@ Editor_SetClipPos( HWND hwnd, int iPos );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_iPos_
+`iPos`
 
 クリップボード履歴にある新しい位置を指定します。
 

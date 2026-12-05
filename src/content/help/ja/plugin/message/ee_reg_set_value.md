@@ -10,7 +10,7 @@ wParam = 0;
 
 ## パラメーター
 
-_pRegSetValueInfo_
+`pRegSetValueInfo`
 
 [REG\_SET\_VALUE\_INFO 構造体](../structure/reg_set_value_info) に指示します。
 

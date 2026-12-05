@@ -15,27 +15,27 @@ typedef struct _UNPIVOT_INFO {
 
 ## 欄位
 
-_cbSize_
+`cbSize`
 
 指定 sizeof( UNPIVOT\_INFO )。
 
-_nFlags_
+`nFlags`
 
 不使用。必須為 0。
 
-_pszSelect_
+`pszSelect`
 
 指定用於選擇要取消樞紐的欄的字串。例如，"2-5", "3-", "1,3,5"。此欄位不能為空。
 
-_pszAttrLabel_
+`pszAttrLabel`
 
 指定要建立的屬性欄的標題標籤。
 
-_pszValueLabel_
+`pszValueLabel`
 
 指定要建立的值欄的標題標籤。
 
-_nFooter_
+`nFooter`
 
 指定頁腳中的列數。頁腳列不會被轉換。
 

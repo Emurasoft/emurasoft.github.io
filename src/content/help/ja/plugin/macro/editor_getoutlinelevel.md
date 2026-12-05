@@ -9,11 +9,11 @@ Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nLogicalLine_
+`nLogicalLine`
 
 アウトラインのレベルを取得したい論理行を指定します。
 

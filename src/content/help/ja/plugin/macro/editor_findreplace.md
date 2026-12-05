@@ -8,11 +8,11 @@ HRESULT Editor_FindReplace( HWND hwnd, UINT64 nFlags, LPCWSTR pszFind, LPCWSTR p
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせになります。
 
@@ -41,19 +41,19 @@ _nFlags_
 | FLAG\_REPLACE\_ALL | すべて置換します。 |
 | FLAG\_REPLACE\_SEL\_ONLY | すべて置換の場合に選択範囲のテキストのみを対象とします。FLAG\_REPLACE\_ALL とともに指定する必要があります。 |
 
-_pszFind_
+`pszFind`
 
 \[in\] 検索する文字列 を指定します
 
-_pszReplace_
+`pszReplace`
 
 \[in\] 置換後の文字列を指定します。置換でない場合には、NULL を指定する必要があります。
 
-_pnCount_
+`pnCount`
 
 \[out\] nFlags が FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT or FLAG\_FIND\_FILTER を含んでいる場合、一致する数を受け取る変数へのポインターを指定します。
 
-_pnMatchedLines_
+`pnMatchedLines`
 
 \[out\] nFlags が FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT or FLAG\_FIND\_FILTER を含んでいる場合、一致する行数を受け取る変数へのポインターを指定します。
 

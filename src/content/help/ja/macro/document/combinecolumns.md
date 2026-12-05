@@ -16,28 +16,28 @@ document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCom
 
 ## パラメーター
 
-_iColumn1_
+`iColumn1`
 
 結合する最初の列を指定します。
 
-_iColumn2_
+`iColumn2`
 
 結合する最後の列を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値のいずれかを指定することができます。
 
 | 値 | 意味 |
 | --- | --- |
-| eeColumnConcat | _iColumn1_ から _iCollumn2_ までの列を連結します。オプションとして _pszInsert_ を区切りとして使用することができます。 |
-| eeColumnCoalesce | _iColumn1_ から _iCollumn2_ までの列を、最初の空でない値を使用して、結合します。 |
+| eeColumnConcat | `iColumn1` から `iCollumn2` までの列を連結します。オプションとして `pszInsert` を区切りとして使用することができます。 |
+| eeColumnCoalesce | `iColumn1` から `iCollumn2` までの列を、最初の空でない値を使用して、結合します。 |
 
-_strInsert_
+`strInsert`
 
 列を連結する際に使用する区切り文字列を指定します。
 
-_strSortType_
+`strSortType`
 
 フラグを指定する文字列を指定します。省略すると、並べ替えは行われません。フォーマットは以下の通りです。
 
@@ -73,9 +73,9 @@ option: 以下のテーブルから並べ替えオプションを選択します
 | A+ | テキストを昇順で並べ替えます。 |
 | N- | 数字を降順で並べ替えます。 |
 
-_nFlags_
+`nFlags`
 
-次の値の組み合わせを指定します。重複文字列を削除するには、eeRemoveDuplicates を指定する必要があります。その他のフラグは、 _strSortType_ に空でない文字列を指定した場合だけ、指定できます。このパラメーターは省略できます。
+次の値の組み合わせを指定します。重複文字列を削除するには、eeRemoveDuplicates を指定する必要があります。その他のフラグは、 `strSortType` に空でない文字列を指定した場合だけ、指定できます。このパラメーターは省略できます。
 
 |     |     |
 | --- | --- |
@@ -95,7 +95,7 @@ _nFlags_
 | eeSortStable | 常に順位の位置関係を保ったままソートを行います。このフラグが指定されていると、指定されていない場合に比べて、通常、遅くなります。 |
 | eeSortStringSort | 句読点が記号と同様に扱われます。 |
 
-_strLocale_
+`strLocale`
 
 並べ替えで使用するロケールを指定します。これが空の場合、カスタマイズ ダイアログ ボックスで指定されているロケールを使用します。
 

@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 ## 매개 변수
 
-_pGetLineInfo_
+`pGetLineInfo`
 
 [GET\_LINE\_INFO](../structure/get_line_info) 구조에 대한 포인터를 지정합니다.
 
-_szString_
+`szString`
 
 텍스트를 수신 할 버퍼에 대한 포인터입니다.
 

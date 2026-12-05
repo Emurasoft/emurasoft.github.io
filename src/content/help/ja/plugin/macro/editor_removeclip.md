@@ -8,15 +8,15 @@ Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_iPos_
+`iPos`
 
 クリップボード履歴にある位置を指定します。
 
-_nFlags_
+`nFlags`
 
 削除するクリップボードのフォーマットを指定します。
 

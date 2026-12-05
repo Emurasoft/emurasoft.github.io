@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 매개 변수
 
-_nLogicalLine_
+`nLogicalLine`
 
 논리 줄을 지정합니다.
 

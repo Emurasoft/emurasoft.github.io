@@ -9,15 +9,15 @@ Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_iPos_
+`iPos`
 
 Specifies the position in the Clipboard history.
 
-_nFlags_
+`nFlags`
 
 Specifies the format of the Clipboard to removed.
 

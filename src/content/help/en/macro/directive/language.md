@@ -8,7 +8,7 @@ Specifies the scripting language to use. By specifying this, ActiveScript langua
 
 ## Parameters
 
-_ScriptName_
+`ScriptName`
 
 Specifies the scripting language by its ProgID. The script engine must be installed before the script can be used.
 

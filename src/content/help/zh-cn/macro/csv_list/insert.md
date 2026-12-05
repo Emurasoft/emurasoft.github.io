@@ -16,11 +16,11 @@ list.Insert Index, obj
 
 ## 参数
 
-_Index_
+`Index`
 
 将项目的索引指定为基于 1 的整数。
 
-_obj_
+`obj`
 
 指定一个项目。
 

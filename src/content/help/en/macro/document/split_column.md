@@ -16,25 +16,25 @@ document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimi
 
 ## Parameters
 
-_strColumns_
+`strColumns`
 
 Specifies a string containing one-based indexes of columns separated by commas. For instance, "1,3,5" means the column 1, 3, and 5. The specified columns will be split.
 
-_strSeparator_
+`strSeparator`
 
 Specifies a string as a separator when splitting columns. This parameter cannot be empty.
 
-_nType_
+`nType`
 
 You can specify one of the following values. If omitted, eeSplitIntoColumns is used.
 
 |     |     |
 | --- | --- |
-| eeSplitIntoColumns | Splits columns from _iColumn1_ through _iColumn2_ by the separator and put them into the right columns. |
-| eeSplitIntoLines | Splits columns from _iColumn1_ through _iColumn2_ by the separator and put them into the lines beneath. |
-| eeSplitIntoNone | Does not split but sort or remove duplicate split strings in columns from _iColumn1_ through _iColumn2_ by the separator. |
+| eeSplitIntoColumns | Splits columns from `iColumn1` through `iColumn2` by the separator and put them into the right columns. |
+| eeSplitIntoLines | Splits columns from `iColumn1` through `iColumn2` by the separator and put them into the lines beneath. |
+| eeSplitIntoNone | Does not split but sort or remove duplicate split strings in columns from `iColumn1` through `iColumn2` by the separator. |
 
-_strSortType_
+`strSortType`
 
 Specifies a string containing a flag. If this is empty or omitted, no sort will be performed after split.
 
@@ -71,13 +71,13 @@ For example:
 | A+ | Sorts text in ascending order. |
 | N- | Sorts numbers in descending order. |
 
-_nFlags_
+`nFlags`
 
-You can specify a combination of the following values. To remove duplicate split strings, eeRemoveDuplicates must be specified. The other flags can be specified only if _strSortType_ is not empty. This parameter can be omitted.
+You can specify a combination of the following values. To remove duplicate split strings, eeRemoveDuplicates must be specified. The other flags can be specified only if `strSortType` is not empty. This parameter can be omitted.
 
 |     |     |
 | --- | --- |
-| eeDontDiscardExtra | Does not discard extra split strings when _nLimit_ is not 0. |
+| eeDontDiscardExtra | Does not discard extra split strings when `nLimit` is not 0. |
 | eeRemoveDuplicates | Removes duplicate strings. |
 | eeSortBinaryComparison | A faster binary sort algorithm, which ignores locale information, is used for sorting. |
 | eeSortDigitsAsNumbers | Digits are sorted as numbers even when sorted by alphabetical order. A leading negative sign and leading decimal point are not part of the number. |
@@ -92,11 +92,11 @@ You can specify a combination of the following values. To remove duplicate split
 | eeSortStable | Use stable sort to maintain the relative order of identical records. Stable sorting is slower. |
 | eeSortStringSort | Hyphen and apostrophe are treated as normal characters. |
 
-_nLimit_
+`nLimit`
 
 Specifies the maximum number of splits per cell. If omitted or 0 is specified, the method will not limit the number of splits.
 
-_strLocale_
+`strLocale`
 
 Specifies the locale used for sorting, for example: "en-US". If this is empty or omitted, the locale specified in the "Sort" tab in the Customize dialog box is used.
 

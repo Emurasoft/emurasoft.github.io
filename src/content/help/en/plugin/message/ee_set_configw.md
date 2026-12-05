@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCWSTR) szConfigName;
 
 ## Parameters
 
-_szConfigName_
+`szConfigName`
 
 Specifies a configuration by a Unicode string.
 

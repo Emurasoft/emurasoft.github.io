@@ -8,11 +8,11 @@ Editor_SetModified( HWND hwnd, BOOL bModified );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_bModified_
+`bModified`
 
 TRUE，把状态变更为修改过，或 FALSE，把状态变更为未经修改。
 

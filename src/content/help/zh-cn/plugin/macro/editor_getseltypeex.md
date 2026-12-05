@@ -8,11 +8,11 @@ Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_bNeedAlways_
+`bNeedAlways`
 
 如果参数是 TRUE，EE\_GET\_SEL\_TYPE 返回选区状态的类型即使没有选取。如果参数是 FALSE，EE\_GET\_SEL\_TYPE 会返回 SEL\_TYPE\_NONE，如果没有选取。
 

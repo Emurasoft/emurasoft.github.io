@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_hwndView_
+`hwndView`
 
 The window handle to the EmEditor view.
 

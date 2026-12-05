@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 參數
 
-_hwndParent_
+`hwndParent`
 
 外掛程式設置對話方塊的視窗控制代碼。
 

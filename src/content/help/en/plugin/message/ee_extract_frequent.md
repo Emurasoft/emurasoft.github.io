@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Pointer to the [EXTRACT\_FREQUENT\_INFO structure](../structure/extract_frequent_info).
 

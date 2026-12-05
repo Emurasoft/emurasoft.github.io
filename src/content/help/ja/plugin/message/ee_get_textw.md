@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPWSTR) szBuffer;
 
 ## パラメーター
 
-_nBufferSize_
+`nBufferSize`
 
 テキストを取得するバッファーのサイズを文字単位で指定します。文字列終端のヌル文字を含めます。
 
-_szBuffer_
+`szBuffer`
 
 テキストを取得するバッファーへのポインターを指定します。
 

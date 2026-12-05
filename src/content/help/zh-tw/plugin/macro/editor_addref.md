@@ -8,11 +8,11 @@ Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_hInstance_
+`hInstance`
 
 為外掛程式指定實例句柄。
 

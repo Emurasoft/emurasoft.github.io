@@ -9,11 +9,11 @@ Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nToolbarID_
+`nToolbarID`
 
 指定要關閉的工具列。這會是 EE\_TOOLBAR\_OPEN 消息的返回值。
 

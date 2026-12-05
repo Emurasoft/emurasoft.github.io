@@ -16,7 +16,7 @@ doc = editor.CsvList.Item( Index )
 
 ## Parameters
 
-_Index_
+`Index`
 
 Specifies the index of the Csv object as a one-based integer.
 

@@ -14,7 +14,7 @@ lParam = (LPARAM) (GREP_INFOA) pGrepInfo;
 
 ## Parameters
 
-_pGrepInfo_
+`pGrepInfo`
 
 Specifies a pointer to the [GREP\_INFOW Structure](../structure/grep_infow).
 

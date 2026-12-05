@@ -12,7 +12,7 @@ lParam = (LPARAM)0;
 
 ## 매개 변수
 
-_bNeedAlways_
+`bNeedAlways`
 
 이 매개 변수가 TRUE인 경우, 선택된 곳이 없다 하더라도 EE\_GET\_SEL\_TYPE이 선택 상태의 유형을 반환합니다.
 이 매개 변수가 FALSE인 경우에는, 선택된 곳이 없다 하더라도 EE\_GET\_SEL\_TYPE은 SEL\_TYPE\_NONE을 반환합니다.

@@ -16,7 +16,7 @@ doc = editor.Configs.Item( Index )
 
 ## 参数
 
-_Index_
+`Index`
 
 把配置索引指定为以 1 为基准的整数。
 

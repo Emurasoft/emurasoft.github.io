@@ -11,14 +11,14 @@ lParam = (LPARAM) (LPWSTR) szStatus;
 
 ## Parameters
 
-_nBufSize_
+`nBufSize`
 
 Specifies the size of buffer in characters to retrieve the string including
-the terminating null character. You can specify 0 if _szStatus_ is
-NULL. If the buffer size is not enough, _szStatus_ will retrieve no
+the terminating null character. You can specify 0 if `szStatus` is
+NULL. If the buffer size is not enough, `szStatus` will retrieve no
 string.
 
-_szStatus_
+`szStatus`
 
 Specifies the buffer to retrieve the string. If NULL is specified, returns
 the size of the buffer enough to retrieve the string.

@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 參數
 
-_pInfo_
+`pInfo`
 
 指定指針指向 [EDIT\_COLUMN\_INFO](../structure/edit_column_info) 結構。
 

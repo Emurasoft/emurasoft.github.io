@@ -10,7 +10,7 @@ lParam = (LPARAM) (COLUMN_STRUCT*) pColumnStruct;
 
 ## 参数
 
-_pColumnStruct_
+`pColumnStruct`
 
 指针指向 [COLUMN\_STRUCT](../structure/column_struct) 结构。
 

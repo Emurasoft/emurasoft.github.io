@@ -10,11 +10,11 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## パラメーター
 
-_bCanMoveCursor_
+`bCanMoveCursor`
 
 TRUE の場合、プロパティで [\[スクロールでカーソルも移動\] チェック ボックス](../../dlg/properties/scroll/index) がチェックされている場合 、カーソル位置も移動します。FALSE の場合、カーソル位置は移動しません。
 
-_pptPos_
+`pptPos`
 
 スクロールバーの位置を指定した [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 

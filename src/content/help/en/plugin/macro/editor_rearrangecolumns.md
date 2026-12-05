@@ -8,15 +8,15 @@ Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn )
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nSize_
+`nSize`
 
-Specifies the number of columns specified in the _piColumn_ parameter.
+Specifies the number of columns specified in the `piColumn` parameter.
 
-_piColumn_
+`piColumn`
 
 Specifies an array of integers, indicating the order of columns to be rearranged. For instance, "0, 2, 4" indicates the result will include the first, third, and fifth columns of the original CSV document.
 

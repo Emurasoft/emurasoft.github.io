@@ -11,7 +11,7 @@ typedef struct tagSIZE_PTR {
 
 ## Fields
 
-_x_
+`x`
 
 Specifies an x-axis value.
 
