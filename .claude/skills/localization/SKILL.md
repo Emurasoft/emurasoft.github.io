@@ -121,6 +121,8 @@ For a long page, translate one language at a time and send each variant to its v
 
 Launch one verifier subagent per changed target language, at most three at a time. Use the Agent tool with `subagent_type: "general-purpose"`.
 
+Skip the verifier when the run writes no new human-readable text: a change that only moves or reorders link destinations, deletes a sentence, or alters code, identifiers, or punctuation needs no translation to judge. Verify every run that writes prose, however short; a single link label or sentence is where a terminology or register slip is easiest to introduce. Steps 7 and 8 still run when step 6 is skipped, and step 8 is the only gate such a run passes.
+
 Each prompt contains only the English source path, the variant path, the language, the scope, and the path to the brief:
 
 ```text
@@ -199,7 +201,7 @@ Report, in this order:
 
 1. One line naming the operation and the files created, updated, deleted, or left unchanged. In an edit run, name the English change it carried.
 2. A table of the result, one row per language, with the file path and what changed.
-3. The defects the verifiers reported and what was done with each: fixed, or discarded with the reason. Drift outside the change goes here too, reported and not fixed.
+3. The defects the verifiers reported and what was done with each: fixed, or discarded with the reason. Drift outside the change goes here too, reported and not fixed. When step 6 was skipped, say so and give the reason.
 4. The cross-language parity result, any language the run did not write and the drift it still carries, and any warnings such as an internal link with no target in that language.
 5. The `bun run test`, `bun run check:i18n`, `bun run check:markdown`, `bun run check:alt-text`, and `bun --bun run lint:fix` outcome.
 
