@@ -48,7 +48,10 @@ const { lang, links, showSearch = true } = Astro.props;
 			</div>
 			<div class="flex shrink-0 items-center gap-4">
 				{showSearch && (
-					<div class="searchbox_wrapper max-site:hidden">
+					<div
+						id="searchbox_wrapper"
+						class="searchbox_wrapper"
+					>
 						<div
 							id="searchbox"
 							role="search"
@@ -60,9 +63,9 @@ const { lang, links, showSearch = true } = Astro.props;
 							>
 								{SEARCH_LABEL[lang]}
 							</label>
-							<div class="searchformwrapper">
+							<div class="searchformwrapper max-site:w-full">
 								<form
-									class="search flex flex-row"
+									class="search flex flex-row max-site:w-full"
 									action={servedHref(lang, 'search')}
 									method="get"
 								>
@@ -82,6 +85,24 @@ const { lang, links, showSearch = true } = Astro.props;
 							</div>
 						</div>
 					</div>
+				)}
+				{showSearch && (
+					<button
+						id="search_toggle"
+						type="button"
+						class="btn site:hidden"
+						data-variant="ghost"
+						data-size="icon-xs"
+						aria-expanded="false"
+						aria-controls="searchbox_wrapper"
+						aria-label={SEARCH_LABEL[lang]}
+						title={SEARCH_LABEL[lang]}
+					>
+						<span
+							aria-hidden="true"
+							class="icon icon-search"
+						></span>
+					</button>
 				)}
 				<LanguageMenu
 					lang={lang}
