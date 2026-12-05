@@ -92,7 +92,7 @@ describe('path helpers', () => {
 });
 
 describe('minifyPageHtml', () => {
-	test('removes optional quotes and whitespace but keeps preformatted and script content', () => {
+	test('removes optional quotes, whitespace, and end tags but keeps preformatted and script content', () => {
 		const html = [
 			'<html><head><title>T</title></head><body>',
 			'<a href="x.html" title="a b">link</a>',
@@ -105,11 +105,33 @@ describe('minifyPageHtml', () => {
 		expect(output).toContain('href=x.html');
 		expect(output).not.toContain('href="x.html"');
 		expect(output).toContain('title="a b"');
-		expect(output).toContain('<p class=q>x</p>');
+		expect(output).toContain('<p class=q>x');
+		expect(output).not.toContain('</p>');
 		expect(output).toContain('<pre class=shiki>  a\n    b</pre>');
 		expect(output).toContain('<script>var x = 1;</script>');
-		expect(output.endsWith('</html>')).toBe(true);
+		expect(output).not.toContain('</html>');
 		expect(output.length).toBeLessThan(html.length);
+	});
+
+	test('keeps every URL in a shape node-html-parser can still read', () => {
+		// The link validator used to parse the minified pages, so the minifier
+		// must not drop or move a URL attribute even with optional end tags gone.
+		const html = [
+			'<html><head><link rel="stylesheet" href="_astro/x.css"></head><body>',
+			'<p><a href="a.html">a</a></p>',
+			'<ul><li><a href="b.html">b</a></li><li><img src="_images/c.png"></li></ul>',
+			'<table><tr><td><a href="d.html">d</a></td></tr></table>',
+			'<script src="_astro/app.js"></script>',
+			'</body></html>',
+		].join('');
+		const root = parse(minifyPageHtml(html));
+		const urls = [
+			...root.querySelectorAll('link[href]').map((element) => element.getAttribute('href')),
+			...root.querySelectorAll('a[href]').map((element) => element.getAttribute('href')),
+			...root.querySelectorAll('img[src]').map((element) => element.getAttribute('src')),
+			...root.querySelectorAll('script[src]').map((element) => element.getAttribute('src')),
+		];
+		expect(urls).toEqual(['_astro/x.css', 'a.html', 'b.html', 'd.html', '_images/c.png', '_astro/app.js']);
 	});
 });
 

@@ -100,10 +100,15 @@ export const relativeHref = (sourceWithinLang: string, targetWithinLang: string)
  * Shrink a rewritten offline page. The rewrite re-serializes the parsed DOM,
  * which restores the quoted attributes and inter-tag whitespace that the
  * build's minifier had already removed.
+ *
+ * Optional end tags (`</p>`, `</li>`, `</td>`, `</head>`, ...) are omitted, as
+ * HTML5 allows, so browsers rebuild the same DOM. `node-html-parser` cannot
+ * read that shape, so `validateOfflineTree` checks the markup before this runs,
+ * and `injectSearchScripts` needs its `</head>` before this runs too.
  */
 export const minifyPageHtml = (html: string): string => {
 	return minify(Buffer.from(html), {
-		keep_closing_tags: true,
+		keep_closing_tags: false,
 		keep_html_and_head_opening_tags: true,
 		minify_css: false,
 		minify_js: false,

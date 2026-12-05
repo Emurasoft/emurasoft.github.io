@@ -37,6 +37,16 @@ const MAX_REPORTED = 100;
 const ZIP_LEVEL = 9;
 const COPY_CONCURRENCY = 8;
 
+/** One written page, kept so the link validator can read it before minification. */
+interface OfflinePage {
+	/** The file that was written, used to resolve its relative links. */
+	file: string;
+	/** The page path reported in problems, e.g. `en/cmd/index.html`. */
+	sourceRel: string;
+	/** The rewritten markup before minification, which the validator reads. */
+	html: string;
+}
+
 const fail: (message: string) => never = (message: string): never => {
 	console.error(`local-help: ${message}`);
 	process.exit(1);
@@ -62,7 +72,12 @@ const ensureParent = (path: string): void => {
 	mkdirSync(dirname(path), { recursive: true });
 };
 
-const copyLanguage = async (lang: Lang, problems: OfflineProblem[], ctx: OfflineContext): Promise<void> => {
+const copyLanguage = async (
+	lang: Lang,
+	problems: OfflineProblem[],
+	ctx: OfflineContext,
+	pages: OfflinePage[],
+): Promise<void> => {
 	const sourceRoot = join(DIST_ROOT, lang);
 	const files: string[] = [];
 	for await (const relative of new Glob('**/*').scan({ cwd: sourceRoot, onlyFiles: true })) {
@@ -89,6 +104,9 @@ const copyLanguage = async (lang: Lang, problems: OfflineProblem[], ctx: Offline
 			output = injectSearchScripts(rewritten);
 		}
 		await Bun.write(target, minifyPageHtml(output));
+		// The shipped page omits optional end tags, which node-html-parser
+		// mis-parses, so the link validator reads this markup instead of the file.
+		pages.push({ file: target, sourceRel: `${lang}/${withinLanguage}`, html: output });
 	});
 };
 
@@ -196,29 +214,30 @@ const copySharedAssets = async (problems: OfflineProblem[], allowlist: ReadonlyS
 	}
 };
 
-const validateOfflineTree = async (allowlist: ReadonlySet<string>): Promise<OfflineProblem[]> => {
+/**
+ * Check every relative link in the rewritten pages against the files on disk.
+ * The validator reads the markup the minifier receives rather than the written
+ * file, because the shipped pages omit optional end tags that node-html-parser
+ * cannot parse. Shared assets are written before this runs, so every target
+ * exists by now.
+ */
+const validateOfflineTree = (pages: readonly OfflinePage[], allowlist: ReadonlySet<string>): OfflineProblem[] => {
 	const problems: OfflineProblem[] = [];
-	for (const lang of LANGS) {
-		const base = join(HELP_ROOT, lang);
-		for await (const relative of new Glob('**/*.html').scan({ cwd: base, onlyFiles: true })) {
-			const file = join(base, relative);
-			const sourceRel = `${lang}/${toPosixPath(relative)}`;
-			const text = await Bun.file(file).text();
-			const root = parse(text);
-			for (const { selector, attribute } of URL_ATTRIBUTES) {
-				for (const element of root.querySelectorAll(selector)) {
-					const value = element.getAttribute(attribute);
-					if (value === undefined || !isInternalRelative(value, allowlist)) {
-						continue;
-					}
-					const path = value.split('#')[0].split('?')[0];
-					let target = file;
-					if (path !== '') {
-						target = resolve(dirname(file), path);
-					}
-					if (!existsSync(target) || !statSync(target).isFile()) {
-						problems.push({ file: sourceRel, url: value, reason: 'unresolved' });
-					}
+	for (const page of pages) {
+		const root = parse(page.html);
+		for (const { selector, attribute } of URL_ATTRIBUTES) {
+			for (const element of root.querySelectorAll(selector)) {
+				const value = element.getAttribute(attribute);
+				if (value === undefined || !isInternalRelative(value, allowlist)) {
+					continue;
+				}
+				const path = value.split('#')[0].split('?')[0];
+				let target = page.file;
+				if (path !== '') {
+					target = resolve(dirname(page.file), path);
+				}
+				if (!existsSync(target) || !statSync(target).isFile()) {
+					problems.push({ file: page.sourceRel, url: value, reason: 'unresolved' });
 				}
 			}
 		}
@@ -338,6 +357,7 @@ const main = async (): Promise<void> => {
 	}
 	const allowlist = loadAllowlist();
 	const problems: OfflineProblem[] = [];
+	const pages: OfflinePage[] = [];
 	rmSync(OUT_ROOT, { recursive: true, force: true });
 	mkdirSync(HELP_ROOT, { recursive: true });
 
@@ -349,13 +369,13 @@ const main = async (): Promise<void> => {
 			allowlist,
 			chromeVariants,
 		};
-		await copyLanguage(lang, problems, ctx);
+		await copyLanguage(lang, problems, ctx, pages);
 		await writeOfflineSearch(lang);
 		await writeChromeScript(lang, chromeVariants);
 	}
 	await copySharedAssets(problems, allowlist);
 	await validateSidebarNav(problems);
-	problems.push(...(await validateOfflineTree(allowlist)));
+	problems.push(...validateOfflineTree(pages, allowlist));
 	if (problems.length > 0) {
 		reportProblems(problems);
 		console.error(`local-help: ${problems.length} problem(s); no archives written`);

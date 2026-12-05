@@ -13,3 +13,5 @@ The build also writes one `_astro/sidebar-nav-<lang>.<hash>.js` per language. `s
 ## Local Help archive
 
 `bun run local-help` rewrites `dist/web` into the offline tree. The rewrite drops the breadcrumb trail from every page, since the sidebar provides the same navigation and the trail is the largest repeated block on each page; the web output keeps it.
+
+The archived pages omit optional end tags (`</p>`, `</li>`, `</td>`, `</head>`, ...). The link validator checks each page's rewritten markup before the minifier runs, because `node-html-parser` mis-parses the omitted tags; a missing target still fails the build with `unresolved <url>` and no archives are written.
