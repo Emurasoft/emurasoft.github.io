@@ -24,18 +24,24 @@ test('the toggle cycles light, dark, and darkest', async ({ page }) => {
 	await page.goto('/en/');
 	const html = page.locator('html');
 	const toggle = page.locator('#mode_toggle');
+	const icon = page.locator('#mode_toggle .theme-icon');
+	const iconFile = (): Promise<string> => icon.evaluate((element) => getComputedStyle(element).maskImage);
 	await expect(html).toHaveAttribute('data-mode', 'light');
 	await expect(toggle).toHaveRole('button');
 	await expect(toggle).toHaveAccessibleName('Color mode: Light. Switch to dark.');
+	expect(await iconFile()).toContain('mode_toggle_dark.svg');
 	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'dark');
 	await expect(toggle).toHaveAccessibleName('Color mode: Dark. Switch to darkest.');
+	expect(await iconFile()).toContain('mode_toggle_darkest.svg');
 	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'darkest');
 	await expect(toggle).toHaveAccessibleName('Color mode: Darkest. Switch to light.');
+	expect(await iconFile()).toContain('mode_toggle_light.svg');
 	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'light');
 	await expect(toggle).toHaveAccessibleName('Color mode: Light. Switch to dark.');
+	expect(await iconFile()).toContain('mode_toggle_dark.svg');
 });
 
 test('the palette follows the selected mode', async ({ page }) => {
