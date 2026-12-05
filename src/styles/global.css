@@ -76,7 +76,27 @@
 	--color-code-inline: rgb(255 255 255 / 0.1);
 }
 
+/*
+ * Below the site breakpoint the top bar grows so its controls can meet a 40px
+ * touch target. Every `*-navbar` offset follows this token.
+ */
+@media (width < 50rem) {
+	:root {
+		--spacing-navbar: 3rem;
+	}
+}
+
 @layer components {
+	@media (width < 50rem) {
+		#top_nav .btn {
+			@apply min-h-10 min-w-10;
+		}
+
+		#top_nav .search-field {
+			@apply min-h-10;
+		}
+	}
+
 	.page_toc li,
 	.sphinxsidebarwrapper .toctree-l1,
 	.sphinxsidebarwrapper .toctree-l2 {
