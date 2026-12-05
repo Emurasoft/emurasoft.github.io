@@ -1,5 +1,6 @@
 ---
 import HelpLayout from '../../layouts/HelpLayout.astro';
+import { markdownUrl } from '../../lib/help-url';
 import { LANGS, isLang } from '../../lib/langs';
 import { renderHelpPageFile } from '../../lib/markdown/render';
 import { getSiteDataSync, helpPageFilePath } from '../../lib/site';
@@ -30,6 +31,7 @@ const { html, headings } = renderHelpPageFile(helpPageFilePath(lang, docname));
 	title={item.title}
 	docname={docname}
 	headings={headings}
+	markdownHref={markdownUrl(lang, docname)}
 	showSidebar={false}
 	showPageContents={false}
 >

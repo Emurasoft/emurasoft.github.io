@@ -27,6 +27,7 @@ interface Props {
 	showPageContents?: boolean;
 	canonical?: string;
 	noindex?: boolean;
+	markdownHref?: string;
 }
 
 const {
@@ -39,6 +40,7 @@ const {
 	showPageContents = true,
 	canonical,
 	noindex = false,
+	markdownHref,
 } = Astro.props;
 const links = languageLinks(docname);
 const site = getSiteDataSync(lang);
@@ -108,6 +110,13 @@ if (indexable) {
 			rel="canonical"
 			href={pageUrl}
 		/>
+		{markdownHref !== undefined && (
+			<link
+				rel="alternate"
+				type="text/markdown"
+				href={markdownHref}
+			/>
+		)}
 		{translations.map((translation) => (
 			<link
 				rel="alternate"
