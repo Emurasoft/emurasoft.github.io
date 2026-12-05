@@ -339,6 +339,8 @@ const setupLanguageMenuHover = (): void => {
 const attachLanguageMenuHover = (dropdown: DropdownRoot, trigger: HTMLButtonElement, popover: HTMLElement): void => {
 	let hoverOpened = false;
 	let closeTimer: ReturnType<typeof setTimeout> | null = null;
+	let focusBeforeOpen: Element | null = null;
+	const menu = popover.querySelector<HTMLElement>('[role="menu"]');
 
 	const clearCloseTimer = (): void => {
 		if (closeTimer !== null) {
@@ -350,7 +352,23 @@ const attachLanguageMenuHover = (dropdown: DropdownRoot, trigger: HTMLButtonElem
 	const closeNow = (): void => {
 		clearCloseTimer();
 		hoverOpened = false;
+		focusBeforeOpen = null;
 		dropdown.close?.(false);
+	};
+
+	// A hover opens the panel as a preview, so it must not move the visitor's
+	// place on the page. Basecoat focuses the menu when the panel opens; put
+	// focus back where it was instead.
+	const returnFocus = (): void => {
+		const previous = focusBeforeOpen;
+		focusBeforeOpen = null;
+		if (previous instanceof HTMLElement && previous !== document.body && previous.isConnected) {
+			previous.focus({ preventScroll: true });
+			return;
+		}
+		if (document.activeElement instanceof HTMLElement) {
+			document.activeElement.blur();
+		}
 	};
 
 	dropdown.addEventListener('pointerenter', (event) => {
@@ -361,8 +379,15 @@ const attachLanguageMenuHover = (dropdown: DropdownRoot, trigger: HTMLButtonElem
 		if (trigger.getAttribute('aria-expanded') === 'true') {
 			return;
 		}
+		focusBeforeOpen = document.activeElement;
 		dropdown.open?.(false);
 		hoverOpened = true;
+	});
+
+	dropdown.addEventListener('focusin', (event) => {
+		if (hoverOpened && event.target === menu) {
+			returnFocus();
+		}
 	});
 
 	dropdown.addEventListener('pointerleave', (event) => {
@@ -385,6 +410,7 @@ const attachLanguageMenuHover = (dropdown: DropdownRoot, trigger: HTMLButtonElem
 	// close it, even if the pointer leaves.
 	dropdown.addEventListener('keydown', () => {
 		hoverOpened = false;
+		focusBeforeOpen = null;
 		clearCloseTimer();
 	});
 
