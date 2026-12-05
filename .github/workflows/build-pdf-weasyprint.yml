@@ -17,6 +17,7 @@ on:
       - 'package.json'
       - 'bun.lock'
       - '.bun-version'
+      - '.github/workflows/build-pdf-weasyprint.yml'
 
 permissions:
   contents: read
@@ -26,16 +27,33 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Branch pushes build only English; releases build every language.
+  langs:
+    name: Choose languages
+    runs-on: ubuntu-24.04
+    outputs:
+      langs: ${{ steps.set.outputs.langs }}
+    steps:
+      - name: Build the language list
+        id: set
+        env:
+          REF_TYPE: ${{ github.ref_type }}
+        run: |
+          if [ "$REF_TYPE" = tag ]; then
+            echo 'langs=["en","ja","zh-cn","zh-tw"]' >> "$GITHUB_OUTPUT"
+          else
+            echo 'langs=["en"]' >> "$GITHUB_OUTPUT"
+          fi
+
   pdf:
     name: PDF (${{ matrix.lang }})
+    needs: langs
     runs-on: ubuntu-24.04
     timeout-minutes: 180
-    # Branch pushes build only English; releases build every language.
-    if: ${{ github.ref_type == 'tag' || matrix.lang == 'en' }}
     strategy:
       fail-fast: false
       matrix:
-        lang: [en, ja, zh-cn, zh-tw]
+        lang: ${{ fromJSON(needs.langs.outputs.langs) }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v6
