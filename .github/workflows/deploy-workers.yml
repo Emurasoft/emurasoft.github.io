@@ -2,6 +2,9 @@ name: Deploy to Cloudflare Workers
 
 on:
   push:
+    # Temporarily deploy on commit
+    branches:
+      - '**'
     tags:
       - '*'
 
