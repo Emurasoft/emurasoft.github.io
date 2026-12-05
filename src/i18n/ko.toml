@@ -42,6 +42,7 @@ topic_nav = "항목 탐색"
 
 [not_found]
 title = "404 페이지를 찾을 수 없습니다"
+home_link = "홈으로 돌아가기"
 
 [search]
 placeholder = "이동"

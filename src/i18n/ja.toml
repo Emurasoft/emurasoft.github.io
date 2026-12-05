@@ -42,6 +42,7 @@ topic_nav = "トピックナビゲーション"
 
 [not_found]
 title = "404 ページが見つかりません"
+home_link = "ホームに戻る"
 
 [search]
 placeholder = "検索"

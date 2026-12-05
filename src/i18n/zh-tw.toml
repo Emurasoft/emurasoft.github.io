@@ -42,6 +42,7 @@ topic_nav = "主題導覽"
 
 [not_found]
 title = "404 找不到頁面"
+home_link = "返回首頁"
 
 [search]
 placeholder = ""

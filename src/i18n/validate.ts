@@ -29,6 +29,7 @@ const EXPECTED_PATHS = [
 	'nav.skip_to_content',
 	'nav.topic_nav',
 	'not_found.title',
+	'not_found.home_link',
 	'search.placeholder',
 	'search.label',
 	'search.button',
