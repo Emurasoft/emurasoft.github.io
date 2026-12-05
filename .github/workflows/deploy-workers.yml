@@ -4,7 +4,7 @@ on:
   push:
     # Temporarily deploy on commit
     branches:
-      - '**'
+      - 'main'
     tags:
       - '*'
 
