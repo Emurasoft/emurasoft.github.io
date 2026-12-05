@@ -18,7 +18,7 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 
 _filters_
 
-Specifies a [**Filters** Collection](../filters/index) which contains search and replace strings and flags.
+Specifies a [`Filters` Collection](../filters/index) which contains search and replace strings and flags.
 
 _nFlags_
 

@@ -14,7 +14,7 @@
 | [HighlightMatchingTag](highlight_matching_tag) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **亮顯配對標籤** 核取方塊相對應。 |
 | [LineComment1](line_comment1) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「注釋」群組方塊 \- 「行注釋」** 文字方塊相對應。 |
 | [LineComment2](line_comment2) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「注釋」群組方塊 \- 「行注釋」** 文字方塊相對應。 |
-| [List](list) | 檢索 [**HighlightList** 集合](../highlight_list/index)。 |
+| [List](list) | 檢索 [`HighlightList` 集合](../highlight_list/index)。 |
 | [QuoteContinue](quote_continue) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「引號內的字串」群組方塊 \- 「轉到下一行」** 核取方塊相對應。 |
 | [QuoteDouble](quote_double) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「引號內的字串」群組方塊 \- 雙引號 \["..."\]** 核取方塊相對應。 |
 | [QuoteSingle](quote_single) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「引號內的字串」群組方塊 \- 單引號 \['...'\]** 核取方塊相對應。 |

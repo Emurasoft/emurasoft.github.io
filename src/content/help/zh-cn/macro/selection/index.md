@@ -4,22 +4,22 @@
 
 |     |     |
 | --- | --- |
-| **[Average](average)** | 获取所选内容中包含的数字的平均值。 |
+| [`Average`](average) | 获取所选内容中包含的数字的平均值。 |
 | **[Count](selection_count)** | 获取在当前文档中所选取的数目。 |
 | **[IsActiveEndGreater](selection_isactiveendgreater)** | 表示活动点是否与底部点相同。 |
 | **[IsEmpty](selection_isempty)** | 表示活动点是否与锚点相同。 |
 | **[Mode](selection_mode)** | 设置或获取表示选取模式的标志。 |
 | **[OverwriteMode](selection_overwritemode)** | 设置或获取表示改写或插入模式的标志。 |
-| **[Sum](sum)** | 获取选择中包含的数字的总和。 |
+| [`Sum`](sum) | 获取选择中包含的数字的总和。 |
 | **[Text](selection_text)** | 获取被选取的文本，或在光标位置处插入一个字符串。 |
-| **[TextLength](text_length)** | 获取所选文本的长度。 |
+| [`TextLength`](text_length) | 获取所选文本的长度。 |
 
 ## 方法
 
 |     |     |
 | --- | --- |
-| **[BatchFind](batch_find)** | 搜索多个字符串。 |
-| **[BatchReplace](batch_replace)** | 替换多个字符串。 |
+| [`BatchFind`](batch_find) | 搜索多个字符串。 |
+| [`BatchReplace`](batch_replace) | 替换多个字符串。 |
 | **[ChangeCase](selection_changecase)** | 变更所选取的文本的大小写。 |
 | **[ChangeWidth](selection_changewidth)** | 变更所选取的文本的宽度。 |
 | **[CharLeft](selection_charleft)** | 把光标向左移动指定的字符数。 |
@@ -35,7 +35,7 @@
 | **[DuplicateLine](selection_duplicateline)** | 复制当前行。 |
 | **[EndOfDocument](selection_endofdocument)** | 把光标移到文档末尾。 |
 | **[EndOfLine](selection_endofline)** | 把光标移到当前行的尾端。 |
-| [**ExtractFrequent**](extract_frequent) | 将常用字符串提取到新文档中。 |
+| [`ExtractFrequent`](extract_frequent) | 将常用字符串提取到新文档中。 |
 | **[Find](selection_find)** | 搜索指定的字符串。 |
 | **[FindRepeat](selection_findrepeat)** | 对同一个字符串重复上一次搜索。 |
 | **[Format](selection_format)** | 插入或删除选定内容中的新行。 |
@@ -63,13 +63,13 @@
 | **[PreviousBookmark](selection_previousbookmark)** | 移动到文档中的上一个书签处。 |
 | **[Replace](selection_replace)** | 在文档中替换一个字符串。 |
 | **[SelectAll](selection_selectall)** | 选择整个文档。 |
-| **[SelectColumn](select_column)** | 在 CSV 模式中选择指定的列。 |
+| [`SelectColumn`](select_column) | 在 CSV 模式中选择指定的列。 |
 | **[SelectLine](selection_selectline)** | 在光标处选择一行。 |
 | **[SelectWord](selection_selectword)** | 选择光标处的整个单词。 |
 | **[SetActivePoint](selection_setactivepoint)** | 移动光标位置并选择性地扩展选定内容。 |
 | **[SetAnchorPoint](selection_setanchorpoint)** | 设置选定内容的原点。 |
 | **[SetBookmark](selection_setbookmark)** | 在光标位置处设一个书签。 |
-| **[Sort](sort)** | 排序或删除选区内的重复的拆分字符串。 |
+| [`Sort`](sort) | 排序或删除选区内的重复的拆分字符串。 |
 | **[StartOfDocument](selection_startofdocument)** | 把光标移动到文档的开始位置。 |
 | **[StartOfLine](selection_startofline)** | 把光标移动到行首。 |
 | **[Tabify](selection_tabify)** | 把选定内容中的空格转换为 tab。 |

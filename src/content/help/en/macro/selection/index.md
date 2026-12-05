@@ -4,22 +4,22 @@
 
 |     |     |
 | --- | --- |
-| **[Average](average)** | Retrieves the average of the numbers contained in the selection. |
+| [`Average`](average) | Retrieves the average of the numbers contained in the selection. |
 | **[Count](selection_count)** | Retrieves the number of selections in the current document. |
 | **[IsActiveEndGreater](selection_isactiveendgreater)** | Indicates whether the active point is equal to the bottom point. |
 | **[IsEmpty](selection_isempty)** | Indicates whether the active point is equal to the anchor point. |
 | **[Mode](selection_mode)** | Sets or retrieves a flag indicating the selection mode. |
 | **[OverwriteMode](selection_overwritemode)** | Sets or retrieves a flag indicating the overwrite or insert mode. |
-| **[Sum](sum)** | Retrieves the sum of the numbers contained in the selection. |
+| [`Sum`](sum) | Retrieves the sum of the numbers contained in the selection. |
 | **[Text](selection_text)** | Retrieves the selected text, or inserts a string at the cursor position. |
-| **[TextLength](text_length)** | Retrieves the length of the selected text. |
+| [`TextLength`](text_length) | Retrieves the length of the selected text. |
 
 ## Methods
 
 |     |     |
 | --- | --- |
-| **[BatchFind](batch_find)** | Searches for multiple strings. |
-| **[BatchReplace](batch_replace)** | Replaces multiple strings. |
+| [`BatchFind`](batch_find) | Searches for multiple strings. |
+| [`BatchReplace`](batch_replace) | Replaces multiple strings. |
 | **[ChangeCase](selection_changecase)** | Changes the case of the selected text. |
 | **[ChangeWidth](selection_changewidth)** | Changes the width of the selected text. |
 | **[CharLeft](selection_charleft)** | Moves the cursor the specified number of characters to the left. |
@@ -35,7 +35,7 @@
 | **[DuplicateLine](selection_duplicateline)** | Duplicates the current line. |
 | **[EndOfDocument](selection_endofdocument)** | Moves the cursor to the end of the document. |
 | **[EndOfLine](selection_endofline)** | Moves the cursor to the end of the current line. |
-| [**ExtractFrequent**](extract_frequent) | Extracts frequently used strings into a new document. |
+| [`ExtractFrequent`](extract_frequent) | Extracts frequently used strings into a new document. |
 | **[Find](selection_find)** | Searches for the specified string. |
 | **[FindRepeat](selection_findrepeat)** | Repeats the previous search for the same string. |
 | **[Format](selection_format)** | Inserts or deletes newline characters in the selection. |
@@ -63,13 +63,13 @@
 | **[PreviousBookmark](selection_previousbookmark)** | Moves to the previous bookmark in the document. |
 | **[Replace](selection_replace)** | Replaces a string in the document. |
 | **[SelectAll](selection_selectall)** | Selects the entire document. |
-| **[SelectColumn](select_column)** | Selects specified columns in a CSV mode. |
+| [`SelectColumn`](select_column) | Selects specified columns in a CSV mode. |
 | **[SelectLine](selection_selectline)** | Selects a line at the cursor. |
 | **[SelectWord](selection_selectword)** | Selects an entire word at the cursor. |
 | **[SetActivePoint](selection_setactivepoint)** | Moves the cursor position and optionally extends the selection. |
 | **[SetAnchorPoint](selection_setanchorpoint)** | Sets the origin point of the selection. |
 | **[SetBookmark](selection_setbookmark)** | Sets a bookmark at the cursor position. |
-| **[Sort](sort)** | Sorts or removes duplicate split strings in the selection. |
+| [`Sort`](sort) | Sorts or removes duplicate split strings in the selection. |
 | **[StartOfDocument](selection_startofdocument)** | Moves the cursor to the start of the document. |
 | **[StartOfLine](selection_startofline)** | Moves the cursor to the start of the line. |
 | **[Tabify](selection_tabify)** | Converts spaces to tabs in the selection. |

@@ -12,7 +12,7 @@
 | [HighlightMatchingBrackets](highlight_matching_brackets) | 구성 속성 [**강조 표시 (2)** 탭](../../dlg/properties/highlight2/index) 의<br> **표시 일치 괄호 강조하기** 체크 박스에 해당합니다. |
 | [LineComment1](line_comment1) | 구성 속성 [**강조 표시 (2)** 탭](../../dlg/properties/highlight2/index) 의<br> **설명 그룹 박스 \- 줄 설명** 텍스트 박스에 해당합니다. |
 | [LineComment2](line_comment2) | 구성 속성 [**강조 표시 (2)** 탭](../../dlg/properties/highlight2/index) 의<br> **설명 그룹 박스 \- 줄 설명** 체크 박스에 해당합니다. |
-| [List](list) | [**HighlightList** 컬렉션](../highlight_list/index) 을 검색합니다. |
+| [List](list) | [`HighlightList` 컬렉션](../highlight_list/index) 을 검색합니다. |
 | [QuoteContinue](quote_continue) | 구성 속성 [**강조 표시 (2)** 탭](../../dlg/properties/highlight2/index) 의<br> **따옴표로 닫힌 문자열 그룹 박스 \- 다음 줄로 계속하기** 체크 박스에 해당합니다. |
 | [QuoteDouble](quote_double) | 구성 속성 [**강조 표시 (2)** 탭](../../dlg/properties/highlight2/index) 의<br> **따옴표로 닫힌 문자열 그룹 박스 \- 큰 따옴표 "..."** 체크 박스에 해당합니다. |
 | [QuoteSingle](quote_single) | 구성 속성 [**강조 표시 (2)** 탭](../../dlg/properties/highlight2/index) 의<br> **따옴표로 닫힌 문자열 그룹 박스 \- 작은 따옴표 '...'** 체크 박스에 해당합니다. |

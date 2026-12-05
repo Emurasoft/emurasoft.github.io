@@ -4,7 +4,7 @@
 
 |     |     |
 | --- | --- |
-| **[Config](config)** | Config 개체를 검색합니다. |
+| [`Config`](config) | Config 개체를 검색합니다. |
 | **[ConfigName](document_configname)** | 현재 구성 이름을 검색하거나 설정합니다. |
 | **[Encoding](document_encoding)** | 열린 파일의 현재 인코딩을 검색하거나 설정합니다. |
 | **[FontCategory](document_fontcategory)** | 현재 글꼴 범주를 검색하거나 설정합니다. |
@@ -26,8 +26,8 @@
 | **[close](document_close)** | 문서를 닫습니다. |
 | **[CopyFullName](document_copyfullname)** | 클립보드에 문서의 전체 경로와 파일 이름을 복사합니다. |
 | **[CopyPath](document_copypath)** | 클립보드에 문서의 경로만을 복사합니다. |
-| **[GetLine](getline)** | 지정된 줄의 텍스트를 검색합니다. |
-| **[GetLines](getlines)** | 문서의 줄 수를 검색합니다. |
+| [`GetLine`](getline) | 지정된 줄의 텍스트를 검색합니다. |
+| [`GetLines`](getlines) | 문서의 줄 수를 검색합니다. |
 | **[Redo](document_redo)** | [**실행 취소** 명령](../../cmd/edit/edit_undo) 으로<br> 실행을 취소한 마지막 동작을 다시 실행합니다. |
 | **[Save](document_save)** | 문서를 저장합니다. |
 | **[Undo](document_undo)** | 마지막 동작을 실행 취소합니다. |

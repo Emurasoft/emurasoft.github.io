@@ -18,7 +18,7 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ st
 
 _filters_
 
-Specifies a [**Filters** Collection](../filters/index) which contains search strings and flags.
+Specifies a [`Filters` Collection](../filters/index) which contains search strings and flags.
 
 _strPath_
 

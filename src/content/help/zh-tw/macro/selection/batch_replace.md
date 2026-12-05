@@ -18,7 +18,7 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 
 _filters_
 
-指定包含搜索和取代字串和標志的 [**Filters** 集合](../filters/index)。
+指定包含搜索和取代字串和標志的 [`Filters` 集合](../filters/index)。
 
 _nFlags_
 

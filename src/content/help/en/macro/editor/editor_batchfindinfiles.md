@@ -20,7 +20,7 @@ nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFi
 
 _filters_
 
-Specifies a [**Filters** Collection](../filters/index) which contains search strings and flags.
+Specifies a [`Filters` Collection](../filters/index) which contains search strings and flags.
 
 _strPath_
 

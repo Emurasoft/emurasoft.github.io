@@ -18,7 +18,7 @@ nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFi
 
 _filters_
 
-指定包含搜索字串和標志的 [**Filters** 集合](../filters/index)。
+指定包含搜索字串和標志的 [`Filters` 集合](../filters/index)。
 
 _strPath_
 
