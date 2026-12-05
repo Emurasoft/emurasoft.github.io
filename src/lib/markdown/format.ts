@@ -1,3 +1,4 @@
+import { findInlineDestination } from './destination';
 import { buildLineStarts, isEscaped, locate, markFencedBlocks, markHtmlComments, markInlineCode } from './mask';
 
 export type MarkdownRule =
@@ -165,34 +166,11 @@ const scanLinkExtension = (source: string, context: ScanContext, closeBracket: n
 	if (context.mask[closeBracket] === 1 || isEscaped(source, closeBracket)) {
 		return undefined;
 	}
-	let cursor = closeBracket + 2;
-	while (cursor < source.length && (source[cursor] === ' ' || source[cursor] === '\t')) {
-		cursor++;
-	}
-	let destinationStart: number;
-	let destinationEnd: number;
-	if (source[cursor] === '<') {
-		const close = source.indexOf('>', cursor + 1);
-		if (close === -1) {
-			return undefined;
-		}
-		destinationStart = cursor + 1;
-		destinationEnd = close;
-		cursor = close + 1;
-	} else {
-		destinationStart = cursor;
-		while (cursor < source.length && !/[\s)]/.test(source[cursor])) {
-			cursor++;
-		}
-		destinationEnd = cursor;
-	}
-	while (cursor < source.length && (source[cursor] === ' ' || source[cursor] === '\t')) {
-		cursor++;
-	}
-	if (source[cursor] !== ')') {
+	const target = findInlineDestination(source, closeBracket);
+	if (target === null) {
 		return undefined;
 	}
-	const destination = source.slice(destinationStart, destinationEnd);
+	const destination = source.slice(target.start, target.end);
 	if (destination.startsWith('#') || destination.startsWith('/') || destination.includes('://')) {
 		return undefined;
 	}
@@ -204,7 +182,7 @@ const scanLinkExtension = (source: string, context: ScanContext, closeBracket: n
 	if (!path.endsWith('.md')) {
 		return undefined;
 	}
-	const position = locate(context.starts, destinationStart);
+	const position = locate(context.starts, target.start);
 	return { ...position, rule: 'link-extension', detail: 'markdown link extension' };
 };
 
