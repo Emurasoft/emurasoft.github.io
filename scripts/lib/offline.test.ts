@@ -192,7 +192,7 @@ describe('shared chrome', () => {
 		'<body>',
 		'<header id="top_nav"><a href="#main-content">Skip</a></header>',
 		'<div id="sidebar"><section class="sphinxsidebarwrapper"><ul><li><a href="/en/cmd">Command</a></li></ul></section></div>',
-		'<div class="content"><div id="right_sidebar"><div aria-label="Page contents"><div class="page_toc"></div></div></div></div>',
+		'<div class="content"><button id="show_right_sidebar" hidden>Show page contents</button><div id="right_sidebar"><div aria-label="Page contents"><div class="page_toc"></div></div></div></div>',
 		'<div class="footer">Footer</div>',
 		'</body>',
 	].join('');
@@ -201,14 +201,16 @@ describe('shared chrome', () => {
 		const problems: OfflineProblem[] = [];
 		const chromeVariants = new Map<string, Map<string, string>>();
 		const html = rewriteHtml(page, 'en/index.html', { ...ctx, chromeVariants }, problems);
-		expect(html.match(/data-slot="[hntf]"/g)).toHaveLength(4);
+		expect(html.match(/data-slot="[hnf]"/g)).toHaveLength(3);
 		expect(html).not.toContain('<header');
 		expect(html).not.toContain('<ul>');
+		expect(html).not.toContain('right_sidebar');
+		expect(html).not.toContain('page_toc');
 		expect(html).not.toContain('Page contents');
 		expect(html).not.toContain('Footer');
 		expect(chromeVariants.get('h')?.size).toBe(1);
 		expect([...(chromeVariants.get('n')?.values() ?? [])][0]).toContain('cmd/index.html');
-		expect([...(chromeVariants.get('t')?.values() ?? [])][0]).toContain('page_toc');
+		expect(chromeVariants.has('t')).toBe(false);
 		expect([...(chromeVariants.get('f')?.values() ?? [])][0]).toContain('Footer');
 		expect(problems).toEqual([]);
 	});
