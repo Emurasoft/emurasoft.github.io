@@ -25,7 +25,6 @@ export const CHROME_SCRIPT_NAME = 'chrome.js';
 export const CHROME_SLOTS: readonly { slot: string; selector: string }[] = [
 	{ slot: 'h', selector: 'header#top_nav' },
 	{ slot: 'n', selector: '.sphinxsidebarwrapper > ul' },
-	{ slot: 't', selector: '#right_sidebar' },
 	{ slot: 'f', selector: '.footer' },
 ];
 
@@ -159,6 +158,16 @@ const removePagefindAttributes = (root: HTMLElement): void => {
 };
 
 /**
+ * The offline pages keep only the left navigation. The page contents panel and
+ * the button that shows it are dropped; the article keeps the right gutter that
+ * centers it, so its classes are left alone.
+ */
+const removeRightSidebar = (root: HTMLElement): void => {
+	root.querySelector('#show_right_sidebar')?.remove();
+	root.querySelector('#right_sidebar')?.remove();
+};
+
+/**
  * Replace the inline theme bootstrap, repeated in every page, with one shared
  * blocking script. It stays in the head and stays synchronous so the saved
  * mode is applied before the first frame.
@@ -194,10 +203,10 @@ export const flattenShikiBlocks = (html: string): string => {
 };
 
 /**
- * Move the repeated header, sidebar top-level list, page contents shell, and
- * footer into one shared per-language script. A blocking script at each slot
- * inserts its variant while the page is parsed, before the deferred bundle
- * builds the page contents list and scrolls the sidebar to the current page.
+ * Move the repeated header, sidebar top-level list, and footer into one shared
+ * per-language script. A blocking script at each slot inserts its variant while
+ * the page is parsed, before the deferred bundle scrolls the sidebar to the
+ * current page.
  */
 const extractChrome = (root: HTMLElement, source: string, ctx: OfflineContext): void => {
 	const src = relativeHref(withinLanguage(source, ctx.lang), `_astro/${CHROME_SCRIPT_NAME}`);
@@ -226,9 +235,9 @@ export const chromeScript = (variants: Record<string, Record<string, string>>): 
 
 /**
  * Rewrite every URL in one built page to a relative path that resolves from
- * disk, remove the language dropdown and the head tags that point at the live
- * site, and make the client script load as a classic script. Problems are
- * appended to the caller's list.
+ * disk, remove the language dropdown, the page contents sidebar, and the head
+ * tags that point at the live site, and make the client script load as a
+ * classic script. Problems are appended to the caller's list.
  */
 /**
  * The minifier drops the quotes from a value like `href=/en/cmd/`, and when
@@ -262,6 +271,7 @@ export const rewriteHtml = (
 	const root = parse(html);
 	restoreSplitAnchors(root);
 	root.querySelector('#languageDropdown')?.remove();
+	removeRightSidebar(root);
 	removeWebOnlyHeadTags(root);
 	removePagefindAttributes(root);
 
