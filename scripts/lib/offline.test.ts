@@ -3,8 +3,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { parse } from 'node-html-parser';
-import { servedHref } from '../../src/lib/help-url';
-import { filterSidebarNavSource, parseSidebarNavSource } from '../../src/lib/sidebar-nav';
+import { parseSidebarNavSource } from '../../src/lib/sidebar-nav';
 import {
 	type OfflineContext,
 	type OfflineProblem,
@@ -13,7 +12,6 @@ import {
 	chromeScript,
 	inlineSvgUrls,
 	minifyPageHtml,
-	minifyScript,
 	minifySidebarNavSource,
 	offlineTargetFor,
 	relativeHref,
@@ -428,10 +426,6 @@ describe('rewriteCss', () => {
 });
 
 describe('generated script minification', () => {
-	test('minifies a classic script', () => {
-		expect(minifyScript('function f() {\n\treturn 1;\n}\n')).toBe('function f(){return 1}');
-	});
-
 	test('minifies the sidebar runtime but keeps the payload parseable', () => {
 		const source = [
 			'window.__HELP_NAV={"/en/about/":[]};',
@@ -450,20 +444,5 @@ describe('generated script minification', () => {
 
 	test('rejects a sidebar source without a payload', () => {
 		expect(() => minifySidebarNavSource('runtime only')).toThrow();
-	});
-});
-
-describe('sidebar nav filter for local Help', () => {
-	test('removes the license page while keeping the runtime and other links', () => {
-		const source = [
-			'window.__HELP_NAV={"/en/about/":[["Third-Party Licenses","/en/about/thirdPartyLicenses"]],"/en/cmd/":[["Align Center","/en/cmd/csv/align_center"]]};',
-			'runtime',
-			'',
-		].join('\n');
-		const filtered = filterSidebarNavSource(source, servedHref('en', 'about/thirdPartyLicenses'));
-		const sections = parseSidebarNavSource(filtered);
-		expect(sections['/en/about/']).toEqual([]);
-		expect(sections['/en/cmd/']).toEqual([['Align Center', '/en/cmd/csv/align_center']]);
-		expect(filtered.slice(filtered.indexOf(';\n'))).toBe(source.slice(source.indexOf(';\n')));
 	});
 });
