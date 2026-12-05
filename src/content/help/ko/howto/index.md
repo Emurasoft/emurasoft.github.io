@@ -10,4 +10,5 @@ customize/index
 macro/index
 plugin/index
 window/index
+mcp/index
 ```
