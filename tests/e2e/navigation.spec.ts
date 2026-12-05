@@ -306,22 +306,34 @@ test('widening after opening on mobile keeps the desktop content clear of the si
 	await expect(content).toHaveCSS('margin-left', `${SIDEBAR_WIDTH}px`);
 });
 
+test('a page without page contents keeps the gutter balancing the left rail', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/');
+
+	await expect(page.locator('#right_sidebar')).toHaveCount(0);
+	await expect(page.locator('.document')).toHaveCSS('margin-right', '240px');
+});
+
 test('the page contents toggle hides and shows the panel', async ({ page }) => {
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.goto('/en/cmd/csv/align_center');
 	const panel = page.locator('#right_sidebar');
 	const showButton = page.locator('#show_right_sidebar');
+	const content = page.locator('.document');
 
 	await expect(panel).toBeVisible();
 	await expect(showButton).toBeHidden();
+	await expect(content).toHaveCSS('margin-right', '240px');
 
 	await page.locator('#toggle_right_sidebar').click();
 	await expect(panel).toBeHidden();
 	await expect(showButton).toBeVisible();
+	await expect(content).toHaveCSS('margin-right', '0px');
 
 	await showButton.click();
 	await expect(panel).toBeVisible();
 	await expect(showButton).toBeHidden();
+	await expect(content).toHaveCSS('margin-right', '240px');
 });
 
 test('the page contents panel lists the page headings', async ({ page }) => {

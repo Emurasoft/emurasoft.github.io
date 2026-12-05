@@ -52,6 +52,9 @@ for (const home of HOMES) {
 		await expect(page.locator('.body h1').first()).toHaveText(home.heading);
 		await expect(page.locator('#sidebar')).toHaveCount(0);
 		await expect(page.locator('#show_sidebar')).toHaveCount(0);
+		await expect(page.locator('#right_sidebar')).toHaveCount(0);
+		await expect(page.locator('#show_right_sidebar')).toHaveCount(0);
+		await expect(page.locator('.document')).not.toHaveClass(/\bmr-sidebar\b/);
 		await expect(page.locator('.body .toctree-wrapper a').first()).toBeVisible();
 		await expect(page.locator('#languageDropdown-title')).toHaveText(messages.language.name);
 	});
