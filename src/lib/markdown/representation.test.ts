@@ -94,9 +94,7 @@ describe('renderHelpMarkdown links', () => {
 
 describe('renderHelpMarkdown images', () => {
 	test('rewrites a relative image to the _images URL', () => {
-		expect(render('![New Text](../../images/filenew.webp)\n')).toBe(
-			'![New Text](/en/_images/filenew.webp)\n',
-		);
+		expect(render('![New Text](../../images/filenew.webp)\n')).toBe('![New Text](/en/_images/filenew.webp)\n');
 	});
 
 	test('rewrites a link that points at a local image file', () => {
@@ -133,9 +131,7 @@ describe('renderHelpMarkdown toctrees', () => {
 				['guide/child', childSource],
 			],
 		});
-		expect(output).toBe(
-			'# Menu\n\n- [Child page](/en/guide/child)\n  - [Grandchild page](/en/guide/grandchild)\n',
-		);
+		expect(output).toBe('# Menu\n\n- [Child page](/en/guide/child)\n  - [Grandchild page](/en/guide/grandchild)\n');
 	});
 
 	test('stops at maxdepth', () => {

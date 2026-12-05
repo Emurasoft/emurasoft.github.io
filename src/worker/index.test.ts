@@ -26,6 +26,11 @@ const createEnv = (calls: Request[], missing: string[] = []): StubEnv => ({
 const request = (path: string, origin = 'http://127.0.0.1:8787', init?: RequestInit): Request =>
 	new Request(`${origin}${path}`, init);
 
+const markdownRequest = (path: string): Request =>
+	request(path, 'http://127.0.0.1:8787', { headers: { Accept: 'text/markdown' } });
+
+const paths = (calls: Request[]): string[] => calls.map((call) => new URL(call.url).pathname);
+
 describe('redirect worker', () => {
 	test('keeps the production host in production', async () => {
 		const response = await worker.fetch(
@@ -126,10 +131,6 @@ describe('root redirect', () => {
 });
 
 describe('markdown negotiation', () => {
-	const markdownRequest = (path: string): Request =>
-		request(path, 'http://127.0.0.1:8787', { headers: { Accept: 'text/markdown' } });
-	const paths = (calls: Request[]): string[] => calls.map((call) => new URL(call.url).pathname);
-
 	test('serves the .md sibling for a markdown preference', async () => {
 		const calls: Request[] = [];
 		const response = await worker.fetch(markdownRequest('/en/cmd/file/file_new'), createEnv(calls));

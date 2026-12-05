@@ -123,7 +123,7 @@ const expandIncludeFences = (source: string, pageDirectory: string, sourcePath: 
 			}
 			const expanded = expandIncludeBody(
 				lines.slice(index + 1, close).join('\n'),
-				(include[2] ?? '').trim(),
+				(include.at(2) ?? '').trim(),
 				pageDirectory,
 				sourcePath,
 				currentDepth,
