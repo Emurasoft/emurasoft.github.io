@@ -154,10 +154,6 @@
 		@apply size-3.5 [mask-image:url(/_static/globe.svg)];
 	}
 
-	.icon-search {
-		@apply size-4 [mask-image:url(/_static/search.svg)];
-	}
-
 	.page-contents {
 		@apply fixed inset-y-0 right-0 z-50 h-full w-sidebar overflow-y-auto border-l border-line bg-surface pb-4 pl-4 pr-0 pt-navbar;
 		@apply max-site:static max-site:mt-navbar max-site:h-auto max-site:max-h-[70svh] max-site:w-full max-site:border-l-0 max-site:border-b max-site:pt-0 max-site:z-auto max-site:hidden;
