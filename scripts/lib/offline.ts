@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, posix, resolve } from 'node:path';
 import minifyHtml from '@minify-html/node';
-import { type HTMLElement, parse } from 'node-html-parser';
+import { HTMLElement, TextNode, parse } from 'node-html-parser';
 import { isExternalHref } from '../../src/lib/help-url';
 import { MODES, THEME_STORAGE_KEY, themeBootstrapScript } from '../../src/lib/theme';
 import { toPosixPath } from './paths';
@@ -282,6 +282,28 @@ export const chromeScript = (variants: Record<string, Record<string, string>>): 
  * site, and make the client script load as a classic script. Problems are
  * appended to the caller's list.
  */
+/**
+ * The minifier drops the quotes from a value like `href=/en/cmd/`, and when
+ * that value ends in `/` right before `>`, node-html-parser reads the start
+ * tag as self-closing. The anchor then parses empty and its text or `<span>`
+ * becomes a sibling, which leaves a visible label outside a zero-width link.
+ * Move that one node back inside the anchor.
+ */
+const restoreSplitAnchors = (root: HTMLElement): void => {
+	for (const anchor of root.querySelectorAll('a')) {
+		if (anchor.childNodes.length > 0 || anchor.getAttribute('href') === undefined) {
+			continue;
+		}
+		const next = anchor.nextSibling;
+		if (next === null) {
+			continue;
+		}
+		if (next instanceof TextNode || (next instanceof HTMLElement && next.rawTagName === 'span')) {
+			anchor.appendChild(next);
+		}
+	}
+};
+
 export const rewriteHtml = (
 	html: string,
 	sourceRel: string,
@@ -290,6 +312,7 @@ export const rewriteHtml = (
 ): string => {
 	const source = toPosixPath(sourceRel);
 	const root = parse(html);
+	restoreSplitAnchors(root);
 	root.querySelector('#languageDropdown')?.remove();
 	removeWebOnlyHeadTags(root);
 	removePagefindAttributes(root);

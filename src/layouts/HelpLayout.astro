@@ -23,11 +23,21 @@ interface Props {
 	docname: string;
 	headings: PageHeading[];
 	showSearch?: boolean;
+	showSidebar?: boolean;
 	canonical?: string;
 	noindex?: boolean;
 }
 
-const { lang, title, docname, headings, showSearch = true, canonical, noindex = false } = Astro.props;
+const {
+	lang,
+	title,
+	docname,
+	headings,
+	showSearch = true,
+	showSidebar = true,
+	canonical,
+	noindex = false,
+} = Astro.props;
 const links = languageLinks(docname);
 const site = getSiteDataSync(lang);
 const state = sidebarState(site.nav, docname);
@@ -158,12 +168,14 @@ if (indexable) {
 			links={links}
 			showSearch={showSearch}
 		/>
-		<Sidebar
-			lang={lang}
-			nav={site.nav}
-			state={state}
-			docname={docname}
-		/>
+		{showSidebar && (
+			<Sidebar
+				lang={lang}
+				nav={site.nav}
+				state={state}
+				docname={docname}
+			/>
+		)}
 		<div class="content grow min-w-0">
 			{showToc && <PageToc lang={lang} />}
 			<div class="document mr-sidebar mb-20 mt-8 grow pt-navbar max-site:mr-0">
