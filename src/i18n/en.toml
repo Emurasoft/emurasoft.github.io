@@ -11,6 +11,10 @@ title_suffix = "EmEditor Help"
 [book]
 contents = "Contents"
 
+[code]
+copy = "Copy"
+copied = "Copied"
+
 [language]
 name = "English"
 
