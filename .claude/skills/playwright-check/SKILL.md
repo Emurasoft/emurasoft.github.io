@@ -19,9 +19,9 @@ Answer questions about the rendered site with facts from the browser instead of 
    It prints an absolute path such as `C:\Users\<you>\AppData\Local\Temp\playwright-check-k3m7\plan.json`. Write the JSON plan to that exact path with the Write tool, so decimal points, quotes, and braces never pass through PowerShell quoting. Do not shorten it to `%TEMP%` or any other shorthand. A follow-up plan gets a new path: run the helper again rather than reusing a previous one.
 3. Run it from the repository root, using the path printed in step 2 in place of `<printed path>`:
 
-```powershell
-bun .claude/skills/playwright-check/scripts/probe.ts "<printed path>"
-```
+   ```powershell
+   bun .claude/skills/playwright-check/scripts/probe.ts "<printed path>"
+   ```
 
    After the run succeeds, delete the temporary plan file and its now-empty folder:
 
