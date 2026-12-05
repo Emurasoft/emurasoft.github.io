@@ -11,6 +11,10 @@ title_suffix = "EmEditor 문서"
 [book]
 contents = "목차"
 
+[code]
+copy = "복사"
+copied = "복사됨"
+
 [language]
 name = "한국어"
 

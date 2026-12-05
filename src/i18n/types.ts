@@ -12,6 +12,10 @@ export interface Messages {
 	book: {
 		contents: string;
 	};
+	code: {
+		copy: string;
+		copied: string;
+	};
 	language: {
 		name: string;
 	};

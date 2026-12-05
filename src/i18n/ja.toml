@@ -11,6 +11,10 @@ title_suffix = "EmEditor ヘルプ"
 [book]
 contents = "目次"
 
+[code]
+copy = "コピー"
+copied = "コピーしました"
+
 [language]
 name = "日本語"
 

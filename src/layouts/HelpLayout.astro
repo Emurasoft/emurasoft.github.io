@@ -5,7 +5,7 @@ import PageToc from '../components/PageToc.astro';
 import PreviousNext from '../components/PreviousNext.astro';
 import Sidebar from '../components/Sidebar.astro';
 import TopNav from '../components/TopNav.astro';
-import { HTML_LANG, OG_LOCALE, TITLE_SEPARATOR, TITLE_SUFFIX } from '../i18n/ui';
+import { CODE_COPIED_LABEL, CODE_COPY_LABEL, HTML_LANG, OG_LOCALE, TITLE_SEPARATOR, TITLE_SUFFIX } from '../i18n/ui';
 import { canonicalUrl } from '../lib/help-url';
 import type { PageHeading } from '../lib/headings';
 import type { Lang } from '../lib/langs';
@@ -194,6 +194,8 @@ if (indexable) {
 						class="body focus:outline-none"
 						id="main-content"
 						tabindex="-1"
+						data-copy-label={CODE_COPY_LABEL[lang]}
+						data-copied-label={CODE_COPIED_LABEL[lang]}
 						{...bodyAttributes}
 					>
 						<slot />

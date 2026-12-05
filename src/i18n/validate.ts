@@ -9,6 +9,8 @@ const EXPECTED_PATHS = [
 	'html.og_locale',
 	'site.title_suffix',
 	'book.contents',
+	'code.copy',
+	'code.copied',
 	'language.name',
 	'theme.toggle',
 	'theme.modes.light',

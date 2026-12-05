@@ -16,6 +16,11 @@ export const TITLE_SUFFIX: Record<Lang, string> = byLang((messages) => messages.
 /** The heading of the print book's table of contents. */
 export const CONTENTS_LABEL: Record<Lang, string> = byLang((messages) => messages.book.contents);
 
+/** The copy button's normal and pressed labels on code blocks. */
+export const CODE_COPY_LABEL: Record<Lang, string> = byLang((messages) => messages.code.copy);
+
+export const CODE_COPIED_LABEL: Record<Lang, string> = byLang((messages) => messages.code.copied);
+
 export const LANGUAGE_NAMES: Record<Lang, string> = byLang((messages) => messages.language.name);
 
 /** The initial label for the theme toggle before the page script runs. */

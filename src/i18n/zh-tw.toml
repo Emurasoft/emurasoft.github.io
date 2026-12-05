@@ -11,6 +11,10 @@ title_suffix = "EmEditor 說明"
 [book]
 contents = "目錄"
 
+[code]
+copy = "複製"
+copied = "已複製"
+
 [language]
 name = "繁體中文"
 
