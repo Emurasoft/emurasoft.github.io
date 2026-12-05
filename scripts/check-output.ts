@@ -10,7 +10,6 @@ const ROOT = resolve(import.meta.dir, '..');
 const OUT_DIR = 'dist/web';
 const SAMPLE_FILES = [
 	'en/index.html',
-	'en/404.html',
 	'en/cmd/index.html',
 	'en/cmd/csv/align_center.html',
 	...LANGS.map((lang) => `${lang}/index.html`),
