@@ -232,6 +232,13 @@ const payloadRange = (source: string): { start: number; end: number } => {
 	return { start, end };
 };
 
+/** Split a sidebar source into its payload line and the runtime that follows it. */
+export const splitSidebarNavSource = (source: string): { payload: string; runtime: string } => {
+	const range = payloadRange(source);
+	const end = range.end + TERMINATOR.length;
+	return { payload: source.slice(0, end), runtime: source.slice(end) };
+};
+
 /** Read the payload back out of a source file. */
 export const parseSidebarNavSource = (source: string): SidebarSections => {
 	const range = payloadRange(source);

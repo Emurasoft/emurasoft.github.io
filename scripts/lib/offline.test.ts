@@ -64,6 +64,7 @@ beforeAll(() => {
 		lang: 'en',
 		allowlist: ALLOWLIST,
 		chromeVariants: new Map(),
+		chromeCache: new Map(),
 	};
 });
 

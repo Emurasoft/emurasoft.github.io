@@ -24,7 +24,8 @@ import {
 	minifySidebarNavSource,
 	rewriteCss,
 	rewriteHtml,
-	URL_ATTRIBUTES,
+	URL_ATTRIBUTE_BY_TAG,
+	URL_SELECTOR,
 } from './lib/offline';
 import { toPosixPath } from './lib/paths';
 import { buildDataScript, buildRuntimeScript, injectSearchScripts, isIndexFile } from './lib/search-offline';
@@ -177,6 +178,7 @@ const copySharedAssets = async (problems: OfflineProblem[], allowlist: ReadonlyS
 				lang,
 				allowlist,
 				chromeVariants: new Map(),
+				chromeCache: new Map(),
 			};
 			for await (const relative of new Glob('**/*').scan({ cwd: sourceRoot, onlyFiles: true })) {
 				const within = toPosixPath(relative);
@@ -225,20 +227,22 @@ const validateOfflineTree = (pages: readonly OfflinePage[], allowlist: ReadonlyS
 	const problems: OfflineProblem[] = [];
 	for (const page of pages) {
 		const root = parse(page.html);
-		for (const { selector, attribute } of URL_ATTRIBUTES) {
-			for (const element of root.querySelectorAll(selector)) {
-				const value = element.getAttribute(attribute);
-				if (value === undefined || !isInternalRelative(value, allowlist)) {
-					continue;
-				}
-				const path = value.split('#')[0].split('?')[0];
-				let target = page.file;
-				if (path !== '') {
-					target = resolve(dirname(page.file), path);
-				}
-				if (!existsSync(target) || !statSync(target).isFile()) {
-					problems.push({ file: page.sourceRel, url: value, reason: 'unresolved' });
-				}
+		for (const element of root.querySelectorAll(URL_SELECTOR)) {
+			const attribute = URL_ATTRIBUTE_BY_TAG[element.tagName];
+			if (attribute === undefined) {
+				continue;
+			}
+			const value = element.getAttribute(attribute);
+			if (value === undefined || !isInternalRelative(value, allowlist)) {
+				continue;
+			}
+			const path = value.split('#')[0].split('?')[0];
+			let target = page.file;
+			if (path !== '') {
+				target = resolve(dirname(page.file), path);
+			}
+			if (!existsSync(target) || !statSync(target).isFile()) {
+				problems.push({ file: page.sourceRel, url: value, reason: 'unresolved' });
 			}
 		}
 	}
@@ -368,6 +372,7 @@ const main = async (): Promise<void> => {
 			lang,
 			allowlist,
 			chromeVariants,
+			chromeCache: new Map(),
 		};
 		await copyLanguage(lang, problems, ctx, pages);
 		await writeOfflineSearch(lang);

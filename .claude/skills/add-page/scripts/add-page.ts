@@ -5,14 +5,15 @@
 // existing page, write one H1 per language, and append the docname to the
 // nearest section index. It never updates, renames, or deletes a page.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join, posix, relative, resolve, sep } from 'node:path';
+import { dirname, join, posix, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { describeError } from '../../../../src/lib/errors';
 import { isReservedRoute, servedHref } from '../../../../src/lib/help-url';
 import { isLang, LANGS, type Lang } from '../../../../src/lib/langs';
+import { toPosixPath } from '../../../../scripts/lib/paths';
 
 const REPO_ROOT = resolve(fileURLToPath(new URL('../../../../', import.meta.url)));
 const CONTENT_ROOT = join(REPO_ROOT, 'src', 'content', 'help');
-const LANGUAGES = LANGS;
 const SEGMENT_PATTERN = /^[a-z0-9_-]+$/;
 const TITLE_LETTER = /\p{L}/u;
 const FENCE = /^ {0,3}(`{3,}|~{3,})\s*\{toctree\}\s*$/;
@@ -20,16 +21,14 @@ const CLOSING_FENCE = /^ {0,3}(`{3,}|~{3,})\s*$/;
 const EXPLICIT_TARGET = /^(.*?)\s*<([^<>]+)>$/;
 const USAGE = 'Usage: bun .claude/skills/add-page/scripts/add-page.ts <plan.json> [--dry-run]';
 
-type Language = Lang;
-
 interface Target {
 	/** Language-relative docname with normalized slashes. */
 	docname: string;
-	titles: Record<Language, string>;
+	titles: Record<Lang, string>;
 }
 
 interface PlannedPage {
-	language: Language;
+	language: Lang;
 	file: string;
 	url: string;
 }
@@ -37,7 +36,7 @@ interface PlannedPage {
 type NavigationStatus = 'inserted' | 'would-insert' | 'unchanged' | 'no-index' | 'no-toctree';
 
 interface NavigationPlan {
-	language: Language;
+	language: Lang;
 	file: string;
 	entry: string;
 	status: NavigationStatus;
@@ -63,9 +62,7 @@ interface ToctreeBlock {
 // Files written by this run, reported when a write fails partway through.
 const written: string[] = [];
 
-const toPosix = (path: string): string => path.split(sep).join('/');
-
-const repoPath = (path: string): string => toPosix(relative(REPO_ROOT, path));
+const repoPath = (path: string): string => toPosixPath(relative(REPO_ROOT, path));
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
 	typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -74,16 +71,9 @@ const printJson = (value: unknown): void => {
 	console.log(JSON.stringify(value, null, 2));
 };
 
-const errorMessage = (error: unknown): string => {
-	if (error instanceof Error) {
-		return error.message;
-	}
-	return String(error);
-};
-
 const stripCarriageReturn = (line: string): string => line.replace(/\r$/, '');
 
-const targetFile = (language: Language, docname: string): string => {
+const targetFile = (language: Lang, docname: string): string => {
 	const file = join(CONTENT_ROOT, language, ...docname.split('/'));
 	return `${file}.md`;
 };
@@ -117,7 +107,7 @@ const normalizeDocname = (value: string): string => {
 	return docname;
 };
 
-const checkTitle = (language: Language, value: unknown): string => {
+const checkTitle = (language: Lang, value: unknown): string => {
 	if (typeof value !== 'string') {
 		throw new Error(`The ${language} title must be a string.`);
 	}
@@ -134,12 +124,12 @@ const checkTitle = (language: Language, value: unknown): string => {
 	return title;
 };
 
-const checkTitles = (value: unknown): Record<Language, string> => {
+const checkTitles = (value: unknown): Record<Lang, string> => {
 	if (!isRecord(value)) {
-		throw new Error(`The plan needs a "titles" object with one title for each language: ${LANGUAGES.join(', ')}.`);
+		throw new Error(`The plan needs a "titles" object with one title for each language: ${LANGS.join(', ')}.`);
 	}
 	const keys = Object.keys(value);
-	const missing = LANGUAGES.filter((language) => !keys.includes(language));
+	const missing = LANGS.filter((language) => !keys.includes(language));
 	const unexpected = keys.filter((key) => !isLang(key));
 	if (missing.length > 0 || unexpected.length > 0) {
 		const parts: string[] = [];
@@ -149,13 +139,13 @@ const checkTitles = (value: unknown): Record<Language, string> => {
 		if (unexpected.length > 0) {
 			parts.push(`unexpected: ${unexpected.join(', ')}`);
 		}
-		throw new Error(`The plan needs exactly the five languages ${LANGUAGES.join(', ')}; ${parts.join('; ')}.`);
+		throw new Error(`The plan needs exactly the five languages ${LANGS.join(', ')}; ${parts.join('; ')}.`);
 	}
-	const titles: Partial<Record<Language, string>> = {};
-	for (const language of LANGUAGES) {
+	const titles: Partial<Record<Lang, string>> = {};
+	for (const language of LANGS) {
 		titles[language] = checkTitle(language, value[language]);
 	}
-	return titles as Record<Language, string>;
+	return titles as Record<Lang, string>;
 };
 
 const resolveTarget = (plan: unknown): Target => {
@@ -189,7 +179,7 @@ const readPlan = (file: string): unknown => {
 /** Never overwrite a page that is already there, in any language. */
 const checkExisting = (target: Target): void => {
 	const existing: string[] = [];
-	for (const language of LANGUAGES) {
+	for (const language of LANGS) {
 		const file = targetFile(language, target.docname);
 		if (existsSync(file)) {
 			existing.push(repoPath(file));
@@ -289,7 +279,7 @@ const planNavigation = (target: Target, dryRun: boolean): NavigationPlan[] => {
 	const parent = parentIndexDocname(target.docname);
 	const entry = toctreeEntry(parent, target.docname);
 	const plans: NavigationPlan[] = [];
-	for (const language of LANGUAGES) {
+	for (const language of LANGS) {
 		const file = targetFile(language, parent);
 		const displayFile = repoPath(file);
 		if (!existsSync(file)) {
@@ -324,7 +314,7 @@ const pageContent = (title: string): string => `# ${title}\r\n`;
 
 const planPages = (target: Target): PlannedPage[] => {
 	const pages: PlannedPage[] = [];
-	for (const language of LANGUAGES) {
+	for (const language of LANGS) {
 		pages.push({
 			language,
 			file: repoPath(targetFile(language, target.docname)),
@@ -343,10 +333,7 @@ const createPages = (target: Target, pages: readonly PlannedPage[]): void => {
 	}
 };
 
-const applyNavigation = (plans: readonly NavigationPlan[], dryRun: boolean): void => {
-	if (dryRun) {
-		return;
-	}
+const applyNavigation = (plans: readonly NavigationPlan[]): void => {
 	for (const plan of plans) {
 		if (plan.nextText === null) {
 			continue;
@@ -390,7 +377,7 @@ const run = (args: string[]): void => {
 	const navigation = planNavigation(target, dryRun);
 	if (!dryRun) {
 		createPages(target, pages);
-		applyNavigation(navigation, dryRun);
+		applyNavigation(navigation);
 	}
 	const report: Report = {
 		docname: target.docname,
@@ -410,7 +397,7 @@ const run = (args: string[]): void => {
 try {
 	run(process.argv.slice(2));
 } catch (error) {
-	const report: Record<string, unknown> = { error: errorMessage(error) };
+	const report: Record<string, unknown> = { error: describeError(error) };
 	if (written.length > 0) {
 		report.written = written;
 	}

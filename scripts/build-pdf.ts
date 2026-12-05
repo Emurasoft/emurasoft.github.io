@@ -1,6 +1,7 @@
 import { spawnSync } from 'node:child_process';
 import { existsSync, rmSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
+import type { Lang } from '../src/lib/langs';
 import { clearSiteCache } from '../src/lib/site';
 import { buildBookStructure, writeBookHtml } from './lib/pdf-book';
 import { toPosixPath } from './lib/paths';
@@ -8,7 +9,7 @@ import { toPosixPath } from './lib/paths';
 const ROOT = resolve(import.meta.dir, '..');
 const STYLESHEET_PATH = 'pdf/print.css';
 const DOCKER_IMAGE = 'emeditor-help-pdf';
-const PDF_LANGS = ['en', 'ja', 'zh-cn', 'zh-tw'] as const;
+const PDF_LANGS = ['en', 'ja', 'zh-cn', 'zh-tw'] as const satisfies readonly Lang[];
 const PDF_LANGUAGE_LIST = 'en, ja, zh-cn, and zh-tw';
 const USAGE = 'Usage: bun run pdf -- [en|ja|zh-cn|zh-tw ...] [--limit N] [--html-only] [--docker]';
 const WEASYPRINT_MISSING =

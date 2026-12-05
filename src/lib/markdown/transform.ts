@@ -305,7 +305,8 @@ const allowsChildren = (depth: number, maxDepth: number | null): boolean => {
 const applyHeadingIds = (tree: HelpHastTree): PageHeading[] => {
 	const records: HeadingRecord[] = [];
 	walkHeadings(tree, records);
-	removeDroppedHeadings(tree, records);
+	const dropped = new Set(records.filter((record) => record.dropped).map((record) => record.node));
+	removeDroppedHeadings(tree, dropped);
 	const ids = assignHeadingIds(records.map((record) => ({ text: record.text, explicitId: record.explicitId })));
 	const headings: PageHeading[] = [];
 	for (let index = 0; index < records.length; index++) {
@@ -356,11 +357,12 @@ const walkHeadings = (parent: HelpHastNode, records: HeadingRecord[]): void => {
 	}
 };
 
-const removeDroppedHeadings = (parent: HelpHastNode, records: readonly HeadingRecord[]): void => {
-	const dropped = new Set(records.filter((record) => record.dropped).map((record) => record.node));
+const removeDroppedHeadings = (parent: HelpHastNode, dropped: ReadonlySet<HelpHastNode>): void => {
 	parent.children = (parent.children ?? []).filter((child) => !dropped.has(child));
 	for (const child of parent.children) {
-		removeDroppedHeadings(child, records);
+		if (child.type === 'element') {
+			removeDroppedHeadings(child, dropped);
+		}
 	}
 };
 

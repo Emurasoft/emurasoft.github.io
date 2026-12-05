@@ -263,12 +263,9 @@ const clearContentMargin = (subject: PanelSubject): void => {
 	subject.content.style[contentMarginProperty(subject.side)] = '';
 };
 
-const marginKeyframes = (side: PanelSide, target: number): { marginLeft: number } | { marginRight: number } => {
-	if (side === 'left') {
-		return { marginLeft: target };
-	}
-	return { marginRight: target };
-};
+const marginKeyframes = (side: PanelSide, target: number): Record<string, number> => ({
+	[contentMarginProperty(side)]: target,
+});
 
 const offscreenPosition = (subject: PanelSubject): number => {
 	if (subject.side === 'left') {

@@ -53,6 +53,11 @@ export const readImageSize = (data: Uint8Array): ImageSize | null => {
 	return readWebpSize(view, data.byteLength);
 };
 
+/** The path of one language's image in `public/<lang>/_images`. */
+export const imageFilePath = (lang: Lang, basename: string): string => {
+	return resolve(process.cwd(), 'public', lang, '_images', basename);
+};
+
 /**
  * Read an image from `public/<lang>/_images` and cache its dimensions. The
  * Help build fails rather than emit an image whose space it cannot reserve.
@@ -63,7 +68,7 @@ export const imageFileSize = (lang: Lang, basename: string): ImageSize => {
 	if (cached !== undefined) {
 		return cached;
 	}
-	const path = resolve(process.cwd(), 'public', lang, '_images', basename);
+	const path = imageFilePath(lang, basename);
 	let data: Buffer;
 	try {
 		data = readFileSync(path);

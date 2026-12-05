@@ -39,6 +39,11 @@ export const formatBytes = (size: number): string => {
 	return `${value.toFixed(1)} ${unit}`;
 };
 
+/** A path relative to a root, with forward slashes, for reports and archive names. */
+export const relativeToRoot = (root: string, path: string): string => {
+	return relative(root, path).split(sep).join('/');
+};
+
 /** Reports whether an absolute path is inside a directory, for destination checks. */
 export const isInside = (directory: string, path: string): boolean => {
 	const relativePath = relative(directory, path);

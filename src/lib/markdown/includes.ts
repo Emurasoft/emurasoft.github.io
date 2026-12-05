@@ -16,6 +16,24 @@ const INCLUDE_OPEN = /^ {0,3}(`{3,}|~{3,})\{include\}(?:[ \t]+(.*?))?[ \t]*$/;
 const HEADING = /^( {0,3})(#{1,6})(?=\s|$)/;
 const OPTION = /^\s*:[A-Za-z0-9_-]+:/;
 
+interface Fence {
+	marker: string;
+	length: number;
+}
+
+const openingFence = (line: string): Fence | null => {
+	const match = FENCE_OPEN.exec(line);
+	if (match === null) {
+		return null;
+	}
+	return { marker: match[1][0], length: match[1].length };
+};
+
+const closesFence = (fence: Fence, line: string): boolean => {
+	const match = FENCE_CLOSE.exec(line);
+	return match !== null && match[1][0] === fence.marker && match[1].length >= fence.length;
+};
+
 /**
  * Absolute paths of the top-level `{include}` targets in a page's Markdown.
  * This follows the fence rule the mdast plugin applies to root-level code
@@ -23,11 +41,10 @@ const OPTION = /^\s*:[A-Za-z0-9_-]+:/;
  */
 export const includeTargets = (markdown: string, pageDirectory: string): string[] => {
 	const targets: string[] = [];
-	let fence: { marker: string; length: number } | null = null;
+	let fence: Fence | null = null;
 	for (const line of markdown.split(/\r?\n/)) {
 		if (fence !== null) {
-			const closing = FENCE_CLOSE.exec(line);
-			if (closing !== null && closing[1][0] === fence.marker && closing[1].length >= fence.length) {
+			if (closesFence(fence, line)) {
 				fence = null;
 			}
 			continue;
@@ -41,10 +58,7 @@ export const includeTargets = (markdown: string, pageDirectory: string): string[
 			fence = { marker: include[1][0], length: include[1].length };
 			continue;
 		}
-		const opening = FENCE_OPEN.exec(line);
-		if (opening !== null) {
-			fence = { marker: opening[1][0], length: opening[1].length };
-		}
+		fence = openingFence(line);
 	}
 	return targets;
 };
@@ -57,19 +71,18 @@ export const normalizeIncludedHeadings = (text: string, currentDepth: number): I
 	const lines = text.split(/\r?\n/);
 	const stack: number[] = [];
 	let lastDepth = currentDepth;
-	let fence: { marker: string; length: number } | null = null;
+	let fence: Fence | null = null;
 	for (let index = 0; index < lines.length; index++) {
 		const line = lines[index];
 		if (fence !== null) {
-			const closing = FENCE_CLOSE.exec(line);
-			if (closing !== null && closing[1][0] === fence.marker && closing[1].length >= fence.length) {
+			if (closesFence(fence, line)) {
 				fence = null;
 			}
 			continue;
 		}
-		const opening = FENCE_OPEN.exec(line);
+		const opening = openingFence(line);
 		if (opening !== null) {
-			fence = { marker: opening[1][0], length: opening[1].length };
+			fence = opening;
 			continue;
 		}
 		const heading = HEADING.exec(line);

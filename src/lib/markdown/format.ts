@@ -1,12 +1,4 @@
-import {
-	buildLineStarts,
-	findFencedBlocks,
-	isEscaped,
-	locate,
-	markFencedBlocks,
-	markHtmlComments,
-	markInlineCode,
-} from './mask';
+import { buildLineStarts, isEscaped, locate, markFencedBlocks, markHtmlComments, markInlineCode } from './mask';
 
 export type MarkdownRule =
 	| 'final-newline'
@@ -116,10 +108,9 @@ interface ScanContext {
 
 const createContext = (source: string): ScanContext => {
 	const mask = new Uint8Array(source.length);
-	markFencedBlocks(source, mask);
+	const fences = markFencedBlocks(source, mask);
 	markHtmlComments(source, mask);
 	markInlineCode(source, mask);
-	const fences = findFencedBlocks(source);
 	const starts = buildLineStarts(source);
 	const lines = source.split('\n');
 	const inFence = (lineIndex: number): boolean => {
@@ -219,14 +210,11 @@ const scanLinkExtension = (source: string, context: ScanContext, closeBracket: n
 
 const scanLinks = (source: string, context: ScanContext): MarkdownProblem[] => {
 	const problems: MarkdownProblem[] = [];
-	const pattern = /\]\(/g;
-	let match = pattern.exec(source);
-	while (match !== null) {
+	for (const match of source.matchAll(/\]\(/g)) {
 		const problem = scanLinkExtension(source, context, match.index);
 		if (problem !== undefined) {
 			problems.push(problem);
 		}
-		match = pattern.exec(source);
 	}
 	return problems;
 };

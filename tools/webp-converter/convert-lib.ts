@@ -11,12 +11,12 @@
  * to convert.
  */
 import { existsSync, readFileSync, statSync, unlinkSync } from 'node:fs';
-import { basename, dirname, extname, join, resolve, sep } from 'node:path';
+import { basename, dirname, extname, join, resolve } from 'node:path';
 import type { Diagnostic } from './media-key';
 import { mapPool, mediaPoolLimit, writeFileAtomic } from './media-key';
 import type { PreparedImage } from './media-encode';
 import { prepareImage } from './media-encode';
-import { compareText, describeError, formatBytes, isInside, walkFiles } from './media-shared';
+import { compareText, describeError, formatBytes, isInside, relativeToRoot, walkFiles } from './media-shared';
 
 interface ConvertDirectoryOptions {
 	/** The repository root. */
@@ -80,12 +80,6 @@ const displayPath = (root: string, path: string): string => {
 	return path;
 };
 
-const relativeToRoot = (root: string, path: string): string => {
-	const relativePath = path.slice(root.length);
-	const trimmed = relativePath.startsWith(sep) ? relativePath.slice(1) : relativePath;
-	return trimmed.split(sep).join('/');
-};
-
 /** The destination beside the source: the same stem with the prepared extension. */
 const targetFor = (source: string, prepared: PreparedImage): string => {
 	const name = basename(source);
@@ -126,7 +120,7 @@ const prepareOne = async (root: string, source: string, onDiagnostic: Diagnostic
 	}
 };
 
-/** The WebP files in a directory keyed by lowercase stem, so a look-up ignores case. */
+/** Plan a conversion for every image file in one directory. */
 const convertOneDirectory = async (
 	root: string,
 	directory: string,

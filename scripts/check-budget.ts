@@ -1,11 +1,11 @@
 import { Glob } from 'bun';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { extname, join, resolve } from 'node:path';
+import { isMetaRefreshPage } from '../src/lib/legacy-redirects';
 
 const DEFAULT_ROOT = 'dist/web';
 const DEFAULT_MAX_ASSETS = 25000;
 const IMAGE_EXTENSIONS = new Set(['.png', '.svg', '.ico', '.webp']);
-const REFRESH_PATTERN = /<meta[^>]+http-equiv\s*=\s*["']?refresh/i;
 
 interface Counts {
 	contentPages: number;
@@ -76,7 +76,7 @@ const countFiles = async (rootDir: string): Promise<Counts> => {
 			const path = join(rootDir, relative);
 			counts.htmlBytes += statSync(path).size;
 			const text = await Bun.file(path).text();
-			if (REFRESH_PATTERN.test(text)) {
+			if (isMetaRefreshPage(text)) {
 				counts.redirectPages++;
 			} else {
 				counts.contentPages++;

@@ -13,9 +13,10 @@
  */
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { extname, join, resolve } from 'node:path';
+import { isExternalHref } from '../../src/lib/help-url';
 import { LANGS } from '../../src/lib/langs';
 import type { Diagnostic } from './media-key';
-import { compareText, describeError, walkFiles } from './media-shared';
+import { compareText, describeError, relativeToRoot, walkFiles } from './media-shared';
 
 const USAGE_LINE = 'usage: bun tools/webp-converter/rewrite-references.ts';
 
@@ -37,8 +38,6 @@ const DESTINATION = /\]\(\s*(<[^>\n]*>|[^)\s]+)/g;
 
 /** A file name the converter would have turned into `.webp`. */
 const RASTER_NAME = /^(.+)\.(png|jpe?g)$/i;
-
-const EXTERNAL = /^[a-z][a-z0-9+.-]*:/i;
 
 class UsageError extends Error {
 	constructor(message: string) {
@@ -122,7 +121,7 @@ const rewriteDestination = (
 		suffix = path.slice(marker);
 		path = path.slice(0, marker);
 	}
-	if (path === '' || path.startsWith('/') || path.startsWith('#') || path.startsWith('//') || EXTERNAL.test(path)) {
+	if (path === '' || path.startsWith('/') || path.startsWith('#') || isExternalHref(path)) {
 		return null;
 	}
 	const slash = path.lastIndexOf('/');
@@ -190,7 +189,7 @@ export const rewriteReferences = (options: RewriteOptions): ReferenceResult => {
 				},
 			);
 			for (const path of files) {
-				const shown = showPath(root, path);
+				const shown = relativeToRoot(root, path);
 				try {
 					const references = rewriteFile(path, map, (url) => {
 						result.unmatched.push({ file: shown, url });
@@ -211,12 +210,6 @@ export const rewriteReferences = (options: RewriteOptions): ReferenceResult => {
 		result.perLanguage.push(summary);
 	}
 	return result;
-};
-
-const showPath = (root: string, path: string): string => {
-	const relativePath = path.slice(root.length);
-	const trimmed = relativePath.startsWith('\\') || relativePath.startsWith('/') ? relativePath.slice(1) : relativePath;
-	return trimmed.split('\\').join('/');
 };
 
 const parseArguments = (argv: string[]): { help: boolean } => {

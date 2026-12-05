@@ -294,16 +294,12 @@ const includeTimestamps = async (
 };
 
 const dateSources = (): DateSource[] => {
-	const sources: DateSource[] = [];
-	for (const lang of LANGS) {
-		for (const docname of getDocnames(lang).list) {
-			sources.push({
-				key: `${lang}/${docname}`,
-				paths: [`${CONTENT_ROOT}/${lang}/${docname}.md`],
-			});
-		}
-	}
-	return sources;
+	return LANGS.flatMap((lang) =>
+		getDocnames(lang).list.map((docname) => ({
+			key: `${lang}/${docname}`,
+			paths: [`${CONTENT_ROOT}/${lang}/${docname}.md`],
+		})),
+	);
 };
 
 const toRepoPath = (absolute: string): string => {
@@ -317,17 +313,19 @@ const toRepoPath = (absolute: string): string => {
 const modifiedTime = (lang: Lang, docname: string): string => {
 	const path = helpPageFilePath(lang, docname);
 	console.warn(`Missing Git date for ${lang}/${docname}; using the file modification time. Commit the file to fix.`);
-	return statSync(path)
-		.mtime.toISOString()
-		.replace(/\.\d{3}Z$/, 'Z');
+	return formatDate(statSync(path).mtime);
 };
 
 const missingDate = (lang: Lang, docname: string): Error => {
 	return new Error(`Missing Git date for ${lang}/${docname}. Commit the file first.`);
 };
 
+const formatDate = (date: Date): string => {
+	return date.toISOString().replace(/\.\d{3}Z$/, 'Z');
+};
+
 export const formatTimestamp = (timestamp: number): string => {
-	return new Date(timestamp * 1000).toISOString().replace(/\.\d{3}Z$/, 'Z');
+	return formatDate(new Date(timestamp * 1000));
 };
 
 const runGit = (args: readonly string[]): Promise<GitResult> => {

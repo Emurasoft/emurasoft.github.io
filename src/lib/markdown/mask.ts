@@ -38,10 +38,12 @@ export const findFencedBlocks = (source: string): FencedBlock[] => {
 };
 
 /** Ignore everything inside a fenced code block, including the opening and closing fences. */
-export const markFencedBlocks = (source: string, mask: Uint8Array): void => {
-	for (const block of findFencedBlocks(source)) {
+export const markFencedBlocks = (source: string, mask: Uint8Array): FencedBlock[] => {
+	const blocks = findFencedBlocks(source);
+	for (const block of blocks) {
 		markRange(mask, block.start, block.end);
 	}
+	return blocks;
 };
 
 /** Ignore HTML comments, which may span lines. */

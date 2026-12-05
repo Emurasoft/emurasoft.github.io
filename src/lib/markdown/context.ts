@@ -7,7 +7,7 @@ import { isLang, type Lang } from '../langs';
 import { loadAllowlist } from '../link-allowlist';
 import { getSiteDataSync } from '../site';
 import type { ParsedToctrees } from '../toctree';
-import { imageFileSize, type ImageSize } from './image-size';
+import { imageFilePath, imageFileSize, type ImageSize } from './image-size';
 
 export interface HelpPageInfo {
 	lang: Lang;
@@ -76,7 +76,7 @@ export const createHelpContext = (fileURL: URL | undefined): HelpTransformContex
 };
 
 export const imageFileExists = (lang: Lang, basename: string): boolean => {
-	return existsSync(resolve(process.cwd(), 'public', lang, '_images', basename));
+	return existsSync(imageFilePath(lang, basename));
 };
 
 const readHelpVersion = (): string => {
