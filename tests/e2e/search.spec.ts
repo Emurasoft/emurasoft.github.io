@@ -136,6 +136,34 @@ test('the header search expands and submits below the site breakpoint', async ({
 	await expect(page.locator('#search-results li a').first()).toBeVisible({ timeout: 30_000 });
 });
 
+test('the top bar search button fills the field box', async ({ page }) => {
+	const width = page.viewportSize()?.width ?? 0;
+	test.skip(width < 800, 'the search field is collapsed behind the toggle below the site breakpoint');
+	await page.goto('/en/');
+	const inputBox = await page.locator('#search-input').boundingBox();
+	const buttonBox = await page.locator('#searchbox button').boundingBox();
+	expect(inputBox).not.toBeNull();
+	expect(buttonBox).not.toBeNull();
+	if (inputBox === null || buttonBox === null) {
+		return;
+	}
+	expect(buttonBox.height).toBeCloseTo(inputBox.height, 0);
+	expect(buttonBox.y).toBeCloseTo(inputBox.y, 0);
+});
+
+test('the Search page button fills the field box', async ({ page }) => {
+	await page.goto('/en/search');
+	const inputBox = await page.locator('#search-page-input').boundingBox();
+	const buttonBox = await page.locator('#search-form button').boundingBox();
+	expect(inputBox).not.toBeNull();
+	expect(buttonBox).not.toBeNull();
+	if (inputBox === null || buttonBox === null) {
+		return;
+	}
+	expect(buttonBox.height).toBeCloseTo(inputBox.height, 0);
+	expect(buttonBox.y).toBeCloseTo(inputBox.y, 0);
+});
+
 test('the Search page shows no search toggle', async ({ page }) => {
 	await page.goto('/en/search');
 	await expect(page.locator('#search_toggle')).toHaveCount(0);

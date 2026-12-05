@@ -40,7 +40,6 @@ if (!isLang(lang)) {
 		action={servedHref(lang, 'search')}
 		method="get"
 		data-lang={lang}
-		class="flex flex-col gap-2 site:flex-row"
 	>
 		<label
 			for="search-page-input"
@@ -48,23 +47,24 @@ if (!isLang(lang)) {
 		>
 			{SEARCH_LABEL[lang]}
 		</label>
-		<input
-			id="search-page-input"
-			type="search"
-			name="q"
-			autocomplete="off"
-			autocorrect="off"
-			autocapitalize="off"
-			spellcheck="false"
-			placeholder={SEARCH_PAGE_PLACEHOLDER[lang]}
-			class="grow rounded border border-field-border bg-field p-2 text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link"
-		/>
-		<button
-			class="btn"
-			type="submit"
-		>
-			{SEARCH_BUTTON[lang]}
-		</button>
+		<div class="page-search-group">
+			<input
+				id="search-page-input"
+				type="search"
+				name="q"
+				autocomplete="off"
+				autocorrect="off"
+				autocapitalize="off"
+				spellcheck="false"
+				placeholder={SEARCH_PAGE_PLACEHOLDER[lang]}
+			/>
+			<button
+				class="btn h-auto rounded-none border-l border-page-field-border bg-page-button px-4 text-sm text-page-button-ink"
+				type="submit"
+			>
+				{SEARCH_BUTTON[lang]}
+			</button>
+		</div>
 	</form>
 	<p
 		id="search-status"
