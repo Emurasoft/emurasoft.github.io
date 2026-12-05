@@ -159,8 +159,8 @@ Evidence map:
 | Which menu path holds it? | The `MENU` block and its nested `POPUP` entries |
 | Is this command ID still used? | `plugin.h` `EEID_*` and `resource-files/<lang>/resource.h` |
 | Is this shortcut correct? | `IDR_MAIN_ACCEL` `ACCELERATORS` in the `.rc` |
-| Is this the default? | `defcfg.h`, `defconfig.h`, `defcolor.h`, and `common.h` |
-| Does the editor really behave this way? | `core/*.h` and `core/*.cpp`, especially the view and document classes, plus the unit tests |
+| Is this the default? | The default-configuration headers |
+| Does the editor really behave this way? | The editor source that implements the behavior, plus the unit tests |
 | When did this change? | Git tags, `git show`, and `git log -S` |
 
 History commands:
@@ -251,7 +251,7 @@ The remaining claims, sorted by location. This table has no severity and no note
 
 | File:line | Claim | Evidence |
 | --- | --- | --- |
-| `multiple_selection_editing.md:3` | F8 starts and ends multiple selections | `resource-files/emedloce/emedloce.rc` `IDR_MAIN_ACCEL`: `VK_F8 → ID_SELECT_CHAR`; `core/view_core.h` `CViewCore::SelectCharCore()` |
+| `multiple_selection_editing.md:3` | F8 starts and ends multiple selections | `resource-files/emedloce/emedloce.rc` `IDR_MAIN_ACCEL`: `VK_F8 → ID_SELECT_CHAR` |
 | `multiple_selection_editing.md:3` | Ctrl+R → Add Next Occurrence | `resource-files/emedloce/emedloce.rc` `IDR_MAIN_ACCEL`: `"R", ID_ADD_NEXT_OCCURRENCE, VIRTKEY, CONTROL` |
 | `multiple_selection_editing.md:3` | Ctrl+Shift+A → Select All Occurrences | `resource-files/emedloce/emedloce.rc` `IDR_MAIN_ACCEL`: `"A", ID_SELECT_ALL_OCCURRENCES, VIRTKEY, SHIFT, CONTROL` |
 | `multiple_selection_editing.md:11` | Shift+F8 → Switch Starting Point and Ending Point | `resource-files/emedloce/emedloce.rc` `IDR_MAIN_ACCEL`: `VK_F8, ID_SWITCH_START_END_SELECT, VIRTKEY, SHIFT` |
