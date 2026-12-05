@@ -329,14 +329,13 @@ const setupLanguageMenuHover = (): void => {
 		return;
 	}
 	const trigger = root.querySelector<HTMLButtonElement>(':scope > button');
-	const popover = root.querySelector<HTMLElement>(':scope > [data-popover]');
-	if (trigger === null || popover === null) {
+	if (trigger === null) {
 		return;
 	}
-	attachLanguageMenuHover(root, trigger, popover);
+	attachLanguageMenuHover(root, trigger);
 };
 
-const attachLanguageMenuHover = (dropdown: DropdownRoot, trigger: HTMLButtonElement, popover: HTMLElement): void => {
+const attachLanguageMenuHover = (dropdown: DropdownRoot, trigger: HTMLButtonElement): void => {
 	let hoverOpened = false;
 	let closeTimer: ReturnType<typeof setTimeout> | null = null;
 
@@ -371,12 +370,9 @@ const attachLanguageMenuHover = (dropdown: DropdownRoot, trigger: HTMLButtonElem
 		}
 		clearCloseTimer();
 		// The delay lets the pointer cross the gap between trigger and panel.
-		closeTimer = setTimeout(() => {
-			closeTimer = null;
-			if (!popover.contains(document.activeElement)) {
-				closeNow();
-			}
-		}, HOVER_CLOSE_DELAY);
+		// A keyboard visitor clears `hoverOpened` on the first key press, so
+		// this only closes panels no one has started using.
+		closeTimer = setTimeout(closeNow, HOVER_CLOSE_DELAY);
 	});
 
 	attachMouseClickGuard(trigger, () => hoverOpened, clearCloseTimer);
@@ -388,8 +384,8 @@ const attachLanguageMenuHover = (dropdown: DropdownRoot, trigger: HTMLButtonElem
 		clearCloseTimer();
 	});
 
-	// Basecoat handles Escape only while focus is inside the root; a panel
-	// opened by hover does not take focus.
+	// Basecoat handles Escape only while focus is inside the root, so close a
+	// hover-opened panel from here in case it is not.
 	document.addEventListener('keydown', (event) => {
 		if (event.key === 'Escape' && hoverOpened) {
 			closeNow();
