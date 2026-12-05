@@ -4,11 +4,11 @@ MCP (Model Context Protocol) lets AI apps connect to external services. EmEditor
 
 ## EmEditor Help Pages MCP
 
-The EmEditor Help Pages MCP server (MCP server name `emeditor-help-mcp`) provides access to the EmEditor help pages hosted at [help.emeditor.com](https://help.emeditor.com). It has two tools: one for searching for a help page and another for reading a help page.
+The [EmEditor Help Pages MCP server](https://github.com/Emurasoft/emeditor-help-mcp) (MCP server name `emeditor-help-mcp`) provides access to the EmEditor help pages hosted at [help.emeditor.com](https://help.emeditor.com). It has two tools: one for searching for a help page and another for reading a help page.
 
 When you use this MCP server with your AI app, the AI is able to answer EmEditor-related questions more accurately than an internet-wide search tool.
 
-The server is hosted at `https://help.emeditor.com/mcp`. It does not require authentication to connect, and it uses the Streamable HTTP transport protocol. See the [EmEditor Help Pages MCP project](https://github.com/Emurasoft/emeditor-help-mcp) for more information.
+The server is hosted at `https://help.emeditor.com/mcp`. It does not require authentication to connect, and it uses the Streamable HTTP transport protocol.
 
 ## Adding this MCP server
 
