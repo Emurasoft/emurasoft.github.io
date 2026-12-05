@@ -69,6 +69,8 @@ export const INDEX_PAGE_TITLE: Record<Lang, string> = byLang((messages) => messa
 
 export const SEARCH_UNAVAILABLE: Record<Lang, string> = byLang((messages) => messages.search.unavailable);
 
+export const SEARCH_LOAD_MORE: Record<Lang, string> = byLang((messages) => messages.search.load_more);
+
 export const SEARCH_PAGE_PLACEHOLDER: Record<Lang, string> = byLang((messages) => messages.search.page_placeholder);
 
 export const SEARCH_STATUS_LOADING: Record<Lang, string> = byLang((messages) => messages.search.status.loading);

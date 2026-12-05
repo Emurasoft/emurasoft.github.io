@@ -47,6 +47,7 @@ page_title = "搜尋"
 index_title = "索引"
 page_placeholder = "搜尋說明"
 unavailable = "搜尋暫時無法使用。"
+load_more = "載入更多"
 
 [search.status]
 loading = "正在搜尋…"

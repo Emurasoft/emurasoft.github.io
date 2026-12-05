@@ -47,6 +47,7 @@ page_title = "Search"
 index_title = "Index"
 page_placeholder = "Search the Help"
 unavailable = "Search is temporarily unavailable."
+load_more = "Load more"
 
 [search.status]
 loading = "Searching…"
