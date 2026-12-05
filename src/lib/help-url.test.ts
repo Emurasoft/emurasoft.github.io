@@ -4,6 +4,9 @@ import {
 	canonicalUrl,
 	entryOutputFile,
 	isExternalHref,
+	markdownAssetPath,
+	markdownPathForRequest,
+	markdownUrl,
 	servedHref,
 	servedPath,
 	servedUrl,
@@ -67,6 +70,44 @@ describe('entryOutputFile', () => {
 		expect(entryOutputFile('en', 'index')).toBe('en/index.html');
 		expect(entryOutputFile('en', 'cmd/index')).toBe('en/cmd/index.html');
 		expect(entryOutputFile('en', 'cmd/csv/align_center')).toBe('en/cmd/csv/align_center.html');
+	});
+});
+
+describe('markdownAssetPath', () => {
+	test('maps each docname shape to its Markdown file', () => {
+		expect(markdownAssetPath('en', 'index')).toBe('/en/index.md');
+		expect(markdownAssetPath('en', 'cmd/index')).toBe('/en/cmd.md');
+		expect(markdownAssetPath('ja', 'cmd/csv/align_center')).toBe('/ja/cmd/csv/align_center.md');
+	});
+});
+
+describe('markdownUrl', () => {
+	test('prefixes the Help origin', () => {
+		expect(markdownUrl('zh-tw', 'cmd/index')).toBe('https://help.emeditor.com/zh-tw/cmd.md');
+	});
+});
+
+describe('markdownPathForRequest', () => {
+	test('maps a language root to its index file', () => {
+		expect(markdownPathForRequest('/en')).toBe('/en/index.md');
+		expect(markdownPathForRequest('/en/')).toBe('/en/index.md');
+		expect(markdownPathForRequest('/zh-cn/')).toBe('/zh-cn/index.md');
+	});
+
+	test('maps a page path with or without a trailing slash', () => {
+		expect(markdownPathForRequest('/en/cmd')).toBe('/en/cmd.md');
+		expect(markdownPathForRequest('/en/cmd/')).toBe('/en/cmd.md');
+		expect(markdownPathForRequest('/en/cmd/csv/align_center')).toBe('/en/cmd/csv/align_center.md');
+	});
+
+	test('rejects paths that are not pages', () => {
+		expect(markdownPathForRequest('/')).toBeNull();
+		expect(markdownPathForRequest('/fr/cmd')).toBeNull();
+		expect(markdownPathForRequest('/en/cmd.md')).toBeNull();
+		expect(markdownPathForRequest('/en/sitemap.xml')).toBeNull();
+		expect(markdownPathForRequest('/en/_images/filenew.webp')).toBeNull();
+		expect(markdownPathForRequest('/en/_static/logo-square.svg')).toBeNull();
+		expect(markdownPathForRequest('/en/pagefind/index.pf_meta')).toBeNull();
 	});
 });
 
