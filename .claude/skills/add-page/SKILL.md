@@ -67,6 +67,7 @@ When the user gives one input but not the other, ask for the missing one before 
    Do not run `bun run build` yet. The sitemap reads each page's Git date and throws `Missing Git date … Commit the file first` for an untracked page, so the build cannot pass until the new files are committed. Do not commit on the skill's behalf; tell the user to run `bun run build` after committing.
 
 5. Report the result as described under Report.
+6. Make the preview offer described under Offer a preview. Ask only after the report is shown.
 
 The script validates the docname, the five titles, the target files, and the parent `{toctree}`, and writes the five page files together or none at all. It prints one JSON object. On failure it prints `{ "error": "..." }` and exits with code 1; show the error text to the user, keep the temporary folder, report its path so the plan can be inspected, and stop. Do not work around a rejected docname or title by editing files by hand.
 
@@ -113,7 +114,7 @@ When the parent folder has no `index.md`, or that index has no `{toctree}`, the 
 - Creating a non-Help route such as `/en/search/` or a hand-authored page under `src/pages/`.
 - Editing `src/i18n` TOML, `.astro` components, or the homepage.
 - Adding the page's images; `edit-page` covers that.
-- Writing body content, choosing where to insert the page in the sidebar order, or previewing the page.
+- Writing body content or choosing where to insert the page in the sidebar order. The closing offer hands the browser view to the `preview` skill.
 - Committing or opening a pull request.
 
 ## Report
@@ -123,3 +124,15 @@ Report a table with the five languages, their files, and their served URLs, whic
 Show any `warnings` to the user. A warning means the parent folder has no section page or its index has no `{toctree}`, so the new page will not appear in the sidebar until one is added; the new page itself is correct and does not need to be moved.
 
 Finally report the `bun run check:markdown` outcome, and remind the user that `bun run build` should be run after the new files are committed so the sitemap can read their Git dates.
+
+## Offer a preview
+
+After the report, ask once whether to open the new page. Name the English page in the question, such as "The new page is at `/en/cmd/bookmarks/new_cmd`. Do you want me to open it in your browser?", and say that naming another language opens that language's page instead. Naming the page matters: a yes to this question is the confirmation the `preview` skill requires, so do not ask for a second one. When the user already asked for a preview in the original request, that request is the confirmation and names the page, so preview after the report without asking again.
+
+On a yes, use the `preview` skill with the page file from the run's report, by default the `en` entry's `file`, such as `src/content/help/en/cmd/bookmarks/new_cmd.md`. When the user named another language, pass that language's `file` instead. Pass the file rather than a URL so a section page resolves to its trailing-slash address. Report the URL the preview opened.
+
+The preview runs on the dev server, which renders the new files before they are committed; `bun run build` still has to wait for the commit as described in step 4. Do not start or stop a dev server yourself. When the user declines, or no user is available to answer, finish with the report and open nothing.
+
+Do not offer a preview after `--dry-run`, after a script failure, or while `bun run check:markdown` is failing. When the script warned that the parent section has no `{toctree}`, the preview still works and shows the new page without a sidebar entry, which makes the warning visible.
+
+A preview that cannot open is reported as an error, but the five pages remain valid: do not retry, do not fall back to `playwright-check`, and do not report the run as failed.
