@@ -272,6 +272,9 @@ export const rewriteHtml = (
 	restoreSplitAnchors(root);
 	root.querySelector('#languageDropdown')?.remove();
 	removeRightSidebar(root);
+	// The trail repeats navigation the archive already draws in the sidebar,
+	// so dropping it shrinks every page without changing what it can reach.
+	root.querySelector('.breadcrumbs')?.remove();
 	removeWebOnlyHeadTags(root);
 	removePagefindAttributes(root);
 
