@@ -217,12 +217,22 @@ test('the shared chrome script draws the page around the content', async ({ page
 	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));
 	await expect(page.locator('#top_nav')).toHaveCount(1);
 	await expect(page.locator('.sphinxsidebarwrapper > ul')).toHaveCount(1);
-	await expect(page.locator('#right_sidebar .page_toc')).toHaveCount(1);
-	// The contents list is built when the deferred bundle evaluates, so it
-	// proves the injected shell was in place before that point.
-	await expect(page.locator('#right_sidebar .page_toc a').first()).toHaveCount(1);
+	// The offline pages keep only the left navigation. The page contents panel
+	// and the button that shows it are removed from the tree on disk.
+	await expect(page.locator('#right_sidebar')).toHaveCount(0);
+	await expect(page.locator('#show_right_sidebar')).toHaveCount(0);
+	await expect(page.locator('#toggle_right_sidebar')).toHaveCount(0);
+	await expect(page.locator('.page-contents')).toHaveCount(0);
+	await expect(page.locator('.page_toc')).toHaveCount(0);
 	await expect(page.locator('div.footer')).toHaveCount(1);
 	await expect(page.locator('#mode_toggle')).toBeVisible();
+});
+
+test('the article keeps its right gutter without the page contents panel', async ({ page }) => {
+	await page.setViewportSize({ width: 1280, height: 800 });
+	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));
+	await expect(page.locator('#main-content')).toBeVisible();
+	await expect(page.locator('.document')).toHaveCSS('margin-right', '240px');
 });
 
 test('the search page header has no search box', async ({ page }) => {

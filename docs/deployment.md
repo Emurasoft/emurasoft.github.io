@@ -16,7 +16,7 @@ The Worker script `src/worker/index.ts` answers `GET` and `HEAD` requests for `/
 
 ## Local Help archives and PDFs
 
-`create-artifacts.yml` builds the local Help ZIP archives with Bun from the Astro output and attaches them to the GitHub release on a tag push; a branch dispatch only uploads `archive.zip` as an Actions artifact. Run `bun run build`, then `bun run local-help`, to reproduce the archives locally. The command rewrites `dist/web` into the self-contained tree `dist/local-help/Help/<lang>/` and writes `archive.zip` plus one ZIP per language beside it; it never modifies `dist/web`. `bun run test:local-help` checks the tree over `file://` with Playwright. PDFs are built by `build-pdf-weasyprint.yml`, which requires Python and WeasyPrint.
+`create-artifacts.yml` builds the local Help ZIP archives with Bun from the Astro output and attaches them to the GitHub release on a tag push; a branch dispatch only uploads `archive.zip` as an Actions artifact. Run `bun run build`, then `bun run local-help`, to reproduce the archives locally. The command rewrites `dist/web` into the self-contained tree `dist/local-help/Help/<lang>/` and writes `archive.zip` plus one ZIP per language beside it; it never modifies `dist/web`. The offline pages drop the page contents sidebar and keep the left navigation, along with the right gutter that centers the article. `bun run test:local-help` checks the tree over `file://` with Playwright. PDFs are built by `build-pdf-weasyprint.yml`, which requires Python and WeasyPrint.
 
 ## Domains and related services
 
