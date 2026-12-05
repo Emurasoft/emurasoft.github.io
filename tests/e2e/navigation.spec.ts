@@ -701,9 +701,10 @@ test('the breadcrumb and topic navigation use the top bar margins', async ({ pag
 
 test('the search field has an accessible label', async ({ page }) => {
 	const width = page.viewportSize()?.width ?? 0;
-	test.skip(width < 800, 'the search box is hidden below the site breakpoint');
+	test.skip(width < 800, 'the search field is collapsed behind the toggle below the site breakpoint');
 	await page.goto('/en/');
-	await expect(page.getByLabel('Quick search')).toBeVisible();
+	// The header's magnifier button shares the name, so name the textbox role.
+	await expect(page.getByRole('textbox', { name: 'Quick search' })).toBeVisible();
 	await expect(page.locator('#searchbox button')).toHaveText('Search');
 });
 
