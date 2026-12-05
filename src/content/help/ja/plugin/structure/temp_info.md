@@ -18,39 +18,39 @@ typedef struct _TEMP_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のバイトのサイズ。 [EE\_EDIT\_TEMP](../message/ee_edit_temp) メッセージを送る前にこのメンバーを sizeof( TEMP\_INFO ) に設定します。
 
-_pszTempText_
+`pszTempText`
 
 新規文書として開きたいメモリの一時テキストを指定します。
 
-_pszTitle_
+`pszTitle`
 
 新規文書のタイトルを指定します。
 
-_pszIconPath_
+`pszIconPath`
 
 新規文書として使用したいアイコンのパスとファイル名を指定します。
 
-_pszConfig_
+`pszConfig`
 
 新規文書が使用すべき構成の名前を指定します。
 
-_ptInitialCaret_
+`ptInitialCaret`
 
 初期のカーソル位置を指定します。
 
-_nID_
+`nID`
 
 アクティブ化または一時テキストを閉じたいときの ID を指定します。
 
-_nEncoding_
+`nEncoding`
 
 ファイルのエンコードを指定します。
 
-_nFlags_
+`nFlags`
 
 下記の中から一つを指定します。
 

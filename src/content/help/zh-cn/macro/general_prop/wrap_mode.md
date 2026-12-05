@@ -18,7 +18,7 @@ object.WrapMode = nMode
 
 ## 参数
 
-_nMode_
+`nMode`
 
 从下列值中选择。
 

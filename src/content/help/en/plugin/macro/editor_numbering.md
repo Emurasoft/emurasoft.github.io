@@ -8,23 +8,23 @@ HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMa
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pszFirst_
+`pszFirst`
 
 Specifies an initial value or character to insert at the first line.
 
-_pszInc_
+`pszInc`
 
 Specifies an increment in the decimal notation. This is the change in value between the first line and the second line.
 
-_nMaxLines_
+`nMaxLines`
 
 Specifies the number of lines in the decimal notation.
 
-_nFlags_
+`nFlags`
 
 You can specify a combination of the following values.
 
@@ -38,7 +38,7 @@ You can specify a combination of the following values.
 | NUM\_FLAG\_HEXADECIMAL | Inserts numbers in hexadecimal notation. |
 | NUM\_FLAG\_OCTAL | Inserts numbers in octal notation. |
 | NUM\_FLAG\_BINARY | Inserts numbers in binary notation. |
-| NUM\_FLAG\_OTHER | Inserts characters instead of numbers. Starting with the number specified in <br>the _pszFirst_ parameter, this option inserts sequential characters using the <br>increment of the Unicode value specified in the _pszInc_ parameter. Only one <br>character can be inserted at each line. |
+| NUM\_FLAG\_OTHER | Inserts characters instead of numbers. Starting with the number specified in <br>the `pszFirst` parameter, this option inserts sequential characters using the <br>increment of the Unicode value specified in the `pszInc` parameter. Only one <br>character can be inserted at each line. |
 
 ## Return Values
 

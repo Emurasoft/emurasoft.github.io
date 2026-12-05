@@ -16,7 +16,7 @@ b = shell.FolderExists( strFolder )
 
 ## 參數
 
-_strFolder_
+`strFolder`
 
 要確定其存在的資料夾的名稱。
 

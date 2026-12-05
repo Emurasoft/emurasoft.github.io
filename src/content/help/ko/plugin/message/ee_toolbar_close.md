@@ -10,7 +10,7 @@ EE_TOOLBAR_CLOSE
 
 ## 매개 변수
 
-_nToolbarID_
+`nToolbarID`
 
 닫을 도구 모음을 지정합니다. EE\_TOOLBAR\_OPEN 메시지로부터의 반환 값입니다.
 

@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 매개 변수
 
-_pnProductType_
+`pnProductType`
 
 정수 값에 대한 포인터를 지정합니다. 이 메시지는 다음의 값 중 하나를 반환합니다.
 

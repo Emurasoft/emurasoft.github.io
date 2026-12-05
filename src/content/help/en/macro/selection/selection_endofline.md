@@ -16,12 +16,12 @@ document.selection.EndOfLine [ bExtend [, nFlags ] ]
 
 ## Parameters
 
-_bExtend_
+`bExtend`
 
 Optional. Specifies whether the moved text is collapsed or not. The default
 is false and the moved text is collapsed.
 
-_nFlags_
+`nFlags`
 
 Optional. Specifies a combination of the following values:
 

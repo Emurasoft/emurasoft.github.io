@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 ## 參數
 
-_pLoadFileInfo_
+`pLoadFileInfo`
 
 指針指向一個 [LOAD\_FILE\_INFO](../structure/load_file_info) 結構。如果該參數為空，EE\_INSERT\_FILEW 會通過屬性中預設的方式打開一個檔案。
 
-_szFileName_
+`szFileName`
 
 指定一個完整路徑檔案名稱。如果指定了一個不存在的檔案，EE\_INSERT\_FILEW 會失敗。
 

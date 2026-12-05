@@ -15,11 +15,11 @@ typedef struct _SORT_INFO {
 
 ## Fields
 
-_nVer_
+`nVer`
 
 Specifies the version of this structure. Must specify VER\_SORT\_INFO.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 
@@ -56,19 +56,19 @@ Specifies a combination of the following values.
 | SORT\_UNQUOTE\_CELLS | Compares unquoted strings in cells of CSV documents. For instance, when a cell strings is _"a""b"_, the actual string to compare will be _a"b_. |
 | SORT\_WORDS | Sorts strings by the number of words. |
 
-_pszLocale_
+`pszLocale`
 
 Specifies the locale used to sort. If this is empty, the locale specified in the Customize dialog box is used.
 
-_bModified_
+`bModified`
 
 This field will be set to TRUE if the document is modified while the message is processed, otherwise it will be set to FALSE.
 
-_nNumOfColumns_
+`nNumOfColumns`
 
-Specifies the number of columns specified in the _anColumns_ field.
+Specifies the number of columns specified in the `anColumns` field.
 
-_anColumns_
+`anColumns`
 
 Specifies an array of [COLUMN\_INFO structures](column_info) each of which contains the column to be sorted and the flag to be used. This field cannot be NULL.
 

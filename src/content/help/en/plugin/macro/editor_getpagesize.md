@@ -10,11 +10,11 @@ Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_psizePage_
+`psizePage`
 
 Pointer to a [SIZE\_PTR structure](../structure/size_ptr) that will receive a page size. The page size is
 a pair of a number of lines and a number of columns that can display a page in

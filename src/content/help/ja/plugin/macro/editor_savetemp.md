@@ -8,11 +8,11 @@ Editor_SaveTemp( HWND hwnd, UINT nEditID );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nEditID_
+`nEditID`
 
 保存したい一時テキストの ID を指定します。
 

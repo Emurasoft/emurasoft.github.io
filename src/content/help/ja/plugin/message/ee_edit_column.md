@@ -11,7 +11,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [EDIT\_COLUMN\_INFO 構造体](../structure/edit_column_info) へのポインターを指定します。
 

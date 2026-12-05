@@ -11,7 +11,7 @@ lParam = (LPARAM) (SORT_INFO*) pSortInfo;
 
 ## Parameters
 
-_pSortInfo_
+`pSortInfo`
 
 Pointer to the [SORT\_INFO](../structure/sort_info) structure.
 

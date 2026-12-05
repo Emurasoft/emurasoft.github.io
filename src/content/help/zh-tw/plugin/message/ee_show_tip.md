@@ -10,7 +10,7 @@ lParam = (LPARAM) (TIP_INFO*) pTipInfo;
 
 ## 參數
 
-_pTipInfo_
+`pTipInfo`
 
 指針指向 [TIP\_INFO](../structure/tip_info) 結構。
 

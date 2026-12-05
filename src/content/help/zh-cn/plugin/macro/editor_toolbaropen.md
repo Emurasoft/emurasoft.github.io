@@ -9,11 +9,11 @@ Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pToolbarInfo_
+`pToolbarInfo`
 
 指针指向 TOOLBAR\_INFO 结构。
 

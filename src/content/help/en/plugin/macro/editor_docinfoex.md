@@ -10,16 +10,16 @@ Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 
 ## Parameters
 
-_nCmd_
+`nCmd`
 
 Specifies a parameter to retrieve or set. Please see the
-[**EE\_INFO** message](../message/ee_info) for the list of commands.
+[`EE_INFO` message](../message/ee_info) for the list of commands.
 
-_hDoc_
+`hDoc`
 
 Specifies the handle to the target document. If NULL is specified, the currently active document will be targeted. This parameter may not be used depending on nCmd.
 
-_lParam_
+`lParam`
 
 Depends on the parameter specified.
 

@@ -9,15 +9,15 @@ Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_szStatus_
+`szStatus`
 
 ステータスバーに表示するメッセージ文字列を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 

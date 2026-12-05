@@ -10,7 +10,7 @@ lParam = (LPARAM)(HINSTANCE)hInstance;
 
 ## 参数
 
-_hInstance_
+`hInstance`
 
 指定插件的实例句柄。
 

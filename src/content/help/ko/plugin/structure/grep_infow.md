@@ -19,11 +19,11 @@ typedef struct _GREP_INFOW {
 
 ## 필드
 
-_cbSize_
+`cbSize`
 
 (GREP\_INFOW)의 크기를 지정합니다.
 
-_nCP_
+`nCP`
 
 파일이 열린 코드 페이지를 지정합니다.
 
@@ -45,7 +45,7 @@ _nCP_
 | CODEPAGE\_DETECT\_CHARSET | HTML/XML 문자 집합을 검색합니다. 다른 값과 결합될 수 있습니다. |
 | CODEPAGE\_DETECT\_ALL | 모드 코드 페이지를 검색합니다. 다른 값과 결합될 수 있습니다. |
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정합니다.
 
@@ -59,29 +59,29 @@ _nFlags_
 | FLAG\_FIND\_FILENAMES\_ONLY | 파일 이름만 표시합니다. |
 | FLAG\_REPLACE\_KEEP\_OPEN | 수정된 파일들을 연 상태로 유지합니다. eeReplaceBackup과 결합될 수 없습니다. FLAG\_REPLACE\_BACKUP과 결합될 수 없습니다. |
 | FLAG\_REPLACE\_BACKUP | 백업을 저장합니다. FLAG\_REPLACE\_KEEP\_OPEN과 결합될 수 없습니다. |
-| FLAG\_FIND\_IGNORE\_FILES | _pszFilesToIgnore_ 에 의해 지정된 파일이나 폴더를 무시합니다. |
+| FLAG\_FIND\_IGNORE\_FILES | `pszFilesToIgnore` 에 의해 지정된 파일이나 폴더를 무시합니다. |
 | FLAG\_FIND\_OUTPUT | 검색 결과를 출력 표시줄로 재지정합니다. |
 
-_pszFind_
+`pszFind`
 
 검색할 문자열을 지정합니다.
 
-_pszReplace_
+`pszReplace`
 
 파일 내 바꾸기를 할 때, 대체할 문자열을 지정합니다.
 
-_pszPath_
+`pszPath`
 
 검색할 경로를 지정합니다.
 \*과 ?와 같은 와일드 카드를 포함할 수 있습니다.
 
-_pszBackupPath_
+`pszBackupPath`
 
-_nFlags_ 가 FLAG\_REPLACE\_BACKUP을 포함하는 경우, 파일 내 바꾸기를 할 때 백업 폴더를 지정합니다.
+`nFlags` 가 FLAG\_REPLACE\_BACKUP을 포함하는 경우, 파일 내 바꾸기를 할 때 백업 폴더를 지정합니다.
 
-_pszFilesToIgnore_
+`pszFilesToIgnore`
 
-_nFlags_ 가 FLAG\_FIND\_IGNORE\_FILES를 포함하는 경우, 무시할 파일 또는 폴더의 이름을 지정합니다. \* 과 ?같은 와일드 카드를 포함할 수 있습니다.
+`nFlags` 가 FLAG\_FIND\_IGNORE\_FILES를 포함하는 경우, 무시할 파일 또는 폴더의 이름을 지정합니다. \* 과 ?같은 와일드 카드를 포함할 수 있습니다.
 다중 파일을 지정하려면, 구분하기 위해 세미콜론(;)을 사용합니다.
 
 ## 버전

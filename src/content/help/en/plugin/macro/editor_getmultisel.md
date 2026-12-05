@@ -9,23 +9,23 @@ Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_iSel_
+`iSel`
 
 Index of the selection of which the information will be retrieved. If -1 is
 specified, the number of selections will be returned.
 
-_pSelInfo_
+`pSelInfo`
 
 Pointer to the
 [SEL\_INFO](../structure/sel_info) structure.
 
 ## Return Values
 
-If _iSel_ is -1, the return value is the number of selection.
+If `iSel` is -1, the return value is the number of selection.
 Otherwise, TRUE if the specified selection information is retrieved. The
 return value is FALSE if the selection is not multiple selection mode or an
 error occurs in the function.

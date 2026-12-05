@@ -16,11 +16,11 @@ list.Add nKey, nFlags, nCommand
 
 ## 參數
 
-_nKey_
+`nKey`
 
 指定要添加的項目的按鍵。
 
-_nFlags_
+`nFlags`
 
 從如下值中指定一個組合。
 
@@ -31,7 +31,7 @@ _nFlags_
 | eeCtrl | 指定必須按下 CTRL 鍵當按下加速鍵時。 |
 | eeAlt | 指定必須按下 ALT 鍵當按下加速鍵時。 |
 
-_nCommand_
+`nCommand`
 
 指定要添加的項目的命令 ID。
 

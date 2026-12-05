@@ -16,7 +16,7 @@ document.selection.DestructiveInsert str
 
 ## Parameters
 
-_str_
+`str`
 
 Specifies a string to insert, overwriting the existing text.
 

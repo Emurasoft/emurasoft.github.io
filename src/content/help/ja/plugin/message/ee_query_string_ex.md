@@ -11,7 +11,7 @@ lParam = (LPARAM) (QUERY_STRING_INFO*) pInfo;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [QUERY\_STRING\_INFO 構造体](../structure/query_string_info) へのポインターを指定します。
 

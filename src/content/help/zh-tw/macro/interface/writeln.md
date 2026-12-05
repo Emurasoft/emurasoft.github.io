@@ -16,7 +16,7 @@ Interface.writeln str
 
 ## 參數
 
-_str_
+`str`
 
 指定要傳遞的字串。
 

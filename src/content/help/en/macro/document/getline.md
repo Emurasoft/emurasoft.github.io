@@ -16,11 +16,11 @@ str = document.GetLine( yLine [, nFlags ] )
 
 ## Parameters
 
-_yLine_
+`yLine`
 
 Specifies a line number of the text to retrieve.
 
-_nFlags_
+`nFlags`
 
 Optional. You can specify a combination of the following values. If no value is specified, the logical coordinates without return codes are specified.
 

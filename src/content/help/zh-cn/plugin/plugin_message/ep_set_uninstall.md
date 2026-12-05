@@ -11,15 +11,15 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 ## 参数
 
-_hwndParent_
+`hwndParent`
 
 插件设定对话框的窗口处理。
 
-_pszUninstallCommand_
+`pszUninstallCommand`
 
 指定要运行的指令当返回值是 UNINSTALL\_RUN\_COMMAND 时。
 
-_pszUninstallParam_
+`pszUninstallParam`
 
 指定要运行的命令的参数当返回值是 UNINSTALL\_RUN\_COMMAND 时。
 

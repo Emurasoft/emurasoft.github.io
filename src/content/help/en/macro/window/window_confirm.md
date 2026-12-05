@@ -17,11 +17,11 @@ bAnswer = confirm( strQuestion, strMessage2 )
 
 ## Parameters
 
-_strQuestion_
+`strQuestion`
 
 Specifies a message to be displayed.
 
-_strMessage2_
+`strMessage2`
 
 Optional. Specifies an additional message to be displayed below the first message.
 

@@ -8,11 +8,11 @@ nLen = Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 的视图或框架窗口句柄。
 
-_nMaxLen_
+`nMaxLen`
 
 指定最大长度。如果长度超过此值，则返回该值。
 

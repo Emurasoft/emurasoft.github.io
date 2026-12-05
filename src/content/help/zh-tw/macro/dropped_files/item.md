@@ -16,7 +16,7 @@ str = DroppedFiles.Item( Index )
 
 ## 參數
 
-_Index_
+`Index`
 
 把被拖放的檔案索引指定為以 1 為基準的整數。
 

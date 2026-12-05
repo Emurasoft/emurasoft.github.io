@@ -17,35 +17,35 @@ typedef struct _COLUMN_STRUCT {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 この構造体のサイズをバイト数で指定します。
 
-_iColumn_
+`iColumn`
 
 列のインデックスを指定します。
 
-_yLineTop_
+`yLineTop`
 
 設定する最初の行の行番号を指定します。0 を指定すると、最初の行を指定します。
 
-_yLines_
+`yLines`
 
 行数を制限として指定します。0 を指定すると、制限は指定されません。
 
-_pBuf_
+`pBuf`
 
-Editor\_SetColumn インライン関数 (EE\_SET\_COLUMN メッセージ) で使用する場合、設定する文字列を指定します。文字列は、 _pszDelimiter_ で指定される区切り文字で区切ることができます。Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使用する場合、文字列を取得するバッファーを指定します。
+Editor\_SetColumn インライン関数 (EE\_SET\_COLUMN メッセージ) で使用する場合、設定する文字列を指定します。文字列は、 `pszDelimiter` で指定される区切り文字で区切ることができます。Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使用する場合、文字列を取得するバッファーを指定します。
 
-_cchBuf_
+`cchBuf`
 
 Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使用する場合、バッファーのサイズを文字単位で指定します。
 
-_pszDelimiter_
+`pszDelimiter`
 
-_pBuf_ で指定された文字列を区切る区切り文字列を指定します。これが空の場合、列のすべてのセルで同じ文字列が使用されます。
+`pBuf` で指定された文字列を区切る区切り文字列を指定します。これが空の場合、列のすべてのセルで同じ文字列が使用されます。
 
-_flags_
+`flags`
 
 次のいずれかの値を指定します。
 
@@ -56,6 +56,6 @@ _flags_
 | ALWAYS\_QUOTE | 常に引用符を追加します。 |
 | USE\_HGLOBAL | Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使用する場合、hGlobalData フィールドが新規に割り当てられたグローバル メモリを受け取ることを指定します。このフラグを使用する場合、pBuf と cchBuf フィールドは 0 でなければなりません。 |
 
-_hGlobalData_
+`hGlobalData`
 
 Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使用する場合、新規に割り当てられたグローバル メモリ オブジェクトへのハンドルを受け取る変数を指定します。呼び出し側はこのメモリ オブジェクトを GlobalFree 関数を用いて解放する必要があります。

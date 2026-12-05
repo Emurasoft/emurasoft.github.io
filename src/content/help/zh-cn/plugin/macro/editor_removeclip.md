@@ -9,15 +9,15 @@ Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_iPos_
+`iPos`
 
 指定剪贴板记录上的位置。
 
-_nFlags_
+`nFlags`
 
 指定要删除的剪贴板的格式。
 

@@ -16,7 +16,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 You can specify a combination of the following values.
 
@@ -52,16 +52,16 @@ You can specify a combination of the following values.
 | eeIgnoreNewlines | Ignores differences in newline characters. |
 | eeIgnoreTrailingSpaces | Ignores spaces after the last non-whitespace characters within a line. |
 
-_strDocument1_
+`strDocument1`
 
 Specifies the string to identify the first document. This value can be a file name, file name with the full path, or a colon (:) followed by the index of the document in the current group. For
 example, "filename.csv", "C:\\data\\filename.csv" (in case of JavaScript, "C:\\\\data\\\\filename.csv"), or ":2". If both strDocument1 and strDocument2 are empty strings, EmEditor chooses most recently used documents.
 
-_strDocument2_
+`strDocument2`
 
 Specifies the string to identify the second document. The format of this value is the same as strDocument1.
 
-_strResultFileName_
+`strResultFileName`
 
 If this parameter is specified and eeCompareGenerateReport is specified, EmEditor saves a comparison report to this path, including the name.
 

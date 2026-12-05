@@ -9,11 +9,11 @@ Editor_RotateClip( HWND hwnd, int iDirection );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_iDirection_
+`iDirection`
 
 클립보드 기록 내 현재 위치를 순환하기 원하는 방향을 지정합니다.
 

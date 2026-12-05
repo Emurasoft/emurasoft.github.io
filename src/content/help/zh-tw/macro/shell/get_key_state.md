@@ -16,7 +16,7 @@ nStatus = shell.GetKeyState( nVirtKey )
 
 ## 參數
 
-_nVirtKey_
+`nVirtKey`
 
 虛擬按鍵。如果所需的虛擬按鍵是一個字母或數字（A 至 Z，a 至 z，或 0 至 9），則 nVirtKey 必須設定為該字元的 ASCII 值。對於其他鍵，它必須是一個 [Virtual-Key 代碼](https://learn.microsoft.com/zh-tw/windows/win32/inputdev/virtual-key-codes)。
 

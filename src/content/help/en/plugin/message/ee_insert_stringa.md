@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCSTR) szString;
 
 ## Parameters
 
-_nInsertType_
+`nInsertType`
 
 Specifies a combination of the following values.
 
@@ -25,7 +25,7 @@ Specifies a combination of the following values.
 | KEEP\_SOURCE\_RETURN\_TYPE | Keep the return type (CR only, LF only or both CR and LF) specified in the szString parameter. |
 | KEEP\_DEST\_RETURN\_TYPE | Keep the destination return type (CR only, LF only or both CR and LF). |
 
-_szString_
+`szString`
 
 Specifies the string to be inserted.
 

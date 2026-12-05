@@ -13,7 +13,7 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical
 
 ## 參數
 
-_pptLogical_
+`pptLogical`
 
 指針指向一個指定要被轉換的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
 

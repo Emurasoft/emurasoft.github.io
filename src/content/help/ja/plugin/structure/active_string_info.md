@@ -13,19 +13,19 @@ typedef struct _ACTIVE_STRING_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のサイズ、sizeof( ACTIVE\_STRING\_INFO ) を指定します。
 
-_pBuf_
+`pBuf`
 
 アクティブな文字列を取得するバッファーを指定します。
 
-_cchBuf_
+`cchBuf`
 
 バッファーのサイズを文字単位で指定します。
 
-_nFlags_
+`nFlags`
 
 現在、使用されていません。
 

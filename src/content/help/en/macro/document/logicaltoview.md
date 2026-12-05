@@ -1,6 +1,6 @@
 # LogicalToView Method (Document Object)
 
-Converts the logical coordinates of a specified position to the display coordinates, and retrieves the position in the [**Point** object](../point/index).
+Converts the logical coordinates of a specified position to the display coordinates, and retrieves the position in the [`Point` object](../point/index).
 
 ### \[JavaScript\]
 
@@ -16,11 +16,11 @@ point = document.LogicalView( x, y )
 
 ## Parameters
 
-_x_
+`x`
 
 Specifies the one-based horizontal (character) position.
 
-_y_
+`y`
 
 Specifies the one-based vertical (line) position.
 

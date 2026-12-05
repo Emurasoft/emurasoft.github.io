@@ -9,15 +9,15 @@ Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nCmd_
+`nCmd`
 
 指定要检索或设置的参数。命令条目请参考 [EE\_INFO](../message/ee_info) 消息。
 
-_lParam_
+`lParam`
 
 取决于指定的参数。
 

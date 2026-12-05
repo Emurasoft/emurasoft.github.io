@@ -16,7 +16,7 @@ nAttr = shell.GetFileAttributes( strFile )
 
 ## パラメーター
 
-_strFile_
+`strFile`
 
 属性を取得するファイルまたはフォルダーの完全パス。
 

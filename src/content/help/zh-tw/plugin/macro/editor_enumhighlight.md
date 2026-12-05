@@ -8,15 +8,15 @@ Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_cchBuf_
+`cchBuf`
 
 用字元數指定緩沖區大小。要注意的是兩個空字元會被添加到亮顯字串清單末尾。如果指定的數值為 0，該消息會返回需要檢索亮顯字串清單的大小。
 
-_pBuf_
+`pBuf`
 
 指定指標至緩沖區來檢索亮顯字串清單。在這個緩沖區內，由一個空字元分隔的可用的亮顯字串清單會被檢索。兩個空字元會被添加到亮顯字串清單末尾。如果指定的數值為 0，pBuf 是空 (NULL)。
 

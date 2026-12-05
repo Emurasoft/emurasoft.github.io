@@ -8,11 +8,11 @@ Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pTipInfo_
+`pTipInfo`
 
 指针指向 [ACTIVE\_STRING\_INFO](../structure/active_string_info) 结构。
 

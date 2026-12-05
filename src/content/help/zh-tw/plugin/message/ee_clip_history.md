@@ -11,7 +11,7 @@ lParam = (LPARAM) (CLIP_INFO) pCI;
 
 ## 參數
 
-_pTI_
+`pTI`
 
 指針指向 [CLIP\_INFO](../structure/clip_info) 結構。
 

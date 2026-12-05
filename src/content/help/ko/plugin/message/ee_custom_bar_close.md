@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 매개 변수
 
-_nCustomBarID_
+`nCustomBarID`
 
 닫으려는 사용자 지정 표시줄을 지정합니다.
 이것은 EE\_CUSTOM\_BAR\_OPEN 메시지로부터의 반환 값입니다.

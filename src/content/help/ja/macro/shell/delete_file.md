@@ -16,7 +16,7 @@ shell.DeleteFile strFolder
 
 ## パラメーター
 
-_strFile_
+`strFile`
 
 削除するファイルの名前を指定します。パスの最後の要素にはワイルドカード文字を含めることができます。
 

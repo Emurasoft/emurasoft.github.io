@@ -16,41 +16,41 @@ nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCel
 
 ## Parameters
 
-_xSrcCellStart_
+`xSrcCellStart`
 
 Specifies the column number of the starting position of the source cells.
 
-_ySrcCellStart_
+`ySrcCellStart`
 
 Specifies the line number of the starting position of the source cells.
 
-_xSrcCellEnd_
+`xSrcCellEnd`
 
 Specifies the column number of the ending position of the source cells.
 
-_ySrcCellEnd_
+`ySrcCellEnd`
 
 Specifies the line number of the ending position of the source cells.
 
-_xDestCellStart_
+`xDestCellStart`
 
 Specifies the column number of the starting position of the destination cells.
 
-_yDestCellStart_
+`yDestCellStart`
 
 Specifies the line number of the starting position of the destination cells.
 
-_xDestCellEnd_
+`xDestCellEnd`
 
 Specifies the column number of the ending position of the destination cells.
 
-_yDestCellEnd_
+`yDestCellEnd`
 
 Specifies the line number of the ending position of the destination cells.
 
-_nFlags_
+`nFlags`
 
-Specifies a combination of the following values. If omitted, **eeFillDefault** will be specified.
+Specifies a combination of the following values. If omitted, `eeFillDefault` will be specified.
 
 |     |     |
 | --- | --- |
@@ -61,9 +61,9 @@ Specifies a combination of the following values. If omitted, **eeFillDefault** w
 | eeFillDontOverwrite | The AutoFill action will not overwrite the existing cells in the target range. Cannot combine with eeFlashFill. |
 | eeFillRepeat | The AutoFill action will be repeated with the new value on a non-empty cell. Cannot combine with eeFlashFill. |
 
-_nIncrement_
+`nIncrement`
 
-Specifies the number of increment for a series if only one cell is specified for the source range and if **eeFillSeries** is specified for the _nFlags_ parameter. If omitted, 1 will be specified.
+Specifies the number of increment for a series if only one cell is specified for the source range and if `eeFillSeries` is specified for the `nFlags` parameter. If omitted, 1 will be specified.
 
 ## Return Values
 

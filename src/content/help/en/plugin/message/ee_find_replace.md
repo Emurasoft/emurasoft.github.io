@@ -11,11 +11,11 @@ lParam = (LPARAM) (FIND_REPLACE_INFO*) pFindReplaceInfo;
 
 ## Parameters
 
-_pBatchInfo_
+`pBatchInfo`
 
 Pointer to the [BATCH\_INFO structure](../structure/batch_info). This parameter can be NULL if no batch search is specified.
 
-_pFindReplaceInfo_
+`pFindReplaceInfo`
 
 Pointer to the [FIND\_REPLACE\_INFO structure](../structure/find_replace_info). If pBatchInfo is not NULL, this parameter can specify the array of FIND\_REPLACE\_INFO structures.
 

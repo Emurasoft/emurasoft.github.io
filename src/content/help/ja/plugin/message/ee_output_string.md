@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## パラメーター
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -22,7 +22,7 @@ _nFlags_
 | FLAG\_FOCUS\_OUTPUT | アウトプット バーにキーボード フォーカスを設定します。 |
 | FLAG\_CLEAR\_OUTPUT | アウトプット バーの中身をクリアします。 |
 
-_szString_
+`szString`
 
 追加する文字列を指定します。
 

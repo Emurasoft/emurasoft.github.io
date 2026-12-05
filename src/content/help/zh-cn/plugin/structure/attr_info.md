@@ -15,15 +15,15 @@ typedef struct _ATTR_INFO {
 
 ## 成员
 
-_cbSize_
+`cbSize`
 
 \[In\] 以字节为单位的数据结构大小。在发送 [EE\_GET\_ATTR](../message/ee_get_attr) 消息之前，把这个成员设为sizeof ( ATTR\_INFO )。
 
-_ptLogical_
+`ptLogical`
 
 \[In\] 指定逻辑坐标中信息能被检索的位置。
 
-_nFlags_
+`nFlags`
 
 \[In\] 指定一个下列值的组合。
 
@@ -34,7 +34,7 @@ _nFlags_
 | AI\_NEED\_ATTR\_SUB | 保存由 nID 指定的临时文本。 |
 | AI\_NEED\_ALL | 需要以上全部信息。 |
 
-_nAttr_
+`nAttr`
 
 \[Out\] 该成员包含下列值之一。
 
@@ -46,11 +46,11 @@ _nAttr_
 | ATTR\_SINGLE\_QUOTE | 在单引号内。 |
 | ATTR\_TAG | 在一个标签内。 |
 
-_pszConfigScope_
+`pszConfigScope`
 
 \[Out\] 该成员包含配置名称（范围）在活动文档上指定位置处，如果 nFlags 包含 AI\_NEED\_CONFIG\_SCOPE。
 
-_pszConfigDoc_
+`pszConfigDoc`
 
 \[Out\] 该成员包含为活动文档选取的配置名称如果 nFlags 包含 AI\_NEED\_CONFIG\_DOC。
 

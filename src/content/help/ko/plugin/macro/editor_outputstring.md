@@ -8,15 +8,15 @@ Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_szString_
+`szString`
 
 추가할 문자열을 지정합니다.
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정합니다.
 

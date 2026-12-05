@@ -16,7 +16,7 @@ list.Remove Index
 
 ## 매개 변수
 
-_Index_
+`Index`
 
 1부터 시작하는 정수로된 항목의 인덱스를 지정합니다.
 

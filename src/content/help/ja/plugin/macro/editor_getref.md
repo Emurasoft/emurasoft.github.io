@@ -8,11 +8,11 @@ Editor_GetRef( HWND hwnd, ATOM atom );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_atom_
+`atom`
 
 プラグインのファイル名のアトムを指定します。
 

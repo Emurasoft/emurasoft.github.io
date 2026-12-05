@@ -10,16 +10,16 @@ Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pptDev_
+`pptDev`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the device coordinates to be
 converted.
 
-_pptView_
+`pptView`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) to receive the converted display coordinates.
 

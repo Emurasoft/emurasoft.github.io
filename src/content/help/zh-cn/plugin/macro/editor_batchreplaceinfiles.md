@@ -8,15 +8,15 @@ Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GRE
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pBatchArray_
+`pBatchArray`
 
 指针指向 [FIND\_REPLACE\_INFO 结构](../structure/find_replace_info) 的数组。
 
-_pBatchGrepInfo_
+`pBatchGrepInfo`
 
 指定指针指向 [BATCH\_GREP\_INFO 结构](../structure/batch_grep_info)。
 

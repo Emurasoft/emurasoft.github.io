@@ -1,6 +1,6 @@
 # SerialToLogical Method (Document Object)
 
-Converts a serial position to the logical coordinates, and retrieves the position in the [**Point** object](../point/index).
+Converts a serial position to the logical coordinates, and retrieves the position in the [`Point` object](../point/index).
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ point = document.SerialToLogical( nSerialPos )
 
 ## Parameters
 
-_nSerialPos_
+`nSerialPos`
 
 Specifies the serial position, which is one-based index of the character from the beginning of the entire text.
 

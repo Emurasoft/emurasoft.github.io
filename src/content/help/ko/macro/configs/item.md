@@ -1,6 +1,6 @@
 # Item 속성 (Configs 컬렉션)
 
-지정된 인덱스의 구성을 위한 [**Config** 개체](../config/index) 를 검색합니다.
+지정된 인덱스의 구성을 위한 [`Config` 개체](../config/index) 를 검색합니다.
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ doc = editor.Configs.Item( Index )
 
 ## 매개 변수
 
-_Index_
+`Index`
 
 1부터 시작하는 정수로된 구성의 인덱스를 지정합니다.
 

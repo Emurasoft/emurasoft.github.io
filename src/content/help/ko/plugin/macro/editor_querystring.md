@@ -9,11 +9,11 @@ bShortTitle = FALSE );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nCmdID_
+`nCmdID`
 
 실행할 명령 ID를 나타내는 정수를 지정합니다. 다음의 명령만 사용될 수 있습니다.
 더 자세한 정보를 위해 **[명령 참조](../../cmd/index)** 을 참조하시기 바랍니다.
@@ -30,11 +30,11 @@ _nCmdID_
 | 7680 through 7680 + 255 | [**인코딩하여 저장하기 리스트 명령**](../../cmd/file/file_save_defined) | 인코딩 이름 |
 | 9216 through 9216 + 1023 | **[매크로 리스트 명령](../../cmd/macros/macro1)** | 매크로 경로와 이름 |
 
-_bShortTitle_
+`bShortTitle`
 
 특정한 명령에 짧은 버전의 문자열이 필요한 지 여부를 지정합니다.
 
-_psz_
+`psz`
 
 문자열을 검색하기 위해 버퍼를 지정합니다.
 

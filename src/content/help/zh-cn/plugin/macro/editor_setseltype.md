@@ -9,11 +9,11 @@ Editor_SetSelType( hwnd, nSelType );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nSelType_
+`nSelType`
 
 你能指定一个下列值的组合。 However,
 SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX cannot be

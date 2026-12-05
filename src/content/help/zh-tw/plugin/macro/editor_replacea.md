@@ -9,11 +9,11 @@ Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nFlags_
+`nFlags`
 
 您能從如下值中指定一個組合。
 
@@ -29,7 +29,7 @@ _nFlags_
 | FLAG\_REPLACE\_ALL | 取代所有符合的結果。 |
 | FLAG\_REPLACE\_SEL\_ONLY | 當被用 FLAG\_REPLACE\_ALL 指定時，僅在選區中取代。 |
 
-_szFindReplace_
+`szFindReplace`
 
 指定一個要搜尋的字串和一個用來取代的字串。您必須按照先指定要搜尋的字串，然后指定用來取代的字串這個順序，另外，兩者之間必須插入空字元 ('\\0')。
 

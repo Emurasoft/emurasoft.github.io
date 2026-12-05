@@ -16,11 +16,11 @@ list.Add strName, strDelimiter
 
 ## パラメーター
 
-_sName_
+`sName`
 
 追加するアイテムの名前を指定します。
 
-_strDelimiter_
+`strDelimiter`
 
 区切り文字を指定します。
 

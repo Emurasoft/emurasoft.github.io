@@ -11,11 +11,11 @@ lParam = (LPARAM) (POINT_PTR*) pptDev;
 
 ## 매개 변수
 
-_pptView_
+`pptView`
 
 변환 될 표시 좌표를 지정하는 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터 입니다.
 
-_pptDev_
+`pptDev`
 
 변환 된 장치 좌표를 수신 할 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터 입니다.
 

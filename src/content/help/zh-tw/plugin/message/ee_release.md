@@ -10,7 +10,7 @@ lParam = (LPARAM)(HINSTANCE)hInstance;
 
 ## 參數
 
-_hInstance_
+`hInstance`
 
 指定外掛程式的實例句柄。
 

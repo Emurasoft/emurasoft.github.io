@@ -8,15 +8,15 @@ Editor_GetTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nBufferSize_
+`nBufferSize`
 
 The capacity of the buffer, in `WCHAR` elements, including space for the terminating null character.
 
-_szBuffer_
+`szBuffer`
 
 A pointer to the buffer that receives the document text.
 

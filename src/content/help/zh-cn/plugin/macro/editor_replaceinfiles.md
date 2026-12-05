@@ -8,11 +8,11 @@ Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pGrepInfo_
+`pGrepInfo`
 
 指定一个指针指向 [GREP\_INFO\_EX 结构](../structure/grep_info_ex)。
 

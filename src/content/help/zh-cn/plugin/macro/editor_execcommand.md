@@ -9,11 +9,11 @@ Editor_ExecCommand( HWND hwnd, UINT nCmdID );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nCmdID_
+`nCmdID`
 
 要执行的命令的识别符。请查看 [命令 ID](../cmdid/index)。
 

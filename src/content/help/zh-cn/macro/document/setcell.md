@@ -16,19 +16,19 @@ document.SetCell( yLine, iColumn, str, flags )
 
 ## 参数
 
-_yLine_
+`yLine`
 
 指定要设置的文本的行号。
 
-_iColumn_
+`iColumn`
 
 指定要设置的文本的列索引。
 
-_str_
+`str`
 
 指定要设置的字符串。
 
-_flags_
+`flags`
 
 指定下列值之一。
 

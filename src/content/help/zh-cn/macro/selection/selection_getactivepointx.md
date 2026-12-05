@@ -16,7 +16,7 @@ xPos = document.selection.GetActivePointX( nFlags [, iSel ] )
 
 ## 参数
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合:
 
@@ -27,9 +27,9 @@ _nFlags_
 | eePosLogicalA | 与 eePosLogical 相同，但把一个全角字符计为 2。 |
 | eePosCell | CSV 单元格单位 |
 
-_iSel_
+`iSel`
 
-可选项。指定选定内容的索引，以 1 为基准。如果指定 0 或省略，会指定标准选择。如果指定 1 或更大值，则 _nFlags_ 参数必须为 eePosLogical。
+可选项。指定选定内容的索引，以 1 为基准。如果指定 0 或省略，会指定标准选择。如果指定 1 或更大值，则 `nFlags` 参数必须为 eePosLogical。
 
 ## 版本
 

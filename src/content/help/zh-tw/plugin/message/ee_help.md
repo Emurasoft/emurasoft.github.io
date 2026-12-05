@@ -10,7 +10,7 @@ wParam = 0
 
 ## 參數
 
-_szPageURL_
+`szPageURL`
 
 指定要顯示的說明頁面的 URL。
 

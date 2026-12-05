@@ -16,19 +16,19 @@ list.AddCharacterRange nMin, nMax, sProperties, sTreatAs
 
 ## パラメーター
 
-_nMin_
+`nMin`
 
 範囲の最小の文字を指定します。
 
-_nMax_
+`nMax`
 
 範囲の最大の文字を指定します。
 
-_sProperties_
+`sProperties`
 
 Unicode 用字、Unicode 一般カテゴリを表現する文字列を指定します。
 
-_sTreatAs_
+`sTreatAs`
 
 代替文字を指定します。空の文字列を指定すると、指定した範囲は無視されます。
 

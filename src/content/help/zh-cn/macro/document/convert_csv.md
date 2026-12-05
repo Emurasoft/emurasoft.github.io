@@ -16,11 +16,11 @@ document.ConvertCsv( iDestMode, nFlags, strSepPos );
 
 ## 参数
 
-_iDestMode_
+`iDestMode`
 
 指定要将当前文档转换为 CSV 格式的索引。0 表示固定宽度的列格式（非 CSV）。1 表示“自定义”对话框中 “CSV” 页面上的第一个定义的格式（默认情况下是“逗号分隔”）。
 
-_nFlags_
+`nFlags`
 
 你能指定一个下列值的组合。
 
@@ -31,7 +31,7 @@ _nFlags_
 | eeCsvTruncateUnfit | 截断字符串如果字符串长于列宽。 |
 | eeCsvPromptInvalid | 发出警告如果检测到无效格式。 |
 
-_strSepCount_
+`strSepCount`
 
 如果当前文档是非 CSV 文档，并且要将当前固定列宽的文档转换为 CSV 文档，则此字符串指定分隔符之间的宽度，以逗号分隔。例如，“10，8” 表示 2 个以 10 和 8 个半角字符分隔的分隔符。如果当前文档是 CSV 文档，则忽略此参数。
 

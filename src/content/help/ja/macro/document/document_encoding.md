@@ -18,7 +18,7 @@ document.Encoding = nEncoding
 
 ## パラメーター
 
-_nEncoding_
+`nEncoding`
 
 [エンコード定数](../const/const_encoding) から選択するか、または Windows
 で使用されるコード ページを指定します。

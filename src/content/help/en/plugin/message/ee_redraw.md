@@ -12,7 +12,7 @@ lParam = (LPARAM)0;
 
 ## Parameters
 
-_bRedraw_
+`bRedraw`
 
 Specifies the redraw state. If this parameter is TRUE, the content can be
 redrawn after a change. If this parameter is FALSE, the content cannot be

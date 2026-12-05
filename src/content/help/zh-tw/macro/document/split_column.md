@@ -16,27 +16,27 @@ document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimi
 
 ## Parameters
 
-_strColumns_
+`strColumns`
 
 指定一個字串，該字串包含用逗號分隔的，從 1 開始的索引的欄。例如，"1,3,5" 表示欄 1，3，和 5。指定的欄會被分割。
 
 指定要分割的最後一欄。
 
-_strSeparator_
+`strSeparator`
 
 在分割欄時，將一個字串指定為分隔符。此參數不能為空。
 
-_nType_
+`nType`
 
 您可以指定以下值之一。 如果省略，則預設使用 eeSplitIntoColumns。
 
 |     |     |
 | --- | --- |
-| eeSplitIntoColumns | 按分隔符號分割從 _iColumn1_ 到 _iColumn2_ 的欄並將其放到右邊的欄中。 |
-| eeSplitIntoLines | 按分隔符號分割從 _iColumn1_ 到 _iColumn2_ 的欄並將其放到下方的行中。 |
-| eeSplitIntoNone | 不分割但按分隔符號在從 _iColumn1_ 到 _iColumn2_ 的欄中排序或刪除重複字串。 |
+| eeSplitIntoColumns | 按分隔符號分割從 `iColumn1` 到 `iColumn2` 的欄並將其放到右邊的欄中。 |
+| eeSplitIntoLines | 按分隔符號分割從 `iColumn1` 到 `iColumn2` 的欄並將其放到下方的行中。 |
+| eeSplitIntoNone | 不分割但按分隔符號在從 `iColumn1` 到 `iColumn2` 的欄中排序或刪除重複字串。 |
 
-_strSortType_
+`strSortType`
 
 指定包含標志的字串。如果為空或省略，則分割後將不執行任何排序。
 
@@ -73,13 +73,13 @@ option：從下表中選擇一種排序選項：
 | A+ | 按升序對文字進行排序。 |
 | N- | 按降序對數字進行排序。 |
 
-_nFlags_
+`nFlags`
 
-你可以指定以下值的組合。要刪除重複的分割字串，必須指定eeRemoveDuplicates。僅當 _strSortType_ 不為空時，才能指定其他標志。 此參數可以省略。
+你可以指定以下值的組合。要刪除重複的分割字串，必須指定eeRemoveDuplicates。僅當 `strSortType` 不為空時，才能指定其他標志。 此參數可以省略。
 
 |     |     |
 | --- | --- |
-| eeDontDiscardExtra | 當 _nLimit_ 不為 0 時，不丟棄多余的分割字串。 |
+| eeDontDiscardExtra | 當 `nLimit` 不為 0 時，不丟棄多余的分割字串。 |
 | eeRemoveDuplicates | 刪除重複的分割字串。 |
 | eeSortBinaryComparison | 用忽略地區設定資訊的快速二進位排序算法進行排序。 |
 | eeSortDigitsAsNumbers | 即使按字母順序排序，數字也會按數字大小進行排序。開頭負號和開頭小數點不屬於數字。 |
@@ -94,11 +94,11 @@ _nFlags_
 | eeSortStable | 使用平穩排序來維護相同記錄的相對順序。穩定排序的速度會較慢。 |
 | eeSortStringSort | 連字號和所有格符號被視為普通字元。 |
 
-_nLimit_
+`nLimit`
 
 指定每個儲存格的最大分割次數。如果省略或指定 0，則此方法將不限制分割次數。
 
-_strLocale_
+`strLocale`
 
 指定排序的地區設定資訊，例如："en-US"。如果該值為空或被省略，將使用在自訂對話方塊中「排序」頁面上指定的地區設定資訊。
 

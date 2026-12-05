@@ -16,15 +16,15 @@ document.selection.InsertFromFile strFileName, nEncoding, nFlags
 
 ## Parameters
 
-_strFileName_
+`strFileName`
 
 Specifies the full path and name of the file to be opened.
 
-_nEncoding_
+`nEncoding`
 
 Selects from the [Encoding Constants](../const/const_encoding), or specify any code page used in the Windows Operating System.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values:
 

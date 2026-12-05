@@ -16,7 +16,7 @@ nLines = document.GetLines( [ nFlags ] )
 
 ## 參數
 
-_nFlags_
+`nFlags`
 
 可選項。您能指定下列值。如果您沒有指定任何值，EmEditor 會預設指定邏輯坐標。
 

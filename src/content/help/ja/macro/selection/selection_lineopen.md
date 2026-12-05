@@ -16,7 +16,7 @@ document.selection.LineOpen [ bAbove ]
 
 ## 引数
 
-_bAbove_
+`bAbove`
 
 省略可能。True を指定すると、現在行の上に改行コードを挿入します。False を指定すると、現在行の下に改行コードを挿入します。省略すると、False
 を指定することになります。

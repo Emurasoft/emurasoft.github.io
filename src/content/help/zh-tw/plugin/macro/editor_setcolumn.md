@@ -9,11 +9,11 @@ Editor_SetColumn( HWND hwnd, SET_COLUMN_INFO* pSetColumnInfo );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pSetLineInfo_
+`pSetLineInfo`
 
 指針指向 [COLUMN\_STRUCT](../structure/column_struct) 結構。
 

@@ -11,11 +11,11 @@ Editor_GetVersionEx( HWND hwnd, int* pnProductType );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pnProductType_
+`pnProductType`
 
 Specifies a pointer to an integer value. This message returns one of the
 following value.

@@ -16,12 +16,12 @@ document.selection.LineDown [ bExtend [, nCount ] ]
 
 ## Parameters
 
-_bExtend_
+`bExtend`
 
 Optional. Specifies whether the moved text is collapsed or not. The default
 is false and the moved text is collapsed.
 
-_nCount_
+`nCount`
 
 Optional. Specifies the number of lines to move down. The default is 1. If
 negative, the method acts like the [**LineUp** Method.](selection_lineup) If 0, the method acts like 1.

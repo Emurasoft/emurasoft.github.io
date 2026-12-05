@@ -16,11 +16,11 @@ list.Add sName, bEnabled
 
 ## 매개 변수
 
-_sName_
+`sName`
 
 추가할 항목의 이름을 지정합니다.
 
-_bEnabled_
+`bEnabled`
 
 항목을 활성화 할지 여부를 지정합니다.
 

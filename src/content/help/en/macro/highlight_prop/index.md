@@ -14,7 +14,7 @@
 | [HighlightMatchingTag](highlight_matching_tag) | Corresponds to the **Highlight Matching Tag** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
 | [LineComment1](line_comment1) | Corresponds to the **Comments group box - Line Comment** text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
 | [LineComment2](line_comment2) | Corresponds to the **Comments group box - Line Comment** text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [List](list) | Retrieves the [**HighlightList** collection](../highlight_list/index). |
+| [List](list) | Retrieves the [`HighlightList` collection](../highlight_list/index). |
 | [QuoteContinue](quote_continue) | Corresponds to the **String Enclosed by Quotation Marks group box - Continue to Next Line** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
 | [QuoteDouble](quote_double) | Corresponds to the **String Enclosed by Quotation Marks group box - Double Quotation Marks "..."** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
 | [QuoteSingle](quote_single) | Corresponds to the **String Enclosed by Quotation Marks group box - Single Quotation Marks '...'** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |

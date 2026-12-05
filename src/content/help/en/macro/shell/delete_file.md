@@ -16,7 +16,7 @@ shell.DeleteFile strFile
 
 ## Parameters
 
-_strFile_
+`strFile`
 
 The name of the file to delete. It can contain wildard characters in the last path component.
 

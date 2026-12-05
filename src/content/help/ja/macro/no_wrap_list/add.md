@@ -16,11 +16,11 @@ list.Add sName, bEnabled
 
 ## パラメーター
 
-_sName_
+`sName`
 
 追加するアイテム名を指定します。
 
-_bEnabled_
+`bEnabled`
 
 アイテムが有効かどうか指定します。
 

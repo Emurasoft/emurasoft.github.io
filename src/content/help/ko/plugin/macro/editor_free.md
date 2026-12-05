@@ -8,11 +8,11 @@ Editor_Free( HWND hwnd, ATOM atom );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 검색된 유니코드에 의한 문자 조합을 지정합니다.
 
-_atom_
+`atom`
 
 지정된 플러그 인 파일 이름의 atom을 지정합니다.
 

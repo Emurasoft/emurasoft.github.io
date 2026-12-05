@@ -16,7 +16,7 @@ document.selection.SetActivePoint nFlags, xPos, yPos[, bExtend [ [, bExtend ] , 
 
 ## 参数
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合:
 
@@ -28,22 +28,22 @@ _nFlags_
 | eePosCellLogical | 逻辑坐标中的 CSV 单元格单位。 |
 | eePosCellView | 显示坐标中的 CSV 单元格单位。 |
 
-_xPos_
+`xPos`
 
 指定光标位置的列号。
 
-_yPos_
+`yPos`
 
 指定光标位置的行号。
 
-_bExtend_
+`bExtend`
 
-可选项。决定是否要扩展当前选区。如果 _bExtend_ 是
+可选项。决定是否要扩展当前选区。如果 `bExtend` 是
 true，那么选区的活动端会移动到要扩展的地方，而定位端则保留在它原来的位置。不然，两端都被移动到指定的位置。
 
-_iSel_
+`iSel`
 
-可选项。指定选定内容的索引，以 1 为基准。如果 0 被指定或省略，会指定标准选择。如果指定 1 或更大值，则 _nFlags_ 参数必须为 eePosLogical。
+可选项。指定选定内容的索引，以 1 为基准。如果 0 被指定或省略，会指定标准选择。如果指定 1 或更大值，则 `nFlags` 参数必须为 eePosLogical。
 
 ## 版本
 

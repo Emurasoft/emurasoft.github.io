@@ -10,11 +10,11 @@ lParam = (LPARAM) (LPSTR) szString;
 
 ## パラメーター
 
-_pGetLineInfo_
+`pGetLineInfo`
 
 [GET\_LINE\_INFO 構造体](../structure/get_line_info) へのポインターを指定します。
 
-_szString_
+`szString`
 
 テキストを取得するバッファーへのポインターを指定します。
 

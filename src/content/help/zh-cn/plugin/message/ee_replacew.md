@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szFindReplace;
 
 ## 参数
 
-_nFlags_
+`nFlags`
 
 你能指定一个下列值的组合。
 
@@ -27,7 +27,7 @@ _nFlags_
 | FLAG\_REPLACE\_ALL | 替换所有匹配结果。 |
 | FLAG\_REPLACE\_SEL\_ONLY | 当被用 FLAG\_REPLACE\_ALL 指定时，仅在选区中替换。 |
 
-_szFindReplace_
+`szFindReplace`
 
 指定一个要搜索的字符串和一个用来替换的字符串。你必须按照先指定要搜索的字符串，然后指定用来替换的字符串这个顺序，另外，两者之间必须插入空字符 ('\\0')。
 

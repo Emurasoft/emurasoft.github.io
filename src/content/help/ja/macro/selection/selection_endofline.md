@@ -16,11 +16,11 @@ document.selection.EndOfLine [ bExtend [, nFlags ] ]
 
 ## 引数
 
-_bExtend_
+`bExtend`
 
 省略可能。選択範囲を解除するかどうかを指定します。省略すると、選択範囲を解除して移動します。
 
-_nFlags_
+`nFlags`
 
 省略可能。次のうちのいずれかを指定します。
 

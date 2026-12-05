@@ -13,7 +13,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## Parameters
 
-_pptPos_
+`pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive the scroll bar positions.
 

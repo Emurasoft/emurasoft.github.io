@@ -10,7 +10,7 @@ lParam = (LPARAM) (TOOLBAR_INFO*) pToolbarInfo;
 
 ## パラメーター
 
-_pToolbarInfo_
+`pToolbarInfo`
 
 [TOOLBAR\_INFO構造体](../structure/toolbar_info) に指示します。
 

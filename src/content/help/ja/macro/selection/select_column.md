@@ -16,7 +16,7 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 ## 引数
 
-_nFlags_
+`nFlags`
 
 0 または次の値を指定します。
 

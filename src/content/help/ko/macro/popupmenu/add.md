@@ -16,17 +16,17 @@ popupmenu.Add strText, is, flags
 
 ## 매개 변수
 
-_strText_
+`strText`
 
-표시할 텍스트를 지정합니다. _flags_ 매개변수에 eeMenuSeparator이 설정된 경우에는
+표시할 텍스트를 지정합니다. `flags` 매개변수에 eeMenuSeparator이 설정된 경우에는
 빈 문자열이 지정되어야 합니다.
 
-_id_
+`id`
 
 새로운 메뉴 항목의 식별자를 지정합니다. Track Method는 이 식별자를 반환 값으로 사용합니다.
-_flags_ 매개변수에 eeMenuSeparator이 설정된 경우에는 0이 지정되어야 합니다.
+`flags` 매개변수에 eeMenuSeparator이 설정된 경우에는 0이 지정되어야 합니다.
 
-_flags_
+`flags`
 
 항목의 상태를 지정합니다. 다음의 플래그들이 지정될 수 있습니다.
 

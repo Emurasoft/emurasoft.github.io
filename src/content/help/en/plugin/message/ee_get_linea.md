@@ -11,13 +11,13 @@ lParam = (LPARAM) (LPSTR) szString;
 
 ## Parameters
 
-_pGetLineInfo_
+`pGetLineInfo`
 
 Specifies the pointer to
 [GET\_LINE\_INFO](../structure/get_line_info)
 structure.
 
-_szString_
+`szString`
 
 Pointer to the buffer that will receive the text.
 

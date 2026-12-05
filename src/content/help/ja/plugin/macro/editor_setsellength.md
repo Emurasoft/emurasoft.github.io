@@ -8,11 +8,11 @@ Editor_SetSelLength( HWND hwnd, UINT nLen );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nLen_
+`nLen`
 
 選択テキストの長さを指定します。
 

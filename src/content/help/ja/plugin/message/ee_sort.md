@@ -11,7 +11,7 @@ lParam = (LPARAM) (SORT_INFO*) pSortInfo;
 
 ## パラメーター
 
-_pSortInfo_
+`pSortInfo`
 
 [SORT\_INFO 構造体](../structure/sort_info) へのポインターを指定します。
 

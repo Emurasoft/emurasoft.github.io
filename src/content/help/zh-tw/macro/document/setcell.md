@@ -16,19 +16,19 @@ document.SetCell( yLine, iColumn, str, flags )
 
 ## 參數
 
-_yLine_
+`yLine`
 
 指定要設置的文字的行號。
 
-_iColumn_
+`iColumn`
 
 指定要設置的文字的列索引。
 
-_str_
+`str`
 
 指定要設置的字串。
 
-_flags_
+`flags`
 
 指定下列值之一。
 

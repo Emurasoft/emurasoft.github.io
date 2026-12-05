@@ -11,15 +11,15 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 ## 매개 변수
 
-_hwndParent_
+`hwndParent`
 
 플러그 인 설정 대화 상자의 창 핸들입니다.
 
-_pszUninstallCommand_
+`pszUninstallCommand`
 
 반환 값이 UNINSTALL\_RUN\_COMMAND일 때 실행할 명령을 지정합니다.
 
-_pszUninstallParam_
+`pszUninstallParam`
 
 반환 값이 UNINSTALL\_RUN\_COMMAND일 때 실행할 명령의 매개 변수를 지정합니다.
 

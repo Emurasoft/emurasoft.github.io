@@ -10,7 +10,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pnProductType_
+`pnProductType`
 
 製品タイプを取得する int 変数へのポインターを指定します。次のうちいずれかの値になります。
 

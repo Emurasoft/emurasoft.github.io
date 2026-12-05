@@ -8,15 +8,15 @@ Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nBufSize_
+`nBufSize`
 
 ショートカット キーの配列を取得するバッファーのサイズを ACCEL 単位で指定します。
 
-_pAccel_
+`pAccel`
 
 ACCEL 構造体の配列を取得するバッファーへのポインターを指定します。
 

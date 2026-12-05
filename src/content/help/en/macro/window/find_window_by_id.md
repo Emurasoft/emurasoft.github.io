@@ -16,7 +16,7 @@ wndChild = wnd.FindWindowByID( id )
 
 ## Parameters
 
-_id_
+`id`
 
 Specifies the window identifier.
 

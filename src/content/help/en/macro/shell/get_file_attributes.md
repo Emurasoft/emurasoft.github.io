@@ -16,7 +16,7 @@ nAttr = shell.GetFileAttributes( strFile )
 
 ## Parameters
 
-_strFile_
+`strFile`
 
 The full path and name of a file or folder to retrieve the attributes.
 

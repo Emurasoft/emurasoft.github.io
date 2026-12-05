@@ -16,15 +16,15 @@ id = popupmenu.MsgBox( message, message2, flags )
 
 ## Parameters
 
-_strMessage_
+`strMessage`
 
 Specifies a message to be displayed.
 
-_strMessage2_
+`strMessage2`
 
 Optional. Specifies an additional message to be displayed below the first message.
 
-_flags_
+`flags`
 
 Optional. Specifies a combination of the following values. eeCommandLinks and eeRadioButtons cannot be combined.
 

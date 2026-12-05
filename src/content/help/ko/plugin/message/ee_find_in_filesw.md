@@ -14,7 +14,7 @@ lParam = (LPARAM) (GREP_INFOW) pGrepInfo;
 
 ## 매개 변수
 
-_pGrepInfo_
+`pGrepInfo`
 
 [GREP\_INFOW 구조](../structure/grep_infow) 에 대한 포인터를 지정합니다.
 

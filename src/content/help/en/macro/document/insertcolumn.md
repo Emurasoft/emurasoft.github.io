@@ -16,19 +16,19 @@ document.InsertColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines )
 
 ## Parameters
 
-_iColumn_
+`iColumn`
 
 Specifies the index of the column.
 
-_strInsert_
+`strInsert`
 
 Specifies the string to insert. The string can be separated by the delimiter specified in strDelimiter. If this is omitted, an empty string is used.
 
-_strDelimiter_
+`strDelimiter`
 
 Specifies the delimiter to separate the string specified in strInsert. If this is empty or omitted, the same string is used for every cell in the column.
 
-_flags_
+`flags`
 
 Specifies one of the following values. If omitted, eeAutoQuote is specified.
 
@@ -38,11 +38,11 @@ Specifies one of the following values. If omitted, eeAutoQuote is specified.
 | eeDontQuote | Don't do the above process. |
 | eeAlwaysQuote | Always add quotes. |
 
-_yTop_
+`yTop`
 
 Specifies a line number of the first line to insert. If omitted, the first line is specified.
 
-_yLines_
+`yLines`
 
 Specifies the number of lines to insert as a limit. If this is zero or omitted, no limit is specified.
 

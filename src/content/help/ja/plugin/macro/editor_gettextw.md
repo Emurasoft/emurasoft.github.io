@@ -9,15 +9,15 @@ Editor_GetTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nBufferSize_
+`nBufferSize`
 
 テキストを取得するバッファーのサイズを文字単位で指定します。文字列終端のヌル文字を含めます。
 
-_szBuffer_
+`szBuffer`
 
 テキストを取得するバッファーへのポインターを指定します。
 

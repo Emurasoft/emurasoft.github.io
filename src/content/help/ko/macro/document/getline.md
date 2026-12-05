@@ -16,11 +16,11 @@ str = document.GetLine( yLine [, nFlags ] )
 
 ## 매개 변수
 
-_yLine_
+`yLine`
 
 검색하려는 텍스트의 줄 번호를 지정합니다.
 
-_nFlags_
+`nFlags`
 
 선택 사항입니다. 다음의 값의 결합을 지정할 수 있습니다.
 아무런 값이 지정되지 않은 경우, 반환 코드없이 논리적 좌표가 지정됩니다.

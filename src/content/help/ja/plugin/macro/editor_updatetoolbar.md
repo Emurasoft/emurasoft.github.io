@@ -9,11 +9,11 @@ Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nCmdID_
+`nCmdID`
 
 実行するIDのコマンドIDを指定します。
 

@@ -13,12 +13,12 @@ lParam = (LPARAM) (POINT_PTR*) pptSelEnd;
 
 ## Parameters
 
-_pptSelStart_
+`pptSelStart`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the starting position of the
 selection. The position is by display coordinates.
 
-_pptSelEnd_
+`pptSelEnd`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the ending position of the
 selection. The position is by display coordinates.

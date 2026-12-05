@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 ## 매개 변수
 
-_szConfigName_
+`szConfigName`
 
 다시로드할 구성의 이름을 지정합니다.
 

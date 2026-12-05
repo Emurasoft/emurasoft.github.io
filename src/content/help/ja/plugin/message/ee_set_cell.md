@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 ## パラメーター
 
-_pGetCellInfo_
+`pGetCellInfo`
 
 [GET\_CELL\_INFO 構造体](../structure/get_cell_info) へのポインターを指定します。
 
-_szString_
+`szString`
 
 設定する文字列を指定します。
 

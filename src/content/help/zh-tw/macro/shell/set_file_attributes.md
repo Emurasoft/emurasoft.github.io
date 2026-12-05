@@ -16,11 +16,11 @@ shell.SetFileAttributes strFile, nAttr
 
 ## 參數
 
-_strFile_
+`strFile`
 
 要設定屬性的檔案或資料夾的完整路徑和名稱。
 
-_nAttr_
+`nAttr`
 
 以下值的組合。
 

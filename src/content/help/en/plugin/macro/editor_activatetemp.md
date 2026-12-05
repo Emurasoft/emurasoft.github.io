@@ -9,15 +9,15 @@ Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCaret =
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nEditID_
+`nEditID`
 
 Specifies the ID of the temporary text that you want to activate.
 
-_pptInitialCaret_
+`pptInitialCaret`
 
 Specifies the initial cursor position.
 

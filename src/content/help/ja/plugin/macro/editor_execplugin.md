@@ -8,15 +8,15 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pszName_
+`pszName`
 
 プラグインのファイル名を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。PLUGIN\_FLAG\_EXEC\_COMMAND、PLUGIN\_FLAG\_USER\_MSG、および PLUGIN\_FLAG\_QUERY\_STATUSは、どれか 1 つだけ指定する必要があります。
 
@@ -27,11 +27,11 @@ _nFlags_
 | PLUGIN\_FLAG\_QUERY\_STATUS | プラグインの状態を取得します。これが指定されていると、wParam と lParam パラメーターは無視されます。 |
 | PLUGIN\_FLAG\_ABSOLUTE\_PATH | pszName にはファイルへの完全パスが含まれます。このフラグが指定されていない場合は、プラグインは既定のプラグインフォルダー (EmEditor インストール フォルダーの中の PlugIns サブフォルダー) に存在する必要があります。 |
 
-_wParam_
+`wParam`
 
 プラグインに送る第1パラメーターを指定します。このパラメーターの意味は各プラグインに依存します。
 
-_lParam_
+`lParam`
 
 プラグインに送る第2パラメーターを指定します。このパラメーターの意味は各プラグインに依存します。
 

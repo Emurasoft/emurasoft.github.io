@@ -8,11 +8,11 @@ Editor_CloseTemp( HWND hwnd, UINT nEditID );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nEditID_
+`nEditID`
 
 閉じたい一時テキストの ID を指定します。
 

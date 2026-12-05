@@ -17,10 +17,10 @@ str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault )
 
 ## Parameters
 
-_nKey_
+`nKey`
 
 Specifies one of the following values to specify a key. eeRegConfig
-and eeRegEmEditorPlugin require the _pszConfig_ parameter to specify the key.
+and eeRegEmEditorPlugin require the `pszConfig` parameter to specify the key.
 
 |     |     |
 | --- | --- |
@@ -32,15 +32,15 @@ and eeRegEmEditorPlugin require the _pszConfig_ parameter to specify the key.
 | eeRegEmEditorPlugins | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) or eePlugins.ini\\\[(pszConfig)\] |
 | eeRegEmEditorUsers | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) or eeUsers.ini\\\[(pszConfig)\] |
 
-_strConfig_
+`strConfig`
 
 Specifies an additional string to specify the key when eeRegConfig, eeRegEmEditorPlugin, or eeRegEmEditorUsers is selected.
 
-_strEntry_
+`strEntry`
 
 Specifies the name of the value to be retrieved.
 
-_strDefault_
+`strDefault`
 
 Specifies the default value in case the value is not found or
 cannot be retrieved.

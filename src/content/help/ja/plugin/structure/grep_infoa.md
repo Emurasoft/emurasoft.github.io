@@ -17,11 +17,11 @@ typedef struct _GREP_INFOA {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 sizeof(GREP\_INFOA) を指定します。
 
-_nCP_
+`nCP`
 
 開く時に指定するCODEPAGE\_ で始まるコードページを指定します。
 
@@ -43,7 +43,7 @@ _nCP_
 | CODEPAGE\_DETECT\_CHARSET | HTML/XMLのCharsetを検出します。他の値と組み合わせて使用します。 |
 | CODEPAGE\_DETECT\_ALL | すべてのコードページを検出します。他の値と組み合わせて使用します。 |
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -64,25 +64,25 @@ _nFlags_
 | FLAG\_REPLACE\_BACKUP | ファイルから置換の場合、バックアップを保存します。FLAG\_REPLACE\_KEEP\_OPEN と組み合わせて指定できません。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | ファイルから置換の場合、変更したファイルを開いたままにします。FLAG\_REPLACE\_BACKUP と組み合わせて指定できません。 |
 
-_pszFind_
+`pszFind`
 
 検索する文字列を指定します。
 
-_pszReplace_
+`pszReplace`
 
 ファイルから置換の場合、置換後の文字列を指定します。
 
-_pszPath_
+`pszPath`
 
 検索するパスを指定します。ここには、\\* または ? のワイルド カードを含めて指定することができます。
 
-_pszBackupPath_
+`pszBackupPath`
 
-ファイルから置換の場合で、 _nFlags_ に FLAG\_REPLACE\_BACKUP を指定した場合、バックアップ先フォルダーを指定します。
+ファイルから置換の場合で、 `nFlags` に FLAG\_REPLACE\_BACKUP を指定した場合、バックアップ先フォルダーを指定します。
 
-_pszFilesToIgnore_
+`pszFilesToIgnore`
 
-_nFlags_ に FLAG\_FIND\_IGNORE\_FILES
+`nFlags` に FLAG\_FIND\_IGNORE\_FILES
 を指定した場合、無視するファイルまたはフォルダーの名前を指定します。ここには、\\* または ? のワイルド
 カードを含めて指定することができます。複数のファイルを指定する場合は、; で区切ります。
 

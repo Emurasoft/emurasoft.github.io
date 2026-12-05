@@ -11,7 +11,7 @@ lParam = (LPARAM) (TEMP_INFO) pTI;
 
 ## Parameters
 
-_pTI_
+`pTI`
 
 Pointer to the [TEMP\_INFO](../structure/temp_info) structure.
 

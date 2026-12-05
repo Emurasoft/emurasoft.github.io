@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 参数
 
-_pInfo_
+`pInfo`
 
 指定指针指向 [UNPIVOT\_INFO](../structure/pivot_table_info) 结构。
 

@@ -15,11 +15,11 @@ typedef struct _EXEC_PLUGIN_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies the size of this structure, sizeof( EE\_PLUGIN\_INFO ).
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values. eePluginExecuteCommand, eePluginUserMessage, and eePluginQueryStatus must be mutually exclusively specified.
 
@@ -30,15 +30,15 @@ Specifies a combination of the following values. eePluginExecuteCommand, eePlugi
 | PLUGIN\_FLAG\_QUERY\_STATUS | Retrieves the plug-in status. The wParam and lParam parameters are ignored when this is specified. |
 | PLUGIN\_FLAG\_ABSOLUTE\_PATH | The pszName contains the full path to the file. If this flag is not specified, the plug-in must exist in the default plug-in folder, which is PlugIns subfolder of the EmEditor install folder. |
 
-_pszName_
+`pszName`
 
 Specifies the plug-in file name.
 
-_wParam_
+`wParam`
 
 Specifies the first parameter to send to the plug-in. The meaning of the parameter depends on each plug-in.
 
-_lParam_
+`lParam`
 
 Specifies the second parameter to send to the plug-in. The meaning of the parameter depends on each plug-in.
 

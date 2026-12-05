@@ -16,7 +16,7 @@ strText = popupmenu.GetText( id )
 
 ## Parameters
 
-_id_
+`id`
 
 The integer identifier of the menu item specified by the [Add Method](add).
 

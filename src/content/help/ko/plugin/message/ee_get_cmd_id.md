@@ -11,7 +11,7 @@ lParam = (LPARAM) (HINSTANCE) hInstance
 
 ## 매개 변수
 
-_hInstance_
+`hInstance`
 
 플러그 인 인스턴스 핸들을 지정합니다.
 

@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szCurrDir;
 
 ## Parameters
 
-_szCurrDir_
+`szCurrDir`
 
 Specifies the current directory. This information is necessary if the text contains a clickable relative path that can be jumped only from the current directory.
 

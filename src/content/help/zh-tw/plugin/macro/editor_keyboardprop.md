@@ -8,15 +8,15 @@ Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nCmdID_
+`nCmdID`
 
 給鍵盤屬性上的初始選區指定命令 ID。
 
-_pszConfigName_
+`pszConfigName`
 
 指定 EmEditor 顯示鍵盤屬性的組態。
 

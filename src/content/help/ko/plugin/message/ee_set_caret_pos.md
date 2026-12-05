@@ -11,7 +11,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 매개 변수
 
-_nLogical_
+`nLogical`
 
 다음 값들의 결합을 지정합니다.
 
@@ -25,13 +25,13 @@ _nLogical_
 | POS\_SCROLL\_CENTER | 커서 위치가 창의 중앙에 가깝게 됩니다. |
 | POS\_SCROLL\_TOP | 커서 위치가 창의 상단에 위치하게 됩니다. |
 
-_bExtend_
+`bExtend`
 
-현재 선택 영역을 확장할 지 여부를 결정합니다. _bExtend_ 가 TRUE인 경우,
+현재 선택 영역을 확장할 지 여부를 결정합니다. `bExtend` 가 TRUE인 경우,
 기준 위치의 끝이 있던 곳에 남아 있는 동안 활성화된 선택 영역의 끝이 위치로 이동합니다.
 그렇지 않으면, 양 끝이 모두 지정된 위치로 이동합니다.
 
-_pptPos_
+`pptPos`
 
 커서 위치를 지정하는 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터 입니다.
 

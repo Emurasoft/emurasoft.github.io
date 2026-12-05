@@ -16,15 +16,15 @@ popupmenu.Add strText, id, flags
 
 ## Parameters
 
-_strText_
+`strText`
 
-Specifies text to display. If eeMenuSeparator is set in the _flags_ parameter, an empty string must be specified.
+Specifies text to display. If eeMenuSeparator is set in the `flags` parameter, an empty string must be specified.
 
-_id_
+`id`
 
-Specifies the identifier of the new menu item. The Track Method uses this identifier as the return value. If eeMenuSeparator is set in the _flags_ parameter, 0 must be specified.
+Specifies the identifier of the new menu item. The Track Method uses this identifier as the return value. If eeMenuSeparator is set in the `flags` parameter, 0 must be specified.
 
-_flags_
+`flags`
 
 Specifies status of the item. The following flags can be specified.
 

@@ -18,39 +18,39 @@ typedef struct _TEMP_INFO {
 
 ## 構成
 
-_cbSize_
+`cbSize`
 
 用位元數表示該數據結構的大小。把這個構成部分設為 sizeof( TEMP\_INFO ) 在發送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息前。
 
-_pszTempText_
+`pszTempText`
 
 指定要打開一個新文檔的記憶體中的臨時文字檔案。
 
-_pszTitle_
+`pszTitle`
 
 指定新文檔的標題。
 
-_pszIconPath_
+`pszIconPath`
 
 指定您想要用作新文檔的圖示路徑以及檔案名。
 
-_pszConfig_
+`pszConfig`
 
 指定新文檔應使用的組態名稱。
 
-_ptInitialCaret_
+`ptInitialCaret`
 
 指定初始游標位置。
 
-_nID_
+`nID`
 
 指定一個 ID 當您想要啟動或關閉臨時文字檔案時。
 
-_nEncoding_
+`nEncoding`
 
 指定檔案的編碼。
 
-_nFlags_
+`nFlags`
 
 指定下列值之一。
 

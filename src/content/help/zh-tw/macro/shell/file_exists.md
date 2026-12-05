@@ -16,7 +16,7 @@ b = shell.FileExists( strFile )
 
 ## 參數
 
-_strFile_
+`strFile`
 
 要確定其存在的檔案的名稱。
 

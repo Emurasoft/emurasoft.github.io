@@ -11,11 +11,11 @@ lParam = (LPARAM) (const SEL_INFO*) pSelInfo;
 
 ## 参数
 
-_iSel_
+`iSel`
 
 将设置其信息的选取内容的索引。
 
-_pSelInfo_
+`pSelInfo`
 
 指针指向
 [SEL\_INFO](../structure/sel_info) 结构。

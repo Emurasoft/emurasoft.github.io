@@ -8,11 +8,11 @@ Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_bNeedAlways_
+`bNeedAlways`
 
 如果參數是 TRUE，EE\_GET\_SEL\_TYPE 返回選區狀態的類型即使沒有選取。如果參數是 FALSE，EE\_GET\_SEL\_TYPE 會返回 SEL\_TYPE\_NONE，如果沒有選取。
 

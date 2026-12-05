@@ -16,7 +16,7 @@ strDiffPath = editor.GetFastViewDiffPath( strFile )
 
 ## 参数
 
-_strFile_
+`strFile`
 
 指定文件的路径。
 

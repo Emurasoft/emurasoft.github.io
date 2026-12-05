@@ -9,19 +9,19 @@ Editor_GetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_iDoc_
+`iDoc`
 
 操作対象のドキュメントの 0 を基底とするインデックスを指定します。-1 を指定すると、現在アクティブなドキュメントが操作対象になります。
 
-_hDoc_
+`hDoc`
 
 対象となる文書へのハンドルを指定します。NULL を指定すると、現在アクティブな文書を対象とします。
 
-_nLogical_
+`nLogical`
 
 次のうちのいずれかを指定します。
 

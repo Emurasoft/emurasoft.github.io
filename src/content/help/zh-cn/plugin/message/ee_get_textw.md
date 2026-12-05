@@ -10,11 +10,11 @@ lParam = (LPARAM) (LPWSTR) szBuffer;
 
 ## 参数
 
-_nBufferSize_
+`nBufferSize`
 
 缓冲区的容量，以 `WCHAR` 元素为单位计算，并包含用于终止空字符（null）的空间。
 
-_szBuffer_
+`szBuffer`
 
 指向接收文档文本的缓冲区的指针。
 

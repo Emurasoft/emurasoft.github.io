@@ -16,15 +16,15 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 ## Parameters
 
-_strFilter_
+`strFilter`
 
 Specifies a string to search for. If an empty string is specified and ExFlags is 0, the current filter will be aborted.
 
-_iColumn_
+`iColumn`
 
-Specifies the one-based index of the column of the text you want to search, 0 if you want to search for whole lines, or -1 if you want to specify the beginning and end of the text in characters as _xBegin_ and _xEnd_.
+Specifies the one-based index of the column of the text you want to search, 0 if you want to search for whole lines, or -1 if you want to specify the beginning and end of the text in characters as `xBegin` and `xEnd`.
 
-_flags_
+`flags`
 
 Specifies a combination of the following values.
 
@@ -41,17 +41,17 @@ Specifies a combination of the following values.
 | eeFindReplaceRegExp | Uses a regular expression for the searched string. Cannot be combined with eeFindReplaceEscSeq or eeExFindNumberRange. |
 | eeFindWholeString | Matches whole strings. |
 
-_xBegin_
+`xBegin`
 
 Specifies the index of beginning of the column (in logical characters) of the text you want to search, or 0 if you want to
-count the last portion of the text and specify as _xEnd_. The _iColumn_ must be -1 to enable this field.
+count the last portion of the text and specify as `xEnd`. The `iColumn` must be -1 to enable this field.
 
-_xEnd_
+`xEnd`
 
 Specifies the index of end of the column (in logical characters) of the text you want to search, or 0 if you want to search
-all the rest of the text. The _iColumn_ must be -1 to enable this field.
+all the rest of the text. The `iColumn` must be -1 to enable this field.
 
-_ExFlags_
+`ExFlags`
 
 Specifies a combination of the following values.
 
@@ -62,7 +62,7 @@ Specifies a combination of the following values.
 | eeExFindCrOnly | Matches lines of which the newline character is CR only. This flag must be combined with eeExFindMatchNL. |
 | eeExFindFuzzy | Uses fuzzy matching. |
 | eeExFindLfOnly | Matches lines of which the newline character is LF only. This flag must be combined with eeExFindMatchNL. |
-| eeExFindLinkFile | Specifies _strFilter_ is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. _strFilter_ may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. |
+| eeExFindLinkFile | Specifies `strFilter` is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. `strFilter` may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. |
 | eeExFindMatchNL | Matches specified newline characters. This flag should be combined with eeExFindCrLf, eeExFindCrOnly, eeExFindLfOnly, and/or eeExFindNLOthers. |
 | eeExFindNLOthers | Matches lines without a newline character. These lines includes the last line of the file and very long lines that continue to the next line without a newline character. This flag must be combined with eeExFindMatchNL. |
 | eeExFindNumberRange | Matches a [number range expression](../../howto/search/number_range_syntax). This flag cannot be combined with eeFindReplaceEscSeq or eeFindReplaceRegExp. |
@@ -70,11 +70,11 @@ Specifies a combination of the following values.
 | eeExFilterBegin | Specifies a begin filter. This flag cannot be combined with eeExFilterEnd. |
 | eeExFilterEnd | Specifies an end filter. This flag cannot be combined with eeExFilterBegin. |
 
-_nVisibleLinesAbove_
+`nVisibleLinesAbove`
 
 Specifies the number of additional lines to display above matched lines. Uses the previously used value if -1 is specified.
 
-_nVisibleLinesBelow_
+`nVisibleLinesBelow`
 
 Specifies the number of additional lines to display below matched lines. Uses the previously used value if -1 is specified.
 

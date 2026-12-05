@@ -11,11 +11,11 @@ lParam = 0;
 
 ## 参数
 
-_hwndParent_
+`hwndParent`
 
 EmEditor 框架窗口的窗口句柄。
 
-_flags_
+`flags`
 
 指定要检索的一个位图的位图大小和颜色深度。它可以是下列标志的组合。
 

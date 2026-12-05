@@ -9,7 +9,7 @@ Editor_GetClipPos( HWND hwnd );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 

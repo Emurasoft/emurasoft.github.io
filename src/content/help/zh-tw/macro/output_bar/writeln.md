@@ -16,7 +16,7 @@ OutputBar.writeln str
 
 ## 參數
 
-_str_
+`str`
 
 指定要附加的字串。
 

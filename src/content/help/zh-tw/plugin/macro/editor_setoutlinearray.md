@@ -9,19 +9,19 @@ Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLe
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nStartLine_
+`nStartLine`
 
 指定多行的首行。
 
-_nCount_
+`nCount`
 
 指定多行的行數。
 
-_pLevelData_
+`pLevelData`
 
 指定決定大綱級別的位元數組。
 

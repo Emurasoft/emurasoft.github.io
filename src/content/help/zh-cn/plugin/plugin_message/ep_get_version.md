@@ -11,15 +11,15 @@ lParam = szVersion;
 
 ## 参数
 
-_hwndParent_
+`hwndParent`
 
 插件设置对话框的窗口句柄。
 
-_cb_
+`cb`
 
 指定要复制到缓冲区的最大字符数，包括 NULL 字符。
 
-_szVersion_
+`szVersion`
 
 指针指向会接收文本的缓冲区。
 

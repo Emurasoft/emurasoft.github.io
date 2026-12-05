@@ -8,11 +8,11 @@ Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nCmdID_
+`nCmdID`
 
 閉じるツール バーを指定します。EE\_TOOLBAR\_OPEN メッセージからの戻り値になります。
 

@@ -16,7 +16,7 @@ id = popupmenu.Track( flags )
 
 ## Parameters
 
-_flags_
+`flags`
 
 Specifies where the menu should be displayed. The following value can be specified. If not specified, the popup menu will be displayed at the current cursor position.
 

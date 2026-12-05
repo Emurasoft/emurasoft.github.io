@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_pCompareInfo_
+`pCompareInfo`
 
 Pointer to the [COMPARE\_INFO](../structure/compare_info) structure.
 

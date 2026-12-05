@@ -16,10 +16,10 @@ str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault )
 
 ## 매개 변수
 
-_nKey_
+`nKey`
 
 키를 지정하려면 다음의 값들 중 하나를 지정합니다.
-eeRegConfig 과 eeRegEmEditorPlugin은 키를 지정하기 위해 _pszConfig_ 를 필요로합니다.
+eeRegConfig 과 eeRegEmEditorPlugin은 키를 지정하기 위해 `pszConfig` 를 필요로합니다.
 
 |     |     |
 | --- | --- |
@@ -31,16 +31,16 @@ eeRegConfig 과 eeRegEmEditorPlugin은 키를 지정하기 위해 _pszConfig_ �
 | eeRegEmEditorPlugins | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) 또는 eePlugins.ini\\\[(pszConfig)\] |
 | eeRegEmEditorUsers | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) 또는 eeUsers.ini\\\[(pszConfig)\] |
 
-_strConfig_
+`strConfig`
 
 eeRegConfig, eeRegEmEditorPlugin, 또는 eeRegEmEditorUsers가 선택되었을 때,
 키를 지정하기 위해 추가적 문자열을 지정합니다.
 
-_strEntry_
+`strEntry`
 
 검색 할 값의 이름을 지정합니다.
 
-_strDefault_
+`strDefault`
 
 값이 발견되지 않거나 검색할 수 없는 경우를 위해 기본 값을 지정합니다.
 

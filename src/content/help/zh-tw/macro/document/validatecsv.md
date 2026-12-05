@@ -16,14 +16,14 @@ nResults = document.ValidateCsv( nFlags )
 
 ## 參數
 
-_nFlags_
+`nFlags`
 
 指定以下值的組合。 如果省略，將不指定任何標志。
 
 |     |     |
 | --- | --- |
 | eeValidateAdjustColumns | 調整列寬。 |
-| eeValidateAdjustEnlargeOnly | 與 **eeValidateAdjustColumns** 合用時，不能縮小，但只能擴大欄寬。 |
+| eeValidateAdjustEnlargeOnly | 與 `eeValidateAdjustColumns` 合用時，不能縮小，但只能擴大欄寬。 |
 | eeValidateAdjustVisibleOnly | 與 eeValidateAdjustColumns 合用，僅調整可見行的分隔符位置。 |
 | eeValidateDetectNL | 如果對目前的 [CSV 格式](../../dlg/customize/csv/index) 啟用 **允許換行符號在雙引號內**，這個標志會找到兩行，每行包含一個不成對的雙引號，並將這些雙引號之間的任何換行符號轉換為嵌入的換行符。 |
 | eeValidateDontClearOutput | 不使用。 |

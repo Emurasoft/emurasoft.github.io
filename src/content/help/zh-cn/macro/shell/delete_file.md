@@ -16,7 +16,7 @@ shell.DeleteFile strFile
 
 ## 参数
 
-_strFile_
+`strFile`
 
 要删除的文件的名称。它可以在最后一个路径组件中包含通配符。
 

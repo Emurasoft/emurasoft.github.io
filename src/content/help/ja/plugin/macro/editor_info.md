@@ -9,11 +9,11 @@ Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
 
 ## パラメーター
 
-_nCmd_
+`nCmd`
 
 取得または設定する情報の種類を指定します。指定できるコマンドの一覧は、 [EE\_INFO メッセージ](../message/ee_info) を参照してください。
 
-_lParam_
+`lParam`
 
 nCmd によって意味が異なります。
 

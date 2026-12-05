@@ -16,11 +16,11 @@ document.selection.CharLeft [ bExtend [, nCount ] ]
 
 ## 參數
 
-_bExtend_
+`bExtend`
 
 可選項。指定是否折疊被移動的文字。預設的值為 false，并且所移動的文字被折疊。
 
-_nCount_
+`nCount`
 
 可選項。指定向左移動的字元數。預設值是 1。如果指定的是負數，該方法與 [**CharRight** 方法](selection_charright) 的行為相同。如果指定的是 0，會向左移動 1 個字元。
 

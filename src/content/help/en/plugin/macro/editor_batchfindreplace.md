@@ -8,19 +8,19 @@ HRESULT Editor_BatchFindReplace( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, UINT
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pBatchArray_
+`pBatchArray`
 
 Pointer to the array of [FIND\_REPLACE\_INFO structure](../structure/find_replace_info).
 
-_nBatchCount_
+`nBatchCount`
 
-Specifies the number of FIND\_REPLACE\_INFO structures specified in _pBatchArray_ parameter.
+Specifies the number of FIND\_REPLACE\_INFO structures specified in `pBatchArray` parameter.
 
-_nBatchFlags_
+`nBatchFlags`
 
 \[in\] Specifies a combination of the following values.
 
@@ -49,7 +49,7 @@ _nBatchFlags_
 | FLAG\_REPLACE\_ALL | Replaces all occurrences. |
 | FLAG\_REPLACE\_SEL\_ONLY | Replaces only in the selection when specified with FLAG\_REPLACE\_ALL. |
 
-_pnTotalCount_
+`pnTotalCount`
 
 \[out\] Specifies a pointer to the variable that receives the number of occurrences when nBatchFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT or FLAG\_FIND\_FILTER.
 

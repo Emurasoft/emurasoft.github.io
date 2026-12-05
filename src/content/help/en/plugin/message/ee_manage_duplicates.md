@@ -11,7 +11,7 @@ lParam = (LPARAM) (MANAGE_DUPLICATES_INFO*) pManageDuplicatesInfo;
 
 ## Parameters
 
-_pManageDuplicatesInfo_
+`pManageDuplicatesInfo`
 
 Pointer to the [MANAGE\_DUPLICATES\_INFO](../structure/manage_duplicates_info) structure.
 

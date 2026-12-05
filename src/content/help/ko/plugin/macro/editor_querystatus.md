@@ -8,15 +8,15 @@ Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nCmdID_
+`nCmdID`
 
 상태가 검색된 명령의 식별자 입니다. [Command IDs](../cmdid/index) 를 참고하십시오.
 
-_pbChecked_
+`pbChecked`
 
 체크된 상태를 수신하는 변수에 대한 포인터입니다.
 (TRUE는 명령이 체크된 것을 나타내고, FALSE는 명령이 체크되지 않은 것을 나타냅니다).

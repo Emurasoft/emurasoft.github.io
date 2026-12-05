@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 ## 매개 변수
 
-_szConfigName_
+`szConfigName`
 
 ANSI 문자열로 구성을 지정합니다.
 

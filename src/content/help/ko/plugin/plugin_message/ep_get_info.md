@@ -11,11 +11,11 @@ lParam = 0;
 
 ## 매개 변수
 
-_hwndParent_
+`hwndParent`
 
 EmEditor 프레임 창의 창 핸들입니다.
 
-_flag_
+`flag`
 
 필요한 정보의 유형을 지정합니다. 다음의 값들 중 하나입니다.
 

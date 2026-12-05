@@ -11,15 +11,15 @@ lParam = szName;
 
 ## 參數
 
-_hwndParent_
+`hwndParent`
 
 外掛程式設置對話方塊的視窗控制代碼。
 
-_cb_
+`cb`
 
 指定要複製到緩沖區的最大字元數，包括 NULL 字元。
 
-_szName_
+`szName`
 
 指針指向會接收文字的緩沖區。
 

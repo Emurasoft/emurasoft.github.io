@@ -12,11 +12,11 @@ typedef struct _SEL_INFO {
 
 ## 필드
 
-_ptStart_
+`ptStart`
 
 선택 영역의 시작 지점을 지정합니다.
 
-_ptEnd_
+`ptEnd`
 
 선택 영역의 끝 지점을 지정합니다.
 

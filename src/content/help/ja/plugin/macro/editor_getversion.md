@@ -9,11 +9,11 @@ Editor_GetVersionEx( HWND hwnd, int* pnProductType );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pnProductType_
+`pnProductType`
 
 製品タイプを取得する int 変数へのポインターを指定します。次のうちいずれかの値になります。
 

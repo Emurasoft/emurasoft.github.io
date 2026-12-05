@@ -11,7 +11,7 @@ lParam = (LPARAM) (CLIP_INFO) pCI;
 
 ## Parameters
 
-_pTI_
+`pTI`
 
 Pointer to the [CLIP\_INFO](../structure/clip_info) structure.
 

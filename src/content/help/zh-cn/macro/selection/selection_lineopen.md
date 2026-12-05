@@ -16,7 +16,7 @@ document.selection.LineOpen [ bAbove ]
 
 ## 参数
 
-_bAbove_
+`bAbove`
 
 可选项。如果 true 被指定，在当前行的开始插入一个新行。如果 false 被指定，在当前行的末尾插入一个新行。默认值是 false。
 

@@ -1,6 +1,6 @@
 # Replace Method (Regex Object)
 
-Searches the specified string for the regular expression and replace with the specified string. If the **Global** property is set, this method replaces all possible matches in the string.
+Searches the specified string for the regular expression and replace with the specified string. If the `Global` property is set, this method replaces all possible matches in the string.
 
 ### \[JavaScript\]
 
@@ -16,11 +16,11 @@ strResult = reg.Replace( strText, strReplace )
 
 ## Parameters
 
-_strText_
+`strText`
 
 Specifies a string to search for the regular expression.
 
-_strReplace_
+`strReplace`
 
 Specifies a string to replace with.
 

@@ -16,11 +16,11 @@ nFound = document.selection.Find( strFind, nFlags )
 
 ## 매개 변수
 
-_strFind_
+`strFind`
 
 검색할 문자열을 지정합니다.
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정합니다:
 

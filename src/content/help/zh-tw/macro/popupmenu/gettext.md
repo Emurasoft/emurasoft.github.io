@@ -16,7 +16,7 @@ strText = popupmenu.GetText( id )
 
 ## 參數
 
-_id_
+`id`
 
 功能表項目的整數識別項由 [Add 方法](add) 指定。
 

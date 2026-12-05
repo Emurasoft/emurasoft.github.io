@@ -11,7 +11,7 @@ lParam = hDoc;
 
 ## Parameters
 
-_nLogical_
+`nLogical`
 
 Specifies one of the following Values.
 
@@ -21,12 +21,12 @@ Specifies one of the following Values.
 | POS\_LOGICAL\_A | Logical Coordinates (Count double-byte characters as two) |
 | POS\_LOGICAL\_W | Logical Coordinates (Count double-byte characters as one) |
 
-_iDoc_
+`iDoc`
 
 Specifies the index of the target document. A one-based index should be specified at the higher word of wParam. If 0 is specified at the higher word of wParam, the currently active document will
 be targeted.
 
-_hDoc_
+`hDoc`
 
 Optionally, specifies the handle to the target document. iDoc must be zero if you specify this parameter.
 

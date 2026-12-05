@@ -11,11 +11,11 @@ lParam = (LPARAM)(int)iFilter;
 
 ## Parameters
 
-_pFilterInfo_
+`pFilterInfo`
 
 Pointer to the [FILTER\_INFO\_EX](../structure/filter_info_ex) structure.
 
-_iFilter_
+`iFilter`
 
 Specifies the index of the filter whose string and settings you want to retrieve, or -1 to get the number of filters.
 

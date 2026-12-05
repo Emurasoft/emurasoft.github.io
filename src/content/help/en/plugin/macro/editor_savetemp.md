@@ -9,11 +9,11 @@ Editor_SaveTemp( HWND hwnd, UINT nEditID );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nEditID_
+`nEditID`
 
 Specifies the ID of the temporary text that you want to save.
 

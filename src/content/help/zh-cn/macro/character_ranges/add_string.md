@@ -16,11 +16,11 @@ list.AddString sFind, sTreatAs
 
 ## 参数
 
-_sFind_
+`sFind`
 
 指定要搜索的字符串。
 
-_sTreatAs_
+`sTreatAs`
 
 指定要替换的字符串。如果指定了空字符串，则指定的范围将被忽略。
 

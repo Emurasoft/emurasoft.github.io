@@ -8,11 +8,11 @@ Editor_Free( HWND hwnd, ATOM atom );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 通過被查詢的 Unicode 指定字元代碼。S
 
-_atom_
+`atom`
 
 指定一個指定外掛程式檔案名的 atom。
 

@@ -16,19 +16,19 @@ document.SetCell( yLine, iColumn, str, flags )
 
 ## Parameters
 
-_yLine_
+`yLine`
 
 Specifies a line number of the text to set.
 
-_iColumn_
+`iColumn`
 
 Specifies the index of the column of the text you want to set.
 
-_str_
+`str`
 
 Specifies the string to set.
 
-_flags_
+`flags`
 
 Specifies one of the following values.
 

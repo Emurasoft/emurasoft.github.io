@@ -8,11 +8,11 @@ Editor_RotateClip( HWND hwnd, int iDirection );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_iDirection_
+`iDirection`
 
 クリップボード履歴にある現在の位置を、どの方向に回転したいかを指定します。
 

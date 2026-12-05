@@ -16,7 +16,7 @@ strDiffPath = editor.GetFastViewDiffPath( strFile )
 
 ## パラメーター
 
-_strFile_
+`strFile`
 
 ファイルのパスを指定します。
 

@@ -12,7 +12,7 @@ lParam = (LPARAM)(ATOM)atom;
 
 ## Parameters
 
-_atom_
+`atom`
 
 Specifies the atom of a specified plug-in file name.
 

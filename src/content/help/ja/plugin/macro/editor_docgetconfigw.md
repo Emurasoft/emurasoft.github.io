@@ -9,15 +9,15 @@ Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_iDoc_
+`iDoc`
 
 対象となる文書の 0 を基底とするインデックスを指定します。-1 を指定すると、現在アクティブな文書を対象とします。
 
-_szConfigName_
+`szConfigName`
 
 設定の名前を取得するバッファーを指定します。バッファーは、ヌル文字 ('\\0') を含めて MAX\_CONFIG\_NAME の長さ(文字数)を確保します。
 

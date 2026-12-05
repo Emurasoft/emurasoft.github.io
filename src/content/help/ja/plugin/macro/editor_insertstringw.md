@@ -9,15 +9,15 @@ Editor_InsertStringW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = fa
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_szString_
+`szString`
 
 挿入する文字列を指定します。
 
-_bKeepDestReturnType_
+`bKeepDestReturnType`
 
 挿入先の改行コード （CR のみ、LF のみ、または CR + LF) が保持されることを指定します。このパラメーターが省略されると、EmEditor は szString のパラメーターで指定された改行コードを保持します。
 

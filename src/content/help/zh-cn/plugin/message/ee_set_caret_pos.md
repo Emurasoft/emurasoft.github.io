@@ -10,7 +10,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 参数
 
-_nLogical_
+`nLogical`
 
 指定一个下列值的组合。
 
@@ -24,11 +24,11 @@ _nLogical_
 | POS\_SCROLL\_TOP | 光标位置成为窗口的顶部。 |
 | POS\_CELL | CSV 单元格单位 |
 
-_bExtend_
+`bExtend`
 
-决定是否要扩展当前选区。如果 _bExtend_ 是 TRUE，那么选区活动尾端会移动到指定位置，而定位端仍会呆在原来的位置。否则，两端都会被移动到指定的位置。
+决定是否要扩展当前选区。如果 `bExtend` 是 TRUE，那么选区活动尾端会移动到指定位置，而定位端仍会呆在原来的位置。否则，两端都会被移动到指定的位置。
 
-_pptPos_
+`pptPos`
 
 指针指向一个指定光标位置的 [POINT\_PTR 结构](../structure/point_ptr)。
 

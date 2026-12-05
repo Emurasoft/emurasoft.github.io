@@ -12,7 +12,7 @@ lParam = (LPARAM) (UINT) nSerialIndex;
 
 ## 參數
 
-_nLogical_
+`nLogical`
 
 指定下列值之一。
 
@@ -22,10 +22,10 @@ _nLogical_
 | POS\_LOGICAL\_A | 邏輯坐標 (把雙位元字符計為兩個) |
 | POS\_LOGICAL\_W | 邏輯坐標 (把雙位元字符計為一個) |
 
-_nSerialIndex_
+`nSerialIndex`
 
 指定被包含在要被檢索的行號中的字符的字符索引。如果參數是 -1，EE\_LINE\_FROM\_CHAR 檢索當前行 (光標所在行) 的行號。
 
 ## 返回值
 
-返回值是從零開始的、包含由 _nSerialIndex_ 指定的字符索引的行號。
+返回值是從零開始的、包含由 `nSerialIndex` 指定的字符索引的行號。

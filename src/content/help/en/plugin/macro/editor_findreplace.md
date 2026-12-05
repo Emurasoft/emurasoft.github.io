@@ -8,11 +8,11 @@ HRESULT Editor_FindReplace( HWND hwnd, UINT64 nFlags, LPCWSTR pszFind, LPCWSTR p
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nFlags_
+`nFlags`
 
 \[in\] Specifies a combination of the following values.
 
@@ -42,19 +42,19 @@ _nFlags_
 | FLAG\_REPLACE\_ALL | Replaces all occurrences. |
 | FLAG\_REPLACE\_SEL\_ONLY | Replaces only in the selection when specified with FLAG\_REPLACE\_ALL. |
 
-_pszFind_
+`pszFind`
 
 \[in\] Specifies a string to search for.
 
-_pszReplace_
+`pszReplace`
 
 \[in\] Specifies a string to replace with. This value must be NULL if not replacing.
 
-_pnCount_
+`pnCount`
 
 \[out\] Specifies a pointer to the variable that receives the number of occurrences when nFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT or FLAG\_FIND\_FILTER.
 
-_pnMatchedLines_
+`pnMatchedLines`
 
 \[out\] Specifies a pointer to the variable that receives the number of matched lines when nFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT or FLAG\_FIND\_FILTER.
 

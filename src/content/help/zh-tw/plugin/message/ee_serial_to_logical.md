@@ -13,11 +13,11 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 ## 參數
 
-_nSerial_
+`nSerial`
 
 指定一個要被轉換的序列位置。
 
-_pptLogical_
+`pptLogical`
 
 指針指向一個將接收轉換后的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
 

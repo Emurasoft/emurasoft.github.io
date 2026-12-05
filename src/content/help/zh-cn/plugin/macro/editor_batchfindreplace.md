@@ -8,19 +8,19 @@ HRESULT Editor_BatchFindReplace( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, UINT
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pBatchArray_
+`pBatchArray`
 
 指针指向 [FIND\_REPLACE\_INFO 结构](../structure/find_replace_info)。
 
-_nBatchCount_
+`nBatchCount`
 
-指定在 _pBatchArray_ 参数中指定的 FIND\_REPLACE\_INFO 结构的数量。
+指定在 `pBatchArray` 参数中指定的 FIND\_REPLACE\_INFO 结构的数量。
 
-_nBatchFlags_
+`nBatchFlags`
 
 \[in\] 指定一个下列值的组合。
 
@@ -49,7 +49,7 @@ _nBatchFlags_
 | FLAG\_REPLACE\_ALL | 替换所有匹配结果。 |
 | FLAG\_REPLACE\_SEL\_ONLY | 当与 FLAG\_REPLACE\_ALL 一起指定时，仅替换选区中的内容。 |
 
-_pnTotalCount_
+`pnTotalCount`
 
 \[out\] 指定一个指向变量的指针，当 nBatchFlags 包含 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT 或 FLAG\_FIND\_FILTER 时，该变量将接收出现的次数。
 

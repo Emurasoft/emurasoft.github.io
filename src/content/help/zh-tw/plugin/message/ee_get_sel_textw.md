@@ -10,14 +10,14 @@ lParam = (LPARAM) (LPWSTR) szBuffer;
 
 ## 參數
 
-_nBufferSize_
+`nBufferSize`
 
 用單詞數指定最大字符數來複製到緩沖區，包括空字符。
 
-_szBuffer_
+`szBuffer`
 
 指針指向會接收文本的緩沖區。
 
 ## 返回值
 
-如果 _nBufferSize_ 為零，那返回值是用位元數表示的一個會接收文本的緩沖區的必需大小。如果 _nBufferSize_ 為非零，不使用返回值。
+如果 `nBufferSize` 為零，那返回值是用位元數表示的一個會接收文本的緩沖區的必需大小。如果 `nBufferSize` 為非零，不使用返回值。

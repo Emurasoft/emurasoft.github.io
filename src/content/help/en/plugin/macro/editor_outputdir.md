@@ -8,11 +8,11 @@ Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_szCurrDir_
+`szCurrDir`
 
 Specifies the current directory. This information is necessary if the text contains a relative path that can be jumped only from the current directory.
 

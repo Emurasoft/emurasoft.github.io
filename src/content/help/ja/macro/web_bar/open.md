@@ -16,7 +16,7 @@ WebBar.Open sURL
 
 ## パラメーター
 
-_sURL_
+`sURL`
 
 表示する URL 文字列を指定します。
 

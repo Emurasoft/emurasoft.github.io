@@ -48,7 +48,7 @@
 - [**ClassName** プロパティ](../macro/window/class_name) (**Window** オブジェクト)
 - [**Enabled** プロパティ](../macro/window/enabled) (**Window** オブジェクト)
 - [**Height** プロパティ](../macro/window/height) (**Window** オブジェクト)
-- [**hWnd** プロパティ](../macro/window/hwnd) (**Window** オブジェクト)
+- [`hWnd` プロパティ](../macro/window/hwnd) (**Window** オブジェクト)
 - [**LeftX** プロパティ](../macro/window/leftx) (**Window** オブジェクト)
 - [**Parent** プロパティ](../macro/window/parent) (**Window** オブジェクト)
 - [**ProcessID** プロパティ](../macro/window/process_id) (**Window** オブジェクト)

@@ -8,19 +8,19 @@ Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORRE
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_bFind_
+`bFind`
 
 検索の色を取得する場合には TRUE を、それ以外の部分の色を取得する場合には FALSE を指定します。
 
-_nIndex_
+`nIndex`
 
 色を取得するインデックスを指定します。bFind が FALSE の場合、インデックスは MAX\_SMART\_COLOR より小さい値である必要があります。
 
-_pclrText_
+`pclrText`
 
 文字色が格納されるポインターを指定します。この値は、RGB値、または次のいずれかの値になります。
 
@@ -29,7 +29,7 @@ _pclrText_
 | DEFAULT\_COLOR | Windows システム色が使用されます。 |
 | TRANSPARENT\_COLOR | 透明色です。 |
 
-_pclrBack_
+`pclrBack`
 
 \[out\] 背景色が格納されるポインターを指定します。この値は、RGB値、または次のいずれかの値になります。
 
@@ -38,7 +38,7 @@ _pclrBack_
 | DEFAULT\_COLOR | Windows システム色が使用されます。 |
 | TRANSPARENT\_COLOR | 透明色です。 |
 
-_pnAttr_
+`pnAttr`
 
 \[out\] スタイルが格納されるポインターを指定します。この値は、次のいずれかの値になります。
 

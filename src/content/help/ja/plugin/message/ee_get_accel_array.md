@@ -10,11 +10,11 @@ lParam = (LPARAM) (ACCEL*) pAccel;
 
 ## パラメーター
 
-_nBufSize_
+`nBufSize`
 
 ショートカット キーの配列を取得するバッファーのサイズを ACCEL 単位で指定します。
 
-_pAccel_
+`pAccel`
 
 ACCEL 構造体の配列を取得するバッファーへのポインターを指定します。
 

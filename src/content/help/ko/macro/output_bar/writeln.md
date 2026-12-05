@@ -16,7 +16,7 @@ OutputBar.writeln str
 
 ## 매개 변수
 
-_str_
+`str`
 
 추가할 문자열을 지정합니다.
 

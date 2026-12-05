@@ -16,7 +16,7 @@ nStatus = editor.QueryStatusByID( nID )
 
 ## 参数
 
-_nID_
+`nID`
 
 指定表示要执行的命令 ID 的一个整数。详见 **[命令参考](../../cmd/index)** 来查看可用命令列表。不是所有命令都可以或被支持。
 

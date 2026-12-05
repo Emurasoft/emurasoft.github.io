@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## 參數
 
-_nInsertType_
+`nInsertType`
 
 從如下值中指定一個組合。
 
@@ -24,7 +24,7 @@ _nInsertType_
 | KEEP\_SOURCE\_RETURN\_TYPE | 保持在 szString 指定的換行方式 (僅 CR，僅 LF，或 CR 和 LF) 。 |
 | KEEP\_DEST\_RETURN\_TYPE | 保持目標的換行方式 (僅 CR，僅 LF，或 CR 和 LF) 。 |
 
-_szString_
+`szString`
 
 指定要被插入的字符串。
 

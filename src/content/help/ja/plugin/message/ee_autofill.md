@@ -10,7 +10,7 @@ lParam = (LPARAM) (AUTOFILL_INFO*) pInfo;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [AUTOFILL\_INFO 構造体](../structure/autofill_info) へのポインターを指定します。
 

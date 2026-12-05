@@ -8,11 +8,11 @@ Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_pFindRegexInfo_
+`pFindRegexInfo`
 
 [FIND\_REGEX\_INFO 구조](../structure/find_regex_info) 에 대한 포인터 입니다.
 

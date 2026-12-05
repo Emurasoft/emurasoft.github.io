@@ -11,7 +11,7 @@ lParam = (LPARAM)(HINSTANCE)hInstance;
 
 ## パラメーター
 
-_pTI_
+`pTI`
 
 [CLIP\_INFO 構造体](../structure/clip_info) へのポインターを指定します。
 

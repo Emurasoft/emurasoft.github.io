@@ -11,7 +11,7 @@ lParam = (LPARAM) 0;
 
 ## 매개 변수
 
-_bResetTab_
+`bResetTab`
 
 탭을 초기화 합니다.
 

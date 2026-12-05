@@ -16,7 +16,7 @@ list.Remove Index
 
 ## Parameters
 
-_Index_
+`Index`
 
 Specifies the index of the item as a one-based integer.
 

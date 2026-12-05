@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 參數
 
-_nLogicalLine_
+`nLogicalLine`
 
 指定邏輯行。
 

@@ -8,11 +8,11 @@ Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_szConfigName_
+`szConfigName`
 
 設定の名前を指定します。
 

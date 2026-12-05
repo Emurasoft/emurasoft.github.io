@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPWSTR) pszBuf;
 
 ## 参数
 
-_nIndex_
+`nIndex`
 
 指定拖放文件的索引。应指定从 0 开始的索引。如果指定 -1，那拖放文件的总数会被返回。
 
-_pszBuf_
+`pszBuf`
 
 指定接收拖放文件名称的一个缓冲区。缓冲区大小必须是 MAX\_PATH 的字节数。这个参数可以为空 (NULL)，如果 -1 在 nIndex 中被指定的话。
 

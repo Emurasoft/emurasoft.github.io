@@ -9,11 +9,11 @@ Editor_SetSelType( hwnd, nSelType );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nSelType_
+`nSelType`
 
 You can specify a combination of the following values. However,
 SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX cannot be

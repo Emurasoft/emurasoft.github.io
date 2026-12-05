@@ -16,7 +16,7 @@ nStatus = shell.GetKeyState( nVirtKey )
 
 ## Parameters
 
-_nVirtKey_
+`nVirtKey`
 
 A virtual key. If the desired virtual key is a letter or digit (A through Z, a through z, or 0 through 9), nVirtKey must be set to the ASCII value of that character. For other keys, it must be a [virtual-key code](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes).
 

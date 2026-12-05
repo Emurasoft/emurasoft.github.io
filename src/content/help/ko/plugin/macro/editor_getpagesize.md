@@ -10,11 +10,11 @@ Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_psizePage_
+`psizePage`
 
 페이지 크기를 수신하는 [SIZE\_PTR 구조](../structure/size_ptr) 에 대한 포인터입니다.
 페이지 크기는 현재 EmEditor 창 크기에 한 페이지에 표시할 수 있는 줄의 수와 열의 수의 쌍입니다.

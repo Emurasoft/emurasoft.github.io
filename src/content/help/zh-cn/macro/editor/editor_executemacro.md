@@ -16,18 +16,18 @@ nResult = editor.ExecuteMacro( strMacroFileName, nFlags )
 
 ## 参数
 
-_strMacroFileName_
+`strMacroFileName`
 
 指定宏文件名。
 
-_nFlags_
+`nFlags`
 
 指定下列值的组合。
 
 |     |     |
 | --- | --- |
-| eeRunFile | _strMacroFileName_ 参数指定宏文件的路径以及文件名。 |
-| eeRunText | _strMacroFileName_ 参数指定内存上的宏文本。 |
+| eeRunFile | `strMacroFileName` 参数指定宏文件的路径以及文件名。 |
+| eeRunText | `strMacroFileName` 参数指定内存上的宏文本。 |
 | eeMacroLangJScript | 宏代码是 JScript。 |
 | eeMacroLangV8 | 宏是 V8。 |
 | eeMacroLangVBScript | 宏代码是 VBScript。 |

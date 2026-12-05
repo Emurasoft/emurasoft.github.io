@@ -9,11 +9,11 @@ Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszM
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nFlags_
+`nFlags`
 
 Specifies one of the following values.
 
@@ -22,7 +22,7 @@ Specifies one of the following values.
 | RUN\_FILE | pszMacroFile parameter is valid. |
 | RUN\_TEXT | pszText parameter is valid. |
 
-_nDefMacroLang_
+`nDefMacroLang`
 
 Specifies a combination of the following values.
 
@@ -34,27 +34,27 @@ Specifies a combination of the following values.
 | MACRO\_LANG\_UNKNOWN | The macro language is unknown. |
 | MACRO\_SYNC\_ONLY | Executes the macro synchronously. |
 
-_pszMacroFile_
+`pszMacroFile`
 
 Specifies the path and file name of the macro file you want to run.
 
-_pszText_
+`pszText`
 
 Specifies a macro text on memory that you want to run.
 
-_pptOrgPos_
+`pptOrgPos`
 
 Specifies the original position of the macro.
 
-_pptCodePos_
+`pptCodePos`
 
 Specifies the code position of the macro.
 
-_pptErrorPos_
+`pptErrorPos`
 
 Receives the error position of the macro.
 
-_phstrResult_
+`phstrResult`
 
 Receives the handle to the output string that the macro returns. The caller is responsible to free this handle by using the GlobalFree function.
 

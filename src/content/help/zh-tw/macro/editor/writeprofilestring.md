@@ -16,9 +16,9 @@ editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 
 ## 參數
 
-_nKey_
+`nKey`
 
-用下列值之一來指定一個機碼。eeRegConfig 和 eeRegEmEditorPlugin 需要 _pszConfig_ 參數來指定機碼。
+用下列值之一來指定一個機碼。eeRegConfig 和 eeRegEmEditorPlugin 需要 `pszConfig` 參數來指定機碼。
 
 |     |     |
 | --- | --- |
@@ -30,15 +30,15 @@ _nKey_
 | eeRegEmEditorPlugins | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) or eePlugins.ini\\\[(pszConfig)\] |
 | eeRegEmEditorUsers | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) or eeUsers.ini\\\[(pszConfig)\] |
 
-_strConfig_
+`strConfig`
 
 用額外的字串來指定機碼當 eeRegConfig，eeRegEmEditorPlugin，或 eeRegEmEditorUsers 被選取時。
 
-_strEntry_
+`strEntry`
 
 指定要檢索的值的名稱。
 
-_strData_
+`strData`
 
 指定要存儲的數據。
 

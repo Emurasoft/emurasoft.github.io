@@ -10,7 +10,7 @@ lParam = (LPARAM) (TOOLBAR_INFO*) pToolbarInfo;
 
 ## 參數
 
-_pToolbarInfo_
+`pToolbarInfo`
 
 指針指向 [TOOLBAR\_INFO 結構](../structure/toolbar_info)。
 

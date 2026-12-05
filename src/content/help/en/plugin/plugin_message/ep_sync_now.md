@@ -11,11 +11,11 @@ lParam = 0;
 
 ## Parameters
 
-_hwndView_
+`hwndView`
 
 The window handle to the EmEditor view. This value can be NULL if the active view cannot be determined.
 
-_nFlags_
+`nFlags`
 
 This flag can include a combination of the following values. SYNC\_SETTINGS\_SEND and SYNC\_SETTINGS\_RECEIVE cannot be specified at the same time.
 

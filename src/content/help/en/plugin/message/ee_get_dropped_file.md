@@ -12,14 +12,14 @@ lParam = (LPARAM) (LPWSTR) pszBuf;
 
 ## Parameters
 
-_nIndex_
+`nIndex`
 
 Specifies the index of the dropped file. A
 zero-based index should be specified. If
 -1 is specified, the total number of
 the dropped files will be returned.
 
-_pszBuf_
+`pszBuf`
 
 Specifies a buffer that will receive the dropped file
 name. The buffer

@@ -10,11 +10,11 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 ## パラメーター
 
-_pptView_
+`pptView`
 
 表示座標を指定した [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 
-_pptLogical_
+`pptLogical`
 
 論理座標を指定した [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 

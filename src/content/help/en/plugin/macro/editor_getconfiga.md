@@ -8,11 +8,11 @@ Editor_GetConfigA( HWND hwnd, LPSTR szConfigName );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_szConfigName_
+`szConfigName`
 
 Specifies a buffer that will receive the configuration name. The buffer
 size must be at least MAX\_CONFIG\_NAME bytes.

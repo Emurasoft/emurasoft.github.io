@@ -8,29 +8,29 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pBuf_
+`pBuf`
 
 Specifies the pointer to the buffer to retrieve the Unicode name.
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters including the terminating NULL.
 
-_pstrSrc_
+`pstrSrc`
 
 Specifies the source character or string.
 
-_cchSrc_
+`cchSrc`
 
-Specifies the number of characters specified in _pstrSrc_.
+Specifies the number of characters specified in `pstrSrc`.
 
 ## Return Values
 
-If _cchBuf_ field of the UNICODE\_NAME\_INFO structure is zero, the return value is the required size, in characters,
+If `cchBuf` field of the UNICODE\_NAME\_INFO structure is zero, the return value is the required size, in characters,
 for a buffer that can receive the text.
 
 ## Version

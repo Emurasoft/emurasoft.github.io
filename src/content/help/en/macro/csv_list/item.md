@@ -1,6 +1,6 @@
 # Item Property (CsvList Collection)
 
-Retrieves the [**Csv** object](../csv/index) of the specified index.
+Retrieves the [`Csv` object](../csv/index) of the specified index.
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ doc = editor.CsvList.Item( Index )
 
 ## Parameters
 
-_Index_
+`Index`
 
 Specifies the index of the Csv object as a one-based integer.
 

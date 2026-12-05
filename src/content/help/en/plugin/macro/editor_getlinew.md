@@ -10,52 +10,52 @@ Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR c
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pGetLineInfo_
+`pGetLineInfo`
 
 Pointer to the [GET\_LINE\_INFO](../structure/get_line_info) structure.
 
-_szString_
+`szString`
 
 Pointer to the buffer that will receive the text.
 
-_hDoc_
+`hDoc`
 
 Specifies the handle to the target document.
 
-_yLine_
+`yLine`
 
 Specifies a line number of the text to retrieve.
 
-_pBuf_
+`pBuf`
 
 Pointer to the buffer that will receive the text.
 
-_cchBuf_
+`cchBuf`
 
-Specifies the maximum number of characters to copy to the buffer specified by the _pBuf_ parameter. If zero is specified,
+Specifies the maximum number of characters to copy to the buffer specified by the `pBuf` parameter. If zero is specified,
 the return value is the
 required size, in characters, for the buffer that can receive the text.
 
-_flags_
+`flags`
 
 The low word of this parameter is a combination of the following values.
 
 |     |     |
 | --- | --- |
-| FLAG\_LOGICAL | Specifies _yLine_ field by logical coordinates _yLine_. |
+| FLAG\_LOGICAL | Specifies `yLine` field by logical coordinates `yLine`. |
 | FLAG\_WITH\_CRLF | Adds return codes to the text. |
-| FLAG\_GET\_CRLF\_BYTE | Instructs the _byteCrLf_ field to be filled with the flag indicating the newline characters. FLAG\_LOGICAL must also be specified. |
+| FLAG\_GET\_CRLF\_BYTE | Instructs the `byteCrLf` field to be filled with the flag indicating the newline characters. FLAG\_LOGICAL must also be specified. |
 
 The high word of this parameter is the index of the target document. A one-based index should be specified at the higher word of flags. If 0 is specified at the higher word of flags, the currently active document will
 be targeted.
 
-_byteCrLf_
+`byteCrLf`
 
-Receives the flag indicating the newline characters of the specified line. This field is used only when both FLAG\_LOGICAL and FLAG\_GET\_CRLF\_BYTE are specified in the _flags_ parameter. It will become one of the following values.
+Receives the flag indicating the newline characters of the specified line. This field is used only when both FLAG\_LOGICAL and FLAG\_GET\_CRLF\_BYTE are specified in the `flags` parameter. It will become one of the following values.
 
 |     |     |
 | --- | --- |
@@ -65,6 +65,6 @@ Receives the flag indicating the newline characters of the specified line. This 
 
 ## Return Values
 
-If _cchBuf_ is zero, the return value is the required
-size, in characters, for a buffer that can receive the text. If _cchBuf_ is not zero, the
+If `cchBuf` is zero, the return value is the required
+size, in characters, for a buffer that can receive the text. If `cchBuf` is not zero, the
 return value is not used.

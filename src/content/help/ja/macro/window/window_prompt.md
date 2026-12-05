@@ -16,15 +16,15 @@ strAnswer = prompt( strMessage, strDefault, flags )
 
 ## パラメーター
 
-_strMessage_
+`strMessage`
 
 表示する文字列を指定します。
 
-_strDefault_
+`strDefault`
 
 テキスト ボックスに既定で表示される文字列を指定します。
 
-_flags_
+`flags`
 
 省略可能。次の値のいずれかを指定します。省略すると 0 を指定することになります。
 

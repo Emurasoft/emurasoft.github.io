@@ -48,7 +48,7 @@ EmEditor Version 7 添加了下面的对象（Object）。
 - [**ClassName** 属性](../macro/window/class_name) （ **Window** 对象）
 - [**Enabled** 属性](../macro/window/enabled) （ **Window** 对象）
 - [**Height** 属性](../macro/window/height) （ **Window** 对象）
-- [**hWnd** 属性](../macro/window/hwnd) （ **Window** 对象）
+- [`hWnd` 属性](../macro/window/hwnd) （ **Window** 对象）
 - [**LeftX** 属性](../macro/window/leftx) （ **Window** 对象）
 - [**Parent** 属性](../macro/window/parent) （ **Window** 对象）
 - [**ProcessID** 属性](../macro/window/process_id) （ **Window** 对象）

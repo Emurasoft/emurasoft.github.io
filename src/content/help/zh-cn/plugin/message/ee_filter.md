@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 参数
 
-_pFilterInfo_
+`pFilterInfo`
 
 指针指向 [FILTER\_INFO](../structure/filter_info) 结构。
 

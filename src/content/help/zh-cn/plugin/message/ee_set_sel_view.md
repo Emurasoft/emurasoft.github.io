@@ -12,11 +12,11 @@ lParam = (LPARAM) (POINT_PTR*) pptSelEnd;
 
 ## 参数
 
-_pptSelStart_
+`pptSelStart`
 
 指针指向一个指定选区开始位置的 [POINT\_PTR 结构](../structure/point_ptr)。该位置由显示坐标标示。
 
-_pptSelEnd_
+`pptSelEnd`
 
 指针指向一个指定选区结束位置的 [POINT\_PTR 结构](../structure/point_ptr)。该位置由显示坐标标示。
 

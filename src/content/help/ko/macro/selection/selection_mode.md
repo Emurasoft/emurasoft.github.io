@@ -18,7 +18,7 @@ document.selection.Mode = nMode
 
 ## 매개 변수
 
-_nMode_
+`nMode`
 
 다음의 값들의 결합을 지정합니다: 하지만, eeModeStream, eeModeLine, 및 eeModeBox은
 함께 결합될 수 없습니다. eeModeKeyboard만이 eeModeStream, eeModeLine, 또는 eeModeBox과 결합될 수 있습니다.

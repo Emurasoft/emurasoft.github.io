@@ -11,11 +11,11 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 ## 参数
 
-_pGetLineInfo_
+`pGetLineInfo`
 
 指针指向 [GET\_LINE\_INFO](../structure/get_line_info) 结构。
 
-_szString_
+`szString`
 
 指针指向会接收文本的缓冲区。
 

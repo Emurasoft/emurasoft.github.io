@@ -8,7 +8,7 @@
 
 ## 參數
 
-_ScriptName_
+`ScriptName`
 
 通過 ProgID 指定指示詞碼語言。這個指示詞碼引擎必須在指示詞碼被使用前安裝。
 

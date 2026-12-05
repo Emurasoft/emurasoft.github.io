@@ -9,15 +9,15 @@ Editor_ActivateTemp( HWND hwnd, UINT nEditID, POINT_PTR* pptInitialCaret = NULL 
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nEditID_
+`nEditID`
 
 활성화하기 원하는 임시 텍스트의 ID를 지정합니다.
 
-_pptInitialCaret_
+`pptInitialCaret`
 
 초기 커서 위치를 지정합니다.
 

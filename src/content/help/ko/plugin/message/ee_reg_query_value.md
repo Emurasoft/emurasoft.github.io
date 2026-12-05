@@ -11,7 +11,7 @@ wParam = 0;
 
 ## 매개 변수
 
-_pRegSetValueInfo_
+`pRegSetValueInfo`
 
 Pointer to the [REG\_QUERY\_VALUE\_INFO 구조](../structure/reg_query_value_info).
 

@@ -11,11 +11,11 @@ lParam = 0;
 
 ## 參數
 
-_hwndView_
+`hwndView`
 
 EmEditor 視圖的視窗控點。如果無法確定活動視圖，則此值可以為 NULL。
 
-_nFlags_
+`nFlags`
 
 此標志可以包括以下值的組合。SYNC\_SETTINGS\_SEND 和 SYNC\_SETTINGS\_RECEIVE 不能同時指定。
 

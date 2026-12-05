@@ -10,7 +10,7 @@ lParam = hDoc;
 
 ## 參數
 
-_nLogical_
+`nLogical`
 
 指定下列值之一。
 
@@ -20,11 +20,11 @@ _nLogical_
 | POS\_LOGICAL\_A | 邏輯坐標 (把雙位元字符計為兩個) |
 | POS\_LOGICAL\_W | 邏輯坐標 (把雙位元字符計為一個) |
 
-_iDoc_
+`iDoc`
 
 指定目標文件的索引。應當指定一個從 1 開始的索引在 wParam 參數的高字處。如果 wParam 參數的高字處指定了 0，那么目前使用中的文件就會成為目標文件。
 
-_hDoc_
+`hDoc`
 
 （可選）指定目標文件的控點。如果指定此參數，iDoc 必須為 0。
 

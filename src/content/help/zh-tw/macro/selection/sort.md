@@ -16,11 +16,11 @@ document.selection.Sort strSeparator, strSortType, nFlags, strLocale
 
 ## 參數
 
-_strSeparator_
+`strSeparator`
 
 指定一個字串作為分割字串時的分隔符號。此參數不能為空。
 
-_strSortType_
+`strSortType`
 
 指定一個包含標志的字串。如果為空或省略，則不會執行任何排序。
 
@@ -57,9 +57,9 @@ option：從下表中選擇一種排序選項：
 | A+ | 按升序排列整行文字。 |
 | N- | 按降序排列整行中的數字。 |
 
-_nFlags_
+`nFlags`
 
-你可以指定以下值的組合。要刪除重複的分割字串，必須指定eeRemoveDuplicates。僅當 _strSortType_ 不為空時，才能指定其他標志。 此參數可以省略。
+你可以指定以下值的組合。要刪除重複的分割字串，必須指定eeRemoveDuplicates。僅當 `strSortType` 不為空時，才能指定其他標志。 此參數可以省略。
 
 |     |     |
 | --- | --- |
@@ -77,7 +77,7 @@ _nFlags_
 | eeSortStable | 使用平穩排序來維護相同記錄的相對順序。穩定排序的速度會較慢。 |
 | eeSortStringSort | 連字號和所有格符號被視為普通字元。 |
 
-_strLocale_
+`strLocale`
 
 指定排序的地區設定資訊，例如："en-US"。如果該值為空或被省略，將使用在自訂對話方塊中「排序」頁面上指定的地區設定資訊。
 

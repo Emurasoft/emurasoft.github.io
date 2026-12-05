@@ -11,11 +11,11 @@ lParam = 0;
 
 ## 매개 변수
 
-_hwndParent_
+`hwndParent`
 
 EmEditor 프레임 창의 창 핸들입니다.
 
-_flags_
+`flags`
 
 검색할 비트맵의 색 농도와 비트맵 크기를 지정합니다. 다음의 flag들의 결합입니다.
 

@@ -11,16 +11,16 @@ Editor_ViewToLogical( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptLogical );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pptView_
+`pptView`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the display coordinates to be
 converted.
 
-_pptLogical_
+`pptLogical`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive the converted logical
 coordinates.

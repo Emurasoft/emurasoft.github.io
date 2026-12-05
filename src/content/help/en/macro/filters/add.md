@@ -16,19 +16,19 @@ list.Add strFilter, bEnabled, iColumn, nFlags, xBegin, xEnd, strReplace, nExFlag
 
 ## Parameters
 
-_strFilter_
+`strFilter`
 
 Specifies a string to search for.
 
-_bEnabled_
+`bEnabled`
 
 Specifies whether this filter is enabled.
 
-_iColumn_
+`iColumn`
 
-Specifies the one-based index of the column of the text you want to search, 0 if you want to search for whole lines, or -1 if you want to specify the beginning and end of the text in characters as _xBegin_ and _xEnd_.
+Specifies the one-based index of the column of the text you want to search, 0 if you want to search for whole lines, or -1 if you want to specify the beginning and end of the text in characters as `xBegin` and `xEnd`.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 
@@ -42,27 +42,27 @@ Specifies a combination of the following values.
 | eeFindReplaceRegExp | Uses a regular expression for the searched string. Cannot be combined with eeFindReplaceEscSeq. |
 | eeFindWholeString | Matches whole strings. |
 
-_xBegin_
+`xBegin`
 
 Specifies the index of beginning of the column (in logical characters) of the text you want to search, or 0 if you want to
-count the last portion of the text and specify as _xEnd_. The _iColumn_ must be -1 to enable this field.
+count the last portion of the text and specify as `xEnd`. The `iColumn` must be -1 to enable this field.
 
-_xEnd_
+`xEnd`
 
 Specifies the index of end of the column (in logical characters) of the text you want to search, or 0 if you want to search
-all the rest of the text. The _iColumn_ must be -1 to enable this field.
+all the rest of the text. The `iColumn` must be -1 to enable this field.
 
-_strFilter_
+`strFilter`
 
 Specifies a string to replace with.
 
-_nExFlags_
+`nExFlags`
 
 Specifies a combination of the following values.
 
 |     |     |
 | --- | --- |
-| eeExFindLinkFile | Specifies _strFilter_ is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. _strFilter_ may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. To specify a file in the running macro folder, use this form:<br>ScriptFullName.substr( 0, ScriptFullName.lastIndexOf( "\\\\" ) + 1 ) + "LinkFile.txt" |
+| eeExFindLinkFile | Specifies `strFilter` is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. `strFilter` may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. To specify a file in the running macro folder, use this form:<br>ScriptFullName.substr( 0, ScriptFullName.lastIndexOf( "\\\\" ) + 1 ) + "LinkFile.txt" |
 | eeExFindNumberRange | Matches a [number range expression](../../howto/search/number_range_syntax). This flag cannot be combined with eeFindReplaceEscSeq or eeFindReplaceRegExp. |
 | eeExFindFuzzy | Uses fuzzy matching. |
 

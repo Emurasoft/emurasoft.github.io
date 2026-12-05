@@ -20,23 +20,23 @@ typedef struct _PIVOT_TABLE_INFO {
 
 ## 字段
 
-_cbSize_
+`cbSize`
 
 指定 sizeof( PIVOT\_TABLE\_INFO )。
 
-_iRow_
+`iRow`
 
 指定 CSV 文档的列的索引，用于扩展到新数据透视表中的行。
 
-_iColumn_
+`iColumn`
 
 指定 CSV 文档的列的索引，用于扩展到新数据透视表中的列。
 
-_iValue_
+`iValue`
 
 指定 CSV 文档的列的索引，用于扩展到新数据透视表中的值。
 
-_nFlags_
+`nFlags`
 
 指定下列值的组合。
 
@@ -50,7 +50,7 @@ _nFlags_
 | PIVOT\_FLAG\_TOTAL\_ROW | 显示行的总值。 |
 | PIVOT\_FLAG\_TOTAL\_COL | 显示列的总值。 |
 
-_nSortRow_
+`nSortRow`
 
 指定应用于行的排序标志组合。如果此项为 0，则不会执行排序。
 
@@ -78,23 +78,23 @@ _nSortRow_
 | SORT\_TEXT | 对文本进行排序。 |
 | SORT\_WORDS | 按单词数对字符串进行排序。 |
 
-_nSortColumn_
+`nSortColumn`
 
-指定包含要应用于列的排序标志的组合。如果此项为 0，则不会执行排序。这些标志与 _nSortRow_ 参数相同。
+指定包含要应用于列的排序标志的组合。如果此项为 0，则不会执行排序。这些标志与 `nSortRow` 参数相同。
 
-_pszLocale_
+`pszLocale`
 
 指定用于排序的语言环境，例如：“en-US”。如果此项为空或省略，则使用在 **自定义** 对话框的 **排序** 页面中指定的区域设置。
 
-_pszTotalRowLabel_
+`pszTotalRowLabel`
 
-指定行的总值的标题标签。只有在 _nFlags_ 参数中指定 PIVOT\_FLAG\_TOTAL\_ROW 时才使用此参数。
+指定行的总值的标题标签。只有在 `nFlags` 参数中指定 PIVOT\_FLAG\_TOTAL\_ROW 时才使用此参数。
 
-_pszTotalColLabel_
+`pszTotalColLabel`
 
-指定列的总值的标题标签。只有在 _nFlags_ 参数中指定 PIVOT\_FLAG\_TOTAL\_COL 时才使用此参数。
+指定列的总值的标题标签。只有在 `nFlags` 参数中指定 PIVOT\_FLAG\_TOTAL\_COL 时才使用此参数。
 
-_nDecimalPlaces_
+`nDecimalPlaces`
 
 指定值的小数位数。
 

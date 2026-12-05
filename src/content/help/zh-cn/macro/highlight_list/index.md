@@ -6,15 +6,15 @@ HighlightList 集合提供 [HighlightItem 对象](../highlight_item/index) 的�
 
 |     |     |
 | --- | --- |
-| **[Count](count)** | 检索项目总数。 |
-| **[Item](item)** | 为指定索引检索 [HighlightItem 对象](../highlight_item/index)。 |
+| [`Count`](count) | 检索项目总数。 |
+| [`Item`](item) | 为指定索引检索 [HighlightItem 对象](../highlight_item/index)。 |
 
 ## 方法
 
 |     |     |
 | --- | --- |
-| **[Add](add)** | 添加一个项目。 |
-| **[Remove](remove)** | 删除一个项目。 |
+| [`Add`](add) | 添加一个项目。 |
+| [`Remove`](remove) | 删除一个项目。 |
 
 ## 示例
 

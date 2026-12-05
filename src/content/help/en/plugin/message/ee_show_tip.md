@@ -11,7 +11,7 @@ lParam = (LPARAM) (TIP_INFO*) pTipInfo;
 
 ## Parameters
 
-_pTipInfo_
+`pTipInfo`
 
 Pointer to the [TIP\_INFO](../structure/tip_info) structure.
 

@@ -16,7 +16,7 @@ id = popupmenu.Track( flags )
 
 ## 參數
 
-_flags_
+`flags`
 
 指定菜單要顯示的位置。能指定下列值。如果不指定，彈出菜單會在當前光標位置處顯示。
 

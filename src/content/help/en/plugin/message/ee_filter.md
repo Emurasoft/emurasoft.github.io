@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_pFilterInfo_
+`pFilterInfo`
 
 Pointer to the [FILTER\_INFO\_EX](../structure/filter_info_ex) structure.
 

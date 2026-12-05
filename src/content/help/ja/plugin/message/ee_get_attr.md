@@ -10,7 +10,7 @@ lParam = (LPARAM) (ATTR_INFO) pAI;
 
 ## パラメーター
 
-_pAI_
+`pAI`
 
 [ATTR\_INFO 構造体](../structure/attr_info) へのポインターを指定します。
 

@@ -12,11 +12,11 @@ lParam = (LPARAM) (LPWSTR) szConfigName;
 
 ## 參數
 
-_iDoc_
+`iDoc`
 
 指定目標文檔的索引。應當指定一個從 1 開始的索引在 wParam 參數的高字處。如果 wParam 參數的高字處指定了 0，那么當前活動的文檔就會成為目標文檔。
 
-_szConfigName_
+`szConfigName`
 
 指定會接收配置名稱的一個緩沖區。緩沖區大小必須至少是 MAX\_CONFIG\_NAME 的單詞數。
 

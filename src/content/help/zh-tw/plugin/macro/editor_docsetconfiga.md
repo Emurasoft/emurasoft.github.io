@@ -8,15 +8,15 @@ Editor_SetConfigA( HWND hwnd, int iDoc, LPCSTR szConfigName );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_iDoc_
+`iDoc`
 
 指定目標文檔的索引。如果指定值為 -1，目前的活動文檔會被設為目標文檔。
 
-_szConfigName_
+`szConfigName`
 
 用 ANSI 字串指定一個組態。
 

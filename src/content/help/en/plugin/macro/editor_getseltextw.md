@@ -8,21 +8,21 @@ Editor_GetSelTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nBufferSize_
+`nBufferSize`
 
 Specifies the maximum number of characters in words to copy to the buffer,
 including the NULL character.
 
-_szBuffer_
+`szBuffer`
 
 Pointer to the buffer that will receive the text.
 
 ## Return Values
 
-If _nBufferSize_ is zero, the return value is the required size, in words,
-for a buffer that can receive the text. If _nBufferSize_ is not zero, the
+If `nBufferSize` is zero, the return value is the required size, in words,
+for a buffer that can receive the text. If `nBufferSize` is not zero, the
 return value is not used.

@@ -8,11 +8,11 @@ Editor_GetSelEnd( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nLogical_
+`nLogical`
 
 次のうちのいずれかを指定します。
 
@@ -22,7 +22,7 @@ _nLogical_
 | POS\_LOGICAL\_A | 論理座標 (2バイト文字を 2 と数えます) |
 | POS\_LOGICAL\_W | 論理座標 (2バイト文字を 1 と数えます) |
 
-_pptPos_
+`pptPos`
 
 選択テキストの終了位置を表す POINT\_\_PTR 構造体へのポインターを指定します。
 

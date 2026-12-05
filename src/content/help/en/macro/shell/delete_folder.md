@@ -16,7 +16,7 @@ shell.DeleteFolder strFolder
 
 ## Parameters
 
-_strFolder_
+`strFolder`
 
 The name of the folder to delete. It can contain wildard characters in the last path component.
 

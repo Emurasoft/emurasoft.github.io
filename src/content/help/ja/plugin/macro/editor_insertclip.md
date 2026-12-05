@@ -8,19 +8,19 @@ Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pszText_
+`pszText`
 
 挿入されたテキストを指定します。
 
-_iPos_
+`iPos`
 
 クリップボード履歴にある古い位置を指定します。
 
-_nFlags_
+`nFlags`
 
 挿入または消去されるクリップボードのフォーマットを指定します。
 

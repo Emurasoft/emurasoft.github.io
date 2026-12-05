@@ -8,7 +8,7 @@
 
 ## 参数
 
-_ScriptName_
+`ScriptName`
 
 通过 ProgID 指定脚本语言。这个脚本引擎必须在脚本被使用前安装。
 

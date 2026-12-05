@@ -23,23 +23,23 @@ typedef struct _TOOLBAR_INFO {
 
 ## 構成
 
-_cbSize_
+`cbSize`
 
 用位元數表示該數據結構的大小。把這個構成部分設為 sizeof( TOOLBAR\_INFO ) 在發送 TOOLBAR\_INFO 消息前。
 
-_hwndRebar_
+`hwndRebar`
 
 EmEditor 存儲處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 消息處理器中創建工具列時。
 
-_hwndClient_
+`hwndClient`
 
 指定客戶端工具列視窗的處理。
 
-_pszTitle_
+`pszTitle`
 
 指定工具列的標題字符串。
 
-_nMask_
+`nMask`
 
 指定下列值的組合。
 
@@ -57,11 +57,11 @@ _nMask_
 | TIM\_BAND | nBand 參數有效。 |
 | TIM\_PLUG\_IN\_CMD\_ID | wPlugInCmdID 參數有效。 |
 
-_nID_
+`nID`
 
 為工具列指定一個 ID。
 
-_nFlags_
+`nFlags`
 
 工具列被關閉的原因。
 
@@ -70,31 +70,31 @@ _nFlags_
 | 0 | 工具列被用戶關閉。 |
 | CLOSED\_FRAME\_WINDOW | 框架視窗被關閉。 |
 
-_fStyle_
+`fStyle`
 
 指定區段樣式的標志。包括 RBBS\_HIDDEN 來隱藏工具列。這個參數與 REBARBANDINFO 結構中的 fStyle 參數相同。
 
-_cxMinChild_
+`cxMinChild`
 
 用像素表示子視窗的最小寬度。這個參數與 REBARBANDINFO 結構中的 cxMinChild 參數相同。
 
-_cyMinChild_
+`cyMinChild`
 
 用像素表示子視窗的最小高度。這個參數與 REBARBANDINFO 結構中的 cyMinChild 參數相同。
 
-_cx_
+`cx`
 
 用像素表示區段長度。這個參數與 REBARBANDINFO 結構中的 cx 參數相同。
 
-_cxIdeal_
+`cxIdeal`
 
 用像素表示理想的區段寬度。這個參數與 REBARBANDINFO 結構中的 cxIdeal 參數相同。
 
-_nBand_
+`nBand`
 
 插入區段位置處的已零為基準的索引。如果您把這個參數設為 -1，rebar 控制會添加新的區段在最后的位置處。
 
-_wPlugInCmdID_
+`wPlugInCmdID`
 
 該外掛程式的命令 ID。
 

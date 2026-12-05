@@ -9,11 +9,11 @@ Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszM
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nFlags_
+`nFlags`
 
 指定下列值之一。
 
@@ -22,7 +22,7 @@ _nFlags_
 | RUN\_FILE | pszMacroFile 參數有效。 |
 | RUN\_TEXT | pszText parameter 參數有效。 |
 
-_nDefMacroLang_
+`nDefMacroLang`
 
 指定下列值的組合。
 
@@ -34,27 +34,27 @@ _nDefMacroLang_
 | MACRO\_LANG\_UNKNOWN | 該巨集語言未知。 |
 | MACRO\_SYNC\_ONLY | 同步執行巨集。 |
 
-_pszMacroFile_
+`pszMacroFile`
 
 指定您想要運行的巨集檔案的路徑以及名稱。
 
-_pszText_
+`pszText`
 
 在內存上指定您想要運行的一段巨集文字。
 
-_pptOrgPos_
+`pptOrgPos`
 
 指定巨集的原始位置。
 
-_pptCodePos_
+`pptCodePos`
 
 指定巨集的代碼位置。
 
-_pptErrorPos_
+`pptErrorPos`
 
 接收巨集的錯誤位置。
 
-_phstrResult_
+`phstrResult`
 
 接收句柄來輸出巨集返回的字串。調用方負責使用 GlobalFree 函數來釋放該句柄。
 

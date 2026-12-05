@@ -11,12 +11,12 @@ lParam = hDoc;
 
 ## Parameters
 
-_iDoc_
+`iDoc`
 
 Specifies the index of the target document. A one-based index should be specified at the higher word of wParam. If 0 is specified at the higher word of wParam, the currently active document will
 be targeted.
 
-_hDoc_
+`hDoc`
 
 Optionally, specifies the handle to the target document. iDoc must be zero if you specify this parameter.
 

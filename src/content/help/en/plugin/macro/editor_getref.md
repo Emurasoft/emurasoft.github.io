@@ -8,11 +8,11 @@ Editor_GetRef( HWND hwnd, ATOM atom );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_atom_
+`atom`
 
 Specifies the atom of an specified plug-in file name.
 

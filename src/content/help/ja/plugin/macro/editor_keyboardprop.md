@@ -9,15 +9,15 @@ Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditorのビューかフレームのウィンドウ ハンドルを指定します。
 
-_nCmdID_
+`nCmdID`
 
 キーボード プロパティで最初に選択するコマンド ID を指定します。
 
-_pszConfigName_
+`pszConfigName`
 
 EmEditor が表示するキーボード プロパティの設定を指定します。
 

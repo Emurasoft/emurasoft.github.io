@@ -9,11 +9,11 @@ Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pInfo_
+`pInfo`
 
 Pointer to the [AUTOFILL\_INFO](../structure/autofill_info) structure.
 

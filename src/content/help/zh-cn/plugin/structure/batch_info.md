@@ -13,15 +13,15 @@ typedef struct _BATCH_INFO {
 
 ## 字段
 
-_cbSize_
+`cbSize`
 
 指定 sizeof( BATCH\_INFO )。
 
-_nBatchCount_
+`nBatchCount`
 
-指定在 _lParam_ 参数中指定的 FIND\_REPLACE\_INFO 结构的数量。
+指定在 `lParam` 参数中指定的 FIND\_REPLACE\_INFO 结构的数量。
 
-_nBatchFlags_
+`nBatchFlags`
 
 \[in\] 指定一个下列值的组合。
 
@@ -50,7 +50,7 @@ _nBatchFlags_
 | FLAG\_REPLACE\_ALL | 替换所有匹配结果。 |
 | FLAG\_REPLACE\_SEL\_ONLY | 当被用 FLAG\_REPLACE\_ALL 指定时，仅在选区中替换。 |
 
-_nCount_
+`nCount`
 
 \[out\] 返回匹配次数当 nBatchFlags 包括 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT 或 FLAG\_FIND\_FILTER 或 FLAG\_REPLACE\_ALL。
 

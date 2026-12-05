@@ -16,7 +16,7 @@ list.Export strFileName
 
 ## Parameters
 
-_strFileName_
+`strFileName`
 
 Specifies the file name including the full path of the TSV file.
 

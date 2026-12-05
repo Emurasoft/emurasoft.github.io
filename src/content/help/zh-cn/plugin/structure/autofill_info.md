@@ -16,27 +16,27 @@ typedef struct _AUTOFILL_INFO {
 
 ## 成员
 
-_cbSize_
+`cbSize`
 
 以字节为单位的数据结构大小。在发送 [EE\_AUTOFILL](../message/ee_autofill) 消息之前，把这个成员设为 sizeof ( AUTOFILL\_INFO )。
 
-_ptSrcCellStart_
+`ptSrcCellStart`
 
 指定源单元格的起始位置。
 
-_ptSrcCellEnd_
+`ptSrcCellEnd`
 
 指定源单元格的结束位置。
 
-_ptDestCellStart_
+`ptDestCellStart`
 
 指定目标单元格的起始位置。
 
-_ptDestCellEnd_
+`ptDestCellEnd`
 
 指定目标单元格的结束位置。
 
-_dwFlags_
+`dwFlags`
 
 指定一个下列值的组合。
 
@@ -49,9 +49,9 @@ _dwFlags_
 | FLAG\_FILL\_DONT\_OVERWRITE | 自动填充操作不会改写目标范围中的现有单元格。不能与 eeFlashFill 结合使用。 |
 | FLAG\_FILL\_REPEAT | 自动填充操作将在非空单元格上重复显示新的值。不能与 eeFlashFill 结合使用。 |
 
-_nIncrement_
+`nIncrement`
 
-如果源范围只指定了一个单元格，并且 **FLAG\_FILL\_SERIES** 被指定为 _dwFlags_ 的参数，那么可以在这指定序列的增量数。
+如果源范围只指定了一个单元格，并且 **FLAG\_FILL\_SERIES** 被指定为 `dwFlags` 的参数，那么可以在这指定序列的增量数。
 
 ## 版本
 

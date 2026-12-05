@@ -14,7 +14,7 @@
 | [HighlightMatchingTag](highlight_matching_tag) | 与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **高亮配对标签** 复选框相对应。 |
 | [LineComment1](line_comment1) | 与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **“注释”群组框 \- “行注释”** 文本框相对应。 |
 | [LineComment2](line_comment2) | 与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **“注释”群组框 \- “行注释”** 文本框相对应。 |
-| [List](list) | 检索 [**HighlightList** 集合](../highlight_list/index)。 |
+| [List](list) | 检索 [`HighlightList` 集合](../highlight_list/index)。 |
 | [QuoteContinue](quote_continue) | 与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **“引号内的字符串”群组框 \- “转到下一行”** 复选框相对应。 |
 | [QuoteDouble](quote_double) | 与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **“引号内的字符串”群组框 \- 双引号 \["..."\]** 复选框相对应。 |
 | [QuoteSingle](quote_single) | 与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **“引号内的字符串”群组框 \- 单引号 \['...'\]** 复选框相对应。 |

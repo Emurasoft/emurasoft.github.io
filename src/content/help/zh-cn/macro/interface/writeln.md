@@ -16,7 +16,7 @@ Interface.writeln str
 
 ## 参数
 
-_str_
+`str`
 
 指定要传递的字符串。
 

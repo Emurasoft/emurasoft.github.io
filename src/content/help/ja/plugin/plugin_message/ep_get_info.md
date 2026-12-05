@@ -11,11 +11,11 @@ lParam = 0;
 
 ## パラメーター
 
-_hwndParent_
+`hwndParent`
 
 EmEditor のフレームのウィンドウ ハンドルが格納されています。
 
-_flag_
+`flag`
 
 取得する情報の種類が指定されます。次の値のいずれかになります。EPGI\_ALLOW\_OPEN\_SAME\_GROUP と EPGI\_ALLOW\_MULTIPLE\_INSTANCES 以外の戻り値は、EmEditor Version 5.00 では使用されませんが、将来のバージョンで使用される可能性があります。
 

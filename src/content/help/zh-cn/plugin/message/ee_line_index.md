@@ -10,14 +10,14 @@ lParam = (LPARAM) (int) yLine;
 
 ## 参数
 
-_bLogical_
+`bLogical`
 
 指定 TRUE，如果行号是按逻辑坐标。指定 FALSE，如果行号是按显示坐标。
 
-_yLine_
+`yLine`
 
 指定从零开始的行号。-1 代表当前行（光标所在行）的行号。
 
 ## 返回值
 
-返回值是在 _yLine_ 参数中指定的行的字符索引。
+返回值是在 `yLine` 参数中指定的行的字符索引。

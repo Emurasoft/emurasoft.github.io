@@ -11,11 +11,11 @@ typedef struct _COLUMN_INFO {
 
 ## フィールド
 
-_iCol_
+`iCol`
 
 並べ替える列を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 

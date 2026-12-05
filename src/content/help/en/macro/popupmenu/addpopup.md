@@ -16,11 +16,11 @@ popupmenu.AddPopup strText, submenu
 
 ## Parameters
 
-_strText_
+`strText`
 
 Specifies text to display.
 
-_submenu_
+`submenu`
 
 Specifies a separate [PopupMenu Object](index) to display as a new submenu.
 

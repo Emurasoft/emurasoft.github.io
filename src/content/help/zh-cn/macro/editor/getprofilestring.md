@@ -16,10 +16,10 @@ str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault )
 
 ## 参数
 
-_nKey_
+`nKey`
 
 用下列值之一来指定一个键值。eeRegConfig
-和 eeRegEmEditorPlugin 需要 _pszConfig_ 参数来指定键值。
+和 eeRegEmEditorPlugin 需要 `pszConfig` 参数来指定键值。
 
 |     |     |
 | --- | --- |
@@ -31,15 +31,15 @@ _nKey_
 | eeRegEmEditorPlugins | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) or eePlugins.ini\\\[(pszConfig)\] |
 | eeRegEmEditorUsers | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) or eeUsers.ini\\\[(pszConfig)\] |
 
-_strConfig_
+`strConfig`
 
 用一个额外的字符串来指定键值当 eeRegConfig，eeRegEmEditorPlugin，或 eeRegEmEditorUsers 被选择时。
 
-_strEntry_
+`strEntry`
 
 指定要被检索的值的名称。
 
-_strDefault_
+`strDefault`
 
 指定默认值假如没有找到或不能检索该值。
 

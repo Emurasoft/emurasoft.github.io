@@ -12,7 +12,7 @@ typedef struct tagSIZE_PTR {
 
 ## 필드
 
-_x_
+`x`
 
 x 축 값을 지정합니다.
 

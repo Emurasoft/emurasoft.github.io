@@ -16,7 +16,7 @@ WebBar.Open sURL
 
 ## Parameters
 
-_sURL_
+`sURL`
 
 Specifies the URL string to be displayed.
 

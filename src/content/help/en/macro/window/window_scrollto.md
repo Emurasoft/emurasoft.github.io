@@ -16,11 +16,11 @@ scrollTo x, y
 
 ## Parameters
 
-_x_
+`x`
 
 Specifies a horizontal position to scroll to in columns.
 
-_y_
+`y`
 
 Specifies a vertical position to scroll to in lines.
 

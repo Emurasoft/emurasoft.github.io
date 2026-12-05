@@ -16,7 +16,7 @@ item = List.Item( Index )
 
 ## パラメーター
 
-_Index_
+`Index`
 
 アイテムのインデックスを １ から始まる整数として指定します。
 

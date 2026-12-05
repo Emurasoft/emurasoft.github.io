@@ -10,7 +10,7 @@ lParam = (LPARAM) (TOOLBAR_INFO*) pToolbarInfo;
 
 ## 매개 변수
 
-_pToolbarInfo_
+`pToolbarInfo`
 
 [TOOLBAR\_INFO 구조](../structure/toolbar_info) 에 대한 포인터 입니다.
 

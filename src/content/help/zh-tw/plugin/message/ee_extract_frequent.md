@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 參數s
 
-_pInfo_
+`pInfo`
 
 指針指向 [EXTRACT\_FREQUENT\_INFO 結構](../structure/extract_frequent_info)。
 

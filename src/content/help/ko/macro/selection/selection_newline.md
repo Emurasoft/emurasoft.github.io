@@ -16,7 +16,7 @@ document.selection.NewLine [ nCount ]
 
 ## 매개 변수
 
-_nCount_
+`nCount`
 
 선택 사항입니다.
 커서 위치에 새로운 줄의 수를 지정합니다.

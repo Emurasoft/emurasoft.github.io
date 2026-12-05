@@ -12,7 +12,7 @@ lParam = (LPARAM) (HINSTANCE) hInstance
 
 ## Parameters
 
-_hInstance_
+`hInstance`
 
 Specifies the Plug-in instance handle.
 

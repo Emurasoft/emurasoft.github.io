@@ -17,15 +17,15 @@ editor.FindInFiles strFind, strPath, nFlags, nEncoding, strFilesToIgnore
 
 ## 매개 변수
 
-_strFind_
+`strFind`
 
 검색할 문자열을 지정합니다.
 
-_strPath_
+`strPath`
 
 검색하는 경로를 지정합니다. \\* 과 ?같은 와일드 카드를 포함할 수 있습니다.
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정합니다.
 
@@ -36,7 +36,7 @@ _nFlags_
 | eeFindRecursive | 지정된 경로의 하위 폴더를 검색합니다. |
 | eeFindReplaceCase | 대,소문자를 일치합니다. |
 | eeFindReplaceEscSeq | 이스케이프 시퀀스를 사용합니다. eeFindReplaceRegExp과는 결합할 수 없습니다. |
-| eeFindReplaceIgnoreFiles | _strFilesToIgnore_ 로 지정된 파일이나 폴더는 무시됩니다. |
+| eeFindReplaceIgnoreFiles | `strFilesToIgnore` 로 지정된 파일이나 폴더는 무시됩니다. |
 | eeFindReplaceOnlyWord | 단어만 검색합니다. |
 | eeFindReplaceRegExp | 정규 표현식을 사용합니다. eeFindReplaceEscSeq과는 결합할 수 없습니다. |
 | eeFindSaveHistory | 반복 검색을 위한 검색된 문자열을 저장합니다. |
@@ -45,13 +45,13 @@ _nFlags_
 | eeOpenDetectUnicode | 유니코드 서명(BOM)을 검색합니다. |
 | eeOpenDetectUTF8 | UTF-8을 검색합니다. |
 
-_nEncoding_
+`nEncoding`
 
 **[인코딩 상수](../const/const_encoding)** 에서 선택하거나 Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다.
 
-_strFilesToIgnore_
+`strFilesToIgnore`
 
-_nFlags_ 가 eeFindReplaceIgnoreFiles을 포함하는 경우,
+`nFlags` 가 eeFindReplaceIgnoreFiles을 포함하는 경우,
 무시하려는 파일이나 폴더 이름을 지정합니다. \\* 과 ?같은 와일드 카드를 포함할 수 있습니다.
 여러 파일들을 지정하려면 구분하기 위해 세미콜론(;)을 사용합니다.
 

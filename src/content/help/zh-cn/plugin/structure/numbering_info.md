@@ -14,11 +14,11 @@ typedef struct _NUMBERING_INFO {
 
 ## 字段
 
-_cbSize_
+`cbSize`
 
 指定这个结构的大小，sizeof( NUMBERING\_INFO )。
 
-_nFlags_
+`nFlags`
 
 你可以指定以下值的组合。
 
@@ -32,17 +32,17 @@ _nFlags_
 | NUM\_FLAG\_HEXADECIMAL | 以十六进制形式插入数字。 |
 | NUM\_FLAG\_OCTAL | 以八进制形式插入数字。 |
 | NUM\_FLAG\_BINARY | 以二进制形式插入数字。 |
-| NUM\_FLAG\_OTHER | 插入字符而不是数字。从 _pszFirst_ 参数中指定的数字开始，此选项插入用在 _pszInc_ 参数中指定的 Unicode 值的增量的连续字符。每行只能插入一个字符。 |
+| NUM\_FLAG\_OTHER | 插入字符而不是数字。从 `pszFirst` 参数中指定的数字开始，此选项插入用在 `pszInc` 参数中指定的 Unicode 值的增量的连续字符。每行只能插入一个字符。 |
 
-_pszFirst_
+`pszFirst`
 
 指定要在第一行插入的初始值或字符。
 
-_pszInc_
+`pszInc`
 
 指定十进制形式的增量。这是第一行和第二行之间的值的变化。
 
-_nMaxLines_
+`nMaxLines`
 
 指定十进制形式的行数。
 

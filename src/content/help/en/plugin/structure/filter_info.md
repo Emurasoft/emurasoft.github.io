@@ -16,11 +16,11 @@ typedef struct _FILTER_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies the size of this structure, sizeof( FILTER\_INFO ).
 
-_flags_
+`flags`
 
 Specifies a combination of the following values.
 
@@ -36,23 +36,23 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_REG\_EXP | Uses a regular expression. |
 | FLAG\_FIND\_REMOVE\_LAST | Removes the last added filter level. |
 
-_iColumn_
+`iColumn`
 
-Specifies the index of the column of the text you want to search, or -1 if you want to search whole lines, or -2 if you want to specify the beginning and end of the text in characters as _xBegin_ and _xEnd_.
+Specifies the index of the column of the text you want to search, or -1 if you want to search whole lines, or -2 if you want to specify the beginning and end of the text in characters as `xBegin` and `xEnd`.
 
-_pszFilter_
+`pszFilter`
 
 Specifies a string to search for.
 
-_xBegin_
+`xBegin`
 
 Specifies the index of beginning of the column (in logical characters) of the text you want to search, or -1 if you want to
-count the last portion of the text and specify as _xEnd_. The _iColumn_ must be -2 to enable this field.
+count the last portion of the text and specify as `xEnd`. The `iColumn` must be -2 to enable this field.
 
-_xEnd_
+`xEnd`
 
 Specifies the index of ending of the column (in logical characters) of the text you want to search, or -1 if you want to search
-all the rest of the text. The _iColumn_ must be -2 to enable this field.
+all the rest of the text. The `iColumn` must be -2 to enable this field.
 
 ## Version
 

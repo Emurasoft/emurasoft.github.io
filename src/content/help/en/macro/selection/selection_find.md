@@ -16,11 +16,11 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 
 ## Parameters
 
-_strFind_
+`strFind`
 
 Specifies a string to search for. If eeExFindNumberRange is specified, this string is a number range in interval notation.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values:
 
@@ -49,7 +49,7 @@ Specifies a combination of the following values:
 | eeFindSaveHistory | Saves the searched string for repeated search. |
 | eeFindSelectAll | Selects all matched strings. |
 
-_nExFlags_
+`nExFlags`
 
 Specifies a combination of the following values. However, only one of eeExFindRegexBoost, eeExFindRegexOnigmo, and eeExFindRegexOnigmoPerl can be specified. If none of them is specified, the default regular expression engine is used.
 

@@ -18,11 +18,11 @@ typedef struct _GREP_INFOW {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 指定 sizeof(GREP\_INFOA)。
 
-_nCP_
+`nCP`
 
 按文件被打开的方式指定一个代码页。
 
@@ -44,7 +44,7 @@ _nCP_
 | CODEPAGE\_DETECT\_CHARSET | 检测 HTML/XML Charset。能与另一个值进行组合。 |
 | CODEPAGE\_DETECT\_ALL | 检测所有代码页。能与另一个值进行组合。 |
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合:
 
@@ -58,29 +58,29 @@ _nFlags_
 | FLAG\_FIND\_FILENAMES\_ONLY | 仅显示文件名称。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | 保存修改过的文件开启。不能与 eeReplaceBackup 联用。不能与 FLAG\_REPLACE\_BACKUP 联用。 |
 | FLAG\_REPLACE\_BACKUP | 保存备份。不能与 FLAG\_REPLACE\_KEEP\_OPEN 联用。 |
-| FLAG\_FIND\_IGNORE\_FILES | 忽略用 _pszFilesToIgnore_ 指定的文件或文件夹。 |
+| FLAG\_FIND\_IGNORE\_FILES | 忽略用 `pszFilesToIgnore` 指定的文件或文件夹。 |
 | FLAG\_FIND\_OUTPUT | 把搜索结果重新导向到输出栏。 |
 
-_pszFind_
+`pszFind`
 
 指定一个要搜索的字符串。
 
-_pszReplace_
+`pszReplace`
 
 当在文件中替换时，指定一个要用来替换的字符串。
 
-_pszPath_
+`pszPath`
 
 指定搜索路径。它可以包括通配符，例如 \\* 和 ?。
 
-_pszBackupPath_
+`pszBackupPath`
 
-当在文件中替换时，指定备份文件夹，如果 _nFlags_
+当在文件中替换时，指定备份文件夹，如果 `nFlags`
 包括 FLAG\_REPLACE\_BACKUP。
 
-_pszFilesToIgnore_
+`pszFilesToIgnore`
 
-如果 _nFlags_ 包括 FLAG\_FIND\_IGNORE\_FILES，指定要忽略的文件或文件夹名称。它能包括通配符，例如 \* 和 ?。要指定多个文件，用分号 (;) 来区分它们。
+如果 `nFlags` 包括 FLAG\_FIND\_IGNORE\_FILES，指定要忽略的文件或文件夹名称。它能包括通配符，例如 \* 和 ?。要指定多个文件，用分号 (;) 来区分它们。
 
 ## 支持版本
 

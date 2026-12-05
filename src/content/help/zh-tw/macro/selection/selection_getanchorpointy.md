@@ -16,7 +16,7 @@ yPos = document.selection.GetAnchorPointY( nFlags )
 
 ## 參數
 
-_nFlags_
+`nFlags`
 
 指定一個下列值的組合:
 

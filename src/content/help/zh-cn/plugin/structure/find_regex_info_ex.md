@@ -19,11 +19,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 ## 成员
 
-_cbSize_
+`cbSize`
 
 \[in\] 以字节为单位的数据结构大小。在发送 EE\_FIND\_REGEX 消息之前，把这个构成设为 sizeof( FIND\_REGEX\_INFO\_EX )。
 
-_nFlags_
+`nFlags`
 
 \[in\] 指定一个下列值的组合。
 
@@ -37,51 +37,51 @@ _nFlags_
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作为正则表达式引擎，Perl 语法。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 区分 CR 和 LF 。 |
 
-_pszRegex_
+`pszRegex`
 
 \[in\] 指定要搜索的正则表达式。
 
-_pszText_
+`pszText`
 
 \[in\] 指定要搜索的字符串。
 
-_ppszStart_
+`ppszStart`
 
 \[out\] 指针位于与正则表达式匹配的字符串的开始处。
 
-_ppszEnd_
+`ppszEnd`
 
 \[out\] 指针位于与正则表达式匹配的字符串的结尾处。
 
-_ppszNext_
+`ppszNext`
 
 \[out\] 如果必要的话，指针位于下一个正则表达式搜索应当发生的位置。
 
-_pszReplace_
+`pszReplace`
 
 \[in\] 指定一个替换表达式。
 
-_pszResult_
+`pszResult`
 
 \[out\] 指定一个指针指向要接收被替换的字符串的缓冲区。
 
-_cchResult_
+`cchResult`
 
 \[in\] 指定以字符为单位的缓冲区大小。
 
-_pszStartAt_
+`pszStartAt`
 
 \[in\] 指定搜索开始的起始位置。如果这个值是 NULL，搜索从字符串起始处开始 (pszText)。
 
-_nBackRefResult_
+`nBackRefResult`
 
 \[out\] 返回储存在 BackRef 字段的向后引用的数目。
 
-_nBackRefBuf_
+`nBackRefBuf`
 
 \[in\] 这个字段应该是 MAX\_BACK\_REF 如果你想要接收向后引用，或 0 如果你不需要接收向后引用。
 
-_BackRef_
+`BackRef`
 
 \[out\] 返回向后引用。例如，BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>.
 

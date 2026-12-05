@@ -10,11 +10,11 @@ lParam = (LPARAM)(int)iFilter;
 
 ## 參數
 
-_pFilterInfo_
+`pFilterInfo`
 
 指針指向 [FILTER\_INFO\_EX](../structure/filter_info_ex) 結構。
 
-_iFilter_
+`iFilter`
 
 指定你要檢索的字串及其設定的篩選器的索引，或指定 -1 來獲取篩選器的數目。
 

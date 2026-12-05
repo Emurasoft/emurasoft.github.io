@@ -17,7 +17,7 @@ document.selection.DeleteLeft [ nCount ]
 
 ## Parameters
 
-_nCount_
+`nCount`
 
 Optional. Specifies the number of characters to delete to the left of the
 cursor. The default is 1. If negative, the method acts like

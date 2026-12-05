@@ -16,11 +16,11 @@ WebBar.scrollBy dx, dy
 
 ## Parameters
 
-_dx_
+`dx`
 
 Specifies a horizontal amount to scroll.
 
-_dy_
+`dy`
 
 Specifies a vertical amount to scroll.
 

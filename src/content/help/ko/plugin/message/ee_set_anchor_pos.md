@@ -11,7 +11,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 매개 변수
 
-_nLogical_
+`nLogical`
 
 다음의 값 중 하나를 지정합니다.
 
@@ -22,7 +22,7 @@ _nLogical_
 | POS\_LOGICAL\_A | 논리 좌표(더블 바이트 문자를 2로 계산) |
 | POS\_LOGICAL\_W | 논리 좌표(더블 바이트 문자를 1로 계산) |
 
-_pptPos_
+`pptPos`
 
 선택 영역의 원점을 지정하는 [POINT\_PTR 구조](../structure/point_ptr) 에 대한
 포인터입니다.

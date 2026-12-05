@@ -8,19 +8,19 @@ Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_iSel_
+`iSel`
 
 要檢索信息的選區的索引。如果數值是 -1，那么選區的數目會被返回。
 
-_pSelInfo_
+`pSelInfo`
 
 指標至
 [SEL\_INFO](../structure/sel_info) 結構。
 
 ## 返回值
 
-如果 _iSel_ 是 -1，返回值是選區的數目。否則，返回值是 TRUE 如果指定選區的信息被檢索。返回值是 FALSE 如果選區不是多個選區或者函數發生錯誤。
+如果 `iSel` 是 -1，返回值是選區的數目。否則，返回值是 TRUE 如果指定選區的信息被檢索。返回值是 FALSE 如果選區不是多個選區或者函數發生錯誤。

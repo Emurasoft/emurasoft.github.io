@@ -9,17 +9,17 @@ Editor_GetStatusW( HWND hwnd, LPWSTR szStatus, UINT_PTR nBufSize );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_szStatus_
+`szStatus`
 
 文字列を取得するバッファーを指定します。NULL を指定すると、文字列を取得するのに必要なバッファーの大きさを知ることができます。
 
-_nBufSize_
+`nBufSize`
 
-文字列を取得するバッファーの大きさを、ヌル文字 ('\\0') を含めて文字単位で指定します。 _szStatus_ が NULL の場合は 0
+文字列を取得するバッファーの大きさを、ヌル文字 ('\\0') を含めて文字単位で指定します。 `szStatus` が NULL の場合は 0
 を指定することができます。バッファーのサイズが足りないと、文字列を取得しません。
 
 ## 戻り値

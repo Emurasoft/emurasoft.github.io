@@ -9,11 +9,11 @@ Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind )
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nFlags_
+`nFlags`
 
 您能從如下值中指定一個組合。
 
@@ -33,7 +33,7 @@ _nFlags_
 | FLAG\_FIND\_SAVE\_HISTORY | 為重複搜尋儲存搜尋過的字串。 |
 | FLAG\_FIND\_SELECT\_ALL | 選擇所有符合的字串。 |
 
-_szFind_
+`szFind`
 
 指定一個要搜尋的字串。
 

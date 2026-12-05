@@ -9,19 +9,19 @@ Editor_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_iDoc_
+`iDoc`
 
 指定从零开始的目标文档的索引。如果指定值为 -1，当前活动文档会被设为目标文档。
 
-_bReplace_
+`bReplace`
 
 指定 TRUE 如果文本用一个指定的名称保存，并且 EmEditor 保留该文件名。另外，显示在 EmEditor 窗口上的标题也会被改变。指定 FALSE 如果保存了该文本的副本，并且 EmEditor 所保留的文件名称将不会被改变。
 
-_szFileName_
+`szFileName`
 
 用字节指定一个完整的路径文件名称。
 

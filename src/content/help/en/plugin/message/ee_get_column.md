@@ -11,7 +11,7 @@ lParam = (LPARAM) (COLUMN_STRUCT*) pColumnStruct;
 
 ## Parameters
 
-_pColumnStruct_
+`pColumnStruct`
 
 Pointer to the [COLUMN\_STRUCT](../structure/column_struct) structure.
 

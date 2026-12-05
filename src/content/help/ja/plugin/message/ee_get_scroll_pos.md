@@ -10,7 +10,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## パラメーター
 
-_pptPos_
+`pptPos`
 
 スクロールバー位置を格納するための [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 

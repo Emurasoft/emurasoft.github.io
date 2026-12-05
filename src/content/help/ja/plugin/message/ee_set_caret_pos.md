@@ -10,7 +10,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## パラメーター
 
-_nLogical_
+`nLogical`
 
 次の値の組み合わせを指定します。
 
@@ -24,12 +24,12 @@ _nLogical_
 | POS\_SCROLL\_CENTER | カーソル位置がウィンドウの中央になるようにします。 |
 | POS\_SCROLL\_TOP | カーソル位置がウィンドウの最上部になるようにします。 |
 
-_bExtend_
+`bExtend`
 
 選択範囲を伸縮するかどうかを指定します。bExtend が TRUE
 の場合、カーソルが指定する位置に移動しますが、選択範囲の最初の位置は変わりません。FALSE の場合、両方とも指定する位置に移動します。
 
-_pptPos_
+`pptPos`
 
 カーソル位置を指定した [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 

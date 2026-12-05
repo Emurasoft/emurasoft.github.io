@@ -18,11 +18,11 @@ list.Add strName, strDelimiter
 
 ## 参数
 
-_strName_
+`strName`
 
 指定一个名称。
 
-_strDelimiter_
+`strDelimiter`
 
 指定一个分隔符。
 

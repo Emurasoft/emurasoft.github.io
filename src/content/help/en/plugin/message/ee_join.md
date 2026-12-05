@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_pJoinInfo_
+`pJoinInfo`
 
 Pointer to the [JOIN\_INFO](../structure/join_info) structure.
 

@@ -10,11 +10,11 @@ lParam = (LPARAM) nSelType;
 
 ## 参数
 
-_bNeedAlways_
+`bNeedAlways`
 
 如果该参数是 TRUE，你能设置选区状态的类型即使没有选取任何文本。如果该参数是 FALSE，SEL\_TYPE\_NONE 将会取消对选择部分的选取。
 
-_nSelType_
+`nSelType`
 
 你能指定一个下列值的组合。然而，SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，SEL\_TYPE\_BOX 不能联合使用。只有 SEL\_TYPE\_KEYBOARD 可以与 SEL\_TYPE\_NONE，
 SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，或 SEL\_TYPE\_BOX一起使用。

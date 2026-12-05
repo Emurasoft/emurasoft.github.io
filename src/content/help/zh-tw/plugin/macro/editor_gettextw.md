@@ -8,15 +8,15 @@ Editor_GetTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 的視圖或框架視窗控制代碼。
 
-_nBufferSize_
+`nBufferSize`
 
 緩衝區容量，以 `WCHAR` 元素為單位，包含結尾的空字元（null）所需空間。
 
-_szBuffer_
+`szBuffer`
 
 指向接收文件文字之緩衝區的指標。
 

@@ -16,7 +16,7 @@ nLines = document.GetLines( [ nFlags ] )
 
 ## 매개 변수
 
-_nFlags_
+`nFlags`
 
 선택 사항입니다. 다음의 값을 지정할 수 있습니다.
 아무런 값이 지정되지 않은 경우, 논리적 좌표가 지정됩니다.

@@ -10,11 +10,11 @@ Editor_GetVersionEx( HWND hwnd, int* pnProductType );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pnProductType_
+`pnProductType`
 
 指定一個指標至整數值。這個消息返回下列值之一。
 

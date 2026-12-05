@@ -16,11 +16,11 @@ nSerialPos = document.LogicalToSerial( x, y )
 
 ## Parameters
 
-_x_
+`x`
 
 Specifies the one-based horizontal (character) position.
 
-_y_
+`y`
 
 Specifies the one-based vertical (line) position.
 

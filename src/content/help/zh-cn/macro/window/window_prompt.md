@@ -16,15 +16,15 @@ strAnswer = prompt( strMessage, strDefault, flags )
 
 ## 参数
 
-_strMessage_
+`strMessage`
 
 指定要显示的消息。
 
-_strDefault_
+`strDefault`
 
 指定一个默认字符串显示在该文本框中。
 
-_flags_
+`flags`
 
 可选。指定以下值之一。如果省略，则指定为 0。
 

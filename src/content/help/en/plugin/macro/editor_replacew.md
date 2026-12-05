@@ -9,11 +9,11 @@ Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nFlags_
+`nFlags`
 
 You can specify a combination of the following values.
 
@@ -29,7 +29,7 @@ You can specify a combination of the following values.
 | FLAG\_REPLACE\_ALL | Replaces all occurrences. |
 | FLAG\_REPLACE\_SEL\_ONLY | Replaces only in the selection when specified with FLAG\_REPLACE\_ALL. |
 
-_szFindReplace_
+`szFindReplace`
 
 Specifies a string to search and a string to replace. You must specify
 the string to search and the string to replace, in that order. The null

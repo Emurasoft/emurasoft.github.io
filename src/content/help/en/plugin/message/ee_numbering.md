@@ -10,7 +10,7 @@ lParam = 0;
 
 ## Parameters
 
-_pUNI_
+`pUNI`
 
 Specifies the pointer to the [NUMBERING\_INFO structure](../structure/numbering_info).
 

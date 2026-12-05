@@ -9,11 +9,11 @@ Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pSetLineInfo_
+`pSetLineInfo`
 
 Pointer to the [COLUMN\_STRUCT](../structure/column_struct) structure.
 

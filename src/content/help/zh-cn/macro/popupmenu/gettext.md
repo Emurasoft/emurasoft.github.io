@@ -16,7 +16,7 @@ strText = popupmenu.GetText( id )
 
 ## 参数
 
-_id_
+`id`
 
 菜单项目的整数标识符由 [Add 方法](add) 指定。
 

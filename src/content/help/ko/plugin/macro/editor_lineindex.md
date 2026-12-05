@@ -10,19 +10,19 @@ Editor_LineIndex( HWND hwnd, BOOL bLogical, int yLine );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_bLogical_
+`bLogical`
 
 논리 좌표에 의한 줄 번호인 경우 TRUE를 지정합니다.
 표시 좌표에 의한 줄 번호인 경우에는 FALSE를 지정합니다.
 
-_yLine_
+`yLine`
 
 0으로 시작하는 줄 번호를 지정합니다. -1의 값은 현재 줄 번호 (커서를 포함하는 줄)를 지정합니다.
 
 ## 반환 값
 
-반환 값은 _yLine_ 매개 변수에 지정된 줄의 문자 인덱스입니다.
+반환 값은 `yLine` 매개 변수에 지정된 줄의 문자 인덱스입니다.

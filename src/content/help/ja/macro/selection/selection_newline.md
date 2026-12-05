@@ -16,7 +16,7 @@ document.selection.NewLine [ nCount ]
 
 ## 引数
 
-_nCount_
+`nCount`
 
 省略可能。挿入する改行コードの数を指定します。省略すると 1 を指定することになります。
 

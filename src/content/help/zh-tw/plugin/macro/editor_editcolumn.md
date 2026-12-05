@@ -8,43 +8,43 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控點。
 
-_nFlags_
+`nFlags`
 
 你可以指定以下值之一。
 
 | 值 | 含義 |
 | --- | --- |
-| COLUMN\_MOVE | 把從 _iColumn1_ 到 _iColumn2_ 的欄移動到 _iColumnTo_ 的欄之前。 |
-| COLUMN\_COPY | 把從 _iColumn1_ 到 _iColumn2_ 的欄複製到 _iColumnTo_ 的欄之前。 |
-| COLUMN\_CONCAT | 串連從 _iColumn1_ 到 _iColumn2_ 的欄，可以選擇使用 _pszInsert_ 作為分隔符。 |
-| COLUMN\_COALESCE | 用第一個非空置把從 _iColumn1_ 到 _iColumn2_ 的欄合併為一欄。 |
-| COLUMN\_DELETE | 刪除從 _iColumn1_ 到 _iColumn2_ 的欄。 |
-| COLUMN\_SELECT | 選取從 _iColumn1_ 到 _iColumn2_ 的欄。 |
-| COLUMN\_SELECT\_NO\_HEADINGS | 選取從 _iColumn1_ 到 _iColumn2_ 的欄，排除標題。 |
+| COLUMN\_MOVE | 把從 `iColumn1` 到 `iColumn2` 的欄移動到 `iColumnTo` 的欄之前。 |
+| COLUMN\_COPY | 把從 `iColumn1` 到 `iColumn2` 的欄複製到 `iColumnTo` 的欄之前。 |
+| COLUMN\_CONCAT | 串連從 `iColumn1` 到 `iColumn2` 的欄，可以選擇使用 `pszInsert` 作為分隔符。 |
+| COLUMN\_COALESCE | 用第一個非空置把從 `iColumn1` 到 `iColumn2` 的欄合併為一欄。 |
+| COLUMN\_DELETE | 刪除從 `iColumn1` 到 `iColumn2` 的欄。 |
+| COLUMN\_SELECT | 選取從 `iColumn1` 到 `iColumn2` 的欄。 |
+| COLUMN\_SELECT\_NO\_HEADINGS | 選取從 `iColumn1` 到 `iColumn2` 的欄，排除標題。 |
 
-_iColumn1_
+`iColumn1`
 
 指定要應用此消息的第一欄。
 
-_iColumn2_
+`iColumn2`
 
 指定要應用此消息的最後一欄。
 
-_iColumnTo_
+`iColumnTo`
 
 如果指定了 COLUMN\_MOV E或 COLUMN\_COPY，則指定在此欄之前要移動或複製的欄。僅當指定了 COLUMN\_MOVE 或 COLUMN\_COPY 時，才使用此欄位。
 
-_pszInsert_
+`pszInsert`
 
 串連或分割欄時，將一個字串指定為分隔符。僅當指定了 COLUMN\_CONCAT 時，才使用此欄位。
 
-_nCombineFlags_
+`nCombineFlags`
 
-您可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他標志結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。只有在 _nFlags_ 參數中指定了 COLUMN\_CONCAT 時，才能使用此參數。此參數可以省略。
+您可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他標志結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。只有在 `nFlags` 參數中指定了 COLUMN\_CONCAT 時，才能使用此參數。此參數可以省略。
 
 | 值 | 含義 |
 | --- | --- |
@@ -74,7 +74,7 @@ _nCombineFlags_
 | SORT\_TEXT | 對文字進行排序。 |
 | SORT\_WORDS | 按字數排序字串。 |
 
-_pszLocale_
+`pszLocale`
 
 指定用於排序的語言環境。如果此項為空或省略，則使用「自訂」對話方塊中指定的地區設定。
 

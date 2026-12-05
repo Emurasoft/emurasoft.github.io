@@ -8,16 +8,16 @@ Editor_SetScrollPos( HWND hwnd, POINT* pptPos, BOOL bCanMoveCursor );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pptPos_
+`pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the scroll bar positions. The
 cursor position will not be changed.
 
-_bCanMoveCursor_
+`bCanMoveCursor`
 
 If this parameter is TRUE and if the
 [**Move** **Cursor by Scrolling** check box](../../dlg/properties/scroll/index) is selected, the cursor position will also move. If this parameter is FALSE, the cursor position will not move.

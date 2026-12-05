@@ -16,7 +16,7 @@ document.Save [ strName ]
 
 ## 参数
 
-_strName_
+`strName`
 
 可选项。指定要保存的文件的完整路径名称。如果被省略，会显示 **另存为** 对话框。
 

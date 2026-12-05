@@ -8,11 +8,11 @@ Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pTipInfo_
+`pTipInfo`
 
 指针指向 [TIP\_INFO](../structure/tip_info) 结构。
 

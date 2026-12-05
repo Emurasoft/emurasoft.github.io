@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_nCmdID_
+`nCmdID`
 
 The identifier of the command to be executed. See
 [Command IDs](../cmdid/index).

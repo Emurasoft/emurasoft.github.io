@@ -8,11 +8,11 @@ Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pMatchRegexInfo_
+`pMatchRegexInfo`
 
 指標至 [MATCH\_REGEX\_INFO 結構](../structure/match_regex_info)。
 

@@ -11,7 +11,7 @@ lParam = (LPARAM)(ATOM)atom;
 
 ## 매개 변수
 
-_atom_
+`atom`
 
 지정된 플러그 인 파일 이름의 atom을 지정합니다.
 

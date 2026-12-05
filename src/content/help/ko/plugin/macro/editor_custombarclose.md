@@ -8,11 +8,11 @@ Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nCustomBarID_
+`nCustomBarID`
 
 닫으려는 사용자 지정 표시줄을 지정합니다.
 Editor\_CustomBarOpen 인라인 함수로부터의 반환 값입니다.

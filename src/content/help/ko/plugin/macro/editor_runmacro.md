@@ -9,11 +9,11 @@ Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszM
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nFlags_
+`nFlags`
 
 다음의 값 중 하나를 지정합니다.
 
@@ -22,7 +22,7 @@ _nFlags_
 | RUN\_FILE | pszMacroFile 매개 변수는 유효합니다. |
 | RUN\_TEXT | pszText 매개 변수는 유효합니다. |
 
-_nDefMacroLang_
+`nDefMacroLang`
 
 다음의 값 중 하나를 지정합니다.
 
@@ -32,27 +32,27 @@ _nDefMacroLang_
 | MACRO\_LANG\_VBSCRIPT | 매크로는 VBScript입니다. |
 | MACRO\_LANG\_UNKNOWN | 매크로 언어를 알수 없습니다. |
 
-_pszMacroFile_
+`pszMacroFile`
 
 실행하기 원하는 매크로 파일의 경로와 파일 이름을 지정합니다.
 
-_pszText_
+`pszText`
 
 실행하기 원하는 매크로 텍스트를 메모리에 지정합니다.
 
-_pptOrgPos_
+`pptOrgPos`
 
 매크로의 기존 위치를 지정합니다.
 
-_pptCodePos_
+`pptCodePos`
 
 매크로의 코드 위치를 지정합니다.
 
-_pptErrorPos_
+`pptErrorPos`
 
 매크로의 오류 위치를 수신합니다.
 
-_phstrResult_
+`phstrResult`
 
 매크로를 반환하는 출력 문자열에 대한 핸들을 수신합니다. 호출자는 GlobalFree 기능을 사용하여 이 핸들을 해제해야 합니다.
 

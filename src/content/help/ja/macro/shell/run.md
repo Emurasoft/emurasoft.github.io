@@ -16,11 +16,11 @@ nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, 
 
 ## パラメーター
 
-_strCommand_
+`strCommand`
 
 コマンドを指定します。通常、プログラム ファイルの完全パスと名前になります。
 
-_nWindowStyle_
+`nWindowStyle`
 
 プログラム ウィンドウの表示方法を指示する整数値を指定します。このパラメーターは省略できます。このパラメーターは次の値のいずれかになります。
 
@@ -32,15 +32,15 @@ _nWindowStyle_
 | 3 | ウィンドウをアクティブにして最大化ウィンドウで表示します。 |
 | 4 | ウィンドウを最近のサイズと位置で表示します。アクティブなウィンドウはアクティブなまま残ります。 |
 
-_bWaitOnReturn_
+`bWaitOnReturn`
 
 スクリプトが、プログラムの終了するの待ってから次のステートメントを実行するかどうかを指定するブーリアン型を指定します。このパラメーターは省略できます。
 
-_strParameter_
+`strParameter`
 
 コマンド ラインとして渡したいパラメーターを指定します。このパラメーターは省略できます。
 
-_strFolder_
+`strFolder`
 
 初期のディレクトリを指定します。このパラメーターは省略できます。
 

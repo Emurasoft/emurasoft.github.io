@@ -11,7 +11,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pCompareInfo_
+`pCompareInfo`
 
 [COMPARE\_INFO 構造体](../structure/compare_info) へのポインターを指定します。
 

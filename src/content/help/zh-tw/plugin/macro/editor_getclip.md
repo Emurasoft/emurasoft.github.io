@@ -9,23 +9,23 @@ Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags 
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pszBuf_
+`pszBuf`
 
 指定接收文字的緩沖區。
 
-_cchBuf_
+`cchBuf`
 
 用字元數指定緩沖區大小，包括終止空字元。
 
-_iPos_
+`iPos`
 
 指定剪貼簿記錄中的位置。如果指定的 (單位) 是 -1，那么實際的剪貼簿內容會被檢索而不是剪貼簿記錄中的內容。
 
-_nFlags_
+`nFlags`
 
 這個值被實際的剪貼簿格式填充。
 

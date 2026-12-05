@@ -10,16 +10,16 @@ Editor_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
 
 ## Parameters
 
-_nCmd_
+`nCmd`
 
 Specifies a parameter to retrieve or set. Please see the
 [EE\_INFO](../message/ee_info) message for the list of commands.
 
-_iDoc_
+`iDoc`
 
 Specifies the zero-based index of the target document. If -1 is specified, the currently active document will be targeted.
 
-_lParam_
+`lParam`
 
 Depends on the parameter specified.
 

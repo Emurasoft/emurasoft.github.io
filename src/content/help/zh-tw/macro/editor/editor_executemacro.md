@@ -16,18 +16,18 @@ nResult = editor.ExecuteMacro( strMacroFileName, nFlags )
 
 ## 參數
 
-_strMacroFileName_
+`strMacroFileName`
 
 指定巨集檔案名。
 
-_nFlags_
+`nFlags`
 
 指定下列值的組合。
 
 |     |     |
 | --- | --- |
-| eeRunFile | _strMacroFileName_ 參數指定巨集檔案的路徑以及檔案名。 |
-| eeRunText | _strMacroFileName_ 參數指定記憶體上的巨集文字。 |
+| eeRunFile | `strMacroFileName` 參數指定巨集檔案的路徑以及檔案名。 |
+| eeRunText | `strMacroFileName` 參數指定記憶體上的巨集文字。 |
 | eeMacroLangJScript | 巨集程式碼是 JScript。 |
 | eeMacroLangV8 | 巨集是 V8。 |
 | eeMacroLangVBScript | 巨集程式碼是 VBScript。 |

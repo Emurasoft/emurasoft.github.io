@@ -18,7 +18,7 @@ document.FontCategory = nCategory
 
 ## パラメーター
 
-_nCategory_
+`nCategory`
 
 次の値から選択します。
 

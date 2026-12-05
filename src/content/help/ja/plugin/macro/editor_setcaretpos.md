@@ -8,11 +8,11 @@ Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nLogical_
+`nLogical`
 
 次の値の組み合わせを指定します。
 
@@ -27,7 +27,7 @@ _nLogical_
 | POS\_SCROLL\_DONT\_CARE | カーソル位置はウィンドウ内のスクロールの量がもっとも少なくなる位置になります。 |
 | POS\_SCROLL\_TOP | カーソル位置がウィンドウの最上部になるようにします。 |
 
-_pptPos_
+`pptPos`
 
 カーソル位置を指定した [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 

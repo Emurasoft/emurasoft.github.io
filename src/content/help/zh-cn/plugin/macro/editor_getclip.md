@@ -9,23 +9,23 @@ Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags 
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pszBuf_
+`pszBuf`
 
 指定接收文本的缓冲区。
 
-_cchBuf_
+`cchBuf`
 
 用字符数指定缓冲区大小，包括终止空字符。
 
-_iPos_
+`iPos`
 
 指定剪贴板记录中的位置。如果指定的（单位）是 -1，那么实际的剪贴板内容会被检索而不是剪贴板记录中的内容。
 
-_nFlags_
+`nFlags`
 
 这个值被实际的剪贴板格式填充。
 

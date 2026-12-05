@@ -10,7 +10,7 @@ EE_TOOLBAR_CLOSE
 
 ## パラメーター
 
-_nToolbarID_
+`nToolbarID`
 
 閉じるツール バーを指定します。これは EE\_TOOLBAR\_OPEN メッセージからの戻り値です。
 

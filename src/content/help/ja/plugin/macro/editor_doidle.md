@@ -8,11 +8,11 @@ void Editor_DoIdle( HWND hwnd, BOOL bResetTab );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウハンドルを指定します。
 
-_bReset_
+`bReset`
 
 タブをリセットします。
 

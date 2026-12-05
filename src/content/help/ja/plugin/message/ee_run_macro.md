@@ -10,7 +10,7 @@ lParam = (LPARAM) (RUN_MACRO_INFO*) pRMI;
 
 ## パラメーター
 
-_pRMI_
+`pRMI`
 
 [RUN\_MACRO\_INFO](../structure/run_macro_info) 構造体へのポインターです。
 

@@ -8,23 +8,23 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_iRow_
+`iRow`
 
 新規ピボット テーブルで行に展開する CSV 文書の列のインデックスを指定します。
 
-_iColumn_
+`iColumn`
 
 新規ピボット テーブルで列に展開する CSV 文書の列のインデックスを指定します。
 
-_iValue_
+`iValue`
 
 新規ピボット テーブルで値に展開する CSV 文書の列のインデックスを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定することができます。
 
@@ -38,7 +38,7 @@ _nFlags_
 | PIVOT\_FLAG\_TOTAL\_ROW | 行の合計を表示します。 |
 | PIVOT\_FLAG\_TOTAL\_COL | 列の合計を表示します。 |
 
-_nSortRow_
+`nSortRow`
 
 行に適用する並べ替えのためのフラグの組み合わせを指定します。0 の場合、並べ替えは行われません。
 
@@ -70,23 +70,23 @@ _nSortRow_
 | SORT\_TEXT | テキストを並べ替えます。 |
 | SORT\_WORDS | 単語数で並べ替えます。 |
 
-_nSortColumn_
+`nSortColumn`
 
-行に適用する並べ替えのためのフラグの組み合わせを指定します。0 の場合、並べ替えは行われません。使用できるフラグは _nSortRow_ パラメーターと同じです。
+行に適用する並べ替えのためのフラグの組み合わせを指定します。0 の場合、並べ替えは行われません。使用できるフラグは `nSortRow` パラメーターと同じです。
 
-_pszLocale_
+`pszLocale`
 
 並べ替えで使用するロケールを指定します。これが空の場合、\[カスタマイズ\] ダイアログ ボックスで \[並べ替え\] ページで指定されているロケールを使用します。
 
-_pszTotalRowLabel_
+`pszTotalRowLabel`
 
-行の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 _nFlags_ パラメーターに PIVOT\_FLAG\_TOTAL\_ROW が指定されている場合のみ使用されます。
+行の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 `nFlags` パラメーターに PIVOT\_FLAG\_TOTAL\_ROW が指定されている場合のみ使用されます。
 
-_pszTotalColLabel_
+`pszTotalColLabel`
 
-列の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 _nFlags_ パラメーターに PIVOT\_FLAG\_TOTAL\_COL が指定されている場合のみ使用されます。
+列の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 `nFlags` パラメーターに PIVOT\_FLAG\_TOTAL\_COL が指定されている場合のみ使用されます。
 
-_nDecimalPlaces_
+`nDecimalPlaces`
 
 値の小数点以下の桁数を指定します。
 

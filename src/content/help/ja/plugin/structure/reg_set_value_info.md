@@ -17,11 +17,11 @@ typedef struct _REG_SET_VALUE_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のサイズをバイト数で指定します。sizeof(REG\_SET\_VALUE\_INFO) を指定します。
 
-_dwKey_
+`dwKey`
 
 以下の値のいずれかを指定して、キーを指定します。EEREG\_CONFIG および EEREG\_EMEDITORPLUGIN には pszConfig パラメーターが必要です。
 
@@ -35,15 +35,15 @@ _dwKey_
 | EEREG\_EMEDITORPLUGIN | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) または eePlugin.ini\\\[(pszConfig)\] |
 | EEREG\_EMEDITORUSERS | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) または eeUsers.ini\\\[(pszConfig)\] |
 
-_pszConfig_
+`pszConfig`
 
 EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN または EEREG\_EMEDITORUSERS が選択されたとき、キーを指定するための追加の文字列を指定します。
 
-_pszValue_
+`pszValue`
 
 設定する値の名前を指定します。このパラメーターが NULL で dwType パラメーターが REG\_SZ なら、dwKey パラメーターと pszConfig パラメーターで指定されたすべてのエントリを含むキーは削除されます。
 
-_dwType_
+`dwType`
 
 以下の値のいずれかを選択し、lpData パラメーターのデータの種類を指定します。
 
@@ -53,15 +53,15 @@ _dwType_
 | REG\_DWORD | 32 ビット数 |
 | REG\_SZ | ヌル文字で終了する Unicode 文字列 |
 
-_lpData_
+`lpData`
 
 保存するデータを指定します。REG\_SZ の種類では、ヌル文字で終了する必要があります。このパラメーターが NULL の場合、pszValue パラメーターで示された値は削除されます。
 
-_cbData_
+`cbData`
 
 lpData パラメーターで示された情報のサイズをバイト数で指定します。データが REG\_SZ の種類の場合、cbData は終端ヌル文字を含めたサイズを指定する必要があります。
 
-_dwFlags_
+`dwFlags`
 
 バイナリ データが可変サイズの場合、このパラメーターには EE\_REG\_VARIABLE\_SIZE を指定します。それ以外の場合、0 を指定する必要があります。
 

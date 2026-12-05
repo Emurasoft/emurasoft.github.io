@@ -16,26 +16,26 @@ document.MoveColumn iColumn, iColumn2, iColumnTo [ , nFlags ]
 
 ## Parameters
 
-_iColumn1_
+`iColumn1`
 
 Specifies the first column to move or copy.
 
-_iColumn2_
+`iColumn2`
 
 Specifies the last column to move or copy.
 
-_iColumnTo_
+`iColumnTo`
 
 Specifies the column to move or copy the columns before.
 
-_nFlags_
+`nFlags`
 
 You can specify one the following values. If omitted, eeColumnMove is used.
 
 | Value | Meaning |
 | --- | --- |
-| eeColumnMove | Moves columns from _iColumn1_ through _iColumn2_ before _iColumnTo_. |
-| eeColumnCopy | Copies columns from _iColumn1_ through _iColumn2_ before _iColumnTo_. |
+| eeColumnMove | Moves columns from `iColumn1` through `iColumn2` before `iColumnTo`. |
+| eeColumnCopy | Copies columns from `iColumn1` through `iColumn2` before `iColumnTo`. |
 
 ## Examples
 

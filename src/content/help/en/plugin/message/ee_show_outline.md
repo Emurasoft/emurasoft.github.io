@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Specifies one of the following values.
 

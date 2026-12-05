@@ -16,26 +16,26 @@ document.MoveColumn iColumn, iColumn2, iColumnTo [ , nFlags ]
 
 ## パラメーター
 
-_iColumn1_
+`iColumn1`
 
 移動またはコピーする最初の列を指定します。
 
-_iColumn2_
+`iColumn2`
 
 移動またはコピーする最後の列を指定します。
 
-_iColumnTo_
+`iColumnTo`
 
 どの列の前に移動またはコピーするかを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値のいずれかを指定することができます。
 
 | 値 | 意味 |
 | --- | --- |
-| eeColumnMove | _iColumn1_ から _iCollumn2_ までの列を _iColumnTo_ の前に移動します。 |
-| eeColumnCopy | _iColumn1_ から _iCollumn2_ までの列を _iColumnTo_ の前にコピーします。 |
+| eeColumnMove | `iColumn1` から `iCollumn2` までの列を `iColumnTo` の前に移動します。 |
+| eeColumnCopy | `iColumn1` から `iCollumn2` までの列を `iColumnTo` の前にコピーします。 |
 
 ## 例
 

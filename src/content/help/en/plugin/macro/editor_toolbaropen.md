@@ -10,11 +10,11 @@ Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pToolbarInfo_
+`pToolbarInfo`
 
 Pointer to the TOOLBAR\_INFO structure.
 

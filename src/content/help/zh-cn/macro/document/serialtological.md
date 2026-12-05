@@ -1,6 +1,6 @@
 # SerialToLogical 方法 (Document 对象)
 
-将串行位置转换为逻辑坐标，并检索在 [**Point** 对象](../point/index) 中的位置。
+将串行位置转换为逻辑坐标，并检索在 [`Point` 对象](../point/index) 中的位置。
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ point = document.SerialToLogical( nSerialPos )
 
 ## 参数
 
-_nSerialPos_
+`nSerialPos`
 
 指定串行位置，它是从整个文本开头的字符的基于一个索引。
 

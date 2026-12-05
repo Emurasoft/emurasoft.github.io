@@ -9,13 +9,13 @@ Editor_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
 
 ## 參數
 
-_nCmd_
+`nCmd`
 
 指定要檢索或設置的參數。這個參數可以是下面表格中所列的值之一。
 
 |     |     |     |     |
 | --- | --- | --- | --- |
-| **nCmd** | **含義** | **lParam** | **返回值** |
+| `nCmd` | **含義** | **lParam** | **返回值** |
 | EI\_GET\_ENCODE | 檢索要儲存檔案的編碼方式。 | 不使用。 | 編碼方式。 |
 | EI\_SET\_ENCODE | 設置一個儲存檔案的編碼方式。 | (UINT)nCP<br> 指定一個以 CODEPAGE\_ 為開始值得編碼方式。 | 不使用。 |
 | EI\_GET\_SIGNATURE | 檢索是否要給 Unicode/UTF-8 檔案簽名。 | 不使用。 | (BOOL)bSignature<br> TRUE to sign. |
@@ -71,11 +71,11 @@ _nCmd_
 | EI\_GET\_DISCARD\_UNDO | 檢索標志，為了指出是否要 EmEditor 丟棄復原信息來提高取代，插入或刪除的速度。 | 不使用。 | (BOOL)bDiscardUndo<br>Returns the flag. |
 | EI\_SET\_DISCARD\_UNDO | 設置標志，為了指出是否要 EmEditor 丟棄復原信息來來提高取代，插入或刪除的速度。 | (BOOL)bDiscardUndo<br>The flag. | 不使用。 |
 
-_iDoc_
+`iDoc`
 
 指定從零開始的目標文檔的索引。如果指定值為 -1，目前的活動文檔會被設為目標文檔。
 
-_lParam_
+`lParam`
 
 取決于指定的參數。
 

@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_nCustomBarID_
+`nCustomBarID`
 
 Specifies the custom bar to close. This is the return value from the EE\_CUSTOM\_BAR\_OPEN message.
 

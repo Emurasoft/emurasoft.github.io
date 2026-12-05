@@ -17,7 +17,7 @@ document.selection.DeleteLeft [ nCount ]
 
 ## 매개 변수
 
-_nCount_
+`nCount`
 
 선택 사항입니다.
 커서의 왼쪽으로 삭제할 문자의 수를 지정합니다.

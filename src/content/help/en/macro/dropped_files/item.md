@@ -16,7 +16,7 @@ str = DroppedFiles.Item( Index )
 
 ## Parameters
 
-_Index_
+`Index`
 
 Specifies the index of the dropped files as a one-based integer.
 

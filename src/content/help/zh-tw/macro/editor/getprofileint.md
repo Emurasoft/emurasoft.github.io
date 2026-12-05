@@ -16,9 +16,9 @@ n = editor.GetProfileInt( nKey, strConfig, strEntry, nDefault )
 
 ## 參數
 
-_nKey_
+`nKey`
 
-用下列值之一來指定一個鍵值。eeRegConfig 和 eeRegEmEditorPlugin 需要 _pszConfig_ 參數來指定鍵值。
+用下列值之一來指定一個鍵值。eeRegConfig 和 eeRegEmEditorPlugin 需要 `pszConfig` 參數來指定鍵值。
 
 |     |     |
 | --- | --- |
@@ -30,15 +30,15 @@ _nKey_
 | eeRegEmEditorPlugins | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) or eePlugins.ini\\\[(pszConfig)\] |
 | eeRegEmEditorUsers | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) or eeUsers.ini\\\[(pszConfig)\] |
 
-_strConfig_
+`strConfig`
 
 用一個額外的字符串來指定鍵值當 eeRegConfig，eeRegEmEditorPlugin，或 eeRegEmEditorUsers 被選擇時。
 
-_strEntry_
+`strEntry`
 
 指定要被檢索的值的名稱。
 
-_nDefault_
+`nDefault`
 
 指定預設值假如沒有找到或不能檢索該值。
 

@@ -16,7 +16,7 @@ nNewlineCode = document.NewlineCode
 
 ## Parameters
 
-_nNewlineCode_
+`nNewlineCode`
 
 次のいずれかの値を取得します。
 

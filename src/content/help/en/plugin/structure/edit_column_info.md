@@ -18,43 +18,43 @@ typedef struct _EDIT_COLUMN_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies sizeof( EDIT\_COLUMN\_INFO ).
 
-_nFlags_
+`nFlags`
 
 You can specify one of the following values.
 
 | Value | Meaning |
 | --- | --- |
-| COLUMN\_MOVE | Moves columns from _iColumn1_ through _iColumn2_ before _iColumnTo_. |
-| COLUMN\_COPY | Copies columns from _iColumn1_ through _iColumn2_ before _iColumnTo_. |
-| COLUMN\_CONCAT | Concatenates columns from _iColumn1_ through _iColumn2_, optionally using _pszInsert_ as a separator. |
-| COLUMN\_COALESCE | Combines columns from _iColumn1_ through _iColumn2_ into one column using the first non-empty value. |
-| COLUMN\_DELETE | Deletes columns from _iColumn1_ through _iColumn2_. |
-| COLUMN\_SELECT | Selects columns from _iColumn1_ through _iColumn2_. |
-| COLUMN\_SELECT\_NO\_HEADINGS | Selects columns from _iColumn1_ through _iColumn2_, excluding headings. |
+| COLUMN\_MOVE | Moves columns from `iColumn1` through `iColumn2` before `iColumnTo`. |
+| COLUMN\_COPY | Copies columns from `iColumn1` through `iColumn2` before `iColumnTo`. |
+| COLUMN\_CONCAT | Concatenates columns from `iColumn1` through `iColumn2`, optionally using `pszInsert` as a separator. |
+| COLUMN\_COALESCE | Combines columns from `iColumn1` through `iColumn2` into one column using the first non-empty value. |
+| COLUMN\_DELETE | Deletes columns from `iColumn1` through `iColumn2`. |
+| COLUMN\_SELECT | Selects columns from `iColumn1` through `iColumn2`. |
+| COLUMN\_SELECT\_NO\_HEADINGS | Selects columns from `iColumn1` through `iColumn2`, excluding headings. |
 
-_iColumn1_
+`iColumn1`
 
 Specifies the first column to apply the message.
 
-_iColumn2_
+`iColumn2`
 
 Specifies the last column to apply the message.
 
-_iColumnTo_
+`iColumnTo`
 
 Specifies the column to move or copy the columns before if COLUMN\_MOVE or COLUMN\_COPY is specified. This field is used only when COLUMN\_MOVE or COLUMN\_COPY is specified.
 
-_pszInsert_
+`pszInsert`
 
 Specifies a string as a separator when concatenating columns. This field is used only when COLUMN\_CONCAT is specified.
 
-_nCombineFlags_
+`nCombineFlags`
 
-You can specify a combination of the following values. SORT\_ENABLED must be specified to sort strings, and combine with other flags to specify the sort behavior. SORT\_DELETE\_DUPLICATE must be specified to remove duplicate strings. This field is used only if COLUMN\_CONCAT is specified in the _nFlags_ field.
+You can specify a combination of the following values. SORT\_ENABLED must be specified to sort strings, and combine with other flags to specify the sort behavior. SORT\_DELETE\_DUPLICATE must be specified to remove duplicate strings. This field is used only if COLUMN\_CONCAT is specified in the `nFlags` field.
 
 | Value | Meaning |
 | --- | --- |
@@ -84,7 +84,7 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_TEXT | Sorts text. |
 | SORT\_WORDS | Sorts strings by the number of words. |
 
-_pszLocale_
+`pszLocale`
 
 Specifies the locale used to sort. If this is empty, the locale specified in the Customize dialog box is used.
 

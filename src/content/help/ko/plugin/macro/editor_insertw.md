@@ -10,15 +10,15 @@ Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_szString_
+`szString`
 
 삽입할 문자열을 지정합니다.
 
-_bKeepDestReturnType_
+`bKeepDestReturnType`
 
 대상 반환 유형 (CR 만, LF 만 또는 CR과 LF)이 유지되도록 지정합니다.
 이 매개 변수가 생략된경우, EmEditor는 szString 매개 변수에서 지정된 반환 유형을 유지합니다.

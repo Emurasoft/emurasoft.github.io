@@ -8,15 +8,15 @@ Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pGetLineInfo_
+`pGetLineInfo`
 
 指標至 [GET\_LINE\_INFO](../structure/get_line_info) 結構。
 
-_szString_
+`szString`
 
 指標至會接收文字的緩沖區。
 

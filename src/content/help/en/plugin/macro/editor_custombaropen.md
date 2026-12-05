@@ -8,7 +8,7 @@ Editor_CustomBarOpen( HWND hwnd, CUSTOM_BAR_INFO* pCustomBarInfo );
 
 ## Parameters
 
-_pCustomBarInfo_
+`pCustomBarInfo`
 
 Pointer to the [CUSTOM\_BAR\_INFO structure](../structure/custom_bar_info).
 

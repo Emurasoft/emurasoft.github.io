@@ -11,11 +11,11 @@ lParam = (LPARAM) (MSG*) pMsg;
 
 ## パラメーター
 
-_hwndView_
+`hwndView`
 
 EmEditor ビューのウィンドウ ハンドルが格納されています。
 
-_pMsg_
+`pMsg`
 
 変換前の Windows メッセージへのポインターが格納されています。
 

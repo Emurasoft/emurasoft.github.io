@@ -16,7 +16,7 @@ xPos = document.selection.GetActivePointX( nFlags [, iSel ] )
 
 ## Parameters
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values:
 
@@ -27,10 +27,10 @@ Specifies a combination of the following values:
 | eePosLogicalA | Same as eePosLogical but counts a full-width character as 2. |
 | eePosCell | CSV cell unit. |
 
-_iSel_
+`iSel`
 
 Optional. Specifies the one-based index of the selection. If 0 is specified
-or omitted, the normal selection is specified. If 1 or larger is specified, the _nFlags_ parameter must be eePosLogical.
+or omitted, the normal selection is specified. If 1 or larger is specified, the `nFlags` parameter must be eePosLogical.
 
 ## Version
 

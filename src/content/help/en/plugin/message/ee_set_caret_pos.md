@@ -11,7 +11,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## Parameters
 
-_nLogical_
+`nLogical`
 
 Specifies a combination of the following values.
 
@@ -25,14 +25,14 @@ Specifies a combination of the following values.
 | POS\_SCROLL\_CENTER | The cursor position becomes near the center of the window. |
 | POS\_SCROLL\_TOP | The cursor position becomes the top of the window. |
 
-_bExtend_
+`bExtend`
 
-Determines whether to extend the current selection. If _bExtend_ is
+Determines whether to extend the current selection. If `bExtend` is
 TRUE, then the active end of the selection moves to the location while the
 anchor end remains where it is. Otherwise, both ends are moved to the
 specified location.
 
-_pptPos_
+`pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specified the cursor position.
 

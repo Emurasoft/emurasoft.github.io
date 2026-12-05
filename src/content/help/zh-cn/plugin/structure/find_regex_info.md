@@ -19,11 +19,11 @@ typedef struct _FIND_REGEX_INFO {
 
 ## 成员
 
-_cbSize_
+`cbSize`
 
 \[in\] 以字节为单位的数据结构大小。在发送 EE\_FIND\_REGEX 消息之前，把这个构成设为 sizeof( FIND\_REGEX\_INFO )。
 
-_nFlags_
+`nFlags`
 
 \[in\] 指定一个下列值的组合。
 
@@ -32,38 +32,38 @@ _nFlags_
 | FLAG\_FIND\_CASE | 区分大小写。 |
 | FLAG\_FIND\_ONLY\_WORD | 匹配整个单词。 |
 
-_pszRegex_
+`pszRegex`
 
 \[in\] 指定一个要搜索的正则表达式。
 
-_pszText_
+`pszText`
 
 \[in\] 指定一个要搜索的字符串。
 
-_ppszStart_
+`ppszStart`
 
 \[out\] 指针位于与正则表达式匹配的字符串的开始处。
 
-_ppszEnd_
+`ppszEnd`
 
 \[out\] 指针位于与正则表达式匹配的字符串的结尾处。
 
-_ppszNext_
+`ppszNext`
 
 \[out\] 如果必要的话，指针位于下一个正则表达式搜索应当发生的位置。
 
-_pszReplace_
+`pszReplace`
 
 \[in\] 指定一个替换表达式。
 
-_pszResult_
+`pszResult`
 
 \[out\] 指定一个指针指向要接收被替换的字符串的缓冲区。
 
-_cchResult_
+`cchResult`
 
 \[in\] 指定以字符为单位的缓冲区大小。
 
 ## 版本
 
-支持 EmEditor 6.00 或之后的版本。但是， _pszReplace_， _pszResult_，以及 _cchResult_ 参数是在 EmEditor 9.00 之后被添加的。
+支持 EmEditor 6.00 或之后的版本。但是， `pszReplace`， `pszResult`，以及 `cchResult` 参数是在 EmEditor 9.00 之后被添加的。

@@ -17,7 +17,7 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 ## 引数
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -29,11 +29,11 @@ _nFlags_
 | eePosCellLogical | CSV セル単位 (論理座標) |
 | eePosCellView | CSV セル単位 (表示座標) |
 
-_xPos_
+`xPos`
 
 カーソル位置の現在桁を 1 で始まる整数で指定します。
 
-_yPos_
+`yPos`
 
 カーソル位置の現在行を 1 で始まる整数で指定します。
 

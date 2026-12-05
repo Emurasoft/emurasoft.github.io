@@ -16,7 +16,7 @@ document.selection.ChangeWidth nFlags [, szChars ]
 
 ## 参数
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合: eeWidthFullWidth 不能
 和 eeWidthHalfWidth 一起使用。
@@ -37,7 +37,7 @@ _nFlags_
 | eeWidthRightSingleQuotation | 将 U+0027（撇号）转换为 U+2019（右单引号），反之亦然。 |
 | eeWidthRightDoubleQuotation | 将 U+0022（引号）转换为 U+201D（右双引号），反之亦然。 |
 
-_szChars_
+`szChars`
 
 如果指定了 eeWidthCustom，则可以设置要转换的单个全角字符的组合。如果不使用，可以省略此参数。
 

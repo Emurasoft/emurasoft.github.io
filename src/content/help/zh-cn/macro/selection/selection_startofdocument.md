@@ -16,7 +16,7 @@ document.selection.StartOfDocument [ bExtend ]
 
 ## 参数
 
-_bExtend_
+`bExtend`
 
 可选项。指定是否折叠被移动的文本。默认的值为 false，并且所移动的文本被折叠。
 

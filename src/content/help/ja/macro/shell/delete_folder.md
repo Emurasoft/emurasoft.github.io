@@ -16,7 +16,7 @@ shell.DeleteFolder strFolder
 
 ## パラメーター
 
-_strFolder_
+`strFolder`
 
 削除するフォルダーの名前を指定します。パスの最後の要素にはワイルドカード文字を含めることができます。
 

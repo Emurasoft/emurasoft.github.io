@@ -8,11 +8,11 @@ Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_szStatus_
+`szStatus`
 
 指定要显示在状态栏上的消息文本。
 

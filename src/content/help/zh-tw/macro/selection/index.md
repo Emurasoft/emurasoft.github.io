@@ -4,22 +4,22 @@
 
 |     |     |
 | --- | --- |
-| **[Average](average)** | 檢索所選內容中包含的數字的平均值。 |
+| [`Average`](average) | 檢索所選內容中包含的數字的平均值。 |
 | **[Count](selection_count)** | 檢索在目前的文檔中所選取的數目。 |
 | **[IsActiveEndGreater](selection_isactiveendgreater)** | 表示活動點是否與底部點相同。 |
 | **[IsEmpty](selection_isempty)** | 表示活動點是否與錨點相同。 |
 | **[Mode](selection_mode)** | 設置或檢索表示選取模式的標志。 |
 | **[OverwriteMode](selection_overwritemode)** | 設置或檢索表示覆寫或插入模式的標志。 |
-| **[Sum](sum)** | 檢索所選內容中包含的數字的總和。 |
+| [`Sum`](sum) | 檢索所選內容中包含的數字的總和。 |
 | **[Text](selection_text)** | 檢索被選取的文字，或在游標位置處插入一個字串。 |
-| **[TextLength](text_length)** | 檢索所選文字的長度。 |
+| [`TextLength`](text_length) | 檢索所選文字的長度。 |
 
 ## 方法
 
 |     |     |
 | --- | --- |
-| **[BatchFind](batch_find)** | 搜索多個字串。 |
-| **[BatchReplace](batch_replace)** | 取代多個字串。 |
+| [`BatchFind`](batch_find) | 搜索多個字串。 |
+| [`BatchReplace`](batch_replace) | 取代多個字串。 |
 | **[ChangeCase](selection_changecase)** | 變更所選取的文字的大小寫。 |
 | **[ChangeWidth](selection_changewidth)** | 變更所選取的文字的寬度。 |
 | **[CharLeft](selection_charleft)** | 把游標向左移動指定的字元數。 |
@@ -35,7 +35,7 @@
 | **[DuplicateLine](selection_duplicateline)** | 複製目前的行。 |
 | **[EndOfDocument](selection_endofdocument)** | 把游標移到文檔末尾。 |
 | **[EndOfLine](selection_endofline)** | 把游標移到目前的行的尾端。 |
-| [**ExtractFrequent**](extract_frequent) | 將常用字串抽出到新文檔中。 |
+| [`ExtractFrequent`](extract_frequent) | 將常用字串抽出到新文檔中。 |
 | **[Find](selection_find)** | 搜尋指定的字串。 |
 | **[FindRepeat](selection_findrepeat)** | 對同一個字串重複上一次搜尋。 |
 | **[Format](selection_format)** | 插入或刪除選定內容中的新行。 |
@@ -63,13 +63,13 @@
 | **[PreviousBookmark](selection_previousbookmark)** | 移動到文檔中的上一個書籤處。 |
 | **[Replace](selection_replace)** | 在文檔中取代一個字串。 |
 | **[SelectAll](selection_selectall)** | 選擇整個文檔。 |
-| **[SelectColumn](select_column)** | 在 CSV 模式中選擇指定的欄。 |
+| [`SelectColumn`](select_column) | 在 CSV 模式中選擇指定的欄。 |
 | **[SelectLine](selection_selectline)** | 在游標處選擇一行。 |
 | **[SelectWord](selection_selectword)** | 選擇游標處的整個單字。 |
 | **[SetActivePoint](selection_setactivepoint)** | 移動游標位置并選擇性地延伸選定內容。 |
 | **[SetAnchorPoint](selection_setanchorpoint)** | 設置選定內容的原點。 |
 | **[SetBookmark](selection_setbookmark)** | 在游標位置處設一個書籤。 |
-| **[Sort](sort)** | 排序或刪除選區內的重複的分割字串。 |
+| [`Sort`](sort) | 排序或刪除選區內的重複的分割字串。 |
 | **[StartOfDocument](selection_startofdocument)** | 把游標移動到文檔的開始位置。 |
 | **[StartOfLine](selection_startofline)** | 把游標移動到行首。 |
 | **[Tabify](selection_tabify)** | 把選定內容中的空白轉換為 tab。 |

@@ -10,11 +10,11 @@ lParam = (ACCEL*) pAccel;
 
 ## 參數
 
-_nBufSize_
+`nBufSize`
 
 在會檢索快捷鍵數列的 ACCEL 中，指定緩沖區的大小。
 
-_pAccel_
+`pAccel`
 
 指定指針指向檢索 ACCEL 結構數列的緩沖區。
 

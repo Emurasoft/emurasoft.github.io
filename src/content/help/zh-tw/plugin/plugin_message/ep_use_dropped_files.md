@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 參數
 
-_hwndView_
+`hwndView`
 
 EmEditor 檢視的視窗控制代碼。
 

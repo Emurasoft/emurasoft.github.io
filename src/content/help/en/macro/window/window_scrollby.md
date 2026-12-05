@@ -16,11 +16,11 @@ scrollBy dx, dy
 
 ## Parameters
 
-_dx_
+`dx`
 
 Specifies a horizontal amount to scroll in columns.
 
-_dy_
+`dy`
 
 Specifies a vertical amount to scroll in lines.
 

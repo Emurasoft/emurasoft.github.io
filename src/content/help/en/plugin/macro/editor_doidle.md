@@ -8,11 +8,11 @@ Editor_DoIdle( HWND hwnd, BOOL bResetTab );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_bResetTab_
+`bResetTab`
 
 Resets the tab.
 

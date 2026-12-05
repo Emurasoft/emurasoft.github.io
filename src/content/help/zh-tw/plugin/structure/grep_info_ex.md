@@ -21,11 +21,11 @@ typedef struct _GREP_INFOW {
 
 ## 欄位
 
-_cbSize_
+`cbSize`
 
 指定 size\_of(GREP\_INFO\_EX)。
 
-_nCP_
+`nCP`
 
 指定打開一個檔案的程式碼頁。
 
@@ -47,7 +47,7 @@ _nCP_
 | CODEPAGE\_DETECT\_CHARSET | 偵測 HTML/XML 字元集。不能與另一個值合併使用。 |
 | CODEPAGE\_DETECT\_ALL | 偵測所有程式碼頁。可以與其他值合併使用。 |
 
-_nFlags_
+`nFlags`
 
 指定一個下列值的組合。
 
@@ -57,7 +57,7 @@ _nFlags_
 | FLAG\_FIND\_COUNT\_FREQUENCY | 從尋找結果中創建常用字串清單。必須與 FLAG\_FIND\_OUTPUT\_DISPLAY 合併使用。 |
 | FLAG\_FIND\_ESCAPE | 使用逸出數列。不能與 FLAG\_FIND\_REG\_EXP 合併使用。 |
 | FLAG\_FIND\_FUZZY | 使用模糊比對。 |
-| FLAG\_FIND\_IGNORE\_FILES | 忽略被 _pszFilesToIgnore_ 指定的檔案或資料夾。 |
+| FLAG\_FIND\_IGNORE\_FILES | 忽略被 `pszFilesToIgnore` 指定的檔案或資料夾。 |
 | FLAG\_FIND\_ONLY\_WORD | 符合整個單字。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路徑的子資料夾中搜索。 |
 | FLAG\_FIND\_REG\_EXP | 使用規則運算式。不能與 FLAG\_FIND\_ESCAPE 合併使用。 |
@@ -83,35 +83,35 @@ _nFlags_
 | FLAG\_FIND\_LINE\_ONLY | 搜索結果僅顯示包含搜索字串的整行。 |
 | FLAG\_FIND\_MATCHED\_ONLY | 搜索結果僅顯示符合的字串。 |
 
-_pszFind_
+`pszFind`
 
 指定要搜索的字串。
 
-_pszReplace_
+`pszReplace`
 
 當在多個檔案中取代時，指定要取代成的字串。
 
-_pszPath_
+`pszPath`
 
 指定要搜索的路徑。它能包括通配符例如 \\* 和 ?。
 
-_pszBackupPath_
+`pszBackupPath`
 
-當多個檔案取代時，指定備份資料夾，如果 _nFlags_ 包含 FLAG\_REPLACE\_BACKUP 的話。
+當多個檔案取代時，指定備份資料夾，如果 `nFlags` 包含 FLAG\_REPLACE\_BACKUP 的話。
 
-_pszFilesToIgnore_
+`pszFilesToIgnore`
 
-如果 _nFlags_ 包含 FLAG\_FIND\_IGNORE\_FILES，指定要忽略的檔案或資料夾名稱。它能包括通配符，例如 \* 和 ?。要指定多個檔案，請用分號來分隔檔案。
+如果 `nFlags` 包含 FLAG\_FIND\_IGNORE\_FILES，指定要忽略的檔案或資料夾名稱。它能包括通配符，例如 \* 和 ?。要指定多個檔案，請用分號來分隔檔案。
 
-_nLimit_
+`nLimit`
 
 當符合數達到此數字時，EmEditor 停止搜索檔案。 如果指定 0，則 EmEditor 不會停止搜索檔案。
 
-_nTotalCount_
+`nTotalCount`
 
 返回時，此欄位將接收所有搜索的檔案中符合字串出現的總數。如果不用於取代檔案，則返回值為所有搜索的檔案中包含符合字串的行總數。
 
-_hr_
+`hr`
 
 此欄位將由結果值填充，其中負值表示錯誤。錯誤值包括以下值。
 

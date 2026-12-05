@@ -8,11 +8,11 @@ Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_hInstance_
+`hInstance`
 
 指针指向 [AUTOFILL\_INFO](../structure/autofill_info) 结构。
 

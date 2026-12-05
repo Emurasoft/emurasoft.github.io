@@ -11,7 +11,7 @@ lParam = 0;
 
 ## パラメーター
 
-_nLogicalLine_
+`nLogicalLine`
 
 アウトラインのレベルを取得したい論理行を指定します。
 

@@ -8,15 +8,15 @@ Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nBufSize_
+`nBufSize`
 
 在会检索快捷键数列的 ACCEL 中，指定缓冲区的大小。
 
-_pAccel_
+`pAccel`
 
 指定指针指向检索 ACCEL 结构数列的缓冲区。
 

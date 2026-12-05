@@ -16,7 +16,7 @@ alert strMessage
 
 ## 매개 변수
 
-_strMessage_
+`strMessage`
 
 나타낼 메시지를 지정합니다.
 

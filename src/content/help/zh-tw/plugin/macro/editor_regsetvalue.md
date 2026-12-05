@@ -8,11 +8,11 @@ Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue,
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_dwKey_
+`dwKey`
 
 用下列值之一來指定一個鍵值。EEREG\_CONFIG 和 EEREG\_EMEDITORPLUGIN 需要 pszConfig 參數來指定鍵值。
 
@@ -26,15 +26,15 @@ _dwKey_
 | EEREG\_EMEDITORPLUGIN | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) or eePlugins.ini\\\[(pszConfig)\] |
 | EEREG\_EMEDITORUSERS | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) or eeUsers.ini\\\[(pszConfig)\] |
 
-_pszConfig_
+`pszConfig`
 
 用一個額外的字串來指定鍵值當 EEREG\_CONFIG，EEREG\_EMEDITORPLUGIN，或 EEREG\_EMEDITORUSERS 被選取時。
 
-_pszValue_
+`pszValue`
 
 指定要被設置的值的名稱。如果該參數是 NULL 并且 dwType 參數是 REG\_SZ，dwKey 和 pszConfig 參數所指向的整個鍵值包括這個鍵值內的所有項目都會被刪除。
 
-_dwType_
+`dwType`
 
 用下列值之一來指定 lpData 參數指向的數據類型。
 
@@ -44,15 +44,15 @@ _dwType_
 | REG\_DWORD | 一個 32 位數字。 |
 | REG\_SZ | 一個以 null 結尾的 Unicode 字串。 |
 
-_lpData_
+`lpData`
 
 被儲存的數據。對于 REG\_SZ 類型，字串必須是以 null 結尾。如果該參數是 NULL,由 pszValue 參數指向的值會被移除。
 
-_cbData_
+`cbData`
 
 由 lpData 參數指向的以位元為單位的信息大小。如果該數據是 REG\_SZ 類型，cbData 必須得包括終止空字元的大小。
 
-_dwFlags_
+`dwFlags`
 
 這個參數可以是 EE\_REG\_VARIABLE\_SIZE 如果二進位數據是一個可變的大小。否則的話，它必須是零。
 

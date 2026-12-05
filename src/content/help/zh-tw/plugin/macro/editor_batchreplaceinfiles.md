@@ -8,15 +8,15 @@ Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GRE
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控點。
 
-_pBatchArray_
+`pBatchArray`
 
 指針指向 [FIND\_REPLACE\_INFO 結構](../structure/find_replace_info) 的陣列。
 
-_pBatchGrepInfo_
+`pBatchGrepInfo`
 
 指定指針指向 [BATCH\_GREP\_INFO 結構](../structure/batch_grep_info)。
 

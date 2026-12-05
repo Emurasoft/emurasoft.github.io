@@ -8,15 +8,15 @@ Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_iDoc_
+`iDoc`
 
 指定目標文檔的索引。如果指定值為 -1，目前的活動文檔會被設為目標文檔。
 
-_szConfigName_
+`szConfigName`
 
 指定會接收組態名稱的一個緩沖區。緩沖區大小必須至少是 MAX\_CONFIG\_NAME 位元。
 

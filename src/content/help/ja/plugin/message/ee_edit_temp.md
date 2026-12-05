@@ -11,7 +11,7 @@ lParam = (LPARAM) (TEMP_INFO) pTI;
 
 ## パラメーター
 
-_pTI_
+`pTI`
 
 [TEMP\_INFO](../structure/temp_info) 構造体へのポインターを指定します。
 

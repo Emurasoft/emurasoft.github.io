@@ -9,11 +9,11 @@ Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nToolbarID_
+`nToolbarID`
 
 닫을 도구 모음을 지정합니다.EE\_TOOLBAR\_OPEN 메시지로부터의 반환 값입니다.
 

@@ -9,11 +9,11 @@ Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
 
 ## 매개 변수
 
-_cchBuf_
+`cchBuf`
 
 종료된 NULL 문자를 포함한 문자 내 버퍼 크기를 지정합니다.
 
-_pBuf_
+`pBuf`
 
 텍스트를 수신하는 버퍼에 대한 포인터를 지정합니다.
 

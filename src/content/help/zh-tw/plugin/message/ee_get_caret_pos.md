@@ -10,7 +10,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 參數
 
-_nLogical_
+`nLogical`
 
 指定下列值之一。
 
@@ -21,7 +21,7 @@ _nLogical_
 | POS\_LOGICAL\_W | 邏輯坐標 (把雙位元字元計為一個) |
 | POS\_CELL | CSV 儲存格單位 |
 
-_pptPos_
+`pptPos`
 
 指針指向一個會接收目前的游標位置的 [POINT\_PTR 結構](../structure/point_ptr)。
 

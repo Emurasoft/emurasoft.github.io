@@ -10,7 +10,7 @@ lParam = (LPARAM) (MATCH_REGEX_INFO*) pMatchRegexInfo;
 
 ## 參數
 
-_pMatchRegexInfo_
+`pMatchRegexInfo`
 
 指針指向 [MATCH\_REGEX\_INFO 結構](../structure/match_regex_info)。
 

@@ -1,6 +1,6 @@
 # LogicalToView 方法 (Document 對象)
 
-將指定位置的邏輯坐標轉換為顯示坐標，并檢索 [**Point** 對象](../point/index) 中的位置。
+將指定位置的邏輯坐標轉換為顯示坐標，并檢索 [`Point` 對象](../point/index) 中的位置。
 
 ### \[JavaScript\]
 
@@ -16,11 +16,11 @@ point = document.LogicalView( x, y )
 
 ## 參數
 
-_x_
+`x`
 
 指定基于單個的水平（字元）位置。
 
-_y_
+`y`
 
 指定基于單個的垂直（行）位置。
 

@@ -11,7 +11,7 @@ wParam = 0
 
 ## 매개 변수
 
-_szPageURL_
+`szPageURL`
 
 표시할 도움말 페이지의 URL을 지정합니다.
 

@@ -14,11 +14,11 @@ typedef struct _QUERY_STRING_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 sizeof( QUERY\_STRING\_INFO ) を指定する必要があります。
 
-_nCmdID_
+`nCmdID`
 
 実行したいコマンドを整数の ID で指定します。次のコマンドのみ使用することができます。詳しくは、 [コマンド リファレンス](../../cmd/index) を参照してください。
 
@@ -34,7 +34,7 @@ _nCmdID_
 | 7680 から 7680 + 255 まで | [保存エンコードの一覧](../../cmd/file/file_save_defined) | エンコード名 |
 | 9216 から 9216 + 1023 まで | [マイ マクロの一覧](../../cmd/macros/macro1) | マクロのパスと名前 |
 
-_nFlags_
+`nFlags`
 
 次のいずれかの値を指定します。
 
@@ -43,11 +43,11 @@ _nFlags_
 | QUERY\_STRING\_LONG\_TITLE | 長いバージョンの文字列が必要なことを示します。 |
 | QUERY\_STRING\_SHORT\_TITLE | 短いバージョンの文字列が必要なことを示します。 |
 
-_cchBuf_
+`cchBuf`
 
 バッファーのサイズを文字数で指定します。
 
-_pBuf_
+`pBuf`
 
 文字列を取得するバッファーを指定します。
 

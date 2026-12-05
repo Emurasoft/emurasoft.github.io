@@ -19,11 +19,11 @@ typedef struct _LOAD_FILE_INFO_EX {
 
 ## 필드
 
-_cbSize_
+`cbSize`
 
 sizeof(LOAD\_FILE\_INFO\_EX)이어야만 합니다.
 
-_nCP_
+`nCP`
 
 파일이 열린 코드 페이지를 지정합니다.
 
@@ -41,23 +41,23 @@ _nCP_
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Japanese Shift JIS、JIS、EUC 로부터 변환. |
 | Others | 시스템으로 사용 가능한 모든 코드 페이지. |
 
-_bDetectUnicode_
+`bDetectUnicode`
 
 TRUE인 경우, 유니코드가 검색됩니다.
 
-_bDetectAll_
+`bDetectAll`
 
 TRUE인 경우, 모든 코드 페이지가 검색됩니다.
 
-_bDetectCharset_
+`bDetectCharset`
 
 TRUE인 경우, HTML/XML 문자 조합이 검색됩니다.
 
-_bDetectUTF8_
+`bDetectUTF8`
 
 TRUE인 경우, UTF-8이 검색됩니다.
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정합니다.
 

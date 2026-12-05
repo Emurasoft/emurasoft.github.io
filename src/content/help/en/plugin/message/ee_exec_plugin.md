@@ -11,9 +11,9 @@ lParam = 0;
 
 ## Parameters
 
-_pPluginInfo_
+`pPluginInfo`
 
-Pointer to the [**EXEC\_PLUGIN\_INFO** structure](../structure/exec_plugin_info).
+Pointer to the [`EXEC_PLUGIN_INFO` structure](../structure/exec_plugin_info).
 
 ## Return Value
 

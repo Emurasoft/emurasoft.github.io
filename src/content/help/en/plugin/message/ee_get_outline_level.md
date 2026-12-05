@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_nLogicalLine_
+`nLogicalLine`
 
 Specifies a logical line.
 

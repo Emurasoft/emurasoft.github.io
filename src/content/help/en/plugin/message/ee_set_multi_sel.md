@@ -12,11 +12,11 @@ lParam = (LPARAM) (const SEL_INFO*) pSelInfo;
 
 ## Parameters
 
-_iSel_
+`iSel`
 
 Index of the selection of which the information will be set.
 
-_pSelInfo_
+`pSelInfo`
 
 Pointer to the
 [SEL\_INFO](../../plugin/structure/sel_info) structure.

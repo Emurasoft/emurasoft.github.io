@@ -11,11 +11,11 @@ lParam = (LPARAM) (MSG*) pMsg;
 
 ## 參數
 
-_hwndView_
+`hwndView`
 
 EmEditor 檢視的視窗控制代碼。
 
-_pMsg_
+`pMsg`
 
 指針指向視窗消息在被翻譯之前。
 

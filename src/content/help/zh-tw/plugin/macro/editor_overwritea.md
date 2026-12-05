@@ -10,15 +10,15 @@ Editor_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false 
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_szString_
+`szString`
 
 指定要插入的字串。
 
-_bKeepDestReturnType_
+`bKeepDestReturnType`
 
 指定保持目標換行方式 (僅 CR，僅 LF，或 CR 和 LF) 。當該參數被省略時，EmEditor 會保持在 szString 參數中指定的換行方式。
 

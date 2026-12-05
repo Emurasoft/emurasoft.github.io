@@ -10,7 +10,7 @@ lParam = (LPARAM) (ACTIVE_STRING_INFO*) pInfo;
 
 ## 参数
 
-_pInfo_
+`pInfo`
 
 指针指向 [ACTIVE\_STRING\_INFO](../structure/active_string_info) 结构。
 

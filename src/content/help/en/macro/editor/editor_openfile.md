@@ -16,17 +16,17 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 
 ## Parameters
 
-_strFileName_
+`strFileName`
 
 Specifies the full path and name of the file to be opened.
 
-_nEncoding_
+`nEncoding`
 
 Selects from the **[Encoding Constants](../const/const_encoding)**,
 or specify any encoding used in the Windows Operating System. If 0 is specified or omitted, this method will
 open a file by an encoding predefined by the properties.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values. If nEncoding is 0 or omitted, all values except eeOpenAllowNewWindow will be ignored.
 

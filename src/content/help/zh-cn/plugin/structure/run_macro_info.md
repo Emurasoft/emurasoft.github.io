@@ -18,19 +18,19 @@ typedef struct _RUN_MACRO_INFO {
 
 ## 成员
 
-_cbSize_
+`cbSize`
 
 以字节为单位的数据结构大小。在发送 EE\_RUN\_MACRO 消息之前，把该成员设为 sizeof( RUN\_MACRO\_INFO )。
 
-_pszMacroFile_
+`pszMacroFile`
 
 指定你想要运行的宏文件的路径以及文件名称。
 
-_pszText_
+`pszText`
 
 在内存上指定你想要运行的一段宏文本。
 
-_nFlags_
+`nFlags`
 
 指定下列值之一。
 
@@ -39,7 +39,7 @@ _nFlags_
 | RUN\_FILE | pszMacroFile 参数有效。 |
 | RUN\_TEXT | pszText 参数有效。 |
 
-_nDefMacroLang_
+`nDefMacroLang`
 
 指定下列值的组合。
 
@@ -51,19 +51,19 @@ _nDefMacroLang_
 | MACRO\_LANG\_UNKNOWN | 该宏语言未知。 |
 | MACRO\_SYNC\_ONLY | 同步执行宏。 |
 
-_ptOrgPos_
+`ptOrgPos`
 
 指定宏的原始位置。
 
-_ptCodePos_
+`ptCodePos`
 
 指定宏的代码位置。
 
-_ptErrorPos_
+`ptErrorPos`
 
 接收宏的错误位置。
 
-_hstrResult_
+`hstrResult`
 
 输出。接收句柄到宏所返回的输出字符串中。调用方负责使用 GlobalFree 函数来释放该句柄。
 

@@ -1,6 +1,6 @@
 # Item Property (CharacterRanges Collection)
 
-Retrieves the [**CharacterRange** object](../character_range/index) for the specified index.
+Retrieves the [`CharacterRange` object](../character_range/index) for the specified index.
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ item = list.Item( Index )
 
 ## Parameters
 
-_Index_
+`Index`
 
 Specifies the index of the item as a zero-based integer.
 

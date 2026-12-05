@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szCurrDir;
 
 ## パラメーター
 
-_szCurrDir_
+`szCurrDir`
 
 カレント ディレクトリを指定します。この情報は、テキストがカレント ディレクトリからしかジャンプできない相対パスを含む場合に必要です。
 

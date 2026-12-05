@@ -14,7 +14,7 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical
 
 ## 매개 변수
 
-_pptLogical_
+`pptLogical`
 
 변환될 논리 좌표를 지정하는 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터입니다.
 

@@ -16,11 +16,11 @@ list.Add sName, bEnabled
 
 ## 参数
 
-_sName_
+`sName`
 
 指定要添加的项目的名称。
 
-_bEnabled_
+`bEnabled`
 
 指定是否启用项目。
 

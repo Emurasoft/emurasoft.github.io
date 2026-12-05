@@ -17,7 +17,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 ## Parameters
 
-_nType_
+`nType`
 
 Specifies one of the following values.
 
@@ -26,7 +26,7 @@ Specifies one of the following values.
 | eeFileDialogOpen | Creates an Open dialog box. |
 | eeFileDialogSaveAs | Creates a Save As dialog box. |
 
-_nFlags_
+`nFlags`
 
 Optional. Specifies a combination of the following values.
 
@@ -45,12 +45,12 @@ Optional. Specifies a combination of the following values.
 | eeFileDialogPathMustExist | Specifies that the user can type only valid paths and file names. |
 | eeFileDialogShareAware | Specifies that if the function fails because of a network sharing violation, the error is ignored and the dialog box returns the selected file name. |
 
-_strTitle_
+`strTitle`
 
 Optional. Specifies the title of the dialog box. If this is an empty string, the
 default title (**Open** or **Save As**) is used.
 
-_strFilter_
+`strFilter`
 
 Optional. Specifies the filter. The string must be in the following format:
 
@@ -58,19 +58,19 @@ Optional. Specifies the filter. The string must be in the following format:
 
 If this is an empty string, no filter is used.
 
-_nDefFilterIndex_
+`nDefFilterIndex`
 
 Optional. Specifies the one-base index of the initially selected filter.
 
-_strDefPath_
+`strDefPath`
 
 Optional. Specifies the initially selected path.
 
-_strDefFolder_
+`strDefFolder`
 
 Optional. Specifies the initially selected folder.
 
-_strDefExt_
+`strDefExt`
 
 Optional. Specifies the default file extension.
 

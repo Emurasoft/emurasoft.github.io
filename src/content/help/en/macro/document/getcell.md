@@ -16,15 +16,15 @@ str = document.GetCell( yLine, iColumn, flags )
 
 ## Parameters
 
-_yLine_
+`yLine`
 
 Specifies a line number of the text to retrieve.
 
-_iColumn_
+`iColumn`
 
 Specifies the index of the column of the text you want to retrieve.
 
-_flags_
+`flags`
 
 Specifies one of the following values.
 

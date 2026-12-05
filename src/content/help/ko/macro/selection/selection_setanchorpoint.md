@@ -17,7 +17,7 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 ## 매개 변수
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정합니다:
 
@@ -27,11 +27,11 @@ _nFlags_
 | eePosLogical | 이전의 새로운 줄 (첫번째 줄인 경우 문서의 시작) 로부터 문자의 수를 반환합니다. |
 | eePosLogicalA | eePosLogical과 같지만 전각 문자를 2로 계산합니다. |
 
-_xPos_
+`xPos`
 
 선택 영역의 원점의 열 번호를 지정합니다.
 
-_yPos_
+`yPos`
 
 선택 영역의 원점의 행 번호를 지정합니다.
 

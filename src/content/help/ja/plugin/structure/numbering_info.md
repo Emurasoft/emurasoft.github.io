@@ -14,11 +14,11 @@ typedef struct _NUMBERING_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のサイズ、sizeof( NUMBERING\_INFO )を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定することができます。
 
@@ -34,15 +34,15 @@ _nFlags_
 | NUM\_FLAG\_BINARY | 番号を 2 進数で指定します。 |
 | NUM\_FLAG\_OTHER | 番号の代わりに文字を挿入します。\[最初の行\] テキスト ボックスで指定した文字から始まり、\[増加量\] テキスト ボックスで指定する Unicode の文字コード値の増加量で連続する文字を挿入します。1 行に 1 文字のみ挿入することができます。 |
 
-_pszFirst_
+`pszFirst`
 
 最初の行に挿入する初期値または文字を指定します。
 
-_pszInc_
+`pszInc`
 
 増加量を 10 進数で指定します。これは最初の行と 2 番目の行の値の差になります。
 
-_nMaxLines_
+`nMaxLines`
 
 行数を 10 進数で指定します。
 

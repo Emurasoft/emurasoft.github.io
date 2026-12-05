@@ -8,11 +8,11 @@ Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUM
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -49,19 +49,19 @@ _nFlags_
 | SORT\_UNQUOTE\_CELLS | CSV 文書で引用符を取り除いた文字列で比較します。例えば、セル文字列が _"a""b"_ の場合、実際に比較する文字列は _a"b_ になります。 |
 | SORT\_WORDS | 単語数で並べ替えます。 |
 
-_pszLocale_
+`pszLocale`
 
 並べ替えで使用するロケールを指定します。これが空の場合、カスタマイズ ダイアログ ボックスで指定されているロケールを使用します。
 
-_bModified_
+`bModified`
 
 メッセージが処理されて文書が変更されると、このフィールドは TRUE が設定されます。そうでない場合は、FALSE が設定されます。
 
-_nNumOfColumns_
+`nNumOfColumns`
 
-_anColumns_ パラメーターに指定されているカラムの数を指定します。
+`anColumns` パラメーターに指定されているカラムの数を指定します。
 
-_anColumns_
+`anColumns`
 
 重複行を調べる列とフラグを含む COLUMN\_INFO 構造体の配列を指定します。このフィールドは NULL にすることはできません。
 

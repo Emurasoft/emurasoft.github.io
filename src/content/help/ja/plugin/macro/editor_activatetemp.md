@@ -8,15 +8,15 @@ Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCaret =
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nEditID_
+`nEditID`
 
 アクティブ化したい一時テキストの ID を指定します。
 
-_pptInitialCaret_
+`pptInitialCaret`
 
 初期のカーソル位置を指定します。
 

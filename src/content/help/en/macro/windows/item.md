@@ -16,7 +16,7 @@ wnd = shell.windows.Item( Index )
 
 ## Parameters
 
-_Index_
+`Index`
 
 Specifies the index of the window as a one-based integer.
 

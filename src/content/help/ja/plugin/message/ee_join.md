@@ -11,7 +11,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pJoinInfo_
+`pJoinInfo`
 
 [JOIN\_INFO 構造体](../structure/join_info) へのポインターを指定します。
 

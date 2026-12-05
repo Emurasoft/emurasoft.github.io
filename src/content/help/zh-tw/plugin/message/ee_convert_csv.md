@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 參數
 
-_pInfo_
+`pInfo`
 
 指定指針指向 [CONVERT\_CSV\_INFO](../structure/convert_csv_info) 結構。
 

@@ -8,11 +8,11 @@ Editor_GetLines( HWND hwnd, int nLogical );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nLogical_
+`nLogical`
 
 指定下列值之一。
 

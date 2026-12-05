@@ -16,7 +16,7 @@ WebBar.Open sURL
 
 ## 參數
 
-_sURL_
+`sURL`
 
 指定要顯示的 URL 字串。
 

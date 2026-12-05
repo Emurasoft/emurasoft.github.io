@@ -12,7 +12,7 @@ lParam = (LPARAM) (CLIP_INFO) pCI;
 
 ## 매개 변수
 
-_pTI_
+`pTI`
 
 [CLIP\_INFO](../structure/clip_info) 구조에 대한 포인터 입니다.
 

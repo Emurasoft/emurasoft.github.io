@@ -16,7 +16,7 @@ object.Save [ strName ]
 
 ## Parameters
 
-_strName_
+`strName`
 
 Optional. Specifies the name of the configuration to be saved. If omitted, the name will not be changed.
 

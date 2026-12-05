@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 参数
 
-_nCustomBarID_
+`nCustomBarID`
 
 指定要关闭的自定义分栏。这是从 EE\_CUSTOM\_BAR\_OPEN 消息中得到的返回值。
 

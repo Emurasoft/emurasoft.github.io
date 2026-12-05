@@ -18,7 +18,7 @@ document.FontCategory = nCategory
 
 ## 매개 변수
 
-_nCategory_
+`nCategory`
 
 다음의 값에서 선택합니다.
 

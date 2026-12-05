@@ -11,15 +11,15 @@ lParam = lParam;
 
 ## Parameters
 
-_hwndView_
+`hwndView`
 
 The window handle to the EmEditor view.
 
-_wParam_
+`wParam`
 
 The first parameter. The meaning of this parameter depends on the plug-in.
 
-_lParam_
+`lParam`
 
 The second parameter. The meaning of this parameter depends on the plug-in.
 

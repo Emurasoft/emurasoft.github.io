@@ -15,23 +15,23 @@ typedef struct _CLIP_INFO {
 
 ## 成员
 
-_cbSize_
+`cbSize`
 
 以字节为单位的数据结构大小。在发送 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 消息之前，把这个成员设为sizeof( CLIP\_INFO )。
 
-_pszBuf_
+`pszBuf`
 
 指定接收文本的缓冲区，或要插入的文本。
 
-_cchBuf_
+`cchBuf`
 
 指定以字符为单位的缓冲区大小，包括终止空字符。
 
-_iPos_
+`iPos`
 
-指定剪贴板历史记录中的一个位置。如果指定了 (UINT)-1 当 _nAction_ 指定 CI\_GET\_CLIP 时，会检索实际的剪贴板内容而不是从剪贴板记录中获取。
+指定剪贴板历史记录中的一个位置。如果指定了 (UINT)-1 当 `nAction` 指定 CI\_GET\_CLIP 时，会检索实际的剪贴板内容而不是从剪贴板记录中获取。
 
-_nAction_
+`nAction`
 
 指定下列值之一。 然而，只有 CI\_INSERT\_CLIP 能与 CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP 组合。
 
@@ -46,7 +46,7 @@ _nAction_
 | CI\_MOVE\_CLIP | 把剪贴板历史记录中的指定位置移动到另一个位置。 |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 防止当前真正的剪贴板上的内容被剪贴板历史记录所替换。这个值能与 CI\_INSERT\_CLIP 合用。 |
 
-_nFlags_
+`nFlags`
 
 当 nAction 是 CI\_INSERT\_CLIP 或 CI\_REMOVE\_CLIP 时，这个值指定要被插入或删除的剪贴板格式。当 nAction 是 CI\_GET\_CLIP 时，这个值被实际的剪贴板格式所填充。当 nAction 是 CI\_MOVE\_CLIP 时，这个值则是目标位置。不然的话，这个值会被忽略，并且它一定是零。如果需要该值，它会是下列值之一。
 

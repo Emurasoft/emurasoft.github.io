@@ -10,7 +10,7 @@ EE_TOOLBAR_CLOSE
 
 ## Parameters
 
-_nToolbarID_
+`nToolbarID`
 
 Specifies the toolbar to close. This is the return value from the EE\_TOOLBAR\_OPEN message.
 

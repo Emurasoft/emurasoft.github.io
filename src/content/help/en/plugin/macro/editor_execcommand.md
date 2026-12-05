@@ -9,11 +9,11 @@ Editor_ExecCommand( HWND hwnd, UINT nCmdID );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nCmdID_
+`nCmdID`
 
 The identifier of the command to be executed. See
 [Command IDs](../cmdid/index).

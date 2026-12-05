@@ -16,7 +16,7 @@ Sleep nMilliseconds
 
 ## パラメーター
 
-_nMilliseconds_
+`nMilliseconds`
 
 マクロを停止する時間をミリ秒で指定します。
 

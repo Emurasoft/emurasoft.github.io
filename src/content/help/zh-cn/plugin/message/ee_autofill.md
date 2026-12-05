@@ -10,7 +10,7 @@ lParam = (LPARAM) (AUTOFILL_INFO*) pInfo;
 
 ## 参数
 
-_pInfo_
+`pInfo`
 
 指针指向 [AUTOFILL\_INFO](../structure/autofill_info) 结构。
 

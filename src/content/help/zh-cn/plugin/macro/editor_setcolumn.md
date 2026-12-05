@@ -9,11 +9,11 @@ Editor_SetColumn( HWND hwnd, SET_COLUMN_INFO* pSetColumnInfo );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pSetLineInfo_
+`pSetLineInfo`
 
 指针指向 [COLUMN\_STRUCT](../structure/column_struct) 结构。
 

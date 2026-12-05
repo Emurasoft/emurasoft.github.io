@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCWSTR) szConfigName;
 
 ## 参数
 
-_szConfigName_
+`szConfigName`
 
 指定要重新载入的配置名称。
 

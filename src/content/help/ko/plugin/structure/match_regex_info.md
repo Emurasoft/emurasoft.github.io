@@ -14,12 +14,12 @@ typedef struct _MATCH_REGEX_INFO {
 
 ## 멤버
 
-_cbSize_
+`cbSize`
 
 \[입력\] 바이트로 나타낸 데이터 구조의 크기입니다.EE\_FIND\_REGEX 메시지를 보내기 이전에 이 멤버를 sizeof(
 FIND\_REGEX\_INFO )로 설정합니다.
 
-_nFlags_
+`nFlags`
 
 \[입력\] 다음의 값들의 결합을 지정합니다.
 
@@ -27,11 +27,11 @@ _nFlags_
 | --- | --- |
 | FLAG\_FIND\_CASE | 대,소문자를 일치시킵니다. |
 
-_pszRegex_
+`pszRegex`
 
 \[입력\] 검색할 정규 표현식을 지정합니다.
 
-_pszText_
+`pszText`
 
 \[입력\] 검색할 문자열을 지정합니다.
 

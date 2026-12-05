@@ -16,7 +16,7 @@ str = editor.QueryStringByID( nID )
 
 ## 參數
 
-_nID_
+`nID`
 
 指定表示要執行的命令 ID 的一個整數。只能用下列命令。詳見
 **[命令參考](../../cmd/index)**。

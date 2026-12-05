@@ -16,7 +16,7 @@ document.selection.ExtractFrequent nType, nFlags, nCsvFormat, nNumOfLines, sIgno
 
 ## Parameters
 
-_nType_
+`nType`
 
 Specifies one of the following values. If omitted, eeFreqTypeLines is used.
 
@@ -30,15 +30,15 @@ Specifies one of the following values. If omitted, eeFreqTypeLines is used.
 | eeFreqTypeUri | Creates a list of frequent URIs. |
 | eeFreqTypeEmail | Creates a list of frequent email addresses. |
 
-_nNumOfLines_
+`nNumOfLines`
 
 Specifies the maximum number of strings to be extracted. The actual output may exceed this number in order to include all multiple strings detected for the same frequency. If omitted, the default value is used.
 
-_iCsvFormat_
+`iCsvFormat`
 
 Specifies the CSV format to display as. If omitted, the first defined CSV format is used.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values. If omitted, 0 is used.
 
@@ -48,7 +48,7 @@ Specifies a combination of the following values. If omitted, 0 is used.
 | eeFindReplaceOpenDoc | Searches all open documents in the same frame window. |
 | eeFindReplaceSelOnly | Searches only in the selection. |
 
-_pszIgnore_
+`pszIgnore`
 
 Specifies strings to be ignored while counting frequent strings. Multiple strings must be separated by a line-feed (\\n). If omitted, an empty string is used.
 

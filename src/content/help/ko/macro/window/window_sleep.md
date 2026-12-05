@@ -16,7 +16,7 @@ Sleep nMilliseconds
 
 ## 매개 변수
 
-_nMilliseconds_
+`nMilliseconds`
 
 밀리 초 단위로 일시 정지할 시간을 지정합니다.
 

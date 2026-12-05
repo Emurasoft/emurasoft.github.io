@@ -16,11 +16,11 @@ document.selection.Sort strSeparator, strSortType, nFlags, strLocale
 
 ## Parameters
 
-_strSeparator_
+`strSeparator`
 
 Specifies a string as a separator when splitting a string. This parameter cannot be empty.
 
-_strSortType_
+`strSortType`
 
 Specifies a string containing a flag. If this is empty or omitted, no sort will be performed.
 
@@ -57,9 +57,9 @@ For example:
 | A+ | Sorts text in ascending order. |
 | N- | Sorts numbers in descending order. |
 
-_nFlags_
+`nFlags`
 
-You can specify a combination of the following values. To remove duplicate split strings, eeRemoveDuplicates must be specified. The other flags can be specified only if _strSortType_ is not empty. This parameter can be omitted.
+You can specify a combination of the following values. To remove duplicate split strings, eeRemoveDuplicates must be specified. The other flags can be specified only if `strSortType` is not empty. This parameter can be omitted.
 
 |     |     |
 | --- | --- |
@@ -77,7 +77,7 @@ You can specify a combination of the following values. To remove duplicate split
 | eeSortStable | Use stable sort to maintain the relative order of identical records. Stable sorting is slower. |
 | eeSortStringSort | Hyphen and apostrophe are treated as normal characters. |
 
-_strLocale_
+`strLocale`
 
 Specifies the locale used for sorting, for example: "en-US". If this is empty or omitted, the locale specified in the "Sort" tab in the Customize dialog box is used.
 

@@ -16,7 +16,7 @@ Sleep nMilliseconds
 
 ## Parameters
 
-_nMilliseconds_
+`nMilliseconds`
 
 Specifies a time to pause in milliseconds.
 

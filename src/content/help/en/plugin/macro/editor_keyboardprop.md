@@ -8,15 +8,15 @@ Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nCmdID_
+`nCmdID`
 
 Specifies the command ID for the initial selection on the Keyboard Properties.
 
-_pszConfigName_
+`pszConfigName`
 
 Specifies the configuration for which EmEditor displays the Keyboard Properties.
 

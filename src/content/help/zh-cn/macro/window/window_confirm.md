@@ -16,11 +16,11 @@ bAnswer = confirm( strQuestion, strMessage2 )
 
 ## 参数
 
-_strQuestion_
+`strQuestion`
 
 指定要显示的消息。
 
-_strMessage2_
+`strMessage2`
 
 可选项。指定要在第一条消息下方显示的额外的消息。
 

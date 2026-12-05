@@ -16,11 +16,11 @@ str = document.GetLine( yLine [, nFlags ] )
 
 ## 参数
 
-_yLine_
+`yLine`
 
 指定要检索的文本的行号。
 
-_nFlags_
+`nFlags`
 
 可选项。你能指定一个下列值的组合。如果你不指定任何值，EmEditor 会默认指定没有返回代码的逻辑坐标。
 

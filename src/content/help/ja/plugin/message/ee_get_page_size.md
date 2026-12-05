@@ -10,7 +10,7 @@ lParam = (LPARAM) (SIZE_PTR*) psizePage;
 
 ## パラメーター
 
-_psizePage_
+`psizePage`
 
 1ページに表示できる行数と桁数を表す [SIZE\_PTR 構造体](../structure/size_ptr) へのポインターを指定します。
 

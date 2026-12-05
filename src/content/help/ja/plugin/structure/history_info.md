@@ -15,11 +15,11 @@ typedef struct _HISTORY_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のバイトのサイズ。EVENT\_HISTORY イベントを受け取る前にこのメンバーを sizeof( HISTORY\_INFO ) に設定します。
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 
@@ -39,19 +39,19 @@ Specifies a combination of the following values.
 | HISTORY\_INSIDE\_UNDO | The operation was inside the Undo command. |
 | HISTORY\_INSIDE\_REDO | The operation was inside the Redo command. |
 
-_ptTop_
+`ptTop`
 
 This member contains the previous cursor position. If the nFlags member contains HISTORY\_INSERT\_STRING, this member is the starting position of the selection.
 
-_ptBottom_
+`ptBottom`
 
 If the nFlags member contains HISTORY\_INSERT\_STRING, this member is the ending position of the selection. Otherwise, this member is ignored.
 
-_nChar_
+`nChar`
 
 If the nFlags member contains HISTORY\_BACK\_SPACE or HISTORY\_DELETE\_CHAR, this member contains the character removed.
 
-_pszString_
+`pszString`
 
 If the nFlags member contains HISTORY\_DELETE\_STRING, this member contains the string removed.
 

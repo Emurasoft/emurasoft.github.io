@@ -16,9 +16,9 @@ editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 
 ## 参数
 
-_nKey_
+`nKey`
 
-用下列值之一来指定一个注册表项。eeRegConfig 和 eeRegEmEditorPlugin 需要 _pszConfig_ 参数来指定项。
+用下列值之一来指定一个注册表项。eeRegConfig 和 eeRegEmEditorPlugin 需要 `pszConfig` 参数来指定项。
 
 |     |     |
 | --- | --- |
@@ -30,15 +30,15 @@ _nKey_
 | eeRegEmEditorPlugins | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) or eePlugins.ini\\\[(pszConfig)\] |
 | eeRegEmEditorUsers | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) or eeUsers.ini\\\[(pszConfig)\] |
 
-_strConfig_
+`strConfig`
 
 用额外的字符串来指定注册表项当 eeRegConfig，eeRegEmEditorPlugin，或 eeRegEmEditorUsers 被选取时。
 
-_strEntry_
+`strEntry`
 
 指定要检索的值的名称。
 
-_strData_
+`strData`
 
 指定要存储的数据。
 

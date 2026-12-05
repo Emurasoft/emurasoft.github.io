@@ -14,7 +14,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## 매개 변수
 
-_nInsertType_
+`nInsertType`
 
 다음의 값들의 결합을 지정합니다.
 
@@ -26,7 +26,7 @@ _nInsertType_
 | KEEP\_SOURCE\_RETURN\_TYPE | szString 매개 변수에 지정된 반환 유형 (CR 만, LF 만 또는 CR과 LF)을 유지합니다. |
 | KEEP\_DEST\_RETURN\_TYPE | 대상 반환 유형 (CR 만, LF 만 또는 CR과 LF)을 유지합니다. |
 
-_szString_
+`szString`
 
 삽입할 문자열을 지정합니다.
 

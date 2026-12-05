@@ -10,15 +10,15 @@ Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nToolbarID_
+`nToolbarID`
 
 Specifies the toolbar to close. This is the return value from the EE\_TOOLBAR\_OPEN message.
 
-_bVisible_
+`bVisible`
 
 Specifies TRUE if the toolbar should be visible, or FALSE if the toolbar should be hidden.
 

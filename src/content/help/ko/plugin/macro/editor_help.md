@@ -9,11 +9,11 @@ Editor_Help( HWND hwnd, LPCTSTR szPageURL );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_szPageURL_
+`szPageURL`
 
 표시할 도움말 페이지의 URL을 지정합니다.
 

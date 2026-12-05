@@ -9,16 +9,16 @@ Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_pptDev_
+`pptDev`
 
 장치 좌표가 변환되도록 지정하는 [POINT\_PTR 구조](../structure/point_ptr) 에 대한
 포인터 입니다.
 
-_pptView_
+`pptView`
 
 변환된 표시 좌표를 받기 위한 [POINT\_PTR 구조](../structure/point_ptr) 에
 포인터입니다.

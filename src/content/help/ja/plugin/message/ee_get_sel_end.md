@@ -10,7 +10,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## パラメーター
 
-_nLogical_
+`nLogical`
 
 次のうちのいずれかを指定します。
 
@@ -20,7 +20,7 @@ _nLogical_
 | POS\_LOGICAL\_A | 論理座標 (2バイト文字を 2 と数えます) |
 | POS\_LOGICAL\_W | 論理座標 (2バイト文字を 1 と数えます) |
 
-_pptPos_
+`pptPos`
 
 選択テキストの終了位置を表す POINT\_PTR 構造体へのポインターを指定します。
 

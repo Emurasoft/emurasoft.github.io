@@ -8,11 +8,11 @@ Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlag
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nCmdID_
+`nCmdID`
 
 Specifies an integer indicating the Command ID to execute. Only following commands can be used. See the
 **[Command Reference](../../cmd/index)** for details.
@@ -29,15 +29,15 @@ Specifies an integer indicating the Command ID to execute. Only following comman
 | 7680 through 7680 + 255 | [**List of Encodings to Save**](../../cmd/file/file_save_defined) | encoding name |
 | 9216 through 9216 + 1023 | **[Macros List command](../../cmd/macros/macro1)** | macro path and name |
 
-_pBuf_
+`pBuf`
 
 Specifies the buffer to retrieve the string.
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters.
 
-_nFlags_
+`nFlags`
 
 Specifies one of the following values.
 

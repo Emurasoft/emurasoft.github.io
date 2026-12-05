@@ -16,11 +16,11 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 ## パラメーター
 
-_strPluginFileName_
+`strPluginFileName`
 
 プラグインのファイル名を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。eePluginExecuteCommand、eePluginUserMessage、および eePluginQueryStatus は、どれか 1 つだけ指定する必要があります。
 
@@ -31,11 +31,11 @@ _nFlags_
 | eePluginQueryStatus | プラグインの状態を取得します。これが指定されていると、nParam と strParam パラメーターは無視されます。 |
 | eePluginAbsolutePath | strPluginFileName にはファイルへの完全パスが含まれます。このフラグが指定されていない場合は、プラグインは既定のプラグインフォルダー (EmEditor インストール フォルダーの中の PlugIns サブフォルダー) に存在する必要があります。 |
 
-_nParam_
+`nParam`
 
 プラグインに送る整数パラメーターを指定します。このパラメーターの意味は各プラグインに依存します。これが省略されると、0 を指定することになります。
 
-_strParam_
+`strParam`
 
 プラグインに送る文字列パラメーターを指定します。このパラメーターの意味は各プラグインに依存します。これが省略されると、空の文字列を指定することになります。
 

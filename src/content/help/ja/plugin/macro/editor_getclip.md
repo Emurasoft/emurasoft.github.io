@@ -8,23 +8,23 @@ Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags 
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pszBuf_
+`pszBuf`
 
 テキストを受信するバッファーを指定します。
 
-_cchBuf_
+`cchBuf`
 
 終端 NULL 文字を含めた文字のバッファーのサイズを指定します。
 
-_iPos_
+`iPos`
 
 クリップボード履歴の中 の位置を指定します。(UINT)-1 を指定すると、クリップボード履歴ではなく実際のクリップボードの中身を取得します。
 
-_nFlags_
+`nFlags`
 
 この値は実際のクリップボード フォーマットで満たされます。
 

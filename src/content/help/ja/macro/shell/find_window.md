@@ -16,11 +16,11 @@ wnd = shell.FindWindow( strClass, strCaption )
 
 ## パラメーター
 
-_strClass_
+`strClass`
 
 ウィンドウのクラス名を指定します。このパラメーターが空なら、すべてのクラス名が一致します。
 
-_strCaption_
+`strCaption`
 
 ウィンドウ名 （タイトル） を指定します。 このパラメーターが空なら、すべてのウィンドウ名が一致します。
 

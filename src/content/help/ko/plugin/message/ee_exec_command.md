@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 매개 변수
 
-_nCmdID_
+`nCmdID`
 
 실행될 명령의 식별자입니다. [Command IDs](../cmdid/index) 를 참고하십시오.
 

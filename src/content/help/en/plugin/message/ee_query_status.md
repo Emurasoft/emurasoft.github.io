@@ -12,12 +12,12 @@ lParam = (LPARAM) (BOOL*) pbChecked;
 
 ## Parameters
 
-_nCmdID_
+`nCmdID`
 
 The identifier of the command on which the status is queried. See
 [Command IDs](../cmdid/index).
 
-_pbChecked_
+`pbChecked`
 
 Pointer to a variable that receives a checked status (TRUE indicates the
 command is checked, FALSE indicates the command is not checked).

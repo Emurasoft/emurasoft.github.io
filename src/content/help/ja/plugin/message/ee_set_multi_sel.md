@@ -11,11 +11,11 @@ lParam = (LPARAM) (const SEL_INFO*) pSelInfo;
 
 ## パラメーター
 
-_iSel_
+`iSel`
 
 情報を設定する選択のインデックスを指定します。
 
-_pSelInfo_
+`pSelInfo`
 
 [SEL\_INFO 構造体](../structure/sel_info) へのポインターを指定します。
 

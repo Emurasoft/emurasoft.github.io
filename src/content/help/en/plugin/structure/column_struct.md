@@ -19,35 +19,35 @@ typedef struct _COLUMN_STRUCT {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies the size of this structure in bytes, sizeof(COLUMN\_STRUCT).
 
-_iColumn_
+`iColumn`
 
 Specifies the index of the column.
 
-_yLineTop_
+`yLineTop`
 
 Specifies a line number of the first line to set.
 
-_yLines_
+`yLines`
 
 Specifies the number of lines to set as a limit. If this is zero, no limit is specified.
 
-_pBuf_
+`pBuf`
 
 Specifies a string to set or insert when used with the Editor\_SetColumn inline function (EE\_SET\_COLUMN message). The string can be separated by the delimiter specified in strDelimiter. It also specifies a buffer to receive the string when used with the Editor\_GetColumn inline function (EE\_GET\_COLUMN message).
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters when used with Editor\_GetColumn inline function (EE\_GET\_COLUMN message).
 
-_pszDelimiter_
+`pszDelimiter`
 
-Specifies the delimiter to separate the string specified in _pBuf_. If this is empty, the same string is used for every cell in the column.
+Specifies the delimiter to separate the string specified in `pBuf`. If this is empty, the same string is used for every cell in the column.
 
-_flags_
+`flags`
 
 Specifies on of the following values.
 
@@ -58,6 +58,6 @@ Specifies on of the following values.
 | ALWAYS\_QUOTE | Always add quotes. |
 | USE\_HGLOBAL | Specifies that the hGlobalData should be filled with the newly allocated global memory when used with the Editor\_GetColumn inline function (EE\_GET\_COLUMN message). The pBuf and cchBuf fields must be 0 when this flag is used. |
 
-_hGlobalData_
+`hGlobalData`
 
 Specifies a variable that receives a handle to the newly allocated global memory object when used with the Editor\_GetColumn inline function (EE\_GET\_COLUMN message). The caller must free this memory object using the GlobalFree function.

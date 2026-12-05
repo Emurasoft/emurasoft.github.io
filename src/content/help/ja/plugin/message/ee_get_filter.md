@@ -11,11 +11,11 @@ lParam = (LPARAM)(int)iFilter;
 
 ## パラメーター
 
-_pFilterInfo_
+`pFilterInfo`
 
 [FILTER\_INFO\_EX 構造体](../structure/filter_info_ex) へのポインターを指定します。
 
-_iFilter_
+`iFilter`
 
 文字列や設定を取得したいフィルターのインデックスを指定するか、またはフィルターの数を取得するには -1 を指定します。
 

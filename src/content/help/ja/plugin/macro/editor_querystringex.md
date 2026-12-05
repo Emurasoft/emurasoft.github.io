@@ -9,11 +9,11 @@ Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlag
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nCmdID_
+`nCmdID`
 
 実行したいコマンドを整数の ID で指定します。次のコマンドのみ使用することができます。詳しくは、 [コマンド リファレンス](../../cmd/index) を参照してください。
 
@@ -29,15 +29,15 @@ _nCmdID_
 | 7680 から 7680 + 255 まで | [保存エンコードの一覧](../../cmd/file/file_save_defined) | エンコード名 |
 | 9216 から 9216 + 1023 まで | [マイ マクロの一覧](../../cmd/macros/macro1) | マクロのパスと名前 |
 
-_pBuf_
+`pBuf`
 
 文字列を取得するバッファーを指定します。
 
-_cchBuf_
+`cchBuf`
 
 バッファーのサイズを文字数で指定します。
 
-_nFlags_
+`nFlags`
 
 次のいずれかの値を指定します。
 

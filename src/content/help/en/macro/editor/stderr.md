@@ -16,7 +16,7 @@ editor.Stderr str
 
 ## Parameters
 
-_str_
+`str`
 
 Specifies a string to write to standard error.
 

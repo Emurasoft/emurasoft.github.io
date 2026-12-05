@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 参数
 
-_nCmdID_
+`nCmdID`
 
 要执行的命令的识别符。请查看
 [命令 ID](../cmdid/index)。

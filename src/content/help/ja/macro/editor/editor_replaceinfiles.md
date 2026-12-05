@@ -16,19 +16,19 @@ nFound = editor.ReplaceInFiles strFind, strReplace, strPath, nFlags, [ nEncoding
 
 ## パラメーター
 
-_strFind_
+`strFind`
 
 検索する文字列を指定します。
 
-_strReplace_
+`strReplace`
 
 置換後の文字列を指定します。
 
-_strPath_
+`strPath`
 
 検索するパスを指定します。ここには、\\* または ? のワイルド カードを含めて指定することができます。複数のファイルを指定する場合は、; で区切ります。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -39,7 +39,7 @@ _nFlags_
 | eeFindReplaceOnlyWord | 単語のみを検索します。 |
 | eeFindReplaceRegExp | 文字列を正規表現で指定します。eeFindReplaceEscSeq と組み合わせて指定できません。 |
 | eeFindRecursive | サブフォルダーも検索します。 |
-| eeFindReplaceIgnoreFiles | _strFilesToIgnore_ で指定する名前のファイルまたはフォルダーを無視します。 |
+| eeFindReplaceIgnoreFiles | `strFilesToIgnore` で指定する名前のファイルまたはフォルダーを無視します。 |
 | eeReplaceKeepOpen | 変更したファイルを開いたままにします。eeReplaceBackup と組み合わせて指定できません。 |
 | eeReplaceBackup | バックアップを保存します。eeReplaceKeepOpen と組み合わせて指定できません。 |
 | eeOpenDetectUnicode | Unicode サイン (BOM) を検出します。 |
@@ -47,22 +47,22 @@ _nFlags_
 | eeOpenDetectCharset | HTML/XML の Charset を検出します。 |
 | eeOpenDetectAll | すべて自動検出します。 |
 
-_nEncoding_
+`nEncoding`
 
 開くファイルのエンコードを指定します。 [エンコード定数](../const/const_encoding) から選択するか、または
 Windows で使用されるエンコードを指定します。0 を指定するか省略すると、検索されたファイル名に関連付けられている設定のプロパティに指定されているエンコードが使用されます。
 
-_strFilesToIgnore_
+`strFilesToIgnore`
 
-_nFlags_ に eeFindReplaceIgnoreFiles
+`nFlags` に eeFindReplaceIgnoreFiles
 を指定した場合、無視するファイルまたはフォルダーの名前を指定します。ここには、\\* または ? のワイルド
 カードを含めて指定することができます。複数のファイルを指定する場合は、; で区切ります。
 
-_strBackupPath_
+`strBackupPath`
 
-_nFlags_ に eeReplaceBackup を指定した場合、バックアップ先フォルダーを指定します。
+`nFlags` に eeReplaceBackup を指定した場合、バックアップ先フォルダーを指定します。
 
-_nExFlags_
+`nExFlags`
 
 次の値の組み合わせを指定します。ただし、eeExFindRegexBoost、eeExFindRegexOnigmo、eeExFindRegexOnigmoPerl は、どれか1個のみ指定できます。どれも指定されない場合には、既定の正規表現エンジンを使用します。
 
@@ -74,7 +74,7 @@ _nExFlags_
 | eeExFindRegexOnigmo | 正規表現エンジンとして Onigmo を使用し、Ruby 構文を使用します。 |
 | eeExFindRegexOnigmoPerl | 正規表現エンジンとして Onigmo を使用し、Perl 構文を使用します。 |
 
-_nLimit_
+`nLimit`
 
 一致の数がこの数字に到達すると、EmEditor はファイルの検索を終了します。0 を指定するか省略すると、EmEditor はファイルの検索を終了しません。
 
@@ -84,7 +84,7 @@ _nLimit_
 
 ## 注意
 
-_nFlags_ に eeReplaceKeepOpen を指定しない場合、この操作は元に戻すことはできません。その場合、 _nFlags_
+`nFlags` に eeReplaceKeepOpen を指定しない場合、この操作は元に戻すことはできません。その場合、 `nFlags`
 に eeReplaceBackup
 を指定して、バックアップを保存することをおすすめします。バックアップ先フォルダーに同じファイル名が存在する場合、以前のファイル上に上書き保存されます。
 

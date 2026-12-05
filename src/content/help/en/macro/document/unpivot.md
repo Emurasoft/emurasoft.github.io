@@ -16,19 +16,19 @@ document.Unpivot strSelect, strAttrLabel, strValueLabel, nFooter
 
 ## Parameters
 
-_strSelect_
+`strSelect`
 
 Specifies the string to select which columns to be unpivot. Examples are "2-5", "3-", "1,3,5". If this parameter is empty or omitted, "2-" is implied.
 
-_strAttrLabel_
+`strAttrLabel`
 
 Specifies the heading label for the attribute column to be created.
 
-_strValueLabel_
+`strValueLabel`
 
 Specifies the heading label for the value column to be created.
 
-_nFooter_
+`nFooter`
 
 Specifies the number of rows in the footer. The footer rows are not converted.
 

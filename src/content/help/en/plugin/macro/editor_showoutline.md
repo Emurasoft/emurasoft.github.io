@@ -8,11 +8,11 @@ Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nFlags_
+`nFlags`
 
 Specifies one of the following values.
 

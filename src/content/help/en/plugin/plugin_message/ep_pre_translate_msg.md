@@ -11,11 +11,11 @@ lParam = (LPARAM) (MSG*) pMsg;
 
 ## Parameters
 
-_hwndView_
+`hwndView`
 
 The window handle to the EmEditor view.
 
-_pMsg_
+`pMsg`
 
 The pointer to the window message before translated.
 

@@ -16,11 +16,11 @@ popupmenu.AddPopup strText, submenu
 
 ## パラメーター
 
-_strText_
+`strText`
 
 表示する文字列を指定します。
 
-_submenu_
+`submenu`
 
 サブ メニューとして表示したい別の [PopupMenu オブジェクト](index) を指定します。
 

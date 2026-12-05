@@ -12,11 +12,11 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 ## 매개 변수
 
-_pptView_
+`pptView`
 
 변환 될 표시 좌표를 지정할 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터입니다.
 
-_pptLogical_
+`pptLogical`
 
 변환 된 논리 좌표를 수신 할 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터입니다.
 

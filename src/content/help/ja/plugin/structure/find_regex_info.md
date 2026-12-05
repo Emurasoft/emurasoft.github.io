@@ -19,11 +19,11 @@ typedef struct _FIND_REGEX_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 sizeof( FIND\_REGEX\_INFO ) を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -32,35 +32,35 @@ _nFlags_
 | FLAG\_FIND\_CASE | 大文字と小文字を区別して検索します。 |
 | FLAG\_FIND\_ONLY\_WORD | 単語のみを検索します。 |
 
-_pszRegex_
+`pszRegex`
 
 検索する正規表現文字列を指定します。
 
-_pszText_
+`pszText`
 
 検索する対象の文字列を指定します。
 
-_ppszStart_
+`ppszStart`
 
 検索に成功すると、ここで指定するポインターにその文字列の開始位置を格納します。
 
-_ppszEnd_
+`ppszEnd`
 
 検索に成功すると、ここで指定するポインターにその文字列の終了位置を格納します。
 
-_ppszNext_
+`ppszNext`
 
 検索に成功すると、ここで指定するポインターに次に検索するべき位置を格納します。
 
-_pszReplace_
+`pszReplace`
 
 \[in\] 置換表現を指定します。
 
-_pszResult_
+`pszResult`
 
 \[out\] 置換後の文字列を受け取るバッファーへのポインターを指定します。
 
-_cchResult_
+`cchResult`
 
 \[in\] バッファーのサイズを文字数で指定します。
 

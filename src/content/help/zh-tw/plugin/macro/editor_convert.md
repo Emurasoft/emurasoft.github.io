@@ -9,11 +9,11 @@ Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSepar
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nFlags_
+`nFlags`
 
 您能從如下值中指定一個組合。
 
@@ -40,15 +40,15 @@ _nFlags_
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | 將 U+0027（縮寫符號）轉換為 U+2019（右單引號），反之亦然。 |
 | FLAG\_RIGHT\_DOUBLE\_QUOTATION | 將 U+0022（引號）轉換為 U+201D（右雙引號），反之亦然。 |
 
-_szChars_
+`szChars`
 
 如果指定了 FLAG\_CONVERT\_CUSTOM，則可以設定要轉換的單個全形字元的組合。 如果不使用，請將此參數設定為 NULL。
 
-_pszSeparator_
+`pszSeparator`
 
 指定一個字串作為分割欄時的分隔符號。
 
-_nSortFlags_
+`nSortFlags`
 
 你可以指定以下值的組合。必須指定 SORT\_ENABLED 以對分割字串進行排序，可以與其他旗標合用來指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 以刪除重複的分割字串。
 
@@ -78,9 +78,9 @@ _nSortFlags_
 | SORT\_STRINGSORT | 把標點符號視為符號。 |
 | SORT\_TEXT | 對文字進行排序。 |
 | SORT\_WORDS | 按字數對字串排序。 |
-| SPLIT\_DONT\_DISCARD\_EXTRA | 當 _nLimit_ 不為 0 時，不丟棄多余的分割字串。 |
+| SPLIT\_DONT\_DISCARD\_EXTRA | 當 `nLimit` 不為 0 時，不丟棄多余的分割字串。 |
 
-_pszLocale_
+`pszLocale`
 
 指定排序的地區設定資訊。如果該值為空，將使用在自訂對話方塊中「排序」頁面上指定的地區設定資訊。
 

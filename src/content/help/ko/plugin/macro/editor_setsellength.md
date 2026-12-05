@@ -10,11 +10,11 @@ Editor_SetSelLength( HWND hwnd, UINT nLen );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_nLen_
+`nLen`
 
 선택 영역의 문자 길이를 지정합니다.반환은 항상 2 문자 길이 입니다 (CR+LF).
 

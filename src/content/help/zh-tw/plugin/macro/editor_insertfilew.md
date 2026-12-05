@@ -10,15 +10,15 @@ szFileName );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pLoadFileInfo_
+`pLoadFileInfo`
 
 指標至一個 [LOAD\_FILE\_INFO](../structure/load_file_info) 結構。如果該參數為空，Editor\_InsertFileW 會通過屬性中預設的方式打開一個檔案。
 
-_szFileName_
+`szFileName`
 
 指定一個完整路徑的檔案名稱。如果指定了一個不存在的檔案，Editor\_InsertFileW 會失敗。
 

@@ -10,7 +10,7 @@ lParam = (LPARAM) (GET_COLOR_INFO*) pGetColorInfo;
 
 ## 參數
 
-_pGetColorInfo_
+`pGetColorInfo`
 
 指針指向 [GET\_COLOR\_INFO](../structure/get_color_info) 結構。
 

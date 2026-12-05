@@ -10,15 +10,15 @@ Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR szFileName
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pLoadFileInfo_
+`pLoadFileInfo`
 
 指针指向一个 [LOAD\_FILE\_INFO](../structure/load_file_info) 结构。如果该参数为空 (NULL)，Editor\_LoadFileW 会通过属性中预设的方式打开一个文件。
 
-_szFileName_
+`szFileName`
 
 用字节指定一个完整路径文件名称。如果指定了一个不存在的文件，Editor\_LoadFileW 会失败。
 

@@ -8,23 +8,23 @@ HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMa
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pszFirst_
+`pszFirst`
 
 指定要在第一行插入的初始值或字元。
 
-_pszInc_
+`pszInc`
 
 指定十進位形式的增量。這是第一行和第二行之間的值的變化。
 
-_nMaxLines_
+`nMaxLines`
 
 指定十進位形式的行數。
 
-_nFlags_
+`nFlags`
 
 你可以指定以下值的組合。
 
@@ -38,7 +38,7 @@ _nFlags_
 | NUM\_FLAG\_HEXADECIMAL | 以十六進位形式插入數字。 |
 | NUM\_FLAG\_OCTAL | 以八進位形式插入數字。 |
 | NUM\_FLAG\_BINARY | 以二進位形式插入數字。 |
-| NUM\_FLAG\_OTHER | 插入字元而不是數字。從 _pszFirst_ 參數中指定的數字開始，此選項插入用在 _pszInc_ 參數中指定的 Unicode 值的增量的連續字元。每行只能插入一個字元。 |
+| NUM\_FLAG\_OTHER | 插入字元而不是數字。從 `pszFirst` 參數中指定的數字開始，此選項插入用在 `pszInc` 參數中指定的 Unicode 值的增量的連續字元。每行只能插入一個字元。 |
 
 ## 返回值
 

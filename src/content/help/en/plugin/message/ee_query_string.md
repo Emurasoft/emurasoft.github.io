@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPWSTR) psz;
 
 ## Parameters
 
-_nCmdID_
+`nCmdID`
 
 Specifies an integer indicating the Command ID to execute. Only following commands can be used. See the
 **[Command Reference](../../cmd/index)** for details.
@@ -28,12 +28,12 @@ Specifies an integer indicating the Command ID to execute. Only following comman
 | 7680 through 7680 + 255 | [**List of Encodings to Save**](../../cmd/file/file_save_defined) | encoding name |
 | 9216 through 9216 + 1023 | **[Macros List command](../../cmd/macros/macro1)** | macro path and name |
 
-_bShortTitle_
+`bShortTitle`
 
 Specifies whether the short version of the string is needed in certain
 commands.
 
-_psz_
+`psz`
 
 Specifies the buffer to retrieve the string.
 

@@ -9,23 +9,23 @@ Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int*
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pszFilter_
+`pszFilter`
 
 指定一个缓冲区来检索筛选字符串。
 
-_cchFilter_
+`cchFilter`
 
 用字符数指定检索筛选字符串的缓冲区的大小。
 
-_piColumn_
+`piColumn`
 
 指定指针指向整数来检索用筛选器过滤的文本的列索引。如果筛选文档的所有列，即搜索“一整行”而非特定的列，那么这个索引值是 -1。
 
-_pnFlags_
+`pnFlags`
 
 指定指针指向 64-bit 的整数来检索标志。检索的标志会是下列值的组合。
 
@@ -38,11 +38,11 @@ _pnFlags_
 | FLAG\_FIND\_ONLY\_WORD | 整个单词需匹配。 |
 | FLAG\_FIND\_REG\_EXP | 使用正则表达式。 |
 
-_pxBegin_
+`pxBegin`
 
-指定指针指向整数来检索要搜索的文本的起始列的索引（用逻辑字符数）；这个值可以是 -1，如果文本的最后一部分被作为 _xEnd_。
+指定指针指向整数来检索要搜索的文本的起始列的索引（用逻辑字符数）；这个值可以是 -1，如果文本的最后一部分被作为 `xEnd`。
 
-_pxEnd_
+`pxEnd`
 
 指定指针指向整数来检索要搜索的文本的末尾列的索引（用逻辑字符数）；这个值可以是 -1，如果要搜索剩余的文本。
 

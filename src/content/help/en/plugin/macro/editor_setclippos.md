@@ -9,11 +9,11 @@ Editor_SetClipPos( HWND hwnd, int iPos );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_iPos_
+`iPos`
 
 Specifies the new position in the Clipboard history.
 

@@ -16,7 +16,7 @@ document.selection.ChangeWidth nFlags [, szChars ]
 
 ## パラメーター
 
-_nFlags_
+`nFlags`
 
 次の組み合わせになります。eeWidthFullWidth と eeWidthHalfWidth は、同時に指定することはできません。
 
@@ -36,7 +36,7 @@ _nFlags_
 | eeWidthRightSingleQuotation | U+0027 (APOSTROPHE) を U+2019 (RIGHT SINGLE QUOTATION MARK) に変換します。逆も同じです。 |
 | eeWidthRightDoubleQuotation | U+0022 (QUOTATION MARK) を U+201D (RIGHT DOUBLE QUOTATION MARK) に変換します。逆も同じです。 |
 
-_szChars_
+`szChars`
 
 eeWidthCustom が指定されている場合、変換する個々の全角文字の組み合わせを設定できます。使用しない場合は、このパラメーターを省略できます。
 

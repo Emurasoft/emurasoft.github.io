@@ -1,6 +1,6 @@
 # Find 方法 (Regex 对象)
 
-用正则表达式搜索指定的字符串并返回一个 [**Matches** 集合](../matches/index) 如果发现匹配。如果设定的是 **Global** 属性，这个方法能重复用同样的参数来检索几个匹配。
+用正则表达式搜索指定的字符串并返回一个 [`Matches` 集合](../matches/index) 如果发现匹配。如果设定的是 **Global** 属性，这个方法能重复用同样的参数来检索几个匹配。
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ match  = reg.Find( strText )
 
 ## 参数
 
-_strText_
+`strText`
 
 指定要用正则表达式搜索的字符串。
 

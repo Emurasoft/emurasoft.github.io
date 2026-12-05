@@ -11,11 +11,11 @@ lParam = (LPARAM) (SEL_INFO*) pSelInfo;
 
 ## パラメーター
 
-_iSel_
+`iSel`
 
 情報を取得する選択のインデックスを指定します。-1 を指定すると、選択の個数を返します。
 
-_pSelInfo_
+`pSelInfo`
 
 [SEL\_INFO 構造体](../structure/sel_info) へのポインターを指定します。
 

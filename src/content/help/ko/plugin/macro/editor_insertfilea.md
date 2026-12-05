@@ -10,16 +10,16 @@ szFileName );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_pLoadFileInfo_
+`pLoadFileInfo`
 
 [LOAD\_FILE\_INFO](../structure/load_file_info) 에 대한 포인터입니다.
 이 매개 변수가 NULL인 경우, EE\_INSERT\_FILEA는 속성에 의해 미리 지정된 방법에 의해 파일을 엽니다.
 
-_szFileName_
+`szFileName`
 
 전체 경로 파일 이름을 지정합니다. 존재하지 않는 파일이 지정된 경우, EE\_INSERT\_FILEA는 실패합니다.
 

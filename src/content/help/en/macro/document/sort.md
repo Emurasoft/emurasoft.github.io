@@ -16,7 +16,7 @@ document.Sort strColumns, flags, strLocale
 
 ## Parameters
 
-_strColumns_
+`strColumns`
 
 Specifies a string containing a combination of one-based indexes of columns and flags separated by commas if a CSV document is active. The string must not be empty.
 
@@ -57,7 +57,7 @@ For example:
 | 1>A+,3>N- | Sorts text in column 1 in ascending order, and then sorts numbers in column 3 in descending order. |
 | 1>A+,3>D-,2>W- | Sorts text in column 1 in ascending order, sorts date and time in column 3 in descending order, and then sorts strings in column 2 by the number of words in descending order. |
 
-_flags_
+`flags`
 
 Specifies a combination of the following values.
 
@@ -84,7 +84,7 @@ Specifies a combination of the following values.
 | eeSortStringSort | Hyphen and apostrophe are treated as normal characters. |
 | eeSortUnquoteCells | Removes outer quotation marks in CSV cells before sorting. A column number must be specified in strColumns. |
 
-_strLocale_
+`strLocale`
 
 Specifies the locale used for sorting, for example: "en-US". If this is empty, the locale specified in the "Sort" tab in the Customize dialog box is used.
 

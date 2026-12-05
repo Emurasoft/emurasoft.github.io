@@ -16,7 +16,7 @@ document.selection.NewLine [ nCount ]
 
 ## 参数
 
-_nCount_
+`nCount`
 
 可选项。指定光标位置处的新行数。默认值是 1。
 

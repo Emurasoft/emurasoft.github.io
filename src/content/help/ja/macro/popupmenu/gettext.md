@@ -16,7 +16,7 @@ strText = popupmenu.GetText( id )
 
 ## パラメーター
 
-_id_
+`id`
 
 [Add メソッド](add) で指定した ID を整数で指定します。
 

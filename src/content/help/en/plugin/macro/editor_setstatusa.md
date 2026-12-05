@@ -8,11 +8,11 @@ Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_szStatus_
+`szStatus`
 
 Specifies a massage text to be displayed on the status bar.
 

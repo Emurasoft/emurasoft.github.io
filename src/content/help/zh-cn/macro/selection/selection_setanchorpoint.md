@@ -17,7 +17,7 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 ## 参数
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合:
 
@@ -29,11 +29,11 @@ _nFlags_
 | eePosCellLogical | 逻辑坐标中的 CSV 单元格单位。 |
 | eePosCellView | 显示坐标中的 CSV 单元格单位。 |
 
-_xPos_
+`xPos`
 
 指定选定内容原点的列号。
 
-_yPos_
+`yPos`
 
 指定选定内容原点的行号。
 

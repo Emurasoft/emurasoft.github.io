@@ -16,11 +16,11 @@ nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, 
 
 ## 參數
 
-_strCommand_
+`strCommand`
 
 指定命令。通常，這是程式檔案的完整路徑和名稱。
 
-_nWindowStyle_
+`nWindowStyle`
 
 指定一個整數值，指示程式視窗的外觀。該參數可以省略。此參數可以是以下值之一。
 
@@ -32,15 +32,15 @@ _nWindowStyle_
 | 3 | 激活視窗並將其顯示為最大化視窗。 |
 | 4 | 以最近的大小和位置顯示視窗。活動視窗保持活動狀態。 |
 
-_bWaitOnReturn_
+`bWaitOnReturn`
 
 指定一個布林值（'true' 或 'false'），指示腳本是否應等待程式完成執行後再繼續執行腳本中的下一條語句。該參數可以省略。
 
-_strParameter_
+`strParameter`
 
 指定要作為命令列的參數。該參數可以省略。
 
-_strFolder_
+`strFolder`
 
 指定初始目錄。該參數可以省略。
 
@@ -60,7 +60,7 @@ nAttr = shell.Run( "C:\\Test\\file.txt" )
 
 ## 返回值
 
-如果 _bWaitOnReturn_ 為 true，則返回程式的傳回代碼。如果 _bWaitOnReturn_ 為 false，則不使用返回值。
+如果 `bWaitOnReturn` 為 true，則返回程式的傳回代碼。如果 `bWaitOnReturn` 為 false，則不使用返回值。
 
 ## 版本
 

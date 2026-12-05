@@ -20,11 +20,11 @@ typedef struct _GREP_INFO_EX {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 sizeof(GREP\_INFO\_EX) を指定します。
 
-_nCP_
+`nCP`
 
 開く時に指定するCODEPAGE\_ で始まるコードページを指定します。
 
@@ -46,7 +46,7 @@ _nCP_
 | CODEPAGE\_DETECT\_CHARSET | HTML/XMLのCharsetを検出します。他の値と組み合わせて使用します。 |
 | CODEPAGE\_DETECT\_ALL | すべてのコードページを検出します。他の値と組み合わせて使用します。 |
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -82,37 +82,37 @@ _nFlags_
 | FLAG\_FIND\_LINE\_ONLY | 検索した文字列を含む行の内容だけが結果として表示されます。 |
 | FLAG\_FIND\_MATCHED\_ONLY | 一致した文字列のみが結果として表示されます。 |
 
-_pszFind_
+`pszFind`
 
 検索する文字列を指定します。
 
-_pszReplace_
+`pszReplace`
 
 ファイルから置換の場合、置換後の文字列を指定します。
 
-_pszPath_
+`pszPath`
 
 検索するパスを指定します。ここには、\\* または ? のワイルド カードを含めて指定することができます。
 
-_pszBackupPath_
+`pszBackupPath`
 
-ファイルから置換の場合で、 _nFlags_ に FLAG\_REPLACE\_BACKUP を指定した場合、バックアップ先フォルダーを指定します。
+ファイルから置換の場合で、 `nFlags` に FLAG\_REPLACE\_BACKUP を指定した場合、バックアップ先フォルダーを指定します。
 
-_pszFilesToIgnore_
+`pszFilesToIgnore`
 
-_nFlags_ に FLAG\_FIND\_IGNORE\_FILES
+`nFlags` に FLAG\_FIND\_IGNORE\_FILES
 を指定した場合、無視するファイルまたはフォルダーの名前を指定します。ここには、\\* または ? のワイルド
 カードを含めて指定することができます。複数のファイルを指定する場合は、; で区切ります。
 
-_nLimit_
+`nLimit`
 
 一致の数がこの数字に到達すると、EmEditor はファイルの検索を終了します。0 を指定するか省略すると、EmEditor はファイルの検索を終了しません。
 
-_nTotalCount_
+`nTotalCount`
 
 このフィールドには検索したすべてのファイル内で一致した文字列の合計数が返されます。ファイルから置換でない場合は、戻り値は検索したすべてのファイル内で一致した文字列を含む行数になります。
 
-_hr_
+`hr`
 
 このフィールドには結果の値が格納され、負の値はエラーを示します。エラー値には、以下の値を含みます。
 

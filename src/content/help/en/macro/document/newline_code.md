@@ -16,7 +16,7 @@ nNewlineCode = document.NewlineCode
 
 ## Parameters
 
-_nNewlineCode_
+`nNewlineCode`
 
 Specifies one of the following values.
 

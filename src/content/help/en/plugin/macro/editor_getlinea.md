@@ -8,15 +8,15 @@ Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pGetLineInfo_
+`pGetLineInfo`
 
 Pointer to the [GET\_LINE\_INFO](../structure/get_line_info) structure.
 
-_szString_
+`szString`
 
 Pointer to the buffer that will receive the text.
 

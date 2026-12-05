@@ -18,7 +18,7 @@ document.FontCategory = nCategory
 
 ## 参数
 
-_nCategory_
+`nCategory`
 
 从下列值中选择。
 

@@ -16,28 +16,28 @@ document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCom
 
 ## 參數
 
-_iColumn1_
+`iColumn1`
 
 指定要合併的首列。
 
-_iColumn2_
+`iColumn2`
 
 指定要合併的最後一列。
 
-_nFlags_
+`nFlags`
 
 你可以指定以下值之一。如果省略，則會用 eeColumnConcat。
 
 | 值 | 含義 |
 | --- | --- |
-| eeColumnConcat | 串連從 _iColumn1_ 到 _iColumn2_ 的列，可以選擇使用 _pszInsert_ 作為分隔符。 |
-| eeColumnCoalesce | 用第一個非空置把從 _iColumn1_ 到 _iColumn2_ 的列合併為一列。 |
+| eeColumnConcat | 串連從 `iColumn1` 到 `iColumn2` 的列，可以選擇使用 `pszInsert` 作為分隔符。 |
+| eeColumnCoalesce | 用第一個非空置把從 `iColumn1` 到 `iColumn2` 的列合併為一列。 |
 
-_strInsert_
+`strInsert`
 
 當串連列時，指定一個字串作為分隔符。如果省略，則會用空字串。
 
-_strSortType_
+`strSortType`
 
 指定包含標志的字串。如果此項為空或省略，則不會執行排序。
 
@@ -74,9 +74,9 @@ option: 從下表中選擇一種排序選項：
 | A+ | 按升序對文字進行排序。 |
 | N- | 按降序對數字進行排序。 |
 
-_nCombineFlags_
+`nCombineFlags`
 
-你可以指定以下值的組合。要刪除重複字串，一定要指定 eeRemoveDuplicates。僅當 _strSortType_ 不為空時，才能指定其他標志。不能省略此參數。
+你可以指定以下值的組合。要刪除重複字串，一定要指定 eeRemoveDuplicates。僅當 `strSortType` 不為空時，才能指定其他標志。不能省略此參數。
 
 |     |     |
 | --- | --- |
@@ -96,7 +96,7 @@ _nCombineFlags_
 | eeSortStable | 使用穩定排序來維持相同記錄的相對順序。穩定排序的速度會較慢。 |
 | eeSortStringSort | 連字元和撇號被視為普通字元。 |
 
-_strLocale_
+`strLocale`
 
 指定用於排序的地區設定，例如："en-US"。如果該值為空或被省略，將使用在自訂對話方塊中「排序」頁面上指定的地區設定。
 

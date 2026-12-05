@@ -11,7 +11,7 @@ lParam = (LPARAM) (RUN_MACRO_INFO*) pRMI;
 
 ## 매개 변수
 
-_pRMI_
+`pRMI`
 
 [RUN\_MACRO\_INFO](../structure/run_macro_info) 구조에 대한 포인터 입니다.
 

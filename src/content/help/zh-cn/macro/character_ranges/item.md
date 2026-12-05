@@ -1,6 +1,6 @@
 # Item 属性 (CharacterRanges 集合)
 
-为指定索引检索 [**CharacterRange** 对象](../character_range/index)。
+为指定索引检索 [`CharacterRange` 对象](../character_range/index)。
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ item = list.Item( Index )
 
 ## 参数
 
-_Index_
+`Index`
 
 将项目的索引指定为从零开始的整数。
 

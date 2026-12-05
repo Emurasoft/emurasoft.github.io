@@ -16,7 +16,7 @@ nStatus = shell.GetKeyState( nVirtKey )
 
 ## パラメーター
 
-_nVirtKey_
+`nVirtKey`
 
 仮想キー。指定する仮想キーが文字または数字 (A から Z, a から z, または 0 から 9) の場合、nVirtKey はその文字の ASCII 値になります。その他のキーは、[仮想キー コード](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) になります。
 

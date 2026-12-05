@@ -16,7 +16,7 @@ nResults = document.ValidateCsv( nFlags )
 
 ## パラメーター
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。省略すると、フラグを何も指定しないことになります。
 

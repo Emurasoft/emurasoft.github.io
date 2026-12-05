@@ -10,7 +10,7 @@ lParam = 0;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Specifies the pointer to the [PIVOT\_TABLE\_INFO](../structure/pivot_table_info) structure.
 

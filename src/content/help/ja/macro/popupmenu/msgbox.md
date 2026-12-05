@@ -16,15 +16,15 @@ id = popupmenu.MsgBox( message, message2, flags )
 
 ## パラメーター
 
-_strMessage_
+`strMessage`
 
 表示する文字列を指定します。
 
-_strMessage2_
+`strMessage2`
 
 省略可能。最初のメッセージの下に表示する追加の文字列を指定します。
 
-_flags_
+`flags`
 
 省略可能。次の値の組み合わせを指定します。eeCommandLinks と eeRadioButtons は同時に指定することはできません。
 

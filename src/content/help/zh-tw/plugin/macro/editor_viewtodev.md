@@ -9,15 +9,15 @@ Editor_ViewToDev( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptDev );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_pptView_
+`pptView`
 
 指標至一個指定要被轉換的顯示坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
-_pptDev_
+`pptDev`
 
 指標至一個要接收轉換后的設備坐標的 [POINT\_PTR 結構](../structure/point_ptr)。這個結構的 x 或 y 值可能會變為 LONG\_PTR\_MIN 或 LONG\_PTR\_MAX，當指定位置無效或指定位置離屏幕矩形太遠。
 

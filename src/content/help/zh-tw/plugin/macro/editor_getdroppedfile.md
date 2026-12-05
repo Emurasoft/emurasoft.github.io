@@ -9,15 +9,15 @@ Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nIndex_
+`nIndex`
 
 指定拖放檔案的索引。應指定從 0 開始的索引。如果指定 -1，那拖放檔案的總數會被返回。
 
-_pszBuf_
+`pszBuf`
 
 指定接收拖放檔案名稱的一個緩沖區。緩沖區大小必須是 MAX\_PATH 的以位元為單位的值。這個參數可以為空 (NULL)，如果 -1 在 nIndex 中被指定的話。
 

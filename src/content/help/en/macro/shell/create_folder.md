@@ -16,7 +16,7 @@ shell.CreateFolder strFolder
 
 ## Parameters
 
-_strFolder_
+`strFolder`
 
 Specifies a folder to create.
 

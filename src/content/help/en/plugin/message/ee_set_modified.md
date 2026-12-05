@@ -11,7 +11,7 @@ lParam = 0;
 
 ## Parameters
 
-_bModified_
+`bModified`
 
 TRUE to change the state as modified, or FALSE to change the state as
 unmodified.

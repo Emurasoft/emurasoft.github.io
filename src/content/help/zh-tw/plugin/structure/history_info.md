@@ -15,11 +15,11 @@ typedef struct _HISTORY_INFO {
 
 ## 凳傖
 
-_cbSize_
+`cbSize`
 
 眕趼誹峈等弇腔杅擂賦凳湮苤﹝婓諉彶 EVENT\_HISTORY 眳ゴㄛ參蜆傖埜扢峈 sizeof( HISTORY\_INFO )﹝
 
-_nFlags_
+`nFlags`
 
 硌隅珨跺狟蹈硉腔郪磁﹝
 
@@ -39,19 +39,19 @@ _nFlags_
 | HISTORY\_INSIDE\_UNDO | 蜆紱釬掩婦漪婓雪秏韜鍔爵﹝ |
 | HISTORY\_INSIDE\_REDO | 蜆紱釬掩婦漪婓笭酕韜鍔爵﹝ |
 
-_ptTop_
+`ptTop`
 
 涴跺傖埜婦漪眳ゴ腔嫖梓弇离﹝⺼彆 nFlags 傖埜婦漪 HISTORY\_INSERT\_STRINGㄛ涴跺傖埜岆恁Е腔お宎弇离﹝
 
-_ptBottom_
+`ptBottom`
 
 ⺼彆 nFlags 傖埜婦漪 HISTORY\_INSERT\_STRINGㄛ饒繫蜆傖埜岆恁Е腔賦帣弇离﹝祥�ㄛ綺謹涴跺傖埜﹝
 
-_nChar_
+`nChar`
 
 ⺼彆 nFlags 婦漪 HISTORY\_BACK\_SPACE 麼 HISTORY\_DELETE\_CHARㄛ涴跺傖埜婦漪掩痄壺腔趼睫﹝
 
-_pszString_
+`pszString`
 
 ⺼彆 nFlags 傖埜婦漪 HISTORY\_DELETE\_STRINGㄛ蜆傖埜婦漪掩痄壺腔趼睫揹﹝
 

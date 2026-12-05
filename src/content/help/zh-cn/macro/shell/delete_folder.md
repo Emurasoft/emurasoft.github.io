@@ -16,7 +16,7 @@ shell.DeleteFolder strFolder
 
 ## 参数
 
-_strFolder_
+`strFolder`
 
 要删除的文件夹的名称。它可以在最后一个路径组件中包含通配符。
 

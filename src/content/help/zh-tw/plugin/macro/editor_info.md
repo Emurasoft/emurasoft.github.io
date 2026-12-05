@@ -9,17 +9,17 @@ Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或方塊架的視窗控點。
 
-_nCmd_
+`nCmd`
 
 指定要檢索或設置的參數。這個參數可以是下面表格中所列的值之一。
 
 |     |     |     |     |
 | --- | --- | --- | --- |
-| **nCmd** | **含義** | **lParam** | **返回值** |
+| `nCmd` | **含義** | **lParam** | **返回值** |
 | EI\_GET\_ENCODE | 檢索要儲存檔案的編碼方式。 | 不使用。 | (int)nCP<br> 編碼方式。 |
 | EI\_SET\_ENCODE | 設置一個儲存檔案的編碼方式。 | (UINT)nCP<br> 指定一個以 CODEPAGE\_ 為開始值的編碼方式。 | 不使用。 |
 | EI\_GET\_SIGNATURE | 檢索是否要給 Unicode/UTF-8 檔案簽名。 | 不使用。 | (BOOL)bSignature<br> TRUE，簽名。 |
@@ -77,7 +77,7 @@ _nCmd_
 | EI\_GET\_PRINT\_PAGES | 檢索目前指定列印的頁數。僅允許激活的文檔。 | (BOOL)bSelOnly<br>指定是否僅計算選取區域的頁數。 | (int)nPages |
 | EI\_GET\_COMBINE\_HISTORY | 檢索能顯示是否要在復原記錄中把下個變更與上一個變更合并為一個的標志。 | 不使用。 | (BOOL)bCombine |
 
-_lParam_
+`lParam`
 
 取決于指定的參數。
 

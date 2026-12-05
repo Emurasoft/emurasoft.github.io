@@ -8,11 +8,11 @@ Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_pptPos_
+`pptPos`
 
 スクロールバー位置を格納するための [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 

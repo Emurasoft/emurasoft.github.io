@@ -16,7 +16,7 @@ bSuccess = clipboardData.setData( sDataFormat, sData, [ iPos ] )
 
 ## パラメーター
 
-_sDataFormat_
+`sDataFormat`
 
 設定するクリップボードのフォーマットを文字列で指定します。次の文字列を指定することができます。
 
@@ -26,11 +26,11 @@ _sDataFormat_
 | LineText | 行テキストのフォーマットを指定します。 |
 | BoxText | 箱型テキストのフォーマットを指定します。 |
 
-_sData_
+`sData`
 
 設定するテキストのデータを文字列で指定します。
 
-_iPos_
+`iPos`
 
 任意指定。古いクリップボードのデータを設定したい場合は、クリップボード履歴の位置を指定します。これに 0 を指定するか、または省略すると、現在のデータが設定されます。
 

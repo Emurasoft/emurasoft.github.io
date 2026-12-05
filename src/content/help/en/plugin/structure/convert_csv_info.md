@@ -15,15 +15,15 @@ typedef struct _CONVERT_CSV_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies sizeof( CONVERT\_CSV\_INFO ).
 
-_iDestMode_
+`iDestMode`
 
 Specifies the index of the CSV format you want to convert the current document to. 0 means fixed-width columns format (non-CSV). 1 means the first defined format in the **CSV Formats** page of the **Customize** dialog box (Comma-separated by default).
 
-_nFlags_
+`nFlags`
 
 You can specify a combination of the following values.
 
@@ -34,13 +34,13 @@ You can specify a combination of the following values.
 | CSV_TRUNCATE_UNFIT | Truncates strings if the string length exceeds the column width. |
 | CSV_PROMPT_INVALID | Warns if invalid format detected. |
 
-_nSepCount_
+`nSepCount`
 
-If the current document is a non-CSV document, and if you want to convert the current document of fixed-width columns to a CSV document, this parameter specifies the number of separators, and it must be equal to the size of the array specified in the _pcxSepWidths_ parameter. This parameter is ignored if the current document is a CSV document.
+If the current document is a non-CSV document, and if you want to convert the current document of fixed-width columns to a CSV document, this parameter specifies the number of separators, and it must be equal to the size of the array specified in the `pcxSepWidths` parameter. This parameter is ignored if the current document is a CSV document.
 
-_pcxSepWidths_
+`pcxSepWidths`
 
-Specifies the array of integers representing the widths between separators if the _nSepCount_ parameter is non-zero.
+Specifies the array of integers representing the widths between separators if the `nSepCount` parameter is non-zero.
 
 ## Version
 

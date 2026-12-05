@@ -23,23 +23,23 @@ typedef struct _TOOLBAR_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 このデータ構造体のサイズをバイト数で指定します。TOOLBAR\_INFO メッセージを送信する前に、このフィールドに sizeof(TOOLBAR\_INFO） を設定します。
 
-_hwndRebar_
+`hwndRebar`
 
 EmEditor は、ツール バーが EE\_TOOLBAR\_OPEN メッセージ ハンドラー内で作成されたとき、リバー ウィンドウへのハンドルを保存します。
 
-_hwndClient_
+`hwndClient`
 
 クライアントのツール バー ウィンドウへのハンドルを指定します。
 
-_pszTitle_
+`pszTitle`
 
 ツール バーのタイトル文字列を指定します。
 
-_nMask_
+`nMask`
 
 以下の値の組み合わせを指定します。
 
@@ -57,11 +57,11 @@ _nMask_
 | TIM\_BAND | nBand パラメーターは有効です。 |
 | TIM\_PLUG\_IN\_CMD\_ID | wPlugInCmdID パラメーターは有効です。 |
 
-_nID_
+`nID`
 
 ツールバーの ID を指定します。
 
-_nFlags_
+`nFlags`
 
 ツールバーが閉じた原因を指定します。
 
@@ -70,31 +70,31 @@ _nFlags_
 | 0 | ユーザーによって閉じられます。 |
 | CLOSED\_FRAME\_WINDOW | フレーム ウィンドウが閉じられます。 |
 
-_fStyle_
+`fStyle`
 
 バンドのスタイルを指定するフラグです。ツール バーを非表示にするには RBBS\_HIDDEN を含めます。このパラメーターは REBARBANDINFO 構造体の fStyle パラメーターと同一です。
 
-_cxMinChild_
+`cxMinChild`
 
 子ウィンドウの最小幅をピクセル単位で指定します。このパラメーターは REBARBANDINFO 構造体の cxMinChild パラメーターと同一です。
 
-_cyMinChild_
+`cyMinChild`
 
 子ウィンドウの最小の高さをピクセル単位で指定します。このパラメーターは REBARBANDINFO 構造体の cyMinChild パラメーターと同一です。
 
-_cx_
+`cx`
 
 バンドの長さをピクセル単位で指定します。このパラメーターは REBARBANDINFO 構造体の cx パラメーターと同一です。
 
-_cxIdeal_
+`cxIdeal`
 
 バンドの幅をピクセル単位で指定します。このパラメーターは REBARBANDINFO 構造体の cxIdeal パラメーターと同一です。
 
-_nBand_
+`nBand`
 
 バンドを挿入する位置の 0 から始まる、インデックスを指定します。このパラメーターに -1 を指定すると、リバー コントロールは最後の位置に新しいバンドを追加します。
 
-_wPlugInCmdID_
+`wPlugInCmdID`
 
 プラグインのコマンド ID を指定します。
 

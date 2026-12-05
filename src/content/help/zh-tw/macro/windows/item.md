@@ -16,7 +16,7 @@ wnd = shell.windows.Item( Index )
 
 ## 參數
 
-_Index_
+`Index`
 
 用以 1 為基準的整數指定視窗的索引。
 

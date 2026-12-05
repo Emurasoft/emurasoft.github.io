@@ -20,22 +20,22 @@ typedef struct _BATCH_GREP_INFO {
 
 ## 欄位
 
-_cbSize_
+`cbSize`
 
 指定 sizeof( BATCH\_GREP\_INFO )。
 
-_nBatchCount_
+`nBatchCount`
 
-指定在 _lParam_ 參數中指定的 FIND\_REPLACE\_INFO 結構的數量。
+指定在 `lParam` 參數中指定的 FIND\_REPLACE\_INFO 結構的數量。
 
-_nBatchFlags_
+`nBatchFlags`
 
 指定一個以下值的組合。
 
 |     |     |
 | --- | --- |
 | FLAG\_FIND\_COUNT\_FREQUENCY | 根據結果創建一個常用字串表。必須與 FLAG\_FIND\_EXTRACT 和 FLAG\_FIND\_OUTPUT\_DISPLAY 合用。 |
-| FLAG\_FIND\_IGNORE\_FILES | I忽略由 _pszFilesToIgnore_ 指定的檔案或資料夾。 |
+| FLAG\_FIND\_IGNORE\_FILES | I忽略由 `pszFilesToIgnore` 指定的檔案或資料夾。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路徑的子資料夾中搜索。 |
 | FLAG\_FIND\_REGEX\_BOOST | 使用 Boost.Regex 作為規則運算式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 使用 Onigmo 作為規則運算式引擎，Ruby 語法。 |
@@ -58,32 +58,32 @@ _nBatchFlags_
 | FLAG\_FIND\_LINE\_ONLY | 搜索結果僅顯示包含搜索字串的整行。 |
 | FLAG\_FIND\_MATCHED\_ONLY | 搜索結果僅顯示符合的字串。 |
 
-_nTotalCount_
+`nTotalCount`
 
 返回時，此欄位將接收所有搜索的檔案中符合字串出現的總數。如果不用於取代檔案，則返回值為所有搜索的檔案中包含符合字串的行總數。
 
-_pszFind_
+`pszFind`
 
 指定要搜索的字串。
 
-_pszReplace_
+`pszReplace`
 
 多檔取代時，指定要取代的字串。
 
-_pszPath_
+`pszPath`
 
 指定要搜索的路徑。它可以包括通配符，例如 \\* 和 ?。
 
-_pszBackupPath_
+`pszBackupPath`
 
-當多檔取代時，指定備份資料夾，如果 _nFlags_
+當多檔取代時，指定備份資料夾，如果 `nFlags`
 包括 FLAG\_REPLACE\_BACKUP。
 
-_pszFilesToIgnore_
+`pszFilesToIgnore`
 
-如果 _nFlags_ 包括 FLAG\_FIND\_IGNORE\_FILES，則指定要忽略的檔案或資料夾名稱。它可以包括通配符，例如 \* 和 ?。要指定多個檔案，用分號 (;) 來隔開檔案。
+如果 `nFlags` 包括 FLAG\_FIND\_IGNORE\_FILES，則指定要忽略的檔案或資料夾名稱。它可以包括通配符，例如 \* 和 ?。要指定多個檔案，用分號 (;) 來隔開檔案。
 
-_nCP_
+`nCP`
 
 指定用於打開檔案的程式碼頁。
 
@@ -105,11 +105,11 @@ _nCP_
 | CODEPAGE\_DETECT\_CHARSET | 檢測 HTML/XML Charset。能與另一個值進行組合。 |
 | CODEPAGE\_DETECT\_ALL | 檢測所有程式碼頁。能與另一個值進行組合。 |
 
-_nLimit_
+`nLimit`
 
 當符合數達到此數字時，EmEditor 將停止搜索檔案。 如果指定 0，則 EmEditor 不會停止搜索檔案。
 
-_hr_
+`hr`
 
 此欄位將由結果值填充，其中負值表示錯誤。錯誤值包括以下值。
 

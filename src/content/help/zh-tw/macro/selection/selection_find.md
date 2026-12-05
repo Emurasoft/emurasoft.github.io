@@ -16,11 +16,11 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 
 ## 參數
 
-_strFind_
+`strFind`
 
 指定一個要搜尋的字串。如果指定 eeExFindNumberRange，此字串是以區間表示的數字範圍。
 
-_nFlags_
+`nFlags`
 
 指定一個下列值的組合:
 
@@ -49,7 +49,7 @@ _nFlags_
 | eeFindSaveHistory | 為重複搜尋儲存搜尋過的字串。 |
 | eeFindSelectAll | 選擇所有符合的字串。 |
 
-_nExFlags_
+`nExFlags`
 
 指定一個下列值的組合。但是，eeExFindRegexBoost，eeExFindRegexOnigmo 和 eeExFindRegexOnigmoPerl 中只能指定一個。如果不指定，那么會使用預設的規則運算式引擎。
 

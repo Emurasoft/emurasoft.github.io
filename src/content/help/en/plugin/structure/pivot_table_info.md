@@ -21,23 +21,23 @@ typedef struct _PIVOT_TABLE_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 Specifies sizeof( PIVOT\_TABLE\_INFO ).
 
-_iRow_
+`iRow`
 
 Specifies the index of the column of the CSV document to be extended to the rows in a new pivot table.
 
-_iColumn_
+`iColumn`
 
 Specifies the index of the column of the CSV document to be extended to the columns in a new pivot table.
 
-_iValue_
+`iValue`
 
 Specifies the index of the column of the CSV document to be extended to the values in a new pivot table.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of following values.
 
@@ -51,7 +51,7 @@ Specifies a combination of following values.
 | PIVOT\_FLAG\_TOTAL\_ROW | Displays the total row values. |
 | PIVOT\_FLAG\_TOTAL\_COL | Displays the total column values. |
 
-_nSortRow_
+`nSortRow`
 
 Specifies a combination of sort flags be applied to the row. If this is 0, no sort will be performed.
 
@@ -79,23 +79,23 @@ Specifies a combination of sort flags be applied to the row. If this is 0, no so
 | SORT\_TEXT | Sorts text. |
 | SORT\_WORDS | Sorts strings by the number of words. |
 
-_nSortColumn_
+`nSortColumn`
 
-Specifies a combination of sort flags to be applied to the column. If this is 0, no sort will be performed. The flags are the same as the _nSortRow_ parameter.
+Specifies a combination of sort flags to be applied to the column. If this is 0, no sort will be performed. The flags are the same as the `nSortRow` parameter.
 
-_pszLocale_
+`pszLocale`
 
 Specifies the locale used for sorting, for example: "en-US". If this is empty or omitted, the locale specified in the **Sort** page of the **Customize** dialog box is used.
 
-_pszTotalRowLabel_
+`pszTotalRowLabel`
 
-Specifies the heading label for the total row values. This parameter is used only if PIVOT\_FLAG\_TOTAL\_ROW is specified in the _nFlags_ parameter.
+Specifies the heading label for the total row values. This parameter is used only if PIVOT\_FLAG\_TOTAL\_ROW is specified in the `nFlags` parameter.
 
-_pszTotalColLabel_
+`pszTotalColLabel`
 
-Specifies the heading label for the total column values. This parameter is used only if PIVOT\_FLAG\_TOTAL\_COL is specified in the _nFlags_ parameter.
+Specifies the heading label for the total column values. This parameter is used only if PIVOT\_FLAG\_TOTAL\_COL is specified in the `nFlags` parameter.
 
-_nDecimalPlaces_
+`nDecimalPlaces`
 
 Specifies the decimal places of the values.
 

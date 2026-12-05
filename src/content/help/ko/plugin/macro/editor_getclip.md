@@ -9,23 +9,23 @@ Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags 
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_pszBuf_
+`pszBuf`
 
 텍스트를 수신할 버퍼를 지정합니다.
 
-_cchBuf_
+`cchBuf`
 
 종료된 NULL 문자를 포함한 문자 내 버퍼 크기를 지정합니다.
 
-_iPos_
+`iPos`
 
 클립보드 기록 내 위치를 지정합니다. (UINT) -1이 지정된 경우, 클립보드 기록에서 얻는것보다 실제 클립보드 내용이 검색됩니다.
 
-_nFlags_
+`nFlags`
 
 이 값은 실제 클립보드 유형으로 채워져 있습니다.
 

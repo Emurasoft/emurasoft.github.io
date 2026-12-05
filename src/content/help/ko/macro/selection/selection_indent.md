@@ -16,7 +16,7 @@ document.selection.Indent [ nCount ]
 
 ## 매개 변수
 
-_nCount_
+`nCount`
 
 선택 사항입니다.
 들여쓰기 수준의 수를 지정합니다. 기본 값은 1 입니다.

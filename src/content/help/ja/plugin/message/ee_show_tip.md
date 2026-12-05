@@ -11,7 +11,7 @@ lParam = (LPARAM) (TIP_INFO*) pTipInfo;
 
 ## パラメーター
 
-_nFlags_
+`nFlags`
 
 [TIP\_INFO 構造体](../structure/tip_info) へのポインターを指定します。
 

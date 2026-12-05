@@ -1,6 +1,6 @@
 # ViewToLogical 方法 (Document 对象)
 
-将指定位置的显示坐标转换为逻辑坐标，并检索 [**Point** 对象](../point/index) 中的位置。
+将指定位置的显示坐标转换为逻辑坐标，并检索 [`Point` 对象](../point/index) 中的位置。
 
 ### \[JavaScript\]
 
@@ -16,11 +16,11 @@ point = document.ViewToLogical( x, y )
 
 ## Parameters
 
-_x_
+`x`
 
 指定基于单个的水平（字符）位置。
 
-_y_
+`y`
 
 指定基于单个的垂直（行）位置。
 

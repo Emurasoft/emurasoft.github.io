@@ -16,15 +16,15 @@ popupmenu.Add strText, id, flags
 
 ## 参数
 
-_strText_
+`strText`
 
-指定要显示的文本。如果 eeMenuSeparator 在 _flags_ 参数中被设置，必须指定一个空字符串。
+指定要显示的文本。如果 eeMenuSeparator 在 `flags` 参数中被设置，必须指定一个空字符串。
 
-_id_
+`id`
 
-指定新菜单项目的标识符。Track 方法把标识符作为返回值。如果 eeMenuSeparator 在 _flags_ 参数中被设置，必须指定 0。
+指定新菜单项目的标识符。Track 方法把标识符作为返回值。如果 eeMenuSeparator 在 `flags` 参数中被设置，必须指定 0。
 
-_flags_
+`flags`
 
 指定项目的状态。能指定下列标志。
 

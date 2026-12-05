@@ -10,7 +10,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [EXTRACT\_FREQUENT\_INFO 構造体](../structure/extract_frequent_info) へのポインターを指定します。
 

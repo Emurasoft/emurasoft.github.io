@@ -8,7 +8,7 @@ Editor_CustomBarOpen( HWND hwnd, CUSTOM_BAR_INFO* pCustomBarInfo );
 
 ## 參數
 
-_pCustomBarInfo_
+`pCustomBarInfo`
 
 指標至 [CUSTOM\_BAR\_INFO 結構](../structure/custom_bar_info)。
 

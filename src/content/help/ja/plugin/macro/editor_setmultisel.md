@@ -8,15 +8,15 @@ Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_iSel_
+`iSel`
 
 情報を設定する選択のインデックスを指定します。
 
-_pSelInfo_
+`pSelInfo`
 
 [SEL\_INFO 構造体](../structure/sel_info) へのポインターを指定します。
 

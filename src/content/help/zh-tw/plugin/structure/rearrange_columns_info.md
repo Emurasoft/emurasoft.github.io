@@ -12,15 +12,15 @@ typedef struct _REARRANGE_COLUMNS_INFO {
 
 ## 欄位
 
-_cbSize_
+`cbSize`
 
 指定 sizeof( REARRANGE\_COLUMNS\_INFO )。
 
-_nSize_
+`nSize`
 
-指定在 _piColumn_ 欄位中指定的欄數。
+指定在 `piColumn` 欄位中指定的欄數。
 
-_piColumn_
+`piColumn`
 
 指定一個整數陣列，指示要重新排列的欄的順序。例如，"0, 2, 4" 表示結果將包括原始 CSV 文檔的第一欄、第三欄和第五欄。
 

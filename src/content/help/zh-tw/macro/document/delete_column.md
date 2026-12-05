@@ -16,13 +16,13 @@ document.DeleteColumn iColumn, [ iColumn2 ]
 
 ## 參數
 
-_iColumn1_
+`iColumn1`
 
 指定要刪除的第一欄。
 
-_iColumn2_
+`iColumn2`
 
-指定要刪除的最後一欄。如果省略，只有 _iColumn1_ 指定的欄會被刪除。
+指定要刪除的最後一欄。如果省略，只有 `iColumn1` 指定的欄會被刪除。
 
 ## 範例
 

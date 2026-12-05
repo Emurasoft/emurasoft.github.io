@@ -9,35 +9,35 @@ Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR pszIc
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_pszTempText_
+`pszTempText`
 
 指定你想要作为一个新文档打开的内存上的临时文本。
 
-_pszTitle_
+`pszTitle`
 
 指定新文档的标题。
 
-_pszIconPath_
+`pszIconPath`
 
 指定你想要用作新文档的图标的路径和文件名称。
 
-_pszConfig_
+`pszConfig`
 
 指定新文档应使用的配置名称。
 
-_nEncoding_
+`nEncoding`
 
 指定文件的编码。
 
-_pptInitialCaret_
+`pptInitialCaret`
 
 指定初始光标位置。
 
-_nFlags_
+`nFlags`
 
 指定以下值之一。
 

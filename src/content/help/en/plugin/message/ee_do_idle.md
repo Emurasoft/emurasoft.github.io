@@ -11,7 +11,7 @@ lParam = (LPARAM) 0;
 
 ## Parameters
 
-_bResetTab_
+`bResetTab`
 
 Resets the tab.
 

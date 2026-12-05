@@ -16,11 +16,11 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 
 ## 引数
 
-_filters_
+`filters`
 
 検索文字列やフラグを含む [Filters コレクション](../filters/index) を指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -40,7 +40,7 @@ _nFlags_
 | eeFindSaveHistory | 次の検索用に、検索文字列を保存します。 |
 | eeReplaceAll | すべて一度に置換します。 |
 
-_nExFlags_
+`nExFlags`
 
 次の値の組み合わせを指定します。ただし、eeExFindRegexBoost、eeExFindRegexOnigmo、eeExFindRegexOnigmoPerl は、どれか1個のみ指定できます。どれも指定されない場合には、既定の正規表現エンジンを使用します。
 

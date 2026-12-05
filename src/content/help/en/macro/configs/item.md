@@ -1,6 +1,6 @@
 # Item Property (Configs Collection)
 
-Retrieves the [**Config** object](../config/index) for the configuration of the specified index.
+Retrieves the [`Config` object](../config/index) for the configuration of the specified index.
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ doc = editor.Configs.Item( Index )
 
 ## Parameters
 
-_Index_
+`Index`
 
 Specifies the index of the configuration as a one-based integer.
 

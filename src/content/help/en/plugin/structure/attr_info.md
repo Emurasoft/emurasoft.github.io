@@ -15,15 +15,15 @@ typedef struct _ATTR_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 \[In\] Size of this data structure, in bytes. Set this member to sizeof( ATTR\_INFO ) before sending the [EE\_GET\_ATTR](../message/ee_get_attr) message.
 
-_ptLogical_
+`ptLogical`
 
 \[In\] Specifies the position in the logical coordinate where information should be retrieved.
 
-_nFlags_
+`nFlags`
 
 \[In\] Specifies a combination of the following values.
 
@@ -34,7 +34,7 @@ _nFlags_
 | AI\_NEED\_ATTR\_SUB | Saves the temporary text specified by nID. |
 | AI\_NEED\_ALL | Needs all the above information. |
 
-_nAttr_
+`nAttr`
 
 \[Out\] This member contains one of the following values.
 
@@ -46,11 +46,11 @@ _nAttr_
 | ATTR\_SINGLE\_QUOTE | Inside single quotes. |
 | ATTR\_TAG | Inside a tag. |
 
-_pszConfigScope_
+`pszConfigScope`
 
 \[Out\] This member contains the name of the configuration (scope) at the specified position on the active document if nFlags contains AI\_NEED\_CONFIG\_SCOPE.
 
-_pszConfigDoc_
+`pszConfigDoc`
 
 \[Out\] This member contains the name of the configuration selected for the active document if nFlags contains AI\_NEED\_CONFIG\_DOC.
 

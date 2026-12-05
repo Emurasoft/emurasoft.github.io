@@ -8,15 +8,15 @@ Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_szString_
+`szString`
 
 指定要被追加的字符串。
 
-_nFlags_
+`nFlags`
 
 指定一个下列值的组合。
 

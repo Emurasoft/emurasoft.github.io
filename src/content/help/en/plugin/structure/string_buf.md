@@ -11,11 +11,11 @@ typedef struct _STRING_BUF {
 
 ## Members
 
-_pBuf_
+`pBuf`
 
 Specifies a buffer to retrieve a string.
 
-_cchBuf_
+`cchBuf`
 
 Specifies the size of the buffer in characters.
 

@@ -9,11 +9,11 @@ Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind )
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nFlags_
+`nFlags`
 
 You can specify a combination of the following values.
 
@@ -37,7 +37,7 @@ You can specify a combination of the following values.
 | FLAG\_FIND\_SELECT\_ALL | Selects all matched strings. |
 | FLAG\_FIND\_SEL\_ONLY | Searches only in the selection. |
 
-_szFind_
+`szFind`
 
 Specifies a string to search.
 

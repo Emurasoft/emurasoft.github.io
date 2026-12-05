@@ -9,15 +9,15 @@ Editor_SetSelTypeEx( hwnd, bNeedAlways, nSelType );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_bNeedAlways_
+`bNeedAlways`
 
 如果該參數是 TRUE，您能設置選區狀態的類型即使沒有選取任何文字。如果該參數是 FALSE，SEL\_TYPE\_NONE 將會取消對選擇部分的選取。
 
-_nSelType_
+`nSelType`
 
 您能從如下值中指定一個組合。 However,
 SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX cannot be

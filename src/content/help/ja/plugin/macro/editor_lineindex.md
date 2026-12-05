@@ -8,15 +8,15 @@ Editor_LineIndex( HWND hwnd, BOOL bLogical, UINT_PTR yLine );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_bLogical_
+`bLogical`
 
 論理座標を指定する場合は TRUE を、表示座標を指定する場合は FALSE を指定します。
 
-_yLine_
+`yLine`
 
 行番号を指定します。このパラメーターに (UINT)(-1) を指定すると、現在行 (カーソル位置の行) の番号を指定することになります。
 

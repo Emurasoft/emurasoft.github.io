@@ -9,11 +9,11 @@ Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_pTipInfo_
+`pTipInfo`
 
 Pointer to the [ACTIVE\_STRING\_INFO](../structure/active_string_info) structure.
 

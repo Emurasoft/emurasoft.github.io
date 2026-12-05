@@ -11,11 +11,11 @@ lParam = (LPARAM) (BOOL*) pbChecked;
 
 ## パラメーター
 
-_nCmdID_
+`nCmdID`
 
 実行するIDの [コマンドID](../cmdid/index) を指定します。
 
-_pbChecked_
+`pbChecked`
 
 チェックされた状態を示すBOOL値へのポインターを示します。
 

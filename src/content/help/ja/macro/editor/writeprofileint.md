@@ -16,7 +16,7 @@ editor.WriteProfileInt nKey, strConfig, strEntry, nData
 
 ## パラメーター
 
-_nKey_
+`nKey`
 
 以下の値のいずれかを指定して、キーを指定します。eeRegConfig および eeRegEmEditorPlugin には pszConfig パラメーターが必要です。
 
@@ -30,15 +30,15 @@ _nKey_
 | eeRegEmEditorPlugins | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) または eePlugins.ini\\\[(pszConfig)\] |
 | eeRegEmEditorUsers | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) または eeUsers.ini\\\[(pszConfig)\] |
 
-_strConfig_
+`strConfig`
 
 eeRegConfig、eeRegEmEditorPlugin または eeRegEmEditorUsers が選択されたとき、キーを指定するための追加の文字列を指定します。
 
-_strEntry_
+`strEntry`
 
 取得する値の名前を指定します。
 
-_nData_
+`nData`
 
 保存するデータを指定します。
 

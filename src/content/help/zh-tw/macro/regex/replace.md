@@ -16,11 +16,11 @@ strResult = reg.Replace( strText, strReplace )
 
 ## 參數
 
-_strText_
+`strText`
 
 指定要用規則運算式搜尋的字串。
 
-_strReplace_
+`strReplace`
 
 指定要取代為的字串。
 

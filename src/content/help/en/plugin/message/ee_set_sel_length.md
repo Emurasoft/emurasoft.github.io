@@ -13,7 +13,7 @@ lParam = 0;
 
 ## Parameters
 
-_nLen_
+`nLen`
 
 Specifies the character length of the selection.
 

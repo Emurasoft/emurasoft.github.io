@@ -15,19 +15,19 @@ typedef struct _GET_COLOR_INFO {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 \[In\] Size of this data structure, in bytes. Set this member to sizeof( GET\_COLOR\_INFO ) before sending the [EE\_GET\_COLOR](../message/ee_get_color) message.
 
-_bFind_
+`bFind`
 
 \[in\] Specifies TRUE if retrieving colors for Find, or FALSE if retrieving colors for one of other parts.
 
-_nIndex_
+`nIndex`
 
 \[in\] Specifies the index to retrieve colors. If bFind is FALSE, the index must be less than MAX\_SMART\_COLOR.
 
-_clrText_
+`clrText`
 
 \[out\] This member contains the text color after returning from the [EE\_GET\_COLOR](../message/ee_get_color) message. The value can be an RGB value of the color or one of the following values.
 
@@ -36,7 +36,7 @@ _clrText_
 | DEFAULT\_COLOR | The Windows system color is used. |
 | TRANSPARENT\_COLOR | The color is transparent. |
 
-_clrBack_
+`clrBack`
 
 \[out\] This member contains the background color after returning from the [EE\_GET\_COLOR](../message/ee_get_color) message. The value can be an RGB value of the color or one of the following values.
 
@@ -45,7 +45,7 @@ _clrBack_
 | DEFAULT\_COLOR | The Windows system color is used. |
 | TRANSPARENT\_COLOR | The color is transparent. |
 
-_nAttr_
+`nAttr`
 
 \[out\] This member contains the style after returning from the [EE\_GET\_COLOR](../message/ee_get_color) message. The value is one of the following values.
 

@@ -8,11 +8,11 @@ Editor_DoIdle( HWND hwnd, BOOL bResetTab );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_bResetTab_
+`bResetTab`
 
 重新整理標籤頁。
 

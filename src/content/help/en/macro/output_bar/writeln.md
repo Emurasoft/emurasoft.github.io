@@ -16,7 +16,7 @@ OutputBar.writeln str
 
 ## Parameters
 
-_str_
+`str`
 
 Specifies the string to be appended.
 

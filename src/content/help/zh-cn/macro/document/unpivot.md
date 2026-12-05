@@ -16,19 +16,19 @@ document.Unpivot strSelect, strAttrLabel, strValueLabel, nFooter
 
 ## 参数
 
-_strSelect_
+`strSelect`
 
 指定用于选择要逆透视的列的字符串。例如，"2-5"，"3-"，"1,3,5"。如果该参数为空或省略，则会体现为 "2-"。
 
-_strAttrLabel_
+`strAttrLabel`
 
 指定要创建的属性列的标题标签。
 
-_strValueLabel_
+`strValueLabel`
 
 指定要创建的值列的标题标签。
 
-_nFooter_
+`nFooter`
 
 指定页脚中的行数。页脚行不会被转换。
 

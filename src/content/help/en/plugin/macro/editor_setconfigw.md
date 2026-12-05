@@ -8,11 +8,11 @@ Editor_SetConfigW( HWND hwnd, LPCWSTR szConfigName );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_szConfigName_
+`szConfigName`
 
 Specifies a configuration by a Unicode string.
 

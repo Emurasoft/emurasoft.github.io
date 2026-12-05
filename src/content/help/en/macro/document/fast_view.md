@@ -18,7 +18,7 @@ document.FastView = bFastView
 
 ## Remarks
 
-Setting this property to **true** reopens the document in Fast View mode, and setting it to **false** reopens the document in normal mode, the same as the **Fast View** command. Nothing happens if the document is already in the specified mode.
+Setting this property to `true` reopens the document in Fast View mode, and setting it to `false` reopens the document in normal mode, the same as the **Fast View** command. Nothing happens if the document is already in the specified mode.
 
 This property can be set only for the active document. Setting this property fails if the document cannot be switched to the specified mode, for example, if the document is untitled.
 

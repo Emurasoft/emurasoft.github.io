@@ -11,15 +11,15 @@ lParam = lParam;
 
 ## 參數
 
-_hwndView_
+`hwndView`
 
 EmEditor 視圖的視窗控制代碼。
 
-_wParam_
+`wParam`
 
 第一個參數。該參數的含義取決于外掛程式。
 
-_lParam_
+`lParam`
 
 第二個外掛程式。該參數的含義取決于外掛程式。
 

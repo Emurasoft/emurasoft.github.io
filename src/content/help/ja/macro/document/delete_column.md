@@ -16,11 +16,11 @@ document.DeleteColumn iColumn, [ iColumn2 ]
 
 ## パラメーター
 
-_iColumn1_
+`iColumn1`
 
 削除する最初の列を指定します。
 
-_iColumn2_
+`iColumn2`
 
 削除する最後の列を指定します。省略すると iColumn1 で指定された 1列のみが削除されます。
 

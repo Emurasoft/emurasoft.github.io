@@ -16,11 +16,11 @@ list.Add nKey, nFlags, nCommand
 
 ## パラメーター
 
-_nKey_
+`nKey`
 
 追加するアイテムのキーを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値の組み合わせを指定します。
 
@@ -31,7 +31,7 @@ _nFlags_
 | eeCtrl | CTRL キーを押しながら、指定するキーを押すことを示します。 |
 | eeAlt | ALT キーを押しながら、指定するキーを押すことを示します。 |
 
-_nCommand_
+`nCommand`
 
 追加するアイテムのコマンド  ID を指定します。
 

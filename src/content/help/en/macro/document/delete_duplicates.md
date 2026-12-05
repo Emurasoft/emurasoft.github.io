@@ -16,11 +16,11 @@ nCount = document.DeleteDuplicates( [ strColumns, [ flags ] ] )
 
 ## Parameters
 
-_strColumns_
+`strColumns`
 
 Specifies a string containing one-based indexes of columns separated by commas if a CSV document is active. For instance, "1,3,5" means the column 1, 3, and 5. The specified columns are inspected while deleting or bookmarking duplicates. If the string is empty, the whole lines are inspected. This value must be empty if a non-CSV document is active. If this is omitted, the whole lines are inspected.
 
-_flags_
+`flags`
 
 Specifies a combination of the following values. If this is omitted, no flags are specified.
 

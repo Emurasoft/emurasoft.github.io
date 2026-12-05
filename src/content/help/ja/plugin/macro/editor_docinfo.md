@@ -9,15 +9,15 @@ Editor_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
 
 ## パラメーター
 
-_nCmd_
+`nCmd`
 
 取得または設定する情報の種類を指定します。指定できるコマンドの一覧は、 [EE\_INFO メッセージ](../message/ee_info) を参照してください。
 
-_iDoc_
+`iDoc`
 
 操作対象のドキュメントの 0 を基底とするインデックスを指定します。-1 を指定すると、現在アクティブなドキュメントが操作対象になります。
 
-_lParam_
+`lParam`
 
 nCmd によって意味が異なります。
 

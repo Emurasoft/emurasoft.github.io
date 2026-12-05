@@ -11,7 +11,7 @@ lParam = (LPARAM) (RUN_MACRO_INFO*) pRMI;
 
 ## Parameters
 
-_pRMI_
+`pRMI`
 
 Pointer to the [RUN\_MACRO\_INFO](../structure/run_macro_info) structure.
 

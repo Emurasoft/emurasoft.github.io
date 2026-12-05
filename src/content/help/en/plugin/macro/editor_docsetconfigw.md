@@ -8,15 +8,15 @@ Editor_SetConfigW( HWND hwnd, int iDoc, LPCWSTR szConfigName );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_iDoc_
+`iDoc`
 
 Specifies the index of the target document. If -1 is specified, the currently active document will be targeted.
 
-_szConfigName_
+`szConfigName`
 
 Specifies a configuration by a Unicode string.
 

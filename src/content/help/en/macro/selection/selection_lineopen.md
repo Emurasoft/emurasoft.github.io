@@ -16,7 +16,7 @@ document.selection.LineOpen [ bAbove ]
 
 ## Parameters
 
-_bAbove_
+`bAbove`
 
 Optional. If true is specified, inserts a new line at the start of the
 current line. If false is specified, inserts a new line at the end of the current

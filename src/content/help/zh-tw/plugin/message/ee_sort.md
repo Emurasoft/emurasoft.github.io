@@ -10,7 +10,7 @@ lParam = (LPARAM) (SORT_INFO*) pSortInfo;
 
 ## 參數
 
-_pSortInfo_
+`pSortInfo`
 
 指向 [SORT\_INFO](../structure/sort_info) 結構。
 

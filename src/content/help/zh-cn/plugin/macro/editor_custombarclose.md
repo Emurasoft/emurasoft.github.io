@@ -8,11 +8,11 @@ Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nCustomBarID_
+`nCustomBarID`
 
 指定要关闭的自定义分栏。这会是 Editor\_CustomBarOpen 内联函数的返回值。
 

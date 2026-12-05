@@ -11,7 +11,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pFilterInfo_
+`pFilterInfo`
 
 [EXEC\_PLUGIN\_INFO 構造体](../structure/exec_plugin_info) へのポインターを指定します。
 

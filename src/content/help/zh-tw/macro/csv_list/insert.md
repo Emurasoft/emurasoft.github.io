@@ -16,11 +16,11 @@ list.Insert Index, obj
 
 ## 參數
 
-_Index_
+`Index`
 
 將項目的索引指定為基於 1 的整數。
 
-_obj_
+`obj`
 
 指定一個項目。
 

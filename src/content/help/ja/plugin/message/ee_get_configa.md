@@ -15,11 +15,11 @@ lParam = (LPARAM) (LPSTR) szConfigName;
 
 ## パラメーター
 
-_iDoc_
+`iDoc`
 
 対象となる文書のインデックスを指定します。wParam の上位ワードには 1 を基底とするインデックスを指定します。wParam の上位ワードが 0 の場合、現在アクティブな文書を対象とします。
 
-_szConfigName_
+`szConfigName`
 
 設定の名前を取得するバッファーを指定します。バッファーは、ヌル文字 ('\\0') を含めて MAX\_CONFIG\_NAME の長さを確保します。
 

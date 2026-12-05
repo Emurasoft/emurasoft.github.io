@@ -12,12 +12,12 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 ## Parameters
 
-_pLoadFileInfo_
+`pLoadFileInfo`
 
 Pointer to a [LOAD\_FILE\_INFO](../structure/load_file_info) structure. If this parameter is NULL, EE\_INSERT\_FILEW will
 open a file by a method predefined by the properties.
 
-_szFileName_
+`szFileName`
 
 Specifies a full path file name. If a non-existing file is specified, EE\_INSERT\_FILEW
 will fail.

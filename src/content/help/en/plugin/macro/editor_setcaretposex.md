@@ -9,11 +9,11 @@ BOOL bExtend );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nLogical_
+`nLogical`
 
 Specifies one of the following values.
 
@@ -27,13 +27,13 @@ Specifies one of the following values.
 | POS\_SCROLL\_DONT\_CARE | The cursor position becomes where the scrolling becomes minimum. |
 | POS\_SCROLL\_TOP | The cursor position becomes the top of the window. |
 
-_pptPos_
+`pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specified the cursor position.
 
-_bExtend_
+`bExtend`
 
-Determines whether to extend the current selection. If _bExtend_ is
+Determines whether to extend the current selection. If `bExtend` is
 TRUE, then the active end of the selection moves to the location while the
 anchor end remains where it is. Otherwise, both ends are moved to the
 specified location.

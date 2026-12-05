@@ -8,11 +8,11 @@ nLen = Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nMaxLen_
+`nMaxLen`
 
 Specifies the maximum length. If the length exceeds this value, this value is returned.
 

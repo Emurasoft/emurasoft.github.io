@@ -11,7 +11,7 @@ lParam = 0;
 
 ## 參數
 
-_bModified_
+`bModified`
 
 TRUE，把狀態變更為修改過，或 FALSE，把狀態變更為未經修改。
 

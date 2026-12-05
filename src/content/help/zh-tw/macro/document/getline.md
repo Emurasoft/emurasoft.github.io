@@ -16,11 +16,11 @@ str = document.GetLine( yLine [, nFlags ] )
 
 ## 參數
 
-_yLine_
+`yLine`
 
 指定要一個檢索的文字的行號。Specifies a line number of the text to retrieve.
 
-_nFlags_
+`nFlags`
 
 可選項。您能從如下值中指定一個組合。如果您不指定任何值，EmEditor 會預設指定沒有返回代碼的邏輯坐標。
 

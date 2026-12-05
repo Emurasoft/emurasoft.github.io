@@ -10,13 +10,13 @@ lParam = 0;
 
 ## Parameters
 
-_pUNI_
+`pUNI`
 
 Specifies the pointer to the [UNICODE\_NAME\_INFO structure](../structure/unicode_name_info).
 
 ## Return Values
 
-If _cchBuf_ field of the UNICODE\_NAME\_INFO structure is zero, the return value is the required size, in characters,
+If `cchBuf` field of the UNICODE\_NAME\_INFO structure is zero, the return value is the required size, in characters,
 for a buffer that can receive the text.
 
 ## Version

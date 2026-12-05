@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCWSTR) szFindReplace;
 
 ## 매개 변수
 
-_nFlags_
+`nFlags`
 
 다음의 값들의 결합을 지정할 수 있습니다.
 
@@ -28,7 +28,7 @@ _nFlags_
 | FLAG\_REPLACE\_ALL | 모드 항목을 대체합니다. |
 | FLAG\_REPLACE\_SEL\_ONLY | FLAG\_REPLACE\_ALL로 지정되었을 때 선택 영역 내에서만 대체합니다. |
 
-_szFindReplace_
+`szFindReplace`
 
 검색할 문자열과 대체할 문자열을 지정합니다. 검색할 문자열과 대체할 문자열 순서대로 지정해야만 하며,
 null 문자 ('\\0')는 반드시 둘 사이에 삽입되어야만 합니다.

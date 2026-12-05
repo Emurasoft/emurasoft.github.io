@@ -9,11 +9,11 @@ Editor_Help( HWND hwnd, LPCTSTR szPageURL );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_szString_
+`szString`
 
 表示するヘルプのページのURLを指定します。
 

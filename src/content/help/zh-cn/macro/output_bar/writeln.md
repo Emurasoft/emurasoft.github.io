@@ -16,7 +16,7 @@ OutputBar.writeln str
 
 ## 参数
 
-_str_
+`str`
 
 指定要追加的字符串。
 

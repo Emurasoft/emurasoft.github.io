@@ -1,6 +1,6 @@
 # Item 屬性 (CsvList 集合)
 
-檢索指定索引的 [**Csv** 對象](../csv/index)。
+檢索指定索引的 [`Csv` 對象](../csv/index)。
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ doc = editor.CsvList.Item( Index )
 
 ## 範例
 
-_Index_
+`Index`
 
 將 Csv 對象的索引指定為基於 1 的整數。
 

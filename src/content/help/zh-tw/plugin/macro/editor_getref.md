@@ -8,11 +8,11 @@ Editor_GetRef( HWND hwnd, ATOM atom );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_atom_
+`atom`
 
 指定一個指定外掛程式檔案名的 atom。
 

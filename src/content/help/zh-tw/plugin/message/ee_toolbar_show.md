@@ -10,11 +10,11 @@ EE_TOOLBAR_SHOW
 
 ## 參數
 
-_nToolbarID_
+`nToolbarID`
 
 指定要關閉的工具列。這會是 EE\_TOOLBAR\_OPEN 消息的返回值。
 
-_bVisible_
+`bVisible`
 
 指定 TRUE 如果要顯示工具列，或 FALSE，如果要隱藏工具列。
 

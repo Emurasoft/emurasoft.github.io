@@ -11,7 +11,7 @@ lParam = (LPARAM) (LPCSTR) szStatus;
 
 ## Parameters
 
-_szStatus_
+`szStatus`
 
 Specifies a message text to be displayed on the status bar.
 

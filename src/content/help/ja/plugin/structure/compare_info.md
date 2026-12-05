@@ -14,11 +14,11 @@ typedef struct _COMPARE_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 この構造体のサイズ、sizeof( COMPARE\_INFO ) を指定します。
 
-_flags_
+`flags`
 
 次の値を組み合わせて指定します。
 
@@ -54,15 +54,15 @@ _flags_
 | COMPARE\_TILE\_HORZ | 文書を上下に並べます。 |
 | COMPARE\_TILE\_VERT | 文書を左右に並べます。 |
 
-_pszDocument1_
+`pszDocument1`
 
 第1文書を特定する文字列を指定します。この値は、ファイル名、完全パスの付いたファイル名、またはコロン (:) で始まる現在のグループ内の文書のインデックスになります。例えば、"filename.csv"、"C:\\data\\filename.csv"、または ":2" と指定することができます。
 
-_pszDocument2_
+`pszDocument2`
 
 第2文書を特定する文字列を指定します。この値のフォーマットは strDocument1 と同じです。
 
-_pszResultFileName_
+`pszResultFileName`
 
 flags フィールドに COMPARE\_GENERATE\_REPORT が指定されていると、EmEditor は比較のレポートを指定するファイル名で保存します。
 

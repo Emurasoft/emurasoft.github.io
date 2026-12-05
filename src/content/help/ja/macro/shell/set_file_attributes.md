@@ -16,11 +16,11 @@ shell.SetFileAttributes strFile, nAttr
 
 ## パラメーター
 
-_strFile_
+`strFile`
 
 属性を設定するファイルまたはフォルダーの完全パス。
 
-_nAttr_
+`nAttr`
 
 次の値の組み合わせを指定します。
 

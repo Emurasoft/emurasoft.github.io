@@ -8,7 +8,7 @@ Editor_GetSelType( HWND hwnd );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 

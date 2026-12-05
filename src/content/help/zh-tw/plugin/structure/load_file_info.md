@@ -19,11 +19,11 @@ typedef struct _LOAD_FILE_INFO_EX {
 
 ## Fields
 
-_cbSize_
+`cbSize`
 
 一定是 sizeof(LOAD\_FILE\_INFO\_EX)。
 
-_nCP_
+`nCP`
 
 按檔案被打開的方式指定一個代碼頁。
 
@@ -41,23 +41,23 @@ _nCP_
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 從日文 Shift JIS、JIS、EUC 轉換。 |
 | Others | 您能通過系統使用的所有代碼頁。 |
 
-_bDetectUnicode_
+`bDetectUnicode`
 
 如果 TRUE，Unicode 會被偵測。
 
-_bDetectAll_
+`bDetectAll`
 
 如果 TRUE，所有代碼頁會被偵測。
 
-_bDetectCharset_
+`bDetectCharset`
 
 如果 TRUE，HTML/XML Charset 會被偵測。
 
-_bDetectUTF8_
+`bDetectUTF8`
 
 如果 TRUE，UTF-8 會被偵測。
 
-_nFlags_
+`nFlags`
 
 從如下值中指定一個組合。
 

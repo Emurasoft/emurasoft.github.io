@@ -8,15 +8,15 @@ Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCaret =
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nEditID_
+`nEditID`
 
 指定你想要激活的临时文本的 ID。S
 
-_pptInitialCaret_
+`pptInitialCaret`
 
 指定初始光标位置。
 

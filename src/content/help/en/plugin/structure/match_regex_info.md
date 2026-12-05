@@ -16,11 +16,11 @@ typedef struct _MATCH_REGEX_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 \[in\] Size of this data structure, in bytes. Set this member to sizeof( MATCH\_REGEX\_INFO ) before sending the EE\_MATCH\_REGEX message.
 
-_nFlags_
+`nFlags`
 
 \[in\] Specifies a combination of the following values.
 
@@ -28,23 +28,23 @@ _nFlags_
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches cases. |
 
-_pszRegex_
+`pszRegex`
 
 \[in\] Specifies a regular expression to search for.
 
-_pszText_
+`pszText`
 
 \[in\] Specifies a string to search.
 
-_pszReplace_
+`pszReplace`
 
 \[in\] Specifies a replace expression.
 
-_pszResult_
+`pszResult`
 
 \[out\] Specifies a pointer to the buffer to receive the replaced string.
 
-_cchResult_
+`cchResult`
 
 \[in\] Specifies the size of the buffer in characters.
 

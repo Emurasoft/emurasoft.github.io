@@ -14,23 +14,23 @@ typedef struct _CUSTOM_BAR_INFO {
 
 ## フィールド
 
-_cbSize_
+`cbSize`
 
 \[入力\] sizeof( CUSTOM\_BAR\_INFO ) を指定します。
 
-_hwndCustomBar_
+`hwndCustomBar`
 
 \[出力\] 成功すると、カスタム バー ウィンドウへのハンドルが格納されます。
 
-_hwndClient_
+`hwndClient`
 
 \[入力\] クライアント ウィンドウへのハンドルを指定します。
 
-_pszTitle_
+`pszTitle`
 
 \[入力\] カスタム バーのタイトル文字列を指定します。
 
-_iPos_
+`iPos`
 
 \[入力\] カスタム バーの初期状態の位置を下記の中から選択して指定します。
 

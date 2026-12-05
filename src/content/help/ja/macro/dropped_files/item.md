@@ -16,7 +16,7 @@ str = DroppedFiles.Item( Index )
 
 ## パラメーター
 
-_Index_
+`Index`
 
 ドロップされたファイルのインデックスを 1 から始まる整数として指定します。
 

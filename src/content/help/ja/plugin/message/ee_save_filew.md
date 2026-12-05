@@ -15,11 +15,11 @@ lParam = (LPARAM) (LPWSTR) szFileName;
 
 ## パラメーター
 
-_bReplace_
+`bReplace`
 
 名前をつけて保存する場合は TRUE を、コピーを保存する場合は FALSE を指定します。
 
-_szFileName_
+`szFileName`
 
 保存するファイル名をフルパスで指定します。
 

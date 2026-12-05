@@ -8,11 +8,11 @@ Editor_GetLines( HWND hwnd, int nLogical );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nLogical_
+`nLogical`
 
 Specifies one of the following Values.
 

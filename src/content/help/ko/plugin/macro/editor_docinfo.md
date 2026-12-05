@@ -9,14 +9,14 @@ Editor_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
 
 ## 매개 변수
 
-_nCmd_
+`nCmd`
 
 검색하거나 설정할 매개 변수를 지정합니다.
 이 매개 변수는 다음 테이블 값들 중 하나가 될 수 있습니다.
 
 |     |     |     |     |
 | --- | --- | --- | --- |
-| **nCmd** | **의미** | **lParam** | **Return 값** |
+| `nCmd` | **의미** | **lParam** | **Return 값** |
 | EI\_GET\_ENCODE | 파일을 저장할 인코딩 방법을 검색합니다. | 사용되지 않습니다. | (int)nCP<br> 인코딩 방법. |
 | EI\_SET\_ENCODE | 파일을 저장할 인코딩 방법을 설정합니다. | (UINT)nCP<br> 값이 CODEPAGE\_로 시작하는 인코딩 방법을 지정합니다. | 사용되지 않습니다. |
 | EI\_GET\_SIGNATURE | 서명 유니코드/UTF-8 파일인지 여부를 검색합니다. | 사용되지 않습니다. | (BOOL)bSignature<br> 서명에 TRUE |
@@ -70,11 +70,11 @@ _nCmd_
 | EI\_GET\_RES\_DLL\_INSTANCE | 리소스 DLL의 인스턴스 핸들을 검색합니다. | 사용되지 않습니다. | (HINSTANCE)hinstRes<br> 리소스 DLL의 인스턴스 핸들을 반환합니다.. |
 | EI\_GET\_CMD\_LIST\_SIZE | 지정된 다중-메뉴 명령에 사용 가능한 항목의 수를 검색합니다. | 다중-메뉴 comman ID의 첫번째 항목입니다. | (int)nCount<br>사용 가능한 항목의 수를 반환합니다. |
 
-_iDoc_
+`iDoc`
 
 대상 문서의 0으로 시작하는 인덱스를 지정합니다. -1이 지정된 경우, 현재 활성화 중인 문서가 대상으로 지정됩니다.
 
-_lParam_
+`lParam`
 
 지정된 매개 변수에 의해 결정됩니다.
 

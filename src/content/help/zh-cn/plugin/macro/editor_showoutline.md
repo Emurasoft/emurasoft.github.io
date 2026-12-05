@@ -8,11 +8,11 @@ Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nFlags_
+`nFlags`
 
 指定下列值之一。
 

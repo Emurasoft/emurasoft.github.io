@@ -16,15 +16,15 @@ str = document.GetCell( yLine, iColumn, flags )
 
 ## 參數
 
-_yLine_
+`yLine`
 
 指定要檢索的文字的行號。
 
-_iColumn_
+`iColumn`
 
 指定要檢索的文字的列索引。
 
-_flags_
+`flags`
 
 指定下列值之一。
 

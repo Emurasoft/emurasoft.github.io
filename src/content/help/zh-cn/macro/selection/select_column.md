@@ -16,7 +16,7 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 ## 参数
 
-_nFlags_
+`nFlags`
 
 指定 0 或下列值：
 

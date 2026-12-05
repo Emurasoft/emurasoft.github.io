@@ -16,7 +16,7 @@ wnd = shell.windows.Item( Index )
 
 ## パラメーター
 
-_Index_
+`Index`
 
 ウィンドウのインデックスを 1 を基底とする整数で指定します。
 

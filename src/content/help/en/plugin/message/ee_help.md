@@ -11,7 +11,7 @@ wParam = 0
 
 ## Parameters
 
-_szPageURL_
+`szPageURL`
 
 Specifies the URL of the Help page to display.
 

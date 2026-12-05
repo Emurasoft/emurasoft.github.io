@@ -9,11 +9,11 @@ Editor_Help( HWND hwnd, LPCTSTR szPageURL );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_szPageURL_
+`szPageURL`
 
 指定要显示的帮助页面的 URL。
 

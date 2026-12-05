@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCWSTR) szConfigName;
 
 ## Parameters
 
-_szConfigName_
+`szConfigName`
 
 Specifies the name of a configuration to be reloaded.
 

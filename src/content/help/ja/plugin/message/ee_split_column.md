@@ -10,7 +10,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pInfo_
+`pInfo`
 
 [SPLIT\_COLUMN\_INFO 構造体](../structure/split_column_info) へのポインターを指定します。
 

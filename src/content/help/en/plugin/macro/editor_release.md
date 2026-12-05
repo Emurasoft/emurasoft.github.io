@@ -8,11 +8,11 @@ Editor_Release( HWND hwnd, HINSTANCE hInstance );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_hInstance_
+`hInstance`
 
 Specifies the instance handle for the plug-in.
 

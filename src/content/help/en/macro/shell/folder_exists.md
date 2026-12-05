@@ -16,7 +16,7 @@ b = shell.FolderExists( strFolder )
 
 ## Parameters
 
-_strFolder_
+`strFolder`
 
 The name of the folder whose existance is to be determined.
 

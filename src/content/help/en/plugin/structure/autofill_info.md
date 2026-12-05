@@ -16,27 +16,27 @@ typedef struct _AUTOFILL_INFO {
 
 ## Members
 
-_cbSize_
+`cbSize`
 
 Size of this data structure, in bytes. Set this member to sizeof( AUTOFILL\_INFO ) before sending the [EE\_AUTOFILL](../message/ee_autofill) message.
 
-_ptSrcCellStart_
+`ptSrcCellStart`
 
 Specifies the starting position of the source cells.
 
-_ptSrcCellEnd_
+`ptSrcCellEnd`
 
 Specifies the ending position of the source cells.
 
-_ptDestCellStart_
+`ptDestCellStart`
 
 Specifies the starting position of the destination cells.
 
-_ptDestCellEnd_
+`ptDestCellEnd`
 
 Specifies the ending position of the destination cells.
 
-_dwFlags_
+`dwFlags`
 
 Specifies a combination of the following values.
 
@@ -49,9 +49,9 @@ Specifies a combination of the following values.
 | FLAG\_FILL\_DONT\_OVERWRITE | The AutoFill action will not overwrite the existing cells in the target range. Cannot combine with FLAG\_FILL\_FLASH. |
 | FLAG\_FILL\_REPEAT | The AutoFill action will be repeated with the new value on a non-empty cell. Cannot combine with FLAG\_FILL\_FLASH. |
 
-_nIncrement_
+`nIncrement`
 
-Specifies the number of increment for a series if only one cell is specified for the source range and if **FLAG\_FILL\_SERIES** is specified for the _dwFlags_ member.
+Specifies the number of increment for a series if only one cell is specified for the source range and if **FLAG\_FILL\_SERIES** is specified for the `dwFlags` member.
 
 ## Version
 

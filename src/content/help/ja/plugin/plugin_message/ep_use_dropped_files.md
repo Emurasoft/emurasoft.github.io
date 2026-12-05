@@ -11,7 +11,7 @@ lParam = 0;
 
 ## パラメーター
 
-_hwndView_
+`hwndView`
 
 EmEditor ビューのウィンドウ ハンドルが格納されています。
 

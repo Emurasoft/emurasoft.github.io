@@ -16,15 +16,15 @@ popupmenu.Add strText, id, flags
 
 ## 參數
 
-_strText_
+`strText`
 
-指定要顯示的文字。如果 eeMenuSeparator 在 _flags_ 參數中被設置，必須指定一個空字串。
+指定要顯示的文字。如果 eeMenuSeparator 在 `flags` 參數中被設置，必須指定一個空字串。
 
-_id_
+`id`
 
-指定新功能表項目的識別項。Track 方法把識別項作為返回值。如果 eeMenuSeparator 在 _flags_ 參數中被設置，必須指定 0。
+指定新功能表項目的識別項。Track 方法把識別項作為返回值。如果 eeMenuSeparator 在 `flags` 參數中被設置，必須指定 0。
 
-_flags_
+`flags`
 
 指定項目的狀態。能指定下列標志。
 

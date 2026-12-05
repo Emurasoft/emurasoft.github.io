@@ -11,11 +11,11 @@ typedef struct _STRING_BUF {
 
 ## フィールド
 
-_pBuf_
+`pBuf`
 
 文字列を取得するバッファーを指定します。
 
-_cchBuf_
+`cchBuf`
 
 バッファーのサイズを文字数で指定します。
 

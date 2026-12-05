@@ -10,7 +10,7 @@ lParam = (LPARAM) (LPCWSTR) szCurrDir;
 
 ## 参数
 
-_szCurrDir_
+`szCurrDir`
 
 指定当前目录。该信息是必需的如果文本含有一个只能从当前目录上跳转的、可点击的相对路径。
 

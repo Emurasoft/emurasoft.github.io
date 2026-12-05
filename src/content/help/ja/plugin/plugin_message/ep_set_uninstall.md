@@ -11,15 +11,15 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 ## パラメーター
 
-_hwndParent_
+`hwndParent`
 
 プラグインの設定ダイアログ ボックスのウィンドウ ハンドルが格納されています。
 
-_pszUninstallCommand_
+`pszUninstallCommand`
 
 戻り値に UNINSTALL\_RUN\_COMMAND を指定する場合、実行するファイルの完全パスを指定します。
 
-_pszUninstallParam_
+`pszUninstallParam`
 
 戻り値に UNINSTALL\_RUN\_COMMAND を指定する場合、実行するファイルのパラメーターを指定します。
 

@@ -11,11 +11,11 @@ typedef struct _COLUMN_INFO {
 
 ## Fields
 
-_iCol_
+`iCol`
 
 Specifies the column to be sorted.
 
-_nFlags_
+`nFlags`
 
 Specifies a combination of the following values.
 

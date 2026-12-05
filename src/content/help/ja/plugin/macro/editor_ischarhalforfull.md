@@ -11,23 +11,23 @@
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_ch_
+`ch`
 
 (1) The Unicode character to be queried expressed as a UTF-16 character value.
 
-_nScaler_
+`nScaler`
 
 (2) The Unicode character to be queried expressed as a scaler value.
 
-_pStr_
+`pStr`
 
 (3) The UTF-16 string to be queried.
 
-_cchStr_
+`cchStr`
 
 (3) The length of the string in UTF-16 characters to be queried.
 

@@ -8,11 +8,11 @@ Editor_SetConfigW( HWND hwnd, LPCWSTR szConfigName );
 
 ## 매개 변수
 
-_hwnd_
+`hwnd`
 
 보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
 
-_szConfigName_
+`szConfigName`
 
 유니코드 문자열로 구성을 지정합니다.
 

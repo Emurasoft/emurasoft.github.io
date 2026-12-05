@@ -20,7 +20,7 @@ object.LineColumnMode = nMode
 
 ## Parameters
 
-_nMode_
+`nMode`
 
 Select from the following values.
 

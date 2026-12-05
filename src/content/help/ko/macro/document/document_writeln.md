@@ -16,7 +16,7 @@ document.writeln str
 
 ## 매개 변수
 
-_str_
+`str`
 
 삽입 또는 덮어 쓰기 할 문자열을 지정합니다.
 

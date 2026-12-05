@@ -8,11 +8,11 @@ Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値のいずれかを指定します。
 

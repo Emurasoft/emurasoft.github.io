@@ -16,19 +16,19 @@ document.SetColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines )
 
 ## 参数
 
-_iColumn_
+`iColumn`
 
 指定列的索引。
 
-_strInsert_
+`strInsert`
 
 指定要设置的字符串。字符串可以用在 strDelimiter 指定的分隔符分隔开。
 
-_strDelimiter_
+`strDelimiter`
 
 指定用于 strInsert 中分隔字符串的分隔符。如果空着或省略该参数，同样的字符串会用于列中的每一个单元格上。
 
-_flags_
+`flags`
 
 指定下列值之一。
 
@@ -38,11 +38,11 @@ _flags_
 | eeDontQuote | 不做上述过程。 |
 | eeAlwaysQuote | 总是添加引号。 |
 
-_yTop_
+`yTop`
 
 指定要设置的第一行的行号。如果省略，会默认为文件的首行。
 
-_yLines_
+`yLines`
 
 指定要设置的行的行数。如果为零或省略，则不指定限制。
 

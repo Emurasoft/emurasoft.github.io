@@ -9,11 +9,11 @@ Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_hInstance_
+`hInstance`
 
 Specifies the Plug-in instance handle.
 

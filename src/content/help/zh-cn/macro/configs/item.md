@@ -1,6 +1,6 @@
 # Item 属性 (Configs 集合)
 
-为指定索引的配置检索 [**Config** 对象](../config/index)。
+为指定索引的配置检索 [`Config` 对象](../config/index)。
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ doc = editor.Configs.Item( Index )
 
 ## 参数
 
-_Index_
+`Index`
 
 把配置索引指定为以 1 为基准的整数。
 

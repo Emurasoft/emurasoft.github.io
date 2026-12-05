@@ -12,14 +12,14 @@ lParam = (LPARAM) (LPSTR) szFileName;
 
 ## Parameters
 
-_bReplace_
+`bReplace`
 
 Specifies TRUE if the text will be saved by a specified name, and the
 file name EmEditor holds. The title shown on the EmEditor Window will be
 changed. Specifies FALSE if the copy of the text is saved, and the file name
 EmEditor holds will not be changed.
 
-_szFileName_
+`szFileName`
 
 Specifies a full path file name in bytes.
 

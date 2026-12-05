@@ -11,7 +11,7 @@ lParam = (LPARAM) 0;
 
 ## 参数
 
-_bResetTab_
+`bResetTab`
 
 重置标签。
 

@@ -16,11 +16,11 @@ strAnswer =prompt( strMessage, strDefault )
 
 ## 매개 변수
 
-_strMessage_
+`strMessage`
 
 표시할 메시지를 지정합니다.
 
-_strDefault_
+`strDefault`
 
 텍스트 박스에 표시될 기본 문자열을 지정합니다.
 

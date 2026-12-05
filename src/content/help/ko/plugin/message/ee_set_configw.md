@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCWSTR) szConfigName;
 
 ## 매개 변수
 
-_szConfigName_
+`szConfigName`
 
 유니코드 문자열로 구성을 지정합니다.
 

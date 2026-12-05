@@ -9,15 +9,15 @@ Editor_DocInfoEx( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
 
 ## 參數
 
-_nCmd_
+`nCmd`
 
 指定要檢索或設定的參數。命令條目請參考 [EE\_INFO](../message/ee_info) 消息。
 
-_hDoc_
+`hDoc`
 
 指定目標文件的控點。如果指定 NULL，則目前使用中的文件將成為目標。根據 nCmd，也有可能不使用此參數。
 
-_lParam_
+`lParam`
 
 取決於指定的參數。
 

@@ -8,11 +8,11 @@ Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocumen
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nFlags_
+`nFlags`
 
 指定以下值的組合。
 
@@ -48,15 +48,15 @@ _nFlags_
 | COMPARE\_TILE\_HORZ | 水平平鋪檔案。 |
 | COMPARE\_TILE\_VERT | 垂直平鋪檔案。 |
 
-_pszDocument1_
+`pszDocument1`
 
 指定用於標識第一個文檔的字串。該值可以是檔案名，帶完整路徑的檔案名或一個冒號 (:) 后跟目前的組中的文檔索引。 例如，"filename.csv"，"C:\\data\\filename.csv"，或 ":2"。
 
-_pszDocument2_
+`pszDocument2`
 
 指定用於標識第二個文檔的字串。該值的格式與 strDocument1 相同。
 
-_pszResultFileName_
+`pszResultFileName`
 
 如果在 nFlags 參數中指定了 COMPARE\_GENERATE\_REPORT，EmEditor 會用指定的檔案名儲存比較報告。
 

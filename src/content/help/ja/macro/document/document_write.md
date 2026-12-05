@@ -16,7 +16,7 @@ document.write str
 
 ## 引数
 
-_str_
+`str`
 
 挿入、または上書きする文字列を指定します。
 

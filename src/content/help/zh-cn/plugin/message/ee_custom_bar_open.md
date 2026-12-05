@@ -10,7 +10,7 @@ lParam = (LPCTSTR) (LPCTSTR) pCustomBarInfo;
 
 ## 参数
 
-_pCustomBarInfo_
+`pCustomBarInfo`
 
 指针指向 [CUSTOM\_BAR\_INFO 结构](../structure/custom_bar_info)。
 

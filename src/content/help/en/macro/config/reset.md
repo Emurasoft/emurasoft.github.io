@@ -16,7 +16,7 @@ object.Reset [ strName ]
 
 ## Parameters
 
-_strName_
+`strName`
 
 Optional. Specifies the name of the default configuration to be reset. If omitted, the default configuration of the current name will be used. An error occurs if the name is not one of default configurations.
 

@@ -9,15 +9,15 @@ Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_iPos_
+`iPos`
 
 指定剪貼簿記錄上的位置。
 
-_nFlags_
+`nFlags`
 
 指定要刪除的剪貼簿的格式。
 

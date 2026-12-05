@@ -10,11 +10,11 @@ lParam = (LPARAM) (LPWSTR) pBuf;
 
 ## 參數
 
-_cchBuf_
+`cchBuf`
 
 用位元數指定緩沖區大小，包括終止空字符。
 
-_pBuf_
+`pBuf`
 
 指定指針指向接收文本的緩沖區。
 

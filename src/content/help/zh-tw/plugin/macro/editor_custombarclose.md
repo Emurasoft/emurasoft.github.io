@@ -8,11 +8,11 @@ Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nCustomBarID_
+`nCustomBarID`
 
 指定要關閉的自訂顯示條。這會是 Editor\_CustomBarOpen 內嵌函式的返回值。
 

@@ -10,7 +10,7 @@ lParam = (LPARAM) (ATTR_INFO) pAI;
 
 ## Parameters
 
-_pAI_
+`pAI`
 
 Pointer to the [ATTR\_INFO](../structure/attr_info) structure.
 

@@ -9,7 +9,7 @@ Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
 
 ## 매개 변수
 
-_pAI_
+`pAI`
 
 [ATTR\_INFO](../structure/attr_info) 구조에 대한 포인터 입니다.
 

@@ -9,15 +9,15 @@ Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_nBufSize_
+`nBufSize`
 
 Specifies the size of the buffer, in ACCEL, that will receive the shortcut key arrays.
 
-_pAccel_
+`pAccel`
 
 Specifies the pointer to the buffer that receives the array of the ACCEL structures.
 

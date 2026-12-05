@@ -10,7 +10,7 @@ lParam = (LPARAM)0
 
 ## 参数
 
-_nMaxLen_
+`nMaxLen`
 
 指定最大长度。如果长度超过此值，则返回此值。
 

@@ -11,7 +11,7 @@ lParam = (LPARAM) (GREP_INFOA) pGrepInfo;
 
 ## 參數
 
-_pGrepInfo_
+`pGrepInfo`
 
 指定一個指針指向 [GREP\_INFOA 結構](../structure/grep_infoa)。
 

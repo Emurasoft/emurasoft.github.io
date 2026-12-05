@@ -16,19 +16,19 @@ nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strIns
 
 ## Parameters
 
-_strColumns_
+`strColumns`
 
 Specifies a string containing one-based indexes of columns separated by commas. For instance, "1,3,5" means the column 1, 3, and 5. The specified columns are inspected for duplicates.
 
-_strColumnsToCombine_
+`strColumnsToCombine`
 
 Specifies a string containing one-based indexes of columns separated by commas. For instance, "1,3,5" means the column 1, 3, and 5. The specified columns are combined.
 
-_strInsert_
+`strInsert`
 
 Specifies a string as a separator. If omitted, an empty string is used.
 
-_strSortType_
+`strSortType`
 
 Specifies a string containing a flag. If this is empty or omitted, no sort will be performed.
 
@@ -65,9 +65,9 @@ For example:
 | A+ | Sorts text in ascending order. |
 | N- | Sorts numbers in descending order. |
 
-_nFlags_
+`nFlags`
 
-You can specify a combination of the following values. To remove duplicate split strings, eeRemoveDuplicates must be specified. The other flags can be specified only if _strSortType_ is not empty. This parameter can be omitted.
+You can specify a combination of the following values. To remove duplicate split strings, eeRemoveDuplicates must be specified. The other flags can be specified only if `strSortType` is not empty. This parameter can be omitted.
 
 |     |     |
 | --- | --- |
@@ -87,7 +87,7 @@ You can specify a combination of the following values. To remove duplicate split
 | eeSortStable | Use stable sort to maintain the relative order of identical records. Stable sorting is slower. |
 | eeSortStringSort | Hyphen and apostrophe are treated as normal characters. |
 
-_strLocale_
+`strLocale`
 
 Specifies the locale used for sorting, for example: "en-US". If this is empty or omitted, the locale specified in the "Sort" tab in the Customize dialog box is used.
 

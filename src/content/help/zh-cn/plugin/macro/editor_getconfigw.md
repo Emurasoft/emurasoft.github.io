@@ -8,11 +8,11 @@ Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_szConfigName_
+`szConfigName`
 
 指定会接收配置名称的一个缓冲区。缓冲区大小必须至少是 MAX\_CONFIG\_NAME 所标示的单词数。
 

@@ -16,11 +16,11 @@ WebBar.scrollBy dx, dy
 
 ## 参数
 
-_dx_
+`dx`
 
 指定要水平滚动的距离。
 
-_dy_
+`dy`
 
 指定要垂直滚动的距离。
 

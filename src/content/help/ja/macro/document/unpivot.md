@@ -16,19 +16,19 @@ document.Unpivot strSelect, strAttrLabel, strValueLabel, nFooter
 
 ## パラメーター
 
-_strSelect_
+`strSelect`
 
 ピボット解除する列を選択する文字列を指定します。例: "2-5"、"3-"、"1,3,5"。このパラメーターが空または省略した場合には、"2-" が指定されたとみなされます。
 
-_strAttrLabel_
+`strAttrLabel`
 
 属性として作成される列のヘディングのラベルを指定します。
 
-_strValueLabel_
+`strValueLabel`
 
 値として作成される列のヘディングのラベルを指定します。
 
-_nFooter_
+`nFooter`
 
 フッターの行数を指定します。フッターの領域は変換されません。
 

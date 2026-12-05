@@ -9,11 +9,11 @@ Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszM
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nFlags_
+`nFlags`
 
 指定下列值之一。
 
@@ -22,7 +22,7 @@ _nFlags_
 | RUN\_FILE | pszMacroFile 参数有效。 |
 | RUN\_TEXT | pszText parameter 参数有效。 |
 
-_nDefMacroLang_
+`nDefMacroLang`
 
 指定下列值的组合。
 
@@ -34,27 +34,27 @@ _nDefMacroLang_
 | MACRO\_LANG\_UNKNOWN | 该宏语言未知。 |
 | MACRO\_SYNC\_ONLY | 同步执行宏。 |
 
-_pszMacroFile_
+`pszMacroFile`
 
 指定你想要运行的宏文件的路径以及名称。
 
-_pszText_
+`pszText`
 
 在内存上指定你想要运行的一段宏文本。
 
-_pptOrgPos_
+`pptOrgPos`
 
 指定宏的原始位置。
 
-_pptCodePos_
+`pptCodePos`
 
 指定宏的代码位置。
 
-_pptErrorPos_
+`pptErrorPos`
 
 接收宏的错误位置。
 
-_phstrResult_
+`phstrResult`
 
 接收句柄来输出宏返回的字符串。调用方负责使用 GlobalFree 函数来释放该句柄。
 

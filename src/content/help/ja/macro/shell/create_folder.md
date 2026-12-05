@@ -16,7 +16,7 @@ shell.CreateFolder strFolder
 
 ## パラメーター
 
-_strFolder_
+`strFolder`
 
 作成するフォルダーを指定します。
 

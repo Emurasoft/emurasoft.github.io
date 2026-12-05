@@ -8,15 +8,15 @@ Editor_GetTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 的视图或框架窗口句柄。
 
-_nBufferSize_
+`nBufferSize`
 
 缓冲区容量（以 `WCHAR` 元素计），包括用于终止空字符的空间。
 
-_szBuffer_
+`szBuffer`
 
 指向接收文档文本的缓冲区的指针。
 

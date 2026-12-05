@@ -13,12 +13,12 @@ lParam = (LPARAM) (LPWSTR) szConfigName;
 
 ## Parameters
 
-_iDoc_
+`iDoc`
 
 Specifies the index of the target document. A one-based index should be specified at the higher word of wParam. If 0 is specified at the higher word of wParam, the currently active document will
 be targeted.
 
-_szConfigName_
+`szConfigName`
 
 Specifies a buffer that will receive the configuration name. The buffer
 size must be at least MAX\_CONFIG\_NAME in words.

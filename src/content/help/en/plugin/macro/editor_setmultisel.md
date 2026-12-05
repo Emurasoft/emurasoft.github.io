@@ -9,15 +9,15 @@ Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo );
 
 ## Parameters
 
-_hwnd_
+`hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
 
-_iSel_
+`iSel`
 
 Index of the selection of which the information will be set.
 
-_pSelInfo_
+`pSelInfo`
 
 Pointer to the
 [SEL\_INFO](../structure/sel_info) structure.

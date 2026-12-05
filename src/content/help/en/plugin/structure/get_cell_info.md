@@ -14,14 +14,14 @@ typedef struct _GET_CELL_INFO {
 
 ## Fields
 
-_cch_
+`cch`
 
 If used with the Editor\_GetCell inline function or EE\_GET\_CELL message, this field specifies the maximum number of characters to copy to the buffer (szString
 parameter of [Editor\_GetCell](../macro/editor_getcell) or lParam of [EE\_GET\_CELL](../message/ee_get_cell) message including the NULL character). If zero is specified,
 the return value by Editor\_GetCell macro or EE\_GET\_CELL message is the
 required size, in characters, for a buffer that can receive the text. However, if the iColumn field is -1, this value is ignored. This field is not used if used with the Editor\_SetCell inline function or EE\_SET\_CELL message.
 
-_flags_
+`flags`
 
 If used with the Editor\_GetCell inline function or EE\_GET\_CELL message, specifies on of the following values.
 
@@ -39,10 +39,10 @@ If used with the Editor\_SetCell inline function or EE\_SET\_CELL message, speci
 | DONT\_QUOTE | Doesn't do the above process. |
 | ALWAYS\_QUOTE | Always adds quotes. |
 
-_yLine_
+`yLine`
 
 Specifies a line number of the text to retrieve or set.
 
-_iColumn_
+`iColumn`
 
 Specifies the index of the column of the text you want to retrieve or set.

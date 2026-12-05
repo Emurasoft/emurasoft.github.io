@@ -8,11 +8,11 @@ Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nCmdID_
+`nCmdID`
 
 指定插件的实例句柄。
 

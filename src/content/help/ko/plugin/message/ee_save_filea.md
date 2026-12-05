@@ -11,13 +11,13 @@ lParam = (LPARAM) (LPSTR) szFileName;
 
 ## 매개 변수
 
-_bReplace_
+`bReplace`
 
 텍스트가 지정된 이름에 의해 저장된 경우 TRUE를 지정하며, EmEditor가 가지고 있는 파일 이름과
 EmEditor 창에 보여지는 제목이 변경됩니다. 텍스트의 복사본이 저장된 경우 FALSE가 지정되며, EmEditor가 가진
 파일 이름은 변경되지 않습니다.
 
-_szFileName_
+`szFileName`
 
 전체 경로 파일 이름을 바이트로 지정합니다.
 

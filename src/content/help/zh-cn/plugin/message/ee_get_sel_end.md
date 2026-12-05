@@ -11,7 +11,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 参数
 
-_nLogical_
+`nLogical`
 
 指定下列值之一。
 
@@ -21,7 +21,7 @@ _nLogical_
 | POS\_LOGICAL\_A | 逻辑坐标（把双字节字符计为两个） |
 | POS\_LOGICAL\_W | 逻辑坐标（把双字节字符计为一个） |
 
-_pptPos_
+`pptPos`
 
 指针指向一个会接收选区的结尾字符位置的 [POINT\_PTR 结构](../structure/point_ptr)。
 

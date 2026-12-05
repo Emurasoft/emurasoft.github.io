@@ -16,11 +16,11 @@ popupmenu.AddPopup strText, submenu
 
 ## 参数
 
-_strText_
+`strText`
 
 指定要显示的文本。
 
-_submenu_
+`submenu`
 
 指定一个分隔的 [PopupMenu 对象](index) 来作为一个新的子菜单显示。
 

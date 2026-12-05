@@ -18,7 +18,7 @@ document.selection.Mode = nMode
 
 ## Parameters
 
-_nMode_
+`nMode`
 
 Specifies a combination of the following values: However, eeModeStream, eeModeLine,
 and eeModeBox

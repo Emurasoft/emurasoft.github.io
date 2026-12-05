@@ -16,7 +16,7 @@ nStatus = shell.GetKeyState( nVirtKey )
 
 ## 参数
 
-_nVirtKey_
+`nVirtKey`
 
 虚拟键。如果所需的虚拟键是一个字母或数字（A 至 Z，a 至 z，或 0 至 9），则 nVirtKey 必须设置为该字符的 ASCII 值。对于其他键，它必须是一个[虚拟键代码](https://learn.microsoft.com/zh-cn/windows/win32/inputdev/virtual-key-codes)。
 

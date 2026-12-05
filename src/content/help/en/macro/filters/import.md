@@ -16,11 +16,11 @@ list.Import strFileName[, bAppend ]
 
 ## Parameters
 
-_strFileName_
+`strFileName`
 
 Specifies the file name including the full path of the TSV file.
 
-_bAppend_
+`bAppend`
 
 Specifies whether the method imports a file and appends the filters to the existing filters. The False is assumed if omitted.
 

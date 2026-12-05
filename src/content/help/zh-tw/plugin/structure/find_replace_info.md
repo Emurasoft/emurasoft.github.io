@@ -15,11 +15,11 @@ typedef struct _FIND_REPLACE_INFO {
 
 ## 構成
 
-_cbSize_
+`cbSize`
 
 \[in\] 這個數據結構的大小，以字節為單位。在發送 EE\_FIND\_REPLACE 消息之前，把這個構成設為 sizeof( FIND\_REPLACE\_INFO )。
 
-_nFlags_
+`nFlags`
 
 \[in\] 指定一個下列值的組合。
 
@@ -55,19 +55,19 @@ _nFlags_
 | FLAG\_REPLACE\_ALL | 取代所有符合結果。 |
 | FLAG\_REPLACE\_SEL\_ONLY | 當被用 FLAG\_REPLACE\_ALL 指定時，僅在選區中取代。 |
 
-_pszFind_
+`pszFind`
 
 \[in\] 指定要搜索的字串。
 
-_pszReplace_
+`pszReplace`
 
 \[in\] 指定要取代的字串。如果不取代的話，這個值必須是 NULL 。
 
-_nCount_
+`nCount`
 
 \[out\] 返回符合次數當 nFlags 包括 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT，FLAG\_FIND\_FILTER，或 FLAG\_REPLACE\_ALL。
 
-_nMatchedLines_
+`nMatchedLines`
 
 \[out\] 返回收符合行數當 nFlags 包括 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT ，FLAG\_FIND\_FILTER，或 FLAG\_REPLACE\_ALL。
 

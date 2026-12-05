@@ -9,11 +9,11 @@ Editor_SetSelType( hwnd, nSelType );
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nSelType_
+`nSelType`
 
 您能從如下值中指定一個組合。 However,
 SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX cannot be

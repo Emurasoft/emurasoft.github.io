@@ -16,7 +16,7 @@ object.Load [ strName ]
 
 ## 매개 변수
 
-_strName_
+`strName`
 
 선택 사항입니다. 로드할 구성의 이름을 지정합니다. 생략된 경우, 이름이 변경되지 않습니다.
 

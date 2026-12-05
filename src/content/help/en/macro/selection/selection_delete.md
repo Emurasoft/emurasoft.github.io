@@ -17,11 +17,11 @@ document.selection.Delete [[ nCount ], bComplete ]
 
 ## Parameters
 
-_nCount_
+`nCount`
 
 Optional. Specifies the number of characters to delete to the right of the cursor. The default is 1. If negative, the method acts like the [**DeleteLeft** Method](selection_deleteleft). If 0, the method acts like 1.
 
-_bComplete_
+`bComplete`
 
 Optional. Specifies whether to delete the selection completely in cell selection mode. If omitted, False is specified.
 

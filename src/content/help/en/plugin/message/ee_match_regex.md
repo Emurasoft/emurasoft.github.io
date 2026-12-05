@@ -11,7 +11,7 @@ lParam = (LPARAM) (MATCH_REGEX_INFO_EX*) pMatchRegexInfo;
 
 ## Parameters
 
-_pMatchRegexInfo_
+`pMatchRegexInfo`
 
 Pointer to the [MATCH\_REGEX\_INFO\_EX structure](../structure/match_regex_info_ex) or [MATCH\_REGEX\_INFO structure](../structure/match_regex_info).
 

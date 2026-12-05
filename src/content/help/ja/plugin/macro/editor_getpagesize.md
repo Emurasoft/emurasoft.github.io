@@ -8,11 +8,11 @@ Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-_psizePage_
+`psizePage`
 
 1ページに表示できる行数と桁数を表す [SIZE\_PTR 構造体](../structure/size_ptr) へのポインターを指定します。
 

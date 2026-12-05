@@ -8,35 +8,35 @@ Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR pszIc
 
 ## パラメーター
 
-_hwnd_
+`hwnd`
 
 EmEditor ビューまたはフレームのウィンドウハンドルを指定します。
 
-_pszTempText_
+`pszTempText`
 
 新規文書として開きたいメモリにある一時テキストを指定します。
 
-_pszTitle_
+`pszTitle`
 
 新規文書のタイトルを指定します。
 
-_pszIconPath_
+`pszIconPath`
 
 パスと新規文書として使用したいアイコンのファイル名を指定します。
 
-_pszConfig_
+`pszConfig`
 
 新規文書が使用すべき構成の名前を指定します。
 
-_nEncoding_
+`nEncoding`
 
 ファイルのエンコードを指定します。
 
-_pptInitialCaret_
+`pptInitialCaret`
 
 初期カーソル位置を指定します。
 
-_nFlags_
+`nFlags`
 
 下記の中から一つを指定します。
 

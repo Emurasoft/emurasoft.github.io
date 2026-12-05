@@ -9,15 +9,15 @@ Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_iDoc_
+`iDoc`
 
 指定目标文档的索引。如果指定值为 -1，当前活动文档会被设为目标文档。
 
-_hDoc_
+`hDoc`
 
 指定目标文档的句柄。如果指定 NULL，则当前的活动文档将成为目标。
 

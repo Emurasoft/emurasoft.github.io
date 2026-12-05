@@ -11,7 +11,7 @@ lParam = (LPARAM)(ATOM)atom;
 
 ## 參數
 
-_atom_
+`atom`
 
 指定一個指定外掛程式檔案名的 atom。
 

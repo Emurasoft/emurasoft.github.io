@@ -11,11 +11,11 @@ lParam = (LPARAM) (int) nLevel;
 
 ## 매개 변수
 
-_nLogicalLine_
+`nLogicalLine`
 
 논리 줄을 지정합니다.
 
-_nLevel_
+`nLevel`
 
 개요 수준을 지정합니다.
 

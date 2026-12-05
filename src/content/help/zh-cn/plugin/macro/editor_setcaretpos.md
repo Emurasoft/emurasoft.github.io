@@ -8,11 +8,11 @@ Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 ## 参数
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-_nLogical_
+`nLogical`
 
 指定下列值之一。
 
@@ -26,7 +26,7 @@ _nLogical_
 | POS\_SCROLL\_DONT\_CARE | 光标位置成为滚动变得最小的地方。 |
 | POS\_SCROLL\_TOP | 光标位置成为窗口的顶部。 |
 
-_pptPos_
+`pptPos`
 
 指针指向一个指定光标位置的 [POINT\_PTR 结构](../structure/point_ptr) 。
 

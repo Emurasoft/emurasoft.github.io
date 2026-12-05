@@ -16,7 +16,7 @@ str = DroppedFiles.Item( Index )
 
 ## 매개 변수
 
-_Index_
+`Index`
 
 삭제된 파일의 인덱스를 1로 시작하는 정수로 지정합니다.
 

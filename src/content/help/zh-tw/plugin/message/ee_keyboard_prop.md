@@ -11,11 +11,11 @@ lParam = (LPARAM)(LPCWSTR)pszConfigName;
 
 ## 參數
 
-_nCmdID_
+`nCmdID`
 
 給鍵盤屬性上的初始選區指定命令 ID。
 
-_pszConfigName_
+`pszConfigName`
 
 指定 EmEditor 顯示鍵盤屬性的配置。
 

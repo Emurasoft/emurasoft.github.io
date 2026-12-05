@@ -16,26 +16,26 @@ document.MoveColumn iColumn, iColumn2, iColumnTo [ , nFlags ]
 
 ## 参数
 
-_iColumn1_
+`iColumn1`
 
 指定要移动或复制的首列。
 
-_iColumn2_
+`iColumn2`
 
 指定要移动或复制的最后一列。
 
-_iColumnTo_
+`iColumnTo`
 
 指定要把列移动或复制到其之前的列。
 
-_nFlags_
+`nFlags`
 
 你可以指定以下值之一。如果省略，则会用 eeColumnMove。
 
 | 值 | 含义 |
 | --- | --- |
-| eeColumnMove | 把从 _iColumn1_ 到 _iColumn2_ 的列移动到 _iColumnTo_ 的列之前。 |
-| eeColumnCopy | 把从 _iColumn1_ 到 _iColumn2_ 的列复制到 _iColumnTo_ 的列之前。 |
+| eeColumnMove | 把从 `iColumn1` 到 `iColumn2` 的列移动到 `iColumnTo` 的列之前。 |
+| eeColumnCopy | 把从 `iColumn1` 到 `iColumn2` 的列复制到 `iColumnTo` 的列之前。 |
 
 ## 示例
 

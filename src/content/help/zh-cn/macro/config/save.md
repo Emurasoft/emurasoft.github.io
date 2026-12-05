@@ -16,7 +16,7 @@ object.Save [ strName ]
 
 ## 参数
 
-_strName_
+`strName`
 
 可选。指定要保存的配置名称。如果省略，名称将不会更改。
 

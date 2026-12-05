@@ -8,15 +8,15 @@ Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn )
 
 ## 參數
 
-_hwnd_
+`hwnd`
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-_nSize_
+`nSize`
 
-指定在 _piColumn_ 參數中指定的欄數。
+指定在 `piColumn` 參數中指定的欄數。
 
-_piColumn_
+`piColumn`
 
 指定一個整數陣列，指示要重新排列的欄的順序。例如，"0, 2, 4" 表示結果將包括原始 CSV 文檔的第一欄、第三欄和第五欄。
 

@@ -11,7 +11,7 @@ lParam = 0;
 
 ## パラメーター
 
-_pFilterInfo_
+`pFilterInfo`
 
 [FILTER\_INFO\_EX 構造体](../structure/filter_info_ex) へのポインターを指定します。
 

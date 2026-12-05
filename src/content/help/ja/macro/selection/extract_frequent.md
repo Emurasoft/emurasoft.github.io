@@ -16,7 +16,7 @@ document.selection.ExtractFrequent nType, nFlags, nCsvFormat, nNumOfLines, sIgno
 
 ## 引数
 
-_nType_
+`nType`
 
 次のいずれかの値を指定します。
 
@@ -28,15 +28,15 @@ _nType_
 | eeFreqTypeIPv4 | 頻出するIPv4 アドレスの一覧を作成します。 |
 | eeFreqTypeIPv6 | 頻出するIPv6 アドレスの一覧を作成します。 |
 
-_nNumOfLines_
+`nNumOfLines`
 
 抽出する文字列の最大数を指定します。実際の出力は、同じ頻度だけ検出された複数の文字列をすべて含めるため、この数を超える場合があります。
 
-_iCsvFormat_
+`iCsvFormat`
 
 表示に使用する CSV フォーマットを指定します。
 
-_nFlags_
+`nFlags`
 
 次の値を組み合わせて指定します。
 
@@ -46,7 +46,7 @@ _nFlags_
 | eeFindReplaceOpenDoc | 同じフレーム ウィンドウ内に開いているすべての文書から検索します。 |
 | eeFindReplaceSelOnly | 選択範囲のみ検索します。 |
 
-_pszIgnore_
+`pszIgnore`
 
 頻出文字列を数える間、無視する文字列の一覧を指定します。複数の文字列は、LF (\\n) で区切る必要があります。
 

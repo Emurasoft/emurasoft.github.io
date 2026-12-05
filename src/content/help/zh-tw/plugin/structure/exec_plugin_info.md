@@ -15,11 +15,11 @@ typedef struct _EXEC_PLUGIN_INFO {
 
 ## 字段
 
-_cbSize_
+`cbSize`
 
 指定該結構的大小，sizeof( EE\_PLUGIN\_INFO )。
 
-_nFlags_
+`nFlags`
 
 指定一個下列值的組合。eePluginExecuteCommand，eePluginUserMessage，和 eePluginQueryStatus 一定要專門指定。
 
@@ -30,15 +30,15 @@ _nFlags_
 | PLUGIN\_FLAG\_QUERY\_STATUS | 檢索外掛程式狀態。如果指定該值，那么忽略 wParam 和 lParam 參數。 |
 | PLUGIN\_FLAG\_ABSOLUTE\_PATH | pszName 包含檔案的完整路徑。如果不指定這個標志，外掛程式一定要在預設外掛程式資料夾中，即 EmEditor 安裝資料夾中的 PlugIns 子資料夾中。 |
 
-_pszName_
+`pszName`
 
 指定外掛程式檔案名。
 
-_wParam_
+`wParam`
 
 指定第一個送至外掛程式的參數。參數的含義取決于外掛程式。
 
-_lParam_
+`lParam`
 
 指定第二個送至外掛程式的參數。參數的含義取決于外掛程式。
 

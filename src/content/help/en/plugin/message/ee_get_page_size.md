@@ -12,7 +12,7 @@ lParam = (LPARAM) (SIZE_PTR*) psizePage;
 
 ## Parameters
 
-_psizePage_
+`psizePage`
 
 Pointer to a [SIZE\_PTR structure](../structure/size_ptr) that will receive a page size. The page size is
 a pair of a number of lines and a number of columns that can display a page in

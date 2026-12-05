@@ -12,11 +12,11 @@ lParam = (ACCEL*) pAccel;
 
 ## 매개 변수
 
-_nBufSize_
+`nBufSize`
 
 ACCEL로 바로가기 키 배열을 수신할 버퍼의 크기를 지정합니다.
 
-_pAccel_
+`pAccel`
 
 ACCEL 구조의 배열을 수신할 버퍼에 대한 포인터를 지정합니다.
 

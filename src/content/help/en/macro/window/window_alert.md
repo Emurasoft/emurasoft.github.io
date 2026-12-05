@@ -16,11 +16,11 @@ alert strMessage, strMessage2
 
 ## Parameters
 
-_strMessage_
+`strMessage`
 
 Specifies a message to be displayed.
 
-_strMessage2_
+`strMessage2`
 
 Optional. Specifies an additional message to be displayed below the first message.
 

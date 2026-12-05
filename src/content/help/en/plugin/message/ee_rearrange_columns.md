@@ -10,7 +10,7 @@ lParam = 0;
 
 ## Parameters
 
-_pInfo_
+`pInfo`
 
 Specifies the pointer to the [REARRANGE\_COLUMNS\_INFO](../structure/rearrange_columns_info) structure.
 

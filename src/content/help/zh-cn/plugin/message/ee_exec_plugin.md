@@ -10,7 +10,7 @@ lParam = 0;
 
 ## 参数
 
-_pPluginInfo_
+`pPluginInfo`
 
 指向 [**EXEC\_PLUGIN\_INFO** 结构](../structure/exec_plugin_info)。
 

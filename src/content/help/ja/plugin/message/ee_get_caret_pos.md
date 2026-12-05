@@ -10,7 +10,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## パラメーター
 
-_nLogical_
+`nLogical`
 
 次のうちのいずれかを指定します。
 
@@ -21,7 +21,7 @@ _nLogical_
 | POS\_LOGICAL\_W | 論理座標 (2バイト文字を 1 と数えます) |
 | POS\_CELL | CSV セル単位 |
 
-_pptPos_
+`pptPos`
 
 カーソル位置を格納するための [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 
