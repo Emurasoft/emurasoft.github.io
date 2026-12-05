@@ -50,7 +50,9 @@ for (const home of HOMES) {
 			`https://help.emeditor.com/${home.lang}/`,
 		);
 		await expect(page.locator('.body h1').first()).toHaveText(home.heading);
-		await expect(page.locator('.sphinxsidebar')).toHaveCount(1);
+		await expect(page.locator('#sidebar')).toHaveCount(0);
+		await expect(page.locator('#show_sidebar')).toHaveCount(0);
+		await expect(page.locator('.body .toctree-wrapper a').first()).toBeVisible();
 		await expect(page.locator('#languageDropdown-title')).toHaveText(messages.language.name);
 	});
 }
