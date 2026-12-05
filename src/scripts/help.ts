@@ -29,6 +29,7 @@ const initHelp = (): void => {
 	hideEmptyTableHeaders();
 	openExternalLinksInNewTabs();
 	setupLanguageMenuHover();
+	setupSearchToggle();
 	setupLocalSearchForm();
 };
 
@@ -77,6 +78,65 @@ const renderPageContents = (nodes: readonly PageTocNode[], nested: boolean): HTM
 };
 
 buildPageContents();
+
+/**
+ * Below the site breakpoint the search field lives in a panel under the top
+ * bar, opened by the magnifier button. The desktop field is always shown, so
+ * this only drives the narrow presentation.
+ */
+const setupSearchToggle = (): void => {
+	const toggle = document.getElementById('search_toggle');
+	const wrapper = document.getElementById('searchbox_wrapper');
+	if (toggle === null || wrapper === null) {
+		return;
+	}
+	const input = document.getElementById('search-input');
+	const isOpen = (): boolean => wrapper.hasAttribute('data-open');
+	const setOpen = (open: boolean): void => {
+		if (open) {
+			wrapper.setAttribute('data-open', '');
+			toggle.setAttribute('aria-expanded', 'true');
+			return;
+		}
+		wrapper.removeAttribute('data-open');
+		toggle.setAttribute('aria-expanded', 'false');
+	};
+	toggle.addEventListener('click', () => {
+		if (isOpen()) {
+			setOpen(false);
+			return;
+		}
+		setOpen(true);
+		input?.focus();
+	});
+	document.addEventListener('keydown', (event) => {
+		if (event.key !== 'Escape' || !isOpen()) {
+			return;
+		}
+		const focusWasInside = wrapper.contains(document.activeElement);
+		setOpen(false);
+		if (focusWasInside) {
+			toggle.focus();
+		}
+	});
+	document.addEventListener('pointerdown', (event) => {
+		if (!isOpen() || event.target === null) {
+			return;
+		}
+		const target = event.target as Node;
+		if (wrapper.contains(target) || toggle.contains(target)) {
+			return;
+		}
+		setOpen(false);
+	});
+	// Match `--breakpoint-site` (50rem in global.css). Widening the window puts
+	// the desktop field back, so a panel left open would be a stale state.
+	window.matchMedia('(min-width: 50rem)').addEventListener('change', (event) => {
+		if (event.matches) {
+			setOpen(false);
+		}
+	});
+};
 
 /**
  * A form submission on `file://` replaces the document instead of sending a

@@ -36,7 +36,7 @@ const { lang, links, showSearch = true } = Astro.props;
 		<div class="mx-auto flex h-full w-full max-w-header items-center px-6 site:px-10">
 			<div
 				id="site_title"
-				class="m-0 grow text-xl font-bold leading-none"
+				class="m-0 grow text-base font-bold leading-none min-[22.5rem]:text-xl"
 			>
 				<a
 					href={`/${lang}/`}
@@ -48,7 +48,10 @@ const { lang, links, showSearch = true } = Astro.props;
 			</div>
 			<div class="flex shrink-0 items-center gap-4">
 				{showSearch && (
-					<div class="searchbox_wrapper max-site:hidden">
+					<div
+						id="searchbox_wrapper"
+						class="searchbox_wrapper"
+					>
 						<div
 							id="searchbox"
 							role="search"
@@ -60,9 +63,9 @@ const { lang, links, showSearch = true } = Astro.props;
 							>
 								{SEARCH_LABEL[lang]}
 							</label>
-							<div class="searchformwrapper">
+							<div class="searchformwrapper max-site:w-full">
 								<form
-									class="search flex flex-row"
+									class="search flex flex-row max-site:w-full"
 									action={servedHref(lang, 'search')}
 									method="get"
 								>
@@ -82,6 +85,37 @@ const { lang, links, showSearch = true } = Astro.props;
 							</div>
 						</div>
 					</div>
+				)}
+				{showSearch && (
+					<button
+						id="search_toggle"
+						type="button"
+						class="btn site:hidden"
+						data-variant="ghost"
+						data-size="icon-xs"
+						aria-expanded="false"
+						aria-controls="searchbox_wrapper"
+						aria-label={SEARCH_LABEL[lang]}
+						title={SEARCH_LABEL[lang]}
+					>
+						<svg
+							aria-hidden="true"
+							viewBox="0 0 24 24"
+							fill="none"
+							stroke="currentColor"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							class="size-4"
+						>
+							<circle
+								cx="11"
+								cy="11"
+								r="8"
+							/>
+							<path d="m21 21-4.3-4.3" />
+						</svg>
+					</button>
 				)}
 				<LanguageMenu
 					lang={lang}

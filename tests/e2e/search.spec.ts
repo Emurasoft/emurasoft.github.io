@@ -66,9 +66,10 @@ test('a query with no matches shows the no-results message', async ({ page }) =>
 
 test('the search box sits left of the language picker in a centered bar', async ({ page }) => {
 	const width = page.viewportSize()?.width ?? 0;
-	test.skip(width < 800, 'the search box is hidden below the site breakpoint');
+	test.skip(width < 800, 'the search field is collapsed behind the toggle below the site breakpoint');
 	await page.goto('/en/');
 	await expect(page.locator('#top_nav nav > div')).toHaveCSS('max-width', '1310px');
+	await expect(page.locator('#search_toggle')).toBeHidden();
 	const search = page.locator('#searchbox');
 	const language = page.locator('#languageDropdown-title');
 	await expect(search).toBeVisible();
@@ -79,4 +80,37 @@ test('the search box sits left of the language picker in a centered bar', async 
 	if (searchBox && languageBox) {
 		expect(searchBox.x).toBeLessThan(languageBox.x);
 	}
+});
+
+test('the header search expands and submits below the site breakpoint', async ({ page }) => {
+	const width = page.viewportSize()?.width ?? 0;
+	test.skip(width >= 800, 'the expanding panel is only shown below the site breakpoint');
+	await page.goto('/en/');
+	const toggle = page.locator('#search_toggle');
+	const searchbox = page.locator('#searchbox');
+	const input = page.locator('#search-input');
+
+	await expect(toggle).toBeVisible();
+	await expect(searchbox).toBeHidden();
+	await toggle.click();
+	await expect(searchbox).toBeVisible();
+	await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+	await expect(input).toBeFocused();
+
+	await page.keyboard.press('Escape');
+	await expect(searchbox).toBeHidden();
+	await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+	await expect(toggle).toBeFocused();
+
+	await toggle.click();
+	await input.fill('command');
+	await input.press('Enter');
+	await expect(page).toHaveURL(/\/en\/search\?q=command$/);
+	await expect(page.locator('#search-results li a').first()).toBeVisible({ timeout: 30_000 });
+});
+
+test('the Search page shows no search toggle', async ({ page }) => {
+	await page.goto('/en/search');
+	await expect(page.locator('#search_toggle')).toHaveCount(0);
+	await expect(page.locator('#searchbox')).toHaveCount(0);
 });

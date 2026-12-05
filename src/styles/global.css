@@ -76,7 +76,27 @@
 	--color-code-inline: rgb(255 255 255 / 0.1);
 }
 
+/*
+ * Below the site breakpoint the top bar grows so its controls can meet a 40px
+ * touch target. Every `*-navbar` offset follows this token.
+ */
+@media (width < 50rem) {
+	:root {
+		--spacing-navbar: 3rem;
+	}
+}
+
 @layer components {
+	@media (width < 50rem) {
+		#top_nav .btn {
+			@apply min-h-10 min-w-10;
+		}
+
+		#top_nav .search-field {
+			@apply min-h-10;
+		}
+	}
+
 	.page_toc li,
 	.sphinxsidebarwrapper .toctree-l1,
 	.sphinxsidebarwrapper .toctree-l2 {
@@ -137,6 +157,19 @@
 	.page-contents {
 		@apply fixed inset-y-0 right-0 z-50 h-full w-sidebar overflow-y-auto border-l border-line bg-surface pb-4 pl-4 pr-0 pt-navbar;
 		@apply max-site:static max-site:mt-navbar max-site:h-auto max-site:max-h-[70svh] max-site:w-full max-site:border-l-0 max-site:border-b max-site:pt-0 max-site:z-auto max-site:hidden;
+	}
+
+	/*
+	 * Above the site breakpoint the search form sits inline in the top bar.
+	 * Below it, the same form becomes a panel under the fixed header, opened
+	 * by the magnifier button that sets `data-open`.
+	 */
+	.searchbox_wrapper {
+		@apply max-site:absolute max-site:inset-x-0 max-site:top-full max-site:hidden max-site:border-b max-site:border-line max-site:bg-nav max-site:px-6 max-site:py-3;
+	}
+
+	.searchbox_wrapper[data-open] {
+		@apply max-site:block;
 	}
 
 	.search-field {
@@ -216,8 +249,17 @@
 		@apply my-8 h-px border-0 bg-line;
 	}
 
+	/*
+	 * A wide table scrolls inside its own box instead of widening the page.
+	 * `w-max` keeps a narrow table at its content width, and `max-w-full` caps
+	 * the scroll box at the article column.
+	 */
 	.body :where(table) {
-		@apply border-collapse;
+		@apply block w-max max-w-full overflow-x-auto border-collapse;
+	}
+
+	.body :where(table):focus-visible {
+		@apply outline-2 outline-offset-2 outline-link;
 	}
 
 	.body :where(th, td) {

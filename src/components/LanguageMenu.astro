@@ -28,7 +28,7 @@ const { lang, links } = Astro.props;
 			aria-hidden="true"
 			class="icon icon-globe shrink-0"
 		></span>
-		{LANGUAGE_NAMES[lang]}
+		<span class="max-site:sr-only">{LANGUAGE_NAMES[lang]}</span>
 	</button>
 	<div
 		data-popover
