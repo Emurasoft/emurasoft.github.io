@@ -1,14 +1,12 @@
 /**
- * Identity keys, format sniffing, and atomic file writes for the converter.
+ * File helpers for the converter: format sniffing, a bounded job pool, and
+ * atomic writes.
  *
- * An image is identified by its decoded pixels rather than by its container, so
- * a PNG and a lossless WebP of the same picture compare equal. An SVG or an
- * animated WebP, which has no single decoded frame to compare, is identified by
- * its bytes. Pixel keys are computed in a bounded pool of concurrent sharp jobs,
- * so a folder scan uses the machine's cores instead of decoding one file at a
- * time.
+ * Format detection reads the file's bytes rather than its name. `mapPool`
+ * bounds concurrent sharp jobs, and `writeFileAtomic` writes through a
+ * temporary file so a reader never sees a half-written image.
  */
-import { createHash, randomUUID } from 'node:crypto';
+import { randomUUID } from 'node:crypto';
 import { mkdirSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { availableParallelism } from 'node:os';
 import { basename, dirname, join } from 'node:path';
@@ -19,8 +17,6 @@ const HEADER_BYTES = 64 * 1024;
 
 /** Rename retries, for the antivirus and indexer locks Windows takes briefly. */
 const RENAME_RETRY_DELAYS = [50, 150, 400];
-
-const PIXEL_KEY_HEADER = Buffer.from('pixel-key-v1\0', 'latin1');
 
 const MEDIA_FORMATS = [
 	'svg',
@@ -52,16 +48,10 @@ export type Diagnostic = (line: string) => void;
 
 export type MediaFormat = (typeof MEDIA_FORMATS)[number];
 
-/** How an image is identified: by its pixels, or by its exact bytes. */
+/** How the converter handled an image: by its pixels, or by its exact bytes. */
 export type KeyKind = 'pixel' | 'byte';
 
-interface PixelKeyResult {
-	key: string;
-	width: number;
-	height: number;
-}
-
-/** Pixels decoded the way `pixelKey` decodes them: 8-bit sRGB with an alpha channel. */
+/** Pixels in the converter's normalized form: 8-bit sRGB with an alpha channel. */
 export interface RawPixels {
 	data: Buffer;
 	width: number;
@@ -157,40 +147,6 @@ export const isAnimatedWebp = (bytes: Buffer): boolean =>
 	startsWithAscii(bytes, 'VP8X', 12) &&
 	bytes.length >= 21 &&
 	(bytes[20] & 0x02) !== 0;
-
-/**
- * Hashes the normalized pixels of an image. Everything is decoded to 8-bit sRGB
- * with an alpha channel, so the container, the compression, and a missing alpha
- * channel cannot change the key.
- */
-export const pixelKeyFromRaw = (pixels: RawPixels): string => {
-	const hash = createHash('sha256').update(PIXEL_KEY_HEADER);
-	const dimensions = Buffer.alloc(10);
-	dimensions.writeUInt32LE(pixels.width, 0);
-	dimensions.writeUInt32LE(pixels.height, 4);
-	dimensions[8] = pixels.channels;
-	dimensions[9] = 0;
-	hash.update(dimensions);
-	hash.update(pixels.data);
-	return `p:${hash.digest('hex')}`;
-};
-
-/**
- * Decodes an image and hashes its normalized pixels. A caller that already has
- * pixels decoded this way, such as the quantizer, uses `pixelKeyFromRaw`
- * instead of decoding the image a second time.
- */
-export const pixelKey = async (input: Buffer): Promise<PixelKeyResult> => {
-	const { data, info } = await sharp(input, { failOn: 'warning' })
-		.toColourspace('srgb')
-		.ensureAlpha()
-		.raw({ depth: 'uchar' })
-		.toBuffer({ resolveWithObject: true });
-	const pixels: RawPixels = { data, width: info.width, height: info.height, channels: 4 };
-	return { key: pixelKeyFromRaw(pixels), width: info.width, height: info.height };
-};
-
-export const byteKey = (input: Buffer): string => `b:${createHash('sha256').update(input).digest('hex')}`;
 
 const errorCode = (error: unknown): string | undefined => {
 	if (error instanceof Error && 'code' in error) {

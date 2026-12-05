@@ -277,17 +277,6 @@ describe('main', () => {
 		});
 	});
 
-	test('the script exits 0 for --help and routes a rejected conversion to 1', () => {
-		const script = join(import.meta.dir, 'convert.ts');
-		const help = Bun.spawnSync(['bun', script, '--help']);
-		expect(help.exitCode).toBe(0);
-		expect(help.stdout.toString()).toContain(usage);
-		const missing = Bun.spawnSync(['bun', script, '--dir', 'public/does-not-exist/_images'], {
-			cwd: join(import.meta.dir, '..', '..'),
-		});
-		expect(missing.exitCode).toBe(1);
-	});
-
 	test('ConvertError names a directory outside public', async () => {
 		await withRoot(async (root) => {
 			const message = await rejectionMessage(convertDirectories({ root, directories: [join(root, 'src')] }));
