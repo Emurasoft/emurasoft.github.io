@@ -65,22 +65,22 @@ const { lang, links, showSearch = true } = Astro.props;
 							</label>
 							<div class="searchformwrapper max-site:w-full">
 								<form
-									class="search flex flex-row max-site:w-full"
 									action={servedHref(lang, 'search')}
 									method="get"
 								>
-									<input
-										id="search-input"
-										type="text"
-										name="q"
-										autocomplete="off"
-										autocorrect="off"
-										autocapitalize="off"
-										spellcheck="false"
-										placeholder={SEARCH_PLACEHOLDER[lang]}
-										class="search-field"
-									/>
-									<button class="btn">{SEARCH_BUTTON[lang]}</button>
+									<div class="nav-search-group">
+										<input
+											id="search-input"
+											type="text"
+											name="q"
+											autocomplete="off"
+											autocorrect="off"
+											autocapitalize="off"
+											spellcheck="false"
+											placeholder={SEARCH_PLACEHOLDER[lang]}
+										/>
+										<button class="btn h-auto rounded-none border-l border-field-border">{SEARCH_BUTTON[lang]}</button>
+									</div>
 								</form>
 							</div>
 						</div>

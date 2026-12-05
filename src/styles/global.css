@@ -108,7 +108,7 @@
 			@apply min-h-10 min-w-10;
 		}
 
-		#top_nav .search-field {
+		#top_nav .nav-search-group {
 			@apply min-h-10;
 		}
 	}
@@ -188,18 +188,28 @@
 		@apply max-site:block;
 	}
 
-	.search-field {
-		@apply mr-1 block grow rounded-sm border border-field-border bg-field p-1 text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
+	/*
+	 * A field and its submit share one box in the top bar and on the Search page.
+	 * The box draws the border and the focus ring, so the input inside keeps no
+	 * outline of its own. The top bar keeps the light palette in every mode, so
+	 * its group uses the fixed field tokens; the page-* tokens follow the mode.
+	 */
+	.nav-search-group,
+	.page-search-group {
+		@apply flex w-full overflow-hidden rounded-sm border;
+		@apply focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-link;
 	}
 
-	/*
-	 * The Search page's field and submit share one box. The box draws the border
-	 * and the focus ring, so the input inside keeps no outline of its own. The
-	 * page-* tokens follow the mode, unlike the top bar's field tokens.
-	 */
+	.nav-search-group {
+		@apply border-field-border bg-field;
+	}
+
+	.nav-search-group > input {
+		@apply min-w-0 grow bg-transparent p-1 text-xs text-nav-ink outline-none;
+	}
+
 	.page-search-group {
-		@apply flex w-full overflow-hidden rounded-sm border border-page-field-border bg-page-field;
-		@apply focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-link;
+		@apply border-page-field-border bg-page-field;
 	}
 
 	.page-search-group > input {

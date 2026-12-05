@@ -43,11 +43,15 @@ test('the palette follows the selected mode', async ({ page }) => {
 	await page.goto('/en/');
 	const body = page.locator('body');
 	const nav = page.locator('#top_nav nav');
+	const searchGroup = page.locator('.nav-search-group');
+	const searchInput = page.locator('#search-input');
 	const link = page.locator('.body a').first();
 
 	await expect(body).toHaveCSS('background-color', 'rgb(255, 255, 255)');
 	await expect(body).toHaveCSS('color', 'rgb(34, 34, 34)');
 	await expect(nav).toHaveCSS('background-color', 'rgb(250, 250, 250)');
+	await expect(searchGroup).toHaveCSS('background-color', 'rgb(255, 255, 255)');
+	await expect(searchInput).toHaveCSS('color', 'rgb(51, 51, 51)');
 	await expect(link).toHaveCSS('color', 'rgb(220, 42, 0)');
 
 	await page.locator('#mode_toggle').click();
@@ -55,6 +59,8 @@ test('the palette follows the selected mode', async ({ page }) => {
 	await expect(body).toHaveCSS('background-color', 'rgb(36, 36, 41)');
 	await expect(body).toHaveCSS('color', 'rgb(255, 255, 255)');
 	await expect(nav).toHaveCSS('background-color', 'rgb(250, 250, 250)');
+	await expect(searchGroup).toHaveCSS('background-color', 'rgb(255, 255, 255)');
+	await expect(searchInput).toHaveCSS('color', 'rgb(51, 51, 51)');
 	await expect(link).toHaveCSS('color', 'rgb(49, 155, 224)');
 
 	await page.locator('#mode_toggle').click();
