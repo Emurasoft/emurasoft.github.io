@@ -4,6 +4,7 @@ import 'basecoat-css/sidebar';
 import type { PageHeading } from '../lib/headings';
 import { buildPageToc, buildPageTocTree, type PageTocNode } from '../lib/page-toc';
 import { isThemeMode, nextThemeMode, THEME_STORAGE_KEY, type ThemeMode } from '../lib/theme';
+import { initCodeCopy } from './code-copy';
 import { createPanelAnimator, type PanelSide } from './sidebar-animation';
 
 const HOVER_CLOSE_DELAY = 120;
@@ -31,6 +32,7 @@ const initHelp = (): void => {
 	setupLanguageMenuHover();
 	setupSearchToggle();
 	setupLocalSearchForm();
+	initCodeCopy();
 };
 
 document.addEventListener('DOMContentLoaded', initHelp);
