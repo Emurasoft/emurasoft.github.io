@@ -46,7 +46,10 @@ export const findInlineDestination = (source: string, closeBracket: number): Inl
 	cursor = skipSpaces(source, cursor);
 	const title = source[cursor];
 	if (title === '"' || title === "'" || title === '(') {
-		const closer = title === '(' ? ')' : title;
+		let closer = title;
+		if (title === '(') {
+			closer = ')';
+		}
 		const close = source.indexOf(closer, cursor + 1);
 		if (close === -1) {
 			return null;

@@ -4,34 +4,38 @@ import { fileURLToPath } from 'node:url';
 import type { Code } from 'mdast';
 import { defineMdastPlugin } from 'satteri';
 import { helpPageInfo } from './context';
+import { closesFence, openingFence, type Fence } from './mask';
 
-interface IncludedText {
+export interface IncludedText {
 	text: string;
 	lastDepth: number;
 }
 
-const FENCE_OPEN = /^ {0,3}(`{3,}|~{3,})/;
-const FENCE_CLOSE = /^ {0,3}(`{3,}|~{3,})\s*$/;
 const INCLUDE_OPEN = /^ {0,3}(`{3,}|~{3,})\{include\}(?:[ \t]+(.*?))?[ \t]*$/;
 const HEADING = /^( {0,3})(#{1,6})(?=\s|$)/;
 const OPTION = /^\s*:[A-Za-z0-9_-]+:/;
 
-interface Fence {
-	marker: string;
-	length: number;
+export interface IncludeLine {
+	fence: Fence;
+	target: string;
 }
 
-const openingFence = (line: string): Fence | null => {
-	const match = FENCE_OPEN.exec(line);
+/** The fence and target of a `{include}` opening line, or null for any other line. */
+export const includeLine = (line: string): IncludeLine | null => {
+	const match = INCLUDE_OPEN.exec(line);
 	if (match === null) {
 		return null;
 	}
-	return { marker: match[1][0], length: match[1].length };
+	return { fence: { marker: match[1][0], length: match[1].length }, target: (match.at(2) ?? '').trim() };
 };
 
-const closesFence = (fence: Fence, line: string): boolean => {
-	const match = FENCE_CLOSE.exec(line);
-	return match !== null && match[1][0] === fence.marker && match[1].length >= fence.length;
+/** The ATX heading level of a line, or 0 when the line is not a heading. */
+export const headingDepth = (line: string): number => {
+	const match = HEADING.exec(line);
+	if (match === null) {
+		return 0;
+	}
+	return match[2].length;
 };
 
 /**
@@ -49,13 +53,12 @@ export const includeTargets = (markdown: string, pageDirectory: string): string[
 			}
 			continue;
 		}
-		const include = INCLUDE_OPEN.exec(line);
+		const include = includeLine(line);
 		if (include !== null) {
-			const target = (include.at(2) ?? '').trim();
-			if (target !== '') {
-				targets.push(resolve(pageDirectory, target));
+			if (include.target !== '') {
+				targets.push(resolve(pageDirectory, include.target));
 			}
-			fence = { marker: include[1][0], length: include[1].length };
+			fence = include.fence;
 			continue;
 		}
 		fence = openingFence(line);
@@ -139,25 +142,35 @@ export const helpIncludesPlugin = defineMdastPlugin({
 	},
 });
 
+/** Read an included file and shift its headings under the current page heading. */
+export const readInclude = (
+	target: string,
+	body: string,
+	pageDirectory: string,
+	sourcePath: string,
+	currentDepth: number,
+): IncludedText => {
+	if (target === '') {
+		throw new Error(`Include directive is missing a file path in ${sourcePath}`);
+	}
+	const option = body.split(/\r?\n/).find((line) => OPTION.test(line));
+	if (option !== undefined) {
+		throw new Error(`Unsupported {include} option "${option.trim()}" in ${sourcePath}`);
+	}
+	let contents: string;
+	try {
+		contents = readFileSync(resolve(pageDirectory, target), 'utf8');
+	} catch {
+		throw new Error(`Missing include file "${target}" in ${sourcePath}`);
+	}
+	return normalizeIncludedHeadings(contents, currentDepth);
+};
+
 export const expandInclude = (
 	node: Code,
 	pageDirectory: string,
 	sourcePath: string,
 	currentDepth: number,
 ): IncludedText => {
-	const includePath = node.meta?.trim() ?? '';
-	if (includePath === '') {
-		throw new Error(`Include directive is missing a file path in ${sourcePath}`);
-	}
-	const option = node.value.split(/\r?\n/).find((line) => OPTION.test(line));
-	if (option !== undefined) {
-		throw new Error(`Unsupported {include} option "${option.trim()}" in ${sourcePath}`);
-	}
-	let contents: string;
-	try {
-		contents = readFileSync(resolve(pageDirectory, includePath), 'utf8');
-	} catch {
-		throw new Error(`Missing include file "${includePath}" in ${sourcePath}`);
-	}
-	return normalizeIncludedHeadings(contents, currentDepth);
+	return readInclude(node.meta?.trim() ?? '', node.value, pageDirectory, sourcePath, currentDepth);
 };

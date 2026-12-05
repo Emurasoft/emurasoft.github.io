@@ -79,11 +79,6 @@ export default {
 			const target = LEGACY_REDIRECTS[url.pathname];
 			return Response.redirect(resolveTarget(target, url), 301);
 		}
-		// A direct `.md` request names the representation itself; serve it
-		// without negotiating again.
-		if (url.pathname.endsWith('.md')) {
-			return env.ASSETS.fetch(request);
-		}
 		const markdownPath = markdownPathForRequest(url.pathname);
 		const negotiable = markdownPath !== null && (request.method === 'GET' || request.method === 'HEAD');
 		if (negotiable && preferredRepresentation(request.headers.get('accept')) === 'markdown') {

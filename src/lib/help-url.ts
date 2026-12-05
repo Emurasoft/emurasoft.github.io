@@ -71,12 +71,17 @@ export const entryOutputFile = (lang: Lang, docname: string): string => {
 };
 
 /**
- * The served path of a page's Markdown copy. A section page keeps the shape
- * `routeParam` gives the HTML route, so `/en/cmd/` also has `/en/cmd.md`, and
- * the language home has `/en/index.md`.
+ * The build output file for a page's Markdown copy, relative to the output
+ * directory. A section page keeps the shape `routeParam` gives the HTML route,
+ * so `cmd/index` writes `cmd.md` and the language home writes `index.md`.
  */
+export const markdownOutputFile = (lang: Lang, docname: string): string => {
+	return `${lang}/${routeParam(docname)}.md`;
+};
+
+/** The served path of a page's Markdown copy. */
 export const markdownAssetPath = (lang: Lang, docname: string): string => {
-	return `/${lang}/${routeParam(docname)}.md`;
+	return `/${markdownOutputFile(lang, docname)}`;
 };
 
 /** The absolute Markdown URL a page advertises with its alternate link. */
@@ -84,16 +89,16 @@ export const markdownUrl = (lang: Lang, docname: string): string => {
 	return `${HELP_ORIGIN}${markdownAssetPath(lang, docname)}`;
 };
 
-/** Directories under a language folder that hold assets rather than pages. */
-const ASSET_DIRECTORIES = ['_images', '_static', 'pagefind'] as const;
-
 /**
  * The Markdown asset a page request should try, or null when the path names
- * something other than a page. The root path, a dotted last segment such as
- * `sitemap.xml`, and the asset folders keep the HTML or asset behavior.
+ * something other than a page. The root path and a dotted last segment such as
+ * `sitemap.xml` or an image file keep the HTML or asset behavior.
  */
 export const markdownPathForRequest = (pathname: string): string | null => {
-	const trimmed = pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+	let trimmed = pathname;
+	if (trimmed.endsWith('/')) {
+		trimmed = trimmed.slice(0, -1);
+	}
 	const segments = trimmed.split('/').filter((segment) => segment !== '');
 	if (segments.length === 0) {
 		return null;
@@ -105,11 +110,7 @@ export const markdownPathForRequest = (pathname: string): string | null => {
 	if (segments.length === 1) {
 		return `/${lang}/index.md`;
 	}
-	const last = segments[segments.length - 1];
-	if (last.includes('.')) {
-		return null;
-	}
-	if (ASSET_DIRECTORIES.some((directory) => directory === segments[1])) {
+	if (segments[segments.length - 1].includes('.')) {
 		return null;
 	}
 	return `${trimmed}.md`;

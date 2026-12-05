@@ -1,7 +1,7 @@
 import { Glob } from 'bun';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { entryOutputFile, markdownAssetPath } from '../src/lib/help-url';
+import { entryOutputFile, markdownOutputFile } from '../src/lib/help-url';
 import { LANGS } from '../src/lib/langs';
 import { getDocnames } from '../src/lib/site';
 import { toPosixPath } from './lib/paths';
@@ -22,9 +22,7 @@ const listExpectedOutputs = (): Set<string> => {
 	for (const lang of LANGS) {
 		for (const docname of getDocnames(lang).list) {
 			expected.add(entryOutputFile(lang, docname));
-			// Every page also has a sibling Markdown copy. The leading slash of
-			// the served path is not part of a build-output path.
-			expected.add(markdownAssetPath(lang, docname).slice(1));
+			expected.add(markdownOutputFile(lang, docname));
 		}
 		expected.add(`${lang}/search.html`);
 		expected.add(`${lang}/genindex.html`);
@@ -39,10 +37,8 @@ const listActualOutputs = async (): Promise<Set<string>> => {
 		if (!existsSync(directory)) {
 			continue;
 		}
-		for (const pattern of ['**/*.html', '**/*.md']) {
-			for await (const relative of new Glob(pattern).scan({ cwd: directory })) {
-				actual.add(`${lang}/${toPosixPath(relative)}`);
-			}
+		for await (const relative of new Glob('**/*.{html,md}').scan({ cwd: directory })) {
+			actual.add(`${lang}/${toPosixPath(relative)}`);
 		}
 	}
 	return actual;

@@ -28,12 +28,9 @@ export const getStaticPaths = (): StaticPath[] => {
 };
 
 export const GET: APIRoute = ({ params, props }) => {
-	const { lang, path } = params;
+	const { lang } = params;
 	if (lang === undefined || !isLang(lang)) {
 		throw new Error(`Unknown build language: ${lang}`);
-	}
-	if (path === undefined) {
-		throw new Error('Missing Markdown docname');
 	}
 	const { docname } = props as Props;
 	const markdown = renderHelpMarkdownFile(helpPageFilePath(lang, docname));

@@ -1,34 +1,22 @@
 import { readFileSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { consumeFrontmatter } from '../frontmatter';
 import { resolveHelpLink } from '../links';
 import { buildChildren, nodeForEntry, type NavNode } from '../nav';
 import { parseToctreeBody } from '../toctree';
-import { createHelpContext, type HelpTransformContext } from './context';
-import { findInlineDestination } from './destination';
+import { requireHelpContext, type HelpTransformContext } from './context';
 import { imageAssetUrl, rewriteImageUrl } from './images';
-import { normalizeIncludedHeadings } from './includes';
-import { isEscaped, markFencedBlocks, markHtmlComments, markInlineCode } from './mask';
+import { headingDepth, includeLine, readInclude } from './includes';
+import { closingIndex, createMask, findInlineLinks, isEscaped, normalizeLineEndings, openingFence } from './mask';
+import { resolveSubstitution, SUBSTITUTION } from './substitution';
 
 // The Help sources are authored for the HTML pipeline: links are relative and
 // extensionless, images live in `_images`, and section pages hold `{toctree}`
 // blocks. The Markdown copy rewrites those pieces so an agent that reads the
 // page gets links and child pages that resolve.
 
-const FENCE_OPEN = /^ {0,3}(`{3,}|~{3,})/;
-const FENCE_CLOSE = /^ {0,3}(`{3,}|~{3,})\s*$/;
-const INCLUDE_OPEN = /^ {0,3}(`{3,}|~{3,})\{include\}(?:[ \t]+(.*?))?[ \t]*$/;
 const TOCTREE_OPEN = /^ {0,3}(`{3,}|~{3,})\{toctree\}\s*$/;
-const HEADING = /^ {0,3}(#{1,6})(?=\s|$)/;
-const OPTION = /^\s*:[A-Za-z0-9_-]+:/;
-const SUBSTITUTION = /\{\{([A-Za-z0-9_-]+)\}\}/g;
-const LINK_CLOSE = /\]\(/g;
-
-interface Fence {
-	marker: string;
-	length: number;
-}
 
 interface Edit {
 	start: number;
@@ -63,48 +51,18 @@ export const renderHelpMarkdown = ({ source, context, filePath }: MarkdownRender
 
 export const renderHelpMarkdownFile = (filePath: string): string => {
 	const source = readFileSync(filePath, 'utf8');
-	const fileURL = pathToFileURL(filePath);
-	const context = createHelpContext(fileURL);
-	if (context === null) {
-		throw new Error(`Help context is unavailable for ${fileURL.href}`);
-	}
+	const context = requireHelpContext(pathToFileURL(filePath));
 	return renderHelpMarkdown({ source, context, filePath });
 };
 
 const normalizeSource = (source: string): string => {
-	const normalized = source.replace(/^﻿/, '').replaceAll('\r\n', '\n').replaceAll('\r', '\n');
+	const normalized = normalizeLineEndings(source.replace(/^﻿/, ''));
 	const lines = normalized.split('\n');
 	const start = consumeFrontmatter(lines);
 	if (start === 0) {
 		return normalized;
 	}
 	return lines.slice(start).join('\n').replace(/^\n+/, '');
-};
-
-const openingFence = (line: string): Fence | null => {
-	const match = FENCE_OPEN.exec(line);
-	if (match === null) {
-		return null;
-	}
-	return { marker: match[1][0], length: match[1].length };
-};
-
-const closesFence = (fence: Fence, line: string): boolean => {
-	const match = FENCE_CLOSE.exec(line);
-	if (match === null) {
-		return false;
-	}
-	return match[1][0] === fence.marker && match[1].length >= fence.length;
-};
-
-/** The index of the line that closes the fence, or -1 when it never closes. */
-const closingIndex = (lines: readonly string[], start: number, fence: Fence): number => {
-	for (let index = start; index < lines.length; index++) {
-		if (closesFence(fence, lines[index])) {
-			return index;
-		}
-	}
-	return -1;
 };
 
 const expandIncludeFences = (source: string, pageDirectory: string, sourcePath: string): string => {
@@ -114,16 +72,15 @@ const expandIncludeFences = (source: string, pageDirectory: string, sourcePath: 
 	let index = 0;
 	while (index < lines.length) {
 		const line = lines[index];
-		const include = INCLUDE_OPEN.exec(line);
+		const include = includeLine(line);
 		if (include !== null) {
-			const fence = { marker: include[1][0], length: include[1].length };
-			const close = closingIndex(lines, index + 1, fence);
+			const close = closingIndex(lines, index + 1, include.fence);
 			if (close === -1) {
 				throw new Error(`Unterminated {include} block in ${sourcePath}`);
 			}
-			const expanded = expandIncludeBody(
+			const expanded = readInclude(
+				include.target,
 				lines.slice(index + 1, close).join('\n'),
-				(include.at(2) ?? '').trim(),
 				pageDirectory,
 				sourcePath,
 				currentDepth,
@@ -144,37 +101,14 @@ const expandIncludeFences = (source: string, pageDirectory: string, sourcePath: 
 			index = close + 1;
 			continue;
 		}
-		const heading = HEADING.exec(line);
-		if (heading !== null) {
-			currentDepth = heading[1].length;
+		const depth = headingDepth(line);
+		if (depth > 0) {
+			currentDepth = depth;
 		}
 		out.push(line);
 		index++;
 	}
 	return out.join('\n');
-};
-
-const expandIncludeBody = (
-	body: string,
-	target: string,
-	pageDirectory: string,
-	sourcePath: string,
-	currentDepth: number,
-): { text: string; lastDepth: number } => {
-	if (target === '') {
-		throw new Error(`Include directive is missing a file path in ${sourcePath}`);
-	}
-	const option = body.split(/\r?\n/).find((line) => OPTION.test(line));
-	if (option !== undefined) {
-		throw new Error(`Unsupported {include} option "${option.trim()}" in ${sourcePath}`);
-	}
-	let contents: string;
-	try {
-		contents = readFileSync(resolve(pageDirectory, target), 'utf8');
-	} catch {
-		throw new Error(`Missing include file "${target}" in ${sourcePath}`);
-	}
-	return normalizeIncludedHeadings(contents, currentDepth);
 };
 
 const replaceToctreeFences = (source: string, context: HelpTransformContext): string => {
@@ -252,36 +186,26 @@ const escapeLinkText = (text: string): string => {
 	return text.replaceAll('[', '\\[').replaceAll(']', '\\]');
 };
 
-const createMask = (source: string): Uint8Array => {
-	const mask = new Uint8Array(source.length);
-	markFencedBlocks(source, mask);
-	markHtmlComments(source, mask);
-	markInlineCode(source, mask);
-	return mask;
-};
-
+/** Apply non-overlapping edits in one pass, in source order. */
 const applyEdits = (source: string, edits: readonly Edit[]): string => {
-	let result = source;
-	for (const edit of edits.toSorted((left, right) => right.start - left.start)) {
-		result = `${result.slice(0, edit.start)}${edit.text}${result.slice(edit.end)}`;
+	const sorted = edits.toSorted((left, right) => left.start - right.start);
+	const parts: string[] = [];
+	let cursor = 0;
+	for (const edit of sorted) {
+		parts.push(source.slice(cursor, edit.start), edit.text);
+		cursor = edit.end;
 	}
-	return result;
+	parts.push(source.slice(cursor));
+	return parts.join('');
 };
 
 const rewriteInline = (source: string, context: HelpTransformContext): string => {
 	const mask = createMask(source);
 	const edits: Edit[] = [];
-	for (const match of source.matchAll(LINK_CLOSE)) {
-		const closeBracket = match.index;
-		if (mask[closeBracket] === 1 || isEscaped(source, closeBracket)) {
-			continue;
-		}
-		const target = findInlineDestination(source, closeBracket);
-		if (target === null) {
-			continue;
-		}
+	for (const link of findInlineLinks(source, mask)) {
+		const target = link.destination;
 		const destination = source.slice(target.start, target.end);
-		const openBracket = openingBracketAt(source, closeBracket);
+		const openBracket = openingBracketAt(source, link.closeBracket);
 		const isImage = openBracket !== null && source[openBracket - 1] === '!';
 		let rewritten: string;
 		if (isImage) {
@@ -336,6 +260,9 @@ const rewriteLink = (destination: string, context: HelpTransformContext): string
 };
 
 const applySubstitutionValues = (source: string, context: HelpTransformContext): string => {
+	if (!source.includes('{{')) {
+		return source;
+	}
 	const mask = createMask(source);
 	const edits: Edit[] = [];
 	for (const match of source.matchAll(SUBSTITUTION)) {
@@ -343,23 +270,10 @@ const applySubstitutionValues = (source: string, context: HelpTransformContext):
 		if (mask[start] === 1) {
 			continue;
 		}
-		const value = substitutionValue(match[1], context);
+		const value = resolveSubstitution(match[1], context).text;
 		if (value !== match[0]) {
 			edits.push({ start, end: start + match[0].length, text: value });
 		}
 	}
 	return applyEdits(source, edits);
-};
-
-const substitutionValue = (name: string, context: HelpTransformContext): string => {
-	if (name === 'version') {
-		return context.version;
-	}
-	if (name === 'pro') {
-		return context.labels.pro.label;
-	}
-	if (name === 'profree') {
-		return context.labels.profree.label;
-	}
-	throw new Error(`Unknown substitution "{{${name}}}" in ${context.page.sourcePath}`);
 };
