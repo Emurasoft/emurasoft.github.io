@@ -39,6 +39,7 @@ export interface Messages {
 	};
 	not_found: {
 		title: string;
+		home_link: string;
 	};
 	search: {
 		placeholder: string;

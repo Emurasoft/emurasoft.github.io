@@ -1,7 +1,7 @@
 ---
 import HelpLayout from '../layouts/HelpLayout.astro';
-import { HELP_ORIGIN } from '../lib/help-url';
-import { NOT_FOUND_TITLE } from '../i18n/ui';
+import { HELP_ORIGIN, servedHref } from '../lib/help-url';
+import { NOT_FOUND_HOME_LINK, NOT_FOUND_TITLE, SEARCH_BUTTON, SEARCH_LABEL, SEARCH_PAGE_PLACEHOLDER } from '../i18n/ui';
 ---
 
 <HelpLayout
@@ -13,8 +13,58 @@ import { NOT_FOUND_TITLE } from '../i18n/ui';
 	noindex
 >
 	<h1 id="not-found-title">{NOT_FOUND_TITLE.en}</h1>
+	<form
+		id="not-found-search"
+		action={servedHref('en', 'search')}
+		method="get"
+		class="mt-4 max-w-md"
+	>
+		<label
+			for="not-found-search-input"
+			class="sr-only"
+		>
+			{SEARCH_LABEL.en}
+		</label>
+		<div class="page-search-group">
+			<input
+				id="not-found-search-input"
+				type="search"
+				name="q"
+				autocomplete="off"
+				autocorrect="off"
+				autocapitalize="off"
+				spellcheck="false"
+				placeholder={SEARCH_PAGE_PLACEHOLDER.en}
+			/>
+			<button
+				type="submit"
+				class="btn h-auto rounded-none border-l border-page-field-border bg-page-button px-4 text-sm text-page-button-ink"
+			>
+				{SEARCH_BUTTON.en}
+			</button>
+		</div>
+	</form>
+	<p>
+		<a
+			id="not-found-home"
+			href={servedHref('en', 'index')}
+		>
+			{NOT_FOUND_HOME_LINK.en}
+		</a>
+	</p>
 	<script>
-		import { HTML_LANG, NOT_FOUND_TITLE, OG_LOCALE, TITLE_SEPARATOR, TITLE_SUFFIX } from '../i18n/ui';
+		import {
+			HTML_LANG,
+			NOT_FOUND_HOME_LINK,
+			NOT_FOUND_TITLE,
+			OG_LOCALE,
+			SEARCH_BUTTON,
+			SEARCH_LABEL,
+			SEARCH_PAGE_PLACEHOLDER,
+			SEARCH_PLACEHOLDER,
+			TITLE_SEPARATOR,
+			TITLE_SUFFIX,
+		} from '../i18n/ui';
 		import { isLang, type Lang } from '../lib/langs';
 		import { acceptLanguageTarget } from '../lib/root-redirect';
 
@@ -22,6 +72,20 @@ import { NOT_FOUND_TITLE } from '../i18n/ui';
 			const meta = document.head.querySelector(selector);
 			if (meta !== null) {
 				meta.setAttribute('content', content);
+			}
+		};
+
+		const setText = (selector: string, text: string): void => {
+			const element = document.querySelector(selector);
+			if (element !== null) {
+				element.textContent = text;
+			}
+		};
+
+		const setAttribute = (selector: string, name: string, value: string): void => {
+			const element = document.querySelector(selector);
+			if (element !== null) {
+				element.setAttribute(name, value);
 			}
 		};
 
@@ -52,6 +116,17 @@ import { NOT_FOUND_TITLE } from '../i18n/ui';
 			}
 			setMetaContent('meta[property="og:site_name"]', TITLE_SUFFIX[lang]);
 			setMetaContent('meta[property="og:locale"]', OG_LOCALE[lang]);
+			const searchHref = `/${lang}/search`;
+			setAttribute('#not-found-search', 'action', searchHref);
+			setAttribute('#not-found-search-input', 'placeholder', SEARCH_PAGE_PLACEHOLDER[lang]);
+			setText('label[for="not-found-search-input"]', SEARCH_LABEL[lang]);
+			setText('#not-found-search button[type="submit"]', SEARCH_BUTTON[lang]);
+			setAttribute('#not-found-home', 'href', `/${lang}/`);
+			setText('#not-found-home', NOT_FOUND_HOME_LINK[lang]);
+			setAttribute('#searchbox form', 'action', searchHref);
+			setAttribute('#search-input', 'placeholder', SEARCH_PLACEHOLDER[lang]);
+			setText('#searchbox label', SEARCH_LABEL[lang]);
+			setText('#searchbox button', SEARCH_BUTTON[lang]);
 		}
 	</script>
 </HelpLayout>

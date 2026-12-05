@@ -42,6 +42,7 @@ topic_nav = "Topic navigation"
 
 [not_found]
 title = "404 page not found"
+home_link = "Back to home"
 
 [search]
 placeholder = "Search"

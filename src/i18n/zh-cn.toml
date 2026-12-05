@@ -42,6 +42,7 @@ topic_nav = "主题导航"
 
 [not_found]
 title = "404 页面未找到"
+home_link = "返回首页"
 
 [search]
 placeholder = ""

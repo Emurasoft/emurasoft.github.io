@@ -56,6 +56,9 @@ export const HIDE_PAGE_CONTENTS_LABEL: Record<Lang, string> = byLang((messages) 
 /** The browser title and heading of the 404 page. */
 export const NOT_FOUND_TITLE: Record<Lang, string> = byLang((messages) => messages.not_found.title);
 
+/** The link back to the Help home page on the 404 page. */
+export const NOT_FOUND_HOME_LINK: Record<Lang, string> = byLang((messages) => messages.not_found.home_link);
+
 /** The label of the first link, which moves keyboard focus to the main content. */
 export const SKIP_TO_CONTENT_LABEL: Record<Lang, string> = byLang((messages) => messages.nav.skip_to_content);
 
