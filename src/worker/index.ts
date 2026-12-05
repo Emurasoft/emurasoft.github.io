@@ -1,4 +1,5 @@
 import { preferredRepresentation } from '../lib/accept-markdown';
+import { entityTagFor, matchesIfNoneMatch } from '../lib/entity-tag';
 import { markdownPathForRequest } from '../lib/help-url';
 import { HELP_ORIGIN } from '../lib/origin';
 import { acceptLanguageTarget } from '../lib/root-redirect';
@@ -30,6 +31,49 @@ const withVaryAccept = (response: Response): Response => {
 		headers.set('Vary', `${vary}, ${VARY_ACCEPT}`);
 	}
 	return new Response(response.body, {
+		status: response.status,
+		statusText: response.statusText,
+		headers,
+	});
+};
+
+/**
+ * A copy of a page request that asks the asset server for the stored bytes, so
+ * the ETag derived from the body does not depend on the client's encoding.
+ */
+const withIdentityEncoding = (request: Request): Request => {
+	if (request.headers.get('accept-encoding') === 'identity') {
+		return request;
+	}
+	const headers = new Headers(request.headers);
+	headers.set('Accept-Encoding', 'identity');
+	return new Request(request, { headers });
+};
+
+/**
+ * Give a page response a strong ETag derived from its body, and answer a
+ * matching `If-None-Match` with 304. Only a GET page response with status 200
+ * and no ETag of its own is hashed; the Markdown asset carries a validator
+ * already and is returned unchanged. HEAD has no body to hash, so it keeps the
+ * asset server's response as is.
+ */
+const withEntityTag = async (request: Request, response: Response): Promise<Response> => {
+	if (request.method !== 'GET' || response.status !== 200 || response.headers.has('etag')) {
+		return response;
+	}
+	const body = await response.arrayBuffer();
+	const etag = await entityTagFor(body);
+	const headers = new Headers(response.headers);
+	headers.set('ETag', etag);
+	if (matchesIfNoneMatch(request.headers.get('if-none-match'), etag)) {
+		headers.delete('Content-Length');
+		return new Response(null, {
+			status: 304,
+			statusText: 'Not Modified',
+			headers,
+		});
+	}
+	return new Response(body, {
 		status: response.status,
 		statusText: response.statusText,
 		headers,
@@ -91,9 +135,13 @@ export default {
 				return markdown;
 			}
 		}
-		const response = await env.ASSETS.fetch(request);
+		let assetRequest = request;
+		if (markdownPath !== null && request.method === 'GET') {
+			assetRequest = withIdentityEncoding(request);
+		}
+		const response = await env.ASSETS.fetch(assetRequest);
 		if (markdownPath !== null) {
-			return withVaryAccept(response);
+			return withVaryAccept(await withEntityTag(request, response));
 		}
 		return response;
 	},

@@ -5,7 +5,12 @@ interface StubEnv {
 	ASSETS: { fetch(request: Request): Promise<Response> };
 }
 
-const createEnv = (calls: Request[], missing: string[] = [], notModified: string[] = []): StubEnv => ({
+const createEnv = (
+	calls: Request[],
+	missing: string[] = [],
+	notModified: string[] = [],
+	bodies: Record<string, string> = {},
+): StubEnv => ({
 	ASSETS: {
 		fetch: (request: Request): Promise<Response> => {
 			calls.push(request);
@@ -18,10 +23,12 @@ const createEnv = (calls: Request[], missing: string[] = [], notModified: string
 			}
 			if (path.endsWith('.md')) {
 				return Promise.resolve(
-					new Response('markdown', { headers: { 'Content-Type': 'text/markdown; charset=utf-8' } }),
+					new Response('markdown', {
+						headers: { 'Content-Type': 'text/markdown; charset=utf-8', ETag: '"asset-etag"' },
+					}),
 				);
 			}
-			return Promise.resolve(new Response('asset'));
+			return Promise.resolve(new Response(bodies[path] ?? 'asset'));
 		},
 	},
 });
@@ -190,6 +197,11 @@ describe('markdown negotiation', () => {
 		expect(paths(calls)).toEqual(['/en/cmd/file/file_new']);
 	});
 
+	test('keeps the asset ETag on a negotiated Markdown response', async () => {
+		const response = await worker.fetch(markdownRequest('/en/cmd/file/file_new'), createEnv([]));
+		expect(response.headers.get('etag')).toBe('"asset-etag"');
+	});
+
 	test('serves a direct .md request without negotiating', async () => {
 		const calls: Request[] = [];
 		const incoming = request('/en/cmd/file/file_new.md');
@@ -197,5 +209,84 @@ describe('markdown negotiation', () => {
 		expect(await response.text()).toBe('markdown');
 		expect(response.headers.get('vary')).toBeNull();
 		expect(calls).toEqual([incoming]);
+	});
+});
+
+describe('HTML entity tags', () => {
+	const page = '/en/cmd/file/file_new';
+
+	const pageEtag = async (bodies: Record<string, string> = {}): Promise<string> => {
+		const response = await worker.fetch(request(page), createEnv([], [], [], bodies));
+		return response.headers.get('etag') ?? '';
+	};
+
+	test('adds a strong ETag to a page response', async () => {
+		const response = await worker.fetch(request(page), createEnv([]));
+		expect(response.status).toBe(200);
+		expect(await response.text()).toBe('asset');
+		expect(response.headers.get('etag')).toMatch(/^"[0-9a-f]{64}"$/);
+		expect(response.headers.get('vary')).toContain('Accept');
+	});
+
+	test('derives the ETag from the body', async () => {
+		const first = await pageEtag();
+		expect(await pageEtag()).toBe(first);
+		expect(await pageEtag({ [page]: 'another asset' })).not.toBe(first);
+	});
+
+	test('answers 304 when If-None-Match matches', async () => {
+		const etag = await pageEtag();
+		for (const header of [etag, `W/${etag}`, '*']) {
+			const response = await worker.fetch(
+				request(page, 'http://127.0.0.1:8787', { headers: { 'If-None-Match': header } }),
+				createEnv([]),
+			);
+			expect(response.status).toBe(304);
+			expect(await response.text()).toBe('');
+			expect(response.headers.get('etag')).toBe(etag);
+			expect(response.headers.get('vary')).toContain('Accept');
+		}
+	});
+
+	test('serves the page when If-None-Match does not match', async () => {
+		const response = await worker.fetch(
+			request(page, 'http://127.0.0.1:8787', { headers: { 'If-None-Match': '"other"' } }),
+			createEnv([]),
+		);
+		expect(response.status).toBe(200);
+		expect(await response.text()).toBe('asset');
+		expect(response.headers.get('etag')).toMatch(/^"[0-9a-f]{64}"$/);
+	});
+
+	test('tags the HTML page when the markdown asset is missing', async () => {
+		const response = await worker.fetch(markdownRequest('/en/search'), createEnv([], ['/en/search.md']));
+		expect(await response.text()).toBe('asset');
+		expect(response.headers.get('etag')).toMatch(/^"[0-9a-f]{64}"$/);
+	});
+
+	test('leaves a 404 page without an ETag', async () => {
+		const response = await worker.fetch(
+			markdownRequest('/en/no-such-page'),
+			createEnv([], ['/en/no-such-page', '/en/no-such-page.md']),
+		);
+		expect(response.status).toBe(404);
+		expect(response.headers.get('etag')).toBeNull();
+	});
+
+	test('asks the asset server for the stored bytes on a page GET', async () => {
+		const calls: Request[] = [];
+		await worker.fetch(request(page), createEnv(calls));
+		expect(calls[0].headers.get('accept-encoding')).toBe('identity');
+	});
+
+	test('leaves the encoding alone for HEAD and direct .md requests', async () => {
+		const headCalls: Request[] = [];
+		const head = await worker.fetch(request(page, 'http://127.0.0.1:8787', { method: 'HEAD' }), createEnv(headCalls));
+		expect(head.headers.get('etag')).toBeNull();
+		expect(headCalls[0].headers.get('accept-encoding')).toBeNull();
+
+		const markdownCalls: Request[] = [];
+		await worker.fetch(request('/en/cmd/file/file_new.md'), createEnv(markdownCalls));
+		expect(markdownCalls[0].headers.get('accept-encoding')).toBeNull();
 	});
 });
