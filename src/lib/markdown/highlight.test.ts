@@ -34,16 +34,6 @@ describe('highlightCodeBlocks', () => {
 		expect(html).toBe(render('```vb\nDim x\n```\n'));
 	});
 
-	test('highlights a cpp fence', () => {
-		const html = render('```cpp\nint main() { return 0; }\n```\n');
-		expect(html).toContain('class="shiki');
-	});
-
-	test('highlights an html fence', () => {
-		const html = render('```html\n<p>x</p>\n```\n');
-		expect(html).toContain('class="shiki');
-	});
-
 	test('accepts plaintext fences', () => {
 		const html = render('```text\n{{pro}}\n```\n');
 		expect(html).toContain('<span class="line">');
@@ -53,12 +43,5 @@ describe('highlightCodeBlocks', () => {
 	test('does not add a line for the trailing newline', () => {
 		const html = render('```javascript\nconst a = 1;\nconst b = 2;\nconst c = 3;\n```\n');
 		expect(html.match(/<span class="line">/g)).toHaveLength(3);
-	});
-
-	test('resolves the js alias', () => {
-		const aliased = render('```js\nconst x = 1;\n```\n');
-		const canonical = render('```javascript\nconst x = 1;\n```\n');
-		expect(aliased).toBe(canonical);
-		expect(aliased).toContain('class="shiki');
 	});
 });

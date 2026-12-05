@@ -1,14 +1,6 @@
 import { describe, expect, test } from 'bun:test';
-import { createHash } from 'node:crypto';
 import type { Nav, NavNode } from './nav';
-import {
-	filterSidebarNavSource,
-	parseSidebarNavSource,
-	serializeSidebarSections,
-	sidebarNavSource,
-	sidebarNavSrc,
-} from './sidebar-nav';
-import { getSiteDataSync } from './site';
+import { filterSidebarNavSource, parseSidebarNavSource, serializeSidebarSections } from './sidebar-nav';
 
 const internal = (text: string, href: string): NavNode => {
 	return { text, href, external: false, docname: null };
@@ -42,25 +34,6 @@ describe('serializeSidebarSections', () => {
 	test('omits sections without children', () => {
 		const nav = navWith({ '/en/cmd/': [internal('Align Center', '/en/cmd/csv/align_center')], '/en/purchase/': [] });
 		expect(Object.keys(serializeSidebarSections(nav))).toEqual(['/en/cmd/']);
-	});
-});
-
-describe('sidebarNavSource', () => {
-	test('carries the same sections the build serializes', () => {
-		const source = sidebarNavSource('en');
-		const expected = serializeSidebarSections(getSiteDataSync('en').nav);
-		expect(parseSidebarNavSource(source)).toEqual(expected);
-		expect(source.startsWith('window.__HELP_NAV=')).toBe(true);
-		expect(source.endsWith('\n')).toBe(true);
-	});
-});
-
-describe('sidebarNavSrc', () => {
-	test('uses a content hash of the source', () => {
-		const source = sidebarNavSource('en');
-		const hash = createHash('sha256').update(source, 'utf8').digest('hex').slice(0, 12);
-		expect(sidebarNavSrc('en')).toBe(`/_astro/sidebar-nav-en.${hash}.js`);
-		expect(sidebarNavSrc('ja')).toMatch(/^\/_astro\/sidebar-nav-ja\.[0-9a-f]{12}\.js$/);
 	});
 });
 

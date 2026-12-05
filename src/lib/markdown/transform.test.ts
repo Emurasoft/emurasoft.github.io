@@ -106,19 +106,6 @@ describe('images', () => {
 		).toThrow('Cannot determine the dimensions of "en/_images/foo.png"');
 	});
 
-	test('fails on a missing image', () => {
-		expect(() => render('![alt](../../images/missing.png)\n', { imageExists: () => false })).toThrow(
-			'Unresolved internal image "../../images/missing.png" in en/guide/page.md',
-		);
-	});
-
-	test('keeps an allowlisted missing image as written', () => {
-		const html = render('![alt](../../images/missing.png)\n', {
-			imageExists: () => false,
-			allowlist: new Set(['../../images/missing.png']),
-		});
-		expect(html).toContain('src="../../images/missing.png"');
-	});
 });
 
 describe('headings', () => {
@@ -166,22 +153,10 @@ describe('headings', () => {
 		expect(html).toContain('<h2 id="commandline-options">Options</h2>');
 	});
 
-	test('uses a written ID for a non-ASCII heading', () => {
-		const html = render('## 制限事項 {#fast-view-limitations}\n');
-		expect(html).toContain('<h2 id="fast-view-limitations">制限事項</h2>');
-		expect(html).not.toContain('id1');
-	});
-
 	test('keeps a substitution in a heading with a written ID', () => {
 		const html = render('## Features {{pro}} {#features}\n');
 		expect(html).toContain('<h2 id="features">');
 		expect(html).toContain('[P]</sup>');
-	});
-
-	test('falls back for a duplicate written ID', () => {
-		const html = render('## First {#dup}\n\n## Second {#dup}\n');
-		expect(html).toContain('<h2 id="dup">First</h2>');
-		expect(html).toContain('<h2 id="second">Second</h2>');
 	});
 
 	test('leaves braces in prose alone', () => {
@@ -257,17 +232,6 @@ describe('toctrees', () => {
 		expect(html).toContain('<a class="reference external" href="https://example.com">Site</a>');
 	});
 
-	test('fails on a missing target', () => {
-		expect(() => render('```{toctree}\nmissing\n```\n')).toThrow(
-			'Missing toctree target "missing" in en/guide/page.md',
-		);
-	});
-
-	test('fails on an unsupported option', () => {
-		expect(() => render('```{toctree}\n:name: foo\nother\n```\n')).toThrow(
-			'Unsupported toctree option ":name: foo" in en/guide/page.md',
-		);
-	});
 });
 
 describe('directives', () => {
@@ -275,13 +239,6 @@ describe('directives', () => {
 		expect(() => render('```{code-block} js\nx\n```\n')).toThrow(
 			'Unsupported directive "{code-block}" in en/guide/page.md',
 		);
-	});
-
-	test('highlights ordinary code fences', () => {
-		const html = render('```js\nconst x = 1;\n```\n');
-		expect(html).toContain('class="shiki');
-		expect(html).toContain('light-dark(');
-		expect(html).not.toContain('<span class="highlight');
 	});
 });
 

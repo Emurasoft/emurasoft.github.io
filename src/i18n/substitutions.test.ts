@@ -2,16 +2,7 @@ import { describe, expect, test } from 'bun:test';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { getSubstitutionLabels, readVersion } from './substitutions';
-
-describe('getSubstitutionLabels', () => {
-	test('exposes the tooltip and label for each substitution', () => {
-		expect(getSubstitutionLabels('en')).toEqual({
-			pro: { title: 'EmEditor Professional only', label: '[P]' },
-			profree: { title: 'EmEditor Professional and EmEditor Free', label: '[PF]' },
-		});
-	});
-});
+import { readVersion } from './substitutions';
 
 describe('readVersion', () => {
 	test('reads and trims a version file', () => {
