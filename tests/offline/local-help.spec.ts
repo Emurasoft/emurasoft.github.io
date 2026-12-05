@@ -228,6 +228,13 @@ test('the shared chrome script draws the page around the content', async ({ page
 	await expect(page.locator('#mode_toggle')).toBeVisible();
 });
 
+test('the archived pages keep no breadcrumb trail', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));
+	await expect(page.locator('.breadcrumbs')).toHaveCount(0);
+	await expect(page.getByRole('navigation', { name: 'Breadcrumb' })).toHaveCount(0);
+	await expect(page.locator('.body h1')).toHaveText('Align Center command');
+});
+
 test('the article keeps its right gutter without the page contents panel', async ({ page }) => {
 	await page.setViewportSize({ width: 1280, height: 800 });
 	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));

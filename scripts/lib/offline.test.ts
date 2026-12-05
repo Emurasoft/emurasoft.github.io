@@ -364,6 +364,27 @@ describe('rewriteHtml', () => {
 		expect(parse(html).querySelector('p')?.textContent).toBe('body');
 		expect(problems).toEqual([]);
 	});
+
+	test('removes the breadcrumb trail', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(
+			[
+				'<div class="breadcrumbs mx-auto w-full"><nav class="breadcrumb" aria-label="Breadcrumb"><ol>',
+				'<li><a href="/en/cmd/">Command</a></li><li aria-hidden="true"></li>',
+				'<li><span aria-current="page">Page</span></li>',
+				'</ol></nav></div>',
+				'<div class="documentwrapper"><main><h1>Page</h1></main></div>',
+			].join(''),
+			'en/cmd/csv/align_center.html',
+			ctx,
+			problems,
+		);
+		const root = parse(html);
+		expect(root.querySelector('.breadcrumbs')).toBeNull();
+		expect(root.querySelector('.breadcrumb')).toBeNull();
+		expect(root.querySelector('main h1')?.textContent).toBe('Page');
+		expect(problems).toEqual([]);
+	});
 });
 
 describe('rewriteCss', () => {
