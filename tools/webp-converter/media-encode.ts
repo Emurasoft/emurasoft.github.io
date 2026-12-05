@@ -161,10 +161,7 @@ const encodeWebp = async (
 	return encoded.data;
 };
 
-const writtenImageSize = async (
-	bytes: Buffer,
-	sourcePath: string,
-): Promise<{ width?: number; height?: number }> => {
+const writtenImageSize = async (bytes: Buffer, sourcePath: string): Promise<{ width?: number; height?: number }> => {
 	try {
 		const metadata = await sharp(bytes).metadata();
 		return { width: metadata.width, height: metadata.height };

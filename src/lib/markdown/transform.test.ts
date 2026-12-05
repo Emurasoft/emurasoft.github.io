@@ -105,7 +105,6 @@ describe('images', () => {
 			}),
 		).toThrow('Cannot determine the dimensions of "en/_images/foo.png"');
 	});
-
 });
 
 describe('headings', () => {
@@ -231,7 +230,6 @@ describe('toctrees', () => {
 		const html = render('```{toctree}\n:maxdepth: 1\nSite <https://example.com>\n```\n');
 		expect(html).toContain('<a class="reference external" href="https://example.com">Site</a>');
 	});
-
 });
 
 describe('directives', () => {

@@ -157,7 +157,6 @@ describe('rewriteReferences', () => {
 			expect(lines).toContain('error: no WebP image for "../../images/gone.png" in src/content/help/en/page.md');
 		});
 	});
-
 });
 
 describe('main', () => {
