@@ -24,6 +24,7 @@ interface Props {
 	headings: PageHeading[];
 	showSearch?: boolean;
 	showSidebar?: boolean;
+	showPageContents?: boolean;
 	canonical?: string;
 	noindex?: boolean;
 }
@@ -35,6 +36,7 @@ const {
 	headings,
 	showSearch = true,
 	showSidebar = true,
+	showPageContents = true,
 	canonical,
 	noindex = false,
 } = Astro.props;
@@ -43,7 +45,11 @@ const site = getSiteDataSync(lang);
 const state = sidebarState(site.nav, docname);
 const trail = breadcrumbTrail(site.nav, site.index, docname);
 const prevNext = previousNext(site.nav, site.index, docname);
-const showToc = headings.length > 1;
+const showToc = showPageContents && headings.length > 1;
+// The right gutter holds the fixed page contents panel. On pages without one it
+// still balances the wider left navigation rail, so drop it only when neither
+// rail is shown, as on the language home pages.
+const reserveRightRail = showToc || showSidebar;
 // Pagefind indexes only `data-pagefind-body`, so the navigation and footer
 // stay out of the index. The Search, index, and 404 pages have no searchable
 // content of their own.
@@ -178,7 +184,7 @@ if (indexable) {
 		)}
 		<div class="content grow min-w-0">
 			{showToc && <PageToc lang={lang} />}
-			<div class="document mr-sidebar mb-20 mt-8 grow pt-navbar max-site:mr-0">
+			<div class:list={['document mb-20 mt-8 grow pt-navbar', reserveRightRail && 'mr-sidebar', 'max-site:mr-0']}>
 				<Breadcrumbs
 					lang={lang}
 					trail={trail}

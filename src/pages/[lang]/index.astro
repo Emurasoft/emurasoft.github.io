@@ -31,6 +31,7 @@ const { html, headings } = renderHelpPageFile(helpPageFilePath(lang, docname));
 	docname={docname}
 	headings={headings}
 	showSidebar={false}
+	showPageContents={false}
 >
 	<Fragment set:html={html} />
 </HelpLayout>
