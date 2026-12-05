@@ -21,7 +21,13 @@ When the user gives one input but not the other, ask for the missing one before 
 ## Workflow
 
 1. Translate the title into the other four languages following the rules below.
-2. Write the plan JSON to `%TEMP%\add-page\plan.json` with the Write tool. The file has exactly two keys:
+2. Run the helper from the repository root with the PowerShell tool to get a plan path unique to this run:
+
+   ```powershell
+   pwsh -NoProfile -File .claude/skills/scripts/new-temp-plan.ps1 add-page
+   ```
+
+   It prints an absolute path such as `C:\Users\<you>\AppData\Local\Temp\add-page-k3m7\plan.json`. Use that exact path with the Write tool and keep it for step 3; do not shorten it to `%TEMP%` or any other shorthand. The file has exactly two keys:
 
    ```json
    {
@@ -36,12 +42,21 @@ When the user gives one input but not the other, ask for the missing one before 
    }
    ```
 
-3. Run the script from the repository root with the PowerShell tool. Run it with `--dry-run` first when the docname or its parent section is uncertain:
+3. Run the script from the repository root with the PowerShell tool, using the path printed in step 2 in place of `<printed path>`. Run it with `--dry-run` first when the docname or its parent section is uncertain:
 
    ```powershell
-   bun .claude/skills/add-page/scripts/add-page.ts "$env:TEMP\add-page\plan.json" --dry-run
-   bun .claude/skills/add-page/scripts/add-page.ts "$env:TEMP\add-page\plan.json"
+   bun .claude/skills/add-page/scripts/add-page.ts "<printed path>" --dry-run
+   bun .claude/skills/add-page/scripts/add-page.ts "<printed path>"
    ```
+
+   After the last invocation exits successfully, delete the temporary plan file and its now-empty folder:
+
+   ```powershell
+   Remove-Item -LiteralPath "<printed path>"
+   Remove-Item -LiteralPath (Split-Path -Parent "<printed path>")
+   ```
+
+   Never reuse the folder for another page or another session; the helper gives every run its own.
 
 4. Run the Markdown check:
 
@@ -53,7 +68,7 @@ When the user gives one input but not the other, ask for the missing one before 
 
 5. Report the result as described under Report.
 
-The script validates the docname, the five titles, the target files, and the parent `{toctree}`, and writes the five page files together or none at all. It prints one JSON object. On failure it prints `{ "error": "..." }` and exits with code 1; show the error text to the user and stop. Do not work around a rejected docname or title by editing files by hand.
+The script validates the docname, the five titles, the target files, and the parent `{toctree}`, and writes the five page files together or none at all. It prints one JSON object. On failure it prints `{ "error": "..." }` and exits with code 1; show the error text to the user, keep the temporary folder, report its path so the plan can be inspected, and stop. Do not work around a rejected docname or title by editing files by hand.
 
 ## Title translation
 
