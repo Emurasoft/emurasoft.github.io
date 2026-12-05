@@ -5,10 +5,19 @@ interface StubEnv {
 	ASSETS: { fetch(request: Request): Promise<Response> };
 }
 
-const createEnv = (calls: Request[]): StubEnv => ({
+const createEnv = (calls: Request[], missing: string[] = []): StubEnv => ({
 	ASSETS: {
 		fetch: (request: Request): Promise<Response> => {
 			calls.push(request);
+			const path = new URL(request.url).pathname;
+			if (missing.includes(path)) {
+				return Promise.resolve(new Response('missing', { status: 404 }));
+			}
+			if (path.endsWith('.md')) {
+				return Promise.resolve(
+					new Response('markdown', { headers: { 'Content-Type': 'text/markdown; charset=utf-8' } }),
+				);
+			}
 			return Promise.resolve(new Response('asset'));
 		},
 	},
@@ -16,6 +25,11 @@ const createEnv = (calls: Request[]): StubEnv => ({
 
 const request = (path: string, origin = 'http://127.0.0.1:8787', init?: RequestInit): Request =>
 	new Request(`${origin}${path}`, init);
+
+const markdownRequest = (path: string): Request =>
+	request(path, 'http://127.0.0.1:8787', { headers: { Accept: 'text/markdown' } });
+
+const paths = (calls: Request[]): string[] => calls.map((call) => new URL(call.url).pathname);
 
 describe('redirect worker', () => {
 	test('keeps the production host in production', async () => {
@@ -112,6 +126,57 @@ describe('root redirect', () => {
 		const incoming = request('/', 'http://127.0.0.1:8787', { method: 'POST' });
 		const response = await worker.fetch(incoming, createEnv(calls));
 		expect(await response.text()).toBe('asset');
+		expect(calls).toEqual([incoming]);
+	});
+});
+
+describe('markdown negotiation', () => {
+	test('serves the .md sibling for a markdown preference', async () => {
+		const calls: Request[] = [];
+		const response = await worker.fetch(markdownRequest('/en/cmd/file/file_new'), createEnv(calls));
+		expect(response.headers.get('content-type')).toBe('text/markdown; charset=utf-8');
+		expect(response.headers.get('vary')).toContain('Accept');
+		expect(await response.text()).toBe('markdown');
+		expect(paths(calls)).toEqual(['/en/cmd/file/file_new.md']);
+	});
+
+	test('maps a language root to index.md', async () => {
+		const calls: Request[] = [];
+		await worker.fetch(markdownRequest('/en/'), createEnv(calls));
+		expect(paths(calls)).toEqual(['/en/index.md']);
+	});
+
+	test('maps a section page to its .md file', async () => {
+		const calls: Request[] = [];
+		await worker.fetch(markdownRequest('/en/cmd/'), createEnv(calls));
+		expect(paths(calls)).toEqual(['/en/cmd.md']);
+	});
+
+	test('falls back to the page when the .md sibling is missing', async () => {
+		const calls: Request[] = [];
+		const response = await worker.fetch(markdownRequest('/en/search'), createEnv(calls, ['/en/search.md']));
+		expect(await response.text()).toBe('asset');
+		expect(response.headers.get('vary')).toContain('Accept');
+		expect(paths(calls)).toEqual(['/en/search.md', '/en/search']);
+	});
+
+	test('serves the page for an HTML preference and marks it', async () => {
+		const calls: Request[] = [];
+		const response = await worker.fetch(
+			request('/en/cmd/file/file_new', 'http://127.0.0.1:8787', { headers: { Accept: 'text/html' } }),
+			createEnv(calls),
+		);
+		expect(await response.text()).toBe('asset');
+		expect(response.headers.get('vary')).toContain('Accept');
+		expect(paths(calls)).toEqual(['/en/cmd/file/file_new']);
+	});
+
+	test('serves a direct .md request without negotiating', async () => {
+		const calls: Request[] = [];
+		const incoming = request('/en/cmd/file/file_new.md');
+		const response = await worker.fetch(incoming, createEnv(calls));
+		expect(await response.text()).toBe('markdown');
+		expect(response.headers.get('vary')).toBeNull();
 		expect(calls).toEqual([incoming]);
 	});
 });

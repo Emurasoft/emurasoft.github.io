@@ -1,7 +1,10 @@
-// Worker script for the root language redirect and legacy redirects plus the
-// Astro build in dist/web as static assets. The Worker runs first for the root
-// path, where it redirects by Accept-Language, and for .html requests, where it
-// redirects the legacy flat URLs before falling back to the assets binding.
+// Worker script for the root language redirect, legacy redirects, and Markdown
+// negotiation plus the Astro build in dist/web as static assets. The Worker runs
+// first for the root path, where it redirects by Accept-Language, for .html
+// requests, where it redirects the legacy flat URLs before falling back to the
+// assets binding, and for page paths, where it answers `Accept: text/markdown`
+// with the sibling .md file. The `!` rules keep images, theme files, and the
+// Pagefind index on the static path, which serves them without the Worker.
 // deploy-workers.yml builds the site with Bun and deploys this directory.
 {
   "name": "emeditor-help",
@@ -10,7 +13,30 @@
   "assets": {
     "directory": "./dist/web",
     "binding": "ASSETS",
-    "run_worker_first": ["/", "/*.html"],
+    "run_worker_first": [
+      "/",
+      "/*.html",
+      "/en/*",
+      "/ja/*",
+      "/ko/*",
+      "/zh-cn/*",
+      "/zh-tw/*",
+      "!/en/_images/*",
+      "!/en/_static/*",
+      "!/en/pagefind/*",
+      "!/ja/_images/*",
+      "!/ja/_static/*",
+      "!/ja/pagefind/*",
+      "!/ko/_images/*",
+      "!/ko/_static/*",
+      "!/ko/pagefind/*",
+      "!/zh-cn/_images/*",
+      "!/zh-cn/_static/*",
+      "!/zh-cn/pagefind/*",
+      "!/zh-tw/_images/*",
+      "!/zh-tw/_static/*",
+      "!/zh-tw/pagefind/*"
+    ],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },

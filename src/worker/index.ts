@@ -1,3 +1,5 @@
+import { preferredRepresentation } from '../lib/accept-markdown';
+import { markdownPathForRequest } from '../lib/help-url';
 import { HELP_ORIGIN } from '../lib/origin';
 import { acceptLanguageTarget } from '../lib/root-redirect';
 import { LEGACY_REDIRECTS } from './redirect-map';
@@ -5,6 +7,45 @@ import { LEGACY_REDIRECTS } from './redirect-map';
 interface Env {
 	ASSETS: { fetch(request: Request): Promise<Response> };
 }
+
+const VARY_ACCEPT = 'Accept';
+
+/**
+ * Mark a page response as varying by Accept, so a cache keeps the HTML and
+ * Markdown answers to one URL apart. A response that already varies by Accept
+ * is returned unchanged.
+ */
+const withVaryAccept = (response: Response): Response => {
+	const vary = response.headers.get('vary');
+	if (vary !== null) {
+		const names = vary.split(',').map((name) => name.trim().toLowerCase());
+		if (names.includes(VARY_ACCEPT.toLowerCase())) {
+			return response;
+		}
+	}
+	const headers = new Headers(response.headers);
+	if (vary === null || vary.trim() === '') {
+		headers.set('Vary', VARY_ACCEPT);
+	} else {
+		headers.set('Vary', `${vary}, ${VARY_ACCEPT}`);
+	}
+	return new Response(response.body, {
+		status: response.status,
+		statusText: response.statusText,
+		headers,
+	});
+};
+
+/** The Markdown asset for a page path, or null when the asset is missing. */
+const fetchMarkdown = async (request: Request, env: Env, path: string): Promise<Response | null> => {
+	const url = new URL(request.url);
+	url.pathname = path;
+	const response = await env.ASSETS.fetch(new Request(url, request));
+	if (!response.ok) {
+		return null;
+	}
+	return withVaryAccept(response);
+};
 
 /**
  * Keep same-origin targets on the host that served the request, so local and
@@ -34,10 +75,22 @@ export default {
 				},
 			});
 		}
-		if (!Object.hasOwn(LEGACY_REDIRECTS, url.pathname)) {
-			return env.ASSETS.fetch(request);
+		if (Object.hasOwn(LEGACY_REDIRECTS, url.pathname)) {
+			const target = LEGACY_REDIRECTS[url.pathname];
+			return Response.redirect(resolveTarget(target, url), 301);
 		}
-		const target = LEGACY_REDIRECTS[url.pathname];
-		return Response.redirect(resolveTarget(target, url), 301);
+		const markdownPath = markdownPathForRequest(url.pathname);
+		const negotiable = markdownPath !== null && (request.method === 'GET' || request.method === 'HEAD');
+		if (negotiable && preferredRepresentation(request.headers.get('accept')) === 'markdown') {
+			const markdown = await fetchMarkdown(request, env, markdownPath);
+			if (markdown !== null) {
+				return markdown;
+			}
+		}
+		const response = await env.ASSETS.fetch(request);
+		if (markdownPath !== null) {
+			return withVaryAccept(response);
+		}
+		return response;
 	},
 };

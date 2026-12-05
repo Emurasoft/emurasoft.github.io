@@ -1,7 +1,7 @@
 import { Glob } from 'bun';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { entryOutputFile } from '../src/lib/help-url';
+import { entryOutputFile, markdownOutputFile } from '../src/lib/help-url';
 import { LANGS } from '../src/lib/langs';
 import { getDocnames } from '../src/lib/site';
 import { toPosixPath } from './lib/paths';
@@ -22,6 +22,7 @@ const listExpectedOutputs = (): Set<string> => {
 	for (const lang of LANGS) {
 		for (const docname of getDocnames(lang).list) {
 			expected.add(entryOutputFile(lang, docname));
+			expected.add(markdownOutputFile(lang, docname));
 		}
 		expected.add(`${lang}/search.html`);
 		expected.add(`${lang}/genindex.html`);
@@ -36,7 +37,7 @@ const listActualOutputs = async (): Promise<Set<string>> => {
 		if (!existsSync(directory)) {
 			continue;
 		}
-		for await (const relative of new Glob('**/*.html').scan({ cwd: directory })) {
+		for await (const relative of new Glob('**/*.{html,md}').scan({ cwd: directory })) {
 			actual.add(`${lang}/${toPosixPath(relative)}`);
 		}
 	}
@@ -76,7 +77,7 @@ const main = async (): Promise<void> => {
 		return;
 	}
 	console.log(
-		`Checked ${expected.size} content pages, ${ROOT_FILES.length} root files, and ${SITEMAP_FILES.length} sitemaps.`,
+		`Checked ${expected.size} content outputs, ${ROOT_FILES.length} root files, and ${SITEMAP_FILES.length} sitemaps.`,
 	);
 };
 

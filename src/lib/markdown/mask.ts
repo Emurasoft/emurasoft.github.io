@@ -1,3 +1,5 @@
+import { findInlineDestination, type InlineDestination } from './destination';
+
 const markRange = (mask: Uint8Array, start: number, end: number): void => {
 	mask.fill(1, start, end);
 };
@@ -10,24 +12,57 @@ export interface FencedBlock {
 	end: number;
 }
 
-const FENCE = /^ {0,3}(`{3,}|~{3,})/;
+/** A fenced code block's opening run of backticks or tildes. */
+export interface Fence {
+	marker: string;
+	length: number;
+}
+
+const FENCE_OPEN = /^ {0,3}(`{3,}|~{3,})/;
+const FENCE_CLOSE = /^ {0,3}(`{3,}|~{3,})\s*$/;
+
+/** The fence a line opens, or null when the line does not open one. */
+export const openingFence = (line: string): Fence | null => {
+	const match = FENCE_OPEN.exec(line);
+	if (match === null) {
+		return null;
+	}
+	return { marker: match[1][0], length: match[1].length };
+};
+
+/** Whether a line closes the fence: the same marker, at least as long. */
+export const closesFence = (fence: Fence, line: string): boolean => {
+	const match = FENCE_CLOSE.exec(line);
+	if (match === null) {
+		return false;
+	}
+	return match[1][0] === fence.marker && match[1].length >= fence.length;
+};
+
+/** The index of the line that closes the fence, or -1 when it never closes. */
+export const closingIndex = (lines: readonly string[], start: number, fence: Fence): number => {
+	for (let index = start; index < lines.length; index++) {
+		if (closesFence(fence, lines[index])) {
+			return index;
+		}
+	}
+	return -1;
+};
 
 /** Find every fenced code block, including the opening and closing fences. */
 export const findFencedBlocks = (source: string): FencedBlock[] => {
 	const blocks: FencedBlock[] = [];
 	let lineStart = 0;
-	let open: { char: string; length: number; start: number } | null = null;
+	let open: (Fence & { start: number }) | null = null;
 	for (const line of source.split('\n')) {
-		const match = FENCE.exec(line);
 		if (open === null) {
-			if (match !== null) {
-				open = { char: match[1][0], length: match[1].length, start: lineStart };
+			const fence = openingFence(line);
+			if (fence !== null) {
+				open = { ...fence, start: lineStart };
 			}
-		} else if (match !== null && match[1][0] === open.char && match[1].length >= open.length) {
-			if (line.slice(match[0].length).trim() === '') {
-				blocks.push({ start: open.start, end: lineStart + line.length });
-				open = null;
-			}
+		} else if (closesFence(open, line)) {
+			blocks.push({ start: open.start, end: lineStart + line.length });
+			open = null;
 		}
 		lineStart += line.length + 1;
 	}
@@ -97,6 +132,15 @@ export const markInlineCode = (source: string, mask: Uint8Array): void => {
 	}
 };
 
+/** Mask every region a Markdown scan ignores: fenced code, HTML comments, and inline code. */
+export const createMask = (source: string): Uint8Array => {
+	const mask = new Uint8Array(source.length);
+	markFencedBlocks(source, mask);
+	markHtmlComments(source, mask);
+	markInlineCode(source, mask);
+	return mask;
+};
+
 export const buildLineStarts = (source: string): number[] => {
 	const starts = [0];
 	for (let index = 0; index < source.length; index++) {
@@ -127,4 +171,31 @@ export const isEscaped = (source: string, index: number): boolean => {
 		backslashes++;
 	}
 	return backslashes % 2 === 1;
+};
+
+/** Normalize CRLF and lone CR to LF so offsets and line numbers stay simple. */
+export const normalizeLineEndings = (source: string): string => {
+	return source.replaceAll('\r\n', '\n').replaceAll('\r', '\n');
+};
+
+export interface InlineLink {
+	/** Offset of the link or image's closing `]`. */
+	closeBracket: number;
+	destination: InlineDestination;
+}
+
+/** Every inline link or image whose destination is outside the masked regions. */
+export const findInlineLinks = (source: string, mask: Uint8Array): InlineLink[] => {
+	const links: InlineLink[] = [];
+	for (const match of source.matchAll(/\]\(/g)) {
+		const closeBracket = match.index;
+		if (mask[closeBracket] === 1 || isEscaped(source, closeBracket)) {
+			continue;
+		}
+		const destination = findInlineDestination(source, closeBracket);
+		if (destination !== null) {
+			links.push({ closeBracket, destination });
+		}
+	}
+	return links;
 };

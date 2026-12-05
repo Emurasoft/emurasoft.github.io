@@ -1,4 +1,4 @@
-import { buildLineStarts, isEscaped, locate, markFencedBlocks, markHtmlComments, markInlineCode } from './mask';
+import { buildLineStarts, createMask, isEscaped, locate } from './mask';
 
 export interface EmptyAltImage {
 	/** Index of the `!` in the source. */
@@ -20,10 +20,7 @@ export interface EmptyAltImage {
  * fenced code blocks, inline code spans, and HTML comments are ignored.
  */
 export const scanEmptyAltImages = (source: string): EmptyAltImage[] => {
-	const mask = new Uint8Array(source.length);
-	markFencedBlocks(source, mask);
-	markHtmlComments(source, mask);
-	markInlineCode(source, mask);
+	const mask = createMask(source);
 	const starts = buildLineStarts(source);
 	const images: EmptyAltImage[] = [];
 	for (const match of source.matchAll(/!\[[ \t]*\]/g)) {

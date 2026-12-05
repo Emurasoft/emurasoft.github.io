@@ -1,6 +1,6 @@
 ---
 import HelpLayout from '../../layouts/HelpLayout.astro';
-import { assertRoutable, routeParam } from '../../lib/help-url';
+import { assertRoutable, markdownUrl, routeParam } from '../../lib/help-url';
 import { LANGS, isLang } from '../../lib/langs';
 import { renderHelpPageFile } from '../../lib/markdown/render';
 import { getDocnames, getSiteDataSync, helpPageFilePath } from '../../lib/site';
@@ -52,6 +52,7 @@ const { html, headings } = renderHelpPageFile(helpPageFilePath(lang, docname));
 	title={item.title}
 	docname={docname}
 	headings={headings}
+	markdownHref={markdownUrl(lang, docname)}
 >
 	<Fragment set:html={html} />
 </HelpLayout>

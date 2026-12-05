@@ -75,6 +75,15 @@ export const createHelpContext = (fileURL: URL | undefined): HelpTransformContex
 	};
 };
 
+/** Build the transform context for a Help page, failing when the file is outside the content root. */
+export const requireHelpContext = (fileURL: URL): HelpTransformContext => {
+	const context = createHelpContext(fileURL);
+	if (context === null) {
+		throw new Error(`Help context is unavailable for ${fileURL.href}`);
+	}
+	return context;
+};
+
 export const imageFileExists = (lang: Lang, basename: string): boolean => {
 	return existsSync(imageFilePath(lang, basename));
 };

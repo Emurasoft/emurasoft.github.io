@@ -1,16 +1,13 @@
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { markdownToHast } from 'satteri';
-import { createHelpContext } from './context';
+import { requireHelpContext } from './context';
 import { HELP_MARKDOWN_FEATURES, helpMdastPlugins } from './plugins';
 import { transformHelpTree, type HelpHastTree, type HelpTransformResult } from './transform';
 
 /** Render a Help page with the site's Markdown pipeline and collect headings. */
 export const renderHelpPage = (source: string, fileURL: URL): HelpTransformResult => {
-	const context = createHelpContext(fileURL);
-	if (context === null) {
-		throw new Error(`Help context is unavailable for ${fileURL.href}`);
-	}
+	const context = requireHelpContext(fileURL);
 	const tree = markdownToHast(source, {
 		mdastPlugins: helpMdastPlugins,
 		features: HELP_MARKDOWN_FEATURES,

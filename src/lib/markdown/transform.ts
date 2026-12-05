@@ -8,6 +8,7 @@ import type { HelpTransformContext } from './context';
 import { classNames, escapeHtml } from './hast';
 import { highlightCodeBlocks } from './highlight';
 import { rewriteImageUrl, imageAssetUrl, servedImageBasename } from './images';
+import { resolveSubstitution, SUBSTITUTION } from './substitution';
 
 export interface HelpHastNode {
 	type: string;
@@ -26,7 +27,6 @@ export interface HelpHastTree {
 	children: HelpHastNode[];
 }
 
-const SUBSTITUTION = /\{\{([A-Za-z0-9_-]+)\}\}/g;
 const DIRECTIVE_CLASS = /^language-\{(.+)\}$/;
 const HEADING_TAG = /^h[1-6]$/;
 const IMG_TAG = /<img\b([^>]*)>/gi;
@@ -99,16 +99,11 @@ const substituteText = (node: HelpHastNode, context: HelpTransformContext): Help
 };
 
 const substitutionNode = (name: string, context: HelpTransformContext): HelpHastNode => {
-	if (name === 'version') {
-		return { type: 'text', value: context.version };
+	const value = resolveSubstitution(name, context);
+	if (value.title === null) {
+		return { type: 'text', value: value.text };
 	}
-	if (name === 'pro') {
-		return supElement(context.labels.pro.title, context.labels.pro.label);
-	}
-	if (name === 'profree') {
-		return supElement(context.labels.profree.title, context.labels.profree.label);
-	}
-	throw new Error(`Unknown substitution "{{${name}}}" in ${context.page.sourcePath}`);
+	return supElement(value.title, value.text);
 };
 
 const supElement = (title: string, label: string): HelpHastNode => {

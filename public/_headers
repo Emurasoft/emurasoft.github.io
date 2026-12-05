@@ -7,6 +7,12 @@
 /*
   Cache-Control: public, max-age=600, s-maxage=3600, stale-while-revalidate=86400
 
+# Every Help page has a Markdown copy at `<page>.md`. Serve it as Markdown and
+# keep it out of search-engine indexes so only the HTML page is indexed.
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+
 # Screenshots, icons, and theme images keep their filenames when replaced, so
 # avoid a long immutable cache. One day of browser caching is safe.
 /*.webp

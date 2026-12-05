@@ -1,4 +1,4 @@
-import type { Lang } from './langs';
+import { isLang, type Lang } from './langs';
 import { HELP_ORIGIN } from './origin';
 
 export { HELP_ORIGIN } from './origin';
@@ -68,6 +68,52 @@ export const canonicalUrl = (lang: Lang, docname: string): string => {
 /** The build output file for a docname, relative to the output directory. */
 export const entryOutputFile = (lang: Lang, docname: string): string => {
 	return `${lang}/${docname}.html`;
+};
+
+/**
+ * The build output file for a page's Markdown copy, relative to the output
+ * directory. A section page keeps the shape `routeParam` gives the HTML route,
+ * so `cmd/index` writes `cmd.md` and the language home writes `index.md`.
+ */
+export const markdownOutputFile = (lang: Lang, docname: string): string => {
+	return `${lang}/${routeParam(docname)}.md`;
+};
+
+/** The served path of a page's Markdown copy. */
+export const markdownAssetPath = (lang: Lang, docname: string): string => {
+	return `/${markdownOutputFile(lang, docname)}`;
+};
+
+/** The absolute Markdown URL a page advertises with its alternate link. */
+export const markdownUrl = (lang: Lang, docname: string): string => {
+	return `${HELP_ORIGIN}${markdownAssetPath(lang, docname)}`;
+};
+
+/**
+ * The Markdown asset a page request should try, or null when the path names
+ * something other than a page. The root path and a dotted last segment such as
+ * `sitemap.xml` or an image file keep the HTML or asset behavior.
+ */
+export const markdownPathForRequest = (pathname: string): string | null => {
+	let trimmed = pathname;
+	if (trimmed.endsWith('/')) {
+		trimmed = trimmed.slice(0, -1);
+	}
+	const segments = trimmed.split('/').filter((segment) => segment !== '');
+	if (segments.length === 0) {
+		return null;
+	}
+	const lang = segments[0];
+	if (!isLang(lang)) {
+		return null;
+	}
+	if (segments.length === 1) {
+		return `/${lang}/index.md`;
+	}
+	if (segments[segments.length - 1].includes('.')) {
+		return null;
+	}
+	return `${trimmed}.md`;
 };
 
 /**

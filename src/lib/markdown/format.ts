@@ -1,4 +1,13 @@
-import { buildLineStarts, isEscaped, locate, markFencedBlocks, markHtmlComments, markInlineCode } from './mask';
+import type { InlineDestination } from './destination';
+import {
+	buildLineStarts,
+	createMask,
+	findFencedBlocks,
+	findInlineLinks,
+	isEscaped,
+	locate,
+	normalizeLineEndings,
+} from './mask';
 
 export type MarkdownRule =
 	| 'final-newline'
@@ -22,11 +31,6 @@ export interface MarkdownProblem {
 
 const TRAILING_WHITESPACE = /[ \t 　]+$/;
 const DELIMITER_ROW = /^[ \t]*\|?[ \t]*:?-+:?[ \t]*(\|[ \t]*:?-+:?[ \t]*)+\|?[ \t]*$/;
-
-/** Line endings are normalized before scanning so offsets and line numbers are simple. */
-const normalizeLineEndings = (source: string): string => {
-	return source.replaceAll('\r\n', '\n').replaceAll('\r', '\n');
-};
 
 const invisibleSpaceDetail = (character: string): string | undefined => {
 	if (character === ' ') {
@@ -107,10 +111,8 @@ interface ScanContext {
 }
 
 const createContext = (source: string): ScanContext => {
-	const mask = new Uint8Array(source.length);
-	const fences = markFencedBlocks(source, mask);
-	markHtmlComments(source, mask);
-	markInlineCode(source, mask);
+	const mask = createMask(source);
+	const fences = findFencedBlocks(source);
 	const starts = buildLineStarts(source);
 	const lines = source.split('\n');
 	const inFence = (lineIndex: number): boolean => {
@@ -161,38 +163,12 @@ const scanLines = (context: ScanContext): MarkdownProblem[] => {
 };
 
 /** Report a relative inline link destination whose path ends in lowercase `.md`. */
-const scanLinkExtension = (source: string, context: ScanContext, closeBracket: number): MarkdownProblem | undefined => {
-	if (context.mask[closeBracket] === 1 || isEscaped(source, closeBracket)) {
-		return undefined;
-	}
-	let cursor = closeBracket + 2;
-	while (cursor < source.length && (source[cursor] === ' ' || source[cursor] === '\t')) {
-		cursor++;
-	}
-	let destinationStart: number;
-	let destinationEnd: number;
-	if (source[cursor] === '<') {
-		const close = source.indexOf('>', cursor + 1);
-		if (close === -1) {
-			return undefined;
-		}
-		destinationStart = cursor + 1;
-		destinationEnd = close;
-		cursor = close + 1;
-	} else {
-		destinationStart = cursor;
-		while (cursor < source.length && !/[\s)]/.test(source[cursor])) {
-			cursor++;
-		}
-		destinationEnd = cursor;
-	}
-	while (cursor < source.length && (source[cursor] === ' ' || source[cursor] === '\t')) {
-		cursor++;
-	}
-	if (source[cursor] !== ')') {
-		return undefined;
-	}
-	const destination = source.slice(destinationStart, destinationEnd);
+const scanLinkExtension = (
+	source: string,
+	context: ScanContext,
+	target: InlineDestination,
+): MarkdownProblem | undefined => {
+	const destination = source.slice(target.start, target.end);
 	if (destination.startsWith('#') || destination.startsWith('/') || destination.includes('://')) {
 		return undefined;
 	}
@@ -200,18 +176,21 @@ const scanLinkExtension = (source: string, context: ScanContext, closeBracket: n
 		return undefined;
 	}
 	const cut = destination.search(/[?#]/);
-	const path = cut === -1 ? destination : destination.slice(0, cut);
+	let path = destination;
+	if (cut !== -1) {
+		path = destination.slice(0, cut);
+	}
 	if (!path.endsWith('.md')) {
 		return undefined;
 	}
-	const position = locate(context.starts, destinationStart);
+	const position = locate(context.starts, target.start);
 	return { ...position, rule: 'link-extension', detail: 'markdown link extension' };
 };
 
 const scanLinks = (source: string, context: ScanContext): MarkdownProblem[] => {
 	const problems: MarkdownProblem[] = [];
-	for (const match of source.matchAll(/\]\(/g)) {
-		const problem = scanLinkExtension(source, context, match.index);
+	for (const link of findInlineLinks(source, context.mask)) {
+		const problem = scanLinkExtension(source, context, link.destination);
 		if (problem !== undefined) {
 			problems.push(problem);
 		}
