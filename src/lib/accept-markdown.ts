@@ -1,8 +1,9 @@
 // Content negotiation for a page's Markdown representation. A page URL serves
 // HTML to a browser and Markdown to an agent that asks for it, so the Worker
 // has to rank the ranges in the `Accept` header. The grammar needed here is a
-// comma list of media ranges, each with an optional `q` parameter, and a
-// range's position in that list breaks a quality tie.
+// comma list of media ranges, each with an optional `q` parameter. The higher
+// quality wins, the more specific range wins an equal-quality tie, and the
+// range's position in the list breaks a remaining tie.
 
 const HTML = 'text/html';
 const MARKDOWN = 'text/markdown';
@@ -13,6 +14,14 @@ export type PageRepresentation = 'html' | 'markdown';
 interface MediaRange {
 	range: string;
 	quality: number;
+	/** Index in the comma list; a tie goes to the earlier range. */
+	position: number;
+}
+
+interface Match {
+	quality: number;
+	/** Exact type = 2, subtype wildcard = 1, any type = 0. */
+	specificity: number;
 	/** Index in the comma list; a tie goes to the earlier range. */
 	position: number;
 }
@@ -46,14 +55,39 @@ const parseRanges = (accept: string): MediaRange[] => {
  * The range that decides a type's quality: an exact range beats a subtype
  * wildcard, which beats the any-type wildcard, and each takes the first
  * matching range so the header's order breaks a tie within one specificity.
+ * The returned match records which level answered, so the caller can compare
+ * specificity across representations as well as within one.
  */
-const matchFor = (ranges: MediaRange[], type: string): MediaRange | undefined => {
+const matchFor = (ranges: MediaRange[], type: string): Match | undefined => {
 	const subtypeWildcard = `${type.slice(0, type.indexOf('/'))}/*`;
-	return (
-		ranges.find((range) => range.range === type) ??
-		ranges.find((range) => range.range === subtypeWildcard) ??
-		ranges.find((range) => range.range === '*/*')
-	);
+	const exact = ranges.find((range) => range.range === type);
+	if (exact !== undefined) {
+		return { quality: exact.quality, specificity: 2, position: exact.position };
+	}
+	const subtype = ranges.find((range) => range.range === subtypeWildcard);
+	if (subtype !== undefined) {
+		return { quality: subtype.quality, specificity: 1, position: subtype.position };
+	}
+	const any = ranges.find((range) => range.range === '*/*');
+	if (any !== undefined) {
+		return { quality: any.quality, specificity: 0, position: any.position };
+	}
+	return undefined;
+};
+
+/**
+ * Whether the candidate representation outranks the incumbent: higher quality
+ * first, then the more specific matching range, then the earlier header
+ * position.
+ */
+const outranks = (candidate: Match, incumbent: Match): boolean => {
+	if (candidate.quality !== incumbent.quality) {
+		return candidate.quality > incumbent.quality;
+	}
+	if (candidate.specificity !== incumbent.specificity) {
+		return candidate.specificity > incumbent.specificity;
+	}
+	return candidate.position < incumbent.position;
 };
 
 /**
@@ -61,11 +95,12 @@ const matchFor = (ranges: MediaRange[], type: string): MediaRange | undefined =>
  *
  * Each representation takes the quality of the most specific media range that
  * matches it, so `q=0` on `text/html` refuses the page even when a wildcard
- * also matches. The higher quality wins; an equal quality goes to the range the
- * client listed first, and an equal position keeps HTML, so a header that names
- * neither type, such as a browser's or a wildcard-only request, still gets the
- * page. When neither representation is acceptable, HTML answers, because the
- * site never replies with 406.
+ * also matches. The higher quality wins; an equal quality goes to the more
+ * specific matching range, then to the range the client listed first, and an
+ * equal position keeps HTML, so a header that names neither type, such as a
+ * browser's or a wildcard-only request, still gets the page. When neither
+ * representation is acceptable, HTML answers, because the site never replies
+ * with 406.
  */
 export const preferredRepresentation = (accept: string | null): PageRepresentation => {
 	const ranges = parseRanges(accept ?? '');
@@ -79,10 +114,7 @@ export const preferredRepresentation = (accept: string | null): PageRepresentati
 		return 'markdown';
 	}
 
-	if (markdown.quality > html.quality) {
-		return 'markdown';
-	}
-	if (markdown.quality === html.quality && markdown.position < html.position) {
+	if (outranks(markdown, html)) {
 		return 'markdown';
 	}
 	return 'html';
