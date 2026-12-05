@@ -15,7 +15,7 @@ _nCmd_
 
 |     |     |     |     |
 | --- | --- | --- | --- |
-| **nCmd** | **含義** | **lParam** | **返回值** |
+| `nCmd` | **含義** | **lParam** | **返回值** |
 | EI\_GET\_ENCODE | 檢索要儲存檔案的編碼方式。 | 不使用。 | 編碼方式。 |
 | EI\_SET\_ENCODE | 設置一個儲存檔案的編碼方式。 | (UINT)nCP<br> 指定一個以 CODEPAGE\_ 為開始值得編碼方式。 | 不使用。 |
 | EI\_GET\_SIGNATURE | 檢索是否要給 Unicode/UTF-8 檔案簽名。 | 不使用。 | (BOOL)bSignature<br> TRUE to sign. |

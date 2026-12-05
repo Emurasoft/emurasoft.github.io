@@ -48,7 +48,7 @@ EmEditor Version 7 添加了下面的對象 (Obejct) 。
 - [**ClassName** 屬性](../macro/window/class_name) (**Window** 對象)
 - [**Enabled** 屬性](../macro/window/enabled) (**Window** 對象)
 - [**Height** 屬性](../macro/window/height) (**Window** 對象)
-- [**hWnd** 屬性](../macro/window/hwnd) (**Window** 對象)
+- [`hWnd` 屬性](../macro/window/hwnd) (**Window** 對象)
 - [**LeftX** 屬性](../macro/window/leftx) (**Window** 對象)
 - [**Parent** 屬性](../macro/window/parent) (**Window** 對象)
 - [**ProcessID** 屬性](../macro/window/process_id) (**Window** 對象)

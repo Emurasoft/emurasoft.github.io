@@ -27,7 +27,7 @@ _nCmd_
 
 |     |     |     |     |
 | --- | --- | --- | --- |
-| **nCmd** | **의미** | **lParam** | **반환 값** |
+| `nCmd` | **의미** | **lParam** | **반환 값** |
 | EI\_GET\_ENCODE | 파일을 저장할 인코딩 방법을 검색합니다. | 사용되지 않습니다. | (int)nCP<br> 인코딩 방법. |
 | EI\_SET\_ENCODE | 파일을 저장할 인코딩 방법을 설정합니다. | (UINT)nCP<br> 값이 CODEPAGE\_로 시작하는 인코딩 방법을 지정합니다. | 사용되지 않습니다. |
 | EI\_GET\_SIGNATURE | 서명 유니코드/UTF-8 파일인지 여부를 검색합니다. | 사용되지 않습니다. | (BOOL)bSignature<br> 서명에 TRUE |

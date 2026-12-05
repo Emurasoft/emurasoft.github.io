@@ -9,7 +9,7 @@
 맞춤법을 확인하기 위해 이 사전을 선택합니다. 엠에디터의 설치 프로그램은 미국 영어 사전을 포함하고 있습니다.
 추가 사전은 **[OpenOffice.org wiki](http://wiki.services.openoffice.org/wiki/Dictionaries)**
 에서 다운로드 할수 있습니다.
-사전을 추가하기 위해서는, **\*.dic** 과 **\*.aff** 파일을 복사하여 엠에디터 설치 폴더의 **사전** 하위 폴더에
+사전을 추가하기 위해서는, `*.dic` 과 `*.aff` 파일을 복사하여 엠에디터 설치 폴더의 **사전** 하위 폴더에
 넣습니다. (일반적으로, C:\\Program Files\\EmEditor\\Dictionaries 입니다.)
 
 ## 실행하는 방법

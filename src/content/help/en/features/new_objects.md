@@ -48,7 +48,7 @@ The following properties and methods were added to existing objects.
 - [**ClassName** property](../macro/window/class_name) (**Window** Object)
 - [**Enabled** property](../macro/window/enabled) (**Window** Object)
 - [**Height** property](../macro/window/height) (**Window** Object)
-- [**hWnd** property](../macro/window/hwnd) (**Window** Object)
+- [`hWnd` property](../macro/window/hwnd) (**Window** Object)
 - [**LeftX** property](../macro/window/leftx) (**Window** Object)
 - [**Parent** property](../macro/window/parent) (**Window** Object)
 - [**ProcessID** property](../macro/window/process_id) (**Window** Object)

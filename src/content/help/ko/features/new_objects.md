@@ -48,7 +48,7 @@
 - [**학급 이름** 속성](../macro/window/class_name) (**윈도우** 개체)
 - [**활성화** 속성](../macro/window/enabled) (**윈도우** 개체)
 - [**키** 속성](../macro/window/height) (**윈도우** 개체)
-- [**hWnd** 속성](../macro/window/hwnd) (**윈도우** 개체)
+- [`hWnd` 속성](../macro/window/hwnd) (**윈도우** 개체)
 - [**왼쪽X** 속성](../macro/window/leftx) (**윈도우** 개체)
 - [**부모** 속성](../macro/window/parent) (**윈도우** 개체)
 - [**프로세스ID** 속성](../macro/window/process_id) (**윈도우** 개체)
