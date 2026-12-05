@@ -215,7 +215,7 @@ export const rewritePageHtml = (html: string, page: PdfBookPage, lang: Lang): Re
 	const root = parse(html);
 	const prefix = `${page.anchor}-`;
 	const ids = new Set<string>();
-	for (const element of root.querySelectorAll('*')) {
+	for (const element of root.querySelectorAll('[id], a[name]')) {
 		const id = element.getAttribute('id');
 		if (id !== undefined && id !== '') {
 			element.setAttribute('id', `${prefix}${id}`);
@@ -234,7 +234,7 @@ export const rewritePageHtml = (html: string, page: PdfBookPage, lang: Lang): Re
 	}
 	const images = new Set<string>();
 	const staticFiles = new Set<string>();
-	for (const element of root.querySelectorAll('*')) {
+	for (const element of root.querySelectorAll('a[href], img[src]')) {
 		if (element.tagName === 'A') {
 			const href = element.getAttribute('href');
 			if (href !== undefined) {
@@ -363,10 +363,10 @@ interface RenderedBook {
 
 /** Render every page, rewrite its links, and assemble the print document. */
 const renderBookHtml = (structure: BookStructure): RenderedBook => {
-	const pages: { page: PdfBookPage; rewritten: RewrittenPage }[] = [];
-	for (const page of structure.pages) {
-		pages.push({ page, rewritten: rewritePageHtml(renderPageBody(page, structure.lang), page, structure.lang) });
-	}
+	const pages = structure.pages.map((page) => ({
+		page,
+		rewritten: rewritePageHtml(renderPageBody(page, structure.lang), page, structure.lang),
+	}));
 	const targets = new Map<string, PageTarget>();
 	for (const item of pages) {
 		targets.set(servedHref(structure.lang, item.page.docname), {

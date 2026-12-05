@@ -37,10 +37,11 @@ const main = (): void => {
 	}
 	mkdirSync(dirname(MAP_PATH), { recursive: true });
 	writeFileSync(MAP_PATH, renderMap(redirects));
-	const counts = LANGS.map((lang) => `${lang} ${countByLang(redirects).get(lang) ?? 0}`).join(', ');
+	const counts = countByLang(redirects);
+	const summary = LANGS.map((lang) => `${lang} ${counts.get(lang) ?? 0}`).join(', ');
 	const dropped = all.length - redirects.length;
 	console.log(
-		`Wrote ${redirects.length} legacy redirects to src/worker/redirect-map.ts (${counts}; dropped ${dropped} with missing targets).`,
+		`Wrote ${redirects.length} legacy redirects to src/worker/redirect-map.ts (${summary}; dropped ${dropped} with missing targets).`,
 	);
 };
 

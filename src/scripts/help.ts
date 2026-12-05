@@ -48,14 +48,14 @@ const buildPageContents = (): void => {
 	if (panel === null || main === null) {
 		return;
 	}
-	const headings: PageHeading[] = [];
-	for (const element of main.querySelectorAll<HTMLHeadingElement>('h1, h2, h3, h4, h5, h6')) {
-		headings.push({
+	const headings = Array.from(
+		main.querySelectorAll<HTMLHeadingElement>('h1, h2, h3, h4, h5, h6'),
+		(element): PageHeading => ({
 			level: Number(element.tagName.slice(1)),
 			text: element.textContent,
 			id: element.id,
-		});
-	}
+		}),
+	);
 	panel.replaceChildren(renderPageContents(buildPageTocTree(buildPageToc(headings)), false));
 };
 
@@ -63,7 +63,7 @@ const renderPageContents = (nodes: readonly PageTocNode[], nested: boolean): HTM
 	const list = document.createElement('ul');
 	list.className = 'list-none p-0';
 	if (nested) {
-		list.className = 'list-none p-0 pl-4';
+		list.classList.add('pl-4');
 	}
 	for (const node of nodes) {
 		const item = document.createElement('li');

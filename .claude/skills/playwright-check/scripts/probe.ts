@@ -15,6 +15,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium, type Locator, type Page } from 'playwright';
+import { describeError } from '../../../../src/lib/errors';
 
 /*
  * The skill measures its own dev server on a fixed port rather than borrowing
@@ -785,20 +786,13 @@ Stop it with --stop.
 Results are printed as JSON on stdout; diagnostics go to stderr.`);
 };
 
-const errorMessage = (error: unknown): string => {
-	if (error instanceof Error) {
-		return error.message;
-	}
-	return String(error);
-};
-
 /*
  * Playwright error messages carry a multi-line, ANSI-coloured call log. A
  * restored-pointer failure is a footnote to the viewport action, not the
  * failure the caller is reading the plan for, so keep its first line only.
  */
 const summarizeError = (error: unknown): string => {
-	return truncate(errorMessage(error).split('\n', 1)[0].trim(), 200);
+	return truncate(describeError(error).split('\n', 1)[0].trim(), 200);
 };
 
 const runPlan = async (planPath: string): Promise<void> => {

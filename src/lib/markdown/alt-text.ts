@@ -26,9 +26,7 @@ export const scanEmptyAltImages = (source: string): EmptyAltImage[] => {
 	markInlineCode(source, mask);
 	const starts = buildLineStarts(source);
 	const images: EmptyAltImage[] = [];
-	const pattern = /!\[[ \t]*\]/g;
-	let match: RegExpExecArray | null = pattern.exec(source);
-	while (match !== null) {
+	for (const match of source.matchAll(/!\[[ \t]*\]/g)) {
 		const start = match.index;
 		if (mask[start] !== 1 && !isEscaped(source, start)) {
 			const afterAlt = start + match[0].length;
@@ -60,7 +58,6 @@ export const scanEmptyAltImages = (source: string): EmptyAltImage[] => {
 				}
 			}
 		}
-		match = pattern.exec(source);
 	}
 	return images;
 };

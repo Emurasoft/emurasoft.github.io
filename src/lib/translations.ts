@@ -13,13 +13,10 @@ interface TranslationLink {
  * the language home, because a hreflang alternate must be the same page.
  */
 export const translationLinks = (docname: string): TranslationLink[] => {
-	const links: TranslationLink[] = [];
-	for (const lang of LANGS) {
-		if (hasDocname(lang, docname)) {
-			links.push({ lang, href: canonicalUrl(lang, docname) });
-		}
-	}
-	return links;
+	return LANGS.filter((lang) => hasDocname(lang, docname)).map((lang) => ({
+		lang,
+		href: canonicalUrl(lang, docname),
+	}));
 };
 
 /** The English page for languages a crawler has no better match for. */

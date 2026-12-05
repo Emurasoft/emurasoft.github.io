@@ -4,6 +4,7 @@ import { dirname, posix, resolve } from 'node:path';
 import minifyHtml from '@minify-html/node';
 import { HTMLElement, TextNode, parse } from 'node-html-parser';
 import { isExternalHref } from '../../src/lib/help-url';
+import { splitSidebarNavSource } from '../../src/lib/sidebar-nav';
 import { MODES, THEME_STORAGE_KEY, themeBootstrapScript } from '../../src/lib/theme';
 import { toPosixPath } from './paths';
 import { outputFileForUrl, pageUrlForOutputFile } from './served-output';
@@ -43,21 +44,27 @@ export interface OfflineContext {
 	allowlist: ReadonlySet<string>;
 	/** The chrome markup variants collected from this language's pages. */
 	chromeVariants: Map<string, Map<string, string>>;
+	/** Minified chrome blocks keyed by their raw markup, so repeats are processed once. */
+	chromeCache: Map<string, { html: string; variant: string }>;
 }
 
-/** The attributes whose value is a URL, paired with the selector that finds them. */
-export const URL_ATTRIBUTES: readonly { selector: string; attribute: string }[] = [
-	{ selector: 'a[href]', attribute: 'href' },
-	{ selector: 'area[href]', attribute: 'href' },
-	{ selector: 'link[href]', attribute: 'href' },
-	{ selector: 'img[src]', attribute: 'src' },
-	{ selector: 'script[src]', attribute: 'src' },
-	{ selector: 'source[src]', attribute: 'src' },
-	{ selector: 'form[action]', attribute: 'action' },
-	{ selector: 'iframe[src]', attribute: 'src' },
-	{ selector: 'audio[src]', attribute: 'src' },
-	{ selector: 'video[src]', attribute: 'src' },
-];
+/** One selector for every URL-bearing element, so each page needs a single tree walk. */
+export const URL_SELECTOR =
+	'a[href], area[href], link[href], img[src], script[src], source[src], form[action], iframe[src], audio[src], video[src]';
+
+/** The URL-bearing attribute for each tag matched by {@link URL_SELECTOR}. */
+export const URL_ATTRIBUTE_BY_TAG: Readonly<Record<string, string | undefined>> = {
+	A: 'href',
+	AREA: 'href',
+	LINK: 'href',
+	IMG: 'src',
+	SCRIPT: 'src',
+	SOURCE: 'src',
+	FORM: 'action',
+	IFRAME: 'src',
+	AUDIO: 'src',
+	VIDEO: 'src',
+};
 
 const CSS_URL = /url\(\s*(['"]?)([^'")]*)\1\s*\)/g;
 
@@ -156,7 +163,7 @@ const removeWebOnlyHeadTags = (root: HTMLElement): void => {
  * ships a prepared index instead, so they carry no information on disk.
  */
 const removePagefindAttributes = (root: HTMLElement): void => {
-	for (const element of root.querySelectorAll('*')) {
+	for (const element of root.querySelectorAll('[data-pagefind-body], [data-pagefind-ignore]')) {
 		element.removeAttribute('data-pagefind-body');
 		element.removeAttribute('data-pagefind-ignore');
 	}
@@ -220,15 +227,24 @@ const extractChrome = (root: HTMLElement, source: string, ctx: OfflineContext): 
 		if (block === null) {
 			continue;
 		}
-		const html = minifyPageHtml(block.outerHTML);
-		const variant = createHash('sha1').update(html, 'utf8').digest('hex').slice(0, 8);
+		const raw = block.outerHTML;
+		let cached = ctx.chromeCache.get(raw);
+		if (cached === undefined) {
+			const html = minifyPageHtml(raw);
+			const variant = createHash('sha1').update(html, 'utf8').digest('hex').slice(0, 8);
+			cached = { html, variant };
+			ctx.chromeCache.set(raw, cached);
+		}
 		let entries = ctx.chromeVariants.get(slot);
 		if (entries === undefined) {
 			entries = new Map();
 			ctx.chromeVariants.set(slot, entries);
 		}
-		entries.set(variant, html);
-		block.insertAdjacentHTML('beforebegin', `<script src="${src}" data-slot="${slot}" data-v="${variant}"></script>`);
+		entries.set(cached.variant, cached.html);
+		block.insertAdjacentHTML(
+			'beforebegin',
+			`<script src="${src}" data-slot="${slot}" data-v="${cached.variant}"></script>`,
+		);
 		block.remove();
 	}
 };
@@ -283,16 +299,18 @@ export const rewriteHtml = (
 	removeWebOnlyHeadTags(root);
 	removePagefindAttributes(root);
 
-	for (const { selector, attribute } of URL_ATTRIBUTES) {
-		for (const element of root.querySelectorAll(selector)) {
-			const value = element.getAttribute(attribute);
-			if (value === undefined) {
-				continue;
-			}
-			const rewritten = rewriteUrl(value, source, ctx, problems);
-			if (rewritten !== value) {
-				element.setAttribute(attribute, rewritten);
-			}
+	for (const element of root.querySelectorAll(URL_SELECTOR)) {
+		const attribute = URL_ATTRIBUTE_BY_TAG[element.tagName];
+		if (attribute === undefined) {
+			continue;
+		}
+		const value = element.getAttribute(attribute);
+		if (value === undefined) {
+			continue;
+		}
+		const rewritten = rewriteUrl(value, source, ctx, problems);
+		if (rewritten !== value) {
+			element.setAttribute(attribute, rewritten);
 		}
 	}
 
@@ -364,18 +382,8 @@ export const minifyScript = (source: string): string => {
  * payload line stays byte-identical because the sidebar validators parse it.
  */
 export const minifySidebarNavSource = (source: string): string => {
-	const owner = 'window.__HELP_NAV=';
-	const terminator = ';\n';
-	const ownerIndex = source.indexOf(owner);
-	if (ownerIndex === -1) {
-		throw new Error('local-help: sidebar script has no payload');
-	}
-	const end = source.indexOf(terminator, ownerIndex + owner.length);
-	if (end === -1) {
-		throw new Error('local-help: sidebar script has no payload terminator');
-	}
-	const payload = source.slice(0, end + terminator.length);
-	return payload + minifyScript(source.slice(payload.length));
+	const { payload, runtime } = splitSidebarNavSource(source);
+	return payload + minifyScript(runtime);
 };
 
 /** Rewrite `url(...)` references in one built stylesheet. */ export const rewriteCss = (

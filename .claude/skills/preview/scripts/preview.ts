@@ -6,12 +6,12 @@ import { closeSync, existsSync, mkdirSync, openSync, readFileSync, rmSync, statS
 import { tmpdir } from 'node:os';
 import { dirname, extname, isAbsolute, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { describeError } from '../../../../src/lib/errors';
 import { servedHref } from '../../../../src/lib/help-url';
 import { isLang, LANGS, type Lang } from '../../../../src/lib/langs';
 
 const REPO_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../../../..');
 const CONTENT_ROOT = join(REPO_ROOT, 'src', 'content', 'help');
-const LANGUAGES = LANGS;
 const DEFAULT_PORT = 4321;
 // A reused server is identified by serving this page with the Help site's own
 // canonical host, so another project's Astro on 4321 is not mistaken for ours.
@@ -29,10 +29,8 @@ const DEV_LOG = join(REPO_ROOT, '.astro', 'dev.log');
 const USAGE =
 	'Preview takes a site path, a language and a path, a Help page file, or a full URL. Examples: preview, preview ja, preview /en/cmd/, preview ja /cmd/csv/, preview https://help.emeditor.com/ko/features/, preview --stop. A page file is a Markdown file under src/content/help, or a folder there containing index.md.';
 
-type Language = Lang;
-
 interface PreviewTarget {
-	language: Language;
+	language: Lang;
 	pathname: string;
 	search: string;
 	hash: string;
@@ -69,13 +67,6 @@ interface CommandResult {
 const isRecord = (value: unknown): value is Record<string, unknown> =>
 	typeof value === 'object' && value !== null && !Array.isArray(value);
 
-const errorMessage = (error: unknown): string => {
-	if (error instanceof Error) {
-		return error.message;
-	}
-	return String(error);
-};
-
 const printJson = (value: unknown): void => {
 	console.log(JSON.stringify(value, null, 2));
 };
@@ -85,8 +76,8 @@ const tail = (text: string, lineCount = 20): string => {
 	return lines.slice(-lineCount).join('\n');
 };
 
-const languageFromPath = (pathname: string): Language | null => {
-	for (const language of LANGUAGES) {
+const languageFromPath = (pathname: string): Lang | null => {
+	for (const language of LANGS) {
 		if (pathname === `/${language}` || pathname.startsWith(`/${language}/`)) {
 			return language;
 		}
@@ -102,7 +93,7 @@ const normalizePath = (pathname: string): string => {
 };
 
 /** Every route starts with a language code, so the prefix is added when missing. */
-const applyLanguagePrefix = (pathname: string, language: Language): string => {
+const applyLangPrefix = (pathname: string, language: Lang): string => {
 	const prefix = `/${language}`;
 	if (pathname === prefix || pathname.startsWith(`${prefix}/`)) {
 		return pathname;
@@ -123,28 +114,28 @@ const resolveUrl = (value: string): PreviewTarget => {
 	if (url.protocol !== 'http:' && url.protocol !== 'https:') {
 		throw new Error(USAGE);
 	}
-	const pathLanguage = languageFromPath(url.pathname);
-	let language = pathLanguage;
+	const pathLang = languageFromPath(url.pathname);
+	let language = pathLang;
 	if (language === null) {
 		language = 'en';
 	}
-	const pathname = applyLanguagePrefix(url.pathname, language);
+	const pathname = applyLangPrefix(url.pathname, language);
 	return { language, pathname, search: url.search, hash: url.hash };
 };
 
-const resolvePath = (value: string, language: Language | null): PreviewTarget => {
+const resolvePath = (value: string, language: Lang | null): PreviewTarget => {
 	// A dummy base lets the argument carry its own query and fragment.
 	const url = new URL(value, `http://localhost:${DEFAULT_PORT}`);
-	const pathLanguage = languageFromPath(url.pathname);
-	let resolvedLanguage = language;
-	if (resolvedLanguage === null) {
-		resolvedLanguage = pathLanguage;
+	const pathLang = languageFromPath(url.pathname);
+	let resolvedLang = language;
+	if (resolvedLang === null) {
+		resolvedLang = pathLang;
 	}
-	if (resolvedLanguage === null) {
-		resolvedLanguage = 'en';
+	if (resolvedLang === null) {
+		resolvedLang = 'en';
 	}
-	const pathname = applyLanguagePrefix(normalizePath(url.pathname), resolvedLanguage);
-	return { language: resolvedLanguage, pathname, search: url.search, hash: url.hash };
+	const pathname = applyLangPrefix(normalizePath(url.pathname), resolvedLang);
+	return { language: resolvedLang, pathname, search: url.search, hash: url.hash };
 };
 
 const isMarkdownPath = (value: string): boolean => /\.mdx?$/i.test(value);
@@ -184,7 +175,7 @@ const pageFileTarget = (value: string): PreviewTarget | null => {
 		const segments = pathSegmentsOf(file);
 		const [language, ...rest] = segments;
 		if (!isLang(language)) {
-			throw new Error(`The first folder of a page file must be a language (${LANGUAGES.join(', ')}): ${value}`);
+			throw new Error(`The first folder of a page file must be a language (${LANGS.join(', ')}): ${value}`);
 		}
 		const docname = rest.join('/');
 		return { language, pathname: servedHref(language, docname), search: '', hash: '' };
@@ -208,7 +199,7 @@ export const resolveTarget = (args: string[]): PreviewTarget => {
 			throw new Error(USAGE);
 		}
 		if (isLang(argument)) {
-			return { language: argument, pathname: applyLanguagePrefix('/', argument), search: '', hash: '' };
+			return { language: argument, pathname: applyLangPrefix('/', argument), search: '', hash: '' };
 		}
 		const fromFile = pageFileTarget(argument);
 		if (fromFile !== null) {
@@ -390,7 +381,7 @@ const openPage = async (url: string): Promise<void> => {
 		await openInBrowser(url);
 	} catch (error) {
 		throw new Error(
-			`The page URL is ready but the browser did not open. Open it manually: ${url}\n${errorMessage(error)}`,
+			`The page URL is ready but the browser did not open. Open it manually: ${url}\n${describeError(error)}`,
 			{ cause: error },
 		);
 	}
@@ -484,7 +475,7 @@ if (import.meta.main) {
 	try {
 		await main();
 	} catch (error) {
-		printJson({ error: errorMessage(error) });
+		printJson({ error: describeError(error) });
 		process.exitCode = 1;
 	}
 }

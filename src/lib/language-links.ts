@@ -12,13 +12,11 @@ export const languageLinks = (docname: string): LanguageLink[] => {
 	if (isReservedRoute(docname)) {
 		return LANGS.map((lang) => ({ lang, href: servedHref(lang, docname) }));
 	}
-	const links: LanguageLink[] = [];
-	for (const lang of LANGS) {
+	return LANGS.map((lang) => {
+		let href = servedHref(lang, 'index');
 		if (hasDocname(lang, docname)) {
-			links.push({ lang, href: servedHref(lang, docname) });
-		} else {
-			links.push({ lang, href: servedHref(lang, 'index') });
+			href = servedHref(lang, docname);
 		}
-	}
-	return links;
+		return { lang, href };
+	});
 };

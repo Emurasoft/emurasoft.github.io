@@ -4,19 +4,19 @@
 // pages that link to one. It never writes to the repository.
 import { execFileSync } from 'node:child_process';
 import { access, readFile, readdir } from 'node:fs/promises';
-import { join, relative, resolve, sep } from 'node:path';
+import { join, relative, resolve } from 'node:path';
+import { describeError } from '../../../../src/lib/errors';
 import { consumeFrontmatter } from '../../../../src/lib/frontmatter';
 import { isExternalHref, servedHref } from '../../../../src/lib/help-url';
 import { isLang, LANGS, type Lang } from '../../../../src/lib/langs';
 import { resolveToctreeTarget } from '../../../../src/lib/toctree';
+import { toPosixPath } from '../../../../scripts/lib/paths';
 
 const REPO_ROOT = resolve(import.meta.dir, '../../../..');
 const CONTENT_ROOT = join(REPO_ROOT, 'src/content/help');
 const DEFAULT_LANGUAGE: Lang = 'en';
 
-const toPosix = (path: string): string => path.split(sep).join('/');
-
-const repoPath = (path: string): string => toPosix(relative(REPO_ROOT, path));
+const repoPath = (path: string): string => toPosixPath(relative(REPO_ROOT, path));
 
 const pagePath = (lang: Lang, docname: string): string => join(CONTENT_ROOT, lang, `${docname}.md`);
 
@@ -48,7 +48,7 @@ const locationFromPath = (input: string): PageLocation | undefined => {
 		return undefined;
 	}
 	const absolute = resolve(REPO_ROOT, input);
-	const inside = toPosix(relative(CONTENT_ROOT, absolute));
+	const inside = toPosixPath(relative(CONTENT_ROOT, absolute));
 	if (inside === '' || inside.startsWith('..') || inside.startsWith('/')) {
 		throw new Error(`"${input}" is not a Markdown file under src/content/help`);
 	}
@@ -628,7 +628,7 @@ const listMarkdownFiles = async (directory: string): Promise<string[]> => {
 };
 
 const docnameOfFile = (lang: Lang, path: string): string => {
-	return toPosix(relative(join(CONTENT_ROOT, lang), path)).replace(/\.md$/i, '');
+	return toPosixPath(relative(join(CONTENT_ROOT, lang), path)).replace(/\.md$/i, '');
 };
 
 const linksCommand = async (input: string): Promise<number> => {
@@ -718,7 +718,7 @@ try {
 	const code = await main(process.argv.slice(2));
 	process.exit(code);
 } catch (error) {
-	const message = error instanceof Error ? error.message : String(error);
+	const message = describeError(error);
 	console.log(JSON.stringify({ error: message }, null, 2));
 	process.exit(1);
 }
