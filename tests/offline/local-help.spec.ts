@@ -157,6 +157,22 @@ test('the English search page finds and opens pages from disk', async ({ page })
 	await expect(page.locator('.body h1')).toBeVisible();
 });
 
+test('the offline search page loads more results from disk', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'search.html'));
+	const input = page.locator('#search-page-input');
+	await input.fill('command');
+	await input.press('Enter');
+
+	const items = page.locator('#search-results li');
+	const more = page.locator('#search-load-more');
+	await expect(items.first()).toBeVisible({ timeout: 30_000 });
+	await expect(items).toHaveCount(40);
+	await expect(more).toBeVisible();
+	await more.click();
+	await expect(items).toHaveCount(80, { timeout: 30_000 });
+	await expect(page.locator('#search-status')).toContainText('Showing the first 80');
+});
+
 test('the top-bar search opens the local Search page with the query', async ({ page }) => {
 	const width = page.viewportSize()?.width ?? 0;
 	test.skip(width < 800, 'the search box is hidden below the site breakpoint');

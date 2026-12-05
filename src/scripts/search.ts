@@ -51,7 +51,7 @@ declare global {
 }
 
 const DEBOUNCE_MS = 250;
-const RESULT_LIMIT = 20;
+const RESULTS_PER_BATCH = 40;
 /** A host Pagefind never fetches from the network; the compiled index answers it. */
 const LOCAL_ORIGIN = 'https://help-local.invalid/';
 /**
@@ -65,17 +65,28 @@ const SEARCH_RANKING: RankingOptions = {
 	pageLength: 0.4,
 };
 
+interface ActiveSearch {
+	query: string;
+	results: Result[];
+	total: number;
+	shown: number;
+	requestId: number;
+}
+
 interface PageState {
 	lang: Lang;
 	form: HTMLFormElement;
 	input: HTMLInputElement;
 	status: HTMLElement;
 	list: HTMLElement;
+	more: HTMLButtonElement;
 }
 
 let page: PageState | null = null;
 let environment: Promise<Instance> | null = null;
 let currentRequest = 0;
+let activeSearch: ActiveSearch | null = null;
+let loadingMore = false;
 let debounceTimer: number | null = null;
 let fetchPatched = false;
 
@@ -84,7 +95,14 @@ const start = (): void => {
 	const input = document.getElementById('search-page-input');
 	const status = document.getElementById('search-status');
 	const list = document.getElementById('search-results');
-	if (!(form instanceof HTMLFormElement) || !(input instanceof HTMLInputElement) || status === null || list === null) {
+	const more = document.getElementById('search-load-more');
+	if (
+		!(form instanceof HTMLFormElement) ||
+		!(input instanceof HTMLInputElement) ||
+		status === null ||
+		list === null ||
+		!(more instanceof HTMLButtonElement)
+	) {
 		return;
 	}
 	const rawLang = form.dataset.lang;
@@ -92,7 +110,7 @@ const start = (): void => {
 	if (rawLang !== undefined && isLang(rawLang)) {
 		lang = rawLang;
 	}
-	page = { lang, form, input, status, list };
+	page = { lang, form, input, status, list, more };
 
 	form.addEventListener('submit', (event) => {
 		event.preventDefault();
@@ -100,6 +118,9 @@ const start = (): void => {
 		const query = input.value.trim();
 		updateUrl(query);
 		void search(query);
+	});
+	more.addEventListener('click', () => {
+		void renderNext();
 	});
 	input.addEventListener('input', () => {
 		cancelDebounce();
@@ -182,7 +203,14 @@ const search = async (query: string): Promise<void> => {
 		if (requestId !== currentRequest) {
 			return;
 		}
-		await renderResults(response.results.slice(0, RESULT_LIMIT), query, response.unfilteredResultCount, requestId);
+		activeSearch = {
+			query,
+			results: response.results,
+			total: response.results.length,
+			shown: 0,
+			requestId,
+		};
+		await renderNext();
 	} catch {
 		if (requestId !== currentRequest) {
 			return;
@@ -309,22 +337,54 @@ const decodeBase64 = (value: string): Uint8Array<ArrayBuffer> => {
 };
 
 const clearResults = (): void => {
+	activeSearch = null;
+	loadingMore = false;
 	if (page !== null) {
 		page.list.replaceChildren();
+		page.more.hidden = true;
 	}
 };
 
-const renderResults = async (results: Result[], query: string, total: number, requestId: number): Promise<void> => {
+const renderNext = async (): Promise<void> => {
 	const state = page;
-	if (state === null) {
+	const current = activeSearch;
+	if (state === null || current === null || loadingMore) {
 		return;
 	}
-	const data = await Promise.all(results.map((result) => result.data()));
-	if (requestId !== currentRequest) {
+	const start = current.shown;
+	const end = Math.min(start + RESULTS_PER_BATCH, current.total);
+	const batch = current.results.slice(start, end);
+	loadingMore = true;
+	try {
+		const data = await Promise.all(batch.map((result) => result.data()));
+		if (current.requestId !== currentRequest) {
+			return;
+		}
+		const items = data.map((item) => renderItem(state.lang, item));
+		state.list.append(...items);
+		current.shown = end;
+		state.status.textContent = statusText(state.lang, current.query, current.shown, current.total);
+		if (start > 0 && current.shown >= current.total) {
+			items[0].querySelector('a')?.focus();
+		}
+		updateMore();
+	} catch {
+		if (current.requestId !== currentRequest) {
+			return;
+		}
+		state.status.textContent = SEARCH_UNAVAILABLE[state.lang];
+	} finally {
+		if (current.requestId === currentRequest) {
+			loadingMore = false;
+		}
+	}
+};
+
+const updateMore = (): void => {
+	if (page === null || activeSearch === null) {
 		return;
 	}
-	state.list.replaceChildren(...data.map((item) => renderItem(state.lang, item)));
-	state.status.textContent = statusText(state.lang, query, total);
+	page.more.hidden = activeSearch.shown >= activeSearch.total;
 };
 
 const renderItem = (lang: Lang, data: ResultData): HTMLElement => {
@@ -349,14 +409,14 @@ const renderItem = (lang: Lang, data: ResultData): HTMLElement => {
 	return item;
 };
 
-const statusText = (lang: Lang, query: string, total: number): string => {
+const statusText = (lang: Lang, query: string, shown: number, total: number): string => {
 	if (total === 0) {
 		return fill(SEARCH_STATUS_NO_RESULTS[lang], { query });
 	}
-	if (total > RESULT_LIMIT) {
+	if (shown < total) {
 		return fill(SEARCH_STATUS_TRUNCATED[lang], {
 			query,
-			shown: String(RESULT_LIMIT),
+			shown: String(shown),
 			total: String(total),
 		});
 	}

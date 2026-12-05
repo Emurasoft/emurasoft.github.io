@@ -2,6 +2,7 @@
 import {
 	SEARCH_BUTTON,
 	SEARCH_LABEL,
+	SEARCH_LOAD_MORE,
 	SEARCH_PAGE_PLACEHOLDER,
 	SEARCH_PAGE_TITLE,
 	SEARCH_UNAVAILABLE,
@@ -76,6 +77,16 @@ if (!isLang(lang)) {
 		data-search-languages=""
 		class="list-none p-0"
 	></ul>
+	<button
+		id="search-load-more"
+		type="button"
+		class="btn mt-4 font-bold"
+		data-variant="link"
+		aria-controls="search-results"
+		hidden
+	>
+		{SEARCH_LOAD_MORE[lang]}
+	</button>
 	<noscript>
 		<p class="m-0 mt-4">{SEARCH_UNAVAILABLE[lang]}</p>
 	</noscript>
