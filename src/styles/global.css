@@ -28,6 +28,10 @@
 	 * every mode because the top bar and its menu keep the light palette. code,
 	 * code-inline, and line repeat the light values of nav and field-border but
 	 * diverge in dark mode, so they are not duplicates.
+	 *
+	 * The page-* tokens are for controls outside the top bar, such as the Search
+	 * page's field and submit. They repeat the light values above but follow the
+	 * mode, because their surface is the page rather than the nav.
 	 */
 	--color-surface: #ffffff;
 	--color-code: #fafafa;
@@ -45,6 +49,11 @@
 	--color-field: #ffffff;
 	--color-field-border: #e1e1e1;
 	--color-button: #eeeeee;
+	--color-page-field: #ffffff;
+	--color-page-field-ink: #222222;
+	--color-page-field-border: #e1e1e1;
+	--color-page-button: #eeeeee;
+	--color-page-button-ink: #333333;
 	/* Referenced by Basecoat's breadcrumb focus ring. */
 	--color-ring: var(--color-link);
 
@@ -62,18 +71,25 @@
 	--color-line: rgb(255 255 255 / 0.1);
 	--color-link: #319be0;
 	--color-mark: #fe8e04;
+	--color-page-field-ink: #ffffff;
+	--color-page-field-border: rgb(255 255 255 / 0.2);
+	--color-page-button-ink: #ffffff;
 }
 
 :root[data-mode='dark'] {
 	--color-surface: #242429;
 	--color-code: rgb(0 0 0 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.06);
+	--color-page-field: rgb(255 255 255 / 0.06);
+	--color-page-button: rgb(255 255 255 / 0.1);
 }
 
 :root[data-mode='darkest'] {
 	--color-surface: #000000;
 	--color-code: rgb(255 255 255 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.1);
+	--color-page-field: rgb(255 255 255 / 0.1);
+	--color-page-button: rgb(255 255 255 / 0.12);
 }
 
 /*
@@ -174,6 +190,20 @@
 
 	.search-field {
 		@apply mr-1 block grow rounded-sm border border-field-border bg-field p-1 text-xs text-nav-ink placeholder:text-black/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
+	}
+
+	/*
+	 * The Search page's field and submit share one box. The box draws the border
+	 * and the focus ring, so the input inside keeps no outline of its own. The
+	 * page-* tokens follow the mode, unlike the top bar's field tokens.
+	 */
+	.page-search-group {
+		@apply flex w-full overflow-hidden rounded-sm border border-page-field-border bg-page-field;
+		@apply focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-link;
+	}
+
+	.page-search-group > input {
+		@apply min-w-0 grow bg-transparent p-2 text-page-field-ink outline-none;
 	}
 
 	.body :where(h1, h2, h3, h4, h5, h6, b, strong) {
