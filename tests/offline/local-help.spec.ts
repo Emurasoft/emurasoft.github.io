@@ -49,7 +49,8 @@ for (const lang of LANGS) {
 
 		// Tailwind applied: the canvas color replaces the browser default.
 		await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(255, 255, 255)');
-		await expect(page.locator('#sidebar')).toHaveCount(1);
+		await expect(page.locator('#sidebar')).toHaveCount(0);
+		await expect(page.locator('#show_sidebar')).toHaveCount(0);
 
 		const image = page.locator('img[src="_static/logo-minified-margins.svg"]');
 		await expect(image).toBeVisible();
@@ -111,12 +112,19 @@ test('highlighted code keeps its light and dark colors on disk', async ({ page }
 });
 
 test('a sidebar link opens a section page', async ({ page }) => {
-	await page.goto(offlineUrl('en', 'index.html'));
+	await page.goto(offlineUrl('en', 'cmd/index.html'));
 	const showButton = page.locator('#show_sidebar');
 	if (await showButton.isVisible()) {
 		await showButton.click();
 	}
-	await page.locator('#sidebar a[href="cmd/index.html"]').click();
+	await page.locator('#sidebar').getByRole('link', { name: 'History', exact: true }).click();
+	await expect(page).toHaveURL(/\/Help\/en\/history\/index\.html$/);
+	await expect(page.locator('.body h1')).toHaveText('History');
+});
+
+test('the home page section list opens a section page', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'index.html'));
+	await page.locator('.body a[href="cmd/index.html"]').first().click();
 	await expect(page).toHaveURL(/\/Help\/en\/cmd\/index\.html$/);
 	await expect(page.locator('.body h1')).toHaveText('Command Reference');
 });
