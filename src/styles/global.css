@@ -253,8 +253,17 @@
 		@apply my-8 h-px border-0 bg-line;
 	}
 
+	/*
+	 * A wide table scrolls inside its own box instead of widening the page.
+	 * `w-max` keeps a narrow table at its content width, and `max-w-full` caps
+	 * the scroll box at the article column.
+	 */
 	.body :where(table) {
-		@apply border-collapse;
+		@apply block w-max max-w-full overflow-x-auto border-collapse;
+	}
+
+	.body :where(table):focus-visible {
+		@apply outline-2 outline-offset-2 outline-link;
 	}
 
 	.body :where(th, td) {
