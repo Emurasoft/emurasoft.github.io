@@ -20,6 +20,22 @@ describe('preferredRepresentation', () => {
 		expect(preferredRepresentation('text/html, text/markdown')).toBe('html');
 	});
 
+	test('breaks an equal-quality tie by the matching range specificity', () => {
+		expect(preferredRepresentation('*/*, text/markdown')).toBe('markdown');
+		expect(preferredRepresentation('*/*, text/html')).toBe('html');
+		expect(preferredRepresentation('text/*, text/markdown')).toBe('markdown');
+		expect(preferredRepresentation('text/*, text/html')).toBe('html');
+		expect(preferredRepresentation('*/*;q=0.9, text/markdown;q=0.9')).toBe('markdown');
+		expect(preferredRepresentation('text/*;q=0.9, text/markdown;q=0.9')).toBe('markdown');
+		expect(preferredRepresentation('text/markdown, */*;q=1')).toBe('markdown');
+		expect(preferredRepresentation('text/html, */*;q=1')).toBe('html');
+	});
+
+	test('keeps quality ahead of specificity', () => {
+		expect(preferredRepresentation('text/markdown;q=0.9, */*')).toBe('html');
+		expect(preferredRepresentation('text/html;q=0.9, */*')).toBe('markdown');
+	});
+
 	test('chooses the higher quality', () => {
 		expect(preferredRepresentation('text/markdown;q=0.9, text/html;q=0.8')).toBe('markdown');
 		expect(preferredRepresentation('text/html;q=0.8, text/markdown;q=0.9')).toBe('markdown');
