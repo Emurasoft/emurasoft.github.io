@@ -24,19 +24,17 @@ MCP (Model Context Protocol) を使用すると、AI アプリを外部サービ
 
 ### Claude
 
-1. **設定** > **コネクタ** を開きます。
-2. **追加**をクリックします。
-3. **カスタム コネクタの追加**で、名前を `EmEditor Help Pages` に設定し、サーバー URL を `https://help.emeditor.com/mcp` に設定します。**続行**をクリックします。
-4. **認証**で **サインインなし**を選択し、**追加**をクリックします。
-5. コネクタのページで、プロンプトが表示されたら **接続**をクリックします。
+1. **プラグイン**を開きます。
+2. **追加** > **マーケットプレイスの追加** をクリックし、**リポジトリから追加**を選択します。
+3. `Emurasoft/emeditor-help-mcp` を入力します。必要に応じて **自動的に同期** を選択します。**同期**をクリックします。
+
+プラグインは、同じアカウントでサインインした状態で次回セッションを開始すると、Claude Code に `emeditor-help-pages@synced` として読み込まれます。
 
 ### Claude Code
 
-ターミナルで次のコマンドを実行します。
-
-```bash
-claude mcp add --transport http emeditor-help-pages https://help.emeditor.com/mcp
-```
+1. ターミナルでマーケットプレイスを追加します: `claude plugin marketplace add Emurasoft/emeditor-help-mcp`。
+2. プラグインをインストールします: `claude plugin install emeditor-help-pages@emurasoft`。
+3. 新しいセッションを開始するか、`/reload-plugins` を実行し、`help` サーバーが `/mcp` で接続されていることを確認します。
 
 ### ChatGPT
 

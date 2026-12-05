@@ -24,19 +24,17 @@ MCP (Model Context Protocol) 可讓 AI 應用程式連線到外部服務。EmEdi
 
 ### Claude
 
-1. 開啟**設定** > **連接器**。
-2. 點擊**新增**。
-3. 在**新增自訂連接器**中，將名稱設定為 `EmEditor Help Pages`，並將伺服器 URL 設定為 `https://help.emeditor.com/mcp`。點擊**繼續**。
-4. 在**驗證**中，選擇**無需登入**，然後點擊**新增**。
-5. 在連接器頁面上，如果出現提示，請點擊**連線**。
+1. 開啟**外掛程式**。
+2. 點擊**新增** > **新增市集**，然後選擇**從儲存庫新增**。
+3. 輸入 `Emurasoft/emeditor-help-mcp`。可選擇**自動同步**。點擊**同步**。
+
+下次使用相同帳戶登入並啟動工作階段時，此外掛程式會以 `emeditor-help-pages@synced` 的形式載入到 Claude Code 中。
 
 ### Claude Code
 
-在終端機中執行下列命令：
-
-```bash
-claude mcp add --transport http emeditor-help-pages https://help.emeditor.com/mcp
-```
+1. 在終端機中新增市集：`claude plugin marketplace add Emurasoft/emeditor-help-mcp`。
+2. 安裝外掛程式：`claude plugin install emeditor-help-pages@emurasoft`。
+3. 啟動新的工作階段，或執行 `/reload-plugins`，然後使用 `/mcp` 檢查 `help` 伺服器是否已連線。
 
 ### ChatGPT
 
