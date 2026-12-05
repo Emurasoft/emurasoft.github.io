@@ -8,7 +8,7 @@ describe('languageLinks', () => {
 		expect(links.map((link) => link.lang)).toEqual([...LANGS]);
 		expect(links).toEqual([
 			{ lang: 'en', href: '/en/about/' },
-			{ lang: 'ja', href: '/ja/' },
+			{ lang: 'ja', href: '/ja/about/' },
 			{ lang: 'ko', href: '/ko/' },
 			{ lang: 'zh-cn', href: '/zh-cn/about/' },
 			{ lang: 'zh-tw', href: '/zh-tw/about/' },
