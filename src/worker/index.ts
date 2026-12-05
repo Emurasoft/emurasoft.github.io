@@ -36,12 +36,16 @@ const withVaryAccept = (response: Response): Response => {
 	});
 };
 
-/** The Markdown asset for a page path, or null when the asset is missing. */
+/**
+ * The Markdown asset for a page path, or null when the asset is missing. A 304
+ * is a hit too: the asset server matched the client's validator, so the answer
+ * belongs to the Markdown representation rather than the HTML page.
+ */
 const fetchMarkdown = async (request: Request, env: Env, path: string): Promise<Response | null> => {
 	const url = new URL(request.url);
 	url.pathname = path;
 	const response = await env.ASSETS.fetch(new Request(url, request));
-	if (!response.ok) {
+	if (response.status !== 200 && response.status !== 304) {
 		return null;
 	}
 	return withVaryAccept(response);

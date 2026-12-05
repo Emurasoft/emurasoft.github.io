@@ -5,11 +5,14 @@ interface StubEnv {
 	ASSETS: { fetch(request: Request): Promise<Response> };
 }
 
-const createEnv = (calls: Request[], missing: string[] = []): StubEnv => ({
+const createEnv = (calls: Request[], missing: string[] = [], notModified: string[] = []): StubEnv => ({
 	ASSETS: {
 		fetch: (request: Request): Promise<Response> => {
 			calls.push(request);
 			const path = new URL(request.url).pathname;
+			if (notModified.includes(path)) {
+				return Promise.resolve(new Response(null, { status: 304, headers: { ETag: '"md-etag"' } }));
+			}
 			if (missing.includes(path)) {
 				return Promise.resolve(new Response('missing', { status: 404 }));
 			}
@@ -158,6 +161,22 @@ describe('markdown negotiation', () => {
 		expect(await response.text()).toBe('asset');
 		expect(response.headers.get('vary')).toContain('Accept');
 		expect(paths(calls)).toEqual(['/en/search.md', '/en/search']);
+	});
+
+	test('passes through a 304 from the markdown asset', async () => {
+		const calls: Request[] = [];
+		const response = await worker.fetch(
+			request('/en/cmd/file/file_new', 'http://127.0.0.1:8787', {
+				headers: { Accept: 'text/markdown', 'If-None-Match': '"md-etag"' },
+			}),
+			createEnv(calls, [], ['/en/cmd/file/file_new.md']),
+		);
+		expect(response.status).toBe(304);
+		expect(await response.text()).toBe('');
+		expect(response.headers.get('vary')).toContain('Accept');
+		expect(response.headers.get('etag')).toBe('"md-etag"');
+		expect(paths(calls)).toEqual(['/en/cmd/file/file_new.md']);
+		expect(calls[0].headers.get('if-none-match')).toBe('"md-etag"');
 	});
 
 	test('serves the page for an HTML preference and marks it', async () => {
