@@ -47,6 +47,7 @@ page_title = "搜索"
 index_title = "索引"
 page_placeholder = "搜索帮助"
 unavailable = "搜索暂时不可用。"
+load_more = "加载更多"
 
 [search.status]
 loading = "正在搜索…"

@@ -44,6 +44,7 @@ export interface Messages {
 		index_title: string;
 		page_placeholder: string;
 		unavailable: string;
+		load_more: string;
 		status: {
 			loading: string;
 			no_results: string;

@@ -47,6 +47,7 @@ page_title = "検索"
 index_title = "索引"
 page_placeholder = "ヘルプを検索"
 unavailable = "検索は一時的に利用できません。"
+load_more = "さらに読み込む"
 
 [search.status]
 loading = "検索中…"

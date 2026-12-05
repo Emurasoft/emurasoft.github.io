@@ -34,6 +34,7 @@ const EXPECTED_PATHS = [
 	'search.index_title',
 	'search.page_placeholder',
 	'search.unavailable',
+	'search.load_more',
 	'search.status.loading',
 	'search.status.no_results',
 	'search.status.results',

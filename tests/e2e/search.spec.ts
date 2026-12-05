@@ -62,6 +62,33 @@ test('a query with no matches shows the no-results message', async ({ page }) =>
 	await page.goto(`/en/search?q=${encodeURIComponent(query)}`);
 	await expect(page.locator('#search-status')).toContainText('No results', { timeout: 30_000 });
 	await expect(page.locator('#search-results li')).toHaveCount(0);
+	await expect(page.locator('#search-load-more')).toBeHidden();
+});
+
+test('the search page appends more results without leaving the page', async ({ page }) => {
+	await page.goto(`/en/search?q=${encodeURIComponent('command')}`);
+	const items = page.locator('#search-results li');
+	const more = page.locator('#search-load-more');
+	const status = page.locator('#search-status');
+
+	await expect(items.first()).toBeVisible({ timeout: 30_000 });
+	await expect(items).toHaveCount(40);
+	await expect(status).toContainText('Showing the first 40');
+	await expect(more).toBeVisible();
+	await expect(page.locator('#search-results #search-load-more')).toHaveCount(0);
+
+	const firstHref = await items.first().locator('a').getAttribute('href');
+	const url = page.url();
+	await more.click();
+
+	await expect(items).toHaveCount(80, { timeout: 30_000 });
+	await expect(status).toContainText('Showing the first 80');
+	expect(page.url()).toBe(url);
+	expect(await items.first().locator('a').getAttribute('href')).toBe(firstHref);
+
+	await more.click();
+	await expect(items).toHaveCount(120, { timeout: 30_000 });
+	await expect(status).toContainText('Showing the first 120');
 });
 
 test('the search box sits left of the language picker in a centered bar', async ({ page }) => {
