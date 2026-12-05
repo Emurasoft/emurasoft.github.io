@@ -36,7 +36,7 @@ const { lang, links, showSearch = true } = Astro.props;
 		<div class="mx-auto flex h-full w-full max-w-header items-center px-6 site:px-10">
 			<div
 				id="site_title"
-				class="m-0 grow text-base font-bold leading-none min-[22.5rem]:text-xl"
+				class="m-0 grow text-base font-bold leading-none min-[30rem]:text-xl"
 			>
 				<a
 					href={`/${lang}/`}
@@ -46,7 +46,7 @@ const { lang, links, showSearch = true } = Astro.props;
 					{TITLE_SUFFIX[lang]}
 				</a>
 			</div>
-			<div class="flex shrink-0 items-center gap-4">
+			<div class="flex shrink-0 items-center gap-2 site:gap-4">
 				{showSearch && (
 					<div
 						id="searchbox_wrapper"

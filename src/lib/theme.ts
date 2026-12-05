@@ -15,10 +15,6 @@ export const isThemeMode = (value: string | null | undefined): value is ThemeMod
 	return MODES.some((mode) => mode === value);
 };
 
-export const nextThemeMode = (mode: ThemeMode): ThemeMode => {
-	return MODES[(MODES.indexOf(mode) + 1) % MODES.length];
-};
-
 /**
  * The pre-paint script that applies the saved or system mode before the first
  * frame. It is kept minified because it is repeated in every one of the

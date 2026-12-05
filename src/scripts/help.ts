@@ -3,7 +3,7 @@ import 'basecoat-css/dropdown-menu';
 import 'basecoat-css/sidebar';
 import type { PageHeading } from '../lib/headings';
 import { buildPageToc, buildPageTocTree, type PageTocNode } from '../lib/page-toc';
-import { isThemeMode, nextThemeMode, THEME_STORAGE_KEY, type ThemeMode } from '../lib/theme';
+import { isThemeMode, THEME_STORAGE_KEY, type ThemeMode } from '../lib/theme';
 import { initCodeCopy } from './code-copy';
 import { createPanelAnimator, type PanelSide } from './sidebar-animation';
 
@@ -167,21 +167,34 @@ const setupLocalSearchForm = (): void => {
 };
 
 const setupThemeToggle = (): void => {
-	const toggle = document.getElementById('mode_toggle');
-	if (toggle === null) {
+	const group = document.getElementById('mode_toggle');
+	if (!(group instanceof HTMLFieldSetElement)) {
 		return;
 	}
-	applyThemeLabel(toggle, currentMode());
-	toggle.addEventListener('click', () => {
-		const mode = nextThemeMode(currentMode());
-		document.documentElement.dataset.mode = mode;
-		try {
-			localStorage.setItem(THEME_STORAGE_KEY, mode);
-		} catch {
-			// Storage may be unavailable in private or restricted contexts.
+	const inputs = group.querySelectorAll<HTMLInputElement>('input[type="radio"]');
+	syncThemeRadios(inputs, currentMode());
+	group.addEventListener('change', (event) => {
+		const target = event.target;
+		if (!(target instanceof HTMLInputElement) || target.type !== 'radio' || !isThemeMode(target.value)) {
+			return;
 		}
-		applyThemeLabel(toggle, mode);
+		applyThemeMode(target.value);
 	});
+};
+
+const applyThemeMode = (mode: ThemeMode): void => {
+	document.documentElement.dataset.mode = mode;
+	try {
+		localStorage.setItem(THEME_STORAGE_KEY, mode);
+	} catch {
+		// Storage may be unavailable in private or restricted contexts.
+	}
+};
+
+const syncThemeRadios = (inputs: NodeListOf<HTMLInputElement>, mode: ThemeMode): void => {
+	for (const input of inputs) {
+		input.checked = input.value === mode;
+	}
 };
 
 const currentMode = (): ThemeMode => {
@@ -190,20 +203,6 @@ const currentMode = (): ThemeMode => {
 		return mode;
 	}
 	return 'light';
-};
-
-const applyThemeLabel = (toggle: HTMLElement, mode: ThemeMode): void => {
-	const labels: Record<ThemeMode, string | undefined> = {
-		light: toggle.dataset.labelLight,
-		dark: toggle.dataset.labelDark,
-		darkest: toggle.dataset.labelDarkest,
-	};
-	const label = labels[mode];
-	if (label === undefined) {
-		return;
-	}
-	toggle.setAttribute('title', label);
-	toggle.setAttribute('aria-label', label);
 };
 
 /** Show or hide one toggle button and update the expanded state on both. */
