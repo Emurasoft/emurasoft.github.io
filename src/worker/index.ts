@@ -52,13 +52,14 @@ const withIdentityEncoding = (request: Request): Request => {
 
 /**
  * Give a page response a strong ETag derived from its body, and answer a
- * matching `If-None-Match` with 304. Only a GET page response with status 200
- * and no ETag of its own is hashed; the Markdown asset carries a validator
- * already and is returned unchanged. HEAD has no body to hash, so it keeps the
- * asset server's response as is.
+ * matching `If-None-Match` with 304. Only a GET response with status 200 is
+ * hashed; the hash covers the body that is returned, so the tag stays correct
+ * even if the asset layer supplies one of its own. A Markdown response returns
+ * before this point and keeps the asset server's ETag. HEAD has no body to
+ * hash, so it keeps the asset server's response as is.
  */
 const withEntityTag = async (request: Request, response: Response): Promise<Response> => {
-	if (request.method !== 'GET' || response.status !== 200 || response.headers.has('etag')) {
+	if (request.method !== 'GET' || response.status !== 200) {
 		return response;
 	}
 	const body = await response.arrayBuffer();

@@ -5,33 +5,44 @@ interface StubEnv {
 	ASSETS: { fetch(request: Request): Promise<Response> };
 }
 
-const createEnv = (
-	calls: Request[],
-	missing: string[] = [],
-	notModified: string[] = [],
-	bodies: Record<string, string> = {},
-): StubEnv => ({
-	ASSETS: {
-		fetch: (request: Request): Promise<Response> => {
-			calls.push(request);
-			const path = new URL(request.url).pathname;
-			if (notModified.includes(path)) {
-				return Promise.resolve(new Response(null, { status: 304, headers: { ETag: '"md-etag"' } }));
-			}
-			if (missing.includes(path)) {
-				return Promise.resolve(new Response('missing', { status: 404 }));
-			}
-			if (path.endsWith('.md')) {
-				return Promise.resolve(
-					new Response('markdown', {
-						headers: { 'Content-Type': 'text/markdown; charset=utf-8', ETag: '"asset-etag"' },
-					}),
-				);
-			}
-			return Promise.resolve(new Response(bodies[path] ?? 'asset'));
+interface StubOptions {
+	/** Paths that answer 304 with the Markdown asset's ETag. */
+	notModified?: string[];
+	/** Paths whose body differs from the default. */
+	bodies?: Record<string, string>;
+	/** Paths that carry an ETag of their own, as the local asset layer does for HTML. */
+	etagged?: string[];
+}
+
+const createEnv = (calls: Request[], missing: string[] = [], options: StubOptions = {}): StubEnv => {
+	const { notModified = [], bodies = {}, etagged = [] } = options;
+	return {
+		ASSETS: {
+			fetch: (request: Request): Promise<Response> => {
+				calls.push(request);
+				const path = new URL(request.url).pathname;
+				const body = bodies[path] ?? 'asset';
+				if (notModified.includes(path)) {
+					return Promise.resolve(new Response(null, { status: 304, headers: { ETag: '"md-etag"' } }));
+				}
+				if (missing.includes(path)) {
+					return Promise.resolve(new Response('missing', { status: 404 }));
+				}
+				if (path.endsWith('.md')) {
+					return Promise.resolve(
+						new Response('markdown', {
+							headers: { 'Content-Type': 'text/markdown; charset=utf-8', ETag: '"asset-etag"' },
+						}),
+					);
+				}
+				if (etagged.includes(path)) {
+					return Promise.resolve(new Response(body, { headers: { ETag: '"asset-etag"' } }));
+				}
+				return Promise.resolve(new Response(body));
+			},
 		},
-	},
-});
+	};
+};
 
 const request = (path: string, origin = 'http://127.0.0.1:8787', init?: RequestInit): Request =>
 	new Request(`${origin}${path}`, init);
@@ -176,7 +187,7 @@ describe('markdown negotiation', () => {
 			request('/en/cmd/file/file_new', 'http://127.0.0.1:8787', {
 				headers: { Accept: 'text/markdown', 'If-None-Match': '"md-etag"' },
 			}),
-			createEnv(calls, [], ['/en/cmd/file/file_new.md']),
+			createEnv(calls, [], { notModified: ['/en/cmd/file/file_new.md'] }),
 		);
 		expect(response.status).toBe(304);
 		expect(await response.text()).toBe('');
@@ -216,7 +227,7 @@ describe('HTML entity tags', () => {
 	const page = '/en/cmd/file/file_new';
 
 	const pageEtag = async (bodies: Record<string, string> = {}): Promise<string> => {
-		const response = await worker.fetch(request(page), createEnv([], [], [], bodies));
+		const response = await worker.fetch(request(page), createEnv([], [], { bodies }));
 		return response.headers.get('etag') ?? '';
 	};
 
@@ -226,6 +237,12 @@ describe('HTML entity tags', () => {
 		expect(await response.text()).toBe('asset');
 		expect(response.headers.get('etag')).toMatch(/^"[0-9a-f]{64}"$/);
 		expect(response.headers.get('vary')).toContain('Accept');
+	});
+
+	test('replaces an ETag from the asset layer with the body hash', async () => {
+		const response = await worker.fetch(request(page), createEnv([], [], { etagged: [page] }));
+		expect(response.headers.get('etag')).toMatch(/^"[0-9a-f]{64}"$/);
+		expect(response.headers.get('etag')).not.toBe('"asset-etag"');
 	});
 
 	test('derives the ETag from the body', async () => {
