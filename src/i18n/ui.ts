@@ -23,10 +23,10 @@ export const CODE_COPIED_LABEL: Record<Lang, string> = byLang((messages) => mess
 
 export const LANGUAGE_NAMES: Record<Lang, string> = byLang((messages) => messages.language.name);
 
-/** The legend that names the color mode radio group. */
-export const THEME_GROUP_LABEL: Record<Lang, string> = byLang((messages) => messages.theme.label);
+/** The initial label for the theme toggle before the page script runs. */
+export const THEME_TOGGLE_LABEL: Record<Lang, string> = byLang((messages) => messages.theme.toggle);
 
-/** The name of each color mode, used as its radio label and tooltip. */
+/** The current mode and the next action, announced by the theme toggle. */
 export const THEME_MODE_LABELS: Record<Lang, Record<ThemeMode, string>> = byLang((messages) => messages.theme.modes);
 
 export const PREVIOUS_TOPIC_LABEL: Record<Lang, string> = byLang((messages) => messages.nav.previous);

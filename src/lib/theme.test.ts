@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { isThemeMode } from './theme';
+import { isThemeMode, nextThemeMode } from './theme';
 
 describe('isThemeMode', () => {
 	test('accepts the three modes', () => {
@@ -14,5 +14,13 @@ describe('isThemeMode', () => {
 		expect(isThemeMode('')).toBe(false);
 		expect(isThemeMode('sepia')).toBe(false);
 		expect(isThemeMode('Light')).toBe(false);
+	});
+});
+
+describe('nextThemeMode', () => {
+	test('cycles light, dark, darkest, and back to light', () => {
+		expect(nextThemeMode('light')).toBe('dark');
+		expect(nextThemeMode('dark')).toBe('darkest');
+		expect(nextThemeMode('darkest')).toBe('light');
 	});
 });

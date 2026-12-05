@@ -76,13 +76,13 @@ test('the theme toggle works without a server', async ({ page }) => {
 	await page.emulateMedia({ colorScheme: 'light' });
 	await page.goto(offlineUrl('en', 'index.html'));
 	const html = page.locator('html');
-	const group = page.locator('#mode_toggle');
+	const toggle = page.locator('#mode_toggle');
 	await expect(html).toHaveAttribute('data-mode', 'light');
-	await group.locator('[data-mode="dark"]').click();
+	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'dark');
-	await group.locator('[data-mode="darkest"]').click();
+	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'darkest');
-	await group.locator('[data-mode="light"]').click();
+	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'light');
 });
 
@@ -92,7 +92,7 @@ test('highlighted code keeps its light and dark colors on disk', async ({ page }
 	const token = page.locator('pre.shiki span[class^="s"]').first();
 	await expect(token).toHaveCount(1);
 	const light = await token.evaluate((element) => getComputedStyle(element).color);
-	await page.locator('#mode_toggle [data-mode="dark"]').click();
+	await page.locator('#mode_toggle').click();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
 	const dark = await token.evaluate((element) => getComputedStyle(element).color);
 	expect(dark).not.toBe(light);

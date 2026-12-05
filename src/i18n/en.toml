@@ -19,12 +19,12 @@ copied = "Copied"
 name = "English"
 
 [theme]
-label = "Color mode"
+toggle = "Switch color mode"
 
 [theme.modes]
-light = "Light"
-dark = "Dark"
-darkest = "Darkest"
+light = "Color mode: Light. Switch to dark."
+dark = "Color mode: Dark. Switch to darkest."
+darkest = "Color mode: Darkest. Switch to light."
 
 [nav]
 previous = "Previous topic"

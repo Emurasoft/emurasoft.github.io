@@ -5,10 +5,7 @@ test('a dark system preference selects dark on a first visit', async ({ page }) 
 	await page.emulateMedia({ colorScheme: 'dark' });
 	await page.goto('/en/');
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
-	const group = page.locator('#mode_toggle');
-	await expect(group).toHaveAccessibleName('Color mode');
-	await expect(group.getByRole('radio')).toHaveCount(3);
-	await expect(group.getByRole('radio', { name: 'Dark', exact: true })).toBeChecked();
+	await expect(page.locator('#mode_toggle')).toHaveAccessibleName('Color mode: Dark. Switch to darkest.');
 	const stored = await page.evaluate((key) => localStorage.getItem(key), THEME_STORAGE_KEY);
 	expect(stored).toBeNull();
 });
@@ -20,50 +17,25 @@ test('an invalid saved mode falls back to the system preference', async ({ page 
 	await page.emulateMedia({ colorScheme: 'dark' });
 	await page.goto('/en/');
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
-	await expect(page.locator('#mode_toggle').getByRole('radio', { name: 'Dark', exact: true })).toBeChecked();
 });
 
-test('selecting a segment applies and stores the mode', async ({ page }) => {
+test('the toggle cycles light, dark, and darkest', async ({ page }) => {
 	await page.emulateMedia({ colorScheme: 'light' });
 	await page.goto('/en/');
 	const html = page.locator('html');
-	const group = page.locator('#mode_toggle');
-	const stored = (): Promise<string | null> => page.evaluate((key) => localStorage.getItem(key), THEME_STORAGE_KEY);
-
+	const toggle = page.locator('#mode_toggle');
 	await expect(html).toHaveAttribute('data-mode', 'light');
-	await expect(group.getByRole('radio', { name: 'Light', exact: true })).toBeChecked();
-
-	await group.locator('[data-mode="dark"]').click();
+	await expect(toggle).toHaveRole('button');
+	await expect(toggle).toHaveAccessibleName('Color mode: Light. Switch to dark.');
+	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'dark');
-	await expect(group.getByRole('radio', { name: 'Dark', exact: true })).toBeChecked();
-	expect(await stored()).toBe('dark');
-
-	await group.locator('[data-mode="darkest"]').click();
+	await expect(toggle).toHaveAccessibleName('Color mode: Dark. Switch to darkest.');
+	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'darkest');
-	await expect(group.getByRole('radio', { name: 'Darkest', exact: true })).toBeChecked();
-	expect(await stored()).toBe('darkest');
-
-	await group.locator('[data-mode="light"]').click();
+	await expect(toggle).toHaveAccessibleName('Color mode: Darkest. Switch to light.');
+	await toggle.click();
 	await expect(html).toHaveAttribute('data-mode', 'light');
-	await expect(group.getByRole('radio', { name: 'Light', exact: true })).toBeChecked();
-	expect(await stored()).toBe('light');
-});
-
-test('arrow keys move through the color modes', async ({ page }) => {
-	await page.emulateMedia({ colorScheme: 'light' });
-	await page.goto('/en/');
-	const html = page.locator('html');
-	const group = page.locator('#mode_toggle');
-
-	await group.getByRole('radio', { name: 'Light', exact: true }).focus();
-	await page.keyboard.press('ArrowRight');
-	await expect(html).toHaveAttribute('data-mode', 'dark');
-	await expect(group.getByRole('radio', { name: 'Dark', exact: true })).toBeChecked();
-	expect(await page.evaluate((key) => localStorage.getItem(key), THEME_STORAGE_KEY)).toBe('dark');
-
-	await page.keyboard.press('ArrowRight');
-	await expect(html).toHaveAttribute('data-mode', 'darkest');
-	await expect(group.getByRole('radio', { name: 'Darkest', exact: true })).toBeChecked();
+	await expect(toggle).toHaveAccessibleName('Color mode: Light. Switch to dark.');
 });
 
 test('the palette follows the selected mode', async ({ page }) => {
@@ -82,7 +54,7 @@ test('the palette follows the selected mode', async ({ page }) => {
 	await expect(searchInput).toHaveCSS('color', 'rgb(51, 51, 51)');
 	await expect(link).toHaveCSS('color', 'rgb(220, 42, 0)');
 
-	await page.locator('#mode_toggle [data-mode="dark"]').click();
+	await page.locator('#mode_toggle').click();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
 	await expect(body).toHaveCSS('background-color', 'rgb(36, 36, 41)');
 	await expect(body).toHaveCSS('color', 'rgb(255, 255, 255)');
@@ -91,7 +63,7 @@ test('the palette follows the selected mode', async ({ page }) => {
 	await expect(searchInput).toHaveCSS('color', 'rgb(51, 51, 51)');
 	await expect(link).toHaveCSS('color', 'rgb(49, 155, 224)');
 
-	await page.locator('#mode_toggle [data-mode="darkest"]').click();
+	await page.locator('#mode_toggle').click();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'darkest');
 	await expect(body).toHaveCSS('background-color', 'rgb(0, 0, 0)');
 	await expect(body).toHaveCSS('color', 'rgb(255, 255, 255)');
@@ -109,13 +81,13 @@ test('the Search page form stays readable in every mode', async ({ page }) => {
 	await expect(group).toHaveCSS('background-color', 'rgb(255, 255, 255)');
 	await expect(button).toHaveCSS('color', 'rgb(51, 51, 51)');
 
-	await page.locator('#mode_toggle [data-mode="dark"]').click();
+	await page.locator('#mode_toggle').click();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
 	await expect(input).toHaveCSS('color', 'rgb(255, 255, 255)');
 	await expect(group).toHaveCSS('background-color', 'rgba(255, 255, 255, 0.06)');
 	await expect(button).toHaveCSS('color', 'rgb(255, 255, 255)');
 
-	await page.locator('#mode_toggle [data-mode="darkest"]').click();
+	await page.locator('#mode_toggle').click();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'darkest');
 	await expect(input).toHaveCSS('color', 'rgb(255, 255, 255)');
 	await expect(group).toHaveCSS('background-color', 'rgba(255, 255, 255, 0.1)');
@@ -125,10 +97,9 @@ test('the Search page form stays readable in every mode', async ({ page }) => {
 test('the chosen mode survives a reload', async ({ page }) => {
 	await page.emulateMedia({ colorScheme: 'light' });
 	await page.goto('/en/');
-	await page.locator('#mode_toggle [data-mode="dark"]').click();
+	await page.locator('#mode_toggle').click();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
 	expect(await page.evaluate((key) => localStorage.getItem(key), THEME_STORAGE_KEY)).toBe('dark');
 	await page.reload();
 	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
-	await expect(page.locator('#mode_toggle').getByRole('radio', { name: 'Dark', exact: true })).toBeChecked();
 });

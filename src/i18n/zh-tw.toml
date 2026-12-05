@@ -19,12 +19,12 @@ copied = "已複製"
 name = "繁體中文"
 
 [theme]
-label = "顏色模式"
+toggle = "切換顏色模式"
 
 [theme.modes]
-light = "淺色"
-dark = "深色"
-darkest = "極暗"
+light = "顏色模式：淺色。切換到深色。"
+dark = "顏色模式：深色。切換到極暗。"
+darkest = "顏色模式：極暗。切換到淺色。"
 
 [nav]
 previous = "上個主題"

@@ -1,14 +1,13 @@
 ---
-import { THEME_GROUP_LABEL, THEME_MODE_LABELS } from '../i18n/ui';
+import { THEME_MODE_LABELS, THEME_TOGGLE_LABEL } from '../i18n/ui';
 import type { Lang } from '../lib/langs';
-import { MODES } from '../lib/theme';
 
 interface Props {
 	lang: Lang;
 }
 
 const { lang } = Astro.props;
-const labels = THEME_MODE_LABELS[lang];
+const initialLabel = THEME_TOGGLE_LABEL[lang];
 ---
 
 {/*
@@ -27,36 +26,20 @@ const labels = THEME_MODE_LABELS[lang];
 	the offline tests cannot reproduce the isolation.
 */}
 
-{/*
-	The native radio group lets the browser own single selection and arrow-key
-	navigation. The active segment is painted from `data-mode` before the page
-	script runs, so the saved mode shows from the first frame; the script only
-	synchronizes the checked radio for keyboard and screen-reader use.
-*/}
-
-<fieldset
+<button
 	id="mode_toggle"
-	class="theme-switch"
+	type="button"
+	title={initialLabel}
+	aria-label={initialLabel}
+	data-label-light={THEME_MODE_LABELS[lang].light}
+	data-label-dark={THEME_MODE_LABELS[lang].dark}
+	data-label-darkest={THEME_MODE_LABELS[lang].darkest}
+	class="btn"
+	data-variant="ghost"
+	data-size="icon-xs"
 >
-	<legend class="sr-only">{THEME_GROUP_LABEL[lang]}</legend>
-	<div class="theme-switch-track">
-		{MODES.map((mode) => (
-			<label
-				class="btn theme-switch-option"
-				data-mode={mode}
-				title={labels[mode]}
-			>
-				<input
-					type="radio"
-					name="theme"
-					value={mode}
-				/>
-				<span
-					aria-hidden="true"
-					class={`theme-icon theme-icon-${mode}`}
-				></span>
-				<span class="sr-only">{labels[mode]}</span>
-			</label>
-		))}
-	</div>
-</fieldset>
+	<span
+		aria-hidden="true"
+		class="theme-icon"
+	></span>
+</button>

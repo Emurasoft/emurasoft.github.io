@@ -19,12 +19,12 @@ copied = "복사됨"
 name = "한국어"
 
 [theme]
-label = "색 모드"
+toggle = "색 모드 전환"
 
 [theme.modes]
-light = "라이트"
-dark = "다크"
-darkest = "가장 어두운 모드"
+light = "색 모드: 라이트. 다크로 전환."
+dark = "색 모드: 다크. 가장 어두운 모드로 전환."
+darkest = "색 모드: 가장 어두운 모드. 라이트로 전환."
 
 [nav]
 previous = "이전 항목"

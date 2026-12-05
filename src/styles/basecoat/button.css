@@ -49,43 +49,4 @@
 	.btn[data-variant='link'] {
 		@apply bg-transparent p-0 text-link no-underline whitespace-normal underline-offset-4 hover:underline;
 	}
-
-	/*
-	 * The theme switch: three native radios in one compact segmented track.
-	 * The top bar keeps its light palette in every mode, so these rules use
-	 * only its fixed tokens; surface, line, ink, and link follow data-mode.
-	 */
-	.theme-switch {
-		@apply m-0 min-w-0 border-0 p-0;
-	}
-
-	.theme-switch-track {
-		@apply inline-flex gap-px rounded-sm border border-field-border bg-button p-px;
-	}
-
-	#top_nav .theme-switch .btn {
-		@apply h-6 w-6 min-h-6 min-w-6 gap-0 bg-transparent p-0 text-nav-ink transition-none;
-	}
-
-	@media (width < 50rem) {
-		#top_nav .theme-switch .btn {
-			@apply h-10 min-h-10;
-		}
-	}
-
-	#top_nav .theme-switch .theme-switch-option:hover:not(:has(> input:checked)) {
-		@apply bg-field-border;
-	}
-
-	:root[data-mode='light'] #top_nav .theme-switch .theme-switch-option[data-mode='light'],
-	:root[data-mode='dark'] #top_nav .theme-switch .theme-switch-option[data-mode='dark'],
-	:root[data-mode='darkest'] #top_nav .theme-switch .theme-switch-option[data-mode='darkest'],
-	:root:not([data-mode]) #top_nav .theme-switch .theme-switch-option[data-mode='light'],
-	#top_nav .theme-switch .theme-switch-option:has(> input:checked) {
-		@apply bg-field text-nav-ink shadow-sm ring-1 ring-field-border ring-inset;
-	}
-
-	.theme-switch-track:has(> .theme-switch-option > input:focus-visible) {
-		@apply outline-solid outline-2 outline-offset-2 outline-nav-ink;
-	}
 }

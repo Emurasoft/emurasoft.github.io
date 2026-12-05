@@ -12,7 +12,7 @@ const EXPECTED_PATHS = [
 	'code.copy',
 	'code.copied',
 	'language.name',
-	'theme.label',
+	'theme.toggle',
 	'theme.modes.light',
 	'theme.modes.dark',
 	'theme.modes.darkest',

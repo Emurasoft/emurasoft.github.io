@@ -19,12 +19,12 @@ copied = "コピーしました"
 name = "日本語"
 
 [theme]
-label = "カラーモード"
+toggle = "カラーモードを切り替え"
 
 [theme.modes]
-light = "ライト"
-dark = "ダーク"
-darkest = "最も暗いモード"
+light = "カラーモード: ライト。ダークに切り替え。"
+dark = "カラーモード: ダーク。最も暗いモードに切り替え。"
+darkest = "カラーモード: 最も暗いモード。ライトに切り替え。"
 
 [nav]
 previous = "前のトピックへ"

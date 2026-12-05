@@ -20,7 +20,7 @@ export interface Messages {
 		name: string;
 	};
 	theme: {
-		label: string;
+		toggle: string;
 		modes: Record<ThemeMode, string>;
 	};
 	nav: {
