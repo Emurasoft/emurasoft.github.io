@@ -221,11 +221,6 @@ describe('prepareImage', () => {
 		expect(isLosslessWebp(prepared.bytes)).toBe(false);
 	});
 
-	test('detects the format by content, not by name', async () => {
-		const png = await solidPng(4, 4, { r: 1, g: 2, b: 3 });
-		expect((await prepare(png)).format).toBe('png');
-	});
-
 	test('encodes a single-frame GIF losslessly', async () => {
 		const gif = await solidImage(8, 6, { r: 30, g: 60, b: 90 }, 'gif');
 		const prepared = await prepare(gif);

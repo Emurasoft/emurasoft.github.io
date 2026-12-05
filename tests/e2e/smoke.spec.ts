@@ -41,14 +41,12 @@ const HOMES: HomeCase[] = [
 for (const home of HOMES) {
 	test(`the ${home.lang} home page loads`, async ({ page }) => {
 		const messages = testMessages(home.lang);
+		const canonical = `https://help.emeditor.com/${home.lang}/`;
 		const response = await page.goto(`/${home.lang}/`);
 		expect(response?.status()).toBe(200);
 		await expect(page.locator('html')).toHaveAttribute('lang', messages.html.lang);
 		await expect(page).toHaveTitle(`${home.heading} – ${messages.site.title_suffix}`);
-		await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
-			'href',
-			`https://help.emeditor.com/${home.lang}/`,
-		);
+		await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', canonical);
 		await expect(page.locator('.body h1').first()).toHaveText(home.heading);
 		await expect(page.locator('#sidebar')).toHaveCount(0);
 		await expect(page.locator('#show_sidebar')).toHaveCount(0);
@@ -57,14 +55,6 @@ for (const home of HOMES) {
 		await expect(page.locator('.document')).not.toHaveClass(/\bmr-sidebar\b/);
 		await expect(page.locator('.body .toctree-wrapper a').first()).toBeVisible();
 		await expect(page.locator('#languageDropdown-title')).toHaveText(messages.language.name);
-	});
-}
-
-for (const home of HOMES) {
-	test(`the ${home.lang} home page declares its translations and preview`, async ({ page }) => {
-		const messages = testMessages(home.lang);
-		await page.goto(`/${home.lang}/`);
-		const canonical = `https://help.emeditor.com/${home.lang}/`;
 		const fullTitle = `${home.heading} – ${messages.site.title_suffix}`;
 		await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute('content', messages.site.title_suffix);
 		await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', fullTitle);

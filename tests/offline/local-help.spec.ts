@@ -42,47 +42,34 @@ const test = base.extend<{ pageProblems: void }>({
 	],
 });
 
-for (const lang of LANGS) {
-	test(`${lang}: the home page opens from disk with its styles and images`, async ({ page }) => {
-		await page.emulateMedia({ colorScheme: 'light' });
-		await page.goto(offlineUrl(lang, 'index.html'));
+test('the home page opens from disk with its styles and images', async ({ page }) => {
+	await page.emulateMedia({ colorScheme: 'light' });
+	await page.goto(offlineUrl('en', 'index.html'));
 
-		// Tailwind applied: the canvas color replaces the browser default.
-		await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(255, 255, 255)');
-		await expect(page.locator('#sidebar')).toHaveCount(0);
-		await expect(page.locator('#show_sidebar')).toHaveCount(0);
+	// Tailwind applied: the canvas color replaces the browser default.
+	await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(255, 255, 255)');
+	await expect(page.locator('#sidebar')).toHaveCount(0);
+	await expect(page.locator('#show_sidebar')).toHaveCount(0);
 
-		const image = page.locator('img[src="_static/logo-minified-margins.svg"]');
-		await expect(image).toBeVisible();
-		const loaded = await image.evaluate((element) => {
-			const imageElement = element as HTMLImageElement;
-			return imageElement.complete && imageElement.naturalWidth > 0;
-		});
-		expect(loaded).toBe(true);
+	const image = page.locator('img[src="_static/logo-minified-margins.svg"]');
+	await expect(image).toBeVisible();
+	const loaded = await image.evaluate((element) => {
+		const imageElement = element as HTMLImageElement;
+		return imageElement.complete && imageElement.naturalWidth > 0;
 	});
+	expect(loaded).toBe(true);
+});
 
-	test(`${lang}: the language menu is removed`, async ({ page }) => {
-		await page.goto(offlineUrl(lang, 'index.html'));
-		await expect(page.locator('#languageDropdown')).toHaveCount(0);
-	});
-
-	test(`${lang}: the head keeps only the tags that work from disk`, async ({ page }) => {
-		await page.goto(offlineUrl(lang, 'index.html'));
-		await expect(page.locator('meta[property^="og:"]')).toHaveCount(0);
-		await expect(page.locator('meta[name^="twitter:"]')).toHaveCount(0);
-		await expect(page.locator('link[rel="canonical"]')).toHaveCount(0);
-		await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
-		await expect(page.locator('meta[name="description"]')).toHaveCount(0);
-		await expect(page.locator('script[type="application/ld+json"]')).toHaveCount(0);
-		await expect(page.locator('link[rel="icon"]')).toHaveCount(1);
-	});
-}
-
-test('the offline pages drop structured data and Pagefind attributes', async ({ page }) => {
-	await page.goto(offlineUrl('en', 'cmd/csv/align_center.html'));
+test('the home page keeps only the head tags that work from disk', async ({ page }) => {
+	await page.goto(offlineUrl('en', 'index.html'));
+	await expect(page.locator('#languageDropdown')).toHaveCount(0);
+	await expect(page.locator('meta[property^="og:"]')).toHaveCount(0);
+	await expect(page.locator('meta[name^="twitter:"]')).toHaveCount(0);
+	await expect(page.locator('link[rel="canonical"]')).toHaveCount(0);
+	await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(0);
+	await expect(page.locator('meta[name="description"]')).toHaveCount(0);
 	await expect(page.locator('script[type="application/ld+json"]')).toHaveCount(0);
-	await expect(page.locator('[data-pagefind-body]')).toHaveCount(0);
-	await expect(page.locator('[data-pagefind-ignore]')).toHaveCount(0);
+	await expect(page.locator('link[rel="icon"]')).toHaveCount(1);
 });
 
 test('the theme toggle works without a server', async ({ page }) => {

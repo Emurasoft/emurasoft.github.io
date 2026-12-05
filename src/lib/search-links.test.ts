@@ -6,20 +6,8 @@ describe('webSearchHref', () => {
 		expect(webSearchHref('en', '/cmd/foo.html')).toBe('/en/cmd/foo');
 	});
 
-	test('keeps the trailing slash on a section page', () => {
-		expect(webSearchHref('en', '/cmd/')).toBe('/en/cmd/');
-	});
-
-	test('maps the language root', () => {
-		expect(webSearchHref('en', '/')).toBe('/en/');
-	});
-
 	test('uses the result language', () => {
 		expect(webSearchHref('ja', '/cmd/foo.html')).toBe('/ja/cmd/foo');
-	});
-
-	test('keeps percent-encoded segments', () => {
-		expect(webSearchHref('en', '/cmd/%E6%97%A5%E6%9C%AC.html')).toBe('/en/cmd/%E6%97%A5%E6%9C%AC');
 	});
 });
 

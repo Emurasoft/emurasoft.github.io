@@ -3,8 +3,7 @@ import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import sharp from 'sharp';
-import type { RawPixels } from './media-key';
-import { byteKey, isAnimatedWebp, mapPool, pixelKey, pixelKeyFromRaw, sniffFormat, writeFileAtomic } from './media-key';
+import { isAnimatedWebp, mapPool, sniffFormat, writeFileAtomic } from './media-key';
 
 interface Rgba {
 	r: number;
@@ -38,8 +37,6 @@ const solidImage = async (width: number, height: number, color: Rgba, format: Im
 
 const solidPng = async (width: number, height: number, color: Rgba): Promise<Buffer> =>
 	solidImage(width, height, color, 'png');
-
-const standardColor = { r: 12, g: 34, b: 56 };
 
 const fromHex = (hex: string): Buffer => Buffer.from(hex.replaceAll(' ', ''), 'hex');
 
@@ -89,69 +86,6 @@ describe('isAnimatedWebp', () => {
 	test('is false for a simple lossy WebP, which has no VP8X chunk', async () => {
 		const bytes = await solidImage(2, 2, { r: 10, g: 20, b: 30 }, 'webp');
 		expect(isAnimatedWebp(bytes)).toBe(false);
-	});
-});
-
-describe('pixelKey', () => {
-	test('is deterministic for one image', async () => {
-		const bytes = await solidPng(8, 4, standardColor);
-		const first = await pixelKey(bytes);
-		const second = await pixelKey(bytes);
-		expect(first.key).toBe(second.key);
-		expect(first.width).toBe(8);
-		expect(first.height).toBe(4);
-	});
-
-	test('matches the same picture in another container', async () => {
-		const png = await solidPng(8, 4, standardColor);
-		const webp = await solidImage(8, 4, standardColor, 'webp');
-		expect((await pixelKey(png)).key).toBe((await pixelKey(webp)).key);
-	});
-
-	test('ignores a fully opaque alpha channel', async () => {
-		const rgb = await solidPng(8, 4, standardColor);
-		const rgba = await solidPng(8, 4, { ...standardColor, alpha: 255 });
-		expect((await pixelKey(rgb)).key).toBe((await pixelKey(rgba)).key);
-	});
-
-	test('separates different pictures and different dimensions', async () => {
-		const base = await pixelKey(await solidPng(8, 4, standardColor));
-		const other = await pixelKey(await solidPng(8, 4, { r: 12, g: 34, b: 57 }));
-		const larger = await pixelKey(await solidPng(4, 8, standardColor));
-		expect(base.key).not.toBe(other.key);
-		expect(base.key).not.toBe(larger.key);
-	});
-
-	test('keys already-decoded pixels the same as the image they came from', async () => {
-		const bytes = await solidPng(8, 4, standardColor);
-		const { data, info } = await sharp(bytes, { failOn: 'warning' })
-			.toColourspace('srgb')
-			.ensureAlpha()
-			.raw({ depth: 'uchar' })
-			.toBuffer({ resolveWithObject: true });
-		const pixels: RawPixels = { data, width: info.width, height: info.height, channels: 4 };
-		expect(pixelKeyFromRaw(pixels)).toBe((await pixelKey(bytes)).key);
-	});
-
-	test('cannot decode a file that is not an image', async () => {
-		let failed = false;
-		try {
-			await pixelKey(Buffer.from('not an image at all'));
-		} catch {
-			failed = true;
-		}
-		expect(failed).toBe(true);
-	});
-});
-
-describe('byteKey', () => {
-	test('is deterministic and sensitive to a single byte', () => {
-		const first = Buffer.from('same');
-		const second = Buffer.from('same');
-		const other = Buffer.from('samf');
-		expect(byteKey(first)).toBe(byteKey(second));
-		expect(byteKey(first)).not.toBe(byteKey(other));
-		expect(byteKey(first).startsWith('b:')).toBe(true);
 	});
 });
 

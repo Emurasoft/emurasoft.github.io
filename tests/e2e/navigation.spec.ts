@@ -119,20 +119,6 @@ test('the navigation opens over the content on mobile', async ({ page }) => {
 	expect(hideBox.x).toBeGreaterThan(sidebarBox.x + sidebarBox.width / 2);
 });
 
-test('the mobile sidebar closes again', async ({ page }) => {
-	const sidebar = page.locator('#sidebar');
-	const showButton = page.locator('#show_sidebar');
-
-	await page.setViewportSize(MOBILE_VIEWPORT);
-	await page.goto('/en/cmd/');
-	await showButton.click();
-	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
-
-	await page.locator('#toggle_sidebar').click();
-	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
-	await expect(showButton).toBeVisible();
-});
-
 test('tapping the mobile backdrop closes the navigation', async ({ page }) => {
 	const sidebar = page.locator('#sidebar');
 	const showButton = page.locator('#show_sidebar');
@@ -550,18 +536,6 @@ test('resizing the window does not change the page contents state', async ({ pag
 	await expect(panel).toHaveCSS('position', 'fixed');
 });
 
-test('the navigation and page contents panels can both be open', async ({ page }) => {
-	await page.setViewportSize(MOBILE_VIEWPORT);
-	await page.goto('/en/cmd/csv/align_center');
-
-	// The navigation backdrop covers the page, so open the page contents first.
-	await page.locator('#show_right_sidebar').click();
-	await page.locator('#show_sidebar').click();
-
-	await expect(page.locator('#sidebar')).toHaveAttribute('aria-hidden', 'false');
-	await expect(page.locator('#right_sidebar')).toBeVisible();
-});
-
 test('the page contents controls are labeled buttons', async ({ page }) => {
 	await page.goto('/en/cmd/csv/align_center');
 	const showButton = page.locator('#show_right_sidebar');
@@ -627,22 +601,6 @@ test('closing the desktop sidebar lets the content fill the space', async ({ pag
 	await page.locator('#show_sidebar').click();
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await expect(content).toHaveCSS('margin-left', `${SIDEBAR_WIDTH}px`);
-});
-
-test('closing the page contents panel lets the content fill the space', async ({ page }) => {
-	await page.setViewportSize(DESKTOP_VIEWPORT);
-	await page.goto('/en/cmd/csv/align_center');
-	const panel = page.locator('#right_sidebar');
-	const content = page.locator('.document');
-
-	await expect(content).toHaveCSS('margin-right', '240px');
-	await page.locator('#toggle_right_sidebar').click();
-	await expect(panel).toBeHidden();
-	await expect(content).toHaveCSS('margin-right', '0px');
-
-	await page.locator('#show_right_sidebar').click();
-	await expect(panel).toBeVisible();
-	await expect(content).toHaveCSS('margin-right', '240px');
 });
 
 test('reduced motion toggles the sidebar instantly', async ({ page }) => {

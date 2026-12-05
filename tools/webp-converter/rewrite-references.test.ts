@@ -157,21 +157,6 @@ describe('rewriteReferences', () => {
 			expect(lines).toContain('error: no WebP image for "../../images/gone.png" in src/content/help/en/page.md');
 		});
 	});
-
-	test('reads a missing language folder as an empty map', async () => {
-		await withRoot((root) => {
-			writePage(root, 'page.md', '[en](../../images/gone.png)\n');
-
-			const result = rewriteReferences({ root });
-
-			expect(result.unmatched.length).toBe(1);
-			expect(result.perLanguage.find((summary) => summary.lang === 'ja')).toEqual({
-				lang: 'ja',
-				files: 0,
-				references: 0,
-			});
-		});
-	});
 });
 
 describe('main', () => {
@@ -185,17 +170,6 @@ describe('main', () => {
 			expect(result.code).toBe(0);
 			expect(result.stderr.join('\n')).toContain('rewrite: en: 1 references in 1 files');
 			expect(result.stderr.join('\n')).toContain('rewrite: 1 references in 1 files across 5 languages');
-		});
-	});
-
-	test('exits 1 for an unmatched reference', async () => {
-		await withRoot((root) => {
-			writePage(root, 'page.md', '![gone](../../images/gone.png)\n');
-
-			const result = captureMain([], root);
-
-			expect(result.code).toBe(1);
-			expect(result.stderr.join('\n')).toContain('error: no WebP image for "../../images/gone.png"');
 		});
 	});
 

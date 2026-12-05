@@ -1,5 +1,5 @@
 /**
- * Decoding, encoding, and identity for one source image.
+ * Decoding and encoding for one source image.
  *
  * PNG, GIF, TIFF, and AVIF become lossless WebP; JPEG becomes WebP at quality
  * 60, because a photograph tolerates lossy compression. A lossless result is
@@ -13,7 +13,7 @@
  */
 import sharp from 'sharp';
 import type { Diagnostic, KeyKind, MediaFormat } from './media-key';
-import { byteKey, isAnimatedWebp, pixelKey, pixelKeyFromRaw, sniffFormat } from './media-key';
+import { isAnimatedWebp, sniffFormat } from './media-key';
 import { describeError } from './media-shared';
 import type { QuantizeOutcome, QuantizeRejection } from './quantize';
 import { isLosslessWebp, optimizeLosslessWebp } from './quantize';
@@ -50,7 +50,6 @@ export interface PreparedImage {
 	format: MediaFormat;
 	outputFormat: 'webp' | 'svg';
 	kind: KeyKind;
-	key: string;
 	width?: number;
 	height?: number;
 	animated: boolean;
@@ -162,12 +161,10 @@ const encodeWebp = async (
 	return encoded.data;
 };
 
-const writtenPixelKey = async (
-	bytes: Buffer,
-	sourcePath: string,
-): Promise<{ key: string; width: number; height: number }> => {
+const writtenImageSize = async (bytes: Buffer, sourcePath: string): Promise<{ width?: number; height?: number }> => {
 	try {
-		return await pixelKey(bytes);
+		const metadata = await sharp(bytes).metadata();
+		return { width: metadata.width, height: metadata.height };
 	} catch (error) {
 		throw new ImageError(`cannot decode image: ${sourcePath}: ${describeError(error)}`);
 	}
@@ -199,16 +196,13 @@ const pixelPrepared = async (
 	sourcePath: string,
 	outcome?: QuantizeOutcome,
 ): Promise<PreparedImage> => {
-	let key: string;
-	let width: number;
-	let height: number;
+	let width: number | undefined;
+	let height: number | undefined;
 	if (outcome?.pixels === undefined) {
-		const computed = await writtenPixelKey(outcome?.bytes ?? bytes, sourcePath);
-		key = computed.key;
-		width = computed.width;
-		height = computed.height;
+		const size = await writtenImageSize(outcome?.bytes ?? bytes, sourcePath);
+		width = size.width;
+		height = size.height;
 	} else {
-		key = pixelKeyFromRaw(outcome.pixels);
 		width = outcome.pixels.width;
 		height = outcome.pixels.height;
 	}
@@ -217,7 +211,6 @@ const pixelPrepared = async (
 		format,
 		outputFormat: 'webp',
 		kind: 'pixel',
-		key,
 		width,
 		height,
 		animated: false,
@@ -231,11 +224,9 @@ const pixelPrepared = async (
 };
 
 /**
- * Reads a source into the exact bytes a run would write, with the identity that
- * decides whether the picture is already in the destination. Every lossless
- * result, and a lossless WebP source, is subject to the 256-color rule;
- * `sourceBytes` is the source file's own size, which is what the rule's 100 KB
- * clause tests.
+ * Reads a source into the exact bytes a run would write. Every lossless result,
+ * and a lossless WebP source, is subject to the 256-color rule; `sourceBytes`
+ * is the source file's own size, which is what the rule's 100 KB clause tests.
  */
 export const prepareImage = async (
 	bytes: Buffer,
@@ -244,11 +235,11 @@ export const prepareImage = async (
 ): Promise<PreparedImage> => {
 	const format = sniffFormat(bytes);
 	if (format === 'svg') {
-		return { bytes, format, outputFormat: 'svg', kind: 'byte', key: byteKey(bytes), animated: false };
+		return { bytes, format, outputFormat: 'svg', kind: 'byte', animated: false };
 	}
 	if (format === 'webp') {
 		if (isAnimatedWebp(bytes)) {
-			return { bytes, format, outputFormat: 'webp', kind: 'byte', key: byteKey(bytes), animated: true };
+			return { bytes, format, outputFormat: 'webp', kind: 'byte', animated: true };
 		}
 		if (!isLosslessWebp(bytes)) {
 			return pixelPrepared(bytes, format, sourcePath);

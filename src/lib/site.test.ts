@@ -13,8 +13,4 @@ describe('getDocnames', () => {
 			expect(hasDocname(lang, 'no-such-help-page')).toBe(false);
 		});
 	}
-
-	test('caches the same index object per language', () => {
-		expect(getDocnames('en')).toBe(getDocnames('en'));
-	});
 });

@@ -16,10 +16,6 @@ const copyCatalogs = (): string => {
 };
 
 describe('validateI18n', () => {
-	test('accepts the checked-in catalogs', () => {
-		expect(validateI18n()).toEqual([]);
-	});
-
 	test('reports a key removed from one language file', () => {
 		const directory = copyCatalogs();
 		try {

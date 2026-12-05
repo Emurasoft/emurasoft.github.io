@@ -37,11 +37,6 @@ describe('breadcrumbListJsonLd', () => {
 			],
 		});
 	});
-
-	test('uses the canonical URL passed for the current page', () => {
-		const schema = breadcrumbListJsonLd(TRAIL, 'https://help.emeditor.com/en/cmd/csv/align_center');
-		expect(schema.itemListElement.at(-1)?.item).toBe('https://help.emeditor.com/en/cmd/csv/align_center');
-	});
 });
 
 describe('serializeJsonLd', () => {

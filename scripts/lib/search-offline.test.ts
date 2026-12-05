@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { buildDataScript, buildRuntimeScript, injectSearchScripts, isIndexFile } from './search-offline';
+import { buildRuntimeScript, injectSearchScripts, isIndexFile } from './search-offline';
 
 const RUNTIME =
 	'const createInstance = () => {};\nconst search = () => {};\nconst url = import.meta.url;\nexport{createInstance,search};\n';
@@ -58,14 +58,6 @@ describe('isIndexFile', () => {
 		]) {
 			expect(isIndexFile(file)).toBe(false);
 		}
-	});
-});
-
-describe('buildDataScript', () => {
-	test('merges the language files into the global object', () => {
-		expect(buildDataScript('en', { 'pagefind-entry.json': 'abc' })).toBe(
-			'globalThis.__PAGEFIND_LOCAL_FILES=Object.assign(globalThis.__PAGEFIND_LOCAL_FILES||{},{"en":{"pagefind-entry.json":"abc"}});\n',
-		);
 	});
 });
 

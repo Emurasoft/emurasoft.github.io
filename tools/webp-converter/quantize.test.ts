@@ -1,6 +1,5 @@
 import { describe, expect, test } from 'bun:test';
 import sharp from 'sharp';
-import { pixelKey, pixelKeyFromRaw } from './media-key';
 import {
 	QUANTIZE_LARGE_MAX_CHANGED_FRACTION,
 	QUANTIZE_LARGE_SOURCE_BYTES,
@@ -163,13 +162,5 @@ describe('optimizeLosslessWebp', () => {
 		expect(outcome.quantized).toBe(false);
 		expect(outcome.rejection).toBe('larger');
 		expect(outcome.bytes.equals(baseline)).toBe(true);
-	});
-
-	test('returns pixels that key the bytes it chose', async () => {
-		const baseline = await patchImage();
-		const outcome = await optimizeLosslessWebp(baseline, baseline.length);
-		expect(outcome.quantized).toBe(true);
-		expect(outcome.pixels).toBeDefined();
-		expect(pixelKeyFromRaw(outcome.pixels!)).toBe((await pixelKey(outcome.bytes)).key);
 	});
 });

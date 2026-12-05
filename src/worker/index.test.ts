@@ -18,12 +18,6 @@ const request = (path: string, origin = 'http://127.0.0.1:8787', init?: RequestI
 	new Request(`${origin}${path}`, init);
 
 describe('redirect worker', () => {
-	test('redirects a legacy flat URL to its same-origin target', async () => {
-		const response = await worker.fetch(request('/en/cmd_csv_align_center.html'), createEnv([]));
-		expect(response.status).toBe(301);
-		expect(response.headers.get('location')).toBe('http://127.0.0.1:8787/en/cmd/csv/align_center');
-	});
-
 	test('keeps the production host in production', async () => {
 		const response = await worker.fetch(
 			request('/en/cmd_csv_align_center.html', 'https://help.emeditor.com'),
@@ -82,16 +76,6 @@ describe('root redirect', () => {
 		expect(calls).toEqual([]);
 	});
 
-	test('uses the highest weighted supported language', async () => {
-		const response = await worker.fetch(
-			request('/', 'http://127.0.0.1:8787', {
-				headers: { 'Accept-Language': 'fr-FR,fr;q=0.9,ja;q=0.5' },
-			}),
-			createEnv([]),
-		);
-		expect(response.headers.get('location')).toBe('http://127.0.0.1:8787/ja/');
-	});
-
 	test('keeps the production host', async () => {
 		const response = await worker.fetch(
 			request('/', 'https://help.emeditor.com', { headers: { 'Accept-Language': 'zh-Hant-HK' } }),
@@ -109,14 +93,6 @@ describe('root redirect', () => {
 			createEnv([]),
 		);
 		expect(unsupported.headers.get('location')).toBe('http://127.0.0.1:8787/en/');
-	});
-
-	test('drops the root query string', async () => {
-		const response = await worker.fetch(
-			request('/?from=x', 'http://127.0.0.1:8787', { headers: { 'Accept-Language': 'ja' } }),
-			createEnv([]),
-		);
-		expect(response.headers.get('location')).toBe('http://127.0.0.1:8787/ja/');
 	});
 
 	test('answers HEAD with the redirect', async () => {

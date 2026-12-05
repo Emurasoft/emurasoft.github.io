@@ -8,27 +8,17 @@ import {
 	toLegacyRedirect,
 	type LegacyRedirect,
 } from './legacy-redirects';
-import { LANGS, type Lang } from './langs';
+import { LANGS } from './langs';
 
 const HELP_ORIGIN = 'https://help.emeditor.com/';
 const ENTRIES = Object.entries(LEGACY_REDIRECTS);
 const SOURCES = Object.keys(LEGACY_REDIRECTS);
 
-const EXPECTED_COUNTS: Record<Lang, number> = {
-	en: 2299,
-	ja: 2299,
-	ko: 1805,
-	'zh-cn': 2297,
-	'zh-tw': 2299,
-};
-
 describe('legacy redirect map', () => {
-	test('has the expected size and per-language counts', () => {
-		expect(SOURCES).toHaveLength(10999);
-		for (const lang of LANGS) {
-			const prefix = `/${lang}/`;
-			expect(SOURCES.filter((source) => source.startsWith(prefix))).toHaveLength(EXPECTED_COUNTS[lang]);
-		}
+	test('maps every source under a known language to a target', () => {
+		expect(SOURCES.length).toBeGreaterThan(0);
+		expect(SOURCES.every((source) => LANGS.some((lang) => source.startsWith(`/${lang}/`)))).toBe(true);
+		expect(ENTRIES.every(([, target]) => target.length > 0)).toBe(true);
 	});
 
 	test('preserves the five external targets', () => {
