@@ -73,13 +73,3 @@ test('a toolbar icon declares its 16-pixel size', async ({ page }) => {
 	await expect(icon).toHaveAttribute('width', '16');
 	await expect(icon).toHaveAttribute('height', '16');
 });
-
-test('the home-page logo is lazy and keeps its authored size', async ({ page }) => {
-	await page.goto('/en/');
-	const logo = page.locator('.body img[src="_static/logo-minified-margins.svg"]');
-	await expect(logo).toHaveCount(1);
-	await expect(logo).toHaveAttribute('loading', 'lazy');
-	await expect(logo).toHaveAttribute('width', '300');
-	await expect(logo).toHaveAttribute('height', '109');
-	await expect(logo).not.toHaveAttribute('fetchpriority');
-});

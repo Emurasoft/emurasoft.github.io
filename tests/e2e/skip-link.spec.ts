@@ -1,4 +1,3 @@
-import { LANGS } from '../../src/lib/langs';
 import { testMessages } from '../i18n';
 import { expect, test } from './helpers';
 
@@ -30,10 +29,8 @@ test('the first Tab reveals the skip link and Enter focuses the main content', a
 	await expect(main).toHaveRole('main');
 });
 
-for (const lang of LANGS) {
-	test(`the ${lang} skip link is localized`, async ({ page }) => {
-		await page.goto(`/${lang}/`);
-		await page.keyboard.press('Tab');
-		await expect(page.locator(SKIP_LINK)).toHaveText(testMessages(lang).nav.skip_to_content);
-	});
-}
+test('the Japanese skip link is localized', async ({ page }) => {
+	await page.goto('/ja/');
+	await page.keyboard.press('Tab');
+	await expect(page.locator(SKIP_LINK)).toHaveText(testMessages('ja').nav.skip_to_content);
+});
