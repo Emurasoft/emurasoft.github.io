@@ -42,8 +42,6 @@ export interface OfflineContext {
 	lang: string;
 	/** Values that are placeholders rather than real URLs. */
 	allowlist: ReadonlySet<string>;
-	/** The Shiki rules collected while rewriting this language's pages. */
-	shikiRules: Map<string, string>;
 	/** The chrome markup variants collected from this language's pages. */
 	chromeVariants: Map<string, Map<string, string>>;
 }
@@ -174,75 +172,25 @@ const shareThemeScript = (root: HTMLElement, source: string, ctx: OfflineContext
 	themeScript.setAttribute('src', relativeHref(withinLanguage(source, ctx.lang), `_astro/${THEME_SCRIPT_NAME}`));
 };
 
-// Shiki writes both theme colors into one inline style per token. The parser
-// treats a `<pre>` as raw text, so these run over the serialized Shiki block
-// rather than over parsed elements.
+// Shiki writes each line into a `<span class=line>` and separates the lines
+// with literal newlines. The parser treats a `<pre>` as raw text, so this runs
+// over the serialized block rather than over parsed elements.
 const SHIKI_BLOCK = /<pre\s[^>]*class="[^"]*\bshiki\b[^"]*"[^>]*>[\s\S]*?<\/pre>/g;
-const SHIKI_PRE_STYLE =
-	/\sstyle="(?:background-color:light-dark\(([^,]+), ([^)]+)\);--shiki-light-bg:([^;]+);--shiki-dark-bg:([^;]+);color:light-dark\(([^,]+), ([^)]+)\);--shiki-light:([^;]+);--shiki-dark:([^;"]+))"/;
-const SHIKI_TOKEN_SPAN =
-	/<span style="color:light-dark\(([^,]+), ([^)]+)\);--shiki-light:([^;]+);--shiki-dark:([^;"]+)">/g;
-const CLASS_ATTRIBUTE = /\sclass="([^"]*)"/;
-
-const sameColor = (left: string, right: string): boolean => {
-	return left.trim().toLowerCase() === right.trim().toLowerCase();
-};
-
-const shikiClassName = (prefix: 'p' | 's', key: string): string => {
-	return `${prefix}${createHash('sha1').update(key, 'utf8').digest('hex').slice(0, 8)}`;
-};
-
-const addClassAttribute = (openTag: string, name: string): string => {
-	return openTag.replace(CLASS_ATTRIBUTE, (_match, classes: string) => ` class="${classes} ${name}"`);
-};
 
 /**
- * Move the Shiki `light-dark()` styles off every token and onto classes shared
- * by the language stylesheet. A style that does not match the expected shape
- * keeps its inline form, so a theme change cannot lose a color.
+ * Replace every Shiki-highlighted block with plain `<pre><code>`. Removing the
+ * span tags keeps the literal newlines between lines, so the code layout and
+ * text survive without any theme markup.
  */
-export const convertShikiStyles = (html: string, rules: Map<string, string>): string => {
+export const flattenShikiBlocks = (html: string): string => {
 	return html.replaceAll(SHIKI_BLOCK, (block) => {
-		const openEnd = block.indexOf('>') + 1;
-		let openTag = block.slice(0, openEnd);
-		let body = block.slice(openEnd);
-		const preMatch = SHIKI_PRE_STYLE.exec(openTag);
-		if (
-			preMatch !== null &&
-			sameColor(preMatch[1], preMatch[3]) &&
-			sameColor(preMatch[2], preMatch[4]) &&
-			sameColor(preMatch[5], preMatch[7]) &&
-			sameColor(preMatch[6], preMatch[8])
-		) {
-			const key = [preMatch[1], preMatch[2], preMatch[5], preMatch[6]]
-				.map((value) => value.trim().toLowerCase())
-				.join('|');
-			const name = shikiClassName('p', key);
-			openTag = addClassAttribute(openTag.replace(preMatch[0], ''), name);
-			rules.set(
-				name,
-				`.body pre.${name}{background-color:light-dark(${preMatch[1].trim()},${preMatch[2].trim()});color:light-dark(${preMatch[5].trim()},${preMatch[6].trim()})}`,
-			);
-		}
-		body = body.replaceAll(SHIKI_TOKEN_SPAN, (span, light: string, dark: string, lightVar: string, darkVar: string) => {
-			if (!sameColor(light, lightVar) || !sameColor(dark, darkVar)) {
-				return span;
-			}
-			const key = [light, dark].map((value) => value.trim().toLowerCase()).join('|');
-			const name = shikiClassName('s', key);
-			rules.set(name, `.body .${name}{color:light-dark(${light.trim()},${dark.trim()})}`);
-			return `<span class="${name}">`;
-		});
-		return openTag + body;
+		const tagEnd = block.indexOf('>') + 1;
+		const body = block
+			.slice(tagEnd)
+			.replaceAll(/<span\b[^>]*>/g, '')
+			.replaceAll('</span>', '');
+		return `<pre>${body}`;
 	});
-};
-
-/** Sort the collected rules so the stylesheet is identical from build to build. */
-export const shikiCss = (rules: ReadonlyMap<string, string>): string => {
-	return [...rules.entries()]
-		.toSorted(([left], [right]) => left.localeCompare(right))
-		.map(([, rule]) => rule)
-		.join('');
 };
 
 /**
@@ -346,7 +294,7 @@ export const rewriteHtml = (
 	shareThemeScript(root, source, ctx);
 	extractChrome(root, source, ctx);
 
-	return convertShikiStyles(root.toString(), ctx.shikiRules);
+	return flattenShikiBlocks(root.toString());
 };
 
 const moduleBundleCache = new Map<string, Promise<string>>();

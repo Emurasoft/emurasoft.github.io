@@ -86,16 +86,18 @@ test('the theme toggle works without a server', async ({ page }) => {
 	await expect(html).toHaveAttribute('data-mode', 'light');
 });
 
-test('highlighted code keeps its light and dark colors on disk', async ({ page }) => {
+test('code blocks render as plain, styled text on disk', async ({ page }) => {
 	await page.emulateMedia({ colorScheme: 'light' });
 	await page.goto(offlineUrl('en', 'plugin/structure/active_string_info.html'));
-	const token = page.locator('pre.shiki span[class^="s"]').first();
-	await expect(token).toHaveCount(1);
-	const light = await token.evaluate((element) => getComputedStyle(element).color);
-	await page.locator('#mode_toggle').click();
-	await expect(page.locator('html')).toHaveAttribute('data-mode', 'dark');
-	const dark = await token.evaluate((element) => getComputedStyle(element).color);
-	expect(dark).not.toBe(light);
+	await expect(page.locator('pre.shiki')).toHaveCount(0);
+	await expect(page.locator('.body pre span')).toHaveCount(0);
+	await expect(page.locator('.body pre [style]')).toHaveCount(0);
+	const pre = page.locator('.body pre').first();
+	await expect(pre).toBeVisible();
+	await expect(pre).toContainText('_ACTIVE_STRING_INFO');
+	await expect(pre).toContainText('cbSize;');
+	// The generic code-block style still applies: the bg-code background.
+	await expect(pre).toHaveCSS('background-color', 'rgb(250, 250, 250)');
 });
 
 test('a sidebar link opens a section page', async ({ page }) => {
