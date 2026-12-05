@@ -1,4 +1,4 @@
-name: Build PDF with WeasyPrint
+name: Build PDF
 
 on:
   push:
@@ -17,7 +17,7 @@ on:
       - 'package.json'
       - 'bun.lock'
       - '.bun-version'
-      - '.github/workflows/build-pdf-weasyprint.yml'
+      - 'build-pdf.yml'
 
 permissions:
   contents: read
