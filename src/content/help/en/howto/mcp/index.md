@@ -6,7 +6,7 @@ MCP (Model Context Protocol) lets AI apps connect to external services. EmEditor
 
 The EmEditor MCP server (MCP server name `emeditor`) lets an AI app like Claude control EmEditor. The AI can read, search, and edit documents, open and save files, use CSV tools, and run macros.
 
-The server is built into EmEditor. To start it, turn on **Enable AI** and **Enable MCP Server** in **Customize** > **AI Options**. It connects to EmEditor on your computer instead of over the internet, so EmEditor must be running for the AI app to use its tools. The server uses the standard input/output (stdio) transport, and AI apps start it with the `emeditor-mcp` command.
+The server is built into EmEditor. To start it, go to **Customize** > **AI Options** and turn on **Enable AI** and **Enable MCP Server**. It connects to EmEditor locally instead of over the internet, so EmEditor must be running for the AI app to use its tools. The server uses the standard input/output (stdio) transport, and AI apps start it with the `emeditor-mcp` command.
 
 ## EmEditor Help Pages MCP
 
