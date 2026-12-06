@@ -3,7 +3,7 @@ import { dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { consumeFrontmatter } from '../frontmatter';
 import { resolveHelpLink } from '../links';
-import { buildChildren, nodeForEntry, type NavNode } from '../nav';
+import { buildToctreeTree, type ToctreeItem } from '../nav';
 import { parseToctreeBody } from '../toctree';
 import { requireHelpContext, type HelpTransformContext } from './context';
 import { imageAssetUrl, rewriteImageUrl } from './images';
@@ -142,44 +142,28 @@ const renderToctree = (body: string, context: HelpTransformContext): string => {
 	if (parsed.hidden) {
 		return '';
 	}
-	const nodes = parsed.entries.map((entry) =>
-		nodeForEntry(context.page.lang, context.index, context.page.docname, entry),
+	const items = buildToctreeTree(
+		context.page.lang,
+		context.index,
+		context.pages,
+		context.page.docname,
+		parsed.entries,
+		parsed.maxDepth,
 	);
+	if (items.length === 0) {
+		return '';
+	}
 	const lines: string[] = [];
-	const visiting = new Set<string>([context.page.docname]);
-	appendToctreeNodes(lines, nodes, 1, parsed.maxDepth, context, visiting);
+	appendToctreeItems(lines, items, 1);
 	return lines.join('\n');
 };
 
-const appendToctreeNodes = (
-	lines: string[],
-	nodes: readonly NavNode[],
-	depth: number,
-	maxDepth: number | null,
-	context: HelpTransformContext,
-	visiting: Set<string>,
-): void => {
+const appendToctreeItems = (lines: string[], items: readonly ToctreeItem[], depth: number): void => {
 	const indent = '  '.repeat(depth - 1);
-	for (const node of nodes) {
-		lines.push(`${indent}- [${escapeLinkText(node.text)}](${node.href})`);
-		if (node.external || node.docname === null) {
-			continue;
-		}
-		if (!allowsChildren(depth, maxDepth) || visiting.has(node.docname)) {
-			continue;
-		}
-		visiting.add(node.docname);
-		const children = buildChildren(context.page.lang, context.index, context.pages, node.docname);
-		appendToctreeNodes(lines, children, depth + 1, maxDepth, context, visiting);
-		visiting.delete(node.docname);
+	for (const item of items) {
+		lines.push(`${indent}- [${escapeLinkText(item.node.text)}](${item.node.href})`);
+		appendToctreeItems(lines, item.children, depth + 1);
 	}
-};
-
-const allowsChildren = (depth: number, maxDepth: number | null): boolean => {
-	if (maxDepth === null || maxDepth === 0) {
-		return true;
-	}
-	return depth < maxDepth;
 };
 
 const escapeLinkText = (text: string): string => {
