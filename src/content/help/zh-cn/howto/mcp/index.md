@@ -24,15 +24,16 @@ MCP (Model Context Protocol) 可让 AI 应用连接到外部服务。EmEditor �
 
 ### Claude
 
-1. 打开**插件**。
+1. 打开 Claude，然后前往**插件**。
 2. 点击**添加** > **添加市场**，然后选择**从仓库添加**。
-3. 输入 `Emurasoft/emeditor-help-mcp`。可选择**自动同步**。点击**同步**。
+3. 输入 `Emurasoft/claude-plugin`。可选择**自动同步**。点击**同步**。
+4. 返回**插件**列表。点击 **EmEditor 帮助页面**，然后点击**完成设置**。在 **help** 连接器上点击**添加**。使用默认连接器设置进行确认。在 **help** 连接器上点击**连接**，然后点击**完成**。
 
 下次使用同一账户登录并启动会话时，该插件会以 `emeditor-help-pages@synced` 的形式加载到 Claude Code 中。
 
 ### Claude Code
 
-1. 在终端中添加市场：`claude plugin marketplace add Emurasoft/emeditor-help-mcp`。
+1. 在终端中添加市场：`claude plugin marketplace add Emurasoft/claude-plugin`。
 2. 安装插件：`claude plugin install emeditor-help-pages@emurasoft`。
 3. 启动新会话，或运行 `/reload-plugins`，然后使用 `/mcp` 检查 `help` 服务器是否已连接。
 

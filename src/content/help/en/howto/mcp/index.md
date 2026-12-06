@@ -24,15 +24,16 @@ Follow the instructions below for your AI app.
 
 ### Claude
 
-1. Open **Plugins**.
+1. Open Claude, then go to **Plugins**.
 2. Click **Add** > **Add marketplace** and select **Add from a repository**.
-3. Enter `Emurasoft/emeditor-help-mcp`. Optionally select **Sync automatically**. Click **Sync**.
+3. Enter `Emurasoft/claude-plugin`. Optionally select **Sync automatically**. Click **Sync**.
+4. Go back to the **Plugins** list. Click on **EmEditor Help Pages** and click **Finish Setup**. Click **Add** on the **help** connector. Confirm with the default connector settings. Click **Connect** on the **help** connector then click **Done**.
 
 The plugin loads in Claude Code as `emeditor-help-pages@synced` the next time you start a session signed in to the same account.
 
 ### Claude Code
 
-1. In your terminal, add the marketplace: `claude plugin marketplace add Emurasoft/emeditor-help-mcp`.
+1. In your terminal, add the marketplace: `claude plugin marketplace add Emurasoft/claude-plugin`.
 2. Install the plugin: `claude plugin install emeditor-help-pages@emurasoft`.
 3. Start a new session, or run `/reload-plugins`, and check that the `help` server is connected with `/mcp`.
 
