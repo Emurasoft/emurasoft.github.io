@@ -200,6 +200,11 @@ describe('toctrees', () => {
 		expect(html).not.toContain('toctree-wrapper');
 	});
 
+	test('removes a visible toctree with no entries', () => {
+		const html = render('```{toctree}\n```\n');
+		expect(html).not.toContain('toctree-wrapper');
+	});
+
 	test('expands children up to maxdepth', () => {
 		const pages = new Map<string, ParsedToctrees>([
 			[

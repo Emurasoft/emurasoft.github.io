@@ -1,7 +1,7 @@
 import { hastToHtml, type HastNode } from 'satteri';
 import { assignHeadingIds, type PageHeading } from '../headings';
 import { resolveHelpLink } from '../links';
-import { buildChildren, nodeForEntry, type NavNode } from '../nav';
+import { buildToctreeTree, type ToctreeItem } from '../nav';
 import { isBoilerplateSearchHeading } from '../search-headings';
 import { parseToctreeBody } from '../toctree';
 import type { HelpTransformContext } from './context';
@@ -252,49 +252,39 @@ const renderToctree = (body: string, context: HelpTransformContext): string => {
 	if (parsed.hidden) {
 		return '';
 	}
-	const nodes = parsed.entries.map((entry) =>
-		nodeForEntry(context.page.lang, context.index, context.page.docname, entry),
+	const items = buildToctreeTree(
+		context.page.lang,
+		context.index,
+		context.pages,
+		context.page.docname,
+		parsed.entries,
+		parsed.maxDepth,
 	);
-	const visiting = new Set<string>([context.page.docname]);
+	if (items.length === 0) {
+		return '';
+	}
 	// The generated list repeats child page titles, so a section page would
 	// compete with the pages it links to; those pages stay indexed themselves.
-	return `<div class="toctree-wrapper compound" data-pagefind-ignore>\n${renderNodes(nodes, 1, parsed.maxDepth, context, visiting)}\n</div>`;
+	return `<div class="toctree-wrapper compound" data-pagefind-ignore>\n${renderToctreeItems(items, 1)}\n</div>`;
 };
 
-const renderNodes = (
-	nodes: readonly NavNode[],
-	depth: number,
-	maxDepth: number | null,
-	context: HelpTransformContext,
-	visiting: Set<string>,
-): string => {
+const renderToctreeItems = (items: readonly ToctreeItem[], depth: number): string => {
 	const lines = ['<ul>'];
-	for (const node of nodes) {
+	for (const item of items) {
+		const { node } = item;
 		let reference = 'internal';
 		if (node.external) {
 			reference = 'external';
 		}
 		let line = `<li class="toctree-l${depth}"><a class="reference ${reference}" href="${escapeHtml(node.href)}">${escapeHtml(node.text)}</a>`;
-		if (!node.external && node.docname !== null && allowsChildren(depth, maxDepth) && !visiting.has(node.docname)) {
-			visiting.add(node.docname);
-			const children = buildChildren(context.page.lang, context.index, context.pages, node.docname);
-			if (children.length > 0) {
-				line += `\n${renderNodes(children, depth + 1, maxDepth, context, visiting)}`;
-			}
-			visiting.delete(node.docname);
+		if (item.children.length > 0) {
+			line += `\n${renderToctreeItems(item.children, depth + 1)}`;
 		}
 		line += '</li>';
 		lines.push(line);
 	}
 	lines.push('</ul>');
 	return lines.join('\n');
-};
-
-const allowsChildren = (depth: number, maxDepth: number | null): boolean => {
-	if (maxDepth === null || maxDepth === 0) {
-		return true;
-	}
-	return depth < maxDepth;
 };
 
 const applyHeadingIds = (tree: HelpHastTree): PageHeading[] => {
