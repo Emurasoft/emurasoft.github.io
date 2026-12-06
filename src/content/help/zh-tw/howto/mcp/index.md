@@ -24,15 +24,16 @@ MCP (Model Context Protocol) 可讓 AI 應用程式連線到外部服務。EmEdi
 
 ### Claude
 
-1. 開啟**外掛程式**。
+1. 開啟 Claude，然後前往**外掛程式**。
 2. 點擊**新增** > **新增市集**，然後選擇**從儲存庫新增**。
-3. 輸入 `Emurasoft/emeditor-help-mcp`。可選擇**自動同步**。點擊**同步**。
+3. 輸入 `Emurasoft/claude-plugin`。可選擇**自動同步**。點擊**同步**。
+4. 返回**外掛程式**清單。點擊 **EmEditor 說明頁面**，然後點擊**完成設定**。在 **help** 連接器上點擊**新增**。使用預設連接器設定進行確認。在 **help** 連接器上點擊**連線**，然後點擊**完成**。
 
 下次使用相同帳戶登入並啟動工作階段時，此外掛程式會以 `emeditor-help-pages@synced` 的形式載入到 Claude Code 中。
 
 ### Claude Code
 
-1. 在終端機中新增市集：`claude plugin marketplace add Emurasoft/emeditor-help-mcp`。
+1. 在終端機中新增市集：`claude plugin marketplace add Emurasoft/claude-plugin`。
 2. 安裝外掛程式：`claude plugin install emeditor-help-pages@emurasoft`。
 3. 啟動新的工作階段，或執行 `/reload-plugins`，然後使用 `/mcp` 檢查 `help` 伺服器是否已連線。
 

@@ -24,15 +24,16 @@ MCP(Model Context Protocol)를 사용하면 AI 앱을 외부 서비스에 연결
 
 ### Claude
 
-1. **플러그인**을 엽니다.
+1. Claude를 열고 **플러그인**으로 이동합니다.
 2. **추가** > **마켓플레이스 추가**를 클릭하고 **리포지토리에서 추가**를 선택합니다.
-3. `Emurasoft/emeditor-help-mcp`를 입력합니다. 선택적으로 **자동으로 동기화**를 선택합니다. **동기화**를 클릭합니다.
+3. `Emurasoft/claude-plugin`을 입력합니다. 선택적으로 **자동으로 동기화**를 선택합니다. **동기화**를 클릭합니다.
+4. **플러그인** 목록으로 돌아갑니다. **EmEditor 도움말 페이지**를 클릭하고 **설정 완료**를 클릭합니다. **help** 커넥터에서 **추가**를 클릭합니다. 기본 커넥터 설정으로 확인합니다. **help** 커넥터에서 **연결**을 클릭한 다음 **완료**를 클릭합니다.
 
 플러그인은 동일한 계정으로 로그인한 상태에서 다음에 세션을 시작할 때 Claude Code에 `emeditor-help-pages@synced`로 로드됩니다.
 
 ### Claude Code
 
-1. 터미널에서 마켓플레이스를 추가합니다: `claude plugin marketplace add Emurasoft/emeditor-help-mcp`.
+1. 터미널에서 마켓플레이스를 추가합니다: `claude plugin marketplace add Emurasoft/claude-plugin`.
 2. 플러그인을 설치합니다: `claude plugin install emeditor-help-pages@emurasoft`.
 3. 새 세션을 시작하거나 `/reload-plugins`를 실행하고, `help` 서버가 `/mcp`로 연결되어 있는지 확인합니다.
 

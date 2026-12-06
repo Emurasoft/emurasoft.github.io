@@ -24,15 +24,16 @@ MCP (Model Context Protocol) を使用すると、AI アプリを外部サービ
 
 ### Claude
 
-1. **プラグイン**を開きます。
+1. Claude を開き、**プラグイン**に移動します。
 2. **追加** > **マーケットプレイスの追加** をクリックし、**リポジトリから追加**を選択します。
-3. `Emurasoft/emeditor-help-mcp` を入力します。必要に応じて **自動的に同期** を選択します。**同期**をクリックします。
+3. `Emurasoft/claude-plugin` を入力します。必要に応じて **自動的に同期** を選択します。**同期**をクリックします。
+4. **プラグイン** 一覧に戻ります。**EmEditor ヘルプ ページ** をクリックし、**セットアップを完了**をクリックします。**help** コネクタの **追加** をクリックします。既定のコネクタ設定で確認します。**help** コネクタの **接続** をクリックし、**完了**をクリックします。
 
 プラグインは、同じアカウントでサインインした状態で次回セッションを開始すると、Claude Code に `emeditor-help-pages@synced` として読み込まれます。
 
 ### Claude Code
 
-1. ターミナルでマーケットプレイスを追加します: `claude plugin marketplace add Emurasoft/emeditor-help-mcp`。
+1. ターミナルでマーケットプレイスを追加します: `claude plugin marketplace add Emurasoft/claude-plugin`。
 2. プラグインをインストールします: `claude plugin install emeditor-help-pages@emurasoft`。
 3. 新しいセッションを開始するか、`/reload-plugins` を実行し、`help` サーバーが `/mcp` で接続されていることを確認します。
 
