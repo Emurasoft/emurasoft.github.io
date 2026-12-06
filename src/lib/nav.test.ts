@@ -1,7 +1,15 @@
 import { describe, expect, test } from 'bun:test';
 import type { ContentIndexItem } from './content-index';
 import type { Lang } from './langs';
-import { breadcrumbTrail, buildNav, previousNext, showsPrevNext, sidebarState, type Nav } from './nav';
+import {
+	breadcrumbTrail,
+	buildNav,
+	buildToctreeTree,
+	previousNext,
+	showsPrevNext,
+	sidebarState,
+	type Nav,
+} from './nav';
 import type { ParsedToctrees, ToctreeBlock, ToctreeEntry } from './toctree';
 
 const EN: Lang = 'en';
@@ -142,6 +150,52 @@ describe('buildNav', () => {
 			'support/subscriptions',
 			'leaf',
 		]);
+	});
+});
+
+const toctreeTree = (
+	entries: ToctreeEntry[],
+	pages: Record<string, ToctreeBlock[]>,
+	maxDepth: number | null,
+): ReturnType<typeof buildToctreeTree> => {
+	const index = makeIndex({
+		'guide/menu': 'Menu',
+		'guide/child': 'Child page',
+		'guide/grandchild': 'Grandchild page',
+	});
+	return buildToctreeTree(EN, index, makePages(pages), 'guide/menu', entries, maxDepth);
+};
+
+describe('buildToctreeTree', () => {
+	test('returns an empty tree for no entries', () => {
+		expect(toctreeTree([], {}, null)).toEqual([]);
+	});
+
+	test('expands children recursively', () => {
+		const items = toctreeTree(
+			[entry('child')],
+			{ 'guide/child': [block(['grandchild'])], 'guide/grandchild': [] },
+			null,
+		);
+		expect(items.map((item) => item.node.docname)).toEqual(['guide/child']);
+		expect(items[0].children.map((item) => item.node.docname)).toEqual(['guide/grandchild']);
+	});
+
+	test('stops at maxdepth', () => {
+		const items = toctreeTree([entry('child')], { 'guide/child': [block(['grandchild'])] }, 1);
+		expect(items[0].children).toEqual([]);
+	});
+
+	test('stops when a child links back to a visited page', () => {
+		const items = toctreeTree([entry('child')], { 'guide/child': [block(['menu'])] }, 0);
+		expect(items[0].children.map((item) => item.node.docname)).toEqual(['guide/menu']);
+		expect(items[0].children[0].children).toEqual([]);
+	});
+
+	test('keeps external entries without children', () => {
+		const items = toctreeTree([entry('https://example.com/', 'Example', true)], {}, null);
+		expect(items[0].node.external).toBe(true);
+		expect(items[0].children).toEqual([]);
 	});
 });
 

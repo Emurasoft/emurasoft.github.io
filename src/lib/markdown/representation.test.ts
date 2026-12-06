@@ -162,6 +162,12 @@ describe('renderHelpMarkdown toctrees', () => {
 		expect(output).toContain('Text.');
 	});
 
+	test('removes a visible toctree with no entries', () => {
+		const output = render('Before.\n\n```{toctree}\n```\n\nAfter.\n');
+		expect(output).not.toContain('toctree');
+		expect(output).not.toContain('- [');
+	});
+
 	test('does not loop through a cycle', () => {
 		const cycleSource = '```{toctree}\n:maxdepth: 0\nchild\n```\n';
 		const output = render(cycleSource, {
