@@ -1,12 +1,12 @@
 # EmEditor MCP Servers
 
-MCP (Model Context Protocol) lets AI apps connect to external services. EmEditor provides MCP servers that give AI apps access to EmEditor information.
+MCP (Model Context Protocol) lets AI apps connect to external services. EmEditor provides MCP servers that give AI apps access to EmEditor and its information.
 
 ## EmEditor MCP
 
 The EmEditor MCP server (MCP server name `emeditor`) lets an AI app like Claude control EmEditor. The AI can read, search, and edit documents, open and save files, use CSV tools, and run macros.
 
-The server is built into EmEditor. To start it, go to **Customize** > **AI Options** and turn on **Enable AI** and **Enable MCP Server**. It connects to EmEditor locally instead of over the internet, so EmEditor must be running for the AI app to use its tools. The server uses the standard input/output (stdio) transport, and MCP clients start it with the `emeditor-mcp` command.
+The server is built into EmEditor. To start it, go to **Customize** > **AI Options** and turn on **Enable AI** and **Enable MCP Server**. It connects to EmEditor locally instead of over the internet, so EmEditor must be running for the AI app to use its tools. The server uses the standard input/output (stdio) transport, and MCP clients start it with the `emeditor-mcp` command, or with the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH. If EmEditor runs as administrator, the AI app must also run as administrator.
 
 ## EmEditor Help Pages MCP
 
@@ -16,54 +16,66 @@ When you use this MCP server with your AI app, the AI is able to answer EmEditor
 
 The server is hosted at `https://help.emeditor.com/mcp`. It does not require authentication to connect, and it uses the Streamable HTTP transport protocol.
 
-## Adding this MCP server
+## Adding MCP servers
 
 Follow the instructions below for your AI app.
 
 ### EmEditor Chat with AI
 
-[Chat with AI](../plugin/plugin_chat_with_ai) comes with the EmEditor Help Pages MCP connector built in. You only need to enable the connector to start using it.
+[Chat with AI](../plugin/plugin_chat_with_ai) comes with the EmEditor and EmEditor Help Pages MCP connectors built in. You only need to enable the connectors to start using them. The **EmEditor** connector is the local server that controls the editor, and the **EmEditor Help Pages** connector provides the help pages.
 
 1. Open Chat with AI in EmEditor. If Chat with AI is not installed, see [these instructions](../plugin/plugin_chat_with_ai).
 2. In Chat with AI, click the **⚙️** button at the top of the sidebar and select **Settings**. Go to the **MCP Connectors** page.
-3. Enable **EmEditor Help Pages**. The connector will be available in new chats.
+3. Enable **EmEditor** and **EmEditor Help Pages**. The connectors will be available in new chats.
 
 ### Claude
 
 1. Open Claude, then go to **Plugins**.
 2. Click **Add** > **Add marketplace** and select **Add from a repository**.
 3. Enter `Emurasoft/claude-plugin`. Optionally select **Sync automatically**. Click **Sync**.
-4. Go back to the **Plugins** list. Click on **EmEditor Help Pages** and click **Finish Setup**. Click **Add** on the **help** connector. Confirm with the default connector settings. Click **Connect** on the **help** connector then click **Done**.
+4. Go back to the **Plugins** list. Click on **EmEditor** and click **Add**. This installs the EmEditor MCP server.
+5. Click on **EmEditor Help Pages** and click **Finish Setup**. Click **Add** on the **help** connector. Confirm with the default connector settings. Click **Connect** on the **help** connector then click **Done**.
 
-The plugin loads in Claude Code as `emeditor-help-pages@synced` the next time you start a session signed in to the same account.
+The plugins load in Claude Code as `emeditor-mcp@synced` and `emeditor-help-pages@synced` the next time you start a session signed in to the same account.
+
+The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server** turned on. If EmEditor runs as administrator, Claude must also run as administrator.
 
 ### Claude Code
 
 1. In your terminal, add the marketplace: `claude plugin marketplace add Emurasoft/claude-plugin`.
-2. Install the plugin: `claude plugin install emeditor-help-pages@emurasoft`.
-3. Start a new session, or run `/reload-plugins`, and check that the `help` server is connected with `/mcp`.
+2. Install the plugins: `claude plugin install emeditor-mcp@emurasoft` and `claude plugin install emeditor-help-pages@emurasoft`.
+3. Start a new session, or run `/reload-plugins`, and check that the `emeditor` and `help` servers are connected with `/mcp`.
+
+The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server** turned on. If EmEditor runs as administrator, Claude Code must also run as administrator.
 
 ### ChatGPT
 
-1. Go to **Settings** > **Security and login**.
-2. Enable **Developer mode**.
-3. Close **Settings** and go to the **Plugins** page.
-4. Click **+**, and click **Create app**.
-5. Click **Create MCP App**.
-6. In **New Plugin**, set these fields and then click **Create**.
-   - **Name**: `EmEditor Help Pages`
-   - **Connection**: `https://help.emeditor.com/mcp`
-   - **Authentication**: **No Auth**
-   - Acknowledge the disclaimer at the bottom.
+The ChatGPT desktop app can start the local EmEditor MCP server. ChatGPT on the web cannot, because the server runs on your computer.
+
+1. Open the ChatGPT desktop app and go to **Settings** > **MCP servers**.
+2. Click **Add server**. Set **Name** to `EmEditor`, select **STDIO**, and set **Command** to `emeditor-mcp` (or the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH). Click **Save**.
+3. Click **Add server** again. Set **Name** to `EmEditor Help Pages`, select **Streamable HTTP**, and set **URL** to `https://help.emeditor.com/mcp`. Click **Save**.
+4. Click **Restart**.
+5. Type `/mcp` in the composer and check that the EmEditor and EmEditor Help Pages servers are connected.
 
 ### Other apps
 
-For apps that are not listed above, find the instructions for adding an MCP server. When prompted, use these connection details:
+For apps that are not listed above, find the instructions for adding an MCP server. When prompted, use these connection details.
+
+For the EmEditor Help Pages MCP server:
 
 - **Name**: `EmEditor Help Pages`
 - **Server URL**: `https://help.emeditor.com/mcp`
 - **Authentication type**: No authentication
 - **Transport protocol**: Streamable HTTP
+
+For the EmEditor MCP server:
+
+- **Name**: `EmEditor`
+- **Command**: `emeditor-mcp`, or the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH
+- **Transport protocol**: Standard input/output (stdio)
+
+The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server** turned on, and the app must run at the same elevation as EmEditor.
 
 ## Using the MCP server in a chat app
 
