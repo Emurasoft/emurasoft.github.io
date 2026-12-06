@@ -50,10 +50,10 @@ The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server
 
 ### ChatGPT
 
-The ChatGPT desktop app can start the local EmEditor MCP server. ChatGPT on the web cannot, because the server runs on your computer.
+The ChatGPT desktop app can start the local EmEditor MCP server. ChatGPT on the web can only run EmEditor Help Pages MCP, not EmEditor MCP.
 
-1. Open the ChatGPT desktop app and go to **Settings** > **MCP servers**.
-2. Click **Add server**. Set **Name** to `EmEditor`, select **STDIO**, and set **Command** to `emeditor-mcp` (or the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH). Click **Save**.
+1. Open the ChatGPT desktop app and go to **Edit** > **Settings** > **Plugins**.
+2. Click **Add** > **Add MCP server**. Set **Name** to `EmEditor`, select **STDIO**, and set **Command** to `emeditor-mcp` (or the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH). Click **Save**.
 3. Click **Add server** again. Set **Name** to `EmEditor Help Pages`, select **Streamable HTTP**, and set **URL** to `https://help.emeditor.com/mcp`. Click **Save**.
 4. Click **Restart**.
 5. Type `/mcp` in the composer and check that the EmEditor and EmEditor Help Pages servers are connected.
@@ -73,7 +73,7 @@ For the EmEditor MCP server:
 
 - **Name**: `EmEditor`
 - **Command**: `emeditor-mcp`, or the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH
-- **Transport protocol**: Standard input/output (stdio)
+- **Transport protocol**: stdio
 
 The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server** turned on, and the app must run at the same elevation as EmEditor.
 
