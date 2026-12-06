@@ -125,6 +125,7 @@ const runAnimation = (
 	animation.finished.then(
 		() => {
 			if (state[slot] !== animation) {
+				animation.cancel();
 				return;
 			}
 			onFinish();
@@ -182,16 +183,10 @@ const openInFlow = (subject: PanelSubject, state: AnimatorState): void => {
 	}
 	panel.style.height = '0px';
 	panel.style.opacity = '1';
-	runAnimation(
-		state,
-		'panelAnimation',
-		panel,
-		[{ height: '0px' }, { height: `${height}px` }],
-		() => {
-			panel.style.height = '';
-			panel.style.opacity = '';
-		},
-	);
+	runAnimation(state, 'panelAnimation', panel, [{ height: '0px' }, { height: `${height}px` }], () => {
+		panel.style.height = '';
+		panel.style.opacity = '';
+	});
 };
 
 const closeInFlow = (subject: PanelSubject, state: AnimatorState): void => {
