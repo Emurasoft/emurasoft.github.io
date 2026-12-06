@@ -1,5 +1,3 @@
-import { animate } from 'motion';
-
 /**
  * Slides a navigation panel between its open and closed states.
  *
@@ -24,15 +22,17 @@ interface PanelSubject {
 
 interface AnimatorState {
 	isOpen: boolean;
-	panelAnimation: PlaybackControls | null;
-	contentAnimation: PlaybackControls | null;
+	panelAnimation: Animation | null;
+	contentAnimation: Animation | null;
 }
 
-type PlaybackControls = ReturnType<typeof animate>;
-
-const PANEL_DURATION = 0.25;
-const PANEL_EASE: [number, number, number, number] = [0.4, 0, 0.2, 1];
-const PANEL_TRANSITION = { duration: PANEL_DURATION, ease: PANEL_EASE };
+const PANEL_DURATION_MS = 250;
+const PANEL_EASE = 'cubic-bezier(0.4, 0, 0.2, 1)';
+const ANIMATION_OPTIONS: KeyframeAnimationOptions = {
+	duration: PANEL_DURATION_MS,
+	easing: PANEL_EASE,
+	fill: 'forwards',
+};
 
 export const createPanelAnimator = (
 	panel: HTMLElement,
@@ -61,7 +61,6 @@ const openPanel = (subject: PanelSubject, state: AnimatorState): void => {
 		return;
 	}
 	state.isOpen = true;
-	const interrupted = state.panelAnimation !== null;
 	stopAnimations(state);
 	if (prefersReducedMotion()) {
 		applyInstant(subject, true);
@@ -74,9 +73,9 @@ const openPanel = (subject: PanelSubject, state: AnimatorState): void => {
 		clearContentMargin(subject);
 	}
 	if (isInFlow(subject.panel)) {
-		openInFlow(subject, state, interrupted);
+		openInFlow(subject, state);
 	} else {
-		openFixed(subject, state, interrupted);
+		openFixed(subject, state);
 	}
 };
 
@@ -99,74 +98,98 @@ const closePanel = (subject: PanelSubject, state: AnimatorState): void => {
 
 const stopAnimations = (state: AnimatorState): void => {
 	if (state.panelAnimation !== null) {
-		state.panelAnimation.stop();
+		state.panelAnimation.cancel();
 		state.panelAnimation = null;
 	}
 	if (state.contentAnimation !== null) {
-		state.contentAnimation.stop();
+		state.contentAnimation.cancel();
 		state.contentAnimation = null;
 	}
 };
 
-const openFixed = (subject: PanelSubject, state: AnimatorState, interrupted: boolean): void => {
+/**
+ * Runs one animation and, on a natural finish, writes the final inline state
+ * and releases the animation. A cancel rejects `finished`, so the rejection
+ * handler ignores interrupted frames; `stopAnimations` owns that case.
+ * The slot check keeps a stale finish from overwriting a newer animation.
+ */
+const runAnimation = (
+	state: AnimatorState,
+	slot: 'panelAnimation' | 'contentAnimation',
+	element: HTMLElement,
+	keyframes: Keyframe[],
+	onFinish: () => void,
+): void => {
+	const animation = element.animate(keyframes, ANIMATION_OPTIONS);
+	state[slot] = animation;
+	animation.finished.then(
+		() => {
+			if (state[slot] !== animation) {
+				return;
+			}
+			onFinish();
+			animation.cancel();
+			state[slot] = null;
+		},
+		() => {
+			// A cancel rejects `finished`; the animation is already released.
+		},
+	);
+};
+
+const openFixed = (subject: PanelSubject, state: AnimatorState): void => {
 	const { panel } = subject;
 	panel.style.display = 'block';
-	let start = offscreenPosition(subject);
-	if (interrupted) {
-		start = currentTranslateX(panel);
-	}
+	const start = offscreenPosition(subject);
 	panel.style.transform = `translateX(${start}px)`;
 	animateContentMargin(subject, state, railWidth(subject));
-	state.panelAnimation = animate(
+	runAnimation(
+		state,
+		'panelAnimation',
 		panel,
-		{ x: 0 },
-		{
-			...PANEL_TRANSITION,
-			onComplete: () => {
-				panel.style.transform = '';
-				state.panelAnimation = null;
-			},
+		[{ transform: `translateX(${start}px)` }, { transform: 'translateX(0px)' }],
+		() => {
+			panel.style.transform = '';
 		},
 	);
 };
 
 const closeFixed = (subject: PanelSubject, state: AnimatorState): void => {
 	const { panel } = subject;
-	panel.style.transform = `translateX(${currentTranslateX(panel)}px)`;
+	const end = offscreenPosition(subject);
+	panel.style.transform = 'translateX(0px)';
 	animateContentMargin(subject, state, 0);
-	state.panelAnimation = animate(
+	runAnimation(
+		state,
+		'panelAnimation',
 		panel,
-		{ x: offscreenPosition(subject) },
-		{
-			...PANEL_TRANSITION,
-			onComplete: () => {
-				panel.style.display = 'none';
-				panel.style.transform = '';
-				state.panelAnimation = null;
-			},
+		[{ transform: 'translateX(0px)' }, { transform: `translateX(${end}px)` }],
+		() => {
+			panel.style.display = 'none';
+			panel.style.transform = '';
 		},
 	);
 };
 
-const openInFlow = (subject: PanelSubject, state: AnimatorState, interrupted: boolean): void => {
+const openInFlow = (subject: PanelSubject, state: AnimatorState): void => {
 	const { panel } = subject;
 	panel.style.display = 'block';
-	panel.style.opacity = '1';
-	let start = '0px';
-	if (interrupted) {
-		start = `${panel.getBoundingClientRect().height}px`;
+	const height = naturalHeight(panel);
+	if (height <= 0) {
+		panel.style.height = '';
+		panel.style.opacity = '';
+		return;
 	}
-	panel.style.height = start;
-	state.panelAnimation = animate(
+	panel.style.height = '0px';
+	panel.style.opacity = '1';
+	runAnimation(
+		state,
+		'panelAnimation',
 		panel,
-		{ height: 'auto' },
-		{
-			...PANEL_TRANSITION,
-			onComplete: () => {
-				panel.style.height = '';
-				panel.style.opacity = '';
-				state.panelAnimation = null;
-			},
+		[{ height: '0px' }, { height: `${height}px` }],
+		() => {
+			panel.style.height = '';
+			panel.style.opacity = '';
 		},
 	);
 };
@@ -175,38 +198,64 @@ const closeInFlow = (subject: PanelSubject, state: AnimatorState): void => {
 	const { panel } = subject;
 	// The opacity fades the strip the panel's padding leaves behind when the
 	// height reaches zero, before the display jumps to none.
-	state.panelAnimation = animate(
+	const height = naturalHeight(panel);
+	panel.style.height = `${height}px`;
+	panel.style.opacity = '1';
+	runAnimation(
+		state,
+		'panelAnimation',
 		panel,
-		{ height: '0px', opacity: 0 },
-		{
-			...PANEL_TRANSITION,
-			onComplete: () => {
-				panel.style.display = 'none';
-				panel.style.height = '';
-				panel.style.opacity = '';
-				state.panelAnimation = null;
-			},
+		[
+			{ height: `${height}px`, opacity: '1' },
+			{ height: '0px', opacity: '0' },
+		],
+		() => {
+			panel.style.display = 'none';
+			panel.style.height = '';
+			panel.style.opacity = '';
 		},
 	);
 };
 
 const animateContentMargin = (subject: PanelSubject, state: AnimatorState, target: number): void => {
 	const { content } = subject;
-	if (content === null || railWidth(subject) <= 0) {
+	if (content === null) {
+		return;
+	}
+	const rail = railWidth(subject);
+	if (rail <= 0) {
 		return;
 	}
 	const property = contentMarginProperty(subject.side);
-	state.contentAnimation = animate(content, marginKeyframes(subject.side, target), {
-		...PANEL_TRANSITION,
-		onComplete: () => {
+	const start = target === 0 ? rail : 0;
+	content.style[property] = `${start}px`;
+	runAnimation(
+		state,
+		'contentAnimation',
+		content,
+		[{ [property]: `${start}px` }, { [property]: `${target}px` }],
+		() => {
 			if (target === 0) {
 				content.style[property] = '0px';
 			} else {
 				content.style[property] = '';
 			}
-			state.contentAnimation = null;
 		},
-	});
+	);
+};
+
+/**
+ * Measures the panel with its height cleared, so an in-progress or previous
+ * animation does not leak a stale pixel value into the natural height. The
+ * rectangle is the final visible height: it includes padding and the border
+ * and respects the mobile panel's max-height cap.
+ */
+const naturalHeight = (panel: HTMLElement): number => {
+	const inlineHeight = panel.style.height;
+	panel.style.height = '';
+	const height = panel.getBoundingClientRect().height;
+	panel.style.height = inlineHeight;
+	return height;
 };
 
 const applyInstant = (subject: PanelSubject, open: boolean): void => {
@@ -263,10 +312,6 @@ const clearContentMargin = (subject: PanelSubject): void => {
 	subject.content.style[contentMarginProperty(subject.side)] = '';
 };
 
-const marginKeyframes = (side: PanelSide, target: number): Record<string, number> => ({
-	[contentMarginProperty(side)]: target,
-});
-
 const offscreenPosition = (subject: PanelSubject): number => {
 	if (subject.side === 'left') {
 		return -subject.panel.offsetWidth;
@@ -280,12 +325,4 @@ const isInFlow = (panel: HTMLElement): boolean => {
 
 const prefersReducedMotion = (): boolean => {
 	return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-};
-
-const currentTranslateX = (element: HTMLElement): number => {
-	const transform = window.getComputedStyle(element).transform;
-	if (transform === 'none') {
-		return 0;
-	}
-	return new DOMMatrixReadOnly(transform).m41;
 };
