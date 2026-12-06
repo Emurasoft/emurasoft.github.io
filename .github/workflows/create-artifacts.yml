@@ -50,7 +50,8 @@ jobs:
       - name: Install dependencies
         run: bun install --frozen-lockfile
       # `version` is read at build time for the About page, so it must exist
-      # before `bun run build`. A tag dispatch writes the release number.
+      # before `bun run build`. A tag push writes the release number; a branch
+      # push writes the branch name.
       - name: Set version
         run: printf '%s\n' "$GITHUB_REF_NAME" > version
       - name: Build site

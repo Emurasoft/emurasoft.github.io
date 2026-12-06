@@ -2,13 +2,13 @@
 
 ## Deploy workflow
 
-The help site is deployed to Cloudflare Workers as static assets by `.github/workflows/deploy-workers.yml`. One Bun job installs dependencies, writes `version` from the dispatched ref, runs `bun run build` into `dist/web`, runs `bun run check:output` and `bun run check:served-urls`, and then runs `wrangler deploy` using `wrangler.jsonc`.
+The help site is deployed to Cloudflare Workers as static assets by `.github/workflows/deploy-workers.yml`. One Bun job installs dependencies, writes `version` from the pushed tag, runs `bun run build` into `dist/web`, runs `bun run check:output` and `bun run check:served-urls`, and then runs `wrangler deploy` using `wrangler.jsonc`.
 
 `check:served-urls` fails the deploy if a page or a sitemap still points at a `.html` URL, which would only reach the visitor through an extensionless redirect.
 
 The deploy requires the repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts: Edit, Workers Routes: Edit, and Account Settings: Read) and `CLOUDFLARE_ACCOUNT_ID`.
 
-The workflow runs only on manual dispatch; pushes to `main` and tags do not deploy. Dispatch a release tag so the `version` written into the About page is the release number; dispatching a branch writes the branch name.
+The workflow runs only when a tag is pushed; pushes to `main` do not deploy, and the workflow has no `workflow_dispatch` trigger. Push a release tag when the site should be deployed, and the `version` written into the About page is the tag name. The `0.0.0` tag is skipped.
 
 ## Worker routing and redirects
 
@@ -26,7 +26,7 @@ An HTML page response carries a strong `ETag` derived from the page body, and a 
 
 ## Local Help archives and PDFs
 
-`create-artifacts.yml` builds the local Help ZIP archives with Bun from the Astro output and attaches them to the GitHub release on a tag push; a branch dispatch only uploads `archive.zip` as an Actions artifact. Run `bun run build`, then `bun run local-help`, to reproduce the archives locally. The command rewrites `dist/web` into the self-contained tree `dist/local-help/Help/<lang>/` and writes `archive.zip` plus one ZIP per language beside it; it never modifies `dist/web`. The offline pages drop the page contents sidebar and keep the left navigation, along with the right gutter that centers the article. `bun run test:local-help` checks the tree over `file://` with Playwright. PDFs are built by `build-pdf-weasyprint.yml`, which requires Python and WeasyPrint.
+`create-artifacts.yml` builds the local Help ZIP archives with Bun from the Astro output and attaches them to the GitHub release on a tag push; a branch push only uploads `archive.zip` as an Actions artifact. Run `bun run build`, then `bun run local-help`, to reproduce the archives locally. The command rewrites `dist/web` into the self-contained tree `dist/local-help/Help/<lang>/` and writes `archive.zip` plus one ZIP per language beside it; it never modifies `dist/web`. The offline pages drop the page contents sidebar and keep the left navigation, along with the right gutter that centers the article. `bun run test:local-help` checks the tree over `file://` with Playwright. PDFs are built by `build-pdf.yml`, which requires Python and WeasyPrint.
 
 ## Domains and related services
 

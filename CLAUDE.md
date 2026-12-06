@@ -28,4 +28,4 @@ The site is built with Bun, and `bun run build` writes `dist/web`. See [docs/bui
 
 # Deployment
 
-The site is deployed to Cloudflare Workers by `.github/workflows/deploy-workers.yml` on manual dispatch. See [docs/deployment.md](docs/deployment.md) for Worker routing, redirects, archives, secrets, and domains.
+The site is deployed to Cloudflare Workers by `.github/workflows/deploy-workers.yml` when a tag is pushed. See [docs/deployment.md](docs/deployment.md) for Worker routing, redirects, archives, secrets, and domains.
