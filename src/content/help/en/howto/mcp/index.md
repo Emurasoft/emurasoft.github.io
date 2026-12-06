@@ -42,7 +42,12 @@ The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server
 
 ### Claude Code
 
-1. In your terminal, add the marketplace: `claude plugin marketplace add Emurasoft/claude-plugin`.
+1. In your terminal, add the marketplace:
+
+```
+claude plugin marketplace add Emurasoft/claude-plugin
+```
+
 2. Install the plugins:
 
 ```
