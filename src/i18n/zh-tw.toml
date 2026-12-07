@@ -63,6 +63,8 @@ truncated = "顯示「{query}」的 {total} 筆結果中的前 {shown} 筆"
 [substitution]
 pro = "僅限 EmEditor 專業版"
 profree = "EmEditor 專業版和 EmEditor 免費版"
+mac = "僅限 EmEditor for Mac"
+win = "僅限 EmEditor for Windows"
 
 [footer]
 copyright = "© 版權所有 {year} Emurasoft."

@@ -21,5 +21,11 @@ export const resolveSubstitution = (name: string, context: HelpTransformContext)
 	if (name === 'profree') {
 		return { text: context.labels.profree.label, title: context.labels.profree.title };
 	}
+	if (name === 'mac') {
+		return { text: context.labels.mac.label, title: context.labels.mac.title };
+	}
+	if (name === 'win') {
+		return { text: context.labels.win.label, title: context.labels.win.title };
+	}
 	throw new Error(`Unknown substitution "{{${name}}}" in ${context.page.sourcePath}`);
 };

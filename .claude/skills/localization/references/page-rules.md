@@ -28,7 +28,7 @@ Copy verbatim:
 - Every HTML attribute except the value of `alt`, which is translated.
 - Heading anchors such as `{#commandline-options}`.
 - Every directive, described below.
-- Every substitution token: `{{version}}`, `{{pro}}`, `{{profree}}`.
+- Every substitution token: `{{version}}`, `{{pro}}`, `{{profree}}`, `{{mac}}`, `{{win}}`.
 - Markdown escapes such as `\[`, `\]`, `\-`, `\>`, `\*`, and `\\`.
 - Numbers, versions, units, file names, and prices.
 - Product names: EmEditor, EmEditor Professional, EmEditor Free, Microsoft Store, Windows, CSV, and similar.
@@ -42,7 +42,7 @@ The Help Markdown uses a small set of Sphinx-style constructs. Each one has a fi
 | ```` ```{toctree} ```` block | Keep the fence, its options such as `:maxdepth:` and `:hidden:`, and every target byte-for-byte. A target may end in `.md`; keep it. An explicit title before `<target>` may be translated, but the target inside the angle brackets must not change. |
 | ```` ```{include} <path> ```` block | Keep the fence and the included path byte-for-byte. The included file is resolved relative to the page and is not translated in a page run. |
 | `{{version}}` | Keep unchanged. It renders the current version from the `version` file. |
-| `{{pro}}` and `{{profree}}` | Keep unchanged. They render a superscript label whose tooltip comes from `src/i18n/<lang>.toml`. |
+| `{{pro}}`, `{{profree}}`, `{{mac}}`, and `{{win}}` | Keep unchanged. They render a superscript label whose tooltip comes from `src/i18n/<lang>.toml`. |
 | `{#anchor}` at the end of a heading | Keep byte-for-byte. Translating it breaks inbound anchors. |
 
 An unknown `{{token}}` fails the build, so never invent one.
@@ -122,7 +122,7 @@ Run these over each variant before sending it for verification:
 - Compare the counts of paragraphs, list items, tables, table rows, images, and code fences with English.
 - Compare the link destinations and image sources with English.
 - Confirm every `{toctree}` block and every `{include}` path matches English.
-- Confirm every `{{version}}`, `{{pro}}`, and `{{profree}}` token survives, and no other token was invented.
+- Confirm every `{{version}}`, `{{pro}}`, `{{profree}}`, `{{mac}}`, and `{{win}}` token survives, and no other token was invented.
 - Confirm every heading anchor matches English.
 - Confirm every fenced code block's info string matches English.
 - Search the variant for English prose left untranslated, then confirm each hit is a product name or an allowed term.

@@ -63,6 +63,8 @@ truncated = "显示“{query}”的 {total} 条结果中的前 {shown} 条"
 [substitution]
 pro = "仅限 EmEditor 专业版"
 profree = "EmEditor 专业版和 EmEditor 免费版"
+mac = "仅限 EmEditor for Mac"
+win = "仅限 EmEditor for Windows"
 
 [footer]
 copyright = "© 版权所有 {year} Emurasoft."

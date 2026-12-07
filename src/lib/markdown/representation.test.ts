@@ -180,8 +180,10 @@ describe('renderHelpMarkdown toctrees', () => {
 });
 
 describe('renderHelpMarkdown substitutions', () => {
-	test('replaces the version and the Pro labels', () => {
-		expect(render('Version {{version}} {{pro}} {{profree}}\n')).toBe('Version 26.4.1 [P] [PF]\n');
+	test('replaces the version and the labels', () => {
+		expect(render('Version {{version}} {{pro}} {{profree}} {{mac}} {{win}}\n')).toBe(
+			'Version 26.4.1 [P] [PF] [M] [W]\n',
+		);
 	});
 
 	test('leaves a substitution inside code alone', () => {
