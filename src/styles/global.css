@@ -58,10 +58,10 @@
 	--color-ring: var(--color-link);
 
 	/*
-	 * The bar's 32px content row plus the 2px bottom border that matches the
-	 * stacked strip and band borders in emeditor-site-new.
+	 * The bar's 32px content row plus its 1px bottom border, matching
+	 * emeditor-site-new's min-h-8 strip.
 	 */
-	--spacing-navbar: calc(2rem + 2px);
+	--spacing-navbar: calc(2rem + 1px);
 	--spacing-sidebar: 15rem;
 	--container-content: 45rem;
 	--container-header: 81.875rem;
