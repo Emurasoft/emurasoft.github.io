@@ -24,10 +24,13 @@
 	 * its primary, nav and code are its surface, button is its card-muted, line
 	 * and field-border are its border, and ink is its heading.
 	 *
-	 * nav, nav-ink, field, field-border, and button keep their light values in
-	 * every mode because the top bar and its menu keep the light palette. code,
-	 * code-inline, and line repeat the light values of nav and field-border but
-	 * diverge in dark mode, so they are not duplicates.
+	 * nav, nav-ink, field, field-border, and button follow the mode through the
+	 * overrides below, so the top bar and its menu use the dark palette in the
+	 * dark modes. nav-line is the bar's bottom seam: it keeps the light #e1e1e1
+	 * line, takes the page's line color in dark, where the bar and the page share
+	 * #242429, and matches nav in darkest, whose black page already sets the bar
+	 * apart. code, code-inline, and line repeat the light values of nav and
+	 * field-border but diverge in dark mode, so they are not duplicates.
 	 *
 	 * The page-* tokens are for controls outside the top bar, such as the Search
 	 * page's field and submit. They repeat the light values above but follow the
@@ -41,6 +44,7 @@
 	--color-line: #e1e1e1;
 	--color-link: #dc2a00;
 	--color-nav: #fafafa;
+	--color-nav-line: #e1e1e1;
 	--color-nav-ink: #333333;
 	--color-mark: #fff150;
 	/* Referenced with accent-foreground by Basecoat's pre-initialization menu hover. */
@@ -57,7 +61,11 @@
 	/* Referenced by Basecoat's breadcrumb focus ring. */
 	--color-ring: var(--color-link);
 
-	--spacing-navbar: 1.875rem;
+	/*
+	 * The bar's 32px content row plus its 1px bottom border, matching
+	 * emeditor-site-new's min-h-8 strip.
+	 */
+	--spacing-navbar: calc(2rem + 1px);
 	--spacing-sidebar: 15rem;
 	--container-content: 45rem;
 	--container-header: 81.875rem;
@@ -66,6 +74,15 @@
 
 :root[data-mode='dark'],
 :root[data-mode='darkest'] {
+	/*
+	 * The top bar's surface is #242429 in both dark modes, so its controls share
+	 * one set of alphas rather than copying the page's per-mode values.
+	 */
+	--color-nav: #242429;
+	--color-nav-ink: #ffffff;
+	--color-field: rgb(255 255 255 / 0.06);
+	--color-field-border: rgb(255 255 255 / 0.2);
+	--color-button: rgb(255 255 255 / 0.1);
 	--color-ink: #ffffff;
 	--color-ink-faint: rgb(255 255 255 / 0.6);
 	--color-line: rgb(255 255 255 / 0.1);
@@ -78,6 +95,7 @@
 
 :root[data-mode='dark'] {
 	--color-surface: #242429;
+	--color-nav-line: var(--color-line);
 	--color-code: rgb(0 0 0 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.06);
 	--color-page-field: rgb(255 255 255 / 0.06);
@@ -86,6 +104,7 @@
 
 :root[data-mode='darkest'] {
 	--color-surface: #000000;
+	--color-nav-line: var(--color-nav);
 	--color-code: rgb(255 255 255 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.1);
 	--color-page-field: rgb(255 255 255 / 0.1);
@@ -191,8 +210,8 @@
 	/*
 	 * A field and its submit share one box in the top bar and on the Search page.
 	 * The box draws the border and the focus ring, so the input inside keeps no
-	 * outline of its own. The top bar keeps the light palette in every mode, so
-	 * its group uses the fixed field tokens; the page-* tokens follow the mode.
+	 * outline of its own. The top bar's field tokens follow the mode like the
+	 * page-* tokens, but stay separate so the bar can keep its own surface.
 	 */
 	.nav-search-group,
 	.page-search-group {
@@ -205,7 +224,7 @@
 	}
 
 	.nav-search-group > input {
-		@apply min-w-0 grow bg-transparent p-1 text-xs text-nav-ink outline-none;
+		@apply min-w-0 grow bg-transparent p-1 text-xs text-nav-ink outline-none placeholder:text-ink-faint;
 	}
 
 	.page-search-group {

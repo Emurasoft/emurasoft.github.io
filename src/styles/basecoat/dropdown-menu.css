@@ -5,7 +5,7 @@
  * supplies the panel's placement, its hidden state, and its transition.
  *
  * The Help site keeps its own palette, so only the structural component files
- * are imported and the panel is themed here with the fixed top-bar tokens.
+ * are imported and the panel is themed here with the top-bar tokens.
  * global.css imports this module, so it compiles inside the global entry and
  * sees the theme; it must not use `@reference`.
  */
