@@ -20,7 +20,7 @@
 	}
 
 	.breadcrumbs .breadcrumb a {
-		@apply rounded-sm text-link no-underline hover:underline underline-offset-4;
+		@apply rounded-sm text-link no-underline;
 	}
 
 	.breadcrumbs .breadcrumb [aria-current='page'] {
