@@ -747,7 +747,8 @@ test('the breadcrumb and topic navigation use the top bar margins', async ({ pag
 });
 
 test('the top bar is as tall as the site strip', async ({ page }) => {
-	// emeditor-site-new's strip is a 32px row plus its 1px bottom border.
+	// emeditor-site-new's strip is a 32px row, and the band below stacks another
+	// 1px border on the strip's own, so the separator reads as 2px.
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.goto('/en/');
 	const bar = await page.locator('#top_nav nav').boundingBox();
@@ -755,7 +756,7 @@ test('the top bar is as tall as the site strip', async ({ page }) => {
 	if (bar === null || row === null) {
 		throw new Error('Expected the top bar and its content row boxes');
 	}
-	expect(bar.height).toBe(33);
+	expect(bar.height).toBe(34);
 	expect(row.height).toBe(32);
 });
 
