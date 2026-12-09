@@ -27,9 +27,10 @@
 	 * nav, nav-ink, field, field-border, and button follow the mode through the
 	 * overrides below, so the top bar and its menu use the dark palette in the
 	 * dark modes. nav-line is the bar's bottom seam: it keeps the light #e1e1e1
-	 * line, then matches nav in the dark modes for a seamless edge. code,
-	 * code-inline, and line repeat the light values of nav and field-border but
-	 * diverge in dark mode, so they are not duplicates.
+	 * line, takes the page's line color in dark, where the bar and the page share
+	 * #242429, and matches nav in darkest, whose black page already sets the bar
+	 * apart. code, code-inline, and line repeat the light values of nav and
+	 * field-border but diverge in dark mode, so they are not duplicates.
 	 *
 	 * The page-* tokens are for controls outside the top bar, such as the Search
 	 * page's field and submit. They repeat the light values above but follow the
@@ -78,7 +79,6 @@
 	 * one set of alphas rather than copying the page's per-mode values.
 	 */
 	--color-nav: #242429;
-	--color-nav-line: #242429;
 	--color-nav-ink: #ffffff;
 	--color-field: rgb(255 255 255 / 0.06);
 	--color-field-border: rgb(255 255 255 / 0.2);
@@ -95,6 +95,7 @@
 
 :root[data-mode='dark'] {
 	--color-surface: #242429;
+	--color-nav-line: var(--color-line);
 	--color-code: rgb(0 0 0 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.06);
 	--color-page-field: rgb(255 255 255 / 0.06);
@@ -103,6 +104,7 @@
 
 :root[data-mode='darkest'] {
 	--color-surface: #000000;
+	--color-nav-line: var(--color-nav);
 	--color-code: rgb(255 255 255 / 0.1);
 	--color-code-inline: rgb(255 255 255 / 0.1);
 	--color-page-field: rgb(255 255 255 / 0.1);

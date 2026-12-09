@@ -67,7 +67,7 @@ test('the palette follows the selected mode', async ({ page }) => {
 	await expect(body).toHaveCSS('background-color', 'rgb(36, 36, 41)');
 	await expect(body).toHaveCSS('color', 'rgb(255, 255, 255)');
 	await expect(nav).toHaveCSS('background-color', 'rgb(36, 36, 41)');
-	await expect(nav).toHaveCSS('border-bottom-color', 'rgb(36, 36, 41)');
+	await expect(nav).toHaveCSS('border-bottom-color', 'rgba(255, 255, 255, 0.1)');
 	await expect(searchGroup).toHaveCSS('background-color', 'rgba(255, 255, 255, 0.06)');
 	await expect(searchInput).toHaveCSS('color', 'rgb(255, 255, 255)');
 	await expect(link).toHaveCSS('color', 'rgb(49, 155, 224)');
