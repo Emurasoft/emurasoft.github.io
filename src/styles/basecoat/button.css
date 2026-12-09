@@ -16,8 +16,8 @@
 	}
 
 	/*
-	 * The top bar keeps its light nav surface in every mode, so the link accent
-	 * drops to 2.9:1 there in dark and darkest modes. nav-ink stays at 12:1.
+	 * The top bar outlines its controls with its own ink rather than the link
+	 * accent, so the ring stays visible against the bar in every mode.
 	 */
 	#top_nav .btn:focus-visible {
 		outline-color: var(--color-nav-ink);

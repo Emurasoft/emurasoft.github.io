@@ -24,8 +24,10 @@
 	 * its primary, nav and code are its surface, button is its card-muted, line
 	 * and field-border are its border, and ink is its heading.
 	 *
-	 * nav, nav-ink, field, field-border, and button keep their light values in
-	 * every mode because the top bar and its menu keep the light palette. code,
+	 * nav, nav-ink, field, field-border, and button follow the mode through the
+	 * overrides below, so the top bar and its menu use the dark palette in the
+	 * dark modes. nav-line is the bar's bottom seam: it keeps the light #e1e1e1
+	 * line, then matches nav in the dark modes for a seamless edge. code,
 	 * code-inline, and line repeat the light values of nav and field-border but
 	 * diverge in dark mode, so they are not duplicates.
 	 *
@@ -41,6 +43,7 @@
 	--color-line: #e1e1e1;
 	--color-link: #dc2a00;
 	--color-nav: #fafafa;
+	--color-nav-line: #e1e1e1;
 	--color-nav-ink: #333333;
 	--color-mark: #fff150;
 	/* Referenced with accent-foreground by Basecoat's pre-initialization menu hover. */
@@ -70,6 +73,16 @@
 
 :root[data-mode='dark'],
 :root[data-mode='darkest'] {
+	/*
+	 * The top bar's surface is #242429 in both dark modes, so its controls share
+	 * one set of alphas rather than copying the page's per-mode values.
+	 */
+	--color-nav: #242429;
+	--color-nav-line: #242429;
+	--color-nav-ink: #ffffff;
+	--color-field: rgb(255 255 255 / 0.06);
+	--color-field-border: rgb(255 255 255 / 0.2);
+	--color-button: rgb(255 255 255 / 0.1);
 	--color-ink: #ffffff;
 	--color-ink-faint: rgb(255 255 255 / 0.6);
 	--color-line: rgb(255 255 255 / 0.1);
@@ -195,8 +208,8 @@
 	/*
 	 * A field and its submit share one box in the top bar and on the Search page.
 	 * The box draws the border and the focus ring, so the input inside keeps no
-	 * outline of its own. The top bar keeps the light palette in every mode, so
-	 * its group uses the fixed field tokens; the page-* tokens follow the mode.
+	 * outline of its own. The top bar's field tokens follow the mode like the
+	 * page-* tokens, but stay separate so the bar can keep its own surface.
 	 */
 	.nav-search-group,
 	.page-search-group {
@@ -209,7 +222,7 @@
 	}
 
 	.nav-search-group > input {
-		@apply min-w-0 grow bg-transparent p-1 text-xs text-nav-ink outline-none;
+		@apply min-w-0 grow bg-transparent p-1 text-xs text-nav-ink outline-none placeholder:text-ink-faint;
 	}
 
 	.page-search-group {
