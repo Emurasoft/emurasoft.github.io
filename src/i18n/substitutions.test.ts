@@ -2,7 +2,15 @@ import { describe, expect, test } from 'bun:test';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { readVersion } from './substitutions';
+import { getSubstitutionLabels, readVersion } from './substitutions';
+
+describe('getSubstitutionLabels', () => {
+	test('reads the Mac and Windows labels from the catalog', () => {
+		const labels = getSubstitutionLabels('en');
+		expect(labels.mac).toEqual({ title: 'EmEditor for Mac only', label: '[M]' });
+		expect(labels.win).toEqual({ title: 'EmEditor for Windows only', label: '[W]' });
+	});
+});
 
 describe('readVersion', () => {
 	test('reads and trims a version file', () => {
