@@ -2,13 +2,13 @@
 
 ## Deploy workflow
 
-The help site is deployed to Cloudflare Workers as static assets by `.github/workflows/deploy-workers.yml`. One Bun job installs dependencies, writes `version` from the dispatched ref, runs `bun run build` into `dist/web`, runs `bun run check:output` and `bun run check:served-urls`, and then runs `wrangler deploy` using `wrangler.jsonc`.
+The help site is deployed to Cloudflare Workers as static assets by `.github/workflows/deploy-workers.yml`. One Bun job installs dependencies, writes `version` from the pushed tag, runs `bun run build` into `dist/web`, runs `bun run check:output` and `bun run check:served-urls`, and then runs `wrangler deploy` using `wrangler.jsonc`.
 
 `check:served-urls` fails the deploy if a page or a sitemap still points at a `.html` URL, which would only reach the visitor through an extensionless redirect.
 
 The deploy requires the repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts: Edit, Workers Routes: Edit, and Account Settings: Read) and `CLOUDFLARE_ACCOUNT_ID`.
 
-The workflow runs only on manual dispatch; pushes to `main` and tags do not deploy. Dispatch a release tag so the `version` written into the About page is the release number; dispatching a branch writes the branch name.
+The workflow runs only when a tag is pushed; pushes to `main` do not deploy, and the workflow has no `workflow_dispatch` trigger. Push a release tag when the site should be deployed, and the `version` written into the About page is the tag name. The `0.0.0` tag is skipped.
 
 ## Worker routing and redirects
 
@@ -16,7 +16,7 @@ The Worker script `src/worker/index.ts` answers `GET` and `HEAD` requests for `/
 
 ## Markdown representations
 
-Every Help page also has a Markdown copy. The static endpoint `src/pages/[lang]/[...path].md.ts` writes one `.md` file per content page: `/en/cmd/file/file_new.md` for a leaf page, `/en/cmd.md` for a section page, and `/en/index.md` for a language home. `src/lib/markdown/representation.ts` rewrites relative links and image paths to the served URLs, replaces each `{toctree}` with a bullet list of child pages, inlines `{include}` files, and applies the `{{version}}`, `{{pro}}`, and `{{profree}}` substitutions, so a fetched copy is usable on its own. `scripts/check-output.ts` fails the deploy when a page is missing its `.md` file or a `.md` file has no page.
+Every Help page also has a Markdown copy. The static endpoint `src/pages/[lang]/[...path].md.ts` writes one `.md` file per content page: `/en/cmd/file/file_new.md` for a leaf page, `/en/cmd.md` for a section page, and `/en/index.md` for a language home. `src/lib/markdown/representation.ts` rewrites relative links and image paths to the served URLs, replaces each `{toctree}` with a bullet list of child pages, inlines `{include}` files, and applies the `{{version}}`, `{{pro}}`, `{{profree}}`, `{{mac}}`, and `{{win}}` substitutions, so a fetched copy is usable on its own. `scripts/check-output.ts` fails the deploy when a page is missing its `.md` file or a `.md` file has no page.
 
 The Worker answers a page URL with the Markdown copy when `Accept` prefers `text/markdown`, using `preferredRepresentation` in `src/lib/accept-markdown.ts`. It ranks the two representations by quality first, then by the specificity of the matching media range (an exact type over a type wildcard over `*/*`), then by the order of the ranges in the header. A direct `.md` request is served as an asset without negotiating. A page whose `.md` file does not exist, such as Search, General Index, or 404, falls back to HTML, and a malformed `Accept` header never produces an error page. Every negotiated page response carries `Vary: Accept`, so a cache keeps the HTML and Markdown answers to one URL apart. A conditional request with a `.md` copy passes through the asset server's 304, so a revalidated Markdown response stays Markdown instead of falling back to HTML. `public/_headers` serves `.md` as `text/markdown; charset=utf-8` with `X-Robots-Tag: noindex`, and each page's HTML has a `<link rel="alternate" type="text/markdown">` pointing at its copy.
 
@@ -26,7 +26,7 @@ An HTML page response carries a strong `ETag` derived from the page body, and a 
 
 ## Local Help archives and PDFs
 
-`create-artifacts.yml` builds the local Help ZIP archives with Bun from the Astro output and attaches them to the GitHub release on a tag push; a branch dispatch only uploads `archive.zip` as an Actions artifact. Run `bun run build`, then `bun run local-help`, to reproduce the archives locally. The command rewrites `dist/web` into the self-contained tree `dist/local-help/Help/<lang>/` and writes `archive.zip` plus one ZIP per language beside it; it never modifies `dist/web`. The offline pages drop the page contents sidebar and keep the left navigation, along with the right gutter that centers the article. `bun run test:local-help` checks the tree over `file://` with Playwright. PDFs are built by `build-pdf-weasyprint.yml`, which requires Python and WeasyPrint.
+`create-artifacts.yml` builds the local Help ZIP archives with Bun from the Astro output and attaches them to the GitHub release on a tag push; a branch push only uploads `archive.zip` as an Actions artifact. Run `bun run build`, then `bun run local-help`, to reproduce the archives locally. The command rewrites `dist/web` into the self-contained tree `dist/local-help/Help/<lang>/` and writes `archive.zip` plus one ZIP per language beside it; it never modifies `dist/web`. The offline pages drop the page contents sidebar and keep the left navigation, along with the right gutter that centers the article. `bun run test:local-help` checks the tree over `file://` with Playwright. PDFs are built by `build-pdf.yml`, which requires Python and WeasyPrint.
 
 ## Domains and related services
 

@@ -162,6 +162,12 @@ describe('renderHelpMarkdown toctrees', () => {
 		expect(output).toContain('Text.');
 	});
 
+	test('removes a visible toctree with no entries', () => {
+		const output = render('Before.\n\n```{toctree}\n```\n\nAfter.\n');
+		expect(output).not.toContain('toctree');
+		expect(output).not.toContain('- [');
+	});
+
 	test('does not loop through a cycle', () => {
 		const cycleSource = '```{toctree}\n:maxdepth: 0\nchild\n```\n';
 		const output = render(cycleSource, {
@@ -180,8 +186,10 @@ describe('renderHelpMarkdown toctrees', () => {
 });
 
 describe('renderHelpMarkdown substitutions', () => {
-	test('replaces the version and the Pro labels', () => {
-		expect(render('Version {{version}} {{pro}} {{profree}}\n')).toBe('Version 26.4.1 [P] [PF]\n');
+	test('replaces the version and the labels', () => {
+		expect(render('Version {{version}} {{pro}} {{profree}} {{mac}} {{win}}\n')).toBe(
+			'Version 26.4.1 [P] [PF] [M] [W]\n',
+		);
 	});
 
 	test('leaves a substitution inside code alone', () => {

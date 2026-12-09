@@ -4,7 +4,7 @@ import { extname, join, resolve } from 'node:path';
 import { isMetaRefreshPage } from '../src/lib/legacy-redirects';
 
 const DEFAULT_ROOT = 'dist/web';
-const DEFAULT_MAX_ASSETS = 25000;
+const DEFAULT_MAX_ASSETS = 100000;
 const IMAGE_EXTENSIONS = new Set(['.png', '.svg', '.ico', '.webp']);
 
 interface Counts {

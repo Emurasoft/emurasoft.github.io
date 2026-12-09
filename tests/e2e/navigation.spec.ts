@@ -322,6 +322,83 @@ test('the page contents toggle hides and shows the panel', async ({ page }) => {
 	await expect(content).toHaveCSS('margin-right', '240px');
 });
 
+test('a reversed page contents toggle leaves one panel and one margin animation', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/csv/align_center');
+	const panel = page.locator('#right_sidebar');
+	const content = page.locator('.document');
+	await expect(panel).toBeVisible();
+
+	// Run both clicks in one task so the second toggle interrupts the first
+	// animation before it can finish.
+	const running = await page.evaluate(() => {
+		document.getElementById('toggle_right_sidebar')?.click();
+		document.getElementById('show_right_sidebar')?.click();
+		return {
+			panel: document.getElementById('right_sidebar')?.getAnimations().length ?? -1,
+			content: document.querySelector('.document')?.getAnimations().length ?? -1,
+		};
+	});
+	expect(running).toEqual({ panel: 1, content: 1 });
+
+	await expect(panel).toBeVisible();
+	await expect(panel).toHaveCSS('transform', 'none');
+	await expect(content).toHaveCSS('margin-right', '240px');
+	await expect.poll(() => panel.evaluate((element) => element.getAnimations().length)).toBe(0);
+	await expect.poll(() => content.evaluate((element) => element.getAnimations().length)).toBe(0);
+});
+
+test('reduced motion toggles the page contents without animations', async ({ page }) => {
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.emulateMedia({ reducedMotion: 'reduce' });
+	await page.goto('/en/cmd/csv/align_center');
+	const panel = page.locator('#right_sidebar');
+	const content = page.locator('.document');
+	await expect(panel).toBeVisible();
+
+	const hidden = await page.evaluate(() => {
+		document.getElementById('toggle_right_sidebar')?.click();
+		return {
+			panel: document.getElementById('right_sidebar')?.getAnimations().length ?? -1,
+			content: document.querySelector('.document')?.getAnimations().length ?? -1,
+		};
+	});
+	expect(hidden).toEqual({ panel: 0, content: 0 });
+	await expect(panel).toBeHidden();
+	await expect(panel).toHaveCSS('transform', 'none');
+	await expect(content).toHaveCSS('margin-right', '0px');
+
+	const shown = await page.evaluate(() => {
+		document.getElementById('show_right_sidebar')?.click();
+		return {
+			panel: document.getElementById('right_sidebar')?.getAnimations().length ?? -1,
+			content: document.querySelector('.document')?.getAnimations().length ?? -1,
+		};
+	});
+	expect(shown).toEqual({ panel: 0, content: 0 });
+	await expect(panel).toBeVisible();
+	await expect(content).toHaveCSS('margin-right', '240px');
+});
+
+test('the mobile page contents animates a measured height and clears it', async ({ page }) => {
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.goto('/en/cmd/csv/align_center');
+	const panel = page.locator('#right_sidebar');
+	await expect(panel).toBeHidden();
+
+	const running = await page.evaluate(() => {
+		document.getElementById('show_right_sidebar')?.click();
+		return document.getElementById('right_sidebar')?.getAnimations().length ?? -1;
+	});
+	expect(running).toBe(1);
+
+	await expect(panel).toBeVisible();
+	await expect.poll(() => panel.evaluate((element) => element.style.height)).toBe('');
+	const height = await panel.evaluate((element) => element.getBoundingClientRect().height);
+	expect(height).toBeLessThanOrEqual(MOBILE_VIEWPORT.height * 0.7 + 1);
+	await expect.poll(() => panel.evaluate((element) => element.getAnimations().length)).toBe(0);
+});
+
 test('the page contents panel lists the page headings', async ({ page }) => {
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.goto('/en/cmd/csv/align_center');

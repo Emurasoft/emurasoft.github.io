@@ -188,6 +188,61 @@ export const buildChildren = (lang: Lang, index: HelpIndex, pages: PageMap, docn
 	return nodes;
 };
 
+/** A toctree entry together with the children it expands to. */
+export interface ToctreeItem {
+	node: NavNode;
+	children: ToctreeItem[];
+}
+
+/** Expand toctree entries into a tree, honoring `:maxdepth:` and stopping at cycles. */
+export const buildToctreeTree = (
+	lang: Lang,
+	index: HelpIndex,
+	pages: PageMap,
+	fromDocname: string,
+	entries: readonly ToctreeEntry[],
+	maxDepth: number | null,
+): ToctreeItem[] => {
+	const nodes = entries.map((entry) => nodeForEntry(lang, index, fromDocname, entry));
+	const visiting = new Set<string>([fromDocname]);
+	return expandNodes(nodes, 1, maxDepth, lang, index, pages, visiting);
+};
+
+const expandNodes = (
+	nodes: readonly NavNode[],
+	depth: number,
+	maxDepth: number | null,
+	lang: Lang,
+	index: HelpIndex,
+	pages: PageMap,
+	visiting: Set<string>,
+): ToctreeItem[] => {
+	return nodes.map((node) => {
+		if (node.external || node.docname === null || !allowsChildren(depth, maxDepth) || visiting.has(node.docname)) {
+			return { node, children: [] };
+		}
+		visiting.add(node.docname);
+		const children = expandNodes(
+			buildChildren(lang, index, pages, node.docname),
+			depth + 1,
+			maxDepth,
+			lang,
+			index,
+			pages,
+			visiting,
+		);
+		visiting.delete(node.docname);
+		return { node, children };
+	});
+};
+
+const allowsChildren = (depth: number, maxDepth: number | null): boolean => {
+	if (maxDepth === null || maxDepth === 0) {
+		return true;
+	}
+	return depth < maxDepth;
+};
+
 const buildGraph = (
 	lang: Lang,
 	index: HelpIndex,
