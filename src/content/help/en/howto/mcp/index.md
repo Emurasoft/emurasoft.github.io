@@ -12,7 +12,7 @@ The server is built into EmEditor. To start it, go to **Customize** > **AI Optio
 
 The [EmEditor Help Pages MCP server](https://github.com/Emurasoft/emeditor-help-mcp) (MCP server name `emeditor-help-mcp`) provides access to the EmEditor help pages hosted at [help.emeditor.com](https://help.emeditor.com). It has two tools: one for searching for a help page and another for reading a help page.
 
-When you use this MCP server with your AI app, the AI is able to answer EmEditor-related questions more accurately than an internet-wide search tool.
+When you use this MCP server with your AI app, the AI is able to answer EmEditor-related questions more accurately than an internet-wide search tool. The responses from this MCP server also helps EmEditor MCP write accurate macros.
 
 The server is hosted at `https://help.emeditor.com/mcp`. It does not require authentication to connect, and it uses the Streamable HTTP transport protocol.
 
