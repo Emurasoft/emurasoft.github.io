@@ -60,6 +60,8 @@ export interface Messages {
 	substitution: {
 		pro: string;
 		profree: string;
+		mac: string;
+		win: string;
 	};
 	footer: {
 		copyright: string;

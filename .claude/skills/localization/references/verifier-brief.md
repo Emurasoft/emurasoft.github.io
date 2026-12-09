@@ -44,7 +44,7 @@ These must match the source:
 - Every heading anchor such as `{#commandline-options}`.
 - The whole `{toctree}` block: fence, options, and targets. An explicit title before `<target>` may be translated; the target must not change.
 - The `{include}` path in a `{include}` fence.
-- The substitution tokens `{{version}}`, `{{pro}}`, and `{{profree}}`. A missing, changed, or invented token is a defect.
+- The substitution tokens `{{version}}`, `{{pro}}`, `{{profree}}`, `{{mac}}`, and `{{win}}`. A missing, changed, or invented token is a defect.
 - Markdown escapes such as `\[`, `\]`, `\-`, `\>`, and `\*`, wherever the target language's established style uses them.
 - Numbers, versions, units, file names, and prices.
 

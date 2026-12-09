@@ -14,6 +14,8 @@ interface SubstitutionLabel {
 export interface SubstitutionLabels {
 	pro: SubstitutionLabel;
 	profree: SubstitutionLabel;
+	mac: SubstitutionLabel;
+	win: SubstitutionLabel;
 }
 
 const DEFAULT_VERSION = 'dev';
@@ -39,6 +41,8 @@ export const getSubstitutionLabels = (lang: Lang): SubstitutionLabels => {
 	return {
 		pro: { title: tooltips.pro, label: '[P]' },
 		profree: { title: tooltips.profree, label: '[PF]' },
+		mac: { title: tooltips.mac, label: '[M]' },
+		win: { title: tooltips.win, label: '[W]' },
 	};
 };
 

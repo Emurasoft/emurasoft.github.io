@@ -26,6 +26,8 @@ export const makeContext = (overrides: Partial<HelpTransformContext> = {}): Help
 		labels: {
 			pro: { title: 'EmEditor Professional only', label: '[P]' },
 			profree: { title: 'EmEditor Professional and EmEditor Free', label: '[PF]' },
+			mac: { title: 'EmEditor for Mac only', label: '[M]' },
+			win: { title: 'EmEditor for Windows only', label: '[W]' },
 		},
 		allowlist: new Set<string>(),
 		imageExists: () => true,

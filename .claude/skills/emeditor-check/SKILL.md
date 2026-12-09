@@ -111,7 +111,7 @@ Two structural details of these pages do not carry claims by themselves:
 - A fenced `{toctree}` block is navigation, not prose. Its targets are checked by the site's link and structure checks, not by this skill.
 - A fenced `{include}` block pulls in another file, often a plain text file. Check the included file's content where the claim actually lives and cite that file in the report.
 
-Substitution tokens such as `{{version}}`, `{{pro}}`, and `{{profree}}` are filled at build time from the site's own configuration, so they are not claims about the editor. Skip them; the build owns their values.
+Substitution tokens such as `{{version}}`, `{{pro}}`, `{{profree}}`, `{{mac}}`, and `{{win}}` are filled at build time from the site's own configuration, so they are not claims about the editor. Skip them; the build owns their values.
 
 Skip claims that cannot be settled from this checkout:
 
