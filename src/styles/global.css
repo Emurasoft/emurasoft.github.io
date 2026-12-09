@@ -57,7 +57,11 @@
 	/* Referenced by Basecoat's breadcrumb focus ring. */
 	--color-ring: var(--color-link);
 
-	--spacing-navbar: 1.875rem;
+	/*
+	 * The bar's 32px content row plus its 1px bottom border, matching
+	 * emeditor-site-new's min-h-8 strip.
+	 */
+	--spacing-navbar: calc(2rem + 1px);
 	--spacing-sidebar: 15rem;
 	--container-content: 45rem;
 	--container-header: 81.875rem;

@@ -746,6 +746,19 @@ test('the breadcrumb and topic navigation use the top bar margins', async ({ pag
 	}
 });
 
+test('the top bar is as tall as the site strip', async ({ page }) => {
+	// emeditor-site-new's strip is a 32px row plus its 1px bottom border.
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/');
+	const bar = await page.locator('#top_nav nav').boundingBox();
+	const row = await page.locator('#top_nav nav > div').boundingBox();
+	if (bar === null || row === null) {
+		throw new Error('Expected the top bar and its content row boxes');
+	}
+	expect(bar.height).toBe(33);
+	expect(row.height).toBe(32);
+});
+
 test('the search field has an accessible label', async ({ page }) => {
 	const width = page.viewportSize()?.width ?? 0;
 	test.skip(width < 800, 'the search field is collapsed behind the toggle below the site breakpoint');
