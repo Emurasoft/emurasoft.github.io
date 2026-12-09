@@ -63,8 +63,6 @@ truncated = "“{query}” 결과 {total}개 중 처음 {shown}개 표시"
 [substitution]
 pro = "EmEditor Professional 전용"
 profree = "EmEditor Professional 및 EmEditor Free"
-mac = "EmEditor for Mac 전용"
-win = "EmEditor for Windows 전용"
 
 [footer]
 copyright = "© 저작권 {year} Emurasoft."

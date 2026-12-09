@@ -67,7 +67,7 @@ Follow `.claude/skills/localization/references/page-rules.md` for the Markdown r
 - Preserve CRLF line endings and the final newline.
 - Keep internal links relative and identical to the English page, such as `../tools/all_commands` or `file_save`. Never add a `/ja/`, `/ko/`, or `/zh-tw/` prefix.
 - Keep fenced code blocks, their info strings, inline code, HTML tags and attributes, heading anchors such as `{#commandline-options}`, Markdown escapes, numbers, and product names as written.
-- Keep every `{toctree}` fence and `{include}` path intact, and change only the entries the request names. Keep `{{version}}`, `{{pro}}`, `{{profree}}`, `{{mac}}`, and `{{win}}` tokens as written; an unknown directive or substitution fails the build.
+- Keep every `{toctree}` fence and `{include}` path intact, and change only the entries the request names. Keep `{{version}}`, `{{pro}}`, and `{{profree}}` tokens as written; an unknown directive or substitution fails the build.
 - Keep table cell counts consistent; `bun run check:markdown` rejects a ragged row.
 - Do not add CSS classes to Markdown; the `.body` prose layer in `src/styles/global.css` styles the rendered page.
 

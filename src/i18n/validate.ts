@@ -44,8 +44,6 @@ const EXPECTED_PATHS = [
 	'search.status.truncated',
 	'substitution.pro',
 	'substitution.profree',
-	'substitution.mac',
-	'substitution.win',
 	'footer.copyright',
 ] as const;
 

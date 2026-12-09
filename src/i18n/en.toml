@@ -63,8 +63,6 @@ truncated = "Showing the first {shown} of {total} results for “{query}”"
 [substitution]
 pro = "EmEditor Professional only"
 profree = "EmEditor Professional and EmEditor Free"
-mac = "EmEditor for Mac only"
-win = "EmEditor for Windows only"
 
 [footer]
 copyright = "© Copyright {year} Emurasoft."

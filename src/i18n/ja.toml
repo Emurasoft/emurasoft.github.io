@@ -63,8 +63,6 @@ truncated = "「{query}」の結果 {total} 件のうち最初の {shown} 件を
 [substitution]
 pro = "EmEditor Professional のみ"
 profree = "EmEditor Professional と EmEditor Free"
-mac = "EmEditor for Mac のみ"
-win = "EmEditor for Windows のみ"
 
 [footer]
 copyright = "© 著作権 {year} Emurasoft."

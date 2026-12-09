@@ -15,12 +15,6 @@ describe('substitutions', () => {
 		expect(html).toContain('<sup title="EmEditor Professional and EmEditor Free" class="cursor-help">[PF]</sup>');
 	});
 
-	test('renders the mac and win labels as superscripts', () => {
-		const html = render('Mac {{mac}} and Windows {{win}}.\n');
-		expect(html).toContain('<sup title="EmEditor for Mac only" class="cursor-help">[M]</sup>');
-		expect(html).toContain('<sup title="EmEditor for Windows only" class="cursor-help">[W]</sup>');
-	});
-
 	test('inserts the version', () => {
 		expect(render('Version {{version}}.\n')).toContain('Version 26.4.1.');
 	});
