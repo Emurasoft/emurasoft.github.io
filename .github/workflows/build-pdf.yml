@@ -17,7 +17,7 @@ on:
       - 'package.json'
       - 'bun.lock'
       - '.bun-version'
-      - 'build-pdf.yml'
+      - '.github/workflows/build-pdf.yml'
 
 permissions:
   contents: read
@@ -102,3 +102,30 @@ jobs:
         with:
           name: emeditor-pdf-${{ matrix.lang }}-weasyprint
           path: dist/pdf/${{ matrix.lang }}/*.pdf
+
+  # Attach the PDFs to the release so the stable latest-download URLs work.
+  # A failed language build skips this job, so a release never gets a partial set.
+  publish:
+    name: Publish PDFs
+    needs: pdf
+    if: ${{ github.ref_type == 'tag' }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Download PDFs
+        uses: actions/download-artifact@v6
+        with:
+          pattern: emeditor-pdf-*-weasyprint
+          merge-multiple: true
+          path: dist/pdf
+      - name: Publish PDFs
+        uses: softprops/action-gh-release@v1
+        with:
+          files: |
+            dist/pdf/emeditor-en.pdf
+            dist/pdf/emeditor-ja.pdf
+            dist/pdf/emeditor-zh-cn.pdf
+            dist/pdf/emeditor-zh-tw.pdf
+            dist/pdf/emeditor.pdf
+          fail_on_unmatched_files: true
