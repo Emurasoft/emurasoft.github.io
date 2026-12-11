@@ -1,4 +1,4 @@
-# Copy File Folder Path command
+# Copy as Folder Path command
 
 ## Summary
 
@@ -13,7 +13,7 @@ command cannot be selected if the document is untitled.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **File** \> **Copy**
-\> **Copy File Folder Path**
+\> **Copy as Folder Path**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None

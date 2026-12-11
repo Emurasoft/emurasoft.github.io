@@ -41,8 +41,8 @@
 | **[Save Newline Characters as CR+LF](save_as_crlf)** | Saves newline characters as CR+LF. |
 | **[Save Newline Characters as CR Only](save_as_cr)** | Saves newline characters as CR only. |
 | **[Save Newline Characters as LF Only](save_as_lf)** | Saves newline characters as LF only. |
-| **[Copy File Path](copy_file_path)** | Copies the full path of the current file to the Clipboard. |
-| **[Copy File Folder Path](copy_file_dir)** | Copies the full path of the current file's folder to the Clipboard. |
+| **[Copy as Path](copy_file_path)** | Copies the full path of the current file to the Clipboard. |
+| **[Copy as Folder Path](copy_file_dir)** | Copies the full path of the current file's folder to the Clipboard. |
 | **[Reload as Same Encoding](file_reload)** | Reloads the file using the default encoding. |
 | [**Reload** (popup menu)](reload_popup) | Shows a popup menu to select an encoding to reload the file with. |
 | **[Reload Detect All](file_reload_detect_all)** | Reloads the current file using the best-fit encoding. |
