@@ -81,7 +81,7 @@ test('copies a block without a language', async ({ page, context }) => {
 	await context.grantPermissions(['clipboard-read', 'clipboard-write']);
 	await page.goto(PLAIN_BLOCK_PAGE);
 
-	await firstButton(page).click();
+	await blocks(page).filter({ hasText: 'Madrid Spain' }).locator('button').click();
 
 	await expect.poll(() => readClipboard(page)).toBe('Madrid Spain   100\nParis  France  101');
 });
