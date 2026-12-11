@@ -6,14 +6,6 @@ export const clipboardText = (raw: string): string => {
 	return raw.slice(0, -1);
 };
 
-/** Count the code lines a reader sees; an empty block has none. */
-export const countCodeLines = (text: string): number => {
-	if (text === '') {
-		return 0;
-	}
-	return text.split('\n').length;
-};
-
 const COPIED_RESET_MS = 2000;
 const COPY_LABEL_FALLBACK = 'Copy';
 const COPIED_LABEL_FALLBACK = 'Copied';
@@ -39,9 +31,9 @@ const CHECK_ICON: readonly IconShape[] = [{ tag: 'path', attributes: { d: 'M20 6
 const pendingResets = new WeakMap<HTMLButtonElement, ReturnType<typeof setTimeout>>();
 
 /**
- * Add a copy button to every code block of two or more lines in the main
- * content. Each block is wrapped so the button stays in the corner while the
- * code scrolls; the labels come from data attributes the layout renders.
+ * Add a copy button to every code block in the main content. Each block is
+ * wrapped so the button stays in the corner while the code scrolls; the labels
+ * come from data attributes the layout renders.
  */
 export const initCodeCopy = (): void => {
 	const main = document.getElementById('main-content');
@@ -64,9 +56,6 @@ const addCopyButton = (pre: HTMLPreElement, copyLabel: string, copiedLabel: stri
 		return;
 	}
 	const text = clipboardText(code.textContent);
-	if (countCodeLines(text) < 2) {
-		return;
-	}
 	const wrapper = document.createElement('div');
 	wrapper.className = 'group relative';
 	wrapper.dataset.codeCopy = '';

@@ -27,11 +27,11 @@ test('adds a copy button to a two-line block', async ({ page }) => {
 	await expect(firstButton(page)).toBeVisible();
 });
 
-test('leaves single-line blocks alone', async ({ page }) => {
+test('adds a copy button to a single-line block', async ({ page }) => {
 	await page.goto(SINGLE_LINE_PAGE);
 
-	await expect(page.locator('.body pre').first()).toBeVisible();
-	await expect(blocks(page)).toHaveCount(0);
+	await expect(firstButton(page)).toBeVisible();
+	await expect(firstButton(page)).toHaveAttribute('aria-label', 'Copy');
 });
 
 test('leaves inline code alone', async ({ page }) => {
