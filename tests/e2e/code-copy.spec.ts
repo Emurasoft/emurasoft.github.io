@@ -27,11 +27,11 @@ test('adds a copy button to a two-line block', async ({ page }) => {
 	await expect(firstButton(page)).toBeVisible();
 });
 
-test('leaves single-line blocks alone', async ({ page }) => {
+test('adds a copy button to a single-line block', async ({ page }) => {
 	await page.goto(SINGLE_LINE_PAGE);
 
-	await expect(page.locator('.body pre').first()).toBeVisible();
-	await expect(blocks(page)).toHaveCount(0);
+	await expect(firstButton(page)).toBeVisible();
+	await expect(firstButton(page)).toHaveAttribute('aria-label', 'Copy');
 });
 
 test('leaves inline code alone', async ({ page }) => {
@@ -81,7 +81,7 @@ test('copies a block without a language', async ({ page, context }) => {
 	await context.grantPermissions(['clipboard-read', 'clipboard-write']);
 	await page.goto(PLAIN_BLOCK_PAGE);
 
-	await firstButton(page).click();
+	await blocks(page).filter({ hasText: 'Madrid Spain' }).locator('button').click();
 
 	await expect.poll(() => readClipboard(page)).toBe('Madrid Spain   100\nParis  France  101');
 });
