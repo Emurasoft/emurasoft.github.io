@@ -26,11 +26,6 @@ EEID_SORT_SEL (23237)
 
 ### \[JavaScript\]
 
-```
-```
-
-### \[JavaScript\]
-
 ```javascript
 editor.ExecuteCommandByID(23237);
 ```
