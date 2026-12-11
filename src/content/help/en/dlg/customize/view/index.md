@@ -44,11 +44,14 @@ Synchronizes the wrap mode through out all the documents with the same configura
 
 ## App theme drop-down list box
 
-If **System** is selected, EmEditor will use dark colors when Dark mode is used in Windows 10. If **Light** is selected, EmEditor will use light colors. However, editor colors can be specified in the [**Display** page](../../properties/display/index) of configuration properties.
+Selects the app theme. Editor colors can also be specified in the [**Display** page](../../properties/display/index) of configuration properties.
 
-## Very Dark checkbox
+- **System**: Follows the color mode of Windows. EmEditor behaves the same as **Light** when Windows uses Light mode, and the same as **Dark** when Windows uses Dark mode. **System** never behaves as **Very dark**.
+- **Light**: EmEditor uses light colors.
+- **Dark**: EmEditor uses dark colors for the editor, while the title bar, menus, toolbars, and dialog boxes remain light.
+- **Very dark**: EmEditor uses dark colors on all elements including menu bars and dialog boxes (Windows 10 Build 17763 or later only). Since the Windows API does not officially support the dark mode for desktop apps, this option may not be supported on future versions of Windows.
 
-If this option is set, EmEditor will use dark colors on all elements including menu bars and dialog boxes when Dark mode is used in Windows 10 Build 17763 or later only. Since the Windows API does not officially support the dark mode for desktop apps, this feature may not be supported on future versions of Windows.
+In previous versions, **Very dark** was a separate checkbox.
 
 ## Reset button
 
