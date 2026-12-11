@@ -26,11 +26,6 @@ EEID_SORT_COLUMNS (23238)
 
 ### \[JavaScript\]
 
-```
-```
-
-### \[JavaScript\]
-
 ```javascript
 editor.ExecuteCommandByID(23238);
 ```
