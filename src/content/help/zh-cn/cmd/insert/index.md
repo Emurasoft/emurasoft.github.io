@@ -22,6 +22,7 @@
 | **[插入商标符](../insert/insert_trademark)** | 插入商标符号 |
 | **[插入欧元符](../insert/insert_euro)** | 插入欧元符号 |
 | **[插入特殊字符](../insert/insert_control)** | 插入一个特殊字符。 |
+| **[插入表情符号](../insert/insert_emoji)** | 打开 Windows 表情符号面板，插入表情符号、颜文字和符号。 |
 | **[编号](../insert/numbering)** | 在当前光标或垂直选区中插入编号。 |
 | **[自动填充/自动重复](../insert/auto_fill)** | 将一序列或模式延续到相邻的单元格，行，或字符中。 |
 | **[在上方插入一行](../insert/line_open_above)** | 在当前光标位置上方插入新的一行。 |
@@ -59,6 +60,7 @@ insert_registered
 insert_trademark
 insert_euro
 insert_control
+insert_emoji
 numbering
 auto_fill
 line_open_above
