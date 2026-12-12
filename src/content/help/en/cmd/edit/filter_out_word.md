@@ -7,6 +7,8 @@ Filters the document by excluding the selected text or the word at the cursor.
 
 Filters the document without the selected text or the word at cursor.
 
+If the Shift key is held down when this command is selected, the current filter conditions are kept, and the new condition is added to them. While the Shift key is held down, the menu shows "(Add Condition)" after the command name.
+
 ## How to Run
 
 - Default Menu: None
