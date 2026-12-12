@@ -8,6 +8,8 @@ Converts the current separated value document to fixed-width columns using the c
 
 Converts the current separated value document to the fixed width columns using the current separator positions.
 
+If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
+
 ## How to Run
 
 - Default Menu: (None)

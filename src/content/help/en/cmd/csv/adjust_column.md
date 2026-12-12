@@ -8,6 +8,8 @@ Adjusts all separator positions in the CSV document.
 
 Adjusts all separator positions in the CSV document.
 
+If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
+
 ## How to Run
 
 - Default Menu: **CSV** \> **Adjust Separator Positions (Whole Document)**

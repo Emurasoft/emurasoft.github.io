@@ -8,6 +8,8 @@ Sorts numbers in the current column in descending order.
 
 Sort numbers at the current column in descending order. This command will not function for non-numerical characters.
 
+If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
+
 ## How to Run
 
 - Default Menu: **Sort** \> **Sort Largest to Smallest**

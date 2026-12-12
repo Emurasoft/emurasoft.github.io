@@ -8,6 +8,8 @@ Shows the document as the specified separated value mode (multiple items).
 
 Shows the document as the specified separated value mode.
 
+If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
+
 ## How to Run
 
 - Default Menu: **CSV** \> **(CSV)**
