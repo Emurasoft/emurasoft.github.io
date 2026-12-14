@@ -22,6 +22,10 @@ The one exception is a decorative icon that sits immediately before its command 
 
 `bun run check:alt-text` fails when a Markdown image has an empty alt and is not immediately followed by a link.
 
+# Mac shortcut keys
+
+The "(Mac)" shortcut line of the command pages and the tables of `howto/mac/mac_shortcuts.md` (en, ja, zh-cn, zh-tw) are generated from the default keys of EmEditor for Mac, `EmEditor/mac/src/EEKeyTable.mm` of the EmEditor source. Do not edit them by hand. When that table changes, or a command page is added, run `python tools/mac-shortcuts/update.py <EmEditor source> --write`, then run it again without `--write`: it must report no pages out of date. Without `--write` the script is a check, and exits with 1 when the help is behind.
+
 # Build
 
 The site is built with Bun, and `bun run build` writes `dist/web`. See [docs/build.md](docs/build.md) for the install step, `.bun-version`, and the sidebar navigation output.

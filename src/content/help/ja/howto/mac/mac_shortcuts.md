@@ -76,6 +76,8 @@ Windows と同じように、設定のプロパティの \[キーボード\] ペ
 [行の切り取り](../../cmd/edit/edit_cut_line) | ⌥⌘X | ⌘L | Ctrl+L
 [行の削除](../../cmd/edit/delete_line) | ⇧⌘L | ⇧⌘L | Ctrl+Shift+L
 [行の2重化](../../cmd/insert/duplicate_line) | ⌥⇧⌘↓ | ⇧⌘Y | Ctrl+Shift+Y
+[1行上へ移動](../../cmd/edit/move_line_up) | ⌥⌘[ | ⇧⌘↑ | Ctrl+Shift+Up
+[1行下へ移動](../../cmd/edit/move_line_down) | ⌥⌘] | ⇧⌘↓ | Ctrl+Shift+Down
 [上に空行を挿入](../../cmd/insert/line_open_above) | ⇧↩ | ⇧↩ | Shift+Enter
 [下に空行を挿入](../../cmd/insert/line_open_below) | ⇧⌘↩ | ⇧⌘↩ | Ctrl+Shift+Enter
 [すべて選択](../../cmd/edit/edit_select_all) | ⌘A | ⌘A | Ctrl+A
