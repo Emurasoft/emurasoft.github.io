@@ -15,6 +15,7 @@ Clears all bookmarks in the current document.
 - Toolbar: ![Clear All Bookmarks](../../images/bookmarkclear.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+F2
+- Default Keyboard Shortcut (Mac): ⇧⌘F2
 
 ## Plug-in Command ID
 

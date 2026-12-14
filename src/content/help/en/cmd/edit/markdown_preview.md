@@ -14,6 +14,7 @@ Displays the Markdown preview of the current document.
 - Toolbar: ![Markdown/HTML Preview](../../images/plugin_webpreview.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
+- Default Keyboard Shortcut (Mac): ⌥⌘P
 
 ## Plug-in Command ID
 

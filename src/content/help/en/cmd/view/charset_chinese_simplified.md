@@ -1,4 +1,4 @@
-# Simplified Chinese Font command
+# Simplified Chinese Font command {{win}}
 ## Summary
 
 Displays text in a Simplified Chinese font.

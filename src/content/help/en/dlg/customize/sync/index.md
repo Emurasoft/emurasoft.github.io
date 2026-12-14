@@ -22,6 +22,8 @@ Receives EmEditor settings from other computers, but does not send the settings 
 
 Specifies a shared folder on the network to be shared by all computers. This can be a UNC (Universal Naming Convention) path, for instance, \\\\computer1\\sharedFolder\\EmEditorSync, or a local folder, for instance, C:\\Users\\name\\OneDrive\\EmEditorSync.
 
+EmEditor for Windows and EmEditor for Mac can use the same folder to share the settings that both have. On a Mac, click **...** to select the folder, which can be a folder of a server or of a cloud drive such as iCloud Drive. See [To Move and Sync Settings on a Mac](../../../howto/mac/mac_settings) for the settings that are shared.
+
 When you turn on the sync or change the folder, and the folder already has settings from another computer, EmEditor asks whether to use the settings in the Sync folder or to replace the Sync folder with the settings on this computer. Sync via a Microsoft account is no longer available.
 
 ## Monitor interval text box

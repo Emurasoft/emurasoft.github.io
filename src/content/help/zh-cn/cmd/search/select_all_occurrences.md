@@ -15,6 +15,7 @@
 - 工具栏: ![选择所有匹配结果](../../images/select_all_occurrences.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+Shift+A
+- 默认快捷键 (Mac): ⇧⌘A
 
 ## 插件命令ID
 

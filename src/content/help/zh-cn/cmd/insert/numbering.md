@@ -15,6 +15,7 @@
 - 工具栏: ![编号](../../images/numbering.webp)
 - 状态栏: 无
 - 默认快捷键: ALT+N
+- 默认快捷键 (Mac): ⌥⌘N
 
 ## 插件命令ID
 

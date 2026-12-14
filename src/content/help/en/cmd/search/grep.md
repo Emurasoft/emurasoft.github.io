@@ -20,6 +20,7 @@ number the search query occurs on. Using the [**Tag Jump** command](../edit/tag_
 - Toolbar: ![Find in Files](../../images/grep.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+F
+- Default Shortcut Key (Mac): ⇧⌘F
 
 ## Plug-in Command ID
 

@@ -15,6 +15,7 @@ Jumps to the next difference when in comparison mode.
 - Toolbar: ![Next Change](../../images/compare_next.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: F7
+- Default Keyboard Shortcut (Mac): ⌃⌘↓, F7
 
 ## Plug-in Command ID
 

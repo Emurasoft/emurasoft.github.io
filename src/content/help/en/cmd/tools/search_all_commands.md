@@ -16,6 +16,7 @@ Selecting this command will display the **Quick Launch** window, where you can s
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+Q
+- Default Shortcut Key (Mac): ⌘K
 
 ## Plug-in Command ID
 

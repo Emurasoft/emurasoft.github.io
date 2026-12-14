@@ -15,6 +15,7 @@
 - 工具列: ![重複行](../../images/duplicateline.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+SHIFT+Y
+- 預設捷徑 (Mac): ⌥⇧⌘↓
 
 ## 外掛程式命令ID
 

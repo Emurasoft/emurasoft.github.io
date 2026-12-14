@@ -16,6 +16,7 @@ Extends the selection down one page. The cursor moves a half page if the **Scrol
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+PAGE DOWN
+- Default Keyboard Shortcut (Mac): ⇧Page Down
 
 ## Plug-in Command ID
 

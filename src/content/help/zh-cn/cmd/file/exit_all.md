@@ -16,6 +16,7 @@
 - 工具栏: ![全部关闭按钮](../../images/exitall.webp)
 - 状态栏: 无
 - 默认快捷键: ALT+SHIFT+X
+- 默认快捷键 (Mac): ⌥⌘W
 
 ## 插件命令ID
 

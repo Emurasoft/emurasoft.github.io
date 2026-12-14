@@ -15,6 +15,7 @@ Toggles this layout (multiple items).
 - Toolbar: ![Layout](../../images/full_screen.webp)
 - Status Bar: None
 - Default Shortcut Key: F11
+- Default Shortcut Key (Mac): ⌃⌘L, F11
 
 ## Plug-in Command ID
 

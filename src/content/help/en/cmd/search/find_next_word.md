@@ -16,6 +16,7 @@ Otherwise, finds the next occurrence of the word at the cursor position.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: Ctrl+F3
+- Default Shortcut Key (Mac): ⌥⌘G, ⌘F3
 
 ## Plug-in Command ID
 

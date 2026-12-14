@@ -1,4 +1,4 @@
-# 使用 DirectWrite 命令
+# 使用 DirectWrite 命令 {{win}}
 
 ## 摘要
 

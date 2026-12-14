@@ -16,6 +16,7 @@ Extends the selection to the start of the current logical line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+SHIFT+HOME
+- Default Keyboard Shortcut (Mac): ⌥⇧↑
 
 ## Plug-in Command ID
 

@@ -1,6 +1,8 @@
 # 使用与 AI 聊天插件
 
 ## 安装
+在 EmEditor for Mac 中，与 AI 聊天已内置，无需安装。PowerShell 工具和 MCP 连接器在 EmEditor for Mac 中不可用。
+
 **与 AI 聊天** 功能由 **ChatAI** 插件提供。ChatAI 已包含在 Microsoft Store、`.appinstaller` 和 `.msix` 版本的 EmEditor 中，因此无需单独安装。如果您使用 `.msi` 安装程序版或便携版，请按照以下步骤安装。
 
 ### EmEditor .msi 安装程序

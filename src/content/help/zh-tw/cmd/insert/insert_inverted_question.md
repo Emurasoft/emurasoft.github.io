@@ -15,6 +15,7 @@
 - 工具列: ![插入倒轉的問號](../../images/insert_inverted_question.webp)
 - 狀態列: 無
 - 預設鍵盤快速鍵: ALT+CTRL+SHIFT+/
+- 預設鍵盤快速鍵 (Mac): 無
 
 ## 外掛程式命令ID
 

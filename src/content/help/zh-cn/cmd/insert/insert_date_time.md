@@ -15,6 +15,7 @@
 - 工具栏: ![日期与时间](../../images/insert_date.webp)
 - 状态栏: 无
 - 默认快捷键: SHIFT+F5
+- 默认快捷键 (Mac): ⇧F5
 
 ## 插件命令ID
 

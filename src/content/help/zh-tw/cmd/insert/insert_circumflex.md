@@ -16,6 +16,7 @@
 - 工具列: ![插入抑揚符號](../../images/insert_circumflex.webp)
 - 狀態列: 無
 - 預設鍵盤快速鍵: CTRL+SHIFT+6
+- 預設鍵盤快速鍵 (Mac): 無
 
 ## 外掛程式命令ID
 

@@ -23,6 +23,7 @@ down any of the arrow keys.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: F8
+- Default Keyboard Shortcut (Mac): F8
 
 ## Plug-in Command ID
 

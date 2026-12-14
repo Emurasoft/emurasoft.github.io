@@ -1,4 +1,4 @@
-# Customize Tray Icon command
+# Customize Tray Icon command {{win}}
 
 ## Summary
 

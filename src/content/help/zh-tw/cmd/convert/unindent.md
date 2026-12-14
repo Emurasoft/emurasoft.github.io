@@ -15,6 +15,7 @@
 - 工具列: ![減少行縮排](../../images/unindent.webp)
 - 狀態列: 無
 - 預設捷徑: SHIFT + TAB
+- 預設捷徑 (Mac): ⌘[
 
 ## 外掛程式命令ID
 

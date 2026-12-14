@@ -15,6 +15,7 @@ Moves to the top edge of the current data region.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+UP ARROW (Cell Selection Mode Only)
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

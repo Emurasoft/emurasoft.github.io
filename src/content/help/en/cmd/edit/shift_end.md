@@ -16,6 +16,7 @@ Extends the selection to the end of the current line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+END
+- Default Keyboard Shortcut (Mac): ⇧⌘→, ⇧End
 
 ## Plug-in Command ID
 

@@ -16,6 +16,7 @@
 - 工具栏: ![切换水平分割](../../images/windowsplithorzfix.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL + -
+- 默认快捷键 (Mac): ⌥⌘-
 
 ## 插件命令 ID
 

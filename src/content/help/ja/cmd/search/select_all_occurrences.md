@@ -15,6 +15,7 @@
 - ツール バー: ![すべての文字列を選択](../../images/select_all_occurrences.webp)
 - ステータス バー: なし
 - 既定のショートカット: CTRL+Shift+A
+- 既定のショートカット (Mac): ⇧⌘A
 
 ## プラグイン コマンド ID
 

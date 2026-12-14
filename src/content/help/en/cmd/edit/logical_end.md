@@ -16,6 +16,7 @@ Moves the cursor to the end of the current logical line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+END
+- Default Keyboard Shortcut (Mac): ⌥↓, ⌃E
 
 ## Plug-in Command ID
 

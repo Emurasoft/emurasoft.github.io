@@ -19,6 +19,7 @@ if the **Scroll**
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+PAGE UP
+- Default Keyboard Shortcut (Mac): ⇧Page Up
 
 ## Plug-in Command ID
 

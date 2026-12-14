@@ -1,4 +1,4 @@
-# Baltic Font command
+# Baltic Font command {{win}}
 ## Summary
 
 Displays text in a Baltic font.

@@ -17,6 +17,7 @@ parenthesis/bracket. If it is inside of the area about by the parentheses/bracke
 - Toolbar: ![Find Matching Parenthesis/Bracket](../../images/nextparen.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+\]
+- Default Keyboard Shortcut (Mac): ⌃]
 
 ## Plug-in Command ID
 

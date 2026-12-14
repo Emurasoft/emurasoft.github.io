@@ -17,6 +17,7 @@ Opens the most recently closed document. This command does not recover unsaved c
 None
 - Status Bar: None
 - Default Shortcut Key: CTRL + SHIFT + T
+- Default Shortcut Key (Mac): ⇧⌘T
 
 ## Plug-in Command ID
 

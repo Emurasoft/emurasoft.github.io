@@ -16,6 +16,7 @@ Inserts a special character at the cursor. This command will display the
 - Toolbar: ![Insert Special Character](../../images/insertcontrol.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL + SHIFT + I
+- Default Keyboard Shortcut (Mac): ⇧⌘I
 
 ## Plug-in Command ID
 

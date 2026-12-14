@@ -19,6 +19,7 @@ characters and the selection.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+T
+- Default Keyboard Shortcut (Mac): ⌘T
 
 ## Plug-in Command ID
 

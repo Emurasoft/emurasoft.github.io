@@ -17,6 +17,7 @@ specified.
 - Toolbar: ![Jump button](../../images/jump.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+G
+- Default Keyboard Shortcut (Mac): ⌘L
 
 ## Plug-in Command ID
 

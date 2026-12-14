@@ -16,6 +16,7 @@ Moves the cursor to the start of the previous logical line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+PAGE UP
+- Default Keyboard Shortcut (Mac): ⌘Page Up
 
 ## Plug-in Command ID
 

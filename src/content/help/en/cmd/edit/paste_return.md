@@ -21,6 +21,7 @@ on the [**General** page](../../dlg/properties/general/index) of the Properties 
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+J
+- Default Keyboard Shortcut (Mac): ⌘J
 
 ## Plug-in Command ID
 

@@ -17,6 +17,7 @@ character at the beginning of the current line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+HOME
+- Default Keyboard Shortcut (Mac): ⇧Home
 
 ## Plug-in Command ID
 

@@ -1,4 +1,4 @@
-# \[DirectWriteを使用\] コマンド
+# \[DirectWriteを使用\] コマンド {{win}}
 
 ## 概要
 

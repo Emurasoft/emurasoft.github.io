@@ -19,6 +19,7 @@ This command restores the window to the previously saved position. Before this c
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL + 9
+- Default Shortcut Key (Mac): ⌘9
 
 ## Plug-in Command ID
 

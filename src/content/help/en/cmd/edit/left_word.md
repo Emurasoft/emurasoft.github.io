@@ -17,6 +17,7 @@ and moves the cursor to the beginning of the previous word in the current line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+LEFT ARROW
+- Default Keyboard Shortcut (Mac): ⌥←
 
 ## Plug-in Command ID
 

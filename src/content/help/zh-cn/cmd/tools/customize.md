@@ -16,6 +16,7 @@
 - 工具栏: ![当前配置属性按钮](../../images/properties.webp)
 - 状态栏: 无
 - 默认快捷键: ALT+ENTER
+- 默认快捷键 (Mac): ⌥⌘,
 
 ## 插件命令ID
 

@@ -17,6 +17,7 @@ Switches to the document to the left of the current open document on the tab bar
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL + SHIFT + F6
+- Default Shortcut Key (Mac): ⇧⌘[, ⇧⌘F6
 
 ## Plug-in Command ID
 

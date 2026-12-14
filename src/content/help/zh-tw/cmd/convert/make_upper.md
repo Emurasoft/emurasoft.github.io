@@ -15,6 +15,7 @@
 - 工具列: ![大寫](../../images/make_upper.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+SHIFT+U
+- 預設捷徑 (Mac): ⇧⌘U
 
 ## 外掛程式命令ID
 

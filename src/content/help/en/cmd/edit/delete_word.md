@@ -16,6 +16,7 @@ Deletes any text at the cursor position between two white space characters. This
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+DELETE
+- Default Keyboard Shortcut (Mac): ⌥⇧⌦
 
 ## Plug-in Command ID
 

@@ -1,4 +1,4 @@
-# Central European Font command
+# Central European Font command {{win}}
 ## Summary
 
 Displays text in a Central European font.

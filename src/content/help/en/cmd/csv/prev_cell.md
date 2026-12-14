@@ -15,6 +15,7 @@ Jumps to the previous cell in CSV mode.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+SHIFT+LEFT ARROW
+- Default Keyboard Shortcut (Mac): ⌃⌥←
 
 ## Plug-in Command ID
 

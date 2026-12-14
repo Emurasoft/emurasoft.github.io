@@ -15,6 +15,7 @@
 - 工具列: ![開始/停止巨集記錄](../../images/quickmacrorecord.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+SHIFT+R
+- 預設捷徑 (Mac): ⌃⇧R
 
 ## 外掛程式命令ID
 

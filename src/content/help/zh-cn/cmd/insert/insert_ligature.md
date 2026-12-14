@@ -15,6 +15,7 @@
 - 工具栏: ![插入合字](../../images/insert_ligature.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+7
+- 默认快捷键 (Mac): 无
 
 ## 插件命令ID
 

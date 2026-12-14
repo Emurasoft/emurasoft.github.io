@@ -1,4 +1,4 @@
-# Japanese Font command
+# Japanese Font command {{win}}
 ## Summary
 
 Displays text in a Japanese font.

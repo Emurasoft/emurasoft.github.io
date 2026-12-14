@@ -18,6 +18,7 @@ number in question.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: F10
+- Default Keyboard Shortcut (Mac): ⌃⌘J, F10
 
 ## Plug-in Command ID
 

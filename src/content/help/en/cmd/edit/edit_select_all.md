@@ -16,6 +16,7 @@ Selects all characters in the current document.
 - Toolbar: ![Select All](../../images/edit_select_all.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+A
+- Default Keyboard Shortcut (Mac): ⌘A
 
 ## Plug-in Command ID
 

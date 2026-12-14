@@ -15,6 +15,7 @@
 - 工具栏: ![设置或清除书签](../../images/bookmarktoggle.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+F2
+- 默认快捷键 (Mac): ⌘F2
 
 ## 插件命令ID
 

@@ -18,6 +18,7 @@
 - 工具列: ![貼上按鈕](../../images/paste.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+V 或 Shift+Insert
+- 預設捷徑 (Mac): ⌘V
 
 ## 外掛程式命令ID
 

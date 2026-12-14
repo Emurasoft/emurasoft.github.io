@@ -18,6 +18,7 @@
 - 工具栏: ![保存并关闭按钮](../../images/filesaveexit.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+E
+- 默认快捷键 (Mac): ⌃⌘W
 
 ## 插件命令ID
 

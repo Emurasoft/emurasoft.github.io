@@ -1,4 +1,4 @@
-# Main Menu command
+# Main Menu command {{win}}
 
 ## Summary
 

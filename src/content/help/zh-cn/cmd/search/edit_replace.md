@@ -15,6 +15,7 @@
 - 工具栏: ![替换](../../images/edit_replace.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+H
+- 默认快捷键 (Mac): ⌥⌘F
 
 ## 插件命令ID
 

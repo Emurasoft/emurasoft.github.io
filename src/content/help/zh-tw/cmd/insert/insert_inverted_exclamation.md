@@ -15,6 +15,7 @@
 - 工具列: ![插入倒轉的驚嘆號](../../images/insert_inverted_exclamation.webp)
 - 狀態列: 無
 - 預設鍵盤快速鍵: ALT+CTRL+SHIFT+1
+- 預設鍵盤快速鍵 (Mac): 無
 
 ## 外掛程式命令ID
 

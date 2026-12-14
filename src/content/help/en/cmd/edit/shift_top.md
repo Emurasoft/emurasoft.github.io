@@ -16,6 +16,7 @@ Extends the selection to the top of the document.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+HOME
+- Default Keyboard Shortcut (Mac): ⇧⌘↑, ⇧⌘Home
 
 ## Plug-in Command ID
 

@@ -16,6 +16,7 @@ Removes all window splits from the current document.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: SHIFT+F12
+- Default Shortcut Key (Mac): ⇧F12
 
 ## Plug-in Command ID
 

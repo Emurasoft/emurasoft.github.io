@@ -16,6 +16,7 @@ Moves the cursor to the opposite end of the selection (i.e., if the cursor is cu
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: Shift + F8
+- Default Keyboard Shortcut (Mac): ⇧F8
 
 ## Plug-in Command ID
 

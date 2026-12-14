@@ -16,6 +16,7 @@ Cuts the selected text and moves it to the Clipboard. After this command, you ca
 - Toolbar: ![Cut button](../../images/cut.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+X or SHIFT+DELETE
+- Default Keyboard Shortcut (Mac): ⌘X
 
 ## Plug-in Command ID
 

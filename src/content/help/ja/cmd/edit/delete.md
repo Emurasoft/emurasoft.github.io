@@ -15,6 +15,7 @@
 - ツール バー: ![削除ボタン](../../images/delete.webp)
 - ステータス バー: なし
 - 既定のショートカット: Shift+Backspace または Delete
+- 既定のショートカット (Mac): ⌦, ⌃D
 
 ## プラグイン コマンド ID
 

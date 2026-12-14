@@ -18,6 +18,7 @@ previous line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+LEFT ARROW
+- Default Keyboard Shortcut (Mac): ⇧←
 
 ## Plug-in Command ID
 

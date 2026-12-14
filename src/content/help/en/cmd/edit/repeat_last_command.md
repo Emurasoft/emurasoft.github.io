@@ -15,6 +15,7 @@ Repeats the last run command.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+Shift+G
+- Default Shortcut Key (Mac): ⇧⌘R
 
 ## Plug-in Command ID
 

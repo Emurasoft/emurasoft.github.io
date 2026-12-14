@@ -17,6 +17,7 @@ multiple lines are selected, this command is equivalent to the
 - Toolbar: ![Increase Line Indent](../../images/indent.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
+- Default Keyboard Shortcut (Mac): ⌘]
 
 ## Plug-in Command ID
 

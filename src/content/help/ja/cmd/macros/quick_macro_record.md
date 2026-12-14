@@ -15,6 +15,7 @@
 - ツール バー: ![マクロの記録/停止](../../images/quickmacrorecord.webp)
 - ステータス バー: なし
 - 既定のショートカット: Ctrl+Shift+R
+- 既定のショートカット (Mac): ⌃⇧R
 
 ## プラグイン コマンド ID
 

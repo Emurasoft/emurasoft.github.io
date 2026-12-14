@@ -16,6 +16,7 @@ I, O, U or Y.
 - Toolbar: ![Insert Diaeresis](../../images/insert_diaeresis.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL + SHIFT + ;
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

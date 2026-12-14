@@ -15,6 +15,7 @@ Moves the cursor to the start of the next logical line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+PAGE DOWN
+- Default Keyboard Shortcut (Mac): ⌘Page Down
 
 ## Plug-in Command ID
 

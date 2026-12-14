@@ -1,6 +1,6 @@
 # Using Command Line Options
 
-Command line options can be specified in the Run dialog box on the Start menu or a Command Prompt window.
+Command line options can be specified in the Run dialog box on the Start menu or a Command Prompt window. On a Mac, the same options are used with the `emeditor` command in Terminal; see [To Use the emeditor Command in Terminal](../mac/mac_commandline).
 
 ## Syntax
 

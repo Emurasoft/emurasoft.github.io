@@ -17,6 +17,7 @@ for the time and date can be configured in Windows by selecting the **Regional &
 - Toolbar: ![Date and Time](../../images/insert_date.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+F5
+- Default Keyboard Shortcut (Mac): ⇧F5
 
 ## Plug-in Command ID
 

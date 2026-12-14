@@ -16,6 +16,7 @@ Shows the Clipboard history.
 - Toolbar: ![Show Clipboard History](../../images/clipboard_history.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+V, CTRL+SHIFT+INSERT
+- Default Keyboard Shortcut (Mac): ⇧⌘V
 
 ## Plug-in Command ID
 

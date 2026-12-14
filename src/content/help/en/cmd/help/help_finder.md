@@ -16,6 +16,7 @@ Opens the EmEditor Help module, and allows you to browse or search Help topics.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+F1
+- Default Shortcut Key (Mac): ⌘?, ⌘F1
 
 ## Plug-in Command ID
 

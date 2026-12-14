@@ -16,6 +16,7 @@ become Ä, and λ will become Λ.
 - Toolbar: ![Uppercase](../../images/make_upper.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+U
+- Default Keyboard Shortcut (Mac): ⇧⌘U
 
 ## Plug-in Command ID
 

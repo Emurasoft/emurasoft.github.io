@@ -19,6 +19,7 @@ previous word.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+LEFT ARROW
+- Default Keyboard Shortcut (Mac): ⌥⇧←
 
 ## Plug-in Command ID
 

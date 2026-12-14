@@ -16,6 +16,7 @@ Extends the vertical selection one character to the left.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+LEFT ARROW
+- Default Keyboard Shortcut (Mac): ⌃⇧←
 
 ## Plug-in Command ID
 

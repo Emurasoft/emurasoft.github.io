@@ -17,6 +17,7 @@ to the [**Tab Left or Decrease Line Indent** command](../edit/shift_tab).
 - Toolbar: ![Decrease Line Indent](../../images/unindent.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT + TAB
+- Default Keyboard Shortcut (Mac): ⌘[
 
 ## Plug-in Command ID
 

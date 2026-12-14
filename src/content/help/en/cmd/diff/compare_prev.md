@@ -15,6 +15,7 @@ Jumps to the previous difference when in comparison mode.
 - Toolbar: ![Previous Change](../../images/compare_prev.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+F7
+- Default Keyboard Shortcut (Mac): ⌃⌘↑, ⇧F7
 
 ## Plug-in Command ID
 

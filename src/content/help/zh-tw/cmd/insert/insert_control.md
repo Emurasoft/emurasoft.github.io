@@ -16,6 +16,7 @@
 - 工具列: ![插入特殊字元](../../images/insertcontrol.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL + SHIFT + I
+- 預設捷徑 (Mac): ⇧⌘I
 
 ## 外掛程式命令ID
 

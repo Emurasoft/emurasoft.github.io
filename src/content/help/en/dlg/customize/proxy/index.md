@@ -1,4 +1,4 @@
-# Proxy page
+# Proxy page {{win}}
 
 The **Proxy** page allows you to customize settings related to the proxy connection. EmEditor will use the proxy settings on this page to connect to `support.emeditor.com` via HTTP and HTTPS. If you installed ChatAI, these proxy settings will be used to connect to AI services.
 

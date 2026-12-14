@@ -15,6 +15,7 @@
 - 工具栏: ![插入版权符](../../images/insert_copyright.webp)
 - 状态栏: 无
 - 默认快捷键: ALT+CTRL+C
+- 默认快捷键 (Mac): 无
 
 ## 插件命令ID
 

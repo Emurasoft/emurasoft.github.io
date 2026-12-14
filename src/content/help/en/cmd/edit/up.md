@@ -16,6 +16,7 @@ Moves the cursor up one line. Equivalent to pushing the UP ARROW key once.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: UP ARROW
+- Default Keyboard Shortcut (Mac): ↑, ⌃P
 
 ## Plug-in Command ID
 

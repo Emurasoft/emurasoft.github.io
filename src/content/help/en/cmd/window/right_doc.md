@@ -16,6 +16,7 @@ Switches to the document to the right of the current open document on the tab ba
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL + F6
+- Default Shortcut Key (Mac): ⇧⌘], ⌘F6
 
 ## Plug-in Command ID
 

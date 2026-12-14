@@ -15,6 +15,7 @@
 - 工具栏: 无
 - 状态栏: 无
 - 默认快捷键: SHIFT+PAGE DOWN
+- 默认快捷键 (Mac): ⇧Page Down
 
 ## 插件命令ID
 

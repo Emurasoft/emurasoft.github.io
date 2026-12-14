@@ -16,6 +16,7 @@
 - 工具栏: ![保存并全部关闭按钮](../../images/saveexitall.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+E
+- 默认快捷键 (Mac): ⌃⌥⌘W
 
 ## 插件命令ID
 

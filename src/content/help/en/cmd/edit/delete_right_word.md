@@ -18,6 +18,7 @@ This command does delete white space.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+DELETE
+- Default Keyboard Shortcut (Mac): ⌥⌦
 
 ## Plug-in Command ID
 

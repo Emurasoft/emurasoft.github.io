@@ -15,6 +15,7 @@
 - 工具栏: ![插入下加符](../../images/insert_cedilla.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL + ,
+- 默认快捷键 (Mac): 无
 
 ## 插件命令ID
 

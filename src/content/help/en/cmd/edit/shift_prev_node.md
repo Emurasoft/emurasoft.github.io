@@ -15,6 +15,7 @@ Extends the selection to the previous node while outlining is displayed. A plug-
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: Alt+Shift+Up
+- Default Keyboard Shortcut (Mac): ⌃⌥⇧↑
 
 ## Plug-in Command ID
 

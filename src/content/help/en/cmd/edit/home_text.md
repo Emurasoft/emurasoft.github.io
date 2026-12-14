@@ -18,6 +18,7 @@ first non-white space character.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: HOME
+- Default Keyboard Shortcut (Mac): Home
 
 ## Plug-in Command ID
 

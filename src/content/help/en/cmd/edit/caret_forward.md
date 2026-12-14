@@ -16,6 +16,7 @@ Moves the cursor to the next position.
 ![Forward button](../../images/emeditor12_forward_button.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT + RIGHT
+- Default Keyboard Shortcut (Mac): ⌃⇧-
 
 ## Plug-in Command ID
 

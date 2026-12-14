@@ -23,6 +23,7 @@ this command on the menu.
 - Toolbar: ![Run Macro](../../images/quickmacrorun.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+P
+- Default Shortcut Key (Mac): ⌃⇧P
 
 ## Plug-in Command ID
 

@@ -23,6 +23,7 @@ If the document is in Fast View mode and has edits, EmEditor asks whether to mer
 - Toolbar: ![Save button](../../images/filesave.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+S
+- Default Shortcut Key (Mac): ⌘S
 
 ## Plug-in Command ID
 

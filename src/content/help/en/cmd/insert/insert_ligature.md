@@ -16,6 +16,7 @@ or a sharp s (ß) by typing s.
 - Toolbar: ![Insert Ligature](../../images/insert_ligature.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+7
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

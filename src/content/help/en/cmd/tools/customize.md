@@ -18,6 +18,7 @@ various options for the current configuration.
 - Toolbar: ![Properties for Current Configuration](../../images/properties.webp)
 - Status Bar: None
 - Default Shortcut Key: ALT+ENTER
+- Default Shortcut Key (Mac): ⌥⌘,
 
 ## Plug-in Command ID
 

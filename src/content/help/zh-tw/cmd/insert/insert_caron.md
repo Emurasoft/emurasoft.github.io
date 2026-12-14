@@ -15,6 +15,7 @@
 - 工具列: ![插入變音符號](../../images/insert_caron.webp)
 - 狀態列: 無
 - 預設捷徑: ALT+SHIFT+6
+- 預設捷徑 (Mac): 無
 
 ## 外掛程式命令ID
 

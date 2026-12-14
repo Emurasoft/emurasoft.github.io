@@ -18,6 +18,7 @@ to control the split position. Click to set the split to a fixed position
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+F12
+- Default Shortcut Key (Mac): ⌘F12
 
 ## Plug-in Command ID
 

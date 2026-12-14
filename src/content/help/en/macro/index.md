@@ -2,6 +2,8 @@
 
 ## Overview
 
+This reference describes the macros of EmEditor for Windows. EmEditor for Mac runs the same JavaScript macros; see [Macros on a Mac](../howto/mac/mac_macros) for the differences.
+
 ```{toctree}
 :maxdepth: 1
 features/index

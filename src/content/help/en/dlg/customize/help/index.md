@@ -1,12 +1,12 @@
 # Help page
 
-The **Help** page allows you to customize settings related to Help.
+The **Help** page allows you to customize settings related to Help. EmEditor for Mac always uses the online help.
 
-## Online help (Internet connection required) radio button
+## Online help (Internet connection required) radio button {{win}}
 
 Displays Online Help.
 
-## Local help (requires the help file to be installed) radio button
+## Local help (requires the help file to be installed) radio button {{win}}
 
 Displays Local Help.
 

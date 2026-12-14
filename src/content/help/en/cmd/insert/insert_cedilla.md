@@ -15,6 +15,7 @@ After selecting this command, Insert a cedilla (ç or Ç) at the cursor by typin
 - Toolbar: ![Insert Cedilla](../../images/insert_cedilla.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL + ,
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

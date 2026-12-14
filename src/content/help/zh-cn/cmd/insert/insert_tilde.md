@@ -15,6 +15,7 @@
 - 工具栏: ![插入波形符](../../images/insert_tilde.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+\`
+- 默认快捷键 (Mac): 无
 
 ## 插件命令ID
 

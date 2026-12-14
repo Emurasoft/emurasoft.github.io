@@ -15,6 +15,7 @@
 - 工具栏: ![插入倒转的感叹号](../../images/insert_inverted_exclamation.webp)
 - 状态栏: 无
 - 默认快捷键: ALT+CTRL+SHIFT+1
+- 默认快捷键 (Mac): 无
 
 ## 插件命令ID
 

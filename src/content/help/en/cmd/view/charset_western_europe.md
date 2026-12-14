@@ -1,4 +1,4 @@
-# Western European Font command
+# Western European Font command {{win}}
 ## Summary
 
 Displays text in a Western European font.

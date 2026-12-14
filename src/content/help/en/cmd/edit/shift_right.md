@@ -17,6 +17,7 @@ of a line, this command moves the selection to the start of the next line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+RIGHT ARROW
+- Default Keyboard Shortcut (Mac): ⇧→
 
 ## Plug-in Command ID
 

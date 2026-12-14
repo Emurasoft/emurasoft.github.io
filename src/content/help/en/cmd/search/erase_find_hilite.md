@@ -17,6 +17,7 @@ document.
 ![Clear Find Highlight](../../images/erasefindhilite.webp)
 - Status Bar: None
 - Default Shortcut Key: ALT+F3
+- Default Shortcut Key (Mac): ⌥F3
 
 ## Plug-in Command ID
 

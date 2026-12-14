@@ -16,6 +16,7 @@
 ![查找上一个按钮](../../images/editrepeatback.webp)
 - 状态栏: 无
 - 默认快捷键: SHIFT+F3
+- 默认快捷键 (Mac): ⇧⌘G, ⇧F3
 
 ## 插件命令ID
 

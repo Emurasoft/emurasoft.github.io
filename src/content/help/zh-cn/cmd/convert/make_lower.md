@@ -16,6 +16,7 @@
 - 工具栏: ![小写](../../images/make_lower.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+U
+- 默认快捷键 (Mac): ⌘U
 
 ## 插件命令ID
 

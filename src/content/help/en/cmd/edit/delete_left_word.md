@@ -18,6 +18,7 @@ This command does not delete white space before a word.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+BACKSPACE
+- Default Keyboard Shortcut (Mac): ⌥⌫
 
 ## Plug-in Command ID
 

@@ -18,6 +18,7 @@ will start replacing the specified string.
 - Toolbar: ![Replace](../../images/edit_replace.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+H
+- Default Shortcut Key (Mac): ⌥⌘F
 
 ## Plug-in Command ID
 

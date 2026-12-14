@@ -16,6 +16,7 @@ Extends the vertical selection one character to the right.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+RIGHT ARROW
+- Default Keyboard Shortcut (Mac): ⌃⇧→
 
 ## Plug-in Command ID
 

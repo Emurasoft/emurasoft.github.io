@@ -1,6 +1,6 @@
 # Installation and Registration Guide
 
-EmEditor can be installed and registered in several ways. Choose the method that matches your environment, and follow the steps in that section.
+EmEditor can be installed and registered in several ways. Choose the method that matches your environment, and follow the steps in that section. This page is about EmEditor for Windows; for a Mac, see [EmEditor for Mac](../mac/index) and [To Register EmEditor for Mac](../mac/mac_registration).
 
 | Method | Deployment type | Updates | Intended for |
 |---|---|---|---|

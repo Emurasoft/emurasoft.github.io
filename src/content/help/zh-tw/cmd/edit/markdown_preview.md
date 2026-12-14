@@ -15,6 +15,7 @@
 - 工具列: ![Markdown/HTML 預覽](../../images/plugin_webpreview.webp)
 - 狀態列: 無
 - 預設快速鍵: 無
+- 預設快速鍵 (Mac): ⌥⌘P
 
 ## 外掛程式命令 ID
 

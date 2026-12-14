@@ -16,6 +16,7 @@ Deletes the selected lines or one logical line at the cursor.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+L
+- Default Keyboard Shortcut (Mac): ⇧⌘L
 
 ## Plug-in Command ID
 

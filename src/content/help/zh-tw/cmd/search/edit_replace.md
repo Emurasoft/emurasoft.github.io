@@ -15,6 +15,7 @@
 - 工具列: ![取代](../../images/edit_replace.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+H
+- 預設捷徑 (Mac): ⌥⌘F
 
 ## 外掛程式命令ID
 

@@ -18,6 +18,7 @@
 - 工具列: ![多檔取代](../../images/replaceinfiles.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+SHIFT+H
+- 預設捷徑 (Mac): ⌥⇧⌘F
 
 ## 外掛程式命令ID
 

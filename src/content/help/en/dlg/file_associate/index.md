@@ -1,4 +1,4 @@
-# Associate with EmEditor dialog box
+# Associate with EmEditor dialog box {{win}}
 
 This dialog box appears when the [**Associate with EmEditor** command](../../cmd/tools/file_associate), or the **Associate with EmEditor** button on the [**File** page](../customize/file/index) of the [**Customize** dialog box](../customize/index) is selected. You can associate file extensions with EmEditor. This dialog box is available only when logged on with the Administrative privileges.
 

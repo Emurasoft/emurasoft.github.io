@@ -15,6 +15,7 @@
 - 工具列: ![選取所有符合結果](../../images/select_all_occurrences.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+Shift+A
+- 預設捷徑 (Mac): ⇧⌘A
 
 ## 外掛程式命令ID
 

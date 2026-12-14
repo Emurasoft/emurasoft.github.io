@@ -15,6 +15,7 @@
 - 工具列: ![列印按鈕](../../images/fileprint.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+P
+- 預設捷徑 (Mac): ⌘P
 
 ## 外掛程式命令ID
 

@@ -15,6 +15,7 @@ Edits the current cell in the CSV document.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: F2 (Cell Selection Mode Only)
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

@@ -17,6 +17,7 @@ After selecting this command, insert a character with an acute accent mark (á, 
 - Toolbar: ![Insert Acute](../../images/insert_acute.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+'
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

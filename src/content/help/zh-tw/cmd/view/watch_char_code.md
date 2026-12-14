@@ -16,6 +16,7 @@
 - 工具列: ![字元碼值](../../images/watch_char_code.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+I
+- 預設捷徑 (Mac): ⌘I
 
 ## 外掛程式命令ID
 

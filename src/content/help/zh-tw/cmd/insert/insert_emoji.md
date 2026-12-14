@@ -15,6 +15,7 @@
 - 工具列: ![插入表情符號](../../images/insert_emoji.webp)
 - 狀態列: 無
 - 預設捷徑: 無
+- 預設捷徑 (Mac): ⌃⌘Space
 
 ## 外掛程式命令ID
 

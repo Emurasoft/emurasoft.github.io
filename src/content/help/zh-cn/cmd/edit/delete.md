@@ -16,6 +16,7 @@
 - 工具栏: ![删除按钮](../../images/delete.webp)
 - 状态栏: 无
 - 默认快捷键: SHIFT+BACKSPACE 或 DELETE
+- 默认快捷键 (Mac): ⌦, ⌃D
 
 ## 插件命令ID
 

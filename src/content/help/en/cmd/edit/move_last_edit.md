@@ -16,6 +16,7 @@ Moves the cursor back to the position where the most recent editing occurred in 
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL + SHIFT + Z
+- Default Keyboard Shortcut (Mac): ⌥⌘Z
 
 ## Plug-in Command ID
 

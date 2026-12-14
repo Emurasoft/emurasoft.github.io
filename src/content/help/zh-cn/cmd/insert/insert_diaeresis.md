@@ -16,6 +16,7 @@ I，O，U 或 Y。
 - 工具栏: ![插入分音符](../../images/insert_diaeresis.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL + SHIFT + ;
+- 默认快捷键 (Mac): 无
 
 ## 插件命令ID
 

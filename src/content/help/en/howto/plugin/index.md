@@ -2,6 +2,8 @@
 
 How to...
 
+In EmEditor for Mac, the plug-ins that come with EmEditor are built in, and plug-ins of other makers cannot be added. See [Differences Between EmEditor for Windows and EmEditor for Mac](../mac/mac_differences).
+
 ```{toctree}
 :maxdepth: 1
 plugin_commit_list

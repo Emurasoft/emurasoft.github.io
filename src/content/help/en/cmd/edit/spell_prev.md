@@ -15,6 +15,7 @@ Jumps to previous misspelling in this document.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+M
+- Default Keyboard Shortcut (Mac): ⌥⌘;
 
 ## Plug-in Command ID
 

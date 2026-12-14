@@ -17,6 +17,7 @@ vertical scroll position.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+PAGE UP
+- Default Keyboard Shortcut (Mac): ⌃⌥Page Up
 
 ## Plug-in Command ID
 

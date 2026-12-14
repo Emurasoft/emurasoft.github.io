@@ -17,6 +17,7 @@ that is set by the [**Find Next Unicode** command](find_next_unicode) or [**Find
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: ALT+F9
+- Default Shortcut Key (Mac): ⌥F9
 
 ## Plug-in Command ID
 

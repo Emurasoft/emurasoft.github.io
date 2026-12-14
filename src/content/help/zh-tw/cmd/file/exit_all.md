@@ -16,6 +16,7 @@
 - 工具列: ![全部關閉](../../images/exitall.webp)
 - 狀態列: 無
 - 預設捷徑: ALT+SHIFT+X
+- 預設捷徑 (Mac): ⌥⌘W
 
 ## 外掛程式命令ID
 

@@ -15,6 +15,7 @@
 - 工具栏: ![Markdown/HTML 预览](../../images/plugin_webpreview.webp)
 - 状态栏: 无
 - 默认快捷键: 无
+- 默认快捷键 (Mac): ⌥⌘P
 
 ## 插件命令 ID
 

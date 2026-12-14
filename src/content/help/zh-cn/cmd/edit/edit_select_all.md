@@ -16,6 +16,7 @@
 - 工具栏: ![全选](../../images/edit_select_all.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+A
+- 默认快捷键 (Mac): ⌘A
 
 ## 插件命令ID
 

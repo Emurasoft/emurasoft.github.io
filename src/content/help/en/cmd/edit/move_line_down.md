@@ -16,6 +16,7 @@ Moves the selected lines or the current line down one line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL + SHIFT + DOWN
+- Default Keyboard Shortcut (Mac): ⌥⌘]
 
 ## Plug-in Command ID
 

@@ -19,6 +19,7 @@ temporary macro to a file.
 - Toolbar: ![Start/Stop Macro Record](../../images/quickmacrorecord.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+R
+- Default Shortcut Key (Mac): ⌃⇧R
 
 ## Plug-in Command ID
 

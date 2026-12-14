@@ -15,6 +15,7 @@
 - 工具栏: ![重复行按钮](../../images/duplicateline.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+Y
+- 默认快捷键 (Mac): ⌥⇧⌘↓
 
 ## 插件命令ID
 

@@ -16,6 +16,7 @@ Moves the cursor to the start of the current logical line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+HOME
+- Default Keyboard Shortcut (Mac): ⌥↑, ⌃A
 
 ## Plug-in Command ID
 

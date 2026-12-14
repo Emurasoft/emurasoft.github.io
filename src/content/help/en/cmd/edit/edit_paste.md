@@ -21,6 +21,7 @@ is checked on the [**General** page](../../dlg/properties/general/index) of the 
 - Toolbar: ![Paste button](../../images/paste.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+V or Shift+Insert
+- Default Keyboard Shortcut (Mac): ⌘V
 
 ## Plug-in Command ID
 

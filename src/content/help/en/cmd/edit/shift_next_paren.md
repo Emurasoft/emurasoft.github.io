@@ -16,6 +16,7 @@ command will extend the selection to the corresponding closing/opening bracket.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+\]
+- Default Keyboard Shortcut (Mac): ⌃⇧]
 
 ## Plug-in Command ID
 

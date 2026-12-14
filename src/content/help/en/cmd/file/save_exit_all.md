@@ -18,6 +18,7 @@ Saves and closes all open files. This command is equivalent to the
 - Toolbar: ![Save and Close All](../../images/saveexitall.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+E
+- Default Shortcut Key (Mac): ⌃⌥⌘W
 
 ## Plug-in Command ID
 

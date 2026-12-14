@@ -15,6 +15,7 @@ Opens the **Quick Launch** window and selects the **Options** mode.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+O
+- Default Shortcut Key (Mac): ⇧⌘O
 
 ## Plug-in Command ID
 

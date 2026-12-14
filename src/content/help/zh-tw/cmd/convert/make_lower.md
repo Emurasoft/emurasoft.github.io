@@ -16,6 +16,7 @@
 - 工具列: ![小寫](../../images/make_lower.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+U
+- 預設捷徑 (Mac): ⌘U
 
 ## 外掛程式命令ID
 

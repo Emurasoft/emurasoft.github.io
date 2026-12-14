@@ -17,6 +17,7 @@ the
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+UP ARROW
+- Default Keyboard Shortcut (Mac): ⌥⌘↑
 
 ## Plug-in Command ID
 

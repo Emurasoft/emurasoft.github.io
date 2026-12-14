@@ -18,6 +18,7 @@ straight to the last bookmark of that document.
 - Toolbar: ![Previous Bookmark in Group](../../images/bookmarkprev.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+F2
+- Default Keyboard Shortcut (Mac): ⇧F2
 
 ## Plug-in Command ID
 

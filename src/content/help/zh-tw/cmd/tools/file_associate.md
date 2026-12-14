@@ -1,4 +1,4 @@
-# 關聯到 EmEditor命令
+# 關聯到 EmEditor命令 {{win}}
 
 ## 摘要
 

@@ -15,6 +15,7 @@ Toggles a bold style.
 - Toolbar: ![Bold button](../../images/bold.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+B
+- Default Keyboard Shortcut (Mac): ⌘B
 
 ## Plug-in Command ID
 

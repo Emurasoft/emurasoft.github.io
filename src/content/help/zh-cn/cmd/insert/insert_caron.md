@@ -15,6 +15,7 @@
 - 工具栏: ![插入变音符](../../images/insert_caron.webp)
 - 状态栏: 无
 - 默认快捷键: ALT+SHIFT+6
+- 默认快捷键 (Mac): 无
 
 ## 插件命令ID
 

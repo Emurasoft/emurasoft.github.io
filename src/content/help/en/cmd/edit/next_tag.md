@@ -18,6 +18,7 @@ tags, it will be placed inside at the corresponding tag.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+.
+- Default Keyboard Shortcut (Mac): ⌃.
 
 ## Plug-in Command ID
 

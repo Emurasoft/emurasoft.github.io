@@ -17,6 +17,7 @@ start of each line selected.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: TAB
+- Default Keyboard Shortcut (Mac): ⇥
 
 ## Plug-in Command ID
 

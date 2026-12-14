@@ -1,4 +1,4 @@
-# Format Selection command
+# Format Selection command {{win}}
 
 ## Summary
 

@@ -16,6 +16,7 @@ Moves the cursor to the end of the current line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: END
+- Default Keyboard Shortcut (Mac): ⌘→, End
 
 ## Plug-in Command ID
 

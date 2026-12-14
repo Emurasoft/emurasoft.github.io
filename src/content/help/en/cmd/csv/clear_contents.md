@@ -15,6 +15,7 @@ Clear the contents of the selection in the CSV document.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: **DELETE** (Cell Selection mode only)
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

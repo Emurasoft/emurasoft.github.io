@@ -1,4 +1,4 @@
-# Shortcut page
+# Shortcut page {{win}}
 
 The **Shortcut** page allows you to customize settings related to the shortcuts.
 

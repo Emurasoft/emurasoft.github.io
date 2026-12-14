@@ -1,4 +1,4 @@
-# Text Rendering page
+# Text Rendering page {{win}}
 
 The **Text Rendering** page customizes how text is rendered in the editor view. Changes are applied instantly, so that they can be previewed in the editor.
 

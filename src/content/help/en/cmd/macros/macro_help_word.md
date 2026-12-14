@@ -16,6 +16,7 @@ Finds Help topics for the selected macro keyword in EmEditor Help.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: F1
+- Default Shortcut Key (Mac): F1
 
 ## Plug-in Command ID
 

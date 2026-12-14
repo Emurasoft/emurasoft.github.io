@@ -16,6 +16,7 @@ Moves the cursor to the beginning/top of the document.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+HOME
+- Default Keyboard Shortcut (Mac): ⌘↑, ⌘Home
 
 ## Plug-in Command ID
 

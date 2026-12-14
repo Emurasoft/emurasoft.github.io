@@ -15,6 +15,7 @@ After selecting this command, Insert a character with a macron (ā, ē, ī, ō, 
 - Toolbar: ![Insert Macron](../../images/insert_macron.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT + -
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

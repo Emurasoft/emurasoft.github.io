@@ -15,6 +15,7 @@ Shows a popup menu showing the [**Select** **Specified Configuration** command](
 the arrow)
 - Status Bar: (double-click on configuration name)
 - Default Shortcut Key: SHIFT + F11
+- Default Shortcut Key (Mac): ⇧F11
 
 ## Plug-in Command ID
 

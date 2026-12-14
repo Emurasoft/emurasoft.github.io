@@ -16,6 +16,7 @@
 ![后退按钮](../../images/emeditor12_back_button.webp)
 - 状态栏: 无
 - 默认快捷键: ALT + LEFT
+- 默认快捷键 (Mac): ⌃-
 
 ## 插件命令ID
 

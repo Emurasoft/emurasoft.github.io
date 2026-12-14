@@ -17,6 +17,7 @@ left of the cursor if no text is selected.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: Backspace
+- Default Keyboard Shortcut (Mac): ⌫, ⌃H
 
 ## Plug-in Command ID
 

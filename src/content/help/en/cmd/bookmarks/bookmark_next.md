@@ -18,6 +18,7 @@ the first bookmark of that document.
 - Toolbar: ![Next Bookmark in Group](../../images/bookmarknext.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: F2
+- Default Keyboard Shortcut (Mac): F2
 
 ## Plug-in Command ID
 

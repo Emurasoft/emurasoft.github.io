@@ -15,6 +15,7 @@
 - ツール バー: ![Markdown/HTML プレビュー](../../images/plugin_webpreview.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
+- 既定のショートカット (Mac): ⌥⌘P
 
 ## プラグイン コマンド ID
 

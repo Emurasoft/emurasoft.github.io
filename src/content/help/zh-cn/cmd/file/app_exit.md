@@ -18,6 +18,7 @@
 - 工具栏: ![关闭按钮](../../images/appexit.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+F4 或 CTRL+W
+- 默认快捷键 (Mac): ⌘W
 
 ## 插件命令ID
 

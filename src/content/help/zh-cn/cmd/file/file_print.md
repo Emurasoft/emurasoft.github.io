@@ -15,6 +15,7 @@
 - 工具栏: ![打印按钮](../../images/fileprint.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+P
+- 默认快捷键 (Mac): ⌘P
 
 ## 插件命令ID
 

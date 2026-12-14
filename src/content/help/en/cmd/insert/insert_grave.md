@@ -18,6 +18,7 @@ by typing \`; or a double quotation mark (“) by typing ".
 - Toolbar: ![Insert Grave](../../images/insert_grave.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+\`
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

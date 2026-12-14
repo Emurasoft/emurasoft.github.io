@@ -15,6 +15,7 @@
 - 工具列: ![插入商標符](../../images/insert_trademark.webp)
 - 狀態列: 無
 - 預設鍵盤快速鍵: ALT+CTRL+T
+- 預設鍵盤快速鍵 (Mac): 無
 
 ## 外掛程式命令ID
 

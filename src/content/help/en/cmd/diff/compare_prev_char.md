@@ -15,6 +15,7 @@ Jumps to the previous changed character when in comparison mode.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+F7
+- Default Keyboard Shortcut (Mac): ⇧⌘F7
 
 ## Plug-in Command ID
 

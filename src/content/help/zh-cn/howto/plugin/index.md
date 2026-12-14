@@ -2,6 +2,8 @@
 
 如何...
 
+在 EmEditor for Mac 中，EmEditor 附带的插件已内置，不能添加其他开发者的插件。请参阅 [EmEditor for Windows 与 EmEditor for Mac 的区别](../mac/mac_differences)。
+
 ```{toctree}
 :maxdepth: 1
 plugin_commit_list

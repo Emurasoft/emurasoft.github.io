@@ -15,6 +15,7 @@
 - 工具栏: ![减少行缩进](../../images/unindent.webp)
 - 状态栏: 无
 - 默认快捷键: SHIFT + TAB
+- 默认快捷键 (Mac): ⌘[
 
 ## 插件命令ID
 

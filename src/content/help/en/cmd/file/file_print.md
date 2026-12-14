@@ -18,6 +18,7 @@ start the printing.
 - Toolbar: ![Print button](../../images/fileprint.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+P
+- Default Shortcut Key (Mac): ⌘P
 
 ## Plug-in Command ID
 

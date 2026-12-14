@@ -16,6 +16,7 @@ When the cursor is placed at an opening/closing tag in an XML or XHTML document,
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+.
+- Default Keyboard Shortcut (Mac): ⌃⇧.
 
 ## Plug-in Command ID
 

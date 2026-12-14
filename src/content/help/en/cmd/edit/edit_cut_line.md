@@ -16,6 +16,7 @@ this command, you can place the line by moving the cursor to a different locatio
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+L
+- Default Keyboard Shortcut (Mac): ⌥⌘X
 
 ## Plug-in Command ID
 

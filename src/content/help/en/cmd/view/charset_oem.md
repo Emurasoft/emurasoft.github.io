@@ -1,4 +1,4 @@
-# OEM/DOS Font command
+# OEM/DOS Font command {{win}}
 ## Summary
 
 Displays text in an OEM/DOS font.

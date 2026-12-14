@@ -15,6 +15,7 @@ Moves the cursor to the previous node while outlining is displayed. A plug-in fo
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: Alt+Up
+- Default Keyboard Shortcut (Mac): ⌃⌥↑
 
 ## Plug-in Command ID
 

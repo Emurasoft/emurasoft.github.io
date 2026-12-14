@@ -18,6 +18,7 @@
 - 工具列: ![關閉按鈕](../../images/appexit.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+F4 或 CTRL+W
+- 預設捷徑 (Mac): ⌘W
 
 ## 外掛程式命令ID
 

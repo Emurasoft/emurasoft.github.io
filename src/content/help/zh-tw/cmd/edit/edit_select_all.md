@@ -15,6 +15,7 @@
 - 工具列: ![全選](../../images/edit_select_all.webp)
 - 狀態列: 無
 - 預設鍵盤快速鍵: CTRL+A
+- 預設鍵盤快速鍵 (Mac): ⌘A
 
 ## 外掛程式命令ID
 

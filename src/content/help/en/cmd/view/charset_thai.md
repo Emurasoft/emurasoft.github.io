@@ -1,4 +1,4 @@
-# Thai Font command
+# Thai Font command {{win}}
 ## Summary
 
 Displays text in a Thai font.

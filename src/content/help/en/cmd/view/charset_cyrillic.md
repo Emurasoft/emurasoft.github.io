@@ -1,4 +1,4 @@
-# Cyrillic Font command
+# Cyrillic Font command {{win}}
 ## Summary
 
 Displays text in a Cyrillic font.

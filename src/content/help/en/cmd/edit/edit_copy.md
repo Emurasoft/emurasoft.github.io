@@ -16,6 +16,7 @@ Copies the selected text and moves it to the Clipboard. After this command, you 
 - Toolbar: ![Copy button](../../images/copy.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+C or CTRL+INSERT
+- Default Keyboard Shortcut (Mac): ⌘C
 
 ## Plug-in Command ID
 

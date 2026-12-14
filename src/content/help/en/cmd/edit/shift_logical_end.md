@@ -16,6 +16,7 @@ Extends the selection to the end of the current logical line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+SHIFT+END
+- Default Keyboard Shortcut (Mac): ⌥⇧↓
 
 ## Plug-in Command ID
 

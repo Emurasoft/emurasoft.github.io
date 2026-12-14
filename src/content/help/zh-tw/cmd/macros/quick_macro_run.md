@@ -15,6 +15,7 @@
 - 工具列: ![執行巨集](../../images/quickmacrorun.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+SHIFT+P
+- 預設捷徑 (Mac): ⌃⇧P
 
 ## 外掛程式命令ID
 

@@ -16,6 +16,7 @@
 ![尋找上一個](../../images/editrepeatback.webp)
 - 狀態列: 無
 - 預設捷徑: SHIFT+F3
+- 預設捷徑 (Mac): ⇧⌘G, ⇧F3
 
 ## 外掛程式命令ID
 

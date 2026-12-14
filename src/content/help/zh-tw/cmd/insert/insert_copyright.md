@@ -15,6 +15,7 @@
 - 工具列: ![插入版權符](../../images/insert_copyright.webp)
 - 狀態列: 無
 - 預設鍵盤快速鍵: ALT+CTRL+C
+- 預設鍵盤快速鍵 (Mac): 無
 
 ## 外掛程式命令ID
 

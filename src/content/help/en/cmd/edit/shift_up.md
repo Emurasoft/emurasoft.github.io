@@ -16,6 +16,7 @@ Extends the selection up one line. If no text is selected, this command will sel
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: Shift+UP ARROW
+- Default Keyboard Shortcut (Mac): ⇧↑
 
 ## Plug-in Command ID
 

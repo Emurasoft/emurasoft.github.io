@@ -15,6 +15,7 @@ Inserts a trademark symbol (™) at the cursor.
 - Toolbar: ![Insert Trademark](../../images/insert_trademark.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+T
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

@@ -16,6 +16,7 @@ Extends the selection to the bottom of the file.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+END
+- Default Keyboard Shortcut (Mac): ⇧⌘↓, ⇧⌘End
 
 ## Plug-in Command ID
 

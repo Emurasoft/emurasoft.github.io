@@ -35,6 +35,7 @@ file will be the encoding displayed in the status bar.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: SHIFT+F9
+- Default Shortcut Key (Mac): ⇧F9
 
 ## Plug-in Command ID
 

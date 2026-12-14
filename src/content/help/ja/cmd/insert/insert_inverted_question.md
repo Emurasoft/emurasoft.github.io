@@ -15,6 +15,7 @@
 - ツール バー: ![逆立ち疑問符を挿入](../../images/insert_inverted_question.webp)
 - ステータス バー: なし
 - 既定のショートカット: Alt+Ctrl+Shift+/
+- 既定のショートカット (Mac): なし
 
 ## プラグイン コマンド ID
 

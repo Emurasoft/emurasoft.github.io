@@ -15,6 +15,7 @@ Opens the **Quick Launch** window and selects the **Commands** mode.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+C
+- Default Shortcut Key (Mac): ⇧⌘C
 
 ## Plug-in Command ID
 

@@ -1,4 +1,4 @@
-# Display Tray Icon command
+# Display Tray Icon command {{win}}
 
 ## Summary
 

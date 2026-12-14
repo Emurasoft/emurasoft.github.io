@@ -15,6 +15,7 @@ Inserts a copyright symbol (©) at the cursor.
 - Toolbar: ![Insert Copyright](../../images/insert_copyright.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+C
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

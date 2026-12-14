@@ -16,6 +16,7 @@ Displays a popup menu to set the custom bar options.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: ALT+.
+- Default Shortcut Key (Mac): ⌥⌘.
 
 ## Plug-in Command ID
 

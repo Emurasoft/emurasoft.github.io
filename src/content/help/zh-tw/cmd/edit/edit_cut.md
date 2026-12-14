@@ -15,6 +15,7 @@
 - 工具列: ![剪下按鈕](../../images/cut.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+X 或 SHIFT+DELETE
+- 預設捷徑 (Mac): ⌘X
 
 ## 外掛程式命令ID
 

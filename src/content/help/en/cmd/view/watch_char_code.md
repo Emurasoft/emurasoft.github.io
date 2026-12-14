@@ -16,6 +16,7 @@ This command displays the [**Character Code Value** dialog box](../../dlg/charac
 - Toolbar: ![Character Code Value](../../images/watch_char_code.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+I
+- Default Shortcut Key (Mac): ⌘I
 
 ## Plug-in Command ID
 

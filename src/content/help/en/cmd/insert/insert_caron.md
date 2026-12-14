@@ -15,6 +15,7 @@ After selecting this command, Insert a character with a caron (ǎ, ǐ, ǒ, ǔ, �
 - Toolbar: ![Insert Caron](../../images/insert_caron.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+SHIFT+6
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

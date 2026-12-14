@@ -15,6 +15,7 @@
 - 工具列: ![儲存並全部關閉](../../images/saveexitall.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+SHIFT+E
+- 預設捷徑 (Mac): ⌃⌥⌘W
 
 ## 外掛程式命令ID
 

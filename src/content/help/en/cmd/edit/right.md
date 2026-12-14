@@ -18,6 +18,7 @@ Equivalent to pushing the RIGHT ARROW key once.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: RIGHT ARROW
+- Default Keyboard Shortcut (Mac): →, ⌃F
 
 ## Plug-in Command ID
 

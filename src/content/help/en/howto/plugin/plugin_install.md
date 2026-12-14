@@ -1,4 +1,4 @@
-# To Install Plug-ins
+# To Install Plug-ins {{win}}
 
 1. Download the plug-ins you want to install from the Internet. Many plug-ins
 are available from the Emurasoft Home Page.

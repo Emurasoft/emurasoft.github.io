@@ -19,6 +19,7 @@ If the Shift key is held down when this command is selected in a menu, all docum
 - Toolbar: ![Close button](../../images/appexit.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+F4 or CTRL+W
+- Default Shortcut Key (Mac): ⌘W
 
 ## Plug-in Command ID
 

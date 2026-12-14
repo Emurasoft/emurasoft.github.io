@@ -1,4 +1,4 @@
-# To Uninstall Plug-ins
+# To Uninstall Plug-ins {{win}}
 
 1. With Plug-ins that have uninstalling functions, select **Customize Plug-ins** under the **Plug-ins** menu.
 2. Select the plug-in that you want to uninstall, and click **Uninstall**.

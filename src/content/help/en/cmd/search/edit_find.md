@@ -17,6 +17,7 @@ and other options will start finding the specified string.
 - Toolbar: ![Find button](../../images/editfind.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+F
+- Default Shortcut Key (Mac): ⌘F
 
 ## Plug-in Command ID
 

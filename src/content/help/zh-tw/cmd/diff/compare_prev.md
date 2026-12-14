@@ -15,6 +15,7 @@
 - 工具列: ![上一更改](../../images/compare_prev.webp)
 - 狀態列: 無
 - 預設捷徑: SHIFT+F7
+- 預設捷徑 (Mac): ⌃⌘↑, ⇧F7
 
 ## 外掛程式命令ID
 

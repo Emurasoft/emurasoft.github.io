@@ -18,6 +18,7 @@
 - 工具栏: ![在文件中替换按钮](../../images/replaceinfiles.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+H
+- 默认快捷键 (Mac): ⌥⇧⌘F
 
 ## 插件命令ID
 

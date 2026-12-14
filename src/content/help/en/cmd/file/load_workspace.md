@@ -19,6 +19,7 @@ If the Ctrl key is held down when this command is selected in a menu, the docume
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: ALT+0
+- Default Shortcut Key (Mac): ⌥⌘0
 
 ## Plug-in Command ID
 

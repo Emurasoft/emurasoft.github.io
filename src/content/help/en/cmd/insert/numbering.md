@@ -16,6 +16,7 @@ will be displayed upon executing this command, where you can specify numbers to 
 - Toolbar: ![Numbering](../../images/numbering.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+N
+- Default Keyboard Shortcut (Mac): ⌥⌘N
 
 ## Plug-in Command ID
 

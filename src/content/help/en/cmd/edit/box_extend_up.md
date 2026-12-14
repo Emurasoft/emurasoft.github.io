@@ -16,6 +16,7 @@ Extends the vertical selection up one line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+UP ARROW
+- Default Keyboard Shortcut (Mac): ⌃⇧↑
 
 ## Plug-in Command ID
 

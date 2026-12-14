@@ -20,6 +20,7 @@ and running the [**Paste** command](edit_paste).
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+Q
+- Default Keyboard Shortcut (Mac): ⌥⌘C
 
 ## Plug-in Command ID
 

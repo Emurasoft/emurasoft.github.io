@@ -16,6 +16,7 @@
 ![取消查找高亮按钮](../../images/erasefindhilite.webp)
 - 状态栏: 无
 - 默认快捷键: ALT+F3
+- 默认快捷键 (Mac): ⌥F3
 
 ## 插件命令ID
 

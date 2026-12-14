@@ -15,6 +15,7 @@
 - 工具栏: ![单元格选择模式按钮](../../images/cell_selection_mode.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+向上键 (仅限单元格选择模式)
+- 默认快捷键 (Mac): 无
 
 ## 插件命令ID
 

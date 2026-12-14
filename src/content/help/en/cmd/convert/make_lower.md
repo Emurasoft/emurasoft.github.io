@@ -16,6 +16,7 @@ will become ä, and Λ will become λ.
 - Toolbar: ![Lowercase](../../images/make_lower.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+U
+- Default Keyboard Shortcut (Mac): ⌘U
 
 ## Plug-in Command ID
 

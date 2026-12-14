@@ -1,4 +1,4 @@
-# Search Symbols command
+# Search Symbols command {{win}}
 
 ## Summary
 
@@ -15,6 +15,7 @@ Opens the **Quick Launch** window and selects the **Symbols** mode.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+S
+- Default Shortcut Key (Mac): None
 
 ## Plug-in Command ID
 

@@ -20,6 +20,7 @@ If you want to save a titled file under the same name immediately, use the
 - Toolbar: ![Save As](../../images/save_as.webp)
 - Status Bar: None
 - Default Shortcut Key: None
+- Default Shortcut Key (Mac): ⇧⌘S
 
 ## Plug-in Command ID
 

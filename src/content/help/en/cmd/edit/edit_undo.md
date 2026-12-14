@@ -20,6 +20,7 @@ checked on the [**Edit** page](../../dlg/customize/edit/index) of the [**Customi
 - Toolbar: ![Undo button](../../images/editundo.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+Z or ALT+BACKSPACE
+- Default Keyboard Shortcut (Mac): ⌘Z
 
 ## Plug-in Command ID
 

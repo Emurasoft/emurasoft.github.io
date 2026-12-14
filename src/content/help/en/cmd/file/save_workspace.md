@@ -21,6 +21,7 @@ By default, this command saves the documents on the current virtual desktop. If 
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+0
+- Default Shortcut Key (Mac): ⌃⌘S
 
 ## Plug-in Command ID
 

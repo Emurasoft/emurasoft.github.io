@@ -15,6 +15,7 @@
 - 工具栏: ![复制按钮](../../images/copy.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+C 或 CTRL+INSERT
+- 默认快捷键 (Mac): ⌘C
 
 ## 插件命令ID
 

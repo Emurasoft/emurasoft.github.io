@@ -16,6 +16,7 @@ If you repeat this command, you can redo multiple consecutive actions.
 - Toolbar: ![Redo button](../../images/editredo.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+Y
+- Default Keyboard Shortcut (Mac): ⇧⌘Z
 
 ## Plug-in Command ID
 

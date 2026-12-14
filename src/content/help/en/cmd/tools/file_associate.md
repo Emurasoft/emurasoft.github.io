@@ -1,4 +1,4 @@
-# Associate with EmEditor command
+# Associate with EmEditor command {{win}}
 
 ## Summary
 

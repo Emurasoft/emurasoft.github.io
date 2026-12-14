@@ -20,6 +20,7 @@ of the **[Configuration Properties](../../dlg/properties/index)** dialog box.
 - Toolbar: ![Wrap by Characters](../../images/wrapbychar.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+2
+- Default Shortcut Key (Mac): ⌘2
 
 ## Plug-in Command ID
 

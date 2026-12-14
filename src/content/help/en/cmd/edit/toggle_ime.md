@@ -1,4 +1,4 @@
-# Toggle IME command
+# Toggle IME command {{win}}
 
 ## Summary
 
@@ -15,6 +15,7 @@ Enables or disables the Input Method Editor for Far East languages.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+F11
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

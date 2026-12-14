@@ -16,6 +16,7 @@ Moves the cursor to the previous position.
 ![Back button](../../images/emeditor12_back_button.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT + LEFT
+- Default Keyboard Shortcut (Mac): ⌃-
 
 ## Plug-in Command ID
 

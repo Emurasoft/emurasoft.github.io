@@ -16,6 +16,7 @@
 - 工具栏: ![运行宏按钮](../../images/quickmacrorun.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+P
+- 默认快捷键 (Mac): ⌃⇧P
 
 ## 插件命令ID
 

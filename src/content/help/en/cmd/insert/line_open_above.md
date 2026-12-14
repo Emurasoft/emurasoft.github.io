@@ -15,6 +15,7 @@ Inserts a new line above the line the cursor is currently located in.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+ENTER
+- Default Keyboard Shortcut (Mac): ⇧↩
 
 ## Plug-in Command ID
 

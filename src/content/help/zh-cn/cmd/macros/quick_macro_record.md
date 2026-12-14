@@ -16,6 +16,7 @@
 - 工具栏: ![开始/停止宏录制按钮](../../images/quickmacrorecord.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+R
+- 默认快捷键 (Mac): ⌃⇧R
 
 ## 插件命令ID
 

@@ -17,6 +17,7 @@ Shows or hides the Output Bar. The Output Bar is displayed when an external tool
 - Toolbar: ![Output Bar](../../images/view_output.webp)
 - Status Bar: None
 - Default Shortcut Key: ALT+2
+- Default Shortcut Key (Mac): ⌥⌘2
 
 ## Plug-in Command ID
 

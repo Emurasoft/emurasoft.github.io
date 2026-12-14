@@ -16,6 +16,7 @@ Unselects any selection on the current document.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ESC
+- Default Keyboard Shortcut (Mac): Esc
 
 ## Plug-in Command ID
 

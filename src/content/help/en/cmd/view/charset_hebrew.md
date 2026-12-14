@@ -1,4 +1,4 @@
-# Hebrew Font command
+# Hebrew Font command {{win}}
 ## Summary
 
 Displays text in a Hebrew font.

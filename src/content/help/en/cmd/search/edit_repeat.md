@@ -16,6 +16,7 @@ options.
 - Toolbar: ![Find Next](../../images/editrepeat.webp)
 - Status Bar: None
 - Default Shortcut Key: F3
+- Default Shortcut Key (Mac): ⌘G, F3
 
 ## Plug-in Command ID
 

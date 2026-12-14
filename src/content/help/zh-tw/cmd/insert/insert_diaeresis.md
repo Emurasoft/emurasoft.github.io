@@ -16,6 +16,7 @@ I，O，U 或 Y。
 - 工具列: ![插入分音符號](../../images/insert_diaeresis.webp)
 - 狀態列: 無
 - 預設鍵盤快速鍵: CTRL + SHIFT + ;
+- 預設鍵盤快速鍵 (Mac): 無
 
 ## 外掛程式命令ID
 

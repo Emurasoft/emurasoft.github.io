@@ -15,6 +15,7 @@
 - ツール バー: ![クリップボードの履歴を表示](../../images/clipboard_history.webp)
 - ステータス バー: なし
 - 既定のショートカット: Ctrl+Shift+V, Ctrl+Shift+Insert
+- 既定のショートカット (Mac): ⇧⌘V
 
 ## プラグイン コマンド ID
 

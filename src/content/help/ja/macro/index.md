@@ -2,6 +2,8 @@
 
 ## 概要
 
+このリファレンスは、EmEditor for Windows のマクロについて説明しています。EmEditor for Mac でも同じ JavaScript マクロを実行できます。違いについては、[Mac のマクロ](../howto/mac/mac_macros)を参照してください。
+
 ```{toctree}
 :maxdepth: 1
 features/index

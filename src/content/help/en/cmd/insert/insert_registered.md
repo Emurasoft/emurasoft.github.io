@@ -15,6 +15,7 @@ Inserts a registered symbol (®) at the cursor.
 - Toolbar: ![Insert Registered](../../images/insert_registered.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+R
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

@@ -15,6 +15,7 @@ Moves the cursor to the next node while outlining is displayed. A plug-in for ou
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: Alt+Down
+- Default Keyboard Shortcut (Mac): ⌃⌥↓
 
 ## Plug-in Command ID
 

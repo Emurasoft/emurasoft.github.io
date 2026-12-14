@@ -15,6 +15,7 @@
 - 工具栏: ![转到本组文档的上一个书签](../../images/bookmarkprev.webp)
 - 状态栏: 无
 - 默认快捷键: SHIFT+F2
+- 默认快捷键 (Mac): ⇧F2
 
 ## 插件命令ID
 

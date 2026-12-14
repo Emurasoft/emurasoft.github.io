@@ -17,6 +17,7 @@ message appears to select whether you want to save the changes or not.
 - Toolbar: ![Close All](../../images/exitall.webp)
 - Status Bar: None
 - Default Shortcut Key: ALT+SHIFT+X
+- Default Shortcut Key (Mac): ⌥⌘W
 
 ## Plug-in Command ID
 

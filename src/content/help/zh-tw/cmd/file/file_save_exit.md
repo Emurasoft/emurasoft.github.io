@@ -17,6 +17,7 @@
 - 工具列: ![儲存並關閉](../../images/filesaveexit.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+E
+- 預設捷徑 (Mac): ⌃⌘W
 
 ## 外掛程式命令ID
 

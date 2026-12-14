@@ -16,6 +16,7 @@
 - 工具列: ![切換水平分割](../../images/windowsplithorzfix.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL + -
+- 預設捷徑 (Mac): ⌥⌘-
 
 ## 外掛程式命令 ID
 

@@ -33,6 +33,7 @@ If the Shift key is held down when this command is selected in a menu, the new d
 on the arrow)
 - Status Bar: None
 - Default Shortcut Key: CTRL+N
+- Default Shortcut Key (Mac): ⌘N
 
 ## Plug-in Command ID
 

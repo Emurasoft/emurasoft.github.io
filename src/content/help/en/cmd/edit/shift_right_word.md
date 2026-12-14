@@ -18,6 +18,7 @@ after the word, this command extends the selection to the start of the next word
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+RIGHT ARROW
+- Default Keyboard Shortcut (Mac): ⌥⇧→
 
 ## Plug-in Command ID
 

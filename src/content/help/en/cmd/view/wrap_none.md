@@ -20,6 +20,7 @@ of **[Configuration Properties](../../dlg/properties/index)** dialog box.
 - Toolbar: ![No Wrap](../../images/wrapnone.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+1
+- Default Shortcut Key (Mac): ⌘1
 
 ## Plug-in Command ID
 

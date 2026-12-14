@@ -16,6 +16,7 @@ O, or a cent symbol (¢) by typing c.
 - Toolbar: ![Insert Stroke](../../images/insert_stroke.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+/
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

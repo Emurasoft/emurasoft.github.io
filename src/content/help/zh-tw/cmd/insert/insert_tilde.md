@@ -17,6 +17,7 @@
 - 工具列: ![插入波狀符號](../../images/insert_tilde.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+SHIFT+\`
+- 預設捷徑 (Mac): 無
 
 ## 外掛程式命令ID
 

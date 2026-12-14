@@ -16,6 +16,7 @@
 - 工具列: ![復原按鈕](../../images/editundo.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+Z 或 ALT+BACKSPACE
+- 預設捷徑 (Mac): ⌘Z
 
 ## 外掛程式命令ID
 

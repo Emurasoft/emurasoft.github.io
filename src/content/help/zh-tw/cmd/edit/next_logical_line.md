@@ -15,6 +15,7 @@
 - 工具列: 無
 - 狀態列: 無
 - 預設鍵盤快速鍵: CTRL+PAGE DOWN
+- 預設鍵盤快速鍵 (Mac): ⌘Page Down
 
 ## 外掛程式命令ID
 

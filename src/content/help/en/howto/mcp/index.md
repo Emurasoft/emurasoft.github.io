@@ -6,7 +6,7 @@ MCP (Model Context Protocol) lets AI apps connect to external services. EmEditor
 
 The EmEditor MCP server (MCP server name `emeditor`) lets an AI app like Claude control EmEditor. The AI can read, search, and edit documents, open and save files, use CSV tools, and run macros.
 
-The server is built into EmEditor. To start it, go to **Customize** > **AI Options** and turn on **Enable AI** and **Enable MCP Server**. It connects to EmEditor locally instead of over the internet, so EmEditor must be running for the AI app to use its tools. The server uses the standard input/output (stdio) transport, and MCP clients start it with the `emeditor-mcp` command, or with the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH. If EmEditor runs as administrator, the AI app must also run as administrator.
+The server is built into EmEditor. To start it, go to **Customize** > **AI Options** and turn on **Enable AI** and **Enable MCP Server**. It connects to EmEditor locally instead of over the internet, so EmEditor must be running for the AI app to use its tools. The server uses the standard input/output (stdio) transport, and MCP clients start it with the `emeditor-mcp` command, or with the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH. On a Mac, the command is `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`. If EmEditor for Windows runs as administrator, the AI app must also run as administrator.
 
 ## EmEditor Help Pages MCP
 
@@ -83,10 +83,10 @@ For the EmEditor Help Pages MCP server:
 For the EmEditor MCP server:
 
 - **Name**: `EmEditor`
-- **Command**: `emeditor-mcp`, or the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH
+- **Command**: `emeditor-mcp`, or the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH. On a Mac: `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`
 - **Transport protocol**: stdio
 
-The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server** turned on, and the app must run at the same elevation as EmEditor.
+The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server** turned on. On Windows, the app must run at the same elevation as EmEditor. On a Mac, the server can open only the files and folders that EmEditor may use; see [Files, Folders, and Permissions on a Mac](../mac/mac_files_permissions).
 
 ## Using the MCP server in a chat app
 

@@ -17,6 +17,7 @@ tab if the current tab is untitled and no characters have been typed. If you wis
 - Toolbar: ![Open button](../../images/fileopen.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+O
+- Default Shortcut Key (Mac): ⌘O
 
 ## Plug-in Command ID
 

@@ -15,6 +15,7 @@
 - ツール バー: ![逆立ち感嘆符を挿入](../../images/insert_inverted_exclamation.webp)
 - ステータス バー: なし
 - 既定のショートカット: Alt+Ctrl+Shift+1
+- 既定のショートカット (Mac): なし
 
 ## プラグイン コマンド ID
 

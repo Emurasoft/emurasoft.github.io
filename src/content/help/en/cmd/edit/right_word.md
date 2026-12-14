@@ -18,6 +18,7 @@ the next word in the current line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+RIGHT ARROW
+- Default Keyboard Shortcut (Mac): ⌥→
 
 ## Plug-in Command ID
 

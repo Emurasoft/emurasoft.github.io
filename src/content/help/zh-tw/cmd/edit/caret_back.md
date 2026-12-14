@@ -16,6 +16,7 @@
 ![後退按鈕](../../images/emeditor12_back_button.webp)
 - 狀態列: 無
 - 預設捷徑: ALT + LEFT
+- 預設捷徑 (Mac): ⌃-
 
 ## 外掛程式命令ID
 

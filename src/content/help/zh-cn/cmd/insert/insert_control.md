@@ -16,6 +16,7 @@
 - 工具栏: ![插入特殊字符按钮](../../images/insertcontrol.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL + SHIFT + I
+- 默认快捷键 (Mac): ⇧⌘I
 
 ## 插件命令ID
 

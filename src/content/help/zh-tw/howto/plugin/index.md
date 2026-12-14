@@ -2,6 +2,8 @@
 
 如何...
 
+在 EmEditor for Mac 中，EmEditor 隨附的外掛程式已內建，且無法添加其他開發者的外掛程式。請參見[EmEditor for Windows 與 EmEditor for Mac 的差異](../mac/mac_differences)。
+
 ```{toctree}
 :maxdepth: 1
 plugin_commit_list

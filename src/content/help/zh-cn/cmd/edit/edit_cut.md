@@ -15,6 +15,7 @@
 - 工具栏: ![剪切按钮](../../images/cut.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+X 或 SHIFT+DELETE
+- 默认快捷键 (Mac): ⌘X
 
 ## 插件命令ID
 

@@ -1,4 +1,4 @@
-# Korean Font command
+# Korean Font command {{win}}
 ## Summary
 
 Displays text in a Korean font.

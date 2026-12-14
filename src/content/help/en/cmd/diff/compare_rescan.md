@@ -15,6 +15,7 @@ Rescans the compared documents and refreshes the results.
 - Toolbar: ![Rescan button](../../images/rescan24x16.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: **F5**
+- Default Keyboard Shortcut (Mac): F5
 
 ## Plug-in Command ID
 

@@ -15,6 +15,7 @@
 - 工具列: ![插入圓環重音符號](../../images/insert_ring_above.webp)
 - 狀態列: 無
 - 預設鍵盤快速鍵: CTRL+SHIFT+2
+- 預設鍵盤快速鍵 (Mac): 無
 
 ## 外掛程式命令ID
 

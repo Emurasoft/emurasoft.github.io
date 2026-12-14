@@ -15,6 +15,7 @@ Extends the selection to the right edge of the current data region.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+RIGHT ARROW (Cell Selection Mode Only)
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

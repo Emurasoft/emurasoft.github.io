@@ -20,6 +20,7 @@ mode.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+Shift+F8
+- Default Keyboard Shortcut (Mac): ⇧⌘F8
 
 ## Plug-in Command ID
 

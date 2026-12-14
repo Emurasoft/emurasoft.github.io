@@ -20,11 +20,11 @@ Checks for updates Including beta versions as well as official release versions 
 
 Specifies how often you want to check for updates. If 0 is specified, EmEditor checks for updates every time it launches.
 
-## Downloads folder text box
+## Downloads folder text box {{win}}
 
 Specifies a destination folder where you want to download new versions.
 
-## Create log files for debugging in the Downloads folder checkbox
+## Create log files for debugging in the Downloads folder checkbox {{win}}
 
 Creates two types of log files in the Downloads folder. One is _Updater.log_, and the other is created as a format of _EEInst-YYYY-MM-DD-HHMMSS.txt_. These files might help debugging the Update Checker if the Update Checker failed to install new versions.
 

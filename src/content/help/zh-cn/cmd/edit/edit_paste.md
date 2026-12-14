@@ -18,6 +18,7 @@
 - 工具栏: ![粘贴按钮](../../images/paste.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+V 或 Shift+Insert
+- 默认快捷键 (Mac): ⌘V
 
 ## 插件命令ID
 

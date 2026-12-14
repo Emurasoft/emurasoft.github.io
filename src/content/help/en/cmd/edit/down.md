@@ -17,6 +17,7 @@ key once.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: DOWN ARROW
+- Default Keyboard Shortcut (Mac): ↓, ⌃N
 
 ## Plug-in Command ID
 

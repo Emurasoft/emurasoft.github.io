@@ -2,6 +2,8 @@
 
 ## Installation
 
+In EmEditor for Mac, Chat with AI is built in, and no installation is needed. The PowerShell tool and MCP connectors are not available in EmEditor for Mac.
+
 Chat with AI is included with the Microsoft Store, `.appinstaller`, and `.msix` versions of EmEditor, so no separate installation is required. If you use the `.msi` or portable version, follow the installation steps below.
 
 The **Chat with AI** feature is provided by the **ChatAI** plug-in.
@@ -145,7 +147,7 @@ The LM Studio integration requires initial setup. Follow these steps to set up L
 
 - Each time you restart your computer, the LM Studio service starts automatically. However, you’ll need to manually load a model before you can use it in Chat with AI.
 
-## MCP connectors
+## MCP connectors {{win}}
 
 MCP (Model Context Protocol) lets AI connect to external services. In the **MCP Connectors** settings page, you can toggle the switch next to a connector to enable or disable it.
 

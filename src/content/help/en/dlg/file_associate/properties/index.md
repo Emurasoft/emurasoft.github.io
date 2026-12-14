@@ -1,4 +1,4 @@
-# (Extension) Properties dialog box
+# (Extension) Properties dialog box {{win}}
 
 This dialog box appears when the **Properties** button is selected on the [**Associate with EmEditor** dialog box](../index). You can set properties for the specified extension.
 

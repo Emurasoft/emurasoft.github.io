@@ -18,6 +18,7 @@ Equivalent to pushing the LEFT ARROW key once.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: LEFT ARROW
+- Default Keyboard Shortcut (Mac): ←, ⌃B
 
 ## Plug-in Command ID
 

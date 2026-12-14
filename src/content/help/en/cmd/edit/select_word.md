@@ -18,6 +18,7 @@ only selected if the cursor is placed before the white space.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+F8
+- Default Keyboard Shortcut (Mac): ⌥F8
 
 ## Plug-in Command ID
 

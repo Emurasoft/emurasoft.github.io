@@ -16,6 +16,7 @@ Resets the display font size.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+0
+- Default Shortcut Key (Mac): ⌘0
 
 ## Plug-in Command ID
 

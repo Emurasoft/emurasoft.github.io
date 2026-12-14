@@ -20,6 +20,7 @@ current window.
 - Toolbar: ![Toggle Horizontal Split](../../images/windowsplithorzfix.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL + -
+- Default Shortcut Key (Mac): ⌥⌘-
 
 ## Plug-in Command ID
 

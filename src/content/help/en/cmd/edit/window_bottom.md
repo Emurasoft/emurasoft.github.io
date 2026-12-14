@@ -17,6 +17,7 @@ the vertical scroll position.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+PAGE DOWN
+- Default Keyboard Shortcut (Mac): ⌃⌥Page Down
 
 ## Plug-in Command ID
 

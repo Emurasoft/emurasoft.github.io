@@ -22,6 +22,8 @@
 
 指定網絡上的共享資料夾以供所有電腦共享。這可以是 UNC（通用命名慣例）路徑，例如 \\\\computer1\\sharedfolder\\EmEditorSync，或本機資料夾，例如，C:\\Users\\name\\OneDrive\\EmEditorSync。
 
+EmEditor for Windows 和 EmEditor for Mac 可以使用同一個資料夾來共用兩者都有的設定。在 Mac 上，請點擊 **...** 選取資料夾，它可以是伺服器上的資料夾，或 iCloud 雲碟等雲端硬碟上的資料夾。有關共用的設定，請參見[在 Mac 上移轉和同步設定](../../../howto/mac/mac_settings)。
+
 啟用同步或變更資料夾時，如果該資料夾中已有其他電腦的設定，EmEditor 會詢問是使用同步資料夾中的設定，還是以此電腦的設定取代同步資料夾。已無法再透過 Microsoft 帳戶同步。
 
 ## 「監控間隔」文字方塊

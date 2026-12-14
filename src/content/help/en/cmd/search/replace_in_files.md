@@ -20,6 +20,7 @@ to search, and other options, will start replacing in files. If the
 - Toolbar: ![Replace in Files](../../images/replaceinfiles.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+H
+- Default Shortcut Key (Mac): ⌥⇧⌘F
 
 ## Plug-in Command ID
 

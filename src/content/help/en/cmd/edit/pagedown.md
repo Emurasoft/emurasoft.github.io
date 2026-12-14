@@ -18,6 +18,7 @@ page if the **Scroll Half Page** check box is checked on the
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: PAGE DOWN
+- Default Keyboard Shortcut (Mac): ⌥Page Down
 
 ## Plug-in Command ID
 

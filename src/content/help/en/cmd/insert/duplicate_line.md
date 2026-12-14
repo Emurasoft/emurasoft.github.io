@@ -15,6 +15,7 @@ Inserts a copy of the current logical line below the current cursor position.
 - Toolbar: ![Duplicate Line](../../images/duplicateline.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+Y
+- Default Keyboard Shortcut (Mac): ⌥⇧⌘↓
 
 ## Plug-in Command ID
 

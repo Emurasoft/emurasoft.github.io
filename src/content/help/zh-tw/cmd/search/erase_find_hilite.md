@@ -16,6 +16,7 @@
 ![取消尋找亮顯](../../images/erasefindhilite.webp)
 - 狀態列: 無
 - 預設捷徑: ALT+F3
+- 預設捷徑 (Mac): ⌥F3
 
 ## 外掛程式命令ID
 

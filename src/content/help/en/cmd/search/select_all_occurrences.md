@@ -15,6 +15,7 @@ Selects all the occurrences of the specified text in the current document.
 - Toolbar: ![Select All Occurrences](../../images/select_all_occurrences.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+Shift+A
+- Default Shortcut Key (Mac): ⇧⌘A
 
 ## Plug-in Command ID
 

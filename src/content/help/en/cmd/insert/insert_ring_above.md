@@ -15,6 +15,7 @@ After selecting this command, insert a character with a ring (å or Å) at the c
 - Toolbar: ![Insert Ring](../../images/insert_ring_above.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+2
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

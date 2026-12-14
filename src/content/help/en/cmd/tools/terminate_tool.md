@@ -16,6 +16,7 @@ Terminates the currently running tool job. This command terminates all processes
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+BREAK
+- Default Shortcut Key (Mac): None
 
 ## Plug-in Command ID
 

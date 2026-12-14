@@ -15,6 +15,7 @@
 - 工具列: ![編號](../../images/numbering.webp)
 - 狀態列: 無
 - 預設捷徑: ALT+N
+- 預設捷徑 (Mac): ⌥⌘N
 
 ## 外掛程式命令ID
 

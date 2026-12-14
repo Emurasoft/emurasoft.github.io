@@ -17,6 +17,7 @@ right of the cursor if no text is selected.
 - Toolbar: ![Delete button](../../images/delete.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+BACKSPACE or DELETE
+- Default Keyboard Shortcut (Mac): ⌦, ⌃D
 
 ## Plug-in Command ID
 

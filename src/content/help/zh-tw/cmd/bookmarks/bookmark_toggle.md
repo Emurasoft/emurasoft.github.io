@@ -15,6 +15,7 @@
 - 工具列: ![設置或清除書籤](../../images/bookmarktoggle.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+F2
+- 預設捷徑 (Mac): ⌘F2
 
 ## 外掛程式命令ID
 

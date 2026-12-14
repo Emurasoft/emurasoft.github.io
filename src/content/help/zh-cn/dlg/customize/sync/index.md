@@ -22,6 +22,8 @@
 
 指定网络上的共享文件夹以供所有计算机共享。这可以是 UNC（通用命名约定）路径，例如 \\\\computer1\\sharedFolder\\EmEditorSync，或本地文件夹，例如，C:\\Users\\name\\OneDrive\\EmEditorSync。
 
+EmEditor for Windows 和 EmEditor for Mac 可以使用同一个文件夹来共享两者都有的设置。在 Mac 上，点击 **...** 选择文件夹，它可以是服务器上的文件夹，也可以是 iCloud 云盘等云盘中的文件夹。有关共享的设置，请参阅[在 Mac 上迁移和同步设置](../../../howto/mac/mac_settings)。
+
 启用同步或更改文件夹时，如果该文件夹中已有其他计算机的设置，EmEditor 会询问是使用同步文件夹中的设置，还是用此计算机的设置替换同步文件夹。已无法再通过 Microsoft 账户同步。
 
 ## “监控间隔”文本框

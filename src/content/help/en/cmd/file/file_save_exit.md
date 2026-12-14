@@ -18,6 +18,7 @@ If the Shift key is held down when this command is selected in a menu, the docum
 - Toolbar: ![Save and Close](../../images/filesaveexit.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+E
+- Default Shortcut Key (Mac): ⌃⌘W
 
 ## Plug-in Command ID
 

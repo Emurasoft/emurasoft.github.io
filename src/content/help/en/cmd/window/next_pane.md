@@ -17,6 +17,7 @@ Moves the cursor to the next pane, if the window is split into multiple panes.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: F6
+- Default Shortcut Key (Mac): F6
 
 ## Plug-in Command ID
 

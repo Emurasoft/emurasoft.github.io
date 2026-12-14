@@ -17,6 +17,7 @@ position.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+F3
+- Default Shortcut Key (Mac): ⌥⇧⌘G, ⇧⌘F3
 
 ## Plug-in Command ID
 

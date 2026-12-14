@@ -15,6 +15,7 @@
 - 工具栏: ![上一更改](../../images/compare_prev.webp)
 - 状态栏: 无
 - 默认快捷键: SHIFT+F7
+- 默认快捷键 (Mac): ⌃⌘↑, ⇧F7
 
 ## 插件命令ID
 

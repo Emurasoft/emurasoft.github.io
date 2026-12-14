@@ -1,4 +1,4 @@
-# Turkish Font command
+# Turkish Font command {{win}}
 ## Summary
 
 Displays text in a Turkish font.

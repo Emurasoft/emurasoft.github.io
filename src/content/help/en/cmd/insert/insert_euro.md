@@ -15,6 +15,7 @@ Inserts an euro symbol (€) at the cursor.
 - Toolbar: ![Insert Euro](../../images/insert_euro.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+E
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

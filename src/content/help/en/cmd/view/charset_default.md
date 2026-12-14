@@ -1,4 +1,4 @@
-# Normal Font command
+# Normal Font command {{win}}
 ## Summary
 
 Displays text in a normal font.

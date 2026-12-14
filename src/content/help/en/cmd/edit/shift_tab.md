@@ -18,6 +18,7 @@ selected line.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
+- Default Keyboard Shortcut (Mac): ⇧⇥
 
 ## Plug-in Command ID
 

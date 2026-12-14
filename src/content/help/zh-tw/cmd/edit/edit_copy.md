@@ -15,6 +15,7 @@
 - 工具列: ![複製按鈕](../../images/copy.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+C 或 CTRL+INSERT
+- 預設捷徑 (Mac): ⌘C
 
 ## 外掛程式命令ID
 

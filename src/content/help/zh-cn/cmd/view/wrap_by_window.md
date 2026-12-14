@@ -16,6 +16,7 @@
 - 工具栏: ![按窗口换行](../../images/wrapbywindow.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+3
+- 默认快捷键 (Mac): ⌘3
 
 ## 插件命令ID
 

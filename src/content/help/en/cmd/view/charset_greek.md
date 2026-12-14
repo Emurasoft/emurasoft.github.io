@@ -1,4 +1,4 @@
-# Greek Font command
+# Greek Font command {{win}}
 ## Summary
 
 Displays text in a Greek font.

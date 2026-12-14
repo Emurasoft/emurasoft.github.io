@@ -15,6 +15,7 @@ Inserts an inverted question mark (¿) at the cursor.
 - Toolbar: ![Insert Inverted Question Mark](../../images/insert_inverted_question.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+SHIFT+/
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

@@ -17,6 +17,7 @@ tab bar.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+SHIFT+TAB
+- Default Shortcut Key (Mac): ⌃⇧⇥
 
 ## Plug-in Command ID
 

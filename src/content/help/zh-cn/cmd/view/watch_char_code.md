@@ -16,6 +16,7 @@
 - 工具栏: ![字符代码值](../../images/watch_char_code.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+I
+- 默认快捷键 (Mac): ⌘I
 
 ## 插件命令ID
 

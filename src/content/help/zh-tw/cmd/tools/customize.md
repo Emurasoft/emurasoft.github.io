@@ -15,6 +15,7 @@
 - 工具列: ![目前的組態屬性](../../images/properties.webp)
 - 狀態列: 無
 - 預設捷徑: ALT+ENTER
+- 預設捷徑 (Mac): ⌥⌘,
 
 ## 外掛程式命令ID
 

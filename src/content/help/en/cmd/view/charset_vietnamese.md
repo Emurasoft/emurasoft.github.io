@@ -1,4 +1,4 @@
-# Vietnamese Font command
+# Vietnamese Font command {{win}}
 ## Summary
 
 Displays text in a Vietnamese font.

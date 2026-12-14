@@ -16,6 +16,7 @@
 - 工具栏: ![显示剪贴板记录](../../images/clipboard_history.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+V, CTRL+SHIFT+INSERT
+- 默认快捷键 (Mac): ⇧⌘V
 
 ## 插件命令ID
 

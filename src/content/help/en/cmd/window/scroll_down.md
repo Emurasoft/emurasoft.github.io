@@ -16,6 +16,7 @@ Scrolls the document down by one line. However, the window scrolls two lines if 
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+DOWN ARROW
+- Default Keyboard Shortcut (Mac): ⌥⌘↓
 
 ## Plug-in Command ID
 

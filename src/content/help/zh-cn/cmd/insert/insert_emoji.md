@@ -15,6 +15,7 @@
 - 工具栏: ![插入表情符号](../../images/insert_emoji.webp)
 - 状态栏: 无
 - 默认快捷键: 无
+- 默认快捷键 (Mac): ⌃⌘Space
 
 ## 插件命令ID
 

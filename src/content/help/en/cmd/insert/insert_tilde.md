@@ -15,6 +15,7 @@ After selecting this command, insert a character with a tilde (ã, ñ, õ, ẽ, 
 - Toolbar: ![Insert Tilde](../../images/insert_tilde.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+\`
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

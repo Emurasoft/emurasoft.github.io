@@ -15,6 +15,7 @@ Sets the focus to the Find toolbar.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+D
+- Default Shortcut Key (Mac): ⌘D
 
 ## Plug-in Command ID
 

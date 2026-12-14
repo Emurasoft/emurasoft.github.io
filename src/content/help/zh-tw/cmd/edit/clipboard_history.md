@@ -16,6 +16,7 @@
 - 工具列: ![顯示剪貼簿記錄](../../images/clipboard_history.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+SHIFT+V, CTRL+SHIFT+INSERT
+- 預設捷徑 (Mac): ⇧⌘V
 
 ## 外掛程式命令ID
 

@@ -15,6 +15,7 @@ Toggles insert/overwrite mode. EmEditor usually starts with the insert mode. Whe
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: Insert
+- Default Keyboard Shortcut (Mac): Insert
 
 ## Plug-in Command ID
 

@@ -16,6 +16,7 @@ Deselects the bottom selection from multiple selections.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+SHIFT+UP
+- Default Keyboard Shortcut (Mac): ⌃⌥⌘↑
 
 ## Plug-in Command ID
 

@@ -16,6 +16,7 @@ After selecting this commands, insert a character with a circumflex accent mark 
 - Toolbar: ![Insert Circumflex](../../images/insert_circumflex.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+6
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

@@ -15,6 +15,7 @@ Adds the next occurrence of the specified text to the selection.
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL+R
+- Default Shortcut Key (Mac): ⌘R
 
 ## Plug-in Command ID
 

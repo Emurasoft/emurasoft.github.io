@@ -15,6 +15,7 @@
 - 工具列: ![插入連字符號](../../images/insert_ligature.webp)
 - 狀態列: 無
 - 預設鍵盤快速鍵: CTRL+SHIFT+7
+- 預設鍵盤快速鍵 (Mac): 無
 
 ## 外掛程式命令ID
 

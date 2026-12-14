@@ -16,6 +16,7 @@
 - 工具列: ![按視窗換行](../../images/wrapbywindow.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+3
+- 預設捷徑 (Mac): ⌘3
 
 ## 外掛程式命令ID
 

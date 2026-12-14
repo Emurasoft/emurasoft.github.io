@@ -16,6 +16,7 @@ set.
 - Toolbar: ![Toggle Bookmark](../../images/bookmarktoggle.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+F2
+- Default Keyboard Shortcut (Mac): ⌘F2
 
 ## Plug-in Command ID
 

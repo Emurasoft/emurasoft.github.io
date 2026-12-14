@@ -20,6 +20,7 @@ of the **[Configuration Properties](../../dlg/properties/index)** dialog box.
 - Toolbar: ![Wrap by Page](../../images/wrapbypage.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+4
+- Default Shortcut Key (Mac): ⌘4
 
 ## Plug-in Command ID
 

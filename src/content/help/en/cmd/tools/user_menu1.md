@@ -17,6 +17,7 @@ shortcuts. User Menus can be customized in the [**Menus** page](../../dlg/custom
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: CTRL + K
+- Default Shortcut Key (Mac): None
 
 ## Plug-in Command ID
 

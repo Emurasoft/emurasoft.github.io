@@ -1,4 +1,4 @@
-# Arabic Font command
+# Arabic Font command {{win}}
 ## Summary
 
 Displays text in an Arabic font.

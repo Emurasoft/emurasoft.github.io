@@ -1,4 +1,4 @@
-# Customize Shortcut command
+# Customize Shortcut command {{win}}
 
 ## Summary
 

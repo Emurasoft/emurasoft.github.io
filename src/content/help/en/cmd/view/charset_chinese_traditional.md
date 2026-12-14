@@ -1,4 +1,4 @@
-# Traditional Chinese Font command
+# Traditional Chinese Font command {{win}}
 ## Summary
 
 Displays text in a Traditional Chinese font.

@@ -6,6 +6,7 @@
 :maxdepth: 1
 notice/index
 howto/index
+howto/mac/index
 cmd/index
 dlg/index
 macro/index

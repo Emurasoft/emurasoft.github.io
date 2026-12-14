@@ -1,4 +1,4 @@
-# Customize Tray Icon dialog box
+# Customize Tray Icon dialog box {{win}}
 
 This dialog box appears when the [**Customize Tray Icon** command](../../cmd/tools/customize_tray) is selected.
 

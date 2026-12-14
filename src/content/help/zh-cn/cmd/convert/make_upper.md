@@ -15,6 +15,7 @@
 - 工具栏: ![大写](../../images/make_upper.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+SHIFT+U
+- 默认快捷键 (Mac): ⇧⌘U
 
 ## 插件命令ID
 

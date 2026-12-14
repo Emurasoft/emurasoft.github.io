@@ -16,6 +16,7 @@ Jumps to the next location in the Output Bar.
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: F4
+- Default Keyboard Shortcut (Mac): ⌘', F4
 
 ## Plug-in Command ID
 

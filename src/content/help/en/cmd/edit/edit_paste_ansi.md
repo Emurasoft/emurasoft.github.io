@@ -22,6 +22,7 @@ is checked on the [**General** page](../../dlg/properties/general/index) of the 
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+V
+- Default Keyboard Shortcut (Mac): None
 
 ## Plug-in Command ID
 

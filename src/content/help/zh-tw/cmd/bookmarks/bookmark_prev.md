@@ -15,6 +15,7 @@
 - 工具列: ![轉到本組文件的上一個書籤](../../images/bookmarkprev.webp)
 - 狀態列: 無
 - 預設捷徑: SHIFT+F2
+- 預設捷徑 (Mac): ⇧F2
 
 ## 外掛程式命令ID
 
