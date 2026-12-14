@@ -3,6 +3,9 @@
 Select **Advanced** under the **Edit** menu, and then select **Insert**
 **Special Character.**
 
+To insert emoji, kaomoji, or symbols from the Windows emoji panel, select [**Emoji**](../../cmd/insert/insert_emoji)
+under the **Insert** menu (Windows 10 version 1709 or later).
+
 Alternatively, you can use the default shortcut keys for the following
 characters:
 

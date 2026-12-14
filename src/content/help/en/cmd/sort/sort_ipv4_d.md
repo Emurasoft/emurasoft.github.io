@@ -8,6 +8,8 @@ Sorts IPv4 addresses in the current column in descending order.
 
 Sorts IPv4 addresses in the current column, in descending order.
 
+If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
+
 ## How to Run
 
 - Default Menu: **Sort** \> **Sort IPv4 Addresses Descending**

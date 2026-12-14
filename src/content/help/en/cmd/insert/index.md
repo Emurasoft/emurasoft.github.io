@@ -22,6 +22,7 @@
 | **[Insert Trademark](insert_trademark)** | Inserts a trademark symbol. |
 | **[Insert Euro](insert_euro)** | Inserts a euro symbol. |
 | **[Insert Special Character](insert_control)** | Inserts a special character. |
+| **[Insert Emoji](insert_emoji)** | Opens the Windows emoji panel to insert emoji, kaomoji and symbols. |
 | **[Numbering](numbering)** | Inserts numbering at the cursor position or in a vertical selection. |
 | **[AutoFill/AutoRepeat](auto_fill)** | Continues a series or pattern into neighboring cells, lines, or characters. |
 | **[Insert Empty Line Above](line_open_above)** | Inserts a new line above the cursor. |
@@ -59,6 +60,7 @@ insert_registered
 insert_trademark
 insert_euro
 insert_control
+insert_emoji
 numbering
 auto_fill
 line_open_above

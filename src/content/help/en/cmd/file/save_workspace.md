@@ -11,6 +11,8 @@ settings of all currently open documents in EmEditor. The
 [**Restore Default Workspace** command](load_workspace) will
 restore the positions and settings saved by this command.
 
+By default, this command saves the documents on the current virtual desktop. If the Shift key is held down when this command is selected in a menu, the documents on all virtual desktops are saved. While the Shift key is held down, the menu shows "(All Desktops)" after the command name. The default shortcut key CTRL+SHIFT+0 includes the Shift key, so it saves the documents on all virtual desktops.
+
 ## How to Run
 
 - Default Menu: **File** \> **Workspace** \> **Save Default Workspace**

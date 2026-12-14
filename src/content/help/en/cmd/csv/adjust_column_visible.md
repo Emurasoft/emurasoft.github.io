@@ -8,6 +8,8 @@ Adjusts separator positions in visible lines only in a CSV document.
 
 Adjusts separator positions in the visible lines only of the CSV document.
 
+If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
+
 ## How to Run
 
 - Default Menu: **CSV** \> **Adjust Separator Positions (Visible Lines Only)**

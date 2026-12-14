@@ -23,6 +23,8 @@ clicking the **New**
 **Files**
 button.
 
+If the Shift key is held down when this command is selected in a menu, the new document replaces the current document in the current window, instead of opening in a new tab or window. While the Shift key is held down, the menu shows "(Replace Current Document)" after the command name. The menu does not show it when the current document is an empty new document, because the new document replaces it anyway.
+
 ## How to Run
 
 - Default Menu: None

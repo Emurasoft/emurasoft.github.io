@@ -64,4 +64,4 @@ If this is checked, the Start window includes Update Checker only when new versi
 
 ## Show language/theme options checkbox
 
-If this is checked, the Start window includes Language/Theme options: the language, the app theme, and the Very Dark option.
+If this is checked, the Start window includes Language/Theme options: the language and the app theme.

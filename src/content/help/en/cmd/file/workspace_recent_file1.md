@@ -15,6 +15,8 @@ displayed as the recent files can be set on the
 the [**Customize** dialog box](../../dlg/customize/index),
 under the **Tools** Menu (**Tools** \> **Customize** \> **History**).
 
+If the Ctrl key is held down when this command is selected in a menu, the documents that are already open stay open, and the documents of the workspace are added to them. While the Ctrl key is held down, the menu shows "(Keep Open Documents)" after the command name.
+
 ## How to Run
 
 - Default Menu: **File** \> **Workspace** \> **(recent workspace)**

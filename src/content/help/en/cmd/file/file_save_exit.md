@@ -8,6 +8,8 @@ Saves and closes the current file.
 
 Saves the changes to, and closes the current document.
 
+If the Shift key is held down when this command is selected in a menu, the documents in all windows are saved and closed, as with the [**Save and Close All** command](save_exit_all). While the Shift key is held down, the menu shows "(All Windows)" after the command name.
+
 ## How to Run
 
 - Default Menu: **File** \> **Save and Close**

@@ -8,6 +8,8 @@ Unfreezes row headings.
 
 Resets row headings.
 
+If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
+
 ## How to Run
 
 - Default Menu: **CSV** \> **Headings (Freeze Panes)** \> **Row Heading 0**

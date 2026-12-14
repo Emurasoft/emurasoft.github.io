@@ -9,6 +9,8 @@ Sorts text in the current column by length in ascending order.
 Sorts text at the current column by length in ascending order. The **Treat full-width characters as 2 characters when sorting by length** check box in the **Sort** page
 of the **Customize** dialog box defines how full-width characters are counted.
 
+If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
+
 ## How to Run
 
 - Default Menu: **Sort** \> **Sort Shortest to Longest**

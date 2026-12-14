@@ -33,10 +33,6 @@ this box is not checked, EmEditor always starts with the insert mode.
 
 Specifies whether you want to enable multiple selections. To make multiple selections, after making one selection, make another selection with the mouse while pressing the CTRL key. Alternatively, you can press the F8 key, move the cursor to extend the selection, press the F8 key again to finish the selection, move the cursor again to go to the next selection position, and repeat this procedure until you make all selections.
 
-## Read-only when a temporary file is opened with View Source in Internet Explorer checkbox
-
-Enables read-only when a temporary file is opened with View Source in Internet Explorer.
-
 ## Prompt when EmEditor cannot open the Clipboard checkbox
 
 Displays a dialog box to prompt users when EmEditor cannot open the Clipboard.

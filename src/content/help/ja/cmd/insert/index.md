@@ -22,6 +22,7 @@
 | [商標を挿入](../insert/insert_trademark) | 商標を挿入します。 |
 | [ユーロを挿入](../insert/insert_euro) | ユーロを挿入します。 |
 | [特殊文字を入力](../insert/insert_control) | 特殊文字を入力します。 |
+| [絵文字を入力](../insert/insert_emoji) | Windows の絵文字パネルを開いて、絵文字、顔文字、記号を入力します。 |
 | [番号](../insert/numbering) | カーソル位置または箱型選択位置に番号を挿入します。 |
 | [オートフィル/オートリピート](../insert/auto_fill) | 連番やパターンを隣のセル、行、文字に続けます。 |
 | [上に空行を挿入](../insert/line_open_above) | カーソル位置の上に行を挿入します。 |
@@ -59,6 +60,7 @@ insert_registered
 insert_trademark
 insert_euro
 insert_control
+insert_emoji
 numbering
 auto_fill
 line_open_above

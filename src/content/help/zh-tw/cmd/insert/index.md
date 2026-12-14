@@ -22,6 +22,7 @@
 | **[插入商標符](../insert/insert_trademark)** | 插入商標符號。 |
 | **[插入歐元符](../insert/insert_euro)** | 插入歐元符號。 |
 | **[插入特殊字元](../insert/insert_control)** | 插入一個特殊字元。 |
+| **[插入表情符號](../insert/insert_emoji)** | 開啟 Windows 表情符號面板，插入表情符號、顏文字和符號。 |
 | **[編號](../insert/numbering)** | 在目前的游標或垂直選區中插入編號。 |
 | **[自動填滿/自動重複](../insert/auto_fill)** | 將一序列或模式延續到相鄰的儲存格，行，或字元中。 |
 | **[在上方插入一行](../insert/line_open_above)** | 在目前的游標位置上方插入新行。 |
@@ -59,6 +60,7 @@ insert_registered
 insert_trademark
 insert_euro
 insert_control
+insert_emoji
 numbering
 auto_fill
 line_open_above
