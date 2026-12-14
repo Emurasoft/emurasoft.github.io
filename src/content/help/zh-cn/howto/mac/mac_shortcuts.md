@@ -5,7 +5,7 @@ EmEditor for Mac 有两套默认键盘快捷键：
 - **Mac 默认** 遵循 macOS 的惯例。带 Ctrl 的 Windows 快捷键通常变为同一个键加 ⌘ (Command)；如果 macOS 对某个命令有自己的按键，则使用该按键：⇧⌘Z 为 **重做**，⌘G 为 **查找下一个**，⌥⌘F 为 **替换**，⌘L 为 **跳转**。光标键的工作方式与其他 Mac App 相同。除非你选择另一套，否则使用这一套。
 - **Windows 风格** 在 Mac 允许的范围内尽量保留 EmEditor for Windows 的快捷键：Ctrl 变为 ⌘，Alt 变为 ⌥ (Option)，Shift 仍为 ⇧。功能键、Home、End、Page Up 和 Page Down 的工作方式与在 Windows 上相同。
 
-本帮助的命令页面将 Windows 快捷键显示为 **默认快捷键**，将 **Mac 默认** 这一套的快捷键显示为 **默认快捷键 (Mac)**。下面的[表格](#所有默认快捷键)列出了这两套快捷键。
+本帮助的命令页面将 Windows 快捷键显示为 **默认快捷键**，将 **Mac 默认** 这一套的快捷键显示为 **默认快捷键 (Mac)**。下面的[表格](#all-default-shortcuts)列出了这两套快捷键。
 
 ## 符号
 
@@ -40,7 +40,7 @@ EmEditor for Mac 有两套默认键盘快捷键：
 - **Emacs 风格的按键。** ⌃A、⌃E、⌃F、⌃B、⌃N、⌃P、⌃D、⌃H 以及 macOS 文本系统的其他按键在编辑器中有效。
 - **其他语言的键盘。** macOS 会将带标点符号键的快捷键（例如 ⌘] 和 ⌘;）移到你的键盘布局所具有的按键上。
 
-## 所有默认快捷键
+## 所有默认快捷键 {#all-default-shortcuts}
 
 **Mac 默认** 和 **Windows 风格** 是 EmEditor for Mac 的两套快捷键。最后一列显示 EmEditor for Windows 的快捷键以供比较。一个命令有多个快捷键时，以逗号分隔。
 
