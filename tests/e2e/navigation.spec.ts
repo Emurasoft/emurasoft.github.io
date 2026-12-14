@@ -230,7 +230,7 @@ test('opening the mobile page contents while scrolled down brings it into view',
 	await expect(showButton).toBeHidden();
 });
 
-test('resizing the window does not change the sidebar state', async ({ page }) => {
+test('resizing the window keeps separate desktop and mobile sidebar states', async ({ page }) => {
 	const sidebar = page.locator('#sidebar');
 	const nav = page.locator('#sidebar > nav');
 	const showButton = page.locator('#show_sidebar');
@@ -239,56 +239,68 @@ test('resizing the window does not change the sidebar state', async ({ page }) =
 	await page.goto('/en/cmd/');
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 
-	// Closed on mobile stays closed when the window widens and narrows again.
+	// Widening shows the desktop rail, which opens by default.
 	await page.setViewportSize(DESKTOP_VIEWPORT);
-	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
-	await expect(showButton).toBeVisible();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
+	await expect(nav).toHaveCSS('position', 'fixed');
+	// Narrowing returns to the untouched mobile state: still closed.
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
+	await expect(showButton).toBeVisible();
 
-	// Opened on mobile stays open when widened to the fixed rail and narrowed again.
+	// Opening the mobile sheet does not close the desktop rail.
 	await showButton.click();
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await expect(nav).toHaveCSS('position', 'fixed');
+
+	// Hiding the desktop rail does not close the mobile sheet.
+	await page.locator('#toggle_sidebar').click();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await expect(nav).toHaveCSS('position', 'fixed');
 
-	// Hidden on mobile stays hidden when widened.
+	// Closing the mobile sheet leaves the desktop rail closed.
 	await page.locator('#toggle_sidebar').click();
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await expect(showButton).toBeVisible();
 
-	// A desktop load opens it, and narrowing keeps it open.
+	// A desktop load opens the rail, and narrowing keeps the fresh mobile state closed.
 	await page.reload();
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await page.setViewportSize(MOBILE_VIEWPORT);
-	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
-	await expect(nav).toHaveCSS('position', 'fixed');
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await expect(nav).toHaveCSS('position', 'fixed');
 });
 
-test('widening after opening on mobile keeps the desktop content clear of the sidebar', async ({ page }) => {
+test('the desktop gutter follows the desktop sidebar state after mobile use', async ({ page }) => {
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await page.goto('/en/cmd/');
 	const sidebar = page.locator('#sidebar');
 	const content = page.locator('.content');
 
+	// Closing the rail on desktop hands its width back to the content.
 	await page.locator('#toggle_sidebar').click();
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
+	await expect(content).toHaveCSS('margin-left', '0px');
 
+	// Opening the mobile sheet leaves the desktop rail closed, so no gutter.
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await page.locator('#show_sidebar').click();
 	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
-
 	await page.setViewportSize(DESKTOP_VIEWPORT);
-	await expect(page.locator('#sidebar > nav')).toHaveCSS('position', 'fixed');
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'true');
+	await expect(content).toHaveCSS('margin-left', '0px');
+
+	// Opening the desktop rail restores the gutter.
+	await page.locator('#show_sidebar').click();
+	await expect(sidebar).toHaveAttribute('aria-hidden', 'false');
 	await expect(content).toHaveCSS('margin-left', `${SIDEBAR_WIDTH}px`);
 });
 
