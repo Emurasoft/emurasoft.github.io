@@ -1,63 +1,92 @@
 # EmEditor MCP 服务器
 
-MCP (Model Context Protocol) 可让 AI 应用连接到外部服务。EmEditor 提供 MCP 服务器，让 AI 应用能够访问 EmEditor 的信息。
+MCP (Model Context Protocol) 可让 AI 应用连接到外部服务。EmEditor 提供 MCP 服务器，让 AI 应用能够访问 EmEditor 及其信息。
+
+## EmEditor MCP
+
+EmEditor MCP 服务器（MCP 服务器名称 `emeditor`）让 Claude 等 AI 应用能够操作 EmEditor。AI 可以读取、搜索和编辑文档，打开和保存文件，使用 CSV 工具，以及运行宏。
+
+该服务器内置于 EmEditor 中。要启动它，请前往 **自定义** > **AI 选项**，然后打开 **启用 AI** 和 **启用 MCP 服务器**。它在本地连接到 EmEditor，而不是通过互联网连接，因此 AI 应用要使用其工具，EmEditor 必须正在运行。服务器使用标准输入/输出 (stdio) 传输，MCP 客户端使用 `emeditor-mcp` 命令启动它；如果 EmEditor 文件夹不在 PATH 中，则使用 `emeditor-mcp.exe` 的完整路径。如果 EmEditor 以管理员身份运行，AI 应用也必须以管理员身份运行。
 
 ## EmEditor 帮助页面 MCP
 
 [EmEditor 帮助页面 MCP 服务器](https://github.com/Emurasoft/emeditor-help-mcp)（MCP 服务器名称 `emeditor-help-mcp`）提供对托管在 [help.emeditor.com](https://help.emeditor.com) 上的 EmEditor 帮助页面的访问。它有两个工具：一个用于搜索帮助页面，另一个用于读取帮助页面。
 
-在 AI 应用中使用此 MCP 服务器，AI 回答 EmEditor 相关问题的准确度将高于全网搜索工具。
+在 AI 应用中使用此 MCP 服务器，AI 回答 EmEditor 相关问题的准确度将高于全网搜索工具。此 MCP 服务器的回答也有助于 EmEditor MCP 编写准确的宏。
 
 服务器托管在 `https://help.emeditor.com/mcp`。连接不需要身份验证，它使用 Streamable HTTP 传输协议。
 
-## 添加此 MCP 服务器
+## 添加 MCP 服务器
 
 请根据你使用的 AI 应用，按照下面的说明操作。
 
 ### EmEditor 中的与 AI 聊天
 
-[与 AI 聊天](../plugin/plugin_chat_with_ai) 内置了 EmEditor 帮助页面 MCP 连接器。只需启用该连接器即可开始使用。
+[与 AI 聊天](../plugin/plugin_chat_with_ai) 内置了 EmEditor 和 EmEditor 帮助页面 MCP 连接器。只需启用这些连接器即可开始使用。**EmEditor** 连接器是操作编辑器的本地服务器，**EmEditor 帮助页面** 连接器提供帮助页面。
 
 1. 在 EmEditor 中打开与 AI 聊天。如果未安装与 AI 聊天，请参阅[这些说明](../plugin/plugin_chat_with_ai)。
 2. 在与 AI 聊天中，点击侧边栏顶部的 **⚙️** 按钮，然后选择**设置**。前往 **MCP 连接器**页面。
-3. 启用 **EmEditor 帮助页面**。该连接器将在新聊天中可用。
+3. 启用 **EmEditor** 和 **EmEditor 帮助页面**。这些连接器将在新聊天中可用。
 
 ### Claude
 
 1. 打开 Claude，然后前往**插件**。
 2. 点击**添加** > **添加市场**，然后选择**从仓库添加**。
 3. 输入 `Emurasoft/claude-plugin`。可选择**自动同步**。点击**同步**。
-4. 返回**插件**列表。点击 **EmEditor 帮助页面**，然后点击**完成设置**。在 **help** 连接器上点击**添加**。使用默认连接器设置进行确认。在 **help** 连接器上点击**连接**，然后点击**完成**。
+4. 返回**插件**列表。点击 **EmEditor**，然后点击**添加**。这会安装 EmEditor MCP 服务器。
+5. 点击 **EmEditor 帮助页面**，然后点击**完成设置**。在 **help** 连接器上点击**添加**。使用默认连接器设置进行确认。在 **help** 连接器上点击**连接**，然后点击**完成**。
 
-下次使用同一账户登录并启动会话时，该插件会以 `emeditor-help-pages@synced` 的形式加载到 Claude Code 中。
+下次使用同一账户登录并启动会话时，这些插件会以 `emeditor-mcp@synced` 和 `emeditor-help-pages@synced` 的形式加载到 Claude Code 中。
+
+EmEditor MCP 服务器要求 EmEditor 正在运行并已打开 **启用 MCP 服务器**。如果 EmEditor 以管理员身份运行，Claude 也必须以管理员身份运行。
 
 ### Claude Code
 
-1. 在终端中添加市场：`claude plugin marketplace add Emurasoft/claude-plugin`。
-2. 安装插件：`claude plugin install emeditor-help-pages@emurasoft`。
-3. 启动新会话，或运行 `/reload-plugins`，然后使用 `/mcp` 检查 `help` 服务器是否已连接。
+1. 在终端中添加市场：
+
+```
+claude plugin marketplace add Emurasoft/claude-plugin
+```
+
+2. 安装插件：
+
+```
+claude plugin install emeditor-mcp@emurasoft
+claude plugin install emeditor-help-pages@emurasoft
+```
+
+3. 启动新会话，或运行 `/reload-plugins`，然后使用 `/mcp` 检查 `emeditor` 和 `help` 服务器是否已连接。
+
+EmEditor MCP 服务器要求 EmEditor 正在运行并已打开 **启用 MCP 服务器**。如果 EmEditor 以管理员身份运行，Claude Code 也必须以管理员身份运行。
 
 ### ChatGPT
 
-1. 前往**设置** > **安全和登录**。
-2. 启用**开发者模式**。
-3. 关闭**设置**，前往**插件**页面。
-4. 点击 **+**，然后点击**创建应用**。
-5. 点击**创建 MCP 应用**。
-6. 在**新插件**中，设置以下字段，然后点击**创建**。
-   - **名称**：`EmEditor Help Pages`
-   - **连接**：`https://help.emeditor.com/mcp`
-   - **身份验证**：**无认证**
-   - 确认底部的免责声明。
+ChatGPT 桌面应用可以启动本地 EmEditor MCP 服务器。网页版 ChatGPT 只能使用 EmEditor 帮助页面 MCP，不能使用 EmEditor MCP。
+
+1. 打开 ChatGPT 桌面应用，前往**编辑** > **设置** > **插件**。
+2. 点击**添加** > **添加 MCP 服务器**。将**名称**设为 `EmEditor`，选择 **STDIO**，并将**命令**设为 `emeditor-mcp`（如果 EmEditor 文件夹不在 PATH 中，则设为 `emeditor-mcp.exe` 的完整路径）。点击**保存**。
+3. 再次点击**添加服务器**。将**名称**设为 `EmEditor Help Pages`，选择 **Streamable HTTP**，并将 **URL** 设为 `https://help.emeditor.com/mcp`。点击**保存**。
+4. 点击**重新启动**。
+5. 在输入框中键入 `/mcp`，检查 EmEditor 和 EmEditor Help Pages 服务器是否已连接。
 
 ### 其他应用
 
-对于上面未列出的应用，请查找添加 MCP 服务器的说明。出现提示时，请使用以下连接详细信息：
+对于上面未列出的应用，请查找添加 MCP 服务器的说明。出现提示时，请使用以下连接详细信息。
+
+EmEditor 帮助页面 MCP 服务器：
 
 - **名称**：`EmEditor Help Pages`
 - **服务器 URL**：`https://help.emeditor.com/mcp`
 - **身份验证类型**：无需身份验证
 - **传输协议**：Streamable HTTP
+
+EmEditor MCP 服务器：
+
+- **名称**：`EmEditor`
+- **命令**：`emeditor-mcp`，如果 EmEditor 文件夹不在 PATH 中，则为 `emeditor-mcp.exe` 的完整路径
+- **传输协议**：stdio
+
+EmEditor MCP 服务器要求 EmEditor 正在运行并已打开 **启用 MCP 服务器**，并且应用必须以与 EmEditor 相同的权限级别运行。
 
 ## 在聊天应用中使用 MCP 服务器
 

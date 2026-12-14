@@ -2,6 +2,7 @@
 
 ```{toctree}
 :maxdepth: 1
+v26_5
 v26_4
 v26_3
 v26_2
