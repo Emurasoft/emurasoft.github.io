@@ -12,7 +12,7 @@ Sets or resets lines above and columns left of the current cell non-scrollable.
 
 - Default Menu: **CSV** \> **Headings (Freeze Panes)** \> **Toggle Headings (Freeze or Unfreeze Panes)**
 - [All Commands](../tools/all_commands): **CSV** \> **Headings (Freeze Panes)** \> **Toggle Headings (Freeze or Unfreeze Panes)**
-- Toolbar: None
+- Toolbar: ![Toggle Headings (Freeze or Unfreeze Panes)](../../images/heading_toggle.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

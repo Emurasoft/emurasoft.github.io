@@ -12,7 +12,7 @@ Inserts a registered symbol (®) at the cursor.
 
 - Default Menu: **Insert** \> **Marks** \> **Registered**
 - [All Commands](../tools/all_commands): **Insert** \> **Marks** \> **Registered**
-- Toolbar: None
+- Toolbar: ![Insert Registered](../../images/insert_registered.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+R
 

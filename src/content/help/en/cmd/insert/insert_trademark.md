@@ -12,7 +12,7 @@ Inserts a trademark symbol (™) at the cursor.
 
 - Default Menu: **Insert** \> **Marks** \> **Trademark**
 - [All Commands](../tools/all_commands): **Insert** \> **Marks** \> **Trademark**
-- Toolbar: None
+- Toolbar: ![Insert Trademark](../../images/insert_trademark.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+T
 

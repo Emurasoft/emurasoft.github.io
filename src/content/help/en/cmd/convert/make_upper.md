@@ -13,7 +13,7 @@ become Ä, and λ will become Λ.
 
 - Default Menu: **Convert** \> **Uppercase**
 - [All Commands](../tools/all_commands): **Convert** \> **Uppercase**
-- Toolbar: None
+- Toolbar: ![Uppercase](../../images/make_upper.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+U
 

@@ -12,7 +12,7 @@
 
 - 預設功能表: **插入** \> **符號** \> **倒問號**
 - [全部命令](../tools/all_commands): **插入** \> **符號** \> **倒問號**
-- 工具列: 無
+- 工具列: ![插入倒轉的問號](../../images/insert_inverted_question.webp)
 - 狀態列: 無
 - 預設鍵盤快速鍵: ALT+CTRL+SHIFT+/
 

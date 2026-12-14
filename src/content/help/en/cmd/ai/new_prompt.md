@@ -12,7 +12,7 @@ Displays the [**New Prompt** dialog box](../../dlg/new_prompt/index) to create a
 
 - Default Menu: **AI** \> **New Prompt**
 - [All Commands](../tools/all_commands): **AI** \> **New Prompt**
-- Toolbar: None
+- Toolbar: ![New Prompt](../../images/new_prompt.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -12,7 +12,7 @@ After selecting this command, Insert a character with a macron (ā, ē, ī, ō, 
 
 - Default Menu: **Insert** \> **Diacritics** \> **Macron**
 - [All Commands](../tools/all_commands): **Insert** \> **Diacritics** \> **Macron**
-- Toolbar: None
+- Toolbar: ![Insert Macron](../../images/insert_macron.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT + -
 

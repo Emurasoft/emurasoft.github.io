@@ -12,7 +12,7 @@ Align text in the selected columns or current column center.
 
 - Default Menu: **CSV** \> **Columns** \> **Align Center**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Align Center**
-- Toolbar: None
+- Toolbar: ![Align Center](../../images/align_center.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

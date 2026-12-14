@@ -13,7 +13,7 @@ Pastes Clipboard contents as the HTML format.
 - Default Menu: None
 - [All Commands](../tools/all_commands): **Edit** \> **Paste**
 \> **Paste as HTML**
-- Toolbar: None
+- Toolbar: ![Paste as HTML](../../images/paste_html.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

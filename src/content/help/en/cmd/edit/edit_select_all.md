@@ -13,7 +13,7 @@ Selects all characters in the current document.
 - Default Menu: **Edit** \> **Select All**
 - [All Commands](../tools/all_commands): **Edit** \> **Extend Selection**
 \> **Select All**
-- Toolbar: None
+- Toolbar: ![Select All](../../images/edit_select_all.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+A
 

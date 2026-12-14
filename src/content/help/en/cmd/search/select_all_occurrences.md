@@ -12,7 +12,7 @@ Selects all the occurrences of the specified text in the current document.
 
 - Default Menu: **Search** \> **Select All Occurrences**
 - [All Commands](../tools/all_commands): **Search** \> **Find/Replace** \> **Select All Occurrences**
-- Toolbar: None
+- Toolbar: ![Select All Occurrences](../../images/select_all_occurrences.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+Shift+A
 

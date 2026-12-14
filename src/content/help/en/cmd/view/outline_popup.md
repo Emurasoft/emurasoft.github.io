@@ -11,7 +11,7 @@ Shows a popup menu to specify outline settings.
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **View** \> **Outline** \> **Outlining (Pop-up Menu)**
-- Toolbar: None
+- Toolbar: ![Outlining (Pop-up Menu)](../../images/outline_popup.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -12,7 +12,7 @@
 
 - 默认菜单: **AI** \> **与 AI 聊天**
 - [所有命令](../tools/all_commands): **AI** \> **与 AI 聊天**
-- 工具栏: 无
+- 工具栏: ![与 AI 聊天](../../images/view_chat_ai.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

@@ -12,7 +12,7 @@ After selecting this command, Insert a cedilla (ç or Ç) at the cursor by typin
 
 - Default Menu: **Insert** \> **Diacritics** \> **Cedilla**
 - [All Commands](../tools/all_commands): **Insert** \> **Diacritics** \> **Cedilla**
-- Toolbar: None
+- Toolbar: ![Insert Cedilla](../../images/insert_cedilla.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL + ,
 

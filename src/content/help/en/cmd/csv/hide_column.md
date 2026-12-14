@@ -12,7 +12,7 @@ Hides the selected columns or current column.
 
 - Default Menu: **CSV** \> **Columns** \> **Hide Columns**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Hide Columns**
-- Toolbar: None
+- Toolbar: ![Hide Columns](../../images/hide_column.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

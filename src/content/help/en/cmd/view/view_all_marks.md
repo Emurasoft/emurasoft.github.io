@@ -13,7 +13,7 @@ Shows or hides all marks.
 - Default Menu: **View** \> **Marks** \> **All Marks**
 - [All Commands](../tools/all_commands): **View** >
 **Marks** \> **All Marks**
-- Toolbar: None
+- Toolbar: ![All Marks](../../images/marks.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

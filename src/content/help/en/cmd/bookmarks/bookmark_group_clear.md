@@ -12,7 +12,7 @@ Clears all bookmarks in this group.
 
 - Default Menu: **Bookmarks** \> **This Group** \> **Clear All Bookmarks**
 - [All Commands](../tools/all_commands): **Bookmarks** \> **This Group** \> **Clear All Bookmarks**
-- Toolbar: None
+- Toolbar: ![Clear All Bookmarks in This Group](../../images/bookmark_group_clear.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

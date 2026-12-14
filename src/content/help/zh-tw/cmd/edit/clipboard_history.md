@@ -13,7 +13,7 @@
 - 預設功能表: **編輯** \> **顯示剪貼簿記錄**
 - [全部命令](../tools/all_commands): **編輯** \> **貼上**
 \> **顯示剪貼簿記錄**
-- 工具列: 無
+- 工具列: ![顯示剪貼簿記錄](../../images/clipboard_history.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+SHIFT+V, CTRL+SHIFT+INSERT
 

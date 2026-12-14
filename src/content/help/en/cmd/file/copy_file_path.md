@@ -14,7 +14,7 @@ command cannot be selected if the document is untitled.
 - Default Menu: **File** \> **Copy as Path**
 - [All Commands](../tools/all_commands): **File** \> **Copy**
 \> **Copy as Path**
-- Toolbar: None
+- Toolbar: ![Copy as Path](../../images/copy_file_path.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

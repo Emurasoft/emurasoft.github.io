@@ -13,7 +13,7 @@ Shows the syntax checker bar and check syntax, or hides the syntax checker bar.
 - Default Menu: **View** \> **Syntax Checker**
 - [All Commands](../tools/all_commands): **View** >
 **Syntax Checker**
-- Toolbar: None
+- Toolbar: ![Syntax Checker](../../images/toggle_validation_bar.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

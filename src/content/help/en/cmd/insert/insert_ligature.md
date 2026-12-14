@@ -13,7 +13,7 @@ or a sharp s (ß) by typing s.
 
 - Default Menu: **Insert** \> **Diacritics** \> **Ligature**
 - [All Commands](../tools/all_commands): **Insert** \> **Diacritics** \> **Ligature**
-- Toolbar: None
+- Toolbar: ![Insert Ligature](../../images/insert_ligature.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+7
 

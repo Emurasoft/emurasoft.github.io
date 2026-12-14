@@ -13,7 +13,7 @@ Extracts frequently used strings into a new document. This command displays the 
 - Default Menu: **Search** \> **Extract Frequent Strings**
 - [All Commands](../tools/all_commands): **Search**
 \> **Extract Frequent Strings**
-- Toolbar: None
+- Toolbar: ![Extract Frequent Strings](../../images/extract_frequent.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

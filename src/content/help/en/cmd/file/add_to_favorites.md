@@ -12,7 +12,7 @@ Adds the current file to the list of favorites.
 
 - Default Menu: **File** \> **Favorites** \> **Add to Favorites**
 - [All Commands](../tools/all_commands): **File** \> **Favorites** \> **Add to Favorites**
-- Toolbar: None
+- Toolbar: ![Add to Favorites](../../images/add_to_favorites.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -12,7 +12,7 @@ Inserts an euro symbol (€) at the cursor.
 
 - Default Menu: **Insert** \> **Marks** \> **Euro**
 - [All Commands](../tools/all_commands): **Insert** \> **Marks** \> **Euro**
-- Toolbar: None
+- Toolbar: ![Insert Euro](../../images/insert_euro.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+E
 

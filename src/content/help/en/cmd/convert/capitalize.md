@@ -12,7 +12,7 @@ Converts the first letter of each word in the selection to uppercase letters, an
 
 - Default Menu: **Convert** \> **Capitalize**
 - [All Commands](../tools/all_commands): **Convert** \> **Capitalize**
-- Toolbar: None
+- Toolbar: ![Capitalize](../../images/capitalize.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

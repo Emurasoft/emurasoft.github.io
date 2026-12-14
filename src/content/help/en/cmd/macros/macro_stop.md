@@ -13,7 +13,7 @@ Stops macro.
 - Default Menu: **Macros** \> **Stop**
 - [All Commands](../tools/all_commands): **Macros**
 \> **Stop**
-- Toolbar: None
+- Toolbar: ![Stop Macro](../../images/macro_stop.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

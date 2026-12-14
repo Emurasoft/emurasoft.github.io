@@ -15,7 +15,7 @@ In Fast View mode, turning on Read-Only also turns off editing, and turning it o
 - Default Menu: **Edit** \> **Read-Only**
 - [All Commands](../tools/all_commands): **Edit** \> **Advanced**
 \> **Read-Only**
-- Toolbar: None
+- Toolbar: ![Read-Only](../../images/read_only.webp)
 - Status Bar: Double-click on **READ**
 - Default Keyboard Shortcut: None
 

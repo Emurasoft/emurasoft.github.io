@@ -12,7 +12,7 @@ Shows or hides the Chat with AI bar. In the Chat with AI bar, communication with
 
 - Default Menu: **AI** \> **Chat with AI**
 - [All Commands](../tools/all_commands): **AI** \> **Chat with AI**
-- Toolbar: None
+- Toolbar: ![Chat with AI](../../images/view_chat_ai.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

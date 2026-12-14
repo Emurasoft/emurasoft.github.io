@@ -13,7 +13,7 @@ left side of a text line. A plug-in for outlining is necessary to display the ou
 
 - Default Menu: **Edit** \> **Outlining** \> **Collapse Line**
 - [All Commands](../tools/all_commands): **Edit** \> **Outlining** \> **Collapse Line**
-- Toolbar: None
+- Toolbar: ![Collapse Line](../../images/outline_collapse_line.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

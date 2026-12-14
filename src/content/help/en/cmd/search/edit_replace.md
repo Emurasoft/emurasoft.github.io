@@ -15,7 +15,7 @@ will start replacing the specified string.
 
 - Default Menu: **Search** \> **Replace**
 - [All Commands](../tools/all_commands): **Search** \> **Find/Replace** \> **Replace**
-- Toolbar: None
+- Toolbar: ![Replace](../../images/edit_replace.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+H
 

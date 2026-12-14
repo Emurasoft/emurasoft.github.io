@@ -13,7 +13,7 @@ Arranges non-combined EmEditor windows vertically as non-overlapping tiles.
 - Default Menu: **Window** \> **Tile Vertically**
 - [All Commands](../tools/all_commands): **Window**
 \> **Tile Vertically**
-- Toolbar: None
+- Toolbar: ![Tile Windows Vertically](../../images/window_tile_vert.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

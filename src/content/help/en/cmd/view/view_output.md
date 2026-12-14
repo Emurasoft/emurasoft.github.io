@@ -14,7 +14,7 @@ Shows or hides the Output Bar. The Output Bar is displayed when an external tool
 - [All Commands](../tools/all_commands): **View** >
 **Output Bar** >
 **Output**
-- Toolbar: None
+- Toolbar: ![Output Bar](../../images/view_output.webp)
 - Status Bar: None
 - Default Shortcut Key: ALT+2
 

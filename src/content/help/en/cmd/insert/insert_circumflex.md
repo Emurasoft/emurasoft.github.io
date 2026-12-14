@@ -13,7 +13,7 @@ After selecting this commands, insert a character with a circumflex accent mark 
 
 - Default Menu: **Insert** \> **Diacritics** \> **Circumflex**
 - [All Commands](../tools/all_commands): **Insert** \> **Diacritics** \> **Circumflex**
-- Toolbar: None
+- Toolbar: ![Insert Circumflex](../../images/insert_circumflex.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+6
 

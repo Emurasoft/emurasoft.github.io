@@ -12,7 +12,7 @@ Displays the [**Repeat** dialog box](../../dlg/repeat_count/index) to repeat spe
 
 - Default Menu: **Edit** \> **Repeat Steps**
 - [All Commands](../tools/all_commands): **Edit** \> **Redo** \> **Repeat Steps**
-- Toolbar: None
+- Toolbar: ![Repeat Steps](../../images/repeat_steps.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

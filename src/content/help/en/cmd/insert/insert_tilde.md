@@ -12,7 +12,7 @@ After selecting this command, insert a character with a tilde (ã, ñ, õ, ẽ, 
 
 - Default Menu: **Insert** \> **Diacritics** \> **Tilde**
 - [All Commands](../tools/all_commands): **Insert** \> **Diacritics** \> **Tilde**
-- Toolbar: None
+- Toolbar: ![Insert Tilde](../../images/insert_tilde.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+\`
 

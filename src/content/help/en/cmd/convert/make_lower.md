@@ -13,7 +13,7 @@ will become ä, and Λ will become λ.
 
 - Default Menu: **Convert** \> **Lowercase**
 - [All Commands](../tools/all_commands): **Convert** \> **Lowercase**
-- Toolbar: None
+- Toolbar: ![Lowercase](../../images/make_lower.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+U
 

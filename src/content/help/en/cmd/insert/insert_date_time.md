@@ -14,7 +14,7 @@ for the time and date can be configured in Windows by selecting the **Regional &
 
 - Default Menu: **Insert** \> **Date and Time**
 - [All Commands](../tools/all_commands): **Insert** \> **Date and Time**
-- Toolbar: None
+- Toolbar: ![Date and Time](../../images/insert_date.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: SHIFT+F5
 

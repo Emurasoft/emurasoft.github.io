@@ -13,7 +13,7 @@ This command displays the [**Character Code Value** dialog box](../../dlg/charac
 - Default Menu: **View** \> **Character Code Value**
 - [All Commands](../tools/all_commands): **View** >
 **Character Code Value**
-- Toolbar:
+- Toolbar: ![Character Code Value](../../images/watch_char_code.webp)
 - Status Bar: None
 - Default Shortcut Key: CTRL+I
 

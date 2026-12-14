@@ -15,7 +15,7 @@ If the **Fast View mode** check box is selected, the **Apply**, **Next**, and **
 - Default Menu: **View** \> **Large File Controller**
 - [All Commands](../tools/all_commands): **View** >
 **Large File Controller**
-- Toolbar: None
+- Toolbar: ![Large File Controller](../../images/large_file_bar.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

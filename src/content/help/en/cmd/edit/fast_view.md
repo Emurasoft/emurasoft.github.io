@@ -16,7 +16,7 @@ If the document has unsaved edits, EmEditor asks whether to save them before swi
 
 - Default Menu: **Edit** \> **Fast View**
 - [All Commands](../tools/all_commands): **Edit** \> **Advanced** \> **Fast View**
-- Toolbar: None
+- Toolbar: ![Fast View](../../images/fast_view.webp)
 - Status Bar: Double-click on **FAST**
 - Default Keyboard Shortcut: None
 

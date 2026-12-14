@@ -12,7 +12,7 @@
 
 - 既定のメニュー: \[変換\] \- \[選択範囲のエンコード/デコード\] \- \[UnicodeをUniversal Character Namesに変換\]
 - [すべてのコマンド](../../glossary/allcommands): \[変換\] \- \[選択範囲のエンコード/デコード\] \- \[UnicodeをUniversal Character Namesに変換\]
-- ツール バー: なし
+- ツール バー: ![UnicodeをUniversal Character Namesに変換](../../images/uni2ucs24x16.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

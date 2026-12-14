@@ -12,7 +12,7 @@ Align text in the selected columns or current column left.
 
 - Default Menu: **CSV** \> **Columns** \> **Align Left**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Align Left**
-- Toolbar: None
+- Toolbar: ![Align Left](../../images/align_left.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

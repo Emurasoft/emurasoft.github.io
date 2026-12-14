@@ -14,7 +14,7 @@ fonts.
 
 - Default Menu: **Convert** \> **Full-Width**
 - [All Commands](../tools/all_commands): **Convert** \> **Full-Width**
-- Toolbar: None
+- Toolbar: ![Full-Width](../../images/han_to_zen.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

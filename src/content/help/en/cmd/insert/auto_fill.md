@@ -12,7 +12,7 @@ Continues a series or pattern into neighboring cells.
 
 - Default Menu: **Insert** \> **AutoFill/AutoRepeat**
 - [All Commands](../tools/all_commands): **Insert** \> **AutoFill/AutoRepeat**
-- Toolbar: None
+- Toolbar: ![AutoFill/AutoRepeat](../../images/auto_fill.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

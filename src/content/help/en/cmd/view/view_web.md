@@ -12,7 +12,7 @@ Shows or hides the Web Browser.
 
 - Default Menu: **View** \> **Web Browser**
 - [All Commands](../tools/all_commands): **View** \> **Web Browser**
-- Toolbar: None
+- Toolbar: ![Web Browser](../../images/view_web.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

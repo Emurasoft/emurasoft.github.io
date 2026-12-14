@@ -13,7 +13,7 @@ will be displayed upon executing this command, where you can specify numbers to 
 
 - Default Menu: **Insert** \> **Numbering**
 - [All Commands](../tools/all_commands): **Insert** \> **Numbering**
-- Toolbar: None
+- Toolbar: ![Numbering](../../images/numbering.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+N
 

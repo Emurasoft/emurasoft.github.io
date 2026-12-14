@@ -12,7 +12,7 @@ Unhides the selected columns or current column.
 
 - Default Menu: **CSV** \> **Columns** \> **Unhide Columns**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Unhide Columns**
-- Toolbar: None
+- Toolbar: ![Unhide Columns](../../images/unhide_column.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

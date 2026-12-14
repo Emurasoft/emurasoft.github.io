@@ -12,7 +12,7 @@ Toggles this layout (multiple items).
 
 - Default Menu: **View** \> **Layouts** \> (**Layout**)
 - [All Commands](../tools/all_commands): **View** \> **Layouts** \> (**Layout**)
-- Toolbar: None
+- Toolbar: ![Layout](../../images/full_screen.webp)
 - Status Bar: None
 - Default Shortcut Key: F11
 

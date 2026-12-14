@@ -12,7 +12,7 @@ Displays the list of bookmarks in the Bookmarks custom bar.
 
 - Default Menu: **Bookmarks** \> **List of Bookmarks**
 - [All Commands](../tools/all_commands): **Bookmarks** \> **List of Bookmarks**
-- Toolbar: None
+- Toolbar: ![Bookmarks](../../images/bookmark_bar.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

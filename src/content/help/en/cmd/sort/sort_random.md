@@ -14,7 +14,7 @@ If the Shift key is held down when this command is selected in a menu, the comma
 
 - Default Menu: **Sort** \> **Sort Randomly**
 - [All Commands](../tools/all_commands): **Sort** \> **Sort Randomly**
-- Toolbar: None
+- Toolbar: ![Sort Randomly](../../images/sort_random.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

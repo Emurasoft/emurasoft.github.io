@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **预览**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **预览**
-- 工具栏: 无
+- 工具栏: ![Markdown/HTML 预览](../../images/plugin_webpreview.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

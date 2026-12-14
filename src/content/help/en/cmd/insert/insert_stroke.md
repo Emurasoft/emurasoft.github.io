@@ -13,7 +13,7 @@ O, or a cent symbol (¢) by typing c.
 
 - Default Menu: **Insert** \> **Diacritics** \> **Stroke**
 - [All Commands](../tools/all_commands): **Insert** \> **Diacritics** \> **Stroke**
-- Toolbar: None
+- Toolbar: ![Insert Stroke](../../images/insert_stroke.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+/
 

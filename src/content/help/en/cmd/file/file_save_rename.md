@@ -23,7 +23,7 @@ delete the previous file, use the [**Save As** command](file_save_as) instead.
 - Default Menu: **File** \> **Rename**
 - [All Commands](../tools/all_commands): **File** \> **Save**
 \> **Rename**
-- Toolbar: None
+- Toolbar: ![Rename](../../images/file_save_rename.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

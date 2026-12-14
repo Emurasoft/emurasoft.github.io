@@ -12,7 +12,7 @@ This command displays the [**Advanced Open** dialog box](../../dlg/advanced_open
 
 - Default Menu: **File** \> **Advanced Open**
 - [All Commands](../tools/all_commands): **File** \> **Open** \> **Advanced Open**
-- Toolbar: None
+- Toolbar: ![Advanced Open](../../images/advanced_open.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

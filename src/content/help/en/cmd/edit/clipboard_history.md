@@ -13,7 +13,7 @@ Shows the Clipboard history.
 - Default Menu: **Edit** \> **Show Clipboard History**
 - [All Commands](../tools/all_commands): **Edit** \> **Paste**
 \> **Show Clipboard History**
-- Toolbar: None
+- Toolbar: ![Show Clipboard History](../../images/clipboard_history.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+SHIFT+V, CTRL+SHIFT+INSERT
 

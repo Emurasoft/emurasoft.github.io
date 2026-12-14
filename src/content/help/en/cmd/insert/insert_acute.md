@@ -14,7 +14,7 @@ After selecting this command, insert a character with an acute accent mark (á, 
 
 - Default Menu: **Insert** \> **Diacritics** \> **Acute**
 - [All Commands](../tools/all_commands): **Insert** \> **Diacritics** \> **Acute**
-- Toolbar: None
+- Toolbar: ![Insert Acute](../../images/insert_acute.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+'
 

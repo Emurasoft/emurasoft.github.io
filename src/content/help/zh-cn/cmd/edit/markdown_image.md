@@ -12,7 +12,7 @@
 
 - 默认菜单: **编辑** \> **Markdown/HTML** \> **图像**
 - [所有命令](../tools/all_commands): **编辑** \> **Markdown/HTML** \> **图像**
-- 工具栏: 无
+- 工具栏: ![图像](../../images/image.webp)
 - 状态栏: 无
 - 默认快捷键: 无
 

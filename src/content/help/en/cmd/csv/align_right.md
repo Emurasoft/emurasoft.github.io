@@ -12,7 +12,7 @@ Align text in the selected columns or current column right.
 
 - Default Menu: **CSV** \> **Columns** \> **Align Right**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Align Right**
-- Toolbar: None
+- Toolbar: ![Align Right](../../images/align_right.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

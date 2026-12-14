@@ -14,7 +14,7 @@ access.
 - Default Menu: **Window** \> **Cascade**
 - [All Commands](../tools/all_commands): **Window**
 \> **Cascade**
-- Toolbar: None
+- Toolbar: ![Cascade Windows](../../images/window_cascade.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

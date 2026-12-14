@@ -13,7 +13,7 @@ Arranges non-combined EmEditor windows horizontally as non-overlapping tiles.
 - Default Menu: **Window** \> **Tile Horizontally**
 - [All Commands](../tools/all_commands): **Window**
 \> **Tile Horizontally**
-- Toolbar: None
+- Toolbar: ![Tile Windows Horizontally](../../images/window_tile_horz.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

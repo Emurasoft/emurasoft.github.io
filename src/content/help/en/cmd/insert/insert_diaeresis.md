@@ -13,7 +13,7 @@ I, O, U or Y.
 
 - Default Menu: **Insert** \> **Diacritics** \> **Diaeresis**
 - [All Commands](../tools/all_commands): **Insert** \> **Diacritics** \> **Diaeresis**
-- Toolbar: None
+- Toolbar: ![Insert Diaeresis](../../images/insert_diaeresis.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL + SHIFT + ;
 

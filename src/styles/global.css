@@ -299,6 +299,15 @@
 		@apply inline-block max-w-full align-middle;
 	}
 
+	/*
+	 * Toolbar icons (16 by 16) are EmEditor's Modern images as a light toolbar
+	 * shows them, black lines on transparency; the dark modes invert their
+	 * lightness and keep their hues.
+	 */
+	.body :where(img[width='16'][height='16']) {
+		@apply mode-dark:invert mode-dark:hue-rotate-180 mode-darkest:invert mode-darkest:hue-rotate-180;
+	}
+
 	/* Screenshots alone in a paragraph keep their block layout. */
 	.body :where(p > img:only-child) {
 		@apply block;

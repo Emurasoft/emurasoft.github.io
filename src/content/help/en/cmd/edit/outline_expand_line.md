@@ -13,7 +13,7 @@ left side of a text line. A plug-in for outlining is necessary to display the ou
 
 - Default Menu: **Edit** \> **Outlining** \> **Expand Line**
 - [All Commands](../tools/all_commands): **Edit** \> **Outlining** \> **Expand Line**
-- Toolbar: None
+- Toolbar: ![Expand Line](../../images/outline_expand_line.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

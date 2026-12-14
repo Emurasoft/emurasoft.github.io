@@ -15,7 +15,7 @@ by typing \`; or a double quotation mark (“) by typing ".
 
 - Default Menu: **Insert** \> **Diacritics** \> **Grave**
 - [All Commands](../tools/all_commands): **Insert** \> **Diacritics** \> **Grave**
-- Toolbar: None
+- Toolbar: ![Insert Grave](../../images/insert_grave.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: CTRL+\`
 

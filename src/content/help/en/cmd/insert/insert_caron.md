@@ -12,7 +12,7 @@ After selecting this command, Insert a character with a caron (ǎ, ǐ, ǒ, ǔ, �
 
 - Default Menu: **Insert** \> **Diacritics** \> **Caron**
 - [All Commands](../tools/all_commands): **Insert** \> **Diacritics** \> **Caron**
-- Toolbar: None
+- Toolbar: ![Insert Caron](../../images/insert_caron.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+SHIFT+6
 

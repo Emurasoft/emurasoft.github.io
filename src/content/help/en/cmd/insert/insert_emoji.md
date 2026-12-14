@@ -12,7 +12,7 @@ Opens the Windows emoji panel (the same panel as the Windows logo key + Period) 
 
 - Default Menu: **Insert** \> **Emoji**
 - [All Commands](../tools/all_commands): **Insert** \> **Emoji**
-- Toolbar: None
+- Toolbar: ![Insert Emoji](../../images/insert_emoji.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

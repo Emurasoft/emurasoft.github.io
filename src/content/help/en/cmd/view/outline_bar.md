@@ -11,7 +11,7 @@ Shows or hides the outline bar.
 
 - Default Menu: **View** \> **Outline Bar**
 - [All Commands](../tools/all_commands): **View** \> **Outline** \> **Outline Bar**
-- Toolbar: None
+- Toolbar: ![Outline Bar](../../images/plugin_outline.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

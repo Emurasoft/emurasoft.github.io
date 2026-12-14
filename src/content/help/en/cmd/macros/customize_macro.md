@@ -13,7 +13,7 @@ Displays the [**Customize Macros** dialog box](../../dlg/macro_customize/index),
 - Default Menu: **Macros** \> **Customize**
 - [All Commands](../tools/all_commands): **Macros**
 \> **Customize**
-- Toolbar: None
+- Toolbar: ![Customize Macros](../../images/customize_macro.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

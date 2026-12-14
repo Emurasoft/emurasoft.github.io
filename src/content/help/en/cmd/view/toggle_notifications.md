@@ -11,7 +11,7 @@ Shows or hides Notifications.
 
 - Default Menu: **View** \> **Notifications**
 - [All Commands](../tools/all_commands): **View** \> **Notifications**
-- Toolbar: None
+- Toolbar: ![Notification Bar](../../images/toggle_notifications.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

@@ -12,7 +12,7 @@ Inserts a copyright symbol (©) at the cursor.
 
 - Default Menu: **Insert** \> **Marks** \> **Copyright**
 - [All Commands](../tools/all_commands): **Insert** \> **Marks** \> **Copyright**
-- Toolbar: None
+- Toolbar: ![Insert Copyright](../../images/insert_copyright.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: ALT+CTRL+C
 
