@@ -6,7 +6,7 @@ MCP (Model Context Protocol) 可讓 AI 應用程式連線到外部服務。EmEdi
 
 EmEditor MCP 伺服器（MCP 伺服器名稱 `emeditor`）讓 Claude 等 AI 應用程式能夠操作 EmEditor。AI 可以讀取、搜尋和編輯文檔，開啟和儲存檔案，使用 CSV 工具，以及執行巨集。
 
-此伺服器內建於 EmEditor 中。若要啟動它，請前往 **自訂** > **AI 選項**，然後開啟 **啟用 AI** 和 **啟用 MCP 伺服器**。它在本機連線到 EmEditor，而不是透過網際網路連線，因此 AI 應用程式要使用其工具，EmEditor 必須正在執行。伺服器使用標準輸入/輸出 (stdio) 傳輸，MCP 用戶端使用 `emeditor-mcp` 命令啟動它；如果 EmEditor 資料夾不在 PATH 中，則使用 `emeditor-mcp.exe` 的完整路徑。在 Mac 上，該命令為 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`。如果 EmEditor for Windows 以系統管理員身分執行，AI 應用程式也必須以系統管理員身分執行。
+此伺服器內建於 EmEditor 中。若要啟動它，請前往 **自訂** > **AI 選項**，然後開啟 **啟用 AI** 和 **啟用 MCP 伺服器**。它在本機連線到 EmEditor，而不是透過網際網路連線。如果 EmEditor 沒有執行，AI 可以使用 `StartEmEditor` 工具開啟它；其他工具需要 EmEditor 正在執行。伺服器使用標準輸入/輸出 (stdio) 傳輸，MCP 用戶端使用 `emeditor-mcp` 命令啟動它；如果 EmEditor 資料夾不在 PATH 中，則使用 `emeditor-mcp.exe` 的完整路徑。在 Mac 上，該命令為 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`。如果 EmEditor for Windows 以系統管理員身分執行，AI 應用程式也必須以系統管理員身分執行。
 
 ## EmEditor 說明頁面 MCP
 
@@ -38,7 +38,7 @@ EmEditor MCP 伺服器（MCP 伺服器名稱 `emeditor`）讓 Claude 等 AI 應�
 
 下次使用相同帳戶登入並啟動工作階段時，這些外掛程式會以 `emeditor-mcp@synced` 和 `emeditor-help-pages@synced` 的形式載入到 Claude Code 中。
 
-EmEditor MCP 伺服器需要 EmEditor 正在執行並已開啟 **啟用 MCP 伺服器**。如果 EmEditor 以系統管理員身分執行，Claude 也必須以系統管理員身分執行。
+EmEditor MCP 伺服器需要在 EmEditor 中開啟 **啟用 MCP 伺服器**。如果 EmEditor 沒有執行，請要求 AI 開啟它。如果 EmEditor 以系統管理員身分執行，Claude 也必須以系統管理員身分執行。
 
 ### Claude Code
 
@@ -57,7 +57,7 @@ claude plugin install emeditor-help-pages@emurasoft
 
 3. 啟動新的工作階段，或執行 `/reload-plugins`，然後使用 `/mcp` 檢查 `emeditor` 和 `help` 伺服器是否已連線。
 
-EmEditor MCP 伺服器需要 EmEditor 正在執行並已開啟 **啟用 MCP 伺服器**。如果 EmEditor 以系統管理員身分執行，Claude Code 也必須以系統管理員身分執行。
+EmEditor MCP 伺服器需要在 EmEditor 中開啟 **啟用 MCP 伺服器**。如果 EmEditor 沒有執行，請要求 AI 開啟它。如果 EmEditor 以系統管理員身分執行，Claude Code 也必須以系統管理員身分執行。
 
 ### ChatGPT
 
@@ -86,7 +86,7 @@ EmEditor MCP 伺服器：
 - **命令**：`emeditor-mcp`，如果 EmEditor 資料夾不在 PATH 中，則為 `emeditor-mcp.exe` 的完整路徑。在 Mac 上：`/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`
 - **傳輸協定**：stdio
 
-EmEditor MCP 伺服器需要 EmEditor 正在執行並已開啟 **啟用 MCP 伺服器**。在 Windows 上，應用程式必須以與 EmEditor 相同的權限等級執行。在 Mac 上，伺服器只能開啟 EmEditor 可使用的檔案和資料夾；請參見[Mac 上的檔案、資料夾與權限](../mac/mac_files_permissions)。
+EmEditor MCP 伺服器需要在 EmEditor 中開啟 **啟用 MCP 伺服器**。如果 EmEditor 沒有執行，請要求 AI 開啟它。在 Windows 上，應用程式必須以與 EmEditor 相同的權限等級執行。在 Mac 上，伺服器只能開啟 EmEditor 可使用的檔案和資料夾；請參見[Mac 上的檔案、資料夾與權限](../mac/mac_files_permissions)。
 
 ## 在聊天應用程式中使用 MCP 伺服器
 

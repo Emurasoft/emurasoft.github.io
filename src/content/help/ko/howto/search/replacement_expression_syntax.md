@@ -78,7 +78,7 @@ _flags_
 
 ## 참고
 
-최신 JavaScript/ECMAScript의 많은 새 메서드는 EmEditor에서 사용할 수 없습니다. 바꾸기 식은 Chakra(Microsoft Edge 레거시에 해당)를 사용하며 ECMAScript 5.1까지 지원하므로, ECMAScript 5.1 이후에 도입된 새 메서드는 지원되지 않습니다.
+최신 JavaScript/ECMAScript의 많은 새 메서드는 EmEditor에서 사용할 수 없습니다. \\J를 사용하는 경우 바꾸기 식은 Chakra(Microsoft Edge 레거시에 해당)를 사용하며 ECMAScript 5.1까지 지원하므로, ECMAScript 5.1 이후에 도입된 새 메서드는 지원되지 않습니다. 새 메서드를 사용하려면 V8 엔진을 사용하는 \\V를 사용하십시오.
 
 ## 참조
 

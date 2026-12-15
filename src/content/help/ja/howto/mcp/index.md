@@ -6,7 +6,7 @@ MCP (Model Context Protocol) を使用すると、AI アプリを外部サービ
 
 EmEditor MCP サーバー (MCP サーバー名 `emeditor`) を使用すると、Claude などの AI アプリが EmEditor を操作できます。AI は、文書の読み取り、検索、編集、ファイルを開く、保存する、CSV ツールの使用、マクロの実行ができます。
 
-このサーバーは EmEditor に組み込まれています。サーバーを開始するには、**カスタマイズ** > **AIオプション** で、**AI を有効にする** と **MCP サーバーを有効にする** をオンにします。サーバーはインターネット経由ではなくローカルで EmEditor に接続するため、AI アプリがツールを使用するには EmEditor が実行されている必要があります。サーバーは標準入出力 (stdio) トランスポートを使用し、MCP クライアントは `emeditor-mcp` コマンドで、または EmEditor のフォルダーが PATH にない場合は `emeditor-mcp.exe` のフル パスでサーバーを開始します。Mac では、コマンドは `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp` です。EmEditor for Windows を管理者として実行している場合は、AI アプリも管理者として実行する必要があります。
+このサーバーは EmEditor に組み込まれています。サーバーを開始するには、**カスタマイズ** > **AIオプション** で、**AI を有効にする** と **MCP サーバーを有効にする** をオンにします。サーバーはインターネット経由ではなくローカルで EmEditor に接続します。EmEditor が実行されていない場合、AI は `StartEmEditor` ツールで EmEditor を起動できます。その他のツールを使用するには、EmEditor が実行されている必要があります。サーバーは標準入出力 (stdio) トランスポートを使用し、MCP クライアントは `emeditor-mcp` コマンドで、または EmEditor のフォルダーが PATH にない場合は `emeditor-mcp.exe` のフル パスでサーバーを開始します。Mac では、コマンドは `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp` です。EmEditor for Windows を管理者として実行している場合は、AI アプリも管理者として実行する必要があります。
 
 ## EmEditor ヘルプ ページ MCP
 
@@ -38,7 +38,7 @@ EmEditor MCP サーバー (MCP サーバー名 `emeditor`) を使用すると、
 
 プラグインは、同じアカウントでサインインした状態で次回セッションを開始すると、Claude Code に `emeditor-mcp@synced` と `emeditor-help-pages@synced` として読み込まれます。
 
-EmEditor MCP サーバーを使用するには、**MCP サーバーを有効にする** をオンにした状態で EmEditor が実行されている必要があります。EmEditor を管理者として実行している場合は、Claude も管理者として実行する必要があります。
+EmEditor MCP サーバーを使用するには、EmEditor で **MCP サーバーを有効にする** をオンにしておく必要があります。EmEditor が実行されていない場合は、AI に起動を依頼してください。EmEditor を管理者として実行している場合は、Claude も管理者として実行する必要があります。
 
 ### Claude Code
 
@@ -57,7 +57,7 @@ claude plugin install emeditor-help-pages@emurasoft
 
 3. 新しいセッションを開始するか、`/reload-plugins` を実行し、`emeditor` と `help` サーバーが `/mcp` で接続されていることを確認します。
 
-EmEditor MCP サーバーを使用するには、**MCP サーバーを有効にする** をオンにした状態で EmEditor が実行されている必要があります。EmEditor を管理者として実行している場合は、Claude Code も管理者として実行する必要があります。
+EmEditor MCP サーバーを使用するには、EmEditor で **MCP サーバーを有効にする** をオンにしておく必要があります。EmEditor が実行されていない場合は、AI に起動を依頼してください。EmEditor を管理者として実行している場合は、Claude Code も管理者として実行する必要があります。
 
 ### ChatGPT
 
@@ -86,7 +86,7 @@ EmEditor MCP サーバーの場合:
 - **コマンド**: `emeditor-mcp`、または EmEditor のフォルダーが PATH にない場合は `emeditor-mcp.exe` のフル パス。Mac の場合: `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`
 - **トランスポート プロトコル**: stdio
 
-EmEditor MCP サーバーを使用するには、**MCP サーバーを有効にする** をオンにした状態で EmEditor が実行されている必要があります。Windows では、アプリは EmEditor と同じ権限レベルで実行する必要があります。Mac では、サーバーは EmEditor が使用できるファイルとフォルダーだけを開くことができます。[Mac のファイル、フォルダー、アクセス許可](../mac/mac_files_permissions)を参照してください。
+EmEditor MCP サーバーを使用するには、EmEditor で **MCP サーバーを有効にする** をオンにしておく必要があります。EmEditor が実行されていない場合は、AI に起動を依頼してください。Windows では、アプリは EmEditor と同じ権限レベルで実行する必要があります。Mac では、サーバーは EmEditor が使用できるファイルとフォルダーだけを開くことができます。[Mac のファイル、フォルダー、アクセス許可](../mac/mac_files_permissions)を参照してください。
 
 ## チャット アプリで MCP サーバーを使用する
 

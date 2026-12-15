@@ -1,14 +1,16 @@
 # 外部工具示例
 
-- 打开 **Internet Explorer**
+在下面的示例中，**图标文件** 是在 [**外部工具属性** 对话框](../../dlg/tools/properties/index) 中勾选 **自定义图标** 后，在 **此文件中的示例图标** 中指定的文件。
 
-**命令**: C:\\Program Files\\Internet Explorer\\iexplore.exe
+- 打开 **Microsoft Edge**
 
-**参数**: $(Path)
+**命令**: C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
+
+**参数**: "$(Path)"
 
 **初始目录**: $(Dir)
 
-**图标路径**: C:\\Program Files\\Internet Explorer\\iexplore.exe
+**图标文件**: C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
 
 勾选 **保存文件**
 
@@ -20,7 +22,7 @@
 
 **初始目录**: $(Dir)
 
-**图标路径**: %WinDir%\\explorer.exe
+**图标文件**: %WinDir%\\explorer.exe
 
 - 打开 **命令提示符**
 
@@ -30,17 +32,17 @@
 
 **初始目录**: $(Dir)
 
-**图标路径**: %WinDir%\\system32\\cmd.exe
+**图标文件**: %WinDir%\\system32\\cmd.exe
 
 - 使用 **Visual C++** 编译
 
 **命令**: %WinDir%\\system32\\cmd.exe
 
-**参数**: /k "C:\\Program Files\\Visual Studio\\Vc7\\bin\\vcvars32.bat"&&cl $(Path)
+**参数**: /k "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat"&&cl $(Path)
 
 **初始目录**: $(Dir)
 
-**图标路径**: C:\\Program Files\\Visual Studio\\Common7\\IDE\\devenv.exe
+**图标文件**: C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\devenv.exe
 
 勾选 **保存文件**
 
@@ -52,45 +54,21 @@
 
 **初始目录**: $(Dir)
 
-**图标路径**:
+**图标文件**:
 
 勾选 **保存文件**
 
 - 使用 **Google** 搜索光标处的单词或所选文本
 
-**命令**: http://google.com/search?q=$(CurText)
+**命令**: https://www.google.com/search?q=$(CurText)
 
 **参数**:
 
 **初始目录**:
 
-**图标路径**:
+**图标文件**:
 
-- 从 **Microsoft Visual SourceSafe** 签出
-
-**命令**: %WinDir%\\system32\\cmd.exe
-
-**参数**: /k C:\\(SourceSafe path)\\Common\\VSS\\win32\\SS.EXE checkout
-$/(path)/$(Filename).$(Ext) -y(user name)
-
-**初始目录**: $(Dir)
-
-**图标路径**: C:\\(SourceSafe path)\\Common\\VSS\\win32\\SSEXP.EXE
-
-- 签入到 **Microsoft Visual SourceSafe**
-
-**命令**: %WinDir%\\system32\\cmd.exe
-
-**参数**: /k C:\\(SourceSafe path)\\Common\\VSS\\win32\\SS.EXE checkin
-$/(path)/$(Filename).$(Ext) -y(user name)
-
-**初始目录**: $(Dir)
-
-**图标路径**: C:\\(SourceSafe path)\\Common\\VSS\\win32\\SSEXP.EXE
-
-勾选 **保存文件**
-
-你可以在**命令**、**参数**、**初始目录**和**图标路径**中使用以下预定义参数。
+你可以在**命令**、**参数**和**初始目录**中使用以下预定义参数。
 
 $(Path) 文件的完整路径名。
 

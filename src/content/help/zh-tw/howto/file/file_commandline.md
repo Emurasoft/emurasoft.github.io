@@ -237,10 +237,10 @@
 ### `/c`
 
 ```
-/c "Normal" "filename"
+/c "Text" "filename"
 ```
 
-用預設組態打開 filename 檔案。
+用 Text 組態（預設組態）打開 filename 檔案。
 
 ### `/l`
 
@@ -330,7 +330,7 @@
 
 對於可攜式版本和市集版本的安裝，此命令會傳回錯誤，因為它們無法修改本機電腦的登錄項目。
 
-`/register` 命令需要 `/regname`、`/regkey`、`/reglabel` 和 `/regemail` 參數。註冊名稱為必要項目，但既不會傳送至服務，也不會被儲存。有關註冊欄位的詳細資訊，請參見[「註冊產品」對話方塊](../../dlg/regist/index)。
+`/register` 命令需要 `/regname`、`/regkey` 和 `/regemail` 參數。`/reglabel` 可以省略。註冊名稱不會傳送至服務，但會為電腦上的所有使用者儲存在登錄中。有關註冊欄位的詳細資訊，請參見[「註冊產品」對話方塊](../../dlg/regist/index)。
 
 如果 EmEditor 已經註冊，此命令會先取消目前的註冊，然後呼叫 `support.emeditor.com` 上的 API 來註冊 EmEditor。最後，它會顯示 UAC 提示，以便將裝置資料儲存至 `HKEY_LOCAL_MACHINE\SOFTWARE\EmSoft\EmEditor v3\Common`。
 
@@ -352,9 +352,9 @@
 
 - 在檔案中搜尋的字串必須跟在 /fc 或 /fi 之後。
 - 如果不指定任何選項，被選取的檔案只會被打開。
-- 如果 /c 沒有被指定，並且與某個組態相關聯的副檔名相同，那么會用該組態打開檔案。i
+- 如果 /c 沒有被指定，並且與某個組態相關聯的副檔名相同，那么會用該組態打開檔案。
 - 如果一個資料夾名稱被指定而不是一個檔案名，EmEditor 會用「打開」對話方塊顯示該資料夾。
 - 命令列選項區分大小寫。例如 /r 無法被識別如果寫作 /R 的話。
-- 當從命令列進行搜尋時，會一直用逸出數列。
+- 從命令列在檔案中搜尋時，除非指定 /x 或 /xnr，否則會使用逸出序列。/ff 不使用逸出序列。
 - 可以使用連字號（-）代替斜線（/）。例如，可以使用 -sp 代替 /sp。
 - 要將 EmEditor 設定為 Git 的預設文字編輯器，請打開 Git Bash 並鍵入：git config --global core.editor "emeditor.exe -sp"。

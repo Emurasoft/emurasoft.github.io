@@ -24,7 +24,7 @@
 | ![](../../images/editrepeatback.webp)[查找上一个](../../cmd/search/edit_repeat_back) | 查找上一个匹配。 |
 | ![](../../images/editrepeat.webp)[查找下一个](../../cmd/search/edit_repeat) | 查找下一个匹配。 |
 | ![](../../images/replace.webp)[替换](../../cmd/search/edit_replace) | 替换一个字符串。 |
-| ![](../../images/erasefindhilite.webp)[取消高亮](../../cmd/search/erase_find_hilite) | 取消搜索字符串的高亮。 |
+| ![](../../images/erasefindhilite.webp)[取消查找高亮](../../cmd/search/erase_find_hilite) | 取消搜索字符串的高亮。 |
 | ![](../../images/grep.webp)[在文件中查找](../../cmd/search/grep) | 在多个文件中搜索匹配的字符串。 |
 | ![](../../images/wrapnone.webp)[不换行](../../cmd/view/wrap_none) | 以不换行的方式呈现每一行。 |
 | ![](../../images/wrapbychar.webp)[按字符换行](../../cmd/view/wrap_by_char) | 按指定的字符换行。 |
@@ -39,13 +39,13 @@
 | ![](../../images/macrorun.webp)[运行宏](../../cmd/macros/quick_macro_run) | 运行宏。 |
 | ![](../../images/windowalwaystop.webp)[总是置顶](../../cmd/window/window_always_top) | 设置或取消总是将该窗口置顶显示。 |
 | ![](../../images/bookmarktoggle.webp)[设置或清除书签](../../cmd/bookmarks/bookmark_toggle) | 在当前行设置或清除书签。 |
-| ![](../../images/bookmarkprev.webp)[上一个书签](../../cmd/bookmarks/bookmark_prev) | 去到上一个书签处。 |
-| ![](../../images/bookmarknext.webp)[下一个书签](../../cmd/bookmarks/bookmark_next) | 去到下一个书签。 |
-| ![](../../images/bookmarkclear.webp)[清除书签](../../cmd/bookmarks/bookmark_clear) | 清除所有书签。 |
+| ![](../../images/bookmarkprev.webp)[转到本组文档的上一个书签](../../cmd/bookmarks/bookmark_prev) | 去到上一个书签处。 |
+| ![](../../images/bookmarknext.webp)[转到本组文档的下一个书签](../../cmd/bookmarks/bookmark_next) | 去到下一个书签。 |
+| ![](../../images/bookmarkclear.webp)[清除当前文档中的所有书签](../../cmd/bookmarks/bookmark_clear) | 清除所有书签。 |
 | ![](../../images/filesaveexit.webp)[保存并关闭](../../cmd/file/file_save_exit) | 保存并关闭当前文件。 |
 | ![](../../images/saveexitall.webp)[保存并全部关闭](../../cmd/file/save_exit_all) | 保存并关闭所有打开的文件。 |
 | ![](../../images/nextparen.webp)[查找配对的括号](../../cmd/edit/next_paren) | 移动光标到配对的圆括号/方括号。 |
-| ![](../../images/duplicateline.webp)[创建当前行的副本](../../cmd/insert/duplicate_line) | 创建当前逻辑行的副本。 |
+| ![](../../images/duplicateline.webp)[重复行](../../cmd/insert/duplicate_line) | 创建当前逻辑行的副本。 |
 | ![](../../images/insertcontrol.webp)[插入特殊字符](../../cmd/insert/insert_control) | 插入一个特殊字符。 |
 | ![](../../images/marks.webp)[段落标记](../../cmd/view/view_marks) | 显示或隐藏换行符、文件结尾或制表符标记。 |
 | ![](../../images/editcomment.webp)[注释](../../cmd/convert/edit_comment) | 注释选定区域。 |
@@ -56,14 +56,14 @@
 | ![](../../images/macroedit.webp)[编辑宏](../../cmd/macros/macro_edit) | 编辑当前选定的宏。 |
 | ![](../../images/macroselect.webp)[选择宏](../../cmd/macros/macro_select) | 选择一个宏。 |
 | ![](../../images/windowsplithorzfix.webp)[切换水平分割](../../cmd/window/window_split_horz_toggle) | 切换水平窗口分割。 |
-| ![](../../images/windowcombine.webp)[合并窗口](../../cmd/window/window_combine) | 合并多个窗口。 |
+| ![](../../images/windowcombine.webp)[启用标签页](../../cmd/window/window_combine) | 合并多个窗口。 |
 | ![](../../images/increasefontsize.webp)[增大字体](../../cmd/view/increase_font_size) | 增大显示的字体大小。 |
 | ![](../../images/decreasefontsize.webp)[减小字体](../../cmd/view/decrease_font_size) | 减小显示的字体大小。 |
 | ![](../../images/replaceinfiles.webp)[在文件中替换](../../cmd/search/replace_in_files) | 替换多个文件中的文本。 |
-| ![](../../images/bookmarkprevwithin.webp)[当前窗口中的上一个书签](../../cmd/bookmarks/bookmark_prev_within) | 去到当前窗口中的上一个书签处。 |
-| ![](../../images/bookmarknextwithin.webp)[当前窗口中的下一个书签](../../cmd/bookmarks/bookmark_next_within) | 去到当前窗口中的下一个书签处。 |
+| ![](../../images/bookmarkprevwithin.webp)[当前文档中的上一个书签](../../cmd/bookmarks/bookmark_prev_within) | 去到当前窗口中的上一个书签处。 |
+| ![](../../images/bookmarknextwithin.webp)[当前文档中的下一个书签](../../cmd/bookmarks/bookmark_next_within) | 去到当前窗口中的下一个书签处。 |
 | ![](../../images/delete.webp)[删除](../../cmd/edit/delete) | 删除选定内容，或删除光标右边的字符。 |
-| ![](../../images/full_screen.webp)[全屏](../../cmd/view/full_screen) | 切换全屏模式。 |
+| ![](../../images/full_screen.webp)[布局 1](../../cmd/view/full_screen) | 切换全屏模式。 |
 | ![](../../images/sticky.webp)[粘滞垂直模式](../../cmd/edit/vertical_mode) | 切换粘滞垂直模式。 |
 | ![](../../images/outline_min.webp)[全部折叠](../../cmd/edit/outline_collapse_all) | 当显示大纲视图时折叠整个文档。 |
 | ![](../../images/outline_exp.webp)[全部展开](../../cmd/edit/outline_expand_all) | 当显示大纲视图时展开整个文档。 |
@@ -74,10 +74,10 @@
 | ![](../../images/tsv.webp)[TSV 模式](../../cmd/csv/mode_tsv) | 选择 TSV (制表符分隔) 模式。 |
 | ![](../../images/dsv.webp)[用户定义的 DSV 模式](../../cmd/csv/mode_dsv) | 选择用户定义的 DSV (分隔符分隔) 模式。 |
 | ![](../../images/narrowing.webp)[启用/禁用仅编辑选定区域模式](../../cmd/edit/narrowing_toggle) | 启用或不用仅选定的区域可编辑，其他剩余的区域则不允许访问模式。 |
-| ![](../../images/sortinga-z.webp)[字母升序](../../cmd/sort/sort_text_a) | 在当前列中以字母升序排序文本。 |
-| ![](../../images/sortingz-a.webp)[字母降序](../../cmd/sort/sort_text_d) | 在当前列中以字母降序排序文本。 |
-| ![](../../images/sorting0-9.webp)[数字升序](../../cmd/sort/sort_num_a) | 在当前列中以升序排序数字。 |
-| ![](../../images/sorting9-0.webp)[数字降序](../../cmd/sort/sort_num_d) | 在当前列中以降序排序数字。 |
+| ![](../../images/sortinga-z.webp)[按字母升序排序](../../cmd/sort/sort_text_a) | 在当前列中以字母升序排序文本。 |
+| ![](../../images/sortingz-a.webp)[按字母降序排序](../../cmd/sort/sort_text_d) | 在当前列中以字母降序排序文本。 |
+| ![](../../images/sorting0-9.webp)[按数字升序排序](../../cmd/sort/sort_num_a) | 在当前列中以升序排序数字。 |
+| ![](../../images/sorting9-0.webp)[按数字降序排序](../../cmd/sort/sort_num_d) | 在当前列中以降序排序数字。 |
 | ![](../../images/compare24x16.webp)[比较](../../cmd/diff/compare_direct) | 不指定参数比较最后访问的两个文档。 |
 | ![](../../images/rescan24x16.webp)[重新扫描](../../cmd/diff/compare_rescan) | 重新扫描并刷新所比较的文档。 |
 | ![](../../images/sync24x16.webp)[同步滚动](../../cmd/diff/sync_scroll_direct) | 不指定参数直接同步滚动两个最近访问的文档。 |

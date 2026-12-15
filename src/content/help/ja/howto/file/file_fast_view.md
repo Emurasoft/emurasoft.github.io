@@ -58,11 +58,11 @@
 高速ビュー モードでは、次の機能は利用できません。これらの機能を使用するには、通常モードに切り替えてください。
 
 - \[ファイル\] メニュー: [\[検証\]](../../cmd/file/file_verify)、[\[印刷\]](../../cmd/file/file_print)、[\[すぐに印刷\]](../../cmd/file/file_print_direct)、[\[印刷プレビュー\]](../../cmd/file/print_preview)。
-- \[編集\] メニュー: [\[対応するタグへ\]](../../cmd/edit/next_tag)、[\[選択範囲を対応するタグへ\]](../../cmd/edit/shift_next_tag)、\[Markdown/HTML\] サブメニュー ([\[Markdown デザイン ビュー\]](../../cmd/edit/markdown_view) を含む)、[\[スペル チェック\]](../../cmd/edit/spell_toggle)、[\[構文チェック\]](../../cmd/edit/csv_validate)。
+- \[編集\] メニュー: \[Markdown/HTML\] サブメニュー ([\[Markdown デザイン ビュー\]](../../cmd/edit/markdown_view) を含む)、[\[スペル チェック\]](../../cmd/edit/spell_toggle)、[\[構文チェック\]](../../cmd/edit/csv_validate)。
 - \[挿入\] メニュー: [\[オートフィル/オートリピート\]](../../cmd/insert/auto_fill)。
 - \[変換\] メニュー: [\[改行コードを削除\]](../../cmd/convert/delete_cr_wrap)、[\[行の結合\]](../../cmd/convert/join_lines)、および \[選択範囲のエンコード/デコード\] の Base64、Markdown、HTML の変換。
 - \[ブックマーク\] メニュー: [\[この文書のブックマークを反転\]](../../cmd/bookmarks/bookmark_invert)、[\[この文書のブックマークされた行を選択\]](../../cmd/bookmarks/bookmark_select)。
-- \[検索\] メニュー: [\[次の警告すべき/Unicode文字を検索\]](../../cmd/search/find_next_unicode) と [\[Unicode文字の強調を解除\]](../../cmd/search/erase_unicode_hilite)。
+- \[検索\] メニュー: [\[対応するタグを検索\]](../../cmd/edit/next_tag)、[\[現在のタグを選択\]](../../cmd/edit/shift_next_tag)、[\[次の警告すべき/Unicode文字を検索\]](../../cmd/search/find_next_unicode) と [\[Unicode文字の強調を解除\]](../../cmd/search/erase_unicode_hilite)。
 - \[検索\] ダイアログ ボックスと \[検索\] ツール バー: \[インクリメンタル サーチ\]。\[グループのすべての文書から検索\] を使用する場合、\[すべて選択\] と \[抽出\] は、アクティブな文書以外の高速ビュー モードの文書をスキップします (\[次を検索\]、\[カウント\]、\[ブックマーク\] は、すべての文書を検索します)。
 - \[フィルター\] ツール バー: \[インクリメンタル サーチ\] と \[複数行の変更をブロック\]。
 - \[表示\] メニュー: \[折り返し\] コマンド、[\[構文チェッカー\]](../../cmd/view/toggle_validation_bar)、[\[アウトライン バー\]](../../cmd/view/outline_bar)、[\[アウトライン ガイド\]](../../cmd/view/outline_guide)、\[タブ/インデント\] オプション、[\[タグ リンク\]](../../cmd/view/tag_links)、[\[保存行のマーカーをクリア\]](../../cmd/view/clear_saved_markers)、[\[ミニマップ\]](../../cmd/window/minimap_toggle)。

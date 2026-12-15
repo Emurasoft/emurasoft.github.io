@@ -79,7 +79,7 @@ _flags_
 
 ## 注意
 
-EmEditor では、最近の JavaScript/ECMAScript の新しいメソッドは利用できません。置換表現で使用できる JavaScript は、Chakra (Microsoft Edge Legacy に相当) を使用しているため、ECMAScript 5.1 までをサポートしています。ECMAScript 5.1 より後に追加されたメソッドは利用できません。新しいメソッドを使用する前に、必須バージョンの要件を満たしているか確認してください。
+EmEditor では、最近の JavaScript/ECMAScript の新しいメソッドは利用できません。\\J を使用する場合、置換表現の JavaScript は、Chakra (Microsoft Edge Legacy に相当) を使用しているため、ECMAScript 5.1 までをサポートしています。ECMAScript 5.1 より後に追加されたメソッドは利用できません。新しいメソッドを使用するには、V8 エンジンを使用する \\V を使ってください。
 
 ## 参考
 

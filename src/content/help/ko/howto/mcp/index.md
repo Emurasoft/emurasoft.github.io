@@ -6,7 +6,7 @@ MCP(Model Context Protocol)를 사용하면 AI 앱을 외부 서비스에 연결
 
 EmEditor MCP 서버(MCP 서버 이름 `emeditor`)를 사용하면 Claude 같은 AI 앱이 EmEditor를 제어할 수 있습니다. AI는 문서를 읽고, 검색하고, 편집하며, 파일을 열고 저장하고, CSV 도구를 사용하고, 매크로를 실행할 수 있습니다.
 
-이 서버는 EmEditor에 기본 제공됩니다. 서버를 시작하려면 **사용자 지정** > **AI 옵션**으로 이동하여 **AI 활성화**와 **MCP 서버 활성화**를 켭니다. 서버는 인터넷을 통하지 않고 로컬에서 EmEditor에 연결하므로, AI 앱이 도구를 사용하려면 EmEditor가 실행 중이어야 합니다. 서버는 표준 입출력(stdio) 전송을 사용하며, MCP 클라이언트는 `emeditor-mcp` 명령으로 서버를 시작합니다. EmEditor 폴더가 PATH에 없으면 `emeditor-mcp.exe`의 전체 경로를 사용합니다. Mac에서는 명령이 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`입니다. EmEditor for Windows가 관리자 권한으로 실행되는 경우 AI 앱도 관리자 권한으로 실행해야 합니다.
+이 서버는 EmEditor에 기본 제공됩니다. 서버를 시작하려면 **사용자 지정** > **AI 옵션**으로 이동하여 **AI 활성화**와 **MCP 서버 활성화**를 켭니다. 서버는 인터넷을 통하지 않고 로컬에서 EmEditor에 연결합니다. EmEditor가 실행 중이 아니면 AI가 `StartEmEditor` 도구로 EmEditor를 열 수 있습니다. 다른 도구를 사용하려면 EmEditor가 실행 중이어야 합니다. 서버는 표준 입출력(stdio) 전송을 사용하며, MCP 클라이언트는 `emeditor-mcp` 명령으로 서버를 시작합니다. EmEditor 폴더가 PATH에 없으면 `emeditor-mcp.exe`의 전체 경로를 사용합니다. Mac에서는 명령이 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`입니다. EmEditor for Windows가 관리자 권한으로 실행되는 경우 AI 앱도 관리자 권한으로 실행해야 합니다.
 
 ## EmEditor 도움말 페이지 MCP
 
@@ -38,7 +38,7 @@ EmEditor MCP 서버(MCP 서버 이름 `emeditor`)를 사용하면 Claude 같은 
 
 다음에 같은 계정으로 로그인하여 세션을 시작하면 Claude Code에서 플러그인이 `emeditor-mcp@synced` 및 `emeditor-help-pages@synced`로 로드됩니다.
 
-EmEditor MCP 서버를 사용하려면 **MCP 서버 활성화**를 켠 상태로 EmEditor가 실행 중이어야 합니다. EmEditor가 관리자 권한으로 실행되는 경우 Claude도 관리자 권한으로 실행해야 합니다.
+EmEditor MCP 서버를 사용하려면 EmEditor에서 **MCP 서버 활성화**를 켜야 합니다. EmEditor가 실행 중이 아니면 AI에게 열어 달라고 요청하십시오. EmEditor가 관리자 권한으로 실행되는 경우 Claude도 관리자 권한으로 실행해야 합니다.
 
 ### Claude Code
 
@@ -57,7 +57,7 @@ claude plugin install emeditor-help-pages@emurasoft
 
 3. 새 세션을 시작하거나 `/reload-plugins`를 실행한 다음, `/mcp`로 `emeditor` 및 `help` 서버가 연결되어 있는지 확인합니다.
 
-EmEditor MCP 서버를 사용하려면 **MCP 서버 활성화**를 켠 상태로 EmEditor가 실행 중이어야 합니다. EmEditor가 관리자 권한으로 실행되는 경우 Claude Code도 관리자 권한으로 실행해야 합니다.
+EmEditor MCP 서버를 사용하려면 EmEditor에서 **MCP 서버 활성화**를 켜야 합니다. EmEditor가 실행 중이 아니면 AI에게 열어 달라고 요청하십시오. EmEditor가 관리자 권한으로 실행되는 경우 Claude Code도 관리자 권한으로 실행해야 합니다.
 
 ### ChatGPT
 
@@ -86,7 +86,7 @@ EmEditor MCP 서버:
 - **명령**: `emeditor-mcp`. EmEditor 폴더가 PATH에 없으면 `emeditor-mcp.exe`의 전체 경로. Mac에서는 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`
 - **전송 프로토콜**: stdio
 
-EmEditor MCP 서버를 사용하려면 **MCP 서버 활성화**를 켠 상태로 EmEditor가 실행 중이어야 합니다. Windows에서는 앱이 EmEditor와 같은 권한 수준으로 실행되어야 합니다. Mac에서는 서버가 EmEditor가 사용할 수 있는 파일과 폴더만 열 수 있습니다. [Mac의 파일, 폴더 및 권한](../mac/mac_files_permissions)을 참조하십시오.
+EmEditor MCP 서버를 사용하려면 EmEditor에서 **MCP 서버 활성화**를 켜야 합니다. EmEditor가 실행 중이 아니면 AI에게 열어 달라고 요청하십시오. Windows에서는 앱이 EmEditor와 같은 권한 수준으로 실행되어야 합니다. Mac에서는 서버가 EmEditor가 사용할 수 있는 파일과 폴더만 열 수 있습니다. [Mac의 파일, 폴더 및 권한](../mac/mac_files_permissions)을 참조하십시오.
 
 ## 채팅 앱에서 MCP 서버 사용
 

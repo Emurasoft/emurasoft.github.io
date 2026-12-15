@@ -58,11 +58,11 @@
 以下功能在快速查看模式下不可用。要使用这些功能，请切换到普通模式。
 
 - **文件** 菜单：[**验证**](../../cmd/file/file_verify)、[**打印**](../../cmd/file/file_print)、[**立即打印**](../../cmd/file/file_print_direct) 和 [**打印预览**](../../cmd/file/print_preview)。
-- **编辑** 菜单：[**查找匹配标签**](../../cmd/edit/next_tag)、[**扩展选区至匹配的标签**](../../cmd/edit/shift_next_tag)、**Markdown/HTML** 子菜单（包括 [**Markdown 设计视图**](../../cmd/edit/markdown_view)）、[**拼写检查**](../../cmd/edit/spell_toggle) 和 [**语法检查**](../../cmd/edit/csv_validate)。
+- **编辑** 菜单：**Markdown/HTML** 子菜单（包括 [**Markdown 设计视图**](../../cmd/edit/markdown_view)）、[**拼写检查**](../../cmd/edit/spell_toggle) 和 [**语法检查**](../../cmd/edit/csv_validate)。
 - **插入** 菜单：[**自动填充/自动重复**](../../cmd/insert/auto_fill)。
 - **转换** 菜单：[**移除换行符**](../../cmd/convert/delete_cr_wrap)、[**连接行**](../../cmd/convert/join_lines)，以及 **编码/解码所选内容** 中的 Base64、Markdown 和 HTML 转换。
 - **书签** 菜单：[**反转书签**](../../cmd/bookmarks/bookmark_invert) 和 [**选择书签行**](../../cmd/bookmarks/bookmark_select)。
-- **搜索** 菜单：[**查找下一个/上一个警告/Unicode 字符**](../../cmd/search/find_next_unicode) 和 [**取消 Unicode 高亮**](../../cmd/search/erase_unicode_hilite)。
+- **搜索** 菜单：[**查找匹配的标签**](../../cmd/edit/next_tag)、[**选择当前标签**](../../cmd/edit/shift_next_tag)、[**查找下一个/上一个警告/Unicode 字符**](../../cmd/search/find_next_unicode) 和 [**取消 Unicode 高亮**](../../cmd/search/erase_unicode_hilite)。
 - **查找** 对话框和 **查找** 工具栏：**渐进式搜索**。使用 **搜索群组中所有打开的文档** 时，**全部选择** 和 **提取** 会跳过活动文档以外的快速查看文档。（**查找下一个**、**统计** 和 **设为书签** 会搜索所有这些文档。）
 - **筛选** 工具栏：**渐进式搜索** 和 **阻止多行更改**。
 - **查看** 菜单：**换行** 命令、[**语法检查器**](../../cmd/view/toggle_validation_bar)、[**大纲栏**](../../cmd/view/outline_bar) 和 [**大纲导航**](../../cmd/view/outline_guide)、**制表符/缩进** 选项、[**标签链接**](../../cmd/view/tag_links)、[**清除保存过的行的标记**](../../cmd/view/clear_saved_markers) 以及 [**迷你地图**](../../cmd/window/minimap_toggle)。

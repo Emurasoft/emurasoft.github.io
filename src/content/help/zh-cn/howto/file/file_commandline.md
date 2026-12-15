@@ -237,10 +237,10 @@
 ### `/c`
 
 ```
-/c "Normal" "filename"
+/c "Text" "filename"
 ```
 
-用默认配置打开 filename 文件。
+用 Text 配置（默认配置）打开 filename 文件。
 
 ### `/l`
 
@@ -330,7 +330,7 @@
 
 对于便携版和商店版安装，该命令会返回错误，因为它们无法修改本地计算机的注册表项。
 
-`/register` 命令需要 `/regname`、`/regkey`、`/reglabel` 和 `/regemail` 参数。注册名称是必需的，但它既不会发送到服务，也不会被保存。有关注册字段的详细信息，请参见[“注册产品”对话框](../../dlg/regist/index)。
+`/register` 命令需要 `/regname`、`/regkey` 和 `/regemail` 参数。`/reglabel` 可以省略。注册名称不会发送到服务，但会为计算机上的所有用户保存在注册表中。有关注册字段的详细信息，请参见[“注册产品”对话框](../../dlg/regist/index)。
 
 如果 EmEditor 已经注册，该命令会先取消当前的注册。然后，它会调用 `support.emeditor.com` 上的 API 来注册 EmEditor。最后，它会显示 UAC 提示，以便将设备数据保存到 `HKEY_LOCAL_MACHINE\SOFTWARE\EmSoft\EmEditor v3\Common`。
 
@@ -352,9 +352,9 @@
 
 - 在文件中搜索的字符串必须跟在 /fc 或 /fi 之后。
 - 如果不指定任何选项，被选取的文件只会被打开。
-- 如果 /c 没有被指定，并且与某个配置相关联的扩展名相同，那么会用该配置打开文件。i
+- 如果 /c 没有被指定，并且与某个配置相关联的扩展名相同，那么会用该配置打开文件。
 - 如果一个文件夹名称被指定而不是一个文件名，EmEditor 会用“打开”对话框显示该文件夹。
 - 命令行选项区分大小写。例如 /r 无法被识别如果写作 /R 的话。
-- 当从命令行进行搜索时，会一直用转义序列。
+- 从命令行在文件中搜索时，除非指定 /x 或 /xnr，否则会使用转义序列。/ff 不使用转义序列。
 - 可以使用连字符（-）代替斜线（/）。例如，可以使用 -sp 代替 /sp。
 - 要将 EmEditor 设置为 Git 的默认文本编辑器，请打开 Git Bash 并键入：git config --global core.editor "emeditor.exe -sp"。

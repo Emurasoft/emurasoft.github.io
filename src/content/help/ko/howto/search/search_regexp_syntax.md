@@ -57,7 +57,7 @@ EmEditor의 정규식 구문은 Perl 정규식 구문을 기반으로 합니다.
 | upper | 모든 대문자 A-Z 및 기타 대문자. |
 | xdigit | 모든 16진수 문자 0-9, a-f, A-F. |
 | word | 모든 단어 문자 - 모든 영숫자 문자와 밑줄. |
-| unicode | 코드가 255보다 큰 모든 문자. (Regex.Boost만 해당) |
+| unicode | 코드가 255보다 큰 모든 문자. (Boost.Regex만 해당) |
 
 ## 문자 속성
 
@@ -86,7 +86,7 @@ EmEditor의 정규식 구문은 Perl 정규식 구문을 기반으로 합니다.
 | upper | 모든 대문자 A-Z 및 기타 대문자. |
 | xdigit | 모든 16진수 문자 0-9, a-f, A-F. |
 | word | 모든 단어 문자 - 모든 영숫자 문자와 밑줄. |
-| unicode | 코드가 255보다 큰 모든 문자. (Regex.Boost만 해당) |
+| unicode | 코드가 255보다 큰 모든 문자. (Boost.Regex만 해당) |
 | ascii | 모든 ASCII 문자. (Onigmo만 해당) |
 | Hiragana | 모든 히라가나 문자. (Onigmo만 해당) |
 | Katakana | 모든 가타카나 문자. (Onigmo만 해당) |

@@ -58,11 +58,11 @@
 다음 기능은 빠른 보기 모드에서 사용할 수 없습니다. 이러한 기능을 사용하려면 일반 모드로 전환하십시오.
 
 - **파일** 메뉴: [**확인**](../../cmd/file/file_verify), [**인쇄**](../../cmd/file/file_print), [**지금 인쇄**](../../cmd/file/file_print_direct), [**인쇄 미리보기**](../../cmd/file/print_preview).
-- **편집** 메뉴: [**대응태그 찾기**](../../cmd/edit/next_tag), [**대응태그 확장**](../../cmd/edit/shift_next_tag), **Markdown/HTML** 하위 메뉴([**Markdown 디자인 보기**](../../cmd/edit/markdown_view) 포함), [**맞춤법**](../../cmd/edit/spell_toggle), [**구문 검사**](../../cmd/edit/csv_validate).
+- **편집** 메뉴: **Markdown/HTML** 하위 메뉴([**Markdown 디자인 보기**](../../cmd/edit/markdown_view) 포함), [**맞춤법**](../../cmd/edit/spell_toggle), [**구문 검사**](../../cmd/edit/csv_validate).
 - **삽입** 메뉴: [**자동채우기/자동반복**](../../cmd/insert/auto_fill).
 - **변환** 메뉴: [**개행 문자 제거**](../../cmd/convert/delete_cr_wrap), [**줄 합치기**](../../cmd/convert/join_lines), **선택 영역 인코드/디코드**의 Base64, Markdown, HTML 변환.
 - **책갈피** 메뉴: [**책갈피 반전**](../../cmd/bookmarks/bookmark_invert), [**책갈피된 줄 선택하기**](../../cmd/bookmarks/bookmark_select).
-- **검색** 메뉴: [**다음/이전 경고 문자/유니코드 찾기**](../../cmd/search/find_next_unicode), [**유니코드 강조 표시 삭제**](../../cmd/search/erase_unicode_hilite).
+- **검색** 메뉴: [**대응태그 찾기**](../../cmd/edit/next_tag), [**현재 태그 선택**](../../cmd/edit/shift_next_tag), [**다음/이전 경고 문자/유니코드 찾기**](../../cmd/search/find_next_unicode), [**유니코드 강조 표시 삭제**](../../cmd/search/erase_unicode_hilite).
 - **찾기** 대화 상자 및 **찾기** 도구 모음: **증분 검색**. **그룹 내 모든 열린 문서 검색**을 사용하면 **모두 선택**과 **추출**은 활성 문서를 제외한 빠른 보기 문서를 건너뜁니다. (**다음 찾기**, **카운트**, **책갈피**는 모든 문서를 검색합니다.)
 - **필터** 도구 모음: **증분 검색**, **여러 줄 변경 차단**.
 - **보기** 메뉴: **줄 바꿈** 명령, [**구문 검사기**](../../cmd/view/toggle_validation_bar), [**윤곽 모음**](../../cmd/view/outline_bar) 및 [**윤곽 가이드**](../../cmd/view/outline_guide), **탭/들여쓰기** 옵션, [**태그 링크**](../../cmd/view/tag_links), [**저장된 줄에 대한 표식 지우기**](../../cmd/view/clear_saved_markers), [**미니맵**](../../cmd/window/minimap_toggle).

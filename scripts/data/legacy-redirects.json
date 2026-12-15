@@ -4757,7 +4757,7 @@
     "targetRaw": "https://help.emeditor.com/en/cmd/help/update_channel.html",
     "target": "https://help.emeditor.com/en/cmd/help/update_channel",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "en",
@@ -4977,7 +4977,7 @@
     "targetRaw": "https://help.emeditor.com/en/cmd/macros/record_no_mouse.html",
     "target": "https://help.emeditor.com/en/cmd/macros/record_no_mouse",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "en",
@@ -13957,7 +13957,7 @@
     "targetRaw": "https://help.emeditor.com/en/howto/customize/usage_scroll.html",
     "target": "https://help.emeditor.com/en/howto/customize/usage_scroll",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "en",
@@ -16997,7 +16997,7 @@
     "targetRaw": "https://help.emeditor.com/en/macro/file_new_prop/font_category.html",
     "target": "https://help.emeditor.com/en/macro/file_new_prop/font_category",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "en",
@@ -29647,7 +29647,7 @@
     "targetRaw": "https://help.emeditor.com/ja/cmd/help/update_channel.html",
     "target": "https://help.emeditor.com/ja/cmd/help/update_channel",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ja",
@@ -29867,7 +29867,7 @@
     "targetRaw": "https://help.emeditor.com/ja/cmd/macros/record_no_mouse.html",
     "target": "https://help.emeditor.com/ja/cmd/macros/record_no_mouse",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ja",
@@ -38827,7 +38827,7 @@
     "targetRaw": "https://help.emeditor.com/ja/howto/customize/usage_scroll.html",
     "target": "https://help.emeditor.com/ja/howto/customize/usage_scroll",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ja",
@@ -41887,7 +41887,7 @@
     "targetRaw": "https://help.emeditor.com/ja/macro/file_new_prop/font_category.html",
     "target": "https://help.emeditor.com/ja/macro/file_new_prop/font_category",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ja",
@@ -53147,7 +53147,7 @@
     "targetRaw": "https://help.emeditor.com/ko/cmd/macros/record_no_mouse.html",
     "target": "https://help.emeditor.com/ko/cmd/macros/record_no_mouse",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -59497,7 +59497,7 @@
     "targetRaw": "https://help.emeditor.com/ko/howto/customize/usage_scroll.html",
     "target": "https://help.emeditor.com/ko/howto/customize/usage_scroll",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -61607,7 +61607,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/file_new_prop/font_category.html",
     "target": "https://help.emeditor.com/ko/macro/file_new_prop/font_category",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -72587,7 +72587,7 @@
     "targetRaw": "https://help.emeditor.com/zh-cn/cmd/help/update_channel.html",
     "target": "https://help.emeditor.com/zh-cn/cmd/help/update_channel",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "zh-cn",
@@ -72817,7 +72817,7 @@
     "targetRaw": "https://help.emeditor.com/zh-cn/cmd/macros/record_no_mouse.html",
     "target": "https://help.emeditor.com/zh-cn/cmd/macros/record_no_mouse",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "zh-cn",
@@ -81797,7 +81797,7 @@
     "targetRaw": "https://help.emeditor.com/zh-cn/howto/customize/usage_scroll.html",
     "target": "https://help.emeditor.com/zh-cn/howto/customize/usage_scroll",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "zh-cn",
@@ -84837,7 +84837,7 @@
     "targetRaw": "https://help.emeditor.com/zh-cn/macro/file_new_prop/font_category.html",
     "target": "https://help.emeditor.com/zh-cn/macro/file_new_prop/font_category",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "zh-cn",
@@ -97477,7 +97477,7 @@
     "targetRaw": "https://help.emeditor.com/zh-tw/cmd/help/update_channel.html",
     "target": "https://help.emeditor.com/zh-tw/cmd/help/update_channel",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "zh-tw",
@@ -97707,7 +97707,7 @@
     "targetRaw": "https://help.emeditor.com/zh-tw/cmd/macros/record_no_mouse.html",
     "target": "https://help.emeditor.com/zh-tw/cmd/macros/record_no_mouse",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "zh-tw",
@@ -106697,7 +106697,7 @@
     "targetRaw": "https://help.emeditor.com/zh-tw/howto/customize/usage_scroll.html",
     "target": "https://help.emeditor.com/zh-tw/howto/customize/usage_scroll",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "zh-tw",
@@ -109737,7 +109737,7 @@
     "targetRaw": "https://help.emeditor.com/zh-tw/macro/file_new_prop/font_category.html",
     "target": "https://help.emeditor.com/zh-tw/macro/file_new_prop/font_category",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "zh-tw",

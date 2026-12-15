@@ -58,11 +58,11 @@
 以下功能在快速檢視模式中無法使用。若要使用這些功能，請切換至一般模式。
 
 - **檔案** 功能表: [**驗證**](../../cmd/file/file_verify)、[**列印**](../../cmd/file/file_print)、[**立即列印**](../../cmd/file/file_print_direct) 和 [**預覽列印**](../../cmd/file/print_preview)。
-- **編輯** 功能表: [**搜尋符合的標籤**](../../cmd/edit/next_tag)、[**延伸選取到配對的標籤**](../../cmd/edit/shift_next_tag)、**Markdown/HTML** 子功能表（包括 [**Markdown 設計檢視**](../../cmd/edit/markdown_view)）、[**拼字檢查**](../../cmd/edit/spell_toggle) 和 [**語法檢查**](../../cmd/edit/csv_validate)。
+- **編輯** 功能表: **Markdown/HTML** 子功能表（包括 [**Markdown 設計檢視**](../../cmd/edit/markdown_view)）、[**拼字檢查**](../../cmd/edit/spell_toggle) 和 [**語法檢查**](../../cmd/edit/csv_validate)。
 - **插入** 功能表: [**自動填滿/自動重複**](../../cmd/insert/auto_fill)。
 - **轉換** 功能表: [**移除換行字元**](../../cmd/convert/delete_cr_wrap)、[**連接行**](../../cmd/convert/join_lines)，以及 **編碼/解碼** 中的 Base64、Markdown 和 HTML 轉換。
 - **書籤** 功能表: [**倒置書籤**](../../cmd/bookmarks/bookmark_invert) 和 [**選擇書籤標示行**](../../cmd/bookmarks/bookmark_select)。
-- **搜尋** 功能表: [**尋找下一個/上一個警告/Unicode 字元**](../../cmd/search/find_next_unicode) 和 [**取消 Unicode 醒目提示**](../../cmd/search/erase_unicode_hilite)。
+- **搜尋** 功能表: [**搜尋符合的標籤**](../../cmd/edit/next_tag)、[**選擇目前的標籤**](../../cmd/edit/shift_next_tag)、[**尋找下一個/上一個警告/Unicode 字元**](../../cmd/search/find_next_unicode) 和 [**取消 Unicode 醒目提示**](../../cmd/search/erase_unicode_hilite)。
 - **尋找** 對話方塊和 **搜尋** 工具列: **漸進式搜尋**。勾選 **搜尋群組中所有文件** 時，**全部選取** 和 **擷取** 會略過使用中文檔以外的快速檢視文檔。（**尋找下一個**、**計數** 和 **設為書籤** 會搜尋所有文檔。）
 - **篩選** 工具列: **漸進式搜尋** 和 **阻止對多行進行修改**。
 - **檢視** 功能表: **換行** 命令、[**語法檢查器**](../../cmd/view/toggle_validation_bar)、[**大綱顯示條**](../../cmd/view/outline_bar) 和 [**大綱導引**](../../cmd/view/outline_guide)、**Tab/縮排** 選項、[**標籤連結**](../../cmd/view/tag_links)、[**清除儲存過的行的標記**](../../cmd/view/clear_saved_markers)，以及 [**迷你地圖**](../../cmd/window/minimap_toggle)。

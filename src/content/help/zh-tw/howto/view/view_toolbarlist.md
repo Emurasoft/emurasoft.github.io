@@ -24,7 +24,7 @@
 | ![](../../images/editrepeatback.webp)[尋找上一個](../../cmd/search/edit_repeat_back) | 尋找上一個符合。 |
 | ![](../../images/editrepeat.webp)[尋找下一個](../../cmd/search/edit_repeat) | 尋找下一個符合。 |
 | ![](../../images/replace.webp)[取代](../../cmd/search/edit_replace) | 取代一個字串。 |
-| ![](../../images/erasefindhilite.webp)[取消亮顯](../../cmd/search/erase_find_hilite) | 取消搜尋字串的亮顯。 |
+| ![](../../images/erasefindhilite.webp)[取消尋找亮顯](../../cmd/search/erase_find_hilite) | 取消搜尋字串的亮顯。 |
 | ![](../../images/grep.webp)[多檔尋找](../../cmd/search/grep) | 在多個檔案中搜尋符合的字串。 |
 | ![](../../images/wrapnone.webp)[不換行](../../cmd/view/wrap_none) | 以不換行的方式呈現每一行。 |
 | ![](../../images/wrapbychar.webp)[按字元換行](../../cmd/view/wrap_by_char) | 按指定的字元換行。 |
@@ -37,34 +37,34 @@
 | ![](../../images/commonsettings.webp)[自訂](../../cmd/tools/common_settings) | 自訂常用應用程式設置。 |
 | ![](../../images/macrorecord.webp)[開始/停止巨集記錄](../../cmd/macros/quick_macro_record) | 開始或停止巨集錄制。 |
 | ![](../../images/macrorun.webp)[執行巨集](../../cmd/macros/quick_macro_run) | 運行巨集。 |
-| ![](../../images/windowalwaystop.webp)[總是置頂](../../cmd/window/window_always_top) | 設置或取消總是將該視窗置頂顯示。 |
+| ![](../../images/windowalwaystop.webp)[最上層顯示](../../cmd/window/window_always_top) | 設置或取消總是將該視窗置頂顯示。 |
 | ![](../../images/bookmarktoggle.webp)[設置或清除書籤](../../cmd/bookmarks/bookmark_toggle) | 在目前的行設置或清除書籤。 |
-| ![](../../images/bookmarkprev.webp)[上一個書籤](../../cmd/bookmarks/bookmark_prev) | 去到上一個書籤處。 |
-| ![](../../images/bookmarknext.webp)[下一個書籤](../../cmd/bookmarks/bookmark_next) | 去到下一個書籤。 |
-| ![](../../images/bookmarkclear.webp)[清除書籤](../../cmd/bookmarks/bookmark_clear) | 清除所有書籤。 |
+| ![](../../images/bookmarkprev.webp)[轉到本組文件的上一個書籤](../../cmd/bookmarks/bookmark_prev) | 去到上一個書籤處。 |
+| ![](../../images/bookmarknext.webp)[轉到本組文件的下一個書籤](../../cmd/bookmarks/bookmark_next) | 去到下一個書籤。 |
+| ![](../../images/bookmarkclear.webp)[清除目前文件中的所有書籤](../../cmd/bookmarks/bookmark_clear) | 清除所有書籤。 |
 | ![](../../images/filesaveexit.webp)[儲存並關閉](../../cmd/file/file_save_exit) | 儲存并關閉目前的檔案。 |
 | ![](../../images/saveexitall.webp)[儲存並全部關閉](../../cmd/file/save_exit_all) | 儲存并關閉所有打開的檔案。 |
 | ![](../../images/nextparen.webp)[尋找符合的括弧](../../cmd/edit/next_paren) | 移動游標到配對的圓括號/方括號。 |
-| ![](../../images/duplicateline.webp)[創建目前的行的副本](../../cmd/insert/duplicate_line) | 創建目前的邏輯行的副本。 |
+| ![](../../images/duplicateline.webp)[重複行](../../cmd/insert/duplicate_line) | 創建目前的邏輯行的副本。 |
 | ![](../../images/insertcontrol.webp)[插入特殊字元](../../cmd/insert/insert_control) | 插入一個特殊字元。 |
 | ![](../../images/marks.webp)[段落標記](../../cmd/view/view_marks) | 顯示或隱藏換行符、檔案結尾或 Tab標記。 |
-| ![](../../images/editcomment.webp)[注釋](../../cmd/convert/edit_comment) | 注釋選定區域。 |
-| ![](../../images/edituncomment.webp)[取消注釋](../../cmd/convert/edit_uncomment) | 取消選定區域的注釋標記。 |
+| ![](../../images/editcomment.webp)[註解](../../cmd/convert/edit_comment) | 注釋選定區域。 |
+| ![](../../images/edituncomment.webp)[取消註解](../../cmd/convert/edit_uncomment) | 取消選定區域的注釋標記。 |
 | ![](../../images/indent.webp)[增加行縮排](../../cmd/convert/indent) | 增加選定區域的行縮排。 |
 | ![](../../images/unindent.webp)[減少行縮排](../../cmd/convert/unindent) | 減少選定區域的行縮排。 |
 | ![](../../images/macrosave.webp)[儲存巨集](../../cmd/macros/macro_save) | 儲存臨時巨集。 |
 | ![](../../images/macroedit.webp)[編輯巨集](../../cmd/macros/macro_edit) | 編輯目前的選定的巨集。 |
 | ![](../../images/macroselect.webp)[選擇巨集](../../cmd/macros/macro_select) | 選擇一個巨集。 |
 | ![](../../images/windowsplithorzfix.webp)[切換水平分割](../../cmd/window/window_split_horz_toggle) | 切換水平視窗分割。 |
-| ![](../../images/windowcombine.webp)[合併視窗](../../cmd/window/window_combine) | 合併多個視窗。 |
+| ![](../../images/windowcombine.webp)[啟用索引標籤](../../cmd/window/window_combine) | 合併多個視窗。 |
 | ![](../../images/increasefontsize.webp)[增大字型大小](../../cmd/view/increase_font_size) | 增大顯示的字型大小。 |
 | ![](../../images/decreasefontsize.webp)[減少字型大小](../../cmd/view/decrease_font_size) | 減小顯示的字型大小。 |
 | ![](../../images/replaceinfiles.webp)[多檔取代](../../cmd/search/replace_in_files) | 取代多個檔案中的文字。 |
-| ![](../../images/bookmarkprevwithin.webp)[目前的視窗中的上一個書籤](../../cmd/bookmarks/bookmark_prev_within) | 去到目前的視窗中的上一個書籤處。 |
-| ![](../../images/bookmarknextwithin.webp)[目前的視窗中的下一個書籤](../../cmd/bookmarks/bookmark_next_within) | 去到目前的視窗中的下一個書籤處。 |
+| ![](../../images/bookmarkprevwithin.webp)[目前文件中的上一個書籤](../../cmd/bookmarks/bookmark_prev_within) | 去到目前的視窗中的上一個書籤處。 |
+| ![](../../images/bookmarknextwithin.webp)[目前文件中的下一個書籤](../../cmd/bookmarks/bookmark_next_within) | 去到目前的視窗中的下一個書籤處。 |
 | ![](../../images/delete.webp)[刪除](../../cmd/edit/delete) | 刪除選定內容，或刪除游標右邊的字元。 |
-| ![](../../images/full_screen.webp)[全屏](../../cmd/view/full_screen) | 切換全屏模式。 |
-| ![](../../images/sticky.webp)[粘滯垂直模式](../../cmd/edit/vertical_mode) | 切換粘滯垂直模式。 |
+| ![](../../images/full_screen.webp)[版面配置 1](../../cmd/view/full_screen) | 切換全屏模式。 |
+| ![](../../images/sticky.webp)[垂直選擇模式](../../cmd/edit/vertical_mode) | 切換粘滯垂直模式。 |
 | ![](../../images/outline_min.webp)[全部摺疊](../../cmd/edit/outline_collapse_all) | 當顯示大綱視圖時折疊整個文檔。 |
 | ![](../../images/outline_exp.webp)[全部展開](../../cmd/edit/outline_expand_all) | 當顯示大綱視圖時展開整個文檔。 |
 | ![](../../images/save_as.webp)[另存新檔](../../cmd/file/file_save_as) | 使用一個新的名稱儲存目前的檔案。 |
@@ -72,29 +72,29 @@
 | ![](../../images/default_mode.webp)[標準模式](../../cmd/csv/mode_normal) | 清除 CSV (逗號分隔)，TSV ( Tab分隔)，以及 DSV (分隔符分隔) 模式。 |
 | ![](../../images/csv.webp)[CSV 模式](../../cmd/csv/mode_csv) | 選擇 CSV (逗號分隔) 模式。 |
 | ![](../../images/tsv.webp)[TSV 模式](../../cmd/csv/mode_tsv) | 選擇 TSV ( Tab分隔) 模式。 |
-| ![](../../images/dsv.webp)[使用者定義的 DSV 模式](../../cmd/csv/mode_dsv) | 選擇使用者定義的 DSV (分隔符分隔) 模式。 |
+| ![](../../images/dsv.webp)[使用者自訂的 DSV 模式](../../cmd/csv/mode_dsv) | 選擇使用者定義的 DSV (分隔符分隔) 模式。 |
 | ![](../../images/narrowing.webp)[啟用/停用僅編輯選定區域模式](../../cmd/edit/narrowing_toggle) | 啟用或不用僅選定的區域可編輯，其他剩余的區域則不允許訪問模式。 |
-| ![](../../images/sortinga-z.webp)[字母升序](../../cmd/sort/sort_text_a) | 在目前的列中以字母升序排序文字。 |
-| ![](../../images/sortingz-a.webp)[字母降序](../../cmd/sort/sort_text_d) | 在目前的列中以字母降序排序文字。 |
-| ![](../../images/sorting0-9.webp)[數字升序](../../cmd/sort/sort_num_a) | 在目前的列中以升序排序數字。 |
-| ![](../../images/sorting9-0.webp)[數字降序](../../cmd/sort/sort_num_d) | 在目前的列中以降序排序數字。 |
+| ![](../../images/sortinga-z.webp)[按字母升序排序](../../cmd/sort/sort_text_a) | 在目前的列中以字母升序排序文字。 |
+| ![](../../images/sortingz-a.webp)[按字母降序排序](../../cmd/sort/sort_text_d) | 在目前的列中以字母降序排序文字。 |
+| ![](../../images/sorting0-9.webp)[按數字升序排序](../../cmd/sort/sort_num_a) | 在目前的列中以升序排序數字。 |
+| ![](../../images/sorting9-0.webp)[按數字降序排序](../../cmd/sort/sort_num_d) | 在目前的列中以降序排序數字。 |
 | ![](../../images/compare24x16.webp)[比較](../../cmd/diff/compare_direct) | 不指定參數比較最后訪問的兩個文檔。 |
 | ![](../../images/rescan24x16.webp)[重新掃描](../../cmd/diff/compare_rescan) | 重新掃描并重新整理所比較的文檔。 |
 | ![](../../images/sync24x16.webp)[同步捲動](../../cmd/diff/sync_scroll_direct) | 不指定參數直接同步捲動兩個最近訪問的文檔。 |
 | ![](../../images/reset24x16.webp)[重設](../../cmd/diff/compare_reset) | 重設比較或同步捲動模式并清除比較結果。 |
 | ![](../../images/line_number24x16.webp)[行號](../../cmd/view/view_line_numbers) | 顯示或隱藏行號。 |
 | ![](../../images/ruler24x16.webp)[尺規](../../cmd/view/view_ruler) | 顯示或隱藏尺規。 |
-| ![](../../images/plugin_outline.webp)[大綱顯示](../../cmd/view/outline_bar_guide) | 顯示或隱藏大綱顯示條和大綱導引。 |
+| ![](../../images/plugin_outline.webp)[切換大綱顯示條和導引](../../cmd/view/outline_bar_guide) | 顯示或隱藏大綱顯示條和大綱導引。 |
 | ![](../../images/auto_indent24x16.webp)[自動縮排](../../cmd/view/toggle_auto_indent) | 啟用或停用自動縮排。 |
-| ![](../../images/space_tab24x16.webp)[將 Tab轉換為空白](../../cmd/view/toggle_spaces_tab) | 將 Tab轉換為空白。 |
+| ![](../../images/space_tab24x16.webp)[將 Tab 轉換為空格](../../cmd/view/toggle_spaces_tab) | 將 Tab轉換為空白。 |
 | ![](../../images/wrap_indent24x16.webp)[換行縮排](../../cmd/view/toggle_wrap_indent) | 啟用或停用換行縮排。 |
 | ![](../../images/tab_column24x16.webp)[Tab 欄](../../cmd/view/tab_column_popup) | 顯示一個快顯功能表來選擇制表欄。 |
 | ![](../../images/indent_column24x16.webp)[縮排欄](../../cmd/view/indent_column_popup) | 顯示一個快顯功能表來選擇縮排欄。 |
-| ![](../../images/html2uni24x16.webp)[將 HTML/XML 字元引用轉換為 Unicode](../../cmd/convert/decode_html_char_ref) | 解碼選中的 HTML/XML 字元引用文字。 |
-| ![](../../images/uni2html24x16.webp)[將 Unicode 轉換為 HTML/XML 數字字元引用](../../cmd/convert/encode_html_char_ref) | 把選中的文字編碼為 HTML/XML 數字字元引用。 |
+| ![](../../images/html2uni24x16.webp)[將 HTML/XML 字元參考轉換為 Unicode](../../cmd/convert/decode_html_char_ref) | 解碼選中的 HTML/XML 字元引用文字。 |
+| ![](../../images/uni2html24x16.webp)[將 Unicode 轉換為 HTML/XML 字元值參照](../../cmd/convert/encode_html_char_ref) | 把選中的文字編碼為 HTML/XML 數字字元引用。 |
 | ![](../../images/ucs2uni24x16.webp)[將通用字元名稱轉換為 Unicode](../../cmd/convert/decode_ucn) | 解碼選中的選中的通用字元名稱文字。 |
 | ![](../../images/uni2ucs24x16.webp)[將 Unicode 轉換為通用字元名稱](../../cmd/convert/encode_ucn) | 將選中的文字用通用字元名稱編碼。 |
-| ![](../../images/spelling24x16.webp)[拼寫檢查](../../cmd/edit/spell_toggle) | 對文檔進行拼寫檢查。 |
+| ![](../../images/spelling24x16.webp)[拼字檢查](../../cmd/edit/spell_toggle) | 對文檔進行拼寫檢查。 |
 | ![](../../images/emeditor12_toggle_find_bar_button.webp)[搜尋工具列](../../cmd/view/show_find_bar) | 顯示或隱藏搜尋工具列。 |
 | ![](../../images/emeditor12_back_button.webp)[後退](../../cmd/edit/caret_back) | 移動游標至上一位置。 |
 | ![](../../images/emeditor12_forward_button.webp)[前進](../../cmd/edit/caret_forward) | 移動游標至下一位置。 |

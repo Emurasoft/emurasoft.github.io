@@ -78,7 +78,7 @@ _flags_
 
 ## 注意
 
-EmEditor 中没有当前 JavaScript/ECMAScript 中的许多新方法。替换表达式使用 Chakra（相当于 Microsoft Edge Legacy），并且最多支持到 ECMAScript 5.1，因此不支持 ECMAScript 5.1 之后引入的新方法。
+EmEditor 中没有当前 JavaScript/ECMAScript 中的许多新方法。使用 \\J 时，替换表达式使用 Chakra（相当于 Microsoft Edge Legacy），并且最多支持到 ECMAScript 5.1，因此不支持 ECMAScript 5.1 之后引入的新方法。要使用新方法，请使用采用 V8 引擎的 \\V。
 
 ## 请同样参考
 

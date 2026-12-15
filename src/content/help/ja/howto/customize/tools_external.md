@@ -1,16 +1,18 @@
 # 外部ツールの定義例
 
--  インターネット エクスプローラーを開く
+次の例の \[アイコン ファイル\] は、[\[外部ツールのプロパティ\] ダイアログ ボックス](../../dlg/tools/properties/index) で \[カスタム アイコン\] をチェックしてから、\[アイコン抽出元ファイル名\] に指定するファイルです。
 
-\[コマンド\] C:\\Program Files\\Internet Explorer\\iexplore.exe
+- Microsoft Edge を開く
 
-\[引数\] $(Path)
+\[コマンド\] C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
+
+\[引数\] "$(Path)"
 
 \[初期フォルダー\] $(Dir)
 
-\[アイコン パス\] C:\\Program Files\\Internet Explorer\\iexplore.exe
+\[アイコン ファイル\] C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
 
-\[ファイルを保存\] をチェック
+\[ファイルを保存する\] をチェック
 
 - エクスプローラーを開く
 
@@ -20,7 +22,7 @@
 
 \[初期フォルダー\] $(Dir)
 
-\[アイコン パス\] %WinDir%\\explorer.exe
+\[アイコン ファイル\] %WinDir%\\explorer.exe
 
 - コマンド プロンプトを開く
 
@@ -30,19 +32,19 @@
 
 \[初期フォルダー\] $(Dir)
 
-\[アイコン パス\] %WinDir%\\system32\\cmd.exe
+\[アイコン ファイル\] %WinDir%\\system32\\cmd.exe
 
 - Visual C++ でコンパイル
 
 \[コマンド\] %WinDir%\\system32\\cmd.exe
 
-\[引数\] /k "C:\\Program Files\\Visual Studio\\Vc7\\bin\\vcvars32.bat"&&cl $(Path)
+\[引数\] /k "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat"&&cl $(Path)
 
 \[初期フォルダー\] $(Dir)
 
-\[アイコン パス\] C:\\Program Files\\Visual Studio\\Common7\\IDE\\devenv.exe
+\[アイコン ファイル\] C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\devenv.exe
 
-\[ファイルを保存\] をチェック
+\[ファイルを保存する\] をチェック
 
 - 関連付けられたファイルを実行
 
@@ -52,45 +54,21 @@
 
 \[初期フォルダー\] $(Dir)
 
-\[アイコン パス\]
+\[アイコン ファイル\]
 
-\[ファイルを保存\] をチェック
+\[ファイルを保存する\] をチェック
 
 - Google でカーソル位置の単語 (または選択した文字列) を検索
 
-\[コマンド\] http://google.com/search?ie=Shift\_JIS&q=$(CurText)
+\[コマンド\] https://www.google.com/search?q=$(CurText)
 
 \[引数\]
 
 \[初期フォルダー\]
 
-\[アイコン パス\]
+\[アイコン ファイル\]
 
-- Microsoft Visual SourceSafe からチェックアウトする
-
-\[コマンド\] %WinDir%\\system32\\cmd.exe
-
-\[引数\] /k C:\\(SourceSafe のパス)\\Common\\VSS\\win32\\SS.EXE checkout
-$/(パス)/$(Filename).$(Ext) -y(ユーザー名)
-
-\[初期フォルダー\] $(Dir)
-
-\[アイコン パス\] C:\\(SourceSafe のパス)\\Common\\VSS\\win32\\SSEXP.EXE
-
-- Microsoft Visual SourceSafe にチェック インする
-
-\[コマンド\] %WinDir%\\system32\\cmd.exe
-
-\[引数\] /k C:\\(SourceSafe のパス)\\Common\\VSS\\win32\\SS.EXE checkin
-$/(パス)/$(Filename).$(Ext) -y(ユーザー名)
-
-\[初期フォルダー\] $(Dir)
-
-\[アイコン パス\] C:\\(SourceSafe のパス)\\Common\\VSS\\win32\\SSEXP.EXE
-
-\[ファイルを保存\] をチェック
-
-\[コマンド\]、\[引数\]、\[初期フォルダー\]、\[アイコン パス\] には、次のあらかじめ定義された引数を使うことができます。
+\[コマンド\]、\[引数\]、\[初期フォルダー\] には、次のあらかじめ定義された引数を使うことができます。
 
 $(Path) ファイルの完全パス名
 

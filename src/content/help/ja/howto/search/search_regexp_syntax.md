@@ -59,7 +59,7 @@ EmEditor は、Perl の正規表現構文に基づいています。
 | upper | 任意の A-Z、その他の大文字。 |
 | xdigit | 任意の 16 進数文字 0-9、a-f、A-F。 |
 | word | 任意の単語文字 (すべての alnum 文字と下線)。 |
-| unicode | 文字コード値が 256 以上の任意の文字。(Regex.Boost のみ) |
+| unicode | 文字コード値が 256 以上の任意の文字。(Boost.Regex のみ) |
 
 ## 文字プロパティ
 
@@ -89,7 +89,7 @@ EmEditor は、Perl の正規表現構文に基づいています。
 | upper | 任意の A-Z、その他の大文字。 |
 | xdigit | 任意の 16 進数文字 0-9、a-f、A-F。 |
 | word | 任意の単語文字 (すべての alnum 文字と下線)。 |
-| unicode | 文字コード値が 256 以上の任意の文字。(Regex.Boost のみ) |
+| unicode | 文字コード値が 256 以上の任意の文字。(Boost.Regex のみ) |
 | ascii | ASCII 文字。(Onigmo のみ) |
 | Hiragana | ひらがな。(Onigmo のみ) |
 | Katakana | カタカナ。(Onigmo のみ) |
