@@ -18,9 +18,10 @@ describe('sitemapUrls', () => {
 	});
 
 	test('omits x-default when English lacks the page', async () => {
-		const urls = await sitemapUrls('ko');
-		const koreanOnly = urls.find((url) => url.loc === 'https://help.emeditor.com/ko/cmd/edit/adjust_column');
-		expect(koreanOnly?.alternates.some((item) => item.lang === 'x-default')).toBe(false);
+		const urls = await sitemapUrls('ja');
+		const japaneseOnly = urls.find((url) => url.loc === 'https://help.emeditor.com/ja/history/v400');
+		expect(japaneseOnly).toBeDefined();
+		expect(japaneseOnly?.alternates.some((item) => item.lang === 'x-default')).toBe(false);
 	});
 });
 

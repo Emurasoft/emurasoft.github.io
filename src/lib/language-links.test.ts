@@ -9,7 +9,7 @@ describe('languageLinks', () => {
 		expect(links).toEqual([
 			{ lang: 'en', href: '/en/about/' },
 			{ lang: 'ja', href: '/ja/about/' },
-			{ lang: 'ko', href: '/ko/' },
+			{ lang: 'ko', href: '/ko/about/' },
 			{ lang: 'zh-cn', href: '/zh-cn/about/' },
 			{ lang: 'zh-tw', href: '/zh-tw/about/' },
 		]);

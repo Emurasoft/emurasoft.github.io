@@ -13,8 +13,11 @@ describe('translationLinks', () => {
 	});
 
 	test('leaves out languages without the page', () => {
-		expect(translationLinks('cmd/edit/adjust_column')).toEqual([
-			{ lang: 'ko', href: 'https://help.emeditor.com/ko/cmd/edit/adjust_column' },
+		expect(translationLinks('history/v20_0')).toEqual([
+			{ lang: 'en', href: 'https://help.emeditor.com/en/history/v20_0' },
+			{ lang: 'ja', href: 'https://help.emeditor.com/ja/history/v20_0' },
+			{ lang: 'zh-cn', href: 'https://help.emeditor.com/zh-cn/history/v20_0' },
+			{ lang: 'zh-tw', href: 'https://help.emeditor.com/zh-tw/history/v20_0' },
 		]);
 	});
 
