@@ -14,12 +14,12 @@ lParam = 0;
 
 `hwndParent`
 
-The window handle of the EmEditor frame window.
+The window handle of the EmEditor frame window or a dialog box such as the Plug-ins Settings dialog box.
 
 `flags`
 
 Specifies the bitmap size and color depth for a bitmap to retrieve. It is a
-combination of the following flags.
+combination of the following flags. EmEditor currently does not send BITMAP\_256\_COLOR.
 
 | Value | Meaning |
 | --- | --- |

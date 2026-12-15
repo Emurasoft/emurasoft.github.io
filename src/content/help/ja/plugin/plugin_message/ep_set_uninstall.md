@@ -5,8 +5,8 @@
 ```
 EP_SET_UNINSTALL
 hwnd = hwndParent;
-wParam = (WPARAM) (LPTSTR) pszUninstallCommand;
-lParam = (LPARAM) (LPTSTR) pszUninstallParam;
+wParam = (WPARAM) (LPWSTR) pszUninstallCommand;
+lParam = (LPARAM) (LPWSTR) pszUninstallParam;
 ```
 
 ## パラメーター
@@ -27,13 +27,17 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 次のうちのいずれかの値を返します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | UNINSTALL\_FALSE | アンインストールを実行しません。 |
 | UNINSTALL\_SIMPLE\_DELETE | 単純に実行中のプラグインの DLL ファイルを削除します。 |
 | UNINSTALL\_RUN\_COMMAND | 指定するコマンドを実行します。 |
 
 TRUE (1) は UNINSTALL\_SIMPLE\_DELETE と同じ意味に、FALSE (0) は UNINSTALL\_FALSE と同じ意味になります。
+
+## 解説
+
+戻り値が UNINSTALL\_FALSE 以外の場合、EmEditor は、[EVENT\_CLOSE](../event/index) イベントを送ってプラグインを解放してから、DLL ファイルを削除するか、コマンドを実行します。
 
 ## バージョン
 

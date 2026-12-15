@@ -1,6 +1,6 @@
 # EP\_QUERY\_PROPERTIES
 
-查询属性是否被启用。
+查询属性是否可用。
 
 ```
 EP_QUERY_PROPERTIES
@@ -17,4 +17,4 @@ lParam = 0;
 
 ## 返回值
 
-你必须返回 TRUE 如果属性可用，或 FALSE 如果属性不可用。
+如果属性可用，您必须返回 TRUE；如果属性不可用，则必须返回 FALSE。

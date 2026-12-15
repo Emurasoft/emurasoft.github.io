@@ -13,7 +13,7 @@ lParam = 0;
 
 `hwndParent`
 
-The window handle of the EmEditor frame window.
+The window handle of the EmEditor frame window or a dialog box such as the Plug-ins Settings dialog box.
 
 `flags`
 

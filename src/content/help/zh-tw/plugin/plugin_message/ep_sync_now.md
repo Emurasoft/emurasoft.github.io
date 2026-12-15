@@ -1,6 +1,6 @@
 # EP\_SYNC\_NOW
 
-如果支持同步功能，則指示外掛程式立即同步。
+如果支援同步功能，則指示外掛程式立即同步。
 
 ```
 EP_SYNC_NOW
@@ -13,11 +13,11 @@ lParam = 0;
 
 `hwndView`
 
-活動的 EmEditor 視圖的視窗控點。
+活動的 EmEditor 檢視的視窗控制代碼。
 
 `nFlags`
 
-此標志可以包括以下值的組合。SYNC\_FLAG\_SEND 和 SYNC\_FLAG\_RECEIVE 不能同時指定。
+這個旗標可以包括以下值的組合。SYNC\_FLAG\_SEND 和 SYNC\_FLAG\_RECEIVE 不能同時指定。
 
 | 值 | 含義 |
 | --- | --- |
@@ -32,4 +32,4 @@ lParam = 0;
 
 ## 版本
 
-支持 Version 20.9 或之後的版本。
+支援 Version 20.9 或之後的版本。

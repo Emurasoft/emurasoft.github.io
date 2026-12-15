@@ -1,6 +1,6 @@
 # EP\_USE\_DROPPED\_FILES
 
-查询插件是否想要用删除的文件。
+查询插件是否要使用被拖放的文件。
 
 ```
 EP_USE_DROPPED_FILES
@@ -13,11 +13,11 @@ lParam = 0;
 
 `hwndView`
 
-EmEditor 查看的窗口句柄。
+EmEditor 视图的窗口句柄。
 
 ## 返回值
 
-如果返回值是 TRUE，EmEditor 不会打开被删除的文件。
+如果返回值是 TRUE，EmEditor 不会打开被拖放的文件。
 
 ## 支持版本
 

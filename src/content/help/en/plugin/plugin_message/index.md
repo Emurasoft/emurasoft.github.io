@@ -1,6 +1,6 @@
 # Messages to Plug-ins
 
-|     |     |
+| Message | Description |
 | --- | --- |
 | [EP\_DISABLE\_AUTO\_COMPLETE](ep_disable_auto_complete) | Queries whether the auto complete for brackets/quotation marks feature should be disabled. |
 | [EP\_GET\_BITMAP](ep_get_bitmap) | Retrieves bitmap resource IDs for various sizes and color depths for the plug-in displayed on a toolbar. |
@@ -19,7 +19,7 @@
 | [EP\_USER\_MSG](ep_user_msg) | Sends the plug-in user-defined messages. |
 | [EP\_SYNC\_NOW](ep_sync_now) | Instructs the plug-in to sync now if the sync feature is supported. |
 
-These messages are used by [Functions to Export PlugInProc](../exports/index).
+EmEditor sends these messages to the [PlugInProc function](../exports/index) that the plug-in exports.
 
 These constants are defined in the header file (plugin.h).
 

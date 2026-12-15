@@ -5,8 +5,8 @@
 ```
 EP_SET_UNINSTALL
 hwnd = hwndParent;
-wParam = (WPARAM) (LPTSTR) pszUninstallCommand;
-lParam = (LPARAM) (LPTSTR) pszUninstallParam;
+wParam = (WPARAM) (LPWSTR) pszUninstallCommand;
+lParam = (LPARAM) (LPWSTR) pszUninstallParam;
 ```
 
 ## 매개 변수
@@ -27,13 +27,17 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 반환 값은 다음 값 중 하나입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | UNINSTALL\_FALSE | 제거하지 않습니다. |
 | UNINSTALL\_SIMPLE\_DELETE | 플러그 인 DLL 파일을 단순히 삭제합니다. |
 | UNINSTALL\_RUN\_COMMAND | 지정한 명령을 실행합니다. |
 
 TRUE (1)는 UNINSTALL\_SIMPLE\_DELETE와 같은 의미이고, FALSE (0)는 UNINSTALL\_FALSE와 같은 의미입니다.
+
+## 참고
+
+반환 값이 UNINSTALL\_FALSE가 아니면 EmEditor는 [EVENT\_CLOSE](../event/index) 이벤트를 보내고 플러그 인을 언로드한 다음 DLL 파일을 삭제하거나 명령을 실행합니다.
 
 ## 버전
 

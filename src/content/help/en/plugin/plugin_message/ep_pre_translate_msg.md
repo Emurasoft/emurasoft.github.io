@@ -17,11 +17,11 @@ The window handle to the EmEditor view.
 
 `pMsg`
 
-The pointer to the window message before translated.
+Pointer to the window message before it is translated.
 
 ## Return Values
 
-If the return value is TRUE, the message is not be continued to be translated or dispatched. If the return value is FALSE, the message is continued to be translated or dispatched.
+If the return value is TRUE, the message is not translated or dispatched any further, and it is not sent to the remaining plug-ins. If the return value is FALSE, EmEditor continues to process the message.
 
 ## Version
 

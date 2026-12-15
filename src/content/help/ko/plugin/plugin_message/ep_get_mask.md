@@ -13,7 +13,7 @@ lParam = 0;
 
 `hwndParent`
 
-EmEditor 프레임 창의 창 핸들입니다.
+EmEditor 프레임 창의 창 핸들 또는 플러그 인 설정 대화 상자와 같은 대화 상자의 창 핸들입니다.
 
 `flags`
 

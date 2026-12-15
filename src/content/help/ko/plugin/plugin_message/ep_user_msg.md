@@ -27,6 +27,10 @@ EmEditor 보기의 창 핸들입니다.
 
 반환 값의 의미는 플러그 인에 따라 다릅니다.
 
+## 참고
+
+이 메시지는 다른 플러그 인이 PLUGIN\_FLAG\_USER\_MSG를 지정하여 [Editor\_ExecPlugin](../macro/editor_execplugin) 인라인 함수를 사용하거나, 매크로가 eePluginUserMessage를 지정하여 [`ExecutePlugin`](../../macro/editor/editor_executeplugin) 메서드를 사용할 때 보내집니다.
+
 ## 버전
 
 버전 15.5 이상에서 지원됩니다.

@@ -2,10 +2,10 @@
 
 | メッセージ | 説明 |
 | --- | --- |
-| [EP\_DISABLE\_AUTO\_COMPLETE](ep_disable_auto_complete) | 括弧/引用符機能の自動完了を無効にするかどうかを尋ねます。 |
+| [EP\_DISABLE\_AUTO\_COMPLETE](ep_disable_auto_complete) | 括弧/引用符の自動補完機能を無効にするかどうかを尋ねます。 |
 | [EP\_GET\_BITMAP](ep_get_bitmap) | ツールバーに表示される様々なサイズと色数のプラグイン ボタンのビットマップのリソースIDを取得します。 |
 | [EP\_GET\_INFO](ep_get_info) | プラグインに関するさまざまな情報を取得します。(Version 5.00 以上で対応) |
-| [EP\_GET\_MASK](ep_get_mask) | ツールバーに表示されるプラグイン ボタンのマスク カラーを取得します |
+| [EP\_GET\_MASK](ep_get_mask) | ツールバーに表示されるプラグイン ボタンのマスク カラーを取得します。 |
 | [EP\_GET\_MENU\_TEXT](ep_get_menu_text) | プラグインのメニュー項目のテキストを取得します。 |
 | [EP\_GET\_NAME](ep_get_name) | プラグインの名前を取得します。 |
 | [EP\_GET\_STATUS\_MESSAGE](ep_get_status_message) | ステータス バーのテキストとツール バーのツール チップ用テキストを結合した文字列を取得します。 |

@@ -1,6 +1,6 @@
 # EP\_PRE\_TRANSLATE\_MSG
 
-在每一条 Windows 消息被翻译之前召集。
+在每个 Windows 消息被转换之前调用。
 
 ```
 EP_PRE_TRANSLATE_MSG
@@ -13,16 +13,16 @@ lParam = (LPARAM) (MSG*) pMsg;
 
 `hwndView`
 
-EmEditor 查看的窗口句柄。
+EmEditor 视图的窗口句柄。
 
 `pMsg`
 
-指针指向窗口消息在被翻译之前。
+指向被转换之前的窗口消息的指针。
 
 ## 返回值
 
-如果返回值是 TRUE，消息不会被继续翻译或发送。如果返回值是 FALSE，消息会被继续翻译或发送。
+如果返回值是 TRUE，该消息不会再被转换或分派，也不会发送给其余的插件。如果返回值是 FALSE，EmEditor 会继续处理该消息。
 
 ## 支持版本
 
-Supported on Version 6.00 或之后的版本。
+支持 EmEditor 6.00 或之后的版本。

@@ -5,15 +5,15 @@
 ```
 EP_SET_UNINSTALL
 hwnd = hwndParent;
-wParam = (WPARAM) (LPTSTR) pszUninstallCommand;
-lParam = (LPARAM) (LPTSTR) pszUninstallParam;
+wParam = (WPARAM) (LPWSTR) pszUninstallCommand;
+lParam = (LPARAM) (LPWSTR) pszUninstallParam;
 ```
 
 ## 参数
 
 `hwndParent`
 
-插件设定对话框的窗口处理。
+插件设置对话框的窗口句柄。
 
 `pszUninstallCommand`
 
@@ -27,13 +27,17 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 返回值可以是下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | UNINSTALL\_FALSE | 不卸载。 |
 | UNINSTALL\_SIMPLE\_DELETE | 只移除 DLL 插件文件。 |
 | UNINSTALL\_RUN\_COMMAND | 运行指定的命令。 |
 
 TRUE (1) 与 UNINSTALL\_SIMPLE\_DELETE 含义相同，FALSE (0) 与 UNINSTALL\_FALSE 含义相同。
+
+## 备注
+
+如果返回值不是 UNINSTALL\_FALSE，EmEditor 会先发送 [EVENT\_CLOSE](../event/index) 事件并释放插件 DLL，然后再删除 DLL 文件或运行命令。
 
 ## 版本
 

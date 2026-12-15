@@ -1,6 +1,6 @@
 # EP\_PRE\_TRANSLATE\_MSG
 
-在每一條 Windows 消息被翻譯之前召集。
+在每個 Windows 消息被轉換之前調用。
 
 ```
 EP_PRE_TRANSLATE_MSG
@@ -17,12 +17,12 @@ EmEditor 檢視的視窗控制代碼。
 
 `pMsg`
 
-指針指向視窗消息在被翻譯之前。
+指向被轉換之前的視窗消息的指標。
 
 ## 返回值
 
-如果返回值是 TRUE，消息不會被繼續翻譯或發送。如果返回值是 FALSE，消息會被繼續翻譯或發送。
+如果返回值是 TRUE，該消息不會再被轉換或分派，也不會發送給其餘的外掛程式。如果返回值是 FALSE，EmEditor 會繼續處理該消息。
 
-## 支持版本
+## 支援版本
 
-Supported on Version 6.00 或之後的版本。
+支援 EmEditor 6.00 或之後的版本。

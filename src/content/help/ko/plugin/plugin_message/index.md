@@ -1,6 +1,6 @@
 # 플러그 인 메시지
 
-|     |     |
+| 메시지 | 설명 |
 | --- | --- |
 | [EP\_DISABLE\_AUTO\_COMPLETE](ep_disable_auto_complete) | 괄호/따옴표 자동 완성 기능을 사용하지 않도록 할지 여부를 조회합니다. |
 | [EP\_GET\_BITMAP](ep_get_bitmap) | 도구 모음에 표시되는 플러그 인의 다양한 크기와 색 농도에 대한 비트맵 리소스 ID를 가져옵니다. |

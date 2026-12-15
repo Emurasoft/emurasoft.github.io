@@ -5,8 +5,8 @@ Uninstalls the plug-in.
 ```
 EP_SET_UNINSTALL
 hwnd = hwndParent;
-wParam = (WPARAM) (LPTSTR) pszUninstallCommand;
-lParam = (LPARAM) (LPTSTR) pszUninstallParam;
+wParam = (WPARAM) (LPWSTR) pszUninstallCommand;
+lParam = (LPARAM) (LPWSTR) pszUninstallParam;
 ```
 
 ## Parameters
@@ -27,7 +27,7 @@ Pointer to a buffer of MAX\_PATH characters that receives the parameter for the 
 
 The return value is one of following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | UNINSTALL\_FALSE | Does not uninstall. |
 | UNINSTALL\_SIMPLE\_DELETE | Simply removes the plug-in DLL file. |
@@ -35,6 +35,10 @@ The return value is one of following values.
 
 TRUE (1) has the same meaning as UNINSTALL\_SIMPLE\_DELETE, and FALSE (0) has
 the same meaning as UNINSTALL\_FALSE.
+
+## Remarks
+
+If the return value is not UNINSTALL\_FALSE, EmEditor sends the [EVENT\_CLOSE](../event/index) event and unloads the plug-in before it deletes the DLL file or runs the command.
 
 ## Version
 

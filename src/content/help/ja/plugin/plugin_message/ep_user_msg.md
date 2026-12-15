@@ -27,6 +27,10 @@ EmEditor ビューのウィンドウ ハンドルが格納されています。
 
 戻り値の意味は各プラグインに依存します。
 
+## 解説
+
+このメッセージは、他のプラグインが PLUGIN\_FLAG\_USER\_MSG を指定して [Editor\_ExecPlugin](../macro/editor_execplugin) インライン関数を使用した場合、またはマクロが eePluginUserMessage を指定して [`ExecutePlugin`](../../macro/editor/editor_executeplugin) メソッドを使用した場合に送られます。
+
 ## バージョン
 
 Version 15.5 以上で利用できます。

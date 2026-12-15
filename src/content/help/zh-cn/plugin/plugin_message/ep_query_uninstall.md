@@ -1,6 +1,6 @@
 # EP\_QUERY\_UNINSTALL
 
-查询插件是否被卸载。
+查询插件是否可以被卸载。
 
 ```
 EP_QUERY_UNINSTALL

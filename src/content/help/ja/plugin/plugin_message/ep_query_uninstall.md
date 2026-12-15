@@ -1,6 +1,6 @@
 # EP\_QUERY\_UNINSTALL
 
-アンインストールが利用可能どうかを調べます。
+アンインストールが利用可能かどうかを調べます。
 
 ```
 EP_QUERY_UNINSTALL
