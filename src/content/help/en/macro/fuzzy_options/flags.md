@@ -6,7 +6,7 @@ The value must be zero or a combination of the following values.
 
 |     |     |
 | --- | --- |
-| eeFuzzyIgnoreCombining | combining haracters, such as diacritics, dakuten, and handakuten, are ignored. |
+| eeFuzzyIgnoreCombining | combining characters, such as diacritics, dakuten, and handakuten, are ignored. |
 | eeFuzzyIgnoreEmoji | emoji sequences are ignored. |
 | eeFuzzyIgnoreKanaSize | the difference between small and large kana characters is ignored. |
 | eeFuzzyIgnoreKanaType | the difference between Hiragana and Katakana characters is ignored. |

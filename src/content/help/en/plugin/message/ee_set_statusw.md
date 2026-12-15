@@ -25,7 +25,7 @@ Specifies a combination of the following values.
 | STATUS\_FLAG\_MESSAGE | Displays a message in the default highlight color. |
 | STATUS\_FLAG\_WARNING | Displays a message in yellow . |
 | STATUS\_FLAG\_ERROR | Displays a message in red. |
-| STATUS\_FLAG\_ERASE\_SHORTLY | Displays a message in a few weconds, and then erases it. |
+| STATUS\_FLAG\_ERASE\_SHORTLY | Displays a message in a few seconds, and then erases it. |
 
 ## Return Values
 

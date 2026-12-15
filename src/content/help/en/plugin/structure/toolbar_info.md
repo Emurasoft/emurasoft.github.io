@@ -25,7 +25,7 @@ typedef struct _TOOLBAR_INFO {
 
 `cbSize`
 
-Size of this data structure, in bytes. Set this member to sizeof( TOOLBAR\_INFO ) before sending the TOOLBAR\_INFO message.
+Size of this data structure, in bytes. Set this member to sizeof( TOOLBAR\_INFO ) before sending the [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) message.
 
 `hwndRebar`
 

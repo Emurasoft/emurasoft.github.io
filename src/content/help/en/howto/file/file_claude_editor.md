@@ -24,7 +24,7 @@ When you press Ctrl+G in Claude Code's [interactive mode](https://code.claude.co
    - If the `"env"` section already exists, add the line `"VISUAL": "emeditor /sp"` inside, ensuring the previous line ends with a comma.
    - If there is no `"env"` section, add the entire block shown above. If the file already contains other settings, add `"env"` alongside them, separated by a comma.
    - Save the file.
-5. Run Claude Code. When you press Ctrl+G, EmEditor should open. Typing text into the open document and close EmEditor. The text you typed will appear in the Claude Code input box.
+5. Run Claude Code. When you press Ctrl+G, EmEditor should open. Type text into the open document, and then close EmEditor. The text you typed will appear in the Claude Code input box.
 
 ## Troubleshooting
 

@@ -40,7 +40,7 @@ Specifies a code page by which a file is opened.
 | CODEPAGE\_JIS | Japanese JIS |
 | CODEPAGE\_EUC | Japanese EUC |
 | CODEPAGE\_AUTO\_SJIS\_JIS | Converts from Japanese Shift JIS and JIS. |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Converts form Japanese Shift JIS、JIS、EUC. |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Converts from Japanese Shift JIS, JIS, and EUC. |
 | Others | All code pages you can used by system. |
 | CODEPAGE\_DETECT\_UNICODE | Detects Unicode. Can be combined with another value. |
 | CODEPAGE\_DETECT\_UTF8 | Detects UTF-8. Can be combined with another value. |

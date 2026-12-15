@@ -46,7 +46,7 @@
 | [Editor\_GetAccelArray](editor_getaccelarray) | 바로 가기 키의 배열을 가져옵니다. |
 | [Editor\_GetActiveString](editor_getactivestring) | 활성 문자열을 가져옵니다. |
 | [Editor\_GetAnchorPos](editor_getanchorpos) | 선택 영역의 시작점을 가져옵니다. |
-| [Editor\_GetAttr](editor_getattr) | 클립보드 기록의 지정한 위치에 있는 텍스트를 제거합니다. |
+| [Editor\_GetAttr](editor_getattr) | 지정한 위치의 구성과 속성을 가져옵니다. |
 | [Editor\_GetCaretPos](editor_getcaretpos) | 현재 커서 위치를 가져옵니다. |
 | [Editor\_GetCell](editor_getcell) | 지정한 셀의 유니코드 텍스트를 가져옵니다. |
 | [Editor\_GetClip](editor_getclip) | 클립보드 기록의 지정한 위치에 있는 텍스트를 가져옵니다. |

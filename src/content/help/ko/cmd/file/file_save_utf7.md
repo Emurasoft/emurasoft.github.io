@@ -24,13 +24,13 @@ EEID_FILE_SAVE_UTF7 (4256)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4256);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4256

@@ -26,13 +26,13 @@ EEID_SORT_RANDOM (4003)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4003);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4003

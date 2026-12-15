@@ -24,13 +24,13 @@ EEID_PROPERTY_SCROLL (8961)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(8961);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 8961

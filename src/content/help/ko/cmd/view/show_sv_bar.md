@@ -24,13 +24,13 @@ EEID_SHOW_SV_BAR (3890)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(3890);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 3890

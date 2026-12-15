@@ -22,10 +22,10 @@ open a file by a method predefined by the properties.
 
 `szFileName`
 
-Specifies a full path file name in bytes. If a non-existing file is
+Specifies a full path file name. If a non-existing file is
 specified, Editor\_LoadFileW will fail.
 
 ## Return Values
 
-If the command is enable, the return value is nonzero. If the command it
-not enable, the return value is zero.
+If the command is enabled, the return value is nonzero. If the command is
+not enabled, the return value is zero.

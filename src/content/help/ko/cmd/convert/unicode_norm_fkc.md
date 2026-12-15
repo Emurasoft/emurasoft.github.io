@@ -24,13 +24,13 @@ EEID_UNICODE_NORM_FKC (4055)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4055);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4055

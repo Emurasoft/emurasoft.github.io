@@ -13,7 +13,7 @@ file. If you want to change the encoding and reload the file, select the
 
 ## How to Run
 
-- Default Menu: **View** \> **Font Category** > **Turkish**
+- Default Menu: **View** \> **Font Category** \> **Turkish**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Turkish**
 - Toolbar: ![Turkish Font](../../images/fontpopup.webp)

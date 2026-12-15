@@ -6,7 +6,7 @@ Moves or copies selected columns, or the current column, to the specified positi
 
 ## Description
 
-This command displays the [**Move/Copy Columns** dialog box](../../dlg/move_column/index),and moves or copies selected columns or the current column of the CSV document to the specified position.
+This command displays the [**Move/Copy Columns** dialog box](../../dlg/move_column/index), and moves or copies selected columns or the current column of the CSV document to the specified position.
 
 ## How to Run
 

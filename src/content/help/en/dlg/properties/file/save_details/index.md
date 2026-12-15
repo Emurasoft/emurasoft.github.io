@@ -37,11 +37,15 @@ Enables the [**Save** command](../../../../cmd/file/file_save) even if the docum
 
 ## Delete spaces at end of lines checkbox
 
-Deletes spaces at end of lines when saving documents. Even if this option is enabled, extra spaces at the cursor line will not be affected when a file is being saved. However, they will be deleted when a file is being saved and closed at the same time.
+Deletes spaces at end of lines when saving documents.
 
 ## Except for the line at the cursor checkbox
 
+If this box is checked, the spaces at the end of the line at the cursor are not deleted when a file is being saved, so that you can continue typing after them. They are deleted when a file is being saved and closed at the same time. This option is available only when the **Delete spaces at end of lines** check box is selected.
+
 ## Ensure there is a newline at the end of each file checkbox
+
+If this box is checked, EmEditor appends a newline to the end of the document when saving it, if the document does not already end with a newline.
 
 ## Automatically name Untitled document checkbox
 

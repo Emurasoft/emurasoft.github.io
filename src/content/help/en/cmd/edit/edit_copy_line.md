@@ -26,13 +26,13 @@ EEID_EDIT_COPY_LINE (4192)
 
 ## Macros
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4192);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4192

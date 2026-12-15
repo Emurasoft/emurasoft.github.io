@@ -21,7 +21,7 @@ specified macro registered in the My Macros folder. You may set your Macro file 
 ## Plug-in Command ID
 
 ```
-From EEID_MACRO1 through EEID_MACRO1 + 1023 (From 9216 through 9216 + 1023)
+From EEID_MACRO1 through EEID_MACRO1 + 1023 (from 9216 through 9216 + 1023)
 ```
 
 ## Macros

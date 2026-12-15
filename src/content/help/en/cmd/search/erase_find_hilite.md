@@ -13,8 +13,7 @@ document.
 
 - Default Menu: **Search** \> **Clear Find Highlight**
 - [All Commands](../tools/all_commands): **Search** \> **Find/Replace** \> **Clear Find Highlight**
-- Toolbar:
-![Clear Find Highlight](../../images/erasefindhilite.webp)
+- Toolbar: ![Clear Find Highlight](../../images/erasefindhilite.webp)
 - Status Bar: None
 - Default Shortcut Key: ALT+F3
 - Default Shortcut Key (Mac): ⌥F3

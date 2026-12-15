@@ -10,7 +10,7 @@ Editor_Free( HWND hwnd, ATOM atom );
 
 `hwnd`
 
-조회할 문자 코드를 유니코드로 지정합니다.
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `atom`
 

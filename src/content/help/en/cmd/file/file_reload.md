@@ -23,9 +23,11 @@ on the arrow)
 - Status Bar: None
 - Default Shortcut Key: None
 
-## Plug-ins command ID
+## Plug-in Command ID
 
-- EEID\_FILE\_RELOAD (4109)
+```
+EEID_FILE_RELOAD (4109)
+```
 
 ## Macros
 

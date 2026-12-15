@@ -26,13 +26,13 @@ EEID_FILTERBAR_EXTRACT (3928)
 
 ## Macros
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(3928);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 3928

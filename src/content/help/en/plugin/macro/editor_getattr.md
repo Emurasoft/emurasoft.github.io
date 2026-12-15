@@ -1,6 +1,6 @@
 # Editor\_GetAttr
 
-Removes text at the specified position in the Clipboard history. You can use this inline function or explicitly send the [EE\_GET\_ATTR](../message/ee_get_attr)
+Retrieves the configurations and attributes at the specified position. You can use this inline function or explicitly send the [EE\_GET\_ATTR](../message/ee_get_attr)
 message.
 
 ```cpp

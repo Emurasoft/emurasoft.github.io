@@ -20,7 +20,7 @@
 ## 플러그인 명령 ID
 
 ```
-From EEID_MACRO1 through EEID_MACRO1 + 1023 (From 9216 through 9216 + 1023)
+From EEID_MACRO1 through EEID_MACRO1 + 1023 (from 9216 through 9216 + 1023)
 ```
 
 ## 매크로

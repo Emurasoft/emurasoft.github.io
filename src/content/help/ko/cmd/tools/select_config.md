@@ -22,13 +22,12 @@
 ## 플러그인 명령 ID
 
 ```
-From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 (from 5120
-through 5120 + 255)
+From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 (from 5120 through 5120 + 255)
 ```
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(5120 + i);  // i is an integer from 0
@@ -41,7 +40,7 @@ through 255
 document.ConfigName = "(configuration name)";
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 5120 + i   ' i is an integer from 0

@@ -45,7 +45,7 @@ size\_of(BATCH\_GREP\_INFO)를 지정합니다.
 | FLAG\_FIND\_OUTPUT\_ENCODING | 파일 이름에 인코딩 이름을 덧붙입니다. |
 | FLAG\_FIND\_SEPARATE\_CRLF | CR과 LF를 별도로 취급합니다. |
 | FLAG\_REPLACE\_BACKUP | 백업을 저장합니다. FLAG\_REPLACE\_KEEP\_OPEN과 함께 사용할 수 없습니다. |
-| FLAG\_REPLACE\_KEEP\_OPEN | 수정한 파일을 열어 둡니다. eeReplaceBackup과 함께 사용할 수 없습니다. FLAG\_REPLACE\_BACKUP과 함께 사용할 수 없습니다. |
+| FLAG\_REPLACE\_KEEP\_OPEN | 수정한 파일을 열어 둡니다. FLAG\_REPLACE\_BACKUP과 함께 사용할 수 없습니다. |
 
 또한 다음 값 중 하나를 지정할 수 있습니다.
 

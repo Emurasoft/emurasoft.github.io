@@ -22,7 +22,7 @@ EmEditor holds will not be changed.
 
 `szFileName`
 
-Specifies a full path file name in bytes.
+Specifies a full path file name.
 
 ## Return Values
 

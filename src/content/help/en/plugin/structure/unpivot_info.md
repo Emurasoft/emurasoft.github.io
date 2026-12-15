@@ -38,7 +38,7 @@ Specifies the heading label for the value column to be created.
 
 `nFooter`
 
-Specifies the number of rows in the footer. The footer rows area not converted.
+Specifies the number of rows in the footer. The footer rows are not converted.
 
 ## Version
 

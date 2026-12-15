@@ -19,20 +19,19 @@
 ## 플러그인 명령 ID
 
 ```
-From EEID_FILE_RELOAD_DEFINED through EEID_FILE_RELOAD_DEFINED + 255 (from 6656
+From EEID_FILE_RELOAD_DEFINED through EEID_FILE_RELOAD_DEFINED + 255 (from 6656 through 6656 + 255)
 ```
-through 6656 + 255)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(6656 + i);  // i is an integer from 0
 through 255
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 6656 + i  ' i is an integer from 0

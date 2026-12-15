@@ -1,7 +1,6 @@
 # EE\_LOAD\_FILEW
 
-Loads a specified file into EmEditor. The file name is specified by an ANSI
-string. You can send this message explicitly or use the
+Loads a specified file into EmEditor. The file name is specified by a Unicode string. You can send this message explicitly or use the
 [Editor\_LoadFileW](../macro/editor_loadfilew) inline function.
 
 ```cpp
@@ -19,10 +18,10 @@ open a file by a method predefined by the properties.
 
 `szFileName`
 
-Specifies a full path file name in bytes. If a non-existing file is
+Specifies a full path file name. If a non-existing file is
 specified, EE\_LOAD\_FILEW will fail.
 
 ## Return Values
 
-If the command is enable, the return value is nonzero. If the command it
-not enable, the return value is zero.
+If the command is enabled, the return value is nonzero. If the command is
+not enabled, the return value is zero.

@@ -6,7 +6,7 @@ Closes all documents to the right in the current group.
 
 ## Description
 
-Closes all documents with tabs to the left of the active document in the current group.
+Closes all documents with tabs to the right of the active document in the current group.
 
 ## How to Run
 

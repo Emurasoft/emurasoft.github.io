@@ -11,8 +11,8 @@ where you can define common application settings.
 
 ## How to Run
 
-- Default Menu: **File** > **Favorites** > **Customize Favorites**
-- [All Commands](all_commands): **Tools** > **Customize** > **Favorites**
+- Default Menu: **File** \> **Favorites** \> **Customize Favorites**
+- [All Commands](all_commands): **Tools** \> **Customize** \> **Favorites**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None

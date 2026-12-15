@@ -2,11 +2,11 @@
 
 ## Summary
 
-Toggles the CR and LF command on the Filter toolbar.
+Toggles the CR+LF command on the Filter toolbar.
 
 ## Description
 
-Toggles the CR and LF command on the Filter toolbar.
+Toggles the CR+LF command on the Filter toolbar.
 
 ## How to Run
 

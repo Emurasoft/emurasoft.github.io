@@ -23,9 +23,8 @@
 ## 플러그인 명령 ID
 
 ```
-From EEID_MRU_FONT1 through ID_MRU_FONT1 + 63 (from 4736 through 4736 +
+From EEID_MRU_FONT1 through EEID_MRU_FONT1 + 63 (from 4736 through 4736 + 63)
 ```
-63)
 
 ## 매크로
 

@@ -12,8 +12,8 @@ match to the newline character used at the current line.
 
 ## How to Run
 
-- Default Menu: **Convert** > **Insert Newline Characters**
-- [All Commands](../tools/all_commands): **Convert** > **Insert Newline Characters**
+- Default Menu: **Convert** \> **Insert Newline Characters**
+- [All Commands](../tools/all_commands): **Convert** \> **Insert Newline Characters**
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None

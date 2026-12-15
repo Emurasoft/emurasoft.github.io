@@ -29,7 +29,7 @@ You can specify a combination of the following values.
 | FLAG\_MAKE\_LOWER | Converts to lowercase characters. |
 | FLAG\_MAKE\_UPPER | Converts to uppercase characters. |
 | FLAG\_HAN\_TO\_ZEN | Converts to full-size characters. |
-| FLAG\_ZEN\_TO\_HAN. | Converts to half-size characters |
+| FLAG\_ZEN\_TO\_HAN | Converts to half-size characters |
 | FLAG\_CAPITALIZE | Capitalizes the first letter of each word. |
 | FLAG\_MAKE\_LOWER\_L | Converts to lowercase characters (locale-dependent). |
 | FLAG\_MAKE\_UPPER\_L | Converts to uppercase characters (locale-dependent). |

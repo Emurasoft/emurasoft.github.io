@@ -13,7 +13,7 @@ file. If you want to change the encoding and reload the file, select the
 
 ## How to Run
 
-- Default Menu: **View** \> **Font Category** > **Japanese**
+- Default Menu: **View** \> **Font Category** \> **Japanese**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Japanese**
 - Toolbar: ![Japanese Font](../../images/fontpopup.webp)
@@ -29,13 +29,13 @@ EEID_CHARSET_JAPANESE (8713)
 
 ## Macros
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(8713);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 8713

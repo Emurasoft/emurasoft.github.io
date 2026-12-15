@@ -11,7 +11,7 @@
 ## 실행하는 방법
 
 - 기본 메뉴: 없음
-- [모든 명령](../tools/all_commands): **CSV** > **구분기호** \> **구분기호 추가/제거**
+- [모든 명령](../tools/all_commands): **CSV** \> **구분기호** \> **구분기호 추가/제거**
 - 도구 모음: ![열/구분기호 도구 모음 버튼](../../images/columns_separators.webp) \+ 구분기호 추가/제거
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: 없음
@@ -24,13 +24,13 @@ EEID_ADD_REMOVE_SEPARATOR (3884)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(3884);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 3884

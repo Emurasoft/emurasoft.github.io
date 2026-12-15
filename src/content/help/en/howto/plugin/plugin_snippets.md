@@ -321,7 +321,7 @@ for( var i = 0; i != 5; i++ ){
 `
 ```
 
-You will need to be careful that all `\` and \\` and `$` are proceeded by a `\`. For instance, the following snippet inserts `C:\Program Files\EmEditor`.
+You will need to be careful that every `\`, `` ` ``, and `$` is preceded by a `\`. For instance, the following snippet inserts `C:\Program Files\EmEditor`.
 
 ```
 `# Interface.writeln( "C:\\\\Program Files\\\\EmEditor" ); `

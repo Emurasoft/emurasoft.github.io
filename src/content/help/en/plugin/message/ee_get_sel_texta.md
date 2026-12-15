@@ -22,6 +22,6 @@ Pointer to the buffer that will receive the text.
 
 ## Return Values
 
-If `nBufferSize`. is zero, the return value is the required size, in
-bytes, for a buffer that can receive the text. If `nBufferSize`. is not
+If `nBufferSize` is zero, the return value is the required size, in
+bytes, for a buffer that can receive the text. If `nBufferSize` is not
 zero, the return value is not used.

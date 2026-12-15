@@ -13,7 +13,7 @@ file. If you want to change the encoding and reload the file, select the
 
 ## How to Run
 
-- Default Menu: **View** \> **Font Category** > **OEM/DOS**
+- Default Menu: **View** \> **Font Category** \> **OEM/DOS**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category**
 \> **OEM/DOS**

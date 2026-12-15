@@ -46,7 +46,7 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_OUTPUT\_ENCODING | Appends encoding names to file names. |
 | FLAG\_FIND\_SEPARATE\_CRLF | Treats CR and LF separately. |
 | FLAG\_REPLACE\_BACKUP | Saves the backups. Cannot be combined with FLAG\_REPLACE\_KEEP\_OPEN. |
-| FLAG\_REPLACE\_KEEP\_OPEN | Keeps the modified files open. Cannot combine with eeReplaceBackup. Cannot be combined with FLAG\_REPLACE\_BACKUP. |
+| FLAG\_REPLACE\_KEEP\_OPEN | Keeps the modified files open. Cannot be combined with FLAG\_REPLACE\_BACKUP. |
 
 Additionally, you may specify one of the following values.
 
@@ -101,7 +101,7 @@ Specifies a code page by which a file is opened.
 | CODEPAGE\_JIS | Japanese JIS |
 | CODEPAGE\_EUC | Japanese EUC |
 | CODEPAGE\_AUTO\_SJIS\_JIS | Converts from Japanese Shift JIS and JIS. |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Converts form Japanese Shift JIS、JIS、EUC. |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Converts from Japanese Shift JIS, JIS, and EUC. |
 | Others | All code pages you can used by system. |
 | CODEPAGE\_DETECT\_UNICODE | Detects Unicode. Can be combined with another value. |
 | CODEPAGE\_DETECT\_UTF8 | Detects UTF-8. Can be combined with another value. |

@@ -1,6 +1,6 @@
 # EE\_LOAD\_FILEW
 
-지정한 파일을 EmEditor로 불러옵니다. 파일 이름은 ANSI 문자열로 지정합니다. 이 메시지를 명시적으로 보내거나 [Editor\_LoadFileW](../macro/editor_loadfilew) 인라인 함수를 사용할 수 있습니다.
+지정한 파일을 EmEditor로 불러옵니다. 파일 이름은 유니코드 문자열로 지정합니다. 이 메시지를 명시적으로 보내거나 [Editor\_LoadFileW](../macro/editor_loadfilew) 인라인 함수를 사용할 수 있습니다.
 
 ```cpp
 EE_LOAD_FILEW

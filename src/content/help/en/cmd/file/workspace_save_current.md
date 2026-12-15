@@ -14,7 +14,7 @@ By default, this command saves the documents on the current virtual desktop. If 
 
 ## How to Run
 
-- Default Menu: **File > Workspace** \> **Save Workspace**
+- Default Menu: **File** \> **Workspace** \> **Save Workspace**
 - [All Commands](../tools/all_commands): **File** \> **Workspace**
 \> **Save Workspace**
 - Toolbar: None

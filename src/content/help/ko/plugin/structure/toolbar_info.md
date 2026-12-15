@@ -25,7 +25,7 @@ typedef struct _TOOLBAR_INFO {
 
 `cbSize`
 
-이 데이터 구조체의 크기(바이트 단위)입니다. TOOLBAR\_INFO 메시지를 보내기 전에 이 멤버를 sizeof( TOOLBAR\_INFO )로 설정하십시오.
+이 데이터 구조체의 크기(바이트 단위)입니다. [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 메시지를 보내기 전에 이 멤버를 sizeof( TOOLBAR\_INFO )로 설정하십시오.
 
 `hwndRebar`
 

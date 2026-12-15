@@ -10,8 +10,8 @@ Shows or hides the CSV toolbar.
 
 ## How to Run
 
-- Default Menu: **View** > **Toolbars** \> **CSV**
-- [All Commands](../tools/all_commands): **View** > **Toolbars** \> **CSV**
+- Default Menu: **View** \> **Toolbars** \> **CSV**
+- [All Commands](../tools/all_commands): **View** \> **Toolbars** \> **CSV**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None
@@ -24,13 +24,13 @@ EEID_SHOW_SV_BAR (3890)
 
 ## Macros
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(3890);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 3890

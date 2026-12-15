@@ -31,7 +31,7 @@ typedef struct _ATTR_INFO {
 | --- | --- |
 | AI\_NEED\_CONFIG\_SCOPE | Needs the name of the configuration (scope) at the specified position on the active document. |
 | AI\_NEED\_CONFIG\_DOC | Needs the name of the configuration selected for the active document. |
-| AI\_NEED\_ATTR\_SUB | Saves the temporary text specified by nID. |
+| AI\_NEED\_ATTR\_SUB | Needs the attribute (nAttr) at the specified position. |
 | AI\_NEED\_ALL | Needs all the above information. |
 
 `nAttr`

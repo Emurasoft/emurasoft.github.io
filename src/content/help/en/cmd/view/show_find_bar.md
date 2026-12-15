@@ -10,8 +10,8 @@ Shows or hides the Find toolbar. The Find toolbar allows you to find or replace 
 
 ## How to Run
 
-- Default Menu: **View** > **Toolbars** \> **Find**
-- [All Commands](../tools/all_commands): **View** > **Toolbars** \> **Find**
+- Default Menu: **View** \> **Toolbars** \> **Find**
+- [All Commands](../tools/all_commands): **View** \> **Toolbars** \> **Find**
 - Toolbar:
 ![Find Toolbar](../../images/emeditor12_toggle_find_bar_button.webp)
 - Status Bar: None

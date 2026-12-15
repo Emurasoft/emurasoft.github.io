@@ -10,8 +10,8 @@ Shows or hides the cell toolbar. The cell toolbar allows you to edit the selecte
 
 ## How to Run
 
-- Default Menu: **View** > **Toolbars** \> **Cell**
-- [All Commands](../tools/all_commands): **View** > **Toolbars** \> **Cell**
+- Default Menu: **View** \> **Toolbars** \> **Cell**
+- [All Commands](../tools/all_commands): **View** \> **Toolbars** \> **Cell**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None

@@ -2,7 +2,7 @@
 
 Corresponds to the **Tab**
 **Columns** text box in the
-[**Tab/Index** dialog box](../../dlg/properties/general/indent/index).
+[**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
 
 ### \[JavaScript\]
 

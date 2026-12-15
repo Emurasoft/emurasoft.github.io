@@ -24,13 +24,13 @@ EEID_INSERT_DATE (4137)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.InsertDate(eeDateTimeDate);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.InsertDate eeDateTimeDate

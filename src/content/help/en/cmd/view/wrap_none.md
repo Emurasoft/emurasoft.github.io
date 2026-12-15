@@ -8,7 +8,7 @@ Displays each line without wrapping.
 
 Displays each line without wrapping. This command is equivalent to
 selecting **No Wrap** from the
-**Wrap by drop-down** list box
+**Wrap by** drop-down list box
 on the [**General** page](../../dlg/properties/general/index)
 of **[Configuration Properties](../../dlg/properties/index)** dialog box.
 
@@ -30,13 +30,13 @@ EEID_WRAP_NONE (4208)
 
 ## Macros
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4208);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4208

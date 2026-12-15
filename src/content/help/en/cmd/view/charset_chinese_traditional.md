@@ -14,7 +14,7 @@ file. If you want to change the encoding and reload the file, select the
 
 ## How to Run
 
-- Default Menu: **View** \> **Font Category** > **Traditional Chinese**
+- Default Menu: **View** \> **Font Category** \> **Traditional Chinese**
 - [All Commands](../tools/all_commands): **View** \> **Font** \> **Font Category**
 \> **Traditional Chinese**
 - Toolbar: ![Traditional Chinese Font](../../images/fontpopup.webp)
@@ -30,13 +30,13 @@ EEID_CHARSET_CHINESE_TRADITIONAL (8709)
 
 ## Macros
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(8709);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 8709

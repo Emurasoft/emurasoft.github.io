@@ -16,7 +16,7 @@ Specifies the pointer to the [SPLIT\_COLUMN\_INFO](../structure/split_column_inf
 
 ## Return Values
 
-The return value is a negative value it it fails.
+The return value is a negative value if it fails.
 
 ## Version
 

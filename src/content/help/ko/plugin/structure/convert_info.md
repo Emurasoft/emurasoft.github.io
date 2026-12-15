@@ -28,7 +28,7 @@ sizeof( CONVERT\_INFO )를 지정합니다.
 | FLAG\_MAKE\_LOWER | 소문자로 변환합니다. |
 | FLAG\_MAKE\_UPPER | 대문자로 변환합니다. |
 | FLAG\_HAN\_TO\_ZEN | 전자(전각) 문자로 변환합니다. |
-| FLAG\_ZEN\_TO\_HAN. | 반자(반각) 문자로 변환합니다. |
+| FLAG\_ZEN\_TO\_HAN | 반자(반각) 문자로 변환합니다. |
 | FLAG\_CAPITALIZE | 각 단어의 첫 글자를 대문자로 변환합니다. |
 | FLAG\_MAKE\_LOWER\_L | 소문자로 변환합니다(로캘 종속). |
 | FLAG\_MAKE\_UPPER\_L | 대문자로 변환합니다(로캘 종속). |

@@ -10,8 +10,8 @@ Shows or hides the filter toolbar.
 
 ## How to Run
 
-- Default Menu: **View** > **Toolbars** \> **Filter**
-- [All Commands](../tools/all_commands): **View** > **Toolbars** \> **Filter**
+- Default Menu: **View** \> **Toolbars** \> **Filter**
+- [All Commands](../tools/all_commands): **View** \> **Toolbars** \> **Filter**
 - Toolbar: ![Filter Toolbar](../../images/togglefilterbar.webp)
 - Status Bar: None
 - Default Shortcut Key: None

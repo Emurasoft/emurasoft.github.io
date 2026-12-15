@@ -13,7 +13,7 @@ file. If you want to change the encoding and reload the file, select the
 
 ## How to Run
 
-- Default Menu: **View** \> **Font Category** > **Arabic**
+- Default Menu: **View** \> **Font Category** \> **Arabic**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Arabic**
 - Toolbar: ![Arabic Font](../../images/fontpopup.webp) (on

@@ -11,7 +11,7 @@ Editor_Free( HWND hwnd, ATOM atom );
 
 `hwnd`
 
-Specifies the character code by Unicode to be queried.
+Specifies the window handle of the view or frame of EmEditor.
 
 `atom`
 

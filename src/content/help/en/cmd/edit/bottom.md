@@ -26,13 +26,13 @@ EEID_BOTTOM (4169)
 
 ## Macros
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.EndOfDocument(false);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.EndOfDocument false

@@ -14,7 +14,7 @@ file. If you want to change the encoding and reload the file, select the
 
 ## How to Run
 
-- Default Menu: **View** \> **Font Category** > **Western European**
+- Default Menu: **View** \> **Font Category** \> **Western European**
 - [All Commands](../tools/all_commands): **View** \> **Font** >
 **Font Category** > **Western European**
 - Toolbar: ![Western European Font](../../images/fontpopup.webp)

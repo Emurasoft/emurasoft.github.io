@@ -1,4 +1,4 @@
-# EE_GET_SEL_LENGTH
+# EE\_GET\_SEL\_LENGTH
 
 Retrieves the length of the selected text. You can send this message explicitly or use the
 [Editor_GetSelLength](../macro/editor_getsellength) inline function.
@@ -21,4 +21,4 @@ The return value is the length of the selected text.
 
 ## Version
 
-Supported in EmEditor Professional Version 26.1 or later.
+Supported on EmEditor Professional Version 26.1 or later.

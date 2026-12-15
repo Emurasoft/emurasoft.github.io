@@ -13,8 +13,7 @@ same options.
 
 - Default Menu: **Search** \> **Previous**
 - [All Commands](../tools/all_commands): **Search** \> **Find/Replace** \> **Previous**
-- Toolbar:
-![Find Previous](../../images/editrepeatback.webp)
+- Toolbar: ![Find Previous](../../images/editrepeatback.webp)
 - Status Bar: None
 - Default Shortcut Key: SHIFT+F3
 - Default Shortcut Key (Mac): ⇧⌘G, ⇧F3

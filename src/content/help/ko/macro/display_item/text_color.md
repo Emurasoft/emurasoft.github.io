@@ -1,6 +1,6 @@
 # TextColor 속성 (DisplayItem 개체)
 
-개체의 배경색을 지정합니다.
+개체의 텍스트 색을 지정합니다.
 
 ### \[JavaScript\]
 

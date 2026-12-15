@@ -25,16 +25,14 @@ EEID_TOP_EDGE (4019)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4019);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4019
 ```
-
-#### CopyTop © 2003-2023 by Emurasoft, Inc.

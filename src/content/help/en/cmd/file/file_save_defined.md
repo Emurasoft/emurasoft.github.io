@@ -18,10 +18,11 @@ encodings. If the document is titled, this command saves the current file using 
 - Status Bar: None
 - Default Shortcut Key: None
 
-## Plug-ins command ID
+## Plug-in Command ID
 
-- From EEID\_FILE\_SAVE\_DEFINED through ID\_FILE\_SAVE\_DEFINED + 255 (from 7680
-through 7680 + 255)
+```
+From EEID_FILE_SAVE_DEFINED through EEID_FILE_SAVE_DEFINED + 255 (from 7680 through 7680 + 255)
+```
 
 ## Macros
 

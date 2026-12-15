@@ -1,7 +1,6 @@
 # EE\_SAVE\_FILEW
 
-Saves the text to a specified file. The file name is specified by an ANSI
-string. You can send this message explicitly or use the
+Saves the text to a specified file. The file name is specified by a Unicode string. You can send this message explicitly or use the
 [Editor\_SaveFileW](../macro/editor_savefilew) inline function.
 
 ```cpp
@@ -21,7 +20,7 @@ EmEditor holds will not be changed.
 
 `szFileName`
 
-Specifies a full path file name in bytes.
+Specifies a full path file name.
 
 ## Return Values
 

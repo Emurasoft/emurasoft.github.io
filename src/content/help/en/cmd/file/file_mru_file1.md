@@ -20,7 +20,7 @@ If the Shift key is held down when this command is selected in a menu, the file 
 
 ## How to Run
 
-- Default Menu: **File** > **(select file name)**
+- Default Menu: **File** \> **(select file name)**
 - [All Commands](../tools/all_commands): **File** \> **Open**
 \> **Recent File** \> **(select file name)**
 - Toolbar: None

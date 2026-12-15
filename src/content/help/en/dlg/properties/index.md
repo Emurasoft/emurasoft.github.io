@@ -38,6 +38,6 @@ The following dialog boxes are also available through Configuration Properties.
 
 [\[Customize Font\] dialog box](font/index) (Select the **Font** button on the [**Display** page](display/index) or [**Print** page](print/index))
 
-[\[Character Check\] dialog box](char_check/char_range/index) (Select the **Add** button on the [**Character Check** page](char_check/index))
+[\[Character Range\] dialog box](char_check/char_range/index) (Select the **Add** button on the [**Character Check** page](char_check/index))
 
 [\[Reset\] dialog box](reset/index) (each page or dialog boxes)

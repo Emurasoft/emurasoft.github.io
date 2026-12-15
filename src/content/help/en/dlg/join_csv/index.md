@@ -17,7 +17,7 @@ Selects the key column.
 
 ## Unique Key checkbox
 
-If each line in the key column contains a unique value, this option reduces the speed of the Join operation.
+If each line in the key column contains a unique value, this option increases the speed of the Join operation.
 
 ## Include all non-matching rows checkbox
 

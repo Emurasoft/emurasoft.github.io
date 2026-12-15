@@ -39,7 +39,7 @@
 | **[Match Newline Characters (Filter Toolbar)](filterbar_match_nl)** | Toggles the Match Newline Characters button on the Filter toolbar. |
 | **[CR Only (Filter Toolbar)](filterbar_cr_only)** | Toggles the CR Only command on the Filter toolbar. |
 | **[LF Only (Filter Toolbar)](filterbar_lf_only)** | Toggles the LF Only command on the Filter toolbar. |
-| **[CR+LF (Filter Toolbar)](filterbar_cr_lf)** | Toggles the CR and LF command on the Filter toolbar. |
+| **[CR+LF (Filter Toolbar)](filterbar_cr_lf)** | Toggles the CR+LF command on the Filter toolbar. |
 | **[Others (Filter Toolbar)](filterbar_nl_others)** | Toggles the Others command on the Filter toolbar. |
 | **[Advanced Filter (Filter Toolbar)](filterbar_advanced)** | Displays the Advanced Filter dialog box. |
 | **[Block Multiline Changes (Filter Toolbar)](filterbar_limit)** | Toggles the Block Multiline Changes button on the Filter toolbar. |

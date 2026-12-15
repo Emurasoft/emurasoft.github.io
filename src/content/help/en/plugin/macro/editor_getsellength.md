@@ -1,6 +1,6 @@
-# Editor_GetSelLength
+# Editor\_GetSelLength
 
-Retrieves the length of the selected text. You can use this inline function or explicitly send the [EE_GET_SEL_LENGTH](../message/ee_get_sel_length) message.
+Retrieves the length of the selected text. You can use this inline function or explicitly send the [EE\_GET\_SEL\_LENGTH](../message/ee_get_sel_length) message.
 
 ```cpp
 nLen = Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
@@ -22,4 +22,4 @@ The return value is the length of the selected text.
 
 ## Version
 
-Supported in EmEditor Professional Version 26.1 or later.
+Supported on EmEditor Professional Version 26.1 or later.

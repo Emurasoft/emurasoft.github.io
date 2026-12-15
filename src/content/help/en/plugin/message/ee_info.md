@@ -139,9 +139,9 @@ Specifies a parameter to retrieve or set. This parameter can be one of the value
 | EI\_OPEN\_WEB | Opens a website of the specified URL. | (LPCWSTR)pszURL<br> Specifies an URL. | (HRESULT)hWnd<br>Returns the window handle to the web view. |
 | EI\_GET\_MARKDOWN\_PREVIEW | Retrieves whether the Markdown Design View is set. | Not used. | (BOOL)bMarkdownPreview<br> Markdown Design View if TRUE |
 | EI\_SET\_MARKDOWN\_PREVIEW | Toggles the Markdown Design View | (BOOL)bMarkdownPreview<br> Markdown Design View if TRUE | Not used. |
-| EI\_IS\_CHATAI\_INSTALLED | Retrieves whether the ChatAI plug-in is installed. | Not used. | (BOOL)bInstalled<br> Markdown Design View if TRUE |
-| EI_RESET_BOOKMARK | Resets a specified bookmark in a document or all bookmarks in all open documents. | (INT\_PTR)y<br>Specifies the line number to reset a bookmark, or all bookmarks in all open documents if -1\. | Not used. |
-| EI_BRING_CUSTOM_BAR_TOP | Brings the specified custom bar to the top. | (HWND)hwndClient<br>Specifies the client window | (int)iCustomBar<br>Specifies the custom bar position if found, or -1 if the custom bar is not found. |
+| EI\_IS\_CHATAI\_INSTALLED | Retrieves whether the ChatAI plug-in is installed. | Not used. | (BOOL)bInstalled<br>TRUE if the ChatAI plug-in is installed |
+| EI\_RESET\_BOOKMARK | Resets a specified bookmark in a document or all bookmarks in all open documents. | (INT\_PTR)y<br>Specifies the line number to reset a bookmark, or all bookmarks in all open documents if -1\. | Not used. |
+| EI\_BRING\_CUSTOM\_BAR\_TOP | Brings the specified custom bar to the top. | (HWND)hwndClient<br>Specifies the client window | (int)iCustomBar<br>Specifies the custom bar position if found, or -1 if the custom bar is not found. |
 | EI\_GET\_FAST\_VIEW | Retrieves whether the document is in Fast View mode (EmEditor Professional 26.3 or later only). | Not used. | (BOOL)bFastView<br> TRUE if the document is in Fast View mode. |
 | EI\_GET\_FAST\_VIEW\_DIFF\_PATH | Retrieves the path of the diff file of Fast View mode for a file (EmEditor Professional 26.4 or later only). If no diff file is found for the file, retrieves the path where the **Save Diff** command would save the diff file. | (FAST\_VIEW\_DIFF\_PATH\_INFO\*)pInfo<br> Specifies a pointer to the [FAST\_VIEW\_DIFF\_PATH\_INFO](../structure/fast_view_diff_path_info) structure. | (size\_t)cch<br> The length of the path in characters, not including the terminating NULL, or 0 if failed. |
 

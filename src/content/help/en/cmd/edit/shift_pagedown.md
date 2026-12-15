@@ -26,13 +26,13 @@ EEID_SHIFT_PAGEDOWN (4179)
 
 ## Macros
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.PageDown(true,1);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.PageDown true,1

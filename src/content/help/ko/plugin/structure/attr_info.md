@@ -31,7 +31,7 @@ typedef struct _ATTR_INFO {
 | --- | --- |
 | AI\_NEED\_CONFIG\_SCOPE | 활성 문서의 지정한 위치에 있는 구성(범위)의 이름이 필요합니다. |
 | AI\_NEED\_CONFIG\_DOC | 활성 문서에 선택된 구성의 이름이 필요합니다. |
-| AI\_NEED\_ATTR\_SUB | nID로 지정한 임시 텍스트를 저장합니다. |
+| AI\_NEED\_ATTR\_SUB | 지정한 위치의 속성(nAttr)이 필요합니다. |
 | AI\_NEED\_ALL | 위의 모든 정보가 필요합니다. |
 
 `nAttr`

@@ -20,7 +20,7 @@ If the Ctrl key is held down when this command is selected in a menu, the docume
 ## How to Run
 
 - Default Menu: **File** \> **Workspace** \> **(recent workspace)**
-- [All Commands](../tools/all_commands): **File > Workspace > Recent Workspace > (recent workspace)**
+- [All Commands](../tools/all_commands): **File** \> **Workspace** \> **Recent Workspace** \> **(recent workspace)**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None

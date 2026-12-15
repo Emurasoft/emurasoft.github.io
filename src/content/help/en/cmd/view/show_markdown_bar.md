@@ -10,8 +10,8 @@ Shows or hides the Markdown/HTML toolbar.
 
 ## How to Run
 
-- Default Menu: **View** > **Toolbars** \> **Markdown/HTML**
-- [All Commands](../tools/all_commands): **View** > **Toolbars** \> **Markdown/HTML**
+- Default Menu: **View** \> **Toolbars** \> **Markdown/HTML**
+- [All Commands](../tools/all_commands): **View** \> **Toolbars** \> **Markdown/HTML**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None

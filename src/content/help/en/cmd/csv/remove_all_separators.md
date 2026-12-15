@@ -13,7 +13,7 @@ If the Shift key is held down when this command is selected in a menu, the comma
 ## How to Run
 
 - Default Menu: None
-- [All Commands](../tools/all_commands): **CSV** > **Separators** \> **Remove All Separators**
+- [All Commands](../tools/all_commands): **CSV** \> **Separators** \> **Remove All Separators**
 - Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ Remove All Separators
 - Status Bar: None
 - Default Keyboard Shortcut: None

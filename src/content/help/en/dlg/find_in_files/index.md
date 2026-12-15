@@ -6,7 +6,7 @@ This dialog box appears when the [**Find in Files** command](../../cmd/search/gr
 
 Enter a string to search for. If this is a multi-line text box, you can enter newline characters by pressing CTRL + ENTER. While the drop-down list is open, you may press ALT + DELETE to clear the selected history item.
 
-## >button
+## \> button
 
 Click this button to show the list of available commands.
 

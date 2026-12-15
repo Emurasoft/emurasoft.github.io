@@ -13,7 +13,7 @@
 ## 실행하는 방법
 
 - 기본 메뉴: **파일** \> **새로 만들기** \> **(구성 이름)**
-- [모든 명령](../tools/all_commands): **파일** \> **새로 만들기 > (구성 이름)**
+- [모든 명령](../tools/all_commands): **파일** \> **새로 만들기** \> **(구성 이름)**
 - 도구 모음: ![새 텍스트](../../images/filenew.webp) (화살표 부분) + (구성 이름)
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: 없음
@@ -21,20 +21,19 @@
 ## 플러그인 명령 ID
 
 ```
-From EEID_FILE_NEW_CONFIG through ID_FILE_NEW_CONFIG + 255 (from 7168
+From EEID_FILE_NEW_CONFIG through EEID_FILE_NEW_CONFIG + 255 (from 7168 through 7168 + 255)
 ```
-through 7168 + 255)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(7168 + i);  // i is an integer from 0
 through 255
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 7168 + i  ' i is an integer from 0 through 255

@@ -37,5 +37,3 @@ editor.ExecuteCommandByID(4027);
 ```vbscript
 editor.ExecuteCommandByID 4027
 ```
-
-#### CopyUp © 2003-2023 by Emurasoft, Inc.

@@ -25,13 +25,13 @@ EEID_INSERT_INVERTED_QUESTION (4312)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.Text="¿";
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.Text="¿"

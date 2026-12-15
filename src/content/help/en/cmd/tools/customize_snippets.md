@@ -12,7 +12,7 @@ where you can define common application settings.
 ## How to Run
 
 - Default Menu: None
-- [All Commands](all_commands): **Tools** > **Customize** > **Snippets**
+- [All Commands](all_commands): **Tools** \> **Customize** \> **Snippets**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None
@@ -25,13 +25,13 @@ EEID_CUSTOMIZE_SNIPPETS (9081)
 
 ## Macros
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(9081);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 9081

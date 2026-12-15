@@ -12,7 +12,7 @@ where you can define common application settings.
 ## How to Run
 
 - Default Menu: None
-- [All Commands](all_commands): **Tools** > **Customize** > **Proxy**
+- [All Commands](all_commands): **Tools** \> **Customize** \> **Proxy**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None

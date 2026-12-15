@@ -24,7 +24,7 @@ EEID_OUTLINE_LEVEL_2 (8832) - EEID_OUTLINE_LEVEL_16 (8846)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(8832);
@@ -32,7 +32,7 @@ editor.ExecuteCommandByID(8832);
 editor.ExecuteCommandByID(8846);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 8832

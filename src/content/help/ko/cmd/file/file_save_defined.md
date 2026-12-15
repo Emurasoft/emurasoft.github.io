@@ -18,7 +18,9 @@
 
 ## 플러그인 명령 ID
 
-- EEID\_FILE\_SAVE\_DEFINED ~ ID\_FILE\_SAVE\_DEFINED + 255 (7680 ~ 7680 + 255)
+```
+From EEID_FILE_SAVE_DEFINED through EEID_FILE_SAVE_DEFINED + 255 (from 7680 through 7680 + 255)
+```
 
 ## 매크로
 

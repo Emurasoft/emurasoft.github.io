@@ -23,7 +23,7 @@ is false and the moved text is collapsed.
 
 `nCount`
 
-Optional. Specifies the number of characters to move to the right. The
+Optional. Specifies the number of words to move to the right. The
 default is 1. If negative, the method acts like the
 [**WordLeft** Method](selection_wordleft). If 0, the method acts like 1.
 

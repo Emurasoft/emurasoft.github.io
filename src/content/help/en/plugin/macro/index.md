@@ -46,7 +46,7 @@
 | [Editor\_GetAccelArray](editor_getaccelarray) | Retrieves the array of the shortcut keys. |
 | [Editor\_GetActiveString](editor_getactivestring) | Retrieves the active string. |
 | [Editor\_GetAnchorPos](editor_getanchorpos) | Retrieves the origin point of the selection. |
-| [Editor\_GetAttr](editor_getattr) | Removes text at the specified position in the Clipboard history. |
+| [Editor\_GetAttr](editor_getattr) | Retrieves the configurations and attributes at the specified position. |
 | [Editor\_GetCaretPos](editor_getcaretpos) | Retrieves the current cursor position. |
 | [Editor\_GetCell](editor_getcell) | Retrieves the Unicode text on the specified cell. |
 | [Editor\_GetClip](editor_getclip) | Retrieves text at the specified position in the Clipboard history. |

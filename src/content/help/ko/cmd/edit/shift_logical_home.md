@@ -25,13 +25,13 @@ EEID_SHIFT_LOGICAL_HOME (4181)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.StartOfLine(true,eeLineLogical);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.StartOfLine true,eeLineLogical

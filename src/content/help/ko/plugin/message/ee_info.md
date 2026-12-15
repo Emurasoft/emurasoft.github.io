@@ -137,9 +137,9 @@ lParam = (LPARAM)lParam;
 | EI\_OPEN\_WEB | 지정한 URL의 웹 사이트를 엽니다. | (LPCWSTR)pszURL<br> URL을 지정합니다. | (HRESULT)hWnd<br>웹 보기의 창 핸들을 반환합니다. |
 | EI\_GET\_MARKDOWN\_PREVIEW | Markdown 디자인 보기가 설정되어 있는지 여부를 가져옵니다. | 사용되지 않습니다. | (BOOL)bMarkdownPreview<br> TRUE이면 Markdown 디자인 보기 |
 | EI\_SET\_MARKDOWN\_PREVIEW | Markdown 디자인 보기를 전환합니다. | (BOOL)bMarkdownPreview<br> TRUE이면 Markdown 디자인 보기 | 사용되지 않습니다. |
-| EI\_IS\_CHATAI\_INSTALLED | ChatAI 플러그 인이 설치되어 있는지 여부를 가져옵니다. | 사용되지 않습니다. | (BOOL)bInstalled<br> TRUE이면 Markdown 디자인 보기 |
-| EI_RESET_BOOKMARK | 문서의 지정한 책갈피 또는 열려 있는 모든 문서의 모든 책갈피를 해제합니다. | (INT\_PTR)y<br>책갈피를 해제할 줄 번호를 지정합니다. -1이면 열려 있는 모든 문서의 모든 책갈피를 해제합니다. | 사용되지 않습니다. |
-| EI_BRING_CUSTOM_BAR_TOP | 지정한 사용자 지정 바를 맨 앞으로 가져옵니다. | (HWND)hwndClient<br>클라이언트 창을 지정합니다. | (int)iCustomBar<br>사용자 지정 바를 찾으면 그 위치이고, 찾지 못하면 -1입니다. |
+| EI\_IS\_CHATAI\_INSTALLED | ChatAI 플러그 인이 설치되어 있는지 여부를 가져옵니다. | 사용되지 않습니다. | (BOOL)bInstalled<br>ChatAI 플러그 인이 설치되어 있으면 TRUE |
+| EI\_RESET\_BOOKMARK | 문서의 지정한 책갈피 또는 열려 있는 모든 문서의 모든 책갈피를 해제합니다. | (INT\_PTR)y<br>책갈피를 해제할 줄 번호를 지정합니다. -1이면 열려 있는 모든 문서의 모든 책갈피를 해제합니다. | 사용되지 않습니다. |
+| EI\_BRING\_CUSTOM\_BAR\_TOP | 지정한 사용자 지정 바를 맨 앞으로 가져옵니다. | (HWND)hwndClient<br>클라이언트 창을 지정합니다. | (int)iCustomBar<br>사용자 지정 바를 찾으면 그 위치이고, 찾지 못하면 -1입니다. |
 | EI\_GET\_FAST\_VIEW | 문서가 빠른 보기 모드인지 여부를 가져옵니다(EmEditor Professional 26.3 이상에서만). | 사용되지 않습니다. | (BOOL)bFastView<br> 문서가 빠른 보기 모드이면 TRUE. |
 | EI\_GET\_FAST\_VIEW\_DIFF\_PATH | 파일에 대한 빠른 보기 모드의 차이 파일 경로를 가져옵니다(EmEditor Professional 26.4 이상에서만). 파일에 대한 차이 파일이 없으면 **차이 저장** 명령이 차이 파일을 저장할 경로를 가져옵니다. | (FAST\_VIEW\_DIFF\_PATH\_INFO\*)pInfo<br> [FAST\_VIEW\_DIFF\_PATH\_INFO](../structure/fast_view_diff_path_info) 구조체에 대한 포인터를 지정합니다. | (size\_t)cch<br> 종료 NULL을 제외한 경로의 길이(문자 단위)이고, 실패하면 0입니다. |
 

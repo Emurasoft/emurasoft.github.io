@@ -24,5 +24,5 @@ specified, EE\_LOAD\_FILEA will fail.
 
 ## Return Values
 
-If the command is enable, the return value is nonzero. If the command it
-not enable, the return value is zero.
+If the command is enabled, the return value is nonzero. If the command is
+not enabled, the return value is zero.

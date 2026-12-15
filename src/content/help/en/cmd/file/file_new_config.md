@@ -16,7 +16,7 @@ If the Shift key is held down when this command is selected in a menu, the new d
 ## How to Run
 
 - Default Menu: **File** \> **New** \> **(configuration name)**
-- [All Commands](../tools/all_commands): **File** \> **New > (configuration name)**
+- [All Commands](../tools/all_commands): **File** \> **New** \> **(configuration name)**
 - Toolbar: ![New Text](../../images/filenew.webp) (on
 the arrow) + (configuration name)
 - Status Bar: None
@@ -25,20 +25,19 @@ the arrow) + (configuration name)
 ## Plug-in Command ID
 
 ```
-From EEID_FILE_NEW_CONFIG through ID_FILE_NEW_CONFIG + 255 (from 7168
+From EEID_FILE_NEW_CONFIG through EEID_FILE_NEW_CONFIG + 255 (from 7168 through 7168 + 255)
 ```
-through 7168 + 255)
 
 ## Macros
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(7168 + i);  // i is an integer from 0
 through 255
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 7168 + i  ' i is an integer from 0 through 255

@@ -315,7 +315,7 @@ for( var i = 0; i != 5; i++ ){
 `
 ```
 
-모든 `\` and \\` and `$` 앞에 `\`를 붙여야 한다는 점에 주의하십시오. 예를 들어 다음 코드 조각은 `C:\Program Files\EmEditor`를 삽입합니다.
+모든 `\`, `` ` ``, `$` 앞에 `\`를 붙여야 한다는 점에 주의하십시오. 예를 들어 다음 코드 조각은 `C:\Program Files\EmEditor`를 삽입합니다.
 
 ```
 `# Interface.writeln( "C:\\\\Program Files\\\\EmEditor" ); `
