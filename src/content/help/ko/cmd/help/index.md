@@ -12,7 +12,6 @@
 | **[EmEditor 홈페이지 가기](web_home)** | EmEditor 웹 사이트를 엽니다. |
 | **[업데이트 확인](check_updates)** | Emurasoft 서버에 접속하여 이용가능한 EmEditor 최신 버전을 확인합니다. |
 | **[사용자 지정 업데이트 검사기](customize_update_checker)** | 업데이트 검사기를 사용자 지정합니다. |
-| **[업데이트 채널 선택](update_channel)** | 업데이트 채널을 선택합니다. |
 | **[피드백 전송](send_feedback)** | EmEditor 개발 팀에 피드백을 보냅니다. |
 | **[리뷰 작성](write_review)** | EmEditor에 대한 리뷰를 작성합니다. |
 | **[업그레이드](upgrade)** | 이 제품을 EmEditor Professional로 업그레이드합니다. |
@@ -34,7 +33,6 @@ help_regist
 keyboard_map
 registration_info
 send_feedback
-update_channel
 upgrade
 web_home
 write_review

@@ -12,7 +12,6 @@
 | **[Go to EmEditor Home Page](web_home)** | Opens the EmEditor website. |
 | **[Check for Updates](check_updates)** | Checks for new versions of EmEditor by connecting to the Emurasoft server. |
 | **[Customize Update Checker](customize_update_checker)** | Customizes the Update Checker. |
-| **[Select Update Channel](update_channel)** | Selects an update channel. |
 | **[Send Feedback](send_feedback)** | Sends feedback to the EmEditor developer team. |
 | **[Write a Review](write_review)** | Writes a review about EmEditor. |
 | **[Upgrade](upgrade)** | Upgrades this product to EmEditor Professional. |
@@ -34,7 +33,6 @@ help_regist
 keyboard_map
 registration_info
 send_feedback
-update_channel
 upgrade
 web_home
 write_review

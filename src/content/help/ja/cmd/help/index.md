@@ -13,7 +13,6 @@
 | [EmEditorホームページを表示](web_home) | EmEditorホームページを表示します。 |
 | [更新のチェック](check_updates) | Emurasoft サーバーに接続して利用可能な新バージョンをチェックします。 |
 | [更新チェッカーのカスタマイズ](customize_update_checker) | 更新チェッカーをカスタマイズします。 |
-| [更新チャネルの選択](update_channel) | 更新チャネルを選択します。 |
 | [フィードバックを送信](send_feedback) | EmEditor開発チームにフィードバックを送信します。 |
 | [レビューを書く](write_review) | EmEditorについてのレビューを書きます。 |
 | [アップグレード](upgrade) | この製品を EmEditor Professional にアップグレードします。 |
@@ -35,7 +34,6 @@ help_regist
 keyboard_map
 registration_info
 send_feedback
-update_channel
 upgrade
 web_home
 write_review

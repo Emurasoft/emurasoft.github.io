@@ -12,7 +12,6 @@
 | **[打开 EmEditor 主页](web_home)** | 打开 EmEditor 主页。 |
 | **[检查更新](check_updates)** | 连接到 Emurasoft 服务器检查可用的新版本的EmEditor。 |
 | **[自定义更新检查器](customize_update_checker)** | 自定义更新检查器。 |
-| **[选择更新频道](update_channel)** | 选择一个更新频道。 |
 | **[发送反馈](send_feedback)** | 将反馈发送给 EmEditor 开发团队。 |
 | **[撰写评价](write_review)** | 撰写有关 EmEditor 的评价。 |
 | **[升级](upgrade)** | 将本产品升级为 EmEditor 专业版。 |
@@ -34,7 +33,6 @@ help_regist
 keyboard_map
 registration_info
 send_feedback
-update_channel
 upgrade
 web_home
 write_review
