@@ -24,13 +24,13 @@ EEID_SORT_FILE_NAME (4398)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4398);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4398

@@ -12,8 +12,7 @@
 
 - 預設功能表: **搜尋** \> **取消亮顯搜尋結果**
 - [全部命令](../tools/all_commands): **搜尋** \> **尋找/取代** \> **取消尋找醒目提示**
-- 工具列:
-![取消尋找亮顯](../../images/erasefindhilite.webp)
+- 工具列: ![取消尋找亮顯](../../images/erasefindhilite.webp)
 - 狀態列: 無
 - 預設捷徑: ALT+F3
 - 預設捷徑 (Mac): ⌥F3

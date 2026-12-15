@@ -24,13 +24,13 @@
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(8768 + i);  // i 是一个从 0 到 31 的整数
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 8768 + i  ' i 是一个从 0 到 31 的整数

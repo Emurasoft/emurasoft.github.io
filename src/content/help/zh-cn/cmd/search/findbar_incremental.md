@@ -24,13 +24,13 @@ EEID_FINDBAR_INCREMENTAL (4571)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4571);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4571

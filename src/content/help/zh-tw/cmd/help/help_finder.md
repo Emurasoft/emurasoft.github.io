@@ -25,13 +25,13 @@ EEID_HELP_FINDER (4247)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4247);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4247

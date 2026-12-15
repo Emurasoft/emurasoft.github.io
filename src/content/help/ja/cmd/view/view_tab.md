@@ -24,13 +24,13 @@ EEID_VIEW_TAB (4534)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4534);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4534

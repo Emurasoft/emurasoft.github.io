@@ -25,13 +25,13 @@ EEID_CUSTOMIZE_TRAY (4273)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4273);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4273

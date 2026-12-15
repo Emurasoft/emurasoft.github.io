@@ -24,13 +24,13 @@ EEID_FILE_RELOAD_HEX (4439)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4439);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4439

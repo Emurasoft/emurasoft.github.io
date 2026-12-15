@@ -25,13 +25,13 @@ EEID_FINDBAR_REPLACE_NEXT (4581)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4581);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4581

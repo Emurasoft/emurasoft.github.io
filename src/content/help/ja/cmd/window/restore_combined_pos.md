@@ -24,13 +24,13 @@ EEID_RESTORE_COMBINED_POS (4543)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4543);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4543

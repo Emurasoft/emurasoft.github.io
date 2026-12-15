@@ -26,13 +26,13 @@ EEID_FILE_PRINT (4114)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 window.print();
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 window.print

@@ -24,13 +24,13 @@ EEID_CLEAR_SAVED_MARKERS (4011)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4011);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4011

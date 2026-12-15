@@ -1,6 +1,6 @@
 # Editor\_GetAttr
 
-在剪貼簿記錄中的指定位置處刪除文字。您能直接用該內嵌函式或明確地發送 [EE\_GET\_ATTR](../message/ee_get_attr)
+在指定位置檢索組態與屬性。您能直接用該內嵌函式或明確地發送 [EE\_GET\_ATTR](../message/ee_get_attr)
 消息。
 
 ```cpp

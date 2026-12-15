@@ -24,13 +24,13 @@ EEID_SYNC_RESTORE_POS (4546)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4546);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4546

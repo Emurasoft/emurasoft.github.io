@@ -24,13 +24,13 @@ EEID_UNTABIFY (4357)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.Untabify();
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.Untabify

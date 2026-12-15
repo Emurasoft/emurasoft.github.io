@@ -19,7 +19,7 @@ Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
 
 `szFileName`
 
-以位元為單位指定一個完整的路徑檔案名稱。
+指定一個完整的路徑檔案名稱。
 
 ## 返回值
 

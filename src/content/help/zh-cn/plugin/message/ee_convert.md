@@ -20,7 +20,7 @@ lParam = (LPARAM) (LPCWSTR) szChars;
 | FLAG\_MAKE\_LOWER | 转换为小写字符。 |
 | FLAG\_MAKE\_UPPER | 转换为大写字符。 |
 | FLAG\_HAN\_TO\_ZEN | 转换为全角字符。 |
-| FLAG\_ZEN\_TO\_HAN. | 转换为半角字符。 |
+| FLAG\_ZEN\_TO\_HAN | 转换为半角字符。 |
 | FLAG\_CAPITALIZE | 每一个单词的首字母大写。 |
 | FLAG\_MAKE\_LOWER\_L | 转换为小写字符（与区域设置相关）。 |
 | FLAG\_MAKE\_UPPER\_L | 转换为大写字符（与区域设置相关）。 |

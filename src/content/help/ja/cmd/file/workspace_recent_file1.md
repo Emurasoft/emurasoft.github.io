@@ -20,9 +20,11 @@
 - ステータス バー: なし
 - 既定のショートカット: なし
 
-**プラグインコマンドID**
+## プラグイン コマンド ID
 
-- EEID\_WORKSPACE\_RECENT\_FILE1 から EEID\_WORKSPACE\_RECENT\_FILE1 + 63 まで (22784 から 22784 + 63 まで)
+```
+EEID_WORKSPACE_RECENT_FILE1 から EEID_WORKSPACE_RECENT_FILE1 + 63 まで (22784 から 22784 + 63 まで)
+```
 
 ## マクロ
 

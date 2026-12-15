@@ -26,13 +26,13 @@ EEID_DELETE_DUPLICATE (4564)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.DeleteDuplicates("",0);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.DeleteDuplicates "",0

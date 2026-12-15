@@ -26,13 +26,13 @@ EEID_PASTE_PREFIX (4132)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.Paste(eeCopyQuotes);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.Paste eeCopyQuotes

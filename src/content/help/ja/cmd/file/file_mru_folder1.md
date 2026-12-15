@@ -19,10 +19,11 @@
 - ステータス バー: なし
 - 既定のショートカット: なし
 
-**プラグイン コマンドID**
+## プラグイン コマンド ID
 
-- EEID\_FILE\_MRU\_FOLDER1 から EEID\_FILE\_MRU\_FOLDER1 + 63 まで (4992 から 4992 + 63
-まで)
+```
+EEID_FILE_MRU_FOLDER1 から EEID_FILE_MRU_FOLDER1 + 63 まで (4992 から 4992 + 63 まで)
+```
 
 ## マクロ
 

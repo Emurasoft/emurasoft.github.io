@@ -26,14 +26,14 @@ EEID_DELETE_LEFT_WORD (4280)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.WordLeft(true,1);
 document.selection.Delete(1);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.WordLeft true,1

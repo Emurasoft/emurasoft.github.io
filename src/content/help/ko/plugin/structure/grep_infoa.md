@@ -62,7 +62,7 @@ size of (GREP\_INFOA)를 지정합니다.
 | FLAG\_FIND\_OPEN\_FILTER | 지정한 문자열이 포함된 문서를 직접 열고 지정한 문자열을 필터로 설정합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OUTPUT과 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OUTPUT | 파일 내 찾기 결과를 출력 모음에 목록으로 표시합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OPEN\_FILTER와 함께 사용할 수 없습니다. |
 | FLAG\_REPLACE\_BACKUP | 백업을 저장합니다. FLAG\_REPLACE\_KEEP\_OPEN과 함께 사용할 수 없습니다. |
-| FLAG\_REPLACE\_KEEP\_OPEN | 수정한 파일을 열어 둡니다. eeReplaceBackup과 함께 사용할 수 없습니다. FLAG\_REPLACE\_BACKUP과 함께 사용할 수 없습니다. |
+| FLAG\_REPLACE\_KEEP\_OPEN | 수정한 파일을 열어 둡니다. FLAG\_REPLACE\_BACKUP과 함께 사용할 수 없습니다. |
 
 `pszFind`
 

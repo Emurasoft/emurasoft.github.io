@@ -1,6 +1,6 @@
 # TextColor 屬性 (DisplayItem 對象)
 
-指定對象的背景顏色。
+指定對象的文字顏色。
 
 ### \[JavaScript\]
 

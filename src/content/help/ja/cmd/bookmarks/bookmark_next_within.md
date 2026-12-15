@@ -24,13 +24,13 @@ EEID_BOOKMARK_NEXT_WITHIN (4351)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.NextBookmark();
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.NextBookmark

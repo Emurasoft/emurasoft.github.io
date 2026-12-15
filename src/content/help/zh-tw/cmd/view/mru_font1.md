@@ -20,18 +20,18 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_MRU_FONT1 到 ID_MRU_FONT1 + 63 (從 4736 到 4736 + 63)
+從 EEID_MRU_FONT1 到 EEID_MRU_FONT1 + 63 (從 4736 到 4736 + 63)
 ```
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4736 + i); // i是從0到63的整數
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4736 + i   '

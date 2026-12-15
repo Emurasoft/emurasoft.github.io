@@ -27,13 +27,13 @@ EEID_PASTE_RETURN (4133)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.Paste(eeCopyNL);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.Paste eeCopyNL

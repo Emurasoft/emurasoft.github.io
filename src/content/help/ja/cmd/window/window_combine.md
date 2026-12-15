@@ -24,13 +24,13 @@ EEID_WINDOW_COMBINE (4342)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.EnableTab = !editor.EnableTab;
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.EnableTab = Not editor.EnableTab

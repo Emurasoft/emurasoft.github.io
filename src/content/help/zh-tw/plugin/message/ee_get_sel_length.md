@@ -1,6 +1,6 @@
-# EE_GET_SEL_LENGTH
+# EE\_GET\_SEL\_LENGTH
 
-檢索選取文字的長度。您可以明確傳送此訊息，或使用 [Editor_GetSelLength](../macro/editor_getsellength) 內嵌函式。
+檢索選取文字的長度。您可以明確傳送此訊息，或使用 [Editor\_GetSelLength](../macro/editor_getsellength) 內嵌函式。
 
 ```cpp
 EE_GET_SEL_LENGTH

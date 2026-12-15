@@ -311,7 +311,7 @@ for( var i = 0; i != 5; i++ ){
 `
 ```
 
-你需要註意，所有 \、` 和 $ 前都必須加上一個 \。例如，下面的片段會插入 C:\Program Files\EmEditor。
+你需要註意，所有 `\`、`` ` `` 和 `$` 前都必須加上一個 `\`。例如，下面的片段會插入 `C:\Program Files\EmEditor`。
 
 ```
 `# Interface.writeln( "C:\\\\Program Files\\\\EmEditor" ); `

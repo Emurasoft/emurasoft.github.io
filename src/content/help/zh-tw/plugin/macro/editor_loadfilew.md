@@ -20,7 +20,7 @@ Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR szFileName
 
 `szFileName`
 
-用位元指定一個完整路徑檔案名稱。如果指定了一個不存在的檔案，Editor\_LoadFileW 會失敗。
+指定一個完整路徑檔案名稱。如果指定了一個不存在的檔案，Editor\_LoadFileW 會失敗。
 
 ## 返回值
 

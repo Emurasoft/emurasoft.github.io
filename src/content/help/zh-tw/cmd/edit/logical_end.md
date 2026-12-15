@@ -25,13 +25,13 @@ EEID_LOGICAL_END (4167)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.EndOfLine(false,eeLineLogical);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.EndOfLine false,eeLineLogical

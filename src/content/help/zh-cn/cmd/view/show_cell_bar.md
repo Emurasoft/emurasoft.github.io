@@ -10,8 +10,8 @@
 
 ## 运行方法
 
-- 默认菜单: **查看** > **工具栏** \> **单元格**
-- [所有命令](../tools/all_commands): **查看** > **工具栏** \> **单元格**
+- 默认菜单: **查看** \> **工具栏** \> **单元格**
+- [所有命令](../tools/all_commands): **查看** \> **工具栏** \> **单元格**
 - 工具栏: 无
 - 状态栏: 无
 - 默认快捷键: 无
@@ -30,7 +30,7 @@ EEID_SHOW_CELL_BAR (3967)
 editor.ExecuteCommandByID(3967);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 3967

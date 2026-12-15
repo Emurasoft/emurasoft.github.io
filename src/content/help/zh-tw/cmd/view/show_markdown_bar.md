@@ -10,8 +10,8 @@
 
 ## 運行方法
 
-- 預設功能表: **檢視** > **工具列** \> **Markdown/HTML**
-- [全部命令](../tools/all_commands): **檢視** > **工具列** \> **Markdown/HTML**
+- 預設功能表: **檢視** \> **工具列** \> **Markdown/HTML**
+- [全部命令](../tools/all_commands): **檢視** \> **工具列** \> **Markdown/HTML**
 - 工具列: 無
 - 狀態列: 無
 - 預設快速鍵: 無

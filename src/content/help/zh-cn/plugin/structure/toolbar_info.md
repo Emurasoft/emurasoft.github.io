@@ -25,7 +25,7 @@ typedef struct _TOOLBAR_INFO {
 
 `cbSize`
 
-用字节数表示该数据结构的大小。把这个构成部分设为 sizeof( TOOLBAR\_INFO ) 在发送 TOOLBAR\_INFO 消息前。
+用字节数表示该数据结构的大小。把这个构成部分设为 sizeof( TOOLBAR\_INFO ) 在发送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息前。
 
 `hwndRebar`
 

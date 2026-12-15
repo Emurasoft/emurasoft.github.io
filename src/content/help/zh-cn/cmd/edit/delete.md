@@ -26,13 +26,13 @@ EEID_DELETE (4135)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.Delete(1);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.Delete 1

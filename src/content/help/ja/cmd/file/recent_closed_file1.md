@@ -20,9 +20,11 @@
 - ステータス バー: なし
 - 既定のショートカット: なし
 
-**プラグインコマンドID**
+## プラグイン コマンド ID
 
-- EEID\_RECENT\_CLOSED\_FILE1 から EEID\_RECENT\_CLOSED\_FILE1 + 63 まで (4800 から 4800 + 63 まで)
+```
+EEID_RECENT_CLOSED_FILE1 から EEID_RECENT_CLOSED_FILE1 + 63 まで (4800 から 4800 + 63 まで)
+```
 
 ## マクロ
 

@@ -1,6 +1,6 @@
 # Editor\_GetAttr
 
-在剪贴板记录中的指定位置处删除文本。你能直接用该内联函数或明确地发送 [EE\_GET\_ATTR](../message/ee_get_attr)
+在指定位置检索配置与属性。你能直接用该内联函数或明确地发送 [EE\_GET\_ATTR](../message/ee_get_attr)
 消息。
 
 ```cpp

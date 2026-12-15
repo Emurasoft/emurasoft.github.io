@@ -46,7 +46,7 @@
 | [Editor\_GetAccelArray](editor_getaccelarray) | 檢索快速鍵的數組。 |
 | [Editor\_GetActiveString](editor_getactivestring) | 檢索主動字串。 |
 | [Editor\_GetAnchorPos](editor_getanchorpos) | 檢索選區的原點。 |
-| [Editor\_GetAttr](editor_getattr) | 在剪貼簿記錄中的指定位置處刪除文字。 |
+| [Editor\_GetAttr](editor_getattr) | 在指定位置檢索組態與屬性。 |
 | [Editor\_GetCaretPos](editor_getcaretpos) | 檢索目前的游標位置。 |
 | [Editor\_GetCell](editor_getcell) | 在指定的單元格內檢索 Unicode 文字。 |
 | [Editor\_GetClip](editor_getclip) | 在剪貼簿記錄中的指定位置處檢索文字。 |

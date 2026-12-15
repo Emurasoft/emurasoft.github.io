@@ -25,13 +25,13 @@ EEID_INDENT (4358)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.Indent();
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.Indent

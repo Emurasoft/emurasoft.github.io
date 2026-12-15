@@ -20,7 +20,7 @@
 ## 外掛程式命令ID
 
 ```
-From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 (從 5120 到 5120 + 255)
+從 EEID_SELECT_CONFIG 到 EEID_SELECT_CONFIG + 255 (從 5120 到 5120 + 255)
 ```
 
 ## 巨集

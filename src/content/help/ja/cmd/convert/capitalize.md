@@ -24,13 +24,13 @@ EEID_CAPITALIZE (4381)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.ChangeCase(eeCaseCapitalize);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.ChangeCase eeCaseCapitalize

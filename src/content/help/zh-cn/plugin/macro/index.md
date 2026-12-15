@@ -46,7 +46,7 @@
 | [Editor\_GetAccelArray](editor_getaccelarray) | 检索快捷键的数组。 |
 | [Editor\_GetActiveString](editor_getactivestring) | 检索活动字符串。 |
 | [Editor\_GetAnchorPos](editor_getanchorpos) | 检索选区的原点。 |
-| [Editor\_GetAttr](editor_getattr) | 在剪贴板记录中的指定位置处删除文本。 |
+| [Editor\_GetAttr](editor_getattr) | 在指定位置检索配置与属性。 |
 | [Editor\_GetCaretPos](editor_getcaretpos) | 检索当前光标位置。 |
 | [Editor\_GetCell](editor_getcell) | 在指定的单元格内检索 Unicode 文本。 |
 | [Editor\_GetClip](editor_getclip) | 在剪贴板记录中的指定位置处检索文本。 |

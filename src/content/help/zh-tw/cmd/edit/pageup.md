@@ -26,13 +26,13 @@ EEID_PAGEUP (4162)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.PageUp(false,1);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.PageUp false,1

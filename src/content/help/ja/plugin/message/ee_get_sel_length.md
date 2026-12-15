@@ -1,4 +1,4 @@
-# EE_GET_SEL_LENGTH
+# EE\_GET\_SEL\_LENGTH
 
 選択テキストの長さを取得します。このメッセージを直接送るか、または [Editor\_GetSelLength インライン関数](../macro/editor_getsellength) を使うことができます。
 

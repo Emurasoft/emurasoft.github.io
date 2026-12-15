@@ -27,13 +27,13 @@ EEID_UNTABIFY (4357)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.Untabify();
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.Untabify

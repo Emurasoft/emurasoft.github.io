@@ -25,13 +25,13 @@ EEID_SHIFT_UP (4176)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.LineUp(true,1);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.LineUp true,1

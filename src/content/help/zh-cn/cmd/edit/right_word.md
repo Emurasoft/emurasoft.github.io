@@ -25,13 +25,13 @@ EEID_RIGHT_WORD (4158)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.WordRight(false,1);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.WordRight false,1

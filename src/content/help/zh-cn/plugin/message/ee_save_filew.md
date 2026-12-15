@@ -17,7 +17,7 @@ lParam = (LPARAM) (LPWSTR) szFileName;
 
 `szFileName`
 
-以字节为单位指定一个完整的路径文件名称。
+指定一个完整的路径文件名称。
 
 ## 返回值
 

@@ -25,13 +25,13 @@ EEID_SHIFT_END (4182)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.EndOfLine(true,eeLineView);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.EndOfLine(true,eeLineView);

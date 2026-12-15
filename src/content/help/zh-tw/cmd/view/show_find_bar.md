@@ -10,8 +10,8 @@
 
 ## 運行方法
 
-- 預設功能表: **檢視** > **工具列** \> **搜尋**
-- [全部命令](../tools/all_commands): **檢視** > **工具列** \> **搜尋**
+- 預設功能表: **檢視** \> **工具列** \> **搜尋**
+- [全部命令](../tools/all_commands): **檢視** \> **工具列** \> **搜尋**
 - Toolbar:
 ![搜尋工具列](../../images/emeditor12_toggle_find_bar_button.webp)
 - 狀態列: 無
@@ -25,13 +25,13 @@ EEID_SHOW_FIND_BAR (4559)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4559);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4559

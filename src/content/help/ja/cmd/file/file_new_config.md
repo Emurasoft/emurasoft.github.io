@@ -21,9 +21,8 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FILE_NEW_CONFIG から ID_FILE_NEW_CONFIG + 255 まで (7168 から 7168 + 255
+EEID_FILE_NEW_CONFIG から EEID_FILE_NEW_CONFIG + 255 まで (7168 から 7168 + 255 まで)
 ```
-まで)
 
 ## マクロ
 

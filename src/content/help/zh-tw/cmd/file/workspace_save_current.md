@@ -12,7 +12,7 @@
 
 ## 運行方法
 
-- 預設功能表: **檔案 \> 工作區** \> **儲存工作區**
+- 預設功能表: **檔案** \> **工作區** \> **儲存工作區**
 - [全部命令](../tools/all_commands): **檔案** \> **工作區**
 \> **儲存工作區**
 - 工具列: 無
@@ -27,13 +27,13 @@ EEID_WORKSPACE_SAVE_CURRENT (3926)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(3926);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 3926

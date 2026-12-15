@@ -10,9 +10,9 @@
 
 ## 运行方法
 
-- 默认菜单: **查看** >
+- 默认菜单: **查看** \>
 **工具栏** \> **锁定工具栏**
-- [所有命令](../tools/all_commands): **查看** >
+- [所有命令](../tools/all_commands): **查看** \>
 **工具栏** \> **锁定工具栏**
 - 工具栏: 无
 - 状态栏: 无
@@ -26,13 +26,13 @@ EEID_LOCK_TOOLBARS (4341)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4341);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4341

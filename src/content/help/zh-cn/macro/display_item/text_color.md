@@ -1,6 +1,6 @@
 # TextColor 属性 (DisplayItem 对象)
 
-指定对象的背景颜色。
+指定对象的文本颜色。
 
 ### \[JavaScript\]
 

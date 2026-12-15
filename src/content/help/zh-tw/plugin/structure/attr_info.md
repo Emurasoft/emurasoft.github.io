@@ -31,7 +31,7 @@ typedef struct _ATTR_INFO {
 | --- | --- |
 | AI\_NEED\_CONFIG\_SCOPE | 需要配置名稱 (範圍) 在活動文檔上的指定位置處。 |
 | AI\_NEED\_CONFIG\_DOC | 需要為活動文檔選取的配置名稱。 |
-| AI\_NEED\_ATTR\_SUB | 保存由 nID 指定的臨時文本。 |
+| AI\_NEED\_ATTR\_SUB | 需要指定位置處的屬性 (nAttr)。 |
 | AI\_NEED\_ALL | 需要以上全部信息。 |
 
 `nAttr`

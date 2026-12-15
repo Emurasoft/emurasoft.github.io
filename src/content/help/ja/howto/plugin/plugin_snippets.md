@@ -321,7 +321,7 @@ for( var i = 0; i != 5; i++ ){
 `
 ```
 
-`\` と \` と `$` は、`\` でエスケープする必要があります。たとえば、次のスニペットは、 `C:\Program Files\EmEditor` を挿入します。
+`\`、`` ` ``、`$` は、いずれも前に `\` を付けてエスケープする必要があります。たとえば、次のスニペットは、 `C:\Program Files\EmEditor` を挿入します。
 
 ```
 `# Interface.writeln( "C:\\\\Program Files\\\\EmEditor" ); `

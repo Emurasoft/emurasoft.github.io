@@ -25,13 +25,13 @@ EEID_TOP (4168)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.StartOfDocument(false);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.StartOfDocument false

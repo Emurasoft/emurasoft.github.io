@@ -30,7 +30,7 @@ EEID_SHOW_FAVORITES_BAR (23251)
 editor.ExecuteCommandByID(23251);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 23251

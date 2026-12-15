@@ -25,7 +25,7 @@ typedef struct _TOOLBAR_INFO {
 
 `cbSize`
 
-用位元數表示該數據結構的大小。把這個構成部分設為 sizeof( TOOLBAR\_INFO ) 在發送 TOOLBAR\_INFO 消息前。
+用位元數表示該數據結構的大小。把這個構成部分設為 sizeof( TOOLBAR\_INFO ) 在發送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息前。
 
 `hwndRebar`
 

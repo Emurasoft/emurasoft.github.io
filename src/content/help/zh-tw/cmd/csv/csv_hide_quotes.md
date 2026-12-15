@@ -24,13 +24,13 @@ EEID_CSV_HIDE_QUOTES (4067)
 
 ## 巨集
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.HideQuotes = true;
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.HideQuotes = True

@@ -25,13 +25,13 @@ EEID_FIND_PREV_WORD (4205)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.FindRepeat(eeFindRepeatPrevious | eeFindRepeatWord);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.FindRepeat eeFindRepeatPrevious Or eeFindRepeatWord

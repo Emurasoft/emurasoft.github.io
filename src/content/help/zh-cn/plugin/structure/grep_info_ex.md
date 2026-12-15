@@ -70,7 +70,7 @@ typedef struct _GREP_INFOW {
 | FLAG\_FIND\_OUTPUT\_ENCODING | 将编码名称附加到文件名。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 区分 CR 和 LF。 |
 | FLAG\_REPLACE\_BACKUP | 保存备份。不能与 FLAG\_REPLACE\_KEEP\_OPEN 同时使用。 |
-| FLAG\_REPLACE\_KEEP\_OPEN | 保存修改的文件开启。不能与 eeReplaceBackup 同时使用。也不能与 FLAG\_REPLACE\_BACKUP 同时使用。 |
+| FLAG\_REPLACE\_KEEP\_OPEN | 保存修改的文件开启。不能与 FLAG\_REPLACE\_BACKUP 同时使用。 |
 
 此外，您可以指定以下值之一。
 

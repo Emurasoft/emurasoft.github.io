@@ -22,7 +22,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_MRU_FONT1 から ID_MRU_FONT1 + 63 まで (4736 から 4736 + 63 まで)
+EEID_MRU_FONT1 から EEID_MRU_FONT1 + 63 まで (4736 から 4736 + 63 まで)
 ```
 
 ## マクロ

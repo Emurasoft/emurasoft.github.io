@@ -31,7 +31,7 @@ typedef struct _ATTR_INFO {
 | --- | --- |
 | AI\_NEED\_CONFIG\_SCOPE | アクティブな文書にある特定の位置で、構成 (範囲) の名前が必要です。 |
 | AI\_NEED\_CONFIG\_DOC | アクティブな文書のために選択した構成の名前が必要です。 |
-| AI\_NEED\_ATTR\_SUB | nID によって指定された一時テキストを保存します。 |
+| AI\_NEED\_ATTR\_SUB | 特定の位置の属性 (nAttr) が必要です。 |
 | AI\_NEED\_ALL | 上記に記載されてある全ての情報が必要です。 |
 
 `pszConfigScope`

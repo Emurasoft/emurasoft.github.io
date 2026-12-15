@@ -24,13 +24,13 @@ EEID_SAVE_WORKSPACE_CLOSE_DESKTOP (3937)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(3937);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 3937

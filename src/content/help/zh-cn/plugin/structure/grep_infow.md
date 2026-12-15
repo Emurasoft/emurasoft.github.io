@@ -56,7 +56,7 @@ typedef struct _GREP_INFOW {
 | FLAG\_FIND\_REG\_EXP | 使用正则表达式。不能与 FLAG\_FIND\_ESCAPE 联用。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路径的子文件夹中搜索。 |
 | FLAG\_FIND\_FILENAMES\_ONLY | 仅显示文件名称。 |
-| FLAG\_REPLACE\_KEEP\_OPEN | 保存修改过的文件开启。不能与 eeReplaceBackup 联用。不能与 FLAG\_REPLACE\_BACKUP 联用。 |
+| FLAG\_REPLACE\_KEEP\_OPEN | 保存修改过的文件开启。不能与 FLAG\_REPLACE\_BACKUP 联用。 |
 | FLAG\_REPLACE\_BACKUP | 保存备份。不能与 FLAG\_REPLACE\_KEEP\_OPEN 联用。 |
 | FLAG\_FIND\_IGNORE\_FILES | 忽略用 `pszFilesToIgnore` 指定的文件或文件夹。 |
 | FLAG\_FIND\_OUTPUT | 把搜索结果重新导向到输出栏。 |

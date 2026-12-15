@@ -25,13 +25,13 @@ EEID_DOWN (4161)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 document.selection.LineDown(false,1);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 document.selection.LineDown false,1

@@ -27,13 +27,13 @@ EEID_FILE_RELOAD_UTF8 (4258)
 
 ## マクロ
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 - editor.ExecuteCommandByID(4258);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 - editor.ExecuteCommandByID 4258

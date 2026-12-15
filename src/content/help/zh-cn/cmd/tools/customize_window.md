@@ -11,7 +11,7 @@
 ## 运行方法
 
 - 默认菜单: 无
-- [所有命令](all_commands): **工具** >
+- [所有命令](all_commands): **工具** \>
 **自定义** >
 **窗口**
 - 工具栏: 无
@@ -26,13 +26,13 @@ EEID_CUSTOMIZE_WINDOW (9043)
 
 ## 宏
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(9043);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 9043

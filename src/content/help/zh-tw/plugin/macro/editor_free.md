@@ -10,7 +10,7 @@ Editor_Free( HWND hwnd, ATOM atom );
 
 `hwnd`
 
-通過被查詢的 Unicode 指定字元代碼。S
+指定 EmEditor 視圖或框架的視窗控制代碼。
 
 `atom`
 

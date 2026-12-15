@@ -25,7 +25,7 @@ typedef struct _TOOLBAR_INFO {
 
 `cbSize`
 
-このデータ構造体のサイズをバイト数で指定します。TOOLBAR\_INFO メッセージを送信する前に、このフィールドに sizeof(TOOLBAR\_INFO） を設定します。
+このデータ構造体のサイズをバイト数で指定します。[EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) メッセージを送信する前に、このフィールドに sizeof(TOOLBAR\_INFO) を設定します。
 
 `hwndRebar`
 

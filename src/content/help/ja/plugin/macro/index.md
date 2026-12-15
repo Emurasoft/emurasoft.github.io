@@ -46,7 +46,7 @@
 | [Editor\_GetAccelArray](editor_getaccelarray) | ショートカット キーの配列を取得します。 |
 | [Editor\_GetActiveString](editor_getactivestring) | Retrieves the active string. |
 | [Editor\_GetAnchorPos](editor_getanchorpos) | 選択範囲の開始位置を取得します |
-| [Editor\_GetAttr](editor_getattr) | クリップボード履歴にある特定の位置のテキストを消去します。 |
+| [Editor\_GetAttr](editor_getattr) | 指定した位置の構成と属性を取得します。 |
 | [Editor\_GetCaretPos](editor_getcaretpos) | カーソル位置を取得します |
 | [Editor\_GetCell](editor_getcell) | 指定するセルのUnicodeテキストを取得します |
 | [Editor\_GetClip](editor_getclip) | クリップボード履歴にある特定の位置でテキストを取得します。 |

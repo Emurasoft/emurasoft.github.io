@@ -11,7 +11,7 @@
 ## 运行方法
 
 - 默认菜单: **查看** \> **语法检查器**
-- [所有命令](../tools/all_commands): **查看** >
+- [所有命令](../tools/all_commands): **查看** \>
 **语法检查器**
 - 工具栏: ![语法检查器](../../images/toggle_validation_bar.webp)
 - 状态栏: 无
