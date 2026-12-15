@@ -1,20 +1,19 @@
 # VerticalLine Property (ScrollProp Object)
 
-Corresponds to the **Vertical Line** check box in the
-[**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Corresponds to the **Vertical line** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
 ```javascript
-b = object.VerticalLine ;
-object.VerticalLine  = b;
+b = object.VerticalLine;
+object.VerticalLine = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 b = object.VerticalLine
-object.VerticalLine  = b
+object.VerticalLine = b
 ```
 
 ## Version

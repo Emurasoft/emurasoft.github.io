@@ -1,6 +1,6 @@
 # Enabled 屬性 (CharacterRange 對象)
 
-指定是否啟用對象的標志。
+指定是否啟用對象的旗標。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ item.Enabled = b
 
 ## 版本
 
-支持 EmEditor Professional Version 22.0 或之後的版本。
+支援 EmEditor Professional Version 22.0 或之後的版本。

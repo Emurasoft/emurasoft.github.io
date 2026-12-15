@@ -4,7 +4,7 @@ Windows コレクションは、ウィンドウ ( [Window オブジェクト](..
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`Count`](count) | ウィンドウの数を取得します。 |
 | [`Item`](item) | 指定するインデックスのウィンドウの Window オブジェクトを取得します。 |
@@ -15,7 +15,7 @@ Windows コレクションは、ウィンドウ ( [Window オブジェクト](..
 
 ```javascript
 wnds = new Enumerator( shell.windows );
-for( ; !wnds .atEnd(); wnds.moveNext() ){
+for( ; !wnds.atEnd(); wnds.moveNext() ){
 wnd = wnds.item();
 if( wnd.Caption == "Calculator" ){
 alert( "Found Calculator window" );

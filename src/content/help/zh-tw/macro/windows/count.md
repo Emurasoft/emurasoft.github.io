@@ -14,7 +14,7 @@ nCount = shell.windows.Count;
 nCount = shell.windows.Count
 ```
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -30,4 +30,4 @@ alert "Number of top-level windows: " & shell.windows.Count
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

@@ -18,7 +18,7 @@ b = shell.FolderExists( strFolder )
 
 `strFolder`
 
-The name of the folder whose existance is to be determined.
+The name of the folder whose existence is to be determined.
 
 ## Examples
 

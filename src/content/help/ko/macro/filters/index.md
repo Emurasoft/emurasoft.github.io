@@ -4,7 +4,7 @@ Filters 컬렉션은 [Filter 개체](../filter/index)의 컬렉션을 제공합�
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`Count`](count) | 항목 수를 검색합니다. |
 | [`Item`](item) | 지정된 인덱스의 [Filter 개체](../filter/index)를 검색합니다. |
@@ -13,7 +13,7 @@ Filters 컬렉션은 [Filter 개체](../filter/index)의 컬렉션을 제공합�
 
 ## 메서드
 
-|  |  |
+| 메서드 | 설명 |
 | --- | --- |
 | [`Add`](add) | 항목을 추가합니다. |
 | [`AddFind`](add_find) | 검색 항목을 추가합니다. |

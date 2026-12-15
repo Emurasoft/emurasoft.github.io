@@ -26,7 +26,7 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 `bWord`
 
-与配置属性中 [**高亮（1）** 页面](../../dlg/properties/highlight1/index) 上的 **全词匹配时高亮** 复选框相对应。
+与配置属性中 [**高亮（1）** 页面](../../dlg/properties/highlight1/index) 上的 **匹配整个单词** 复选框相对应。
 
 `bRightSide`
 
@@ -38,11 +38,11 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 `bCase`
 
-与配置属性中 [**高亮（1）** 页面](../../dlg/properties/highlight1/index) 上的 **区分大小写** 复选框相对应。
+与配置属性中 [**高亮（1）** 页面](../../dlg/properties/highlight1/index) 上的 **匹配大小写** 复选框相对应。
 
 `bInsideTag`
 
-与配置属性中 [**高亮（1）** 页面](../../dlg/properties/highlight1/index) 上的 **仅在标记内** 复选框相对应。
+与配置属性中 [**高亮（1）** 页面](../../dlg/properties/highlight1/index) 上的 **仅在标签内** 复选框相对应。
 
 `bRegExp`
 

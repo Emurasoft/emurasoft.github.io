@@ -4,7 +4,7 @@ Configs collection provides a collection of [`Config` objects](../config/index).
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Count`](count) | Retrieves the number of configurations. |
 | [`Item`](item) | Retrieves the [`Config` object](../config/index) for the configuration of the specified index. |

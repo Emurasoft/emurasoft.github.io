@@ -1,6 +1,6 @@
 # \#icon directive (Script Directives)
 
-Specifies the icon to use the toolbar button. This directive must be specified at the first lines of the script above the main code.
+Specifies the icon to use for the toolbar button. This directive must be specified in the first lines of the script above the main code.
 
 ```
 #icon = "_filename_", _index_
@@ -10,11 +10,11 @@ Specifies the icon to use the toolbar button. This directive must be specified a
 
 `filename`
 
-Specifies the file extracting icon with the relative paths from the current macro file or the complete paths. If the paths are omitted, specify the title of the file in which the current macro file exists.
+Specifies the file to extract the icon from, as a full path or a path relative to the current macro file. If the path is omitted, specify the name of a file in the folder where the current macro file exists.
 
 `index`
 
-If multiple icons exist in the specified file, specify the index that you use. 0 would be selected if the specifying was omitted.
+If multiple icons exist in the specified file, specifies the index of the icon to use. If this is omitted, 0 is used.
 
 ## Examples
 

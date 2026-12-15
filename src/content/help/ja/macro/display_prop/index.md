@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`CharacterSpace`](character_space) | 設定のプロパティの [\[表示\] ページ](../../dlg/properties/display/index) の \[文字間\] テキスト ボックスに相当します。 |
 | [`ColorList`](color_list) | 色のリストの [DisplayList コレクション](../display_list/index) を取得します。 |

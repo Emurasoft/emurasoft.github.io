@@ -26,7 +26,7 @@ list.AddFind strFind [, nFlags [, nExFlags ] ]
 
 |     |     |
 | --- | --- |
-| eeFindLogicalOr | 如果筛选有多个级别，请指定与上一级的逻辑或运算（逻辑 OR）。 |
+| eeFindLogicalOr | 如果筛选有多个级别，则指定与上一级的逻辑或 (logical OR) 运算。 |
 | eeFindNegative | 显示“筛选”工具栏，并排除与指定字符串匹配的行。 |
 | eeFindReplaceCase | 大小写需符合。 |
 | eeFindReplaceEscSeq | 使用转义序列。不能与 eeFindReplaceRegExp 合用。 |

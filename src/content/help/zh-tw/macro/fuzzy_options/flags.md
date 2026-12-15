@@ -12,7 +12,7 @@
 | eeFuzzyIgnoreKanaType | 忽略平假名與片假名字元之間的區別。 |
 | eeFuzzyIgnoreVS | 忽略 Variation Selector。 |
 | eeFuzzyMatchSimilar | 在 [Percent](percent) 和 [MaxEditDistance](max_edit_distance) 屬性的限制內符合相似的字串。此旗標預設為已設定。 |
-| eeFuzzyIgnoreWidth | 忽略半形和全形字元的區別。全形形式是中文和日文腳本中使用的獨特格式。 |
+| eeFuzzyIgnoreWidth | 忽略半形和全形字元的區別。全形形式是中文和日文指令碼中使用的獨特格式。 |
 
 ### \[JavaScript\]
 
@@ -30,4 +30,4 @@ obj.Flags = n
 
 ## 版本
 
-支持 EmEditor Professional Version 22.0 或之後的版本。
+支援 EmEditor Professional Version 22.0 或之後的版本。

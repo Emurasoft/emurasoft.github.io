@@ -1,8 +1,6 @@
 # TabColumns Property (IndentProp Object)
 
-Corresponds to the **Tab**
-**Columns** text box in the
-[**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
+Corresponds to the **Tab columns** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
 
 ### \[JavaScript\]
 

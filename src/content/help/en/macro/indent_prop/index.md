@@ -2,18 +2,18 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
-| [`AutoIndent`](auto_indent) | Corresponds to the **Enable Auto Indent** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`Begin`](begin) | Corresponds to the **Begin Indent** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`End`](end) | Corresponds to the **End Indent** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`EndOfStatement`](end_of_statement) | Corresponds to the **End of Statement** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`IgnoreAfter`](ignore_after) | Corresponds to the **Ignore After (Regular Expression)** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`IndentColumns`](indent_columns) | Corresponds to the **Indent Columns** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`InsertSpaces`](insert_spaces) | Corresponds to the **Insert Spaces for Tabs** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`RegExp`](reg_exp) | Corresponds to the **Use Regular Expressions** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`TabColumns`](tab_columns) | Corresponds to the **Tab Columns** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`WrapIndent`](wrap_indent) | Corresponds to the **Wrap Indent** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`AutoIndent`](auto_indent) | Corresponds to the **Enable auto indent** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`Begin`](begin) | Corresponds to the **Begin indent** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`End`](end) | Corresponds to the **End indent** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`EndOfStatement`](end_of_statement) | Corresponds to the **End of statement** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`IgnoreAfter`](ignore_after) | Corresponds to the **Ignore after (regular expression)** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`IndentColumns`](indent_columns) | Corresponds to the **Indent columns** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`InsertSpaces`](insert_spaces) | Corresponds to the **Insert spaces for tabs** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`RegExp`](reg_exp) | Corresponds to the **Use regular expressions** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`TabColumns`](tab_columns) | Corresponds to the **Tab columns** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`WrapIndent`](wrap_indent) | Corresponds to the **Wrap indent** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
 
 ## Version
 

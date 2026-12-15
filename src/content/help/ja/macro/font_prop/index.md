@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`DisplayList`](display_list) | 表示用フォントの [FontList コレクション](../font_list/index) を取得します。 |
 | [`PrintList`](print_list) | 印刷用フォントの [FontList コレクション](../font_list/index) を取得します。 |

@@ -1,4 +1,4 @@
-# ScrollY 属性（WebBar 对象）
+# scrollY 属性（WebBar 对象）
 
 返回滚动条的垂直位置。
 

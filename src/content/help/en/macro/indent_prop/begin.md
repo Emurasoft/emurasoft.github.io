@@ -1,6 +1,6 @@
 # Begin Property (IndentProp Object)
 
-Corresponds to the **Begin Indent** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
+Corresponds to the **Begin indent** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
 
 ### \[JavaScript\]
 

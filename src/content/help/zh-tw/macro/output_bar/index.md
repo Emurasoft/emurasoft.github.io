@@ -2,22 +2,22 @@
 
 ## 屬性
 
-|     |     |
+| 屬性 | 說明 |
 | --- | --- |
-| [`CurrentDirectory`](current_directory) | 為輸出列設置當前目錄。 |
+| [`CurrentDirectory`](current_directory) | 為輸出列設定目前目錄。 |
+| [`Text`](text) | 在輸出列中檢索整個文字。 |
 | [`Visible`](visible) | 顯示或隱藏輸出列。 |
-| [`Text`](text) | 在匯出欄中檢索整個文字。 |
 
 ## 方法
 
-|     |     |
+| 方法 | 說明 |
 | --- | --- |
 | [`Clear`](clear) | 清除輸出列的內容。 |
-| [`SetFocus`](set_focus) | 把鍵盤焦點設置到輸出列上。 |
-| [`write`](write) | 追加一個字符串到輸出列上。 |
-| [`writeln`](writeln) | 追加一個字符串和一個新行到輸出列上。 |
+| [`SetFocus`](set_focus) | 把鍵盤焦點設定到輸出列上。 |
+| [`write`](write) | 附加一個字串到輸出列上。 |
+| [`writeln`](writeln) | 附加一個字串和一個新行到輸出列上。 |
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -39,7 +39,7 @@ OutputBar.SetFocus
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。
 
 ```{toctree}
 :hidden:

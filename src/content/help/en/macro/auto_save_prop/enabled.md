@@ -1,7 +1,6 @@
 # Enabled Property (AutoSaveProp Object)
 
-Corresponds to the **Auto**
-**Save** check box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties.
+Corresponds to the **Auto save** check box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

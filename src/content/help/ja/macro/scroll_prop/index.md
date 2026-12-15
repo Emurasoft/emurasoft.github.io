@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`DoubleLineScroll`](double_line_scroll) | 設定のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[2行スクロール\] チェック ボックスに相当します。 |
 | [`FastCursorMove`](fast_cursor_move) | 設定のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[カーソル移動の高速化\] チェック ボックスに相当します。 |

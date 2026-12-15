@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Engine`](engine) | Sets or retrieves the type of the regular expression engine. |
 | [`ExFlags`](ex_flags) | Sets or retrieves the extended search flags. |
@@ -17,11 +17,11 @@
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Find`](find) | Searches the specified string for the regular expression and returns a Matches collection if a match is found. |
-| [`Replace`](replace) | Searches the specified string for the regular expression and replace with the specified string. |
-| [`Test`](test) | Tests the regular expression is successfully matched against the specified string. |
+| [`Replace`](replace) | Searches the specified string for the regular expression and replaces it with the specified string. |
+| [`Test`](test) | Tests whether the regular expression matches the specified string. |
 
 ## Version
 

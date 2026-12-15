@@ -20,7 +20,7 @@ Set cfg = editor.Configs.Item( Index )
 
 把組態索引指定為以 1 為基準的整數。不能指定組態名稱。
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -36,4 +36,4 @@ alert "Name for the first configuration: " & editor.Configs.Item(1).Name
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

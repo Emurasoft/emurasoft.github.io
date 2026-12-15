@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-popupmenu.Add( strText, id, flags );
+popupmenu.Add( strText, id[, flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-popupmenu.Add strText, id, flags
+popupmenu.Add strText, id[, flags]
 ```
 
 ## 参数
@@ -26,7 +26,7 @@ popupmenu.Add strText, id, flags
 
 `flags`
 
-指定项目的状态。能指定下列标志。
+可选。指定项目的状态。能指定下列标志。
 
 |     |     |
 | --- | --- |

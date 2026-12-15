@@ -1,6 +1,6 @@
 # Add 方法 (CsvList 集合)
 
-添加一個項目。
+新增一個項目。
 
 ### \[JavaScript\]
 
@@ -30,4 +30,4 @@ list.Add strName, strDelimiter
 
 ## 版本
 
-支持 EmEditor 19.4 或之後的版本。
+支援 EmEditor 19.4 或之後的版本。

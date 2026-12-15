@@ -4,7 +4,7 @@ Configs 컬렉션은 [`Config` 개체](../config/index)의 컬렉션을 제공�
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`Count`](count) | 구성의 수를 검색합니다. |
 | [`Item`](item) | 지정된 인덱스에 해당하는 구성의 [`Config` 개체](../config/index)를 검색합니다. |

@@ -2,13 +2,13 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
-| [`Kinsoku`](kinsoku) | Corresponds to the **Wrap These Characters** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
-| [`KinsokuBegin`](kinsoku_begin) | Corresponds to the **Not Allowed at Line Head** text box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
-| [`KinsokuEnd`](kinsoku_end) | Corresponds to the **Not Allowed at Line End** text box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
-| [`WordWrap`](word_wrap) | Corresponds to the **Word Wrap** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
-| [`WordWrapAfterMarks`](word_wrap_after_marks) | Corresponds to the **Enable Word Wrap After Marks** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
+| [`Kinsoku`](kinsoku) | Corresponds to the **Wrap these characters** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
+| [`KinsokuBegin`](kinsoku_begin) | Corresponds to the **Not allowed at line start** text box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
+| [`KinsokuEnd`](kinsoku_end) | Corresponds to the **Not allowed at line end** text box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
+| [`WordWrap`](word_wrap) | Corresponds to the **Word wrap** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
+| [`WordWrapAfterMarks`](word_wrap_after_marks) | Corresponds to the **Enable word wrap after marks** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
 
 ## Version
 

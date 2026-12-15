@@ -1,6 +1,6 @@
 # ForegroundWindow 屬性 (Shell 對象)
 
-檢索當前置前視窗。
+檢索目前置前視窗。
 
 ### \[JavaScript\]
 
@@ -14,7 +14,7 @@ wnd = shell.ForegroundWindow;
 Set wnd = shell.ForegroundWindow
 ```
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -34,4 +34,4 @@ alert str
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

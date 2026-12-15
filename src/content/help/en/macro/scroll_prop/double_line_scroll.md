@@ -1,7 +1,6 @@
 # DoubleLineScroll Property (ScrollProp Object)
 
-Corresponds to the **Double Line Scroll** check box in the
-[**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Corresponds to the **Double line scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

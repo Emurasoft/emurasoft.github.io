@@ -18,11 +18,11 @@ list.Import strFileName[, bAppend ]
 
 `strFileName`
 
-指定包括 TSV 檔案的完整路徑的檔案名。
+指定包括 TSV 檔案的完整路徑的檔案名稱。
 
 `bAppend`
 
-指定方法是否匯入檔案并將篩選條件附加到現有篩選條件上。 如果省略，則假定為 False。
+指定方法是否匯入檔案並將篩選條件附加到現有篩選條件上。 如果省略，則假定為 False。
 
 ## 範例
 
@@ -44,4 +44,4 @@ document.filters = filters
 
 ## 版本
 
-支持 EmEditor 16.0 或之後的版本。
+支援 EmEditor 16.0 或之後的版本。

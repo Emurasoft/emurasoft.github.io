@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`CheckFileChanged`](check_file_changed) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[外部で変更された時\] ドロップダウン リスト ボックスに相当します。 |
 | [`DetectAll`](detect_all) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[すべて自動検出\] チェック ボックスに相当します。 |

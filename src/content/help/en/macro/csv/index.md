@@ -2,13 +2,13 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`AllowDelimiter`](allow_delimiter) | Corresponds to the **Allow delimiters in quotes** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
 | [`AllowNL`](allow_nl) | Corresponds to the **Allow newlines in quotes** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
 | [`Delimiter`](delimiter) | Retrieves or sets the delimiter for the current Csv object. |
 | [`EnableTitle`](enable_title) | Corresponds to the **Toolbar button title** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
-| [`Escape`](escape) | Corresponds to the **Use Escape Character** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
+| [`Escape`](escape) | Corresponds to the **Use an escape character** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
 | [`FirstDetectLine`](first_detect_line) | Corresponds to the **First line to detect** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
 | [`Heading`](heading) | Corresponds to the **Column headings** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
 | [`LinesCell`](lines_cell) | Corresponds to the **Max newlines in a cell** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |

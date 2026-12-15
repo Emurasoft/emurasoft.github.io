@@ -7,8 +7,8 @@
 | eeEncodingUnicodeBigendian (65538) | Unicode (UTF-16BE) |
 | eeEncodingUTF8 (65001) | Unicode (UTF-8) |
 | eeEncodingUTF7 (65000) | Unicode (UTF-7) |
-| eeEncodingBinary (65539) | 二進位 (ASCII 視圖) |
-| eeEncodingHex (65540) | 二進位 (十六進位視圖) |
+| eeEncodingBinary (65539) | 二進位 (ASCII 檢視) |
+| eeEncodingHex (65540) | 二進位 (十六進位檢視) |
 | 28594 | 波羅的語 (iso-8859-4) |
 | 1257 | 波羅的語 (windows-1257) |
 | 852 | 中歐語 (ibm852) |
@@ -41,4 +41,4 @@
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

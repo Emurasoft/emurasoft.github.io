@@ -1,7 +1,6 @@
 # OpenIME Property (GeneralProp Object)
 
-Corresponds to the **Run Input Method Editor** check box in the
-[**General** page](../../dlg/properties/general/index) of Configuration Properties.
+Corresponds to the **Run input method editor** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

@@ -1,4 +1,4 @@
-# ScrollY 속성 (WebBar 개체)
+# scrollY 속성 (WebBar 개체)
 
 스크롤 막대의 세로 위치를 반환합니다.
 

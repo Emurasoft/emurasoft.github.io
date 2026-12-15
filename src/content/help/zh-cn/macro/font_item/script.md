@@ -1,6 +1,6 @@
 # Script 属性 (FontItem 对象)
 
-指定字体的脚本。
+指定字体的字符集。
 
 ### \[JavaScript\]
 

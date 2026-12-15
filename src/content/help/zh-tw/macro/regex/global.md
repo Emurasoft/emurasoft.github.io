@@ -1,6 +1,6 @@
 # Global 屬性 (Regex 對象)
 
-設置或檢索全域標幟。
+設定或檢索全域旗標。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ reg.Global = b
 
 ## 版本
 
-支持 EmEditor Professional Version 15.9 或之後的版本。
+支援 EmEditor Professional Version 15.9 或之後的版本。

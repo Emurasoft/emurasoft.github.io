@@ -1,6 +1,6 @@
 # WrapIndent Property (IndentProp Object)
 
-Corresponds to the **Wrap Indent** check box in the **[Tab/Indent](../../dlg/properties/general/indent/index)** [dialog box](../../dlg/properties/general/indent/index).
+Corresponds to the **Wrap indent** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
 
 ### \[JavaScript\]
 

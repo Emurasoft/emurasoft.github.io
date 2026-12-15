@@ -1,8 +1,6 @@
 # Folder Property (AutoSaveProp Object)
 
-Corresponds to the **Auto**
-**Save Folder** text box in the
-[**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties.
+Corresponds to the **Auto save folder** text box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

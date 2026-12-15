@@ -1,6 +1,6 @@
 # Item Property (DroppedFiles Collection)
 
-Retrieves the file names for the dropped file of the specified index.
+Retrieves the file name of the dropped file of the specified index.
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ str = DroppedFiles.Item( Index )
 
 `Index`
 
-Specifies the index of the dropped files as a one-based integer.
+Specifies the index of the dropped file as a one-based integer.
 
 ## Version
 

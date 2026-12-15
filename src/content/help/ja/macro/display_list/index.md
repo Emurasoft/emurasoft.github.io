@@ -4,7 +4,7 @@ DisplayList コレクションは [DisplayItem オブジェクト](../display_it
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`Count`](count) | アイテムの数を取得します。 |
 | [`Item`](item) | 指定のインデックスの [DisplayItem オブジェクト](../display_item/index) を取得します。 |

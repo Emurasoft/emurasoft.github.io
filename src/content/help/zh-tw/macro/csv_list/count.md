@@ -30,4 +30,4 @@ alert "Csv 對象數： " & editor.CsvList.Count
 
 ## 版本
 
-支持 EmEditor 19.4 或之後的版本。
+支援 EmEditor 19.4 或之後的版本。

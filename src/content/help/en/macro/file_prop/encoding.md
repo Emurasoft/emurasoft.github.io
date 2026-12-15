@@ -1,8 +1,6 @@
 # Encoding Property (FileProp Object)
 
-Corresponds to the **Opening**
-**Encoding** drop-down list box in the
-[**File** page](../../dlg/properties/file/index) of Configuration Properties.
+Corresponds to the **Opening encoding** drop-down list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -22,7 +20,7 @@ object.Encoding = n
 
 `n`
 
-Select from the **[Encoding Constants](../const/const_encoding)**,
+Select from the [Encoding Constants](../const/const_encoding),
 or specify any code page used in the Windows Operating System. An error occurs if the encoding is not available.
 
 ## Version

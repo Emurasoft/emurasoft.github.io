@@ -2,7 +2,7 @@
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`DrawSeparatingLines`](draw_separating_lines) | 구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **구분 선 그리기** 체크 박스에 해당합니다. |
 | [`Footer`](footer) | 구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **바닥글** 텍스트 상자에 해당합니다. |

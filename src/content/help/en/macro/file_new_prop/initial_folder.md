@@ -1,7 +1,6 @@
 # InitialFolder Property (FileNewProp Object)
 
-Corresponds to the **Initial Folder** text box in the
-[**New File Details** dialog box](../../dlg/properties/file/new_details/index).
+Corresponds to the **Initial Folder** text box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index).
 
 ### \[JavaScript\]
 

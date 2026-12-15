@@ -1,8 +1,6 @@
 # ShowSpaces Property (MarkProp Object)
 
-Corresponds to the **Show**
-**Spaces** check box in the
-[**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
+Corresponds to the **Show spaces** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

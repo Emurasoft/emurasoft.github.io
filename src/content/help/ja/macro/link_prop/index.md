@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`DBCharURL`](dbc_har_url) | 設定のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[URIとメール アドレスに全角Unicode文字を含めることができる\] チェック ボックスに相当します。 |
 | [`DoubleClickOnly`](double_click_only) | 設定のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[ダブル クリックのみ有効\] チェック ボックスに相当します。 |

@@ -18,11 +18,11 @@ list.AddCharacterRange nMin, nMax, sProperties, sTreatAs
 
 `nMin`
 
-범위의 최소 문자를 지정합니다.
+범위의 최소 문자를 지정합니다. 값은 0에서 0x10FFFF 사이여야 하며, `sProperties`만 사용하는 경우에는 -1이어야 합니다. `nMin`이 `nMax`보다 크면 오류가 발생합니다.
 
 `nMax`
 
-범위의 최대 문자를 지정합니다.
+범위의 최대 문자를 지정합니다. 값은 0에서 0x10FFFF 사이여야 하며, `sProperties`만 사용하는 경우에는 -1이어야 합니다.
 
 `sProperties`
 
@@ -30,7 +30,7 @@ Unicode 스크립트 및/또는 Unicode 일반 범주 속성을 나타내는 문
 
 `sTreatAs`
 
-대체할 문자열을 지정합니다. 빈 문자열을 지정하면 지정된 범위가 무시됩니다.
+지정된 범위를 대신할 문자열을 지정합니다. 빈 문자열을 지정하면 지정된 범위가 무시됩니다.
 
 ## 버전
 

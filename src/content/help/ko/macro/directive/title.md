@@ -27,7 +27,7 @@
 도구 모음 버튼에 "Calculation"이 표시됩니다.
 
 ```
-#title = "calculation"
+#title = "Calculation"
 ```
 
 ## 버전

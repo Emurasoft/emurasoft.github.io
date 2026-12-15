@@ -1,6 +1,6 @@
 # LineColor 屬性 (DisplayItem 對象)
 
-指定對象的下劃線顏色。
+指定對象的底線顏色。
 
 ### \[JavaScript\]
 
@@ -22,4 +22,4 @@ item.LineColor = rgb
 
 ## 版本
 
-支持 EmEditor Professional v19.1 或之後的版本。
+支援 EmEditor Professional v19.1 或之後的版本。

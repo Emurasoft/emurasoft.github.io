@@ -2,7 +2,7 @@
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`DoubleLineScroll`](double_line_scroll) | 구성 속성의 [**스크롤** 페이지](../../dlg/properties/scroll/index)에 있는 **2줄 스크롤** 체크 박스에 해당합니다. |
 | [`FastCursorMove`](fast_cursor_move) | 구성 속성의 [**스크롤** 페이지](../../dlg/properties/scroll/index)에 있는 **빠른 커서 움직임** 체크 박스에 해당합니다. |

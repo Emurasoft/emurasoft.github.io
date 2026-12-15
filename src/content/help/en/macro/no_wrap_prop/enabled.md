@@ -1,8 +1,6 @@
 # Enabled Property (NoWrapProp Object)
 
-Corresponds to the **Enable**
-**Non-Wrap Words** check box in the
-[**No Wrap** page](../../dlg/properties/no_wrap/index) of Configuration Properties.
+Corresponds to the **Enable no-wrap words** check box in the [**No Wrap** page](../../dlg/properties/no_wrap/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

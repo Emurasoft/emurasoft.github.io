@@ -2,7 +2,7 @@
 
 ## 屬性
 
-|     |     |
+| 屬性 | 說明 |
 | --- | --- |
 | [`AutoSave`](auto_save) | 檢索 [AutoSaveProp 對象](../auto_save_prop/index)。 |
 | [`Backup`](backup) | 檢索 [BackupProp 對象](../backup_prop/index)。 |
@@ -27,15 +27,15 @@
 
 ## 方法
 
-|     |     |
+| 方法 | 說明 |
 | --- | --- |
-| [`Load`](load) | 加載一個組態。 |
+| [`Load`](load) | 載入一個組態。 |
 | [`Reset`](reset) | 重設目前的組態。 |
 | [`Save`](save) | 儲存目前的組態。 |
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。
 
 ```{toctree}
 :hidden:

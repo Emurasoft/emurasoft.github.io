@@ -4,14 +4,14 @@ CsvList collection provides a collection of [`Csv` objects](../csv/index).
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Count`](count) | Retrieves the number of Csv objects. |
 | [`Item`](item) | Retrieves the [`Csv` object](../csv/index) of the specified index. |
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Add`](add) | Adds an item. |
 | [`Insert`](insert) | Inserts an item. |

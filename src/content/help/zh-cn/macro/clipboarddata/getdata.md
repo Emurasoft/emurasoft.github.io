@@ -1,24 +1,24 @@
 # getData 方法 (clipboardData 对象)
 
-从剪贴板上用指定的格式检索数据。
+以指定格式从剪贴板检索数据。
 
 ### \[JavaScript\]
 
 ```javascript
-sData = clipboardData.getData( sDataFormat, iPos );
+sData = clipboardData.getData( sDataFormat[, iPos] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-sData = clipboardData.getData( sDataFormat, iPos )
+sData = clipboardData.getData( sDataFormat[, iPos] )
 ```
 
 ## 参数
 
 `sDataFormat`
 
-指定一个或多个下列数据格式值的字符串。
+指定下列数据格式值之一的字符串。
 
 |     |     |
 | --- | --- |
@@ -32,7 +32,7 @@ sData = clipboardData.getData( sDataFormat, iPos )
 
 `iPos`
 
-可选项。在剪贴板记录中指定位置如果你想要检索旧的剪贴板记录。如果该参数值是 -1 或被省略，当前数据会被检索。该值必须是 0 或 -1 如果 "html" 被指定为 `sDataFormat` 参数。
+可选。如果要检索较旧的剪贴板数据，请指定剪贴板记录中的位置。如果此参数为 -1 或被省略，则检索当前数据。如果 `sDataFormat` 参数指定为 "html"，则该值必须为 0 或 -1。
 
 ## 示例
 

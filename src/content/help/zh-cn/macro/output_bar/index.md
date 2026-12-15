@@ -2,15 +2,15 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`CurrentDirectory`](current_directory) | 为输出栏设置当前目录。 |
-| [`Visible`](visible) | 显示或隐藏输出栏。 |
 | [`Text`](text) | 在输出栏中检索整个文本。 |
+| [`Visible`](visible) | 显示或隐藏输出栏。 |
 
 ## 方法
 
-|     |     |
+| 方法 | 说明 |
 | --- | --- |
 | [`Clear`](clear) | 清除输出栏的内容。 |
 | [`SetFocus`](set_focus) | 把键盘焦点设置到输出栏上。 |

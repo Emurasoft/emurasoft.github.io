@@ -4,7 +4,7 @@ FontList 컬렉션은 [FontItem 개체](../font_item/index)의 컬렉션을 제�
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`Count`](count) | 항목 수를 검색합니다. |
 | [`Item`](item) | 지정된 인덱스의 [FontItem 개체](../font_item/index)를 검색합니다. |

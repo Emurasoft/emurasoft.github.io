@@ -18,4 +18,4 @@ item.Replace = s
 
 ## 版本
 
-支持 EmEditor Professional 19.9 或之後的版本。
+支援 EmEditor Professional 19.9 或之後的版本。

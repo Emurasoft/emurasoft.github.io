@@ -47,7 +47,7 @@ Set item = list.Item( Index )
 | eeColorHighlight8 | 亮顯 (8) |
 | eeColorHighlight9 | 亮顯 (9) |
 | eeColorHighlight10 | 亮顯 (10) |
-| eeColorReturn | 換行符號，Tab鍵，檔案結尾標記 |
+| eeColorReturn | 換行字元，Tab鍵，檔案結尾標記 |
 | eeColorCursorLine | 水平/垂直行 |
 | eeColorPageBreak | 分頁符/僅編輯選定區域 |
 | eeColorLineNumbers | 行號 (數字) |
@@ -67,8 +67,8 @@ Set item = list.Item( Index )
 | eeColorOutline | 大綱 |
 | eeColorLineNumberLines | 行號 (線) |
 | eeColorRulerLines | 尺規/欄標題 (線) |
-| eeColorVerticalSeparator | 垂直分隔符 |
-| eeColorHtmlCharRef | HTML 字元引用 |
+| eeColorVerticalSeparator | 垂直分隔符號 |
+| eeColorHtmlCharRef | HTML 字元參考 |
 | eeColorUcn | 通用字元名稱/百分號編碼 |
 | eeColorAutoMarker | 自動標記 |
 | eeColorMarker1 | 標記 (1) |
@@ -81,7 +81,7 @@ Set item = list.Item( Index )
 | eeColorMarker8 | 標記 (8) |
 | eeColorMarker9 | 標記 (9) |
 | eeColorMarker10 | 標記 (10) |
-| eeColorMatchingTag | 符合的標記 |
+| eeColorMatchingTag | 符合的標籤 |
 | eeColorBookmark | 書籤標示行 |
 | eeColorUserDefinedGuides | 使用者定義的輔助線 |
 | eeColorIndicatorModified | 垂直標記 \- 變更過的行 |
@@ -96,7 +96,7 @@ Set item = list.Item( Index )
 | eeColorMarkerCompareAdded | 捲軸標記 \- 比較新增項 |
 | eeColorMarkerCompareDeleted | 捲軸標記 \- 比較刪除項 |
 | eeColorHeadings | 標題 |
-| eeColorSearchSel | 搜索範圍 |
+| eeColorSearchSel | 搜尋範圍 |
 | eeColorFilter | 篩選 |
 | eeColorLinkUrlVisited | URL (瀏覽過的) |
 | eeColorLinkIdVisited | 郵件地址 (瀏覽過的) |
@@ -105,11 +105,11 @@ Set item = list.Item( Index )
 | eeColorCellBorder | CSV 儲存格選擇框架 |
 | eeColorFilterSeparator | 篩選分隔符號 |
 | eeColorMinimapBackground | 迷你地圖背景 |
-| eeColorMinimapView | 迷你地圖視圖 |
+| eeColorMinimapView | 迷你地圖檢視 |
 | eeColorLinkIpv4 | IPv4 地址 |
-| eeColorLinkIpv4Visited | IPv4 地址 (已訪問) |
+| eeColorLinkIpv4Visited | IPv4 地址 (瀏覽過的) |
 | eeColorLinkIpv6 | IPv6 地址 |
-| eeColorLinkIpv6Visited | IPv6 地址 (已訪問) |
+| eeColorLinkIpv6Visited | IPv6 地址 (瀏覽過的) |
 | eeColorHexColor | 十六進位顏色 \- #ff0080 |
 | eeColorRgbColor | RGB 顏色 - rgb(255,0,128) |
 | eeColorLineNumberHovered | 行號 (懸停) |
@@ -122,12 +122,12 @@ Set item = list.Item( Index )
 | eeColorMultiSelection | 有多選區的行 |
 | eeColorValidatorError | 語法檢查錯誤 |
 | eeColorValidatorWarning | 語法檢查警告 |
-| eeColorValidatorMessage | 語法檢查訊息 |
+| eeColorValidatorMessage | 語法檢查消息 |
 | eeColorEvenLines | 偶數行 |
 | eeColorInvalidCharacters | 警告字元 |
 
-如果對象是一個搜索清單，項目指定搜尋字串顏色的編號：1 代表搜尋字串(1)，2 代表搜尋字串(2)，依此類推。
+如果對象是一個搜尋清單，項目指定搜尋字串顏色的編號：1 代表搜尋字串(1)，2 代表搜尋字串(2)，依此類推。
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

@@ -1,6 +1,6 @@
 # SeparateCrLf 屬性 (Regex 對象)
 
-設置或檢索規則運算式是否分開處理 CR 以及 LF。預設值為 false。
+設定或檢索規則運算式是否分開處理 CR 以及 LF。預設值為 false。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ reg.SeparateCrLf = b
 
 ## 版本
 
-支持 EmEditor Professional Version 15.9 或之後的版本。
+支援 EmEditor Professional Version 15.9 或之後的版本。

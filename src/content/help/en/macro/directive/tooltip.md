@@ -1,6 +1,6 @@
 # \#tooltip directive (Script Directives)
 
-Specifies the tooltip string displayed when a mouse is placed on the toolbar button. This directive must be specified at the first lines of the script above the main code.
+Specifies the tooltip string displayed when the mouse pointer is placed on the toolbar button. This directive must be specified in the first lines of the script above the main code.
 
 ```
 #tooltip = "_tooltip_"
@@ -10,7 +10,7 @@ Specifies the tooltip string displayed when a mouse is placed on the toolbar but
 
 `tooltip`
 
-Specifies the tooltip string displayed when a mouse is placed on the toolbar button. The tooltip would not be displayed if an empty string was specified.
+Specifies the tooltip string displayed when the mouse pointer is placed on the toolbar button. If an empty string is specified, no tooltip is displayed.
 
 ## Remarks
 
@@ -22,7 +22,7 @@ To specify a tooltip for each user interface language, write each string followe
 
 ## Examples
 
-Configure the tooltip as "calculation".
+Configure the tooltip as "Calculation".
 
 ```
 #tooltip = "Calculation"

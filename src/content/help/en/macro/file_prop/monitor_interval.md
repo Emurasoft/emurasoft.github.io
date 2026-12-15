@@ -1,7 +1,6 @@
 # MonitorInterval Property (FileProp Object)
 
-Corresponds to the **Monitor Interval** text box in the
-[**File** page](../../dlg/properties/file/index) of Configuration Properties.
+Corresponds to the **Monitor interval** text box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

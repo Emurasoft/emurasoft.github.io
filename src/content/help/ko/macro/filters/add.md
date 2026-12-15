@@ -75,4 +75,4 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 
 ## 버전
 
-EmEditor Professional 버전 16.0 이상에서 지원됩니다.
+EmEditor Professional 버전 16.0 이상에서 지원됩니다. `strReplace` 및 `nExFlags` 매개 변수는 버전 19.9에서 추가되었습니다.

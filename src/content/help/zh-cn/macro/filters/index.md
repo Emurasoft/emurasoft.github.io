@@ -4,7 +4,7 @@ Filters 集合提供 [Filter 对象](../filter/index) 的集合。
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`Count`](count) | 检索项目的数量。 |
 | [`Item`](item) | 为指定的索引检索 [Filter 对象](../filter/index)。 |
@@ -13,7 +13,7 @@ Filters 集合提供 [Filter 对象](../filter/index) 的集合。
 
 ## 方法
 
-|     |     |
+| 方法 | 说明 |
 | --- | --- |
 | [`Add`](add) | 添加一个项目。 |
 | [`AddFind`](add_find) | 添加一个要搜索的项目。 |

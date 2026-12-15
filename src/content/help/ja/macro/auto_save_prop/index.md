@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`Enabled`](enabled) | 設定のプロパティの [\[自動保存\] ページ](../../dlg/properties/autosave/index) の \[自動保存\] チェック ボックスに相当します。 |
 | [`Folder`](folder) | 設定のプロパティの [\[自動保存\] ページ](../../dlg/properties/autosave/index) の \[自動保存フォルダー\] テキスト ボックスに相当します。 |

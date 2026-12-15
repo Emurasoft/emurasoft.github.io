@@ -1,7 +1,6 @@
 # RegExp Property (IndentProp Object)
 
-Corresponds to the **Use Regular Expressions** check box in the
-[**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
+Corresponds to the **Use regular expressions** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
 
 ### \[JavaScript\]
 

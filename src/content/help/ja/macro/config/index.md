@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`AutoSave`](auto_save) | [AutoSaveProp オブジェクト](../auto_save_prop/index) を取得します。 |
 | [`Backup`](backup) | [BackupProp オブジェクト](../backup_prop/index) を取得します。 |
@@ -27,7 +27,7 @@
 
 ## メソッド
 
-|     |     |
+| メソッド | 説明 |
 | --- | --- |
 | [`Load`](load) | 設定をロードします。 |
 | [`Reset`](reset) | 現在の設定をリセットします。 |

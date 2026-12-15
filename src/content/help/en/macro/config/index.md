@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`AutoSave`](auto_save) | Retrieves the [AutoSaveProp object](../auto_save_prop/index). |
 | [`Backup`](backup) | Retrieves the [BackupProp object](../backup_prop/index). |
@@ -27,7 +27,7 @@
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Load`](load) | Loads a configuration. |
 | [`Reset`](reset) | Resets the current configuration. |

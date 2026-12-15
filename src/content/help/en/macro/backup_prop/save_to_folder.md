@@ -1,7 +1,6 @@
 # SaveToFolder Property (BackupProp Object)
 
-Corresponds to the **Save Backups to Backup Folder** check box in the
-[**Backup** page](../../dlg/properties/backup/index) of Configuration Properties.
+Corresponds to the **Save backups to backup folder** check box in the [**Backup** page](../../dlg/properties/backup/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

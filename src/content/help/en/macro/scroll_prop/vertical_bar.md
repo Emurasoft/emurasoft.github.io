@@ -1,19 +1,19 @@
 # VerticalBar Property (ScrollProp Object)
 
-Corresponds to the **Vertical Scroll Bar drop-down** list box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Corresponds to the **Vertical scroll bar** drop-down list box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
 ```javascript
 n = object.VerticalBar;
-object.VerticalBar  = n;
+object.VerticalBar = n;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 n = object.VerticalBar
-object.VerticalBar  = n
+object.VerticalBar = n
 ```
 
 ## Remarks

@@ -4,16 +4,16 @@ CsvList 集合提供 [`Csv` 對象](../csv/index) 的集合。
 
 ## 屬性
 
-|     |     |
+| 屬性 | 說明 |
 | --- | --- |
 | [`Count`](count) | 檢索 Csv 對象的數目。 |
 | [`Item`](item) | 檢索指定索引的 [`Csv` 對象](../csv/index)。 |
 
 ## 方法
 
-|     |     |
+| 方法 | 說明 |
 | --- | --- |
-| [`Add`](add) | 添加一個項目。 |
+| [`Add`](add) | 新增一個項目。 |
 | [`Insert`](insert) | 插入一個項目。 |
 | [`Remove`](remove) | 刪除一個項目。 |
 | [`Reset`](reset) | 將集合重設為預設值。 |
@@ -44,7 +44,7 @@ Next
 
 ## 版本
 
-支持 EmEditor 19.4 或之後的版本。
+支援 EmEditor 19.4 或之後的版本。
 
 ```{toctree}
 :hidden:

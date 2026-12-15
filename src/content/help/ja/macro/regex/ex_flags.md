@@ -15,3 +15,7 @@ reg.ExFlags = n;
 n = reg.ExFlags
 reg.ExFlags = n
 ```
+
+## バージョン
+
+EmEditor Professional Version 26.1 以上で利用できます。

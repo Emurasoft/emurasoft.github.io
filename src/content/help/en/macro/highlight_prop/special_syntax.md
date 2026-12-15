@@ -1,7 +1,6 @@
 # SpecialSyntax Property (HighlightProp Object)
 
-Corresponds to the **Special**
-**Syntax drop-down** list box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
+Corresponds to the **Special syntax** drop-down list box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

@@ -4,14 +4,14 @@ NoWrapList collection provides a collection of [NoWrapItem objects](../no_wrap_i
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Count`](count) | Retrieves the number of items. |
 | [`Item`](item) | Retrieves the [NoWrapItem object](../no_wrap_item/index) for the specified index. |
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Add`](add) | Adds an item. |
 | [`Remove`](remove) | Removes an item. |

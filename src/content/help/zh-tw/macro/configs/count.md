@@ -14,7 +14,7 @@ nCount = editor.Configs.Count;
 nCount = editor.Configs.Count
 ```
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -30,4 +30,4 @@ alert "Number of Configurations: " & editor.Configs.Count
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

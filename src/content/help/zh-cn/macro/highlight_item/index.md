@@ -2,16 +2,16 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
-| [`Case`](case) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **区分大小写** 复选框相对应。 |
+| [`Case`](case) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **匹配大小写** 复选框相对应。 |
 | [`Color`](color) | 指定对象的颜色。 |
-| [`InsideTag`](inside_tag) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **仅在标记内** 复选框相对应。 |
+| [`InsideTag`](inside_tag) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **仅在标签内** 复选框相对应。 |
 | [`Name`](name) | 指定对象的名称。 |
 | [`RegExp`](reg_exp) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **正则表达式** 复选框相对应。 |
-| [`RightAll`](right_all) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **高亮单词与其右侧区域** 复选框相对应。 |
-| [`RightSide`](right_side) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **高亮到选定单词右侧** 复选框相对应。 |
-| [`Word`](word) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **全词匹配时高亮** 复选框相对应。 |
+| [`RightAll`](right_all) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **高亮单词及其右侧区域** 复选框相对应。 |
+| [`RightSide`](right_side) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **高亮单词及其右侧文本** 复选框相对应。 |
+| [`Word`](word) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **匹配整个单词** 复选框相对应。 |
 
 ## 版本
 

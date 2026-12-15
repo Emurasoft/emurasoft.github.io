@@ -1,6 +1,6 @@
 # GetText 方法 (PopupMenu 对象)
 
-检索被标识符指定的菜单项目的文本字符串。
+检索由标识符指定的菜单项目的文本字符串。
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ strText = popupmenu.GetText( id )
 
 `id`
 
-菜单项目的整数标识符由 [Add 方法](add) 指定。
+指定菜单项目的整数标识符，该标识符由 [Add 方法](add) 指定。
 
 ## 备注
 

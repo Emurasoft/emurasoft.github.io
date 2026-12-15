@@ -26,7 +26,7 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 
 `iColumn`
 
-指定你想要搜索的以 1 为基准的文本的列的索引；如果你要搜索整行，可以指定 0 ；如果你要用字符数把开始以及结尾的文本指定为 `xBegin` 和 `xEnd`，可以指定 -1。
+指定要搜索的文本的列的索引 (从 1 开始)。如果要搜索整行，请指定 0；如果要以字符数通过 `xBegin` 和 `xEnd` 指定文本的开始和结尾，请指定 -1。
 
 `nFlags`
 
@@ -34,7 +34,7 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 
 |     |     |
 | --- | --- |
-| eeFindLogicalOr | 指定一个逻辑或运算 (logical OR) 到之前的层级上在多层级筛选的情况下。 |
+| eeFindLogicalOr | 如果筛选有多个级别，则指定与上一级的逻辑或 (logical OR) 运算。 |
 | eeFindNegative | 显示筛选工具栏并排除与指定字符串匹配的行。 |
 | eeFindReplaceCase | 大小写需符合。 |
 | eeFindReplaceEscSeq | 使用转义序列。不能与 eeFindReplaceRegExp 合用。 |
@@ -44,11 +44,11 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 
 `xBegin`
 
-指定你要搜索的文本的起始列的索引（逻辑字符数）；指定 0 如果你想要把文本的最后一部分作为 `xEnd`。要启用这个字段， `iColumn` 值必须是 -1。
+指定要搜索的文本的起始列的索引 (逻辑字符数)。如果要从文本末尾开始计数并以 `xEnd` 指定，请指定 0。要启用此字段，`iColumn` 必须是 -1。
 
 `xEnd`
 
-指定你要搜索的文本的末尾列的索引（逻辑字符数）；指定 0 如果你想要搜索所有剩下的文本。要启用这个字段， `iColumn` 值必须是 -1。
+指定要搜索的文本的末尾列的索引 (逻辑字符数)。如果要搜索剩余的所有文本，请指定 0。要启用此字段，`iColumn` 必须是 -1。
 
 `strReplace`
 
@@ -75,4 +75,4 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 
 ## 版本
 
-支持 EmEditor 16.0 或之后的版本。
+支持 EmEditor 16.0 或之后的版本。`strReplace` 和 `nExFlags` 参数是在版本 19.9 中添加的。

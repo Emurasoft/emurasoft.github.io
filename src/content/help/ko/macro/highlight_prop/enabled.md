@@ -1,6 +1,6 @@
 # Enabled 속성 (HighlightProp 개체)
 
-구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **이 단어들을 강조 표시** 체크 박스에 해당합니다.
+구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **키워드 강조 사용** 체크 박스에 해당합니다.
 
 ### \[JavaScript\]
 

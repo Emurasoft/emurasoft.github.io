@@ -1,6 +1,6 @@
 # AddCharacterRange 方法 (CharacterRanges 集合)
 
-添加字元範圍。
+新增字元範圍。
 
 ### \[JavaScript\]
 
@@ -18,11 +18,11 @@ list.AddCharacterRange nMin, nMax, sProperties, sTreatAs
 
 `nMin`
 
-指定範圍的最小字元。
+指定範圍的最小字元。該值必須為 0 到 0x10FFFF；如果僅使用 `sProperties`，則為 -1。如果 `nMin` 大於 `nMax`，會發生錯誤。
 
 `nMax`
 
-指定範圍的最大字元。
+指定範圍的最大字元。該值必須為 0 到 0x10FFFF；如果僅使用 `sProperties`，則為 -1。
 
 `sProperties`
 
@@ -30,8 +30,8 @@ list.AddCharacterRange nMin, nMax, sProperties, sTreatAs
 
 `sTreatAs`
 
-指定要取代的字串。如果指定了空字串，則指定的範圍將被忽略。
+指定用來代替指定範圍的字串。如果指定空字串，則會忽略指定的範圍。
 
 ## 版本
 
-支持 EmEditor Professional Version 22.0 或之後的版本。
+支援 EmEditor Professional Version 22.0 或之後的版本。

@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Command`](command) | Specifies the command ID. |
 | [`Flags`](flags) | Specifies the flags of the object. |

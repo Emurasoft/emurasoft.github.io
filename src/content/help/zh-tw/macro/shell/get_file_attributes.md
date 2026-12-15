@@ -59,4 +59,4 @@ nAttr = shell.GetFileAttributes( "C:\Test\file.txt" )
 
 ## 版本
 
-支持 EmEditor Professional 22.1 或之後的版本。
+支援 EmEditor Professional 22.1 或之後的版本。

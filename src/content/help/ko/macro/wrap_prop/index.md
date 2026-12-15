@@ -2,7 +2,7 @@
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`Kinsoku`](kinsoku) | 구성 속성의 [**줄 바꿈** 페이지](../../dlg/properties/wrap/index)에 있는 **다음 문자 줄 바꿈 처리** 체크 박스에 해당합니다. |
 | [`KinsokuBegin`](kinsoku_begin) | 구성 속성의 [**줄 바꿈** 페이지](../../dlg/properties/wrap/index)에 있는 **줄 시작 점에서 불가능** 텍스트 상자에 해당합니다. |

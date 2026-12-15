@@ -1,4 +1,4 @@
-# ScrollX Property (WebBar Object)
+# scrollX Property (WebBar Object)
 
 Returns the horizontal position of the scroll bar.
 

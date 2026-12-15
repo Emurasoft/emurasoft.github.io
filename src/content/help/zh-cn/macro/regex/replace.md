@@ -1,6 +1,6 @@
 # Replace 方法 (Regex 对象)
 
-用正则表达式搜索指定的字符串，并用指定的字符串替换。如果设定的是 **Global** 属性，这个方法会替换字符串中所有可能的匹配。
+在指定的字符串中搜索正则表达式，并替换为指定的字符串。如果设置了 `Global` 属性，此方法会替换字符串中所有的匹配。
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ strResult = reg.Replace( strText, strReplace )
 
 `strText`
 
-指定要用正则表达式搜索的字符串。
+指定要在其中搜索正则表达式的字符串。
 
 `strReplace`
 

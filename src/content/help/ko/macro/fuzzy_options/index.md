@@ -2,7 +2,7 @@
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`CharacterRanges`](character_ranges) | [`CharacterRanges` 컬렉션](../character_ranges/index)을 검색하거나 설정합니다. |
 | [`Flags`](flags) | 플래그를 설정하거나 검색합니다. |
@@ -11,7 +11,7 @@
 
 ## 메서드
 
-|  |  |
+| 메서드 | 설명 |
 | --- | --- |
 | [`Load`](load) | 앱 데이터 폴더에서 유사 일치 옵션을 로드합니다. |
 | [`Reset`](reset) | 유사 일치 옵션을 기본값으로 초기화합니다. |

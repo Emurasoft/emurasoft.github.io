@@ -1,6 +1,6 @@
 # Footer 屬性 (PrintProp 對象)
 
-與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **頁腳** 文字方塊相對應。
+與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **頁尾** 文字方塊相對應。
 
 ### \[JavaScript\]
 
@@ -22,4 +22,4 @@ object.Footer = s
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

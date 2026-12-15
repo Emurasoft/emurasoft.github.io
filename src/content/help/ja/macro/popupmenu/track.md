@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.Track( flags );
+id = popupmenu.Track( [flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.Track( flags )
+id = popupmenu.Track( [flags] )
 ```
 
 ## パラメーター
 
 `flags`
 
-表示する位置を指定します。次の値を指定することができます。指定しない場合は、現在のカーソル位置に表示します。
+省略可能です。表示する位置を指定します。次の値を指定することができます。指定しない場合は、現在のカーソル位置に表示します。
 
 |     |     |
 | --- | --- |

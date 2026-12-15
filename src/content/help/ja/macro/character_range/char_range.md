@@ -15,3 +15,7 @@ item.CharRange = b;
 b = item.CharRange
 item.CharRange = b
 ```
+
+## バージョン
+
+EmEditor Professional Version 22.0 以上で利用できます。

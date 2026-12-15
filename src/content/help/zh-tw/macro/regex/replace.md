@@ -1,6 +1,6 @@
 # Replace 方法 (Regex 對象)
 
-用規則運算式搜尋指定的字串，并用指定的字串取代。如果設定的是 **Global** 屬性，這個方法會取代字串中所有可能的符合。
+在指定的字串中搜尋規則運算式，並取代為指定的字串。如果設定了 `Global` 屬性，此方法會取代字串中所有符合的項目。
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ strResult = reg.Replace( strText, strReplace )
 
 `strText`
 
-指定要用規則運算式搜尋的字串。
+指定要在其中搜尋規則運算式的字串。
 
 `strReplace`
 
@@ -28,7 +28,7 @@ strResult = reg.Replace( strText, strReplace )
 
 返回新的字串。
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -62,4 +62,4 @@ End If
 
 ## 版本
 
-支持 EmEditor Professional Version 15.9 或之後的版本。
+支援 EmEditor Professional Version 15.9 或之後的版本。

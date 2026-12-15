@@ -20,7 +20,7 @@ Set doc = editor.Documents.Item( Index )
 
 指定以 1 為基準的整數為文檔的索引。
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -36,4 +36,4 @@ alert "Full Name for the first document: " & editor.Documents.Item(1).FullName
 
 ## 版本
 
-支持 EmEditor 5.00 或之後的版本。
+支援 EmEditor 5.00 或之後的版本。

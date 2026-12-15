@@ -1,12 +1,12 @@
 # InsertReturns 属性 (FileSaveProp 对象)
 
-与 [**保存详细信息** 对话框](../../dlg/properties/file/save_details/index) 中的 **保存时自动换行** 复选框相对应。
+与 [**保存详细信息** 对话框](../../dlg/properties/file/save_details/index) 中的 **保存时插入换行符** 复选框相对应。
 
 ### \[JavaScript\]
 
 ```javascript
 b = object.InsertReturns;
-object.InsertReturns = b ;
+object.InsertReturns = b;
 ```
 
 ### \[VBScript\]

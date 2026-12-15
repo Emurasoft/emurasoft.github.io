@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-doc = editor.CsvList.Item( Index );
+csv = editor.CsvList.Item( Index );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-Set doc = editor.CsvList.Item( Index )
+Set csv = editor.CsvList.Item( Index )
 ```
 
 ## 參數
@@ -36,4 +36,4 @@ alert "第一個 Csv 對象的名稱：" & editor.CsvList.Item(1).Name
 
 ## 版本
 
-支持 EmEditor 19.4 或之後的版本。
+支援 EmEditor 19.4 或之後的版本。

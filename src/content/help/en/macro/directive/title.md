@@ -1,6 +1,6 @@
 # \#title directive (Script Directives)
 
-Specifies the title string displayed on the toolbar button. This directive must be specified at the first lines of the script above the main code.
+Specifies the title string displayed on the toolbar button. This directive must be specified in the first lines of the script above the main code.
 
 Note: To display titles on buttons on the Basic toolbar, the **Display macro titles on the Basic toolbar** check box must be selected on the [**Toolbar Options** page](../../dlg/customize/toolbar_options/index) of the **Customize** dialog box.
 
@@ -12,7 +12,7 @@ Note: To display titles on buttons on the Basic toolbar, the **Display macro tit
 
 `title`
 
-Specifies the title string displayed on the toolbar button. Only icon would be displayed on the button if an empty string was specified.
+Specifies the title string displayed on the toolbar button. If an empty string is specified, only the icon is displayed on the button.
 
 ## Remarks
 
@@ -27,7 +27,7 @@ To specify a title for each user interface language, write each string followed 
 "Calculation" is displayed on the toolbar button.
 
 ```
-#title = "calculation"
+#title = "Calculation"
 ```
 
 ## Version

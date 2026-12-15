@@ -4,7 +4,7 @@ FontList コレクションは [FontItem オブジェクト](../font_item/index)
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`Count`](count) | アイテムの数を取得します。 |
 | [`Item`](item) | 指定したインデックスの [FontItem オブジェクト](../font_item/index) を取得します。 |

@@ -1,8 +1,6 @@
 # TagEnd Property (HighlightProp Object)
 
-Corresponds to the **End**
-**Tag** text box in the
-[**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+Corresponds to the **End tag** text box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

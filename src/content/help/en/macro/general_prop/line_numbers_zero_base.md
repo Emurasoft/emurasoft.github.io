@@ -1,7 +1,6 @@
 # LineNumbersZeroBase Property (GeneralProp Object)
 
-Corresponds to the **Show zero-based line/column numbers checkbox** check box in the
-[**General** page](../../dlg/properties/general/index) of Configuration Properties.
+Corresponds to the **Show zero-based line/column numbers** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

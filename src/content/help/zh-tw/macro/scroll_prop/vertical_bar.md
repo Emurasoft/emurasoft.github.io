@@ -6,14 +6,14 @@
 
 ```javascript
 n = object.VerticalBar;
-object.VerticalBar  = n;
+object.VerticalBar = n;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 n = object.VerticalBar
-object.VerticalBar  = n
+object.VerticalBar = n
 ```
 
 ## 備註
@@ -28,4 +28,4 @@ object.VerticalBar  = n
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

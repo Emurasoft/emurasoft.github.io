@@ -18,11 +18,11 @@ list.AddCharacterRange nMin, nMax, sProperties, sTreatAs
 
 `nMin`
 
-Specifies the minimum character of a range.
+Specifies the minimum character of a range. The value must be from 0 to 0x10FFFF, or -1 if only `sProperties` is used. An error occurs if `nMin` is greater than `nMax`.
 
 `nMax`
 
-Specifies the maximum character of a range.
+Specifies the maximum character of a range. The value must be from 0 to 0x10FFFF, or -1 if only `sProperties` is used.
 
 `sProperties`
 
@@ -30,7 +30,7 @@ Specifies a string representing Unicode Script and/or Unicode General Category p
 
 `sTreatAs`
 
-Specifies a string to be substituted for. If an empty string is specified, the specified range will be ignored.
+Specifies the string to substitute for the specified range. If an empty string is specified, the specified range will be ignored.
 
 ## Version
 

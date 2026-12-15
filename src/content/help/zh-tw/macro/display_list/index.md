@@ -4,12 +4,12 @@ DisplayList 集合提供 [DisplayItem 對象](../display_item/index) 的集合�
 
 ## 屬性
 
-|     |     |
+| 屬性 | 說明 |
 | --- | --- |
 | [`Count`](count) | 檢索項目的總數。 |
 | [`Item`](item) | 為指定索引檢索 [DisplayItem 對象](../display_item/index)。 |
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -31,7 +31,7 @@ Next
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。
 
 ```{toctree}
 :hidden:

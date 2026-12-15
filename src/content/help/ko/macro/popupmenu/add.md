@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-popupmenu.Add( strText, id, flags );
+popupmenu.Add( strText, id[, flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-popupmenu.Add strText, id, flags
+popupmenu.Add strText, id[, flags]
 ```
 
 ## 매개 변수
@@ -26,7 +26,7 @@ popupmenu.Add strText, id, flags
 
 `flags`
 
-항목의 상태를 지정합니다. 다음 플래그를 지정할 수 있습니다.
+선택 사항입니다. 항목의 상태를 지정합니다. 다음 플래그를 지정할 수 있습니다.
 
 |  |  |
 | --- | --- |

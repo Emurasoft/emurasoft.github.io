@@ -4,7 +4,7 @@ Windows 컬렉션은 창 개체의 컬렉션을 제공합니다.
 
 ## 속성
 
-|     |     |
+| 속성 | 설명 |
 | --- | --- |
 | [`Count`](count) | 창의 수를 검색합니다. |
 | [`Item`](item) | 지정한 인덱스의 창에 대한 창 개체를 검색합니다. |
@@ -15,7 +15,7 @@ Windows 컬렉션은 창 개체의 컬렉션을 제공합니다.
 
 ```javascript
 wnds = new Enumerator( shell.windows );
-for( ; !wnds .atEnd(); wnds.moveNext() ){
+for( ; !wnds.atEnd(); wnds.moveNext() ){
 wnd = wnds.item();
 if( wnd.Caption == "Calculator" ){
 alert( "Found Calculator window" );

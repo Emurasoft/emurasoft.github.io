@@ -14,7 +14,7 @@ nCount = editor.Documents.Count;
 nCount = editor.Documents.Count
 ```
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -30,4 +30,4 @@ alert "Number of Documents: " & editor.Documents.Count
 
 ## 版本
 
-支持 EmEditor 5.00 或之後的版本。
+支援 EmEditor 5.00 或之後的版本。

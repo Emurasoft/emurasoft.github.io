@@ -6,15 +6,15 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.VerticalPage ;
-object.VerticalPage  = b;
+b = object.VerticalPage;
+object.VerticalPage = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 b = object.VerticalPage
-object.VerticalPage  = b
+object.VerticalPage = b
 ```
 
 ## バージョン

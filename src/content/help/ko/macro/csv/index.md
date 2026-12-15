@@ -2,7 +2,7 @@
 
 ## 속성
 
-|     |     |
+| 속성 | 설명 |
 | --- | --- |
 | [`AllowDelimiter`](allow_delimiter) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **따옴표내의 구분 기호 허용** 체크 박스에 해당합니다. |
 | [`AllowNL`](allow_nl) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **따옴표 안의 개행 문자 허용** 체크 박스에 해당합니다. |

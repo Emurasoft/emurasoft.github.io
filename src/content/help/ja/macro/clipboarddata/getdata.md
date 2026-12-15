@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-sData = clipboardData.getData( sDataFormat, iPos );
+sData = clipboardData.getData( sDataFormat[, iPos] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-sData = clipboardData.getData( sDataFormat, iPos )
+sData = clipboardData.getData( sDataFormat[, iPos] )
 ```
 
 ## パラメーター
 
 `sDataFormat`
 
-取得するクリップボードのフォーマットを文字列で指定します。次の文字列を指定することができます。
+次のデータ形式の値のいずれかを文字列で指定します。
 
 |     |     |
 | --- | --- |

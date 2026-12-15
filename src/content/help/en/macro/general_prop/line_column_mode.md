@@ -1,8 +1,6 @@
 # LineColumnMode Property (GeneralProp Object)
 
-Corresponds to the **Line**
-**and Column Display as drop-down** list box in the
-[**General** page](../../dlg/properties/general/index) of Configuration Properties.
+Corresponds to the **Display line and column numbers as** drop-down list box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

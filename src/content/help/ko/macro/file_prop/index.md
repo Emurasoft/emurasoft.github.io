@@ -2,7 +2,7 @@
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`CheckFileChanged`](check_file_changed) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **기타 프로그램에 의하여 변경됨** 드롭다운 목록 상자에 해당합니다. |
 | [`DetectAll`](detect_all) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **모두 감지** 체크 박스에 해당합니다. |
@@ -19,7 +19,7 @@
 | [`PromptInconsistentReturns`](prompt_inconsistent_returns) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **일관되지 않은 개행 문자 확인** 체크 박스에 해당합니다. |
 | [`PromptInvalid`](prompt_invalid) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **잘못된 문자가 있으면 확인** 체크 박스에 해당합니다. |
 | [`PromptNull`](prompt_null) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **Null 문자가 있으면 확인** 체크 박스에 해당합니다. |
-| [`ShowFullPath`](show_full_path) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **전체 경로와 함께 파일 이름 표시** 체크 박스에 해당합니다. |
+| [`ShowFullPath`](show_full_path) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **전체 경로와 함께 파일 이름 보이기** 체크 박스에 해당합니다. |
 
 ## 버전
 

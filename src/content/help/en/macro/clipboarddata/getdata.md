@@ -5,20 +5,20 @@ Retrieves the data in the specified format from the Clipboard.
 ### \[JavaScript\]
 
 ```javascript
-sData = clipboardData.getData( sDataFormat, iPos );
+sData = clipboardData.getData( sDataFormat[, iPos] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-sData = clipboardData.getData( sDataFormat, iPos )
+sData = clipboardData.getData( sDataFormat[, iPos] )
 ```
 
 ## Parameters
 
 `sDataFormat`
 
-String that specifies one or more of the following data format values.
+String that specifies one of the following data format values.
 
 |     |     |
 | --- | --- |

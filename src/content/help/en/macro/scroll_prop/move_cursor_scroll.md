@@ -1,6 +1,6 @@
 # MoveCursorScroll Property (ScrollProp Object)
 
-Corresponds to the **Move Cursor by Scrolling** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Corresponds to the **Move cursor by scrolling** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

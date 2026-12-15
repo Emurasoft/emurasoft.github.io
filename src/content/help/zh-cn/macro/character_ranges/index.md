@@ -4,14 +4,14 @@ CharacterRanges 集合提供 [`CharacterRange` 对象](../character_range/index)
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`Count`](count) | 检索项目的数目。 |
 | [`Item`](item) | 为指定索引检索 [`CharacterRange` 对象](../character_range/index)。 |
 
 ## 方法
 
-|     |     |
+| 方法 | 说明 |
 | --- | --- |
 | [`AddCharacterRange`](add_character_range) | 添加字符范围。 |
 | [`AddString`](add_string) | 添加一个字符串。 |

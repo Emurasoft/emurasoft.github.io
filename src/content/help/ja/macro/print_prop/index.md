@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`DrawSeparatingLines`](draw_separating_lines) | 設定のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[区切り線を引く\] チェック ボックスに相当します。 |
 | [`Footer`](footer) | 設定のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[フッター\] テキスト ボックスに相当します。 |

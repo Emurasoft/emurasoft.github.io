@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-match  = reg.Find( strText );
+match = reg.Find( strText );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-Set match  = reg.Find( strText )
+Set match = reg.Find( strText )
 ```
 
 ## 매개 변수

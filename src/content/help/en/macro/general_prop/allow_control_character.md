@@ -1,7 +1,6 @@
 # AllowControlCharacter Property (GeneralProp Object)
 
-Corresponds to the **Allow Insert Control Character** check box in the
-[**General** page](../../dlg/properties/general/index) of Configuration Properties.
+Corresponds to the **Allow inserting control characters** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

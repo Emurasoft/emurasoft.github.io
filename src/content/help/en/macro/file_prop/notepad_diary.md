@@ -1,8 +1,6 @@
 # NotepadDiary Property (FileProp Object)
 
-Corresponds to the **Notepad-Compatible**
-**Diary** check box in the
-[**File** page](../../dlg/properties/file/index) of Configuration Properties.
+Corresponds to the **Notepad-compatible diary** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

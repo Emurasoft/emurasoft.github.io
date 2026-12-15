@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, strFolder );
+nReturnCode = shell.Run( strCommand[, nWindowStyle[, bWaitOnReturn[, strParameter[, strFolder]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, strFolder )
+nReturnCode = shell.Run( strCommand[, nWindowStyle[, bWaitOnReturn[, strParameter[, strFolder]]]] )
 ```
 
 ## 매개 변수
@@ -53,13 +53,13 @@ nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, 
 ### \[JavaScript\]
 
 ```javascript
-nAttr = shell.Run( "C:\\Windows\\calc.exe", 1 );
+nReturnCode = shell.Run( "C:\\Windows\\calc.exe", 1 );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nAttr = shell.Run( "C:\Test\file.txt" )
+nReturnCode = shell.Run( "C:\Windows\calc.exe", 1 )
 ```
 
 ## 반환 값

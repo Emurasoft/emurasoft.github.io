@@ -4,7 +4,7 @@ Documents 컬렉션은 프레임 창에 있는 document 개체의 컬렉션을 �
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`Count`](documents_count) | 문서 수를 검색합니다. |
 | [`Item`](documents_item) | 지정된 인덱스에 해당하는 문서의 document 개체를 검색합니다. |

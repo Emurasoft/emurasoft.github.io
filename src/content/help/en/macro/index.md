@@ -17,7 +17,7 @@ tutorial/index
 - [Selection Object](selection/index)
 - [Window Object](window/index)
 
-## All  Objects
+## All Objects
 
 ```{toctree}
 :maxdepth: 1

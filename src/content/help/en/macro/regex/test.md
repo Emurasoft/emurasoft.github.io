@@ -1,17 +1,17 @@
 # Test Method (Regex Object)
 
-Tests the regular expression is successfully matched against the specified string.
+Tests whether the regular expression matches the specified string.
 
 ### \[JavaScript\]
 
 ```javascript
-b  = reg.Test( strText );
+b = reg.Test( strText );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b  = reg.Test( strText )
+b = reg.Test( strText )
 ```
 
 ## Parameters
@@ -22,7 +22,7 @@ Specifies a string to test. This string cannot be empty.
 
 ## Return Values
 
-Returns True if the regular expression is successfully matched against the specified string, or False if not.
+Returns True if the regular expression matches the specified string, or False if not.
 
 ## Examples
 

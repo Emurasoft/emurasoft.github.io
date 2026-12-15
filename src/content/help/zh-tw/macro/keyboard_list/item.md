@@ -1,6 +1,6 @@
 # Item 屬性 (KeyboardList 集合)
 
-為指導索引檢索 [KeyboardItem 對象](../keyboard_item/index)。
+為指定索引檢索 [KeyboardItem 對象](../keyboard_item/index)。
 
 ### \[JavaScript\]
 
@@ -22,4 +22,4 @@ Set item = list.Item( Index )
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

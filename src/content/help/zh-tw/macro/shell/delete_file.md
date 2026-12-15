@@ -18,7 +18,7 @@ shell.DeleteFile strFile
 
 `strFile`
 
-要刪除的檔案的名稱。它可以在最後一個路徑組件中包含通配符。
+要刪除的檔案的名稱。它可以在最後一個路徑組件中包含萬用字元。
 
 ## 備註
 
@@ -40,4 +40,4 @@ shell.DeleteFile "C:\Test\*.txt"
 
 ## 版本
 
-支持 EmEditor Professional 22.1 或之後的版本。
+支援 EmEditor Professional 22.1 或之後的版本。

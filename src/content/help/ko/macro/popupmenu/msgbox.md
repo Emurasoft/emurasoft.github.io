@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.MsgBox( strMessage, strMessage2, flags );
+id = popupmenu.MsgBox( strMessage[, strMessage2[, flags]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.MsgBox( strMessage, strMessage2, flags )
+id = popupmenu.MsgBox( strMessage[, strMessage2[, flags]] )
 ```
 
 ## 매개 변수

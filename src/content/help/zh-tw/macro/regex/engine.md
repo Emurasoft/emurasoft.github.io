@@ -1,6 +1,6 @@
 # Engine 屬性 (Regex 對象)
 
-設置或檢索規則運算式引擎類型。
+設定或檢索規則運算式引擎類型。
 
 該值必須是下列值之一。
 
@@ -27,4 +27,4 @@ reg.Engine = n
 
 ## 版本
 
-支持 EmEditor Professional Version 15.9 或之後的版本。
+支援 EmEditor Professional Version 15.9 或之後的版本。

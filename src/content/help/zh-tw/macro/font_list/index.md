@@ -4,16 +4,16 @@ FontList 集合提供 [FontItem 對象](../font_item/index) 的集合。
 
 ## 屬性
 
-|     |     |
+| 屬性 | 說明 |
 | --- | --- |
 | [`Count`](count) | 檢索項目數量。 |
 | [`Item`](item) | 為指定的索引檢索 [FontItem 對象](../font_item/index)。 |
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
-下面的示例把目前的字型設定為 "Consolas"，15。
+下面的範例把目前的字型設定為 "Consolas"，15。
 
 ```javascript
 cfg = document.Config;
@@ -28,7 +28,7 @@ ft.Italic = false;
 cfg.Save();
 ```
 
-下面的示例檢索並顯示目前的字型名稱和大小。
+下面的範例檢索並顯示目前的字型名稱和大小。
 
 ```javascript
 cfg = document.Config;
@@ -39,7 +39,7 @@ ft = displaylist.Item(nCategory + 1);
 alert( ft.Name + ", " + ft.Size );
 ```
 
-下面的示例檢索每個字型類別的字型。
+下面的範例檢索每個字型類別的字型。
 
 ```javascript
 list = new Enumerator( document.Config.Font.DisplayList );
@@ -51,7 +51,7 @@ for( ; !list.atEnd(); list.moveNext() ){
 
 ### \[VBScript\]
 
-下面的示例檢索每個字型類別的字型。
+下面的範例檢索每個字型類別的字型。
 
 ```vbscript
 For Each item In document.Config.Font.DisplayList
@@ -61,7 +61,7 @@ Next
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。
 
 ```{toctree}
 :hidden:

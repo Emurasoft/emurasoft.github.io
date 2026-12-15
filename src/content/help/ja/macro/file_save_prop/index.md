@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`AlwaysEnabled`](always_enabled) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[変更がなくても保存を有効\] チェック ボックスに相当します。 |
 | [`DefaultExtension`](default_extension) | 設定のプロパティの [\[ファイル\]](../../dlg/properties/file/index) ページの \[既定の拡張子\] テキスト ボックスに相当します。 |
@@ -13,7 +13,7 @@
 | [`NamedEntity`](named_entity) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[名前による実体参照を使用する\] チェック ボックスに相当します。 |
 | [`NameUntitled`](name_untitled) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[自動的に無題の文書に名前を付ける\] チェック ボックスに相当します。 |
 | [`NumericEntity`](numeric_entity) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[Unicode文字をHTML/XMLの文字参照として保存\] チェック ボックスに相当します。 |
-| [`PromptRename`](prompt_rename) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[名前を変更時、以前のファイルの削除で警告\] チェック ボックスに相当します。 |
+| [`PromptRename`](prompt_rename) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[名前を変更時、以前のファイルを削除で警告\] チェック ボックスに相当します。 |
 | [`PromptUnicode`](prompt_unicode) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[Unicode文字をシステム既定エンコード保存で警告\] チェック ボックスに相当します。 |
 | [`ReturnMethod`](return_method) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[改行コード\] ドロップダウン リスト ボックスに相当します。 |
 | [`TabsAsSpaces`](tabs_as_spaces) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[保存時、タブをスペースに変換\] チェック ボックスに相当します。 |

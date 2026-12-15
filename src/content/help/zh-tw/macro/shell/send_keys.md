@@ -1,6 +1,6 @@
 # SendKeys 方法 (Shell 對象)
 
-發送一個或多個鍵擊到活動視窗中 (就如同在鍵盤上輸入一樣) 。 這個 Send Keys 方法還能模擬游標活動。當這個方法發送所有游標操作到任何視窗中時，我們不推薦再發送游標操作到已經開始運行巨集的 EmEditor 視窗中。
+向使用中的視窗發送一個或多個按鍵 (如同在鍵盤上輸入一樣)。此方法還能模擬滑鼠操作。雖然此方法可以向任何視窗發送滑鼠操作，但不建議向啟動該巨集的同一個 EmEditor 視窗發送滑鼠操作。
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ shell.SendKeys str
 
 `str`
 
-指定一個表示您想要發送的擊鍵的字串。它還能包括游標活動。要發送特殊字元或游標活動，請用下列的表格:
+指定表示要發送的按鍵的字串。它還可以包括滑鼠操作。要發送特殊字元或滑鼠操作，請使用下表：
 
 |     |     |
 | --- | --- |
@@ -62,10 +62,10 @@ shell.SendKeys str
 | LEFT ARROW | {LEFT} |
 | LEFT WINDOWS | {LWIN} |
 | 滑鼠按下 | {BTNDOWN button, x, y} |
-| 滑鼠彈起 | {BTNUP button, x, y} |
-| 單擊滑鼠 | {CLICK button, x, y} |
-| 雙擊滑鼠 | {DBLCLICK button, x, y} |
-| 移動滑鼠到 | {MOVETO button, x, y} |
+| 放開滑鼠 | {BTNUP button, x, y} |
+| 按一下滑鼠 | {CLICK button, x, y} |
+| 按兩下滑鼠 | {DBLCLICK button, x, y} |
+| 移動滑鼠到 | {MOVETO, x, y} |
 | NONCONVERT | {NONCONVERT} |
 | NUM LOCK | {NUMLOCK} |
 | NUMPAD \* | {NUMPAD\*} |
@@ -98,21 +98,21 @@ shell.SendKeys str
 
 button: LEFT, RIGHT, MIDDLE
 
-x: X 屏幕坐標值
+x: X 螢幕坐標值
 
-y: Y 屏幕坐標值
+y: Y 螢幕坐標值
 
-當按下 SHIFT 時，同時按下 A 和 B,用 "+(ab)".
+按下 SHIFT 時，同時按下 A 和 B,用 "+(ab)".
 
-當按下 SHIFT 時，同時按下 A，然後再按一個 B (這時不按 SHIFT)，用 "+ab".
+按下 SHIFT 時，同時按下 A，然後再按一個 B (這時不按 SHIFT)，用 "+ab".
 
 ## 範例
 
 ### \[JavaScript\]
 
 ```javascript
-shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  // 在屏幕座標 (10,20) 處點擊滑鼠左鍵。
-shell.SendKeys( "{MOVETO, 30 , 40}" );      // 把滑鼠移到屏幕座標 (30,40) 處。
+shell.SendKeys( "{CLICK LEFT, 10 , 20}" );  // 在螢幕座標 (10,20) 處點擊滑鼠左鍵。
+shell.SendKeys( "{MOVETO, 30 , 40}" );      // 把滑鼠移到螢幕座標 (30,40) 處。
 shell.SendKeys( "abc~" );                   // 輸入 "abc" 並按 Enter。
 shell.SendKeys( "%fo" );                    // 按住 ALT 不放的同時，按下 F，然後放開 ALT，按下 O。
 shell.SendKeys( "{~}~" );                   // 輸入 "~" 然後按 Enter。
@@ -123,8 +123,8 @@ shell.SendKeys( "{VK65 DOWN}" );            // 按下 A 鍵，並按住不放 �
 ### \[VBScript\]
 
 ```vbscript
-shell.SendKeys "{CLICK LEFT, 10 , 20}"      ' 在屏幕座標 (10,20) 處點擊滑鼠左鍵。
-shell.SendKeys "{MOVETO, 30 , 40}"          ' 把滑鼠移到屏幕座標 (30,40) 處。
+shell.SendKeys "{CLICK LEFT, 10 , 20}"      ' 在螢幕座標 (10,20) 處點擊滑鼠左鍵。
+shell.SendKeys "{MOVETO, 30 , 40}"          ' 把滑鼠移到螢幕座標 (30,40) 處。
 shell.SendKeys "abc~"                       ' 輸入 "abc" 並按 Enter。
 shell.SendKeys "%fo"                        ' 按住 ALT 不放的同時，按下 F，然後放開 ALT，按下 O。
 shell.SendKeys "{~}~"                       ' 輸入 "~" 然後按 Enter。
@@ -134,4 +134,4 @@ shell.SendKeys "{VK65 DOWN}"                ' 按下 A 鍵，並按住不放 （
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

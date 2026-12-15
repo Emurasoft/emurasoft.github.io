@@ -18,4 +18,4 @@ object.RowHeading = n
 
 ## バージョン
 
-EmEditor Professional Version 22.2 以上で利用できます。
+EmEditor Professional Version 22.0 以上で利用できます。

@@ -2,10 +2,10 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`AllowDelimiter`](allow_delimiter) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **允许分隔符在引号内** 复选框对应。 |
-| [`AllowNL`](allow_nl) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **允许在引号内换行** 复选框对应。 |
+| [`AllowNL`](allow_nl) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **允许换行符在引号内** 复选框对应。 |
 | [`Delimiter`](delimiter) | 检索或设置当前 Csv 对象的分隔符。 |
 | [`EnableTitle`](enable_title) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **工具栏按钮标题** 复选框对应。 |
 | [`Escape`](escape) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **使用转义字符** 复选框对应。 |

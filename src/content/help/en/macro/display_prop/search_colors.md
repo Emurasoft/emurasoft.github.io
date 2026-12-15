@@ -1,7 +1,6 @@
 # SearchColors Property (DisplayProp Object)
 
-Corresponds to the **Search**
-**Colors** text box in the [**Display** page](../../dlg/properties/display/index) of Configuration Properties.
+Corresponds to the **Search colors** text box in the [**Display** page](../../dlg/properties/display/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

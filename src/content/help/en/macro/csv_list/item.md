@@ -5,13 +5,13 @@ Retrieves the [`Csv` object](../csv/index) of the specified index.
 ### \[JavaScript\]
 
 ```javascript
-doc = editor.CsvList.Item( Index );
+csv = editor.CsvList.Item( Index );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-Set doc = editor.CsvList.Item( Index )
+Set csv = editor.CsvList.Item( Index )
 ```
 
 ## Parameters

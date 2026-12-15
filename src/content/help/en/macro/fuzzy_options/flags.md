@@ -6,13 +6,13 @@ The value must be zero or a combination of the following values.
 
 |     |     |
 | --- | --- |
-| eeFuzzyIgnoreCombining | combining characters, such as diacritics, dakuten, and handakuten, are ignored. |
-| eeFuzzyIgnoreEmoji | emoji sequences are ignored. |
-| eeFuzzyIgnoreKanaSize | the difference between small and large kana characters is ignored. |
-| eeFuzzyIgnoreKanaType | the difference between Hiragana and Katakana characters is ignored. |
+| eeFuzzyIgnoreCombining | Combining characters, such as diacritics, dakuten, and handakuten, are ignored. |
+| eeFuzzyIgnoreEmoji | Emoji sequences are ignored. |
+| eeFuzzyIgnoreKanaSize | The difference between small and large kana characters is ignored. |
+| eeFuzzyIgnoreKanaType | The difference between Hiragana and Katakana characters is ignored. |
 | eeFuzzyIgnoreVS | Variation Selectors are ignored. |
-| eeFuzzyMatchSimilar | similar strings are matched, within the limits of the [Percent](percent) and [MaxEditDistance](max_edit_distance) properties. This flag is set by default. |
-| eeFuzzyIgnoreWidth | the difference between half-width and full-width characters is ignored. The full-width form is a formatting distinction used in Chinese and Japanese scripts. |
+| eeFuzzyMatchSimilar | Similar strings are matched, within the limits of the [Percent](percent) and [MaxEditDistance](max_edit_distance) properties. This flag is set by default. |
+| eeFuzzyIgnoreWidth | The difference between half-width and full-width characters is ignored. The full-width form is a formatting distinction used in Chinese and Japanese scripts. |
 
 ### \[JavaScript\]
 

@@ -5,13 +5,13 @@ Searches the specified string for the regular expression and returns a [`Matches
 ### \[JavaScript\]
 
 ```javascript
-match  = reg.Find( strText );
+match = reg.Find( strText );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-Set match  = reg.Find( strText )
+Set match = reg.Find( strText )
 ```
 
 ## Parameters
@@ -22,7 +22,7 @@ Specifies a string to search for the regular expression.
 
 ## Return Values
 
-Returns a [Matches collection](../matches/index) if the specified string contains the matched regular expression. This functions returns null if no match is found.
+Returns a [`Matches` collection](../matches/index) if the specified string contains a match. This method returns null if no match is found.
 
 ## Examples
 

@@ -1,30 +1,30 @@
 # Find 方法 (Regex 對象)
 
-用規則運算式搜尋指定的字串并返回一個 [`Matches` 集合](../matches/index) 如果發現符合。如果設定的是 **Global** 屬性，這個方法能重複用同樣的參數來檢索幾個符合。
+在指定的字串中搜尋規則運算式，如果找到符合的項目，則返回 [`Matches` 集合](../matches/index)。如果設定了 `Global` 屬性，可以用相同的參數重複呼叫此方法來檢索多個符合的項目。
 
 ### \[JavaScript\]
 
 ```javascript
-match  = reg.Find( strText );
+match = reg.Find( strText );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-Set match  = reg.Find( strText )
+Set match = reg.Find( strText )
 ```
 
 ## 參數
 
 `strText`
 
-指定要用規則運算式搜尋的字串。
+指定要在其中搜尋規則運算式的字串。
 
 ## 返回值
 
-返回一個 [Matches 集合](../matches/index) 如果指定字串包含符合的規則運算式。該功能會返回 null 如果沒有找到符合。
+如果指定的字串包含符合的項目，則返回 [`Matches` 集合](../matches/index)。如果沒有找到符合的項目，則返回 null。
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -58,4 +58,4 @@ End If
 
 ## 版本
 
-支持 EmEditor Professional Version 15.9 或之後的版本。
+支援 EmEditor Professional Version 15.9 或之後的版本。

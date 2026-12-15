@@ -5,13 +5,13 @@ Adds a new item to the end of the menu.
 ### \[JavaScript\]
 
 ```javascript
-popupmenu.Add( strText, id, flags );
+popupmenu.Add( strText, id[, flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-popupmenu.Add strText, id, flags
+popupmenu.Add strText, id[, flags]
 ```
 
 ## Parameters
@@ -26,7 +26,7 @@ Specifies the identifier of the new menu item. The Track Method uses this identi
 
 `flags`
 
-Specifies status of the item. The following flags can be specified.
+Optional. Specifies status of the item. The following flags can be specified.
 
 |     |     |
 | --- | --- |

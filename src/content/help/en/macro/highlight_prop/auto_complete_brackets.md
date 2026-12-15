@@ -1,6 +1,6 @@
 # AutoCompleteBrackets Property (HighlightProp Object)
 
-Corresponds to the **Auto-Complete Brackets/Quotation Marks** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
+Corresponds to the **Auto-complete brackets/quotation marks** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

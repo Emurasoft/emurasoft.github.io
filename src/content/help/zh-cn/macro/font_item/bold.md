@@ -1,6 +1,6 @@
 # Bold 属性 (FontItem 对象)
 
-True 如果字体的格式被设置为粗体。
+如果字体设置为粗体，则为 True。
 
 ### \[JavaScript\]
 

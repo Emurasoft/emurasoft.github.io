@@ -1,6 +1,6 @@
 # clearData Method (clipboardData Object)
 
-Removes one or more data formats from the Clipboard.
+Removes a data format, or all available formats, from the Clipboard.
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ clipboardData.clearData [ sDataFormat, [ iPos ] ]
 
 `sDataFormat`
 
-Optional. String that specifies one or more of the following data format values. If omitted, all available formats will be removed.
+Optional. String that specifies one of the following data format values. If omitted, all available formats will be removed.
 
 |     |     |
 | --- | --- |

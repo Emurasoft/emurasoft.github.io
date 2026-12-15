@@ -1,7 +1,6 @@
 # Rest Property (SpellProp Object)
 
-Corresponds to the **Unspecified Text** check box in the
-[**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
+Corresponds to the **Unspecified text** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

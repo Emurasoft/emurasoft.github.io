@@ -1,7 +1,6 @@
 # SaveToFolderIfRecycleFailed Property (BackupProp Object)
 
-Corresponds to the **Save to Backup Folder if Recycle Bin not Available** check box in the
-[**Backup** page](../../dlg/properties/backup/index) of Configuration Properties.
+Corresponds to the **Save to backup folder if the Recycle Bin is not available** check box in the [**Backup** page](../../dlg/properties/backup/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

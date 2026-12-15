@@ -1,4 +1,4 @@
-# ScrollY Property (WebBar Object)
+# scrollY Property (WebBar Object)
 
 Returns the vertical position of the scroll bar.
 

@@ -1,8 +1,6 @@
 # PromptInconsistentReturns Property (FileProp Object)
 
-Corresponds to the **Prompt**
-**at Inconsistent Returns** check box in the
-[**File** page](../../dlg/properties/file/index) of Configuration Properties.
+Corresponds to the **Prompt about inconsistent newline characters** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

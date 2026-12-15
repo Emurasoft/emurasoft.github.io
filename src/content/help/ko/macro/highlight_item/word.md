@@ -1,6 +1,6 @@
 # Word 속성 (HighlightItem 개체)
 
-구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **단어 단위만** 체크 박스에 해당합니다.
+구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **전체 단어 만** 체크 박스에 해당합니다.
 
 ### \[JavaScript\]
 

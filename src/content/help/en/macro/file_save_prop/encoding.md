@@ -1,7 +1,6 @@
 # Encoding Property (FileSaveProp Object)
 
-Corresponds to the **Encoding drop-down** list box in the
-[**Save Details** dialog box](../../dlg/properties/file/save_details/index).
+Corresponds to the **Encoding** drop-down list box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index).
 
 ### \[JavaScript\]
 
@@ -21,7 +20,7 @@ object.Encoding = n
 
 `n`
 
-Select from the **[Encoding Constants](../const/const_encoding)**,
+Select from the [Encoding Constants](../const/const_encoding),
 or specify any code page used in the Windows Operating System. An error occurs if the encoding is not available.
 
 ## Version

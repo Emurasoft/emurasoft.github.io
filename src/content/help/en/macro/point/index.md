@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`x`](x) | Represents the one-based horizontal (or character) position of the Point object. |
 | [`y`](y) | Represents the one-based vertical (or line) position of the Point object. |

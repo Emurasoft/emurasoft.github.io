@@ -22,7 +22,7 @@
 
 ## 예시
 
-도구 설명을 "calculation"으로 설정합니다.
+도구 설명을 "Calculation"으로 설정합니다.
 
 ```
 #tooltip = "Calculation"

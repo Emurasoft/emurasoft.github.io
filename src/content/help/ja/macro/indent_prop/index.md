@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`AutoIndent`](auto_indent) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[自動インデントを有効にする\] チェック ボックスに相当します。 |
 | [`Begin`](begin) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[インデント開始\] テキスト ボックスに相当します。 |

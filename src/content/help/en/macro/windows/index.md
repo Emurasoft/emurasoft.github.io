@@ -4,7 +4,7 @@ Windows collection provides a collection of window objects.
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Count`](count) | Retrieves the number of windows. |
 | [`Item`](item) | Retrieves the window object for the window of the specified index. |
@@ -15,7 +15,7 @@ Windows collection provides a collection of window objects.
 
 ```javascript
 wnds = new Enumerator( shell.windows );
-for( ; !wnds .atEnd(); wnds.moveNext() ){
+for( ; !wnds.atEnd(); wnds.moveNext() ){
 wnd = wnds.item();
 if( wnd.Caption == "Calculator" ){
 alert( "Found Calculator window" );

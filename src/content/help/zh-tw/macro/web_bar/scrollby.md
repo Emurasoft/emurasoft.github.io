@@ -26,4 +26,4 @@ WebBar.scrollBy dx, dy
 
 ## 版本
 
-支持 EmEditor Professional 26.3 或之後的版本。
+支援 EmEditor Professional 26.3 或之後的版本。

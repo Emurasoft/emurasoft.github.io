@@ -1,8 +1,6 @@
 # ShowDBSpaces Property (MarkProp Object)
 
-Corresponds to the **Show**
-**Double-Byte Spaces** check box in the
-[**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
+Corresponds to the **Show wide spaces** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

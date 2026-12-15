@@ -1,6 +1,6 @@
 # URLCharactersNotEnd 属性 (LinkProp 对象)
 
-与配置属性中 [**链接** 页面](../../dlg/properties/link/index) 上的 **行末不允许的字符** 文本框相对应。
+与配置属性中 [**链接** 页面](../../dlg/properties/link/index) 上的 **末尾不允许的字符** 文本框相对应。
 
 ### \[JavaScript\]
 

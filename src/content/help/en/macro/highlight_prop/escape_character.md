@@ -1,8 +1,6 @@
 # EscapeCharacter Property (HighlightProp Object)
 
-Corresponds to the **String**
-**Enclosed by Quotation Marks group box - Escape Character** text box in the
-[**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
+Corresponds to the **Strings enclosed in quotation marks** group box - **Escape character** text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

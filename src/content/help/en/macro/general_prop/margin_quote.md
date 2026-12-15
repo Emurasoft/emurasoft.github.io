@@ -1,7 +1,6 @@
 # MarginQuote Property (GeneralProp Object)
 
-Corresponds to the **Quoted Line Margin** text box in the
-[**General** page](../../dlg/properties/general/index) of Configuration Properties.
+Corresponds to the **Quoted line margin** text box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

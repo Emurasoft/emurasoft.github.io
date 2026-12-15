@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.Track( flags );
+id = popupmenu.Track( [flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.Track( flags )
+id = popupmenu.Track( [flags] )
 ```
 
 ## 매개 변수
 
 `flags`
 
-메뉴를 표시할 위치를 지정합니다. 다음 값을 지정할 수 있습니다. 지정하지 않으면 현재 커서 위치에 팝업 메뉴가 표시됩니다.
+선택 사항입니다. 메뉴를 표시할 위치를 지정합니다. 다음 값을 지정할 수 있습니다. 지정하지 않으면 현재 커서 위치에 팝업 메뉴가 표시됩니다.
 
 |  |  |
 | --- | --- |

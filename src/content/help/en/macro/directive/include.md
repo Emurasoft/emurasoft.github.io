@@ -1,6 +1,6 @@
 # \#include directive (Script Directives)
 
-Specifies the file to include. This directive must be specified at the first lines of the script above the main code.
+Specifies the file to include. This directive must be specified in the first lines of the script above the main code.
 
 ```
 #include "_filename_"
@@ -10,7 +10,7 @@ Specifies the file to include. This directive must be specified at the first lin
 
 `filename`
 
-Specifies the file to include with the relative paths from the current macro file or the complete paths. If the paths are omitted, specify the title of the file in which the current macro file exists.
+Specifies the file to include, as a full path or a path relative to the current macro file. If the path is omitted, specify the name of a file in the folder where the current macro file exists.
 
 ## Remarks
 

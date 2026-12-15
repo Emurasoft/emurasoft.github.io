@@ -1,7 +1,6 @@
 # SingleQuotes Property (SpellProp Object)
 
-Corresponds to the **String Enclosed by Single Quotation Marks** check box in the
-[**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
+Corresponds to the **Strings enclosed in single quotation marks** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

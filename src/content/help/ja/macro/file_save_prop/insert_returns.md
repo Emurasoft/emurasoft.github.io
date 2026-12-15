@@ -6,7 +6,7 @@
 
 ```javascript
 b = object.InsertReturns;
-object.InsertReturns = b ;
+object.InsertReturns = b;
 ```
 
 ### \[VBScript\]

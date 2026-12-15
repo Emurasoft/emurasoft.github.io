@@ -1,6 +1,6 @@
-# ScrollY 屬性（WebBar 對象）
+# scrollY 屬性（WebBar 對象）
 
-傳回捲動條的垂直位置。
+返回捲軸的垂直位置。
 
 ### \[JavaScript\]
 
@@ -16,4 +16,4 @@ yPos = WebBar.scrollY
 
 ## 版本
 
-支持 EmEditor Professional 26.3 或之後的版本。
+支援 EmEditor Professional 26.3 或之後的版本。

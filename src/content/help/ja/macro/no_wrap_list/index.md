@@ -4,14 +4,14 @@ NoWrapList コレクションは [NoWrapItem オブジェクト](../no_wrap_item
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`Count`](count) | アイテムの数を取得します。 |
 | [`Item`](item) | 指定したインデックスの [NoWrapItem オブジェクト](../no_wrap_item/index) を取得します。 |
 
 ## メソッド
 
-|     |     |
+| メソッド | 説明 |
 | --- | --- |
 | [`Add`](add) | アイテムを追加します。 |
 | [`Remove`](remove) | アイテムを削除します。 |

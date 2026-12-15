@@ -2,7 +2,7 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`AutoSave`](auto_save) | 检索 [AutoSaveProp 对象](../auto_save_prop/index)。 |
 | [`Backup`](backup) | 检索 [BackupProp 对象](../backup_prop/index)。 |
@@ -27,7 +27,7 @@
 
 ## 方法
 
-|     |     |
+| 方法 | 说明 |
 | --- | --- |
 | [`Load`](load) | 加载一个配置。 |
 | [`Reset`](reset) | 重设当前配置。 |

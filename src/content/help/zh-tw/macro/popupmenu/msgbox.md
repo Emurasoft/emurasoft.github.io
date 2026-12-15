@@ -1,17 +1,17 @@
 # MsgBox 方法 (PopupMenu 對象)
 
-根據對象提供的信息顯示對話方塊，並檢索所選按鈕、選項按鈕或命令連結的識別項。此方法忽略分隔項和子功能表。
+根據對象提供的資訊顯示對話方塊，並檢索所選按鈕、選項按鈕或命令連結的識別碼。此方法忽略分隔項和子功能表。
 
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.MsgBox( strMessage, strMessage2, flags );
+id = popupmenu.MsgBox( strMessage[, strMessage2[, flags]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.MsgBox( strMessage, strMessage2, flags )
+id = popupmenu.MsgBox( strMessage[, strMessage2[, flags]] )
 ```
 
 ## 參數
@@ -22,28 +22,28 @@ id = popupmenu.MsgBox( strMessage, strMessage2, flags )
 
 `strMessage2`
 
-可選。指定要在第一條消息下方顯示的附加消息。
+選用。指定要在第一條消息下方顯示的附加消息。
 
 `flags`
 
-可選。指定以下值的組合。eeCommandLinks 和 eeRadioButtons 不能合用。
+選用。指定以下值的組合。eeCommandLinks 和 eeRadioButtons 不能合用。
 
 |     |     |
 | --- | --- |
 | eeCommandLinks | 指示功能表項將顯示為命令連結而不是按鈕。 |
 | eeRadioButtons | 指示功能表項將顯示為選項按鈕而不是按鈕。 |
 | eeHideStopMacro | 從對話方塊中隱藏停止巨集核取方塊。 |
-| eeIconStop | 對話方塊中出現一個停止標志圖示。 |
+| eeIconStop | 對話方塊中出現一個停止標誌圖示。 |
 | eeIconExclamation | 對話方塊中出現一個感嘆號圖示。 |
 | eeIconInformation | 對話方塊中出現一個由圓圈中的小寫字母 i 組成的圖示。 |
 
 ## 返回值
 
-返回所選按鈕、選項按鈕或命令連結的識別項。如果選擇了 **取消** 按鈕，或者功能表沒有項目，則返回 0。
+返回所選按鈕、選項按鈕或命令連結的識別碼。如果選擇了 **取消** 按鈕，或者功能表沒有項目，則返回 0。
 
 ## 備註
 
-第一個以 eeMenuChecked 添加的項目會成為預設按鈕，或最初選取的選項按鈕。如果使用者選取了 **停止巨集** 核取方塊，巨集會停止。
+第一個以 eeMenuChecked 新增的項目會成為預設按鈕，或最初選取的選項按鈕。如果使用者選取了 **停止巨集** 核取方塊，巨集會停止。
 
 ## 範例
 
@@ -77,4 +77,4 @@ If result <> 0 Then alert( menu.GetText( result ) )
 
 ## 版本
 
-支持 EmEditor Professional v20.9 或之後的版本。
+支援 EmEditor Professional v20.9 或之後的版本。

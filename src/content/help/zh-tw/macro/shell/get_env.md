@@ -40,4 +40,4 @@ str = shell.GetEnv( "OPENAI_API_KEY" )
 
 ## 版本
 
-支持 EmEditor Professional 24.0 或之後的版本。
+支援 EmEditor Professional 24.0 或之後的版本。

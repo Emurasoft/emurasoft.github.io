@@ -1,8 +1,6 @@
 # NumericEntity Property (FileSaveProp Object)
 
-Corresponds to the **Save**
-**Unicode as HTML/XML Character Reference** check box in the
-[**Save Details** dialog box](../../dlg/properties/file/save_details/index).
+Corresponds to the **Save Unicode as HTML/XML character reference** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index).
 
 ### \[JavaScript\]
 

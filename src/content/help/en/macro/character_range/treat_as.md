@@ -1,6 +1,6 @@
 # TreatAs Property (CharacterRange Object)
 
-Specifies the string to be substituted for. If an empty string is specified, the specified range will be ignored when used for fuzzy matching.
+Specifies the string to substitute for the specified range. If an empty string is specified, the specified range will be ignored when used for fuzzy matching.
 
 ### \[JavaScript\]
 

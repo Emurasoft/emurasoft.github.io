@@ -1,6 +1,6 @@
 # Add 方法 (HighlightList 集合)
 
-添加一個項目。
+新增一個項目。
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 `sName`
 
-指定要添加的項目名稱。
+指定要新增的項目名稱。
 
 `nColor`
 
@@ -26,7 +26,7 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 `bWord`
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **全詞符合時亮顯** 核取方塊相對應。
+與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **全字拼寫須相符** 核取方塊相對應。
 
 `bRightSide`
 
@@ -38,11 +38,11 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 `bCase`
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **區分大小寫** 核取方塊相對應。
+與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **大小寫須相符** 核取方塊相對應。
 
 `bInsideTag`
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **僅在標記內** 核取方塊相對應。
+與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **僅限標籤內** 核取方塊相對應。
 
 `bRegExp`
 
@@ -50,4 +50,4 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

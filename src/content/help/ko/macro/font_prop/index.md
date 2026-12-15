@@ -2,7 +2,7 @@
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`DisplayList`](display_list) | 화면 표시용 [FontList 컬렉션](../font_list/index)을 검색합니다. |
 | [`PrintList`](print_list) | 인쇄용 [FontList 컬렉션](../font_list/index)을 검색합니다. |

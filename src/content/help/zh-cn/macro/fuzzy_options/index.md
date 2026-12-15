@@ -2,7 +2,7 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`CharacterRanges`](character_ranges) | 检索或设置 [`CharacterRanges` 集合](../character_ranges/index)。 |
 | [`Flags`](flags) | 设置或检索标志。 |
@@ -11,7 +11,7 @@
 
 ## 方法
 
-|     |     |
+| 方法 | 说明 |
 | --- | --- |
 | [`Load`](load) | 从应用数据文件夹加载模糊选项。 |
 | [`Reset`](reset) | 将模糊选项重置为默认值。 |

@@ -1,28 +1,28 @@
 # Find 方法 (Regex 对象)
 
-用正则表达式搜索指定的字符串并返回一个 [`Matches` 集合](../matches/index) 如果发现匹配。如果设定的是 **Global** 属性，这个方法能重复用同样的参数来检索几个匹配。
+在指定的字符串中搜索正则表达式，如果找到匹配，则返回 [`Matches` 集合](../matches/index)。如果设置了 `Global` 属性，可以用相同的参数重复调用此方法来检索多个匹配。
 
 ### \[JavaScript\]
 
 ```javascript
-match  = reg.Find( strText );
+match = reg.Find( strText );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-Set match  = reg.Find( strText )
+Set match = reg.Find( strText )
 ```
 
 ## 参数
 
 `strText`
 
-指定要用正则表达式搜索的字符串。
+指定要在其中搜索正则表达式的字符串。
 
 ## 返回值
 
-返回一个 [Matches 集合](../matches/index) 如果指定字符串包含匹配的正则表达式。该功能会返回 null 如果没有找到匹配。
+如果指定的字符串包含匹配项，则返回 [`Matches` 集合](../matches/index)。如果没有找到匹配，则返回 null。
 
 ## 示例
 

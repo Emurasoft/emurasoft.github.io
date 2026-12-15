@@ -44,13 +44,11 @@ Specifies a combination of the following values.
 
 `xBegin`
 
-Specifies the index of beginning of the column (in logical characters) of the text you want to search, or 0 if you want to
-count the last portion of the text and specify as `xEnd`. The `iColumn` must be -1 to enable this field.
+Specifies the index of the beginning of the column (in logical characters) of the text you want to search, or 0 if you want to count the last portion of the text and specify as `xEnd`. The `iColumn` must be -1 to enable this field.
 
 `xEnd`
 
-Specifies the index of end of the column (in logical characters) of the text you want to search, or 0 if you want to search
-all the rest of the text. The `iColumn` must be -1 to enable this field.
+Specifies the index of the end of the column (in logical characters) of the text you want to search, or 0 if you want to search all the rest of the text. The `iColumn` must be -1 to enable this field.
 
 `strReplace`
 
@@ -67,7 +65,7 @@ Specifies a combination of the following values.
 | eeExFindCrOnly | Matches lines of which the newline character is CR only. This flag must be combined with eeExFindMatchNL. |
 | eeExFindLfOnly | Matches lines of which the newline character is LF only. This flag must be combined with eeExFindMatchNL. |
 | eeExFindMatchNL | Matches specified newline characters. This flag should be combined with eeExFindCrLf, eeExFindCrOnly, eeExFindLfOnly, and/or eeExFindNLOthers. |
-| eeExFindNLOthers | Matches lines without a newline character. These lines includes the last line of the file and very long lines that continue to the next line without a newline character. This flag must be combined with eeExFindMatchNL. |
+| eeExFindNLOthers | Matches lines without a newline character. These lines include the last line of the file and very long lines that continue to the next line without a newline character. This flag must be combined with eeExFindMatchNL. |
 | eeExFindUnbookmarkedOnly | Matches unbookmarked lines only. This flag cannot be combined with eeExFindBookmarkedOnly. |
 | eeExFilterBegin | Specifies a begin filter. This flag cannot be combined with eeExFilterEnd. |
 | eeExFilterEnd | Specifies an end filter. This flag cannot be combined with eeExFilterBegin. |
@@ -77,4 +75,4 @@ Specifies a combination of the following values.
 
 ## Version
 
-Supported on EmEditor Professional Version 16.0 or later.
+Supported on EmEditor Professional Version 16.0 or later. The `strReplace` and `nExFlags` parameters were added in Version 19.9.

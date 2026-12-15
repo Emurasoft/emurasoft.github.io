@@ -2,7 +2,7 @@
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Add`](add) | Adds a new item to the end of the menu. |
 | [`AddPopup`](addpopup) | Adds a new submenu to the end of the menu. |

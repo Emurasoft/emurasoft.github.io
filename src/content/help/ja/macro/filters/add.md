@@ -77,4 +77,4 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 
 ## バージョン
 
-EmEditor Professional Version 16.0 以上で利用できます。
+EmEditor Professional Version 16.0 以上で利用できます。`strReplace` および `nExFlags` パラメーターは Version 19.9 で追加されました。

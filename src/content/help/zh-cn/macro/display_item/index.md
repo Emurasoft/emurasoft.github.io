@@ -2,7 +2,7 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`BackColor`](back_color) | 指定对象的背景颜色。 |
 | [`BackMode`](back_mode) | 指定背景颜色模式。 |
@@ -13,7 +13,7 @@
 
 ## 版本
 
-支持 EmEditor 19.1 或之后的版本。
+支持 EmEditor 7.00 或之后的版本。
 
 ```{toctree}
 :hidden:

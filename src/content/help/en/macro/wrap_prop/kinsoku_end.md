@@ -1,8 +1,6 @@
 # KinsokuEnd Property (WrapProp Object)
 
-Corresponds to the **Not**
-**Allowed at Line End** text box in the
-[**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties.
+Corresponds to the **Not allowed at line end** text box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

@@ -2,7 +2,7 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`DisplayList`](display_list) | 检索用于显示的 [FontList 集合](../font_list/index)。 |
 | [`PrintList`](print_list) | 检索用于打印的 [FontList 集合](../font_list/index)。 |

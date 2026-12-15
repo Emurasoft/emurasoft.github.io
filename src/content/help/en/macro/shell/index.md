@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`ForegroundWindow`](foreground_window) | Retrieves the current foreground window. |
 | [`KeepRunning`](keep_running) | Retrieves or sets the flag to keep running the macro while using V8. |
@@ -10,11 +10,11 @@
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`CreateFolder`](create_folder) | Creates a folder. |
 | [`DeleteFile`](delete_file) | Deletes one or more specified files. |
-| [`DeleteFolder`](delete_folder) | Deletes one or more specified folders and their contents.. |
+| [`DeleteFolder`](delete_folder) | Deletes one or more specified folders and their contents. |
 | [`FileExists`](file_exists) | Returns true if a specified file exists; false if it does not. |
 | [`FindWindow`](find_window) | Finds the top-level Window object by a class name and/or by a window title. |
 | [`FolderExists`](folder_exists) | Returns true if a specified folder exists; false if it does not. |

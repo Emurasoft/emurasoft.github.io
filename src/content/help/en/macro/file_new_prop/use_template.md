@@ -1,8 +1,6 @@
 # UseTemplate Property (FileNewProp Object)
 
-Corresponds to the **Use**
-**Template** check box in the
-[**New File Details** dialog box](../../dlg/properties/file/new_details/index).
+Corresponds to the **Use template** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index).
 
 ### \[JavaScript\]
 

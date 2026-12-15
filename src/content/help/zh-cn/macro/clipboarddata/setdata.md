@@ -1,24 +1,24 @@
 # setData 方法 (clipboardData 对象)
 
-以指定格式分配数据到剪贴板上。
+以指定格式将数据设置到剪贴板。
 
 ### \[JavaScript\]
 
 ```javascript
-bSuccess = clipboardData.setData( sDataFormat, sData, iPos );
+bSuccess = clipboardData.setData( sDataFormat, sData[, iPos] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-bSuccess = clipboardData.setData( sDataFormat, sData, iPos )
+bSuccess = clipboardData.setData( sDataFormat, sData[, iPos] )
 ```
 
 ## 参数
 
 `sDataFormat`
 
-指定一个或多个下列数据格式值得字符串。
+指定下列数据格式值之一的字符串。
 
 |     |     |
 | --- | --- |
@@ -29,11 +29,11 @@ bSuccess = clipboardData.setData( sDataFormat, sData, iPos )
 
 `sData`
 
-把文本数据指定为字符串。
+以字符串形式指定文本数据。
 
 `iPos`
 
-可选。指定剪贴板记录中的位置如果你想要设置更旧的剪贴板数据。数据会插入到该位置，更旧的数据依次移到下一个位置。如果该值是零或被省略，该数据将成为当前数据。
+可选。如果要设置较旧的剪贴板数据，请指定剪贴板记录中的位置。数据会插入到该位置，较旧的数据依次移到下一个位置。如果此参数为零或被省略，则该数据成为当前数据。
 
 ## 示例
 

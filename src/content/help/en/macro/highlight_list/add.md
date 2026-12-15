@@ -26,35 +26,27 @@ Specifies the color of the highlighted string. See the [Color property](../highl
 
 `bWord`
 
-Corresponds to the **Whole**
-**Word Only** check box in the
-[**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+Corresponds to the **Whole word only** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
 `bRightSide`
 
-Corresponds to the **Highlight Right Side** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+Corresponds to the **Highlight right side** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
 `bRightAll`
 
-Corresponds to the **Highlight Right All** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+Corresponds to the **Highlight right all** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
 `bCase`
 
-Corresponds to the **Match**
-**Case** check box in the
-[**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+Corresponds to the **Match case** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
 `bInsideTag`
 
-Corresponds to the **Inside**
-**Tag Only** check box in the
-[**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+Corresponds to the **Inside tag only** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
 `bRegExp`
 
-Corresponds to the **Regular**
-**Expression** check box in the
-[**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+Corresponds to the **Regular expression** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
 ## Version
 

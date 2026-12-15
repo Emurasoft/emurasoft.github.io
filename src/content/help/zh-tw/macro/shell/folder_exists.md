@@ -36,4 +36,4 @@ b = shell.FolderExists( "C:\Test\folder" )
 
 ## 版本
 
-支持 EmEditor Professional 22.1 或之後的版本。
+支援 EmEditor Professional 22.1 或之後的版本。

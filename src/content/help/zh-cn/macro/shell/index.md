@@ -2,7 +2,7 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`ForegroundWindow`](foreground_window) | 检索当前置前窗口。 |
 | [`KeepRunning`](keep_running) | 检索或设置标志以在使用 V8 时继续运行宏。 |
@@ -10,13 +10,13 @@
 
 ## 方法
 
-|     |     |
+| 方法 | 说明 |
 | --- | --- |
 | [`CreateFolder`](create_folder) | 创建一个文件夹。 |
 | [`DeleteFile`](delete_file) | 删除一个或多个指定的文件。 |
 | [`DeleteFolder`](delete_folder) | 删除一个或多个指定的文件夹及其内容。 |
 | [`FileExists`](file_exists) | 如果指定文件存在则返回 true；如果没有，则为 false。 |
-| [`FindWindow`](find_window) | 通过一个类名和/或窗口标题查找顶层 Window 对象。 |
+| [`FindWindow`](find_window) | 通过类名和/或窗口标题查找顶层 [Window 对象](../window/index)。 |
 | [`FolderExists`](folder_exists) | 如果指定文件夹存在则返回 true；如果没有，则为 false。 |
 | [`GetEnv`](get_env) | 检索环境变量。 |
 | [`GetFileAttributes`](get_file_attributes) | 返回指定文件或文件夹的属性。 |

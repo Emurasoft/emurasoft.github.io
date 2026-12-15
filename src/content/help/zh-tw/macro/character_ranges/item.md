@@ -22,4 +22,4 @@ Set item = list.Item( Index )
 
 ## 版本
 
-支持 EmEditor Professional Version 22.0 或之後的版本。
+支援 EmEditor Professional Version 22.0 或之後的版本。

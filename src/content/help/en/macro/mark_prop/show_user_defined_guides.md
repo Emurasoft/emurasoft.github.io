@@ -1,6 +1,6 @@
 # ShowUserDefinedGuides Property (MarkProp Object)
 
-Corresponds to the **Show User-Defined Guides** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
+Corresponds to the **Show user-defined guides** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

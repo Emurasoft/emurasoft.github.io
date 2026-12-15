@@ -4,14 +4,14 @@ CharacterRanges collection provides a collection of [`CharacterRange` objects](.
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Count`](count) | Retrieves the number of items. |
 | [`Item`](item) | Retrieves the [`CharacterRange` object](../character_range/index) for the specified index. |
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`AddCharacterRange`](add_character_range) | Adds a character range. |
 | [`AddString`](add_string) | Adds a string. |

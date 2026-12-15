@@ -27,9 +27,9 @@ list.Add nKey, nFlags, nCommand
 |     |     |
 | --- | --- |
 | eeVirtualKey | 指定对象的 Key 成员是一个虚拟键代码。如果这个标志没有指定，那么对象的 Key 成员被假定为指定一个字符代码。 |
-| eeShift | 指定必须按下 SHIFT 键当按下加速键时。 |
-| eeCtrl | 指定必须按下 CTRL 键当按下加速键时。 |
-| eeAlt | 指定必须按下 ALT 键当按下加速键时。 |
+| eeShift | 指定按下加速键时必须同时按下 SHIFT 键。 |
+| eeCtrl | 指定按下加速键时必须同时按下 CTRL 键。 |
+| eeAlt | 指定按下加速键时必须同时按下 ALT 键。 |
 
 `nCommand`
 

@@ -1,7 +1,6 @@
 # ShowOnlyActive Property (ScrollProp Object)
 
-Corresponds to the **Show Scroll Bars Only in Active Pane** check box in the
-[**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Corresponds to the **Show scroll bars only in active pane** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

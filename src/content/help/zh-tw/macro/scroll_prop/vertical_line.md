@@ -5,17 +5,17 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.VerticalLine ;
-object.VerticalLine  = b;
+b = object.VerticalLine;
+object.VerticalLine = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 b = object.VerticalLine
-object.VerticalLine  = b
+object.VerticalLine = b
 ```
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

@@ -22,7 +22,7 @@ popupmenu.AddPopup strText, submenu
 
 `submenu`
 
-指定一个分隔的 [PopupMenu 对象](index) 来作为一个新的子菜单显示。
+指定另一个 [PopupMenu 对象](index)，作为新的子菜单显示。
 
 ## 版本
 

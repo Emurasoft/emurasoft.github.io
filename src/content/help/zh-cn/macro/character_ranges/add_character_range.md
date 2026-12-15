@@ -18,11 +18,11 @@ list.AddCharacterRange nMin, nMax, sProperties, sTreatAs
 
 `nMin`
 
-指定范围的最小字符。
+指定范围的最小字符。该值必须为 0 到 0x10FFFF；如果仅使用 `sProperties`，则为 -1。如果 `nMin` 大于 `nMax`，则会发生错误。
 
 `nMax`
 
-指定范围的最大字符。
+指定范围的最大字符。该值必须为 0 到 0x10FFFF；如果仅使用 `sProperties`，则为 -1。
 
 `sProperties`
 
@@ -30,7 +30,7 @@ list.AddCharacterRange nMin, nMax, sProperties, sTreatAs
 
 `sTreatAs`
 
-指定要替换的字符串。如果指定了空字符串，则指定的范围将被忽略。
+指定用来代替指定范围的字符串。如果指定空字符串，则会忽略指定的范围。
 
 ## 版本
 

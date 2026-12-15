@@ -18,7 +18,7 @@ list.Insert Index, obj
 
 `Index`
 
-將項目的索引指定為基於 1 的整數。指定 1 可將項目插入到最前面，指定 `Count` + 1 可將項目添加到最後。
+將項目的索引指定為基於 1 的整數。指定 1 可將項目插入到最前面，指定 `Count` + 1 可將項目新增到最後。
 
 `obj`
 
@@ -26,4 +26,4 @@ list.Insert Index, obj
 
 ## 版本
 
-支持 EmEditor 19.4 或之後的版本。
+支援 EmEditor 19.4 或之後的版本。

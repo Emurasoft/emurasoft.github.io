@@ -2,7 +2,7 @@
 
 ## 屬性
 
-|     |     |
+| 屬性 | 說明 |
 | --- | --- |
 | [`CharacterRanges`](character_ranges) | 檢索或設定 [`CharacterRanges` 集合](../character_ranges/index)。 |
 | [`Flags`](flags) | 設定或檢索旗標。 |
@@ -11,15 +11,15 @@
 
 ## 方法
 
-|     |     |
+| 方法 | 說明 |
 | --- | --- |
-| [`Load`](load) | 從應用數據資料夾加載模糊選項。 |
+| [`Load`](load) | 從應用資料資料夾載入模糊選項。 |
 | [`Reset`](reset) | 將模糊選項重設為預設值。 |
-| [`Save`](save) | 將模糊選項儲存到應用數據資料夾。 |
+| [`Save`](save) | 將模糊選項儲存到應用資料資料夾。 |
 
 ## 版本
 
-支持 EmEditor Professional Version 22.0 或之後的版本。
+支援 EmEditor Professional Version 22.0 或之後的版本。
 
 ```{toctree}
 :hidden:

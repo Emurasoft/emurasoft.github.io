@@ -5,13 +5,13 @@ Runs a program in a new process.
 ### \[JavaScript\]
 
 ```javascript
-nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, strFolder );
+nReturnCode = shell.Run( strCommand[, nWindowStyle[, bWaitOnReturn[, strParameter[, strFolder]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, strFolder )
+nReturnCode = shell.Run( strCommand[, nWindowStyle[, bWaitOnReturn[, strParameter[, strFolder]]]] )
 ```
 
 ## Parameters
@@ -22,7 +22,7 @@ Specifies a command. Usually, this is a full path and name of the program file.
 
 `nWindowStyle`
 
-Specifies an integer value indicating the appearance of the program's window. This parameter can be omitted. This parameter can be one of the following value.
+Specifies an integer value indicating the appearance of the program's window. This parameter can be omitted. This parameter can be one of the following values.
 
 |     |     |
 | --- | --- |
@@ -53,13 +53,13 @@ If `nWindowStyle` is 0 or omitted, 1 is used. `strCommand` can also be a documen
 ### \[JavaScript\]
 
 ```javascript
-nAttr = shell.Run( "C:\\Windows\\calc.exe", 1 );
+nReturnCode = shell.Run( "C:\\Windows\\calc.exe", 1 );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nAttr = shell.Run( "C:\Test\file.txt" )
+nReturnCode = shell.Run( "C:\Windows\calc.exe", 1 )
 ```
 
 ## Return Value

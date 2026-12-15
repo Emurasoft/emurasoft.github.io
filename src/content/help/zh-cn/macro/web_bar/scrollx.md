@@ -1,4 +1,4 @@
-# ScrollX 属性（WebBar 对象）
+# scrollX 属性（WebBar 对象）
 
 返回滚动条的水平位置。
 

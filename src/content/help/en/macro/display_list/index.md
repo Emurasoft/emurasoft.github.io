@@ -4,7 +4,7 @@ DisplayList collection provides a collection of [DisplayItem objects](../display
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Count`](count) | Retrieves the number of items. |
 | [`Item`](item) | Retrieves the [DisplayItem object](../display_item/index) for the specified index. |

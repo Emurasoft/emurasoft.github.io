@@ -1,7 +1,6 @@
 # InsertSpaces Property (IndentProp Object)
 
-Corresponds to the **Insert**
-**Spaces for Tabs** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
+Corresponds to the **Insert spaces for tabs** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
 
 ### \[JavaScript\]
 

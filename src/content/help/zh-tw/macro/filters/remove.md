@@ -22,4 +22,4 @@ list.Remove Index
 
 ## 版本
 
-支持 EmEditor 16.0 或之後的版本。
+支援 EmEditor 16.0 或之後的版本。

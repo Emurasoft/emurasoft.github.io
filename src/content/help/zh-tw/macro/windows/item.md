@@ -20,7 +20,7 @@ Set wnd = shell.windows.Item( Index )
 
 用以 1 為基準的整數指定視窗的索引。
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -36,4 +36,4 @@ alert "Name of the first window: " + shell.windows.Item(1).Caption
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

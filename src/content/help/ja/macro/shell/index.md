@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`ForegroundWindow`](foreground_window) | 現在のフォアグラウンド ウィンドウを取得します。 |
 | [`KeepRunning`](keep_running) | V8 を使用中、マクロを継続して実行するかどうかのフラグを取得または設定します。 |
@@ -10,7 +10,7 @@
 
 ## メソッド
 
-|     |     |
+| メソッド | 説明 |
 | --- | --- |
 | [`CreateFolder`](create_folder) | フォルダーを作成します。 |
 | [`DeleteFile`](delete_file) | 指定するファイルを削除します。 |

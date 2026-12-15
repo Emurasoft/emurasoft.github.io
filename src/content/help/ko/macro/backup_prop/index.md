@@ -2,7 +2,7 @@
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`Folder`](folder) | 구성 속성의 [**백업** 페이지](../../dlg/properties/backup/index)에 있는 **백업 폴더** 텍스트 상자에 해당합니다. |
 | [`RenameIfSameNameExists`](rename_if_same_name_exists) | 구성 속성의 [**백업** 페이지](../../dlg/properties/backup/index)에 있는 **같은 파일 이름이 존재할 경우 이름 바꾸기** 체크 박스에 해당합니다. |

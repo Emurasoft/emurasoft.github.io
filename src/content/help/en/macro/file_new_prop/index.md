@@ -2,15 +2,15 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
-| [`Encoding`](encoding) | Corresponds to the **Encoding drop-down** list box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
+| [`Encoding`](encoding) | Corresponds to the **Encoding** drop-down list box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
 | [`InitialFolder`](initial_folder) | Corresponds to the **Initial Folder** text box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`ReturnMethod`](return_method) | Corresponds to the **Return Method drop-down** list box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`SetInitialFolder`](set_initial_folder) | Corresponds to the **Set Initial Folder** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`TemplateFile`](template_file) | Corresponds to the **Template File** text box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`UnicodeSignature`](unicode_signature) | Corresponds to the **Add a Unicode Signature (BOM)** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`UseTemplate`](use_template) | Corresponds to the **Use Template** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
+| [`ReturnMethod`](return_method) | Corresponds to the **Newline character** drop-down list box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
+| [`SetInitialFolder`](set_initial_folder) | Corresponds to the **Set initial folder** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
+| [`TemplateFile`](template_file) | Corresponds to the **Template file** text box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
+| [`UnicodeSignature`](unicode_signature) | Corresponds to the **Add a Unicode signature (BOM)** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
+| [`UseTemplate`](use_template) | Corresponds to the **Use template** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
 
 ## Version
 

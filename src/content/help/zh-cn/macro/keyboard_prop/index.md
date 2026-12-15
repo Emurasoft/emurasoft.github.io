@@ -2,7 +2,7 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`List`](list) | 检索 [`KeyboardList` 集合](../keyboard_list/index)。 |
 

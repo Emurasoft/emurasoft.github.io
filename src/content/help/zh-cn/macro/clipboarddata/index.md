@@ -2,11 +2,11 @@
 
 ## 方法
 
-|     |     |
+| 方法 | 说明 |
 | --- | --- |
-| [`clearData`](cleardata) | 从剪贴板上删除一个或多个数据格式。 |
-| [`getData`](getdata) | 从剪贴板上用指定的格式检索数据。 |
-| [`setData`](setdata) | 用指定的格式把数据分配到剪贴板上。 |
+| [`clearData`](cleardata) | 从剪贴板上删除指定的数据格式，或删除所有可用的格式。 |
+| [`getData`](getdata) | 以指定格式从剪贴板检索数据。 |
+| [`setData`](setdata) | 以指定格式将数据设置到剪贴板。 |
 
 ## 版本
 

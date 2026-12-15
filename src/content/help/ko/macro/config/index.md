@@ -2,7 +2,7 @@
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`AutoSave`](auto_save) | [AutoSaveProp 개체](../auto_save_prop/index)를 검색합니다. |
 | [`Backup`](backup) | [BackupProp 개체](../backup_prop/index)를 검색합니다. |
@@ -27,7 +27,7 @@
 
 ## 메서드
 
-|  |  |
+| 메서드 | 설명 |
 | --- | --- |
 | [`Load`](load) | 구성을 로드합니다. |
 | [`Reset`](reset) | 현재 구성을 초기화합니다. |

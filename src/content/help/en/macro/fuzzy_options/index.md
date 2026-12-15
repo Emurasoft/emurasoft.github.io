@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`CharacterRanges`](character_ranges) | Retrieves or sets the [`CharacterRanges` collection](../character_ranges/index). |
 | [`Flags`](flags) | Sets or retrieves flags. |
@@ -11,7 +11,7 @@
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Load`](load) | Loads the fuzzy options from the app data folder. |
 | [`Reset`](reset) | Resets the fuzzy options to default values. |

@@ -4,7 +4,7 @@ Documents collection provides a collection of document objects in a frame window
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Count`](documents_count) | Retrieves the number of documents. |
 | [`Item`](documents_item) | Retrieves the document object for the document of the specified index. |

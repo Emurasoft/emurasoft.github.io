@@ -22,7 +22,7 @@ Specifies a string to search for. This string cannot be empty.
 
 `sTreatAs`
 
-Specifies a string to be substituted for. If an empty string is specified, the specified range will be ignored.
+Specifies the string to substitute for the search string. If an empty string is specified, the search string will be ignored.
 
 ## Version
 

@@ -1,6 +1,6 @@
 # Properties 屬性 (CharacterRange 對象)
 
-指定表示對象的 Unicode 腳本和/或 Unicode 常規類別屬性的字串。
+指定表示對象的 Unicode 指令碼和/或 Unicode 一般類別屬性的字串。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ item.Properties = s
 
 ## 版本
 
-支持 EmEditor Professional Version 22.0 或之後的版本。
+支援 EmEditor Professional Version 22.0 或之後的版本。

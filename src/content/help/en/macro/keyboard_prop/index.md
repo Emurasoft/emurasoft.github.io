@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`List`](list) | Retrieves the [`KeyboardList` collection](../keyboard_list/index). |
 

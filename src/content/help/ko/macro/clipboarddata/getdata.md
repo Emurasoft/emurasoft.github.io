@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-sData = clipboardData.getData( sDataFormat, iPos );
+sData = clipboardData.getData( sDataFormat[, iPos] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-sData = clipboardData.getData( sDataFormat, iPos )
+sData = clipboardData.getData( sDataFormat[, iPos] )
 ```
 
 ## 매개 변수
 
 `sDataFormat`
 
-다음 데이터 형식 값 중 하나 이상을 지정하는 문자열입니다.
+다음 데이터 형식 값 중 하나를 문자열로 지정합니다.
 
 |  |  |
 | --- | --- |

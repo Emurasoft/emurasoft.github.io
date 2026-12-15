@@ -18,4 +18,4 @@ object.HighlightMatchingTag = b
 
 ## 版本
 
-支持 EmEditor 13.0.4 或之後的版本。
+支援 EmEditor 13.0.4 或之後的版本。

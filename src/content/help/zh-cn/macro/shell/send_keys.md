@@ -1,6 +1,6 @@
 # SendKeys 方法 (Shell 对象)
 
-发送一个或多个键击到活动窗口中（就如同在键盘上输入一样）。 这个 Send Keys 方法还能模拟鼠标活动。当这个方法发送所有鼠标操作到任何窗口中时，我们不推荐再发送鼠标操作到已经开始运行宏的 EmEditor 窗口中。
+向活动窗口发送一个或多个按键 (如同在键盘上键入一样)。此方法还能模拟鼠标操作。虽然此方法可以向任何窗口发送鼠标操作，但不建议向启动该宏的同一个 EmEditor 窗口发送鼠标操作。
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ shell.SendKeys str
 
 `str`
 
-指定一个表示你想要发送的击键的字符串。它还能包括鼠标活动。要发送特殊字符或鼠标活动，请用下列的表格:
+指定表示要发送的按键的字符串。它还可以包括鼠标操作。要发送特殊字符或鼠标操作，请使用下表：
 
 |     |     |
 | --- | --- |
@@ -65,7 +65,7 @@ shell.SendKeys str
 | 鼠标弹起 | {BTNUP button, x, y} |
 | 单击鼠标 | {CLICK button, x, y} |
 | 双击鼠标 | {DBLCLICK button, x, y} |
-| 移动鼠标到 | {MOVETO button, x, y} |
+| 移动鼠标到 | {MOVETO, x, y} |
 | NONCONVERT | {NONCONVERT} |
 | NUM LOCK | {NUMLOCK} |
 | NUMPAD \* | {NUMPAD\*} |

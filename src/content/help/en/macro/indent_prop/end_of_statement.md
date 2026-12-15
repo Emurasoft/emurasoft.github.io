@@ -1,8 +1,6 @@
 # EndOfStatement Property (IndentProp Object)
 
-Corresponds to the **End**
-**of Statement** text box in the
-[**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
+Corresponds to the **End of statement** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
 
 ### \[JavaScript\]
 

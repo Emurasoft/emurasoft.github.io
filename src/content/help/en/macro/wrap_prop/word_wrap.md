@@ -1,7 +1,6 @@
 # WordWrap Property (WrapProp Object)
 
-Corresponds to the **Word**
-**Wrap** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties.
+Corresponds to the **Word wrap** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

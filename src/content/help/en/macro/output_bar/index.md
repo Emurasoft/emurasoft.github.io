@@ -2,15 +2,15 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`CurrentDirectory`](current_directory) | Sets the current directory for the Output Bar. |
-| [`Visible`](visible) | Shows or hides the Output Bar. |
 | [`Text`](text) | Retrieves the entire text in the Output Bar. |
+| [`Visible`](visible) | Shows or hides the Output Bar. |
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Clear`](clear) | Clears the contents of the Output Bar. |
 | [`SetFocus`](set_focus) | Sets the keyboard focus to the Output Bar. |

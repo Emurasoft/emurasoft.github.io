@@ -1,7 +1,6 @@
 # DeleteSpacesAtEnd Property (FileSaveProp Object)
 
-Corresponds to the **Delete**
-**Spaces at End of Lines** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index).
+Corresponds to the **Delete spaces at end of lines** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index).
 
 ### \[JavaScript\]
 

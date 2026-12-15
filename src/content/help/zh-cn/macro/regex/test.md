@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-b  = reg.Test( strText );
+b = reg.Test( strText );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b  = reg.Test( strText )
+b = reg.Test( strText )
 ```
 
 ## 参数
@@ -22,7 +22,7 @@ b  = reg.Test( strText )
 
 ## 返回值
 
-返回 True 如果正则表达式成功与指定字符串匹配，否则返回 False。
+如果正则表达式与指定的字符串匹配，则返回 True，否则返回 False。
 
 ## 示例
 

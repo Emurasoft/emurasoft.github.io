@@ -5,13 +5,13 @@ Displays the dialog box based on the information provided by the object, and ret
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.MsgBox( strMessage, strMessage2, flags );
+id = popupmenu.MsgBox( strMessage[, strMessage2[, flags]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.MsgBox( strMessage, strMessage2, flags )
+id = popupmenu.MsgBox( strMessage[, strMessage2[, flags]] )
 ```
 
 ## Parameters

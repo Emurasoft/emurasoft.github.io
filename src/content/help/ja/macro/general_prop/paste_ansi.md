@@ -1,7 +1,7 @@
 # PasteAnsi プロパティ (GeneralProp オブジェクト)
 
 設定のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
-\[常にANSIで貼り付け\] チェック ボックスに相当します。
+\[常にシステム既定エンコードで貼り付け\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 

@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-popupmenu.Add( strText, id, flags );
+popupmenu.Add( strText, id[, flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-popupmenu.Add strText, id, flags
+popupmenu.Add strText, id[, flags]
 ```
 
 ## パラメーター
@@ -26,7 +26,7 @@ popupmenu.Add strText, id, flags
 
 `flags`
 
-項目の状態を指定します。次の値を組み合わせて指定します。省略すると、0 を指定することになります。
+省略可能です。項目の状態を指定します。次の値を組み合わせて指定します。省略すると、0 を指定することになります。
 
 |     |     |
 | --- | --- |

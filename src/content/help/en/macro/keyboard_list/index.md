@@ -4,14 +4,14 @@ KeyboardList collection provides a collection of [KeyboardItem objects](../keybo
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Count`](count) | Retrieves the number of items. |
 | [`Item`](item) | Retrieves the [KeyboardItem object](../keyboard_item/index) for the specified index. |
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Add`](add) | Adds an item. |
 | [`Remove`](remove) | Removes an item. |

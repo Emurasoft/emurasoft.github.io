@@ -1,7 +1,6 @@
 # MarginNormal Property (GeneralProp Object)
 
-Corresponds to the **Normal Line Margin** text box in the
-[**General** page](../../dlg/properties/general/index) of Configuration Properties.
+Corresponds to the **Normal line margin** text box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

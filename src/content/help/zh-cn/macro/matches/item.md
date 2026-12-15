@@ -1,6 +1,6 @@
 # Item 属性 (Matches 集合)
 
-为指导索引检索 [Match 对象](../match/index)。
+为指定索引检索 [Match 对象](../match/index)。
 
 ### \[JavaScript\]
 

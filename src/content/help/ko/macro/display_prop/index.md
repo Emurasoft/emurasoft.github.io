@@ -2,7 +2,7 @@
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`CharacterSpace`](character_space) | 구성 속성의 [**디스플레이** 페이지](../../dlg/properties/display/index)에 있는 **문자 공백** 텍스트 상자에 해당합니다. |
 | [`ColorList`](color_list) | 색 목록의 [`DisplayList` 컬렉션](../display_list/index)을 검색합니다. |

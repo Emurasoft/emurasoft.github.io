@@ -1,6 +1,6 @@
 # LineNumbersZeroBase 属性 (GeneralProp 对象)
 
-与配置属性中 [**常规** 页面](../../dlg/properties/general/index) 上的 **显示从 0 开始的行/列号** 复选框相对应。
+与配置属性中 [**常规** 页面](../../dlg/properties/general/index) 上的 **显示从0开始的行/列号** 复选框相对应。
 
 ### \[JavaScript\]
 

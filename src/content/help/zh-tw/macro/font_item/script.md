@@ -1,6 +1,6 @@
 # Script 屬性 (FontItem 對象)
 
-指定字型的腳本。
+指定字型的字元集。
 
 ### \[JavaScript\]
 
@@ -22,4 +22,4 @@ item.Script = n
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

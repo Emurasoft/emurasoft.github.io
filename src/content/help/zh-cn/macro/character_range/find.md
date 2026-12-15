@@ -15,3 +15,7 @@ item.Find = s;
 s = item.Find
 item.Find = s
 ```
+
+## 版本
+
+支持 EmEditor Professional Version 22.0 或之后的版本。

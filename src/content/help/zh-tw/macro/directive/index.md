@@ -17,4 +17,4 @@ tooltip
 
 ## 版本
 
-支持 EmEditor 6.00 或之後的版本。
+支援 EmEditor 6.00 或之後的版本。

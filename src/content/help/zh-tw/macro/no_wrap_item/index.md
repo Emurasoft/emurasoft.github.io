@@ -2,14 +2,14 @@
 
 ## 屬性
 
-|     |     |
+| 屬性 | 說明 |
 | --- | --- |
-| [`Enabled`](enabled) | 指定表示對象是否被啟用的標志。 |
+| [`Enabled`](enabled) | 指定表示對象是否被啟用的旗標。 |
 | [`Name`](name) | 指定對象的名稱。 |
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。
 
 ```{toctree}
 :hidden:

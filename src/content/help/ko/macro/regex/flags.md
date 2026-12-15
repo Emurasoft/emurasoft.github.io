@@ -15,3 +15,7 @@ reg.Flags = n;
 n = reg.Flags
 reg.Flags = n
 ```
+
+## 버전
+
+EmEditor Professional 버전 26.1 이상에서 지원됩니다.

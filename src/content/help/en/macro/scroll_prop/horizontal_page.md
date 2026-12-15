@@ -1,7 +1,6 @@
 # HorizontalPage Property (ScrollProp Object)
 
-Corresponds to the **Always Enable 1 Page Horizontal Scroll** check box in the
-[**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Corresponds to the **Always enable one page horizontal scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

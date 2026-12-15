@@ -1,4 +1,4 @@
-# ScrollX 속성 (WebBar 개체)
+# scrollX 속성 (WebBar 개체)
 
 스크롤 막대의 가로 위치를 반환합니다.
 

@@ -5,20 +5,20 @@ Displays the popup menu, and retrieves the identifier of the selected menu item.
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.Track( flags );
+id = popupmenu.Track( [flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.Track( flags )
+id = popupmenu.Track( [flags] )
 ```
 
 ## Parameters
 
 `flags`
 
-Specifies where the menu should be displayed. The following value can be specified. If not specified, the popup menu will be displayed at the current cursor position.
+Optional. Specifies where the menu should be displayed. The following value can be specified. If not specified, the popup menu will be displayed at the current cursor position.
 
 |     |     |
 | --- | --- |

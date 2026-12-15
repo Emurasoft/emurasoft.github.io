@@ -4,7 +4,7 @@ Windows 集合提供了窗口对象的集合。
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`Count`](count) | 检索窗口数目。 |
 | [`Item`](item) | 为指定索引的窗口检索窗口对象。 |
@@ -15,7 +15,7 @@ Windows 集合提供了窗口对象的集合。
 
 ```javascript
 wnds = new Enumerator( shell.windows );
-for( ; !wnds .atEnd(); wnds.moveNext() ){
+for( ; !wnds.atEnd(); wnds.moveNext() ){
 wnd = wnds.item();
 if( wnd.Caption == "Calculator" ){
 alert( "Found Calculator window" );

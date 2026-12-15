@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`scrollX`](scrollx) | Returns the horizontal position of the scroll bar. |
 | [`scrollY`](scrolly) | Returns the vertical position of the scroll bar. |
@@ -10,7 +10,7 @@
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Open`](open) | Opens a web site of the specified URL. |
 | [`scrollBy`](scrollby) | Scrolls the window by the specified relative amount. |

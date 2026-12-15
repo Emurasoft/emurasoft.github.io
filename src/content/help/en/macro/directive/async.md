@@ -1,6 +1,6 @@
 # \#async directive (Script Directives)
 
-Specifies whether the macro should be run asynchronously (as a separate thread). This directive must be specified at the first lines of the script above the main code.
+Specifies whether the macro should be run asynchronously (as a separate thread). This directive must be specified in the first lines of the script above the main code.
 
 ```
 #async = "off" (or "on")
@@ -10,7 +10,7 @@ Specifies whether the macro should be run asynchronously (as a separate thread).
 
 "off" (or "on")
 
-The macro will be not run asynchronously if "off" is specified, otherwise it will be run asynchronously. The default depends on the way a macro is run. If a macro is run at a specified event, the default is off. If a macro specified by the Snippets plug-in, the macro is always run synchronously. Otherwise, the default is specified in the [**Options** page](../../dlg/macro_customize/options/index) of the **Customize Macros** dialog box.
+If "off" is specified, the macro will not be run asynchronously; otherwise, it will be run asynchronously. The default depends on the way a macro is run. If a macro is run at a specified event, the default is off. If a macro is run by the Snippets plug-in, it is always run synchronously. Otherwise, the default is specified in the [**Options** page](../../dlg/macro_customize/options/index) of the **Customize Macros** dialog box.
 
 ## Remarks
 
@@ -26,4 +26,4 @@ Do not run the macro asynchronously.
 
 ## Version
 
-Supported on EmEditor Professional Version 20.8.
+Supported on EmEditor Professional Version 20.8 or later.

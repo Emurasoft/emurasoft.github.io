@@ -1,8 +1,6 @@
 # TabsAsSpaces Property (FileSaveProp Object)
 
-Corresponds to the **Save**
-**Tabs as Spaces** check box in the
-[**Save Details** dialog box](../../dlg/properties/file/save_details/index).
+Corresponds to the **Save Tabs as Spaces** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index).
 
 ### \[JavaScript\]
 

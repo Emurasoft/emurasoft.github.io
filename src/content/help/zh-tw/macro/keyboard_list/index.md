@@ -4,19 +4,19 @@ KeyboardList 集合提供了 [KeyboardItem 對象](../keyboard_item/index) 的�
 
 ## 屬性
 
-|     |     |
+| 屬性 | 說明 |
 | --- | --- |
 | [`Count`](count) | 檢索項目總數。 |
-| [`Item`](item) | 為指導索引檢索 [KeyboardItem 對象](../keyboard_item/index)。 |
+| [`Item`](item) | 為指定索引檢索 [KeyboardItem 對象](../keyboard_item/index)。 |
 
 ## 方法
 
-|     |     |
+| 方法 | 說明 |
 | --- | --- |
-| [`Add`](add) | 添加一個項目。 |
+| [`Add`](add) | 新增一個項目。 |
 | [`Remove`](remove) | 刪除一個項目。 |
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -38,7 +38,7 @@ Next
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。
 
 ```{toctree}
 :hidden:

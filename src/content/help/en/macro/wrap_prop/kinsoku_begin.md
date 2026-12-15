@@ -1,8 +1,6 @@
 # KinsokuBegin Property (WrapProp Object)
 
-Corresponds to the **Not**
-**Allowed at Line Head** text box in the
-[**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties.
+Corresponds to the **Not allowed at line start** text box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

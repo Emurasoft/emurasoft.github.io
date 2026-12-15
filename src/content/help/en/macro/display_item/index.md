@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`BackColor`](back_color) | Specifies the background color of the object. |
 | [`BackMode`](back_mode) | Specifies the background color mode. |

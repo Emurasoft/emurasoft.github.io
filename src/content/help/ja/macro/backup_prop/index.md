@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`Folder`](folder) | 設定のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップ フォルダー\] テキスト ボックスに相当します。 |
 | [`RenameIfSameNameExists`](rename_if_same_name_exists) | 設定のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[同名のファイルが存在する場合はファイル名を変更する\] チェック ボックスに相当します。 |

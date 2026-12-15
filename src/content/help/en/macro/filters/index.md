@@ -4,7 +4,7 @@ Filters collection provides a collection of [Filter objects](../filter/index).
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Count`](count) | Retrieves the number of items. |
 | [`Item`](item) | Retrieves the [Filter object](../filter/index) for the specified index. |
@@ -13,7 +13,7 @@ Filters collection provides a collection of [Filter objects](../filter/index).
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Add`](add) | Adds an item. |
 | [`AddFind`](add_find) | Adds an item for a search. |

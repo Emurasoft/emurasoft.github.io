@@ -22,7 +22,7 @@ Specifies the file name including the full path of the TSV file.
 
 `bAppend`
 
-Specifies whether the method imports a file and appends the filters to the existing filters. The False is assumed if omitted.
+Specifies whether the method imports a file and appends the filters to the existing filters. If omitted, False is assumed.
 
 ## Examples
 

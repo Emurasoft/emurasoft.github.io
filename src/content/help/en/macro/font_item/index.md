@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Bold`](bold) | True if the font is formatted as Bold. |
 | [`Italic`](italic) | True if the font is formatted as Italic. |

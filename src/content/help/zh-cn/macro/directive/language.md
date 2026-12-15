@@ -1,6 +1,6 @@
 # \#language 指令 (脚本指令)
 
-指定要使用的脚本语言。通过指定这个，你就可以使用 JavaScript 和 VBScript 之外的 ActiveScript 语言。这个指令必须在脚本的第一行，即主代码上面指定。
+指定要使用的脚本语言。通过此指令，可以使用 JavaScript 和 VBScript 以外的 ActiveScript 语言。此指令必须在脚本最前面的几行 (主代码之前) 指定。
 
 ```
 #language = "_ScriptName_"

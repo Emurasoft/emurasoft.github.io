@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`List`](list) | [KeyboardList コレクション](../keyboard_list/index) を取得します。 |
 

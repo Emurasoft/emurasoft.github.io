@@ -4,14 +4,14 @@ CharacterRanges 컬렉션은 [`CharacterRange` 개체](../character_range/index)
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`Count`](count) | 항목 수를 검색합니다. |
 | [`Item`](item) | 지정된 인덱스의 [`CharacterRange` 개체](../character_range/index)를 검색합니다. |
 
 ## 메서드
 
-|  |  |
+| 메서드 | 설명 |
 | --- | --- |
 | [`AddCharacterRange`](add_character_range) | 문자 범위를 추가합니다. |
 | [`AddString`](add_string) | 문자열을 추가합니다. |

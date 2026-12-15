@@ -1,8 +1,6 @@
 # DrawSeparatingLines Property (PrintProp Object)
 
-Corresponds to the **Draw**
-**Separating Lines** check box in the
-[**Print** page](../../dlg/properties/print/index) of Configuration Properties.
+Corresponds to the **Draw separating lines** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

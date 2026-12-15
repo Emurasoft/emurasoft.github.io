@@ -15,3 +15,7 @@ reg.Flags = n;
 n = reg.Flags
 reg.Flags = n
 ```
+
+## Version
+
+Supported on EmEditor Professional Version 26.1 or later.

@@ -2,7 +2,7 @@
 
 ## 속성
 
-|  |  |
+| 속성 | 설명 |
 | --- | --- |
 | [`AutoIndent`](auto_indent) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **자동 들여쓰기 활성화** 체크 박스에 해당합니다. |
 | [`Begin`](begin) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **들여쓰기 시작** 텍스트 상자에 해당합니다. |

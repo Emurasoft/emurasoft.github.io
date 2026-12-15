@@ -2,7 +2,7 @@
 
 ## 속성
 
-|     |     |
+| 속성 | 설명 |
 | --- | --- |
 | [`ForegroundWindow`](foreground_window) | 현재 전경 창을 검색합니다. |
 | [`KeepRunning`](keep_running) | V8을 사용하는 동안 매크로를 계속 실행할지를 나타내는 플래그를 검색하거나 설정합니다. |
@@ -10,7 +10,7 @@
 
 ## 메서드
 
-|     |     |
+| 메서드 | 설명 |
 | --- | --- |
 | [`CreateFolder`](create_folder) | 폴더를 만듭니다. |
 | [`DeleteFile`](delete_file) | 지정한 하나 이상의 파일을 삭제합니다. |

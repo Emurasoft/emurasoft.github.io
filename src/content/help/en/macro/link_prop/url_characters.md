@@ -1,8 +1,6 @@
 # URLCharacters Property (LinkProp Object)
 
-Corresponds to the **Recognize**
-**These Characters** text box in the
-[**Link** page](../../dlg/properties/link/index) of Configuration Properties.
+Corresponds to the **Recognize these characters** text box in the [**Link** page](../../dlg/properties/link/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

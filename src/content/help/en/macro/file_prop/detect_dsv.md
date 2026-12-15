@@ -1,7 +1,6 @@
 # DetectDSV Property (FileProp Object)
 
-Corresponds to the third CSV format in the **CSV files to detect** list box in the
-[**File** page](../../dlg/properties/file/index) of Configuration Properties.
+Corresponds to the third CSV format in the **CSV files to detect** list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
 ### \[JavaScript\]
 

@@ -25,7 +25,7 @@ object.WrapMode = nMode
 |     |     |
 | --- | --- |
 | eeWrapNone | 不換行。 |
-| eeWrapByChar | 按指定字元長度 (字節數) 換行。字元長度能在 [**標準行邊距** 文字方塊](../../dlg/properties/general/index) 或 [**引用行邊距** 文字方塊](../../dlg/properties/general/index) 中指定。 |
+| eeWrapByChar | 按指定字元長度 (位元組數) 換行。字元長度能在 [**標準行邊界** 文字方塊](../../dlg/properties/general/index) 或 [**引用行邊界** 文字方塊](../../dlg/properties/general/index) 中指定。 |
 | eeWrapByWindow | 按視窗寬度換行。如果視窗的大小被重新調整，換行的位置也會被調整。 |
 | eeWrapByPage | 按列印的頁面寬度換行。 |
 
@@ -35,4 +35,4 @@ object.WrapMode = nMode
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

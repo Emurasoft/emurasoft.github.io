@@ -1,6 +1,6 @@
 # LineSpace 屬性 (PrintProp 對象)
 
-與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **行距** 文字方塊相對應。
+與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **行間距** 文字方塊相對應。
 
 ### \[JavaScript\]
 
@@ -22,4 +22,4 @@ object.LineSpace = n
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

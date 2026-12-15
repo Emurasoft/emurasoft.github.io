@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`Kinsoku`](kinsoku) | 設定のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の \[禁則処理を行う\] チェック ボックスに相当します。 |
 | [`KinsokuBegin`](kinsoku_begin) | 設定のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の \[行頭禁則文字\] テキスト ボックスに相当します。 |

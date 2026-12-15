@@ -1,7 +1,6 @@
 # ShowFullPath Property (FileProp Object)
 
-Corresponds to the **Show**
-**File Name with Full Path** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties.
+Corresponds to the **Show the file name with the full path** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
