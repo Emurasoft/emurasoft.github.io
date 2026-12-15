@@ -7,15 +7,15 @@ Corresponds to the **Enable**
 ### \[JavaScript\]
 
 ```javascript
-str = object.WordWrapAfterMarks;
-object.WordWrapAfterMarks = str;
+b = object.WordWrapAfterMarks;
+object.WordWrapAfterMarks = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-str = object.WordWrapAfterMarks
-object.WordWrapAfterMarks = str
+b = object.WordWrapAfterMarks
+object.WordWrapAfterMarks = b
 ```
 
 ## Version

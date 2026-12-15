@@ -14,6 +14,10 @@ cfg = document.Config;
 Set cfg = document.Config
 ```
 
+## 備註
+
+此屬性檢索使用中文檔的組態。
+
 ## 版本
 
 支持 EmEditor 7.00 或之後的版本。

@@ -1,19 +1,19 @@
 # Max プロパティ (CharacterRange オブジェクト)
 
-オブジェクトの文字の最大値を指定します。
+オブジェクトの文字の最大値を Unicode コード ポイントで指定します。
 
 ### \[JavaScript\]
 
 ```javascript
-c = obj.Max;
-obj.Max = c;
+c = item.Max;
+item.Max = c;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-c = obj.Max;
-obj.Max = c;
+c = item.Max
+item.Max = c
 ```
 
 ## バージョン

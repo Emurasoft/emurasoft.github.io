@@ -14,6 +14,10 @@ cfg = document.Config;
 Set cfg = document.Config
 ```
 
+## 참고
+
+이 속성은 활성 문서의 구성을 검색합니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

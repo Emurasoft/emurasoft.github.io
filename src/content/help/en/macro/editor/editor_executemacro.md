@@ -5,13 +5,13 @@ Executes a specified macro.
 ### \[JavaScript\]
 
 ```javascript
-nResult = editor.ExecuteMacro( strMacroFileName, nFlags );
+editor.ExecuteMacro( strMacroFileName, nFlags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nResult = editor.ExecuteMacro( strMacroFileName, nFlags )
+editor.ExecuteMacro( strMacroFileName, nFlags )
 ```
 
 ## Parameters

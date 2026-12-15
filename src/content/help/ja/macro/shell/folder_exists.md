@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-shell.FolderExists( strFolder );
+b = shell.FolderExists( strFolder );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.FolderExists strFolder
+b = shell.FolderExists( strFolder )
 ```
 
 ## パラメーター
@@ -25,13 +25,13 @@ shell.FolderExists strFolder
 ### \[JavaScript\]
 
 ```javascript
-b = shell.FolderExists( "C:\\\\Test\\\\folder" );
+b = shell.FolderExists( "C:\\Test\\folder" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = shell.FolderExists( "C:\\Test\\folder" )
+b = shell.FolderExists( "C:\Test\folder" )
 ```
 
 ## バージョン

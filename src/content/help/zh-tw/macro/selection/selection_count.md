@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-NumOfLines = document.selection.Count;
+NumOfSelections = document.selection.Count;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-NumOfLines = document.selection.Count
+NumOfSelections = document.selection.Count
 ```
 
 ## 版本

@@ -3,7 +3,7 @@
 도구 모음 버튼에 사용할 아이콘을 지정합니다. 이 지시문은 스크립트의 첫 부분, 주 코드보다 위에 지정해야 합니다.
 
 ```
-#icon = " _filename_", _index_
+#icon = "_filename_", _index_
 ```
 
 ## 매개 변수
@@ -21,7 +21,7 @@
 계산기(calc.exe)의 아이콘을 사용합니다.
 
 ```
-#icon = "C:\\WINDOWS\\system32\\calc.exe",0
+#icon = "C:\WINDOWS\system32\calc.exe",0
 ```
 
 ## 버전

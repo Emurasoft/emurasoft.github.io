@@ -1,4 +1,4 @@
-# List 屬性 (Keyboard 對象)
+# List 屬性 (KeyboardProp 對象)
 
 檢索 [`KeyboardList` 集合](../keyboard_list/index)。
 
@@ -11,7 +11,7 @@ list = object.List;
 ### \[VBScript\]
 
 ```vbscript
-list = object.List
+Set list = object.List
 ```
 
 ## 版本

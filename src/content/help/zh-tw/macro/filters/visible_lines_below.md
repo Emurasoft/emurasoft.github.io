@@ -16,6 +16,10 @@ n = list.VisibleLinesBelow
 list.VisibleLinesBelow = n
 ```
 
+## 備註
+
+值必須是 0 到 20。
+
 ## 版本
 
 支持 EmEditor 16.2 或之後的版本。

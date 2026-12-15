@@ -11,7 +11,7 @@ wnd = shell.FindWindow( strClass, strCaption );
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.FindWindow( strClass, strCaption )
+Set wnd = shell.FindWindow( strClass, strCaption )
 ```
 
 ## パラメーター
@@ -23,6 +23,10 @@ wnd = shell.FindWindow( strClass, strCaption )
 `strCaption`
 
 ウィンドウ名 （タイトル） を指定します。 このパラメーターが空なら、すべてのウィンドウ名が一致します。
+
+## 解説
+
+一致するウィンドウがない場合、このメソッドは null (VBScript では Nothing) を返します。
 
 ## 例
 
@@ -36,7 +40,7 @@ wnd.SetForeground();
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.FindWindow( "", "Calculator" )
+Set wnd = shell.FindWindow( "", "Calculator" )
 wnd.SetForeground
 ```
 

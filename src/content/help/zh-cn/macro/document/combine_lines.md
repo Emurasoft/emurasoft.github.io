@@ -5,24 +5,24 @@
 ### \[JavaScript\]
 
 ```javascript
-nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale );
+nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, nFlags, strLocale );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale )
+nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, nFlags, strLocale )
 ```
 
 ## 参数
 
-`strColumns`
+`strColumnsToInspect`
 
 指定一个字符串，该字符串包含用逗号分隔的，以 1 为基准的索引的列。例如，"1,3,5" 表示列 1，3，和 5。指定的列会被检查是否有重复。
 
 `strColumnsToCombine`
 
-指定一个字符串，该字符串包含用逗号分隔的，以 1 为基准的索引的列。例如，"1,3,5" 表示列 1，3，和 5。指定的列会被合并。
+指定一个字符串，该字符串包含用逗号分隔的，以 1 为基准的索引的列。例如，"1,3,5" 表示列 1，3，和 5。指定的列会被合并。这些列不能包含 `strColumnsToInspect` 中指定的任何列。
 
 `strInsert`
 
@@ -51,7 +51,7 @@ option: 从下表中选择一种排序选项：
 | V | 反向排序。 |
 | W | 按字数排序字符串。 |
 
-(+/-)：从下表中选择一种排序选项：
+(+/-)：从下表中选择一种排序选项。对于 R 和 V，省略此字段：
 
 |     |     |
 | --- | --- |

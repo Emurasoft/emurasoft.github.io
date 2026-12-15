@@ -5,7 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-n Mode = object.LineColumnMode;
+nMode = object.LineColumnMode;
 object.LineColumnMode = nMode;
 ```
 
@@ -28,6 +28,10 @@ object.LineColumnMode = nMode
 | eeLineColumnLogicalA | 用真正的逻辑行号来计算行号和列位置。行号与列位置不取决于换行方式。一个全角字符被计为 2 列。一个制表符字符被计为 1 个字符。 |
 | eeLineColumnLogicalW | 用真正的逻辑行行号来计算行号和列位置。行号与列位置不取决于换行方式。一个全角字符被计为 1 列。一个制表符字符被计为 1 个字符。 |
 | eeLineColumnTabA | 用真正的逻辑行行号来计算行号和列位置。行号与列位置不取决于换行方式。一个全角字符被计为 2 列。当计数一个制表符字符时，就当它是用空格代替的。 |
+
+## 备注
+
+如果 `nMode` 不是上述值之一，会出现错误。
 
 ## 版本
 

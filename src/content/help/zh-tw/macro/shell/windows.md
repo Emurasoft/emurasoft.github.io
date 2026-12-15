@@ -1,6 +1,6 @@
 # windows 屬性 (Shell 對象)
 
-返回頂層視窗集合。
+返回頂層 [Windows 集合](../windows/index)。
 
 ### \[JavaScript\]
 
@@ -11,7 +11,7 @@ wnds = shell.windows;
 ### \[VBScript\]
 
 ```vbscript
-wnds = shell.windows
+Set wnds = shell.windows
 ```
 
 ## 版本

@@ -41,7 +41,7 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 ## 返回值
 
-返回值為負值如果發生錯誤的話。否則，如果指定了 eePluginExecuteCommand，則返回值為0。如果指定了 eePluginUserMessage，則返回值的含義取決于每個外掛程式。如果指定了eePluginQueryStatus，則該方法會返回以下值的組合。
+如果找不到外掛程式或無法運行外掛程式，會發生錯誤。否則，如果指定了 eePluginExecuteCommand，則返回值為0。如果指定了 eePluginUserMessage，則返回值的含義取決于每個外掛程式。如果指定了eePluginQueryStatus，則該方法會返回以下值的組合。
 
 |     |     |
 | --- | --- |
@@ -54,7 +54,7 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 ```javascript
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 0, "<${1:p}>${2:${SelText}}</$1>$0" );
-editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 1, "General\\\\Date");
+editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 1, "General\\Date");
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 2, "/General/Date" );
 ```
 

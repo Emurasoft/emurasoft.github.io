@@ -31,7 +31,7 @@ Returns a [Matches collection](../matches/index) if the specified string contain
 ```javascript
 re = editor.regex;
 re.Engine = eeExFindRegexOnigmo;
-re.Pattern = "[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\\.[A-Z]{2,}";
+re.Pattern = "[A-Z0-9.%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}";
 re.IgnoreCase = true;
 re.OnlyWord = false;
 matches = re.Find( "The email address is john@test.com." );
@@ -46,7 +46,7 @@ alert( "Found: FirstIndex = " + match.FirstIndex + " , Length = " + match.Length
 ```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
-re.Pattern = "[A-Z0-9.\%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}"
+re.Pattern = "[A-Z0-9.%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}"
 re.IgnoreCase = True
 re.OnlyWord = False
 Set matches = re.Find( "The email address is john@test.com." )

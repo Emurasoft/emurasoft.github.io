@@ -1,6 +1,6 @@
 # HighlightCharRef 속성 (HighlightProp 개체)
 
-구성 속성의 [**강조 표시 (2)** 페이지](../../dlg/properties/highlight2/index)에 있는 **HTML/XML 문자 참조와 UCN 강조 표시** 체크 박스에 해당합니다.
+구성 속성의 [**링크** 페이지](../../dlg/properties/link/index)에 있는 **활성 문자열** 목록 상자의 **HTML 문자 참조** 항목에 해당합니다. 이 속성은 유니버설 문자 이름(UCN)에는 영향을 주지 않습니다.
 
 ### \[JavaScript\]
 

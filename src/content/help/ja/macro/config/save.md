@@ -20,4 +20,6 @@ object.Save [ strName ]
 
 オプションです。保存する設定名を指定します。省略する場合は設定名は変更されません。
 
+## バージョン
+
 EmEditor Professional Version 7.00 以上で利用できます。

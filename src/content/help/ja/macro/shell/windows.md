@@ -1,6 +1,6 @@
 # Windows プロパティ (Shell オブジェクト)
 
-トップ レベルの Windows コレクションを返します。
+トップ レベルの [Windows コレクション](../windows/index) を返します。
 
 ### \[JavaScript\]
 
@@ -11,7 +11,7 @@ wnds = shell.windows;
 ### \[VBScript\]
 
 ```vbscript
-wnds = shell.windows
+Set wnds = shell.windows
 ```
 
 ## バージョン

@@ -11,7 +11,7 @@ document.selection.InsertDate( nFlags );
 ### \[VBScript\]
 
 ```vbscript
-document.selection.InsertDate [ nFlags ]
+document.selection.InsertDate nFlags
 ```
 
 ## 引数
@@ -24,6 +24,10 @@ document.selection.InsertDate [ nFlags ]
 | --- | --- |
 | eeDateTimeDate | 時刻、日付の順番に挿入します。時刻、日付の形式は、コントロール パネルの短い形式で指定します。 |
 | eeDateDateTime | 日付、時刻の順番に挿入します。時刻、日付の形式は、コントロール パネルの短い形式で指定します。 |
+
+## 解説
+
+時刻と日付の形式は、 \[カスタマイズ\] ダイアログ ボックスの [\[形式\] ページ](../../dlg/customize/format/index) で設定できます。 \[システムの形式を使用する\] チェック ボックスがオンの場合は、Windows で設定された形式が使用されます。
 
 ## バージョン
 

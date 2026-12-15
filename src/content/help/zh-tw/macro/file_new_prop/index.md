@@ -10,7 +10,7 @@
 | [SetInitialFolder](set_initial_folder) | 與 [**新增檔案詳細信息** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **設置初始資料夾** 核取方塊相對應。 |
 | [TemplateFile](template_file) | 與 [**新增檔案詳細信息** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **模板檔案** 文字方塊相對應。 |
 | [UnicodeSignature](unicode_signature) | 與 [**新增檔案詳細信息** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **添加一個 Unicode 簽名 (BOM)** 核取方塊相對應。 |
-| [UseTemplate](use_template) | 與 [**新增檔案詳細信息** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **使用模板** 文字方塊相對應。 |
+| [UseTemplate](use_template) | 與 [**新增檔案詳細信息** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **使用模板** 核取方塊相對應。 |
 
 ## 版本
 
@@ -20,7 +20,6 @@
 :hidden:
 :maxdepth: 1
 encoding
-font_category
 initial_folder
 return_method
 set_initial_folder

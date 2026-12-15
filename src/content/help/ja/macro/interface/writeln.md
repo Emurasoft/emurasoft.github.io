@@ -18,7 +18,7 @@ Interface.writeln str
 
 `str`
 
-Specifies the string to be passed.
+渡す文字列を指定します。
 
 ## 例
 

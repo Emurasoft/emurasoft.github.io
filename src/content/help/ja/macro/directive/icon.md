@@ -21,7 +21,7 @@
 電卓 (calc.exe) のアイコンを使用します。
 
 ```
-#icon = "C:\\WINDOWS\\system32\\calc.exe",0
+#icon = "C:\WINDOWS\system32\calc.exe",0
 ```
 
 ## バージョン

@@ -11,7 +11,7 @@ document.ConvertCsv( iDestMode, nFlags, strSepPos );
 ### \[VBScript\]
 
 ```vbscript
-document.ConvertCsv( iDestMode, nFlags, strSepPos );
+document.ConvertCsv iDestMode, nFlags, strSepPos
 ```
 
 ## 參數
@@ -31,7 +31,7 @@ document.ConvertCsv( iDestMode, nFlags, strSepPos );
 | eeCsvTruncateUnfit | 截斷字串如果字串長於欄寬。 |
 | eeCsvPromptInvalid | 發出警告如果偵測到無效格式。 |
 
-`strSepCount`
+`strSepPos`
 
 如果目前的文檔是非 CSV 文檔，並且要將目前的固定欄寬的文檔轉換為 CSV 文檔，則此字串指定分隔符號之間的寬度，以逗號分隔。例如，「10，8」 表示 2 個以 10 和 8 個半形字元分隔的分隔符號。如果目前的文檔是 CSV 文檔，則忽略此參數。
 

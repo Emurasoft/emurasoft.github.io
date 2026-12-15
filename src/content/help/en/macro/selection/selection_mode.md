@@ -54,8 +54,7 @@ case eeModeBox:
 alert( "Vertical selection mode.");
 break;
 }
-if( nMode & eeModeKeyboard )  alert( "And also the keyboard
-selection mode." );
+if( nMode & eeModeKeyboard )  alert( "And also the keyboard selection mode." );
 ```
 
 ### \[VBScript\]

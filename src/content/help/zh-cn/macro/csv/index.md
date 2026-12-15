@@ -19,6 +19,10 @@
 | [`RowHeading`](row_heading) | 与在自定义对话框中 [**CSV 格式** 页面](../../dlg/customize/csv/index) 上的 **行标题** 文本框对应。 |
 | [`Title`](title) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **工具栏按钮标题** 文本框对应。 |
 
+## 备注
+
+只有将集合分配给 Editor 对象的 [`CsvList` 属性](../editor/csv_list) 时（例如 `editor.CsvList = csvs;`），对 `Csv` 对象属性所做的更改才会被保存。
+
 ## 版本
 
 支持 EmEditor 15.2 或之后的版本。

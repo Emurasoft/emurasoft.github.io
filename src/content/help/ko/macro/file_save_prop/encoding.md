@@ -16,6 +16,13 @@ n = object.Encoding
 object.Encoding = n
 ```
 
+## 매개 변수
+
+`n`
+
+**[인코딩 상수](../const/const_encoding)**에서 선택하거나
+Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 사용할 수 없는 인코딩을 지정하면 오류가 발생합니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

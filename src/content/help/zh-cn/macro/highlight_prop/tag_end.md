@@ -16,6 +16,10 @@ str = object.TagEnd
 object.TagEnd = str
 ```
 
+## 备注
+
+仅使用字符串的第一个字符。
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

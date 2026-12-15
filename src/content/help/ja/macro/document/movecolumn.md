@@ -30,12 +30,12 @@ document.MoveColumn iColumn, iColumn2, iColumnTo [ , nFlags ]
 
 `nFlags`
 
-次の値のいずれかを指定することができます。
+次の値のいずれかを指定することができます。省略すると、eeColumnMove が使用されます。
 
 | 値 | 意味 |
 | --- | --- |
-| eeColumnMove | `iColumn1` から `iCollumn2` までの列を `iColumnTo` の前に移動します。 |
-| eeColumnCopy | `iColumn1` から `iCollumn2` までの列を `iColumnTo` の前にコピーします。 |
+| eeColumnMove | `iColumn1` から `iColumn2` までの列を `iColumnTo` の前に移動します。 |
+| eeColumnCopy | `iColumn1` から `iColumn2` までの列を `iColumnTo` の前にコピーします。 |
 
 ## 例
 

@@ -18,7 +18,7 @@ document.selection.Copy nFlags
 
 `nFlags`
 
-次の値の組み合わせになります。
+次の値のいずれかを指定します。
 
 |     |     |
 | --- | --- |

@@ -30,7 +30,7 @@ popupmenu.Add strText, id, flags
 
 |     |     |
 | --- | --- |
-| eeMenuChecked | 把一个选中标记放在菜单项目旁。Places a check mark next to the menu item. |
+| eeMenuChecked | 把一个选中标记放在菜单项目旁。 |
 | eeMenuGrayed | 禁用菜单项目并且让它变为灰色，这样就不能选择它。 |
 | eeMenuSeparator | 画一条水平分隔线。这个标志不能与其他标志合用。 |
 

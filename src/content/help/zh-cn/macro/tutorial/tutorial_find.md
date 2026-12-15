@@ -1,6 +1,6 @@
-# 在文件中查找 (教程)
+# 查找字符串 (教程)
 
-要在文件中查找，添加第八行到我们所示范的宏中:
+要查找字符串，添加第八行到我们所示范的宏中:
 
 ### \[JavaScript\]
 
@@ -24,7 +24,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 document.selection.CharLeft False, 12
 document.selection.DeleteLeft 15
 document.selection.CharRight True, 9
-document.selection.ChangeCase eeCaseLowerCase
+document.selection.ChangeCase eeCaseUpperCase
 If document.selection.Find( "Em", eeFindPrevious ) Then alert "Found!"
 ```
 保存该宏并在一个新的 EmEditor 窗口中运行它。现在 "Em" 被搜索并且出现显示有 "Found!" 的消息框。
@@ -46,7 +46,7 @@ Error("Cannot find xx");
 ### \[VBScript\]
 
 ```vbscript
-If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise
+If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise _
 vbObjectError + 1, "Find Error", "Cannot find xx"
 ```
 

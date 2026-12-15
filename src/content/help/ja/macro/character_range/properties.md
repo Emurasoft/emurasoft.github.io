@@ -5,15 +5,15 @@
 ### \[JavaScript\]
 
 ```javascript
-s = obj.Properties;
-obj.Properties = s;
+s = item.Properties;
+item.Properties = s;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-s = obj.Properties;
-obj.Properties = s;
+s = item.Properties
+item.Properties = s
 ```
 
 ## バージョン

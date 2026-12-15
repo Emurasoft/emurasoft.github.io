@@ -5,20 +5,20 @@ EmEditor の設定に応じて、レジストリまたは INI ファイルに、
 ### \[JavaScript\]
 
 ```javascript
-editor.WriteProfileString( nKey, strConfig, strEntry, strData );
+editor.WriteProfileString( nKey, strConfig, strEntry, strData [ , nType ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.WriteProfileString nKey, strConfig, strEntry, strData
+editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 ```
 
 ## パラメーター
 
 `nKey`
 
-以下の値のいずれかを指定して、キーを指定します。eeRegConfig および eeRegEmEditorPlugin には pszConfig パラメーターが必要です。
+以下の値のいずれかを指定して、キーを指定します。eeRegConfig、eeRegEmEditorPlugins、eeRegEmEditorUsers には、キーを指定するための `strConfig` パラメーターが必要です。
 
 |     |     |
 | --- | --- |
@@ -32,11 +32,11 @@ editor.WriteProfileString nKey, strConfig, strEntry, strData
 
 `strConfig`
 
-eeRegConfig、eeRegEmEditorPlugin または eeRegEmEditorUsers が選択されたとき、キーを指定するための追加の文字列を指定します。
+eeRegConfig、eeRegEmEditorPlugins または eeRegEmEditorUsers が選択されたとき、キーを指定するための追加の文字列を指定します。
 
 `strEntry`
 
-取得する値の名前を指定します。
+保存する値の名前を指定します。
 
 `strData`
 
@@ -44,7 +44,7 @@ eeRegConfig、eeRegEmEditorPlugin または eeRegEmEditorUsers が選択され�
 
 `nType`
 
-データ タイプを指定します。これは 0 または次の値を指定することができます。0 を指定するか省略すると、普通の文字列を指定することになります。
+データ タイプを指定します。これは 0 または次の値を指定することができます。0 を指定するか省略すると、普通の文字列を指定することになります。その他の値を指定すると、エラーが発生します。
 
 |     |     |
 | --- | --- |

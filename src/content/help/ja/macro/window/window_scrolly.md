@@ -1,17 +1,19 @@
 # scrollY プロパティ (Window オブジェクト)
 
-スクロール バーの垂直方向の位置を 1 から始まる整数で返します。
+スクロール バーの垂直方向の位置を 1 から始まる整数で返すか、または設定します。
 
 ### \[JavaScript\]
 
 ```javascript
 yPos = scrollY;
+scrollY = yPos;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 yPos = scrollY
+scrollY = yPos
 ```
 
 ## バージョン

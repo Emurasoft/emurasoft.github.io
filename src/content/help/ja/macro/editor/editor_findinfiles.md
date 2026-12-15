@@ -11,7 +11,7 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesTo
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.FindInFiles strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ]
+nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] )
 ```
 
 ## パラメーター
@@ -80,6 +80,7 @@ Windows で使用されるエンコードを指定します。0 を指定する�
 | eeExFindRegexBoost | 正規表現エンジンとして Boost.Regex を使用します。 |
 | eeExFindRegexOnigmo | 正規表現エンジンとして Onigmo を使用し、Ruby 構文を使用します。 |
 | eeExFindRegexOnigmoPerl | 正規表現エンジンとして Onigmo を使用し、Perl 構文を使用します。 |
+| eeExFindSeparateCRLF | CR と LF を区別します。 |
 
 `nLimit`
 

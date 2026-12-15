@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.MsgBox( message, message2, flags );
+id = popupmenu.MsgBox( strMessage, strMessage2, flags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.MsgBox( message, message2, flags )
+id = popupmenu.MsgBox( strMessage, strMessage2, flags )
 ```
 
 ## 參數
@@ -36,6 +36,14 @@ id = popupmenu.MsgBox( message, message2, flags )
 | eeIconStop | 對話方塊中出現一個停止標志圖示。 |
 | eeIconExclamation | 對話方塊中出現一個感嘆號圖示。 |
 | eeIconInformation | 對話方塊中出現一個由圓圈中的小寫字母 i 組成的圖示。 |
+
+## 返回值
+
+返回所選按鈕、選項按鈕或命令連結的識別項。如果選擇了 **取消** 按鈕，或者功能表沒有項目，則返回 0。
+
+## 備註
+
+第一個以 eeMenuChecked 添加的項目會成為預設按鈕，或最初選取的選項按鈕。如果使用者選取了 **停止巨集** 核取方塊，巨集會停止。
 
 ## 範例
 

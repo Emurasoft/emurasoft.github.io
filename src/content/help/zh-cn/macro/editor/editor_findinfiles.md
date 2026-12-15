@@ -11,7 +11,7 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesTo
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.FindInFiles strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ]
+nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] )
 ```
 
 ## 参数
@@ -39,6 +39,7 @@ nFound = editor.FindInFiles strFind, strPath, nFlags, [ nEncoding, [ strFilesToI
 | eeFindReplaceIgnoreFiles | 忽略由 `strFilesToIgnore` 指定的文件或文件夹。 |
 | eeFindReplaceOnlyWord | 匹配整个单词。 |
 | eeFindReplaceRegExp | 使用正则表达式。不能与 eeFindReplaceEscSeq 联用。 |
+| eeFindSaveHistory | 为重复搜索保存搜索过的字符串。 |
 | eeOpenDetectAll | 检测所有编码。 |
 | eeOpenDetectCharset | 检测 HTML/XML 字符集。 |
 | eeOpenDetectUnicode | 检测 Unicode 签名 (BOM)。 |
@@ -76,6 +77,7 @@ nFound = editor.FindInFiles strFind, strPath, nFlags, [ nEncoding, [ strFilesToI
 | eeExFindRegexBoost | 使用 Boost.Regex 作为正则表达式引擎。 |
 | eeExFindRegexOnigmo | 使用 Onigmo 作为正则表达式引擎，Ruby 语法。 |
 | eeExFindRegexOnigmoPerl | 使用 Onigmo 作为正则表达式引擎，Perl 语法。 |
+| eeExFindSeparateCRLF | 将 CR 和 LF 分开处理。 |
 
 `nLimit`
 

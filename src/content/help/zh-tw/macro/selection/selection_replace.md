@@ -22,7 +22,7 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 
 `strReplace`
 
-Specifies a string to replace with.
+指定要取代為的字串。
 
 `nFlags`
 
@@ -57,6 +57,7 @@ Specifies a string to replace with.
 | eeExFindFuzzy | 使用模糊比對。 |
 | eeExFindInsertColumn | 為抽出的列創建新的 CSV 欄。必須在 nFlags 中指定 eeFindExtract。新欄將插入在原始欄的右側。 |
 | eeExFindLookaround | 只在選區內進行規則運算式搜索時用環顧。 |
+| eeExFindNoOverlap | 尋找下一個或上一個符合項時，排除重疊字串。 |
 | eeExFindNumberRange | 符合 [數字範圍運算式](../../howto/search/number_range_syntax)。此標志不能與 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 合用。 |
 | eeExFindRegexBoost | 把 Boost.Regex 作為規則運算式引擎。不能與 eeExFindRegexOnigmo 或 eeExFindRegexOnigmoPerl 聯用。 |
 | eeExFindRegexOnigmo | 把 Onigmo 作為規則運算式引擎，Ruby 語法。 |

@@ -16,7 +16,7 @@ b = document.CellMode
 document.CellMode = b
 ```
 
-## 范例
+## 範例
 
 ### \[JavaScript\]
 

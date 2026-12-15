@@ -20,6 +20,10 @@ list.Export strFileName
 
 指定包括 TSV 文件的完整路径的文件名。
 
+## 备注
+
+该文件包含每个筛选的 Enabled、Value、Column、Flags、Begin 和 End 属性。不会导出 ExFlags 和 Replace 属性。如果集合为空，会出现错误。
+
 ## 示例
 
 ### \[JavaScript\]
@@ -36,7 +40,7 @@ filters.Export( "E:\\Test\\filter.tsv" );
 ```vbscript
 Set filters = document.filters
 If filters.Count > 0 Then
-filters.Export "E:\\Test\\filter.tsv"
+filters.Export "E:\Test\filter.tsv"
 End If
 ```
 

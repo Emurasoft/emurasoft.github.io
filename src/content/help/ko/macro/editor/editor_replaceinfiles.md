@@ -11,7 +11,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.ReplaceInFiles strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ]
+nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
 ```
 
 ## 매개 변수
@@ -40,6 +40,7 @@ nFound = editor.ReplaceInFiles strFind, strReplace, strPath, nFlags, [ nEncoding
 | eeFindReplaceIgnoreFiles | `strFilesToIgnore`로 지정한 파일 또는 폴더를 무시합니다. |
 | eeFindReplaceOnlyWord | 단어 단위로만 검색합니다. |
 | eeFindReplaceRegExp | 정규식을 사용합니다. eeFindReplaceEscSeq와 함께 사용할 수 없습니다. |
+| eeFindSaveHistory | 반복 검색을 위해 검색한 문자열을 저장합니다. |
 | eeOpenDetectAll | 모든 인코딩을 감지합니다. |
 | eeOpenDetectCharset | HTML/XML 문자 집합을 감지합니다. |
 | eeOpenDetectUnicode | 유니코드 서명(BOM)을 감지합니다. |
@@ -71,6 +72,7 @@ Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0�
 | eeExFindRegexBoost | 정규식 엔진으로 Boost.Regex를 사용합니다. |
 | eeExFindRegexOnigmo | 정규식 엔진으로 Onigmo를 사용하며 Ruby 구문을 사용합니다. |
 | eeExFindRegexOnigmoPerl | 정규식 엔진으로 Onigmo를 사용하며 Perl 구문을 사용합니다. |
+| eeExFindSeparateCRLF | CR과 LF를 별도로 처리합니다. |
 
 `nLimit`
 

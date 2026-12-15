@@ -12,9 +12,13 @@ obj.CharacterRanges = ranges;
 ### \[VBScript\]
 
 ```vbscript
-ranges = obj.CharacterRanges
+Set ranges = obj.CharacterRanges
 obj.CharacterRanges = ranges
 ```
+
+## 참고
+
+설정하는 값은 [`CharacterRanges` 컬렉션](../character_ranges/index)이어야 합니다. 그렇지 않으면 오류가 발생합니다.
 
 ## 버전
 

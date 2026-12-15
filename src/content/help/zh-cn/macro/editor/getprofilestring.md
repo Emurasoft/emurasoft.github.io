@@ -1,6 +1,6 @@
 # GetProfileString 方法 (Editor 对象)
 
-按 EmEidtor 的设定，从注册表或一个 INI 文件上检索指定项目的字符串值。
+按 EmEditor 的设定，从注册表或一个 INI 文件上检索指定项目的字符串值。
 
 ### \[JavaScript\]
 
@@ -18,8 +18,8 @@ str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault )
 
 `nKey`
 
-用下列值之一来指定一个键值。eeRegConfig
-和 eeRegEmEditorPlugin 需要 `pszConfig` 参数来指定键值。
+用下列值之一来指定一个键值。eeRegConfig、
+eeRegEmEditorPlugins 和 eeRegEmEditorUsers 需要 `strConfig` 参数来指定键值。
 
 |     |     |
 | --- | --- |
@@ -33,7 +33,7 @@ str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault )
 
 `strConfig`
 
-用一个额外的字符串来指定键值当 eeRegConfig，eeRegEmEditorPlugin，或 eeRegEmEditorUsers 被选择时。
+用一个额外的字符串来指定键值当 eeRegConfig，eeRegEmEditorPlugins，或 eeRegEmEditorUsers 被选择时。
 
 `strEntry`
 
@@ -42,6 +42,22 @@ str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault )
 `strDefault`
 
 指定默认值假如没有找到或不能检索该值。
+
+## 示例
+
+此示例说明如何检索 64 位整数值。
+
+### \[JavaScript\]
+
+```javascript
+nHigh = 0;
+nLow = 0;
+s = editor.GetProfileString( eeRegCommon, "", "FindFlag", "0" );
+if( s.length == 18 && s.substr( 0, 2 ) == "0x" ) {
+nHigh = parseInt( s.substr( 2, 8 ), 16 );
+nLow = parseInt( s.substr( 10, 8 ), 16 );
+}
+```
 
 ## 版本
 

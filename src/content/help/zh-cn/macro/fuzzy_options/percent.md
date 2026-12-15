@@ -12,9 +12,13 @@ obj.Percent = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.Percent;
-obj.Percent = n;
+n = obj.Percent
+obj.Percent = n
 ```
+
+## 备注
+
+该值必须是 50 到 100。默认值为 75。
 
 ## 版本
 

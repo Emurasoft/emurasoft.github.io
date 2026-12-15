@@ -34,7 +34,7 @@ nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, 
 
 `bWaitOnReturn`
 
-スクリプトが、プログラムの終了するの待ってから次のステートメントを実行するかどうかを指定するブーリアン型を指定します。このパラメーターは省略できます。
+スクリプトが、プログラムの終了を待ってから次のステートメントを実行するかどうかを指定するブーリアン型を指定します。このパラメーターは省略できます。
 
 `strParameter`
 
@@ -44,19 +44,27 @@ nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, 
 
 初期のディレクトリを指定します。このパラメーターは省略できます。
 
+## 解説
+
+`nWindowStyle` が 0 または省略された場合は、1 が使用されます。 `strCommand` には、文書ファイルや URL を指定することもでき、関連付けられたプログラムで開かれます。プログラムを実行できない場合は、エラーが発生します。
+
 ## 例
 
 ### \[JavaScript\]
 
 ```javascript
-nAttr = shell.Run( "C:\\\\Windows\\\\calc.exe", 1 );
+nAttr = shell.Run( "C:\\Windows\\calc.exe", 1 );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nAttr = shell.Run( "C:\\Test\\file.txt" )
+nAttr = shell.Run( "C:\Test\file.txt" )
 ```
+
+## 戻り値
+
+`bWaitOnReturn` が true の場合は、プログラムの終了コードを返します。 `bWaitOnReturn` が false の場合、戻り値は使用されません。
 
 ## バージョン
 

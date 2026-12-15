@@ -13,7 +13,7 @@ CombineHistory = b;
 
 ```vbscript
 b = CombineHistory
-CombineHistory = b;
+CombineHistory = b
 ```
 
 ## 예시

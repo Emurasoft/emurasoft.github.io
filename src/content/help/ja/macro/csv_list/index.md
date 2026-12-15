@@ -14,9 +14,13 @@ CsvList コレクションは [Csv オブジェクト](../csv/index) のコレ�
 |     |     |
 | --- | --- |
 | [`Add`](add) | アイテムを追加します。 |
-| [`Insert`](insert) | アイテムを追加します。 |
+| [`Insert`](insert) | アイテムを挿入します。 |
 | [`Remove`](remove) | アイテムを削除します。 |
 | [`Reset`](reset) | コレクションをリセットします。 |
+
+## 解説
+
+コレクションに対する変更は、その `Csv` オブジェクトのプロパティに対する変更も含めて、コレクションが Editor オブジェクトの [`CsvList` プロパティ](../editor/csv_list) に代入されたときにだけ保存されます (例: `editor.CsvList = csvs;`)。
 
 ## 例
 

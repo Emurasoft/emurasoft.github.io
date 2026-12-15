@@ -1,6 +1,6 @@
 # Configs プロパティ (Editor オブジェクト)
 
-[Configs コレクション](configs) を返します。
+[Configs コレクション](../configs/index) を返します。
 
 ### \[JavaScript\]
 

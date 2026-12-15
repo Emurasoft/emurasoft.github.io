@@ -6,15 +6,15 @@
 ### \[JavaScript\]
 
 ```javascript
-s = object.IgnoreAfter;
-object.IgnoreAfter = s;
+b = object.RegExp;
+object.RegExp = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-s = object.IgnoreAfter
-object.IgnoreAfter = s
+b = object.RegExp
+object.RegExp = b
 ```
 
 ## バージョン

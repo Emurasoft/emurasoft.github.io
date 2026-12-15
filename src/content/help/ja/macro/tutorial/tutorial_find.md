@@ -24,7 +24,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 document.selection.CharLeft False, 12
 document.selection.DeleteLeft 15
 document.selection.CharRight True, 9
-document.selection.ChangeCase eeCaseLowerCase
+document.selection.ChangeCase eeCaseUpperCase
 If document.selection.Find( "Em", eeFindPrevious ) Then alert "見つかりました！"
 ```
 上記のマクロを保存して別の EmEditor ウィンドウで実行すると、"Em" を検索して選択し、メッセージ ボックスで "見つかりました！"
@@ -50,7 +50,7 @@ Error("Cannot find xx");
 ### \[VBScript\]
 
 ```vbscript
-If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise
+If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise _
 vbObjectError + 1, "Find Error", "Cannot find xx"
 ```
 

@@ -1,7 +1,7 @@
 # DetectTSV プロパティ (FileProp オブジェクト)
 
 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
-\[TSV（タブ区切り）を検出\] チェック ボックスに相当します。
+\[検出するCSV\] リスト ボックスの 2 番目の CSV フォーマットに相当します。
 
 ### \[JavaScript\]
 
@@ -16,6 +16,10 @@ object.DetectTSV = b;
 b = object.DetectTSV
 object.DetectTSV = b
 ```
+
+## 解説
+
+このプロパティは、\[カスタマイズ\] ダイアログ ボックスの [\[CSVフォーマット\] ページ](../../dlg/customize/csv/index)で定義されている 2 番目の CSV フォーマットに適用されます。既定では、2 番目の CSV フォーマットは \[タブ区切り\] です。
 
 ## バージョン
 

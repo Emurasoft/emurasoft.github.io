@@ -29,6 +29,10 @@ object.WrapMode = nMode
 | eeWrapByWindow | 按窗口宽度换行。如果窗口的大小被重新调整，换行的位置也会被调整。 |
 | eeWrapByPage | 按打印的页面宽度换行。 |
 
+## 备注
+
+如果 `nMode` 不是上述值之一，会出现错误。
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

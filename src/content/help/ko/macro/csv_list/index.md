@@ -18,6 +18,10 @@ CsvList 컬렉션은 [`Csv` 개체](../csv/index)의 컬렉션을 제공합니�
 | [`Remove`](remove) | 항목을 제거합니다. |
 | [`Reset`](reset) | 컬렉션을 재설정합니다. |
 
+## 참고
+
+컬렉션에 대한 변경 내용은 해당 `Csv` 개체의 속성에 대한 변경 내용을 포함하여 컬렉션을 Editor 개체의 [`CsvList` 속성](../editor/csv_list)에 할당할 때만 저장됩니다(예: `editor.CsvList = csvs;`).
+
 ## 예시
 
 ### \[JavaScript\]

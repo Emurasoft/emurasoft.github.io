@@ -22,15 +22,19 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 `nColor`
 
-강조 표시할 문자열의 색을 지정합니다.
+강조 표시할 문자열의 색을 지정합니다. 값은 [Color 속성](../highlight_item/color)을 참조하십시오.
 
 `bWord`
 
 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **단어 단위만** 체크 박스에 해당합니다.
 
-`bRightAll`
+`bRightSide`
 
 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **오른쪽 강조 표시** 체크 박스에 해당합니다.
+
+`bRightAll`
+
+구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **오른쪽 모두 강조 표시** 체크 박스에 해당합니다.
 
 `bCase`
 

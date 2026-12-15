@@ -22,10 +22,6 @@ nCount = document.DeleteDuplicates( [ strColumns, [ flags ] ] )
 
 `flags`
 
-指定一個要搜索的字串。
-
-`iColumn`
-
 指定下列值的組合。如果省略，則不指定標志。
 
 |     |     |

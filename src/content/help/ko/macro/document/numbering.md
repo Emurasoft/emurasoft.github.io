@@ -41,7 +41,7 @@ document.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 | eeNumHexadecimal | 16진수 표기로 숫자를 삽입합니다. |
 | eeNumOctal | 8진수 표기로 숫자를 삽입합니다. |
 | eeNumBinary | 2진수 표기로 숫자를 삽입합니다. |
-| eeNumOther | 숫자 대신 문자를 삽입합니다. 이 옵션은 <br>`pszFirst` 매개 변수에 지정한 숫자부터 시작하여 <br>`pszInc` 매개 변수에 지정한 유니코드 값의 증가값을 사용해 연속된 문자를 삽입합니다. <br>각 줄에는 한 문자만 삽입할 수 있습니다. |
+| eeNumOther | 숫자 대신 문자를 삽입합니다. 이 옵션은 <br>`strFirst` 매개 변수에 지정한 숫자부터 시작하여 <br>`strInc` 매개 변수에 지정한 유니코드 값의 증가값을 사용해 연속된 문자를 삽입합니다. <br>각 줄에는 한 문자만 삽입할 수 있습니다. |
 
 ## 버전
 

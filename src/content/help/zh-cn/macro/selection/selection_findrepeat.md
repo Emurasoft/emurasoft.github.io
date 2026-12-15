@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.FindRepeat( nFlags );
+bFound = document.selection.FindRepeat( nFlags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.FindRepeat nFlags
+bFound = document.selection.FindRepeat( nFlags )
 ```
 
 ## 参数
@@ -25,6 +25,10 @@ document.selection.FindRepeat nFlags
 | eeFindRepeatNext | 从光标处往下搜索字符串。 |
 | eeFindRepeatPrevious | 从光标处往上搜索字符串。 |
 | eeFindRepeatWord | 搜索光标处的单词如果选定内容为空的话。 |
+
+## 返回值
+
+如果找到字符串，则返回 true，否则返回 false。
 
 ## 版本
 

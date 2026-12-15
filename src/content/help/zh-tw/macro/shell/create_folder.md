@@ -20,18 +20,22 @@ shell.CreateFolder strFolder
 
 指定要創建的資料夾。
 
+## 備註
+
+只會創建路徑的最後一個資料夾；其父資料夾必須存在。如果資料夾已存在，會發生錯誤。
+
 ## 範例
 
 ### \[JavaScript\]
 
 ```javascript
-shell.CreateFolder( "C:\\\\Test" );
+shell.CreateFolder( "C:\\Test" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.CreateFolder "C:\\Test"
+shell.CreateFolder "C:\Test"
 ```
 
 ## 版本

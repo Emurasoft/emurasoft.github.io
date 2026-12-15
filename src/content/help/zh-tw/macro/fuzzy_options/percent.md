@@ -12,9 +12,13 @@ obj.Percent = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.Percent;
-obj.Percent = n;
+n = obj.Percent
+obj.Percent = n
 ```
+
+## 備註
+
+值必須是 50 到 100。預設值為 75。
 
 ## 版本
 

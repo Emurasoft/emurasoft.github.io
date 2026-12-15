@@ -30,7 +30,7 @@ document.PivotTable iRow, iColumn, iValue, nFlags, strSortRow, nSortRowFlags, st
 
 `nFlags`
 
-次の値の組み合わせを指定します。
+eePivotType のいずれかの値を指定します。必要に応じて、eePivotTotalRows と eePivotTotalColumns の一方または両方を組み合わせます。
 
 |     |     |
 | --- | --- |
@@ -102,7 +102,7 @@ option: 以下のテーブルから並べ替えオプションを選択します
 
 `nSortColumnFlags`
 
-列に適用する並べ替えのためのフラグの組み合わせを指定します。これらのフラグは `strSortColulmn` が空でない場合のみ指定できます。このパラメーターは省略できます。
+列に適用する並べ替えのためのフラグの組み合わせを指定します。これらのフラグは `strSortColumn` が空でない場合のみ指定できます。このパラメーターは省略できます。
 
 `strLocale`
 
@@ -127,13 +127,13 @@ CSV 文書の 1 列目をピボット テーブルの行に、2 列目をピボ�
 ### \[JavaScript\]
 
 ```javascript
-document.PivotTable( 1, 2, 3, eePivotTypeSumInt | eePivotTotalRows | eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total" );
+document.PivotTable( 1, 2, 3, eePivotTypeSum | eePivotTotalRows | eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.PivotTable 1, 2, 3, eePivotTypeSumInt Or eePivotTotalRows Or eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total"
+document.PivotTable 1, 2, 3, eePivotTypeSum Or eePivotTotalRows Or eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total"
 ```
 
 ## バージョン

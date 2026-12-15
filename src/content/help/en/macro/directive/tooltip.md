@@ -3,7 +3,7 @@
 Specifies the tooltip string displayed when a mouse is placed on the toolbar button. This directive must be specified at the first lines of the script above the main code.
 
 ```
-#tooltip = " _tooltip_"
+#tooltip = "_tooltip_"
 ```
 
 ## Parameters

@@ -18,7 +18,7 @@ editor.WriteProfileInt nKey, strConfig, strEntry, nData
 
 `nKey`
 
-以下の値のいずれかを指定して、キーを指定します。eeRegConfig および eeRegEmEditorPlugin には pszConfig パラメーターが必要です。
+以下の値のいずれかを指定して、キーを指定します。eeRegConfig、eeRegEmEditorPlugins、eeRegEmEditorUsers には、キーを指定するための `strConfig` パラメーターが必要です。
 
 |     |     |
 | --- | --- |
@@ -32,11 +32,11 @@ editor.WriteProfileInt nKey, strConfig, strEntry, nData
 
 `strConfig`
 
-eeRegConfig、eeRegEmEditorPlugin または eeRegEmEditorUsers が選択されたとき、キーを指定するための追加の文字列を指定します。
+eeRegConfig、eeRegEmEditorPlugins または eeRegEmEditorUsers が選択されたとき、キーを指定するための追加の文字列を指定します。
 
 `strEntry`
 
-取得する値の名前を指定します。
+保存する値の名前を指定します。
 
 `nData`
 

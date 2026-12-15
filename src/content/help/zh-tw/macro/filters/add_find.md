@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-list.AddFind( strFind, nFlags, nExFlags );
+list.AddFind( strFind [, nFlags [, nExFlags ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-list.AddFind( strFind, nFlags, nExFlags )
+list.AddFind strFind [, nFlags [, nExFlags ] ]
 ```
 
 ## 參數
@@ -41,7 +41,7 @@ list.AddFind( strFind, nFlags, nExFlags )
 |     |     |
 | --- | --- |
 | eeExFindBookmarkedOnly | 僅符合書籤行。此標志不能與 eeExFindUnbookmarkedOnly 合用。 |
-| eeExFindCrLf | 符合換行符號為 CR 和 LF 的行。此標志不能與 eeExFindMatchNL 合用。 |
+| eeExFindCrLf | 符合換行符號為 CR 和 LF 的行。此標志必須與 eeExFindMatchNL 合用。 |
 | eeExFindCrOnly | 符合換行符號僅是 CR 的行。此標志必須與 eeExFindMatchNL 合用。 |
 | eeExFindFuzzy | 使用模糊比對。 |
 | eeExFindLfOnly | 符合換行符號僅是 LF 的行。此標志必須與 eeExFindMatchNL 合用。 |

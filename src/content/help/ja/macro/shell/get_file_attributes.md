@@ -25,13 +25,13 @@ nAttr = shell.GetFileAttributes( strFile )
 ### \[JavaScript\]
 
 ```javascript
-nAttr = shell.GetFileAttributes( "C:\\\\Test\\\\file.txt" );
+nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" )
+nAttr = shell.GetFileAttributes( "C:\Test\file.txt" )
 ```
 
 ## 戻り値
@@ -41,15 +41,21 @@ nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" )
 |     |     |
 | --- | --- |
 | 値 | 説明 |
-| 0 | 通常 |
 | 1 | 書き換え禁止 |
 | 2 | 隠しファイル |
 | 4 | システム |
-| 8 | ボリューム |
 | 16 | ディレクトリ |
 | 32 | アーカイブ |
-| 1024 | エイリアス |
+| 128 | 通常 (他の属性が設定されていない) |
+| 256 | 一時ファイル |
+| 512 | スパース ファイル |
+| 1024 | 再解析ポイント |
 | 2048 | 圧縮 |
+| 4096 | オフライン |
+| 8192 | インデックス対象外 |
+| 16384 | 暗号化 |
+
+ファイルまたはフォルダーが存在しない場合は、エラーが発生します。
 
 ## バージョン
 

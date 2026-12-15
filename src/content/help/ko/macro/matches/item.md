@@ -11,14 +11,14 @@ item = list.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = list.Item( Index )
+Set item = list.Item( Index )
 ```
 
 ## 매개 변수
 
 `Index`
 
-항목의 인덱스를 1부터 시작하는 정수로 지정합니다.
+항목의 인덱스를 0부터 시작하는 정수로 지정합니다. Item(0)은 일치 항목 전체(역참조 0)를 반환하고, Item(1)은 역참조 1을 반환합니다.
 
 ## 버전
 

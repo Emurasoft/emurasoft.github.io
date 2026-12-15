@@ -1,6 +1,6 @@
 # GetProfileInt 方法 (Editor 对象)
 
-按 EmEidtor 的设定，从注册表或一个 INI 文件上检索指定项目的整数值。
+按 EmEditor 的设定，从注册表或一个 INI 文件上检索指定项目的整数值。
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ n = editor.GetProfileInt( nKey, strConfig, strEntry, nDefault )
 
 `nKey`
 
-用下列值之一来指定一个键值。eeRegConfig 和 eeRegEmEditorPlugin 需要 `pszConfig` 参数来指定键值。
+用下列值之一来指定一个键值。eeRegConfig、eeRegEmEditorPlugins 和 eeRegEmEditorUsers 需要 `strConfig` 参数来指定键值。
 
 |     |     |
 | --- | --- |
@@ -32,7 +32,7 @@ n = editor.GetProfileInt( nKey, strConfig, strEntry, nDefault )
 
 `strConfig`
 
-用一个额外的字符串来指定键值当 eeRegConfig，eeRegEmEditorPlugin，或 eeRegEmEditorUsers 被选择时。
+用一个额外的字符串来指定键值当 eeRegConfig，eeRegEmEditorPlugins，或 eeRegEmEditorUsers 被选择时。
 
 `strEntry`
 

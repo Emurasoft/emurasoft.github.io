@@ -1,6 +1,6 @@
 # SeparateCrLf 屬性 (Regex 對象)
 
-設置或檢索規則運算式是否分開處理 CR 以及 LF。
+設置或檢索規則運算式是否分開處理 CR 以及 LF。預設值為 false。
 
 ### \[JavaScript\]
 
@@ -12,8 +12,8 @@ reg.SeparateCrLf = b;
 ### \[VBScript\]
 
 ```vbscript
-b = reg.SeparateCrLf;
-reg.SeparateCrLf = b;
+b = reg.SeparateCrLf
+reg.SeparateCrLf = b
 ```
 
 ## 版本

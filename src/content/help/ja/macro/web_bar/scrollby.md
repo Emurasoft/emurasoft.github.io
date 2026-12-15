@@ -14,6 +14,16 @@ WebBar.scrollBy( dx, dy );
 WebBar.scrollBy dx, dy
 ```
 
+## パラメーター
+
+`dx`
+
+水平方向にスクロールする量を指定します。
+
+`dy`
+
+垂直方向にスクロールする量を指定します。
+
 ## バージョン
 
 EmEditor Professional Version 26.3 以上で利用できます。

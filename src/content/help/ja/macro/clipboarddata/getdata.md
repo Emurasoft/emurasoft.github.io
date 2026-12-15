@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-sData = clipboardData.getData( sDataFormat, [ iPos ] );
+sData = clipboardData.getData( sDataFormat, iPos );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-sData = clipboardData.getData( sDataFormat, [ iPos ] )
+sData = clipboardData.getData( sDataFormat, iPos )
 ```
 
 ## パラメーター
@@ -25,7 +25,10 @@ sData = clipboardData.getData( sDataFormat, [ iPos ] )
 | Text | テキストのフォーマットを指定します。 |
 | LineText | 行テキストのフォーマットを指定します。 |
 | BoxText | 箱型テキストのフォーマットを指定します。 |
+| Cell | セルのフォーマットを指定します。 |
 | html | HTML のフォーマットを指定します。 |
+
+LineText、BoxText、または Cell を指定した場合、データがそのフォーマットでなければ、空の文字列が返されます。
 
 `iPos`
 

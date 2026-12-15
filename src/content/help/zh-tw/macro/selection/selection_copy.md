@@ -18,7 +18,7 @@ document.selection.Copy nFlags
 
 `nFlags`
 
-指定一個下列值的組合:
+指定下列值之一:
 
 |     |     |
 | --- | --- |

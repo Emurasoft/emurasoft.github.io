@@ -17,6 +17,20 @@ n = object.ReturnMethod
 object.ReturnMethod = n
 ```
 
+## パラメーター
+
+`n`
+
+次の値のいずれかを指定します。
+
+|     |     |
+| --- | --- |
+| eeCrAndLf | CR+LF |
+| eeCrOnly | CR のみ |
+| eeLfOnly | LF のみ |
+
+`n` が上記の値のいずれでもない場合、エラーが発生します。
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

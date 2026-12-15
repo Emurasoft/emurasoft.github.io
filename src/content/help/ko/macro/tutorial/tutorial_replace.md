@@ -1,6 +1,6 @@
 # 문자열 바꾸기 (튜토리얼)
 
-파일에서 문자열을 바꾸려면 튜토리얼 매크로에 아홉 번째 줄과 열 번째 줄을 추가합니다.
+문자열을 바꾸려면 튜토리얼 매크로에 아홉 번째 줄과 열 번째 줄을 추가합니다.
 
 ## \[JavaScript\]
 
@@ -26,7 +26,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 document.selection.CharLeft False, 12
 document.selection.DeleteLeft 15
 document.selection.CharRight True, 9
-document.selection.ChangeCase eeCaseLowerCase
+document.selection.ChangeCase eeCaseUpperCase
 If document.selection.Find( "Em", eeFindPrevious ) Then alert "Found!"
 n = document.selection.Replace( "editor", "######", eeReplaceAll )
 alert n & " strings found!"

@@ -14,7 +14,7 @@ nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCel
 nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCellEnd, xDestCellStart, yDestCellStart, xDestCellEnd, yDestCellEnd, nFlags, nIncrement )
 ```
 
-## Parameters
+## パラメーター
 
 `xSrcCellStart`
 
@@ -60,14 +60,15 @@ nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCel
 | eeFlashFill | フラッシュ フィルの動作を実行します。つまり、検出されたパターンに基づいて、ソース範囲の値をターゲット範囲に適用します。このフラグは垂直方向にのみ適用されます。 |
 | eeFillDontOverwrite | オートフィルの動作はターゲット範囲にある既存のセルを上書きしないこととします。これは eeFlashFill と共に使用することはできません。 |
 | eeFillRepeat | オートフィルの動作は最終行まで空でないセルの値を使用して繰り返されます。これは eeFlashFill と共に使用することはできません。 |
+| eeFillExpandSelection | オートフィルの動作の後、目標のセルを選択します。 |
 
 `nIncrement`
 
-単一のセルのみ選択されていて、 `dwFlags` フィールドに eeFlashFill が指定されている場合、連番の増加数を指定します。省略すると 1 が指定されることになります。
+元の範囲に単一のセルのみ指定されていて、 `nFlags` パラメーターに eeFillSeries が指定されている場合、連番の増加数を指定します。省略すると 1 が指定されることになります。
 
 ## 戻り値
 
-戻り値は、メッセージが成功すると、次の値の組み合わせになります。戻り値が 0 の場合、オートフィルまたはフラッシュ フィルの動作を完了するためのパターンが検出できなかったことを意味します。負の値はメッセージが失敗したことを意味します。
+戻り値は、メソッドが成功すると、次の値の組み合わせになります。戻り値が 0 の場合、オートフィルまたはフラッシュ フィルの動作を完了するためのパターンが検出できなかったことを意味します。メソッドが失敗すると、エラーが発生します。
 
 |     |     |
 | --- | --- |
@@ -80,8 +81,8 @@ nResults = document.AutoFill( xSrcCellStart, ySrcCellStart, xSrcCellEnd, ySrcCel
 ### \[JavaScript\]
 
 ```javascript
-nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries \| eeFillDontOverwrite );
-if( nResults >= 0 ) {
+nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries | eeFillDontOverwrite );
+if( nResults != 0 ) {
 alert( "Success" );
 }
 ```
@@ -89,8 +90,8 @@ alert( "Success" );
 ### \[VBScript\]
 
 ```vbscript
-nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries \| eeFillDontOverwrite );
-If nResults >= 0 Then
+nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries Or eeFillDontOverwrite )
+If nResults <> 0 Then
 alert "Success"
 End If
 ```

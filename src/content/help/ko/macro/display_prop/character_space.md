@@ -16,6 +16,10 @@ n = object.CharacterSpace
 object.CharacterSpace = n
 ```
 
+## 참고
+
+값은 0부터 30까지 지정할 수 있습니다. 이 범위를 벗어난 값을 지정하면 오류가 발생합니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-doc = editor.Configs.Item( Index );
+cfg = editor.Configs.Item( Index );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-doc = editor.Configs.Item( Index )
+Set cfg = editor.Configs.Item( Index )
 ```
 
 ## 參數
 
 `Index`
 
-把組態索引指定為以 1 為基準的整數。
+把組態索引指定為以 1 為基準的整數。不能指定組態名稱。
 
 ## 示例
 

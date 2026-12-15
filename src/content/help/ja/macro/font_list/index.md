@@ -40,7 +40,6 @@ alert( ft.Name + ", " + ft.Size );
 ```
 
 次の例は、各フォント カテゴリーに対するフォントを取得します。
-The following retrieves the font for each font category.
 
 ```javascript
 list = new Enumerator( document.Config.Font.DisplayList );

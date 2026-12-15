@@ -5,7 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-popupmenu.AddPopup( strText, submenu );
+popupmenu.AddPopup( strText, submenu);
 ```
 
 ### \[VBScript\]

@@ -11,7 +11,7 @@ document.selection.InsertDate( nFlags );
 ### \[VBScript\]
 
 ```vbscript
-document.selection.InsertDate [ nFlags ]
+document.selection.InsertDate nFlags
 ```
 
 ## 参数
@@ -27,7 +27,7 @@ document.selection.InsertDate [ nFlags ]
 
 ## 备注
 
-用于时间与日期的格式能在 Windows 上被配置，通过到 **控制面板** 中的 **区域语言选项** 上，然后选择 **日期与时间**。
+用于时间与日期的格式能在自定义对话框的 [**格式** 页面](../../dlg/customize/format/index) 中配置。如果勾选了 **使用系统格式** 复选框，则使用在 Windows 中配置的格式。
 
 ## 版本
 

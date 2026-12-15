@@ -60,7 +60,7 @@ If this is an empty string, no filter is used. The string can be up to 259 chara
 
 `nDefFilterIndex`
 
-Optional. Specifies the one-base index of the initially selected filter.
+Optional. Specifies the one-based index of the initially selected filter.
 
 `strDefPath`
 

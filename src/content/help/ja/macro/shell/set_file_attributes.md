@@ -38,13 +38,13 @@ shell.SetFileAttributes strFile, nAttr
 ### \[JavaScript\]
 
 ```javascript
-shell.SetFileAttributes( "C:\\\\Test\\\\file.txt" );
+shell.SetFileAttributes( "C:\\Test\\file.txt", 1 );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.SetFileAttributes "C:\\Test\\file.txt"
+shell.SetFileAttributes "C:\Test\file.txt", 1
 ```
 
 ## バージョン

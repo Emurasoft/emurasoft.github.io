@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-doc = editor.Configs.Item( Index );
+cfg = editor.Configs.Item( Index );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-doc = editor.Configs.Item( Index )
+Set cfg = editor.Configs.Item( Index )
 ```
 
 ## 参数
 
 `Index`
 
-把配置索引指定为以 1 为基准的整数。
+把配置索引指定为以 1 为基准的整数。不能指定配置名称。
 
 ## 示例
 

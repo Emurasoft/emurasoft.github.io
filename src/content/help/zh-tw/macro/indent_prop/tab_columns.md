@@ -16,6 +16,10 @@ n = object.TabColumns
 object.TabColumns = n
 ```
 
+## 備註
+
+值可以是 1 到 255。如果值超出此範圍，會出現錯誤。
+
 ## 版本
 
 支持 EmEditor 7.00 或之後的版本。

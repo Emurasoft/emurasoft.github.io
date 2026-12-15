@@ -11,7 +11,7 @@ wndChild = wnd.FindWindow( strClass, strCaption );
 ### \[VBScript\]
 
 ```vbscript
-wndChild = wnd.FindWindow( strClass, strCaption )
+Set wndChild = wnd.FindWindow( strClass, strCaption )
 ```
 
 ## 参数
@@ -23,6 +23,10 @@ wndChild = wnd.FindWindow( strClass, strCaption )
 `strCaption`
 
 指定窗口名称（标题）。如果此参数为空，所有窗口名称相匹配。
+
+## 备注
+
+此方法只搜索该窗口的直接子窗口。如果没有匹配的子窗口，则会发生错误。
 
 ## 示例
 
@@ -36,7 +40,7 @@ alert( wnd.Caption );
 ### \[VBScript\]
 
 ```vbscript
-wnd = FindWindow( "EmEditorView", "" )
+Set wnd = FindWindow( "EmEditorView", "" )
 alert wnd.Caption
 ```
 

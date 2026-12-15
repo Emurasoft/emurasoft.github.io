@@ -57,6 +57,7 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 | eeExFindFuzzy | あいまい一致を使用します。 |
 | eeExFindInsertColumn | 置換表現によって新しい CSV 列を作成し、元の列は変更されません。nFlags パラメーターに eeFindReplaceRegExp が指定されていない場合、置換表現は空である必要があり、新しい列は一致した文字列を変更なしに埋められます。新しい列は元の列の右側に挿入されます。eeFindExtract と共に指定する必要があります。 |
 | eeExFindLookaround | 選択範囲のみの正規表現を使用する検索で周辺を見ます。 |
+| eeExFindNoOverlap | 次または前の一致を検索する際、重なる文字列には一致しません。 |
 | eeExFindNumberRange | [数値範囲表現](../../howto/search/number_range_syntax) に一致します。このフラグは、eeFindReplaceEscSeq または eeFindReplaceRegExp と一緒に指定することはできません。 |
 | eeExFindRegexBoost | 正規表現エンジンとして Boost.Regex を使用します。 |
 | eeExFindRegexOnigmo | 正規表現エンジンとして Onigmo を使用し、Ruby 構文を使用します。 |

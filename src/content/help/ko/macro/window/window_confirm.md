@@ -28,6 +28,10 @@ bAnswer = confirm( strQuestion, strMessage2 )
 
 확인 버튼을 선택하면 true를, 취소 버튼을 선택하면 false를 반환합니다.
 
+## 참고
+
+대화 상자에는 **매크로 중지** 체크 박스가 있습니다. 사용자가 이 체크 박스를 선택하면 매크로가 중지됩니다.
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

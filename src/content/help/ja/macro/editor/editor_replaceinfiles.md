@@ -11,7 +11,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.ReplaceInFiles strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ]
+nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
 ```
 
 ## パラメーター
@@ -34,18 +34,19 @@ nFound = editor.ReplaceInFiles strFind, strReplace, strPath, nFlags, [ nEncoding
 
 |     |     |
 | --- | --- |
+| eeFindRecursive | サブフォルダーも検索します。 |
 | eeFindReplaceCase | 大文字と小文字を区別して検索します。 |
 | eeFindReplaceEscSeq | 文字列をエスケープ シーケンスで指定します。eeFindReplaceRegExp と組み合わせて指定できません。 |
+| eeFindReplaceIgnoreFiles | `strFilesToIgnore` で指定する名前のファイルまたはフォルダーを無視します。 |
 | eeFindReplaceOnlyWord | 単語のみを検索します。 |
 | eeFindReplaceRegExp | 文字列を正規表現で指定します。eeFindReplaceEscSeq と組み合わせて指定できません。 |
-| eeFindRecursive | サブフォルダーも検索します。 |
-| eeFindReplaceIgnoreFiles | `strFilesToIgnore` で指定する名前のファイルまたはフォルダーを無視します。 |
-| eeReplaceKeepOpen | 変更したファイルを開いたままにします。eeReplaceBackup と組み合わせて指定できません。 |
-| eeReplaceBackup | バックアップを保存します。eeReplaceKeepOpen と組み合わせて指定できません。 |
+| eeFindSaveHistory | 次の検索用に、検索文字列を保存します。 |
+| eeOpenDetectAll | すべて自動検出します。 |
+| eeOpenDetectCharset | HTML/XML の Charset を検出します。 |
 | eeOpenDetectUnicode | Unicode サイン (BOM) を検出します。 |
 | eeOpenDetectUTF8 | UTF-8 を自動検出します。 |
-| eeOpenDetectCharset | HTML/XML の Charset を検出します。 |
-| eeOpenDetectAll | すべて自動検出します。 |
+| eeReplaceBackup | バックアップを保存します。eeReplaceKeepOpen と組み合わせて指定できません。 |
+| eeReplaceKeepOpen | 変更したファイルを開いたままにします。eeReplaceBackup と組み合わせて指定できません。 |
 
 `nEncoding`
 
@@ -73,6 +74,7 @@ Windows で使用されるエンコードを指定します。0 を指定する�
 | eeExFindRegexBoost | 正規表現エンジンとして Boost.Regex を使用します。 |
 | eeExFindRegexOnigmo | 正規表現エンジンとして Onigmo を使用し、Ruby 構文を使用します。 |
 | eeExFindRegexOnigmoPerl | 正規表現エンジンとして Onigmo を使用し、Perl 構文を使用します。 |
+| eeExFindSeparateCRLF | CR と LF を区別します。 |
 
 `nLimit`
 

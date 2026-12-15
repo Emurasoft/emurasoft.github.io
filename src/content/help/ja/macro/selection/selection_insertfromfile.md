@@ -5,14 +5,16 @@
 ### \[JavaScript\]
 
 ```javascript
-selection.InsertFromFile( strFileName, nEncoding, nFlags );
+document.selection.InsertFromFile( strFileName, nEncoding, nFlags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-selection.InsertFromFile strFileName, nEncoding, nFlags
+document.selection.InsertFromFile strFileName, nEncoding, nFlags
 ```
+
+## パラメーター
 
 `strFileName`
 

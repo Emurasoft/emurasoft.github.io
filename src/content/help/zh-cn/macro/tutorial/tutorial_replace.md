@@ -1,6 +1,6 @@
 # 替换一个字符串 (教程)
 
-要替换一个字符串，添加第九行到我们所示范的宏中:
+要替换一个字符串，添加第九行和第十行到我们所示范的宏中:
 
 ## \[JavaScript\]
 
@@ -26,7 +26,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 document.selection.CharLeft False, 12
 document.selection.DeleteLeft 15
 document.selection.CharRight True, 9
-document.selection.ChangeCase eeCaseLowerCase
+document.selection.ChangeCase eeCaseUpperCase
 If document.selection.Find( "Em", eeFindPrevious ) Then alert "Found!"
 n = document.selection.Replace( "editor", "######", eeReplaceAll )
 alert n & " strings found!"

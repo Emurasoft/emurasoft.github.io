@@ -16,7 +16,7 @@ str = shell.GetEnv( strName )
 
 ## 参数
 
-`strFile`
+`strName`
 
 环境变量的名称。
 

@@ -6,16 +6,14 @@
 
 ```javascript
 b = object.ShowIndentGuides;
-object.ShowIndentGuides
-= b;
+object.ShowIndentGuides = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 b = object.ShowIndentGuides
-object.ShowIndentGuides
-= b
+object.ShowIndentGuides = b
 ```
 
 ## 版本

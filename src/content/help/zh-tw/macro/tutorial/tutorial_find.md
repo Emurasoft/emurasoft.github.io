@@ -1,6 +1,6 @@
-# 多檔尋找 (教程)
+# 尋找一個字串 (教程)
 
-要多檔尋找，添加第八行到我們所示范的巨集中:
+要尋找一個字串，添加第八行到我們所示范的巨集中:
 
 ### \[JavaScript\]
 
@@ -24,7 +24,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 document.selection.CharLeft False, 12
 document.selection.DeleteLeft 15
 document.selection.CharRight True, 9
-document.selection.ChangeCase eeCaseLowerCase
+document.selection.ChangeCase eeCaseUpperCase
 If document.selection.Find( "Em", eeFindPrevious ) Then alert "Found!"
 ```
 儲存該巨集并在一個新的 EmEditor 視窗中運行它。現在 "Em" 被搜尋并且出現顯示有 "Found!" 的消息方塊。
@@ -46,7 +46,7 @@ Error("Cannot find xx");
 ### \[VBScript\]
 
 ```vbscript
-If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise
+If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise _
 vbObjectError + 1, "Find Error", "Cannot find xx"
 ```
 

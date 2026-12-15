@@ -5,16 +5,22 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.MarginNormal;
-object.MarginNormal = b;
+n = object.MarginNormal;
+object.MarginNormal = n;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.MarginNormal
-object.MarginNormal = b
+n = object.MarginNormal
+object.MarginNormal = n
 ```
+
+## 매개 변수
+
+`n`
+
+여백을 10부터 32767까지 지정합니다. 이 범위를 벗어난 값을 지정하면 오류가 발생합니다.
 
 ## 버전
 

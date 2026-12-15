@@ -5,16 +5,18 @@
 ### \[JavaScript\]
 
 ```javascript
-wnd = wnd.Parent;
-wnd.Parent = wnd;
+w = wnd.Parent;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-wnd = wnd.Parent
-wnd.Parent = wnd
+Set w = wnd.Parent
 ```
+
+## 备注
+
+此属性是只读的。如果该窗口没有父窗口，此属性返回 null (在 VBScript 中为 Nothing)。
 
 ## 版本
 

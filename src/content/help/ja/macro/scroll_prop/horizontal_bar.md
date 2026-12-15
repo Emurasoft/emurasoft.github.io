@@ -17,6 +17,16 @@ n = object.HorizontalBar
 object.HorizontalBar = n
 ```
 
+## 解説
+
+値は次のいずれかです。
+
+|     |     |
+| --- | --- |
+| 0 | 水平スクロール バーを表示しません。 |
+| 1 | 必要な時だけ水平スクロール バーを表示します。 |
+| 2 | 常に水平スクロール バーを表示します。 |
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

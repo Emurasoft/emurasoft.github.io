@@ -1,6 +1,6 @@
 # windows 属性 (Shell 对象)
 
-返回顶层窗口集合。
+返回顶层 [Windows 集合](../windows/index)。
 
 ### \[JavaScript\]
 
@@ -11,7 +11,7 @@ wnds = shell.windows;
 ### \[VBScript\]
 
 ```vbscript
-wnds = shell.windows
+Set wnds = shell.windows
 ```
 
 ## 版本

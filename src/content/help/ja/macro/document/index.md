@@ -44,9 +44,9 @@
 | [CombineColumns](combinecolumns) | CSV モードで指定された列を結合します。 |
 | [CombineLines](combine_lines) | CSV 文書の上下隣の重複したセルを結合します。 |
 | [ConvertCsv](convert_csv) | CSV形式を変換します。 |
+| [DeleteColumn](delete_column) | CSV モードで指定された列を削除します。 |
 | [CopyFullName](document_copyfullname) | 文書ファイルの完全パスをクリップボードにコピーします。 |
 | [CopyPath](document_copypath) | 文書を含むディレクトリのパスをファイル名を付けないでクリップボードにコピーします。 |
-| [DeleteColumn](delete_column) | CSV モードで指定された列を削除します。 |
 | [DeleteDuplicates](delete_duplicates) | 重複行を削除またはブックマークします。 |
 | [ExtractColumns](extract_columns) | CSV 文書から指定する列を抽出して新規文書を作成します。 |
 | [Filter](filter) | 指定する文字列と設定で文書にフィルターをかけます。 |

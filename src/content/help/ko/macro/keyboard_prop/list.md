@@ -1,4 +1,4 @@
-# List 속성 (Keyboard 개체)
+# List 속성 (KeyboardProp 개체)
 
 [`KeyboardList` 컬렉션](../keyboard_list/index)을 검색합니다.
 
@@ -11,7 +11,7 @@ list = object.List;
 ### \[VBScript\]
 
 ```vbscript
-list = object.List
+Set list = object.List
 ```
 
 ## 버전

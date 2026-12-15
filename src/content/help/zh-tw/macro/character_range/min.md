@@ -1,6 +1,6 @@
 # Min 屬性 (CharacterRange 對象)
 
-指定對象的最小字元。
+以 Unicode 碼位指定對象的最小字元。
 
 ### \[JavaScript\]
 

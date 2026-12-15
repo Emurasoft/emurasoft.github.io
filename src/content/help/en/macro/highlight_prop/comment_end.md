@@ -6,15 +6,15 @@ Corresponds to the **Comments**
 ### \[JavaScript\]
 
 ```javascript
-b = object.CommentEnd;
-object.CommentEnd = b;
+str = object.CommentEnd;
+object.CommentEnd = str;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.CommentEnd
-object.CommentEnd = b
+str = object.CommentEnd
+object.CommentEnd = str
 ```
 
 ## Version

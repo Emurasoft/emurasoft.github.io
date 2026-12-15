@@ -16,6 +16,17 @@ n = object.SpecialSyntax
 object.SpecialSyntax = n
 ```
 
+## 解説
+
+値は次のいずれかです。この範囲外の値を指定するとエラーが発生します。
+
+|     |     |
+| --- | --- |
+| 0 | (なし) |
+| 1 | HTML |
+| 2 | HTML-埋め込み |
+| 3 | Markdown |
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

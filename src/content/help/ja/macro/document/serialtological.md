@@ -1,6 +1,6 @@
 # SerialToLogical メソッド (Document オブジェクト)
 
-シリアル位置を論理座標に変換します。
+シリアル位置を論理座標に変換し、 [`Point` オブジェクト](../point/index) で位置を取得します。
 
 ### \[JavaScript\]
 
@@ -11,7 +11,7 @@ point = document.SerialToLogical( nSerialPos );
 ### \[VBScript\]
 
 ```vbscript
-point = document.SerialToLogical( nSerialPos )
+Set point = document.SerialToLogical( nSerialPos )
 ```
 
 ## パラメーター
@@ -33,7 +33,7 @@ y = point.y;
 ### \[VBScript\]
 
 ```vbscript
-point = document.SerialToLogical( 10 )
+Set point = document.SerialToLogical( 10 )
 x = point.x
 y = point.y
 ```

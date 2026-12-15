@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Sort( strSeparator, strSortType, nFlags, strLocale );
+document.selection.Sort( strSeparator, strSortType, nFlags[, strLocale] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Sort strSeparator, strSortType, nFlags, strLocale
+document.selection.Sort strSeparator, strSortType, nFlags[, strLocale]
 ```
 
 ## 参数
@@ -22,7 +22,7 @@ document.selection.Sort strSeparator, strSortType, nFlags, strLocale
 
 `strSortType`
 
-指定一个包含标志的字符串。如果为空或省略，则不会执行任何排序。
+指定一个包含标志的字符串。如果为空，则不会执行任何排序。
 
 语法：
 
@@ -59,7 +59,7 @@ option：从下表中选择一种排序选项：
 
 `nFlags`
 
-你可以指定以下值的组合。要删除重复的拆分字符串，必须指定eeRemoveDuplicates。仅当 `strSortType` 不为空时，才能指定其他标志。 此参数可以省略。
+你可以指定以下值的组合。要删除重复的拆分字符串，必须指定eeRemoveDuplicates。仅当 `strSortType` 不为空时，才能指定其他标志。
 
 |     |     |
 | --- | --- |

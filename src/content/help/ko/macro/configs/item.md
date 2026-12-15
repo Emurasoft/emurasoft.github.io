@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-doc = editor.Configs.Item( Index );
+cfg = editor.Configs.Item( Index );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-doc = editor.Configs.Item( Index )
+Set cfg = editor.Configs.Item( Index )
 ```
 
 ## 매개 변수
 
 `Index`
 
-구성의 인덱스를 1부터 시작하는 정수로 지정합니다.
+구성의 인덱스를 1부터 시작하는 정수로 지정합니다. 구성 이름은 지정할 수 없습니다.
 
 ## 예시
 

@@ -30,7 +30,7 @@ document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCom
 
 | 值 | 含義 |
 | --- | --- |
-| eeColumnConcat | 串連從 `iColumn1` 到 `iColumn2` 的列，可以選擇使用 `pszInsert` 作為分隔符。 |
+| eeColumnConcat | 串連從 `iColumn1` 到 `iColumn2` 的列，可以選擇使用 `strInsert` 作為分隔符。 |
 | eeColumnCoalesce | 用第一個非空置把從 `iColumn1` 到 `iColumn2` 的列合併為一列。 |
 
 `strInsert`
@@ -60,7 +60,7 @@ option: 從下表中選擇一種排序選項：
 | V | 反向排序。 |
 | W | 按字數排序字串。 |
 
-(+/-)：從下表中選擇一種排序選項：
+(+/-)：從下表中選擇一種排序選項。對於 R 和 V，省略此欄位：
 
 |     |     |
 | --- | --- |

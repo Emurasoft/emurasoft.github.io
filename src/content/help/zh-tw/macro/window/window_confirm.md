@@ -28,6 +28,10 @@ bAnswer = confirm( strQuestion, strMessage2 )
 
 返回 true 如果選擇「OK」按鈕，或者返回 false 如果選擇「Cancel」按鈕。
 
+## 備註
+
+該對話方塊有一個 **停止巨集** 核取方塊。如果使用者選取它，巨集會停止。
+
 ## 版本
 
 支持 EmEditor 4.00 或之後的版本。

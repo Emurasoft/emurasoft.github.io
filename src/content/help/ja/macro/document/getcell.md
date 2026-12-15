@@ -26,7 +26,7 @@ str = document.GetCell( yLine, iColumn, flags )
 
 `flags`
 
-次のいずれかの値を指定します。
+次のいずれかの値を指定します。省略すると、eeCellIncludeNone が指定されます。
 
 |     |     |
 | --- | --- |

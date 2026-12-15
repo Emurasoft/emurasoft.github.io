@@ -11,7 +11,7 @@ item = list.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = list.Item( Index )
+Set item = list.Item( Index )
 ```
 
 ## 参数
@@ -126,7 +126,7 @@ item = list.Item( Index )
 | eeColorEvenLines | 偶数行 |
 | eeColorInvalidCharacters | 警告字符 |
 
-如果对象是一个搜索列表，项目指定进行搜索的次数。
+如果对象是一个搜索列表，它指定搜索字符串颜色的编号：1 表示搜索字符串 (1)，2 表示搜索字符串 (2)，依此类推。
 
 ## 版本
 

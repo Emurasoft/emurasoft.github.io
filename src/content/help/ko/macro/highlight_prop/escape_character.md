@@ -16,6 +16,10 @@ str = object.EscapeCharacter
 object.EscapeCharacter = str
 ```
 
+## 참고
+
+문자열의 첫 번째 문자만 사용됩니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

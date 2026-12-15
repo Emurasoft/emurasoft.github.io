@@ -5,7 +5,7 @@
 |     |     |
 | --- | --- |
 | [`Caption`](caption) | 返回視窗的描述文字。 |
-| [`Children`](children) | 返回代表子視窗的 Windows 集合。. |
+| [`Children`](children) | 返回代表子視窗的 Windows 集合。 |
 | [`ClassName`](class_name) | 返回視窗的類名。 |
 | [`clipboardData`](clipboarddata) | 返回 clipboardData 對象。 |
 | [`CombineHistory`](combine_history) | 指定要不要合併復原/重做記錄。 |
@@ -17,6 +17,7 @@
 | [`ExStyle`](exstyle) | 返回指定視窗的延伸樣式。 |
 | [`Height`](height) | 返回或設置視窗高度。 |
 | [`hWnd`](hwnd) | 檢索或設置視窗的句柄值。 |
+| [`Id`](id) | 返回視窗的標識符。 |
 | [`Interface`](interface) | 返回 Interface 對象。 |
 | [`LeftX`](leftx) | 以像素為單位返回或設置指定視窗的水平位置。 |
 | [`OutputBar`](output_bar) | 返回 OutputBar 對象。 |
@@ -26,8 +27,8 @@
 | [`ScriptFullName`](scriptfullname) | 檢索目前的運行的巨集檔案的完整路徑以及檔案名稱。 |
 | [`ScriptName`](scriptname) | 僅檢索目前的運行的巨集檔案的檔案名。 |
 | [`Style`](style) | 返回指定視窗的樣式。 |
-| **[scrollX](window_scrollx)** | 返回捲軸的水平位置。 |
-| **[scrollY](window_scrolly)** | 返回捲軸的垂直位置。 |
+| **[scrollX](window_scrollx)** | 返回或設置捲軸的水平位置。 |
+| **[scrollY](window_scrolly)** | 返回或設置捲軸的垂直位置。 |
 | [`shell`](shell) | 返回 Shell 對象。 |
 | **[status](window_status)** | 檢索或設置在狀態列上顯示的一個字串。 |
 | [`ThreadID`](thread_id) | 返回創建視窗的線程的標識符。 |
@@ -79,6 +80,7 @@ find_window
 find_window_by_id
 height
 hwnd
+id
 interface
 leftx
 output_bar

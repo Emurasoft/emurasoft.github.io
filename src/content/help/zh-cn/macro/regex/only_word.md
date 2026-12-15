@@ -12,8 +12,8 @@ reg.OnlyWord = b;
 ### \[VBScript\]
 
 ```vbscript
-b = reg.OnlyWord;
-reg.OnlyWord = b;
+b = reg.OnlyWord
+reg.OnlyWord = b
 ```
 
 ## 版本

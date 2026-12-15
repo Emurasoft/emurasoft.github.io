@@ -55,12 +55,12 @@ Window.document.write( "Hello!" );
 ### \[VBScript\]
 ```vbscript
 #language = "VBScript"
-document.write "Hello!";
+document.write "Hello!"
 ```
 
 如果您想要用上述語言之外的另一種語言，請運行注冊表編輯器 (regedit.exe) 并搜尋鍵值 {F0B7A1A2-9847-11CF-8F20-00805F2CD064}。如果被搜尋的鍵在您想要的指示詞碼語言下，您就能找到那個語言的 ProgID。
 
-## 備注
+## 備註
 
 如果 JavaScript 和 VBScript 之外的指示詞碼語言被使用，巨集的常數則 (以 "ee" 開始) 不會被定義。要使用這些常數，您必須把這些常數指定為整數值。您能檢查這些值，例如，用 JavaScript 運行下面的一行:
 

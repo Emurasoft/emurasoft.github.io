@@ -1,6 +1,6 @@
 # ShowIndentGuides プロパティ (MarkProp オブジェクト)
 
-設定のプロパティの \[記号\] ページの \[インデント ガイドを表示\] に相当します。
+設定のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[インデント ガイドを表示\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -12,8 +12,8 @@ object.ShowIndentGuides = b;
 ### \[VBScript\]
 
 ```vbscript
-b = object.ShowIndentGuides;
-object.ShowIndentGuides = b;
+b = object.ShowIndentGuides
+object.ShowIndentGuides = b
 ```
 
 ## バージョン

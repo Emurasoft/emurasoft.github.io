@@ -11,10 +11,10 @@ point = document.ViewToLogical( x, y );
 ### \[VBScript\]
 
 ```vbscript
-point = document.ViewToLogical( x, y )
+Set point = document.ViewToLogical( x, y )
 ```
 
-## Parameters
+## 参数
 
 `x`
 
@@ -24,7 +24,7 @@ point = document.ViewToLogical( x, y )
 
 指定基于单个的垂直（行）位置。
 
-## Examples
+## 示例
 
 ### \[JavaScript\]
 
@@ -37,7 +37,7 @@ y = point.y;
 ### \[VBScript\]
 
 ```vbscript
-point = document.ViewToLogical( 10, 1 )
+Set point = document.ViewToLogical( 10, 1 )
 x = point.x
 y = point.y
 ```

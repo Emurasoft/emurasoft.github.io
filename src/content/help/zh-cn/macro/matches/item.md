@@ -11,14 +11,14 @@ item = list.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = list.Item( Index )
+Set item = list.Item( Index )
 ```
 
 ## 参数
 
 `Index`
 
-把项目的索引指定为以 1 为基准的整数。
+把项目的索引指定为以 0 为基准的整数。Item(0) 返回整个匹配项 (向后引用 0)，Item(1) 返回向后引用 1。
 
 ## 版本
 

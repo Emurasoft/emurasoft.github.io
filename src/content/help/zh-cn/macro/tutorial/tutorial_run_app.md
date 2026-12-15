@@ -43,7 +43,7 @@ shell.SendKeys( "=" );
 Set WshShell = CreateObject( "WScript.Shell" )
 WshShell.Run "calc.exe"
 Sleep 1000
-wnd = shell.FindWindow( "", "Calculator" )
+Set wnd = shell.FindWindow( "", "Calculator" )
 wnd.SetForeground
 shell.SendKeys "1"
 Sleep 100
@@ -54,6 +54,6 @@ Sleep 100
 shell.SendKeys "="
 ```
 
-## References
+## 参考
 
 [Microsoft MSDN Library: Run Method](https://docs.microsoft.com/en-us/previous-versions//d5fk67ky(v=vs.85))

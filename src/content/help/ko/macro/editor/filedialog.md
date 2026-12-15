@@ -54,7 +54,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 "Text Files\|\*.txt\|All Files\|\*.\*\|\|"
 
-빈 문자열이면 필터가 사용되지 않습니다.
+빈 문자열이면 필터가 사용되지 않습니다. 이 문자열은 최대 259자까지 지정할 수 있습니다.
 
 `nDefFilterIndex`
 

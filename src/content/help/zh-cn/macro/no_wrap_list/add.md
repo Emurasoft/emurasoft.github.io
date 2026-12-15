@@ -5,7 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-list.Add( sName, bEnabled);
+list.Add( sName, bEnabled );
 ```
 
 ### \[VBScript\]
@@ -23,6 +23,10 @@ list.Add sName, bEnabled
 `bEnabled`
 
 指定是否启用项目。
+
+## 备注
+
+如果已存在同名项目（不区分大小写），此方法会更改该项目是否启用，而不是添加项目。
 
 ## 版本
 

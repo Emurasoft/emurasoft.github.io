@@ -41,7 +41,7 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 ## 반환 값
 
-오류가 발생하면 반환 값은 음수입니다. 그렇지 않은 경우 eePluginExecuteCommand를 지정하면 반환 값은 0입니다. eePluginUserMessage를 지정하면 반환 값의 의미는 각 플러그 인에 따라 다릅니다. eePluginQueryStatus를 지정하면 메서드는 다음 값의 조합을 반환합니다.
+플러그 인을 찾을 수 없거나 플러그 인을 실행할 수 없으면 오류가 발생합니다. 그렇지 않은 경우 eePluginExecuteCommand를 지정하면 반환 값은 0입니다. eePluginUserMessage를 지정하면 반환 값의 의미는 각 플러그 인에 따라 다릅니다. eePluginQueryStatus를 지정하면 메서드는 다음 값의 조합을 반환합니다.
 
 |     |     |
 | --- | --- |
@@ -54,7 +54,7 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 ```javascript
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 0, "<${1:p}>${2:${SelText}}</$1>$0" );
-editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 1, "General\\\\Date");
+editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 1, "General\\Date");
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 2, "/General/Date" );
 ```
 

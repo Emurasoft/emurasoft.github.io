@@ -13,8 +13,8 @@ object.WordWrap = b;
 ### \[VBScript\]
 
 ```vbscript
-str = object.WordWrap
-object.WordWrap = str
+b = object.WordWrap
+object.WordWrap = b
 ```
 
 ## Version

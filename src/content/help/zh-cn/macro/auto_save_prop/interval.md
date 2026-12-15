@@ -1,6 +1,6 @@
 # Interval 属性 (AutoSaveProp 对象)
 
-与配置属与配置属性中 [**自动保存** 页面](../../dlg/properties/autosave/index) 上的 **间隔分钟** 文本框对应。
+与配置属性中 [**自动保存** 页面](../../dlg/properties/autosave/index) 上的 **间隔分钟** 文本框对应。
 
 ### \[JavaScript\]
 
@@ -15,6 +15,12 @@ object.Interval = n;
 n = object.Interval
 object.Interval = n
 ```
+
+## 参数
+
+`n`
+
+以分钟为单位指定间隔。如果为 0，则每 3 秒保存一次文档。
 
 ## 版本
 

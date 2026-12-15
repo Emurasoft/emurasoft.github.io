@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = document.selection.BatchReplace( filters, nFlags, nExFlags );
+nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
+nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 ```
 
 ## 参数
@@ -26,14 +26,13 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 
 |     |     |
 | --- | --- |
-| eeFindExtract | 把匹配的行提取到一个新文档中。可以与 eeFindFileAndLine，eeFindFileNamesOnly，eeFindLineOnly，或 eeFindMatchedOnly 合用。如果没有与这些标志合用，会假定 eeFindLineOnly。 |
-| eeFindFileAndLine | 不会在搜索结果中显示文件名，行号，以及包含搜索字符串的行。一定要与 eeFindExtract 合用。不能与 eeFindFileNamesOnly，eeFindLineOnly 或 eeFindMatchedOnly 合用。 |
-| eeFindFileNamesOnly | 仅在搜索结果中显示文件名，包含搜索字符串的行不会被显示。一定要与 eeFindExtract 合用。不能与 eeFindFileAndLine，eeFindLineOnly 或 eeFindMatchedOnly 合用。 |
-| eeFindLineOnly | 仅在搜索结果中显示包含搜索字符串的行。一定要与 eeFindExtract 合用。不能与 eeFindFileAndLine，eeFindMatchedOnly 或 eeFindFileNamesOnly 合用。 |
-| eeFindMatchedOnly | 仅在搜索结果中显示匹配的字符串。一定要与 eeFindExtract 合用。不能与 eeFindFileAndLine，eeFindFileNamesOnly 或 eeFindLineOnly 合用。 |
+| eeFindExtract | 把匹配的行提取到一个新文档中。可以与 eeFindFileNamesOnly，eeFindLineOnly，或 eeFindMatchedOnly 合用。如果没有与这些标志合用，会假定 eeFindLineOnly。 |
+| eeFindFileNamesOnly | 仅在搜索结果中显示文件名，包含搜索字符串的行不会被显示。一定要与 eeFindExtract 合用。不能与 eeFindLineOnly 或 eeFindMatchedOnly 合用。 |
+| eeFindLineOnly | 仅在搜索结果中显示包含搜索字符串的行。一定要与 eeFindExtract 合用。不能与 eeFindMatchedOnly 或 eeFindFileNamesOnly 合用。 |
+| eeFindMatchedOnly | 仅在搜索结果中显示匹配的字符串。一定要与 eeFindExtract 合用。不能与 eeFindFileNamesOnly 或 eeFindLineOnly 合用。 |
 | eeFindMatchDotNL | 正则表达式 "." 匹配换行符。 |
 | eeFindOutput | 把提取结果显示在输出栏中。一定要与 eeFindExtract 合用。 |
-| eeFindReplaceEmbeddedNL | Matches embedded newlines in CSV documents and does not match other newlines. |
+| eeFindReplaceEmbeddedNL | 在 CSV 文档中只匹配嵌入式换行，不匹配其他换行。 |
 | eeFindReplaceOpenDoc | 在同一个框架窗口中，搜索所有打开的文档。 |
 | eeFindReplaceQuiet | 状态栏上不显示消息如果没有找到任何字符串的话。 |
 | eeFindReplaceSelOnly | 仅在选区内搜索。 |
@@ -47,7 +46,6 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 |     |     |
 | --- | --- |
 | eeExFindBOL | 正则表达式 ‘^’ 可匹配选取部分的开头。 |
-| eeExFindCountFrequency | 根据提取结果创建一个常用字符串表。必须与 eeFindExtract 和 eeFindLineOnly 或 eeFindMatchedOnly 结合使用。必须启用窗口标签页。 |
 | eeExFindEOL | 正则表达式 ‘$’ 可匹配选取部分的末尾。 |
 | eeExFindInsertColumn | 为提取的列创建一个新的 CSV 列。必须在 nFlags 中指定 eeFindExtract。新列将插入到原始列的右侧。 |
 | eeExFindLookaround | 只在选区内进行正则表达式搜索时用前后断言。 |

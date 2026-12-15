@@ -1,6 +1,6 @@
 # MaxDetectLines 속성 (Csv 개체)
 
-사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **감지할 최대 줄 수** 텍스트 상자에 해당합니다.
+사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **감지할 최대 줄 수** 텍스트 상자에 해당합니다. 값은 1 이상이어야 합니다.
 
 ### \[JavaScript\]
 

@@ -6,16 +6,22 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.MarginNormal;
-object.MarginNormal = b;
+n = object.MarginNormal;
+object.MarginNormal = n;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.MarginNormal
-object.MarginNormal = b
+n = object.MarginNormal
+object.MarginNormal = n
 ```
+
+## パラメーター
+
+`n`
+
+文字数を 10 から 32767 までの値で指定します。この範囲外の値を指定するとエラーが発生します。
 
 ## バージョン
 

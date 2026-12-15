@@ -11,7 +11,7 @@ document.SetCell( yLine, iColumn, str, flags );
 ### \[VBScript\]
 
 ```vbscript
-document.SetCell( yLine, iColumn, str, flags )
+document.SetCell yLine, iColumn, str, flags
 ```
 
 ## パラメーター
@@ -30,7 +30,7 @@ document.SetCell( yLine, iColumn, str, flags )
 
 `flags`
 
-次のいずれかの値を指定します。
+次のいずれかの値を指定します。省略すると、eeAutoQuote が指定されます。
 
 |     |     |
 | --- | --- |

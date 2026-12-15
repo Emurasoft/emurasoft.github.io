@@ -10,7 +10,7 @@
 | [HorizontalBar](horizontal_bar) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **水平滚动条** 下拉列表框相对应。 |
 | [HorizontalGrid](horizontal_grid) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **水平格线** 复选框相对应。 |
 | [HorizontalLine](horizontal_line) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **水平线** 复选框相对应。 |
-| [HorizontalPage](horizontal_page) | Corresponds to the **总是启用 1 页水平滚动** 复选框相对应。 |
+| [HorizontalPage](horizontal_page) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **总是启用 1 页水平滚动** 复选框相对应。 |
 | [MoveCursorScroll](move_cursor_scroll) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **通过滚动位置移动光标** 复选框相对应。 |
 | [ShowOnlyActive](show_only_active) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **只在活动窗格中显示滚动条** 复选框相对应。 |
 | [Smooth](smooth) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **平滑滚动** 复选框相对应。 |

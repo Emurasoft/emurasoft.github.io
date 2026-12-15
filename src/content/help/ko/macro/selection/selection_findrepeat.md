@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.FindRepeat( nFlags );
+bFound = document.selection.FindRepeat( nFlags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.FindRepeat nFlags
+bFound = document.selection.FindRepeat( nFlags )
 ```
 
 ## 매개 변수
@@ -25,6 +25,10 @@ document.selection.FindRepeat nFlags
 | eeFindRepeatNext | 커서 위치에서 아래쪽으로 검색합니다. |
 | eeFindRepeatPrevious | 커서 위치에서 위쪽으로 검색합니다. |
 | eeFindRepeatWord | 선택 영역이 비어 있으면 커서 위치의 단어를 검색합니다. |
+
+## 반환 값
+
+문자열을 찾으면 true를, 찾지 못하면 false를 반환합니다.
 
 ## 버전
 

@@ -5,15 +5,15 @@
 ### \[JavaScript\]
 
 ```javascript
-n = obj.Enabled;
-obj.Enabled = n;
+b = item.Enabled;
+item.Enabled = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-n = obj.Enabled;
-obj.Enabled = n;
+b = item.Enabled
+item.Enabled = b
 ```
 
 ## バージョン

@@ -14,7 +14,7 @@ nNewlineCode = document.NewlineCode;
 nNewlineCode = document.NewlineCode
 ```
 
-## Parameters
+## パラメーター
 
 `nNewlineCode`
 
@@ -27,6 +27,6 @@ nNewlineCode = document.NewlineCode
 | eeLfOnly | LF only |
 | eeNewlineMixed | Mixed |
 
-### バージョン
+## バージョン
 
-EmEditor Professional Version 14.6 以上で利用できます。
+EmEditor Professional Version 17.6 以上で利用できます。

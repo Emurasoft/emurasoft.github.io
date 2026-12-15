@@ -5,24 +5,24 @@ CSV 문서에서 세로로 인접한 중복 셀을 결합합니다.
 ### \[JavaScript\]
 
 ```javascript
-nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale );
+nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, nFlags, strLocale );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale )
+nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, nFlags, strLocale )
 ```
 
 ## 매개 변수
 
-`strColumns`
+`strColumnsToInspect`
 
 쉼표로 구분된 1부터 시작하는 열 인덱스를 포함하는 문자열을 지정합니다. 예를 들어 "1,3,5"는 열 1, 3, 5를 의미합니다. 지정한 열에서 중복을 검사합니다.
 
 `strColumnsToCombine`
 
-쉼표로 구분된 1부터 시작하는 열 인덱스를 포함하는 문자열을 지정합니다. 예를 들어 "1,3,5"는 열 1, 3, 5를 의미합니다. 지정한 열이 결합됩니다.
+쉼표로 구분된 1부터 시작하는 열 인덱스를 포함하는 문자열을 지정합니다. 예를 들어 "1,3,5"는 열 1, 3, 5를 의미합니다. 지정한 열이 결합됩니다. 이 열에는 `strColumnsToInspect`에 지정한 열이 포함되면 안 됩니다.
 
 `strInsert`
 
@@ -51,7 +51,7 @@ nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strIns
 | V | 역순으로 정렬합니다. |
 | W | 문자열을 단어 수로 정렬합니다. |
 
-(+/-): 아래 표에서 정렬 옵션 중 하나를 선택합니다.
+(+/-): 아래 표에서 정렬 옵션 중 하나를 선택합니다. R과 V에서는 이 필드를 생략합니다.
 
 |     |     |
 | --- | --- |

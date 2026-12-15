@@ -17,6 +17,7 @@
 | [`ExStyle`](exstyle) | 지정한 창의 확장 스타일을 반환합니다. |
 | [`Height`](height) | 창의 높이를 반환하거나 설정합니다. |
 | [`hWnd`](hwnd) | 창의 핸들 값을 검색하거나 설정합니다. |
+| [`Id`](id) | 창의 식별자를 반환합니다. |
 | [`Interface`](interface) | Interface 개체를 반환합니다. |
 | [`LeftX`](leftx) | 지정한 창의 가로 위치를 픽셀 단위로 반환하거나 설정합니다. |
 | [`OutputBar`](output_bar) | OutputBar 개체를 반환합니다. |
@@ -26,8 +27,8 @@
 | [`ScriptFullName`](scriptfullname) | 현재 실행 중인 매크로 파일의 전체 경로와 파일 이름을 검색합니다. |
 | [`ScriptName`](scriptname) | 현재 실행 중인 매크로 파일의 파일 이름만 검색합니다. |
 | [`Style`](style) | 지정한 창의 스타일을 반환합니다. |
-| **[scrollX](window_scrollx)** | 스크롤 막대의 가로 위치를 반환합니다. |
-| **[scrollY](window_scrolly)** | 스크롤 막대의 세로 위치를 반환합니다. |
+| **[scrollX](window_scrollx)** | 스크롤 막대의 가로 위치를 반환하거나 설정합니다. |
+| **[scrollY](window_scrolly)** | 스크롤 막대의 세로 위치를 반환하거나 설정합니다. |
 | [`shell`](shell) | Shell 개체를 반환합니다. |
 | **[status](window_status)** | 상태 표시줄에 표시되는 문자열을 검색하거나 설정합니다. |
 | [`ThreadID`](thread_id) | 창을 만든 스레드의 식별자를 반환합니다. |
@@ -79,6 +80,7 @@ find_window
 find_window_by_id
 height
 hwnd
+id
 interface
 leftx
 output_bar

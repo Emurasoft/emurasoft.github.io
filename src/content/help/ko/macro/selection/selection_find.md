@@ -30,7 +30,7 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 | eeFindBookmark | 문자열이 일치하는 줄에 책갈피를 설정합니다. |
 | eeFindCount | 일치하는 문자열의 출현 횟수를 셉니다. |
 | eeFindExtract | 일치하는 줄을 새 문서로 추출합니다. eeFindFileAndLine, eeFindFileNamesOnly, eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용합니다. 이러한 플래그를 하나도 함께 사용하지 않으면 eeFindLineOnly로 간주됩니다. |
-| eeFindFileAndLine | 파일 이름, 줄 번호 및 검색한 문자열을 포함하는 줄 전체가 결과로 표시되지 않습니다. eeFindExtract와 함께 사용해야 합니다. eeFindFileNamesOnly, eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용할 수 없습니다. |
+| eeFindFileAndLine | 파일 이름, 줄 번호 및 검색한 문자열을 포함하는 줄 전체가 결과로 표시됩니다. eeFindExtract와 함께 사용해야 합니다. eeFindFileNamesOnly, eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용할 수 없습니다. |
 | eeFindFileNamesOnly | 파일 이름만 표시되고, 검색한 문자열을 포함하는 줄 전체는 결과로 표시되지 않습니다. eeFindExtract와 함께 사용해야 합니다. eeFindFileAndLine, eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용할 수 없습니다. |
 | eeFindLineOnly | 검색한 문자열을 포함하는 줄 전체만 결과로 표시됩니다. eeFindExtract와 함께 사용해야 합니다. eeFindFileAndLine, eeFindMatchedOnly 또는 eeFindFileNamesOnly와 함께 사용할 수 없습니다. |
 | eeFindMatchedOnly | 일치하는 문자열만 결과로 표시됩니다. eeFindExtract와 함께 사용해야 합니다. eeFindFileAndLine, eeFindFileNamesOnly 또는 eeFindLineOnly와 함께 사용할 수 없습니다. |

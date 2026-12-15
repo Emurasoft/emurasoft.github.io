@@ -18,7 +18,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 `nFlags`
 
-다음 값의 조합을 지정할 수 있습니다. eeJoinSimpleMerge, eeJoinContain, eeJoinStartWith, eeJoinEndWith는 함께 사용할 수 없습니다.
+다음 값의 조합을 지정할 수 있습니다. eeJoinSimpleMerge, eeJoinContain, eeJoinStartWith, eeJoinEndWith, eeJoinMatchSplitBoth, eeJoinMatchSplitOne은 함께 사용할 수 없습니다.
 
 |     |     |
 | --- | --- |
@@ -36,7 +36,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 | eeJoinMatchSplitBoth | 분할된 두 문자열이 일치합니다. |
 | eeJoinMatchSplitOne | Key1이 분할된 Key2와 일치합니다. |
 | eeJoinFuzzy | 퍼지 일치를 사용합니다. 이 플래그는 eeJoinEndWith, eeJoinMatchSplitBoth 또는 eeJoinMatchSplitOne과 함께 사용할 수 없습니다. 이 플래그를 사용하면 처리가 느려집니다. |
-| eeJoinSwap | eeJoinContain, eeJoinStatWith, eeJoinEndWith 또는 eeJoinMatchSplitOne도 지정한 경우 Key1과 Key2를 바꿉니다. |
+| eeJoinSwap | eeJoinContain, eeJoinStartWith, eeJoinEndWith 또는 eeJoinMatchSplitOne도 지정한 경우 Key1과 Key2를 바꿉니다. |
 
 `strDocument1`
 
@@ -69,7 +69,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 ## 반환 값
 
-반환 값은 지정한 문자열과 일치하는 줄의 수입니다.
+반환 값은 새 문서의 줄 수입니다.
 
 ## 버전
 

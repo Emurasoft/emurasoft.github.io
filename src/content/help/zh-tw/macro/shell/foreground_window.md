@@ -11,7 +11,7 @@ wnd = shell.ForegroundWindow;
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.ForegroundWindow
+Set wnd = shell.ForegroundWindow
 ```
 
 ## 示例
@@ -19,7 +19,7 @@ wnd = shell.ForegroundWindow
 ### \[JavaScript\]
 
 ```javascript
-wnd = shell.FouregroundWindow;
+wnd = shell.ForegroundWindow;
 str = wnd.Caption;
 alert( str );
 ```
@@ -27,7 +27,7 @@ alert( str );
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.FouregroundWindow
+Set wnd = shell.ForegroundWindow
 str = wnd.Caption
 alert str
 ```

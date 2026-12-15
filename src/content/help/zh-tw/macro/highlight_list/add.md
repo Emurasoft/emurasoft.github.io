@@ -22,15 +22,19 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 `nColor`
 
-指定被亮顯的字串的顏色。
+指定被亮顯的字串的顏色。有關值，請參閱 [Color 屬性](../highlight_item/color)。
 
 `bWord`
 
 與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **全詞符合時亮顯** 核取方塊相對應。
 
+`bRightSide`
+
+與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **亮顯單字及其右側文字** 核取方塊相對應。
+
 `bRightAll`
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **亮顯到選定單字右側** 核取方塊相對應。
+與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **亮顯單字及其右側區域** 核取方塊相對應。
 
 `bCase`
 

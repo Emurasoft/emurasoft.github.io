@@ -1,17 +1,19 @@
 # scrollX 속성 (Window 개체)
 
-스크롤 막대의 가로 위치를 반환합니다.
+스크롤 막대의 가로 위치를 반환하거나 설정합니다. 위치는 1부터 시작합니다.
 
 ### \[JavaScript\]
 
 ```javascript
 xPos = scrollX;
+scrollX = xPos;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 xPos = scrollX
+scrollX = xPos
 ```
 
 ## 버전

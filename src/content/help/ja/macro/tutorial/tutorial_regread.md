@@ -2,13 +2,13 @@
 
 レジストリを操作するには、WshShell オブジェクトの RegRead メソッド、RegWrite メソッド、および RegDelete メソッドを利用することができます。
 
-この例では、実行中のマクロのファイル名をレジストリから取得して表示します。
+この例では、選択されているマクロのファイル名をレジストリから取得して表示します。
 
 ### \[JavaScript (JScript)\]
 
 ```javascript
 WshShell = new ActiveXObject( "WScript.Shell" );
-str = WshShell.RegRead( "HKCU\\\Software\\\EmSoft\\\EmEditor v3\\\Common\\\MacroFile");
+str = WshShell.RegRead( "HKCU\\Software\\EmSoft\\EmEditor v3\\Common\\MacroFile" );
 alert( str );
 ```
 
@@ -16,7 +16,7 @@ alert( str );
 
 ```vbscript
 Set WshShell = CreateObject( "WScript.Shell" )
-str = WshShell.RegRead( "HKCU\\Software\\EmSoft\\EmEditor v3\\Common\\MacroFile" )
+str = WshShell.RegRead( "HKCU\Software\EmSoft\EmEditor v3\Common\MacroFile" )
 alert str
 ```
 

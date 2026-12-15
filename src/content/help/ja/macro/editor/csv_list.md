@@ -16,6 +16,10 @@ Set csvs = editor.CsvList
 editor.CsvList = csvs
 ```
 
+## 解説
+
+設定するオブジェクトは、このプロパティから取得した CsvList コレクションである必要があります。他のオブジェクトを指定すると、エラーが発生します。
+
 ## バージョン
 
 EmEditor Professional Version 19.4 以上で利用できます。

@@ -11,16 +11,16 @@ doc = editor.CsvList.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-doc = editor.CsvList.Item( Index )
+Set doc = editor.CsvList.Item( Index )
 ```
 
-## 範例
+## 參數
 
 `Index`
 
 將 Csv 對象的索引指定為基於 1 的整數。
 
-## Examples
+## 範例
 
 ### \[JavaScript\]
 

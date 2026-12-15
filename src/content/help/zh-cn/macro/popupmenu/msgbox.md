@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.MsgBox( message, message2, flags );
+id = popupmenu.MsgBox( strMessage, strMessage2, flags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.MsgBox( message, message2, flags )
+id = popupmenu.MsgBox( strMessage, strMessage2, flags )
 ```
 
 ## 参数
@@ -36,6 +36,14 @@ id = popupmenu.MsgBox( message, message2, flags )
 | eeIconStop | 对话框中出现一个停止标志图标。 |
 | eeIconExclamation | 对话框中出现一个感叹号图标。 |
 | eeIconInformation | 对话框中出现一个由圆圈中的小写字母 i 组成的图标。 |
+
+## 返回值
+
+返回所选按钮、单选按钮或命令链接的标识符。如果选择了 **取消** 按钮或菜单中没有项目，则返回 0。
+
+## 备注
+
+第一个以 eeMenuChecked 添加的项目将成为默认按钮或初始选中的单选按钮。如果用户选择了 **停止宏** 复选框，宏将停止。
 
 ## 示例
 

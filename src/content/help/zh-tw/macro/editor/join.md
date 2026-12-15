@@ -18,7 +18,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 `nFlags`
 
-您能從如下值中指定一個組合。不能組合 eeJoinSimpleMerge，eeJoinContain，eeJoinStartWith，和 eeJoinEndWith。
+您能從如下值中指定一個組合。不能組合 eeJoinSimpleMerge，eeJoinContain，eeJoinStartWith，eeJoinEndWith，eeJoinMatchSplitBoth，和 eeJoinMatchSplitOne。
 
 |     |     |
 | --- | --- |
@@ -36,7 +36,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 | eeJoinMatchSplitBoth | 兩個分割的字串都符合。 |
 | eeJoinMatchSplitOne | Key1 符合分割的 Key2。 |
 | eeJoinFuzzy | 使用模糊比對。 此旗標不能與 eeJoinEndWith、eeJoinMatchSplitBoth 或 eeJoinMatchSplitOne 結合使用。此旗標會使過程變慢。 |
-| eeJoinSwap | Key1 和 Key2 互換，如果還指定了 eeJoinContain，eeJoinStatWith，eeJoinEndWith，或 eeJoinMatchSplitOne。 |
+| eeJoinSwap | Key1 和 Key2 互換，如果還指定了 eeJoinContain，eeJoinStartWith，eeJoinEndWith，或 eeJoinMatchSplitOne。 |
 
 `strDocument1`
 
@@ -58,7 +58,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 指定字串來選擇要包括在輸出文檔中的欄。例如，"file1.csv>column1,file2.csv>column2"。
 
-`strSeperator`
+`strSeparator`
 
 在分割儲存格時，將字串指定為分隔符號。除非指定 eeJoinMatchSplitBoth 或 eeJoinMatchSplitOne，否則將忽略此參數。
 
@@ -68,7 +68,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 ## 返回值
 
-返回值是與指定字串符合的行數。
+返回值是新文檔的行數。
 
 ## 版本
 

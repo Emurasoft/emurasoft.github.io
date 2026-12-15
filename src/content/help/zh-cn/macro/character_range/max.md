@@ -1,6 +1,6 @@
 # Max 属性 (CharacterRange 对象)
 
-指定对象的最大字符。
+以 Unicode 码位指定对象的最大字符。
 
 ### \[JavaScript\]
 

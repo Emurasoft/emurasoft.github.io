@@ -20,7 +20,7 @@ document.Encoding = nEncoding
 
 `nEncoding`
 
-从 **[编码常数](../const/const_encoding)** 中选择或指定任何用于 Windows 操作系统的代码页。
+从 **[编码常数](../const/const_encoding)** 中选择或指定任何用于 Windows 操作系统的代码页。不能设置自动检测编码，例如日语 (自动检测)。
 
 ## 版本
 

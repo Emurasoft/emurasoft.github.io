@@ -1,6 +1,6 @@
 # PrintList 属性 (FontProp 对象)
 
-检索 PrintList 对象。
+检索用于打印的 [FontList 集合](../font_list/index)。
 
 ### \[JavaScript\]
 
@@ -11,7 +11,7 @@ list = object.PrintList;
 ### \[VBScript\]
 
 ```vbscript
-list = object.PrintList
+Set list = object.PrintList
 ```
 
 ## 版本

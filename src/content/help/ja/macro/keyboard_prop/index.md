@@ -1,4 +1,4 @@
-# Keyboard オブジェクト
+# KeyboardProp オブジェクト
 
 ## プロパティ
 

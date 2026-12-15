@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = document.selection.BatchReplace( filters, nFlags, nExFlags );
+nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
+nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 ```
 
 ## 引数
@@ -26,11 +26,10 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 
 |     |     |
 | --- | --- |
-| eeFindExtract | 見つかった行を抽出して新規文書を作成します。eeFindFileAndLine、eeFindFileNamesOnly、eeFindLineOnly、または eeFindMatchedOnly と組み合わせて指定します。これらのフラグが指定されない場合には、eeFindLineOnly が指定されたとみなされます。 |
-| eeFindFileAndLine | ファイル名、行番号、および検索した文字列を含む行の内容が結果として表示されます。eeFindExtract と組み合わせて使用します。eeFindFileNamesOnly、eeFindLineOnly または eeFindMatchedOnly と組み合わせて指定できません。 |
-| eeFindFileNamesOnly | ファイル名のみ表示します。eeFindExtract と組み合わせて使用します。eeFindFileAndLine、eeFindLineOnly または eeFindMatchedOnly と組み合わせて指定できません。 |
-| eeFindLineOnly | 検索した文字列を含む行の内容だけが結果として表示されます。eeFindExtract と組み合わせて使用します。eeFindFileAndLine、eeFindMatchedOnly または eeFindFileNamesOnly と組み合わせて指定できません。 |
-| eeFindMatchedOnly | 一致した文字列のみが結果として表示されます。eeFindExtract と組み合わせて使用します。eeFindFileAndLine、eeFindFileNamesOnly または eeFindLineOnly と組み合わせて指定できません。 |
+| eeFindExtract | 見つかった行を抽出して新規文書を作成します。eeFindFileNamesOnly、eeFindLineOnly、または eeFindMatchedOnly と組み合わせて指定します。これらのフラグが指定されない場合には、eeFindLineOnly が指定されたとみなされます。 |
+| eeFindFileNamesOnly | ファイル名のみ表示します。eeFindExtract と組み合わせて使用します。eeFindLineOnly または eeFindMatchedOnly と組み合わせて指定できません。 |
+| eeFindLineOnly | 検索した文字列を含む行の内容だけが結果として表示されます。eeFindExtract と組み合わせて使用します。eeFindMatchedOnly または eeFindFileNamesOnly と組み合わせて指定できません。 |
+| eeFindMatchedOnly | 一致した文字列のみが結果として表示されます。eeFindExtract と組み合わせて使用します。eeFindFileNamesOnly または eeFindLineOnly と組み合わせて指定できません。 |
 | eeFindMatchDotNL | 正規表現「.」が改行コードに一致することができます。 |
 | eeFindOutput | 抽出結果をアウトプット バーに表示します。eeFindExtract と組み合わせて使用します。 |
 | eeFindReplaceEmbeddedNL | CSV文書に埋め込まれた改行コードを検索し、その他の改行コードは検索しません。 |
@@ -47,7 +46,6 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 |     |     |
 | --- | --- |
 | eeExFindBOL | 正規表現「^」が選択の最初に一致することができます。 |
-| eeExFindCountFrequency | 抽出の結果より頻出文字列の表を作成します。eeFindExtract と、eeFindLineOnly または eeFindMatchedOnly と組み合わせて使用します。ウィンドウのタブが有効である必要があります。 |
 | eeExFindEOL | 正規表現「$」が選択の最後に一致することができます。 |
 | eeExFindInsertColumn | 置換表現によって新しい CSV 列を作成し、元の列は変更されません。nFlags パラメーターに eeFindReplaceRegExp が指定されていない場合、置換表現は空である必要があり、新しい列は一致した文字列を変更なしに埋められます。新しい列は元の列の右側に挿入されます。eeFindExtract と共に指定する必要があります。 |
 | eeExFindLookaround | 選択範囲のみの正規表現を使用する検索で周辺を見ます。 |

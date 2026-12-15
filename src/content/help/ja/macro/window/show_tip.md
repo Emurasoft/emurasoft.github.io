@@ -26,10 +26,10 @@ ShowTip strTip, flags
 
 |     |     |
 | --- | --- |
-| SHOW\_TIP\_ACTIVE\_STRING | マウス ポインターがポイントされているアクティブな文字列にツール チップを表示します。 |
-| SHOW\_TIP\_CURRENT\_CARET | キャレット位置にツール チップを表示します。 |
-| SHOW\_TIP\_CURRENT\_MOUSE | マウス ポインター位置にツール チップを表示します。 |
-| SHOW\_TIP\_HIDE | 既にツール チップが表示されている場合、非表示にします。 |
+| eeShowTipActiveString | マウス ポインターがポイントされているアクティブな文字列にツール チップを表示します。 |
+| eeShowTipCurrentCaret | キャレット位置にツール チップを表示します。 |
+| eeShowTipCurrentMouse | マウス ポインター位置にツール チップを表示します。 |
+| eeShowTipHide | 既にツール チップが表示されている場合、非表示にします。 |
 
 ## バージョン
 

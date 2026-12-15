@@ -21,8 +21,8 @@ reg.Engine = n;
 ### \[VBScript\]
 
 ```vbscript
-n = reg.Engine;
-reg.Engine = n;
+n = reg.Engine
+reg.Engine = n
 ```
 
 ## バージョン

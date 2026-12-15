@@ -11,7 +11,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.ReplaceInFiles strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ]
+nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
 ```
 
 ## 參數
@@ -71,6 +71,7 @@ nFound = editor.ReplaceInFiles strFind, strReplace, strPath, nFlags, [ nEncoding
 | eeExFindRegexBoost | 使用 Boost.Regex 作為規則運算式引擎。 |
 | eeExFindRegexOnigmo | 使用 Onigmo 作為規則運算式引擎，Ruby 語法。 |
 | eeExFindRegexOnigmoPerl | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |
+| eeExFindSeparateCRLF | 分別處理 CR 和 LF。 |
 
 `nLimit`
 

@@ -16,6 +16,10 @@ s = object.End
 object.End = s
 ```
 
+## 참고
+
+값은 [RegExp](reg_exp) 속성에 따라 다릅니다. RegExp가 `false`이면 문자열의 첫 번째 문자만 사용됩니다. RegExp가 `true`이면 문자열 전체가 정규식으로 사용되며, 최대 511자까지 지정할 수 있습니다. 이 속성을 설정하기 전에 RegExp 속성을 설정하십시오.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

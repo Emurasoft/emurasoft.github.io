@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-popupmenu.Track( flags );
+id = popupmenu.Track( flags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-popupmenu.Track flags
+id = popupmenu.Track( flags )
 ```
 
 ## パラメーター
@@ -23,6 +23,10 @@ popupmenu.Track flags
 |     |     |
 | --- | --- |
 | eePosMouse | 現在のマウス ポインターの位置にポップアップ メニューを表示します。 |
+
+## 戻り値
+
+選択されたメニュー項目の ID を返します。項目が選択されなかった場合は 0 を返します。
 
 ## バージョン
 

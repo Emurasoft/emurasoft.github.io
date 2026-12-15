@@ -1,17 +1,17 @@
 # MsgBox メソッド (PopupMenu オブジェクト)
 
-オブジェクトにより提供された情報をもとにダイアログ ボックスを表示して、選択されたボタン、ラジオ ボタン、またはコマンド リンクの ID を返します。このメッセージはセパレーターとサブ メニューを無視します。
+オブジェクトにより提供された情報をもとにダイアログ ボックスを表示して、選択されたボタン、ラジオ ボタン、またはコマンド リンクの ID を返します。このメソッドはセパレーターとサブ メニューを無視します。
 
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.MsgBox( message, message2, flags );
+id = popupmenu.MsgBox( strMessage, strMessage2, flags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.MsgBox( message, message2, flags )
+id = popupmenu.MsgBox( strMessage, strMessage2, flags )
 ```
 
 ## パラメーター
@@ -36,6 +36,14 @@ id = popupmenu.MsgBox( message, message2, flags )
 | eeIconStop | ダイアログ ボックスに停止サインのアイコンを表示します。 |
 | eeIconExclamation | ダイアログ ボックスに感嘆符のアイコンを表示します。 |
 | eeIconInformation | ダイアログ ボックスに丸の中に小文字の i があるアイコンを表示します。 |
+
+## 戻り値
+
+選択されたボタン、ラジオ ボタン、またはコマンド リンクの ID を返します。 \[キャンセル\] ボタンが選択された場合、またはメニューに項目がない場合は 0 を返します。
+
+## 解説
+
+eeMenuChecked を指定して最初に追加された項目が、既定のボタン、または最初に選択されるラジオ ボタンになります。ユーザーが \[マクロの停止\] チェック ボックスをチェックすると、マクロは停止します。
 
 ## 例
 

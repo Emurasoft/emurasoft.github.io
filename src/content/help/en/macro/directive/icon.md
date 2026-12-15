@@ -3,7 +3,7 @@
 Specifies the icon to use the toolbar button. This directive must be specified at the first lines of the script above the main code.
 
 ```
-#icon = " _filename_", _index_
+#icon = "_filename_", _index_
 ```
 
 ## Parameters

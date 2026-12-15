@@ -11,7 +11,7 @@ document.InsertColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines );
 ### \[VBScript\]
 
 ```vbscript
-document.InsertColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines )
+document.InsertColumn iColumn, strInsert, strDelimiter, flags, yTop, yLines
 ```
 
 ## パラメーター

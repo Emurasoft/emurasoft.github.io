@@ -41,7 +41,7 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 ## 戻り値
 
-エラーが発生すると戻り値は負の数になります。そうでなければ、eePluginExecuteCommand が指定されると、戻り値は 0 になります。eePluginUserMessage が指定されると、戻り値の意味は各プラグインに依存します。eePluginQueryStatus が指定されると、戻り値は次の値の組み合わせになります。
+プラグインが見つからない場合、またはプラグインを実行できない場合は、エラーが発生します。そうでなければ、eePluginExecuteCommand が指定されると、戻り値は 0 になります。eePluginUserMessage が指定されると、戻り値の意味は各プラグインに依存します。eePluginQueryStatus が指定されると、戻り値は次の値の組み合わせになります。
 
 |     |     |
 | --- | --- |
@@ -54,7 +54,7 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 ```javascript
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 0, "<${1:p}>${2:${SelText}}</$1>$0" );
-editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 1, "General\\\\Date");
+editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 1, "General\\Date");
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 2, "/General/Date" );
 ```
 

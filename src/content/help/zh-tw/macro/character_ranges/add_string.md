@@ -18,7 +18,7 @@ list.AddString sFind, sTreatAs
 
 `sFind`
 
-指定要搜索的字串。
+指定要搜索的字串。此字串不能為空。
 
 `sTreatAs`
 

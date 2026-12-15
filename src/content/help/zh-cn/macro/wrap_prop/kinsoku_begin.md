@@ -16,6 +16,10 @@ str = object.KinsokuBegin
 object.KinsokuBegin = str
 ```
 
+## 备注
+
+该字符串最多可以有 127 个字符。
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

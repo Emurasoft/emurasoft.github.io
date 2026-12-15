@@ -18,7 +18,7 @@ b  = reg.Test( strText )
 
 `strText`
 
-테스트할 문자열을 지정합니다.
+테스트할 문자열을 지정합니다. 이 문자열은 비워 둘 수 없습니다.
 
 ## 반환 값
 
@@ -31,7 +31,7 @@ b  = reg.Test( strText )
 ```javascript
 re = editor.regex;
 re.Engine = eeExFindRegexOnigmo;
-re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\\.[A-Z]{2,}$";
+re.Pattern = "^[A-Z0-9.%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$";
 re.IgnoreCase = true;
 b = re.Test( "john@test.com" );
 if( b ) alert( "the regular expression matched" );
@@ -42,7 +42,7 @@ if( b ) alert( "the regular expression matched" );
 ```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
-re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$"
+re.Pattern = "^[A-Z0-9.%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$"
 re.IgnoreCase = True
 b = re.Test( "john@test.com" )
 If b Then alert( "the regular expression matched" )

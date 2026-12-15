@@ -5,15 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.List;
-object.List = b;
+list = object.List;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.List
-object.List = b
+Set list = object.List
 ```
 
 ## バージョン

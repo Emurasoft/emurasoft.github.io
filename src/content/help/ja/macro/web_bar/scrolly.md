@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-xPos = WebBar.scrollY;
+yPos = WebBar.scrollY;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-xPos = WebBar.scrollY
+yPos = WebBar.scrollY
 ```
 
 ## バージョン

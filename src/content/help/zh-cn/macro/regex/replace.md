@@ -35,11 +35,11 @@ strResult = reg.Replace( strText, strReplace )
 ```javascript
 re = editor.regex;
 re.Engine = eeExFindRegexOnigmo;
-re.Pattern = "([A-Z0-9.\%+-]+)@([A-Z0-9.-]+\\\.[A-Z]{2,})";
+re.Pattern = "([A-Z0-9.%+-]+)@([A-Z0-9.-]+\\.[A-Z]{2,})";
 re.IgnoreCase = true;
 re.OnlyWord = false;
 strOrg = "The email address is john@test.com."
-strNew = re.Replace( strOrg, "\\\\1 at \\\\2" );
+strNew = re.Replace( strOrg, "\\1 at \\2" );
 if( strOrg != strNew ) {
 alert( strNew );
 }
@@ -50,11 +50,11 @@ alert( strNew );
 ```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
-re.Pattern = "([A-Z0-9.\%+-]+)@([A-Z0-9.-]+\\.[A-Z]{2,})"
+re.Pattern = "([A-Z0-9.%+-]+)@([A-Z0-9.-]+\.[A-Z]{2,})"
 re.IgnoreCase = True
 re.OnlyWord = False
 strOrg = "The email address is john@test.com."
-strNew = re.Replace( strOrg, "\\1 at \\2" )
+strNew = re.Replace( strOrg, "\1 at \2" )
 If strOrg <> strNew Then
 alert( strNew )
 End If

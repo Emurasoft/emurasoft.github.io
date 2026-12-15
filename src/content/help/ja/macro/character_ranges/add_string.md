@@ -18,7 +18,7 @@ list.AddString sFind, sTreatAs
 
 `sFind`
 
-検索する文字列を指定します。
+検索する文字列を指定します。この文字列を空にすることはできません。
 
 `sTreatAs`
 

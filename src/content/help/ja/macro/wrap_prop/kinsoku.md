@@ -13,8 +13,8 @@ object.Kinsoku = b;
 ### \[VBScript\]
 
 ```vbscript
-str = object.Kinsoku
-object.Kinsoku = str
+b = object.Kinsoku
+object.Kinsoku = b
 ```
 
 ## バージョン

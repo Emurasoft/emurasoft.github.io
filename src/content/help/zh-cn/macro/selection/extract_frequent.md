@@ -34,9 +34,9 @@ document.selection.ExtractFrequent nType, nFlags, nCsvFormat, nNumOfLines, sIgno
 
 指定要提取的最大字符串数。实际输出可能会超过此数字，以便包括所有同一频率检测到的多个字符串。如果省略，则使用默认值。
 
-`iCsvFormat`
+`nCsvFormat`
 
-指定要显示的 CSV 格式。如果省略，则使用第一个定义的 CSV 格式。
+指定要显示的 CSV 格式。如果省略，则使用上次在提取常用字符串对话框中选择的 CSV 格式。
 
 `nFlags`
 
@@ -48,9 +48,13 @@ document.selection.ExtractFrequent nType, nFlags, nCsvFormat, nNumOfLines, sIgno
 | eeFindReplaceOpenDoc | 在同一个框架窗口中，搜索所有打开的文档。 |
 | eeFindReplaceSelOnly | 仅在选区内搜索。 |
 
-`pszIgnore`
+`sIgnore`
 
 指定在计算常用字符串时要忽略的字符串。多个字符串必须用换行符 (\\n) 分隔。如果省略，则使用空字符串。
+
+## 备注
+
+必须启用窗口标签页。
 
 ## 版本
 

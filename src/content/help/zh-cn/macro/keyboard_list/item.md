@@ -1,6 +1,6 @@
 # Item 属性 (KeyboardList 集合)
 
-为指导索引检索 [KeyboardItem 对象](../keyboard_item/index)。
+为指定索引检索 [KeyboardItem 对象](../keyboard_item/index)。
 
 ### \[JavaScript\]
 
@@ -11,7 +11,7 @@ item = list.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = list.Item( Index )
+Set item = list.Item( Index )
 ```
 
 ## 参数

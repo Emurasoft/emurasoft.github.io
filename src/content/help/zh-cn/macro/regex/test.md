@@ -18,7 +18,7 @@ b  = reg.Test( strText )
 
 `strText`
 
-指定一个要测试的字符串。
+指定一个要测试的字符串。此字符串不能为空。
 
 ## 返回值
 
@@ -31,7 +31,7 @@ b  = reg.Test( strText )
 ```javascript
 re = editor.regex;
 re.Engine = eeExFindRegexOnigmo;
-re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\\.[A-Z]{2,}$";
+re.Pattern = "^[A-Z0-9.%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$";
 re.IgnoreCase = true;
 b = re.Test( "john@test.com" );
 if( b ) alert( "正则表达式匹配" );
@@ -42,7 +42,7 @@ if( b ) alert( "正则表达式匹配" );
 ```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
-re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$"
+re.Pattern = "^[A-Z0-9.%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$"
 re.IgnoreCase = True
 b = re.Test( "john@test.com" )
 If b Then alert( "正则表达式匹配" )

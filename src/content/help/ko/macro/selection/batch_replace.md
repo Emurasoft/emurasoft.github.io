@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = document.selection.BatchReplace( filters, nFlags, nExFlags );
+nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
+nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 ```
 
 ## 매개 변수
@@ -26,11 +26,10 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 
 |     |     |
 | --- | --- |
-| eeFindExtract | 일치하는 줄을 새 문서로 추출합니다. eeFindFileAndLine, eeFindFileNamesOnly, eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용합니다. 이러한 플래그를 하나도 함께 사용하지 않으면 eeFindLineOnly로 간주됩니다. |
-| eeFindFileAndLine | 파일 이름, 줄 번호 및 검색한 문자열을 포함하는 줄 전체가 결과로 표시되지 않습니다. eeFindExtract와 함께 사용해야 합니다. eeFindFileNamesOnly, eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용할 수 없습니다. |
-| eeFindFileNamesOnly | 파일 이름만 표시되고, 검색한 문자열을 포함하는 줄 전체는 결과로 표시되지 않습니다. eeFindExtract와 함께 사용해야 합니다. eeFindFileAndLine, eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용할 수 없습니다. |
-| eeFindLineOnly | 검색한 문자열을 포함하는 줄 전체만 결과로 표시됩니다. eeFindExtract와 함께 사용해야 합니다. eeFindFileAndLine, eeFindMatchedOnly 또는 eeFindFileNamesOnly와 함께 사용할 수 없습니다. |
-| eeFindMatchedOnly | 일치하는 문자열만 결과로 표시됩니다. eeFindExtract와 함께 사용해야 합니다. eeFindFileAndLine, eeFindFileNamesOnly 또는 eeFindLineOnly와 함께 사용할 수 없습니다. |
+| eeFindExtract | 일치하는 줄을 새 문서로 추출합니다. eeFindFileNamesOnly, eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용합니다. 이러한 플래그를 하나도 함께 사용하지 않으면 eeFindLineOnly로 간주됩니다. |
+| eeFindFileNamesOnly | 파일 이름만 표시되고, 검색한 문자열을 포함하는 줄 전체는 결과로 표시되지 않습니다. eeFindExtract와 함께 사용해야 합니다. eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용할 수 없습니다. |
+| eeFindLineOnly | 검색한 문자열을 포함하는 줄 전체만 결과로 표시됩니다. eeFindExtract와 함께 사용해야 합니다. eeFindMatchedOnly 또는 eeFindFileNamesOnly와 함께 사용할 수 없습니다. |
+| eeFindMatchedOnly | 일치하는 문자열만 결과로 표시됩니다. eeFindExtract와 함께 사용해야 합니다. eeFindFileNamesOnly 또는 eeFindLineOnly와 함께 사용할 수 없습니다. |
 | eeFindMatchDotNL | 정규식 "."이 개행 문자와 일치할 수 있습니다. |
 | eeFindOutput | 추출 결과를 출력 모음에 목록으로 표시합니다. eeFindExtract와 함께 사용해야 합니다. |
 | eeFindReplaceEmbeddedNL | CSV 문서에서 셀에 포함된 개행 문자와 일치하고 다른 개행 문자와는 일치하지 않습니다. |
@@ -47,7 +46,6 @@ nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
 |     |     |
 | --- | --- |
 | eeExFindBOL | 정규식 ‘^’가 선택 영역의 시작과 일치할 수 있습니다. |
-| eeExFindCountFrequency | 추출 결과에서 빈도가 높은 문자열의 표를 만듭니다. eeFindExtract와 함께, 그리고 eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용해야 합니다. 창 탭이 사용으로 설정되어 있어야 합니다. |
 | eeExFindEOL | 정규식 ‘$’가 선택 영역의 끝과 일치할 수 있습니다. |
 | eeExFindInsertColumn | 추출된 열에 대한 새 CSV 열을 만듭니다. nFlags에 eeFindExtract를 지정해야 합니다. 새 열은 원래 열의 바로 오른쪽에 삽입됩니다. |
 | eeExFindLookaround | 선택 영역만 대상으로 하는 정규식 검색에서 선택 영역 바깥을 둘러봅니다(lookaround). |

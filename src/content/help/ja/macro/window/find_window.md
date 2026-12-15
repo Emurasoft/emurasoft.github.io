@@ -11,7 +11,7 @@ wndChild = wnd.FindWindow( strClass, strCaption );
 ### \[VBScript\]
 
 ```vbscript
-wndChild = wnd.FindWindow( strClass, strCaption )
+Set wndChild = wnd.FindWindow( strClass, strCaption )
 ```
 
 ## パラメーター
@@ -23,6 +23,10 @@ wndChild = wnd.FindWindow( strClass, strCaption )
 `strCaption`
 
 ウィンドウ名 （タイトル） を指定します。 このパラメーターが空なら、すべてのウィンドウ名が一致します。
+
+## 解説
+
+このメソッドは、ウィンドウの直接の子ウィンドウだけを検索します。一致する子ウィンドウがない場合は、エラーが発生します。
 
 ## 例
 
@@ -36,7 +40,7 @@ alert( wnd.Caption );
 ### \[VBScript\]
 
 ```vbscript
-wnd = FindWindow( "EmEditorView", "" )
+Set wnd = FindWindow( "EmEditorView", "" )
 alert wnd.Caption
 ```
 

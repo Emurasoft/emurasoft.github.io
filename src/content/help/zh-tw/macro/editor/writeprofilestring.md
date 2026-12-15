@@ -18,7 +18,7 @@ editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 
 `nKey`
 
-用下列值之一來指定一個機碼。eeRegConfig 和 eeRegEmEditorPlugin 需要 `pszConfig` 參數來指定機碼。
+用下列值之一來指定一個機碼。eeRegConfig、eeRegEmEditorPlugins 和 eeRegEmEditorUsers 需要 `strConfig` 參數來指定機碼。
 
 |     |     |
 | --- | --- |
@@ -32,15 +32,36 @@ editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 
 `strConfig`
 
-用額外的字串來指定機碼當 eeRegConfig，eeRegEmEditorPlugin，或 eeRegEmEditorUsers 被選取時。
+用額外的字串來指定機碼當 eeRegConfig，eeRegEmEditorPlugins，或 eeRegEmEditorUsers 被選取時。
 
 `strEntry`
 
-指定要檢索的值的名稱。
+指定要寫入的值的名稱。
 
 `strData`
 
 指定要存儲的數據。
+
+`nType`
+
+指定數據類型。可以是零或下列值。如果是零或被省略，則指定普通字串類型。如果指定了其他值，會發生錯誤。
+
+|     |     |
+| --- | --- |
+| eeRegQWord | 數據是以字串表示的 64 位元整數。如果字串以 "0x" 開頭，該整數被視為十六進位整數，否則被視為十進位整數。 |
+
+## 範例
+
+此範例說明如何寫入 64 位元整數值。
+
+### \[JavaScript\]
+
+```javascript
+nLow = 0x02000183;
+nHigh = 0x00000004;
+s64 = "0x" + nHigh.toString(16) + ("00000000" + nLow.toString(16)).slice(-8);
+editor.WriteProfileString( eeRegCommon, "", "FindFlag", s64, eeRegQWord );
+```
 
 ## 版本
 

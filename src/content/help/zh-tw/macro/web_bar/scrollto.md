@@ -1,4 +1,4 @@
-# scrollBy 方法（WebBar 對象）
+# scrollTo 方法（WebBar 對象）
 
 將視窗捲動到指定的位置。
 

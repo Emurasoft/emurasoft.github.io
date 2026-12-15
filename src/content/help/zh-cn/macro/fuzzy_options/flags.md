@@ -11,7 +11,8 @@
 | eeFuzzyIgnoreKanaSize | 忽略大假名和小假名之间的区别。 |
 | eeFuzzyIgnoreKanaType | 忽略平假名与片假名字符之间的区别。 |
 | eeFuzzyIgnoreVS | 忽略变体选择符。 |
-| eeFuzzyIgnoreWidth | 忽略忽略半角和全角字符的区别。全角形式是中文和日文脚本中使用的独特格式。 |
+| eeFuzzyMatchSimilar | 在 [Percent](percent) 和 [MaxEditDistance](max_edit_distance) 属性的限制范围内匹配相似的字符串。此标志默认已设置。 |
+| eeFuzzyIgnoreWidth | 忽略半角和全角字符的区别。全角形式是中文和日文脚本中使用的独特格式。 |
 
 ### \[JavaScript\]
 
@@ -23,8 +24,8 @@ obj.Flags = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.Flags;
-obj.Flags = n;
+n = obj.Flags
+obj.Flags = n
 ```
 
 ## 版本

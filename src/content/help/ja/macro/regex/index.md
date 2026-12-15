@@ -5,9 +5,12 @@
 |     |     |
 | --- | --- |
 | [Engine](engine) | 正規表現エンジンの種類を設定または取得します。 |
+| [ExFlags](ex_flags) | 拡張検索フラグを設定または取得します。 |
+| [Flags](flags) | 検索フラグを設定または取得します。 |
 | [Fuzzy](fuzzy) | あいまい一致のフラグを設定または取得します。 |
 | [Global](global) | グローバル フラグを設定または取得します。 |
 | [IgnoreCase](ignore_case) | 正規表現が大文字と小文字を区別しないかどうかを設定または取得します。 |
+| [match](match) | 最後の一致の Matches コレクションを取得します。 |
 | [OnlyWord](only_word) | 正規表現が単語全体に一致するかどうかを設定または取得します。 |
 | [Pattern](pattern) | 正規表現を設定または取得します。 |
 | [SeparateCrLf](separate_cr_lf) | 正規表現が CR と LF を区別するかどうかを設定または取得します。 |
@@ -28,10 +31,13 @@ EmEditor Professional Version 15.9 以上で利用できます。
 :hidden:
 :maxdepth: 1
 engine
+ex_flags
 find
+flags
 fuzzy
 global
 ignore_case
+match
 only_word
 pattern
 replace

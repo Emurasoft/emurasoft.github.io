@@ -16,6 +16,10 @@ str = object.KinsokuBegin
 object.KinsokuBegin = str
 ```
 
+## 참고
+
+문자열은 최대 127자까지 지정할 수 있습니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

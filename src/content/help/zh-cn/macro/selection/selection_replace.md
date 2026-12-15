@@ -5,15 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = document.selection.Replace( strFind, strReplace,
-nFlags );
+nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = document.selection.Replace( strFind, strReplace,
-nFlags )
+nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 ```
 
 ## 参数
@@ -59,6 +57,7 @@ nFlags )
 | eeExFindFuzzy | 使用模糊匹配。 |
 | eeExFindInsertColumn | 为提取的列创建新的 CSV 列。必须在 nFlags 中指定 eeFindExtract。新列将插入在原始列的右侧。 |
 | eeExFindLookaround | 只在选区内进行正则表达式搜索时用前后断言。 |
+| eeExFindNoOverlap | 查找下一个或上一个匹配项时，不匹配重叠字符串。 |
 | eeExFindNumberRange | 匹配 [数字范围表达式](../../howto/search/number_range_syntax)。此标志不能与 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 合用。 |
 | eeExFindRegexBoost | 把 Boost.Regex 作为正则表达式引擎。不能与 eeExFindRegexOnigmo 或 eeExFindRegexOnigmoPerl 联用。 |
 | eeExFindRegexOnigmo | 把 Onigmo 作为正则表达式引擎，Ruby 语法。 |

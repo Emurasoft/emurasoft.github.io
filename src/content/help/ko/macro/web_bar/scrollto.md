@@ -1,4 +1,4 @@
-# scrollBy 메서드 (WebBar 개체)
+# scrollTo 메서드 (WebBar 개체)
 
 지정한 위치로 창을 스크롤합니다.
 

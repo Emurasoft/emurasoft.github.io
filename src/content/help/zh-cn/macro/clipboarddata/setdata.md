@@ -25,6 +25,7 @@ bSuccess = clipboardData.setData( sDataFormat, sData, iPos )
 | Text | 指定文本格式。 |
 | LineText | 指定行文本格式。 |
 | BoxText | 指定框文本格式。 |
+| Cell | 指定单元格格式。 |
 
 `sData`
 
@@ -32,7 +33,7 @@ bSuccess = clipboardData.setData( sDataFormat, sData, iPos )
 
 `iPos`
 
-可选。指定剪贴板记录中的位置如果你想要设置更旧的剪贴板数据。如果该值是零或被省略，会分配当前数据。
+可选。指定剪贴板记录中的位置如果你想要设置更旧的剪贴板数据。数据会插入到该位置，更旧的数据依次移到下一个位置。如果该值是零或被省略，该数据将成为当前数据。
 
 ## 示例
 

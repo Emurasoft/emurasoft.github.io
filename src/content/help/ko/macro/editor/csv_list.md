@@ -16,6 +16,10 @@ Set csvs = editor.CsvList
 editor.CsvList = csvs
 ```
 
+## 참고
+
+설정할 개체는 이 속성에서 검색한 CsvList 컬렉션이어야 합니다. 다른 개체를 지정하면 오류가 발생합니다.
+
 ## 버전
 
 EmEditor Professional 버전 19.4 이상에서 지원됩니다.

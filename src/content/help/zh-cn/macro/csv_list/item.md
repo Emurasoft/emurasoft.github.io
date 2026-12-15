@@ -11,7 +11,7 @@ doc = editor.CsvList.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-doc = editor.CsvList.Item( Index )
+Set doc = editor.CsvList.Item( Index )
 ```
 
 ## 示例
@@ -20,7 +20,7 @@ doc = editor.CsvList.Item( Index )
 
 将 Csv 对象的索引指定为基于 1 的整数。
 
-## Examples
+## 示例
 
 ### \[JavaScript\]
 

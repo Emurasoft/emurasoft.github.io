@@ -33,7 +33,7 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 | eeCellIncludeNone | 返回的文字不包括加在文字上的雙引號或分隔符。 |
 | eeCellIncludeQuotes | 返回的文字可以包括加在文字上的雙引號，但不包括分隔符。 |
 | eeCellIncludeQuotesAndDelimiter | 返回的文字可以包括加在文字上的雙引號以及分隔符。 |
-| eeCellDontCheckDelimiter | 設定如果每個儲存格包含這個分隔符，該方法會失敗。如果未指定，則該方法不會檢查每個儲存格是否包含分隔符。 |
+| eeCellDontCheckDelimiter | 指定該方法不檢查每個儲存格是否包含分隔符。如果未指定，則當任何儲存格包含分隔符時，該方法會失敗。 |
 
 `yTop`
 

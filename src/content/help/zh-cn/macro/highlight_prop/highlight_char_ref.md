@@ -1,6 +1,6 @@
 # HighlightCharRef 属性 (HighlightProp 对象)
 
-与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **高亮 HTML/XML 中的字符引用及通用字符名称** 复选框相对应。
+与配置属性中 [**链接** 页面](../../dlg/properties/link/index) 上的 **活动字符串** 列表框中的 **HTML 字符引用** 项目相对应。此属性不影响通用字符名称 (UCN)。
 
 ### \[JavaScript\]
 

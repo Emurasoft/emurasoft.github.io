@@ -34,7 +34,7 @@ if( nStatus < 0 ) {
 ### \[VBScript\]
 
 ```vbscript
-nStatus = shell.GetKeyState( &H11 )  // CTRL key
+nStatus = shell.GetKeyState( &H11 )  ' CTRL key
 If nStatus < 0 Then
    alert "the CTRL key is pressed"
 End If

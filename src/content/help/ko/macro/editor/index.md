@@ -30,6 +30,7 @@
 | **[ExecutePlugin](editor_executeplugin)** | 지정한 플러그 인을 실행합니다. |
 | [`FileDialog`](filedialog) | 사용자가 열 파일의 드라이브, 디렉터리 및 이름을 지정할 수 있는 열기 또는 다른 이름으로 저장 대화 상자를 표시합니다. |
 | **[FindInFiles](editor_findinfiles)** | 여러 파일에서 일치하는 문자열을 검색합니다. |
+| [`GetCharType`](get_char_type) | 지정한 문자의 종류를 검색합니다. |
 | [`GetFastViewDiffPath`](get_fast_view_diff_path) | 지정한 파일에 대한 빠른 보기 모드의 차이 파일 경로를 검색합니다. |
 | [`GetProfileInt`](getprofileint) | EmEditor 설정에 따라 레지스트리 또는 INI 파일에서 지정한 항목의 정수 값을 검색합니다. |
 | [`GetProfileString`](getprofilestring) | EmEditor 설정에 따라 레지스트리 또는 INI 파일에서 지정한 항목의 문자열 값을 검색합니다. |
@@ -77,6 +78,7 @@ editor_version
 filedialog
 filters
 fuzzy_options
+get_char_type
 get_fast_view_diff_path
 getprofileint
 getprofilestring

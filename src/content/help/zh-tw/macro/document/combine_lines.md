@@ -5,24 +5,24 @@
 ### \[JavaScript\]
 
 ```javascript
-nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale );
+nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, nFlags, strLocale );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale )
+nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, nFlags, strLocale )
 ```
 
 ## 參數
 
-`strColumns`
+`strColumnsToInspect`
 
 指定一個字串，該字串包含用逗號分隔的，以 1 為基準的索引的欄。例如，"1,3,5" 表示欄 1，3，和 5。指定的欄會被檢查是否有重複。
 
 `strColumnsToCombine`
 
-指定一個字串，該字串包含用逗號分隔的，以 1 為基準的索引的欄。例如，"1,3,5" 表示欄 1，3，和 5。指定的欄會被合併。
+指定一個字串，該字串包含用逗號分隔的，以 1 為基準的索引的欄。例如，"1,3,5" 表示欄 1，3，和 5。指定的欄會被合併。這些欄不能包含 `strColumnsToInspect` 中指定的任何欄。
 
 `strInsert`
 
@@ -51,7 +51,7 @@ option: 從下表中選擇一種排序選項：
 | V | 反向排序。 |
 | W | 按字數排序字串。 |
 
-(+/-)：從下表中選擇一種排序選項：
+(+/-)：從下表中選擇一種排序選項。對於 R 和 V，省略此欄位：
 
 |     |     |
 | --- | --- |

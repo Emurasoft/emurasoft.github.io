@@ -22,7 +22,7 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 `nColor`
 
-強調文字列の色を指定します。
+強調文字列の色を指定します。値については、[Color プロパティ](../highlight_item/color) を参照してください。
 
 `bWord`
 

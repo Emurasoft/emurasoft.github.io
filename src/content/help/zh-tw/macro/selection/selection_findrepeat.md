@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.FindRepeat( nFlags );
+bFound = document.selection.FindRepeat( nFlags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.FindRepeat nFlags
+bFound = document.selection.FindRepeat( nFlags )
 ```
 
 ## 參數
@@ -25,6 +25,10 @@ document.selection.FindRepeat nFlags
 | eeFindRepeatNext | 從游標處往下搜尋字串。 |
 | eeFindRepeatPrevious | 從游標處往上搜尋字串。 |
 | eeFindRepeatWord | 搜尋游標處的單字如果選定內容為空的話。 |
+
+## 返回值
+
+如果找到字串，則返回 true，否則返回 false。
 
 ## 版本
 

@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.MsgBox( message, message2, flags );
+id = popupmenu.MsgBox( strMessage, strMessage2, flags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.MsgBox( message, message2, flags )
+id = popupmenu.MsgBox( strMessage, strMessage2, flags )
 ```
 
 ## 매개 변수
@@ -36,6 +36,14 @@ id = popupmenu.MsgBox( message, message2, flags )
 | eeIconStop | 대화 상자에 정지 표시 아이콘이 나타납니다. |
 | eeIconExclamation | 대화 상자에 느낌표 아이콘이 나타납니다. |
 | eeIconInformation | 대화 상자에 원 안에 소문자 i가 있는 아이콘이 나타납니다. |
+
+## 반환 값
+
+선택한 버튼, 라디오 단추 또는 명령 링크의 식별자를 반환합니다. **취소** 버튼을 선택하거나 메뉴에 항목이 없으면 0을 반환합니다.
+
+## 참고
+
+eeMenuChecked로 추가한 첫 번째 항목이 기본 버튼 또는 처음에 선택되는 라디오 단추가 됩니다. 사용자가 **매크로 중지** 체크 박스를 선택하면 매크로가 중지됩니다.
 
 ## 예시
 

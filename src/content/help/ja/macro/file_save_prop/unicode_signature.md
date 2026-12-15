@@ -1,6 +1,6 @@
 # UnicodeSignature プロパティ (FileSaveProp オブジェクト)
 
-\[保存時の詳細\] ダイアログ ボックスの \[Unicodeサイン(BOM)を付ける\] チェック ボックスに相当します。
+[\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[Unicodeサイン(BOM)を付ける\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 

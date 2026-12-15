@@ -6,16 +6,22 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.MarginQuote;
-object.MarginQuote = b;
+n = object.MarginQuote;
+object.MarginQuote = n;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.MarginQuote
-object.MarginQuote = b
+n = object.MarginQuote
+object.MarginQuote = n
 ```
+
+## パラメーター
+
+`n`
+
+文字数を 10 から 32767 までの値で指定します。この範囲外の値を指定するとエラーが発生します。
 
 ## バージョン
 

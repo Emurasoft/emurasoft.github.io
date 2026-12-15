@@ -5,7 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-n Mode = object.LineColumnMode;
+nMode = object.LineColumnMode;
 object.LineColumnMode = nMode;
 ```
 
@@ -28,6 +28,10 @@ object.LineColumnMode = nMode
 | eeLineColumnLogicalA | 줄 번호와 열 위치를 실제 논리 줄 기준으로 셉니다. 줄 번호와 열 위치는 줄 바꿈 방식에 영향을 받지 않습니다. 전자 문자는 2열로 셉니다. 탭 문자는 1문자로 셉니다. |
 | eeLineColumnLogicalW | 줄 번호와 열 위치를 실제 논리 줄 기준으로 셉니다. 줄 번호와 열 위치는 줄 바꿈 방식에 영향을 받지 않습니다. 전자 문자는 1열로 셉니다. 탭 문자는 1문자로 셉니다. |
 | eeLineColumnTabA | 줄 번호와 열 위치를 실제 논리 줄 기준으로 셉니다. 줄 번호와 열 위치는 줄 바꿈 방식에 영향을 받지 않습니다. 전자 문자는 2열로 셉니다. 탭 문자는 공백으로 바뀐 것처럼 셉니다. |
+
+## 참고
+
+`nMode`가 위의 값 중 하나가 아니면 오류가 발생합니다.
 
 ## 버전
 

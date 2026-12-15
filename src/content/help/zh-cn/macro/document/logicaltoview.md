@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-point = document.LogicalView( x, y );
+point = document.LogicalToView( x, y );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-point = document.LogicalView( x, y )
+Set point = document.LogicalToView( x, y )
 ```
 
 ## 参数
@@ -37,7 +37,7 @@ y = point.y;
 ### \[VBScript\]
 
 ```vbscript
-point = document.LogicalToView( 10, 1 )
+Set point = document.LogicalToView( 10, 1 )
 x = point.x
 y = point.y
 ```

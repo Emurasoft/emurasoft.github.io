@@ -1,6 +1,6 @@
 # URLCharacters 屬性 (LinkProp 對象)
 
-與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **識別這些字元** 核取方塊相對應。
+與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **識別這些字元** 文字方塊相對應。
 
 ### \[JavaScript\]
 
@@ -15,6 +15,10 @@ object.URLCharacters = s;
 s = object.URLCharacters
 object.URLCharacters = s
 ```
+
+## 備註
+
+只會使用 ASCII 字元 (U+0001 到 U+007F)；其他字元會被忽略。檢索到的字串也包括 [URLCharactersNotEnd](url_characters_not_end) 屬性的字元。設定此屬性時，如果某個字元已不在此屬性中，該字元會從 URLCharactersNotEnd 中移除，因此請在設定 URLCharactersNotEnd 之前設定此屬性。
 
 ## 版本
 

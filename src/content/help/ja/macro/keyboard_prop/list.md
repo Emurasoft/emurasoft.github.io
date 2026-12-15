@@ -1,17 +1,17 @@
-# List プロパティ (Keyboard オブジェクト)
+# List プロパティ (KeyboardProp オブジェクト)
 
 [KeyboardList コレクション](../keyboard_list/index) を取得します。
 
 ### \[JavaScript\]
 
 ```javascript
-list = object.List ;
+list = object.List;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-list = object.List
+Set list = object.List
 ```
 
 ## バージョン

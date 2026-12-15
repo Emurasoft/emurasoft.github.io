@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteMacro( strMacroFileName [, nFlags ] );
+editor.ExecuteMacro( strMacroFileName, nFlags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteMacro strMacroFileName [, nFlags ]
+editor.ExecuteMacro( strMacroFileName, nFlags )
 ```
 
 ## パラメーター
@@ -42,14 +42,14 @@ editor.ExecuteMacro strMacroFileName [, nFlags ]
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteMacro( "E:\\\\Macros\\\\Macro.jsee", eeRunFile | eeMacroLangJScript );
+editor.ExecuteMacro( "E:\\Macros\\Macro.jsee", eeRunFile | eeMacroLangJScript );
 editor.ExecuteMacro( "alert('Hello')", eeRunText | eeMacroLangJScript );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteMacro "E:\\Macros\\Macro.jsee", eeRunFile Or eeMacroLangJScript
+editor.ExecuteMacro "E:\Macros\Macro.jsee", eeRunFile Or eeMacroLangJScript
 editor.ExecuteMacro "alert('Hello')", eeRunText Or eeMacroLangJScript
 ```
 

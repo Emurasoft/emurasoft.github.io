@@ -1,5 +1,7 @@
 # CharacterRanges コレクション
 
+CharacterRanges コレクションは [CharacterRange オブジェクト](../character_range/index) のコレクションを提供します。
+
 ## プロパティ
 
 |     |     |

@@ -10,13 +10,15 @@
 WshShell = new ActiveXObject( "WScript.Shell" );
 WshShell.Run( "calc.exe" );
 Sleep( 1000 );
-WshShell.SendKeys( "1" );
+wnd = shell.FindWindow( "", "電卓" );
+wnd.SetForeground();
+shell.SendKeys( "1" );
 Sleep( 100 );
-WshShell.SendKeys( "{+}" );
+shell.SendKeys( "{+}" );
 Sleep( 100 );
-WshShell.SendKeys( "2" );
+shell.SendKeys( "2" );
 Sleep( 100 );
-WshShell.SendKeys( "=" );
+shell.SendKeys( "=" );
 ```
 
 ### \[JavaScript (V8)\]
@@ -24,13 +26,15 @@ WshShell.SendKeys( "=" );
 ```javascript
 shell.Run( "calc.exe" );
 Sleep( 1000 );
-WshShell.SendKeys( "1" );
+wnd = shell.FindWindow( "", "電卓" );
+wnd.SetForeground();
+shell.SendKeys( "1" );
 Sleep( 100 );
-WshShell.SendKeys( "{+}" );
+shell.SendKeys( "{+}" );
 Sleep( 100 );
-WshShell.SendKeys( "2" );
+shell.SendKeys( "2" );
 Sleep( 100 );
-WshShell.SendKeys( "=" );
+shell.SendKeys( "=" );
 ```
 
 ### \[VBScript\]
@@ -39,13 +43,15 @@ WshShell.SendKeys( "=" );
 Set WshShell = CreateObject( "WScript.Shell" )
 WshShell.Run "calc.exe"
 Sleep 1000
-WshShell.SendKeys "1"
+Set wnd = shell.FindWindow( "", "電卓" )
+wnd.SetForeground
+shell.SendKeys "1"
 Sleep 100
-WshShell.SendKeys "{+}"
+shell.SendKeys "{+}"
 Sleep 100
-WshShell.SendKeys "2"
+shell.SendKeys "2"
 Sleep 100
-WshShell.SendKeys "="
+shell.SendKeys "="
 ```
 
 ## 参考

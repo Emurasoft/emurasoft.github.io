@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Sort( strSeparator, strSortType, nFlags, strLocale );
+document.selection.Sort( strSeparator, strSortType, nFlags[, strLocale] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Sort strSeparator, strSortType, nFlags, strLocale
+document.selection.Sort strSeparator, strSortType, nFlags[, strLocale]
 ```
 
 ## 매개 변수
@@ -22,7 +22,7 @@ document.selection.Sort strSeparator, strSortType, nFlags, strLocale
 
 `strSortType`
 
-플래그를 포함하는 문자열을 지정합니다. 비어 있거나 생략하면 정렬이 수행되지 않습니다.
+플래그를 포함하는 문자열을 지정합니다. 비어 있으면 정렬이 수행되지 않습니다.
 
 구문:
 
@@ -59,7 +59,7 @@ document.selection.Sort strSeparator, strSortType, nFlags, strLocale
 
 `nFlags`
 
-다음 값의 조합을 지정할 수 있습니다. 분할된 문자열의 중복을 제거하려면 eeRemoveDuplicates를 지정해야 합니다. 다른 플래그는 `strSortType`이 비어 있지 않은 경우에만 지정할 수 있습니다. 이 매개 변수는 생략할 수 있습니다.
+다음 값의 조합을 지정할 수 있습니다. 분할된 문자열의 중복을 제거하려면 eeRemoveDuplicates를 지정해야 합니다. 다른 플래그는 `strSortType`이 비어 있지 않은 경우에만 지정할 수 있습니다.
 
 |     |     |
 | --- | --- |

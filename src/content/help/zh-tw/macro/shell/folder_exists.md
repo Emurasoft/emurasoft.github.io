@@ -25,13 +25,13 @@ b = shell.FolderExists( strFolder )
 ### \[JavaScript\]
 
 ```javascript
-b = shell.FolderExists( "C:\\\\Test\\\\folder" );
+b = shell.FolderExists( "C:\\Test\\folder" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = shell.FolderExists( "C:\\Test\\folder" )
+b = shell.FolderExists( "C:\Test\folder" )
 ```
 
 ## 版本

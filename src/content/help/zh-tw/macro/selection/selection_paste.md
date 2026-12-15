@@ -25,7 +25,7 @@ document.selection.Paste nFlags
 | eeCopyUnicode | 貼上為 Unicode (預設) 。 |
 | eeCopyQuotes | 貼為引文。 |
 | eeCopyNL | 用新行貼上。 |
-| eeCopySystemDefault | 貼上為 [系統預設編碼](../../glossary/systemdefaultencoding)。 |
+| eeCopySystemDefault | 貼上為 [系統預設編碼](../../glossary/systemdefaultencoding)。不能與其他值組合。 |
 
 ## 版本
 

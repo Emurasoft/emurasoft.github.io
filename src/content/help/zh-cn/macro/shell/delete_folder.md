@@ -20,18 +20,22 @@ shell.DeleteFolder strFolder
 
 要删除的文件夹的名称。它可以在最后一个路径组件中包含通配符。
 
+## 备注
+
+删除的项目不会移到回收站。如果删除失败，则会发生错误。
+
 ## 示例
 
 ### \[JavaScript\]
 
 ```javascript
-shell.DeleteFolder( "C:\\\\Test\\\\folder" );
+shell.DeleteFolder( "C:\\Test\\folder" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.DeleteFolder "C:\\Test\\folder"
+shell.DeleteFolder "C:\Test\folder"
 ```
 
 ## 版本

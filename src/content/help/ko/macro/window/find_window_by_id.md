@@ -11,7 +11,7 @@ wndChild = wnd.FindWindowByID( id );
 ### \[VBScript\]
 
 ```vbscript
-wndChild = wnd.FindWindowByID( id )
+Set wndChild = wnd.FindWindowByID( id )
 ```
 
 ## 매개 변수
@@ -19,6 +19,10 @@ wndChild = wnd.FindWindowByID( id )
 `id`
 
 창 식별자를 지정합니다.
+
+## 참고
+
+이 메서드는 창의 모든 하위 창을 검색합니다. 해당 식별자를 가진 창이 없으면 오류가 발생합니다.
 
 ## 버전
 

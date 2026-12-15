@@ -14,6 +14,10 @@ str = OutputBar.Text;
 str = OutputBar.Text
 ```
 
+## 备注
+
+如果尚未创建输出栏，则会发生错误。
+
 ## 版本
 
 支持 EmEditor Professional v20.5 或之后的版本。

@@ -30,7 +30,7 @@ document.PivotTable iRow, iColumn, iValue, nFlags, strSortRow, nSortRowFlags, st
 
 `nFlags`
 
-指定下面的值的組合。
+指定一個 eePivotType 值，可以選擇與 eePivotTotalRows 和/或 eePivotTotalColumns 組合。
 
 |     |     |
 | --- | --- |
@@ -127,13 +127,13 @@ option：從下表中選擇一種排序選項：
 ### \[JavaScript\]
 
 ```javascript
-document.PivotTable( 1, 2, 3, eePivotTypeSumInt | eePivotTotalRows | eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total" );
+document.PivotTable( 1, 2, 3, eePivotTypeSum | eePivotTotalRows | eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.PivotTable 1, 2, 3, eePivotTypeSumInt Or eePivotTotalRows Or eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total"
+document.PivotTable 1, 2, 3, eePivotTypeSum Or eePivotTotalRows Or eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total"
 ```
 
 ## 版本

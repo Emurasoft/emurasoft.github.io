@@ -12,8 +12,8 @@ WebBar.Visible = bVisible;
 ### \[VBScript\]
 
 ```vbscript
-bVisible = WebBar.Visible;
-WebBar.Visible = bVisible;
+bVisible = WebBar.Visible
+WebBar.Visible = bVisible
 ```
 
 ## 版本

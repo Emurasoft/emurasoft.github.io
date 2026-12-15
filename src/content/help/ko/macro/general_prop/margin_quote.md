@@ -5,16 +5,22 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.MarginQuote;
-object.MarginQuote = b;
+n = object.MarginQuote;
+object.MarginQuote = n;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.MarginQuote
-object.MarginQuote = b
+n = object.MarginQuote
+object.MarginQuote = n
 ```
+
+## 매개 변수
+
+`n`
+
+여백을 10부터 32767까지 지정합니다. 이 범위를 벗어난 값을 지정하면 오류가 발생합니다.
 
 ## 버전
 

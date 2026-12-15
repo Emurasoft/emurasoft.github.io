@@ -11,14 +11,14 @@ item = List.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = List.Item( Index )
+Set item = List.Item( Index )
 ```
 
 ## パラメーター
 
 `Index`
 
-アイテムのインデックスを １ から始まる整数として指定します。
+アイテムのインデックスを 1 から始まる整数として指定します。
 
 ## バージョン
 

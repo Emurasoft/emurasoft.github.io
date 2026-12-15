@@ -11,7 +11,7 @@ i = m.FirstIndex;
 ### \[VBScript\]
 
 ```vbscript
-i = m.FirstIndex;
+i = m.FirstIndex
 ```
 
 ## 版本

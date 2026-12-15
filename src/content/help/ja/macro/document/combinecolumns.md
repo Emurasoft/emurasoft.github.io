@@ -30,8 +30,8 @@ document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCom
 
 | 値 | 意味 |
 | --- | --- |
-| eeColumnConcat | `iColumn1` から `iCollumn2` までの列を連結します。オプションとして `pszInsert` を区切りとして使用することができます。 |
-| eeColumnCoalesce | `iColumn1` から `iCollumn2` までの列を、最初の空でない値を使用して、結合します。 |
+| eeColumnConcat | `iColumn1` から `iColumn2` までの列を連結します。オプションとして `strInsert` を区切りとして使用することができます。 |
+| eeColumnCoalesce | `iColumn1` から `iColumn2` までの列を、最初の空でない値を使用して、結合します。 |
 
 `strInsert`
 
@@ -56,10 +56,11 @@ option: 以下のテーブルから並べ替えオプションを選択します
 | L | 文字数で並べ替えます。 |
 | N | 数字を並べ替えます。 |
 | O | 出現頻度で並べ替えます。 |
+| R | ランダムに並べ替えます。 |
 | V | 逆順に並べ替えます。 |
 | W | 単語数で並べ替えます。 |
 
-(+/-): 以下のテーブルから並べ替えオプションを選択します。
+(+/-): 以下のテーブルから並べ替えオプションを選択します。R と V の場合、このフィールドは省略されます。
 
 |     |     |
 | --- | --- |
@@ -73,7 +74,7 @@ option: 以下のテーブルから並べ替えオプションを選択します
 | A+ | テキストを昇順で並べ替えます。 |
 | N- | 数字を降順で並べ替えます。 |
 
-`nFlags`
+`nCombineFlags`
 
 次の値の組み合わせを指定します。重複文字列を削除するには、eeRemoveDuplicates を指定する必要があります。その他のフラグは、 `strSortType` に空でない文字列を指定した場合だけ、指定できます。このパラメーターは省略できます。
 

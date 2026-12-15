@@ -5,7 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-list.Clear;
+list.Clear();
 ```
 
 ### \[VBScript\]

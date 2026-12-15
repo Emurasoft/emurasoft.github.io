@@ -16,6 +16,20 @@ n = object.ReturnMethod
 object.ReturnMethod = n
 ```
 
+## 매개 변수
+
+`n`
+
+다음 값 중 하나를 지정합니다.
+
+|  |  |
+| --- | --- |
+| eeCrAndLf | CR+LF |
+| eeCrOnly | CR만 |
+| eeLfOnly | LF만 |
+
+`n`이 위의 값 중 하나가 아니면 오류가 발생합니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

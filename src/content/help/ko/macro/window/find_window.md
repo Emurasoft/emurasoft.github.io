@@ -11,7 +11,7 @@ wndChild = wnd.FindWindow( strClass, strCaption );
 ### \[VBScript\]
 
 ```vbscript
-wndChild = wnd.FindWindow( strClass, strCaption )
+Set wndChild = wnd.FindWindow( strClass, strCaption )
 ```
 
 ## 매개 변수
@@ -23,6 +23,10 @@ wndChild = wnd.FindWindow( strClass, strCaption )
 `strCaption`
 
 창 이름(제목)을 지정합니다. 이 매개 변수가 비어 있으면 모든 창 이름이 일치합니다.
+
+## 참고
+
+이 메서드는 창의 직계 자식 창만 검색합니다. 일치하는 자식 창이 없으면 오류가 발생합니다.
 
 ## 예시
 
@@ -36,7 +40,7 @@ alert( wnd.Caption );
 ### \[VBScript\]
 
 ```vbscript
-wnd = FindWindow( "EmEditorView", "" )
+Set wnd = FindWindow( "EmEditorView", "" )
 alert wnd.Caption
 ```
 

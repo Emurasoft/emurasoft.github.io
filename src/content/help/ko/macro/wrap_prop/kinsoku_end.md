@@ -5,16 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-str =status;
-status = str;
+str = object.KinsokuEnd;
+object.KinsokuEnd = str;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-str =status
-status = str
+str = object.KinsokuEnd
+object.KinsokuEnd = str
 ```
+
+## 참고
+
+문자열은 최대 127자까지 지정할 수 있습니다.
 
 ## 버전
 

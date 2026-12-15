@@ -6,15 +6,17 @@
 
 ```javascript
 w = wnd.Parent;
-wnd.Parent = w;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-w = wnd.Parent
-wnd.Parent = w
+Set w = wnd.Parent
 ```
+
+## 참고
+
+이 속성은 읽기 전용입니다. 창에 부모 창이 없으면 이 속성은 null(VBScript에서는 Nothing)을 반환합니다.
 
 ## 버전
 

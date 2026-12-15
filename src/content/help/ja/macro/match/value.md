@@ -2,16 +2,16 @@
 
 マッチした値である文字列を返します。
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 s = m.Value;
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
-s = m.Value;
+s = m.Value
 ```
 
 ## バージョン

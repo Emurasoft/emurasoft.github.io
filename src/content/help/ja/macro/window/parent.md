@@ -6,15 +6,17 @@
 
 ```javascript
 w = wnd.Parent;
-wnd.Parent = w;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-w = wnd.Parent
-wnd.Parent = w
+Set w = wnd.Parent
 ```
+
+## 解説
+
+このプロパティは読み取り専用です。ウィンドウに親ウィンドウがない場合、このプロパティは null (VBScript では Nothing) を返します。
 
 ## バージョン
 

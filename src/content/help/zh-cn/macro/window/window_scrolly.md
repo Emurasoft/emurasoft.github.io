@@ -1,17 +1,19 @@
 # scrollY 属性 (Window 对象)
 
-返回滚动栏的垂直位置。
+返回或设置滚动栏的垂直位置。该位置从 1 开始。
 
 ### \[JavaScript\]
 
 ```javascript
 yPos = scrollY;
+scrollY = yPos;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 yPos = scrollY
+scrollY = yPos
 ```
 
 ## 版本

@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-list.Add( strFilter, bEnabled, iColumn, nFlags, xBegin, xEnd, strReplace, nExFlags );
+list.Add( strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplace [, nExFlags ] ] ] ] ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-list.Add strFilter, bEnabled, iColumn, nFlags, xBegin, xEnd, strReplace, nExFlags
+list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplace [, nExFlags ] ] ] ] ] ]
 ```
 
 ## 매개 변수
@@ -50,7 +50,7 @@ list.Add strFilter, bEnabled, iColumn, nFlags, xBegin, xEnd, strReplace, nExFlag
 
 검색할 텍스트의 열 끝 인덱스(논리 문자 단위)를 지정하거나, 나머지 텍스트 전체를 검색하려면 0을 지정합니다. 이 필드를 사용하려면 `iColumn`이 -1이어야 합니다.
 
-`strFilter`
+`strReplace`
 
 바꿀 문자열을 지정합니다.
 
@@ -60,6 +60,15 @@ list.Add strFilter, bEnabled, iColumn, nFlags, xBegin, xEnd, strReplace, nExFlag
 
 |  |  |
 | --- | --- |
+| eeExFindBookmarkedOnly | 책갈피가 설정된 줄만 일치시킵니다. 이 플래그는 eeExFindUnbookmarkedOnly와 함께 사용할 수 없습니다. |
+| eeExFindCrLf | 개행 문자가 CR 및 LF인 줄과 일치시킵니다. 이 플래그는 eeExFindMatchNL과 함께 사용해야 합니다. |
+| eeExFindCrOnly | 개행 문자가 CR만인 줄과 일치시킵니다. 이 플래그는 eeExFindMatchNL과 함께 사용해야 합니다. |
+| eeExFindLfOnly | 개행 문자가 LF만인 줄과 일치시킵니다. 이 플래그는 eeExFindMatchNL과 함께 사용해야 합니다. |
+| eeExFindMatchNL | 지정한 개행 문자와 일치시킵니다. 이 플래그는 eeExFindCrLf, eeExFindCrOnly, eeExFindLfOnly 및/또는 eeExFindNLOthers와 함께 사용해야 합니다. |
+| eeExFindNLOthers | 개행 문자가 없는 줄과 일치시킵니다. 이러한 줄에는 파일의 마지막 줄과, 개행 문자 없이 다음 줄로 이어지는 매우 긴 줄이 포함됩니다. 이 플래그는 eeExFindMatchNL과 함께 사용해야 합니다. |
+| eeExFindUnbookmarkedOnly | 책갈피가 설정되지 않은 줄만 일치시킵니다. 이 플래그는 eeExFindBookmarkedOnly와 함께 사용할 수 없습니다. |
+| eeExFilterBegin | 시작 필터를 지정합니다. 이 플래그는 eeExFilterEnd와 함께 사용할 수 없습니다. |
+| eeExFilterEnd | 종료 필터를 지정합니다. 이 플래그는 eeExFilterBegin과 함께 사용할 수 없습니다. |
 | eeExFindLinkFile | `strFilter`가 줄 바꿈으로 구분된 여러 검색 문자열을 포함하는 연결 파일의 경로임을 지정합니다. 줄에 탭 문자가 포함되어 있으면 탭 문자를 포함하지 않는 첫 번째 문자열이 검색 문자열이 됩니다. `strFilter`는 EmEditor 설치 경로로부터의 상대 경로일 수 있으며, %USERPROFILE%과 같은 환경 변수를 포함할 수 있습니다. 실행 중인 매크로 폴더의 파일을 지정하려면 다음 형식을 사용하십시오.<br>ScriptFullName.substr( 0, ScriptFullName.lastIndexOf( "\\\\" ) + 1 ) + "LinkFile.txt" |
 | eeExFindNumberRange | [숫자 범위 식](../../howto/search/number_range_syntax)과 일치시킵니다. 이 플래그는 eeFindReplaceEscSeq 또는 eeFindReplaceRegExp와 함께 사용할 수 없습니다. |
 | eeExFindFuzzy | 유사 일치를 사용합니다. |

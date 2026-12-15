@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-shell.FileExists( strFile );
+b = shell.FileExists( strFile );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.FileExists strFile
+b = shell.FileExists( strFile )
 ```
 
 ## パラメーター
@@ -25,13 +25,13 @@ shell.FileExists strFile
 ### \[JavaScript\]
 
 ```javascript
-b = shell.FileExists( "C:\\\Test\\\file.txt" );
+b = shell.FileExists( "C:\\Test\\file.txt" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = shell.FileExists( "C:\\Test\\file.txt" )
+b = shell.FileExists( "C:\Test\file.txt" )
 ```
 
 ## バージョン

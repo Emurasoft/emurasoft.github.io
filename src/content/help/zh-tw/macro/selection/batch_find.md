@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = document.selection.BatchFind( filters, nFlags, nExFlags );
+nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = document.selection.BatchFind( filters, nFlags, nExFlags )
+nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 ```
 
 ## 參數
@@ -30,7 +30,7 @@ nFound = document.selection.BatchFind( filters, nFlags, nExFlags )
 | eeFindBookmark | 在有符合的字串的行上設定書籤。 |
 | eeFindCount | 計算符合字串的出現次數。 |
 | eeFindExtract | 把符合的行抽出到一個新文檔中。可以與 eeFindFileAndLine，eeFindFileNamesOnly，eeFindLineOnly，或 eeFindMatchedOnly 合用。如果沒有與這些標志合用，會假定 eeFindLineOnly。 |
-| eeFindFileAndLine | 不會在搜索結果中顯示檔案名，行號，以及包含搜索字串的行。一定要與 eeFindExtract 合用。不能與 eeFindFileNamesOnly，eeFindLineOnly 或 eeFindMatchedOnly 合用。 |
+| eeFindFileAndLine | 在搜索結果中顯示檔案名，行號，以及包含搜索字串的行。一定要與 eeFindExtract 合用。不能與 eeFindFileNamesOnly，eeFindLineOnly 或 eeFindMatchedOnly 合用。 |
 | eeFindFileNamesOnly | 僅在搜索結果中顯示檔案名，包含搜索字串的行不會被顯示。一定要與 eeFindExtract 合用。不能與 eeFindFileAndLine，eeFindLineOnly 或 eeFindMatchedOnly 合用。 |
 | eeFindLineOnly | 僅在搜索結果中顯示包含搜索字串的行。一定要與 eeFindExtract 合用。不能與 eeFindFileAndLine，eeFindMatchedOnly 或 eeFindFileNamesOnly 合用。 |
 | eeFindMatchedOnly | 僅在搜索結果中顯示符合的字串。一定要與 eeFindExtract 合用。不能與 eeFindFileAndLine，eeFindFileNamesOnly 或 eeFindLineOnly 合用。 |
@@ -39,10 +39,11 @@ nFound = document.selection.BatchFind( filters, nFlags, nExFlags )
 | eeFindOutput | 把抽出結果顯示在匯出欄中。一定要與 eeFindExtract 合用。 |
 | eeFindPrevious | 從游標處往上搜索字串。 |
 | eeFindReplaceEmbeddedNL | 在 CSV 文檔中只符合嵌入式換行，不符合其他換行。 |
-| eeFindReplaceOpenDoc | 使用逸出數列。不能與 eeFindReplaceRegExp 聯用。 |
+| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜索所有打開的文檔。 |
 | eeFindReplaceQuiet | 狀態列上不顯示消息如果沒有找到任何字串的話。 |
 | eeFindReplaceSelOnly | 僅在選區內搜索。 |
 | eeFindSaveHistory | 為重複搜索儲存搜索過的字串。 |
+| eeFindSelectAll | 選擇所有符合的字串。 |
 
 `nExFlags`
 

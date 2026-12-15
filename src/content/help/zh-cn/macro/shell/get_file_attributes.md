@@ -25,13 +25,13 @@ nAttr = shell.GetFileAttributes( strFile )
 ### \[JavaScript\]
 
 ```javascript
-nAttr = shell.GetFileAttributes( "C:\\\\Test\\\\file.txt" );
+nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" )
+nAttr = shell.GetFileAttributes( "C:\Test\file.txt" )
 ```
 
 ## 返回值
@@ -41,15 +41,21 @@ nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" )
 |     |     |
 | --- | --- |
 | 值 | 描述 |
-| 0 | 正常 |
 | 1 | 只读 |
 | 2 | 隐藏 |
 | 4 | 系统 |
-| 8 | 数量 |
 | 16 | 目录 |
 | 32 | 存档 |
-| 1024 | 别名 |
+| 128 | 正常 (未设置其他属性) |
+| 256 | 临时 |
+| 512 | 稀疏文件 |
+| 1024 | 重分析点 |
 | 2048 | 已压缩 |
+| 4096 | 脱机 |
+| 8192 | 不编制内容索引 |
+| 16384 | 已加密 |
+
+如果文件或文件夹不存在，则会发生错误。
 
 ## 版本
 

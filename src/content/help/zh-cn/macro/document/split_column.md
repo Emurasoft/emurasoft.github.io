@@ -14,7 +14,7 @@ document.SplitColumn( strColumns, strSeparator, nType, strSortType, nFlags, nLim
 document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimit, strLocale
 ```
 
-## Parameters
+## 参数
 
 `strColumns`
 
@@ -30,9 +30,9 @@ document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimi
 
 |     |     |
 | --- | --- |
-| eeSplitIntoColumns | 按分隔符拆分从 `iColumn1` 到 `iColumn2` 的列并将其放到右边的列中。 |
-| eeSplitIntoLines | 按分隔符拆分从 `iColumn1` 到 `iColumn2` 的列并将其放到下方的行中。 |
-| eeSplitIntoNone | 不拆分但按分隔符在从 `iColumn1` 到 `iColumn2` 的列中排序或删除重复字符串。 |
+| eeSplitIntoColumns | 按分隔符拆分指定的列并将其放到右边的列中。 |
+| eeSplitIntoLines | 按分隔符拆分指定的列并将其放到下方的行中。 |
+| eeSplitIntoNone | 不拆分但按分隔符在指定的列中排序或删除重复字符串。 |
 
 `strSortType`
 
@@ -57,7 +57,7 @@ option：从下表中选择一种排序选项：
 | V | 反向排序。 |
 | W | 按字数排序字符串。 |
 
-(+/-)：从下表中选择一种排序选项：
+(+/-)：从下表中选择一种排序选项。对于 R 和 V，省略此字段：
 
 |     |     |
 | --- | --- |

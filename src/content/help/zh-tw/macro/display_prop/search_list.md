@@ -11,7 +11,7 @@ list = object.SearchList;
 ### \[VBScript\]
 
 ```vbscript
-list = object.SearchList
+Set list = object.SearchList
 ```
 
 ## 版本

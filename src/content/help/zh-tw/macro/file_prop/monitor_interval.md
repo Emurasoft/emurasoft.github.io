@@ -16,6 +16,12 @@ n = object.MonitorInterval
 object.MonitorInterval = n
 ```
 
+## 參數
+
+`n`
+
+指定 1 到 255 之間的值。如果值超出此範圍，會出現錯誤。
+
 ## 版本
 
 支持 EmEditor 7.00 或之後的版本。

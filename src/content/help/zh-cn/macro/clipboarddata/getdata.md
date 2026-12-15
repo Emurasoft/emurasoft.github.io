@@ -25,7 +25,10 @@ sData = clipboardData.getData( sDataFormat, iPos )
 | Text | 指定文本格式。 |
 | LineText | 指定行文本格式。 |
 | BoxText | 指定框文本格式。 |
+| Cell | 指定单元格格式。 |
 | html | 指定 HTML 格式。 |
+
+如果指定了 LineText、BoxText 或 Cell，而数据不是该格式，则返回空字符串。
 
 `iPos`
 

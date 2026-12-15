@@ -5,13 +5,13 @@ CSV モードで指定された列を区切り文字で分割して右の列ま�
 ### \[JavaScript\]
 
 ```javascript
-document.SplitColumn( strColumns, strSeparator, strSeparator, nType, strSortType, nFlags, nLimit, BSTR strLocale );
+document.SplitColumn( strColumns, strSeparator, nType, strSortType, nFlags, nLimit, strLocale );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.SplitColumn strColumns, strSeparator, strSeparator, nType, strSortType, nFlags, nLimit, BSTR strLocale
+document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimit, strLocale
 ```
 
 ## パラメーター
@@ -30,9 +30,9 @@ document.SplitColumn strColumns, strSeparator, strSeparator, nType, strSortType,
 
 | 値 | 意味 |
 | --- | --- |
-| eeSplitIntoColumns | `iColumn1` から `iColumn2` までの列を、区切り文字で分割して右の列に置きます。 |
-| eeSplitIntoLines | `iColumn1` から `iColumn2` までの列を、区切り文字で分割して下の行に置きます。 |
-| eeSplitIntoNone | `iColumn1` から `iColumn2` までの列を、区切り文字で分割しませんが、並べ替えまたは分割後の重複文字列を削除します。 |
+| eeSplitIntoColumns | 指定した列を、区切り文字で分割して右の列に置きます。 |
+| eeSplitIntoLines | 指定した列を、区切り文字で分割して下の行に置きます。 |
+| eeSplitIntoNone | 指定した列を、区切り文字で分割しませんが、並べ替えまたは分割後の重複文字列を削除します。 |
 
 `strSortType`
 
@@ -53,10 +53,11 @@ option: 以下のテーブルから並べ替えオプションを選択します
 | L | 文字数で並べ替えます。 |
 | N | 数字を並べ替えます。 |
 | O | 出現頻度で並べ替えます。 |
+| R | ランダムに並べ替えます。 |
 | V | 逆順に並べ替えます。 |
 | W | 単語数で並べ替えます。 |
 
-(+/-): 以下のテーブルから並べ替えオプションを選択します。
+(+/-): 以下のテーブルから並べ替えオプションを選択します。R と V の場合、このフィールドは省略されます。
 
 |     |     |
 | --- | --- |

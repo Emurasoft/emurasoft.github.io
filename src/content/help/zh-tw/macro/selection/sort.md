@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Sort( strSeparator, strSortType, nFlags, strLocale );
+document.selection.Sort( strSeparator, strSortType, nFlags[, strLocale] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Sort strSeparator, strSortType, nFlags, strLocale
+document.selection.Sort strSeparator, strSortType, nFlags[, strLocale]
 ```
 
 ## 參數
@@ -22,7 +22,7 @@ document.selection.Sort strSeparator, strSortType, nFlags, strLocale
 
 `strSortType`
 
-指定一個包含標志的字串。如果為空或省略，則不會執行任何排序。
+指定一個包含標志的字串。如果為空，則不會執行任何排序。
 
 語法：
 
@@ -59,7 +59,7 @@ option：從下表中選擇一種排序選項：
 
 `nFlags`
 
-你可以指定以下值的組合。要刪除重複的分割字串，必須指定eeRemoveDuplicates。僅當 `strSortType` 不為空時，才能指定其他標志。 此參數可以省略。
+你可以指定以下值的組合。要刪除重複的分割字串，必須指定eeRemoveDuplicates。僅當 `strSortType` 不為空時，才能指定其他標志。
 
 |     |     |
 | --- | --- |

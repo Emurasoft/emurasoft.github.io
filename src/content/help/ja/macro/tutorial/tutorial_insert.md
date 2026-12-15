@@ -56,10 +56,14 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 ## 注意
 
 復帰改行を表す文字には、\\r (CR) と \\n (LF)
-が存在し、これらは厳密に区別する必要があります。例えば、document.selection.Text = "\\n"; とすると、改行文字 (LF)
+が存在し、これらは厳密に区別する必要があります。例えば、次のように記述すると、
+
+```javascript
+document.selection.Text = "\n";
+```
+
+改行文字 (LF)
 だけが挿入され復帰文字 (CR) が挿入されないため、Windows の通常のファイルの改行コードと異なります。EmEditor
 で改行キーを押したときは、その行で使用されている復帰改行 (CR のみ、LF のみ、または CR+LF) を利用して挿入しています。EmEditor
 の改行を押す場合と同じ操作を行いたい場合は、 [NewLine メソッド](../selection/selection_newline) または
 [writeln メソッド](../document/document_writeln) を利用することを推奨します。
-
-## 次のトピック

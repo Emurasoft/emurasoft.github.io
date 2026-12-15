@@ -28,7 +28,7 @@ alert( "The full name of EmEditor is " + strName + "." );
 
 ```vbscript
 strName = editor.FullName
-alert "The full name of EmEditor is" & strName & "."
+alert "The full name of EmEditor is " & strName & "."
 ```
 
 ## Version

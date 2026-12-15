@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-n = DroppedFiles.Count;
+nCount = DroppedFiles.Count;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-n = DroppedFiles.Count
+nCount = DroppedFiles.Count
 ```
 
 ## バージョン

@@ -39,6 +39,7 @@
 |     |     |
 | --- | --- |
 | **[Activate](document_activate)** | 啟動文檔。 |
+| [`AutoFill`](autofill) | 對 CSV 文檔執行自動填滿或快速填入操作。 |
 | **[Close](document_close)** | 關閉文檔。 |
 | [`CombineColumns`](combinecolumns) | 在 CSV 模式下合併指定欄。 |
 | [`CombineLines`](combine_lines) | 合併 CSV 文檔中垂直相鄰的重複儲存格。 |

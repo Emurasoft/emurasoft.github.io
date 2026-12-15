@@ -5,16 +5,22 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.MarginQuote;
-object.MarginQuote = b;
+n = object.MarginQuote;
+object.MarginQuote = n;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.MarginQuote
-object.MarginQuote = b
+n = object.MarginQuote
+object.MarginQuote = n
 ```
+
+## 參數
+
+`n`
+
+指定邊距，範圍為 10 到 32767。如果值超出此範圍，會出現錯誤。
 
 ## 版本
 

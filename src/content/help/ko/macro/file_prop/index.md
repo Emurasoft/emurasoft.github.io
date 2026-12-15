@@ -7,9 +7,9 @@
 | [CheckFileChanged](check_file_changed) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **기타 프로그램에 의하여 변경됨** 드롭다운 목록 상자에 해당합니다. |
 | [DetectAll](detect_all) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **모두 감지** 체크 박스에 해당합니다. |
 | [DetectCharset](detect_charset) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **HTML/XML 문자 집합 감지** 체크 박스에 해당합니다. |
-| [DetectCSV](detect_csv) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **CSV 감지 (쉼표 구분)** 체크 박스에 해당합니다. |
-| [DetectDSV](detect_dsv) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **DSV 감지 (사용자 정의 구분 기호 구분)** 체크 박스에 해당합니다. |
-| [DetectTSV](detect_tsv) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **TSV 감지 (탭 구분)** 체크 박스에 해당합니다. |
+| [DetectCSV](detect_csv) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **감지할 CSV 파일** 목록 상자의 첫 번째 CSV 형식에 해당합니다. |
+| [DetectDSV](detect_dsv) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **감지할 CSV 파일** 목록 상자의 세 번째 CSV 형식에 해당합니다. |
+| [DetectTSV](detect_tsv) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **감지할 CSV 파일** 목록 상자의 두 번째 CSV 형식에 해당합니다. |
 | [DetectUnicodeSignature](detect_unicode_signature) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **유니코드 서명 감지 (BOM)** 체크 박스에 해당합니다. |
 | [DetectUTF8](detect_utf8) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **UTF-8 감지** 체크 박스에 해당합니다. |
 | [Encoding](encoding) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **여는 인코딩** 드롭다운 목록 상자에 해당합니다. |

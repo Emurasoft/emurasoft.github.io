@@ -16,6 +16,10 @@ n = object.CharacterSpace
 object.CharacterSpace = n
 ```
 
+## 备注
+
+该值可以是 0 到 30。超出此范围的值会引发错误。
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

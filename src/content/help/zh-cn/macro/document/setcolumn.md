@@ -11,7 +11,7 @@ document.SetColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines );
 ### \[VBScript\]
 
 ```vbscript
-document.SetColumn( iColumn, strInsert, strDelimiter, flags, yTop, yLines )
+document.SetColumn iColumn, strInsert, strDelimiter, flags, yTop, yLines
 ```
 
 ## 参数

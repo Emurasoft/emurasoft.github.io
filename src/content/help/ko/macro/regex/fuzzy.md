@@ -12,8 +12,8 @@ reg.Fuzzy = b;
 ### \[VBScript\]
 
 ```vbscript
-b = reg.Fuzzy;
-reg.Fuzzy = b;
+b = reg.Fuzzy
+reg.Fuzzy = b
 ```
 
 ## 버전

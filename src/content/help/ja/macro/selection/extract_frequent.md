@@ -27,14 +27,16 @@ document.selection.ExtractFrequent nType, nFlags, nCsvFormat, nNumOfLines, sIgno
 | eeFreqTypeCells | 頻出するセルの一覧を作成します。このオプションは CSV 文書がアクティブの時のみ利用可能です。 |
 | eeFreqTypeIPv4 | 頻出するIPv4 アドレスの一覧を作成します。 |
 | eeFreqTypeIPv6 | 頻出するIPv6 アドレスの一覧を作成します。 |
+| eeFreqTypeUri | 頻出する URI の一覧を作成します。 |
+| eeFreqTypeEmail | 頻出する電子メール アドレスの一覧を作成します。 |
 
 `nNumOfLines`
 
 抽出する文字列の最大数を指定します。実際の出力は、同じ頻度だけ検出された複数の文字列をすべて含めるため、この数を超える場合があります。
 
-`iCsvFormat`
+`nCsvFormat`
 
-表示に使用する CSV フォーマットを指定します。
+表示に使用する CSV フォーマットを指定します。省略すると、 \[頻出文字列を抽出\] ダイアログ ボックスで最後に選択された CSV フォーマットが使用されます。
 
 `nFlags`
 
@@ -46,9 +48,13 @@ document.selection.ExtractFrequent nType, nFlags, nCsvFormat, nNumOfLines, sIgno
 | eeFindReplaceOpenDoc | 同じフレーム ウィンドウ内に開いているすべての文書から検索します。 |
 | eeFindReplaceSelOnly | 選択範囲のみ検索します。 |
 
-`pszIgnore`
+`sIgnore`
 
 頻出文字列を数える間、無視する文字列の一覧を指定します。複数の文字列は、LF (\\n) で区切る必要があります。
+
+## 解説
+
+ウィンドウのタブが有効である必要があります。
 
 ## バージョン
 

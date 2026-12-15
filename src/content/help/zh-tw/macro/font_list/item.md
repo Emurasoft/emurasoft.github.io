@@ -11,7 +11,7 @@ item = List.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = List.Item( Index )
+Set item = List.Item( Index )
 ```
 
 ## 參數

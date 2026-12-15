@@ -11,7 +11,7 @@ point = document.ViewToLogical( x, y );
 ### \[VBScript\]
 
 ```vbscript
-point = document.ViewToLogical( x, y )
+Set point = document.ViewToLogical( x, y )
 ```
 
 ## 매개 변수
@@ -37,7 +37,7 @@ y = point.y;
 ### \[VBScript\]
 
 ```vbscript
-point = document.ViewToLogical( 10, 1 )
+Set point = document.ViewToLogical( 10, 1 )
 x = point.x
 y = point.y
 ```

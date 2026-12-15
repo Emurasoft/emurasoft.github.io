@@ -1,7 +1,6 @@
 # SetInitialFolder 属性 (FileNewProp 对象)
 
-Corresponds to the **Set Initial Folder** check box in the
-[**New File Details** dialog box](../../dlg/properties/file/new_details/index).
+与 [**新建文件详细信息** 对话框](../../dlg/properties/file/new_details/index) 中的 **设置初始文件夹** 复选框相对应。
 
 ### \[JavaScript\]
 

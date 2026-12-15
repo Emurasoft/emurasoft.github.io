@@ -18,6 +18,10 @@ CsvList 集合提供 [`Csv` 對象](../csv/index) 的集合。
 | [`Remove`](remove) | 刪除一個項目。 |
 | [`Reset`](reset) | 將集合重設為預設值。 |
 
+## 備註
+
+只有將集合分配給 Editor 對象的 [`CsvList` 屬性](../editor/csv_list) 時 (例如 `editor.CsvList = csvs;`)，對集合所做的變更 (包括對其 `Csv` 對象屬性所做的變更) 才會被儲存。
+
 ## 範例
 
 ### \[JavaScript\]

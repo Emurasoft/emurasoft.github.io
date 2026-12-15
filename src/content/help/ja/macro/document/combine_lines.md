@@ -5,24 +5,24 @@ CSV 文書の上下隣の重複したセルを結合します。
 ### \[JavaScript\]
 
 ```javascript
-nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale );
+nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, nFlags, strLocale );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale )
+nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, nFlags, strLocale )
 ```
 
 ## パラメーター
 
-`strColumns`
+`strColumnsToInspect`
 
 重複を調べる列の 1 を基底とするインデックスの配列を文字列で指定します。例えば、"1,3,5" は、1列目、3列目、および 5列目を意味します。
 
 `strColumnsToCombine`
 
-結合する列の 1 を基底とするインデックスの配列を文字列で指定します。例えば、"1,3,5" は、1列目、3列目、および 5列目を意味します。
+結合する列の 1 を基底とするインデックスの配列を文字列で指定します。例えば、"1,3,5" は、1列目、3列目、および 5列目を意味します。これらの列には、 `strColumnsToInspect` で指定した列を含めることはできません。
 
 `strInsert`
 
@@ -47,10 +47,11 @@ option: 以下のテーブルから並べ替えオプションを選択します
 | L | 文字数で並べ替えます。 |
 | N | 数字を並べ替えます。 |
 | O | 出現頻度で並べ替えます。 |
+| R | ランダムに並べ替えます。 |
 | V | 逆順に並べ替えます。 |
 | W | 単語数で並べ替えます。 |
 
-(+/-): 以下のテーブルから並べ替えオプションを選択します。
+(+/-): 以下のテーブルから並べ替えオプションを選択します。R と V の場合、このフィールドは省略されます。
 
 |     |     |
 | --- | --- |

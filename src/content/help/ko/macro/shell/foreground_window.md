@@ -11,7 +11,7 @@ wnd = shell.ForegroundWindow;
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.ForegroundWindow
+Set wnd = shell.ForegroundWindow
 ```
 
 ## 예시
@@ -27,7 +27,7 @@ alert( str );
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.ForegroundWindow
+Set wnd = shell.ForegroundWindow
 str = wnd.Caption
 alert str
 ```

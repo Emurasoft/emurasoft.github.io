@@ -11,7 +11,7 @@ wnd = shell.windows.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.windows.Item( Index )
+Set wnd = shell.windows.Item( Index )
 ```
 
 ## 매개 변수

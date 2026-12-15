@@ -20,18 +20,22 @@ shell.CreateFolder strFolder
 
 만들 폴더를 지정합니다.
 
+## 참고
+
+경로의 마지막 폴더만 만들어지므로 부모 폴더가 있어야 합니다. 폴더가 이미 있으면 오류가 발생합니다.
+
 ## 예시
 
 ### \[JavaScript\]
 
 ```javascript
-shell.CreateFolder( "C:\\\\Test" );
+shell.CreateFolder( "C:\\Test" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.CreateFolder "C:\\Test"
+shell.CreateFolder "C:\Test"
 ```
 
 ## 버전

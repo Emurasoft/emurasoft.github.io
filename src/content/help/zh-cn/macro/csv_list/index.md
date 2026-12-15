@@ -18,6 +18,10 @@ CsvList 集合提供 [`Csv` 对象](../csv/index) 的集合。
 | [`Remove`](remove) | 删除一个项目。 |
 | [`Reset`](reset) | 将集合重置为默认值。 |
 
+## 备注
+
+只有将集合分配给 Editor 对象的 [`CsvList` 属性](../editor/csv_list) 时（例如 `editor.CsvList = csvs;`），对集合所做的更改（包括对其 `Csv` 对象属性的更改）才会被保存。
+
 ## 示例
 
 ### \[JavaScript\]

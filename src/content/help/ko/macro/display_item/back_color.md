@@ -12,9 +12,13 @@ item.BackColor = rgb;
 ### \[VBScript\]
 
 ```vbscript
-rgb = item.BackColor;
-item.BackColor = rgb;
+rgb = item.BackColor
+item.BackColor = rgb
 ```
+
+## 참고
+
+값은 0부터 0xFFFFFF까지의 RGB 값이어야 합니다. 이 속성을 설정하면 [BackMode](back_mode)가 0(사용자 지정)으로 설정됩니다. [BackMode](back_mode)가 1(기본값) 또는 2(투명)이면 이 속성은 시스템 창 배경색을 반환합니다.
 
 ## 버전
 

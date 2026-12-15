@@ -70,7 +70,7 @@ Specifies the maximum number of splits per cell. If omitted or 0 is specified, t
 
 ## Return Values
 
-The return value is the number of the lines that match the specified string.
+The return value is the number of the lines in the new document.
 
 ## Version
 

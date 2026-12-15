@@ -11,7 +11,7 @@ wndChild = wnd.FindWindowByID( id );
 ### \[VBScript\]
 
 ```vbscript
-wndChild = wnd.FindWindowByID( id )
+Set wndChild = wnd.FindWindowByID( id )
 ```
 
 ## 参数
@@ -19,6 +19,10 @@ wndChild = wnd.FindWindowByID( id )
 `id`
 
 指定窗口标识符。
+
+## 备注
+
+此方法搜索该窗口的所有子孙窗口。如果没有窗口具有该标识符，则会发生错误。
 
 ## 版本
 

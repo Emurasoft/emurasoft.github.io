@@ -10,11 +10,12 @@
 | eeFindReplaceEscSeq | 使用逸出序列。不能與 eeFindReplaceRegExp 合用。 |
 | eeFindReplaceOnlyWord | 整個單字需符合。 |
 | eeFindReplaceRegExp | 使用規則運算式搜索字串。不能與 eeFindReplaceEscSeq 合用。 |
+| eeFindWholeString | 符合整個字串。 |
 
 ### \[JavaScript\]
 
 ```javascript
-flag = item.Flags;
+flags = item.Flags;
 item.Flags = flags;
 ```
 

@@ -17,6 +17,7 @@
 | [ExStyle](exstyle) | 指定したウィンドウの拡張スタイルを返します。 |
 | [Height](height) | ウィンドウの高さを取得するか、または設定します。 |
 | [hWnd](hwnd) | ウィンドウのハンドル値を取得するか、または設定します。 |
+| [Id](id) | ウィンドウの ID を返します。 |
 | [Interface](interface) | Interface オブジェクトを返します。 |
 | [LeftX](leftx) | 指定したウィンドウの水平方向の位置をピクセル単位で返すか、または設定します。 |
 | [OutputBar](output_bar) | OutputBar オブジェクトを返します。 |
@@ -25,15 +26,16 @@
 | [Redraw](window_redraw) | ウィンドウの再描画を行うかどうかを指定します。 |
 | [ScriptFullName](scriptfullname) | 現在実行しているマクロの完全パスと名前を取得します。 |
 | [ScriptName](scriptname) | 現在実行しているマクロのファイル名をパスを付けないで取得します。 |
-| [scrollX](window_scrollx) | スクロール バーの水平方向の位置を 1 から始まる整数で返します。 |
-| [scrollY](window_scrolly) | スクロール バーの垂直方向の位置を 1 から始まる整数で返します。 |
+| [Style](style) | 指定したウィンドウのスタイルを返します。 |
+| [scrollX](window_scrollx) | スクロール バーの水平方向の位置を 1 から始まる整数で返すか、または設定します。 |
+| [scrollY](window_scrolly) | スクロール バーの垂直方向の位置を 1 から始まる整数で返すか、または設定します。 |
 | [shell](shell) | Shell オブジェクトを返します。 |
 | [status](window_status) | ステータス バーに表示する文字列を取得、または設定します。 |
-| [Style](style) | 指定したウィンドウのスタイルを返します。 |
 | [ThreadID](thread_id) | ウィンドウを作成したスレッド ID を返します。 |
 | [Top](top) | 指定したウィンドウの垂直方向をピクセル単位で返すか、または設定します。 |
 | [Valid](valid) | ウィンドウのハンドルが有効かどうかを返します。 |
 | [Visible](visible) | ウィンドウが表示されている状態かどうかを返します。 |
+| [WebBar](web_bar) | WebBar オブジェクトを返します。 |
 | [Width](width) | ウィンドウの幅を取得するか、または設定します。 |
 
 ## メソッド
@@ -78,6 +80,7 @@ find_window
 find_window_by_id
 height
 hwnd
+id
 interface
 leftx
 output_bar

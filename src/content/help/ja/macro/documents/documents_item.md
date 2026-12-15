@@ -11,7 +11,7 @@ doc = editor.Documents.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-doc = editor.Documents.Item( Index )
+Set doc = editor.Documents.Item( Index )
 ```
 
 ## パラメーター

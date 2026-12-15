@@ -12,9 +12,13 @@ obj.MaxEditDistance = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.MaxEditDistance;
-obj.MaxEditDistance = n;
+n = obj.MaxEditDistance
+obj.MaxEditDistance = n
 ```
+
+## 참고
+
+값은 1부터 5까지여야 합니다. 기본값은 2입니다.
 
 ## 버전
 

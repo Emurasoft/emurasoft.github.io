@@ -11,6 +11,7 @@
 | eeFuzzyIgnoreKanaSize | 仮名の大小は無視されます。 |
 | eeFuzzyIgnoreKanaType | ひらがなとカタカナの違いを無視します。 |
 | eeFuzzyIgnoreVS | 異字体セレクターは無視されます。 |
+| eeFuzzyMatchSimilar | 類似した文字列が、[Percent](percent) および [MaxEditDistance](max_edit_distance) プロパティの制限内で一致します。このフラグは既定で設定されています。 |
 | eeFuzzyIgnoreWidth | 半角文字と全角文字の違いは無視されます。 |
 
 ### \[JavaScript\]
@@ -23,8 +24,8 @@ obj.Flags = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.Flags;
-obj.Flags = n;
+n = obj.Flags
+obj.Flags = n
 ```
 
 ## バージョン

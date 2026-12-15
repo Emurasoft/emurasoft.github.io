@@ -2,16 +2,16 @@
 
 マッチした文字列の長さを返します。
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 l = m.Length;
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
-l = m.Length;
+l = m.Length
 ```
 
 ## バージョン

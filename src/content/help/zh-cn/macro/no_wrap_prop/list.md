@@ -6,14 +6,12 @@
 
 ```javascript
 list = object.List;
-object.List = list;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-list = object.List
-object.List = list
+Set list = object.List
 ```
 
 ## 版本

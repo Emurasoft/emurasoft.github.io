@@ -11,7 +11,7 @@ document.ConvertCsv( iDestMode, nFlags, strSepPos );
 ### \[VBScript\]
 
 ```vbscript
-document.ConvertCsv( iDestMode, nFlags, strSepPos );
+document.ConvertCsv iDestMode, nFlags, strSepPos
 ```
 
 ## パラメーター
@@ -31,7 +31,7 @@ document.ConvertCsv( iDestMode, nFlags, strSepPos );
 | eeCsvTruncateUnfit | 列の幅よりも長い文字列は切り詰めます |
 | eeCsvPromptInvalid | 文字列の長さが列の幅を超えると警告します |
 
-`strSepCount`
+`strSepPos`
 
 現在の文書が CSV フォーマットでない場合で、固定幅列のフォーマットを CSV 文書に変換したい場合、この文字列は列幅の配列をカンマで区切って指定します。例えば、「10, 8」は、2 本のセパレーターが 10 と 8 の半角文字幅で区切られていることを示します。現在の文書が CSV 文書の場合、このパラメーターは無視されます。
 

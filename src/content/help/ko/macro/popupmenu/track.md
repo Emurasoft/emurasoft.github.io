@@ -24,6 +24,10 @@ id = popupmenu.Track( flags )
 | --- | --- |
 | eePosMouse | 현재 마우스 포인터 위치에 팝업 메뉴를 표시합니다. |
 
+## 반환 값
+
+선택한 메뉴 항목의 식별자를 반환하며, 항목을 선택하지 않으면 0을 반환합니다.
+
 ## 버전
 
 EmEditor Professional 버전 5.00 이상에서 지원됩니다.

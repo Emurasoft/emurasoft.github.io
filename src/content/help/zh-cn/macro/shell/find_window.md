@@ -11,7 +11,7 @@ wnd = shell.FindWindow( strClass, strCaption );
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.FindWindow( strClass, strCaption )
+Set wnd = shell.FindWindow( strClass, strCaption )
 ```
 
 ## 参数
@@ -23,6 +23,10 @@ wnd = shell.FindWindow( strClass, strCaption )
 `strCaption`
 
 指定窗口名称（标题）。如果该参数为空，所有窗口名称都匹配。
+
+## 备注
+
+如果没有匹配的窗口，此方法返回 null (在 VBScript 中为 Nothing)。
 
 ## 示例
 
@@ -36,7 +40,7 @@ wnd.SetForeground();
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.FindWindow( "", "Calculator" )
+Set wnd = shell.FindWindow( "", "Calculator" )
 wnd.SetForeground
 ```
 

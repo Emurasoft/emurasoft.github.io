@@ -5,7 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-scrollTo( x, y );
+scrollTo( x, y);
 ```
 
 ### \[VBScript\]

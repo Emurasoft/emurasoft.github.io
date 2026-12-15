@@ -19,6 +19,10 @@
 | [`RowHeading`](row_heading) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **행 제목** 텍스트 상자에 해당합니다. |
 | [`Title`](title) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **도구모음 단추 제목** 텍스트 상자에 해당합니다. |
 
+## 참고
+
+`Csv` 개체의 속성에 대한 변경 내용은 해당 컬렉션을 Editor 개체의 [`CsvList` 속성](../editor/csv_list)에 할당할 때만 저장됩니다(예: `editor.CsvList = csvs;`).
+
 ## 버전
 
 EmEditor Professional 버전 15.2 이상에서 지원됩니다.

@@ -1,6 +1,6 @@
 # Max 속성 (CharacterRange 개체)
 
-개체의 최대 문자를 지정합니다.
+개체의 최대 문자를 Unicode 코드 포인트로 지정합니다.
 
 ### \[JavaScript\]
 

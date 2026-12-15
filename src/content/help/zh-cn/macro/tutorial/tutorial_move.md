@@ -31,7 +31,7 @@ document.selection.CharLeft False, 12
 |[WordLeft](../selection/selection_wordleft) | 把光标往左移一个单词。等同于 CTRL + 左箭头键。 |
 |[WordRight](../selection/selection_wordright) | 把光标往右移一个单词。等同于 CTRL + 右箭头键。 |
 |[PageDown](../selection/selection_pagedown) | 把光标下移一页。等同于向下翻页键。 |
-|[PageUp](../selection/selection_pageup) | 把光标上移一页。等同于 the PAGE UP key. |
+|[PageUp](../selection/selection_pageup) | 把光标上移一页。等同于向上翻页键。 |
 |[StartOfLine](../selection/selection_startofline) | 把光标移到行的起始位置。等同于 HOME 键。 |
 |[EndOfLine](../selection/selection_endofline) | 把光标移到行的结尾位置。等同于 END 键。 |
 |[StartOfDocument](../selection/selection_startofdocument) | 把光标移到文档的开始。等同于 CTRL+ HOME。 |

@@ -46,6 +46,7 @@ nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFi
 | --- | --- |
 | eeFindFileAndMatched | 파일 이름과 일치하는 문자열이 표시됩니다. |
 | eeFindFileLineAndMatched | 파일 이름, 줄 번호 및 일치하는 문자열이 표시됩니다. |
+| eeFindFileLineTruncated | 파일 이름, 줄 번호 및 일치하는 줄이 표시됩니다. 긴 줄은 잘립니다. |
 | eeFindFileNamesOnly | 파일 이름만 표시되고, 검색한 문자열을 포함하는 줄 전체는 결과로 표시되지 않습니다. |
 | eeFindLineOnly | 검색한 문자열을 포함하는 줄 전체만 결과로 표시됩니다. |
 | eeFindMatchedOnly | 일치하는 문자열만 결과로 표시됩니다. |

@@ -5,14 +5,15 @@
 ### \[JavaScript\]
 
 ```javascript
-strTitle = document.Title
-document.Title = strTitle
+strTitle = document.Title;
+document.Title = strTitle;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-strTitle = document.Title document.Title = strTitle
+strTitle = document.Title
+document.Title = strTitle
 ```
 
 ## 示例

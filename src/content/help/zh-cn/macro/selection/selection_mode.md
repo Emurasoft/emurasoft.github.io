@@ -21,7 +21,7 @@ document.selection.Mode = nMode
 `nMode`
 
 指定一个下列值的组合: 但是，eeModeStream，eeModeLine，以及 eeModeBox
-不能组合使用。只有 eeModeKeyboard 可以与 eeModeStream，eeModeLine，或
+不能组合使用。只有 eeModeKeyboard 和 eeModeKeep 可以与 eeModeStream，eeModeLine，或
 eeModeBox 组合使用。当设定属性时，会忽略 eeModeSelected。
 
 |     |     |
@@ -32,6 +32,8 @@ eeModeBox 组合使用。当设定属性时，会忽略 eeModeSelected。
 | eeModeMask | 一个来检查选择模式的掩码。不能设置属性。要检查 Mode 属性，用一个 AND 运算符并用eeModeStream，eeModeLine，和 eeModeBox 比较结果。 |
 | eeModeKeyboard | 指定键盘选择模式。这个值能与另一个值进行组合。 |
 | eeModeSelected | 选定内容不是空的。仅当检索属性时有效。 |
+| eeModeKeep | 保持选定内容，光标键移动光标而不改变选定内容。这个值能与另一个值进行组合。 |
+| eeModeMulti | 存在多个选定内容。仅当检索属性时有效。 |
 
 ## 示例
 
@@ -50,8 +52,7 @@ case eeModeBox:
 alert( "Vertical selection mode.");
 break;
 }
-if( nMode & eeModeKeyboard )  alert( "And also the keyboard
-selection mode." );
+if( nMode & eeModeKeyboard )  alert( "And also the keyboard selection mode." );
 ```
 
 ### \[VBScript\]

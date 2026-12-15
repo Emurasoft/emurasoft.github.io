@@ -28,6 +28,10 @@ bAnswer = confirm( strQuestion, strMessage2 )
 
 \[OK\] ボタンを選択した場合は true を、\[キャンセル\] ボタンを選択した場合は false を返します。
 
+## 解説
+
+ダイアログ ボックスには \[マクロの停止\] チェック ボックスがあります。ユーザーがこれをチェックすると、マクロは停止します。
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

@@ -11,7 +11,7 @@ document.SetCell( yLine, iColumn, str, flags );
 ### \[VBScript\]
 
 ```vbscript
-document.SetCell( yLine, iColumn, str, flags )
+document.SetCell yLine, iColumn, str, flags
 ```
 
 ## 參數
@@ -30,7 +30,7 @@ document.SetCell( yLine, iColumn, str, flags )
 
 `flags`
 
-指定下列值之一。
+指定下列值之一。如果省略，將指定 eeAutoQuote。
 
 |     |     |
 | --- | --- |

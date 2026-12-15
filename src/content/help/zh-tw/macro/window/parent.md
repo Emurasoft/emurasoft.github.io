@@ -5,16 +5,18 @@
 ### \[JavaScript\]
 
 ```javascript
-wnd = wnd.Parent;
-wnd.Parent = wnd;
+w = wnd.Parent;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-wnd = wnd.Parent
-wnd.Parent = wnd
+Set w = wnd.Parent
 ```
+
+## 備註
+
+此屬性為唯讀。如果該視窗沒有父視窗，此屬性返回 null (在 VBScript 中為 Nothing)。
 
 ## 版本
 

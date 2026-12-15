@@ -18,7 +18,7 @@ document.selection.Format nFlags
 
 `nFlags`
 
-次の値の組み合わせを指定します。
+次の値のいずれかを指定します。
 
 |     |     |
 | --- | --- |

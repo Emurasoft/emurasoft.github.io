@@ -5,7 +5,7 @@ Specifies the title string displayed on the toolbar button. This directive must 
 Note: To display titles on buttons on the Basic toolbar, the **Display macro titles on the Basic toolbar** check box must be selected on the [**Toolbar Options** page](../../dlg/customize/toolbar_options/index) of the **Customize** dialog box.
 
 ```
-#title = " _title_"
+#title = "_title_"
 ```
 
 ## Parameters

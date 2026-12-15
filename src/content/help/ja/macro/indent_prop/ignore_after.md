@@ -17,6 +17,10 @@ s = object.IgnoreAfter
 object.IgnoreAfter = s
 ```
 
+## 解説
+
+文字列は 511 文字まで指定できます。
+
 ## バージョン
 
 EmEditor Professional Version 9.00 以上で利用できます。

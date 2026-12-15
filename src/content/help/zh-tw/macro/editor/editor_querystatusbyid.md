@@ -22,7 +22,7 @@ nStatus = editor.QueryStatusByID( nID )
 
 ## 返回值
 
-Returns a combination of the following values.
+返回下列值的組合。
 
 |     |     |
 | --- | --- |

@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Sort( strSeparator, strSortType, nFlags, strLocale );
+document.selection.Sort( strSeparator, strSortType, nFlags[, strLocale] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Sort strSeparator, strSortType, nFlags, strLocale
+document.selection.Sort strSeparator, strSortType, nFlags[, strLocale]
 ```
 
 ## 引数
@@ -22,7 +22,7 @@ document.selection.Sort strSeparator, strSortType, nFlags, strLocale
 
 `strSortType`
 
-フラグを指定する文字列を指定します。省略すると、並べ替えは行われません。フォーマットは以下の通りです。
+フラグを指定する文字列を指定します。空の場合、並べ替えは行われません。フォーマットは以下の通りです。
 
 構文:
 
@@ -39,6 +39,7 @@ option: 以下のテーブルから並べ替えオプションを選択します
 | L | 文字数で並べ替えます。 |
 | N | 数字を並べ替えます。 |
 | O | 出現頻度で並べ替えます。 |
+| R | ランダムに並べ替えます。 |
 | V | 逆順に並べ替えます。 |
 | W | 単語数で並べ替えます。 |
 
@@ -58,11 +59,10 @@ option: 以下のテーブルから並べ替えオプションを選択します
 
 `nFlags`
 
-次の値の組み合わせを指定します。分割後に重複文字列を削除するには、eeRemoveDuplicates を指定する必要があります。その他のフラグは、 `strSortType` に空でない文字列を指定した場合だけ、指定できます。このパラメーターは省略できます。
+次の値の組み合わせを指定します。分割後に重複文字列を削除するには、eeRemoveDuplicates を指定する必要があります。その他のフラグは、 `strSortType` に空でない文字列を指定した場合だけ、指定できます。
 
 |     |     |
 | --- | --- |
-| eeDontDiscardExtra | nLimit が 0 でない時、余分な文字列を破棄しません。 |
 | eeRemoveDuplicates | 重複文字列を削除します。 |
 | eeSortBinaryComparison | ロケールを無視して、高速にバイナリ比較を行います。 |
 | eeSortDigitsAsNumbers | \[AからZへ並べ替え\] コマンドまたは \[ZからAへ並べ替え\] コマンドを使用時でも、数字が数として扱われます。例えば、「2」は「10」の前に並べ替えられます。 |

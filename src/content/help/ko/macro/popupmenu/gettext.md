@@ -20,6 +20,10 @@ strText = popupmenu.GetText( id )
 
 [Add 메서드](add)로 지정한 메뉴 항목의 정수 식별자입니다.
 
+## 참고
+
+해당 식별자를 가진 메뉴 항목이 없으면 오류가 발생합니다.
+
 ## 버전
 
 EmEditor Professional 버전 5.00 이상에서 지원됩니다.

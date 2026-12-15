@@ -16,6 +16,20 @@ type = object.Type
 object.Type = type
 ```
 
+## 注意
+
+Type プロパティは次の値のいずれかである必要があります。
+
+|     |     |
+| --- | --- |
+| eeTypeCSS | CSS |
+| eeTypeCpp | C++ |
+| eeTypeHTML | HTML |
+| eeTypeJS | JavaScript |
+| eeTypeJSON | JSON |
+| eeTypePerl | Perl |
+| eeTypePython | Python |
+
 ## バージョン
 
 EmEditor Professional Version 23.0 以上で利用できます。

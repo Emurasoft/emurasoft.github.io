@@ -26,7 +26,7 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 
 `nFlags`
 
-指定一個下列對話方塊的組合。 如 nEncoding 是 0 或被省略，所有除了 eeOpenAllowNewWindow 的值會被忽略。
+指定一個下列對話方塊的組合。 如 nEncoding 是 0 或被省略，eeOpenDetectUnicode、eeOpenDetectUTF8、eeOpenDetectCharset 和 eeOpenDetectAll 會被忽略。
 
 |     |     |
 | --- | --- |
@@ -37,6 +37,10 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 | eeOpenDetectAll | 偵測所有編碼。 |
 | eeUseDiskMode | 打開檔案時用啟用磁碟的模式。 |
 | eeDontUseDiskMode | 打開檔案時不使用啟用磁碟的模式。如果既沒有指定 eeUseDiskMode 也沒有指定 eeDontUseDiskMode，EmEditor 會根據要打開的檔案大小自動選擇使用啟用磁碟的模式。 |
+
+## 備註
+
+如果無法打開檔案，會發生錯誤。
 
 ## 版本
 

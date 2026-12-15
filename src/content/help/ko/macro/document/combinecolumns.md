@@ -30,7 +30,7 @@ document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCom
 
 | 값 | 의미 |
 | --- | --- |
-| eeColumnConcat | `iColumn1`부터 `iColumn2`까지의 열을 연결하며, 필요에 따라 `pszInsert`를 구분 기호로 사용합니다. |
+| eeColumnConcat | `iColumn1`부터 `iColumn2`까지의 열을 연결하며, 필요에 따라 `strInsert`를 구분 기호로 사용합니다. |
 | eeColumnCoalesce | `iColumn1`부터 `iColumn2`까지의 열을 비어 있지 않은 첫 번째 값을 사용하여 하나의 열로 결합합니다. |
 
 `strInsert`
@@ -60,7 +60,7 @@ document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCom
 | V | 역순으로 정렬합니다. |
 | W | 문자열을 단어 수로 정렬합니다. |
 
-(+/-): 아래 표에서 정렬 옵션 중 하나를 선택합니다.
+(+/-): 아래 표에서 정렬 옵션 중 하나를 선택합니다. R과 V에서는 이 필드를 생략합니다.
 
 |     |     |
 | --- | --- |

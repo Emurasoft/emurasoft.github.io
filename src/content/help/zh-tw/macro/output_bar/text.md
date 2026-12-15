@@ -14,6 +14,10 @@ str = OutputBar.Text;
 str = OutputBar.Text
 ```
 
+## 備註
+
+如果匯出欄尚未建立，會發生錯誤。
+
 ## 版本
 
 支持 EmEditor Professional v20.5 或之後的版本。

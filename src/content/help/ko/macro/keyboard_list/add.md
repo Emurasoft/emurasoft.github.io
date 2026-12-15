@@ -35,6 +35,10 @@ list.Add nKey, nFlags, nCommand
 
 추가할 항목의 명령 ID를 지정합니다.
 
+## 참고
+
+같은 키와 플래그를 가진 항목이 이미 있으면 항목을 추가하지 않고 해당 항목의 명령을 변경합니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

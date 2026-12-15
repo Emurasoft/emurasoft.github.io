@@ -16,6 +16,14 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 ## 参数
 
+`iColumn`
+
+指定要选择的第一列的索引 (从 1 开始)。
+
+`iColumn2`
+
+可选。指定要选择的最后一列的索引 (从 1 开始)。如果指定 0 或省略，则仅选择 `iColumn` 列。
+
 `nFlags`
 
 指定 0 或下列值：

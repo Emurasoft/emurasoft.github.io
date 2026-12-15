@@ -10,11 +10,12 @@
 | eeFindReplaceEscSeq | 이스케이프 시퀀스를 사용합니다. eeFindReplaceRegExp와 함께 사용할 수 없습니다. |
 | eeFindReplaceOnlyWord | 단어 단위로만 일치시킵니다. |
 | eeFindReplaceRegExp | 검색 문자열에 정규식을 사용합니다. eeFindReplaceEscSeq와 함께 사용할 수 없습니다. |
+| eeFindWholeString | 문자열 전체가 일치하는 경우만 찾습니다. |
 
 ### \[JavaScript\]
 
 ```javascript
-flag = item.Flags;
+flags = item.Flags;
 item.Flags = flags;
 ```
 

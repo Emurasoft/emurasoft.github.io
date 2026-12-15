@@ -5,20 +5,20 @@ EmEditor の設定に応じて、レジストリまたは INI ファイルから
 ### \[JavaScript\]
 
 ```javascript
-str = editor.GetProfileInt( nKey, strConfig, strEntry, strDefault );
+str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-str = editor.GetProfileInt( nKey, strConfig, strEntry, strDefault )
+str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault )
 ```
 
 ## パラメーター
 
 `nKey`
 
-以下の値のいずれかを指定して、キーを指定します。eeRegConfig および eeRegEmEditorPlugin には pszConfig パラメーターが必要です。
+以下の値のいずれかを指定して、キーを指定します。eeRegConfig、eeRegEmEditorPlugins、eeRegEmEditorUsers には、キーを指定するための `strConfig` パラメーターが必要です。
 
 |     |     |
 | --- | --- |
@@ -32,7 +32,7 @@ str = editor.GetProfileInt( nKey, strConfig, strEntry, strDefault )
 
 `strConfig`
 
-eeRegConfig、eeRegEmEditorPlugin または eeRegEmEditorUsers が選択されたとき、キーを指定するための追加の文字列を指定します。
+eeRegConfig、eeRegEmEditorPlugins または eeRegEmEditorUsers が選択されたとき、キーを指定するための追加の文字列を指定します。
 
 `strEntry`
 
@@ -41,6 +41,22 @@ eeRegConfig、eeRegEmEditorPlugin または eeRegEmEditorUsers が選択され�
 `strDefault`
 
 値が見つからない場合や取得できない場合に備えて既定値を指定します。
+
+## 例
+
+この例は、64 ビット整数を取得する方法を説明します。
+
+### \[JavaScript\]
+
+```javascript
+nHigh = 0;
+nLow = 0;
+s = editor.GetProfileString( eeRegCommon, "", "FindFlag", "0" );
+if( s.length == 18 && s.substr( 0, 2 ) == "0x" ) {
+nHigh = parseInt( s.substr( 2, 8 ), 16 );
+nLow = parseInt( s.substr( 10, 8 ), 16 );
+}
+```
 
 ## バージョン
 

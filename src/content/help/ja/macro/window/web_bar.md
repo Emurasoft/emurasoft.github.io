@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-outbar = WebBar;
+bar = WebBar;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-Set outbar = WebBar
+Set bar = WebBar
 ```
 
 ## バージョン

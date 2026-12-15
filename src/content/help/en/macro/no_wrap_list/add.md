@@ -5,7 +5,7 @@ Adds an item.
 ### \[JavaScript\]
 
 ```javascript
-list.Add( sName, bEnabled);
+list.Add( sName, bEnabled );
 ```
 
 ### \[VBScript\]

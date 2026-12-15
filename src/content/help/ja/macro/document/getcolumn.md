@@ -33,7 +33,7 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 | eeCellIncludeNone | 出力テキストには囲む2重引用符も区切り文字列も含まれません。 |
 | eeCellIncludeQuotes | 出力テキストには囲む2重引用符が含まれますが、区切り文字列も含まれません。 |
 | eeCellIncludeQuotesAndDelimiter | 出力テキストには囲む2重引用符も区切り文字列も含まれます。 |
-| eeCellDontCheckDelimiter | 各セルが区切り文字列を含んでいるとメソッドが失敗するべきであることを指定します。これが指定されていない場合、メソッドは各セルが区切り文字列を含んでいるかどうかを調べません。 |
+| eeCellDontCheckDelimiter | 各セルが区切り文字列を含んでいるかどうかをメソッドが調べないことを指定します。これが指定されていない場合、いずれかのセルが区切り文字列を含んでいると、メソッドは失敗します。 |
 
 `yTop`
 

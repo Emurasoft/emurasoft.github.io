@@ -14,17 +14,19 @@ list.Add( strName, strDelimiter );
 list.Add strName, strDelimiter
 ```
 
-## Parameters
-
 ## 参数
 
 `strName`
 
-指定一个名称。
+指定一个名称。名称的长度必须为 1 到 39 个字符。
 
 `strDelimiter`
 
-指定一个分隔符。
+指定一个分隔符。分隔符的长度必须为 1 到 39 个字符。
+
+## 备注
+
+该集合最多可以包含 64 个项目。
 
 ## 版本
 

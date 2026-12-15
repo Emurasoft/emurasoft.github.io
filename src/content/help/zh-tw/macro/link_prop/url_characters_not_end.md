@@ -1,6 +1,6 @@
 # URLCharactersNotEnd 屬性 (LinkProp 對象)
 
-與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **行末不允許的字元** 核取方塊相對應。
+與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **行末不允許的字元** 文字方塊相對應。
 
 ### \[JavaScript\]
 
@@ -15,6 +15,10 @@ object.URLCharactersNotEnd = s;
 s = object.URLCharactersNotEnd
 object.URLCharactersNotEnd = s
 ```
+
+## 備註
+
+只會使用 ASCII 字元 (U+0001 到 U+007F)；其他字元會被忽略。此屬性中指定的字元也會被添加到 [URLCharacters](url_characters) 屬性中。
 
 ## 版本
 

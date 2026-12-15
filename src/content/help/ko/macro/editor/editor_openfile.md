@@ -27,7 +27,7 @@ Windows 운영 체제에서 사용되는 인코딩을 지정합니다. 0을 지�
 
 `nFlags`
 
-다음 값의 조합을 지정합니다. nEncoding이 0이거나 생략되면 eeOpenAllowNewWindow를 제외한 모든 값이 무시됩니다.
+다음 값의 조합을 지정합니다. nEncoding이 0이거나 생략되면 eeOpenDetectUnicode, eeOpenDetectUTF8, eeOpenDetectCharset, eeOpenDetectAll은 무시됩니다.
 
 |     |     |
 | --- | --- |
@@ -38,6 +38,10 @@ Windows 운영 체제에서 사용되는 인코딩을 지정합니다. 0을 지�
 | eeOpenDetectAll | 모든 인코딩을 감지합니다. |
 | eeUseDiskMode | 파일을 열 때 디스크 기반 모드를 사용합니다. |
 | eeDontUseDiskMode | 파일을 열 때 디스크 기반 모드를 사용하지 않습니다. eeUseDiskMode와 eeDontUseDiskMode 중 어느 것도 지정하지 않으면 EmEditor는 열려는 파일의 크기에 따라 디스크 기반 모드의 사용 여부를 자동으로 선택합니다. |
+
+## 참고
+
+파일을 열 수 없으면 오류가 발생합니다.
 
 ## 버전
 

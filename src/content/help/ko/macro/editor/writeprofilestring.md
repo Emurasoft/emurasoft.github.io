@@ -18,7 +18,7 @@ editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 
 `nKey`
 
-키를 지정하려면 다음 값 중 하나를 지정합니다. eeRegConfig와 eeRegEmEditorPlugin은 키를 지정하기 위해 `pszConfig` 매개 변수가 필요합니다.
+키를 지정하려면 다음 값 중 하나를 지정합니다. eeRegConfig, eeRegEmEditorPlugins, eeRegEmEditorUsers는 키를 지정하기 위해 `strConfig` 매개 변수가 필요합니다.
 
 |     |     |
 | --- | --- |
@@ -32,11 +32,11 @@ editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 
 `strConfig`
 
-eeRegConfig, eeRegEmEditorPlugin 또는 eeRegEmEditorUsers를 선택한 경우 키를 지정하기 위한 추가 문자열을 지정합니다.
+eeRegConfig, eeRegEmEditorPlugins 또는 eeRegEmEditorUsers를 선택한 경우 키를 지정하기 위한 추가 문자열을 지정합니다.
 
 `strEntry`
 
-검색할 값의 이름을 지정합니다.
+쓸 값의 이름을 지정합니다.
 
 `strData`
 
@@ -44,7 +44,7 @@ eeRegConfig, eeRegEmEditorPlugin 또는 eeRegEmEditorUsers를 선택한 경우 �
 
 `nType`
 
-데이터 형식을 지정합니다. 0 또는 다음 값을 지정할 수 있습니다. 0이거나 생략하면 일반 문자열 형식이 지정됩니다.
+데이터 형식을 지정합니다. 0 또는 다음 값을 지정할 수 있습니다. 0이거나 생략하면 일반 문자열 형식이 지정됩니다. 다른 값을 지정하면 오류가 발생합니다.
 
 |     |     |
 | --- | --- |

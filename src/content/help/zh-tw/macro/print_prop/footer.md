@@ -16,6 +16,10 @@ s = object.Footer
 object.Footer = s
 ```
 
+## 備註
+
+字串最多可以有 115 個字元。
+
 ## 版本
 
 支持 EmEditor 7.00 或之後的版本。

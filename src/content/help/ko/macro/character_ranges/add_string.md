@@ -18,7 +18,7 @@ list.AddString sFind, sTreatAs
 
 `sFind`
 
-검색할 문자열을 지정합니다.
+검색할 문자열을 지정합니다. 이 문자열은 비워 둘 수 없습니다.
 
 `sTreatAs`
 

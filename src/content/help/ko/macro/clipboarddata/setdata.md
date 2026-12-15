@@ -25,6 +25,7 @@ bSuccess = clipboardData.setData( sDataFormat, sData, iPos )
 | Text | 텍스트 형식을 지정합니다. |
 | LineText | 줄 텍스트 형식을 지정합니다. |
 | BoxText | 박스 텍스트 형식을 지정합니다. |
+| Cell | 셀 형식을 지정합니다. |
 
 `sData`
 
@@ -32,7 +33,7 @@ bSuccess = clipboardData.setData( sDataFormat, sData, iPos )
 
 `iPos`
 
-선택 사항입니다. 이전 클립보드 데이터를 설정하려는 경우 클립보드 기록 내의 위치를 지정합니다. 0이거나 생략하면 현재 데이터가 할당됩니다.
+선택 사항입니다. 이전 클립보드 데이터를 설정하려는 경우 클립보드 기록 내의 위치를 지정합니다. 데이터는 이 위치에 삽입되고, 이전 데이터는 다음 위치로 이동합니다. 0이거나 생략하면 데이터가 현재 데이터가 됩니다.
 
 ## 예시
 

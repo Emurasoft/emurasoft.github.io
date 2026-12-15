@@ -11,7 +11,7 @@ wnd = shell.FindWindow( strClass, strCaption );
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.FindWindow( strClass, strCaption )
+Set wnd = shell.FindWindow( strClass, strCaption )
 ```
 
 ## 매개 변수
@@ -23,6 +23,10 @@ wnd = shell.FindWindow( strClass, strCaption )
 `strCaption`
 
 창 이름(제목)을 지정합니다. 이 매개 변수가 비어 있으면 모든 창 이름이 일치합니다.
+
+## 참고
+
+일치하는 창이 없으면 이 메서드는 null(VBScript에서는 Nothing)을 반환합니다.
 
 ## 예시
 
@@ -36,7 +40,7 @@ wnd.SetForeground();
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.FindWindow( "", "Calculator" )
+Set wnd = shell.FindWindow( "", "Calculator" )
 wnd.SetForeground
 ```
 

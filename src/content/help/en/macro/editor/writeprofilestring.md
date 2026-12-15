@@ -38,7 +38,7 @@ Specifies an additional string to specify the key when eeRegConfig, eeRegEmEdito
 
 `strEntry`
 
-Specifies the name of the value to be retrieved.
+Specifies the name of the value to be written.
 
 `strData`
 

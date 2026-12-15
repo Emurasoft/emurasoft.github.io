@@ -1,17 +1,19 @@
 # scrollY 屬性 (Window 對象)
 
-返回捲軸的垂直位置。
+返回或設置捲軸的垂直位置。該位置以 1 為基準。
 
 ### \[JavaScript\]
 
 ```javascript
 yPos = scrollY;
+scrollY = yPos;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 yPos = scrollY
+scrollY = yPos
 ```
 
 ## 版本

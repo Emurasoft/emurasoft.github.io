@@ -16,6 +16,14 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 ## 引数
 
+`iColumn`
+
+選択する最初の列の 1 から始まるインデックスを指定します。
+
+`iColumn2`
+
+任意指定。選択する最後の列の 1 から始まるインデックスを指定します。0 を指定するか省略すると、 `iColumn` の列だけが選択されます。
+
 `nFlags`
 
 0 または次の値を指定します。

@@ -11,7 +11,7 @@ document.ConvertCsv( iDestMode, nFlags, strSepPos );
 ### \[VBScript\]
 
 ```vbscript
-document.ConvertCsv( iDestMode, nFlags, strSepPos );
+document.ConvertCsv iDestMode, nFlags, strSepPos
 ```
 
 ## 参数
@@ -31,7 +31,7 @@ document.ConvertCsv( iDestMode, nFlags, strSepPos );
 | eeCsvTruncateUnfit | 截断字符串如果字符串长于列宽。 |
 | eeCsvPromptInvalid | 发出警告如果检测到无效格式。 |
 
-`strSepCount`
+`strSepPos`
 
 如果当前文档是非 CSV 文档，并且要将当前固定列宽的文档转换为 CSV 文档，则此字符串指定分隔符之间的宽度，以逗号分隔。例如，“10，8” 表示 2 个以 10 和 8 个半角字符分隔的分隔符。如果当前文档是 CSV 文档，则忽略此参数。
 

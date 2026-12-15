@@ -21,7 +21,7 @@
 用计算器图标 (calc.exe)
 
 ```
-#icon = "C:\\WINDOWS\\system32\\calc.exe",0
+#icon = "C:\WINDOWS\system32\calc.exe",0
 ```
 
 ## 版本

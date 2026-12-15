@@ -54,7 +54,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 "Text Files\|\*.txt\|All Files\|\*.\*\|\|"
 
-如果这是一个空字符串，不使用过滤器。
+如果这是一个空字符串，不使用过滤器。该字符串最长可为 259 个字符。
 
 `nDefFilterIndex`
 

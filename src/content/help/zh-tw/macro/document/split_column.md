@@ -14,13 +14,11 @@ document.SplitColumn( strColumns, strSeparator, nType, strSortType, nFlags, nLim
 document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimit, strLocale
 ```
 
-## Parameters
+## 參數
 
 `strColumns`
 
 指定一個字串，該字串包含用逗號分隔的，從 1 開始的索引的欄。例如，"1,3,5" 表示欄 1，3，和 5。指定的欄會被分割。
-
-指定要分割的最後一欄。
 
 `strSeparator`
 
@@ -32,9 +30,9 @@ document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimi
 
 |     |     |
 | --- | --- |
-| eeSplitIntoColumns | 按分隔符號分割從 `iColumn1` 到 `iColumn2` 的欄並將其放到右邊的欄中。 |
-| eeSplitIntoLines | 按分隔符號分割從 `iColumn1` 到 `iColumn2` 的欄並將其放到下方的行中。 |
-| eeSplitIntoNone | 不分割但按分隔符號在從 `iColumn1` 到 `iColumn2` 的欄中排序或刪除重複字串。 |
+| eeSplitIntoColumns | 按分隔符號分割指定的欄並將其放到右邊的欄中。 |
+| eeSplitIntoLines | 按分隔符號分割指定的欄並將其放到下方的行中。 |
+| eeSplitIntoNone | 不分割但按分隔符號在指定的欄中排序或刪除重複字串。 |
 
 `strSortType`
 
@@ -59,7 +57,7 @@ option：從下表中選擇一種排序選項：
 | V | 反向排序。 |
 | W | 按字數排序字串。 |
 
-(+/-)：從下表中選擇一種排序選項：
+(+/-)：從下表中選擇一種排序選項。對於 R 和 V，省略此欄位：
 
 |     |     |
 | --- | --- |

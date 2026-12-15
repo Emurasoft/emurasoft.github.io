@@ -35,7 +35,6 @@ nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFi
 | eeFindOutput | ファイルから検索の場合、検索結果をアウトプット バーに表示します。eeFindOpenDirect または eeFindOpenFilter と組み合わせて指定できません。 |
 | eeFindRecursive | サブフォルダーも検索します。 |
 | eeFindReplaceIgnoreFiles | `strFilesToIgnore` で指定する名前のファイルまたはフォルダーを無視します。 |
-| eeFindSaveHistory | 検索した文字列を履歴に保存します。 |
 | eeOpenDetectAll | すべて自動検出します。 |
 | eeOpenDetectCharset | HTML/XML の Charset を検出します。 |
 | eeOpenDetectUnicode | Unicode サイン (BOM) を検出します。 |
@@ -47,6 +46,7 @@ nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFi
 | --- | --- |
 | eeFindFileAndMatched | ファイル名と一致した文字列が結果として表示されます。 |
 | eeFindFileLineAndMatched | ファイル名、行番号、一致した文字列が結果として表示されます。 |
+| eeFindFileLineTruncated | ファイル名、行番号、一致した行が結果として表示されます。長い行は切り詰められます。 |
 | eeFindFileNamesOnly | 見つかったファイルのファイル名だけを結果として表示し、検索した文字列を含む行の内容は表示しません。 |
 | eeFindLineOnly | 検索した文字列を含む行の内容だけが結果として表示されます。 |
 | eeFindMatchedOnly | 一致した文字列のみが結果として表示されます。 |

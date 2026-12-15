@@ -11,7 +11,7 @@ document.selection.InsertDate( nFlags );
 ### \[VBScript\]
 
 ```vbscript
-document.selection.InsertDate [ nFlags ]
+document.selection.InsertDate nFlags
 ```
 
 ## 參數
@@ -25,9 +25,9 @@ document.selection.InsertDate [ nFlags ]
 | eeDateTimeDate | 指定時間，后跟一個空白，然后日期。 |
 | eeDateDateTime | 指定日期，后跟一個空白，然后時間。 |
 
-## 備注
+## 備註
 
-用於時間與日期的格式能在 Windows 上被組態，通過到 **控制面板** 中的 **區域語言選項** 上，然后選擇 **日期與時間**。
+用於時間與日期的格式能在自訂對話方塊的 [**格式** 頁面](../../dlg/customize/format/index) 上組態。如果勾選了 **使用系統格式** 核取方塊，則使用在 Windows 上組態的格式。
 
 ## 版本
 

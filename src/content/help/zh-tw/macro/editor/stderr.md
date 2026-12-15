@@ -14,7 +14,7 @@ editor.Stderr( str );
 editor.Stderr str
 ```
 
-## Parameters
+## 參數
 
 `str`
 

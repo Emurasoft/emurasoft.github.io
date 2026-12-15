@@ -5,16 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-str =status;
-status = str;
+str = object.KinsokuEnd;
+object.KinsokuEnd = str;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-str =status
-status = str
+str = object.KinsokuEnd
+object.KinsokuEnd = str
 ```
+
+## 备注
+
+该字符串最多可以有 127 个字符。
 
 ## 版本
 

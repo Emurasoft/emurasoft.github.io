@@ -5,7 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-list.Add( sName, bEnabled);
+list.Add( sName, bEnabled );
 ```
 
 ### \[VBScript\]
@@ -23,6 +23,10 @@ list.Add sName, bEnabled
 `bEnabled`
 
 指定是否啟用項目。
+
+## 備註
+
+如果已存在同名 (不區分大小寫) 的項目，此方法會變更該項目是否啟用，而不是添加項目。
 
 ## 版本
 

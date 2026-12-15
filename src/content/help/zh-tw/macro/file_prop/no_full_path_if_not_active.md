@@ -5,15 +5,15 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.NoFullPathIfNotActiveProperty;
-object.NoFullPathIfNotActiveProperty = b;
+b = object.NoFullPathIfNotActive;
+object.NoFullPathIfNotActive = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.NoFullPathIfNotActiveProperty
-object.NoFullPathIfNotActiveProperty = b
+b = object.NoFullPathIfNotActive
+object.NoFullPathIfNotActive = b
 ```
 
 ## 版本

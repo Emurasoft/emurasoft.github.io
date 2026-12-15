@@ -44,18 +44,22 @@ nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, 
 
 指定初始目录。该参数可以省略。
 
+## 备注
+
+如果 `nWindowStyle` 为 0 或被省略，则使用 1。`strCommand` 也可以是文档文件或 URL，它们会由关联的程序打开。如果无法运行程序，则会发生错误。
+
 ## 示例
 
 ### \[JavaScript\]
 
 ```javascript
-nAttr = shell.Run( "C:\\\\Windows\\\\calc.exe", 1 );
+nAttr = shell.Run( "C:\\Windows\\calc.exe", 1 );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nAttr = shell.Run( "C:\\Test\\file.txt" )
+nAttr = shell.Run( "C:\Test\file.txt" )
 ```
 
 ## 返回值

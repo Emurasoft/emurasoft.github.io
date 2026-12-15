@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-list.AddFind( strFind, nFlags, nExFlags );
+list.AddFind( strFind [, nFlags [, nExFlags ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-list.AddFind( strFind, nFlags, nExFlags )
+list.AddFind strFind [, nFlags [, nExFlags ] ]
 ```
 
 ## 매개 변수

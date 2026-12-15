@@ -16,6 +16,12 @@ n = object.Encoding
 object.Encoding = n
 ```
 
+## 参数
+
+`n`
+
+从 **[编码常数](../const/const_encoding)** 中选择或指定任何用于 Windows 操作系统的代码页。如果该编码不可用，会出现错误。
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

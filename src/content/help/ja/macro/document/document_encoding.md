@@ -21,7 +21,7 @@ document.Encoding = nEncoding
 `nEncoding`
 
 [エンコード定数](../const/const_encoding) から選択するか、または Windows
-で使用されるコード ページを指定します。
+で使用されるコード ページを指定します。日本語 (自動選択) のような自動選択のエンコードは設定できません。
 
 ## バージョン
 

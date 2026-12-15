@@ -7,9 +7,9 @@
 | [CheckFileChanged](check_file_changed) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **被其他程式更改時** 下拉清單方塊相對應。 |
 | [DetectAll](detect_all) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **全部偵測** 核取方塊相對應。 |
 | [DetectCharset](detect_charset) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測 HTML/XML 字元集** 核取方塊相對應。 |
-| [DetectCSV](detect_csv) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測 CSV (逗號分隔)** 核取方塊相對應。 |
-| [DetectDSV](detect_dsv) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測 DSV (使用者定義的分隔符分隔)** 核取方塊相對應。 |
-| [DetectTSV](detect_tsv) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測 TSV (Tab 鍵分隔)** 核取方塊相對應。 |
+| [DetectCSV](detect_csv) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **要偵測的 CSV 檔案** 清單方塊中的第一個 CSV 格式相對應。 |
+| [DetectDSV](detect_dsv) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **要偵測的 CSV 檔案** 清單方塊中的第三個 CSV 格式相對應。 |
+| [DetectTSV](detect_tsv) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **要偵測的 CSV 檔案** 清單方塊中的第二個 CSV 格式相對應。 |
 | [DetectUnicodeSignature](detect_unicode_signature) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測 Unicode 簽名 (BOM)** 核取方塊相對應。 |
 | [DetectUTF8](detect_utf8) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測 UTF-8** 核取方塊相對應。 |
 | [Encoding](encoding) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **檔案打開時的編碼** 下拉清單方塊相對應。 |

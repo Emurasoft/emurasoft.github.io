@@ -40,8 +40,9 @@ option: 從下表中選擇一個排序選項：
 | R | 隨機排序。 |
 | V | 反向排序。 |
 | W | 按字數排序字串。 |
+| Y | 按相似度排序。 |
 
-(+/-): 從下表中選擇一個排序選項：
+(+/-): 從下表中選擇一個排序選項。對於 R、V 和 Y，省略此欄位：
 
 |     |     |
 | --- | --- |
@@ -65,7 +66,7 @@ option: 從下表中選擇一個排序選項：
 | --- | --- |
 | eeRemoveDuplicates | 如果還指定了 eeSortColumns，則刪除指定行中具有相同儲存格的欄。 |
 | eeSortBinaryComparison | 把一個更快的，忽略地區設定信息的二進位排序算法用於排序。 |
-| eeSortColumns | 對欄進行排序。如果未指定，則該方法對行進行排序。 |
+| eeSortColumns | 對欄進行排序。如果未指定，則該方法對行進行排序。strColumns 中只能指定一個鍵，並且不能指定 eeSortSelectionOnly。 |
 | eeSortDigitGrouping | 允許對數字進行數字分位。 |
 | eeSortDigitsAsNumbers | 即使按字母順序排序，數字也會作為序號被排序。 |
 | eeSortGroupIdentical | 按出現次數對相同的字串進行群組。 |

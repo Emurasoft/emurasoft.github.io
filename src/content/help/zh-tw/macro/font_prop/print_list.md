@@ -11,7 +11,7 @@ list = object.PrintList;
 ### \[VBScript\]
 
 ```vbscript
-list = object.PrintList
+Set list = object.PrintList
 ```
 
 ## 版本

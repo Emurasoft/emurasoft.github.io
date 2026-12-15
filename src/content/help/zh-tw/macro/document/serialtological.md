@@ -11,7 +11,7 @@ point = document.SerialToLogical( nSerialPos );
 ### \[VBScript\]
 
 ```vbscript
-point = document.SerialToLogical( nSerialPos )
+Set point = document.SerialToLogical( nSerialPos )
 ```
 
 ## 參數
@@ -33,7 +33,7 @@ y = point.y;
 ### \[VBScript\]
 
 ```vbscript
-point = document.SerialToLogical( 10 )
+Set point = document.SerialToLogical( 10 )
 x = point.x
 y = point.y
 ```

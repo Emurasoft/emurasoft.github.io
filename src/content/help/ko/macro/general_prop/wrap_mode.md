@@ -29,6 +29,10 @@ object.WrapMode = nMode
 | eeWrapByWindow | 창 너비에 따라 줄을 바꿉니다. 창 크기가 바뀌면 줄 바꿈 위치도 바뀝니다. |
 | eeWrapByPage | 인쇄된 페이지 너비에 따라 줄을 바꿉니다. |
 
+## 참고
+
+`nMode`가 위의 값 중 하나가 아니면 오류가 발생합니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

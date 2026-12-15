@@ -16,6 +16,10 @@ s = object.EndOfStatement
 object.EndOfStatement = s
 ```
 
+## 備註
+
+值取決於 [RegExp](reg_exp) 屬性。如果 RegExp 為 `false`，只會使用字串的第一個字元。如果 RegExp 為 `true`，整個字串會被當作規則運算式使用，最多 511 個字元。請在設定此屬性之前設定 RegExp 屬性。
+
 ## 版本
 
 支持 EmEditor 7.00 或之後的版本。

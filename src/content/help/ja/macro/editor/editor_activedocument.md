@@ -1,6 +1,6 @@
 # ActiveDocument プロパティ (Editor オブジェクト)
 
-現在開いている Document オブジェクトを返します。
+現在開いている [Document オブジェクト](../document/index) を返します。
 
 ### \[JavaScript\]
 

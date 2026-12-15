@@ -11,6 +11,7 @@
 | eeFuzzyIgnoreKanaSize | 작은 가나 문자와 큰 가나 문자의 차이를 무시합니다. |
 | eeFuzzyIgnoreKanaType | 히라가나 문자와 가타카나 문자의 차이를 무시합니다. |
 | eeFuzzyIgnoreVS | 이체자 선택자(Variation Selector)를 무시합니다. |
+| eeFuzzyMatchSimilar | [Percent](percent) 및 [MaxEditDistance](max_edit_distance) 속성의 한도 내에서 유사한 문자열을 일치시킵니다. 이 플래그는 기본적으로 설정되어 있습니다. |
 | eeFuzzyIgnoreWidth | 반자와 전자 문자의 차이를 무시합니다. 전자 형식은 중국어 및 일본어 문자에서 사용되는 서식 구분입니다. |
 
 ### \[JavaScript\]
@@ -23,8 +24,8 @@ obj.Flags = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.Flags;
-obj.Flags = n;
+n = obj.Flags
+obj.Flags = n
 ```
 
 ## 버전

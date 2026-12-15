@@ -16,7 +16,7 @@ close
 
 ## Remarks
 
-This method exits EmEditor, as the **Exit** command does. An error occurs if the Window object is not the EmEditor window.
+This method exits EmEditor, as the **Close** command does. An error occurs if the Window object is not the EmEditor window.
 
 ## Version
 

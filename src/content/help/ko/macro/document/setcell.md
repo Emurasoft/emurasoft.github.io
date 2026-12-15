@@ -11,7 +11,7 @@ document.SetCell( yLine, iColumn, str, flags );
 ### \[VBScript\]
 
 ```vbscript
-document.SetCell( yLine, iColumn, str, flags )
+document.SetCell yLine, iColumn, str, flags
 ```
 
 ## 매개 변수
@@ -30,7 +30,7 @@ document.SetCell( yLine, iColumn, str, flags )
 
 `flags`
 
-다음 값 중 하나를 지정합니다.
+다음 값 중 하나를 지정합니다. 생략하면 eeAutoQuote가 지정됩니다.
 
 |     |     |
 | --- | --- |

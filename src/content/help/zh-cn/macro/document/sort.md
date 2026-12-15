@@ -40,8 +40,9 @@ option: 从下表中选择一个排序选项：
 | R | 随机排序。 |
 | V | 反向排序。 |
 | W | 按字数排序字符串。 |
+| Y | 按相似度排序。 |
 
-(+/-): 从下表中选择一个排序选项：
+(+/-): 从下表中选择一个排序选项。对于 R、V 和 Y，省略此字段：
 
 |     |     |
 | --- | --- |
@@ -65,7 +66,7 @@ option: 从下表中选择一个排序选项：
 | --- | --- |
 | eeRemoveDuplicates | 如果还指定了 eeSortColumns，则删除指定行中具有相同单元格的列。 |
 | eeSortBinaryComparison | 把一个更快的，忽略区域设置信息的二进制排序算法用于排序。 |
-| eeSortColumns | 对列进行排序。如果未指定，则该方法对行进行排序。 |
+| eeSortColumns | 对列进行排序。如果未指定，则该方法对行进行排序。在 strColumns 中只能指定一个键，并且不能指定 eeSortSelectionOnly。 |
 | eeSortDigitGrouping | 允许对数字进行数字分组。 |
 | eeSortDigitsAsNumbers | 即使按字母顺序排序，数字也会作为序号被排序。 |
 | eeSortGroupIdentical | 按出现次数群组相同的字符串。 |

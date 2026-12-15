@@ -1,6 +1,6 @@
 # DisplayList 属性 (FontProp 对象)
 
-检索 FontList 对象。
+检索用于显示的 [FontList 集合](../font_list/index)。
 
 ### \[JavaScript\]
 
@@ -11,7 +11,7 @@ list = object.DisplayList;
 ### \[VBScript\]
 
 ```vbscript
-list = object.DisplayList
+Set list = object.DisplayList
 ```
 
 ## 版本

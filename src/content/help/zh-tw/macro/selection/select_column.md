@@ -16,6 +16,14 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 ## 參數
 
+`iColumn`
+
+指定要選擇的第一欄以 1 為基準的索引。
+
+`iColumn2`
+
+可選。指定要選擇的最後一欄以 1 為基準的索引。如果指定 0 或省略，則只選擇 `iColumn` 欄。
+
 `nFlags`
 
 指定 0 或以下值：

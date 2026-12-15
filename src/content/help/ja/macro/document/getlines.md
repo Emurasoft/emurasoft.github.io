@@ -11,7 +11,7 @@ nLines = document.GetLines( [ nFlags ] );
 ### \[VBScript\]
 
 ```vbscript
-nLines = document.GetLines( [ nFlags] )
+nLines = document.GetLines( [ nFlags ] )
 ```
 
 ## パラメーター

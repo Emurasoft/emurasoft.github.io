@@ -17,6 +17,7 @@
 | [`ExStyle`](exstyle) | 返回指定窗口的扩展样式。 |
 | [`Height`](height) | 返回或设置窗口高度。 |
 | [`hWnd`](hwnd) | 检索或设置窗口的句柄值。 |
+| [`Id`](id) | 返回窗口的标识符。 |
 | [`Interface`](interface) | 返回 Interface 对象。 |
 | [`LeftX`](leftx) | 以像素为单位返回或设置指定窗口的水平位置。 |
 | [`OutputBar`](output_bar) | 返回 OutputBar 对象。 |
@@ -26,8 +27,8 @@
 | [`ScriptFullName`](scriptfullname) | 检索当前运行的宏文件的完整路径以及文件名称。 |
 | [`ScriptName`](scriptname) | 仅检索当前运行的宏文件的文件名。 |
 | [`Style`](style) | 返回指定窗口的样式。 |
-| **[scrollX](window_scrollx)** | 返回滚动栏的水平位置。 |
-| **[scrollY](window_scrolly)** | 返回滚动栏的垂直位置。 |
+| **[scrollX](window_scrollx)** | 返回或设置滚动栏的水平位置。 |
+| **[scrollY](window_scrolly)** | 返回或设置滚动栏的垂直位置。 |
 | [`shell`](shell) | 返回 Shell 对象。 |
 | **[status](window_status)** | 检索或设置在状态栏上显示的一个字符串。 |
 | [`ThreadID`](thread_id) | 返回创建窗口的线程的标识符。 |
@@ -79,6 +80,7 @@ find_window
 find_window_by_id
 height
 hwnd
+id
 interface
 leftx
 output_bar

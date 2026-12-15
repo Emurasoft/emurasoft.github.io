@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-list.AddReplace( strFind, strReplace, nFlags, nExFlags );
+list.AddReplace( strFind, strReplace [, nFlags [, nExFlags ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-list.AddReplace( strFind, strReplace, nFlags, nExFlags )
+list.AddReplace strFind, strReplace [, nFlags [, nExFlags ] ]
 ```
 
 ## 參數

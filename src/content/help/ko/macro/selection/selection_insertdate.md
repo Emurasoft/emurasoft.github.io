@@ -11,7 +11,7 @@ document.selection.InsertDate( nFlags );
 ### \[VBScript\]
 
 ```vbscript
-document.selection.InsertDate [ nFlags ]
+document.selection.InsertDate nFlags
 ```
 
 ## 매개 변수
@@ -27,7 +27,7 @@ document.selection.InsertDate [ nFlags ]
 
 ## 참고
 
-시간과 날짜에 사용되는 형식은 Windows의 **제어판**에서 **국가 및 언어 옵션**을 선택한 다음 **날짜 및 시간**을 선택하여 구성할 수 있습니다.
+시간과 날짜에 사용되는 형식은 사용자 지정 대화 상자의 [**서식** 페이지](../../dlg/customize/format/index)에서 구성할 수 있습니다. **시스템 형식 사용** 체크 박스를 설정하면 Windows에서 구성한 형식이 사용됩니다.
 
 ## 버전
 

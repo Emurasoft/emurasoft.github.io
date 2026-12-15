@@ -25,13 +25,13 @@ nAttr = shell.GetFileAttributes( strFile )
 ### \[JavaScript\]
 
 ```javascript
-nAttr = shell.GetFileAttributes( "C:\\\\Test\\\\file.txt" );
+nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" )
+nAttr = shell.GetFileAttributes( "C:\Test\file.txt" )
 ```
 
 ## 반환 값
@@ -41,15 +41,21 @@ nAttr = shell.GetFileAttributes( "C:\\Test\\file.txt" )
 |     |     |
 | --- | --- |
 | 값 | 설명 |
-| 0 | 표준 |
 | 1 | 읽기 전용 |
 | 2 | 숨김 |
 | 4 | 시스템 |
-| 8 | 볼륨 |
 | 16 | 디렉터리 |
 | 32 | 보관 |
-| 1024 | 별칭 |
+| 128 | 표준(다른 특성이 설정되어 있지 않음) |
+| 256 | 임시 |
+| 512 | 스파스 파일 |
+| 1024 | 재분석 지점 |
 | 2048 | 압축됨 |
+| 4096 | 오프라인 |
+| 8192 | 콘텐츠 인덱싱 안 함 |
+| 16384 | 암호화됨 |
+
+파일 또는 폴더가 없으면 오류가 발생합니다.
 
 ## 버전
 

@@ -55,7 +55,7 @@ Window.document.write( "Hello!" );
 ### \[VBScript\]
 ```vbscript
 #language = "VBScript"
-document.write "Hello!";
+document.write "Hello!"
 ```
 
 如果你想要用上述语言之外的另一种语言，请运行注册表编辑器 (regedit.exe) 并搜索键值 {F0B7A1A2-9847-11CF-8F20-00805F2CD064}。如果被搜索的键在你想要的脚本语言下，你就能找到那个语言的 ProgID。

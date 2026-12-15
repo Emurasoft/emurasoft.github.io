@@ -33,7 +33,7 @@ text editor.
 |[SelectAll](../selection/selection_selectall) | 选择整个文本。等同于 CTRL + A 键。 |
 |[SelectLine](../selection/selection_selectline) | 选择光标所在处的行。 |
 |[SelectWord](../selection/selection_selectword) | 选择光标位置处的整个单词。 |
-|[Collapse](../selection/selection_collapse) | 关闭当前选项。等同于 ESC 键。 |
+|[Collapse](../selection/selection_collapse) | 取消选择。等同于 ESC 键。 |
 
 你能用下列属性安装或检查选取范围的状态:
 |     |     |

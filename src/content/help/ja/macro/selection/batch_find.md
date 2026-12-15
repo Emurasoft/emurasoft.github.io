@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = document.selection.BatchFind( filters, nFlags, nExFlags );
+nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = document.selection.BatchFind( filters, nFlags, nExFlags )
+nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 ```
 
 ## 引数
@@ -43,6 +43,7 @@ nFound = document.selection.BatchFind( filters, nFlags, nExFlags )
 | eeFindReplaceQuiet | 指定した文字列が見つからなかった場合、ステータス バーにメッセージを表示しません。 |
 | eeFindReplaceSelOnly | 選択範囲のみ検索します。 |
 | eeFindSaveHistory | 次の検索用に、検索文字列を保存します。 |
+| eeFindSelectAll | 一致したすべての文字列を選択します。 |
 
 `nExFlags`
 

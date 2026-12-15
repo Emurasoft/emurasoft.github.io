@@ -1,6 +1,6 @@
 # Engine 属性 (Regex 对象)
 
-设置会检索正则表达式引擎类型。
+设置或检索正则表达式引擎类型。
 
 该值必须是下列值之一。
 
@@ -21,8 +21,8 @@ reg.Engine = n;
 ### \[VBScript\]
 
 ```vbscript
-n = reg.Engine;
-reg.Engine = n;
+n = reg.Engine
+reg.Engine = n
 ```
 
 ## 版本

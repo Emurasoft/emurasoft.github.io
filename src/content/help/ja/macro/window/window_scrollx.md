@@ -1,17 +1,19 @@
 # scrollX プロパティ (Window オブジェクト)
 
-スクロール バーの水平方向の位置を 1 から始まる整数で返します。
+スクロール バーの水平方向の位置を 1 から始まる整数で返すか、または設定します。
 
 ### \[JavaScript\]
 
 ```javascript
 xPos = scrollX;
+scrollX = xPos;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 xPos = scrollX
+scrollX = xPos
 ```
 
 ## バージョン

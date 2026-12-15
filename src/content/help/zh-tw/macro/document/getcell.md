@@ -26,7 +26,7 @@ str = document.GetCell( yLine, iColumn, flags )
 
 `flags`
 
-指定下列值之一。
+指定下列值之一。如果省略，將指定 eeCellIncludeNone。
 
 |     |     |
 | --- | --- |

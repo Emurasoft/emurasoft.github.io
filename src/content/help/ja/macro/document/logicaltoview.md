@@ -1,17 +1,17 @@
 # LogicalToView メソッド (Document オブジェクト)
 
-論理座標を表示座標に変換します。
+論理座標を表示座標に変換し、 [`Point` オブジェクト](../point/index) で位置を取得します。
 
 ### \[JavaScript\]
 
 ```javascript
-point = document.LogicalView( x, y );
+point = document.LogicalToView( x, y );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-point = document.LogicalView( x, y )
+Set point = document.LogicalToView( x, y )
 ```
 
 ## パラメーター
@@ -37,7 +37,7 @@ y = point.y;
 ### \[VBScript\]
 
 ```vbscript
-point = document.LogicalToView( 10, 1 )
+Set point = document.LogicalToView( 10, 1 )
 x = point.x
 y = point.y
 ```

@@ -3,7 +3,7 @@
 사용할 스크립트 언어를 지정합니다. 이것을 지정하면 JavaScript와 VBScript 이외의 ActiveScript 언어를 사용할 수 있습니다. 이 지시문은 스크립트의 첫 부분, 주 코드보다 위에 지정해야 합니다.
 
 ```
-#language = "ScriptName"
+#language = "_ScriptName_"
 ```
 
 ## 매개 변수
@@ -55,7 +55,7 @@ Window.document.write( "Hello!" );
 ### \[VBScript\]
 ```vbscript
 #language = "VBScript"
-document.write "Hello!";
+document.write "Hello!"
 ```
 
 위에 나열되지 않은 다른 언어를 사용하려면 레지스트리 편집기(regedit.exe)를 실행하고 {F0B7A1A2-9847-11CF-8F20-00805F2CD064} 키를 검색하십시오. 검색된 키가 원하는 스크립트 언어 아래에 있으면 해당 언어의 ProgID를 찾을 수 있습니다.

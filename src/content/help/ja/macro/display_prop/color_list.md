@@ -11,7 +11,7 @@ list = object.ColorList;
 ### \[VBScript\]
 
 ```vbscript
-list = object.ColorList
+Set list = object.ColorList
 ```
 
 ## バージョン

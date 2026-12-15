@@ -26,12 +26,12 @@ document.selection.CharLeft False, 12
 | --- | --- |
 |[CharLeft](../selection/selection_charleft) | 把游標向左移動指定的字元數。等同于左箭頭鍵。 |
 |[CharRight](../selection/selection_charright) | 把游標向右移動指定的字元數。等同于右箭頭鍵。 |
-|[LineDown](../selection/selection_linedown) | 把游標向下移動指定的字元數。等同于下移箭頭鍵。 |
-|[LineUp](../selection/selection_lineup) | 把游標向上移動指定的字元數。等同于上移箭頭鍵。 |
+|[LineDown](../selection/selection_linedown) | 把游標向下移動指定的行數。等同于下移箭頭鍵。 |
+|[LineUp](../selection/selection_lineup) | 把游標向上移動指定的行數。等同于上移箭頭鍵。 |
 |[WordLeft](../selection/selection_wordleft) | 把游標往左移一個單字。等同于 CTRL + 左箭頭鍵。 |
 |[WordRight](../selection/selection_wordright) | 把游標往右移一個單字。等同于 CTRL + 右箭頭鍵。 |
 |[PageDown](../selection/selection_pagedown) | 把游標下移一頁。等同于向下翻頁鍵。 |
-|[PageUp](../selection/selection_pageup) | 把游標上移一頁。等同于 the PAGE UP key. |
+|[PageUp](../selection/selection_pageup) | 把游標上移一頁。等同于向上翻頁鍵。 |
 |[StartOfLine](../selection/selection_startofline) | 把游標移到行的起始位置。等同于 HOME 鍵。 |
 |[EndOfLine](../selection/selection_endofline) | 把游標移到行的結尾位置。等同于 END 鍵。 |
 |[StartOfDocument](../selection/selection_startofdocument) | 把游標移到文檔的開始。等同于 CTRL+ HOME。 |

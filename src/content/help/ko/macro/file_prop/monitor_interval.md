@@ -16,6 +16,12 @@ n = object.MonitorInterval
 object.MonitorInterval = n
 ```
 
+## 매개 변수
+
+`n`
+
+1부터 255까지의 값을 지정합니다. 이 범위를 벗어난 값을 지정하면 오류가 발생합니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

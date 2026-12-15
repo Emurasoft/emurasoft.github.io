@@ -7,9 +7,9 @@
 | [CheckFileChanged](check_file_changed) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[外部で変更された時\] ドロップダウン リスト ボックスに相当します。 |
 | [DetectAll](detect_all) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[すべて自動検出\] チェック ボックスに相当します。 |
 | [DetectCharset](detect_charset) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[HTML/XMLのCharsetを検出\] チェック ボックスに相当します。 |
-| [DetectCSV](detect_csv) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[CSV（カンマ区切り）を検出\] チェック ボックスに相当します。 |
-| [DetectTSV](detect_tsv) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[TSV（タブ区切り）を検出\] チェック ボックスに相当します。 |
-| [DetectDSV](detect_dsv) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[DSV (ユーザー定義区切り) を検出\] チェック ボックスに相当します。 |
+| [DetectCSV](detect_csv) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[検出するCSV\] リスト ボックスの 1 番目の CSV フォーマットに相当します。 |
+| [DetectDSV](detect_dsv) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[検出するCSV\] リスト ボックスの 3 番目の CSV フォーマットに相当します。 |
+| [DetectTSV](detect_tsv) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[検出するCSV\] リスト ボックスの 2 番目の CSV フォーマットに相当します。 |
 | [DetectUnicodeSignature](detect_unicode_signature) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[Unicodeサイン(BOM)を検出\] チェック ボックスに相当します。 |
 | [DetectUTF8](detect_utf8) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[UTF-8を自動検出\] チェック ボックスに相当します。 |
 | [Encoding](encoding) | 設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[開く時のエンコード\] ドロップダウン リスト ボックスに相当します。 |

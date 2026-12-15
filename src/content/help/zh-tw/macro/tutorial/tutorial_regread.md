@@ -2,13 +2,13 @@
 
 要操作注冊表，用 RegRead 方法，RegWrite 方法，和 WshShell 對象 的 RegDelete 方法。
 
-下面的示例代碼會從注冊表上讀取一個運行的巨集的檔案名稱，并顯示它。
+下面的示例代碼會從注冊表上讀取所選巨集的檔案名稱，并顯示它。
 
 ### \[JavaScript (JScript)\]
 
 ```javascript
 WshShell = new ActiveXObject( "WScript.Shell" );
-str = WshShell.RegRead( "HKCU\\\Software\\\EmSoft\\\EmEditor v3\\\Common\\\MacroFile");
+str = WshShell.RegRead( "HKCU\\Software\\EmSoft\\EmEditor v3\\Common\\MacroFile" );
 alert( str );
 ```
 
@@ -16,7 +16,7 @@ alert( str );
 
 ```vbscript
 Set WshShell = CreateObject( "WScript.Shell" )
-str = WshShell.RegRead( "HKCU\\Software\\EmSoft\\EmEditor v3\\Common\\MacroFile" )
+str = WshShell.RegRead( "HKCU\Software\EmSoft\EmEditor v3\Common\MacroFile" )
 alert str
 ```
 

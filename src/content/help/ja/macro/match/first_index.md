@@ -2,16 +2,16 @@
 
 元の文字列内でマッチした位置を 0 から始まる整数で返します。
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 i = m.FirstIndex;
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
-i = m.FirstIndex;
+i = m.FirstIndex
 ```
 
 ## バージョン

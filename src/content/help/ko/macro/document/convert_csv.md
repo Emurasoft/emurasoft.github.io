@@ -11,7 +11,7 @@ document.ConvertCsv( iDestMode, nFlags, strSepPos );
 ### \[VBScript\]
 
 ```vbscript
-document.ConvertCsv( iDestMode, nFlags, strSepPos );
+document.ConvertCsv iDestMode, nFlags, strSepPos
 ```
 
 ## 매개 변수
@@ -31,7 +31,7 @@ document.ConvertCsv( iDestMode, nFlags, strSepPos );
 | eeCsvTruncateUnfit | 문자열 길이가 열 너비를 초과하면 문자열을 잘라냅니다. |
 | eeCsvPromptInvalid | 잘못된 형식이 감지되면 경고합니다. |
 
-`strSepCount`
+`strSepPos`
 
 현재 문서가 CSV 문서가 아니고 고정 너비 열의 현재 문서를 CSV 문서로 변환하려는 경우, 이 문자열은 구분 기호 사이의 너비를 쉼표로 구분하여 지정합니다. 예를 들어 "10, 8"은 반각 문자 10개와 8개 간격으로 구분된 2개의 구분 기호를 의미합니다. 현재 문서가 CSV 문서이면 이 매개 변수는 무시됩니다.
 

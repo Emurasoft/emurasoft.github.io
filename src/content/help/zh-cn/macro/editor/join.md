@@ -18,7 +18,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 `nFlags`
 
-你能指定一个下列值的组合。不能组合 eeJoinSimpleMerge，eeJoinContain，eeJoinStartWith，和 eeJoinEndWith。
+你能指定一个下列值的组合。不能组合 eeJoinSimpleMerge，eeJoinContain，eeJoinStartWith，eeJoinEndWith，eeJoinMatchSplitBoth，和 eeJoinMatchSplitOne。
 
 |     |     |
 | --- | --- |
@@ -36,7 +36,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 | eeJoinMatchSplitBoth | 两个拆分的字符串都匹配。 |
 | eeJoinMatchSplitOne | Key1 匹配拆分的 Key2。 |
 | eeJoinFuzzy | 使用模糊匹配。 此标志不能与 eeJoinEndWith、eeJoinMatchSplitBoth 或 eeJoinMatchSplitOne 结合使用。此标志会使过程变慢。 |
-| eeJoinSwap | Key1 和 Key2 互换，如果还指定了 eeJoinContain，eeJoinStatWith，eeJoinEndWith，或 eeJoinMatchSplitOne。 |
+| eeJoinSwap | Key1 和 Key2 互换，如果还指定了 eeJoinContain，eeJoinStartWith，eeJoinEndWith，或 eeJoinMatchSplitOne。 |
 
 `strDocument1`
 
@@ -68,7 +68,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 ## 返回值
 
-返回值是与指定字符串匹配的行数。
+返回值是新文档的行数。
 
 ## 版本
 

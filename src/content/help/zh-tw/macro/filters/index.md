@@ -23,7 +23,7 @@ Filters 集合提供 [Filter 對象](../filter/index) 的集合。
 | [`Import`](import) | 導入一個 TSV 檔案到集合中。 |
 | [`Remove`](remove) | 刪除一個項目。 |
 
-## Examples
+## 範例
 
 ### \[JavaScript\]
 

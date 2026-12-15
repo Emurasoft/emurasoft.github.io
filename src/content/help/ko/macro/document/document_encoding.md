@@ -21,7 +21,7 @@ document.Encoding = nEncoding
 `nEncoding`
 
 **[인코딩 상수](../const/const_encoding)**에서 선택하거나
-Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다.
+Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 일본어 (자동 선택)와 같은 자동 감지 인코딩은 설정할 수 없습니다.
 
 ## 버전
 

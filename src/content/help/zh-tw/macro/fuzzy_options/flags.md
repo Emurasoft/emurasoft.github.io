@@ -11,7 +11,8 @@
 | eeFuzzyIgnoreKanaSize | 忽略大假名和小假名之間的區別。 |
 | eeFuzzyIgnoreKanaType | 忽略平假名與片假名字元之間的區別。 |
 | eeFuzzyIgnoreVS | 忽略 Variation Selector。 |
-| eeFuzzyIgnoreWidth | 忽略忽略半形和全形字元的區別。全形形式是中文和日文腳本中使用的獨特格式。 |
+| eeFuzzyMatchSimilar | 在 [Percent](percent) 和 [MaxEditDistance](max_edit_distance) 屬性的限制內符合相似的字串。此旗標預設為已設定。 |
+| eeFuzzyIgnoreWidth | 忽略半形和全形字元的區別。全形形式是中文和日文腳本中使用的獨特格式。 |
 
 ### \[JavaScript\]
 
@@ -23,8 +24,8 @@ obj.Flags = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.Flags;
-obj.Flags = n;
+n = obj.Flags
+obj.Flags = n
 ```
 
 ## 版本

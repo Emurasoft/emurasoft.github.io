@@ -1,6 +1,6 @@
 # DBCharURL プロパティ (LinkProp オブジェクト)
 
-設定のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[全角文字をURLとして認識する\] チェック ボックスに相当します。
+設定のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[URIとメール アドレスに全角Unicode文字を含めることができる\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 

@@ -5,7 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-Sleep( nMilliseconds );
+Sleep( nMilliseconds);
 ```
 
 ### \[VBScript\]

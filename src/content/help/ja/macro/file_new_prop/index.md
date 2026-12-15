@@ -20,7 +20,6 @@ EmEditor Professional Version 7.00 以上で利用できます。
 :hidden:
 :maxdepth: 1
 encoding
-font_category
 initial_folder
 return_method
 set_initial_folder

@@ -1,6 +1,6 @@
 # Find a String (Tutorial)
 
-To find a string in files, add the eighth line to our tutorial macro:
+To find a string, add the eighth line to our tutorial macro:
 
 ### \[JavaScript\]
 

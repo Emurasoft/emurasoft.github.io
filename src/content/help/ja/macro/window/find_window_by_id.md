@@ -11,7 +11,7 @@ wndChild = wnd.FindWindowByID( id );
 ### \[VBScript\]
 
 ```vbscript
-wndChild = wnd.FindWindowByID( id )
+Set wndChild = wnd.FindWindowByID( id )
 ```
 
 ## パラメーター
@@ -19,6 +19,10 @@ wndChild = wnd.FindWindowByID( id )
 `id`
 
 ウィンドウ ID を指定します。
+
+## 解説
+
+このメソッドは、ウィンドウのすべての子孫ウィンドウを検索します。その ID を持つウィンドウがない場合は、エラーが発生します。
 
 ## バージョン
 

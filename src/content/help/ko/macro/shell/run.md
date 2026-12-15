@@ -44,18 +44,22 @@ nReturnCode = shell.Run( strCommand, nWindowStyle, bWaitOnReturn, strParameter, 
 
 초기 디렉터리를 지정합니다. 이 매개 변수는 생략할 수 있습니다.
 
+## 참고
+
+`nWindowStyle`이 0이거나 생략되면 1이 사용됩니다. `strCommand`에는 문서 파일이나 URL을 지정할 수도 있으며, 이 경우 연결된 프로그램으로 열립니다. 프로그램을 실행할 수 없으면 오류가 발생합니다.
+
 ## 예시
 
 ### \[JavaScript\]
 
 ```javascript
-nAttr = shell.Run( "C:\\\\Windows\\\\calc.exe", 1 );
+nAttr = shell.Run( "C:\\Windows\\calc.exe", 1 );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nAttr = shell.Run( "C:\\Test\\file.txt" )
+nAttr = shell.Run( "C:\Test\file.txt" )
 ```
 
 ## 반환 값

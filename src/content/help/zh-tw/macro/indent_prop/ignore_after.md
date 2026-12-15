@@ -16,6 +16,10 @@ s = object.IgnoreAfter
 object.IgnoreAfter = s
 ```
 
+## 備註
+
+字串最多可以有 511 個字元。
+
 ## 版本
 
 支持 EmEditor 9.00 或之後的版本。

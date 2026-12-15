@@ -2,13 +2,13 @@
 
 要操作注册表，用 RegRead 方法，RegWrite 方法，和 WshShell 对象 的 RegDelete 方法。
 
-下面的示例代码会从注册表上读取一个运行的宏的文件名称，并显示它。
+下面的示例代码会从注册表上读取所选宏的文件名称，并显示它。
 
 ### \[JavaScript (JScript)\]
 
 ```javascript
 WshShell = new ActiveXObject( "WScript.Shell" );
-str = WshShell.RegRead( "HKCU\\\Software\\\EmSoft\\\EmEditor v3\\\Common\\\MacroFile");
+str = WshShell.RegRead( "HKCU\\Software\\EmSoft\\EmEditor v3\\Common\\MacroFile" );
 alert( str );
 ```
 
@@ -16,7 +16,7 @@ alert( str );
 
 ```vbscript
 Set WshShell = CreateObject( "WScript.Shell" )
-str = WshShell.RegRead( "HKCU\\Software\\EmSoft\\EmEditor v3\\Common\\MacroFile" )
+str = WshShell.RegRead( "HKCU\Software\EmSoft\EmEditor v3\Common\MacroFile" )
 alert str
 ```
 

@@ -5,15 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.OpenFile( strFileName, [ nEncoding, [ nFlags
-] ]
-);
+editor.OpenFile( strFileName[, nEncoding[, nFlags]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.OpenFile strFileName, [ nEncoding, [ nFlags ] ]
+editor.OpenFile strFileName[, nEncoding[, nFlags]]
 ```
 
 ## パラメーター
@@ -29,7 +27,7 @@ Windows で使用されるエンコードを指定します。0 を指定する�
 
 `nFlags`
 
-次の値の組み合わせを指定します。nEncoding が 0 または省略されている場合は、eeOpenAllowNewWindow 以外の値は無視されます。
+次の値の組み合わせを指定します。nEncoding が 0 または省略されている場合は、eeOpenDetectUnicode、eeOpenDetectUTF8、eeOpenDetectCharset、eeOpenDetectAll は無視されます。
 
 |     |     |
 | --- | --- |
@@ -40,6 +38,10 @@ Windows で使用されるエンコードを指定します。0 を指定する�
 | eeOpenDetectAll | すべて自動検出します。 |
 | eeUseDiskMode | ファイルを開く際、ディスク モードを使用します。 |
 | eeDontUseDiskMode | ファイルを開く際、ディスク モードを使用しません。eeUseDiskMode も eeDontUseDiskMode も指定されていない場合、EmEditor は開こうとするファイルのサイズによって自動的にディスク モードを使用するかどうかを選択します。 |
+
+## 解説
+
+ファイルを開けない場合は、エラーが発生します。
 
 ## バージョン
 

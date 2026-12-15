@@ -11,14 +11,14 @@ cfg = editor.Configs.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-cfg = editor.Configs.Item( Index )
+Set cfg = editor.Configs.Item( Index )
 ```
 
 ## パラメーター
 
 `Index`
 
-設定のインデックスを 1 を基底とする整数で指定します。
+設定のインデックスを 1 を基底とする整数で指定します。設定名は指定できません。
 
 ## 例
 

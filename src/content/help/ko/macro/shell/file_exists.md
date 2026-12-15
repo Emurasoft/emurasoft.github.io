@@ -25,13 +25,13 @@ b = shell.FileExists( strFile )
 ### \[JavaScript\]
 
 ```javascript
-b = shell.FileExists( "C:\\\\Test\\\\file.txt" );
+b = shell.FileExists( "C:\\Test\\file.txt" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = shell.FileExists( "C:\\Test\\file.txt" )
+b = shell.FileExists( "C:\Test\file.txt" )
 ```
 
 ## 버전

@@ -11,14 +11,14 @@ item = list.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = list.Item( Index )
+Set item = list.Item( Index )
 ```
 
 ## パラメーター
 
 `Index`
 
-アイテムのインデックスを １ から始まる整数として指定します。
+アイテムのインデックスを 1 から始まる整数として指定します。
 
 オブジェクトが色の一覧の場合、次の値のいずれかになります。
 
@@ -126,7 +126,7 @@ item = list.Item( Index )
 | eeColorEvenLines | 偶数行 |
 | eeColorInvalidCharacters | 警告すべき文字 |
 
-オブジェクトが検索の一覧の場合、検索の回数が指定されます。
+オブジェクトが検索色の一覧の場合、検索した文字列の色の番号を指定します。1 は \[検索した文字列 (1)\]、2 は \[検索した文字列 (2)\] のようになります。
 
 ## バージョン
 

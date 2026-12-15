@@ -5,16 +5,22 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.MarginNormal;
-object.MarginNormal = b;
+n = object.MarginNormal;
+object.MarginNormal = n;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.MarginNormal
-object.MarginNormal = b
+n = object.MarginNormal
+object.MarginNormal = n
 ```
+
+## 参数
+
+`n`
+
+指定边距，从 10 到 32767。如果值超出此范围，会出现错误。
 
 ## 版本
 

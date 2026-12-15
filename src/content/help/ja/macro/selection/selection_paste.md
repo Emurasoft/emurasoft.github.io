@@ -25,7 +25,7 @@ document.selection.Paste nFlags
 | eeCopyUnicode | Unicode で貼り付けます (既定)。 |
 | eeCopyQuotes | 引用マークを付けて貼り付けます。 |
 | eeCopyNL | 改行コードを付けて貼り付けます。 |
-| eeCopySystemDefault | [システム既定のエンコード](../../glossary/systemdefaultencoding) で貼り付けます。 |
+| eeCopySystemDefault | [システム既定のエンコード](../../glossary/systemdefaultencoding) で貼り付けます。他の値と組み合わせることはできません。 |
 
 ## バージョン
 

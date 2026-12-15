@@ -38,7 +38,7 @@ document.filters = filters;
 
 ```vbscript
 Set filters = document.filters
-filters.Import "E:\\Test\\filter.tsv"
+filters.Import "E:\Test\filter.tsv"
 document.filters = filters
 ```
 

@@ -30,9 +30,9 @@ document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimi
 
 |     |     |
 | --- | --- |
-| eeSplitIntoColumns | `iColumn1`부터 `iColumn2`까지의 열을 구분 기호로 분할하여 오른쪽 열에 넣습니다. |
-| eeSplitIntoLines | `iColumn1`부터 `iColumn2`까지의 열을 구분 기호로 분할하여 아래 줄에 넣습니다. |
-| eeSplitIntoNone | 분할하지 않고, `iColumn1`부터 `iColumn2`까지의 열에서 구분 기호로 나눈 문자열을 정렬하거나 중복을 제거합니다. |
+| eeSplitIntoColumns | 지정한 열을 구분 기호로 분할하여 오른쪽 열에 넣습니다. |
+| eeSplitIntoLines | 지정한 열을 구분 기호로 분할하여 아래 줄에 넣습니다. |
+| eeSplitIntoNone | 분할하지 않고, 지정한 열에서 구분 기호로 나눈 문자열을 정렬하거나 중복을 제거합니다. |
 
 `strSortType`
 
@@ -57,7 +57,7 @@ document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimi
 | V | 역순으로 정렬합니다. |
 | W | 문자열을 단어 수로 정렬합니다. |
 
-(+/-): 아래 표에서 정렬 옵션 중 하나를 선택합니다.
+(+/-): 아래 표에서 정렬 옵션 중 하나를 선택합니다. R과 V에서는 이 필드를 생략합니다.
 
 |     |     |
 | --- | --- |

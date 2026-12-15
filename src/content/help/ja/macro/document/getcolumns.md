@@ -5,13 +5,13 @@ CSV モードで列の数を取得します。文書が CSV モードでない�
 ### \[JavaScript\]
 
 ```javascript
-str = document.GetColumns();
+n = document.GetColumns();
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-str = document.GetColumns()
+n = document.GetColumns()
 ```
 
 ## バージョン

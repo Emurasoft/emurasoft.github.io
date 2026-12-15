@@ -12,9 +12,13 @@ obj.MaxEditDistance = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.MaxEditDistance;
-obj.MaxEditDistance = n;
+n = obj.MaxEditDistance
+obj.MaxEditDistance = n
 ```
+
+## 备注
+
+该值必须是 1 到 5。默认值为 2。
 
 ## 版本
 

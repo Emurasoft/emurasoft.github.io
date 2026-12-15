@@ -1,8 +1,6 @@
 # ShowDBSpaces 属性 (MarkProp 对象)
 
-Corresponds to the **Show**
-**Double-Byte Spaces** check box in the
-[**Marks** tab](../../dlg/properties/marks/index) of Configuration Properties.
+与配置属性中 [**标记** 页面](../../dlg/properties/marks/index) 上的 **显示全角空格** 复选框相对应。
 
 ### \[JavaScript\]
 

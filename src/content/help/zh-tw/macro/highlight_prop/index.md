@@ -9,11 +9,11 @@
 | [CommentEnd](comment_end) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「注釋」群組方塊 \- 「結束」** 文字方塊相對應。 |
 | [Enabled](enabled) | 與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **亮顯單字** 核取方塊相對應。 |
 | [EscapeCharacter](escape_character) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「引號內的字串」群組方塊 \- 「逸出字元」** 文字方塊相對應。 |
-| [HighlightCharRef](highlight_char_ref) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **亮顯 HTML/XML 中的字元引用及通用字元名稱** 核取方塊相對應。 |
+| [HighlightCharRef](highlight_char_ref) | 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上 **主動字串** 清單方塊的 **HTML 字元參考** 項目相對應。 |
 | [HighlightMatchingBrackets](highlight_matching_brackets) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **亮顯配對括號** 核取方塊相對應。 |
 | [HighlightMatchingTag](highlight_matching_tag) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **亮顯配對標籤** 核取方塊相對應。 |
-| [LineComment1](line_comment1) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「注釋」群組方塊 \- 「行注釋」** 文字方塊相對應。 |
-| [LineComment2](line_comment2) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「注釋」群組方塊 \- 「行注釋」** 文字方塊相對應。 |
+| [LineComment1](line_comment1) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「注釋」群組方塊 \- 「行注釋 (1)」** 文字方塊相對應。 |
+| [LineComment2](line_comment2) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「注釋」群組方塊 \- 「行注釋 (2)」** 文字方塊相對應。 |
 | [List](list) | 檢索 [`HighlightList` 集合](../highlight_list/index)。 |
 | [QuoteContinue](quote_continue) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「引號內的字串」群組方塊 \- 「轉到下一行」** 核取方塊相對應。 |
 | [QuoteDouble](quote_double) | 與組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **「引號內的字串」群組方塊 \- 雙引號 \["..."\]** 核取方塊相對應。 |

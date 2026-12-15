@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.close();
+document.Close();
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.close
+document.Close
 ```
 
 ## バージョン

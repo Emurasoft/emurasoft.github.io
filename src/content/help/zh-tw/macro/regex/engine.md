@@ -1,6 +1,6 @@
 # Engine 屬性 (Regex 對象)
 
-設置會檢索規則運算式引擎類型。
+設置或檢索規則運算式引擎類型。
 
 該值必須是下列值之一。
 
@@ -21,8 +21,8 @@ reg.Engine = n;
 ### \[VBScript\]
 
 ```vbscript
-n = reg.Engine;
-reg.Engine = n;
+n = reg.Engine
+reg.Engine = n
 ```
 
 ## 版本

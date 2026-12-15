@@ -12,9 +12,13 @@ item.LineColor = rgb;
 ### \[VBScript\]
 
 ```vbscript
-rgb = item.LineColor;
-item.LineColor = rgb;
+rgb = item.LineColor
+item.LineColor = rgb
 ```
+
+## 참고
+
+값은 0부터 0xFFFFFF까지의 RGB 값이어야 합니다.
 
 ## 버전
 

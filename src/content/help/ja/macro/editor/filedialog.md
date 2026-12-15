@@ -54,7 +54,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 "Text Files\|\*.txt\|All Files\|\*.\*\|\|"
 
-空の文字列が指定されると、フィルターは使用されません。
+空の文字列が指定されると、フィルターは使用されません。この文字列は最大 259 文字まで指定できます。
 
 `nDefFilterIndex`
 

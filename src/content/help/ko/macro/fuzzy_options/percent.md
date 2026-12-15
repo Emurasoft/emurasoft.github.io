@@ -12,9 +12,13 @@ obj.Percent = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.Percent;
-obj.Percent = n;
+n = obj.Percent
+obj.Percent = n
 ```
+
+## 참고
+
+값은 50부터 100까지여야 합니다. 기본값은 75입니다.
 
 ## 버전
 

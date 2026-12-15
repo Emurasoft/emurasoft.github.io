@@ -30,7 +30,7 @@ document.PivotTable iRow, iColumn, iValue, nFlags, strSortRow, nSortRowFlags, st
 
 `nFlags`
 
-다음 값의 조합을 지정합니다.
+eePivotType 값 중 하나를 지정하며, 필요에 따라 eePivotTotalRows 및/또는 eePivotTotalColumns와 조합할 수 있습니다.
 
 |     |     |
 | --- | --- |
@@ -127,13 +127,13 @@ CSV 문서의 첫 번째 열을 새 피벗 테이블의 행으로, 두 번째 �
 ### \[JavaScript\]
 
 ```javascript
-document.PivotTable( 1, 2, 3, eePivotTypeSumInt | eePivotTotalRows | eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total" );
+document.PivotTable( 1, 2, 3, eePivotTypeSum | eePivotTotalRows | eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.PivotTable 1, 2, 3, eePivotTypeSumInt Or eePivotTotalRows Or eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total"
+document.PivotTable 1, 2, 3, eePivotTypeSum Or eePivotTotalRows Or eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total"
 ```
 
 ## 버전

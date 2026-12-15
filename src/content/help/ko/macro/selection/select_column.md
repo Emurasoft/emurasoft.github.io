@@ -16,6 +16,14 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 ## 매개 변수
 
+`iColumn`
+
+선택할 첫 번째 열의 1부터 시작하는 인덱스를 지정합니다.
+
+`iColumn2`
+
+선택 사항입니다. 선택할 마지막 열의 1부터 시작하는 인덱스를 지정합니다. 0을 지정하거나 생략하면 `iColumn` 열만 선택됩니다.
+
 `nFlags`
 
 0 또는 다음 값을 지정합니다.

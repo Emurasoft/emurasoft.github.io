@@ -5,21 +5,21 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.WriteProfileInt( nKey， strConfig， strEntry， nData );
+editor.WriteProfileInt( nKey, strConfig, strEntry, nData );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.WriteProfileInt nKey， strConfig， strEntry， nData
+editor.WriteProfileInt nKey, strConfig, strEntry, nData
 ```
 
 ## 參數
 
 `nKey`
 
-用下列值之一來指定一個鍵值。eeRegConfig
-和 eeRegEmEditorPlugin 需要 `pszConfig` 參數來指定鍵值。
+用下列值之一來指定一個鍵值。eeRegConfig、
+eeRegEmEditorPlugins 和 eeRegEmEditorUsers 需要 `strConfig` 參數來指定鍵值。
 
 |     |     |
 | --- | --- |
@@ -33,11 +33,11 @@ editor.WriteProfileInt nKey， strConfig， strEntry， nData
 
 `strConfig`
 
-用另一個字符串來指定鍵值當 eeRegConfig，eeRegEmEditorPlugin，或 eeRegEmEditorUsers 被選取。
+用另一個字符串來指定鍵值當 eeRegConfig，eeRegEmEditorPlugins，或 eeRegEmEditorUsers 被選取。
 
 `strEntry`
 
-指定要檢索的值的名稱。
+指定要寫入的值的名稱。
 
 `nData`
 

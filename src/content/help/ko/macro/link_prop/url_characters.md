@@ -16,6 +16,10 @@ s = object.URLCharacters
 object.URLCharacters = s
 ```
 
+## 참고
+
+ASCII 문자(U+0001~U+007F)만 사용되며, 그 밖의 문자는 무시됩니다. 검색한 문자열에는 [URLCharactersNotEnd](url_characters_not_end) 속성의 문자도 포함됩니다. 이 속성을 설정하면 이 속성에 더 이상 포함되지 않는 문자가 URLCharactersNotEnd에서 제거되므로, 이 속성을 URLCharactersNotEnd보다 먼저 설정하십시오.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

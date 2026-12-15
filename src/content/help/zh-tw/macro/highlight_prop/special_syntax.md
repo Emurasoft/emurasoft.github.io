@@ -16,6 +16,17 @@ n = object.SpecialSyntax
 object.SpecialSyntax = n
 ```
 
+## 備註
+
+值為下列值之一。如果值超出此範圍，會出現錯誤。
+
+|     |     |
+| --- | --- |
+| 0 | (無) |
+| 1 | HTML |
+| 2 | HTML嵌入 |
+| 3 | Markdown |
+
 ## 版本
 
 支持 EmEditor 7.00 或之後的版本。

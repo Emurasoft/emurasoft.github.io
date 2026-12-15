@@ -14,6 +14,10 @@ list.Reset();
 list.Reset
 ```
 
+## 참고
+
+변경 내용은 컬렉션을 Editor 개체의 [`CsvList` 속성](../editor/csv_list)에 할당할 때만 저장됩니다.
+
 ## 버전
 
 EmEditor Professional 버전 19.4 이상에서 지원됩니다.

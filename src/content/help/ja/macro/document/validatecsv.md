@@ -91,10 +91,10 @@ End If
 If nResults And eeCsvInvalidQuotes Then
 alert( "不正な2重引用符を検出しました。" )
 End If
-If nResults & eeCsvNLEmbedded Then
+If nResults And eeCsvNLEmbedded Then
 alert( "改行コードがセルに埋め込まれました。" )
 End If
-If nResults & eeCsvNotCsv Then
+If nResults And eeCsvNotCsv Then
 alert( "CSVモードが選択されていません。" )
 End If
 Else

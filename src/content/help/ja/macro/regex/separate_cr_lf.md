@@ -1,6 +1,6 @@
 # SeparateCrLf プロパティ (Regex オブジェクト)
 
-正規表現が CR と LF を区別するかどうかを設定または取得します。
+正規表現が CR と LF を区別するかどうかを設定または取得します。既定値は false です。
 
 ### \[JavaScript\]
 
@@ -12,8 +12,8 @@ reg.SeparateCrLf = b;
 ### \[VBScript\]
 
 ```vbscript
-b = reg.SeparateCrLf;
-reg.SeparateCrLf = b;
+b = reg.SeparateCrLf
+reg.SeparateCrLf = b
 ```
 
 ## バージョン

@@ -16,6 +16,10 @@ Set csvs = editor.CsvList
 editor.CsvList = csvs
 ```
 
+## 备注
+
+要设置的对象必须是从此属性检索到的 CsvList 集合。如果指定其他对象，则会发生错误。
+
 ## 版本
 
 支持 EmEditor 19.4 或之后的版本。

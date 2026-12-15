@@ -11,14 +11,14 @@ item = list.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = list.Item( Index )
+Set item = list.Item( Index )
 ```
 
 ## 參數
 
 `Index`
 
-指定項目索引為以 1 為基準的整數。
+指定項目索引為以 1 為基準的整數，或以字串指定項目的名稱 (不區分大小寫)。
 
 ## 版本
 

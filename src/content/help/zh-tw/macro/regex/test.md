@@ -18,7 +18,7 @@ b  = reg.Test( strText )
 
 `strText`
 
-指定一個要測試的字串。
+指定一個要測試的字串。此字串不能為空。
 
 ## 返回值
 
@@ -31,7 +31,7 @@ b  = reg.Test( strText )
 ```javascript
 re = editor.regex;
 re.Engine = eeExFindRegexOnigmo;
-re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\\.[A-Z]{2,}$";
+re.Pattern = "^[A-Z0-9.%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$";
 re.IgnoreCase = true;
 b = re.Test( "john@test.com" );
 if( b ) alert( "規則運算式符合" );
@@ -42,7 +42,7 @@ if( b ) alert( "規則運算式符合" );
 ```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
-re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$"
+re.Pattern = "^[A-Z0-9.%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$"
 re.IgnoreCase = True
 b = re.Test( "john@test.com" )
 If b Then alert( "規則運算式符合" )

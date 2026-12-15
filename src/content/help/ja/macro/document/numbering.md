@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.Numbering( strFirst, strInc, nMaxLines [, nFlags ] );
+document.Numbering( strFirst, strInc, nMaxLines [, nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.Numbering strFirst, strInc, nMaxLines [, nFlags ]
+document.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 ```
 
 ## パラメーター
@@ -41,7 +41,7 @@ editor.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 | eeNumHexadecimal | 番号を 16 進数で指定します。 |
 | eeNumOctal | 番号を 8 進数で指定します。 |
 | eeNumBinary | 番号を 2 進数で指定します。 |
-| eeNumOther | 番号の代わりに文字を挿入します。\[最初の行\] テキスト ボックスで指定した文字から始まり、\[増加量\] テキスト ボックスで指定する Unicode の文字コード値の増加量で連続する文字を挿入します。1 行に 1 文字のみ挿入することができます。 |
+| eeNumOther | 番号の代わりに文字を挿入します。`strFirst` パラメーターで指定した文字から始まり、 `strInc` パラメーターで指定する Unicode の文字コード値の増加量で連続する文字を挿入します。1 行に 1 文字のみ挿入することができます。 |
 
 ## バージョン
 

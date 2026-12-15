@@ -6,15 +6,15 @@
 ### \[JavaScript\]
 
 ```javascript
-b = object.PromptRemame;
-object.PromptRemame = b;
+b = object.PromptRename;
+object.PromptRename = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.PromptRemame
-object.PromptRemame = b
+b = object.PromptRename
+object.PromptRename = b
 ```
 
 ## バージョン

@@ -1,4 +1,4 @@
-# scrollBy 方法（WebBar 对象）
+# scrollTo 方法（WebBar 对象）
 
 将窗口滚动到指定的位置。
 

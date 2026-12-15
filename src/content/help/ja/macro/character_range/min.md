@@ -1,19 +1,19 @@
 # Min プロパティ (CharacterRange オブジェクト)
 
-オブジェクトの文字の最小値を指定します。
+オブジェクトの文字の最小値を Unicode コード ポイントで指定します。
 
 ### \[JavaScript\]
 
 ```javascript
-c = obj.Min;
-obj.Min = c;
+c = item.Min;
+item.Min = c;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-c = obj.Min;
-obj.Min = c;
+c = item.Min
+item.Min = c
 ```
 
 ## バージョン

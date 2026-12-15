@@ -10,7 +10,7 @@
 
 `id`
 
-指定用于查询状态的命令 ID 的整数值。 此值等同于 QueryStatusByID 方法的 `nID` 参数。
+指定用于查询状态的命令 ID 的整数值。 此值等同于 [`QueryStatusByID` 方法](../editor/editor_querystatusbyid) 的 `nID` 参数。
 
 ## 示例
 

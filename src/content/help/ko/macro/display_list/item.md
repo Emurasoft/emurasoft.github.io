@@ -11,7 +11,7 @@ item = list.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = list.Item( Index )
+Set item = list.Item( Index )
 ```
 
 ## 매개 변수
@@ -126,7 +126,7 @@ item = list.Item( Index )
 | eeColorEvenLines | 짝수 줄 |
 | eeColorInvalidCharacters | 경고 문자들 |
 
-개체가 검색 목록인 경우 검색이 수행된 횟수를 지정합니다.
+개체가 검색 목록인 경우 검색 문자열 색의 번호를 지정합니다. 1은 검색 문자열 (1), 2는 검색 문자열 (2)를 나타내며, 이후도 마찬가지입니다.
 
 ## 버전
 

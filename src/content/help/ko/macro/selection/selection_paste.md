@@ -25,7 +25,7 @@ document.selection.Paste nFlags
 | eeCopyUnicode | 유니코드로 붙여 넣습니다(기본값). |
 | eeCopyQuotes | 따옴표로 묶어 붙여 넣습니다. |
 | eeCopyNL | 개행 문자와 함께 붙여 넣습니다. |
-| eeCopySystemDefault | [시스템 기본 인코딩](../../glossary/index)으로 붙여 넣습니다. |
+| eeCopySystemDefault | [시스템 기본 인코딩](../../glossary/index)으로 붙여 넣습니다. 다른 값과 함께 사용할 수 없습니다. |
 
 ## 버전
 

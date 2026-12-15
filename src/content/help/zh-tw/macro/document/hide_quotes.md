@@ -21,17 +21,17 @@ document.HideQuotes = b
 ### \[JavaScript\]
 
 ```javascript
-if( document.HideQuotes )  alert( "Unquoted/Unescaped View." );
-else  alert( "Not Unquoted/Unescaped View." );
+if( document.HideQuotes )  alert( "Hide Quotes Temporarily enabled." );
+else  alert( "Hide Quotes Temporarily disabled." );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 If document.HideQuotes Then
-alert( "Unquoted/Unescaped View." )
+alert( "Hide Quotes Temporarily enabled." )
 Else
-alert( "Not Unquoted/Unescaped View." )
+alert( "Hide Quotes Temporarily disabled." )
 End If
 ```
 

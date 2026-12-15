@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-list.Add( strFilter, bEnabled, iColumn, nFlags, xBegin, xEnd, strReplace, nExFlags );
+list.Add( strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplace [, nExFlags ] ] ] ] ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-list.Add strFilter, bEnabled, iColumn, nFlags, xBegin, xEnd, strReplace, nExFlags
+list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplace [, nExFlags ] ] ] ] ] ]
 ```
 
 ## 參數
@@ -50,7 +50,7 @@ list.Add strFilter, bEnabled, iColumn, nFlags, xBegin, xEnd, strReplace, nExFlag
 
 指定你想要搜索的文字的末尾欄的索引（邏輯字元數）；指定 0 如果你想要搜索所有剩下的文字。要使這個欄位有效， `iColumn` 值必須是 -1。
 
-`strFilter`
+`strReplace`
 
 指定要取代為的字串。
 
@@ -60,6 +60,15 @@ list.Add strFilter, bEnabled, iColumn, nFlags, xBegin, xEnd, strReplace, nExFlag
 
 |     |     |
 | --- | --- |
+| eeExFindBookmarkedOnly | 僅符合書籤行。此標志不能與 eeExFindUnbookmarkedOnly 合用。 |
+| eeExFindCrLf | 符合換行符號為 CR 和 LF 的行。此標志必須與 eeExFindMatchNL 合用。 |
+| eeExFindCrOnly | 符合換行符號僅是 CR 的行。此標志必須與 eeExFindMatchNL 合用。 |
+| eeExFindLfOnly | 符合換行符號僅是 LF 的行。此標志必須與 eeExFindMatchNL 合用。 |
+| eeExFindMatchNL | 符合指定的換行符號。此標志應與 eeExFindCrLf，eeExFindCrOnly，eeExFindLfOnly，和/或 eeExFindNLOthers 合用。 |
+| eeExFindNLOthers | 符合沒有換行符號的行。這些行包括檔案的最後一行和很長的行，這些行繼續到下一行而沒有換行符號。此標志必須與 eeExFindMatchNL 合用。 |
+| eeExFindUnbookmarkedOnly | 僅符合未標示為書籤的行。此標志不能與 eeExFindBookmarkedOnly 合用。 |
+| eeExFilterBegin | 指定一個開始篩選。此標志不能與 eeExFilterEnd 合用。 |
+| eeExFilterEnd | 指定一個結束篩選。此標志不能與 eeExFilterBegin 合用。 |
 | eeExFindLinkFile | 指定 `strFilter` 是連結檔案的檔案路徑，該連結檔案包含多個用換行符分隔的搜索字串。如果一行中包含 Tab，則搜索字串是第一個不包含 Tab 的字串。 `strFilter` 可以是 EmEditor 安裝路徑的相對路徑。它可以包含環境變數，例如 %USERPROFILE%。要指定正在運行的巨集資料夾中的檔案，請使用以下形式：<br>ScriptFullName.substr( 0, ScriptFullName.lastIndexOf( "\\\\" ) + 1 ) + "LinkFile.txt" |
 | eeExFindNumberRange | 符合 [數字範圍運算式](../../howto/search/number_range_syntax)。此標志不能與 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 合用。 |
 | eeExFindFuzzy | 使用模糊比對。 |

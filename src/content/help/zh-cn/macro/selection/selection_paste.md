@@ -25,7 +25,7 @@ document.selection.Paste nFlags
 | eeCopyUnicode | 粘贴为 Unicode（默认）。 |
 | eeCopyQuotes | 粘贴为引用文本。 |
 | eeCopyNL | 用新行粘贴。 |
-| eeCopySystemDefault | 粘贴为 [系统默认编码](../../glossary/systemdefaultencoding)。 |
+| eeCopySystemDefault | 粘贴为 [系统默认编码](../../glossary/systemdefaultencoding)。不能与其他值组合。 |
 
 ## 版本
 
