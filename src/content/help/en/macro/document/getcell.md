@@ -18,11 +18,11 @@ str = document.GetCell( yLine, iColumn, flags )
 
 `yLine`
 
-Specifies a line number of the text to retrieve.
+Specifies the one-based line number of the text to retrieve.
 
 `iColumn`
 
-Specifies the index of the column of the text you want to retrieve.
+Specifies the one-based index of the column of the text to retrieve.
 
 `flags`
 
@@ -30,9 +30,9 @@ Specifies one of the following values. If omitted, eeCellIncludeNone is specifie
 
 |     |     |
 | --- | --- |
-| eeCellIncludeNone | The returned text may not include surrounded double-quotes or delimiters. |
-| eeCellIncludeQuotes | The returned text may include surrounded double-quotes but no delimiters. |
-| eeCellIncludeQuotesAndDelimiter | The returned text may include surrounded double-quotes and delimiters. |
+| eeCellIncludeNone | The returned text does not include the surrounding double-quotes or delimiters. |
+| eeCellIncludeQuotes | The returned text includes the surrounding double-quotes, if any, but no delimiters. |
+| eeCellIncludeQuotesAndDelimiter | The returned text includes the surrounding double-quotes and the delimiter, if any. |
 
 ## Version
 

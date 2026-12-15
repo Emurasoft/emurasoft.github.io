@@ -18,7 +18,7 @@ nNewlineCode = document.NewlineCode
 
 `nNewlineCode`
 
-指定下列其中一个值。
+返回下列其中一个值。
 
 |     |     |
 | --- | --- |

@@ -1,6 +1,6 @@
 # ConfigName 屬性 (Document 對象)
 
-檢索或設置當前配置名稱。
+檢索或設定目前組態名稱。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ document.ConfigName = strName
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

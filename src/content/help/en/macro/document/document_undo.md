@@ -1,6 +1,6 @@
 # Undo Method (Document Object)
 
-Undo the last action.
+Undoes the last action.
 
 ### \[JavaScript\]
 

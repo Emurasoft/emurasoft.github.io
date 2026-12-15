@@ -16,4 +16,4 @@ Set mycsv = document.Csv
 
 ## 版本
 
-支持 EmEditor 15.2 或之後的版本。
+支援 EmEditor 15.2 或之後的版本。

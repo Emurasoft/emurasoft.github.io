@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.DeleteColumn( iColumn, [ iColumn2 ] );
+document.DeleteColumn( iColumn1, [ iColumn2 ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.DeleteColumn iColumn, [ iColumn2 ]
+document.DeleteColumn iColumn1, [ iColumn2 ]
 ```
 
 ## 参数
 
 `iColumn1`
 
-指定要删除的第一列。
+指定要删除的第一列。列号从 1 开始。
 
 `iColumn2`
 

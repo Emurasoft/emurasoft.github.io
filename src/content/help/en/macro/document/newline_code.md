@@ -18,7 +18,7 @@ nNewlineCode = document.NewlineCode
 
 `nNewlineCode`
 
-Specifies one of the following values.
+Returns one of the following values.
 
 |     |     |
 | --- | --- |

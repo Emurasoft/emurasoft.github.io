@@ -68,11 +68,11 @@ option: 从下表中选择一个排序选项：
 | eeSortBinaryComparison | 把一个更快的，忽略区域设置信息的二进制排序算法用于排序。 |
 | eeSortColumns | 对列进行排序。如果未指定，则该方法对行进行排序。在 strColumns 中只能指定一个键，并且不能指定 eeSortSelectionOnly。 |
 | eeSortDigitGrouping | 允许对数字进行数字分组。 |
-| eeSortDigitsAsNumbers | 即使按字母顺序排序，数字也会作为序号被排序。 |
+| eeSortDigitsAsNumbers | 即使按字母顺序排序，数字也按数字大小进行排序。前导负号和前导小数点不属于数字。 |
 | eeSortGroupIdentical | 按出现次数群组相同的字符串。 |
 | eeSortIgnoreCase | 忽略大小写。 |
 | eeSortIgnoreKanaType | 平假名和片假名字符相等。 |
-| eeSortIgnoreNonSpace | 忽略非空格字符。 |
+| eeSortIgnoreNonSpace | 忽略非间距字符。 |
 | eeSortIgnoreSymbols | 忽略符号。 |
 | eeSortIgnoreWidth | 忽略半角和全角字符之间的差别。 |
 | eeSortIgnorePrefix | 当用数字升序或数字降序命令时，排序时前导非数字字符会被忽略。 |

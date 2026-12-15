@@ -14,7 +14,7 @@ strName = document.FullName;
 strName = document.FullName
 ```
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -30,4 +30,4 @@ alert document.FullName
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

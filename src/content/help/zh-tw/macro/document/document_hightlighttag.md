@@ -1,6 +1,6 @@
 # HighlightTag 屬性 (Document 對象)
 
-決定是否要高亮標簽。
+決定是否要亮顯標籤。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ document.HighlightTag = bHighlightTag
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

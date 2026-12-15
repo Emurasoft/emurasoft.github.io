@@ -18,7 +18,7 @@ nNewlineCode = document.NewlineCode
 
 `nNewlineCode`
 
-指定下列其中一個值。
+返回下列其中一個值。
 
 |     |     |
 | --- | --- |
@@ -29,4 +29,4 @@ nNewlineCode = document.NewlineCode
 
 ## 版本
 
-支持 EmEditor Professional 17.6 或之後的版本。
+支援 EmEditor Professional 17.6 或之後的版本。

@@ -1,6 +1,6 @@
 # FontCategory 屬性 (Document 對象)
 
-檢索或設置當前字體類別。
+檢索或設定目前字型類別。
 
 ### \[JavaScript\]
 
@@ -43,4 +43,4 @@ document.FontCategory = nCategory
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

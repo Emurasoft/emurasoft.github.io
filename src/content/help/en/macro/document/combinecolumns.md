@@ -18,7 +18,7 @@ document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCom
 
 `iColumn1`
 
-Specifies the first column to combine.
+Specifies the first column to combine. Column numbers start at 1.
 
 `iColumn2`
 

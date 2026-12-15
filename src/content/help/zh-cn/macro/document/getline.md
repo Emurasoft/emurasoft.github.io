@@ -18,16 +18,16 @@ str = document.GetLine( yLine [, nFlags ] )
 
 `yLine`
 
-指定要检索的文本的行号。
+指定要检索的文本的行号（从 1 开始）。
 
 `nFlags`
 
-可选项。你能指定一个下列值的组合。如果你不指定任何值，EmEditor 会默认指定没有返回代码的逻辑坐标。
+可选项。你能指定一个下列值的组合。如果你不指定任何值，EmEditor 会默认指定不带换行符的逻辑坐标。
 
 |     |     |
 | --- | --- |
-| eeGetLineView | 在视图中指定坐标。 |
-| eeGetLineWithNewLines | 添加返回代码到文本中。 |
+| eeGetLineView | 指定显示坐标。 |
+| eeGetLineWithNewLines | 在文本中添加换行符。 |
 
 ## 版本
 

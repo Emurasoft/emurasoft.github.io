@@ -5,20 +5,20 @@ Deletes specified columns in a CSV mode.
 ### \[JavaScript\]
 
 ```javascript
-document.DeleteColumn( iColumn, [ iColumn2 ] );
+document.DeleteColumn( iColumn1, [ iColumn2 ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.DeleteColumn iColumn, [ iColumn2 ]
+document.DeleteColumn iColumn1, [ iColumn2 ]
 ```
 
 ## Parameters
 
 `iColumn1`
 
-Specifies the first column to delete.
+Specifies the first column to delete. Column numbers start at 1.
 
 `iColumn2`
 

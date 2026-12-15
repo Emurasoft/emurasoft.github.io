@@ -1,4 +1,4 @@
-# BookmarkCount Property
+# BookmarkCount Property (Document Object)
 
 Retrieves the number of bookmarks in the document.
 

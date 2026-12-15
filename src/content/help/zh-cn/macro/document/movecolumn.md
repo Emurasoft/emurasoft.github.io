@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.MoveColumn( iColumn, iColumn2, iColumnTo [ , nFlags ] );
+document.MoveColumn( iColumn1, iColumn2, iColumnTo [ , nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.MoveColumn iColumn, iColumn2, iColumnTo [ , nFlags ]
+document.MoveColumn iColumn1, iColumn2, iColumnTo [ , nFlags ]
 ```
 
 ## 参数
 
 `iColumn1`
 
-指定要移动或复制的首列。
+指定要移动或复制的首列。列号从 1 开始。
 
 `iColumn2`
 

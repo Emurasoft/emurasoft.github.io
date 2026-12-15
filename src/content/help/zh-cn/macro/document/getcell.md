@@ -18,11 +18,11 @@ str = document.GetCell( yLine, iColumn, flags )
 
 `yLine`
 
-指定要检索的文本的行号。
+指定要检索的文本的行号（从 1 开始）。
 
 `iColumn`
 
-指定要检索的文本的列索引。
+指定要检索的文本的列索引（从 1 开始）。
 
 `flags`
 
@@ -30,9 +30,9 @@ str = document.GetCell( yLine, iColumn, flags )
 
 |     |     |
 | --- | --- |
-| eeCellIncludeNone | 返回的文本不包括加在文本上的双引号或分隔符。 |
-| eeCellIncludeQuotes | 返回的文本可以包括加在文本上的双引号，但不包括分隔符。 |
-| eeCellIncludeQuotesAndDelimiter | 返回的文本可以包括加在文本上的双引号以及分隔符。 |
+| eeCellIncludeNone | 返回的文本不包括两端的双引号和分隔符。 |
+| eeCellIncludeQuotes | 返回的文本包括两端的双引号（如果有），但不包括分隔符。 |
+| eeCellIncludeQuotesAndDelimiter | 返回的文本包括两端的双引号和分隔符（如果有）。 |
 
 ## 版本
 

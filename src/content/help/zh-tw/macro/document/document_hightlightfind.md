@@ -1,6 +1,6 @@
 # HighlightFind 屬性 (Document 對象)
 
-決定是否要高亮搜尋字符串。
+決定是否要亮顯搜尋字串。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ document.HighlightFind = bHighlightFind
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

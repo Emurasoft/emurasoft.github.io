@@ -1,6 +1,6 @@
 # ReadOnly 屬性 (Document 對象)
 
-檢索或設置文檔是否為只讀。
+檢索或設定文檔是否為唯讀。
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ bReadOnly = document.ReadOnly
 document.ReadOnly = bReadOnly
 ```
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -37,4 +37,4 @@ End If
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

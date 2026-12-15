@@ -1,4 +1,4 @@
-# BookmarkCount 속성
+# BookmarkCount 속성 (Document 개체)
 
 문서의 책갈피 수를 검색합니다.
 

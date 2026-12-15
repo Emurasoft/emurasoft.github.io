@@ -1,6 +1,6 @@
 # SplitColumn Method (Document Object)
 
-Splits columns by a specified separator and put them into right columns or lines beneath in a CSV mode.
+Splits columns by a specified separator and puts them into right columns or lines beneath in a CSV mode.
 
 ### \[JavaScript\]
 
@@ -30,9 +30,9 @@ You can specify one of the following values. If omitted, eeSplitIntoColumns is u
 
 |     |     |
 | --- | --- |
-| eeSplitIntoColumns | Splits the specified columns by the separator and put them into the right columns. |
-| eeSplitIntoLines | Splits the specified columns by the separator and put them into the lines beneath. |
-| eeSplitIntoNone | Does not split but sort or remove duplicate split strings in the specified columns by the separator. |
+| eeSplitIntoColumns | Splits the specified columns by the separator and puts them into the right columns. |
+| eeSplitIntoLines | Splits the specified columns by the separator and puts them into the lines beneath. |
+| eeSplitIntoNone | Does not split the specified columns, but sorts the strings divided by the separator or removes duplicate ones. |
 
 `strSortType`
 
@@ -102,7 +102,7 @@ Specifies the locale used for sorting, for example: "en-US". If this is empty or
 
 ## Examples
 
-The following example splits column 1 by a semicolon, and put them into the lines beneath.
+The following example splits column 1 by a semicolon, and puts the strings into the lines beneath.
 
 ### \[JavaScript\]
 

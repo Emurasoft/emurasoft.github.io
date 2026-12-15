@@ -18,4 +18,4 @@ document.filters = fs
 
 ## バージョン
 
-EmEditor Professional Version 15.2 以上で利用できます。
+EmEditor Professional Version 16.0 以上で利用できます。

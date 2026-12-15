@@ -5,20 +5,20 @@ CSV モードで指定された列を移動またはコピーします。
 ### \[JavaScript\]
 
 ```javascript
-document.MoveColumn( iColumn, iColumn2, iColumnTo [ , nFlags ] );
+document.MoveColumn( iColumn1, iColumn2, iColumnTo [ , nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.MoveColumn iColumn, iColumn2, iColumnTo [ , nFlags ]
+document.MoveColumn iColumn1, iColumn2, iColumnTo [ , nFlags ]
 ```
 
 ## パラメーター
 
 `iColumn1`
 
-移動またはコピーする最初の列を指定します。
+移動またはコピーする最初の列を指定します。列の番号は 1 から始まります。
 
 `iColumn2`
 

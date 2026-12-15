@@ -5,20 +5,20 @@ CSV 모드에서 지정한 열을 삭제합니다.
 ### \[JavaScript\]
 
 ```javascript
-document.DeleteColumn( iColumn, [ iColumn2 ] );
+document.DeleteColumn( iColumn1, [ iColumn2 ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.DeleteColumn iColumn, [ iColumn2 ]
+document.DeleteColumn iColumn1, [ iColumn2 ]
 ```
 
 ## 매개 변수
 
 `iColumn1`
 
-삭제할 첫 번째 열을 지정합니다.
+삭제할 첫 번째 열을 지정합니다. 열 번호는 1부터 시작합니다.
 
 `iColumn2`
 

@@ -1,6 +1,6 @@
 # Activate 方法 (Document 對象)
 
-激活文檔。
+啟用文檔。
 
 ### \[JavaScript\]
 
@@ -16,4 +16,4 @@ document.Activate
 
 ## 版本
 
-支持 EmEditor 5.00 或之後的版本。
+支援 EmEditor 5.00 或之後的版本。

@@ -78,7 +78,7 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 ## 返回值
 
-返回值是与指定字符串匹配的行数。如果指定字符串是一个空字符串，返回值是 -1。如果指定的是 eeFindContinue，返回值则为 0。
+返回值是与指定字符串匹配的行数。如果指定的字符串为空，并且未指定 eeExFindBookmarkedOnly、eeExFindUnbookmarkedOnly 和 eeExFindMatchNL 中的任何一个，则返回值为 -1。如果指定了 eeFindContinue，则返回值为 0。
 
 ## 版本
 

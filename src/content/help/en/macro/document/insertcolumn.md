@@ -18,7 +18,7 @@ document.InsertColumn iColumn, strInsert, strDelimiter, flags, yTop, yLines
 
 `iColumn`
 
-Specifies the index of the column.
+Specifies the one-based index of the column.
 
 `strInsert`
 
@@ -34,21 +34,21 @@ Specifies one of the following values. If omitted, eeAutoQuote is specified.
 
 |     |     |
 | --- | --- |
-| eeAutoQuote | Checks whether the string contains delimiters, newlines, or quotes, and escape those characters and add quotes if necessary. |
-| eeDontQuote | Don't do the above process. |
-| eeAlwaysQuote | Always add quotes. |
+| eeAutoQuote | Checks whether the string contains delimiters, newlines, or quotes, and escapes those characters and adds quotes if necessary. |
+| eeDontQuote | Does not perform the above process. |
+| eeAlwaysQuote | Always adds quotes. |
 
 `yTop`
 
-Specifies a line number of the first line to insert. If omitted, the first line is specified.
+Specifies the one-based line number of the first line to insert. If this is zero or omitted, the first line is specified.
 
 `yLines`
 
-Specifies the number of lines to insert as a limit. If this is zero or omitted, no limit is specified.
+Specifies the maximum number of lines to insert. If this is zero or omitted, no limit is specified.
 
 ## Examples
 
-The following example inserts an empty column on the left side of the third column, and combines the first and second columns and set as third column. A CSV document must be active before this macro is run. Since a linefeed (\\n, Chr(10)) is used as a delimiter, we assume that each cell does not contain a linefeed.
+The following example inserts an empty column on the left side of the third column, combines the first and second columns, and sets the result as the third column. A CSV document must be active before this macro is run. Since a linefeed (\\n, Chr(10)) is used as a delimiter, we assume that each cell does not contain a linefeed.
 
 ### \[JavaScript\]
 

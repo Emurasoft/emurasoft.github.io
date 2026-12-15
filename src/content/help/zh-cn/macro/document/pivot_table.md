@@ -18,15 +18,15 @@ document.PivotTable iRow, iColumn, iValue, nFlags, strSortRow, nSortRowFlags, st
 
 `iRow`
 
-指定 CSV 文档的列的索引，用于扩展到新数据透视表中的行。
+指定 CSV 文档的列的索引（从 1 开始），用于扩展到新数据透视表中的行。
 
 `iColumn`
 
-指定 CSV 文档的列的索引，用于扩展到新数据透视表中的列。
+指定 CSV 文档的列的索引（从 1 开始），用于扩展到新数据透视表中的列。
 
 `iValue`
 
-指定 CSV 文档的列的索引，用于扩展到新数据透视表中的值。
+指定 CSV 文档的列的索引（从 1 开始），用于扩展到新数据透视表中的值。
 
 `nFlags`
 
@@ -88,7 +88,7 @@ option：从下表中选择一种排序选项：
 | eeSortGroupIdentical | 按出现次数排序时将相同的字符串群组。 |
 | eeSortIgnoreCase | 忽略大小写。 |
 | eeSortIgnoreKanaType | 平假名和片假名字符比较相等。 |
-| eeSortIgnoreNonSpace | 忽略非空格字符。 |
+| eeSortIgnoreNonSpace | 忽略非间距字符。 |
 | eeSortIgnoreSymbols | 忽略符号。 |
 | eeSortIgnoreWidth | 忽略半角和全角字符之间的差异。 |
 | eeSortIgnorePrefix | 按数字排序时，忽略前导非数字字符。 |

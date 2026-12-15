@@ -36,7 +36,7 @@ document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimi
 
 `strSortType`
 
-指定包含標志的字串。如果為空或省略，則分割後將不執行任何排序。
+指定包含旗標的字串。如果為空或省略，則分割後將不執行任何排序。
 
 語法：
 
@@ -48,8 +48,8 @@ option：從下表中選擇一種排序選項：
 | --- | --- |
 | A | 對文字進行排序。 |
 | D | 對日期和時間進行排序。 |
-| I | 對 IPv4 地址進行排序。 |
-| P | 對 IPv6 地址進行排序。 |
+| I | 對 IPv4 位址進行排序。 |
+| P | 對 IPv6 位址進行排序。 |
 | L | 按字元數排序字串。 |
 | N | 對數字進行排序。 |
 | O | 按出現次數排序。 |
@@ -73,18 +73,18 @@ option：從下表中選擇一種排序選項：
 
 `nFlags`
 
-你可以指定以下值的組合。要刪除重複的分割字串，必須指定eeRemoveDuplicates。僅當 `strSortType` 不為空時，才能指定其他標志。 此參數可以省略。
+您可以指定以下值的組合。要刪除重複的分割字串，必須指定eeRemoveDuplicates。僅當 `strSortType` 不為空時，才能指定其他旗標。 此參數可以省略。
 
 |     |     |
 | --- | --- |
-| eeDontDiscardExtra | 當 `nLimit` 不為 0 時，不丟棄多余的分割字串。 |
+| eeDontDiscardExtra | 當 `nLimit` 不為 0 時，不丟棄多餘的分割字串。 |
 | eeRemoveDuplicates | 刪除重複的分割字串。 |
-| eeSortBinaryComparison | 用忽略地區設定資訊的快速二進位排序算法進行排序。 |
+| eeSortBinaryComparison | 用忽略地區設定資訊的快速二進位排序演算法進行排序。 |
 | eeSortDigitsAsNumbers | 即使按字母順序排序，數字也會按數字大小進行排序。開頭負號和開頭小數點不屬於數字。 |
 | eeSortGroupIdentical | 按出現次數對相同的字串進行群組。 |
 | eeSortIgnoreCase | 忽略大小寫。 |
 | eeSortIgnoreKanaType | 平假名和片假名字元作為相同比較。 |
-| eeSortIgnoreNonSpace | 忽略非空格字元。 |
+| eeSortIgnoreNonSpace | 忽略非間距字元。 |
 | eeSortIgnoreSymbols | 忽略符號。 |
 | eeSortIgnoreWidth | 忽略半形和全形字元之間的差異。 |
 | eeSortIgnorePrefix | 按數字排序時，忽略開頭的非數字字元。 |
@@ -118,4 +118,4 @@ document.SplitColumn "1", ";", eeSplitIntoLines
 
 ## 版本
 
-支持 EmEditor Professional 19.9 或之後的版本。
+支援 EmEditor Professional 19.9 或之後的版本。

@@ -67,7 +67,7 @@ option: 从下表中选择一种排序选项：
 
 `nFlags`
 
-你可以指定以下值的组合。要删除重复字符串，一定要指定 eeRemoveDuplicates。仅当 `strSortType` 不为空时，才能指定其他标志。不能省略此参数。
+你可以指定以下值的组合。要删除重复字符串，一定要指定 eeRemoveDuplicates。仅当 `strSortType` 不为空时，才能指定其他标志。可以省略此参数。
 
 |     |     |
 | --- | --- |
@@ -78,7 +78,7 @@ option: 从下表中选择一种排序选项：
 | eeSortGroupIdentical | 当按出现次数排序时，群组相同的字符串。 |
 | eeSortIgnoreCase | 排序时忽略大小写。 |
 | eeSortIgnoreKanaType | 平假名和片假名字符作为相同比较。 |
-| eeSortIgnoreNonSpace | 忽略非空格字符。 |
+| eeSortIgnoreNonSpace | 忽略非间距字符。 |
 | eeSortIgnoreSymbols | 忽略符号。 |
 | eeSortIgnoreWidth | 忽略半角和全角字符之间的差异。 |
 | eeSortIgnorePrefix | 按数字排序时，忽略前导的非数字字符。 |

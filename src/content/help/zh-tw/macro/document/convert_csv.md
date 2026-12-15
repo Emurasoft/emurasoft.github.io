@@ -22,12 +22,12 @@ document.ConvertCsv iDestMode, nFlags, strSepPos
 
 `nFlags`
 
-你能指定一個下列值的組合。
+您能指定一個下列值的組合。
 
 | 值 | 含義 |
 | --- | --- |
 | eeCsvHalfWidth | 假定所有字元為半形字元以提高速度。 |
-| eeCsvDiscardUndo | 丟棄復原信息以提高速度。 |
+| eeCsvDiscardUndo | 丟棄復原資訊以提高速度。 |
 | eeCsvTruncateUnfit | 截斷字串如果字串長於欄寬。 |
 | eeCsvPromptInvalid | 發出警告如果偵測到無效格式。 |
 
@@ -65,4 +65,4 @@ document.ConvertCsv 1, 0, "7,8"
 
 ## 版本
 
-支持 EmEditor Professional 19.8 或之後的版本。
+支援 EmEditor Professional 19.8 或之後的版本。

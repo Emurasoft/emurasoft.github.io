@@ -1,6 +1,6 @@
 # Encoding 屬性 (Document 對象)
 
-檢索或設置打開的檔案的當前編碼。
+檢索或設定打開的檔案的目前編碼。
 
 ### \[JavaScript\]
 
@@ -24,4 +24,4 @@ document.Encoding = nEncoding
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

@@ -84,7 +84,7 @@ document.SplitColumn strColumns, strSeparator, nType, strSortType, nFlags, nLimi
 | eeSortGroupIdentical | 출현 횟수로 정렬할 때 동일한 문자열을 그룹화합니다. |
 | eeSortIgnoreCase | 대/소문자를 무시합니다. |
 | eeSortIgnoreKanaType | 히라가나와 가타카나 문자를 같은 것으로 비교합니다. |
-| eeSortIgnoreNonSpace | 공백 없는 문자를 무시합니다. |
+| eeSortIgnoreNonSpace | 공백을 차지하지 않는 문자(비간격 문자)를 무시합니다. |
 | eeSortIgnoreSymbols | 기호를 무시합니다. |
 | eeSortIgnoreWidth | 반각 문자와 전각 문자의 차이를 무시합니다. |
 | eeSortIgnorePrefix | 숫자로 정렬할 때 앞에 오는 숫자가 아닌 문자를 무시합니다. |

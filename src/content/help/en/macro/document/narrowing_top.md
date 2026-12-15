@@ -1,6 +1,6 @@
 # NarrowingTop Property (Document Object)
 
-Retrieves or sets the top position (y-axis) of the narrowing (editable area). Setting this variable to -1 disables narrowing.
+Retrieves or sets the top position (y-axis) of the narrowing (editable area). Setting this variable to -1 disables narrowing. The value is the zero-based line number of the first line of the narrowing, so the first line of the document is 0.
 
 ### \[JavaScript\]
 

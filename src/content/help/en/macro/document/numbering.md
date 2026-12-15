@@ -41,7 +41,7 @@ You can specify a combination of the following values. If 0 is specified or omit
 | eeNumHexadecimal | Inserts numbers in hexadecimal notation. |
 | eeNumOctal | Inserts numbers in octal notation. |
 | eeNumBinary | Inserts numbers in binary notation. |
-| eeNumOther | Inserts characters instead of numbers. Starting with the number specified in <br>the `strFirst` parameter, this option inserts sequential characters using the <br>increment of the Unicode value specified in the `strInc` parameter. Only one <br>character can be inserted at each line. |
+| eeNumOther | Inserts characters instead of numbers. Starting with the character specified in the `strFirst` parameter, this option inserts sequential characters using the increment of the Unicode value specified in the `strInc` parameter. Only one character can be inserted at each line. |
 
 ## Version
 

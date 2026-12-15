@@ -18,7 +18,7 @@ str = document.GetLine( yLine [, nFlags ] )
 
 `yLine`
 
-取得するテキストの行番号を指定します。
+取得するテキストの行番号を 1 を基底とする値で指定します。
 
 `nFlags`
 

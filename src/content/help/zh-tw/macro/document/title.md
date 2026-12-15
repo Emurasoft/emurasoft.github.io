@@ -32,4 +32,4 @@ document.Title = "This is a long title." & Chr(10) & "Short title"
 
 ## 版本
 
-支持 EmEditor Professional v21.8 或之後的版本。
+支援 EmEditor Professional v21.8 或之後的版本。

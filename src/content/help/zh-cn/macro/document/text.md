@@ -1,4 +1,4 @@
-# 文本属性（Document 对象）
+# Text 属性 (Document 对象)
 
 检索文档文本。如果文本过长，该属性将失败。使用 V8 时，支持的最大长度（以 UTF-16 字符计）为 0x19fffffe；否则为 0x3ffffffe。
 

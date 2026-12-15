@@ -80,7 +80,7 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 ## 戻り値
 
-戻り値は、指定する文字列に一致する行数になります。指定文字列が空で、かつ FLAG\_FIND\_BOOKMARKED\_ONLY、FLAG\_FIND\_UNBOOKMARKED\_ONLY、FLAG\_FIND\_MATCH\_NL のいずれも指定されていない場合、戻り値は -1 になります。eeFindContinue が指定されている場合、戻り値は 0 になります。
+戻り値は、指定する文字列に一致する行数になります。指定文字列が空で、かつ eeExFindBookmarkedOnly、eeExFindUnbookmarkedOnly、eeExFindMatchNL のいずれも指定されていない場合、戻り値は -1 になります。eeFindContinue が指定されている場合、戻り値は 0 になります。
 
 ## バージョン
 

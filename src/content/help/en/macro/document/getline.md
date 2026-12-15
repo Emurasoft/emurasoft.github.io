@@ -18,7 +18,7 @@ str = document.GetLine( yLine [, nFlags ] )
 
 `yLine`
 
-Specifies a line number of the text to retrieve.
+Specifies the one-based line number of the text to retrieve.
 
 `nFlags`
 

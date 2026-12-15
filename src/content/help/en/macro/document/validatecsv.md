@@ -1,6 +1,6 @@
 # ValidateCsv Method (Document Object)
 
-Validates the CSV document and output errors, and optionally adjusts separator positions.
+Validates the CSV document and outputs errors, and optionally adjusts separator positions.
 
 ### \[JavaScript\]
 

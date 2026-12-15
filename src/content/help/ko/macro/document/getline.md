@@ -18,7 +18,7 @@ str = document.GetLine( yLine [, nFlags ] )
 
 `yLine`
 
-검색할 텍스트의 줄 번호를 지정합니다.
+검색할 텍스트의 줄 번호를 1부터 시작하는 값으로 지정합니다.
 
 `nFlags`
 

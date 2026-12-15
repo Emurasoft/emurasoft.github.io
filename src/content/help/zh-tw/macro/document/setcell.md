@@ -1,6 +1,6 @@
 # SetCell 方法 (Document 對象)
 
-在 CSV 模式下指定的儲存格中設置文字。
+在 CSV 模式下指定的儲存格中設定文字。
 
 ### \[JavaScript\]
 
@@ -18,15 +18,15 @@ document.SetCell yLine, iColumn, str, flags
 
 `yLine`
 
-指定要設置的文字的行號。
+指定要設定的文字的行號（從 1 開始）。
 
 `iColumn`
 
-指定要設置的文字的列索引。
+指定要設定的文字的欄索引（從 1 開始）。
 
 `str`
 
-指定要設置的字串。
+指定要設定的字串。
 
 `flags`
 
@@ -34,13 +34,13 @@ document.SetCell yLine, iColumn, str, flags
 
 |     |     |
 | --- | --- |
-| eeAutoQuote | 檢視字串是否包含分隔符，換行符號，或引號，跳過這些字元，必要時添加引號。 |
+| eeAutoQuote | 檢查字串是否包含分隔符、換行符號或引號，必要時對這些字元進行逸出並加上引號。 |
 | eeDontQuote | 不做上述過程。 |
 | eeAlwaysQuote | 總是添加引號。 |
 
 ## 範例
 
-下面的範例會在第三列的左邊插入一個空列，并合併第一列和第二列的內容作為插入的這個列的內容。在運行這個巨集之前，CSV文檔必須處于活動狀態。
+下面的範例會在第三欄的左邊插入一個空欄，並合併第一欄和第二欄的內容作為插入的這個欄的內容。在執行這個巨集之前，CSV 文檔必須是使用中的文檔。
 
 ### \[JavaScript\]
 
@@ -70,4 +70,4 @@ Next
 
 ## 版本
 
-支持 EmEditor Professional 16.7 或之後的版本。
+支援 EmEditor Professional 16.7 或之後的版本。

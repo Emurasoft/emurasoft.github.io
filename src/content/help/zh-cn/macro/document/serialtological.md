@@ -18,7 +18,7 @@ Set point = document.SerialToLogical( nSerialPos )
 
 `nSerialPos`
 
-指定串行位置，它是从整个文本开头的字符的基于一个索引。
+指定串行位置，它是从整个文本的开头算起、从 1 开始的字符索引。
 
 ## 示例
 

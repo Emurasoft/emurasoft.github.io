@@ -1,6 +1,6 @@
 # ExtractColumns 메서드 (Document 개체)
 
-CSV 문서의 지정한 열을 추출합니다.
+CSV 문서의 지정한 열을 추출하여 새 문서를 만듭니다.
 
 ### \[JavaScript\]
 

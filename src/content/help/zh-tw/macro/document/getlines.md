@@ -22,8 +22,8 @@ nLines = document.GetLines( [ nFlags ] )
 
 |     |     |
 | --- | --- |
-| eeGetLineView | 在視圖中指定坐標。 |
+| eeGetLineView | 指定顯示坐標。 |
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

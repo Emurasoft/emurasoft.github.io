@@ -18,11 +18,11 @@ document.SetCell yLine, iColumn, str, flags
 
 `yLine`
 
-指定要设置的文本的行号。
+指定要设置的文本的行号（从 1 开始）。
 
 `iColumn`
 
-指定要设置的文本的列索引。
+指定要设置的文本的列索引（从 1 开始）。
 
 `str`
 
@@ -34,7 +34,7 @@ document.SetCell yLine, iColumn, str, flags
 
 |     |     |
 | --- | --- |
-| eeAutoQuote | 查看字符串是否包含分隔符，换行符，或引号，跳过这些字符，必要时添加引号。 |
+| eeAutoQuote | 检查字符串是否包含分隔符、换行符或引号，必要时对这些字符进行转义并添加引号。 |
 | eeDontQuote | 不做上述过程。 |
 | eeAlwaysQuote | 总是添加引号。 |
 

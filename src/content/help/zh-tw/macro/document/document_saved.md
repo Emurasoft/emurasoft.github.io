@@ -1,6 +1,6 @@
 # Saved 屬性 (Document 對象)
 
-檢索或設置表示自從上次被保存或打開后文檔是否已被修改的標志。
+檢索或設定表示自從上次被儲存或打開後文檔是否已被修改的旗標。
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ bSaved = document.Saved
 document.Saved = bSaved
 ```
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -37,4 +37,4 @@ End If
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

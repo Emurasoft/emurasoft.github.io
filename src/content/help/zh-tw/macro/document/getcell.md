@@ -1,6 +1,6 @@
 # GetCell 方法 (Document 對象)
 
-在 CSV 模式中指定的單元格中檢索文字。
+在 CSV 模式中指定的儲存格中檢索文字。
 
 ### \[JavaScript\]
 
@@ -18,11 +18,11 @@ str = document.GetCell( yLine, iColumn, flags )
 
 `yLine`
 
-指定要檢索的文字的行號。
+指定要檢索的文字的行號（從 1 開始）。
 
 `iColumn`
 
-指定要檢索的文字的列索引。
+指定要檢索的文字的欄索引（從 1 開始）。
 
 `flags`
 
@@ -30,10 +30,10 @@ str = document.GetCell( yLine, iColumn, flags )
 
 |     |     |
 | --- | --- |
-| eeCellIncludeNone | 返回的文字不包括加在文字上的雙引號或分隔符。 |
-| eeCellIncludeQuotes | 返回的文字可以包括加在文字上的雙引號，但不包括分隔符。 |
-| eeCellIncludeQuotesAndDelimiter | 返回的文字可以包括加在文字上的雙引號以及分隔符。 |
+| eeCellIncludeNone | 返回的文字不包括兩端的雙引號和分隔符。 |
+| eeCellIncludeQuotes | 返回的文字包括兩端的雙引號（如果有），但不包括分隔符。 |
+| eeCellIncludeQuotesAndDelimiter | 返回的文字包括兩端的雙引號和分隔符（如果有）。 |
 
 ## 版本
 
-支持 EmEditor Professional 14.7 或之後的版本。
+支援 EmEditor Professional 14.7 或之後的版本。

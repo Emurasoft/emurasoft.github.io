@@ -1,6 +1,6 @@
 # Numbering 方法 (Document 对象)
 
-在鼠标位置或垂直选择处，插入编号。
+在光标位置或垂直选择处，插入编号。
 
 ### \[JavaScript\]
 
@@ -41,7 +41,7 @@ document.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 | eeNumHexadecimal | 以十六进制形式插入数字。 |
 | eeNumOctal | 以八进制形式插入数字。 |
 | eeNumBinary | 以二进制形式插入数字。 |
-| eeNumOther | 插入字符而不是数字。从 `strFirst` 参数中指定的数字开始，此选项插入用在 `strInc` 参数中指定的 Unicode 值的增量的连续字符。每行只能插入一个字符。 |
+| eeNumOther | 插入字符而不是数字。从 `strFirst` 参数中指定的字符开始，此选项插入用在 `strInc` 参数中指定的 Unicode 值的增量的连续字符。每行只能插入一个字符。 |
 
 ## 版本
 

@@ -18,7 +18,7 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 
 `iColumn`
 
-열의 인덱스를 지정합니다.
+열의 인덱스를 1부터 시작하는 값으로 지정합니다.
 
 `strDelimiter`
 
@@ -26,22 +26,22 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 
 `flags`
 
-다음 값 중 하나를 지정합니다. eeCellDontCheckDelimiter는 다른 플래그 중 하나와 함께 사용할 수 있습니다.
+다음 값 중 하나를 지정합니다. 생략하면 eeCellIncludeNone이 지정됩니다. eeCellDontCheckDelimiter는 다른 플래그 중 하나와 함께 사용할 수 있습니다.
 
 |     |     |
 | --- | --- |
-| eeCellIncludeNone | 반환되는 텍스트에는 둘러싼 큰따옴표나 구분 기호가 포함되지 않을 수 있습니다. |
-| eeCellIncludeQuotes | 반환되는 텍스트에는 둘러싼 큰따옴표가 포함될 수 있지만 구분 기호는 포함되지 않습니다. |
-| eeCellIncludeQuotesAndDelimiter | 반환되는 텍스트에는 둘러싼 큰따옴표와 구분 기호가 포함될 수 있습니다. |
+| eeCellIncludeNone | 반환되는 텍스트에는 둘러싼 큰따옴표와 구분 기호가 포함되지 않습니다. |
+| eeCellIncludeQuotes | 반환되는 텍스트에는 둘러싼 큰따옴표(있는 경우)가 포함되지만 구분 기호는 포함되지 않습니다. |
+| eeCellIncludeQuotesAndDelimiter | 반환되는 텍스트에는 둘러싼 큰따옴표와 구분 기호(있는 경우)가 포함됩니다. |
 | eeCellDontCheckDelimiter | 메서드가 각 셀에 구분 기호가 포함되어 있는지 확인하지 않도록 지정합니다. 지정하지 않으면 구분 기호가 포함된 셀이 하나라도 있을 때 메서드가 실패합니다. |
 
 `yTop`
 
-설정할 첫 줄의 줄 번호를 지정합니다. 생략하면 첫 번째 줄이 지정됩니다.
+검색할 첫 줄의 줄 번호를 1부터 시작하는 값으로 지정합니다. 0이거나 생략하면 첫 번째 줄이 지정됩니다.
 
 `yLines`
 
-설정할 줄 수의 한도를 지정합니다. 0이거나 생략하면 한도가 지정되지 않습니다.
+검색할 줄 수의 한도를 지정합니다. 0이거나 생략하면 한도가 지정되지 않습니다.
 
 ## 예시
 

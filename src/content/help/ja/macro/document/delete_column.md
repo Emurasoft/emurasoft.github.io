@@ -5,20 +5,20 @@ CSV モードで指定された列を削除します。
 ### \[JavaScript\]
 
 ```javascript
-document.DeleteColumn( iColumn, [ iColumn2 ] );
+document.DeleteColumn( iColumn1, [ iColumn2 ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.DeleteColumn iColumn, [ iColumn2 ]
+document.DeleteColumn iColumn1, [ iColumn2 ]
 ```
 
 ## パラメーター
 
 `iColumn1`
 
-削除する最初の列を指定します。
+削除する最初の列を指定します。列の番号は 1 から始まります。
 
 `iColumn2`
 

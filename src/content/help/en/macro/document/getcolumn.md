@@ -18,7 +18,7 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 
 `iColumn`
 
-Specifies the index of the column.
+Specifies the one-based index of the column.
 
 `strDelimiter`
 
@@ -26,26 +26,26 @@ Specifies the delimiter to separate the string for the output. This parameter ca
 
 `flags`
 
-Specifies one of the following values. The eeCellDontCheckDelimiter can be combined with one of the other flags.
+Specifies one of the following values. If omitted, eeCellIncludeNone is specified. eeCellDontCheckDelimiter can be combined with one of the other flags.
 
 |     |     |
 | --- | --- |
-| eeCellIncludeNone | The returned text may not include surrounded double-quotes or delimiters. |
-| eeCellIncludeQuotes | The returned text may include surrounded double-quotes but no delimiters. |
-| eeCellIncludeQuotesAndDelimiter | The returned text may include surrounded double-quotes and delimiters. |
+| eeCellIncludeNone | The returned text does not include the surrounding double-quotes or delimiters. |
+| eeCellIncludeQuotes | The returned text includes the surrounding double-quotes, if any, but no delimiters. |
+| eeCellIncludeQuotesAndDelimiter | The returned text includes the surrounding double-quotes and the delimiter, if any. |
 | eeCellDontCheckDelimiter | Specifies that the method should not check whether each cell contains the delimiter. If this is not specified, the method fails if any cell contains the delimiter. |
 
 `yTop`
 
-Specifies a line number of the first line to set. If omitted, the first line is specified.
+Specifies the one-based line number of the first line to retrieve. If this is zero or omitted, the first line is specified.
 
 `yLines`
 
-Specifies the number of lines to set as a limit. If this is zero or omitted, no limit is specified.
+Specifies the maximum number of lines to retrieve. If this is zero or omitted, no limit is specified.
 
 ## Examples
 
-The following example retrieves the first column, and insert a new column with the length of each cell as the second column. A CSV document must be active before this macro is run. Since a linefeed (\\n, Chr(10)) is used as a delimiter, we assume that each cell does not contain a linefeed.
+The following example retrieves the first column, and inserts a new column with the length of each cell as the second column. A CSV document must be active before this macro is run. Since a linefeed (\\n, Chr(10)) is used as a delimiter, we assume that each cell does not contain a linefeed.
 
 ### \[JavaScript\]
 

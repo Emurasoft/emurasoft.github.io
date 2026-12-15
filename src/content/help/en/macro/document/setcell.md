@@ -18,11 +18,11 @@ document.SetCell yLine, iColumn, str, flags
 
 `yLine`
 
-Specifies a line number of the text to set.
+Specifies the one-based line number of the text to set.
 
 `iColumn`
 
-Specifies the index of the column of the text you want to set.
+Specifies the one-based index of the column of the text to set.
 
 `str`
 
@@ -34,13 +34,13 @@ Specifies one of the following values. If omitted, eeAutoQuote is specified.
 
 |     |     |
 | --- | --- |
-| eeAutoQuote | Checks whether the string contains delimiters, newlines, or quotes, and escape those characters and add quotes if necessary. |
-| eeDontQuote | Don't do the above process. |
-| eeAlwaysQuote | Always add quotes. |
+| eeAutoQuote | Checks whether the string contains delimiters, newlines, or quotes, and escapes those characters and adds quotes if necessary. |
+| eeDontQuote | Does not perform the above process. |
+| eeAlwaysQuote | Always adds quotes. |
 
 ## Examples
 
-The following example inserts an empty column on the left side of the third column, and combines the first and second columns and set as third column. A CSV document must be active before this macro is run.
+The following example inserts an empty column on the left side of the third column, combines the first and second columns, and sets the result as the third column. A CSV document must be active before this macro is run.
 
 ### \[JavaScript\]
 

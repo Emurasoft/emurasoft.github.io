@@ -18,7 +18,7 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 
 `iColumn`
 
-列のインデックスを指定します。
+列のインデックスを 1 を基底とする値で指定します。
 
 `strDelimiter`
 
@@ -26,22 +26,22 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 
 `flags`
 
-次のいずれかの値を指定します。eeCellDontCheckDelimiter は、他の1個のフラグを組み合わせて指定できます。
+次のいずれかの値を指定します。省略すると、eeCellIncludeNone が指定されます。eeCellDontCheckDelimiter は、他のフラグの 1 つと組み合わせて指定できます。
 
 |     |     |
 | --- | --- |
 | eeCellIncludeNone | 出力テキストには囲む2重引用符も区切り文字列も含まれません。 |
-| eeCellIncludeQuotes | 出力テキストには囲む2重引用符が含まれますが、区切り文字列も含まれません。 |
+| eeCellIncludeQuotes | 出力テキストには囲む2重引用符が含まれますが、区切り文字列は含まれません。 |
 | eeCellIncludeQuotesAndDelimiter | 出力テキストには囲む2重引用符も区切り文字列も含まれます。 |
 | eeCellDontCheckDelimiter | 各セルが区切り文字列を含んでいるかどうかをメソッドが調べないことを指定します。これが指定されていない場合、いずれかのセルが区切り文字列を含んでいると、メソッドは失敗します。 |
 
 `yTop`
 
-設定する最初の行の行番号を指定します。0 または省略すると、最初の行を指定します。
+取得する最初の行の行番号を 1 を基底とする値で指定します。0 または省略すると、最初の行を指定します。
 
 `yLines`
 
-行数を制限として指定します。0 または省略すると、制限は指定されません。
+取得する行数の上限を指定します。0 または省略すると、制限は指定されません。
 
 ## 例
 

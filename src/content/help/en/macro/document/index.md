@@ -2,14 +2,14 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`ActiveString`](active_string) | Retrieves the active string. |
 | [`BookmarkCount`](bookmark_count) | Retrieves the number of bookmarks in the document. |
 | [`CellMode`](cell_mode) | Sets or retrieves a flag indicating whether the selection mode is cell selection mode. |
-| [`Config`](config) | Retrieves the Config Object. |
+| [`Config`](config) | Retrieves the [`Config` Object](../config/index). |
 | [`ConfigName`](document_configname) | Retrieves or sets the current configuration name. |
-| [`Csv`](csv) | Retrieves the Csv Object. |
+| [`Csv`](csv) | Retrieves the [`Csv` Object](../csv/index). |
 | [`Encoding`](document_encoding) | Retrieves or sets the current encoding of the opened file. |
 | [`FastView`](fast_view) | Retrieves or sets whether the document is in Fast View mode. |
 | [`filters`](filters) | Retrieves or sets the [`Filters` Collection](../filters/index). |
@@ -19,15 +19,15 @@
 | [`HideQuotes`](hide_quotes) | Sets or retrieves a flag indicating whether the Hide Quotes Temporarily mode is enabled in the CSV cell selection mode. |
 | [`HighlightFind`](document_hightlightfind) | Determines whether to highlight the searched strings. |
 | [`HighlightTag`](document_hightlighttag) | Determines whether to highlight tags. |
-| [`MemorySize`](memory_size) | Retrieves or sets the memory size used. |
+| [`MemorySize`](memory_size) | Retrieves or sets the maximum size of a large memory chunk for the document, as a power of 2. |
 | [`Name`](document_name) | Retrieves the file name of the document without its path, or renames the file name of the document. If the document is untitled, renames the document title without saving the file. |
-| [`NarrowingTop`](narrowing_top) | Retrieves or sets the top position (y-axis) of the narrowing (editable area). |
 | [`NarrowingBottom`](narrowing_bottom) | Retrieves or sets the bottom position (y-axis) of the narrowing (editable area). |
+| [`NarrowingTop`](narrowing_top) | Retrieves or sets the top position (y-axis) of the narrowing (editable area). |
 | [`NewlineCode`](newline_code) | Retrieves the current newline character code of the document. |
 | [`Path`](document_path) | Retrieves only the path of the current document. |
-| [`ReadOnly`](document_readonly) | Sets the Read-Only status of the document. |
+| [`ReadOnly`](document_readonly) | Retrieves or sets whether the document is read-only. |
 | [`Saved`](document_saved) | Retrieves or sets the flag indicating whether the document has been modified since last being saved or opened. |
-| [`selection`](document_selection) | Retrieves the Selection Object. |
+| [`selection`](document_selection) | Retrieves the [`Selection` Object](../selection/index). |
 | [`Text`](text) | Retrieves the document text. |
 | [`TextLength`](text_length) | Retrieves the length of the document text. |
 | [`Title`](title) | Retrieves or sets the title of the document. |
@@ -36,7 +36,7 @@
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`Activate`](document_activate) | Activates the document. |
 | [`AutoFill`](autofill) | Performs the AutoFill or Flash Fill action on the CSV document. |
@@ -44,11 +44,11 @@
 | [`CombineColumns`](combinecolumns) | Combines specified columns in a CSV mode. |
 | [`CombineLines`](combine_lines) | Combines vertical adjacent duplicate cells of the CSV document. |
 | [`ConvertCsv`](convert_csv) | Converts the CSV format. |
-| [`DeleteColumn`](delete_column) | Deletes specified columns in a CSV mode. |
 | [`CopyFullName`](document_copyfullname) | Copies the complete path and file name of the document to the Clipboard. |
 | [`CopyPath`](document_copypath) | Copies only the path of the document to the Clipboard. |
+| [`DeleteColumn`](delete_column) | Deletes specified columns in a CSV mode. |
 | [`DeleteDuplicates`](delete_duplicates) | Deletes duplicate lines, or sets bookmarks on duplicate lines. |
-| [`ExtractColumns`](extract_columns) | Extracts the specified columns of the CSV document. |
+| [`ExtractColumns`](extract_columns) | Extracts the specified columns of the CSV document into a new document. |
 | [`Filter`](filter) | Filters the document with the specified string and settings. |
 | [`GetCell`](getcell) | Retrieves the text on the specified cell in a CSV mode. |
 | [`GetColumn`](getcolumn) | Retrieves a column of text in CSV mode. |
@@ -62,17 +62,17 @@
 | [`Numbering`](numbering) | Inserts numbering at the cursor position or vertical selection. |
 | [`PivotTable`](pivot_table) | Creates a pivot table in the CSV document. |
 | [`RearrangeColumns`](rearrange_columns) | Rearranges CSV columns. |
-| [`Redo`](document_redo) | Redo the last action undone with the<br> [**Undo** command](../../cmd/edit/edit_undo). |
+| [`Redo`](document_redo) | Redoes the last action undone with the [**Undo** command](../../cmd/edit/edit_undo). |
 | [`Save`](document_save) | Saves the document. |
 | [`SerialToLogical`](serialtological) | Converts a serial position to the logical coordinates, and retrieves the position in the [`Point` object](../point/index). |
 | [`SetCell`](setcell) | Sets the text on the specified cell in a CSV mode. |
 | [`SetColumn`](setcolumn) | Sets a column of text in a CSV mode. |
 | [`Sort`](sort) | Sorts the document. |
-| [`SplitColumn`](split_column) | Splits columns by a specified separator and put them into right columns or lines beneath in a CSV mode. |
-| [`Undo`](document_undo) | Undo the last action. |
+| [`SplitColumn`](split_column) | Splits columns by a specified separator and puts them into right columns or lines beneath in a CSV mode. |
+| [`Undo`](document_undo) | Undoes the last action. |
 | [`Unpivot`](unpivot) | Converts columns into rows by flattening the CSV data. |
-| [`ValidateCsv`](validatecsv) | Validates the CSV document and output errors, and optionally adjusts separator positions. |
-| [`ViewToLogical`](viewtological) | Convert the display coordinates of a specified position to the logical coordinates, and retrieves the position in the [`Point` object](../point/index). |
+| [`ValidateCsv`](validatecsv) | Validates the CSV document and outputs errors, and optionally adjusts separator positions. |
+| [`ViewToLogical`](viewtological) | Converts the display coordinates of a specified position to the logical coordinates, and retrieves the position in the [`Point` object](../point/index). |
 | [`write`](document_write) | Inserts or overwrites a string at the current cursor position. |
 | [`writeln`](document_writeln) | Inserts or overwrites a string and a newline character at the current cursor position. |
 

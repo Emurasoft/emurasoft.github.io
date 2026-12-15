@@ -18,7 +18,7 @@ document.Sort strColumns, flags, strLocale
 
 `strColumns`
 
-如果 CSV 文檔處于活動狀態，則指定一個字串，該字串包含基于 1 的列索引和按逗號分隔的標志的組合。該字串不能為空。
+如果使用中的文檔是 CSV 文檔，則指定一個字串，該字串包含基於 1 的欄索引和按逗號分隔的旗標的組合。該字串不能為空。
 
 語法：
 
@@ -55,8 +55,8 @@ option: 從下表中選擇一個排序選項：
 | --- | --- |
 | A+ | 按升序排列整行文字。 |
 | N- | 按降序排列整行中的數字。 |
-| 1>A+,3>N- | 按升序對第 1 列中的文字排序，然後按降序對第 3 列中的數字進行排序。 |
-| 1>A+,3>D-,2>W- | 按升序排列第 1 列中的文字，按降序排列第 3 列中的日期和時間，然後按字數對第 2 列中的字串進行降序排序。 |
+| 1>A+,3>N- | 按升序對第 1 欄中的文字排序，然後按降序對第 3 欄中的數字進行排序。 |
+| 1>A+,3>D-,2>W- | 按升序排列第 1 欄中的文字，按降序排列第 3 欄中的日期和時間，然後按字數對第 2 欄中的字串進行降序排序。 |
 
 `flags`
 
@@ -65,18 +65,18 @@ option: 從下表中選擇一個排序選項：
 |     |     |
 | --- | --- |
 | eeRemoveDuplicates | 如果還指定了 eeSortColumns，則刪除指定行中具有相同儲存格的欄。 |
-| eeSortBinaryComparison | 把一個更快的，忽略地區設定信息的二進位排序算法用於排序。 |
+| eeSortBinaryComparison | 把一個更快的，忽略地區設定資訊的二進位排序演算法用於排序。 |
 | eeSortColumns | 對欄進行排序。如果未指定，則該方法對行進行排序。strColumns 中只能指定一個鍵，並且不能指定 eeSortSelectionOnly。 |
 | eeSortDigitGrouping | 允許對數字進行數字分位。 |
-| eeSortDigitsAsNumbers | 即使按字母順序排序，數字也會作為序號被排序。 |
+| eeSortDigitsAsNumbers | 即使按字母順序排序，數字也按數字大小進行排序。開頭負號和開頭小數點不屬於數字。 |
 | eeSortGroupIdentical | 按出現次數對相同的字串進行群組。 |
 | eeSortIgnoreCase | 忽略大小寫。 |
 | eeSortIgnoreKanaType | 平假名和片假名字元相等。 |
-| eeSortIgnoreNonSpace | 忽略非空格字元。 |
+| eeSortIgnoreNonSpace | 忽略非間距字元。 |
 | eeSortIgnoreSymbols | 忽略符號。 |
 | eeSortIgnoreWidth | 忽略半形和全形字元之間的差別。 |
 | eeSortIgnorePrefix | 當用數字升序或數字降序命令時，排序時前導非數字字元會被忽略。 |
-| eeSortInspectNotSelOnly | 檢查整行即使存在垂直選擇或多重選擇時。如果指定了 strColumns 參數，則忽略此標志。 |
+| eeSortInspectNotSelOnly | 檢查整行即使存在垂直選擇或多重選擇時。如果指定了 strColumns 參數，則忽略此旗標。 |
 | eeSortLengthView | 當選擇按文字長度排序命令時，全形字元會被視為 2 個字元。 |
 | eeSortMoveCursor | 排序時，游標會移動到正確的位置。 |
 | eeSortRemoveEmpty | 如果還指定了 eeSortColumns，則刪除指定行中包含空儲存格的欄。 |
@@ -91,4 +91,4 @@ option: 從下表中選擇一個排序選項：
 
 ## 版本
 
-支持 EmEditor Professional 16.4 或之後的版本。
+支援 EmEditor Professional 16.4 或之後的版本。

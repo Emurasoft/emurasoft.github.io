@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.DeleteColumn( iColumn, [ iColumn2 ] );
+document.DeleteColumn( iColumn1, [ iColumn2 ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.DeleteColumn iColumn, [ iColumn2 ]
+document.DeleteColumn iColumn1, [ iColumn2 ]
 ```
 
 ## 參數
 
 `iColumn1`
 
-指定要刪除的第一欄。
+指定要刪除的第一欄。欄號從 1 開始。
 
 `iColumn2`
 
@@ -42,4 +42,4 @@ document.DeleteColumn 3, 5
 
 ## 版本
 
-支持 EmEditor Professional 21.0 或之後的版本。
+支援 EmEditor Professional 21.0 或之後的版本。

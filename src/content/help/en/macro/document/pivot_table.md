@@ -18,15 +18,15 @@ document.PivotTable iRow, iColumn, iValue, nFlags, strSortRow, nSortRowFlags, st
 
 `iRow`
 
-Specifies the index of the column of the CSV document to be extended to the rows in a new pivot table.
+Specifies the one-based index of the column of the CSV document to be extended to the rows in a new pivot table.
 
 `iColumn`
 
-Specifies the index of the column of the CSV document to be extended to the columns in a new pivot table.
+Specifies the one-based index of the column of the CSV document to be extended to the columns in a new pivot table.
 
 `iValue`
 
-Specifies the index of the column of the CSV document to be extended to the values in a new pivot table.
+Specifies the one-based index of the column of the CSV document to be extended to the values in a new pivot table.
 
 `nFlags`
 

@@ -18,7 +18,7 @@ nNewlineCode = document.NewlineCode
 
 `nNewlineCode`
 
-다음 값 중 하나를 지정합니다.
+다음 값 중 하나를 반환합니다.
 
 |     |     |
 | --- | --- |

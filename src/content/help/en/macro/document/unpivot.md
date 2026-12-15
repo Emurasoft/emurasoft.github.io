@@ -18,7 +18,7 @@ document.Unpivot strSelect, strAttrLabel, strValueLabel, nFooter
 
 `strSelect`
 
-Specifies the string to select which columns to be unpivot. Examples are "2-5", "3-", "1,3,5". If this parameter is empty or omitted, "2-" is implied.
+Specifies the string to select which columns to unpivot. Examples are "2-5", "3-", "1,3,5". If this parameter is empty or omitted, "2-" is implied.
 
 `strAttrLabel`
 

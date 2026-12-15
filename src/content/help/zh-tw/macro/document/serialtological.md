@@ -1,6 +1,6 @@
 # SerialToLogical 方法 (Document 對象)
 
-將串行位置轉換為邏輯坐標，并檢索在 [`Point` 對象](../point/index) 中的位置。
+將串行位置轉換為邏輯坐標，並檢索在 [`Point` 對象](../point/index) 中的位置。
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ Set point = document.SerialToLogical( nSerialPos )
 
 `nSerialPos`
 
-指定串行位置，它是從整個文字開頭的字元的基于一個索引。
+指定串行位置，它是從整個文字的開頭算起、從 1 開始的字元索引。
 
 ## 範例
 
@@ -40,4 +40,4 @@ y = point.y
 
 ## 版本
 
-支持 EmEditor Professional 17.0 或之後的版本。
+支援 EmEditor Professional 17.0 或之後的版本。

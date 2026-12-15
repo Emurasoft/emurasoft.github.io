@@ -5,20 +5,20 @@ CSV 모드에서 지정한 열을 이동하거나 복사합니다.
 ### \[JavaScript\]
 
 ```javascript
-document.MoveColumn( iColumn, iColumn2, iColumnTo [ , nFlags ] );
+document.MoveColumn( iColumn1, iColumn2, iColumnTo [ , nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.MoveColumn iColumn, iColumn2, iColumnTo [ , nFlags ]
+document.MoveColumn iColumn1, iColumn2, iColumnTo [ , nFlags ]
 ```
 
 ## 매개 변수
 
 `iColumn1`
 
-이동하거나 복사할 첫 번째 열을 지정합니다.
+이동하거나 복사할 첫 번째 열을 지정합니다. 열 번호는 1부터 시작합니다.
 
 `iColumn2`
 

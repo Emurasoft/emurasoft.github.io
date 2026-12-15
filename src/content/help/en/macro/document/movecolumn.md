@@ -5,20 +5,20 @@ Moves or copies specified columns in a CSV mode.
 ### \[JavaScript\]
 
 ```javascript
-document.MoveColumn( iColumn, iColumn2, iColumnTo [ , nFlags ] );
+document.MoveColumn( iColumn1, iColumn2, iColumnTo [ , nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.MoveColumn iColumn, iColumn2, iColumnTo [ , nFlags ]
+document.MoveColumn iColumn1, iColumn2, iColumnTo [ , nFlags ]
 ```
 
 ## Parameters
 
 `iColumn1`
 
-Specifies the first column to move or copy.
+Specifies the first column to move or copy. Column numbers start at 1.
 
 `iColumn2`
 
@@ -30,7 +30,7 @@ Specifies the column to move or copy the columns before.
 
 `nFlags`
 
-You can specify one the following values. If omitted, eeColumnMove is used.
+You can specify one of the following values. If omitted, eeColumnMove is used.
 
 | Value | Meaning |
 | --- | --- |

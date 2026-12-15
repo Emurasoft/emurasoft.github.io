@@ -18,7 +18,7 @@ document.InsertColumn iColumn, strInsert, strDelimiter, flags, yTop, yLines
 
 `iColumn`
 
-열의 인덱스를 지정합니다.
+열의 인덱스를 1부터 시작하는 값으로 지정합니다.
 
 `strInsert`
 
@@ -40,7 +40,7 @@ strInsert에 지정한 문자열을 구분할 구분 기호를 지정합니다. 
 
 `yTop`
 
-삽입할 첫 줄의 줄 번호를 지정합니다. 생략하면 첫 번째 줄이 지정됩니다.
+삽입할 첫 줄의 줄 번호를 1부터 시작하는 값으로 지정합니다. 0이거나 생략하면 첫 번째 줄이 지정됩니다.
 
 `yLines`
 

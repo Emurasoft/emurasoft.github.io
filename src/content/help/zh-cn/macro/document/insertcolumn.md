@@ -18,7 +18,7 @@ document.InsertColumn iColumn, strInsert, strDelimiter, flags, yTop, yLines
 
 `iColumn`
 
-指定列的索引。
+指定列的索引（从 1 开始）。
 
 `strInsert`
 
@@ -30,21 +30,21 @@ document.InsertColumn iColumn, strInsert, strDelimiter, flags, yTop, yLines
 
 `flags`
 
-指定下列值之一。
+指定下列值之一。如果省略，则指定 eeAutoQuote。
 
 |     |     |
 | --- | --- |
-| eeAutoQuote | 查看字符串是否包含分隔符，换行符，或引号，跳过这些字符，必要时添加引号。 |
+| eeAutoQuote | 检查字符串是否包含分隔符、换行符或引号，必要时对这些字符进行转义并添加引号。 |
 | eeDontQuote | 不做上述过程。 |
 | eeAlwaysQuote | 总是添加引号。 |
 
 `yTop`
 
-指定要插入的第一行的行号。如果省略，会默认为文件的首行。
+指定要插入的第一行的行号（从 1 开始）。如果为零或省略，则指定文档的第一行。
 
 `yLines`
 
-指定要插入的行的行数。如果为零或省略，则不指定限制。
+指定要插入的最大行数。如果为零或省略，则不指定限制。
 
 ## 示例
 

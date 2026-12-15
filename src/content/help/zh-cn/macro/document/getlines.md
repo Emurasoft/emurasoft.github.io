@@ -22,7 +22,7 @@ nLines = document.GetLines( [ nFlags ] )
 
 |     |     |
 | --- | --- |
-| eeGetLineView | 在视图中指定坐标。 |
+| eeGetLineView | 指定显示坐标。 |
 
 ## 版本
 

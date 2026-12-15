@@ -1,6 +1,6 @@
 # UnicodeSignature 屬性 (Document 對象)
 
-檢索或設置標志來表示 EmEditor 是否應添加 Unicode 簽名 (BOM) 當下次保存該文檔時。
+檢索或設定旗標來表示 EmEditor 是否應添加 Unicode 簽章 (BOM) 當下次儲存該文檔時。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ document.UnicodeSignature = bUnicodeSignature
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

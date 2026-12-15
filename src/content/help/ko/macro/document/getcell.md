@@ -18,11 +18,11 @@ str = document.GetCell( yLine, iColumn, flags )
 
 `yLine`
 
-검색할 텍스트의 줄 번호를 지정합니다.
+검색할 텍스트의 줄 번호를 1부터 시작하는 값으로 지정합니다.
 
 `iColumn`
 
-검색할 텍스트의 열 인덱스를 지정합니다.
+검색할 텍스트의 열 인덱스를 1부터 시작하는 값으로 지정합니다.
 
 `flags`
 
@@ -30,9 +30,9 @@ str = document.GetCell( yLine, iColumn, flags )
 
 |     |     |
 | --- | --- |
-| eeCellIncludeNone | 반환되는 텍스트에는 둘러싼 큰따옴표나 구분 기호가 포함되지 않을 수 있습니다. |
-| eeCellIncludeQuotes | 반환되는 텍스트에는 둘러싼 큰따옴표가 포함될 수 있지만 구분 기호는 포함되지 않습니다. |
-| eeCellIncludeQuotesAndDelimiter | 반환되는 텍스트에는 둘러싼 큰따옴표와 구분 기호가 포함될 수 있습니다. |
+| eeCellIncludeNone | 반환되는 텍스트에는 둘러싼 큰따옴표와 구분 기호가 포함되지 않습니다. |
+| eeCellIncludeQuotes | 반환되는 텍스트에는 둘러싼 큰따옴표(있는 경우)가 포함되지만 구분 기호는 포함되지 않습니다. |
+| eeCellIncludeQuotesAndDelimiter | 반환되는 텍스트에는 둘러싼 큰따옴표와 구분 기호(있는 경우)가 포함됩니다. |
 
 ## 버전
 

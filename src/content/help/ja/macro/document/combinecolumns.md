@@ -18,7 +18,7 @@ document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCom
 
 `iColumn1`
 
-結合する最初の列を指定します。
+結合する最初の列を指定します。列の番号は 1 から始まります。
 
 `iColumn2`
 
@@ -26,7 +26,7 @@ document.CombineColumns iColumn1, iColumn2, nFlags, strInsert, strSortType, nCom
 
 `nFlags`
 
-次の値のいずれかを指定することができます。
+次の値のいずれかを指定することができます。省略すると、eeColumnConcat が使用されます。
 
 | 値 | 意味 |
 | --- | --- |

@@ -64,7 +64,7 @@ Specifies a combination of the following values. If omitted, `eeFillDefault` wil
 
 `nIncrement`
 
-Specifies the number of increment for a series if only one cell is specified for the source range and if `eeFillSeries` is specified for the `nFlags` parameter. If omitted, 1 will be specified.
+Specifies the increment for a series if only one cell is specified for the source range and if `eeFillSeries` is specified for the `nFlags` parameter. If omitted, 1 will be specified.
 
 ## Return Values
 

@@ -1,6 +1,6 @@
 # ExtractColumns Method (Document Object)
 
-Extracts the specified columns of the CSV document.
+Extracts the specified columns of the CSV document into a new document.
 
 ### \[JavaScript\]
 

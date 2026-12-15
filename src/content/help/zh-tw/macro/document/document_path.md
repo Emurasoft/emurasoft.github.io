@@ -1,6 +1,6 @@
 # Path 屬性 (Document 對象)
 
-僅檢索當前文檔的路徑，不檢索路徑。
+檢索不帶檔案名稱的文檔路徑。
 
 ### \[JavaScript\]
 
@@ -14,7 +14,7 @@ strPath = document.Path;
 strPath = document.Path
 ```
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -30,4 +30,4 @@ alert document.Path
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

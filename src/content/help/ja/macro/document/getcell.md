@@ -18,11 +18,11 @@ str = document.GetCell( yLine, iColumn, flags )
 
 `yLine`
 
-取得するテキストの行番号を指定します。
+取得するテキストの行番号を 1 を基底とする値で指定します。
 
 `iColumn`
 
-取得するテキストの列のインデックスを指定します。
+取得するテキストの列のインデックスを 1 を基底とする値で指定します。
 
 `flags`
 
@@ -31,7 +31,7 @@ str = document.GetCell( yLine, iColumn, flags )
 |     |     |
 | --- | --- |
 | eeCellIncludeNone | 出力テキストには囲む2重引用符も区切り文字列も含まれません。 |
-| eeCellIncludeQuotes | 出力テキストには囲む2重引用符が含まれますが、区切り文字列も含まれません。 |
+| eeCellIncludeQuotes | 出力テキストには囲む2重引用符が含まれますが、区切り文字列は含まれません。 |
 | eeCellIncludeQuotesAndDelimiter | 出力テキストには囲む2重引用符も区切り文字列も含まれます。 |
 
 ## バージョン
