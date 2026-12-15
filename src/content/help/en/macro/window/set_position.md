@@ -32,6 +32,10 @@ Specifies the width of the window, in pixels.
 
 Specifies the height of the window, in pixels.
 
+## Remarks
+
+The position is in screen coordinates. For a child window, it is relative to the client area of the parent window.
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

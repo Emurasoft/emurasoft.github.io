@@ -1,6 +1,6 @@
 # DroppedFiles 屬性 (Window 對象)
 
-返回 [`DroppedFiles` 對象](../dropped_files/index)。
+返回 [`DroppedFiles` 集合](../dropped_files/index)。
 
 ### \[JavaScript\]
 
@@ -16,4 +16,4 @@ Set obj = DroppedFiles
 
 ## 版本
 
-支持 EmEditor 8.00 或之後的版本。
+支援 EmEditor 8.00 或之後的版本。

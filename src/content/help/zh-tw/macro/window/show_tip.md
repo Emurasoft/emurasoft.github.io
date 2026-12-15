@@ -18,7 +18,7 @@ ShowTip strTip, flags
 
 `strTip`
 
-指定要在工具提示中顯示的文字。文字長度不能超過 3,999 個字元。該字串可包含以這種格式指定的可點擊文字："\<a href="url"\>可點擊文字\</a\>"。
+指定要在工具提示中顯示的文字。文字長度不能超過 3,999 個字元。該字串可包含以這種格式指定的可點選文字："\<a href="url"\>可點選文字\</a\>"。
 
 `flags`
 
@@ -26,11 +26,11 @@ ShowTip strTip, flags
 
 |     |     |
 | --- | --- |
-| eeShowTipActiveString | 在游標懸停的主動字串處顯示工具提示。 |
+| eeShowTipActiveString | 在滑鼠指標懸停的使用中字串處顯示工具提示。 |
 | eeShowTipCurrentCaret | 在插入符號位置顯示工具提示。 |
-| eeShowTipCurrentMouse | 在游標指針位置顯示工具提示。 |
+| eeShowTipCurrentMouse | 在滑鼠指標位置顯示工具提示。 |
 | eeShowTipHide | 如果已經顯示，隱藏工具提示。 |
 
 ## 版本
 
-支持 EmEditor 16.9 或之後的版本。
+支援 EmEditor 16.9 或之後的版本。

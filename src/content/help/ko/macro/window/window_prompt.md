@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-strAnswer = prompt( strMessage, strDefault, flags );
+strAnswer = prompt( strMessage, strDefault[, flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-strAnswer = prompt( strMessage, strDefault, flags )
+strAnswer = prompt( strMessage, strDefault[, flags] )
 ```
 
 ## 매개 변수
@@ -39,4 +39,4 @@ strAnswer = prompt( strMessage, strDefault, flags )
 
 ## 버전
 
-EmEditor Professional 버전 4.00 이상에서 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다. `flags` 매개 변수는 버전 20.3에서 추가되었습니다.

@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-alert( strMessage, strMessage2 );
+alert( strMessage[, strMessage2] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-alert strMessage, strMessage2
+alert strMessage[, strMessage2]
 ```
 
 ## 매개 변수
@@ -30,4 +30,4 @@ alert strMessage, strMessage2
 
 ## 버전
 
-EmEditor Professional 버전 4.00 이상에서 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다. `strMessage2` 매개 변수는 버전 20.2에서 추가되었습니다.

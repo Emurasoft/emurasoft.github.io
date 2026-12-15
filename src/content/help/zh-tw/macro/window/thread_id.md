@@ -1,6 +1,6 @@
 # ThreadID 屬性 (Window 對象)
 
-返回創建視窗的線程的標識符。
+返回建立視窗的執行緒的識別碼。
 
 ### \[JavaScript\]
 
@@ -16,4 +16,4 @@ id = wnd.ThreadID
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

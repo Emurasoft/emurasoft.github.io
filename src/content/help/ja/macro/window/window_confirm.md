@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-bAnswer = confirm( strQuestion, strMessage2 );
+bAnswer = confirm( strQuestion[, strMessage2] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-bAnswer = confirm( strQuestion, strMessage2 )
+bAnswer = confirm( strQuestion[, strMessage2] )
 ```
 
 ## パラメーター
@@ -34,4 +34,4 @@ bAnswer = confirm( strQuestion, strMessage2 )
 
 ## バージョン
 
-EmEditor Professional Version 4.00 以上で利用できます。
+EmEditor Professional Version 4.00 以上で利用できます。`strMessage2` パラメーターは Version 20.2 で追加されました。

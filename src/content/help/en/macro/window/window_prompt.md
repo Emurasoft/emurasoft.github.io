@@ -5,13 +5,13 @@ Displays a dialog box to enter a string.
 ### \[JavaScript\]
 
 ```javascript
-strAnswer = prompt( strMessage, strDefault, flags );
+strAnswer = prompt( strMessage, strDefault[, flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-strAnswer = prompt( strMessage, strDefault, flags )
+strAnswer = prompt( strMessage, strDefault[, flags] )
 ```
 
 ## Parameters
@@ -26,7 +26,7 @@ Specifies a default string to be displayed in the text box.
 
 `flags`
 
-Optional. Specifies one of following values. If omitted, 0 is specified.
+Optional. Specifies one of the following values. If omitted, 0 is specified.
 
 |     |     |
 | --- | --- |
@@ -40,4 +40,4 @@ selected, or an empty string if the Cancel button is selected.
 
 ## Version
 
-Supported on EmEditor Professional Version 4.00 or later.
+Supported on EmEditor Professional Version 4.00 or later. The `flags` parameter was added in Version 20.3.

@@ -5,13 +5,13 @@ Displays a message in a simple dialog box with the OK button.
 ### \[JavaScript\]
 
 ```javascript
-alert( strMessage, strMessage2 );
+alert( strMessage[, strMessage2] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-alert strMessage, strMessage2
+alert strMessage[, strMessage2]
 ```
 
 ## Parameters
@@ -30,4 +30,4 @@ The dialog box has a **Stop Macro** check box. If the user selects it, the macro
 
 ## Version
 
-Supported on EmEditor Professional Version 4.00 or later.
+Supported on EmEditor Professional Version 4.00 or later. The `strMessage2` parameter was added in Version 20.2.

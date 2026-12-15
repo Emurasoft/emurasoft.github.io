@@ -1,6 +1,6 @@
 # DiscardUndo 属性 (Window 对象)
 
-返回标志来表示 EmEditor 要是否丢弃撤消信息以提高替换、插入或删除的速度。
+返回或设置 EmEditor 是否丢弃撤消信息以提高替换、插入或删除的速度。
 
 ### \[JavaScript\]
 
@@ -15,6 +15,10 @@ DiscardUndo = b;
 b = DiscardUndo
 DiscardUndo = b
 ```
+
+## 备注
+
+宏结束时，此属性会重置为 false。如果 Window 对象不是 EmEditor 窗口，则会发生错误。
 
 ## 版本
 

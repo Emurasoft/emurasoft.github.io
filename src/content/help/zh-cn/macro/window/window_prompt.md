@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-strAnswer = prompt( strMessage, strDefault, flags );
+strAnswer = prompt( strMessage, strDefault[, flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-strAnswer = prompt( strMessage, strDefault, flags )
+strAnswer = prompt( strMessage, strDefault[, flags] )
 ```
 
 ## 参数
@@ -35,8 +35,8 @@ strAnswer = prompt( strMessage, strDefault, flags )
 
 ## 返回值
 
-在文本框中返回用户输入的字符串如果选择了「OK」按钮，或者返回一个空字符串如果选择了「Cancel」。
+如果选择 **确定** 按钮，则返回用户在文本框中输入的字符串；如果选择 **取消** 按钮，则返回空字符串。
 
 ## 版本
 
-支持 EmEditor 4.00 或之后的版本。
+支持 EmEditor 4.00 或之后的版本。`flags` 参数是在版本 20.3 中添加的。

@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-bAnswer = confirm( strQuestion, strMessage2 );
+bAnswer = confirm( strQuestion[, strMessage2] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-bAnswer = confirm( strQuestion, strMessage2 )
+bAnswer = confirm( strQuestion[, strMessage2] )
 ```
 
 ## 매개 변수
@@ -34,4 +34,4 @@ bAnswer = confirm( strQuestion, strMessage2 )
 
 ## 버전
 
-EmEditor Professional 버전 4.00 이상에서 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다. `strMessage2` 매개 변수는 버전 20.2에서 추가되었습니다.

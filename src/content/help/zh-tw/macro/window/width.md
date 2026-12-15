@@ -1,6 +1,6 @@
 # Width 屬性 (Window 對象)
 
-返回或設置視窗的寬度。
+返回或設定視窗的寬度。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ wnd.Width = width
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

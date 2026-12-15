@@ -14,6 +14,10 @@ str = wnd.Caption;
 str = wnd.Caption
 ```
 
+## 備註
+
+此屬性最多返回 259 個字元。
+
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

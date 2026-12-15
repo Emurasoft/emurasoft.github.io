@@ -16,4 +16,4 @@ Set obj = Interface
 
 ## 版本
 
-支持 EmEditor 9.00 或之後的版本。
+支援 EmEditor 9.00 或之後的版本。

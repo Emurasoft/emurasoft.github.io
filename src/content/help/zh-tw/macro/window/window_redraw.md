@@ -16,6 +16,10 @@ b = Redraw
 Redraw = b
 ```
 
+## 備註
+
+如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
+
 ## 版本
 
-支持 EmEditor 5.00 或之後的版本。
+支援 EmEditor 5.00 或之後的版本。

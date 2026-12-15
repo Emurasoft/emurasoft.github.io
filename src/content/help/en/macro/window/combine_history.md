@@ -1,6 +1,6 @@
 # CombineHistory Property (Window Object)
 
-Specifies the undo/redo history to be combined or not combined.
+Returns or sets whether the undo/redo history is combined.
 
 ### \[JavaScript\]
 
@@ -15,6 +15,10 @@ CombineHistory = b;
 b = CombineHistory
 CombineHistory = b
 ```
+
+## Remarks
+
+This property is set to false when the macro ends. An error occurs if the Window object is not the EmEditor window.
 
 ## Examples
 

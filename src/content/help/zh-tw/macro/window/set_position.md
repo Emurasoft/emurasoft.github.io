@@ -1,6 +1,6 @@
 # SetPosition 方法 (Window 對象)
 
-設置視窗的大小和位置。
+設定視窗的大小和位置。
 
 ### \[JavaScript\]
 
@@ -32,6 +32,10 @@ wnd.SetPosition x, y, width, height
 
 以像素為單位指定視窗的高度。
 
+## 備註
+
+位置採用螢幕坐標。對於子視窗，位置相對於父視窗的工作區。
+
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

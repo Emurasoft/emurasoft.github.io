@@ -14,6 +14,10 @@ str = wnd.Caption;
 str = wnd.Caption
 ```
 
+## 참고
+
+이 속성은 최대 259자를 반환합니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

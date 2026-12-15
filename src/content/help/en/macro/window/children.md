@@ -14,6 +14,10 @@ wnds = wnd.Children;
 Set wnds = wnd.Children
 ```
 
+## Remarks
+
+The collection includes all descendant windows, not only the direct child windows.
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

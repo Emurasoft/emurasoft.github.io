@@ -1,6 +1,6 @@
 # Visible 屬性 (Window 對象)
 
-返回是否視窗可見。
+返回視窗是否可見。
 
 ### \[JavaScript\]
 
@@ -16,4 +16,4 @@ b = wnd.Visible
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

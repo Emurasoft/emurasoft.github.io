@@ -14,6 +14,10 @@ wnds = wnd.Children;
 Set wnds = wnd.Children
 ```
 
+## 解説
+
+このコレクションには、直接の子ウィンドウだけでなく、すべての子孫ウィンドウが含まれます。
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

@@ -2,16 +2,16 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`Caption`](caption) | 返回窗口的描述文字。 |
-| [`Children`](children) | 返回代表子窗口的 Windows 集合。. |
+| [`Children`](children) | 返回代表子窗口的 Windows 集合。 |
 | [`ClassName`](class_name) | 返回窗口的类名。 |
 | [`clipboardData`](clipboarddata) | 返回 clipboardData 对象。 |
-| [`CombineHistory`](combine_history) | 指定要不要合并撤消/重做记录。 |
-| [`DiscardUndo`](discard_undo) | 返回标志来表示 EmEditor 要是否丢弃撤消信息以提高替换、插入或删除的速度。 |
+| [`CombineHistory`](combine_history) | 返回或设置是否合并撤消/重做记录。 |
+| [`DiscardUndo`](discard_undo) | 返回或设置 EmEditor 是否丢弃撤消信息以提高替换、插入或删除的速度。 |
 | [`document`](window_document) | 返回 Document 对象。 |
-| [`DroppedFiles`](droppedfiles) | 返回 DroppedFiles 对象。 |
+| [`DroppedFiles`](droppedfiles) | 返回 DroppedFiles 集合。 |
 | [`editor`](window_editor) | 返回 Editor 对象。 |
 | [`Enabled`](enabled) | 返回是否窗口启用了鼠标和键盘输入。 |
 | [`ExStyle`](exstyle) | 返回指定窗口的扩展样式。 |
@@ -26,11 +26,11 @@
 | [`Redraw`](window_redraw) | 在 EmEditor 中允许或禁止重绘变更。 |
 | [`ScriptFullName`](scriptfullname) | 检索当前运行的宏文件的完整路径以及文件名称。 |
 | [`ScriptName`](scriptname) | 仅检索当前运行的宏文件的文件名。 |
-| [`Style`](style) | 返回指定窗口的样式。 |
 | [`scrollX`](window_scrollx) | 返回或设置滚动栏的水平位置。 |
 | [`scrollY`](window_scrolly) | 返回或设置滚动栏的垂直位置。 |
 | [`shell`](shell) | 返回 Shell 对象。 |
 | [`status`](window_status) | 检索或设置在状态栏上显示的一个字符串。 |
+| [`Style`](style) | 返回指定窗口的样式。 |
 | [`ThreadID`](thread_id) | 返回创建窗口的线程的标识符。 |
 | [`Top`](top) | 以像素为单位返回或设置指定窗口的垂直位置。 |
 | [`Valid`](valid) | 返回是否窗口句柄还有效。 |
@@ -40,11 +40,11 @@
 
 ## 方法
 
-|     |     |
+| 方法 | 说明 |
 | --- | --- |
-| [`alert`](window_alert) | 在一个简单的对话框中显示一条消息和「OK」按钮。 |
+| [`alert`](window_alert) | 在一个简单的对话框中显示一条消息和 **确定** 按钮。 |
 | [`close`](window_close) | 关闭窗口。 |
-| [`confirm`](window_confirm) | 在一个简单的对话框内显示一条消息以及「OK」和「Cancel」按钮。 |
+| [`confirm`](window_confirm) | 在一个简单的对话框中显示一条消息以及 **确定** 和 **取消** 按钮。 |
 | [`CreatePopupMenu`](createpopupmenu) | 创建一个弹出菜单。 |
 | [`FindWindow`](find_window) | 通过类名和/或一个窗口标题查找子 Window 对象。 |
 | [`FindWindowByID`](find_window_by_id) | 通过窗口标识符查找子 Window 对象。 |

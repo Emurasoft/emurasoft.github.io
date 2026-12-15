@@ -1,17 +1,17 @@
 # confirm 方法 (Window 對象)
 
-在一個簡單的對話方塊內顯示一條消息以及「OK」和「Cancel」按鈕。
+在一個簡單的對話方塊中顯示一條消息以及 **確定** 和 **取消** 按鈕。
 
 ### \[JavaScript\]
 
 ```javascript
-bAnswer = confirm( strQuestion, strMessage2 );
+bAnswer = confirm( strQuestion[, strMessage2] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-bAnswer = confirm( strQuestion, strMessage2 )
+bAnswer = confirm( strQuestion[, strMessage2] )
 ```
 
 ## 參數
@@ -22,11 +22,11 @@ bAnswer = confirm( strQuestion, strMessage2 )
 
 `strMessage2`
 
-可選項。指定要在第一條消息下方顯示的額外的消息。
+選用。指定要在第一條消息下方顯示的額外的消息。
 
 ## 返回值
 
-返回 true 如果選擇「OK」按鈕，或者返回 false 如果選擇「Cancel」按鈕。
+如果選擇 **確定** 按鈕，則返回 true；如果選擇 **取消** 按鈕，則返回 false。
 
 ## 備註
 
@@ -34,4 +34,4 @@ bAnswer = confirm( strQuestion, strMessage2 )
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。`strMessage2` 參數是在版本 20.2 中新增的。

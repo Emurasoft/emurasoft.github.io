@@ -1,6 +1,6 @@
 # DiscardUndo Property (Window Object)
 
-Returns the flag to indicate whether EmEditor discards undo information to improve the speed of replace, insert or delete.
+Returns or sets whether EmEditor discards undo information to improve the speed of replace, insert or delete.
 
 ### \[JavaScript\]
 
@@ -15,6 +15,10 @@ DiscardUndo = b;
 b = DiscardUndo
 DiscardUndo = b
 ```
+
+## Remarks
+
+This property is set to false when the macro ends. An error occurs if the Window object is not the EmEditor window.
 
 ## Version
 

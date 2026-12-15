@@ -2,16 +2,16 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Caption`](caption) | Returns the caption text for the window. |
 | [`Children`](children) | Returns the Windows collection that represents child windows. |
 | [`ClassName`](class_name) | Returns the class name for the window. |
 | [`clipboardData`](clipboarddata) | Returns the clipboardData Object. |
-| [`CombineHistory`](combine_history) | Specifies the undo/redo history to be combined or not combined. |
-| [`DiscardUndo`](discard_undo) | Returns the flag to indicate whether EmEditor discards undo information to improve the speed of replace, insert or delete. |
+| [`CombineHistory`](combine_history) | Returns or sets whether the undo/redo history is combined. |
+| [`DiscardUndo`](discard_undo) | Returns or sets whether EmEditor discards undo information to improve the speed of replace, insert or delete. |
 | [`document`](window_document) | Returns the Document Object. |
-| [`DroppedFiles`](droppedfiles) | Returns the DroppedFiles Object. |
+| [`DroppedFiles`](droppedfiles) | Returns the DroppedFiles Collection. |
 | [`editor`](window_editor) | Returns the Editor Object. |
 | [`Enabled`](enabled) | Returns whether the window is enabled for mouse and keyboard input. |
 | [`ExStyle`](exstyle) | Returns the extended styles of the specified window. |
@@ -26,11 +26,11 @@
 | [`Redraw`](window_redraw) | Allows changes in EmEditor to be redrawn or prevents changes in EmEditor from being redrawn. |
 | [`ScriptFullName`](scriptfullname) | Retrieves the complete path and file name of the currently running macro file. |
 | [`ScriptName`](scriptname) | Retrieves only the file name of the currently running macro file. |
-| [`Style`](style) | Returns the styles of the specified window. |
 | [`scrollX`](window_scrollx) | Returns or sets the horizontal position of the scroll bar. |
 | [`scrollY`](window_scrolly) | Returns or sets the vertical position of the scroll bar. |
 | [`shell`](shell) | Returns the Shell Object. |
 | [`status`](window_status) | Retrieves or sets a string displayed on the status bar. |
+| [`Style`](style) | Returns the styles of the specified window. |
 | [`ThreadID`](thread_id) | Returns the identifier of the thread that created the window. |
 | [`Top`](top) | Returns or sets the vertical position of the specified window, in pixels. |
 | [`Valid`](valid) | Returns whether the window handle is valid. |
@@ -40,7 +40,7 @@
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`alert`](window_alert) | Displays a message in a simple dialog box with the OK button. |
 | [`close`](window_close) | Closes the window. |
@@ -54,7 +54,7 @@
 | [`scrollBy`](window_scrollby) | Scrolls the window by the specified relative amount. |
 | [`scrollTo`](window_scrollto) | Scrolls the window to the specified position. |
 | [`SetFocus`](set_focus) | Sets the keyboard focus to the window. |
-| [`SetForeground`](set_foreground) | Brings the window to foreground. |
+| [`SetForeground`](set_foreground) | Brings the window to the foreground. |
 | [`SetPosition`](set_position) | Sets the size and position of the window. |
 | [`ShowTip`](show_tip) | Displays a tooltip. |
 | [`Sleep`](window_sleep) | Pauses the macro execution for the specified time in milliseconds. |

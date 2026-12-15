@@ -14,6 +14,10 @@ print();
 print
 ```
 
+## 備註
+
+如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
+
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

@@ -1,6 +1,6 @@
 # SetForeground Method (Window Object)
 
-Brings the window to foreground.
+Brings the window to the foreground.
 
 ### \[JavaScript\]
 

@@ -1,6 +1,6 @@
 # CombineHistory プロパティ (Window オブジェクト)
 
-元に戻す/やり直しの履歴を組み合わせるかどうかを指定します。
+元に戻す/やり直しの履歴を組み合わせるかどうかを取得、または設定します。
 
 ### \[JavaScript\]
 
@@ -15,6 +15,10 @@ CombineHistory = b;
 b = CombineHistory
 CombineHistory = b
 ```
+
+## 解説
+
+このプロパティは、マクロが終了すると false に戻ります。Window オブジェクトが EmEditor のウィンドウでない場合は、エラーが発生します。
 
 ## 例
 

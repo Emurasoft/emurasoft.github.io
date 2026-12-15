@@ -18,11 +18,15 @@ scrollTo x, y
 
 `x`
 
-Specifies a horizontal position to scroll to in columns.
+Specifies a horizontal position to scroll to in columns. The position is one-based.
 
 `y`
 
-Specifies a vertical position to scroll to in lines.
+Specifies a vertical position to scroll to in lines. The position is one-based.
+
+## Remarks
+
+An error occurs if the Window object is not the EmEditor window.
 
 ## Version
 

@@ -1,6 +1,6 @@
-# Shell オブジェクト (Window オブジェクト)
+# shell プロパティ (Window オブジェクト)
 
-現在開いている [Shell オブジェクト](../shell/index) を返します。
+[Shell オブジェクト](../shell/index) を返します。
 
 ### \[JavaScript\]
 

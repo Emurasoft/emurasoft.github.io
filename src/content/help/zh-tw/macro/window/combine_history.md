@@ -1,6 +1,6 @@
 # CombineHistory 屬性 (Window 對象)
 
-指定要不要合併復原/重做記錄。
+返回或設定是否合併復原/重做記錄。
 
 ### \[JavaScript\]
 
@@ -15,6 +15,10 @@ CombineHistory = b;
 b = CombineHistory
 CombineHistory = b
 ```
+
+## 備註
+
+巨集結束時，此屬性會重設為 false。如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
 
 ## 範例
 
@@ -38,4 +42,4 @@ CombineHistory = False
 
 ## 版本
 
-支持 EmEditor Professional 15.5 或之後的版本。
+支援 EmEditor Professional 15.5 或之後的版本。

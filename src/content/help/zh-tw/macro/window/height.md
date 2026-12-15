@@ -1,6 +1,6 @@
 # Height 屬性 (Window 對象)
 
-返回或設置視窗高度。
+返回或設定視窗高度。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ wnd.Height = height
 
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

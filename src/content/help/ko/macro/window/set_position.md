@@ -32,6 +32,10 @@ wnd.SetPosition x, y, width, height
 
 창의 높이를 픽셀 단위로 지정합니다.
 
+## 참고
+
+위치는 화면 좌표입니다. 자식 창의 경우 부모 창의 클라이언트 영역을 기준으로 합니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

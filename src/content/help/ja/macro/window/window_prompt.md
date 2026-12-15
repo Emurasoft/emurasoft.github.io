@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-strAnswer = prompt( strMessage, strDefault, flags );
+strAnswer = prompt( strMessage, strDefault[, flags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-strAnswer = prompt( strMessage, strDefault, flags )
+strAnswer = prompt( strMessage, strDefault[, flags] )
 ```
 
 ## パラメーター
@@ -39,4 +39,4 @@ strAnswer = prompt( strMessage, strDefault, flags )
 
 ## バージョン
 
-EmEditor Professional Version 4.00 以上で利用できます。
+EmEditor Professional Version 4.00 以上で利用できます。`flags` パラメーターは Version 20.3 で追加されました。

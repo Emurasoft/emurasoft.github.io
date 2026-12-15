@@ -14,6 +14,10 @@ wnds = wnd.Children;
 Set wnds = wnd.Children
 ```
 
+## 備註
+
+該集合包含所有子系視窗，而不僅是直接子視窗。
+
 ## 版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

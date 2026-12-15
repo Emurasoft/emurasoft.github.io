@@ -2,16 +2,16 @@
 
 ## 속성
 
-|     |     |
+| 속성 | 설명 |
 | --- | --- |
 | [`Caption`](caption) | 창의 캡션 텍스트를 반환합니다. |
 | [`Children`](children) | 자식 창을 나타내는 Windows 컬렉션을 반환합니다. |
 | [`ClassName`](class_name) | 창의 클래스 이름을 반환합니다. |
 | [`clipboardData`](clipboarddata) | clipboardData 개체를 반환합니다. |
-| [`CombineHistory`](combine_history) | 실행 취소/다시 실행 기록을 결합할지 여부를 지정합니다. |
-| [`DiscardUndo`](discard_undo) | 바꾸기, 삽입 또는 삭제의 속도를 높이기 위해 EmEditor가 실행 취소 정보를 버리는지 여부를 나타내는 플래그를 반환합니다. |
+| [`CombineHistory`](combine_history) | 실행 취소/다시 실행 기록을 결합할지 여부를 반환하거나 설정합니다. |
+| [`DiscardUndo`](discard_undo) | 바꾸기, 삽입 또는 삭제의 속도를 높이기 위해 EmEditor가 실행 취소 정보를 버리는지 여부를 반환하거나 설정합니다. |
 | [`document`](window_document) | Document 개체를 반환합니다. |
-| [`DroppedFiles`](droppedfiles) | DroppedFiles 개체를 반환합니다. |
+| [`DroppedFiles`](droppedfiles) | DroppedFiles 컬렉션을 반환합니다. |
 | [`editor`](window_editor) | Editor 개체를 반환합니다. |
 | [`Enabled`](enabled) | 창에서 마우스 및 키보드 입력이 사용 가능한지 여부를 반환합니다. |
 | [`ExStyle`](exstyle) | 지정한 창의 확장 스타일을 반환합니다. |
@@ -26,11 +26,11 @@
 | [`Redraw`](window_redraw) | EmEditor의 변경 내용을 다시 그리도록 허용하거나 다시 그리지 않도록 합니다. |
 | [`ScriptFullName`](scriptfullname) | 현재 실행 중인 매크로 파일의 전체 경로와 파일 이름을 검색합니다. |
 | [`ScriptName`](scriptname) | 현재 실행 중인 매크로 파일의 파일 이름만 검색합니다. |
-| [`Style`](style) | 지정한 창의 스타일을 반환합니다. |
 | [`scrollX`](window_scrollx) | 스크롤 막대의 가로 위치를 반환하거나 설정합니다. |
 | [`scrollY`](window_scrolly) | 스크롤 막대의 세로 위치를 반환하거나 설정합니다. |
 | [`shell`](shell) | Shell 개체를 반환합니다. |
 | [`status`](window_status) | 상태 표시줄에 표시되는 문자열을 검색하거나 설정합니다. |
+| [`Style`](style) | 지정한 창의 스타일을 반환합니다. |
 | [`ThreadID`](thread_id) | 창을 만든 스레드의 식별자를 반환합니다. |
 | [`Top`](top) | 지정한 창의 세로 위치를 픽셀 단위로 반환하거나 설정합니다. |
 | [`Valid`](valid) | 창 핸들이 유효한지 여부를 반환합니다. |
@@ -40,7 +40,7 @@
 
 ## 메서드
 
-|     |     |
+| 메서드 | 설명 |
 | --- | --- |
 | [`alert`](window_alert) | 확인 버튼이 있는 간단한 대화 상자에 메시지를 표시합니다. |
 | [`close`](window_close) | 창을 닫습니다. |
