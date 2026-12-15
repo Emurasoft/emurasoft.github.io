@@ -33,7 +33,7 @@ interface HomeCase {
 const HOMES: HomeCase[] = [
 	{ lang: 'en', heading: 'EmEditor Help' },
 	{ lang: 'ja', heading: 'EmEditor ヘルプ' },
-	{ lang: 'ko', heading: '엠에디터 도움말' },
+	{ lang: 'ko', heading: 'EmEditor 도움말' },
 	{ lang: 'zh-cn', heading: 'EmEditor 帮助' },
 	{ lang: 'zh-tw', heading: 'EmEditor 說明' },
 ];
