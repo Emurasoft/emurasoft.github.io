@@ -4,7 +4,7 @@
 
 |     |     |
 | --- | --- |
-| [List](list) | [KeyboardList コレクション](../keyboard_list/index) を取得します。 |
+| [`List`](list) | [KeyboardList コレクション](../keyboard_list/index) を取得します。 |
 
 ## バージョン
 

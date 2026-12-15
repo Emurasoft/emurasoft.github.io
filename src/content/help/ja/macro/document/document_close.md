@@ -1,4 +1,4 @@
-# close メソッド (Document オブジェクト)
+# Close メソッド (Document オブジェクト)
 
 文書を閉じます。
 

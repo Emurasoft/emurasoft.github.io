@@ -4,9 +4,9 @@
 
 |  |  |
 | --- | --- |
-| [Command](command) | 명령 ID를 지정합니다. |
-| [Flags](flags) | 개체의 플래그를 지정합니다. |
-| [Key](key) | 개체의 키를 지정합니다. |
+| [`Command`](command) | 명령 ID를 지정합니다. |
+| [`Flags`](flags) | 개체의 플래그를 지정합니다. |
+| [`Key`](key) | 개체의 키를 지정합니다. |
 
 ## 버전
 

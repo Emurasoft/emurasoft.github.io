@@ -4,18 +4,18 @@
 
 |     |     |
 | --- | --- |
-| [CharacterRanges](character_ranges) | [CharacterRanges コレクション](../character_ranges/index) を設定または取得します。 |
-| [Flags](flags) | 正規表現エンジンの種類を設定または取得します。 |
-| [MaxEditDistance](max_edit_distance) | 最大編集距離を設定または取得します。 |
-| [Percent](percent) | 類似性をパーセントで設定または取得します。 |
+| [`CharacterRanges`](character_ranges) | [CharacterRanges コレクション](../character_ranges/index) を設定または取得します。 |
+| [`Flags`](flags) | 正規表現エンジンの種類を設定または取得します。 |
+| [`MaxEditDistance`](max_edit_distance) | 最大編集距離を設定または取得します。 |
+| [`Percent`](percent) | 類似性をパーセントで設定または取得します。 |
 
 ## メソッド
 
 |     |     |
 | --- | --- |
-| [Load](load) | あいまい一致のオプションをアプリのデータ フォルダーからロードします。 |
-| [Reset](reset) | あいまい一致のオプションを既定値にリセットします。 |
-| [Save](save) | あいまい一致のオプションをアプリのデータ フォルダーに保存します。 |
+| [`Load`](load) | あいまい一致のオプションをアプリのデータ フォルダーからロードします。 |
+| [`Reset`](reset) | あいまい一致のオプションを既定値にリセットします。 |
+| [`Save`](save) | あいまい一致のオプションをアプリのデータ フォルダーに保存します。 |
 
 ## バージョン
 

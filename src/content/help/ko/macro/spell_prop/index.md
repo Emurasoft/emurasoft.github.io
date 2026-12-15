@@ -4,17 +4,17 @@
 
 |  |  |
 | --- | --- |
-| [Enabled](enabled) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **맞춤법 확인** 체크 박스에 해당합니다. |
-| [CamelCase](camelcase) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **CamelCase 지원** 체크 박스에 해당합니다. |
-| [Quote](quote) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **인용줄** 체크 박스에 해당합니다. |
-| [SingleQuotes](singlequotes) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **작은따옴표로 묶인 문자열** 체크 박스에 해당합니다. |
-| [DoubleQuotes](doublequotes) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **큰따옴표로 묶인 문자열** 체크 박스에 해당합니다. |
-| [Comment](comment) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **주석** 체크 박스에 해당합니다. |
-| [Script](script) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **스크립트** 체크 박스에 해당합니다. |
-| [InTag](intag) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **태그** 체크 박스에 해당합니다. |
-| [Highlight](highlight) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **강조 표시** 체크 박스에 해당합니다. |
-| [Hyperlink](hyperlink) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **하이퍼링크** 체크 박스에 해당합니다. |
-| [Rest](rest) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **지정되지 않은 텍스트** 체크 박스에 해당합니다. |
+| [`Enabled`](enabled) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **맞춤법 확인** 체크 박스에 해당합니다. |
+| [`CamelCase`](camelcase) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **CamelCase 지원** 체크 박스에 해당합니다. |
+| [`Quote`](quote) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **인용줄** 체크 박스에 해당합니다. |
+| [`SingleQuotes`](singlequotes) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **작은따옴표로 묶인 문자열** 체크 박스에 해당합니다. |
+| [`DoubleQuotes`](doublequotes) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **큰따옴표로 묶인 문자열** 체크 박스에 해당합니다. |
+| [`Comment`](comment) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **주석** 체크 박스에 해당합니다. |
+| [`Script`](script) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **스크립트** 체크 박스에 해당합니다. |
+| [`InTag`](intag) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **태그** 체크 박스에 해당합니다. |
+| [`Highlight`](highlight) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **강조 표시** 체크 박스에 해당합니다. |
+| [`Hyperlink`](hyperlink) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **하이퍼링크** 체크 박스에 해당합니다. |
+| [`Rest`](rest) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **지정되지 않은 텍스트** 체크 박스에 해당합니다. |
 
 ## 버전
 

@@ -6,8 +6,8 @@ Documents コレクションは、フレーム ウィンドウに表示されて
 
 |     |     |
 | --- | --- |
-| [Count](documents_count) | 文書の数を取得します。 |
-| [Item](documents_item) | 指定するインデックスの文書の Document オブジェクトを取得します。 |
+| [`Count`](documents_count) | 文書の数を取得します。 |
+| [`Item`](documents_item) | 指定するインデックスの文書の Document オブジェクトを取得します。 |
 
 ## 例
 

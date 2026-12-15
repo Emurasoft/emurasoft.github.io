@@ -4,8 +4,8 @@
 
 |     |     |
 | --- | --- |
-| [Enabled](enabled) | Specifies the flag indicating whether the object is enabled. |
-| [Name](name) | Specifies the name of the object. |
+| [`Enabled`](enabled) | Specifies the flag indicating whether the object is enabled. |
+| [`Name`](name) | Specifies the name of the object. |
 
 ## Version
 

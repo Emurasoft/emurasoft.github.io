@@ -4,9 +4,9 @@
 
 |     |     |
 | --- | --- |
-| [Command](command) | 指定命令 ID。 |
-| [Flags](flags) | 指定对象的标志。 |
-| [Key](key) | 指定对象的按键。 |
+| [`Command`](command) | 指定命令 ID。 |
+| [`Flags`](flags) | 指定对象的标志。 |
+| [`Key`](key) | 指定对象的按键。 |
 
 ## 版本
 

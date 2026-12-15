@@ -4,9 +4,9 @@
 
 |     |     |
 | --- | --- |
-| [clearData](cleardata) | クリップボードを空にします。 |
-| [getData](getdata) | クリップボードからデータを取得します。 |
-| [setData](setdata) | クリップボードに指定するデータを設定します。 |
+| [`clearData`](cleardata) | クリップボードを空にします。 |
+| [`getData`](getdata) | クリップボードからデータを取得します。 |
+| [`setData`](setdata) | クリップボードに指定するデータを設定します。 |
 
 ## バージョン
 

@@ -6,16 +6,16 @@ CharacterRanges 컬렉션은 [`CharacterRange` 개체](../character_range/index)
 
 |  |  |
 | --- | --- |
-| [Count](count) | 항목 수를 검색합니다. |
-| [Item](item) | 지정된 인덱스의 [`CharacterRange` 개체](../character_range/index)를 검색합니다. |
+| [`Count`](count) | 항목 수를 검색합니다. |
+| [`Item`](item) | 지정된 인덱스의 [`CharacterRange` 개체](../character_range/index)를 검색합니다. |
 
 ## 메서드
 
 |  |  |
 | --- | --- |
-| [AddCharacterRange](add_character_range) | 문자 범위를 추가합니다. |
-| [AddString](add_string) | 문자열을 추가합니다. |
-| [Clear](clear) | 컬렉션의 모든 항목을 제거합니다. |
+| [`AddCharacterRange`](add_character_range) | 문자 범위를 추가합니다. |
+| [`AddString`](add_string) | 문자열을 추가합니다. |
+| [`Clear`](clear) | 컬렉션의 모든 항목을 제거합니다. |
 
 ## 버전
 

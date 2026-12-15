@@ -6,16 +6,16 @@ CharacterRanges 集合提供 [`CharacterRange` 对象](../character_range/index)
 
 |     |     |
 | --- | --- |
-| [Count](count) | 检索项目的数目。 |
-| [Item](item) | 为指定索引检索 [`CharacterRange` 对象](../character_range/index)。 |
+| [`Count`](count) | 检索项目的数目。 |
+| [`Item`](item) | 为指定索引检索 [`CharacterRange` 对象](../character_range/index)。 |
 
 ## 方法
 
 |     |     |
 | --- | --- |
-| [AddCharacterRange](add_character_range) | 添加字符范围。 |
-| [AddString](add_string) | 添加一个字符串。 |
-| [Clear](clear) | 删除集合中的所有项目。 |
+| [`AddCharacterRange`](add_character_range) | 添加字符范围。 |
+| [`AddString`](add_string) | 添加一个字符串。 |
+| [`Clear`](clear) | 删除集合中的所有项目。 |
 
 ## 版本
 

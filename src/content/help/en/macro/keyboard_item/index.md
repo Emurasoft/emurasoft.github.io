@@ -4,9 +4,9 @@
 
 |     |     |
 | --- | --- |
-| [Command](command) | Specifies the command ID. |
-| [Flags](flags) | Specifies the flags of the object. |
-| [Key](key) | Specifies the key of the object. |
+| [`Command`](command) | Specifies the command ID. |
+| [`Flags`](flags) | Specifies the flags of the object. |
+| [`Key`](key) | Specifies the key of the object. |
 
 ## Version
 
