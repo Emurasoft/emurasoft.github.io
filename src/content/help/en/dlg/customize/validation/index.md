@@ -6,6 +6,8 @@ The **Syntax Check** page allows you to customize the syntax checker.
 
 Specifies the syntax checker engine to use for HTML/CSS/JSON documents.
 
+The path of the selected engine is displayed below the drop-down list box.
+
 ## Disable syntax checking if the number of lines exceeds text box
 
 Syntax check for HTML/CSS/JSON documents will be disabled if the number of lines in a document exceeds this number.
@@ -16,7 +18,7 @@ Syntax check for HTML/CSS/JSON documents will be disabled if any line length per
 
 ## Translation URL (HTML/CSS/JSON) text box
 
-Specifies the URL to use for the Translate Online command on a HTML/CSS/JSON syntax check result. "%1" is a placeholder for the destination language identifier (for instance, "ja" for Japanese), and "%2" is a placeholder for the UTF-8 percent-encoded source text. Note that the translation feature is available only when non-English is selected in the **Language** page of the Customize dialog box.
+Specifies the URL to use for the Translate Online command on a HTML/CSS/JSON syntax check result. "%1" is a placeholder for the destination language identifier (for instance, "ja" for Japanese), and "%2" is a placeholder for the UTF-8 percent-encoded source text. Note that the translation feature is available only when non-English is selected in the **Language/Icon** page of the Customize dialog box.
 
 ## Validate XML documents (XML) checkbox
 
@@ -37,6 +39,10 @@ Automatic refresh will be disabled if the number of lines in a document exceeds 
 ## Search URL text box
 
 Specifies the URL to use for the Search Online command on a syntax check result. %1 will be replaced with the source text (UTF-8 percent-encoded).
+
+## Download CSS HTML Validator Standard or higher link
+
+Opens the website where you can download CSS HTML Validator.
 
 ## Reset button
 

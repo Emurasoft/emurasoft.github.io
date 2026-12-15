@@ -37,15 +37,35 @@ Specifies whether comments should be collapsible.
 
 ## Hide matched strings/replace with regular expressions checkbox
 
-Specifies whether matched strings should be hidden in the custom bar. If the **Regular Expression** checkbox is checked, this option specifies whether matched strings should be replaced with strings specified at the **Replace with**.
+Specifies whether matched strings should be hidden in the custom bar. If the **Regular expressions** checkbox is checked, this option specifies whether matched strings should be replaced with strings specified at the **Replace with**.
 
-## Find drop-down list box
+## Find list box
 
-If the **Regular expression** is unchecked, enter character(s) that a line should begin with. For instance, enter "." to match only the lines beginning with ".". If the "Regular Expression" is checked, enter a regular expression that should match for the specified level. For instance, enter "^\\d.\*?$" to match only the lines beginning with a number.
+Lists the strings to find for the outline levels. If the **Regular expressions** checkbox is unchecked, enter character(s) that a line should begin with. For instance, enter "." to match only the lines beginning with ".". If the **Regular expressions** checkbox is checked, enter a regular expression that should match for the specified level. For instance, enter "^\\d.\*?$" to match only the lines beginning with a number.
 
-## Regular expression checkbox
+## Add button
 
-Specifies whether the string entered in the **Find** text box is treated as a regular expression.
+Adds an item to the list.
+
+## Delete button
+
+Deletes the selected items from the list.
+
+## Up button
+
+Moves the selected item up on the list.
+
+## Down button
+
+Moves the selected item down on the list.
+
+## Select All button
+
+Selects all items in the list.
+
+## Regular expressions checkbox
+
+Specifies whether the string entered in the **Find** list box is treated as a regular expression.
 
 ## Replace with text box
 

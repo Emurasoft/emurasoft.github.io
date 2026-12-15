@@ -72,6 +72,8 @@ Use this button to select from a list of predefined marks.
 | &t | time |
 | &c | center aligned |
 | &r | right aligned |
+| &e | last modified date |
+| &u | last modified time |
 
 ## Page Setup button
 

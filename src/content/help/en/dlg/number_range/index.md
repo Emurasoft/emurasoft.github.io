@@ -4,15 +4,15 @@ This dialog box helps you to create a [number range expression](../../howto/sear
 
 ### Minimum number text box
 
-Specifies the minimum value of a number range. This value should not include the decimal point if the **Integers Only** checkbox is set.
+Specifies the minimum value of a number range. This value should not include the decimal point if the **Integers** radio button is selected.
 
 ### Include Minimum checkbox
 
 Specifies that the minimum value should be included in a number range.
 
-### Maximum text box
+### Maximum number text box
 
-Specifies the maximum value of a number range. This value should not include the decimal point if the **Integers Only** checkbox is set.
+Specifies the maximum value of a number range. This value should not include the decimal point if the **Integers** radio button is selected.
 
 ### Include Maximum checkbox
 
@@ -44,7 +44,7 @@ Specifies that IP addresses should be matched.
 
 ### IP Address/CIDR notation checkbox
 
-Specifies that a range of IP addresses is specified as an IP address/CIDR notation. If this checkbox is set, an correct IPv4/IPv6 address/CIDR notation should be specified in the text box below. For example, specify "192.168.0.0/16" if you want to search for IPv4 addresses from 192.168.0.0 through 192.168.255.255.
+Specifies that a range of IP addresses is specified as an IP address/CIDR notation. If this checkbox is set, a correct IPv4/IPv6 address/CIDR notation should be specified in the text box below. For example, specify "192.168.0.0/16" if you want to search for IPv4 addresses from 192.168.0.0 through 192.168.255.255.
 
 ### Dates/times radio button
 
@@ -66,7 +66,11 @@ Specifies a string that should match before the matched value. This field can be
 
 Specifies a string text that should match after the matched value. This field can be empty.
 
-### Skip this dialog box next time checkbox
+### Locale button
+
+Displays the [**Sort** page](../customize/sort/index) of the **Customize** dialog box, where you can specify the locale.
+
+### Don't show this dialog box again checkbox
 
 Specifies that this dialog box should be skipped and go to the **Find** or **Filter** drop-down list box directly next time.
 

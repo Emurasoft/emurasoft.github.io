@@ -93,7 +93,7 @@ If this box is checked, EmEditor windows will mark changed/saved lines on Vertic
 
 If this box is checked, EmEditor windows will mark bookmark positions and the differences when you compare two files on Vertical Scroll Bar.
 
-## Show markers on vertical scroll bar group box - Found string checkbox
+## Show markers on vertical scroll bar group box - Found strings checkbox
 
 If this box is checked, EmEditor windows will mark lines matched with the search strings on Vertical Scroll Bar.
 
@@ -105,7 +105,7 @@ If this box is checked, EmEditor windows will mark the cursor position on Vertic
 
 If this is checked, EmEditor windows will show a minimap next to the vertical scroll bar.
 
-## Show minimap while hovered checkbox
+## Show minimap when hovered checkbox
 
 If this is checked, EmEditor windows will show the minimap while the mouse is hovered on the vertical scroll bar.
 

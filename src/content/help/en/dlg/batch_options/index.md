@@ -13,3 +13,7 @@ Specifies a delimiter.
 ## \> button
 
 Click this button to show the list of predefined arguments.
+
+## Reset button
+
+Resets to default settings.

@@ -29,9 +29,9 @@ Specifies keyboard shortcuts when the number of menu items exceeds ten. Select o
 
 |     |     |
 | --- | --- |
-| **No Shortcut** | Does not add any keyboard shortcuts. |
-| **All Zeros** | Adds all zeros (0). |
-| **Add Alphabets** | Adds alphabets (A-Z). If this is selected, depending on the menu configuration, other existing menu item keyboard shortcuts might conflict with these alphabets. |
+| **No shortcut** | Does not add any keyboard shortcuts. |
+| **All zeros** | Adds all zeros (0). |
+| **Add letters** | Adds letters (A-Z). If this is selected, depending on the menu configuration, other existing menu item keyboard shortcuts might conflict with these letters. |
 
 ## Save cursor position checkbox
 
@@ -43,7 +43,7 @@ Specifies the number of days to save the cursor position. The maximum is 100 day
 
 ## Save bookmarks checkbox
 
-If this is checked, EmEditor will save bookmarks up to specified days (maximum 100 days).
+If this is checked, EmEditor will save bookmarks up to specified days.
 
 ## days text box
 
@@ -59,7 +59,7 @@ Adds an item to the list.
 
 ## Delete button
 
-Deletes an item to the list.
+Deletes the selected item from the list.
 
 ## Exclude the internet cache folder checkbox
 

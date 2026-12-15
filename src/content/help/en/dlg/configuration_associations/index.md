@@ -52,6 +52,10 @@ Applies the settings now without closing the dialog box.
 
 Displays the [**Associate with EmEditor** dialog box](../../dlg/file_associate/index), where the user can specify which file extensions to associate with EmEditor.
 
+## Reset button
+
+Resets to default settings.
+
 The following dialog box is also available through this dialog box.
 
 [**Associate with EmEditor** dialog box](../../dlg/file_associate/index) (Select **Associate with EmEditor** button)

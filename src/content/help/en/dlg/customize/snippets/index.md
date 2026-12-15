@@ -26,9 +26,17 @@ Move the selected item up on the list.
 
 Move the selected item down on the list.
 
+## Macro checkbox
+
+If this is checked, the selected item is a macro. Otherwise, it is a snippet.
+
 ## Text text box
 
 Enter the text. Please refer [**To Use Snippets Plug-in**](../../../howto/plugin/plugin_snippets) for the detailed syntax of snippets.
+
+## > button
+
+Use this button to select from a list of predefined arguments.
 
 ## Custom icon checkbox
 

@@ -23,10 +23,6 @@ Move the selected item up on the list.
 
 Move the selected item down on the list.
 
-## Refresh button
-
-Update the contents of the list.
-
 ## Properties button
 
 Show or edit the selected configuration properties in the list.
@@ -47,6 +43,6 @@ The version information of the selected plug-in.
 
 The file path of the selected plug-in.
 
-## Reset button
+## Reset All button
 
 Resets to default settings.

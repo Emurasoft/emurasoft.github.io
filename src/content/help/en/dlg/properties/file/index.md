@@ -69,7 +69,7 @@ When this is checked and the Detect UTF-8 checkbox is also checked, UTF-8 takes 
 
 ## CSV files to detect list box
 
-CSV formats checker here are detected when EmEditor opens a file. CSV formats can be defined in the [**CSV** page](../../customize/csv/index) of the **Customize** dialog box.
+CSV formats checked here are detected when EmEditor opens a file. CSV formats can be defined in the [**CSV Formats** page](../../customize/csv/index) of the **Customize** dialog box.
 
 In order to be detected, the CSV file must be at least two lines long, and the same number of delimiters must be used at each line of the file.
 
@@ -85,7 +85,7 @@ Selects what to do if the file you are editing is changed by another program.
 | --- | --- |
 | Ignore | Does not reload the file even if the file is modified by another program. This option does not change the read-only status of EmEditor even if the read-only attribute of the file is changed. |
 | Prompt | Displays a message box to ask whether it is OK to reload the file. This option allows changes to the read-only status of EmEditor when the read-only attribute of the file is changed. |
-| Auto-Reload | Always reloads the file unless it has been modified. This option allows changes to the read-only status of EmEditor when the read-only attribute of the file is changed. |
+| Auto-reload | Always reloads the file unless it has been modified. This option allows changes to the read-only status of EmEditor when the read-only attribute of the file is changed. |
 | Keep Locked | Exclusively opens the file with EmEditor and prohibits another program to write the file while the file is open. This option  allows changes to the read-only status of EmEditor when the read-only attribute of the file is changed. |
 
 ## Default extension text box
@@ -112,7 +112,7 @@ You can also move to the following dialog box from this page.
 
  [**New File Details** dialog box](new_details/index) (Select **New Files** button)
 
-[**Save Details** dialog box](save_details/index) (Select **Savings** button)
+[**Save Details** dialog box](save_details/index) (Select **Saving** button)
 
 ```{toctree}
 :maxdepth: 1

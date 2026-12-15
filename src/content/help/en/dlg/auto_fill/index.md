@@ -30,6 +30,6 @@ Fills cells with a series.
 
 Specifies an increment in the decimal notation.
 
-## Number of Cells text box
+## Number of Cells/Lines/Times text box
 
-Specifies the number of cells in the decimal notation.
+Specifies the number of cells, lines, or times to fill in the decimal notation. The label depends on the CSV mode and the direction.

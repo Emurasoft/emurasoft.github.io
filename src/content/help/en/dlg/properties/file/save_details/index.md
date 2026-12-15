@@ -17,7 +17,6 @@ destination code page will be encoded as a numeric entity code such as \&\#10070
 
 If this box is checked, any Unicode character that cannot be converted to the
 destination code page will be encoded as the named entity code such as \&copy;.
-This option is available only when Internet Explorer 5.0 or later is installed.
 
 ## Save Tabs as Spaces checkbox
 
@@ -66,7 +65,7 @@ Order Mark (BOM) signature to the file.
 
 ## Newline character drop-down list box
 
-Specifies how to save returns. **No Change** will not change the return styles. **CR+LF (Windows)** will change all returns to CR plus LF pairs. **CR only (Macintosh)** will change all returns to CRs. **LF only (Unix)** will change returns to LFs. Generally, Windows uses CR+LF for all returns. Macintosh uses CRs only, and Unix uses LFs only.
+Specifies how to save returns. **No Change** will not change the return styles. **CR+LF (Windows)** will change all returns to CR plus LF pairs. **CR Only (classic Mac OS)** will change all returns to CRs. **LF Only (UNIX)** will change returns to LFs. Generally, Windows uses CR+LF for all returns. Classic Mac OS uses CRs only, and UNIX, Linux, and macOS use LFs only.
 
 ## Reset button
 

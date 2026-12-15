@@ -1,23 +1,31 @@
 # String/Character Range dialog box
 
-This dialog box appears when the [**Add** button](../../properties/char_check/index)
+This dialog box appears when the **Add** button
 on the [**Fuzzy Matching Options** dialog box](../index) is selected.
 
 ## String radio button/text box
 
 Selects a string, and specifies a string to match.
 
-## Character Range radio button
+## Character range radio button
 
 Selects a character range.
 
-## Unicode Script list box
+## Unicode script list box
 
 Selects Unicode scripts.
 
-## Unicode General Category list box
+## Enable/Disable All checkbox (Unicode script)
+
+Enables or disables all items in the Unicode script list.
+
+## Unicode general category list box
 
 Selects Unicode general category.
+
+## Enable/Disable All checkbox (Unicode general category)
+
+Enables or disables all items in the Unicode general category list.
 
 ## Minimum character text box
 

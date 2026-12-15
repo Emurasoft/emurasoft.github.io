@@ -22,6 +22,10 @@ If this is checked, macro buttons will include title text in basic toolbars. If 
 
 Shows toolbars with true color (24bit) icons.
 
+## Modern icons checkbox
+
+Shows toolbars with the Modern icon style, which uses one-color images with accent colors.
+
 ## Drop-down list font drop-down list box
 
 Specifies the font to be used for the drop-down lists in toolbars.

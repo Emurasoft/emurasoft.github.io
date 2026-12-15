@@ -22,7 +22,7 @@ If this is checked, the active string will be selected before running the specif
 
 When **Run Program** is selected for the **Action** drop-down list box, you can specify the name of a program, folder, document, or Internet resources to open. You can use the **>** button to select predefined macros, for instance, _$(Path)_, or the **...** button to select a file from the computer.
 
-## Macro Path box
+## Macro path text box
 
 When **Run Macro** is selected for the **Action** drop-down list box, you can specify the macro file to run. You can use the **>** button to select predefined macros, for instance, _$(Path)_, or the **...** button to select a file from the computer.
 

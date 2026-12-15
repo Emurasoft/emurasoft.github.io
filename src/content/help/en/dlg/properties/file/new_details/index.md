@@ -32,7 +32,7 @@ Click this button to find the specified file.
 
 ## Set initial folder checkbox
 
-Sets a default initial folder. When an **untitled** document is saved, the **Save As** dialog box will be initialized with the specified initial folder. Notes that if a **known folder** (such as **Documents**, **Pictures**, etc.) is specified, the Windows system might redirect the folder location. If the **Sky Drive** integration is set on Windows 8.1, the **Documents** folder might be redirected to the **Sky Drive Documents** folder.
+Sets a default initial folder. When an **untitled** document is saved, the **Save As** dialog box will be initialized with the specified initial folder. Note that if a **known folder** (such as **Documents**, **Pictures**, etc.) is specified, the Windows system might redirect the folder location. For instance, if the **OneDrive** backup is turned on, the **Documents** folder might be redirected to the **OneDrive** folder.
 
 ## Initial Folder text box
 

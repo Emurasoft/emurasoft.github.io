@@ -37,3 +37,7 @@ Enabling **Label device** will add the label text to the device record in the [R
 ## Proxy settings hyperlink
 
 Clicking on **Proxy settings** will open the [**Proxy** page](../customize/proxy/index) of the **Customize** dialog window. The proxy settings will be used during registration.
+
+## Forgot password hyperlink
+
+Opens the Emurasoft Customer Center website, where you can reset your password. This link is displayed only when **Sign in** is selected.

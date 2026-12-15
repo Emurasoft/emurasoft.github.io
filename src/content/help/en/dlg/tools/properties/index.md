@@ -23,9 +23,13 @@ list of predefined arguments. You can also specify environment variables, such a
 
 Specifies the working folder of the tool. Use the **Arrow** (**>**) button to select a folder. You can also specify environment variables, such as %WinDir%.
 
-### Icon path text box
+### Custom icon checkbox
 
-Enter the file name you sampled the icon from.
+Customizes the icon for the tool.
+
+### Sample icon from this file checkbox and text box
+
+Select the checkbox to set the file name you sampled the icon from.
 
 ### Current icon list box
 

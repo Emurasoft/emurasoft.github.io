@@ -55,7 +55,7 @@ If this box is checked, EmEditor automatically calculates optimal memory sizes f
 This number specifies the virtual memory size of one large
 chunk of memory. EmEditor will try to allocate a small memory first, and then
 gradually increase the memory size up to this specified size when opening a very
-large file. When EmEditor needs more memory, it will allocate several of these chunks of memory. The number you can specify is between 16 and 31 in case of the 64-bit version of EmEditor, and between 16 and 26 in case of the 32-bit version of EmEditor. The
+large file. When EmEditor needs more memory, it will allocate several of these chunks of memory. The number you can specify is between 16 and 31. The
 actual maximum number of lines in a chunk memory is:
 
 |     |     |

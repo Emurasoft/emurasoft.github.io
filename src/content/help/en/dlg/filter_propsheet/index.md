@@ -4,7 +4,7 @@ This dialog box appears when you click the > button in a property sheet and sele
 
 ## Title list box
 
-List of proprty page titles.
+List of property page titles.
 
 ## Enable/Disable All checkbox
 
@@ -20,7 +20,7 @@ Moves the selected item down on the list.
 
 ## Sort button
 
-Sorts the all items in the list.
+Sorts all items in the list.
 
 ## Reset button
 

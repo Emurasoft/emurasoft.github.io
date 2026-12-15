@@ -144,7 +144,7 @@ Enables [fuzzy matching options](../fuzzy_options/index). If **Fuzzy matching** 
 
 ## Backup folder text box
 
-If the **Save backups** checkbox is checked, it will specify the file to copy the original.
+If the **Save backups** checkbox is checked, specifies the folder where the original files are copied.
 
 ## Encoding drop-down list box
 
@@ -250,7 +250,7 @@ Click this button to find the selected items. Clicking the ▼ button on the rig
 
 ## Bulk Replace All button
 
-Replaces all strings in the specified documents using the batch list. See [**Difference Batch and Bulk**](../../howto/search/batch_vs_bulk) for more information.
+Replaces all strings in the specified documents using the batch list. See [**Difference between Batch and Bulk**](../../howto/search/batch_vs_bulk) for more information.
 
 ## Batch Replace All button
 

@@ -38,6 +38,10 @@ Convert all text.
 
 Convert only the selection.
 
+## Search text box
+
+Enter a string to show only the matching characters in the list below.
+
 ## Half-width and full-width characters list box
 
 Allows you to select which individual characters to convert.

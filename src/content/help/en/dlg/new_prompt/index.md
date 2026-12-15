@@ -6,6 +6,34 @@ This dialog box appears when the [**New Prompt** command](../../cmd/ai/new_promp
 
 If you want to create a prompt by copying from an existing prompt, select the source prompt from here.
 
+## Set second provider/model checkbox
+
+Specifies a second provider/model, so you can send the same prompt to two AIs at the same time. You cannot set this option if **Image** is selected for the **Output** drop-down list box.
+
+## Provider 1 checkbox
+
+Specifies a different provider from the default. If you set this option, select the provider you want to use from the drop-down list box below.
+
+## Model 1 checkbox
+
+Specifies a different model from the default. If you set this option, select the model you want to use from the drop-down list box below.
+
+## Provider 2 checkbox
+
+If the **Set second provider/model** checkbox is set, specifies a different provider from the default for the second AI.
+
+## Model 2 checkbox
+
+If the **Set second provider/model** checkbox is set, specifies a different model from the default for the second AI.
+
+## Reasoning effort checkbox and drop-down list box
+
+Select the checkbox to set a custom reasoning effort instead of the default, and then select the effort from the drop-down list box. This option is not displayed when **Image** is selected for the **Output** drop-down list box.
+
+## Text Verbosity checkbox and drop-down list box
+
+Select the checkbox to set a custom verbosity of the response instead of the default, and then select the verbosity from the drop-down list box. This option is not displayed when **Image** is selected for the **Output** drop-down list box.
+
 ## Prompt text box
 
 Enter a new prompt.
@@ -50,20 +78,16 @@ Sets the AI’s temperature. Higher values make its output more random.
 
 ## Image size drop-down list box
 
-If you selected the **Generate Image** from the **Output** drop-down list box, you can select the image size to be generated.
+If you selected **Image** from the **Output** drop-down list box, you can select the size of the image to be generated.
 
-## HD checkbox
+## Web search checkbox
 
-If you selected the **Generate Image** from the **Output** drop-down list box, you can also choose to create a high resolution image.
-
-## Vivid checkbox
-
-If you selected the **Generate Image** from the **Output** drop-down list box, you can also choose to create a vivid image.
+Allows the AI to search the web to answer the prompt. This option is not displayed when **Image** is selected for the **Output** drop-down list box.
 
 ## Save to Chat with AI checkbox
 
 Specify whether to save to the Chat with AI log.
 
-## Ask Now Button
+## Ask Now button
 
 Ask a question immediately with the current settings.

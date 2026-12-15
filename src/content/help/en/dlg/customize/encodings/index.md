@@ -1,6 +1,6 @@
 # File Encodings page
 
-The **File Encodings** page allows you to customize menus.
+The **File Encodings** page allows you to customize the list of encodings.
 
 ## Encoding list box
 

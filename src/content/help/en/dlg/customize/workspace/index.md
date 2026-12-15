@@ -36,6 +36,10 @@ If this is checked, EmEditor saves the workspace on crash, and allows you to res
 
 If this is checked, EmEditor saves the workspace periodically at the specified interval, and allows you to restore the workspace when EmEditor is launched.
 
+## Recovery folder link
+
+Opens the folder where automatically saved workspaces for recovery are available.
+
 ## Do not display the Save Workspace button in the "Save Changes?" dialog box checkbox
 
 If this is checked, EmEditor does not display the Save Workspace button in the "Save Changes?" dialog box.

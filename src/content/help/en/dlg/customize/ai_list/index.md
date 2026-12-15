@@ -1,14 +1,30 @@
 # AI Prompts page
 
-On the **AI Prompts**  page allows you to customize settings related to AI prompts.
+The **AI Prompts** page allows you to customize settings related to AI prompts.
 
 ## AI Prompts list box
 
 Selects the AI prompt you want to edit.
 
+## Add button
+
+Adds a new prompt to the list.
+
+## Delete button
+
+Deletes the selected prompts from the list.
+
+## Copy button
+
+Copies the selected prompt.
+
+## > button (list)
+
+Shows the menu for the list.
+
 ## Set second provider/model checkbox
 
-Specifies a second provider/model, so you can send the same prompt to two AIs at the same time. You can also compare the responses from the two AIs side by side in a split view. You cannot set this option if the Image is selected for the **Output** drop-down list box.
+Specifies a second provider/model, so you can send the same prompt to two AIs at the same time. You can also compare the responses from the two AIs side by side in a split view. You cannot set this option if **Image** is selected for the **Output** drop-down list box.
 
 ## Provider 1 checkbox
 
@@ -26,11 +42,19 @@ If the Set second provider/model checkbox is set, specifies a different provider
 
 If the Set second provider/model checkbox is set, specifies a different model from default. If you set this option, select the model you want to use from the drop-down list box below.
 
+## Reasoning effort checkbox and drop-down list box
+
+Select the checkbox to set a custom reasoning effort instead of the default, and then select the effort from the drop-down list box. This option is not displayed when **Image** is selected for the **Output** drop-down list box.
+
+## Text Verbosity checkbox and drop-down list box
+
+Select the checkbox to set a custom verbosity of the response instead of the default, and then select the verbosity from the drop-down list box. This option is not displayed when **Image** is selected for the **Output** drop-down list box.
+
 ## Prompt text box
 
 Enters the prompt.
 
-## > button
+## > button (prompt)
 
 Use this button to choose from a list of already defined arguments.
 
@@ -70,7 +94,11 @@ Sets the AI’s temperature. Higher values make its output more random.
 
 ## Image size drop-down list box
 
-If you selected the **Generate Image** from the **Output** drop-down list box, you can select the image size to be generated.
+If you selected **Image** from the **Output** drop-down list box, you can select the size of the image to be generated.
+
+## Web search checkbox
+
+Allows the AI to search the web to answer the prompt. This option is not displayed when **Image** is selected for the **Output** drop-down list box.
 
 ## Save to Chat with AI checkbox
 

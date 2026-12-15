@@ -10,6 +10,26 @@ Shows the list of defined filters.
 
 Enables or disables all items in the list.
 
+## > button
+
+Click this button to show the menu for the list. You can add a new condition or a linked file, open the selected linked file, and choose whether to use the editor font.
+
+## Add button
+
+Adds a new condition to the list. Click the ▼ button and select **Add a Linked File...** to add a file that contains multiple strings to find.
+
+## Linked file checkbox
+
+If this is checked, the string in the selected item is the path of a linked file that contains the strings to find.
+
+## Delete button
+
+Deletes the selected items from the list.
+
+## Select All button
+
+Selects all items in the list.
+
 ## Column drop-down list box
 
 Changes the column for the items selected in the list.
@@ -90,7 +110,7 @@ Enables [fuzzy matching options](../fuzzy_options/index). If **Fuzzy matching** 
 
 ## Match newline characters checkbox
 
-Matches specified newline characters. This option should be combined with **CR Only**, **LF Only**, **CR+LF Only**, and/or **Others** check boxes.
+Matches specified newline characters. This option should be combined with **CR only**, **LF only**, **CR+LF**, and/or **Other** check boxes.
 
 ## CR only checkbox
 

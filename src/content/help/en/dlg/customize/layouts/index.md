@@ -14,11 +14,15 @@ Adds an item to the list.
 
 Deletes the selected item(s) in the list.
 
+## > button
+
+Shows the menu for the Layouts list box.
+
 ## Options list box
 
 Shows the list of options for the selected layouts.
 
-## Enable/Disable ALL checkbox
+## Enable/Disable All checkbox
 
 This checkbox allows you to enable or disable all items in the list.
 

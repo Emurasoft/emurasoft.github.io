@@ -59,10 +59,6 @@ Displays a dialog box to prompt users when no Undo information is available.
 
 This option allows you to copy the selection automatically to the Clipboard without selecting the Copy command (CTRL + C). While the **Auto Copy** mode is on, the selection will be copied to the Clipboard immediately before the selection is deselected or deleted, immediately before the active document is switched, or the editor loses the keyboard focus. However, it does not work during the CSV cell mode.
 
-## Prompt when Very Long Lines Exist checkbox
-
-Displays a dialog box to prompt users when very long lines exist in the document.
-
 ## Treat ambiguous-width characters as full-width checkbox
 
 Treats ambiguous characters defined in " [Unicode Standard Annex #11 - East Asian Width](http://www.unicode.org/reports/tr11/)" as Fullwidth.

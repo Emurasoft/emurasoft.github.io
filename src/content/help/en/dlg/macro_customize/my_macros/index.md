@@ -22,6 +22,14 @@ Moves the selected item up on the list.
 
 Moves the selected item down on the list.
 
+## Top button
+
+Moves the selected item to the top on the list.
+
+## Bottom button
+
+Moves the selected item to the bottom on the list.
+
 ## Edit button
 
 Opens the selected macro file with EmEditor so that you can edit the macro.
@@ -41,6 +49,10 @@ Displays the events at which the macro runs.
 ## Path text box
 
 Displays the full path of the selected macro.
+
+## Reset button
+
+Resets to default settings.
 
 The following dialog box is also available through this dialog box.
 

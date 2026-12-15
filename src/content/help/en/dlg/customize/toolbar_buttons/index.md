@@ -42,6 +42,10 @@ Resets to default settings.
 
 Click this button to create a new toolbar.
 
+## > button
+
+Shows the menu for the Toolbars list box.
+
 ## Reset All button
 
 Resets all toolbar buttons to default settings.

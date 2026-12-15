@@ -18,7 +18,7 @@ Specifies whether a period can match newline characters when searching for a str
 
 Choose the regular expression engine you'd like to use for **Find**, **Replace**, **Find in Files**, and **Replace in Files**. You can select from **Boost.Regex**, **Onigmo.Ruby**, or **Onigmo.Perl**.
 
-The following option only appears in the **Find** dialog box and **Replace** dialog box.
+The following options only appear in the **Find** dialog box and **Replace** dialog box.
 
 ## '^' and '$' can match the beginning and end of the selection checkbox
 
@@ -55,7 +55,7 @@ If this box is checked, EmEditor will not search binary files (files that contai
 
 ## Show ignored files in results checkbox
 
-If this box is checked, EmEditor will not show ignored files in the output when the **Ignore Following files or folders** checkbox or the **Ignore Binary Files** checkbox is checked.
+If this box is checked, EmEditor shows the ignored files in the results when the **Ignore the following files or folders** checkbox or the **Ignore binary files** checkbox is checked.
 
 ## Prompt if the specified folder does not exist checkbox
 

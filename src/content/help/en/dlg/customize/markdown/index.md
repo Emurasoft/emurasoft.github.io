@@ -12,7 +12,7 @@ If this is checked, EmEditor will automatically switch to the Markdown Design Vi
 
 ## Hyperlinks may omit the .md file extension checkbox
 
-If this is checked, you many omit the .md file extension for hyperlinks.
+If this is checked, you may omit the .md file extension for hyperlinks.
 
 ## Switch to Markdown View when a new document is created for an AI response checkbox
 

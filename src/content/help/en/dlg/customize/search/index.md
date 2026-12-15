@@ -22,9 +22,9 @@ If this is checked, EmEditor will display a dialog box to prompt the user when S
 
 If this is checked, EmEditor will display the Enter Number Range dialog box when searching using number range.
 
-## Prompt when an incremental search takes a long time to complete checkbox
+## Show the Fuzzy Matching Options dialog box when selecting Fuzzy Matching checkbox
 
-If this is checked, EmEditor will display a dialog box to prompt the user when an incremental search takes a long time to complete.
+If this is checked, EmEditor will display the [**Fuzzy Matching Options** dialog box](../../fuzzy_options/index) when you select **Fuzzy matching**.
 
 ## Return focus to the editor after searching checkbox
 

@@ -6,9 +6,17 @@ This dialog box appears when the [**Add** button](../index) on the [**Character 
 
 Selects Unicode scripts.
 
+## Enable/Disable All checkbox (Unicode script)
+
+Enables or disables all items in the Unicode script list.
+
 ## Unicode general category list box
 
 Selects Unicode general category.
+
+## Enable/Disable All checkbox (Unicode general category)
+
+Enables or disables all items in the Unicode general category list.
 
 ## Minimum character text box
 

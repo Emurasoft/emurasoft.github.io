@@ -8,7 +8,7 @@ Specifies how lines should wrap. Select one of the following options.
 
 |     |     |
 | --- | --- |
-| **No wrap** | Does not wrap lines. |
+| **(No wrap)** | Does not wrap lines. |
 | **Specified characters** | Wraps by a specified length of characters (in bytes). The length of characters can be specified at **Normal line margin** text box or **Quote Line Margin** text box. |
 | **Window width** | Wraps according to the window width. If the window resizes, the wrapped position will resize. |
 | **Page width** | Wraps according to the printed page width. |
@@ -20,9 +20,9 @@ Specifies how line numbers and column position should be displayed. Select one o
 |     |     |
 | --- | --- |
 | **Display coordinates** | Line numbers and column positions are counted as displayed. If a line wraps, the wrapped position is counted. The column position will be restored to one at the wrapped position. A full-width character is counted as two. It can be called a word-processor-like display. |
-| **Logical coordinates** (full-width characters as 2 columns) | Line numbers and column positions are counted by real logical lines. Lines numbers and column positions do not depend on how lines are wrapped. A full-width character is counted as two columns. A tab character is counted as one character. |
-| **Logical coordinates** (full-width characters as 1 column) | Line numbers and column positions are counted by real logical lines. Line numbers and column positions do not depend on how lines are wrapped. A full-width character is counted as one column. A tab character is counted as one character. |
-| **Logical with tab** (full-width characters as 2 columns) | Line numbers and column positions are counted by real logical lines. Line numbers and column positions do not depend on how lines are wrapped. A full-width character is counted as two columns. A tab character is counted as if it were replaced by spaces. |
+| **Logical coordinates (full-width character as two columns)** | Line numbers and column positions are counted by real logical lines. Lines numbers and column positions do not depend on how lines are wrapped. A full-width character is counted as two columns. A tab character is counted as one character. |
+| **Logical coordinates (full-width character as one column)** | Line numbers and column positions are counted by real logical lines. Line numbers and column positions do not depend on how lines are wrapped. A full-width character is counted as one column. A tab character is counted as one character. |
+| **Logical with tab (full-width character as two columns)** | Line numbers and column positions are counted by real logical lines. Line numbers and column positions do not depend on how lines are wrapped. A full-width character is counted as two columns. A tab character is counted as if it were replaced by spaces. |
 
 ## Normal line margin text box
 

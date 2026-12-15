@@ -2,6 +2,10 @@
 
 This dialog box appears when the **...** button is clicked in the **Find**, **Replace**, **Find in Files**, **Replace in Files**, **Advanced Filter**, or **Join CSV** dialog box.
 
+## Match similar strings checkbox
+
+If this is checked, strings that are similar to the search string are matched, according to the **Similarity level** and **Max edit distance** drop-down list boxes. If this is not checked, these two drop-down list boxes are disabled.
+
 ## Similarity level drop-down list box
 
 Specifies the similarity in percentage. For instance, if you specify 75%, and if the search string is 4 characters long, 3 out of 4 characters must be equal in order to match. You may set this 100% if any of the following options is set. For instance, if you only want to ignore diacritics, you should set this 100% and set the **Ignore nonspacing combining characters, such as diacritics, dakuten, and handakuten** checkbox.
@@ -46,6 +50,14 @@ Removes the selected range from the list.
 ## String/character ranges list box
 
 Lists the user-defined strings and character ranges. Double-clicking on an item in the list will allow you to edit the selected string or character range.
+
+## Skip this dialog box next time checkbox
+
+If this is checked, this dialog box will not be displayed automatically the next time you select **Fuzzy matching**.
+
+## Reset button
+
+Resets to default settings.
 
 ```{toctree}
 :maxdepth: 1

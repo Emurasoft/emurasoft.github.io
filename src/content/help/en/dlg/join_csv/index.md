@@ -36,13 +36,17 @@ Specifies a condition.
 
 If this is checked, column comparisons are case sensitive.
 
+## Fuzzy matching checkbox
+
+Enables [fuzzy matching options](../fuzzy_options/index) when comparing the key columns. Clicking the **...** button opens the [**Fuzzy Matching Options**](../fuzzy_options/index) dialog box.
+
 ## Delimiter text box
 
 If _Both split strings match_, _Key1 matches split Key2_, or _Key2 matches split Key1_ is selected for Conditions, enter the delimiter to split strings.
 
 ## Limit splits checkbox and text box
 
-Specifies the maximum number of limits.
+Specifies the maximum number of splits.
 
 ## CSV Document/Column list box
 
