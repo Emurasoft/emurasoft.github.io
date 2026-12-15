@@ -4,8 +4,10 @@
 [EE\_FIND\_IN\_FILESW メッセージ](../message/ee_find_in_filesw) を使うことができます。
 
 ```cpp
-Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
+BOOL Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
+
+このインライン関数は、plugin.h をインクルードする前に `EE_STRICT` が定義されている場合のみ利用できます。
 
 ## パラメーター
 

@@ -83,6 +83,7 @@
 | [Editor\_GetUnicodeName](editor_getunicodename) | 指定された文字または文字列のUnicode名を取得します。 |
 | [Editor\_GetWord](editor_getword) | カーソル位置の単語を返します。 |
 | [Editor\_GetVersion](editor_getversion) | バージョン番号を返します。 |
+| [Editor\_GetVersionEx](editor_getversion) | バージョン番号と製品タイプを返します。 |
 | [Editor\_Help](editor_help) | 指定するヘルプのページを表示します。 |
 | [Editor\_Info](editor_info) | 実行中の EmEditor または現在アクティブなドキュメントに関する情報を取得または設定を行います。 |
 | [Editor\_InsertA](editor_inserta) | カーソル位置にANSI文字列を挿入します |
@@ -107,6 +108,7 @@
 | [Editor\_MatchRegex](editor_matchregex) | 正規表現で指定する文字列が一致するかどうかを調べます。 |
 | [Editor\_Numbering](editor_numbering) | カーソル位置または垂直選択に番号を挿入します。 |
 | [Editor\_OutputDir](editor_outputdir) | アウトプット バーにカレント ディレクトリを設定します。 |
+| [Editor\_OutputProcess](editor_outputprocess) | プログラムを実行し、その出力をアウトプット バーにリダイレクトします。 |
 | [Editor\_OutputString](editor_outputstring) | アウトプット バーに文字列を追加します。 |
 | [Editor\_OverwriteA](editor_overwritea) | カーソル位置にANSI文字列を上書きします |
 | [Editor\_OverwriteW](editor_overwritew) | カーソル位置にUnicode文字列を上書きします |
@@ -271,6 +273,7 @@ editor_manageduplicates
 editor_matchregex
 editor_numbering
 editor_outputdir
+editor_outputprocess
 editor_outputstring
 editor_overwritea
 editor_overwritew

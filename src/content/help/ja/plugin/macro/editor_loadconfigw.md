@@ -4,7 +4,7 @@ Unicode文字列で指定する設定を読み直します。このインライ�
 [EE\_LOAD\_CONFIGW メッセージ](../message/ee_load_configw) を直接送ることができます。
 
 ```cpp
-Editor_LoadConfigW( HWND hwnd, LPCWSTR szConfigName );
+BOOL Editor_LoadConfigW( HWND hwnd, LPCWSTR szConfigName );
 ```
 
 ## パラメーター
@@ -19,4 +19,4 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 戻り値
 
-戻り値は利用されません。
+指定した設定が存在する場合は TRUE を返します。そうでなければ FALSE を返します。

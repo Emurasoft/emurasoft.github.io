@@ -4,7 +4,7 @@
 [EE\_QUERY\_STRING メッセージ](../message/ee_query_string) を直接送ることができます。
 
 ```cpp
-Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = FALSE );
+BOOL Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = FALSE );
 ```
 
 ## パラメーター
@@ -35,7 +35,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `psz`
 
-文字列を取得するバッファーを指定します。
+文字列を取得するバッファーを指定します。バッファーは少なくとも MAX\_PATH 文字の大きさが必要です。
 
 ## 戻り値
 

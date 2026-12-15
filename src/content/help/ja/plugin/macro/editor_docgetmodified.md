@@ -4,9 +4,11 @@
 [EE\_GET\_MODIFIED](../message/ee_get_modified) メッセージを直接送ることができます。
 
 ```cpp
-Editor_DocGetModified( HWND hwnd, int iDoc );
-Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
+BOOL Editor_DocGetModified( HWND hwnd, int iDoc );
+BOOL Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 ```
+
+`hDoc` を指定するオーバーロードは、plugin.h をインクルードする前に `EE_STRICT` が定義されている場合のみ利用できます。
 
 ## パラメーター
 

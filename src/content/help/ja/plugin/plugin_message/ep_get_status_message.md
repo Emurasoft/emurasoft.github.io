@@ -1,0 +1,32 @@
+# EP\_GET\_STATUS\_MESSAGE
+
+ステータス バーのテキストとツール バーのツール チップ用テキストを \\n で結合した文字列を取得します。
+
+```
+EP_GET_STATUS_MESSAGE
+hwnd = hwndParent;
+wParam = cch;
+lParam = (LPARAM) (LPWSTR) szText;
+```
+
+## パラメーター
+
+`hwndParent`
+
+EmEditor ビューのウィンドウ ハンドルが格納されています。この値は NULL の場合もあります。
+
+`cch`
+
+文字列の終端ヌル文字を含むバッファーのサイズが文字数で格納されています。
+
+`szText`
+
+文字列のバッファーへのポインターが格納されています。
+
+## 戻り値
+
+文字列を格納するのに必要な終端ヌル文字を含むバッファーのサイズを文字数で返します。
+
+## 解説
+
+[GetStatusMessageID](../exports/index) エクスポート関数が 0 を返した場合に、EmEditor はこのメッセージを送信します。

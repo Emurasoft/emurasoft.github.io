@@ -5,11 +5,7 @@
 
 ```cpp
 EE_SAVE_FILEW
-wParam = (WPARAM) MAKEWPARAM((bReplace), (iDoc)+1);
-lParam = (LPARAM) (LPWSTR) szFileName;
-または
-EE_SAVE_FILEW
-wParam = (WPARAM) (BOOL) bReplace;
+wParam = MAKEWPARAM( bReplace, (iDoc)+1 );
 lParam = (LPARAM) (LPWSTR) szFileName;
 ```
 
@@ -19,9 +15,13 @@ lParam = (LPARAM) (LPWSTR) szFileName;
 
 名前をつけて保存する場合は TRUE を、コピーを保存する場合は FALSE を指定します。
 
+`iDoc`
+
+対象となる文書のインデックスを指定します。wParam の上位ワードには 1 を基底とするインデックスを指定します。wParam の上位ワードが 0 の場合、現在アクティブな文書を対象とします。
+
 `szFileName`
 
-保存するファイル名をフルパスで指定します。
+保存するファイル名をフルパスで指定します。このパラメーターが NULL の場合、「名前を付けて保存」ダイアログ ボックスが表示され、ユーザーにファイル名を指定させます。
 
 ## 戻り値
 

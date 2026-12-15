@@ -3,7 +3,7 @@
 CSV モードで指定するセルに文字列を設定します。このインライン関数を使うか、または [EE\_SET\_CELL](../message/ee_set_cell) メッセージを直接送ることができます。
 
 ```cpp
-Editor_SetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPCWSTR szString );
+HRESULT Editor_SetCell( HWND hwnd, GET_CELL_INFO* pCellInfo, LPCWSTR szString );
 ```
 
 ## パラメーター
@@ -12,7 +12,7 @@ Editor_SetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPCWSTR szString );
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`pGetCellInfo`
+`pCellInfo`
 
 [GET\_CELL\_INFO 構造体](../structure/get_cell_info) へのポインターを指定します。
 

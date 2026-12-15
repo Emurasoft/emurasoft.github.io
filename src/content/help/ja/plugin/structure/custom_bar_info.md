@@ -7,7 +7,7 @@ typedef struct _CUSTOM_BAR_INFO {
 	size_t cbSize;
 	HWND hwndCustomBar;
 	HWND hwndClient;
-	LPCTSTR pszTitle;
+	LPCWSTR pszTitle;
 	int iPos;
 } CUSTOM_BAR_INFO;
 ```

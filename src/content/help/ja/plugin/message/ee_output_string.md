@@ -21,6 +21,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 | FLAG\_CLOSE\_OUTPUT | アウトプット バーを閉じます。 |
 | FLAG\_FOCUS\_OUTPUT | アウトプット バーにキーボード フォーカスを設定します。 |
 | FLAG\_CLEAR\_OUTPUT | アウトプット バーの中身をクリアします。 |
+| FLAG\_GREP\_OUTPUT | アウトプット バーの中身をファイルから検索の結果として扱います。行をダブルクリックするとそのファイルと行にジャンプし、行は折り返されません。この設定は、アウトプット バーをクリアするとリセットされます。 |
 
 `szString`
 

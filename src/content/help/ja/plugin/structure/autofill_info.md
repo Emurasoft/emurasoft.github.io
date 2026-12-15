@@ -48,6 +48,7 @@ typedef struct _AUTOFILL_INFO {
 | FLAG\_FILL\_FLASH | フラッシュ フィルの動作を実行します。つまり、検出されたパターンに基づいて、ソース範囲の値をターゲット範囲に適用します。このフラグは垂直方向にのみ適用されます。 |
 | FLAG\_FILL\_DONT\_OVERWRITE | オートフィルの動作はターゲット範囲にある既存のセルを上書きしないこととします。これは FLAG\_FILL\_FLASH と共に使用することはできません。 |
 | FLAG\_FILL\_REPEAT | オートフィルの動作は最終行まで空でないセルの値を使用して繰り返されます。これは FLAG\_FILL\_FLASH と共に使用することはできません。 |
+| FLAG\_FILL\_EXPAND\_SELECTION | オートフィルの動作の後、入力先のセルを選択します。 |
 
 `nIncrement`
 

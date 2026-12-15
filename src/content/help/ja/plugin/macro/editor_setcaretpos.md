@@ -3,7 +3,7 @@
 カーソル位置を設定します。このインライン関数を使うか、または [EE\_SET\_CARET\_POS メッセージ](../message/ee_set_caret_pos) を直接送ることができます。
 
 ```cpp
-Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## パラメーター
@@ -21,7 +21,8 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | POS\_VIEW | 表示座標 |
 | POS\_LOGICAL\_A | 論理座標 (2バイト文字を 2 と数えます) |
 | POS\_LOGICAL\_W | 論理座標 (2バイト文字を 1 と数えます) |
-| POS\_CELL | CSV セル単位 |
+| POS\_CELL\_LOGICAL | CSV セル単位 (論理座標) |
+| POS\_CELL\_VIEW | CSV セル単位 (表示座標) |
 | POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER または POS\_SCROLL\_TOP と共に指定し、カーソル位置が既にウィンドウ内に存在していても常に移動します。 |
 | POS\_SCROLL\_CENTER | カーソル位置がウィンドウの中央になるようにします。 |
 | POS\_SCROLL\_DONT\_CARE | カーソル位置はウィンドウ内のスクロールの量がもっとも少なくなる位置になります。 |

@@ -4,7 +4,7 @@
 [EE\_REPLACE\_IN\_FILESW メッセージ](../message/ee_replace_in_filesw) を使うことができます。
 
 ```cpp
-Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
+BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
 
 ## パラメーター

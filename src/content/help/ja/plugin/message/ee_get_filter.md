@@ -13,7 +13,7 @@ lParam = (LPARAM)(int)iFilter;
 
 `pFilterInfo`
 
-[FILTER\_INFO\_EX 構造体](../structure/filter_info_ex) へのポインターを指定します。
+[FILTER\_INFO\_EX 構造体](../structure/filter_info_ex) へのポインターを指定します。`cbSize` フィールドには `sizeof(FILTER_INFO_EX)` を設定する必要があります。
 
 `iFilter`
 
@@ -21,4 +21,4 @@ lParam = (LPARAM)(int)iFilter;
 
 ## 戻り値
 
-iFilter が 0 以上でメッセージが成功すると、戻り値は TRUE になります。iFilter が -1 の場合、戻り値はフィルターの数になります。
+iFilter が 0 以上でメッセージが成功すると、戻り値は TRUE になります。iFilter が -1 の場合、戻り値はフィルターの数になります。`cbSize` フィールドが正しくない場合、またはフィルター ツール バーが作成されていない場合、戻り値は 0 になります。

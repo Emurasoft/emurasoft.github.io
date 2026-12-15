@@ -1,6 +1,6 @@
 # EE\_CONVERT
 
-文字変換を行います。このメッセージを直接送るか、または [Editor\_Convert インライン関数](../macro/editor_convert) を使うことができます。
+文字変換を行います。このメッセージを直接送ることができます。[Editor\_Convert インライン関数](../macro/editor_convert) は、このメッセージの代わりに [EE\_CONVERT\_EX](ee_convert_ex) メッセージを送ります。
 
 ```cpp
 EE_CONVERT
@@ -21,9 +21,35 @@ lParam = (LPARAM) (LPCWSTR) szChars;
 | FLAG\_HAN\_TO\_ZEN | 全角に変換します |
 | FLAG\_ZEN\_TO\_HAN | 半角に変換します |
 | FLAG\_CAPITALIZE | 単語の最初の文字を大文字に変換します |
-| FLAG\_MAKE\_LOWER | 小文字に変換します (ロケール依存) |
-| FLAG\_MAKE\_UPPER | 大文字に変換します (ロケール依存) |
-| FLAG\_CAPITALIZE | 単語の最初の文字を大文字に変換します (ロケール依存) |
+| FLAG\_MAKE\_LOWER\_L | 小文字に変換します (ロケール依存) |
+| FLAG\_MAKE\_UPPER\_L | 大文字に変換します (ロケール依存) |
+| FLAG\_CAPITALIZE\_L | 単語の最初の文字を大文字に変換します (ロケール依存) |
+| FLAG\_NORM\_FORM\_C | 正規化形式 C に正規化します |
+| FLAG\_NORM\_FORM\_D | 正規化形式 D に正規化します |
+| FLAG\_NORM\_FORM\_KC | 正規化形式 KC に正規化します |
+| FLAG\_NORM\_FORM\_KD | 正規化形式 KD に正規化します |
+| FLAG\_TRIM\_RIGHT | 行末の空白を削除します |
+| FLAG\_TRIM\_LEFT | 行頭の空白を削除します |
+| FLAG\_INDENT | 行をインデントします |
+| FLAG\_UNINDENT | 行のインデントを解除します |
+| FLAG\_ENCODE\_HTML\_CHAR\_REF | HTML 文字参照にエンコードします |
+| FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | HTML 文字実体参照にエンコードします |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | HTML 文字参照をデコードします |
+| FLAG\_ENCODE\_UCN | ユニバーサル文字名にエンコードします |
+| FLAG\_DECODE\_UCN | ユニバーサル文字名をデコードします |
+| FLAG\_ENCODE\_PERCENT | パーセント エンコードでエンコードします |
+| FLAG\_ENCODE\_PERCENT\_UTF8 | パーセント エンコード (UTF-8) でエンコードします |
+| FLAG\_DECODE\_PERCENT | パーセント エンコードをデコードします |
+| FLAG\_DECODE\_PERCENT\_UTF8 | パーセント エンコード (UTF-8) をデコードします |
+| FLAG\_ENCODE\_BASE64 | Base64 でエンコードします |
+| FLAG\_ENCODE\_BASE64\_UTF8 | Base64 (UTF-8) でエンコードします |
+| FLAG\_DECODE\_BASE64 | Base64 をデコードします |
+| FLAG\_DECODE\_BASE64\_UTF8 | Base64 (UTF-8) をデコードします |
+| FLAG\_DECODE\_MIME\_BASE64 | MIME Base64 をデコードします |
+| FLAG\_MARKDOWN\_TO\_HTML | Markdown を HTML に変換します |
+| FLAG\_HTML\_TO\_MARKDOWN | HTML を Markdown に変換します |
+| FLAG\_MARKDOWN\_TO\_TEXT | Markdown をプレーン テキストに変換します |
+| FLAG\_HTML\_TO\_TEXT | HTML をプレーン テキストに変換します |
 | FLAG\_CONVERT\_SELECT\_ALL | テキスト全部を対象とします。これが指定されていない場合、選択テキストのみを対象とします。 |
 | FLAG\_CONVERT\_KATA | かたかなを対象とします |
 | FLAG\_CONVERT\_ALPHANUMERIC | 英数字を対象とします |

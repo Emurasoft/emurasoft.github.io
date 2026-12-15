@@ -3,7 +3,7 @@
 ウィンドウの再描画を行うかどうかフラグを取得します。このインライン関数を使うか、または [EE\_GET\_REDRAW メッセージ](../message/ee_get_redraw) を直接送ることができます。
 
 ```cpp
-Editor_GetRedraw( HWND hwnd );
+BOOL Editor_GetRedraw( HWND hwnd );
 ```
 
 ## パラメーター

@@ -7,10 +7,6 @@
 EE_GET_CONFIGA
 wParam = MAKEWPARAM(0, (iDoc)+1);
 lParam = (LPARAM) (LPSTR) szConfigName;
-または
-EE_GET_CONFIGA
-wParam = 0;
-lParam = (LPARAM) (LPSTR) szConfigName;
 ```
 
 ## パラメーター

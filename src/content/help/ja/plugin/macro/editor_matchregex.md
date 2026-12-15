@@ -3,7 +3,8 @@
 正規表現で指定する文字列が一致するかどうかを調べます。このインライン関数を使うか、または [EE\_MATCH\_REGEX メッセージ](../message/ee_match_regex) を直接送ることができます。
 
 ```cpp
-Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO_EX* pMatchRegexInfo );
+int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO_EX* pMatchRegexInfo );
+int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 ```
 
 ## パラメーター

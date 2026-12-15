@@ -24,7 +24,7 @@ typedef struct _COMPARE_INFO {
 
 |     |     |
 | --- | --- |
-| COMPARE\_GENERATE\_REPORT | レポート ファイルを作成します。ファイルのパスは strResultFileName パラメーターに指定する必要があります。 |
+| COMPARE\_GENERATE\_REPORT | レポート ファイルを作成します。ファイルのパスは `pszResultFileName` フィールドに指定する必要があります。 |
 | COMPARE\_IGNORE\_CASE | 大文字と小文字を区別しません。 |
 | COMPARE\_IGNORE\_COMMENT | コメントを無視します。 |
 | COMPARE\_IGNORE\_CRLF | 改行コードの違いを無視します。 |
@@ -46,6 +46,7 @@ typedef struct _COMPARE_INFO {
 | COMPARE\_RESET\_AFTER | 比較とレポート作成の後、比較や同期スクロールをリセットして比較結果をクリアします。COMPARE\_GENERATE\_REPORT も指定する必要があります。 |
 | COMPARE\_RESTORE\_POS | 終了時、ウィンドウ位置を復元します。 |
 | COMPARE\_SPLIT\_VERT | ウィンドウを左右に分割して文書を表示します。 |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 相違を強調表示せずに、2 つの文書を分割したウィンドウに表示します。 |
 | COMPARE\_SWITCH\_NO\_WRAP | 折り返さないに切り替えます。 |
 | COMPARE\_SYNC\_CARET | カーソル位置を同期します。 |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 水平スクロールを同期します。 |

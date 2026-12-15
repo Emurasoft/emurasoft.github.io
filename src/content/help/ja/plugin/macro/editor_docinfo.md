@@ -4,10 +4,14 @@
 [EE\_INFO メッセージ](../message/ee_info) を直接送ることができます。
 
 ```cpp
-Editor_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
+LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
 ```
 
 ## パラメーター
+
+`hwnd`
+
+EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
 `nCmd`
 

@@ -4,7 +4,7 @@
 [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) メッセージを直接送ることができます。
 
 ```cpp
-Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLevelData );
+BOOL Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLevelData );
 ```
 
 ## パラメーター

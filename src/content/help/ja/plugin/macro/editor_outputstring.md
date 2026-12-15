@@ -4,7 +4,7 @@
 [EE\_OUTPUT\_STRINGメッセージ](../message/ee_output_string) を直接送ることができます。
 
 ```cpp
-Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
+BOOL Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
 ```
 
 ## パラメーター

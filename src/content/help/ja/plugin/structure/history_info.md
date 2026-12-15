@@ -21,39 +21,38 @@ typedef struct _HISTORY_INFO {
 
 `nFlags`
 
-Specifies a combination of the following values.
+次の値の組み合わせです。HISTORY\_TYPE\_MASK でマスクした値が、HISTORY\_INSERT\_CHAR などの操作の種類です。plugin.h で定義されている他の HISTORY\_\* の種類やフラグが設定されることもあります。
 
 |     |     |
 | --- | --- |
-| HISTORY\_INSERT\_CHAR | A character was inserted. |
-| HISTORY\_BACK\_SPACE | The back space key was pressed to remove a character. |
-| HISTORY\_DELETE\_CHAR | The Delete key was pressed to remove a character. |
-| HISTORY\_INSERT\_STRING | A string was inserted. |
-| HISTORY\_DELETE\_STRING | A string was deleted. |
-| HISTORY\_INSERT\_TAB\_SEL | The Tab key was pressed to indent the selection. |
-| HISTORY\_MODIFIED | The document was modified. |
-| HISTORY\_COMBINED | This history event should be combined with earlier event(s). |
-| HISTORY\_CR\_ONLY | The removed character was CR only. |
-| HISTORY\_LF\_ONLY | The removed character was LF only. |
-| HISTORY\_SEL\_BOX | The inserted string was a vertical selection. |
-| HISTORY\_INSIDE\_UNDO | The operation was inside the Undo command. |
-| HISTORY\_INSIDE\_REDO | The operation was inside the Redo command. |
+| HISTORY\_INSERT\_CHAR | 文字が挿入されました。 |
+| HISTORY\_BACK\_SPACE | BackSpace キーが押されて文字が削除されました。 |
+| HISTORY\_DELETE\_CHAR | Delete キーが押されて文字が削除されました。 |
+| HISTORY\_INSERT\_STRING | 文字列が挿入されました。 |
+| HISTORY\_DELETE\_STRING | 文字列が削除されました。 |
+| HISTORY\_MODIFIED | 文書が変更されました。 |
+| HISTORY\_COMBINED | この履歴イベントは前のイベントと結合されます。 |
+| HISTORY\_CR\_ONLY | 削除された文字は CR のみでした。 |
+| HISTORY\_LF\_ONLY | 削除された文字は LF のみでした。 |
+| HISTORY\_SEL\_BOX | 挿入された文字列は箱型選択でした。 |
+| HISTORY\_INSIDE\_UNDO | 元に戻すコマンドの中での操作です。 |
+| HISTORY\_INSIDE\_REDO | やり直しコマンドの中での操作です。 |
 
 `ptTop`
 
-This member contains the previous cursor position. If the nFlags member contains HISTORY\_INSERT\_STRING, this member is the starting position of the selection.
+このメンバーは以前のカーソル位置を含みます。nFlags メンバーが HISTORY\_INSERT\_STRING を含む場合、このメンバーは選択範囲の開始位置です。
 
 `ptBottom`
 
-If the nFlags member contains HISTORY\_INSERT\_STRING, this member is the ending position of the selection. Otherwise, this member is ignored.
+nFlags メンバーが HISTORY\_INSERT\_STRING を含む場合、このメンバーは選択範囲の終了位置です。それ以外の場合、このメンバーは無視されます。
 
 `nChar`
 
-If the nFlags member contains HISTORY\_BACK\_SPACE or HISTORY\_DELETE\_CHAR, this member contains the character removed.
+nFlags メンバーが HISTORY\_BACK\_SPACE または HISTORY\_DELETE\_CHAR を含む場合、このメンバーは削除された文字を含みます。
 
 `pszString`
 
-If the nFlags member contains HISTORY\_DELETE\_STRING, this member contains the string removed.
+nFlags メンバーが HISTORY\_DELETE\_STRING を含む場合、このメンバーは削除された文字列を含みます。
 
 ## バージョン
 

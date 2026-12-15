@@ -4,7 +4,7 @@
 [EE\_SPLIT\_COLUMN](../message/ee_split_column) メッセージを直接送ることができます。
 
 ```cpp
-Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert );
+HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, int nNumOfColumns, int nLimit, LPCWSTR pszSeparator, LPCWSTR pszLocale );
 ```
 
 ## パラメーター
@@ -34,6 +34,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | NORM\_IGNORENONSPACE | 場所を取らない文字を区別しないで並べ替えます。 |
 | NORM\_IGNORESYMBOLS | 記号を無視して並べ替えます。 |
 | NORM\_IGNOREWIDTH | 半角文字と全角文字の違いは無視されます。例えば、「Ｃａｔ」と「cat」は同一とみなされます。全角文字は中国語と日本語の文章で使用されているフォーマットです。 |
+| SORT\_ASCEND | 昇順に並べ替えます。このフラグが指定されていない場合は、降順に並べ替えます。 |
 | SORT\_BINARY\_COMPARISON | ロケールを無視して、高速にバイナリ比較を行います。 |
 | SORT\_DATE | 日付と時刻で並べ替えます。 |
 | SORT\_DELETE\_DUPLICATE | 重複した分割文字列を削除します。 |
@@ -63,7 +64,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 anColumns で指定した列の数を指定します。
 
-`nLimitTo`
+`nLimit`
 
 セル毎の分割の最大数を指定します。
 

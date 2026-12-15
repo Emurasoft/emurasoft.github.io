@@ -20,11 +20,27 @@ typedef struct _LOAD_FILE_INFO_EX {
 } LOAD_FILE_INFO_EX;
 ```
 
+[EE\_LOAD\_FILEA](../message/ee_load_filea) と [EE\_LOAD\_FILEW](../message/ee_load_filew) メッセージは、カーソルの初期位置を追加した LOAD\_FILE\_INFO\_EX\_V2 構造体も受け付けます。
+
+```cpp
+typedef struct _LOAD_FILE_INFO_EX_V2 {
+	size_t cbSize;
+	UINT nCP;
+	BOOL bDetectUnicode;
+	BOOL bDetectAll;
+	BOOL bDetectCharset;
+	BOOL bDetectUTF8;
+	UINT nFlags;
+	INT_PTR xCursor;
+	INT_PTR yCursor;
+} LOAD_FILE_INFO_EX_V2;
+```
+
 ## フィールド
 
 `cbSize`
 
-sizeof(LOAD\_FILE\_INFO\_EX) を指定します。
+sizeof(LOAD\_FILE\_INFO\_EX) を指定します。 `xCursor` と `yCursor` フィールドを使用する場合は、sizeof(LOAD\_FILE\_INFO\_EX\_V2) を指定します。
 
 `nCP`
 
@@ -72,3 +88,11 @@ TRUEなら、UTF-8を検出します。
 | LFI\_USE\_DISK\_MODE | ファイルを開く際、ディスク モードを使用します。 |
 | LFI\_DONT\_USE\_DISK\_MODE | ファイルを開く際、ディスク モードを使用しません。LFI\_USE\_DISK\_MODE も LFI\_DONT\_USE\_DISK\_MODE も指定されていない場合、EmEditor は開こうとするファイルのサイズによって自動的にディスク モードを使用するかどうかを選択します。 |
 | LFI\_DONT\_ADD\_RECENT | 最近使ったファイルにファイル パスを追加しません。 |
+
+`xCursor`
+
+LOAD\_FILE\_INFO\_EX\_V2 のみ。ファイルを開いた後にカーソルを置く列を、論理座標で 0 から始まる値で指定します。既定のカーソル位置のままにするには、 `xCursor` と `yCursor` の両方に INT\_MIN を指定します。
+
+`yCursor`
+
+LOAD\_FILE\_INFO\_EX\_V2 のみ。ファイルを開いた後にカーソルを置く行を、論理座標で 0 から始まる値で指定します。

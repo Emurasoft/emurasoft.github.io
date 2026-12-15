@@ -57,6 +57,7 @@ typedef struct _GET_COLOR_INFO {
 | SMART\_COLOR\_FONT\_ITALIC | 斜体フォントです。 |
 | SMART\_COLOR\_FONT\_WIGGLY | 波線が付いたフォントです。 |
 | SMART\_COLOR\_FONT\_DOTTED | 線の場合、点線です。 |
+| SMART\_COLOR\_FONT\_THICK\_LINE | 線の場合、太線です。 |
 
 ## バージョン
 

@@ -6,7 +6,7 @@
 typedef struct _REARRANGE_COLUMNS_INFO {
 	UINT cbSize;
 	UINT nColumnArraySize;
-	const INT* piColumn;
+	const int* piColumn;
 } REARRANGE_COLUMNS_INFO;
 ```
 
@@ -16,7 +16,7 @@ typedef struct _REARRANGE_COLUMNS_INFO {
 
 このデータ構造体のサイズ、sizeof( REARRANGE\_COLUMNS\_INFO )を指定します。
 
-`nSize`
+`nColumnArraySize`
 
 `piColumn` フィールドに指定する列の数を指定します。
 

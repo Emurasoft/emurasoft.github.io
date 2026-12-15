@@ -10,9 +10,9 @@ wParam = 0;
 
 ## パラメーター
 
-`pRegSetValueInfo`
+`pRegQueryValueInfo`
 
-[REG\_QUERY\_VALUE\_INFO 構造体](../structure/reg_query_value_info) へのポインター。
+[REG\_QUERY\_VALUE\_INFO 構造体](../structure/reg_query_value_info) へのポインター。`cbSize` フィールドは sizeof(REG\_QUERY\_VALUE\_INFO) である必要があります。そうでない場合、このメッセージは何もせず 0 を返します。
 
 ## 戻り値
 

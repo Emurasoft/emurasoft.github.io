@@ -4,7 +4,7 @@
 [EE\_GET\_TEXTW メッセージ](../message/ee_get_textw) を直接送ることができます。
 
 ```cpp
-Editor_GetTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
+UINT_PTR Editor_GetTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 ```
 
 ## パラメーター

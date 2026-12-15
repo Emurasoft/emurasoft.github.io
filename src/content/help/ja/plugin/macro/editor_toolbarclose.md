@@ -3,7 +3,7 @@
 カスタム ツール バーを閉じます。このインライン関数を使うか、または [EE\_TOOLBAR\_CLOSE メッセージ](../message/ee_toolbar_close) を直接送ることができます。
 
 ```cpp
-Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+BOOL Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 ```
 
 ## パラメーター
@@ -12,7 +12,7 @@ Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`nCmdID`
+`nCustomRebarID`
 
 閉じるツール バーを指定します。EE\_TOOLBAR\_OPEN メッセージからの戻り値になります。
 

@@ -3,7 +3,7 @@
 選択範囲の開始位置を設定します。このインライン関数を使うか、または [EE\_SET\_ANCHOR\_POS メッセージ](../message/ee_set_anchor_pos) を直接送ることができます。
 
 ```cpp
-Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+HRESULT Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## パラメーター
@@ -21,7 +21,8 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | POS\_VIEW | 表示座標 |
 | POS\_LOGICAL\_A | 論理座標 (2バイト文字を 2 と数えます) |
 | POS\_LOGICAL\_W | 論理座標 (2バイト文字を 1 と数えます) |
-| POS\_CELL | CSV セル単位 |
+| POS\_CELL\_LOGICAL | CSV セル単位 (論理座標) |
+| POS\_CELL\_VIEW | CSV セル単位 (表示座標) |
 
 `pptPos`
 
@@ -29,7 +30,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 戻り値
 
-戻り値は利用されません。
+成功すると `S_OK` を返します。`pptPos` が NULL の場合、または指定した位置が無効な場合は `E_INVALIDARG` を返します。
 
 ## バージョン
 

@@ -4,7 +4,7 @@
 [EE\_SET\_STATUSA メッセージ](../message/ee_set_statusa) を直接送ることができます。
 
 ```cpp
-Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
+void Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 ```
 
 ## パラメーター

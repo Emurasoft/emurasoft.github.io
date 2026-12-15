@@ -1,19 +1,19 @@
 # EP\_DISABLE\_AUTO\_COMPLETE
 
-括弧/引用符機能の自動完了を無効にするかどうかを尋ねます。この機能は、設定プロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) にある \[対応する括弧を強調する\] チェック ボックスによって定義されます。
+括弧/引用符機能の自動完了を無効にするかどうかを尋ねます。この機能は、設定プロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) にある \[括弧/引用符の自動補完\] チェック ボックスによって定義されます。
 
 ```
 EP_DISABLE_AUTO_COMPLETE
-hwnd = hwndParent;
+hwnd = hwndView;
 wParam = 0;
 lParam = 0;
 ```
 
 ## パラメーター
 
-`hwndParent`
+`hwndView`
 
-プラグイン設定用ダイアログボックスのウィンドウ ハンドルが格納されています。
+EmEditor ビューのウィンドウ ハンドルが格納されています。
 
 ## 戻り値
 

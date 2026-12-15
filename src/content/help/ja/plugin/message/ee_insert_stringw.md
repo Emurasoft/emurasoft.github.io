@@ -22,6 +22,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 | OVERWRITE\_OVERWRITE | 常に既存の文字列に上書きします。 |
 | KEEP\_SOURCE\_RETURN\_TYPE | szString パラメーターで指定されている改行コード (CR のみ、LF のみ、または CR+LF) を保持します。 |
 | KEEP\_DEST\_RETURN\_TYPE | 挿入先のカーソル位置の改行コードを保持します。 |
+| INSERT\_STRING\_BSTR | `szString` は BSTR です。長さは `SysStringLen` から取得されるため、文字列にヌル文字を含めることができます。 |
 
 `szString`
 
@@ -29,7 +30,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## 戻り値
 
-戻り値は利用されません。
+戻り値は S\_OK です。INSERT\_STRING\_BSTR が指定され、文字列にヌル文字が含まれていて、文書がバイナリのエンコードで開かれていない場合は、何も挿入されず、戻り値は E\_NULL\_FOUND になります。
 
 ## バージョン
 

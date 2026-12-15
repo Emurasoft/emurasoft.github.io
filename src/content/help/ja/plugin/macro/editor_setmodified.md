@@ -4,7 +4,7 @@
 [EE\_SET\_MODIFIED メッセージ](../message/ee_set_modified) を直接送ることができます。
 
 ```cpp
-Editor_SetModified( HWND hwnd, BOOL bModified );
+void Editor_SetModified( HWND hwnd, BOOL bModified );
 ```
 
 ## パラメーター

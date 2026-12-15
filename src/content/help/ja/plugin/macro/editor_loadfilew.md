@@ -4,7 +4,9 @@
 [EE\_LOAD\_FILEW メッセージ](../message/ee_load_filew) を直接送ることができます。
 
 ```cpp
-Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfoEx, LPCWSTR szFileName
+BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCWSTR szFileName
+);
+BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* pLoadFileInfo, LPCWSTR szFileName
 );
 ```
 
@@ -14,9 +16,9 @@ Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfoEx, LPCWSTR szFileN
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`pLoadFileInfoEx`
+`pLoadFileInfo`
 
-[LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULLを指定すると、プロパティで設定された既定値で開きます。
+[LOAD\_FILE\_INFO\_EX または LOAD\_FILE\_INFO\_EX\_V2 構造体](../structure/load_file_info) へのポインターを指定します。初期のカーソル位置を指定するには LOAD\_FILE\_INFO\_EX\_V2 を使用します。NULLを指定すると、プロパティで設定された既定値で開きます。
 
 `szFileName`
 

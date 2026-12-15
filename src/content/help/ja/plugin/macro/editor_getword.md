@@ -4,7 +4,7 @@
 [EE\_GET\_WORD メッセージ](../message/ee_get_word) を直接送ることができます。
 
 ```cpp
-Editor_GetWord( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
+UINT_PTR Editor_GetWord( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 ```
 
 ## パラメーター

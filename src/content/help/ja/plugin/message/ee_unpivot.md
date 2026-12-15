@@ -4,7 +4,7 @@ CSV データを平らにして行に変換します。このメッセージを�
 
 ```cpp
 EE_UNPIVOT
-wParam = (WPARAM)(UNPIVOT*)pInfo;
+wParam = (WPARAM)(UNPIVOT_INFO*)pInfo;
 lParam = 0;
 ```
 

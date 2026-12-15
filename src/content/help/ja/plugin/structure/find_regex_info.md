@@ -11,9 +11,9 @@ typedef struct _FIND_REGEX_INFO {
 	LPCWSTR* ppszStart;
 	LPCWSTR* ppszEnd;
 	LPCWSTR* ppszNext;
-	LPCWSTR pszReplace;
-	LPWSTR pszResult;
-	UINT cchResult;
+	LPCWSTR pszReplace; // new v9
+	LPWSTR pszResult; // new v9
+	UINT cchResult; // new v9
 } FIND_REGEX_INFO;
 ```
 

@@ -3,7 +3,7 @@
 重複行を削除またはブックマークします。このインライン関数を使うか、または [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) メッセージを直接送ることができます。
 
 ```cpp
-Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColumns, INT_PTR* pnFound, int nNumOfColumnsToCombine = 0, int* anColumnsToCombine = NULL, LPCWSTR pszInsert = NULL, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
+HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColumns, INT_PTR* pnFound, int nNumOfColumnsToCombine = 0, int* anColumnsToCombine = NULL, LPCWSTR pszInsert = NULL, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## パラメーター
@@ -20,12 +20,11 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | --- | --- |
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 隣接する行のみを調べます。このフラグは文書が既に並べ替えられている場合に使用すると便利です。 |
 | MANAGE\_DUPLICATES\_BOOKMARK | 重複行にブックマークを設定します。このフラグが指定されていない場合は、重複行を削除します。 |
-| MANAGE\_DUPLICATES\_COMBINE | CSV 文書の上下隣の重複したセルを結合します。 |
 | MANAGE\_DUPLICATES\_IGNORE\_CASE | 大文字と小文字を区別しません。 |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | CSV 文書の場合、空のセルを無視します。複数の列が指定されている場合、指定した列のすべてのセルが空である必要があります。 |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | 空行を無視します。 |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | 各重複のすべての行を削除、または各重複のすべての行にブックマークを設定します。 |
-| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 箱型選択または複数選択が存在する時、選択された文字列のみを調べます。 |
+| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 箱型選択または複数選択が存在する時、選択された文字列のみを調べます。この定数は plugin.h で MANAGE\_DUPLIDATES と綴られています。 |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | 選択範囲のみ調べます。 |
 
 `nNumOfColumns`
@@ -40,27 +39,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 削除またはブックマークされた (既にブックマークされている行も含む) 行数が格納されます。
 
-`nNumOfColumns`
-
-`anColumns` フィールドに指定されているカラムの数を指定します。これが 0 だと行全体が指定されることになります。
-
-`anColumns`
-
-重複行を調べるカラムの 0 を基底とするインデックスの配列を指定します。 `nNumOfColumns` フィールドが 0 の場合 NULL を指定することができます。
-
 `nNumOfColumnsToCombine`
 
 `anColumnsToCombine` フィールドに指定されているカラムの数を指定します。
 
 `anColumnsToCombine`
 
-結合するカラムの 0 を基底とするインデックスの配列を指定します。 `nNumOfColumns` フィールドが 0 の場合 NULL を指定することができます。
+結合するカラムの 0 を基底とするインデックスの配列を指定します。 `nNumOfColumnsToCombine` フィールドが 0 の場合 NULL を指定することができます。カラムが結合されるのは `nNumOfColumns` が 0 より大きい場合のみです。それ以外の場合、 `anColumnsToCombine`、 `pszInsert`、 `nCombineFlags`、 `pszLocale` は無視されます。
 
 `pszInsert`
 
 CSV 文書の上下隣の重複したセルを結合する時に挿入する文字列を指定します。
 
-`nFlags`
+`nCombineFlags`
 
 次の値の組み合わせを指定します。文字列を並べ替えるには SORT\_ENABLED を指定する必要があり、他のフラグと組み合わせて並べ替えの動作を指定します。重複した文字列を削除するには SORT\_DELETE\_DUPLICATE を指定する必要があります。
 
@@ -71,6 +62,7 @@ CSV 文書の上下隣の重複したセルを結合する時に挿入する文�
 | NORM\_IGNORENONSPACE | 場所を取らない文字を区別しないで並べ替えます。 |
 | NORM\_IGNORESYMBOLS | 記号を無視して並べ替えます。 |
 | NORM\_IGNOREWIDTH | 半角文字と全角文字の違いは無視されます。例えば、「Ｃａｔ」と「cat」は同一とみなされます。全角文字は中国語と日本語の文章で使用されているフォーマットです。 |
+| SORT\_ASCEND | 昇順に並べ替えます。このフラグが指定されていない場合は、降順に並べ替えます。 |
 | SORT\_BINARY\_COMPARISON | ロケールを無視して、高速にバイナリ比較を行います。 |
 | SORT\_DATE | 日付と時刻で並べ替えます。 |
 | SORT\_DELETE\_DUPLICATE | 重複した分割文字列を削除します。 |

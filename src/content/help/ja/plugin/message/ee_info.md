@@ -4,7 +4,7 @@
 
 ```cpp
 EE_INFO
-wParam = (WPARAM)nCmd;
+wParam = (WPARAM)(int)nCmd;
 lParam = (LPARAM)lParam;
 ```
 
@@ -48,22 +48,22 @@ lParam = (LPARAM)lParam;
 | EI\_IS\_WINDOW\_COMBINED | ウィンドウが結合された状態かどうかを取得します。 | 使用されません。 | (BOOL)bCombined |
 | EI\_WINDOW\_COMBINE | ウィンドウの結合状態を設定します。 | (BOOL)bCombined<br> TRUEなら結合します。FALSEなら結合を解除します。 | 使用されません。 |
 | EI\_IS\_UNDO\_COMBINED | TRUE だと挿入文字列を一度に元に戻します。FALSE だと文字単位で元に戻します。 | 使用されません。 | (BOOL)bCombined |
-| EI\_GET\_DOC\_COUNT | 現在のフレーム ウィンドウに開かれているドキュメントの数を返します。 (EmEditor Professional 5.00 以上のみ) | 使用されません。 | (int)nCount<br> ドキュメントの数を返します。 |
+| EI\_GET\_DOC\_COUNT | 現在のフレーム ウィンドウに開かれているドキュメントの数を返します。 (EmEditor Professional 5.00 以上のみ) | (int)nFlag<br> FLAG\_TAB\_INDEX (0) を指定するとタブを数え、FLAG\_REAL\_DOC\_INDEX (1) を指定すると分割ウィンドウ内の個々の文書を数えます。 | (int)nCount<br> ドキュメントの数を返します。nFlag が正しくない場合は 0 を返します。 |
 | EI\_INDEX\_TO\_DOC | ドキュメントのインデックスからハンドルに変換します。 (EmEditor Professional 5.00 以上のみ) | ドキュメントの 0 を基底とするインデックスを指定します。 | (HEEDOC)hDoc<br> ドキュメントへのハンドルを返します。 |
 | EI\_DOC\_TO\_INDEX | ドキュメントのハンドルからインデックスに変換します。 | ドキュメントへのハンドルを指定します。 | (int)nIndex<br> ドキュメントの 0 を基底とするインデックスを返します。 |
 | EI\_ZORDER\_TO\_DOC | ドキュメントの Z オーダーからハンドルに変換します。 | ドキュメントの 0 を基底とするZオーダーを指定します。 | (HEEDOC)hDoc<br> ドキュメントへのハンドルを返します。 |
 | EI\_DOC\_TO\_ZORDER | ドキュメントのハンドルから Z オーダーに変換します。 | ドキュメントへのハンドルを指定します。 | (int)nZOrder<br> ドキュメントの 0 を基底とする Z オーダーを返します。 |
-| EI\_GET\_ACTIVE\_INDEX | アクティブなドキュメントのインデックスを取得します。 | 使用されません。 | (int)nIndex<br> ドキュメントの 0 を基底とするインデックスを返します。 |
+| EI\_GET\_ACTIVE\_INDEX | アクティブなドキュメントのインデックスを取得します。 | (int)nFlag<br> FLAG\_TAB\_INDEX (0) を指定するとタブのインデックスを取得し、FLAG\_REAL\_DOC\_INDEX (1) を指定すると分割ウィンドウ内の個々の文書の中でのインデックスを取得します。 | (int)nIndex<br> ドキュメントの 0 を基底とするインデックスを返します。 |
 | EI\_SET\_ACTIVE\_INDEX | ドキュメントをアクティブにします。 | 使用されません。 | (BOOL)bSuccess<br> 成功すると TRUE を、失敗すると FALSE を返します。 |
 | EI\_GET\_FULL\_TITLEA | ドキュメントの長いタイトルを ANSI 文字列で取得します。 | (LPSTR)szＴｉｔｌｅ<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH バイトを確保しておく必要があります。 | 使用されません。 |
 | EI\_GET\_FULL\_TITLEW | ドキュメントの長いタイトルを Unicode 文字列で取得します。 | (LPWSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | 使用されません。 |
 | EI\_GET\_SHORT\_TITLEA | ドキュメントの短いタイトルを ANSI 文字列で取得します。 | (LPSTR)szＴｉｔｌｅ<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH バイトを確保しておく必要があります。 | 使用されません。 |
 | EI\_GET\_SHORT\_TITLEW | ドキュメントの短いタイトルを Unicode 文字列で取得します。 | (LPWSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | 使用されません。 |
-| EI\_GET\_SAVE\_AS\_TITLEA | ドキュメントの長いタイトルからファイルが変更されたかどうかを示すアスタリスク「\*」を除いた文字列を ANSI 文字列で取得します。 | (LPSTR)szＴｉｔｌｅ<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH バイトを確保しておく必要があります。 | 使用されません。 |
-| EI\_GET\_SAVE\_AS\_TITLEW | ドキュメントの長いタイトルからファイルが変更されたかどうかを示すアスタリスク「\*」を除いた文字列を Unicode 文字列で取得します。 | (LPWSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | 使用されません。 |
+| EI\_GET\_SAVE\_AS\_TITLEA | ドキュメントの完全パスを ANSI 文字列で取得します。無題の場合は空の文字列を取得します。 | (LPSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH バイトを確保しておく必要があります。 | 使用されません。 |
+| EI\_GET\_SAVE\_AS\_TITLEW | ドキュメントの完全パスを Unicode 文字列で取得します。無題の場合は空の文字列を取得します。 | (LPWSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | 使用されません。 |
 | EI\_MOVE\_ORDER | ドキュメントのタブの順番を変更します。 | 移動先のTabの位置を 0 を基底とするインデックスで指定します。 | 使用されません。 |
 | EI\_CLOSE\_DOC | ドキュメントを閉じます。 | 使用されません。 | (BOOL)bSuccess<br> 成功すると TRUE を、失敗すると FALSE を返します。 |
-| EI\_SAVE\_DOC | ドキュメントを保存します。無題の場合は「名前を付けて保存」ダイアログ ボックスが表示されます。 | 使用されません。 | (BOOL)bSuccess<br> 成功すると TRUE を、失敗すると FALSE を返します。無題の場合に「名前を付けて保存」ダイアログ ボックスで \[キャンセル\] を選択すると、FALSE を返します。 |
+| EI\_SAVE\_DOC | ドキュメントが更新されていて書き換え禁止でない場合に保存します。無題の場合は「名前を付けて保存」ダイアログ ボックスが表示されます。 | 使用されません。 | 使用されません。 |
 | EI\_GET\_CURRENT\_FOLDER | 現在の作業フォルダーを取得します。 | (LPWSTR)szDir<br> フォルダー名を取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | 使用されません。 |
 | EI\_IS\_LARGE\_DOC | 非常に大きなファイルかどうかを取得します。 | 使用されません。 | (BOOL)bLarge<br> 非常に大きなファイルの場合は TRUE を、そうでなければ FALSE を返します。 |
 | EI\_USE\_INI | INI ファイルがレジストリの代わりに使用されているかどうかを取得します。 | 使用されません。 | (BOOL)bIni<br> INI ファイルが使用されている場合は TRUE を、レジストリが使用されている場合は FALSE を返します。 |
@@ -71,7 +71,7 @@ lParam = (LPARAM)lParam;
 | EI\_COMBINE\_HISTORY | 元に戻す履歴の1つとして、次の変更を前の変更と結合するかどうかを指定します。 | (BOOL)bCombine<br> 結合する場合は TRUE を返します | 使用されません。 |
 | EI\_GET\_BAR\_TEXT\_COLOR | カスタム バーの文字色を取得します。 | 使用されません。 | (COLORREF)clrText<br> 文字色の RGB 値。 |
 | EI\_GET\_BAR\_BACK\_COLOR | カスタム バーの背景色を取得します。 | 使用されません。 | (COLORREF)clrBack<br> 背景色の RGB 値。 |
-| EI\_GET\_RETURN\_TYPE | 現在行の改行コードを取得します。現在行が文書の最終行で改行コードを持たない場合、1つ前の行の改行コードを取得します。 | (UINT\_PTR)yLogicalLine<br> 論理行を指定します。 | (int)nReturnType<br> RETURN\_METHOD\_BOTH、RETURN\_METHOD\_CR\_ONLY、RETURN\_METHOD\_LF\_ONLY のいずれかを返します。 |
+| EI\_GET\_RETURN\_TYPE | 指定した行の改行コードを取得します。指定した行が文書の最終行で改行コードを持たない場合、1つ前の行の改行コードを取得します。 | (UINT\_PTR)yLogicalLine<br> 論理行を指定します。 | (int)nReturnType<br> RETURN\_METHOD\_BOTH、RETURN\_METHOD\_CR\_ONLY、RETURN\_METHOD\_LF\_ONLY のいずれかを返します。 |
 | EI\_GET\_ACTIVE\_DOC | アクティブなドキュメントへのハンドルを取得します。 | 使用されません。 | (HEEDOC)hDoc<br> アクティブにするドキュメントへのハンドルを返します。 |
 | EI\_SET\_ACTIVE\_DOC | ドキュメントをアクティブにします。 | (HEEDOC)hDoc<br> アクティブにするドキュメントへのハンドルを指定します。 | (BOOL)bSuccess<br>成功すると TRUE を、失敗すると FALSE を返します。 |
 | EI\_GET\_SYNC\_SESSION | ドキュメントが比較または同期スクロールモードの場合、ドキュメントのセッションIDを取得します。 | 使用されません。 | (int)nSessionID<br> ドキュメントが比較または同期スクロールモードの場合、ドキュメントのセッションIDを返します。ドキュメントが通常モードの場合、0 を返します。 |
@@ -94,13 +94,13 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_UNTITLED | 文書が無題かどうかを示すフラグを取得します。 | 使用されません。 | (BOOL)bUntitled |
 | EI\_GET\_DPI | 現在のモニターの DPI 値を取得します。 | 使用されません。 | (long)nDPI |
 | EI\_GET\_FILTER\_VISIBLE\_LINES\_ABOVE | フィルターで一致した行の上に表示する行数を取得します。 | 使用されません。 | (long)nLines |
-| EI\_SET\_FILTER\_VISIBLE\_LINES\_ABOVE | フィルターで一致した行の上に表示する行数の設定します。 | (long)nLines | 使用されません。 |
+| EI\_SET\_FILTER\_VISIBLE\_LINES\_ABOVE | フィルターで一致した行の上に表示する行数の設定します。この値は他の文書の既定値にもなり、設定に保存されます。 | (long)nLines | 使用されません。 |
 | EI\_GET\_FILTER\_VISIBLE\_LINES\_BELOW | フィルターで一致した行の下に表示する行数を取得します。 | 使用されません。 | (long)nLines |
-| EI\_SET\_FILTER\_VISIBLE\_LINES\_BELOW | フィルターで一致した行の下に表示する行数の設定します。 | (long)nLines | 使用されません。 |
+| EI\_SET\_FILTER\_VISIBLE\_LINES\_BELOW | フィルターで一致した行の下に表示する行数の設定します。この値は他の文書の既定値にもなり、設定に保存されます。 | (long)nLines | 使用されません。 |
 | EI\_GET\_DPI\_OPTIONS | モニターに関するオプションを取得します。現在のところ、DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED のみがサポートされています。DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED が設定されていると、DPI の変更に応じてウィンドウのサイズが変更されます。 | 使用されません。 | (long)nFlags |
 | EI\_SET\_DPI\_OPTIONS | モニターに関するオプションを設定します。現在のところ、DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED のみがサポートされています。DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED が設定されていると、DPI の変更に応じてウィンドウのサイズが変更されます。 | (long)nFlags | 使用されません。 |
 | EI\_GET\_REGISTERED\_NAME | \[バージョン情報\] ダイアログ ボックスに表示される、ユーザー登録されている名前を取得します。製品が登録されていない場合、空の文字列が取得されます。 | (LPWSTR)szName<br>文字列を取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_REG\_NAME 文字分を確保しておく必要があります。 | 使用されません。 |
-| EI\_VALIDATE\_CSV | CSV文書の正当性を確認してエラーを出力し、オプションによりセパレーター位置を調節します。 | (int)nFlags<br>次の値の組み合わせを指定します。<br>VALIDATE\_ADJUST\_COLUMNS, VALIDATE\_QUIET, VALIDATE\_ADJUST\_VISIBLE\_ONLY, VALIDATE\_DETECT\_NL, VALIDATE\_QUIET\_IF\_NO\_ERROR, VALIDATE\_ADJUST\_ENLARGE\_ONLY,  VALIDATE\_DETECT\_CSV,  VALIDATE\_ASYNC | (int)nResults<br>戻り値は、次の値の組み合わせになります。戻り値が 0 の場合エラーが無いことを意味します。<br>CSV\_ADJUSTED, CSV\_NL\_EMBEDDED, CSV\_ABORT, CSV\_INVALID\_QUOTES, CSV\_INCONSISTENT\_COLUMNS, CSV\_NOT\_CSV, CSV\_ASYNC\_SUCCESS,  CSV\_ASYNC\_RUNNING |
+| EI\_VALIDATE\_CSV | CSV文書の正当性を確認してエラーを出力し、オプションによりセパレーター位置を調節します。 | (int)nFlags<br>次の値の組み合わせを指定します。<br>VALIDATE\_ADJUST\_COLUMNS, VALIDATE\_QUIET, VALIDATE\_ADJUST\_VISIBLE\_ONLY, VALIDATE\_DETECT\_NL, VALIDATE\_QUIET\_IF\_NO\_ERROR, VALIDATE\_ADJUST\_ENLARGE\_ONLY,  VALIDATE\_DETECT\_CSV,  VALIDATE\_ASYNC, VALIDATE\_NO\_STATUS\_MSG | (int)nResults<br>戻り値は、次の値の組み合わせになります。戻り値が 0 の場合エラーが無いことを意味します。<br>CSV\_ADJUSTED, CSV\_NL\_EMBEDDED, CSV\_ABORT, CSV\_INVALID\_QUOTES, CSV\_INCONSISTENT\_COLUMNS, CSV\_NOT\_CSV, CSV\_ASYNC\_SUCCESS,  CSV\_ASYNC\_RUNNING |
 | EI\_GET\_CLIENT\_RECT\_NO\_BARS | スクロール バーまたはミニマップに占有された領域を除くエディター ビューの座標を取得します。 | (RECT\*)pRect | 成功すると TRUE を、失敗すると FALSE を返します。 |
 | EI\_REFRESH\_COMMON\_SETTINGS | 共通の設定をロードし EmEditor ウィンドウを最新の情報に更新します。 | 使用されません。 | 使用されません。 |
 | EI\_GET\_NEWLINE\_CODE | 文書で使用された改行コードを取得します。 | 使用されません。 | FLAG\_CR\_AND\_LF、FLAG\_CR\_ONLY、FLAG\_LF\_ONLY、または FLAG\_NEWLINE\_MIXED を返します。 |
@@ -122,18 +122,18 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_HIDE\_QUOTES | CSV セル選択モードで \[引用符で囲まないで/エスケープしないで表示\] が有効かどうかを示すフラグを取得します。 | 使用されません。 | (BOOL)bHideQuotes |
 | EI\_SET\_HIDE\_QUOTES | CSV セル選択モードで \[引用符で囲まないで/エスケープしないで表示\] が有効かどうかを示すフラグを設定します。 | (BOOL)bHideQuotes | 使用されません。 |
 | EI\_ENABLE\_WM\_CHAR | 内部で使用されます。 | 使用されません。 | 内部で使用されます。 |
-| EI\_GET\_SYNC | 同期フォルダーへのパスを取得します。 | (LPWSTR)szDir<br>フォルダー名を取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | SYNC\_SETTINGS\_SEND, SYNC\_SETTINGS\_RECEIVE を含む値の組み合わせを返します。 |
+| EI\_GET\_SYNC | 同期フォルダーへのパスを取得します。 | (LPWSTR)szDir<br>フォルダー名を取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | SYNC\_SETTINGS\_SEND、SYNC\_SETTINGS\_RECEIVE、SYNC\_VIA\_NETWORK\_FOLDER の組み合わせを返します。このコンピューターが同期フォルダーに参加するまでは、SYNC\_SETTINGS\_SEND は含まれません。プラグインの同期が有効でない場合は 0 を返します。 |
 | EI\_GET\_SPLIT | 分割の状態を取得します。 | 使用されません。 | 次の値のどれかを返します:<br>SPLIT\_NONE, SPLIT\_HORZ, SPLIT\_VERT, SPLIT\_BOTH, SPLIT\_2\_HORZ, SPLIT\_2\_VERT |
-| EI\_GET\_SUM | 選択範囲に含まれる数の合計と出現数を取得します。 | (SUM\_INFO\*)pSumInfo | 成功すると TRUE を、失敗すると FALSE を返します。 |
+| EI\_GET\_SUM | 選択範囲に含まれる数の合計と出現数を取得します。 | (SUM\_INFO\*)pSumInfo<br>cbSize フィールドには sizeof(SUM\_INFO) を設定する必要があります。 | cbSize が正しく、アクティブなビューがある場合は TRUE を、それ以外の場合は FALSE を返します。合計を計算できない場合、その他のフィールドは変更されません。 |
 | EI\_GET\_CONFIG | 選択されている設定の名前を取得します。 | 設定の名前を取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_CONFIG\_NAME 文字分を確保しておく必要があります。 | 使用されません。 |
 | EI\_SET\_CONFIG | 指定する設定に変更します。 | 設定の名前を指定します。 | (BOOL)bSuccess |
 | EI\_SAVE\_FILE | 文書を保存します。 | 完全パスのファイル名を指定します。 | (BOOL)bSuccess |
 | EI\_INDEX\_TO\_DOC\_REAL | ドキュメントのインデックスからハンドルに変換します。EI\_INDEX\_TO\_DOC と異なり、このコマンドは分割ウィンドウ内の個々の文書を数えます。 | ドキュメントの 0 を基底とするインデックスを指定します。 | (HEEDOC)hDoc<br>ドキュメントへのハンドルを返します。 |
 | EI\_DOC\_TO\_INDEX\_REAL | ドキュメントのハンドルからインデックスに変換します。EI\_INDEX\_TO\_DOC と異なり、このコマンドは分割ウィンドウ内の個々の文書を数えます。 | ドキュメントへのハンドルを指定します。 | (int)nIndex<br>ドキュメントの 0 を基底とするインデックスを返します。 |
-| EI\_GET\_TITLE | 現在の文書のタイトルを取得します。 | (STRING\_BUF\*)pStringBuf<br> タイトルを取得するための [STRING\_BUF 構造体](../structure/string_buf) へのポインターを指定します。 | 使用されません。 |
+| EI\_GET\_TITLE | 現在の文書のタイトルを取得します。 | (STRING\_BUF\*)pStringBuf<br> タイトルを取得するための [STRING\_BUF 構造体](../structure/string_buf) へのポインターを指定します。0 を指定すると、戻り値は必要なバッファーのサイズになります。 | (size\_t)cch<br>lParam が 0 の場合、終端の NULL 文字を含めた、必要なバッファーのサイズを文字単位で返します。それ以外の場合は使用されません。 |
 | EI\_SET\_TITLE | 現在の文書のタイトルを設定します。タイトルには長いタイトルと短いタイトルを LF (\\n) で区切って指定することができます。 | (LPCWSTR)pszTitle<br>新しいタイトルを指定します。 | (HRESULT)hr<br>失敗すると負の値を返します。 |
-| EI\_SET\_WEB | Webブラウザーのフラグを設定します。 | (UINT)nFlags<br> 新しいフラグを指定します。 | 使用されません。 |
-| EI\_OPEN\_WEB | 指定する URL の Webサイトを開きます。 | (LPCWSTR)pszURL<br> URL を指定します。 | (HRESULT)hWnd<br>Webビューのウィンドウ ハンドルを返します。 |
+| EI\_SET\_WEB | Webブラウザーのフラグを設定します。 | (UINT)nFlags<br> FLAG\_OPEN\_WEB、FLAG\_CLOSE\_WEB、FLAG\_FOCUS\_WEB の組み合わせを指定します。 | 使用されません。 |
+| EI\_OPEN\_WEB | 指定する URL の Webサイトを開きます。 | (LPCWSTR)pszURL<br> URL を指定します。 | (BOOL)bSuccess<br>成功すると TRUE を、失敗すると FALSE を返します。 |
 | EI\_GET\_MARKDOWN\_PREVIEW | Markdown デザイン ビューかどうかを取得します。 | 使用されません。 | (BOOL)bMarkdownPreview<br> TRUEなら Markdown デザイン ビューになります。 |
 | EI\_SET\_MARKDOWN\_PREVIEW | Markdown デザイン ビューを設定または解除します。 | (BOOL)bMarkdownPreview<br> TRUEなら Markdown デザイン ビューになります。 | 使用されません。 |
 | EI\_IS\_CHATAI\_INSTALLED | ChatAI プラグインがインストールされているかどうかを取得します。 | 使用されません。 | (BOOL)bInstalled<br> TRUEならインストールされています。 |
@@ -141,6 +141,8 @@ lParam = (LPARAM)lParam;
 | EI\_BRING\_CUSTOM\_BAR\_TOP | 指定するカスタム バーを一番上に表示します。 | (HWND)hwndClient<br>クライアント ウィンドウを指定します。 | (int)iCustomBar<br>カスタム バーが見つかった場合はカスタム バーの位置、見つからない場合は -1 を返します。 |
 | EI\_GET\_FAST\_VIEW | 文書が高速ビュー モードかどうかを取得します (EmEditor Professional 26.3 以上のみ)。 | 使用されません。 | (BOOL)bFastView<br> TRUEなら高速ビュー モードです。 |
 | EI\_GET\_FAST\_VIEW\_DIFF\_PATH | ファイルの高速ビュー モードの差分ファイルのパスを取得します (EmEditor Professional 26.4 以上のみ)。ファイルの差分ファイルが見つからない場合は、\[差分を保存\] コマンドが差分ファイルを保存するパスを取得します。 | (FAST\_VIEW\_DIFF\_PATH\_INFO\*)pInfo<br> [FAST\_VIEW\_DIFF\_PATH\_INFO](../structure/fast_view_diff_path_info) 構造体へのポインターを指定します。 | (size\_t)cch<br> 終端の NULL を含まない、パスの文字数。失敗した場合は 0 です。 |
+| EI\_GET\_TOOLBAR\_ICON\_STYLE | ツール バーのアイコンのスタイルを取得します (EmEditor Professional 26.5 以上のみ)。 | 使用されません。 | (int)nStyle<br> TOOLBAR\_ICON\_STYLE\_CLASSIC (0) または TOOLBAR\_ICON\_STYLE\_MODERN (1) を返します。以前のバージョンでは 0 を返します。 |
+| EI\_GET\_TOOLBAR\_TEXT\_COLOR | ツール バーの文字色を取得します。この色は、モダン アイコンの画像の色でもあります (EmEditor Professional 26.5 以上のみ)。 | 使用されません。 | (COLORREF)clrText<br> 文字色の RGB 値を返します。 |
 
 `iDoc`
 

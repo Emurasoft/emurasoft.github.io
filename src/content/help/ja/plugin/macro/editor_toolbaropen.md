@@ -3,7 +3,7 @@
 カスタム ツール バーを開きます。このインライン関数を使うか、または [EE\_TOOLBAR\_OPEN メッセージ](../message/ee_toolbar_open) を直接送ることができます。
 
 ```cpp
-Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo);
+UINT Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
 ```
 
 ## パラメーター

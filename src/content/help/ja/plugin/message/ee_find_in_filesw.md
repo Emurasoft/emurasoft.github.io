@@ -1,19 +1,31 @@
 # EE\_FIND\_IN\_FILESW
 
 指定するパスの複数のファイルから Unicode 文字列を検索します。検索したファイルの一覧は現在のウィンドウに表示されます。ファイルを保存していない場合は、ファイルを保存するかどうかを選択するメッセージ ボックスが表示されます。このメッセージを直接送るか、または
-[Editor\_FindInFilesW インライン関数](../macro/editor_findinfilesw) を使うことができます。
+[Editor\_FindInFiles インライン関数](../macro/editor_findinfiles)、 [Editor\_FindInFilesW インライン関数](../macro/editor_findinfilesw)、または [Editor\_BatchFindInFiles インライン関数](../macro/editor_batchfindinfiles) を使うことができます。
 
 ```cpp
 EE_FIND_IN_FILESW
 wParam = 0;
-lParam = (LPARAM) (GREP_INFOW) pGrepInfo;
+lParam = (LPARAM) (GREP_INFO_EX*) pGrepInfo;
+または
+EE_FIND_IN_FILESW
+wParam = (WPARAM) (BATCH_GREP_INFO*) pBatchGrepInfo;
+lParam = (LPARAM) (FIND_REPLACE_INFO*) pBatchArray;
 ```
 
 ## パラメーター
 
 `pGrepInfo`
 
-[GREP\_INFOW 構造体](../structure/grep_infow) へのポインターを指定します。
+一括検索を指定しない場合、このパラメーターは [GREP\_INFO\_EX 構造体](../structure/grep_info_ex) または [GREP\_INFOW 構造体](../structure/grep_infow) へのポインターを指定します。新しいプラグインは [GREP\_INFO\_EX 構造体](../structure/grep_info_ex) を使用してください。
+
+`pBatchGrepInfo`
+
+一括検索を指定する場合、このパラメーターは [BATCH\_GREP\_INFO 構造体](../structure/batch_grep_info) へのポインターを指定します。
+
+`pBatchArray`
+
+一括検索を指定する場合、このパラメーターは [FIND\_REPLACE\_INFO 構造体](../structure/find_replace_info) の配列へのポインターを指定します。
 
 ## 戻り値
 

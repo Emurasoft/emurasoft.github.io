@@ -3,8 +3,8 @@
 指定する文字列と設定で文書にフィルターをかけます。このインライン関数を使うか、または [EE\_FILTER](../message/ee_filter) メッセージを直接送ることができます。
 
 ```cpp
-Editor_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT nFlags,
-INT_PTR xBegin, INT_PTR xEnd );
+int Editor_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT64 nFlags,
+INT_PTR xBegin, INT_PTR xEnd, int nVisibleLinesAbove = -1, int nVisibleLinesBelow = -1 );
 ```
 
 ## パラメーター
@@ -32,6 +32,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | FLAG\_FIND\_CONTINUE | 次に EE\_FILTER メッセージを呼ぶ際にフィルターをクリアしないことを示します。この EE\_FILTER メッセージの直後には、フィルターが適用されず、次のメッセージまでフィルターの適用を待ちます。このフラグは複数レベルのフィルターを作成する時に使用します。FLAG\_FIND\_KEEP\_PREVIOUS フラグと似ていますが、EE\_FILTER メッセージを呼び出す毎にフィルターが適用されないため、複数のレベルが存在する場合には、FLAG\_FIND\_KEEP\_PREVIOUS より高速に動作します。 |
 | FLAG\_FIND\_CR\_LF | 改行コードが CR+LF の行に一致します。このフラグは、FLAG\_FIND\_MATCH\_NL と一緒に指定する必要があります。 |
 | FLAG\_FIND\_CR\_ONLY | 改行コードが CR のみの行に一致します。このフラグは、FLAG\_FIND\_MATCH\_NL と一緒に指定する必要があります。 |
+| FLAG\_FIND\_EMBEDDED\_NL | CSV 文書の埋め込まれた改行に一致し、それ以外の改行には一致しません。 |
 | FLAG\_FIND\_ESCAPE | 文字列をエスケープ シーケンスで指定します。 |
 | FLAG\_FIND\_FUZZY | あいまい一致を使用します。 |
 | FLAG\_FIND\_KEEP\_PREVIOUS | この EE\_FILTER メッセージによって既存のフィルターをクリアしないことを示します。このフラグは複数レベルのフィルターを作成する時に使用します。 |
@@ -57,6 +58,14 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 検索したいテキストの終了位置のインデックスを論理文字単位で指定します。最後まで全部を検索する場合には -1
 を指定します。このフィールドを有効にするには iColumn フィールドに -2 を指定する必要があります。
+
+`nVisibleLinesAbove`
+
+一致した各行の上に表示する行数を指定します。-1 を指定するか、このパラメーターを省略すると、現在の設定は変更されません。
+
+`nVisibleLinesBelow`
+
+一致した各行の下に表示する行数を指定します。-1 を指定するか、このパラメーターを省略すると、現在の設定は変更されません。
 
 ## 戻り値
 

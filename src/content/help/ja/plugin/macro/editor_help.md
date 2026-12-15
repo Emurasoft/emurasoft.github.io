@@ -4,7 +4,7 @@
 [EE\_\_HELP メッセージ](../message/ee_help) を直接送ることができます。
 
 ```cpp
-Editor_Help( HWND hwnd, LPCTSTR szPageURL );
+void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
 ```
 
 ## パラメーター

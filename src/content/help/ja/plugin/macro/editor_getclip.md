@@ -3,7 +3,7 @@
 クリップボード履歴にある特定の位置でテキストを取得します。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags );
+UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags );
 ```
 
 ## パラメーター
@@ -24,9 +24,9 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 クリップボード履歴の中 の位置を指定します。(UINT)-1 を指定すると、クリップボード履歴ではなく実際のクリップボードの中身を取得します。
 
-`nFlags`
+`pnFlags`
 
-この値は実際のクリップボード フォーマットで満たされます。
+実際のクリップボード フォーマットで満たされる変数へのポインターを指定します。このポインターは NULL にできません。この変数は入力としても読み取られるため、呼び出す前に初期化してください。0 を指定するか、クリップボード履歴にあるテキストの HTML 形式を取得するには CI\_FLAG\_HTML を指定します。
 
 |     |     |
 | --- | --- |

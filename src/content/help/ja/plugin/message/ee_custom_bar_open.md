@@ -5,7 +5,7 @@
 ```cpp
 EE_CUSTOM_BAR_OPEN
 wParam = 0;
-lParam = (LPCTSTR) (LPCTSTR) pCustomBarInfo;
+lParam = (LPARAM) (CUSTOM_BAR_INFO*) pCustomBarInfo;
 ```
 
 ## パラメーター

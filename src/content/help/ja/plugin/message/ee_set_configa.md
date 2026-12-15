@@ -1,15 +1,11 @@
 # EE\_SET\_CONFIGA
 
-選択されている設定の名前をANSI文字列で設定しますこのメッセージを直接送るか、 [Editor\_DocSetConfigA インライン関数](../macro/editor_docsetconfiga)、または
+選択されている設定の名前をANSI文字列で設定します。このメッセージを直接送るか、 [Editor\_DocSetConfigA インライン関数](../macro/editor_docsetconfiga)、または
 [Editor\_SetConfigA インライン関数](../macro/editor_setconfiga) を使うことができます。
 
 ```cpp
 EE_SET_CONFIGA
-wParam = (WPARAM) MAKEWPARAM(0, (iDoc)+1);
-lParam = (LPARAM) (LPCSTR) szConfigName;
-または
-EE_SET_CONFIGA
-wParam = 0;
+wParam = MAKEWPARAM(0, (iDoc)+1);
 lParam = (LPARAM) (LPCSTR) szConfigName;
 ```
 
@@ -25,7 +21,7 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 ## 戻り値
 
-戻り値は利用されません。
+設定が存在して選択された場合は TRUE を返します。それ以外の場合は FALSE を返します。
 
 ## バージョン
 

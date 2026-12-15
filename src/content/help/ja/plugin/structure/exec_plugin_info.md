@@ -42,6 +42,15 @@ typedef struct _EXEC_PLUGIN_INFO {
 
 プラグインに送る第2パラメーターを指定します。このパラメーターの意味は各プラグインに依存します。
 
+`nResult`
+
+結果を受け取ります。PLUGIN\_FLAG\_USER\_MSG が指定されている場合、プラグインが返した値です。PLUGIN\_FLAG\_QUERY\_STATUS が指定されている場合、次の値の組み合わせです。それ以外の場合は 0 です。
+
+|     |     |
+| --- | --- |
+| STATUS\_ENABLED | プラグイン コマンドが有効です。 |
+| STATUS\_LATCHED | プラグイン コマンドがチェックされています。 |
+
 ## バージョン
 
 EmEditor Professional Version 15.5 以上で利用できます。

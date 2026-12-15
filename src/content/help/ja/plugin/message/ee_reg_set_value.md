@@ -12,7 +12,7 @@ wParam = 0;
 
 `pRegSetValueInfo`
 
-[REG\_SET\_VALUE\_INFO 構造体](../structure/reg_set_value_info) に指示します。
+[REG\_SET\_VALUE\_INFO 構造体](../structure/reg_set_value_info) へのポインター。`cbSize` フィールドは sizeof(REG\_SET\_VALUE\_INFO) である必要があります。そうでない場合、このメッセージは何もせず 0 を返します。
 
 ## 戻り値
 

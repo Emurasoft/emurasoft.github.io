@@ -4,7 +4,7 @@
 [EE\_INSERT\_STRINGWメッセージ](../message/ee_insert_stringw) を直接送ることができます。
 
 ```cpp
-Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+void Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## パラメーター

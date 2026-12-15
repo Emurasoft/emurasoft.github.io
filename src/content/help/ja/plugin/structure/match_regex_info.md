@@ -8,6 +8,9 @@ typedef struct _MATCH_REGEX_INFO {
 	UINT nFlags;
 	LPCWSTR pszRegex;
 	LPCWSTR pszText;
+	LPCWSTR pszReplace;
+	LPWSTR pszResult;
+	UINT cchResult;
 } MATCH_REGEX_INFO;
 ```
 
@@ -15,7 +18,7 @@ typedef struct _MATCH_REGEX_INFO {
 
 `cbSize`
 
-sizeof( FIND\_REGEX\_INFO ) を指定します。
+sizeof( MATCH\_REGEX\_INFO ) を指定します。
 
 `nFlags`
 
@@ -32,6 +35,18 @@ sizeof( FIND\_REGEX\_INFO ) を指定します。
 `pszText`
 
 検索する対象の文字列を指定します。
+
+`pszReplace`
+
+置換式を指定します。
+
+`pszResult`
+
+置換後の文字列を受け取るバッファーへのポインターを指定します。
+
+`cchResult`
+
+バッファーのサイズを文字単位で指定します。
 
 ## バージョン
 

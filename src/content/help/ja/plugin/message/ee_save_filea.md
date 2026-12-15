@@ -5,11 +5,7 @@
 
 ```cpp
 EE_SAVE_FILEA
-wParam = (WPARAM) MAKEWPARAM((bReplace), (iDoc)+1);
-lParam = (LPARAM) (LPSTR) szFileName;
-または
-EE_SAVE_FILEA
-wParam = (WPARAM) (BOOL) bReplace;
+wParam = MAKEWPARAM( bReplace, (iDoc)+1 );
 lParam = (LPARAM) (LPSTR) szFileName;
 ```
 
@@ -25,7 +21,7 @@ lParam = (LPARAM) (LPSTR) szFileName;
 
 `szFileName`
 
-保存するファイル名をフルパスで指定します。
+保存するファイル名をフルパスで指定します。このパラメーターが NULL の場合、「名前を付けて保存」ダイアログ ボックスが表示され、ユーザーにファイル名を指定させます。
 
 ## 戻り値
 

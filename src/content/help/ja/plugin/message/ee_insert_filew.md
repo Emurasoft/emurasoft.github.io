@@ -5,13 +5,13 @@
 
 ```cpp
 EE_INSERT_FILEW
-wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfoEx;
+wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
 lParam = (LPARAM) (LPCWSTR) szFileName;
 ```
 
 ## パラメーター
 
-`pLoadFileInfoEx`
+`pLoadFileInfo`
 
 [LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULLを指定すると、プロパティで設定された既定値で開きます。
 

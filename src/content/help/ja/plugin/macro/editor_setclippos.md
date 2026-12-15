@@ -3,7 +3,7 @@
 クリップボード履歴にある現在の位置を設定します。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
 
 ```cpp
-Editor_SetClipPos( HWND hwnd, int iPos );
+UINT Editor_SetClipPos( HWND hwnd, int iPos );
 ```
 
 ## パラメーター

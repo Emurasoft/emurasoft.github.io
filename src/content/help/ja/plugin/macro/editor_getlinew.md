@@ -3,8 +3,8 @@
 指定する行のUnicodeテキストを取得します。このインライン関数を使うか、または [EE\_GET\_LINEW](../message/ee_get_linew) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetLineW( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPWSTR szString );
-Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR cchBuf, UINT flags, BYTE byteCrLf )
+UINT_PTR Editor_GetLineW( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPWSTR szString );
+UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR cchBuf, UINT flags, BYTE byteCrLf );
 ```
 
 ## パラメーター
@@ -46,19 +46,12 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | --- | --- |
 | FLAG\_LOGICAL | `yLine` フィールドを論理座標で指定します |
 | FLAG\_WITH\_CRLF | 結果のテキストに改行コードを追加します |
-| FLAG\_GET\_CRLF\_BYTE | byteCrLf フィールドに改行コードを示すフラグを入れるように指示します。FLAG\_LOGICAL と共に指定する必要があります。 |
 
-上位ワードは、操作対象のドキュメントのインデックスを指定します。 `flags` の上位ワードには、1 を基底とするインデックスを指定します。 `flags` の上位ワードに 0 を指定すると、現在アクティブなドキュメントが操作対象になります。
+上位ワードは無視されます。対象となる文書は `hDoc` パラメーターで指定します。
 
 `byteCrLf`
 
-指定する行の改行コードを示すフラグを取得します。このフィールドは、 `flags` フィールドに FLAG\_LOGICAL と FLAG\_GET\_CRLF\_BYTE の両方を指定した場合にのみ使用されます。次のいずれかの値になります。
-
-| 定数 | 説明 |
-| --- | --- |
-| 0 | CR+LF またはファイルの最後。 |
-| FLAG\_CR\_ONLY | CR のみ。 |
-| FLAG\_LF\_ONLY | LF のみ。 |
+このパラメーターは使用されません。値渡しのため、このオーバーロードでは行の改行コードを取得できません。改行コードを取得するには、[GET\_LINE\_INFO](../structure/get_line_info) 構造体を使うオーバーロードを使用し、その `flags` フィールドに FLAG\_LOGICAL と FLAG\_GET\_CRLF\_BYTE を指定します。
 
 ## 戻り値
 

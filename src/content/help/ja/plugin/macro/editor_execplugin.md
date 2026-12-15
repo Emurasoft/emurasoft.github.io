@@ -18,7 +18,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `nFlags`
 
-次の値の組み合わせを指定します。PLUGIN\_FLAG\_EXEC\_COMMAND、PLUGIN\_FLAG\_USER\_MSG、および PLUGIN\_FLAG\_QUERY\_STATUSは、どれか 1 つだけ指定する必要があります。
+次の値の組み合わせを指定します。PLUGIN\_FLAG\_EXEC\_COMMAND、PLUGIN\_FLAG\_USER\_MSG、および PLUGIN\_FLAG\_QUERY\_STATUS は、どれか 1 つだけ指定する必要があります。
 
 |     |     |
 | --- | --- |

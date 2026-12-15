@@ -13,24 +13,25 @@ lParam = 0;
 
 `hwndParent`
 
-EmEditor のフレームのウィンドウ ハンドルが格納されています。
+EmEditor のフレームまたは EmEditor ビューのウィンドウ ハンドルが格納されています。
 
 `flag`
 
-取得する情報の種類が指定されます。次の値のいずれかになります。EPGI\_ALLOW\_OPEN\_SAME\_GROUP と EPGI\_ALLOW\_MULTIPLE\_INSTANCES 以外の戻り値は、EmEditor Version 5.00 では使用されませんが、将来のバージョンで使用される可能性があります。
+取得する情報の種類が指定されます。次の値のいずれかになります。
 
 | 定数 | 説明 |
 | --- | --- |
 | EPGI\_ALLOW\_OPEN\_SAME\_GROUP | ファイルを同じグループ内で開くことを許す場合に TRUE を返します。 |
 | EPGI\_ALLOW\_MULTIPLE\_INSTANCES | プラグインが複数インスタンスをサポートする場合に TRUE を返します。プラグインが 2 個以上のフレームで同時に動作することが許される場合には、このメッセージは TRUE を返す必要があります。複数インスタンスが実行している間、グローバル変数は共有されることに注意してください。 |
-| EPGI\_MAX\_EE\_VERSION | 対応するもっとも新しい EmEditor のバージョン番号 \* 1000 を返します。 |
-| EPGI\_MIN\_EE\_VERSION | 対応するもっとも古い EmEditor のバージョン番号 \* 1000 を返します。 |
-| EPGI\_SUPPORT\_EE\_PRO | EmEditor Professional をサポートする場合に TRUE を返します。 |
-| EPGI\_SUPPORT\_EE\_STD | EmEditor Standard をサポートする場合に TRUE を返します。 |
+| EPGI\_MAX\_EE\_VERSION | 対応するもっとも新しい EmEditor のバージョン番号 \* 1000 を返します。EmEditor からは送信されません。 |
+| EPGI\_MIN\_EE\_VERSION | 対応するもっとも古い EmEditor のバージョン番号 \* 1000 を返します。EmEditor からは送信されません。 |
+| EPGI\_SUPPORT\_EE\_PRO | EmEditor Professional をサポートする場合に TRUE を返します。EmEditor からは送信されません。 |
+| EPGI\_SUPPORT\_EE\_STD | EmEditor Standard をサポートする場合に TRUE を返します。EmEditor からは送信されません。 |
+| EPGI\_USE\_CUSTOM\_BAR | プラグインがカスタム バーを表示する場合に TRUE を返します。この場合、プラグインはペイン メニューに他のバーと一緒に表示されます。(Version 25.1 以上で利用できます。) |
 
 ## 戻り値
 
-Tlag によって返す値が異なります。
+flag によって返す値が異なります。
 
 ## バージョン
 

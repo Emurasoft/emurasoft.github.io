@@ -3,7 +3,7 @@
 現在の文書にかけられているフィルターの文字列と設定を取得します。このインライン関数を使うか、または [EE\_GET\_FILTER](../message/ee_get_filter) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, UINT64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd );
+int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, DWORD64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd );
 ```
 
 ## パラメーター
@@ -11,6 +11,10 @@ Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int*
 `hwnd`
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
+
+`iFilter`
+
+取得するフィルターのレベルの 0 を基底とするインデックスを指定します。-1 を指定すると、フィルターの数を返し、他のパラメーターは使用されません。
 
 `pszFilter`
 
@@ -49,4 +53,4 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 戻り値
 
-iFilter が 0 以上でメッセージが成功すると、戻り値は TRUE になります。iFilter が -1 の場合、戻り値はフィルターの数になります。
+iFilter が 0 以上でメッセージが成功すると、戻り値は TRUE になります。iFilter が -1 の場合、戻り値はフィルターの数になります。フィルター ツール バーが作成されていない場合、戻り値は 0 になります。

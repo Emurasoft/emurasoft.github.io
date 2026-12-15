@@ -4,7 +4,7 @@
 [EE\_SET\_CONFIGW メッセージ](../message/ee_set_configw) を直接送ることができます。
 
 ```cpp
-Editor_SetConfigW( HWND hwnd, LPCWSTR szConfigName );
+BOOL Editor_SetConfigW( HWND hwnd, LPWSTR szConfigName );
 ```
 
 ## パラメーター
@@ -19,7 +19,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 戻り値
 
-戻り値は利用されません。
+指定した設定が存在し、選択された場合は TRUE を返します。それ以外の場合は FALSE を返します。
 
 ## バージョン
 

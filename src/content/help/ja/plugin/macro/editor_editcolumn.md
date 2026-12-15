@@ -4,7 +4,7 @@
 [EE\_EDIT\_COLUMN](../message/ee_edit_column) メッセージを直接送ることができます。
 
 ```cpp
-Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPWSTR pszLocale = NULL );
+HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## パラメーター
@@ -19,19 +19,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 | 値 | 意味 |
 | --- | --- |
-| COLUMN\_MOVE | `iColumn1` から `iCollumn2` までの列を `iColumnTo` の前に移動します。 |
-| COLUMN\_COPY | `iColumn1` から `iCollumn2` までの列を `iColumnTo` の前にコピーします。 |
-| COLUMN\_CONCAT | `iColumn1` から `iCollumn2` までの列を連結します。オプションとして `pszInsert` を区切りとして使用することができます。 |
-| COLUMN\_COALESCE | `iColumn1` から `iCollumn2` までの列を、最初の空でない値を使用して、結合します。 |
-| COLUMN\_DELETE | `iColumn1` から `iColumn2` までの列を削除します。 |
-| COLUMN\_SELECT | `iColumn1` から `iColumn2` までの列を選択します。 |
-| COLUMN\_SELECT\_NO\_HEADINGS | `iColumn1` から `iColumn2` までの列をヘディングを除き選択します。 |
+| COLUMN\_MOVE | `iColumnFrom1` から `iColumnFrom2` までの列を `iColumnTo` の前に移動します。 |
+| COLUMN\_COPY | `iColumnFrom1` から `iColumnFrom2` までの列を `iColumnTo` の前にコピーします。 |
+| COLUMN\_CONCAT | `iColumnFrom1` から `iColumnFrom2` までの列を連結します。オプションとして `pszInsert` を区切りとして使用することができます。 |
+| COLUMN\_COALESCE | `iColumnFrom1` から `iColumnFrom2` までの列を、最初の空でない値を使用して、結合します。 |
+| COLUMN\_DELETE | `iColumnFrom1` から `iColumnFrom2` までの列を削除します。 |
+| COLUMN\_SELECT | `iColumnFrom1` から `iColumnFrom2` までの列を選択します。 |
+| COLUMN\_SELECT\_NO\_HEADINGS | `iColumnFrom1` から `iColumnFrom2` までの列をヘディングを除き選択します。 |
 
-`iColumn1`
+`iColumnFrom1`
 
-メッセージを適用する最初の列を指定します。
+メッセージを適用する最初の列を指定します。この関数の列のインデックスは 1 を基底とします。
 
-`iColumn2`
+`iColumnFrom2`
 
 メッセージを適用する最後の列を指定します。
 

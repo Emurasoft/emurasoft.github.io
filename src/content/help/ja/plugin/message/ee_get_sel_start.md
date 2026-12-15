@@ -19,6 +19,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_VIEW | 表示座標 |
 | POS\_LOGICAL\_A | 論理座標 (2バイト文字を 2 と数えます) |
 | POS\_LOGICAL\_W | 論理座標 (2バイト文字を 1 と数えます) |
+| POS\_CELL\_LOGICAL | CSV セル単位 (論理座標) |
+| POS\_CELL\_VIEW | CSV セル単位 (表示座標) |
 
 `pptPos`
 

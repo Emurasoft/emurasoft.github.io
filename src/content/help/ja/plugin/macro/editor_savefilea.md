@@ -4,7 +4,7 @@
 [EE\_SAVE\_FILEA メッセージ](../message/ee_save_filea) を直接送ることができます。
 
 ```cpp
-Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
+BOOL Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
 ```
 
 ## パラメーター

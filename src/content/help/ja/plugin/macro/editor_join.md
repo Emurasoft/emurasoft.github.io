@@ -3,7 +3,7 @@
 SQL においての JOIN 操作と同様な方法を使って、2個の CSV 文書を結合して新規文書を作成します。このインライン関数を使うか、または [EE\_JOIN](../message/ee_join) メッセージを直接送ることができます。
 
 ```cpp
-Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, LPCWSTR pszDocument2, LPCWSTR pszColumn2, LPCWSTR pszSelect, int* piDocument3 );
+int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, LPCWSTR pszDocument2, LPCWSTR pszColumn2, LPCWSTR pszSelect, LPCWSTR pszSeparator, int nLimit, int* piDocument3 );
 ```
 
 ## パラメーター
@@ -44,15 +44,23 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `pszDocument2`
 
-第2文書を特定する文字列を指定します。この値のフォーマットは strDocument1 と同じです。
+第2文書を特定する文字列を指定します。この値のフォーマットは pszDocument1 と同じです。
 
 `pszColumn2`
 
-第2文書のキー列を特定する文字列を指定します。この値のフォーマットは strColumn1 と同じです。
+第2文書のキー列を特定する文字列を指定します。この値のフォーマットは pszColumn1 と同じです。
 
 `pszSelect`
 
 出力文書にどの列を選択するかを示す文字列を指定します。例えば、"file1.csv>column1,file2.csv>column2" と指定することができます。
+
+`pszSeparator`
+
+セルを分割する際に使用する区切り文字列を指定します。JOIN\_FLAG\_MATCH\_SPLIT\_BOTH または JOIN\_FLAG\_MATCH\_SPLIT\_ONE が指定されていない場合、このパラメーターは無視されます。
+
+`nLimit`
+
+セルあたりの最大分割数を指定します。0 を指定すると、分割数は制限されません。JOIN\_FLAG\_MATCH\_SPLIT\_BOTH または JOIN\_FLAG\_MATCH\_SPLIT\_ONE が指定されていない場合、このパラメーターは無視されます。
 
 `piDocument3`
 

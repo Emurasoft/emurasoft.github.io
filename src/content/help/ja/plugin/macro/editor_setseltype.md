@@ -3,7 +3,7 @@
 選択状態の種類を設定します。このインライン関数を使うか、または [EE\_SET\_SEL\_TYPE メッセージ](../message/ee_set_sel_type) を使うことができます。
 
 ```cpp
-Editor_SetSelType( hwnd, nSelType );
+void Editor_SetSelType( HWND hwnd, UINT nSelType );
 ```
 
 ## パラメーター

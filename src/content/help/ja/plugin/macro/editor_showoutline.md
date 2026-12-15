@@ -3,7 +3,7 @@
 アウトラインを表示または非表示に設定します。このインライン関数を使うか、または [EE\_SHOW\_OUTLINE](../message/ee_show_outline) メッセージを直接送ることができます。
 
 ```cpp
-Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
+void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 ```
 
 ## パラメーター

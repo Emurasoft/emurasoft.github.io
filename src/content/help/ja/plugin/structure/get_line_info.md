@@ -46,6 +46,7 @@ typedef struct _GET_LINE_INFO {
 | 0 | CR+LF またはファイルの最後。 |
 | FLAG\_CR\_ONLY | CR のみ。 |
 | FLAG\_LF\_ONLY | LF のみ。 |
+| FLAG\_COL\_CONT | 改行文字はありません。次の行に続く非常に長い行です。 |
 
 `hDoc`
 

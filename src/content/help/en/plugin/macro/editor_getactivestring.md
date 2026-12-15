@@ -4,7 +4,7 @@ Retrieves the active string. You can use this inline function or explicitly send
 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) message.
 
 ```cpp
-Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
+int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 ```
 
 ## Parameters

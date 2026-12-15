@@ -4,7 +4,7 @@
 [EE\_REPLACE\_IN\_FILESA メッセージ](../message/ee_replace_in_filesa) を使うことができます。
 
 ```cpp
-Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+BOOL Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA* pGrepInfo );
 ```
 
 ## パラメーター

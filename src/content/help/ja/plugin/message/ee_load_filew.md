@@ -5,15 +5,15 @@
 
 ```cpp
 EE_LOAD_FILEW
-wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfoEx;
+wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
 lParam = (LPARAM) (LPCWSTR) szFileName;
 ```
 
 ## パラメーター
 
-`pLoadFileInfoEx`
+`pLoadFileInfo`
 
-[LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULLを指定すると、プロパティで設定された既定値で開きます。
+[LOAD\_FILE\_INFO\_EX または LOAD\_FILE\_INFO\_EX\_V2 構造体](../structure/load_file_info) へのポインターを指定します。LOAD\_FILE\_INFO\_EX\_V2 では、カーソルの初期位置も指定します。NULLを指定すると、プロパティで設定された既定値で開きます。`cbSize` フィールドは sizeof(LOAD\_FILE\_INFO\_EX) 以上である必要があります。これより小さい場合、ファイルは開かれず、戻り値は 0 になります。
 
 `szFileName`
 
@@ -21,4 +21,4 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 ## 戻り値
 
-成功すると 0 以外を返します。失敗すると 0 を返します。
+ファイルが正常に開かれると 0 以外を返します。ファイルを開けない場合は 0 を返します。

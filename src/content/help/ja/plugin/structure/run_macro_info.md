@@ -39,9 +39,15 @@ typedef struct _RUN_MACRO_INFO {
 | RUN\_FILE | pszMacroFile パラメーターは有効です。 |
 | RUN\_TEXT | pszText パラメーターは有効です。 |
 
+次の値を組み合わせることができます。
+
+|     |     |
+| --- | --- |
+| MACRO\_SYNC\_ONLY | マクロを同期実行します。 |
+
 `nDefMacroLang`
 
-次の値の組み合わせを指定します。
+次の値のいずれかを指定します。
 
 |     |     |
 | --- | --- |
@@ -49,7 +55,6 @@ typedef struct _RUN_MACRO_INFO {
 | MACRO\_LANG\_V8 | マクロは V8 です。 |
 | MACRO\_LANG\_VBSCRIPT | マクロは VBScript です。 |
 | MACRO\_LANG\_UNKNOWN | マクロ言語は不明です。 |
-| MACRO\_SYNC\_ONLY | マクロを同期実行します。 |
 
 `ptOrgPos`
 

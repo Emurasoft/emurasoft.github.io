@@ -1,11 +1,13 @@
 # Editor\_BatchReplaceInFiles
 
-指定するパスの複数のファイルから複数の文字列を置換します。このメッセージを直接送るか、または
-[EE\_REPLACE\_IN\_FILESW メッセージ](../message/ee_replace_in_filesw) を使うことができます。
+指定するパスの複数のファイルから複数の文字列を置換します。このインライン関数を使うか、または
+[EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) メッセージを直接送ることができます。
 
 ```cpp
-Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
+BOOL Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
 ```
+
+このインライン関数は、plugin.h をインクルードする前に `EE_STRICT` が定義されている場合のみ利用できます。
 
 ## パラメーター
 
@@ -17,7 +19,7 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 
 [FIND\_REPLACE\_INFO 構造体](../structure/find_replace_info) の配列へのポインターを指定します。
 
-`pBatchGrepInfo`
+`pGrepInfo`
 
 [BATCH\_GREP\_INFO 構造体へのポインターを指定します。](../structure/batch_grep_info)
 

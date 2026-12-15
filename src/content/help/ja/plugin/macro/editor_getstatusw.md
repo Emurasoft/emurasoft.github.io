@@ -4,7 +4,7 @@
 [EE\_GET\_STATUSW](../message/ee_get_statusw) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetStatusW( HWND hwnd, LPWSTR szStatus, UINT_PTR nBufSize );
+UINT_PTR Editor_GetStatusW( HWND hwnd, LPCWSTR szStatus, UINT_PTR nBufSize );
 ```
 
 ## パラメーター

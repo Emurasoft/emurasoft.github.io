@@ -26,3 +26,7 @@ lParam = szName;
 ## 戻り値
 
 文字列を格納するのに必要なバッファーのサイズを返します。
+
+## 解説
+
+\_UNICODE が定義されている場合、EP\_GET\_NAME は EP\_GET\_NAMEW (szName は LPWSTR) として、それ以外の場合は EP\_GET\_NAMEA (szName は LPSTR) として定義されます。EmEditor は、まず EP\_GET\_NAMEW を送信し、プラグインが名前を返さない場合は EP\_GET\_NAMEA を送信します。

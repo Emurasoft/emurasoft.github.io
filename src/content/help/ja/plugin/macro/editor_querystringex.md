@@ -4,7 +4,7 @@
 [EE\_QUERY\_STRING\_EX メッセージ](../message/ee_query_string_ex) を直接送ることができます。
 
 ```cpp
-Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
+HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
 ```
 
 ## パラメーター

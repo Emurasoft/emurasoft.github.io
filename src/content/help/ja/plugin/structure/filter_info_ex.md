@@ -47,6 +47,7 @@ typedef struct _FILTER_INFO_EX {
 | FLAG\_FIND\_REG\_EXP | 文字列を正規表現で指定します。 |
 | FLAG\_FIND\_REMOVE\_LAST | 最後に追加されたフィルターのレベルを削除します。 |
 | FLAG\_FIND\_UNBOOKMARKED\_ONLY | ブックマークが設定されていない行のみ一致します。このフラグは FLAG\_FIND\_BOOKMARKED\_ONLY と一緒に指定することはできません。 |
+| FLAG\_FIND\_WHOLE\_STRING | 文字列全体が一致するものを検索します。 |
 | FLAG\_FILTER\_BEGIN | 開始フィルターを指定します。このフラグは FLAG\_FILTER\_END と一緒に指定することはできません。 |
 | FLAG\_FILTER\_END | 終了フィルターを指定します。このフラグは FLAG\_FILTER\_BEGIN と一緒に指定することはできません。 |
 

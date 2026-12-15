@@ -37,15 +37,15 @@ typedef struct _EDIT_COLUMN_INFO {
 
 `iColumn1`
 
-メッセージを適用する最初の列を指定します。
+メッセージを適用する最初の列のインデックスを 1 から始まる値で指定します。
 
 `iColumn2`
 
-メッセージを適用する最後の列を指定します。
+メッセージを適用する最後の列のインデックスを 1 から始まる値で指定します。
 
 `iColumnTo`
 
-COLUMN\_MOVE または COLUMN\_COPY が指定されていると、どの列の前に移動またはコピーするかを指定します。このフィールドは COLUMN\_MOVE または COLUMN\_COPY が選択されている場合のみ使用されます。
+COLUMN\_MOVE または COLUMN\_COPY が指定されていると、どの列の前に移動またはコピーするかを、列のインデックス (1 から始まる値) で指定します。このフィールドは COLUMN\_MOVE または COLUMN\_COPY が選択されている場合のみ使用されます。
 
 `pszInsert`
 

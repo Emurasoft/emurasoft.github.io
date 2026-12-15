@@ -3,7 +3,7 @@
 カスタム ツール バーの表示/非表示を切り替えます。このインライン関数を直接送るか、または [EE\_TOOLBAR\_SHOW メッセージ](../message/ee_toolbar_show) を使うことができます。
 
 ```cpp
-Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+BOOL Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
 ```
 
 ## パラメーター
@@ -12,9 +12,9 @@ Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`nToolbarID`
+`nCustomRebarID`
 
-閉じるツール バーを指定します。EE\_TOOLBAR\_OPEN メッセージからの戻り値になります。
+表示または非表示にするツール バーを指定します。EE\_TOOLBAR\_OPEN メッセージからの戻り値になります。
 
 `bVisible`
 

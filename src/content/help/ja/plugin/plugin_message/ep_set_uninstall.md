@@ -17,11 +17,11 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 `pszUninstallCommand`
 
-戻り値に UNINSTALL\_RUN\_COMMAND を指定する場合、実行するファイルの完全パスを指定します。
+戻り値に UNINSTALL\_RUN\_COMMAND を指定する場合に実行するファイルの完全パスを受け取る、MAX\_PATH 文字のバッファーへのポインターが格納されています。
 
 `pszUninstallParam`
 
-戻り値に UNINSTALL\_RUN\_COMMAND を指定する場合、実行するファイルのパラメーターを指定します。
+戻り値に UNINSTALL\_RUN\_COMMAND を指定する場合に実行するファイルのパラメーターを受け取る、MAX\_PATH 文字のバッファーへのポインターが格納されています。
 
 ## 戻り値
 
@@ -33,7 +33,7 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 | UNINSTALL\_SIMPLE\_DELETE | 単純に実行中のプラグインの DLL ファイルを削除します。 |
 | UNINSTALL\_RUN\_COMMAND | 指定するコマンドを実行します。 |
 
-TRUE を返すとアンインストールを実行します、FALSE を返すとアンインストールは実行されません。
+TRUE (1) は UNINSTALL\_SIMPLE\_DELETE と同じ意味に、FALSE (0) は UNINSTALL\_FALSE と同じ意味になります。
 
 ## バージョン
 

@@ -7,7 +7,7 @@ typedef struct _TOOLBAR_INFO {
 	size_t cbSize;
 	HWND hwndRebar;
 	HWND hwndClient;
-	LPCTSTR pszTitle;
+	LPCWSTR pszTitle;
 	UINT nMask;
 	UINT nID;
 	UINT nFlags;
@@ -63,7 +63,7 @@ EmEditor は、ツール バーが EE\_TOOLBAR\_OPEN メッセージ ハンド�
 
 `nFlags`
 
-ツールバーが閉じた原因を指定します。
+[EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) メッセージでは使用されません。EVENT\_TOOLBAR\_CLOSED イベントでは、このフィールドはツールバーが閉じた原因を含みます。
 
 |     |     |
 | --- | --- |

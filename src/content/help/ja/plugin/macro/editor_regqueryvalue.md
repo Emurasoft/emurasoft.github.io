@@ -4,7 +4,7 @@ EmEditor の設定に応じて、レジストリまたは INI ファイルから
 [EE\_QUERY\_VALUE メッセージ](../message/ee_reg_query_value) を直接送ることができます。
 
 ```cpp
-Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
+LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
 ```
 
 ## パラメーター
@@ -55,7 +55,11 @@ lpData パラメーターで指定されたバッファーのサイズをバイ�
 
 `dwFlags`
 
-このパラメーターは予約されており、0 を指定する必要があります。
+0 または次の値を指定します。
+
+|     |     |
+| --- | --- |
+| REG\_QUERY\_DEFAULT | 現在の値の代わりに既定値を取得します。これは `dwKey` が EEREG\_COMMON で、かつ `dwType` が REG\_DWORD の場合のみサポートされます。 |
 
 ## 戻り値
 

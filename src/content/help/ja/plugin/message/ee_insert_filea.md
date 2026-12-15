@@ -5,7 +5,7 @@
 
 ```cpp
 EE_INSERT_FILEA
-wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfoEx;
+wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
 lParam = (LPARAM) (LPCSTR) szFileName;
 ```
 

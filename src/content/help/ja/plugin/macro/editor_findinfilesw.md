@@ -4,7 +4,7 @@
 [EE\_FIND\_IN\_FILESW メッセージ](../message/ee_find_in_filesw) を使うことができます。
 
 ```cpp
-Editor_FindInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
+BOOL Editor_FindInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );
 ```
 
 ## パラメーター

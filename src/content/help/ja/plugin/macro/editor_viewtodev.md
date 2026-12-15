@@ -4,7 +4,7 @@
 [EE\_VIEW\_TO\_DEV メッセージ](../message/ee_view_to_dev) を直接送ることができます。
 
 ```cpp
-Editor_ViewToDev( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptDev );
+void Editor_ViewToDev( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptDev );
 ```
 
 ## パラメーター

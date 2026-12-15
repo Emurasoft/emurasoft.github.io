@@ -16,4 +16,4 @@ lParam = (LPARAM) (LPCWSTR) szConfigName;
 
 ## 戻り値
 
-戻り値は利用されません。
+設定が存在して読み直された場合は TRUE を、設定が存在しない場合は FALSE を返します。

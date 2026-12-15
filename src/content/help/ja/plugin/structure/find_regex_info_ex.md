@@ -87,7 +87,16 @@ sizeof( FIND\_REGEX\_INFO\_EX ) を指定します。
 
 `BackRef`
 
-\[out\] 後方参照を返します。例: BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>。
+\[out\] 後方参照を返します。例: BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>。各要素は BACK\_REF 構造体です。
+
+```cpp
+typedef struct _BACK_REF {
+	UINT cchBegin;
+	UINT cchEnd;
+} BACK_REF;
+```
+
+`cchBegin` は後方参照の開始位置、 `cchEnd` は終了位置で、どちらも `pszText` の先頭からのオフセットを文字数で表します。
 
 ## バージョン
 

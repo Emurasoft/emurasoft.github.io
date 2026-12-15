@@ -4,7 +4,7 @@
 [EE\_FIND\_IN\_FILESA メッセージ](../message/ee_find_in_filesa) を使うことができます。
 
 ```cpp
-Editor_FindInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+BOOL Editor_FindInFilesA( HWND hwnd, GREP_INFOA* pGrepInfo );
 ```
 
 ## パラメーター

@@ -1,6 +1,6 @@
 # OUTLINE\_ARRAY\_INFO
 
-[EE\_SET\_OUTILNE\_ARRAY](../message/ee_set_outline_array) メッセージ ( [Editor\_SetOutlineArray](../macro/editor_setoutlinearray)
+[EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) メッセージ ( [Editor\_SetOutlineArray](../macro/editor_setoutlinearray)
 インライン関数) で使用します。
 
 ```cpp
@@ -10,7 +10,7 @@ typedef struct _OUTLINE_ARRAY_INFO {
 	INT_PTR nStartLine;
 	INT_PTR nCount;
 	BYTE* pLevelData;
-} SET_INFO;
+} OUTLINE_ARRAY_INFO;
 ```
 
 ## フィールド
@@ -22,6 +22,10 @@ typedef struct _OUTLINE_ARRAY_INFO {
 `nFlags`
 
 予約済み。0 を指定する必要があります。
+
+`nStartLine`
+
+アウトライン レベルの設定を開始する論理行を 0 から始まる値で指定します。
 
 `nCount`
 

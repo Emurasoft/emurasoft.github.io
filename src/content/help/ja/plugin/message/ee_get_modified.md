@@ -5,12 +5,8 @@
 
 ```cpp
 EE_GET_MODIFIED
-wParam = (WPARAM) MAKEWPARAM(0, (iDoc)+1);
+wParam = (WPARAM) MAKEWPARAM(0, iDoc+1);
 lParam = hDoc;
-または
-EE_GET_MODIFIED
-wParam = 0;
-lParam = 0;
 ```
 
 ## パラメーター

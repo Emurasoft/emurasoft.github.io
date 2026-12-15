@@ -4,7 +4,7 @@
 [EE\_INFO メッセージ](../message/ee_info) を直接送ることができます。
 
 ```cpp
-Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
+LRESULT Editor_Info( HWND hwnd, WPARAM nCmd, LPARAM lParam );
 ```
 
 ## パラメーター

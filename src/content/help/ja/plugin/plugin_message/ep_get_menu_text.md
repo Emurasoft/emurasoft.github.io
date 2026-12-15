@@ -1,0 +1,32 @@
+# EP\_GET\_MENU\_TEXT
+
+プラグインのメニュー項目のテキストを取得します。
+
+```
+EP_GET_MENU_TEXT
+hwnd = hwndParent;
+wParam = cch;
+lParam = (LPARAM) (LPWSTR) szText;
+```
+
+## パラメーター
+
+`hwndParent`
+
+EmEditor のフレームまたはダイアログ ボックスのウィンドウ ハンドルが格納されています。この値は NULL の場合もあります。
+
+`cch`
+
+文字列の終端ヌル文字を含むバッファーのサイズが文字数で格納されています。
+
+`szText`
+
+文字列のバッファーへのポインターが格納されています。
+
+## 戻り値
+
+文字列を格納するのに必要な終端ヌル文字を含むバッファーのサイズを文字数で返します。
+
+## 解説
+
+[GetMenuTextID](../exports/index) エクスポート関数が 0 を返した場合に、EmEditor はこのメッセージを送信します。

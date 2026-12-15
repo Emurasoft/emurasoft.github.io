@@ -31,12 +31,11 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 | --- | --- |
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 隣接する行のみを調べます。このフラグは文書が既に並べ替えられている場合に使用すると便利です。 |
 | MANAGE\_DUPLICATES\_BOOKMARK | 重複行にブックマークを設定します。このフラグが指定されていない場合は、重複行を削除します。 |
-| MANAGE\_DUPLICATES\_COMBINE | CSV 文書の上下隣の重複したセルを結合します。 |
 | MANAGE\_DUPLICATES\_IGNORE\_CASE | 大文字と小文字を区別しません。 |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | CSV 文書の場合、空のセルを無視します。複数の列が指定されている場合、指定した列のすべてのセルが空である必要があります。 |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | 空行を無視します。 |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | 各重複のすべての行を削除、または各重複のすべての行にブックマークを設定します。 |
-| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 箱型選択または複数選択が存在する時、選択された文字列のみを調べます。 |
+| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 箱型選択または複数選択が存在する時、選択された文字列のみを調べます。plugin.h では、この定数の名前は "DUPLIDATES" と綴られています。 |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | 選択範囲のみ調べます。 |
 
 `nFound`

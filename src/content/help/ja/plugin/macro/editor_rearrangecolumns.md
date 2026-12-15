@@ -4,7 +4,7 @@ CSV 列を再配置します。このインライン関数を使うか、また�
 メッセージを直接送ることができます。
 
 ```cpp
-Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn );
+HRESULT Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const int* piColumn );
 ```
 
 ## パラメーター
@@ -13,7 +13,7 @@ Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn )
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`nSize`
+`nColumnArraySize`
 
 `piColumn` パラメーターに指定する列の数を指定します。
 
@@ -23,4 +23,4 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 戻り値
 
-成功すると 0 を返します。失敗すると 0 以外を返します。
+戻り値は HRESULT 値になります。0 以上の整数は成功を意味し、0 未満の整数は失敗を意味します。

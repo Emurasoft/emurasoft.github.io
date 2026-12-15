@@ -34,11 +34,11 @@ typedef struct _ATTR_INFO {
 | AI\_NEED\_ATTR\_SUB | 特定の位置の属性 (nAttr) が必要です。 |
 | AI\_NEED\_ALL | 上記に記載されてある全ての情報が必要です。 |
 
-`pszConfigScope`
+`szConfigScope`
 
 nFlags が AI\_NEED\_CONFIG\_SCOPE を含む場合に、このメンバーは アクティブな文書にある特定の位置で、構成 (範囲) の名前を含みます。
 
-`pszConfigDoc`
+`szConfigDoc`
 
 \[出力\] nFlags が AI\_NEED\_CONFIG\_DOC を含む場合に、このメンバーはアクティブな文書のために選択した構成の名前を含みます。
 

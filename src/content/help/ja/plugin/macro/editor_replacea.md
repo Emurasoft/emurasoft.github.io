@@ -3,7 +3,7 @@
 ANSI文字列を置換します。このインライン関数を使うか、または [EE\_REPLACEA メッセージ](../message/ee_replacea) を直接送ることができます。
 
 ```cpp
-Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+int Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
 ```
 
 ## パラメーター
@@ -31,7 +31,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 `szFindReplace`
 
 検索する文字列と置換後の文字列を指定します。検索する文字列、置換後の文字列の順に指定し、検索する文字列と置換後の文字列の間、置換後の文字列の後にヌル文字
-('\\0') を指定します。
+('\\0') を指定します。文字列は文書のコード ページで Unicode に変換されます。
 
 ## 戻り値
 

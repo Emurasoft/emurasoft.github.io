@@ -12,6 +12,8 @@ typedef struct _JOIN_INFO {
 	LPCWSTR pszColumn2;
 	LPCWSTR pszSelect;
 	UINT iDocument3;
+	int nLimit;
+	LPCWSTR pszSeparator;
 } JOIN_INFO;
 ```
 
@@ -19,7 +21,7 @@ typedef struct _JOIN_INFO {
 
 `cbSize`
 
-この構造体のサイズ、sizeof( JOIN\_INFO ) を指定します。
+この構造体のサイズ、sizeof( JOIN\_INFO ) を指定します。JOIN\_INFO\_V1\_SIZE も指定できます。その場合、 `nLimit` と `pszSeparator` フィールドは使用されません。
 
 `flags`
 
@@ -66,6 +68,14 @@ typedef struct _JOIN_INFO {
 `iDocument3`
 
 関数が戻ると、このフィールドは出力文書のインデックスが代入されます。
+
+`nLimit`
+
+セルあたりの分割数の上限を指定します。0 を指定すると、分割数は制限されません。JOIN\_FLAG\_MATCH\_SPLIT\_BOTH または JOIN\_FLAG\_MATCH\_SPLIT\_ONE が指定されていない場合、このフィールドは無視されます。
+
+`pszSeparator`
+
+セルを分割する際に使用する区切り文字列を指定します。JOIN\_FLAG\_MATCH\_SPLIT\_BOTH または JOIN\_FLAG\_MATCH\_SPLIT\_ONE が指定されていない場合、このフィールドは無視されます。
 
 ## バージョン
 

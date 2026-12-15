@@ -4,8 +4,8 @@
 
 ```cpp
 EE_GET_REDRAW
-wParam = (WPARAM)0;
-lParam = (LPARAM)0;
+wParam = (WPARAM) 0;
+lParam = (LPARAM) 0;
 ```
 
 ## パラメーター

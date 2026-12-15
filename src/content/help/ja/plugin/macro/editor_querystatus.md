@@ -4,7 +4,7 @@
 [EE\_QUERY\_STATUS メッセージ](../message/ee_query_status) を直接送ることができます。
 
 ```cpp
-Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
+BOOL Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
 ```
 
 ## パラメーター

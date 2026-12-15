@@ -3,7 +3,7 @@
 Enumerates highlighted strings. You can use this inline function or explicitly send the [EE\_ENUM\_HIGHLIGHT](../message/ee_enum_highlight) message.
 
 ```cpp
-Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+size_t Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 ```
 
 ## Parameters

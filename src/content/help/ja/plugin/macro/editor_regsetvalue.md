@@ -4,7 +4,7 @@ EmEditor の設定に応じて、レジストリまたは INI ファイルに、
 [EE\_REG\_SET\_VALUE メッセージ](../message/ee_reg_set_value) を直接送ることができます。
 
 ```cpp
-Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE* lpData, DWORD cbData, DWORD dwFlags );
+LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE* lpData, DWORD cbData, DWORD dwFlags );
 ```
 
 ## パラメーター

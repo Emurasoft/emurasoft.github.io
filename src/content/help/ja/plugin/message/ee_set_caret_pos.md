@@ -19,10 +19,12 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_VIEW | 表示座標 |
 | POS\_LOGICAL\_A | 論理座標 (2バイト文字を 2 と数えます) |
 | POS\_LOGICAL\_W | 論理座標 (2バイト文字を 1 と数えます) |
-| POS\_CELL | CSV セル単位 |
+| POS\_CELL\_LOGICAL | CSV セル単位 (論理座標) |
+| POS\_CELL\_VIEW | CSV セル単位 (表示座標) |
 | POS\_SCROLL\_DONT\_CARE | カーソル位置はウィンドウ内のスクロールの量がもっとも少なくなる位置になります。 |
 | POS\_SCROLL\_CENTER | カーソル位置がウィンドウの中央になるようにします。 |
 | POS\_SCROLL\_TOP | カーソル位置がウィンドウの最上部になるようにします。 |
+| POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER または POS\_SCROLL\_TOP とともに使用します。新しいカーソル位置が既に表示されている場合でもスクロールします。 |
 
 `bExtend`
 
@@ -35,7 +37,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 戻り値
 
-戻り値は利用されません。
+成功すると `S_OK` を返します。指定した位置が正しくない場合は `E_INVALIDARG` を返します。
 
 ## バージョン
 

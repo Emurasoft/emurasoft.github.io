@@ -1,7 +1,7 @@
 # SEL\_INFO
 
-[EE\_GET\_MULTI\_SEL](../message/ee_get_attr) メッセージ ( [Editor\_GetMultiSel](../macro/editor_getmultisel)
-インライン関数) で使用します。
+[EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) メッセージ ( [Editor\_GetMultiSel](../macro/editor_getmultisel)
+インライン関数) および [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) メッセージ ( [Editor\_SetMultiSel](../macro/editor_setmultisel) インライン関数) で使用します。
 
 ```cpp
 typedef struct _SEL_INFO {
@@ -9,7 +9,7 @@ typedef struct _SEL_INFO {
 	POINT_PTR ptStart;
 	POINT_PTR ptEnd;
 	POINT_PTR ptCaret;
-} SET_INFO;
+} SEL_INFO;
 ```
 
 ## フィールド

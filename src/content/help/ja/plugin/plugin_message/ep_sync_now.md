@@ -13,17 +13,17 @@ lParam = 0;
 
 `hwndView`
 
-EmEditor ビューのウィンドウ ハンドルが格納されています。この値は、アクティブなビューが決定できない場合には、0 になる可能性があります。
+アクティブな EmEditor ビューのウィンドウ ハンドルが格納されています。
 
 `nFlags`
 
-このフラグには、次の値の組み合わせが含まれます。SYNC\_SETTINGS\_SEND と SYNC\_SETTINGS\_RECEIVE の両方が含まれることはありません。
+このフラグには、次の値の組み合わせが含まれます。SYNC\_FLAG\_SEND と SYNC\_FLAG\_RECEIVE の両方が含まれることはありません。
 
 | 値 | 意味 |
 | --- | --- |
-| SYNC\_SETTINGS\_SEND | プラグインは設定を送信します。 |
-| SYNC\_SETTINGS\_RECEIVE | プラグインは設定を受信します。 |
-| SYNC\_FLAG\_FORCE | プラグインは設定ファイルのタイム スタンプが古くても設定を受信します。 |
+| SYNC\_FLAG\_SEND | プラグインは設定を送信します。 |
+| SYNC\_FLAG\_RECEIVE | プラグインは設定を受信します。 |
+| SYNC\_FLAG\_FORCE | SYNC\_FLAG\_RECEIVE と一緒に指定された場合、プラグインは設定ファイルのタイム スタンプが古くても設定を受信します。SYNC\_FLAG\_SEND と一緒に指定された場合、プラグインは同期フォルダーの設定の方が新しくても設定を送信します。 |
 | SYNC\_FLAG\_REFRESH\_UI | プラグインは設定を受信した後、UI を更新します。 |
 
 ## 戻り値

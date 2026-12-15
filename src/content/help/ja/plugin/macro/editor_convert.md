@@ -5,7 +5,7 @@
 メッセージを直接送ることができます。
 
 ```cpp
-Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
+BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## パラメーター
@@ -25,9 +25,36 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | FLAG\_HAN\_TO\_ZEN | 全角に変換します |
 | FLAG\_ZEN\_TO\_HAN | 半角に変換します |
 | FLAG\_CAPITALIZE | 単語の最初の文字を大文字に変換します |
-| FLAG\_MAKE\_LOWER | 小文字に変換します (ロケール依存) |
-| FLAG\_MAKE\_UPPER | 大文字に変換します (ロケール依存) |
-| FLAG\_CAPITALIZE | 単語の最初の文字を大文字に変換します (ロケール依存) |
+| FLAG\_MAKE\_LOWER\_L | 小文字に変換します (ロケール依存) |
+| FLAG\_MAKE\_UPPER\_L | 大文字に変換します (ロケール依存) |
+| FLAG\_CAPITALIZE\_L | 単語の最初の文字を大文字に変換します (ロケール依存) |
+| FLAG\_NORM\_FORM\_C | Unicode 正規化形式 C (NFC) に正規化します。 |
+| FLAG\_NORM\_FORM\_D | Unicode 正規化形式 D (NFD) に正規化します。 |
+| FLAG\_NORM\_FORM\_KC | Unicode 正規化形式 KC (NFKC) に正規化します。 |
+| FLAG\_NORM\_FORM\_KD | Unicode 正規化形式 KD (NFKD) に正規化します。 |
+| FLAG\_TRIM\_RIGHT | 最後の空白を削除します。 |
+| FLAG\_TRIM\_LEFT | 先頭の空白を削除します。 |
+| FLAG\_INDENT | 選択した行をインデントします。 |
+| FLAG\_UNINDENT | 選択した行を逆インデントします。 |
+| FLAG\_ENCODE\_HTML\_CHAR\_REF | 文字を HTML 数値文字参照に変換します。 |
+| FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | 文字を HTML 文字実体参照に変換します。 |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | HTML 文字参照をデコードします。 |
+| FLAG\_ENCODE\_UCN | 文字を Universal Character Names に変換します。 |
+| FLAG\_DECODE\_UCN | Universal Character Names をデコードします。 |
+| FLAG\_ENCODE\_PERCENT | 文字をパーセント エンコーディングに変換します。 |
+| FLAG\_ENCODE\_PERCENT\_UTF8 | 文字を UTF-8 のパーセント エンコーディングに変換します。 |
+| FLAG\_DECODE\_PERCENT | パーセント エンコーディングをデコードします。 |
+| FLAG\_DECODE\_PERCENT\_UTF8 | UTF-8 のパーセント エンコーディングをデコードします。 |
+| FLAG\_ENCODE\_BASE64 | Base64 にエンコードします。 |
+| FLAG\_ENCODE\_BASE64\_UTF8 | UTF-8 で Base64 にエンコードします。 |
+| FLAG\_DECODE\_BASE64 | Base64 をデコードします。 |
+| FLAG\_DECODE\_BASE64\_UTF8 | UTF-8 の Base64 をデコードします。 |
+| FLAG\_DECODE\_MIME\_BASE64 | MIME Base64 をデコードします。 |
+| FLAG\_MARKDOWN\_TO\_HTML | Markdown を HTML に変換します。 |
+| FLAG\_HTML\_TO\_MARKDOWN | HTML を Markdown に変換します。 |
+| FLAG\_MARKDOWN\_TO\_TEXT | Markdown をプレーン テキストに変換します。 |
+| FLAG\_HTML\_TO\_TEXT | HTML をプレーン テキストに変換します。 |
+| FLAG\_SORT\_SPLIT\_STRINGS | 選択範囲の文字列を `pszSeparator` パラメーターで分割し、`nSortFlags` パラメーターの指定に従って、分割文字列を並べ替えるか、重複を削除します。`pszSeparator` は空であってはならず、`nSortFlags` には SORT\_ENABLED または SORT\_DELETE\_DUPLICATE を含める必要があります。 |
 | FLAG\_CONVERT\_SELECT\_ALL | テキスト全部を対象とします。これが指定されていない場合、選択テキストのみを対象とします。 |
 | FLAG\_CONVERT\_KATA | かたかなを対象とします |
 | FLAG\_CONVERT\_ALPHANUMERIC | 英数字を対象とします |
@@ -42,15 +69,15 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `szChars`
 
-FLAG\_CONVERT\_CUSTOM が指定されている場合、変換する個々の全角文字の組み合わせを設定できます。使用しない場合は、このパラメーターを NULL に設定します。
+FLAG\_CONVERT\_CUSTOM が指定されている場合、変換する個々の文字の組み合わせを設定できます。FLAG\_HAN\_TO\_ZEN で全角文字に変換する場合でも、文字の全角形を指定します。使用しない場合は、このパラメーターを NULL に設定します。
 
 `pszSeparator`
 
-列を分割する際に使用する区切り文字列を指定します。
+文字列を分割する際に使用する区切り文字列を指定します。このパラメーターは、FLAG\_SORT\_SPLIT\_STRINGS が指定されている場合のみ使用されます。
 
 `nSortFlags`
 
-次の値の組み合わせを指定します。分割文字列を並べ替えるには SORT\_ENABLED を指定する必要があり、他のフラグと組み合わせて並べ替えの動作を指定します。重複した分割文字列を削除するには SORT\_DELETE\_DUPLICATE を指定する必要があります。
+このパラメーターは、FLAG\_SORT\_SPLIT\_STRINGS が指定されている場合のみ使用されます。次の値の組み合わせを指定します。分割文字列を並べ替えるには SORT\_ENABLED を指定する必要があり、他のフラグと組み合わせて並べ替えの動作を指定します。重複した分割文字列を削除するには SORT\_DELETE\_DUPLICATE を指定する必要があります。
 
 |     |     |
 | --- | --- |

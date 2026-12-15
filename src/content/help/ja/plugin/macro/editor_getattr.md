@@ -3,10 +3,14 @@
 指定した位置の構成と属性を取得します。このインライン関数を使うか、または [EE\_GET\_ATTR](../message/ee_get_attr) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
+BOOL Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
 ```
 
 ## パラメーター
+
+`hwnd`
+
+EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
 `pAI`
 

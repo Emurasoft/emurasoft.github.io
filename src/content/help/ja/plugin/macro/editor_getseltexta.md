@@ -3,7 +3,7 @@
 選択されているANSIテキストを取得します。このインライン関数を使うか、または [EE\_GET\_SEL\_TEXTA メッセージ](../message/ee_get_sel_texta) を直接送ることができます。
 
 ```cpp
-Editor_GetSelTextA( HWND hwnd, UINT_PTR nBufferSize, LPSTR szBuffer );
+UINT_PTR Editor_GetSelTextA( HWND hwnd, UINT_PTR nBufferSize, LPSTR szBuffer );
 ```
 
 ## パラメーター

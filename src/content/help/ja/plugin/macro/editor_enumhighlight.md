@@ -3,10 +3,14 @@
 強調文字列の一覧を取得します。このインライン関数を使うか、または [EE\_ENUM\_HIGHLIGHT](../message/ee_enum_highlight) メッセージを直接送ることができます。
 
 ```cpp
-Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+size_t Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 ```
 
 ## パラメーター
+
+`hwnd`
+
+EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
 `cchBuf`
 
@@ -15,7 +19,7 @@ Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 
 `pBuf`
 
-強調文字列の一覧を取得するバッファーを指定します。このバッファーに利用可能な設定がヌル文字で区切られて格納されます。最後の設定の後には、ヌル文字が 2
+強調文字列の一覧を取得するバッファーを指定します。このバッファーに強調文字列がヌル文字で区切られて格納されます。最後の強調文字列の後には、ヌル文字が 2
 個格納されます。cchBuf に 0 を指定した場合は、pBuf を NULL に指定することができます。
 
 各文字列の最初の文字は、色と次の値の組み合わせになります。

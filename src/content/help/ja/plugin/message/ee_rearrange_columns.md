@@ -4,7 +4,7 @@ CSV 列を再配置します。このメッセージを直接送るか、また�
 
 ```cpp
 EE_REARRANGE_COLUMNS
-wParam = (WPARAM) (REARRANGE_COLULMNS_INFO*)pInfo;
+wParam = (WPARAM) (REARRANGE_COLUMNS_INFO*)pInfo;
 lParam = 0;
 ```
 
@@ -12,11 +12,11 @@ lParam = 0;
 
 `pInfo`
 
-[REARRANGE\_COLUMNS\_INFO 構造体](../structure/rearrange_columns_info) へのポインターを指定します。
+[REARRANGE\_COLUMNS\_INFO 構造体](../structure/rearrange_columns_info) へのポインターを指定します。`cbSize` フィールドは sizeof(REARRANGE\_COLUMNS\_INFO) である必要があります。
 
 ## 戻り値
 
-成功すると 0 を返します。失敗すると 0 以外を返します。
+戻り値は HRESULT です。成功すると S\_OK (0) を返します。失敗するとエラー値を返します。高速ビューでは、編集が有効でない限り E\_NOTIMPL を返します。
 
 ## バージョン
 

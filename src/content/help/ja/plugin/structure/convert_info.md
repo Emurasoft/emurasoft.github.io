@@ -30,16 +30,43 @@ typedef struct _CONVERT_INFO {
 | FLAG\_HAN\_TO\_ZEN | 全角に変換します |
 | FLAG\_ZEN\_TO\_HAN | 半角に変換します |
 | FLAG\_CAPITALIZE | 単語の最初の文字を大文字に変換します |
-| FLAG\_MAKE\_LOWER | 小文字に変換します (ロケール依存) |
-| FLAG\_MAKE\_UPPER | 大文字に変換します (ロケール依存) |
-| FLAG\_CAPITALIZE | 単語の最初の文字を大文字に変換します (ロケール依存) |
+| FLAG\_MAKE\_LOWER\_L | 小文字に変換します (ロケール依存) |
+| FLAG\_MAKE\_UPPER\_L | 大文字に変換します (ロケール依存) |
+| FLAG\_CAPITALIZE\_L | 単語の最初の文字を大文字に変換します (ロケール依存) |
+| FLAG\_NORM\_FORM\_C | Unicode 正規化形式 C に正規化します |
+| FLAG\_NORM\_FORM\_D | Unicode 正規化形式 D に正規化します |
+| FLAG\_NORM\_FORM\_KC | Unicode 正規化形式 KC に正規化します |
+| FLAG\_NORM\_FORM\_KD | Unicode 正規化形式 KD に正規化します |
+| FLAG\_TRIM\_RIGHT | 行末の空白を削除します |
+| FLAG\_TRIM\_LEFT | 行頭の空白を削除します |
+| FLAG\_INDENT | 行をインデントします |
+| FLAG\_UNINDENT | 行を逆インデントします |
+| FLAG\_ENCODE\_HTML\_CHAR\_REF | HTML 文字参照に変換します |
+| FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | HTML 文字実体参照に変換します |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | HTML 文字参照を変換します |
+| FLAG\_ENCODE\_UCN | Universal Character Names に変換します |
+| FLAG\_DECODE\_UCN | Universal Character Names を変換します |
+| FLAG\_ENCODE\_PERCENT | パーセント エンコーディングに変換します |
+| FLAG\_ENCODE\_PERCENT\_UTF8 | パーセント エンコーディング (UTF-8) に変換します |
+| FLAG\_DECODE\_PERCENT | パーセント エンコーディングを変換します |
+| FLAG\_DECODE\_PERCENT\_UTF8 | パーセント エンコーディング (UTF-8) を変換します |
+| FLAG\_ENCODE\_BASE64 | Base64 に変換します |
+| FLAG\_ENCODE\_BASE64\_UTF8 | Base64 (UTF-8) に変換します |
+| FLAG\_DECODE\_BASE64 | Base64 を変換します |
+| FLAG\_DECODE\_BASE64\_UTF8 | Base64 (UTF-8) を変換します |
+| FLAG\_DECODE\_MIME\_BASE64 | MIME Base64 を変換します |
+| FLAG\_MARKDOWN\_TO\_HTML | Markdown を HTML に変換します |
+| FLAG\_HTML\_TO\_MARKDOWN | HTML を Markdown に変換します |
+| FLAG\_MARKDOWN\_TO\_TEXT | Markdown をプレーン テキストに変換します |
+| FLAG\_HTML\_TO\_TEXT | HTML をプレーン テキストに変換します |
+| FLAG\_SORT\_SPLIT\_STRINGS | `pszSeparator` で分割した文字列を、 `nSortFlags` の指定に従って並べ替えるか、重複を削除します。 `pszSeparator` は空であってはならず、 `nSortFlags` には SORT\_ENABLED と SORT\_DELETE\_DUPLICATE のどちらかまたは両方を含める必要があります。 |
 | FLAG\_CONVERT\_SELECT\_ALL | テキスト全部を対象とします。これが指定されていない場合、選択テキストのみを対象とします。 |
 | FLAG\_CONVERT\_KATA | かたかなを対象とします |
 | FLAG\_CONVERT\_ALPHANUMERIC | 英数字を対象とします |
 | FLAG\_CONVERT\_MARK | 記号を対象とします |
 | FLAG\_CONVERT\_SPACE | 空白を対象とします |
 | FLAG\_CONVERT\_KANA\_MARK | かな記号を対象とします |
-| FLAG\_CONVERT\_CUSTOM | FLAG\_HAN\_TO\_ZEN または FLAG\_ZEN\_TO\_HAN が指定されている場合、szChars パラメーターは、変換する個々の文字を指定します。この値を指定する場合は、szChars パラメーターも指定する必要があり、FLAG\_CONVERT\_KATA、FLAG\_CONVERT\_ALPHANUMERIC、FLAG\_CONVERT\_MARK、FLAG\_CONVERT\_SPACE、FLAG\_CONVERT\_KANA\_MARK の値は無視されます。 |
+| FLAG\_CONVERT\_CUSTOM | FLAG\_HAN\_TO\_ZEN または FLAG\_ZEN\_TO\_HAN が指定されている場合、`pszCustomChars` フィールドは、変換する個々の文字を指定します。この値を指定する場合は、 `pszCustomChars` フィールドも指定する必要があり、FLAG\_CONVERT\_KATA、FLAG\_CONVERT\_ALPHANUMERIC、FLAG\_CONVERT\_MARK、FLAG\_CONVERT\_SPACE、FLAG\_CONVERT\_KANA\_MARK の値は無視されます。 |
 | FLAG\_JAPANESE\_YEN | U+005C (REVERSE SOLIDUS) を U+FFE5 (FULLWIDTH YEN SIGN) に変換します。逆も同じです。 |
 | FLAG\_KOREAN\_WON | U+005C (REVERSE SOLIDUS) を U+FFE6 (FULLWIDTH WON SIGN) に変換します。逆も同じです。 |
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | U+0027 (APOSTROPHE) を U+2019 (RIGHT SINGLE QUOTATION MARK) に変換します。逆も同じです。 |
@@ -47,11 +74,11 @@ typedef struct _CONVERT_INFO {
 
 `pszCustomChars`
 
-FLAG\_CONVERT\_CUSTOM が指定されている場合、変換する個々の全角文字の組み合わせを設定できます。使用しない場合は、このパラメーターを NULL に設定します。
+FLAG\_CONVERT\_CUSTOM が指定されている場合、変換する個々の全角文字の組み合わせを設定できます。全角に変換する場合 (FLAG\_HAN\_TO\_ZEN) でも、文字の全角形を指定します。使用しない場合は、このパラメーターを NULL に設定します。
 
 `pszSeparator`
 
-列を分割する際に使用する区切り文字列を指定します。
+FLAG\_SORT\_SPLIT\_STRINGS が指定されている場合、文字列を分割する際に使用する区切り文字列を指定します。
 
 `pszLocale`
 

@@ -12,7 +12,7 @@ EE_TOOLBAR_SHOW
 
 `nToolbarID`
 
-閉じるツール バーを指定します。EE\_TOOLBAR\_OPEN メッセージからの戻り値になります。
+表示または非表示にするツール バーを指定します。EE\_TOOLBAR\_OPEN メッセージからの戻り値になります。
 
 `bVisible`
 

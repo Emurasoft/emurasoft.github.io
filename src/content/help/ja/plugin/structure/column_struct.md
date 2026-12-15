@@ -8,7 +8,8 @@ typedef struct _COLUMN_STRUCT {
 	int iColumn;
 	UINT_PTR yLineTop;
 	UINT_PTR yLines;
-	LPWSTR pBuf UINT_PTR cchBuf;
+	LPWSTR pBuf;
+	UINT_PTR cchBuf;
 	LPCWSTR pszDelimiter;
 	UINT flags;
 	HGLOBAL hGlobalData;
@@ -51,10 +52,17 @@ Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使
 
 |     |     |
 | --- | --- |
-| AUTO\_QUOTE | 文字列に区切り文字、改行、引用符が含まれていないかを確認し、必要なら自動的にエスケープを行い、引用符を追加します。 |
-| DONT\_QUOTE | 上の処理を行いません。 |
-| ALWAYS\_QUOTE | 常に引用符を追加します。 |
+| CELL\_AUTO\_QUOTE | 文字列に区切り文字、改行、引用符が含まれていないかを確認し、必要なら自動的にエスケープを行い、引用符を追加します。 |
+| CELL\_DONT\_QUOTE | 上の処理を行いません。 |
+| CELL\_ALWAYS\_QUOTE | 常に引用符を追加します。 |
 | USE\_HGLOBAL | Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使用する場合、hGlobalData フィールドが新規に割り当てられたグローバル メモリを受け取ることを指定します。このフラグを使用する場合、pBuf と cchBuf フィールドは 0 でなければなりません。 |
+
+Editor\_SetColumn インライン関数 (EE\_SET\_COLUMN メッセージ) で使用する場合、次の値も組み合わせることができます。
+
+|     |     |
+| --- | --- |
+| SET\_COLUMN\_INSERT | 既存の列を設定する代わりに、 `iColumn` の位置に新しい列を挿入します。 `iColumn` が既存の列でない場合、新しい列は最後に追加されます。 |
+| SET\_COLUMN\_IGNORE\_INCONSISTENT | `pBuf` に `pszDelimiter` で区切られた文字列が行数より多く含まれている場合、余分な文字列を無視します。このフラグを指定しない場合、メッセージは E\_INCONSISTENT\_NUM\_OF\_CELLS で失敗します。 |
 
 `hGlobalData`
 

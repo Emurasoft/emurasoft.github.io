@@ -37,7 +37,7 @@ typedef struct _SORT_INFO {
 | SORT\_DIGITSASNUMBERS | \[AからZへ並べ替え\] コマンドまたは \[ZからAへ並べ替え\] コマンドを使用時でも、数字が数として扱われます。例えば、「2」は「10」の前に並べ替えられます。 |
 | SORT\_DIGIT\_GROUPING | 数字に桁区切りを許可します。 |
 | SORT\_IGNORE\_PREFIX | 数字を並べ替える際、先頭の数字以外の文字は無視されます。 |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | 箱型選択または複数選択が存在する時でも、行全体を調べます。 |
+| SORT\_INSPECT\_NOT\_SEL\_ONLY | 箱型選択または複数選択が存在する時でも、行全体を調べます。この値は SORT\_REMOVE\_EMPTY と同じ値で、SORT\_COLUMNS が指定されていない場合にこの意味になります。 |
 | SORT\_IPV4 | IPv4 アドレスを並べ替えます。 |
 | SORT\_IPV6 | IPv6 アドレスを並べ替えます。 |
 | SORT\_LENGTH | 文字数で並べ替えます。 |
@@ -47,7 +47,7 @@ typedef struct _SORT_INFO {
 | SORT\_GROUP\_IDENTICAL | 出現頻度で並べ替える時、同じ文字列をグループ化します。SORT\_OCCURRENCE と共に指定する必要があります。 |
 | SORT\_OCCURRENCE | 出現頻度で並べ替えます。 |
 | SORT\_RANDOM | ランダムに並べ替えます。 |
-| SORT\_REMOVE\_EMPTY | SORT\_COLUMNS と共に指定されている場合、空のセルを削除します。 |
+| SORT\_REMOVE\_EMPTY | SORT\_COLUMNS と共に指定されている場合、指定した行で空のセルを持つ列を削除します。この値は SORT\_INSPECT\_NOT\_SEL\_ONLY と同じ値です。 |
 | SORT\_REVERSE | 逆順に並べ替えます。 |
 | SORT\_SELECTION\_ONLY | 選択された行のみ並べ替えます。 |
 | SORT\_STABLE | 常に順位の位置関係を保ったままソートを行います。このフラグが指定されていると、指定されていない場合に比べて、通常、遅くなります。 |

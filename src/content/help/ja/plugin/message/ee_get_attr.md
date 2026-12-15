@@ -5,7 +5,7 @@
 ```cpp
 EE_GET_ATTR
 wParam = 0;
-lParam = (LPARAM) (ATTR_INFO) pAI;
+lParam = (LPARAM) (ATTR_INFO*) pAI;
 ```
 
 ## パラメーター

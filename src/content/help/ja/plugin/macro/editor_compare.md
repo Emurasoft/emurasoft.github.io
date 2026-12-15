@@ -3,7 +3,7 @@
 2個の文書を比較します。このインライン関数を使うか、または [EE\_COMPARE](../message/ee_compare) メッセージを直接送ることができます。
 
 ```cpp
-Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
+int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
 ```
 
 ## パラメーター
@@ -18,7 +18,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 |     |     |
 | --- | --- |
-| COMPARE\_GENERATE\_REPORT | レポート ファイルを作成します。ファイルのパスは strResultFileName パラメーターに指定する必要があります。 |
+| COMPARE\_GENERATE\_REPORT | レポート ファイルを作成します。ファイルのパスは `pszResultFileName` パラメーターに指定する必要があります。 |
 | COMPARE\_IGNORE\_CASE | 大文字と小文字を区別しません。 |
 | COMPARE\_IGNORE\_COMMENT | コメントを無視します。 |
 | COMPARE\_IGNORE\_CRLF | 改行コードの違いを無視します。 |
@@ -40,6 +40,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | COMPARE\_RESET\_AFTER | 比較とレポート作成の後、比較や同期スクロールをリセットして比較結果をクリアします。COMPARE\_GENERATE\_REPORT も指定する必要があります。 |
 | COMPARE\_RESTORE\_POS | 終了時、ウィンドウ位置を復元します。 |
 | COMPARE\_SPLIT\_VERT | ウィンドウを左右に分割して文書を表示します。 |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 比較や同期を行わずに、ウィンドウを左右に分割して 2 個の文書を表示します。 |
 | COMPARE\_SWITCH\_NO\_WRAP | 折り返さないに切り替えます。 |
 | COMPARE\_SYNC\_CARET | カーソル位置を同期します。 |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 水平スクロールを同期します。 |
@@ -54,7 +55,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `pszDocument2`
 
-第2文書を特定する文字列を指定します。この値のフォーマットは strDocument1 と同じです。
+第2文書を特定する文字列を指定します。この値のフォーマットは pszDocument1 と同じです。
 
 `pszResultFileName`
 

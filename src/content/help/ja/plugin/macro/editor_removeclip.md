@@ -3,7 +3,7 @@
 クリップボード履歴にある特定の位置のテキストを消去します。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
 
 ```cpp
-Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
+UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 ```
 
 ## パラメーター
@@ -18,13 +18,13 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `nFlags`
 
-削除するクリップボードのフォーマットを指定します。
+次の値のいずれかを指定します。
 
 |     |     |
 | --- | --- |
-| SEL\_TYPE\_CHAR | 文字単位で通常に選択されています。 |
-| SEL\_TYPE\_LINE | 行単位で選択されています。 |
-| SEL\_TYPE\_BOX | 箱型選択されています。 |
+| SEL\_TYPE\_CHAR | クリップボード履歴から項目を削除します。 |
+| SEL\_TYPE\_LINE | 項目が行単位のテキストの場合、通常のテキストに変更します。項目は削除されません。 |
+| SEL\_TYPE\_BOX | 項目が箱型選択のテキストの場合、通常のテキストに変更します。項目は削除されません。 |
 
 ## 戻り値
 

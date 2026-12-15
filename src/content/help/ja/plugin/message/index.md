@@ -90,6 +90,7 @@
 | [EE\_MATCH\_REGEX](ee_match_regex) | 正規表現で指定する文字列が一致するかどうかを調べます。 |
 | [EE\_NUMBERING](ee_numbering) | カーソル位置または垂直選択に番号を挿入します。 |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | アウトプット バーにカレント ディレクトリを設定します。 |
+| [EE\_OUTPUT\_PROCESS](ee_output_process) | プログラムを実行してその出力をアウトプット バーにリダイレクトするか、実行中のプログラムにテキストを送ります。 |
 | [EE\_OUTPUT\_STRING](ee_output_string) | アウトプット バーに文字列を追加します。 |
 | [EE\_PIVOT\_TABLE](ee_pivot_table) | CSV 文書のピボット テーブルを作成します。 |
 | [EE\_QUERY\_STATUS](ee_query_status) | 指定するコマンドIDが実行可能か、またはチェックされた状態かを調べます。 |
@@ -243,6 +244,7 @@ ee_manage_duplicates
 ee_match_regex
 ee_numbering
 ee_output_dir
+ee_output_process
 ee_output_string
 ee_pivot_table
 ee_query_status

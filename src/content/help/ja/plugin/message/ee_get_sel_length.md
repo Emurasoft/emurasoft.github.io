@@ -4,15 +4,15 @@
 
 ```cpp
 EE_GET_SEL_LENGTH
-wParam = (WPARAM)0
+wParam = (WPARAM) (size_t) nMaxLen
 lParam = (LPARAM)0
 ```
 
-## Parameters
+## パラメーター
 
 `nMaxLen`
 
-最大の長さを指定します。長さがこの値を超える場合は、この値が返されます。
+最大の長さを指定します。長さがこの値を超える場合は、この値が返されます。このパラメーターに 0 を指定すると、長さは制限されません。
 
 ## 戻り値
 

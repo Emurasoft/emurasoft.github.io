@@ -3,7 +3,7 @@
 一時テキストを保存します。このインライン関数を使うか、または [EE\_EDIT\_TEMP](../message/ee_edit_temp) メッセージを直接送ることができます。
 
 ```cpp
-Editor_SaveTemp( HWND hwnd, UINT nEditID );
+UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
 ```
 
 ## パラメーター
@@ -18,7 +18,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 戻り値
 
-戻り値は、新規文書の ID です。
+一時テキストが見つかった場合、戻り値はその一時テキストの ID (`nEditID`) です。それ以外の場合は 0 を返します。
 
 ## バージョン
 

@@ -4,7 +4,7 @@
 [EE\_OUTPUT\_DIRメッセージ](../message/ee_output_dir) を直接送ることができます。
 
 ```cpp
-Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
+BOOL Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
 ```
 
 ## パラメーター

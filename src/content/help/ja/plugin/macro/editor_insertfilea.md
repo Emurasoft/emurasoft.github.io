@@ -4,7 +4,7 @@
 [EE\_INSERT\_FILEA メッセージ](../message/ee_insert_filea) を直接送ることができます。
 
 ```cpp
-Editor_InsertFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfoEx, LPCSTR
+BOOL Editor_InsertFileA( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCSTR
 szFileName );
 ```
 
@@ -14,9 +14,9 @@ szFileName );
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`pLoadFileInfoEx`
+`plfi`
 
-[LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULLを指定すると、プロパティで設定された既定値で開きます。
+[LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULLを指定すると、現在の設定のエンコードでファイルを挿入します。
 
 `szFileName`
 

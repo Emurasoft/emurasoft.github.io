@@ -11,13 +11,15 @@ lParam = 0;
 
 ## パラメーター
 
-`pFilterInfo`
+`pPluginInfo`
 
 [EXEC\_PLUGIN\_INFO 構造体](../structure/exec_plugin_info) へのポインターを指定します。
 
 ## 戻り値
 
-エラーが発生すると戻り値は負の数になります。そうでなければ、PLUGIN\_FLAG\_EXEC\_COMMAND が指定されると、戻り値は 0 になります。PLUGIN\_FLAG\_USER\_MSG が指定されると、戻り値の意味は各プラグインに依存します。PLUGIN\_FLAG\_QUERY\_STATUS が指定されると、戻り値は次の値の組み合わせになります。
+プラグインが実行された場合、戻り値は S\_OK になります。プラグインが見つからない場合、戻り値は E\_CANNOT\_FIND\_PLUGIN になります。PLUGIN\_FLAG\_USER\_MSG が指定され、プラグインが PlugInProc 関数をエクスポートしていない場合、戻り値は E\_NOTIMPL になります。`EXEC_PLUGIN_INFO` 構造体の `cbSize` フィールドが正しくない場合、戻り値は 0 になり、何も実行されません。
+
+結果は `EXEC_PLUGIN_INFO` 構造体の `nResult` フィールドに格納されます。PLUGIN\_FLAG\_EXEC\_COMMAND が指定されると、`nResult` は 0 になります。PLUGIN\_FLAG\_USER\_MSG が指定されると、`nResult` の意味は各プラグインに依存します。PLUGIN\_FLAG\_QUERY\_STATUS が指定されると、`nResult` は次の値の組み合わせになります。
 
 |     |     |
 | --- | --- |

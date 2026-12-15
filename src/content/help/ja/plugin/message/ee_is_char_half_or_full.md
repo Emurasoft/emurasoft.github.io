@@ -11,7 +11,7 @@
 
 ```cpp
 (2) EE_IS_CHAR_HALF_OR_FULL
-(UINT)wParam = nScaler
+(UINT)wParam = nScalar
 (int)lParam = -1
 ```
 
@@ -25,13 +25,9 @@
 
 `ch`
 
-調べたい文字のコードを Unicode で指定します。
-
-`ch`
-
 (1) 調べたい文字を UTF-16 の値で指定します。
 
-`nScaler`
+`nScalar`
 
 (2) 調べたい文字をスカラー値で指定します。
 

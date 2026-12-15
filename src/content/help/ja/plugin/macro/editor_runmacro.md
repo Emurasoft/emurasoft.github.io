@@ -3,7 +3,7 @@
 マクロを起動します。このインライン関数を使うか、または [EE\_RUN\_MACRO](../message/ee_run_macro) メッセージを直接送ることができます。
 
 ```cpp
-Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszMacroFile_, LPCWSTR _pszText_, const POINT_PTR* _pptOrgPos_, POINT_PTR* _pptCodePos_, POINT_PTR* _pptErrorPos_, HGLOBAL* _phstrResult_ );
+HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR pszMacroFile, LPCWSTR pszText, const POINT_PTR* pptOrgPos, const POINT_PTR* pptCodePos, POINT_PTR* pptErrorPos, HGLOBAL* phstrResult );
 ```
 
 ## パラメーター
@@ -14,16 +14,17 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `nFlags`
 
-次の値のいずれかを指定します。
+次の値のいずれかを指定します。MACRO\_SYNC\_ONLY と組み合わせることができます。
 
 |     |     |
 | --- | --- |
 | RUN\_FILE | pszMacroFile パラメーターは有効です。 |
 | RUN\_TEXT | pszText パラメーターは有効です。 |
+| MACRO\_SYNC\_ONLY | マクロを同期実行します。 |
 
 `nDefMacroLang`
 
-次の値の組み合わせを指定します。
+次の値のいずれかを指定します。
 
 |     |     |
 | --- | --- |
@@ -31,7 +32,6 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | MACRO\_LANG\_V8 | マクロは V8 です。 |
 | MACRO\_LANG\_VBSCRIPT | マクロは VBScript です。 |
 | MACRO\_LANG\_UNKNOWN | マクロ言語は不明です。 |
-| MACRO\_SYNC\_ONLY | マクロを同期実行します。 |
 
 `pszMacroFile`
 

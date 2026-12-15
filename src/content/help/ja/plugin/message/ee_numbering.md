@@ -11,13 +11,13 @@ lParam = 0;
 
 ## パラメーター
 
-`pUNI`
+`pNI`
 
-[NUMBERING\_INFO 構造体](../structure/numbering_info) へのポインターを指定します。
+[NUMBERING\_INFO 構造体](../structure/numbering_info) へのポインターを指定します。`cbSize` フィールドは sizeof(NUMBERING\_INFO) である必要があります。そうでない場合、このメッセージは何もせず 0 を返します。
 
 ## 戻り値
 
-成功すると 0 を返します。
+戻り値は HRESULT です。成功すると S\_OK (0) を、失敗するとエラー値を返します。
 
 ## バージョン
 
