@@ -16,9 +16,17 @@ When you use this MCP server with your AI app, the AI is able to answer EmEditor
 
 The server is hosted at `https://help.emeditor.com/mcp`. It does not require authentication to connect, and it uses the Streamable HTTP transport protocol.
 
+## Enabling EmEditor MCP
+
+EmEditor MCP is off by default. Follow these instructions to enable EmEditor MCP before connecting apps to it.
+
+1. On the **AI** menu, select **Customize AI Options**.
+2. Turn on **Enable AI** and **Enable MCP Server**.
+3. Add the server to your AI app. For the steps for Claude, Claude Code, ChatGPT, and other apps, see [EmEditor MCP Servers](https://help.emeditor.com/en/howto/mcp/) in the EmEditor Help.
+
 ## Adding MCP servers
 
-Follow the instructions below for your AI app.
+Follow the instructions below to connect your AI app to EmEditor MCP and EmEditor Help Pages MCP.
 
 ### EmEditor Chat with AI
 
