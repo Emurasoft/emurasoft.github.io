@@ -24,7 +24,7 @@ The one exception is a decorative icon that sits immediately before its command 
 
 # Mac shortcut keys
 
-The "(Mac)" shortcut line of the command pages and the tables of `howto/mac/mac_shortcuts.md` (en, ja, zh-cn, zh-tw) are generated from the default keys of EmEditor for Mac, `EmEditor/mac/src/EEKeyTable.mm` of the EmEditor source. Do not edit them by hand. When that table changes, or a command page is added, run `python tools/mac-shortcuts/update.py <EmEditor source> --write`, then run it again without `--write`: it must report no pages out of date. Without `--write` the script is a check, and exits with 1 when the help is behind.
+The "(Mac)" shortcut line of the command pages and the tables of `howto/mac/mac_shortcuts.md` (en, ja, ko, zh-cn, zh-tw) are generated from the default keys of EmEditor for Mac, `EmEditor/mac/src/EEKeyTable.mm` of the EmEditor source. Do not edit them by hand. When that table changes, or a command page is added, run `python tools/mac-shortcuts/update.py <EmEditor source> --write`, then run it again without `--write`: it must report no pages out of date. Without `--write` the script is a check, and exits with 1 when the help is behind.
 
 # Build
 

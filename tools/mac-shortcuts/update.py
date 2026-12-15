@@ -3,7 +3,7 @@
 
 The default keys of EmEditor for Mac are a table in the EmEditor source,
 EmEditor/mac/src/EEKeyTable.mm. This script copies them into the help
-(en, ja, zh-cn, zh-tw):
+(en, ja, ko, zh-cn, zh-tw):
 
   - the "(Mac)" shortcut line of every command page whose command is in the table;
   - the tables at the end of howto/mac/mac_shortcuts.md.
@@ -23,15 +23,16 @@ import os
 import re
 import sys
 
-LANGS = ['en', 'ja', 'zh-cn', 'zh-tw']
+LANGS = ['en', 'ja', 'ko', 'zh-cn', 'zh-tw']
 # the label of the shortcut line of a command page
 LABEL = {
     'en': r'- (Default Shortcut Key|Default Keyboard Shortcut)',
     'ja': r'- (既定のショートカット)',
+    'ko': r'- (기본 바로 가기 키)',
     'zh-cn': r'- (默认快捷键)',
     'zh-tw': r'- (預設捷徑|預設鍵盤快速鍵|預設快速鍵)',
 }
-NONE = {'en': 'None', 'ja': 'なし', 'zh-cn': '无', 'zh-tw': '無'}
+NONE = {'en': 'None', 'ja': 'なし', 'ko': '없음', 'zh-cn': '无', 'zh-tw': '無'}
 # keys of the app's menu (EEAppDelegate.mm), which the table does not have
 EXTRA = {'ID_FILE_SAVE_AS': '$@s', 'ID_MARKDOWN_PREVIEW': '~@p'}
 # command pages that do not name their EEID_ command
@@ -51,12 +52,14 @@ STARTS = ['ID_FILE_NEW', 'ID_EDIT_UNDO', 'ID_INSERT_DATE_TIME', 'ID_MAKE_LOWER',
 GROUPS = {
     'en': ['File', 'Edit', 'Insert', 'Convert', 'Bookmarks', 'Search', 'View and Window', 'Compare', 'Selection', 'Cursor Movement and Deletion', 'Macros', 'Tools'],
     'ja': ['ファイル', '編集', '挿入', '変換', 'ブックマーク', '検索', '表示とウィンドウ', '比較', '選択', 'カーソル移動と削除', 'マクロ', 'ツール'],
+    'ko': ['파일', '편집', '삽입', '변환', '책갈피', '검색', '보기 및 창', '비교', '선택', '커서 이동 및 삭제', '매크로', '도구'],
     'zh-cn': ['文件', '编辑', '插入', '转换', '书签', '搜索', '查看和窗口', '比较', '选择', '光标移动和删除', '宏', '工具'],
     'zh-tw': ['檔案', '編輯', '插入', '轉換', '書籤', '搜尋', '檢視和視窗', '比較', '選取', '游標移動和刪除', '巨集', '工具'],
 }
 HEAD = {
     'en': 'Command | Mac default | Windows style | EmEditor for Windows',
     'ja': 'コマンド | Mac の既定 | Windows スタイル | EmEditor for Windows',
+    'ko': '명령 | Mac 기본값 | Windows 스타일 | EmEditor for Windows',
     'zh-cn': '命令 | Mac 默认 | Windows 风格 | EmEditor for Windows',
     'zh-tw': '命令 | Mac 預設 | Windows 樣式 | EmEditor for Windows',
 }
@@ -130,6 +133,8 @@ def title_of(line, lang):
         m = re.fullmatch(r'\\\[(.*)\\\]', t)
         if m and '\\[' not in m.group(1):
             t = m.group(1)
+    elif lang == 'ko':
+        t = re.sub(r'\s*명령$', '', t)
     else:
         t = re.sub(r'\s*命令$', '', t)
     return t.replace('|', '\\|').replace('**', '')
