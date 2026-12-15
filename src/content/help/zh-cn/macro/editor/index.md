@@ -2,7 +2,7 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`ActiveDocument`](editor_activedocument) | 为当前文档，检索 Document 对象。 |
 | [`Configs`](configs) | 检索 Configs 集合。 |
@@ -15,25 +15,25 @@
 | [`LangID`](langid) | 检索当前选取的语言 ID。 |
 | [`regex`](regex) | 检索 Regex 对象。 |
 | [`RegisteredName`](registeredname) | 检索注册名。 |
-| [`Version`](editor_version) | 检索 表示当前 EmEditor 版本的字符串。 |
+| [`Version`](editor_version) | 检索表示当前 EmEditor 版本的字符串。 |
 
 ## 方法
 
-|     |     |
+| 方法 | 说明 |
 | --- | --- |
 | [`BatchFindInFiles`](editor_batchfindinfiles) | 在多个文件中搜索多个字符串。 |
 | [`BatchReplaceInFiles`](editor_batchreplaceinfiles) | 在多个文件中替换多个字符串。 |
 | [`Compare`](compare) | 比较两个文档。 |
-| [`GetUnicodeName`](getunicodename) | 检索指定字符或字符串的 Unicode 名。 |
 | [`ExecuteCommandByID`](editor_executecommandbyid) | 执行由一个表示命令 ID 整数标识的命令。 |
 | [`ExecuteMacro`](editor_executemacro) | 执行一个指定的宏。 |
 | [`ExecutePlugin`](editor_executeplugin) | 执行指定插件。 |
 | [`FileDialog`](filedialog) | 显示一个“打开”或“另存为”对话框，让用户指定驱动器、目录以及要打开的文件名。 |
-| [`FindInFiles`](editor_findinfiles) | 在多个文件中搜索匹配的字符串。 |
+| [`FindInFiles`](editor_findinfiles) | 在多个文件中搜索字符串。 |
 | [`GetCharType`](get_char_type) | 检索指定字符的类型。 |
 | [`GetFastViewDiffPath`](get_fast_view_diff_path) | 检索指定文件的快速查看模式差异文件的路径。 |
 | [`GetProfileInt`](getprofileint) | 按 EmEditor 的设定，从注册表或一个 INI 文件上检索指定项目的整数值。 |
 | [`GetProfileString`](getprofilestring) | 按 EmEditor 的设定，从注册表或一个 INI 文件上检索指定项目的字符串值。 |
+| [`GetUnicodeName`](getunicodename) | 检索指定字符或字符串的 Unicode 名。 |
 | [`Join`](join) | 按指定键列，用一个与 JOIN 操作类似的方法合并两个 CSV 文档，并创建一个新文档。 |
 | [`NewFile`](editor_newfile) | 新建一个文件。 |
 | [`OpenFile`](editor_openfile) | 打开一个已存在的文件。 |

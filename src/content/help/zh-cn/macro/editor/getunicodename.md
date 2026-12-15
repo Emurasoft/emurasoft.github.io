@@ -22,7 +22,7 @@ strName = editor.GetUnicodeName( strChar )
 
 ## 返回值
 
-返回值时指定的字符或字符串的 Unicode 名。
+返回值是指定的字符或字符串的 Unicode 名。
 
 ## 版本
 

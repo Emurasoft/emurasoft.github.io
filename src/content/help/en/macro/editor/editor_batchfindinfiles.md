@@ -1,19 +1,17 @@
 # BatchFindInFiles Method (Editor Object)
 
-Searches multiple files for multiple strings. The resultant list of the
-searched files will be displayed on the current window. If the document is not
-saved, this method will display the prompt message whether to save the file.
+Searches multiple files for multiple strings. The results are displayed in the current window unless eeFindOutput, eeFindOpenDirect, or eeFindOpenFilter is specified. When the current window is used and its document has not been saved, a message asks whether to save the file.
 
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] );
+nFound = editor.BatchFindInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] )
+nFound = editor.BatchFindInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] )
 ```
 
 ## Parameters
@@ -33,7 +31,7 @@ Specifies a combination of the following values.
 |     |     |
 | --- | --- |
 | eeFindOpenDirect | Directly opens the document that includes the specified string. Cannot combine with eeFindOpenFilter or eeFindOutput. |
-| eeFindOpenFilter | Directly opens the document that includes the specified string, and set the specified string as the filter. Cannot combine with eeFindOpenDirect or eeFindOutput. |
+| eeFindOpenFilter | Directly opens the document that includes the specified string, and sets the specified string as the filter. Cannot combine with eeFindOpenDirect or eeFindOutput. |
 | eeFindOutput | Displays the Find in Files results as a list in the Output Bar. Cannot combine with eeFindOpenDirect or eeFindOpenFilter. |
 | eeFindRecursive | Searches in subfolders of the specified path. |
 | eeFindReplaceIgnoreFiles | Ignores the files or folders specified by `strFilesToIgnore`. |
@@ -55,12 +53,12 @@ Additionally, you may specify one of the following values.
 
 `nEncoding`
 
-Selects from the **[Encoding Constants](../const/const_encoding)**,
+Select from the **[Encoding Constants](../const/const_encoding)**,
 or specify any code page used in the Windows Operating System. If 0 is specified or omitted, the encoding specified in the configuration properties associated with the searched file name will be used.
 
 `strFilesToIgnore`
 
-If `nFlags`  includes eeFindReplaceIgnoreFiles, specify the file or
+If `nFlags` includes eeFindReplaceIgnoreFiles, specifies the file or
 folder names to ignore. It can include wild cards such as \* and ?. To specify
 multiple files, use semicolons (;) to separate them.
 
@@ -79,7 +77,7 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 
 `nLimit`
 
-EmEditor stops searching files when the number of matches reaches this number. If 0 is specified, EmEditor does not stop searching files.
+EmEditor stops searching files when the number of matches reaches this number. If 0 is specified or this is omitted, EmEditor does not stop searching files.
 
 ## Return Values
 

@@ -1,17 +1,17 @@
 # FindInFiles 方法 (Editor 对象)
 
-在多个文件中搜索匹配的字符串。搜索到的文件的结果列表将被显示在当前窗口上。如果文档没有保存，这个方法会显示是否保存文件的提示消息。
+在多个文件中搜索字符串。除非指定 eeFindOutput、eeFindOpenDirect 或 eeFindOpenFilter，否则结果将显示在当前窗口中。使用当前窗口时，如果其文档尚未保存，则会显示是否保存文件的提示消息。
 
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] );
+nFound = editor.FindInFiles( strFind, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] )
+nFound = editor.FindInFiles( strFind, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] )
 ```
 
 ## 参数
@@ -39,7 +39,6 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesTo
 | eeFindReplaceIgnoreFiles | 忽略由 `strFilesToIgnore` 指定的文件或文件夹。 |
 | eeFindReplaceOnlyWord | 匹配整个单词。 |
 | eeFindReplaceRegExp | 使用正则表达式。不能与 eeFindReplaceEscSeq 联用。 |
-| eeFindSaveHistory | 为重复搜索保存搜索过的字符串。 |
 | eeOpenDetectAll | 检测所有编码。 |
 | eeOpenDetectCharset | 检测 HTML/XML 字符集。 |
 | eeOpenDetectUnicode | 检测 Unicode 签名 (BOM)。 |
@@ -58,7 +57,7 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesTo
 
 `nEncoding`
 
-从 **[编码常数](../const/const_encoding)** 中选择或指定任何用于 Windows 操作系统的代码页。
+从 **[编码常数](../const/const_encoding)** 中选择或指定任何用于 Windows 操作系统的代码页。如果指定 0 或省略，将使用与搜索的文件名关联的配置属性中指定的编码。
 
 `strFilesToIgnore`
 
@@ -81,7 +80,7 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesTo
 
 `nLimit`
 
-当匹配数达到此数字时，EmEditor 停止搜索文件。 如果指定 0，则 EmEditor 不会停止搜索文件。
+当匹配数达到此数字时，EmEditor 将停止搜索文件。如果指定 0 或省略，则 EmEditor 不会停止搜索文件。
 
 ## 返回值
 

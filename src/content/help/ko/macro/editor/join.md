@@ -1,17 +1,17 @@
 # Join 메서드 (Editor 개체)
 
-키 열을 지정하여 JOIN 연산과 비슷한 방법으로 두 CSV 문서를 결합하고 새 문서를 만듭니다.
+키 열을 지정하여 JOIN 연산과 비슷한 방법으로 두 CSV 문서를 결합하고 새 문서를 만듭니다. 탭이 사용하도록 설정되어 있어야 합니다. 그렇지 않으면 오류가 발생합니다.
 
 ### \[JavaScript\]
 
 ```javascript
-n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect, strSeparator, nLimit );
+n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect[, strSeparator[, nLimit]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect, strSeparator, nLimit)
+n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect[, strSeparator[, nLimit]] )
 ```
 
 ## 매개 변수

@@ -1,17 +1,17 @@
 # FindInFiles 메서드 (Editor 개체)
 
-여러 파일에서 일치하는 문자열을 검색합니다. 검색된 파일의 결과 목록은 현재 창에 표시됩니다. 문서가 저장되지 않은 경우 이 메서드는 파일을 저장할지 묻는 메시지를 표시합니다.
+여러 파일에서 문자열을 검색합니다. eeFindOutput, eeFindOpenDirect 또는 eeFindOpenFilter를 지정하지 않으면 결과가 현재 창에 표시됩니다. 현재 창을 사용할 때 그 문서가 저장되지 않은 경우 파일을 저장할지 묻는 메시지를 표시합니다.
 
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] );
+nFound = editor.FindInFiles( strFind, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] )
+nFound = editor.FindInFiles( strFind, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] )
 ```
 
 ## 매개 변수
@@ -39,7 +39,6 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesTo
 | eeFindReplaceIgnoreFiles | `strFilesToIgnore`로 지정한 파일 또는 폴더를 무시합니다. |
 | eeFindReplaceOnlyWord | 단어 단위로만 검색합니다. |
 | eeFindReplaceRegExp | 정규식을 사용합니다. eeFindReplaceEscSeq와 함께 사용할 수 없습니다. |
-| eeFindSaveHistory | 반복 검색을 위해 검색한 문자열을 저장합니다. |
 | eeOpenDetectAll | 모든 인코딩을 감지합니다. |
 | eeOpenDetectCharset | HTML/XML 문자 집합을 감지합니다. |
 | eeOpenDetectUnicode | 유니코드 서명(BOM)을 감지합니다. |
@@ -82,7 +81,7 @@ Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0�
 
 `nLimit`
 
-일치 항목 수가 이 수에 도달하면 EmEditor는 파일 검색을 중지합니다. 0을 지정하면 EmEditor는 파일 검색을 중지하지 않습니다.
+일치 항목 수가 이 수에 도달하면 EmEditor는 파일 검색을 중지합니다. 0을 지정하거나 생략하면 EmEditor는 파일 검색을 중지하지 않습니다.
 
 ## 반환 값
 

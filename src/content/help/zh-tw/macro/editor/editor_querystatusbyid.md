@@ -1,6 +1,6 @@
 # QueryStatusByID 方法 (Editor 對象)
 
-檢索指定命令的目前的狀態，是否已被勾選和啟用。
+檢索指定命令的目前狀態，是否已被勾選和啟用。
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ nStatus = editor.QueryStatusByID( nID )
 
 `nID`
 
-指定表示要執行的命令 ID 的一個整數。詳見 **[命令參考](../../cmd/index)** 來檢視可用命令清單。不是所有命令都可以或被支持。
+指定表示要查詢的命令 ID 的整數。詳見 **[命令參考](../../cmd/index)** 來檢視可用命令清單。不是所有命令都可以或被支援。
 
 ## 返回值
 
@@ -31,4 +31,4 @@ nStatus = editor.QueryStatusByID( nID )
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] );
+nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
+nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] )
 ```
 
 ## 參數
@@ -30,7 +30,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 
 `nFlags`
 
-指定一個下列對話方塊的組合。
+指定一個下列值的組合。
 
 |     |     |
 | --- | --- |
@@ -40,17 +40,16 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 | eeFindReplaceIgnoreFiles | 忽略由 `strFilesToIgnore` 指定的檔案或資料夾。 |
 | eeFindReplaceOnlyWord | 符合整個單字。 |
 | eeFindReplaceRegExp | 使用規則運算式。不能與 eeFindReplaceEscSeq 合用。 |
-| eeFindSaveHistory | 為重複搜尋儲存搜尋過的字串。 |
 | eeOpenDetectAll | 偵測所有編碼。 |
 | eeOpenDetectCharset | 偵測 HTML/XML 字元集。 |
-| eeOpenDetectUnicode | 偵測 Unicode 簽名 (BOM)。 |
+| eeOpenDetectUnicode | 偵測 Unicode 簽章 (BOM)。 |
 | eeOpenDetectUTF8 | 偵測 UTF-8。 |
 | eeReplaceBackup | 儲存備份。不能與 eeReplaceKeepOpen 合用。 |
 | eeReplaceKeepOpen | 保持已修改的檔案開啟。不能與 eeReplaceBackup 合用。 |
 
 `nEncoding`
 
-從 **[編碼常數](../const/const_encoding)** 中選擇或指定任何用於 Windows 操作系統的代碼頁。
+從 **[編碼常數](../const/const_encoding)** 中選擇或指定任何用於 Windows 操作系統的代碼頁。如果指定 0 或省略，將使用與搜尋的檔案名關聯的組態屬性中指定的編碼。
 
 `strFilesToIgnore`
 
@@ -58,7 +57,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 
 `strBackupPath`
 
-指定備份資料夾如果 `nFlags` 指定 eeReplaceBackup。
+指定備份資料夾如果 `nFlags` 指定 eeReplaceBackup。如果省略或指定空字串，則不儲存備份。
 
 `nExFlags`
 
@@ -67,7 +66,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 |     |     |
 | --- | --- |
 | eeExFindFuzzy | 使用模糊比對。 |
-| eeExFindNumberRange | 符合 [數字範圍運算式](../../howto/search/number_range_syntax)。此標志不能與 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 合用。 |
+| eeExFindNumberRange | 符合 [數字範圍運算式](../../howto/search/number_range_syntax)。此旗標不能與 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 合用。 |
 | eeExFindRegexBoost | 使用 Boost.Regex 作為規則運算式引擎。 |
 | eeExFindRegexOnigmo | 使用 Onigmo 作為規則運算式引擎，Ruby 語法。 |
 | eeExFindRegexOnigmoPerl | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |
@@ -75,16 +74,16 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 
 `nLimit`
 
-當符合數達到此數字時，EmEditor 停止搜索檔案。 如果指定 0，則 EmEditor 不會停止搜索檔案。
+當符合數達到此數字時，EmEditor 將停止搜尋檔案。如果指定 0 或省略，則 EmEditor 不會停止搜尋檔案。
 
 ## 返回值
 
-返回值是所有搜索的檔案中已取代字串的總數。
+返回值是所有搜尋的檔案中已取代字串的總數。
 
 ## 備註
 
-這個動作不能被復原除非 `nFlags` 指定 eeReplaceKeepOpen。建議您把 eeReplaceBackup 指定為 `nFlags` 並儲存備份。如果相同的檔案名稱存在在備份資料夾中，那么新的備份會覆寫舊的檔案。
+這個動作不能被復原除非 `nFlags` 指定 eeReplaceKeepOpen。建議您把 eeReplaceBackup 指定為 `nFlags` 並儲存備份。如果相同的檔案名稱存在在備份資料夾中，那麼新的備份會覆蓋舊的檔案。
 
 ## 版本
 
-支持 EmEditor 4.02 或之後的版本。
+支援 EmEditor 4.02 或之後的版本。

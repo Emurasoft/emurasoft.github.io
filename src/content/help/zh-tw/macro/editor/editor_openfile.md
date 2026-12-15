@@ -26,14 +26,14 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 
 `nFlags`
 
-指定一個下列對話方塊的組合。 如 nEncoding 是 0 或被省略，eeOpenDetectUnicode、eeOpenDetectUTF8、eeOpenDetectCharset 和 eeOpenDetectAll 會被忽略。
+指定一個下列值的組合。 如 nEncoding 是 0 或被省略，eeOpenDetectUnicode、eeOpenDetectUTF8、eeOpenDetectCharset 和 eeOpenDetectAll 會被忽略。
 
 |     |     |
 | --- | --- |
-| eeOpenAllowNewWindow | 如果當前文檔被命名或修改，把文檔作為一個新視窗打開。 |
-| eeOpenDetectUnicode | 偵測 Unicode 簽名 (BOM)。 |
+| eeOpenAllowNewWindow | 如果目前文檔已有標題或已修改，則在新視窗中打開。 |
+| eeOpenDetectUnicode | 偵測 Unicode 簽章 (BOM)。 |
 | eeOpenDetectUTF8 | 偵測 UTF-8。 |
-| eeOpenDetectCharset | 偵測 HTML/XML 字符集。 |
+| eeOpenDetectCharset | 偵測 HTML/XML 字元集。 |
 | eeOpenDetectAll | 偵測所有編碼。 |
 | eeUseDiskMode | 打開檔案時用啟用磁碟的模式。 |
 | eeDontUseDiskMode | 打開檔案時不使用啟用磁碟的模式。如果既沒有指定 eeUseDiskMode 也沒有指定 eeDontUseDiskMode，EmEditor 會根據要打開的檔案大小自動選擇使用啟用磁碟的模式。 |
@@ -44,4 +44,4 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。但是，nEncoding 和 nFlags 參數能在 5.00 或之後的版本上被省略。
+支援 EmEditor 4.00 或之後的版本。但是，nEncoding 和 nFlags 參數能在 5.00 或之後的版本上被省略。

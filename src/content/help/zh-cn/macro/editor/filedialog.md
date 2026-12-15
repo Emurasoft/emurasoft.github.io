@@ -36,7 +36,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 | eeFileDialogFileMustExist | 指定用户只能输入已存在文件的文件名在 **文件名** 输入字段。如果指定了该标志而用户输入了一个无效的名称，对话框会显示一条警告消息。如果指定了该标志，eeFileDialogPathMustExist 也会被用到。 |
 | eeFileDialogNoChangeDir | 把当前目录还原到它初始值如果用户在搜索文件时更改了该目录。 |
 | eeFileDialogNoDereferenceLinks | 引导对话框返回所选择的快捷方式 (.LNK) 文件的路径和文件名。若不指定任何值，则对话框返回由该快捷方式引用的文件的路径和文件名。 |
-| eeFileDialogNoNetworkButton | 隐藏并禁用 **「Network」** 按钮。 |
+| eeFileDialogNoNetworkButton | 隐藏并禁用 **网络** 按钮。 |
 | eeFileDialogNoReadOnlyReturn | 指定被返回的文件没有 **只读** 复选框并且不在写保护目录中。 |
 | eeFileDialogNoTestFileCreate | 指定在对话框关闭之前不创建文件。 |
 | eeFileDialogNoValidate | 指定常用对话框允许无效字符在被返回的文件名中。 |
@@ -74,7 +74,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 ## 返回值
 
-如果成功，返回被选取文件的完整路径以及名称。返回一个空字符串如果用户选择了 **「Cancel」** 按钮。
+如果成功，返回被选取文件的完整路径以及名称。返回一个空字符串如果用户选择了 **取消** 按钮。
 
 ## 版本
 

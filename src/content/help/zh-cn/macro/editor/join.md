@@ -1,17 +1,17 @@
 # Join 方法 (Editor 对象)
 
-按指定键列，用一个与 JOIN 操作类似的方法合并两个 CSV 文档，并创建一个新文档。
+按指定键列，用一个与 JOIN 操作类似的方法合并两个 CSV 文档，并创建一个新文档。必须启用标签页，否则会发生错误。
 
 ### \[JavaScript\]
 
 ```javascript
-n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect, strSeparator, nLimit );
+n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect[, strSeparator[, nLimit]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect, strSeparator, nLimit)
+n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect[, strSeparator[, nLimit]] )
 ```
 
 ## 参数
@@ -44,7 +44,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 `strColumn1`
 
-指定字符串来识别第一个文档的键列。这个值可以是指定列的第一行或一个冒号 (:) 后跟指定列的索引号。例如，"first\_name"，":5"，"1-5"，或 "2-"。
+指定字符串来识别第一个文档的键列。此值可以是列的第一行、冒号 (:) 后跟列的索引号，或数字范围。例如，"first\_name"、":5"、"1-5" 或 "2-"。
 
 `strDocument2`
 
@@ -56,7 +56,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 `strSelect`
 
-指定字符串来选择要包括在输出文档中的列。例如，"file1.csv>column1,file2.csv>column2"。
+指定字符串来选择要包括在输出文档中的列。例如，"file1.csv>column1,file2.csv>column2"。用 '+' 代替 ',' 可与前一列连接，用 '\|' 可使用第一个非空值。
 
 `strSeparator`
 

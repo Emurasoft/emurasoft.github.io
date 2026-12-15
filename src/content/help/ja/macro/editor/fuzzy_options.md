@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-reg = editor.FuzzyOptions;
+fo = editor.FuzzyOptions;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-Set reg = editor.FuzzyOptions
+Set fo = editor.FuzzyOptions
 ```
 
 ## バージョン

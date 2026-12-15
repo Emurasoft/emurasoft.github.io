@@ -1,6 +1,6 @@
 # SaveCloseAll Method (Editor Object)
 
-Saves and Closes all open files.
+Saves and closes all open files.
 
 ### \[JavaScript\]
 

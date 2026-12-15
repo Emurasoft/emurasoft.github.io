@@ -1,6 +1,6 @@
 # Compare Method (Editor Object)
 
-Compares two open documents.
+Compares two open documents. Tabs must be enabled; otherwise, an error occurs.
 
 ### \[JavaScript\]
 
@@ -24,7 +24,7 @@ You can specify a combination of the following values.
 | --- | --- |
 | eeCompareGenerateReport | Generates a report file. A file path must be specified in strResultFileName. |
 | eeCompareOpenReport | Opens the report file. eeCompareGenerateReport must also be specified. |
-| eeCompareQuality1 | Fastest method that that searches nearby lines. |
+| eeCompareQuality1 | Fastest method that searches nearby lines. |
 | eeCompareQuality2 | Faster method. |
 | eeCompareQuality3 | Medium speed. |
 | eeCompareQuality4 | More precise method. |
@@ -40,7 +40,7 @@ You can specify a combination of the following values.
 | eeCompareSwitchNoWrap | Switches to no wrap. |
 | eeCompareSyncCaret | Synchronizes cursor positions. |
 | eeCompareSyncScrollHorz | Synchronizes horizontal scrolling. |
-| eeCompareSyncScrollOnly | Show compared documents without highlighting differences. |
+| eeCompareSyncScrollOnly | Shows compared documents without highlighting differences. |
 | eeCompareSyncScrollVert | Synchronizes vertical scrolling. |
 | eeCompareTileHorz | Tiles documents horizontally. |
 | eeCompareTileVert | Tiles documents vertically. |
@@ -50,12 +50,12 @@ You can specify a combination of the following values.
 | eeIgnoreEncodings | Ignores encoding difference. |
 | eeIgnoreLeadSpaces | Ignores spaces before the first non-whitespace character within a line. |
 | eeIgnoreNewlines | Ignores differences in newline characters. |
-| eeIgnoreTrailingSpaces | Ignores spaces after the last non-whitespace characters within a line. |
+| eeIgnoreTrailingSpaces | Ignores spaces after the last non-whitespace character within a line. |
 
 `strDocument1`
 
 Specifies the string to identify the first document. This value can be a file name, file name with the full path, or a colon (:) followed by the index of the document in the current group. For
-example, "filename.csv", "C:\\data\\filename.csv" (in case of JavaScript, "C:\\\\data\\\\filename.csv"), or ":2". If both strDocument1 and strDocument2 are empty strings, EmEditor chooses most recently used documents.
+example, "filename.csv", "C:\\data\\filename.csv" (in case of JavaScript, "C:\\\\data\\\\filename.csv"), or ":2". If both strDocument1 and strDocument2 are empty strings, EmEditor chooses the most recently used documents.
 
 `strDocument2`
 

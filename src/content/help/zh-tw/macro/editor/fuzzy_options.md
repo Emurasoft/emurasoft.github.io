@@ -5,15 +5,15 @@
 ### \[JavaScript\]
 
 ```javascript
-reg = editor.FuzzyOptions;
+fo = editor.FuzzyOptions;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-Set reg = editor.FuzzyOptions
+Set fo = editor.FuzzyOptions
 ```
 
 ## 版本
 
-支持 EmEditor Professional Version 22.0 或之後的版本。
+支援 EmEditor Professional Version 22.0 或之後的版本。

@@ -1,17 +1,17 @@
 # BatchFindInFiles 方法 (Editor 对象)
 
-在多个文件中搜索多个字符串。搜索文件的结果列表将显示在当前窗口中。 如果未保存文档，该方法将显示是否保存文件的提示信息。
+在多个文件中搜索多个字符串。除非指定 eeFindOutput、eeFindOpenDirect 或 eeFindOpenFilter，否则结果将显示在当前窗口中。使用当前窗口时，如果其文档尚未保存，则会显示是否保存文件的提示消息。
 
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] );
+nFound = editor.BatchFindInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] )
+nFound = editor.BatchFindInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] )
 ```
 
 ## 参数
@@ -74,7 +74,7 @@ nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFi
 
 `nLimit`
 
-当匹配数达到此数字时，EmEditor 将停止搜索文件。 如果指定 0，则 EmEditor 不会停止搜索文件。
+当匹配数达到此数字时，EmEditor 将停止搜索文件。如果指定 0 或省略，则 EmEditor 不会停止搜索文件。
 
 ## 返回值
 

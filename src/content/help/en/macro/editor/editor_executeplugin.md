@@ -5,13 +5,13 @@ Executes a specified plug-in.
 ### \[JavaScript\]
 
 ```javascript
-nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam );
+nResult = editor.ExecutePlugin( strPluginFileName[, nFlags[, nParam[, strParam]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
+nResult = editor.ExecutePlugin( strPluginFileName[, nFlags[, nParam[, strParam]]] )
 ```
 
 ## Parameters
@@ -22,7 +22,7 @@ Specifies the plug-in file name.
 
 `nFlags`
 
-Specifies a combination of the following values. eePluginExecuteCommand, eePluginUserMessage, and eePluginQueryStatus must be mutually exclusively specified.
+Specifies a combination of the following values. eePluginExecuteCommand, eePluginUserMessage, and eePluginQueryStatus must be mutually exclusively specified. If omitted, eePluginExecuteCommand is specified.
 
 |     |     |
 | --- | --- |

@@ -30,7 +30,7 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 
 |     |     |
 | --- | --- |
-| eeOpenAllowNewWindow | 如果当前文档被命名或修改，把文档作为一个新窗口打开。 |
+| eeOpenAllowNewWindow | 如果当前文档已有标题或已修改，则在新窗口中打开。 |
 | eeOpenDetectUnicode | 检测 Unicode 签名 (BOM)。 |
 | eeOpenDetectUTF8 | 检测 UTF-8。 |
 | eeOpenDetectCharset | 检测 HTML/XML 字符集。 |

@@ -1,6 +1,6 @@
 # Compare 方法 (Editor 对象)
 
-比较两个文档。
+比较两个文档。必须启用标签页，否则会发生错误。
 
 ### \[JavaScript\]
 
@@ -54,7 +54,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 
 `strDocument1`
 
-指定用于标识第一个文档的字符串。该值可以是文件名，带完整路径的文件名或一个冒号 (:) 后跟当前组中的文档索引。 例如，"filename.csv"，"C:\\data\\filename.csv" (在 JavaScript 中是"C:\\\\data\\\\filename.csv")，或 ":2"。
+指定用于标识第一个文档的字符串。该值可以是文件名，带完整路径的文件名或一个冒号 (:) 后跟当前组中的文档索引。 例如，"filename.csv"，"C:\\data\\filename.csv" (在 JavaScript 中是"C:\\\\data\\\\filename.csv")，或 ":2"。如果 strDocument1 和 strDocument2 都为空字符串，EmEditor 将选择最近使用的文档。
 
 `strDocument2`
 

@@ -48,4 +48,4 @@ If fso.FileExists( sDiff ) Then alert( "The diff file exists: " & sDiff )
 
 ## 版本
 
-支持 EmEditor Professional 26.4 或更高版本。
+支援 EmEditor Professional 26.4 或更高版本。

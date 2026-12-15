@@ -1,17 +1,17 @@
 # Join Method (Editor Object)
 
-Combines two CSV documents specifying key columns, using a method similar to JOIN operations, and creates a new document.
+Combines two CSV documents specifying key columns, using a method similar to JOIN operations, and creates a new document. Tabs must be enabled; otherwise, an error occurs.
 
 ### \[JavaScript\]
 
 ```javascript
-n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect, strSeparator, nLimit );
+n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect[, strSeparator[, nLimit]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect, strSeparator, nLimit)
+n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect[, strSeparator[, nLimit]] )
 ```
 
 ## Parameters
@@ -27,9 +27,9 @@ You can specify a combination of the following values. eeJoinSimpleMerge, eeJoin
 | eeJoinIncludeAll1 | All lines in the first document should be included in the output. The output document will contain empty cells if lines in the first document do not have matches. |
 | eeJoinIncludeAll2 | All lines in the second document should be included in the output. The output document will contain empty cells if lines in the second document do not have matches. |
 | eeJoinMatchCase | Matches cases. |
-| eeJoinSimpleMerge | Merge two documents without comparing keys. If this is specified, `strColumn1` and `strColumn2` parameters are ignored. |
-| eeJoinIgnoreHeadings1 | Ignore headings in the first document so that headings from the first document are retained in the merged document. |
-| eeJoinIgnoreHeadings2 | Ignore headings in the second document. |
+| eeJoinSimpleMerge | Merges two documents without comparing keys. If this is specified, `strColumn1` and `strColumn2` parameters are ignored. |
+| eeJoinIgnoreHeadings1 | Ignores headings in the first document so that headings from the first document are retained in the merged document. |
+| eeJoinIgnoreHeadings2 | Ignores headings in the second document. |
 | eeJoinContain | Key1 contains Key2. |
 | eeJoinStartWith | Key1 starts with Key2. |
 | eeJoinEndWith | Key1 ends with Key2. |
@@ -70,7 +70,7 @@ Specifies the maximum number of splits per cell. If omitted or 0 is specified, t
 
 ## Return Values
 
-The return value is the number of the lines in the new document.
+The return value is the number of lines in the new document.
 
 ## Version
 

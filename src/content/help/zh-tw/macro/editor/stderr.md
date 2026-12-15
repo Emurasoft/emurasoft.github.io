@@ -22,4 +22,4 @@ editor.Stderr str
 
 ## 版本
 
-支持 EmEditor Professional v22.5 或之後的版本。
+支援 EmEditor Professional v22.5 或之後的版本。

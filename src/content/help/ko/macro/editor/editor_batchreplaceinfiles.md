@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] );
+nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
+nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] )
 ```
 
 ## 매개 변수
@@ -50,7 +50,7 @@ Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0�
 
 `strBackupPath`
 
-`nFlags`에 eeReplaceBackup을 지정한 경우 백업 폴더를 지정합니다.
+`nFlags`에 eeReplaceBackup을 지정한 경우 백업 폴더를 지정합니다. 생략하거나 빈 문자열을 지정하면 백업이 저장되지 않습니다.
 
 `nExFlags`
 
@@ -65,7 +65,7 @@ Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0�
 
 `nLimit`
 
-일치 항목 수가 이 수에 도달하면 EmEditor는 파일 검색을 중지합니다. 0을 지정하면 EmEditor는 파일 검색을 중지하지 않습니다.
+일치 항목 수가 이 수에 도달하면 EmEditor는 파일 검색을 중지합니다. 0을 지정하거나 생략하면 EmEditor는 파일 검색을 중지하지 않습니다.
 
 ## 반환 값
 

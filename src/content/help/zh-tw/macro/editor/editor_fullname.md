@@ -14,7 +14,7 @@ strName = editor.FullName;
 strName = editor.FullName
 ```
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -32,4 +32,4 @@ alert "The full name of EmEditor is " & strName & "."
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

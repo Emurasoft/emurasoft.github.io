@@ -1,6 +1,6 @@
 # Compare メソッド (Editor オブジェクト)
 
-2個の文書を比較します。
+2個の文書を比較します。タブが有効である必要があります。有効でない場合は、エラーが発生します。
 
 ### \[JavaScript\]
 
@@ -62,7 +62,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 
 `strResultFileName`
 
-nFlags パラメーターに COMPARE\_GENERATE\_REPORT が指定されていると、EmEditor は比較のレポートを指定するファイル名で保存します。
+nFlags パラメーターに eeCompareGenerateReport が指定されていると、EmEditor は比較のレポートを指定するファイル名で保存します。
 
 ## 戻り値
 

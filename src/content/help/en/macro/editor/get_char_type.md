@@ -54,3 +54,7 @@ alert( editor.GetCharType( "A" ) );  // 3
 ```vbscript
 alert editor.GetCharType( "A" )  ' 3
 ```
+
+## Version
+
+Supported on EmEditor Professional Version 19.1 or later.

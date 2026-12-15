@@ -1,17 +1,17 @@
 # Join メソッド (Editor オブジェクト)
 
-SQL においての JOIN 操作と同様な方法を使って、2個の CSV 文書を結合して新規文書を作成します。
+SQL においての JOIN 操作と同様な方法を使って、2個の CSV 文書を結合して新規文書を作成します。タブが有効である必要があります。有効でない場合は、エラーが発生します。
 
 ### \[JavaScript\]
 
 ```javascript
-n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect, strSeparator, nLimit );
+n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect[, strSeparator[, nLimit]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect, strSeparator, nLimit)
+n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, strSelect[, strSeparator[, nLimit]] )
 ```
 
 ## パラメーター
@@ -48,11 +48,11 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 `strDocument2`
 
-第1文書を特定する文字列を指定します。この値のフォーマットは strDocument1 と同じです。
+第2文書を特定する文字列を指定します。この値のフォーマットは strDocument1 と同じです。
 
 `strColumn2`
 
-第1文書のキー列を特定する文字列を指定します。この値のフォーマットは strColumn1 と同じです。
+第2文書のキー列を特定する文字列を指定します。この値のフォーマットは strColumn1 と同じです。
 
 `strSelect`
 

@@ -5,13 +5,13 @@ Replaces multiple strings in multiple files.
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] );
+nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
+nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] )
 ```
 
 ## Parameters
@@ -41,18 +41,18 @@ Specifies a combination of the following values.
 
 `nEncoding`
 
-Selects from the **[Encoding Constants](../const/const_encoding)**,
+Select from the **[Encoding Constants](../const/const_encoding)**,
 or specify any code page used in the Windows Operating System. If 0 is specified or omitted, the encoding specified in the configuration properties associated with the searched file name will be used.
 
 `strFilesToIgnore`
 
-If `nFlags`  includes eeFindReplaceIgnoreFiles, specifies the file or
+If `nFlags` includes eeFindReplaceIgnoreFiles, specifies the file or
 folder names to ignore. It can include wild cards such as \* and ?. To specify
 multiple files, use semicolons (;) to separate them.
 
 `strBackupPath`
 
-Specifies the backup folder if `nFlags`  specifies eeReplaceBackup.
+Specifies the backup folder if `nFlags` specifies eeReplaceBackup. If this is omitted or is an empty string, no backups are saved.
 
 `nExFlags`
 
@@ -67,7 +67,7 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 
 `nLimit`
 
-EmEditor stops searching files when the number of matches reaches this number. If 0 is specified, EmEditor does not stop searching files.
+EmEditor stops searching files when the number of matches reaches this number. If 0 is specified or this is omitted, EmEditor does not stop searching files.
 
 ## Return Values
 
@@ -75,8 +75,8 @@ The return value is the total number of replaced strings in all the searched fil
 
 ## Remarks
 
-This action cannot be undone unless `nFlags`  specifies eeReplaceKeepOpen.
-It is recommended to specify eeReplaceBackup as `nFlags`  and saves backups.
+This action cannot be undone unless `nFlags` specifies eeReplaceKeepOpen.
+It is recommended to specify eeReplaceBackup in `nFlags` to save backups.
 If the same file name exists in the backup folder, the new backup will overwrite
 the old file.
 

@@ -1,6 +1,6 @@
 # GetUnicodeName メソッド (Editor オブジェクト)
 
-指定された文字または文字列のUnicode名を取得します。
+指定された文字または文字列の Unicode 名を取得します。
 
 ### \[JavaScript\]
 
@@ -22,7 +22,7 @@ strName = editor.GetUnicodeName( strChar )
 
 ## 戻り値
 
-戻り値は、指定された文字または文字列のUnicode名です。
+戻り値は、指定された文字または文字列の Unicode 名です。
 
 ## バージョン
 

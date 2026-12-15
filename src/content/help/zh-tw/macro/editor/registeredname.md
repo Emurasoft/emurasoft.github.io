@@ -1,19 +1,19 @@
 # RegisteredName 屬性 (Editor 對象)
 
-檢索注冊名。
+檢索註冊名。
 
 ### \[JavaScript\]
 
 ```javascript
-szName = editor.RegisteredName;
+strName = editor.RegisteredName;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-szName = editor.RegisteredName
+strName = editor.RegisteredName
 ```
 
 ## 版本
 
-支持 EmEditor Professional Version 17.0 或之後的版本。
+支援 EmEditor Professional Version 17.0 或之後的版本。

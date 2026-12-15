@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam );
+nResult = editor.ExecutePlugin( strPluginFileName[, nFlags[, nParam[, strParam]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
+nResult = editor.ExecutePlugin( strPluginFileName[, nFlags[, nParam[, strParam]]] )
 ```
 
 ## 参数
@@ -22,7 +22,7 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 `nFlags`
 
-指定下列值的组合。不能同时指定 eePluginExecuteCommand，eePluginUserMessage，和 eePluginQueryStatus。
+指定下列值的组合。不能同时指定 eePluginExecuteCommand，eePluginUserMessage，和 eePluginQueryStatus。如果省略，则指定 eePluginExecuteCommand。
 
 |     |     |
 | --- | --- |
@@ -46,7 +46,7 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 |     |     |
 | --- | --- |
 | eeStatusEnabled | 插件已启用。 |
-| eeStatusLatched | 插件已检查。 |
+| eeStatusLatched | 插件已勾选。 |
 
 ## 示例
 

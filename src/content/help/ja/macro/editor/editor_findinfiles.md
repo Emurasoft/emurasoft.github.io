@@ -1,17 +1,17 @@
 # FindInFiles メソッド (Editor オブジェクト)
 
-指定するパスの複数のファイルから文字列を検索します。検索したファイルの一覧は現在のウィンドウに表示されます。ファイルを保存していない場合は、ファイルを保存するかどうかを選択するメッセージ ボックスが表示されます。ユーザーが途中で処理を中止した場合、エラーを発生します。
+指定するパスの複数のファイルから文字列を検索します。eeFindOutput、eeFindOpenDirect、eeFindOpenFilter のいずれも指定しない場合、検索結果は現在のウィンドウに表示されます。この場合、現在の文書が保存されていないと、ファイルを保存するかどうかを選択するメッセージ ボックスが表示されます。ユーザーが途中で処理を中止した場合、エラーを発生します。
 
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] );
+nFound = editor.FindInFiles( strFind, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] )
+nFound = editor.FindInFiles( strFind, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] )
 ```
 
 ## パラメーター
@@ -39,7 +39,6 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags, [ nEncoding, [ strFilesTo
 | eeFindReplaceIgnoreFiles | `strFilesToIgnore` で指定する名前のファイルまたはフォルダーを無視します。 |
 | eeFindReplaceOnlyWord | 単語のみを検索します。 |
 | eeFindReplaceRegExp | 文字列を正規表現で指定します。eeFindReplaceEscSeq と組み合わせて指定できません。 |
-| eeFindSaveHistory | 検索した文字列を履歴に保存します。 |
 | eeOpenDetectAll | すべて自動検出します。 |
 | eeOpenDetectCharset | HTML/XML の Charset を検出します。 |
 | eeOpenDetectUnicode | Unicode サイン (BOM) を検出します。 |

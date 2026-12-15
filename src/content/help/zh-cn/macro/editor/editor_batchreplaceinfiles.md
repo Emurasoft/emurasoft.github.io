@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] );
+nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
+nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] )
 ```
 
 ## 参数
@@ -49,7 +49,7 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ st
 
 `strBackupPath`
 
-指定备份文件夹如果 `nFlags`  指定了 eeReplaceBackup。
+指定备份文件夹如果 `nFlags` 指定了 eeReplaceBackup。如果省略或指定空字符串，则不保存备份。
 
 `nExFlags`
 
@@ -64,7 +64,7 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ st
 
 `nLimit`
 
-当匹配数达到此数字时，EmEditor 将停止搜索文件。 如果指定 0，则 EmEditor 不会停止搜索文件。
+当匹配数达到此数字时，EmEditor 将停止搜索文件。如果指定 0 或省略，则 EmEditor 不会停止搜索文件。
 
 ## 返回值
 
@@ -72,8 +72,8 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ st
 
 ## 备注
 
-除非 `nFlags`  指定 eeReplaceKeepOpen，否则无法撤消此操作。
-建议将 eeReplaceBackup 指定为 `nFlags`  并保存备份。
+除非 `nFlags` 指定 eeReplaceKeepOpen，否则无法撤消此操作。
+建议将 eeReplaceBackup 指定为 `nFlags` 并保存备份。
 如果备份文件夹中存在相同的文件名，则新备份将覆盖旧文件。
 
 ## 版本

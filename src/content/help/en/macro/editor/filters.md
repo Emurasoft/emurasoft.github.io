@@ -1,6 +1,6 @@
 # filters Property (Editor Object)
 
-Retrieves the [Filters collection](../filters/index).
+Retrieves the [Filters Collection](../filters/index).
 
 ### \[JavaScript\]
 

@@ -1,17 +1,17 @@
 # BatchFindInFiles 메서드 (Editor 개체)
 
-여러 파일에서 여러 문자열을 검색합니다. 검색된 파일의 결과 목록은 현재 창에 표시됩니다. 문서가 저장되지 않은 경우 이 메서드는 파일을 저장할지 묻는 메시지를 표시합니다.
+여러 파일에서 여러 문자열을 검색합니다. eeFindOutput, eeFindOpenDirect 또는 eeFindOpenFilter를 지정하지 않으면 결과가 현재 창에 표시됩니다. 현재 창을 사용할 때 그 문서가 저장되지 않은 경우 파일을 저장할지 묻는 메시지를 표시합니다.
 
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] );
+nFound = editor.BatchFindInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.BatchFindInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ nExFlags, [ nLimit ] ] ] ] )
+nFound = editor.BatchFindInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, nExFlags[, nLimit]]]] )
 ```
 
 ## 매개 변수
@@ -75,7 +75,7 @@ Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0�
 
 `nLimit`
 
-일치 항목 수가 이 수에 도달하면 EmEditor는 파일 검색을 중지합니다. 0을 지정하면 EmEditor는 파일 검색을 중지하지 않습니다.
+일치 항목 수가 이 수에 도달하면 EmEditor는 파일 검색을 중지합니다. 0을 지정하거나 생략하면 EmEditor는 파일 검색을 중지하지 않습니다.
 
 ## 반환 값
 

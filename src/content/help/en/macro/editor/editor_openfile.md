@@ -22,7 +22,7 @@ Specifies the full path and name of the file to be opened.
 
 `nEncoding`
 
-Selects from the **[Encoding Constants](../const/const_encoding)**,
+Select from the **[Encoding Constants](../const/const_encoding)**,
 or specify any encoding used in the Windows Operating System. If 0 is specified or omitted, this method will
 open a file by an encoding predefined by the properties.
 

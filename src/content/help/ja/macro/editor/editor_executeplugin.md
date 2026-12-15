@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam );
+nResult = editor.ExecutePlugin( strPluginFileName[, nFlags[, nParam[, strParam]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
+nResult = editor.ExecutePlugin( strPluginFileName[, nFlags[, nParam[, strParam]]] )
 ```
 
 ## パラメーター
@@ -22,7 +22,7 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 `nFlags`
 
-次の値の組み合わせを指定します。eePluginExecuteCommand、eePluginUserMessage、および eePluginQueryStatus は、どれか 1 つだけ指定する必要があります。
+次の値の組み合わせを指定します。eePluginExecuteCommand、eePluginUserMessage、および eePluginQueryStatus は、どれか 1 つだけ指定する必要があります。省略すると、eePluginExecuteCommand が指定されます。
 
 |     |     |
 | --- | --- |

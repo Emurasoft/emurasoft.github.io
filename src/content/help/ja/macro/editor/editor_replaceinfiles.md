@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] );
+nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
+nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] )
 ```
 
 ## パラメーター
@@ -40,7 +40,6 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 | eeFindReplaceIgnoreFiles | `strFilesToIgnore` で指定する名前のファイルまたはフォルダーを無視します。 |
 | eeFindReplaceOnlyWord | 単語のみを検索します。 |
 | eeFindReplaceRegExp | 文字列を正規表現で指定します。eeFindReplaceEscSeq と組み合わせて指定できません。 |
-| eeFindSaveHistory | 次の検索用に、検索文字列を保存します。 |
 | eeOpenDetectAll | すべて自動検出します。 |
 | eeOpenDetectCharset | HTML/XML の Charset を検出します。 |
 | eeOpenDetectUnicode | Unicode サイン (BOM) を検出します。 |
@@ -61,7 +60,7 @@ Windows で使用されるエンコードを指定します。0 を指定する�
 
 `strBackupPath`
 
-`nFlags` に eeReplaceBackup を指定した場合、バックアップ先フォルダーを指定します。
+`nFlags` に eeReplaceBackup を指定した場合、バックアップ先フォルダーを指定します。省略するか空の文字列を指定すると、バックアップは保存されません。
 
 `nExFlags`
 

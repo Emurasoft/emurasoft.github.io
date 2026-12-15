@@ -18,12 +18,12 @@ strName = editor.GetUnicodeName( strChar )
 
 `strChar`
 
-指定源字元或字串。
+指定來源字元或字串。
 
 ## 返回值
 
-返回值時指定的字元或字串的 Unicode 名。
+返回值是指定的字元或字串的 Unicode 名。
 
 ## 版本
 
-支持 EmEditor Professional v19.1 或之後的版本。
+支援 EmEditor Professional v19.1 或之後的版本。

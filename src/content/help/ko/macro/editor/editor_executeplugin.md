@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam );
+nResult = editor.ExecutePlugin( strPluginFileName[, nFlags[, nParam[, strParam]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
+nResult = editor.ExecutePlugin( strPluginFileName[, nFlags[, nParam[, strParam]]] )
 ```
 
 ## 매개 변수
@@ -22,7 +22,7 @@ nResult = editor.ExecutePlugin( strPluginFileName, nFlags, nParam, strParam )
 
 `nFlags`
 
-다음 값의 조합을 지정합니다. eePluginExecuteCommand, eePluginUserMessage, eePluginQueryStatus는 서로 배타적으로 지정해야 합니다.
+다음 값의 조합을 지정합니다. eePluginExecuteCommand, eePluginUserMessage, eePluginQueryStatus는 서로 배타적으로 지정해야 합니다. 생략하면 eePluginExecuteCommand가 지정됩니다.
 
 |     |     |
 | --- | --- |

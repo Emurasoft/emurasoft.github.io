@@ -19,7 +19,7 @@ nStatus = editor.QueryStatusByID( nID )
 
 `nID`
 
-Specifies an integer indicating the Command ID to execute. See the
+Specifies an integer indicating the Command ID to query. See the
 **[Command Reference](../../cmd/index)** for the list of available
 commands. Not all commands may be available or supported.
 

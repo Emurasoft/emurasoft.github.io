@@ -5,24 +5,24 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteMacro( strMacroFileName, nFlags );
+editor.ExecuteMacro( strMacroFileName[, nFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteMacro( strMacroFileName, nFlags )
+editor.ExecuteMacro strMacroFileName[, nFlags]
 ```
 
 ## 參數
 
 `strMacroFileName`
 
-指定巨集檔案名。
+指定要執行的巨集檔案的路徑和檔案名，或記憶體中的巨集文字。
 
 `nFlags`
 
-指定下列值的組合。
+指定下列值的組合。如果省略，則 `strMacroFileName` 參數指定巨集檔案的路徑和檔案名，並根據副檔名確定巨集的類型。
 
 |     |     |
 | --- | --- |
@@ -37,7 +37,7 @@ editor.ExecuteMacro( strMacroFileName, nFlags )
 
 不使用返回值。
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -55,4 +55,4 @@ editor.ExecuteMacro "alert('Hello')", eeRunText Or eeMacroLangJScript
 
 ## 版本
 
-支持 EmEditor 17.0 或之後的版本。
+支援 EmEditor 17.0 或之後的版本。

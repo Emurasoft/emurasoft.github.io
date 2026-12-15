@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteMacro( strMacroFileName, nFlags );
+editor.ExecuteMacro( strMacroFileName[, nFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteMacro( strMacroFileName, nFlags )
+editor.ExecuteMacro strMacroFileName[, nFlags]
 ```
 
 ## 매개 변수
@@ -22,7 +22,7 @@ editor.ExecuteMacro( strMacroFileName, nFlags )
 
 `nFlags`
 
-다음 값의 조합을 지정합니다.
+다음 값의 조합을 지정합니다. 생략하면 `strMacroFileName` 매개 변수는 매크로 파일의 경로와 파일 이름을 지정하며, 매크로의 종류는 파일 확장명에 따라 결정됩니다.
 
 |     |     |
 | --- | --- |

@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteMacro( strMacroFileName, nFlags );
+editor.ExecuteMacro( strMacroFileName[, nFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteMacro( strMacroFileName, nFlags )
+editor.ExecuteMacro strMacroFileName[, nFlags]
 ```
 
 ## パラメーター

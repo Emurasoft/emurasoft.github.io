@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] );
+nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
+nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] )
 ```
 
 ## 参数
@@ -40,7 +40,6 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 | eeFindReplaceIgnoreFiles | 忽略由 `strFilesToIgnore` 指定的文件或文件夹。 |
 | eeFindReplaceOnlyWord | 匹配整个单词。 |
 | eeFindReplaceRegExp | 使用正则表达式。不能与 eeFindReplaceEscSeq 合用。 |
-| eeFindSaveHistory | 为重复搜索保存搜索过的字符串。 |
 | eeOpenDetectAll | 检测所有编码。 |
 | eeOpenDetectCharset | 检测 HTML/XML 字符集。 |
 | eeOpenDetectUnicode | 检测 Unicode 签名 (BOM)。 |
@@ -50,7 +49,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 
 `nEncoding`
 
-从 **[编码常数](../const/const_encoding)** 中选择或指定任何用于 Windows 操作系统的代码页。
+从 **[编码常数](../const/const_encoding)** 中选择或指定任何用于 Windows 操作系统的代码页。如果指定 0 或省略，将使用与搜索的文件名关联的配置属性中指定的编码。
 
 `strFilesToIgnore`
 
@@ -58,7 +57,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 
 `strBackupPath`
 
-指定备份文件夹如果 `nFlags` 指定 eeReplaceBackup。
+指定备份文件夹如果 `nFlags` 指定 eeReplaceBackup。如果省略或指定空字符串，则不保存备份。
 
 `nExFlags`
 
@@ -75,7 +74,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 
 `nLimit`
 
-当匹配数达到此数字时，EmEditor 停止搜索文件。 如果指定 0，则 EmEditor 不会停止搜索文件。
+当匹配数达到此数字时，EmEditor 将停止搜索文件。如果指定 0 或省略，则 EmEditor 不会停止搜索文件。
 
 ## 返回值
 

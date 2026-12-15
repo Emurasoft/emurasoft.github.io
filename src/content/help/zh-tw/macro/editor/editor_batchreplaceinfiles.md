@@ -5,24 +5,24 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] );
+nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
+nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] )
 ```
 
 ## 參數
 
 `filters`
 
-指定包含搜索字串和標志的 [`Filters` 集合](../filters/index)。
+指定包含搜尋字串和旗標的 [`Filters` 集合](../filters/index)。
 
 `strPath`
 
-指定要搜索的路徑。它可以包括通配符，例如\\* 以及 ?。
+指定要搜尋的路徑。它可以包括通配符，例如\\* 以及 ?。
 
 `nFlags`
 
@@ -30,18 +30,18 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ st
 
 |     |     |
 | --- | --- |
-| eeFindRecursive | 在指定路徑的子資料夾中搜索。 |
+| eeFindRecursive | 在指定路徑的子資料夾中搜尋。 |
 | eeFindReplaceIgnoreFiles | 忽略由 `strFilesToIgnore` 指定的檔案或資料夾。 |
-| eeOpenDetectAll | 檢測所有編碼。 |
-| eeOpenDetectCharset | 檢測 HTML/XML 字元集。 |
-| eeOpenDetectUnicode | 檢測 Unicode 簽名 (BOM)。 |
-| eeOpenDetectUTF8 | 檢測 UTF-8。 |
+| eeOpenDetectAll | 偵測所有編碼。 |
+| eeOpenDetectCharset | 偵測 HTML/XML 字元集。 |
+| eeOpenDetectUnicode | 偵測 Unicode 簽章 (BOM)。 |
+| eeOpenDetectUTF8 | 偵測 UTF-8。 |
 | eeReplaceBackup | 儲存備份。不能與 eeReplaceKeepOpen 合用。 |
 | eeReplaceKeepOpen | 保持修改的檔案為打開狀態。不能與 eeReplaceBackup 合用。 |
 
 `nEncoding`
 
-從 **[編碼常數](../const/const_encoding)** 中選擇或指定任何用於 Windows 操作系統的程式碼頁。如果指定 0 或省略，將使用與搜索的檔案名關聯的組態屬性中指定的編碼。
+從 **[編碼常數](../const/const_encoding)** 中選擇或指定任何用於 Windows 操作系統的代碼頁。如果指定 0 或省略，將使用與搜尋的檔案名關聯的組態屬性中指定的編碼。
 
 `strFilesToIgnore`
 
@@ -49,7 +49,7 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ st
 
 `strBackupPath`
 
-指定備份資料夾如果 `nFlags`  指定了 eeReplaceBackup。
+指定備份資料夾如果 `nFlags` 指定了 eeReplaceBackup。如果省略或指定空字串，則不儲存備份。
 
 `nExFlags`
 
@@ -64,18 +64,18 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ st
 
 `nLimit`
 
-當符合數達到此數字時，EmEditor 將停止搜索檔案。 如果指定 0，則 EmEditor 不會停止搜索檔案。
+當符合數達到此數字時，EmEditor 將停止搜尋檔案。如果指定 0 或省略，則 EmEditor 不會停止搜尋檔案。
 
 ## 返回值
 
-返回值是在所有搜索的檔案中取代的字串總數。
+返回值是在所有搜尋的檔案中取代的字串總數。
 
 ## 備註
 
-除非 `nFlags`  指定 eeReplaceKeepOpen，否則無法復原此操作。
-建議將 eeReplaceBackup 指定為 `nFlags`  並儲存備份。
+除非 `nFlags` 指定 eeReplaceKeepOpen，否則無法復原此操作。
+建議將 eeReplaceBackup 指定為 `nFlags` 並儲存備份。
 如果備份資料夾中存在相同的檔案名，則新備份將覆蓋舊檔案。
 
 ## 版本
 
-支持 EmEditor Professional 20.0 或之後的版本。
+支援 EmEditor Professional 20.0 或之後的版本。

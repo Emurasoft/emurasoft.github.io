@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`ActiveDocument`](editor_activedocument) | 現在開いている Document オブジェクトを返します。 |
 | [`Configs`](configs) | Configs コレクションを返します。 |
@@ -19,28 +19,28 @@
 
 ## メソッド
 
-|     |     |
+| メソッド | 説明 |
 | --- | --- |
-| [`BatchFindInFiles`](editor_batchfindinfiles) | 指定したパスの複数のファイルから文字列を検索します。 |
+| [`BatchFindInFiles`](editor_batchfindinfiles) | 指定するパスの複数のファイルから複数の文字列を検索します。 |
 | [`BatchReplaceInFiles`](editor_batchreplaceinfiles) | 指定するパスの複数のファイルから複数の文字列を置換します。 |
 | [`Compare`](compare) | 2個の文書を比較します。 |
-| [`GetUnicodeName`](getunicodename) | 指定された文字または文字列のUnicode名を取得します。 |
 | [`ExecuteCommandByID`](editor_executecommandbyid) | EmEditor のコマンドを整数の ID で指定して実行します。 |
 | [`ExecuteMacro`](editor_executemacro) | 指定するマクロを実行します。 |
 | [`ExecutePlugin`](editor_executeplugin) | 指定するプラグインを実行します。 |
 | [`FileDialog`](filedialog) | ファイルを開く、または名前を付けて保存ダイアログ ボックスを表示して、開くファイルのドライブ、ディレクトリ、名前を指定します。 |
-| [`FindInFiles`](editor_findinfiles) | 指定したパスの複数のファイルから文字列を検索します。 |
+| [`FindInFiles`](editor_findinfiles) | 指定するパスの複数のファイルから文字列を検索します。 |
 | [`GetCharType`](get_char_type) | 指定した文字の種類を取得します。 |
 | [`GetFastViewDiffPath`](get_fast_view_diff_path) | 指定するファイルの高速ビュー モードの差分ファイルのパスを取得します。 |
 | [`GetProfileInt`](getprofileint) | EmEditor の設定に応じて、レジストリまたは INI ファイルから、指定する整数値を取得します。 |
 | [`GetProfileString`](getprofilestring) | EmEditor の設定に応じて、レジストリまたは INI ファイルから、指定する文字列値を取得します。 |
+| [`GetUnicodeName`](getunicodename) | 指定された文字または文字列の Unicode 名を取得します。 |
 | [`Join`](join) | SQL においての JOIN 操作と同様な方法を使って、2個の CSV 文書を結合して新規文書を作成します。 |
 | [`NewFile`](editor_newfile) | 新規にファイルを作成します。 |
 | [`OpenFile`](editor_openfile) | 既存のファイルを開きます。 |
 | [`QueryStatusByID`](editor_querystatusbyid) | EmEditor のコマンドが実行できるかどうか、またチェックされているかどうかを取得します。 |
 | [`QueryStringByID`](editor_querystringbyid) | 指定するコマンドに関連する文字列を取得します。 |
 | [`RefreshCommonSettings`](refresh_common_settings) | 共通の設定をロードし EmEditor ウィンドウを最新の情報に更新します。 |
-| [`ReplaceInFiles`](editor_replaceinfiles) | 指定したパスの複数のファイルから文字列を置換します。 |
+| [`ReplaceInFiles`](editor_replaceinfiles) | 指定するパスの複数のファイルから文字列を置換します。 |
 | [`SaveAll`](editor_saveall) | すべての EmEditor で開かれているファイルを保存します。 |
 | [`SaveCloseAll`](editor_savecloseall) | すべての EmEditor で開かれているファイルを保存して閉じます。 |
 | [`Stderr`](stderr) | 文字列を標準エラー出力に出力します。 |

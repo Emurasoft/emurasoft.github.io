@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] );
+nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
+nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strFilesToIgnore[, strBackupPath[, nExFlags[, nLimit]]]]] )
 ```
 
 ## パラメーター
@@ -52,7 +52,7 @@ Windows で使用されるエンコードを指定します。0 を指定する�
 
 `strBackupPath`
 
-`nFlags` に eeReplaceBackup を指定した場合、バックアップ先フォルダーを指定します。
+`nFlags` に eeReplaceBackup を指定した場合、バックアップ先フォルダーを指定します。省略するか空の文字列を指定すると、バックアップは保存されません。
 
 `nExFlags`
 

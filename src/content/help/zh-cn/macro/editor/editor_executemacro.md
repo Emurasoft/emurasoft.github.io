@@ -5,24 +5,24 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteMacro( strMacroFileName, nFlags );
+editor.ExecuteMacro( strMacroFileName[, nFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteMacro( strMacroFileName, nFlags )
+editor.ExecuteMacro strMacroFileName[, nFlags]
 ```
 
 ## 参数
 
 `strMacroFileName`
 
-指定宏文件名。
+指定要运行的宏文件的路径和文件名，或内存中的宏文本。
 
 `nFlags`
 
-指定下列值的组合。
+指定下列值的组合。如果省略，则 `strMacroFileName` 参数指定宏文件的路径和文件名，并根据文件扩展名确定宏的类型。
 
 |     |     |
 | --- | --- |

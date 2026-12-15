@@ -2,7 +2,7 @@
 
 ## 속성
 
-|     |     |
+| 속성 | 설명 |
 | --- | --- |
 | [`ActiveDocument`](editor_activedocument) | 현재 문서의 Document 개체를 검색합니다. |
 | [`Configs`](configs) | Configs 컬렉션을 검색합니다. |
@@ -19,21 +19,21 @@
 
 ## 메서드
 
-|     |     |
+| 메서드 | 설명 |
 | --- | --- |
 | [`BatchFindInFiles`](editor_batchfindinfiles) | 여러 파일에서 여러 문자열을 검색합니다. |
 | [`BatchReplaceInFiles`](editor_batchreplaceinfiles) | 여러 파일에서 여러 문자열을 바꿉니다. |
 | [`Compare`](compare) | 두 문서를 비교합니다. |
-| [`GetUnicodeName`](getunicodename) | 지정한 문자 또는 문자열의 유니코드 이름을 검색합니다. |
 | [`ExecuteCommandByID`](editor_executecommandbyid) | 명령 ID를 나타내는 정수로 식별되는 명령을 실행합니다. |
 | [`ExecuteMacro`](editor_executemacro) | 지정한 매크로를 실행합니다. |
 | [`ExecutePlugin`](editor_executeplugin) | 지정한 플러그 인을 실행합니다. |
 | [`FileDialog`](filedialog) | 사용자가 열 파일의 드라이브, 디렉터리 및 이름을 지정할 수 있는 열기 또는 다른 이름으로 저장 대화 상자를 표시합니다. |
-| [`FindInFiles`](editor_findinfiles) | 여러 파일에서 일치하는 문자열을 검색합니다. |
+| [`FindInFiles`](editor_findinfiles) | 여러 파일에서 문자열을 검색합니다. |
 | [`GetCharType`](get_char_type) | 지정한 문자의 종류를 검색합니다. |
 | [`GetFastViewDiffPath`](get_fast_view_diff_path) | 지정한 파일에 대한 빠른 보기 모드의 차이 파일 경로를 검색합니다. |
 | [`GetProfileInt`](getprofileint) | EmEditor 설정에 따라 레지스트리 또는 INI 파일에서 지정한 항목의 정수 값을 검색합니다. |
 | [`GetProfileString`](getprofilestring) | EmEditor 설정에 따라 레지스트리 또는 INI 파일에서 지정한 항목의 문자열 값을 검색합니다. |
+| [`GetUnicodeName`](getunicodename) | 지정한 문자 또는 문자열의 유니코드 이름을 검색합니다. |
 | [`Join`](join) | 키 열을 지정하여 JOIN 연산과 비슷한 방법으로 두 CSV 문서를 결합하고 새 문서를 만듭니다. |
 | [`NewFile`](editor_newfile) | 새 파일을 만듭니다. |
 | [`OpenFile`](editor_openfile) | 기존 파일을 엽니다. |

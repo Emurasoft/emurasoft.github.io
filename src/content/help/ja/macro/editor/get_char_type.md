@@ -54,3 +54,7 @@ alert( editor.GetCharType( "A" ) );  // 3
 ```vbscript
 alert editor.GetCharType( "A" )  ' 3
 ```
+
+## バージョン
+
+EmEditor Professional Version 19.1 以上で利用できます。

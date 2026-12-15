@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-szName = editor.RegisteredName;
+strName = editor.RegisteredName;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-szName = editor.RegisteredName
+strName = editor.RegisteredName
 ```
 
 ## 版本

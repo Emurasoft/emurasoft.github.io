@@ -1,6 +1,6 @@
 # WriteProfileString 方法 (Editor 對象)
 
-按 EmEditor 設定，設置一個字串值到注冊表或一個 INI 檔案中。
+按 EmEditor 設定，設定一個字串值到登錄或一個 INI 檔案中。
 
 ### \[JavaScript\]
 
@@ -22,13 +22,13 @@ editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 
 |     |     |
 | --- | --- |
-| eeRegCommon | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Common or eeCommon.ini\\\[Common\] |
-| eeRegRegist | HKEY\_CURRENT\_USER\\Software\\EmSoft\\Regist or eeCommon.ini\\\[Regist\] |
-| eeRegLMCommon | HKEY\_LOCAL\_MACHINE\\SOFTWARE\\EmSoft\\EmEditor v3\\Common or eeLM.ini\\\[Common\] |
-| eeRegLMRegist | HKEY\_LOCAL\_MACHINE\\SOFTWARE\\EmSoft\\Regist or eeLM.ini\\\[Regist\] |
-| eeRegConfig | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Config\\(pszConfig) or eeConfig.ini\\\[(pszConfig)\] |
-| eeRegEmEditorPlugins | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(pszConfig) or eePlugins.ini\\\[(pszConfig)\] |
-| eeRegEmEditorUsers | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(pszConfig) or eeUsers.ini\\\[(pszConfig)\] |
+| eeRegCommon | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Common 或 eeCommon.ini\\\[Common\] |
+| eeRegRegist | HKEY\_CURRENT\_USER\\Software\\EmSoft\\Regist 或 eeCommon.ini\\\[Regist\] |
+| eeRegLMCommon | HKEY\_LOCAL\_MACHINE\\SOFTWARE\\EmSoft\\EmEditor v3\\Common 或 eeLM.ini\\\[Common\] |
+| eeRegLMRegist | HKEY\_LOCAL\_MACHINE\\SOFTWARE\\EmSoft\\Regist 或 eeLM.ini\\\[Regist\] |
+| eeRegConfig | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Config\\(strConfig) 或 eeConfig.ini\\\[(strConfig)\] |
+| eeRegEmEditorPlugins | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorPlugIns\\(strConfig) 或 eePlugins.ini\\\[(strConfig)\] |
+| eeRegEmEditorUsers | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditorUsers\\(strConfig) 或 eeUsers.ini\\\[(strConfig)\] |
 
 `strConfig`
 
@@ -40,15 +40,15 @@ editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 
 `strData`
 
-指定要存儲的數據。
+指定要儲存的資料。
 
 `nType`
 
-指定數據類型。可以是零或下列值。如果是零或被省略，則指定普通字串類型。如果指定了其他值，會發生錯誤。
+指定資料類型。可以是零或下列值。如果是零或被省略，則指定普通字串類型。如果指定了其他值，會發生錯誤。
 
 |     |     |
 | --- | --- |
-| eeRegQWord | 數據是以字串表示的 64 位元整數。如果字串以 "0x" 開頭，該整數被視為十六進位整數，否則被視為十進位整數。 |
+| eeRegQWord | 資料是以字串表示的 64 位元整數。如果字串以 "0x" 開頭，該整數被視為十六進位整數，否則被視為十進位整數。 |
 
 ## 範例
 
@@ -65,4 +65,4 @@ editor.WriteProfileString( eeRegCommon, "", "FindFlag", s64, eeRegQWord );
 
 ## 版本
 
-支持 EmEditor 8.00 或之後的版本。
+支援 EmEditor 8.00 或之後的版本。
