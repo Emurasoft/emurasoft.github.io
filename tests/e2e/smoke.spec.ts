@@ -76,7 +76,7 @@ for (const home of HOMES) {
 }
 
 test('a page without every translation lists only the languages that have it', async ({ page }) => {
-	await page.goto('/en/cmd/csv/align_center');
+	await page.goto('/en/history/v20_0');
 	await expect(page.locator('meta[property="og:type"]')).toHaveAttribute('content', 'article');
 	const hreflangs = await page
 		.locator('link[rel="alternate"][hreflang]')

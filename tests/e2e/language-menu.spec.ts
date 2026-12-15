@@ -1,9 +1,9 @@
 import { expect, test } from './helpers';
 
 test('the menu links to the same page or the language home', async ({ page }) => {
-	await page.goto('/en/about/thirdPartyLicenses');
+	await page.goto('/en/history/v20_0');
 	await expect(page.locator('#languageDropdown-ko')).toHaveAttribute('href', '/ko/');
-	await expect(page.locator('#languageDropdown-en')).toHaveAttribute('href', '/en/about/thirdPartyLicenses');
+	await expect(page.locator('#languageDropdown-en')).toHaveAttribute('href', '/en/history/v20_0');
 	await page.locator('#languageDropdown-title').click();
 	await expect(page.locator('#languageDropdown-title')).toHaveAttribute('aria-expanded', 'true');
 	await expect(page.locator('#languageDropdown-menu')).toBeVisible();
