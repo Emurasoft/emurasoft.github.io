@@ -31,7 +31,7 @@ and eeWidthHalfWidth together.
 | eeWidthSpaces | Applies conversion to spaces. |
 | eeWidthKanaMarks | Applies conversion to Kana marks. |
 | eeWidthAllTypes | Applies conversion to all applicable characters. |
-| eeWidthCustom | The szChars parameter specifies which individual characters should be converted. If this value is specified, you must also specify the szChars parameter, and FLAG\_CONVERT\_KATA, FLAG\_CONVERT\_ALPHANUMERIC, FLAG\_CONVERT\_MARK, FLAG\_CONVERT\_SPACE, FLAG\_CONVERT\_KANA\_MARK values are ignored. |
+| eeWidthCustom | The szChars parameter specifies which individual characters should be converted. If this value is specified, you must also specify the szChars parameter, and eeWidthKatakana, eeWidthAlphanumeric, eeWidthMarks, eeWidthSpaces, eeWidthKanaMarks values are ignored. |
 | eeWidthJapaneseYen | Converts U+005C (REVERSE SOLIDUS) to U+FFE5 (FULLWIDTH YEN SIGN), and vice versa. |
 | eeWidthKoreanWon | Converts U+005C (REVERSE SOLIDUS) to U+FFE6 (FULLWIDTH WON SIGN), and vice versa. |
 | eeWidthRightSingleQuotation | Converts U+0027 (APOSTROPHE) to U+2019 (RIGHT SINGLE QUOTATION MARK), and vice versa. |

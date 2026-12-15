@@ -22,21 +22,17 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 
 `nFlags`
 
-次の値の組み合わせを指定します。
+次の値の組み合わせを指定します。eeReplaceAll または eeFindExtract を指定する必要があります。どちらも指定しない場合、メソッドは失敗します。
 
 |     |     |
 | --- | --- |
-| eeFindExtract | 見つかった行を抽出して新規文書を作成します。eeFindFileNamesOnly、eeFindLineOnly、または eeFindMatchedOnly と組み合わせて指定します。これらのフラグが指定されない場合には、eeFindLineOnly が指定されたとみなされます。 |
-| eeFindFileNamesOnly | ファイル名のみ表示します。eeFindExtract と組み合わせて使用します。eeFindLineOnly または eeFindMatchedOnly と組み合わせて指定できません。 |
-| eeFindLineOnly | 検索した文字列を含む行の内容だけが結果として表示されます。eeFindExtract と組み合わせて使用します。eeFindMatchedOnly または eeFindFileNamesOnly と組み合わせて指定できません。 |
-| eeFindMatchedOnly | 一致した文字列のみが結果として表示されます。eeFindExtract と組み合わせて使用します。eeFindFileNamesOnly または eeFindLineOnly と組み合わせて指定できません。 |
+| eeFindExtract | 一致した文字列を置換文字列で置換した結果を抽出します。`nExFlags` に eeExFindInsertColumn を指定しない場合、結果は新規文書に抽出されます。この場合、各フィルターには正規表現または数値範囲を使用する必要があり、置換文字列は空にできません。<br>`nExFlags` に eeExFindInsertColumn を指定した場合、結果は新しい列に挿入されます。この場合、CSV 文書がアクティブで、1 列以上の列が選択されている必要があります。各フィルターに正規表現も数値範囲も使用しない場合、置換文字列は空である必要があり、新しい列には一致した文字列が挿入されます。 |
 | eeFindMatchDotNL | 正規表現「.」が改行コードに一致することができます。 |
 | eeFindOutput | 抽出結果をアウトプット バーに表示します。eeFindExtract と組み合わせて使用します。 |
 | eeFindReplaceEmbeddedNL | CSV文書に埋め込まれた改行コードを検索し、その他の改行コードは検索しません。 |
 | eeFindReplaceOpenDoc | 同じフレーム ウィンドウ内に開いているすべての文書から検索します。 |
 | eeFindReplaceQuiet | 指定した文字列が見つからなかった場合、ステータス バーにメッセージを表示しません。 |
 | eeFindReplaceSelOnly | 選択範囲のみ検索します。 |
-| eeFindSaveHistory | 次の検索用に、検索文字列を保存します。 |
 | eeReplaceAll | すべて一度に置換します。 |
 
 `nExFlags`
@@ -57,7 +53,7 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 
 ## 戻り値
 
-文字列が見つかった場合は 1 を返します。見つからない場合は 0 を返します。ただし、eeFindExtract、eeReplaceAll フラグが指定されている場合、戻り値は文書内で一致した文字列の数になります。
+置換または抽出した文字列の数を返します。文字列が見つからない場合は 0 を返します。
 
 ## バージョン
 

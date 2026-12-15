@@ -50,6 +50,8 @@ option：从下表中选择一种排序选项：
 | + | 升序。 |
 | - | 降序。 |
 
+(+/-) 对 R 和 V 无效，因此请省略。
+
 例如：
 
 |     |     |
@@ -59,7 +61,7 @@ option：从下表中选择一种排序选项：
 
 `nFlags`
 
-你可以指定以下值的组合。要删除重复的拆分字符串，必须指定eeRemoveDuplicates。仅当 `strSortType` 不为空时，才能指定其他标志。
+你可以指定以下值的组合。要删除重复的拆分字符串，必须指定 eeRemoveDuplicates。仅当 `strSortType` 不为空时，才能指定其他标志。
 
 |     |     |
 | --- | --- |
@@ -69,7 +71,7 @@ option：从下表中选择一种排序选项：
 | eeSortGroupIdentical | 按出现次数群组相同的字符串。 |
 | eeSortIgnoreCase | 忽略大小写。 |
 | eeSortIgnoreKanaType | 平假名和片假名字符作为相同比较。 |
-| eeSortIgnoreNonSpace | 忽略非空格字符。 |
+| eeSortIgnoreNonSpace | 忽略非间距字符。 |
 | eeSortIgnoreSymbols | 忽略符号。 |
 | eeSortIgnoreWidth | 忽略半角和全角字符之间的差异。 |
 | eeSortIgnorePrefix | 按数字排序时，忽略前导的非数字字符。 |

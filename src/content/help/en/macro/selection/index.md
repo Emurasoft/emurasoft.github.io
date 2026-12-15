@@ -2,7 +2,7 @@
 
 ## Properties
 
-|     |     |
+| Property | Description |
 | --- | --- |
 | [`Average`](average) | Retrieves the average of the numbers contained in the selection. |
 | [`Count`](selection_count) | Retrieves the number of selections in the current document. |
@@ -16,7 +16,7 @@
 
 ## Methods
 
-|     |     |
+| Method | Description |
 | --- | --- |
 | [`BatchFind`](batch_find) | Searches for multiple strings. |
 | [`BatchReplace`](batch_replace) | Replaces multiple strings. |

@@ -22,21 +22,17 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 
 `nFlags`
 
-指定一个下列值的组合:
+指定下列值的组合。必须指定 eeReplaceAll 或 eeFindExtract，否则该方法会失败。
 
 |     |     |
 | --- | --- |
-| eeFindExtract | 把匹配的行提取到一个新文档中。可以与 eeFindFileNamesOnly，eeFindLineOnly，或 eeFindMatchedOnly 合用。如果没有与这些标志合用，会假定 eeFindLineOnly。 |
-| eeFindFileNamesOnly | 仅在搜索结果中显示文件名，包含搜索字符串的行不会被显示。一定要与 eeFindExtract 合用。不能与 eeFindLineOnly 或 eeFindMatchedOnly 合用。 |
-| eeFindLineOnly | 仅在搜索结果中显示包含搜索字符串的行。一定要与 eeFindExtract 合用。不能与 eeFindMatchedOnly 或 eeFindFileNamesOnly 合用。 |
-| eeFindMatchedOnly | 仅在搜索结果中显示匹配的字符串。一定要与 eeFindExtract 合用。不能与 eeFindFileNamesOnly 或 eeFindLineOnly 合用。 |
+| eeFindExtract | 提取匹配的字符串，并将其替换为替换字符串。如果在 `nExFlags` 中未指定 eeExFindInsertColumn，则将结果提取到新文档中。此时，每个筛选必须使用正则表达式或数字范围，并且替换字符串不能为空。<br>如果在 `nExFlags` 中指定 eeExFindInsertColumn，则将结果插入为新列。此时，CSV 文档必须处于活动状态，并且必须选择一列或多列。如果每个筛选不使用正则表达式或数字范围，则替换字符串必须为空，新列将包含匹配的字符串。 |
 | eeFindMatchDotNL | 正则表达式 "." 匹配换行符。 |
 | eeFindOutput | 把提取结果显示在输出栏中。一定要与 eeFindExtract 合用。 |
 | eeFindReplaceEmbeddedNL | 在 CSV 文档中只匹配嵌入式换行，不匹配其他换行。 |
 | eeFindReplaceOpenDoc | 在同一个框架窗口中，搜索所有打开的文档。 |
 | eeFindReplaceQuiet | 状态栏上不显示消息如果没有找到任何字符串的话。 |
 | eeFindReplaceSelOnly | 仅在选区内搜索。 |
-| eeFindSaveHistory | 为重复搜索保存搜索过的字符串。 |
 | eeReplaceAll | 一次性全部替换。 |
 
 `nExFlags`
@@ -57,7 +53,7 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 
 ## 返回值
 
-返回 1 如果搜索字符串被找到；如果没有找到搜索字符串，则返回 0。如果 eeFindExtract 或 eeReplaceAll 标志被指定，那么返回值就是文档中匹配的字符串所出现的次数。
+返回被替换或提取的匹配字符串数。如果没有找到字符串，则返回 0。
 
 ## 版本
 

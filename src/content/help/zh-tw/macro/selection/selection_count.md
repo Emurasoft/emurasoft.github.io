@@ -1,6 +1,6 @@
 # Count 屬性 (Selection 對象)
 
-檢索在目前的文檔中所選取的數目。
+檢索在目前文檔中所選取的數目。如果不處於多重選取模式，即使存在一般選取，此屬性也始終返回 0。
 
 ### \[JavaScript\]
 
@@ -16,4 +16,4 @@ NumOfSelections = document.selection.Count
 
 ## 版本
 
-支持 EmEditor 13 或之後的版本。
+支援 EmEditor 13 或之後的版本。

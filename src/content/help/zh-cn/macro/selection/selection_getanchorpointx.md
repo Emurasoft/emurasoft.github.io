@@ -18,7 +18,7 @@ xPos = document.selection.GetAnchorPointX( nFlags )
 
 `nFlags`
 
-指定一个下列值的组合:
+指定下列值之一:
 
 |     |     |
 | --- | --- |

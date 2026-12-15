@@ -26,7 +26,7 @@ Specifies a combination of the following values:
 
 |     |     |
 | --- | --- |
-| eeFindAround | Moves to the start of the document when reaches the end of the document. |
+| eeFindAround | Moves to the start of the document when the search reaches the end of the document. |
 | eeFindBookmark | Sets bookmarks on lines where the string is matched. |
 | eeFindCount | Counts the occurrences of the matched string. |
 | eeFindExtract | Extracts matched lines to a new document. Combine with eeFindFileAndLine, eeFindFileNamesOnly, eeFindLineOnly, or eeFindMatchedOnly. If none of these flags is combined, eeFindLineOnly is assumed. |
@@ -59,7 +59,7 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 | eeExFindCountFrequency | Creates a table of frequent strings from the Extract results. Must combine with eeFindExtract, and eeFindLineOnly or eeFindMatchedOnly. Window Tabs must be enabled. |
 | eeExFindEOL | The regular expression ‘$’ can match the end of the selection. |
 | eeExFindFuzzy | Uses fuzzy matching. |
-| eeExFindLookaround | Looks around during selection only regular-expression searches. |
+| eeExFindLookaround | Looks around during selection-only regular-expression searches. |
 | eeExFindNoOverlap | Does not match overlapping strings when finding a next or previous match. |
 | eeExFindNumberRange | Matches a [number range expression](../../howto/search/number_range_syntax). This flag cannot be combined with eeFindReplaceEscSeq or eeFindReplaceRegExp. |
 | eeExFindRegexBoost | Uses Boost.Regex as the regular expression engine. |
@@ -69,7 +69,7 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 
 ## Return Values
 
-Returns 1 if the searched string is found, or 0 if not found. However, if the eeFindCount, eeFindBookmark, eeFindSelectAll, eeFindExtract flag is specified, the return value is the number of the occurrences of the matched string in the document.
+Returns 1 if the searched string is found, or 0 if not found. However, if the eeFindCount, eeFindBookmark, eeFindSelectAll, or eeFindExtract flag is specified, the return value is the number of the occurrences of the matched string in the document.
 
 ## Version
 

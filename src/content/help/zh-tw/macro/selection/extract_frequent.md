@@ -1,56 +1,56 @@
 # ExtractFrequent 方法 (Selection 對象)
 
-將常用字串抽出到新文檔中。
+將常用字串擷取到新文檔中。
 
 ### \[JavaScript\]
 
 ```javascript
-document.selection.ExtractFrequent( nType, nFlags, nCsvFormat, nNumOfLines, sIgnore );
+document.selection.ExtractFrequent( [ nType [, nFlags [, nCsvFormat [, nNumOfLines [, sIgnore ] ] ] ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.ExtractFrequent nType, nFlags, nCsvFormat, nNumOfLines, sIgnore
+document.selection.ExtractFrequent [ nType [, nFlags [, nCsvFormat [, nNumOfLines [, sIgnore ] ] ] ] ]
 ```
 
 ## 參數
 
 `nType`
 
-指定以下值之一。如果省略，則使用 eeFreqTypeLines。
+選用。指定下列值之一。如果省略，則使用 eeFreqTypeLines。
 
 | 值 | 含義 |
 | --- | --- |
-| eeFreqTypeLines | 創建一個常用行清單。 |
-| eeFreqTypeWords | 創建一個常用詞清單。單字是由非字母數字字元包圍的字串，可以通過在 **自訂** 對話方塊中的 [**編輯** 頁面](../../dlg/customize/edit/index) 上的 **將以下字元識別為英數字元** 文字方塊來自訂。 |
-| eeFreqTypeCells | 創建一個常用儲存格清單。 |
-| eeFreqTypeIPv4 | 創建一個常用 IPv4 地址清單。 |
-| eeFreqTypeIPv6 | 創建一個常用 IPv6 地址清單。 |
-| eeFreqTypeUri | 創建一個常用 URI 的清單。 |
-| eeFreqTypeEmail | 創建一個常用電子郵件地址清單。 |
-
-`nNumOfLines`
-
-指定要抽出的最大字串數。實際匯出可能會超過此數字，以便包括所有同一頻率檢測到的多個字串。如果省略，則使用預設值。
-
-`nCsvFormat`
-
-指定要顯示的 CSV 格式。如果省略，則使用上次在「擷取常用字串」對話方塊中選擇的 CSV 格式。
+| eeFreqTypeLines | 建立一個常用行清單。 |
+| eeFreqTypeWords | 建立一個常用詞清單。單字是由非字母數字字元包圍的字串，可以透過在 **自訂** 對話方塊中的 [**編輯** 頁面](../../dlg/customize/edit/index) 上的 **將以下字元識別為英數字元** 文字方塊來自訂。 |
+| eeFreqTypeCells | 建立一個常用儲存格清單。僅當 CSV 文檔處於使用中狀態時可用。 |
+| eeFreqTypeIPv4 | 建立一個常用 IPv4 地址清單。 |
+| eeFreqTypeIPv6 | 建立一個常用 IPv6 地址清單。 |
+| eeFreqTypeUri | 建立一個常用 URI 的清單。 |
+| eeFreqTypeEmail | 建立一個常用電子郵件地址清單。 |
 
 `nFlags`
 
-指定以下值的組合。如果省略，則使用 0。
+選用。指定下列值的組合。如果省略，則使用 0。
 
 | 值 | 含義 |
 | --- | --- |
 | eeFindReplaceCase | 大小寫需符合。 |
-| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜索所有打開的文檔。 |
-| eeFindReplaceSelOnly | 僅在選區內搜索。 |
+| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有打開的文檔。 |
+| eeFindReplaceSelOnly | 僅在選區內搜尋。 |
+
+`nCsvFormat`
+
+選用。指定要顯示的 CSV 格式，即該格式在 **自訂** 對話方塊的 [**CSV 格式** 頁面](../../dlg/customize/csv/index) 清單中的索引 (從 1 開始)。如果指定 0 或省略，則使用上次在 **擷取常用字串** 對話方塊中選擇的 CSV 格式。
+
+`nNumOfLines`
+
+選用。指定要擷取的最大字串數。實際輸出可能會超過此數字，以便包括所有同一頻率偵測到的多個字串。如果指定 0 或省略，則使用上次在 **擷取常用字串** 對話方塊中設定的數值。
 
 `sIgnore`
 
-指定在計算常用字串時要忽略的字串。多個字串必須用換行符號 (\\n) 分隔。 如果省略，則使用空字串。
+選用。指定在計算常用字串時要忽略的字串。多個字串必須用換行符 (\\n) 分隔。如果省略，則使用空字串。
 
 ## 備註
 
@@ -58,4 +58,4 @@ document.selection.ExtractFrequent nType, nFlags, nCsvFormat, nNumOfLines, sIgno
 
 ## 版本
 
-支持 EmEditor Professional Version 21.9 或之後的版本。
+支援 EmEditor Professional Version 21.9 或之後的版本。

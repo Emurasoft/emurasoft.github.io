@@ -1,24 +1,24 @@
 # SetActivePoint 方法 (Selection 对象)
 
-设置关闭位置。
+设置光标位置。
 
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SetActivePoint( nFlags, xPos, yPos [ [, bExtend ] , iSel ] );
+document.selection.SetActivePoint( nFlags, xPos, yPos [, bExtend [, iSel ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SetActivePoint nFlags, xPos, yPos [ [, bExtend ] , iSel ]
+document.selection.SetActivePoint nFlags, xPos, yPos [, bExtend [, iSel ] ]
 ```
 
 ## 参数
 
 `nFlags`
 
-指定一个下列值的组合:
+指定下列值之一:
 
 |     |     |
 | --- | --- |

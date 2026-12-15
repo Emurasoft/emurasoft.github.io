@@ -50,6 +50,8 @@ option: select one of the sorting options from the table below:
 | + | Ascending order. |
 | - | Descending order. |
 
+Omit (+/-) for R and V, where it has no effect.
+
 For example:
 
 |     |     |

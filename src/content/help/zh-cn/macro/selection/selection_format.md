@@ -25,7 +25,7 @@ document.selection.Format nFlags
 | eeFormatInsertNL | 在选区的换行处插入换行符。 |
 | eeFormatDeleteNL | 在选区的换行处移除换行符。 |
 | eeFormatSplitLines | 通过插入换行符并删除尾随空格来分割行（适用于 EmEditor 4.10 或之后的版本）。 |
-| eeFormatJoinLines | 通过插入换行符并删除尾随空格来合并行（适用于 EmEditor 4.10 或之后的版本）。 |
+| eeFormatJoinLines | 通过移除换行符并在每行末尾插入空格来合并行（适用于 EmEditor 4.10 或之后的版本）。 |
 
 ## 版本
 

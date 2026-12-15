@@ -18,37 +18,33 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 
 `filters`
 
-指定包含搜索和取代字串和標志的 [`Filters` 集合](../filters/index)。
+指定包含搜尋和取代字串和旗標的 [`Filters` 集合](../filters/index)。
 
 `nFlags`
 
-指定一個以下值的組合:
+指定下列值的組合。必須指定 eeReplaceAll 或 eeFindExtract，否則該方法會失敗。
 
 |     |     |
 | --- | --- |
-| eeFindExtract | 把符合的行抽出到一個新文檔中。可以與 eeFindFileNamesOnly，eeFindLineOnly，或 eeFindMatchedOnly 合用。如果沒有與這些標志合用，會假定 eeFindLineOnly。 |
-| eeFindFileNamesOnly | 僅在搜索結果中顯示檔案名，包含搜索字串的行不會被顯示。一定要與 eeFindExtract 合用。不能與 eeFindLineOnly 或 eeFindMatchedOnly 合用。 |
-| eeFindLineOnly | 僅在搜索結果中顯示包含搜索字串的行。一定要與 eeFindExtract 合用。不能與 eeFindMatchedOnly 或 eeFindFileNamesOnly 合用。 |
-| eeFindMatchedOnly | 僅在搜索結果中顯示符合的字串。一定要與 eeFindExtract 合用。不能與 eeFindFileNamesOnly 或 eeFindLineOnly 合用。 |
+| eeFindExtract | 擷取符合的字串，並將其取代為取代字串。如果在 `nExFlags` 中未指定 eeExFindInsertColumn，則將結果擷取到新文檔中。此時，每個篩選必須使用規則運算式或數字範圍，並且取代字串不能為空。<br>如果在 `nExFlags` 中指定 eeExFindInsertColumn，則將結果插入為新欄。此時，CSV 文檔必須處於使用中狀態，並且必須選擇一欄或多欄。如果每個篩選不使用規則運算式或數字範圍，則取代字串必須為空，新欄將包含符合的字串。 |
 | eeFindMatchDotNL | 規則運算式 "." 符合換行符。 |
-| eeFindOutput | 把抽出結果顯示在匯出欄中。一定要與 eeFindExtract 合用。 |
+| eeFindOutput | 把擷取結果顯示在輸出列中。一定要與 eeFindExtract 合用。 |
 | eeFindReplaceEmbeddedNL | 在 CSV 文檔中只符合嵌入式換行，不符合其他換行。 |
-| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜索所有打開的文檔。 |
+| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有打開的文檔。 |
 | eeFindReplaceQuiet | 狀態列上不顯示消息如果沒有找到任何字串的話。 |
-| eeFindReplaceSelOnly | 僅在選區內搜索。 |
-| eeFindSaveHistory | 為重複搜索儲存搜索過的字串。 |
+| eeFindReplaceSelOnly | 僅在選區內搜尋。 |
 | eeReplaceAll | 一次性全部取代。 |
 
 `nExFlags`
 
-指定一個以下值的組合。但是，eeExFindRegexBoost，eeExFindRegexOnigmo 和 eeExFindRegexOnigmoPerl 中只能指定一個。如果不指定，那么會使用預設的規則運算式引擎。
+指定一個以下值的組合。但是，eeExFindRegexBoost，eeExFindRegexOnigmo 和 eeExFindRegexOnigmoPerl 中只能指定一個。如果不指定，那麼會使用預設的規則運算式引擎。
 
 |     |     |
 | --- | --- |
 | eeExFindBOL | 規則運算式 ‘^’ 可符合選取部分的開頭。 |
 | eeExFindEOL | 規則運算式 ‘$’ 可符合選取部分的末尾。 |
-| eeExFindInsertColumn | 為抽出的列創建一個新的 CSV 列。必須在 nFlags 中指定 eeFindExtract。新列將插入到原始列的右側。 |
-| eeExFindLookaround | 只在選區內進行規則運算式搜索時用合樣判斷提示。 |
+| eeExFindInsertColumn | 為擷取的欄建立一個新的 CSV 欄。必須在 nFlags 中指定 eeFindExtract。新欄將插入到原始欄的右側。 |
+| eeExFindLookaround | 只在選區內進行規則運算式搜尋時用環顧。 |
 | eeExFindMulti | 執行 **多項取代全部**。如果未指定，則執行 **批次取代全部**。詳情請參閱 [**批次和多項之間的區別**](../../howto/search/batch_vs_bulk)。 |
 | eeExFindRegexBoost | 把 Boost.Regex 作為規則運算式引擎。 |
 | eeExFindRegexOnigmo | 把 Onigmo 作為規則運算式引擎，Ruby 語法。 |
@@ -57,8 +53,8 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 
 ## 返回值
 
-返回 1 如果搜索字串被找到；如果沒有找到搜索字串，則返回 0。如果 eeFindExtract 或 eeReplaceAll 標志被指定，那么返回值就是文檔中符合的字串所出現的次數。
+返回被取代或擷取的符合字串數。如果沒有找到字串，則返回 0。
 
 ## 版本
 
-支持 EmEditor Professional 19.9 或之後的版本。
+支援 EmEditor Professional 19.9 或之後的版本。

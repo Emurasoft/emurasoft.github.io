@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Paste( nFlags );
+document.selection.Paste( [ nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Paste nFlags
+document.selection.Paste [ nFlags ]
 ```
 
 ## 参数
 
 `nFlags`
 
-指定一个下列值的组合:
+可选项。指定一个下列值的组合:
 
 |     |     |
 | --- | --- |

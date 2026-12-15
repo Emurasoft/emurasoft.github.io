@@ -30,7 +30,7 @@ document.selection.ChangeWidth nFlags [, szChars ]
 | eeWidthSpaces | 공백에 변환을 적용합니다. |
 | eeWidthKanaMarks | 가나 기호에 변환을 적용합니다. |
 | eeWidthAllTypes | 해당하는 모든 문자에 변환을 적용합니다. |
-| eeWidthCustom | szChars 매개 변수가 변환할 개별 문자를 지정합니다. 이 값을 지정하면 szChars 매개 변수도 지정해야 하며, FLAG\_CONVERT\_KATA, FLAG\_CONVERT\_ALPHANUMERIC, FLAG\_CONVERT\_MARK, FLAG\_CONVERT\_SPACE, FLAG\_CONVERT\_KANA\_MARK 값은 무시됩니다. |
+| eeWidthCustom | szChars 매개 변수가 변환할 개별 문자를 지정합니다. 이 값을 지정하면 szChars 매개 변수도 지정해야 하며, eeWidthKatakana, eeWidthAlphanumeric, eeWidthMarks, eeWidthSpaces, eeWidthKanaMarks 값은 무시됩니다. |
 | eeWidthJapaneseYen | U+005C (REVERSE SOLIDUS)를 U+FFE5 (FULLWIDTH YEN SIGN)로 변환하거나 그 반대로 변환합니다. |
 | eeWidthKoreanWon | U+005C (REVERSE SOLIDUS)를 U+FFE6 (FULLWIDTH WON SIGN)으로 변환하거나 그 반대로 변환합니다. |
 | eeWidthRightSingleQuotation | U+0027 (APOSTROPHE)를 U+2019 (RIGHT SINGLE QUOTATION MARK)로 변환하거나 그 반대로 변환합니다. |

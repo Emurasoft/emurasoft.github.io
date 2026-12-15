@@ -2,13 +2,13 @@
 
 選択テキストの長さを取得します。UTF-16 文字数での長さが 0x7fffffff を超える場合、プロパティはその長さに切り詰められます。
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 len = document.selection.TextLength;
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 len = document.selection.TextLength

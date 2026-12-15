@@ -1,6 +1,6 @@
 # ClearBookmark 方法 (Selection 對象)
 
-清除目前的行上的書籤。
+清除目前行上的書籤。
 
 ### \[JavaScript\]
 
@@ -16,4 +16,4 @@ document.selection.ClearBookmark
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

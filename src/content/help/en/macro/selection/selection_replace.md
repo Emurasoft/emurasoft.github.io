@@ -30,8 +30,8 @@ Specifies a combination of the following values:
 
 |     |     |
 | --- | --- |
-| eeFindAround | Moves to the start of the document when reaches the end of the document. |
-| eeFindExtract | If eeExFindInsertColumn is not specified in `nExFlags`, this method extracts find results to a new document using a regular expression. eeFindReplaceRegExp must be specified in nFlags, and `strReplace` must not be empty.<br>If eeExFindInsertColumn is specified in `nExFlags`, a CSV document must be active, and one or more columns must be selected. Moreover, if eeFindReplaceRegExp is not specified in `nFlags`, the method inserts a new column with the matched strings. if eeFindReplaceRegExp is specified in `nFlags`, the method inserts a new column with the replacement expressions using a regular expression. |
+| eeFindAround | Moves to the start of the document when the search reaches the end of the document. |
+| eeFindExtract | Extracts the matched strings, replaced with `strReplace`. If eeExFindInsertColumn is not specified in `nExFlags`, the results are extracted to a new document. In this case, `strFind` must use a regular expression or a number range, and `strReplace` must not be empty.<br>If eeExFindInsertColumn is specified in `nExFlags`, the results are inserted as a new column. In this case, a CSV document must be active, and one or more columns must be selected. If `strFind` does not use a regular expression or a number range, `strReplace` must be empty, and the new column contains the matched strings. |
 | eeFindMatchDotNL | The regular expression "." can match newline characters. |
 | eeFindOutput | Displays the extract results as a list in the Output Bar. Must combine with eeFindExtract. |
 | eeFindReplaceCase | Matches cases. |
@@ -56,10 +56,10 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 | eeExFindEOL | The regular expression ‘$’ can match the end of the selection. |
 | eeExFindFuzzy | Uses fuzzy matching. |
 | eeExFindInsertColumn | Creates a new CSV column for extracted columns. eeFindExtract must be specified in nFlags. The new column is inserted just to the right of the original. |
-| eeExFindLookaround | Looks around during selection only regular-expression searches. |
+| eeExFindLookaround | Looks around during selection-only regular-expression searches. |
 | eeExFindNoOverlap | Does not match overlapping strings when finding a next or previous match. |
 | eeExFindNumberRange | Matches a [number range expression](../../howto/search/number_range_syntax). This flag cannot be combined with eeFindReplaceEscSeq or eeFindReplaceRegExp. |
-| eeExFindRegexBoost | Uses Boost.Regex as the regular expression engine. Cannot be combined with eeExFindRegexOnigmo. |
+| eeExFindRegexBoost | Uses Boost.Regex as the regular expression engine. |
 | eeExFindRegexOnigmo | Uses Onigmo as the regular expression engine, using the Ruby syntax. |
 | eeExFindRegexOnigmoPerl | Uses Onigmo as the regular expression engine, using the Perl syntax. |
 | eeExFindSeparateCRLF | Treats CR and LF separately. |

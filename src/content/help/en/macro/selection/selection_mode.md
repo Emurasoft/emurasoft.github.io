@@ -20,18 +20,14 @@ document.selection.Mode = nMode
 
 `nMode`
 
-Specifies a combination of the following values: However, eeModeStream, eeModeLine,
-and eeModeBox
-cannot be combined. Only eeModeKeyboard and eeModeKeep can be combined with eeModeStream, eeModeLine,
-or
-eeModeBox.  When setting the property, eeModeSelected will be ignored.
+Specifies a combination of the following values. However, eeModeStream, eeModeLine, and eeModeBox cannot be combined. Only eeModeKeyboard and eeModeKeep can be combined with eeModeStream, eeModeLine, or eeModeBox. When setting the property, eeModeSelected will be ignored.
 
 |     |     |
 | --- | --- |
 | eeModeStream | Stream selection mode. |
 | eeModeLine | Line selection mode. |
 | eeModeBox | Vertical selection mode. |
-| eeModeMask | A mask to inspect the selection mode. Cannot use to set the property. To inspect the Mode Property, use an AND operator and compare the result with eeModeStream, eeModeLine, and eeModeBox. |
+| eeModeMask | A mask to inspect the selection mode. Cannot be used to set the property. To inspect the Mode Property, use an AND operator and compare the result with eeModeStream, eeModeLine, and eeModeBox. |
 | eeModeKeyboard | Specifies the keyboard selection mode. This value can be combined with another value. |
 | eeModeSelected | Selection is not empty. Valid only when retrieving the property. |
 | eeModeKeep | The selection is kept, and the cursor keys move the cursor without changing the selection. This value can be combined with another value. |

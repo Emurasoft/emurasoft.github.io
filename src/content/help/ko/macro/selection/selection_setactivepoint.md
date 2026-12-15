@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SetActivePoint( nFlags, xPos, yPos [ [, bExtend ] , iSel ] );
+document.selection.SetActivePoint( nFlags, xPos, yPos [, bExtend [, iSel ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SetActivePoint nFlags, xPos, yPos [ [, bExtend ] , iSel ]
+document.selection.SetActivePoint nFlags, xPos, yPos [, bExtend [, iSel ] ]
 ```
 
 ## 매개 변수
 
 `nFlags`
 
-다음 값의 조합을 지정합니다.
+다음 값 중 하나를 지정합니다.
 
 |     |     |
 | --- | --- |

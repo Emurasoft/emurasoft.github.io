@@ -18,7 +18,7 @@ yPos = document.selection.GetActivePointY( nFlags [, iSel ] )
 
 `nFlags`
 
-Specifies a combination of the following values:
+Specifies one of the following values:
 
 |     |     |
 | --- | --- |

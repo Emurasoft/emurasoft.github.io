@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SetActivePoint( nFlags, xPos, yPos [ [, bExtend ] , iSel ] );
+document.selection.SetActivePoint( nFlags, xPos, yPos [, bExtend [, iSel ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SetActivePoint nFlags, xPos, yPos [ [, bExtend ] , iSel ]
+document.selection.SetActivePoint nFlags, xPos, yPos [, bExtend [, iSel ] ]
 ```
 
 ## 引数
 
 `nFlags`
 
-次の値の組み合わせを指定します。
+次の値のいずれかを指定します。
 
 |     |     |
 | --- | --- |

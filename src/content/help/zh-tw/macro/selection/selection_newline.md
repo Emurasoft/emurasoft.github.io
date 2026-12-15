@@ -18,8 +18,8 @@ document.selection.NewLine [ nCount ]
 
 `nCount`
 
-可選項。指定游標位置處的新行數。預設值是 1。
+選用。指定游標位置處的新行數。預設值是 1。
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

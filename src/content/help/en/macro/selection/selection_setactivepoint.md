@@ -5,20 +5,20 @@ Sets the cursor position.
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SetActivePoint( nFlags, xPos, yPos [ [, bExtend ] , iSel ] );
+document.selection.SetActivePoint( nFlags, xPos, yPos [, bExtend [, iSel ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SetActivePoint nFlags, xPos, yPos [ [, bExtend ] , iSel ]
+document.selection.SetActivePoint nFlags, xPos, yPos [, bExtend [, iSel ] ]
 ```
 
 ## Parameters
 
 `nFlags`
 
-Specifies a combination of the following values:
+Specifies one of the following values:
 
 |     |     |
 | --- | --- |

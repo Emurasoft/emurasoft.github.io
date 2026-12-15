@@ -1,6 +1,6 @@
 # OverwriteMode 屬性 (Selection 對象)
 
-設置或檢索表示覆寫或插入模式的標志。
+設定或檢索表示覆蓋或插入模式的旗標。
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ document.selection.OverwriteMode = bOverwrite
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

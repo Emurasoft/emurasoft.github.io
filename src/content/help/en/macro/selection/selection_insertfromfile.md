@@ -22,7 +22,7 @@ Specifies the full path and name of the file to be opened.
 
 `nEncoding`
 
-Selects from the [Encoding Constants](../const/const_encoding), or specify any code page used in the Windows Operating System.
+Select from the [Encoding Constants](../const/const_encoding), or specify any code page used in the Windows Operating System.
 
 `nFlags`
 

@@ -18,14 +18,14 @@ xPos = document.selection.GetAnchorPointX( nFlags )
 
 `nFlags`
 
-다음 값의 조합을 지정합니다.
+다음 값 중 하나를 지정합니다.
 
 |     |     |
 | --- | --- |
 | eePosView | 열 위치를 반환합니다. |
 | eePosLogical | 이전 개행 문자(첫 줄이면 문서의 처음)부터의 문자 수를 반환합니다. |
 | eePosLogicalA | eePosLogical과 같지만 전각 문자를 2로 셉니다. |
-| eePosCell | CSV 셀 단위 |
+| eePosCell | CSV 셀 단위입니다. |
 
 ## 버전
 

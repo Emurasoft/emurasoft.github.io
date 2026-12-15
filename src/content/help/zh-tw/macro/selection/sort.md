@@ -18,11 +18,11 @@ document.selection.Sort strSeparator, strSortType, nFlags[, strLocale]
 
 `strSeparator`
 
-指定一個字串作為分割字串時的分隔符號。此參數不能為空。
+指定一個字串作為分割字串時的分隔符。此參數不能為空。
 
 `strSortType`
 
-指定一個包含標志的字串。如果為空，則不會執行任何排序。
+指定一個包含旗標的字串。如果為空，則不會執行任何排序。
 
 語法：
 
@@ -50,6 +50,8 @@ option：從下表中選擇一種排序選項：
 | + | 升序。 |
 | - | 降序。 |
 
+(+/-) 對 R 和 V 無效，因此請省略。
+
 例如：
 
 |     |     |
@@ -59,7 +61,7 @@ option：從下表中選擇一種排序選項：
 
 `nFlags`
 
-你可以指定以下值的組合。要刪除重複的分割字串，必須指定eeRemoveDuplicates。僅當 `strSortType` 不為空時，才能指定其他標志。
+您可以指定以下值的組合。要刪除重複的分割字串，必須指定 eeRemoveDuplicates。僅當 `strSortType` 不為空時，才能指定其他旗標。
 
 |     |     |
 | --- | --- |
@@ -69,12 +71,12 @@ option：從下表中選擇一種排序選項：
 | eeSortGroupIdentical | 按出現次數對相同的字串進行群組。 |
 | eeSortIgnoreCase | 忽略大小寫。 |
 | eeSortIgnoreKanaType | 平假名和片假名字元作為相同比較。 |
-| eeSortIgnoreNonSpace | 忽略非空格字元。 |
+| eeSortIgnoreNonSpace | 忽略非間距字元。 |
 | eeSortIgnoreSymbols | 忽略符號。 |
 | eeSortIgnoreWidth | 忽略半形和全形字元之間的差異。 |
 | eeSortIgnorePrefix | 按數字排序時，忽略開頭的非數字字元。 |
 | eeSortLengthView | 按長度排序時，全形字元被視為 2 個字元。 |
-| eeSortStable | 使用平穩排序來維護相同記錄的相對順序。穩定排序的速度會較慢。 |
+| eeSortStable | 使用穩定排序來維護相同記錄的相對順序。穩定排序的速度會較慢。 |
 | eeSortStringSort | 連字號和所有格符號被視為普通字元。 |
 
 `strLocale`
@@ -83,4 +85,4 @@ option：從下表中選擇一種排序選項：
 
 ## 版本
 
-支持 EmEditor Professional 22.1 或之後的版本。
+支援 EmEditor Professional 22.1 或之後的版本。

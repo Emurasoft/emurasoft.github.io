@@ -5,13 +5,13 @@ Selects specified columns in a CSV mode.
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SelectColumn( iColumn, [ [ iColumn2 ], nFlags ] );
+document.selection.SelectColumn( iColumn [, iColumn2 [, nFlags ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
+document.selection.SelectColumn iColumn [, iColumn2 [, nFlags ] ]
 ```
 
 ## Parameters
@@ -26,11 +26,11 @@ Optional. Specifies the one-based index of the last column to select. If 0 is sp
 
 `nFlags`
 
-Specifies 0 or the following value:
+Optional. Specifies 0 or the following value:
 
 |     |     |
 | --- | --- |
-| eeNoHeadings | excludes headings from the selection. |
+| eeNoHeadings | Excludes headings from the selection. |
 
 ## Return Values
 

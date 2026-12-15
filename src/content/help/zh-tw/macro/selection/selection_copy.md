@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Copy( nFlags );
+document.selection.Copy( [ nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Copy nFlags
+document.selection.Copy [ nFlags ]
 ```
 
 ## 參數
 
 `nFlags`
 
-指定下列值之一:
+選用。指定下列值之一:
 
 |     |     |
 | --- | --- |
@@ -27,4 +27,4 @@ document.selection.Copy nFlags
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

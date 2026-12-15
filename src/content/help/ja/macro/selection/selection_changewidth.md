@@ -30,7 +30,7 @@ document.selection.ChangeWidth nFlags [, szChars ]
 | eeWidthSpaces | 空白文字を変換の対象とします。 |
 | eeWidthKanaMarks | かな記号を変換の対象とします。 |
 | eeWidthAllTypes | すべての種類の文字を変換の対象とします。 |
-| eeWidthCustom | szChars パラメーターは、変換する個々の文字を指定します。この値を指定する場合は、szChars パラメーターも指定する必要があり、FLAG\_CONVERT\_KATA、FLAG\_CONVERT\_ALPHANUMERIC、FLAG\_CONVERT\_MARK、FLAG\_CONVERT\_SPACE、FLAG\_CONVERT\_KANA\_MARK の値は無視されます。 |
+| eeWidthCustom | szChars パラメーターは、変換する個々の文字を指定します。この値を指定する場合は、szChars パラメーターも指定する必要があり、eeWidthKatakana、eeWidthAlphanumeric、eeWidthMarks、eeWidthSpaces、eeWidthKanaMarks の値は無視されます。 |
 | eeWidthJapaneseYen | U+005C (REVERSE SOLIDUS) を U+FFE5 (FULLWIDTH YEN SIGN) に変換します。逆も同じです。 |
 | eeWidthKoreanWon | U+005C (REVERSE SOLIDUS) を U+FFE6 (FULLWIDTH WON SIGN) に変換します。逆も同じです。 |
 | eeWidthRightSingleQuotation | U+0027 (APOSTROPHE) を U+2019 (RIGHT SINGLE QUOTATION MARK) に変換します。逆も同じです。 |

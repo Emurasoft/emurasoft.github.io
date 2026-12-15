@@ -5,20 +5,20 @@ Copies the selection to the Clipboard.
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Copy( nFlags );
+document.selection.Copy( [ nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Copy nFlags
+document.selection.Copy [ nFlags ]
 ```
 
 ## Parameters
 
 `nFlags`
 
-Specifies one of the following values:
+Optional. Specifies one of the following values:
 
 |     |     |
 | --- | --- |

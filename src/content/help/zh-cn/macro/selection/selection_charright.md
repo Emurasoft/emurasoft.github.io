@@ -22,7 +22,7 @@ document.selection.CharRight [ bExtend [, nCount ] ]
 
 `nCount`
 
-可选项。指定向左移动的字符数。默认值是 1。如果指定的是负数，该方法与 [**CharLeft** 方法](selection_charleft) 的行为相同。如果指定的是 0，会向右移动 1 个字符。
+可选项。指定向右移动的字符数。默认值是 1。如果指定的是负数，该方法与 [**CharLeft** 方法](selection_charleft) 的行为相同。如果指定的是 0，会向右移动 1 个字符。
 
 ## 版本
 

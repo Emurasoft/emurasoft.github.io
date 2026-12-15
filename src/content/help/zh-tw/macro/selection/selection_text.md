@@ -16,7 +16,7 @@ str = document.selection.Text
 document.selection.Text = str
 ```
 
-## 示例
+## 範例
 
 ### \[JavaScript\]
 
@@ -36,4 +36,4 @@ document.selection.Text = "Hello"
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

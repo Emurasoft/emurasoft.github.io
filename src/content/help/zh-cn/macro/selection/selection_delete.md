@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Delete( [[ nCount ], bComplete ] );
+document.selection.Delete( [ nCount [, bComplete ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Delete [[ nCount ], bComplete ]
+document.selection.Delete [ nCount [, bComplete ] ]
 ```
 
 ## 参数
@@ -22,7 +22,7 @@ document.selection.Delete [[ nCount ], bComplete ]
 
 `bComplete`
 
-可选项。指定在单元格选择模式中是否要完全删除选区。如果省略，指定 True。
+可选项。指定在单元格选择模式中是否要完全删除选区。如果省略，指定 False。
 
 ## 版本
 

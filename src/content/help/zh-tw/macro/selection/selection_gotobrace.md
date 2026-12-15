@@ -18,8 +18,8 @@ document.selection.GoToBrace [ bExtend ]
 
 `bExtend`
 
-可選項。指定是否折疊被移動的文字。預設的值為 false，并且所移動的文字被折疊。
+選用。指定是否折疊被移動的文字。預設的值為 false，並且所移動的文字被折疊。
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

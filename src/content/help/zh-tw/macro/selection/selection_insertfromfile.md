@@ -29,11 +29,11 @@ document.selection.InsertFromFile strFileName, nEncoding, nFlags
 指定一個下列值的組合:
 |     |     |
 | --- | --- |
-| eeOpenDetectUnicode | 偵測 Unicode 簽名 (BOM)。 |
+| eeOpenDetectUnicode | 偵測 Unicode 簽章 (BOM)。 |
 | eeOpenDetectUTF8 | 偵測 UTF-8。 |
 | eeOpenDetectCharset | 偵測 HTML/XML 字元集。 |
 | eeOpenDetectAll | 偵測所有編碼。 |
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

@@ -2,13 +2,13 @@
 
 선택한 텍스트의 길이를 검색합니다. 길이가 UTF-16 문자 단위로 0x7fffffff를 초과하면 속성은 그 길이로 잘립니다.
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 len = document.selection.TextLength;
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 len = document.selection.TextLength

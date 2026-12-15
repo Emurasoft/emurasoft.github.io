@@ -22,8 +22,8 @@ document.selection.InsertDate nFlags
 
 |     |     |
 | --- | --- |
-| eeDateTimeDate | 時刻、日付の順番に挿入します。時刻、日付の形式は、コントロール パネルの短い形式で指定します。 |
-| eeDateDateTime | 日付、時刻の順番に挿入します。時刻、日付の形式は、コントロール パネルの短い形式で指定します。 |
+| eeDateTimeDate | 時刻、日付の順番に挿入します。 |
+| eeDateDateTime | 日付、時刻の順番に挿入します。 |
 
 ## 解説
 

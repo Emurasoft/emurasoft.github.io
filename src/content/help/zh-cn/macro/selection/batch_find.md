@@ -42,7 +42,6 @@ nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 | eeFindReplaceOpenDoc | 在同一个框架窗口中，搜索所有打开的文档。 |
 | eeFindReplaceQuiet | 状态栏上不显示消息如果没有找到任何字符串的话。 |
 | eeFindReplaceSelOnly | 仅在选区内搜索。 |
-| eeFindSaveHistory | 为重复搜索保存搜索过的字符串。 |
 | eeFindSelectAll | 选择所有匹配的字符串。 |
 
 `nExFlags`

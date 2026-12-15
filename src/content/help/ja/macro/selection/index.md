@@ -2,7 +2,7 @@
 
 ## プロパティ
 
-|     |     |
+| プロパティ | 説明 |
 | --- | --- |
 | [`Average`](average) | 選択範囲に含まれる数の平均を取得します。 |
 | [`Count`](selection_count) | 現在の文書中にある選択の個数を返します。 |
@@ -16,7 +16,7 @@
 
 ## メソッド
 
-|     |     |
+| メソッド | 説明 |
 | --- | --- |
 | [`BatchFind`](batch_find) | 複数の文字列を検索します。 |
 | [`BatchReplace`](batch_replace) | 複数の文字列を置き換えます。 |
@@ -38,7 +38,7 @@
 | [`ExtractFrequent`](extract_frequent) | 頻出文字列を抽出して新規文書を作成します。 |
 | [`Find`](selection_find) | 指定した文字列を検索します。 |
 | [`FindRepeat`](selection_findrepeat) | 前回検索した文字列を再度検索します。 |
-| [`Format`](selection_format) | 選択範囲の折り返し位置に改行コードの挿入したり、改行コードを削除したりします。 |
+| [`Format`](selection_format) | 選択範囲の折り返し位置に改行コードを挿入したり、改行コードを削除したりします。 |
 | [`GetActivePointX`](selection_getactivepointx) | カーソル位置の現在桁を 1 で始まる整数で返します。 |
 | [`GetActivePointY`](selection_getactivepointy) | カーソル位置の現在行を 1 で始まる整数で返します。 |
 | [`GetAnchorPointX`](selection_getanchorpointx) | 選択範囲の開始位置の現在桁を 1 で始まる整数で返します。 |
@@ -54,11 +54,11 @@
 | [`LineDown`](selection_linedown) | カーソル位置を下に指定した行数だけ移動します。 |
 | [`LineOpen`](selection_lineopen) | 行と行の間に改行コードを挿入して空けます。 |
 | [`LineUp`](selection_lineup) | カーソル位置を上に指定した行数だけ移動します。 |
-| [`NewLine`](selection_newline) | カーソル位置に改行コードを挿入します。 |
+| [`NewLine`](selection_newline) | カーソル位置に指定した数の改行コードを挿入します。 |
 | [`NextBookmark`](selection_nextbookmark) | 開いている文書の次のブックマークに移動します。 |
 | [`OpenLink`](selection_openlink) | カーソル位置のハイパーリンクを開きます。 |
-| [`PageDown`](selection_pagedown) | 1 ページ下へ移動します。 |
-| [`PageUp`](selection_pageup) | 1 ページ上へ移動します。 |
+| [`PageDown`](selection_pagedown) | カーソル位置を下に指定したページ数だけ移動します。 |
+| [`PageUp`](selection_pageup) | カーソル位置を上に指定したページ数だけ移動します。 |
 | [`Paste`](selection_paste) | クリップボードの中身をカーソル位置に貼り付けます。 |
 | [`PreviousBookmark`](selection_previousbookmark) | 開いている文書の前のブックマークへ移動します。 |
 | [`Replace`](selection_replace) | 指定した文字列を指定した文字列に置き換えます。 |
@@ -76,8 +76,8 @@
 | [`TagJump`](selection_tagjump) | 現在行のタグにジャンプします。 |
 | [`UnIndent`](selection_unindent) | 選択範囲の逆インデントを行います。 |
 | [`Untabify`](selection_untabify) | 選択範囲の Tab を空白に変換します。 |
-| [`WordLeft`](selection_wordleft) | カーソル位置を単語の左に移動します。 |
-| [`WordRight`](selection_wordright) | カーソル位置を単語の右に移動します。 |
+| [`WordLeft`](selection_wordleft) | カーソル位置を左に指定した単語数だけ移動します。 |
+| [`WordRight`](selection_wordright) | カーソル位置を右に指定した単語数だけ移動します。 |
 
 ## バージョン
 

@@ -18,7 +18,7 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 
 `strFind`
 
-検索する文字列を指定します。
+検索する文字列を指定します。eeExFindNumberRange を指定すると、この文字列は区間表記の数値範囲になります。
 
 `nFlags`
 

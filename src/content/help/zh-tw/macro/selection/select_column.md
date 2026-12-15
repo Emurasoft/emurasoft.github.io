@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SelectColumn( iColumn, [ [ iColumn2 ], nFlags ] );
+document.selection.SelectColumn( iColumn [, iColumn2 [, nFlags ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
+document.selection.SelectColumn iColumn [, iColumn2 [, nFlags ] ]
 ```
 
 ## 參數
@@ -26,7 +26,7 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 `nFlags`
 
-指定 0 或以下值：
+可選。指定 0 或以下值：
 
 |     |     |
 | --- | --- |
@@ -38,4 +38,4 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 ## 版本
 
-支持 EmEditor Professional 21.0 或之後的版本。
+支援 EmEditor Professional 21.0 或之後的版本。

@@ -22,7 +22,7 @@ document.selection.EndOfLine [ bExtend [, nFlags ] ]
 
 `nFlags`
 
-可选项。指定一个下列值得组合:
+可选项。指定一个下列值的组合:
 
 |     |     |
 | --- | --- |

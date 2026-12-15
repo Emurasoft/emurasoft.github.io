@@ -18,19 +18,19 @@ yPos = document.selection.GetBottomPointY( nFlags [, iSel ] )
 
 `nFlags`
 
-指定一個下列值的組合:
+指定下列值之一:
 
 |     |     |
 | --- | --- |
-| eePosView | 返回視圖中的行號。 |
-| eePosLogical | 返回邏輯行號，取決于從文檔起始位置開始的新行數。 |
+| eePosView | 返回檢視中的行號。 |
+| eePosLogical | 返回邏輯行號，取決於從文檔起始位置開始的新行數。 |
 | eePosCellLogical | 邏輯坐標中的 CSV 儲存格單位。 |
 | eePosCellView | 顯示坐標中的 CSV 儲存格單位。 |
 
 `iSel`
 
-可選項。指定選定內容的索引，以 1 為基準。如果 0 被指定或省略，會指定標準選擇。如果指定 1 或更大值，則 `nFlags` 參數必須為 eePosLogical。
+選用。指定選定內容的索引，以 1 為基準。如果 0 被指定或省略，會指定標準選擇。如果指定 1 或更大值，則 `nFlags` 參數必須為 eePosLogical。
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

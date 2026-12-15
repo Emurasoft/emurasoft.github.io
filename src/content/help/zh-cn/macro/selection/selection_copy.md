@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Copy( nFlags );
+document.selection.Copy( [ nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Copy nFlags
+document.selection.Copy [ nFlags ]
 ```
 
 ## 参数
 
 `nFlags`
 
-指定下列值之一:
+可选项。指定下列值之一:
 
 |     |     |
 | --- | --- |

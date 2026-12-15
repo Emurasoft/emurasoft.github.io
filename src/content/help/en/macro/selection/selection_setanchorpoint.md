@@ -5,8 +5,7 @@ Sets the origin point of the selection.
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SetAnchorPoint( nFlags, xPos, yPos
-);
+document.selection.SetAnchorPoint( nFlags, xPos, yPos );
 ```
 
 ### \[VBScript\]
@@ -19,7 +18,7 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 `nFlags`
 
-Specifies a combination of the following values:
+Specifies one of the following values:
 
 |     |     |
 | --- | --- |

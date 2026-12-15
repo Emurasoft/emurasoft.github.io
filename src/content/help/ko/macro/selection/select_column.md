@@ -5,13 +5,13 @@ CSV 모드에서 지정한 열을 선택합니다.
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SelectColumn( iColumn, [ [ iColumn2 ], nFlags ] );
+document.selection.SelectColumn( iColumn [, iColumn2 [, nFlags ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
+document.selection.SelectColumn iColumn [, iColumn2 [, nFlags ] ]
 ```
 
 ## 매개 변수
@@ -26,7 +26,7 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 `nFlags`
 
-0 또는 다음 값을 지정합니다.
+선택 사항입니다. 0 또는 다음 값을 지정합니다.
 
 |     |     |
 | --- | --- |

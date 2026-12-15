@@ -5,8 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SetAnchorPoint( nFlags, xPos, yPos
-);
+document.selection.SetAnchorPoint( nFlags, xPos, yPos );
 ```
 
 ### \[VBScript\]
@@ -19,7 +18,7 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 `nFlags`
 
-다음 값의 조합을 지정합니다.
+다음 값 중 하나를 지정합니다.
 
 |     |     |
 | --- | --- |

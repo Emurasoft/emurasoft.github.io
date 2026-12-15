@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Paste( nFlags );
+document.selection.Paste( [ nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Paste nFlags
+document.selection.Paste [ nFlags ]
 ```
 
 ## 參數
 
 `nFlags`
 
-指定一個下列值的組合:
+選用。指定一個下列值的組合:
 
 |     |     |
 | --- | --- |
@@ -29,4 +29,4 @@ document.selection.Paste nFlags
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

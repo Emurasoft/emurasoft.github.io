@@ -5,27 +5,27 @@ Inserts the Clipboard contents at the cursor.
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Paste( nFlags );
+document.selection.Paste( [ nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Paste nFlags
+document.selection.Paste [ nFlags ]
 ```
 
 ## Parameters
 
 `nFlags`
 
-Specifies a combination of the following values:
+Optional. Specifies a combination of the following values:
 
 |     |     |
 | --- | --- |
 | eeCopyUnicode | Pastes as Unicode (default). |
 | eeCopyQuotes | Pastes in quotes. |
 | eeCopyNL | Pastes with newline characters. |
-| eeCopySystemDefault | Pastes as the [system default encoding](../../glossary/index). Cannot be combined with other values. |
+| eeCopySystemDefault | Pastes as the [system default encoding](../../glossary/systemdefaultencoding). Cannot be combined with other values. |
 
 ## Version
 

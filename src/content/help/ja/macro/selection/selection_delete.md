@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Delete( [[ nCount ], bComplete ] );
+document.selection.Delete( [ nCount [, bComplete ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Delete [[ nCount ], bComplete ]
+document.selection.Delete [ nCount [, bComplete ] ]
 ```
 
 ## 引数

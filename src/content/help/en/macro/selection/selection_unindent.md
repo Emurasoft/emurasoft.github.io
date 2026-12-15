@@ -21,7 +21,7 @@ document.selection.UnIndent [ nCount ]
 
 Optional. Specifies the number of indentation
 levels. The default is 1. If
-negative, the method acts like the [**Indent**Method](selection_indent). If 0, the method acts like 1.
+negative, the method acts like the [**Indent** Method](selection_indent). If 0, the method acts like 1.
 
 ## Version
 

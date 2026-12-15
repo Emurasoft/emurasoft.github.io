@@ -18,8 +18,7 @@ document.selection.ChangeWidth nFlags [, szChars ]
 
 `nFlags`
 
-指定一個下列值的組合: eeWidthFullWidth 不能
-和 eeWidthHalfWidth 一起使用。
+指定一個下列值的組合: eeWidthFullWidth 不能和 eeWidthHalfWidth 一起使用。
 
 |     |     |
 | --- | --- |
@@ -31,7 +30,7 @@ document.selection.ChangeWidth nFlags [, szChars ]
 | eeWidthSpaces | 轉換空白。 |
 | eeWidthKanaMarks | 轉換假名標記。 |
 | eeWidthAllTypes | 轉換所有適用的字元。 |
-| eeWidthCustom | szChars 參數指定應轉換哪些單個字元。如果指定了此值，則還必須指定 szChars 參數，並忽略 FLAG\_CONVERT\_KATA，FLAG\_CONVERT\_ALPHANUMERIC，FLAG\_CONVERT\_MARK，FLAG\_CONVERT\_SPACE，FLAG\_CONVERT\_KANA\_MARK 的值。 |
+| eeWidthCustom | szChars 參數指定應轉換哪些單個字元。如果指定了此值，則還必須指定 szChars 參數，並忽略 eeWidthKatakana，eeWidthAlphanumeric，eeWidthMarks，eeWidthSpaces，eeWidthKanaMarks 的值。 |
 | eeWidthJapaneseYen | 將 U+005C（反斜線）轉換為 U+FFE5（全形日幣標記），反之亦然。 |
 | eeWidthKoreanWon | 將 U+005C（反斜線）轉換為 U+FFE6（全形韓幣標記），反之亦然。 |
 | eeWidthRightSingleQuotation | 將 U+0027（縮寫符號）轉換為 U+2019（右單引號），反之亦然。 |
@@ -43,4 +42,4 @@ document.selection.ChangeWidth nFlags [, szChars ]
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

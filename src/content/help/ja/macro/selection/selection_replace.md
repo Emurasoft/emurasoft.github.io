@@ -18,7 +18,7 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 
 `strFind`
 
-検索する文字列を指定します。
+検索する文字列を指定します。eeExFindNumberRange を指定すると、この文字列は区間表記の数値範囲になります。
 
 `strReplace`
 
@@ -31,7 +31,7 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 |     |     |
 | --- | --- |
 | eeFindAround | 文末まで検索したら文頭に移動し、文頭まで検索したら文末に移動します。 |
-| eeFindExtract | nExFlags に eeExFindInsertColumn が指定されていない場合、正規表現を使用して一致するすべての文字列を検索して抽出し、置換表現で置換します。nFlags に eeFindReplaceRegExp を指定する必要があり、置換表現は空にすることができません。eeFindOutput と組み合わせて指定することができます。<br>nExFlags に eeExFindInsertColumn を指定する場合は、CSV 文書がアクティブで、1列以上の列が選択されている必要があります。さらに、nFlags に eeFindReplaceRegExp が指定されていない場合、一致した文字列によって新しい CSV 列を作成し、元の列は変更されません。nFlags に eeFindReplaceRegExp が指定されている場合、置換表現によって新しい CSV 列を作成し、元の列は変更されません。 |
+| eeFindExtract | 一致した文字列を `strReplace` で置換した結果を抽出します。`nExFlags` に eeExFindInsertColumn を指定しない場合、結果は新規文書に抽出されます。この場合、 `strFind` には正規表現または数値範囲を使用する必要があり、 `strReplace` は空にできません。<br>`nExFlags` に eeExFindInsertColumn を指定した場合、結果は新しい列に挿入されます。この場合、CSV 文書がアクティブで、1 列以上の列が選択されている必要があります。 `strFind` に正規表現も数値範囲も使用しない場合、 `strReplace` は空である必要があり、新しい列には一致した文字列が挿入されます。 |
 | eeFindMatchDotNL | 正規表現「.」が改行コードに一致することができます。 |
 | eeFindOutput | 抽出結果の一覧をアウトプット バーに表示します。eeFindExtract と一緒に指定する必要があります。 |
 | eeFindReplaceCase | 大文字と小文字を区別して検索します。 |
@@ -66,8 +66,7 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 
 ## 戻り値
 
-eeReplaceAll を指定すると、置換した文字列の数を返します。eeReplaceAll を指定しない場合、文字列が見つかった場合は 1
-を返し、見つからない場合は 0 を返します。
+eeReplaceAll または eeFindExtract を指定すると、置換した文字列の数を返します。それ以外の場合、文字列が見つかった場合は 1 を返し、見つからない場合は 0 を返します。
 
 ## バージョン
 

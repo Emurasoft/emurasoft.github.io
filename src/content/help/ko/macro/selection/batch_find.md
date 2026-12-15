@@ -42,7 +42,6 @@ nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 | eeFindReplaceOpenDoc | 같은 프레임 창에 열려 있는 모든 문서를 검색합니다. |
 | eeFindReplaceQuiet | 문자열을 찾지 못한 경우 상태 표시줄에 메시지를 표시하지 않습니다. |
 | eeFindReplaceSelOnly | 선택 영역에서만 검색합니다. |
-| eeFindSaveHistory | 반복 검색을 위해 검색한 문자열을 저장합니다. |
 | eeFindSelectAll | 일치하는 모든 문자열을 선택합니다. |
 
 `nExFlags`

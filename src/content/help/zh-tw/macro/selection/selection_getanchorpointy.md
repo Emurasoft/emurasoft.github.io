@@ -18,15 +18,15 @@ yPos = document.selection.GetAnchorPointY( nFlags )
 
 `nFlags`
 
-指定一個下列值的組合:
+指定下列值之一:
 
 |     |     |
 | --- | --- |
-| eePosView | 返回視圖中的行號。 |
-| eePosLogical | 返回邏輯行號，取決于從文檔起始位置開始的新行數。 |
+| eePosView | 返回檢視中的行號。 |
+| eePosLogical | 返回邏輯行號，取決於從文檔起始位置開始的新行數。 |
 | eePosCellLogical | 邏輯坐標中的 CSV 儲存格單位。 |
 | eePosCellView | 顯示坐標中的 CSV 儲存格單位。 |
 
 ## 版本
 
-支持 EmEditor 4.03 或之後的版本。
+支援 EmEditor 4.03 或之後的版本。

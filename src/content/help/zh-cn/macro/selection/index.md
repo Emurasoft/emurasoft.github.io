@@ -2,7 +2,7 @@
 
 ## 属性
 
-|     |     |
+| 属性 | 说明 |
 | --- | --- |
 | [`Average`](average) | 获取所选内容中包含的数字的平均值。 |
 | [`Count`](selection_count) | 获取在当前文档中所选取的数目。 |
@@ -16,7 +16,7 @@
 
 ## 方法
 
-|     |     |
+| 方法 | 说明 |
 | --- | --- |
 | [`BatchFind`](batch_find) | 搜索多个字符串。 |
 | [`BatchReplace`](batch_replace) | 替换多个字符串。 |

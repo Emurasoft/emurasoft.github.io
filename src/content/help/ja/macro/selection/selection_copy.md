@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Copy( nFlags );
+document.selection.Copy( [ nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Copy nFlags
+document.selection.Copy [ nFlags ]
 ```
 
 ## 引数
 
 `nFlags`
 
-次の値のいずれかを指定します。
+省略可能。次の値のいずれかを指定します。
 
 |     |     |
 | --- | --- |

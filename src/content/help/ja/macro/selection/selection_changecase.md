@@ -18,7 +18,7 @@ document.selection.ChangeCase nFlags
 
 `nFlags`
 
-次の中から選択して指定ます。
+次の中から選択して指定します。
 
 |     |     |
 | --- | --- |

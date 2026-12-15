@@ -31,7 +31,7 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 |     |     |
 | --- | --- |
 | eeFindAround | 到达文档末尾时，移至文档开头再搜索。 |
-| eeFindExtract | 如果在 `nExFlags` 中未指定 eeExFindInsertColumn，则此方法使用正则表达式将查找结果提取到新文档中。eeFindReplaceRegExp 必须在 nFlags 中指定，并且 `strReplace` 不能为空。<br>如果在 `nExFlags` 中指定 eeExFindInsertColumn，则 CSV 文档必须处于活动状态，并且一个 或更多列必须被选择。此外，如果在 `nFlags` 中未指定 eeFindReplaceRegExp，则该方法将插入具有匹配字符串的新列。如果在 `nFlags` 中指定了 eeFindReplaceRegExp，则该方法将使用正则表达式插入带有替换表达式的新列。 |
+| eeFindExtract | 提取匹配的字符串，并将其替换为 `strReplace`。如果在 `nExFlags` 中未指定 eeExFindInsertColumn，则将结果提取到新文档中。此时，`strFind` 必须使用正则表达式或数字范围，并且 `strReplace` 不能为空。<br>如果在 `nExFlags` 中指定 eeExFindInsertColumn，则将结果插入为新列。此时，CSV 文档必须处于活动状态，并且必须选择一列或多列。如果 `strFind` 不使用正则表达式或数字范围，则 `strReplace` 必须为空，新列将包含匹配的字符串。 |
 | eeFindMatchDotNL | 正则表达式 "." 匹配换行符。 |
 | eeFindOutput | 将提取结果显示为输出栏中的列表。必须与 eeFindExtract 结合使用。 |
 | eeFindReplaceCase | 大小写需符合。 |
@@ -59,14 +59,14 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 | eeExFindLookaround | 只在选区内进行正则表达式搜索时用前后断言。 |
 | eeExFindNoOverlap | 查找下一个或上一个匹配项时，不匹配重叠字符串。 |
 | eeExFindNumberRange | 匹配 [数字范围表达式](../../howto/search/number_range_syntax)。此标志不能与 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 合用。 |
-| eeExFindRegexBoost | 把 Boost.Regex 作为正则表达式引擎。不能与 eeExFindRegexOnigmo 或 eeExFindRegexOnigmoPerl 联用。 |
+| eeExFindRegexBoost | 把 Boost.Regex 作为正则表达式引擎。 |
 | eeExFindRegexOnigmo | 把 Onigmo 作为正则表达式引擎，Ruby 语法。 |
 | eeExFindRegexOnigmoPerl | 使用 Onigmo 作为正则表达式引擎，Perl 语法。 |
 | eeExFindSeparateCRLF | 区分 CR 和 LF。 |
 
 ## 返回值
 
-如果指定 eeReplaceAll，返回被替换的字符串数。否则，返回 1 如果找到，或 0 如果没有找到。
+如果指定 eeReplaceAll 或 eeFindExtract，则返回被替换的字符串数。否则，如果找到字符串，返回 1；如果没有找到，返回 0。
 
 ## 版本
 

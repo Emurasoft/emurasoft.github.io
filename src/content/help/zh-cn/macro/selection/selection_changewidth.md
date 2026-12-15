@@ -18,8 +18,7 @@ document.selection.ChangeWidth nFlags [, szChars ]
 
 `nFlags`
 
-指定一个下列值的组合: eeWidthFullWidth 不能
-和 eeWidthHalfWidth 一起使用。
+指定一个下列值的组合: eeWidthFullWidth 不能和 eeWidthHalfWidth 一起使用。
 
 |     |     |
 | --- | --- |
@@ -31,7 +30,7 @@ document.selection.ChangeWidth nFlags [, szChars ]
 | eeWidthSpaces | 转换空格。 |
 | eeWidthKanaMarks | 转换假名标记。 |
 | eeWidthAllTypes | 转换所有适用的字符。 |
-| eeWidthCustom | szChars 参数指定应转换哪些单个字符。如果指定了此值，则还必须指定 szChars 参数，并忽略 FLAG\_CONVERT\_KATA，FLAG\_CONVERT\_ALPHANUMERIC，FLAG\_CONVERT\_MARK，FLAG\_CONVERT\_SPACE，FLAG\_CONVERT\_KANA\_MARK 的值。 |
+| eeWidthCustom | szChars 参数指定应转换哪些单个字符。如果指定了此值，则还必须指定 szChars 参数，并忽略 eeWidthKatakana，eeWidthAlphanumeric，eeWidthMarks，eeWidthSpaces，eeWidthKanaMarks 的值。 |
 | eeWidthJapaneseYen | 将 U+005C（反斜线号）转换为 U+FFE5（全角日元标记），反之亦然。 |
 | eeWidthKoreanWon | 将 U+005C（反斜线号）转换为 U+FFE6（全角韩元标记），反之亦然。 |
 | eeWidthRightSingleQuotation | 将 U+0027（撇号）转换为 U+2019（右单引号），反之亦然。 |

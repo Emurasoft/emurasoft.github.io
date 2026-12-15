@@ -18,12 +18,12 @@ document.selection.InsertDate nFlags
 
 `nFlags`
 
-指定一個下列值的組合:
+指定下列值之一:
 
 |     |     |
 | --- | --- |
-| eeDateTimeDate | 指定時間，后跟一個空白，然后日期。 |
-| eeDateDateTime | 指定日期，后跟一個空白，然后時間。 |
+| eeDateTimeDate | 指定時間，後跟一個空白，然後日期。 |
+| eeDateDateTime | 指定日期，後跟一個空白，然後時間。 |
 
 ## 備註
 
@@ -31,4 +31,4 @@ document.selection.InsertDate nFlags
 
 ## 版本
 
-支持 EmEditor 4.00 或之後的版本。
+支援 EmEditor 4.00 或之後的版本。

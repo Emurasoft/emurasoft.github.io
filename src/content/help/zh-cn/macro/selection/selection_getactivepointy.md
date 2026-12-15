@@ -18,7 +18,7 @@ yPos = document.selection.GetActivePointY( nFlags [, iSel ] )
 
 `nFlags`
 
-指定一个下列值的组合:
+指定下列值之一:
 
 |     |     |
 | --- | --- |
@@ -34,3 +34,7 @@ yPos = document.selection.GetActivePointY( nFlags [, iSel ] )
 `iSel`
 
 可选项。指定选定内容的索引，以 1 为基准。如果指定 0 或省略，会指定标准选择。如果指定 1 或更大值，则 `nFlags` 参数必须为 eePosLogical。
+
+## 版本
+
+支持 EmEditor 4.00 或之后的版本。

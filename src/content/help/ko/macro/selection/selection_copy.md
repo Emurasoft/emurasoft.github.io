@@ -5,20 +5,20 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Copy( nFlags );
+document.selection.Copy( [ nFlags ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Copy nFlags
+document.selection.Copy [ nFlags ]
 ```
 
 ## 매개 변수
 
 `nFlags`
 
-다음 값 중 하나를 지정합니다.
+선택 사항입니다. 다음 값 중 하나를 지정합니다.
 
 |     |     |
 | --- | --- |

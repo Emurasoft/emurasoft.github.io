@@ -1,6 +1,6 @@
 # LineOpen Method (Selection Object)
 
-Inserts a empty line between two lines.
+Inserts an empty line between two lines.
 
 ### \[JavaScript\]
 

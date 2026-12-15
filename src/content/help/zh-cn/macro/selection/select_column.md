@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SelectColumn( iColumn, [ [ iColumn2 ], nFlags ] );
+document.selection.SelectColumn( iColumn [, iColumn2 [, nFlags ] ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
+document.selection.SelectColumn iColumn [, iColumn2 [, nFlags ] ]
 ```
 
 ## 参数
@@ -26,7 +26,7 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 `nFlags`
 
-指定 0 或下列值：
+可选。指定 0 或下列值：
 
 |     |     |
 | --- | --- |

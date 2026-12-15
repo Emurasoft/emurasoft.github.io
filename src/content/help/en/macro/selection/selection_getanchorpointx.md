@@ -18,14 +18,14 @@ xPos = document.selection.GetAnchorPointX( nFlags )
 
 `nFlags`
 
-Specifies a combination of the following values:
+Specifies one of the following values:
 
 |     |     |
 | --- | --- |
 | eePosView | Returns the column position. |
 | eePosLogical | Returns the number of characters from the previous newline characters (or the start of the document if the first line). |
 | eePosLogicalA | Same as eePosLogical but counts a full-width character as 2. |
-| eePosCell | CSV cell unit |
+| eePosCell | CSV cell unit. |
 
 ## Version
 

@@ -5,8 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SetAnchorPoint( nFlags, xPos, yPos
-);
+document.selection.SetAnchorPoint( nFlags, xPos, yPos );
 ```
 
 ### \[VBScript\]
@@ -19,7 +18,7 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 `nFlags`
 
-指定一个下列值的组合:
+指定下列值之一:
 
 |     |     |
 | --- | --- |

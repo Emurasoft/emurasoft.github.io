@@ -5,8 +5,7 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SetAnchorPoint( nFlags, xPos, yPos
-);
+document.selection.SetAnchorPoint( nFlags, xPos, yPos );
 ```
 
 ### \[VBScript\]
@@ -19,7 +18,7 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 `nFlags`
 
-次の値の組み合わせを指定します。
+次の値のいずれかを指定します。
 
 |     |     |
 | --- | --- |
@@ -31,11 +30,11 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 `xPos`
 
-カーソル位置の現在桁を 1 で始まる整数で指定します。
+選択範囲の開始位置の桁を 1 で始まる整数で指定します。
 
 `yPos`
 
-カーソル位置の現在行を 1 で始まる整数で指定します。
+選択範囲の開始位置の行を 1 で始まる整数で指定します。
 
 ## バージョン
 

@@ -31,7 +31,7 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 |     |     |
 | --- | --- |
 | eeFindAround | 문서의 끝에 도달하면 문서의 처음으로 이동합니다. |
-| eeFindExtract | `nExFlags`에 eeExFindInsertColumn을 지정하지 않으면 이 메서드는 정규식을 사용하여 찾기 결과를 새 문서로 추출합니다. nFlags에 eeFindReplaceRegExp를 지정해야 하며 `strReplace`는 비어 있으면 안 됩니다.<br>`nExFlags`에 eeExFindInsertColumn을 지정하면 CSV 문서가 활성 상태여야 하고 하나 이상의 열이 선택되어 있어야 합니다. 또한 `nFlags`에 eeFindReplaceRegExp를 지정하지 않으면 메서드는 일치하는 문자열로 새 열을 삽입합니다. `nFlags`에 eeFindReplaceRegExp를 지정하면 메서드는 정규식을 사용한 바꾸기 식으로 새 열을 삽입합니다. |
+| eeFindExtract | 일치하는 문자열을 `strReplace`로 바꾼 결과를 추출합니다. `nExFlags`에 eeExFindInsertColumn을 지정하지 않으면 결과가 새 문서로 추출됩니다. 이 경우 `strFind`에 정규식 또는 숫자 범위를 사용해야 하며 `strReplace`는 비어 있으면 안 됩니다.<br>`nExFlags`에 eeExFindInsertColumn을 지정하면 결과가 새 열로 삽입됩니다. 이 경우 CSV 문서가 활성 상태여야 하고 하나 이상의 열이 선택되어 있어야 합니다. `strFind`에 정규식이나 숫자 범위를 사용하지 않으면 `strReplace`는 비어 있어야 하며, 새 열에는 일치하는 문자열이 들어갑니다. |
 | eeFindMatchDotNL | 정규식 "."이 개행 문자와 일치할 수 있습니다. |
 | eeFindOutput | 추출 결과를 출력 모음에 목록으로 표시합니다. eeFindExtract와 함께 사용해야 합니다. |
 | eeFindReplaceCase | 대/소문자를 구분합니다. |
@@ -59,7 +59,7 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 | eeExFindLookaround | 선택 영역만 대상으로 하는 정규식 검색에서 선택 영역 바깥을 둘러봅니다(lookaround). |
 | eeExFindNoOverlap | 다음 또는 이전 일치 항목을 찾을 때 겹치는 문자열과 일치시키지 않습니다. |
 | eeExFindNumberRange | [숫자 범위 식](../../howto/search/number_range_syntax)을 일치시킵니다. 이 플래그는 eeFindReplaceEscSeq 또는 eeFindReplaceRegExp와 함께 사용할 수 없습니다. |
-| eeExFindRegexBoost | 정규식 엔진으로 Boost.Regex를 사용합니다. eeExFindRegexOnigmo와 함께 사용할 수 없습니다. |
+| eeExFindRegexBoost | 정규식 엔진으로 Boost.Regex를 사용합니다. |
 | eeExFindRegexOnigmo | 정규식 엔진으로 Onigmo를 사용하며 Ruby 구문을 사용합니다. |
 | eeExFindRegexOnigmoPerl | 정규식 엔진으로 Onigmo를 사용하며 Perl 구문을 사용합니다. |
 | eeExFindSeparateCRLF | CR과 LF를 별도로 취급합니다. |
