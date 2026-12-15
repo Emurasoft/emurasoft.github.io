@@ -23,6 +23,7 @@ Click this button to show the list of available commands.
 | **Use editor font** | When this is checked, the **Find** drop-down list box uses the same font as the editor. |
 | **Auto Highlight** | When this is checked, matched strings are highlighted automatically as you type in the **Find** drop-down list box. Highlighting will be disabled when you close this dialog box. This option also affects the **Find** toolbar. |
 | **Select from Batch List** | Selects a string to search for from the batch list. |
+| **Fuzzy Matching Options...** | Opens the [**Fuzzy Matching Options** dialog box](../fuzzy_options/index). This command is displayed only in the menu for the **Find** drop-down list box, and only when **Fuzzy matching** is selected and neither **Regular expressions** nor **Number range** is selected. |
 
 The commands also include the list of available escape sequences or regular expressions. Selecting an item from the list will insert the selected item into the text box next to the button.
 
@@ -131,7 +132,13 @@ Click this button to display the [**Advanced** dialog box](../advanced/index).
 
 ## Add to Batch button
 
-Adds the current settings to the batch list.
+Adds the current settings to the batch list. Click the ▼ button to show the menu.
+
+## ▼ button
+
+|     |     |
+| --- | --- |
+| **Add a Linked File...** | Selects a file that contains multiple find strings separated by newlines. This is similar to **Import**, but a linked file only contains find strings. A linked file also uses less memory, because the file is shown as one entry in the Find list box. |
 
 ## Batch >> button
 

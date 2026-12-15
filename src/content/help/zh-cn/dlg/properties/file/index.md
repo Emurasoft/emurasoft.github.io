@@ -67,7 +67,7 @@
 
 ## “要检测的 CSV 文件”列表框
 
-当 EmEditor 打开一个文件时，检测 CSV 格式检查器。CSV 格式能在 **自定义** 对话框中的 [**CSV** 页面](../../customize/csv/index) 上被定义。
+当 EmEditor 打开一个文件时，会检测在这里勾选的 CSV 格式。CSV 格式能在 **自定义** 对话框中的 [**CSV 格式** 页面](../../customize/csv/index) 上被定义。
 
 为了被检测到，CSV 文件必须至少有两行，并且文件中的每行有相同数目的分隔符。
 
@@ -110,7 +110,7 @@
 
 [**新建文件详细信息**对话框](new_details/index)（选择 **「新建文件」** 按钮）
 
-[**保存详细信息**对话框](save_details/index)（选择 **「保存中」** 按钮）
+[**保存详细信息**对话框](save_details/index)（选择 **「保存」** 按钮）
 
 ```{toctree}
 :maxdepth: 1

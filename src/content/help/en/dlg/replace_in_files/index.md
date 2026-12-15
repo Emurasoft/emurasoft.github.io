@@ -22,6 +22,7 @@ Click this button to show the list of available commands.
 | **Use editor font** | When this is checked, the **Find**/**Replace** drop-down list boxes uses the same font as the editor. |
 | **Select from Batch List** | Selects a string to search for from the batch list. |
 | **Swap Find and Replace strings** | Swaps Find and Replace strings. |
+| **Fuzzy Matching Options...** | Opens the [**Fuzzy Matching Options** dialog box](../fuzzy_options/index). This command is displayed only in the menu for the **Find** drop-down list box, and only when **Fuzzy matching** is selected and neither **Regular expressions** nor **Number range** is selected. |
 
 The commands also include the list of available escape sequences or regular expressions. Selecting an item from the list will insert the selected item into the text box next to the button.
 
@@ -93,7 +94,7 @@ Closes the dialog box when EmEditor finishes searching or replacing.
 
 ## Keep modified files open checkbox
 
-If this box is checked, changes to files will not be made immediately; all files that have had changes made will be left open. Thus you can save the changes after you verify them. After you replace in files with this option checked, you can select the [**Save and** **Close All** command](../../cmd/file/save_exit_all) if you are satisfied with the changes, or select the [**Close All without Saving** command](../../cmd/file/quit_all) if you wish to undo the changes. If this box is not checked, the maximum number of files to be replaced is limited to 32.
+If this box is checked, changes to files will not be made immediately; all files that have had changes made will be left open. Thus you can save the changes after you verify them. After you replace in files with this option checked, you can select the [**Save and** **Close All** command](../../cmd/file/save_exit_all) if you are satisfied with the changes, or select the [**Close All without Saving** command](../../cmd/file/quit_all) if you wish to undo the changes.
 
 If this box is not checked, you will not be able to undo the changes. It is
 recommended that you make backups before you replace in files.

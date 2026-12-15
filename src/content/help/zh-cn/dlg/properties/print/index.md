@@ -55,9 +55,9 @@
 
 用下列标记在页面底部打印文档信息。
 
-## \> button
+## 「>」按钮
 
-Use this button to select from a list of predefined marks.
+使用该按钮从预定义的标记列表中选择。
 
 |     |     |
 | --- | --- |
@@ -69,6 +69,8 @@ Use this button to select from a list of predefined marks.
 | &t | 时间 |
 | &c | 居中对齐 |
 | &r | 右对齐 |
+| &e | 上次修改日期 |
+| &u | 上次修改时间 |
 
 ## 「页面设置」按钮
 

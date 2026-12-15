@@ -52,6 +52,10 @@
 
 顯示 [**與 EmEditor 關聯** 對話方塊](../../dlg/file_associate/index)，讓使用者可以指定要與 EmEditor 相關聯的檔案副檔名。
 
+## 「重設」按鈕
+
+重設為預設設定。
+
 下面的對話方塊同樣能夠通過該對話方塊訪問。
 
 [**與 EmEditor 關聯**對話方塊](../../dlg/file_associate/index) (選擇 **「關聯到 EmEditor」** 按鈕)

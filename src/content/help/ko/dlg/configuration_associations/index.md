@@ -52,6 +52,10 @@
 
 EmEditor와 연결할 파일 확장자를 지정할 수 있는 [**EmEditor와 연결** 대화 상자](../../dlg/file_associate/index)를 표시합니다.
 
+## 초기화 버튼
+
+기본 설정으로 초기화합니다.
+
 이 대화 상자를 통해 다음 대화 상자도 사용할 수 있습니다.
 
 [**EmEditor와 연결** 대화 상자](../../dlg/file_associate/index) (**EmEditor와 연결** 버튼 선택)

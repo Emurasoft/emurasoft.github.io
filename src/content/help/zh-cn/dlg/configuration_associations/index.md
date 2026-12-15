@@ -52,6 +52,10 @@
 
 显示 [**与 EmEditor 关联** 对话框](../../dlg/file_associate/index)，让用户可以指定要与 EmEditor 相关联的文件扩展名。
 
+## 「重置」按钮
+
+重置为默认设定。
+
 下面的对话框同样能够通过该对话框访问。
 
 [**与 EmEditor 关联**对话框](../../dlg/file_associate/index)（选择 **「与 EmEditor 关联」** 按钮）

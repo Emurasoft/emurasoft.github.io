@@ -67,7 +67,7 @@ HTML 파일에서 "charset=...", XML 파일에서 "encoding=...", Python 및 Rub
 
 ## 감지할 CSV 파일 목록 상자
 
-여기에서 선택한 CSV 형식은 EmEditor가 파일을 열 때 감지됩니다. CSV 형식은 **사용자 지정** 대화 상자의 [**CSV** 페이지](../../customize/csv/index)에서 정의할 수 있습니다.
+여기에서 선택한 CSV 형식은 EmEditor가 파일을 열 때 감지됩니다. CSV 형식은 **사용자 지정** 대화 상자의 [**CSV 형식** 페이지](../../customize/csv/index)에서 정의할 수 있습니다.
 
 감지되려면 CSV 파일이 최소 두 줄 이상이어야 하며, 파일의 각 줄에 같은 수의 구분 기호가 사용되어야 합니다.
 

@@ -21,6 +21,7 @@ Click this button to show the list of available commands.
 | **Multiline** | Toggles between singleline and multiline of the drop-down list box. |
 | **Use editor font** | When this is checked, the **Find** drop-down list box uses the same font as the editor. |
 | **Select from Batch List** | Selects a string to search for from the batch list. |
+| **Fuzzy Matching Options...** | Opens the [**Fuzzy Matching Options** dialog box](../fuzzy_options/index). This command is displayed only in the menu for the **Find** drop-down list box, and only when **Fuzzy matching** is selected and neither **Regular expressions** nor **Number range** is selected. |
 
 The commands also include the list of available escape sequences or regular expressions. Selecting an item from the list will insert the selected item into the text box next to the button.
 

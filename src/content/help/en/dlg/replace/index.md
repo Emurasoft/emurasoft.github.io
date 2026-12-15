@@ -27,6 +27,7 @@ Click this button to show the list of available commands.
 | **Select from Batch List** | Selects a string to search for from the batch list. |
 | **Swap Find and Replace strings** | Swaps Find and Replace strings. |
 | **Synchronize with Find** | Remembers Find and Replace with strings as a pair, and automatically updates the Replace with string when the Find string is changed. |
+| **Fuzzy Matching Options...** | Opens the [**Fuzzy Matching Options** dialog box](../fuzzy_options/index). This command is displayed only in the menu for the **Find** drop-down list box, and only when **Fuzzy matching** is selected and neither **Regular expressions** nor **Number range** is selected. |
 
 The commands also include the list of available escape sequences or regular expressions. Selecting an item from the list will insert the selected item into the text box next to the button.
 
@@ -130,7 +131,13 @@ Click this button to close the dialog box.
 
 ## Add to Batch button
 
-Adds the current settings to the batch list.
+Adds the current settings to the batch list. Click the ▼ button to show the menu.
+
+## ▼ button
+
+|     |     |
+| --- | --- |
+| **Add a Linked File...** | Selects a TSV file that contains multiple find and replace strings separated by newlines. This is similar to **Import**, but a linked file only contains find and replace strings. A linked file also uses less memory, because the file is shown as one entry in the Replace list box. Each line of a linked file contains the find string, a tab, and the replace string. |
 
 ## Batch >> button
 

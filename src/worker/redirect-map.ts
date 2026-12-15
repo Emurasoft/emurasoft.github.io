@@ -9404,7 +9404,6 @@ export const LEGACY_REDIRECTS: Readonly<Record<string, string>> = {
 	"/zh-tw/dlg_customize_workspace_index.html": "https://help.emeditor.com/zh-tw/dlg/customize/workspace/",
 	"/zh-tw/dlg_delete_duplicate_advanced_index.html": "https://help.emeditor.com/zh-tw/dlg/delete_duplicate_advanced/",
 	"/zh-tw/dlg_detect_result_index.html": "https://help.emeditor.com/zh-tw/dlg/detect_result/",
-	"/zh-tw/dlg_enter_maintenance_index.html": "https://help.emeditor.com/zh-tw/dlg/enter_maintenance/",
 	"/zh-tw/dlg_extract_columns_index.html": "https://help.emeditor.com/zh-tw/dlg/extract_columns/",
 	"/zh-tw/dlg_extract_frequent_index.html": "https://help.emeditor.com/zh-tw/dlg/extract_frequent/",
 	"/zh-tw/dlg_extract_options_index.html": "https://help.emeditor.com/zh-tw/dlg/extract_options/",

@@ -67,7 +67,7 @@
 
 ## 「要偵測的 CSV 檔案」清單方塊
 
-當 EmEditor 打開一個檔案時，偵測 CSV 格式檢查器。CSV 格式能在 **自訂** 對話方塊中的 [**CSV** 頁面](../../customize/csv/index) 上被定義。
+當 EmEditor 打開一個檔案時，會偵測在這裡勾選的 CSV 格式。CSV 格式能在 **自訂** 對話方塊中的 [**CSV 格式** 頁面](../../customize/csv/index) 上被定義。
 
 為了被偵測到，CSV 檔案必須至少有兩行，并且檔案中的每行有相同數目的分隔符。
 
@@ -110,7 +110,7 @@
 
 [**新增檔案詳細信息**對話方塊](new_details/index) (選擇 **「新增檔案」** 按鈕)
 
-[**儲存詳細信息**對話方塊](save_details/index) (選擇 **「儲存中」** 按鈕)
+[**儲存詳細信息**對話方塊](save_details/index) (選擇 **「儲存」** 按鈕)
 
 ```{toctree}
 :maxdepth: 1

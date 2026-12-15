@@ -62,7 +62,6 @@ macro_customize/index
 about/index
 regist/index
 opening/index
-enter_maintenance/index
 registration_info/index
 filter_propsheet/index
 ```

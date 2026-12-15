@@ -101727,7 +101727,7 @@
     "targetRaw": "https://help.emeditor.com/zh-tw/dlg/enter_maintenance/index.html",
     "target": "https://help.emeditor.com/zh-tw/dlg/enter_maintenance/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "zh-tw",

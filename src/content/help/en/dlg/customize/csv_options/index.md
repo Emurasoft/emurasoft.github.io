@@ -20,7 +20,7 @@ If this is checked, separator positions can be adjusted only in the visible line
 
 ## Double-click to select a cell checkbox
 
-If this is checked, double-clicking on a cell will allow you to edit the selected cell.
+If this is checked, double-clicking a cell will select the entire cell.
 
 ## Switch to cell selection mode automatically checkbox
 
