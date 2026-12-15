@@ -111,14 +111,14 @@ EmEditor MCP takes several measures to ensure only authorized connections are ma
 The AI app makes an MCP connection to `emeditor-mcp.exe`, which is a shim. The shim then connects to `EmEditor.exe` through a named pipe on Windows, or a Unix socket on a Mac.
 
 ```text
-┌──────────┐    MCP (stdio)    ┌──────────────────┐   named pipe   ┌──────────────┐
-│  AI app  │ ◀───────────────▶ │ emeditor-mcp.exe │ ◀────────────▶ │ EmEditor.exe │
-└──────────┘                   │      (shim)      │                └──────────────┘
-                               └──────────────────┘
++----------+    MCP (stdio)    +------------------+   named pipe   +--------------+
+|  AI app  | <---------------> | emeditor-mcp.exe | <------------> | EmEditor.exe |
++----------+                   |      (shim)      |                +--------------+
+                               +------------------+
 ```
 
 - The MCP connection to EmEditor is local via STDIO, not over the internet.
-- The MCP server and EmEditor verify each other's digital signature, so each side accepts only an official Emurasoft program.
+- The MCP server and EmEditor verify each other's digital signatures.
 - On Windows, the named pipe between them is set to EmEditor's integrity level, so an MCP server running with normal permissions cannot connect to EmEditor running as administrator. If EmEditor runs as administrator, the AI app and the MCP server must also run as administrator.
 - On a Mac, the connection uses a Unix socket that only your user account can open, and both sides check that the other runs as the same user. An MCP server running with normal permissions cannot connect to EmEditor running as root.
 - Each tool carries an annotation that indicates whether it is read-only or may modify your document, so your AI app is aware about which tools only read and which ones can modify files.
