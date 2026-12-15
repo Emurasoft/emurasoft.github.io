@@ -17,7 +17,3 @@ lParam = (LPARAM) 0;
 ## 반환 값
 
 반환 값은 사용되지 않습니다.
-
-## 버전
-
-EmEditor Professional 버전 6.00 이상에서 지원됩니다.

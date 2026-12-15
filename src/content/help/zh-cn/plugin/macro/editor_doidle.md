@@ -19,7 +19,3 @@ void Editor_DoIdle( HWND hwnd, BOOL bResetTab );
 ## 返回值
 
 不使用返回值。
-
-## 支持版本
-
-支持 EmEditor 5.00 或之后的版本。

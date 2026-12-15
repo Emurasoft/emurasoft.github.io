@@ -18,7 +18,3 @@ Resets the tab.
 ## Return Values
 
 The return value is not used.
-
-## Version
-
-Supported on EmEditor Professional Version 6.00 or later.
