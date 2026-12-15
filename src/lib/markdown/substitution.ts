@@ -1,4 +1,4 @@
-import type { HelpTransformContext } from './context';
+import type { SubstitutionLabels } from '../../i18n/substitutions';
 
 /** A `{{name}}` placeholder in Help Markdown. */
 export const SUBSTITUTION = /\{\{([A-Za-z0-9_-]+)\}\}/g;
@@ -10,8 +10,15 @@ export interface SubstitutionValue {
 	title: string | null;
 }
 
+/** What the placeholders of a page resolve to. A `HelpTransformContext` is one. */
+export interface SubstitutionContext {
+	page: { sourcePath: string };
+	version: string;
+	labels: SubstitutionLabels;
+}
+
 /** Resolve one placeholder name to the text and tooltip the page shows. */
-export const resolveSubstitution = (name: string, context: HelpTransformContext): SubstitutionValue => {
+export const resolveSubstitution = (name: string, context: SubstitutionContext): SubstitutionValue => {
 	if (name === 'version') {
 		return { text: context.version, title: null };
 	}
@@ -28,4 +35,9 @@ export const resolveSubstitution = (name: string, context: HelpTransformContext)
 		return { text: context.labels.win.label, title: context.labels.win.title };
 	}
 	throw new Error(`Unknown substitution "{{${name}}}" in ${context.page.sourcePath}`);
+};
+
+/** Replace every placeholder with its text, for plain text such as a page title. */
+export const substituteText = (text: string, context: SubstitutionContext): string => {
+	return text.replaceAll(SUBSTITUTION, (_match: string, name: string) => resolveSubstitution(name, context).text);
 };

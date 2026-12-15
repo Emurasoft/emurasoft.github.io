@@ -1,5 +1,8 @@
 import { describe, expect, test } from 'bun:test';
+import { getSubstitutionLabels } from '../i18n/substitutions';
 import { buildContentIndex, extractTitle, parseEntryId } from './content-index';
+
+const SUBSTITUTIONS = { version: '26.4.1', labels: getSubstitutionLabels('en') };
 
 describe('parseEntryId', () => {
 	test('splits the language and docname', () => {
@@ -52,7 +55,7 @@ describe('extractTitle', () => {
 
 describe('buildContentIndex', () => {
 	test('keys entries by docname and records the source path', () => {
-		const index = buildContentIndex('en', [{ id: 'en/index', markdown: '# Home' }]);
+		const index = buildContentIndex('en', [{ id: 'en/index', markdown: '# Home' }], SUBSTITUTIONS);
 		expect(index.get('index')).toEqual({
 			lang: 'en',
 			docname: 'index',
@@ -61,12 +64,32 @@ describe('buildContentIndex', () => {
 		});
 	});
 
+	test('replaces the substitutions of a title with their text', () => {
+		const index = buildContentIndex(
+			'en',
+			[{ id: 'en/install', markdown: '# To Install Plug-ins {{win}}' }],
+			SUBSTITUTIONS,
+		);
+		expect(index.get('install')?.title).toBe('To Install Plug-ins [W]');
+	});
+
+	test('rejects an unknown substitution in a title', () => {
+		const sources = [{ id: 'en/page', markdown: '# Page {{unknown}}' }];
+		expect(() => buildContentIndex('en', sources, SUBSTITUTIONS)).toThrow(
+			'Unknown substitution "{{unknown}}" in en/page.md',
+		);
+	});
+
 	test('rejects duplicate docnames', () => {
 		expect(() =>
-			buildContentIndex('en', [
-				{ id: 'en/index', markdown: '# One' },
-				{ id: 'en/index', markdown: '# Two' },
-			]),
+			buildContentIndex(
+				'en',
+				[
+					{ id: 'en/index', markdown: '# One' },
+					{ id: 'en/index', markdown: '# Two' },
+				],
+				SUBSTITUTIONS,
+			),
 		).toThrow('Duplicate Help docname');
 	});
 });

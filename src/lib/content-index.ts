@@ -1,6 +1,7 @@
 import { consumeFrontmatter } from './frontmatter';
 import type { Lang } from './langs';
 import { isLang } from './langs';
+import { substituteText, type SubstitutionContext } from './markdown/substitution';
 
 export interface ContentIndexSource {
 	id: string;
@@ -46,6 +47,7 @@ export const extractTitle = (markdown: string, sourcePath?: string): string => {
 export const buildContentIndex = (
 	lang: Lang,
 	sources: readonly ContentIndexSource[],
+	substitutions: Omit<SubstitutionContext, 'page'>,
 ): Map<string, ContentIndexItem> => {
 	const index = new Map<string, ContentIndexItem>();
 	for (const source of sources) {
@@ -60,7 +62,7 @@ export const buildContentIndex = (
 		index.set(parsed.docname, {
 			lang: parsed.lang,
 			docname: parsed.docname,
-			title: extractTitle(source.markdown, sourcePath),
+			title: substituteText(extractTitle(source.markdown, sourcePath), { ...substitutions, page: { sourcePath } }),
 			sourcePath,
 		});
 	}

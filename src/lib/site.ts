@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join, relative, resolve, sep } from 'node:path';
+import { getSubstitutionLabels, readVersion } from '../i18n/substitutions';
 import { buildContentIndex, type ContentIndexItem, type ContentIndexSource } from './content-index';
 import type { Lang } from './langs';
 import { buildNav, type Nav } from './nav';
@@ -93,7 +94,10 @@ const loadLanguage = (lang: Lang): LanguageSite => {
 		sources.push({ id: `${lang}/${docname}`, markdown });
 		pages.set(docname, parseToctrees(markdown, `${lang}/${docname}.md`));
 	}
-	const index = buildContentIndex(lang, sources);
+	const index = buildContentIndex(lang, sources, {
+		version: readVersion(),
+		labels: getSubstitutionLabels(lang),
+	});
 	if (!index.has('index')) {
 		throw new Error(`Help language ${lang} has no home page`);
 	}
