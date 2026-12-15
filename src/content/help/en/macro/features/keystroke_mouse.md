@@ -1,5 +1,7 @@
-# Keystroke and Mouse Operation Recording and Playback (Features)
+# Sending Keystrokes and Mouse Operations to Other Applications (Features) {{win}}
 
-EmEditor can record and play keystrokes and mouse operation against other applications. This capability allows you to automate certain tasks on the Desktop, on the browser, or on your favorite applications. For developers, this ability can be also used as
-testing your applications. The [`Window` Object](../window/index) includes all sorts of properties that can tell almost everything about the window, and the [`Windows` Collection](../windows/index) can be used
-to enumerate top-level windows or child windows for a certain window. The [`Shell` Object](../shell/index) sends keystroke and mouse activities and enumerates or find top-level windows.
+A macro can send keystrokes and mouse operations to other applications with the [`SendKeys` method](../shell/send_keys) of the [`Shell` Object](../shell/index). This capability allows you to automate certain tasks on the desktop, in the browser, or in your favorite applications. Developers can also use it to test applications.
+
+The [`Window` Object](../window/index) includes properties that tell almost everything about a window, and the [`Windows` Collection](../windows/index) enumerates the top-level windows, or the child windows of a certain window. The [`Shell` Object](../shell/index) can also enumerate or find top-level windows.
+
+EmEditor does not record keystrokes and mouse operations in other applications. You write this part of the macro yourself.

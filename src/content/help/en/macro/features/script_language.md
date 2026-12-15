@@ -12,3 +12,5 @@ try { ... } catch(e) { ... }
 
 When an error occurs, such as a file opening failure, the try-catch statement
 allows the script to continue executing, instead of forcing it to terminate.
+
+We recommend JavaScript for new macros. Microsoft has deprecated VBScript and plans to remove it from a future version of Windows, and VBScript macros do not run on a Mac.

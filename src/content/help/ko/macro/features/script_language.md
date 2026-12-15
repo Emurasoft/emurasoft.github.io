@@ -5,3 +5,5 @@ EmEditor는 매크로 언어로 JavaScript 또는 VBScript를 사용하므로 HT
 try { ... } catch(e) { ... }
 
 파일 열기 실패와 같은 오류가 발생해도 try-catch 문을 사용하면 스크립트가 강제로 종료되지 않고 계속 실행됩니다.
+
+새 매크로에는 JavaScript를 사용하는 것이 좋습니다. Microsoft는 VBScript를 더 이상 사용하지 않도록 지정했으며 이후 버전의 Windows에서 제거할 예정입니다. 또한 VBScript 매크로는 Mac에서 실행되지 않습니다.

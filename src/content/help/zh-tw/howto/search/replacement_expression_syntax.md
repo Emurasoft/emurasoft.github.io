@@ -76,7 +76,7 @@ _flags_
 
 例如，如果符合的日期/時間是   "2022-03-31 21:30":（範例的語言環境是英語（美國））<table><tbody><tr><th>取代運算式</th><th>結果</th></tr><tr><td>\THH:mm</td><td>21:30</td></tr><tr><td>\Th:mmtt</td><td>9:30PM</td></tr><tr><td>\THH:mm\D-yyyy-MM-dd</td><td>21:30-2022-03-31</td></tr></tbody></table>
 
-## 註意
+## 注意
 
 EmEditor 中沒有目前的 JavaScript/ECMAScript 中的許多新方法。使用 \\J 時，取代運算式使用 Chakra（相當於 Microsoft Edge Legacy），並且最多支持到 ECMAScript 5.1，因此不支援 ECMAScript 5.1 之後引入的新方法。若要使用新方法，請使用採用 V8 引擎的 \\V。
 

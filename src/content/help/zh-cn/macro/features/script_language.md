@@ -5,3 +5,5 @@ EmEditor 把 JavaScript 或 VBScript 作为它的宏语言，所以对于熟悉 
 try { ... } catch(e) { ... }
 
 当存在一个错误，例如无法打开文件，try-catch 语句会允许脚本继续执行，而不是强制终止它。
+
+建议用 JavaScript 编写新的宏。Microsoft 已弃用 VBScript，并计划在将来的 Windows 版本中将其移除。此外，VBScript 宏不能在 Mac 上运行。
