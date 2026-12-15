@@ -7,7 +7,7 @@ changes to the current file. You can use this inline function or explicitly send
 [EE\_FIND\_IN\_FILESA](../message/ee_find_in_filesa) message.
 
 ```cpp
-Editor_FindInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+BOOL Editor_FindInFilesA( HWND hwnd, GREP_INFOA* pGrepInfo );
 ```
 
 ## Parameters

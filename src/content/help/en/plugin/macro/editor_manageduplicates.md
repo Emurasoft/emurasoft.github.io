@@ -4,7 +4,7 @@ Deletes or bookmarks duplicate lines. You can use this inline function or explic
 the [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) message.
 
 ```cpp
-Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColumns, INT_PTR* pnFound, int nNumOfColumnsToCombine = 0, int* anColumnsToCombine = NULL, LPCWSTR pszInsert = NULL, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
+HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColumns, INT_PTR* pnFound, int nNumOfColumnsToCombine = 0, int* anColumnsToCombine = NULL, LPCWSTR pszInsert = NULL, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## Parameters
@@ -21,12 +21,11 @@ Specifies a combination of the following values.
 | --- | --- |
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | Inspects only adjacent lines. This flag is useful if the document has been already sorted. |
 | MANAGE\_DUPLICATES\_BOOKMARK | Bookmarks duplicate lines. If this flag is not specified, the message deletes the duplicate lines. |
-| MANAGE\_DUPLICATES\_COMBINE | Combines vertical adjacent duplicate cells of the CSV document. |
 | MANAGE\_DUPLICATES\_IGNORE\_CASE | Ignores case. |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | Ignores all the empty cells when deleting or bookmarking duplicate lines in CSV documents. When multiple columns are specified, all cells in the specified columns must be empty in order to be ignored. |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | Ignores all the empty lines when deleting or bookmarking duplicate lines. |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | Deletes or bookmarks all lines of each duplicate. |
-| MANAGE\_DUPLICATES\_INSPECT\_SEL\_ONLY | Inspects only the selected strings when vertical selection or multiple selections exist. |
+| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | Inspects only the selected strings when vertical selection or multiple selections exist. This constant is spelled MANAGE\_DUPLIDATES in plugin.h. |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | Inspects only the selected lines. |
 
 `nNumOfColumns`
@@ -47,7 +46,7 @@ Specifies the number of columns specified in the `anColumnsToCombine` field.
 
 `anColumnsToCombine`
 
-Specifies the array of zero-based indexes of columns to be combined. This field can be NULL if the `nNumOfColumnsToCombine` field is 0.
+Specifies the array of zero-based indexes of columns to be combined. This field can be NULL if the `nNumOfColumnsToCombine` field is 0. Columns are combined only when `nNumOfColumns` is greater than 0; otherwise `anColumnsToCombine`, `pszInsert`, `nCombineFlags`, and `pszLocale` are ignored.
 
 `pszInsert`
 
@@ -64,6 +63,7 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | NORM\_IGNORENONSPACE | Nonspacing characters are ignored. |
 | NORM\_IGNORESYMBOLS | Symbols are ignored. |
 | NORM\_IGNOREWIDTH | The difference between half-width and full-width characters is ignored. |
+| SORT\_ASCEND | Sorts in ascending order. If this flag is not specified, the sort is in descending order. |
 | SORT\_BINARY\_COMPARISON | Fast binary comparison is used to sort. The locale information is ignored. |
 | SORT\_DATE | Sorts date and time. |
 | SORT\_DELETE\_DUPLICATE | Removes duplicate split strings. |

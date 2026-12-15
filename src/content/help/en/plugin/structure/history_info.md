@@ -21,7 +21,7 @@ Size of this data structure, in bytes. This member should be sizeof( HISTORY\_IN
 
 `nFlags`
 
-Specifies a combination of the following values.
+Specifies a combination of the following values. The value masked by HISTORY\_TYPE\_MASK is the type of the operation, such as HISTORY\_INSERT\_CHAR. Other HISTORY\_\* types and flags defined in plugin.h may also be set.
 
 |     |     |
 | --- | --- |
@@ -30,7 +30,6 @@ Specifies a combination of the following values.
 | HISTORY\_DELETE\_CHAR | The Delete key was pressed to remove a character. |
 | HISTORY\_INSERT\_STRING | A string was inserted. |
 | HISTORY\_DELETE\_STRING | A string was deleted. |
-| HISTORY\_INSERT\_TAB\_SEL | The Tab key was pressed to indent the selection. |
 | HISTORY\_MODIFIED | The document was modified. |
 | HISTORY\_COMBINED | This history event should be combined with earlier event(s). |
 | HISTORY\_CR\_ONLY | The removed character was CR only. |

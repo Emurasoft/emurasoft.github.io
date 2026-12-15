@@ -35,9 +35,9 @@ If used with the Editor\_SetCell inline function or EE\_SET\_CELL message, speci
 
 |     |     |
 | --- | --- |
-| AUTO\_QUOTE | Checks whether the string contains delimiters, newlines, or quotes, and escape those characters and add quotes if necessary. |
-| DONT\_QUOTE | Doesn't do the above process. |
-| ALWAYS\_QUOTE | Always adds quotes. |
+| CELL\_AUTO\_QUOTE | Checks whether the string contains delimiters, newlines, or quotes, and escape those characters and add quotes if necessary. |
+| CELL\_DONT\_QUOTE | Doesn't do the above process. |
+| CELL\_ALWAYS\_QUOTE | Always adds quotes. |
 
 `yLine`
 

@@ -28,3 +28,7 @@ Pointer to the buffer that will receive the text.
 
 The return value is the required size for a buffer that can receive the
 text.
+
+## Remarks
+
+EP\_GET\_NAME is defined as EP\_GET\_NAMEW (szName is LPWSTR) when \_UNICODE is defined, and as EP\_GET\_NAMEA (szName is LPSTR) otherwise. EmEditor sends EP\_GET\_NAMEW first, and sends EP\_GET\_NAMEA if the plug-in does not return a name.

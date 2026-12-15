@@ -3,7 +3,7 @@
 Displays a Unicode message on the status bar. You can use this inline function or explicitly send the [EE\_SET\_STATUSW](../message/ee_set_statusw) message.
 
 ```cpp
-Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
+void Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
 ```
 
 ## Parameters
@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `szStatus`
 
-Specifies a massage text to be displayed on the status bar.
+Specifies a message text to be displayed on the status bar.
 
 `nFlags`
 

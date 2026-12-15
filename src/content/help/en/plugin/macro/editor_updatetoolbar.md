@@ -3,7 +3,7 @@
 Updates a button status in a toolbar. You can use this inline function or explicitly send the [EE\_UPDATE\_TOOLBAR](../message/ee_update_toolbar) message.
 
 ```cpp
-Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );
+void Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );
 ```
 
 ## Parameters
@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nCmdID`
 
-Specifies the Plug-in instance handle.
+Specifies the command ID of the button. EmEditor updates the status of all toolbar buttons regardless of this value.
 
 ## Return Values
 

@@ -8,7 +8,7 @@ typedef struct _UNICODE_NAME_INFO {
 	UINT cbSize;
 	int cchBuf;
 	LPWSTR pBuf;
-	LPCWSTR pszSrc;
+	LPCWSTR pstrSrc;
 	int cchSrc;
 } UNICODE_NAME_INFO;
 ```

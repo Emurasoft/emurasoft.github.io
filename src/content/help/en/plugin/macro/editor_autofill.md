@@ -4,7 +4,7 @@ Performs the AutoFill or Flash Fill action on the CSV document. You can use this
 message.
 
 ```cpp
-Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
+HRESULT Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
 ```
 
 ## Parameters
@@ -19,7 +19,7 @@ Pointer to the [AUTOFILL\_INFO](../structure/autofill_info) structure.
 
 ## Return Values
 
-The return value can be a combination of the following values if the message succeeds. The return value of 0 means the message couldn't detect the pattern to complete the AutoFill or Flash Fill action. A negative value means the message failed.
+The return value can be a combination of the following values if the message succeeds. The return value of 0 means the message couldn't detect the pattern to complete the AutoFill or Flash Fill action. A negative value means the message failed. The return value is E\_FAIL if the document is not in cell selection mode.
 
 |     |     |
 | --- | --- |

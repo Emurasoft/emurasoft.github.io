@@ -3,7 +3,7 @@
 Retrieves a word at the cursor position. You can use this inline function or explicitly send the [EE\_GET\_WORD](../message/ee_get_word) message.
 
 ```cpp
-Editor_GetWord( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+UINT_PTR Editor_GetWord( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 ```
 
 ## Parameters

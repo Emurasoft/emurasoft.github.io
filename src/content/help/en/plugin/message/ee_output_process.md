@@ -1,0 +1,38 @@
+# EE\_OUTPUT\_PROCESS
+
+Runs a program and redirects its output to the Output Bar or to the document, or sends text to the standard input of the running program. You can send this
+message explicitly or use the [Editor\_OutputProcess](../macro/editor_outputprocess) inline function.
+
+```cpp
+EE_OUTPUT_PROCESS
+wParam = 0;
+lParam = (LPARAM) (PROCESS_INFO*) pProcessInfo;
+```
+
+## Parameters
+
+`pProcessInfo`
+
+Pointer to the [PROCESS\_INFO](../structure/process_info) structure that specifies the program, the command line, the current directory, the flags, and the code page. The `cbSize` member must be set to `sizeof(PROCESS_INFO)`.
+
+The first line of `pszCmdLine` is the command line. Any lines after the first line are sent to the standard input of the program.
+
+`nFlags` can be a combination of the following values.
+
+|     |     |
+| --- | --- |
+| FLAG\_FOCUS\_OUTPUT | Sets the keyboard focus to the Output Bar. |
+| FLAG\_CLEAR\_OUTPUT | Clears the contents of the Output Bar before the program starts. |
+| FLAG\_INCLUDE\_STDERR | Includes the standard error output. |
+| FLAG\_INSERT\_VIEW | Inserts the output into the document at the cursor position instead of the Output Bar. |
+| FLAG\_KEEP\_DEST\_RETURN\_TYPE | With FLAG\_INSERT\_VIEW, converts the newlines of the output to the newline type of the document. |
+| FLAG\_STDIN | Does not start a program. Sends `pszCmdLine` to the standard input of the program that is already running. |
+| FLAG\_WAIT\_FINISHED | Does not return until the program ends. |
+| FLAG\_CLOSE\_ON\_EXIT | Closes the Output Bar when the message returns. |
+| FLAG\_ADD\_EOF | Adds an end-of-file character (0x1A) to the end of the standard input. |
+
+`nCP` specifies the code page of the input and output of the program. 0 means the system ANSI code page.
+
+## Return Values
+
+If the program was started, the return value is nonzero. With FLAG\_STDIN, the return value is nonzero if the text was sent to the running program. Otherwise, the return value is zero. If a program started earlier is still running and FLAG\_STDIN is not specified, EmEditor terminates that program first, after asking the user if the prompt is enabled; if the user cancels, the return value is zero.

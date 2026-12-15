@@ -27,11 +27,11 @@ Specifies a combination of the following values.
 
 `szString`
 
-Specifies the string to be inserted.
+Specifies the string to be inserted. The string is converted to Unicode using the code page of the document.
 
 ## Return Values
 
-The return value is not used.
+The return value is S\_OK.
 
 ## Version
 

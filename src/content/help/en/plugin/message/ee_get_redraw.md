@@ -16,7 +16,7 @@ None.
 
 ## Return Values
 
-Returns TRUE if the current flag allows changes in EmEditor to be redrawn or prevents changes in EmEditor to be redrawn. Otherwise, returns FALSE.
+Returns TRUE if the current flag allows changes in EmEditor to be redrawn. Returns FALSE if the current flag prevents changes in EmEditor from being redrawn.
 
 ## Version
 

@@ -3,7 +3,8 @@
 Determines whether a string matches a specified regular expression. You can use this inline function or explicitly send the [EE\_MATCH\_REGEX](../message/ee_match_regex) message.
 
 ```cpp
-Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO_EX* pMatchRegexInfo );
+int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO_EX* pMatchRegexInfo );
+int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 ```
 
 ## Parameters

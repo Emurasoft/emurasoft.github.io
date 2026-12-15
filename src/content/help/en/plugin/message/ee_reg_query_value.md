@@ -11,9 +11,9 @@ wParam = 0;
 
 ## Parameters
 
-`pRegSetValueInfo`
+`pRegQueryValueInfo`
 
-Pointer to the [REG\_QUERY\_VALUE\_INFO structure](../structure/reg_query_value_info).
+Pointer to the [REG\_QUERY\_VALUE\_INFO structure](../structure/reg_query_value_info). The `cbSize` member must be sizeof(REG\_QUERY\_VALUE\_INFO); otherwise, the message does nothing and returns zero.
 
 ## Return Values
 

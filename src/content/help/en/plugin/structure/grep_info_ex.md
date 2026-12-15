@@ -1,10 +1,10 @@
 # GREP\_INFO\_EX
 
-Used by [Editor\_FindInFiles macro](../macro/editor_findinfilesw),
-[Editor\_ReplaceInFiles macro](../macro/editor_replaceinfilesw) ( [EE\_FIND\_IN\_FILESW message](../message/ee_find_in_filesw), [EE\_REPLACE\_IN\_FILESW message](../message/ee_replace_in_filesw)).
+Used by [Editor\_FindInFiles macro](../macro/editor_findinfiles),
+[Editor\_ReplaceInFiles macro](../macro/editor_replaceinfiles) ( [EE\_FIND\_IN\_FILESW message](../message/ee_find_in_filesw), [EE\_REPLACE\_IN\_FILESW message](../message/ee_replace_in_filesw)).
 
 ```cpp
-typedef struct _GREP_INFOW {
+typedef struct _GREP_INFO_EX {
 	size_t cbSize;
 	UINT nCP;
 	UINT64 nFlags;
@@ -16,7 +16,7 @@ typedef struct _GREP_INFOW {
 	UINT nLimit;
 	UINT64 nTotalCount;
 	HRESULT hr;
-} GREP_INFOW;
+} GREP_INFO_EX;
 ```
 
 ## Fields
@@ -57,7 +57,9 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the results. Must combine with FLAG\_FIND\_OUTPUT\_DISPLAY. |
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. Cannot be combined with FLAG\_FIND\_REG\_EXP. |
 | FLAG\_FIND\_FUZZY | Uses fuzzy matching. |
+| FLAG\_FIND\_IGNORE\_BINARY | Ignores binary files. |
 | FLAG\_FIND\_IGNORE\_FILES | Ignores the files or folders specified by `pszFilesToIgnore`. |
+| FLAG\_FIND\_NUMBER\_RANGE | Matches a number range. This flag cannot be combined with FLAG\_FIND\_ESCAPE or FLAG\_FIND\_REG\_EXP. |
 | FLAG\_FIND\_ONLY\_WORD | Searches only words. |
 | FLAG\_FIND\_RECURSIVE | Searches in subfolders of the specified path. |
 | FLAG\_FIND\_REG\_EXP | Uses a regular expression. Cannot be combined with FLAG\_FIND\_ESCAPE. |
@@ -68,7 +70,9 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_OPEN\_FILTER | Directly opens the document that includes the specified string, and set the specified string as the filter. Cannot combine with FLAG\_FIND\_OPEN\_DIRECT or FLAG\_FIND\_OUTPUT. |
 | FLAG\_FIND\_OUTPUT | Displays the Find in Files results as a list in the Output Bar. Cannot combine with FLAG\_FIND\_OPEN\_DIRECT or FLAG\_FIND\_OPEN\_FILTER. |
 | FLAG\_FIND\_OUTPUT\_ENCODING | Appends encoding names to file names. |
+| FLAG\_FIND\_SAVE\_HISTORY | Saves the searched string in the history. |
 | FLAG\_FIND\_SEPARATE\_CRLF | Treats CR and LF separately. |
+| FLAG\_FIND\_SHOW\_IGNORED | Shows ignored files in the results. |
 | FLAG\_REPLACE\_BACKUP | Saves the backups. Cannot be combined with FLAG\_REPLACE\_KEEP\_OPEN. |
 | FLAG\_REPLACE\_KEEP\_OPEN | Keeps the modified files open. Cannot be combined with FLAG\_REPLACE\_BACKUP. |
 
@@ -78,7 +82,7 @@ Additionally, you may specify one of the following values.
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | File names and matched strings will be displayed. |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | File names, line numbers and matched strings will be displayed. |
-| FLAG\_FIND\_FILE\_LINE\_TRUNCATED | File names, line numbers and matched lines will be displayed. Long lines will be truncated. |
+| FLAG\_FIND\_TRUNCATE | File names, line numbers and matched lines will be displayed. Long lines will be truncated. |
 | FLAG\_FIND\_FILENAMES\_ONLY | Only file names will be displayed and the whole lines containing the searched string will not be displayed as results. |
 | FLAG\_FIND\_LINE\_ONLY | Only the whole lines containing the searched string will be displayed as results. |
 | FLAG\_FIND\_MATCHED\_ONLY | Only the matched strings will be displayed as results. |

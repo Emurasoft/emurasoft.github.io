@@ -3,7 +3,7 @@
 Specifies the scroll bar position. You can use this inline function or explicitly send the [EE\_SET\_SCROLL\_POS](../message/ee_set_scroll_pos) message.
 
 ```cpp
-Editor_SetScrollPos( HWND hwnd, POINT_PTR* pptPos );
+void Editor_SetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 ```
 
 ## Parameters

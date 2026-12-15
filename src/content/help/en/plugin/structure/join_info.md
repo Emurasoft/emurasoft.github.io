@@ -7,12 +7,13 @@ typedef struct _JOIN_INFO {
 	UINT cbSize;
 	UINT flags;
 	LPCWSTR pszDocument1;
-	LPCWSTR
-	pszDocument2;
+	LPCWSTR pszDocument2;
 	LPCWSTR pszColumn1;
 	LPCWSTR pszColumn2;
 	LPCWSTR pszSelect;
 	UINT iDocument3;
+	int nLimit;
+	LPCWSTR pszSeparator;
 } JOIN_INFO;
 ```
 
@@ -20,7 +21,7 @@ typedef struct _JOIN_INFO {
 
 `cbSize`
 
-Specifies the size of this structure, sizeof( JOIN\_INFO ).
+Specifies the size of this structure, sizeof( JOIN\_INFO ). JOIN\_INFO\_V1\_SIZE is also accepted, in which case the `nLimit` and `pszSeparator` fields are not used.
 
 `flags`
 
@@ -70,6 +71,14 @@ Specifies the string to select which columns to include in the output document. 
 `iDocument3`
 
 This field will be filled with the index of the output document when the function returns.
+
+`nLimit`
+
+Specifies the maximum number of splits per cell. If 0 is specified, the number of splits is not limited. This field is ignored unless JOIN\_FLAG\_MATCH\_SPLIT\_BOTH or JOIN\_FLAG\_MATCH\_SPLIT\_ONE is specified.
+
+`pszSeparator`
+
+Specifies a string as a separator when splitting a cell. This field is ignored unless JOIN\_FLAG\_MATCH\_SPLIT\_BOTH or JOIN\_FLAG\_MATCH\_SPLIT\_ONE is specified.
 
 ## Version
 

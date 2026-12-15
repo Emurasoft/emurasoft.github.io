@@ -3,8 +3,8 @@
 Retrieves the number of the lines for the specified document. You can use this inline function or explicitly send the [EE\_GET\_LINES](../message/ee_get_lines) message.
 
 ```cpp
-Editor_GetLines( HWND hwnd, int iDoc, int nLogical );
-Editor_GetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
+UINT_PTR Editor_DocGetLines( HWND hwnd, int iDoc, int nLogical );
+UINT_PTR Editor_DocGetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
 ```
 
 ## Parameters

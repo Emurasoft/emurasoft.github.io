@@ -7,7 +7,7 @@ Used by
 typedef struct _REARRANGE_COLUMNS_INFO {
 	UINT cbSize;
 	UINT nColumnArraySize;
-	const INT* piColumn;
+	const int* piColumn;
 } REARRANGE_COLUMNS_INFO;
 ```
 
@@ -17,7 +17,7 @@ typedef struct _REARRANGE_COLUMNS_INFO {
 
 Specifies sizeof( REARRANGE\_COLUMNS\_INFO ).
 
-`nSize`
+`nColumnArraySize`
 
 Specifies the number of columns specified in the `piColumn` field.
 

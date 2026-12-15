@@ -9,7 +9,7 @@ changes to the current file. You can send this message explicitly or use the
 ```cpp
 EE_FIND_IN_FILESA
 wParam = 0;
-lParam = (LPARAM) (GREP_INFOA) pGrepInfo;
+lParam = (LPARAM) (GREP_INFOA*) pGrepInfo;
 ```
 
 ## Parameters

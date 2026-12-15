@@ -3,7 +3,7 @@
 Changes the specified document to a configuration specified by an ANSI string. You can use this inline function or explicitly send the [EE\_SET\_CONFIGA](../message/ee_set_configa) message.
 
 ```cpp
-Editor_SetConfigA( HWND hwnd, int iDoc, LPCSTR szConfigName );
+BOOL Editor_DocSetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
 ```
 
 ## Parameters
@@ -22,7 +22,7 @@ Specifies a configuration by an ANSI string.
 
 ## Return Values
 
-The return value is not used.
+If the specified configuration exists and is selected, the return value is TRUE. Otherwise, the return value is FALSE.
 
 ## Version
 

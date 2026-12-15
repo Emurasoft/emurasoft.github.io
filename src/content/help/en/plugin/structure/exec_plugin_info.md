@@ -17,11 +17,11 @@ typedef struct _EXEC_PLUGIN_INFO {
 
 `cbSize`
 
-Specifies the size of this structure, sizeof( EE\_PLUGIN\_INFO ).
+Specifies the size of this structure, sizeof( EXEC\_PLUGIN\_INFO ).
 
 `nFlags`
 
-Specifies a combination of the following values. eePluginExecuteCommand, eePluginUserMessage, and eePluginQueryStatus must be mutually exclusively specified.
+Specifies a combination of the following values. PLUGIN\_FLAG\_EXEC\_COMMAND, PLUGIN\_FLAG\_USER\_MSG, and PLUGIN\_FLAG\_QUERY\_STATUS must be mutually exclusively specified.
 
 |     |     |
 | --- | --- |
@@ -41,6 +41,15 @@ Specifies the first parameter to send to the plug-in. The meaning of the paramet
 `lParam`
 
 Specifies the second parameter to send to the plug-in. The meaning of the parameter depends on each plug-in.
+
+`nResult`
+
+Receives the result. If PLUGIN\_FLAG\_USER\_MSG is specified, this is the value the plug-in returns. If PLUGIN\_FLAG\_QUERY\_STATUS is specified, this is a combination of the following values. Otherwise, this is 0.
+
+|     |     |
+| --- | --- |
+| STATUS\_ENABLED | The plug-in command is enabled. |
+| STATUS\_LATCHED | The plug-in command is checked. |
 
 ## Version
 

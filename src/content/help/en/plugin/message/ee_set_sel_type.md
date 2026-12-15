@@ -28,6 +28,7 @@ SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, or SEL\_TYPE\_BOX.
 | SEL\_TYPE\_LINE | Line selection mode. |
 | SEL\_TYPE\_BOX | Vertical selection mode. |
 | SEL\_TYPE\_KEYBOARD | Specifies the keyboard selection mode. This value can be combined with another value. |
+| SEL\_TYPE\_KEEP | Keeps the selection while the cursor keys move the cursor without it, as when Select Character or Select Line is chosen again. This value is effective only when multiple selections are enabled, and is ignored if SEL\_TYPE\_KEYBOARD is also specified. |
 
 ## Return Values
 

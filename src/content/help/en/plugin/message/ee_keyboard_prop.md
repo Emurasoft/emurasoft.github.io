@@ -21,4 +21,4 @@ Specifies the configuration for which EmEditor displays the Keyboard Properties.
 
 ## Return Values
 
-If the user selects OK on the Configuration Properties, the return value is TRUE. If the user selects Cancel, the return value is FALSE.
+If the user selects OK on the Keyboard Properties, the return value is TRUE. If the user selects Cancel, the return value is FALSE.

@@ -7,7 +7,7 @@ current file. This inline function is obsolete. Newer plug-ins should use the [E
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) message.
 
 ```cpp
-Editor_FindInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
+BOOL Editor_FindInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );
 ```
 
 ## Parameters

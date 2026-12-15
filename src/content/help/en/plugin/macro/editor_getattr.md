@@ -4,10 +4,14 @@ Retrieves the configurations and attributes at the specified position. You can u
 message.
 
 ```cpp
-Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
+BOOL Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
 ```
 
 ## Parameters
+
+`hwnd`
+
+Specifies the window handle of the view or frame of EmEditor.
 
 `pAI`
 

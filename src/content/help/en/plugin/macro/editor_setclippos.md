@@ -4,7 +4,7 @@ Sets the current position in the Clipboard history. You can use this inline func
 message.
 
 ```cpp
-Editor_SetClipPos( HWND hwnd, int iPos );
+UINT Editor_SetClipPos( HWND hwnd, int iPos );
 ```
 
 ## Parameters

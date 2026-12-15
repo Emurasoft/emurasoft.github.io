@@ -11,7 +11,7 @@ typedef struct _OUTLINE_ARRAY_INFO {
 	INT_PTR nStartLine;
 	INT_PTR nCount;
 	BYTE* pLevelData;
-} SET_INFO;
+} OUTLINE_ARRAY_INFO;
 ```
 
 ## Fields
@@ -23,6 +23,10 @@ Reserved. Must be 1.
 `nFlags`
 
 Reserved. Must be 0.
+
+`nStartLine`
+
+Specifies the zero-based logical line where the outline levels start to be set.
 
 `nCount`
 

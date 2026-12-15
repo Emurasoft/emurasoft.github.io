@@ -4,7 +4,7 @@ Replaces a Unicode string. This inline function is obsolete. Newer plug-ins shou
 the [EE\_REPLACEW](../message/ee_replacew) message.
 
 ```cpp
-Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+int Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
 ```
 
 ## Parameters

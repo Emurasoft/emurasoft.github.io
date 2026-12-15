@@ -25,7 +25,7 @@ The first character of each string represents the color and a combination of the
 |     |     |
 | --- | --- |
 | From 0 to 9 | color. Use HIGHLIGHT\_COLOR\_MASK for mask. |
-| HIGHLIGHT\_WORD | whole world only. |
+| HIGHLIGHT\_WORD | whole word only. |
 | HIGHLIGHT\_RIGHT\_SIDE | highlight right side. |
 | HIGHLIGHT\_INSIDE\_TAG | inside tag only. |
 | HIGHLIGHT\_REG\_EXP | regular expression. |

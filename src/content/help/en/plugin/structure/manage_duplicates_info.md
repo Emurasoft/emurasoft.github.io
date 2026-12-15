@@ -31,12 +31,11 @@ Specifies a combination of the following values.
 | --- | --- |
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | Inspects only adjacent lines. This flag is useful if the document has been already sorted. |
 | MANAGE\_DUPLICATES\_BOOKMARK | Bookmarks duplicate lines. If this flag is not specified, the message deletes the duplicate lines. |
-| MANAGE\_DUPLICATES\_COMBINE | Combines vertical adjacent duplicate cells of the CSV document. |
 | MANAGE\_DUPLICATES\_IGNORE\_CASE | Ignores case. |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | Ignores all the empty cells when deleting or bookmarking duplicate lines in CSV documents. When multiple columns are specified, all cells in the specified columns must be empty in order to be ignored. |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | Ignores all the empty lines when deleting or bookmarking duplicate lines. |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | Deletes or bookmarks all lines of each duplicate. |
-| MANAGE\_DUPLICATES\_INSPECT\_SEL\_ONLY | Inspects only the selected strings when vertical selection or multiple selections exist. |
+| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | Inspects only the selected strings when vertical selection or multiple selections exist. The name of this constant is spelled "DUPLIDATES" in plugin.h. |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | Inspects only the selected lines. |
 
 `nFound`

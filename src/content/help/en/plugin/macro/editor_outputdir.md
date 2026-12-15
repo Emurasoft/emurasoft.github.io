@@ -3,7 +3,7 @@
 Sets the current directory for the Output Bar. You can use this inline function or explicitly send the [EE\_OUTPUT\_DIR](../message/ee_output_dir) message.
 
 ```cpp
-Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
+BOOL Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
 ```
 
 ## Parameters

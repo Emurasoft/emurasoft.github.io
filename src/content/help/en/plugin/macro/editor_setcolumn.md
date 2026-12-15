@@ -4,7 +4,7 @@ Sets a column of text. You can use this inline function or explicitly send the
 [EE\_SET\_COLUMN](../message/ee_set_column) message.
 
 ```cpp
-Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
+HRESULT Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 ```
 
 ## Parameters
@@ -13,7 +13,7 @@ Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 
 Specifies the window handle of the view or frame of EmEditor.
 
-`pSetLineInfo`
+`pColumnStruct`
 
 Pointer to the [COLUMN\_STRUCT](../structure/column_struct) structure.
 

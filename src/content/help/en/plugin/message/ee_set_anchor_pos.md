@@ -21,7 +21,8 @@ Specifies one of the following values.
 | POS\_VIEW | Display Coordinates |
 | POS\_LOGICAL\_A | Logical Coordinates (Count double-byte characters as two) |
 | POS\_LOGICAL\_W | Logical Coordinates (Count double-byte characters as one) |
-| POS\_CELL | CSV Cell Unit |
+| POS\_CELL\_LOGICAL | CSV Cell Unit (Logical Coordinates) |
+| POS\_CELL\_VIEW | CSV Cell Unit (Display Coordinates) |
 
 `pptPos`
 
@@ -30,4 +31,4 @@ selection.
 
 ## Return Values
 
-The return value is not used.
+Returns `S_OK` if successful. Returns `E_INVALIDARG` if `pptPos` is NULL or the specified cell position is invalid.

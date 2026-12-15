@@ -3,7 +3,7 @@
 Specifies the cursor position. You can use this inline function or explicitly send the [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) message.
 
 ```cpp
-Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## Parameters
@@ -21,6 +21,8 @@ Specifies one of the following values.
 | POS\_VIEW | Display Coordinates |
 | POS\_LOGICAL\_A | Logical Coordinates (Count double-byte characters as two) |
 | POS\_LOGICAL\_W | Logical Coordinates (Count double-byte characters as one) |
+| POS\_CELL\_LOGICAL | CSV Cell Unit (Logical Coordinates) |
+| POS\_CELL\_VIEW | CSV Cell Unit (Display Coordinates) |
 | POS\_SCROLL\_ALWAYS | When used with POS\_SCROLL\_CENTER or POS\_SCROLL\_TOP, the cursor position moves even if the current cursor position is already visible. |
 | POS\_SCROLL\_CENTER | The cursor position becomes near the center of the window. |
 | POS\_SCROLL\_DONT\_CARE | The cursor position becomes where the scrolling becomes minimum. |

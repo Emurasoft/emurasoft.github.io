@@ -15,6 +15,6 @@ typedef struct tagPOINT_PTR {
 
 Specifies an x-axis value.
 
-y
+`y`
 
 Specifies a y-axis value.

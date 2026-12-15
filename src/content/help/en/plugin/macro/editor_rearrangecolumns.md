@@ -3,7 +3,7 @@
 Rearranges CSV columns. You can use this inline function or explicitly send the [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) message.
 
 ```cpp
-Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn );
+HRESULT Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const int* piColumn );
 ```
 
 ## Parameters
@@ -12,7 +12,7 @@ Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn )
 
 Specifies the window handle of the view or frame of EmEditor.
 
-`nSize`
+`nColumnArraySize`
 
 Specifies the number of columns specified in the `piColumn` parameter.
 
@@ -22,8 +22,7 @@ Specifies an array of integers, indicating the order of columns to be rearranged
 
 ## Return Values
 
-If the message succeeds, the return value is zero. If the message fails,
-the return value is nonzero.
+Returns the HRESULT value. A zero or positive value means success while a negative value means failure.
 
 ## Version
 

@@ -13,7 +13,7 @@ lParam = (LPARAM)0
 
 `nMaxLen`
 
-Specifies the maximum length. If the length exceeds this value, this value is returned.
+Specifies the maximum length. If the length exceeds this value, this value is returned. If this parameter is 0, the length is not limited.
 
 ## Return Values
 

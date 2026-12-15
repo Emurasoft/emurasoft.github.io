@@ -4,7 +4,7 @@ Removes text at the specified position in the Clipboard history. You can use thi
 message.
 
 ```cpp
-Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
+UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 ```
 
 ## Parameters
@@ -19,13 +19,13 @@ Specifies the position in the Clipboard history.
 
 `nFlags`
 
-Specifies the format of the Clipboard to removed.
+Specifies one of the following values.
 
 |     |     |
 | --- | --- |
-| SEL\_TYPE\_CHAR | The Clipboard format is normal text. |
-| SEL\_TYPE\_LINE | The Clipboard format is lines of text. |
-| SEL\_TYPE\_BOX | The Clipboard format is vertical selection of text. |
+| SEL\_TYPE\_CHAR | Removes the entry from the Clipboard history. |
+| SEL\_TYPE\_LINE | If the entry is lines of text, changes it to normal text. The entry is not removed. |
+| SEL\_TYPE\_BOX | If the entry is a vertical selection of text, changes it to normal text. The entry is not removed. |
 
 ## Return Values
 

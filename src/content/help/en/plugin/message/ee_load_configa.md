@@ -19,4 +19,4 @@ Specifies the name of a configuration to be reloaded.
 
 ## Return Values
 
-The return value is not used.
+Returns TRUE if the configuration exists and is reloaded, or FALSE if the configuration does not exist.

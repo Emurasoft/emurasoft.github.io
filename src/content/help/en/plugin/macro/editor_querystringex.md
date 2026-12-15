@@ -3,7 +3,7 @@
 Queries the string associated with the specified command. This inline function supports long file paths exceeding MAX\_PATH characters. You can use this inline function or explicitly send the [EE\_QUERY\_STRING\_EX](../message/ee_query_string_ex) message.
 
 ```cpp
-Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
+HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
 ```
 
 ## Parameters

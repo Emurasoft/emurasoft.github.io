@@ -37,7 +37,7 @@ Specifies a combination of the following values.
 | SORT\_DIGITSASNUMBERS | Digits are sorted as numbers even when sorted by alphabetical order. |
 | SORT\_DIGIT\_GROUPING | Allows digit grouping in numbers. |
 | SORT\_IGNORE\_PREFIX | Leading non-numeric characters are ignored when using Sort Smallest to Largest or Sort Largest to Smallest commands. |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | Inspects the whole lines even when vertical selection or multiple selections exist. |
+| SORT\_INSPECT\_NOT\_SEL\_ONLY | Inspects the whole lines even when vertical selection or multiple selections exist. This value is the same as SORT\_REMOVE\_EMPTY, and has this meaning if SORT\_COLUMNS is not specified. |
 | SORT\_IPV4 | Sorts IPv4 addresses. |
 | SORT\_IPV6 | Sorts IPv6 addresses. |
 | SORT\_LENGTH | Sorts strings by the number of characters. |
@@ -47,7 +47,7 @@ Specifies a combination of the following values.
 | SORT\_GROUP\_IDENTICAL | Groups identical strings when sorted by occurrence. Must be specified with SORT\_OCCURRENCE. |
 | SORT\_OCCURRENCE | Sorts by occurrence. |
 | SORT\_RANDOM | Sorts randomly. |
-| SORT\_REMOVE\_EMPTY | Removes columns with an empty cell at the specified line if SORT\_COLUMNS is also specified. |
+| SORT\_REMOVE\_EMPTY | Removes columns with an empty cell at the specified line if SORT\_COLUMNS is also specified. This value is the same as SORT\_INSPECT\_NOT\_SEL\_ONLY. |
 | SORT\_REVERSE | Sorts in reverse order. |
 | SORT\_SELECTION\_ONLY | Inspects only the selected lines. |
 | SORT\_STABLE | Stable sort is used. The stable sort maintains the relative order of records. The stable sort is usually slower. |

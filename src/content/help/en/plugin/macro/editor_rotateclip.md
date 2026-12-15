@@ -4,7 +4,7 @@ Rotates the current position in the Clipboard history. You can use this inline f
 message.
 
 ```cpp
-Editor_RotateClip( HWND hwnd, int iDirection );
+UINT Editor_RotateClip( HWND hwnd, int iDirection );
 ```
 
 ## Parameters
@@ -15,11 +15,11 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `iDirection`
 
-Specifies the direction you want to rotate the current position in the Clipboard history.
+Specifies the direction of the rotation. If this is positive, the first (newest) entry moves to the end of the Clipboard history. If this is negative, the last entry moves to the front. If this is 0, the Clipboard history does not change.
 
 ## Return Values
 
-The return value is 1 is succeeded. If the message fails, the return value is -1.
+The return value is 1 if succeeded. If the Clipboard history is empty or `iDirection` is 0, the return value is -1.
 
 ## Version
 

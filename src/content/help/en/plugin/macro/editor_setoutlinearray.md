@@ -4,7 +4,7 @@ Sets the outline levels for the specified multiple lines. You can use this inlin
 [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) message.
 
 ```cpp
-Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLevelData );
+BOOL Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLevelData );
 ```
 
 ## Parameters

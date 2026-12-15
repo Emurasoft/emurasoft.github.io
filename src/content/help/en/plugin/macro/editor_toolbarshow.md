@@ -5,7 +5,7 @@ the [EE\_TOOLBAR\_SHOW](../message/ee_toolbar_show)
 message.
 
 ```cpp
-Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+BOOL Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
 ```
 
 ## Parameters
@@ -14,9 +14,9 @@ Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
 
 Specifies the window handle of the view or frame of EmEditor.
 
-`nToolbarID`
+`nCustomRebarID`
 
-Specifies the toolbar to close. This is the return value from the EE\_TOOLBAR\_OPEN message.
+Specifies the toolbar to show or hide. This is the return value from the EE\_TOOLBAR\_OPEN message.
 
 `bVisible`
 

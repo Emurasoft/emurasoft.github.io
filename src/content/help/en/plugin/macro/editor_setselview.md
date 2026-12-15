@@ -1,9 +1,9 @@
 # Editor\_SetSelView
 
-Changes the the starting and ending position of the selection. You can use this inline function or explicitly send the [EE\_SET\_SEL\_VIEW](../message/ee_set_sel_view) message.
+Changes the starting and ending position of the selection. You can use this inline function or explicitly send the [EE\_SET\_SEL\_VIEW](../message/ee_set_sel_view) message.
 
 ```cpp
-Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd );
+void Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd );
 ```
 
 ## Parameters

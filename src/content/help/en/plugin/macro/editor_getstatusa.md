@@ -4,7 +4,7 @@ Retrieves the ANSI text displayed on the status bar. You can use this inline fun
 or explicitly send the [EE\_GET\_STATUSA message](../message/ee_get_statusa).
 
 ```cpp
-Editor_GetStatusA( HWND hwnd, LPSTR szStatus, UINT nBufSize );
+UINT_PTR Editor_GetStatusA( HWND hwnd, LPCSTR szStatus, UINT_PTR nBufSize );
 ```
 
 ## Parameters

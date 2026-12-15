@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPSTR) szMessage;
 
 `nBufLen`
 
-Specifies the size of buffer in characters to retrieve the string including the terminating null character. You can specify 0 if `szMessage` is NULL. If the buffer size is not enough, `szMessage` will retrieve no string.
+Specifies the size of buffer in bytes to retrieve the string including the terminating null character. You can specify 0 if `szMessage` is NULL. If the buffer size is not enough, `szMessage` will retrieve no string.
 
 `szMessage`
 
@@ -21,4 +21,4 @@ Specifies the buffer to retrieve the string. If NULL is specified, returns the s
 
 ## Return Values
 
-Returns TRUE if the current flag allows changes in EmEditor to be redrawn or prevents changes in EmEditor to be redrawn. Otherwise, returns FALSE.
+If `szMessage` is NULL, returns the size of the buffer in bytes enough to retrieve the string including the terminating null character. Otherwise, returns the number of bytes copied including the terminating null character, or 0 if the buffer size is not enough.

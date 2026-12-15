@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPWSTR) psz;
 
 `nCmdID`
 
-Specifies an integer indicating the Command ID to execute. Only following commands can be used. See the
+Specifies an integer indicating the Command ID to execute. The following commands can be used. See the
 **[Command Reference](../../cmd/index)** for details.
 
 |     |     |     |
@@ -28,6 +28,8 @@ Specifies an integer indicating the Command ID to execute. Only following comman
 | 7680 through 7680 + 255 | [**List of Encodings to Save**](../../cmd/file/file_save_defined) | encoding name |
 | 9216 through 9216 + 1023 | **[Macros List command](../../cmd/macros/macro1)** | macro path and name |
 
+Other command lists, such as External Tools, recently closed files, pinned files and folders, favorites, markers, and the Clipboard history, also return their strings.
+
 `bShortTitle`
 
 Specifies whether the short version of the string is needed in certain
@@ -35,7 +37,7 @@ commands.
 
 `psz`
 
-Specifies the buffer to retrieve the string.
+Specifies the buffer to retrieve the string. The buffer must be at least MAX\_PATH characters in size.
 
 ## Return Values
 

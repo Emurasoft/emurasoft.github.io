@@ -4,7 +4,7 @@ Saves the temporary text. You can use this inline function or explicitly send th
 message.
 
 ```cpp
-Editor_SaveTemp( HWND hwnd, UINT nEditID );
+UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
 ```
 
 ## Parameters
@@ -19,7 +19,7 @@ Specifies the ID of the temporary text that you want to save.
 
 ## Return Values
 
-The return value is the ID of the new document.
+The return value is the ID of the temporary text (`nEditID`) if it is found. Otherwise, the return value is zero.
 
 ## Version
 

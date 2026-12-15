@@ -46,11 +46,11 @@ typedef struct _ATTR_INFO {
 | ATTR\_SINGLE\_QUOTE | Inside single quotes. |
 | ATTR\_TAG | Inside a tag. |
 
-`pszConfigScope`
+`szConfigScope`
 
 \[Out\] This member contains the name of the configuration (scope) at the specified position on the active document if nFlags contains AI\_NEED\_CONFIG\_SCOPE.
 
-`pszConfigDoc`
+`szConfigDoc`
 
 \[Out\] This member contains the name of the configuration selected for the active document if nFlags contains AI\_NEED\_CONFIG\_DOC.
 

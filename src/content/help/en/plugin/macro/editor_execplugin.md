@@ -19,7 +19,7 @@ Specifies the plug-in file name.
 
 `nFlags`
 
-Specifies a combination of the following values. PLUGIN\_FLAG\_EXEC\_COMMAND, PLUGIN\_FLAG\_USER\_MSG, and PLUGIN\_FLAG\_QUERY\_STATUSmust be mutually exclusively specified.
+Specifies a combination of the following values. PLUGIN\_FLAG\_EXEC\_COMMAND, PLUGIN\_FLAG\_USER\_MSG, and PLUGIN\_FLAG\_QUERY\_STATUS must be mutually exclusively specified.
 
 |     |     |
 | --- | --- |

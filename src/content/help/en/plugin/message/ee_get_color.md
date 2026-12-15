@@ -14,7 +14,7 @@ lParam = (LPARAM) (GET_COLOR_INFO*) pGetColorInfo;
 
 `pGetColorInfo`
 
-Pointer to the [GET\_COLOR\_INFO](../structure/get_color_info) structure..
+Pointer to the [GET\_COLOR\_INFO](../structure/get_color_info) structure.
 
 ## Return Values
 

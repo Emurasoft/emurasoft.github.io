@@ -4,7 +4,7 @@ Compares two files. You can use this inline function or explicitly send
 the [EE\_COMPARE](../message/ee_compare) message.
 
 ```cpp
-Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
+int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
 ```
 
 ## Parameters
@@ -19,7 +19,7 @@ Specifies a combination of the following values.
 
 |     |     |
 | --- | --- |
-| COMPARE\_GENERATE\_REPORT | Generates a report file. A file path must be specified in strResultFileName. |
+| COMPARE\_GENERATE\_REPORT | Generates a report file. A file path must be specified in `pszResultFileName`. |
 | COMPARE\_IGNORE\_CASE | Ignores case. |
 | COMPARE\_IGNORE\_COMMENT | Ignores text marked as a comment by the configuration. |
 | COMPARE\_IGNORE\_CRLF | Ignores differences in newline characters. |
@@ -41,6 +41,7 @@ Specifies a combination of the following values.
 | COMPARE\_RESET\_AFTER | Resets comparison or synchronized scrolling mode and clears comparison results after comparison and report generation. COMPARE\_GENERATE\_REPORT must also be specified. |
 | COMPARE\_RESTORE\_POS | Restores window positions when finished. |
 | COMPARE\_SPLIT\_VERT | Splits the window vertically to display documents. |
+| COMPARE\_SPLIT\_VIEW\_ONLY | Displays the two documents in a vertically split window without comparing them or synchronizing them. |
 | COMPARE\_SWITCH\_NO\_WRAP | Switches to no wrap. |
 | COMPARE\_SYNC\_CARET | Synchronizes cursor positions. |
 | COMPARE\_SYNC\_SCROLL\_HORZ | Synchronizes horizontal scrolling. |

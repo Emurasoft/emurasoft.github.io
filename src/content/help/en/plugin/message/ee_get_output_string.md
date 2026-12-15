@@ -20,7 +20,7 @@ Specifies the pointer to the buffer that receives the text.
 
 ## Return Values
 
-The return value is the size of the buffer in characters including the terminating NULL character needed to receive the text.
+The return value is the size of the buffer in characters including the terminating NULL character needed to receive the text. The return value is 0 if the Output Bar has not been created.
 
 ## Version
 

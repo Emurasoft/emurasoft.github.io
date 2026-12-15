@@ -3,7 +3,7 @@
 Changes the specified document to a configuration specified by a Unicode string. You can use this inline function or explicitly send the [EE\_SET\_CONFIGW](../message/ee_set_configw) message.
 
 ```cpp
-Editor_SetConfigW( HWND hwnd, int iDoc, LPCWSTR szConfigName );
+BOOL Editor_DocSetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 ```
 
 ## Parameters
@@ -22,7 +22,7 @@ Specifies a configuration by a Unicode string.
 
 ## Return Values
 
-The return value is not used.
+If the specified configuration exists and is selected, the return value is TRUE. Otherwise, the return value is FALSE.
 
 ## Version
 

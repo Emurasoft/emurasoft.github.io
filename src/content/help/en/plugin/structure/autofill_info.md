@@ -48,6 +48,7 @@ Specifies a combination of the following values.
 | FLAG\_FILL\_FLASH | Performs the Flash Fill action, i.e. extends the values from the source range into the target range based on the detected pattern. This flag is valid only for the vertical direction. |
 | FLAG\_FILL\_DONT\_OVERWRITE | The AutoFill action will not overwrite the existing cells in the target range. Cannot combine with FLAG\_FILL\_FLASH. |
 | FLAG\_FILL\_REPEAT | The AutoFill action will be repeated with the new value on a non-empty cell. Cannot combine with FLAG\_FILL\_FLASH. |
+| FLAG\_FILL\_EXPAND\_SELECTION | Selects the destination cells after the AutoFill action. |
 
 `nIncrement`
 

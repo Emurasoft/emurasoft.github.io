@@ -3,7 +3,7 @@
 Shows or hides the tooltip. You can use this inline function or explicitly send the [EE\_SHOW\_TIP](../message/ee_show_tip) message.
 
 ```cpp
-Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
+void Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
 ```
 
 ## Parameters

@@ -5,7 +5,9 @@ string. You can use this inline function or explicitly send the
 [EE\_LOAD\_FILEW](../message/ee_load_filew) message.
 
 ```cpp
-Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCWSTR szFileName
+BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCWSTR szFileName
+);
+BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* pLoadFileInfo, LPCWSTR szFileName
 );
 ```
 
@@ -17,7 +19,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `pLoadFileInfo`
 
-Pointer to a [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) structure. If this parameter is NULL, Editor\_LoadFileW will
+Pointer to a [LOAD\_FILE\_INFO\_EX or LOAD\_FILE\_INFO\_EX\_V2](../structure/load_file_info) structure. Use LOAD\_FILE\_INFO\_EX\_V2 to specify the initial cursor position. If this parameter is NULL, Editor\_LoadFileW will
 open a file by a method predefined by the properties.
 
 `szFileName`

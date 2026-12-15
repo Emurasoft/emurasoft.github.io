@@ -3,7 +3,7 @@
 Shows or hides the outline. You can use this inline function or explicitly send the [EE\_SHOW\_OUTLINE](../message/ee_show_outline) message.
 
 ```cpp
-Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
+void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 ```
 
 ## Parameters

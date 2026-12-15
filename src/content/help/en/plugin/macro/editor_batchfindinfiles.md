@@ -7,8 +7,10 @@ current file. You can use this inline function or explicitly send the
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) message.
 
 ```cpp
-Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pBatchGrepInfo );
+BOOL Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pBatchGrepInfo );
 ```
+
+This inline function is available only if `EE_STRICT` is defined before plugin.h is included.
 
 ## Parameters
 

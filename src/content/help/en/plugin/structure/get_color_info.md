@@ -57,6 +57,7 @@ typedef struct _GET_COLOR_INFO {
 | SMART\_COLOR\_FONT\_ITALIC | The font is italic. |
 | SMART\_COLOR\_FONT\_WIGGLY | The font is wiggly. |
 | SMART\_COLOR\_FONT\_DOTTED | In case of lines, the specified lines are dotted. |
+| SMART\_COLOR\_FONT\_THICK\_LINE | In case of lines, the specified lines are thick. |
 
 ## Version
 

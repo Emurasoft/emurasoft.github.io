@@ -1,10 +1,10 @@
 # Editor\_GetFilter
 
 Retrieves the filter strings and settings for the current document. You can use this inline function or explicitly send
-the [EE\_GET\_FILTER](../message/ee_filter) message.
+the [EE\_GET\_FILTER](../message/ee_get_filter) message.
 
 ```cpp
-Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, UINT64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd )
+int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, DWORD64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd );
 ```
 
 ## Parameters
@@ -12,6 +12,10 @@ Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int*
 `hwnd`
 
 Specifies the window handle of the view or frame of EmEditor.
+
+`iFilter`
+
+Specifies the zero-based index of the filter level to retrieve. If -1 is specified, the function returns the number of filters, and the other parameters are not used.
 
 `pszFilter`
 
@@ -49,7 +53,7 @@ Specifies the pointer to the integer to retrieve the index of ending of the colu
 ## Return Values
 
 The return value
-is TRUE if the iFilter is 0 or larger and the message was successful. The return value is the number of filters if the iFilter is -1.
+is TRUE if the iFilter is 0 or larger and the message was successful. The return value is the number of filters if the iFilter is -1. The return value is 0 if the Filter toolbar has not been created.
 
 ## Version
 

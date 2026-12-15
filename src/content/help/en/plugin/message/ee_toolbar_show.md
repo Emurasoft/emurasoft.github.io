@@ -13,7 +13,7 @@ EE_TOOLBAR_SHOW
 
 `nToolbarID`
 
-Specifies the toolbar to close. This is the return value from the EE\_TOOLBAR\_OPEN message.
+Specifies the toolbar to show or hide. This is the return value from the EE\_TOOLBAR\_OPEN message.
 
 `bVisible`
 

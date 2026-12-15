@@ -3,7 +3,7 @@
 Sets a value into the Registry or an INI file depending on the EmEditor settings. You can use this inline function or explicitly send the [EE\_REG\_SET\_VALUE](../message/ee_reg_set_value) message.
 
 ```cpp
-Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE* lpData, DWORD cbData, DWORD dwFlags );
+LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE* lpData, DWORD cbData, DWORD dwFlags );
 ```
 
 ## Parameters

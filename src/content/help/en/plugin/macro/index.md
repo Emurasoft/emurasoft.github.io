@@ -82,6 +82,7 @@
 | [Editor\_GetTextW](editor_gettextw) | Retrieves the document text. |
 | [Editor\_GetUnicodeName](editor_getunicodename) | Retrieves the Unicode name of the specified character or string. |
 | [Editor\_GetVersion](editor_getversion) | Returns the version number. |
+| [Editor\_GetVersionEx](editor_getversion) | Returns the version number and the product type. |
 | [Editor\_GetWord](editor_getword) | Retrieves a word at the cursor position. |
 | [Editor\_Help](editor_help) | Displays the specified page of the Help. |
 | [Editor\_Info](editor_info) | Retrieves or sets the value of one of the information parameters used by EmEditor. |
@@ -107,6 +108,7 @@
 | [Editor\_MatchRegex](editor_matchregex) | Determines whether a string matches a specified regular expression. |
 | [Editor\_Numbering](editor_numbering) | Inserts numbering at the cursor position or vertical selection. |
 | [Editor\_OutputDir](editor_outputdir) | Sets the current directory for the Output Bar. |
+| [Editor\_OutputProcess](editor_outputprocess) | Runs a program and redirects its output to the Output Bar. |
 | [Editor\_OutputString](editor_outputstring) | Appends a string to the Output Bar. |
 | [Editor\_OverwriteA](editor_overwritea) | Inserts an ANSI string by overwriting the existing string at the current cursor position. |
 | [Editor\_OverwriteW](editor_overwritew) | Inserts a Unicode string by overwriting the existing string at the current cursor position. |
@@ -271,6 +273,7 @@ editor_manageduplicates
 editor_matchregex
 editor_numbering
 editor_outputdir
+editor_outputprocess
 editor_outputstring
 editor_overwritea
 editor_overwritew

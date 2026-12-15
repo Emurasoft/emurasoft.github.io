@@ -20,8 +20,8 @@ following values.
 |     |     |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
-| VERSION\_STD | EmEditor Standard |
+| VERSION\_FREE | EmEditor Free |
 
 ## Return Values
 
-Returns the version number multiplied by 10000. For instance, if the version number is 25.1.907, the return value will be 251907.
+Returns the version number as major × 10000 + minor × 1000 + revision. For instance, if the version number is 25.1.907, the return value will be 251907.

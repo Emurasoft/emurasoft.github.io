@@ -13,7 +13,7 @@ wParam = 0;
 
 `pRegSetValueInfo`
 
-Pointer to the [REG\_SET\_VALUE\_INFO structure](../structure/reg_set_value_info).
+Pointer to the [REG\_SET\_VALUE\_INFO structure](../structure/reg_set_value_info). The `cbSize` member must be sizeof(REG\_SET\_VALUE\_INFO); otherwise, the message does nothing and returns zero.
 
 ## Return Values
 

@@ -6,7 +6,7 @@ as a Unicode string. You can send this message explicitly or use the
 
 ```cpp
 EE_INSERT_FILEW
-wParam = (WPARAM) (LOAD_FILE_INFO*) pLoadFileInfo;
+wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
 lParam = (LPARAM) (LPCWSTR) szFileName;
 ```
 
@@ -14,7 +14,7 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 `pLoadFileInfo`
 
-Pointer to a [LOAD\_FILE\_INFO](../structure/load_file_info) structure. If this parameter is NULL, EE\_INSERT\_FILEW will
+Pointer to a [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) structure. If this parameter is NULL, EE\_INSERT\_FILEW will
 open a file by a method predefined by the properties.
 
 `szFileName`

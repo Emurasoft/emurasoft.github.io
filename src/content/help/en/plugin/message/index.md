@@ -47,7 +47,7 @@
 | [EE\_GET\_LINEW](ee_get_linew) | Retrieves the Unicode text on the specified line. |
 | [EE\_GET\_MARGIN](ee_get_margin) | Retrieves the margin size. |
 | [EE\_GET\_MODIFIED](ee_get_modified) | Retrieves the modified state of the text. |
-| [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) | Retrieves the information of a specified selection when multiple selections are available. |
+| [EE\_GET\_MULTI\_SEL](ee_get_multi_sel) | Retrieves the information of a specified selection when multiple selections are available. |
 | [EE\_GET\_OUTLINE\_LEVEL](ee_get_outline_level) | Retrieves the outline level for the specified logical line. |
 | [EE\_GET\_OUTPUT\_STRING](ee_get_output_string) | Retrieves the text in the Output Bar. |
 | [EE\_GET\_PAGE\_SIZE](ee_get_page_size) | Retrieves a page size. |
@@ -88,6 +88,7 @@
 | [EE\_MATCH\_REGEX](ee_match_regex) | Searches a string for a regular expression. |
 | [EE\_NUMBERING](ee_numbering) | Inserts numbering at the cursor position or vertical selection. |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | Sets the current directory for the Output Bar. |
+| [EE\_OUTPUT\_PROCESS](ee_output_process) | Runs a program and redirects its output to the Output Bar, or sends text to the running program. |
 | [EE\_OUTPUT\_STRING](ee_output_string) | Appends a string to the Output Bar. |
 | [EE\_PIVOT\_TABLE](ee_pivot_table) | Creates a pivot table in the CSV document. |
 | [EE\_QUERY\_STATUS](ee_query_status) | Queries the status of the command, whether the command is enabled and whether the command is a checked status. |
@@ -246,6 +247,7 @@ ee_manage_duplicates
 ee_match_regex
 ee_numbering
 ee_output_dir
+ee_output_process
 ee_output_string
 ee_pivot_table
 ee_query_status

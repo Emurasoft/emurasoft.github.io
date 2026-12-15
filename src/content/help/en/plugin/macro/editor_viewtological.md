@@ -6,7 +6,7 @@ coordinates. You can use this inline function or explicitly send the
 message.
 
 ```cpp
-Editor_ViewToLogical( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptLogical );
+void Editor_ViewToLogical( HWND hwnd, const POINT_PTR* pptView, POINT_PTR* pptLogical );
 ```
 
 ## Parameters

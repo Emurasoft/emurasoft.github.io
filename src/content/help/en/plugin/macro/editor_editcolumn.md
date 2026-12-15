@@ -3,7 +3,7 @@
 Moves, copies, deletes, or combines specified columns of the current CSV document. You can use this inline function or explicitly send the [EE\_EDIT\_COLUMN](../message/ee_edit_column) message.
 
 ```cpp
-HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPWSTR pszLocale = NULL );
+HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## Parameters
@@ -18,19 +18,19 @@ You can specify one of the following values.
 
 | Value | Meaning |
 | --- | --- |
-| COLUMN\_MOVE | Moves columns from `iColumn1` through `iColumn2` before `iColumnTo`. |
-| COLUMN\_COPY | Copies columns from `iColumn1` through `iColumn2` before `iColumnTo`. |
-| COLUMN\_CONCAT | Concatenates columns from `iColumn1` through `iColumn2`, optionally using `pszInsert` as a separator. |
-| COLUMN\_COALESCE | Combines columns from `iColumn1` through `iColumn2` into one column using the first non-empty value. |
-| COLUMN\_DELETE | Deletes columns from `iColumn1` through `iColumn2`. |
-| COLUMN\_SELECT | Selects columns from `iColumn1` through `iColumn2`. |
-| COLUMN\_SELECT\_NO\_HEADINGS | Selects columns from `iColumn1` through `iColumn2`, excluding headings. |
+| COLUMN\_MOVE | Moves columns from `iColumnFrom1` through `iColumnFrom2` before `iColumnTo`. |
+| COLUMN\_COPY | Copies columns from `iColumnFrom1` through `iColumnFrom2` before `iColumnTo`. |
+| COLUMN\_CONCAT | Concatenates columns from `iColumnFrom1` through `iColumnFrom2`, optionally using `pszInsert` as a separator. |
+| COLUMN\_COALESCE | Combines columns from `iColumnFrom1` through `iColumnFrom2` into one column using the first non-empty value. |
+| COLUMN\_DELETE | Deletes columns from `iColumnFrom1` through `iColumnFrom2`. |
+| COLUMN\_SELECT | Selects columns from `iColumnFrom1` through `iColumnFrom2`. |
+| COLUMN\_SELECT\_NO\_HEADINGS | Selects columns from `iColumnFrom1` through `iColumnFrom2`, excluding headings. |
 
-`iColumn1`
+`iColumnFrom1`
 
-Specifies the first column to apply the message.
+Specifies the first column to apply the message. Column indexes of this function are one-based.
 
-`iColumn2`
+`iColumnFrom2`
 
 Specifies the last column to apply the message.
 

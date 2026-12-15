@@ -3,9 +3,11 @@
 Retrieves the modified state of the text of the specified document. You can use this inline function or explicitly send the [EE\_GET\_MODIFIED](../message/ee_get_modified) message.
 
 ```cpp
-Editor_DocGetModified( HWND hwnd, int iDoc );
-Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
+BOOL Editor_DocGetModified( HWND hwnd, int iDoc );
+BOOL Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 ```
+
+The overload with `hDoc` is available only if `EE_STRICT` is defined before plugin.h is included.
 
 ## Parameters
 

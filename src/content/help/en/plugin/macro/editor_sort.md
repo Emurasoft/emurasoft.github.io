@@ -4,7 +4,7 @@ Sorts the document. You can use this inline function or explicitly send
 the [EE\_SORT](../message/ee_sort) message.
 
 ```cpp
-Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN_INFO* anColumns, BOOL* pbModified );
+HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN_INFO* anColumns, BOOL* pbModified );
 ```
 
 ## Parameters
@@ -24,6 +24,7 @@ Specifies a combination of the following values.
 | NORM\_IGNORENONSPACE | Nonspacing characters are ignored. |
 | NORM\_IGNORESYMBOLS | Symbols are ignored. |
 | NORM\_IGNOREWIDTH | The difference between half-width and full-width characters is ignored. |
+| SORT\_ASCEND | Sorts in ascending order. If this flag is not specified, the sort is in descending order. |
 | SORT\_BINARY\_COMPARISON | Fast binary comparison is used to sort. The locale information is ignored. |
 | SORT\_COLUMNS | Sorts columns. If this is not specified the message sorts lines. |
 | SORT\_DATE | Sorts date and time. |
@@ -31,7 +32,7 @@ Specifies a combination of the following values.
 | SORT\_DIGITSASNUMBERS | Digits are sorted as numbers even when sorted by alphabetical order. |
 | SORT\_DIGIT\_GROUPING | Allows digit grouping in numbers. |
 | SORT\_IGNORE\_PREFIX | Leading non-numeric characters are ignored when using Sort Smallest to Largest or Sort Largest to Smallest commands. |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | Inspects the whole lines even when vertical selection or multiple selections exist. |
+| SORT\_INSPECT\_NOT\_SEL\_ONLY | Inspects the whole lines even when vertical selection or multiple selections exist. This has the same value as SORT\_REMOVE\_EMPTY; when SORT\_COLUMNS is specified, the value is read as SORT\_REMOVE\_EMPTY. |
 | SORT\_IPV4 | Sorts IPv4 addresses. |
 | SORT\_IPV6 | Sorts IPv6 addresses. |
 | SORT\_LENGTH | Sorts strings by the number of characters. |
@@ -41,7 +42,7 @@ Specifies a combination of the following values.
 | SORT\_GROUP\_IDENTICAL | Groups identical strings when sorted by occurrence. Must be specified with SORT\_OCCURRENCE. |
 | SORT\_OCCURRENCE | Sorts by occurrence. |
 | SORT\_RANDOM | Sorts randomly. |
-| SORT\_REMOVE\_EMPTY | Removes columns with an empty cell at the specified line if SORT\_COLUMNS is also specified. |
+| SORT\_REMOVE\_EMPTY | Removes columns with an empty cell at the specified line if SORT\_COLUMNS is also specified. This has the same value as SORT\_INSPECT\_NOT\_SEL\_ONLY. |
 | SORT\_REVERSE | Sorts in reverse order. |
 | SORT\_SELECTION\_ONLY | Inspects only the selected lines. |
 | SORT\_STABLE | Stable sort is used. The stable sort maintains the relative order of records. The stable sort is usually slower. |
@@ -50,13 +51,15 @@ Specifies a combination of the following values.
 | SORT\_UNQUOTE\_CELLS | Compares unquoted strings in cells of CSV documents. For instance, when a cell strings is _"a""b"_, the actual string to compare will be _a"b_. |
 | SORT\_WORDS | Sorts strings by the number of words. |
 
+If SORT\_COLUMNS is not specified, only SORT\_SELECTION\_ONLY and the comparison options (NORM\_IGNORECASE, NORM\_IGNOREKANATYPE, NORM\_IGNORENONSPACE, NORM\_IGNORESYMBOLS, NORM\_IGNOREWIDTH, SORT\_BINARY\_COMPARISON, SORT\_DIGITSASNUMBERS, SORT\_DIGIT\_GROUPING, SORT\_GROUP\_IDENTICAL, SORT\_IGNORE\_PREFIX, SORT\_INSPECT\_NOT\_SEL\_ONLY, SORT\_LENGTH\_VIEW, SORT\_MOVE\_CURSOR, SORT\_STABLE, SORT\_STRINGSORT, SORT\_UNQUOTE\_CELLS) are read from this parameter, and they apply to every column. The sort type (SORT\_TEXT, SORT\_NUM, SORT\_DATE, SORT\_LENGTH, SORT\_WORDS, SORT\_OCCURRENCE, SORT\_RANDOM, SORT\_REVERSE, SORT\_IPV4, or SORT\_IPV6), SORT\_ASCEND, and SORT\_DELETE\_DUPLICATE must be specified in the `nFlags` member of each [COLUMN\_INFO structure](../structure/column_info). If SORT\_COLUMNS is specified, `nNumOfColumns` must be 1, and this parameter is combined with the `nFlags` member of the COLUMN\_INFO structure.
+
 `pszLocale`
 
 Specifies the locale used to sort. If this is empty, the locale specified in the Customize dialog box is used.
 
-`bModified`
+`pbModified`
 
-This field will be set to TRUE if the document is modified while the message is processed, otherwise it will be set to FALSE.
+Pointer to a variable that will be set to TRUE if the document is modified while the message is processed, otherwise it will be set to FALSE.
 
 `nNumOfColumns`
 

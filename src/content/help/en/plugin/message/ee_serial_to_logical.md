@@ -8,7 +8,7 @@ inline function.
 
 ```cpp
 EE_SERIAL_TO_LOGICAL
-wParam = (WPARAM) (UINT) nSerial;
+wParam = (WPARAM) (UINT_PTR) nSerial;
 lParam = (LPARAM) (POINT_PTR*) pptLogical;
 ```
 

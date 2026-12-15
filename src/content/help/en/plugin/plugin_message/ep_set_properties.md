@@ -13,7 +13,7 @@ lParam = 0;
 
 `hwndParent`
 
-The window handle of the Plug-ins Settings dialog box.
+The window handle of the Plug-ins Settings dialog box, or the window handle to the EmEditor view when the properties are opened from a menu.
 
 ## Return Values
 

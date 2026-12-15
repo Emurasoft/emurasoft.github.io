@@ -4,8 +4,8 @@ Filters the document with the specified string and settings. You can use this in
 the [EE\_FILTER](../message/ee_filter) message.
 
 ```cpp
-Editor_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT64 nFlags,
-INT_PTR xBegin, INT_PTR xEnd );
+int Editor_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT64 nFlags,
+INT_PTR xBegin, INT_PTR xEnd, int nVisibleLinesAbove = -1, int nVisibleLinesBelow = -1 );
 ```
 
 ## Parameters
@@ -33,12 +33,13 @@ You can specify a combination of the following values.
 | FLAG\_FIND\_CONTINUE | Specifies the EE\_FILTER message called next time should not clear the filter. This filter is not applied immediately after this message is called. This flag is used when you want to create multiple levels of the filter. It is similar to the FLAG\_FIND\_KEEP\_PREVIOUS flag, but since the actual filter is not applied each time the message is called, this method works faster if there are multiple filter levels. |
 | FLAG\_FIND\_CR\_LF | Matches lines of which the newline character is CR and LF. This flag must be combined with FLAG\_FIND\_MATCH\_NL. |
 | FLAG\_FIND\_CR\_ONLY | Matches lines of which the newline character is CR only. This flag must be combined with FLAG\_FIND\_MATCH\_NL. |
+| FLAG\_FIND\_EMBEDDED\_NL | Matches embedded newlines in CSV documents and does not match other newlines. |
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. |
 | FLAG\_FIND\_FUZZY | Uses fuzzy matching. |
 | FLAG\_FIND\_KEEP\_PREVIOUS | Specifies the EE\_FILTER message should not clear the existing filter before applying the new filter. This flag is used when you want to create multiple levels of the filter. |
 | FLAG\_FIND\_LOGICAL\_OR | Specifies a logical disjunction (logical OR) to the previous level in case of multiple levels of the filter. |
 | FLAG\_FIND\_LF\_ONLY | Matches lines of which the newline character is LF only. This flag must be combined with FLAG\_FIND\_MATCH\_NL. |
-| FLAG\_FIND\_LINK\_FILE | Specifies `pszFilter` is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. `pszFilter` may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. |
+| FLAG\_FIND\_LINK\_FILE | Specifies `szFilter` is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. `szFilter` may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. |
 | FLAG\_FIND\_MATCH\_NL | Matches specified newline characters. This flag should be combined with FLAG\_FIND\_CR\_LF, FLAG\_FIND\_CR\_ONLY, FLAG\_FIND\_LF\_ONLY, and/or FLAG\_FIND\_NL\_OTHERS. |
 | FLAG\_FIND\_NEGATIVE | Shows the Filter toolbar and excludes the lines that match the specified string. |
 | FLAG\_FIND\_NL\_OTHERS | Matches lines without a newline character. These lines includes the last line of the file and very long lines that continue to the next line without a newline character. This flag must be combined with FLAG\_FIND\_MATCH\_NL. |
@@ -58,6 +59,14 @@ count the last portion of the text and specify as `xEnd`.
 
 Specifies the index of ending of the column (in logical characters) of the text you want to search, or -1 if you want to search
 all the rest of the text.
+
+`nVisibleLinesAbove`
+
+Specifies the number of lines to display above each matched line. If -1 is specified or this parameter is omitted, the current setting is not changed.
+
+`nVisibleLinesBelow`
+
+Specifies the number of lines to display below each matched line. If -1 is specified or this parameter is omitted, the current setting is not changed.
 
 ## Return Values
 

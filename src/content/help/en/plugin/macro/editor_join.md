@@ -4,7 +4,7 @@ Combines two CSV documents specifying key columns, using a method similar to JOI
 the [EE\_JOIN](../message/ee_join) message.
 
 ```cpp
-Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, LPCWSTR pszDocument2, LPCWSTR pszColumn2, LPCWSTR pszSelect, int* piDocument3 );
+int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, LPCWSTR pszDocument2, LPCWSTR pszColumn2, LPCWSTR pszSelect, LPCWSTR pszSeparator, int nLimit, int* piDocument3 );
 ```
 
 ## Parameters
@@ -57,6 +57,14 @@ Specifies the string to identify the key column of the second document. The form
 `pszSelect`
 
 Specifies the string to select which columns to include in the output document. For example, "file1.csv>column1,file2.csv>column2".
+
+`pszSeparator`
+
+Specifies a string as a separator when splitting a cell. This parameter is ignored unless JOIN\_FLAG\_MATCH\_SPLIT\_BOTH or JOIN\_FLAG\_MATCH\_SPLIT\_ONE is specified.
+
+`nLimit`
+
+Specifies the maximum number of splits per cell. If 0 is specified, the number of splits is not limited. This parameter is ignored unless JOIN\_FLAG\_MATCH\_SPLIT\_BOTH or JOIN\_FLAG\_MATCH\_SPLIT\_ONE is specified.
 
 `piDocument3`
 

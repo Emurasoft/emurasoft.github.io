@@ -17,7 +17,9 @@ Pointer to the [`EXEC_PLUGIN_INFO` structure](../structure/exec_plugin_info).
 
 ## Return Value
 
-The return value is a negative value If an error occurs. Otherwise, if PLUGIN\_FLAG\_EXEC\_COMMAND is specified, the return value is 0. If PLUGIN\_FLAG\_USER\_MSG is specified, the meaning of the return values depends on each plug-in. If PLUGIN\_FLAG\_QUERY\_STATUS is specified, the method returns a combination of the following values.
+If the plug-in was executed, the return value is S\_OK. If the plug-in cannot be found, the return value is E\_CANNOT\_FIND\_PLUGIN. If PLUGIN\_FLAG\_USER\_MSG is specified and the plug-in does not export the PlugInProc function, the return value is E\_NOTIMPL. If the `cbSize` member of the `EXEC_PLUGIN_INFO` structure is not valid, the return value is 0 and nothing is done.
+
+The result is stored in the `nResult` member of the `EXEC_PLUGIN_INFO` structure. If PLUGIN\_FLAG\_EXEC\_COMMAND is specified, `nResult` is 0. If PLUGIN\_FLAG\_USER\_MSG is specified, the meaning of `nResult` depends on each plug-in. If PLUGIN\_FLAG\_QUERY\_STATUS is specified, `nResult` is a combination of the following values.
 
 |     |     |
 | --- | --- |

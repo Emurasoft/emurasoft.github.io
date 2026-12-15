@@ -62,14 +62,6 @@ Additionally, you may specify one of the following values.
 
 On return, this field will contain the total number of the occurrences of the matched string in all the searched files. If this is not used for replacing in files, the return value is the total number of lines containing matched strings in all the searched files.
 
-`pszFind`
-
-Specifies a string to search for.
-
-`pszReplace`
-
-When replacing in files, specifies a string to replace with.
-
 `pszPath`
 
 Specifies a path to search from. It can include wild cards such as \* and
@@ -77,12 +69,12 @@ Specifies a path to search from. It can include wild cards such as \* and
 
 `pszBackupPath`
 
-When replacing in files, specifies the backup folder, if `nFlags`
+When replacing in files, specifies the backup folder, if `nBatchFlags`
 includes FLAG\_REPLACE\_BACKUP.
 
 `pszFilesToIgnore`
 
-If `nFlags` includes FLAG\_FIND\_IGNORE\_FILES, specifies the file or
+If `nBatchFlags` includes FLAG\_FIND\_IGNORE\_FILES, specifies the file or
 folder names to ignore. It can include wild cards such as \* and ?. To
 specify multiple files, use semicolons (;) to separate them.
 

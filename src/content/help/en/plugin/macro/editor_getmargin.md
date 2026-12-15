@@ -5,7 +5,7 @@ the [EE\_GET\_MARGIN](../message/ee_get_margin)
 message.
 
 ```cpp
-Editor_Convert( HWND hwnd );
+UINT_PTR Editor_GetMargin( HWND hwnd );
 ```
 
 ## Parameters

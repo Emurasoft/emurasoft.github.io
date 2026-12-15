@@ -3,7 +3,7 @@
 Sets the origin point of the selection. You can use this inline function or explicitly send the [EE\_SET\_ANCHOR\_POS](../message/ee_set_anchor_pos) message.
 
 ```cpp
-Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+HRESULT Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## Parameters
@@ -21,6 +21,8 @@ Specifies one of the following values.
 | POS\_VIEW | Display Coordinates |
 | POS\_LOGICAL\_A | Logical Coordinates (Count double-byte characters as two) |
 | POS\_LOGICAL\_W | Logical Coordinates (Count double-byte characters as one) |
+| POS\_CELL\_LOGICAL | CSV Cell Unit (Logical Coordinates) |
+| POS\_CELL\_VIEW | CSV Cell Unit (Display Coordinates) |
 
 `pptPos`
 
@@ -29,4 +31,4 @@ selection.
 
 ## Return Values
 
-The return value is not used.
+Returns `S_OK` if successful. Returns `E_INVALIDARG` if `pptPos` is NULL or the specified position is invalid.

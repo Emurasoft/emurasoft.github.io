@@ -1,7 +1,7 @@
 # EE\_CONVERT
 
-Converts characters. You can send this message explicitly or use the
-[Editor\_Convert](../macro/editor_convert) inline function.
+Converts characters. You can send this message explicitly. The
+[Editor\_Convert](../macro/editor_convert) inline function sends the [EE\_CONVERT\_EX](ee_convert_ex) message instead.
 
 ```cpp
 EE_CONVERT
@@ -25,6 +25,32 @@ You can specify a combination of the following values.
 | FLAG\_MAKE\_LOWER\_L | Converts to lowercase characters (locale-dependent). |
 | FLAG\_MAKE\_UPPER\_L | Converts to uppercase characters (locale-dependent). |
 | FLAG\_CAPITALIZE\_L | Capitalizes the first letter of each word (locale-dependent). |
+| FLAG\_NORM\_FORM\_C | Normalizes to Normalization Form C. |
+| FLAG\_NORM\_FORM\_D | Normalizes to Normalization Form D. |
+| FLAG\_NORM\_FORM\_KC | Normalizes to Normalization Form KC. |
+| FLAG\_NORM\_FORM\_KD | Normalizes to Normalization Form KD. |
+| FLAG\_TRIM\_RIGHT | Deletes white spaces at the end of lines. |
+| FLAG\_TRIM\_LEFT | Deletes white spaces at the beginning of lines. |
+| FLAG\_INDENT | Indents the lines. |
+| FLAG\_UNINDENT | Unindents the lines. |
+| FLAG\_ENCODE\_HTML\_CHAR\_REF | Encodes to HTML character references. |
+| FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | Encodes to HTML character entity references. |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | Decodes HTML character references. |
+| FLAG\_ENCODE\_UCN | Encodes to Universal Character Names. |
+| FLAG\_DECODE\_UCN | Decodes Universal Character Names. |
+| FLAG\_ENCODE\_PERCENT | Encodes with percent encoding. |
+| FLAG\_ENCODE\_PERCENT\_UTF8 | Encodes with percent encoding (UTF-8). |
+| FLAG\_DECODE\_PERCENT | Decodes percent encoding. |
+| FLAG\_DECODE\_PERCENT\_UTF8 | Decodes percent encoding (UTF-8). |
+| FLAG\_ENCODE\_BASE64 | Encodes with Base64. |
+| FLAG\_ENCODE\_BASE64\_UTF8 | Encodes with Base64 (UTF-8). |
+| FLAG\_DECODE\_BASE64 | Decodes Base64. |
+| FLAG\_DECODE\_BASE64\_UTF8 | Decodes Base64 (UTF-8). |
+| FLAG\_DECODE\_MIME\_BASE64 | Decodes MIME Base64. |
+| FLAG\_MARKDOWN\_TO\_HTML | Converts Markdown to HTML. |
+| FLAG\_HTML\_TO\_MARKDOWN | Converts HTML to Markdown. |
+| FLAG\_MARKDOWN\_TO\_TEXT | Converts Markdown to plain text. |
+| FLAG\_HTML\_TO\_TEXT | Converts HTML to plain text. |
 | FLAG\_CONVERT\_SELECT\_ALL | Converts the entire text. If this flag is not set, EE\_CONVERT converts the characters only in the selection. |
 | FLAG\_CONVERT\_KATA | Converts Katakana. |
 | FLAG\_CONVERT\_ALPHANUMERIC | Converts Alphabets and numeric characters. |

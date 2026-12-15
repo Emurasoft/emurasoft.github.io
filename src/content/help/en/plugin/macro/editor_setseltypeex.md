@@ -4,7 +4,7 @@ Sets the type of selection status. You can use this inline function or explicitl
 the [EE\_SET\_SEL\_TYPE message](../message/ee_set_sel_type).
 
 ```cpp
-Editor_SetSelTypeEx( hwnd, bNeedAlways, nSelType );
+void Editor_SetSelTypeEx( HWND hwnd, BOOL bNeedAlways, UINT nSelType );
 ```
 
 ## Parameters

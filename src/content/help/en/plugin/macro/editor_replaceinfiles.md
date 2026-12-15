@@ -5,7 +5,7 @@ use this inline function or explicitly send the
 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) message.
 
 ```cpp
-Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
+BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
 
 ## Parameters

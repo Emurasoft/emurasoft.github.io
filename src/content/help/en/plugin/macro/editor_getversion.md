@@ -5,8 +5,8 @@ the [EE\_GET\_VERSION](../message/ee_get_version)
 message.
 
 ```cpp
-Editor_GetVersion( HWND hwnd );
-Editor_GetVersionEx( HWND hwnd, int* pnProductType );
+UINT Editor_GetVersion( HWND hwnd );
+UINT Editor_GetVersionEx( HWND hwnd, UINT* pnProductType );
 ```
 
 ## Parameters
@@ -17,14 +17,14 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `pnProductType`
 
-Specifies a pointer to an integer value. This message returns one of the
+Specifies a pointer to an unsigned integer value. This message returns one of the
 following value.
 
 |     |     |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
-| VERSION\_STD | EmEditor Standard |
+| VERSION\_FREE | EmEditor Free |
 
 ## Return Values
 
-Returns the version number multiplied by 10000. For instance, if the version number is 25.1.907, the return value will be 251907.
+Returns the major version number multiplied by 10000, plus the minor version number multiplied by 1000, plus the third part of the version number. For instance, if the version number is 25.1.907, the return value will be 251907.

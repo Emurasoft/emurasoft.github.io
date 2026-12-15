@@ -5,7 +5,7 @@ use this inline function or explicitly send the
 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) message. This inline function is obsolete. Newer plug-ins should use the [Editor\_ReplaceInFiles inline function](editor_replaceinfiles) instead.
 
 ```cpp
-Editor_ReplaceInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
+BOOL Editor_ReplaceInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );
 ```
 
 ## Parameters

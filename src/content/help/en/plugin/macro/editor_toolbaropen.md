@@ -5,7 +5,7 @@ the [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open)
 message.
 
 ```cpp
-Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
+UINT Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
 ```
 
 ## Parameters

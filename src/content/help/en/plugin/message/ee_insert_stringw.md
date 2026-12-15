@@ -24,6 +24,7 @@ Specifies a combination of the following values.
 | OVERWRITE\_OVERWRITE | Always overwrites the existing string. |
 | KEEP\_SOURCE\_RETURN\_TYPE | Keep the return type (CR only, LF only or both CR and LF) specified in the szString parameter. |
 | KEEP\_DEST\_RETURN\_TYPE | Keep the destination return type (CR only, LF only or both CR and LF). |
+| INSERT\_STRING\_BSTR | `szString` is a BSTR. Its length is taken from `SysStringLen`, so the string may contain null characters. |
 
 `szString`
 
@@ -31,7 +32,7 @@ Specifies the string to be inserted.
 
 ## Return Values
 
-The return value is not used.
+The return value is S\_OK. If INSERT\_STRING\_BSTR is specified and the string contains a null character while the document is not opened in a binary encoding, nothing is inserted and the return value is E\_NULL\_FOUND.
 
 ## Version
 

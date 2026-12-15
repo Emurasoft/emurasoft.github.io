@@ -4,7 +4,7 @@ Replaces an ANSI string. This inline function is obsolete. Newer plug-ins should
 [EE\_REPLACEA](../message/ee_replacea) message.
 
 ```cpp
-Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+int Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
 ```
 
 ## Parameters
@@ -33,7 +33,7 @@ You can specify a combination of the following values.
 
 Specifies a string to search and a string to replace. You must specify the
 string to search and the string to replace, in that order. The null
-character ('\\0') must be inserted between the two.
+character ('\\0') must be inserted between the two. The strings are converted to Unicode with the code page of the document.
 
 ## Return Values
 

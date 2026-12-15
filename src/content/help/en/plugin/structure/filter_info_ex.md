@@ -47,6 +47,7 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_REG\_EXP | Uses a regular expression. |
 | FLAG\_FIND\_REMOVE\_LAST | Removes the last added filter level. |
 | FLAG\_FIND\_UNBOOKMARKED\_ONLY | Matches unbookmarked lines only. This flag cannot be combined with FLAG\_FIND\_BOOKMARKED\_ONLY. |
+| FLAG\_FIND\_WHOLE\_STRING | Matches whole strings. |
 | FLAG\_FILTER\_BEGIN | Specifies a begin filter. This flag cannot be combined with FLAG\_FILTER\_END. |
 | FLAG\_FILTER\_END | Specifies an end filter. This flag cannot be combined with FLAG\_FILTER\_BEGIN. |
 

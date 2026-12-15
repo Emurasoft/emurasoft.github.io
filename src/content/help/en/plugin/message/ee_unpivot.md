@@ -4,7 +4,7 @@ Converts columns into rows by flattening the CSV data. You can send this message
 
 ```cpp
 EE_UNPIVOT
-wParam = (WPARAM)(UNPIVOT*)pInfo;
+wParam = (WPARAM)(UNPIVOT_INFO*)pInfo;
 lParam = 0;
 ```
 

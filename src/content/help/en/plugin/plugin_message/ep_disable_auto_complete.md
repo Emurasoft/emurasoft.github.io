@@ -1,21 +1,20 @@
 # EP\_DISABLE\_AUTO\_COMPLETE
 
-Queries whether the auto complete for brackets/quotation marks feature should be disabled. This feature is defined by the **Highlight**
-**Matching Parentheses/Brackets** check box in the
+Queries whether the auto complete for brackets/quotation marks feature should be disabled. This feature is defined by the **Auto-complete brackets/quotation marks** check box in the
 [**Highlight (2)** page](../../dlg/properties/highlight2/index) of configuration properties.
 
 ```
 EP_DISABLE_AUTO_COMPLETE
-hwnd = hwndParent;
+hwnd = hwndView;
 wParam = 0;
 lParam = 0;
 ```
 
 ## Parameters
 
-`hwndParent`
+`hwndView`
 
-The window handle of the Plug-ins Settings dialog box.
+The window handle to the EmEditor view.
 
 ## Return Values
 

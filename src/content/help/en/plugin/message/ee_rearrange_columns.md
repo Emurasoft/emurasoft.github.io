@@ -4,7 +4,7 @@ Rearranges CSV columns. You can send this message explicitly or use the [Editor\
 
 ```cpp
 EE_REARRANGE_COLUMNS
-wParam = (WPARAM) (REARRANGE_COLULMNS_INFO*)pInfo;
+wParam = (WPARAM) (REARRANGE_COLUMNS_INFO*)pInfo;
 lParam = 0;
 ```
 
@@ -12,12 +12,12 @@ lParam = 0;
 
 `pInfo`
 
-Specifies the pointer to the [REARRANGE\_COLUMNS\_INFO](../structure/rearrange_columns_info) structure.
+Specifies the pointer to the [REARRANGE\_COLUMNS\_INFO](../structure/rearrange_columns_info) structure. The `cbSize` member must be sizeof(REARRANGE\_COLUMNS\_INFO).
 
 ## Return Values
 
-If the message succeeds, the return value is zero. If the message fails,
-the return value is nonzero.
+The return value is an HRESULT. If the message succeeds, the return value is S\_OK (zero). If the message fails,
+the return value is an error value. In Fast View, the return value is E\_NOTIMPL unless editing is enabled.
 
 ## Version
 

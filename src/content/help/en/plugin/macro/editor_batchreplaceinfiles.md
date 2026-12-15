@@ -5,8 +5,10 @@ use this inline function or explicitly send the
 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) message.
 
 ```cpp
-Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
+BOOL Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
 ```
+
+This inline function is available only if `EE_STRICT` is defined before plugin.h is included.
 
 ## Parameters
 
@@ -18,7 +20,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 Specifies a pointer to the array of [FIND\_REPLACE\_INFO structures](../structure/find_replace_info).
 
-`pBatchGrepInfo`
+`pGrepInfo`
 
 Specifies a pointer to the [BATCH\_GREP\_INFO structure](../structure/batch_grep_info).
 

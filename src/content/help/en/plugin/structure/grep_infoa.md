@@ -5,7 +5,7 @@ Used by [Editor\_FindInFilesA macro](../macro/editor_findinfilesa),
 
 ```cpp
 typedef struct _GREP_INFOA {
-	UINT cbSize;
+	size_t cbSize;
 	UINT nCP;
 	UINT nFlags;
 	LPCSTR pszFind;

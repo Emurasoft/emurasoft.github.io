@@ -5,7 +5,7 @@ EmEditor. You can use this inline function or explicitly send the
 [EE\_INFO](../message/ee_info) message.
 
 ```cpp
-Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
+LRESULT Editor_Info( HWND hwnd, WPARAM nCmd, LPARAM lParam );
 ```
 
 ## Parameters

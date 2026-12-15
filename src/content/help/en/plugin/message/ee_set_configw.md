@@ -3,15 +3,20 @@
 Changes to a configuration specified by a Unicode string. You can send this
 message explicitly or use the
 [Editor\_SetConfigW](../macro/editor_setconfigw)
-inline function.
+inline function or the [Editor\_DocSetConfigW](../macro/editor_docsetconfigw) inline function.
 
 ```cpp
 EE_SET_CONFIGW
-wParam = 0;
+wParam = MAKEWPARAM(0, (iDoc)+1);
 lParam = (LPARAM) (LPCWSTR) szConfigName;
 ```
 
 ## Parameters
+
+`iDoc`
+
+Specifies the index of the target document. A one-based index should be specified at the higher word of wParam. If 0 is specified at the higher word of wParam, the currently active document will
+be targeted.
 
 `szConfigName`
 
@@ -19,4 +24,4 @@ Specifies a configuration by a Unicode string.
 
 ## Return Values
 
-The return value is not used.
+Returns TRUE if the configuration exists and is selected. Otherwise, returns FALSE.

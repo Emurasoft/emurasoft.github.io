@@ -5,7 +5,7 @@ Converts the display coordinates of a specified position to the device
 [EE\_VIEW\_TO\_DEV](../message/ee_view_to_dev) message.
 
 ```cpp
-Editor_ViewToDev( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptDev );
+void Editor_ViewToDev( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptDev );
 ```
 
 ## Parameters

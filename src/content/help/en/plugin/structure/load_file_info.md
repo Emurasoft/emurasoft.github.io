@@ -3,11 +3,14 @@
 Used by [Editor\_LoadFileA](../macro/editor_loadfilea)
 and [Editor\_LoadFileW](../macro/editor_loadfilew)
 inline functions ( [EE\_LOAD\_FILEA](../message/ee_load_filea) and
-[EE\_LOAD\_FILEW](../message/ee_load_filew) messages).
+[EE\_LOAD\_FILEW](../message/ee_load_filew) messages), and by [Editor\_InsertFileA](../macro/editor_insertfilea)
+and [Editor\_InsertFileW](../macro/editor_insertfilew)
+inline functions ( [EE\_INSERT\_FILEA](../message/ee_insert_filea) and
+[EE\_INSERT\_FILEW](../message/ee_insert_filew) messages).
 
 ```cpp
 typedef struct _LOAD_FILE_INFO_EX {
-	UINT cbSize;
+	size_t cbSize;
 	UINT nCP;
 	BOOL bDetectUnicode;
 	BOOL bDetectAll;
@@ -17,11 +20,27 @@ typedef struct _LOAD_FILE_INFO_EX {
 } LOAD_FILE_INFO_EX;
 ```
 
+The [EE\_LOAD\_FILEA](../message/ee_load_filea) and [EE\_LOAD\_FILEW](../message/ee_load_filew) messages also accept the LOAD\_FILE\_INFO\_EX\_V2 structure, which adds the initial cursor position.
+
+```cpp
+typedef struct _LOAD_FILE_INFO_EX_V2 {
+	size_t cbSize;
+	UINT nCP;
+	BOOL bDetectUnicode;
+	BOOL bDetectAll;
+	BOOL bDetectCharset;
+	BOOL bDetectUTF8;
+	UINT nFlags;
+	INT_PTR xCursor;
+	INT_PTR yCursor;
+} LOAD_FILE_INFO_EX_V2;
+```
+
 ## Fields
 
 `cbSize`
 
-Must be sizeof(LOAD\_FILE\_INFO\_EX).
+Must be sizeof(LOAD\_FILE\_INFO\_EX), or sizeof(LOAD\_FILE\_INFO\_EX\_V2) to use the `xCursor` and `yCursor` fields.
 
 `nCP`
 
@@ -69,3 +88,11 @@ Specifies a combination of the following values.
 | LFI\_USE\_DISK\_MODE | Uses the disk-based mode when opening a file. |
 | LFI\_DONT\_USE\_DISK\_MODE | Doesn't use the disk-based mode when opening a file. If neither LFI\_USE\_DISK\_MODE nor LFI\_DONT\_USE\_DISK\_MODE is specified, EmEditor automatically selects to use the disk-based mode depending on the size of the file that is about to be opened. |
 | LFI\_DONT\_ADD\_RECENT | Doesn't add the file path to the recent file list. |
+
+`xCursor`
+
+LOAD\_FILE\_INFO\_EX\_V2 only. Specifies the zero-based column, in logical coordinates, where the cursor is placed after the file is opened. Specify INT\_MIN for both `xCursor` and `yCursor` to keep the default cursor position.
+
+`yCursor`
+
+LOAD\_FILE\_INFO\_EX\_V2 only. Specifies the zero-based line, in logical coordinates, where the cursor is placed after the file is opened.

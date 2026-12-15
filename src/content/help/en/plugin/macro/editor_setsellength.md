@@ -5,7 +5,7 @@ Changes the character length of the selection. You can use this inline function 
 message.
 
 ```cpp
-Editor_SetSelLength( HWND hwnd, UINT nLen );
+void Editor_SetSelLength( HWND hwnd, UINT_PTR nLen );
 ```
 
 ## Parameters

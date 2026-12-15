@@ -5,7 +5,7 @@ being redrawn. You can use this inline function or explicitly send the
 [EE\_REDRAW](../message/ee_redraw) message.
 
 ```cpp
-Editor_Redraw( HWND hwnd, BOOL bRedraw );
+void Editor_Redraw( HWND hwnd, BOOL bRedraw );
 ```
 
 ## Parameters

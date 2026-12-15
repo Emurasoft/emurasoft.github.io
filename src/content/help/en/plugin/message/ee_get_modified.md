@@ -1,7 +1,7 @@
 # EE\_GET\_MODIFIED
 
 Retrieves the modified state of the text. You can send this message
-explicitly or use the [Editor\_GetModified](../macro/editor_getmodified) inline function or [Editor\_DocGetModified](../macro/editor_docgetmodified) inline function..
+explicitly or use the [Editor\_GetModified](../macro/editor_getmodified) inline function or [Editor\_DocGetModified](../macro/editor_docgetmodified) inline function.
 
 ```cpp
 EE_GET_MODIFIED

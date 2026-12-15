@@ -5,8 +5,9 @@
 | [ACTIVE\_STRING\_INFO](active_string_info) | Used by [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) message. |
 | [ATTR\_INFO](attr_info) | Used by [EE\_GET\_ATTR](../message/ee_get_attr) message. |
 | [AUTOFILL\_INFO](autofill_info) | Used by [EE\_AUTOFILL](../message/ee_autofill) message. |
-| [BATCH\_GREP\_INFO](batch_grep_info) | Used by [Editor\_BatchFindInFiles](../macro/editor_batchfindinfiles) and<br>[Editor\_BatchReplaceInFiles](../macro/editor_batchreplaceinfiles) inline functions ( [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) and [EE\_REPLACE\_IN\_FILESWmessage](../message/ee_replace_in_filesw) s). |
+| [BATCH\_GREP\_INFO](batch_grep_info) | Used by [Editor\_BatchFindInFiles](../macro/editor_batchfindinfiles) and<br>[Editor\_BatchReplaceInFiles](../macro/editor_batchreplaceinfiles) inline functions ( [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) and [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) messages). |
 | [BATCH\_INFO](batch_info) | Used by <br>[EE\_FIND\_REPLACE](../message/ee_find_replace) message. |
+| [CELL\_LOGICAL\_INFO](cell_logical_info) | Used by [EE\_INFO](../message/ee_info) message. |
 | [CLIP\_INFO](clip_info) | Used by [EE\_CLIP\_HISTORY](../message/ee_clip_history) message. |
 | [COLUMN\_INFO](column_info) | Used by the [SORT\_INFO structure](sort_info). |
 | [COLUMN\_STRUCT](column_struct) | Used by [Editor\_SetColumn](../macro/editor_setcolumn) inline function ( [EE\_SET\_COLUMN](../message/ee_set_column) message). |
@@ -19,6 +20,7 @@
 | [EXEC\_PLUGIN\_INFO](exec_plugin_info) | Used by [EE\_EXEC\_PLUGIN](../message/ee_exec_plugin) message. |
 | [EXTRACT\_FREQUENT\_INFO](extract_frequent_info) | Used by [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) message. |
 | [FAST\_VIEW\_DIFF\_PATH\_INFO](fast_view_diff_path_info) | Used by [EE\_INFO](../message/ee_info) message. |
+| [FILE\_POS\_INFO](file_pos_info) | Used by [EE\_INFO](../message/ee_info) message. |
 | [FILTER\_INFO](filter_info) | Used by [EE\_FILTER](../message/ee_filter) message. |
 | [FILTER\_INFO\_EX](filter_info_ex) | Used by [EE\_FILTER](../message/ee_filter) and [EE\_GET\_FILTER](../message/ee_get_filter) messages. |
 | [FIND\_REGEX\_INFO](find_regex_info) | Used by [Editor\_FindRegex](../macro/editor_findregex) inline function ( [EE\_FIND\_REGEX](../message/ee_find_regex) message). |
@@ -41,6 +43,7 @@
 | [OUTLINE\_ARRAY\_INFO](outline_array_info) | Used by <br>[Editor\_SetOutlineArray](../macro/editor_setoutlinearray) <br>inline function ( [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) message). |
 | [POINT\_PTR](point_ptr) | Used to specify a point position. In 32-bit plug-ins, POINT\_PTR is the same as the POINT structure. In 64-bit plug-ins, each field is extended to the 64-bit integer from the 32-bit integer. |
 | [PIVOT\_TABLE\_INFO](pivot_table_info) | Used by <br>[EE\_PIVOT\_TABLE](../message/ee_pivot_table) message. |
+| [PROCESS\_INFO](process_info) | Used by [Editor\_OutputProcess](../macro/editor_outputprocess) inline function ( [EE\_OUTPUT\_PROCESS](../message/ee_output_process) message). |
 | [QUERY\_STRING\_INFO](query_string_info) | Used by [EE\_QUERY\_STRING\_EX](../message/ee_query_string_ex) message. |
 | [REARRANGE\_COLUMNS\_INFO](rearrange_columns_info) | Used by [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) message. |
 | [REG\_QUERY\_VALUE\_INFO](reg_query_value_info) | Used by [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) message. |
@@ -51,6 +54,7 @@
 | [SORT\_INFO](sort_info) | Used by [EE\_SORT](../message/ee_sort) message. |
 | [STRING\_BUF](string_buf) | Used by [EE\_INFO](../message/ee_info) message. |
 | [SPLIT\_COLUMN\_INFO](split_column_info) | Used by [EE\_SPLIT\_COLUMN](../message/ee_split_column) message. |
+| [SUM\_INFO](sum_info) | Used by [EE\_INFO](../message/ee_info) message. |
 | [TEMP\_INFO](temp_info) | Used by [EE\_EDIT\_TEMP](../message/ee_edit_temp) message and [EVENT\_TEMP\_SAVING](../event/index) event. |
 | [TIP\_INFO](tip_info) | Used by [EE\_SHOW\_TIP](../message/ee_show_tip) message. |
 | [TOOLBAR\_INFO](toolbar_info) | Used by [Editor\_ToolbarOpen](../macro/editor_toolbaropen) inline function ( [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) message) and events related to custom toolbars. |
@@ -65,6 +69,7 @@ attr_info
 autofill_info
 batch_grep_info
 batch_info
+cell_logical_info
 clip_info
 column_info
 column_struct
@@ -77,6 +82,7 @@ edit_column_info
 exec_plugin_info
 extract_frequent_info
 fast_view_diff_path_info
+file_pos_info
 filter_info
 filter_info_ex
 find_regex_info
@@ -99,6 +105,7 @@ numbering_info
 outline_array_info
 pivot_table_info
 point_ptr
+process_info
 query_string_info
 rearrange_columns_info
 reg_query_value_info
@@ -109,6 +116,7 @@ size_ptr
 sort_info
 split_column_info
 string_buf
+sum_info
 temp_info
 tip_info
 toolbar_info

@@ -4,7 +4,7 @@ Runs a macro. You can use this inline function or explicitly send the [EE\_RUN\_
 message.
 
 ```cpp
-Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszMacroFile_, LPCWSTR _pszText_, const POINT_PTR* _pptOrgPos_, POINT_PTR* _pptCodePos_, POINT_PTR* _pptErrorPos_, HGLOBAL* _phstrResult_ );
+HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR pszMacroFile, LPCWSTR pszText, const POINT_PTR* pptOrgPos, const POINT_PTR* pptCodePos, POINT_PTR* pptErrorPos, HGLOBAL* phstrResult );
 ```
 
 ## Parameters
@@ -15,16 +15,17 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nFlags`
 
-Specifies one of the following values.
+Specifies one of the following values, which can be combined with MACRO\_SYNC\_ONLY.
 
 |     |     |
 | --- | --- |
 | RUN\_FILE | pszMacroFile parameter is valid. |
 | RUN\_TEXT | pszText parameter is valid. |
+| MACRO\_SYNC\_ONLY | Executes the macro synchronously. |
 
 `nDefMacroLang`
 
-Specifies a combination of the following values.
+Specifies one of the following values.
 
 |     |     |
 | --- | --- |
@@ -32,7 +33,6 @@ Specifies a combination of the following values.
 | MACRO\_LANG\_V8 | The macro is V8. |
 | MACRO\_LANG\_VBSCRIPT | The macro is VBScript. |
 | MACRO\_LANG\_UNKNOWN | The macro language is unknown. |
-| MACRO\_SYNC\_ONLY | Executes the macro synchronously. |
 
 `pszMacroFile`
 

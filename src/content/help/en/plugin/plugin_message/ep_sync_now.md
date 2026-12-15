@@ -13,17 +13,17 @@ lParam = 0;
 
 `hwndView`
 
-The window handle to the EmEditor view. This value can be NULL if the active view cannot be determined.
+The window handle to the active EmEditor view.
 
 `nFlags`
 
-This flag can include a combination of the following values. SYNC\_SETTINGS\_SEND and SYNC\_SETTINGS\_RECEIVE cannot be specified at the same time.
+This flag can include a combination of the following values. SYNC\_FLAG\_SEND and SYNC\_FLAG\_RECEIVE cannot be specified at the same time.
 
 | Value | Meaning |
 | --- | --- |
-| SYNC\_SETTINGS\_SEND | The plug-in should send the settings. |
-| SYNC\_SETTINGS\_RECEIVE | The plug-in should receive the settings. |
-| SYNC\_FLAG\_FORCE | The plug-in should receive the settings even if the settings file timestamp is old. |
+| SYNC\_FLAG\_SEND | The plug-in should send the settings. |
+| SYNC\_FLAG\_RECEIVE | The plug-in should receive the settings. |
+| SYNC\_FLAG\_FORCE | With SYNC\_FLAG\_RECEIVE, the plug-in should receive the settings even if the settings file timestamp is old. With SYNC\_FLAG\_SEND, the plug-in should send the settings even if the settings in the sync folder are newer. |
 | SYNC\_FLAG\_REFRESH\_UI | The plug-in should update UI after receiving the settings. |
 
 ## Return Values

@@ -4,10 +4,14 @@ Retrieves the text in the Output Bar. You can use this inline function or explic
 message.
 
 ```cpp
-Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
+UINT Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
 ```
 
 ## Parameters
+
+`hwnd`
+
+Specifies the window handle of the view or frame of EmEditor.
 
 `cchBuf`
 

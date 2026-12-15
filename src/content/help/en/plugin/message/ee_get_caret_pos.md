@@ -20,12 +20,20 @@ Specifies one of the following values.
 | POS\_VIEW | Display Coordinates |
 | POS\_LOGICAL\_A | Logical Coordinates (Count double-byte characters as two) |
 | POS\_LOGICAL\_W | Logical Coordinates (Count double-byte characters as one) |
-| POS\_CELL | CSV Cell Unit |
+| POS\_CELL\_LOGICAL | CSV Cell Unit (Logical) |
+| POS\_CELL\_VIEW | CSV Cell Unit (Display) |
+
+With POS\_VIEW, POS\_LOGICAL\_A, or POS\_LOGICAL\_W, you can also combine one of the following flags.
+
+| Value | Meaning |
+| --- | --- |
+| POS\_WANT\_X | Returns the x coordinate of the cursor position. |
+| POS\_WANT\_Y | Returns the y coordinate of the cursor position. |
 
 `pptPos`
 
-Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive the current cursor position.
+Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive the current cursor position. This parameter must not be NULL.
 
 ## Return Values
 
-The return value is not used.
+If `nLogical` includes POS\_WANT\_X or POS\_WANT\_Y, the return value is the x or y coordinate of the cursor position (0 in Fast View mode). Otherwise, the return value is not used.

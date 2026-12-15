@@ -13,8 +13,8 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 `pLoadFileInfo`
 
-Pointer to a [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) structure. If this parameter is NULL, EE\_LOAD\_FILEW will
-open a file by a method predefined by the properties.
+Pointer to a [LOAD\_FILE\_INFO\_EX or LOAD\_FILE\_INFO\_EX\_V2](../structure/load_file_info) structure. LOAD\_FILE\_INFO\_EX\_V2 also specifies the initial cursor position. If this parameter is NULL, EE\_LOAD\_FILEW will
+open a file by a method predefined by the properties. The `cbSize` member must be at least sizeof(LOAD\_FILE\_INFO\_EX); if it is smaller, no file is opened and the return value is zero.
 
 `szFileName`
 
@@ -23,5 +23,5 @@ specified, EE\_LOAD\_FILEW will fail.
 
 ## Return Values
 
-If the command is enabled, the return value is nonzero. If the command is
-not enabled, the return value is zero.
+If the file is opened successfully, the return value is nonzero. If the file
+cannot be opened, the return value is zero.

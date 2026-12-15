@@ -17,7 +17,7 @@ The window handle of the EmEditor frame window.
 
 `flags`
 
-Specifies the bitmap color depth for a bitmap to retrieve.
+Specifies the bitmap color depth for a bitmap to retrieve. EmEditor currently sends only BITMAP\_24BIT\_COLOR.
 
 | Value | Meaning |
 | --- | --- |

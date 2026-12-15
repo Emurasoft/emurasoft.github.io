@@ -7,7 +7,7 @@ the [EE\_LINE\_INDEX](../message/ee_line_index)
 message.
 
 ```cpp
-Editor_LineIndex( HWND hwnd, BOOL bLogical, int yLine );
+UINT_PTR Editor_LineIndex( HWND hwnd, BOOL bLogical, UINT_PTR yLine );
 ```
 
 ## Parameters
@@ -24,7 +24,7 @@ FALSE if the line number is by the display coordinates.
 `yLine`
 
 Specifies the zero-based line number. A value of -1 specifies the current
-line number (the line that contains the cursor).
+line number (the line that contains the cursor). If -1 is specified, the logical line that contains the cursor is used regardless of `bLogical`.
 
 ## Return Values
 

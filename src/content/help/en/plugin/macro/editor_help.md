@@ -5,7 +5,7 @@ the [EE\_HELP](../message/ee_help)
 message.
 
 ```cpp
-Editor_Help( HWND hwnd, LPCTSTR szPageURL );
+void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
 ```
 
 ## Parameters

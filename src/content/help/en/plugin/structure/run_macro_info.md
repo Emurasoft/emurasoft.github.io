@@ -39,9 +39,15 @@ Specifies one of the following values.
 | RUN\_FILE | pszMacroFile parameter is valid. |
 | RUN\_TEXT | pszText parameter is valid. |
 
+The following value can be combined.
+
+|     |     |
+| --- | --- |
+| MACRO\_SYNC\_ONLY | Executes the macro synchronously. |
+
 `nDefMacroLang`
 
-Specifies a combination of the following values.
+Specifies one of the following values.
 
 |     |     |
 | --- | --- |
@@ -49,7 +55,6 @@ Specifies a combination of the following values.
 | MACRO\_LANG\_V8 | The macro is V8. |
 | MACRO\_LANG\_VBSCRIPT | The macro is VBScript. |
 | MACRO\_LANG\_UNKNOWN | The macro language is unknown. |
-| MACRO\_SYNC\_ONLY | Executes the macro synchronously. |
 
 `ptOrgPos`
 

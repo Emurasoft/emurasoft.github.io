@@ -5,10 +5,14 @@ EmEditor. You can use this inline function or explicitly send the
 [EE\_INFO](../message/ee_info) message.
 
 ```cpp
-Editor_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
+LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
 ```
 
 ## Parameters
+
+`hwnd`
+
+Specifies the window handle of the view or frame of EmEditor.
 
 `nCmd`
 

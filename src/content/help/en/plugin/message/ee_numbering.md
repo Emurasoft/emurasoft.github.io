@@ -10,13 +10,13 @@ lParam = 0;
 
 ## Parameters
 
-`pUNI`
+`pNI`
 
-Specifies the pointer to the [NUMBERING\_INFO structure](../structure/numbering_info).
+Specifies the pointer to the [NUMBERING\_INFO structure](../structure/numbering_info). The `cbSize` member must be sizeof(NUMBERING\_INFO); otherwise, the message does nothing and returns zero.
 
 ## Return Values
 
-The return value is 0 if succeeds.
+The return value is an HRESULT: S\_OK (0) if the message succeeds, or an error value if it fails.
 
 ## Version
 

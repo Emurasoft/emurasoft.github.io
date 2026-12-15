@@ -3,7 +3,7 @@
 Retrieves the data for the specified value from the Registry or an INI file depending on the EmEditor settings. You can use this inline function or explicitly send the [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) message.
 
 ```cpp
-Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
+LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
 ```
 
 ## Parameters
@@ -54,7 +54,11 @@ A pointer to a variable that specifies the size of the buffer pointed to by the 
 
 `dwFlags`
 
-This parameter is reserved and must be zero.
+Specifies 0 or the following value.
+
+|     |     |
+| --- | --- |
+| REG\_QUERY\_DEFAULT | Retrieves the default value instead of the current value. This is supported only when `dwKey` is EEREG\_COMMON and `dwType` is REG\_DWORD. |
 
 ## Return Values
 

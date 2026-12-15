@@ -4,7 +4,7 @@ Retrieves text at the specified position in the Clipboard history. You can use t
 message.
 
 ```cpp
-Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags );
+UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags );
 ```
 
 ## Parameters
@@ -25,9 +25,9 @@ Specifies the size of the buffer in characters including the terminating NULL ch
 
 Specifies the position in the Clipboard history. If (UINT)-1 is specified, the actual clipboard contents are retrieved rather than getting from the Clipboard history.
 
-`nFlags`
+`pnFlags`
 
-This value is filled with the actual Clipboard format.
+Pointer to a variable that is filled with the actual Clipboard format. This pointer must not be NULL. The variable is also read as input, so initialize it before the call: specify 0, or CI\_FLAG\_HTML to retrieve the HTML format of the text in the Clipboard history.
 
 |     |     |
 | --- | --- |

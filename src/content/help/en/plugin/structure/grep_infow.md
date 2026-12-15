@@ -5,7 +5,7 @@ Used by [Editor\_FindInFilesW macro](../macro/editor_findinfilesw),
 
 ```cpp
 typedef struct _GREP_INFOW {
-	UINT cbSize;
+	size_t cbSize;
 	UINT nCP;
 	UINT nFlags;
 	LPCWSTR pszFind;

@@ -17,11 +17,11 @@ The window handle of the Plug-ins Settings dialog box.
 
 `pszUninstallCommand`
 
-Specifies the command to run when the return value is UNINSTALL\_RUN\_COMMAND.
+Pointer to a buffer of MAX\_PATH characters that receives the command to run when the return value is UNINSTALL\_RUN\_COMMAND.
 
 `pszUninstallParam`
 
-Specifies the parameter for the command to run when the return value is UNINSTALL\_RUN\_COMMAND.
+Pointer to a buffer of MAX\_PATH characters that receives the parameter for the command to run when the return value is UNINSTALL\_RUN\_COMMAND.
 
 ## Return Values
 
@@ -33,8 +33,8 @@ The return value is one of following values.
 | UNINSTALL\_SIMPLE\_DELETE | Simply removes the plug-in DLL file. |
 | UNINSTALL\_RUN\_COMMAND | Runs the specified command. |
 
-If the return value is TRUE, the plug-in will be uninstalled. If the return
-value is FALSE, the plug-in will not be uninstalled.
+TRUE (1) has the same meaning as UNINSTALL\_SIMPLE\_DELETE, and FALSE (0) has
+the same meaning as UNINSTALL\_FALSE.
 
 ## Version
 

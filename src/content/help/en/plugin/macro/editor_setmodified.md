@@ -4,7 +4,7 @@ Changes the modified state of the text. You can use this inline function
 or explicitly send the [EE\_SET\_MODIFIED](../message/ee_set_modified) message.
 
 ```cpp
-Editor_SetModified( HWND hwnd, BOOL bModified );
+void Editor_SetModified( HWND hwnd, BOOL bModified );
 ```
 
 ## Parameters

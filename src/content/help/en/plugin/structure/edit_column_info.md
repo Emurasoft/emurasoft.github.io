@@ -38,15 +38,15 @@ You can specify one of the following values.
 
 `iColumn1`
 
-Specifies the first column to apply the message.
+Specifies the one-based index of the first column to apply the message.
 
 `iColumn2`
 
-Specifies the last column to apply the message.
+Specifies the one-based index of the last column to apply the message.
 
 `iColumnTo`
 
-Specifies the column to move or copy the columns before if COLUMN\_MOVE or COLUMN\_COPY is specified. This field is used only when COLUMN\_MOVE or COLUMN\_COPY is specified.
+Specifies the one-based index of the column to move or copy the columns before if COLUMN\_MOVE or COLUMN\_COPY is specified. This field is used only when COLUMN\_MOVE or COLUMN\_COPY is specified.
 
 `pszInsert`
 

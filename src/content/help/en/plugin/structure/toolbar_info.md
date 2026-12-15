@@ -7,7 +7,7 @@ typedef struct _TOOLBAR_INFO {
 	size_t cbSize;
 	HWND hwndRebar;
 	HWND hwndClient;
-	LPCTSTR pszTitle;
+	LPCWSTR pszTitle;
 	UINT nMask;
 	UINT nID;
 	UINT nFlags;
@@ -63,7 +63,7 @@ Specifies an ID for the toolbar.
 
 `nFlags`
 
-The reason that the toolbar is closed.
+Not used by the [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) message. In the EVENT\_TOOLBAR\_CLOSED event, this field contains the reason that the toolbar is closed.
 
 |     |     |
 | --- | --- |

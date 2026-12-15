@@ -4,7 +4,7 @@ Saves the text to a specified file. The file name is specified as a Unicode stri
 [EE\_SAVE\_FILEW](../message/ee_save_filew) message.
 
 ```cpp
-Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
+BOOL Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
 ```
 
 ## Parameters

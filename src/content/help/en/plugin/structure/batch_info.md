@@ -51,9 +51,9 @@ Specifies the number of FIND\_REPLACE\_INFO structures specified in `lParam`.
 | FLAG\_REPLACE\_ALL | Replaces all occurrences. |
 | FLAG\_REPLACE\_SEL\_ONLY | Replaces only in the selection when specified with FLAG\_REPLACE\_ALL. |
 
-`nCount`
+`nTotalCount`
 
-\[out\] Returns the number of occurrences when nBatchFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER, or FLAG\_REPLACE\_ALL.
+\[out\] Returns the total number of occurrences when nBatchFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER, or FLAG\_REPLACE\_ALL.
 
 ## Version
 

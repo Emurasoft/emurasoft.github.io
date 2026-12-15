@@ -26,12 +26,12 @@ Specifies the source character or string.
 
 `cchSrc`
 
-Specifies the number of characters specified in `pstrSrc`.
+Specifies the number of characters specified in `pstrSrc`. If -1 is specified, `pstrSrc` must be null-terminated, and its length is used.
 
 ## Return Values
 
-If `cchBuf` field of the UNICODE\_NAME\_INFO structure is zero, the return value is the required size, in characters,
-for a buffer that can receive the text.
+If `cchBuf` is zero, the return value is the required size, in characters,
+for a buffer that can receive the text, including the terminating NULL. If `cchBuf` is not zero, the return value is the number of characters copied to the buffer, not including the terminating NULL.
 
 ## Version
 

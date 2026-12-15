@@ -3,7 +3,7 @@
 Reloads a configuration which is specified by name as an ANSI string. You can use this inline function or explicitly send the [EE\_LOAD\_CONFIGA](../message/ee_load_configa) message.
 
 ```cpp
-Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+BOOL Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
 ```
 
 ## Parameters
@@ -18,4 +18,4 @@ Specifies the name of a configuration to be reloaded.
 
 ## Return Values
 
-The return value is not used.
+If the specified configuration exists, the return value is TRUE. Otherwise, the return value is FALSE.

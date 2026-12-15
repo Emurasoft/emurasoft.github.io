@@ -4,7 +4,7 @@ Retrieves the flag that allows changes in EmEditor to be redrawn or prevents cha
 [EE\_GET\_REDRAW](../message/ee_get_redraw) message.
 
 ```cpp
-Editor_GetRedraw( HWND hwnd );
+BOOL Editor_GetRedraw( HWND hwnd );
 ```
 
 ## Parameters
@@ -15,7 +15,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 ## Return Values
 
-The return value is not used.
+If changes are redrawn, the return value is TRUE. If changes are not redrawn, the return value is FALSE.
 
 ## Version
 

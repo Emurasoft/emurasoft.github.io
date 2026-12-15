@@ -4,7 +4,7 @@ Saves the text of the specified document to a specified file. The file name is s
 [EE\_SAVE\_FILEW](../message/ee_save_filew) message.
 
 ```cpp
-Editor_SaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
+BOOL Editor_DocSaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
 ```
 
 ## Parameters
@@ -26,7 +26,7 @@ EmEditor holds will not be changed.
 
 `szFileName`
 
-Specifies a full path file name in bytes.
+Specifies a full path file name.
 
 ## Return Values
 

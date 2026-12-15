@@ -5,7 +5,7 @@ as a Unicode string. You can use this inline function or explicitly send the
 [EE\_INSERT\_FILEW message](../message/ee_insert_filew).
 
 ```cpp
-Editor_InsertFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR
+BOOL Editor_InsertFileW( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCWSTR
 szFileName );
 ```
 
@@ -15,10 +15,10 @@ szFileName );
 
 Specifies the window handle of the view or frame of EmEditor.
 
-`pLoadFileInfo`
+`plfi`
 
-Pointer to a [LOAD\_FILE\_INFO](../structure/load_file_info) structure. If this parameter is NULL, Editor\_InsertFileW
-will open a file by a method predefined by the properties.
+Pointer to a [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) structure. If this parameter is NULL, Editor\_InsertFileW
+inserts the file in the encoding of the current configuration.
 
 `szFileName`
 

@@ -3,7 +3,7 @@
 Retrieves the selected ANSI text. You can use this inline function or explicitly send the [EE\_GET\_SEL\_TEXTA](../message/ee_get_sel_texta) message.
 
 ```cpp
-Editor_GetSelTextA( HWND hwnd, UINT nBufferSize, LPSTR szBuffer );
+UINT_PTR Editor_GetSelTextA( HWND hwnd, UINT_PTR nBufferSize, LPSTR szBuffer );
 ```
 
 ## Parameters

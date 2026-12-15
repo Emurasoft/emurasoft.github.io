@@ -3,8 +3,7 @@
 Queries the string associated with the specified command. You can use this inline function or explicitly send the [EE\_QUERY\_STRING](../message/ee_query_string) message.
 
 ```cpp
-Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL
-bShortTitle = FALSE );
+BOOL Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = FALSE );
 ```
 
 ## Parameters
@@ -37,7 +36,7 @@ commands.
 
 `psz`
 
-Specifies the buffer to retrieve the string.
+Specifies the buffer to retrieve the string. The buffer must be at least MAX\_PATH characters.
 
 ## Return Values
 

@@ -7,9 +7,9 @@ inline functions ( [EE\_GET\_LINEA](../message/ee_get_linea) and
 
 ```cpp
 typedef struct _GET_LINE_INFO {
-	UINT cch;
+	UINT_PTR cch;
 	UINT flags;
-	UINT yLine;
+	UINT_PTR yLine;
 	BYTE byteCrLf;
 	HEEDOC hDoc;
 } GET_LINE_INFO;
@@ -51,6 +51,7 @@ Receives the flag indicating the newline characters of the specified line. This 
 | 0 | CR+LF or the end of file. |
 | FLAG\_CR\_ONLY | CR only. |
 | FLAG\_LF\_ONLY | LF only. |
+| FLAG\_COL\_CONT | No newline character. The line is a very long line that continues to the next line. |
 
 `hDoc`
 

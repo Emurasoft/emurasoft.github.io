@@ -11,10 +11,10 @@ typedef struct tagSIZE_PTR {
 
 ## Fields
 
-`x`
+`cx`
 
-Specifies an x-axis value.
+Specifies the width.
 
-y
+`cy`
 
-Specifies a y-axis value.
+Specifies the height.

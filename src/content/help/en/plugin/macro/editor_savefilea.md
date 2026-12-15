@@ -5,7 +5,7 @@ string. You can use this inline function or explicitly send the
 [EE\_SAVE\_FILEA](../message/ee_save_filea) message.
 
 ```cpp
-Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
+BOOL Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
 ```
 
 ## Parameters

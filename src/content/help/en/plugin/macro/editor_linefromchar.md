@@ -7,7 +7,7 @@ character from the beginning of the entire text. You can use this inline functio
 message.
 
 ```cpp
-Editor_LineFromChar( HWND hwnd, int nLogical, UINT nSerialIndex );
+UINT_PTR Editor_LineFromChar( HWND hwnd, int nLogical, UINT_PTR nSerialIndex );
 ```
 
 ## Parameters

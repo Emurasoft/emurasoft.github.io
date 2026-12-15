@@ -5,7 +5,7 @@ the [EE\_TOOLBAR\_CLOSE](../message/ee_toolbar_close)
 message.
 
 ```cpp
-Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+BOOL Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 ```
 
 ## Parameters
@@ -14,7 +14,7 @@ Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 
 Specifies the window handle of the view or frame of EmEditor.
 
-`nToolbarID`
+`nCustomRebarID`
 
 Specifies the toolbar to close. This is the return value from the EE\_TOOLBAR\_OPEN message.
 

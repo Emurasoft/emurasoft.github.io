@@ -4,7 +4,7 @@ Converts characters. You can use this inline function or explicitly send the
 [EE\_CONVERT](../message/ee_convert) or [EE\_CONVERT\_EX](../message/ee_convert_ex) message.
 
 ```cpp
-Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
+BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## Parameters
@@ -27,6 +27,33 @@ You can specify a combination of the following values.
 | FLAG\_MAKE\_LOWER\_L | Converts to lowercase characters (locale-dependent). |
 | FLAG\_MAKE\_UPPER\_L | Converts to uppercase characters (locale-dependent). |
 | FLAG\_CAPITALIZE\_L | Capitalizes the first letter of each word (locale-dependent). |
+| FLAG\_NORM\_FORM\_C | Normalizes to Normalization Form C (NFC). |
+| FLAG\_NORM\_FORM\_D | Normalizes to Normalization Form D (NFD). |
+| FLAG\_NORM\_FORM\_KC | Normalizes to Normalization Form KC (NFKC). |
+| FLAG\_NORM\_FORM\_KD | Normalizes to Normalization Form KD (NFKD). |
+| FLAG\_TRIM\_RIGHT | Deletes trailing spaces. |
+| FLAG\_TRIM\_LEFT | Deletes leading spaces. |
+| FLAG\_INDENT | Indents the selected lines. |
+| FLAG\_UNINDENT | Unindents the selected lines. |
+| FLAG\_ENCODE\_HTML\_CHAR\_REF | Encodes characters as HTML character references. |
+| FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | Encodes characters as HTML character entity references. |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | Decodes HTML character references. |
+| FLAG\_ENCODE\_UCN | Encodes characters as universal character names. |
+| FLAG\_DECODE\_UCN | Decodes universal character names. |
+| FLAG\_ENCODE\_PERCENT | Encodes characters with percent encoding. |
+| FLAG\_ENCODE\_PERCENT\_UTF8 | Encodes characters with percent encoding in UTF-8. |
+| FLAG\_DECODE\_PERCENT | Decodes percent encoding. |
+| FLAG\_DECODE\_PERCENT\_UTF8 | Decodes percent encoding in UTF-8. |
+| FLAG\_ENCODE\_BASE64 | Encodes with Base64. |
+| FLAG\_ENCODE\_BASE64\_UTF8 | Encodes with Base64 in UTF-8. |
+| FLAG\_DECODE\_BASE64 | Decodes Base64. |
+| FLAG\_DECODE\_BASE64\_UTF8 | Decodes Base64 in UTF-8. |
+| FLAG\_DECODE\_MIME\_BASE64 | Decodes MIME Base64. |
+| FLAG\_MARKDOWN\_TO\_HTML | Converts Markdown to HTML. |
+| FLAG\_HTML\_TO\_MARKDOWN | Converts HTML to Markdown. |
+| FLAG\_MARKDOWN\_TO\_TEXT | Converts Markdown to plain text. |
+| FLAG\_HTML\_TO\_TEXT | Converts HTML to plain text. |
+| FLAG\_SORT\_SPLIT\_STRINGS | Splits strings in the selection with the `pszSeparator` parameter, and sorts or removes duplicates of the split strings as specified by the `nSortFlags` parameter. `pszSeparator` must not be empty, and `nSortFlags` must include SORT\_ENABLED or SORT\_DELETE\_DUPLICATE. |
 | FLAG\_CONVERT\_SELECT\_ALL | Converts the entire text. If this flag is not set, EE\_CONVERT converts the characters only in the selection. |
 | FLAG\_CONVERT\_KATA | Converts Katakana. |
 | FLAG\_CONVERT\_ALPHANUMERIC | Converts Alphabets and numeric characters. |
@@ -41,15 +68,15 @@ You can specify a combination of the following values.
 
 `szChars`
 
-You can set a combination of individual full-width characters you want to convert if FLAG\_CONVERT\_CUSTOM is specified. Set this parameter NULL if not used.
+You can set a combination of individual characters you want to convert if FLAG\_CONVERT\_CUSTOM is specified. Specify the full-width forms of the characters, even when converting to full-width characters with FLAG\_HAN\_TO\_ZEN. Set this parameter NULL if not used.
 
 `pszSeparator`
 
-Specifies a string as a separator when splitting columns.
+Specifies a string as a separator when splitting strings. This parameter is used only if FLAG\_SORT\_SPLIT\_STRINGS is specified.
 
 `nSortFlags`
 
-You can specify a combination of the following values. SORT\_ENABLED must be specified to sort split strings, and combine with other flags to specify the sort behavior. SORT\_DELETE\_DUPLICATE must be specified to remove duplicate split strings.
+This parameter is used only if FLAG\_SORT\_SPLIT\_STRINGS is specified. You can specify a combination of the following values. SORT\_ENABLED must be specified to sort split strings, and combine with other flags to specify the sort behavior. SORT\_DELETE\_DUPLICATE must be specified to remove duplicate split strings.
 
 | Value | Meaning |
 | --- | --- |
@@ -77,7 +104,6 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_STRINGSORT | Punctuation marks are treated the same as symbols. |
 | SORT\_TEXT | Sorts text. |
 | SORT\_WORDS | Sorts strings by the number of words. |
-| SPLIT\_DONT\_DISCARD\_EXTRA | Does not discard extra split strings when `nLimit` is not 0. |
 
 `pszLocale`
 

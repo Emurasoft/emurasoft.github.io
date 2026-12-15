@@ -1,15 +1,20 @@
 # EE\_SAVE\_FILEW
 
 Saves the text to a specified file. The file name is specified by a Unicode string. You can send this message explicitly or use the
-[Editor\_SaveFileW](../macro/editor_savefilew) inline function.
+[Editor\_SaveFileW](../macro/editor_savefilew) inline function or the [Editor\_DocSaveFileW](../macro/editor_docsavefilew) inline function.
 
 ```cpp
 EE_SAVE_FILEW
-wParam = (WPARAM) (BOOL) bReplace;
+wParam = MAKEWPARAM( bReplace, (iDoc)+1 );
 lParam = (LPARAM) (LPWSTR) szFileName;
 ```
 
 ## Parameters
+
+`iDoc`
+
+Specifies the index of the target document. A one-based index should be specified at the higher word of wParam. If 0 is specified at the higher word of wParam, the currently active document will
+be targeted.
 
 `bReplace`
 
@@ -20,7 +25,7 @@ EmEditor holds will not be changed.
 
 `szFileName`
 
-Specifies a full path file name.
+Specifies a full path file name. If this parameter is NULL, the user is prompted for a file name with the Save As dialog box.
 
 ## Return Values
 

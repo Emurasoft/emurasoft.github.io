@@ -4,7 +4,7 @@ Sets the text on the specified cell. You can use this inline function or explici
 [EE\_SET\_CELL](../message/ee_set_cell) message.
 
 ```cpp
-Editor_SetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPCWSTR szString );
+HRESULT Editor_SetCell( HWND hwnd, GET_CELL_INFO* pCellInfo, LPCWSTR szString );
 ```
 
 ## Parameters
@@ -13,7 +13,7 @@ Editor_SetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPCWSTR szString );
 
 Specifies the window handle of the view or frame of EmEditor.
 
-`pGetCellInfo`
+`pCellInfo`
 
 Pointer to the [GET\_CELL\_INFO](../structure/get_cell_info) structure.
 

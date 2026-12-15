@@ -1,6 +1,6 @@
 # EE\_IS\_CHAR\_HALF\_OR\_FULL
 
-Determines whether a specified character expressed as a (1) UTF-16 character value or (2) scaler value is a half-width or full-width
+Determines whether a specified character expressed as a (1) UTF-16 character value or (2) scalar value is a half-width or full-width
 character. (3) It can also count the total widths of the specified string. You can send this message explicitly or use the [Editor\_IsCharHalfOrFull](../macro/editor_ischarhalforfull) inline function.
 
 ```cpp
@@ -11,7 +11,7 @@ character. (3) It can also count the total widths of the specified string. You c
 
 ```cpp
 (2) EE_IS_CHAR_HALF_OR_FULL
-(UINT)wParam = nScaler
+(UINT)wParam = nScalar
 (int)lParam = -1
 ```
 
@@ -25,15 +25,11 @@ character. (3) It can also count the total widths of the specified string. You c
 
 `ch`
 
-The Unicode character to be queried.
-
-`ch`
-
 (1) The Unicode character to be queried expressed as a UTF-16 character value.
 
-`nScaler`
+`nScalar`
 
-(2) The Unicode character to be queried expressed as a scaler value.
+(2) The Unicode character to be queried expressed as a scalar value.
 
 `pStr`
 
@@ -47,6 +43,6 @@ The Unicode character to be queried.
 
 (1) Returns 1 if `ch` is a halfwidth character, or returns 2 if `ch` is a fullwidth or a high or low surrogate character. It may return 0 if the specified character does not advance the character position.
 
-(2) Returns 1 if `nScaler` is a halfwidth character, or returns 2 if `nScaler` is a fullwidth character. It may return 0 if the specified character does not advance the character position.
+(2) Returns 1 if `nScalar` is a halfwidth character, or returns 2 if `nScalar` is a fullwidth character. It may return 0 if the specified character does not advance the character position.
 
 (3) Returns the total number of widths of the specified string and length.

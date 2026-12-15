@@ -6,7 +6,7 @@ by using the [Editor\_Help](../macro/editor_help) inline function.
 ```cpp
 EE_HELP
 wParam = 0
-(LPCTSTR)lParam = szPageURL
+(LPCWSTR)lParam = szPageURL
 ```
 
 ## Parameters

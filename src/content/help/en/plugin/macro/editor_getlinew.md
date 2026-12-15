@@ -4,8 +4,8 @@ Retrieves the Unicode text on the specified line. You can use this inline functi
 [EE\_GET\_LINEW](../message/ee_get_linew) message.
 
 ```cpp
-Editor_GetLineW( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPWSTR szString );
-Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR cchBuf, UINT flags, BYTE byteCrLf )
+UINT_PTR Editor_GetLineW( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPWSTR szString );
+UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR cchBuf, UINT flags, BYTE byteCrLf );
 ```
 
 ## Parameters
@@ -48,20 +48,12 @@ The low word of this parameter is a combination of the following values.
 | --- | --- |
 | FLAG\_LOGICAL | Specifies `yLine` field by logical coordinates `yLine`. |
 | FLAG\_WITH\_CRLF | Adds return codes to the text. |
-| FLAG\_GET\_CRLF\_BYTE | Instructs the `byteCrLf` field to be filled with the flag indicating the newline characters. FLAG\_LOGICAL must also be specified. |
 
-The high word of this parameter is the index of the target document. A one-based index should be specified at the higher word of flags. If 0 is specified at the higher word of flags, the currently active document will
-be targeted.
+The high word of this parameter is ignored. The target document is specified by the `hDoc` parameter.
 
 `byteCrLf`
 
-Receives the flag indicating the newline characters of the specified line. This field is used only when both FLAG\_LOGICAL and FLAG\_GET\_CRLF\_BYTE are specified in the `flags` parameter. It will become one of the following values.
-
-|     |     |
-| --- | --- |
-| 0 | CR+LF or the end of file. |
-| FLAG\_CR\_ONLY | CR only. |
-| FLAG\_LF\_ONLY | LF only. |
+This parameter is not used. Because it is passed by value, this overload cannot retrieve the newline characters of the line. To retrieve them, use the overload with the [GET\_LINE\_INFO](../structure/get_line_info) structure, and specify FLAG\_LOGICAL and FLAG\_GET\_CRLF\_BYTE in its `flags` member.
 
 ## Return Values
 

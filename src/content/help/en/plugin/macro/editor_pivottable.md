@@ -26,7 +26,7 @@ Specifies the index of the column of the CSV document to be extended to the valu
 
 `nFlags`
 
-Specifies a combination of following values.
+Specifies one of the PIVOT\_TYPE\_\* values, which can be combined with the PIVOT\_FLAG\_\* values.
 
 |     |     |
 | --- | --- |
@@ -49,6 +49,7 @@ Specifies a combination of sort flags be applied to the row. If this is 0, no so
 | NORM\_IGNORENONSPACE | Nonspacing characters are ignored. |
 | NORM\_IGNORESYMBOLS | Symbols are ignored. |
 | NORM\_IGNOREWIDTH | The difference between half-width and full-width characters is ignored. |
+| SORT\_ASCEND | Sorts in ascending order. If this flag is not specified, the sort is in descending order. |
 | SORT\_BINARY\_COMPARISON | Fast binary comparison is used to sort. The locale information is ignored. |
 | SORT\_DATE | Sorts date and time. |
 | SORT\_DIGITSASNUMBERS | Digits are sorted as numbers even when sorted by alphabetical order. |

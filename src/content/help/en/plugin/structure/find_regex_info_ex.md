@@ -87,8 +87,17 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `BackRef`
 
-\[out\] Returns backreferences. For example, BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>.
+\[out\] Returns backreferences. For example, BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>. Each element is a BACK\_REF structure.
+
+```cpp
+typedef struct _BACK_REF {
+	UINT cchBegin;
+	UINT cchEnd;
+} BACK_REF;
+```
+
+`cchBegin` is the offset, in characters from the beginning of `pszText`, of the start of the backreference, and `cchEnd` is the offset of its end.
 
 ## Version
 
-Supported on Version 15.7.
+Supported on Version 15.7 or later.
