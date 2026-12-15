@@ -25,7 +25,7 @@ Specifies the old position in the Clipboard history.
 
 Specifies the format of the Clipboard to be inserted or removed.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | SEL\_TYPE\_CHAR | The Clipboard format is normal text. |
 | SEL\_TYPE\_LINE | The Clipboard format is lines of text. |

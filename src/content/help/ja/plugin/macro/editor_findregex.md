@@ -4,6 +4,7 @@
 
 ```cpp
 BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO_EX* pFindRegexInfo );
+BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
 ```
 
 ## パラメーター

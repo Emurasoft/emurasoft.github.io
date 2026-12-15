@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `pszSelect`
 
-Specifies the string to select which columns to be unpivot. Examples are "2-5", "3-", "1,3,5". This field cannot be empty.
+Specifies the string to select which columns to unpivot. Examples are "2-5", "3-", "1,3,5". This field cannot be empty.
 
 `pszAttrLabel`
 

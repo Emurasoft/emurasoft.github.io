@@ -28,7 +28,7 @@ Specifies the index of the column of the CSV document to be extended to the valu
 
 Specifies one of the PIVOT\_TYPE\_\* values, which can be combined with the PIVOT\_FLAG\_\* values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | PIVOT\_TYPE\_COUNT | The number of values. |
 | PIVOT\_TYPE\_SUM | The sum of the values. |
@@ -40,7 +40,7 @@ Specifies one of the PIVOT\_TYPE\_\* values, which can be combined with the PIVO
 
 `nSortRow`
 
-Specifies a combination of sort flags be applied to the row. If this is 0, no sort will be performed.
+Specifies a combination of sort flags to be applied to the row. If this is 0, no sort will be performed.
 
 | Value | Meaning |
 | --- | --- |
@@ -53,7 +53,7 @@ Specifies a combination of sort flags be applied to the row. If this is 0, no so
 | SORT\_BINARY\_COMPARISON | Fast binary comparison is used to sort. The locale information is ignored. |
 | SORT\_DATE | Sorts date and time. |
 | SORT\_DIGITSASNUMBERS | Digits are sorted as numbers even when sorted by alphabetical order. |
-| SORT\_ENABLED | Sorts split strings. |
+| SORT\_ENABLED | Enables sorting. If this flag is not specified, no sort is performed. |
 | SORT\_IGNORE\_PREFIX | Leading non-numeric characters are ignored when using Sort Smallest to Largest or Sort Largest to Smallest commands. |
 | SORT\_IPV4 | Sorts IPv4 addresses. |
 | SORT\_IPV6 | Sorts IPv6 addresses. |

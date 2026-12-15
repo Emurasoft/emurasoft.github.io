@@ -1,6 +1,6 @@
 # Editor\_GetSelLength
 
-檢索所選取文字的長度。您可以使用此內嵌函式，或明確傳送 [EE\_GET\_SEL\_LENGTH](../message/ee_get_sel_length) 訊息。
+檢索所選取文字的長度。您可以使用此內嵌函式，或明確傳送 [EE\_GET\_SEL\_LENGTH](../message/ee_get_sel_length) 消息。
 
 ```cpp
 UINT_PTR Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
@@ -20,6 +20,6 @@ UINT_PTR Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
 
 返回值為所選取文字的長度。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional 26.1 或更新版本。
+支援 EmEditor Professional 26.1 或更新版本。

@@ -19,7 +19,7 @@ Specifies the new position in the Clipboard history.
 
 ## Return Values
 
-Retrieves the current position in the Clipboard history. If the message fails, the return value is -1.
+The return value is the new position in the Clipboard history. If the message fails, the return value is -1.
 
 ## Version
 

@@ -10,7 +10,7 @@ BOOL Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nCustomBarID`
 
@@ -20,6 +20,6 @@ BOOL Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 
 如果消息成功，返回值為非零值。如果該消息不成功，返回值為零。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 6.00 或之後的版本。
+支援 EmEditor 6.00 或之後的版本。

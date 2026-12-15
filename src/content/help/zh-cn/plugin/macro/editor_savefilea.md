@@ -24,3 +24,7 @@ BOOL Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
 ## 返回值
 
 如果消息成功，返回值不是零。如果消息不成功，返回值是零。
+
+## 支持版本
+
+支持 EmEditor Professional 3.00 或之后的版本。

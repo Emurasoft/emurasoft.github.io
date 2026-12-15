@@ -19,7 +19,7 @@ Specifies a logical line.
 ## Return Values
 
 The return value is the outline level for the specified logical line. If an
-error occurs, the return value will be -1.
+error occurs, the return value will be -1. An error also occurs if the document is very large (EI\_IS\_LARGE\_DOC returns TRUE).
 
 ## Version
 

@@ -15,7 +15,7 @@ UINT Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
 
 `pToolbarInfo`
 
-指针指向 TOOLBAR\_INFO 结构。
+指针指向 [TOOLBAR\_INFO](../structure/toolbar_info) 结构。
 
 ## 返回值
 

@@ -1,6 +1,6 @@
 # Editor\_ManageDuplicates
 
-刪除或把重複行設為書籤。你能用這個內嵌函式或明確地發送 [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) 消息。
+刪除或把重複行設為書籤。您能用這個內嵌函式或明確地發送 [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) 消息。
 
 ```cpp
 HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColumns, INT_PTR* pnFound, int nNumOfColumnsToCombine = 0, int* anColumnsToCombine = NULL, LPCWSTR pszInsert = NULL, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
@@ -10,16 +10,16 @@ HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int*
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nFlags`
 
 指定下列值的組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
-| MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 僅檢查相鄰兩行。這個標志在文檔已排序後才可用。 |
-| MANAGE\_DUPLICATES\_BOOKMARK | 把重複行設為書籤。如果沒有指定該標志，會刪除重複行。 |
+| MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 僅檢查相鄰兩行。這個旗標在文檔已排序後才可用。 |
+| MANAGE\_DUPLICATES\_BOOKMARK | 把重複行設為書籤。如果沒有指定該旗標，會刪除重複行。 |
 | MANAGE\_DUPLICATES\_IGNORE\_CASE | 忽略大小寫。 |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | 在 CSV 文檔中刪除或設重複行為書籤時，忽略所有空白儲存格。指定多個欄時，指定欄中的所有儲存格都必須為空白才會被忽略。 |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | 在刪除或設重複行為書籤時，忽略空白行。 |
@@ -37,7 +37,7 @@ HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int*
 
 `pnFound`
 
-該函數設定刪除或標為書籤的行的總數 (包括已標為書籤的行)。
+該函式設定刪除或標為書籤的行的總數 (包括已標為書籤的行)。
 
 `nNumOfColumnsToCombine`
 
@@ -53,7 +53,7 @@ HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int*
 
 `nCombineFlags`
 
-你可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他標志結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。
+您可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他旗標結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。
 
 | 值 | 含義 |
 | --- | --- |
@@ -65,9 +65,9 @@ HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int*
 | SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用忽略地區設定資訊的快速二進位排序算法進行排序。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
-| SORT\_DELETE\_DUPLICATE | 刪除重複的分割字串。 |
+| SORT\_DELETE\_DUPLICATE | 刪除重複的字串。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也按數字大小進行排序 |
-| SORT\_ENABLED | 排序分割字串。 |
+| SORT\_ENABLED | 對字串進行排序。 |
 | SORT\_IGNORE\_PREFIX | 忽略開頭的非數字字元當使用從小到大排序或從大到小排序命令時。 |
 | SORT\_IPV4 | 對 IPv4 地址進行排序。 |
 | SORT\_IPV6 | 對 IPv6 地址進行排序。 |
@@ -92,6 +92,6 @@ HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int*
 
 返回 HRESULT 值。0 或正值表示成功，負值表示失敗。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional Version 16.4 或之後的版本。
+支援 EmEditor Professional Version 16.4 或之後的版本。

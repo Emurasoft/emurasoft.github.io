@@ -24,7 +24,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 텍스트 색을 받을 포인터를 지정합니다. 색의 RGB 값이거나 다음 값 중 하나입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | DEFAULT\_COLOR | Windows 시스템 색이 사용됩니다. |
 | TRANSPARENT\_COLOR | 색이 투명합니다. |
@@ -33,7 +33,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 배경색을 받을 포인터를 지정합니다. 색의 RGB 값이거나 다음 값 중 하나입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | DEFAULT\_COLOR | Windows 시스템 색이 사용됩니다. |
 | TRANSPARENT\_COLOR | 색이 투명합니다. |
@@ -42,7 +42,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 스타일을 받을 포인터를 지정합니다. 다음 값 중 하나입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | SMART\_COLOR\_FONT\_NORMAL | 글꼴이 보통입니다. |
 | SMART\_COLOR\_FONT\_UNDERLINE | 글꼴에 밑줄이 있습니다. |
@@ -50,6 +50,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | SMART\_COLOR\_FONT\_ITALIC | 글꼴이 기울임꼴입니다. |
 | SMART\_COLOR\_FONT\_WIGGLY | 글꼴에 물결선이 있습니다. |
 | SMART\_COLOR\_FONT\_DOTTED | 선의 경우 지정한 선이 점선이 됩니다. |
+| SMART\_COLOR\_FONT\_THICK\_LINE | 선의 경우 지정한 선이 굵은 선이 됩니다. |
 
 ## 반환 값
 

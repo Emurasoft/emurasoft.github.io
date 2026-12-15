@@ -20,11 +20,11 @@ Specifies the window handle of the view or frame of EmEditor.
 Specifies a pointer to an unsigned integer value. This message returns one of the
 following value.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
 | VERSION\_FREE | EmEditor Free |
 
 ## Return Values
 
-Returns the major version number multiplied by 10000, plus the minor version number multiplied by 1000, plus the third part of the version number. For instance, if the version number is 25.1.907, the return value will be 251907.
+Returns the version number as major × 10000 + minor × 1000 + revision. For instance, if the version number is 25.1.907, the return value will be 251907.

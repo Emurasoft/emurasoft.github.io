@@ -4,7 +4,7 @@
 [EE\_OUTPUT\_STRINGメッセージ](../message/ee_output_string) を直接送ることができます。
 
 ```cpp
-BOOL Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
+BOOL Editor_OutputString( HWND hwnd, LPCWSTR pszString, UINT flags );
 ```
 
 ## パラメーター
@@ -13,18 +13,19 @@ BOOL Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`nFlags`
+`flags`
 
 次の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_OPEN\_OUTPUT | アウトプット バーを開きます。 |
 | FLAG\_CLOSE\_OUTPUT | アウトプット バーを閉じます。 |
 | FLAG\_FOCUS\_OUTPUT | アウトプット バーにキーボード フォーカスを設定します。 |
 | FLAG\_CLEAR\_OUTPUT | アウトプット バーの中身をクリアします。 |
+| FLAG\_GREP\_OUTPUT | アウトプット バーの中身をファイルから検索の結果として扱います。行をダブルクリックするとそのファイルと行にジャンプし、行は折り返されません。この設定は、アウトプット バーをクリアするとリセットされます。 |
 
-`szString`
+`pszString`
 
 追加する文字列を指定します。
 

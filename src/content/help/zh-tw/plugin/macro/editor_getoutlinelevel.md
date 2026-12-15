@@ -10,7 +10,7 @@ int Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nLogicalLine`
 
@@ -18,8 +18,8 @@ int Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
 
 ## 返回值
 
-返回值是指定邏輯行的大綱級別。如果發生錯誤，返回值是 -1。
+返回值是指定邏輯行的大綱級別。如果發生錯誤，返回值是 -1。如果文檔非常大 (EI\_IS\_LARGE\_DOC 返回 TRUE)，也會發生錯誤。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 6.00 或之後的版本。
+支援 EmEditor 6.00 或之後的版本。

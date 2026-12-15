@@ -27,7 +27,7 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 指定下列值的組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 僅檢查相鄰兩行。這個標志在文檔已排序后才可用。 |
 | MANAGE\_DUPLICATES\_BOOKMARK | 把重複行設為書籤。如果沒有指定該標志，會刪除復制行。 |
@@ -73,11 +73,12 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 | NORM\_IGNORENONSPACE | 忽略非空格字元。 |
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差異。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用忽略地區設定資訊的快速二進位排序算法進行排序。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DELETE\_DUPLICATE | 刪除重複的字串。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也按數字大小進行排序 |
-| SORT\_ENABLED | 排序分割字串。 |
+| SORT\_ENABLED | 對字串進行排序。 |
 | SORT\_IGNORE\_PREFIX | 忽略開頭的非數字字元當使用從小到大排序或從大到小排序命令時。 |
 | SORT\_IPV4 | 對 IPv4 地址進行排序。 |
 | SORT\_IPV6 | 對 IPv6 地址進行排序。 |

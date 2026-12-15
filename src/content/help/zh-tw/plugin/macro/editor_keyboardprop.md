@@ -10,7 +10,7 @@ BOOL Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nCmdID`
 
@@ -23,3 +23,7 @@ BOOL Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 ## 返回值
 
 如果使用者在鍵盤屬性上選擇 OK，返回值是 TRUE。如果使用者選擇 Cancel，返回值是 FALSE。
+
+## 支援版本
+
+支援 EmEditor Professional 7.00 或之後的版本。

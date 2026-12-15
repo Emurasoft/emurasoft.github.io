@@ -53,6 +53,7 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 | SORT\_STRINGSORT | 标点符号被视为与符号相同。 |
 | SORT\_TEXT | 对文本进行排序。 |
 | SORT\_WORDS | 按字数对字符串进行排序。 |
+| SPLIT\_DONT\_DISCARD\_EXTRA | 当 `nLimit` 不为 0 时，不丢弃多余的拆分字符串。 |
 
 `anColumns`
 
@@ -64,7 +65,7 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 `nLimit`
 
-指定每个单元格的最大拆分数。
+指定每个单元格的最大拆分数。如果指定 0，则不限制拆分数。
 
 `pszSeparator`
 
@@ -76,8 +77,8 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 ## 返回值
 
-如果失败，则返回值为负值。
+如果失败，返回值为负。
 
-## 版本
+## 支持版本
 
 支持 EmEditor Professional 19.9 或之后的版本。

@@ -1,6 +1,6 @@
 # Editor\_PivotTable
 
-在 CSV 文檔中建立樞紐分析表。你能直接用該內嵌函式或明確地發送 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 消息。
+在 CSV 文檔中建立樞紐分析表。您能直接用該內嵌函式或明確地發送 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 消息。
 
 ```cpp
 HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );
@@ -10,7 +10,7 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控點。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `iRow`
 
@@ -28,7 +28,7 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 指定 PIVOT\_TYPE\_\* 值之一，可以與 PIVOT\_FLAG\_\* 值組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | PIVOT\_TYPE\_COUNT | 值的數量。 |
 | PIVOT\_TYPE\_SUM | 值的總和。 |
@@ -40,7 +40,7 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 `nSortRow`
 
-指定應用於行的排序標志組合。如果此項為 0，則不會執行排序。
+指定應用於行的排序旗標組合。如果此項為 0，則不會執行排序。
 
 | 值 | 含義 |
 | --- | --- |
@@ -50,10 +50,10 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差異。 |
 | SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
-| SORT\_BINARY\_COMPARISON | 使用更快的二進位排序算法進行排序，該算法忽略區域設定信息。 |
+| SORT\_BINARY\_COMPARISON | 使用更快的二進位排序算法進行排序，該算法忽略區域設定資訊。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也按數字排序。 |
-| SORT\_ENABLED | 對分割的字串進行排序。 |
+| SORT\_ENABLED | 啟用排序。如果未指定此旗標，則不進行排序。 |
 | SORT\_IGNORE\_PREFIX | 使用按數字升序排序或按數字降序排序命令時，將忽略開頭非數字字元。 |
 | SORT\_IPV4 | 對 IPv4 地址進行排序。 |
 | SORT\_IPV6 | 對 IPv6 地址進行排序。 |
@@ -69,7 +69,7 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 `nSortColumn`
 
-指定包含要應用於資料欄的排序標志的組合。如果此項為 0，則不會執行排序。這些標志與 `nSortRow` 參數相同。
+指定包含要應用於資料欄的排序旗標的組合。如果此項為 0，則不會執行排序。這些旗標與 `nSortRow` 參數相同。
 
 `pszLocale`
 
@@ -91,6 +91,6 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 如果失敗，則返回值為負值。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional 21.4 或之後的版本。
+支援 EmEditor Professional 21.4 或之後的版本。

@@ -19,3 +19,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 戻り値は利用されません。
+
+## バージョン
+
+EmEditor Professional Version 3.00 以上で利用できます。

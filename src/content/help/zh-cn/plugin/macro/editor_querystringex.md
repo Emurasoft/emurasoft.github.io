@@ -41,7 +41,7 @@ HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, 
 
 指定以下值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | QUERY\_STRING\_LONG\_TITLE | 指定需要该字符串的长版本。 |
 | QUERY\_STRING\_SHORT\_TITLE | 指定需要该字符串的简短版本。 |

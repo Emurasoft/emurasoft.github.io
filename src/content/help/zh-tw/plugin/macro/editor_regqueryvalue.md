@@ -1,6 +1,6 @@
 # Editor\_RegQueryValue
 
-根據 EmEditor 的設定，從注冊表或一個 INI 檔案中檢索數據的特定值。您能直接用該內嵌函式或明確地發送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 消息。
+根據 EmEditor 的設定，從登錄或一個 INI 檔案中檢索資料的特定值。您能直接用該內嵌函式或明確地發送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 消息。
 
 ```cpp
 LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
@@ -10,13 +10,13 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `dwKey`
 
 用下列值之一來指定一個金鑰。EEREG\_CONFIG 和 EEREG\_EMEDITORPLUGIN 需要 pszConfig 參數來指定金鑰。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | EEREG\_COMMON | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Common or eeCommon.ini\\\[Common\] |
 | EEREG\_REGIST | HKEY\_CURRENT\_USER\\Software\\EmSoft\\Regist or eeCommon.ini\\\[Regist\] |
@@ -36,27 +36,27 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `dwType`
 
-按 lpData 參數用下列值之一來指定被指向的數據類型。
+按 lpData 參數用下列值之一來指定被指向的資料類型。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
-| REG\_BINARY | 任何形式的二進位數據。 |
+| REG\_BINARY | 任何形式的二進位資料。 |
 | REG\_DWORD | 一個 32 位數字。 |
 | REG\_SZ | 一個以 null 結尾的 Unicode 字串。 |
 
 `lpData`
 
-一個指標至接收指定值的數據的緩沖區。只有當數據是 REG\_BINARY 時，這個參數可以是 NULL。
+一個指標至接收指定值的資料的緩衝區。只有當資料是 REG\_BINARY 時，這個參數可以是 NULL。
 
 `lpcbData`
 
-一個指標至一個變量，這個變量以位元為單位表示由 lpData 參數指定的緩沖區的大小。當函數返回時，這個變量包含被複製到 lpData 上的數據大小。
+一個指標至一個變數，這個變數以位元組為單位表示由 lpData 參數指定的緩衝區的大小。當函式返回時，這個變數包含被複製到 lpData 上的資料大小。
 
 `dwFlags`
 
 指定 0 或下列值。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | REG\_QUERY\_DEFAULT | 檢索預設值而非目前的值。只有在 `dwKey` 為 EEREG\_COMMON 且 `dwType` 為 REG\_DWORD 時才支援。 |
 
@@ -66,6 +66,6 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 如果消息不成功，返回值是一個在 Winerror.h 中被定義的非零的錯誤代碼。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

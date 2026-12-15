@@ -18,7 +18,7 @@ void Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
 
 `nFlags`
 
-指定以下值的组合。
+指定以下值的组合。仅当在包含 plugin.h 之前定义了 `EE_STRICT` 时，此参数才可用。
 
 | 值 | 含义 |
 | --- | --- |

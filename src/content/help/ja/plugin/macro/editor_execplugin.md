@@ -20,7 +20,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 次の値の組み合わせを指定します。PLUGIN\_FLAG\_EXEC\_COMMAND、PLUGIN\_FLAG\_USER\_MSG、および PLUGIN\_FLAG\_QUERY\_STATUS は、どれか 1 つだけ指定する必要があります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | PLUGIN\_FLAG\_EXEC\_COMMAND | ユーザーがプラグイン コマンドを選択したかのようにプラグインを実行します。これが指定されていると、wParam と lParam パラメーターは無視されます。 |
 | PLUGIN\_FLAG\_USER\_MSG | wParam と lParam パラメーターを使用して、プラグインにメッセージを送ります 。 |
@@ -35,14 +35,18 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 プラグインに送る第2パラメーターを指定します。このパラメーターの意味は各プラグインに依存します。
 
-## 戻り値
+`pnResult`
 
-エラーが発生すると戻り値は負の数になります。そうでなければ、PLUGIN\_FLAG\_EXEC\_COMMAND が指定されると、戻り値は 0 になります。PLUGIN\_FLAG\_USER\_MSG が指定されると、戻り値の意味は各プラグインに依存します。PLUGIN\_FLAG\_QUERY\_STATUS が指定されると、戻り値は次の値の組み合わせになります。
+結果を受け取る変数へのポインターを指定します。NULL を指定することもできます。PLUGIN\_FLAG\_EXEC\_COMMAND が指定されると、結果は 0 になります。PLUGIN\_FLAG\_USER\_MSG が指定されると、結果の意味は各プラグインに依存します。PLUGIN\_FLAG\_QUERY\_STATUS が指定されると、結果は次の値の組み合わせになります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | STATUS\_ENABLED | プラグインは有効です。 |
 | STATUS\_LATCHED | プラグインはチェックされています。 |
+
+## 戻り値
+
+プラグインが実行された場合、戻り値は S\_OK になります。プラグインが見つからない場合、戻り値は E\_CANNOT\_FIND\_PLUGIN になります。PLUGIN\_FLAG\_USER\_MSG が指定され、プラグインが PlugInProc 関数をエクスポートしていない場合、戻り値は E\_NOTIMPL になります。
 
 ## バージョン
 

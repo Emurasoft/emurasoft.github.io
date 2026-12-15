@@ -23,7 +23,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | POS\_LOGICAL\_W | 論理座標 (2バイト文字を 1 と数えます) |
 | POS\_CELL\_LOGICAL | CSV セル単位 (論理座標) |
 | POS\_CELL\_VIEW | CSV セル単位 (表示座標) |
-| POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER または POS\_SCROLL\_TOP と共に指定し、カーソル位置が既にウィンドウ内に存在していても常に移動します。 |
+| POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER または POS\_SCROLL\_TOP とともに使用します。新しいカーソル位置が既に表示されている場合でもスクロールします。 |
 | POS\_SCROLL\_CENTER | カーソル位置がウィンドウの中央になるようにします。 |
 | POS\_SCROLL\_DONT\_CARE | カーソル位置はウィンドウ内のスクロールの量がもっとも少なくなる位置になります。 |
 | POS\_SCROLL\_TOP | カーソル位置がウィンドウの最上部になるようにします。 |
@@ -38,4 +38,4 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## バージョン
 
-Version 4.00 以上で利用できます。ただし、POS\_SCROLL\_DONT\_CARE、POS\_SCROLL\_CENTER、POS\_SCROLL\_TOP フラグは Version 6.00 で追加されました。POS\_SCROLL\_ALWAYS は Version 7.00.4 で追加されました。
+Version 4.03 以上で利用できます。ただし、POS\_SCROLL\_DONT\_CARE、POS\_SCROLL\_CENTER、POS\_SCROLL\_TOP フラグは Version 6.00 で追加されました。POS\_SCROLL\_ALWAYS は Version 7.00.4 で追加されました。

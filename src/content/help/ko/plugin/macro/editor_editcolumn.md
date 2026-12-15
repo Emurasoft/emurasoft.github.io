@@ -53,11 +53,12 @@ COLUMN\_MOVE 또는 COLUMN\_COPY를 지정한 경우, 열을 그 앞으로 이�
 | NORM\_IGNORENONSPACE | 공간을 차지하지 않는 문자(결합 문자)를 무시합니다. |
 | NORM\_IGNORESYMBOLS | 기호를 무시합니다. |
 | NORM\_IGNOREWIDTH | 반각 문자와 전각 문자의 차이를 무시합니다. |
+| SORT\_ASCEND | 오름차순으로 정렬합니다. 이 플래그를 지정하지 않으면 내림차순으로 정렬합니다. |
 | SORT\_BINARY\_COMPARISON | 빠른 이진 비교를 사용하여 정렬합니다. 로캘 정보는 무시됩니다. |
 | SORT\_DATE | 날짜와 시간을 정렬합니다. |
 | SORT\_DELETE\_DUPLICATE | 중복 문자열을 제거합니다. |
 | SORT\_DIGITSASNUMBERS | 알파벳 순으로 정렬할 때에도 숫자를 수치로 정렬합니다. |
-| SORT\_ENABLED | 분리된 문자열을 정렬합니다. |
+| SORT\_ENABLED | 문자열을 정렬합니다. |
 | SORT\_IGNORE\_PREFIX | 오름차순 정렬 또는 내림차순 정렬 명령을 사용할 때 앞에 있는 숫자가 아닌 문자를 무시합니다. |
 | SORT\_IPV4 | IPv4 주소를 정렬합니다. |
 | SORT\_IPV6 | IPv6 주소를 정렬합니다. |
@@ -80,7 +81,7 @@ COLUMN\_MOVE 또는 COLUMN\_COPY를 지정한 경우, 열을 그 앞으로 이�
 
 ## 반환 값
 
-성공하면 반환 값은 S\_OK입니다.
+반환 값은 HRESULT입니다. 메시지가 성공하면 S\_OK (0)이고, 실패하면 오류 값입니다.
 
 ## 버전
 

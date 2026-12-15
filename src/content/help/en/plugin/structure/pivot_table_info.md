@@ -41,7 +41,7 @@ Specifies the index of the column of the CSV document to be extended to the valu
 
 Specifies a combination of following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | PIVOT\_TYPE\_COUNT | The number of values. |
 | PIVOT\_TYPE\_SUM | The sum of the values. |
@@ -67,7 +67,7 @@ Specifies a combination of sort flags be applied to the row. If this is 0, no so
 | SORT\_DATE | Sorts date and time. |
 | SORT\_DESCEND | Sorts in descending order. |
 | SORT\_DIGITSASNUMBERS | Digits are sorted as numbers even when sorted by alphabetical order. |
-| SORT\_ENABLED | Sorts split strings. |
+| SORT\_ENABLED | Enables sorting. If this flag is not specified, no sort is performed. |
 | SORT\_IGNORE\_PREFIX | Leading non-numeric characters are ignored when using Sort Smallest to Largest or Sort Largest to Smallest commands. |
 | SORT\_IPV4 | Sorts IPv4 addresses. |
 | SORT\_IPV6 | Sorts IPv6 addresses. |

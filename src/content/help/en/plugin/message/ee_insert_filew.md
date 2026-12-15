@@ -25,4 +25,4 @@ will fail.
 ## Return Values
 
 If the command is successful, the return value is nonzero. If the command
-it is not successful, the return value is zero.
+is not successful, the return value is zero.

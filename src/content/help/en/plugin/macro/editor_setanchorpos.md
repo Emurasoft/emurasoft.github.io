@@ -26,9 +26,13 @@ Specifies one of the following values.
 
 `pptPos`
 
-Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specified the origin point of the
+Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the origin point of the
 selection.
 
 ## Return Values
 
-Returns `S_OK` if successful. Returns `E_INVALIDARG` if `pptPos` is NULL or the specified position is invalid.
+Returns `S_OK` if successful. Returns `E_INVALIDARG` if `pptPos` is NULL or the specified cell position is invalid.
+
+## Version
+
+Supported on EmEditor Professional Version 4.03 or later.

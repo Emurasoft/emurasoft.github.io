@@ -28,7 +28,7 @@ Specifies the current directory of the program. This parameter can be NULL.
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_FOCUS\_OUTPUT | Sets the keyboard focus to the Output Bar. |
 | FLAG\_CLEAR\_OUTPUT | Clears the contents of the Output Bar before the program starts. |

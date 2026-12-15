@@ -8,6 +8,10 @@ size_t Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 
 ## パラメーター
 
+`hwnd`
+
+EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
+
 `cchBuf`
 
 バッファーのサイズを文字単位で指定します。バッファーの最後には、ヌル文字 2 個分を確保する必要があります。0

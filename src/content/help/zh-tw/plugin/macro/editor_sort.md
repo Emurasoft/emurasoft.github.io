@@ -1,6 +1,6 @@
 # Editor\_Sort
 
-排序文檔。你能用這個內嵌函式或明確地發送 [EE\_SORT](../message/ee_sort) 消息。
+排序文檔。您能用這個內嵌函式或明確地發送 [EE\_SORT](../message/ee_sort) 消息。
 
 ```cpp
 HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN_INFO* anColumns, BOOL* pbModified );
@@ -10,13 +10,13 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nFlags`
 
 指定下列值的組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | NORM\_IGNORECASE | 忽略大小寫。 |
 | NORM\_IGNOREKANATYPE | 平假名和片假名字元相等。 |
@@ -54,11 +54,11 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 
 `pszLocale`
 
-指定排序的區域設置信息。如果該值為空，將使用在自訂對話方塊中指定的區域設置。
+指定排序的區域設定資訊。如果該值為空，將使用在自訂對話方塊中指定的區域設定。
 
 `pbModified`
 
-指向一個變數的指標，如果在處理消息時修改文檔，則該變數將設置為 TRUE，否則將設置為 FALSE。
+指向一個變數的指標，如果在處理消息時修改文檔，則該變數將設定為 TRUE，否則將設定為 FALSE。
 
 `nNumOfColumns`
 
@@ -66,12 +66,12 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 
 `anColumns`
 
-指定一個 [COLUMN\_INFO 結構](../structure/column_info) 數組，每個結構包含要排序的列和要使用的標志。此欄位不能為NULL。
+指定一個 [COLUMN\_INFO 結構](../structure/column_info) 陣列，每個結構包含要排序的列和要使用的旗標。此欄位不能為NULL。
 
 ## 返回值
 
 返回 HRESULT 值。0 或正值表示成功，負值表示失敗。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional Version 16.4 或之後的版本。
+支援 EmEditor Professional Version 16.4 或之後的版本。

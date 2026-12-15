@@ -12,10 +12,6 @@ HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCW
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`nFlags`
-
-使用されません。0 である必要があります。
-
 `pszSelect`
 
 ピボット解除する列を選択する文字列を指定します。例: "2-5"、"3-"、"1,3,5"。このフィールドは空にすることができません。

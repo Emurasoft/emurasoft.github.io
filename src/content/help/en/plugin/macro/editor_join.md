@@ -17,7 +17,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 You can specify a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | JOIN\_FLAG\_UNIQUE\_KEY\_1 | The specified column in the first document contains a unique key. |
 | JOIN\_FLAG\_UNIQUE\_KEY\_2 | The specified column in the second document contains a unique key. |
@@ -33,7 +33,7 @@ You can specify a combination of the following values.
 | JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | Both split strings match. |
 | JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1 matches split Key2. |
 | JOIN\_FLAG\_FUZZY | Uses fuzzy matching. This flag cannot be combined with JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH, or JOIN\_FLAG\_MATCH\_SPLIT\_ONE. This flag makes the process slower. |
-| JOIN\_FLAG\_SWAP | Swaps Key1 and Key2 if JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH, or JOIN\_FLAG\_END\_WITH is also specified. |
+| JOIN\_FLAG\_SWAP | Swaps Key1 and Key2 if JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_END\_WITH, or JOIN\_FLAG\_MATCH\_SPLIT\_ONE is also specified. |
 
 `pszDocument1`
 
@@ -75,7 +75,7 @@ This field will be filled with the index of the output document when the functio
 The return value
 is the number of the lines in the new document. The return value is a negative value if an error occurs. If an error occurs, the return value can be one of the following values:
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | E\_DOCUMENT\_1\_NOT\_FOUND | Cannot find the first document. |
 | E\_DOCUMENT\_2\_NOT\_FOUND | Cannot find the second document. |

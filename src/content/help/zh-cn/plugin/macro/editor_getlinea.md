@@ -22,4 +22,4 @@ UINT_PTR Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString
 
 ## 返回值
 
-如果 _pGetLineInfo->cch_ 为零，必须要有以字节为单位的返回值来表示接收文本的缓冲区。如果 _pGetLineInfo->cch_ 非零，不使用返回值。
+如果 _pGetLineInfo->cch_ 为零，返回值是接收文本所需的缓冲区大小（字节数）。如果 _pGetLineInfo->cch_ 非零，不使用返回值。

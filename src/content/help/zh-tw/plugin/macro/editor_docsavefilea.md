@@ -11,15 +11,15 @@ BOOL Editor_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName )
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `iDoc`
 
-指定從零開始的目標文檔的索引。如果指定值為 -1，目前的活動文檔會被設為目標文檔。
+指定從零開始的目標文檔的索引。如果指定值為 -1，目前的使用中的文檔會被設為目標文檔。
 
 `bReplace`
 
-指定 TRUE 如果文字用一個指定的名稱儲存，并且 EmEditor 保留該檔案名。另外，顯示在 EmEditor 視窗上的標題也會被改變。指定 FALSE 如果儲存了該文字的副本，并且 EmEditor 所保留的檔案名稱將不會被改變。
+指定 TRUE 如果文字用一個指定的名稱儲存，並且 EmEditor 保留該檔案名。另外，顯示在 EmEditor 視窗上的標題也會被改變。指定 FALSE 如果儲存了該文字的副本，並且 EmEditor 所保留的檔案名稱將不會被改變。
 
 `szFileName`
 
@@ -29,6 +29,6 @@ BOOL Editor_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName )
 
 如果消息成功，返回值不是零。如果消息不成功，返回值是零。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 5.00 或之後的版本。
+支援 EmEditor 5.00 或之後的版本。

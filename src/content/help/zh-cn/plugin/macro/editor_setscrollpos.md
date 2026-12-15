@@ -19,3 +19,7 @@ void Editor_SetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 ## 返回值
 
 不使用返回值。
+
+## 支持版本
+
+支持 EmEditor Professional 3.00 或之后的版本。

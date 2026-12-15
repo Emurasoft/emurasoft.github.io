@@ -1,6 +1,6 @@
 # Editor\_EditColumn
 
-移動，複製，刪除，或合併目前的 CSV 文檔中的指定欄。你能直接用該內嵌函式或明確地發送 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 消息。
+移動，複製，刪除，或合併目前的 CSV 文檔中的指定欄。您能直接用該內嵌函式或明確地發送 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 消息。
 
 ```cpp
 HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
@@ -10,11 +10,11 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控點。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nFlags`
 
-你可以指定以下值之一。
+您可以指定以下值之一。
 
 | 值 | 含義 |
 | --- | --- |
@@ -28,7 +28,7 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 `iColumnFrom1`
 
-指定要應用此消息的第一欄。此函數的欄索引從 1 開始。
+指定要應用此消息的第一欄。此函式的欄索引從 1 開始。
 
 `iColumnFrom2`
 
@@ -36,7 +36,7 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 `iColumnTo`
 
-如果指定了 COLUMN\_MOV E或 COLUMN\_COPY，則指定在此欄之前要移動或複製的欄。僅當指定了 COLUMN\_MOVE 或 COLUMN\_COPY 時，才使用此欄位。
+如果指定了 COLUMN\_MOVE 或 COLUMN\_COPY，則指定在此欄之前要移動或複製的欄。僅當指定了 COLUMN\_MOVE 或 COLUMN\_COPY 時，才使用此欄位。
 
 `pszInsert`
 
@@ -44,7 +44,7 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 `nCombineFlags`
 
-您可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他標志結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。只有在 `nFlags` 參數中指定了 COLUMN\_CONCAT 時，才能使用此參數。此參數可以省略。
+您可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他旗標結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。只有在 `nFlags` 參數中指定了 COLUMN\_CONCAT 時，才能使用此參數。此參數可以省略。
 
 | 值 | 含義 |
 | --- | --- |
@@ -53,11 +53,12 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 | NORM\_IGNORENONSPACE | 忽略非空格字元。 |
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差異。 |
-| SORT\_BINARY\_COMPARISON | 用忽略地區設定信息的快速二進位排序算法進行排序。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
+| SORT\_BINARY\_COMPARISON | 用忽略地區設定資訊的快速二進位排序算法進行排序。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
-| SORT\_DELETE\_DUPLICATE | 刪除重複字串。 |
+| SORT\_DELETE\_DUPLICATE | 刪除重複的字串。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也按數字大小進行排序。 |
-| SORT\_ENABLED | 對分割的字串進行排序。 |
+| SORT\_ENABLED | 對字串進行排序。 |
 | SORT\_IGNORE\_PREFIX | 按數字排序時，忽略開頭的非數字字元。 |
 | SORT\_IPV4 | 對 IPv4 地址進行排序。 |
 | SORT\_IPV6 | 對 IPv6 地址進行排序。 |
@@ -80,8 +81,8 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 ## 返回值
 
-如果成功，返回值為 S\_OK。
+返回值是 HRESULT：如果消息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional 19.7 或之後的版本。
+支援 EmEditor Professional 19.7 或之後的版本。

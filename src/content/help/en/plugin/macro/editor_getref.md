@@ -14,10 +14,10 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `atom`
 
-Specifies the atom of an specified plug-in file name.
+Specifies the atom of a specified plug-in file name.
 
 ## Return Values
 
 The return value is the reference number of a specified plug-in. If the
-return value is zero, the specified plug-in can be safely unloaded from
+return value is zero or less, the specified plug-in can be safely unloaded from
 EmEditor.

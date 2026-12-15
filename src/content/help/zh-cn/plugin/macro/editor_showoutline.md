@@ -25,6 +25,6 @@ void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 不使用返回值。
 
-## 版本
+## 支持版本
 
 支持 EmEditor 6.00 或之后的版本。

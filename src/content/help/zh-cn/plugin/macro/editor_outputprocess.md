@@ -28,7 +28,7 @@ BOOL Editor_OutputProcess( HWND hwnd, LPCWSTR pszAppName, LPCWSTR pszCmdLine, LP
 
 指定下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FOCUS\_OUTPUT | 将键盘焦点设置到输出栏。 |
 | FLAG\_CLEAR\_OUTPUT | 在程序启动之前清除输出栏的内容。 |

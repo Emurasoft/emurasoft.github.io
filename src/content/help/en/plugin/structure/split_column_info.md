@@ -43,6 +43,7 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | NORM\_IGNORENONSPACE | Nonspacing characters are ignored. |
 | NORM\_IGNORESYMBOLS | Symbols are ignored. |
 | NORM\_IGNOREWIDTH | The difference between half-width and full-width characters is ignored. |
+| SORT\_ASCEND | Sorts in ascending order. If this flag is not specified, the sort is in descending order. |
 | SORT\_BINARY\_COMPARISON | Fast binary comparison is used to sort. The locale information is ignored. |
 | SORT\_DATE | Sorts date and time. |
 | SORT\_DELETE\_DUPLICATE | Removes duplicate split strings. |
@@ -74,7 +75,7 @@ Specifies the number of columns specified in `anColumns`.
 
 `nLimit`
 
-Specifies the maximum number of splits per cell.
+Specifies the maximum number of splits per cell. If 0 is specified, the number of splits is not limited.
 
 `pszSeparator`
 

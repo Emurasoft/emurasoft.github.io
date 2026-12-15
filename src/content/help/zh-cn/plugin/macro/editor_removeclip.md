@@ -21,7 +21,7 @@ UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 指定下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 从剪贴板记录中删除该条目。 |
 | SEL\_TYPE\_LINE | 如果该条目是文本行，则将其更改为标准文本。不删除该条目。 |

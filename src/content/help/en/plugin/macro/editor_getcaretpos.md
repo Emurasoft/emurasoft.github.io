@@ -22,6 +22,8 @@ Specifies one of the following values.
 | POS\_VIEW | Display Coordinates |
 | POS\_LOGICAL\_A | Logical Coordinates (Count double-byte characters as two) |
 | POS\_LOGICAL\_W | Logical Coordinates (Count double-byte characters as one) |
+| POS\_CELL\_LOGICAL | CSV Cell Unit (Logical) |
+| POS\_CELL\_VIEW | CSV Cell Unit (Display) |
 
 `pptPos`
 

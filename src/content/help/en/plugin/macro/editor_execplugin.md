@@ -21,7 +21,7 @@ Specifies the plug-in file name.
 
 Specifies a combination of the following values. PLUGIN\_FLAG\_EXEC\_COMMAND, PLUGIN\_FLAG\_USER\_MSG, and PLUGIN\_FLAG\_QUERY\_STATUS must be mutually exclusively specified.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | PLUGIN\_FLAG\_EXEC\_COMMAND | Runs the plug-in as if a user selected the plug-in command. The wParam and lParam parameters are ignored when this is specified. |
 | PLUGIN\_FLAG\_USER\_MSG | Sends a message to the plug-in using the wParam and lParam parameters. |
@@ -36,14 +36,18 @@ Specifies the first parameter to send to the plug-in. The meaning of the paramet
 
 Specifies the second parameter to send to the plug-in. The meaning of the parameter depends on each plug-in.
 
-## Return Values
+`pnResult`
 
-The return value is a negative value If an error occurs. Otherwise, if PLUGIN\_FLAG\_EXEC\_COMMAND is specified, the return value is 0. If PLUGIN\_FLAG\_USER\_MSG is specified, the meaning of the return values depends on each plug-in. If PLUGIN\_FLAG\_QUERY\_STATUS is specified, the method returns a combination of the following values.
+Pointer to a variable that receives the result. This parameter can be NULL. If PLUGIN\_FLAG\_EXEC\_COMMAND is specified, the result is 0. If PLUGIN\_FLAG\_USER\_MSG is specified, the meaning of the result depends on each plug-in. If PLUGIN\_FLAG\_QUERY\_STATUS is specified, the result is a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | STATUS\_ENABLED | The plug-in is enabled. |
 | STATUS\_LATCHED | The plug-in is checked. |
+
+## Return Values
+
+If the plug-in was executed, the return value is S\_OK. If the plug-in cannot be found, the return value is E\_CANNOT\_FIND\_PLUGIN. If PLUGIN\_FLAG\_USER\_MSG is specified and the plug-in does not export the PlugInProc function, the return value is E\_NOTIMPL.
 
 ## Version
 

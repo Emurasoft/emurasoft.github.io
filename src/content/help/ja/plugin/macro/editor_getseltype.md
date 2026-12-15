@@ -14,8 +14,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 戻り値
 
-次の値の組み合わせになります。SEL\_TYPE\_NONE、SEL\_TYPE\_CHAR、SEL\_TYPE\_LINE および SEL\_TYPE\_BOX
-は同時に指定することはできません。SEL\_TYPE\_KEYBOARD のみ、他の値と組み合わせて指定できます。
+次の値の組み合わせになります。SEL\_TYPE\_NONE、SEL\_TYPE\_CHAR、SEL\_TYPE\_LINE および SEL\_TYPE\_BOX が同時に返されることはありません。SEL\_TYPE\_KEYBOARD、SEL\_TYPE\_KEEP、および SEL\_TYPE\_MULTI は、他の値と組み合わされることがあります。これらの値を除いた種類を取得するには、`(nSelType & SEL_TYPE_MASK)` を使用します。
 
 | 値 | 説明 |
 | --- | --- |
@@ -24,3 +23,9 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | SEL\_TYPE\_LINE | 行単位で選択されています |
 | SEL\_TYPE\_BOX | 箱型選択されています |
 | SEL\_TYPE\_KEYBOARD | キーボードで選択されています |
+| SEL\_TYPE\_KEEP | カーソルを移動しても選択が保持されます |
+| SEL\_TYPE\_MULTI | 複数選択が利用可能です |
+
+## バージョン
+
+EmEditor Professional Version 3.00 以上で利用できます。

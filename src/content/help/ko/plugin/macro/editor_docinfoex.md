@@ -8,6 +8,10 @@ LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 
 ## 매개 변수
 
+`hwnd`
+
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
+
 `nCmd`
 
 가져오거나 설정할 매개 변수를 지정합니다. 명령 목록은 [`EE_INFO` 메시지](../message/ee_info)를 참조하십시오.

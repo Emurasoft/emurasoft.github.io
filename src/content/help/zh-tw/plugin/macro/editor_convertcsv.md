@@ -1,6 +1,6 @@
 # Editor\_ConvertCsv
 
-轉換目前的文檔的 CSV 格式。你能直接用該內嵌函式或明確地發送 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 消息。
+轉換目前的文檔的 CSV 格式。您能直接用該內嵌函式或明確地發送 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 消息。
 
 ```cpp
 HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCount = 0, const int* pcxSepWidths = NULL );
@@ -10,7 +10,7 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `iDestMode`
 
@@ -18,12 +18,14 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 `nFlags`
 
-你能指定一個以下值的組合。
+您能指定一個以下值的組合。
 
 | 值 | 含義 |
 | --- | --- |
 | CSV\_HALF\_WIDTH | 假定所有字元為半形字元以提高速度。 |
-| CSV\_DISCARD\_UNDO | 丟棄復原信息以提高速度。 |
+| CSV\_DISCARD\_UNDO | 丟棄復原資訊以提高速度。 |
+| CSV\_TRUNCATE\_UNFIT | 截斷字串如果字串長於欄寬。 |
+| CSV\_PROMPT\_INVALID | 發出警告如果偵測到無效格式。 |
 
 `nSepCount`
 
@@ -35,8 +37,8 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 ## 返回值
 
-如果成功，返回值為 S\_OK。
+返回值是 HRESULT：如果消息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional 19.8 或之後的版本。
+支援 EmEditor Professional 19.8 或之後的版本。

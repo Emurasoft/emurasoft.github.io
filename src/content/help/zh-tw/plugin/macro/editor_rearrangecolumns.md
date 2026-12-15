@@ -1,6 +1,6 @@
 # Editor\_RearrangeColumns
 
-重排 CSV 欄。你能直接用該內嵌函式或明確地發送 [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) 消息。
+重排 CSV 欄。您能直接用該內嵌函式或明確地發送 [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) 消息。
 
 ```cpp
 HRESULT Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const int* piColumn );
@@ -10,7 +10,7 @@ HRESULT Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const int* pi
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nColumnArraySize`
 
@@ -22,8 +22,8 @@ HRESULT Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const int* pi
 
 ## 返回值
 
-返回 HRESULT 值。0 或正值表示成功，負值表示失敗。
+返回值是 HRESULT。如果消息成功，則返回值為 S\_OK (零)。如果消息失敗，則返回值為錯誤值。在快速檢視中，除非已啟用編輯，否則返回值為 E\_NOTIMPL。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional v22.1 或之後的版本。
+支援 EmEditor Professional v22.1 或之後的版本。

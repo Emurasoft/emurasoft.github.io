@@ -28,7 +28,7 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 指定 PIVOT\_TYPE\_\* 值之一，可以与 PIVOT\_FLAG\_\* 值组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | PIVOT\_TYPE\_COUNT | 值的数量。 |
 | PIVOT\_TYPE\_SUM | 值的总和。 |
@@ -53,7 +53,7 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 | SORT\_BINARY\_COMPARISON | 使用更快的二进制排序算法进行排序，该算法忽略区域设置信息。 |
 | SORT\_DATE | 对日期和时间进行排序。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母顺序排序，数字也按数字排序。 |
-| SORT\_ENABLED | 对拆分的字符串进行排序。 |
+| SORT\_ENABLED | 启用排序。如果未指定此标志，则不进行排序。 |
 | SORT\_IGNORE\_PREFIX | 使用按数字升序排序或按数字降序排序命令时，将忽略前导非数字字符。 |
 | SORT\_IPV4 | 对 IPv4 地址进行排序。 |
 | SORT\_IPV6 | 对 IPv6 地址进行排序。 |
@@ -91,6 +91,6 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 如果失败，则返回值为负值。
 
-## 版本
+## 支持版本
 
 支持 EmEditor Professional 21.4 或之后的版本。

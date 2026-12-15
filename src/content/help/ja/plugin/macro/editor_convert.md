@@ -79,20 +79,20 @@ FLAG\_CONVERT\_CUSTOM が指定されている場合、変換する個々の文�
 
 このパラメーターは、FLAG\_SORT\_SPLIT\_STRINGS が指定されている場合のみ使用されます。次の値の組み合わせを指定します。分割文字列を並べ替えるには SORT\_ENABLED を指定する必要があり、他のフラグと組み合わせて並べ替えの動作を指定します。重複した分割文字列を削除するには SORT\_DELETE\_DUPLICATE を指定する必要があります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | NORM\_IGNORECASE | 大文字と小文字を区別しないで並べ替えます。 |
 | NORM\_IGNOREKANATYPE | ひらがなとカタカナを区別しないで並べ替えます。 |
 | NORM\_IGNORENONSPACE | 場所を取らない文字を区別しないで並べ替えます。 |
 | NORM\_IGNORESYMBOLS | 記号を無視して並べ替えます。 |
 | NORM\_IGNOREWIDTH | 半角文字と全角文字の違いは無視されます。例えば、「Ｃａｔ」と「cat」は同一とみなされます。全角文字は中国語と日本語の文章で使用されているフォーマットです。 |
+| SORT\_ASCEND | 昇順に並べ替えます。このフラグが指定されていない場合は、降順に並べ替えます。 |
 | SORT\_BINARY\_COMPARISON | ロケールを無視して、高速にバイナリ比較を行います。 |
 | SORT\_DATE | 日付と時刻で並べ替えます。 |
 | SORT\_DELETE\_DUPLICATE | 重複した分割文字列を削除します。 |
 | SORT\_DIGITSASNUMBERS | \[AからZへ並べ替え\] コマンドまたは \[ZからAへ並べ替え\] コマンドを使用時でも、数字が数として扱われます。例えば、「2」は「10」の前に並べ替えられます。 |
 | SORT\_ENABLED | 分割文字列を並べ替えます。 |
 | SORT\_IGNORE\_PREFIX | 数字を並べ替える際、先頭の数字以外の文字は無視されます。 |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | 箱型選択または複数選択が存在する時でも、行全体を調べます。 |
 | SORT\_IPV4 | IPv4 アドレスを並べ替えます。 |
 | SORT\_IPV6 | IPv6 アドレスを並べ替えます。 |
 | SORT\_LENGTH | 文字数で並べ替えます。 |
@@ -114,3 +114,7 @@ FLAG\_CONVERT\_CUSTOM が指定されている場合、変換する個々の文�
 ## 戻り値
 
 成功すると 0 以外を返します。失敗すると 0 を返します。
+
+## バージョン
+
+EmEditor Professional Version 22.1 以上で利用できます。

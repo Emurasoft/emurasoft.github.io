@@ -53,6 +53,7 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_STRINGSORT | Punctuation marks are treated the same as symbols. |
 | SORT\_TEXT | Sorts text. |
 | SORT\_WORDS | Sorts strings by the number of words. |
+| SPLIT\_DONT\_DISCARD\_EXTRA | Does not discard extra split strings when `nLimit` is not 0. |
 
 `anColumns`
 
@@ -64,7 +65,7 @@ Specifies the number of columns specified in `anColumns`.
 
 `nLimit`
 
-Specifies the maximum number of splits per cell.
+Specifies the maximum number of splits per cell. If 0 is specified, the number of splits is not limited.
 
 `pszSeparator`
 

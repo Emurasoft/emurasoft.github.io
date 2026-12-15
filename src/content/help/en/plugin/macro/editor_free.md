@@ -15,7 +15,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `atom`
 
-Specifies the atom of an specified plug-in file name.
+Specifies the atom of a specified plug-in file name.
 
 ## Return Values
 

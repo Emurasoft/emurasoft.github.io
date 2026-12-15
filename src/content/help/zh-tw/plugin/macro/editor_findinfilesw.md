@@ -11,7 +11,7 @@ BOOL Editor_FindInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pGrepInfo`
 
@@ -21,6 +21,6 @@ BOOL Editor_FindInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );
 
 返回 FALSE，如果使用者中止，不然，返回 TRUE。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 4.02 或之後的版本。
+支援 EmEditor 4.02 或之後的版本。

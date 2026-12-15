@@ -13,7 +13,7 @@ void Editor_SerialToLogical( HWND hwnd, UINT_PTR nSerial, POINT_PTR* pptLogical 
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nSerial`
 
@@ -21,7 +21,7 @@ void Editor_SerialToLogical( HWND hwnd, UINT_PTR nSerial, POINT_PTR* pptLogical 
 
 `pptLogical`
 
-指標至一個將接收轉換后的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標至一個將接收轉換後的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 ## 返回值
 

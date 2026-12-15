@@ -1,6 +1,6 @@
 # Editor\_EmptyUndoBuffer
 
-為復原和重做命令清空緩沖區。您能直接用該內嵌函式或明確地發送
+為復原和重做命令清空緩衝區。您能直接用該內嵌函式或明確地發送
 [EE\_EMPTY\_UNDO\_BUFFER](../message/ee_empty_undo_buffer)
 消息。
 
@@ -12,7 +12,7 @@ void Editor_EmptyUndoBuffer( HWND hwnd );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 ## 返回值
 

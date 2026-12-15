@@ -11,7 +11,7 @@ UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `iPos`
 
@@ -21,7 +21,7 @@ UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 指定下列值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 從剪貼簿記錄中刪除該項目。 |
 | SEL\_TYPE\_LINE | 如果該項目是文字行，則將其變更為標準文字。該項目不會被刪除。 |
@@ -31,6 +31,6 @@ UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 返回值是剪貼簿記錄上文字被刪除的位置。如果消息沒有成功，返回值是 -1。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 9.00 或之後的版本。
+支援 EmEditor 9.00 或之後的版本。

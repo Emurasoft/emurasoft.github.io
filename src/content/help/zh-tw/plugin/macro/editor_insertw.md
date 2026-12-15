@@ -1,6 +1,6 @@
 # Editor\_InsertW
 
-把一個 Unicode 字串插入到目前的游標位置處。取決于目前的屬性，這可能會覆寫已存在的字串。您能直接用該內嵌函式或明確地發送
+把一個 Unicode 字串插入到目前的游標位置處。取決於目前的屬性，這可能會覆寫已存在的字串。您能直接用該內嵌函式或明確地發送
 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw)
 消息。
 
@@ -12,7 +12,7 @@ void Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = fal
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `szString`
 
@@ -26,6 +26,6 @@ void Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = fal
 
 不使用返回值。
 
-## 支持版本
+## 支援版本
 
-bKeepDestReturnType 標志在 EmEditor 7.00 或之後的版本上支持。
+bKeepDestReturnType 旗標在 EmEditor 7.00 或之後的版本上支援。

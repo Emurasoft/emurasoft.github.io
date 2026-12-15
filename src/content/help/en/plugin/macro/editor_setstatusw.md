@@ -18,7 +18,7 @@ Specifies a message text to be displayed on the status bar.
 
 `nFlags`
 
-Specifies a combination of the following values.
+Specifies a combination of the following values. This parameter is available only if `EE_STRICT` is defined before plugin.h is included.
 
 | Value | Meaning |
 | --- | --- |

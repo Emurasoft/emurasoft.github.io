@@ -17,7 +17,7 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 
 `pGrepInfo`
 
-[GREP\_INFO\_EX 構造体](../structure/grep_infow) へのポインターを指定します。
+[GREP\_INFO\_EX 構造体](../structure/grep_info_ex) へのポインターを指定します。
 
 ## 戻り値
 

@@ -15,19 +15,22 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nSelType`
 
-You can specify a combination of the following values. However,
-SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX cannot be
-combined. Only SEL\_TYPE\_KEYBOARD can be combined with SEL\_TYPE\_NONE,
-SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, or SEL\_TYPE\_BOX.
+You can specify a combination of the following values. However, SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX cannot be
+combined with each other. Each of them can be combined with either SEL\_TYPE\_KEYBOARD or SEL\_TYPE\_KEEP.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | SEL\_TYPE\_NONE | Not selected. |
 | SEL\_TYPE\_CHAR | Stream selection mode. |
 | SEL\_TYPE\_LINE | Line selection mode. |
 | SEL\_TYPE\_BOX | Vertical selection mode. |
 | SEL\_TYPE\_KEYBOARD | Specifies the keyboard selection mode. This value can be combined with another value. |
+| SEL\_TYPE\_KEEP | Keeps the selection while the cursor keys move the cursor without it, as when Select Character or Select Line is chosen again. This value is effective only when multiple selections are enabled, and is ignored if SEL\_TYPE\_KEYBOARD is also specified. |
 
 ## Return Values
 
 Not used.
+
+## Version
+
+Supported on EmEditor Professional Version 3.00 or later.

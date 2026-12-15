@@ -11,7 +11,7 @@ BOOL Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pAI`
 
@@ -21,6 +21,6 @@ BOOL Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
 
 返回值是 TRUE 如果成功，或 FALSE 如果不成功。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 9.00 或之後的版本。
+支援 EmEditor 9.00 或之後的版本。

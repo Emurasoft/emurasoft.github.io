@@ -12,7 +12,7 @@ void Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = 
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `szString`
 
@@ -26,6 +26,6 @@ void Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = 
 
 不使用返回值。
 
-## 支持版本
+## 支援版本
 
-bKeepDestReturnType 標志支持 EmEditor 7.00 或之後的版本。
+bKeepDestReturnType 旗標支援 EmEditor 7.00 或之後的版本。

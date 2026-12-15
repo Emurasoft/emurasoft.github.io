@@ -1,6 +1,6 @@
 # Editor\_InsertStringW
 
-把一個 Unicode 字串插入到目前的游標位置處。取決于目前的屬性，這可能會覆寫已存在的字串。您能直接用該內嵌函式或明確地發送 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw) 消息。
+把一個 Unicode 字串插入到目前的游標位置處。取決於目前的屬性，這可能會覆寫已存在的字串。您能直接用該內嵌函式或明確地發送 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw) 消息。
 
 ```cpp
 void Editor_InsertStringW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
@@ -10,7 +10,7 @@ void Editor_InsertStringW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `szString`
 

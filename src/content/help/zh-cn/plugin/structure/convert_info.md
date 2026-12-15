@@ -95,6 +95,7 @@ typedef struct _CONVERT_INFO {
 | NORM\_IGNORENONSPACE | 忽略非空格字符。 |
 | NORM\_IGNORESYMBOLS | 忽略符号。 |
 | NORM\_IGNOREWIDTH | 忽略半角和全角字符之间的差别。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此标志，则按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用快速二进制比较来排序。将忽略区域设置信息。 |
 | SORT\_DATE | 对日期和时间进行排序。 |
 | SORT\_DELETE\_DUPLICATE | 删除重复的拆分字符串。 |

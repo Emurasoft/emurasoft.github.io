@@ -17,7 +17,7 @@ HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR psz
 
 指定下列值之一，可以与 MACRO\_SYNC\_ONLY 组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | RUN\_FILE | pszMacroFile 参数有效。 |
 | RUN\_TEXT | pszText 参数有效。 |
@@ -27,7 +27,7 @@ HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR psz
 
 指定下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | MACRO\_LANG\_JSCRIPT | 该宏是 JScript。 |
 | MACRO\_LANG\_V8 | 该宏是 V8。 |
@@ -56,17 +56,17 @@ HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR psz
 
 `phstrResult`
 
-接收句柄来输出宏返回的字符串。调用方负责使用 GlobalFree 函数来释放该句柄。
+接收宏返回的输出字符串的句柄。在调用此函数之前，请将该变量初始化为 NULL。调用方负责使用 GlobalFree 函数来释放该句柄。
 
 ## 返回值
 
 返回值是下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | S\_OK | 成功。 |
 | S\_FALSE | 存在一个宏错误，如语法错误。 |
-| S\_EDIT\_TEMP | 存在一个宏错误，但无法打开源代码来编辑因为源代码不是一个文本文件。调用方应当用被按照 ptErrorPos 参数提供的信息设置的光标位置来打开源文件。 |
+| S\_EDIT\_TEMP | 存在一个宏错误，但无法打开源代码来编辑因为源代码不是一个文本文件。调用方应当用被按照 pptErrorPos 参数提供的信息设置的光标位置来打开源文件。 |
 | E\_FAIL | 存在一个严重错误。 |
 
 ## 支持版本

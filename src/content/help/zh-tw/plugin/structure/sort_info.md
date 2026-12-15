@@ -23,13 +23,14 @@ typedef struct _SORT_INFO {
 
 指定下列值的組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | NORM\_IGNORECASE | 忽略大小寫。 |
 | NORM\_IGNOREKANATYPE | 平假名和片假名字元相等。 |
 | NORM\_IGNORENONSPACE | 忽略非空格字元。 |
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差別。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用快速二進位比較來排序。將忽略地區設定資訊。 |
 | SORT\_COLUMNS | 對欄進行排序。如果未指定，則消息對行進行排序。 |
 | SORT\_DATE | 對日期和時間進行排序。 |

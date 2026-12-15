@@ -28,4 +28,4 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 버전
 
-EmEditor Professional 버전 15.7 이상에서 지원됩니다.
+EmEditor Professional 버전 20.0 이상에서 지원됩니다.

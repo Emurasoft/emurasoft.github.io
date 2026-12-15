@@ -42,6 +42,7 @@ sizeof( SPLIT\_COLUMN\_INFO )를 지정합니다.
 | NORM\_IGNORENONSPACE | 공간을 차지하지 않는 문자(결합 문자)를 무시합니다. |
 | NORM\_IGNORESYMBOLS | 기호를 무시합니다. |
 | NORM\_IGNOREWIDTH | 반각 문자와 전각 문자의 차이를 무시합니다. |
+| SORT\_ASCEND | 오름차순으로 정렬합니다. 이 플래그를 지정하지 않으면 내림차순으로 정렬합니다. |
 | SORT\_BINARY\_COMPARISON | 빠른 이진 비교를 사용하여 정렬합니다. 로캘 정보는 무시됩니다. |
 | SORT\_DATE | 날짜와 시간을 정렬합니다. |
 | SORT\_DELETE\_DUPLICATE | 분리된 문자열 중 중복을 제거합니다. |
@@ -73,7 +74,7 @@ sizeof( SPLIT\_COLUMN\_INFO )를 지정합니다.
 
 `nLimit`
 
-셀당 최대 분리 개수를 지정합니다.
+셀당 최대 분리 개수를 지정합니다. 0을 지정하면 분리 개수는 제한되지 않습니다.
 
 `pszSeparator`
 

@@ -11,13 +11,13 @@ BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR psz
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nFlags`
 
 您能從如下值中指定一個組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | **值** | **含義** |
 | FLAG\_MAKE\_LOWER | 轉換為小寫字元。 |
@@ -55,7 +55,7 @@ BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR psz
 | FLAG\_MARKDOWN\_TO\_TEXT | 將 Markdown 轉換為純文字。 |
 | FLAG\_HTML\_TO\_TEXT | 將 HTML 轉換為純文字。 |
 | FLAG\_SORT\_SPLIT\_STRINGS | 以 `pszSeparator` 參數分割選取範圍中的字串，並依 `nSortFlags` 參數的指定，對分割後的字串進行排序或刪除重複。`pszSeparator` 不能為空，且 `nSortFlags` 必須包含 SORT\_ENABLED 或 SORT\_DELETE\_DUPLICATE。 |
-| FLAG\_CONVERT\_SELECT\_ALL | 轉換整個文字。如果沒有設置該標志，EE\_CONVERT 只會轉換選取部分的字元。 |
+| FLAG\_CONVERT\_SELECT\_ALL | 轉換整個文字。如果沒有設定該旗標，EE\_CONVERT 只會轉換選取部分的字元。 |
 | FLAG\_CONVERT\_KATA | 轉換片假名。 |
 | FLAG\_CONVERT\_ALPHANUMERIC | 轉換字母和數字字元。 |
 | FLAG\_CONVERT\_MARK | 轉換標記。 |
@@ -77,7 +77,7 @@ BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR psz
 
 `nSortFlags`
 
-只有在指定了 FLAG\_SORT\_SPLIT\_STRINGS 時才會使用此參數。你可以指定以下值的組合。必須指定 SORT\_ENABLED 以對分割字串進行排序，可以與其他旗標合用來指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 以刪除重複的分割字串。
+只有在指定了 FLAG\_SORT\_SPLIT\_STRINGS 時才會使用此參數。您可以指定以下值的組合。必須指定 SORT\_ENABLED 以對分割字串進行排序，可以與其他旗標合用來指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 以刪除重複的分割字串。
 
 | 值 | 含義 |
 | --- | --- |
@@ -86,7 +86,8 @@ BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR psz
 | NORM\_IGNORENONSPACE | 忽略非空格字元。 |
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差別。 |
-| SORT\_BINARY\_COMPARISON | 用快速二進位比較來排序。將忽略區域設定信息。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
+| SORT\_BINARY\_COMPARISON | 用快速二進位比較來排序。將忽略區域設定資訊。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DELETE\_DUPLICATE | 刪除重複的分割字串。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也會作為序號被排序。 |
@@ -114,6 +115,6 @@ BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR psz
 
 如果消息成功，返回值為非零值。如果該消息不成功，返回值為零。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional 22.1 或之後的版本。
+支援 EmEditor Professional 22.1 或之後的版本。

@@ -23,14 +23,14 @@ Specifies one of the following values.
 | POS\_LOGICAL\_W | Logical Coordinates (Count double-byte characters as one) |
 | POS\_CELL\_LOGICAL | CSV Cell Unit (Logical Coordinates) |
 | POS\_CELL\_VIEW | CSV Cell Unit (Display Coordinates) |
-| POS\_SCROLL\_ALWAYS | When used with POS\_SCROLL\_CENTER or POS\_SCROLL\_TOP, the cursor position moves even if the current cursor position is already visible. |
+| POS\_SCROLL\_ALWAYS | Used with POS\_SCROLL\_CENTER or POS\_SCROLL\_TOP. Scrolls even if the new cursor position is already visible. |
 | POS\_SCROLL\_CENTER | The cursor position becomes near the center of the window. |
 | POS\_SCROLL\_DONT\_CARE | The cursor position becomes where the scrolling becomes minimum. |
 | POS\_SCROLL\_TOP | The cursor position becomes the top of the window. |
 
 `pptPos`
 
-Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specified the cursor position.
+Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the cursor position.
 
 ## Return Values
 

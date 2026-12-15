@@ -1,8 +1,8 @@
 # インライン関数
 
-| メッセージ | 説明 |
+| インライン関数 | 説明 |
 | --- | --- |
-| [Editor\_ActivateTemp](editor_activatetemp) | 新規文書として一時テキストを開きます。 |
+| [Editor\_ActivateTemp](editor_activatetemp) | 既存の一時テキストをアクティブにします。 |
 | [Editor\_AddRef](editor_addref) | プラグインの参照数を1つ増加させます。 |
 | [Editor\_AutoFill](editor_autofill) | CSV 文書に対してオートフィル、またはフラッシュ フィルを実行します。 |
 | [Editor\_BatchFindInFiles](editor_batchfindinfiles) | 指定するパスの複数のファイルから複数の文字列を検索します。 |
@@ -17,7 +17,7 @@
 | [Editor\_DevToView](editor_devtoview) | デバイス座標 (クライアント座標) を表示座標に変換します |
 | [Editor\_DocGetConfigA](editor_docgetconfiga) | 指定する文書に選択されている設定の名前をANSI文字列で取得します |
 | [Editor\_DocGetConfigW](editor_docgetconfigw) | 指定する文書に選択されている設定の名前をUnicode文字列で取得します |
-| [Editor\_DocGetLines](../macro/editor_docgetlines) | 指定する文書の全体の行数を取得します。 |
+| [Editor\_DocGetLines](editor_docgetlines) | 指定する文書の全体の行数を取得します。 |
 | [Editor\_DocGetModified](editor_docgetmodified) | 指定する文書が更新されているかどうかのフラグを取得します |
 | [Editor\_DocInfo](editor_docinfo) | 実行中の EmEditor または指定するドキュメントに関する情報を取得または設定を行います。 |
 | [Editor\_DocInfoEx](editor_docinfoex) | 実行中の EmEditor または指定するドキュメントに関する情報を取得または設定を行います。 |
@@ -44,7 +44,7 @@
 | [Editor\_FindW](editor_findw) | Unicode文字列を検索します |
 | [Editor\_Free](editor_free) | 指定するプラグインを開放します |
 | [Editor\_GetAccelArray](editor_getaccelarray) | ショートカット キーの配列を取得します。 |
-| [Editor\_GetActiveString](editor_getactivestring) | Retrieves the active string. |
+| [Editor\_GetActiveString](editor_getactivestring) | アクティブな文字列を取得します。 |
 | [Editor\_GetAnchorPos](editor_getanchorpos) | 選択範囲の開始位置を取得します |
 | [Editor\_GetAttr](editor_getattr) | 指定した位置の構成と属性を取得します。 |
 | [Editor\_GetCaretPos](editor_getcaretpos) | カーソル位置を取得します |
@@ -53,7 +53,7 @@
 | [Editor\_GetClipPos](editor_getclippos) | クリップボード履歴にある現在の位置を取得します。 |
 | [Editor\_GetCmdID](editor_getcmdid) | プラグインのコマンドIDを取得します。 |
 | [Editor\_GetColor](editor_getcolor) | 指定する部分の文字色、背景色、スタイルを取得します。 |
-| [Editor\_GetColumn](editor_getcolumn) | 指定する列に文字列を設定します。 |
+| [Editor\_GetColumn](editor_getcolumn) | 指定する列の文字列を取得します。 |
 | [Editor\_GetConfigA](editor_getconfiga) | 選択されている設定の名前をANSI文字列で取得します。 |
 | [Editor\_GetConfigW](editor_getconfigw) | 選択されている設定の名前をUnicode文字列で取得します |
 | [Editor\_GetDroppedFile](editor_getdroppedfile) | 最近ドロップされたファイルを取得します。 |
@@ -115,7 +115,7 @@
 | [Editor\_PivotTable](editor_pivottable) | CSV 文書のピボット テーブルを作成します。 |
 | [Editor\_QueryStatus](editor_querystatus) | 指定するコマンドIDが実行可能か、またはチェックされた状態かを調べます。 |
 | [Editor\_QueryString](editor_querystring) | 指定するコマンドに関連する文字列を取得します。 |
-| [Editor\_QueryStringEx](editor_querystringex) | 指定するコマンドに関連する文字列を取得します。このメッセージは MAX\_PATH 文字を超える長いファイル パスをサポートしています。 |
+| [Editor\_QueryStringEx](editor_querystringex) | 指定するコマンドに関連する文字列を取得します。このインライン関数は MAX\_PATH 文字を超える長いファイル パスをサポートしています。 |
 | [Editor\_RearrangeColumns](editor_rearrangecolumns) | CSV 列を再配置します。 |
 | [Editor\_Redraw](editor_redraw) | ウィンドウの再描画を行うかどうかを指定します |
 | [Editor\_RemoveClip](editor_removeclip) | クリップボード履歴にある特定の位置のテキストを消去します。 |
@@ -138,7 +138,7 @@
 | [Editor\_SetCaretPosEx](editor_setcaretposex) | カーソル位置を移動し、選択範囲を伸縮することもできます。 |
 | [Editor\_SetCell](editor_setcell) | 指定するセルのテキストを指定します。 |
 | [Editor\_SetClipPos](editor_setclippos) | クリップボード履歴にある現在の位置を設定します。 |
-| [Editor\_SetColumn](editor_setcolumn) | 指定された文字列を設定します。 |
+| [Editor\_SetColumn](editor_setcolumn) | 指定する列に文字列を設定または挿入します。 |
 | [Editor\_SetConfigA](editor_setconfiga) | 選択されている設定の名前をANSI文字列で設定します。 |
 | [Editor\_SetConfigW](editor_setconfigw) | 選択されている設定の名前をUnicode文字列で設定します。 |
 | [Editor\_SetModified](editor_setmodified) | 文書が更新されているかどうかのフラグを設定します。 |

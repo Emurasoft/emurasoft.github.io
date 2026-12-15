@@ -1,6 +1,6 @@
 # Editor\_SetClipPos
 
-在剪貼簿記錄上設置目前的位置。您能直接用該內嵌函式或明確地發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
+在剪貼簿記錄上設定目前的位置。您能直接用該內嵌函式或明確地發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 消息。
 
 ```cpp
@@ -11,7 +11,7 @@ UINT Editor_SetClipPos( HWND hwnd, int iPos );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `iPos`
 
@@ -19,8 +19,8 @@ UINT Editor_SetClipPos( HWND hwnd, int iPos );
 
 ## 返回值
 
-在剪貼簿記錄上檢索目前的位置。如果消息失敗，返回值是 -1。
+返回值是剪貼簿記錄中的新位置。如果消息失敗，返回值是 -1。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 9.00 或之後的版本。
+支援 EmEditor 9.00 或之後的版本。

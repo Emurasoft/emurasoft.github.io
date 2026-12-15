@@ -1,6 +1,6 @@
 # Editor\_EditTemp
 
-新規文書として一時テキストを開きます、このインライン関数を使うか、または [EE\_EDIT\_TEMP](../message/ee_edit_temp) メッセージを直接送ることができます。
+新規文書として一時テキストを開きます。このインライン関数を使うか、または [EE\_EDIT\_TEMP](../message/ee_edit_temp) メッセージを直接送ることができます。
 
 ```cpp
 UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR pszIconPath, LPCWSTR pszConfig, UINT nEncoding, const POINT_PTR* pptInitialCaret = NULL, UINT nFlags = 0 );
@@ -40,7 +40,7 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 
 下記の中から一つを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | 一時テキストを開きます。 |
 | TEMP\_INFO\_NO\_ID | 一時ファイルを開き、ID を設定しません。このフラグによって開かれた文書は、ユーザーが [ファイル] メニューの [名前を付けて保存] を選択することによりファイルに保存することができます。 |

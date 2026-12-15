@@ -11,11 +11,11 @@ BOOL Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `bReplace`
 
-指定 TRUE 如果文字用一個指定的名稱儲存，并且 EmEditor 保留該檔案名。另外，顯示在 EmEditor 視窗上的標題也會被改變。指定 FALSE 如果儲存了該文字的副本，并且 EmEditor 所保留的檔案名稱將不會被改變。
+指定 TRUE 如果文字用一個指定的名稱儲存，並且 EmEditor 保留該檔案名。另外，顯示在 EmEditor 視窗上的標題也會被改變。指定 FALSE 如果儲存了該文字的副本，並且 EmEditor 所保留的檔案名稱將不會被改變。
 
 `szFileName`
 
@@ -24,3 +24,7 @@ BOOL Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
 ## 返回值
 
 如果消息成功，返回值不是零。如果消息不成功，返回值是零。
+
+## 支援版本
+
+支援 EmEditor Professional 3.00 或之後的版本。

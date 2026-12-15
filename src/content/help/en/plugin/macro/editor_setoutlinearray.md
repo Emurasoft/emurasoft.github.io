@@ -28,7 +28,7 @@ Specifies an array of BYTE that specifies the outline levels.
 ## Return Values
 
 The return value is FALSE if there was no change. Otherwise, the return
-value is TRUE.
+value is TRUE. Very large documents (EI\_IS\_LARGE\_DOC returns TRUE) are not changed.
 
 ## Version
 

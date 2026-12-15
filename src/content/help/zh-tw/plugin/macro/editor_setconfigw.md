@@ -10,7 +10,7 @@ BOOL Editor_SetConfigW( HWND hwnd, LPWSTR szConfigName );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `szConfigName`
 
@@ -19,3 +19,7 @@ BOOL Editor_SetConfigW( HWND hwnd, LPWSTR szConfigName );
 ## 返回值
 
 如果指定的組態存在並已被選取，返回值為 TRUE。否則，返回值為 FALSE。
+
+## 支援版本
+
+支援 EmEditor Professional 3.00 或之後的版本。

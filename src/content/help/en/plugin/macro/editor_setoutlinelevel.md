@@ -23,7 +23,7 @@ Specifies an outline level.
 ## Return Values
 
 The return value is the old outline level for the specified logical line.
-If an error occurs, the return value will be -1.
+If an error occurs, the return value will be -1. An error also occurs if the document is very large (EI\_IS\_LARGE\_DOC returns TRUE).
 
 ## Version
 

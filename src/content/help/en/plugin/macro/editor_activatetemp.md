@@ -1,6 +1,6 @@
 # Editor\_ActivateTemp
 
-Opens existing temporary text as a new document. You can use this inline function or explicitly send the [EE\_EDIT\_TEMP](../message/ee_edit_temp)
+Activates the existing temporary text. You can use this inline function or explicitly send the [EE\_EDIT\_TEMP](../message/ee_edit_temp)
 message.
 
 ```cpp
@@ -23,7 +23,7 @@ Specifies the initial cursor position.
 
 ## Return Values
 
-The return value is the ID of the new document.
+The return value is the ID of the temporary text (`nEditID`) if it is found. Otherwise, the return value is zero.
 
 ## Version
 

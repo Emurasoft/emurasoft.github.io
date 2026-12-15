@@ -16,7 +16,7 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 用下列值之一来指定一个键值。EEREG\_CONFIG 和 EEREG\_EMEDITORPLUGIN 需要 pszConfig 参数来指定键值。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | EEREG\_COMMON | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Common or eeCommon.ini\\\[Common\] |
 | EEREG\_REGIST | HKEY\_CURRENT\_USER\\Software\\EmSoft\\Regist or eeCommon.ini\\\[Regist\] |
@@ -38,7 +38,7 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 用下列值之一来指定 lpData 参数指向的数据类型。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | REG\_BINARY | 任何形式的二进制数据。 |
 | REG\_DWORD | 一个 32 位数字。 |

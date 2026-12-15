@@ -24,6 +24,8 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 | --- | --- |
 | CSV\_HALF\_WIDTH | 假定所有字符为半角字符以提高速度。 |
 | CSV\_DISCARD\_UNDO | 丢弃撤消信息以提高速度。 |
+| CSV\_TRUNCATE\_UNFIT | 截断字符串如果字符串长于列宽。 |
+| CSV\_PROMPT\_INVALID | 发出警告如果检测到无效格式。 |
 
 `nSepCount`
 
@@ -35,8 +37,8 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 ## 返回值
 
-如果成功，返回值为 S\_OK。
+返回值是 HRESULT：如果消息成功，则为 S\_OK (0)；如果失败，则为错误值。
 
-## 版本
+## 支持版本
 
 支持 EmEditor Professional 19.8 或之后的版本。

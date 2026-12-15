@@ -22,8 +22,8 @@ HRESULT Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const int* pi
 
 ## 返回值
 
-返回 HRESULT 值。0 或正值表示成功，负值表示失败。
+返回值是 HRESULT。如果消息成功，则返回值为 S\_OK（零）。如果消息失败，则返回值为错误值。在快速查看模式下，除非启用了编辑，否则返回值为 E\_NOTIMPL。
 
-## 版本
+## 支持版本
 
 支持 EmEditor Professional v22.1 或之后的版本。

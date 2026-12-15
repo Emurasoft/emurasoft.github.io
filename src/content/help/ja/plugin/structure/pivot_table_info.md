@@ -40,7 +40,7 @@ typedef struct _PIVOT_TABLE_INFO {
 
 次の値の組み合わせを指定することができます。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | PIVOT\_TYPE\_COUNT | 値の数。 |
 | PIVOT\_TYPE\_SUM | 値の合計。 |
@@ -54,7 +54,7 @@ typedef struct _PIVOT_TABLE_INFO {
 
 行に適用する並べ替えのためのフラグの組み合わせを指定します。0 の場合、並べ替えは行われません。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | NORM\_IGNORECASE | 大文字と小文字を区別しないで並べ替えます。 |
 | NORM\_IGNOREKANATYPE | ひらがなとカタカナを区別しないで並べ替えます。 |
@@ -66,7 +66,7 @@ typedef struct _PIVOT_TABLE_INFO {
 | SORT\_DATE | 日付と時刻で並べ替えます。 |
 | SORT\_DESCEND | 降順に並べ替えます。 |
 | SORT\_DIGITSASNUMBERS | \[AからZへ並べ替え\] コマンドまたは \[ZからAへ並べ替え\] コマンドを使用時でも、数字が数として扱われます。例えば、「2」は「10」の前に並べ替えられます。 |
-| SORT\_ENABLED | 分割文字列を並べ替えます。 |
+| SORT\_ENABLED | 並べ替えを有効にします。このフラグが指定されていない場合は、並べ替えを行いません。 |
 | SORT\_IGNORE\_PREFIX | 数字を並べ替える際、先頭の数字以外の文字は無視されます。 |
 | SORT\_IPV4 | IPv4 アドレスを並べ替えます。 |
 | SORT\_IPV6 | IPv6 アドレスを並べ替えます。 |

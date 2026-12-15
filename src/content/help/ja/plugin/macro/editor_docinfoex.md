@@ -9,6 +9,10 @@ LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 
 ## パラメーター
 
+`hwnd`
+
+EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
+
 `nCmd`
 
 取得または設定する情報の種類を指定します。指定できるコマンドの一覧は、 [EE\_INFO メッセージ](../message/ee_info) を参照してください。

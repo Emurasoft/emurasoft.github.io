@@ -32,6 +32,6 @@ HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCW
 
 如果失败，返回值为负值。
 
-## 版本
+## 支持版本
 
 支持 EmEditor Professional 21.4 或之后的版本。

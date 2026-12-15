@@ -11,7 +11,7 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pszTempText`
 
@@ -41,7 +41,7 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 指定以下值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | 打開一個臨時文字檔案。 |
 | TEMP\_INFO\_NO\_ID | 打開一個臨時文字檔案，不設定 ID。使用此旗標打開的文檔可以在使用者選擇 **「檔案」** 功能表中的 **「另存新檔」** 時儲存到檔案中。 |
@@ -50,6 +50,6 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 返回值是新文檔的 ID。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 9.00 或之後的版本。
+支援 EmEditor 9.00 或之後的版本。

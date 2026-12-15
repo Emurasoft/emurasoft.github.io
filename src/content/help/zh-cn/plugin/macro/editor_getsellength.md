@@ -20,6 +20,6 @@ UINT_PTR Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
 
 返回值为所选文本的长度。
 
-## 版本
+## 支持版本
 
 支持 EmEditor Professional 26.1 或更新版本。

@@ -16,7 +16,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `pToolbarInfo`
 
-Pointer to the TOOLBAR\_INFO structure.
+Pointer to the [TOOLBAR\_INFO](../structure/toolbar_info) structure.
 
 ## Return Values
 

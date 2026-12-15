@@ -11,7 +11,7 @@ UINT Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nIndex`
 
@@ -19,12 +19,12 @@ UINT Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
 
 `pszBuf`
 
-指定接收拖放檔案名稱的一個緩沖區。緩沖區大小必須是 MAX\_PATH 的以位元為單位的值。這個參數可以為空 (NULL)，如果 -1 在 nIndex 中被指定的話。
+指定接收拖放檔案名稱的一個緩衝區。緩衝區大小必須至少是 MAX\_PATH 個字元。這個參數可以為空 (NULL)，如果 -1 在 nIndex 中被指定的話。
 
 ## 返回值
 
 返回值為非零值如果拖放檔案存在在指定的索引中。如果在 nIndex 中指定 -1，返回值是拖放檔案的總數。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 8.00 或之後的版本。
+支援 EmEditor 8.00 或之後的版本。

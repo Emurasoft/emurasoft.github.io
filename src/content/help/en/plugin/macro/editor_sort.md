@@ -17,7 +17,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | NORM\_IGNORECASE | Case is ignored. |
 | NORM\_IGNOREKANATYPE | Hiragana and Katakana characters compare as equal. |

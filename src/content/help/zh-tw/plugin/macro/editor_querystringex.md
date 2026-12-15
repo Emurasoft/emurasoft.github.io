@@ -1,6 +1,6 @@
 # Editor\_QueryStringEx
 
-查詢與指定的命令相關聯的字串。此內嵌函式支持超過 MAX\_PATH 字元的長檔案路徑。你能直接用該內嵌函式或明確地發送 [EE\_QUERY\_STRING\_EX](../message/ee_query_string_ex) 消息。
+查詢與指定的命令相關聯的字串。此內嵌函式支援超過 MAX\_PATH 字元的長檔案路徑。您能直接用該內嵌函式或明確地發送 [EE\_QUERY\_STRING\_EX](../message/ee_query_string_ex) 消息。
 
 ```cpp
 HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
@@ -10,11 +10,11 @@ HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, 
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控點。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nCmdID`
 
-指定一個表示要執行的命令 ID 的整數。只能使用以下命令。詳細信息請訪問
+指定一個表示要執行的命令 ID 的整數。只能使用以下命令。詳細資訊請參閱
 **[命令參考](../../cmd/index)**。
 
 |     |     |     |
@@ -31,17 +31,17 @@ HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, 
 
 `pBuf`
 
-指定用於檢索字串的緩沖區。
+指定用於檢索字串的緩衝區。
 
 `cchBuf`
 
-指定以字元為單位的緩沖區大小。
+指定以字元為單位的緩衝區大小。
 
 `nFlags`
 
 指定以下值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | QUERY\_STRING\_LONG\_TITLE | 指定需要該字串的長版本。 |
 | QUERY\_STRING\_SHORT\_TITLE | 指定需要該字串的簡短版本。 |
@@ -50,6 +50,6 @@ HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, 
 
 如果成功，則返回值為 S\_OK。否則，返回值為負值。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor Professional Version 20.6 或之後的版本。
+支援 EmEditor Professional Version 20.6 或之後的版本。

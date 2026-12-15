@@ -44,7 +44,7 @@ required size, in characters, for the buffer that can receive the text.
 
 The low word of this parameter is a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_LOGICAL | Specifies `yLine` field by logical coordinates `yLine`. |
 | FLAG\_WITH\_CRLF | Adds return codes to the text. |

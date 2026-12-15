@@ -11,7 +11,7 @@ int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pMatchRegexInfo`
 
@@ -21,6 +21,6 @@ int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 
 如果一個字串與指定的規則運算式相符合，返回值是 TRUE。如果一個字串與指定的規則運算式不符合，返回值是 FALSE。如果規則運算式有語法錯誤或存在另一個嚴重錯誤，返回值是 -1。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 6.00 或之後的版本。
+支援 EmEditor 6.00 或之後的版本。

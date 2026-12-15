@@ -36,6 +36,7 @@ Specifies the number of FIND\_REPLACE\_INFO structures specified in `pBatchArray
 | FLAG\_FIND\_EXTRACT | Extracts matched lines to a new document. |
 | FLAG\_FIND\_FUZZY | Uses fuzzy matching. |
 | FLAG\_FIND\_LOOKAROUND | Looks around during selection only regular-expression searches. |
+| FLAG\_FIND\_MULTI | Performs **Bulk Find/Replace All**. If this is not specified, performs **Batch Find/Replace All**. |
 | FLAG\_FIND\_NEXT | Searches the string downward from the cursor position. If this flag is not set, searches the string upward. |
 | FLAG\_FIND\_NO\_PROMPT | Suppresses displaying a dialog box even if no string is found. |
 | FLAG\_FIND\_OPEN\_DOC | Searches all open documents in the same frame window. |
@@ -55,7 +56,7 @@ Specifies the number of FIND\_REPLACE\_INFO structures specified in `pBatchArray
 
 ## Return Values
 
-Returns S\_OK if the searched string is found, S\_FALSE if not found. The return value is a negative value is an error occurs. The negative value includes E\_ABORT if a user cancels the search, and E\_FAIL if a fatal error occurs.
+Returns S\_OK if the searched string is found, S\_FALSE if not found. The return value is a negative value if an error occurs. The negative value includes E\_ABORT if a user cancels the search, and E\_FAIL if a fatal error occurs. E\_FAIL is also returned if the `cbSize` member of a structure is not valid, or if a batch replace is specified without FLAG\_REPLACE\_ALL. E\_INVALIDARG is returned if the specified flags cannot be used together.
 
 ## Version
 

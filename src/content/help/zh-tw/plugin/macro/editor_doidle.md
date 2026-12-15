@@ -10,7 +10,7 @@ void Editor_DoIdle( HWND hwnd, BOOL bResetTab );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `bResetTab`
 

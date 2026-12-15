@@ -16,7 +16,7 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 
 指定下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | NORM\_IGNORECASE | 忽略大小写。 |
 | NORM\_IGNOREKANATYPE | 平假名和片假名字符相等。 |
@@ -72,6 +72,6 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 
 返回 HRESULT 值。0 或正值表示成功，负值表示失败。
 
-## 版本
+## 支持版本
 
 支持 EmEditor Professional Version 16.4 或之后的版本。

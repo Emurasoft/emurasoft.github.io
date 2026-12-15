@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nLogical`
 
-Specifies one of the following Values.
+Specifies one of the following values.
 
 | Value | Meaning |
 | --- | --- |
@@ -24,5 +24,5 @@ Specifies one of the following Values.
 
 ## Return Values
 
-Returns the number of the lines in EmEditor. If the last line is ends with
-a return, the line will be counted. If the text is empty, returns one.
+Returns the number of the lines in the document. If the last line is ended with
+a return, the last line will be counted. If the text is empty, returns one.

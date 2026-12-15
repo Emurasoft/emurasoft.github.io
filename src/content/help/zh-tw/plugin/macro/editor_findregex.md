@@ -4,13 +4,14 @@
 
 ```cpp
 BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO_EX* pFindRegexInfo );
+BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
 ```
 
 ## 參數
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pFindRegexInfo`
 
@@ -20,6 +21,6 @@ BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO_EX* pFindRegexInfo );
 
 如果一個符合指定規則運算式的字串被找到了，返回值是 TURE。如果指定的規則運算式沒有被找到，返回值是 FALSE。如果規則運算式存在語法錯誤或其他嚴重錯誤，返回值是 -1。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 6.00 或之後的版本。
+支援 EmEditor 6.00 或之後的版本。

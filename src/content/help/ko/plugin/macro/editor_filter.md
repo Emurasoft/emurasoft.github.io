@@ -19,20 +19,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `iColumn`
 
-검색할 텍스트의 열 인덱스를 지정합니다. 줄 전체를 검색하려면 -1을 지정합니다.
+검색할 텍스트의 열 인덱스를 지정합니다. 줄 전체를 검색하려면 -1을, 텍스트의 시작과 끝을 문자 단위로 `xBegin`과 `xEnd`에 지정하려면 -2를 지정합니다.
 
 `nFlags`
 
 다음 값의 조합을 지정할 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_BOOKMARKED\_ONLY | 책갈피가 설정된 줄만 일치합니다. 이 플래그는 FLAG\_FIND\_UNBOOKMARKED\_ONLY와 함께 지정할 수 없습니다. |
 | FLAG\_FIND\_CASE | 대/소문자를 구분합니다. |
 | FLAG\_FIND\_CONTINUE | 다음에 호출되는 EE\_FILTER 메시지가 필터를 지우지 않도록 지정합니다. 이 메시지가 호출된 직후에는 이 필터가 적용되지 않습니다. 이 플래그는 여러 수준의 필터를 만들 때 사용합니다. FLAG\_FIND\_KEEP\_PREVIOUS 플래그와 비슷하지만, 메시지가 호출될 때마다 실제 필터가 적용되지 않으므로 필터 수준이 여러 개인 경우 이 방법이 더 빠르게 작동합니다. |
 | FLAG\_FIND\_CR\_LF | 개행 문자가 CR과 LF인 줄과 일치합니다. 이 플래그는 FLAG\_FIND\_MATCH\_NL과 함께 지정해야 합니다. |
 | FLAG\_FIND\_CR\_ONLY | 개행 문자가 CR만인 줄과 일치합니다. 이 플래그는 FLAG\_FIND\_MATCH\_NL과 함께 지정해야 합니다. |
-| FLAG\_FIND\_EMBEDDED\_NL | CSV 문서에서 셀에 포함된 개행 문자와 일치하고 다른 개행 문자와는 일치하지 않습니다. |
 | FLAG\_FIND\_ESCAPE | 이스케이프 시퀀스를 사용합니다. |
 | FLAG\_FIND\_FUZZY | 유사 일치를 사용합니다. |
 | FLAG\_FIND\_KEEP\_PREVIOUS | EE\_FILTER 메시지가 새 필터를 적용하기 전에 기존 필터를 지우지 않도록 지정합니다. 이 플래그는 여러 수준의 필터를 만들 때 사용합니다. |
@@ -48,14 +47,16 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | FLAG\_FIND\_REMOVE\_LAST | 마지막으로 추가된 필터 수준을 제거합니다. |
 | FLAG\_FIND\_UNBOOKMARKED\_ONLY | 책갈피가 설정되지 않은 줄만 일치합니다. 이 플래그는 FLAG\_FIND\_BOOKMARKED\_ONLY와 함께 지정할 수 없습니다. |
 | FLAG\_FIND\_WHOLE\_STRING | 문자열 전체와 일치합니다. |
+| FLAG\_FILTER\_BEGIN | 시작 필터를 지정합니다. 이 플래그는 FLAG\_FILTER\_END와 함께 사용할 수 없습니다. |
+| FLAG\_FILTER\_END | 끝 필터를 지정합니다. 이 플래그는 FLAG\_FILTER\_BEGIN과 함께 사용할 수 없습니다. |
 
 `xBegin`
 
-검색할 텍스트의 시작 열 인덱스(논리 문자 단위)를 지정합니다. 텍스트의 끝 부분을 세어 `xEnd`로 지정하려면 -1을 지정합니다.
+검색할 텍스트의 열 시작 인덱스(논리 문자 단위)를 지정합니다. 텍스트의 마지막 부분을 세어 `xEnd`로 지정하려면 -1을 지정합니다. 이 매개 변수를 사용하려면 `iColumn`이 -2여야 합니다.
 
 `xEnd`
 
-검색할 텍스트의 끝 열 인덱스(논리 문자 단위)를 지정합니다. 나머지 텍스트를 모두 검색하려면 -1을 지정합니다.
+검색할 텍스트의 열 끝 인덱스(논리 문자 단위)를 지정합니다. 텍스트의 나머지 전체를 검색하려면 -1을 지정합니다. 이 매개 변수를 사용하려면 `iColumn`이 -2여야 합니다.
 
 `nVisibleLinesAbove`
 
@@ -67,7 +68,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 반환 값
 
-반환 값은 지정한 문자열과 일치하는 줄의 수입니다. 지정한 문자열이 빈 문자열이면 반환 값은 -1입니다. FLAG\_FIND\_CONTINUE를 지정하면 반환 값은 0입니다.
+반환 값은 지정한 문자열과 일치하는 줄의 수입니다. 지정한 문자열이 빈 문자열이고 FLAG\_FIND\_BOOKMARKED\_ONLY, FLAG\_FIND\_UNBOOKMARKED\_ONLY, FLAG\_FIND\_MATCH\_NL, FLAG\_FIND\_WHOLE\_STRING 중 어느 것도 지정하지 않은 경우 반환 값은 -1입니다. FLAG\_FIND\_CONTINUE를 지정하면 반환 값은 0입니다.
 
 ## 버전
 

@@ -41,7 +41,7 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 指定以下值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | 打开一个临时文本。 |
 | TEMP\_INFO\_NO\_ID | 打开一个临时文本文件，不设置 ID。使用此标志打开的文档可以在用户选择 **“文件”** 菜单中的 **“另存为”** 时保存到文件中。 |

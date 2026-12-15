@@ -31,7 +31,7 @@ Specifies the number of characters specified in `pstrSrc`. If -1 is specified, `
 ## Return Values
 
 If `cchBuf` is zero, the return value is the required size, in characters,
-for a buffer that can receive the text, including the terminating NULL. If `cchBuf` is not zero, the return value is the number of characters copied to the buffer, not including the terminating NULL.
+for a buffer that can receive the text, including the terminating NULL. If `cchBuf` is not zero, the return value is the number of characters copied to the buffer, not including the terminating NULL. The return value is 0 if `pstrSrc` is NULL.
 
 ## Version
 

@@ -23,7 +23,7 @@ HRESULT Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos, BOOL b
 | POS\_LOGICAL\_W | 逻辑坐标（把双字节字符计为一个） |
 | POS\_CELL\_LOGICAL | CSV 单元格单位（逻辑坐标） |
 | POS\_CELL\_VIEW | CSV 单元格单位（显示坐标） |
-| POS\_SCROLL\_ALWAYS | 当与 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用时，光标位置会移动即使当前光标位置已经可见。 |
+| POS\_SCROLL\_ALWAYS | 与 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用。即使新的光标位置已经可见，也会滚动。 |
 | POS\_SCROLL\_CENTER | 光标位置向窗口中心靠近。 |
 | POS\_SCROLL\_DONT\_CARE | 光标位置成为滚动变得最小的地方。 |
 | POS\_SCROLL\_TOP | 光标位置成为窗口的顶部。 |

@@ -42,7 +42,7 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 
 该参数的低位字是以下值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_LOGICAL | 通过逻辑坐标 `yLine` 指定 `yLine` 字段。 |
 | FLAG\_WITH\_CRLF | 在文本中添加返回码。 |

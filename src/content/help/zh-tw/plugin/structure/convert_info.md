@@ -23,7 +23,7 @@ typedef struct _CONVERT_INFO {
 
 您能從如下值中指定一個組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | **值** | **含義** |
 | FLAG\_MAKE\_LOWER | 轉換為小寫字元。 |
@@ -96,6 +96,7 @@ typedef struct _CONVERT_INFO {
 | NORM\_IGNORENONSPACE | 忽略非空格字元。 |
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差別。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用快速二進位比較來排序。將忽略地區設定資訊。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DELETE\_DUPLICATE | 刪除重複的分割字串。 |

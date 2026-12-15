@@ -22,7 +22,8 @@ Specifies an array of integers, indicating the order of columns to be rearranged
 
 ## Return Values
 
-Returns the HRESULT value. A zero or positive value means success while a negative value means failure.
+The return value is an HRESULT. If the message succeeds, the return value is S\_OK (zero). If the message fails,
+the return value is an error value. In Fast View, the return value is E\_NOTIMPL unless editing is enabled.
 
 ## Version
 

@@ -10,7 +10,7 @@ BOOL Editor_OutputProcess( HWND hwnd, LPCWSTR pszAppName, LPCWSTR pszCmdLine, LP
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pszAppName`
 
@@ -28,16 +28,16 @@ BOOL Editor_OutputProcess( HWND hwnd, LPCWSTR pszAppName, LPCWSTR pszCmdLine, LP
 
 指定下列值的組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
-| FLAG\_FOCUS\_OUTPUT | 把鍵盤焦點設置到輸出列上。 |
+| FLAG\_FOCUS\_OUTPUT | 把鍵盤焦點設定到輸出列上。 |
 | FLAG\_CLEAR\_OUTPUT | 在程式啟動前清除輸出列中的內容。 |
 | FLAG\_INCLUDE\_STDERR | 包含標準錯誤輸出。 |
 | FLAG\_INSERT\_VIEW | 將輸出插入到文檔的游標位置，而不是輸出列。 |
 | FLAG\_KEEP\_DEST\_RETURN\_TYPE | 與 FLAG\_INSERT\_VIEW 一起使用時，將輸出的換行符轉換為文檔的換行符類型。 |
 | FLAG\_STDIN | 不啟動程式。將 `pszCmdLine` 傳送到已在執行的程式的標準輸入。 |
 | FLAG\_WAIT\_FINISHED | 直到程式結束才返回。 |
-| FLAG\_CLOSE\_ON\_EXIT | 函數返回時關閉輸出列。 |
+| FLAG\_CLOSE\_ON\_EXIT | 函式返回時關閉輸出列。 |
 | FLAG\_ADD\_EOF | 在標準輸入的末尾添加檔案結束字元 (0x1A)。 |
 
 `nCP`

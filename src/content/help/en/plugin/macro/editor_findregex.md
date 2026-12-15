@@ -4,6 +4,7 @@ Searches a string for a regular expression. You can use this inline function or 
 
 ```cpp
 BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO_EX* pFindRegexInfo );
+BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
 ```
 
 ## Parameters

@@ -10,16 +10,16 @@ UINT_PTR Editor_GetSelTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nBufferSize`
 
-用單字數指定最大字元數來複製到緩沖區，包括空字元。
+指定要複製到緩衝區的最大字元數，包括空字元。
 
 `szBuffer`
 
-指標至會接收文字的緩沖區。
+指標至會接收文字的緩衝區。
 
 ## 返回值
 
-如果 `nBufferSize` 為零，那以位元為單位的返回值是一個會接收文字的緩沖區的必需大小。如果 `nBufferSize` 為非零，不使用返回值。
+如果 `nBufferSize` 為零，那以字元為單位的返回值是一個會接收文字的緩衝區的必需大小。如果 `nBufferSize` 為非零，不使用返回值。

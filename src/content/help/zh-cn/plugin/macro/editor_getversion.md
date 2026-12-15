@@ -18,11 +18,11 @@ UINT Editor_GetVersionEx( HWND hwnd, UINT* pnProductType );
 
 指定一个指针指向无符号整数值。这个消息返回下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
 | VERSION\_FREE | EmEditor Free |
 
 ## 返回值
 
-返回主版本号乘以 10000，加上次版本号乘以 1000，再加上版本号的第三部分。例如，如果版本号是25.1.907，返回值将是251907。
+返回按 主版本 × 10000 + 次版本 × 1000 + 修订号 计算的版本号。例如，如果版本号是25.1.907，返回值将是251907。

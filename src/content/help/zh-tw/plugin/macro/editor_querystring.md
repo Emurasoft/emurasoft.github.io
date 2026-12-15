@@ -10,11 +10,11 @@ BOOL Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = 
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nCmdID`
 
-指定一個表示要執行的命令 ID 的整數。只能使用下列命令。詳細信息請訪問
+指定一個表示要執行的命令 ID 的整數。只能使用下列命令。詳細資訊請參閱
 **[命令參考](../../cmd/index)**。
 
 |     |     |     |
@@ -35,12 +35,12 @@ BOOL Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = 
 
 `psz`
 
-指定要檢索字串的緩沖區。緩沖區必須至少有 MAX\_PATH 個字元。
+指定要檢索字串的緩衝區。緩衝區必須至少有 MAX\_PATH 個字元。
 
 ## 返回值
 
 如果命令 ID 有效，返回值是非零。否則的話，返回值是零。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

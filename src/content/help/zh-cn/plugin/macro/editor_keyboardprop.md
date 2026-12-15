@@ -23,3 +23,7 @@ BOOL Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 ## 返回值
 
 如果用户在键盘属性上选择 OK，返回值是 TRUE。如果用户选择 Cancel，返回值是 FALSE。
+
+## 支持版本
+
+支持 EmEditor Professional 7.00 或之后的版本。

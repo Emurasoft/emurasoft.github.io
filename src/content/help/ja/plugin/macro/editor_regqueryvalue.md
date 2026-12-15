@@ -1,7 +1,7 @@
 # Editor\_RegQueryValue
 
 EmEditor の設定に応じて、レジストリまたは INI ファイルから、指定する値を取得します。このインライン関数を使うか、または
-[EE\_QUERY\_VALUE メッセージ](../message/ee_reg_query_value) を直接送ることができます。
+[EE\_REG\_QUERY\_VALUE メッセージ](../message/ee_reg_query_value) を直接送ることができます。
 
 ```cpp
 LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
@@ -17,7 +17,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 以下の値のいずれかを指定して、キーを指定します。EEREG\_CONFIG および EEREG\_EMEDITORPLUGIN には pszConfig パラメーターが必要です。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | EEREG\_COMMON | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Common または eeCommon.ini\\\[Common\] |
 | EEREG\_REGIST | HKEY\_CURRENT\_USER\\Software\\EmSoft\\Regist または eeCommon.ini\\\[Regist\] |
@@ -39,7 +39,7 @@ EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN または EEREG\_EMEDITORUSERS が選択�
 
 以下の値のいずれかを選択し、lpData パラメーターのデータの種類を指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | REG\_BINARY | 様々なフォームのバイナリ データ |
 | REG\_DWORD | 32 ビット数 |
@@ -57,7 +57,7 @@ lpData パラメーターで指定されたバッファーのサイズをバイ�
 
 0 または次の値を指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | REG\_QUERY\_DEFAULT | 現在の値の代わりに既定値を取得します。これは `dwKey` が EEREG\_COMMON で、かつ `dwType` が REG\_DWORD の場合のみサポートされます。 |
 

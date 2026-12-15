@@ -20,7 +20,7 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 指定一个下列值的组合。PLUGIN\_FLAG\_EXEC\_COMMAND，PLUGIN\_FLAG\_USER\_MSG，和 PLUGIN\_FLAG\_QUERY\_STATUS 必须互斥地指定。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | PLUGIN\_FLAG\_EXEC\_COMMAND | 如同选择插件命令一样运行插件。如果指定该值，那么忽略 wParam 和 lParam 参数。 |
 | PLUGIN\_FLAG\_USER\_MSG | 用 wParam 和 lParam 参数发送消息至插件。 |
@@ -35,15 +35,19 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 指定第二个送至插件的参数。参数的含义取决于插件。
 
-## 返回值
+`pnResult`
 
-如果发生错误，返回值是负值。如果指定的是 PLUGIN\_FLAG\_EXEC\_COMMAND，返回值为 0。如果指定 PLUGIN\_FLAG\_USER\_MSG，返回值的含义取决于插件。如果指定 PLUGIN\_FLAG\_QUERY\_STATUS，返回值则会是下列值的组合。
+指针指向接收结果的变量。此参数可以是 NULL。如果指定的是 PLUGIN\_FLAG\_EXEC\_COMMAND，结果为 0。如果指定 PLUGIN\_FLAG\_USER\_MSG，结果的含义取决于插件。如果指定 PLUGIN\_FLAG\_QUERY\_STATUS，结果则会是下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | STATUS\_ENABLED | 启用插件。 |
 | STATUS\_LATCHED | 勾选插件。 |
 
-## 版本
+## 返回值
+
+如果插件已执行，返回值是 S\_OK。如果找不到插件，返回值是 E\_CANNOT\_FIND\_PLUGIN。如果指定了 PLUGIN\_FLAG\_USER\_MSG 而插件没有导出 PlugInProc 函数，返回值是 E\_NOTIMPL。
+
+## 支持版本
 
 支持 EmEditor Professional Version 15.5 或之后的版本。

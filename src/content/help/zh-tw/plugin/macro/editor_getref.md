@@ -10,7 +10,7 @@ int Editor_GetRef( HWND hwnd, ATOM atom );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `atom`
 
@@ -18,4 +18,4 @@ int Editor_GetRef( HWND hwnd, ATOM atom );
 
 ## 返回值
 
-返回值是一個指定外掛程式的引用號。如果返回值為零，指定的外掛程式能從 EmEditor 上安全卸載。
+返回值是一個指定外掛程式的引用號。如果返回值小於或等於零，指定的外掛程式能從 EmEditor 上安全卸載。

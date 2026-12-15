@@ -4,7 +4,7 @@
 [EE\_OUTPUT\_DIRメッセージ](../message/ee_output_dir) を直接送ることができます。
 
 ```cpp
-BOOL Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
+BOOL Editor_OutputDir( HWND hwnd, LPCWSTR pszCurrDir );
 ```
 
 ## パラメーター
@@ -13,7 +13,7 @@ BOOL Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`szCurrDir`
+`pszCurrDir`
 
 カレント ディレクトリを指定します。この情報は、テキストがカレント ディレクトリからしかジャンプできない相対パスを含む場合に必要です。
 

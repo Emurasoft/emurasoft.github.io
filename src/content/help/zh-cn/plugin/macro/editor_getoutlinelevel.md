@@ -18,7 +18,7 @@ int Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
 
 ## 返回值
 
-返回值是指定逻辑行的大纲级别。如果发生错误，返回值是 -1。
+返回值是指定逻辑行的大纲级别。如果发生错误，返回值是 -1。如果文档非常大（EI\_IS\_LARGE\_DOC 返回 TRUE），也会发生错误。
 
 ## 支持版本
 

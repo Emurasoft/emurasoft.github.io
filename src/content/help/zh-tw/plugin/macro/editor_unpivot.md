@@ -1,6 +1,6 @@
 # Editor\_Unpivot
 
-通過壓平合併 CSV 數據將欄轉換為列。你能直接用該內嵌函式或明確地發送 [EE\_UNPIVOT](../message/ee_unpivot) 消息。
+透過壓平合併 CSV 資料將欄轉換為列。您能直接用該內嵌函式或明確地發送 [EE\_UNPIVOT](../message/ee_unpivot) 消息。
 
 ```cpp
 HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );
@@ -10,7 +10,7 @@ HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCW
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控點。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pszSelect`
 
@@ -32,6 +32,6 @@ HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCW
 
 如果失敗，返回值為負值。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional 21.4 或之後的版本。
+支援 EmEditor Professional 21.4 或之後的版本。

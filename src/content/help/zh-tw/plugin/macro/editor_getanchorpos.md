@@ -10,7 +10,7 @@ void Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nLogical`
 
@@ -19,8 +19,10 @@ void Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 | 值 | 含義 |
 | --- | --- |
 | POS\_VIEW | 顯示坐標 |
-| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元字元計為兩個) |
-| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元字元計為一個) |
+| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元組字元計為兩個) |
+| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元組字元計為一個) |
+| POS\_CELL\_LOGICAL | CSV 儲存格單位 (邏輯坐標) |
+| POS\_CELL\_VIEW | CSV 儲存格單位 (顯示坐標) |
 
 `pptPos`
 
@@ -29,3 +31,7 @@ void Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ## 返回值
 
 不使用返回值。
+
+## 支援版本
+
+支援 EmEditor Professional 4.03 或之後的版本。

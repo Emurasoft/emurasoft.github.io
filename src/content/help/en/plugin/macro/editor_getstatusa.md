@@ -27,5 +27,4 @@ the size of the buffer enough to retrieve the string.
 
 ## Return Values
 
-Returns the size of the buffer in characters enough to retrieve the string
-including the terminating null character.
+If `szStatus` is NULL, returns the size of the buffer in bytes enough to retrieve the string including the terminating null character. Otherwise, returns the number of bytes copied including the terminating null character, or 0 if the buffer size is not enough.

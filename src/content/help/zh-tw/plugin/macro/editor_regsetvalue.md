@@ -1,6 +1,6 @@
 # Editor\_RegSetValue
 
-根據 EmEditor 的設定，設一個值到注冊表或一個 INI 檔案中。您能直接用該內嵌函式或明確地發送 [EE\_REG\_SET\_VALUE](../message/ee_reg_set_value) 消息。
+根據 EmEditor 的設定，設一個值到登錄或一個 INI 檔案中。您能直接用該內嵌函式或明確地發送 [EE\_REG\_SET\_VALUE](../message/ee_reg_set_value) 消息。
 
 ```cpp
 LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, const BYTE* lpData, DWORD cbData, DWORD dwFlags );
@@ -10,13 +10,13 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `dwKey`
 
 用下列值之一來指定一個鍵值。EEREG\_CONFIG 和 EEREG\_EMEDITORPLUGIN 需要 pszConfig 參數來指定鍵值。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | EEREG\_COMMON | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Common or eeCommon.ini\\\[Common\] |
 | EEREG\_REGIST | HKEY\_CURRENT\_USER\\Software\\EmSoft\\Regist or eeCommon.ini\\\[Regist\] |
@@ -32,29 +32,29 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 `pszValue`
 
-指定要被設置的值的名稱。如果該參數是 NULL 并且 dwType 參數是 REG\_SZ，dwKey 和 pszConfig 參數所指向的整個鍵值包括這個鍵值內的所有項目都會被刪除。
+指定要被設定的值的名稱。如果該參數是 NULL 並且 dwType 參數是 REG\_SZ，dwKey 和 pszConfig 參數所指向的整個鍵值包括這個鍵值內的所有項目都會被刪除。
 
 `dwType`
 
-用下列值之一來指定 lpData 參數指向的數據類型。
+用下列值之一來指定 lpData 參數指向的資料類型。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
-| REG\_BINARY | 任何形式的二進位數據。 |
+| REG\_BINARY | 任何形式的二進位資料。 |
 | REG\_DWORD | 一個 32 位數字。 |
 | REG\_SZ | 一個以 null 結尾的 Unicode 字串。 |
 
 `lpData`
 
-被儲存的數據。對于 REG\_SZ 類型，字串必須是以 null 結尾。如果該參數是 NULL,由 pszValue 參數指向的值會被移除。
+被儲存的資料。對於 REG\_SZ 類型，字串必須是以 null 結尾。如果該參數是 NULL,由 pszValue 參數指向的值會被移除。
 
 `cbData`
 
-由 lpData 參數指向的以位元為單位的信息大小。如果該數據是 REG\_SZ 類型，cbData 必須得包括終止空字元的大小。
+由 lpData 參數指向的以位元組為單位的資訊大小。如果該資料是 REG\_SZ 類型，cbData 必須得包括終止空字元的大小。
 
 `dwFlags`
 
-這個參數可以是 EE\_REG\_VARIABLE\_SIZE 如果二進位數據是一個可變的大小。否則的話，它必須是零。
+這個參數可以是 EE\_REG\_VARIABLE\_SIZE 如果二進位資料是一個可變的大小。否則的話，它必須是零。
 
 ## 返回值
 
@@ -62,6 +62,6 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 如果消息不成功，返回值是一個在 Winerror.h 中被定義的非零錯誤代碼。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

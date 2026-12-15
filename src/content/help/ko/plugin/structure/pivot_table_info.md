@@ -40,7 +40,7 @@ sizeof( PIVOT\_TABLE\_INFO )를 지정합니다.
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | PIVOT\_TYPE\_COUNT | 값의 개수입니다. |
 | PIVOT\_TYPE\_SUM | 값의 합계입니다. |
@@ -66,7 +66,7 @@ sizeof( PIVOT\_TABLE\_INFO )를 지정합니다.
 | SORT\_DATE | 날짜와 시간을 정렬합니다. |
 | SORT\_DESCEND | 내림차순으로 정렬합니다. |
 | SORT\_DIGITSASNUMBERS | 알파벳 순으로 정렬할 때에도 숫자를 수치로 정렬합니다. |
-| SORT\_ENABLED | 분리된 문자열을 정렬합니다. |
+| SORT\_ENABLED | 정렬을 사용합니다. 이 플래그를 지정하지 않으면 정렬하지 않습니다. |
 | SORT\_IGNORE\_PREFIX | 오름차순 정렬 또는 내림차순 정렬 명령을 사용할 때 앞에 있는 숫자가 아닌 문자를 무시합니다. |
 | SORT\_IPV4 | IPv4 주소를 정렬합니다. |
 | SORT\_IPV6 | IPv6 주소를 정렬합니다. |

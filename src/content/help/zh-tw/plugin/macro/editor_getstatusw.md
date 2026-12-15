@@ -10,16 +10,16 @@ UINT_PTR Editor_GetStatusW( HWND hwnd, LPCWSTR szStatus, UINT_PTR nBufSize );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nBufSize`
 
-用字元數指定緩沖區的大小，包括終止空字元。您能指定 0 如果 `szStatus` 為空。如果緩沖區大小不夠， `szStatus` 不會檢索任何字串。
+用字元數指定緩衝區的大小，包括終止空字元。您能指定 0 如果 `szStatus` 為空。如果緩衝區大小不夠， `szStatus` 不會檢索任何字串。
 
 `szStatus`
 
-指定要檢索字串的緩沖區。如果指定值為是空 (NULL)，返回足夠的緩沖區大小來檢索字串。
+指定要檢索字串的緩衝區。如果指定值為是空 (NULL)，返回足夠的緩衝區大小來檢索字串。
 
 ## 返回值
 
-返回 TRUE 如果目前的標志允許或阻止在 EmEditor 中重新繪制變更。否則，返回 FALSE。
+返回檢索字串所需的緩衝區大小 (字元數，包括終止空字元)。

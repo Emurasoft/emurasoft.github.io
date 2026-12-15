@@ -17,7 +17,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 以下の値のいずれかを指定して、キーを指定します。EEREG\_CONFIG および EEREG\_EMEDITORPLUGIN には pszConfig パラメーターが必要です。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | EEREG\_COMMON | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Common または eeCommon.ini\\\[Common\] |
 | EEREG\_REGIST | HKEY\_CURRENT\_USER\\Software\\EmSoft\\Regist または eeCommon.ini\\\[Regist\] |
@@ -39,7 +39,7 @@ EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN または EEREG\_EMEDITORUSERS が選択�
 
 以下の値のいずれかを選択し、lpData パラメーターのデータの種類を指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | REG\_BINARY | 様々なフォームのバイナリ データ |
 | REG\_DWORD | 32 ビット数 |

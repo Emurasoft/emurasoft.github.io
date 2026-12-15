@@ -29,7 +29,7 @@ UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnF
 
 指针指向一个变量，该变量会被实际的剪贴板格式填充。此指针不能为 NULL。该变量也会作为输入被读取，因此请在调用前初始化它：指定 0，或指定 CI\_FLAG\_HTML 以检索剪贴板记录中文本的 HTML 格式。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 剪贴板格式是标准文本。 |
 | SEL\_TYPE\_LINE | 剪贴板格式是文本行。 |

@@ -4,9 +4,9 @@
 [EE\_LOAD\_FILEW メッセージ](../message/ee_load_filew) を直接送ることができます。
 
 ```cpp
-BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCWSTR szFileName
+BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCWSTR szFileName
 );
-BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* pLoadFileInfo, LPCWSTR szFileName
+BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* plfi, LPCWSTR szFileName
 );
 ```
 
@@ -16,7 +16,7 @@ BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* pLoadFileInfo, LPCWSTR s
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`pLoadFileInfo`
+`plfi`
 
 [LOAD\_FILE\_INFO\_EX または LOAD\_FILE\_INFO\_EX\_V2 構造体](../structure/load_file_info) へのポインターを指定します。初期のカーソル位置を指定するには LOAD\_FILE\_INFO\_EX\_V2 を使用します。NULLを指定すると、プロパティで設定された既定値で開きます。
 
@@ -26,4 +26,4 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 戻り値
 
-成功すると 0 以外を返します。失敗すると 0 を返します。
+ファイルが正常に開かれると 0 以外を返します。ファイルを開けない場合は 0 を返します。

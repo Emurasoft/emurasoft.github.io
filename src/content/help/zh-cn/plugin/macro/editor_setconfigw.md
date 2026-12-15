@@ -19,3 +19,7 @@ BOOL Editor_SetConfigW( HWND hwnd, LPWSTR szConfigName );
 ## 返回值
 
 如果指定的配置存在并被选择，返回值是 TRUE。否则，返回值是 FALSE。
+
+## 支持版本
+
+支持 EmEditor Professional 3.00 或之后的版本。

@@ -23,7 +23,7 @@ Specifies the pointer to the buffer that receives the text.
 
 ## Return Values
 
-The return value is the size of the buffer in characters including the terminating NULL character needed to receive the text.
+If `cchBuf` is 0 or `pBuf` is NULL, the return value is the size of the buffer, in characters including the terminating NULL character, needed to receive the text. Otherwise, the return value is the number of characters copied, including the terminating NULL character. The return value is 0 if the Output Bar has not been created.
 
 ## Version
 

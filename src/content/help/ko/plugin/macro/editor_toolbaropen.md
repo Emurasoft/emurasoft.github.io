@@ -14,7 +14,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `pToolbarInfo`
 
-TOOLBAR\_INFO 구조체에 대한 포인터입니다.
+[TOOLBAR\_INFO](../structure/toolbar_info) 구조체에 대한 포인터입니다.
 
 ## 반환 값
 

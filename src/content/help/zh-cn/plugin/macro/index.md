@@ -1,6 +1,6 @@
 # 内联函数
 
-|     |     |
+| 内联函数 | 说明 |
 | --- | --- |
 | [Editor\_ActivateTemp](editor_activatetemp) | 激活临时文本。 |
 | [Editor\_AddRef](editor_addref) | 递增插件的引用号。 |
@@ -125,7 +125,7 @@
 | [Editor\_ReplaceA](editor_replacea) | 替换一个 ANSI 字符串。 |
 | [Editor\_ReplaceW](editor_replacew) | 替换一个 Unicode 字符串。 |
 | [Editor\_ReplaceInFiles](editor_replaceinfiles) | 在指定位置的多个文件中替换一个字符串。 |
-| [Editor\_ReplaceInFilesA](editor_replaceinfilesa) | 在指定位置的多个文件中搜索一个 ANSI 字符串。 |
+| [Editor\_ReplaceInFilesA](editor_replaceinfilesa) | 在指定位置的多个文件中替换一个 ANSI 字符串。 |
 | [Editor\_ReplaceInFilesW](editor_replaceinfilesw) | 在指定位置的多个文件中替换一个 Unicode 字符串。 |
 | [Editor\_RotateClip](editor_rotateclip) | 在剪贴板记录上旋转当前位置。 |
 | [Editor\_RunMacro](editor_runmacro) | 运行一个宏。 |

@@ -15,16 +15,21 @@ void Editor_SetSelType( HWND hwnd, UINT nSelType );
 
 `nSelType`
 
-你能指定一个下列值的组合。但是，SEL\_TYPE\_NONE、SEL\_TYPE\_CHAR、SEL\_TYPE\_LINE、SEL\_TYPE\_BOX 不能组合。只有 SEL\_TYPE\_KEYBOARD 可以与 SEL\_TYPE\_NONE、SEL\_TYPE\_CHAR、SEL\_TYPE\_LINE 或 SEL\_TYPE\_BOX 组合。
+你能指定一个下列值的组合。然而，SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，SEL\_TYPE\_BOX 不能相互组合。其中每个值都可以与 SEL\_TYPE\_KEYBOARD 或 SEL\_TYPE\_KEEP 组合使用。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | SEL\_TYPE\_NONE | 没有选择。 |
 | SEL\_TYPE\_CHAR | 流选择模式。 |
 | SEL\_TYPE\_LINE | 行选择模式。 |
 | SEL\_TYPE\_BOX | 垂直选择模式。 |
 | SEL\_TYPE\_KEYBOARD | 指定键盘选择模式。这个值能与另一个值进行组合。 |
+| SEL\_TYPE\_KEEP | 在光标键移动光标时保留选区，而选区不随光标移动，就像再次选择 **选择字符** 或 **选择行** 时一样。该值仅在启用多重选择时有效，如果同时指定了 SEL\_TYPE\_KEYBOARD，则忽略该值。 |
 
 ## 返回值
 
 不使用。
+
+## 支持版本
+
+支持 EmEditor Professional 3.00 或之后的版本。

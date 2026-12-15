@@ -36,6 +36,7 @@ HRESULT Editor_BatchFindReplace( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, UINT
 | FLAG\_FIND\_EXTRACT | 把匹配的行提取到一个新文档中。 |
 | FLAG\_FIND\_FUZZY | 使用模糊匹配。 |
 | FLAG\_FIND\_LOOKAROUND | 只在选区内进行正则表达式搜索时用前后断言。 |
+| FLAG\_FIND\_MULTI | 执行 **多项查找/替换全部**。如果未指定，则执行 **批处理查找/替换全部**。 |
 | FLAG\_FIND\_NEXT | 从光标处往下搜索字符串。如果没有设置该标志，则往上搜索字符串。 |
 | FLAG\_FIND\_NO\_PROMPT | 即使未找到任何字符串，也禁止显示对话框。 |
 | FLAG\_FIND\_OPEN\_DOC | 在同一个框架窗口中搜索所有打开的文档。 |
@@ -55,8 +56,8 @@ HRESULT Editor_BatchFindReplace( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, UINT
 
 ## 返回值
 
-如果找到了搜索的字符串，则返回 S\_OK；如果找不到，则返回 S\_FALSE。如果发生错误，返回值是负值。如果用户取消搜索，则负值包括 E\_ABORT；如果发生严重错误，则负值包括E\_FAIL。
+如果找到搜索字符串，返回 S\_OK。如果找不到则返回 S\_FALSE。如果发生错误，返回值是负数。如果一个用户取消搜索，负数值包含 E\_ABORT，如果发生严重错误，返回 E\_FAIL。如果结构的 `cbSize` 成员无效，或者指定了批量替换而没有指定 FLAG\_REPLACE\_ALL，也会返回 E\_FAIL。如果指定的标志不能一起使用，则返回 E\_INVALIDARG。
 
-## 版本
+## 支持版本
 
 指定 Version 19.9 或之后的版本。

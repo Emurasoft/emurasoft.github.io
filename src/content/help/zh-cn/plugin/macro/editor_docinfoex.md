@@ -9,6 +9,10 @@ LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 
 ## 参数
 
+`hwnd`
+
+指定 EmEditor 视图或框架的窗口句柄。
+
 `nCmd`
 
 指定要检索或设置的参数。命令条目请参考 [EE\_INFO](../message/ee_info) 消息。

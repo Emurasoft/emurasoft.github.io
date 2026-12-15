@@ -19,7 +19,7 @@ Specifies the size of the buffer in characters. Note that two null characters wi
 `pBuf`
 
 Specifies the pointer to the buffer to retrieve the list of configurations. In this buffer, the list of available configurations each separated by a null character will be retrieved. Two null characters will be added at the end of the list of
-configurations. If 0 is specified, pBuf can be NULL.
+configurations. If `cchBuf` is 0, `pBuf` can be NULL.
 
 ## Return Values
 

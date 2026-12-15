@@ -10,12 +10,12 @@ int Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `hInstance`
 
-為外掛程式指定實例句柄。
+為外掛程式指定執行個體控制代碼。
 
 ## 返回值
 
-返回值是遞增后的外掛程式引用號。如果返回值小于或等于零，指定的外掛程式能從 EmEditor 上安全地卸載。
+返回值是外掛程式在遞增後的引用號。如果返回值小於或等於零的話，指定的外掛程式能安全地從 EmEditor 上被卸載。

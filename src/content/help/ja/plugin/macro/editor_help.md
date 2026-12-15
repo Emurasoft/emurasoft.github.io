@@ -1,7 +1,7 @@
 # Editor\_Help
 
 指定するヘルプのページを表示します。このインライン関数を使うか、または
-[EE\_\_HELP メッセージ](../message/ee_help) を直接送ることができます。
+[EE\_HELP メッセージ](../message/ee_help) を直接送ることができます。
 
 ```cpp
 void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
@@ -13,7 +13,7 @@ void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`szString`
+`szPageURL`
 
 表示するヘルプのページのURLを指定します。
 

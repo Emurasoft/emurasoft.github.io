@@ -22,4 +22,4 @@ UINT_PTR Editor_GetStatusW( HWND hwnd, LPCWSTR szStatus, UINT_PTR nBufSize );
 
 ## 返回值
 
-返回 TRUE 如果当前标志允许或阻止在 EmEditor 中重新绘制变更。否则，返回 FALSE。
+返回检索字符串所需的缓冲区大小（字符数，包括终止空字符）。

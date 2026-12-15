@@ -16,7 +16,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 用下列值之一来指定一个密钥。EEREG\_CONFIG 和 EEREG\_EMEDITORPLUGIN 需要 pszConfig 参数来指定密钥。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | EEREG\_COMMON | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Common or eeCommon.ini\\\[Common\] |
 | EEREG\_REGIST | HKEY\_CURRENT\_USER\\Software\\EmSoft\\Regist or eeCommon.ini\\\[Regist\] |
@@ -38,7 +38,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 按 lpData 参数用下列值之一来指定被指向的数据类型。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | REG\_BINARY | 任何形式的二进制数据。 |
 | REG\_DWORD | 一个 32 位数字。 |
@@ -56,7 +56,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 指定 0 或下列值。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | REG\_QUERY\_DEFAULT | 检索默认值而不是当前值。仅当 `dwKey` 是 EEREG\_COMMON 并且 `dwType` 是 REG\_DWORD 时才支持。 |
 

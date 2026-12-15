@@ -30,4 +30,4 @@ Returns FALSE if the user aborts, or TRUE if not.
 
 ## Version
 
-Supported on EmEditor Professional Version 15.7 or later.
+Supported on EmEditor Professional Version 20.0 or later.

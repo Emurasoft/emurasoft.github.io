@@ -35,13 +35,14 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 次の値の組み合わせを指定します。分割文字列を並べ替えるには SORT\_ENABLED を指定する必要があり、他のフラグと組み合わせて並べ替えの動作を指定します。重複した分割文字列を削除するには SORT\_DELETE\_DUPLICATE を指定する必要があります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | NORM\_IGNORECASE | 大文字と小文字を区別しないで並べ替えます。 |
 | NORM\_IGNOREKANATYPE | ひらがなとカタカナを区別しないで並べ替えます。 |
 | NORM\_IGNORENONSPACE | 場所を取らない文字を区別しないで並べ替えます。 |
 | NORM\_IGNORESYMBOLS | 記号を無視して並べ替えます。 |
 | NORM\_IGNOREWIDTH | 半角文字と全角文字の違いは無視されます。例えば、「Ｃａｔ」と「cat」は同一とみなされます。全角文字は中国語と日本語の文章で使用されているフォーマットです。 |
+| SORT\_ASCEND | 昇順に並べ替えます。このフラグが指定されていない場合は、降順に並べ替えます。 |
 | SORT\_BINARY\_COMPARISON | ロケールを無視して、高速にバイナリ比較を行います。 |
 | SORT\_DATE | 日付と時刻で並べ替えます。 |
 | SORT\_DELETE\_DUPLICATE | 重複した分割文字列を削除します。 |
@@ -71,9 +72,9 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 anColumns で指定した列の数を指定します。
 
-`nLimitTo`
+`nLimit`
 
-セル毎の分割の最大数を指定します。
+セル毎の分割の最大数を指定します。0 を指定すると、分割数は制限されません。
 
 `pszSeparator`
 

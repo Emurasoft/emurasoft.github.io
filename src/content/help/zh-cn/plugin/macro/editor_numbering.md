@@ -42,8 +42,8 @@ HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMa
 
 ## 返回值
 
-如果成功的话，返回值为 0。
+返回值是 HRESULT：如果消息成功，则为 S\_OK (0)；如果失败，则为错误值。
 
-## 版本
+## 支持版本
 
 支持 EmEditor Professional 19.1 或之后的版本。

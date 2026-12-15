@@ -12,17 +12,17 @@ UINT Editor_GetVersionEx( HWND hwnd, UINT* pnProductType );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pnProductType`
 
 指定一個指標至無符號整數值。這個消息返回下列值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
 | VERSION\_FREE | EmEditor Free |
 
 ## 返回值
 
-返回主版本號乘以 10000，加上次版本號乘以 1000，再加上版本號的第三部分所得的值。例如，如果版本號為 25.1.907，則返回值將為 251907。
+返回以 主版本 × 10000 + 次版本 × 1000 + 修訂版本 計算的版本號。例如，如果版本號為 25.1.907，則返回值將為 251907。

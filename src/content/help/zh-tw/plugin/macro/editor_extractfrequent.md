@@ -1,6 +1,6 @@
 # Editor\_ExtractFrequent
 
-將常用字串抽出到新文檔中。你能直接用該內嵌函式或明確地發送 [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 消息。
+將常用字串抽出到新文檔中。您能直接用該內嵌函式或明確地發送 [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 消息。
 
 ```cpp
 LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
@@ -10,7 +10,7 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控點。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nType`
 
@@ -18,13 +18,13 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 
 | 值 | 含義 |
 | --- | --- |
-| FREQ\_TYPE\_LINES | 創建一個常用行清單。 |
-| FREQ\_TYPE\_WORDS | 創建一個常用詞清單。單字是由非字母數字字元包圍的字串，可以通過在 **自訂** 對話方塊中的 [**編輯** 頁面](../../dlg/customize/edit/index) 上的 **將下列字元識別為字母數字** 文字方塊來自訂。 |
-| FREQ\_TYPE\_CELLS | 創建一個常用儲存格清單。 |
-| FREQ\_TYPE\_IPV4 | 創建一個常用 IPv4 地址清單。 |
-| FREQ\_TYPE\_IPV6 | 創建一個常用 IPv6 地址清單。 |
-| FREQ\_TYPE\_URI | 創建一個常用 URI 的清單。 |
-| FREQ\_TYPE\_EMAIL | 創建一個常用電子郵件地址清單。 |
+| FREQ\_TYPE\_LINES | 建立一個常用行清單。 |
+| FREQ\_TYPE\_WORDS | 建立一個常用詞清單。單字是由非字母數字字元包圍的字串，可以通過在 **自訂** 對話方塊中的 [**編輯** 頁面](../../dlg/customize/edit/index) 上的 **將下列字元識別為字母數字** 文字方塊來自訂。 |
+| FREQ\_TYPE\_CELLS | 建立一個常用儲存格清單。 |
+| FREQ\_TYPE\_IPV4 | 建立一個常用 IPv4 地址清單。 |
+| FREQ\_TYPE\_IPV6 | 建立一個常用 IPv6 地址清單。 |
+| FREQ\_TYPE\_URI | 建立一個常用 URI 的清單。 |
+| FREQ\_TYPE\_EMAIL | 建立一個常用電子郵件地址清單。 |
 
 `nNumOfLines`
 
@@ -41,8 +41,8 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 | 值 | 含義 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大小寫需符合。 |
-| FLAG\_FIND\_OPEN\_DOC | 在同一個框架視窗中，搜索所有打開的文檔。 |
-| FLAG\_FIND\_SEL\_ONLY | 僅在選區內搜索。 |
+| FLAG\_FIND\_OPEN\_DOC | 在同一個框架視窗中，搜尋所有打開的文檔。 |
+| FLAG\_FIND\_SEL\_ONLY | 僅在選區內搜尋。 |
 
 `pszIgnore`
 
@@ -52,6 +52,6 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 
 如果發生錯誤，則返回值為負。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional 21.9 或之後的版本。
+支援 EmEditor Professional 21.9 或之後的版本。

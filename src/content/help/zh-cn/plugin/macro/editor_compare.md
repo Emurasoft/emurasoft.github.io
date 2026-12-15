@@ -16,7 +16,7 @@ int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDoc
 
 指定以下值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | COMPARE\_GENERATE\_REPORT | 生成一个报告文件。必须在 `pszResultFileName` 中指定路径名称。 |
 | COMPARE\_IGNORE\_CASE | 忽略大小写。 |
@@ -40,7 +40,7 @@ int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDoc
 | COMPARE\_RESET\_AFTER | 重置比较或同步滚动模式并在比较和报告生成后清除比较结果。另外，必须被指定 COMPARE\_GENERATE\_REPORT。 |
 | COMPARE\_RESTORE\_POS | 完成后恢复窗口位置。 |
 | COMPARE\_SPLIT\_VERT | 垂直分割窗口以显示文档。 |
-| COMPARE\_SPLIT\_VIEW\_ONLY | 在垂直拆分的窗口中显示两个文档，但不比较也不同步它们。 |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 在拆分窗口中显示两个文档，但不高亮显示差异。 |
 | COMPARE\_SWITCH\_NO\_WRAP | 切换到不换行。 |
 | COMPARE\_SYNC\_CARET | 同步光标位置。 |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 同步水平滚动。 |
@@ -63,12 +63,12 @@ int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDoc
 
 ## 返回值
 
-如果发生错误，返回值为负值。 它可以是以下值之一：
+返回值可以是以下值之一。 如果发生错误，返回值为负值。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
-| E\_DOCUMENT\_1\_NOT\_FOUND | 找不到第一个文件。 |
-| E\_DOCUMENT\_2\_NOT\_FOUND | 找不到第二个文件。 |
+| E\_DOCUMENT\_1\_NOT\_FOUND | 找不到第一个文档。 |
+| E\_DOCUMENT\_2\_NOT\_FOUND | 找不到第二个文档。 |
 | E\_FAIL | 未指定的错误。 |
 | E\_NOT\_MDI | 必须启用 Tab。 |
 | S\_DIFF | 两个文档不相同。 |

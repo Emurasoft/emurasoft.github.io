@@ -11,7 +11,7 @@ UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nEditID`
 
@@ -21,6 +21,6 @@ UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
 
 如果找到臨時文字，返回值是臨時文字的 ID (`nEditID`)。否則，返回值是零。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 9.00 或之後的版本。
+支援 EmEditor 9.00 或之後的版本。

@@ -22,4 +22,4 @@ UINT_PTR Editor_GetStatusA( HWND hwnd, LPCSTR szStatus, UINT_PTR nBufSize );
 
 ## 返回值
 
-用字符数返回缓冲区大小，足够用来检索包括终止空字符在内的字符串。
+如果 `szStatus` 为 NULL，返回足以检索字符串的缓冲区大小（以字节为单位，包括终止空字符）。否则，返回复制的字节数（包括终止空字符）；如果缓冲区大小不够，则返回 0。

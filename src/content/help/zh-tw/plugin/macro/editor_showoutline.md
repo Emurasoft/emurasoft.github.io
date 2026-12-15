@@ -10,7 +10,7 @@ void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nFlags`
 
@@ -25,6 +25,6 @@ void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 不使用返回值。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 6.00 或之後的版本。
+支援 EmEditor 6.00 或之後的版本。

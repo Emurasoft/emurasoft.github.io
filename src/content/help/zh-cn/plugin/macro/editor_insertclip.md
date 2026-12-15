@@ -25,7 +25,7 @@ UINT Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 指定要插入或删除的剪贴板的格式。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 剪贴板格式是标准文本。 |
 | SEL\_TYPE\_LINE | 剪贴板格式是文本行。 |

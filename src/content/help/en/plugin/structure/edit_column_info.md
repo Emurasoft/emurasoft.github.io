@@ -63,11 +63,12 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | NORM\_IGNORENONSPACE | Nonspacing characters are ignored. |
 | NORM\_IGNORESYMBOLS | Symbols are ignored. |
 | NORM\_IGNOREWIDTH | The difference between half-width and full-width characters is ignored. |
+| SORT\_ASCEND | Sorts in ascending order. If this flag is not specified, the sort is in descending order. |
 | SORT\_BINARY\_COMPARISON | Fast binary comparison is used to sort. The locale information is ignored. |
 | SORT\_DATE | Sorts date and time. |
 | SORT\_DELETE\_DUPLICATE | Removes duplicate strings. |
 | SORT\_DIGITSASNUMBERS | Digits are sorted as numbers even when sorted by alphabetical order. |
-| SORT\_ENABLED | Sorts split strings. |
+| SORT\_ENABLED | Sorts the strings. |
 | SORT\_IGNORE\_PREFIX | Leading non-numeric characters are ignored when using Sort Smallest to Largest or Sort Largest to Smallest commands. |
 | SORT\_IPV4 | Sorts IPv4 addresses. |
 | SORT\_IPV6 | Sorts IPv6 addresses. |

@@ -20,3 +20,7 @@ cursor position will not be changed.
 ## Return Values
 
 The return value is not used.
+
+## Version
+
+Supported on EmEditor Professional Version 3.00 or later.

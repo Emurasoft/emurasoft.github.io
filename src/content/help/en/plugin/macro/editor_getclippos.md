@@ -15,7 +15,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 ## Return Values
 
-Retrieves the current position in the Clipboard history. If the message fails, the return value is -1.
+The return value is the current position in the Clipboard history. If the message fails, the return value is -1.
 
 ## Version
 

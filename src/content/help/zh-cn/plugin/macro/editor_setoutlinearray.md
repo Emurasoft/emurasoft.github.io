@@ -27,7 +27,7 @@ BOOL Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE
 
 ## 返回值
 
-返回值是 FALSE 如果没有变更。否则，返回值是 TRUE。
+返回值是 FALSE 如果没有变更。否则，返回值是 TRUE。非常大的文档（EI\_IS\_LARGE\_DOC 返回 TRUE）不会被更改。
 
 ## 支持版本
 

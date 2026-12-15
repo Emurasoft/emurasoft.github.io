@@ -18,4 +18,4 @@ int Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
 
 ## 返回值
 
-返回值是递增后的插件引用号。如果返回值小于或等于零，指定的插件能从 EmEditor 上安全地卸载。
+返回值是插件在递增后的引用号。如果返回值小于或等于零的话，指定的插件能安全地从 EmEditor 上被卸载。

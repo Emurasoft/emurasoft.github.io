@@ -16,7 +16,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 인접한 줄만 검사합니다. 이 플래그는 문서가 이미 정렬되어 있는 경우에 유용합니다. |
 | MANAGE\_DUPLICATES\_BOOKMARK | 중복 줄에 책갈피를 설정합니다. 이 플래그를 지정하지 않으면 메시지는 중복 줄을 삭제합니다. |
@@ -65,9 +65,9 @@ CSV 문서에서 세로로 인접한 중복 셀을 결합할 때 삽입할 문�
 | SORT\_ASCEND | 오름차순으로 정렬합니다. 이 플래그를 지정하지 않으면 내림차순으로 정렬합니다. |
 | SORT\_BINARY\_COMPARISON | 빠른 이진 비교를 사용하여 정렬합니다. 로캘 정보는 무시됩니다. |
 | SORT\_DATE | 날짜와 시간을 정렬합니다. |
-| SORT\_DELETE\_DUPLICATE | 분리된 문자열 중 중복을 제거합니다. |
+| SORT\_DELETE\_DUPLICATE | 중복 문자열을 제거합니다. |
 | SORT\_DIGITSASNUMBERS | 알파벳 순으로 정렬할 때에도 숫자를 수치로 정렬합니다. |
-| SORT\_ENABLED | 분리된 문자열을 정렬합니다. |
+| SORT\_ENABLED | 문자열을 정렬합니다. |
 | SORT\_IGNORE\_PREFIX | 오름차순 정렬 또는 내림차순 정렬 명령을 사용할 때 앞에 있는 숫자가 아닌 문자를 무시합니다. |
 | SORT\_IPV4 | IPv4 주소를 정렬합니다. |
 | SORT\_IPV6 | IPv6 주소를 정렬합니다. |

@@ -40,7 +40,7 @@ typedef struct _PIVOT_TABLE_INFO {
 
 指定下面的值的組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | PIVOT\_TYPE\_COUNT | 值的數量。 |
 | PIVOT\_TYPE\_SUM | 值的總和。 |
@@ -66,7 +66,7 @@ typedef struct _PIVOT_TABLE_INFO {
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DESCEND | 以遞減順序排序。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也按數字排序。 |
-| SORT\_ENABLED | 對分割的字串進行排序。 |
+| SORT\_ENABLED | 啟用排序。如果未指定此旗標，則不進行排序。 |
 | SORT\_IGNORE\_PREFIX | 使用按數字升序排序或按數字降序排序命令時，將忽略開頭非數字字元。 |
 | SORT\_IPV4 | 對 IPv4 地址進行排序。 |
 | SORT\_IPV6 | 對 IPv6 地址進行排序。 |

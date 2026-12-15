@@ -16,7 +16,7 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 
 你能指定下列值的一个组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | JOIN\_FLAG\_UNIQUE\_KEY\_1 | 在第一个文档中的指定列包含一个唯一键。 |
 | JOIN\_FLAG\_UNIQUE\_KEY\_2 | 在第二个文档中的指定列包含一个唯一键。 |
@@ -32,7 +32,7 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 | JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | 两个拆分的字符串都匹配。 |
 | JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1 匹配拆分的 Key2。 |
 | JOIN\_FLAG\_FUZZY | 使用模糊匹配。 此标志不能与 JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 或 JOIN\_FLAG\_MATCH\_SPLIT\_ONE 结合使用。此标志会使过程变慢。 |
-| JOIN\_FLAG\_SWAP | Key1 和 Key2 互换，如果还指定了 JOIN\_FLAG\_CONTAIN，JOIN\_FLAG\_START\_WITH，或 JOIN\_FLAG\_END\_WITH。 |
+| JOIN\_FLAG\_SWAP | Key1 和 Key2 互换，如果还指定了 JOIN\_FLAG\_CONTAIN，JOIN\_FLAG\_START\_WITH，JOIN\_FLAG\_END\_WITH，或 JOIN\_FLAG\_MATCH\_SPLIT\_ONE。 |
 
 `pszDocument1`
 
@@ -68,9 +68,9 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 
 ## 返回值
 
-返回值是新文档的行数。返回值为负数如果发生错误的话。如果发生错误,返回值是下列值之一:
+返回值是新文档的行数。返回值为负数如果发生错误的话。如果发生错误，返回值是下列值之一:
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | E\_DOCUMENT\_1\_NOT\_FOUND | 无法找到第一个文档。 |
 | E\_DOCUMENT\_2\_NOT\_FOUND | 无法找到第二个文档。 |
@@ -85,6 +85,6 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 | E\_ABORT | 被用户中止。 |
 | E\_FAIL | 未指定的错误。 |
 
-## 版本
+## 支持版本
 
 支持 EmEditor 14.8 或之后的版本。

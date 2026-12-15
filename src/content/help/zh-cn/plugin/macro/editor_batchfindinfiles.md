@@ -26,6 +26,6 @@ BOOL Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_G
 
 如果用户中止，返回 FALSE，否则返回 TRUE。
 
-## 版本
+## 支持版本
 
-指定 EmEditor Professional 20.0 或之后的版本。
+支持 EmEditor Professional 20.0 或之后的版本。

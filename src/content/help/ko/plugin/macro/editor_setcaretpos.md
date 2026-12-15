@@ -23,7 +23,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | POS\_LOGICAL\_W | 논리 좌표(더블바이트 문자를 1로 계산) |
 | POS\_CELL\_LOGICAL | CSV 셀 단위(논리 좌표) |
 | POS\_CELL\_VIEW | CSV 셀 단위(표시 좌표) |
-| POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER 또는 POS\_SCROLL\_TOP과 함께 사용하면 현재 커서 위치가 이미 보이는 경우에도 커서 위치가 이동합니다. |
+| POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER 또는 POS\_SCROLL\_TOP과 함께 사용합니다. 새 커서 위치가 이미 보이는 경우에도 스크롤합니다. |
 | POS\_SCROLL\_CENTER | 커서 위치가 창의 가운데 근처가 됩니다. |
 | POS\_SCROLL\_DONT\_CARE | 커서 위치가 스크롤이 최소가 되는 위치가 됩니다. |
 | POS\_SCROLL\_TOP | 커서 위치가 창의 맨 위가 됩니다. |

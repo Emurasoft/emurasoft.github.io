@@ -4,7 +4,7 @@
 [EE\_LOAD\_FILEA メッセージ](../message/ee_load_filea) を直接送ることができます。
 
 ```cpp
-BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFileName );
+BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCSTR szFileName );
 ```
 
 ## パラメーター
@@ -13,7 +13,7 @@ BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFil
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`pLoadFileInfo`
+`plfi`
 
 [LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULLを指定すると、プロパティで設定された既定値で開きます。
 
@@ -23,4 +23,4 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 戻り値
 
-成功すると 0 以外を返します。失敗すると 0 を返します。
+ファイルが正常に開かれると 0 以外を返します。ファイルを開けない場合は 0 を返します。

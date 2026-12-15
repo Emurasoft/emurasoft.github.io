@@ -19,7 +19,7 @@ TRUE の場合は、選択されていなくても、選択状態の種類を返
 ## 戻り値
 
 次の値の組み合わせになります。SEL\_TYPE\_NONE、SEL\_TYPE\_CHAR、SEL\_TYPE\_LINE および SEL\_TYPE\_BOX
-は同時に指定することはできません。SEL\_TYPE\_KEYBOARD と SEL\_TYPE\_SELECTED は、他の値と組み合わせて指定できます。bNeedAlways が TRUE の場合は、選択状態だと SEL\_TYPE\_SELECTED の論理和が返されます。bNeedAlways が FALSE の場合、SEL\_TYPE\_SELECTED は使用されません。
+は同時に指定することはできません。SEL\_TYPE\_KEYBOARD、SEL\_TYPE\_KEEP、SEL\_TYPE\_MULTI、および SEL\_TYPE\_SELECTED は、他の値と組み合わせて指定できます。これらの値を除いた種類を取得するには、`(nSelType & SEL_TYPE_MASK)` を使用します。bNeedAlways が TRUE の場合は、選択状態だと SEL\_TYPE\_SELECTED の論理和が返されます。bNeedAlways が FALSE の場合、SEL\_TYPE\_SELECTED は使用されません。
 
 | 値 | 説明 |
 | --- | --- |
@@ -28,6 +28,8 @@ TRUE の場合は、選択されていなくても、選択状態の種類を返
 | SEL\_TYPE\_LINE | 行単位で選択されています |
 | SEL\_TYPE\_BOX | 箱型選択されています |
 | SEL\_TYPE\_KEYBOARD | キーボードで選択されています |
+| SEL\_TYPE\_KEEP | カーソルを移動しても選択が保持されます |
+| SEL\_TYPE\_MULTI | 複数選択が利用可能です |
 | SEL\_TYPE\_SELECTED | 選択されています (bNeedAlways = TRUE の場合) |
 
 ## バージョン

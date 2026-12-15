@@ -41,7 +41,7 @@ Specifies the initial cursor position.
 
 Specifies one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | TEMP\_INFO\_OPEN | Opens a temporary text. |
 | TEMP\_INFO\_NO\_ID | Opens a temporary text without setting an ID. A document opened with this flag can be saved to a file when a user selects **Save As** on the **File** menu. |

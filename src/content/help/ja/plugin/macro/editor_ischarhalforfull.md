@@ -5,7 +5,7 @@
 
 ```cpp
 (1) int Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
-(2) int Editor_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
+(2) int Editor_IsCharHalfOrFull( HWND hwnd, UINT nScalar );
 (3) INT_PTR Editor_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT_PTR cchStr );
 ```
 
@@ -17,19 +17,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `ch`
 
-(1) The Unicode character to be queried expressed as a UTF-16 character value.
+(1) 調べたい文字を UTF-16 の値で指定します。
 
-`nScaler`
+`nScalar`
 
-(2) The Unicode character to be queried expressed as a scaler value.
+(2) 調べたい文字をスカラー値で指定します。
 
 `pStr`
 
-(3) The UTF-16 string to be queried.
+(3) 調べたい文字列を UTF-16 で指定します。
 
 `cchStr`
 
-(3) The length of the string in UTF-16 characters to be queried.
+(3) 調べたい文字列の長さを UTF-16 の文字単位で指定します。
 
 ## 戻り値
 

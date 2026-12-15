@@ -1,6 +1,6 @@
 # Editor\_GetColor
 
-檢索指定部分的文字、背景顏色以及樣式。您能用內嵌函式或直接送出 [EE\_GET\_COLOR](../message/ee_get_color) 信息。
+檢索指定部分的文字、背景顏色以及樣式。您能用內嵌函式或直接送出 [EE\_GET\_COLOR](../message/ee_get_color) 資訊。
 
 ```cpp
 BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORREF* pclrBack, int* pnAttr );
@@ -10,7 +10,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `bFind`
 
@@ -18,13 +18,13 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 
 `nIndex`
 
-指定要檢索顏色的索引。如果 bFind 是 FALSE，那么索引一定小于 MAX\_SMART\_COLOR 值。
+指定要檢索顏色的索引。如果 bFind 是 FALSE，那麼索引一定小於 MAX\_SMART\_COLOR 值。
 
 `pclrText`
 
 指定一個指標來檢索文字顏色。它可以是一個 RGB 值或下列的值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | DEFAULT\_COLOR | 使用 Windows 系統顏色。 |
 | TRANSPARENT\_COLOR | 顏色透明。 |
@@ -33,7 +33,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 
 指定一個指標來檢索背景顏色。它可以是一個 RGB 值或下列的值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | DEFAULT\_COLOR | 使用 Windows 系統顏色。 |
 | TRANSPARENT\_COLOR | 顏色透明。 |
@@ -42,7 +42,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 
 指定一個要檢索樣式的指標。它可以是下列的值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | SMART\_COLOR\_FONT\_NORMAL | 字型為標準。 |
 | SMART\_COLOR\_FONT\_UNDERLINE | 字型帶下劃線。 |
@@ -50,11 +50,12 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 | SMART\_COLOR\_FONT\_ITALIC | 字型是斜體。 |
 | SMART\_COLOR\_FONT\_WIGGLY | 字型彎曲。 |
 | SMART\_COLOR\_FONT\_DOTTED | 如果是行，指定的行帶虛線。 |
+| SMART\_COLOR\_FONT\_THICK\_LINE | 如果是行，指定的行是粗線。 |
 
 ## 返回值
 
 返回值是 TRUE 如果通過的話，或 FALSE 如果未通過的話。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 14.4 或之後的版本。
+支援 EmEditor 14.4 或之後的版本。

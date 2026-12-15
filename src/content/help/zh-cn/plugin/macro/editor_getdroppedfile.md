@@ -19,7 +19,7 @@ UINT Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
 
 `pszBuf`
 
-指定接收拖放文件名称的一个缓冲区。缓冲区大小必须是 MAX\_PATH 的以字节为单位的值。这个参数可以为空 (NULL)，如果 -1 在 nIndex 中被指定的话。
+指定接收拖放文件名称的一个缓冲区。缓冲区大小必须至少是 MAX\_PATH 个字符。这个参数可以为空 (NULL)，如果 -1 在 nIndex 中被指定的话。
 
 ## 返回值
 

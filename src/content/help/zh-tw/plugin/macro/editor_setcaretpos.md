@@ -10,7 +10,7 @@ void Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nLogical`
 
@@ -19,11 +19,11 @@ void Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 | 值 | 含義 |
 | --- | --- |
 | POS\_VIEW | 顯示坐標 |
-| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元字元計為兩個) |
-| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元字元計為一個) |
+| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元組字元計為兩個) |
+| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元組字元計為一個) |
 | POS\_CELL\_LOGICAL | CSV 儲存格單位 (邏輯坐標) |
 | POS\_CELL\_VIEW | CSV 儲存格單位 (顯示坐標) |
-| POS\_SCROLL\_ALWAYS | 當與 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用時，游標位置會移動即使目前的游標位置已經可見。 |
+| POS\_SCROLL\_ALWAYS | 與 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用。即使新的游標位置已經可見，也會捲動。 |
 | POS\_SCROLL\_CENTER | 游標位置向視窗中心靠近。 |
 | POS\_SCROLL\_DONT\_CARE | 游標位置成為捲動變得最小的地方。 |
 | POS\_SCROLL\_TOP | 游標位置成為視窗的頂部。 |
@@ -36,6 +36,6 @@ void Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 不使用返回值。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 4.03 或之後的版本。然而，POS\_SCROLL\_DONT\_CARE，POS\_SCROLL\_CENTER，以及 POS\_SCROLL\_TOP 標志支持 EmEditor 6.00 或之後的版本。POS\_SCROLL\_ALWAYS 支持 EmEditor 7.00.4 或之後的版本。
+支援 EmEditor 4.03 或之後的版本。然而，POS\_SCROLL\_DONT\_CARE，POS\_SCROLL\_CENTER，以及 POS\_SCROLL\_TOP 旗標支援 EmEditor 6.00 或之後的版本。POS\_SCROLL\_ALWAYS 支援 EmEditor 7.00.4 或之後的版本。

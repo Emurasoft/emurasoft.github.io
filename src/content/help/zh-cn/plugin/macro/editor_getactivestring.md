@@ -20,6 +20,6 @@ int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 
 返回要检索包含终止 NULL 字符的活动字符串所需的缓冲区字符数。
 
-## 版本
+## 支持版本
 
 支持 EmEditor Professional 16.9 或之后的版本。

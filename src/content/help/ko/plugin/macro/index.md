@@ -1,6 +1,6 @@
 # 인라인 함수
 
-|     |     |
+| 인라인 함수 | 설명 |
 | --- | --- |
 | [Editor\_ActivateTemp](editor_activatetemp) | 임시 텍스트를 활성화합니다. |
 | [Editor\_AddRef](editor_addref) | 플러그 인의 참조 수를 증가시킵니다. |
@@ -113,7 +113,7 @@
 | [Editor\_OverwriteA](editor_overwritea) | 현재 커서 위치의 기존 문자열을 덮어써서 ANSI 문자열을 삽입합니다. |
 | [Editor\_OverwriteW](editor_overwritew) | 현재 커서 위치의 기존 문자열을 덮어써서 유니코드 문자열을 삽입합니다. |
 | [Editor\_PivotTable](editor_pivottable) | CSV 문서에서 피벗 테이블을 만듭니다. |
-| [Editor\_QueryStatus](editor_querystatus) | 명령이 사용 가능한지 여부와 선택(체크)된 상태인지 여부 등<br>명령의 상태를 조회합니다. |
+| [Editor\_QueryStatus](editor_querystatus) | 명령이 사용 가능한지 여부와 선택(체크)된 상태인지 여부 등 명령의 상태를 조회합니다. |
 | [Editor\_QueryString](editor_querystring) | 지정한 명령과 연결된 문자열을 조회합니다. |
 | [Editor\_QueryStringEx](editor_querystringex) | 지정한 명령과 연결된 문자열을 조회합니다. 이 인라인 함수는 MAX\_PATH를 넘는 긴 경로를 지원합니다. |
 | [Editor\_RearrangeColumns](editor_rearrangecolumns) | CSV 열을 재정렬합니다. |

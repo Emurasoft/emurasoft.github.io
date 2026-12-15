@@ -1,6 +1,6 @@
 # Editor\_ActivateTemp
 
-把临时文本作为一个新文档打开。你能直接用该内联函数或明确地发送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息。
+激活已存在的临时文本。你能直接用该内联函数或明确地发送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息。
 
 ```cpp
 UINT Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCaret = NULL );
@@ -22,7 +22,7 @@ UINT Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCa
 
 ## 返回值
 
-返回值是新文档的 ID。
+如果找到临时文本，返回值是该临时文本的 ID (`nEditID`)。否则，返回值是零。
 
 ## 支持版本
 

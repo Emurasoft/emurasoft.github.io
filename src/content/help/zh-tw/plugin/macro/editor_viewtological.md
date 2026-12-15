@@ -12,7 +12,7 @@ void Editor_ViewToLogical( HWND hwnd, const POINT_PTR* pptView, POINT_PTR* pptLo
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pptView`
 
@@ -20,7 +20,7 @@ void Editor_ViewToLogical( HWND hwnd, const POINT_PTR* pptView, POINT_PTR* pptLo
 
 `pptLogical`
 
-指標至一個要接收轉換后的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標至一個要接收轉換後的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 ## 返回值
 

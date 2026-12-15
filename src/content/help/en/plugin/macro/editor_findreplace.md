@@ -19,18 +19,24 @@ Specifies the window handle of the view or frame of EmEditor.
 | Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_AROUND | Moves to start/end of the text. |
+| FLAG\_FIND\_BOL | The regular expression ‘^’ can match the beginning of the selection. |
 | FLAG\_FIND\_BOOKMARK | Sets bookmarks on lines where the string is matched. |
 | FLAG\_FIND\_CASE | Matches cases. |
 | FLAG\_FIND\_COUNT | Counts the occurrences of the matched string. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the Extract results. Must combine with FLAG\_FIND\_EXTRACT and FLAG\_FIND\_OUTPUT\_DISPLAY. Window Tabs must be enabled. |
 | FLAG\_FIND\_EMBEDDED\_NL | Matches embedded newlines in CSV documents and does not match other newlines. |
+| FLAG\_FIND\_EOL | The regular expression ‘$’ can match the end of the selection. |
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. |
 | FLAG\_FIND\_EXTRACT | Extracts matched lines to a new document. |
 | FLAG\_FIND\_FUZZY | Uses fuzzy matching. |
+| FLAG\_FIND\_LOOKAROUND | Looks around during selection only regular-expression searches. |
 | FLAG\_FIND\_NEXT | Searches the string downward from the cursor position. If this flag is not set, searches the string upward. |
 | FLAG\_FIND\_NO\_OVERLAP | Does not match overlapping strings when finding a next or previous match. |
 | FLAG\_FIND\_NO\_PROMPT | Suppresses displaying a dialog box even if no string is found. |
+| FLAG\_FIND\_NUMBER\_RANGE | Matches a number range. This flag cannot be combined with FLAG\_FIND\_ESCAPE or FLAG\_FIND\_REG\_EXP. |
 | FLAG\_FIND\_ONLY\_WORD | Searches only words. |
 | FLAG\_FIND\_OPEN\_DOC | Searches all open documents in the same frame window. |
+| FLAG\_FIND\_OUTPUT | Displays the Extract results as a list in the Output Bar. Must combine with FLAG\_FIND\_EXTRACT. |
 | FLAG\_FIND\_REG\_EXP | Uses a regular expression. |
 | FLAG\_FIND\_REGEX\_BOOST | Uses Boost.Regex as the regular expression engine. |
 | FLAG\_FIND\_REGEX\_ONIGMO | Uses Onigmo as the regular expression engine, using the Ruby syntax. |
@@ -60,7 +66,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 ## Return Values
 
-Returns S\_OK if the searched string is found, S\_FALSE if not found. The return value is a negative value if an error occurs. The negative value includes E\_ABORT if a user cancels the search, and E\_FAIL if a fatal error occurs.
+Returns S\_OK if the searched string is found, S\_FALSE if not found. The return value is a negative value if an error occurs. The negative value includes E\_ABORT if a user cancels the search, and E\_FAIL if a fatal error occurs. E\_FAIL is also returned if the `cbSize` member of a structure is not valid, or if a batch replace is specified without FLAG\_REPLACE\_ALL. E\_INVALIDARG is returned if the specified flags cannot be used together.
 
 ## Version
 

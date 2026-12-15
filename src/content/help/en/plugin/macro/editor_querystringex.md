@@ -41,7 +41,7 @@ Specifies the size of the buffer in characters.
 
 Specifies one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | QUERY\_STRING\_LONG\_TITLE | Specifies the long version of the string is needed. |
 | QUERY\_STRING\_SHORT\_TITLE | Specifies the short version of the string is needed. |

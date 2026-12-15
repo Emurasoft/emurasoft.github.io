@@ -12,7 +12,7 @@ UINT Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`nCmdID`
+`pToolbarInfo`
 
 [TOOLBAR\_INFO 構造体](../structure/toolbar_info) へのポインターを指定します。
 

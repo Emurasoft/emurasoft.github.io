@@ -19,3 +19,7 @@ Specifies a configuration by an ANSI string.
 ## Return Values
 
 If the specified configuration exists and is selected, the return value is TRUE. Otherwise, the return value is FALSE.
+
+## Version
+
+Supported on EmEditor Professional Version 4.00 or later.

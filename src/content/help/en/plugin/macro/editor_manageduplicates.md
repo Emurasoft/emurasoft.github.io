@@ -17,7 +17,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | Inspects only adjacent lines. This flag is useful if the document has been already sorted. |
 | MANAGE\_DUPLICATES\_BOOKMARK | Bookmarks duplicate lines. If this flag is not specified, the message deletes the duplicate lines. |
@@ -66,9 +66,9 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_ASCEND | Sorts in ascending order. If this flag is not specified, the sort is in descending order. |
 | SORT\_BINARY\_COMPARISON | Fast binary comparison is used to sort. The locale information is ignored. |
 | SORT\_DATE | Sorts date and time. |
-| SORT\_DELETE\_DUPLICATE | Removes duplicate split strings. |
+| SORT\_DELETE\_DUPLICATE | Removes duplicate strings. |
 | SORT\_DIGITSASNUMBERS | Digits are sorted as numbers even when sorted by alphabetical order. |
-| SORT\_ENABLED | Sorts split strings. |
+| SORT\_ENABLED | Sorts the strings. |
 | SORT\_IGNORE\_PREFIX | Leading non-numeric characters are ignored when using Sort Smallest to Largest or Sort Largest to Smallest commands. |
 | SORT\_IPV4 | Sorts IPv4 addresses. |
 | SORT\_IPV6 | Sorts IPv6 addresses. |

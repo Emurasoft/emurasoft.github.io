@@ -11,12 +11,12 @@ UINT Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `hInstance`
 
-指定外掛程式的實例句柄。
+指定外掛程式的執行個體控制代碼。
 
 ## 返回值
 
-返回命令 ID 來運行該外掛程式。
+返回命令 ID 來執行該外掛程式。

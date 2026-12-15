@@ -8,6 +8,8 @@ use this inline function or explicitly send the
 BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
 
+This inline function is available only if `EE_STRICT` is defined before plugin.h is included.
+
 ## Parameters
 
 `hwnd`

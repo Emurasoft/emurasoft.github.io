@@ -18,7 +18,7 @@ int Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 
 ## 返回值
 
-返回一个下列值的组合。SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，和 SEL\_TYPE\_BOX 不能被组合。SEL\_TYPE\_KEYBOARD 和 SEL\_TYPE\_SELECTED 能与其他值组合。如果 bNeedAlways 是 TRUE，并且文本被选取的话，一个用 SEL\_TYPE\_SELECTED 的逻辑总数会被返回。如果 bNeedAlways 是 FALSE，不会使用 SEL\_TYPE\_SELECTED。
+返回一个下列值的组合。SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，和 SEL\_TYPE\_BOX 不能被组合。SEL\_TYPE\_KEYBOARD，SEL\_TYPE\_KEEP，SEL\_TYPE\_MULTI 和 SEL\_TYPE\_SELECTED 能与其他值组合。用 `(nSelType & SEL_TYPE_MASK)` 可以检索不含这些值的类型。如果 bNeedAlways 是 TRUE，并且文本被选取的话，一个用 SEL\_TYPE\_SELECTED 的逻辑总数会被返回。如果 bNeedAlways 是 FALSE，不会使用 SEL\_TYPE\_SELECTED。
 
 | 值 | 含义 |
 | --- | --- |
@@ -27,6 +27,8 @@ int Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 | SEL\_TYPE\_LINE | 行被选取。 |
 | SEL\_TYPE\_BOX | 框被选取。 |
 | SEL\_TYPE\_KEYBOARD | 用键盘选取。 |
+| SEL\_TYPE\_KEEP | 移动光标时保持选区。 |
+| SEL\_TYPE\_MULTI | 可以使用多重选区。 |
 | SEL\_TYPE\_SELECTED | 已选取 (当 bNeedAlways = TRUE)。 |
 
 ## 支持版本

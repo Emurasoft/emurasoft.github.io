@@ -1,6 +1,6 @@
 # Editor\_ViewToLogical
 
-Convert the display coordinates of a specified position to the logical
+Converts the display coordinates of a specified position to the logical
 coordinates. You can use this inline function or explicitly send the
 [EE\_VIEW\_TO\_LOGICAL](../message/ee_view_to_logical)
 message.

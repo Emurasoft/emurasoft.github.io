@@ -21,7 +21,7 @@ Specifies the position in the Clipboard history.
 
 Specifies one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | SEL\_TYPE\_CHAR | Removes the entry from the Clipboard history. |
 | SEL\_TYPE\_LINE | If the entry is lines of text, changes it to normal text. The entry is not removed. |

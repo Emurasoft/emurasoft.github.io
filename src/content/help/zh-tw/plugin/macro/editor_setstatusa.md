@@ -10,7 +10,7 @@ void Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `szStatus`
 

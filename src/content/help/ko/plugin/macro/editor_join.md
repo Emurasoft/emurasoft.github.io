@@ -16,7 +16,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 다음 값의 조합을 지정할 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | JOIN\_FLAG\_UNIQUE\_KEY\_1 | 첫 번째 문서의 지정한 열에 고유 키가 포함되어 있습니다. |
 | JOIN\_FLAG\_UNIQUE\_KEY\_2 | 두 번째 문서의 지정한 열에 고유 키가 포함되어 있습니다. |
@@ -32,7 +32,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | 분리된 두 문자열이 일치합니다. |
 | JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1이 분리된 Key2와 일치합니다. |
 | JOIN\_FLAG\_FUZZY | 유사 일치를 사용합니다. 이 플래그는 JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 또는 JOIN\_FLAG\_MATCH\_SPLIT\_ONE과 함께 지정할 수 없습니다. 이 플래그를 지정하면 처리가 느려집니다. |
-| JOIN\_FLAG\_SWAP | JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH 또는 JOIN\_FLAG\_END\_WITH도 지정한 경우 Key1과 Key2를 바꿉니다. |
+| JOIN\_FLAG\_SWAP | JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_END\_WITH 또는 JOIN\_FLAG\_MATCH\_SPLIT\_ONE도 지정한 경우 Key1과 Key2를 서로 바꿉니다. |
 
 `pszDocument1`
 
@@ -70,7 +70,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 새 문서의 줄 수입니다. 오류가 발생하면 반환 값은 음수 값이며, 다음 값 중 하나일 수 있습니다:
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | E\_DOCUMENT\_1\_NOT\_FOUND | 첫 번째 문서를 찾을 수 없습니다. |
 | E\_DOCUMENT\_2\_NOT\_FOUND | 두 번째 문서를 찾을 수 없습니다. |

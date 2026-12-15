@@ -62,11 +62,12 @@ typedef struct _EDIT_COLUMN_INFO {
 | NORM\_IGNORENONSPACE | 忽略非空格字元。 |
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差異。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用忽略地區設定信息的快速二進位排序算法進行排序。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
-| SORT\_DELETE\_DUPLICATE | 刪除重複字串。 |
+| SORT\_DELETE\_DUPLICATE | 刪除重複的字串。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也按數字大小進行排序。 |
-| SORT\_ENABLED | 對分割的字串進行排序。 |
+| SORT\_ENABLED | 對字串進行排序。 |
 | SORT\_IGNORE\_PREFIX | 按數字排序時，忽略開頭的非數字字元。 |
 | SORT\_IPV4 | 對 IPv4 地址進行排序。 |
 | SORT\_IPV6 | 對 IPv6 地址進行排序。 |

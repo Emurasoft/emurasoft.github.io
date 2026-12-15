@@ -23,13 +23,14 @@ Specifies the version of this structure. Must specify VER\_SORT\_INFO.
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | NORM\_IGNORECASE | Case is ignored. |
 | NORM\_IGNOREKANATYPE | Hiragana and Katakana characters compare as equal. |
 | NORM\_IGNORENONSPACE | Nonspacing characters are ignored. |
 | NORM\_IGNORESYMBOLS | Symbols are ignored. |
 | NORM\_IGNOREWIDTH | The difference between half-width and full-width characters is ignored. |
+| SORT\_ASCEND | Sorts in ascending order. If this flag is not specified, the sort is in descending order. |
 | SORT\_BINARY\_COMPARISON | Fast binary comparison is used to sort. The locale information is ignored. |
 | SORT\_COLUMNS | Sorts columns. If this is not specified the message sorts lines. |
 | SORT\_DATE | Sorts date and time. |

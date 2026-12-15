@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 ## Return Values
 
-Returns a combination of the following values. SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, and SEL\_TYPE\_BOX cannot be combined. Only SEL\_TYPE\_KEYBOARD can be combined with other values.
+Returns a combination of the following values. SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, and SEL\_TYPE\_BOX cannot be combined. SEL\_TYPE\_KEYBOARD, SEL\_TYPE\_KEEP, and SEL\_TYPE\_MULTI can be combined with other values. Use `(nSelType & SEL_TYPE_MASK)` to retrieve the type without these values.
 
 | Value | Meaning |
 | --- | --- |
@@ -23,6 +23,8 @@ Returns a combination of the following values. SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR,
 | SEL\_TYPE\_LINE | Lines are selected. |
 | SEL\_TYPE\_BOX | Boxes are selected. |
 | SEL\_TYPE\_KEYBOARD | Selected by the keyboard. |
+| SEL\_TYPE\_KEEP | The selection is kept while the cursor moves. |
+| SEL\_TYPE\_MULTI | Multiple selections are available. |
 
 ## Version
 

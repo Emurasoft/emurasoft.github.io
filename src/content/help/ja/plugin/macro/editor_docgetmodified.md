@@ -27,3 +27,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 更新されている場合は TRUE を、更新されていない場合は FALSE を返します。
+
+## バージョン
+
+EmEditor Professional Version 5.00 以上で利用できます。

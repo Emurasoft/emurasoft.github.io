@@ -10,7 +10,7 @@ UINT_PTR Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pGetLineInfo`
 
@@ -18,8 +18,8 @@ UINT_PTR Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString
 
 `szString`
 
-指標至會接收文字的緩沖區。
+指標至會接收文字的緩衝區。
 
 ## 返回值
 
-如果 _pGetLineInfo->cch_  為零，必須要有以位元為單位的返回值來表示接收文字的緩沖區。如果 _pGetLineInfo->cch_ 非零，不使用返回值。
+如果 _pGetLineInfo->cch_ 為零，返回值是接收文字所需的緩衝區大小 (位元組數)。如果 _pGetLineInfo->cch_ 非零，不使用返回值。

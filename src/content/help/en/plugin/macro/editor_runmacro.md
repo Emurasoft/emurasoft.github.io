@@ -17,7 +17,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 Specifies one of the following values, which can be combined with MACRO\_SYNC\_ONLY.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | RUN\_FILE | pszMacroFile parameter is valid. |
 | RUN\_TEXT | pszText parameter is valid. |
@@ -27,7 +27,7 @@ Specifies one of the following values, which can be combined with MACRO\_SYNC\_O
 
 Specifies one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | MACRO\_LANG\_JSCRIPT | The macro is JScript. |
 | MACRO\_LANG\_V8 | The macro is V8. |
@@ -56,17 +56,17 @@ Receives the error position of the macro.
 
 `phstrResult`
 
-Receives the handle to the output string that the macro returns. The caller is responsible to free this handle by using the GlobalFree function.
+Receives the handle to the output string that the macro returns. Initialize the variable to NULL before you call this function. The caller is responsible for freeing this handle by using the GlobalFree function.
 
 ## Return Values
 
 The return value is one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | S\_OK | Success. |
 | S\_FALSE | A macro error like a syntax error occurred. |
-| S\_EDIT\_TEMP | A macro error occurred but could not open the source code to edit because the source code is not in a text file. The caller should open the source file with the cursor position set according to the information provided by the ptErrorPos parameter. |
+| S\_EDIT\_TEMP | A macro error occurred but could not open the source code to edit because the source code is not in a text file. The caller should open the source file with the cursor position set according to the information provided by the pptErrorPos parameter. |
 | E\_FAIL | A fatal error occurred. |
 
 ## Version

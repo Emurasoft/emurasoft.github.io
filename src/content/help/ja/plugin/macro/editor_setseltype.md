@@ -15,7 +15,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 `nSelType`
 
 次の値の組み合わせになります。SEL\_TYPE\_NONE、SEL\_TYPE\_CHAR、SEL\_TYPE\_LINE および SEL\_TYPE\_BOX
-は同時に指定することはできません。SEL\_TYPE\_KEYBOARD のみ、他の値と組み合わせて指定できます。
+は同時に指定することはできません。それぞれの値は、SEL\_TYPE\_KEYBOARD または SEL\_TYPE\_KEEP と組み合わせて指定できます。
 
 | 値 | 説明 |
 | --- | --- |
@@ -24,7 +24,12 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | SEL\_TYPE\_LINE | 行単位で選択されています |
 | SEL\_TYPE\_BOX | 箱型選択されています |
 | SEL\_TYPE\_KEYBOARD | キーボードで選択されています |
+| SEL\_TYPE\_KEEP | \[文字選択を開始\] または \[行選択を開始\] をもう一度選択したときのように、カーソル キーで選択せずにカーソルを移動しても選択を保持します。この値は複数選択が有効な場合のみ有効で、SEL\_TYPE\_KEYBOARD も指定されている場合は無視されます。 |
 
 ## 戻り値
 
 戻り値は利用されません。
+
+## バージョン
+
+EmEditor Professional Version 3.00 以上で利用できます。

@@ -17,7 +17,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | COMPARE\_GENERATE\_REPORT | Generates a report file. A file path must be specified in `pszResultFileName`. |
 | COMPARE\_IGNORE\_CASE | Ignores case. |
@@ -30,7 +30,7 @@ Specifies a combination of the following values.
 | COMPARE\_OPEN\_REPORT | Opens the report file. COMPARE\_GENERATE\_REPORT must also be specified. |
 | COMPARE\_REPORT\_3\_COL | Outputs report in a 3 column format. |
 | COMPARE\_REPORT\_DIFF\_ONLY | Reports non-identical lines only. |
-| COMPARE\_QUALITY\_1 | Fastest method that that searches nearby lines. |
+| COMPARE\_QUALITY\_1 | Fastest method that searches nearby lines. |
 | COMPARE\_QUALITY\_2 | Faster method. |
 | COMPARE\_QUALITY\_3 | Medium speed. |
 | COMPARE\_QUALITY\_4 | More precise method. |
@@ -41,7 +41,7 @@ Specifies a combination of the following values.
 | COMPARE\_RESET\_AFTER | Resets comparison or synchronized scrolling mode and clears comparison results after comparison and report generation. COMPARE\_GENERATE\_REPORT must also be specified. |
 | COMPARE\_RESTORE\_POS | Restores window positions when finished. |
 | COMPARE\_SPLIT\_VERT | Splits the window vertically to display documents. |
-| COMPARE\_SPLIT\_VIEW\_ONLY | Displays the two documents in a vertically split window without comparing them or synchronizing them. |
+| COMPARE\_SPLIT\_VIEW\_ONLY | Shows the two documents in a split window without highlighting differences. |
 | COMPARE\_SWITCH\_NO\_WRAP | Switches to no wrap. |
 | COMPARE\_SYNC\_CARET | Synchronizes cursor positions. |
 | COMPARE\_SYNC\_SCROLL\_HORZ | Synchronizes horizontal scrolling. |
@@ -65,15 +65,15 @@ If COMPARE\_GENERATE\_REPORT is specified in the nFlags parameter, EmEditor save
 
 ## Return Values
 
-The return value is a negative value if an error occurs. It can be one of the following values:
+The return value can be one of the following values. The return value is a negative value if an error occurs.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | E\_DOCUMENT\_1\_NOT\_FOUND | Cannot find the first document. |
 | E\_DOCUMENT\_2\_NOT\_FOUND | Cannot find the second document. |
 | E\_FAIL | Unspecified error. |
 | E\_NOT\_MDI | Tabs must be enabled. |
-| S\_DIFF | Two documents are NOT identical.. |
+| S\_DIFF | Two documents are NOT identical. |
 | S\_MATCHED | Two documents are identical. |
 | S\_MATCHED\_IGNORED | Two documents are identical except for ignored places. |
 

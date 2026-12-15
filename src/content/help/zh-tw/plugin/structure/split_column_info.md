@@ -43,6 +43,7 @@ typedef struct _SPLIT_COLUMN_INFO {
 | NORM\_IGNORENONSPACE | 忽略非空格字元。 |
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差異。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用快速二進位排序算法進行排序。區域設定信息會被忽略。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DELETE\_DUPLICATE | 刪除重複的分割字串。 |
@@ -74,7 +75,7 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 `nLimit`
 
-指定每個儲存格的最大分割數。
+指定每個儲存格的最大分割數。如果指定 0，則不限制分割數。
 
 `pszSeparator`
 

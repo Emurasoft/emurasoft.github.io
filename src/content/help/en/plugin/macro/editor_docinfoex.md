@@ -10,6 +10,10 @@ LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 
 ## Parameters
 
+`hwnd`
+
+Specifies the window handle of the view or frame of EmEditor.
+
 `nCmd`
 
 Specifies a parameter to retrieve or set. Please see the

@@ -1,6 +1,6 @@
 # Inline Functions
 
-|     |     |
+| Inline Function | Description |
 | --- | --- |
 | [Editor\_ActivateTemp](editor_activatetemp) | Activates temporary text. |
 | [Editor\_AddRef](editor_addref) | Increments the reference number of the plug-in. |
@@ -41,7 +41,7 @@
 | [Editor\_FindInFilesW](editor_findinfilesw) | Searches for a Unicode string from multiple files in the specified path. |
 | [Editor\_FindRegex](editor_findregex) | Searches a string for a regular expression. |
 | [Editor\_FindReplace](editor_findreplace) | Searches or replaces a string. |
-| [Editor\_FindW](editor_findw) | Searches an Unicode string. |
+| [Editor\_FindW](editor_findw) | Searches a Unicode string. |
 | [Editor\_Free](editor_free) | Frees a specified plug-in. |
 | [Editor\_GetAccelArray](editor_getaccelarray) | Retrieves the array of the shortcut keys. |
 | [Editor\_GetActiveString](editor_getactivestring) | Retrieves the active string. |
@@ -113,7 +113,7 @@
 | [Editor\_OverwriteA](editor_overwritea) | Inserts an ANSI string by overwriting the existing string at the current cursor position. |
 | [Editor\_OverwriteW](editor_overwritew) | Inserts a Unicode string by overwriting the existing string at the current cursor position. |
 | [Editor\_PivotTable](editor_pivottable) | Creates a pivot table in the CSV document. |
-| [Editor\_QueryStatus](editor_querystatus) | Queries the status of the command, whether the command is enabled, and whether <br>the status has been checked. |
+| [Editor\_QueryStatus](editor_querystatus) | Queries the status of the command, whether the command is enabled, and whether  the status has been checked. |
 | [Editor\_QueryString](editor_querystring) | Queries the string associated with the specified command. |
 | [Editor\_QueryStringEx](editor_querystringex) | Queries the string associated with the specified command. This inline function supports a long path exceeding MAX\_PATH. |
 | [Editor\_RearrangeColumns](editor_rearrangecolumns) | Rearranges CSV columns. |
@@ -123,7 +123,7 @@
 | [Editor\_Release](editor_release) | Decrements the reference number of the plug-in. |
 | [Editor\_RemoveClip](editor_removeclip) | Removes text at the specified position in the Clipboard history. |
 | [Editor\_ReplaceA](editor_replacea) | Replaces an ANSI string. |
-| [Editor\_ReplaceW](editor_replacew) | Replaces an Unicode string. |
+| [Editor\_ReplaceW](editor_replacew) | Replaces a Unicode string. |
 | [Editor\_ReplaceInFiles](editor_replaceinfiles) | Replaces a string in multiple files in the specified location. |
 | [Editor\_ReplaceInFilesA](editor_replaceinfilesa) | Replaces an ANSI string in multiple files in the specified location. |
 | [Editor\_ReplaceInFilesW](editor_replaceinfilesw) | Replaces a Unicode string in multiple files in the specified location. |

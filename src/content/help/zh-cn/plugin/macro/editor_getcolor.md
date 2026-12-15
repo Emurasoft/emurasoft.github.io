@@ -24,7 +24,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 
 指定一个指针来检索文本颜色。它可以是一个 RGB 值或下列的值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | DEFAULT\_COLOR | 使用 Windows 系统颜色。 |
 | TRANSPARENT\_COLOR | 颜色透明。 |
@@ -33,7 +33,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 
 指定一个指针来检索背景颜色。它可以是一个 RGB 值或下列的值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | DEFAULT\_COLOR | 使用 Windows 系统颜色。 |
 | TRANSPARENT\_COLOR | 颜色透明。 |
@@ -42,7 +42,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 
 指定一个要检索样式的指针。它可以是下列的值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | SMART\_COLOR\_FONT\_NORMAL | 字体为标准。 |
 | SMART\_COLOR\_FONT\_UNDERLINE | 字体带下划线。 |
@@ -50,6 +50,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 | SMART\_COLOR\_FONT\_ITALIC | 字体是斜体。 |
 | SMART\_COLOR\_FONT\_WIGGLY | 字体弯曲。 |
 | SMART\_COLOR\_FONT\_DOTTED | 如果是行，指定的行带虚线。 |
+| SMART\_COLOR\_FONT\_THICK\_LINE | 如果是行，指定的行为粗线。 |
 
 ## 返回值
 

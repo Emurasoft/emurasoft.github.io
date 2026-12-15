@@ -42,7 +42,7 @@ You can specify a combination of the following values.
 
 ## Return Values
 
-The return value is 0 if succeeds.
+The return value is an HRESULT: S\_OK (0) if the message succeeds, or an error value if it fails.
 
 ## Version
 

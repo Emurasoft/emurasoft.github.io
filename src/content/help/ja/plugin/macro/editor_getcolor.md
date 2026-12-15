@@ -24,7 +24,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 文字色が格納されるポインターを指定します。この値は、RGB値、または次のいずれかの値になります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | DEFAULT\_COLOR | Windows システム色が使用されます。 |
 | TRANSPARENT\_COLOR | 透明色です。 |
@@ -33,7 +33,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 \[out\] 背景色が格納されるポインターを指定します。この値は、RGB値、または次のいずれかの値になります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | DEFAULT\_COLOR | Windows システム色が使用されます。 |
 | TRANSPARENT\_COLOR | 透明色です。 |
@@ -42,7 +42,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 \[out\] スタイルが格納されるポインターを指定します。この値は、次のいずれかの値になります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | SMART\_COLOR\_FONT\_NORMAL | 通常のフォントです。 |
 | SMART\_COLOR\_FONT\_UNDERLINE | 下線付きフォントです。 |
@@ -50,6 +50,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | SMART\_COLOR\_FONT\_ITALIC | 斜体フォントです。 |
 | SMART\_COLOR\_FONT\_WIGGLY | 波線が付いたフォントです。 |
 | SMART\_COLOR\_FONT\_DOTTED | 線の場合、点線です。 |
+| SMART\_COLOR\_FONT\_THICK\_LINE | 線の場合、太線です。 |
 
 ## 戻り値
 

@@ -11,25 +11,25 @@ UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnF
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pszBuf`
 
-指定接收文字的緩沖區。
+指定接收文字的緩衝區。
 
 `cchBuf`
 
-用字元數指定緩沖區大小，包括終止空字元。
+用字元數指定緩衝區大小，包括終止空字元。
 
 `iPos`
 
-指定剪貼簿記錄中的位置。如果指定的 (單位) 是 -1，那么實際的剪貼簿內容會被檢索而不是剪貼簿記錄中的內容。
+指定剪貼簿記錄中的位置。如果指定的 (單位) 是 -1，那麼實際的剪貼簿內容會被檢索而不是剪貼簿記錄中的內容。
 
 `pnFlags`
 
 指向一個變數的指標，該變數會被實際的剪貼簿格式填充。此指標不能為 NULL。該變數也會被作為輸入讀取，因此請在呼叫前將其初始化：指定 0，或指定 CI\_FLAG\_HTML 以檢索剪貼簿記錄中文字的 HTML 格式。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 剪貼簿格式是標準文字。 |
 | SEL\_TYPE\_LINE | 剪貼簿格式是文字行。 |
@@ -37,8 +37,8 @@ UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnF
 
 ## 返回值
 
-返回值是 pszBuf 緩沖區大小， 用包括終止空字元在內的需要接收文字的字元數表示。如果消息不成功，返回值是 -1。
+返回值是 pszBuf 緩衝區大小， 用包括終止空字元在內的需要接收文字的字元數表示。如果消息不成功，返回值是 -1。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 9.00 或之後的版本。
+支援 EmEditor 9.00 或之後的版本。

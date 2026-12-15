@@ -20,7 +20,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 다음 값의 조합을 지정합니다. PLUGIN\_FLAG\_EXEC\_COMMAND, PLUGIN\_FLAG\_USER\_MSG, PLUGIN\_FLAG\_QUERY\_STATUS는 서로 배타적으로 지정해야 합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | PLUGIN\_FLAG\_EXEC\_COMMAND | 사용자가 플러그 인 명령을 선택한 것처럼 플러그 인을 실행합니다. 이 값을 지정하면 wParam 및 lParam 매개 변수는 무시됩니다. |
 | PLUGIN\_FLAG\_USER\_MSG | wParam 및 lParam 매개 변수를 사용하여 플러그 인에 메시지를 보냅니다. |
@@ -35,14 +35,18 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 플러그 인에 보낼 두 번째 매개 변수를 지정합니다. 매개 변수의 의미는 각 플러그 인에 따라 다릅니다.
 
-## 반환 값
+`pnResult`
 
-오류가 발생하면 반환 값은 음수 값입니다. 그 외의 경우, PLUGIN\_FLAG\_EXEC\_COMMAND를 지정했으면 반환 값은 0입니다. PLUGIN\_FLAG\_USER\_MSG를 지정했으면 반환 값의 의미는 각 플러그 인에 따라 다릅니다. PLUGIN\_FLAG\_QUERY\_STATUS를 지정했으면 다음 값의 조합을 반환합니다.
+결과를 받을 변수에 대한 포인터입니다. 이 매개 변수는 NULL일 수 있습니다. PLUGIN\_FLAG\_EXEC\_COMMAND를 지정했으면 결과는 0입니다. PLUGIN\_FLAG\_USER\_MSG를 지정했으면 결과의 의미는 각 플러그 인에 따라 다릅니다. PLUGIN\_FLAG\_QUERY\_STATUS를 지정했으면 결과는 다음 값의 조합입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | STATUS\_ENABLED | 플러그 인이 사용 가능합니다. |
 | STATUS\_LATCHED | 플러그 인이 선택(체크)되어 있습니다. |
+
+## 반환 값
+
+플러그 인이 실행되면 반환 값은 S\_OK입니다. 플러그 인을 찾을 수 없으면 반환 값은 E\_CANNOT\_FIND\_PLUGIN입니다. PLUGIN\_FLAG\_USER\_MSG를 지정했는데 플러그 인이 PlugInProc 함수를 내보내지 않으면 반환 값은 E\_NOTIMPL입니다.
 
 ## 버전
 

@@ -1,6 +1,6 @@
 # Editor\_GetUnicodeName
 
-檢索指定字元或字串的 Unicode 名。你能直接用該內嵌函式或明確地發送 [EE\_GET\_UNICODE\_NAME](../message/ee_get_unicode_name) 消息。
+檢索指定字元或字串的 Unicode 名。您能直接用該內嵌函式或明確地發送 [EE\_GET\_UNICODE\_NAME](../message/ee_get_unicode_name) 消息。
 
 ```cpp
 int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, int cchSrc );
@@ -10,11 +10,11 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `pBuf`
 
-指定指針指向的能檢索 Unicode 名的緩衝區。
+指定指標指向的能檢索 Unicode 名的緩衝區。
 
 `cchBuf`
 
@@ -30,8 +30,8 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 ## 返回值
 
-如果 `cchBuf` 是零，那返回值則是用字元數表示的一個會接收文字的緩衝區的必需大小，包括終止 NULL。如果 `cchBuf` 不是零，返回值是複製到緩衝區的字元數，不包括終止 NULL。
+如果 `cchBuf` 是零，那返回值則是用字元數表示的一個會接收文字的緩衝區的必需大小，包括終止 NULL。如果 `cchBuf` 不是零，返回值是複製到緩衝區的字元數，不包括終止 NULL。如果 `pstrSrc` 為 NULL，返回值是 0。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional 19.1 或之後的版本。
+支援 EmEditor Professional 19.1 或之後的版本。

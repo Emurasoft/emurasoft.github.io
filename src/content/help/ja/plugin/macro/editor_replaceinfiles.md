@@ -7,6 +7,8 @@
 BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
 
+このインライン関数は、plugin.h をインクルードする前に `EE_STRICT` が定義されている場合のみ利用できます。
+
 ## パラメーター
 
 `hwnd`
@@ -15,7 +17,7 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 
 `pGrepInfo`
 
-[GREP\_INFO\_EX 構造体](../structure/grep_infow) へのポインターを指定します。
+[GREP\_INFO\_EX 構造体](../structure/grep_info_ex) へのポインターを指定します。
 
 ## 戻り値
 

@@ -20,6 +20,6 @@ void Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
 
 不使用返回值。
 
-## 版本
+## 支持版本
 
 支持 EmEditor 16.9 或之后的版本。

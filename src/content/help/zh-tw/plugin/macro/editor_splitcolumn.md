@@ -1,6 +1,6 @@
 # Editor\_SplitColumn
 
-分割目前的 CSV 文檔的指定欄。你能直接用該內嵌函式或明確地發送 [EE\_SPLIT\_COLUMN](../message/ee_split_column) 消息。
+分割目前的 CSV 文檔的指定欄。您能直接用該內嵌函式或明確地發送 [EE\_SPLIT\_COLUMN](../message/ee_split_column) 消息。
 
 ```cpp
 HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, int nNumOfColumns, int nLimit, LPCWSTR pszSeparator, LPCWSTR pszLocale );
@@ -10,11 +10,11 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nType`
 
-你可以指定以下值之一。
+您可以指定以下值之一。
 
 | 值 | 含義 |
 | --- | --- |
@@ -24,7 +24,7 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 `nFlags`
 
-你可以指定以下值的組合。必須指定 SORT\_ENABLED 來對分割字串進行排序，並與其他標志結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的分割字串。
+您可以指定以下值的組合。必須指定 SORT\_ENABLED 來對分割字串進行排序，並與其他旗標結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的分割字串。
 
 | 值 | 含義 |
 | --- | --- |
@@ -34,7 +34,7 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差異。 |
 | SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
-| SORT\_BINARY\_COMPARISON | 用快速二進位排序算法進行排序。區域設定信息會被忽略。 |
+| SORT\_BINARY\_COMPARISON | 用快速二進位排序算法進行排序。區域設定資訊會被忽略。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DELETE\_DUPLICATE | 刪除重複的分割字串。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也會按數字大小進行排序。 |
@@ -53,6 +53,7 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 | SORT\_STRINGSORT | 標點符號被視為與符號相同。 |
 | SORT\_TEXT | 對文字進行排序。 |
 | SORT\_WORDS | 按字數對字串進行排序。 |
+| SPLIT\_DONT\_DISCARD\_EXTRA | 當 `nLimit` 不為 0 時，不丟棄多餘的分割字串。 |
 
 `anColumns`
 
@@ -64,7 +65,7 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 `nLimit`
 
-指定每個儲存格的最大分割數。
+指定每個儲存格的最大分割數。如果指定 0，則不限制分割數。
 
 `pszSeparator`
 
@@ -72,12 +73,12 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 `pszLocale`
 
-指定用於排序的區域設定信息。 如果為空，則使用「自訂」對話方塊中指定的區域設定。
+指定用於排序的區域設定資訊。 如果為空，則使用「自訂」對話方塊中指定的區域設定。
 
 ## 返回值
 
-如果失敗，則返回值為負值。
+如果失敗，返回值為負。
 
-## 版本
+## 支援版本
 
-支持 EmEditor Professional 19.9 或之後的版本。
+支援 EmEditor Professional 19.9 或之後的版本。

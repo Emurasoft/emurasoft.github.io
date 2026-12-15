@@ -11,7 +11,7 @@ UINT Editor_RotateClip( HWND hwnd, int iDirection );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `iDirection`
 
@@ -21,6 +21,6 @@ UINT Editor_RotateClip( HWND hwnd, int iDirection );
 
 如果成功的話，返回值是 1。如果剪貼簿記錄為空或 `iDirection` 為 0，返回值是 -1。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 9.00 或之後的版本。
+支援 EmEditor 9.00 或之後的版本。

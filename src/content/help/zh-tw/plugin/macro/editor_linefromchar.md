@@ -12,7 +12,7 @@ UINT_PTR Editor_LineFromChar( HWND hwnd, int nLogical, UINT_PTR nSerialIndex );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `nLogical`
 
@@ -21,8 +21,8 @@ UINT_PTR Editor_LineFromChar( HWND hwnd, int nLogical, UINT_PTR nSerialIndex );
 | 值 | 含義 |
 | --- | --- |
 | POS\_VIEW | 顯示坐標 |
-| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元字元計為兩個) |
-| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元字元計為一個) |
+| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元組字元計為兩個) |
+| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元組字元計為一個) |
 
 `nSerialIndex`
 

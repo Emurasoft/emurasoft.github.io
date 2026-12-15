@@ -52,6 +52,6 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 
 如果发生错误，则返回值为负。
 
-## 版本
+## 支持版本
 
 支持 EmEditor Professional 21.9 或之后的版本。

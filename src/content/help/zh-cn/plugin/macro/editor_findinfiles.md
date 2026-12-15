@@ -23,6 +23,6 @@ BOOL Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 
 返回 FALSE 如果用户终止，或 TRUE 如果没有终止。
 
-## 版本
+## 支持版本
 
 支持 Version 15.7 或之后的版本。

@@ -10,11 +10,11 @@ void Editor_GetConfigA( HWND hwnd, LPSTR szConfigName );
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
 `szConfigName`
 
-指定會接收組態名稱的一個緩沖區。緩沖區大小必須至少是 MAX\_CONFIG\_NAME 所標示的以位元為單位的值。
+指定會接收組態名稱的一個緩衝區。緩衝區大小必須至少是 MAX\_CONFIG\_NAME 所標示的以位元組為單位的值。
 
 ## 返回值
 

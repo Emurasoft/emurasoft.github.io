@@ -4,18 +4,18 @@
 [EE\_LOAD\_FILEA](../message/ee_load_filea) 消息。
 
 ```cpp
-BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFileName );
+BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCSTR szFileName );
 ```
 
 ## 參數
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制代碼。
+指定 EmEditor 檢視或框架的視窗控制代碼。
 
-`pLoadFileInfo`
+`plfi`
 
-指標至一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileA 會通過屬性中預設的方式打開一個檔案。
+指標至一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileA 會透過屬性中預設的方式打開一個檔案。
 
 `szFileName`
 
@@ -23,4 +23,4 @@ BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFil
 
 ## 返回值
 
-如果命令被啟用，返回值就不是零。如果命令沒有被啟用，返回值是零。
+如果檔案成功打開，返回值就不是零。如果無法打開檔案，返回值是零。
