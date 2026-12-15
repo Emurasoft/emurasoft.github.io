@@ -6,7 +6,7 @@ Resets the display font size.
 
 ## Description
 
-Resets the display font size.
+Resets the display font size of the current font category to the default size. The default size can be set by the [**Set Current Font Size as Default** command](set_default_font_size).
 
 ## How to Run
 

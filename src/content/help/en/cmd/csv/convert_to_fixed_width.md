@@ -12,7 +12,7 @@ If the Shift key is held down when this command is selected in a menu, the comma
 
 ## How to Run
 
-- Default Menu: (None)
+- Default Menu: None
 - [All Commands](../tools/all_commands): **CSV** \> **Convert to** \> **Convert to Fixed-Width Columns**
 - Toolbar: None
 - Status Bar: None

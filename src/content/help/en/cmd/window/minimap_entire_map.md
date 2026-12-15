@@ -6,7 +6,7 @@ Shows the entire minimap.
 
 ## Description
 
-Shows the entire minimap.
+Toggles whether the minimap shows the entire document. It is enabled only while the minimap is shown or **Show Minimap while Hovering** is turned on. This command is available only in the Professional edition, and only when the **Show markers on vertical scroll bar** check box is checked on the [**Scroll** page](../../dlg/properties/scroll/index) in the Configuration Properties dialog box. The setting is saved to the current configuration.
 
 ## How to Run
 

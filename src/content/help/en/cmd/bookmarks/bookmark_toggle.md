@@ -9,6 +9,8 @@ Toggles a bookmark on the current line.
 Sets a bookmark on the current line if not already set, or resets the bookmark if
 set.
 
+If text is selected, this command toggles the bookmark of each selected line separately, including all selections of a multiple selection and the lines of selected cells. Lines hidden by a filter are not changed.
+
 ## How to Run
 
 - Default Menu: **Bookmarks** \> **Toggle Bookmark**

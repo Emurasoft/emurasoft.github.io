@@ -8,6 +8,8 @@ Toggles the Match Newline Characters button on the Filter toolbar.
 
 Toggles the Match Newline Characters button on the Filter toolbar.
 
+This command works only while the Filter toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

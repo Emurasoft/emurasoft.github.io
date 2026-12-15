@@ -6,7 +6,8 @@ Restores the tabbed window to the previously saved position.
 
 ## Description
 
-This command restores the tabbed window to the previously saved position.
+This command restores the tabbed window to the previously saved position. The tabbed window position is saved automatically when the tabbed window is closed after it has been moved or resized, or when tabs are disabled while the **Restore tabbed window position** check box is checked on the [**Window** page](../../dlg/customize/window/index) of the
+[**Customize** dialog box](../../dlg/customize/index). The command is disabled until a position has been saved.
 
 ## How to Run
 

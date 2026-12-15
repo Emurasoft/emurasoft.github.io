@@ -5,7 +5,9 @@ Switches to Find mode on the Find toolbar.
 
 ## Description
 
-Toggles the << Find button on the Find toolbar.
+Switches the Find toolbar to Find mode.
+
+This command works only while the Find toolbar is displayed.
 
 ## How to Run
 

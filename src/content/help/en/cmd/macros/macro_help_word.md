@@ -6,7 +6,7 @@ Searches help topics for the selected macro keyword.
 
 ## Description
 
-Finds Help topics for the selected macro keyword in EmEditor Help.
+Finds Help topics for the selected macro keyword, or the word at the cursor, in EmEditor Help.
 
 ## How to Run
 

@@ -6,9 +6,11 @@ Customizes the Update Checker.
 
 ## Description
 
-Opens the **Update Options** dialog box, where you can specify how often EmEditor checks for updates, and where updates are downloaded and saved.
+Opens the [**Update** page](../../dlg/customize/update/index) of the **Customize** dialog box, where you can specify how often EmEditor checks for updates, and where updates are downloaded and saved.
 
 The Update Checker for EmEditor (MSI) is retired after March 31, 2027 (UTC). After that date, this command is unavailable.
+
+This command is not available in the Microsoft Store version. In the portable version, or if the update feature was not installed, an error message is displayed.
 
 ## How to Run
 

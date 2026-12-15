@@ -6,8 +6,8 @@ Sorts text in the current column by length in ascending order.
 
 ## Description
 
-Sorts text at the current column by length in ascending order. The **Treat full-width characters as 2 characters when sorting by length** check box in the **Sort** page
-of the **Customize** dialog box defines how full-width characters are counted.
+Sorts text at the current column by length in ascending order. The **Treat full-width characters as two characters when sorting by length** check box on the [**Sort** page](../../dlg/customize/sort/index)
+of the **Customize** dialog box defines how full-width characters are counted. If more than one line is selected, only the selected lines are sorted; otherwise, the entire document is sorted. In a CSV, TSV, or DSV mode, the current column (or the selected columns) is the key; in Normal mode, whole lines are compared. This command is not available in a read-only document or while lines are hidden, for example by a filter.
 
 If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
 

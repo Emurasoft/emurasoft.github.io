@@ -6,7 +6,7 @@ Shows or hides the web browser.
 
 ## Description
 
-Shows or hides the Web Browser.
+Shows or hides the Web Browser. This command is unavailable if the Microsoft Edge WebView2 Runtime is not available.
 
 ## How to Run
 

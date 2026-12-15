@@ -8,6 +8,8 @@ Toggles the Wrap Around button on the Find toolbar.
 Toggles the Wrap Around button on the Find toolbar. When this command is toggled, EmEditor will move to the beginning or end of the document to continue searching when the end
 or beginning of the document is reached during a **Find Next** or **Find Previous** command.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

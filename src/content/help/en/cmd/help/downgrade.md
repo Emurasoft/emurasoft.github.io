@@ -6,9 +6,9 @@ Downgrades this product to EmEditor Free.
 
 ## Description
 
-Downgrades the product to EmEditor Free from EmEditor Professional. User will be prompted to confirm before the downgrade occurs.
+Downgrades the product to EmEditor Free from EmEditor Professional. User will be prompted to confirm before the downgrade occurs, and EmEditor restarts after the downgrade.
 
-The current device will also be unregistered.
+The current device is not unregistered. To unregister the device, click **Unregister** in the [**Registration Information**](registration_info) dialog box.
 
 ## How to Run
 

@@ -30,7 +30,7 @@ EEID_FIND_PREV_WORD (4205)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.FindRepeat(eeFindRepeatPrevious \| eeFindRepeatWord);
+document.selection.FindRepeat(eeFindRepeatPrevious | eeFindRepeatWord);
 ```
 
 ### \[VBScript\]

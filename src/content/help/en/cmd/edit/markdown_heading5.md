@@ -6,7 +6,9 @@ Sets the current line as heading level 5.
 
 ## Description
 
-Sets the current line as heading level 5.
+Sets the current line, or the selected lines, as heading level 5.
+
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
 
 ## How to Run
 

@@ -9,6 +9,7 @@ Copies the selection in quotation marks to the Clipboard.
 Copies the selected text with the quote mark at the beginning of each line and put it on the Clipboard. After this command, you
 can place the selection by moving the cursor to a different location
 and running the [**Paste** command](edit_paste).
+This command is not available if no text is selected, if the selection is vertical, or if there are multiple selections.
 
 ## How to Run
 

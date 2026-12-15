@@ -7,6 +7,8 @@ Toggles the Incremental Search button on the Find toolbar.
 
 Toggles the Incremental Search button on the Find toolbar. When Incremental Search is activated, EmEditor will search and highlight results as the user types.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

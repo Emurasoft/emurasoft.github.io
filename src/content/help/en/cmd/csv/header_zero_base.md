@@ -6,13 +6,13 @@ Uses zero-based numbering for the column header.
 
 ## Description
 
-Uses zero-based numerical characters for the column header. This command is equivalent to the status where the **Use Alphabetical Characters for Column Header** check box is cleared but the **Use Zero-Based Numerical Characters for Column Header** check box is set in the **CSV** page of the **Customize** dialog box.
+Uses zero-based numerical characters for the column header. This command is equivalent to the status where the **Use Alphabetical Characters for Column Header** check box is cleared but the **Use Zero-Based Numerical Characters for Column Header** check box is set on the [**CSV Options** page](../../dlg/customize/csv_options/index) of the **Customize** dialog box. This command is available only when the column header is shown.
 
 ## How to Run
 
 - Default Menu: **CSV** \> **Column Header Type** \> **0, 1, 2, ...**
 - [All Commands](../tools/all_commands): **CSV** \> **Column Header Type** \> **0, 1, 2, ...**
-- Toolbar: None
+- Toolbar: ![Heading pop-up](../../images/heading.webp) \+ **Column Header Type** \> **0, 1, 2, ...**
 - Status Bar: None
 - Default Shortcut Key: None
 

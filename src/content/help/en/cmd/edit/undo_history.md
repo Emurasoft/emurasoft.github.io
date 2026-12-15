@@ -10,7 +10,7 @@ Displays the [**Undo/Redo History** dialog box](../../dlg/undo_history/index).
 
 ## How to Run
 
-- Default Menu: None
+- Default Menu: **Edit** \> **Undo/Redo History**
 - [All Commands](../tools/all_commands): **Edit** \> **Undo** \> **Undo/Redo History**
 - Toolbar: ![Undo arrow](../../images/undo_history.webp) (on the arrow)
 - Status Bar: None

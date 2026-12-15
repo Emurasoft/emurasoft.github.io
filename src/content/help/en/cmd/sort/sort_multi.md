@@ -6,7 +6,7 @@ Sorts the document by multiple columns or with advanced options.
 
 ## Description
 
-Sorts the document by multiple columns or with advanced options.
+Sorts the document by multiple columns or with advanced options. The [**Advanced Sort** dialog box](../../dlg/sort_multi/index) will appear when this command is selected.
 
 ## How to Run
 

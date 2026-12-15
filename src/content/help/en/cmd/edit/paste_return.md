@@ -6,12 +6,9 @@ Inserts the contents of the Clipboard and a newline.
 
 ## Description
 
-Pastes the contents of the Clipboard, and Inserts newline characters at wrap points. Before this command, use the
-[**Copy** command](edit_copy) or the
-[**Cut** command](edit_cut) to put text on the Clipboard.
-This command uses the [**system default encoding**](../../glossary/systemdefaultencoding) if the
-**Always Paste as ANSI** check box
-on the [**General** page](../../dlg/properties/general/index) of the Properties dialog box is checked, or Unicode if not checked.
+Pastes the contents of the Clipboard, and inserts newline characters at the wrap points. If the document is not wrapped, this command pastes the contents without inserting newline characters. Before this command, use the [**Copy** command](edit_copy) or the [**Cut** command](edit_cut) to put text on the Clipboard.
+
+This command uses the [**system default encoding**](../../glossary/systemdefaultencoding) if the **Always paste as the system default encoding** check box on the [**General** page](../../dlg/properties/general/index) of the Properties dialog box is checked, or Unicode if not checked.
 
 ## How to Run
 

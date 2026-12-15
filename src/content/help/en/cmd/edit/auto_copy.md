@@ -28,7 +28,7 @@ EEID_AUTO_COPY (3979)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (3979);
+editor.ExecuteCommandByID(3979);
 ```
 
 ### \[VBScript\]

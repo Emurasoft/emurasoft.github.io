@@ -8,9 +8,10 @@ Copies the selection in quotation marks to the Clipboard and deselects it.
 
 Copies the selected text with the quote marks to the Clipboard, and
 deselects the text.
-This command is equivalent to the [**Copy Text in** **Quotes** command](edit_copy) followed by the [**Cancel** command](escape). After this command, you
+This command is equivalent to the [**Copy in Quotes** command](edit_copy_prefix) followed by the [**Cancel** command](escape). After this command, you
 can place the selection by moving the cursor to a different location
 and running the [**Paste** command](edit_paste).
+This command is not available if no text is selected, if the selection is vertical, or if there are multiple selections.
 
 ## How to Run
 
@@ -33,7 +34,7 @@ EEID_EDIT_COPY_PREFIX_DESELECT (4131)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (4131);
+editor.ExecuteCommandByID(4131);
 ```
 
 ### \[VBScript\]

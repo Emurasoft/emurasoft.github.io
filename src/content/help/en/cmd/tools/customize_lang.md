@@ -6,7 +6,7 @@ Opens the Language page of the Customize dialog box.
 
 ## Description
 
-Displays the Language page of the [**Customize** dialog box](../../dlg/customize/index),
+Displays the [**Language/Icon** page](../../dlg/customize/lang/index) of the [**Customize** dialog box](../../dlg/customize/index),
 where you can define common application settings.
 
 ## How to Run

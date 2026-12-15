@@ -6,7 +6,7 @@ Deletes duplicate lines in the selection or the entire document.
 
 ## Description
 
-Deletes duplicate lines in the selection or in the entire document. The first instance of the duplicate line will be retained.
+Deletes duplicate lines in the selection or in the entire document. The first instance of the duplicate line will be retained. This command is not available in a read-only document or while lines are hidden, for example by a filter.
 
 If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
 
@@ -29,11 +29,11 @@ EEID_DELETE_DUPLICATE (4564)
 ### \[JavaScript\]
 
 ```javascript
-document.DeleteDuplicates("",0);
+editor.ExecuteCommandByID(4564);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.DeleteDuplicates "",0
+editor.ExecuteCommandByID 4564
 ```

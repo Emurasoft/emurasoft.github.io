@@ -11,6 +11,8 @@ converted number of spaces must be equal to the number of spaces set for a tab,
 which
 can be set in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Tabify**

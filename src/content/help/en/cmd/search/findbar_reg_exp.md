@@ -8,6 +8,8 @@ Toggles the Use Regular Expressions button on the Find toolbar.
 Toggles the Use Regular Expressions button on the Find toolbar. When this command is active, [**Regular Expressions**](../../howto/search/search_regexp_syntax) can be
 used to further specify search strings.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

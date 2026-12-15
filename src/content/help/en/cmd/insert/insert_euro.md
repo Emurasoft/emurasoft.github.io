@@ -6,7 +6,7 @@ Inserts a euro symbol.
 
 ## Description
 
-Inserts an euro symbol (€) at the cursor.
+Inserts a euro symbol (€) at the cursor.
 
 ## How to Run
 

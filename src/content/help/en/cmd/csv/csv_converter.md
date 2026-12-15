@@ -6,13 +6,13 @@ Shows or hides the CSV Converter.
 
 ## Description
 
-Shows or hides the CSV Converter.
+Shows or hides the CSV Converter. This command is not available in a read-only document, except in Fast View.
 
 ## How to Run
 
 - Default Menu: **CSV** \> **CSV Converter**
 - [All Commands](../tools/all_commands): **CSV** \> **CSV Converter**
-- Toolbar: ![Convert To](../../images/convert_to.webp)
+- Toolbar: ![CSV Converter](../../images/convert_to.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

@@ -5,7 +5,7 @@ Resets all EmEditor settings and restarts EmEditor.
 
 ## Description
 
-Resets all EmEditor settings and restarts EmEditor.
+Resets all EmEditor settings and restarts EmEditor. After you confirm, EmEditor closes all documents, prompting you to save modified documents, and then restarts without restoring the workspace.
 
 ## How to Run
 

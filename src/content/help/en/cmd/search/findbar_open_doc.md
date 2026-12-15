@@ -5,7 +5,9 @@ Toggles the Search All Documents in the Group button on the Find toolbar.
 
 ## Description
 
-Toggles the Search All Open Documents button on the Find toolbar. Using the **Find** command will now search all documents open in the current window.
+Toggles the Search All Documents in the Group button on the Find toolbar. When this button is on, the **Find Next** and **Find Previous** buttons on the Find toolbar search all documents in the current group. The **In the Selection Only** button is not available while this button is on.
+
+This command works only while the Find toolbar is displayed.
 
 ## How to Run
 

@@ -8,6 +8,8 @@ Decodes the selected Base64-encoded text to plain text using UTF-8.
 
 Decodes the selected Base64 encoded text to plain text using the UTF-8 encoding.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Base64 to Plain Text (UTF-8)**

@@ -9,6 +9,7 @@ Deletes the word to the right of the cursor.
 Deletes text from the cursor position to the first character of the next
 word in the current line.
 This command does delete white space.
+If text is selected, this command deletes the selection.
 
 ## How to Run
 

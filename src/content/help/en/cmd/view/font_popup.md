@@ -8,8 +8,9 @@ Shows a pop-up menu to select a font.
 
 This command displays a popup menu, which includes the
 [**Recent Font** (multiple menu) command](mru_font1), the
-**Font**
-**Category** sub menu, and the [**Font** command](font).
+[**Increase Font Size**](increase_font_size), [**Decrease Font Size**](decrease_font_size),
+[**Reset Font Size**](reset_font_size), and [**Set Current Font Size as Default**](set_default_font_size) commands, the
+**Font Category** sub menu, the [**Font** command](font), and the [**Use DirectWrite** command](use_directwrite).
 
 ## How to Run
 

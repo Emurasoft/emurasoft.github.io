@@ -6,7 +6,7 @@ Selects the end of each line in the selection.
 
 ## Description
 
-Selects the ending of lines in the selection for vertical selection editing. These lines can then be edited simultaneously.
+Selects the ending of lines in the selection for vertical selection editing. These lines can then be edited simultaneously. This command is available when text is selected and the **Enable Multiple Selections** option is on.
 
 ## How to Run
 

@@ -6,7 +6,7 @@ Moves the current document to the previous group.
 
 ## Description
 
-Moves the current document to the previous group (recombines into one window).
+Moves the current document to the previous group. If there are only two groups, this combines them into one window.
 
 ## How to Run
 

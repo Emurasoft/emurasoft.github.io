@@ -6,7 +6,7 @@ Wraps output lines according to window size.
 
 ## Description
 
-Wraps lines according to window size in the Output Bar.
+Wraps lines according to window size in the Output Bar. This command is available only while the Output Bar is displayed and does not show the results of **Find in Files**.
 
 ## How to Run
 

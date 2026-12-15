@@ -8,6 +8,8 @@ Decodes the selected text from an HTML/XML character reference.
 
 Decodes the selected text from HTML/XML Character Reference into the Unicode equivalent.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **HTML/XML Character Reference to Unicode**

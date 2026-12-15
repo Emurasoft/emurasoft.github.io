@@ -6,7 +6,7 @@ Converts columns into rows by unpivoting the CSV data.
 
 ## Description
 
-This command displays the [**Unpivot** dialog box](../../dlg/unpivot/index), and converts columns into rows by flattening the CSV data.
+This command displays the [**Unpivot** dialog box](../../dlg/unpivot/index), and converts columns into rows by flattening the CSV data. This command is not available while lines are hidden, for example by a filter.
 
 ## How to Run
 

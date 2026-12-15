@@ -6,7 +6,7 @@ Shows the minimap when the mouse hovers over the vertical scroll bar.
 
 ## Description
 
-Shows the minimap while the mouse is hovered on the vertical scroll bar.
+Toggles whether the minimap is shown while the mouse is hovered on the vertical scroll bar. This command is disabled while the minimap is always shown. This command is available only in the Professional edition, and only when the **Show markers on vertical scroll bar** check box is checked on the [**Scroll** page](../../dlg/properties/scroll/index) in the Configuration Properties dialog box. The setting is saved to the current configuration.
 
 ## How to Run
 

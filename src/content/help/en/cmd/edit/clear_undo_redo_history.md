@@ -6,7 +6,7 @@ Clears all undo and redo history.
 
 ## Description
 
-Clears all the undo and redo history.
+Clears all the undo and redo history. A confirmation message appears before the history is cleared. This command is not available if there is no undo or redo history.
 
 ## How to Run
 

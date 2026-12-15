@@ -6,8 +6,7 @@ Inserts a character with a diaeresis by typing a, e, i, o, u, y, A, E, I, O, U o
 
 ## Description
 
-After selecting this command, insert a character with a diaeresis, also called an umlaut, (ä, ë, ï, ö, ü, ÿ, Ä, Ë, Ï, Ö, Ü or Ÿ) at the cursor by typing a, e, i, o, u, y, A, E,
-I, O, U or Y.
+After selecting this command, insert a character with a diaeresis, also called an umlaut, (ä, ë, ï, ö, ü, ÿ, ẅ, ẍ, ẗ, Ä, Ë, Ï, Ö, Ü, Ÿ, Ẅ or Ẍ) at the cursor by typing a, e, i, o, u, y, w, x, t, A, E, I, O, U, Y, W or X, or the diaeresis itself (¨) by typing a space. To insert a character with both a diaeresis and another accent, select this command, then the **Insert Grave**, **Insert Acute**, **Insert Caron** or **Insert Macron** command, and then type a letter: ǜ or Ǜ after **Insert Grave** by typing u or U; ǘ, ḯ, Ǘ or Ḯ after **Insert Acute** by typing u, i, U or I; ǚ or Ǚ after **Insert Caron** by typing u or U; ǖ, ǟ, ȫ, Ǖ, Ǟ or Ȫ after **Insert Macron** by typing u, a, o, U, A or O.
 
 ## How to Run
 

@@ -6,8 +6,7 @@ Shows toolbar titles.
 
 ## Description
 
-Shows or hides the toolbar titles. The Toolbar titles include **Plug-ins**,
-**Tools**, and **Windows**.
+Shows or hides the title of each toolbar.
 
 ## How to Run
 

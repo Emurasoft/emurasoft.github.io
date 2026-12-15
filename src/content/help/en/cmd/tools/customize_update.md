@@ -7,7 +7,7 @@ Opens the Update page of the Customize dialog box.
 ## Description
 
 Displays the [**Update** page](../../dlg/customize/update/index) of the [**Customize** dialog box](../../dlg/customize/index),
-where you can define common application settings.
+where you can define common application settings. This command is not available in the Microsoft Store version.
 
 ## How to Run
 

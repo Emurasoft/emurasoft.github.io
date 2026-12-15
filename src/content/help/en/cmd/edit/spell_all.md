@@ -6,7 +6,7 @@ Checks spelling in the entire document.
 
 ## Description
 
-Checks spelling in the entire document. Misspelled words will be underlined in red.
+Turns spell checking in all of the parts (quoted lines, strings, comments, script, tags, highlighted text, hyperlinks and unspecified text) on or off for the current configuration. Misspelled words will be underlined in red. This command is available when the [**Check Spelling** command](spell_toggle) is on.
 
 ## How to Run
 

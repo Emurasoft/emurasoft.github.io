@@ -6,7 +6,9 @@ Inserts a table.
 
 ## Description
 
-Inserts a table.
+Displays the [**Insert Table** dialog box](../../dlg/table/index), and inserts a table with the specified numbers of rows and columns.
+
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
 
 ## How to Run
 

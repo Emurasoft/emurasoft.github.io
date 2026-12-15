@@ -6,7 +6,7 @@ Displays the Markdown design view.
 
 ## Description
 
-Displays the Markdown design view.
+Turns the Markdown design view on or off.
 
 ## How to Run
 

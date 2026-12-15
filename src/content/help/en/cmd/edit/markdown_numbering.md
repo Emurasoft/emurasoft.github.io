@@ -6,7 +6,9 @@ Inserts an ordered list.
 
 ## Description
 
-Inserts an ordered list.
+Makes the current line, or the selected lines, items of an ordered (numbered) list. In a Markdown document, if the lines are already numbered list items, this command turns them back into a paragraph.
+
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
 
 ## How to Run
 

@@ -7,6 +7,8 @@ Toggles the In the Selection Only button on the Find toolbar.
 
 Toggles the In the Selection Only button on the Find toolbar. When this command is toggled, using the **Find** function will only search within the selected area.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

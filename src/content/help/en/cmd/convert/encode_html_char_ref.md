@@ -8,6 +8,8 @@ Encodes the selected text to HTML/XML Numeric Character Reference.
 
 Encodes the selected text to HTML/XML Numeric Character Reference.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Unicode to HTML/XML Numeric Character Reference**

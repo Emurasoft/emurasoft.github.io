@@ -6,7 +6,7 @@
 | [**New**(popup menu)](new_config_popup) | Shows a popup menu to create a new file with a specified configuration. |
 | **[New and Paste](file_new_paste)** | Creates a new file and inserts the contents of the Clipboard. |
 | [**New and Paste in Quotes**](file_new_paste_prefix) | Creates a new file and inserts the contents of the Clipboard in quotes. |
-| [**New File, Paste in Quotes and Newline Characters**](file_new_paste_prefix_return) | Creates a new file, pastes the current selection in quotes and newline characters. |
+| [**New File, Paste in Quotes and Newline Characters**](file_new_paste_prefix_return) | Creates a new file and inserts the contents of the Clipboard in quotes with newline characters. |
 | [**Display Tray Icon**](new_tray_icon) | Displays a new System Tray icon. |
 | [**List of New Configurations**](file_new_config) | Creates a new file with a specified configuration (multiple items). |
 | **[Open](file_open)** | Opens an existing file. |
@@ -43,7 +43,7 @@
 | **[Save Newline Characters as LF Only](save_as_lf)** | Saves newline characters as LF only. |
 | **[Copy as Path](copy_file_path)** | Copies the full path of the current file to the Clipboard. |
 | **[Copy as Folder Path](copy_file_dir)** | Copies the full path of the current file's folder to the Clipboard. |
-| **[Reload as Same Encoding](file_reload)** | Reloads the file using the default encoding. |
+| **[Reload as Same Encoding](file_reload)** | Reloads the current file using the same encoding. |
 | [**Reload** (popup menu)](reload_popup) | Shows a popup menu to select an encoding to reload the file with. |
 | **[Reload Detect All](file_reload_detect_all)** | Reloads the current file using the best-fit encoding. |
 | **[Reload as System Default Encoding](file_reload_ansi)** | Reloads the current file using the [system default encoding.](../../glossary/index) |
@@ -66,7 +66,7 @@
 | [**Erase Default Workspace**](erase_workspace) | Erases the default workspace. |
 | [**Open Workspace**](workspace_open) | Opens a saved workspace file. |
 | [**Save Workspace**](workspace_save_current) | Saves the workspace into the current workspace file. |
-| [**Save Workspace As**](workspace_save_as) | Saves the workspace as a new file name. |
+| [**Save Workspace As**](workspace_save_as) | Saves the workspace with a new file name. |
 | [**Add to Favorites**](add_to_favorites) | Adds the current file to the list of favorites. |
 | [**Favorite Files to Open**](favorite_file1) | Opens a specified favorite file (multiple items). |
 | **[Save and Close](file_save_exit)** | Saves and closes the current file. |
@@ -87,7 +87,7 @@
 | [**List of Recent Documents**](file_mru_file1) | Opens a specified recently accessed document (multiple items). |
 | [**List of Recent Folders**](file_mru_folder1) | Opens a specified recently accessed folder (multiple items). |
 | [**Recently Closed Files**](recent_closed_file1) | Opens a specified recently closed document (multiple items). |
-| [**Recently Workspace**](workspace_recent_file1) | Opens a specified recently used workspace (multiple items). |
+| [**Recent Workspace**](workspace_recent_file1) | Opens a specified recently used workspace (multiple items). |
 | **[Activate or New](activate_or_new)** | Activates EmEditor or Creates a new file (available only in the tray icon). |
 
 ```{toctree}

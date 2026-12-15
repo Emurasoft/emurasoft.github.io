@@ -6,7 +6,7 @@ Creates a pivot table in the CSV document.
 
 ## Description
 
-This command displays the [**Pivot Table** dialog box](../../dlg/pivot_table/index), and creates a pivot table in the CSV document.
+This command displays the [**Pivot Table** dialog box](../../dlg/pivot_table/index), and creates a pivot table in the CSV document. This command is not available while lines are hidden, for example by a filter.
 
 ## How to Run
 

@@ -6,7 +6,9 @@ Inserts an unordered list.
 
 ## Description
 
-Inserts an unordered list.
+Makes the current line, or the selected lines, items of an unordered (bulleted) list. In a Markdown document, if the lines are already bulleted list items, this command turns them back into a paragraph.
+
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
 
 ## How to Run
 

@@ -14,7 +14,7 @@ If the Shift key is held down when this command is selected in a menu, the comma
 
 - Default Menu: **CSV** \> **Advanced** \> **Quote All Cells**
 - [All Commands](../tools/all_commands): **CSV** \> **Advanced** \> **Quote All Cells**
-- Toolbar: ![Convert To toolbar button](../../images/convert_to.webp) \+ Quote All Cells
+- Toolbar: ![CSV Converter toolbar button](../../images/convert_to.webp) \+ **Quote All Cells**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

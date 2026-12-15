@@ -7,6 +7,8 @@ Replaces all matches using the Find toolbar.
 
 Replaces all the matched strings using the Find toolbar.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

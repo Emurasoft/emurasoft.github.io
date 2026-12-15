@@ -8,7 +8,9 @@ Moves the cursor to the matching parenthesis/bracket.
 
 When the cursor is placed at a parenthesis or bracket, this command will
 move the cursor to the corresponding parenthesis or bracket. If the cursor is outside of the area bounded by the parentheses or brackets, it will be placed outside at the corresponding
-parenthesis/bracket. If it is inside of the area about by the parentheses/brackets, it will be placed inside at the corresponding parenthesis/bracket.
+parenthesis/bracket. If it is inside of the area bounded by the parentheses/brackets, it will be placed inside at the corresponding parenthesis/bracket.
+
+If the cursor is not placed at a parenthesis or bracket, this command moves the cursor to a parenthesis or bracket that encloses the cursor.
 
 ## How to Run
 

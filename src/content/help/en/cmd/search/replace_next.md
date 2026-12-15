@@ -6,8 +6,8 @@ Replaces the next occurrence and then finds the next one.
 
 ## Description
 
-Replaces the next occurrence of the previously searched string, with the same
-options.
+Replaces the next occurrence of the previously searched string with the previous replacement string, with the same
+options, and then finds the next occurrence. The search does not wrap around to the beginning of the document. This command is not available for a read-only document.
 
 ## How to Run
 

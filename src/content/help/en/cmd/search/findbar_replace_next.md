@@ -7,6 +7,8 @@ Replaces the next match using the Find toolbar.
 
 Replaces the next matched string using the Find toolbar.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

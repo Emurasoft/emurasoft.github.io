@@ -6,7 +6,7 @@ Inserts a character with a ring above by typing a, A or space.
 
 ## Description
 
-After selecting this command, insert a character with a ring (å or Å) at the cursor by typing a or A, or the degree symbol (°) by typing a space.
+After selecting this command, insert a character with a ring (å, ů, Å or Ů) at the cursor by typing a, u, A or U, or the degree symbol (°) by typing a space.
 
 ## How to Run
 

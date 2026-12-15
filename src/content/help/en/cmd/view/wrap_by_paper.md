@@ -7,7 +7,7 @@ Wraps lines according to the page width.
 ## Description
 
 Displays each line by wrapping text according to the page width. This command is equivalent to
-selecting **Wrap by Page** from the
+selecting **Page width** from the
 **Wrap by** drop-down list box
 on the [**General** page](../../dlg/properties/general/index)
 of the **[Configuration Properties](../../dlg/properties/index)** dialog box.

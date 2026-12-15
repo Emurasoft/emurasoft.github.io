@@ -7,6 +7,8 @@ Browses regular expressions or escape sequences for the Filter string used in th
 
 Browses regular expressions or escape sequences for the Filter string used in the Filter toolbar.
 
+This command works only while the Filter toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

@@ -6,8 +6,7 @@ Prints the current file on the default printer without prompting for options.
 
 ## Description
 
-This command immediately prints the document without displaying the **Print** dialog box. The printer to use for printing is the default printer
-set in **Devices and Printers (Windows 8, 7, and Vista), Printers and Faxes (WinXP)** or **Printers (Win98 / ME)** in the Control Panel.
+This command immediately prints the document without displaying the **Print** dialog box. The printer to use for printing is the Windows default printer.
 
 ## How to Run
 

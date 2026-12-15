@@ -8,6 +8,8 @@ Formats the selection using the Language Server Protocol.
 
 Formats the selection using the Language Server Protocol.
 
+This command is available only when a language server that supports formatting is enabled for the current configuration.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Format**

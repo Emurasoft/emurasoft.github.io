@@ -6,7 +6,7 @@ Inserts a character with a caron by typing a, i, o, u, A, I, O, or U.
 
 ## Description
 
-After selecting this command, Insert a character with a caron (ǎ, ǐ, ǒ, ǔ, Ǎ, Ǐ, Ǒ or Ǔ) at the cursor by typing a, i, o, u, A, I, O or U.
+After selecting this command, insert a character with a caron (ǎ, ǒ, ǔ, ǐ, č, ď, ě, ľ, ň, ř, š, ť, ž, ǧ, ǩ, ǰ, ȟ, Ǎ, Ǒ, Ǔ, Ǐ, Č, Ď, Ě, Ľ, Ň, Ř, Š, Ť, Ž, Ǧ, Ǩ or Ȟ) at the cursor by typing a, o, u, i, c, d, e, l, n, r, s, t, z, g, k, j, h, A, O, U, I, C, D, E, L, N, R, S, T, Z, G, K or H, or the caron itself (ˇ) by typing a space.
 
 ## How to Run
 

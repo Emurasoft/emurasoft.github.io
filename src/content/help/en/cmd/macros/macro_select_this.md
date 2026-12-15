@@ -6,7 +6,7 @@ Sets the current file as the active macro.
 
 ## Description
 
-Sets the current file as the current macro. On the menu of [**Run Macro** command](quick_macro_run), it will show the file name and let you know that this file is selected.
+Sets the current file as the current macro. On the menu of [**Run Macro** command](quick_macro_run), it will show the file name and let you know that this file is selected. This command is available only when the current document has been saved to a file.
 
 ## How to Run
 

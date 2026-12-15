@@ -6,7 +6,9 @@ Inserts an image.
 
 ## Description
 
-Inserts an Image.
+Displays the [**Select Location** dialog box](../../dlg/select_location/index), and inserts an image from the specified location.
+
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
 
 ## How to Run
 

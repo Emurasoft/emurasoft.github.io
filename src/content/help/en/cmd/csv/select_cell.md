@@ -6,7 +6,7 @@ Selects the cell at the cursor in CSV, TSV, or DSV mode.
 
 ## Description
 
-Selects the cell of the current cursor position in CSV mode.
+Selects the cell of the current cursor position in CSV, TSV, or DSV mode.
 
 ## How to Run
 

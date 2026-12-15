@@ -6,7 +6,7 @@ Duplicates the selected columns in a CSV document.
 
 ## Description
 
-Duplicates selected columns of the CSV document.
+Duplicates the selected columns or the current column of the CSV document.
 
 ## How to Run
 

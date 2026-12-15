@@ -7,7 +7,7 @@ Turns narrowing on or off so that only the selection is editable.
 ## Description
 
 Sets or resets only the selection (whole logical lines including the
-selection) as editable area and make the rest inaccessible.
+selection) as editable area and makes the rest inaccessible.
 
 ## How to Run
 

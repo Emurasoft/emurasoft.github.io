@@ -6,7 +6,7 @@ Displays the list of bookmarks in the Bookmarks custom bar.
 
 ## Description
 
-Displays the list of bookmarks in the Bookmarks custom bar.
+Shows or hides the Bookmarks custom bar, which displays the list of bookmarks. The menu item is checked while the bar is shown.
 
 ## How to Run
 

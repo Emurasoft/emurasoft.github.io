@@ -6,7 +6,7 @@ Adds the next occurrence after that of the specified text to the selection.
 
 ## Description
 
-Adds the occurrence after the next occurrence of the specified text to the selection.
+Adds the occurrence after the next occurrence of the specified text to the selection. The specified text is the selected text, or the word at the cursor if no text is selected. This command is available only when multiple selections are enabled.
 
 ## How to Run
 

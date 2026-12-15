@@ -6,7 +6,7 @@ Automatically shows or hides the cell toolbar.
 
 ## Description
 
-Automatically shows or hides the cell toolbar.
+Automatically shows or hides the cell toolbar. This command is available only in EmEditor Professional.
 
 ## How to Run
 

@@ -6,7 +6,9 @@ Joins lines by removing newline characters and inserting spaces at the end of ea
 
 ## Description
 
-Removes newline characters at wrap points in the selection. Similar to [**Remove Newline Characters** command](delete_cr_wrap), but this command inserts a space at each line at wrap points.
+Joins the selected lines of each paragraph into one line. The leading spaces, tabs, and full-width spaces of each joined line are replaced with one space. Empty lines are kept. Similar to [**Remove Newline Characters** command](delete_cr_wrap), but this command inserts a space between the joined lines.
+
+If there is no selection, EmEditor asks whether to select the entire document. This command is not available in CSV mode, with a vertical selection or multiple selections, or while lines are hidden by a filter.
 
 ## How to Run
 

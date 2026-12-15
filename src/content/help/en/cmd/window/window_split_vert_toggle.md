@@ -6,11 +6,11 @@ Toggles the vertical window split.
 
 ## Description
 
-If the current window is split horizontally or not split at all, this command
+If the current window is not split, this command
 will split the current window into vertical panes, and will fix the split position
-at the center of the window immediately. If the current window is already
+at the center of the window immediately. If the current window is split only horizontally, this command will add a vertical split at the center of the window, making four panes. If the current window is already
 split vertically, this command will remove the vertical split from the
-current window.
+current window and keep any horizontal split.
 
 ## How to Run
 

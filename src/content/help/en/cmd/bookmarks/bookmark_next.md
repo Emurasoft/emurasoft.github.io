@@ -6,9 +6,9 @@ Goes to the next bookmark in this group.
 
 ## Description
 
-Moves the cursor to the next bookmark in this group. If no bookmark exists on
-the current document, this command will go to the first bookmark in the next
-document. If only one document contains bookmarks, it will go straight to
+Moves the cursor to the next bookmark in this group. If no bookmark exists after
+the cursor in the current document, this command will go to the first bookmark in the next
+document that contains bookmarks, wrapping around to the first document of the group. If only one document contains bookmarks, it will go straight to
 the first bookmark of that document.
 
 ## How to Run

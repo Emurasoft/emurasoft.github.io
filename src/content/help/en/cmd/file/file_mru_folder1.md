@@ -36,13 +36,11 @@ From EEID_FILE_MRU_FOLDER1 through EEID_FILE_MRU_FOLDER1 + 63 (from 4992 through
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(4992 + i);  // i is an integer from 0
-through 63
+editor.ExecuteCommandByID(4992 + i);  // i is an integer from 0 through 63
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 4992 + i   ' i is an integer from 0
-through 63
+editor.ExecuteCommandByID 4992 + i   ' i is an integer from 0 through 63
 ```

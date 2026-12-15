@@ -6,7 +6,7 @@ Extends the selection down one page.
 
 ## Description
 
-Extends the selection down one page. The cursor moves a half page if the **Scroll Half Page** check box is checked on the
+Extends the selection down one page. The cursor moves a half page if the **Scroll half page** option is selected on the
 [**Scroll** page](../../dlg/properties/scroll/index) of the Configuration Properties dialog box.
 
 ## How to Run

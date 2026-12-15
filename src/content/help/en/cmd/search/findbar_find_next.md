@@ -7,6 +7,8 @@ Finds the next occurrence using the Find toolbar.
 
 Finds the next occurrence using the Find toolbar.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

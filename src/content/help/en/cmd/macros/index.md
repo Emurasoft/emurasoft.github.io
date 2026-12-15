@@ -3,7 +3,6 @@
 |     |     |
 | --- | --- |
 | **[Start/Stop Macro Record](quick_macro_record)** | Starts or stops macro recording. |
-| **[Start Recording](record_no_mouse)** | Starts recording a macro, excluding mouse and keyboard actions. |
 | **[Run Macro](quick_macro_run)** | Runs a macro. |
 | **[Run Macro with Temporary Options](macro_run_options)** | Runs a macro with temporary options. |
 | **[Run Clipboard Macro](macro_run_clipboard)** | Runs the clipboard macro. |
@@ -37,5 +36,4 @@ macro_select_this
 macro_stop
 quick_macro_record
 quick_macro_run
-record_no_mouse
 ```

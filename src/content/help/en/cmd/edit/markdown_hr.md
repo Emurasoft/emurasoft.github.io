@@ -8,6 +8,8 @@ Inserts a horizontal rule.
 
 Inserts a horizontal rule.
 
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
+
 ## How to Run
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Horizontal Rule**

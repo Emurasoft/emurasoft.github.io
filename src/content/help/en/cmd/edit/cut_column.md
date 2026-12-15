@@ -6,7 +6,7 @@ Cuts the selected columns or the current column to the Clipboard.
 
 ## Description
 
-Cuts the selected columns or current column and moves it to the Clipboard.
+Cuts the selected columns or the current column and moves them to the Clipboard. This command is available only in CSV mode or Binary (Hexadecimal View), and is not available if the document is read-only or narrowing is set.
 
 ## How to Run
 

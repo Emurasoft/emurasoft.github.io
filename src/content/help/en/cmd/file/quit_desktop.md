@@ -6,7 +6,7 @@ Closes all open files without saving in the current virtual desktop.
 
 ## Description
 
-Closes all open files without saving in the current virtual desktop.
+Closes all open files without saving in the current virtual desktop. All changes will be discarded. The default workspace saved by the [**Save Default Workspace** command](save_workspace) is also erased.
 
 ## How to Run
 

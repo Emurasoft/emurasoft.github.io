@@ -8,6 +8,8 @@ Converts the selected text from Markdown to HTML.
 
 Converts the selected text from Markdown to HTML.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Markdown to HTML**

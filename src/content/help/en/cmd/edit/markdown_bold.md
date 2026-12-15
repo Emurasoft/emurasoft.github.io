@@ -8,6 +8,8 @@ Toggles bold formatting.
 
 Toggles a bold style.
 
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
+
 ## How to Run
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Bold**

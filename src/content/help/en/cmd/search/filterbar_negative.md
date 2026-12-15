@@ -8,6 +8,8 @@ Toggles the Negative button on the Filter toolbar.
 
 Toggles the Negative button on the Filter toolbar.
 
+This command works only while the Filter toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

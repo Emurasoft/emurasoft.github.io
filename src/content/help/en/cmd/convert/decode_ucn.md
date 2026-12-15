@@ -8,6 +8,8 @@ Decodes the selected text from universal character names.
 
 Decodes the selected text from Universal Character Names into the equivalent Unicode.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Universal Character Names to Unicode**

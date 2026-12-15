@@ -12,7 +12,7 @@ Moves, copies, deletes, or sorts columns of the CSV document. The [**Manage Colu
 
 - Default Menu: **CSV** \> **Columns** \> **Manage Columns**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Manage Columns**
-- Toolbar: None
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ **Manage Columns**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

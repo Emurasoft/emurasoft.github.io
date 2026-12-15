@@ -6,7 +6,9 @@ Removes hyperlinks.
 
 ## Description
 
-Removes hyperlinks.
+Removes the hyperlinks in the selection, and keeps their link text. This command is available only when text is selected.
+
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
 
 ## How to Run
 

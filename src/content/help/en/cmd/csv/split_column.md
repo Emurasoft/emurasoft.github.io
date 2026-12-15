@@ -12,7 +12,7 @@ This command displays the [**Split Columns** dialog box](../../dlg/split_column/
 
 - Default Menu: **CSV** \> **Columns** \> **Split Columns**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Split Columns**
-- Toolbar: None
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ **Split Columns**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

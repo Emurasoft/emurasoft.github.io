@@ -14,7 +14,7 @@ If the Shift key is held down when this command is selected in a menu, the comma
 
 - Default Menu: **CSV** \> **Advanced** \> **Remove Unnecessary Quotes**
 - [All Commands](../tools/all_commands): **CSV** \> **Advanced** \> **Remove Unnecessary Quotes**
-- Toolbar: None
+- Toolbar: ![CSV Converter toolbar button](../../images/convert_to.webp) \+ **Remove Unnecessary Quotes**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

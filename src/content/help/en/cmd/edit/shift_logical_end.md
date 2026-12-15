@@ -35,5 +35,5 @@ document.selection.EndOfLine(true,eeLineLogical);
 ### \[VBScript\]
 
 ```vbscript
-document.selection.EndOfLine(true,eeLineLogical);
+document.selection.EndOfLine true,eeLineLogical
 ```

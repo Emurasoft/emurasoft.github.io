@@ -6,7 +6,7 @@ Writes a review about EmEditor.
 
 ## Description
 
-Writes a review about EmEditor.
+Opens the EmEditor page in the Microsoft Store, where you can write a review about EmEditor.
 
 ## How to Run
 

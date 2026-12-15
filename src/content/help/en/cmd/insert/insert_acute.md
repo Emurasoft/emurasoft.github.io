@@ -6,9 +6,7 @@ Inserts a character with an acute accent by typing a, d, e, i, o, u, y, A, D, E,
 
 ## Description
 
-After selecting this command, insert a character with an acute accent mark (á, é,
-í, ó, ú, ý, ś, ź, Á, É, Í,
-Ó, Ú, Ý, Ś or Ź) at the cursor by typing a, e, i, o, u, y, s, z, A, E, I, O, U, Y, S or Z; a single end quotation mark (’) by typing \`; or a double end quotation mark (”) by typing ".
+After selecting this command, insert a character with an acute accent (á, é, í, ó, ú, ý, ś, ź, ć, ĺ, ń, ŕ, ǵ, ḱ, ḿ, ṕ, ẃ, Á, É, Í, Ó, Ú, Ý, Ś, Ź, Ć, Ĺ, Ń, Ŕ, Ǵ, Ḱ, Ḿ, Ṕ or Ẃ) at the cursor by typing a, e, i, o, u, y, s, z, c, l, n, r, g, k, m, p, w, A, E, I, O, U, Y, S, Z, C, L, N, R, G, K, M, P or W; an eth (ð or Ð) by typing d or D; a right single quotation mark (’) by typing '; or a right double quotation mark (”) by typing ".
 
 ## How to Run
 

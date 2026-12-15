@@ -12,7 +12,7 @@ Toggle the option to make the column headings as read-only.
 
 - Default Menu: **CSV** \> **Headings (Freeze Panes)** \> **Read-Only in Column Headings**
 - [All Commands](../tools/all_commands): **CSV** \> **Headings (Freeze Panes)** \> **Read-Only in Headings**
-- Toolbar: None
+- Toolbar: ![Heading pop-up](../../images/heading.webp) \+ **Read-Only in Column Headings**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

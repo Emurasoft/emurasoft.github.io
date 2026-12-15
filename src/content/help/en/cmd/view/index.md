@@ -16,14 +16,14 @@
 | **[Clear Output Bar](output_clear)** | Clears the contents of the Output Bar. |
 | **[Enable Shortcut Keys (Output Bar)](toggle_output_shortcuts)** | Enables or disables shortcut keys in the Output Bar. |
 | **[Wrap by Window (Output Bar)](toggle_output_wrap)** | Wraps output lines according to window size. |
-| [**Syntax Checker**](toggle_validation_bar) | Shows the syntax checker bar and check syntax, or hides the syntax checker bar. |
+| [**Syntax Checker**](toggle_validation_bar) | Shows the syntax checker bar and checks syntax, or hides the syntax checker bar. |
 | [**Large File Controller**](large_file_bar) | Shows or hides the large file controller. |
 | [**Toggle Outline Bar and Guide**](outline_bar_guide) | Shows or hides the outline bar and the outline guide. |
 | [**Outline Bar**](outline_bar) | Shows or hides the outline bar |
 | [**Outline Guide**](outline_guide) | Shows or hides the outline guide. |
 | [**Outlining (Pop-up Menu)**](outline_popup) | Shows a popup menu to specify outline settings. |
 | [**Web Browser**](view_web) | Shows or hides the Web Browser. |
-| [**Notification Bar**](toggle_notifications) | Show or hides Notifications. |
+| [**Notification Bar**](toggle_notifications) | Shows or hides Notifications. |
 | [**Layout 1**](full_screen) | Toggles Layout 1 (Focus Mode by default). |
 | [**Layout**](layout1) | Toggles this layout (multiple items). |
 | **[Plug-ins Toolbar](show_plugins_bar)** | Shows or hides the plug-ins toolbar. |

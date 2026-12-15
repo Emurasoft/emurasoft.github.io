@@ -6,7 +6,9 @@ Removes bold and italic formatting from the selected text.
 
 ## Description
 
-Removes bold and italic formatting from the selected text.
+Removes bold, italic and code formatting from the selected text. This command is available only when text is selected.
+
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
 
 ## How to Run
 

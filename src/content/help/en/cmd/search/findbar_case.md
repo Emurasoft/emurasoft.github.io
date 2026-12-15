@@ -7,6 +7,8 @@ Toggles the Match Case button on the Find toolbar.
 
 Toggles the Match Case button on the Find toolbar. When this command is toggled, searches will be case-sensitive.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

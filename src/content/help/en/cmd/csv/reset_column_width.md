@@ -6,7 +6,7 @@ Resets the width of the selected columns in a CSV document.
 
 ## Description
 
-Resets the width of the selected columns of the CSV document.
+Resets the width of the selected columns or the current column of the CSV document.
 
 ## How to Run
 

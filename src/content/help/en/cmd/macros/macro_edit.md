@@ -6,7 +6,7 @@ Edits the currently selected macro.
 
 ## Description
 
-This command opens the last executed or recorded macro.
+Opens the currently selected macro file for editing. If the temporary macro recorded by the [**Start/Stop Macro Record** command](quick_macro_record) is the current macro, this command opens the recorded macro converted to JavaScript or VBScript.
 
 ## How to Run
 

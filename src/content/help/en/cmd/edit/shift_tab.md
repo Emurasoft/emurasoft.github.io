@@ -6,10 +6,7 @@ Moves the cursor one tab stop to the left, or decreases the line indent.
 
 ## Description
 
-Moves the cursor one tab character to the left. If
-multiple lines are selected, this commands decreases the line indent by removing
-one tab character or the equivalent number of spaces at the start of each
-selected line.
+Moves the cursor to the previous tab stop. If text is selected, this command decreases the line indent of the selected lines, the same as the [**Decrease Line Indent** command](../convert/unindent). In cell selection mode of a CSV document, this command moves the cursor to the previous cell.
 
 ## How to Run
 

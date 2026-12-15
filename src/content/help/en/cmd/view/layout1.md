@@ -20,7 +20,7 @@ Toggles this layout (multiple items).
 ## Plug-in Command ID
 
 ```
-EEID_LAYOUT1 (22592)
+From EEID_LAYOUT1 through EEID_LAYOUT1 + 15 (from 22592 through 22592 + 15)
 ```
 
 ## Macros
@@ -28,11 +28,11 @@ EEID_LAYOUT1 (22592)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(22592);
+editor.ExecuteCommandByID(22592 + i);  // i is an integer from 0 through 15
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 22592
+editor.ExecuteCommandByID 22592 + i  ' i is an integer from 0 through 15
 ```

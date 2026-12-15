@@ -2,11 +2,11 @@
 
 ## Summary
 
-Unfreezes panes.
+Unfreezes column headings.
 
 ## Description
 
-Resets column headings.
+Unfreezes the column headings (lines). Row headings are not changed; to unfreeze them, use [Row Heading 0](row_heading_reset).
 
 If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
 
@@ -14,7 +14,7 @@ If the Shift key is held down when this command is selected in a menu, the comma
 
 - Default Menu: **CSV** \> **Headings (Freeze Panes)** \> **Column Heading 0**
 - [All Commands](../tools/all_commands): **CSV** \> **Headings (Freeze Panes)** \> **Column Heading 0**
-- Toolbar: None
+- Toolbar: ![Heading pop-up](../../images/heading.webp) \+ **Column Heading 0**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

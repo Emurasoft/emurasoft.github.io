@@ -9,6 +9,8 @@ Converts the selection to uppercase.
 Converts the selection to all uppercase letters. For instance, a will become A, ä will
 become Ä, and λ will become Λ.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Uppercase**

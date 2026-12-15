@@ -8,7 +8,7 @@ Moves the cursor to the first non-whitespace character of the current line.
 
 Moves the cursor to the start of the current line. This command ignores any white space
 at the beginning of the current line, and places the cursor next to the
-first non-white space character.
+first non-white space character. If the cursor is already there, this command moves the cursor to the start of the line.
 
 ## How to Run
 

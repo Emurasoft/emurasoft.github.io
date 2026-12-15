@@ -6,9 +6,11 @@ Converts tabs to equivalent spaces.
 
 ## Description
 
-Converts selected tabs at the start of each line to spaces. The
+Converts all tabs in the selected lines to the equivalent number of spaces. The
 number of spaces set for a tab
 can be set in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index).
+
+If there is no selection, EmEditor asks whether to select the entire document.
 
 ## How to Run
 

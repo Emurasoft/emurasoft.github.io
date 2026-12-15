@@ -6,7 +6,7 @@ Splits the current document or a file and saves it as multiple files.
 
 ## Description
 
-Opens the **[Split a File Wizard](../../dlg/split_to_files/index)**, which allows you to split the current document to several files at
+Opens the **[Split a File Wizard](../../dlg/split_to_files/index)**, which allows you to split the current document or a file to several files at
 either every certain number of lines or before every bookmarked line. It also allows you to specify a header and/or footer for each separated file.
 
 ## How to Run

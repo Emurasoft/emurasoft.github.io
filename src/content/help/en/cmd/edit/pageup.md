@@ -7,8 +7,7 @@ Moves the cursor up one page.
 ## Description
 
 Moves the cursor up one page at a time. The cursor will move up half of a page
-if the **Scroll**
-**Half Page** check box is checked on the
+if the **Scroll half page** option is selected on the
 [**Scroll** page](../../dlg/properties/scroll/index) in the Configuration Properties dialog box.
 
 ## How to Run

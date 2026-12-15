@@ -6,8 +6,7 @@ Inserts a character with a stroke by typing o, O or c.
 
 ## Description
 
-After selecting this command, Insert a character with a stroke (ø or Ø) at the cursor by typing o or
-O, or a cent symbol (¢) by typing c.
+After selecting this command, insert a character with a stroke (ø, ł, ɇ, Ø, Ł, Ɇ, Ⱥ or Ȼ) at the cursor by typing o, l, e, O, L, E, A or C, or a cent symbol (¢) by typing c.
 
 ## How to Run
 

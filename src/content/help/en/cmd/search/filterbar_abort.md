@@ -8,6 +8,8 @@ Aborts filtering and clears the filter string.
 
 Aborts filtering and empties the filter string.
 
+This command works only while the Filter toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

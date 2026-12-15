@@ -6,7 +6,7 @@ Swaps rows and columns in the CSV document.
 
 ## Description
 
-Switches the rows and columns of the CSV document.
+Switches the rows and columns of the CSV document. This command is not available while lines are hidden, for example by a filter.
 
 ## How to Run
 

@@ -7,6 +7,8 @@ Toggles the Count Matches button on the Find toolbar.
 
 Toggles the Count Matches button on the Find toolbar. When this command is toggled, EmEditor will display the number of matches found for the specified string.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

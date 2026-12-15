@@ -6,7 +6,11 @@ Shows registration information.
 
 ## Description
 
-Shows registration information.
+Displays the **Registration Information** dialog box, which shows the registration information. The dialog box has the following buttons.
+
+- **Edit Device Info**: Opens the page of the current device in the Customer Center, where you can edit the device information.
+- **Unregister**: Unregisters the current device after you confirm.
+- **Sign In/Enter Registration Key**: Displays the dialog box where you can sign in or enter a registration key.
 
 ## How to Run
 

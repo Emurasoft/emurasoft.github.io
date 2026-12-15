@@ -6,7 +6,9 @@ Sets the current line as a blockquote.
 
 ## Description
 
-Sets the current line as a blockquote.
+Sets the current line, or the selected lines, as a blockquote.
+
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
 
 ## How to Run
 

@@ -2,11 +2,11 @@
 
 ## Summary
 
-Copies all bookmarked lines in the current document and pastes them to the Clipboard.
+Copies all bookmarked lines in the current document to the Clipboard.
 
 ## Description
 
-Copies all bookmarked lines in the current document and pastes them to the Clipboard.
+Copies all bookmarked lines in the current document to the Clipboard.
 
 ## How to Run
 

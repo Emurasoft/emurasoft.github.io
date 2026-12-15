@@ -10,6 +10,8 @@ Inserts newline characters at wrap points in the selection. Similar to [**Split 
 remove a space at each line before the newline character. The newline character will
 match to the newline character used at the current line.
 
+If there is no selection, EmEditor asks whether to select the entire document. This command is available only when the document is wrapped (not **No Wrap**), and not with a vertical selection or multiple selections.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Insert Newline Characters**

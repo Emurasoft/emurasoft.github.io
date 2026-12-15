@@ -1,11 +1,11 @@
 # Online Help command {{win}}
 ## Summary
 
-Displays online help.
+Uses online help when help is displayed.
 
 ## Description
 
-Displays online help.
+Selects online help as the help that EmEditor displays. This command is checked when online help is selected. An Internet connection is required to view online help. This command is equivalent to selecting **Online help (Internet connection required)** on the [**Help** page](../../dlg/customize/help/index) of the **Customize** dialog box.
 
 ## How to Run
 

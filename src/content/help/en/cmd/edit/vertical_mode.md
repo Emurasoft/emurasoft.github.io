@@ -6,7 +6,7 @@ Toggles sticky vertical mode.
 
 ## Description
 
-Toggles the sticky vertical mode. When Sticky Vertical Mode is active, dragging the mouse to select text will automatically result in vertical selection, rather than standard selection.
+Toggles the sticky vertical mode. When Sticky Vertical Mode is active, selecting text with the mouse or the keyboard will automatically result in vertical selection, rather than standard selection.
 
 ## How to Run
 

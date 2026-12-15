@@ -7,7 +7,7 @@ Displays each line without wrapping.
 ## Description
 
 Displays each line without wrapping. This command is equivalent to
-selecting **No Wrap** from the
+selecting **(No wrap)** from the
 **Wrap by** drop-down list box
 on the [**General** page](../../dlg/properties/general/index)
 of **[Configuration Properties](../../dlg/properties/index)** dialog box.

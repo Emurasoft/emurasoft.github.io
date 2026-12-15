@@ -21,12 +21,12 @@
 | **[Copy and Deselect](edit_copy_deselect)** | Copies the selection to the Clipboard and deselects it. |
 | **[Copy in Quotes and Deselect](edit_copy_prefix_deselect)** | Copies the selection in quotation marks to the Clipboard and deselects it. |
 | **[Copy Lines](edit_copy_line)** | Copies the selected lines or the current line to the Clipboard. |
-| [**Copy Selection**](edit_copy_sel) | Copies the selection and pastes it to the Clipboard. |
-| [**Copy Columns**](copy_column) | Copies the selected columns or current column and pastes it to the Clipboard. |
+| [**Copy Selection**](edit_copy_sel) | Copies the selection to the Clipboard. |
+| [**Copy Columns**](copy_column) | Copies the selected columns or the current column to the Clipboard. |
 | **[Copy Link](edit_copy_link)** | Copies a hyperlink to the Clipboard. |
 | **[Auto Copy](auto_copy)** | Toggles auto copy mode. |
 | **[Paste](edit_paste)** | Inserts the contents of the Clipboard at the cursor position. |
-| **[Paste as System Default Encoding](edit_paste_ansi)** | Pastes the contents of the Clipboard using the [system default encoding](../../glossary/index). |
+| **[Paste as System Default Encoding](edit_paste_ansi)** | Pastes the contents of the Clipboard using the [system default encoding](../../glossary/systemdefaultencoding). |
 | **[Paste as HTML](paste_html)** | Pastes the contents of the Clipboard as HTML. |
 | **[Paste in Quotes](paste_prefix)** | Inserts the contents of the Clipboard in quotation marks. |
 | **[Paste with Newline Characters](paste_return)** | Inserts the contents of the Clipboard and a newline. |
@@ -122,14 +122,14 @@
 | **[Toggle IME](toggle_ime)** | Enables or disables the Input Method Editor (IME). |
 | **[Fast View](fast_view)** | Toggles between the normal mode and Fast View mode for very large files. |
 | **[Read-Only](read_only)** | Toggles read-only status for the current file. |
-| [**Jump Next**](jump_next) | Jumps to the next location in the Output Bar. |
-| [**Jump Previous**](jump_prev) | Jumps to the previous location in the Output Bar. |
+| [**Jump Next**](jump_next) | Jumps to the next location in the Output Bar or Syntax Checker. |
+| [**Jump Previous**](jump_prev) | Jumps to the previous location in the Output Bar or Syntax Checker. |
 | [**Add to Markers**](add_to_markers) | Adds the selected text to the Markers list. |
-| [**Add to/Remove from Markers**](add_remove_markers) | Adds the selected text to the Markers list or removes the selected text from the Markers list. |
-| [**Filter with Selection or Word at the Cursor**](filter_word) | Filters the document with the selected text or the word at cursor. |
-| [**Filter Out**](filter_out_word) | Filters the document without the selected text or the word at cursor. |
-| [**Filter in Column**](filter_column) | Filters the document in the current column with the selected text or the word at cursor. |
-| [**Filter Out in Column**](filter_out_column) | Filters the document in the current column without the selected text or the word at cursor. |
+| [**Add to/Remove from Markers**](add_remove_markers) | Adds the selected text to the Markers list or removes it from the Markers list. |
+| [**Filter with Selection or Word at the Cursor**](filter_word) | Filters the document using the selected text or the word at the cursor. |
+| [**Filter Out**](filter_out_word) | Filters the document by excluding the selected text or the word at the cursor. |
+| [**Filter in Column**](filter_column) | Filters the current column using the selected text or the word at the cursor. |
+| [**Filter Out in Column**](filter_out_column) | Filters the current column by excluding the selected text or the word at the cursor. |
 | **[Back](caret_back)** | Moves the cursor to the previous position. |
 | **[Forward](caret_forward)** | Moves the cursor to the next position. |
 | **[Expand/Collapse Line](outline_toggle_line)** | Expands or collapses the current line while outlining is displayed. |
@@ -185,6 +185,7 @@
 | **[Next Misspelling](spell_next)** | Jumps to the next misspelling in this document. |
 | **[Spelling Suggestion](spell_suggest)** | Selects this suggestion for the correct spelling (multiple items). |
 | **[Syntax Check](csv_validate)** | Checks the syntax of the current document and shows the results. |
+| **[Half-Width/Full-Width Conversion](convert)** | Converts the selection between half-width and full-width characters. |
 | **[Force Clipboard Format to Text](force_clipboard_text)** | Forces the clipboard format to text only (available only in the tray icon). |
 
 ```{toctree}

@@ -6,7 +6,7 @@ Synchronizes cursor positions.
 
 ## Description
 
-Synchronize Cursor Positions between two documents being compared.
+Synchronizes cursor positions between two documents being compared or scrolled synchronously.
 
 ## How to Run
 

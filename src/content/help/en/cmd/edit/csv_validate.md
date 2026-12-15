@@ -6,7 +6,7 @@ Checks the syntax of the current document and shows the results.
 
 ## Description
 
-Check syntax of the current document and shows the results.
+Checks the syntax of the current document and shows the results in the Syntax Checker. This command is available only if the **Enable syntax check** check box is checked on the [**Syntax Check** page](../../dlg/properties/validation/index) of the Properties dialog box. If the document type is CSV, the document must be in CSV mode.
 
 ## How to Run
 

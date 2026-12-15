@@ -6,7 +6,9 @@ Clears the bookmark on the current line.
 
 ## Description
 
-Clears bookmarks on the current line.
+Clears the bookmark on the current line.
+
+If text is selected, this command clears the bookmarks of every selected line, including all selections of a multiple selection and the lines of selected cells. Lines hidden by a filter are not changed.
 
 ## How to Run
 

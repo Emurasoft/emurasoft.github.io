@@ -2,7 +2,7 @@
 
 ## Summary
 
-Pastes the contents of the Clipboard using the [system default encoding](../../glossary/index).
+Pastes the contents of the Clipboard using the [system default encoding](../../glossary/systemdefaultencoding).
 
 ## Description
 
@@ -11,7 +11,7 @@ Pastes the Clipboard contents at the cursor position using the
 [**Copy** command](edit_copy) or the
 [**Cut** command](edit_cut) to put text on the Clipboard.
 This command is equivalent to the [**Paste** command](edit_paste) if the
-**Always Paste as ANSI** check box
+**Always paste as the system default encoding** check box
 is checked on the [**General** page](../../dlg/properties/general/index) of the Properties dialog box.
 
 ## How to Run

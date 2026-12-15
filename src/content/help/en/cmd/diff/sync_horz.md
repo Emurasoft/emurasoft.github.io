@@ -6,7 +6,7 @@ Synchronizes horizontal scrolling.
 
 ## Description
 
-Synchronizes horizontal scrolling between two documents being compared.
+Synchronizes horizontal scrolling between two documents being compared or scrolled synchronously.
 
 ## How to Run
 

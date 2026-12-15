@@ -8,6 +8,8 @@ Encodes the selected text to HTML Character Entity Reference.
 
 Encodes the selected text to HTML Character Entity Reference.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Unicode to HTML Character Entity Reference**

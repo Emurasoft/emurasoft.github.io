@@ -29,8 +29,7 @@ From EEID_PLUG_IN1 through EEID_PLUG_IN1 + 255 (from 5632 through 5632 + 255)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(5632+i);  // i is an integer from 0 through
-255
+editor.ExecuteCommandByID(5632+i);  // i is an integer from 0 through 255
 ```
 
 ### \[VBScript\]

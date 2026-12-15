@@ -7,6 +7,8 @@ Toggles the Use Escape Sequence button on the Find toolbar.
 
 Toggles the Use Escape Sequence button on the Find toolbar. When this command is active, you can use Escape Sequences to further specify search strings.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

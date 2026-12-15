@@ -6,7 +6,7 @@ Adds the selected text to the Markers list.
 
 ## Description
 
-Adds the selected text to the Markers list.
+Adds the selected text or the word at the cursor to the Markers list.
 
 ## How to Run
 

@@ -5,7 +5,7 @@ Displays a Markdown/HTML preview of the current document.
 
 ## Description
 
-Displays the Markdown preview of the current document.
+Displays or hides a Markdown/HTML preview of the current document. This command uses the [**Web Preview** plug-in](../../howto/plugin/plugin_webpreview), and is not available if the plug-in is not installed.
 
 ## How to Run
 

@@ -6,7 +6,7 @@ Freezes the first four lines as headings.
 
 ## Description
 
-Sets the first four lines headings and non-scrollable.
+Freezes the first four lines as column headings, so that they do not scroll.
 
 If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
 
@@ -14,7 +14,7 @@ If the Shift key is held down when this command is selected in a menu, the comma
 
 - Default Menu: **CSV** \> **Headings (Freeze Panes)** \> **Column Heading 4**
 - [All Commands](../tools/all_commands): **CSV** \> **Headings (Freeze Panes)** \> **Column Heading 4**
-- Toolbar: None
+- Toolbar: ![Heading pop-up](../../images/heading.webp) \+ **Column Heading 4**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

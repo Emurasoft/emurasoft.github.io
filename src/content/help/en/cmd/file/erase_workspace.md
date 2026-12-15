@@ -7,7 +7,7 @@ Erases the default workspace.
 ## Description
 
 This command erases the previously saved
-state set by the [**Save Default Workspace** command](save_workspace).
+state set by the [**Save Default Workspace** command](save_workspace). Before erasing, the prompt message "Are you sure you want to erase the current workspace?" appears.
 
 ## How to Run
 

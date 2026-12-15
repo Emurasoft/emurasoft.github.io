@@ -8,9 +8,8 @@ Selects a recently used font (multiple items).
 
 This command consists of multiple menu items, displaying a list of recently
 used fonts. This command selects the specified font. The number of fonts to
-be displayed as the recent files can be set on the
-**Number**
-**of Recent Fonts** text box on the
+be displayed can be set on the
+**Number of recent fonts** text box on the
 [**History** page](../../dlg/customize/history/index) of
 the [**Customize** dialog box](../../dlg/customize/index),
 under the **Tools** Menu (**Tools** \> **Customize** \> **History**).
@@ -43,6 +42,5 @@ editor.ExecuteCommandByID(4736 + i); // i is an integer from 0 through 63
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 4736 + i   ' i is an integer from 0
-through 63
+editor.ExecuteCommandByID 4736 + i   ' i is an integer from 0 through 63
 ```

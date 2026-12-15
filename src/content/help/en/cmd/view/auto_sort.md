@@ -6,7 +6,7 @@ Arranges tabs automatically.
 
 ## Description
 
-If this command is checked, EmEditor arranges tabs automatically.
+If this command is checked, EmEditor arranges tabs automatically. Tabs are arranged automatically only in EmEditor Professional. This command is available only when tabs are enabled.
 
 ## How to Run
 

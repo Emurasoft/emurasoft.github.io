@@ -12,7 +12,7 @@ This command displays the [**Combine Columns** dialog box](../../dlg/combine_col
 
 - Default Menu: **CSV** \> **Columns** \> **Combine Columns**
 - [All Commands](../tools/all_commands): **CSV** \> **Columns** \> **Combine Columns**
-- Toolbar: None
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ **Combine Columns**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

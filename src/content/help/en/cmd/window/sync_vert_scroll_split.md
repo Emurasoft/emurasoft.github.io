@@ -6,7 +6,7 @@ Synchronizes vertical scrolling in split windows.
 
 ## Description
 
-Synchronizes vertical scrolling of split windows.
+Toggles synchronized vertical scrolling of split windows. The setting applies to all documents.
 
 ## How to Run
 

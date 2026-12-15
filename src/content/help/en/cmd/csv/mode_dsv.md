@@ -5,7 +5,7 @@ Switches to user-defined DSV (delimiter-separated) mode.
 
 ## Description
 
-Selects the user-defined DSV (Delimiter-separated) mode.
+Selects the user-defined DSV (Delimiter-separated) mode. More precisely, this command selects the third format in the list on the [**CSV Formats** page](../../dlg/customize/csv/index) of the **Customize** dialog box, which is user-defined DSV by default.
 
 If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
 

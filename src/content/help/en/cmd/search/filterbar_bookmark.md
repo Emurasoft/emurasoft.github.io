@@ -8,6 +8,8 @@ Sets a bookmark on every filtered line.
 
 Sets a bookmark on every filtered line.
 
+This command works only while the Filter toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

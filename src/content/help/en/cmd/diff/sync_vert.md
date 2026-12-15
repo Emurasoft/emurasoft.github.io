@@ -6,7 +6,7 @@ Synchronizes vertical scrolling.
 
 ## Description
 
-Synchronizes vertical scrolling between two documents being compared.
+Synchronizes vertical scrolling between two documents being compared or scrolled synchronously.
 
 ## How to Run
 

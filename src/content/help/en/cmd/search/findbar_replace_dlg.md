@@ -5,7 +5,9 @@ Toggles the Replace >> button on the Find toolbar.
 
 ## Description
 
-Toggles the Replace >> button on the Find toolbar. This will display the **Replace** dialog box.
+Toggles the Replace >> button on the Find toolbar. This switches the Find toolbar between Find mode and Replace mode. In Replace mode, the Find toolbar shows the Replace box and the **Replace Next** and **Replace All** buttons.
+
+This command works only while the Find toolbar is displayed.
 
 ## How to Run
 

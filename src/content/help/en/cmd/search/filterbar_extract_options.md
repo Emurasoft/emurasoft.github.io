@@ -6,7 +6,9 @@ Specifies options for the Extract Matched Strings command.
 
 ## Description
 
-Specifies options for the Extract Matched Strings command.
+Specifies options for the Extract Matched Strings command. This command displays the [**Filter Extract Options** dialog box](../../dlg/filter_extract_options/index), where you can select whether the [**Extract Matched Strings** command](filterbar_extract_matches) extracts the first matched string per line or all matched strings, and specify the delimiter.
+
+This command works only while the Filter toolbar is displayed.
 
 ## How to Run
 

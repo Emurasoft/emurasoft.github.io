@@ -8,6 +8,8 @@ Displays the Advanced Filter dialog box.
 
 Shows the Advanced Filter dialog box.
 
+This command works only while the Filter toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

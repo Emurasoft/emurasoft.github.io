@@ -10,6 +10,8 @@ Converts all selected full-width characters to half-width characters.
 Full-width characters are typically included in Eastern Asian language
 fonts.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Half-Width**
@@ -29,7 +31,7 @@ EEID_ZEN_TO_HAN (4151)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.ChangeWidth(eeWidthHalfWidth \| eeWidthAllTypes);
+document.selection.ChangeWidth(eeWidthHalfWidth | eeWidthAllTypes);
 ```
 
 ### \[VBScript\]
@@ -37,3 +39,7 @@ document.selection.ChangeWidth(eeWidthHalfWidth \| eeWidthAllTypes);
 ```vbscript
 document.selection.ChangeWidth eeWidthHalfWidth Or eeWidthAllTypes
 ```
+
+## Remarks
+
+This command also applies the options saved with the **Set Options as Default** button in the [**Half-Width/Full-Width Conversion** dialog box](../../dlg/convert/index). The macro above applies only the flags it passes; to apply those options, add `eeWidthJapaneseYen`, `eeWidthKoreanWon`, `eeWidthRightSingleQuotation`, or `eeWidthRightDoubleQuotation`.

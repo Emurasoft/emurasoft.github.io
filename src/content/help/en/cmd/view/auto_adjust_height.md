@@ -6,7 +6,7 @@ Automatically adjusts the height of the cell toolbar.
 
 ## Description
 
-Automatically adjusts the height of the cell toolbar.
+Automatically adjusts the height of the cell toolbar. This command is available only in EmEditor Professional.
 
 ## How to Run
 

@@ -6,7 +6,7 @@ Displays EmEditor help topics.
 
 ## Description
 
-Opens the EmEditor Help module, and allows you to browse or search Help topics.
+Opens the home page of EmEditor Help, where you can browse or search Help topics. Online help or local help is opened, depending on the [**Online Help**](help_internet) or [**Local Help**](help_local) setting under **Help** \> **Preference**. EmEditor may first ask how you want to view the help.
 
 ## How to Run
 

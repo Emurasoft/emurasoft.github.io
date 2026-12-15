@@ -6,7 +6,9 @@ Copies all changes in this document to the other document.
 
 ## Description
 
-Copies all changes in this document to the other document.
+Copies all changes in this document to the other document. After copying, the comparison ends and this document is closed.
+
+This command is available only when the two documents are compared side by side in the same window. It is not available when the other document is read-only or when either document is in Fast View mode.
 
 ## How to Run
 

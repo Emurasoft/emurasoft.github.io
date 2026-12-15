@@ -8,6 +8,8 @@ Encodes the selected plain text as Base64 using UTF-8.
 
 Encodes the selected plain text to the Base64 encoding using the UTF-8 encoding.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Plain Text to Base64 (UTF-8)**

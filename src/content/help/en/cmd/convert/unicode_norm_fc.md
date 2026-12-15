@@ -8,6 +8,8 @@ Applies Unicode Normalization Form C (Canonical Composition) to the selected str
 
 Apply Unicode Normalization Form C (Canonical Composition) defined in " [Unicode Standard Annex #15 Unicode Normalization Forms](http://unicode.org/reports/tr15/)" to the selected string.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Unicode Normalization Form C (Canonical Composition)**

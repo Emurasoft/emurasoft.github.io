@@ -5,9 +5,13 @@ This page lists the default keyboard shortcuts in EmEditor. You can also list th
 Category | Command | Shortcut key | Description
 --|--|--|--
 Bookmarks|Clear All Bookmarks in This Document|Ctrl+Shift+F2|Clears all bookmarks in the current document.
+Bookmarks|Clear All Bookmarks in This Document|Ctrl+K, L|Clears all bookmarks in the current document.
+Bookmarks|Next Bookmark in This Document|Ctrl+K, N|Goes to the next bookmark in this document.
 Bookmarks|Next Bookmark in This Group|F2|Goes to the next bookmark in this group.
+Bookmarks|Previous Bookmark in This Document|Ctrl+K, P|Goes to the previous bookmark in this document.
 Bookmarks|Previous Bookmark in This Group|Shift+F2|Goes to the previous bookmark in this group.
 Bookmarks|Toggle Bookmark|Ctrl+F2|Toggles a bookmark on the current line.
+Bookmarks|Toggle Bookmark|Ctrl+K, K|Toggles a bookmark on the current line.
 CSV|Bottom Edge (Cell Selection Mode Only)|Ctrl+Down|Moves to the bottom edge of the current data region.
 CSV|Bottom Edge Extend (Cell Selection Mode Only)|Ctrl+Shift+Down|Extends the selection to the bottom edge of the current data region.
 CSV|Clear Contents (Cell Selection Mode Only)|Delete|Clear the contents of the selection in the CSV document.
@@ -25,8 +29,12 @@ Compare|Next Changed Character|Ctrl+F7|Jumps to the next changed character.
 Compare|Previous Change|Shift+F7|Jumps to the previous change.
 Compare|Previous Changed Character|Ctrl+Shift+F7|Jumps to the previous changed character.
 Compare|Rescan|F5|Rescans the compared documents and refreshes the results.
+Convert|Comment|Ctrl+K, C|Comments out the selection or the current line.
 Convert|Decrease Line Indent|Shift+Tab|Decreases the line indent in the selection.
+Convert|Format Document|Ctrl+K, D|Formats the entire document using the Language Server Protocol.
+Convert|Format Selection|Ctrl+K, F|Formats the selection using the Language Server Protocol.
 Convert|Lowercase|Ctrl+U|Converts the selection to all lowercase characters.
+Convert|Uncomment|Ctrl+K, U|Uncomments the selection or the current line.
 Convert|Uppercase|Ctrl+Shift+U|Converts the selection to all uppercase characters.
 Edit|Back|Alt+Left|Moves the cursor to the previous position.
 Edit|Bold|Ctrl+B|Toggles a bold style.
@@ -39,8 +47,8 @@ Edit|Char Left Extend (Vertical Mode)|Alt+Ctrl+Left|Extends the vertical selecti
 Edit|Char Right|Right|Moves the cursor one character to the right.
 Edit|Char Right Extend|Shift+Right|Extends the selection one character to the right.
 Edit|Char Right Extend (Vertical Mode)|Alt+Ctrl+Right|Extends the vertical selection one character to the right.
-Edit|Copy|Ctrl+C, Ctrl+Insert|Copies the selection or the current line and pastes it to the Clipboard.
-Edit|Copy in Quotes and Deselect|Ctrl+Shift+Q|Copies the selection in quotes, pastes it to the Clipboard and deselects the text.
+Edit|Copy|Ctrl+C, Ctrl+Insert|Copies the selection or the current line to the Clipboard.
+Edit|Copy in Quotes and Deselect|Ctrl+Shift+Q|Copies the selection in quotation marks to the Clipboard and deselects it.
 Edit|Cut|Shift+Delete, Ctrl+X|Cuts the selection if selected or cuts the current line and moves it to the Clipboard.
 Edit|Cut Lines|Ctrl+L|Cuts the selected lines or current line and moves it to the Clipboard.
 Edit|Delete|Shift+Backspace, Delete|Deletes the selection, or deletes one character at the right of the cursor.
@@ -88,7 +96,7 @@ Edit|Page Up|PageUp|Moves the cursor up one page.
 Edit|Page Up Extend|Shift+PageUp|Extends the selection up one page.
 Edit|Paste|Ctrl+V, Shift+Insert|Inserts the contents of the Clipboard at the cursor position.
 Edit|Paste as System Default Encoding|Alt+Ctrl+V|Pastes Clipboard contents using the system default encoding.
-Edit|Paste with Newline Characters|Ctrl+J|Inserts the Clipboard contents and newline characters.
+Edit|Paste with Newline Characters|Ctrl+J|Inserts the contents of the Clipboard and a newline.
 Edit|Previous Logical Line|Ctrl+PageUp|Moves the cursor to the start of the previous logical line.
 Edit|Previous Misspelling|Ctrl+Shift+M|Jumps to previous misspelling in this document.
 Edit|Previous Node|Alt+Up|Moves the cursor to the previous node while the outlining is displayed.
@@ -104,7 +112,7 @@ Edit|Show Clipboard History|Ctrl+Shift+V, Ctrl+Shift+Insert|Shows the Clipboard 
 Edit|Switch Starting Point and Ending Point|Shift+F8|Switches the starting point and ending point of the selections.
 Edit|Tab or Increase Line Indent|Tab|Inserts a tab character, or increases the line indent.
 Edit|Tag Jump|F10|Jumps to a tag.
-Edit|Toggle IME|Ctrl+F11|Enables or disables Input Method Editor for Far East languages.
+Edit|Toggle IME|Ctrl+F11|Enables or disables the Input Method Editor (IME).
 Edit|Top|Ctrl+Home|Moves the cursor to the top of the document.
 Edit|Top Extend|Ctrl+Shift+Home|Extends the selection to the top of the document.
 Edit|Undo|Alt+Backspace, Ctrl+Z|Undo the last action
@@ -120,7 +128,7 @@ File|Most Recently Closed File|Ctrl+Shift+T|Opens the most recently closed docum
 File|New Text|Ctrl+N|Creates a new text file.
 File|Open|Ctrl+O|Opens an existing file.
 File|Print|Ctrl+P|Prints the current file.
-File|Restore Default Workspace|Alt+0|Restores a saved default workspace state.
+File|Restore Default Workspace|Alt+0|Restores the saved default workspace.
 File|Save|Ctrl+S|Saves the current file.
 File|Save Default Workspace|Ctrl+Shift+0|Saves the default workspace.
 File|Save and Close|Ctrl+E|Saves and closes the current file.
@@ -130,31 +138,31 @@ Help|Search Help Topics|Ctrl+F1|Displays EmEditor Help Topics
 Help|Search Options|Ctrl+Shift+O|Displays the Quick Launch window and selects the Options mode.
 Insert|Date and Time|Shift+F5|Inserts date and time.
 Insert|Duplicate Line|Ctrl+Shift+Y|Duplicates the current logical line.
-Insert|Insert Acute|Ctrl+'|"Inserts a character with an acute accent by now typing a, d, e, i, o, u, y, A, D, E, I, O, U, Y, ' or """
-Insert|Insert Caron|Alt+Shift+6|Inserts a character with a caron by now typing a, i, o, u, A, I, O, or U
-Insert|Insert Cedilla|Ctrl+,|Inserts a c/C character with a cedilla by now typing c or C
-Insert|Insert Circumflex|Ctrl+Shift+6|Inserts a character with a circumflex accent by now typing a, e, i, o, u, A, E, I, O or U
+Insert|Insert Acute|Ctrl+'|Inserts a character with an acute accent by typing a, d, e, i, o, u, y, A, D, E, I, O, U, Y, ' or "
+Insert|Insert Caron|Alt+Shift+6|Inserts a character with a caron by typing a, i, o, u, A, I, O, or U
+Insert|Insert Cedilla|Ctrl+,|Inserts a c/C character with a cedilla by typing c or C
+Insert|Insert Circumflex|Ctrl+Shift+6|Inserts a character with a circumflex accent by typing a, e, i, o, u, A, E, I, O or U
 Insert|Insert Copyright|Alt+Ctrl+C|Inserts a copyright symbol
-Insert|Insert Diaeresis|Ctrl+Shift+;|Inserts a character with a diaeresis by now typing a, e, i, o, u, y, A, E, I, O, U or Y
-Insert|Insert Euro|Alt+Ctrl+E|Inserts an euro symbol
-Insert|Insert Grave|Ctrl+`|"Inserts a character with a grave accent by now typing a, e, i, o, u, A, E, I, O, U, ` or """
+Insert|Insert Diaeresis|Ctrl+Shift+;|Inserts a character with a diaeresis by typing a, e, i, o, u, y, A, E, I, O, U or Y
+Insert|Insert Euro|Alt+Ctrl+E|Inserts a euro symbol
+Insert|Insert Grave|Ctrl+`|Inserts a character with a grave accent by typing a, e, i, o, u, A, E, I, O, U, ` or "
 Insert|Insert Inverted Exclamation Mark|Alt+Ctrl+Shift+1|Inserts an inverted exclamation mark
 Insert|Insert Inverted Question Mark|Alt+Ctrl+Shift+/|Inserts an inverted question mark
-Insert|Insert Ligature|Ctrl+Shift+7|Inserts a ligature by now typing a, o, s, A or O
+Insert|Insert Ligature|Ctrl+Shift+7|Inserts a ligature by typing a, o, s, A or O
 Insert|Insert Empty Line Above|Shift+Enter|Inserts a new line above the current cursor position.
 Insert|Insert Empty Line Below|Ctrl+Shift+Enter|Inserts a new line below the current cursor position.
-Insert|Insert Macron|Alt+-|Inserts a character with a macron accent by now typing a letter.
+Insert|Insert Macron|Alt+-|Inserts a character with a macron accent by typing a letter.
 Insert|Insert Registered|Alt+Ctrl+R|Inserts a registered symbol
-Insert|Insert Ring|Ctrl+Shift+2|Inserts a character with a ring above by now typing a, A or space
+Insert|Insert Ring|Ctrl+Shift+2|Inserts a character with a ring above by typing a, A or space
 Insert|Insert Special Character|Ctrl+Shift+I|Inserts a special character.
-Insert|Insert Stroke|Ctrl+/|Inserts a character with a stroke by now typing o, O or c
-Insert|Insert Tilde|Ctrl+Shift+`|Inserts a character with a tilde by now typing a, n, o, A, N or O
+Insert|Insert Stroke|Ctrl+/|Inserts a character with a stroke by typing o, O or c
+Insert|Insert Tilde|Ctrl+Shift+`|Inserts a character with a tilde by typing a, n, o, A, N or O
 Insert|Insert Trademark|Alt+Ctrl+T|Inserts a trademark symbol
 Insert|Insert/Overwrite|Insert|Toggles insert/overwrite mode.
 Insert|Numbering|Alt+N|Inserts numbering at the cursor position or vertical selection.
 Macros|Find Macro Keyword|F1|Finds Help topics for selected macro keyword.
 Macros|Run Macro|Ctrl+Shift+P|Runs macro.
-Macros|Start/Stop Macro Record|Ctrl+Shift+R|Starts or stops recording a macro.
+Macros|Start/Stop Recording|Ctrl+Shift+R|Starts or stops recording a macro.
 My Macros||Ctrl+Num *|$(AppDir)\Macros\PopBrowseContext.jsee
 My Macros||Ctrl+Shift+,|$(AppDir)\Macros\WrapTags.jsee
 My Macros||Ctrl+Shift+Space|$(AppDir)\Macros\ParameterInfo.jsee
@@ -191,6 +199,7 @@ View|Reset Font Size|Ctrl+0|Resets the display font size.
 View|Wrap by Characters|Ctrl+2|Wraps lines by a specified number of characters.
 View|Wrap by Page|Ctrl+4|Wraps lines according to page width.
 View|Wrap by Window|Ctrl+3|Wraps lines according to window size.
+Window|Custom Bar Options|Alt+.|Displays a pop-up menu to set custom bar options.
 Window|Left Document|Ctrl+Shift+F6|Switches to the document at the left side on the tab bar.
 Window|Line Scroll Down|Ctrl+Down|Scrolls the document down by one line.
 Window|Line Scroll Up|Ctrl+Up|Scrolls the document up by one line.

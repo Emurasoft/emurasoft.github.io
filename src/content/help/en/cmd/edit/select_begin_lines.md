@@ -6,7 +6,7 @@ Selects the beginning of lines in the selection.
 
 ## Description
 
-Selects the beginning of lines in the selection for vertical selection editing. These lines can then be edited simultaneously.
+Selects the beginning of lines in the selection for vertical selection editing. These lines can then be edited simultaneously. This command is available when text is selected and the **Enable Multiple Selections** option is on.
 
 ## How to Run
 
@@ -21,7 +21,7 @@ Selects the beginning of lines in the selection for vertical selection editing. 
 ## Plug-in Command ID
 
 ```
-EEID_SELECT_BEGIN_LINES
+EEID_SELECT_BEGIN_LINES (3848)
 ```
 
 ## Macros

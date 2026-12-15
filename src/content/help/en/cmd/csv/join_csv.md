@@ -7,7 +7,7 @@ Joins two CSV documents.
 ## Description
 
 Joins two CSV documents. The [**Join CSV** dialog box](../../dlg/join_csv/index)
-will be displayed upon executing this command, where you can set options.
+will be displayed upon executing this command, where you can set options. This command is available only when tabs are enabled.
 
 ## How to Run
 

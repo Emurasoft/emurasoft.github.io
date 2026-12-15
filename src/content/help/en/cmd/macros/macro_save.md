@@ -8,7 +8,7 @@ Saves a recorded macro.
 
 Saves the temporary macro, which you previously recorded using the
 [**Start/Stop Macro Record** command](quick_macro_record).
-This command displays the **Save As** dialog box, and allows you to enter a file name and select the macro type (JavaScript or VBScript).
+This command displays the **Save As** dialog box, and allows you to enter a file name and select the macro type (JavaScript or VBScript). This command is available only when the temporary macro is the current macro.
 
 ## How to Run
 

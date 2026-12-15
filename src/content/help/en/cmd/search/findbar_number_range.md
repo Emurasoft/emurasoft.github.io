@@ -7,6 +7,8 @@ Toggles the Use Number Range button on the Find toolbar.
 
 Toggles the Use Number Range button on the Find toolbar.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

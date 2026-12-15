@@ -6,7 +6,7 @@ Inserts a c/C character with a cedilla by typing c or C.
 
 ## Description
 
-After selecting this command, Insert a cedilla (ç or Ç) at the cursor by typing c or C.
+After selecting this command, insert a character with a cedilla (ç or Ç) at the cursor by typing c or C.
 
 ## How to Run
 

@@ -33,11 +33,10 @@ From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 (from 5120 through 5120
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(5120 + i);  // i is an integer from 0
-through 255
+editor.ExecuteCommandByID(5120 + i);  // i is an integer from 0 through 255
 ```
 
-## or
+or
 
 ```javascript
 document.ConfigName = "(configuration name)";
@@ -46,11 +45,10 @@ document.ConfigName = "(configuration name)";
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 5120 + i   ' i is an integer from 0
-through 255
+editor.ExecuteCommandByID 5120 + i   ' i is an integer from 0 through 255
 ```
 
-## or
+or
 
 ```vbscript
 document.ConfigName = "(configuration name)"

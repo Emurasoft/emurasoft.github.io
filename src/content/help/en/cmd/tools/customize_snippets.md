@@ -11,7 +11,7 @@ where you can define common application settings.
 
 ## How to Run
 
-- Default Menu: None
+- Default Menu: **Insert** \> **Customize Snippets**
 - [All Commands](all_commands): **Tools** \> **Customize** \> **Snippets**
 - Toolbar: None
 - Status Bar: None

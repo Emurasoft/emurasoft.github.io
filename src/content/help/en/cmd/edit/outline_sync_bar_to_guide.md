@@ -1,4 +1,4 @@
-# Synchronize Outline Bar and Outline Guide
+# Synchronize Outline Bar and Outline Guide command
 
 ## Summary
 
@@ -7,9 +7,7 @@ Outline Guide.
 
 ## Description
 
-While outlining is displayed, this command
-synchronizes the expanded or collapsed status in the Outline Bar and the
-Outline Guide.
+Turns on or off synchronizing the expanded or collapsed status in the Outline Bar and the Outline Guide. This command is available when both the Outline Bar and the Outline Guide are displayed.
 
 ## How to Run
 

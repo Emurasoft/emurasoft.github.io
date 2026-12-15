@@ -6,7 +6,7 @@ Switches to the next pane or custom bar.
 
 ## Description
 
-Moves the cursor to the next pane, if the window is split into multiple panes, or the next custom bar if it is not.
+Moves the cursor to the next pane or visible custom bar in turn. After the last pane, the cursor moves to the visible custom bars, and after the last custom bar, back to the first pane.
 
 ## How to Run
 

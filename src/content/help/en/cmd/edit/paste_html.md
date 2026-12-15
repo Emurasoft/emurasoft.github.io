@@ -6,7 +6,7 @@ Pastes the contents of the Clipboard as HTML.
 
 ## Description
 
-Pastes Clipboard contents as the HTML format.
+Pastes Clipboard contents as the HTML format. This command is available only when the Clipboard contains the HTML format.
 
 ## How to Run
 
@@ -28,11 +28,11 @@ EEID_PASTE_HTML (4071)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Paste(eeCopyHTML);
+editor.ExecuteCommandByID(4071);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Paste eeCopyHTML
+editor.ExecuteCommandByID 4071
 ```

@@ -6,8 +6,8 @@ Arranges tabs by activation order.
 
 ## Description
 
-Arranges tabs by most recently active (most recently active appears to the left). If the [**Auto Arrange** command](auto_sort) is checked, this command is called each time when a file is opened or a document is activated, and automatically arranged. If the
-[**Auto Arrange** command](auto_sort) is not checked, this command is called once.
+Arranges tabs by most recently active (in ascending order, most recently active appears to the left). If the [**Auto Arrange** command](auto_sort) is checked, this command is called each time when a file is opened or a document is activated, and automatically arranged. If the
+[**Auto Arrange** command](auto_sort) is not checked, this command is called once. This command is available only when tabs are enabled.
 
 ## How to Run
 

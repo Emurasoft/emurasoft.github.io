@@ -7,6 +7,8 @@ Browses regular expressions or escape sequences for the Replace string.
 
 Browses regular expressions or escape sequences for the Replace string.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

@@ -7,7 +7,7 @@ Forces the clipboard format to text only (available only in the tray icon).
 ## Description
 
 Monitors the clipboard contents and converts to text only if any formats other than simple text or box text exist. This command may be useful when you copy and paste between word processor
-applications. This command is not related to copy or paste operations within EmEditor. This command exists only in the tray icon, and does not exist in the EmEditor main program.
+applications. This command is not related to copy or paste operations within EmEditor. This command exists only in the tray icon, and does not exist in the EmEditor main program. It appears as **Force Clipboard Format to Plain Text** on the menu displayed when you right-click the tray icon, and is turned on or off each time it is selected.
 
 ## How to Run
 

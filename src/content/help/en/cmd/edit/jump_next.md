@@ -6,7 +6,7 @@ Jumps to the next location in the Output Bar or Syntax Checker.
 
 ## Description
 
-Jumps to the next location in the Output Bar.
+Jumps to the next location in the Output Bar. If the Output Bar is not displayed, jumps to the next location in the Syntax Checker, or in the Bookmarks bar if the Syntax Checker is not displayed either.
 
 ## How to Run
 

@@ -6,8 +6,7 @@ Inserts a ligature by typing a, o, s, A or O.
 
 ## Description
 
-After selecting this command, Insert a ligature (æ, œ, Æ or Œ) at the cursor by typing a, o, A or O,
-or a sharp s (ß) by typing s.
+After selecting this command, insert a ligature (æ, œ, Æ or Œ) at the cursor by typing a, o, A or O, or a sharp s (ß) by typing s.
 
 ## How to Run
 

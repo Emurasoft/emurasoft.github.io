@@ -6,7 +6,7 @@ Synchronizes horizontal scrolling in split windows.
 
 ## Description
 
-Synchronizes horizontal scrolling of split windows.
+Toggles synchronized horizontal scrolling of split windows. The setting applies to all documents.
 
 ## How to Run
 

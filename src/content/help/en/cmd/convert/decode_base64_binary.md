@@ -8,6 +8,8 @@ Decodes the selected Base64-encoded text to a binary file.
 
 Decodes the selected Base64 encoded text to a binary file.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Base64 to Binary File**

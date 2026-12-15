@@ -6,7 +6,7 @@ Customizes the jump list.
 
 ## Description
 
-Customizes the jump list. The jump list is displayed on the Task Bar when you right-click on the EmEditor icon. This feature is available on Windows 7 or later.
+Displays the [**Menus** page](../../dlg/customize/menus/index) of the **Customize** dialog box with the **Jump List** menu selected, where you can customize the jump list. The jump list is displayed on the Task Bar when you right-click on the EmEditor icon. This feature is available on Windows 7 or later.
 
 ## How to Run
 

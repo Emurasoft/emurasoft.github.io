@@ -15,7 +15,7 @@
 | **[Use Zero-Based Numerical Characters for Column Header](header_zero_base)** | Uses zero-based numbering for the column header. |
 | **[Toggle Headings (Freeze or Unfreeze Panes)](heading_toggle)** | Freezes or unfreezes panes above and to the left of the current cell. |
 | **[Set Headings (Freeze Panes)](heading_set)** | Freezes panes above and to the left of the current cell. |
-| **[Column Heading 0](heading_reset)** | Unfreezes panes. |
+| **[Column Heading 0](heading_reset)** | Unfreezes column headings. |
 | **[Column Heading 1](heading_1)** | Freezes the first line as headings. |
 | **[Column Heading 2](heading_2)** | Freezes the first two lines as headings. |
 | **[Column Heading 3](heading_3)** | Freezes the first three lines as headings. |

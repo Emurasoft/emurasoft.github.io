@@ -6,7 +6,7 @@ Clears visited URL, email address, and tag history.
 
 ## Description
 
-Clears the visited URLs, Email addresses, and tag history.
+Clears the visited URLs, email addresses, and tag history of the current document.
 
 ## How to Run
 

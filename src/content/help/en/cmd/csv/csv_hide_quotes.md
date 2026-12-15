@@ -6,7 +6,7 @@ Temporarily shows the current CSV document without quotation marks or escape cha
 
 ## Description
 
-Temporarily shows the current CSV document without quotation marks or escape characters.
+Toggles whether the current CSV document is temporarily shown without quotation marks or escape characters.
 
 ## How to Run
 
@@ -27,11 +27,11 @@ EEID_CSV_HIDE_QUOTES (4067)
 ### \[JavaScript\]
 
 ```javascript
-document.HideQuotes = true;
+document.HideQuotes = !document.HideQuotes;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.HideQuotes = True
+document.HideQuotes = Not document.HideQuotes
 ```

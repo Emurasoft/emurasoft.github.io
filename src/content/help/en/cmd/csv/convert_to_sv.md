@@ -12,9 +12,9 @@ If the Shift key is held down when this command is selected in a menu, the comma
 
 ## How to Run
 
-- Default Menu: (None)
+- Default Menu: None
 - [All Commands](../tools/all_commands): **CSV** \> **Convert to** \> **(CSV)**
-- Toolbar: (None)
+- Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

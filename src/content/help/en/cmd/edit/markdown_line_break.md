@@ -8,6 +8,8 @@ Inserts a line break.
 
 Inserts a line break.
 
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
+
 ## How to Run
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Line Break**

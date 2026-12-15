@@ -7,7 +7,7 @@ Wraps lines by a specified number of characters.
 ## Description
 
 Wraps each line after a specified length of characters (in bytes). This
-command is equivalent to selecting **Specified Characters** from the
+command is equivalent to selecting **Specified characters** from the
 **Wrap by** drop-down list box
 on the [**General** page](../../dlg/properties/general/index)
 of the **[Configuration Properties](../../dlg/properties/index)** dialog box.

@@ -8,6 +8,8 @@ Sets a bookmark on the current line.
 
 Sets a bookmark on the current line.
 
+If text is selected, this command sets a bookmark on every selected line, including all selections of a multiple selection and the lines of selected cells. Lines hidden by a filter are not changed.
+
 ## How to Run
 
 - Default Menu: None

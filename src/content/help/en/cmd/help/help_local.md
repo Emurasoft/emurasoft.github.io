@@ -2,11 +2,11 @@
 
 ## Summary
 
-Displays local help.
+Uses local help when help is displayed.
 
 ## Description
 
-Displays Local Help.
+Selects local help as the help that EmEditor displays. This command is checked when local help is selected. The help file must be installed to view local help. This command is equivalent to selecting **Local help (requires the help file to be installed)** on the [**Help** page](../../dlg/customize/help/index) of the **Customize** dialog box.
 
 ## How to Run
 

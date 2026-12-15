@@ -68,6 +68,10 @@
 | **[Customize Help](customize_help)** | Opens the Help page of the Customize dialog box. |
 | **[Customize Proxy](customize_proxy)** | Opens the Proxy page of the Customize dialog box. |
 | **[Customize Language](customize_lang)** | Opens the Language page of the Customize dialog box. |
+| **[Customize Toolbar Options](customize_toolbar_options)** | Opens the Toolbar Options page of the Customize dialog box. |
+| **[Customize Toolbar Buttons](customize_toolbar_buttons)** | Opens the Toolbar Buttons page of the Customize dialog box. |
+| **[Customize Menus](customize_menus)** | Opens the Menus page of the Customize dialog box. |
+| **[Customize File Encodings](customize_encodings)** | Opens the File Encodings page of the Customize dialog box. |
 | **[Associate with EmEditor](file_associate)** | Associates file extensions with EmEditor. |
 | **[Customize Toolbars](customize_toolbar)** | Customizes toolbar settings. |
 | **[Customize Jump List](customize_jump_list)** | Customizes the jump list. |
@@ -108,6 +112,7 @@ customize_advanced
 customize_clipboard
 customize_csv_options
 customize_edit
+customize_encodings
 customize_fast_view
 customize_favorites
 customize_file
@@ -119,6 +124,7 @@ customize_lang
 customize_layouts
 customize_markdown
 customize_marks
+customize_menus
 customize_mouse
 customize_notifications
 customize_optimization
@@ -136,6 +142,8 @@ customize_sv
 customize_sync
 customize_tab
 customize_toolbar
+customize_toolbar_buttons
+customize_toolbar_options
 customize_tools
 customize_tray
 customize_update

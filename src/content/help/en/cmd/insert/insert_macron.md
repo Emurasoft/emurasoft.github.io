@@ -6,7 +6,7 @@ Inserts a character with a macron accent by typing a letter.
 
 ## Description
 
-After selecting this command, Insert a character with a macron (ā, ē, ī, ō, ū, Ā, Ē, Ī, Ō or Ū) at the cursor by typing a, e, i, o, u, A, E, I, O or U.
+After selecting this command, insert a character with a macron (ā, ē, ō, ū, ȳ, ḡ, ī, Ā, Ē, Ō, Ū, Ȳ, Ḡ or Ī) at the cursor by typing a, e, o, u, y, g, i, A, E, O, U, Y, G or I, or the macron itself (¯) by typing a space.
 
 ## How to Run
 

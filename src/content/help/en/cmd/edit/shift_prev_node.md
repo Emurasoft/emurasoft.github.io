@@ -6,7 +6,7 @@ Extends the selection to the previous node while outlining is displayed.
 
 ## Description
 
-Extends the selection to the previous node while outlining is displayed. A plug-in for outlining is necessary to display outlining.
+Extends the selection to the previous node while outlining is displayed. The outline guide must be displayed (see the [**Outline Guide** command](../view/outline_guide)).
 
 ## How to Run
 

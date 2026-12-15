@@ -6,11 +6,9 @@ Inserts the contents of the Clipboard in quotation marks.
 
 ## Description
 
-Pastes the Clipboard contents with the quote marks at the cursor position. Before this command, use the
-[**Copy** command](edit_copy) or the
-[**Cut** command](edit_cut) to put text on the Clipboard.
-This command uses the [**system default encoding**](../../glossary/systemdefaultencoding) if the
-**Always Paste as ANSI** check box on the [**General** page](../../dlg/properties/general/index) of the Properties dialog box is checked, or Unicode if not checked.
+Pastes the Clipboard contents at the cursor position, with the quote character at the start of each line. The quote character can be set in the **Quote character** text box on the [**General** page](../../dlg/properties/general/index) of the Properties dialog box. Before this command, use the [**Copy** command](edit_copy) or the [**Cut** command](edit_cut) to put text on the Clipboard.
+
+This command uses the [**system default encoding**](../../glossary/systemdefaultencoding) if the **Always paste as the system default encoding** check box on the [**General** page](../../dlg/properties/general/index) of the Properties dialog box is checked, or Unicode if not checked.
 
 ## How to Run
 

@@ -13,7 +13,7 @@ Opens the most recently closed document. This command does not recover unsaved c
 - Default Menu: None
 - [All Commands](../tools/all_commands): **File** \> **Open**
 \> **Most Recently Closed File**
-- Toolbar:
+- Toolbar: None
 None
 - Status Bar: None
 - Default Shortcut Key: CTRL + SHIFT + T

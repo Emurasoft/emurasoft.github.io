@@ -6,9 +6,9 @@ Clears highlights marking Unicode characters that cannot be converted to the sel
 
 ## Description
 
-Resets highlighting for searched Unicode characters that cannot be converted
-to the encoding for saving. This command also resets the encoding for saving
-that is set by the [**Find Next Unicode** command](find_next_unicode) or [**Find Previous Unicode** command](find_prev_unicode).
+Clears the highlight of Unicode characters that cannot be converted to the encoding checked by the
+[**Find Next Warning Character/Unicode** command](find_next_unicode), the [**Find Previous Warning Character/Unicode** command](find_prev_unicode),
+or a canceled save. This command does not change the encoding used to save the file, and does not clear the highlight of warning characters.
 
 ## How to Run
 

@@ -1,4 +1,4 @@
-# Check Spelling in Unspecified Text
+# Check Spelling in Unspecified Text command
 
 ## Summary
 
@@ -6,13 +6,12 @@ Checks spelling in the rest of the document.
 
 ## Description
 
-Checks spelling in the rest of the document. Misspelled words will be underlined in red.
+Turns spell checking in unspecified text not covered by the other options on or off for the current configuration. Misspelled words will be underlined in red. This command is available when the [**Check Spelling** command](spell_toggle) is on.
 
 ## How to Run
 
 - Default Menu: **Edit** \> **Spelling** \> **Check Spelling in** \> **Unspecified Text**
-- [All Commands](../tools/all_commands): **Edit** \> **Spelling** \> **Check Spelling in** \>
-**Unspecified Text**
+- [All Commands](../tools/all_commands): **Edit** \> **Spelling** \> **Check Spelling in** \> **Unspecified Text**
 - Toolbar: None
 - Status Bar: None
 - Default Keyboard Shortcut: None

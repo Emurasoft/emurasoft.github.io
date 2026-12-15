@@ -7,7 +7,7 @@ Wraps lines according to window size.
 ## Description
 
 Displays each line by wrapping text according to the window width. This command
-is equivalent to selecting **Window Width** from the
+is equivalent to selecting **Window width** from the
 **Wrap by** drop-down list box
 on the [**General** page](../../dlg/properties/general/index)
 of the **[Configuration Properties](../../dlg/properties/index)** dialog box.

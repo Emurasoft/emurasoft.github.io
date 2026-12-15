@@ -6,7 +6,7 @@ Switches to the previous pane or custom bar.
 
 ## Description
 
-Moves the cursor to the previous pane, if the window is split into multiple panes, or the previous custom bar if it is not.
+Moves the cursor to the previous pane or visible custom bar in turn. From the first pane, the cursor moves to the last visible custom bar, and from the first custom bar, back to the last pane.
 
 ## How to Run
 

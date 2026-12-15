@@ -8,7 +8,7 @@ Compares the two most recently viewed documents without prompting for options.
 
 Compares the two most recently viewed documents without specifying options. EmEditor will prompt if the encodings of the two files are not the same, but will proceed with the comparison.
 
-Documents in Fast View mode can also be compared, after all the lines of the documents are found. The [**Ignore Comments**](ignore_comment), [**Copy to Other**](copy_to_other), [**Copy All to Other**](copy_all_to_other), and [**Bookmark Changes**](compare_bookmark) commands are not available when a document is in Fast View mode.
+Documents in Fast View mode can also be compared, after all the lines of the documents are found. The [**Ignore Comments**](ignore_comment), [**Copy to Other**](copy_to_other), and [**Copy All to Other**](copy_all_to_other) commands are not available when a document is in Fast View mode.
 
 ## How to Run
 

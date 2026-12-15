@@ -6,7 +6,7 @@ Displays information about purchasing EmEditor.
 
 ## Description
 
-Opens the How to Purchase section in EmEditor Help.
+Opens the How to Purchase section in EmEditor Help. This command is not available in the Microsoft Store version.
 
 ## How to Run
 

@@ -6,7 +6,7 @@ Checks spelling in hyperlinks.
 
 ## Description
 
-Checks spelling in hyperlinks. Misspelled words will be underlined in red.
+Turns spell checking in hyperlinks on or off for the current configuration. Misspelled words will be underlined in red. This command is available when the [**Check Spelling** command](spell_toggle) is on.
 
 ## How to Run
 

@@ -9,6 +9,8 @@ Converts the selection to lowercase.
 Converts the selection to all lowercase letters. For instance, A will become a, Ä
 will become ä, and Λ will become λ.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Lowercase**

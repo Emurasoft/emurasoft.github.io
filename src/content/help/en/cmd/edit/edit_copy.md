@@ -6,7 +6,7 @@ Copies the selection or the current line to the Clipboard.
 
 ## Description
 
-Copies the selected text and moves it to the Clipboard. After this command, you can place the selection by moving the cursor to a different location running the [**Paste** command](edit_paste).
+Copies the selected text to the Clipboard. If no text is selected, this command copies the current line. After this command, you can place the selection by moving the cursor to a different location running the [**Paste** command](edit_paste).
 
 ## How to Run
 

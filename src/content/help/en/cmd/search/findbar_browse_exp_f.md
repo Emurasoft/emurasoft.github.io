@@ -7,6 +7,8 @@ Browses regular expressions or escape sequences for the Find string used in the 
 
 Browses regular expressions or escape sequences for the Find string used in the Find toolbar.
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

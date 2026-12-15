@@ -6,7 +6,7 @@ Duplicates the current logical line.
 
 ## Description
 
-Inserts a copy of the current logical line below the current cursor position.
+Inserts a copy of the current logical line below it. If there is a selection, all logical lines in the selection are duplicated below the selection. In CSV mode with cells selected, the lines of the selected cells are duplicated.
 
 ## How to Run
 

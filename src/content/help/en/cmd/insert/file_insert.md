@@ -12,8 +12,8 @@ reads the selected file and inserts its contents at the cursor position.
 
 ## How to Run
 
-- Default Menu: **Insert** \> **Insert**
-- [All Commands](../tools/all_commands): **Insert** \> **Insert**
+- Default Menu: **Insert** \> **Insert** \> **Insert**
+- [All Commands](../tools/all_commands): **Insert** \> **Insert** \> **Insert**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None

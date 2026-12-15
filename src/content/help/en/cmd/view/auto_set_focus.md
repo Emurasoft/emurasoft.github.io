@@ -6,7 +6,7 @@ Automatically sets focus to the cell toolbar.
 
 ## Description
 
-Automatically sets focus to the cell toolbar.
+Automatically sets focus to the cell toolbar. This command is available only in EmEditor Professional.
 
 ## How to Run
 

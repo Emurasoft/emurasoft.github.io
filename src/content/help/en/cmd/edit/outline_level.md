@@ -6,7 +6,7 @@ Collapses or expands to the specified level (2 - 16) in the entire document whil
 
 ## Description
 
-Collapses or expands to the specified level (2 - 16) in the entire document while outlining is displayed. A plug-in for outlining is necessary to display outlining.
+Collapses or expands to the specified level (2 - 16) in the entire document while outlining is displayed. The outline guide must be displayed (see the [**Outline Guide** command](../view/outline_guide)).
 
 ## How to Run
 

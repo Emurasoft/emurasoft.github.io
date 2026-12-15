@@ -12,7 +12,7 @@ Displays the [**Toolbar Buttons**](../../dlg/customize/toolbar_buttons/index) pa
 
 - Default Menu: None
 - [All Commands](all_commands): None
-- Toolbar: None
+- Toolbar: (right-click on a toolbar) \> **Customize Toolbars**
 - Status Bar: None
 - Default Shortcut Key: None
 

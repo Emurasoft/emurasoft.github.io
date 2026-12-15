@@ -6,8 +6,10 @@ Removes newline characters at wrap points in the current selection.
 
 ## Description
 
-Removes newline characters at wrap points in the selection. Similar to [**Join Lines** command](join_lines), but this command does not
-insert a space at each line at wrap points.
+Removes the newline characters between the selected lines, joining the lines of each paragraph into one line. Empty lines are kept. Similar to [**Join Lines** command](join_lines), but this command does not
+insert a space between the joined lines or remove their leading white space.
+
+If there is no selection, EmEditor asks whether to select the entire document. This command is not available in CSV mode, with a vertical selection or multiple selections, or while lines are hidden by a filter.
 
 ## How to Run
 

@@ -8,6 +8,8 @@ Capitalizes the first letter of each word in the selection.
 
 Converts the first letter of each word in the selection to uppercase letters, and converts the other letters to lowercase letters.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Capitalize**

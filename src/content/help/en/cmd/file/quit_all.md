@@ -6,7 +6,7 @@ Closes all open files without saving.
 
 ## Description
 
-This command closes all opened windows without saving. All changes will be discarded.
+This command closes all opened windows without saving. All changes will be discarded. The default workspace saved by the [**Save Default Workspace** command](save_workspace) is also erased.
 
 ## How to Run
 

@@ -6,7 +6,7 @@ Copies the selected columns or the current column to the Clipboard.
 
 ## Description
 
-Copies the selected columns or current column and pastes it to the Clipboard.
+Copies the selected columns or the current column to the Clipboard. This command is available only in CSV mode or Binary (Hexadecimal View).
 
 ## How to Run
 

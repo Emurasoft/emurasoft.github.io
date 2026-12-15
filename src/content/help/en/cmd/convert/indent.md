@@ -6,7 +6,7 @@ Increases the line indent in the selection.
 
 ## Description
 
-Inserts a tab character at the beginning of each line at the selected area. If
+Inserts a tab character, or spaces if the **Insert spaces for tabs** check box is selected in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index), at the beginning of each line at the selected area. If there is no selection, this command indents the current line. This command is not available in CSV cell selection mode. If
 multiple lines are selected, this command is equivalent to the
 [**Tab or Increase Line Indent** command](../edit/tab).
 

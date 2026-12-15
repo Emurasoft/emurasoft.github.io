@@ -10,7 +10,7 @@ to use for reloading. After an encoding is selected, this command reloads
 the file from the disk. If changes were made to the file since it was last reloaded
 or opened, this command will replace the document with the latest contents.
 If the document was changed within EmEditor, the prompt message "Are you sure
-you want to abandon changes?" appears. Selecting **Yes** will
+you want to discard your changes?" appears. Selecting **Yes** will
 discard the
 changes without saving, and will reload the new contents. Selecting **No**
 will abort reloading and will allow you to continue editing the document.

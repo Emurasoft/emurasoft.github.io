@@ -7,7 +7,7 @@ Deletes text to the right of the cursor on the current line.
 ## Description
 
 Deletes text from the cursor position to the end of the logical line at the
-cursor.
+cursor. If text is selected, this command deletes text from the start of the selection to the end of the logical line at the end of the selection.
 
 ## How to Run
 

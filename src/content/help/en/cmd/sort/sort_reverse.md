@@ -6,7 +6,7 @@ Sorts in reverse order.
 
 ## Description
 
-Sorts reverse in the current column.
+Reverses the order of the lines. If more than one line is selected, only the selected lines are reversed; otherwise, the order of all lines in the document is reversed. No column is compared. This command is not available in a read-only document or while lines are hidden, for example by a filter.
 
 If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
 

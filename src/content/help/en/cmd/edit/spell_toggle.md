@@ -6,7 +6,7 @@ Checks spelling in the document.
 
 ## Description
 
-Checks spelling of the document. Misspelled words will be underlined in red.
+Turns spell checking on or off for the current configuration. Misspelled words will be underlined in red.
 
 ## How to Run
 

@@ -6,7 +6,7 @@ Jumps to the next cell in CSV, TSV, or DSV mode.
 
 ## Description
 
-Jumps to the next cell in CSV mode.
+Jumps to the next cell in CSV, TSV, or DSV mode.
 
 ## How to Run
 

@@ -6,9 +6,9 @@ Arranges tabs by name.
 
 ## Description
 
-Arranges tabs by name (alphabetically). Untitled documents will be placed before titled documents. If the [**Auto Arrange** command](auto_sort) is checked, this command is called each time when a file is opened or saved as a name, and automatically arranged. If the
+Arranges tabs by name (alphabetically). In ascending order, untitled documents will be placed before titled documents. If the [**Auto Arrange** command](auto_sort) is checked, this command is called each time when a file is opened or saved as a name, and automatically arranged. If the
 [**Auto Arrange** command](auto_sort)
-is not checked, this command is called once.
+is not checked, this command is called once. This command is available only when tabs are enabled.
 
 ## How to Run
 

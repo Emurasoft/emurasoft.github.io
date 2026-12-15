@@ -6,13 +6,13 @@ Shows or hides the column header.
 
 ## Description
 
-Shows or hides the column header. EmEditor displays the column header automatically when one of CSV formats is selected if the **Show Column Header** check box is set in the **CSV** page of the **Customize** dialog box.
+Shows or hides the column header in all CSV documents. This command selects or clears the **Show column header** check box on the [**CSV Options** page](../../dlg/customize/csv_options/index) of the **Customize** dialog box. While this check box is selected, EmEditor displays the column header when one of the CSV formats is selected. This command is available only in a CSV, TSV, or DSV mode.
 
 ## How to Run
 
 - Default Menu: **CSV** \> **Column Header**
 - [All Commands](../tools/all_commands): **CSV** \> **Column Header**
-- Toolbar: None
+- Toolbar: ![Heading pop-up](../../images/heading.webp) \+ **Column Header**
 - Status Bar: None
 - Default Shortcut Key: None
 

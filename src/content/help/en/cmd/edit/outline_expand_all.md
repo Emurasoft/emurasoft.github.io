@@ -6,7 +6,7 @@ Expands the entire document while outlining is displayed.
 
 ## Description
 
-While outlining is displayed, this command expands the entire document. A plug-in for outlining is necessary to display outlining.
+While outlining is displayed, this command expands the entire document. The outline guide must be displayed (see the [**Outline Guide** command](../view/outline_guide)).
 
 ## How to Run
 

@@ -7,7 +7,7 @@ Expands the current line while outlining is displayed.
 ## Description
 
 While outlining is displayed, this command expands the current line. It is the same effect as clicking the "+" button at the
-left side of a text line. A plug-in for outlining is necessary to display the outlining.
+left side of a text line. The outline guide must be displayed (see the [**Outline Guide** command](../view/outline_guide)).
 
 ## How to Run
 

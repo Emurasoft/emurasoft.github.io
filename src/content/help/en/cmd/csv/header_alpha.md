@@ -6,13 +6,13 @@ Uses alphabetical characters for the column header.
 
 ## Description
 
-Uses alphabetical characters for the column header. This command is equivalent to the status where the **Use Alphabetical Characters for Column Header** check box is set in the **CSV** page of the **Customize** dialog box.
+Uses alphabetical characters for the column header. This command is equivalent to the status where the **Use Alphabetical Characters for Column Header** check box is set on the [**CSV Options** page](../../dlg/customize/csv_options/index) of the **Customize** dialog box. This command is available only when the column header is shown.
 
 ## How to Run
 
 - Default Menu: **CSV** \> **Column Header Type** \> **A, B, C, ...**
 - [All Commands](../tools/all_commands): **CSV** \> **Column Header Type** \> **A, B, C, ...**
-- Toolbar: None
+- Toolbar: ![Heading pop-up](../../images/heading.webp) \+ **Column Header Type** \> **A, B, C, ...**
 - Status Bar: None
 - Default Shortcut Key: None
 

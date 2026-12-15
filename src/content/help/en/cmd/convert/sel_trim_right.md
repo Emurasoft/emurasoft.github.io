@@ -8,6 +8,8 @@ Removes trailing spaces, tabs, and full-width spaces in the selection.
 
 Removes trailing spaces, tabs, and full-width spaces in the selection.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Remove Trailing Spaces**

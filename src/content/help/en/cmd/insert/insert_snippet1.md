@@ -6,7 +6,7 @@ Inserts a specified snippet at the current cursor position (multiple items).
 
 ## Description
 
-This command consists of multiple menu items, allowing you choose a snippet to insert at the cursor position.
+This command consists of multiple menu items, allowing you to choose a snippet to insert at the cursor position.
 
 ## How to Run
 

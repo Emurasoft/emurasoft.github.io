@@ -6,7 +6,7 @@ Deletes the word at the cursor.
 
 ## Description
 
-Deletes any text at the cursor position between two white space characters. This command deletes white space if there is no text present at the cursor position.
+Deletes the word at the cursor, including the white space that follows the word. This command deletes white space if there is no text present at the cursor position. If text is selected, this command deletes the selection.
 
 ## How to Run
 
@@ -29,13 +29,11 @@ EEID_DELETE_WORD (4194)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SelectWord();
-document.selection.Delete(1);
+editor.ExecuteCommandByID(4194);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SelectWord
-document.selection.Delete 1
+editor.ExecuteCommandByID 4194
 ```

@@ -6,7 +6,7 @@ Deletes the selected columns or the current column.
 
 ## Description
 
-Deletes the selected columns or the current column.
+Deletes the selected columns or the current column. This command is available only in CSV mode or Binary (Hexadecimal View), and is not available if the document is read-only or narrowing is set.
 
 ## How to Run
 

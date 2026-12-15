@@ -9,6 +9,8 @@ Saves the current file using Unicode (UTF-8) encoding.
 This command saves the document with the current file name using the Unicode (UTF-8) encoding, unless the document is untitled. If the document is untitled, the **Save As** dialog box appears,
 which allows you to enter a file name to save the file as.
 
+Whether a Unicode signature (BOM) is added follows the **Add a Unicode signature (BOM)** option in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index) of the configuration properties. To choose explicitly, use the **with Signature** or **without Signature** command.
+
 ## How to Run
 
 - Default Menu: None

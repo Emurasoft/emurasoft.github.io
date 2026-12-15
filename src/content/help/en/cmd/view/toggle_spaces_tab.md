@@ -6,7 +6,7 @@ Inserts spaces instead of tabs.
 
 ## Description
 
-Inserts spaces instead of a tab character to indent when the Tab key is pressed.
+Inserts spaces instead of a tab character to indent when the Tab key is pressed. This command is unavailable if an .editorconfig file specifies `indent_style` for the document.
 
 ## How to Run
 

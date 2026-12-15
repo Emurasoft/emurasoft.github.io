@@ -6,7 +6,7 @@ Extends the selection up one line.
 
 ## Description
 
-Extends the selection up one line. If no text is selected, this command will select the line directly above the cursor position.
+Extends the selection up one line. If no text is selected, this command selects from the cursor position to the same position one line above.
 
 ## How to Run
 

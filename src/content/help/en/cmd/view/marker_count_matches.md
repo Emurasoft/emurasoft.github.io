@@ -6,7 +6,7 @@ Counts matches for all markers in the current document.
 
 ## Description
 
-Counts matches of all markers in the current document.
+Counts matches of all markers in the current document. The match counts are displayed on the markers toolbar. This command is unavailable if no markers are defined or if the document has 5,242,880 lines or more.
 
 ## How to Run
 

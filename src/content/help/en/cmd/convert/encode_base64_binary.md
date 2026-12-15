@@ -6,7 +6,7 @@ Encodes a binary file as Base64.
 
 ## Description
 
-Encodes a binary file to the Base64 encoding.
+Prompts for a file, encodes the file to the Base64 encoding, and inserts the result at the cursor position. If there is a selection, the result replaces the selection.
 
 ## How to Run
 

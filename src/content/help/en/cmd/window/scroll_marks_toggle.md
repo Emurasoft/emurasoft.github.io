@@ -6,7 +6,7 @@ Toggles markers on the vertical scroll bar.
 
 ## Description
 
-Toggles the markers on the vertical scroll bar.
+Toggles the markers on the vertical scroll bar. This command is available only in the Professional edition. The setting is saved to the current configuration.
 
 ## How to Run
 

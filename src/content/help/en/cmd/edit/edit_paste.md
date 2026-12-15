@@ -10,7 +10,7 @@ Inserts the contents of the Clipboard at the cursor position. Before this comman
 [**Copy** command](edit_copy) or the
 [**Cut** command](edit_cut) to put text on the Clipboard.
 This command uses the [**system default encoding**](../../glossary/systemdefaultencoding) if the
-**Always Paste as ANSI** check box
+**Always paste as the system default encoding** check box
 is checked on the [**General** page](../../dlg/properties/general/index) of the Properties dialog box, or Unicode if not checked.
 
 ## How to Run

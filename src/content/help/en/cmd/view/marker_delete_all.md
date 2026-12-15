@@ -6,7 +6,7 @@ Deletes all markers.
 
 ## Description
 
-Deletes all markers.
+Deletes all markers. You will be prompted to confirm before the markers are deleted. This command is unavailable if no markers are defined.
 
 ## How to Run
 

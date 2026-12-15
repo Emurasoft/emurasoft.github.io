@@ -8,6 +8,8 @@ Encodes the selected text as percent-encoding using UTF-8.
 
 Encodes the selected text to the percent-encoding using the UTF-8 encoding.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Unicode to Percent-encoding (UTF-8)**

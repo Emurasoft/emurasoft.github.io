@@ -15,7 +15,7 @@ specified.
 - [All Commands](../tools/all_commands): **Edit** \> **Advanced**
 \> **Jump**
 - Toolbar: ![Jump button](../../images/jump.webp)
-- Status Bar: None
+- Status Bar: Double-click on the line and column numbers or the file position
 - Default Keyboard Shortcut: CTRL+G
 - Default Keyboard Shortcut (Mac): ⌘L
 

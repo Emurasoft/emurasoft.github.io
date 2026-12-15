@@ -6,7 +6,7 @@ Inserts a specified recently accessed file at the cursor position (multiple item
 
 ## Description
 
-This command consists of multiple menu items, allowing you choose a recently
+This command consists of multiple menu items, allowing you to choose a recently
 accessed file to insert at the cursor position. The number of files to be
 displayed as the recent files can be set on the
 **Number of Recent**

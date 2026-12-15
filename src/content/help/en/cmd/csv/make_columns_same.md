@@ -12,7 +12,7 @@ Makes the number of columns same in a CSV document.
 
 - Default Menu: **CSV** \> **Advanced** \> **Make the Number of Columns the Same**
 - [All Commands](../tools/all_commands): **CSV** \> **Advanced** \> **Make the Number of Columns the Same**
-- Toolbar: None
+- Toolbar: ![Columns/Separators toolbar button](../../images/columns_separators.webp) \+ **Make the Number of Columns the Same**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

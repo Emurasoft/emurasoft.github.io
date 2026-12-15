@@ -6,9 +6,11 @@ Extracts matched strings into a new document.
 
 ## Description
 
-Extracts matched strings into a new document. This command will extract only one string per line if multiple strings are matched.
+Extracts matched strings into a new document. By default, only the first matched string in each line is extracted. To extract all matched strings, select **Extract all matched strings** in the [**Filter Extract Options** dialog box](../../dlg/filter_extract_options/index), which the [**Extract Options** command](filterbar_extract_options) displays.
 
 This command can also be used in Fast View mode. If the filter is still running, EmEditor waits until the filter finishes.
+
+This command works only while the Filter toolbar is displayed.
 
 ## How to Run
 

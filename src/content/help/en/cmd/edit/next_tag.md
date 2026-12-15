@@ -7,7 +7,7 @@ Moves the cursor to the matching tag.
 ## Description
 
 When the cursor is placed at a tag in an XML or XHTML document, this command will
-move the cursor to the corresponding tag. If the cursor is outside of the area bounded by the tags, it will be placed outside at the corresponding tag. If it is inside of the area about by the
+move the cursor to the corresponding tag. If the cursor is outside of the area bounded by the tags, it will be placed outside at the corresponding tag. If it is inside of the area bounded by the
 tags, it will be placed inside at the corresponding tag.
 
 ## How to Run

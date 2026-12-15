@@ -6,9 +6,7 @@ Inserts a tab character, or increases the line indent.
 
 ## Description
 
-Inserts a tab character at the cursor. If
-multiple lines are selected, this commands inserts a tab character at the
-start of each line selected.
+Inserts a tab character at the cursor. If multiple lines are selected, this command increases the line indent of the selected lines, the same as the [**Increase Line Indent** command](../convert/indent). In cell selection mode of a CSV document, this command moves the cursor to the next cell.
 
 ## How to Run
 

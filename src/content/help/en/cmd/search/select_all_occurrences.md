@@ -6,7 +6,7 @@ Selects all occurrences of the specified text.
 
 ## Description
 
-Selects all the occurrences of the specified text in the current document.
+Selects all the occurrences of the specified text in the current document. The specified text is the selected text, or the word at the cursor if no text is selected. This command is available only when multiple selections are enabled.
 
 ## How to Run
 

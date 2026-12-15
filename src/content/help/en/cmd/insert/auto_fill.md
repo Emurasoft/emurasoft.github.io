@@ -6,7 +6,7 @@ Continues a series or pattern into neighboring cells, lines, or characters.
 
 ## Description
 
-Continues a series or pattern into neighboring cells.
+Continues a series or pattern into neighboring cells, lines, or characters. Select the cells (in CSV mode) or the text to continue before running this command; the command is disabled otherwise. The [**AutoFill** dialog box](../../dlg/auto_fill/index) will be displayed, where you can specify how to fill.
 
 ## How to Run
 

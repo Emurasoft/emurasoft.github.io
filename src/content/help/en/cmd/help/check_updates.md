@@ -9,7 +9,9 @@ Checks for new versions of EmEditor by connecting to the Emurasoft server.
 Checks for available new versions of EmEditor by connecting to the Emurasoft server. An Internet connection is required for this operation. After EmEditor has finished checking for updates, you
 will be prompted to begin updates if they are available.
 
-The Update Checker is retired after March 31, 2027 (UTC). After that date, this command is unavailable.
+The Update Checker for EmEditor (MSI) is retired after March 31, 2027 (UTC). After that date, this command is unavailable.
+
+This command is not available in the Microsoft Store version. In the portable version, or if the update feature was not installed, an error message is displayed.
 
 ## How to Run
 

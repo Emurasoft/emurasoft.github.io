@@ -6,7 +6,7 @@ Copies a hyperlink to the Clipboard.
 
 ## Description
 
-Copies a hyperlink string at the cursor and pastes it to the Clipboard. After this
+Copies a hyperlink string at the cursor and copies it to the Clipboard. After this
 command, you can place the selection by moving the cursor to a
 different location and running the [**Paste** command](edit_paste).
 

@@ -6,11 +6,11 @@ Removes empty lines in the selection or the whole document.
 
 ## Description
 
-Removes empty lines in the selection or the whole document.
+Removes empty lines in the selection or the whole document. Lines that contain only spaces or tabs are not removed.
 
 ## How to Run
 
-- Default Menu: None
+- Default Menu: **Edit** \> **Advanced** \> **Remove Empty Lines**
 - [All Commands](../tools/all_commands): **Convert** \> **Remove Empty Lines**
 - Toolbar: None
 - Status Bar: None

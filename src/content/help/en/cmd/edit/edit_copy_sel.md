@@ -6,7 +6,7 @@ Copies the selection to the Clipboard.
 
 ## Description
 
-Copies the selection and pastes it to the Clipboard. After
+Copies the selection to the Clipboard. After
 this command, you can place the text by moving the cursor to a
 different location and running the [**Paste** command](edit_paste).
 

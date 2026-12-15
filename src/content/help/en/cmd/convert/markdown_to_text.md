@@ -8,6 +8,8 @@ Converts the selected text from Markdown to plain text.
 
 Converts the selected text from Markdown to plain text.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Markdown to Plain Text**

@@ -6,7 +6,7 @@ Goes to the previous bookmark in this document, or to the last bookmark if none 
 
 ## Description
 
-Goes to the previous bookmark in this document, or goes to the last bookmark in this document if not found.
+Goes to the previous bookmark in this document, or goes to the last bookmark in this document if not found. When the search wraps around, the message "Reached the beginning of the document." appears; if **Prompt when the end of the document is reached** is selected on the [**Search** page](../../dlg/customize/search/index) of the **Customize** dialog box, it appears in a prompt, and canceling the prompt stops the command without moving the cursor.
 
 ## How to Run
 

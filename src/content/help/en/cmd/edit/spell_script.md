@@ -6,7 +6,7 @@ Checks spelling in script.
 
 ## Description
 
-Checks spelling in script. Misspelled words will be underlined in red.
+Turns spell checking in script on or off for the current configuration. Misspelled words will be underlined in red. This command is available when the [**Check Spelling** command](spell_toggle) is on.
 
 ## How to Run
 

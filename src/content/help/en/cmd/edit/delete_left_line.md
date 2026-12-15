@@ -6,7 +6,7 @@ Deletes text to the left of the cursor on the current line.
 
 ## Description
 
-Deletes text from the cursor position to the beginning of the logical line.
+Deletes text from the cursor position to the beginning of the logical line. If text is selected, this command deletes text from the beginning of the logical line at the start of the selection to the end of the selection.
 
 ## How to Run
 

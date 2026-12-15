@@ -11,7 +11,7 @@ at the center of the window immediately.
 
 ## How to Run
 
-- Default Menu: None
+- Default Menu: **Window** \> **Split Horizontally**
 - [All Commands](../tools/all_commands): **Window**
 \> **Split** \> **Split Horizontally and Fix Position**
 - Toolbar: None

@@ -6,7 +6,7 @@ Inserts a vertical selection at the cursor position (or the position pointed to 
 
 ## Description
 
-Inserts the vertical selection at the cursor position (or at the pointed position on the ruler).
+Inserts a vertical selection at the cursor position (or at the pointed position on the ruler) on every line from the top to the bottom of the document, or of the narrowed range. This command is not available if the **Enable Multiple Selections** option is off, or in cell selection mode of a CSV document.
 
 ## How to Run
 

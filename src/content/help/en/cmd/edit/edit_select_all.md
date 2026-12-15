@@ -6,7 +6,7 @@ Selects all text.
 
 ## Description
 
-Selects all characters in the current document.
+Selects all characters in the current document. In the cell selection mode of a CSV document, this command selects all cells. If heading lines or heading columns are set, the first Select All leaves them out, and a second Select All selects them too.
 
 ## How to Run
 

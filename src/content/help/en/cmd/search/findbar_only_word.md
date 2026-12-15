@@ -8,6 +8,8 @@ Toggles the Match Whole Word button on the Find toolbar.
 Toggles the Match Whole Word button on the Find toolbar. When this command is toggled, searching will return results only when the whole word at the matched location matches the search term.
 (e.g., "searches" will not be returned as a match for "search")
 
+This command works only while the Find toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

@@ -8,6 +8,8 @@ Decodes the selected percent-encoded text to Unicode using the current encoding.
 
 Decodes the selected text from the percent-encoding into the equivalent Unicode text using the current encoding.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Encode/Decode** \> **Percent-encoding to Unicode (Current Encoding)**

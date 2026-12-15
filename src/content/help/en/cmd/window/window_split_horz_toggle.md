@@ -6,11 +6,11 @@ Toggles the horizontal window split.
 
 ## Description
 
-If the current window is split vertically or not split at all, this command
+If the current window is not split, this command
 will split the current window into horizontal panes, and will fix the split position
-at the center of the window immediately. If the current window is already
+at the center of the window immediately. If the current window is split only vertically, this command will add a horizontal split at the center of the window, making four panes. If the current window is already
 split horizontally, this command will remove the horizontal split from the
-current window.
+current window and keep any vertical split.
 
 ## How to Run
 

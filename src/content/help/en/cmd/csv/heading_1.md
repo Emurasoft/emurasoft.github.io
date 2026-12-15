@@ -6,7 +6,7 @@ Freezes the first line as headings.
 
 ## Description
 
-Sets the first one line headings and non-scrollable.
+Freezes the first line as column headings, so that it does not scroll.
 
 If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
 
@@ -14,7 +14,7 @@ If the Shift key is held down when this command is selected in a menu, the comma
 
 - Default Menu: **CSV** \> **Headings (Freeze Panes)** \> **Column Heading 1**
 - [All Commands](../tools/all_commands): **CSV** \> **Headings (Freeze Panes)** \> **Column Heading 1**
-- Toolbar: None
+- Toolbar: ![Heading pop-up](../../images/heading.webp) \+ **Column Heading 1**
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

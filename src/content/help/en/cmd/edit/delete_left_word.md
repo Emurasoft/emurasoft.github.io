@@ -6,9 +6,8 @@ Deletes the word to the left of the cursor.
 
 ## Description
 
-Deletes text from the cursor position to the first white space character
-encountered after the previous word in the current line.
-This command does not delete white space before a word.
+Deletes text from the cursor position to the position where the [**Word Left** command](left_word) would move the cursor.
+If text is selected, this command deletes the selection.
 
 ## How to Run
 

@@ -9,6 +9,8 @@ Extracts all filtered lines into a new document.
 
 This command can also be used in Fast View mode. If the filter is still running, EmEditor waits until the filter finishes.
 
+This command works only while the Filter toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

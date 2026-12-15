@@ -6,7 +6,7 @@ Inserts a character with a tilde by typing a, n, o, A, N or O.
 
 ## Description
 
-After selecting this command, insert a character with a tilde (ã, ñ, õ, ẽ, ũ, Ã, Ñ, Õ, Ẽ or Ũ) at the cursor by typing a, n, o, e, u, A, N, O, E or U.
+After selecting this command, insert a character with a tilde (ã, ñ, õ, ẽ, ũ, ĩ, ṽ, ỹ, Ã, Ñ, Õ, Ẽ, Ũ, Ĩ, Ṽ or Ỹ) at the cursor by typing a, n, o, e, u, i, v, y, A, N, O, E, U, I, V or Y.
 
 ## How to Run
 

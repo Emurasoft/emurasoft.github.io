@@ -6,7 +6,7 @@ Inserts numbering at the cursor position or in a vertical selection.
 
 ## Description
 
-Inserts numbering at the cursor position or vertical selection. The [**Insert Numbering** dialog box](../../dlg/insert_numbering/index)
+Inserts numbering at the cursor position, in each line of a selection, in each of multiple selections, or in the selected cells in CSV mode. The [**Insert Numbering** dialog box](../../dlg/insert_numbering/index)
 will be displayed upon executing this command, where you can specify numbers to be inserted.
 
 ## How to Run

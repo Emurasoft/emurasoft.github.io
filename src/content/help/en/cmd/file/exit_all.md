@@ -11,7 +11,7 @@ message appears to select whether you want to save the changes or not.
 
 ## How to Run
 
-- Default Menu: None
+- Default Menu: **File** \> **Close All**
 - [All Commands](../tools/all_commands): **File** \> **Close**
 \> **Close All**
 - Toolbar: ![Close All](../../images/exitall.webp)

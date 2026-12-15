@@ -6,7 +6,9 @@ Inserts a hyperlink.
 
 ## Description
 
-Inserts a hyperlink.
+Displays the [**Select Location** dialog box](../../dlg/select_location/index), and inserts a hyperlink to the specified location. If text is selected, the selected text becomes the link text.
+
+In an HTML document, this command inserts HTML tags instead of Markdown syntax. This command is not available when the document is read-only.
 
 ## How to Run
 

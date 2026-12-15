@@ -10,6 +10,8 @@ Converts all selected half-width characters to full-width characters.
 Full-width characters are typically included in Eastern Asian language
 fonts.
 
+If there is no selection, EmEditor asks whether to select the entire document.
+
 ## How to Run
 
 - Default Menu: **Convert** \> **Full-Width**
@@ -37,3 +39,7 @@ document.selection.ChangeWidth(eeWidthFullWidth | eeWidthAllTypes);
 ```vbscript
 document.selection.ChangeWidth eeWidthFullWidth Or eeWidthAllTypes
 ```
+
+## Remarks
+
+This command also applies the options saved with the **Set Options as Default** button in the [**Half-Width/Full-Width Conversion** dialog box](../../dlg/convert/index). The macro above applies only the flags it passes; to apply those options, add `eeWidthJapaneseYen`, `eeWidthKoreanWon`, `eeWidthRightSingleQuotation`, or `eeWidthRightDoubleQuotation`.

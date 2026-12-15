@@ -8,6 +8,8 @@ Refreshes the document using the current filter settings.
 
 Refreshes the document with the current filter settings.
 
+This command works only while the Filter toolbar is displayed.
+
 ## How to Run
 
 - Default Menu: None

@@ -1,4 +1,4 @@
-# Reload as Binary (Hexadecimal View)
+# Reload as Binary (Hexadecimal View) command
 
 ## Summary
 
@@ -8,7 +8,7 @@ Reloads the current file using Binary (Hexadecimal View) encoding.
 
 This command reloads the current file from the disk using the Binary (Hexadecimal View)
 encoding. If the document is changed within EmEditor, the prompt message
-"Are you sure you want to abandon changes?" appears. Selecting **Yes**
+"Are you sure you want to discard your changes?" appears. Selecting **Yes**
 will discard the changes without saving, and will reload the new contents.
 Selecting **No** will abort reloading and will allow you to continue
 editing the document.
@@ -19,7 +19,7 @@ editing the document.
 - [All Commands](../tools/all_commands): **File** \> **Reload**
 \> **Binary (Hexadecimal View)**
 - Toolbar: ![Reload button](../../images/reload.webp) (on
-the arrow) > **System Default**
+the arrow) \> **Binary (Hexadecimal View)**
 - Status Bar: (double-click on **Encodings**) \> **Binary (Hexadecimal View)**
 - Default Shortcut Key: None
 

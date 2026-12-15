@@ -2,7 +2,7 @@
 
 ## Summary
 
-Creates a new file and pastes the current selection in quotes with newline characters.
+Creates a new file and inserts the contents of the Clipboard in quotes with newline characters.
 
 ## Description
 

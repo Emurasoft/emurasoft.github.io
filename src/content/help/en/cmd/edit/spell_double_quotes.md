@@ -6,7 +6,7 @@ Checks spelling in strings enclosed in double quotation marks.
 
 ## Description
 
-Checks spelling in string enclosed by double quotation marks. Misspelled words will be underlined in red.
+Turns spell checking in strings enclosed in double quotation marks on or off for the current configuration. Misspelled words will be underlined in red. This command is available when the [**Check Spelling** command](spell_toggle) is on.
 
 ## How to Run
 

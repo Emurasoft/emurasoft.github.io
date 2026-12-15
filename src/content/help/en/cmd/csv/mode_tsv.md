@@ -6,7 +6,7 @@ Switches to TSV (tab-separated) mode.
 
 ## Description
 
-Selects the TSV (Tab-separated) mode.
+Selects the TSV (Tab-separated) mode. More precisely, this command selects the second format in the list on the [**CSV Formats** page](../../dlg/customize/csv/index) of the **Customize** dialog box, which is TSV by default.
 
 If the Shift key is held down when this command is selected in a menu, the command runs in all documents in the group. While the Shift key is held down, the menu shows "(All Documents in Group)" after the command name.
 

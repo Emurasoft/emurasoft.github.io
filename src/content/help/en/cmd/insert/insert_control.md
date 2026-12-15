@@ -6,8 +6,7 @@ Inserts a special character.
 
 ## Description
 
-Inserts a special character at the cursor. This command will display the
-[**Insert Special Character** dialog box](../../dlg/insert_special/index), where you can specify a character.
+Shows or hides the [**Insert Special Character** custom bar](../../dlg/insert_special/index), where you can search for and select a character to insert at the cursor.
 
 ## How to Run
 
