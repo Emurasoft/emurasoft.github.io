@@ -1,6 +1,6 @@
 # EE\_SET\_CELL
 
-在指定儲存格內設置文字。你能明確地發送這條消息或用 [Editor\_SetCell](../macro/editor_setcell) 內嵌函式。
+在指定儲存格內設定文字。您能明確地發送這條消息或用 [Editor\_SetCell](../macro/editor_setcell) 內嵌函式。
 
 ```cpp
 EE_SET_CELL
@@ -12,11 +12,11 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 `pGetCellInfo`
 
-指針指向 [GET\_CELL\_INFO](../structure/get_cell_info) 結構。
+指標指向 [GET\_CELL\_INFO](../structure/get_cell_info) 結構。
 
 `szString`
 
-指針指向要接收文字的緩沖區。
+指標指向要在儲存格內設定的字串。
 
 ## 返回值
 

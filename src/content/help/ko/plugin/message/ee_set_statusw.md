@@ -22,9 +22,9 @@ lParam = (LPARAM) (LPCWSTR) szStatus;
 | --- | --- |
 | STATUS\_FLAG\_NONE | 일반 색으로 메시지를 표시합니다. |
 | STATUS\_FLAG\_MESSAGE | 기본 강조 색으로 메시지를 표시합니다. |
-| STATUS\_FLAG\_WARNING | 노란색으로 메시지를 표시합니다. |
-| STATUS\_FLAG\_ERROR | 빨간색으로 메시지를 표시합니다. |
-| STATUS\_FLAG\_ERASE\_SHORTLY | 메시지를 몇 초 동안 표시한 후 지웁니다. |
+| STATUS\_FLAG\_WARNING | 노란색 배경으로 메시지를 표시합니다. |
+| STATUS\_FLAG\_ERROR | 빨간색 배경으로 메시지를 표시합니다. |
+| STATUS\_FLAG\_ERASE\_SHORTLY | 메시지를 약 1초 동안 표시한 후 지웁니다. |
 
 ## 반환 값
 

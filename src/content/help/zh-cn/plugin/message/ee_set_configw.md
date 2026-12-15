@@ -23,3 +23,7 @@ lParam = (LPARAM) (LPCWSTR) szConfigName;
 ## 返回值
 
 如果配置存在并被选择，返回 TRUE。否则，返回 FALSE。
+
+## 支持版本
+
+支持 EmEditor 3.00 或之后的版本。然而，iDoc 参数支持 EmEditor 5.00 或之后的版本。

@@ -1,6 +1,6 @@
 # EE\_GET\_SCROLL\_POS
 
-檢索滾動條的當前光標位置。您能明確地發送該消息或用
+檢索捲軸的目前游標位置。您能明確地發送該消息或用
 [Editor\_GetScrollPos](../macro/editor_getscrollpos)
 內嵌函式。
 
@@ -14,7 +14,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `pptPos`
 
-指針指向一個會接收滾動條位置的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標指向一個會接收捲軸位置的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 ## 返回值
 

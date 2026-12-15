@@ -1,6 +1,6 @@
 # EE\_FINDA
 
-Searches an ANSI string. This message is obsolete. The newer plug-in should use the EE\_FIND\_REPLACE message instead. You can send this message explicitly or use the
+Searches for an ANSI string. This message is obsolete. The newer plug-in should use the EE\_FIND\_REPLACE message instead. You can send this message explicitly or use the
 [Editor\_FindA](../macro/editor_finda) inline function.
 
 ```cpp
@@ -40,4 +40,4 @@ Specifies a string to search.
 ## Return Values
 
 Returns 1 if the searched string is found, or 0 if not found. However, if the FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, or FLAG\_FIND\_EXTRACT flag is specified, the return value is the number of the occurrences of the matched string in the document. Nevertheless, if the searched string is not found
-from the cursor position toward the specified direction, the return value is 0 even it the matched string is found in the rest of the document.
+from the cursor position toward the specified direction, the return value is 0 even if the matched string is found in the rest of the document.

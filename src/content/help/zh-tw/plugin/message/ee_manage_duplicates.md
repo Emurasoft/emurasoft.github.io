@@ -1,6 +1,6 @@
 # EE\_MANAGE\_DUPLICATES
 
-刪除或把重複行設為書籤。你可以明確地發送該消息或用 [Editor\_ManageDuplicates](../macro/editor_manageduplicates) 內嵌函式。
+刪除或把重複行設為書籤。您可以明確地發送該消息或用 [Editor\_ManageDuplicates](../macro/editor_manageduplicates) 內嵌函式。
 
 ```cpp
 EE_MANAGE_DUPLICATES
@@ -20,4 +20,4 @@ lParam = (LPARAM) (MANAGE_DUPLICATES_INFO*) pManageDuplicatesInfo;
 
 ## 版本
 
-支持 EmEditor Professional Version 16.4 或之後的版本。
+支援 EmEditor Professional Version 16.4 或之後的版本。

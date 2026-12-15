@@ -16,7 +16,7 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 `szString`
 
-指针指向要接收文本的缓冲区。
+指针指向要在单元格内设置的字符串。
 
 ## 返回值
 

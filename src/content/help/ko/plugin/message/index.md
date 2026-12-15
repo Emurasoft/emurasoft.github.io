@@ -1,6 +1,6 @@
 # 메시지
 
-|     |     |
+| 메시지 | 설명 |
 | --- | --- |
 | [EE\_ADD\_REF](ee_add_ref) | 플러그 인의 참조 수를 증가시킵니다. |
 | [EE\_AUTOFILL](ee_autofill) | CSV 문서에서 자동 채우기 또는 빠른 채우기 작업을 수행합니다. |
@@ -13,7 +13,7 @@
 | [EE\_CUSTOM\_BAR\_OPEN](ee_custom_bar_open) | 사용자 지정 바를 엽니다. |
 | [EE\_DEV\_TO\_VIEW](ee_dev_to_view) | 지정한 위치의 장치(클라이언트) 좌표를 표시 좌표로 변환합니다. |
 | [EE\_DO\_IDLE](ee_do_idle) | 도구 모음, 창 제목, 탭 등을 새로 고칩니다. |
-| [EE\_EDIT\_COLUMN](ee_edit_column) | 현재 CSV 문서의 지정한 열을 이동, 복사, 삭제 또는 결합합니다. |
+| [EE\_EDIT\_COLUMN](ee_edit_column) | 현재 CSV 문서의 지정한 열을 이동, 복사, 삭제, 결합 또는 선택합니다. |
 | [EE\_EDIT\_TEMP](ee_edit_temp) | 임시 텍스트를 새 문서로 열거나, 기존 임시 텍스트를 활성화, 저장 또는 닫습니다. |
 | [EE\_EMPTY\_UNDO\_BUFFER](ee_empty_undo_buffer) | 실행 취소 및 다시 실행 명령의 버퍼를 비웁니다. |
 | [EE\_ENUM\_CONFIG](ee_enum_config) | 사용할 수 있는 구성을 열거합니다. |
@@ -34,7 +34,7 @@
 | [EE\_GET\_ANCHOR\_POS](ee_get_anchor_pos) | 선택 영역의 시작점을 가져옵니다. |
 | [EE\_GET\_ATTR](ee_get_attr) | 지정한 위치의 구성과 특성을 가져옵니다. |
 | [EE\_GET\_CARET\_POS](ee_get_caret_pos) | 현재 커서 위치를 가져옵니다. |
-| [EE\_GET\_CELL](ee_get_cell) | 현재 셀의 유니코드 텍스트를 가져옵니다. |
+| [EE\_GET\_CELL](ee_get_cell) | 지정한 셀의 유니코드 텍스트를 가져옵니다. |
 | [EE\_GET\_CMD\_ID](ee_get_cmd_id) | 플러그 인 명령 ID를 가져옵니다. |
 | [EE\_GET\_COLOR](ee_get_color) | 지정한 부분의 텍스트 색, 배경색 및 스타일을 가져옵니다. |
 | [EE\_GET\_COLUMN](ee_get_column) | CSV 모드에서 텍스트의 열을 가져옵니다. |
@@ -85,7 +85,7 @@
 | [EE\_LOGICAL\_TO\_SERIAL](ee_logical_to_serial) | 논리 좌표를 일련 위치로 변환합니다. |
 | [EE\_LOGICAL\_TO\_VIEW](ee_logical_to_view) | 논리 좌표를 표시 좌표로 변환합니다. |
 | [EE\_MANAGE\_DUPLICATES](ee_manage_duplicates) | 중복 줄을 삭제하거나 책갈피를 설정합니다. |
-| [EE\_MATCH\_REGEX](ee_match_regex) | 문자열에서 정규식을 검색합니다. |
+| [EE\_MATCH\_REGEX](ee_match_regex) | 문자열이 지정한 정규식과 일치하는지 확인합니다. |
 | [EE\_NUMBERING](ee_numbering) | 커서 위치 또는 세로 선택 영역에 번호를 삽입합니다. |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | 출력 모음의 현재 디렉터리를 설정합니다. |
 | [EE\_OUTPUT\_PROCESS](ee_output_process) | 프로그램을 실행하고 그 출력을 출력 모음으로 리디렉션하거나, 실행 중인 프로그램에 텍스트를 보냅니다. |
@@ -139,17 +139,17 @@
 
 다음 Windows API 메시지도 지원됩니다. 일부는 완전히 지원되지 않을 수 있습니다. 메시지의 창 핸들 매개 변수로는 EmEditor의 프레임이 아닌 보기의 창 핸들을 지정하십시오. 이러한 메시지에 대한 자세한 내용은 Microsoft MSDN 라이브러리를 참조하십시오.
 
-|     |     |
+| 메시지 | 설명 |
 | --- | --- |
 | EM\_GETSEL | 현재 선택 영역의 시작 및 끝 문자 위치를 가져옵니다. |
 | EM\_SCROLLCARET | 커서가 보이도록 스크롤합니다. |
-| EM\_SETSEL | 문자 범위를 선택합니다. |
-| EM\_REPLACESEL | 현재 선택 영역을 지정한 텍스트로 바꿉니다. |
+| EM\_SETSEL | 문자 범위를 선택합니다. 문서가 읽기 전용이면 아무 작업도 하지 않습니다. |
+| EM\_REPLACESEL | 현재 선택 영역을 지정한 텍스트로 바꿉니다. 문서가 읽기 전용이면 아무 작업도 하지 않습니다. |
 | WM\_CLEAR | 현재 선택 영역을 삭제합니다. |
 | WM\_COPY | 현재 선택 영역을 클립보드에 복사합니다. |
 | WM\_CUT | 현재 선택 영역을 삭제하고 삭제한 텍스트를 클립보드에 복사합니다. |
 | WM\_GETTEXT | 문서 전체를 버퍼에 복사합니다. |
-| WM\_GETTEXTLENGTH | 종료 null 문자를 제외하고 문서 전체를 가져오는 데 필요한 버퍼 크기를 가져옵니다. |
+| WM\_GETTEXTLENGTH | 종료 null 문자를 제외하고 문서 전체를 가져오는 데 필요한 버퍼 크기를 가져옵니다. 문서가 너무 크면(536,870,911자 초과) 0을 반환합니다. |
 | WM\_PASTE | 클립보드의 현재 내용을 현재 커서 위치에 복사합니다. |
 | WM\_SETTEXT | 문서 전체를 설정합니다. |
 | WM\_UNDO | 마지막 작업을 실행 취소합니다. |

@@ -2,7 +2,7 @@
 
 Retrieves the character index of the first character of a specified line in
 EmEditor. A character index is the zero-based index of the character from the
-beginning of the edit control. You can send this message explicitly or by using
+beginning of the text. You can send this message explicitly or by using
 the [Editor\_LineIndex](../macro/editor_lineindex)
 inline function.
 

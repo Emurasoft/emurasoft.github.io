@@ -20,7 +20,7 @@ lParam = 0;
 
 결과는 `EXEC_PLUGIN_INFO` 구조체의 `nResult` 멤버에 저장됩니다. PLUGIN\_FLAG\_EXEC\_COMMAND를 지정했으면 `nResult`는 0입니다. PLUGIN\_FLAG\_USER\_MSG를 지정했으면 `nResult`의 의미는 각 플러그 인에 따라 다릅니다. PLUGIN\_FLAG\_QUERY\_STATUS를 지정했으면 `nResult`는 다음 값의 조합입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | STATUS\_ENABLED | 플러그 인이 사용 가능합니다. |
 | STATUS\_LATCHED | 플러그 인이 선택(체크)되어 있습니다. |

@@ -1,6 +1,6 @@
 # EE\_SET\_COLUMN
 
-設置一列文字。你能明確地發送這條消息或用 [Editor\_SetColumn](../macro/editor_setcolumn) 內嵌函式。
+設定一欄文字。您能明確地發送這條消息或用 [Editor\_SetColumn](../macro/editor_setcolumn) 內嵌函式。
 
 ```cpp
 EE_SET_COLUMN
@@ -12,7 +12,7 @@ lParam = (LPARAM) (COLUMN_STRUCT*) pColumnStruct;
 
 `pColumnStruct`
 
-指針指向 [COLUMN\_STRUCT](../structure/column_struct) 結構。
+指標指向 [COLUMN\_STRUCT](../structure/column_struct) 結構。
 
 ## 返回值
 

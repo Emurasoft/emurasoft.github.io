@@ -1,6 +1,6 @@
 # EE\_GET\_CONFIGA
 
-檢索所選取的配置名稱為 ANSI 字符串。您能明確地發送該消息或用 [Editor\_DocGetConfigA](../macro/editor_docgetconfiga) 內嵌函式或
+檢索所選取的組態名稱為 ANSI 字串。您能明確地發送該消息或用 [Editor\_DocGetConfigA](../macro/editor_docgetconfiga) 內嵌函式或
 [Editor\_GetConfigA](../macro/editor_getconfiga) 內嵌函式。
 
 ```cpp
@@ -13,11 +13,11 @@ lParam = (LPARAM) (LPSTR) szConfigName;
 
 `iDoc`
 
-指定目標文件的索引。應當指定一個從 1 開始的索引在 wParam 的高字處。如果 wParam 的高字處指定了 0，那么目前使用中的文件就會成為目標文件。
+指定目標文檔的索引。應當指定一個從 1 開始的索引在 wParam 的高字處。如果 wParam 的高字處指定了 0，那麼目前使用中的文檔就會成為目標文檔。
 
 `szConfigName`
 
-指定會接收配置名稱的一個緩沖區。緩沖區大小必須至少是 MAX\_CONFIG\_NAME 所標示的位元數。
+指定會接收組態名稱的一個緩衝區。緩衝區大小必須至少是 MAX\_CONFIG\_NAME 個位元組。
 
 ## 返回值
 

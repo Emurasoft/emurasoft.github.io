@@ -24,7 +24,7 @@ Pointer to the
 
 ## Return Values
 
-If `iSel` is -1, the return value is the number of selection.
+If `iSel` is -1, the return value is the number of selections.
 Otherwise, TRUE if the specified selection information is retrieved. The
 return value is FALSE if the selection is not multiple selection mode or an
 error occurs in the function.

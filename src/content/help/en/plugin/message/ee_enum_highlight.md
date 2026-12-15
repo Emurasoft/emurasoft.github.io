@@ -18,11 +18,11 @@ Specifies the size of the buffer in characters. Note that two null characters wi
 `pBuf`
 
 Specifies the pointer to the buffer to retrieve the list of highlighted strings. In this buffer, the list of highlighted strings each separated by a null character will be retrieved. Two null characters will be added at the end of the list of
-highlighted strings. If 0 is specified, pBuf can be NULL.
+highlighted strings. If `cchBuf` is 0, `pBuf` can be NULL.
 
 The first character of each string represents the color and a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | From 0 to 9 | color. Use HIGHLIGHT\_COLOR\_MASK for mask. |
 | HIGHLIGHT\_WORD | whole word only. |

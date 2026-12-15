@@ -1,6 +1,6 @@
 # EE\_INSERT\_FILEA
 
-在光標處插入指定檔案內容。檔案名用一個 ANSI 字符串指定。您能明確地發送該消息或用
+在游標處插入指定檔案內容。檔案名用一個 ANSI 字串指定。您能明確地發送該消息或用
 [Editor\_InsertFileA](../macro/editor_insertfilea) 內嵌函式。
 
 ```cpp
@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCSTR) szFileName;
 
 `pLoadFileInfo`
 
-指針指向一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空，EE\_INSERT\_FILEA 會通過屬性中預設的方式打開一個檔案。
+指標指向一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空，EE\_INSERT\_FILEA 會透過屬性中預設的方式打開一個檔案。
 
 `szFileName`
 

@@ -1,6 +1,6 @@
 # EE\_FIND\_REPLACE
 
-문자열을 검색하거나 바꿉니다. 이 메시지를 명시적으로 보내거나 [Editor\_FindReplace](../macro/editor_findreplace) or [Editor\_BatchFindReplace](../macro/editor_batchfindreplace) 인라인 함수를 사용할 수 있습니다.
+문자열을 검색하거나 바꿉니다. 이 메시지를 명시적으로 보내거나 [Editor\_FindReplace](../macro/editor_findreplace) 또는 [Editor\_BatchFindReplace](../macro/editor_batchfindreplace) 인라인 함수를 사용할 수 있습니다.
 
 ```cpp
 EE_FIND_REPLACE
@@ -20,7 +20,7 @@ lParam = (LPARAM) (FIND_REPLACE_INFO*) pFindReplaceInfo;
 
 ## 반환 값
 
-검색한 문자열을 찾으면 S\_OK를, 찾지 못하면 S\_FALSE를 반환합니다. 오류가 발생하면 반환 값은 음수 값입니다. 음수 값에는 사용자가 검색을 취소한 경우의 E\_ABORT와 심각한 오류가 발생한 경우의 E\_FAIL이 있습니다.
+검색한 문자열을 찾으면 S\_OK를, 찾지 못하면 S\_FALSE를 반환합니다. 오류가 발생하면 반환 값은 음수 값입니다. 음수 값에는 사용자가 검색을 취소한 경우의 E\_ABORT와 심각한 오류가 발생한 경우의 E\_FAIL이 있습니다. 구조체의 `cbSize` 멤버가 올바르지 않거나 FLAG\_REPLACE\_ALL 없이 일괄 바꾸기를 지정한 경우에도 E\_FAIL을 반환합니다. 지정한 플래그를 함께 사용할 수 없으면 E\_INVALIDARG를 반환합니다.
 
 ## 버전
 

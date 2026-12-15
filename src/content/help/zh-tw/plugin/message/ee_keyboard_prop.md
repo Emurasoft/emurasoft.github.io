@@ -1,6 +1,6 @@
 # EE\_KEYBOARD\_PROP
 
-顯示指定命令 ID 和配置的鍵盤屬性。您能明確地發送該消息或用
+顯示指定命令 ID 和組態的鍵盤屬性。您能明確地發送該消息或用
 [Editor\_KeyboardProp](../macro/editor_keyboardprop) 內嵌函式。
 
 ```cpp
@@ -17,8 +17,12 @@ lParam = (LPARAM)(LPCWSTR)pszConfigName;
 
 `pszConfigName`
 
-指定 EmEditor 顯示鍵盤屬性的配置。
+指定 EmEditor 顯示鍵盤屬性的組態。
 
 ## 返回值
 
-如果用戶在鍵盤屬性上選擇 OK，返回值是 TRUE。如果用戶選擇 Cancel，返回值是 FALSE。
+如果使用者在鍵盤屬性上選擇 OK，返回值是 TRUE。如果使用者選擇 Cancel，返回值是 FALSE。
+
+## 支援版本
+
+支援 EmEditor 7.00 或之後的版本。

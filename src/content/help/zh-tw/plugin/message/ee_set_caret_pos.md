@@ -1,6 +1,6 @@
 # EE\_SET\_CARET\_POS
 
-移動游標位置并且選擇性地延伸選區。您能明確地發送該消息或用 [Editor\_SetCaretPos](../macro/editor_setcaretpos) 內嵌函式或 [Editor\_SetCaretPosEx](../macro/editor_setcaretposex) 內嵌函式。
+移動游標位置並且選擇性地延伸選區。您能明確地發送該消息或用 [Editor\_SetCaretPos](../macro/editor_setcaretpos) 內嵌函式或 [Editor\_SetCaretPosEx](../macro/editor_setcaretposex) 內嵌函式。
 
 ```cpp
 EE_SET_CARET_POS
@@ -17,8 +17,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | 值 | 含義 |
 | --- | --- |
 | POS\_VIEW | 顯示坐標 |
-| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元字元計為兩個) |
-| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元字元計為一個) |
+| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元組字元計為兩個) |
+| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元組字元計為一個) |
 | POS\_CELL\_LOGICAL | CSV 儲存格單位 (邏輯坐標) |
 | POS\_CELL\_VIEW | CSV 儲存格單位 (顯示坐標) |
 | POS\_SCROLL\_DONT\_CARE | 游標位置成為捲動變得最小的地方。 |
@@ -28,16 +28,16 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `bExtend`
 
-決定是否要延伸目前的選區。如果 `bExtend` 是 TRUE，那么選區活動尾端會移動到指定位置，而定位端仍會呆在原來的位置。否則，兩端都會被移動到指定的位置。
+決定是否要延伸目前的選區。如果 `bExtend` 是 TRUE，那麼選區活動尾端會移動到指定位置，而定位端仍會留在原來的位置。否則，兩端都會被移動到指定的位置。
 
 `pptPos`
 
-指針指向一個指定游標位置的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標指向一個指定游標位置的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 ## 返回值
 
 如果成功，返回 `S_OK`。如果指定的位置無效，返回 `E_INVALIDARG`。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 4.03 或之後的版本。 然而，POS\_SCROLL\_DONT\_CARE，POS\_SCROLL\_CENTER，以及 POS\_SCROLL\_TOP 標志支持 EmEditor 6.00 或之後的版本。
+支援 EmEditor 4.03 或之後的版本。 然而，POS\_SCROLL\_DONT\_CARE，POS\_SCROLL\_CENTER，以及 POS\_SCROLL\_TOP 旗標支援 EmEditor 6.00 或之後的版本。

@@ -14,7 +14,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | OVERWRITE\_PER\_PROP | 현재 삽입/덮어쓰기 상태에 따라 삽입하거나 덮어씁니다. |
 | OVERWRITE\_INSERT | 항상 삽입하며, 기존 문자열을 덮어쓰지 않습니다. |

@@ -1,6 +1,6 @@
 # EE\_EXTRACT\_FREQUENT
 
-頻出文字列を抽出して新規文書を作成します。このメッセージを直接送るか、または [Editor\_ExtractFrequent インライン関数](../macro/editor_extractfrequent) 使うことができます。
+頻出文字列を抽出して新規文書を作成します。このメッセージを直接送るか、または [Editor\_ExtractFrequent インライン関数](../macro/editor_extractfrequent) を使うことができます。
 
 ```cpp
 EE_EXTRACT_FREQUENT

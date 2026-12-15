@@ -1,6 +1,6 @@
 # EE\_QUERY\_STATUS
 
-Queries the status of the command, whether the command is enable and whether
+Queries the status of the command, whether the command is enabled and whether
 the command is a checked status. You can send this message explicitly or by
 using the [Editor\_QueryStatus](../macro/editor_querystatus) inline function.
 

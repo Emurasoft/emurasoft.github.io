@@ -15,7 +15,7 @@ lParam = (LPARAM) (LPCSTR) szString;
 
 次の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | OVERWRITE\_PER\_PROP | プロパティで指定された方法で挿入または上書きします。 |
 | OVERWRITE\_INSERT | 常に挿入し、既存の文字列に上書きしません。 |

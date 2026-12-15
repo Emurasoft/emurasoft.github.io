@@ -1,6 +1,6 @@
 # EE\_FINDW
 
-Searches a Unicode string. This message is obsolete. The newer plug-in should use the EE\_FIND\_REPLACE message instead. You can send this message explicitly or by using
+Searches for a Unicode string. This message is obsolete. The newer plug-in should use the EE\_FIND\_REPLACE message instead. You can send this message explicitly or by using
 the [Editor\_FindW](../macro/editor_findw) inline function.
 
 ```cpp

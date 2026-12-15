@@ -15,7 +15,7 @@ lParam = 0;
 
 指定一个指针指向整数值。这个消息返回下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
 | VERSION\_FREE | EmEditor Free |

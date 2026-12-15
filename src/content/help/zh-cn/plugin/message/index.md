@@ -1,11 +1,11 @@
 # 消息
 
-|     |     |
+| 消息 | 说明 |
 | --- | --- |
 | [EE\_ADD\_REF](ee_add_ref) | 递增该插件的引用号。 |
 | [EE\_AUTOFILL](ee_autofill) | 对 CSV 文档执行自动填充或快速填充操作。 |
 | [EE\_CLIP\_HISTORY](ee_clip_history) | 控制剪贴板记录。 |
-| [EE\_COMPARE](ee_compare) | 比较两个文件。 |
+| [EE\_COMPARE](ee_compare) | 比较两个文档。 |
 | [EE\_CONVERT](ee_convert) | 转换字符。 |
 | [EE\_CONVERT\_CSV](ee_convert_csv) | 转换当前文档的 CSV 格式。 |
 | [EE\_CONVERT\_EX](ee_convert_ex) | 转换字符。 |
@@ -13,7 +13,7 @@
 | [EE\_CUSTOM\_BAR\_OPEN](ee_custom_bar_open) | 打开自定义分栏。 |
 | [EE\_DEV\_TO\_VIEW](ee_dev_to_view) | 转换指定位置的设备（客户端）坐标来显示坐标。 |
 | [EE\_DO\_IDLE](ee_do_idle) | 刷新工具栏，窗口标题，标签页及其他。 |
-| [EE\_EDIT\_COLUMN](ee_edit_column) | 移动，复制，删除，或合并当前 CSV 文档中的指定列。 |
+| [EE\_EDIT\_COLUMN](ee_edit_column) | 移动，复制，删除，合并，或选择当前 CSV 文档中的指定列。 |
 | [EE\_EDIT\_TEMP](ee_edit_temp) | 把临时文本作为一个新文档打开，或激活、保存或关闭已存在的临时文本。 |
 | [EE\_EMPTY\_UNDO\_BUFFER](ee_empty_undo_buffer) | 为撤消和重做命令清空缓冲区。 |
 | [EE\_ENUM\_CONFIG](ee_enum_config) | 列举可用的配置。 |
@@ -55,7 +55,7 @@
 | [EE\_GET\_REF](ee_get_ref) | 检索一个指定插件的引用号。 |
 | [EE\_GET\_SCROLL\_POS](ee_get_scroll_pos) | 检索滚动条的当前光标位置。 |
 | [EE\_GET\_SEL\_END](ee_get_sel_end) | 检索选区的结尾字符位置。 |
-| [EE\_GET\_SEL\_LENGTH](ee_get_sel_length) | 检索所选文本的长度。|
+| [EE\_GET\_SEL\_LENGTH](ee_get_sel_length) | 检索所选文本的长度。 |
 | [EE\_GET\_SEL\_START](ee_get_sel_start) | 检索选区的开始字符位置。 |
 | [EE\_GET\_SEL\_TEXTA](ee_get_sel_texta) | 检索被选取的 ANSI 文本。 |
 | [EE\_GET\_SEL\_TEXTW](ee_get_sel_textw) | 检索被选取的 Unicode 文本。 |
@@ -74,7 +74,7 @@
 | [EE\_INSERT\_STRINGA](ee_insert_stringa) | 把一个 ANSI 字符串插入到当前光标位置处。 |
 | [EE\_INSERT\_STRINGW](ee_insert_stringw) | 把一个 Unicode 字符串插入到当前光标位置处。 |
 | [EE\_IS\_CHAR\_HALF\_OR\_FULL](ee_is_char_half_or_full) | 决定一个指定的字符是全角还是半角。它也可以计算指定字符串的总宽度。 |
-| [EE\_JOIN](ee_join) | 按指定键列,用一个与 JOIN 操作类似的方法合并两个 CSV 文档,并创建一个新文档。 |
+| [EE\_JOIN](ee_join) | 按指定键列，用一个与 JOIN 操作类似的方法合并两个 CSV 文档，并创建一个新文档。 |
 | [EE\_KEYBOARD\_PROP](ee_keyboard_prop) | 显示指定命令 ID 和配置的键盘属性。 |
 | [EE\_LINE\_FROM\_CHAR](ee_line_from_char) | 检索包含指定字符索引（序列位置）的行的索引。 |
 | [EE\_LINE\_INDEX](ee_line_index) | 检索在 EmEditor 中一个指定行的第一个字符的字符索引。 |
@@ -85,8 +85,8 @@
 | [EE\_LOGICAL\_TO\_SERIAL](ee_logical_to_serial) | 把逻辑坐标转换为序列位置。 |
 | [EE\_LOGICAL\_TO\_VIEW](ee_logical_to_view) | 把逻辑坐标转换为显示坐标。 |
 | [EE\_MANAGE\_DUPLICATES](ee_manage_duplicates) | 删除或把重复行设为书签。 |
-| [EE\_MATCH\_REGEX](ee_match_regex) | 用正则表达式搜索一个字符串。 |
-| [EE\_NUMBERING](ee_numbering) | 在鼠标位置或垂直选择处，插入编号。 |
+| [EE\_MATCH\_REGEX](ee_match_regex) | 决定一个字符串是否与一个指定的正则表达式相匹配。 |
+| [EE\_NUMBERING](ee_numbering) | 在光标位置或垂直选择处，插入编号。 |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | 为输出栏设置当前目录。 |
 | [EE\_OUTPUT\_PROCESS](ee_output_process) | 运行程序并将其输出重定向到输出栏，或将文本发送到正在运行的程序。 |
 | [EE\_OUTPUT\_STRING](ee_output_string) | 追加一个字符串到输出栏中。 |
@@ -137,19 +137,19 @@
 
 这些常数在头文件 (plugin.h) 中被定义。
 
-同样支持下列 Windows API 消息。其中，有一些支持可能不完整，因为消息的窗口句柄参数指定的是视图的窗口句柄，而不是 EmEditor 的框架。有关这些消息的更多信息请查看微软 MSDN 资源库。
+同样支持下列 Windows API 消息。其中，有一些消息的支持可能不完整。消息的窗口句柄参数应指定视图的窗口句柄，而不是 EmEditor 框架的窗口句柄。有关这些消息的更多信息请参阅 Microsoft Learn。
 
-|     |     |
+| 消息 | 说明 |
 | --- | --- |
 | EM\_GETSEL | 检索当前选区的开始和结束字符位置。 |
 | EM\_SCROLLCARET | 滚动光标到视图。 |
-| EM\_SETSEL | 选择一个字符范围。 |
-| EM\_REPLACESEL | 用指定的文本替换当前选区。 |
+| EM\_SETSEL | 选择一个字符范围。如果文档是只读的，则不执行任何操作。 |
+| EM\_REPLACESEL | 用指定的文本替换当前选区。如果文档是只读的，则不执行任何操作。 |
 | WM\_CLEAR | 删除当前选区。 |
 | WM\_COPY | 把当前选区复制到剪贴板上。 |
 | WM\_CUT | 删除当前选区并复制被删除的文本到剪贴板上。 |
 | WM\_GETTEXT | 复制整个文档到一个缓冲区。 |
-| WM\_GETTEXTLENGTH | 检索用来检索整个文档，除了终止空字符外的缓冲区大小。 |
+| WM\_GETTEXTLENGTH | 检索用来检索整个文档，除了终止空字符外的缓冲区大小。如果文档过大（超过 536,870,911 个字符），则返回 0。 |
 | WM\_PASTE | 在当前光标位置复制当前在剪贴板上的内容。 |
 | WM\_SETTEXT | 设置整个文档。 |
 | WM\_UNDO | 撤回最后的操作。 |

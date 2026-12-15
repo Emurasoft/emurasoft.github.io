@@ -1,6 +1,6 @@
 # EE\_EDIT\_COLUMN
 
-移动，复制，删除，或合并当前 CSV 文档中的指定列。你能明确地发送该消息或用 [Editor\_EditColumn](../macro/editor_editcolumn) 内联函数。
+移动，复制，删除，合并，或选择当前 CSV 文档中的指定列。你能明确地发送该消息或用 [Editor\_EditColumn](../macro/editor_editcolumn) 内联函数。
 
 ```cpp
 EE_EDIT_COLUMN
@@ -12,7 +12,7 @@ lParam = 0;
 
 `pInfo`
 
-指定指针指向 [EDIT\_COLUMN\_INFO](../structure/edit_column_info) 结构。
+指定指针指向 [EDIT\_COLUMN\_INFO](../structure/edit_column_info) 结构。操作由该结构的标志指定，其中包括用第一个非空值合并列（COLUMN\_COALESCE）和选择列（COLUMN\_SELECT 或 COLUMN\_SELECT\_NO\_HEADINGS）。
 
 ## 返回值
 

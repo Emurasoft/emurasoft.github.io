@@ -1,7 +1,7 @@
 # EE\_INSERT\_STRINGA
 
 把一个 ANSI 字符串插入到当前光标位置处。你能明确地发送该消息或用
-[Editor\_InsertStringA 宏](../macro/editor_insertstringa)， [Editor\_InsertA 宏](../macro/editor_inserta)，或
+[Editor\_InsertStringA](../macro/editor_insertstringa)， [Editor\_InsertA](../macro/editor_inserta)，或
 [Editor\_OverwriteA](../macro/editor_overwritea) 内联函数。
 
 ```cpp
@@ -16,7 +16,7 @@ lParam = (LPARAM) (LPCSTR) szString;
 
 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | OVERWRITE\_PER\_PROP | 插入或改写取决于当前“插入/改写”状态。 |
 | OVERWRITE\_INSERT | 总是插入，不改写已存在的字符串。 |

@@ -5,7 +5,7 @@ by using the [Editor\_GetTextW](../macro/editor_gettextw) inline function.
 
 ```cpp
 EE_GET_TEXTW
-wParam = (WPARAM) (UINT) nBufferSize;
+wParam = (WPARAM) (UINT_PTR) nBufferSize;
 lParam = (LPARAM) (LPWSTR) szBuffer;
 ```
 

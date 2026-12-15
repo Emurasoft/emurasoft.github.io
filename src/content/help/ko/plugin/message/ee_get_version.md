@@ -14,7 +14,7 @@ lParam = 0;
 
 정수 값에 대한 포인터를 지정합니다. 이 메시지는 다음 값 중 하나를 반환합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
 | VERSION\_FREE | EmEditor Free |

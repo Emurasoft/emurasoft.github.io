@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPSTR) szBuffer;
 
 `nBufferSize`
 
-用字节数指定最大的字符数来复制到缓冲区，包括空字符。
+以字节数指定要复制到缓冲区的最大大小，包括空字符。
 
 `szBuffer`
 
@@ -20,4 +20,4 @@ lParam = (LPARAM) (LPSTR) szBuffer;
 
 ## 返回值
 
-如果 `nBufferSize` 为零，那返回值是用字节数表示的一个会接收文本的缓冲区的必需大小。如果 `nBufferSize` 为非零，不使用返回值。
+如果 `nBufferSize` 为零，返回值是接收文本所需的缓冲区大小（字节数）。如果 `nBufferSize` 为非零，不使用返回值。

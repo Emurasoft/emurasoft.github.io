@@ -15,7 +15,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 次の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_OPEN\_OUTPUT | アウトプット バーを開きます。 |
 | FLAG\_CLOSE\_OUTPUT | アウトプット バーを閉じます。 |

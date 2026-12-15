@@ -1,6 +1,6 @@
 # EE\_EDIT\_COLUMN
 
-Moves, copies, deletes, or combines specified columns of the current CSV document. You can send this message explicitly or use the [Editor\_EditColumn](../macro/editor_editcolumn) inline function.
+Moves, copies, deletes, combines, or selects specified columns of the current CSV document. You can send this message explicitly or use the [Editor\_EditColumn](../macro/editor_editcolumn) inline function.
 
 ```cpp
 EE_EDIT_COLUMN
@@ -12,7 +12,7 @@ lParam = 0;
 
 `pInfo`
 
-Specifies the pointer to the [EDIT\_COLUMN\_INFO](../structure/edit_column_info) structure.
+Specifies the pointer to the [EDIT\_COLUMN\_INFO](../structure/edit_column_info) structure. The flags of this structure specify the action, including combining columns using the first non-empty value (COLUMN\_COALESCE) and selecting columns (COLUMN\_SELECT or COLUMN\_SELECT\_NO\_HEADINGS).
 
 ## Return Values
 

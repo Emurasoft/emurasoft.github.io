@@ -13,13 +13,13 @@ lParam = (LPARAM) (RUN_MACRO_INFO*) pRMI;
 
 `pRMI`
 
-Pointer to the [RUN\_MACRO\_INFO](../structure/run_macro_info) 结构。
+指针指向 [RUN\_MACRO\_INFO](../structure/run_macro_info) 结构。
 
 ## 返回值
 
 返回值是下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | S\_OK | 成功。 |
 | S\_FALSE | 存在一个宏错误，如语法错误。 |

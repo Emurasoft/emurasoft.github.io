@@ -1,6 +1,6 @@
 # EE\_FIND\_IN\_FILESW
 
-Searches for an Unicode string from multiple files in the specified path. The
+Searches for a Unicode string from multiple files in the specified path. The
 list of searched files will be displayed in the current window. If the current
 document is modified, displays the prompt message box whether to save the
 changes to the current file. You can send this message explicitly or use the
@@ -10,7 +10,11 @@ changes to the current file. You can send this message explicitly or use the
 EE_FIND_IN_FILESW
 wParam = 0;
 lParam = (LPARAM) (GREP_INFO_EX*) pGrepInfo;
-or
+```
+
+Or
+
+```cpp
 EE_FIND_IN_FILESW
 wParam = (WPARAM) (BATCH_GREP_INFO*) pBatchGrepInfo;
 lParam = (LPARAM) (FIND_REPLACE_INFO*) pBatchArray;

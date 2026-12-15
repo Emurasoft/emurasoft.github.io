@@ -14,7 +14,7 @@ lParam = 0;
 
 製品タイプを取得する int 変数へのポインターを指定します。次のうちいずれかの値になります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
 | VERSION\_FREE | EmEditor Free |

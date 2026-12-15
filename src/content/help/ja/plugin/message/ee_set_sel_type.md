@@ -17,7 +17,7 @@ TRUE の場合は、選択されていなくても、選択状態の種類を設
 `nSelType`
 
 次の値の組み合わせになります。SEL\_TYPE\_NONE、SEL\_TYPE\_CHAR、SEL\_TYPE\_LINE および SEL\_TYPE\_BOX
-は同時に指定することはできません。SEL\_TYPE\_KEYBOARD のみ、他の値と組み合わせて指定できます。bNeedAlways が FALSE の場合、SEL\_TYPE\_SELECTED は使用されません。
+は同時に指定することはできません。それぞれの値は、SEL\_TYPE\_KEYBOARD または SEL\_TYPE\_KEEP と組み合わせて指定できます。bNeedAlways が FALSE の場合、SEL\_TYPE\_SELECTED は使用されません。
 
 | 値 | 説明 |
 | --- | --- |

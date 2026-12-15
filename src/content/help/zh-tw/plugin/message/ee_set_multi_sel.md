@@ -1,6 +1,6 @@
 # EE\_SET\_MULTI\_SEL
 
-當多個選取內容可用時，設定指定的選取內容的信息。你能明確地發送該消息或用
+當多個選取內容可用時，設定指定的選取內容的資訊。您能明確地發送該消息或用
 [Editor\_SetMultiSel](../macro/editor_setmultisel) 內嵌函式。
 
 ```cpp
@@ -13,13 +13,13 @@ lParam = (LPARAM) (const SEL_INFO*) pSelInfo;
 
 `iSel`
 
-將設定其信息的選取內容的索引。
+將設定其資訊的選取內容的索引。
 
 `pSelInfo`
 
-指針指向
+指標指向
 [SEL\_INFO](../structure/sel_info) 結構。
 
 ## 返回值
 
-如果檢索到指定的選取內容信息，則為 TRUE。如果選取內容不是多選模式或函數中發生錯誤，則返回值為 FALSE。
+如果設定了指定的選取內容資訊，則為 TRUE。如果選取內容不是多選模式或函式中發生錯誤，則返回值為 FALSE。

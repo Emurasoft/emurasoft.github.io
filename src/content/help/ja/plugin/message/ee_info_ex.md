@@ -1,6 +1,6 @@
 # EE\_INFO\_EX
 
-実行中の EmEditor または指定するドキュメントに関する情報を取得または設定を行います。このメッセージを直接送るか、または [Editor\_DocInfoEx インライン関数](../macro/editor_docinfoex) 使うことができます。
+実行中の EmEditor または指定するドキュメントに関する情報を取得または設定を行います。このメッセージを直接送るか、または [Editor\_DocInfoEx インライン関数](../macro/editor_docinfoex) を使うことができます。
 
 ```cpp
 EE_INFO_EX

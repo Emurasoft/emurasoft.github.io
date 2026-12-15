@@ -22,9 +22,9 @@ lParam = (LPARAM) (LPCWSTR) szStatus;
 | --- | --- |
 | STATUS\_FLAG\_NONE | 用正常颜色显示消息。 |
 | STATUS\_FLAG\_MESSAGE | 用默认高亮颜色显示消息。 |
-| STATUS\_FLAG\_WARNING | 用黄色显示消息。 |
-| STATUS\_FLAG\_ERROR | 用红色显示消息。 |
-| STATUS\_FLAG\_ERASE\_SHORTLY | 几秒钟后显示一条消息，然后将其删除。 |
+| STATUS\_FLAG\_WARNING | 用黄色背景显示消息。 |
+| STATUS\_FLAG\_ERROR | 用红色背景显示消息。 |
+| STATUS\_FLAG\_ERASE\_SHORTLY | 显示消息约一秒钟后将其清除。 |
 
 ## 返回值
 

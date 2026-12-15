@@ -1,6 +1,6 @@
 # EE\_CONVERT
 
-轉換字符。您能明確地發送該消息。
+轉換字元。您能明確地發送該消息。
 [Editor\_Convert](../macro/editor_convert) 內嵌函式則會改為發送 [EE\_CONVERT\_EX](ee_convert_ex) 消息。
 
 ```cpp
@@ -17,11 +17,11 @@ lParam = (LPARAM) (LPCWSTR) szChars;
 
 | 值 | 含義 |
 | --- | --- |
-| FLAG\_MAKE\_LOWER | 轉換為小寫字符。 |
-| FLAG\_MAKE\_UPPER | 轉換為大寫字符。 |
-| FLAG\_HAN\_TO\_ZEN | 轉換為全角字符。 |
-| FLAG\_ZEN\_TO\_HAN | 轉換為半角字符。 |
-| FLAG\_CAPITALIZE | 每一個單詞的首字母大寫。 |
+| FLAG\_MAKE\_LOWER | 轉換為小寫字元。 |
+| FLAG\_MAKE\_UPPER | 轉換為大寫字元。 |
+| FLAG\_HAN\_TO\_ZEN | 轉換為全形字元。 |
+| FLAG\_ZEN\_TO\_HAN | 轉換為半形字元。 |
+| FLAG\_CAPITALIZE | 每一個單字的首字母大寫。 |
 | FLAG\_MAKE\_LOWER\_L | 轉換為小寫字元（與地區設定相關）。 |
 | FLAG\_MAKE\_UPPER\_L | 轉換為大寫字元（與地區設定相關）。 |
 | FLAG\_CAPITALIZE\_L | 將每個單字的首字母大寫（與地區設定相關）。 |
@@ -51,9 +51,9 @@ lParam = (LPARAM) (LPCWSTR) szChars;
 | FLAG\_HTML\_TO\_MARKDOWN | 將 HTML 轉換為 Markdown。 |
 | FLAG\_MARKDOWN\_TO\_TEXT | 將 Markdown 轉換為純文字。 |
 | FLAG\_HTML\_TO\_TEXT | 將 HTML 轉換為純文字。 |
-| FLAG\_CONVERT\_SELECT\_ALL | 轉換整個文本。如果沒有設置該標志，EE\_CONVERT 僅轉換選區內的字符。 |
+| FLAG\_CONVERT\_SELECT\_ALL | 轉換整個文字。如果沒有設定該旗標，EE\_CONVERT 僅轉換選區內的字元。 |
 | FLAG\_CONVERT\_KATA | 轉換片假名。 |
-| FLAG\_CONVERT\_ALPHANUMERIC | 轉換字母和數字字符。 |
+| FLAG\_CONVERT\_ALPHANUMERIC | 轉換字母和數字字元。 |
 | FLAG\_CONVERT\_MARK | 轉換標記。 |
 | FLAG\_CONVERT\_SPACE | 轉換空白。 |
 | FLAG\_CONVERT\_KANA\_MARK | 轉換假名標記。 |

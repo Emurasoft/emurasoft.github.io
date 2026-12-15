@@ -38,7 +38,7 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_FILE\_NAME\_EX | 開いているファイル名をUnicode文字列で取得します。 | (STRING\_BUF\*)pStringBuf<br> ファイル名を取得するための [STRING\_BUF 構造体](../structure/string_buf) へのポインターを指定します。 | 使用されません。 |
 | EI\_GET\_FILE\_NAMEW | 開いているファイル名をUnicode文字列で取得します。 | (LPWSTR)szFileName<br> ファイル名を取得するバッファーへのポインターを指定します。バッファーには、NULL文字を含めてMAX\_PATH文字分を確保しておく必要があります。 | 使用されません。 |
 | EI\_SET\_FILE\_NAMEW | 現在開いているファイル名をリネームします。文書が無題の場合、ファイルを保存しないで文書のタイトルを変更します。 | (LPCWSTR)pszName<br>新しい名前を指定します。 | (HRESULT)hr<br>失敗すると負の値を返します。 |
-| EI\_IS\_PROPORTIONAL\_FONT | 表示フォントがプロポーショナル フォントかどうかを取得します。Windows XP/2003 では、常に TRUE を返します。 | 使用されません。 | (BOOL)bProportionalFont<br> プロポーショナル フォントなら TRUE を、固定幅なら FALSE を返します。 |
+| EI\_IS\_PROPORTIONAL\_FONT | 表示フォントがプロポーショナル フォントかどうかを取得します。 | 使用されません。 | (BOOL)bProportionalFont<br> プロポーショナル フォントなら TRUE を、固定幅なら FALSE を返します。 |
 | EI\_GET\_NEXT\_BOOKMARK | 次のブックマーク位置を取得します。 | (INT\_PTR)yLine<br> 検索を開始する論理行を指定します。-1 を指定すると、文書の先頭から検索を始めます。 | (INT\_PTR)yLine<br> 検索したブックマークの論理行を返します。見つからない場合は -1 を返します。 |
 | EI\_GET\_HILITE\_FIND | 検索文字列を強調表示するかどうかを取得します。 | 使用されません。 | (BOOL)bShowFindHilite |
 | EI\_SET\_HILITE\_FIND | 検索文字列を強調表示するかどうかを設定します。 | (BOOL)bShowFindHilite | 使用されません。 |
@@ -55,9 +55,9 @@ lParam = (LPARAM)lParam;
 | EI\_DOC\_TO\_ZORDER | ドキュメントのハンドルから Z オーダーに変換します。 | ドキュメントへのハンドルを指定します。 | (int)nZOrder<br> ドキュメントの 0 を基底とする Z オーダーを返します。 |
 | EI\_GET\_ACTIVE\_INDEX | アクティブなドキュメントのインデックスを取得します。 | (int)nFlag<br> FLAG\_TAB\_INDEX (0) を指定するとタブのインデックスを取得し、FLAG\_REAL\_DOC\_INDEX (1) を指定すると分割ウィンドウ内の個々の文書の中でのインデックスを取得します。 | (int)nIndex<br> ドキュメントの 0 を基底とするインデックスを返します。 |
 | EI\_SET\_ACTIVE\_INDEX | ドキュメントをアクティブにします。 | 使用されません。 | (BOOL)bSuccess<br> 成功すると TRUE を、失敗すると FALSE を返します。 |
-| EI\_GET\_FULL\_TITLEA | ドキュメントの長いタイトルを ANSI 文字列で取得します。 | (LPSTR)szＴｉｔｌｅ<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH バイトを確保しておく必要があります。 | 使用されません。 |
+| EI\_GET\_FULL\_TITLEA | ドキュメントの長いタイトルを ANSI 文字列で取得します。 | (LPSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH バイトを確保しておく必要があります。 | 使用されません。 |
 | EI\_GET\_FULL\_TITLEW | ドキュメントの長いタイトルを Unicode 文字列で取得します。 | (LPWSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | 使用されません。 |
-| EI\_GET\_SHORT\_TITLEA | ドキュメントの短いタイトルを ANSI 文字列で取得します。 | (LPSTR)szＴｉｔｌｅ<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH バイトを確保しておく必要があります。 | 使用されません。 |
+| EI\_GET\_SHORT\_TITLEA | ドキュメントの短いタイトルを ANSI 文字列で取得します。 | (LPSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH バイトを確保しておく必要があります。 | 使用されません。 |
 | EI\_GET\_SHORT\_TITLEW | ドキュメントの短いタイトルを Unicode 文字列で取得します。 | (LPWSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | 使用されません。 |
 | EI\_GET\_SAVE\_AS\_TITLEA | ドキュメントの完全パスを ANSI 文字列で取得します。無題の場合は空の文字列を取得します。 | (LPSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH バイトを確保しておく必要があります。 | 使用されません。 |
 | EI\_GET\_SAVE\_AS\_TITLEW | ドキュメントの完全パスを Unicode 文字列で取得します。無題の場合は空の文字列を取得します。 | (LPWSTR)szTitle<br> タイトルを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | 使用されません。 |
@@ -68,7 +68,7 @@ lParam = (LPARAM)lParam;
 | EI\_IS\_LARGE\_DOC | 非常に大きなファイルかどうかを取得します。 | 使用されません。 | (BOOL)bLarge<br> 非常に大きなファイルの場合は TRUE を、そうでなければ FALSE を返します。 |
 | EI\_USE\_INI | INI ファイルがレジストリの代わりに使用されているかどうかを取得します。 | 使用されません。 | (BOOL)bIni<br> INI ファイルが使用されている場合は TRUE を、レジストリが使用されている場合は FALSE を返します。 |
 | EI\_GET\_LANGUAGE | 現在選択されているユーザー インターフェイス用の言語を取得します。 | (LPWSTR)szFolder<br> 言語フォルダーを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | (UINT)nLangID<br> 現在選択されている言語 ID を返します。 |
-| EI\_COMBINE\_HISTORY | 元に戻す履歴の1つとして、次の変更を前の変更と結合するかどうかを指定します。 | (BOOL)bCombine<br> 結合する場合は TRUE を返します | 使用されません。 |
+| EI\_COMBINE\_HISTORY | 元に戻す履歴の1つとして、次の変更を前の変更と結合するかどうかを指定します。 | (BOOL)bCombine<br> 結合する場合は TRUE を指定します。 | 使用されません。 |
 | EI\_GET\_COMBINE\_HISTORY | 元に戻す履歴の1つとして、次の変更を前の変更と結合するかどうかを示すフラグを取得します。 | 使用されません。 | (BOOL)bCombine |
 | EI\_GET\_BAR\_TEXT\_COLOR | カスタム バーの文字色を取得します。 | 使用されません。 | (COLORREF)clrText<br> 文字色の RGB 値。 |
 | EI\_GET\_BAR\_BACK\_COLOR | カスタム バーの背景色を取得します。 | 使用されません。 | (COLORREF)clrBack<br> 背景色の RGB 値。 |
@@ -78,7 +78,7 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_SYNC\_SESSION | ドキュメントが比較または同期スクロールモードの場合、ドキュメントのセッションIDを取得します。 | 使用されません。 | (int)nSessionID<br> ドキュメントが比較または同期スクロールモードの場合、ドキュメントのセッションIDを返します。ドキュメントが通常モードの場合、0 を返します。 |
 | EI\_GET\_LOC\_DLL\_INSTANCE | ローカライズされたリソース DLL のインスタンスを返します。 | 使用されません。 | (HINSTANCE)hinstLoc<br>ローカライズされたリソース DLL のインスタンスを返します。 |
 | EI\_GET\_RES\_DLL\_INSTANCE | リソース DLL のインスタンスを返します。 | 使用されません。 | (HINSTANCE)hinstRes<br>リソース DLL のインスタンスを返します。 |
-| EI\_GET\_CMD\_LIST\_SIZE | 指定する複数メニュー コマンドで利用可能な項目数を返します。 | 使用されません。 | (int)nCount<br>利用可能な項目数を返します。 |
+| EI\_GET\_CMD\_LIST\_SIZE | 指定する複数メニュー コマンドで利用可能な項目数を返します。 | 複数メニュー コマンドの最初の項目のコマンド ID を指定します。 | (int)nCount<br>利用可能な項目数を返します。 |
 | EI\_GET\_DISCARD\_UNDO | EmEditor が置換、挿入、削除の速度を改善するために元に戻す情報を破棄するかどうかを示すフラグを取得します。 | 使用されません。 | (BOOL)bDiscardUndo<br>フラグを返します。 |
 | EI\_SET\_DISCARD\_UNDO | EmEditor が置換、挿入、削除の速度を改善するために元に戻す情報を破棄するかどうかを示すフラグを設定します。 | (BOOL)bDiscardUndo<br>フラグ。 | 使用されません。 |
 | EI\_GET\_HEADING\_LINES | ヘディング (非スクロール領域) の行数を取得します。 | 使用されません。 | (int)nHeadingLines |
@@ -95,9 +95,9 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_UNTITLED | 文書が無題かどうかを示すフラグを取得します。 | 使用されません。 | (BOOL)bUntitled |
 | EI\_GET\_DPI | 現在のモニターの DPI 値を取得します。 | 使用されません。 | (long)nDPI |
 | EI\_GET\_FILTER\_VISIBLE\_LINES\_ABOVE | フィルターで一致した行の上に表示する行数を取得します。 | 使用されません。 | (long)nLines |
-| EI\_SET\_FILTER\_VISIBLE\_LINES\_ABOVE | フィルターで一致した行の上に表示する行数の設定します。この値は他の文書の既定値にもなり、設定に保存されます。 | (long)nLines | 使用されません。 |
+| EI\_SET\_FILTER\_VISIBLE\_LINES\_ABOVE | フィルターで一致した行の上に表示する行数を設定します。この値は他の文書の既定値にもなり、設定に保存されます。 | (long)nLines | 使用されません。 |
 | EI\_GET\_FILTER\_VISIBLE\_LINES\_BELOW | フィルターで一致した行の下に表示する行数を取得します。 | 使用されません。 | (long)nLines |
-| EI\_SET\_FILTER\_VISIBLE\_LINES\_BELOW | フィルターで一致した行の下に表示する行数の設定します。この値は他の文書の既定値にもなり、設定に保存されます。 | (long)nLines | 使用されません。 |
+| EI\_SET\_FILTER\_VISIBLE\_LINES\_BELOW | フィルターで一致した行の下に表示する行数を設定します。この値は他の文書の既定値にもなり、設定に保存されます。 | (long)nLines | 使用されません。 |
 | EI\_GET\_DPI\_OPTIONS | モニターに関するオプションを取得します。現在のところ、DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED のみがサポートされています。DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED が設定されていると、DPI の変更に応じてウィンドウのサイズが変更されます。 | 使用されません。 | (long)nFlags |
 | EI\_SET\_DPI\_OPTIONS | モニターに関するオプションを設定します。現在のところ、DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED のみがサポートされています。DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED が設定されていると、DPI の変更に応じてウィンドウのサイズが変更されます。 | (long)nFlags | 使用されません。 |
 | EI\_GET\_REGISTERED\_NAME | \[バージョン情報\] ダイアログ ボックスに表示される、ユーザー登録されている名前を取得します。製品が登録されていない場合、空の文字列が取得されます。 | (LPWSTR)szName<br>文字列を取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_REG\_NAME 文字分を確保しておく必要があります。 | 使用されません。 |
@@ -105,10 +105,10 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_CLIENT\_RECT\_NO\_BARS | スクロール バーまたはミニマップに占有された領域を除くエディター ビューの座標を取得します。 | (RECT\*)pRect | 成功すると TRUE を、失敗すると FALSE を返します。 |
 | EI\_REFRESH\_COMMON\_SETTINGS | 共通の設定をロードし EmEditor ウィンドウを最新の情報に更新します。 | 使用されません。 | 使用されません。 |
 | EI\_GET\_NEWLINE\_CODE | 文書で使用された改行コードを取得します。 | 使用されません。 | FLAG\_CR\_AND\_LF、FLAG\_CR\_ONLY、FLAG\_LF\_ONLY、または FLAG\_NEWLINE\_MIXED を返します。 |
-| EI\_GET\_MEMORY\_SIZE | 文書で使用されている1かたまりのメモリ サイズを取得します。既定値は、\[カスタマイズ\] ダイアログ ボックスの [\[高度\] ページ](../../dlg/advanced/index) の \[メモリ サイズ\] テキスト ボックスで指定された値になります。 | 使用されません。 | メモリ サイズを返します。 |
-| EI\_SET\_MEMORY\_SIZE | 文書で使用される1かたまりのメモリ サイズを設定します。既定値は、\[カスタマイズ\] ダイアログ ボックスの [\[高度\] ページ](../../dlg/advanced/index) の \[メモリ サイズ\] テキスト ボックスで指定された値になります。 | (long)nBits<br>必要なメモリ サイズを指定します。 | 新しいメモリ サイズを返します。文書がすでにより多くのメモリ サイズを使用している場合、この値は指定されたサイズよりも大きくなることがあります。 |
+| EI\_GET\_MEMORY\_SIZE | 文書で使用されている1かたまりのメモリ サイズを取得します。既定値は、\[カスタマイズ\] ダイアログ ボックスの [\[高度\] ページ](../../dlg/advanced/index) の \[メモリ サイズ\] テキスト ボックスで指定された値になります。 | 使用されません。 | (long)nBits<br>メモリ サイズを 2 の累乗の指数で返します。たとえば、27 は 128 MB (2 の 27 乗バイト) を意味します。 |
+| EI\_SET\_MEMORY\_SIZE | 文書で使用される1かたまりのメモリ サイズを設定します。既定値は、\[カスタマイズ\] ダイアログ ボックスの [\[高度\] ページ](../../dlg/advanced/index) の \[メモリ サイズ\] テキスト ボックスで指定された値になります。 | (long)nBits<br>必要なメモリ サイズを 2 の累乗の指数で指定します。たとえば、27 は 128 MB を意味します。 | 新しいメモリ サイズを 2 の累乗の指数で返します。文書がすでにより多くのメモリ サイズを使用している場合、この値は指定されたサイズよりも大きくなることがあります。 |
 | EI\_GET\_BOOKMARK\_COUNT | 文書内のブックマークの数を取得します。 | 使用されません。 | 文書内のブックマークの数を返します。 |
-| EI\_SYNC\_NOW | EmEditorをトリガーして、今すぐ同期します。 | (UINT)nFlags<br>次の値の組み合わせを指定します。<br>SYNC\_FLAG\_SEND, SYNC\_FLAG\_RECEIVE, SYNC\_FLAG\_FORCE, and SYNC\_FLAG\_REFRESH\_UI. | 使用されません。 |
+| EI\_SYNC\_NOW | EmEditorをトリガーして、今すぐ同期します。 | (UINT)nFlags<br>次の値の組み合わせを指定します。<br>SYNC\_FLAG\_SEND, SYNC\_FLAG\_RECEIVE, SYNC\_FLAG\_FORCE, SYNC\_FLAG\_REFRESH\_UI | 使用されません。 |
 | EI\_GET\_CHAR\_TYPE | 文字のタイプを取得します。 | (LPCWSTR)pch | 文字のタイプを返します。次のタイプのいずれかを指定できます。<br>CHAR\_NULL, CHAR\_SPACE, CHAR\_MARK, CHAR\_ALPHANUMERIC, CHAR\_KANA , CHAR\_KANA\_MARK , CHAR\_DB\_SPACE, CHAR\_DB\_MARK, CHAR\_DB\_ALPHANUMERIC, CHAR\_DB\_HIRA, CHAR\_DB\_KATA, CHAR\_DB\_KANJI, CHAR\_DB\_KANA\_MARK, CHAR\_SECOND\_DB, CHAR\_HANGUL, CHAR\_DB\_HANGUL |
 | EI\_FILE\_POS\_TO\_LOGICAL | ファイル位置を論理位置に変換します。 | (FILE\_POS\_INFO\*)pFilePosInfo | 使用されません。 |
 | EI\_LOGICAL\_TO\_FILE\_POS | 論理位置をファイル位置に変換します。 | (FILE\_POS\_INFO\*)pFilePosInfo | 使用されません。 |
@@ -130,7 +130,7 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_CONFIG | 指定する設定に変更します。 | 設定の名前を指定します。 | (BOOL)bSuccess |
 | EI\_SAVE\_FILE | 文書を保存します。 | 完全パスのファイル名を指定します。 | (BOOL)bSuccess |
 | EI\_INDEX\_TO\_DOC\_REAL | ドキュメントのインデックスからハンドルに変換します。EI\_INDEX\_TO\_DOC と異なり、このコマンドは分割ウィンドウ内の個々の文書を数えます。 | ドキュメントの 0 を基底とするインデックスを指定します。 | (HEEDOC)hDoc<br>ドキュメントへのハンドルを返します。 |
-| EI\_DOC\_TO\_INDEX\_REAL | ドキュメントのハンドルからインデックスに変換します。EI\_INDEX\_TO\_DOC と異なり、このコマンドは分割ウィンドウ内の個々の文書を数えます。 | ドキュメントへのハンドルを指定します。 | (int)nIndex<br>ドキュメントの 0 を基底とするインデックスを返します。 |
+| EI\_DOC\_TO\_INDEX\_REAL | ドキュメントのハンドルからインデックスに変換します。EI\_DOC\_TO\_INDEX と異なり、このコマンドは分割ウィンドウ内の個々の文書を数えます。 | ドキュメントへのハンドルを指定します。 | (int)nIndex<br>ドキュメントの 0 を基底とするインデックスを返します。 |
 | EI\_GET\_TITLE | 現在の文書のタイトルを取得します。 | (STRING\_BUF\*)pStringBuf<br> タイトルを取得するための [STRING\_BUF 構造体](../structure/string_buf) へのポインターを指定します。0 を指定すると、戻り値は必要なバッファーのサイズになります。 | (size\_t)cch<br>lParam が 0 の場合、終端の NULL 文字を含めた、必要なバッファーのサイズを文字単位で返します。それ以外の場合は使用されません。 |
 | EI\_SET\_TITLE | 現在の文書のタイトルを設定します。タイトルには長いタイトルと短いタイトルを LF (\\n) で区切って指定することができます。 | (LPCWSTR)pszTitle<br>新しいタイトルを指定します。 | (HRESULT)hr<br>失敗すると負の値を返します。 |
 | EI\_SET\_WEB | Webブラウザーのフラグを設定します。 | (UINT)nFlags<br> FLAG\_OPEN\_WEB、FLAG\_CLOSE\_WEB、FLAG\_FOCUS\_WEB の組み合わせを指定します。 | 使用されません。 |

@@ -20,7 +20,7 @@ Pointer to the [JOIN\_INFO](../structure/join_info) structure.
 The return value
 is the number of the lines in the new document. The return value is a negative value if an error occurs. If an error occurs, the return value can be one of the following values:
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | E\_DOCUMENT\_1\_NOT\_FOUND | Cannot find the first document. |
 | E\_DOCUMENT\_2\_NOT\_FOUND | Cannot find the second document. |

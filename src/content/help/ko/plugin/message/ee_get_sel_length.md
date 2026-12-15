@@ -4,8 +4,8 @@
 
 ```cpp
 EE_GET_SEL_LENGTH
-wParam = (WPARAM) (size_t) nMaxLen
-lParam = (LPARAM)0
+wParam = (WPARAM) (size_t) nMaxLen;
+lParam = (LPARAM) 0;
 ```
 
 ## 매개 변수

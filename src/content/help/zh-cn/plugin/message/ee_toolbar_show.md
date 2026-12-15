@@ -24,4 +24,4 @@ EE_TOOLBAR_SHOW
 
 ## 支持版本
 
-Supported on EmEditor Professional Version 7.00 或之后的版本。
+支持 EmEditor Professional 7.00 或之后的版本。

@@ -17,7 +17,7 @@ lParam = 0;
 Specifies a pointer to an integer value. This message returns one of the
 following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
 | VERSION\_FREE | EmEditor Free |

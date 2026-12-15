@@ -1,6 +1,6 @@
 # EE\_LINE\_INDEX
 
-檢索在 EmEditor 中一個指定行的第一個字符的字符索引。一個字符索引是以零為初始值的編輯控件起始處的字符的索引。您能明確地發送該消息或用 [Editor\_LineIndex](../macro/editor_lineindex) 內嵌函式。
+檢索在 EmEditor 中一個指定行的第一個字元的字元索引。一個字元索引是以零為初始值的文字起始處的字元的索引。您能明確地發送該消息或用 [Editor\_LineIndex](../macro/editor_lineindex) 內嵌函式。
 
 ```cpp
 EE_LINE_INDEX
@@ -16,8 +16,8 @@ lParam = (LPARAM) (UINT_PTR) yLine;
 
 `yLine`
 
-指定從零開始的行號。-1 代表當前行 (光標所在行) 的行號。
+指定從零開始的行號。-1 代表目前行 (游標所在行) 的行號。
 
 ## 返回值
 
-返回值是在 `yLine` 參數中指定的行的字符索引。
+返回值是在 `yLine` 參數中指定的行的字元索引。

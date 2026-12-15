@@ -1,6 +1,6 @@
 # EE\_DEV\_TO\_VIEW
 
-轉換指定位置的設備 (客戶端) 坐標來顯示坐標。您能明確地發送該消息或用
+轉換指定位置的裝置 (用戶端) 坐標來顯示坐標。您能明確地發送該消息或用
 [Editor\_DevToView](../macro/editor_devtoview) 內嵌函式。
 
 ```cpp
@@ -13,11 +13,11 @@ lParam = (LPARAM) (POINT_PTR*) pptView;
 
 `pptDev`
 
-指針指向一個指定要被轉換的設備坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標指向一個指定要被轉換的裝置坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 `pptView`
 
-指針指向一個 [POINT\_PTR 結構](../structure/point_ptr) 來接收轉換后的顯示坐標。
+指標指向一個 [POINT\_PTR 結構](../structure/point_ptr) 來接收轉換後的顯示坐標。
 
 ## 返回值
 

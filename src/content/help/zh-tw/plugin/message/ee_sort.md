@@ -1,6 +1,6 @@
 # EE\_SORT
 
-排序文檔。你可以明確地發送該消息或用 [Editor\_Sort](../macro/editor_sort) 內嵌函式。
+排序文檔。您可以明確地發送該消息或用 [Editor\_Sort](../macro/editor_sort) 內嵌函式。
 
 ```cpp
 EE_SORT
@@ -20,4 +20,4 @@ lParam = (LPARAM) (SORT_INFO*) pSortInfo;
 
 ## 版本
 
-支持 EmEditor Professional Version 16.4 或之後的版本。
+支援 EmEditor Professional Version 16.4 或之後的版本。

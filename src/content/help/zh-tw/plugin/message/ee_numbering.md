@@ -1,6 +1,6 @@
 # EE\_NUMBERING
 
-在游標位置或垂直選擇處，插入編號。你能明確地發送該消息或用 [Editor\_Numbering 內嵌函式](../macro/editor_numbering)。
+在游標位置或垂直選擇處，插入編號。您能明確地發送該消息或用 [Editor\_Numbering 內嵌函式](../macro/editor_numbering)。
 
 ```cpp
 EE_NUMBERING
@@ -12,7 +12,7 @@ lParam = 0;
 
 `pNI`
 
-指定指針指向 [NUMBERING\_INFO 結構](../structure/numbering_info)。`cbSize` 成員必須為 sizeof(NUMBERING\_INFO)；否則，該消息不執行任何動作並返回零。
+指定指標指向 [NUMBERING\_INFO 結構](../structure/numbering_info)。`cbSize` 成員必須為 sizeof(NUMBERING\_INFO)；否則，該消息不執行任何動作並返回零。
 
 ## 返回值
 
@@ -20,4 +20,4 @@ lParam = 0;
 
 ## 版本
 
-支持 EmEditor Professional 19.1 或之後的版本。
+支援 EmEditor Professional 19.1 或之後的版本。

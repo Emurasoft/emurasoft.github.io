@@ -18,7 +18,7 @@ lParam = (LPARAM) (LPWSTR) szConfigName;
 
 `szConfigName`
 
-指定会接收配置名称的一个缓冲区。缓冲区大小必须至少是 MAX\_CONFIG\_NAME 的单词数。
+指定会接收配置名称的一个缓冲区。缓冲区大小必须至少是 MAX\_CONFIG\_NAME 个字符。
 
 ## 返回值
 

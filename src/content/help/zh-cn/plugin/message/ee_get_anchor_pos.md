@@ -29,3 +29,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 ## 返回值
 
 不使用返回值。
+
+## 支持版本
+
+支持 EmEditor 4.03 或之后的版本。

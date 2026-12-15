@@ -29,3 +29,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 ## 반환 값
 
 반환 값은 사용되지 않습니다.
+
+## 버전
+
+EmEditor Professional 버전 4.03 이상에서 지원됩니다.

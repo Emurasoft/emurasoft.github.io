@@ -17,7 +17,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | OVERWRITE\_PER\_PROP | Inserts or Overwrites depending on the current Insert/Overwrite status. |
 | OVERWRITE\_INSERT | Always inserts, and does not overwrite the existing string. |

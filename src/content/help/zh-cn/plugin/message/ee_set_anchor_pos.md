@@ -30,3 +30,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 ## 返回值
 
 如果成功，返回 `S_OK`。如果 `pptPos` 为 NULL 或指定的单元格位置无效，返回 `E_INVALIDARG`。
+
+## 支持版本
+
+支持 EmEditor 4.03 或之后的版本。

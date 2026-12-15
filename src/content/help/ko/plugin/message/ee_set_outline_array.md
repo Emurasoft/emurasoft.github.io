@@ -16,7 +16,7 @@ lParam = (LPARAM) (OUTLINE_ARRAY_INFO*) pOutlineArrayInfo;
 
 ## 반환 값
 
-변경이 없었으면 반환 값은 FALSE입니다. 그렇지 않으면 반환 값은 TRUE입니다.
+변경이 없었으면 반환 값은 FALSE입니다. 그렇지 않으면 반환 값은 TRUE입니다. 매우 큰 문서(EI\_IS\_LARGE\_DOC가 TRUE를 반환하는 문서)는 변경되지 않습니다.
 
 ## 버전
 

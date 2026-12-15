@@ -19,7 +19,7 @@ Pointer to an [OUTLINE\_ARRAY\_INFO](../structure/outline_array_info) structure.
 ## Return Values
 
 The return value is FALSE if there was no change. Otherwise, the return
-value is TRUE.
+value is TRUE. Very large documents (EI\_IS\_LARGE\_DOC returns TRUE) are not changed.
 
 ## Version
 

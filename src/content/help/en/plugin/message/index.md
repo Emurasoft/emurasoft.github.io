@@ -1,6 +1,6 @@
 # Messages
 
-|     |     |
+| Message | Description |
 | --- | --- |
 | [EE\_ADD\_REF](ee_add_ref) | Increments the reference number of the plug-in. |
 | [EE\_AUTOFILL](ee_autofill) | Performs the AutoFill or Flash Fill action on the CSV document. |
@@ -13,7 +13,7 @@
 | [EE\_CUSTOM\_BAR\_OPEN](ee_custom_bar_open) | Opens a custom bar. |
 | [EE\_DEV\_TO\_VIEW](ee_dev_to_view) | Converts the device (client) coordinates of a specified position to the display coordinates. |
 | [EE\_DO\_IDLE](ee_do_idle) | Refreshes the toolbar, the window title, the tab, and others. |
-| [EE\_EDIT\_COLUMN](ee_edit_column) | Moves, copies, deletes, or combines specified columns of the current CSV document. |
+| [EE\_EDIT\_COLUMN](ee_edit_column) | Moves, copies, deletes, combines, or selects specified columns of the current CSV document. |
 | [EE\_EDIT\_TEMP](ee_edit_temp) | Opens temporary text as a new document, or activates, saves, or closes the existing temporary text. |
 | [EE\_EMPTY\_UNDO\_BUFFER](ee_empty_undo_buffer) | Empties the buffer for the Undo and Redo commands. |
 | [EE\_ENUM\_CONFIG](ee_enum_config) | Enumerates available configurations. |
@@ -23,7 +23,7 @@
 | [EE\_EXTRACT\_FREQUENT](ee_extract_frequent) | Extracts frequently used strings into a new document. |
 | [EE\_FILTER](ee_filter) | Filters the document with the specified string and settings. |
 | [EE\_FINDA](ee_finda) | Searches for an ANSI string. |
-| [EE\_FINDW](ee_findw) | Searches for an Unicode string. |
+| [EE\_FINDW](ee_findw) | Searches for a Unicode string. |
 | [EE\_FIND\_IN\_FILESA](ee_find_in_filesa) | Searches for an ANSI string from multiple files in the specified path. |
 | [EE\_FIND\_IN\_FILESW](ee_find_in_filesw) | Searches for a Unicode string from multiple files in the specified path. |
 | [EE\_FIND\_REGEX](ee_find_regex) | Searches a string for a regular expression. |
@@ -34,7 +34,7 @@
 | [EE\_GET\_ANCHOR\_POS](ee_get_anchor_pos) | Retrieves the origin point of the selection. |
 | [EE\_GET\_ATTR](ee_get_attr) | Retrieves the configurations and attributes at the specified position. |
 | [EE\_GET\_CARET\_POS](ee_get_caret_pos) | Retrieves the current cursor position. |
-| [EE\_GET\_CELL](ee_get_cell) | Retrieves the Unicode text on the current cell. |
+| [EE\_GET\_CELL](ee_get_cell) | Retrieves the Unicode text on the specified cell. |
 | [EE\_GET\_CMD\_ID](ee_get_cmd_id) | Obtains the Plug-in command ID. |
 | [EE\_GET\_COLOR](ee_get_color) | Retrieves the text and background colors and style for the specified part. |
 | [EE\_GET\_COLUMN](ee_get_column) | Retrieves a column of text in CSV mode. |
@@ -78,14 +78,14 @@
 | [EE\_KEYBOARD\_PROP](ee_keyboard_prop) | Displays the Keyboard Properties for the specified command ID and configuration. |
 | [EE\_LINE\_FROM\_CHAR](ee_line_from_char) | Retrieves the index of the line that contains the specified character index (the serial position). |
 | [EE\_LINE\_INDEX](ee_line_index) | Retrieves the character index of the first character of a specified line in EmEditor. |
-| [EE\_LOAD\_CONFIGA](ee_load_configa) | Reloads a configuration of which name is specified by an ANSI string. |
-| [EE\_LOAD\_CONFIGW](ee_load_configw) | Reloads a configuration of which name is specified by a Unicode string. |
+| [EE\_LOAD\_CONFIGA](ee_load_configa) | Reloads a configuration whose name is specified by an ANSI string. |
+| [EE\_LOAD\_CONFIGW](ee_load_configw) | Reloads a configuration whose name is specified by a Unicode string. |
 | [EE\_LOAD\_FILEA](ee_load_filea) | Loads a specified file into EmEditor (ANSI). |
 | [EE\_LOAD\_FILEW](ee_load_filew) | Loads a specified file into EmEditor (Unicode). |
 | [EE\_LOGICAL\_TO\_SERIAL](ee_logical_to_serial) | Converts the logical coordinates to the serial position. |
 | [EE\_LOGICAL\_TO\_VIEW](ee_logical_to_view) | Converts the logical coordinates to the display coordinates. |
 | [EE\_MANAGE\_DUPLICATES](ee_manage_duplicates) | Deletes or bookmarks duplicate lines. |
-| [EE\_MATCH\_REGEX](ee_match_regex) | Searches a string for a regular expression. |
+| [EE\_MATCH\_REGEX](ee_match_regex) | Determines whether a string matches a specified regular expression. |
 | [EE\_NUMBERING](ee_numbering) | Inserts numbering at the cursor position or vertical selection. |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | Sets the current directory for the Output Bar. |
 | [EE\_OUTPUT\_PROCESS](ee_output_process) | Runs a program and redirects its output to the Output Bar, or sends text to the running program. |
@@ -102,9 +102,9 @@
 | [EE\_REPLACE\_IN\_FILESA](ee_replace_in_filesa) | Replaces an ANSI string in multiple files in the specified path. |
 | [EE\_REPLACE\_IN\_FILESW](ee_replace_in_filesw) | Replaces a Unicode string in multiple files in the specified path. |
 | [EE\_REPLACEA](ee_replacea) | Replaces an ANSI string. |
-| [EE\_REPLACEW](ee_replacew) | Replaces an Unicode string. |
+| [EE\_REPLACEW](ee_replacew) | Replaces a Unicode string. |
 | [EE\_RUN\_MACRO](ee_run_macro) | Runs a macro. |
-| [EE\_SAVE\_FILEA](ee_save_filea) | Saves the text to a specified file(ANSI). |
+| [EE\_SAVE\_FILEA](ee_save_filea) | Saves the text to a specified file (ANSI). |
 | [EE\_SAVE\_FILEW](ee_save_filew) | Saves the text to a specified file(Unicode). |
 | [EE\_SERIAL\_TO\_LOGICAL](ee_serial_to_logical) | Converts the serial position to the logical coordinates. |
 | [EE\_SET\_ANCHOR\_POS](ee_set_anchor_pos) | Sets the origin point of the selection. |
@@ -131,32 +131,32 @@
 | [EE\_TOOLBAR\_OPEN](ee_toolbar_open) | Opens a custom toolbar. |
 | [EE\_TOOLBAR\_SHOW](ee_toolbar_show) | Shows or hides a custom toolbar. |
 | [EE\_UNPIVOT](ee_unpivot) | Converts columns into rows by flattening the CSV data. |
-| [EE\_UPDATE\_TOOLBAR](ee_update_toolbar) | Updates a button status in a toolbar. |
+| [EE\_UPDATE\_TOOLBAR](ee_update_toolbar) | Updates the button status in the toolbars. |
 | [EE\_VIEW\_TO\_DEV](ee_view_to_dev) | Converts the display coordinates of a specified position to the device (client) coordinates. |
 | [EE\_VIEW\_TO\_LOGICAL](ee_view_to_logical) | Converts the display coordinates of a specified position to the logical coordinates. |
 
-These constants are defined at the
+These constants are defined in the
 header file (plugin.h).
 
-The following Windows API messages are also supported. Some of their supports
+The following Windows API messages are also supported. Support for some of them
 may not be complete. As the window handle parameter for the message, specify the
-window handle of the view, not frame of EmEditor. See Microsoft MSDN library for
+window handle of the view, not the frame of EmEditor. See Microsoft Learn for
 more information on these messages.
 
-|     |     |
+| Message | Description |
 | --- | --- |
 | EM\_GETSEL | Retrieves the starting and ending character positions of the current selection. |
 | EM\_SCROLLCARET | Scrolls the cursor into view. |
-| EM\_SETSEL | Selects a range of characters. |
-| EM\_REPLACESEL | Replaces the current selection with the specified text. |
+| EM\_SETSEL | Selects a range of characters. Does nothing if the document is read-only. |
+| EM\_REPLACESEL | Replaces the current selection with the specified text. Does nothing if the document is read-only. |
 | WM\_CLEAR | Deletes the current selection. |
 | WM\_COPY | Copies the current selection to the Clipboard. |
-| WM\_CUT | Deletes the current selection and copy the deleted text to the Clipboard. |
+| WM\_CUT | Deletes the current selection and copies the deleted text to the Clipboard. |
 | WM\_GETTEXT | Copies the entire document into a buffer. |
-| WM\_GETTEXTLENGTH | Retrieves the size of buffer needed to retrieve the entire document excluding a terminating null character. |
+| WM\_GETTEXTLENGTH | Retrieves the size of buffer needed to retrieve the entire document excluding a terminating null character. Returns 0 if the document is too large (more than 536,870,911 characters). |
 | WM\_PASTE | Copies the current content of the clipboard at the current cursor position. |
 | WM\_SETTEXT | Sets the entire document. |
-| WM\_UNDO | Undo the last operation. |
+| WM\_UNDO | Undoes the last operation. |
 
 ```{toctree}
 :maxdepth: 1

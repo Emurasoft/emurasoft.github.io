@@ -20,7 +20,7 @@ lParam = (LPARAM) (LPWSTR) pBuf;
 
 每一个字符串的第一个字符代表颜色和下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | 从 0 到 9 | 颜色。用 HIGHLIGHT\_COLOR\_MASK 作为掩码。 |
 | HIGHLIGHT\_WORD | 全词匹配时高亮。 |

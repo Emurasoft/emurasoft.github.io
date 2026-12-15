@@ -1,6 +1,6 @@
 # EE\_REPLACEA
 
-替换一个 ANSI 字符串。你能明确地发送该消息或用
+替换一个 ANSI 字符串。该消息已过时。较新的插件应改用 EE\_FIND\_REPLACE 消息。你能明确地发送该消息或用
 [Editor\_ReplaceA](../macro/editor_replacea) 内联函数。
 
 ```cpp

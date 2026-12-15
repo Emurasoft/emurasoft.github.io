@@ -25,3 +25,7 @@ lParam = (LPARAM) (LPSTR) szFileName;
 ## 반환 값
 
 성공하면 반환 값은 0이 아닌 값입니다. 성공하지 못하면 반환 값은 0입니다.
+
+## 버전
+
+EmEditor Professional 버전 3.00 이상에서 지원됩니다. 단, iDoc 매개 변수는 버전 5.00 이상에서 지원됩니다.

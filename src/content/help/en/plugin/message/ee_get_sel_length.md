@@ -5,8 +5,8 @@ Retrieves the length of the selected text. You can send this message explicitly 
 
 ```cpp
 EE_GET_SEL_LENGTH
-wParam = (WPARAM) (size_t) nMaxLen
-lParam = (LPARAM)0
+wParam = (WPARAM) (size_t) nMaxLen;
+lParam = (LPARAM) 0;
 ```
 
 ## Parameters

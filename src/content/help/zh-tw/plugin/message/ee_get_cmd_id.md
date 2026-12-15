@@ -13,8 +13,8 @@ lParam = (LPARAM) (HINSTANCE) hInstance
 
 `hInstance`
 
-指定外掛程式的實例句柄。
+指定外掛程式的執行個體控制代碼。
 
 ## 返回值
 
-返回命令 ID 來運行該外掛程式。
+返回命令 ID 來執行該外掛程式。

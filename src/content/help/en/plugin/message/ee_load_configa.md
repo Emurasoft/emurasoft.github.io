@@ -1,6 +1,6 @@
 # EE\_LOAD\_CONFIGA
 
-Reloads a configuration of which name is specified by an ANSI string. You can
+Reloads a configuration whose name is specified by an ANSI string. You can
 send this message explicitly or use the
 [Editor\_LoadConfigA](../macro/editor_loadconfiga)
 inline function.

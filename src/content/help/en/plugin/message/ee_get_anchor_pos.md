@@ -31,3 +31,7 @@ selection.
 ## Return Values
 
 The return value is not used.
+
+## Version
+
+Supported on EmEditor Professional Version 4.03 or later.

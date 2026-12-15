@@ -2,7 +2,7 @@
 
 Inserts an ANSI string into the current cursor position. You can send this
 message explicitly or use the
-[Editor\_InsertStringA macro](../macro/editor_insertstringa), [Editor\_InsertA macro](../macro/editor_inserta), or
+[Editor\_InsertStringA](../macro/editor_insertstringa), [Editor\_InsertA](../macro/editor_inserta), or
 [Editor\_OverwriteA](../macro/editor_overwritea) inline function.
 
 ```cpp
@@ -17,7 +17,7 @@ lParam = (LPARAM) (LPCSTR) szString;
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | OVERWRITE\_PER\_PROP | Inserts or Overwrites depending on the current Insert/Overwrite status. |
 | OVERWRITE\_INSERT | Always inserts, and does not overwrite the existing string. |

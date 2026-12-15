@@ -1,6 +1,6 @@
 # EE\_RELEASE
 
-プラグインの参照数1つ減少させます。このメッセージを直接送るか、または [Editor\_Release インライン関数](../macro/editor_release) を使うことができます。
+プラグインの参照数を1つ減少させます。このメッセージを直接送るか、または [Editor\_Release インライン関数](../macro/editor_release) を使うことができます。
 
 ```cpp
 EE_RELEASE

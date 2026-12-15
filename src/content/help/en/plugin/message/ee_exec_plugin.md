@@ -21,7 +21,7 @@ If the plug-in was executed, the return value is S\_OK. If the plug-in cannot be
 
 The result is stored in the `nResult` member of the `EXEC_PLUGIN_INFO` structure. If PLUGIN\_FLAG\_EXEC\_COMMAND is specified, `nResult` is 0. If PLUGIN\_FLAG\_USER\_MSG is specified, the meaning of `nResult` depends on each plug-in. If PLUGIN\_FLAG\_QUERY\_STATUS is specified, `nResult` is a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | STATUS\_ENABLED | The plug-in is enabled. |
 | STATUS\_LATCHED | The plug-in is checked. |

@@ -18,13 +18,13 @@ lParam = (LPARAM) (LPCWSTR) szStatus;
 
 次の値の組み合わせを指定します。
 
-| Value | Meaning |
+| 値 | 説明 |
 | --- | --- |
 | STATUS\_FLAG\_NONE | メッセージを通常の色で表示します。 |
 | STATUS\_FLAG\_MESSAGE | メッセージを既定の強調色で表示します。 |
-| STATUS\_FLAG\_WARNING | メッセージを黄色で表示します。 |
-| STATUS\_FLAG\_ERROR | メッセージを赤色で表示します。 |
-| STATUS\_FLAG\_ERASE\_SHORTLY | メッセージを数秒間表示して消去します。 |
+| STATUS\_FLAG\_WARNING | メッセージを黄色の背景で表示します。 |
+| STATUS\_FLAG\_ERROR | メッセージを赤色の背景で表示します。 |
+| STATUS\_FLAG\_ERASE\_SHORTLY | メッセージを約 1 秒間表示して消去します。 |
 
 ## 戻り値
 

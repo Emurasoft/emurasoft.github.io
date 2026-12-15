@@ -1,6 +1,6 @@
 # EE\_EDIT\_COLUMN
 
-移動，復制，刪除，或合併目前的 CSV 文檔中的指定欄。你能明確地發送該消息或用 [Editor\_EditColumn](../macro/editor_editcolumn) 內嵌函式。
+移動，複製，刪除，合併，或選擇目前的 CSV 文檔中的指定欄。您能明確地發送該消息或用 [Editor\_EditColumn](../macro/editor_editcolumn) 內嵌函式。
 
 ```cpp
 EE_EDIT_COLUMN
@@ -12,7 +12,7 @@ lParam = 0;
 
 `pInfo`
 
-指定指針指向 [EDIT\_COLUMN\_INFO](../structure/edit_column_info) 結構。
+指定指標指向 [EDIT\_COLUMN\_INFO](../structure/edit_column_info) 結構。操作由該結構的旗標指定，其中包括用第一個非空值合併欄 (COLUMN\_COALESCE) 和選擇欄 (COLUMN\_SELECT 或 COLUMN\_SELECT\_NO\_HEADINGS)。
 
 ## 返回值
 
@@ -20,4 +20,4 @@ lParam = 0;
 
 ## 版本
 
-支持 EmEditor Professional 19.7 或之後的版本。
+支援 EmEditor Professional 19.7 或之後的版本。

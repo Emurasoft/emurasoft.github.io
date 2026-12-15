@@ -32,3 +32,7 @@ Specifies a full path file name in bytes. If this parameter is NULL, the user is
 
 If it is succeeded, the return value is nonzero. If it isn't succeeded, the
 return value is zero.
+
+## Version
+
+Supported on EmEditor Professional Version 3.00 or later. However, the iDoc parameter is supported on Version 5.00 or later.

@@ -19,7 +19,7 @@ Pointer to the [RUN\_MACRO\_INFO](../structure/run_macro_info) structure.
 
 The return value is one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | S\_OK | Success. |
 | S\_FALSE | A macro error like a syntax error occurred. |

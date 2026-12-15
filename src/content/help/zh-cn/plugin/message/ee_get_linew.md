@@ -21,4 +21,4 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 ## 返回值
 
-如果 _pGetLineInfo->cch_ 为零，必须要有返回值字节数来表示接收文本的缓冲区。如果 _pGetLineInfo->cch_ 非零，不使用返回值。
+如果 _pGetLineInfo->cch_ 为零，返回值是接收文本所需的缓冲区大小（字符数）。如果 _pGetLineInfo->cch_ 非零，不使用返回值。

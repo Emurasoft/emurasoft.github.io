@@ -29,3 +29,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 ## 반환 값
 
 성공하면 `S_OK`를 반환합니다. `pptPos`가 NULL이거나 지정한 셀 위치가 올바르지 않으면 `E_INVALIDARG`를 반환합니다.
+
+## 버전
+
+EmEditor Professional 버전 4.03 이상에서 지원됩니다.

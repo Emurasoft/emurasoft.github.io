@@ -105,8 +105,8 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_CLIENT\_RECT\_NO\_BARS | 스크롤 막대와 미니맵이 차지하는 영역을 제외한 편집기 보기의 좌표를 가져옵니다. | (RECT\*)pRect | 성공하면 TRUE를, 실패하면 FALSE를 반환합니다. |
 | EI\_REFRESH\_COMMON\_SETTINGS | 공통 설정을 로드하고 EmEditor 창을 새로 고칩니다. | 사용되지 않습니다. | 사용되지 않습니다. |
 | EI\_GET\_NEWLINE\_CODE | 문서에서 사용하는 개행 문자 코드를 가져옵니다. | 사용되지 않습니다. | FLAG\_CR\_AND\_LF, FLAG\_CR\_ONLY, FLAG\_LF\_ONLY 또는 FLAG\_NEWLINE\_MIXED를 반환합니다. |
-| EI\_GET\_MEMORY\_SIZE | 문서에서 사용하는 메모리 사이즈를 가져옵니다. 기본값은 **사용자 지정** 대화 상자의 [**고급** 페이지](../../dlg/customize/advanced/index)에 있는 **메모리 사이즈** 텍스트 상자에서 지정할 수 있습니다. | 사용되지 않습니다. | 메모리 사이즈를 반환합니다. |
-| EI\_SET\_MEMORY\_SIZE | 문서에서 사용하는 메모리 사이즈를 설정합니다. 기본값은 **사용자 지정** 대화 상자의 [**고급** 페이지](../../dlg/customize/advanced/index)에 있는 **메모리 사이즈** 텍스트 상자에서 지정할 수 있습니다. | (long)nBits<br>필요한 메모리 사이즈를 지정합니다. | 새 메모리 사이즈를 반환합니다. 문서가 이미 지정한 크기보다 큰 메모리 사이즈를 사용하고 있으면 이 값은 지정한 크기보다 커질 수 있습니다. |
+| EI\_GET\_MEMORY\_SIZE | 문서에서 사용하는 메모리 사이즈를 가져옵니다. 기본값은 **사용자 지정** 대화 상자의 [**고급** 페이지](../../dlg/customize/advanced/index)에 있는 **메모리 사이즈** 텍스트 상자에서 지정할 수 있습니다. | 사용되지 않습니다. | (long)nBits<br>메모리 사이즈를 2의 거듭제곱 지수로 반환합니다. 예를 들어 27은 128 MB(2의 27제곱 바이트)를 의미합니다. |
+| EI\_SET\_MEMORY\_SIZE | 문서에서 사용하는 메모리 사이즈를 설정합니다. 기본값은 **사용자 지정** 대화 상자의 [**고급** 페이지](../../dlg/customize/advanced/index)에 있는 **메모리 사이즈** 텍스트 상자에서 지정할 수 있습니다. | (long)nBits<br>필요한 메모리 사이즈를 2의 거듭제곱 지수로 지정합니다. 예를 들어 27은 128 MB를 의미합니다. | 새 메모리 사이즈를 2의 거듭제곱 지수로 반환합니다. 문서가 이미 지정한 크기보다 큰 메모리 사이즈를 사용하고 있으면 이 값은 지정한 크기보다 커질 수 있습니다. |
 | EI\_GET\_BOOKMARK\_COUNT | 문서의 책갈피 수를 가져옵니다. | 사용되지 않습니다. | 문서의 책갈피 수를 반환합니다. |
 | EI\_SYNC\_NOW | EmEditor가 지금 동기화하도록 합니다. | (UINT)nFlags<br>SYNC\_FLAG\_SEND, SYNC\_FLAG\_RECEIVE, SYNC\_FLAG\_FORCE, SYNC\_FLAG\_REFRESH\_UI의 조합을 지정할 수 있습니다. | 사용되지 않습니다. |
 | EI\_GET\_CHAR\_TYPE | 문자의 유형을 가져옵니다. | (LPCWSTR)pch | 문자의 유형을 반환합니다. 다음 유형 중 하나일 수 있습니다:<br>CHAR\_NULL, CHAR\_SPACE, CHAR\_MARK, CHAR\_ALPHANUMERIC, CHAR\_KANA , CHAR\_KANA\_MARK , CHAR\_DB\_SPACE, CHAR\_DB\_MARK, CHAR\_DB\_ALPHANUMERIC, CHAR\_DB\_HIRA, CHAR\_DB\_KATA, CHAR\_DB\_KANJI, CHAR\_DB\_KANA\_MARK, CHAR\_SECOND\_DB, CHAR\_HANGUL, CHAR\_DB\_HANGUL. |
@@ -130,7 +130,7 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_CONFIG | 지정한 구성으로 변경합니다. | 구성 이름을 지정합니다. | (BOOL)bSuccess |
 | EI\_SAVE\_FILE | 문서를 저장합니다. | 전체 경로 파일 이름을 지정합니다. | (BOOL)bSuccess |
 | EI\_INDEX\_TO\_DOC\_REAL | 문서 인덱스를 문서 핸들로 변환합니다. EI\_INDEX\_TO\_DOC과 달리 이 명령은 분할된 창의 개별 문서를 각각 셉니다. | 문서의 0부터 시작하는 인덱스를 지정합니다. | (HEEDOC)hDoc<br>문서의 핸들을 반환합니다. |
-| EI\_DOC\_TO\_INDEX\_REAL | 문서 핸들을 문서 인덱스로 변환합니다. EI\_INDEX\_TO\_DOC과 달리 이 명령은 분할된 창의 개별 문서를 각각 셉니다. | 문서의 핸들을 지정합니다. | (int)nIndex<br>문서의 0부터 시작하는 인덱스를 반환합니다. |
+| EI\_DOC\_TO\_INDEX\_REAL | 문서 핸들을 문서 인덱스로 변환합니다. EI\_DOC\_TO\_INDEX과 달리 이 명령은 분할된 창의 개별 문서를 각각 셉니다. | 문서의 핸들을 지정합니다. | (int)nIndex<br>문서의 0부터 시작하는 인덱스를 반환합니다. |
 | EI\_GET\_TITLE | 현재 문서의 제목을 가져옵니다. | (STRING\_BUF\*)pStringBuf<br> 제목을 받을 [STRING\_BUF](../structure/string_buf) 구조체에 대한 포인터를 지정합니다. 0이면 반환 값은 필요한 버퍼 크기입니다. | (size\_t)cch<br>lParam이 0이면 종료 NULL 문자를 포함하여 필요한 버퍼 크기를 문자 단위로 반환합니다. 그 밖의 경우에는 사용되지 않습니다. |
 | EI\_SET\_TITLE | 현재 문서의 제목을 설정합니다. 제목에는 줄 바꿈 문자(\\n)로 구분된 긴 제목과 짧은 제목을 포함할 수 있습니다. | (LPCWSTR)pszTitle<br> 새 제목을 지정합니다. | (HRESULT)hr<br>실패하면 음수 값을 반환합니다. |
 | EI\_SET\_WEB | 웹 브라우저의 플래그를 설정합니다. | (UINT)nFlags<br> FLAG\_OPEN\_WEB, FLAG\_CLOSE\_WEB, FLAG\_FOCUS\_WEB의 조합을 지정합니다. | 사용되지 않습니다. |

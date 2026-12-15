@@ -17,12 +17,12 @@ Specifies a logical line.
 
 `nLevel`
 
-Specifies an outline level.
+Specifies an outline level. The maximum level is 63. If a larger value is specified, 63 is used.
 
 ## Return Values
 
 The return value is the old outline level for the specified logical line.
-If an error occurs, the return value will be -1.
+If an error occurs, the return value will be -1. An error also occurs if the document is very large (EI\_IS\_LARGE\_DOC returns TRUE).
 
 ## Version
 

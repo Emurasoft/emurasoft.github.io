@@ -20,7 +20,7 @@ lParam = 0;
 
 结果存储在 `EXEC_PLUGIN_INFO` 结构的 `nResult` 成员中。如果指定的是 PLUGIN\_FLAG\_EXEC\_COMMAND，`nResult` 为 0。如果指定 PLUGIN\_FLAG\_USER\_MSG，`nResult` 的含义取决于插件。如果指定 PLUGIN\_FLAG\_QUERY\_STATUS，`nResult` 则会是下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | STATUS\_ENABLED | 启用插件。 |
 | STATUS\_LATCHED | 勾选插件。 |

@@ -16,7 +16,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | OVERWRITE\_PER\_PROP | 插入或改写取决于当前“插入/改写”状态。 |
 | OVERWRITE\_INSERT | 总是插入，不改写已存在的字符串。 |

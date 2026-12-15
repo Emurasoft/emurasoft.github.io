@@ -16,9 +16,9 @@ lParam = (LPARAM) nSelType;
 
 `nSelType`
 
-다음 값의 조합을 지정할 수 있습니다. 단, SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX는 서로 조합할 수 없습니다. SEL\_TYPE\_KEYBOARD만 SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE 또는 SEL\_TYPE\_BOX와 조합할 수 있습니다.
+다음 값의 조합을 지정할 수 있습니다. 단, SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX는 서로 조합할 수 없습니다. 각 값은 SEL\_TYPE\_KEYBOARD 또는 SEL\_TYPE\_KEEP과 조합할 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | SEL\_TYPE\_NONE | 선택되지 않음. |
 | SEL\_TYPE\_CHAR | 스트림 선택 모드. |

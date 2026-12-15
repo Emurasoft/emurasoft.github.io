@@ -16,10 +16,9 @@ lParam = (LPARAM) nSelType;
 
 `nSelType`
 
-你能指定一个下列值的组合。然而，SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，SEL\_TYPE\_BOX 不能联合使用。只有 SEL\_TYPE\_KEYBOARD 可以与 SEL\_TYPE\_NONE，
-SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，或 SEL\_TYPE\_BOX一起使用。
+你能指定一个下列值的组合。然而，SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，SEL\_TYPE\_BOX 不能相互组合。其中每个值都可以与 SEL\_TYPE\_KEYBOARD 或 SEL\_TYPE\_KEEP 组合使用。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | SEL\_TYPE\_NONE | 没有选择。 |
 | SEL\_TYPE\_CHAR | 流选择模式。 |

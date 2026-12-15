@@ -16,9 +16,8 @@ lParam = (LPARAM) (LPWSTR) psz;
 Specifies an integer indicating the Command ID to execute. The following commands can be used. See the
 **[Command Reference](../../cmd/index)** for details.
 
-|     |     |     |
-| --- | --- | --- |
 | nID | Command Name | Return Value |
+| --- | --- | --- |
 | 4609 through 4609 + 63 | [**List of Recent Documents**](../../cmd/file/file_mru_file1) | file path and name |
 | 4864 through 4864 + 63 | [**List of Recent Files to Insert**](../../cmd/insert/file_mru_insert1) | file path and name |
 | 4992 through 4992 + 63 | [**List of Recent Folders**](../../cmd/file/file_mru_folder1) | file path and name |

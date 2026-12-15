@@ -36,7 +36,7 @@ specified location.
 
 `pptPos`
 
-Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specified the cursor position.
+Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the cursor position.
 
 ## Return Values
 

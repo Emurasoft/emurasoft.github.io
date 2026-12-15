@@ -24,7 +24,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `pptPos`
 
-カーソル位置を格納するための [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
+選択範囲の開始位置を格納するための [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 
 ## 戻り値
 

@@ -1,6 +1,6 @@
 # EE\_SERIAL\_TO\_LOGICAL
 
-把序列位置轉換為邏輯坐標。序列位置是以零為初始值的整個文本起始處的字符的索引。
+把序列位置轉換為邏輯坐標。序列位置是以零為初始值的整個文字起始處的字元的索引。
 您能明確地發送該消息或用
 [Editor\_SerialToLogical](../macro/editor_serialtological)
 內嵌函式。
@@ -19,8 +19,8 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 `pptLogical`
 
-指針指向一個將接收轉換后的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標指向一個將接收轉換後的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 ## 返回值
 
-返回序列位置。
+不使用返回值。

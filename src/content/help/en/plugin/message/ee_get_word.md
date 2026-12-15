@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPWSTR) szBuffer;
 
 `nBufferSize`
 
-Specifies the maximum number of characters in characters to copy to the buffer,
+Specifies the maximum number of characters to copy to the buffer,
 including the NULL character.
 
 `szBuffer`

@@ -18,7 +18,7 @@ lParam = (LPARAM) (PROCESS_INFO*) pProcessInfo;
 
 `nFlags`에는 다음 값의 조합을 지정할 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FOCUS\_OUTPUT | 키보드 포커스를 출력 모음으로 설정합니다. |
 | FLAG\_CLEAR\_OUTPUT | 프로그램을 시작하기 전에 출력 모음의 내용을 지웁니다. |

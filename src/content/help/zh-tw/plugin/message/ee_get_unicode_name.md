@@ -1,6 +1,6 @@
 # EE\_GET\_UNICODE\_NAME
 
-檢索指定字元或字串的 Unicode 名。你能明確地發送該消息或用 [Editor\_GetUnicodeName 內嵌函式](../macro/editor_getunicodename)。
+檢索指定字元或字串的 Unicode 名。您能明確地發送該消息或用 [Editor\_GetUnicodeName 內嵌函式](../macro/editor_getunicodename)。
 
 ```cpp
 EE_GET_UNICODE_NAME
@@ -12,7 +12,7 @@ lParam = 0;
 
 `pUNI`
 
-指定指針指向 [UNICODE\_NAME\_INFO 結構](../structure/unicode_name_info)。
+指定指標指向 [UNICODE\_NAME\_INFO 結構](../structure/unicode_name_info)。
 
 ## 返回值
 
@@ -22,4 +22,4 @@ lParam = 0;
 
 ## 版本
 
-支持 EmEditor Professional 19.1 或之後的版本。
+支援 EmEditor Professional 19.1 或之後的版本。

@@ -21,7 +21,7 @@ lParam = 0;
 
 結果は `EXEC_PLUGIN_INFO` 構造体の `nResult` フィールドに格納されます。PLUGIN\_FLAG\_EXEC\_COMMAND が指定されると、`nResult` は 0 になります。PLUGIN\_FLAG\_USER\_MSG が指定されると、`nResult` の意味は各プラグインに依存します。PLUGIN\_FLAG\_QUERY\_STATUS が指定されると、`nResult` は次の値の組み合わせになります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | STATUS\_ENABLED | プラグインは有効です。 |
 | STATUS\_LATCHED | プラグインはチェックされています。 |

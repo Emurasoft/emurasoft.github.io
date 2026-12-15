@@ -21,3 +21,7 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 ## 반환 값
 
 구성이 존재하고 선택되면 TRUE를 반환합니다. 그렇지 않으면 FALSE를 반환합니다.
+
+## 버전
+
+EmEditor Professional 버전 4.00 이상에서 지원됩니다. 단, iDoc 매개 변수는 버전 5.00 이상에서 지원됩니다.

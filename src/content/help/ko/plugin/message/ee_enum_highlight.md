@@ -20,7 +20,7 @@ lParam = (LPARAM) (LPWSTR) pBuf;
 
 각 문자열의 첫 번째 문자는 색과 다음 값의 조합을 나타냅니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | 0부터 9까지 | 색. 마스크에는 HIGHLIGHT\_COLOR\_MASK를 사용합니다. |
 | HIGHLIGHT\_WORD | 단어 단위로만 일치. |

@@ -9,7 +9,7 @@ wParam = (WPARAM)(int)nCmd;
 lParam = (LPARAM)lParam;
 ```
 
-Or
+或
 
 ```cpp
 EE_INFO
@@ -48,13 +48,13 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_READ\_ONLY | 检索文档是否为只读模式。 | 不使用。 | (BOOL)bReadOnly |
 | EI\_IS\_WINDOW\_COMBINED | 检索窗口是否被合并。 | 不使用。 | (BOOL)bCombined |
 | EI\_WINDOW\_COMBINE | 设置窗口是否被合并。 | (BOOL)bCombined<br> 合并窗口如果是 TRUE，或分隔窗口如果是 FALSE。 | 不使用。 |
-| EI\_IS\_UNDO\_COMBINED | 检索一个被插入的字符串是否能被立即撤消。 | 不使用。 | (BOOL)bCombined |
+| EI\_IS\_UNDO\_COMBINED | 检索一个被插入的字符串是否能作为一个整体撤消。 | 不使用。 | (BOOL)bCombined |
 | EI\_GET\_DOC\_COUNT | 检索在当前框架窗口中打开文档的数目 (仅适用于 EmEditor 5.00 或之后的版本)。 | (int)nFlag<br> FLAG\_TAB\_INDEX (0) 计算标签数，FLAG\_REAL\_DOC\_INDEX (1) 计算拆分窗口中唯一的单个文档数。 | (int)nCount<br> 返回打开文档数；如果 nFlag 无效，则返回 0。 |
 | EI\_INDEX\_TO\_DOC | 把一个文档索引转换为文档句柄(仅适用于 EmEditor 5.00 或之后的版本)。 | 指定从零开始的文档索引。 | (HEEDOC)hDoc<br> 返回文档的句柄。 |
 | EI\_DOC\_TO\_INDEX | 把一个文档句柄转换为文档索引。 | 指定文档的句柄。 | (int)nIndex<br> 返回从零开始的文档索引。 |
 | EI\_ZORDER\_TO\_DOC | 把一个文档的叠置顺序 (z-order) 转换为一个文档句柄。 | 指定从零开始的文档叠置顺序。 | (HEEDOC)hDoc<br> 返回句柄到该文档中。 |
 | EI\_DOC\_TO\_ZORDER | 把一个文档句柄转换为一个文档的叠置顺序 (z-order)。 | 为该文档指定句柄。 | (int)nZOrder<br> 返回从零开始的文档叠置顺序。 |
-| EI\_GET\_ACTIVE\_INDEX | 检索活动文档的索引。 | (int)nFlag<br> FLAG\_TAB\_INDEX (0) 检索标签索引，FLAG\_REAL\_DOC\_INDEX (1) 检索在拆分窗口中唯一的单个文档之间的索引。 | (int)nIndex<br> 返回从零开始的文档叠置顺序。 |
+| EI\_GET\_ACTIVE\_INDEX | 检索活动文档的索引。 | (int)nFlag<br> FLAG\_TAB\_INDEX (0) 检索标签索引，FLAG\_REAL\_DOC\_INDEX (1) 检索在拆分窗口中唯一的单个文档之间的索引。 | (int)nIndex<br> 返回从零开始的文档索引。 |
 | EI\_SET\_ACTIVE\_INDEX | 激活一个文档。 | 不使用。 | (BOOL)bSuccess<br> 如果成功，返回 TRUE；如果不成功，返回 FALSE。 |
 | EI\_GET\_FULL\_TITLEA | 在 ANSI 字符串中，检索文档的完整标题。 | (LPSTR)szTitle<br> 指定要检索字符串的缓冲区。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | 不使用。 |
 | EI\_GET\_FULL\_TITLEW | 在 Unicode 字符串中，检索文档的完整标题。 | (LPWSTR)szTitle<br> 指定要检索字符串的缓冲区。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | 不使用。 |
@@ -78,9 +78,9 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_SYNC\_SESSION | 检索文档的时段 ID，如果文档在比较或同步滚动模式中。 | 不使用。 | (int)nSessionID<br> 返回时段 ID，如果文档在比较或同步滚动模式中。返回 0，如果文档是标准模式。 |
 | EI\_GET\_LOC\_DLL\_INSTANCE | 检索本地化资源 DLL 实例的句柄。 | 不使用。 | (HINSTANCE)hinstLoc<br> 返回本地化资源 DLL 实例的句柄。 |
 | EI\_GET\_RES\_DLL\_INSTANCE | 检索资源 DLL 实例的句柄。 | 不使用。 | (HINSTANCE)hinstRes<br> 返回资源 DLL 实例的句柄。 |
-| EI\_GET\_CMD\_LIST\_SIZE | 检索指定多项菜单命令中可用的项目数。 | 多项菜单命令 ID 的第一个项目。T | (int)nCount<br>返回可用的项目数。 |
+| EI\_GET\_CMD\_LIST\_SIZE | 检索指定多项菜单命令中可用的项目数。 | 多项菜单命令 ID 的第一个项目。 | (int)nCount<br>返回可用的项目数。 |
 | EI\_GET\_DISCARD\_UNDO | 检索标志，指出是否要 EmEditor 丢弃撤消信息来提高替换，插入或删除的速度。 | 不使用。 | (BOOL)bDiscardUndo<br>返回标志。 |
-| EI\_SET\_DISCARD\_UNDO | 设置标志，指出是否要 EmEditor 丢弃撤消信息来来提高替换，插入或删除的速度。 | (BOOL)bDiscardUndo<br>The flag. | 不使用。 |
+| EI\_SET\_DISCARD\_UNDO | 设置标志，指出是否要 EmEditor 丢弃撤消信息来提高替换，插入或删除的速度。 | (BOOL)bDiscardUndo<br>标志。 | 不使用。 |
 | EI\_GET\_HEADING\_LINES | 检索标题的行数（非滚动区域）。 | 不使用。 | (int)nHeadingLines |
 | EI\_SET\_HEADING\_LINES | 设置标题的行数（非滚动区域）。 | (int)nHeadingLines | 不使用。 |
 | EI\_GET\_NARROWING\_TOP | 检索仅编辑选定区域的首行（y 坐标）。-1 表示未设置仅编辑选定区域。 | 不使用。 | (int)nNarrowingTop |
@@ -99,15 +99,15 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_FILTER\_VISIBLE\_LINES\_ABOVE | 设置用筛选器匹配的行以上的可见行数。该值也会成为其他文档的默认值，并保存到设置中。 | (long)nLines | 不使用。 |
 | EI\_GET\_FILTER\_VISIBLE\_LINES\_BELOW | 检索用筛选器匹配的行以下的可见行数。 | 不使用。 | (long)nLines |
 | EI\_SET\_FILTER\_VISIBLE\_LINES\_BELOW | 设置用筛选器匹配的行以下的可见行数。该值也会成为其他文档的默认值，并保存到设置中。 | (long)nLines | 不使用。 |
-| EI\_GET\_DPI\_OPTIONS | 检索与荧幕相关的选项。目前只支持 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED。当设置 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED 时，EmEditor 会在 DPI 变更时调整窗口的大小。 | 不使用。 | (long)nFlags |
-| EI\_SET\_DPI\_OPTIONS | 设置与荧幕相关的选项。目前只支持 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED。当设置 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED 时，EmEditor 会在 DPI 变更时调整窗口的大小。 | (long)nFlags | 不使用。 |
+| EI\_GET\_DPI\_OPTIONS | 检索与显示器相关的选项。目前只支持 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED。当设置 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED 时，EmEditor 会在 DPI 变更时调整窗口的大小。 | 不使用。 | (long)nFlags |
+| EI\_SET\_DPI\_OPTIONS | 设置与显示器相关的选项。目前只支持 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED。当设置 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED 时，EmEditor 会在 DPI 变更时调整窗口的大小。 | (long)nFlags | 不使用。 |
 | EI\_GET\_REGISTERED\_NAME | 检索注册名称，显示在“关于”对话框中。 如果产品未注册，将检索空字符串。 | (LPWSTR)szName<br>指定要检索字符串的缓冲区。 缓冲区必须为 MAX\_REG\_NAME 字符长度，包括终止 NULL 字符。 | 不使用。 |
 | EI\_VALIDATE\_CSV | 验证CSV文档和输出错误，并可选择地调整分隔符位置。 | (int)nFlags<br>你可以指定 VALIDATE\_ADJUST\_COLUMNS，VALIDATE\_QUIET，VALIDATE\_ADJUST\_VISIBLE\_ONLY，VALIDATE\_DETECT\_NL，VALIDATE\_QUIET\_IF\_NO\_ERROR，VALIDATE\_ADJUST\_ENLARGE\_ONLY，VALIDATE\_DETECT\_CSV，VALIDATE\_ASYNC 和 VALIDATE\_NO\_STATUS\_MSG 的组合。 | (int)nResults<br>返回值是 CSV\_ADJUSTED，CSV\_NL\_EMBEDDED，CSV\_ABORT，CSV\_INVALID\_QUOTES，CSV\_INCONSISTENT\_COLUMNS，CSV\_NOT\_CSV，CSV\_ASYNC\_SUCCESS 和 CSV\_ASYNC\_RUNNING 的组合。返回值为 0 表示没有错误。 |
 | EI\_GET\_CLIENT\_RECT\_NO\_BARS | 检索编辑器视图的坐标，不包括滚动条和迷你地图占用的区域。 | (RECT\*)pRect | 如果成功，返回 TRUE；如果失败，返回 FALSE。 |
 | EI\_REFRESH\_COMMON\_SETTINGS | 加载常用设置并刷新 EmEditor 窗口。 | 不使用。 | 不使用。 |
 | EI\_GET\_NEWLINE\_CODE | 检索文档中使用的换行字符码。 | 不使用。 | 返回 FLAG\_CR\_AND\_LF，FLAG\_CR\_ONLY，FLAG\_LF\_ONLY，或 FLAG\_NEWLINE\_MIXED。 |
-| EI\_GET\_MEMORY\_SIZE | 检索文档中使用的内存大小。可以在 **自定义** 对话框的 [**高级** 页面](../../dlg/customize/advanced/index) 上的 **内存大小** 文本框中指定默认值。 | 不使用。 | 返回内存大小。 |
-| EI\_SET\_MEMORY\_SIZE | 设置文档中使用的内存大小。可以在 **自定义** 对话框的 [**高级** 页面](../../dlg/customize/advanced/index) 上的 **内存大小** 文本框中指定默认值。 | (long)nBits<br>指定所需的内存大小。 | 返回新的内存大小。如果文档已经使用大于指定大小的内存大小，则此值可能会大于指定的大小。 |
+| EI\_GET\_MEMORY\_SIZE | 检索文档中使用的内存大小。可以在 **自定义** 对话框的 [**高级** 页面](../../dlg/customize/advanced/index) 上的 **内存大小** 文本框中指定默认值。 | 不使用。 | (long)nBits<br>以 2 的幂的指数返回内存大小。例如，27 表示 128 MB（2 的 27 次方字节）。 |
+| EI\_SET\_MEMORY\_SIZE | 设置文档中使用的内存大小。可以在 **自定义** 对话框的 [**高级** 页面](../../dlg/customize/advanced/index) 上的 **内存大小** 文本框中指定默认值。 | (long)nBits<br>以 2 的幂的指数指定所需的内存大小。例如，27 表示 128 MB。 | 以 2 的幂的指数返回新的内存大小。如果文档已经使用大于指定大小的内存大小，则此值可能会大于指定的大小。 |
 | EI\_GET\_BOOKMARK\_COUNT | 检索文档中的书签数。 | 不使用。 | 返回文档中的书签数。 |
 | EI\_SYNC\_NOW | 触发 EmEditor 立即同步。 | (UINT)nFlags<br>你可以指定 SYNC\_FLAG\_SEND，SYNC\_FLAG\_RECEIVE，SYNC\_FLAG\_FORCE，和 SYNC\_FLAG\_REFRESH\_UI 的组合。 | 不使用。 |
 | EI\_GET\_CHAR\_TYPE | 检索字符类型。 | (LPCWSTR)pch | 返回字符类型。它可以是下列类型之一：<br>CHAR\_NULL，CHAR\_SPACE，CHAR\_MARK，CHAR\_ALPHANUMERIC，CHAR\_KANA ，CHAR\_KANA\_MARK ，CHAR\_DB\_SPACE，CHAR\_DB\_MARK，CHAR\_DB\_ALPHANUMERIC，CHAR\_DB\_HIRA，CHAR\_DB\_KATA，CHAR\_DB\_KANJI，CHAR\_DB\_KANA\_MARK，CHAR\_SECOND\_DB，CHAR\_HANGUL，CHAR\_DB\_HANGUL。 |
@@ -131,7 +131,7 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_CONFIG | 对指定配置的更改。 | 指定一个配置名称。 | (BOOL)bSuccess |
 | EI\_SAVE\_FILE | 保存一个文档。 | 指定完整的文件路径名称。 | (BOOL)bSuccess |
 | EI\_INDEX\_TO\_DOC\_REAL | 将文档索引转换为文档句柄。与 EI\_INDEX\_TO\_DOC 不同，此命令计算在拆分窗口中唯一的单个文档。 | 指定从零开始的文档索引。 | (HEEDOC)hDoc<br>返回文档的句柄。 |
-| EI\_DOC\_TO\_INDEX\_REAL | 将文档索引转换为文档句柄。与 EI\_INDEX\_TO\_DOC 不同，此命令计算在拆分窗口中唯一的单个文档。 | 指定文档的句柄。 | (int)nIndex<br>返回从零开始的文档索引。 |
+| EI\_DOC\_TO\_INDEX\_REAL | 将文档句柄转换为文档索引。与 EI\_DOC\_TO\_INDEX 不同，此命令计算在拆分窗口中唯一的单个文档。 | 指定文档的句柄。 | (int)nIndex<br>返回从零开始的文档索引。 |
 | EI\_GET\_TITLE | 检索当前文档的标题。 | (STRING\_BUF\*)pStringBuf<br> 指定指针指向一个检索标题的 [STRING\_BUF](../structure/string_buf) 结构。如果为 0，则返回值是所需的缓冲区大小。 | (size\_t)cch<br>如果 lParam 为 0，则返回所需的缓冲区大小（以字符为单位，包括终止空字符）。否则，不使用。 |
 | EI\_SET\_TITLE | 设置当前文档的标题。标题可能包含由换行符 (\\n) 分隔的长标题和短标题。 | (LPCWSTR)pszTitle<br> 指定一个新标题。 | (HRESULT)hr<br>如果失败，则返回负值。 |
 | EI\_SET\_WEB | 设置网页浏览器的标志。 | (UINT)nFlags<br> 指定 FLAG\_OPEN\_WEB，FLAG\_CLOSE\_WEB 和 FLAG\_FOCUS\_WEB 的组合。 | 不使用。 |

@@ -4,8 +4,8 @@
 
 ```cpp
 EE_GET_SEL_LENGTH
-wParam = (WPARAM) (size_t) nMaxLen
-lParam = (LPARAM)0
+wParam = (WPARAM) (size_t) nMaxLen;
+lParam = (LPARAM) 0;
 ```
 ## 參數
 
@@ -19,4 +19,4 @@ lParam = (LPARAM)0
 
 ## 版本
 
-支持 EmEditor Professional 26.1 或更新版本。
+支援 EmEditor Professional 26.1 或更新版本。

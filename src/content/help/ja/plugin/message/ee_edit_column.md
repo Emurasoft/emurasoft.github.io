@@ -1,6 +1,6 @@
 # EE\_EDIT\_COLUMN
 
-現在の CSV 文書の指定された列を移動、コピー、削除、または結合します。このメッセージを直接送るか、または
+現在の CSV 文書の指定された列を移動、コピー、削除、結合、または選択します。このメッセージを直接送るか、または
 [Editor\_EditColumn インライン関数](../macro/editor_editcolumn) を使うことができます。
 
 ```cpp
@@ -13,7 +13,7 @@ lParam = 0;
 
 `pInfo`
 
-[EDIT\_COLUMN\_INFO 構造体](../structure/edit_column_info) へのポインターを指定します。
+[EDIT\_COLUMN\_INFO 構造体](../structure/edit_column_info) へのポインターを指定します。動作はこの構造体のフラグで指定します。最初の空でない値を使用した列の結合 (COLUMN\_COALESCE) や、列の選択 (COLUMN\_SELECT または COLUMN\_SELECT\_NO\_HEADINGS) も指定できます。
 
 ## 戻り値
 

@@ -15,7 +15,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_OPEN\_OUTPUT | Opens the Output Bar. |
 | FLAG\_CLOSE\_OUTPUT | Closes the Output Bar. |

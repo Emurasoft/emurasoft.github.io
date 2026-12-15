@@ -1,6 +1,6 @@
 # EE\_ADD\_REF
 
-プラグインの参照数1つ増加させます。このメッセージを直接送るか、または [Editor\_AddRef インライン関数](../macro/editor_addref) を使うことができます。
+プラグインの参照数を1つ増加させます。このメッセージを直接送るか、または [Editor\_AddRef インライン関数](../macro/editor_addref) を使うことができます。
 
 ```cpp
 EE_ADD_REF

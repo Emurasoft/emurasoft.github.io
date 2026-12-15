@@ -14,7 +14,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_OPEN\_OUTPUT | 출력 모음을 엽니다. |
 | FLAG\_CLOSE\_OUTPUT | 출력 모음을 닫습니다. |

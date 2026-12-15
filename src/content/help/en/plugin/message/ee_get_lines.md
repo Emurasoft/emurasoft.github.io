@@ -13,7 +13,7 @@ lParam = hDoc;
 
 `nLogical`
 
-Specifies one of the following Values.
+Specifies one of the following values.
 
 | Value | Meaning |
 | --- | --- |
@@ -32,5 +32,5 @@ Optionally, specifies the handle to the target document. iDoc must be zero if yo
 
 ## Return Values
 
-Returns the number of the lines in EmEditor. If the last line is ended with
+Returns the number of the lines in the document. If the last line is ended with
 a return, the last line will be counted. If the text is empty, returns one.

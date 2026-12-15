@@ -22,7 +22,7 @@ lParam = (LPARAM) (LPWSTR) pBuf;
 
 各文字列の最初の文字は、色と次の値の組み合わせになります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | 0 から 9 まで | 色。この値をマスクするには HIGHLIGHT\_COLOR\_MASK を使用します。 |
 | HIGHLIGHT\_WORD | 単語のみ。 |

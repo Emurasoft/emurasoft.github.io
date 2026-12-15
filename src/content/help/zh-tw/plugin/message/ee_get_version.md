@@ -13,9 +13,9 @@ lParam = 0;
 
 `pnProductType`
 
-指定一個指針指向整數值。這個消息返回下列值之一。
+指定一個指標指向整數值。這個消息返回下列值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
 | VERSION\_FREE | EmEditor Free |

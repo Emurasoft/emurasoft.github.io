@@ -12,18 +12,18 @@ lParam = (LPARAM) (PROCESS_INFO*) pProcessInfo;
 
 `pProcessInfo`
 
-指針指向 [PROCESS\_INFO](../structure/process_info) 結構，該結構指定程式、命令列、目前目錄、旗標和代碼頁。`cbSize` 成員必須設定為 `sizeof(PROCESS_INFO)`。
+指標指向 [PROCESS\_INFO](../structure/process_info) 結構，該結構指定程式、命令列、目前目錄、旗標和代碼頁。`cbSize` 成員必須設定為 `sizeof(PROCESS_INFO)`。
 
 `pszCmdLine` 的第一行是命令列。第一行之後的各行會被傳送到程式的標準輸入。
 
 `nFlags` 可以是下列值的組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
-| FLAG\_FOCUS\_OUTPUT | 把鍵盤焦點設置到輸出列上。 |
+| FLAG\_FOCUS\_OUTPUT | 把鍵盤焦點設定到輸出列上。 |
 | FLAG\_CLEAR\_OUTPUT | 在程式啟動前清除輸出列中的內容。 |
 | FLAG\_INCLUDE\_STDERR | 包含標準錯誤輸出。 |
-| FLAG\_INSERT\_VIEW | 將輸出插入到文檔中的光標位置，而不是輸出列。 |
+| FLAG\_INSERT\_VIEW | 將輸出插入到文檔中的游標位置，而不是輸出列。 |
 | FLAG\_KEEP\_DEST\_RETURN\_TYPE | 與 FLAG\_INSERT\_VIEW 一起使用時，將輸出的換行轉換為文檔的換行類型。 |
 | FLAG\_STDIN | 不啟動程式。將 `pszCmdLine` 傳送到已經在執行的程式的標準輸入。 |
 | FLAG\_WAIT\_FINISHED | 程式結束之前不返回。 |

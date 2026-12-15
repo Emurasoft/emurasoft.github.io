@@ -24,4 +24,4 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 支持版本
 
-支持 EmEditor 3.00 或之后的版本。然而，bCanMoveCursor 支持 EmEditor 5.00 或之后的版本。在前几个版本中，bCanMoveCursor 被假定为 FALSE.
+支持 EmEditor 3.00 或之后的版本。然而，bCanMoveCursor 支持 EmEditor 5.00 或之后的版本。在前几个版本中，bCanMoveCursor 被假定为 FALSE。

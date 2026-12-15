@@ -23,4 +23,4 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 ## 返回值
 
-返回序列位置。
+不使用返回值。

@@ -25,3 +25,7 @@ Specifies a configuration by a Unicode string.
 ## Return Values
 
 Returns TRUE if the configuration exists and is selected. Otherwise, returns FALSE.
+
+## Version
+
+Supported on EmEditor Professional Version 3.00 or later. However, the iDoc parameter is supported on Version 5.00 or later.

@@ -1,6 +1,6 @@
 # EE\_REPLACEA
 
-替換一個 ANSI 字符串。您能明確地發送該消息或用
+取代一個 ANSI 字串。該消息已過時。較新的外掛程式應改用 EE\_FIND\_REPLACE 消息。您能明確地發送該消息或用
 [Editor\_ReplaceA](../macro/editor_replacea) 內嵌函式。
 
 ```cpp
@@ -18,21 +18,21 @@ lParam = (LPARAM) (LPCSTR) szFindReplace;
 | 值 | 含義 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 區分大小寫。 |
-| FLAG\_FIND\_CLOSE | 搜尋完成后關閉對話方塊。 |
+| FLAG\_FIND\_CLOSE | 搜尋完成後關閉對話方塊。 |
 | FLAG\_FIND\_EMBEDDED\_NL | 比對 CSV 文檔中的內嵌新行字元，不比對其他新行字元。 |
 | FLAG\_FIND\_ESCAPE | 使用轉義序列。 |
-| FLAG\_FIND\_NO\_PROMPT | 禁止顯示對話方塊即使沒有找到字符串。 |
-| FLAG\_FIND\_ONLY\_WORD | 匹配整個單詞。 |
+| FLAG\_FIND\_NO\_PROMPT | 禁止顯示對話方塊即使沒有找到字串。 |
+| FLAG\_FIND\_ONLY\_WORD | 符合整個單字。 |
 | FLAG\_FIND\_OPEN\_DOC | 搜尋同一框架視窗中所有打開的文檔。 |
 | FLAG\_FIND\_REG\_EXP | 使用規則運算式。 |
-| FLAG\_FIND\_SAVE\_HISTORY | 為重復搜尋保存搜尋過的字符串。 |
-| FLAG\_REPLACE\_ALL | 替換所有符合的結果。 |
-| FLAG\_REPLACE\_SEL\_ONLY | 當被用 FLAG\_REPLACE\_ALL 指定時，僅在選區中替換。 |
+| FLAG\_FIND\_SAVE\_HISTORY | 為重複搜尋儲存搜尋過的字串。 |
+| FLAG\_REPLACE\_ALL | 取代所有符合的結果。 |
+| FLAG\_REPLACE\_SEL\_ONLY | 當被用 FLAG\_REPLACE\_ALL 指定時，僅在選區中取代。 |
 
 `szFindReplace`
 
-指定一個要搜尋的字符串和一個用來替換的字符串。您必須按照先指定要搜尋的字符串，然后指定用來替換的字符串這個順序，另外，兩者之間必須插入空字符 ('\\0')。
+指定一個要搜尋的字串和一個用來取代的字串。您必須按照先指定要搜尋的字串，然後指定用來取代的字串這個順序，另外，兩者之間必須插入空字元 ('\\0')。
 
 ## 返回值
 
-如果消息成功，返回值不是零。如果消息不成功，返回值是零。如果指定了 FLAG\_REPLACE\_ALL，返回值是替換的次數，如果沒有找到字符串則為零，如果發生錯誤則為 -1。
+如果消息成功，返回值不是零。如果消息不成功，返回值是零。如果指定了 FLAG\_REPLACE\_ALL，返回值是取代的次數，如果沒有找到字串則為零，如果發生錯誤則為 -1。
