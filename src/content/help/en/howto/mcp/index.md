@@ -112,7 +112,7 @@ The AI app makes an MCP connection to `emeditor-mcp.exe`, which is a shim. The s
 
 ```text
 ┌──────────┐    MCP (stdio)    ┌──────────────────┐   named pipe   ┌──────────────┐
-│  AI app  │ ────────────────▶ │ emeditor-mcp.exe │ ─────────────▶ │ EmEditor.exe │
+│  AI app  │ ◀───────────────▶ │ emeditor-mcp.exe │ ◀────────────▶ │ EmEditor.exe │
 └──────────┘                   │      (shim)      │                └──────────────┘
                                └──────────────────┘
 ```
