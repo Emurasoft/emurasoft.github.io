@@ -2,7 +2,7 @@
 
 ## Summary
 
-Checks spelling in script.
+Turns spell checking in script on or off.
 
 ## Description
 

@@ -2,7 +2,7 @@
 
 ## Summary
 
-Inserts an unordered list.
+Makes the selected lines an unordered list, or turns them back into paragraphs.
 
 ## Description
 

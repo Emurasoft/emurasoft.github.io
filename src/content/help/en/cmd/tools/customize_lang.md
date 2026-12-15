@@ -2,7 +2,7 @@
 
 ## Summary
 
-Opens the Language page of the Customize dialog box.
+Opens the Language/Icon page of the Customize dialog box.
 
 ## Description
 

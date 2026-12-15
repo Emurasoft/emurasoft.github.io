@@ -4,17 +4,17 @@
 | --- | --- |
 | **[Time and Date](insert_date)** | Inserts the date and time. |
 | **[Date and Time](insert_date_time)** | Inserts the date and time. |
-| **[Insert Grave](insert_grave)** | Inserts a character with a grave accent by typing a, e, i, o, u, A, E, I, O, U, \` or ". |
-| **[Insert Acute](insert_acute)** | Inserts a character with an acute accent by typing a, d, e, i, o, u, y, A, D, E, I, O, U, Y, ' or ". |
-| **[Insert Circumflex](insert_circumflex)** | Inserts a character with a circumflex accent by typing a, e, i, o, u, A, E, I, O or U. |
-| **[Insert Tilde](insert_tilde)** | Inserts a character with a tilde by typing a, n, o, A, N or O. |
-| **[Insert Diaeresis](insert_diaeresis)** | Inserts a character with a diaeresis by typing a, e, i, o, u, y, A, E, I, O, U or Y. |
-| **[Insert Ring](insert_ring_above)** | Inserts a character with a ring above by typing a, A or space. |
+| **[Insert Grave](insert_grave)** | Inserts a character with a grave accent by typing a letter, \` or ". |
+| **[Insert Acute](insert_acute)** | Inserts a character with an acute accent by typing a letter, ' or ". |
+| **[Insert Circumflex](insert_circumflex)** | Inserts a character with a circumflex accent by typing a letter. |
+| **[Insert Tilde](insert_tilde)** | Inserts a character with a tilde by typing a letter. |
+| **[Insert Diaeresis](insert_diaeresis)** | Inserts a character with a diaeresis by typing a letter or a space. |
+| **[Insert Ring](insert_ring_above)** | Inserts a character with a ring above by typing a, u, A, U or a space. |
 | **[Insert Ligature](insert_ligature)** | Inserts a ligature by typing a, o, s, A or O. |
 | **[Insert Cedilla](insert_cedilla)** | Inserts a c/C character with a cedilla by typing c or C. |
-| **[Insert Stroke](insert_stroke)** | Inserts a character with a stroke by typing o, O or c. |
-| **[Insert Caron](insert_caron)** | Inserts a character with a caron by typing a, i, o, u, A, I, O, or U. |
-| **[Insert Macron](insert_macron)** | Inserts a character with a macron accent by typing a letter. |
+| **[Insert Stroke](insert_stroke)** | Inserts a character with a stroke by typing o, l, e, O, L, E, A or C, or a cent sign by typing c. |
+| **[Insert Caron](insert_caron)** | Inserts a character with a caron by typing a letter or a space. |
+| **[Insert Macron](insert_macron)** | Inserts a character with a macron accent by typing a letter or a space. |
 | **[Insert Inverted Question Mark](insert_inverted_question)** | Inserts an inverted question mark. |
 | **[Insert Inverted Exclamation Mark](insert_inverted_exclamation)** | Inserts an inverted exclamation mark. |
 | **[Insert Copyright](insert_copyright)** | Inserts a copyright symbol. |

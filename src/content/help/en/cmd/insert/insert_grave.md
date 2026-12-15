@@ -2,7 +2,7 @@
 
 ## Summary
 
-Inserts a character with a grave accent by typing a, e, i, o, u, A, E, I, O, U, \` or ".
+Inserts a character with a grave accent by typing a letter, \` or ".
 
 ## Description
 

@@ -67,7 +67,7 @@
 | **[Customize Update](customize_update)** | Opens the Update page of the Customize dialog box. |
 | **[Customize Help](customize_help)** | Opens the Help page of the Customize dialog box. |
 | **[Customize Proxy](customize_proxy)** | Opens the Proxy page of the Customize dialog box. |
-| **[Customize Language](customize_lang)** | Opens the Language page of the Customize dialog box. |
+| **[Customize Language](customize_lang)** | Opens the Language/Icon page of the Customize dialog box. |
 | **[Customize Toolbar Options](customize_toolbar_options)** | Opens the Toolbar Options page of the Customize dialog box. |
 | **[Customize Toolbar Buttons](customize_toolbar_buttons)** | Opens the Toolbar Buttons page of the Customize dialog box. |
 | **[Customize Menus](customize_menus)** | Opens the Menus page of the Customize dialog box. |

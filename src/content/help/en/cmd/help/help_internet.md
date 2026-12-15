@@ -1,7 +1,7 @@
 # Online Help command {{win}}
 ## Summary
 
-Uses online help when help is displayed.
+Selects online help as the help to display.
 
 ## Description
 

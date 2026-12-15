@@ -2,7 +2,7 @@
 
 ## Summary
 
-Creates a new file and inserts the contents of the Clipboard in quotes with newline characters.
+Creates a new file and inserts the contents of the Clipboard with the quote character at the start of each line and newline characters at the wrap points.
 
 ## Description
 

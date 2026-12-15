@@ -3,9 +3,9 @@
 |     |     |
 | --- | --- |
 | **[Insert Newline Characters](../convert/insert_cr_wrap)** | Inserts newline characters at wrap points in the current selection. |
-| **[Remove Newline Characters](../convert/delete_cr_wrap)** | Removes newline characters at wrap points in the current selection. |
+| **[Remove Newline Characters](../convert/delete_cr_wrap)** | Joins the selected lines of each paragraph by removing the newline characters between them. |
 | **[Split Lines](../convert/split_lines)** | Splits lines by inserting newline characters and removing trailing spaces. |
-| **[Join Lines](../convert/join_lines)** | Joins lines by removing newline characters and inserting spaces at the end of each line. |
+| **[Join Lines](../convert/join_lines)** | Joins the selected lines of each paragraph into one line, with a space between the joined lines. |
 | **[Uppercase](../convert/make_upper)** | Converts the selection to uppercase. |
 | **[Lowercase](../convert/make_lower)** | Converts the selection to lowercase. |
 | **[Capitalize](../convert/capitalize)** | Capitalizes the first letter of each word in the selection. |

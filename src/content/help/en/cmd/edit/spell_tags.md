@@ -2,7 +2,7 @@
 
 ## Summary
 
-Checks spelling in tags.
+Turns spell checking in tags on or off.
 
 ## Description
 

@@ -1,7 +1,7 @@
 # Paste in Quotes and Newline Characters command
 ## Summary
 
-Inserts the contents of the Clipboard in quotation marks and adds a newline.
+Inserts the contents of the Clipboard with the quote character at the start of each line and newline characters at the wrap points.
 
 ## Description
 

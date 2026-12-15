@@ -2,7 +2,7 @@
 
 ## Summary
 
-Checks spelling in strings enclosed in double quotation marks.
+Turns spell checking in strings enclosed in double quotation marks on or off.
 
 ## Description
 

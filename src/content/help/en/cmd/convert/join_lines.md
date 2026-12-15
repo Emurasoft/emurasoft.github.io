@@ -2,7 +2,7 @@
 
 ## Summary
 
-Joins lines by removing newline characters and inserting spaces at the end of each line.
+Joins the selected lines of each paragraph into one line, with a space between the joined lines.
 
 ## Description
 

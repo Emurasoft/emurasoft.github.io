@@ -2,7 +2,7 @@
 
 ## Summary
 
-Inserts a character with a ring above by typing a, A or space.
+Inserts a character with a ring above by typing a, u, A, U or a space.
 
 ## Description
 

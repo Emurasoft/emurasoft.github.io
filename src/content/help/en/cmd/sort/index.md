@@ -14,7 +14,7 @@
 | [**Sort Date and Time Newest to Oldest**](../sort/sort_date_d) | Sorts date and time in the current column in descending order. |
 | [**Sort by Occurrence Ascending**](../sort/sort_occurrence_a) | Sorts by occurrence in the current column in ascending order. |
 | [**Sort by Occurrence Descending**](../sort/sort_occurrence_d) | Sorts by occurrence in the current column in descending order. |
-| [**Sort Randomly**](../sort/sort_random) | Sorts lines randomly. |
+| [**Sort Randomly**](../sort/sort_random) | Sorts the lines randomly. |
 | [**Sort Reverse**](../sort/sort_reverse) | Sorts in reverse order. |
 | [**Sort by Similarity**](../sort/sort_similarity) | Sorts by similarity to the current line of the current column. |
 | [**Advanced Sort**](../sort/sort_multi) | Sorts the document by multiple columns or with advanced options. |

@@ -4,17 +4,17 @@
 | --- | --- |
 | [時刻と日付](../insert/insert_date) | 現在の時刻と日付を挿入します。 |
 | [日付と時刻](../insert/insert_date_time) | 現在の日付と時刻を挿入します。 |
-| [低アクセントを挿入](../insert/insert_grave) | a, e, i, o, u, A, E, I, O, U, \`, "を続けて低アクセント付文字を挿入します。 |
-| [鋭アクセントを挿入](../insert/insert_acute) | a, d, e, i, o, u, y, A, D, E, I, O, U, Y, ', "を続けて鋭アクセント付文字を挿入します。 |
-| [曲折アクセントを挿入](../insert/insert_circumflex) | a, e, i, o, u, A, E, I, O, U を続けて曲折アクセント付文字を挿入します。 |
-| [ティルデを挿入](../insert/insert_tilde) | a, n, o, A, N, O を続けてティルデ付文字を挿入します。 |
-| [ウムラウトを挿入](../insert/insert_diaeresis) | a, e, i, o, u, y, A, E, I, O, U, Y を続けてウムラウト付文字を挿入します。 |
-| [輪を挿入](../insert/insert_ring_above) | a, A, スペースを続けて輪付文字を挿入します。 |
+| [低アクセントを挿入](../insert/insert_grave) | 文字, \`, "を続けて低アクセント付文字を挿入します。 |
+| [鋭アクセントを挿入](../insert/insert_acute) | 文字, ', "を続けて鋭アクセント付文字を挿入します。 |
+| [曲折アクセントを挿入](../insert/insert_circumflex) | 文字を続けて曲折アクセント付文字を挿入します。 |
+| [ティルデを挿入](../insert/insert_tilde) | 文字を続けてティルデ付文字を挿入します。 |
+| [ウムラウトを挿入](../insert/insert_diaeresis) | 文字またはスペースを続けてウムラウト付文字を挿入します。 |
+| [輪を挿入](../insert/insert_ring_above) | a, u, A, U, スペースを続けて輪付文字を挿入します。 |
 | [合字を挿入](../insert/insert_ligature) | a, o, s, A, O を続けて合字を挿入します。 |
 | [セディーユを挿入](../insert/insert_cedilla) | c, C を続けてセディーユ付文字を挿入します。 |
-| [斜線を挿入](../insert/insert_stroke) | o, O, c を続けて斜線付文字を挿入します。 |
-| [キャロンを挿入](../insert/insert_caron) | a, i, o, u, A, I, O, U を続けてキャロン付文字を挿入します。 |
-| [マクロンを挿入](../insert/insert_macron) | 文字を続けてマクロン付文字を挿入します。 |
+| [斜線を挿入](../insert/insert_stroke) | o, l, e, O, L, E, A, Cを続けて斜線付文字を、cを続けてセント記号を挿入します。 |
+| [キャロンを挿入](../insert/insert_caron) | 文字またはスペースを続けてキャロン付文字を挿入します。 |
+| [マクロンを挿入](../insert/insert_macron) | 文字またはスペースを続けてマクロン付文字を挿入します。 |
 | [逆立ち疑問符を挿入](../insert/insert_inverted_question) | 逆立ち疑問符を挿入します。 |
 | [逆立ち感嘆符を挿入](../insert/insert_inverted_exclamation) | 逆立ち感嘆符を挿入します。 |
 | [コピーライトを挿入](../insert/insert_copyright) | コピーライトを挿入します。 |

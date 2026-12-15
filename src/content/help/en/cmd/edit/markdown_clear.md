@@ -2,7 +2,7 @@
 
 ## Summary
 
-Removes bold and italic formatting from the selected text.
+Removes bold, italic and code formatting from the selected text.
 
 ## Description
 

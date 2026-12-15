@@ -2,7 +2,7 @@
 
 ## Summary
 
-Inserts the contents of the Clipboard and a newline.
+Inserts the contents of the Clipboard with newline characters at the wrap points.
 
 ## Description
 

@@ -28,9 +28,9 @@
 | **[Paste](edit_paste)** | Inserts the contents of the Clipboard at the cursor position. |
 | **[Paste as System Default Encoding](edit_paste_ansi)** | Pastes the contents of the Clipboard using the [system default encoding](../../glossary/systemdefaultencoding). |
 | **[Paste as HTML](paste_html)** | Pastes the contents of the Clipboard as HTML. |
-| **[Paste in Quotes](paste_prefix)** | Inserts the contents of the Clipboard in quotation marks. |
-| **[Paste with Newline Characters](paste_return)** | Inserts the contents of the Clipboard and a newline. |
-| **[Paste in Quotes and Newline Characters](paste_prefix_return)** | Inserts the contents of the Clipboard in quotation marks and adds a newline. |
+| **[Paste in Quotes](paste_prefix)** | Inserts the contents of the Clipboard with the quote character at the start of each line. |
+| **[Paste with Newline Characters](paste_return)** | Inserts the contents of the Clipboard with newline characters at the wrap points. |
+| **[Paste in Quotes and Newline Characters](paste_prefix_return)** | Inserts the contents of the Clipboard with the quote character at the start of each line and newline characters at the wrap points. |
 | **[Cycle Clipboard Ring](paste_history)** | Inserts an item from the Clipboard history at the cursor position. |
 | **[Show Clipboard History](clipboard_history)** | Shows the Clipboard history. |
 | **[Restore Deleted String](restore_deleted)** | Restores previously deleted text at the cursor position. |
@@ -153,7 +153,7 @@
 | **[Bold](markdown_bold)** | Toggles bold formatting. |
 | **[Italic](markdown_italic)** | Toggles italic formatting. |
 | **[Code](markdown_code)** | Toggles code formatting. |
-| **[Clear All Formatting](markdown_clear)** | Removes bold and italic formatting from the selected text. |
+| **[Clear All Formatting](markdown_clear)** | Removes bold, italic and code formatting from the selected text. |
 | **[Hyperlink](markdown_hyperlink)** | Inserts a hyperlink. |
 | **[Remove Hyperlinks](markdown_remove_hyperlinks)** | Removes hyperlinks. |
 | **[Image](markdown_image)** | Inserts an image. |
@@ -162,24 +162,24 @@
 | **[Line Break](markdown_line_break)** | Inserts a line break. |
 | **[Blockquote](markdown_blockquote)** | Sets the current line as a blockquote. |
 | **[Code Block](markdown_codeblock)** | Sets the current line as a code block. |
-| **[Numbering](markdown_numbering)** | Inserts an ordered list. |
-| **[Bullets](markdown_bullets)** | Inserts an unordered list. |
+| **[Numbering](markdown_numbering)** | Makes the selected lines an ordered list, or turns them back into paragraphs. |
+| **[Bullets](markdown_bullets)** | Makes the selected lines an unordered list, or turns them back into paragraphs. |
 | **[Markdown Design View](markdown_view)** | Displays the Markdown design view. |
 | **[Markdown/HTML Preview](markdown_preview)** | Displays a Markdown/HTML preview of the current document. |
 | **[Toggle Narrowing](narrowing_toggle)** | Turns narrowing on or off so that only the selection is editable. |
 | **[Set Narrowing](narrowing_on)** | Turns narrowing on so that only the selection is editable. |
 | **[Reset Narrowing](narrowing_off)** | Turns narrowing off and makes the entire document accessible. |
-| **[Check Spelling](spell_toggle)** | Checks spelling in the document. |
-| **[Check Spelling in All](spell_all)** | Checks spelling in the entire document. |
-| **[Check Spelling in Quoted Lines](spell_quote)** | Checks spelling in quoted lines. |
-| **[Check Spelling in Strings Enclosed in Single Quotation Marks](spell_single_quotes)** | Checks spelling in strings enclosed in single quotation marks. |
-| **[Check Spelling in Strings Enclosed in Double Quotation Marks](spell_double_quotes)** | Checks spelling in strings enclosed in double quotation marks. |
-| **[Check Spelling in Comments](spell_comments)** | Checks spelling in comments. |
-| **[Check Spelling in Script](spell_script)** | Checks spelling in script. |
-| **[Check Spelling in Tags](spell_tags)** | Checks spelling in tags. |
-| **[Check Spelling in Highlighted Text](spell_hilite)** | Checks spelling in highlighted text. |
-| **[Check Spelling in Hyperlinks](spell_hyperlink)** | Checks spelling in hyperlinks. |
-| **[Check Spelling in Unspecified Text](spell_rest)** | Checks spelling in the rest of the document. |
+| **[Check Spelling](spell_toggle)** | Turns spell checking on or off. |
+| **[Check Spelling in All](spell_all)** | Turns spell checking in all parts of the document on or off. |
+| **[Check Spelling in Quoted Lines](spell_quote)** | Turns spell checking in quoted lines on or off. |
+| **[Check Spelling in Strings Enclosed in Single Quotation Marks](spell_single_quotes)** | Turns spell checking in strings enclosed in single quotation marks on or off. |
+| **[Check Spelling in Strings Enclosed in Double Quotation Marks](spell_double_quotes)** | Turns spell checking in strings enclosed in double quotation marks on or off. |
+| **[Check Spelling in Comments](spell_comments)** | Turns spell checking in comments on or off. |
+| **[Check Spelling in Script](spell_script)** | Turns spell checking in script on or off. |
+| **[Check Spelling in Tags](spell_tags)** | Turns spell checking in tags on or off. |
+| **[Check Spelling in Highlighted Text](spell_hilite)** | Turns spell checking in highlighted text on or off. |
+| **[Check Spelling in Hyperlinks](spell_hyperlink)** | Turns spell checking in hyperlinks on or off. |
+| **[Check Spelling in Unspecified Text](spell_rest)** | Turns spell checking in unspecified text not covered by the previous options on or off. |
 | **[Dictionary](spell_dictionary)** | Selects this dictionary to check spelling (multiple items). |
 | **[Previous Misspelling](spell_prev)** | Jumps to the previous misspelling in this document. |
 | **[Next Misspelling](spell_next)** | Jumps to the next misspelling in this document. |

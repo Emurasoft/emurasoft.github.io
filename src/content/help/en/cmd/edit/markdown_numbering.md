@@ -2,7 +2,7 @@
 
 ## Summary
 
-Inserts an ordered list.
+Makes the selected lines an ordered list, or turns them back into paragraphs.
 
 ## Description
 

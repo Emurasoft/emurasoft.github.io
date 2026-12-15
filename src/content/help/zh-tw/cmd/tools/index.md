@@ -67,7 +67,7 @@
 | **[自訂更新](customize_update)** | 開啟自訂對話方塊中的更新頁面。 |
 | **[自訂說明](customize_help)** | 開啟自訂對話方塊中的說明頁面。 |
 | **[自訂代理伺服器](customize_proxy)** | 開啟自訂對話方塊中的代理伺服器頁面。 |
-| **[自訂語言](customize_lang)** | 開啟自訂對話方塊中的語言頁面。 |
+| **[自訂語言](customize_lang)** | 開啟自訂對話方塊中的語言/圖示頁面。 |
 | **[自訂工具列選項](customize_toolbar_options)** | 開啟自訂對話方塊的工具列選項頁面。 |
 | **[自訂工具列按鈕](customize_toolbar_buttons)** | 開啟自訂對話方塊的工具列按鈕頁面。 |
 | **[自訂功能表](customize_menus)** | 開啟自訂對話方塊的功能表頁面。 |

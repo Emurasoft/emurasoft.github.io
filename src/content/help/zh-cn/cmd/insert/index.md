@@ -4,17 +4,17 @@
 | --- | --- |
 | **[时间和日期](../insert/insert_date)** | 插入时间与日期。 |
 | **[日期与时间](../insert/insert_date_time)** | 插入日期与时间。 |
-| **[插入抑音符](../insert/insert_grave)** | 在输入字符 a、e、i、o、u、A、E、I、O、U、\` 或 " 时在该字符上插入抑音符 |
-| **[插入锐音符](../insert/insert_acute)** | 在输入字符 a、d、e、i、o、u、y、A、D、E、I、O、U、Y、' 或 " 时在该字符上插入锐音符 |
-| **[插入扬抑符](../insert/insert_circumflex)** | 在输入字符 a、e、i、o、u、A、E、I、O 或 U 时在该字符上插入扬抑符 |
-| **[插入波形符](../insert/insert_tilde)** | 在输入字符 a、n、o、A、N或O 时在该字符上插入波形符 |
-| **[插入分音符](../insert/insert_diaeresis)** | 在输入字符 a、e、i、o、u、y、A、E、I、O、U 或 Y 时在该字符上插入分音符 |
-| **[插入上圆圈符](../insert/insert_ring_above)** | 在输入字符 a、A 或空格时在该字符上插入上圆圈符 |
+| **[插入抑音符](../insert/insert_grave)** | 在输入字母、\` 或 " 时插入带抑音符的字符 |
+| **[插入锐音符](../insert/insert_acute)** | 在输入字母、' 或 " 时插入带锐音符的字符 |
+| **[插入扬抑符](../insert/insert_circumflex)** | 在输入字母时插入带扬抑符的字符 |
+| **[插入波形符](../insert/insert_tilde)** | 在输入字母时插入带波形符的字符 |
+| **[插入分音符](../insert/insert_diaeresis)** | 在输入字母或空格时插入带分音符的字符 |
+| **[插入上圆圈符](../insert/insert_ring_above)** | 在输入 a、u、A、U 或空格时插入带上圆圈符的字符 |
 | **[插入合字](../insert/insert_ligature)** | 在输入字符 a、o、s、A 或 O 时插入合字 |
 | **[插入下加符](../insert/insert_cedilla)** | 在输入字符 c 或 C 时在该字符上插入下加符。 |
-| **[插入划线符](../insert/insert_stroke)** | 在输入字符 o、O 或 c 时在该字符上插入划线符。 |
-| **[插入变音符](../insert/insert_caron)** | 在输入字符 a、i、o、u、A、I、O 或 U 时在该字符上插入一个变音符 |
-| **[插入长音符](../insert/insert_macron)** | 以键入字母的方式插入一个长音符。 |
+| **[插入划线符](../insert/insert_stroke)** | 在输入 o、l、e、O、L、E、A 或 C 时插入带划线符的字符，输入 c 时插入美分符号。 |
+| **[插入变音符](../insert/insert_caron)** | 在输入字母或空格时插入带变音符的字符 |
+| **[插入长音符](../insert/insert_macron)** | 以键入字母或空格的方式插入带长音符的字符。 |
 | **[插入倒转的问号](../insert/insert_inverted_question)** | 插入一个倒转的问号。 |
 | **[插入倒转的感叹号](../insert/insert_inverted_exclamation)** | 插入一个倒转的感叹号。 |
 | **[插入版权符](../insert/insert_copyright)** | 插入版权符号。 |

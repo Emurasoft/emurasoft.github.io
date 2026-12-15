@@ -7,8 +7,8 @@
 | **[搜尋選項](../tools/ql_options)** | 打開快速啟動視窗並選擇選項模式。 |
 | **[鍵盤配置](keyboard_map)** | 顯示所有可用的鍵盤快速鍵。 |
 | **[如何購買](help_regist)** | 顯示如何購買 EmEditor 的資訊。 |
-| **[線上說明](help_internet)** | 顯示線上說明。 |
-| [**本機說明**](help_local) | 顯示本機說明。 |
+| **[線上說明](help_internet)** | 選擇線上說明作為要顯示的說明。 |
+| [**本機說明**](help_local) | 選擇本機說明作為要顯示的說明。 |
 | **[開啟 EmEditor 主頁](web_home)** | 開啟 EmEditor 主頁。 |
 | **[檢查更新](check_updates)** | 連結到 Emurasoft 伺服器以檢查 EmEditor 可用的更新版本。 |
 | **[自訂更新檢查程式](customize_update_checker)** | 自訂更新檢查程式。 |

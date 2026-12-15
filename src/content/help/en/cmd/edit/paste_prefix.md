@@ -2,7 +2,7 @@
 
 ## Summary
 
-Inserts the contents of the Clipboard in quotation marks.
+Inserts the contents of the Clipboard with the quote character at the start of each line.
 
 ## Description
 

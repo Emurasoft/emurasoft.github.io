@@ -4,17 +4,17 @@
 | --- | --- |
 | **[時間和日期](../insert/insert_date)** | 插入時間和日期。 |
 | **[日期和時間](../insert/insert_date_time)** | 插入日期和時間。 |
-| **[插入抑音符號](../insert/insert_grave)** | 以輸入a, e, i, o, u, A, E, I, O, U, \` 或 "的方式插入抑音符號。 |
-| **[插入尖音符號](../insert/insert_acute)** | 以輸入a, d, e, i, o, u, y, A, D, E, I, O, U, Y, '或"的方式插入尖音符號。 |
-| **[插入抑揚符號](../insert/insert_circumflex)** | 以輸入a, e, i, o, u, A, E, I, O或U的方式插入抑揚符號。 |
-| **[插入波狀符號](../insert/insert_tilde)** | 以鍵入a, n, o, A, N 或 O的方式插入波狀符號。 |
-| **[插入分音符號](../insert/insert_diaeresis)** | 以鍵入a, e, i, o, u, y, A, E, I, O, U 或 Y的方式插入分音符號。 |
-| **[插入圓環重音符號](../insert/insert_ring_above)** | 以鍵入A或空格的方式插入一個圓環重音符號。 |
+| **[插入抑音符號](../insert/insert_grave)** | 以輸入字母、\` 或 "的方式插入帶抑音符號的字元。 |
+| **[插入尖音符號](../insert/insert_acute)** | 以輸入字母、' 或 "的方式插入帶尖音符號的字元。 |
+| **[插入抑揚符號](../insert/insert_circumflex)** | 以輸入字母的方式插入帶抑揚符號的字元。 |
+| **[插入波狀符號](../insert/insert_tilde)** | 以鍵入字母的方式插入帶波狀符號的字元。 |
+| **[插入分音符號](../insert/insert_diaeresis)** | 以鍵入字母或空格的方式插入帶分音符號的字元。 |
+| **[插入圓環重音符號](../insert/insert_ring_above)** | 以鍵入a, u, A, U或空格的方式插入帶圓環重音符號的字元。 |
 | **[插入連字符號](../insert/insert_ligature)** | 以鍵入a, o, s, A或O的方式插入連字符號。 |
 | **[插入下加符號](../insert/insert_cedilla)** | 以鍵入c或C的方式插入一個下加符號。 |
-| **[插入畫線符號](../insert/insert_stroke)** | 以鍵入o, O 或 c的方式插入一個畫線符號。 |
-| **[插入變音符號](../insert/insert_caron)** | 以輸入a, i, o, u, A, I, O, 或 U的方式插入一個變音符號 |
-| **[插入長音符號](../insert/insert_macron)** | 以鍵入字母的方式插入一個長音符號。 |
+| **[插入畫線符號](../insert/insert_stroke)** | 以鍵入o, l, e, O, L, E, A或C的方式插入帶畫線符號的字元，或以鍵入c的方式插入美分符號。 |
+| **[插入變音符號](../insert/insert_caron)** | 以輸入字母或空格的方式插入帶變音符號的字元。 |
+| **[插入長音符號](../insert/insert_macron)** | 以鍵入字母或空格的方式插入帶長音符號的字元。 |
 | **[插入倒轉的問號](../insert/insert_inverted_question)** | 插入一個倒轉的問號。 |
 | **[插入倒轉的驚嘆號](../insert/insert_inverted_exclamation)** | 插入一個倒轉的驚嘆號。 |
 | **[插入版權符](../insert/insert_copyright)** | 插入版權符號。 |

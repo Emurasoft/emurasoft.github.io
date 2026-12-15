@@ -5,8 +5,8 @@
 | **[New Text](file_new)** | Creates a new text file. |
 | [**New**(popup menu)](new_config_popup) | Shows a popup menu to create a new file with a specified configuration. |
 | **[New and Paste](file_new_paste)** | Creates a new file and inserts the contents of the Clipboard. |
-| [**New and Paste in Quotes**](file_new_paste_prefix) | Creates a new file and inserts the contents of the Clipboard in quotes. |
-| [**New File, Paste in Quotes and Newline Characters**](file_new_paste_prefix_return) | Creates a new file and inserts the contents of the Clipboard in quotes with newline characters. |
+| [**New and Paste in Quotes**](file_new_paste_prefix) | Creates a new file and inserts the contents of the Clipboard with the quote character at the start of each line. |
+| [**New File, Paste in Quotes and Newline Characters**](file_new_paste_prefix_return) | Creates a new file and inserts the contents of the Clipboard with the quote character at the start of each line and newline characters at the wrap points. |
 | [**Display Tray Icon**](new_tray_icon) | Displays a new System Tray icon. |
 | [**List of New Configurations**](file_new_config) | Creates a new file with a specified configuration (multiple items). |
 | **[Open](file_open)** | Opens an existing file. |

@@ -2,7 +2,7 @@
 
 ## Summary
 
-Sorts lines randomly.
+Sorts the lines randomly.
 
 ## Description
 

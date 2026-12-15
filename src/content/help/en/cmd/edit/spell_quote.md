@@ -2,7 +2,7 @@
 
 ## Summary
 
-Checks spelling in quoted lines.
+Turns spell checking in quoted lines on or off.
 
 ## Description
 

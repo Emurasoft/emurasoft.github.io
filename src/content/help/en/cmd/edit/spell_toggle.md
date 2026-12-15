@@ -2,7 +2,7 @@
 
 ## Summary
 
-Checks spelling in the document.
+Turns spell checking on or off.
 
 ## Description
 

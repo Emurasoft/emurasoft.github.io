@@ -2,7 +2,7 @@
 
 ## Summary
 
-Checks spelling in hyperlinks.
+Turns spell checking in hyperlinks on or off.
 
 ## Description
 

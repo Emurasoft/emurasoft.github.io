@@ -2,7 +2,7 @@
 
 ## Summary
 
-Checks spelling in the entire document.
+Turns spell checking in all parts of the document on or off.
 
 ## Description
 

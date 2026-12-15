@@ -2,7 +2,7 @@
 
 ## Summary
 
-Removes newline characters at wrap points in the current selection.
+Joins the selected lines of each paragraph by removing the newline characters between them.
 
 ## Description
 

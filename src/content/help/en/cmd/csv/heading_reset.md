@@ -2,7 +2,7 @@
 
 ## Summary
 
-Unfreezes column headings.
+Unfreezes the column headings.
 
 ## Description
 

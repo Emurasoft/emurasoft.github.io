@@ -2,7 +2,7 @@
 
 ## Summary
 
-Uses local help when help is displayed.
+Selects local help as the help to display.
 
 ## Description
 

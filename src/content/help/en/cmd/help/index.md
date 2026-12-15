@@ -6,8 +6,8 @@
 | **[Search Commands](../tools/ql_commands)** | Displays the **Quick Launch** window and selects **Commands** mode. |
 | **[Search Options](../tools/ql_options)** | Displays the **Quick Launch** window and selects **Options** mode. |
 | **[Keyboard Map](keyboard_map)** | Displays all available keyboard shortcuts. |
-| **[Online Help](help_internet)** | Displays online help. |
-| [**Local Help**](help_local) | Displays Local Help. |
+| **[Online Help](help_internet)** | Selects online help as the help to display. |
+| [**Local Help**](help_local) | Selects local help as the help to display. |
 | **[How to Purchase](help_regist)** | Displays information about purchasing EmEditor. |
 | **[Go to EmEditor Home Page](web_home)** | Opens the EmEditor website. |
 | **[Check for Updates](check_updates)** | Checks for new versions of EmEditor by connecting to the Emurasoft server. |

@@ -2,7 +2,7 @@
 
 ## Summary
 
-Checks spelling in comments.
+Turns spell checking in comments on or off.
 
 ## Description
 

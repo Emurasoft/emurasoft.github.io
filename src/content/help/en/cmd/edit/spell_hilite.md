@@ -1,7 +1,7 @@
 # Check Spelling in Highlighted Text command
 ## Summary
 
-Checks spelling in highlighted text.
+Turns spell checking in highlighted text on or off.
 
 ## Description
 

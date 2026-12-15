@@ -2,7 +2,7 @@
 
 ## Summary
 
-Inserts a character with a stroke by typing o, O or c.
+Inserts a character with a stroke by typing o, l, e, O, L, E, A or C, or a cent sign by typing c.
 
 ## Description
 
