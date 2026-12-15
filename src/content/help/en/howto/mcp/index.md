@@ -104,7 +104,7 @@ Once the MCP connector is enabled for your app, try asking an EmEditor-related q
 
 While generating a response, the app may show a message indicating that the AI is using the EmEditor Help Pages connector to retrieve information. The response should include accurate, up-to-date information on the topic, sourced directly from the help pages.
 
-## Security
+## Security for EmEditor MCP
 
 EmEditor MCP takes several measures to ensure only authorized connections are made.
 
@@ -117,6 +117,8 @@ The AI app makes an MCP connection to `emeditor-mcp.exe`, which is a shim. The s
                                └──────────────────┘
 ```
 
+- The MCP connection to EmEditor is local via STDIO, not over the internet.
 - The MCP server and EmEditor verify each other's digital signature, so each side accepts only an official Emurasoft program.
 - On Windows, the named pipe between them is set to EmEditor's integrity level, so an MCP server running with normal permissions cannot connect to EmEditor running as administrator. If EmEditor runs as administrator, the AI app and the MCP server must also run as administrator.
 - On a Mac, the connection uses a Unix socket that only your user account can open, and both sides check that the other runs as the same user. An MCP server running with normal permissions cannot connect to EmEditor running as root.
+- Each tool carries an annotation that indicates whether it is read-only or may modify your document, so your AI app is aware about which tools only read and which ones can modify files.
