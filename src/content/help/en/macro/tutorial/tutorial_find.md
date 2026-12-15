@@ -36,21 +36,21 @@ to the top of the file.
 The [Find Method](../selection/selection_find) returns 1 if the search string is found. Otherwise, 0 is returned.
 In this example, the search string is found and 1 is returned, so the Then clause,
 that is [alert Method](../window/window_alert), is executed.
-The [alert Method](../window/window_alert) displays a simple message box with a OK button and the string of
+The [alert Method](../window/window_alert) displays a simple message box with an OK button and the string of
 the argument. In our tutorial, it displays the text "Found!".
 The second argument of the [Find Method](../selection/selection_find)
 allows you to specify a variety of flags. See the argument explanations of the
 [Find Method](../selection/selection_find) for more details.
 Normally, the execution of a macro is not terminated when the search string is not found. There is an exception, however.
-If you execute a macro with theStop if Search Fails check box selected in theRun with Temporary Options command
-under theMacro menu, the execution of the macro is terminated when the search string is not found.
-ThisRun with Temporary Options lets you perform searches in flexible ways. For example, if you want to repeat
+If you execute a macro with the **Stop if search fails** check box selected in the [**Run with Temporary Options** command](../../cmd/macros/macro_run_options)
+under the **Macros** menu, the execution of the macro is terminated when the search string is not found.
+The **Run with Temporary Options** command lets you perform searches in flexible ways. For example, if you want to repeat
 an operation, such as search and replace, and you don't know how many times the operation will occur,
 you can have the search terminate upon the failure of the search, without modifying the macro,
 by specifying the number of operations to repeat in greater numbers than you think you need.
 If you want to terminate the execution of a macro upon the failure of the search
-without using theRun with Temporary Options command, then you need to modify the macro.
-That is, when the [Find Method](../selection/selection_find) return 0, you terminate the macro.
+without using the **Run with Temporary Options** command, then you need to modify the macro.
+That is, when the [Find Method](../selection/selection_find) returns 0, you terminate the macro.
 The following code will do it:
 
 ### \[JavaScript\]

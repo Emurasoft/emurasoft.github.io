@@ -1,4 +1,4 @@
-# 显示一个消息框 (教程)
+# 显示一个消息框 (教程) {{win}}
 
 要在一个消息框中显示简单的文本，你能用 [alert 方法](../window/window_alert) 或 [confirm 方法](../window/window_confirm)。然而，alert 方法仅显示「确定」按钮，confirm 方法仅显示「确定」和「取消」按钮。要在消息框中显示更多复杂的文本，请用 WshShell 对象的 Popup 方法。
 

@@ -12,7 +12,7 @@ the Toolbar.
 
 ## Tips
 
-- EmEditor cannot record all operations. For example, mouse cursor movement is
-not allowed during the quick macro, because it cannot be recorded.
+- EmEditor cannot record all operations. Clicks and selections that you make
+with the mouse are recorded, but the movement of the mouse pointer itself is not.
 - By default, CTRL + SHIFT + R (Start/Stop Macro Record) and CTRL + SHIFT + P (Run
 Macro) keys are assigned as these commands.

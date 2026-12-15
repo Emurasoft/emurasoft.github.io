@@ -26,7 +26,13 @@ document.selection.CharRight True, 9
 document.selection.ChangeCase eeCaseUpperCase
 ```
 
-위의 매크로를 저장하고 새 EmEditor 창에서 실행합니다. 선택한 텍스트의 문자가 대문자로 변환된 것을 확인할 수 있습니다: TEXT EDITor. [ChangeCase 메서드](../selection/selection_changecase)는 문자를 대문자로 변환할지 소문자로 변환할지를 지정하는 인수를 받습니다. 마찬가지로 선택 범위의 문자를 변환하는 다음 메서드가 제공됩니다. 메서드가 받는 인수에 대한 설명 등 자세한 내용은 각 메서드를 참조하십시오.
+위의 매크로를 저장하고 새 EmEditor 창에서 실행합니다. 선택한 텍스트의 문자가 대문자로 변환된 것을 확인할 수 있습니다.
+
+TEXT EDITor.
+
+[ChangeCase 메서드](../selection/selection_changecase)는 문자를 대문자로 변환할지 소문자로 변환할지를 지정하는 인수를 받습니다.
+
+마찬가지로 선택 범위의 문자를 변환하는 다음 메서드가 제공됩니다. 메서드가 받는 인수에 대한 설명 등 자세한 내용은 각 메서드를 참조하십시오.
 |  |  |
 | --- | --- |
 | [ChangeCase](../selection/selection_changecase) | 문자를 대문자 또는 소문자로 변환합니다. |

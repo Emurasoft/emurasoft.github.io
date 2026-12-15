@@ -17,7 +17,11 @@ document.selection.Text = "EmEditor supports macros."
 document.selection.NewLine
 document.selection.Text = Chr(9) & "EmEditor is a text editor."
 ```
-두 번째 줄에 추가한 [NewLine 메서드](../selection/selection_newline)는 커서 위치에 개행 문자를 삽입합니다. 세 번째 줄의 코드는 문자열의 시작 부분에 탭 문자를 삽입합니다. 탭 문자는 JavaScript에서는 "\\t", VBScript에서는 Chr(9)로 나타냅니다. VBScript 상수 vbTab을 탭 문자로 사용할 수도 있습니다. 다음 표는 두 스크립트 언어에서 자주 사용하는 이스케이프 시퀀스입니다.
+두 번째 줄에 추가한 [NewLine 메서드](../selection/selection_newline)는 커서 위치에 개행 문자를 삽입합니다.
+
+세 번째 줄의 코드는 문자열의 시작 부분에 탭 문자를 삽입합니다. 탭 문자는 JavaScript에서는 "\\t", VBScript에서는 Chr(9)로 나타냅니다. VBScript 상수 vbTab을 탭 문자로 사용할 수도 있습니다.
+
+다음 표는 두 스크립트 언어에서 자주 사용하는 이스케이프 시퀀스입니다.
 
 ### \[JavaScript\]
 

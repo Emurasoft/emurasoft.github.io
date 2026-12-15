@@ -26,8 +26,8 @@ document.selection.CharLeft False, 12
 | --- | --- |
 |[CharLeft](../selection/selection_charleft) | 把光标向左移动指定的字符数。等同于左箭头键。 |
 |[CharRight](../selection/selection_charright) | 把光标向右移动指定的字符数。等同于右箭头键。 |
-|[LineDown](../selection/selection_linedown) | 把光标向下移动指定的字符数。等同于下移箭头键。 |
-|[LineUp](../selection/selection_lineup) | 把光标向上移动指定的字符数。等同于上移箭头键。 |
+|[LineDown](../selection/selection_linedown) | 把光标向下移动指定的行数。等同于下移箭头键。 |
+|[LineUp](../selection/selection_lineup) | 把光标向上移动指定的行数。等同于上移箭头键。 |
 |[WordLeft](../selection/selection_wordleft) | 把光标往左移一个单词。等同于 CTRL + 左箭头键。 |
 |[WordRight](../selection/selection_wordright) | 把光标往右移一个单词。等同于 CTRL + 右箭头键。 |
 |[PageDown](../selection/selection_pagedown) | 把光标下移一页。等同于向下翻页键。 |
@@ -38,7 +38,7 @@ document.selection.CharLeft False, 12
 |[EndOfDocument](../selection/selection_endofdocument) | 把光标移到文档的结尾。等同于 CTRL+ END。 |
 |[GoToBrace](../selection/selection_gotobrace) | 把光标移到匹配的括号处。 |
 
-下列方法移动光标到到指定的行或数位。
+下列方法移动光标到指定的行或列。
 |     |     |
 | --- | --- |
 |[SetActivePoint](../selection/selection_setactivepoint) | 设置光标位置。 |

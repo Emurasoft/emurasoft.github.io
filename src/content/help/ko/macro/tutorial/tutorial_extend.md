@@ -23,7 +23,15 @@ document.selection.CharLeft False, 12
 document.selection.DeleteLeft 15
 document.selection.CharRight True, 9
 ```
-위의 매크로를 저장하고 새 EmEditor 창에서 실행합니다. "text edit" 부분이 text editor와 같이 강조 표시되는 것을 확인할 수 있습니다. CharRight 메서드의 첫 번째 매개 변수에 true를 전달했기 때문에 커서가 이동하면서 선택 범위도 변경되었습니다. 이는 SHIFT 키를 누른 채로 오른쪽 화살표 키를 누른 것과 같은 효과입니다. 마찬가지로 커서 이동 메서드 대부분은 선택 범위를 변경하는 인수를 받습니다([커서 이동](tutorial_move) 참조). 선택 범위를 변경하는 메서드는 이 밖에도 있습니다.
+위의 매크로를 저장하고 새 EmEditor 창에서 실행합니다. 다음 텍스트에서 "text edit" 부분이 강조 표시되는 것을 확인할 수 있습니다.
+
+text editor.
+
+[CharRight 메서드](../selection/selection_charright)의 첫 번째 매개 변수에 true를 전달했기 때문에 커서가 이동하면서 선택 범위도 변경되었습니다. 이는 SHIFT 키를 누른 채로 오른쪽 화살표 키를 누른 것과 같은 효과입니다.
+
+마찬가지로 커서 이동 메서드 대부분은 선택 범위를 변경하는 인수를 받습니다([커서 이동](tutorial_move) 참조).
+
+선택 범위를 변경하는 메서드는 이 밖에도 있습니다.
 |  |  |
 | --- | --- |
 | [SelectAll](../selection/selection_selectall) | 텍스트 전체를 선택합니다. CTRL + A 키와 같습니다. |

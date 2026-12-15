@@ -25,10 +25,10 @@ document.selection.DeleteLeft 15
 Save the above macro and run it in a new EmEditor window. Notice that the 15 characters from
 the left side
 of the text editor (that is, "(tab)EmEditor is a ") are deleted. The text should now read as follows:
-"EmEditor supports macros ."
+"EmEditor supports macros."
 "text editor."
-DeleteLeftMethod deletes the specified number of characters from the left side of a string.
-If text is being selected, the selected text is deleted; pressing the Backspacekey on your keyboard gives you
+[DeleteLeft Method](../selection/selection_deleteleft) deletes the specified number of characters from the left side of a string.
+If text is being selected, the selected text is deleted; pressing the Backspace key on your keyboard gives you
 the same effect.
 Similarly, the following methods are provided to delete characters:
 |     |     |

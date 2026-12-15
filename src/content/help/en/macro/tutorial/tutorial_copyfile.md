@@ -1,6 +1,6 @@
 # Copy a File (Tutorial)
 
-To copy a file, CopyFile Method of a FileSystemObject.
+To copy a file, use the CopyFile Method of a FileSystemObject.
 
 The following example code creates a backup of an open file.
 

@@ -1,4 +1,4 @@
-# 顯示一個消息方塊 (教程)
+# 顯示一個消息方塊 (教程) {{win}}
 
 要在一個消息方塊中顯示簡單的文字，您能用 [alert 方法](../window/window_alert) 或 [confirm 方法](../window/window_confirm)。然而，alert 方法僅顯示「OK」按鈕，而 confirm 方法僅顯示「OK」和「Cancel」按鈕。要在消息方塊中顯示更多復雜的文字，請用 WshShell 對象的 Popup 方法。
 

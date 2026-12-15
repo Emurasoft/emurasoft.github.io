@@ -1,4 +1,4 @@
-# Get the Name of a Computer User (Tutorial)
+# Get the Name of a Computer User (Tutorial) {{win}}
 
 To get the name of a computer user, use the UserName Property of WshNetwork Object.
 

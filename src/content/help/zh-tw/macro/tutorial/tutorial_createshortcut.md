@@ -1,4 +1,4 @@
-# 創建一個捷徑 (教程)
+# 創建一個捷徑 (教程) {{win}}
 
 要創建一個捷徑，用 WshShell 對象的 CreateShortcut 方法。
 

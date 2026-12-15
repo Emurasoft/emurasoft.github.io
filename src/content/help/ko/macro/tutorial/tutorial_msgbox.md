@@ -1,4 +1,4 @@
-# 메시지 상자 표시 (튜토리얼)
+# 메시지 상자 표시 (튜토리얼) {{win}}
 
 메시지 상자에 간단한 텍스트를 표시하려면 [alert 메서드](../window/window_alert) 또는 [confirm 메서드](../window/window_confirm)를 사용할 수 있습니다. 하지만 alert 메서드는 확인 버튼만 표시하고, confirm 메서드는 확인 및 취소 버튼만 표시합니다. 메시지 상자에 더 복잡한 텍스트를 표시하려면 WshShell 개체의 Popup 메서드를 사용하십시오.
 

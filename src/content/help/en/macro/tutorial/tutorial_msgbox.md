@@ -1,4 +1,4 @@
-# Display a Message Box (Tutorial)
+# Display a Message Box (Tutorial) {{win}}
 
 To display simple text in a message box, you can use [alert Method](../window/window_alert) or [confirm Method](../window/window_confirm).
 However, the alert method displays only an OK button, and the confirm method displays only OK and Cancel buttons.

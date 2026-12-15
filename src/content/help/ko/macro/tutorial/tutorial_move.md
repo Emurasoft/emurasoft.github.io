@@ -19,7 +19,13 @@ document.selection.NewLine
 document.selection.Text = Chr(9) & "EmEditor is a text editor."
 document.selection.CharLeft False, 12
 ```
-매크로를 저장하고 새 EmEditor 창에서 실행합니다. 커서가 줄의 끝에서 왼쪽으로 12문자 떨어진 위치, 즉 "text editor"의 첫 번째 't' 문자 위치에 있는 것을 확인할 수 있습니다. [CharLeft 메서드](../selection/selection_charleft)는 커서를 지정한 문자 수만큼 왼쪽으로 이동합니다. [CharLeft 메서드](../selection/selection_charleft)의 첫 번째 인수(false)는 선택 범위를 변경할지 여부를 지정합니다. 즉, 키보드의 왼쪽 화살표 키를 사용할 때 SHIFT 키를 함께 사용할지 여부를 지정합니다. 커서 이동을 조작하는 다음 메서드가 제공됩니다.
+매크로를 저장하고 새 EmEditor 창에서 실행합니다. 커서가 줄의 끝에서 왼쪽으로 12문자 떨어진 위치, 즉 "text editor"의 첫 번째 't' 문자 위치에 있는 것을 확인할 수 있습니다.
+
+[CharLeft 메서드](../selection/selection_charleft)는 커서를 지정한 문자 수만큼 왼쪽으로 이동합니다.
+
+[CharLeft 메서드](../selection/selection_charleft)의 첫 번째 인수(false)는 선택 범위를 변경할지 여부를 지정합니다. 즉, 키보드의 왼쪽 화살표 키를 사용할 때 SHIFT 키를 함께 사용할지 여부를 지정합니다.
+
+커서 이동을 조작하는 다음 메서드가 제공됩니다.
 |  |  |
 | --- | --- |
 | [CharLeft](../selection/selection_charleft) | 커서를 지정한 문자 수만큼 왼쪽으로 이동합니다. 왼쪽 화살표 키와 같습니다. |
@@ -36,7 +42,7 @@ document.selection.CharLeft False, 12
 | [EndOfDocument](../selection/selection_endofdocument) | 커서를 문서의 끝으로 이동합니다. CTRL+ END와 같습니다. |
 | [GoToBrace](../selection/selection_gotobrace) | 커서를 대응하는 괄호로 이동합니다. |
 
-다음 메서드는 커서를 지정한 줄 또는 자릿수 위치로 이동합니다.
+다음 메서드는 커서를 지정한 줄 또는 열 위치로 이동합니다.
 |  |  |
 | --- | --- |
 | [SetActivePoint](../selection/selection_setactivepoint) | 커서 위치를 설정합니다. |

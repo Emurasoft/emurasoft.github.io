@@ -11,7 +11,7 @@ Let's start our tutorial by typing the following text:
 After typing the text, select the [**Start/Stop Macro Record** command](../../cmd/macros/quick_macro_record) again.
 The video camera icon should return to the original Windows mouse pointer.
 
-We have now recorded the insertion of the text "EmEditor supports macros _."_ into EmEditor.
+We have now recorded the insertion of the text "EmEditor supports macros." into EmEditor.
 
 We call this a "temporary macro" since it has not yet been saved to a file
 (it is temporarily saved in the Windows Registry). You can execute the temporary
@@ -25,4 +25,4 @@ If you want to record and execute multiple macros, however, you need to save the
 
 ## Tips
 
-EmEditor can record most operations involving keystrokes and mouse pointer movements.
+EmEditor can record most keystrokes and commands, as well as clicks and selections that you make with the mouse. The movement of the mouse pointer itself is not recorded.

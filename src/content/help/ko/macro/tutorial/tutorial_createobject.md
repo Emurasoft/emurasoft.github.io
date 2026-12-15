@@ -1,4 +1,4 @@
-# 개체 만들기 (튜토리얼)
+# 개체 만들기 (튜토리얼) {{win}}
 
 이 섹션에서는 Windows에서 사용할 수 있는 다른 개체를 사용하는 편리한 방법을 소개합니다. 개체를 사용하려면 JavaScript(JScript)에서는 ActiveXObject 개체를, VBScript에서는 CreateObject 함수를 사용합니다. JavaScript(V8)는 이 방법을 지원하지 않습니다.
 

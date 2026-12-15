@@ -1,4 +1,4 @@
-# Create a Shortcut (Tutorial)
+# Create a Shortcut (Tutorial) {{win}}
 
 To create a shortcut, use the CreateShortcut Method of a WshShell Object.
 

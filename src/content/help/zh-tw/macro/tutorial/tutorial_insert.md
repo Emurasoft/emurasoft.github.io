@@ -17,14 +17,14 @@ document.selection.Text = "EmEditor supports macros."
 document.selection.NewLine
 document.selection.Text = Chr(9) & "EmEditor is a text editor."
 ```
-被添加到第二行的[NewLine 方法](../selection/selection_newline) 會在游標位置插入一個新的行。在第三行的代碼會在字串起始位置插入一個 tab 字元。一個 tab 字元在 JavaScript 中由 "\\t" 表示，在 VBScript 中由 Chr(9) 表示。您同樣能用 VBScript 常數，vbTab，作為一個 tab 字元。
-下清單格列出了在 JavaScript 和 VBScript 常用的逸出序列。
+被添加到第二行的 [NewLine 方法](../selection/selection_newline) 會在游標位置插入一個新的行。在第三行的代碼會在字串起始位置插入一個 tab 字元。一個 tab 字元在 JavaScript 中由 "\\t" 表示，在 VBScript 中由 Chr(9) 表示。您同樣能用 VBScript 常數，vbTab，作為一個 tab 字元。
+下列表格列出了在 JavaScript 和 VBScript 常用的逸出序列。
 
 ### \[JavaScript\]
 
 |     |     |     |
 | --- | --- | --- |
-| \\b | \\u0008 | 后退鍵。 |
+| \\b | \\u0008 | 退格鍵。 |
 | \\t | \\u0009 | 水平 tab。 |
 | \\n | \\u000a | 新行。 |
 | \\f | \\u000c | 換頁。 |
@@ -59,6 +59,6 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 document.selection.Text = "\n";
 ```
 
-插入的僅僅是換行字元 (LF)，而不是 Windows 行尾端的慣例。當您在 EmEditor 中按歸位鍵時，EmEditor 會插入該行所用的行尾端方式 (僅 CR，僅 LF，或 CR+LF) 。如果您想要在按歸位鍵時與在 EmEditor 中有相同的行為，我們建議您用
+插入的僅僅是換行字元 (LF)，而不是 Windows 行尾端的慣例。當您在 EmEditor 中按 Enter 鍵時，EmEditor 會插入該行所用的行尾端方式 (僅 CR，僅 LF，或 CR+LF) 。如果您想要在按 Enter 鍵時與在 EmEditor 中有相同的行為，我們建議您用
 **[NewLine 方法](../selection/selection_newline)**
 或 **[writeln 方法](../document/document_writeln)**。

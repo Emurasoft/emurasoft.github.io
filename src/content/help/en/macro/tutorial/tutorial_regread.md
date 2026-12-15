@@ -1,4 +1,4 @@
-# Manipulate the Registry (Tutorial)
+# Manipulate the Registry (Tutorial) {{win}}
 
 To manipulate the registry, use the RegRead Method, RegWrite Method, and RegDelete Method of WshShell Object.
 

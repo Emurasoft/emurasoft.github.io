@@ -26,7 +26,7 @@ document.selection.CharRight True, 9
 Save the above macro and run it in a new EmEditor Window. Notice that the "text edit" part is displayed highlighted
 as follows:
 text editor.
-We passed true to the first parameter of theCharRight Method, which
+We passed true to the first parameter of the [CharRight Method](../selection/selection_charright), which
 has moved the cursor as well as changed the selection range; pressing the RIGHT
 ARROW key while holding down
 the SHIFT key gives you the same effect.
@@ -40,9 +40,9 @@ More methods are available to change the selection range:
 |[SelectWord](../selection/selection_selectword) | Selects an entire word at the cursor. |
 |[Collapse](../selection/selection_collapse) | Cancels the selection. Equivalent to the ESC key. |
 
-You can setup or check the status of the selection range in the following properties:
+You can set or check the status of the selection range in the following properties:
 |     |     |
 | --- | --- |
 |[IsActiveEndGreater](../selection/selection_isactiveendgreater) | Shows whether the active point matches the end part of the selection range. |
 |[IsEmpty](../selection/selection_isempty) | Shows whether the selection range is empty. |
-|[Mode](../selection/selection_mode) | Gets or setup the selection type(vertical selection, line selection etc.). |
+|[Mode](../selection/selection_mode) | Gets or sets the selection type (vertical selection, line selection, etc.). |

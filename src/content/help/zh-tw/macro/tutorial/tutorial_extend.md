@@ -1,6 +1,6 @@
 # 變更選取範圍 (教程)
 
-要更改選取範圍，添加第六行到我們所示范的巨集中:
+要更改選取範圍，添加第六行到我們所示範的巨集中:
 
 ### \[JavaScript\]
 
@@ -23,9 +23,9 @@ document.selection.CharLeft False, 12
 document.selection.DeleteLeft 15
 document.selection.CharRight True, 9
 ```
-儲存該巨集并在一個新的 EmEditor 視窗中運行它。注意，"text edit" 部分會如下圖所示被亮顯顯示:
+儲存該巨集并在一個新的 EmEditor 視窗中執行它。注意，"text edit" 部分會如下圖所示被反白顯示:
 text editor.
-我們把 true 傳遞到CharRight 方法 的第一個參數中，這樣就變更了游標位置并且改變了選取範圍；您也可以當按住 SHIFT 鍵的同時按右箭頭鍵來進行相同的操作。
+我們把 true 傳遞到 [CharRight 方法](../selection/selection_charright) 的第一個參數中，這樣就變更了游標位置并且改變了選取範圍；您也可以當按住 SHIFT 鍵的同時按右箭頭鍵來進行相同的操作。
 同樣，許多游標移動方法接收參數來變更選取範圍 (詳見 [移動游標](tutorial_move)) 。
 更多變更選取範圍的可用方法:
 |     |     |
@@ -35,9 +35,9 @@ text editor.
 |[SelectWord](../selection/selection_selectword) | 選擇游標位置處的整個單字。 |
 |[Collapse](../selection/selection_collapse) | 取消選取範圍。等同于 ESC 鍵。 |
 
-您能用下列屬性安裝或檢查選取範圍的狀態:
+您能用下列屬性設定或檢查選取範圍的狀態:
 |     |     |
 | --- | --- |
 |[IsActiveEndGreater](../selection/selection_isactiveendgreater) | 顯示活動點是否與選取範圍的結尾部分符合。 |
 |[IsEmpty](../selection/selection_isempty) | 顯示是否選取範圍為空。 |
-|[Mode](../selection/selection_mode) | 獲取或安裝選擇類型 (垂直選擇，行選擇等等) 。 |
+|[Mode](../selection/selection_mode) | 獲取或設定選擇類型 (垂直選擇，行選擇等等) 。 |

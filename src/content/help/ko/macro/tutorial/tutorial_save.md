@@ -1,6 +1,6 @@
 # 매크로 저장 (튜토리얼)
 
-매크로를 저장하려면 [**매크로 저장** 명령](../../cmd/macros/macro_save)을 선택하십시오. **다른 이름으로 저장** 대화 상자가 나타납니다. EmEditor는 기본적으로 내 문서 폴더 아래의 My Macros 폴더를 사용합니다. 기본 폴더를 변경하려면 **[매크로 사용자 지정](../../cmd/macros/customize_macro)** [명령](../../cmd/macros/customize_macro)을 선택한 다음 [**매크로 사용자 지정** 대화 상자](../../dlg/macro_customize/index)의 [**옵션** 페이지](../../dlg/macro_customize/options/index)로 이동하십시오.
+매크로를 저장하려면 [**매크로 저장** 명령](../../cmd/macros/macro_save)을 선택하십시오. **다른 이름으로 저장** 대화 상자가 나타납니다. EmEditor는 기본적으로 **문서** 폴더 아래의 **My Macros** 폴더를 사용합니다. 기본 폴더를 변경하려면 [**매크로 사용자 지정** 명령](../../cmd/macros/customize_macro)을 선택한 다음 [**매크로 사용자 지정** 대화 상자](../../dlg/macro_customize/index)의 [**옵션** 페이지](../../dlg/macro_customize/options/index)로 이동하십시오.
 
 대화 상자 아래쪽의 **파일 형식** 드롭다운 목록 상자에서 JavaScript 또는 VBScript를 선택할 수 있습니다.
 
