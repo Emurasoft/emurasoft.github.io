@@ -17,8 +17,8 @@
 | [NoFullPathIfNotActive](no_full_path_if_not_active) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **활성화 중이 아닐 경우 전체 경로 제외** 체크 박스에 해당합니다. |
 | [NotepadDiary](notepad_diary) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **메모장 호환 가능 다이어리** 체크 박스에 해당합니다. |
 | [PromptInconsistentReturns](prompt_inconsistent_returns) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **일관되지 않은 개행 문자 확인** 체크 박스에 해당합니다. |
-| [PromptInvalid](prompt_invalid) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **잘못된 문자 발견 시 확인** 체크 박스에 해당합니다. |
-| [PromptNull](prompt_null) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **Null 문자 발견시 확인** 체크 박스에 해당합니다. |
+| [PromptInvalid](prompt_invalid) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **잘못된 문자가 있으면 확인** 체크 박스에 해당합니다. |
+| [PromptNull](prompt_null) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **Null 문자가 있으면 확인** 체크 박스에 해당합니다. |
 | [ShowFullPath](show_full_path) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **전체 경로와 함께 파일 이름 표시** 체크 박스에 해당합니다. |
 
 ## 버전

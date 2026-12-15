@@ -1,7 +1,7 @@
 # Markdown/HTML 미리 보기 명령
 ## 요약
 
-현재 문서의 Markdown/HTML 미리 보기 표시.
+현재 문서의 Markdown/HTML 미리 보기를 표시합니다.
 
 ## 설명
 

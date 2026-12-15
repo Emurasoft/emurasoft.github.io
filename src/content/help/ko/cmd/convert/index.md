@@ -39,10 +39,10 @@
 | **[일반 텍스트를 Base64로 (UTF-8)](../convert/encode_base64_utf8)** | UTF-8을 사용하여 선택된 일반 텍스트를 Base64로 인코딩합니다. |
 | **[Base64를 이진 파일로](../convert/decode_base64_binary)** | 선택된 Base64 인코딩 텍스트를 이진 파일로 디코딩합니다. |
 | **[이진 파일을 Base64로](../convert/encode_base64_binary)** | 이진 파일을 Base64로 인코딩합니다. |
-| **[유니코드 정규형 폼 C(정규형 구성)](../convert/unicode_norm_fc)** | 선택한 문자열에 유니코드 정규화 폼 C(정규형 구성) 적용. |
-| **[유니코드 정규형 폼 D(정규형 분해)](../convert/unicode_norm_fd)** | 선택한 문자열에 유니코드 정규화 폼 D(정규형 분해) 적용. |
-| **[유니코드 정규형 폼 KC(호환성 구성)](../convert/unicode_norm_fkc)** | 선택한 문자열에 유니코드 정규화 폼 KC(호환성 구성) 적용. |
-| **[유니코드 정규형 폼 KD(호환성 분해)](../convert/unicode_norm_fkd)** | 선택한 문자열에 유니코드 정규화 폼 KD(호환성 분해) 적용. |
+| **[유니코드 정규형 폼 C(정규형 구성)](../convert/unicode_norm_fc)** | 선택한 문자열에 유니코드 정규화 형식 C(정규 합성)를 적용합니다. |
+| **[유니코드 정규형 폼 D(정규형 분해)](../convert/unicode_norm_fd)** | 선택한 문자열에 유니코드 정규화 형식 D(정규 분해)를 적용합니다. |
+| **[유니코드 정규형 폼 KC(호환성 구성)](../convert/unicode_norm_fkc)** | 선택한 문자열에 유니코드 정규화 형식 KC(호환 합성)를 적용합니다. |
+| **[유니코드 정규형 폼 KD(호환성 분해)](../convert/unicode_norm_fkd)** | 선택한 문자열에 유니코드 정규화 형식 KD(호환 분해)를 적용합니다. |
 | **[Markdown에서 HTML로](../convert/markdown_to_html)** | 선택한 텍스트를 Markdown에서 HTML로 변환합니다. |
 | **[HTML에서 Markdown으로](../convert/html_to_markdown)** | 선택한 텍스트를 HTML에서 Markdown으로 변환합니다. |
 | **[Markdown에서 일반 텍스트로](../convert/markdown_to_text)** | 선택한 텍스트를 Markdown에서 일반 텍스트로 변환합니다. |
