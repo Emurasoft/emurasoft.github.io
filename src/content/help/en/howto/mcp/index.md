@@ -103,3 +103,18 @@ Once the MCP connector is enabled for your app, try asking an EmEditor-related q
 > What is Chat with AI for EmEditor?
 
 While generating a response, the app may show a message indicating that the AI is using the EmEditor Help Pages connector to retrieve information. The response should include accurate, up-to-date information on the topic, sourced directly from the help pages.
+
+## Security
+
+EmEditor MCP takes several measures to ensure only authorized connections are made.
+
+The AI app makes an MCP connection to `emeditor-mcp.exe`, which is a shim. The shim then connects to `EmEditor.exe` through a named pipe on Windows, or a Unix socket on a Mac.
+
+```text
+┌──────────┐    MCP (stdio)    ┌──────────────────┐   named pipe   ┌──────────────┐
+│  AI app  │ ────────────────▶ │ emeditor-mcp.exe │ ─────────────▶ │ EmEditor.exe │
+└──────────┘                   │      (shim)      │                └──────────────┘
+                               └──────────────────┘
+```
+
+The connection is local and limited to the current user. On Windows, the named pipe exists only in the current user's session, cannot be reached from other computers, and cannot be opened by a process running at a lower integrity level; if EmEditor runs as administrator, the AI app and the shim must also run as administrator. The shim and EmEditor check the identity of the process at the other end of the pipe or socket, and released builds also verify its Emurasoft signature.
