@@ -21,7 +21,7 @@ If multiple icons exist in the specified file, specify the index that you use. 0
 Use the icon of calculator (calc.exe)
 
 ```
-#icon = "C:\\WINDOWS\\system32\\calc.exe",0
+#icon = "C:\WINDOWS\system32\calc.exe",0
 ```
 
 ## Version

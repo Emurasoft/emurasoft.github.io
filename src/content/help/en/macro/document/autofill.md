@@ -60,6 +60,7 @@ Specifies a combination of the following values. If omitted, `eeFillDefault` wil
 | eeFlashFill | Performs the Flash Fill action, i.e. extends the values from the source range into the target range based on the detected pattern. This flag is valid only for the vertical direction. |
 | eeFillDontOverwrite | The AutoFill action will not overwrite the existing cells in the target range. Cannot combine with eeFlashFill. |
 | eeFillRepeat | The AutoFill action will be repeated with the new value on a non-empty cell. Cannot combine with eeFlashFill. |
+| eeFillExpandSelection | Selects the destination cells after the AutoFill action. |
 
 `nIncrement`
 
@@ -67,11 +68,11 @@ Specifies the number of increment for a series if only one cell is specified for
 
 ## Return Values
 
-The return value can be a combination of the following values if the method succeeds. The return value of 0 means the method couldn't detect the pattern to complete the AutoFill or Flash Fill action. A negative value means the message failed.
+The return value can be a combination of the following values if the method succeeds. The return value of 0 means the method couldn't detect the pattern to complete the AutoFill or Flash Fill action. If the method fails, an error is raised.
 
 |     |     |
 | --- | --- |
-| eeFillDefault | Copies the values from the source range to the target range, repeating if necessary. |
+| eeFillCopy | Copies the values from the source range to the target range, repeating if necessary. |
 | eeFillSeries | Extends the values in the source range into the target range as a series. |
 | eeFlashFill | Performs the Flash Fill action, i.e. extends the values from the source range into the target range based on the detected pattern. This flag is valid only for the vertical direction. |
 
@@ -81,7 +82,7 @@ The return value can be a combination of the following values if the method succ
 
 ```javascript
 nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries | eeFillDontOverwrite );
-if( nResults >= 0 ) {
+if( nResults != 0 ) {
 alert( "Success" );
 }
 ```
@@ -89,8 +90,8 @@ alert( "Success" );
 ### \[VBScript\]
 
 ```vbscript
-nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries Or eeFillDontOverwrite );
-If nResults >= 0 Then
+nResults = document.AutoFill( 1, 1, 2, 3, 1, 1, 5, 3, eeFillSeries Or eeFillDontOverwrite )
+If nResults <> 0 Then
 alert "Success"
 End If
 ```

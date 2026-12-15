@@ -1,4 +1,4 @@
-# scrollBy Method (WebBar Object)
+# scrollTo Method (WebBar Object)
 
 Scrolls the window to the specified position.
 

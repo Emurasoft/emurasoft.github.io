@@ -10,11 +10,12 @@ Specifies a combination of the following values.
 | eeFindReplaceEscSeq | Uses escape sequences. Cannot be combined with eeFindReplaceRegExp. |
 | eeFindReplaceOnlyWord | Matches only whole words. |
 | eeFindReplaceRegExp | Uses a regular expression for the searched string. Cannot be combined with eeFindReplaceEscSeq. |
+| eeFindWholeString | Matches whole strings. |
 
 ### \[JavaScript\]
 
 ```javascript
-flag = item.Flags;
+flags = item.Flags;
 item.Flags = flags;
 ```
 

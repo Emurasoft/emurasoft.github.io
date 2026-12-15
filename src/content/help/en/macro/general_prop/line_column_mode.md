@@ -7,7 +7,7 @@ Corresponds to the **Line**
 ### \[JavaScript\]
 
 ```javascript
-n Mode = object.LineColumnMode;
+nMode = object.LineColumnMode;
 object.LineColumnMode = nMode;
 ```
 
@@ -30,6 +30,10 @@ Select from the following values.
 | eeLineColumnLogicalA | Line numbers and column positions are counted by real logical lines. Lines numbers and column positions do not depend on how lines are wrapped. A full-width character is counted as two columns. A tab character is counted as one character. |
 | eeLineColumnLogicalW | Line numbers and column positions are counted by real logical lines. Line numbers and column positions do not depend on how lines are wrapped. A full-width character is counted as one column. A tab character is counted as one character. |
 | eeLineColumnTabA | Line numbers and column positions are counted by real logical lines. Line numbers and column positions do not depend on how lines are wrapped. A full-width character is counted as two columns. A tab character is counted as if it were replaced by spaces. |
+
+## Remarks
+
+An error occurs if `nMode` is not one of the values above.
 
 ## Version
 

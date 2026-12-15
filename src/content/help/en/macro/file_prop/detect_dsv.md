@@ -1,6 +1,6 @@
 # DetectDSV Property (FileProp Object)
 
-Corresponds to the **Detect DSV (User-Defined Delimiter-Separated)** check box in the
+Corresponds to the third CSV format in the **CSV files to detect** list box in the
 [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
 ### \[JavaScript\]
@@ -16,6 +16,10 @@ object.DetectDSV = b;
 b = object.DetectDSV
 object.DetectDSV = b
 ```
+
+## Remarks
+
+This property applies to the third CSV format defined in the [**CSV** page](../../dlg/customize/csv/index) of the **Customize** dialog box. By default, the third CSV format is **Semicolon separated**.
 
 ## Version
 

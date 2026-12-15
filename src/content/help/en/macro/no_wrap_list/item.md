@@ -11,14 +11,14 @@ item = list.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = list.Item( Index )
+Set item = list.Item( Index )
 ```
 
 ## Parameters
 
 `Index`
 
-Specifies the index of the item as a one-based integer.
+Specifies the index of the item as a one-based integer, or the name of the item as a string (not case-sensitive).
 
 ## Version
 

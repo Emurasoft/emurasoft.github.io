@@ -18,6 +18,21 @@ n = object.CheckFileChanged
 object.CheckFileChanged = n
 ```
 
+## Parameters
+
+`n`
+
+Specifies one of the following values.
+
+|     |     |
+| --- | --- |
+| 0 | **Ignore** |
+| 1 | **Prompt** |
+| 2 | **Auto-Reload** |
+| 3 | **Keep Locked** |
+
+An error occurs if `n` is not one of the values above.
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

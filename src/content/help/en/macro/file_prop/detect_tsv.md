@@ -1,6 +1,6 @@
 # DetectTSV Property (FileProp Object)
 
-Corresponds to the **Detect TSV (Tab-Separated)** check box in the
+Corresponds to the second CSV format in the **CSV files to detect** list box in the
 [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
 ### \[JavaScript\]
@@ -16,6 +16,10 @@ object.DetectTSV = b;
 b = object.DetectTSV
 object.DetectTSV = b
 ```
+
+## Remarks
+
+This property applies to the second CSV format defined in the [**CSV** page](../../dlg/customize/csv/index) of the **Customize** dialog box. By default, the second CSV format is **Tab-separated**.
 
 ## Version
 

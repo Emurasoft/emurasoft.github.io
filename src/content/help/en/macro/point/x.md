@@ -1,6 +1,6 @@
 # x Property (Point Object)
 
-Represents the horizontal (or character) position of the Point object.
+Represents the one-based horizontal (or character) position of the Point object.
 
 ### \[JavaScript\]
 

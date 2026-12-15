@@ -11,7 +11,7 @@ document.SetCell( yLine, iColumn, str, flags );
 ### \[VBScript\]
 
 ```vbscript
-document.SetCell( yLine, iColumn, str, flags )
+document.SetCell yLine, iColumn, str, flags
 ```
 
 ## Parameters
@@ -30,7 +30,7 @@ Specifies the string to set.
 
 `flags`
 
-Specifies one of the following values.
+Specifies one of the following values. If omitted, eeAutoQuote is specified.
 
 |     |     |
 | --- | --- |

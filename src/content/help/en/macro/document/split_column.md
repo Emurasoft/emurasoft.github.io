@@ -30,9 +30,9 @@ You can specify one of the following values. If omitted, eeSplitIntoColumns is u
 
 |     |     |
 | --- | --- |
-| eeSplitIntoColumns | Splits columns from `iColumn1` through `iColumn2` by the separator and put them into the right columns. |
-| eeSplitIntoLines | Splits columns from `iColumn1` through `iColumn2` by the separator and put them into the lines beneath. |
-| eeSplitIntoNone | Does not split but sort or remove duplicate split strings in columns from `iColumn1` through `iColumn2` by the separator. |
+| eeSplitIntoColumns | Splits the specified columns by the separator and put them into the right columns. |
+| eeSplitIntoLines | Splits the specified columns by the separator and put them into the lines beneath. |
+| eeSplitIntoNone | Does not split but sort or remove duplicate split strings in the specified columns by the separator. |
 
 `strSortType`
 
@@ -57,7 +57,7 @@ option: select one of the sorting options from the table below:
 | V | Sorts reverse. |
 | W | Sorts strings by the number of words. |
 
-(+/-): select one of the sorting options from the table below:
+(+/-): select one of the sorting options from the table below. This field is omitted for R and V:
 
 |     |     |
 | --- | --- |

@@ -6,16 +6,22 @@ Corresponds to the **Normal Line Margin** text box in the
 ### \[JavaScript\]
 
 ```javascript
-b = object.MarginNormal;
-object.MarginNormal = b;
+n = object.MarginNormal;
+object.MarginNormal = n;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.MarginNormal
-object.MarginNormal = b
+n = object.MarginNormal
+object.MarginNormal = n
 ```
+
+## Parameters
+
+`n`
+
+Specifies the margin, from 10 to 32767. An error occurs if the value is outside this range.
 
 ## Version
 

@@ -19,6 +19,10 @@
 | [`RowHeading`](row_heading) | Corresponds to the **Row headings** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
 | [`Title`](title) | Corresponds to the **Toolbar button title** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
 
+## Remarks
+
+Changes made to the properties of a `Csv` object are saved only when its collection is assigned to the [`CsvList` property](../editor/csv_list) of the Editor object, for example `editor.CsvList = csvs;`.
+
 ## Version
 
 Supported on EmEditor Professional Version 15.2 or later.

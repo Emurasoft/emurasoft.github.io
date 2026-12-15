@@ -18,7 +18,7 @@ list.Remove Index
 
 `Index`
 
-Specifies the index of the item as a one-based integer.
+Specifies the index of the item as a one-based integer, or the name of the item as a string (not case-sensitive).
 
 ## Version
 

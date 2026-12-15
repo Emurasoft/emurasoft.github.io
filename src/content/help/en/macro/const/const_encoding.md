@@ -9,7 +9,7 @@
 | eeEncodingUTF7 (65000) | Unicode (UTF-7) |
 | eeEncodingBinary (65539) | Binary (ASCII View) |
 | eeEncodingHex (65540) | Binary (Hexadecimal View) |
-| 29594 | Baltic (iso-8859-4) |
+| 28594 | Baltic (iso-8859-4) |
 | 1257 | Baltic (windows-1257) |
 | 852 | Central European (ibm852) |
 | 28592 | Central European (iso-8859-2) |
@@ -35,9 +35,9 @@
 | 51949 | Korean (euc-kr) |
 | 50225 | Korean (iso-2022-kr) |
 | 874 | Thai (windows-874) |
-| 1254 | Turkish (iso-8859-9) |
+| 1254 | Turkish (windows-1254) |
 | 1258 | Vietnamese (windows-1258) |
-| 1252 | Western European (iso-8859-1) |
+| 1252 | Western European (windows-1252) |
 
 ## Version
 

@@ -12,8 +12,8 @@ OutputBar.Visible = bVisible;
 ### \[VBScript\]
 
 ```vbscript
-bVisible = OutputBar.Visible;
-OutputBar.Visible = bVisible;
+bVisible = OutputBar.Visible
+OutputBar.Visible = bVisible
 ```
 
 ## Version

@@ -1,21 +1,19 @@
 # ShowIndentGuides Property (MarkProp Object)
 
-Corresponds to the Show Indent Guides check box in the Mark tab of Configuration Properties.
+Corresponds to the **Show Indent Guides** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
 ```javascript
 b = object.ShowIndentGuides;
-object.ShowIndentGuides
-= b;
+object.ShowIndentGuides = b;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 b = object.ShowIndentGuides
-object.ShowIndentGuides
-= b
+object.ShowIndentGuides = b
 ```
 
 ## Version

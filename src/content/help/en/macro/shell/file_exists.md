@@ -25,13 +25,13 @@ The name of the file whose existance is to be determined.
 ### \[JavaScript\]
 
 ```javascript
-b = shell.FileExists( "C:\\\\Test\\\\file.txt" );
+b = shell.FileExists( "C:\\Test\\file.txt" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = shell.FileExists( "C:\\Test\\file.txt" )
+b = shell.FileExists( "C:\Test\file.txt" )
 ```
 
 ## Version

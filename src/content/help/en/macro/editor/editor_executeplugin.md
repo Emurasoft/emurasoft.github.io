@@ -41,7 +41,7 @@ Specifies the string parameter to send to the plug-in. The meaning of the parame
 
 ## Return Values
 
-The return value is a negative value If an error occurs. Otherwise, if eePluginExecuteCommand is specified, the return value is 0. If eePluginUserMessage is specified, the meaning of the return values depends on each plug-in. If eePluginQueryStatus is specified, the method returns a combination of the following values.
+If the plug-in cannot be found or the plug-in cannot be run, an error occurs. Otherwise, if eePluginExecuteCommand is specified, the return value is 0. If eePluginUserMessage is specified, the meaning of the return values depends on each plug-in. If eePluginQueryStatus is specified, the method returns a combination of the following values.
 
 |     |     |
 | --- | --- |
@@ -54,7 +54,7 @@ The return value is a negative value If an error occurs. Otherwise, if eePluginE
 
 ```javascript
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 0, "<${1:p}>${2:${SelText}}</$1>$0" );
-editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 1, "General\\\\Date");
+editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 1, "General\\Date");
 editor.ExecutePlugin( "Snippets.dll", eePluginUserMessage, 2, "/General/Date" );
 ```
 

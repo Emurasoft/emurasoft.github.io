@@ -9,7 +9,7 @@ The following example code uses regular expressions to determine whether or not 
 ```javascript
 str = "info@emurasoft.com";
 re = new RegExp(
-"^[\a-z0-9-]+(\\\.[\a-z0-9-]+)\*@[a-z0-9-]+(\\\.[a-z0-9-]+)\*(\\\.[a-z]{2,4})$", "i"
+"^[a-z0-9-]+(\\.[a-z0-9-]+)*@[a-z0-9-]+(\\.[a-z0-9-]+)*(\\.[a-z]{2,4})$", "i"
 );
 result = re.test( str );
 if( result ) {
@@ -25,7 +25,7 @@ alert( "The email address is invalid." );
 ```vbscript
 str = "info@emurasoft.com"
 Set regEx = New RegExp
-regEx.Pattern = "^[\a-z0-9-]+(\\.[\a-z0-9-]+)\*@[a-z0-9-]+(\\.[a-z0-9-]+)\*(\\.[a-z]{2,4})$"
+regEx.Pattern = "^[a-z0-9-]+(\.[a-z0-9-]+)*@[a-z0-9-]+(\.[a-z0-9-]+)*(\.[a-z]{2,4})$"
 regEx.IgnoreCase = True
 result = regEx.Test( str )
 If result Then

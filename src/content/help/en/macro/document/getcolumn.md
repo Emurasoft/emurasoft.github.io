@@ -33,7 +33,7 @@ Specifies one of the following values. The eeCellDontCheckDelimiter can be combi
 | eeCellIncludeNone | The returned text may not include surrounded double-quotes or delimiters. |
 | eeCellIncludeQuotes | The returned text may include surrounded double-quotes but no delimiters. |
 | eeCellIncludeQuotesAndDelimiter | The returned text may include surrounded double-quotes and delimiters. |
-| eeCellDontCheckDelimiter | Specifies that the method should fail if each cell contains the delimiter. If this is not specified, the method will not check whether each cell contains the delimiter. |
+| eeCellDontCheckDelimiter | Specifies that the method should not check whether each cell contains the delimiter. If this is not specified, the method fails if any cell contains the delimiter. |
 
 `yTop`
 

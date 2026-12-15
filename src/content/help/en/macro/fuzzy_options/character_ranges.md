@@ -12,9 +12,13 @@ obj.CharacterRanges = ranges;
 ### \[VBScript\]
 
 ```vbscript
-ranges = obj.CharacterRanges
+Set ranges = obj.CharacterRanges
 obj.CharacterRanges = ranges
 ```
+
+## Notes
+
+The value to set must be a [`CharacterRanges` collection](../character_ranges/index). Otherwise, an error occurs.
 
 ## Version
 

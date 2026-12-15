@@ -13,7 +13,7 @@ Redraw = b;
 
 ```vbscript
 b = Redraw
-Redraw = b;
+Redraw = b
 ```
 
 ## Version

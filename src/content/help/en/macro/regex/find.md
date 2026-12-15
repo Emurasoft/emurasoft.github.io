@@ -11,7 +11,7 @@ match  = reg.Find( strText );
 ### \[VBScript\]
 
 ```vbscript
-match  = reg.Find( strText )
+Set match  = reg.Find( strText )
 ```
 
 ## Parameters
@@ -46,11 +46,11 @@ alert( "Found: FirstIndex = " + match.FirstIndex + " , Length = " + match.Length
 ```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
-re.Pattern = "[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}"
+re.Pattern = "[A-Z0-9.\%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}"
 re.IgnoreCase = True
 re.OnlyWord = False
 Set matches = re.Find( "The email address is john@test.com." )
-If Not IsNull( matches ) Then
+If Not matches Is Nothing Then
 Set match = matches.Item(0)
 alert( "Found: FirstIndex = " & match.FirstIndex & " , Length = " & match.Length & ", Value = " & match.Value )
 End If

@@ -12,9 +12,13 @@ obj.Percent = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.Percent;
-obj.Percent = n;
+n = obj.Percent
+obj.Percent = n
 ```
+
+## Notes
+
+The value must be from 50 to 100. The default value is 75.
 
 ## Version
 

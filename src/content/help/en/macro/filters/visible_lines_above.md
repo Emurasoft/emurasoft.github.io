@@ -16,6 +16,10 @@ n = list.VisibleLinesAbove
 list.VisibleLinesAbove = n
 ```
 
+## Notes
+
+The value must be from 0 to 20.
+
 ## Version
 
 Supported on EmEditor Professional Version 16.2 or later.

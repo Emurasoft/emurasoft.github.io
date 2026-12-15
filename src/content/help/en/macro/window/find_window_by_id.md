@@ -11,7 +11,7 @@ wndChild = wnd.FindWindowByID( id );
 ### \[VBScript\]
 
 ```vbscript
-wndChild = wnd.FindWindowByID( id )
+Set wndChild = wnd.FindWindowByID( id )
 ```
 
 ## Parameters
@@ -19,6 +19,10 @@ wndChild = wnd.FindWindowByID( id )
 `id`
 
 Specifies the window identifier.
+
+## Remarks
+
+This method searches all descendant windows of the window. If no window has the identifier, an error occurs.
 
 ## Version
 

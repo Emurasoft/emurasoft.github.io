@@ -25,13 +25,13 @@ The name of the folder whose existance is to be determined.
 ### \[JavaScript\]
 
 ```javascript
-b = shell.FolderExists( "C:\\\\Test\\\\folder" );
+b = shell.FolderExists( "C:\\Test\\folder" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = shell.FolderExists( "C:\\Test\\folder" )
+b = shell.FolderExists( "C:\Test\folder" )
 ```
 
 ## Version

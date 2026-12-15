@@ -4,8 +4,8 @@
 
 |     |     |
 | --- | --- |
-| [x](x) | Represents the horizontal (or character) position of the Point object. |
-| [y](y) | Represents the vertical (or line) position of the Point object. |
+| [x](x) | Represents the one-based horizontal (or character) position of the Point object. |
+| [y](y) | Represents the one-based vertical (or line) position of the Point object. |
 
 ## Version
 

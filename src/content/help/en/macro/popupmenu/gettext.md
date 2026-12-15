@@ -20,6 +20,10 @@ strText = popupmenu.GetText( id )
 
 The integer identifier of the menu item specified by the [Add Method](add).
 
+## Remarks
+
+If no menu item has the identifier, an error occurs.
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

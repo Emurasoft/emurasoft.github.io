@@ -16,6 +16,14 @@ document.selection.SelectColumn iColumn, [ [ iColumn2 ], nFlags ]
 
 ## Parameters
 
+`iColumn`
+
+Specifies the one-based index of the first column to select.
+
+`iColumn2`
+
+Optional. Specifies the one-based index of the last column to select. If 0 is specified or omitted, only the `iColumn` column is selected.
+
 `nFlags`
 
 Specifies 0 or the following value:

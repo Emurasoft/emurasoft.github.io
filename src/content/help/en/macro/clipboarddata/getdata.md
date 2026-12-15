@@ -25,7 +25,10 @@ String that specifies one or more of the following data format values.
 | Text | Specifies the text format. |
 | LineText | Specifies the line text format. |
 | BoxText | Specifies the box text format. |
+| Cell | Specifies the cell format. |
 | html | Specifies the HTML format. |
+
+If LineText, BoxText, or Cell is specified and the data is not in that format, an empty string is returned.
 
 `iPos`
 

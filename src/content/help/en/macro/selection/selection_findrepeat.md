@@ -5,13 +5,13 @@ Repeats the previous search for the same string.
 ### \[JavaScript\]
 
 ```javascript
-document.selection.FindRepeat( nFlags );
+bFound = document.selection.FindRepeat( nFlags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.FindRepeat nFlags
+bFound = document.selection.FindRepeat( nFlags )
 ```
 
 ## Parameters
@@ -25,6 +25,10 @@ Specifies a combination of the following values:
 | eeFindRepeatNext | Searches downward from the cursor position. |
 | eeFindRepeatPrevious | Searches upward from the cursor position. |
 | eeFindRepeatWord | Searches for the word at the cursor position if the selection is empty. |
+
+## Return Values
+
+Returns true if the string is found, or false if not.
 
 ## Version
 

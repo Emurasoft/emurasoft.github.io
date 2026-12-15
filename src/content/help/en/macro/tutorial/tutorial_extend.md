@@ -38,7 +38,7 @@ More methods are available to change the selection range:
 |[SelectAll](../selection/selection_selectall) | Selects the entire text. Equivalent to the CTRL + A key. |
 |[SelectLine](../selection/selection_selectline) | Selects the line in which the cursor is located. |
 |[SelectWord](../selection/selection_selectword) | Selects an entire word at the cursor. |
-|[Collapse](../selection/selection_collapse) | Turns off the current option. Equivalent to the ESC key. |
+|[Collapse](../selection/selection_collapse) | Cancels the selection. Equivalent to the ESC key. |
 
 You can setup or check the status of the selection range in the following properties:
 |     |     |

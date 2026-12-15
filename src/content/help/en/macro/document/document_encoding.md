@@ -21,7 +21,7 @@ document.Encoding = nEncoding
 `nEncoding`
 
 Select from the **[Encoding Constants](../const/const_encoding)**,
-or specify any code page used in the Windows Operating System.
+or specify any code page used in the Windows Operating System. An auto-detect encoding, such as Japanese (Auto-Detect), cannot be set.
 
 ## Version
 

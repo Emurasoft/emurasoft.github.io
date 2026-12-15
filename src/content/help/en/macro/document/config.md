@@ -14,6 +14,10 @@ cfg = document.Config;
 Set cfg = document.Config
 ```
 
+## Remarks
+
+This property retrieves the configuration of the active document.
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

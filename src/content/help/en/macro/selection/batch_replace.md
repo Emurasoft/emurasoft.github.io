@@ -5,13 +5,13 @@ Replaces multiple strings.
 ### \[JavaScript\]
 
 ```javascript
-nFound = document.selection.BatchReplace( filters, nFlags, nExFlags );
+nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nFound = document.selection.BatchReplace( filters, nFlags, nExFlags )
+nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 ```
 
 ## Parameters
@@ -26,11 +26,10 @@ Specifies a combination of the following values:
 
 |     |     |
 | --- | --- |
-| eeFindExtract | Extracts matched lines to a new document. Combine with eeFindFileAndLine, eeFindFileNamesOnly, eeFindLineOnly, or eeFindMatchedOnly. If none of these flags is combined, eeFindLineOnly is assumed. |
-| eeFindFileAndLine | File names, line numbers, and the whole lines containing the searched string will not be displayed as results. Must combine with eeFindExtract. Cannot combine with eeFindFileNamesOnly, eeFindLineOnly or eeFindMatchedOnly. |
-| eeFindFileNamesOnly | Only file names will be displayed and the whole lines containing the searched string will not be displayed as results. Must combine with eeFindExtract. Cannot combine with eeFindFileAndLine, eeFindLineOnly or eeFindMatchedOnly. |
-| eeFindLineOnly | Only the whole lines containing the searched string will be displayed as results. Must combine with eeFindExtract. Cannot combine with eeFindFileAndLine, eeFindMatchedOnly or eeFindFileNamesOnly. |
-| eeFindMatchedOnly | Only the matched strings will be displayed as results. Must combine with eeFindExtract. Cannot combine with eeFindFileAndLine, eeFindFileNamesOnly or eeFindLineOnly. |
+| eeFindExtract | Extracts matched lines to a new document. Combine with eeFindFileNamesOnly, eeFindLineOnly, or eeFindMatchedOnly. If none of these flags is combined, eeFindLineOnly is assumed. |
+| eeFindFileNamesOnly | Only file names will be displayed and the whole lines containing the searched string will not be displayed as results. Must combine with eeFindExtract. Cannot combine with eeFindLineOnly or eeFindMatchedOnly. |
+| eeFindLineOnly | Only the whole lines containing the searched string will be displayed as results. Must combine with eeFindExtract. Cannot combine with eeFindMatchedOnly or eeFindFileNamesOnly. |
+| eeFindMatchedOnly | Only the matched strings will be displayed as results. Must combine with eeFindExtract. Cannot combine with eeFindFileNamesOnly or eeFindLineOnly. |
 | eeFindMatchDotNL | The regular expression "." can match newline characters. |
 | eeFindOutput | Displays the Extract results as a list in the Output Bar. Must combine with eeFindExtract. |
 | eeFindReplaceEmbeddedNL | Matches embedded newlines in CSV documents and does not match other newlines. |
@@ -47,7 +46,6 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 |     |     |
 | --- | --- |
 | eeExFindBOL | The regular expression ‘^’ can match the beginning of the selection. |
-| eeExFindCountFrequency | Creates a table of frequent strings from the Extract results. Must combine with eeFindExtract, and eeFindLineOnly or eeFindMatchedOnly. Window Tabs must be enabled. |
 | eeExFindEOL | The regular expression ‘$’ can match the end of the selection. |
 | eeExFindInsertColumn | Creates a new CSV column for extracted columns. eeFindExtract must be specified in nFlags. The new column is inserted just to the right of the original. |
 | eeExFindLookaround | Looks around during selection-only regular-expression searches. |

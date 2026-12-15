@@ -1,6 +1,6 @@
 # Delimiter Property (Csv Object)
 
-Retrieves or sets the delimiter for the current Csv object.
+Retrieves or sets the delimiter for the current Csv object. The delimiter must be 1 to 39 characters long.
 
 ### \[JavaScript\]
 

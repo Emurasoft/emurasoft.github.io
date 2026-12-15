@@ -11,7 +11,7 @@ wnds = shell.windows;
 ### \[VBScript\]
 
 ```vbscript
-wnds = shell.windows
+Set wnds = shell.windows
 ```
 
 ## Version

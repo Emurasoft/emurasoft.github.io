@@ -11,7 +11,7 @@ wnds = wnd.Children;
 ### \[VBScript\]
 
 ```vbscript
-wnds = wnd.Children
+Set wnds = wnd.Children
 ```
 
 ## Version

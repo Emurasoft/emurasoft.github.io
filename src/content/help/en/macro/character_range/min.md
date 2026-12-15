@@ -1,6 +1,6 @@
 # Min Property (CharacterRange Object)
 
-Specifies the minimum character of the object.
+Specifies the minimum character of the object as a Unicode code point.
 
 ### \[JavaScript\]
 

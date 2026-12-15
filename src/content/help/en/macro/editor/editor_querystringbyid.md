@@ -43,7 +43,7 @@ Specifies an integer indicating the Command ID to execute. Only following comman
 | 21888 through 21888 + 127 | **List of Pinned Folders** | folder path |
 | 22016 through 22016 + 255 | **[Dictionary](../../cmd/edit/spell_dictionary)** | name of dictionary |
 | 22272 through 22272 + 255 | **List of Markers** | marker string |
-| 22528 through 22528 + 7 | **[CSV (multiple items)](../../cmd/csv/sv_mode)** | name of CSV mode |
+| 22528 through 22528 + 63 | **[CSV (multiple items)](../../cmd/csv/sv_mode)** | name of CSV mode |
 | 22784 through 22784 + 63 | **[Recent Workspace List](../../cmd/file/workspace_recent_file1)** | workspace path and name |
 
 ## Return Values

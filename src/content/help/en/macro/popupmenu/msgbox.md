@@ -5,13 +5,13 @@ Displays the dialog box based on the information provided by the object, and ret
 ### \[JavaScript\]
 
 ```javascript
-id = popupmenu.MsgBox( message, message2, flags );
+id = popupmenu.MsgBox( strMessage, strMessage2, flags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-id = popupmenu.MsgBox( message, message2, flags )
+id = popupmenu.MsgBox( strMessage, strMessage2, flags )
 ```
 
 ## Parameters
@@ -36,6 +36,14 @@ Optional. Specifies a combination of the following values. eeCommandLinks and ee
 | eeIconStop | A stop-sign icon appears in the dialog box. |
 | eeIconExclamation | An exclamation-point icon appears in the dialog box. |
 | eeIconInformation | An icon consisting of a lowercase letter i in a circle appears in the dialog box. |
+
+## Return Values
+
+Returns the identifier of the selected button, radio button, or command link. Returns 0 if the **Cancel** button is selected or if the menu has no items.
+
+## Remarks
+
+The first item added with eeMenuChecked becomes the default button, or the initially selected radio button. If the user selects the **Stop Macro** check box, the macro stops.
 
 ## Examples
 

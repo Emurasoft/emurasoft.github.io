@@ -35,6 +35,10 @@ Specifies a combination of the following values.
 
 Specifies the command ID of the item to add.
 
+## Notes
+
+If an item with the same key and flags already exists, the method changes the command of that item instead of adding an item.
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

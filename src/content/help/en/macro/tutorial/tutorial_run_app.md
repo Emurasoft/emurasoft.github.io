@@ -43,7 +43,7 @@ shell.SendKeys( "=" );
 Set WshShell = CreateObject( "WScript.Shell" )
 WshShell.Run "calc.exe"
 Sleep 1000
-wnd = shell.FindWindow( "", "Calculator" )
+Set wnd = shell.FindWindow( "", "Calculator" )
 wnd.SetForeground
 shell.SendKeys "1"
 Sleep 100

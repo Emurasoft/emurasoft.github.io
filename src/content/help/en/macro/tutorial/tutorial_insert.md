@@ -66,7 +66,7 @@ For example, if you write:
 document.selection.Text = "\n";
 ```
 
-only carriage return (LF) is inserted,
+only a line feed (LF) is inserted,
 which is not a line-ending convention in Windows.
 When you press the RETURN key in EmEditor, EmEditor inserts whatever line-ending (CR only, LF only, or CR+LF)
 is used in that line.

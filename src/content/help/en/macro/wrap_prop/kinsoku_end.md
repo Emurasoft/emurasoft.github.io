@@ -7,16 +7,20 @@ Corresponds to the **Not**
 ### \[JavaScript\]
 
 ```javascript
-str =status;
-status = str;
+str = object.KinsokuEnd;
+object.KinsokuEnd = str;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-str =status
-status = str
+str = object.KinsokuEnd
+object.KinsokuEnd = str
 ```
+
+## Remarks
+
+The string can be up to 127 characters.
 
 ## Version
 

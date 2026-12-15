@@ -1,6 +1,6 @@
 # y Property (Point Object)
 
-Represents the vertical (or line) position of the Point object.
+Represents the one-based vertical (or line) position of the Point object.
 
 ### \[JavaScript\]
 

@@ -18,11 +18,15 @@ list.Add strName, strDelimiter
 
 `strName`
 
-Specifies a name.
+Specifies a name. The name must be 1 to 39 characters long.
 
 `strDelimiter`
 
-Specifies a delimiter.
+Specifies a delimiter. The delimiter must be 1 to 39 characters long.
+
+## Remarks
+
+The collection can contain up to 64 items.
 
 ## Version
 

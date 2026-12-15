@@ -20,18 +20,22 @@ shell.CreateFolder strFolder
 
 Specifies a folder to create.
 
+## Remarks
+
+Only the last folder of the path is created; its parent folder must exist. If the folder already exists, an error occurs.
+
 ## Examples
 
 ### \[JavaScript\]
 
 ```javascript
-shell.CreateFolder( "C:\\\\Test" );
+shell.CreateFolder( "C:\\Test" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.CreateFolder "C:\\Test"
+shell.CreateFolder "C:\Test"
 ```
 
 ## Version

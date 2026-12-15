@@ -1,6 +1,6 @@
 # Max Property (CharacterRange Object)
 
-Specifies the maximum character of the object.
+Specifies the maximum character of the object as a Unicode code point.
 
 ### \[JavaScript\]
 

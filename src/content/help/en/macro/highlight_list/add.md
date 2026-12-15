@@ -22,7 +22,7 @@ Specifies the name of the item to add.
 
 `nColor`
 
-Specifies the color of the highlighted string.
+Specifies the color of the highlighted string. See the [Color property](../highlight_item/color) for the values.
 
 `bWord`
 
@@ -30,10 +30,13 @@ Corresponds to the **Whole**
 **Word Only** check box in the
 [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
+`bRightSide`
+
+Corresponds to the **Highlight Right Side** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+
 `bRightAll`
 
-Corresponds to the **Highlight**
-**Right Side** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+Corresponds to the **Highlight Right All** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
 `bCase`
 

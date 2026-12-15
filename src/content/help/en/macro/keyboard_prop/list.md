@@ -1,4 +1,4 @@
-# List Property (Keyboard Object)
+# List Property (KeyboardProp Object)
 
 Retrieves the [`KeyboardList` collection](../keyboard_list/index).
 
@@ -11,7 +11,7 @@ list = object.List;
 ### \[VBScript\]
 
 ```vbscript
-list = object.List
+Set list = object.List
 ```
 
 ## Version

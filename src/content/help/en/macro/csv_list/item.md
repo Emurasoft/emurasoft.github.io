@@ -11,7 +11,7 @@ doc = editor.CsvList.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-doc = editor.CsvList.Item( Index )
+Set doc = editor.CsvList.Item( Index )
 ```
 
 ## Parameters

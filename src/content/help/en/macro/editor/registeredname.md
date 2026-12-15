@@ -11,7 +11,7 @@ szName = editor.RegisteredName;
 ### \[VBScript\]
 
 ```vbscript
-Set szName = editor.RegisteredName
+szName = editor.RegisteredName
 ```
 
 ## Version

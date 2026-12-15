@@ -11,7 +11,7 @@ list = object.DisplayList;
 ### \[VBScript\]
 
 ```vbscript
-list = object.DisplayList
+Set list = object.DisplayList
 ```
 
 ## Version

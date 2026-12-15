@@ -1,7 +1,6 @@
 # HighlightCharRef Property (HighlightProp Object)
 
-Corresponds to the **Highlight HTML/XML Character Reference and UCN** check box in the
-[**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
+Corresponds to the **HTML character reference** item of the **Active String** list box in the [**Link** page](../../dlg/properties/link/index) of Configuration Properties. This property does not affect universal character names (UCN).
 
 ### \[JavaScript\]
 

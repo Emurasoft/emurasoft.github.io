@@ -12,6 +12,10 @@ Specifies whether the macro should be run asynchronously (as a separate thread).
 
 The macro will be not run asynchronously if "off" is specified, otherwise it will be run asynchronously. The default depends on the way a macro is run. If a macro is run at a specified event, the default is off. If a macro specified by the Snippets plug-in, the macro is always run synchronously. Otherwise, the default is specified in the [**Options** page](../../dlg/macro_customize/options/index) of the **Customize Macros** dialog box.
 
+## Remarks
+
+This directive is ignored in a V8 macro, in a file included by the [#include](include) directive, in a macro run as text by the [`ExecuteMacro` method](../editor/editor_executemacro) with eeRunText, and when the macro is run with eeMacroSyncOnly.
+
 ## Examples
 
 Do not run the macro asynchronously.

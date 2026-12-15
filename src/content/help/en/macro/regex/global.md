@@ -12,8 +12,8 @@ reg.Global = b;
 ### \[VBScript\]
 
 ```vbscript
-b = reg.Global;
-reg.Global = b;
+b = reg.Global
+reg.Global = b
 ```
 
 ## Version

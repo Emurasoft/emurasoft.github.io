@@ -5,20 +5,20 @@ Retrieves the [`Config` object](../config/index) for the configuration of the sp
 ### \[JavaScript\]
 
 ```javascript
-doc = editor.Configs.Item( Index );
+cfg = editor.Configs.Item( Index );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-doc = editor.Configs.Item( Index )
+Set cfg = editor.Configs.Item( Index )
 ```
 
 ## Parameters
 
 `Index`
 
-Specifies the index of the configuration as a one-based integer.
+Specifies the index of the configuration as a one-based integer. A configuration name cannot be specified.
 
 ## Examples
 

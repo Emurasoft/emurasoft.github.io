@@ -5,13 +5,13 @@ Sorts or removes duplicate split strings in the selection.
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Sort( strSeparator, strSortType, nFlags, strLocale );
+document.selection.Sort( strSeparator, strSortType, nFlags[, strLocale] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Sort strSeparator, strSortType, nFlags, strLocale
+document.selection.Sort strSeparator, strSortType, nFlags[, strLocale]
 ```
 
 ## Parameters
@@ -22,7 +22,7 @@ Specifies a string as a separator when splitting a string. This parameter cannot
 
 `strSortType`
 
-Specifies a string containing a flag. If this is empty or omitted, no sort will be performed.
+Specifies a string containing a flag. If this is empty, no sort will be performed.
 
 Syntax:
 
@@ -59,7 +59,7 @@ For example:
 
 `nFlags`
 
-You can specify a combination of the following values. To remove duplicate split strings, eeRemoveDuplicates must be specified. The other flags can be specified only if `strSortType` is not empty. This parameter can be omitted.
+You can specify a combination of the following values. To remove duplicate split strings, eeRemoveDuplicates must be specified. The other flags can be specified only if `strSortType` is not empty.
 
 |     |     |
 | --- | --- |

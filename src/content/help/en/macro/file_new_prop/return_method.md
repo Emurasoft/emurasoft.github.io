@@ -18,6 +18,20 @@ n = object.ReturnMethod
 object.ReturnMethod = n
 ```
 
+## Parameters
+
+`n`
+
+Specifies one of the following values.
+
+|     |     |
+| --- | --- |
+| eeCrAndLf | CR+LF |
+| eeCrOnly | CR only |
+| eeLfOnly | LF only |
+
+An error occurs if `n` is not one of the values above.
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

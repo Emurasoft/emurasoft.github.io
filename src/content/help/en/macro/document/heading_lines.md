@@ -1,6 +1,6 @@
 # HeadingLines Property (Document Object)
 
-Retrieves or sets the number of lines for headings (non-scrollable area).
+Retrieves or sets the number of lines for headings (non-scrollable area). The value must be from 0 to 8.
 
 ### \[JavaScript\]
 

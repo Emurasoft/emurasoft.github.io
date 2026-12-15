@@ -12,9 +12,13 @@ item.LineColor = rgb;
 ### \[VBScript\]
 
 ```vbscript
-rgb = item.LineColor;
-item.LineColor = rgb;
+rgb = item.LineColor
+item.LineColor = rgb
 ```
+
+## Notes
+
+The value must be an RGB value from 0 to 0xFFFFFF.
 
 ## Version
 

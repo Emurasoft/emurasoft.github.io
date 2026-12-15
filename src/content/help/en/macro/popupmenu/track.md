@@ -24,6 +24,10 @@ Specifies where the menu should be displayed. The following value can be specifi
 | --- | --- |
 | eePosMouse | Displays the popup menu at the current mouse pointer position. |
 
+## Return Values
+
+Returns the identifier of the selected menu item, or 0 if no item is selected.
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

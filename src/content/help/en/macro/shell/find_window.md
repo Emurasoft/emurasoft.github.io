@@ -11,7 +11,7 @@ wnd = shell.FindWindow( strClass, strCaption );
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.FindWindow( strClass, strCaption )
+Set wnd = shell.FindWindow( strClass, strCaption )
 ```
 
 ## Parameters
@@ -23,6 +23,10 @@ Specifies the window's class name. If this parameter is empty, all class names m
 `strCaption`
 
 Specifies the window name (title). If this parameter is empty, all window names match.
+
+## Remarks
+
+If no window matches, this method returns null (Nothing in VBScript).
 
 ## Examples
 
@@ -36,7 +40,7 @@ wnd.SetForeground();
 ### \[VBScript\]
 
 ```vbscript
-wnd = shell.FindWindow( "", "Calculator" )
+Set wnd = shell.FindWindow( "", "Calculator" )
 wnd.SetForeground
 ```
 

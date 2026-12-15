@@ -40,8 +40,9 @@ option: select one of the sorting options from the table below:
 | R | Sorts randomly. |
 | V | Sorts reverse. |
 | W | Sorts strings by the number of words. |
+| Y | Sorts by similarity. |
 
-(+/-): select one of the sorting options from the table below:
+(+/-): select one of the sorting options from the table below. This field is omitted for R, V, and Y:
 
 |     |     |
 | --- | --- |
@@ -65,7 +66,7 @@ Specifies a combination of the following values.
 | --- | --- |
 | eeRemoveDuplicates | Removes columns with the same cell at the specified line if eeSortColumns is also specified. |
 | eeSortBinaryComparison | A faster binary sort algorithm, which ignores locale information, is used for sorting. |
-| eeSortColumns | Sorts columns. If this is not specified the method sorts lines. |
+| eeSortColumns | Sorts columns. If this is not specified the method sorts lines. Only one key can be specified in strColumns, and eeSortSelectionOnly cannot be specified. |
 | eeSortDigitGrouping | Allows digit grouping in numbers. |
 | eeSortDigitsAsNumbers | Digits are sorted as numbers even when sorted by alphabetical order. A leading negative sign and leading decimal point are not part of the number. |
 | eeSortGroupIdentical | Groups identical strings when sorted by occurrence. |

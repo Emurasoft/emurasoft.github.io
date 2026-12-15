@@ -1,6 +1,6 @@
 # Average Property (Selection Object)
 
-Retrieves the average of the numbers contained in the selection.
+Retrieves the average of the numbers contained in the selection. If all the numbers are integers, the average is an integer with the fractional part truncated. If the selection contains no numbers, 0 is returned.
 
 ### \[JavaScript\]
 

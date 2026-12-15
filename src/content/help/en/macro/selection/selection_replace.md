@@ -57,6 +57,7 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 | eeExFindFuzzy | Uses fuzzy matching. |
 | eeExFindInsertColumn | Creates a new CSV column for extracted columns. eeFindExtract must be specified in nFlags. The new column is inserted just to the right of the original. |
 | eeExFindLookaround | Looks around during selection only regular-expression searches. |
+| eeExFindNoOverlap | Does not match overlapping strings when finding a next or previous match. |
 | eeExFindNumberRange | Matches a [number range expression](../../howto/search/number_range_syntax). This flag cannot be combined with eeFindReplaceEscSeq or eeFindReplaceRegExp. |
 | eeExFindRegexBoost | Uses Boost.Regex as the regular expression engine. Cannot be combined with eeExFindRegexOnigmo. |
 | eeExFindRegexOnigmo | Uses Onigmo as the regular expression engine, using the Ruby syntax. |

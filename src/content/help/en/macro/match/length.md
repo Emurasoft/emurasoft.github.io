@@ -11,7 +11,7 @@ l = m.Length;
 ### \[VBScript\]
 
 ```vbscript
-l = m.Length;
+l = m.Length
 ```
 
 ## Version

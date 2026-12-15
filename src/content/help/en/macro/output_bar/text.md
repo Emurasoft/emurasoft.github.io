@@ -14,6 +14,10 @@ str = OutputBar.Text;
 str = OutputBar.Text
 ```
 
+## Remarks
+
+If the Output Bar has not been created yet, an error occurs.
+
 ## Version
 
 Supported on EmEditor Professional Version 20.5 or later.

@@ -30,6 +30,10 @@ Optional. Specifies an additional message to be displayed below the first messag
 Returns true if the OK button is selected, or false if the Cancel button is
 selected.
 
+## Remarks
+
+The dialog box has a **Stop Macro** check box. If the user selects it, the macro stops.
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

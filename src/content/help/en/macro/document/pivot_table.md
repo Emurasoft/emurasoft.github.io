@@ -30,7 +30,7 @@ Specifies the index of the column of the CSV document to be extended to the valu
 
 `nFlags`
 
-Specifies a combination of following values.
+Specifies one of the eePivotType values, optionally combined with eePivotTotalRows and/or eePivotTotalColumns.
 
 |     |     |
 | --- | --- |
@@ -127,13 +127,13 @@ Creates a pivot table by setting the first column of the CSV document to the row
 ### \[JavaScript\]
 
 ```javascript
-document.PivotTable( 1, 2, 3, eePivotTypeSumInt | eePivotTotalRows | eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total" );
+document.PivotTable( 1, 2, 3, eePivotTypeSum | eePivotTotalRows | eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total" );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.PivotTable 1, 2, 3, eePivotTypeSumInt Or eePivotTotalRows Or eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total"
+document.PivotTable 1, 2, 3, eePivotTypeSum Or eePivotTotalRows Or eePivotTotalColumns, "A+", eeSortBinaryComparison, "A+", eeSortBinaryComparison, "", "Grand Total", "Grand Total"
 ```
 
 ## Version

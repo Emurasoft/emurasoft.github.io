@@ -18,6 +18,10 @@ CsvList collection provides a collection of [`Csv` objects](../csv/index).
 | [`Remove`](remove) | Removes an item. |
 | [`Reset`](reset) | Resets the collection. |
 
+## Remarks
+
+Changes made to the collection, including changes to the properties of its `Csv` objects, are saved only when the collection is assigned to the [`CsvList` property](../editor/csv_list) of the Editor object, for example `editor.CsvList = csvs;`.
+
 ## Examples
 
 ### \[JavaScript\]

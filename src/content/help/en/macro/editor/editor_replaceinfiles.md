@@ -11,7 +11,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncodin
 ### \[VBScript\]
 
 ```vbscript
-nFound = editor.ReplaceInFiles strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ]
+nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags, [ nEncoding, [ strFilesToIgnore, [ strBackupPath, [ nExFlags, [ nLimit ] ] ] ] ] )
 ```
 
 ## Parameters
@@ -40,6 +40,7 @@ Specifies a combination of the following values.
 | eeFindReplaceIgnoreFiles | Ignores the files or folders specified by `strFilesToIgnore`. |
 | eeFindReplaceOnlyWord | Searches only words. |
 | eeFindReplaceRegExp | Uses a regular expression. Cannot combine with eeFindReplaceEscSeq. |
+| eeFindSaveHistory | Saves the searched string for repeated search. |
 | eeOpenDetectAll | Detects all encodings. |
 | eeOpenDetectCharset | Detects HTML/XML Charset. |
 | eeOpenDetectUnicode | Detects Unicode signature (BOM). |
@@ -73,6 +74,7 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 | eeExFindRegexBoost | Uses Boost.Regex as the regular expression engine. |
 | eeExFindRegexOnigmo | Uses Onigmo as the regular expression engine, using the Ruby syntax. |
 | eeExFindRegexOnigmoPerl | Uses Onigmo as the regular expression engine, using the Perl syntax. |
+| eeExFindSeparateCRLF | Treats CR and LF separately. |
 
 `nLimit`
 

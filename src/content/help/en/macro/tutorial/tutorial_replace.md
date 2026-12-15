@@ -1,6 +1,6 @@
 # Replace a String (Tutorial)
 
-To replace a string in files, add the ninth and tenth line to our tutorial macro:
+To replace a string, add the ninth and tenth line to our tutorial macro:
 
 ## \[JavaScript\]
 
@@ -26,7 +26,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 document.selection.CharLeft False, 12
 document.selection.DeleteLeft 15
 document.selection.CharRight True, 9
-document.selection.ChangeCase eeCaseLowerCase
+document.selection.ChangeCase eeCaseUpperCase
 If document.selection.Find( "Em", eeFindPrevious ) Then alert "Found!"
 n = document.selection.Replace( "editor", "######", eeReplaceAll )
 alert n & " strings found!"

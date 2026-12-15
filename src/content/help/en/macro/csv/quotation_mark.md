@@ -1,6 +1,6 @@
 # QuotationMark Property (Csv Object)
 
-Retrieves or sets the quotation mark for the current Csv object.
+Retrieves or sets the quotation mark for the current Csv object. The value must be a single character.
 
 ### \[JavaScript\]
 

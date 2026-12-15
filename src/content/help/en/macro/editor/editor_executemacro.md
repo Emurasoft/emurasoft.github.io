@@ -42,14 +42,14 @@ The return value is not used.
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteMacro( "E:\\\Macros\\\Macro.jsee", eeRunFile | eeMacroLangJScript );
+editor.ExecuteMacro( "E:\\Macros\\Macro.jsee", eeRunFile | eeMacroLangJScript );
 editor.ExecuteMacro( "alert('Hello')", eeRunText | eeMacroLangJScript );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteMacro "E:\\Macros\\Macro.jsee", eeRunFile Or eeMacroLangJScript
+editor.ExecuteMacro "E:\Macros\Macro.jsee", eeRunFile Or eeMacroLangJScript
 editor.ExecuteMacro "alert('Hello')", eeRunText Or eeMacroLangJScript
 ```
 

@@ -11,7 +11,7 @@ document.selection.InsertDate( nFlags );
 ### \[VBScript\]
 
 ```vbscript
-document.selection.InsertDate [ nFlags ]
+document.selection.InsertDate nFlags
 ```
 
 ## Parameters
@@ -27,9 +27,7 @@ Specifies a combination of the following values:
 
 ## Remarks
 
-The formats used for the time and date can be configured in Windows by
-selecting the **Regional & Language Options** in **Control Panel**, then
-selecting **Date & Time**.
+The formats used for the time and date can be configured in the [**Format** page](../../dlg/customize/format/index) of the Customize dialog box. If the **Use system format** check box is set, the formats configured in Windows are used.
 
 ## Version
 

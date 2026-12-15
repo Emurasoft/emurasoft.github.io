@@ -25,7 +25,7 @@ Specifies a combination of the following values:
 | eeCopyUnicode | Pastes as Unicode (default). |
 | eeCopyQuotes | Pastes in quotes. |
 | eeCopyNL | Pastes with newline characters. |
-| eeCopySystemDefault | Pastes as the [system default encoding](../../glossary/index). |
+| eeCopySystemDefault | Pastes as the [system default encoding](../../glossary/index). Cannot be combined with other values. |
 
 ## Version
 

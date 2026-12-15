@@ -6,16 +6,22 @@ Corresponds to the **Quoted Line Margin** text box in the
 ### \[JavaScript\]
 
 ```javascript
-b = object.MarginQuote;
-object.MarginQuote = b;
+n = object.MarginQuote;
+object.MarginQuote = n;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-b = object.MarginQuote
-object.MarginQuote = b
+n = object.MarginQuote
+object.MarginQuote = n
 ```
+
+## Parameters
+
+`n`
+
+Specifies the margin, from 10 to 32767. An error occurs if the value is outside this range.
 
 ## Version
 

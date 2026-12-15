@@ -11,7 +11,7 @@ document.ConvertCsv( iDestMode, nFlags, strSepPos );
 ### \[VBScript\]
 
 ```vbscript
-document.ConvertCsv( iDestMode, nFlags, strSepPos );
+document.ConvertCsv iDestMode, nFlags, strSepPos
 ```
 
 ## Parameters
@@ -31,7 +31,7 @@ You can specify a combination of the following values.
 | eeCsvTruncateUnfit | Truncates strings if the string length exceeds the column width. |
 | eeCsvPromptInvalid | Warns if invalid format detected. |
 
-`strSepCount`
+`strSepPos`
 
 If the current document is a non-CSV document, and if you want to convert the current document of fixed-width columns to a CSV document, this string specifies the widths between separators, separated by commas. For instance, "10, 8" means 2 separators separated by 10 and 8 half-width characters. This parameter is ignored if the current document is a CSV document.
 

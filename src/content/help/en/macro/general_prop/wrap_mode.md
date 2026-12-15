@@ -31,6 +31,10 @@ Select from the following values.
 | eeWrapByWindow | Wraps according to the window width. If the window resizes, the wrapped position will resize. |
 | eeWrapByPage | Wraps according to the printed page width. |
 
+## Remarks
+
+An error occurs if `nMode` is not one of the values above.
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

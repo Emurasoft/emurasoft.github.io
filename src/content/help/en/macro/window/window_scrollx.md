@@ -1,17 +1,19 @@
 # scrollX Property (Window Object)
 
-Returns the horizontal position of the scroll bar.
+Returns or sets the horizontal position of the scroll bar. The position is one-based.
 
 ### \[JavaScript\]
 
 ```javascript
 xPos = scrollX;
+scrollX = xPos;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 xPos = scrollX
+scrollX = xPos
 ```
 
 ## Version

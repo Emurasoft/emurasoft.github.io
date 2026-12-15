@@ -17,6 +17,7 @@
 | [`ExStyle`](exstyle) | Returns the extended styles of the specified window. |
 | [`Height`](height) | Returns or sets the height of the window. |
 | [`hWnd`](hwnd) | Retrieves or sets the handle value of the window. |
+| [`Id`](id) | Returns the identifier of the window. |
 | [`Interface`](interface) | Returns the Interface Object. |
 | [`LeftX`](leftx) | Returns or sets the horizontal position of the specified window, in pixels. |
 | [`OutputBar`](output_bar) | Returns the OutputBar Object. |
@@ -26,8 +27,8 @@
 | [`ScriptFullName`](scriptfullname) | Retrieves the complete path and file name of the currently running macro file. |
 | [`ScriptName`](scriptname) | Retrieves only the file name of the currently running macro file. |
 | [`Style`](style) | Returns the styles of the specified window. |
-| **[scrollX](window_scrollx)** | Returns the horizontal position of the scroll bar. |
-| **[scrollY](window_scrolly)** | Returns the vertical position of the scroll bar. |
+| **[scrollX](window_scrollx)** | Returns or sets the horizontal position of the scroll bar. |
+| **[scrollY](window_scrolly)** | Returns or sets the vertical position of the scroll bar. |
 | [`shell`](shell) | Returns the Shell Object. |
 | **[status](window_status)** | Retrieves or sets a string displayed on the status bar. |
 | [`ThreadID`](thread_id) | Returns the identifier of the thread that created the window. |
@@ -79,6 +80,7 @@ find_window
 find_window_by_id
 height
 hwnd
+id
 interface
 leftx
 output_bar

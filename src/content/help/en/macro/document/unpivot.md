@@ -45,7 +45,7 @@ document.Unpivot( "2-", "Attribute", "Value", 1 );
 ### \[VBScript\]
 
 ```vbscript
-document.Unpivot( "2-", "Attribute", "Value", 1 )
+document.Unpivot "2-", "Attribute", "Value", 1
 ```
 
 ## Version

@@ -1,6 +1,6 @@
 # SeparateCrLf Property (Regex Object)
 
-Sets or retrieves whether the regular expression treats CR and LF separately.
+Sets or retrieves whether the regular expression treats CR and LF separately. The default is false.
 
 ### \[JavaScript\]
 
@@ -12,8 +12,8 @@ reg.SeparateCrLf = b;
 ### \[VBScript\]
 
 ```vbscript
-b = reg.SeparateCrLf;
-reg.SeparateCrLf = b;
+b = reg.SeparateCrLf
+reg.SeparateCrLf = b
 ```
 
 ## Version

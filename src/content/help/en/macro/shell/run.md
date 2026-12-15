@@ -44,18 +44,22 @@ Specifies a parameter you want to pass as the command line. This parameter can b
 
 Specifies an initial directory. This parameter can be omitted.
 
+## Remarks
+
+If `nWindowStyle` is 0 or omitted, 1 is used. `strCommand` can also be a document file or a URL, which is opened by the associated program. If the program cannot be run, an error occurs.
+
 ## Examples
 
 ### \[JavaScript\]
 
 ```javascript
-nAttr = shell.Run( "C:\\\\Windows\\\\calc.exe", 1 );
+nAttr = shell.Run( "C:\\Windows\\calc.exe", 1 );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nAttr = shell.Run( "C:\\Test\\file.txt" )
+nAttr = shell.Run( "C:\Test\file.txt" )
 ```
 
 ## Return Value

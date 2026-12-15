@@ -18,7 +18,7 @@ list.AddString sFind, sTreatAs
 
 `sFind`
 
-Specifies a string to search for.
+Specifies a string to search for. This string cannot be empty.
 
 `sTreatAs`
 

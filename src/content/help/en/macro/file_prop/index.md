@@ -7,9 +7,9 @@
 | [CheckFileChanged](check_file_changed) | Corresponds to the **Changed by Another Program drop-down** list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
 | [DetectAll](detect_all) | Corresponds to the **Detect All** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
 | [DetectCharset](detect_charset) | Corresponds to the **Detect HTML/XML Charset** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [DetectCSV](detect_csv) | Corresponds to the **Detect CSV (Comma-Separated)** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [DetectDSV](detect_dsv) | Corresponds to the **Detect DSV (User-Defined Delimiter-Separated)** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [DetectTSV](detect_tsv) | Corresponds to the **Detect TSV (Tab-Separated)** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
+| [DetectCSV](detect_csv) | Corresponds to the first CSV format in the **CSV files to detect** list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
+| [DetectDSV](detect_dsv) | Corresponds to the third CSV format in the **CSV files to detect** list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
+| [DetectTSV](detect_tsv) | Corresponds to the second CSV format in the **CSV files to detect** list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
 | [DetectUnicodeSignature](detect_unicode_signature) | Corresponds to the **Detect Unicode Signature (BOM)** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
 | [DetectUTF8](detect_utf8) | Corresponds to the **Detect UTF-8** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
 | [Encoding](encoding) | Corresponds to the **Opening Encoding drop-down** list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |

@@ -18,11 +18,11 @@ list.Insert Index, obj
 
 `Index`
 
-Specifies the index of the item as a one-based integer.
+Specifies the index of the item as a one-based integer. Specify 1 to insert the item at the top, or `Count` + 1 to add it at the end.
 
 `obj`
 
-Specifies an item.
+Specifies a [`Csv` object](../csv/index). A copy of the object is inserted. If another object is specified, an error occurs.
 
 ## Version
 

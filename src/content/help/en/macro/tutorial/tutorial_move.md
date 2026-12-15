@@ -35,7 +35,7 @@ The following methods are provided to manipulate cursor movements.
 |[LineUp](../selection/selection_lineup) | Move the cursor the specified number of lines up. Equivalent to the UP ARROW key. |
 |[WordLeft](../selection/selection_wordleft) | Move the cursor one word to the left. Equivalent to CTRL + LEFT ARROW. |
 |[WordRight](../selection/selection_wordright) | Move the cursor one word to the right. Equivalent to CTRL + RIGHT ARROW. |
-|[PageDown](../selection/selection_pagedown) | Move the cursor down one tab. Equivalent to the PAGE DOWN key. |
+|[PageDown](../selection/selection_pagedown) | Move the cursor down one page. Equivalent to the PAGE DOWN key. |
 |[PageUp](../selection/selection_pageup) | Move the cursor up one page. Equivalent to the PAGE UP key. |
 |[StartOfLine](../selection/selection_startofline) | Move the cursor to the beginning of the line. Equivalent to the HOME key. |
 |[EndOfLine](../selection/selection_endofline) | Move the cursor to the end of the line. Equivalent to the END key. |

@@ -5,24 +5,24 @@ Combines vertical adjacent duplicate cells of the CSV document.
 ### \[JavaScript\]
 
 ```javascript
-nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale );
+nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, nFlags, strLocale );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, flags, strLocale )
+nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strInsert, strSortType, nFlags, strLocale )
 ```
 
 ## Parameters
 
-`strColumns`
+`strColumnsToInspect`
 
 Specifies a string containing one-based indexes of columns separated by commas. For instance, "1,3,5" means the column 1, 3, and 5. The specified columns are inspected for duplicates.
 
 `strColumnsToCombine`
 
-Specifies a string containing one-based indexes of columns separated by commas. For instance, "1,3,5" means the column 1, 3, and 5. The specified columns are combined.
+Specifies a string containing one-based indexes of columns separated by commas. For instance, "1,3,5" means the column 1, 3, and 5. The specified columns are combined. These columns must not include any of the columns specified in `strColumnsToInspect`.
 
 `strInsert`
 
@@ -51,7 +51,7 @@ option: select one of the sorting options from the table below:
 | V | Sorts reverse. |
 | W | Sorts strings by the number of words. |
 
-(+/-): select one of the sorting options from the table below:
+(+/-): select one of the sorting options from the table below. This field is omitted for R and V:
 
 |     |     |
 | --- | --- |

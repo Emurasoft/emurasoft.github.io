@@ -6,15 +6,17 @@ Returns the parent window object.
 
 ```javascript
 w = wnd.Parent;
-wnd.Parent = w;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-w = wnd.Parent
-wnd.Parent = w
+Set w = wnd.Parent
 ```
+
+## Remarks
+
+This property is read-only. If the window has no parent window, this property returns null (Nothing in VBScript).
 
 ## Version
 

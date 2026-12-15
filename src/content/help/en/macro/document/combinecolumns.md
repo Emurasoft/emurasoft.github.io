@@ -30,7 +30,7 @@ You can specify one of the following values. If omitted, eeColumnConcat is used.
 
 | Value | Meaning |
 | --- | --- |
-| eeColumnConcat | Concatenates columns from `iColumn1` through `iColumn2`, optionally using `pszInsert` as a separator. |
+| eeColumnConcat | Concatenates columns from `iColumn1` through `iColumn2`, optionally using `strInsert` as a separator. |
 | eeColumnCoalesce | Combines columns from `iColumn1` through `iColumn2` into one column using the first non-empty value. |
 
 `strInsert`
@@ -60,7 +60,7 @@ option: select one of the sorting options from the table below:
 | V | Sorts reverse. |
 | W | Sorts strings by the number of words. |
 
-(+/-): select one of the sorting options from the table below:
+(+/-): select one of the sorting options from the table below. This field is omitted for R and V:
 
 |     |     |
 | --- | --- |

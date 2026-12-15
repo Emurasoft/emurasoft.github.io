@@ -1,6 +1,6 @@
 # Name Property (Csv Object)
 
-Retrieves or sets the name for the current Csv object.
+Retrieves or sets the name for the current Csv object. The name must be 1 to 39 characters long.
 
 ### \[JavaScript\]
 

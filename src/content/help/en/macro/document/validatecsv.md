@@ -83,8 +83,7 @@ If nResults And eeCsvAbort Then
 alert( "The operation was aborted by the user." )
 End If
 If nResults And eeCsvAdjusted Then
-alert( "Separator
-positions were adjusted." )
+alert( "Separator positions were adjusted." )
 End If
 If nResults And eeCsvInconsistentColumns Then
 alert( "The inconsistent number of columns was detected." )
@@ -92,10 +91,10 @@ End If
 If nResults And eeCsvInvalidQuotes Then
 alert( "An invalid quotation mark was detected." )
 End If
-If nResults & eeCsvNLEmbedded Then
+If nResults And eeCsvNLEmbedded Then
 alert( "A newline code was embedded into a cell." )
 End If
-If nResults & eeCsvNotCsv Then
+If nResults And eeCsvNotCsv Then
 alert( "A CSV mode was not selected." )
 End If
 Else

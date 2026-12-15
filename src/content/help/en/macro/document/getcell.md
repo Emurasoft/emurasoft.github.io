@@ -26,7 +26,7 @@ Specifies the index of the column of the text you want to retrieve.
 
 `flags`
 
-Specifies one of the following values.
+Specifies one of the following values. If omitted, eeCellIncludeNone is specified.
 
 |     |     |
 | --- | --- |

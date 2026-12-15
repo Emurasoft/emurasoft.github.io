@@ -11,7 +11,7 @@ wndChild = wnd.FindWindow( strClass, strCaption );
 ### \[VBScript\]
 
 ```vbscript
-wndChild = wnd.FindWindow( strClass, strCaption )
+Set wndChild = wnd.FindWindow( strClass, strCaption )
 ```
 
 ## Parameters
@@ -23,6 +23,10 @@ Specifies the window's class name. If this parameter is empty, all class names m
 `strCaption`
 
 Specifies the window name (title). If this parameter is empty, all window names match.
+
+## Remarks
+
+This method searches only the direct child windows of the window. If no child window matches, an error occurs.
 
 ## Examples
 
@@ -36,7 +40,7 @@ alert( wnd.Caption );
 ### \[VBScript\]
 
 ```vbscript
-wnd = FindWindow( "EmEditorView", "" )
+Set wnd = FindWindow( "EmEditorView", "" )
 alert wnd.Caption
 ```
 

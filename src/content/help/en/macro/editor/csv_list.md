@@ -16,6 +16,10 @@ Set csvs = editor.CsvList
 editor.CsvList = csvs
 ```
 
+## Remarks
+
+The object to set must be a CsvList collection retrieved from this property. If another object is specified, an error occurs.
+
 ## Version
 
 Supported on EmEditor Professional Version 19.4 or later.

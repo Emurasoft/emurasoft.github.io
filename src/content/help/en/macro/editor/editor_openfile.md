@@ -28,7 +28,7 @@ open a file by an encoding predefined by the properties.
 
 `nFlags`
 
-Specifies a combination of the following values. If nEncoding is 0 or omitted, all values except eeOpenAllowNewWindow will be ignored.
+Specifies a combination of the following values. If nEncoding is 0 or omitted, eeOpenDetectUnicode, eeOpenDetectUTF8, eeOpenDetectCharset, and eeOpenDetectAll will be ignored.
 
 |     |     |
 | --- | --- |
@@ -39,6 +39,10 @@ Specifies a combination of the following values. If nEncoding is 0 or omitted, a
 | eeOpenDetectAll | Detects all encodings. |
 | eeUseDiskMode | Uses the disk-based mode when opening a file. |
 | eeDontUseDiskMode | Doesn't use the disk-based mode when opening a file. If neither eeUseDiskMode nor eeDontUseDiskMode is specified, EmEditor automatically selects to use the disk-based mode depending on the size of the file that is about to be opened. |
+
+## Remarks
+
+If the file cannot be opened, an error occurs.
 
 ## Version
 

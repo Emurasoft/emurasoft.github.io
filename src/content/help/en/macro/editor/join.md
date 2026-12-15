@@ -18,7 +18,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 `nFlags`
 
-You can specify a combination of the following values. eeJoinSimpleMerge, eeJoinContain, eeJoinStartWith, and eeJoinEndWith cannot be combined.
+You can specify a combination of the following values. eeJoinSimpleMerge, eeJoinContain, eeJoinStartWith, eeJoinEndWith, eeJoinMatchSplitBoth, and eeJoinMatchSplitOne cannot be combined.
 
 |     |     |
 | --- | --- |
@@ -36,7 +36,7 @@ You can specify a combination of the following values. eeJoinSimpleMerge, eeJoin
 | eeJoinMatchSplitBoth | Both split strings match. |
 | eeJoinMatchSplitOne | Key1 matches split Key2. |
 | eeJoinFuzzy | Uses fuzzy matching. This flag cannot be combined with eeJoinEndWith, eeJoinMatchSplitBoth, or eeJoinMatchSplitOne. This flag makes the process slower. |
-| eeJoinSwap | Swaps Key1 and Key2 if eeJoinContain, eeJoinStatWith, eeJoinEndWith, or eeJoinMatchSplitOne is also specified. |
+| eeJoinSwap | Swaps Key1 and Key2 if eeJoinContain, eeJoinStartWith, eeJoinEndWith, or eeJoinMatchSplitOne is also specified. |
 
 `strDocument1`
 

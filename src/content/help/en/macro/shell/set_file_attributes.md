@@ -38,13 +38,13 @@ A combination of the following values.
 ### \[JavaScript\]
 
 ```javascript
-shell.SetFileAttributes( "C:\\\\Test\\\\file.txt", 1 );
+shell.SetFileAttributes( "C:\\Test\\file.txt", 1 );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-shell.SetFileAttributes "C:\\Test\\file.txt", 1
+shell.SetFileAttributes "C:\Test\file.txt", 1
 ```
 
 ## Version

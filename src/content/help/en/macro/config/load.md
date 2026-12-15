@@ -18,7 +18,7 @@ object.Load [ strName ]
 
 `strName`
 
-Optional. Specifies the name of the configuration to be loaded. If omitted, the name will not be changed.
+Optional. Specifies the name of the configuration to be loaded. If specified, the name of this object changes to `strName`. If omitted, the name will not be changed.
 
 ## Version
 

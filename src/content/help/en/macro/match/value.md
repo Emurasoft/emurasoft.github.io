@@ -11,7 +11,7 @@ s = m.Value;
 ### \[VBScript\]
 
 ```vbscript
-s = m.Value;
+s = m.Value
 ```
 
 ## Version

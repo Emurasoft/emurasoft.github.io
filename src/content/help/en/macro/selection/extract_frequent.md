@@ -34,9 +34,9 @@ Specifies one of the following values. If omitted, eeFreqTypeLines is used.
 
 Specifies the maximum number of strings to be extracted. The actual output may exceed this number in order to include all multiple strings detected for the same frequency. If omitted, the default value is used.
 
-`iCsvFormat`
+`nCsvFormat`
 
-Specifies the CSV format to display as. If omitted, the first defined CSV format is used.
+Specifies the CSV format to display as. If omitted, the CSV format last selected in the Extract Frequent Strings dialog box is used.
 
 `nFlags`
 
@@ -48,9 +48,13 @@ Specifies a combination of the following values. If omitted, 0 is used.
 | eeFindReplaceOpenDoc | Searches all open documents in the same frame window. |
 | eeFindReplaceSelOnly | Searches only in the selection. |
 
-`pszIgnore`
+`sIgnore`
 
 Specifies strings to be ignored while counting frequent strings. Multiple strings must be separated by a line-feed (\\n). If omitted, an empty string is used.
+
+## Remarks
+
+Window Tabs must be enabled.
 
 ## Version
 

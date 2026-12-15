@@ -16,6 +16,20 @@ n = item.Color
 item.Color = n
 ```
 
+## Notes
+
+The value should be one of the following values.
+
+|     |     |
+| --- | --- |
+| -1 | None |
+| 0 to 9 | Highlight (1) to Highlight (10) |
+| 10 | Compare - Changed lines |
+| 11 | Compare - Changed characters |
+| 12 | Compare - Added |
+| 13 | Compare - Deleted |
+| 14 | Compare - Blank |
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

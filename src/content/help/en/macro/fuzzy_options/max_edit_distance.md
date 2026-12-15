@@ -12,9 +12,13 @@ obj.MaxEditDistance = n;
 ### \[VBScript\]
 
 ```vbscript
-n = obj.MaxEditDistance;
-obj.MaxEditDistance = n;
+n = obj.MaxEditDistance
+obj.MaxEditDistance = n
 ```
+
+## Notes
+
+The value must be from 1 to 5. The default value is 2.
 
 ## Version
 

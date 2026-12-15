@@ -11,7 +11,7 @@ item = list.Item( Index );
 ### \[VBScript\]
 
 ```vbscript
-item = list.Item( Index )
+Set item = list.Item( Index )
 ```
 
 ## Parameters
@@ -126,7 +126,7 @@ If the object is a color list, it should be one of the following values.
 | eeColorEvenLines | Even Lines |
 | eeColorInvalidCharacters | Warning Characters |
 
-If the object is a search list, it specifies a number of times the search has been made.
+If the object is a search list, it specifies the number of the search string color: 1 for Search string (1), 2 for Search string (2), and so on.
 
 ## Version
 

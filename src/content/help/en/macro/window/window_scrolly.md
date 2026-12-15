@@ -1,17 +1,19 @@
 # scrollY Property (Window Object)
 
-Returns the vertical position of the scroll bar.
+Returns or sets the vertical position of the scroll bar. The position is one-based.
 
 ### \[JavaScript\]
 
 ```javascript
 yPos = scrollY;
+scrollY = yPos;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 yPos = scrollY
+scrollY = yPos
 ```
 
 ## Version

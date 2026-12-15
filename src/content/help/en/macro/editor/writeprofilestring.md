@@ -19,8 +19,8 @@ editor.WriteProfileString nKey, strConfig, strEntry, strData [ , nType ]
 
 `nKey`
 
-Specifies one of the following values to specify a key. eeRegConfig
-and eeRegEmEditorPlugin require the `pszConfig` parameter to specify the key.
+Specifies one of the following values to specify a key. eeRegConfig,
+eeRegEmEditorPlugins, and eeRegEmEditorUsers require the `strConfig` parameter to specify the key.
 
 |     |     |
 | --- | --- |
@@ -34,7 +34,7 @@ and eeRegEmEditorPlugin require the `pszConfig` parameter to specify the key.
 
 `strConfig`
 
-Specifies an additional string to specify the key when eeRegConfig, eeRegEmEditorPlugin, or eeRegEmEditorUsers is selected.
+Specifies an additional string to specify the key when eeRegConfig, eeRegEmEditorPlugins, or eeRegEmEditorUsers is selected.
 
 `strEntry`
 
@@ -46,7 +46,7 @@ Specifies the data to be stored.
 
 `nType`
 
-Specifies the data type. This can be zero of the following value. If this is zero or omitted, a normal string type is specified.
+Specifies the data type. This can be zero of the following value. If this is zero or omitted, a normal string type is specified. If any other value is specified, an error occurs.
 
 |     |     |
 | --- | --- |

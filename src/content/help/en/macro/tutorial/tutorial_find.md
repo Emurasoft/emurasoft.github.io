@@ -1,4 +1,4 @@
-# Find in Files (Tutorial)
+# Find a String (Tutorial)
 
 To find a string in files, add the eighth line to our tutorial macro:
 
@@ -24,7 +24,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 document.selection.CharLeft False, 12
 document.selection.DeleteLeft 15
 document.selection.CharRight True, 9
-document.selection.ChangeCase eeCaseLowerCase
+document.selection.ChangeCase eeCaseUpperCase
 If document.selection.Find( "Em", eeFindPrevious ) Then alert "Found!"
 ```
 Save the above macro and run it in a new EmEditor Window. Now "Em" is searched and
@@ -63,7 +63,7 @@ Error("Cannot find xx");
 ### \[VBScript\]
 
 ```vbscript
-If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise
+If Not document.selection.Find( "xx", eeFindPrevious )  Then Err.Raise _
 vbObjectError + 1, "Find Error", "Cannot find xx"
 ```
 Also, if you use [FindRepeat Method](../selection/selection_findrepeat),

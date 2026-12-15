@@ -56,7 +56,7 @@ Optional. Specifies the filter. The string must be in the following format:
 
 "Text Files\|\*.txt\|All Files\|\*.\*\|\|"
 
-If this is an empty string, no filter is used.
+If this is an empty string, no filter is used. The string can be up to 259 characters long.
 
 `nDefFilterIndex`
 

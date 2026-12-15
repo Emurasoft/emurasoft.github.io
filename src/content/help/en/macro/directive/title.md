@@ -14,6 +14,14 @@ Note: To display titles on buttons on the Basic toolbar, the **Display macro tit
 
 Specifies the title string displayed on the toolbar button. Only icon would be displayed on the button if an empty string was specified.
 
+## Remarks
+
+To specify a title for each user interface language, write each string followed by its language ID, separated by commas. EmEditor uses the string of the current language, or the English (1033) string if the current language is not listed, or the last string if English is not listed either.
+
+```
+#title = "Calculation",1033,"計算",1041
+```
+
 ## Examples
 
 "Calculation" is displayed on the toolbar button.

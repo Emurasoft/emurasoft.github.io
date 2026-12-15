@@ -1,6 +1,6 @@
 # RowHeading Property (Csv Object)
 
-Corresponds to the **Row headings** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box.
+Corresponds to the **Row headings** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. The value must be from 0 to 8.
 
 ### \[JavaScript\]
 

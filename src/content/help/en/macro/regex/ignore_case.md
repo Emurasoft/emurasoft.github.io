@@ -12,8 +12,8 @@ reg.IgnoreCase = b;
 ### \[VBScript\]
 
 ```vbscript
-b = reg.IgnoreCase;
-reg.IgnoreCase = b;
+b = reg.IgnoreCase
+reg.IgnoreCase = b
 ```
 
 ## Version

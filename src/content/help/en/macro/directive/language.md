@@ -55,7 +55,7 @@ Window.document.write( "Hello!" );
 ### \[VBScript\]
 ```vbscript
 #language = "VBScript"
-document.write "Hello!";
+document.write "Hello!"
 ```
 
 If you wish to use another language not listed above, run Registry Editor (regedit.exe) and search for the key {F0B7A1A2-9847-11CF-8F20-00805F2CD064}. If the searched key is under the desired script language, you can find the

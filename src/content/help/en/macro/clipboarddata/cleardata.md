@@ -28,7 +28,7 @@ Optional. String that specifies one or more of the following data format values.
 
 `iPos`
 
-Optional. Specifies the position in the Clipboard history if you want to remove older clipboard data. If this is zero or omitted, the current data is removed.
+Optional. Specifies the position in the Clipboard history if you want to remove older clipboard data. If this is zero or omitted, the current data is removed. An error is raised if no data exists at this position.
 
 ## Examples
 

@@ -18,7 +18,7 @@ b  = reg.Test( strText )
 
 `strText`
 
-Specifies a string to test.
+Specifies a string to test. This string cannot be empty.
 
 ## Return Values
 
@@ -42,7 +42,7 @@ if( b ) alert( "the regular expression matched" );
 ```vbscript
 Set re = editor.regex
 re.Engine = eeExFindRegexOnigmo
-re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$"
+re.Pattern = "^[A-Z0-9.\%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$"
 re.IgnoreCase = True
 b = re.Test( "john@test.com" )
 If b Then alert( "the regular expression matched" )

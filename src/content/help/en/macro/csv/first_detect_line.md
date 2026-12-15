@@ -1,6 +1,6 @@
 # FirstDetectLine Property (Csv Object)
 
-Corresponds to the **First line to detect** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box.
+Corresponds to the **First line to detect** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. The value is a one-based line number from 1 to 100.
 
 ### \[JavaScript\]
 

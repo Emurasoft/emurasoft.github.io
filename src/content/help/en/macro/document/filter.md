@@ -72,11 +72,11 @@ Specifies a combination of the following values.
 
 `nVisibleLinesAbove`
 
-Specifies the number of additional lines to display above matched lines. Uses the previously used value if -1 is specified.
+Specifies the number of additional lines (0 to 20) to display above matched lines. Uses the previously used value if -1 is specified. If omitted, 0 is used.
 
 `nVisibleLinesBelow`
 
-Specifies the number of additional lines to display below matched lines. Uses the previously used value if -1 is specified.
+Specifies the number of additional lines (0 to 20) to display below matched lines. Uses the previously used value if -1 is specified. If omitted, 0 is used.
 
 ## Return Values
 
