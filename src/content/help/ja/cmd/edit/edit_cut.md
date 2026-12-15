@@ -29,7 +29,7 @@ EEID_EDIT_CUT (4126)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.cut();
+document.selection.Cut();
 ```
 
 ### \[VBScript\]

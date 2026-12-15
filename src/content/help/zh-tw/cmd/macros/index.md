@@ -3,7 +3,6 @@
 |     |     |
 | --- | --- |
 | **[開始/停止巨集記錄](quick_macro_record)** | 開始或停止記錄巨集。 |
-| **[開始錄製](record_no_mouse)** | 開始錄製一個巨集(不包括滑鼠或鍵盤動作)。 |
 | **[執行巨集](quick_macro_run)** | 執行巨集。 |
 | **[使用臨時選項執行巨集](macro_run_options)** | 使用臨時選項執行巨集。 |
 | **[執行剪貼簿巨集](macro_run_clipboard)** | 執行剪貼簿巨集。 |
@@ -37,5 +36,4 @@ macro_select_this
 macro_stop
 quick_macro_record
 quick_macro_run
-record_no_mouse
 ```

@@ -21,7 +21,7 @@
 | [**Load Diff**](fast_view_load_diff) | Applies the edits saved in the diff file of the file in Fast View mode. |
 | [**Discard Diff**](fast_view_discard_diff) | Discards the edits of Fast View mode and deletes the diff file. |
 | **[Advanced Open](advanced_open)** | Opens existing files with advanced options. |
-| **[Save as System Default Encoding](file_save_ansi)** | Saves the current file using the [system default encoding.](../../glossary/index) |
+| **[Save as System Default Encoding](file_save_ansi)** | Saves the current file using the [system default encoding.](../../glossary/systemdefaultencoding) |
 | **[Save as UTF-16LE](file_save_unicode)** | Saves the current file using Unicode (UTF-16LE) encoding. |
 | **[Save as UTF-16LE with Signature](save_utf16le_sign)** | Saves the current file using Unicode (UTF-16LE) encoding with a signature. |
 | **[Save as UTF-16LE without Signature](save_utf16le_nosign)** | Saves the current file using Unicode (UTF-16LE) encoding without a signature. |
@@ -46,7 +46,7 @@
 | **[Reload as Same Encoding](file_reload)** | Reloads the current file using the same encoding. |
 | [**Reload** (popup menu)](reload_popup) | Shows a popup menu to select an encoding to reload the file with. |
 | **[Reload Detect All](file_reload_detect_all)** | Reloads the current file using the best-fit encoding. |
-| **[Reload as System Default Encoding](file_reload_ansi)** | Reloads the current file using the [system default encoding.](../../glossary/index) |
+| **[Reload as System Default Encoding](file_reload_ansi)** | Reloads the current file using the [system default encoding.](../../glossary/systemdefaultencoding) |
 | **[Reload as UTF-16LE](file_reload_unicode)** | Reloads the current file using Unicode (UTF-16LE) encoding. |
 | **[Reload as UTF-16BE](file_reload_unicode_bigendian)** | Reloads the current file using Unicode (UTF-16BE) encoding. |
 | **[Reload as UTF-8](file_reload_utf8)** | Reloads the current file using Unicode (UTF-8) encoding. |

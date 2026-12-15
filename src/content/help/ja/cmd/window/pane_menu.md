@@ -34,5 +34,5 @@ editor.ExecuteCommandByID(23284);
 ### \[VBScript\]
 
 ```vbscript
-EEID\FOCUS\BOTTOM\BAR (23284)
+editor.ExecuteCommandByID 23284
 ```

@@ -6,7 +6,7 @@
 
 ## 說明
 
-選擇正確的拼字建議，并用選取的建議取代拼字不正確的字詞。(這個指令不會取代整個文檔中的拼錯的字)。
+選擇正確的拼字建議，並用選取的建議取代拼字不正確的字詞。(這個指令不會取代整個文檔中的拼錯的字)。
 
 ## 運行方法
 
@@ -19,7 +19,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_SPELL_SUGGEST 到 EEID_SPELL_SUGGEST + 31 (從 8768 到 8768 + 31)
+From EEID_SPELL_SUGGEST through EEID_SPELL_SUGGEST + 31 (from 8768 through 8768 + 31)
 ```
 
 ## 巨集

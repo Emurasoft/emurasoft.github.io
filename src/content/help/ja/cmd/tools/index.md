@@ -46,6 +46,10 @@
 | [ヘルプのカスタマイズ](customize_help) | \[カスタマイズ\] ダイアログ ボックスの \[ヘルプ\] ページを開きます。 |
 | [プロキシのカスタマイズ](customize_proxy) | \[カスタマイズ\] ダイアログ ボックスの \[プロキシ\] ページを開きます。 |
 | [言語のカスタマイズ](customize_lang) | \[カスタマイズ\] ダイアログ ボックスの \[言語\] ページを開きます。 |
+| [ツール バー オプションのカスタマイズ](customize_toolbar_options) | \[カスタマイズ\] ダイアログ ボックスの \[ツール バー オプション\] ページを開きます。 |
+| [ツール バー ボタンのカスタマイズ](customize_toolbar_buttons) | \[カスタマイズ\] ダイアログ ボックスの \[ツール バー ボタン\] ページを開きます。 |
+| [メニューのカスタマイズ](customize_menus) | \[カスタマイズ\] ダイアログ ボックスの \[メニュー\] ページを開きます。 |
+| [ファイル エンコードのカスタマイズ](customize_encodings) | \[カスタマイズ\] ダイアログ ボックスの \[ファイル エンコード\] ページを開きます。 |
 | [関連付け](file_associate) | 指定するファイルの拡張子を開くように関連付けます。 |
 | [ツール バーのカスタマイズ](customize_toolbar) | ツール バーの設定を行います。 |
 | [基本のプロパティ](property_margin) | 現在の設定の基本のプロパティを変更します。 |
@@ -109,6 +113,7 @@ customize_advanced
 customize_clipboard
 customize_csv_options
 customize_edit
+customize_encodings
 customize_fast_view
 customize_favorites
 customize_file
@@ -120,6 +125,7 @@ customize_lang
 customize_layouts
 customize_markdown
 customize_marks
+customize_menus
 customize_mouse
 customize_notifications
 customize_optimization
@@ -137,6 +143,8 @@ customize_sv
 customize_sync
 customize_tab
 customize_toolbar
+customize_toolbar_buttons
+customize_toolbar_options
 customize_tools
 customize_tray
 customize_update

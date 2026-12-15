@@ -6,7 +6,7 @@
 
 ## 説明
 
-一時的に現在のCSV文書を引用符やエスケープ文字を使用しないで表示します。
+現在のCSV文書を一時的に引用符やエスケープ文字を使用しないで表示するかどうかを切り替えます。
 
 ## 実行方法
 
@@ -27,11 +27,11 @@ EEID_CSV_HIDE_QUOTES (4067)
 ### \[JavaScript\]
 
 ```javascript
-document.HideQuotes = true;
+document.HideQuotes = !document.HideQuotes;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.HideQuotes = True
+document.HideQuotes = Not document.HideQuotes
 ```

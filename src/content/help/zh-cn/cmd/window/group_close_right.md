@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_GROUP\_CLOSE\_RIGHT (4390)
+```
+EEID_GROUP_CLOSE_RIGHT (4390)
+```
 
 ## 宏
 

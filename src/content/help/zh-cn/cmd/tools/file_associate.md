@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_FILE\_ASSOCIATE (4223)
+```
+EEID_FILE_ASSOCIATE (4223)
+```
 
 ## 宏
 

@@ -6,7 +6,9 @@
 
 ## 说明
 
-将产品从 EmEditor Professional 降级为 EmEditor Free。在降级之前，EmEditor 会显示一条确认提示。
+将产品从 EmEditor Professional 降级为 EmEditor Free。在降级之前，EmEditor 会显示一条确认提示，降级后 EmEditor 将重新启动。
+
+当前设备不会被取消注册。要取消注册设备，请在 [**注册信息**](registration_info) 对话框中单击 **取消注册**。
 
 ## 运行方法
 

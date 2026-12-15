@@ -6,7 +6,7 @@ EmEditor에 대한 리뷰를 작성합니다.
 
 ## 설명
 
-EmEditor에 대한 리뷰를 작성합니다.
+Microsoft Store의 EmEditor 페이지를 엽니다. 이 페이지에서 EmEditor에 대한 리뷰를 작성할 수 있습니다.
 
 ## 실행하는 방법
 

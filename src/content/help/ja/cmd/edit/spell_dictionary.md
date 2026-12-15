@@ -19,7 +19,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SELECT_DICTIONARY から EEID_SELECT_DICTIONARY + 255 まで (22016 から 22016 + 255 まで)
+From EEID_SELECT_DICTIONARY through EEID_SELECT_DICTIONARY + 255 (from 22016 through 22016 + 255)
 ```
 
 ## マクロ
@@ -33,5 +33,5 @@ editor.ExecuteCommandByID(22016 + i);  // i は 0 から 255 までの整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 22016    ' i は 0 から 255 までの整数
+editor.ExecuteCommandByID 22016 + i  ' i は 0 から 255 までの整数
 ```

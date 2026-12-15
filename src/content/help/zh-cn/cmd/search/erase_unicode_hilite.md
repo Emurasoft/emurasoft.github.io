@@ -6,7 +6,7 @@
 
 ## 说明
 
-为被搜索的无法转换为要保存的编码 Unicode 字符重设高亮。这个命令还能重置用 [**查找下一个 Unicode 字符** 命令](find_next_unicode) 或 [**查找上一个 Unicode 字符** 命令](find_prev_unicode) 设定的要保存的编码。
+清除由 [**查找下一个警告/Unicode 字符** 命令](find_next_unicode)、[**查找上一个警告/Unicode 字符** 命令](find_prev_unicode) 或被取消的保存所检查的编码中无法转换的 Unicode 字符的高亮。这个命令不会更改用来保存文件的编码，也不会清除警告字符的高亮。
 
 ## 运行方法
 

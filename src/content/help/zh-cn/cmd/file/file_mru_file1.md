@@ -23,7 +23,7 @@
 ## 插件命令ID
 
 ```
-从 EEID_FILE_MRU_FILE1 到 EEID_FILE_MRU_FILE1 + 63 (从 4609 到 4609 + 63)
+From EEID_FILE_MRU_FILE1 through EEID_FILE_MRU_FILE1 + 63 (from 4609 through 4609 + 63)
 ```
 
 ## 宏
@@ -31,7 +31,7 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (4609 + i);  // i 是一个从 0 到 63 的整数
+editor.ExecuteCommandByID(4609 + i);  // i 是一个从 0 到 63 的整数
 ```
 
 ### \[VBScript\]

@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_WINDOW\_MINIMIZE\_ALL (4244)
+```
+EEID_WINDOW_MINIMIZE_ALL (4244)
+```
 
 ## 宏
 

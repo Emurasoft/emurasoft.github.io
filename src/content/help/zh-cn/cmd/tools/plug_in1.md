@@ -19,7 +19,7 @@
 ## 插件命令ID
 
 ```
-From EEID_PLUG_IN1 through EEID_PLUG_IN1 + 255 （从 5632 到 5632 + 255）
+From EEID_PLUG_IN1 through EEID_PLUG_IN1 + 255 (from 5632 through 5632 + 255)
 ```
 
 ## 宏

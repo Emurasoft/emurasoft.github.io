@@ -6,7 +6,7 @@
 
 ## 说明
 
-切换垂直滚动条上的标记。
+切换垂直滚动条上的标记。此命令仅在 Professional 版本中可用。该设置会保存到当前配置中。
 
 ## 运行方法
 
@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_SCROLL\_MARKS\_TOGGLE (3989)
+```
+EEID_SCROLL_MARKS_TOGGLE (3989)
+```
 
 ## 宏
 

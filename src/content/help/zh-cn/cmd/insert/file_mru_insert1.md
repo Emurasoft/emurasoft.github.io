@@ -11,8 +11,8 @@
 
 ## 运行方法
 
-- 默认菜单: **插入** \> **（选择文件名）**
-- [所有命令](../tools/all_commands): **插入** \> **（选择文件名）**
+- 默认菜单: **插入** \> **插入** \> **（选择文件名）**
+- [所有命令](../tools/all_commands): **插入** \> **插入** \> **（选择文件名）**
 - 工具栏: 无
 - 状态栏: 无
 - 默认快捷键: 无
@@ -20,7 +20,7 @@
 ## 插件命令ID
 
 ```
-从 EEID_FILE_MRU_INSERT1 到 EEID_FILE_MRU_INSERT1 + 63 (从 4864 到 4864 + 63)
+From EEID_FILE_MRU_INSERT1 through EEID_FILE_MRU_INSERT1 + 63 (from 4864 through 4864 + 63)
 ```
 
 ## 宏

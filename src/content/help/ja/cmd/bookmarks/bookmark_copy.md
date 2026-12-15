@@ -6,7 +6,7 @@
 
 ## 説明
 
-この文書のすべてのブックマークされた行をコピーします。
+この文書のすべてのブックマークされた行をクリップボードにコピーします。
 
 ## 実行方法
 
@@ -27,7 +27,7 @@ EEID_BOOKMARK_COPY (3853)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (3853);
+editor.ExecuteCommandByID(3853);
 ```
 
 ### \[VBScript\]

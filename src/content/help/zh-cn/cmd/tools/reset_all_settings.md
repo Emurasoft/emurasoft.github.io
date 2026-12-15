@@ -6,7 +6,7 @@
 
 ## 说明
 
-重置所有 EmEditor 设置并重启EmEditor。
+重置所有 EmEditor 设置并重启EmEditor。在你确认后，EmEditor 会关闭所有文档（提示你保存已修改的文档），然后在不恢复工作区的情况下重新启动。
 
 ## 运行方法
 

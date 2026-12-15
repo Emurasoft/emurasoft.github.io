@@ -18,7 +18,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_SCROLL\_PAGE\_UP (3866)
+```
+EEID_SCROLL_PAGE_UP (3866)
+```
 
 ## 巨集
 

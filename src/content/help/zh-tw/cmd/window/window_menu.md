@@ -19,18 +19,20 @@
 
 ## 外掛程式命令 ID
 
-- 從 EEID\_WINDOW\_MENU 到 EEID\_WINDOW\_MENU + 255 (從 5376 到 5376 + 255)
+```
+From EEID_WINDOW_MENU through EEID_WINDOW_MENU + 255 (from 5376 through 5376 + 255)
+```
 
 ## 巨集
 
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(5376 + i);  // i是一個從0到255的整數
+editor.ExecuteCommandByID(5376 + i);  // i 是一個從 0 到 255 的整數
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 5376 + i   ' i是一個從0到255的整數
+editor.ExecuteCommandByID 5376 + i   ' i 是一個從 0 到 255 的整數
 ```

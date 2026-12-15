@@ -6,7 +6,7 @@
 
 ## 说明
 
-删除已选中文本或整个文档内的重复行。重复行第一个执行个体将被保留。
+删除已选中文本或整个文档内的重复行。重复行中的第一行将被保留。在只读文档中或有行被隐藏 (例如被筛选) 时，此命令不可用。
 
 如果在菜单中选择此命令时按住 Shift 键，将对群组中的所有文档执行此命令。按住 Shift 键时，菜单中的命令名称后会显示“(群组中的所有文档)”。
 
@@ -29,11 +29,11 @@ EEID_DELETE_DUPLICATE (4564)
 ### \[JavaScript\]
 
 ```javascript
-document.DeleteDuplicates("",0);
+editor.ExecuteCommandByID(4564);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.DeleteDuplicates "",0
+editor.ExecuteCommandByID 4564
 ```

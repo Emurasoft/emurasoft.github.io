@@ -6,7 +6,7 @@ EmEditorについてのレビューを書きます。
 
 ## 説明
 
-EmEditorについてのレビューを書きます。
+Microsoft Store の EmEditor のページを開きます。ここで EmEditor についてのレビューを書くことができます。
 
 ## 実行方法
 

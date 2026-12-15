@@ -20,7 +20,7 @@
 ## 插件命令ID
 
 ```
-From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 （从 5120 到 5120 + 255）
+From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 (from 5120 through 5120 + 255)
 ```
 
 ## 宏
@@ -31,7 +31,7 @@ From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 （从 5120 到 5120 + 
 editor.ExecuteCommandByID(5120 + i);  // i 是从 0 到 255 的整数
 ```
 
-### or
+或
 
 ```javascript
 document.ConfigName = "（配置名称）";
@@ -43,7 +43,7 @@ document.ConfigName = "（配置名称）";
 editor.ExecuteCommandByID 5120 + i   ' i 是从 0 到 255 的整数
 ```
 
-### or
+或
 
 ```vbscript
 document.ConfigName = "（配置名称）"

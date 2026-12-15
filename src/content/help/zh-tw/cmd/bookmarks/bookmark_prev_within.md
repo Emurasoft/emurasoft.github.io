@@ -14,7 +14,7 @@
 - [全部命令](../tools/all_commands): **書籤** \> **上一個書籤**
 - 工具列: ![目前文件中的上一個書籤](../../images/bookmarkprevwithin.webp)
 - 狀態列: 無
-- 預設捷徑: 無
+- 預設捷徑: Ctrl+K, P
 
 ## 外掛程式命令ID
 

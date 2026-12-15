@@ -2,7 +2,7 @@
 
 ## 概要
 
-指定した最近使ったファイルを挿入します (複数項目)。
+指定したスニペットをカーソル位置に挿入します (複数項目)。
 
 ## 説明
 
@@ -19,7 +19,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_INSERT_SNIPPET1 から EEID_INSERT_SNIPPET1 + 1023 まで (30208 から 30208 + 1023 まで)
+From EEID_INSERT_SNIPPET1 through EEID_INSERT_SNIPPET1 + 1023 (from 30208 through 30208 + 1023)
 ```
 
 ## マクロ

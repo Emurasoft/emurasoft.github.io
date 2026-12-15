@@ -20,7 +20,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_GROUP\_CLOSE\_ALL (4387)
+```
+EEID_GROUP_CLOSE_ALL (4387)
+```
 
 ## 巨集
 

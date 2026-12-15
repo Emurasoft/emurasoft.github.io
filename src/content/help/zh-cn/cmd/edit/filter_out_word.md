@@ -20,7 +20,9 @@
 
 ## 插件命令 ID
 
-- EEID\_FILTER\_OUT\_WORD (3974)
+```
+EEID_FILTER_OUT_WORD (3974)
+```
 
 ## 宏
 

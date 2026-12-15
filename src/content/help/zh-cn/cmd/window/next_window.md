@@ -22,7 +22,9 @@
 
 ## 插件命令 ID
 
-- EEID\_NEXT\_WINDOW (4245)
+```
+EEID_NEXT_WINDOW (4245)
+```
 
 ## 宏
 

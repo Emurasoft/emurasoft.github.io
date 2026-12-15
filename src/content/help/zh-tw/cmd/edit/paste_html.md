@@ -6,7 +6,7 @@
 
 ## 說明
 
-用 HTML 格式貼上剪貼簿中的內容。
+用 HTML 格式貼上剪貼簿中的內容。只有在剪貼簿包含 HTML 格式時才可使用此命令。
 
 ## 運行方法
 
@@ -28,11 +28,11 @@ EEID_PASTE_HTML (4071)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Paste(eeCopyHTML);
+editor.ExecuteCommandByID(4071);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Paste eeCopyHTML
+editor.ExecuteCommandByID 4071
 ```

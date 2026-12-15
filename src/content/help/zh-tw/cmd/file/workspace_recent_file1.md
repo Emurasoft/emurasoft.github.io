@@ -21,7 +21,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_WORKSPACE_RECENT_FILE1 到 EEID_WORKSPACE_RECENT_FILE1 + 63 (從 22784 到 22784 + 63)
+From EEID_WORKSPACE_RECENT_FILE1 through EEID_WORKSPACE_RECENT_FILE1 + 63 (from 22784 through 22784 + 63)
 ```
 
 ## 巨集
@@ -29,7 +29,7 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (22784 + i);  // i 是一個從 0 到 63 的整數
+editor.ExecuteCommandByID(22784 + i);  // i 是一個從 0 到 63 的整數
 ```
 
 ### \[VBScript\]

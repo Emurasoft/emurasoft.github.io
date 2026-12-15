@@ -20,7 +20,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_LAYOUT1 (22592)
+From EEID_LAYOUT1 through EEID_LAYOUT1 + 15 (from 22592 through 22592 + 15)
 ```
 
 ## マクロ
@@ -28,11 +28,11 @@ EEID_LAYOUT1 (22592)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(22592);
+editor.ExecuteCommandByID(22592 + i);  // i は 0 から 15 までの整数
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 22592
+editor.ExecuteCommandByID 22592 + i  ' i は 0 から 15 までの整数
 ```

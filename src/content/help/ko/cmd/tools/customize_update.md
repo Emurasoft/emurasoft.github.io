@@ -7,7 +7,7 @@
 ## 설명
 
 공통 응용 프로그램 설정을 정의할 수 있는 [**사용자 지정** 대화 상자](../../dlg/customize/index)의 [**업데이트** 페이지](../../dlg/customize/update/index)를
-표시합니다.
+표시합니다. 이 명령은 Microsoft Store 버전에서는 사용할 수 없습니다.
 
 ## 실행하는 방법
 

@@ -11,8 +11,8 @@
 
 ## 運行方法
 
-- 預設功能表: **插入** \> **(選擇檔案名)**
-- [全部命令](../tools/all_commands): **插入** \> **(選擇檔案名)**
+- 預設功能表: **插入** \> **插入** \> **(選擇檔案名)**
+- [全部命令](../tools/all_commands): **插入** \> **插入** \> **(選擇檔案名)**
 - 工具列: 無
 - 狀態列: 無
 - 預設捷徑: 無
@@ -20,7 +20,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_FILE_MRU_INSERT1 到 EEID_FILE_MRU_INSERT1 + 63 (從 4864 到 4864 + 63)
+From EEID_FILE_MRU_INSERT1 through EEID_FILE_MRU_INSERT1 + 63 (from 4864 through 4864 + 63)
 ```
 
 ## 巨集

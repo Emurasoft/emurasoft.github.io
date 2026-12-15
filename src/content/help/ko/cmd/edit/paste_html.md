@@ -6,7 +6,7 @@
 
 ## 설명
 
-클립보드 내용을 HTML 형식으로 붙여넣습니다.
+클립보드 내용을 HTML 형식으로 붙여넣습니다. 이 명령은 클립보드에 HTML 형식이 있을 때만 사용할 수 있습니다.
 
 ## 실행하는 방법
 
@@ -27,11 +27,11 @@ EEID_PASTE_HTML (4071)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Paste(eeCopyHTML);
+editor.ExecuteCommandByID(4071);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Paste eeCopyHTML
+editor.ExecuteCommandByID 4071
 ```

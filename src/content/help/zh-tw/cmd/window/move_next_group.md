@@ -18,7 +18,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_MOVE\_NEXT\_GROUP (4397)
+```
+EEID_MOVE_NEXT_GROUP (4397)
+```
 
 ## 巨集
 

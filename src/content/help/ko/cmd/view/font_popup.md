@@ -8,8 +8,9 @@
 
 이 명령은
 [**최근 글꼴** (여러 메뉴) 명령](mru_font1),
-**글꼴 범주** 하위 메뉴,
-[**글꼴** 명령](font)이 포함된 팝업 메뉴를 표시합니다.
+[**글꼴 크기 크게**](increase_font_size), [**글꼴 크기 작게**](decrease_font_size),
+[**글꼴 크기 재설정**](reset_font_size), [**현재 글꼴 크기를 기본값으로**](set_default_font_size) 명령,
+**글꼴 범주** 하위 메뉴, [**글꼴** 명령](font), [**DirectWrite 사용** 명령](use_directwrite)이 포함된 팝업 메뉴를 표시합니다.
 
 ## 실행하는 방법
 

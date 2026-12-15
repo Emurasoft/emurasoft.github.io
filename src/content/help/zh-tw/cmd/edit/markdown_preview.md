@@ -6,7 +6,7 @@
 
 ## 說明
 
-顯示目前的文檔的 Markdown 預覽。
+顯示或隱藏目前的文件的 Markdown/HTML 預覽。這個命令使用 [**Web Preview** 外掛程式](../../howto/plugin/plugin_webpreview)，如果沒有安裝該外掛程式，則無法使用。
 
 ## 運行方法
 

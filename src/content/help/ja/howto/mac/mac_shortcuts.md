@@ -138,10 +138,10 @@ Windows と同じように、設定のプロパティの \[キーボード\] ペ
 
 コマンド | Mac の既定 | Windows スタイル | EmEditor for Windows
 --|--|--|--
-[ブックマークを設定/解除](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | Ctrl+F2
+[ブックマークを設定/解除](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | Ctrl+F2 または Ctrl+K, K
 [このグループの次のブックマーク](../../cmd/bookmarks/bookmark_next) | F2 | F2 | F2
 [このグループの前のブックマーク](../../cmd/bookmarks/bookmark_prev) | ⇧F2 | ⇧F2 | Shift+F2
-[この文書のブックマークをクリア](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | Ctrl+Shift+F2
+[この文書のブックマークをクリア](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | Ctrl+Shift+F2 または Ctrl+K, L
 
 ### 検索
 

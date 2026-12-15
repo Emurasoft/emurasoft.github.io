@@ -27,7 +27,7 @@ EEID_BOOKMARK_SELECT (3851)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (3851);
+editor.ExecuteCommandByID(3851);
 ```
 
 ### \[VBScript\]

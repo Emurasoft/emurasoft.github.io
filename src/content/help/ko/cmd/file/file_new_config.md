@@ -29,8 +29,7 @@ From EEID_FILE_NEW_CONFIG through EEID_FILE_NEW_CONFIG + 255 (from 7168 through 
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(7168 + i);  // i is an integer from 0
-through 255
+editor.ExecuteCommandByID(7168 + i);  // i is an integer from 0 through 255
 ```
 
 ### \[VBScript\]

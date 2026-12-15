@@ -23,7 +23,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_FILE_MRU_FILE1 到 EEID_FILE_MRU_FILE1 + 63 (從 4609 到 4609 + 63)
+From EEID_FILE_MRU_FILE1 through EEID_FILE_MRU_FILE1 + 63 (from 4609 through 4609 + 63)
 ```
 
 ## 巨集
@@ -31,7 +31,7 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (4609 + i);  // i 是一個從 0 到 63 的整數
+editor.ExecuteCommandByID(4609 + i);  // i 是一個從 0 到 63 的整數
 ```
 
 ### \[VBScript\]

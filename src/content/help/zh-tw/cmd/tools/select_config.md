@@ -20,7 +20,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_SELECT_CONFIG 到 EEID_SELECT_CONFIG + 255 (從 5120 到 5120 + 255)
+From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 (from 5120 through 5120 + 255)
 ```
 
 ## 巨集
@@ -31,10 +31,10 @@
 editor.ExecuteCommandByID(5120 + i);  // i 是從 0 到 255 的整數
 ```
 
-### or
+or
 
 ```javascript
-document.ConfigName = " (組態名稱) ";
+document.ConfigName = "(組態名稱)";
 ```
 
 ### \[VBScript\]
@@ -43,8 +43,8 @@ document.ConfigName = " (組態名稱) ";
 editor.ExecuteCommandByID 5120 + i   ' i 是從 0 到 255 的整數
 ```
 
-### or
+or
 
 ```vbscript
-document.ConfigName = " (組態名稱) "
+document.ConfigName = "(組態名稱)"
 ```

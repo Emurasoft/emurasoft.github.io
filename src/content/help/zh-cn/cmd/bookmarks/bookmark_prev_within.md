@@ -14,7 +14,7 @@
 - [所有命令](../tools/all_commands): **书签** \> **上一个书签**
 - 工具栏: ![当前文档中的上一个书签](../../images/bookmarkprevwithin.webp)
 - 状态栏: 无
-- 默认快捷键: 无
+- 默认快捷键: Ctrl+K, P
 
 ## 插件命令ID
 

@@ -6,7 +6,9 @@
 
 ## 설명
 
-현재 문서의 선택 영역을 모두 선택 취소합니다.
+현재 문서의 선택 영역을 모두 선택 취소합니다. 다중 선택이 있으면 이 명령은 각 선택 영역을 커서 위치로 축소하고 여러 커서는 그대로 유지합니다. CSV 셀을 편집하는 동안에는 이 명령이 편집을 취소합니다.
+
+시작 창, 입력 후보 목록 또는 클립보드 기록 목록이 표시되어 있으면 이 명령은 대신 그것을 닫습니다. 그렇지 않고 출력 모음이나 구문 검사기가 표시되어 있으면 이 명령은 대신 그것을 닫으며, CSV 구문 검사가 실행 중이면 이 명령은 그것을 취소합니다. 아무것도 선택되어 있지 않고 **사용자 지정** 대화 상자의 [**검색** 페이지](../../dlg/customize/search/index)에서 **ESC 입력 시 닫기** 체크 박스가 선택되어 있으면 이 명령은 찾기 도구 모음과 필터 도구 모음을 닫습니다.
 
 ## 실행하는 방법
 
@@ -28,11 +30,11 @@ EEID_ESCAPE (4187)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Collapse();
+editor.ExecuteCommandByID(4187);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Collapse
+editor.ExecuteCommandByID 4187
 ```

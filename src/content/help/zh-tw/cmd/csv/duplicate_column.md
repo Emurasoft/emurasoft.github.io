@@ -6,7 +6,7 @@
 
 ## 說明
 
-複製 CSV 文檔中選取的欄。
+複製 CSV 文件中選取的欄或目前的欄。
 
 ## 運行方法
 
@@ -18,7 +18,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_DUPLICATE\_COLUMN (3998)
+```
+EEID_DUPLICATE_COLUMN (3998)
+```
 
 ## 巨集
 

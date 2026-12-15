@@ -6,7 +6,7 @@
 
 ## 說明
 
-啟用標籤頁并合併所有視窗。如果不同的群組中已用標籤頁顯示不同的文檔，那么這個命令會合併所有群組。當標籤頁被啟用，所有目前的打開的文檔會被顯示在視窗上方的的標籤功能表上。只有一個 EmEditor 圖示會被顯示在 Windows 任務欄中。
+啟用標籤頁並合併所有視窗。如果不同的群組中已用標籤頁顯示不同的文檔，那麼這個命令會合併所有群組。當標籤頁被啟用，所有目前的打開的文檔會被顯示在視窗上方的的標籤功能表上。只有一個 EmEditor 圖示會被顯示在 Windows 任務欄中。
 
 ## 運行方法
 
@@ -18,18 +18,20 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_WINDOW\_COMBINE\_ON (4407)
+```
+EEID_WINDOW_COMBINE_ON (4407)
+```
 
 ## 巨集
 
 ### \[JavaScript\]
 
 ```javascript
-editor.EnableTab = true;
+editor.ExecuteCommandByID(4407);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.EnableTab = True
+editor.ExecuteCommandByID 4407
 ```

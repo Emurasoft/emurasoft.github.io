@@ -19,7 +19,7 @@
 ## 插件命令ID
 
 ```
-From EEID_TOOL1 through EEID_TOOL1 + 255 （从 8192 到 8192 + 255）
+From EEID_TOOL1 through EEID_TOOL1 + 255 (from 8192 through 8192 + 255)
 ```
 
 ## 宏

@@ -68,6 +68,10 @@
 | **[自定义帮助](customize_help)** | 打开自定义对话框中的帮助页面。 |
 | **[自定义网络代理](customize_proxy)** | 打开自定义对话框中的网络代理页面。 |
 | **[自定义语言](customize_lang)** | 打开自定义对话框中的语言页面。 |
+| **[自定义工具栏选项](customize_toolbar_options)** | 打开自定义对话框中的工具栏选项页面。 |
+| **[自定义工具栏按钮](customize_toolbar_buttons)** | 打开自定义对话框中的工具栏按钮页面。 |
+| **[自定义菜单](customize_menus)** | 打开自定义对话框中的菜单页面。 |
+| **[自定义文件编码](customize_encodings)** | 打开自定义对话框中的文件编码页面。 |
 | **[与 EmEditor 关联](file_associate)** | 关联文件扩展名。 |
 | **[自定义工具栏](customize_toolbar)** | 自定义工具栏设置。 |
 | **[自定义跳转列表](customize_jump_list)** | 自定义跳转列表。 |
@@ -108,6 +112,7 @@ customize_advanced
 customize_clipboard
 customize_csv_options
 customize_edit
+customize_encodings
 customize_fast_view
 customize_favorites
 customize_file
@@ -120,6 +125,7 @@ customize_layouts
 customize_markdown
 customize_markers
 customize_marks
+customize_menus
 customize_mouse
 customize_notifications
 customize_optimization
@@ -136,6 +142,8 @@ customize_sv
 customize_sync
 customize_tab
 customize_toolbar
+customize_toolbar_buttons
+customize_toolbar_options
 customize_tools
 customize_tray
 customize_update

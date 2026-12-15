@@ -19,18 +19,20 @@
 
 ## 插件命令 ID
 
-- EEID\_WINDOW\_COMBINE\_ON (4407)
+```
+EEID_WINDOW_COMBINE_ON (4407)
+```
 
 ## 宏
 
 ### \[JavaScript\]
 
 ```javascript
-editor.EnableTab = true;
+editor.ExecuteCommandByID(4407);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.EnableTab = True
+editor.ExecuteCommandByID 4407
 ```

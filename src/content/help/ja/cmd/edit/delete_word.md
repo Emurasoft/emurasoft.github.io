@@ -6,7 +6,7 @@
 
 ## 説明
 
-カーソル位置に存在する単語を削除します。単語の右側に空白が存在する場合、空白は削除しません。
+カーソル位置の単語を、その後に続く空白も含めて削除します。カーソル位置にテキストが存在しない場合は、空白を削除します。テキストが選択されている場合は、選択範囲を削除します。
 
 ## 実行方法
 
@@ -28,13 +28,11 @@ EEID_DELETE_WORD (4194)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SelectWord();
-document.selection.Delete(1);
+editor.ExecuteCommandByID(4194);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SelectWord
-document.selection.Delete 1
+editor.ExecuteCommandByID 4194
 ```

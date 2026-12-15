@@ -20,7 +20,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_FILE_SAVE_DEFINED 到 EEID_FILE_SAVE_DEFINED + 255 (從 7680 到 7680 + 255)
+From EEID_FILE_SAVE_DEFINED through EEID_FILE_SAVE_DEFINED + 255 (from 7680 through 7680 + 255)
 ```
 
 ## 巨集
@@ -34,5 +34,5 @@ editor.ExecuteCommandByID(7680 + i);  // i 是一個從 0 到 255 的整數
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 7680  + i  ' i 是一個從 0 到 255 的整數
+editor.ExecuteCommandByID 7680 + i  ' i 是一個從 0 到 255 的整數
 ```

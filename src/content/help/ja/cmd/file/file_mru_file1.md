@@ -22,7 +22,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FILE_MRU_FILE1 から EEID_FILE_MRU_FILE1 + 63 まで (4609 から 4609 + 63 まで)
+From EEID_FILE_MRU_FILE1 through EEID_FILE_MRU_FILE1 + 63 (from 4609 through 4609 + 63)
 ```
 
 ## マクロ

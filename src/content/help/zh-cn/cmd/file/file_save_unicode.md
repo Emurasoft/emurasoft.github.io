@@ -8,6 +8,8 @@
 
 这个命令会用 Unicode (UTF-16LE) 编码来保存当前文件，除非文档未命名。如果文档还没有标题，会出现一个 **另存为** 对话框，让你输入一个文件名来保存文件。
 
+是否添加 Unicode 签名 (BOM) 取决于配置属性的 [**保存详细信息** 对话框](../../dlg/properties/file/save_details/index) 中的 **添加一个 Unicode 签名(BOM)** 选项。要明确指定，请使用 [**保存为带签名的 UTF-16LE** 命令](save_utf16le_sign) 或 [**保存为不带签名的 UTF-16LE** 命令](save_utf16le_nosign)。
+
 ## 运行方法
 
 - 默认菜单: 无

@@ -21,7 +21,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_FILE_NEW_CONFIG 到 EEID_FILE_NEW_CONFIG + 255 (從 7168 到 7168 + 255)
+From EEID_FILE_NEW_CONFIG through EEID_FILE_NEW_CONFIG + 255 (from 7168 through 7168 + 255)
 ```
 
 ## 巨集

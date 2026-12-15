@@ -22,7 +22,7 @@ This command works only while the Filter toolbar is displayed.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_LIMIT(3915)
+EEID_FILTERBAR_LIMIT (3915)
 ```
 
 ## Macros

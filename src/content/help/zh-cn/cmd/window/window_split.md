@@ -20,7 +20,9 @@
 
 ## 插件命令 ID
 
-- EEID\_WINDOW\_SPLIT (4240)
+```
+EEID_WINDOW_SPLIT (4240)
+```
 
 ## 宏
 

@@ -19,7 +19,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SPELL_SUGGEST から EEID_SPELL_SUGGEST + 31 まで (8768 から 8768 + 31 まで)
+From EEID_SPELL_SUGGEST through EEID_SPELL_SUGGEST + 31 (from 8768 through 8768 + 31)
 ```
 
 ## マクロ
@@ -33,5 +33,5 @@ editor.ExecuteCommandByID(8768 + i);  // i は 0 から 31 までの整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 8768    ' i は 0 から 31 までの整数
+editor.ExecuteCommandByID 8768 + i  ' i は 0 から 31 までの整数
 ```

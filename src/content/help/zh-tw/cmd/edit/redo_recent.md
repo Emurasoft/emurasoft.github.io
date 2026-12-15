@@ -19,7 +19,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_REDO_RECENT 到 EEID_REDO_RECENT + 63 (從 22912 到 22912 + 63)
+From EEID_REDO_RECENT through EEID_REDO_RECENT + 63 (from 22912 through 22912 + 63)
 ```
 
 ## 巨集

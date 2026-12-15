@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_ADD\_REMOVE\_SEPARATOR (3884)
+```
+EEID_ADD_REMOVE_SEPARATOR (3884)
+```
 
 ## 宏
 

@@ -6,7 +6,7 @@
 
 ## 說明
 
-顯示 [**關于 EmEditor** 對話方塊](../../dlg/about/index)，讓您能確認 EmEditor 的版本信息。
+顯示 [**關於 EmEditor** 對話方塊](../../dlg/about/index)，讓您能確認 EmEditor 的版本資訊。
 
 ## 運行方法
 

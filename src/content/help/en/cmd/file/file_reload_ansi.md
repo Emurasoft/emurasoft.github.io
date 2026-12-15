@@ -3,12 +3,12 @@
 ## Summary
 
 Reloads the current file using the
-[system default encoding](../../glossary/index).
+[system default encoding](../../glossary/systemdefaultencoding).
 
 ## Description
 
 This command reloads the current file from the disk using the
-[system default encoding](../../glossary/index). If the document is changed within EmEditor, the prompt message
+[system default encoding](../../glossary/systemdefaultencoding). If the document is changed within EmEditor, the prompt message
 "Are you sure you want to discard your changes?" appears. Selecting **Yes**
 will discard the changes without saving, and will reload the new contents.
 Selecting **No** will abort reloading and will allow you to continue

@@ -6,7 +6,7 @@
 
 ## 说明
 
-用 HTML 格式粘贴剪贴板中的内容。
+用 HTML 格式粘贴剪贴板中的内容。只有在剪贴板中包含 HTML 格式时，此命令才可用。
 
 ## 运行方法
 
@@ -28,11 +28,11 @@ EEID_PASTE_HTML (4071)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Paste(eeCopyHTML);
+editor.ExecuteCommandByID(4071);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Paste eeCopyHTML
+editor.ExecuteCommandByID 4071
 ```

@@ -23,7 +23,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FILE_RELOAD_DEFINED から EEID_FILE_RELOAD_DEFINED + 255 まで (6656 から 6656 + 255 まで)
+From EEID_FILE_RELOAD_DEFINED through EEID_FILE_RELOAD_DEFINED + 255 (from 6656 through 6656 + 255)
 ```
 
 ## マクロ

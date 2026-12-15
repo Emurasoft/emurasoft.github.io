@@ -19,7 +19,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_AI_ITEM1 から EEID_AI_ITEM1 + 1023 まで (29184 から 29184 + 1023 まで)
+From EEID_AI_ITEM1 through EEID_AI_ITEM1 + 1023 (from 29184 through 29184 + 1023)
 ```
 
 ## マクロ

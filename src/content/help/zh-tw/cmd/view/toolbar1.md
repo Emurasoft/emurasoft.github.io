@@ -20,7 +20,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_TOOLBAR1 到 EEID_TOOLBAR1 + 255（從 22976 到 22976 + 255）
+From EEID_TOOLBAR1 through EEID_TOOLBAR1 + 255 (from 22976 through 22976 + 255)
 ```
 
 ## 巨集

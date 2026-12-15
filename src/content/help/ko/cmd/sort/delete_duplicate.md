@@ -6,7 +6,7 @@
 
 ## 설명
 
-선택 영역 또는 문서 전체에서 중복된 줄을 삭제합니다. 중복된 줄 중 첫 번째 줄은 유지됩니다.
+선택 영역 또는 문서 전체에서 중복된 줄을 삭제합니다. 중복된 줄 중 첫 번째 줄은 유지됩니다. 이 명령은 읽기 전용 문서에서나 필터 등으로 줄이 숨겨져 있는 동안에는 사용할 수 없습니다.
 
 메뉴에서 이 명령을 선택할 때 Shift 키를 누르고 있으면 그룹 내 모든 문서에서 명령이 실행됩니다. Shift 키를 누르고 있는 동안 메뉴의 명령 이름 뒤에 "(그룹 내 모든 문서)"가 표시됩니다.
 
@@ -29,11 +29,11 @@ EEID_DELETE_DUPLICATE (4564)
 ### \[JavaScript\]
 
 ```javascript
-document.DeleteDuplicates("",0);
+editor.ExecuteCommandByID(4564);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.DeleteDuplicates "",0
+editor.ExecuteCommandByID 4564
 ```

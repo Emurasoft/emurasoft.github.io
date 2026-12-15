@@ -3,7 +3,6 @@
 |     |     |
 | --- | --- |
 | **[开始/停止宏录制](quick_macro_record)** | 开始或停止宏录制。 |
-| **[开始录制](record_no_mouse)** | 开始录制一个宏(不包括鼠标或键盘动作)。 |
 | **[运行宏](quick_macro_run)** | 运行宏。 |
 | **[使用临时选项运行宏](macro_run_options)** | 使用临时选项运行宏。 |
 | **[运行剪贴板宏](macro_run_clipboard)** | 运行剪贴板宏。 |
@@ -37,5 +36,4 @@ macro_select_this
 macro_stop
 quick_macro_record
 quick_macro_run
-record_no_mouse
 ```

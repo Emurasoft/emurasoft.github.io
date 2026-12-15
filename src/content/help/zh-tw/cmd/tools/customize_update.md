@@ -6,7 +6,7 @@
 
 ## 說明
 
-顯示讓你能定義通用應用設定的 [**自訂** 對話方塊](../../dlg/customize/index) 中的更新頁面。
+顯示讓你能定義通用應用設定的 [**自訂** 對話方塊](../../dlg/customize/index) 中的 [**更新** 頁面](../../dlg/customize/update/index)。此命令在 Microsoft Store 版本中無法使用。
 
 ## 運行方法
 

@@ -6,7 +6,7 @@
 
 ## 説明
 
-この製品を EmEditor Professional にアップグレードします。
+この製品を EmEditor Professional にアップグレードします。このコマンドは EmEditor Professional では利用できません。
 
 ## 実行方法
 

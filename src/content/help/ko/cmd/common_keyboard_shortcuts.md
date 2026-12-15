@@ -25,8 +25,8 @@
 세로 선택 | Alt+E,E
 줄 위 확장 (세로 모드)|Alt+Ctrl+🠉
 줄 아래 확장 (세로 모드)|Alt+Ctrl+🠋
-다중 선택에서 맨 아래의 선택을 취소합니다|Alt+Ctrl+Shift+🠉
-다중 선택에서 맨 위의 선택을 취소합니다|Alt+Ctrl+Shift+🠋
+다중 선택에서 하단 선택 취소|Alt+Ctrl+Shift+🠉
+다중 선택에서 상단 선택 취소|Alt+Ctrl+Shift+🠋
 문자 선택|F8
 줄 선택|Ctrl+F8
 세로 선택|Ctrl+Shift+F8
@@ -90,7 +90,7 @@ HTML/XML 태그로 묶기 (매크로)|Ctrl+Shift+,
 | | |
 --|--
 셀 편집|F2
-오른쪽 끝으로|Ctrl+🠊
-왼쪽 끝으로|Ctrl+🠈
+우측 가장자리|Ctrl+🠊
+좌측 가장자리|Ctrl+🠈
 상단 가장자리|Ctrl+🠉
 하단 가장자리|Ctrl+🠋

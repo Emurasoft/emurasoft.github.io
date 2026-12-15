@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- 从 EEID\_WINDOW\_MENU 到 EEID\_WINDOW\_MENU + 255 （从 5376 到 5376 + 255）
+```
+From EEID_WINDOW_MENU through EEID_WINDOW_MENU + 255 (from 5376 through 5376 + 255)
+```
 
 ## 宏
 

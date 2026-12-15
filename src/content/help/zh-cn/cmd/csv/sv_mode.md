@@ -12,15 +12,17 @@
 
 ## 运行方法
 
-- 默认菜单: **编辑** \> **CSV** \> **(CSV 格式)**
-- [所有命令](../tools/all_commands): **编辑** \> **CSV** \> **(CSV 格式)**
-- 工具栏: ![CSV 按钮](../../images/csv_mode.webp) \+ (CSV 格式) (CSV 工具栏)
+- 默认菜单: **CSV** \> **(CSV)**
+- [所有命令](../tools/all_commands): **CSV** \> **(CSV)**
+- 工具栏: ![CSV 按钮](../../images/csv_mode.webp) (CSV)
 - 状态栏: 无
 - 默认快捷键: 无
 
 ## 插件命令 ID
 
-- 从 EEID\_SV\_MODE 到 EEID\_SV\_MODE + 63 (从 22528 到 22528 + 63)
+```
+From EEID_SV_MODE through EEID_SV_MODE + 63 (from 22528 through 22528 + 63)
+```
 
 ## 宏
 

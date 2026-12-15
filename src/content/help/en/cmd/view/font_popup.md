@@ -16,7 +16,7 @@ This command displays a popup menu, which includes the
 
 - Default Menu: None
 - [All Commands](../tools/all_commands): **View** \> **Font** >
-**Font** (Pop-up Menu)
+**Font (Pop-up Menu)**
 - Toolbar: ![Font command](../../images/fontpopup.webp) (on
 the arrow)
 - Status Bar: None

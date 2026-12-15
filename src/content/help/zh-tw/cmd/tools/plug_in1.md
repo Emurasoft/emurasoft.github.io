@@ -19,7 +19,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_PLUG_IN1 到 EEID_PLUG_IN1 + 255 (從 5632 到 5632 + 255)
+From EEID_PLUG_IN1 through EEID_PLUG_IN1 + 255 (from 5632 through 5632 + 255)
 ```
 
 ## 巨集

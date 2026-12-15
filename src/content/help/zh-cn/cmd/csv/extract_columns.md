@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_EXTRACT\_COLUMNS (3930)
+```
+EEID_EXTRACT_COLUMNS (3930)
+```
 
 ## 宏
 

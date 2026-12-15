@@ -28,11 +28,11 @@ EEID_WINDOW_COMBINE_ON (4407)
 ### \[JavaScript\]
 
 ```javascript
-editor.EnableTab = true;
+editor.ExecuteCommandByID(4407);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.EnableTab = True
+editor.ExecuteCommandByID 4407
 ```

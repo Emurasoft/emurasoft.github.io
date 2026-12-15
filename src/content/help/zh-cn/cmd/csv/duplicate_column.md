@@ -6,7 +6,7 @@
 
 ## 说明
 
-重复 CSV 文档中选取的列。
+重复 CSV 文档中选取的列或当前列。
 
 ## 运行方法
 
@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_DUPLICATE\_COLUMN (3998)
+```
+EEID_DUPLICATE_COLUMN (3998)
+```
 
 ## 宏
 

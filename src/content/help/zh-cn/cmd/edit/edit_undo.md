@@ -12,7 +12,7 @@
 ## 运行方法
 
 - 默认菜单: **编辑** \> **撤消**
-- [所有命令](../tools/all_commands): **编辑** \> **撤消**
+- [所有命令](../tools/all_commands): **编辑** \> **撤消** \> **撤消**
 - 工具栏: ![撤消按钮](../../images/editundo.webp)
 - 状态栏: 无
 - 默认快捷键: CTRL+Z 或 ALT+BACKSPACE

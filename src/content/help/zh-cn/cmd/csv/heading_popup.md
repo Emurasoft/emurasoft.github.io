@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_HEADING\_POPUP (3898)
+```
+EEID_HEADING_POPUP (3898)
+```
 
 ## 宏
 

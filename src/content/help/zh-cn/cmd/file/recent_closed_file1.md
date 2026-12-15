@@ -23,7 +23,7 @@
 ## 插件命令ID
 
 ```
-从 EEID_RECENT_CLOSED_FILE1 到 EEID_RECENT_CLOSED_FILE1 + 63 (从 4800 到 4800 + 63)
+From EEID_RECENT_CLOSED_FILE1 through EEID_RECENT_CLOSED_FILE1 + 63 (from 4800 through 4800 + 63)
 ```
 
 ## 宏
@@ -31,7 +31,7 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (4800 + i);  // i 是一个从 0 到 63 的整数
+editor.ExecuteCommandByID(4800 + i);  // i 是一个从 0 到 63 的整数
 ```
 
 ### \[VBScript\]

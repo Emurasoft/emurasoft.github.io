@@ -21,7 +21,7 @@
 ## 插件命令ID
 
 ```
-从 EEID_FILE_NEW_CONFIG 到 EEID_FILE_NEW_CONFIG + 255 (从 7168 到 7168 + 255)
+From EEID_FILE_NEW_CONFIG through EEID_FILE_NEW_CONFIG + 255 (from 7168 through 7168 + 255)
 ```
 
 ## 宏

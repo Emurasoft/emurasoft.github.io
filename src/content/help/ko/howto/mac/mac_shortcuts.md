@@ -53,7 +53,7 @@ Windows와 마찬가지로 구성 속성의 **키보드** 페이지에서 모든
 [저장](../../cmd/file/file_save) | ⌘S | ⌘S | CTRL+S
 [저장 후 닫기](../../cmd/file/file_save_exit) | ⌃⌘W | ⌘E | CTRL+E
 [모두 저장 후 닫기](../../cmd/file/save_exit_all) | ⌃⌥⌘W | ⇧⌘E | CTRL+SHIFT+E
-[닫기](../../cmd/file/app_exit) | ⌘W | ⌘W, ⌘F4 | CTRL+F4 or CTRL+W
+[닫기](../../cmd/file/app_exit) | ⌘W | ⌘W, ⌘F4 | CTRL+F4 또는 CTRL+W
 [모두 닫기](../../cmd/file/exit_all) | ⌥⌘W | ⌥⌘W | ALT+SHIFT+X
 [가장 최근 닫은 문서](../../cmd/file/most_recent_closed_file) | ⇧⌘T | ⇧⌘T | CTRL + SHIFT + T
 [인쇄](../../cmd/file/file_print) | ⌘P | ⌘P | CTRL+P
@@ -138,10 +138,10 @@ Windows와 마찬가지로 구성 속성의 **키보드** 페이지에서 모든
 
 명령 | Mac 기본값 | Windows 스타일 | EmEditor for Windows
 --|--|--|--
-[책갈피 설정/해제](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | CTRL+F2
+[책갈피 설정/해제](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | CTRL+F2 or Ctrl+K, K
 [이 그룹 내 다음 책갈피](../../cmd/bookmarks/bookmark_next) | F2 | F2 | F2
 [이 그룹 내 이전 책갈피](../../cmd/bookmarks/bookmark_prev) | ⇧F2 | ⇧F2 | SHIFT+F2
-[이 문서 내 모든 책갈피 정리](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | CTRL+SHIFT+F2
+[이 문서 내 모든 책갈피 정리](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | CTRL+SHIFT+F2 or Ctrl+K, L
 
 ### 검색
 

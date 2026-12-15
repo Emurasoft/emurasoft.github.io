@@ -12,13 +12,15 @@
 
 - 預設功能表: **CSV** \> **進階** \> **使欄數相同**
 - [全部命令](../tools/all_commands): **CSV** \> **進階** \> **使欄數相同**
-- 工具列: 無
+- 工具列: ![欄/分隔符號工具列按鈕](../../images/columns_separators.webp) \+ **使欄數相同**
 - 狀態列: 無
 - 預設捷徑: 無
 
 ## 外掛程式命令 ID
 
-- EEID\_MAKE\_COLUMNS\_SAME (3993)
+```
+EEID_MAKE_COLUMNS_SAME (3993)
+```
 
 ## 巨集
 

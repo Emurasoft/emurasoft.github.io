@@ -6,7 +6,7 @@
 
 ## 说明
 
-显示或隐藏网页浏览器。
+显示或隐藏网页浏览器。如果 Microsoft Edge WebView2 Runtime 不可用，此命令不可用。
 
 ## 运行方法
 

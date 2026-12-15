@@ -20,7 +20,9 @@
 
 ## 插件命令 ID
 
-- EEID\_DELETE\_PANES (4284)
+```
+EEID_DELETE_PANES (4284)
+```
 
 ## 宏
 

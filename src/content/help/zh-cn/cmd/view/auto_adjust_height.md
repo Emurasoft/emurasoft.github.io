@@ -6,7 +6,7 @@
 
 ## 说明
 
-自动调整单元格工具栏的高度。
+自动调整单元格工具栏的高度。此命令仅在 EmEditor Professional 中可用。
 
 ## 运行方法
 
@@ -23,6 +23,8 @@ EEID_CELL_BAR_AUTO_HEIGHT (3971)
 ```
 
 ## 宏
+
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(3971);

@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_SCROLL\_PAGE\_LEFT (3868)
+```
+EEID_SCROLL_PAGE_LEFT (3868)
+```
 
 ## 宏
 

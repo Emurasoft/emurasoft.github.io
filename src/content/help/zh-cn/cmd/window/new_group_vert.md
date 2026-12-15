@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_NEW\_GROUP\_VERT (4395)
+```
+EEID_NEW_GROUP_VERT (4395)
+```
 
 ## 宏
 

@@ -6,7 +6,7 @@
 
 ## 설명
 
-커서 위치에서 두 공백 문자 사이에 있는 텍스트를 삭제합니다. 커서 위치에 텍스트가 없으면 이 명령은 공백을 삭제합니다.
+커서 위치의 단어를 그 단어 뒤에 오는 공백과 함께 삭제합니다. 커서 위치에 텍스트가 없으면 이 명령은 공백을 삭제합니다. 텍스트가 선택되어 있으면 이 명령은 선택 영역을 삭제합니다.
 
 ## 실행하는 방법
 
@@ -28,13 +28,11 @@ EEID_DELETE_WORD (4194)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SelectWord();
-document.selection.Delete(1);
+editor.ExecuteCommandByID(4194);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SelectWord
-document.selection.Delete 1
+editor.ExecuteCommandByID 4194
 ```

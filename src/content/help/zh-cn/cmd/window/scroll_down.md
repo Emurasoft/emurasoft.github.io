@@ -21,7 +21,9 @@
 
 ## 插件命令 ID
 
-- EEID\_SCROLL\_DOWN (4171)
+```
+EEID_SCROLL_DOWN (4171)
+```
 
 ## 宏
 

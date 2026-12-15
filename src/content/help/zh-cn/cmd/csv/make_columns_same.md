@@ -12,13 +12,15 @@
 
 - 默认菜单: **CSV** \> **高级** \> **使列数相同**
 - [所有命令](../tools/all_commands): **CSV** \> **高级** \> **使列数相同**
-- 工具栏: 无
+- 工具栏: ![列/分隔符按钮](../../images/columns_separators.webp) \+ **使列数相同**
 - 状态栏: 无
 - 默认快捷键: 无
 
 ## 插件命令 ID
 
-- EEID\_MAKE\_COLUMNS\_SAME (3993)
+```
+EEID_MAKE_COLUMNS_SAME (3993)
+```
 
 ## 宏
 

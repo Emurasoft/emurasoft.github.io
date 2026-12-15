@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_WINDOW\_MOVE\_NEXT (4382)
+```
+EEID_WINDOW_MOVE_NEXT (4382)
+```
 
 ## 宏
 

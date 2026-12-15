@@ -19,7 +19,7 @@
 ## 插件命令ID
 
 ```
-从 EEID_UNDO_RECENT 到 EEID_UNDO_RECENT + 63 (从 22848 到 22848 + 63)
+From EEID_UNDO_RECENT through EEID_UNDO_RECENT + 63 (from 22848 through 22848 + 63)
 ```
 
 ## 宏

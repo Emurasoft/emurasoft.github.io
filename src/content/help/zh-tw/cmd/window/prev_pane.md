@@ -19,7 +19,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_PREV\_PANE (4215)
+```
+EEID_PREV_PANE (4215)
+```
 
 ## 巨集
 

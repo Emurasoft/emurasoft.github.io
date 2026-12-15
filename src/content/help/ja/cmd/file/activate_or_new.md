@@ -6,12 +6,12 @@ EmEditorをアクティブにするか、または新規にファイルを作成
 
 ## 説明
 
-EmEditorをアクティブにするか、または新規にファイルを作成します。(トレイ アイコンのみで利用可能です)
+EmEditor が実行されていない場合は、EmEditor を起動します。EmEditor が既に実行されている場合は、無題の新しい文書を作成します。このコマンドは、トレイ アイコンのメニューでのみ利用できます。
 
 ## 実行方法
 
 - 既定のメニュー: なし
-- [すべてのコマンド](../../glossary/allcommands): \[ファイル\] \- \[閉じる\] \- \[ワークスペースを保存してすべて閉じる\]
+- [すべてのコマンド](../../glossary/allcommands): なし
 - ツール バー: なし
 - ステータス バー: なし
 - 既定のショートカット: なし
@@ -19,19 +19,19 @@ EmEditorをアクティブにするか、または新規にファイルを作成
 ## プラグイン コマンド ID
 
 ```
-EEID_SAVE_WORKSPACE_QUIT_ALL（4332）
+None
 ```
 
 ## マクロ
 
 ### \[JavaScript\]
 
-```javascript
-editor.ExecuteCommandByID(4332);
+```
+None
 ```
 
 ### \[VBScript\]
 
-```vbscript
-editor.ExecuteCommandByID 4332
+```
+None
 ```

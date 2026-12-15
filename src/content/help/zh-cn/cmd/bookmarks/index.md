@@ -7,12 +7,12 @@
 | **[重置书签](../bookmarks/bookmark_reset)** | 清除当前行的书签。 |
 | **[当前文档中的下一个书签](../bookmarks/bookmark_next_within)** | 转到当前文档中的下一个书签。 |
 | **[当前文档中的上一个书签](../bookmarks/bookmark_prev_within)** | 转到当前文档中的上一个书签。 |
-| **[当前文档中的下一个书签 (循环)](../bookmarks/bookmark_next_around)** | 转到当前文档的下一个书签处，如果找不到，就转到当前的第一个书签处。 |
-| **[当前文档中的上一个书签 (循环)](../bookmarks/bookmark_prev_around)** | 转到当前文档的上一书签处，如果找不到，就转到当前的最后一个书签处。 |
+| **[当前文档中的下一个书签 (循环)](../bookmarks/bookmark_next_around)** | 转到当前文档的下一个书签处，如果找不到，就转到当前文档的第一个书签处。 |
+| **[当前文档中的上一个书签 (循环)](../bookmarks/bookmark_prev_around)** | 转到当前文档的上一书签处，如果找不到，就转到当前文档的最后一个书签处。 |
 | **[清除当前文档中的所有书签](../bookmarks/bookmark_clear)** | 清除当前文档中的所有书签。 |
 | **[反转当前文档中的书签](../bookmarks/bookmark_invert)** | 反转当前文档中的所有书签。 |
-| **[剪切当前文档中书签行](../bookmarks/bookmark_cut)** | 剪切当前文档中所有已添加书签的行。 |
-| **[复制当前文档中书签行](../bookmarks/bookmark_copy)** | 复制当前文档中所有已添加书签的行。 |
+| **[剪切当前文档中书签行](../bookmarks/bookmark_cut)** | 剪切当前文档中所有已添加书签的行并移动到剪贴板。 |
+| **[复制当前文档中书签行](../bookmarks/bookmark_copy)** | 将当前文档中所有已添加书签的行复制到剪贴板。 |
 | **[删除当前文档中书签行](../bookmarks/bookmark_delete)** | 删除当前文档中所有已添加书签的行。 |
 | **[提取当前文档中书签行至新文件](../bookmarks/bookmark_extract)** | 提取文档中所有已添加书签的行并复制到一个新文档中。 |
 | **[选择当前文档中书签行](../bookmarks/bookmark_select)** | 选择当前文档中所有已添加书签的行。 |

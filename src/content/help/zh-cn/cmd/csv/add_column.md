@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_ADD\_COLUMN (3888)
+```
+EEID_ADD_COLUMN (3888)
+```
 
 ## 宏
 

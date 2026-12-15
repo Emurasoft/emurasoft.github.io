@@ -17,8 +17,8 @@ under the **Tools** Menu (**Tools** \> **Customize** \> **History**).
 
 ## How to Run
 
-- Default Menu: **Insert** \> **(select file name)**
-- [All Commands](../tools/all_commands): **Insert** \> **(select file name)**
+- Default Menu: **Insert** \> **Insert** \> **(select file name)**
+- [All Commands](../tools/all_commands): **Insert** \> **Insert** \> **(select file name)**
 - Toolbar: None
 - Status Bar: None
 - Default Shortcut Key: None

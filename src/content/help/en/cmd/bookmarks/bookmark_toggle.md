@@ -17,7 +17,7 @@ If text is selected, this command toggles the bookmark of each selected line sep
 - [All Commands](../tools/all_commands): **Bookmarks** \> **Toggle Bookmark**
 - Toolbar: ![Toggle Bookmark](../../images/bookmarktoggle.webp)
 - Status Bar: None
-- Default Keyboard Shortcut: CTRL+F2
+- Default Keyboard Shortcut: CTRL+F2 or Ctrl+K, K
 - Default Keyboard Shortcut (Mac): ⌘F2
 
 ## Plug-in Command ID

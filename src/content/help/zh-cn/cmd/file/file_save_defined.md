@@ -20,7 +20,7 @@
 ## 插件命令ID
 
 ```
-从 EEID_FILE_SAVE_DEFINED 到 EEID_FILE_SAVE_DEFINED + 255 (从 7680 到 7680 + 255)
+From EEID_FILE_SAVE_DEFINED through EEID_FILE_SAVE_DEFINED + 255 (from 7680 through 7680 + 255)
 ```
 
 ## 宏
@@ -34,5 +34,5 @@ editor.ExecuteCommandByID(7680 + i);  // i 是一个从 0 到 255 的整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 7680  + i  ' i 是一个从 0 到 255 的整数
+editor.ExecuteCommandByID 7680 + i  ' i 是一个从 0 到 255 的整数
 ```

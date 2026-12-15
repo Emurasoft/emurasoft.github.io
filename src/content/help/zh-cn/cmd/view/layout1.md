@@ -20,7 +20,7 @@
 ## 插件命令ID
 
 ```
-EEID_LAYOUT1 (22592)
+From EEID_LAYOUT1 through EEID_LAYOUT1 + 15 (from 22592 through 22592 + 15)
 ```
 
 ## 宏
@@ -28,11 +28,11 @@ EEID_LAYOUT1 (22592)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(22592);
+editor.ExecuteCommandByID(22592 + i);  // i 是一个从 0 到 15 的整数
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 22592
+editor.ExecuteCommandByID 22592 + i  ' i 是一个从 0 到 15 的整数
 ```

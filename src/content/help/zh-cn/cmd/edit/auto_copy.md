@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_AUTO\_COPY (3979)
+```
+EEID_AUTO_COPY (3979)
+```
 
 ## 宏
 

@@ -14,7 +14,7 @@
 - [すべてのコマンド](../../glossary/allcommands): \[ブックマーク\] \- \[ブックマークをクリア\]
 - ツール バー: ![すべてのブックマークをクリア](../../images/bookmarkclear.webp)
 - ステータス バー: なし
-- 既定のショートカット: Ctrl+Shift+F2
+- 既定のショートカット: Ctrl+Shift+F2 または Ctrl+K, L
 - 既定のショートカット (Mac): ⇧⌘F2
 
 ## プラグイン コマンド ID

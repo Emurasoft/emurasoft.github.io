@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_GROUP\_CLOSE\_OTHERS (4388)
+```
+EEID_GROUP_CLOSE_OTHERS (4388)
+```
 
 ## 宏
 

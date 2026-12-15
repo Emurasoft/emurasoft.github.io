@@ -28,7 +28,7 @@ EEID_CLOSE_ALL_OTHERS (4384)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (4384);
+editor.ExecuteCommandByID(4384);
 ```
 
 ### \[VBScript\]

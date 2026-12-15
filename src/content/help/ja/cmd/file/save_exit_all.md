@@ -20,7 +20,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SAVE_EXIT_ALL （4118）
+EEID_SAVE_EXIT_ALL (4118)
 ```
 
 ## マクロ

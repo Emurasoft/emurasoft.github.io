@@ -20,7 +20,9 @@
 
 ## 插件命令 ID
 
-- EEID\_NEW\_GROUP\_MINIMIZE (4392)
+```
+EEID_NEW_GROUP_MINIMIZE (4392)
+```
 
 ## 宏
 

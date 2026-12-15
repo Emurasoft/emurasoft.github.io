@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_WINDOW\_COMBINE\_OFF (4408)
+```
+EEID_WINDOW_COMBINE_OFF (4408)
+```
 
 ## 宏
 

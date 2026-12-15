@@ -34,5 +34,5 @@ document.selection.EndOfLine(true,eeLineView);
 ### \[VBScript\]
 
 ```vbscript
-document.selection.EndOfLine(true,eeLineView);
+document.selection.EndOfLine true,eeLineView
 ```

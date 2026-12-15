@@ -12,7 +12,7 @@
 ## 運行方法
 
 - 預設功能表: **編輯** \> **復原**
-- [全部命令](../tools/all_commands): **編輯** \> **復原**
+- [全部命令](../tools/all_commands): **編輯** \> **復原** \> **復原**
 - 工具列: ![復原按鈕](../../images/editundo.webp)
 - 狀態列: 無
 - 預設捷徑: CTRL+Z 或 ALT+BACKSPACE

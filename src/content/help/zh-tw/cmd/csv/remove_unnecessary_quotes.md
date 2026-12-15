@@ -14,13 +14,15 @@
 
 - 預設功能表: **CSV** \> **進階** \> **刪除不需要的引號**
 - [全部命令](../tools/all_commands): **CSV** \> **進階** \> **刪除不需要的引號**
-- 工具列: 無
+- 工具列: ![CSV 轉換器工具列按鈕](../../images/convert_to.webp) \+ **刪除不需要的引號**
 - 狀態列: 無
 - 預設快速鍵: 無
 
 ## 外掛程式命令 ID
 
-- EEID\_REMOVE\_UNNECESSARY\_QUOTES (3902)
+```
+EEID_REMOVE_UNNECESSARY_QUOTES (3902)
+```
 
 ## 巨集
 

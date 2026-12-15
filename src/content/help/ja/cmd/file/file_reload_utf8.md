@@ -30,11 +30,11 @@ EEID_FILE_RELOAD_UTF8 (4258)
 ### \[JavaScript\]
 
 ```javascript
-- editor.ExecuteCommandByID(4258);
+editor.ExecuteCommandByID(4258);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-- editor.ExecuteCommandByID 4258
+editor.ExecuteCommandByID 4258
 ```

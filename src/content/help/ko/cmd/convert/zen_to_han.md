@@ -8,6 +8,8 @@
 
 선택한 모든 전각 문자를 반각 문자로 변환합니다. 전각 문자는 일반적으로 동아시아 언어 글꼴에 포함되어 있습니다.
 
+선택 영역이 없으면 EmEditor가 문서 전체를 선택할지 묻습니다.
+
 ## 실행하는 방법
 
 - 기본 메뉴: **변환** \> **반각**
@@ -27,7 +29,7 @@ EEID_ZEN_TO_HAN (4151)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.ChangeWidth(eeWidthHalfWidth \| eeWidthAllTypes);
+document.selection.ChangeWidth(eeWidthHalfWidth | eeWidthAllTypes);
 ```
 
 ### \[VBScript\]
@@ -35,3 +37,7 @@ document.selection.ChangeWidth(eeWidthHalfWidth \| eeWidthAllTypes);
 ```vbscript
 document.selection.ChangeWidth eeWidthHalfWidth Or eeWidthAllTypes
 ```
+
+## 참고
+
+이 명령은 [**반각/전각 변환** 대화 상자](../../dlg/convert/index)에서 **기본값으로 옵션 설정** 버튼으로 저장한 옵션도 적용합니다. 위의 매크로는 전달한 플래그만 적용합니다. 해당 옵션을 적용하려면 `eeWidthJapaneseYen`, `eeWidthKoreanWon`, `eeWidthRightSingleQuotation` 또는 `eeWidthRightDoubleQuotation`을 추가하십시오.

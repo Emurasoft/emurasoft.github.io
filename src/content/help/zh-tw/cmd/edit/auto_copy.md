@@ -18,7 +18,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_AUTO\_COPY (3979)
+```
+EEID_AUTO_COPY (3979)
+```
 
 ## 巨集
 

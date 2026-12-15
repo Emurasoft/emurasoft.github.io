@@ -8,6 +8,8 @@
 
 "[Unicode Standard Annex #15 Unicode Normalization Forms](http://unicode.org/reports/tr15/)"에 정의된 유니코드 정규화 형식 KC(호환 결합)를 선택한 문자열에 적용합니다.
 
+선택 영역이 없으면 EmEditor가 문서 전체를 선택할지 묻습니다.
+
 ## 실행하는 방법
 
 - 기본 메뉴: **변환** \> **인코드/디코드** \> **유니코드 정규형 폼 KC(호환성 구성)**

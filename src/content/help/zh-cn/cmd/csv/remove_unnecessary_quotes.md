@@ -14,13 +14,15 @@
 
 - 默认菜单: **CSV** \> **高级** \> **删除不需要的引号**
 - [所有命令](../tools/all_commands): **CSV** \> **高级** \> **删除不需要的引号**
-- 工具栏: 无
+- 工具栏: ![CSV 转换器按钮](../../images/convert_to.webp) \+ **删除不需要的引号**
 - 状态栏: 无
 - 默认快捷键: 无
 
 ## 插件命令 ID
 
-- EEID\_REMOVE\_UNNECESSARY\_QUOTES (3902)
+```
+EEID_REMOVE_UNNECESSARY_QUOTES (3902)
+```
 
 ## 宏
 

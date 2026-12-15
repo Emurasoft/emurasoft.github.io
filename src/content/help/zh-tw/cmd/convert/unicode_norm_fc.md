@@ -8,6 +8,8 @@
 
 將在「 [Unicode 標準第 15 號附件 Unicode Normalization Forms](http://unicode.org/reports/tr15/)」中定義的 Unicode 正規化表單 C (標準組合) 應用於所選字串。
 
+如果沒有選取範圍，EmEditor 會詢問是否要選取整個文件。
+
 ## 運行方法
 
 - 預設功能表: **轉換** \> **編碼/解碼** \> **Unicode 正規化表單 C (標準組合)**
@@ -18,7 +20,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_UNICODE\_NORM\_FC (4053)
+```
+EEID_UNICODE_NORM_FC (4053)
+```
 
 ## 巨集
 

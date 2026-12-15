@@ -6,7 +6,7 @@
 
 ## 說明
 
-這個命令會顯示一個快顯功能表，其中包括 [**最近使用的字型** (多個項目) 命令](mru_font1)， **字型分類** 子功能表還有 [**字型** 命令](font)。
+這個命令會顯示一個快顯功能表，其中包括 [**最近的字型** (多個項目) 命令](mru_font1)、[**放大字型**](increase_font_size)、[**縮小字型**](decrease_font_size)、[**重設字型大小**](reset_font_size) 和 [**將目前的字型大小設為預設值**](set_default_font_size) 命令、**字型類別** 子功能表、[**字型** 命令](font)，以及 [**使用 DirectWrite** 命令](use_directwrite)。
 
 ## 運行方法
 

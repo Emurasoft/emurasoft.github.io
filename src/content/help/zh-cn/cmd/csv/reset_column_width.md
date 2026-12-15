@@ -6,7 +6,7 @@
 
 ## 说明
 
-重置 CSV 文档中所选列的宽度。
+重置 CSV 文档中所选列或当前列的宽度。
 
 ## 运行方法
 
@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_RESET\_COLUMN\_WIDTH (4052)
+```
+EEID_RESET_COLUMN_WIDTH (4052)
+```
 
 ## 宏
 

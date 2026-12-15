@@ -14,7 +14,7 @@
 - [全部命令](../tools/all_commands): **書籤** \> **清除所有書籤**
 - 工具列: ![清除所有書籤](../../images/bookmarkclear.webp)
 - 狀態列: 無
-- 預設捷徑: CTRL+SHIFT+F2
+- 預設捷徑: CTRL+SHIFT+F2 或 Ctrl+K, L
 - 預設捷徑 (Mac): ⇧⌘F2
 
 ## 外掛程式命令ID

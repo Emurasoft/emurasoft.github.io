@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_SORT\_COLUMNS (23238)
+```
+EEID_SORT_COLUMNS (23238)
+```
 
 ## 宏
 

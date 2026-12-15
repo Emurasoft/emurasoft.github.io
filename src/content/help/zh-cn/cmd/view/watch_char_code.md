@@ -6,7 +6,7 @@
 
 ## 说明
 
-这个命令会显示一个对话框来显示光标处的 Unicode 字符值。U+xxxx 的格式（xxxx 象征数值组合）代表了十六进制的 Unicode 值。如果文件的编码不是 Unicode，那ANSI代码值会显示为两位数的十六进制值。
+这个命令会显示 [**字符代码值** 对话框](../../dlg/character_code_value_dialog/index)，其中显示光标处字符的 Unicode 值、编码值和 Unicode 名称。
 
 ## 运行方法
 

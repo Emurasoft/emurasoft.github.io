@@ -15,7 +15,7 @@ document, this command will not move the cursor.
 - [All Commands](../tools/all_commands): **Bookmarks** \> **Previous Bookmark**
 - Toolbar: ![Previous Bookmark in Document](../../images/bookmarkprevwithin.webp)
 - Status Bar: None
-- Default Keyboard Shortcut: None
+- Default Keyboard Shortcut: Ctrl+K, P
 
 ## Plug-in Command ID
 

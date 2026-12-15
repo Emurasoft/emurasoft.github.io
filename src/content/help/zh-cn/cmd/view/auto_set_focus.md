@@ -6,7 +6,7 @@
 
 ## 说明
 
-自动设置焦点到单元格工具栏上。
+自动设置焦点到单元格工具栏上。此命令仅在 EmEditor Professional 中可用。
 
 ## 运行方法
 
@@ -24,6 +24,8 @@ EEID_CELL_BAR_AUTO_FOCUS (3970)
 ```
 
 ## 宏
+
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(3970);

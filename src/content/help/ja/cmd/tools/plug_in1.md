@@ -19,7 +19,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_PLUG_IN1 から EEID_PLUG_IN1 + 255 まで (5632 から 5632 + 255 まで)
+From EEID_PLUG_IN1 through EEID_PLUG_IN1 + 255 (from 5632 through 5632 + 255)
 ```
 
 ## マクロ

@@ -19,7 +19,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_REDO_RECENT から EEID_REDO_RECENT + 63 まで (22912 から 22912 + 63 まで)
+From EEID_REDO_RECENT through EEID_REDO_RECENT + 63 (from 22912 through 22912 + 63)
 ```
 
 ## マクロ
@@ -33,5 +33,5 @@ editor.ExecuteCommandByID(22912 + i);  // i は 0 から 63 までの整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 22912  ' i は 0 から 63 までの整数
+editor.ExecuteCommandByID 22912 + i  ' i は 0 から 63 までの整数
 ```

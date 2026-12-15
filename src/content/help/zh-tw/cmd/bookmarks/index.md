@@ -11,8 +11,8 @@
 | **[目前文件中的上一個書籤 (循環)](../bookmarks/bookmark_prev_around)** | 轉到目前的文件上一個書籤處，如果找不到，就轉到目前的文件最後一個書籤處。 |
 | **[清除目前文件中的所有書籤](../bookmarks/bookmark_clear)** | 清除目前文件中的所有書籤。 |
 | **[倒置目前的文件中的書籤](../bookmarks/bookmark_invert)** | 倒置目前的文件中全部的書籤。 |
-| **[剪下目前的文件中書籤標示行](../bookmarks/bookmark_cut)** | 剪下目前的文件中全部的書籤標示行。 |
-| **[複製目前的文件中書籤標示行](../bookmarks/bookmark_copy)** | 複製目前的文件中全部的書籤標示行。 |
+| **[剪下目前的文件中書籤標示行](../bookmarks/bookmark_cut)** | 剪下目前的文件中全部的書籤標示行，並將它們移到剪貼簿。 |
+| **[複製目前的文件中書籤標示行](../bookmarks/bookmark_copy)** | 將目前的文件中全部的書籤標示行複製到剪貼簿。 |
 | **[刪除目前的文件中的書籤標示行](../bookmarks/bookmark_delete)** | 刪除目前的文件中全部的書籤標示行。 |
 | **[擷取目前的文件中的書籤標示行到新檔案中](../bookmarks/bookmark_extract)** | 擷取目前的文件中全部的書籤標示行, 並複製到新的檔案。 |
 | **[選擇目前的文件中書籤標示行](../bookmarks/bookmark_select)** | 選擇目前的文件中全部的書籤標示行。 |

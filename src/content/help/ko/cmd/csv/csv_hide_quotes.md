@@ -6,7 +6,7 @@
 
 ## 설명
 
-현재 CSV 문서를 따옴표나 이스케이프 문자 없이 일시적으로 표시합니다.
+현재 CSV 문서를 따옴표나 이스케이프 문자 없이 일시적으로 표시할지 여부를 전환합니다.
 
 ## 실행하는 방법
 
@@ -27,11 +27,11 @@ EEID_CSV_HIDE_QUOTES (4067)
 ### \[JavaScript\]
 
 ```javascript
-document.HideQuotes = true;
+document.HideQuotes = !document.HideQuotes;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.HideQuotes = True
+document.HideQuotes = Not document.HideQuotes
 ```

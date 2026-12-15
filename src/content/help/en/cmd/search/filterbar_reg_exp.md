@@ -22,7 +22,7 @@ This command works only while the Filter toolbar is displayed.
 ## Plug-in Command ID
 
 ```
-EEID_FILTERBAR_REG_EXP(3908)
+EEID_FILTERBAR_REG_EXP (3908)
 ```
 
 ## Macros

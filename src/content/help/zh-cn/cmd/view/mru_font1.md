@@ -10,7 +10,7 @@
 
 ## 运行方法
 
-- 默认菜单: 无
+- 默认菜单: **查看** \> (**最近的字体**)
 - [所有命令](../tools/all_commands): **查看** \> **字体** \>
 **最近使用的字体** \> （ **最近使用的字体**）
 - 工具栏: ![字体列表按钮](../../images/fontpopup.webp) （点击箭头） \> （ **最近使用的字体**）
@@ -20,7 +20,7 @@
 ## 插件命令ID
 
 ```
-从 EEID_MRU_FONT1 到 EEID_MRU_FONT1 + 63 （从 4736 到 4736 + 63）
+From EEID_MRU_FONT1 through EEID_MRU_FONT1 + 63 (from 4736 through 4736 + 63)
 ```
 
 ## 宏
@@ -34,6 +34,5 @@ editor.ExecuteCommandByID(4736 + i); // i是从0到63的整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 4736 + i   '
-i是从0到63的整数
+editor.ExecuteCommandByID 4736 + i   ' i是从0到63的整数
 ```

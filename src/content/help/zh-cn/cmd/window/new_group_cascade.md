@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_NEW\_GROUP\_CASCADE (4393)
+```
+EEID_NEW_GROUP_CASCADE (4393)
+```
 
 ## 宏
 

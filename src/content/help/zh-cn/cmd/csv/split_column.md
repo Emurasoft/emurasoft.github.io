@@ -12,13 +12,15 @@
 
 - 默认菜单: **CSV** \> **列** \> **拆分列**
 - [所有命令](../tools/all_commands): **CSV** \> **列** \> **拆分列**
-- 工具栏: 无
+- 工具栏: ![列/分隔符按钮](../../images/columns_separators.webp) \+ **拆分列**
 - 状态栏: 无
 - 默认快捷键: 无
 
 ## 插件命令 ID
 
-- EEID\_SPLIT\_COLUMN (4057)
+```
+EEID_SPLIT_COLUMN (4057)
+```
 
 ## 宏
 

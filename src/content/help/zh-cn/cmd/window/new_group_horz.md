@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_NEW\_GROUP\_HORZ (4394)
+```
+EEID_NEW_GROUP_HORZ (4394)
+```
 
 ## 宏
 

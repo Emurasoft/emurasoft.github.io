@@ -3,12 +3,12 @@
 ## Summary
 
 Saves the current file using the
-[system default encoding.](../../glossary/index)
+[system default encoding.](../../glossary/systemdefaultencoding)
 
 ## Description
 
 This command saves the document with the current file name using the
-[system default encoding](../../glossary/index)
+[system default encoding](../../glossary/systemdefaultencoding)
 unless the document is untitled.
 If the document is untitled, the **Save As** dialog box appears,
 which allows you to enter a file name to save as.

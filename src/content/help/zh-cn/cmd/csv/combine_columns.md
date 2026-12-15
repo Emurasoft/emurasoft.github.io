@@ -12,13 +12,15 @@
 
 - 默认菜单: **CSV** \> **列** \> **合并列**
 - [所有命令](../tools/all_commands): **CSV** \> **列** \> **合并列**
-- 工具栏: 无
+- 工具栏: ![列/分隔符按钮](../../images/columns_separators.webp) \+ **合并列**
 - 状态栏: 无
 - 默认快捷键: 无
 
 ## 插件命令 ID
 
-- EEID\_COMBINE\_COLUMNS (4047)
+```
+EEID_COMBINE_COLUMNS (4047)
+```
 
 ## 宏
 

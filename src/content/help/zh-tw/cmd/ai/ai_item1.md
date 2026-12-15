@@ -10,7 +10,7 @@
 
 ## 運行方法
 
-- 預設功能表: ***AI** \> **(AI 提示)**
+- 預設功能表: **AI** \> **(AI 提示)**
 - [所有命令](../tools/all_commands): **AI** \> **(AI 提示)**
 - 工具列: AI 工具列上的每個按鈕
 - 狀態列: 無
@@ -19,7 +19,7 @@
 ## 外掛程式命令 ID
 
 ```
-From EEID_AI_ITEM1 through EEID_AI_ITEM1 + 1023 (從 29184 到 29184 + 1023)
+From EEID_AI_ITEM1 through EEID_AI_ITEM1 + 1023 (from 29184 through 29184 + 1023)
 ```
 
 ## 巨集

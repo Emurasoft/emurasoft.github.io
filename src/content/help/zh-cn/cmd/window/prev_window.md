@@ -20,7 +20,9 @@
 
 ## 插件命令 ID
 
-- EEID\_PREV\_WINDOW (4246)
+```
+EEID_PREV_WINDOW (4246)
+```
 
 ## 宏
 

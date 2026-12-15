@@ -138,10 +138,10 @@ EmEditor for Mac 有两套默认键盘快捷键：
 
 命令 | Mac 默认 | Windows 风格 | EmEditor for Windows
 --|--|--|--
-[设置或清除书签](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | CTRL+F2
+[设置或清除书签](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | CTRL+F2 或 Ctrl+K, K
 [转到本组文档的下一个书签](../../cmd/bookmarks/bookmark_next) | F2 | F2 | F2
 [转到本组文档的上一个书签](../../cmd/bookmarks/bookmark_prev) | ⇧F2 | ⇧F2 | SHIFT+F2
-[清除当前文档中的所有书签](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | CTRL+SHIFT+F2
+[清除当前文档中的所有书签](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | CTRL+SHIFT+F2 或 Ctrl+K, L
 
 ### 搜索
 

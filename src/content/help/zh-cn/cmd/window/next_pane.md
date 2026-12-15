@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_NEXT\_PANE (4214)
+```
+EEID_NEXT_PANE (4214)
+```
 
 ## 宏
 

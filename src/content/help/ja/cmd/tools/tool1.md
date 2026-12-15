@@ -19,7 +19,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_TOOL1 から EEID_TOOL1 + 255 まで (8192 から 8192 + 255 まで)
+From EEID_TOOL1 through EEID_TOOL1 + 255 (from 8192 through 8192 + 255)
 ```
 
 ## マクロ

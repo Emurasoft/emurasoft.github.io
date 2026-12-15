@@ -20,7 +20,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_ADJUST\_COLUMN\_VISIBLE (3901)
+```
+EEID_ADJUST_COLUMN_VISIBLE (3901)
+```
 
 ## 巨集
 

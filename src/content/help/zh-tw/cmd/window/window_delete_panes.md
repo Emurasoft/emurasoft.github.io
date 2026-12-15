@@ -19,7 +19,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_DELETE\_PANES (4284)
+```
+EEID_DELETE_PANES (4284)
+```
 
 ## 巨集
 

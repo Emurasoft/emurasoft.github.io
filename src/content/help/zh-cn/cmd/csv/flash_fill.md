@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_FLASH\_FILL (3991)
+```
+EEID_FLASH_FILL (3991)
+```
 
 ## 宏
 

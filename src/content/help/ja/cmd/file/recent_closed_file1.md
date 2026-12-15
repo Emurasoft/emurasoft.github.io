@@ -14,7 +14,7 @@
 
 ## 実行方法
 
-- 既定のメニュー:
+- 既定のメニュー: なし
 - [すべてのコマンド](../../glossary/allcommands): \[ファイル\] \- \[開く\] \- \[最近閉じたファイル\] \- (最近閉じたファイル)
 - ツール バー: なし
 - ステータス バー: なし
@@ -23,7 +23,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_RECENT_CLOSED_FILE1 から EEID_RECENT_CLOSED_FILE1 + 63 まで (4800 から 4800 + 63 まで)
+From EEID_RECENT_CLOSED_FILE1 through EEID_RECENT_CLOSED_FILE1 + 63 (from 4800 through 4800 + 63)
 ```
 
 ## マクロ

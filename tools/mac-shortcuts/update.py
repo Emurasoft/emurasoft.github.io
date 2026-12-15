@@ -36,7 +36,8 @@ NONE = {'en': 'None', 'ja': 'なし', 'ko': '없음', 'zh-cn': '无', 'zh-tw': '
 # keys of the app's menu (EEAppDelegate.mm), which the table does not have
 EXTRA = {'ID_FILE_SAVE_AS': '$@s', 'ID_MARKDOWN_PREVIEW': '~@p'}
 # command pages that do not name their EEID_ command
-BY_FILE = {'edit/move_line_up.md': 'ID_MOVE_LINE_UP', 'edit/move_line_down.md': 'ID_MOVE_LINE_DOWN'}
+BY_FILE = {'edit/move_line_up.md': 'ID_MOVE_LINE_UP', 'edit/move_line_down.md': 'ID_MOVE_LINE_DOWN',
+           'view/layout1.md': 'ID_LAYOUT1'}  # a range page: its keys are those of the first layout
 
 NAMES = {
     'Left': '←', 'Right': '→', 'Up': '↑', 'Down': '↓', 'Home': 'Home', 'End': 'End',

@@ -21,7 +21,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_CONVERT_TO_SV から EEID_CONVERT_TO_SV + 63 まで (22656 から 22656 + 63 まで)
+From EEID_CONVERT_TO_SV through EEID_CONVERT_TO_SV + 63 (from 22656 through 22656 + 63)
 ```
 
 ## マクロ
@@ -35,5 +35,5 @@ editor.ExecuteCommandByID(22656 + i);  // i は 0 から 63 までの整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 22656  ' i は 0 から 63 までの整数
+editor.ExecuteCommandByID 22656 + i  ' i は 0 から 63 までの整数
 ```

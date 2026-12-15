@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_SORT\_SEL (23237)
+```
+EEID_SORT_SEL (23237)
+```
 
 ## 宏
 

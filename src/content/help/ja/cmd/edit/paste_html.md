@@ -6,7 +6,7 @@ HTMLフォーマットで貼り付けます。
 
 ## 説明
 
-カーソル位置にクリップボード内のテキストをHTMLで貼り付けます。
+カーソル位置にクリップボード内のテキストをHTMLで貼り付けます。このコマンドは、クリップボードに HTML フォーマットが含まれている場合にのみ使用できます。
 
 ## 実行方法
 
@@ -27,11 +27,11 @@ EEID_PASTE_HTML (4071)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.Paste(eeCopyHTML);
+editor.ExecuteCommandByID(4071);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.Paste eeCopyHTML
+editor.ExecuteCommandByID 4071
 ```

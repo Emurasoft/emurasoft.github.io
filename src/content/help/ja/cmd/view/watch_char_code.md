@@ -6,9 +6,7 @@
 
 ## 説明
 
-このコマンドを実行すると、 [\[文字コード値\] ダイアログ ボックス](../../dlg/character_code_value_dialog/index) を表示して、カーソル位置にある文字の文字コード値を 16 進数で表示します。U+xxxx
-という形式は、Unicode の文字コードを 4 または 5 桁の 16 進数で表しています。Unicode 以外のファイル形式の場合、ANSI ( [システム既定エンコード](../../glossary/systemdefaultencoding))
-による文字コードも 2 桁の 16 進数で表示します。
+このコマンドを実行すると、 [\[文字コード値\] ダイアログ ボックス](../../dlg/character_code_value_dialog/index) を表示して、カーソル位置にある文字の Unicode 値、エンコードでの値、Unicode 名を表示します。
 
 ## 実行方法
 

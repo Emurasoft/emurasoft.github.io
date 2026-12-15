@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_SV\_POPUP (3899)
+```
+EEID_SV_POPUP (3899)
+```
 
 ## 宏
 

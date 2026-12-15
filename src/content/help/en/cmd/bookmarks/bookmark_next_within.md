@@ -15,7 +15,7 @@ document, this command will not move the cursor.
 - [All Commands](../tools/all_commands): **Bookmarks** \> **Next Bookmark**
 - Toolbar: ![Next Bookmark in Document](../../images/bookmarknextwithin.webp)
 - Status Bar: None
-- Default Keyboard Shortcut: None
+- Default Keyboard Shortcut: Ctrl+K, N
 
 ## Plug-in Command ID
 

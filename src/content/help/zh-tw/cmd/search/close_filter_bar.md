@@ -18,7 +18,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_CLOSE\_FILTER\_BAR (3913)
+```
+EEID_CLOSE_FILTER_BAR (3913)
+```
 
 ## 巨集
 

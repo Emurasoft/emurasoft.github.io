@@ -14,7 +14,7 @@
 - [所有命令](../tools/all_commands): **书签** \> **清除所有书签**
 - 工具栏: ![清除所有书签](../../images/bookmarkclear.webp)
 - 状态栏: 无
-- 默认快捷键: CTRL+SHIFT+F2
+- 默认快捷键: CTRL+SHIFT+F2 或 Ctrl+K, L
 - 默认快捷键 (Mac): ⇧⌘F2
 
 ## 插件命令ID

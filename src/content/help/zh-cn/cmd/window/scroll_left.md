@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_WINDOW\_SCROLL\_LEFT (4474)
+```
+EEID_WINDOW_SCROLL_LEFT (4474)
+```
 
 ## 宏
 

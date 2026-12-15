@@ -6,7 +6,7 @@
 
 ## 说明
 
-撰写有关 EmEditor 的评价。
+打开 Microsoft Store 中的 EmEditor 页面，你可以在其中撰写有关 EmEditor 的评价。
 
 ## 运行方法
 

@@ -12,15 +12,17 @@
 
 ## 運行方法
 
-- 預設功能表: **編輯** \> **CSV** \> **(CSV 格式)**
-- [全部命令](../tools/all_commands): **編輯** \> **CSV** \> **(CSV 格式)**
-- 工具列: ![CSV 按鈕](../../images/csv_mode.webp) \+ (CSV 格式) (CSV 工具列)
+- 預設功能表: **CSV** \> **(CSV 格式)**
+- [全部命令](../tools/all_commands): **CSV** \> **(CSV 格式)**
+- 工具列: ![CSV 按鈕](../../images/csv_mode.webp) (CSV 格式)
 - 狀態列: 無
 - 預設快速鍵: 無
 
 ## 外掛程式命令 ID
 
-- 從 EEID\_SV\_MODE 到 EEID\_SV\_MODE + 63 (從 22528 到 22528 + 63)
+```
+From EEID_SV_MODE through EEID_SV_MODE + 63 (from 22528 through 22528 + 63)
+```
 
 ## 巨集
 

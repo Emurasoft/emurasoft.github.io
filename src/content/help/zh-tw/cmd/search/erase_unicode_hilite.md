@@ -6,7 +6,7 @@
 
 ## 說明
 
-為被搜尋的無法轉換為要儲存的編碼 Unicode 字元重設亮顯。這個命令還能重設用 [**尋找下一個 Unicode 字元** 命令](find_next_unicode) 或 [**尋找上一個 Unicode 字元** 命令](find_prev_unicode) 設定的要儲存的編碼。
+清除由 [**尋找下一個警告/Unicode 字元** 命令](find_next_unicode)、[**尋找上一個警告/Unicode 字元** 命令](find_prev_unicode) 或已取消的儲存所檢查的編碼無法轉換的 Unicode 字元的亮顯。這個命令不會變更用來儲存檔案的編碼，也不會清除警告字元的亮顯。
 
 ## 運行方法
 

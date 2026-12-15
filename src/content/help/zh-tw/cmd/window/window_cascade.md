@@ -18,7 +18,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_WINDOW\_CASCADE (4241)
+```
+EEID_WINDOW_CASCADE (4241)
+```
 
 ## 巨集
 

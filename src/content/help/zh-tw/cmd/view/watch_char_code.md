@@ -6,7 +6,7 @@
 
 ## 說明
 
-這個命令會顯示一個對話方塊來顯示游標處的 Unicode 字元值。U+xxxx 的格式 (xxxx 象征數值組合) 代表了十六進位的 Unicode 值。如果檔案的編碼不是 Unicode，那 ANSI 程式碼值會顯示為兩位數的十六進位值。
+這個命令會顯示 [**字元碼值** 對話方塊](../../dlg/character_code_value_dialog/index)，其中會顯示游標處字元的 Unicode 值、編碼值和 Unicode 名稱。
 
 ## 運行方法
 

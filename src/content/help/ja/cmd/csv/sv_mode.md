@@ -21,7 +21,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SV_MODE から EEID_SV_MODE + 63 まで (22528 から 22528 + 63 まで)
+From EEID_SV_MODE through EEID_SV_MODE + 63 (from 22528 through 22528 + 63)
 ```
 
 ## マクロ

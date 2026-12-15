@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_WINDOW\_COMBINE (4342)
+```
+EEID_WINDOW_COMBINE (4342)
+```
 
 ## 宏
 

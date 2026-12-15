@@ -6,7 +6,7 @@
 
 ## 説明
 
-選択範囲または文書全体から重複行を削除します。
+選択範囲または文書全体から重複行を削除します。重複する行のうち、最初の行は残ります。このコマンドは、書き換え禁止の文書や、フィルターなどで行が非表示になっている時は使用できません。
 
 メニューで Shift キーを押しながらこのコマンドを選択すると、グループのすべての文書でこのコマンドを実行します。Shift キーを押している間は、メニューのコマンド名の後に「(グループのすべての文書)」と表示されます。
 
@@ -29,11 +29,11 @@ EEID_DELETE_DUPLICATE (4564)
 ### \[JavaScript\]
 
 ```javascript
-document.DeleteDuplicates("",0);
+editor.ExecuteCommandByID(4564);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.DeleteDuplicates "",0
+editor.ExecuteCommandByID 4564
 ```

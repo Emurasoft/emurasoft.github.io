@@ -21,7 +21,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_SELECT_CONFIG から EEID_SELECT_CONFIG + 255 まで (5120 から 5120 + 255 まで)
+From EEID_SELECT_CONFIG through EEID_SELECT_CONFIG + 255 (from 5120 through 5120 + 255)
 ```
 
 ## マクロ
@@ -32,7 +32,7 @@ EEID_SELECT_CONFIG から EEID_SELECT_CONFIG + 255 まで (5120 から 5120 + 25
 editor.ExecuteCommandByID(5120 + i);  // i は 0 から 255 までの整数
 ```
 
-### または
+または
 
 ```javascript
 document.ConfigName = "(設定名)";
@@ -44,7 +44,7 @@ document.ConfigName = "(設定名)";
 editor.ExecuteCommandByID 5120 + i   ' i は 0 から 255 までの整数
 ```
 
-### または
+または
 
 ```vbscript
 document.ConfigName = "(設定名)"

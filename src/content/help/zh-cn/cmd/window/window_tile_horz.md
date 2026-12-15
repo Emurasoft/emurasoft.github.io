@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_WINDOW\_TILE\_HORZ (4242)
+```
+EEID_WINDOW_TILE_HORZ (4242)
+```
 
 ## 宏
 

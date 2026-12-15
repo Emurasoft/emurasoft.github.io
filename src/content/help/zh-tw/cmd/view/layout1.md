@@ -20,7 +20,7 @@
 ## 外掛程式命令ID
 
 ```
-EEID_LAYOUT1 (22592)
+From EEID_LAYOUT1 through EEID_LAYOUT1 + 15 (from 22592 through 22592 + 15)
 ```
 
 ## 巨集
@@ -28,11 +28,11 @@ EEID_LAYOUT1 (22592)
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(22592);
+editor.ExecuteCommandByID(22592 + i);  // i 是一個從 0 到 15 的整數
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 22592
+editor.ExecuteCommandByID 22592 + i  ' i 是一個從 0 到 15 的整數
 ```

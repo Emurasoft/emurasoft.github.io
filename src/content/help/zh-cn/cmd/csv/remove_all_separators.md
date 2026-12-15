@@ -20,7 +20,9 @@
 
 ## 插件命令 ID
 
-- EEID\_REMOVE\_ALL\_SEPARATORS (3886)
+```
+EEID_REMOVE_ALL_SEPARATORS (3886)
+```
 
 ## 宏
 

@@ -6,7 +6,7 @@
 
 ## 说明
 
-显示让你能定义通用应用设置的 [**自定义** 对话框](../../dlg/customize/index) 中的通知页面。
+显示让你能定义通用应用设置的 [**自定义** 对话框](../../dlg/customize/index) 中的 [**通知** 页面](../../dlg/customize/notifications/index)。
 
 ## 运行方法
 

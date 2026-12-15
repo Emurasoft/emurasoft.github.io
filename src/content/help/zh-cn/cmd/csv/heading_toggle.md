@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_HEADING\_TOGGLE (3880)
+```
+EEID_HEADING_TOGGLE (3880)
+```
 
 ## 宏
 

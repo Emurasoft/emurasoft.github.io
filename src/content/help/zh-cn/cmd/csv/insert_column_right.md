@@ -12,13 +12,15 @@
 
 - 默认菜单: **CSV** \> **列** \> **在右边插入一列**
 - [所有命令](../tools/all_commands): **CSV** \> **列** \> **在右边插入一列**
-- 工具栏: ![列/分隔符按钮](../../images/insert_column.webp) \+ 在右边插入一列
+- 工具栏: ![在右边插入一列](../../images/insert_column.webp)，或 ![列/分隔符按钮](../../images/columns_separators.webp) \+ **在右边插入一列**
 - 状态栏: 无
 - 默认快捷键: 无
 
 ## 插件命令 ID
 
-- EEID\_INSERT\_COLUMN\_RIGHT (3965)
+```
+EEID_INSERT_COLUMN_RIGHT (3965)
+```
 
 ## 宏
 

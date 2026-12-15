@@ -6,7 +6,7 @@
 
 ## 説明
 
-[\[カスタマイズ\] ダイアログ ボックス](../../dlg/customize/index) の [\[更新\] ページ](../../dlg/customize/update/index) を表示して、アプリケーション共通の設定をできるようにします。
+[\[カスタマイズ\] ダイアログ ボックス](../../dlg/customize/index) の [\[更新\] ページ](../../dlg/customize/update/index) を表示して、アプリケーション共通の設定をできるようにします。このコマンドは Microsoft Store 版では利用できません。
 
 ## 実行方法
 

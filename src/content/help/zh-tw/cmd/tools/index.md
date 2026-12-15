@@ -68,6 +68,10 @@
 | **[自訂說明](customize_help)** | 開啟自訂對話方塊中的說明頁面。 |
 | **[自訂代理伺服器](customize_proxy)** | 開啟自訂對話方塊中的代理伺服器頁面。 |
 | **[自訂語言](customize_lang)** | 開啟自訂對話方塊中的語言頁面。 |
+| **[自訂工具列選項](customize_toolbar_options)** | 開啟自訂對話方塊的工具列選項頁面。 |
+| **[自訂工具列按鈕](customize_toolbar_buttons)** | 開啟自訂對話方塊的工具列按鈕頁面。 |
+| **[自訂功能表](customize_menus)** | 開啟自訂對話方塊的功能表頁面。 |
+| **[自訂檔案編碼](customize_encodings)** | 開啟自訂對話方塊的檔案編碼頁面。 |
 | **[關聯到 EmEditor](file_associate)** | 關聯檔案副檔名。 |
 | **[自訂工具列](customize_toolbar)** | 自訂工具列設置。 |
 | **[自訂跳躍清單](customize_jump_list)** | 自訂跳躍清單。 |
@@ -108,6 +112,7 @@ customize_advanced
 customize_clipboard
 customize_csv_options
 customize_edit
+customize_encodings
 customize_fast_view
 customize_favorites
 customize_file
@@ -120,6 +125,7 @@ customize_layouts
 customize_markdown
 customize_markers
 customize_marks
+customize_menus
 customize_mouse
 customize_notifications
 customize_optimization
@@ -136,6 +142,8 @@ customize_sv
 customize_sync
 customize_tab
 customize_toolbar
+customize_toolbar_buttons
+customize_toolbar_options
 customize_tools
 customize_tray
 customize_update

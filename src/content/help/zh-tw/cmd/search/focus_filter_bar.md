@@ -20,7 +20,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_FOCUS\_FILTER\_BAR (3912)
+```
+EEID_FOCUS_FILTER_BAR (3912)
+```
 
 ## 巨集
 

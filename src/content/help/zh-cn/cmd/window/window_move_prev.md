@@ -19,7 +19,9 @@
 
 ## 插件命令 ID
 
-- EEID\_WINDOW\_MOVE\_PREV (4383)
+```
+EEID_WINDOW_MOVE_PREV (4383)
+```
 
 ## 宏
 

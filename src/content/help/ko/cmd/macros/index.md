@@ -3,7 +3,6 @@
 |     |     |
 | --- | --- |
 | **[매크로 녹화 시작/중지](quick_macro_record)** | 매크로 녹화를 시작하거나 중지합니다. |
-| **[녹화 시작](record_no_mouse)** | 마우스와 키보드 동작을 제외하고 매크로 녹화를 시작합니다. |
 | **[매크로 실행](quick_macro_run)** | 매크로를 실행합니다. |
 | **[임시 옵션으로 매크로 실행](macro_run_options)** | 임시 옵션으로 매크로를 실행합니다. |
 | **[클립보드 매크로 실행](macro_run_clipboard)** | 클립보드 매크로를 실행합니다. |
@@ -37,5 +36,4 @@ macro_select_this
 macro_stop
 quick_macro_record
 quick_macro_run
-record_no_mouse
 ```

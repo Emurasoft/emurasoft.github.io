@@ -6,7 +6,7 @@
 
 ## 說明
 
-刪除游標位置處在兩個空格之間的任何文字。如果在游標位置處沒有文字的話，這個命令將刪除空格。
+刪除游標處的單字，包括單字後面的空格。如果在游標位置處沒有文字的話，這個命令將刪除空格。如果選取了文字，這個命令會刪除選取範圍。
 
 ## 運行方法
 
@@ -29,13 +29,11 @@ EEID_DELETE_WORD (4194)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SelectWord();
-document.selection.Delete(1);
+editor.ExecuteCommandByID(4194);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SelectWord
-document.selection.Delete 1
+editor.ExecuteCommandByID 4194
 ```

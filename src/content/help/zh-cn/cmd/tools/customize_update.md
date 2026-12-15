@@ -6,7 +6,7 @@
 
 ## 说明
 
-显示让你能定义通用应用设置的 [**自定义** 对话框](../../dlg/customize/index) 中的更新页面。
+显示让你能定义通用应用设置的 [**自定义** 对话框](../../dlg/customize/index) 中的 [**更新** 页面](../../dlg/customize/update/index)。Microsoft Store 版本中不提供此命令。
 
 ## 运行方法
 

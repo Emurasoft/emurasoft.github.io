@@ -5,7 +5,7 @@
 | **[새 줄 삽입](../convert/insert_cr_wrap)** | 현재 선택 영역 내 줄 바꾸기 지점에 새 줄을 삽입합니다. |
 | **[새 줄 제거](../convert/delete_cr_wrap)** | 현재 선택 영역 내 줄 바꾸기 지점에서 새 줄을 제거합니다. |
 | **[줄 나누기](../convert/split_lines)** | 새 줄을 삽입하여 줄을 나눈 후 후행 공백을 제거합니다. |
-| **[줄 합치기](../convert/join_lines)** | 새 줄을 제거하여 줄을 합친 후 각 줄의 끝에 공백을 삽입합니다. |
+| **[줄 합치기](../convert/join_lines)** | 개행 문자를 제거하고 각 줄의 끝에 공백을 삽입하여 줄을 합칩니다. |
 | **[대문자](../convert/make_upper)** | 선택 영역을 모두 대문자로 변환합니다. |
 | **[소문자](../convert/make_lower)** | 선택 영역을 모두 소문자로 변환합니다. |
 | **[단어 첫 글자 대문자](../convert/capitalize)** | 선택영역 내의 각 단어 첫글자를 대문자로 합니다. |
@@ -21,7 +21,7 @@
 | **[후행 공백 제거](../convert/sel_trim_right)** | 선택에서 후행 공백, 탭 그리고 전각 공백을 제거합니다. |
 | **[빈 줄 제거](../convert/remove_empty_lines)** | 선택 영역 또는 전체 문서에서 빈 줄을 제거합니다. |
 | **[빈 열 제거](../convert/remove_empty_columns)** | CSV 문서에서 빈 열을 제거합니다. |
-| **[다시 변환](../convert/reconvert)** | IME 가능 다시 변환을 사용하여 선택 영역을 다시 변환합니다. |
+| **[다시 변환](../convert/reconvert)** | 재변환을 지원하는 IME를 사용하여 선택 영역을 다시 변환합니다. |
 | **[문서 서식 지정](format_document)** | 언어 서버 프로토콜을 사용하여 전체 문서의 서식을 지정합니다. |
 | **[선택 영역 서식](format_selection)** | 언어 서버 프로토콜을 사용하여 선택한 항목의 서식을 지정합니다. |
 | **[HTML/XML 문자 참조를 유니코드로](../convert/decode_html_char_ref)** | HTML/XML 문자 참조에서 선택된 텍스트를 디코딩합니다. |

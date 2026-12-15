@@ -6,7 +6,7 @@
 
 ## 说明
 
-显示当前文档的 Markdown 预览。
+显示或隐藏当前文档的 Markdown/HTML 预览。这个命令使用 [**网页预览** 插件](../../howto/plugin/plugin_webpreview)，如果没有安装该插件，此命令不可用。
 
 ## 运行方法
 

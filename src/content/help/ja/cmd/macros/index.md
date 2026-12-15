@@ -4,7 +4,6 @@
 | --- | --- |
 | コマンド名 | 説明 |
 | [マクロの記録/停止](quick_macro_record) | マクロの記録を開始または終了します。 |
-| [記録の開始](record_no_mouse) | マクロの記録を開始します。 |
 | [マクロの実行](quick_macro_run) | マクロを実行します。 |
 | [一時オプションを設定してマクロを実行](macro_run_options) | 一時オプションを設定してマクロを実行します。 |
 | [クリップボードのマクロを実行](macro_run_clipboard) | クリップボードのマクロを実行します。 |
@@ -38,5 +37,4 @@ macro_select_this
 macro_stop
 quick_macro_record
 quick_macro_run
-record_no_mouse
 ```

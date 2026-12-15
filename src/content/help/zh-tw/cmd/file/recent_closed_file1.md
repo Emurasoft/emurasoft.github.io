@@ -23,7 +23,7 @@
 ## 外掛程式命令ID
 
 ```
-從 EEID_RECENT_CLOSED_FILE1 到 EEID_RECENT_CLOSED_FILE1 + 63 (從 4800 到 4800 + 63)
+From EEID_RECENT_CLOSED_FILE1 through EEID_RECENT_CLOSED_FILE1 + 63 (from 4800 through 4800 + 63)
 ```
 
 ## 巨集
@@ -31,7 +31,7 @@
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (4800 + i);  // i 是一個從 0 到 63 的整數
+editor.ExecuteCommandByID(4800 + i);  // i 是一個從 0 到 63 的整數
 ```
 
 ### \[VBScript\]

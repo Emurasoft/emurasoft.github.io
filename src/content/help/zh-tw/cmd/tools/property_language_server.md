@@ -6,7 +6,7 @@
 
 ## 說明
 
-顯示 **[組態屬性](../../dlg/properties/index)** 對話方塊中的 [**語言伺服器** 頁面](../../dlg/properties/char_check/index)。
+顯示 **[組態屬性](../../dlg/properties/index)** 對話方塊中的 [**語言伺服器** 頁面](../../dlg/properties/language_server/index)。
 
 ## 運行方法
 

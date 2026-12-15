@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_HEADING\_SET (3881)
+```
+EEID_HEADING_SET (3881)
+```
 
 ## 宏
 

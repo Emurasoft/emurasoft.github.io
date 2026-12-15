@@ -6,7 +6,7 @@
 
 ## 說明
 
-重設所有 EmEditor 設置并重啟EmEditor。
+重設所有 EmEditor 設置並重啟 EmEditor。經您確認後，EmEditor 會關閉所有文件 (並提示您儲存已修改的文件)，然後在不還原工作區的情況下重新啟動。
 
 ## 運行方法
 

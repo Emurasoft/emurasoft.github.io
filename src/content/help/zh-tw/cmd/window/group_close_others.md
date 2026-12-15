@@ -18,7 +18,9 @@
 
 ## 外掛程式命令 ID
 
-- EEID\_GROUP\_CLOSE\_OTHERS (4388)
+```
+EEID_GROUP_CLOSE_OTHERS (4388)
+```
 
 ## 巨集
 

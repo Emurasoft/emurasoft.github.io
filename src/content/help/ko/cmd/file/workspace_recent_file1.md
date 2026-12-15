@@ -29,13 +29,11 @@ From EEID_WORKSPACE_RECENT_FILE1 through EEID_WORKSPACE_RECENT_FILE1 + 63 (from 
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID (22784 + i);  // i is an integer from 0
-through 63
+editor.ExecuteCommandByID(22784 + i);  // i is an integer from 0 through 63
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 22784 + i  ' i is an integer from 0 through
-63
+editor.ExecuteCommandByID 22784 + i  ' i is an integer from 0 through 63
 ```

@@ -6,7 +6,7 @@
 
 ## 说明
 
-删除光标位置处在两个空格之间的任何文本。如果在光标位置处没有文本的话，这个命令将删除空格。
+删除光标处的单词，包括该单词后面的空格。如果在光标位置处没有文本的话，这个命令将删除空格。如果选择了文本，这个命令会删除所选内容。
 
 ## 运行方法
 
@@ -28,13 +28,11 @@ EEID_DELETE_WORD (4194)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SelectWord();
-document.selection.Delete(1);
+editor.ExecuteCommandByID(4194);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SelectWord
-document.selection.Delete 1
+editor.ExecuteCommandByID 4194
 ```

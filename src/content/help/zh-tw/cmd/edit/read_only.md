@@ -31,7 +31,7 @@ EEID_READ_ONLY (4113)
 
 ```javascript
 document.ReadOnly=true;
-或
+or
 document.ReadOnly=false;
 ```
 
@@ -39,6 +39,6 @@ document.ReadOnly=false;
 
 ```vbscript
 document.ReadOnly=true
-或
+or
 document.ReadOnly=false
 ```

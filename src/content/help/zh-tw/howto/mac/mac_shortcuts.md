@@ -138,10 +138,10 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 
 命令 | Mac 預設 | Windows 樣式 | EmEditor for Windows
 --|--|--|--
-[設置或清除書籤](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | CTRL+F2
+[設置或清除書籤](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | CTRL+F2 或 Ctrl+K, K
 [轉到本組文件的下一個書籤](../../cmd/bookmarks/bookmark_next) | F2 | F2 | F2
 [轉到本組文件的上一個書籤](../../cmd/bookmarks/bookmark_prev) | ⇧F2 | ⇧F2 | SHIFT+F2
-[清除目前文件中的所有書籤](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | CTRL+SHIFT+F2
+[清除目前文件中的所有書籤](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | CTRL+SHIFT+F2 或 Ctrl+K, L
 
 ### 搜尋
 

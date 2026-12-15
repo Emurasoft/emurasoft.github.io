@@ -18,7 +18,9 @@
 
 ## 插件命令 ID
 
-- EEID\_SCROLL\_RIGHT\_EDGE (3871)
+```
+EEID_SCROLL_RIGHT_EDGE (3871)
+```
 
 ## 宏
 

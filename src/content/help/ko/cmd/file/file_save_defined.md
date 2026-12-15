@@ -27,13 +27,11 @@ From EEID_FILE_SAVE_DEFINED through EEID_FILE_SAVE_DEFINED + 255 (from 7680 thro
 ### \[JavaScript\]
 
 ```javascript
-editor.ExecuteCommandByID(7680 + i);  // i is an integer from 0
-through 255
+editor.ExecuteCommandByID(7680 + i);  // i is an integer from 0 through 255
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 7680  + i  ' i is an integer from 0
-through 255
+editor.ExecuteCommandByID 7680 + i  ' i is an integer from 0 through 255
 ```

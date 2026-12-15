@@ -6,7 +6,7 @@
 
 ## 說明
 
-暫時顯示目前的 CSV 文檔，不具引號或逸出字元。
+切換是否暫時以不具引號或逸出字元的方式顯示目前的 CSV 文件。
 
 ## 運行方法
 
@@ -27,11 +27,11 @@ EEID_CSV_HIDE_QUOTES (4067)
 ### \[JavaScript\]
 
 ```javascript
-document.HideQuotes = true;
+document.HideQuotes = !document.HideQuotes;
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.HideQuotes = True
+document.HideQuotes = Not document.HideQuotes
 ```

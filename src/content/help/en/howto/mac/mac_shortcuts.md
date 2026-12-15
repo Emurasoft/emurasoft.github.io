@@ -138,10 +138,10 @@ Command | Mac default | Windows style | EmEditor for Windows
 
 Command | Mac default | Windows style | EmEditor for Windows
 --|--|--|--
-[Toggle Bookmark](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | CTRL+F2
+[Toggle Bookmark](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | CTRL+F2 or Ctrl+K, K
 [Next Bookmark in This Group](../../cmd/bookmarks/bookmark_next) | F2 | F2 | F2
 [Previous Bookmark in This Group](../../cmd/bookmarks/bookmark_prev) | ⇧F2 | ⇧F2 | SHIFT+F2
-[Clear All Bookmarks in This Document](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | CTRL+SHIFT+F2
+[Clear All Bookmarks in This Document](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | CTRL+SHIFT+F2 or Ctrl+K, L
 
 ### Search
 
@@ -204,7 +204,7 @@ Command | Mac default | Windows style | EmEditor for Windows
 [Previous Change](../../cmd/diff/compare_prev) | ⌃⌘↑, ⇧F7 | ⇧F7 | SHIFT+F7
 [Next Changed Character](../../cmd/diff/compare_next_char) | ⌘F7 | ⌘F7 | CTRL+F7
 [Previous Changed Character](../../cmd/diff/compare_prev_char) | ⇧⌘F7 | ⇧⌘F7 | CTRL+SHIFT+F7
-[Rescan](../../cmd/diff/compare_rescan) | F5 | F5 | **F5**
+[Rescan](../../cmd/diff/compare_rescan) | F5 | F5 | F5
 
 ### Selection
 

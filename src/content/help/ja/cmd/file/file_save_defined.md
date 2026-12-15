@@ -20,7 +20,7 @@
 ## プラグイン コマンド ID
 
 ```
-EEID_FILE_SAVE_DEFINED から EEID_FILE_SAVE_DEFINED + 255 まで (7680 から 7680 + 255 まで)
+From EEID_FILE_SAVE_DEFINED through EEID_FILE_SAVE_DEFINED + 255 (from 7680 through 7680 + 255)
 ```
 
 ## マクロ
@@ -34,5 +34,5 @@ editor.ExecuteCommandByID(7680 + i);  // i は 0 から 255 までの整数
 ### \[VBScript\]
 
 ```vbscript
-editor.ExecuteCommandByID 7680  + i  ' i は 0 から 255 までの整数
+editor.ExecuteCommandByID 7680 + i  ' i は 0 から 255 までの整数
 ```

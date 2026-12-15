@@ -20,7 +20,9 @@
 
 ## 插件命令 ID
 
-- EEID\_AUTO\_ADD\_SEPARATORS (3885)
+```
+EEID_AUTO_ADD_SEPARATORS (3885)
+```
 
 ## 宏
 

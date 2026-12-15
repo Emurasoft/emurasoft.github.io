@@ -58,16 +58,20 @@
 | **[사용자 지정 최적화](customize_optimization)** | 사용자 지정 대화 상자의 최적화 페이지를 엽니다. |
 | **[사용자 지정 구문 검사](customize_validation)** | 사용자 지정 대화 상자의 구문 검사 페이지를 엽니다. |
 | **[웹 브라우저 사용자 지정](customize_web)** | 사용자 지정 대화상자의 웹 브라우저 페이지를 엽니다. |
-| **[즐겨찾기 사용자 지정](customize_favorites)** | 사용자 정의 대화 상자의 즐겨찾기 페이지를 엽니다. |
+| **[즐겨찾기 사용자 지정](customize_favorites)** | 사용자 지정 대화 상자의 즐겨찾기 페이지를 엽니다. |
 | **[Markdown 사용자 지정](customize_markdown)** | 사용자 지정 대화 상자의 Markdown 페이지를 엽니다. |
 | **[코드 조각 사용자 지정](customize_snippets)** | 사용자 지정 대화 상자의 코드 조각 페이지를 엽니다. |
 | **[마커 사용자 지정](customize_markers)** | 사용자 지정 대화 상자의 표식 페이지를 엽니다. |
 | [**빠른 보기 사용자 지정**](customize_fast_view) | 사용자 지정 대화 상자의 빠른 보기 페이지를 엽니다. |
 | **[알림 사용자 정의](customize_notifications)** | 사용자 지정 대화 상자의 알림 페이지를 엽니다. |
 | **[사용자 지정 업데이트](customize_update)** | 사용자 지정 대화 상자의 업데이트 페이지를 엽니다. |
-| **[도움말 사용자 정의](customize_help)** | 사용자 정의 대화 상자의 도움말 페이지를 엽니다. |
+| **[도움말 사용자 정의](customize_help)** | 사용자 지정 대화 상자의 도움말 페이지를 엽니다. |
 | **[프록시 사용자 지정](customize_proxy)** | 사용자 지정 대화 상자의 프록시 페이지를 엽니다. |
 | **[언어 사용자 지정](customize_lang)** | 사용자 지정 대화 상자의 언어 페이지를 엽니다. |
+| **[도구 모음 옵션 사용자 지정](customize_toolbar_options)** | 사용자 지정 대화 상자의 도구 모음 옵션 페이지를 엽니다. |
+| **[도구 모음 버튼 사용자 지정](customize_toolbar_buttons)** | 사용자 지정 대화 상자의 도구 모음 버튼 페이지를 엽니다. |
+| **[메뉴 사용자 지정](customize_menus)** | 사용자 지정 대화 상자의 메뉴 페이지를 엽니다. |
+| **[파일 인코딩 사용자 지정](customize_encodings)** | 사용자 지정 대화 상자의 파일 인코딩 페이지를 엽니다. |
 | **[EmEditor와 연결](file_associate)** | 파일 확장자를 EmEditor와 연결합니다. |
 | **[도구 모음 사용자 지정](customize_toolbar)** | 도구 모음 설정을 사용자 지정합니다. |
 | **[사용자 지정 점프 목록](customize_jump_list)** | 점프 목록을 사용자 지정합니다. |
@@ -108,6 +112,7 @@ customize_advanced
 customize_clipboard
 customize_csv_options
 customize_edit
+customize_encodings
 customize_fast_view
 customize_favorites
 customize_file
@@ -119,6 +124,7 @@ customize_lang
 customize_layouts
 customize_markdown
 customize_marks
+customize_menus
 customize_mouse
 customize_notifications
 customize_optimization
@@ -136,6 +142,8 @@ customize_sv
 customize_sync
 customize_tab
 customize_toolbar
+customize_toolbar_buttons
+customize_toolbar_options
 customize_tools
 customize_tray
 customize_update
