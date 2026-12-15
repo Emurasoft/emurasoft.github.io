@@ -48,6 +48,7 @@ typedef struct _AUTOFILL_INFO {
 | FLAG\_FILL\_FLASH | 빠른 채우기 작업을 수행합니다. 즉, 감지된 패턴에 따라 원본 범위의 값을 대상 범위까지 확장합니다. 이 플래그는 세로 방향에서만 유효합니다. |
 | FLAG\_FILL\_DONT\_OVERWRITE | 자동 채우기 작업이 대상 범위의 기존 셀을 덮어쓰지 않습니다. FLAG\_FILL\_FLASH와 함께 사용할 수 없습니다. |
 | FLAG\_FILL\_REPEAT | 비어 있지 않은 셀에서 새 값으로 자동 채우기 작업을 반복합니다. FLAG\_FILL\_FLASH와 함께 사용할 수 없습니다. |
+| FLAG\_FILL\_EXPAND\_SELECTION | 자동 채우기 작업 후 대상 셀을 선택합니다. |
 
 `nIncrement`
 

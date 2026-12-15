@@ -7,6 +7,7 @@
 | [AUTOFILL\_INFO](autofill_info) | [EE\_AUTOFILL](../message/ee_autofill) 메시지에서 사용됩니다. |
 | [BATCH\_GREP\_INFO](batch_grep_info) | [Editor\_BatchFindInFiles](../macro/editor_batchfindinfiles) 및<br>[Editor\_BatchReplaceInFiles](../macro/editor_batchreplaceinfiles) 인라인 함수( [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) 및 [EE\_REPLACE\_IN\_FILESW 메시지](../message/ee_replace_in_filesw))에서 사용됩니다. |
 | [BATCH\_INFO](batch_info) | [EE\_FIND\_REPLACE](../message/ee_find_replace) 메시지에서 사용됩니다. |
+| [CELL\_LOGICAL\_INFO](cell_logical_info) | [EE\_INFO](../message/ee_info) 메시지에서 사용됩니다. |
 | [CLIP\_INFO](clip_info) | [EE\_CLIP\_HISTORY](../message/ee_clip_history) 메시지에서 사용됩니다. |
 | [COLUMN\_INFO](column_info) | [SORT\_INFO 구조체](sort_info)에서 사용됩니다. |
 | [COLUMN\_STRUCT](column_struct) | [Editor\_SetColumn](../macro/editor_setcolumn) 인라인 함수( [EE\_SET\_COLUMN](../message/ee_set_column) 메시지)에서 사용됩니다. |
@@ -19,6 +20,7 @@
 | [EXEC\_PLUGIN\_INFO](exec_plugin_info) | [EE\_EXEC\_PLUGIN](../message/ee_exec_plugin) 메시지에서 사용됩니다. |
 | [EXTRACT\_FREQUENT\_INFO](extract_frequent_info) | [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 메시지에서 사용됩니다. |
 | [FAST\_VIEW\_DIFF\_PATH\_INFO](fast_view_diff_path_info) | [EE\_INFO](../message/ee_info) 메시지에서 사용됩니다. |
+| [FILE\_POS\_INFO](file_pos_info) | [EE\_INFO](../message/ee_info) 메시지에서 사용됩니다. |
 | [FILTER\_INFO](filter_info) | [EE\_FILTER](../message/ee_filter) 메시지에서 사용됩니다. |
 | [FILTER\_INFO\_EX](filter_info_ex) | [EE\_FILTER](../message/ee_filter) 및 [EE\_GET\_FILTER](../message/ee_get_filter) 메시지에서 사용됩니다. |
 | [FIND\_REGEX\_INFO](find_regex_info) | [Editor\_FindRegex](../macro/editor_findregex) 인라인 함수( [EE\_FIND\_REGEX](../message/ee_find_regex) 메시지)에서 사용됩니다. |
@@ -41,6 +43,7 @@
 | [OUTLINE\_ARRAY\_INFO](outline_array_info) | [Editor\_SetOutlineArray](../macro/editor_setoutlinearray) 인라인 함수( [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) 메시지)에서 사용됩니다. |
 | [POINT\_PTR](point_ptr) | 점의 위치를 지정하는 데 사용됩니다. 32비트 플러그 인에서 POINT\_PTR은 POINT 구조체와 같습니다. 64비트 플러그 인에서는 각 필드가 32비트 정수에서 64비트 정수로 확장됩니다. |
 | [PIVOT\_TABLE\_INFO](pivot_table_info) | [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 메시지에서 사용됩니다. |
+| [PROCESS\_INFO](process_info) | [Editor\_OutputProcess](../macro/editor_outputprocess) 인라인 함수( [EE\_OUTPUT\_PROCESS](../message/ee_output_process) 메시지)에서 사용됩니다. |
 | [QUERY\_STRING\_INFO](query_string_info) | [EE\_QUERY\_STRING\_EX](../message/ee_query_string_ex) 메시지에서 사용됩니다. |
 | [REARRANGE\_COLUMNS\_INFO](rearrange_columns_info) | [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) 메시지에서 사용됩니다. |
 | [REG\_QUERY\_VALUE\_INFO](reg_query_value_info) | [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 메시지에서 사용됩니다. |
@@ -51,6 +54,7 @@
 | [SORT\_INFO](sort_info) | [EE\_SORT](../message/ee_sort) 메시지에서 사용됩니다. |
 | [STRING\_BUF](string_buf) | [EE\_INFO](../message/ee_info) 메시지에서 사용됩니다. |
 | [SPLIT\_COLUMN\_INFO](split_column_info) | [EE\_SPLIT\_COLUMN](../message/ee_split_column) 메시지에서 사용됩니다. |
+| [SUM\_INFO](sum_info) | [EE\_INFO](../message/ee_info) 메시지에서 사용됩니다. |
 | [TEMP\_INFO](temp_info) | [EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지 및 [EVENT\_TEMP\_SAVING](../event/index) 이벤트에서 사용됩니다. |
 | [TIP\_INFO](tip_info) | [EE\_SHOW\_TIP](../message/ee_show_tip) 메시지에서 사용됩니다. |
 | [TOOLBAR\_INFO](toolbar_info) | [Editor\_ToolbarOpen](../macro/editor_toolbaropen) 인라인 함수( [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 메시지) 및 사용자 지정 도구 모음과 관련된 이벤트에서 사용됩니다. |
@@ -65,6 +69,7 @@ attr_info
 autofill_info
 batch_grep_info
 batch_info
+cell_logical_info
 clip_info
 column_info
 column_struct
@@ -77,6 +82,7 @@ edit_column_info
 exec_plugin_info
 extract_frequent_info
 fast_view_diff_path_info
+file_pos_info
 filter_info
 filter_info_ex
 find_regex_info
@@ -99,6 +105,7 @@ numbering_info
 outline_array_info
 pivot_table_info
 point_ptr
+process_info
 query_string_info
 rearrange_columns_info
 reg_query_value_info
@@ -109,6 +116,7 @@ size_ptr
 sort_info
 split_column_info
 string_buf
+sum_info
 temp_info
 tip_info
 toolbar_info

@@ -5,14 +5,14 @@
 ```cpp
 EE_FIND_REGEX
 wParam = 0;
-lParam = (LPARAM) (FIND_REGEX_INFO*) pFindRegexInfo;
+lParam = (LPARAM) (FIND_REGEX_INFO_EX*) pFindRegexInfo;
 ```
 
 ## 參數
 
 `pFindRegexInfo`
 
-Pointer to the [FIND\_REGEX\_INFO structure](../structure/find_regex_info).
+指針指向 [FIND\_REGEX\_INFO\_EX 結構](../structure/find_regex_info_ex) 或 [FIND\_REGEX\_INFO 結構](../structure/find_regex_info)。
 
 ## 返回值
 

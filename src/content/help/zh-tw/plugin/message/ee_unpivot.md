@@ -4,7 +4,7 @@
 
 ```cpp
 EE_UNPIVOT
-wParam = (WPARAM)(UNPIVOT*)pInfo;
+wParam = (WPARAM)(UNPIVOT_INFO*)pInfo;
 lParam = 0;
 ```
 
@@ -12,7 +12,7 @@ lParam = 0;
 
 `pInfo`
 
-指定指針指向 [UNPIVOT\_INFO](../structure/pivot_table_info) 結構。
+指定指針指向 [UNPIVOT\_INFO](../structure/unpivot_info) 結構。
 
 ## 返回值
 

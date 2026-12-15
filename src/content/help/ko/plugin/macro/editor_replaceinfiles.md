@@ -3,7 +3,7 @@
 지정한 위치의 여러 파일에서 유니코드 문자열을 바꿉니다. 이 인라인 함수를 사용하거나 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
+BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
 
 ## 매개 변수

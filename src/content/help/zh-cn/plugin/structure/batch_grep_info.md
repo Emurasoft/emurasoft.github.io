@@ -62,26 +62,18 @@ typedef struct _BATCH_GREP_INFO {
 
 返回时，此字段将接收所有搜索的文件中匹配字符串出现的总数。如果不用于替换文件，则返回值为所有搜索的文件中包含匹配字符串的行总数。
 
-`pszFind`
-
-指定要搜索的字符串。
-
-`pszReplace`
-
-在文件中替换时，指定要替换的字符串。
-
 `pszPath`
 
 指定要搜索的路径。它可以包括通配符，例如 \\* 和 ?。
 
 `pszBackupPath`
 
-当在文件中替换时，指定备份文件夹，如果 `nFlags`
+当在文件中替换时，指定备份文件夹，如果 `nBatchFlags`
 包括 FLAG\_REPLACE\_BACKUP。
 
 `pszFilesToIgnore`
 
-如果 `nFlags` 包括 FLAG\_FIND\_IGNORE\_FILES，则指定要忽略的文件或文件夹名称。它可以包括通配符，例如 \* 和 ?。要指定多个文件，用分号 (;) 来隔开文件。
+如果 `nBatchFlags` 包括 FLAG\_FIND\_IGNORE\_FILES，则指定要忽略的文件或文件夹名称。它可以包括通配符，例如 \* 和 ?。要指定多个文件，用分号 (;) 来隔开文件。
 
 `nCP`
 

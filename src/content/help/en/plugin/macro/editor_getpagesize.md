@@ -5,7 +5,7 @@ Retrieves a page size. You can use this inline function or explicitly send the
 message.
 
 ```cpp
-Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
+void Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
 ```
 
 ## Parameters

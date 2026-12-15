@@ -26,6 +26,7 @@ typedef struct _COLUMN_INFO {
 | SORT\_DATE | 排序日期和時間。 |
 | SORT\_LENGTH | 按文字長度排序。 |
 | SORT\_NUM | 排序數字。 |
+| SORT\_OCCURRENCE | 按出現次數排序。 |
 | SORT\_TEXT | 按字母順序排序文字。 |
 | SORT\_WORDS | 按字數排序文字。 |
 

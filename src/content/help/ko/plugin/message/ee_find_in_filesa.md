@@ -5,7 +5,7 @@
 ```cpp
 EE_FIND_IN_FILESA
 wParam = 0;
-lParam = (LPARAM) (GREP_INFOA) pGrepInfo;
+lParam = (LPARAM) (GREP_INFOA*) pGrepInfo;
 ```
 
 ## 매개 변수

@@ -5,9 +5,9 @@ character. (3) It can also count the total widths of the specified string. You c
 [EE\_IS\_CHAR\_HALF\_OR\_FULL](../message/ee_is_char_half_or_full) message.
 
 ```cpp
-(1) Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
-(2) Editor_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
-(3) Editor_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT_PTR cchStr )
+(1) int Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
+(2) int Editor_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
+(3) INT_PTR Editor_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT_PTR cchStr );
 ```
 
 ## Parameters

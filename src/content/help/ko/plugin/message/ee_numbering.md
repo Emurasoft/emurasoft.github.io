@@ -10,13 +10,13 @@ lParam = 0;
 
 ## 매개 변수
 
-`pUNI`
+`pNI`
 
-[NUMBERING\_INFO 구조체](../structure/numbering_info)에 대한 포인터를 지정합니다.
+[NUMBERING\_INFO 구조체](../structure/numbering_info)에 대한 포인터를 지정합니다. `cbSize` 멤버는 sizeof(NUMBERING\_INFO)여야 하며, 그렇지 않으면 메시지는 아무 작업도 하지 않고 0을 반환합니다.
 
 ## 반환 값
 
-성공하면 반환 값은 0입니다.
+반환 값은 HRESULT입니다. 메시지가 성공하면 S\_OK (0)이고, 실패하면 오류 값입니다.
 
 ## 버전
 

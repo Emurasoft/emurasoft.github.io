@@ -14,6 +14,10 @@ typedef struct _FIND_REGEX_INFO_EX {
 	LPCWSTR pszReplace;
 	LPWSTR pszResult;
 	UINT cchResult;
+	LPCWSTR pszStartAt;
+	UINT nBackRefResult;
+	UINT nBackRefBuf;
+	BACK_REF BackRef[MAX_BACK_REF];
 } FIND_REGEX_INFO_EX;
 ```
 
@@ -83,7 +87,16 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `BackRef`
 
-\[out\] 返回向后引用。例如，BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>.
+\[out\] 返回向后引用。例如，BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>。每个元素是一个 BACK\_REF 结构。
+
+```cpp
+typedef struct _BACK_REF {
+	UINT cchBegin;
+	UINT cchEnd;
+} BACK_REF;
+```
+
+`cchBegin` 是向后引用的开始处相对于 `pszText` 开头的偏移量 (以字符为单位)，`cchEnd` 是其结尾处的偏移量。
 
 ## 版本
 

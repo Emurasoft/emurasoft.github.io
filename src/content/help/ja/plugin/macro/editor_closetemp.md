@@ -3,7 +3,7 @@
 一時テキストを閉じます。このインライン関数を使うか、または [EE\_EDIT\_TEMP](../message/ee_edit_temp) メッセージを直接送ることができます。
 
 ```cpp
-Editor_CloseTemp( HWND hwnd, UINT nEditID );
+UINT Editor_CloseTemp( HWND hwnd, UINT nEditID );
 ```
 
 ## パラメーター

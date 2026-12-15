@@ -6,7 +6,7 @@
 
 ```cpp
 EE_SET_SEL_LENGTH
-wParam = (WPARAM) (UINT) nLen;
+wParam = (WPARAM) (UINT_PTR) nLen;
 lParam = 0;
 ```
 

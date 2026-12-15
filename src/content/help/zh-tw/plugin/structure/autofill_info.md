@@ -46,8 +46,9 @@ typedef struct _AUTOFILL_INFO {
 | FLAG\_FILL\_COPY | 將源範圍中的值複製到目標範圍，必要時重複。 |
 | FLAG\_FILL\_SERIES | 將源範圍中的值作為一數列延伸到目標範圍。 |
 | FLAG\_FILL\_FLASH | 執行快速填入操作，即根據檢測到的模式將源範圍內的值延伸到目標範圍。該標志僅適用於垂直方向。 |
-| FLAG\_FILL\_DONT\_OVERWRITE | 自動填滿操作不會覆寫目標範圍中的現有儲存格。不能與 eeFlashFill 結合使用。 |
-| FLAG\_FILL\_REPEAT | 自動填滿操作將在非空儲存格上重複顯示新的值。不能與 eeFlashFill 結合使用。 |
+| FLAG\_FILL\_DONT\_OVERWRITE | 自動填滿操作不會覆寫目標範圍中的現有儲存格。不能與 FLAG\_FILL\_FLASH 結合使用。 |
+| FLAG\_FILL\_REPEAT | 自動填滿操作將在非空儲存格上重複顯示新的值。不能與 FLAG\_FILL\_FLASH 結合使用。 |
+| FLAG\_FILL\_EXPAND\_SELECTION | 自動填滿操作後選取目標儲存格。 |
 
 `nIncrement`
 

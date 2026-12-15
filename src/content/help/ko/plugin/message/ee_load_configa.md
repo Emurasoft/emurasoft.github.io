@@ -16,4 +16,4 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 ## 반환 값
 
-반환 값은 사용되지 않습니다.
+구성이 존재하고 다시 로드되면 TRUE를 반환하고, 구성이 존재하지 않으면 FALSE를 반환합니다.

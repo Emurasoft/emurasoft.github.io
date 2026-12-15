@@ -1,9 +1,9 @@
 # Editor\_AutoFill
 
-对 CSV 文档执行自动填充或快速填充操作。你能直接用该内联函数或明确地发送 [EE\_AUTOFILL](../message/ee_add_ref) 消息。
+对 CSV 文档执行自动填充或快速填充操作。你能直接用该内联函数或明确地发送 [EE\_AUTOFILL](../message/ee_autofill) 消息。
 
 ```cpp
-Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
+HRESULT Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
 ```
 
 ## 参数
@@ -12,13 +12,13 @@ Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-`hInstance`
+`pInfo`
 
 指针指向 [AUTOFILL\_INFO](../structure/autofill_info) 结构。
 
 ## 返回值
 
-如果消息成功，则返回值可以是以下值的组合。返回值 0 意味着消息无法检测到模式以完成自动填充或快速填充操作。负值表示消息失败。
+如果消息成功，则返回值可以是以下值的组合。返回值 0 意味着消息无法检测到模式以完成自动填充或快速填充操作。负值表示消息失败。如果文档不处于单元格选择模式，返回值是 E\_FAIL。
 
 |     |     |
 | --- | --- |

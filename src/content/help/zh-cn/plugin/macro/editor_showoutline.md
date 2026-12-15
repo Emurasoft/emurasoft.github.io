@@ -3,7 +3,7 @@
 显示或隐藏大纲。你能直接用该内联函数或明确地发送 [EE\_SHOW\_OUTLINE](../message/ee_show_outline) 消息。
 
 ```cpp
-Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
+void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 ```
 
 ## 参数

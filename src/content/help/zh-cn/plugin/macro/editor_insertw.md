@@ -5,7 +5,7 @@
 消息。
 
 ```cpp
-Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+void Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## 参数
@@ -20,7 +20,7 @@ Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 
 `bKeepDestReturnType`
 
-指定保持目标换行方式（仅 CR，仅 ＬＦ 或 CR 以及 LF）。当该参数被省略时，EmEditor 会保持在 szString 参数中指定的换行方式。
+指定保持目标换行方式（仅 CR，仅 LF 或 CR 以及 LF）。当该参数被省略时，EmEditor 会保持在 szString 参数中指定的换行方式。
 
 ## 返回值
 

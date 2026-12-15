@@ -3,7 +3,7 @@
 지정한 부분의 텍스트 색, 배경색 및 스타일을 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_COLOR](../message/ee_get_color) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORREF* pclrBack, int* pnAttr );
+BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORREF* pclrBack, int* pnAttr );
 ```
 
 ## 매개 변수

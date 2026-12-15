@@ -26,7 +26,7 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 `nFlags`
 
-指定下列值的组合。
+指定 PIVOT\_TYPE\_\* 值之一，可以与 PIVOT\_FLAG\_\* 值组合。
 
 |     |     |
 | --- | --- |
@@ -49,6 +49,7 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 | NORM\_IGNORENONSPACE | 忽略非空格字符。 |
 | NORM\_IGNORESYMBOLS | 忽略符号。 |
 | NORM\_IGNOREWIDTH | 忽略半角和全角字符之间的差异。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此标志，则按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 使用更快的二进制排序算法进行排序，该算法忽略区域设置信息。 |
 | SORT\_DATE | 对日期和时间进行排序。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母顺序排序，数字也按数字排序。 |

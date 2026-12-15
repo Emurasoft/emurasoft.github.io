@@ -16,7 +16,9 @@ lParam = 0;
 
 ## 返回值
 
-如果 UNICODE\_NAME\_INFO 结构的 `cchBuf` 字段是零，那返回值则是用字符数表示的一个会接收文本的缓冲区的必需大小。
+如果 UNICODE\_NAME\_INFO 结构的 `cchBuf` 字段是零，那返回值则是用字符数表示的一个会接收文本的缓冲区的必需大小。否则，返回值是复制到缓冲区的字符数，不包括终止空字符。
+
+如果 `cbSize` 字段不是 `sizeof(UNICODE_NAME_INFO)`，或者 `pstrSrc` 字段为 NULL，返回值是 0。
 
 ## 版本
 

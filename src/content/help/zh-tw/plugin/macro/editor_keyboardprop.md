@@ -3,7 +3,7 @@
 顯示指定命令 ID 和組態的鍵盤屬性。您能直接用該內嵌函式或明確地發送 [EE\_KEYBOARD\_PROP](../message/ee_keyboard_prop) 消息。
 
 ```cpp
-Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+BOOL Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 ```
 
 ## 參數
@@ -22,4 +22,4 @@ Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 
 ## 返回值
 
-如果使用者在組態屬性上選擇 OK，返回值是 TRUE。如果使用者選擇 Cancel，返回值是 FALSE。
+如果使用者在鍵盤屬性上選擇 OK，返回值是 TRUE。如果使用者選擇 Cancel，返回值是 FALSE。

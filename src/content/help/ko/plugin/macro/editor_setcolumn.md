@@ -3,7 +3,7 @@
 텍스트의 열을 설정합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_COLUMN](../message/ee_set_column) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
+HRESULT Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 ```
 
 ## 매개 변수
@@ -12,7 +12,7 @@ Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 
 EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
-`pSetLineInfo`
+`pColumnStruct`
 
 [COLUMN\_STRUCT](../structure/column_struct) 구조체에 대한 포인터입니다.
 

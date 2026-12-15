@@ -1,6 +1,6 @@
 # EE\_SET\_CARET\_POS
 
-커서 위치를 이동하고 필요에 따라 선택 영역을 확장합니다. 이 메시지를 명시적으로 보내거나 [Editor\_SetCaretPos](../macro/editor_setcaretpos) inline function or the [Editor\_SetCaretPosEx](../macro/editor_setcaretposex) 인라인 함수를 사용할 수 있습니다.
+커서 위치를 이동하고 필요에 따라 선택 영역을 확장합니다. 이 메시지를 명시적으로 보내거나 [Editor\_SetCaretPos](../macro/editor_setcaretpos) 인라인 함수 또는 [Editor\_SetCaretPosEx](../macro/editor_setcaretposex) 인라인 함수를 사용할 수 있습니다.
 
 ```cpp
 EE_SET_CARET_POS
@@ -19,10 +19,12 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_VIEW | 표시 좌표 |
 | POS\_LOGICAL\_A | 논리 좌표(더블바이트 문자를 2로 계산) |
 | POS\_LOGICAL\_W | 논리 좌표(더블바이트 문자를 1로 계산) |
-| POS\_CELL | CSV 셀 단위 |
+| POS\_CELL\_LOGICAL | CSV 셀 단위(논리 좌표) |
+| POS\_CELL\_VIEW | CSV 셀 단위(표시 좌표) |
 | POS\_SCROLL\_DONT\_CARE | 커서 위치가 스크롤이 최소가 되는 위치가 됩니다. |
 | POS\_SCROLL\_CENTER | 커서 위치가 창의 가운데 근처가 됩니다. |
 | POS\_SCROLL\_TOP | 커서 위치가 창의 맨 위가 됩니다. |
+| POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER 또는 POS\_SCROLL\_TOP과 함께 사용합니다. 새 커서 위치가 이미 보이는 경우에도 스크롤합니다. |
 
 `bExtend`
 
@@ -34,7 +36,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 반환 값
 
-반환 값은 사용되지 않습니다.
+성공하면 `S_OK`를 반환합니다. 지정한 위치가 올바르지 않으면 `E_INVALIDARG`를 반환합니다.
 
 ## 버전
 

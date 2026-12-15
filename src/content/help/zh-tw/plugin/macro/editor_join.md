@@ -3,14 +3,14 @@
 按指定索引鍵資料欄,用一個與 JOIN 操作類似的方法合併兩個 CSV 文檔,并創建一個新文檔。您可以用該內嵌函式或直接發送 [EE\_JOIN](../message/ee_join) 消息。
 
 ```cpp
-Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, LPCWSTR pszDocument2, LPCWSTR pszColumn2, LPCWSTR pszSelect, int* piDocument3 );
+int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, LPCWSTR pszDocument2, LPCWSTR pszColumn2, LPCWSTR pszSelect, LPCWSTR pszSeparator, int nLimit, int* piDocument3 );
 ```
 
 ## 參數
 
 `hwnd`
 
-指定 EmEditor 視圖或方塊架的視窗控制代碼。
+指定 EmEditor 視圖或框架的視窗控制代碼。
 
 `nFlags`
 
@@ -53,6 +53,14 @@ Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, L
 `pszSelect`
 
 指定字串來選擇要包括在輸出文檔中的欄。例如，"file1.csv>column1,file2.csv>column2"。
+
+`pszSeparator`
+
+指定分割儲存格時作為分隔符號的字串。除非指定了 JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 或 JOIN\_FLAG\_MATCH\_SPLIT\_ONE，否則會忽略此參數。
+
+`nLimit`
+
+指定每個儲存格的最大分割數。如果指定 0，則不限制分割數。除非指定了 JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 或 JOIN\_FLAG\_MATCH\_SPLIT\_ONE，否則會忽略此參數。
 
 `piDocument3`
 

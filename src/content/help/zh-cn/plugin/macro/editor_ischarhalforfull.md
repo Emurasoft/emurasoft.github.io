@@ -4,9 +4,9 @@
 [EE\_IS\_CHAR\_HALF\_OR\_FULL](../message/ee_is_char_half_or_full) 消息。
 
 ```cpp
-(1) Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
-(2) Editor_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
-(3) Editor_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT_PTR cchStr )
+(1) int Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
+(2) int Editor_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
+(3) INT_PTR Editor_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT_PTR cchStr );
 ```
 
 ## 参数

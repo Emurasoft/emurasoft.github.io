@@ -82,6 +82,7 @@
 | [Editor\_GetTextW](editor_gettextw) | 檢索文件文字。 |
 | [Editor\_GetUnicodeName](editor_getunicodename) | 檢索指定字元或字串的 Unicode 名。 |
 | [Editor\_GetVersion](editor_getversion) | 返回版本號。 |
+| [Editor\_GetVersionEx](editor_getversion) | 返回版本號和產品類型。 |
 | [Editor\_GetWord](editor_getword) | 檢索游標位置處的一個單字。 |
 | [Editor\_Help](editor_help) | 顯示說明中的指定頁面。 |
 | [Editor\_Info](editor_info) | 檢索或設置用於 EmEditor 的信息參數之一的值。 |
@@ -107,6 +108,7 @@
 | [Editor\_MatchRegex](editor_matchregex) | 決定一個字串是否與一個指定的規則運算式相符合。 |
 | [Editor\_Numbering](editor_numbering) | 在游標位置或垂直選擇處，插入編號。 |
 | [Editor\_OutputDir](editor_outputdir) | 為輸出列設置目前的目錄。 |
+| [Editor\_OutputProcess](editor_outputprocess) | 執行一個程式並將其輸出重新導向到輸出列。 |
 | [Editor\_OutputString](editor_outputstring) | 追加一個字串到輸出列中。 |
 | [Editor\_OverwriteA](editor_overwritea) | 通過在目前的游標位置處覆寫已存在的字串插入一個 ANSI 字串。 |
 | [Editor\_OverwriteW](editor_overwritew) | 通過在目前的游標位置處覆寫已存在的字串插入一個 Unicode 字串。 |
@@ -271,6 +273,7 @@ editor_manageduplicates
 editor_matchregex
 editor_numbering
 editor_outputdir
+editor_outputprocess
 editor_outputstring
 editor_overwritea
 editor_overwritew

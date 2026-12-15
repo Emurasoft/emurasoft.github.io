@@ -50,9 +50,9 @@ sizeof( BATCH\_INFO )를 지정합니다.
 | FLAG\_REPLACE\_ALL | 일치하는 항목을 모두 바꿉니다. |
 | FLAG\_REPLACE\_SEL\_ONLY | FLAG\_REPLACE\_ALL과 함께 지정하면 선택 영역에서만 바꿉니다. |
 
-`nCount`
+`nTotalCount`
 
-\[out\] nBatchFlags에 FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER 또는 FLAG\_REPLACE\_ALL이 포함되어 있으면 일치 횟수를 반환합니다.
+\[out\] nBatchFlags에 FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER 또는 FLAG\_REPLACE\_ALL이 포함되어 있으면 총 일치 횟수를 반환합니다.
 
 ## 버전
 

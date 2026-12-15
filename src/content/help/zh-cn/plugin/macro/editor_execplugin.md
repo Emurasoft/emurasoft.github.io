@@ -18,7 +18,7 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 `nFlags`
 
-指定一个下列值的组合。PLUGIN\_FLAG\_EXEC\_COMMAND，PLUGIN\_FLAG\_USER\_MSG，和 PLUGIN\_FLAG\_QUERY\_STATUS 一定要专门指定。
+指定一个下列值的组合。PLUGIN\_FLAG\_EXEC\_COMMAND，PLUGIN\_FLAG\_USER\_MSG，和 PLUGIN\_FLAG\_QUERY\_STATUS 必须互斥地指定。
 
 |     |     |
 | --- | --- |

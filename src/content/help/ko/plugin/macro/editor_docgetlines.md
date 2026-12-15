@@ -3,8 +3,8 @@
 지정한 문서의 줄 수를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_LINES](../message/ee_get_lines) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetLines( HWND hwnd, int iDoc, int nLogical );
-Editor_GetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
+UINT_PTR Editor_DocGetLines( HWND hwnd, int iDoc, int nLogical );
+UINT_PTR Editor_DocGetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
 ```
 
 ## 매개 변수

@@ -3,7 +3,7 @@
 变更选区的开始和结束位置。你能直接用该内联函数或明确地发送 [EE\_SET\_SEL\_VIEW](../message/ee_set_sel_view) 消息。
 
 ```cpp
-Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd );
+void Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd );
 ```
 
 ## 参数

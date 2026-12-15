@@ -4,7 +4,7 @@
 [EE\_INFO\_EX 消息](../message/ee_info_ex)。
 
 ```cpp
-Editor_DocInfoEx( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
+LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 ```
 
 ## 參數

@@ -3,7 +3,7 @@
 지정한 줄의 ANSI 텍스트를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_LINEA](../message/ee_get_linea) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString );
+UINT_PTR Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString );
 ```
 
 ## 매개 변수

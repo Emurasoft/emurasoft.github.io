@@ -3,7 +3,7 @@
 移動，複製，刪除，或合併目前的 CSV 文檔中的指定欄。你能直接用該內嵌函式或明確地發送 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 消息。
 
 ```cpp
-HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPWSTR pszLocale = NULL  );
+HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## 參數
@@ -18,19 +18,19 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 | 值 | 含義 |
 | --- | --- |
-| COLUMN\_MOVE | 把從 `iColumn1` 到 `iColumn2` 的欄移動到 `iColumnTo` 的欄之前。 |
-| COLUMN\_COPY | 把從 `iColumn1` 到 `iColumn2` 的欄複製到 `iColumnTo` 的欄之前。 |
-| COLUMN\_CONCAT | 串連從 `iColumn1` 到 `iColumn2` 的欄，可以選擇使用 `pszInsert` 作為分隔符。 |
-| COLUMN\_COALESCE | 用第一個非空置把從 `iColumn1` 到 `iColumn2` 的欄合併為一欄。 |
-| COLUMN\_DELETE | 刪除從 `iColumn1` 到 `iColumn2` 的欄。 |
-| COLUMN\_SELECT | 選取從 `iColumn1` 到 `iColumn2` 的欄。 |
-| COLUMN\_SELECT\_NO\_HEADINGS | 選取從 `iColumn1` 到 `iColumn2` 的欄，排除標題。 |
+| COLUMN\_MOVE | 把從 `iColumnFrom1` 到 `iColumnFrom2` 的欄移動到 `iColumnTo` 的欄之前。 |
+| COLUMN\_COPY | 把從 `iColumnFrom1` 到 `iColumnFrom2` 的欄複製到 `iColumnTo` 的欄之前。 |
+| COLUMN\_CONCAT | 串連從 `iColumnFrom1` 到 `iColumnFrom2` 的欄，可以選擇使用 `pszInsert` 作為分隔符。 |
+| COLUMN\_COALESCE | 用第一個非空置把從 `iColumnFrom1` 到 `iColumnFrom2` 的欄合併為一欄。 |
+| COLUMN\_DELETE | 刪除從 `iColumnFrom1` 到 `iColumnFrom2` 的欄。 |
+| COLUMN\_SELECT | 選取從 `iColumnFrom1` 到 `iColumnFrom2` 的欄。 |
+| COLUMN\_SELECT\_NO\_HEADINGS | 選取從 `iColumnFrom1` 到 `iColumnFrom2` 的欄，排除標題。 |
 
-`iColumn1`
+`iColumnFrom1`
 
-指定要應用此消息的第一欄。
+指定要應用此消息的第一欄。此函數的欄索引從 1 開始。
 
-`iColumn2`
+`iColumnFrom2`
 
 指定要應用此消息的最後一欄。
 

@@ -3,7 +3,7 @@
 顯示或隱藏大綱。您能直接用該內嵌函式或明確地發送 [EE\_SHOW\_OUTLINE](../message/ee_show_outline) 消息。
 
 ```cpp
-Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
+void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 ```
 
 ## 參數

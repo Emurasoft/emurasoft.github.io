@@ -5,7 +5,7 @@
 
 ```cpp
 EE_INSERT_FILEA
-wParam = (WPARAM) (LOAD_FILE_INFO*) pLoadFileInfo;
+wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
 lParam = (LPARAM) (LPCSTR) szFileName;
 ```
 
@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCSTR) szFileName;
 
 `pLoadFileInfo`
 
-指針指向一個 [LOAD\_FILE\_INFO](../structure/load_file_info) 結構。如果該參數為空，EE\_INSERT\_FILEA 會通過屬性中預設的方式打開一個檔案。
+指針指向一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空，EE\_INSERT\_FILEA 會通過屬性中預設的方式打開一個檔案。
 
 `szFileName`
 

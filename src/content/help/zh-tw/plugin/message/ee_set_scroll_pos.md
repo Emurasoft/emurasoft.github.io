@@ -16,7 +16,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `pptPos`
 
-指針指向一個指定滾動欄位置的 [POINT\_PTR 結構](../structure/point_ptr)。光標位置將不會被改變。
+指針指向一個指定滾動欄位置的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 ## 返回值
 

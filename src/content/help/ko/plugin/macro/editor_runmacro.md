@@ -3,7 +3,7 @@
 매크로를 실행합니다. 이 인라인 함수를 사용하거나 [EE\_RUN\_MACRO](../message/ee_run_macro) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszMacroFile_, LPCWSTR _pszText_, const POINT_PTR* _pptOrgPos_, POINT_PTR* _pptCodePos_, POINT_PTR* _pptErrorPos_, HGLOBAL* _phstrResult_ );
+HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR pszMacroFile, LPCWSTR pszText, const POINT_PTR* pptOrgPos, const POINT_PTR* pptCodePos, POINT_PTR* pptErrorPos, HGLOBAL* phstrResult );
 ```
 
 ## 매개 변수
@@ -14,16 +14,17 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `nFlags`
 
-다음 값 중 하나를 지정합니다.
+다음 값 중 하나를 지정하며, MACRO\_SYNC\_ONLY와 조합할 수 있습니다.
 
 |     |     |
 | --- | --- |
 | RUN\_FILE | pszMacroFile 매개 변수가 유효합니다. |
 | RUN\_TEXT | pszText 매개 변수가 유효합니다. |
+| MACRO\_SYNC\_ONLY | 매크로를 동기적으로 실행합니다. |
 
 `nDefMacroLang`
 
-다음 값의 조합을 지정합니다.
+다음 값 중 하나를 지정합니다.
 
 |     |     |
 | --- | --- |
@@ -31,7 +32,6 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | MACRO\_LANG\_V8 | 매크로가 V8입니다. |
 | MACRO\_LANG\_VBSCRIPT | 매크로가 VBScript입니다. |
 | MACRO\_LANG\_UNKNOWN | 매크로 언어를 알 수 없습니다. |
-| MACRO\_SYNC\_ONLY | 매크로를 동기적으로 실행합니다. |
 
 `pszMacroFile`
 

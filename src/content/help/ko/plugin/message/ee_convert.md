@@ -1,6 +1,6 @@
 # EE\_CONVERT
 
-문자를 변환합니다. 이 메시지를 명시적으로 보내거나 [Editor\_Convert](../macro/editor_convert) 인라인 함수를 사용할 수 있습니다.
+문자를 변환합니다. 이 메시지를 명시적으로 보낼 수 있습니다. [Editor\_Convert](../macro/editor_convert) 인라인 함수는 대신 [EE\_CONVERT\_EX](ee_convert_ex) 메시지를 보냅니다.
 
 ```cpp
 EE_CONVERT
@@ -24,6 +24,32 @@ lParam = (LPARAM) (LPCWSTR) szChars;
 | FLAG\_MAKE\_LOWER\_L | 소문자로 변환합니다(로캘 종속). |
 | FLAG\_MAKE\_UPPER\_L | 대문자로 변환합니다(로캘 종속). |
 | FLAG\_CAPITALIZE\_L | 각 단어의 첫 글자를 대문자로 변환합니다(로캘 종속). |
+| FLAG\_NORM\_FORM\_C | 정규화 형식 C(NFC)로 정규화합니다. |
+| FLAG\_NORM\_FORM\_D | 정규화 형식 D(NFD)로 정규화합니다. |
+| FLAG\_NORM\_FORM\_KC | 정규화 형식 KC(NFKC)로 정규화합니다. |
+| FLAG\_NORM\_FORM\_KD | 정규화 형식 KD(NFKD)로 정규화합니다. |
+| FLAG\_TRIM\_RIGHT | 줄 끝의 공백을 삭제합니다. |
+| FLAG\_TRIM\_LEFT | 줄 앞의 공백을 삭제합니다. |
+| FLAG\_INDENT | 줄을 들여씁니다. |
+| FLAG\_UNINDENT | 줄을 내어씁니다. |
+| FLAG\_ENCODE\_HTML\_CHAR\_REF | HTML 문자 참조로 인코딩합니다. |
+| FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | HTML 문자 엔터티 참조로 인코딩합니다. |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | HTML 문자 참조를 디코딩합니다. |
+| FLAG\_ENCODE\_UCN | 유니버설 문자 이름으로 인코딩합니다. |
+| FLAG\_DECODE\_UCN | 유니버설 문자 이름을 디코딩합니다. |
+| FLAG\_ENCODE\_PERCENT | 퍼센트 인코딩으로 인코딩합니다. |
+| FLAG\_ENCODE\_PERCENT\_UTF8 | 퍼센트 인코딩(UTF-8)으로 인코딩합니다. |
+| FLAG\_DECODE\_PERCENT | 퍼센트 인코딩을 디코딩합니다. |
+| FLAG\_DECODE\_PERCENT\_UTF8 | 퍼센트 인코딩(UTF-8)을 디코딩합니다. |
+| FLAG\_ENCODE\_BASE64 | Base64로 인코딩합니다. |
+| FLAG\_ENCODE\_BASE64\_UTF8 | Base64(UTF-8)로 인코딩합니다. |
+| FLAG\_DECODE\_BASE64 | Base64를 디코딩합니다. |
+| FLAG\_DECODE\_BASE64\_UTF8 | Base64(UTF-8)를 디코딩합니다. |
+| FLAG\_DECODE\_MIME\_BASE64 | MIME Base64를 디코딩합니다. |
+| FLAG\_MARKDOWN\_TO\_HTML | Markdown을 HTML로 변환합니다. |
+| FLAG\_HTML\_TO\_MARKDOWN | HTML을 Markdown으로 변환합니다. |
+| FLAG\_MARKDOWN\_TO\_TEXT | Markdown을 일반 텍스트로 변환합니다. |
+| FLAG\_HTML\_TO\_TEXT | HTML을 일반 텍스트로 변환합니다. |
 | FLAG\_CONVERT\_SELECT\_ALL | 전체 텍스트를 변환합니다. 이 플래그를 설정하지 않으면 EE\_CONVERT는 선택 영역의 문자만 변환합니다. |
 | FLAG\_CONVERT\_KATA | 가타카나를 변환합니다. |
 | FLAG\_CONVERT\_ALPHANUMERIC | 영문자와 숫자를 변환합니다. |

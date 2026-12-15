@@ -1,7 +1,7 @@
 # EE\_CONVERT
 
-转换字符。你能明确地发送该消息或用
-[Editor\_Convert](../macro/editor_convert) 内联函数。
+转换字符。你能明确地发送该消息。
+[Editor\_Convert](../macro/editor_convert) 内联函数发送的是 [EE\_CONVERT\_EX](ee_convert_ex) 消息。
 
 ```cpp
 EE_CONVERT
@@ -25,6 +25,32 @@ lParam = (LPARAM) (LPCWSTR) szChars;
 | FLAG\_MAKE\_LOWER\_L | 转换为小写字符（与区域设置相关）。 |
 | FLAG\_MAKE\_UPPER\_L | 转换为大写字符（与区域设置相关）。 |
 | FLAG\_CAPITALIZE\_L | 将每个单词的首字母大写（与区域设置相关）。 |
+| FLAG\_NORM\_FORM\_C | 规范化为规范化形式 C。 |
+| FLAG\_NORM\_FORM\_D | 规范化为规范化形式 D。 |
+| FLAG\_NORM\_FORM\_KC | 规范化为规范化形式 KC。 |
+| FLAG\_NORM\_FORM\_KD | 规范化为规范化形式 KD。 |
+| FLAG\_TRIM\_RIGHT | 删除行尾的空白。 |
+| FLAG\_TRIM\_LEFT | 删除行首的空白。 |
+| FLAG\_INDENT | 缩进行。 |
+| FLAG\_UNINDENT | 取消缩进行。 |
+| FLAG\_ENCODE\_HTML\_CHAR\_REF | 编码为 HTML 字符引用。 |
+| FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | 编码为 HTML 字符实体引用。 |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | 解码 HTML 字符引用。 |
+| FLAG\_ENCODE\_UCN | 编码为通用字符名称 (UCN)。 |
+| FLAG\_DECODE\_UCN | 解码通用字符名称 (UCN)。 |
+| FLAG\_ENCODE\_PERCENT | 用百分号编码进行编码。 |
+| FLAG\_ENCODE\_PERCENT\_UTF8 | 用百分号编码进行编码 (UTF-8)。 |
+| FLAG\_DECODE\_PERCENT | 解码百分号编码。 |
+| FLAG\_DECODE\_PERCENT\_UTF8 | 解码百分号编码 (UTF-8)。 |
+| FLAG\_ENCODE\_BASE64 | 用 Base64 进行编码。 |
+| FLAG\_ENCODE\_BASE64\_UTF8 | 用 Base64 进行编码 (UTF-8)。 |
+| FLAG\_DECODE\_BASE64 | 解码 Base64。 |
+| FLAG\_DECODE\_BASE64\_UTF8 | 解码 Base64 (UTF-8)。 |
+| FLAG\_DECODE\_MIME\_BASE64 | 解码 MIME Base64。 |
+| FLAG\_MARKDOWN\_TO\_HTML | 将 Markdown 转换为 HTML。 |
+| FLAG\_HTML\_TO\_MARKDOWN | 将 HTML 转换为 Markdown。 |
+| FLAG\_MARKDOWN\_TO\_TEXT | 将 Markdown 转换为纯文本。 |
+| FLAG\_HTML\_TO\_TEXT | 将 HTML 转换为纯文本。 |
 | FLAG\_CONVERT\_SELECT\_ALL | 转换整个文本。如果没有设置该标志，EE\_CONVERT 仅转换选区内的字符。 |
 | FLAG\_CONVERT\_KATA | 转换片假名。 |
 | FLAG\_CONVERT\_ALPHANUMERIC | 转换字母和数字字符。 |

@@ -1,6 +1,6 @@
 # EE\_GET\_FILTER
 
-检索当前文档的筛选字符串及设定。你能明确地发送该消息或用 [Editor\_GetFilter](../macro/editor_filter) 内联函数。
+检索当前文档的筛选字符串及设定。你能明确地发送该消息或用 [Editor\_GetFilter](../macro/editor_getfilter) 内联函数。
 
 ```cpp
 EE_GET_FILTER
@@ -12,7 +12,7 @@ lParam = (LPARAM)(int)iFilter;
 
 `pFilterInfo`
 
-指针指向 [FILTER\_INFO\_EX](../structure/filter_info_ex) 结构。
+指针指向 [FILTER\_INFO\_EX](../structure/filter_info_ex) 结构。必须将 `cbSize` 成员设置为 `sizeof(FILTER_INFO_EX)`。
 
 `iFilter`
 
@@ -20,7 +20,7 @@ lParam = (LPARAM)(int)iFilter;
 
 ## 返回值
 
-如果 iFilter 是 0 或更大的数字并且消息成功，返回值为 TRUE。如果 iFilter 是 -1，返回值是筛选器的数目。
+如果 iFilter 是 0 或更大的数字并且消息成功，返回值为 TRUE。如果 iFilter 是 -1，返回值是筛选器的数目。如果 `cbSize` 成员无效或筛选工具栏尚未创建，返回值是 0。
 
 ## 版本
 

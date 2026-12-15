@@ -17,11 +17,11 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 `pszUninstallCommand`
 
-指定要运行的指令当返回值是 UNINSTALL\_RUN\_COMMAND 时。
+指针指向一个 MAX\_PATH 个字符的缓冲区，该缓冲区接收当返回值是 UNINSTALL\_RUN\_COMMAND 时要运行的指令。
 
 `pszUninstallParam`
 
-指定要运行的命令的参数当返回值是 UNINSTALL\_RUN\_COMMAND 时。
+指针指向一个 MAX\_PATH 个字符的缓冲区，该缓冲区接收当返回值是 UNINSTALL\_RUN\_COMMAND 时要运行的命令的参数。
 
 ## 返回值
 
@@ -33,7 +33,7 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 | UNINSTALL\_SIMPLE\_DELETE | 只移除 DLL 插件文件。 |
 | UNINSTALL\_RUN\_COMMAND | 运行指定的命令。 |
 
-如果返回值是 TRUE，插件将被卸载。如果返回值是 FALSE，插件将不会被卸载。
+TRUE (1) 与 UNINSTALL\_SIMPLE\_DELETE 含义相同，FALSE (0) 与 UNINSTALL\_FALSE 含义相同。
 
 ## 版本
 

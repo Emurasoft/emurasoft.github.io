@@ -1,6 +1,6 @@
 # EE\_GET\_CELL
 
-在指定單元格內檢索 Unicode 文字。您能明確地發送這條消息或用 [Editor\_GetCell](../macro/editor_getlinew) 內嵌函式。
+在指定單元格內檢索 Unicode 文字。您能明確地發送這條消息或用 [Editor\_GetCell](../macro/editor_getcell) 內嵌函式。
 
 ```cpp
 EE_GET_CELL
@@ -20,4 +20,4 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 ## 返回值
 
-如果 _pGetCellInfo->cch_ 為零，返回值是一個緩沖區能接收文字的必需的大小，以字元為單位。如果 _pGetLineInfo->cch_ 不是零，則不使用返回值。如果 _pGetCellInfo->iColumn_ 是 -1，返回值是列數。
+無論 _pGetCellInfo->cch_ 是否為零，返回值都是一個緩沖區能接收文字的必需的大小，以字元為單位。如果 _pGetCellInfo->iColumn_ 是 -1，返回值是列數，如果文檔不是 CSV 模式，則為 0。

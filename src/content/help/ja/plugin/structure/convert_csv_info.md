@@ -30,8 +30,8 @@ sizeof( CONVERT\_CSV\_INFO ) を指定します。
 | --- | --- |
 | CSV\_HALF\_WIDTH | すべて半角文字とみなします |
 | CSV\_DISCARD\_UNDO | 元に戻す情報を破棄します |
-| CSV\_DISCARD\_UNDO | 列の幅よりも長い文字列は切り詰めます |
-| CSV\_DISCARD\_UNDO | 文字列の長さが列の幅を超えると警告します |
+| CSV\_TRUNCATE\_UNFIT | 列の幅よりも長い文字列は切り詰めます |
+| CSV\_PROMPT\_INVALID | 無効な形式が検出された場合に警告します |
 
 `nSepCount`
 

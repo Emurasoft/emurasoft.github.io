@@ -4,7 +4,7 @@
 [EE\_GET\_REDRAW](../message/ee_get_redraw) 消息。
 
 ```cpp
-Editor_GetRedraw( HWND hwnd );
+BOOL Editor_GetRedraw( HWND hwnd );
 ```
 
 ## 参数
@@ -15,7 +15,7 @@ Editor_GetRedraw( HWND hwnd );
 
 ## 返回值
 
-不使用返回值。
+如果变更会被重绘，返回值是 TRUE。如果变更不会被重绘，返回值是 FALSE。
 
 ## 支持版本
 

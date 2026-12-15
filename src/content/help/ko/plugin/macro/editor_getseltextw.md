@@ -3,7 +3,7 @@
 선택한 유니코드 텍스트를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_SEL\_TEXTW](../message/ee_get_sel_textw) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetSelTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+UINT_PTR Editor_GetSelTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 ```
 
 ## 매개 변수

@@ -6,9 +6,11 @@
 | [EP\_GET\_BITMAP](ep_get_bitmap) | 為顯示在工具列上的外掛程式檢索位圖資源 ID 的各種大小與顏色深度。 |
 | [EP\_GET\_INFO](ep_get_info) | 檢索有關外掛程式的信息。 |
 | [EP\_GET\_MASK](ep_get_mask) | 為在工具列上的外掛程式按鈕檢索過濾色。 |
+| [EP\_GET\_MENU\_TEXT](ep_get_menu_text) | 檢索外掛程式功能表項目文字。 |
 | [EP\_GET\_NAME](ep_get_name) | 檢索外掛程式名稱。 |
+| [EP\_GET\_STATUS\_MESSAGE](ep_get_status_message) | 檢索與工具列提示文字合併的狀態列文字。 |
 | [EP\_GET\_VERSION](ep_get_version) | 檢索外掛程式版本。 |
-| [EP\_QUERY\_PROPERTIES](ep_query_properties) | 查詢屬性是否被啟用。 |
+| [EP\_QUERY\_PROPERTIES](ep_query_properties) | 查詢屬性是否可用。 |
 | [EP\_QUERY\_UNINSTALL](ep_query_uninstall) | 查詢外掛程式是否被卸載。 |
 | [EP\_SET\_PROPERTIES](ep_set_properties) | 請求外掛程式顯示屬性。 |
 | [EP\_SET\_UNINSTALL](ep_set_uninstall) | 卸載外掛程式。 |
@@ -28,7 +30,9 @@ ep_disable_auto_complete
 ep_get_bitmap
 ep_get_info
 ep_get_mask
+ep_get_menu_text
 ep_get_name
+ep_get_status_message
 ep_get_version
 ep_pre_translate_msg
 ep_query_properties

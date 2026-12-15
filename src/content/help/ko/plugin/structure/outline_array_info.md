@@ -9,7 +9,7 @@ typedef struct _OUTLINE_ARRAY_INFO {
 	INT_PTR nStartLine;
 	INT_PTR nCount;
 	BYTE* pLevelData;
-} SET_INFO;
+} OUTLINE_ARRAY_INFO;
 ```
 
 ## 필드
@@ -21,6 +21,10 @@ typedef struct _OUTLINE_ARRAY_INFO {
 `nFlags`
 
 예약되어 있습니다. 0이어야 합니다.
+
+`nStartLine`
+
+아웃라인 수준 설정을 시작할 0부터 시작하는 논리 줄을 지정합니다.
 
 `nCount`
 

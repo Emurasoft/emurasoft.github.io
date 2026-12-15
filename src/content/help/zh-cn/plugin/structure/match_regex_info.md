@@ -1,6 +1,6 @@
 # MATCH\_REGEX\_INFO
 
-用于 [Editor\_MatchRegex 内联函数](../macro/editor_matchregex) ( [EE\_MATCH\_REGEX 消息](../message/ee_match_regex)) 中。
+用于 [Editor\_MatchRegex 内联函数](../macro/editor_matchregex) ( [EE\_MATCH\_REGEX 消息](../message/ee_match_regex)) 中。此结构已过时。较新的插件应改用 [MATCH\_REGEX\_INFO\_EX 结构](match_regex_info_ex)。
 
 ```cpp
 typedef struct _MATCH_REGEX_INFO {
@@ -8,6 +8,9 @@ typedef struct _MATCH_REGEX_INFO {
 	UINT nFlags;
 	LPCWSTR pszRegex;
 	LPCWSTR pszText;
+	LPCWSTR pszReplace;
+	LPWSTR pszResult;
+	UINT cchResult;
 } MATCH_REGEX_INFO;
 ```
 
@@ -15,7 +18,7 @@ typedef struct _MATCH_REGEX_INFO {
 
 `cbSize`
 
-\[in\] 以字节为单位的数据结构大小。在发送 EE\_FIND\_REGEX 消息之前，把该成员设为sizeof( FIND\_REGEX\_INFO )。
+\[in\] 以字节为单位的数据结构大小。在发送 EE\_MATCH\_REGEX 消息之前，把该成员设为 sizeof( MATCH\_REGEX\_INFO )。
 
 `nFlags`
 
@@ -32,6 +35,18 @@ typedef struct _MATCH_REGEX_INFO {
 `pszText`
 
 \[in\] 指定一个要搜索的字符串。
+
+`pszReplace`
+
+\[in\] 指定一个替换表达式。
+
+`pszResult`
+
+\[out\] 指定一个指针指向要接收被替换的字符串的缓冲区。
+
+`cchResult`
+
+\[in\] 指定以字符为单位的缓冲区大小。
 
 ## 版本
 

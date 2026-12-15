@@ -1,6 +1,6 @@
 # EE\_UPDATE\_TOOLBAR
 
-在工具栏中更新一个按钮的状态。你能明确地发送该消息或用 [Editor\_UpdateToolbar](../macro/editor_updatetoolbar) 内联函数。
+更新工具栏中按钮的状态。你能明确地发送该消息或用 [Editor\_UpdateToolbar](../macro/editor_updatetoolbar) 内联函数。
 
 ```cpp
 EE_UPDATE_TOOLBAR
@@ -13,7 +13,7 @@ lParam = 0;
 `nCmdID`
 
 状态被询问的命令的识别符。查看
-[命令 ID](../cmdid/index)。
+[命令 ID](../cmdid/index)。该参数当前被忽略，所有工具栏按钮的状态都会被更新。
 
 ## 返回值
 

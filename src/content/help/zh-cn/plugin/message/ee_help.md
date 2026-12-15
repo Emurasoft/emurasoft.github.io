@@ -5,7 +5,7 @@
 ```cpp
 EE_HELP
 wParam = 0
-(LPCTSTR)lParam = szPageURL
+(LPCWSTR)lParam = szPageURL
 ```
 
 ## 参数

@@ -82,6 +82,7 @@
 | [Editor\_GetTextW](editor_gettextw) | 检索文档文本。 |
 | [Editor\_GetUnicodeName](editor_getunicodename) | 检索指定字符或字符串的 Unicode 名。 |
 | [Editor\_GetVersion](editor_getversion) | 返回版本号。 |
+| [Editor\_GetVersionEx](editor_getversion) | 返回版本号和产品类型。 |
 | [Editor\_GetWord](editor_getword) | 检索光标位置处的一个单词。 |
 | [Editor\_Help](editor_help) | 显示帮助中的指定页面。 |
 | [Editor\_Info](editor_info) | 检索或设置用于 EmEditor 的信息参数之一的值。 |
@@ -107,6 +108,7 @@
 | [Editor\_MatchRegex](editor_matchregex) | 决定一个字符串是否与一个指定的正则表达式相匹配。 |
 | [Editor\_Numbering](editor_numbering) | 在鼠标位置或垂直选择处，插入编号。 |
 | [Editor\_OutputDir](editor_outputdir) | 为输出栏设置当前目录。 |
+| [Editor\_OutputProcess](editor_outputprocess) | 运行一个程序并将其输出重定向到输出栏。 |
 | [Editor\_OutputString](editor_outputstring) | 追加一个字符串到输出栏中。 |
 | [Editor\_OverwriteA](editor_overwritea) | 通过在当前光标位置处改写已存在的字符串插入一个 ANSI 字符串。 |
 | [Editor\_OverwriteW](editor_overwritew) | 通过在当前光标位置处改写已存在的字符串插入一个 Unicode 字符串。 |
@@ -158,7 +160,7 @@
 | [Editor\_ToolbarClose](editor_toolbarclose) | 关闭一个自定义工具栏。 |
 | [Editor\_ToolbarOpen](editor_toolbaropen) | 打开自定义工具栏。 |
 | [Editor\_ToolbarShow](editor_toolbarshow) | 显示或隐藏一个自定义工具栏。 |
-| [Editor\_Unpivot](editor_unpivot) | Coverts columns into rows by flatterning the CSV data. |
+| [Editor\_Unpivot](editor_unpivot) | 通过平展 CSV 数据将列转换为行。 |
 | [Editor\_UpdateToolbar](editor_updatetoolbar) | 在工具栏中更新一个按钮的状态。 |
 | [Editor\_ViewToDev](editor_viewtodev) | 把显示指定位置的显示坐标转换为设备（客户端）坐标。 |
 | [Editor\_ViewToLogical](editor_viewtological) | 把一个指定位置的显示坐标转换为逻辑坐标。 |
@@ -271,6 +273,7 @@ editor_manageduplicates
 editor_matchregex
 editor_numbering
 editor_outputdir
+editor_outputprocess
 editor_outputstring
 editor_overwritea
 editor_overwritew

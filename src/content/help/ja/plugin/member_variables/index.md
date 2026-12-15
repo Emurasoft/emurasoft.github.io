@@ -25,4 +25,4 @@ CETLFrame で定義される必要のある変数があります。フレーム�
 | \_MIN\_EE\_VERSION | 対応するもっとも古い EmEditor のバージョン番号 \* 1000。EmEditor では使用されません。 |
 | \_SUPPORT\_EE\_PRO | EmEditor Professional をサポートする場合に TRUE。EmEditor では使用されません。 |
 | \_SUPPORT\_EE\_STD | EmEditor Standard をサポートする場合に TRUE。EmEditor では使用されません。 |
-| \_USE\_CUSTOM\_BAR | プラグインがカスタム バーを表示する場合に TRUE。この場合、プラグインはペイン メニューに他のバーと一緒に表示されます。 |
+| \_USE\_CUSTOM\_BAR | プラグインがカスタム バーを表示する場合に TRUE。この場合、プラグインは[\[カスタム バー オプション\]](../../cmd/window/pane_menu) メニューに他のバーと一緒に表示されます。 |

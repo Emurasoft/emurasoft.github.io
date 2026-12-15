@@ -10,9 +10,9 @@ wParam = 0;
 
 ## 参数
 
-`pRegSetValueInfo`
+`pRegQueryValueInfo`
 
-指针指向 [REG\_QUERY\_VALUE\_INFO 结构](../structure/reg_query_value_info)。
+指针指向 [REG\_QUERY\_VALUE\_INFO 结构](../structure/reg_query_value_info)。`cbSize` 成员必须为 sizeof(REG\_QUERY\_VALUE\_INFO)；否则，该消息不执行任何操作并返回零。
 
 ## 返回值
 

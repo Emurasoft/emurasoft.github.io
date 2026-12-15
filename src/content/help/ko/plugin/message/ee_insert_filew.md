@@ -4,7 +4,7 @@
 
 ```cpp
 EE_INSERT_FILEW
-wParam = (WPARAM) (LOAD_FILE_INFO*) pLoadFileInfo;
+wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
 lParam = (LPARAM) (LPCWSTR) szFileName;
 ```
 
@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 `pLoadFileInfo`
 
-[LOAD\_FILE\_INFO](../structure/load_file_info) 구조체에 대한 포인터입니다. 이 매개 변수가 NULL이면 EE\_INSERT\_FILEW는 속성에 미리 정의된 방법으로 파일을 엽니다.
+[LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 구조체에 대한 포인터입니다. 이 매개 변수가 NULL이면 EE\_INSERT\_FILEW는 속성에 미리 정의된 방법으로 파일을 엽니다.
 
 `szFileName`
 

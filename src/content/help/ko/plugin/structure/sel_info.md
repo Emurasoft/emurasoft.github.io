@@ -1,6 +1,6 @@
 # SEL\_INFO
 
-[Editor\_GetMultiSel](../macro/editor_getmultisel) 인라인 함수( [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) 메시지)에서 사용됩니다.
+[Editor\_GetMultiSel](../macro/editor_getmultisel) 인라인 함수( [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) 메시지)와 [Editor\_SetMultiSel](../macro/editor_setmultisel) 인라인 함수( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 메시지)에서 사용됩니다.
 
 ```cpp
 typedef struct _SEL_INFO {
@@ -8,7 +8,7 @@ typedef struct _SEL_INFO {
 	POINT_PTR ptStart;
 	POINT_PTR ptEnd;
 	POINT_PTR ptCaret;
-} SET_INFO;
+} SEL_INFO;
 ```
 
 ## 필드

@@ -4,7 +4,7 @@
 [EE\_GET\_CONFIGW](../message/ee_get_configw) メッセージを直接送ることができます。
 
 ```cpp
-Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
+void Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 ```
 
 ## パラメーター

@@ -3,9 +3,11 @@
 检索指定文档的文本的修改状态。你能直接用该内联函数或明确地发送 [EE\_GET\_MODIFIED](../message/ee_get_modified) 消息。
 
 ```cpp
-Editor_DocGetModified( HWND hwnd, int iDoc );
-Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
+BOOL Editor_DocGetModified( HWND hwnd, int iDoc );
+BOOL Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 ```
+
+仅当在包含 plugin.h 之前定义了 `EE_STRICT` 时，带有 `hDoc` 的重载才可用。
 
 ## 参数
 

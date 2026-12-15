@@ -3,8 +3,7 @@
 커서 위치를 이동하고 필요에 따라 선택 영역을 확장합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos,
-BOOL bExtend );
+HRESULT Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos, BOOL bExtend );
 ```
 
 ## 매개 변수
@@ -22,6 +21,8 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | POS\_VIEW | 표시 좌표 |
 | POS\_LOGICAL\_A | 논리 좌표(더블바이트 문자를 2로 계산) |
 | POS\_LOGICAL\_W | 논리 좌표(더블바이트 문자를 1로 계산) |
+| POS\_CELL\_LOGICAL | CSV 셀 단위(논리 좌표) |
+| POS\_CELL\_VIEW | CSV 셀 단위(표시 좌표) |
 | POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER 또는 POS\_SCROLL\_TOP과 함께 사용하면 현재 커서 위치가 이미 보이는 경우에도 커서 위치가 이동합니다. |
 | POS\_SCROLL\_CENTER | 커서 위치가 창의 가운데 근처가 됩니다. |
 | POS\_SCROLL\_DONT\_CARE | 커서 위치가 스크롤이 최소가 되는 위치가 됩니다. |
@@ -37,7 +38,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 반환 값
 
-반환 값은 사용되지 않습니다.
+성공하면 `S_OK`를 반환합니다. 지정한 위치가 잘못된 경우 `E_INVALIDARG`를 반환합니다.
 
 ## 버전
 

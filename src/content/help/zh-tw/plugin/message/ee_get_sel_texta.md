@@ -4,7 +4,7 @@
 
 ```cpp
 EE_GET_SEL_TEXTA
-wParam = (WPARAM) (UINT) nBufferSize;
+wParam = (WPARAM) (UINT_PTR) nBufferSize;
 lParam = (LPARAM) (LPSTR) szBuffer;
 ```
 

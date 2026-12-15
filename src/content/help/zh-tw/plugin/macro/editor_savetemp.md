@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_SaveTemp( HWND hwnd, UINT nEditID );
+UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
 ```
 
 ## 參數
@@ -19,7 +19,7 @@ Editor_SaveTemp( HWND hwnd, UINT nEditID );
 
 ## 返回值
 
-返回值是新文檔的 ID。
+如果找到臨時文字，返回值是臨時文字的 ID (`nEditID`)。否則，返回值是零。
 
 ## 支持版本
 

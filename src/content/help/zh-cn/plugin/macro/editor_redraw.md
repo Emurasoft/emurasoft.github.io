@@ -4,7 +4,7 @@
 [EE\_REDRAW](../message/ee_redraw) 消息。
 
 ```cpp
-Editor_Redraw( HWND hwnd, BOOL bRedraw );
+void Editor_Redraw( HWND hwnd, BOOL bRedraw );
 ```
 
 ## 参数

@@ -3,7 +3,7 @@
 현재 CSV 문서의 지정한 열을 이동, 복사, 삭제 또는 결합합니다. 이 인라인 함수를 사용하거나 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPWSTR pszLocale = NULL );
+HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## 매개 변수
@@ -18,19 +18,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 | 값 | 의미 |
 | --- | --- |
-| COLUMN\_MOVE | `iColumn1`부터 `iColumn2`까지의 열을 `iColumnTo` 앞으로 이동합니다. |
-| COLUMN\_COPY | `iColumn1`부터 `iColumn2`까지의 열을 `iColumnTo` 앞으로 복사합니다. |
-| COLUMN\_CONCAT | `iColumn1`부터 `iColumn2`까지의 열을 연결하며, 필요에 따라 `pszInsert`를 구분 기호로 사용합니다. |
-| COLUMN\_COALESCE | `iColumn1`부터 `iColumn2`까지의 열을 비어 있지 않은 첫 번째 값을 사용하여 하나의 열로 결합합니다. |
-| COLUMN\_DELETE | `iColumn1`부터 `iColumn2`까지의 열을 삭제합니다. |
-| COLUMN\_SELECT | `iColumn1`부터 `iColumn2`까지의 열을 선택합니다. |
-| COLUMN\_SELECT\_NO\_HEADINGS | 머리글을 제외하고 `iColumn1`부터 `iColumn2`까지의 열을 선택합니다. |
+| COLUMN\_MOVE | `iColumnFrom1`부터 `iColumnFrom2`까지의 열을 `iColumnTo` 앞으로 이동합니다. |
+| COLUMN\_COPY | `iColumnFrom1`부터 `iColumnFrom2`까지의 열을 `iColumnTo` 앞으로 복사합니다. |
+| COLUMN\_CONCAT | `iColumnFrom1`부터 `iColumnFrom2`까지의 열을 연결하며, 필요에 따라 `pszInsert`를 구분 기호로 사용합니다. |
+| COLUMN\_COALESCE | `iColumnFrom1`부터 `iColumnFrom2`까지의 열을 비어 있지 않은 첫 번째 값을 사용하여 하나의 열로 결합합니다. |
+| COLUMN\_DELETE | `iColumnFrom1`부터 `iColumnFrom2`까지의 열을 삭제합니다. |
+| COLUMN\_SELECT | `iColumnFrom1`부터 `iColumnFrom2`까지의 열을 선택합니다. |
+| COLUMN\_SELECT\_NO\_HEADINGS | 머리글을 제외하고 `iColumnFrom1`부터 `iColumnFrom2`까지의 열을 선택합니다. |
 
-`iColumn1`
+`iColumnFrom1`
 
-메시지를 적용할 첫 번째 열을 지정합니다.
+메시지를 적용할 첫 번째 열을 지정합니다. 이 함수의 열 인덱스는 1부터 시작합니다.
 
-`iColumn2`
+`iColumnFrom2`
 
 메시지를 적용할 마지막 열을 지정합니다.
 

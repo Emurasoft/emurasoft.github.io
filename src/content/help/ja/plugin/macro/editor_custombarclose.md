@@ -3,7 +3,7 @@
 カスタム バーを閉じます。このインライン関数を使うか、または [EE\_CUSTOM\_BAR\_CLOSE メッセージ](../message/ee_custom_bar_close) を直接送ることができます。
 
 ```cpp
-Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
+BOOL Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 ```
 
 ## パラメーター

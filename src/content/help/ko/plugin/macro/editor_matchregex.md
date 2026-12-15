@@ -3,7 +3,8 @@
 문자열이 지정한 정규식과 일치하는지 확인합니다. 이 인라인 함수를 사용하거나 [EE\_MATCH\_REGEX](../message/ee_match_regex) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO_EX* pMatchRegexInfo );
+int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO_EX* pMatchRegexInfo );
+int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 ```
 
 ## 매개 변수

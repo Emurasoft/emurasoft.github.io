@@ -3,7 +3,7 @@
 CSV 모드에서 텍스트의 열을 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_COLUMN](../message/ee_get_column) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
+HRESULT Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 ```
 
 ## 매개 변수

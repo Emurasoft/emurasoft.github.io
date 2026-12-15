@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 `pLoadFileInfo`
 
-[LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 구조체에 대한 포인터입니다. 이 매개 변수가 NULL이면 EE\_LOAD\_FILEW는 속성에 미리 정의된 방법으로 파일을 엽니다.
+[LOAD\_FILE\_INFO\_EX 또는 LOAD\_FILE\_INFO\_EX\_V2](../structure/load_file_info) 구조체에 대한 포인터입니다. LOAD\_FILE\_INFO\_EX\_V2는 초기 커서 위치도 지정합니다. 이 매개 변수가 NULL이면 EE\_LOAD\_FILEW는 속성에 미리 정의된 방법으로 파일을 엽니다. `cbSize` 멤버는 sizeof(LOAD\_FILE\_INFO\_EX) 이상이어야 하며, 이보다 작으면 파일을 열지 않고 반환 값은 0입니다.
 
 `szFileName`
 
@@ -20,4 +20,4 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 ## 반환 값
 
-명령이 성공하면 반환 값은 0이 아닌 값입니다. 명령이 성공하지 못하면 반환 값은 0입니다.
+파일을 성공적으로 열면 반환 값은 0이 아닌 값입니다. 파일을 열 수 없으면 반환 값은 0입니다.

@@ -3,7 +3,7 @@
 현재 커서 위치를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_CARET\_POS](../message/ee_get_caret_pos) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## 매개 변수

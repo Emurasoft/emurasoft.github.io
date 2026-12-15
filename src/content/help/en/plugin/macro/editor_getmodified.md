@@ -3,7 +3,7 @@
 Retrieves the modified state of the text. You can use this inline function or explicitly send the [EE\_GET\_MODIFIED](../message/ee_get_modified) message.
 
 ```cpp
-Editor_GetModified( HWND hwnd );
+BOOL Editor_GetModified( HWND hwnd );
 ```
 
 ## Parameters

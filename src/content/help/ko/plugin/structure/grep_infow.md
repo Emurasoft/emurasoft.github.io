@@ -4,7 +4,7 @@
 
 ```cpp
 typedef struct _GREP_INFOW {
-	UINT cbSize;
+	size_t cbSize;
 	UINT nCP;
 	UINT nFlags;
 	LPCWSTR pszFind;

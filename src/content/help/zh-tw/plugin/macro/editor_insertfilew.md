@@ -4,7 +4,7 @@
 [EE\_INSERT\_FILEW 消息](../message/ee_insert_filew)。
 
 ```cpp
-Editor_InsertFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR
+BOOL Editor_InsertFileW( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCWSTR
 szFileName );
 ```
 
@@ -14,9 +14,9 @@ szFileName );
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-`pLoadFileInfo`
+`plfi`
 
-指標至一個 [LOAD\_FILE\_INFO](../structure/load_file_info) 結構。如果該參數為空，Editor\_InsertFileW 會通過屬性中預設的方式打開一個檔案。
+指標至一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空，Editor\_InsertFileW 會以目前組態的編碼插入檔案。
 
 `szFileName`
 

@@ -3,7 +3,7 @@
 根据 EmEditor 的设定，从注册表或一个 INI 文件中检索数据的特定值。你能直接用该内联函数或明确地发送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 消息。
 
 ```cpp
-Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
+LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
 ```
 
 ## 参数
@@ -54,7 +54,11 @@ Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValu
 
 `dwFlags`
 
-该参数被预留，并且必须是零。
+指定 0 或下列值。
+
+|     |     |
+| --- | --- |
+| REG\_QUERY\_DEFAULT | 检索默认值而不是当前值。仅当 `dwKey` 是 EEREG\_COMMON 并且 `dwType` 是 REG\_DWORD 时才支持。 |
 
 ## 返回值
 

@@ -3,7 +3,7 @@
 페이지 크기를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_PAGE\_SIZE](../message/ee_get_page_size) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
+void Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
 ```
 
 ## 매개 변수

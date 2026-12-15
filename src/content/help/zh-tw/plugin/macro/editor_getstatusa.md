@@ -3,7 +3,7 @@
 檢索顯示在狀態列上的 ANSI 文字。您能直接用該內嵌函式或明確地發送 [EE\_GET\_STATUSA 消息](../message/ee_get_statusa)。
 
 ```cpp
-Editor_GetStatusA( HWND hwnd, LPSTR szStatus, UINT nBufSize );
+UINT_PTR Editor_GetStatusA( HWND hwnd, LPCSTR szStatus, UINT_PTR nBufSize );
 ```
 
 ## 參數

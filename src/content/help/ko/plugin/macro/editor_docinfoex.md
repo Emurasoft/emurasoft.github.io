@@ -3,7 +3,7 @@
 EmEditor에서 사용하는 정보 매개 변수 중 하나의 값을 가져오거나 설정합니다. 이 인라인 함수를 사용하거나 [EE\_INFO\_EX 메시지](../message/ee_info_ex)를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
+LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 ```
 
 ## 매개 변수

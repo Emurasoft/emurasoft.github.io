@@ -87,8 +87,17 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `BackRef`
 
-\[out\] 역참조를 반환합니다. 예를 들어 BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>입니다.
+\[out\] 역참조를 반환합니다. 예를 들어 BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>입니다. 각 요소는 BACK\_REF 구조체입니다.
+
+```cpp
+typedef struct _BACK_REF {
+	UINT cchBegin;
+	UINT cchEnd;
+} BACK_REF;
+```
+
+`cchBegin`은 역참조 시작 위치의 `pszText` 시작부터의 오프셋(문자 단위)이고, `cchEnd`는 끝 위치의 오프셋입니다.
 
 ## 버전
 
-버전 15.7에서 지원됩니다.
+버전 15.7 이상에서 지원됩니다.

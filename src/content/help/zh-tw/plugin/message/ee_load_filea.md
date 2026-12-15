@@ -5,7 +5,7 @@
 
 ```cpp
 EE_LOAD_FILEA
-wParam = (WPARAM) (LOAD_FILE_INFO*) pLoadFileInfo;
+wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
 lParam = (LPARAM) (LPCSTR) szFileName;
 ```
 
@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCSTR) szFileName;
 
 `pLoadFileInfo`
 
-指針指向一個 [LOAD\_FILE\_INFO](../structure/load_file_info) 結構。如果該參數為空 (NULL)，EE\_LOAD\_FILEA 會通過屬性中預設的方式打開一個檔案。
+指針指向一個 [LOAD\_FILE\_INFO\_EX 或 LOAD\_FILE\_INFO\_EX\_V2](../structure/load_file_info) 結構。如果該參數為空 (NULL)，EE\_LOAD\_FILEA 會通過屬性中預設的方式打開一個檔案。`cbSize` 成員必須至少為 sizeof(LOAD\_FILE\_INFO\_EX)；如果較小，則不會打開檔案，返回值為零。
 
 `szFileName`
 
@@ -21,4 +21,4 @@ lParam = (LPARAM) (LPCSTR) szFileName;
 
 ## 返回值
 
-如果命令被啟用，返回值就不是零。如果命令沒有被啟用，返回值是零。
+如果檔案成功打開，返回值就不是零。如果無法打開檔案，返回值是零。

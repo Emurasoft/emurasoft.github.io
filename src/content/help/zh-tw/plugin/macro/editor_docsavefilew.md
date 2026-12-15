@@ -4,7 +4,7 @@
 [EE\_SAVE\_FILEW](../message/ee_save_filew) 消息。
 
 ```cpp
-Editor_SaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
+BOOL Editor_DocSaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
 ```
 
 ## 參數
@@ -23,7 +23,7 @@ Editor_SaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
 
 `szFileName`
 
-用位元指定一個完整的路徑檔案名稱。
+指定一個完整的路徑檔案名稱。
 
 ## 返回值
 

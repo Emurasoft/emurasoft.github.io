@@ -3,9 +3,11 @@
 지정한 문서의 텍스트 수정 상태를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_MODIFIED](../message/ee_get_modified) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_DocGetModified( HWND hwnd, int iDoc );
-Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
+BOOL Editor_DocGetModified( HWND hwnd, int iDoc );
+BOOL Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 ```
+
+`hDoc`을 사용하는 오버로드는 plugin.h를 포함하기 전에 `EE_STRICT`를 정의한 경우에만 사용할 수 있습니다.
 
 ## 매개 변수
 

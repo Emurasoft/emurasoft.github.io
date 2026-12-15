@@ -5,7 +5,7 @@ EmEditor에서 지정한 줄의 첫 문자의 문자 인덱스를 가져옵니�
 ```cpp
 EE_LINE_INDEX
 wParam = (WPARAM) (BOOL) bLogical;
-lParam = (LPARAM) (int) yLine;
+lParam = (LPARAM) (UINT_PTR) yLine;
 ```
 
 ## 매개 변수

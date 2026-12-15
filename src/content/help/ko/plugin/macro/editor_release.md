@@ -3,7 +3,7 @@
 플러그 인의 참조 수를 감소시킵니다. 이 인라인 함수를 사용하거나 [EE\_RELEASE](../message/ee_release) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_Release( HWND hwnd, HINSTANCE hInstance );
+int Editor_Release( HWND hwnd, HINSTANCE hInstance );
 ```
 
 ## 매개 변수

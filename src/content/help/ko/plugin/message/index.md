@@ -47,7 +47,7 @@
 | [EE\_GET\_LINEW](ee_get_linew) | 지정한 줄의 유니코드 텍스트를 가져옵니다. |
 | [EE\_GET\_MARGIN](ee_get_margin) | 여백 크기를 가져옵니다. |
 | [EE\_GET\_MODIFIED](ee_get_modified) | 텍스트의 수정 상태를 가져옵니다. |
-| [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) | 다중 선택을 사용할 수 있을 때 지정한 선택의 정보를 가져옵니다. |
+| [EE\_GET\_MULTI\_SEL](ee_get_multi_sel) | 다중 선택을 사용할 수 있을 때 지정한 선택의 정보를 가져옵니다. |
 | [EE\_GET\_OUTLINE\_LEVEL](ee_get_outline_level) | 지정한 논리 줄의 개요 수준을 가져옵니다. |
 | [EE\_GET\_OUTPUT\_STRING](ee_get_output_string) | 출력 모음의 텍스트를 가져옵니다. |
 | [EE\_GET\_PAGE\_SIZE](ee_get_page_size) | 페이지 크기를 가져옵니다. |
@@ -88,6 +88,7 @@
 | [EE\_MATCH\_REGEX](ee_match_regex) | 문자열에서 정규식을 검색합니다. |
 | [EE\_NUMBERING](ee_numbering) | 커서 위치 또는 세로 선택 영역에 번호를 삽입합니다. |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | 출력 모음의 현재 디렉터리를 설정합니다. |
+| [EE\_OUTPUT\_PROCESS](ee_output_process) | 프로그램을 실행하고 그 출력을 출력 모음으로 리디렉션하거나, 실행 중인 프로그램에 텍스트를 보냅니다. |
 | [EE\_OUTPUT\_STRING](ee_output_string) | 출력 모음에 문자열을 추가합니다. |
 | [EE\_PIVOT\_TABLE](ee_pivot_table) | CSV 문서에서 피벗 테이블을 만듭니다. |
 | [EE\_QUERY\_STATUS](ee_query_status) | 명령이 사용 가능한지 여부와 선택(체크)된 상태인지 여부 등 명령의 상태를 조회합니다. |
@@ -242,6 +243,7 @@ ee_manage_duplicates
 ee_match_regex
 ee_numbering
 ee_output_dir
+ee_output_process
 ee_output_string
 ee_pivot_table
 ee_query_status

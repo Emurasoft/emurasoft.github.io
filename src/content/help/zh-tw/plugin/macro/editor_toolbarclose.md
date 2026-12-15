@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
+BOOL Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 ```
 
 ## 參數
@@ -13,7 +13,7 @@ Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-`nToolbarID`
+`nCustomRebarID`
 
 指定要關閉的工具列。這會是 EE\_TOOLBAR\_OPEN 消息的返回值。
 

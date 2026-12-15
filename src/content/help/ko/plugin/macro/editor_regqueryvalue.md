@@ -3,7 +3,7 @@
 EmEditor 설정에 따라 레지스트리 또는 INI 파일에서 지정한 값의 데이터를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
+LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
 ```
 
 ## 매개 변수
@@ -54,7 +54,11 @@ lpData 매개 변수가 가리키는 버퍼의 크기(바이트 단위)를 지�
 
 `dwFlags`
 
-이 매개 변수는 예약되어 있으며 0이어야 합니다.
+0 또는 다음 값을 지정합니다.
+
+|     |     |
+| --- | --- |
+| REG\_QUERY\_DEFAULT | 현재 값 대신 기본값을 가져옵니다. 이 값은 `dwKey`가 EEREG\_COMMON이고 `dwType`이 REG\_DWORD인 경우에만 지원됩니다. |
 
 ## 반환 값
 

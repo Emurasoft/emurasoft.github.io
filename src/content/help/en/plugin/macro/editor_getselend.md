@@ -3,7 +3,7 @@
 Retrieves the ending character position of the selection. You can use this inline function or explicitly send the [EE\_GET\_SEL\_END](../message/ee_get_sel_end) message.
 
 ```cpp
-Editor_GetSelEnd( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_GetSelEnd( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## Parameters

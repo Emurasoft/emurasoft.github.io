@@ -3,7 +3,7 @@
 检索选区的结尾字符位置。你能直接用该内联函数或明确地发送 [EE\_GET\_SEL\_END](../message/ee_get_sel_end) 消息。
 
 ```cpp
-Editor_GetSelEnd( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_GetSelEnd( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## 参数

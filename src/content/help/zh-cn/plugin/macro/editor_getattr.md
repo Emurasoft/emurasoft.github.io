@@ -4,10 +4,14 @@
 消息。
 
 ```cpp
-Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
+BOOL Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
 ```
 
 ## 参数
+
+`hwnd`
+
+指定 EmEditor 视图或框架的窗口句柄。
 
 `pAI`
 

@@ -19,10 +19,12 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_VIEW | 顯示坐標 |
 | POS\_LOGICAL\_A | 邏輯坐標 (把雙位元字元計為兩個) |
 | POS\_LOGICAL\_W | 邏輯坐標 (把雙位元字元計為一個) |
+| POS\_CELL\_LOGICAL | CSV 儲存格單位 (邏輯坐標) |
+| POS\_CELL\_VIEW | CSV 儲存格單位 (顯示坐標) |
 | POS\_SCROLL\_DONT\_CARE | 游標位置成為捲動變得最小的地方。 |
 | POS\_SCROLL\_CENTER | 游標位置向視窗中心靠近。 |
 | POS\_SCROLL\_TOP | 游標位置成為視窗的頂部。 |
-| POS\_CELL | CSV 儲存格單位 |
+| POS\_SCROLL\_ALWAYS | 與 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用。即使新的游標位置已經可見，也會捲動。 |
 
 `bExtend`
 
@@ -34,7 +36,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 返回值
 
-不使用返回值。
+如果成功，返回 `S_OK`。如果指定的位置無效，返回 `E_INVALIDARG`。
 
 ## 支持版本
 

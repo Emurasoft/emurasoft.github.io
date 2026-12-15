@@ -3,7 +3,7 @@
 스크롤 막대 위치를 지정합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_SCROLL\_POS](../message/ee_set_scroll_pos) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_SetScrollPos( HWND hwnd, POINT_PTR* pptPos );
+void Editor_SetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 ```
 
 ## 매개 변수

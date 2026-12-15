@@ -3,7 +3,7 @@
 將常用字串抽出到新文檔中。你能直接用該內嵌函式或明確地發送 [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 消息。
 
 ```cpp
-Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
+LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
 ```
 
 ## 參數

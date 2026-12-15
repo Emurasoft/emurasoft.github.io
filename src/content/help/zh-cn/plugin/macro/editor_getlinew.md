@@ -4,8 +4,8 @@
 [EE\_GET\_LINEW](../message/ee_get_linew) 消息。
 
 ```cpp
-Editor_GetLineW( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPWSTR szString );
-Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR cchBuf, UINT flags, BYTE byteCrLf )
+UINT_PTR Editor_GetLineW( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPWSTR szString );
+UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR cchBuf, UINT flags, BYTE byteCrLf );
 ```
 
 ## 参数
@@ -46,19 +46,12 @@ Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR c
 | --- | --- |
 | FLAG\_LOGICAL | 通过逻辑坐标 `yLine` 指定 `yLine` 字段。 |
 | FLAG\_WITH\_CRLF | 在文本中添加返回码。 |
-| FLAG\_GET\_CRLF\_BYTE | 指示 `byteCrLf` 字段用显示换行符的标志填充。还必须指定 FLAG\_LOGICAL。 |
 
-该参数的高位字为目标文档的索引。应在标志的较高位字处指定从 1 开始的索引。如果在标志的较高字处指定 0，则当前活动文档将成为目标。
+该参数的高位字被忽略。目标文档由 `hDoc` 参数指定。
 
 `byteCrLf`
 
-接收显示指定行的换行符的标志。只有在 `flags` 参数中同时指定了 FLAG\_LOGICAL 和 FLAG\_GET\_CRLF\_BYTE 时才使用此字段。它将是以下值之一。
-
-|     |     |
-| --- | --- |
-| 0 | CR+LF 或文件末尾。 |
-| FLAG\_CR\_ONLY | 仅 CR。 |
-| FLAG\_LF\_ONLY | 仅 LF。 |
+不使用此参数。由于此参数是按值传递的，此重载无法检索该行的换行符。要检索换行符，请使用带有 [GET\_LINE\_INFO](../structure/get_line_info) 结构的重载，并在其 `flags` 成员中指定 FLAG\_LOGICAL 和 FLAG\_GET\_CRLF\_BYTE。
 
 ## 返回值
 

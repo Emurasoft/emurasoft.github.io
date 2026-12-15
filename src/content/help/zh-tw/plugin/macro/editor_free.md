@@ -3,7 +3,7 @@
 釋放一個指定的外掛程式。您能直接用該內嵌函式或明確地發送 [EE\_FREE](../message/ee_free) 消息。
 
 ```cpp
-Editor_Free( HWND hwnd, ATOM atom );
+BOOL Editor_Free( HWND hwnd, ATOM atom );
 ```
 
 ## 參數

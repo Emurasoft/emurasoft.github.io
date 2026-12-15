@@ -4,7 +4,9 @@
 [EE\_LOAD\_FILEW](../message/ee_load_filew) 消息。
 
 ```cpp
-Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR szFileName
+BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCWSTR szFileName
+);
+BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* pLoadFileInfo, LPCWSTR szFileName
 );
 ```
 
@@ -16,7 +18,7 @@ Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR szFileName
 
 `pLoadFileInfo`
 
-指標至一個 [LOAD\_FILE\_INFO](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileW 會通過屬性中預設的方式打開一個檔案。
+指標至一個 [LOAD\_FILE\_INFO\_EX 或 LOAD\_FILE\_INFO\_EX\_V2](../structure/load_file_info) 結構。使用 LOAD\_FILE\_INFO\_EX\_V2 可以指定初始游標位置。如果該參數為空 (NULL)，Editor\_LoadFileW 會通過屬性中預設的方式打開一個檔案。
 
 `szFileName`
 

@@ -1,10 +1,10 @@
 # Editor\_SetSelType
 
 设置选区状态的类型。你能直接用该内联函数或明确地发送
-the [EE\_SET\_SEL\_TYPE message](../message/ee_set_sel_type).
+[EE\_SET\_SEL\_TYPE 消息](../message/ee_set_sel_type)。
 
 ```cpp
-Editor_SetSelType( hwnd, nSelType );
+void Editor_SetSelType( HWND hwnd, UINT nSelType );
 ```
 
 ## 参数
@@ -15,10 +15,7 @@ Editor_SetSelType( hwnd, nSelType );
 
 `nSelType`
 
-你能指定一个下列值的组合。 However,
-SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX cannot be
-combined. Only SEL\_TYPE\_KEYBOARD can be combined with SEL\_TYPE\_NONE,
-SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, or SEL\_TYPE\_BOX.
+你能指定一个下列值的组合。但是，SEL\_TYPE\_NONE、SEL\_TYPE\_CHAR、SEL\_TYPE\_LINE、SEL\_TYPE\_BOX 不能组合。只有 SEL\_TYPE\_KEYBOARD 可以与 SEL\_TYPE\_NONE、SEL\_TYPE\_CHAR、SEL\_TYPE\_LINE 或 SEL\_TYPE\_BOX 组合。
 
 |     |     |
 | --- | --- |

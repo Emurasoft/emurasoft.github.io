@@ -37,7 +37,7 @@ typedef struct _SORT_INFO {
 | SORT\_DIGITSASNUMBERS | 即使按字母顺序排序，数字也会作为序号被排序。 |
 | SORT\_DIGIT\_GROUPING | 允许对数字进行数字分组。 |
 | SORT\_IGNORE\_PREFIX | 当用数字升序或数字降序命令时，排序时前导非数字字符会被忽略。 |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | 检查整行即使存在垂直选择或多重选择时。 |
+| SORT\_INSPECT\_NOT\_SEL\_ONLY | 检查整行即使存在垂直选择或多重选择时。此值与 SORT\_REMOVE\_EMPTY 相同，在未指定 SORT\_COLUMNS 时具有此含义。 |
 | SORT\_IPV4 | 对 IPv4 地址进行排序。 |
 | SORT\_IPV6 | 对 IPv6 地址进行排序。 |
 | SORT\_LENGTH | 按字符数对字符串排序。 |
@@ -47,7 +47,7 @@ typedef struct _SORT_INFO {
 | SORT\_GROUP\_IDENTICAL | 按出现次数对相同的字符串进行群组。必须与 SORT\_OCCURRENCE 一起指定。 |
 | SORT\_OCCURRENCE | 按出现次数排序。 |
 | SORT\_RANDOM | 随机排序。 |
-| SORT\_REMOVE\_EMPTY | 如果还指定了 SORT\_COLUMNS，则删除指定行中包含空单元格的列。 |
+| SORT\_REMOVE\_EMPTY | 如果还指定了 SORT\_COLUMNS，则删除指定行中包含空单元格的列。此值与 SORT\_INSPECT\_NOT\_SEL\_ONLY 相同。 |
 | SORT\_REVERSE | 反向排序。 |
 | SORT\_SELECTION\_ONLY | 仅检查选取部分。 |
 | SORT\_STABLE | 使用平稳排序来维护相同记录的相对顺序，但通常较慢。 |
@@ -66,7 +66,7 @@ typedef struct _SORT_INFO {
 
 `nNumOfColumns`
 
-指定在 `anColulmns` 字段中指定的列数。
+指定在 `anColumns` 字段中指定的列数。
 
 `anColumns`
 

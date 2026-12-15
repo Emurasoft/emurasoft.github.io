@@ -3,7 +3,7 @@
 지정한 문서에 선택된 구성 이름을 유니코드 문자열로 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_CONFIGW](../message/ee_get_configw) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
+void Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 ```
 
 ## 매개 변수

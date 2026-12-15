@@ -68,7 +68,6 @@ typedef struct _PIVOT_TABLE_INFO {
 | SORT\_DIGITSASNUMBERS | \[AからZへ並べ替え\] コマンドまたは \[ZからAへ並べ替え\] コマンドを使用時でも、数字が数として扱われます。例えば、「2」は「10」の前に並べ替えられます。 |
 | SORT\_ENABLED | 分割文字列を並べ替えます。 |
 | SORT\_IGNORE\_PREFIX | 数字を並べ替える際、先頭の数字以外の文字は無視されます。 |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | 箱型選択または複数選択が存在する時でも、行全体を調べます。 |
 | SORT\_IPV4 | IPv4 アドレスを並べ替えます。 |
 | SORT\_IPV6 | IPv6 アドレスを並べ替えます。 |
 | SORT\_LENGTH | 文字数で並べ替えます。 |
@@ -76,9 +75,6 @@ typedef struct _PIVOT_TABLE_INFO {
 | SORT\_NUM | 数字を並べ替えます。 |
 | SORT\_GROUP\_IDENTICAL | 出現頻度で並べ替える時、同じ文字列をグループ化します。SORT\_OCCURRENCE と共に指定する必要があります。 |
 | SORT\_OCCURRENCE | 出現頻度で並べ替えます。 |
-| SORT\_RANDOM | ランダムに並べ替えます。 |
-| SORT\_REMOVE\_EMPTY | 空の文字列を削除します。 |
-| SORT\_REVERSE | 逆順に並べ替えます。 |
 | SORT\_STABLE | 常に順位の位置関係を保ったままソートを行います。このフラグが指定されていると、指定されていない場合に比べて、通常、遅くなります。 |
 | SORT\_STRINGSORT | 句読点が記号と同様に扱われます。 |
 | SORT\_TEXT | テキストを並べ替えます。 |

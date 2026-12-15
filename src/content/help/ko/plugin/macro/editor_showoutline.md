@@ -3,7 +3,7 @@
 개요를 표시하거나 숨깁니다. 이 인라인 함수를 사용하거나 [EE\_SHOW\_OUTLINE](../message/ee_show_outline) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
+void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 ```
 
 ## 매개 변수

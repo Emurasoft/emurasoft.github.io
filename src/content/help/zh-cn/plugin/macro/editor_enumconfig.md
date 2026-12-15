@@ -3,7 +3,7 @@
 列举可用的配置。你能直接用该内联函数或明确地发送 [EE\_ENUM\_CONFIG](../message/ee_enum_config) 消息。
 
 ```cpp
-Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+size_t Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 ```
 
 ## 参数

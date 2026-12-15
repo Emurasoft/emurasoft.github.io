@@ -5,7 +5,7 @@
 
 ```cpp
 EE_GET_STATUSW
-wParam = (UINT_PTR) nBufSize;
+wParam = nBufSize;
 lParam = (LPARAM) (LPWSTR) szStatus;
 ```
 

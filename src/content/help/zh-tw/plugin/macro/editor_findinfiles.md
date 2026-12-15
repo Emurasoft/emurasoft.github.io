@@ -4,8 +4,10 @@
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) 消息。
 
 ```cpp
-Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
+BOOL Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
+
+只有在包含 plugin.h 之前定義了 `EE_STRICT` 時，此內嵌函式才可用。
 
 ## 參數
 

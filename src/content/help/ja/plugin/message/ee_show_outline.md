@@ -5,7 +5,7 @@
 
 ```cpp
 EE_SHOW_OUTLINE
-wParam = (WPARAM) nFlags;
+wParam = (WPARAM) (INT_PTR) nFlags;
 lParam = 0;
 ```
 

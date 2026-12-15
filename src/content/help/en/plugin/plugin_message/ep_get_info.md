@@ -27,7 +27,7 @@ Specifies the type of information requested. It is one of the following values.
 | EPGI\_MIN\_EE\_VERSION | Returns the oldest version number of supported EmEditor \* 1000. Not sent by EmEditor. |
 | EPGI\_SUPPORT\_EE\_PRO | Returns TRUE if EmEditor Professional is supported. Not sent by EmEditor. |
 | EPGI\_SUPPORT\_EE\_STD | Returns TRUE if EmEditor Standard is supported. Not sent by EmEditor. |
-| EPGI\_USE\_CUSTOM\_BAR | Returns TRUE if the plug-in displays a custom bar. The plug-in is then listed with the other bars in the pane menu. (Supported on Version 25.1 or later) |
+| EPGI\_USE\_CUSTOM\_BAR | Returns TRUE if the plug-in displays a custom bar. The plug-in is then listed with the other bars in the [Custom Bar Options](../../cmd/window/pane_menu) menu. (Supported on Version 25.1 or later) |
 
 ## Return Values
 

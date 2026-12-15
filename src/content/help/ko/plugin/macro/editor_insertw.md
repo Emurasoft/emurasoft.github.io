@@ -3,7 +3,7 @@
 현재 커서 위치에 유니코드 문자열을 삽입합니다. 기존 문자열을 덮어쓰지 않습니다. 이 인라인 함수를 사용하거나 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+void Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## 매개 변수

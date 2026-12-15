@@ -33,13 +33,40 @@ typedef struct _CONVERT_INFO {
 | FLAG\_MAKE\_LOWER\_L | 转换为小写字符（与区域设置相关）。 |
 | FLAG\_MAKE\_UPPER\_L | 转换为大写字符（与区域设置相关）。 |
 | FLAG\_CAPITALIZE\_L | 将每个单词的首字母大写（与区域设置相关）。 |
+| FLAG\_NORM\_FORM\_C | 规范化为 Unicode 标准化形式 C。 |
+| FLAG\_NORM\_FORM\_D | 规范化为 Unicode 标准化形式 D。 |
+| FLAG\_NORM\_FORM\_KC | 规范化为 Unicode 标准化形式 KC。 |
+| FLAG\_NORM\_FORM\_KD | 规范化为 Unicode 标准化形式 KD。 |
+| FLAG\_TRIM\_RIGHT | 删除行尾的空格。 |
+| FLAG\_TRIM\_LEFT | 删除行首的空格。 |
+| FLAG\_INDENT | 增加行缩进。 |
+| FLAG\_UNINDENT | 减少行缩进。 |
+| FLAG\_ENCODE\_HTML\_CHAR\_REF | 转换为 HTML 字符引用。 |
+| FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | 转换为 HTML 字符实体引用。 |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | 解码 HTML 字符引用。 |
+| FLAG\_ENCODE\_UCN | 转换为通用字符名称。 |
+| FLAG\_DECODE\_UCN | 解码通用字符名称。 |
+| FLAG\_ENCODE\_PERCENT | 转换为百分比编码。 |
+| FLAG\_ENCODE\_PERCENT\_UTF8 | 转换为百分比编码 (UTF-8)。 |
+| FLAG\_DECODE\_PERCENT | 解码百分比编码。 |
+| FLAG\_DECODE\_PERCENT\_UTF8 | 解码百分比编码 (UTF-8)。 |
+| FLAG\_ENCODE\_BASE64 | 转换为 Base64。 |
+| FLAG\_ENCODE\_BASE64\_UTF8 | 转换为 Base64 (UTF-8)。 |
+| FLAG\_DECODE\_BASE64 | 解码 Base64。 |
+| FLAG\_DECODE\_BASE64\_UTF8 | 解码 Base64 (UTF-8)。 |
+| FLAG\_DECODE\_MIME\_BASE64 | 解码 MIME Base64。 |
+| FLAG\_MARKDOWN\_TO\_HTML | 将 Markdown 转换为 HTML。 |
+| FLAG\_HTML\_TO\_MARKDOWN | 将 HTML 转换为 Markdown。 |
+| FLAG\_MARKDOWN\_TO\_TEXT | 将 Markdown 转换为纯文本。 |
+| FLAG\_HTML\_TO\_TEXT | 将 HTML 转换为纯文本。 |
+| FLAG\_SORT\_SPLIT\_STRINGS | 按 `nSortFlags` 的指定，对由 `pszSeparator` 拆分的字符串进行排序或删除重复项。`pszSeparator` 不能为空，并且 `nSortFlags` 必须包括 SORT\_ENABLED 和/或 SORT\_DELETE\_DUPLICATE。 |
 | FLAG\_CONVERT\_SELECT\_ALL | 转换整个文本。如果没有设置该标志，EE\_CONVERT 只会转换选取部分的字符。 |
 | FLAG\_CONVERT\_KATA | 转换片假名。 |
 | FLAG\_CONVERT\_ALPHANUMERIC | 转换字母和数字字符。 |
 | FLAG\_CONVERT\_MARK | 转换标记。 |
 | FLAG\_CONVERT\_SPACE | 转换空格。 |
 | FLAG\_CONVERT\_KANA\_MARK | 转换假名标记。 |
-| FLAG\_CONVERT\_CUSTOM | 当指定 FLAG\_HAN\_TO\_ZEN 或 FLAG\_ZEN\_TO\_HAN 时，szChars 参数指定应转换哪些单个字符。如果指定了此值，则还必须指定 szChars 参数，并忽略 FLAG\_CONVERT\_KATA，FLAG\_CONVERT\_ALPHANUMERIC，FLAG\_CONVERT\_MARK，FLAG\_CONVERT\_SPACE，FLAG\_CONVERT\_KANA\_MARK 的值。 |
+| FLAG\_CONVERT\_CUSTOM | 当指定 FLAG\_HAN\_TO\_ZEN 或 FLAG\_ZEN\_TO\_HAN 时，`pszCustomChars` 字段指定应转换哪些单个字符。如果指定了此值，则还必须指定 `pszCustomChars` 字段，并忽略 FLAG\_CONVERT\_KATA，FLAG\_CONVERT\_ALPHANUMERIC，FLAG\_CONVERT\_MARK，FLAG\_CONVERT\_SPACE，FLAG\_CONVERT\_KANA\_MARK 的值。 |
 | FLAG\_JAPANESE\_YEN | 将 U+005C（反斜线号）转换为 U+FFE5（全角日元标记），反之亦然。 |
 | FLAG\_KOREAN\_WON | 将 U+005C（反斜线号）转换为 U+FFE6（全角韩元标记），反之亦然。 |
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | 将 U+0027（撇号）转换为 U+2019（右单引号），反之亦然。 |
@@ -47,11 +74,11 @@ typedef struct _CONVERT_INFO {
 
 `pszCustomChars`
 
-如果指定了 FLAG\_CONVERT\_CUSTOM，则可以设置要转换的单个全角字符的组合。如果不使用，请将此参数设置为 NULL。
+如果指定了 FLAG\_CONVERT\_CUSTOM，则可以设置要转换的单个全角字符的组合。即使转换为全角字符 (FLAG\_HAN\_TO\_ZEN)，也请指定字符的全角形式。如果不使用，请将此参数设置为 NULL。
 
 `pszSeparator`
 
-指定一个字符串作为拆分列时的分隔符。
+如果指定了 FLAG\_SORT\_SPLIT\_STRINGS，指定一个字符串作为拆分字符串时的分隔符。
 
 `pszLocale`
 

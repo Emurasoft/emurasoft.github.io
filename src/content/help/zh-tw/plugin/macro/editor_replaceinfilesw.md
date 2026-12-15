@@ -1,10 +1,10 @@
 # Editor\_ReplaceInFilesW
 
 在指定位置的多個檔案中取代一個 Unicode 字串。您能直接用該內嵌函式或明確地發送
-[EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 消息。
+[EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 消息。此內嵌函式已過時。較新的外掛程式應改用 [Editor\_ReplaceInFiles](editor_replaceinfiles) 內嵌函式。
 
 ```cpp
-Editor_ReplaceInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
+BOOL Editor_ReplaceInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );
 ```
 
 ## 參數

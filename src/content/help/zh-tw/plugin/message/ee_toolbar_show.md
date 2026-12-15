@@ -12,7 +12,7 @@ EE_TOOLBAR_SHOW
 
 `nToolbarID`
 
-指定要關閉的工具列。這會是 EE\_TOOLBAR\_OPEN 消息的返回值。
+指定要顯示或隱藏的工具列。這會是 EE\_TOOLBAR\_OPEN 消息的返回值。
 
 `bVisible`
 
@@ -24,4 +24,4 @@ EE_TOOLBAR_SHOW
 
 ## 支持版本
 
-Supported on EmEditor Professional Version 7.00 或之後的版本。
+支持 EmEditor Professional 7.00 或之後的版本。

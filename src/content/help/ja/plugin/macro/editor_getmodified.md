@@ -4,7 +4,7 @@
 [EE\_GET\_MODIFIED](../message/ee_get_modified) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetModified( HWND hwnd );
+BOOL Editor_GetModified( HWND hwnd );
 ```
 
 ## パラメーター

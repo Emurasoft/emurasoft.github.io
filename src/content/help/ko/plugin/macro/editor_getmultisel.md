@@ -3,7 +3,7 @@
 다중 선택을 사용할 수 있을 때 지정한 선택 영역의 정보를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
+UINT_PTR Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
 ```
 
 ## 매개 변수

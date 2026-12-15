@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
+BOOL Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
 ```
 
 ## 參數
@@ -13,9 +13,9 @@ Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-`nToolbarID`
+`nCustomRebarID`
 
-指定要關閉的工具列。這會是 EE\_TOOLBAR\_OPEN 消息的返回值。
+指定要顯示或隱藏的工具列。這會是 EE\_TOOLBAR\_OPEN 消息的返回值。
 
 `bVisible`
 

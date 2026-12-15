@@ -7,7 +7,7 @@ typedef struct _TOOLBAR_INFO {
 	size_t cbSize;
 	HWND hwndRebar;
 	HWND hwndClient;
-	LPCTSTR pszTitle;
+	LPCWSTR pszTitle;
 	UINT nMask;
 	UINT nID;
 	UINT nFlags;
@@ -63,7 +63,7 @@ EmEditor 存储处理到 rebar 窗口中当在 EE\_TOOLBAR\_OPEN 消息处理器
 
 `nFlags`
 
-工具栏被关闭的原因。
+[EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息不使用此字段。在 EVENT\_TOOLBAR\_CLOSED 事件中，此字段包含工具栏被关闭的原因。
 
 |     |     |
 | --- | --- |

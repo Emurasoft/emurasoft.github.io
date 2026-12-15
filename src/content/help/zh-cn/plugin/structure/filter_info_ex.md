@@ -47,6 +47,7 @@ typedef struct _FILTER_INFO_EX {
 | FLAG\_FIND\_REG\_EXP | 使用一个正则表达式。 |
 | FLAG\_FIND\_REMOVE\_LAST | 删除前一次添加的筛选级别。 |
 | FLAG\_FIND\_UNBOOKMARKED\_ONLY | 仅匹配不是书签行的行。此标志不能与 FLAG\_FIND\_BOOKMARKED\_ONLY 合用。 |
+| FLAG\_FIND\_WHOLE\_STRING | 匹配整个字符串。 |
 | FLAG\_FILTER\_BEGIN | 指定一个开始筛选。此标志不能与 FLAG\_FILTER\_END 合用。 |
 | FLAG\_FILTER\_END | 指定一个结束筛选。此标志不能与 FLAG\_FILTER\_BEGIN 合用。 |
 

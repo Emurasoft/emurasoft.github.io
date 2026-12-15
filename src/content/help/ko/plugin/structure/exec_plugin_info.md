@@ -17,11 +17,11 @@ typedef struct _EXEC_PLUGIN_INFO {
 
 `cbSize`
 
-이 구조체의 크기 sizeof( EE\_PLUGIN\_INFO )를 지정합니다.
+이 구조체의 크기 sizeof( EXEC\_PLUGIN\_INFO )를 지정합니다.
 
 `nFlags`
 
-다음 값의 조합을 지정합니다. eePluginExecuteCommand, eePluginUserMessage, eePluginQueryStatus는 서로 배타적으로 지정해야 합니다.
+다음 값의 조합을 지정합니다. PLUGIN\_FLAG\_EXEC\_COMMAND, PLUGIN\_FLAG\_USER\_MSG, PLUGIN\_FLAG\_QUERY\_STATUS는 서로 배타적으로 지정해야 합니다.
 
 |     |     |
 | --- | --- |
@@ -41,6 +41,15 @@ typedef struct _EXEC_PLUGIN_INFO {
 `lParam`
 
 플러그 인에 보낼 두 번째 매개 변수를 지정합니다. 매개 변수의 의미는 각 플러그 인에 따라 다릅니다.
+
+`nResult`
+
+결과를 받습니다. PLUGIN\_FLAG\_USER\_MSG를 지정했으면 플러그 인이 반환하는 값입니다. PLUGIN\_FLAG\_QUERY\_STATUS를 지정했으면 다음 값의 조합입니다. 그 밖의 경우에는 0입니다.
+
+|     |     |
+| --- | --- |
+| STATUS\_ENABLED | 플러그 인 명령이 사용 가능합니다. |
+| STATUS\_LATCHED | 플러그 인 명령이 선택(체크)되어 있습니다. |
 
 ## 버전
 

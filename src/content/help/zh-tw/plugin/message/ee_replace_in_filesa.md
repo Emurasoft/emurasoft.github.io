@@ -1,19 +1,19 @@
 # EE\_REPLACE\_IN\_FILESA
 
-從指定路徑的多個檔案中搜尋一個 ANSI 字符串。被搜尋的檔案列表會在當前視窗中顯示。如果當前文檔被修改，會顯示是否將更改保存到當前檔案的提示消息框。您能明確地發送該消息或用
+在指定路徑的多個檔案中替換一個 ANSI 字符串。您能明確地發送該消息或用
 [Editor\_ReplaceInFilesA](../macro/editor_replaceinfilesa) 內嵌函式。
 
 ```cpp
 EE_REPLACE_IN_FILESA
 wParam = 0;
-lParam = (LPARAM) (GREP_INFOA) pGrepInfo;
+lParam = (LPARAM) (GREP_INFOA*) pGrepInfo;
 ```
 
 ## 參數
 
 `pGrepInfo`
 
-指定一個指針指向 [GREP\_INFOW 結構](../structure/grep_infow)。
+指定一個指針指向 [GREP\_INFOA 結構](../structure/grep_infoa)。
 
 ## 返回值
 

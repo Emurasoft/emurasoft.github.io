@@ -3,7 +3,8 @@
 决定一个字符串是否与一个指定的正则表达式相匹配。你能直接用该内联函数或明确地发送 [EE\_MATCH\_REGEX](../message/ee_match_regex) 消息。
 
 ```cpp
-Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
+int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO_EX* pMatchRegexInfo );
+int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 ```
 
 ## 参数
@@ -14,7 +15,7 @@ Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 
 `pMatchRegexInfo`
 
-指针指向 [MATCH\_REGEX\_INFO 结构](../structure/match_regex_info)。
+指针指向 [MATCH\_REGEX\_INFO\_EX 结构](../structure/match_regex_info_ex) 或 [MATCH\_REGEX\_INFO 结构](../structure/match_regex_info)。
 
 ## 返回值
 

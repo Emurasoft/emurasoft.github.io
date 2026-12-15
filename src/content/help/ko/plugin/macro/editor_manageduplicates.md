@@ -3,7 +3,7 @@
 중복 줄을 삭제하거나 책갈피를 설정합니다. 이 인라인 함수를 사용하거나 [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColumns, INT_PTR* pnFound, int nNumOfColumnsToCombine = 0, int* anColumnsToCombine = NULL, LPCWSTR pszInsert = NULL, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
+HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColumns, INT_PTR* pnFound, int nNumOfColumnsToCombine = 0, int* anColumnsToCombine = NULL, LPCWSTR pszInsert = NULL, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## 매개 변수
@@ -20,12 +20,11 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | --- | --- |
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 인접한 줄만 검사합니다. 이 플래그는 문서가 이미 정렬되어 있는 경우에 유용합니다. |
 | MANAGE\_DUPLICATES\_BOOKMARK | 중복 줄에 책갈피를 설정합니다. 이 플래그를 지정하지 않으면 메시지는 중복 줄을 삭제합니다. |
-| MANAGE\_DUPLICATES\_COMBINE | CSV 문서에서 세로로 인접한 중복 셀을 결합합니다. |
 | MANAGE\_DUPLICATES\_IGNORE\_CASE | 대/소문자를 무시합니다. |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | CSV 문서에서 중복 줄을 삭제하거나 책갈피를 설정할 때 빈 셀을 모두 무시합니다. 여러 열을 지정한 경우 무시되려면 지정한 열의 모든 셀이 비어 있어야 합니다. |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | 중복 줄을 삭제하거나 책갈피를 설정할 때 빈 줄을 모두 무시합니다. |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | 각 중복 항목의 모든 줄을 삭제하거나 책갈피를 설정합니다. |
-| MANAGE\_DUPLICATES\_INSPECT\_SEL\_ONLY | 세로 선택 영역 또는 다중 선택 영역이 있을 때 선택한 문자열만 검사합니다. |
+| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 세로 선택 영역 또는 다중 선택 영역이 있을 때 선택한 문자열만 검사합니다. 이 상수는 plugin.h에서 MANAGE\_DUPLIDATES로 표기되어 있습니다. |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | 선택한 줄만 검사합니다. |
 
 `nNumOfColumns`
@@ -46,7 +45,7 @@ anColumns 필드에 지정한 열의 수를 지정합니다. 0이면 줄 전체�
 
 `anColumnsToCombine`
 
-결합할 열의 0부터 시작하는 인덱스 배열을 지정합니다. `nNumOfColumnsToCombine` 필드가 0이면 이 필드는 NULL일 수 있습니다.
+결합할 열의 0부터 시작하는 인덱스 배열을 지정합니다. `nNumOfColumnsToCombine` 필드가 0이면 이 필드는 NULL일 수 있습니다. `nNumOfColumns`가 0보다 큰 경우에만 열이 결합되며, 그렇지 않으면 `anColumnsToCombine`, `pszInsert`, `nCombineFlags`, `pszLocale`은 무시됩니다.
 
 `pszInsert`
 
@@ -63,6 +62,7 @@ CSV 문서에서 세로로 인접한 중복 셀을 결합할 때 삽입할 문�
 | NORM\_IGNORENONSPACE | 공간을 차지하지 않는 문자(결합 문자)를 무시합니다. |
 | NORM\_IGNORESYMBOLS | 기호를 무시합니다. |
 | NORM\_IGNOREWIDTH | 반각 문자와 전각 문자의 차이를 무시합니다. |
+| SORT\_ASCEND | 오름차순으로 정렬합니다. 이 플래그를 지정하지 않으면 내림차순으로 정렬합니다. |
 | SORT\_BINARY\_COMPARISON | 빠른 이진 비교를 사용하여 정렬합니다. 로캘 정보는 무시됩니다. |
 | SORT\_DATE | 날짜와 시간을 정렬합니다. |
 | SORT\_DELETE\_DUPLICATE | 분리된 문자열 중 중복을 제거합니다. |

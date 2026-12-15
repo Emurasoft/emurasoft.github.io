@@ -37,7 +37,7 @@ typedef struct _SORT_INFO {
 | SORT\_DIGITSASNUMBERS | 알파벳 순으로 정렬할 때에도 숫자를 수치로 정렬합니다. |
 | SORT\_DIGIT\_GROUPING | 숫자에서 자릿수 구분 기호를 허용합니다. |
 | SORT\_IGNORE\_PREFIX | 오름차순 정렬 또는 내림차순 정렬 명령을 사용할 때 앞에 있는 숫자가 아닌 문자를 무시합니다. |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | 세로 선택 영역 또는 다중 선택 영역이 있는 경우에도 줄 전체를 검사합니다. |
+| SORT\_INSPECT\_NOT\_SEL\_ONLY | 세로 선택 영역 또는 다중 선택 영역이 있는 경우에도 줄 전체를 검사합니다. 이 값은 SORT\_REMOVE\_EMPTY와 같으며, SORT\_COLUMNS를 지정하지 않은 경우 이 의미를 가집니다. |
 | SORT\_IPV4 | IPv4 주소를 정렬합니다. |
 | SORT\_IPV6 | IPv6 주소를 정렬합니다. |
 | SORT\_LENGTH | 문자 수로 문자열을 정렬합니다. |
@@ -47,7 +47,7 @@ typedef struct _SORT_INFO {
 | SORT\_GROUP\_IDENTICAL | 출현 빈도로 정렬할 때 동일한 문자열을 그룹으로 묶습니다. SORT\_OCCURRENCE와 함께 지정해야 합니다. |
 | SORT\_OCCURRENCE | 출현 빈도로 정렬합니다. |
 | SORT\_RANDOM | 무작위로 정렬합니다. |
-| SORT\_REMOVE\_EMPTY | SORT\_COLUMNS도 지정한 경우 지정한 줄에서 빈 셀을 가진 열을 제거합니다. |
+| SORT\_REMOVE\_EMPTY | SORT\_COLUMNS도 지정한 경우 지정한 줄에서 빈 셀을 가진 열을 제거합니다. 이 값은 SORT\_INSPECT\_NOT\_SEL\_ONLY와 같습니다. |
 | SORT\_REVERSE | 역순으로 정렬합니다. |
 | SORT\_SELECTION\_ONLY | 선택한 줄만 검사합니다. |
 | SORT\_STABLE | 안정적 정렬을 사용합니다. 안정적 정렬은 레코드의 상대적인 순서를 유지합니다. 안정적 정렬은 일반적으로 더 느립니다. |

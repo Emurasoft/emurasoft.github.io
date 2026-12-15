@@ -4,7 +4,7 @@ Retrieves the information of a specified selection when multiple selections
 are available. You can use this inline function or explicitly send the [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) message.
 
 ```cpp
-Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
+UINT_PTR Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
 ```
 
 ## Parameters

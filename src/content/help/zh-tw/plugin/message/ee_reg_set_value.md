@@ -12,7 +12,7 @@ wParam = 0;
 
 `pRegSetValueInfo`
 
-指針指向 [REG\_SET\_VALUE\_INFO 結構](../structure/reg_set_value_info)。
+指針指向 [REG\_SET\_VALUE\_INFO 結構](../structure/reg_set_value_info)。`cbSize` 成員必須為 sizeof(REG\_SET\_VALUE\_INFO)；否則，該消息不執行任何動作並返回零。
 
 ## 返回值
 

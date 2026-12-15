@@ -3,7 +3,7 @@
 Increments the reference number of the plug-in. You can use this inline function or explicitly send the [EE\_ADD\_REF](../message/ee_add_ref) message.
 
 ```cpp
-Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
+int Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
 ```
 
 ## Parameters

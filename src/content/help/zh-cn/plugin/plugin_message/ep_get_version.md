@@ -26,3 +26,7 @@ lParam = szVersion;
 ## 返回值
 
 返回值是一个能接收文本的缓冲区的必需大小。
+
+## 备注
+
+如果定义了 \_UNICODE，EP\_GET\_VERSION 被定义为 EP\_GET\_VERSIONW（szVersion 为 LPWSTR），否则被定义为 EP\_GET\_VERSIONA（szVersion 为 LPSTR）。EmEditor 首先发送 EP\_GET\_VERSIONW，如果插件没有返回版本，则发送 EP\_GET\_VERSIONA。如果两者都没有返回版本，EmEditor 会显示插件 DLL 的文件版本。

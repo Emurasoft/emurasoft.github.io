@@ -5,7 +5,7 @@
 ```cpp
 EE_LINE_INDEX
 wParam = (WPARAM) (BOOL) bLogical;
-lParam = (LPARAM) (int) yLine;
+lParam = (LPARAM) (UINT_PTR) yLine;
 ```
 
 ## 参数

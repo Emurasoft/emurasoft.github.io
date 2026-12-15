@@ -5,7 +5,7 @@
 消息。
 
 ```cpp
-Editor_EmptyUndoBuffer( HWND hwnd );
+void Editor_EmptyUndoBuffer( HWND hwnd );
 ```
 
 ## 參數

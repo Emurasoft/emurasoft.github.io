@@ -3,7 +3,7 @@
 CSV データを平らにして行に変換します。このインライン関数を使うか、または [EE\_UNPIVOT](../message/ee_unpivot) メッセージを直接送ることができます。
 
 ```cpp
-HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );
+HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );
 ```
 
 ## パラメーター

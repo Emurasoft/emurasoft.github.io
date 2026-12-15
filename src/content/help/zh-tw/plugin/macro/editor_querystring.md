@@ -3,8 +3,7 @@
 查詢與指定的命令相關聯的字串。您能直接用該內嵌函式或明確地發送 [EE\_QUERY\_STRING](../message/ee_query_string) 消息。
 
 ```cpp
-Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL
-bShortTitle = FALSE );
+BOOL Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = FALSE );
 ```
 
 ## 參數
@@ -36,7 +35,7 @@ bShortTitle = FALSE );
 
 `psz`
 
-指定要檢索字串的緩沖區。
+指定要檢索字串的緩沖區。緩沖區必須至少有 MAX\_PATH 個字元。
 
 ## 返回值
 

@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_RotateClip( HWND hwnd, int iDirection );
+UINT Editor_RotateClip( HWND hwnd, int iDirection );
 ```
 
 ## 參數
@@ -15,11 +15,11 @@ Editor_RotateClip( HWND hwnd, int iDirection );
 
 `iDirection`
 
-指定您想要在剪貼簿記錄上旋轉目前的位置的方向。
+指定旋轉的方向。如果此值為正，第一個（最新的）項目會移到剪貼簿記錄的末尾。如果此值為負，最後一個項目會移到最前面。如果此值為 0，剪貼簿記錄不會變更。
 
 ## 返回值
 
-如果成功的話，返回值是 1。如果消息失敗，返回值是 -1。
+如果成功的話，返回值是 1。如果剪貼簿記錄為空或 `iDirection` 為 0，返回值是 -1。
 
 ## 支持版本
 

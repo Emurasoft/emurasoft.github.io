@@ -4,7 +4,7 @@ CSV 열을 재정렬합니다. 이 메시지를 명시적으로 보내거나 [Ed
 
 ```cpp
 EE_REARRANGE_COLUMNS
-wParam = (WPARAM) (REARRANGE_COLULMNS_INFO*)pInfo;
+wParam = (WPARAM) (REARRANGE_COLUMNS_INFO*)pInfo;
 lParam = 0;
 ```
 
@@ -12,11 +12,11 @@ lParam = 0;
 
 `pInfo`
 
-[REARRANGE\_COLUMNS\_INFO](../structure/rearrange_columns_info) 구조체에 대한 포인터를 지정합니다.
+[REARRANGE\_COLUMNS\_INFO](../structure/rearrange_columns_info) 구조체에 대한 포인터를 지정합니다. `cbSize` 멤버는 sizeof(REARRANGE\_COLUMNS\_INFO)여야 합니다.
 
 ## 반환 값
 
-메시지가 성공하면 반환 값은 0입니다. 메시지가 실패하면 반환 값은 0이 아닌 값입니다.
+반환 값은 HRESULT입니다. 메시지가 성공하면 반환 값은 S\_OK (0)입니다. 메시지가 실패하면 반환 값은 오류 값입니다. 빠른 보기에서는 편집이 사용 가능하지 않으면 반환 값은 E\_NOTIMPL입니다.
 
 ## 버전
 

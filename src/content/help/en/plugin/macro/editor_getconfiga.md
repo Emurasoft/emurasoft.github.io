@@ -3,7 +3,7 @@
 Retrieves the selected configuration name as an ANSI string. You can use this inline function or explicitly send the [EE\_GET\_CONFIGA](../message/ee_get_configa) message.
 
 ```cpp
-Editor_GetConfigA( HWND hwnd, LPSTR szConfigName );
+void Editor_GetConfigA( HWND hwnd, LPSTR szConfigName );
 ```
 
 ## Parameters

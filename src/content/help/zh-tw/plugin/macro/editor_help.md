@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_Help( HWND hwnd, LPCTSTR szPageURL );
+void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
 ```
 
 ## 參數

@@ -10,7 +10,7 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 `hwnd`
 
-指定 EmEditor 視圖或框架的視窗控制程式碼。。
+指定 EmEditor 視圖或框架的視窗控制代碼。
 
 `iDestMode`
 

@@ -5,7 +5,7 @@
 消息。
 
 ```cpp
-Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
+void Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
 ```
 
 ## 參數

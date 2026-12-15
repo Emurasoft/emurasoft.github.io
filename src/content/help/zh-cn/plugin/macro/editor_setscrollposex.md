@@ -3,7 +3,7 @@
 指定滚动栏位置。你能直接用该内联函数或明确地发送 [EE\_SET\_SCROLL\_POS](../message/ee_set_scroll_pos) 消息。
 
 ```cpp
-Editor_SetScrollPos( HWND hwnd, POINT* pptPos, BOOL bCanMoveCursor );
+void Editor_SetScrollPosEx( HWND hwnd, POINT_PTR* pptPos, BOOL bCanMoveCursor );
 ```
 
 ## 参数
@@ -14,7 +14,7 @@ Editor_SetScrollPos( HWND hwnd, POINT* pptPos, BOOL bCanMoveCursor );
 
 `pptPos`
 
-指针指向一个指定滚动栏位置的 [POINT\_PTR](../structure/point_ptr)。光标位置将不会被改变。
+指针指向一个指定滚动栏位置的 [POINT\_PTR 结构](../structure/point_ptr)。
 
 `bCanMoveCursor`
 

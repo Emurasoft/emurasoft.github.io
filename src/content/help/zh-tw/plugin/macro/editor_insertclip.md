@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
+UINT Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 ```
 
 ## 參數
@@ -33,7 +33,7 @@ Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 ## 返回值
 
-返回值是剪貼簿記錄上的新文字被插入的位置處。如果消息失敗，返回值是 －１。
+返回值是剪貼簿記錄上的新文字被插入的位置處。如果消息失敗，返回值是 -1。
 
 ## 支持版本
 

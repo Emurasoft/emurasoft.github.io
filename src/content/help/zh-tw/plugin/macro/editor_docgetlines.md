@@ -3,8 +3,8 @@
 檢索指定文檔的行數。您能直接用該內嵌函式或明確地發送 [EE\_GET\_LINES](../message/ee_get_lines) 消息。
 
 ```cpp
-Editor_GetLines( HWND hwnd, int iDoc, int nLogical );
-Editor_GetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
+UINT_PTR Editor_DocGetLines( HWND hwnd, int iDoc, int nLogical );
+UINT_PTR Editor_DocGetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
 ```
 
 ## 參數

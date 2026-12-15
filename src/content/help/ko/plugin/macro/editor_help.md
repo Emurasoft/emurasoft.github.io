@@ -3,7 +3,7 @@
 도움말의 지정한 페이지를 표시합니다. 이 인라인 함수를 사용하거나 [EE\_HELP](../message/ee_help) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_Help( HWND hwnd, LPCTSTR szPageURL );
+void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
 ```
 
 ## 매개 변수

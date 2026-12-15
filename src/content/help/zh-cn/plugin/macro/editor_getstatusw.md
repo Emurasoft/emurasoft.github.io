@@ -1,9 +1,9 @@
 # Editor\_GetStatusW
 
-检索显示在状态栏上的 Unicode 文本。你能直接用该内联函数或明确地发送 [EE\_GET\_STATUSW message](../message/ee_get_statusw).
+检索显示在状态栏上的 Unicode 文本。你能直接用该内联函数或明确地发送 [EE\_GET\_STATUSW 消息](../message/ee_get_statusw)。
 
 ```cpp
-Editor_GetStatusW( HWND hwnd, LPWSTR szStatus, UINT nBufSize );
+UINT_PTR Editor_GetStatusW( HWND hwnd, LPCWSTR szStatus, UINT_PTR nBufSize );
 ```
 
 ## 参数

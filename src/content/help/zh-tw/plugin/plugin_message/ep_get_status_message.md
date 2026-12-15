@@ -1,0 +1,32 @@
+# EP\_GET\_STATUS\_MESSAGE
+
+檢索用 \\n 與工具列提示文字合併的狀態列文字。
+
+```
+EP_GET_STATUS_MESSAGE
+hwnd = hwndParent;
+wParam = cch;
+lParam = (LPARAM) (LPWSTR) szText;
+```
+
+## 參數
+
+`hwndParent`
+
+EmEditor 檢視的視窗控制代碼。這個值可以是 NULL。
+
+`cch`
+
+指定要複製到緩沖區的最大字元數，包括 NULL 字元。
+
+`szText`
+
+指針指向會接收文字的緩沖區。
+
+## 返回值
+
+返回值是一個能接收文字的緩沖區的必需大小。
+
+## 備註
+
+當 [GetStatusMessageID](../exports/index) 導出函數返回零時，EmEditor 會發送這個消息。

@@ -3,7 +3,7 @@
 지정한 파일의 내용을 커서 위치에 삽입합니다. 파일 이름은 유니코드 문자열로 지정합니다. 이 인라인 함수를 사용하거나 [EE\_INSERT\_FILEW 메시지](../message/ee_insert_filew)를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_InsertFileW( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCWSTR
+BOOL Editor_InsertFileW( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCWSTR
 szFileName );
 ```
 
@@ -13,9 +13,9 @@ szFileName );
 
 EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
-`pLoadFileInfo`
+`plfi`
 
-[LOAD\_FILE\_INFO](../structure/load_file_info) 구조체에 대한 포인터입니다. 이 매개 변수가 NULL이면 Editor\_InsertFileW는 속성에 미리 정의된 방법으로 파일을 엽니다.
+[LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 구조체에 대한 포인터입니다. 이 매개 변수가 NULL이면 Editor\_InsertFileW는 현재 구성의 인코딩으로 파일을 삽입합니다.
 
 `szFileName`
 

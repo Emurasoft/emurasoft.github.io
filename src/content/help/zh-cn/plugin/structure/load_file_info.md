@@ -3,11 +3,14 @@
 用于 [Editor\_LoadFileA](../macro/editor_loadfilea)
 和 [Editor\_LoadFileW](../macro/editor_loadfilew)
 内联函数 ( [EE\_LOAD\_FILEA](../message/ee_load_filea) 和
-[EE\_LOAD\_FILEW](../message/ee_load_filew) 消息) 中。
+[EE\_LOAD\_FILEW](../message/ee_load_filew) 消息)，以及 [Editor\_InsertFileA](../macro/editor_insertfilea)
+和 [Editor\_InsertFileW](../macro/editor_insertfilew)
+内联函数 ( [EE\_INSERT\_FILEA](../message/ee_insert_filea) 和
+[EE\_INSERT\_FILEW](../message/ee_insert_filew) 消息) 中。
 
 ```cpp
 typedef struct _LOAD_FILE_INFO_EX {
-	UINT cbSize;
+	size_t cbSize;
 	UINT nCP;
 	BOOL bDetectUnicode;
 	BOOL bDetectAll;
@@ -17,11 +20,27 @@ typedef struct _LOAD_FILE_INFO_EX {
 } LOAD_FILE_INFO_EX;
 ```
 
-## Fields
+[EE\_LOAD\_FILEA](../message/ee_load_filea) 和 [EE\_LOAD\_FILEW](../message/ee_load_filew) 消息也接受 LOAD\_FILE\_INFO\_EX\_V2 结构，该结构增加了初始光标位置。
+
+```cpp
+typedef struct _LOAD_FILE_INFO_EX_V2 {
+	size_t cbSize;
+	UINT nCP;
+	BOOL bDetectUnicode;
+	BOOL bDetectAll;
+	BOOL bDetectCharset;
+	BOOL bDetectUTF8;
+	UINT nFlags;
+	INT_PTR xCursor;
+	INT_PTR yCursor;
+} LOAD_FILE_INFO_EX_V2;
+```
+
+## 字段
 
 `cbSize`
 
-一定是 sizeof(LOAD\_FILE\_INFO\_EX)。
+一定是 sizeof(LOAD\_FILE\_INFO\_EX)，或者要使用 `xCursor` 和 `yCursor` 字段时为 sizeof(LOAD\_FILE\_INFO\_EX\_V2)。
 
 `nCP`
 
@@ -29,6 +48,7 @@ typedef struct _LOAD_FILE_INFO_EX {
 
 |     |     |
 | --- | --- |
+| CODEPAGE\_CONFIG | 使用与打开的文件相关联的配置中指定的文件编码。 |
 | CODEPAGE\_ANSI | 标准 ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
 | CODEPAGE\_UNICODE\_BIGENDIAN | Unicode big endian |
@@ -68,3 +88,11 @@ typedef struct _LOAD_FILE_INFO_EX {
 | LFI\_USE\_DISK\_MODE | 打开文件时使用启用硬盘模式。 |
 | LFI\_DONT\_USE\_DISK\_MODE | 打开文件时不使用启用硬盘模式。如果既没有指定 LFI\_USE\_DISK\_MODE 也没有指定 LFI\_DONT\_USE\_DISK\_MODE，EmEditor 会根据要打开的文件大小自动选择使用启用硬盘模式。 |
 | LFI\_DONT\_ADD\_RECENT | 不将文件路径添加到最近的文件列表中。 |
+
+`xCursor`
+
+仅限 LOAD\_FILE\_INFO\_EX\_V2。指定打开文件后放置光标的列 (逻辑坐标，从 0 开始)。如果要保留默认光标位置，请为 `xCursor` 和 `yCursor` 都指定 INT\_MIN。
+
+`yCursor`
+
+仅限 LOAD\_FILE\_INFO\_EX\_V2。指定打开文件后放置光标的行 (逻辑坐标，从 0 开始)。

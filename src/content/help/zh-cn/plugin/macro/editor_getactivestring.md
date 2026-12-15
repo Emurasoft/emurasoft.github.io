@@ -3,7 +3,7 @@
 检索活动字符串。你能用这个内联函数或明确地发送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息。
 
 ```cpp
-Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
+int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 ```
 
 ## 参数
@@ -12,7 +12,7 @@ Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-`pTipInfo`
+`pInfo`
 
 指针指向 [ACTIVE\_STRING\_INFO](../structure/active_string_info) 结构。
 

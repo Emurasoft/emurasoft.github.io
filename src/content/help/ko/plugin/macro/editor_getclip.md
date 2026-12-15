@@ -3,7 +3,7 @@
 클립보드 기록의 지정한 위치에 있는 텍스트를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags );
+UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags );
 ```
 
 ## 매개 변수
@@ -24,9 +24,9 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 클립보드 기록에서의 위치를 지정합니다. (UINT)-1을 지정하면 클립보드 기록이 아니라 실제 클립보드 내용을 가져옵니다.
 
-`nFlags`
+`pnFlags`
 
-이 값에는 실제 클립보드 형식이 채워집니다.
+실제 클립보드 형식이 채워지는 변수에 대한 포인터입니다. 이 포인터는 NULL이면 안 됩니다. 이 변수는 입력으로도 읽히므로 호출하기 전에 초기화하십시오. 0을 지정하거나, 클립보드 기록에 있는 텍스트의 HTML 형식을 가져오려면 CI\_FLAG\_HTML을 지정합니다.
 
 |     |     |
 | --- | --- |

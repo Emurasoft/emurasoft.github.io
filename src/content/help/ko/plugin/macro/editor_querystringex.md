@@ -3,7 +3,7 @@
 지정한 명령과 연결된 문자열을 조회합니다. 이 인라인 함수는 MAX\_PATH 문자를 넘는 긴 파일 경로를 지원합니다. 이 인라인 함수를 사용하거나 [EE\_QUERY\_STRING\_EX](../message/ee_query_string_ex) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
+HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );
 ```
 
 ## 매개 변수

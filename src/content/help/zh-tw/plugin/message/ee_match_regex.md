@@ -5,14 +5,14 @@
 ```cpp
 EE_MATCH_REGEX
 wParam = 0;
-lParam = (LPARAM) (MATCH_REGEX_INFO*) pMatchRegexInfo;
+lParam = (LPARAM) (MATCH_REGEX_INFO_EX*) pMatchRegexInfo;
 ```
 
 ## 參數
 
 `pMatchRegexInfo`
 
-指針指向 [MATCH\_REGEX\_INFO 結構](../structure/match_regex_info)。
+指針指向 [MATCH\_REGEX\_INFO\_EX 結構](../structure/match_regex_info_ex) 或 [MATCH\_REGEX\_INFO 結構](../structure/match_regex_info)。
 
 ## 返回值
 

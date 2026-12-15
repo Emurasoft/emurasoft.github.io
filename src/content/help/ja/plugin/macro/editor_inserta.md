@@ -3,7 +3,7 @@
 カーソル位置にANSI文字列を挿入します。このインライン関数を使うか、または [EE\_INSERT\_STRINGAメッセージ](../message/ee_insert_stringa) を直接送ることができます。
 
 ```cpp
-Editor_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+void Editor_InsertA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## パラメーター

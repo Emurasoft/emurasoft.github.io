@@ -3,7 +3,7 @@
 키 열을 지정하여 JOIN 연산과 비슷한 방법으로 두 CSV 문서를 결합하고 새 문서를 만듭니다. 이 인라인 함수를 사용하거나 [EE\_JOIN](../message/ee_join) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, LPCWSTR pszDocument2, LPCWSTR pszColumn2, LPCWSTR pszSelect, int* piDocument3 );
+int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, LPCWSTR pszDocument2, LPCWSTR pszColumn2, LPCWSTR pszSelect, LPCWSTR pszSeparator, int nLimit, int* piDocument3 );
 ```
 
 ## 매개 변수
@@ -53,6 +53,14 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 `pszSelect`
 
 출력 문서에 포함할 열을 선택하는 문자열을 지정합니다. 예: "file1.csv>column1,file2.csv>column2".
+
+`pszSeparator`
+
+셀을 분할할 때 구분 기호로 사용할 문자열을 지정합니다. JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 또는 JOIN\_FLAG\_MATCH\_SPLIT\_ONE을 지정하지 않으면 이 매개 변수는 무시됩니다.
+
+`nLimit`
+
+셀당 최대 분할 수를 지정합니다. 0을 지정하면 분할 수는 제한되지 않습니다. JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 또는 JOIN\_FLAG\_MATCH\_SPLIT\_ONE을 지정하지 않으면 이 매개 변수는 무시됩니다.
 
 `piDocument3`
 

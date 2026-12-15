@@ -5,7 +5,7 @@ display coordinates. You can use this inline function or explicitly send the
 [EE\_DEV\_TO\_VIEW](../message/ee_dev_to_view) message.
 
 ```cpp
-Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
+void Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
 ```
 
 ## Parameters

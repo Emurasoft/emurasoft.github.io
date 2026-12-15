@@ -3,8 +3,10 @@
 在指定位置替换多个文件中的多个字符串。你能直接用该内联函数或明确地发送 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 消息。
 
 ```cpp
-Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
+BOOL Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
 ```
+
+仅当在包含 plugin.h 之前定义了 `EE_STRICT` 时，此内联函数才可用。
 
 ## 参数
 
@@ -16,7 +18,7 @@ Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GRE
 
 指针指向 [FIND\_REPLACE\_INFO 结构](../structure/find_replace_info) 的数组。
 
-`pBatchGrepInfo`
+`pGrepInfo`
 
 指定指针指向 [BATCH\_GREP\_INFO 结构](../structure/batch_grep_info)。
 

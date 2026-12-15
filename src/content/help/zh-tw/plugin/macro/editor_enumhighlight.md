@@ -3,7 +3,7 @@
 列舉亮顯的字串。您能直接用該內嵌函式或明確地發送 [EE\_ENUM\_HIGHLIGHT](../message/ee_enum_highlight) 消息。
 
 ```cpp
-Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+size_t Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 ```
 
 ## 參數
@@ -25,7 +25,7 @@ The first character of each string represents the color and a combination of the
 |     |     |
 | --- | --- |
 | 從 0 到 9 | 顏色。用 HIGHLIGHT\_COLOR\_MASK 作為掩碼。 |
-| HIGHLIGHT\_WORD | 全詞符合時亮顯 |
+| HIGHLIGHT\_WORD | 全詞符合時亮顯。 |
 | HIGHLIGHT\_RIGHT\_SIDE | 亮顯到選定單字右側。 |
 | HIGHLIGHT\_INSIDE\_TAG | 僅在標記內。 |
 | HIGHLIGHT\_REG\_EXP | 規則運算式。 |

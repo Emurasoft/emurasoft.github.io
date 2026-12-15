@@ -50,9 +50,9 @@ typedef struct _BATCH_INFO {
 | FLAG\_REPLACE\_ALL | 替换所有匹配结果。 |
 | FLAG\_REPLACE\_SEL\_ONLY | 当被用 FLAG\_REPLACE\_ALL 指定时，仅在选区中替换。 |
 
-`nCount`
+`nTotalCount`
 
-\[out\] 返回匹配次数当 nBatchFlags 包括 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT 或 FLAG\_FIND\_FILTER 或 FLAG\_REPLACE\_ALL。
+\[out\] 返回匹配总次数当 nBatchFlags 包括 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT 或 FLAG\_FIND\_FILTER 或 FLAG\_REPLACE\_ALL。
 
 ## 版本
 

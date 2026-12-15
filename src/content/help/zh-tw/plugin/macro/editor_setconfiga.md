@@ -3,7 +3,7 @@
 變更為一個用 ANSI 字串指定的組態。您能直接用該內嵌函式或明確地發送 [EE\_SET\_CONFIGA](../message/ee_set_configa) 消息。
 
 ```cpp
-Editor_SetConfigA( HWND hwnd, LPCSTR szConfigName );
+BOOL Editor_SetConfigA( HWND hwnd, LPSTR szConfigName );
 ```
 
 ## 參數
@@ -18,4 +18,4 @@ Editor_SetConfigA( HWND hwnd, LPCSTR szConfigName );
 
 ## 返回值
 
-不使用返回值。
+如果指定的組態存在並已被選取，返回值為 TRUE。否則，返回值為 FALSE。

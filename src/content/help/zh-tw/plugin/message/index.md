@@ -47,7 +47,7 @@
 | [EE\_GET\_LINEW](ee_get_linew) | 檢索指定行的 Unicode 文字。 |
 | [EE\_GET\_MARGIN](ee_get_margin) | 檢索邊距大小。 |
 | [EE\_GET\_MODIFIED](ee_get_modified) | 檢索文字的修改狀態。 |
-| [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) | 當多個選區都可用時，檢索一個指定選區的信息。 |
+| [EE\_GET\_MULTI\_SEL](ee_get_multi_sel) | 當多個選區都可用時，檢索一個指定選區的信息。 |
 | [EE\_GET\_OUTLINE\_LEVEL](ee_get_outline_level) | 檢索指定邏輯行的大綱級別。 |
 | [EE\_GET\_OUTPUT\_STRING](ee_get_output_string) | 檢索輸出列中的文字。 |
 | [EE\_GET\_PAGE\_SIZE](ee_get_page_size) | 檢索頁面大小。 |
@@ -74,7 +74,6 @@
 | [EE\_INSERT\_STRINGA](ee_insert_stringa) | 把一個 ANSI 字串插入到目前的游標位置處。 |
 | [EE\_INSERT\_STRINGW](ee_insert_stringw) | 把一個 Unicode 字串插入到目前的游標位置處。 |
 | [EE\_IS\_CHAR\_HALF\_OR\_FULL](ee_is_char_half_or_full) | 決定一個指定的字元是全形還是半形。它也可以計算指定字串的總寬度。 |
-| [EE\_KEYBOARD\_PROP](ee_keyboard_prop) | 顯示指定命令 ID 和組態的鍵盤屬性。 |
 | [EE\_JOIN](ee_join) | 按指定索引鍵資料欄,用一個與 JOIN 操作類似的方法合併兩個 CSV 文檔,并創建一個新文檔。 |
 | [EE\_KEYBOARD\_PROP](ee_keyboard_prop) | 顯示指定命令 ID 和組態的鍵盤屬性。 |
 | [EE\_LINE\_FROM\_CHAR](ee_line_from_char) | 檢索包含指定字元索引 (序列位置) 的行的索引。 |
@@ -89,6 +88,7 @@
 | [EE\_MATCH\_REGEX](ee_match_regex) | 用規則運算式搜尋一個字串。 |
 | [EE\_NUMBERING](ee_numbering) | 在游標位置或垂直選擇處，插入編號。 |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | 為輸出列設置目前的目錄。 |
+| [EE\_OUTPUT\_PROCESS](ee_output_process) | 執行程式並將其輸出重新導向到輸出列，或傳送文字給執行中的程式。 |
 | [EE\_OUTPUT\_STRING](ee_output_string) | 追加一個字串到輸出列中。 |
 | [EE\_PIVOT\_TABLE](ee_pivot_table) | 在 CSV 文檔中建立樞紐分析表。 |
 | [EE\_QUERY\_STATUS](ee_query_status) | 查詢命令的狀態，無論命令是否被啟用，也不管命令是否處于被選中的狀態。 |
@@ -243,6 +243,7 @@ ee_manage_duplicates
 ee_match_regex
 ee_numbering
 ee_output_dir
+ee_output_process
 ee_output_string
 ee_pivot_table
 ee_query_status

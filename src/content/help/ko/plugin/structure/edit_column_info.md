@@ -37,15 +37,15 @@ sizeof( EDIT\_COLUMN\_INFO )를 지정합니다.
 
 `iColumn1`
 
-메시지를 적용할 첫 번째 열을 지정합니다.
+메시지를 적용할 첫 번째 열의 1부터 시작하는 인덱스를 지정합니다.
 
 `iColumn2`
 
-메시지를 적용할 마지막 열을 지정합니다.
+메시지를 적용할 마지막 열의 1부터 시작하는 인덱스를 지정합니다.
 
 `iColumnTo`
 
-COLUMN\_MOVE 또는 COLUMN\_COPY를 지정한 경우, 열을 그 앞으로 이동하거나 복사할 열을 지정합니다. 이 필드는 COLUMN\_MOVE 또는 COLUMN\_COPY를 지정한 경우에만 사용됩니다.
+COLUMN\_MOVE 또는 COLUMN\_COPY를 지정한 경우, 열을 그 앞으로 이동하거나 복사할 열의 1부터 시작하는 인덱스를 지정합니다. 이 필드는 COLUMN\_MOVE 또는 COLUMN\_COPY를 지정한 경우에만 사용됩니다.
 
 `pszInsert`
 

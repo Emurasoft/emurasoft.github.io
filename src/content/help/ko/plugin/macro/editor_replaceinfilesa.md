@@ -3,7 +3,7 @@
 지정한 위치의 여러 파일에서 ANSI 문자열을 바꿉니다. 이 인라인 함수를 사용하거나 [EE\_REPLACE\_IN\_FILESA 메시지](../message/ee_replace_in_filesa)를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+BOOL Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA* pGrepInfo );
 ```
 
 ## 매개 변수
@@ -14,7 +14,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `pGrepInfo`
 
-[GREP\_INFOW 구조체](../structure/grep_infow)에 대한 포인터를 지정합니다.
+[GREP\_INFOA 구조체](../structure/grep_infoa)에 대한 포인터를 지정합니다.
 
 ## 반환 값
 

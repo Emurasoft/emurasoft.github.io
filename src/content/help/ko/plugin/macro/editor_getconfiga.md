@@ -3,7 +3,7 @@
 선택된 구성 이름을 ANSI 문자열로 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_CONFIGA](../message/ee_get_configa) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetConfigA( HWND hwnd, LPSTR szConfigName );
+void Editor_GetConfigA( HWND hwnd, LPSTR szConfigName );
 ```
 
 ## 매개 변수

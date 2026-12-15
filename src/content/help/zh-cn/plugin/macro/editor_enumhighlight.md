@@ -3,7 +3,7 @@
 列举高亮的字符串。你能直接用该内联函数或明确地发送 [EE\_ENUM\_HIGHLIGHT](../message/ee_enum_highlight) 消息。
 
 ```cpp
-Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+size_t Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 ```
 
 ## 参数
@@ -20,7 +20,7 @@ Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 
 指定指针指向缓冲区来检索高亮字符串列表。在这个缓冲区内，由一个空字符分隔的可用的高亮字符串列表会被检索。两个空字符会被添加到高亮字符串列表末尾。如果指定的数值为 0，pBuf 是空 (NULL)。
 
-The first character of each string represents the color and a combination of the following values.
+每个字符串的第一个字符表示颜色和下列值的组合。
 
 |     |     |
 | --- | --- |

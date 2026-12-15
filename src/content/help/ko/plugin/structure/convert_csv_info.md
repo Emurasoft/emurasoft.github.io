@@ -30,8 +30,8 @@ sizeof( CONVERT\_CSV\_INFO )를 지정합니다.
 | --- | --- |
 | CSV\_HALF\_WIDTH | 속도를 높이기 위해 모든 문자를 반각 문자로 간주합니다. |
 | CSV\_DISCARD\_UNDO | 속도를 높이기 위해 실행 취소 정보를 버립니다. |
-| CSV_TRUNCATE_UNFIT | 문자열 길이가 열 너비를 넘으면 문자열을 자릅니다. |
-| CSV_PROMPT_INVALID | 잘못된 형식이 감지되면 경고합니다. |
+| CSV\_TRUNCATE\_UNFIT | 문자열 길이가 열 너비를 넘으면 문자열을 자릅니다. |
+| CSV\_PROMPT\_INVALID | 잘못된 형식이 감지되면 경고합니다. |
 
 `nSepCount`
 

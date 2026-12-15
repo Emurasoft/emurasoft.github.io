@@ -61,8 +61,10 @@ typedef struct _PIVOT_TABLE_INFO {
 | NORM\_IGNORENONSPACE | 忽略非空格字元。 |
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差異。 |
+| SORT\_ASCEND | 以遞增順序排序。 |
 | SORT\_BINARY\_COMPARISON | 使用更快的二進位排序算法進行排序，該算法忽略區域設定信息。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
+| SORT\_DESCEND | 以遞減順序排序。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也按數字排序。 |
 | SORT\_ENABLED | 對分割的字串進行排序。 |
 | SORT\_IGNORE\_PREFIX | 使用按數字升序排序或按數字降序排序命令時，將忽略開頭非數字字元。 |

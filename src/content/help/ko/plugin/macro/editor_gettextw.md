@@ -3,7 +3,7 @@
 문서의 텍스트를 가져옵니다. 문서에 `0x7ffffffe`개를 넘는 UTF-16 코드 단위가 있으면 텍스트는 그 길이로 잘립니다. 이 인라인 함수를 사용하거나 [EE\_GET\_TEXTW](../message/ee_get_textw) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetTextW( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+UINT_PTR Editor_GetTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 ```
 
 ## 매개 변수

@@ -13,7 +13,7 @@ lParam = 0;
 
 `hwndParent`
 
-EmEditor 프레임 창의 창 핸들입니다.
+EmEditor 프레임 창 또는 EmEditor 보기의 창 핸들입니다.
 
 `flag`
 
@@ -23,10 +23,11 @@ EmEditor 프레임 창의 창 핸들입니다.
 | --- | --- |
 | EPGI\_ALLOW\_OPEN\_SAME\_GROUP | 플러그 인이 EmEditor가 같은 그룹에서 새 파일을 여는 것을 허용하면 TRUE를 반환합니다. |
 | EPGI\_ALLOW\_MULTIPLE\_INSTANCES | 플러그 인이 여러 인스턴스를 지원하면 TRUE를 반환합니다. 플러그 인을 둘 이상의 프레임에서 동시에 실행할 수 있도록 하려면 이 메시지는 TRUE를 반환해야 합니다. 여러 인스턴스가 실행 중일 때는 전역 변수가 공유된다는 점에 유의하십시오. |
-| EPGI\_MAX\_EE\_VERSION | 지원되는 EmEditor의 가장 새로운 버전 번호 \* 1000을 반환합니다. |
-| EPGI\_MIN\_EE\_VERSION | 지원되는 EmEditor의 가장 오래된 버전 번호 \* 1000을 반환합니다. |
-| EPGI\_SUPPORT\_EE\_PRO | EmEditor Professional이 지원되면 TRUE를 반환합니다. |
-| EPGI\_SUPPORT\_EE\_STD | EmEditor Standard가 지원되면 TRUE를 반환합니다. |
+| EPGI\_MAX\_EE\_VERSION | 지원되는 EmEditor의 가장 새로운 버전 번호 \* 1000을 반환합니다. EmEditor는 보내지 않습니다. |
+| EPGI\_MIN\_EE\_VERSION | 지원되는 EmEditor의 가장 오래된 버전 번호 \* 1000을 반환합니다. EmEditor는 보내지 않습니다. |
+| EPGI\_SUPPORT\_EE\_PRO | EmEditor Professional이 지원되면 TRUE를 반환합니다. EmEditor는 보내지 않습니다. |
+| EPGI\_SUPPORT\_EE\_STD | EmEditor Standard가 지원되면 TRUE를 반환합니다. EmEditor는 보내지 않습니다. |
+| EPGI\_USE\_CUSTOM\_BAR | 플러그 인이 사용자 지정 바를 표시하면 TRUE를 반환합니다. 이 경우 플러그 인은 [사용자 지정 막대 옵션](../../cmd/window/pane_menu) 메뉴에 다른 바와 함께 표시됩니다. (버전 25.1 이상에서 지원됩니다.) |
 
 ## 반환 값
 

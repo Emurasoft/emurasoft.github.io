@@ -3,10 +3,14 @@
 출력 모음의 텍스트를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_OUTPUT\_STRING](../message/ee_get_output_string) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
+UINT Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
 ```
 
 ## 매개 변수
+
+`hwnd`
+
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `cchBuf`
 

@@ -3,7 +3,7 @@
 删除或把重复行设为书签。你能用这个内联函数或明确地发送 [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) 消息。
 
 ```cpp
-Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColumns, INT_PTR* pnFound, int nNumOfColumnsToCombine = 0, int* anColumnsToCombine = NULL, LPCWSTR pszInsert = NULL, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
+HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColumns, INT_PTR* pnFound, int nNumOfColumnsToCombine = 0, int* anColumnsToCombine = NULL, LPCWSTR pszInsert = NULL, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## 参数
@@ -20,19 +20,16 @@ Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColum
 | --- | --- |
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 仅检查相邻两行。这个标志在文档已排序后才可用。 |
 | MANAGE\_DUPLICATES\_BOOKMARK | 把重复行设为书签。如果没有指定该标志，会删除重复行。 |
-| MANAGE\_DUPLICATES\_COMBINE | 合并 CSV 文档中垂直相邻的重复单元格。 |
+| MANAGE\_DUPLICATES\_IGNORE\_CASE | 忽略大小写。 |
+| MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | 删除或把 CSV 文档中的重复行设为书签时，忽略所有空白单元格。当指定多个列时，指定列中的所有单元格必须为空以便忽略单元格。 |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | 在删除或设重复行为书签时，忽略空行。 |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | 删除或把全部的重复行设为书签。 |
-| MANAGE\_DUPLICATES\_INSPECT\_SEL\_ONLY | 当存在垂直选择或多重选择时，仅检查选取的字符串。 |
+| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 当存在垂直选择或多重选择时，仅检查选取的字符串。此常量在 plugin.h 中拼写为 MANAGE\_DUPLIDATES。 |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | 仅检查选取的部分。 |
-
-`nFound`
-
-该函数设置删除或标为书签的行的总数 (包括已标为书签的行)。
 
 `nNumOfColumns`
 
-指定在 `anColulmns` 字段中指定的列数。如果值为 0，会检查所有行。
+指定在 `anColumns` 字段中指定的列数。如果值为 0，会检查所有行。
 
 `anColumns`
 
@@ -48,7 +45,7 @@ Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColum
 
 `anColumnsToCombine`
 
-指定要合并的，从 0 开始索引的列的数组。该字段可以是 NULL 如果 `nNumOfColumnsToCombine` 字段为 0。
+指定要合并的，从 0 开始索引的列的数组。该字段可以是 NULL 如果 `nNumOfColumnsToCombine` 字段为 0。仅当 `nNumOfColumns` 大于 0 时才合并列；否则忽略 `anColumnsToCombine`、`pszInsert`、`nCombineFlags` 和 `pszLocale`。
 
 `pszInsert`
 
@@ -65,6 +62,7 @@ Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColum
 | NORM\_IGNORENONSPACE | 忽略非空格字符。 |
 | NORM\_IGNORESYMBOLS | 忽略符号。 |
 | NORM\_IGNOREWIDTH | 忽略半角和全角字符之间的差异。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此标志，则按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用忽略区域设置信息的快速二进制排序算法进行排序。 |
 | SORT\_DATE | 对日期和时间进行排序。 |
 | SORT\_DELETE\_DUPLICATE | 删除重复的拆分字符串。 |

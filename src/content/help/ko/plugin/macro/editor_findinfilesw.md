@@ -3,7 +3,7 @@
 지정한 위치의 여러 파일에서 유니코드 문자열을 검색합니다. 검색된 파일 목록은 현재 창에 표시됩니다. 현재 문서가 수정된 경우 현재 파일의 변경 내용을 저장할지 묻는 메시지가 표시됩니다. 이 인라인 함수는 더 이상 사용되지 않습니다. 새 플러그 인에서는 대신 [Editor\_FindInFiles 인라인 함수](editor_findinfiles)를 사용해야 합니다. 이 인라인 함수를 사용하거나 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_FindInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
+BOOL Editor_FindInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );
 ```
 
 ## 매개 변수

@@ -3,7 +3,7 @@
 指定光标位置。你能直接用该内联函数或明确地发送 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 消息。
 
 ```cpp
-Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## 参数
@@ -21,6 +21,8 @@ Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 | POS\_VIEW | 显示坐标 |
 | POS\_LOGICAL\_A | 逻辑坐标（把双字节字符计为两个） |
 | POS\_LOGICAL\_W | 逻辑坐标（把双字节字符计为一个） |
+| POS\_CELL\_LOGICAL | CSV 单元格单位（逻辑坐标） |
+| POS\_CELL\_VIEW | CSV 单元格单位（显示坐标） |
 | POS\_SCROLL\_ALWAYS | 当与 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用时，光标位置会移动即使当前光标位置已经可见。 |
 | POS\_SCROLL\_CENTER | 光标位置向窗口中心靠近。 |
 | POS\_SCROLL\_DONT\_CARE | 光标位置成为滚动变得最小的地方。 |

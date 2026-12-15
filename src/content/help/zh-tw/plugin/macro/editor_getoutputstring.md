@@ -4,10 +4,14 @@
 消息。
 
 ```cpp
-Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
+UINT Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
 ```
 
 ## 參數
+
+`hwnd`
+
+指定 EmEditor 視圖或框架的視窗控制代碼。
 
 `cchBuf`
 

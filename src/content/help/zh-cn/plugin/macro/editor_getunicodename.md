@@ -18,7 +18,7 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 `cchBuf`
 
-以字节为单位指定缓冲区大小，包括终止空字符。
+用字符数指定缓冲区大小，包括终止空字符。
 
 `pstrSrc`
 
@@ -26,11 +26,11 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 `cchSrc`
 
-指定在 `pstrSrc` 中指定的字符数。
+指定在 `pstrSrc` 中指定的字符数。如果指定 -1，`pstrSrc` 必须以空字符结尾，并使用其长度。
 
 ## 返回值
 
-如果 UNICODE\_NAME\_INFO 结构的 `cchBuf` 字段是零，那返回值则是用字符数表示的一个会接收文本的缓冲区的必需大小。
+如果 `cchBuf` 是零，那返回值则是用字符数表示的一个会接收文本的缓冲区的必需大小，包括终止空字符。如果 `cchBuf` 不是零，返回值是复制到缓冲区的字符数，不包括终止空字符。
 
 ## 版本
 

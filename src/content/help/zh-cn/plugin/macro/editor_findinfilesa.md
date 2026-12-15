@@ -4,7 +4,7 @@
 [EE\_FIND\_IN\_FILESA](../message/ee_find_in_filesa) 消息。
 
 ```cpp
-Editor_FindInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+BOOL Editor_FindInFilesA( HWND hwnd, GREP_INFOA* pGrepInfo );
 ```
 
 ## 参数

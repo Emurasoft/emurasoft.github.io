@@ -3,7 +3,7 @@
 递增插件的引用号。你能直接用该内联函数或明确地发送 [EE\_ADD\_REF](../message/ee_add_ref) 消息。
 
 ```cpp
-Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
+int Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
 ```
 
 ## 参数

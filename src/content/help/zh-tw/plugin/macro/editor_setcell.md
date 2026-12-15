@@ -4,16 +4,16 @@
 [EE\_GET\_CELL](../message/ee_set_cell) 消息。
 
 ```cpp
-Editor_SetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPCWSTR szString );
+HRESULT Editor_SetCell( HWND hwnd, GET_CELL_INFO* pCellInfo, LPCWSTR szString );
 ```
 
 ## 參數
 
 `hwnd`
 
-指定 EmEditor 視圖或方塊架的視窗控制代碼。
+指定 EmEditor 視圖或框架的視窗控制代碼。
 
-`pGetCellInfo`
+`pCellInfo`
 
 指針指向 [GET\_CELL\_INFO](../structure/get_cell_info) 結構。
 

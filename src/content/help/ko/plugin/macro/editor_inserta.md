@@ -3,7 +3,7 @@
 현재 커서 위치에 ANSI 문자열을 삽입합니다. 기존 문자열을 덮어쓰지 않습니다. 이 인라인 함수를 사용하거나 [EE\_INSERT\_STRINGA](../message/ee_insert_stringa) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_InsertA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+void Editor_InsertA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## 매개 변수

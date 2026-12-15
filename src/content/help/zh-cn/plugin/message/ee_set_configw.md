@@ -2,15 +2,19 @@
 
 变更为一个用 Unicode 字符串指定的配置。你能明确地发送该消息或用
 [Editor\_SetConfigW](../macro/editor_setconfigw)
-内联函数。
+内联函数或 [Editor\_DocSetConfigW](../macro/editor_docsetconfigw) 内联函数。
 
 ```cpp
 EE_SET_CONFIGW
-wParam = 0;
+wParam = MAKEWPARAM(0, (iDoc)+1);
 lParam = (LPARAM) (LPCWSTR) szConfigName;
 ```
 
 ## 参数
+
+`iDoc`
+
+指定目标文档的索引。应当在 wParam 参数的高字处指定一个以 1 为基准的索引。如果 wParam 参数的高字处指定了 0，那么当前活动的文档就会成为目标文档。
 
 `szConfigName`
 
@@ -18,4 +22,4 @@ lParam = (LPARAM) (LPCWSTR) szConfigName;
 
 ## 返回值
 
-不使用返回值。
+如果配置存在并被选择，返回 TRUE。否则，返回 FALSE。

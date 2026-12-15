@@ -3,8 +3,10 @@
 在指定位置取代多個檔案中的多個字串。你能直接用該內嵌函式或明確地發送 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 消息。
 
 ```cpp
-Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
+BOOL Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
 ```
+
+只有在包含 plugin.h 之前定義了 `EE_STRICT` 時，此內嵌函式才可用。
 
 ## 參數
 
@@ -16,7 +18,7 @@ Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GRE
 
 指針指向 [FIND\_REPLACE\_INFO 結構](../structure/find_replace_info) 的陣列。
 
-`pBatchGrepInfo`
+`pGrepInfo`
 
 指定指針指向 [BATCH\_GREP\_INFO 結構](../structure/batch_grep_info)。
 

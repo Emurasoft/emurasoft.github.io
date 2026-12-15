@@ -17,7 +17,7 @@ lParam = (LPARAM) (BOOL*) pbChecked;
 
 `pbChecked`
 
-指針指向一個接收勾選狀態的變量 (TRUE 表示所選命令已被選中，FALSE 則表示所選命令沒有被勾選) 。
+指針指向一個接收勾選狀態的變量 (TRUE 表示所選命令已被選中，FALSE 則表示所選命令沒有被勾選) 。這個參數不能是 NULL。如果是 NULL，返回值是零。
 
 ## 返回值
 

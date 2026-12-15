@@ -1,10 +1,10 @@
 # GREP\_INFO\_EX
 
-用於 [Editor\_FindInFiles 巨集](../macro/editor_findinfilesw)，
-[Editor\_ReplaceInFiles 巨集](../macro/editor_replaceinfilesw) ( [EE\_FIND\_IN\_FILESW 消息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 消息](../message/ee_replace_in_filesw)) 中。
+用於 [Editor\_FindInFiles 巨集](../macro/editor_findinfiles)，
+[Editor\_ReplaceInFiles 巨集](../macro/editor_replaceinfiles) ( [EE\_FIND\_IN\_FILESW 消息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 消息](../message/ee_replace_in_filesw)) 中。
 
 ```cpp
-typedef struct _GREP_INFOW {
+typedef struct _GREP_INFO_EX {
 	size_t cbSize;
 	UINT nCP;
 	UINT64 nFlags;
@@ -16,7 +16,7 @@ typedef struct _GREP_INFOW {
 	UINT nLimit;
 	UINT64 nTotalCount;
 	HRESULT hr;
-} GREP_INFOW;
+} GREP_INFO_EX;
 ```
 
 ## 欄位
@@ -57,7 +57,9 @@ typedef struct _GREP_INFOW {
 | FLAG\_FIND\_COUNT\_FREQUENCY | 從尋找結果中創建常用字串清單。必須與 FLAG\_FIND\_OUTPUT\_DISPLAY 合併使用。 |
 | FLAG\_FIND\_ESCAPE | 使用逸出數列。不能與 FLAG\_FIND\_REG\_EXP 合併使用。 |
 | FLAG\_FIND\_FUZZY | 使用模糊比對。 |
+| FLAG\_FIND\_IGNORE\_BINARY | 忽略二進位檔案。 |
 | FLAG\_FIND\_IGNORE\_FILES | 忽略被 `pszFilesToIgnore` 指定的檔案或資料夾。 |
+| FLAG\_FIND\_NUMBER\_RANGE | 符合數字範圍。此標志不能與 FLAG\_FIND\_ESCAPE 或 FLAG\_FIND\_REG\_EXP 合用。 |
 | FLAG\_FIND\_ONLY\_WORD | 符合整個單字。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路徑的子資料夾中搜索。 |
 | FLAG\_FIND\_REG\_EXP | 使用規則運算式。不能與 FLAG\_FIND\_ESCAPE 合併使用。 |
@@ -68,7 +70,9 @@ typedef struct _GREP_INFOW {
 | FLAG\_FIND\_OPEN\_FILTER | 直接打開包含指定字串的文檔，並且把指定字串設為篩選器。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 合併使用。 |
 | FLAG\_FIND\_OUTPUT | 在輸出列清單中顯示多檔尋找搜索結果。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 合併使用。 |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 將編碼名稱附加到檔案名。 |
+| FLAG\_FIND\_SAVE\_HISTORY | 將搜尋過的字串儲存到歷史記錄中。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 區分 CR 和 LF。 |
+| FLAG\_FIND\_SHOW\_IGNORED | 在結果中顯示被忽略的檔案。 |
 | FLAG\_REPLACE\_BACKUP | 儲存備份。不能與 FLAG\_REPLACE\_KEEP\_OPEN 合併使用。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | 儲存修改的檔案開啟。不能與 FLAG\_REPLACE\_BACKUP 合併使用。 |
 
@@ -78,7 +82,7 @@ typedef struct _GREP_INFOW {
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | 搜索結果將顯示檔案名和符合的字串。 |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 搜索結果將顯示檔案名，行號和符合的字串。 |
-| FLAG\_FIND\_FILE\_LINE\_TRUNCATED | 搜索結果將顯示檔案名、行號與符合的行。過長的行將被截斷。 |
+| FLAG\_FIND\_TRUNCATE | 搜索結果將顯示檔案名、行號與符合的行。過長的行將被截斷。 |
 | FLAG\_FIND\_FILENAMES\_ONLY | 搜索結果僅顯示檔案名，而包含搜索字串的整行將不顯示為結果。 |
 | FLAG\_FIND\_LINE\_ONLY | 搜索結果僅顯示包含搜索字串的整行。 |
 | FLAG\_FIND\_MATCHED\_ONLY | 搜索結果僅顯示符合的字串。 |

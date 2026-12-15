@@ -46,11 +46,11 @@ typedef struct _ATTR_INFO {
 | ATTR\_SINGLE\_QUOTE | 在单引号内。 |
 | ATTR\_TAG | 在一个标签内。 |
 
-`pszConfigScope`
+`szConfigScope`
 
 \[Out\] 该成员包含配置名称（范围）在活动文档上指定位置处，如果 nFlags 包含 AI\_NEED\_CONFIG\_SCOPE。
 
-`pszConfigDoc`
+`szConfigDoc`
 
 \[Out\] 该成员包含为活动文档选取的配置名称如果 nFlags 包含 AI\_NEED\_CONFIG\_DOC。
 

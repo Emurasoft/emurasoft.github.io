@@ -3,7 +3,7 @@
 检索被选取的 ANSI 文本。你能直接用该内联函数或明确地发送 [EE\_GET\_SEL\_TEXTA](../message/ee_get_sel_texta) 消息。
 
 ```cpp
-Editor_GetSelTextA( HWND hwnd, UINT nBufferSize, LPSTR szBuffer );
+UINT_PTR Editor_GetSelTextA( HWND hwnd, UINT_PTR nBufferSize, LPSTR szBuffer );
 ```
 
 ## 参数

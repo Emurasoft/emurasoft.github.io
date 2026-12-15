@@ -4,7 +4,7 @@
 [EE\_KEYBOARD\_PROP メッセージ](../message/ee_keyboard_prop) を直接送ることができます。
 
 ```cpp
-Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+BOOL Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 ```
 
 ## パラメーター

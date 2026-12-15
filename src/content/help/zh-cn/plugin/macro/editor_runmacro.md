@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszMacroFile_, LPCWSTR _pszText_, const POINT_PTR* _pptOrgPos_, POINT_PTR* _pptCodePos_, POINT_PTR* _pptErrorPos_, HGLOBAL* _phstrResult_ );
+HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR pszMacroFile, LPCWSTR pszText, const POINT_PTR* pptOrgPos, const POINT_PTR* pptCodePos, POINT_PTR* pptErrorPos, HGLOBAL* phstrResult );
 ```
 
 ## 参数
@@ -15,16 +15,17 @@ Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszM
 
 `nFlags`
 
-指定下列值之一。
+指定下列值之一，可以与 MACRO\_SYNC\_ONLY 组合。
 
 |     |     |
 | --- | --- |
 | RUN\_FILE | pszMacroFile 参数有效。 |
-| RUN\_TEXT | pszText parameter 参数有效。 |
+| RUN\_TEXT | pszText 参数有效。 |
+| MACRO\_SYNC\_ONLY | 同步执行宏。 |
 
 `nDefMacroLang`
 
-指定下列值的组合。
+指定下列值之一。
 
 |     |     |
 | --- | --- |
@@ -32,7 +33,6 @@ Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszM
 | MACRO\_LANG\_V8 | 该宏是 V8。 |
 | MACRO\_LANG\_VBSCRIPT | 该宏是 VBScript。 |
 | MACRO\_LANG\_UNKNOWN | 该宏语言未知。 |
-| MACRO\_SYNC\_ONLY | 同步执行宏。 |
 
 `pszMacroFile`
 

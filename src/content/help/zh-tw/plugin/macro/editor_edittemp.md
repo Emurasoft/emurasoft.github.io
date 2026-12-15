@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR pszIconPath, LPCWSTR pszConfig, UINT nEncoding, const POINT_PTR* pptInitialCaret = NULL, UINT nFlags = 0 );
+UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR pszIconPath, LPCWSTR pszConfig, UINT nEncoding, const POINT_PTR* pptInitialCaret = NULL, UINT nFlags = 0 );
 ```
 
 ## 參數
@@ -31,7 +31,7 @@ Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR pszIc
 
 `nEncoding`
 
-指定檔案的編碼。
+指定檔案的編碼。編碼常數列在[「EmEditor 巨集參考：編碼常數」](../../macro/const/const_encoding)中。
 
 `pptInitialCaret`
 

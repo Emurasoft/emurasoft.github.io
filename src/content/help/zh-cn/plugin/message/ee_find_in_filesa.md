@@ -6,7 +6,7 @@
 ```cpp
 EE_FIND_IN_FILESA
 wParam = 0;
-lParam = (LPARAM) (GREP_INFOA) pGrepInfo;
+lParam = (LPARAM) (GREP_INFOA*) pGrepInfo;
 ```
 
 ## 参数
@@ -15,7 +15,7 @@ lParam = (LPARAM) (GREP_INFOA) pGrepInfo;
 
 指定一个指针指向 [GREP\_INFOA 结构](../structure/grep_infoa)。
 
-## Return Value
+## 返回值
 
 返回 FALSE，如果用户中止，不然，返回 TRUE。
 

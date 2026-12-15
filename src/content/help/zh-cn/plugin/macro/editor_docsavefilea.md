@@ -4,7 +4,7 @@
 [EE\_SAVE\_FILEA](../message/ee_save_filea) 消息。
 
 ```cpp
-Editor_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName );
+BOOL Editor_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName );
 ```
 
 ## 参数

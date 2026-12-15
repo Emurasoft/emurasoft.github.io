@@ -3,8 +3,7 @@
 지정한 명령과 연결된 문자열을 조회합니다. 이 인라인 함수를 사용하거나 [EE\_QUERY\_STRING](../message/ee_query_string) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL
-bShortTitle = FALSE );
+BOOL Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = FALSE );
 ```
 
 ## 매개 변수
@@ -35,7 +34,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `psz`
 
-문자열을 받을 버퍼를 지정합니다.
+문자열을 받을 버퍼를 지정합니다. 버퍼는 MAX\_PATH 문자 이상이어야 합니다.
 
 ## 반환 값
 

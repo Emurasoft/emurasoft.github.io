@@ -1,10 +1,10 @@
 # Editor\_ReplaceW
 
-替换一个 Unicode 字符串。你能直接用该内联函数或明确地发送
-the [EE\_REPLACEW](../message/ee_replacew) 消息。
+替换一个 Unicode 字符串。此内联函数已过时。较新的插件应改用 Editor\_FindReplace 内联函数。你能直接用该内联函数或明确地发送
+[EE\_REPLACEW](../message/ee_replacew) 消息。
 
 ```cpp
-Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+int Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
 ```
 
 ## 参数

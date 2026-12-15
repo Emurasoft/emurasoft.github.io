@@ -3,7 +3,7 @@
 重新载入由一个 ANSI 字符串指定名称的配置。你能直接用该内联函数或明确地发送 [EE\_LOAD\_CONFIGA](../message/ee_load_configa) 消息。
 
 ```cpp
-Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+BOOL Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
 ```
 
 ## 参数
@@ -18,4 +18,4 @@ Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
 
 ## 返回值
 
-不使用返回值。
+如果指定的配置存在，返回值是 TRUE。否则，返回值是 FALSE。

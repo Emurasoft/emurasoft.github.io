@@ -4,7 +4,7 @@
 
 ```cpp
 typedef struct _FILTER_INFO {
-	UINT cchSize;
+	UINT cbSize;
 	UINT flags;
 	int iColumn;
 	LPCWSTR pszFilter;
@@ -15,7 +15,7 @@ typedef struct _FILTER_INFO {
 
 ## 字段
 
-`cch`
+`cbSize`
 
 指定这个结构的大小，sizeof( FILTER\_INFO )。
 

@@ -3,7 +3,7 @@
 在狀態列上顯示一條 ANSI 消息。您能直接用該內嵌函式或明確地發送 [EE\_SET\_STATUSA](../message/ee_set_statusa) 消息。
 
 ```cpp
-Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
+void Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 ```
 
 ## 參數

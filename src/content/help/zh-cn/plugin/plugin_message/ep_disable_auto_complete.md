@@ -4,16 +4,16 @@
 
 ```
 EP_DISABLE_AUTO_COMPLETE
-hwnd = hwndParent;
+hwnd = hwndView;
 wParam = 0;
 lParam = 0;
 ```
 
 ## 参数
 
-`hwndParent`
+`hwndView`
 
-插件设置对话框的窗口句柄。
+EmEditor 视图的窗口句柄。
 
 ## 返回值
 

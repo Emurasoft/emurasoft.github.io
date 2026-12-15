@@ -18,8 +18,8 @@ lParam = 0;
 |     |     |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
-| VERSION\_STD | EmEditor Standard |
+| VERSION\_FREE | EmEditor Free |
 
 ## 返回值
 
-返回被乘以 10000 的版本號。例如，如果版本號為 25.1.907，則返回值將為 251907。
+返回以 主版本 × 10000 + 次版本 × 1000 + 修訂版本 計算的版本號。例如，如果版本號為 25.1.907，則返回值將為 251907。

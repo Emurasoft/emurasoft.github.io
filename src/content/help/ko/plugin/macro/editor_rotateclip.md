@@ -3,7 +3,7 @@
 클립보드 기록에서의 현재 위치를 순환합니다. 이 인라인 함수를 사용하거나 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_RotateClip( HWND hwnd, int iDirection );
+UINT Editor_RotateClip( HWND hwnd, int iDirection );
 ```
 
 ## 매개 변수
@@ -14,11 +14,11 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `iDirection`
 
-클립보드 기록에서 현재 위치를 순환할 방향을 지정합니다.
+순환 방향을 지정합니다. 양수이면 첫 번째(가장 최근) 항목이 클립보드 기록의 끝으로 이동합니다. 음수이면 마지막 항목이 맨 앞으로 이동합니다. 0이면 클립보드 기록은 변경되지 않습니다.
 
 ## 반환 값
 
-성공하면 반환 값은 1입니다. 메시지가 실패하면 반환 값은 -1입니다.
+성공하면 반환 값은 1입니다. 클립보드 기록이 비어 있거나 `iDirection`이 0이면 반환 값은 -1입니다.
 
 ## 버전
 

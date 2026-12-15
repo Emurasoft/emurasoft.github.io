@@ -1,10 +1,10 @@
 # LOAD\_FILE\_INFO\_EX
 
-[Editor\_LoadFileA](../macro/editor_loadfilea) 및 [Editor\_LoadFileW](../macro/editor_loadfilew) 인라인 함수( [EE\_LOAD\_FILEA](../message/ee_load_filea) 및 [EE\_LOAD\_FILEW](../message/ee_load_filew) 메시지)에서 사용됩니다.
+[Editor\_LoadFileA](../macro/editor_loadfilea) 및 [Editor\_LoadFileW](../macro/editor_loadfilew) 인라인 함수( [EE\_LOAD\_FILEA](../message/ee_load_filea) 및 [EE\_LOAD\_FILEW](../message/ee_load_filew) 메시지)와 [Editor\_InsertFileA](../macro/editor_insertfilea) 및 [Editor\_InsertFileW](../macro/editor_insertfilew) 인라인 함수( [EE\_INSERT\_FILEA](../message/ee_insert_filea) 및 [EE\_INSERT\_FILEW](../message/ee_insert_filew) 메시지)에서 사용됩니다.
 
 ```cpp
 typedef struct _LOAD_FILE_INFO_EX {
-	UINT cbSize;
+	size_t cbSize;
 	UINT nCP;
 	BOOL bDetectUnicode;
 	BOOL bDetectAll;
@@ -14,11 +14,27 @@ typedef struct _LOAD_FILE_INFO_EX {
 } LOAD_FILE_INFO_EX;
 ```
 
+[EE\_LOAD\_FILEA](../message/ee_load_filea) 및 [EE\_LOAD\_FILEW](../message/ee_load_filew) 메시지는 초기 커서 위치를 추가한 LOAD\_FILE\_INFO\_EX\_V2 구조체도 받습니다.
+
+```cpp
+typedef struct _LOAD_FILE_INFO_EX_V2 {
+	size_t cbSize;
+	UINT nCP;
+	BOOL bDetectUnicode;
+	BOOL bDetectAll;
+	BOOL bDetectCharset;
+	BOOL bDetectUTF8;
+	UINT nFlags;
+	INT_PTR xCursor;
+	INT_PTR yCursor;
+} LOAD_FILE_INFO_EX_V2;
+```
+
 ## 필드
 
 `cbSize`
 
-sizeof(LOAD\_FILE\_INFO\_EX)여야 합니다.
+sizeof(LOAD\_FILE\_INFO\_EX)여야 하며, `xCursor` 및 `yCursor` 필드를 사용하려면 sizeof(LOAD\_FILE\_INFO\_EX\_V2)여야 합니다.
 
 `nCP`
 
@@ -66,3 +82,11 @@ TRUE이면 UTF-8을 감지합니다.
 | LFI\_USE\_DISK\_MODE | 파일을 열 때 디스크 기반 모드를 사용합니다. |
 | LFI\_DONT\_USE\_DISK\_MODE | 파일을 열 때 디스크 기반 모드를 사용하지 않습니다. LFI\_USE\_DISK\_MODE와 LFI\_DONT\_USE\_DISK\_MODE를 모두 지정하지 않으면 EmEditor는 열려는 파일의 크기에 따라 디스크 기반 모드 사용 여부를 자동으로 선택합니다. |
 | LFI\_DONT\_ADD\_RECENT | 최근 파일 목록에 파일 경로를 추가하지 않습니다. |
+
+`xCursor`
+
+LOAD\_FILE\_INFO\_EX\_V2 전용입니다. 파일을 연 후 커서를 놓을 0부터 시작하는 열을 논리 좌표로 지정합니다. 기본 커서 위치를 유지하려면 `xCursor`와 `yCursor`에 모두 INT\_MIN을 지정하십시오.
+
+`yCursor`
+
+LOAD\_FILE\_INFO\_EX\_V2 전용입니다. 파일을 연 후 커서를 놓을 0부터 시작하는 줄을 논리 좌표로 지정합니다.

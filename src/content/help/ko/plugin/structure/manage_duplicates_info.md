@@ -31,12 +31,11 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 | --- | --- |
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 인접한 줄만 검사합니다. 이 플래그는 문서가 이미 정렬되어 있는 경우에 유용합니다. |
 | MANAGE\_DUPLICATES\_BOOKMARK | 중복 줄에 책갈피를 설정합니다. 이 플래그를 지정하지 않으면 메시지는 중복 줄을 삭제합니다. |
-| MANAGE\_DUPLICATES\_COMBINE | CSV 문서에서 세로로 인접한 중복 셀을 결합합니다. |
 | MANAGE\_DUPLICATES\_IGNORE\_CASE | 대/소문자를 무시합니다. |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | CSV 문서에서 중복 줄을 삭제하거나 책갈피를 설정할 때 빈 셀을 모두 무시합니다. 여러 열을 지정한 경우 무시되려면 지정한 열의 모든 셀이 비어 있어야 합니다. |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | 중복 줄을 삭제하거나 책갈피를 설정할 때 빈 줄을 모두 무시합니다. |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | 각 중복 항목의 모든 줄을 삭제하거나 책갈피를 설정합니다. |
-| MANAGE\_DUPLICATES\_INSPECT\_SEL\_ONLY | 세로 선택 영역 또는 다중 선택 영역이 있을 때 선택한 문자열만 검사합니다. |
+| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 세로 선택 영역 또는 다중 선택 영역이 있을 때 선택한 문자열만 검사합니다. 이 상수의 이름은 plugin.h에서 "DUPLIDATES"로 표기되어 있습니다. |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | 선택한 줄만 검사합니다. |
 
 `nFound`

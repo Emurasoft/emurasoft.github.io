@@ -5,7 +5,7 @@
 
 ```cpp
 EE_LOAD_FILEW
-wParam = (WPARAM) (LOAD_FILE_INFO*) pLoadFileInfo;
+wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
 lParam = (LPARAM) (LPCWSTR) szFileName;
 ```
 
@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 `pLoadFileInfo`
 
-指针指向一个 [LOAD\_FILE\_INFO](../structure/load_file_info) 结构。如果该参数为空 (NULL)，EE\_LOAD\_FILEW 会通过属性中预设的方式打开一个文件。
+指针指向一个 [LOAD\_FILE\_INFO\_EX 或 LOAD\_FILE\_INFO\_EX\_V2](../structure/load_file_info) 结构。LOAD\_FILE\_INFO\_EX\_V2 还指定初始光标位置。如果该参数为空 (NULL)，EE\_LOAD\_FILEW 会通过属性中预设的方式打开一个文件。`cbSize` 成员必须至少为 sizeof(LOAD\_FILE\_INFO\_EX)；如果小于该值，则不打开文件，返回值为零。
 
 `szFileName`
 
@@ -21,4 +21,4 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 ## 返回值
 
-如果命令被启用，返回值就不是零。如果命令没有被启用，返回值是零。
+如果文件成功打开，返回值就不是零。如果文件无法打开，返回值是零。

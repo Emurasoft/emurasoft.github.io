@@ -39,9 +39,15 @@ typedef struct _RUN_MACRO_INFO {
 | RUN\_FILE | pszMacroFile 参数有效。 |
 | RUN\_TEXT | pszText 参数有效。 |
 
+可以组合下列值。
+
+|     |     |
+| --- | --- |
+| MACRO\_SYNC\_ONLY | 同步执行宏。 |
+
 `nDefMacroLang`
 
-指定下列值的组合。
+指定下列值之一。
 
 |     |     |
 | --- | --- |
@@ -49,7 +55,6 @@ typedef struct _RUN_MACRO_INFO {
 | MACRO\_LANG\_V8 | 该宏是 V8。 |
 | MACRO\_LANG\_VBSCRIPT | 该宏是 VBScript。 |
 | MACRO\_LANG\_UNKNOWN | 该宏语言未知。 |
-| MACRO\_SYNC\_ONLY | 同步执行宏。 |
 
 `ptOrgPos`
 

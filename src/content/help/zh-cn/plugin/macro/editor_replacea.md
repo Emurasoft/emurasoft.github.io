@@ -1,10 +1,10 @@
 # Editor\_ReplaceA
 
-替换一个 ANSI 字符串。你能直接用该内联函数或明确地发送
+替换一个 ANSI 字符串。此内联函数已过时。较新的插件应改用 Editor\_FindReplace 内联函数。你能直接用该内联函数或明确地发送
 [EE\_REPLACEA](../message/ee_replacea) 消息。
 
 ```cpp
-Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+int Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
 ```
 
 ## 参数
@@ -31,7 +31,7 @@ Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
 
 `szFindReplace`
 
-指定一个要搜索的字符串和一个用来替换的字符串。你必须按照先指定要搜索的字符串，然后指定用来替换的字符串这个顺序，另外，两者之间必须插入空字符 ('\\0')。
+指定一个要搜索的字符串和一个用来替换的字符串。你必须按照先指定要搜索的字符串，然后指定用来替换的字符串这个顺序，另外，两者之间必须插入空字符 ('\\0')。这些字符串会用文档的代码页转换为 Unicode。
 
 ## 返回值
 

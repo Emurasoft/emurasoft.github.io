@@ -25,6 +25,7 @@ typedef struct _COLUMN_INFO {
 | SORT\_DESCEND | 降順に並べ替えます。 |
 | SORT\_DATE | 日付と時刻を並べ替えます。 |
 | SORT\_LENGTH | テキストの長さで並べ替えます。 |
+| SORT\_OCCURRENCE | 出現回数で並べ替えます。 |
 | SORT\_NUM | 数字を並べ替えます。 |
 | SORT\_TEXT | テキストを ABC 順で並べ替えます。 |
 | SORT\_WORDS | テキストを単語数で並べ替えます。 |

@@ -11,7 +11,7 @@ typedef struct _OUTLINE_ARRAY_INFO {
 	INT_PTR nStartLine;
 	INT_PTR nCount;
 	BYTE* pLevelData;
-} SET_INFO;
+} OUTLINE_ARRAY_INFO;
 ```
 
 ## 字段
@@ -23,6 +23,10 @@ typedef struct _OUTLINE_ARRAY_INFO {
 `nFlags`
 
 已保留。必须是 0。
+
+`nStartLine`
+
+指定开始设置大纲级别的逻辑行 (从 0 开始)。
 
 `nCount`
 

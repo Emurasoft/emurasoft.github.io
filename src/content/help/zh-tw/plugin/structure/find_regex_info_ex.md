@@ -14,6 +14,10 @@ typedef struct _FIND_REGEX_INFO_EX {
 	LPCWSTR pszReplace;
 	LPWSTR pszResult;
 	UINT cchResult;
+	LPCWSTR pszStartAt;
+	UINT nBackRefResult;
+	UINT nBackRefBuf;
+	BACK_REF BackRef[MAX_BACK_REF];
 } FIND_REGEX_INFO_EX;
 ```
 
@@ -83,7 +87,16 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `BackRef`
 
-\[out\] 返回反向參考。例如，BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>.
+\[out\] 返回反向參考。例如，BackRef\[0\] = \\0, BackRef\[1\] = \\1, BackRef\[2\] = \\2, ..., BackRef\[1000\] = \\k<1000>。每個元素是一個 BACK\_REF 結構。
+
+```cpp
+typedef struct _BACK_REF {
+	UINT cchBegin;
+	UINT cchEnd;
+} BACK_REF;
+```
+
+`cchBegin` 是反向參考開始處距 `pszText` 開頭的偏移量 (以字元為單位)，`cchEnd` 是其結束處的偏移量。
 
 ## 版本
 

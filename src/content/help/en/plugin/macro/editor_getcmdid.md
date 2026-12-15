@@ -4,7 +4,7 @@ Obtains the Plug-in command ID. You can use this inline function or explicitly s
 message.
 
 ```cpp
-Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+UINT Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
 ```
 
 ## Parameters

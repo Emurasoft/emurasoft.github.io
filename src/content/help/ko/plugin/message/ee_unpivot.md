@@ -4,7 +4,7 @@ CSV 데이터를 평면화하여 열을 행으로 변환합니다. 이 메시지
 
 ```cpp
 EE_UNPIVOT
-wParam = (WPARAM)(UNPIVOT*)pInfo;
+wParam = (WPARAM)(UNPIVOT_INFO*)pInfo;
 lParam = 0;
 ```
 

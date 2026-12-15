@@ -3,7 +3,7 @@
 变更为一个用 ANSI 字符串指定的配置。你能直接用该内联函数或明确地发送 [EE\_SET\_CONFIGA](../message/ee_set_configa) 消息。
 
 ```cpp
-Editor_SetConfigA( HWND hwnd, LPCSTR szConfigName );
+BOOL Editor_SetConfigA( HWND hwnd, LPSTR szConfigName );
 ```
 
 ## 参数
@@ -18,4 +18,4 @@ Editor_SetConfigA( HWND hwnd, LPCSTR szConfigName );
 
 ## 返回值
 
-不使用返回值。
+如果指定的配置存在并被选择，返回值是 TRUE。否则，返回值是 FALSE。

@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
+UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 ```
 
 ## 參數
@@ -19,13 +19,13 @@ Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 `nFlags`
 
-指定要刪除的剪貼簿的格式。
+指定下列值之一。
 
 |     |     |
 | --- | --- |
-| SEL\_TYPE\_CHAR | 剪貼簿格式是標準文字。 |
-| SEL\_TYPE\_LINE | 剪貼簿格式是文字行。 |
-| SEL\_TYPE\_BOX | 剪貼簿格式是文字的垂直選區。 |
+| SEL\_TYPE\_CHAR | 從剪貼簿記錄中刪除該項目。 |
+| SEL\_TYPE\_LINE | 如果該項目是文字行，則將其變更為標準文字。該項目不會被刪除。 |
+| SEL\_TYPE\_BOX | 如果該項目是文字的垂直選區，則將其變更為標準文字。該項目不會被刪除。 |
 
 ## 返回值
 

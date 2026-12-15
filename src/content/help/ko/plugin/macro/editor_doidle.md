@@ -3,7 +3,7 @@
 도구 모음, 창 제목, 탭 등을 새로 고칩니다. 이 인라인 함수를 사용하거나 [EE\_DO\_IDLE](../message/ee_do_idle) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_DoIdle( HWND hwnd, BOOL bResetTab );
+void Editor_DoIdle( HWND hwnd, BOOL bResetTab );
 ```
 
 ## 매개 변수

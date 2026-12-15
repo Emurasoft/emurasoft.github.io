@@ -3,7 +3,7 @@
 複数選択が利用可能な場合、指定する選択の情報を取得します。このインライン関数を使うか、または [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
+UINT_PTR Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
 ```
 
 ## パラメーター

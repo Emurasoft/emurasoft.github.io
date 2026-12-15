@@ -3,7 +3,7 @@
 Obtains the type of selection status. You can use this inline function or explicitly send the [EE\_GET\_SEL\_TYPE](../message/ee_get_sel_type) message.
 
 ```cpp
-Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
+int Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 ```
 
 ## Parameters

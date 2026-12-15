@@ -4,7 +4,7 @@
 the [EE\_SET\_SEL\_TYPE message](../message/ee_set_sel_type).
 
 ```cpp
-Editor_SetSelType( hwnd, nSelType );
+void Editor_SetSelType( HWND hwnd, UINT nSelType );
 ```
 
 ## 參數

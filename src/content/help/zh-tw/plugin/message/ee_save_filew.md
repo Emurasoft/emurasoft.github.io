@@ -1,15 +1,19 @@
 # EE\_SAVE\_FILEW
 
 保存文本到一個指定的檔案中。檔案名稱被指定為一個 Unicode 字符串。您能明確地發送該消息或用
-[Editor\_SaveFileW](../macro/editor_savefilew) 內嵌函式。
+[Editor\_SaveFileW](../macro/editor_savefilew) 內嵌函式或 [Editor\_DocSaveFileW](../macro/editor_docsavefilew) 內嵌函式。
 
 ```cpp
 EE_SAVE_FILEW
-wParam = (WPARAM) (BOOL) bReplace;
+wParam = MAKEWPARAM( bReplace, (iDoc)+1 );
 lParam = (LPARAM) (LPWSTR) szFileName;
 ```
 
 ## 參數
+
+`iDoc`
+
+指定目標文件的索引。應當指定一個從 1 開始的索引在 wParam 的高字處。如果 wParam 的高字處指定了 0，那么目前使用中的文件就會成為目標文件。
 
 `bReplace`
 
@@ -17,7 +21,7 @@ lParam = (LPARAM) (LPWSTR) szFileName;
 
 `szFileName`
 
-指定一個完整的路徑檔案名稱。
+指定一個完整的路徑檔案名稱。如果該參數為 NULL，會用 **另存新檔** 對話方塊提示使用者輸入檔案名稱。
 
 ## 返回值
 

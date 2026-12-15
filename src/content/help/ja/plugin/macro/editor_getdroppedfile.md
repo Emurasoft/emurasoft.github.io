@@ -5,8 +5,7 @@
 [EE\_GET\_DROPPED\_FILE メッセージ](../message/ee_get_dropped_file) を直接送ることができます。
 
 ```cpp
-Editor_GetDroppedFile( HWND _hwnd_, int _nIndex_, LPWSTR
-_pszBuf_ );
+UINT Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
 ```
 
 ## パラメーター

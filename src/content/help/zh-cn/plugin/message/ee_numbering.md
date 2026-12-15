@@ -10,13 +10,13 @@ lParam = 0;
 
 ## 参数
 
-`pUNI`
+`pNI`
 
-指定指针指向 [NUMBERING\_INFO 结构](../structure/numbering_info)。
+指定指针指向 [NUMBERING\_INFO 结构](../structure/numbering_info)。`cbSize` 成员必须为 sizeof(NUMBERING\_INFO)；否则，该消息不执行任何操作并返回零。
 
 ## 返回值
 
-如果成功的话，返回值为 0。
+返回值是 HRESULT：如果消息成功，则为 S\_OK (0)；如果失败，则为错误值。
 
 ## 版本
 

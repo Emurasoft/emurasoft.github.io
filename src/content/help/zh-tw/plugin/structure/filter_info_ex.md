@@ -47,6 +47,7 @@ typedef struct _FILTER_INFO_EX {
 | FLAG\_FIND\_REG\_EXP | 使用一個規則運算式。 |
 | FLAG\_FIND\_REMOVE\_LAST | 刪除前一次添加的篩選級別。 |
 | FLAG\_FIND\_UNBOOKMARKED\_ONLY | 僅符合不是書籤行的行。此標志不能與 FLAG\_FIND\_BOOKMARKED\_ONLY 合用。 |
+| FLAG\_FIND\_WHOLE\_STRING | 符合整個字串。 |
 | FLAG\_FILTER\_BEGIN | 指定一個開始篩選。此標志不能與 FLAG\_FILTER\_END 合用。 |
 | FLAG\_FILTER\_END | 指定一個結束篩選。此標志不能與 FLAG\_FILTER\_BEGIN 合用。 |
 

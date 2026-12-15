@@ -3,7 +3,7 @@
 두 파일을 비교합니다. 이 인라인 함수를 사용하거나 [EE\_COMPARE](../message/ee_compare) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
+int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
 ```
 
 ## 매개 변수
@@ -18,7 +18,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 |     |     |
 | --- | --- |
-| COMPARE\_GENERATE\_REPORT | 보고서 파일을 생성합니다. strResultFileName에 파일 경로를 지정해야 합니다. |
+| COMPARE\_GENERATE\_REPORT | 보고서 파일을 생성합니다. `pszResultFileName`에 파일 경로를 지정해야 합니다. |
 | COMPARE\_IGNORE\_CASE | 대/소문자를 무시합니다. |
 | COMPARE\_IGNORE\_COMMENT | 구성에서 주석으로 표시되는 텍스트를 무시합니다. |
 | COMPARE\_IGNORE\_CRLF | 개행 문자의 차이를 무시합니다. |
@@ -40,6 +40,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | COMPARE\_RESET\_AFTER | 비교와 보고서 생성이 끝난 후 비교 또는 스크롤링 동기화 모드를 재설정하고 비교 결과를 지웁니다. COMPARE\_GENERATE\_REPORT도 지정해야 합니다. |
 | COMPARE\_RESTORE\_POS | 완료되면 창 위치를 복원합니다. |
 | COMPARE\_SPLIT\_VERT | 창을 세로로 분할하여 문서를 표시합니다. |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 두 문서를 비교하거나 동기화하지 않고 세로로 분할한 창에 표시합니다. |
 | COMPARE\_SWITCH\_NO\_WRAP | 줄 바꿈 안 함으로 전환합니다. |
 | COMPARE\_SYNC\_CARET | 커서 위치를 동기화합니다. |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 가로 스크롤을 동기화합니다. |

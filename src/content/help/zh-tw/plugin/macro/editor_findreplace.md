@@ -30,7 +30,7 @@ HRESULT Editor_FindReplace( HWND hwnd, UINT64 nFlags, LPCWSTR pszFind, LPCWSTR p
 | FLAG\_FIND\_NO\_OVERLAP | 尋找下一個或上一個符合項時，排除重疊字串。 |
 | FLAG\_FIND\_NO\_PROMPT | 禁止顯示對話方塊即使沒有找到任何字串。 |
 | FLAG\_FIND\_ONLY\_WORD | 符合整個單字。 |
-| FLAG\_FIND\_OPEN\_DOC | 在同一個方塊架視窗中，搜索所有打開的文檔。 |
+| FLAG\_FIND\_OPEN\_DOC | 在同一個框架視窗中，搜索所有打開的文檔。 |
 | FLAG\_FIND\_REG\_EXP | 使用規則運算式。 |
 | FLAG\_FIND\_REGEX\_BOOST | 把 Boost.Regex 作為規則運算式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 把 Onigmo 作為規則運算式引擎，Ruby 語法。 |

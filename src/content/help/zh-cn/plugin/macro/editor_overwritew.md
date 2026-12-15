@@ -5,7 +5,7 @@
 消息。
 
 ```cpp
-Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+void Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## 参数

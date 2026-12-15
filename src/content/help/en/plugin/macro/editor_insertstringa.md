@@ -4,7 +4,7 @@ Inserts an ANSI string into the current cursor position. This may overwrite
 the existing string depending on the current Properties. You can use this inline function or explicitly send the [EE\_INSERT\_STRINGA](../message/ee_insert_stringa) message.
 
 ```cpp
-Editor_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
+void Editor_InsertStringA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## Parameters

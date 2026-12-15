@@ -12,7 +12,7 @@ wParam = 0;
 
 `pRegSetValueInfo`
 
-[REG\_SET\_VALUE\_INFO 구조체](../structure/reg_set_value_info)에 대한 포인터입니다.
+[REG\_SET\_VALUE\_INFO 구조체](../structure/reg_set_value_info)에 대한 포인터입니다. `cbSize` 멤버는 sizeof(REG\_SET\_VALUE\_INFO)여야 하며, 그렇지 않으면 메시지는 아무 작업도 하지 않고 0을 반환합니다.
 
 ## 반환 값
 

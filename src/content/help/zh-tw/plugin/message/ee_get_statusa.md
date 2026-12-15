@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPSTR) szMessage;
 
 `nBufLen`
 
-用字符數指定緩沖區的大小，包括終止空字符。您能指定 0 如果 `szMessage` 為空。如果緩沖區大小不夠， `szMessage` 不會檢索任何字符串。
+用位元組數指定緩沖區的大小，包括終止空字符。您能指定 0 如果 `szMessage` 為空。如果緩沖區大小不夠， `szMessage` 不會檢索任何字符串。
 
 `szMessage`
 
@@ -20,4 +20,4 @@ lParam = (LPARAM) (LPSTR) szMessage;
 
 ## 返回值
 
-返回 TRUE 如果當前標志允許或阻止在 EmEditor 中重新繪制變更。否則，返回 FALSE。
+如果 `szMessage` 為空 (NULL)，返回足夠檢索字符串的緩沖區大小 (以位元組為單位)，包括終止空字符。否則，返回複製的位元組數 (包括終止空字符)，如果緩沖區大小不夠，則返回 0。

@@ -5,7 +5,7 @@
 消息。
 
 ```cpp
-Editor_LineFromChar( HWND hwnd, int nLogical, UINT nSerialIndex );
+UINT_PTR Editor_LineFromChar( HWND hwnd, int nLogical, UINT_PTR nSerialIndex );
 ```
 
 ## 参数

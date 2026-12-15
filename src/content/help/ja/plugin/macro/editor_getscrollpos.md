@@ -3,7 +3,7 @@
 スクロールバーの位置を取得します。このインライン関数を使うか、または [EE\_GET\_SCROLL\_POS](../message/ee_get_scroll_pos) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
+void Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 ```
 
 ## パラメーター

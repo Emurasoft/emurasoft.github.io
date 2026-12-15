@@ -1,6 +1,6 @@
 # HISTORY\_INFO
 
-用于 [EVENT\_HISTORY 时间](../event/index) 中。
+用于 [EVENT\_HISTORY 事件](../event/index) 中。
 
 ```cpp
 typedef struct _HISTORY_INFO {
@@ -21,7 +21,7 @@ typedef struct _HISTORY_INFO {
 
 `nFlags`
 
-指定一个下列值的组合。
+指定一个下列值的组合。用 HISTORY\_TYPE\_MASK 屏蔽后的值是操作的类型，例如 HISTORY\_INSERT\_CHAR。也可能设置 plugin.h 中定义的其他 HISTORY\_\* 类型和标志。
 
 |     |     |
 | --- | --- |
@@ -30,7 +30,6 @@ typedef struct _HISTORY_INFO {
 | HISTORY\_DELETE\_CHAR | 按下删除键来移除字符。 |
 | HISTORY\_INSERT\_STRING | 插入了一个字符串。 |
 | HISTORY\_DELETE\_STRING | 删除了一个字符串。 |
-| HISTORY\_INSERT\_TAB\_SEL | 按了 Tab 键来缩进选区。 |
 | HISTORY\_MODIFIED | 文档被修改。 |
 | HISTORY\_COMBINED | 历史记录事件应与更早之前的事件合并。 |
 | HISTORY\_CR\_ONLY | 被移除的字符是仅 CR。 |

@@ -6,7 +6,7 @@ overwrite the existing string. You can use this inline function or explicitly se
 message.
 
 ```cpp
-Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+void Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## Parameters

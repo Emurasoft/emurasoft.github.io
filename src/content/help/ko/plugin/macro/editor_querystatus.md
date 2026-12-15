@@ -3,7 +3,7 @@
 명령이 사용 가능한지 여부와 선택(체크)된 상태인지 여부 등 명령의 상태를 조회합니다. 이 인라인 함수를 사용하거나 [EE\_QUERY\_STATUS](../message/ee_query_status) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
+BOOL Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
 ```
 
 ## 매개 변수

@@ -5,7 +5,7 @@
 消息。
 
 ```cpp
-Editor_SetSelLength( HWND hwnd, UINT nLen );
+void Editor_SetSelLength( HWND hwnd, UINT_PTR nLen );
 ```
 
 ## 參數

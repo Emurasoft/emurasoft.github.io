@@ -26,3 +26,7 @@ lParam = szName;
 ## 返回值
 
 返回值是一个能接收文本的缓冲区的必需大小。
+
+## 备注
+
+如果定义了 \_UNICODE，EP\_GET\_NAME 被定义为 EP\_GET\_NAMEW（szName 为 LPWSTR），否则被定义为 EP\_GET\_NAMEA（szName 为 LPSTR）。EmEditor 首先发送 EP\_GET\_NAMEW，如果插件没有返回名称，则发送 EP\_GET\_NAMEA。

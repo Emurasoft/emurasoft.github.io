@@ -3,7 +3,7 @@
 선택한 ANSI 텍스트를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_SEL\_TEXTA](../message/ee_get_sel_texta) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetSelTextA( HWND hwnd, UINT nBufferSize, LPSTR szBuffer );
+UINT_PTR Editor_GetSelTextA( HWND hwnd, UINT_PTR nBufferSize, LPSTR szBuffer );
 ```
 
 ## 매개 변수

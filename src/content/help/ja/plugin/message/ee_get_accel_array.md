@@ -4,8 +4,8 @@
 
 ```cpp
 EE_GET_ACCEL_ARRAY
-wParam = (WPARAM) (int) nBufSize;
-lParam = (LPARAM) (ACCEL*) pAccel;
+wParam = (UINT) nBufSize;
+lParam = (ACCEL*) pAccel;
 ```
 
 ## パラメーター

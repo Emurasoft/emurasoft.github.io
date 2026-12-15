@@ -1,6 +1,6 @@
 # EE\_GET\_FILTER
 
-현재 문서의 필터 문자열과 설정을 가져옵니다. 이 메시지를 명시적으로 보내거나 [Editor\_GetFilter](../macro/editor_filter) 인라인 함수를 사용할 수 있습니다.
+현재 문서의 필터 문자열과 설정을 가져옵니다. 이 메시지를 명시적으로 보내거나 [Editor\_GetFilter](../macro/editor_getfilter) 인라인 함수를 사용할 수 있습니다.
 
 ```cpp
 EE_GET_FILTER
@@ -12,7 +12,7 @@ lParam = (LPARAM)(int)iFilter;
 
 `pFilterInfo`
 
-[FILTER\_INFO\_EX](../structure/filter_info_ex) 구조체에 대한 포인터입니다.
+[FILTER\_INFO\_EX](../structure/filter_info_ex) 구조체에 대한 포인터입니다. `cbSize` 멤버는 `sizeof(FILTER_INFO_EX)`로 설정해야 합니다.
 
 `iFilter`
 
@@ -20,7 +20,7 @@ lParam = (LPARAM)(int)iFilter;
 
 ## 반환 값
 
-iFilter가 0 이상이고 메시지가 성공하면 반환 값은 TRUE입니다. iFilter가 -1이면 반환 값은 필터의 개수입니다.
+iFilter가 0 이상이고 메시지가 성공하면 반환 값은 TRUE입니다. iFilter가 -1이면 반환 값은 필터의 개수입니다. `cbSize` 멤버가 올바르지 않거나 필터 도구 모음이 만들어지지 않았으면 반환 값은 0입니다.
 
 ## 버전
 

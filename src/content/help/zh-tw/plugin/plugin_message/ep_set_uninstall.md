@@ -17,11 +17,11 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 `pszUninstallCommand`
 
-指定要運行的指令當返回值是 UNINSTALL\_RUN\_COMMAND 時。
+指針指向一個 MAX\_PATH 個字元的緩沖區，用來接收當返回值是 UNINSTALL\_RUN\_COMMAND 時要運行的指令。
 
 `pszUninstallParam`
 
-指定要運行的命令的參數當返回值是 UNINSTALL\_RUN\_COMMAND 時。
+指針指向一個 MAX\_PATH 個字元的緩沖區，用來接收當返回值是 UNINSTALL\_RUN\_COMMAND 時要運行的命令的參數。
 
 ## 返回值
 
@@ -33,7 +33,7 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 | UNINSTALL\_SIMPLE\_DELETE | 只移除 DLL 外掛程式檔案。 |
 | UNINSTALL\_RUN\_COMMAND | 運行指定的命令。 |
 
-如果返回值是 TRUE，外掛程式將被卸載。如果返回值是 FALSE，外掛程式將不會被卸載。
+TRUE (1) 與 UNINSTALL\_SIMPLE\_DELETE 意思相同，FALSE (0) 與 UNINSTALL\_FALSE 意思相同。
 
 ## 版本
 

@@ -4,8 +4,8 @@
 [EE\_GET\_LINEW](../message/ee_get_linew) 消息。
 
 ```cpp
-Editor_GetLineW( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPWSTR szString );
-Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR cchBuf, UINT flags, BYTE byteCrLf )
+UINT_PTR Editor_GetLineW( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPWSTR szString );
+UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR cchBuf, UINT flags, BYTE byteCrLf );
 ```
 
 ## 參數
@@ -46,19 +46,12 @@ Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, UINT_PTR c
 | --- | --- |
 | FLAG\_LOGICAL | 通過邏輯座標 `yLine` 指定 `yLine` 欄位。 |
 | FLAG\_WITH\_CRLF | 在文字中添加返回碼。 |
-| FLAG\_GET\_CRLF\_BYTE | 指示 `byteCrLf` 欄位用顯示換行符號的旗標填充。還必須指定 FLAG\_LOGICAL。 |
 
-該參數的高字為目標文件的索引。應在旗標的較高字處指定從 1 開始的索引。如果在旗標的較高字處指定 0，則目前使用中的文件將成為目標。
+該參數的高字會被忽略。目標文件由 `hDoc` 參數指定。
 
 `byteCrLf`
 
-接收顯示指定行的換行符號的旗標。只有在 `flags` 參數中同時指定了 FLAG\_LOGICAL 和 FLAG\_GET\_CRLF\_BYTE 時才使用此欄位。它將是以下值之一。
-
-|     |     |
-| --- | --- |
-| 0 | CR+LF 或檔案結尾。 |
-| FLAG\_CR\_ONLY | 僅 CR。 |
-| FLAG\_LF\_ONLY | 僅 LF。 |
+不使用此參數。由於此參數是以值傳遞，此多載無法檢索該行的換行符號。若要檢索換行符號，請使用帶有 [GET\_LINE\_INFO](../structure/get_line_info) 結構的多載，並在其 `flags` 成員中指定 FLAG\_LOGICAL 和 FLAG\_GET\_CRLF\_BYTE。
 
 ## 返回值
 

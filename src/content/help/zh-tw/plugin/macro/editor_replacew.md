@@ -1,10 +1,10 @@
 # Editor\_ReplaceW
 
-取代一個 Unicode 字串。您能直接用該內嵌函式或明確地發送
-the [EE\_REPLACEW](../message/ee_replacew) 消息。
+取代一個 Unicode 字串。此內嵌函式已過時。較新的外掛程式應改用 Editor\_FindReplace 內嵌函式。您能直接用該內嵌函式或明確地發送
+[EE\_REPLACEW](../message/ee_replacew) 消息。
 
 ```cpp
-Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
+int Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
 ```
 
 ## 參數

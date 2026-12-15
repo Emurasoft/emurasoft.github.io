@@ -3,7 +3,7 @@
 指定捲動欄位置。您能直接用該內嵌函式或明確地發送 [EE\_SET\_SCROLL\_POS](../message/ee_set_scroll_pos) 消息。
 
 ```cpp
-Editor_SetScrollPos( HWND hwnd, POINT_PTR* pptPos );
+void Editor_SetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 ```
 
 ## 參數

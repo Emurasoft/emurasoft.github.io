@@ -3,7 +3,7 @@
 为输出栏设置当前目录。你能直接用该内联函数或明确地发送 [EE\_OUTPUT\_DIR](../message/ee_output_dir) 消息。
 
 ```cpp
-Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
+BOOL Editor_OutputDir( HWND hwnd, LPCWSTR szCurrDir );
 ```
 
 ## 参数

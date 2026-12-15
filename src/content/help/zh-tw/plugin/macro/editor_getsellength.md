@@ -3,7 +3,7 @@
 檢索所選取文字的長度。您可以使用此內嵌函式，或明確傳送 [EE\_GET\_SEL\_LENGTH](../message/ee_get_sel_length) 訊息。
 
 ```cpp
-nLen = Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
+UINT_PTR Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
 ```
 
 ## 參數

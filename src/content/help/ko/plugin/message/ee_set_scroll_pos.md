@@ -16,7 +16,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `pptPos`
 
-스크롤 막대 위치를 지정하는 [POINT\_PTR 구조체](../structure/point_ptr)에 대한 포인터입니다. 커서 위치는 변경되지 않습니다.
+스크롤 막대 위치를 지정하는 [POINT\_PTR 구조체](../structure/point_ptr)에 대한 포인터입니다.
 
 ## 반환 값
 

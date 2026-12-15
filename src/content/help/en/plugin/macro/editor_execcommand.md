@@ -4,7 +4,7 @@ Executes a specified command. You can use this inline function or explicitly sen
 message.
 
 ```cpp
-Editor_ExecCommand( HWND hwnd, UINT nCmdID );
+BOOL Editor_ExecCommand( HWND hwnd, UINT nCmdID );
 ```
 
 ## Parameters

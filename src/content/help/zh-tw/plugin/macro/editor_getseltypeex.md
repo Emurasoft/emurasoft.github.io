@@ -3,7 +3,7 @@
 獲得選區狀態的類型。您能直接用該內嵌函式或明確地發送 [EE\_GET\_SEL\_TYPE](../message/ee_get_sel_type) 消息。
 
 ```cpp
-Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
+int Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 ```
 
 ## 參數

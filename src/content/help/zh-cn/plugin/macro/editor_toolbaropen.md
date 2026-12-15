@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
+UINT Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
 ```
 
 ## 参数

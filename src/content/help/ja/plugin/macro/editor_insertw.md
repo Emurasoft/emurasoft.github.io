@@ -4,7 +4,7 @@
 [EE\_INSERT\_STRINGW メッセージ](../message/ee_insert_stringw) を直接送ることができます。
 
 ```cpp
-Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+void Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## パラメーター

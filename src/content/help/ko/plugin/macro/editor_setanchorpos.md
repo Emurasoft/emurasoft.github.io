@@ -3,7 +3,7 @@
 선택 영역의 시작점을 설정합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_ANCHOR\_POS](../message/ee_set_anchor_pos) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+HRESULT Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## 매개 변수
@@ -21,6 +21,8 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | POS\_VIEW | 표시 좌표 |
 | POS\_LOGICAL\_A | 논리 좌표(더블바이트 문자를 2로 계산) |
 | POS\_LOGICAL\_W | 논리 좌표(더블바이트 문자를 1로 계산) |
+| POS\_CELL\_LOGICAL | CSV 셀 단위(논리 좌표) |
+| POS\_CELL\_VIEW | CSV 셀 단위(표시 좌표) |
 
 `pptPos`
 
@@ -28,4 +30,4 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 반환 값
 
-반환 값은 사용되지 않습니다.
+성공하면 `S_OK`를 반환합니다. `pptPos`가 NULL이거나 지정한 위치가 잘못된 경우 `E_INVALIDARG`를 반환합니다.

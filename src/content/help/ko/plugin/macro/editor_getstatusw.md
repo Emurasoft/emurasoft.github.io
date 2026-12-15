@@ -3,7 +3,7 @@
 상태 표시줄에 표시된 유니코드 텍스트를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_STATUSW 메시지](../message/ee_get_statusw)를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetStatusW( HWND hwnd, LPWSTR szStatus, UINT nBufSize );
+UINT_PTR Editor_GetStatusW( HWND hwnd, LPCWSTR szStatus, UINT_PTR nBufSize );
 ```
 
 ## 매개 변수

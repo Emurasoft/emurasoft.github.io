@@ -5,7 +5,7 @@
 消息。
 
 ```cpp
-Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
+void Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 ```
 
 ## 參數

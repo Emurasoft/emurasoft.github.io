@@ -30,13 +30,14 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | FLAG\_FIND\_NO\_OVERLAP | 次を検索または前を検索で、重ならない文字列のみ一致します。 |
 | FLAG\_FIND\_NO\_PROMPT | 検索する文字列が見つからなくてもプロンプト ダイアログ ボックスを表示しません。 |
 | FLAG\_FIND\_ONLY\_WORD | 単語のみ選択します。 |
-| FLAG\_OPEN\_DOC | 同じフレーム ウィンドウ内に開いているすべての文書から検索します。 |
+| FLAG\_FIND\_OPEN\_DOC | 同じフレーム ウィンドウ内に開いているすべての文書から検索します。 |
 | FLAG\_FIND\_REG\_EXP | 正規表現を使って検索します。 |
 | FLAG\_FIND\_REGEX\_BOOST | 正規表現エンジンとして Regex.Boost を使用します。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 正規表現エンジンとして Onigmo を使用し、Ruby 構文を使用します。 |
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 正規表現エンジンとして Onigmo を使用し、Perl 構文を使用します。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 次の検索用に、検索文字列を保存します。 |
 | FLAG\_FIND\_SELECT\_ALL | 一致する文字列をすべて選択します。 |
+| FLAG\_FIND\_SEPARATE\_CRLF | CR と LF を別々に扱います。 |
 | FLAG\_FIND\_SEL\_ONLY | 選択範囲のみ検索します。 |
 | FLAG\_REPLACE\_ALL | すべて置換します。 |
 | FLAG\_REPLACE\_SEL\_ONLY | すべて置換の場合に選択範囲のテキストのみを対象とします。FLAG\_REPLACE\_ALL とともに指定する必要があります。 |

@@ -3,8 +3,10 @@
 在指定位置的多個檔案中搜索多個字串。搜索檔案清單將顯示在目前的視窗中。如果目前的文檔被修改，則會出現一條消息提示，要求將變更儲存到目前的檔案。你能直接用該內嵌函式或明確地發送 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) 消息。
 
 ```cpp
-Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pBatchGrepInfo );
+BOOL Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pBatchGrepInfo );
 ```
+
+只有在包含 plugin.h 之前定義了 `EE_STRICT` 時，此內嵌函式才可用。
 
 ## 參數
 

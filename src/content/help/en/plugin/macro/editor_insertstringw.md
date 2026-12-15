@@ -4,7 +4,7 @@ Inserts a Unicode string into the current cursor position. This may overwrite
 the existing string depending on the current Properties. You can use this inline function or explicitly send the [EE\_INSERT\_STRINGW](../message/ee_insert_stringw) message.
 
 ```cpp
-Editor_InsertStringW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+void Editor_InsertStringW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## Parameters

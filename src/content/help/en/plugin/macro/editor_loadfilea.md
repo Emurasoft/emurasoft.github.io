@@ -5,8 +5,7 @@ string. You can use this inline function or explicitly send the
 [EE\_LOAD\_FILEA](../message/ee_load_filea) message.
 
 ```cpp
-Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFileName
-);
+BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFileName );
 ```
 
 ## Parameters

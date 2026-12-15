@@ -1,9 +1,9 @@
 # Editor\_GetFilter
 
-현재 문서의 필터 문자열과 설정을 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_FILTER](../message/ee_filter) 메시지를 명시적으로 보낼 수 있습니다.
+현재 문서의 필터 문자열과 설정을 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_FILTER](../message/ee_get_filter) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, UINT64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd )
+int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, DWORD64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd );
 ```
 
 ## 매개 변수
@@ -11,6 +11,10 @@ Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int*
 `hwnd`
 
 EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
+
+`iFilter`
+
+가져올 필터 수준의 0부터 시작하는 인덱스를 지정합니다. -1을 지정하면 함수는 필터의 개수를 반환하며, 다른 매개 변수는 사용되지 않습니다.
 
 `pszFilter`
 
@@ -47,7 +51,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 반환 값
 
-iFilter가 0 이상이고 메시지가 성공하면 반환 값은 TRUE입니다. iFilter가 -1이면 반환 값은 필터의 개수입니다.
+iFilter가 0 이상이고 메시지가 성공하면 반환 값은 TRUE입니다. iFilter가 -1이면 반환 값은 필터의 개수입니다. 필터 도구 모음이 만들어지지 않았으면 반환 값은 0입니다.
 
 ## 버전
 

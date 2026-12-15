@@ -5,7 +5,7 @@ EmEditor. You can use this inline function or explicitly send the
 [EE\_INFO\_EX message](../message/ee_info_ex).
 
 ```cpp
-Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
+LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 ```
 
 ## Parameters

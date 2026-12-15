@@ -15,6 +15,6 @@ typedef struct tagPOINT_PTR {
 
 x축 값을 지정합니다.
 
-y
+`y`
 
 y축 값을 지정합니다.

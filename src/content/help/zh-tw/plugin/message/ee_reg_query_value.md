@@ -10,9 +10,9 @@ wParam = 0;
 
 ## 參數
 
-`pRegSetValueInfo`
+`pRegQueryValueInfo`
 
-指針指向 [REG\_QUERY\_VALUE\_INFO 結構](../structure/reg_query_value_info)。
+指針指向 [REG\_QUERY\_VALUE\_INFO 結構](../structure/reg_query_value_info)。`cbSize` 成員必須為 sizeof(REG\_QUERY\_VALUE\_INFO)；否則，該消息不執行任何動作並返回零。
 
 ## 返回值
 

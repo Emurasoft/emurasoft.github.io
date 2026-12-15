@@ -13,17 +13,17 @@ lParam = 0;
 
 `hwndView`
 
-EmEditor 보기의 창 핸들입니다. 활성 보기를 확인할 수 없으면 이 값은 NULL일 수 있습니다.
+활성 EmEditor 보기의 창 핸들입니다.
 
 `nFlags`
 
-이 플래그에는 다음 값의 조합을 포함할 수 있습니다. SYNC\_SETTINGS\_SEND와 SYNC\_SETTINGS\_RECEIVE는 동시에 지정할 수 없습니다.
+이 플래그에는 다음 값의 조합을 포함할 수 있습니다. SYNC\_FLAG\_SEND와 SYNC\_FLAG\_RECEIVE는 동시에 지정할 수 없습니다.
 
 | 값 | 의미 |
 | --- | --- |
-| SYNC\_SETTINGS\_SEND | 플러그 인은 설정을 보내야 합니다. |
-| SYNC\_SETTINGS\_RECEIVE | 플러그 인은 설정을 받아야 합니다. |
-| SYNC\_FLAG\_FORCE | 설정 파일의 타임스탬프가 오래되었더라도 플러그 인은 설정을 받아야 합니다. |
+| SYNC\_FLAG\_SEND | 플러그 인은 설정을 보내야 합니다. |
+| SYNC\_FLAG\_RECEIVE | 플러그 인은 설정을 받아야 합니다. |
+| SYNC\_FLAG\_FORCE | SYNC\_FLAG\_RECEIVE와 함께 지정하면 설정 파일의 타임스탬프가 오래되었더라도 플러그 인은 설정을 받아야 합니다. SYNC\_FLAG\_SEND와 함께 지정하면 동기화 폴더의 설정이 더 새롭더라도 플러그 인은 설정을 보내야 합니다. |
 | SYNC\_FLAG\_REFRESH\_UI | 플러그 인은 설정을 받은 후 UI를 업데이트해야 합니다. |
 
 ## 반환 값

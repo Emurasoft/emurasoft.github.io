@@ -4,7 +4,7 @@ Retrieves the array of the shortcut keys. You can use this inline function
 or explicitly send the [EE\_GET\_ACCEL\_ARRAY](../message/ee_get_accel_array) message.
 
 ```cpp
-Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
+UINT Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
 ```
 
 ## Parameters

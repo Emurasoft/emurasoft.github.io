@@ -26,11 +26,11 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 `cchSrc`
 
-指定在 `pstrSrc` 中指定的字元數。
+指定在 `pstrSrc` 中指定的字元數。如果指定 -1，`pstrSrc` 必須以 NULL 結尾，並使用其長度。
 
 ## 返回值
 
-如果 UNICODE\_NAME\_INFO 結構的 `cchBuf` 欄位是零，那返回值則是用字元數表示的一個會接收文字的緩衝區的必需大小。
+如果 `cchBuf` 是零，那返回值則是用字元數表示的一個會接收文字的緩衝區的必需大小，包括終止 NULL。如果 `cchBuf` 不是零，返回值是複製到緩衝區的字元數，不包括終止 NULL。
 
 ## 版本
 

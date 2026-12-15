@@ -4,7 +4,7 @@ Inserts text at the specified position in the Clipboard history. You can use thi
 message.
 
 ```cpp
-Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
+UINT Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 ```
 
 ## Parameters

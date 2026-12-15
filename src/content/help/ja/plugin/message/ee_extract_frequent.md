@@ -4,7 +4,7 @@
 
 ```cpp
 EE_EXTRACT_FREQUENT
-wParam = (WPARAM)(EXTRACT_FREQUENT_INFO*)pInfo;
+wParam = (WPARAM) (EXTRACT_FREQUENT_INFO*) pInfo;
 lParam = 0;
 ```
 

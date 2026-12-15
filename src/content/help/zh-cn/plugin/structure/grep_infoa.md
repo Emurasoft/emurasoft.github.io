@@ -5,7 +5,7 @@
 
 ```cpp
 typedef struct _GREP_INFOA {
-	UINT cbSize;
+	size_t cbSize;
 	UINT nCP;
 	UINT nFlags;
 	LPCSTR pszFind;
@@ -52,14 +52,18 @@ typedef struct _GREP_INFOA {
 | --- | --- |
 | FLAG\_FIND\_CASE | 区分大小写。 |
 | FLAG\_FIND\_ESCAPE | 使用转义序列。不能与 FLAG\_FIND\_REG\_EXP 联用。 |
-| FLAG\_FIND\_ONLY\_WORD | 匹配整个单词。 |
-| FLAG\_FIND\_REG\_EXP | 使用正则表达式。不能与 FLAG\_FIND\_ESCAPE 联用。 |
-| FLAG\_FIND\_RECURSIVE | 在指定路径的子文件夹中搜索。 |
-| FLAG\_FIND\_FILENAMES\_ONLY | 仅显示文件名称。 |
-| FLAG\_REPLACE\_KEEP\_OPEN | 保存修改过的文件开启。不能与 FLAG\_REPLACE\_BACKUP 联用。 |
-| FLAG\_REPLACE\_BACKUP | 保存备份。不能与 FLAG\_REPLACE\_KEEP\_OPEN 联用。 |
+| FLAG\_FIND\_FILENAMES\_ONLY | 搜索结果仅显示文件名，而包含搜索字符串的整行将不显示为结果。不能与 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 联用。 |
 | FLAG\_FIND\_IGNORE\_FILES | 忽略用 `pszFilesToIgnore` 指定的文件或文件夹。 |
-| FLAG\_FIND\_OUTPUT | 把搜索结果重新导向到输出栏。 |
+| FLAG\_FIND\_LINE\_ONLY | 搜索结果仅显示包含搜索字符串的整行。不能与 FLAG\_FIND\_FILENAMES\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 联用。 |
+| FLAG\_FIND\_MATCHED\_ONLY | 搜索结果仅显示匹配的字符串。不能与 FLAG\_FIND\_FILENAMES\_ONLY 或 FLAG\_FIND\_LINE\_ONLY 联用。 |
+| FLAG\_FIND\_ONLY\_WORD | 匹配整个单词。 |
+| FLAG\_FIND\_RECURSIVE | 在指定路径的子文件夹中搜索。 |
+| FLAG\_FIND\_REG\_EXP | 使用正则表达式。不能与 FLAG\_FIND\_ESCAPE 联用。 |
+| FLAG\_FIND\_OPEN\_DIRECT | 直接打开包含指定字符串的文档。不能与 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 联用。 |
+| FLAG\_FIND\_OPEN\_FILTER | 直接打开包含指定字符串的文档，并且把指定字符串设为筛选器。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 联用。 |
+| FLAG\_FIND\_OUTPUT | 在输出栏列表中显示在文件中查找搜索结果。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 联用。 |
+| FLAG\_REPLACE\_BACKUP | 保存备份。不能与 FLAG\_REPLACE\_KEEP\_OPEN 联用。 |
+| FLAG\_REPLACE\_KEEP\_OPEN | 保持修改过的文件为打开状态。不能与 FLAG\_REPLACE\_BACKUP 联用。 |
 
 `pszFind`
 

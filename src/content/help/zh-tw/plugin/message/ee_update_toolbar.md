@@ -1,6 +1,6 @@
 # EE\_UPDATE\_TOOLBAR
 
-在工具列中更新一個按鈕的狀態。您能明確地發送該消息或用 [Editor\_UpdateToolbar](../macro/editor_updatetoolbar) 內嵌函式。
+更新工具列中按鈕的狀態。您能明確地發送該消息或用 [Editor\_UpdateToolbar](../macro/editor_updatetoolbar) 內嵌函式。
 
 ```cpp
 EE_UPDATE_TOOLBAR
@@ -13,7 +13,7 @@ lParam = 0;
 `nCmdID`
 
 狀態被詢問的命令的識別符。檢視
-[命令 ID](../cmdid/index)。
+[命令 ID](../cmdid/index)。這個參數目前會被忽略，所有工具列按鈕的狀態都會被更新。
 
 ## 返回值
 

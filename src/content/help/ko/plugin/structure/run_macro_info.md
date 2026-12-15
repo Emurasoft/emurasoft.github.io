@@ -39,9 +39,15 @@ typedef struct _RUN_MACRO_INFO {
 | RUN\_FILE | pszMacroFile 매개 변수가 유효합니다. |
 | RUN\_TEXT | pszText 매개 변수가 유효합니다. |
 
+다음 값을 조합할 수 있습니다.
+
+|     |     |
+| --- | --- |
+| MACRO\_SYNC\_ONLY | 매크로를 동기적으로 실행합니다. |
+
 `nDefMacroLang`
 
-다음 값의 조합을 지정합니다.
+다음 값 중 하나를 지정합니다.
 
 |     |     |
 | --- | --- |
@@ -49,7 +55,6 @@ typedef struct _RUN_MACRO_INFO {
 | MACRO\_LANG\_V8 | 매크로가 V8입니다. |
 | MACRO\_LANG\_VBSCRIPT | 매크로가 VBScript입니다. |
 | MACRO\_LANG\_UNKNOWN | 매크로 언어를 알 수 없습니다. |
-| MACRO\_SYNC\_ONLY | 매크로를 동기적으로 실행합니다. |
 
 `ptOrgPos`
 

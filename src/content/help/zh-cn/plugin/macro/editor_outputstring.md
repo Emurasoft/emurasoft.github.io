@@ -3,7 +3,7 @@
 追加一个字符串到输出栏中。你能直接用该内联函数或明确地发送 [EE\_OUTPUT\_STRING](../message/ee_output_string) 消息。
 
 ```cpp
-Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
+BOOL Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
 ```
 
 ## 参数

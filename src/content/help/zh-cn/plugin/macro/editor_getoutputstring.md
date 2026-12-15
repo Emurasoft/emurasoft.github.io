@@ -4,14 +4,18 @@
 消息。
 
 ```cpp
-Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
+UINT Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
 ```
 
 ## 参数
 
+`hwnd`
+
+指定 EmEditor 视图或框架的窗口句柄。
+
 `cchBuf`
 
-以字节为单位指定缓冲区大小，包括终止空字符。
+用字符数指定缓冲区大小，包括终止空字符。
 
 `pBuf`
 
@@ -19,7 +23,7 @@ Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
 
 ## 返回值
 
-返回值是用来接收文本的以字节为单位的缓冲区大小，包括终止空字符。
+返回值是用来接收文本的以字符为单位的缓冲区大小，包括终止空字符。
 
 ## 支持版本
 

@@ -1,10 +1,10 @@
 # GREP\_INFO\_EX
 
-用于 [Editor\_FindInFiles 宏](../macro/editor_findinfilesw)，
-[Editor\_ReplaceInFiles 宏](../macro/editor_replaceinfilesw) ( [EE\_FIND\_IN\_FILESW 消息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 消息](../message/ee_replace_in_filesw)) 中。
+用于 [Editor\_FindInFiles 宏](../macro/editor_findinfiles)，
+[Editor\_ReplaceInFiles 宏](../macro/editor_replaceinfiles) ( [EE\_FIND\_IN\_FILESW 消息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 消息](../message/ee_replace_in_filesw)) 中。
 
 ```cpp
-typedef struct _GREP_INFOW {
+typedef struct _GREP_INFO_EX {
 	size_t cbSize;
 	UINT nCP;
 	UINT64 nFlags;
@@ -16,7 +16,7 @@ typedef struct _GREP_INFOW {
 	UINT nLimit;
 	UINT64 nTotalCount;
 	HRESULT hr;
-} GREP_INFOW;
+} GREP_INFO_EX;
 ```
 
 ## 字段
@@ -42,9 +42,9 @@ typedef struct _GREP_INFOW {
 | CODEPAGE\_AUTO\_SJIS\_JIS | 从日文 Shift JIS 和 JIS 转换。 |
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 从 日文 Shift JIS、JIS、EUC 转换。 |
 | Others | 你能通过系统使用的所有代码页。 |
-| CODEPAGE\_DETECT\_UNICODE | 检测 Unicode。不能与另一个值合并。 |
-| CODEPAGE\_DETECT\_UTF8 | 检测 UTF-8。 不能与另一个值合并。 |
-| CODEPAGE\_DETECT\_CHARSET | 检测 HTML/XML 字符集。不能与另一个值合并。 |
+| CODEPAGE\_DETECT\_UNICODE | 检测 Unicode。可以与其他值合并。 |
+| CODEPAGE\_DETECT\_UTF8 | 检测 UTF-8。可以与其他值合并。 |
+| CODEPAGE\_DETECT\_CHARSET | 检测 HTML/XML 字符集。可以与其他值合并。 |
 | CODEPAGE\_DETECT\_ALL | 检测所有代码页。可以与其他值合并。 |
 
 `nFlags`
@@ -57,18 +57,22 @@ typedef struct _GREP_INFOW {
 | FLAG\_FIND\_COUNT\_FREQUENCY | 从查找结果中创建常用字符串列表。必须与 FLAG\_FIND\_OUTPUT\_DISPLAY 同时使用。 |
 | FLAG\_FIND\_ESCAPE | 使用转义符。不能与 FLAG\_FIND\_REG\_EXP 同时使用。 |
 | FLAG\_FIND\_FUZZY | 使用模糊匹配。 |
+| FLAG\_FIND\_IGNORE\_BINARY | 忽略二进制文件。 |
 | FLAG\_FIND\_IGNORE\_FILES | 忽略被 `pszFilesToIgnore` 指定的文件或文件夹。 |
+| FLAG\_FIND\_NUMBER\_RANGE | 匹配数字范围。此标志不能与 FLAG\_FIND\_ESCAPE 或 FLAG\_FIND\_REG\_EXP 同时使用。 |
 | FLAG\_FIND\_ONLY\_WORD | 匹配整个单词。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路径的子文件夹中搜索。 |
 | FLAG\_FIND\_REG\_EXP | 使用正则表达式。不能与 FLAG\_FIND\_ESCAPE 同时使用。 |
 | FLAG\_FIND\_REGEX\_BOOST | 把 Boost.Regex 作为正则表达式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 把 Onigmo 作为正则表达式引擎，Ruby 语法。 |
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作为正则表达式引擎，Perl 语法。 |
-| FLAG\_FIND\_OPEN\_DIRECT | 直接打开包含指定字符串的文档。不能与 FLAG\_FIND\_OPEN\_FILTER or FLAG\_FIND\_OUTPUT 同时使用。 |
+| FLAG\_FIND\_OPEN\_DIRECT | 直接打开包含指定字符串的文档。不能与 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 同时使用。 |
 | FLAG\_FIND\_OPEN\_FILTER | 直接打开包含指定字符串的文档，并且把指定字符串设为筛选器。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 同时使用。 |
 | FLAG\_FIND\_OUTPUT | 在输出栏列表中显示在文件中查找搜索结果。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 同时使用。 |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 将编码名称附加到文件名。 |
+| FLAG\_FIND\_SAVE\_HISTORY | 在历史记录中保存搜索过的字符串。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 区分 CR 和 LF。 |
+| FLAG\_FIND\_SHOW\_IGNORED | 在结果中显示被忽略的文件。 |
 | FLAG\_REPLACE\_BACKUP | 保存备份。不能与 FLAG\_REPLACE\_KEEP\_OPEN 同时使用。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | 保存修改的文件开启。不能与 FLAG\_REPLACE\_BACKUP 同时使用。 |
 
@@ -78,7 +82,7 @@ typedef struct _GREP_INFOW {
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | 搜索结果将显示文件名和匹配的字符串。 |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 搜索结果将显示文件名，行号和匹配的字符串。 |
-| FLAG\_FIND\_FILE\_LINE\_TRUNCATED | 搜索结果将显示文件名、行号和匹配的行。过长的行将被截断。 |
+| FLAG\_FIND\_TRUNCATE | 搜索结果将显示文件名、行号和匹配的行。过长的行将被截断。 |
 | FLAG\_FIND\_FILENAMES\_ONLY | 搜索结果仅显示文件名，而包含搜索字符串的整行将不显示为结果。 |
 | FLAG\_FIND\_LINE\_ONLY | 搜索结果仅显示包含搜索字符串的整行。 |
 | FLAG\_FIND\_MATCHED\_ONLY | 搜索结果仅显示匹配的字符串。 |

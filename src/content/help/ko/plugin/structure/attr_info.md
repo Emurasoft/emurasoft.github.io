@@ -46,11 +46,11 @@ typedef struct _ATTR_INFO {
 | ATTR\_SINGLE\_QUOTE | 작은따옴표 안. |
 | ATTR\_TAG | 태그 안. |
 
-`pszConfigScope`
+`szConfigScope`
 
 \[Out\] nFlags에 AI\_NEED\_CONFIG\_SCOPE가 포함되어 있으면 이 멤버에는 활성 문서의 지정한 위치에 있는 구성(범위)의 이름이 들어 있습니다.
 
-`pszConfigDoc`
+`szConfigDoc`
 
 \[Out\] nFlags에 AI\_NEED\_CONFIG\_DOC가 포함되어 있으면 이 멤버에는 활성 문서에 선택된 구성의 이름이 들어 있습니다.
 

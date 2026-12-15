@@ -3,7 +3,7 @@
 把邏輯坐標轉換為顯示坐標。您能直接用該內嵌函式或明確地發送 [EE\_LOGICAL\_TO\_VIEW](../message/ee_logical_to_view) 消息。
 
 ```cpp
-Editor_LogicalToView( HWND hwnd, POINT_PTR* pptLogical, POINT_PTR* pptView );
+void Editor_LogicalToView( HWND hwnd, POINT_PTR* pptLogical, POINT_PTR* pptView );
 ```
 
 ## 參數

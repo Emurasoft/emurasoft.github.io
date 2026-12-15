@@ -3,8 +3,10 @@
 지정한 위치의 여러 파일에서 여러 문자열을 바꿉니다. 이 인라인 함수를 사용하거나 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
+BOOL Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
 ```
+
+이 인라인 함수는 plugin.h를 포함하기 전에 `EE_STRICT`를 정의한 경우에만 사용할 수 있습니다.
 
 ## 매개 변수
 
@@ -16,7 +18,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 [FIND\_REPLACE\_INFO 구조체](../structure/find_replace_info) 배열에 대한 포인터를 지정합니다.
 
-`pBatchGrepInfo`
+`pGrepInfo`
 
 [BATCH\_GREP\_INFO 구조체](../structure/batch_grep_info)에 대한 포인터를 지정합니다.
 

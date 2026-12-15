@@ -21,4 +21,4 @@ lParam = (LPARAM)(LPCWSTR)pszConfigName;
 
 ## 返回值
 
-如果用户在配置属性上选择 OK，返回值是 TRUE。如果用户选择 Cancel，返回值是 FALSE。
+如果用户在键盘属性上选择 OK，返回值是 TRUE。如果用户选择 Cancel，返回值是 FALSE。

@@ -11,10 +11,10 @@ typedef struct tagSIZE_PTR {
 
 ## 欄位
 
-`x`
+`cx`
 
-指定一個 x 軸值。
+指定寬度。
 
-y
+`cy`
 
-指定一個 y 軸值。
+指定高度。

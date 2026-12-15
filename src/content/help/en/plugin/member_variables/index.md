@@ -25,4 +25,4 @@ These member variables inside CETLFrame provide EmEditor with information about 
 | \_MIN\_EE\_VERSION | The oldest version number of supported EmEditor \* 1000. Not used by EmEditor. |
 | \_SUPPORT\_EE\_PRO | TRUE if EmEditor Professional is supported. Not used by EmEditor. |
 | \_SUPPORT\_EE\_STD | TRUE if EmEditor Standard is supported. Not used by EmEditor. |
-| \_USE\_CUSTOM\_BAR | TRUE if the plug-in displays a custom bar. The plug-in is then listed with the other bars in the pane menu. |
+| \_USE\_CUSTOM\_BAR | TRUE if the plug-in displays a custom bar. The plug-in is then listed with the other bars in the [Custom Bar Options](../../cmd/window/pane_menu) menu. |

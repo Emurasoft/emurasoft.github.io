@@ -4,7 +4,7 @@
 [EE\_GET\_OUTLINE\_LEVEL](../message/ee_get_outline_level) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
+int Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
 ```
 
 ## パラメーター

@@ -5,18 +5,18 @@
 ```cpp
 EE_CLIP_HISTORY
 wParam = 0;
-lParam = (LPARAM) (CLIP_INFO) pCI;
+lParam = (LPARAM) (CLIP_INFO*) pCI;
 ```
 
 ## 매개 변수
 
-`pTI`
+`pCI`
 
 [CLIP\_INFO](../structure/clip_info) 구조체에 대한 포인터입니다.
 
 ## 반환 값
 
-메시지가 실패하면 반환 값은 -1입니다. 메시지가 성공하면 반환 값은 CLIP\_INFO 구조체의 nAction 매개 변수에 지정한 값에 따라 다릅니다. nAction 매개 변수가 CI\_GET\_CLIP이면 반환 값은 종료 NULL을 포함하여 텍스트를 받는 데 필요한 pszBuf 버퍼의 크기(문자 단위)입니다. CI\_INSERT\_CLIP이면 반환 값은 새 텍스트가 삽입된 클립보드 기록에서의 위치입니다. CI\_REMOVE\_CLIP이면 반환 값은 텍스트가 제거된 클립보드 기록에서의 위치입니다. CI\_GET\_CLIP\_POS이면 반환 값은 클립보드 기록에서의 현재 위치입니다. CI\_SET\_CLIP\_POS이면 반환 값은 클립보드 기록에서의 이전 위치입니다. CI\_ROTATE\_CLIP이면 반환 값은 1입니다.
+메시지가 실패하면 반환 값은 -1입니다. 메시지가 성공하면 반환 값은 CLIP\_INFO 구조체의 nAction 매개 변수에 지정한 값에 따라 다릅니다. nAction 매개 변수가 CI\_GET\_CLIP이면 반환 값은 종료 NULL을 포함하여 텍스트를 받는 데 필요한 pszBuf 버퍼의 크기(문자 단위)입니다. CI\_INSERT\_CLIP이면 반환 값은 새 텍스트가 삽입된 클립보드 기록에서의 위치입니다. CI\_REMOVE\_CLIP이면 반환 값은 텍스트가 제거된 클립보드 기록에서의 위치입니다. CI\_GET\_CLIP\_POS이면 반환 값은 클립보드 기록에서의 현재 위치입니다. CI\_SET\_CLIP\_POS이면 반환 값은 클립보드 기록에서의 새 위치입니다(위치는 마지막 항목까지로 제한됩니다). CI\_ROTATE\_CLIP이면 반환 값은 1입니다. iPos가 양수이면 첫 번째 항목이 끝으로 이동하고, 음수이면 마지막 항목이 맨 앞으로 이동합니다. CI\_MOVE\_CLIP이면 반환 값은 1입니다. CI\_GET\_CLIP\_TYPE이면 반환 값은 TRUE이고 nFlags 멤버가 선택 유형을 받습니다. CI\_CLIP\_AVAILABLE이면 지정한 위치의 텍스트를 사용할 수 있는 경우 반환 값은 TRUE이고, 그렇지 않으면 FALSE입니다.
 
 ## 버전
 

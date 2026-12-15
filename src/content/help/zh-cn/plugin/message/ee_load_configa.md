@@ -18,4 +18,4 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 ## 返回值
 
-不使用返回值。
+如果配置存在并已重新载入，返回 TRUE；如果配置不存在，返回 FALSE。

@@ -4,7 +4,7 @@
 メッセージを直接送ることができます。通常、EmEditorのプラグイン設定ダイアログ ボックスで使用されます。
 
 ```cpp
-Editor_Free( HWND hwnd, ATOM atom );
+BOOL Editor_Free( HWND hwnd, ATOM atom );
 ```
 
 ## パラメーター

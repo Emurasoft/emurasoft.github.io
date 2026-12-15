@@ -4,16 +4,16 @@
 
 ```
 EP_DISABLE_AUTO_COMPLETE
-hwnd = hwndParent;
+hwnd = hwndView;
 wParam = 0;
 lParam = 0;
 ```
 
 ## 參數
 
-`hwndParent`
+`hwndView`
 
-外掛程式設置對話方塊的視窗控制代碼。
+EmEditor 檢視的視窗控制代碼。
 
 ## 返回值
 

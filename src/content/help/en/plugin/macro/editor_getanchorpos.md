@@ -4,7 +4,7 @@ Retrieves the origin point of the selection. You can use this inline function
 or explicitly send the [EE\_GET\_ANCHOR\_POS](../message/ee_get_anchor_pos) message.
 
 ```cpp
-Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## Parameters

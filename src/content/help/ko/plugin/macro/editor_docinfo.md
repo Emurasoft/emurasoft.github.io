@@ -3,10 +3,14 @@
 EmEditor에서 사용하는 정보 매개 변수 중 하나의 값을 가져오거나 설정합니다. 이 인라인 함수를 사용하거나 [EE\_INFO](../message/ee_info) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
+LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
 ```
 
 ## 매개 변수
+
+`hwnd`
+
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `nCmd`
 

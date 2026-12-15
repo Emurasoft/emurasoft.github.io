@@ -4,7 +4,7 @@
 [EE\_SAVE\_FILEW](../message/ee_save_filew) 消息。
 
 ```cpp
-Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
+BOOL Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
 ```
 
 ## 參數

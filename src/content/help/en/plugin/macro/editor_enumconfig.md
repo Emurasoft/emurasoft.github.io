@@ -3,7 +3,7 @@
 Enumerates available configurations. You can use this inline function or explicitly send the [EE\_ENUM\_CONFIG](../message/ee_enum_config) message.
 
 ```cpp
-Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+size_t Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 ```
 
 ## Parameters

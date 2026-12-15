@@ -4,7 +4,7 @@
 [EE\_VIEW\_TO\_DEV](../message/ee_view_to_dev) 消息。
 
 ```cpp
-Editor_ViewToDev( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptDev );
+void Editor_ViewToDev( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptDev );
 ```
 
 ## 參數

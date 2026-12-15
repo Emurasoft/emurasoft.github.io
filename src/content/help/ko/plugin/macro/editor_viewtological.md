@@ -3,7 +3,7 @@
 지정한 위치의 표시 좌표를 논리 좌표로 변환합니다. 이 인라인 함수를 사용하거나 [EE\_VIEW\_TO\_LOGICAL](../message/ee_view_to_logical) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_ViewToLogical( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptLogical );
+void Editor_ViewToLogical( HWND hwnd, const POINT_PTR* pptView, POINT_PTR* pptLogical );
 ```
 
 ## 매개 변수

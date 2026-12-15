@@ -17,11 +17,11 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 `pszUninstallCommand`
 
-반환 값이 UNINSTALL\_RUN\_COMMAND일 때 실행할 명령을 지정합니다.
+반환 값이 UNINSTALL\_RUN\_COMMAND일 때 실행할 명령을 받는 MAX\_PATH 문자 크기의 버퍼에 대한 포인터입니다.
 
 `pszUninstallParam`
 
-반환 값이 UNINSTALL\_RUN\_COMMAND일 때 실행할 명령의 매개 변수를 지정합니다.
+반환 값이 UNINSTALL\_RUN\_COMMAND일 때 실행할 명령의 매개 변수를 받는 MAX\_PATH 문자 크기의 버퍼에 대한 포인터입니다.
 
 ## 반환 값
 
@@ -33,7 +33,7 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 | UNINSTALL\_SIMPLE\_DELETE | 플러그 인 DLL 파일을 단순히 삭제합니다. |
 | UNINSTALL\_RUN\_COMMAND | 지정한 명령을 실행합니다. |
 
-반환 값이 TRUE이면 플러그 인이 제거됩니다. 반환 값이 FALSE이면 플러그 인이 제거되지 않습니다.
+TRUE (1)는 UNINSTALL\_SIMPLE\_DELETE와 같은 의미이고, FALSE (0)는 UNINSTALL\_FALSE와 같은 의미입니다.
 
 ## 버전
 

@@ -3,7 +3,7 @@
 指定する部分の文字色、背景色、スタイルを取得します。このインライン関数を使うか、または [EE\_GET\_COLOR](../message/ee_get_color) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORREF* pclrBack, int* pnAttr );
+BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORREF* pclrBack, int* pnAttr );
 ```
 
 ## パラメーター

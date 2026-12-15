@@ -1,9 +1,9 @@
 # GREP\_INFO\_EX
 
-[Editor\_FindInFiles 매크로](../macro/editor_findinfilesw), [Editor\_ReplaceInFiles 매크로](../macro/editor_replaceinfilesw)( [EE\_FIND\_IN\_FILESW 메시지](../message/ee_find_in_filesw), [EE\_REPLACE\_IN\_FILESW 메시지](../message/ee_replace_in_filesw))에서 사용됩니다.
+[Editor\_FindInFiles 매크로](../macro/editor_findinfiles), [Editor\_ReplaceInFiles 매크로](../macro/editor_replaceinfiles)( [EE\_FIND\_IN\_FILESW 메시지](../message/ee_find_in_filesw), [EE\_REPLACE\_IN\_FILESW 메시지](../message/ee_replace_in_filesw))에서 사용됩니다.
 
 ```cpp
-typedef struct _GREP_INFOW {
+typedef struct _GREP_INFO_EX {
 	size_t cbSize;
 	UINT nCP;
 	UINT64 nFlags;
@@ -15,7 +15,7 @@ typedef struct _GREP_INFOW {
 	UINT nLimit;
 	UINT64 nTotalCount;
 	HRESULT hr;
-} GREP_INFOW;
+} GREP_INFO_EX;
 ```
 
 ## 필드
@@ -56,7 +56,9 @@ size\_of(GREP\_INFO\_EX)를 지정합니다.
 | FLAG\_FIND\_COUNT\_FREQUENCY | 결과에서 자주 나오는 문자열의 표를 만듭니다. FLAG\_FIND\_OUTPUT\_DISPLAY와 함께 사용해야 합니다. |
 | FLAG\_FIND\_ESCAPE | 이스케이프 시퀀스를 사용합니다. FLAG\_FIND\_REG\_EXP와 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_FUZZY | 유사 일치를 사용합니다. |
+| FLAG\_FIND\_IGNORE\_BINARY | 이진 파일을 무시합니다. |
 | FLAG\_FIND\_IGNORE\_FILES | `pszFilesToIgnore`로 지정한 파일 또는 폴더를 무시합니다. |
+| FLAG\_FIND\_NUMBER\_RANGE | 숫자 범위와 일치합니다. 이 플래그는 FLAG\_FIND\_ESCAPE 또는 FLAG\_FIND\_REG\_EXP와 함께 지정할 수 없습니다. |
 | FLAG\_FIND\_ONLY\_WORD | 단어 단위로만 검색합니다. |
 | FLAG\_FIND\_RECURSIVE | 지정한 경로의 하위 폴더에서도 검색합니다. |
 | FLAG\_FIND\_REG\_EXP | 정규식을 사용합니다. FLAG\_FIND\_ESCAPE와 함께 사용할 수 없습니다. |
@@ -67,7 +69,9 @@ size\_of(GREP\_INFO\_EX)를 지정합니다.
 | FLAG\_FIND\_OPEN\_FILTER | 지정한 문자열이 포함된 문서를 직접 열고 지정한 문자열을 필터로 설정합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OUTPUT과 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OUTPUT | 파일 내 찾기 결과를 출력 모음에 목록으로 표시합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OPEN\_FILTER와 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 파일 이름에 인코딩 이름을 덧붙입니다. |
+| FLAG\_FIND\_SAVE\_HISTORY | 검색한 문자열을 기록에 저장합니다. |
 | FLAG\_FIND\_SEPARATE\_CRLF | CR과 LF를 별도로 취급합니다. |
+| FLAG\_FIND\_SHOW\_IGNORED | 무시된 파일을 결과에 표시합니다. |
 | FLAG\_REPLACE\_BACKUP | 백업을 저장합니다. FLAG\_REPLACE\_KEEP\_OPEN과 함께 사용할 수 없습니다. |
 | FLAG\_REPLACE\_KEEP\_OPEN | 수정한 파일을 열어 둡니다. FLAG\_REPLACE\_BACKUP과 함께 사용할 수 없습니다. |
 
@@ -77,7 +81,7 @@ size\_of(GREP\_INFO\_EX)를 지정합니다.
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | 파일 이름과 일치하는 문자열이 표시됩니다. |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 파일 이름, 줄 번호 및 일치하는 문자열이 표시됩니다. |
-| FLAG\_FIND\_FILE\_LINE\_TRUNCATED | 파일 이름, 줄 번호 및 일치하는 줄이 표시됩니다. 긴 줄은 잘립니다. |
+| FLAG\_FIND\_TRUNCATE | 파일 이름, 줄 번호 및 일치하는 줄이 표시됩니다. 긴 줄은 잘립니다. |
 | FLAG\_FIND\_FILENAMES\_ONLY | 파일 이름만 표시되며, 검색한 문자열이 포함된 줄 전체는 결과로 표시되지 않습니다. |
 | FLAG\_FIND\_LINE\_ONLY | 검색한 문자열이 포함된 줄 전체만 결과로 표시됩니다. |
 | FLAG\_FIND\_MATCHED\_ONLY | 일치하는 문자열만 결과로 표시됩니다. |

@@ -12,7 +12,7 @@ EE_TOOLBAR_SHOW
 
 `nToolbarID`
 
-닫을 도구 모음을 지정합니다. 이 값은 EE\_TOOLBAR\_OPEN 메시지의 반환 값입니다.
+표시하거나 숨길 도구 모음을 지정합니다. 이 값은 EE\_TOOLBAR\_OPEN 메시지의 반환 값입니다.
 
 `bVisible`
 

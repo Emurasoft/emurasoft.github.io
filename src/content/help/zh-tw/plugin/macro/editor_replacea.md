@@ -1,10 +1,10 @@
 # Editor\_ReplaceA
 
-取代一個 ANSI 字串。R您能直接用該內嵌函式或明確地發送
+取代一個 ANSI 字串。此內嵌函式已過時。較新的外掛程式應改用 Editor\_FindReplace 內嵌函式。您能直接用該內嵌函式或明確地發送
 [EE\_REPLACEA](../message/ee_replacea) 消息。
 
 ```cpp
-Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+int Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
 ```
 
 ## 參數
@@ -31,7 +31,7 @@ Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
 
 `szFindReplace`
 
-指定一個要搜尋的字串和一個用來取代的字串。您必須按照先指定要搜尋的字串，然后指定用來取代的字串這個順序，另外，兩者之間必須插入空字元 ('\\0')。
+指定一個要搜尋的字串和一個用來取代的字串。您必須按照先指定要搜尋的字串，然后指定用來取代的字串這個順序，另外，兩者之間必須插入空字元 ('\\0')。這些字串會以文檔的代碼頁轉換為 Unicode。
 
 ## 返回值
 

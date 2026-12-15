@@ -6,7 +6,7 @@
 typedef struct _REARRANGE_COLUMNS_INFO {
 	UINT cbSize;
 	UINT nColumnArraySize;
-	const INT* piColumn;
+	const int* piColumn;
 } REARRANGE_COLUMNS_INFO;
 ```
 
@@ -16,7 +16,7 @@ typedef struct _REARRANGE_COLUMNS_INFO {
 
 sizeof( REARRANGE\_COLUMNS\_INFO )를 지정합니다.
 
-`nSize`
+`nColumnArraySize`
 
 `piColumn` 필드에 지정한 열의 수를 지정합니다.
 

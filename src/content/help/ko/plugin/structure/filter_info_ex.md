@@ -47,6 +47,7 @@ typedef struct _FILTER_INFO_EX {
 | FLAG\_FIND\_REG\_EXP | 정규식을 사용합니다. |
 | FLAG\_FIND\_REMOVE\_LAST | 마지막으로 추가된 필터 수준을 제거합니다. |
 | FLAG\_FIND\_UNBOOKMARKED\_ONLY | 책갈피가 설정되지 않은 줄만 일치합니다. 이 플래그는 FLAG\_FIND\_BOOKMARKED\_ONLY와 함께 지정할 수 없습니다. |
+| FLAG\_FIND\_WHOLE\_STRING | 전체 문자열과 일치합니다. |
 | FLAG\_FILTER\_BEGIN | 시작 필터를 지정합니다. 이 플래그는 FLAG\_FILTER\_END와 함께 사용할 수 없습니다. |
 | FLAG\_FILTER\_END | 끝 필터를 지정합니다. 이 플래그는 FLAG\_FILTER\_BEGIN과 함께 사용할 수 없습니다. |
 

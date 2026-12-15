@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszMacroFile_, LPCWSTR _pszText_, const POINT_PTR* _pptOrgPos_, POINT_PTR* _pptCodePos_, POINT_PTR* _pptErrorPos_, HGLOBAL* _phstrResult_ );
+HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR pszMacroFile, LPCWSTR pszText, const POINT_PTR* pptOrgPos, const POINT_PTR* pptCodePos, POINT_PTR* pptErrorPos, HGLOBAL* phstrResult );
 ```
 
 ## 參數
@@ -15,16 +15,17 @@ Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszM
 
 `nFlags`
 
-指定下列值之一。
+指定下列值之一，可以與 MACRO\_SYNC\_ONLY 組合。
 
 |     |     |
 | --- | --- |
 | RUN\_FILE | pszMacroFile 參數有效。 |
-| RUN\_TEXT | pszText parameter 參數有效。 |
+| RUN\_TEXT | pszText 參數有效。 |
+| MACRO\_SYNC\_ONLY | 同步執行巨集。 |
 
 `nDefMacroLang`
 
-指定下列值的組合。
+指定下列值之一。
 
 |     |     |
 | --- | --- |
@@ -32,7 +33,6 @@ Editor_RunMacro( HWND _hwnd_, UINT _nFlags_, UINT _nDefMacroLang_, LPCWSTR _pszM
 | MACRO\_LANG\_V8 | 該巨集是 V8。 |
 | MACRO\_LANG\_VBSCRIPT | 該巨集是 VBScript。 |
 | MACRO\_LANG\_UNKNOWN | 該巨集語言未知。 |
-| MACRO\_SYNC\_ONLY | 同步執行巨集。 |
 
 `pszMacroFile`
 

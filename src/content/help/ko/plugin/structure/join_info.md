@@ -7,12 +7,13 @@ typedef struct _JOIN_INFO {
 	UINT cbSize;
 	UINT flags;
 	LPCWSTR pszDocument1;
-	LPCWSTR
-	pszDocument2;
+	LPCWSTR pszDocument2;
 	LPCWSTR pszColumn1;
 	LPCWSTR pszColumn2;
 	LPCWSTR pszSelect;
 	UINT iDocument3;
+	int nLimit;
+	LPCWSTR pszSeparator;
 } JOIN_INFO;
 ```
 
@@ -20,7 +21,7 @@ typedef struct _JOIN_INFO {
 
 `cbSize`
 
-이 구조체의 크기 sizeof( JOIN\_INFO )를 지정합니다.
+이 구조체의 크기 sizeof( JOIN\_INFO )를 지정합니다. JOIN\_INFO\_V1\_SIZE도 허용되며, 이 경우 `nLimit` 및 `pszSeparator` 필드는 사용되지 않습니다.
 
 `flags`
 
@@ -67,6 +68,14 @@ typedef struct _JOIN_INFO {
 `iDocument3`
 
 함수가 반환될 때 이 필드에 출력 문서의 인덱스가 채워집니다.
+
+`nLimit`
+
+셀당 최대 분할 수를 지정합니다. 0을 지정하면 분할 수는 제한되지 않습니다. JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 또는 JOIN\_FLAG\_MATCH\_SPLIT\_ONE을 지정하지 않으면 이 필드는 무시됩니다.
+
+`pszSeparator`
+
+셀을 분할할 때 구분 기호로 사용할 문자열을 지정합니다. JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 또는 JOIN\_FLAG\_MATCH\_SPLIT\_ONE을 지정하지 않으면 이 필드는 무시됩니다.
 
 ## 버전
 

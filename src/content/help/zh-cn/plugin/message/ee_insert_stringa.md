@@ -26,11 +26,11 @@ lParam = (LPARAM) (LPCSTR) szString;
 
 `szString`
 
-指定要被插入的字符串。
+指定要被插入的字符串。该字符串使用文档的代码页转换为 Unicode。
 
 ## 返回值
 
-不使用返回值。
+返回值为 S\_OK。
 
 ## 支持版本
 

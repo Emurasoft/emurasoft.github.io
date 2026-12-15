@@ -3,7 +3,7 @@
 자주 사용하는 문자열을 새 문서로 추출합니다. 이 인라인 함수를 사용하거나 [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
+LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
 ```
 
 ## 매개 변수

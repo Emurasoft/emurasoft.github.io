@@ -3,7 +3,7 @@
 重新載入由一個 ANSI 字串指定名稱的組態。您能直接用該內嵌函式或明確地發送 [EE\_LOAD\_CONFIGA](../message/ee_load_configa) 消息。
 
 ```cpp
-Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
+BOOL Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
 ```
 
 ## 參數
@@ -18,4 +18,4 @@ Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
 
 ## 返回值
 
-不使用返回值。
+如果指定的組態存在，返回值為 TRUE。否則，返回值為 FALSE。

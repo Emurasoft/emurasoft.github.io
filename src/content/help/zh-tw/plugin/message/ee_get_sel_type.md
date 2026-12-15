@@ -16,7 +16,7 @@ lParam = (LPARAM)0;
 
 ## 返回值
 
-返回一個下列值的組合。SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，和 SEL\_TYPE\_BOX 不能被組合。SEL\_TYPE\_KEYBOARD 和 SEL\_TYPE\_SELECTED 能與其他值組合。如果 bNeedAlways 是 TRUE，并且文本被選取的話，一個用 SEL\_TYPE\_SELECTED 的邏輯總數會被返回。如果 bNeedAlways 是 FALSE，不會使用 SEL\_TYPE\_SELECTED。
+返回一個下列值的組合。SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，和 SEL\_TYPE\_BOX 不能被組合。SEL\_TYPE\_KEYBOARD、SEL\_TYPE\_KEEP、SEL\_TYPE\_MULTI 和 SEL\_TYPE\_SELECTED 能與其他值組合。用 `(nSelType & SEL_TYPE_MASK)` 可以取得不含這些值的類型。如果 bNeedAlways 是 TRUE，并且文本被選取的話，一個用 SEL\_TYPE\_SELECTED 的邏輯總數會被返回。如果 bNeedAlways 是 FALSE，不會使用 SEL\_TYPE\_SELECTED。
 
 | 值 | 含義 |
 | --- | --- |
@@ -25,6 +25,8 @@ lParam = (LPARAM)0;
 | SEL\_TYPE\_LINE | 行被選取。 |
 | SEL\_TYPE\_BOX | 框被選取。 |
 | SEL\_TYPE\_KEYBOARD | 用鍵盤選取。 |
+| SEL\_TYPE\_KEEP | 移動光標時保持選取。 |
+| SEL\_TYPE\_MULTI | 可以使用多重選取。 |
 | SEL\_TYPE\_SELECTED | 已選取 (當 bNeedAlways = TRUE)。 |
 
 ## 支持版本

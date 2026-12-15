@@ -4,7 +4,7 @@ Retrieves the Unicode text on the specified cell. You can use this inline functi
 [EE\_GET\_CELL](../message/ee_get_cell) message.
 
 ```cpp
-Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
+UINT_PTR Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
 ```
 
 ## Parameters

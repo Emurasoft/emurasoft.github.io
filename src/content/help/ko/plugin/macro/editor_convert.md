@@ -3,7 +3,7 @@
 문자를 변환합니다. 이 인라인 함수를 사용하거나 [EE\_CONVERT](../message/ee_convert) 또는 [EE\_CONVERT\_EX](../message/ee_convert_ex) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
+BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## 매개 변수
@@ -26,6 +26,33 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | FLAG\_MAKE\_LOWER\_L | 소문자로 변환합니다(로캘 종속). |
 | FLAG\_MAKE\_UPPER\_L | 대문자로 변환합니다(로캘 종속). |
 | FLAG\_CAPITALIZE\_L | 각 단어의 첫 글자를 대문자로 변환합니다(로캘 종속). |
+| FLAG\_NORM\_FORM\_C | 정규화 형식 C(NFC)로 정규화합니다. |
+| FLAG\_NORM\_FORM\_D | 정규화 형식 D(NFD)로 정규화합니다. |
+| FLAG\_NORM\_FORM\_KC | 정규화 형식 KC(NFKC)로 정규화합니다. |
+| FLAG\_NORM\_FORM\_KD | 정규화 형식 KD(NFKD)로 정규화합니다. |
+| FLAG\_TRIM\_RIGHT | 뒤쪽 공백을 삭제합니다. |
+| FLAG\_TRIM\_LEFT | 앞쪽 공백을 삭제합니다. |
+| FLAG\_INDENT | 선택한 줄을 들여씁니다. |
+| FLAG\_UNINDENT | 선택한 줄의 들여쓰기를 해제합니다. |
+| FLAG\_ENCODE\_HTML\_CHAR\_REF | 문자를 HTML 문자 참조로 인코딩합니다. |
+| FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | 문자를 HTML 문자 엔터티 참조로 인코딩합니다. |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | HTML 문자 참조를 디코딩합니다. |
+| FLAG\_ENCODE\_UCN | 문자를 유니버설 문자 이름으로 인코딩합니다. |
+| FLAG\_DECODE\_UCN | 유니버설 문자 이름을 디코딩합니다. |
+| FLAG\_ENCODE\_PERCENT | 문자를 퍼센트 인코딩으로 인코딩합니다. |
+| FLAG\_ENCODE\_PERCENT\_UTF8 | 문자를 UTF-8의 퍼센트 인코딩으로 인코딩합니다. |
+| FLAG\_DECODE\_PERCENT | 퍼센트 인코딩을 디코딩합니다. |
+| FLAG\_DECODE\_PERCENT\_UTF8 | UTF-8의 퍼센트 인코딩을 디코딩합니다. |
+| FLAG\_ENCODE\_BASE64 | Base64로 인코딩합니다. |
+| FLAG\_ENCODE\_BASE64\_UTF8 | UTF-8의 Base64로 인코딩합니다. |
+| FLAG\_DECODE\_BASE64 | Base64를 디코딩합니다. |
+| FLAG\_DECODE\_BASE64\_UTF8 | UTF-8의 Base64를 디코딩합니다. |
+| FLAG\_DECODE\_MIME\_BASE64 | MIME Base64를 디코딩합니다. |
+| FLAG\_MARKDOWN\_TO\_HTML | Markdown을 HTML로 변환합니다. |
+| FLAG\_HTML\_TO\_MARKDOWN | HTML을 Markdown으로 변환합니다. |
+| FLAG\_MARKDOWN\_TO\_TEXT | Markdown을 일반 텍스트로 변환합니다. |
+| FLAG\_HTML\_TO\_TEXT | HTML을 일반 텍스트로 변환합니다. |
+| FLAG\_SORT\_SPLIT\_STRINGS | 선택 영역의 문자열을 `pszSeparator` 매개 변수로 분리하고, 분리된 문자열을 `nSortFlags` 매개 변수의 지정에 따라 정렬하거나 중복을 제거합니다. `pszSeparator`는 비어 있으면 안 되며, `nSortFlags`에는 SORT\_ENABLED 또는 SORT\_DELETE\_DUPLICATE가 포함되어야 합니다. |
 | FLAG\_CONVERT\_SELECT\_ALL | 전체 텍스트를 변환합니다. 이 플래그를 설정하지 않으면 EE\_CONVERT는 선택 영역의 문자만 변환합니다. |
 | FLAG\_CONVERT\_KATA | 가타카나를 변환합니다. |
 | FLAG\_CONVERT\_ALPHANUMERIC | 영문자와 숫자를 변환합니다. |
@@ -40,15 +67,15 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `szChars`
 
-FLAG\_CONVERT\_CUSTOM을 지정한 경우 변환할 개별 전각 문자의 조합을 설정할 수 있습니다. 사용하지 않으면 이 매개 변수를 NULL로 설정하십시오.
+FLAG\_CONVERT\_CUSTOM을 지정한 경우 변환할 개별 문자의 조합을 설정할 수 있습니다. FLAG\_HAN\_TO\_ZEN으로 전각 문자로 변환하는 경우에도 문자의 전각 형태를 지정하십시오. 사용하지 않으면 이 매개 변수를 NULL로 설정하십시오.
 
 `pszSeparator`
 
-열을 분리할 때 구분 기호로 사용할 문자열을 지정합니다.
+문자열을 분리할 때 구분 기호로 사용할 문자열을 지정합니다. 이 매개 변수는 FLAG\_SORT\_SPLIT\_STRINGS를 지정한 경우에만 사용됩니다.
 
 `nSortFlags`
 
-다음 값의 조합을 지정할 수 있습니다. 분리된 문자열을 정렬하려면 SORT\_ENABLED를 지정하고, 다른 플래그와 조합하여 정렬 동작을 지정합니다. 분리된 문자열 중 중복을 제거하려면 SORT\_DELETE\_DUPLICATE를 지정해야 합니다.
+이 매개 변수는 FLAG\_SORT\_SPLIT\_STRINGS를 지정한 경우에만 사용됩니다. 다음 값의 조합을 지정할 수 있습니다. 분리된 문자열을 정렬하려면 SORT\_ENABLED를 지정하고, 다른 플래그와 조합하여 정렬 동작을 지정합니다. 분리된 문자열 중 중복을 제거하려면 SORT\_DELETE\_DUPLICATE를 지정해야 합니다.
 
 | 값 | 의미 |
 | --- | --- |
@@ -76,7 +103,6 @@ FLAG\_CONVERT\_CUSTOM을 지정한 경우 변환할 개별 전각 문자의 조�
 | SORT\_STRINGSORT | 문장 부호를 기호와 같게 취급합니다. |
 | SORT\_TEXT | 텍스트를 정렬합니다. |
 | SORT\_WORDS | 단어 수로 문자열을 정렬합니다. |
-| SPLIT\_DONT\_DISCARD\_EXTRA | `nLimit`가 0이 아닐 때 초과로 분리된 문자열을 버리지 않습니다. |
 
 `pszLocale`
 

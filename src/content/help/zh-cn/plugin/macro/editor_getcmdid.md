@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
+UINT Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
 ```
 
 ## 参数

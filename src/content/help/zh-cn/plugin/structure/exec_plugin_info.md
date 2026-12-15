@@ -17,11 +17,11 @@ typedef struct _EXEC_PLUGIN_INFO {
 
 `cbSize`
 
-指定该结构的大小，sizeof( EE\_PLUGIN\_INFO )。
+指定该结构的大小，sizeof( EXEC\_PLUGIN\_INFO )。
 
 `nFlags`
 
-指定一个下列值的组合。eePluginExecuteCommand，eePluginUserMessage，和 eePluginQueryStatus 一定要专门指定。
+指定一个下列值的组合。PLUGIN\_FLAG\_EXEC\_COMMAND，PLUGIN\_FLAG\_USER\_MSG，和 PLUGIN\_FLAG\_QUERY\_STATUS 必须互斥地指定。
 
 |     |     |
 | --- | --- |
@@ -41,6 +41,15 @@ typedef struct _EXEC_PLUGIN_INFO {
 `lParam`
 
 指定第二个送至插件的参数。参数的含义取决于插件。
+
+`nResult`
+
+接收结果。如果指定了 PLUGIN\_FLAG\_USER\_MSG，这是插件返回的值。如果指定了 PLUGIN\_FLAG\_QUERY\_STATUS，这是下列值的组合。否则为 0。
+
+|     |     |
+| --- | --- |
+| STATUS\_ENABLED | 插件命令已启用。 |
+| STATUS\_LATCHED | 插件命令已选中。 |
 
 ## 版本
 

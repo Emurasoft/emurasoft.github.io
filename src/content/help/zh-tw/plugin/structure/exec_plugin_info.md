@@ -13,15 +13,15 @@ typedef struct _EXEC_PLUGIN_INFO {
 } EXEC_PLUGIN_INFO;
 ```
 
-## 字段
+## 欄位
 
 `cbSize`
 
-指定該結構的大小，sizeof( EE\_PLUGIN\_INFO )。
+指定該結構的大小，sizeof( EXEC\_PLUGIN\_INFO )。
 
 `nFlags`
 
-指定一個下列值的組合。eePluginExecuteCommand，eePluginUserMessage，和 eePluginQueryStatus 一定要專門指定。
+指定一個下列值的組合。PLUGIN\_FLAG\_EXEC\_COMMAND，PLUGIN\_FLAG\_USER\_MSG，和 PLUGIN\_FLAG\_QUERY\_STATUS 只能指定其中一個。
 
 |     |     |
 | --- | --- |
@@ -41,6 +41,15 @@ typedef struct _EXEC_PLUGIN_INFO {
 `lParam`
 
 指定第二個送至外掛程式的參數。參數的含義取決于外掛程式。
+
+`nResult`
+
+接收結果。如果指定 PLUGIN\_FLAG\_USER\_MSG，這是外掛程式返回的值。如果指定 PLUGIN\_FLAG\_QUERY\_STATUS，這是下列值的組合。否則，這是 0。
+
+|     |     |
+| --- | --- |
+| STATUS\_ENABLED | 外掛程式命令被啟用。 |
+| STATUS\_LATCHED | 外掛程式命令被勾選。 |
 
 ## 版本
 

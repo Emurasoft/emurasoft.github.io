@@ -6,7 +6,7 @@
 typedef struct _REARRANGE_COLUMNS_INFO {
 	UINT cbSize;
 	UINT nColumnArraySize;
-	const INT* piColumn;
+	const int* piColumn;
 } REARRANGE_COLUMNS_INFO;
 ```
 
@@ -16,7 +16,7 @@ typedef struct _REARRANGE_COLUMNS_INFO {
 
 指定 sizeof( REARRANGE\_COLUMNS\_INFO )。
 
-`nSize`
+`nColumnArraySize`
 
 指定在 `piColumn` 字段中指定的列数。
 

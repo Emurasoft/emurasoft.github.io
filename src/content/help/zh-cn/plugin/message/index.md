@@ -47,7 +47,7 @@
 | [EE\_GET\_LINEW](ee_get_linew) | 检索指定行的 Unicode 文本。 |
 | [EE\_GET\_MARGIN](ee_get_margin) | 检索边距大小。 |
 | [EE\_GET\_MODIFIED](ee_get_modified) | 检索文本的修改状态。 |
-| [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) | 当多个选区都可用时，检索一个指定选区的信息。 |
+| [EE\_GET\_MULTI\_SEL](ee_get_multi_sel) | 当多个选区都可用时，检索一个指定选区的信息。 |
 | [EE\_GET\_OUTLINE\_LEVEL](ee_get_outline_level) | 检索指定逻辑行的大纲级别。 |
 | [EE\_GET\_OUTPUT\_STRING](ee_get_output_string) | 检索输出栏中的文本。 |
 | [EE\_GET\_PAGE\_SIZE](ee_get_page_size) | 检索页面大小。 |
@@ -88,6 +88,7 @@
 | [EE\_MATCH\_REGEX](ee_match_regex) | 用正则表达式搜索一个字符串。 |
 | [EE\_NUMBERING](ee_numbering) | 在鼠标位置或垂直选择处，插入编号。 |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | 为输出栏设置当前目录。 |
+| [EE\_OUTPUT\_PROCESS](ee_output_process) | 运行程序并将其输出重定向到输出栏，或将文本发送到正在运行的程序。 |
 | [EE\_OUTPUT\_STRING](ee_output_string) | 追加一个字符串到输出栏中。 |
 | [EE\_PIVOT\_TABLE](ee_pivot_table) | 在 CSV 文档中创建数据透视表。 |
 | [EE\_QUERY\_STATUS](ee_query_status) | 查询命令的状态，无论命令是否被启用，也不管命令是否处于被选中的状态。 |
@@ -242,6 +243,7 @@ ee_manage_duplicates
 ee_match_regex
 ee_numbering
 ee_output_dir
+ee_output_process
 ee_output_string
 ee_pivot_table
 ee_query_status

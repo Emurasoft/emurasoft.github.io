@@ -4,7 +4,7 @@ Gets a column of text in CSV mode. You can use this inline function or explicitl
 [EE\_GET\_COLUMN](../message/ee_get_column) message.
 
 ```cpp
-Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
+HRESULT Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 ```
 
 ## Parameters

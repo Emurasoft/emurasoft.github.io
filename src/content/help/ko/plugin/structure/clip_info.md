@@ -33,28 +33,37 @@ typedef struct _CLIP_INFO {
 
 `nAction`
 
-다음 값 중 하나를 지정합니다. 단, CI\_INSERT\_CLIP만 CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP과 함께 사용할 수 있습니다.
+다음 값 중 하나를 지정합니다.
 
 |     |     |
 | --- | --- |
 | CI\_GET\_CLIP | 클립보드 기록의 지정한 위치에 있는 텍스트를 가져옵니다. |
 | CI\_INSERT\_CLIP | 클립보드 기록의 지정한 위치에 텍스트를 삽입합니다. |
 | CI\_REMOVE\_CLIP | 클립보드 기록의 지정한 위치에 있는 텍스트를 제거합니다. |
-| CI\_GET\_POS | 클립보드 기록의 현재 위치를 가져옵니다. |
-| CI\_SET\_POS | 클립보드 기록의 현재 위치를 설정합니다. |
-| CI\_ROTATE\_CLIP | 클립보드 기록의 현재 위치를 순환합니다. |
+| CI\_GET\_CLIP\_POS | 클립보드 기록의 현재 위치를 가져옵니다. |
+| CI\_SET\_CLIP\_POS | 클립보드 기록의 현재 위치를 설정합니다. |
+| CI\_ROTATE\_CLIP | 클립보드 기록을 순환합니다. `iPos`가 양수이면 첫 번째 항목이 끝으로 이동합니다. `iPos`가 음수이면(예: (UINT)-1) 마지막 항목이 맨 앞으로 이동합니다. |
 | CI\_MOVE\_CLIP | 클립보드 기록의 지정한 위치를 다른 위치로 이동합니다. |
-| CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 현재 실제 클립보드 내용이 클립보드 기록으로 바뀌지 않도록 합니다. 이 값은 CI\_INSERT\_CLIP과 함께 사용할 수 있습니다. |
+| CI\_GET\_CLIP\_TYPE | 텍스트를 가져오지 않고 지정한 위치의 클립보드 형식을 `nFlags` 필드로 가져옵니다. |
+| CI\_CLIP\_AVAILABLE | 클립보드 기록의 지정한 위치에 텍스트가 있으면 TRUE를 반환합니다. `nFlags`에 CI\_FLAG\_HTML이 포함되어 있으면 HTML 텍스트가 있을 때 TRUE를 반환합니다. |
 
 `nFlags`
 
-nAction이 CI\_INSERT\_CLIP 또는 CI\_REMOVE\_CLIP이면 이 값은 삽입하거나 제거할 클립보드의 형식을 지정합니다. nAction이 CI\_GET\_CLIP이면 이 값에 실제 클립보드 형식이 채워집니다. nAction이 CI\_MOVE\_CLIP이면 이 값은 대상 위치입니다. 그 밖의 경우 이 값은 무시되며 0이어야 합니다. 이 값이 필요한 경우 다음 값 중 하나입니다.
+nAction이 CI\_INSERT\_CLIP 또는 CI\_REMOVE\_CLIP이면 이 값은 삽입하거나 제거할 클립보드의 형식을 지정합니다. nAction이 CI\_GET\_CLIP 또는 CI\_GET\_CLIP\_TYPE이면 이 값에 실제 클립보드 형식이 채워집니다. nAction이 CI\_MOVE\_CLIP이면 이 값은 대상 위치입니다. 그 밖의 경우 아래에 나열된 플래그를 제외하고 이 값은 0이어야 합니다. 형식이 필요한 경우 다음 값 중 하나입니다.
 
 |     |     |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 클립보드 형식이 일반 텍스트입니다. |
 | SEL\_TYPE\_LINE | 클립보드 형식이 텍스트 줄입니다. |
 | SEL\_TYPE\_BOX | 클립보드 형식이 텍스트의 세로 선택 영역입니다. |
+| SEL\_TYPE\_CELL | 클립보드 형식이 CSV 문서의 셀입니다. |
+
+이 필드에는 다음 값을 조합할 수 있습니다.
+
+|     |     |
+| --- | --- |
+| CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 현재 실제 클립보드 내용이 클립보드 기록으로 바뀌지 않도록 합니다. |
+| CI\_FLAG\_HTML | nAction이 CI\_GET\_CLIP이면 일반 텍스트 대신 HTML 텍스트를 가져오고, nAction이 CI\_CLIP\_AVAILABLE이면 HTML 텍스트를 확인합니다. |
 
 ## 버전
 

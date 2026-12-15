@@ -24,7 +24,7 @@ typedef struct _COMPARE_INFO {
 
 |     |     |
 | --- | --- |
-| COMPARE\_GENERATE\_REPORT | 生成一个报告文件。必须在 strResultFileName 中指定路径名称。 |
+| COMPARE\_GENERATE\_REPORT | 生成一个报告文件。必须在 `pszResultFileName` 中指定路径名称。 |
 | COMPARE\_IGNORE\_CASE | 忽略大小写。 |
 | COMPARE\_IGNORE\_COMMENT | 忽略配置标记为注释的文本。 |
 | COMPARE\_IGNORE\_CRLF | 忽略换行符的差异。 |
@@ -46,6 +46,7 @@ typedef struct _COMPARE_INFO {
 | COMPARE\_RESET\_AFTER | 重置比较或同步滚动模式并在比较和报告生成后清除比较结果。另外，必须被指定 COMPARE\_GENERATE\_REPORT。 |
 | COMPARE\_RESTORE\_POS | 完成后恢复窗口位置。 |
 | COMPARE\_SPLIT\_VERT | 垂直分割窗口以显示文档。 |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 在拆分窗口中显示两个文档，但不高亮显示差异。 |
 | COMPARE\_SWITCH\_NO\_WRAP | 切换到不换行。 |
 | COMPARE\_SYNC\_CARET | 同步光标位置。 |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 同步水平滚动。 |

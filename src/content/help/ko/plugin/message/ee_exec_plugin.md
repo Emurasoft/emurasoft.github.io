@@ -16,7 +16,9 @@ lParam = 0;
 
 ## 반환 값
 
-오류가 발생하면 반환 값은 음수 값입니다. 그 외의 경우, PLUGIN\_FLAG\_EXEC\_COMMAND를 지정했으면 반환 값은 0입니다. PLUGIN\_FLAG\_USER\_MSG를 지정했으면 반환 값의 의미는 각 플러그 인에 따라 다릅니다. PLUGIN\_FLAG\_QUERY\_STATUS를 지정했으면 다음 값의 조합을 반환합니다.
+플러그 인이 실행되면 반환 값은 S\_OK입니다. 플러그 인을 찾을 수 없으면 반환 값은 E\_CANNOT\_FIND\_PLUGIN입니다. PLUGIN\_FLAG\_USER\_MSG를 지정했는데 플러그 인이 PlugInProc 함수를 내보내지 않으면 반환 값은 E\_NOTIMPL입니다. `EXEC_PLUGIN_INFO` 구조체의 `cbSize` 멤버가 올바르지 않으면 반환 값은 0이며 아무 작업도 하지 않습니다.
+
+결과는 `EXEC_PLUGIN_INFO` 구조체의 `nResult` 멤버에 저장됩니다. PLUGIN\_FLAG\_EXEC\_COMMAND를 지정했으면 `nResult`는 0입니다. PLUGIN\_FLAG\_USER\_MSG를 지정했으면 `nResult`의 의미는 각 플러그 인에 따라 다릅니다. PLUGIN\_FLAG\_QUERY\_STATUS를 지정했으면 `nResult`는 다음 값의 조합입니다.
 
 |     |     |
 | --- | --- |

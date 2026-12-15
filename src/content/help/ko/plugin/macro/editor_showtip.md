@@ -3,7 +3,7 @@
 도구 설명을 표시하거나 숨깁니다. 이 인라인 함수를 사용하거나 [EE\_SHOW\_TIP](../message/ee_show_tip) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
+void Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
 ```
 
 ## 매개 변수

@@ -3,7 +3,7 @@
 1ページのサイズを取得します。このインライン関数を使うか、または [EE\_GET\_PAGE\_SIZE](../message/ee_get_page_size) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
+void Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
 ```
 
 ## パラメーター

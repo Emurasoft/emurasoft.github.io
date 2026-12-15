@@ -20,7 +20,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_VIEW | 显示坐标 |
 | POS\_LOGICAL\_A | 逻辑坐标（把双字节字符计为两个） |
 | POS\_LOGICAL\_W | 逻辑坐标（把双字节字符计为一个） |
-| POS\_CELL | CSV 单元格单位 |
+| POS\_CELL\_LOGICAL | CSV 单元格单位（逻辑坐标） |
+| POS\_CELL\_VIEW | CSV 单元格单位（显示坐标） |
 
 `pptPos`
 
@@ -28,4 +29,4 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 返回值
 
-不使用返回值。
+如果成功，返回 `S_OK`。如果 `pptPos` 为 NULL 或指定的单元格位置无效，返回 `E_INVALIDARG`。

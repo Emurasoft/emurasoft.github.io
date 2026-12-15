@@ -3,7 +3,7 @@
 指定するセルのUnicodeテキストを取得します。このインライン関数を使うか、または [EE\_GET\_CELL](../message/ee_get_cell) メッセージを直接送ることができます。
 
 ```cpp
-Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
+UINT_PTR Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
 ```
 
 ## パラメーター

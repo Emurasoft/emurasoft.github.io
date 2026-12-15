@@ -6,7 +6,9 @@
 | [EP\_GET\_BITMAP](ep_get_bitmap) | 도구 모음에 표시되는 플러그 인의 다양한 크기와 색 농도에 대한 비트맵 리소스 ID를 가져옵니다. |
 | [EP\_GET\_INFO](ep_get_info) | 플러그 인에 대한 정보를 가져옵니다. |
 | [EP\_GET\_MASK](ep_get_mask) | 도구 모음에 있는 플러그 인 단추의 마스크 색을 가져옵니다. |
+| [EP\_GET\_MENU\_TEXT](ep_get_menu_text) | 플러그 인 메뉴 항목 텍스트를 가져옵니다. |
 | [EP\_GET\_NAME](ep_get_name) | 플러그 인 이름을 가져옵니다. |
+| [EP\_GET\_STATUS\_MESSAGE](ep_get_status_message) | 상태 표시줄 텍스트와 도구 모음 도구 설명 텍스트를 결합한 문자열을 가져옵니다. |
 | [EP\_GET\_VERSION](ep_get_version) | 플러그 인 버전을 가져옵니다. |
 | [EP\_QUERY\_PROPERTIES](ep_query_properties) | 속성을 사용할 수 있는지 여부를 조회합니다. |
 | [EP\_QUERY\_UNINSTALL](ep_query_uninstall) | 플러그 인을 제거할 수 있는지 여부를 조회합니다. |
@@ -28,7 +30,9 @@ ep_disable_auto_complete
 ep_get_bitmap
 ep_get_info
 ep_get_mask
+ep_get_menu_text
 ep_get_name
+ep_get_status_message
 ep_get_version
 ep_pre_translate_msg
 ep_query_properties

@@ -21,7 +21,7 @@ typedef struct _HISTORY_INFO {
 
 `nFlags`
 
-다음 값의 조합을 지정합니다.
+다음 값의 조합을 지정합니다. HISTORY\_TYPE\_MASK로 마스크한 값은 HISTORY\_INSERT\_CHAR 같은 작업 유형입니다. plugin.h에 정의된 다른 HISTORY\_\* 유형과 플래그도 설정될 수 있습니다.
 
 |     |     |
 | --- | --- |
@@ -30,7 +30,6 @@ typedef struct _HISTORY_INFO {
 | HISTORY\_DELETE\_CHAR | 문자를 제거하기 위해 Delete 키를 눌렀습니다. |
 | HISTORY\_INSERT\_STRING | 문자열이 삽입되었습니다. |
 | HISTORY\_DELETE\_STRING | 문자열이 삭제되었습니다. |
-| HISTORY\_INSERT\_TAB\_SEL | 선택 영역을 들여쓰기 위해 Tab 키를 눌렀습니다. |
 | HISTORY\_MODIFIED | 문서가 수정되었습니다. |
 | HISTORY\_COMBINED | 이 기록 이벤트는 이전 이벤트와 결합되어야 합니다. |
 | HISTORY\_CR\_ONLY | 제거된 문자는 CR만이었습니다. |

@@ -3,7 +3,8 @@
 決定一個字串是否與一個指定的規則運算式相符合。您能直接用該內嵌函式或明確地發送 [EE\_MATCH\_REGEX](../message/ee_match_regex) 消息。
 
 ```cpp
-Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
+int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO_EX* pMatchRegexInfo );
+int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 ```
 
 ## 參數
@@ -14,7 +15,7 @@ Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 
 `pMatchRegexInfo`
 
-指標至 [MATCH\_REGEX\_INFO 結構](../structure/match_regex_info)。
+指標至 [MATCH\_REGEX\_INFO\_EX 結構](../structure/match_regex_info_ex) 或 [MATCH\_REGEX\_INFO 結構](../structure/match_regex_info)。
 
 ## 返回值
 

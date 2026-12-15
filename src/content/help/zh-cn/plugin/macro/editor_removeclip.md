@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
+UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 ```
 
 ## 参数
@@ -19,13 +19,13 @@ Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 `nFlags`
 
-指定要删除的剪贴板的格式。
+指定下列值之一。
 
 |     |     |
 | --- | --- |
-| SEL\_TYPE\_CHAR | 剪贴板格式是标准文本。 |
-| SEL\_TYPE\_LINE | 剪贴板格式是文本行。 |
-| SEL\_TYPE\_BOX | 剪贴板格式是文本的垂直选区。 |
+| SEL\_TYPE\_CHAR | 从剪贴板记录中删除该条目。 |
+| SEL\_TYPE\_LINE | 如果该条目是文本行，则将其更改为标准文本。不删除该条目。 |
+| SEL\_TYPE\_BOX | 如果该条目是文本的垂直选区，则将其更改为标准文本。不删除该条目。 |
 
 ## 返回值
 

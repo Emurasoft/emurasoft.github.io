@@ -3,7 +3,7 @@
 지정한 논리 줄의 개요 수준을 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_OUTLINE\_LEVEL](../message/ee_get_outline_level) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
+int Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );
 ```
 
 ## 매개 변수

@@ -3,7 +3,7 @@
 重新整理工具列，視窗標題，標籤頁及其他。您能直接用該內嵌函式或明確地發送 [EE\_DO\_IDLE](../message/ee_do_idle) 消息。
 
 ```cpp
-Editor_DoIdle( HWND hwnd, BOOL bResetTab );
+void Editor_DoIdle( HWND hwnd, BOOL bResetTab );
 ```
 
 ## 參數

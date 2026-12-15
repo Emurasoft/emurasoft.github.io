@@ -5,7 +5,7 @@
 ```cpp
 EE_LINE_FROM_CHAR
 wParam = (WPARAM) (int) nLogical;
-lParam = (LPARAM) (UINT) nSerialIndex;
+lParam = (LPARAM) (UINT_PTR) nSerialIndex;
 ```
 
 ## 매개 변수

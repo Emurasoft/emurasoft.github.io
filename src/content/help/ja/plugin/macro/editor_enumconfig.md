@@ -3,7 +3,7 @@
 利用可能な設定の一覧を取得します。このインライン関数を使うか、または [EE\_ENUM\_CONFIG](../message/ee_enum_config) メッセージを直接送ることができます。
 
 ```cpp
-Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
+size_t Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 ```
 
 ## パラメーター

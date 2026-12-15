@@ -3,7 +3,7 @@
 커서 위치의 단어를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_WORD](../message/ee_get_word) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetWord( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+UINT_PTR Editor_GetWord( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 ```
 
 ## 매개 변수

@@ -4,7 +4,7 @@ Retrieves the current cursor position. You can use this inline function
 or explicitly send the [EE\_GET\_CARET\_POS](../message/ee_get_caret_pos) message.
 
 ```cpp
-Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## Parameters

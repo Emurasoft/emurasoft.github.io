@@ -4,7 +4,7 @@
 [EE\_GET\_CELL](../message/ee_get_cell) 消息。
 
 ```cpp
-Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
+UINT_PTR Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
 ```
 
 ## 參數
@@ -23,4 +23,4 @@ Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );
 
 ## 返回值
 
-如果 _pGetCellInfo->cch_ 是零，返回值是一個緩衝區能接收文字的必需的大小，以字元為單位。如果 _pGetLineInfo->cch_ 不是零，則不使用返回值。如果 _pGetCellInfo->iColumn_ 是 -1，返回值,是列數。
+如果 _pGetCellInfo->cch_ 是零，返回值是一個緩衝區能接收文字的必需的大小，以字元為單位。如果 _pGetCellInfo->cch_ 不是零，則不使用返回值。如果 _pGetCellInfo->iColumn_ 是 -1，返回值,是列數。

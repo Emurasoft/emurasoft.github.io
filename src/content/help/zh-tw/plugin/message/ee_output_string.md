@@ -20,6 +20,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 | FLAG\_CLOSE\_OUTPUT | 關閉輸出列。 |
 | FLAG\_FOCUS\_OUTPUT | 把鍵盤焦點設置到輸出列上。 |
 | FLAG\_CLEAR\_OUTPUT | 清除輸出列中的內容。 |
+| FLAG\_GREP\_OUTPUT | 把輸出列的內容當作「多檔尋找」的結果，因此按兩下一行會跳到該檔案和行，並且不換行。清除輸出列時，這個設定會被重設。 |
 
 `szString`
 

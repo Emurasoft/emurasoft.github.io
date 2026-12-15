@@ -3,7 +3,7 @@
 移动，复制，删除，或合并当前 CSV 文档中的指定列。你能直接用该内联函数或明确地发送 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 消息。
 
 ```cpp
-HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPWSTR pszLocale = NULL  );
+HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## 参数
@@ -18,25 +18,25 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 | 值 | 含义 |
 | --- | --- |
-| COLUMN\_MOVE | 把从 `iColumn1` 到 `iColumn2` 的列移动到 `iColumnTo` 的列之前。 |
-| COLUMN\_COPY | 把从 `iColumn1` 到 `iColumn2` 的列复制到 `iColumnTo` 的列之前。 |
-| COLUMN\_CONCAT | 连接从 `iColumn1` 到 `iColumn2` 的列，可以选择使用 `pszInsert` 作为分隔符。 |
-| COLUMN\_COALESCE | 用第一个非空置把从 `iColumn1` 到 `iColumn2` 的列合并为一列。 |
-| COLUMN\_DELETE | 删除从 `iColumn1` 到 `iColumn2` 的列。 |
-| COLUMN\_SELECT | 选取从 `iColumn1` 到 `iColumn2` 的列。 |
-| COLUMN\_SELECT\_NO\_HEADINGS | 选取从 `iColumn1` 到 `iColumn2` 的列，排除标题。 |
+| COLUMN\_MOVE | 把从 `iColumnFrom1` 到 `iColumnFrom2` 的列移动到 `iColumnTo` 的列之前。 |
+| COLUMN\_COPY | 把从 `iColumnFrom1` 到 `iColumnFrom2` 的列复制到 `iColumnTo` 的列之前。 |
+| COLUMN\_CONCAT | 连接从 `iColumnFrom1` 到 `iColumnFrom2` 的列，可以选择使用 `pszInsert` 作为分隔符。 |
+| COLUMN\_COALESCE | 用第一个非空置把从 `iColumnFrom1` 到 `iColumnFrom2` 的列合并为一列。 |
+| COLUMN\_DELETE | 删除从 `iColumnFrom1` 到 `iColumnFrom2` 的列。 |
+| COLUMN\_SELECT | 选取从 `iColumnFrom1` 到 `iColumnFrom2` 的列。 |
+| COLUMN\_SELECT\_NO\_HEADINGS | 选取从 `iColumnFrom1` 到 `iColumnFrom2` 的列，排除标题。 |
 
-`iColumn1`
+`iColumnFrom1`
 
-指定要应用此消息的首列。
+指定要应用此消息的首列。此函数的列索引从 1 开始。
 
-`iColumn2`
+`iColumnFrom2`
 
 指定要应用此消息的最后一列。
 
 `iColumnTo`
 
-如果指定了 COLUMN\_MOV E或 COLUMN\_COPY，则指定在此列之前要移动或复制的列。仅当指定了 COLUMN\_MOVE 或 COLUMN\_COPY 时，才使用此字段。
+如果指定了 COLUMN\_MOVE 或 COLUMN\_COPY，则指定在此列之前要移动或复制的列。仅当指定了 COLUMN\_MOVE 或 COLUMN\_COPY 时，才使用此字段。
 
 `pszInsert`
 

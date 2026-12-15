@@ -3,7 +3,7 @@
 把临时文本作为一个新文档打开。你能直接用该内联函数或明确地发送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息。
 
 ```cpp
-Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCaret = NULL );
+UINT Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCaret = NULL );
 ```
 
 ## 参数
@@ -14,7 +14,7 @@ Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCaret =
 
 `nEditID`
 
-指定你想要激活的临时文本的 ID。S
+指定你想要激活的临时文本的 ID。
 
 `pptInitialCaret`
 

@@ -4,7 +4,7 @@ Closes the temporary text. You can use this inline function or explicitly send t
 message.
 
 ```cpp
-Editor_CloseTemp( HWND hwnd, UINT nEditID );
+UINT Editor_CloseTemp( HWND hwnd, UINT nEditID );
 ```
 
 ## Parameters

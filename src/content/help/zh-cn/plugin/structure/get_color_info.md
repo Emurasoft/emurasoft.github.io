@@ -13,7 +13,7 @@ typedef struct _GET_COLOR_INFO {
 } GET_COLOR_INFO;
 ```
 
-## Fields
+## 字段
 
 `cbSize`
 
@@ -57,6 +57,7 @@ typedef struct _GET_COLOR_INFO {
 | SMART\_COLOR\_FONT\_ITALIC | 字体是斜体。 |
 | SMART\_COLOR\_FONT\_WIGGLY | 字体弯曲。 |
 | SMART\_COLOR\_FONT\_DOTTED | 如果是行，指定的行带虚线。 |
+| SMART\_COLOR\_FONT\_THICK\_LINE | 如果是行，指定的行为粗线。 |
 
 ## 支持版本
 

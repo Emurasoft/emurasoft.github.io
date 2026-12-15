@@ -5,7 +5,7 @@ Retrieves the current positions of the scroll bars. You can use this inline func
 message.
 
 ```cpp
-Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
+void Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 ```
 
 ## Parameters

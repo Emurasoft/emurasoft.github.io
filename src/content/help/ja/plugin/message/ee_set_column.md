@@ -5,8 +5,8 @@ CSV モードで指定する列に文字列を設定または挿入します。�
 
 ```cpp
 EE_SET_COLUMN
-wParam = (WPARAM)0;
-lParam = (LPARAM)(SET_COLUMN_INFO*) pColumnStruct;
+wParam = (WPARAM) 0;
+lParam = (LPARAM) (COLUMN_STRUCT*) pColumnStruct;
 ```
 
 ## パラメーター

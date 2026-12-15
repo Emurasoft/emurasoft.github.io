@@ -17,8 +17,8 @@ lParam = 0;
 |     |     |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
-| VERSION\_STD | EmEditor Standard |
+| VERSION\_FREE | EmEditor Free |
 
 ## 반환 값
 
-버전 번호에 10000을 곱한 값을 반환합니다. 예를 들어 버전 번호가 25.1.907이면 반환 값은 251907입니다.
+버전 번호를 주 버전 × 10000 + 부 버전 × 1000 + 리비전으로 반환합니다. 예를 들어 버전 번호가 25.1.907이면 반환 값은 251907입니다.

@@ -5,18 +5,18 @@
 ```cpp
 EE_FIND_REGEX
 wParam = 0;
-lParam = (LPARAM) (FIND_REGEX_INFO*) pFindRegexInfo;
+lParam = (LPARAM) (FIND_REGEX_INFO_EX*) pFindRegexInfo;
 ```
 
 ## 参数
 
 `pFindRegexInfo`
 
-Pointer to the [FIND\_REGEX\_INFO structure](../structure/find_regex_info).
+指针指向 [FIND\_REGEX\_INFO\_EX 结构](../structure/find_regex_info_ex) 或 [FIND\_REGEX\_INFO 结构](../structure/find_regex_info)。
 
 ## 返回值
 
-如果一个匹配指定正则表达式的字符串被找到了，返回值是 TURE。如果指定的正则表达式没有被找到，返回值是 FALSE。如果正则表达式存在语法错误或其他严重错误，返回值是 -1。
+如果一个匹配指定正则表达式的字符串被找到了，返回值是 TRUE。如果指定的正则表达式没有被找到，返回值是 FALSE。如果正则表达式存在语法错误或其他严重错误，返回值是 -1。
 
 ## 支持版本
 

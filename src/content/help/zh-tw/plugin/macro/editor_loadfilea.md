@@ -4,8 +4,7 @@
 [EE\_LOAD\_FILEA](../message/ee_load_filea) 消息。
 
 ```cpp
-Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCSTR szFileName
-);
+BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFileName );
 ```
 
 ## 參數
@@ -16,7 +15,7 @@ Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO* pLoadFileInfo, LPCSTR szFileName
 
 `pLoadFileInfo`
 
-指標至一個 [LOAD\_FILE\_INFO](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileA 會通過屬性中預設的方式打開一個檔案。
+指標至一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileA 會通過屬性中預設的方式打開一個檔案。
 
 `szFileName`
 

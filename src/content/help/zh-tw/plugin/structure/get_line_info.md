@@ -7,9 +7,9 @@
 
 ```cpp
 typedef struct _GET_LINE_INFO {
-	UINT cch;
+	UINT_PTR cch;
 	UINT flags;
-	UINT yLine;
+	UINT_PTR yLine;
 	BYTE byteCrLf;
 	HEEDOC hDoc;
 } GET_LINE_INFO;
@@ -47,6 +47,7 @@ typedef struct _GET_LINE_INFO {
 | 0 | CR+LF 或檔案末尾。 |
 | FLAG\_CR\_ONLY | 僅 CR。 |
 | FLAG\_LF\_ONLY | 僅 LF。 |
+| FLAG\_COL\_CONT | 沒有換行字元。該行是一個接續到下一行的超長行。 |
 
 `hDoc`
 

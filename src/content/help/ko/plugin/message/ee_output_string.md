@@ -20,6 +20,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 | FLAG\_CLOSE\_OUTPUT | 출력 모음을 닫습니다. |
 | FLAG\_FOCUS\_OUTPUT | 키보드 포커스를 출력 모음으로 설정합니다. |
 | FLAG\_CLEAR\_OUTPUT | 출력 모음의 내용을 지웁니다. |
+| FLAG\_GREP\_OUTPUT | 출력 모음의 내용을 파일에서 찾기 결과로 취급하여, 줄을 두 번 클릭하면 해당 파일과 줄로 이동하며 줄을 래핑하지 않습니다. 이 설정은 출력 모음을 지우면 초기화됩니다. |
 
 `szString`
 

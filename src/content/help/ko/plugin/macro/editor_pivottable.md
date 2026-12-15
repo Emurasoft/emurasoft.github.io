@@ -26,7 +26,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `nFlags`
 
-다음 값의 조합을 지정합니다.
+PIVOT\_TYPE\_\* 값 중 하나를 지정하며, PIVOT\_FLAG\_\* 값과 조합할 수 있습니다.
 
 |     |     |
 | --- | --- |
@@ -49,6 +49,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | NORM\_IGNORENONSPACE | 공간을 차지하지 않는 문자(결합 문자)를 무시합니다. |
 | NORM\_IGNORESYMBOLS | 기호를 무시합니다. |
 | NORM\_IGNOREWIDTH | 반각 문자와 전각 문자의 차이를 무시합니다. |
+| SORT\_ASCEND | 오름차순으로 정렬합니다. 이 플래그를 지정하지 않으면 내림차순으로 정렬합니다. |
 | SORT\_BINARY\_COMPARISON | 빠른 이진 비교를 사용하여 정렬합니다. 로캘 정보는 무시됩니다. |
 | SORT\_DATE | 날짜와 시간을 정렬합니다. |
 | SORT\_DIGITSASNUMBERS | 알파벳 순으로 정렬할 때에도 숫자를 수치로 정렬합니다. |

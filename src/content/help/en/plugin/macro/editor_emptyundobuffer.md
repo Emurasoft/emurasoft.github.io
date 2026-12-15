@@ -5,7 +5,7 @@ Empties the buffer for the Undo and Redo commands. You can use this inline funct
 message.
 
 ```cpp
-Editor_EmptyUndoBuffer( HWND hwnd );
+void Editor_EmptyUndoBuffer( HWND hwnd );
 ```
 
 ## Parameters

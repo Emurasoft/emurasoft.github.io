@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
+UINT Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
 ```
 
 ## 參數

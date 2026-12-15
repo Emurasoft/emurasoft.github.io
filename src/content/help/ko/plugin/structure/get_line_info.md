@@ -4,9 +4,9 @@
 
 ```cpp
 typedef struct _GET_LINE_INFO {
-	UINT cch;
+	UINT_PTR cch;
 	UINT flags;
-	UINT yLine;
+	UINT_PTR yLine;
 	BYTE byteCrLf;
 	HEEDOC hDoc;
 } GET_LINE_INFO;
@@ -43,6 +43,7 @@ typedef struct _GET_LINE_INFO {
 | 0 | CR+LF 또는 파일의 끝. |
 | FLAG\_CR\_ONLY | CR만. |
 | FLAG\_LF\_ONLY | LF만. |
+| FLAG\_COL\_CONT | 개행 문자가 없습니다. 이 줄은 다음 줄로 이어지는 매우 긴 줄입니다. |
 
 `hDoc`
 

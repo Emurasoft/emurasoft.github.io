@@ -3,8 +3,7 @@
 지정한 파일을 EmEditor로 불러옵니다. 파일 이름은 ANSI 문자열로 지정합니다. 이 인라인 함수를 사용하거나 [EE\_LOAD\_FILEA](../message/ee_load_filea) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFileName
-);
+BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFileName );
 ```
 
 ## 매개 변수

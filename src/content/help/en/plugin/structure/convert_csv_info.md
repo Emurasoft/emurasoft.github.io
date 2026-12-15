@@ -31,8 +31,8 @@ You can specify a combination of the following values.
 | --- | --- |
 | CSV\_HALF\_WIDTH | Assumes all half-width characters to improve the speed. |
 | CSV\_DISCARD\_UNDO | Discards undo information to improve the speed. |
-| CSV_TRUNCATE_UNFIT | Truncates strings if the string length exceeds the column width. |
-| CSV_PROMPT_INVALID | Warns if invalid format detected. |
+| CSV\_TRUNCATE\_UNFIT | Truncates strings if the string length exceeds the column width. |
+| CSV\_PROMPT\_INVALID | Warns if invalid format detected. |
 
 `nSepCount`
 

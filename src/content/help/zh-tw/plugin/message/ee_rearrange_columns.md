@@ -4,7 +4,7 @@
 
 ```cpp
 EE_REARRANGE_COLUMNS
-wParam = (WPARAM) (REARRANGE_COLULMNS_INFO*)pInfo;
+wParam = (WPARAM) (REARRANGE_COLUMNS_INFO*)pInfo;
 lParam = 0;
 ```
 
@@ -12,11 +12,11 @@ lParam = 0;
 
 `pInfo`
 
-指定指針指向 [REARRANGE\_COLUMNS\_INFO](../structure/rearrange_columns_info) 結構。
+指定指針指向 [REARRANGE\_COLUMNS\_INFO](../structure/rearrange_columns_info) 結構。`cbSize` 成員必須為 sizeof(REARRANGE\_COLUMNS\_INFO)。
 
 ## 返回值
 
-如果消息成功，則返回值為零。如果消息失敗，則返回值非零。
+返回值是 HRESULT。如果消息成功，則返回值為 S\_OK (零)。如果消息失敗，則返回值為錯誤值。在快速檢視中，除非已啟用編輯，否則返回值為 E\_NOTIMPL。
 
 ## 版本
 

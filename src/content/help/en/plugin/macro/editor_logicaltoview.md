@@ -3,7 +3,7 @@
 Converts the logical coordinates to the display coordinates. You can use this inline function or explicitly send the [EE\_LOGICAL\_TO\_VIEW](../message/ee_logical_to_view) message.
 
 ```cpp
-Editor_LogicalToView( HWND hwnd, POINT_PTR* pptLogical, POINT_PTR* pptView );
+void Editor_LogicalToView( HWND hwnd, POINT_PTR* pptLogical, POINT_PTR* pptView );
 ```
 
 ## Parameters

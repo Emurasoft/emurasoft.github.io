@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_LineIndex( HWND hwnd, BOOL bLogical, int yLine );
+UINT_PTR Editor_LineIndex( HWND hwnd, BOOL bLogical, UINT_PTR yLine );
 ```
 
 ## 參數
@@ -19,7 +19,7 @@ Editor_LineIndex( HWND hwnd, BOOL bLogical, int yLine );
 
 `yLine`
 
-指定從零開始的行號。-1 代表目前的行 (游標所在行) 的行號。
+指定從零開始的行號。-1 代表目前的行 (游標所在行) 的行號。如果指定 -1，則不論 `bLogical` 為何，都會使用游標所在的邏輯行。
 
 ## 返回值
 

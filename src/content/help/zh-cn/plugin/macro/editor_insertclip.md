@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
+UINT Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 ```
 
 ## 参数

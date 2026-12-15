@@ -4,7 +4,7 @@ Searches an ANSI string. This inline function is obsolete. Newer plug-ins should
 [EE\_FINDA](../message/ee_finda) message.
 
 ```cpp
-Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+BOOL Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind );
 ```
 
 ## Parameters

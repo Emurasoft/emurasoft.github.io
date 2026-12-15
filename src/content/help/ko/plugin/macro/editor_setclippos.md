@@ -3,7 +3,7 @@
 클립보드 기록에서의 현재 위치를 설정합니다. 이 인라인 함수를 사용하거나 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_SetClipPos( HWND hwnd, int iPos );
+UINT Editor_SetClipPos( HWND hwnd, int iPos );
 ```
 
 ## 매개 변수

@@ -3,7 +3,7 @@
 Retrieves the selected configuration name for the specified document as an ANSI string. You can use this inline function or explicitly send the [EE\_GET\_CONFIGA](../message/ee_get_configa) message.
 
 ```cpp
-Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
+void Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
 ```
 
 ## Parameters

@@ -3,7 +3,7 @@
 Extracts frequently used strings into a new document. You can use this inline function or explicitly send the [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) message.
 
 ```cpp
-Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
+LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
 ```
 
 ## Parameters

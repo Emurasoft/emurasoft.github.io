@@ -5,7 +5,7 @@
 メッセージを直接送ることができます。
 
 ```cpp
-Editor_EmptyUndoBuffer( HWND hwnd );
+void Editor_EmptyUndoBuffer( HWND hwnd );
 ```
 
 ## パラメーター

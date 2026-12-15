@@ -4,7 +4,7 @@ ANSI文字列を検索します。このインライン関数を使うか、ま�
 メッセージを直接送ることができます。
 
 ```cpp
-Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind )
+BOOL Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind );
 ```
 
 ## パラメーター
@@ -31,7 +31,7 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 | FLAG\_FIND\_NEXT | カーソル位置より下方向に検索します。これが指定されていない場合、上方向に検索します。 |
 | FLAG\_FIND\_NO\_PROMPT | 検索する文字列が見つからなくてもプロンプト ダイアログ ボックスを表示しません。 |
 | FLAG\_FIND\_ONLY\_WORD | 単語のみ選択します。 |
-| FLAG\_OPEN\_DOC | 同じフレーム ウィンドウ内に開いているすべての文書から検索します。 |
+| FLAG\_FIND\_OPEN\_DOC | 同じフレーム ウィンドウ内に開いているすべての文書から検索します。 |
 | FLAG\_FIND\_REG\_EXP | 正規表現を使って検索します。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 次の検索用に、検索文字列を保存します。 |
 | FLAG\_FIND\_SELECT\_ALL | 一致する文字列をすべて選択します。 |

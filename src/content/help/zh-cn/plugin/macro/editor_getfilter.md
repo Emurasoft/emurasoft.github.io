@@ -1,10 +1,10 @@
 # Editor\_GetFilter
 
 检索当前文档的筛选字符串及设定。你能用该内联函数或明确地发送
-the [EE\_GET\_FILTER](../message/ee_filter) 消息。
+[EE\_GET\_FILTER](../message/ee_get_filter) 消息。
 
 ```cpp
-Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, UINT64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd )
+int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, DWORD64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd );
 ```
 
 ## 参数
@@ -12,6 +12,10 @@ Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int*
 `hwnd`
 
 指定 EmEditor 视图或框架的窗口句柄。
+
+`iFilter`
+
+指定要检索的筛选级别的从零开始的索引。如果指定 -1，函数返回筛选器的数目，并且不使用其他参数。
 
 `pszFilter`
 
@@ -48,7 +52,7 @@ Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int*
 
 ## 返回值
 
-如果 iFilter 是 0 或更大的数字并且消息成功，返回值为 TRUE。如果 iFilter 是 -1，返回值是筛选器的数目。
+如果 iFilter 是 0 或更大的数字并且消息成功，返回值为 TRUE。如果 iFilter 是 -1，返回值是筛选器的数目。如果尚未创建筛选工具栏，返回值是 0。
 
 ## 版本
 

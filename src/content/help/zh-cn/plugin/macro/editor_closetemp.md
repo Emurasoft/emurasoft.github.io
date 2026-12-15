@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_CloseTemp( HWND hwnd, UINT nEditID );
+UINT Editor_CloseTemp( HWND hwnd, UINT nEditID );
 ```
 
 ## 参数

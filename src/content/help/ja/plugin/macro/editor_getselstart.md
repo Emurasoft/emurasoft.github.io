@@ -3,7 +3,7 @@
 選択テキストの開始位置を取得します。このインライン関数を使うか、または [EE\_GET\_SEL\_START メッセージ](../message/ee_get_sel_start) を直接送ることができます。
 
 ```cpp
-Editor_GetSelStart( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_GetSelStart( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## パラメーター

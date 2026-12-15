@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_Convert( HWND hwnd );
+UINT_PTR Editor_GetMargin( HWND hwnd );
 ```
 
 ## 参数

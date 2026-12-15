@@ -19,7 +19,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_VIEW | 显示坐标 |
 | POS\_LOGICAL\_A | 逻辑坐标（把双字节字符计为两个） |
 | POS\_LOGICAL\_W | 逻辑坐标（把双字节字符计为一个） |
-| POS\_CELL | CSV 单元格单位 |
+| POS\_CELL\_LOGICAL | CSV 单元格单位（逻辑） |
+| POS\_CELL\_VIEW | CSV 单元格单位（显示） |
 
 `pptPos`
 

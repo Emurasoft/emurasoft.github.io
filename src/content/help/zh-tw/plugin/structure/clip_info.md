@@ -33,28 +33,37 @@ typedef struct _CLIP_INFO {
 
 `nAction`
 
-指定下列值之一。 然而，只有 CI\_INSERT\_CLIP 能與 CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP 組合。
+指定下列值之一。
 
 |     |     |
 | --- | --- |
 | CI\_GET\_CLIP | 在剪貼簿歷史記錄中的指定位置處檢索文字。 |
 | CI\_INSERT\_CLIP | 在剪貼簿歷史記錄中的指定位置處插入文字。 |
 | CI\_REMOVE\_CLIP | 在剪貼簿歷史記錄中的指定位置處刪除文字。 |
-| CI\_GET\_POS | 在剪貼簿歷史記錄中檢索目前的位置。 |
-| CI\_SET\_POS | 在剪貼簿歷史記錄中設定目前的位置。 |
-| CI\_ROTATE\_CLIP | 在剪貼簿歷史記錄中輪換目前的位置。 |
+| CI\_GET\_CLIP\_POS | 在剪貼簿歷史記錄中檢索目前的位置。 |
+| CI\_SET\_CLIP\_POS | 在剪貼簿歷史記錄中設定目前的位置。 |
+| CI\_ROTATE\_CLIP | 輪換剪貼簿歷史記錄。如果 `iPos` 為正值，第一個項目會移到末尾。如果 `iPos` 為負值 (例如 (UINT)-1)，最後一個項目會移到開頭。 |
 | CI\_MOVE\_CLIP | 把剪貼簿歷史記錄中的指定位置移動到另一個位置。 |
-| CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 防止目前的真正的剪貼簿上的內容被剪貼簿歷史記錄所取代。這個值能與 CI\_INSERT\_CLIP 合用。 |
+| CI\_GET\_CLIP\_TYPE | 在 `nFlags` 欄位中檢索指定位置的剪貼簿格式，而不檢索文字。 |
+| CI\_CLIP\_AVAILABLE | 如果剪貼簿歷史記錄中的指定位置有可用的文字，則返回 TRUE。如果 `nFlags` 包含 CI\_FLAG\_HTML，則在有可用的 HTML 文字時返回 TRUE。 |
 
 `nFlags`
 
-當 nAction 是 CI\_INSERT\_CLIP 或 CI\_REMOVE\_CLIP 時，這個值指定要被插入或刪除的剪貼簿格式。當 nAction 是 CI\_GET\_CLIP 時，這個值被實際的剪貼簿格式所填充。當 nAction 是 CI\_MOVE\_CLIP 時，這個值則是目標位置。不然的話，這個值會被忽略，並且它一定是零。如果需要該值，它會是下列值之一。
+當 nAction 是 CI\_INSERT\_CLIP 或 CI\_REMOVE\_CLIP 時，這個值指定要被插入或刪除的剪貼簿格式。當 nAction 是 CI\_GET\_CLIP 或 CI\_GET\_CLIP\_TYPE 時，這個值被實際的剪貼簿格式所填充。當 nAction 是 CI\_MOVE\_CLIP 時，這個值則是目標位置。不然的話，除了下面列出的旗標之外，這個值一定是零。如果需要格式，它會是下列值之一。
 
 |     |     |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 剪貼簿格式是標準文字。 |
 | SEL\_TYPE\_LINE | 剪貼簿格式是文字行。 |
 | SEL\_TYPE\_BOX | 剪貼簿格式是文字的垂直選區。 |
+| SEL\_TYPE\_CELL | 剪貼簿格式是 CSV 文檔的儲存格。 |
+
+下列值可以與這個欄位組合。
+
+|     |     |
+| --- | --- |
+| CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 防止目前的真正的剪貼簿上的內容被剪貼簿歷史記錄所取代。 |
+| CI\_FLAG\_HTML | 當 nAction 是 CI\_GET\_CLIP 時，檢索 HTML 文字而不是純文字；當 nAction 是 CI\_CLIP\_AVAILABLE 時，檢查 HTML 文字。 |
 
 ## 支持版本
 

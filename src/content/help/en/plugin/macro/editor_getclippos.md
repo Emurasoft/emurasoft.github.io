@@ -4,7 +4,7 @@ Retrieves the current position in the Clipboard history. You can use this inline
 message.
 
 ```cpp
-Editor_GetClipPos( HWND hwnd );
+int Editor_GetClipPos( HWND hwnd );
 ```
 
 ## Parameters

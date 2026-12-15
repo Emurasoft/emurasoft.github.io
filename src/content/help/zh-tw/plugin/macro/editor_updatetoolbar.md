@@ -3,7 +3,7 @@
 在工具列中更新一個按鈕的狀態。您能直接用該內嵌函式或明確地發送 [EE\_UPDATE\_TOOLBAR](../message/ee_update_toolbar) 消息。
 
 ```cpp
-Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );
+void Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );
 ```
 
 ## 參數
@@ -14,7 +14,7 @@ Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );
 
 `nCmdID`
 
-指定外掛程式的實例句柄。
+指定按鈕的命令 ID。不論此值為何，EmEditor 都會更新所有工具列按鈕的狀態。
 
 ## 返回值
 

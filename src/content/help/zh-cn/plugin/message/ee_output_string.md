@@ -20,6 +20,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 | FLAG\_CLOSE\_OUTPUT | 关闭输出栏。 |
 | FLAG\_FOCUS\_OUTPUT | 把键盘焦点设置到输出栏上。 |
 | FLAG\_CLEAR\_OUTPUT | 清除输出栏中的内容。 |
+| FLAG\_GREP\_OUTPUT | 将输出栏的内容视为在文件中查找的结果，这样双击一行就会跳转到该文件和行，并且不对行进行换行。清除输出栏时会重置该设置。 |
 
 `szString`
 

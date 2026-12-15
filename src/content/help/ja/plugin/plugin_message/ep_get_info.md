@@ -27,7 +27,7 @@ EmEditor のフレームまたは EmEditor ビューのウィンドウ ハンド
 | EPGI\_MIN\_EE\_VERSION | 対応するもっとも古い EmEditor のバージョン番号 \* 1000 を返します。EmEditor からは送信されません。 |
 | EPGI\_SUPPORT\_EE\_PRO | EmEditor Professional をサポートする場合に TRUE を返します。EmEditor からは送信されません。 |
 | EPGI\_SUPPORT\_EE\_STD | EmEditor Standard をサポートする場合に TRUE を返します。EmEditor からは送信されません。 |
-| EPGI\_USE\_CUSTOM\_BAR | プラグインがカスタム バーを表示する場合に TRUE を返します。この場合、プラグインはペイン メニューに他のバーと一緒に表示されます。(Version 25.1 以上で利用できます。) |
+| EPGI\_USE\_CUSTOM\_BAR | プラグインがカスタム バーを表示する場合に TRUE を返します。この場合、プラグインは[\[カスタム バー オプション\]](../../cmd/window/pane_menu) メニューに他のバーと一緒に表示されます。(Version 25.1 以上で利用できます。) |
 
 ## 戻り値
 

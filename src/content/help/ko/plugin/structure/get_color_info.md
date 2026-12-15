@@ -57,6 +57,7 @@ typedef struct _GET_COLOR_INFO {
 | SMART\_COLOR\_FONT\_ITALIC | 글꼴이 기울임꼴입니다. |
 | SMART\_COLOR\_FONT\_WIGGLY | 글꼴에 물결선이 있습니다. |
 | SMART\_COLOR\_FONT\_DOTTED | 선의 경우 지정한 선이 점선이 됩니다. |
+| SMART\_COLOR\_FONT\_THICK\_LINE | 선의 경우 지정한 선이 굵은 선이 됩니다. |
 
 ## 버전
 

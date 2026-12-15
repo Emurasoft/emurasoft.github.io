@@ -4,7 +4,7 @@
 [EE\_CONVERT](../message/ee_convert) 或 [EE\_CONVERT\_EX](../message/ee_convert_ex) 消息。
 
 ```cpp
-Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
+BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
 ```
 
 ## 參數
@@ -28,6 +28,33 @@ Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSepar
 | FLAG\_MAKE\_LOWER\_L | 轉換為小寫字元（與地區設定相關）。 |
 | FLAG\_MAKE\_UPPER\_L | 轉換為大寫字元（與地區設定相關）。 |
 | FLAG\_CAPITALIZE\_L | 將每個單字的首字母大寫（與地區設定相關）。 |
+| FLAG\_NORM\_FORM\_C | 正規化為正規化形式 C (NFC)。 |
+| FLAG\_NORM\_FORM\_D | 正規化為正規化形式 D (NFD)。 |
+| FLAG\_NORM\_FORM\_KC | 正規化為正規化形式 KC (NFKC)。 |
+| FLAG\_NORM\_FORM\_KD | 正規化為正規化形式 KD (NFKD)。 |
+| FLAG\_TRIM\_RIGHT | 刪除行尾空格。 |
+| FLAG\_TRIM\_LEFT | 刪除行首空格。 |
+| FLAG\_INDENT | 縮排選取的行。 |
+| FLAG\_UNINDENT | 取消縮排選取的行。 |
+| FLAG\_ENCODE\_HTML\_CHAR\_REF | 將字元編碼為 HTML 字元參照。 |
+| FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | 將字元編碼為 HTML 字元實體參照。 |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | 解碼 HTML 字元參照。 |
+| FLAG\_ENCODE\_UCN | 將字元編碼為通用字元名稱。 |
+| FLAG\_DECODE\_UCN | 解碼通用字元名稱。 |
+| FLAG\_ENCODE\_PERCENT | 以百分比編碼對字元進行編碼。 |
+| FLAG\_ENCODE\_PERCENT\_UTF8 | 以 UTF-8 的百分比編碼對字元進行編碼。 |
+| FLAG\_DECODE\_PERCENT | 解碼百分比編碼。 |
+| FLAG\_DECODE\_PERCENT\_UTF8 | 解碼 UTF-8 的百分比編碼。 |
+| FLAG\_ENCODE\_BASE64 | 以 Base64 編碼。 |
+| FLAG\_ENCODE\_BASE64\_UTF8 | 以 UTF-8 的 Base64 編碼。 |
+| FLAG\_DECODE\_BASE64 | 解碼 Base64。 |
+| FLAG\_DECODE\_BASE64\_UTF8 | 解碼 UTF-8 的 Base64。 |
+| FLAG\_DECODE\_MIME\_BASE64 | 解碼 MIME Base64。 |
+| FLAG\_MARKDOWN\_TO\_HTML | 將 Markdown 轉換為 HTML。 |
+| FLAG\_HTML\_TO\_MARKDOWN | 將 HTML 轉換為 Markdown。 |
+| FLAG\_MARKDOWN\_TO\_TEXT | 將 Markdown 轉換為純文字。 |
+| FLAG\_HTML\_TO\_TEXT | 將 HTML 轉換為純文字。 |
+| FLAG\_SORT\_SPLIT\_STRINGS | 以 `pszSeparator` 參數分割選取範圍中的字串，並依 `nSortFlags` 參數的指定，對分割後的字串進行排序或刪除重複。`pszSeparator` 不能為空，且 `nSortFlags` 必須包含 SORT\_ENABLED 或 SORT\_DELETE\_DUPLICATE。 |
 | FLAG\_CONVERT\_SELECT\_ALL | 轉換整個文字。如果沒有設置該標志，EE\_CONVERT 只會轉換選取部分的字元。 |
 | FLAG\_CONVERT\_KATA | 轉換片假名。 |
 | FLAG\_CONVERT\_ALPHANUMERIC | 轉換字母和數字字元。 |
@@ -42,15 +69,15 @@ Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSepar
 
 `szChars`
 
-如果指定了 FLAG\_CONVERT\_CUSTOM，則可以設定要轉換的單個全形字元的組合。 如果不使用，請將此參數設定為 NULL。
+如果指定了 FLAG\_CONVERT\_CUSTOM，則可以設定要轉換的單個字元的組合。即使使用 FLAG\_HAN\_TO\_ZEN 轉換為全形字元，也請指定這些字元的全形形式。如果不使用，請將此參數設定為 NULL。
 
 `pszSeparator`
 
-指定一個字串作為分割欄時的分隔符號。
+指定一個字串作為分割字串時的分隔符號。只有在指定了 FLAG\_SORT\_SPLIT\_STRINGS 時才會使用此參數。
 
 `nSortFlags`
 
-你可以指定以下值的組合。必須指定 SORT\_ENABLED 以對分割字串進行排序，可以與其他旗標合用來指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 以刪除重複的分割字串。
+只有在指定了 FLAG\_SORT\_SPLIT\_STRINGS 時才會使用此參數。你可以指定以下值的組合。必須指定 SORT\_ENABLED 以對分割字串進行排序，可以與其他旗標合用來指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 以刪除重複的分割字串。
 
 | 值 | 含義 |
 | --- | --- |
@@ -78,7 +105,6 @@ Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSepar
 | SORT\_STRINGSORT | 把標點符號視為符號。 |
 | SORT\_TEXT | 對文字進行排序。 |
 | SORT\_WORDS | 按字數對字串排序。 |
-| SPLIT\_DONT\_DISCARD\_EXTRA | 當 `nLimit` 不為 0 時，不丟棄多余的分割字串。 |
 
 `pszLocale`
 

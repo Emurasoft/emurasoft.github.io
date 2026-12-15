@@ -6,7 +6,7 @@
 消息。
 
 ```cpp
-Editor_LogicalToSerial( HWND hwnd, POINT_PTR* pptLogical );
+UINT_PTR Editor_LogicalToSerial( HWND hwnd, POINT_PTR* pptLogical );
 ```
 
 ## 参数

@@ -8,6 +8,9 @@ typedef struct _MATCH_REGEX_INFO {
 	UINT nFlags;
 	LPCWSTR pszRegex;
 	LPCWSTR pszText;
+	LPCWSTR pszReplace;
+	LPWSTR pszResult;
+	UINT cchResult;
 } MATCH_REGEX_INFO;
 ```
 
@@ -32,6 +35,18 @@ typedef struct _MATCH_REGEX_INFO {
 `pszText`
 
 \[in\] 指定一個要搜尋的字符串。
+
+`pszReplace`
+
+\[in\] 指定一個替換運算式。
+
+`pszResult`
+
+\[out\] 指定一個指針指向接收替換後字符串的緩沖區。
+
+`cchResult`
+
+\[in\] 以字元為單位指定緩沖區的大小。
 
 ## 支持版本
 

@@ -3,7 +3,7 @@
 지정한 위치의 여러 파일에서 ANSI 문자열을 검색합니다. 검색된 파일 목록은 현재 창에 표시됩니다. 현재 문서가 수정된 경우 현재 파일의 변경 내용을 저장할지 묻는 메시지가 표시됩니다. 이 인라인 함수를 사용하거나 [EE\_FIND\_IN\_FILESA](../message/ee_find_in_filesa) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_FindInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+BOOL Editor_FindInFilesA( HWND hwnd, GREP_INFOA* pGrepInfo );
 ```
 
 ## 매개 변수

@@ -3,7 +3,7 @@
 여백 크기를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_MARGIN](../message/ee_get_margin) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_Convert( HWND hwnd );
+UINT_PTR Editor_GetMargin( HWND hwnd );
 ```
 
 ## 매개 변수

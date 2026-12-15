@@ -4,7 +4,7 @@
 [EE\_INFO\_EX メッセージ](../message/ee_info_ex) を直接送ることができます。
 
 ```cpp
-Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
+LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 ```
 
 ## パラメーター

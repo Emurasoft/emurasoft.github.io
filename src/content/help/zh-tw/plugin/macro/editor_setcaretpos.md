@@ -3,7 +3,7 @@
 指定游標位置。您能直接用該內嵌函式或明確地發送 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 消息。
 
 ```cpp
-Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## 參數
@@ -21,6 +21,8 @@ Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 | POS\_VIEW | 顯示坐標 |
 | POS\_LOGICAL\_A | 邏輯坐標 (把雙位元字元計為兩個) |
 | POS\_LOGICAL\_W | 邏輯坐標 (把雙位元字元計為一個) |
+| POS\_CELL\_LOGICAL | CSV 儲存格單位 (邏輯坐標) |
+| POS\_CELL\_VIEW | CSV 儲存格單位 (顯示坐標) |
 | POS\_SCROLL\_ALWAYS | 當與 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用時，游標位置會移動即使目前的游標位置已經可見。 |
 | POS\_SCROLL\_CENTER | 游標位置向視窗中心靠近。 |
 | POS\_SCROLL\_DONT\_CARE | 游標位置成為捲動變得最小的地方。 |

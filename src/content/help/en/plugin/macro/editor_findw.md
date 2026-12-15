@@ -4,7 +4,7 @@ Searches an Unicode string. This inline function is obsolete. Newer plug-ins sho
 the [EE\_FINDW](../message/ee_findw) message.
 
 ```cpp
-Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind )
+int Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind );
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@
 ```cpp
 EE_EDIT_TEMP
 wParam = 0;
-lParam = (LPARAM) (TEMP_INFO) pTI;
+lParam = (LPARAM) (TEMP_INFO*) pTI;
 ```
 
 ## 参数

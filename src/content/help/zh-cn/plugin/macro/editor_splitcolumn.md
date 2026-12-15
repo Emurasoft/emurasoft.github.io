@@ -33,6 +33,7 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 | NORM\_IGNORENONSPACE | 忽略非空格字符。 |
 | NORM\_IGNORESYMBOLS | 忽略符号。 |
 | NORM\_IGNOREWIDTH | 忽略半角和全角字符之间的差异。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此标志，则按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用快速二进制排序算法进行排序。区域设置信息会被忽略。 |
 | SORT\_DATE | 对日期和时间进行排序。 |
 | SORT\_DELETE\_DUPLICATE | 删除重复的拆分字符串。 |
@@ -59,7 +60,7 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 `nNumOfColumns`
 
-指定在 `anColulmns` 中指定的列数。
+指定在 `anColumns` 中指定的列数。
 
 `nLimit`
 

@@ -1,6 +1,6 @@
 # 所需的成员变量
 
-有几个变量必须在 CETLFrame 中定义才能编译。以 \_ID 开头的变量需要该资源的 ID。
+有几个变量必须在 CETLFrame 中定义才能编译，但框架 (etlframe.h) 不使用的 \_MAX\_EE\_VERSION、\_MIN\_EE\_VERSION 和 \_SUPPORT\_EE\_STD 除外。以 \_ID 开头的变量需要该资源的 ID。
 
 |     |     |
 | --- | --- |
@@ -9,7 +9,7 @@
 | \_IDS\_MENU | 显示在工具 \> 插件菜单中。 |
 | \_IDS\_STATUS | 显示在插件工具栏的工具提示中。 |
 | \_IDS\_VER | 在“自定义插件”窗口中显示为“版本”。 |
-| \_USE\_LOC\_DLL | 值为 1 指定要使用包含多语言用户界面资源的独立 DLL。 否则，该值为 0。这些 DLL 将被放置在 EmEditor > mui 中。 |
+| \_USE\_LOC\_DLL | 指定从何处加载本地化资源。LOC\_USE\_PLUGIN\_DLL (0)：插件 DLL 中的资源。LOC\_USE\_LOC\_DLL (1)：包含多语言用户界面资源的独立 DLL，放置在插件的 mui 子文件夹中。LOC\_USE\_EMEDLOC\_DLL (2)：EmEditor 语言 DLL (emedloc.dll)。 |
 | \_IDB\_BITMAP | 位图图像用作所有工具栏调色板和大小的默认图标。 如果 EmEditor 未加载图标，请尝试将其导出到 Paint 中。 以下图标图像用于使用不同的工具栏设置时进行最佳显示。 |
 | \_IDB\_16C\_24 | 16 色，24x24 px。 |
 | \_IDB\_TRUE\_16\_DEFAULT | 真色彩 (24 或 32 位)，16x16 px。 |
@@ -21,7 +21,8 @@
 | \_MASK\_TRUE\_COLOR | 在真色彩图标中变透明的颜色。用 RGB(r,g,b) 设置值。 |
 | \_ALLOW\_OPEN\_SAME\_GROUP | 允许在插件执行期间在同一个窗口群组中打开文件。 |
 | \_ALLOW\_MULTIPLE\_INSTANCES | 如果插件支持多个实例，则为 TRUE。 如果允许插件同时在多个帧中运行，则此消息应该返回 TRUE。 请注意，全局变量将在多个实例运行时共享。 |
-| \_MAX\_EE\_VERSION | 不使用。 |
-| \_MIN\_EE\_VERSION | 不使用。 |
-| \_SUPPORT\_EE\_PRO | 不使用。 |
-| \_SUPPORT\_EE\_STD | 不使用。 |
+| \_MAX\_EE\_VERSION | 支持的 EmEditor 最新版本号 \* 1000。EmEditor 不使用。 |
+| \_MIN\_EE\_VERSION | 支持的 EmEditor 最旧版本号 \* 1000。EmEditor 不使用。 |
+| \_SUPPORT\_EE\_PRO | 如果支持 EmEditor Professional，则为 TRUE。EmEditor 不使用。 |
+| \_SUPPORT\_EE\_STD | 如果支持 EmEditor Standard，则为 TRUE。EmEditor 不使用。 |
+| \_USE\_CUSTOM\_BAR | 如果插件显示自定义分栏，则为 TRUE。该插件随后会与其他栏一起列在[自定义栏选项](../../cmd/window/pane_menu)菜单中。 |

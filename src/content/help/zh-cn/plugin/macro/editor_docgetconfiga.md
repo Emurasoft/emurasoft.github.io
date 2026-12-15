@@ -3,7 +3,7 @@
 用一个 ANSI 字符串检索选取的配置名称。你能直接用该内联函数或明确地发送 [EE\_GET\_CONFIGA](../message/ee_get_configa) 消息。
 
 ```cpp
-Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
+void Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
 ```
 
 ## 参数

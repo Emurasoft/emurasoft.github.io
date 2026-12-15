@@ -34,6 +34,18 @@ typedef struct _ATTR_INFO {
 | AI\_NEED\_ATTR\_SUB | 特定の位置の属性 (nAttr) が必要です。 |
 | AI\_NEED\_ALL | 上記に記載されてある全ての情報が必要です。 |
 
+`nAttr`
+
+\[出力\] このメンバーは次のいずれかの値を含みます。
+
+|     |     |
+| --- | --- |
+| ATTR\_NONE | 通常のテキスト。 |
+| ATTR\_COMMENT | コメント。 |
+| ATTR\_DOUBLE\_QUOTE | 二重引用符の内側。 |
+| ATTR\_SINGLE\_QUOTE | 単一引用符の内側。 |
+| ATTR\_TAG | タグの内側。 |
+
 `szConfigScope`
 
 nFlags が AI\_NEED\_CONFIG\_SCOPE を含む場合に、このメンバーは アクティブな文書にある特定の位置で、構成 (範囲) の名前を含みます。

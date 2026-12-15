@@ -3,7 +3,7 @@
 當多個選區都可用時，檢索一個指定選區的信息。您能直接用該內嵌函式或明確地發送 [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 消息。
 
 ```cpp
-Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
+UINT_PTR Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
 ```
 
 ## 參數

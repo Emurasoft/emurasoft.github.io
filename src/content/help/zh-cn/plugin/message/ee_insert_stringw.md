@@ -23,6 +23,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 | OVERWRITE\_OVERWRITE | 总是改写已存在的字符串。 |
 | KEEP\_SOURCE\_RETURN\_TYPE | 保持在 szString 指定的换行方式（仅 CR，仅 LF，或 CR 和 LF）。 |
 | KEEP\_DEST\_RETURN\_TYPE | 保持目标的换行方式（仅 CR，仅 LF，或 CR 和 LF）。 |
+| INSERT\_STRING\_BSTR | `szString` 是 BSTR。其长度由 `SysStringLen` 获取，因此字符串可以包含空字符。 |
 
 `szString`
 
@@ -30,7 +31,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## 返回值
 
-不使用返回值。
+返回值为 S\_OK。如果指定了 INSERT\_STRING\_BSTR，并且在文档未以二进制编码打开时字符串包含空字符，则不插入任何内容，返回值为 E\_NULL\_FOUND。
 
 ## 支持版本
 

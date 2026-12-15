@@ -3,7 +3,7 @@
 활성 문자열을 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
+int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 ```
 
 ## 매개 변수
@@ -12,7 +12,7 @@ Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 
 EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
-`pTipInfo`
+`pInfo`
 
 [ACTIVE\_STRING\_INFO](../structure/active_string_info) 구조체에 대한 포인터입니다.
 

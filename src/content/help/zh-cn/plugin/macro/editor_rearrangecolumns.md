@@ -3,7 +3,7 @@
 重排 CSV 列。你能直接用该内联函数或明确地发送 [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) 消息。
 
 ```cpp
-Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn );
+HRESULT Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const int* piColumn );
 ```
 
 ## 参数
@@ -12,7 +12,7 @@ Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn )
 
 指定 EmEditor 视图或框架的窗口句柄。
 
-`nSize`
+`nColumnArraySize`
 
 指定在 `piColumn` 参数中指定的列数。
 
@@ -22,7 +22,7 @@ Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const INT* piColumn )
 
 ## 返回值
 
-如果消息成功，则返回值为零。如果消息失败，则返回值非零。
+返回 HRESULT 值。0 或正值表示成功，负值表示失败。
 
 ## 版本
 

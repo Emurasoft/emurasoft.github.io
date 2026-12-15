@@ -5,7 +5,7 @@
 消息。
 
 ```cpp
-Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
+void Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```
 
 ## 參數

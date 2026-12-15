@@ -7,7 +7,7 @@ typedef struct _TOOLBAR_INFO {
 	size_t cbSize;
 	HWND hwndRebar;
 	HWND hwndClient;
-	LPCTSTR pszTitle;
+	LPCWSTR pszTitle;
 	UINT nMask;
 	UINT nID;
 	UINT nFlags;
@@ -63,7 +63,7 @@ EE\_TOOLBAR\_OPEN 메시지 처리기 안에서 도구 모음이 만들어지면
 
 `nFlags`
 
-도구 모음이 닫힌 이유입니다.
+[EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 메시지에서는 사용되지 않습니다. EVENT\_TOOLBAR\_CLOSED 이벤트에서는 이 필드에 도구 모음이 닫힌 이유가 들어 있습니다.
 
 |     |     |
 | --- | --- |

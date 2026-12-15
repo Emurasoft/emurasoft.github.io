@@ -19,7 +19,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_VIEW | 표시 좌표 |
 | POS\_LOGICAL\_A | 논리 좌표(더블바이트 문자를 2로 계산) |
 | POS\_LOGICAL\_W | 논리 좌표(더블바이트 문자를 1로 계산) |
-| POS\_CELL | CSV 셀 단위 |
+| POS\_CELL\_LOGICAL | CSV 셀 단위(논리 좌표) |
+| POS\_CELL\_VIEW | CSV 셀 단위(표시 좌표) |
 
 `pptPos`
 
@@ -27,4 +28,4 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 반환 값
 
-반환 값은 사용되지 않습니다.
+성공하면 `S_OK`를 반환합니다. `pptPos`가 NULL이거나 지정한 셀 위치가 올바르지 않으면 `E_INVALIDARG`를 반환합니다.

@@ -3,7 +3,7 @@
 比較兩個檔案。你能直接用該內嵌函式或明確地發送 [EE\_COMPARE](../message/ee_compare) 消息。
 
 ```cpp
-Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
+int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
 ```
 
 ## 參數
@@ -18,7 +18,7 @@ Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocumen
 
 |     |     |
 | --- | --- |
-| COMPARE\_GENERATE\_REPORT | 生成一個報告檔案。必須在 strResultFileName 中指定路徑名稱。 |
+| COMPARE\_GENERATE\_REPORT | 生成一個報告檔案。必須在 `pszResultFileName` 中指定路徑名稱。 |
 | COMPARE\_IGNORE\_CASE | 忽略大小寫。 |
 | COMPARE\_IGNORE\_COMMENT | 忽略組態標記為注釋的文字。 |
 | COMPARE\_IGNORE\_CRLF | 忽略換行符的差異。 |
@@ -40,6 +40,7 @@ Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocumen
 | COMPARE\_RESET\_AFTER | 重設比較或同步捲動模式並在比較和報告生成後清除比較結果。另外，必須被指定 COMPARE\_GENERATE\_REPORT。 |
 | COMPARE\_RESTORE\_POS | 完成後恢復視窗位置。 |
 | COMPARE\_SPLIT\_VERT | 垂直分割視窗以顯示文檔。 |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 在垂直分割的視窗中顯示兩個文檔，但不比較也不同步它們。 |
 | COMPARE\_SWITCH\_NO\_WRAP | 切換到不換行。 |
 | COMPARE\_SYNC\_CARET | 同步游標位置。 |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 同步水平捲動。 |

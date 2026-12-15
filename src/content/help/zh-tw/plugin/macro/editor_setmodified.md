@@ -3,7 +3,7 @@
 變更文字的修改狀態。您能直接用該內嵌函式或明確地發送 [EE\_SET\_MODIFIED](../message/ee_set_modified) 消息。
 
 ```cpp
-Editor_SetModified( HWND hwnd, BOOL bModified );
+void Editor_SetModified( HWND hwnd, BOOL bModified );
 ```
 
 ## 參數

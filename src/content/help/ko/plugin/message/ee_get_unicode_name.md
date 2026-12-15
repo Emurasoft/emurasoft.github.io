@@ -16,7 +16,9 @@ lParam = 0;
 
 ## 반환 값
 
-UNICODE\_NAME\_INFO 구조체의 `cchBuf` 필드가 0이면 반환 값은 텍스트를 받을 수 있는 버퍼에 필요한 크기(문자 단위)입니다.
+UNICODE\_NAME\_INFO 구조체의 `cchBuf` 필드가 0이면 반환 값은 텍스트를 받을 수 있는 버퍼에 필요한 크기(문자 단위)입니다. 그렇지 않으면 반환 값은 버퍼에 복사된 문자 수이며, 종료 null 문자는 포함하지 않습니다.
+
+`cbSize` 필드가 `sizeof(UNICODE_NAME_INFO)`가 아니거나 `pstrSrc` 필드가 NULL이면 반환 값은 0입니다.
 
 ## 버전
 

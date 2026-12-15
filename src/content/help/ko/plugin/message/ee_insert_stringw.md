@@ -21,6 +21,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 | OVERWRITE\_OVERWRITE | 항상 기존 문자열을 덮어씁니다. |
 | KEEP\_SOURCE\_RETURN\_TYPE | szString 매개 변수에 지정된 줄 바꿈 유형(CR만, LF만 또는 CR과 LF 모두)을 유지합니다. |
 | KEEP\_DEST\_RETURN\_TYPE | 대상의 줄 바꿈 유형(CR만, LF만 또는 CR과 LF 모두)을 유지합니다. |
+| INSERT\_STRING\_BSTR | `szString`은 BSTR입니다. 길이를 `SysStringLen`에서 가져오므로 문자열에 null 문자가 포함될 수 있습니다. |
 
 `szString`
 
@@ -28,7 +29,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## 반환 값
 
-반환 값은 사용되지 않습니다.
+반환 값은 S\_OK입니다. INSERT\_STRING\_BSTR을 지정했고 문서가 이진 인코딩으로 열려 있지 않은데 문자열에 null 문자가 포함되어 있으면 아무것도 삽입하지 않고 반환 값은 E\_NULL\_FOUND입니다.
 
 ## 버전
 

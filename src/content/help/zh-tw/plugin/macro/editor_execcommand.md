@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_ExecCommand( HWND hwnd, UINT nCmdID );
+BOOL Editor_ExecCommand( HWND hwnd, UINT nCmdID );
 ```
 
 ## 參數

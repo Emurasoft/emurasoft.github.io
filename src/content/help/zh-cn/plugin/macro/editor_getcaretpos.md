@@ -3,7 +3,7 @@
 检索当前光标位置。你能直接用该内联函数或明确地发送 [EE\_GET\_CARET\_POS](../message/ee_get_caret_pos) 消息。
 
 ```cpp
-Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## 参数
@@ -24,7 +24,7 @@ Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 `pptPos`
 
-指针指向一个会接收当前光标位置的 [POINT\_PTR 结构](../structure/point_ptr) that will receive the current cursor position.
+指针指向一个会接收当前光标位置的 [POINT\_PTR 结构](../structure/point_ptr)。
 
 ## 返回值
 

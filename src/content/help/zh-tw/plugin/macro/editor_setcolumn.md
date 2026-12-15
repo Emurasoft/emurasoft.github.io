@@ -4,7 +4,7 @@
 [EE\_SET\_COLUMN](../message/ee_set_column) 消息。
 
 ```cpp
-Editor_SetColumn( HWND hwnd, SET_COLUMN_INFO* pSetColumnInfo );
+HRESULT Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 ```
 
 ## 參數
@@ -13,7 +13,7 @@ Editor_SetColumn( HWND hwnd, SET_COLUMN_INFO* pSetColumnInfo );
 
 指定 EmEditor 視圖或框架的視窗控制代碼。
 
-`pSetLineInfo`
+`pColumnStruct`
 
 指針指向 [COLUMN\_STRUCT](../structure/column_struct) 結構。
 

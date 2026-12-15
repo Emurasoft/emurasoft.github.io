@@ -3,9 +3,11 @@
 檢索指定文檔的文字的修改狀態。您能直接用該內嵌函式或明確地發送 [EE\_GET\_MODIFIED](../message/ee_get_modified) 消息。
 
 ```cpp
-Editor_DocGetModified( HWND hwnd, int iDoc );
-Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
+BOOL Editor_DocGetModified( HWND hwnd, int iDoc );
+BOOL Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 ```
+
+只有在包含 plugin.h 之前定義了 `EE_STRICT` 時，帶有 `hDoc` 的多載才可用。
 
 ## 參數
 

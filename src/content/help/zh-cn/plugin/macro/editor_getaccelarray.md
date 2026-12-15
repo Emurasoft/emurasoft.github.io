@@ -3,7 +3,7 @@
 检索快捷键的数组。你能直接用该内联函数或明确地发送 [EE\_GET\_ACCEL\_ARRAY](../message/ee_get_accel_array) 消息。
 
 ```cpp
-Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
+UINT Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
 ```
 
 ## 参数

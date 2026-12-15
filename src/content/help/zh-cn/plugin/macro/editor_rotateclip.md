@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_RotateClip( HWND hwnd, int iDirection );
+UINT Editor_RotateClip( HWND hwnd, int iDirection );
 ```
 
 ## 参数
@@ -15,11 +15,11 @@ Editor_RotateClip( HWND hwnd, int iDirection );
 
 `iDirection`
 
-指定你想要在剪贴板记录上旋转当前位置的方向。
+指定旋转的方向。如果此值为正，第一个（最新的）条目会移动到剪贴板记录的末尾。如果此值为负，最后一个条目会移动到前面。如果此值为 0，剪贴板记录不会改变。
 
 ## 返回值
 
-如果成功的话，返回值是 1。如果消息失败，返回值是 -1。
+如果成功的话，返回值是 1。如果剪贴板记录为空或 `iDirection` 为 0，返回值是 -1。
 
 ## 支持版本
 

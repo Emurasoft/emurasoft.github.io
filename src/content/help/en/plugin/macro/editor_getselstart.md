@@ -3,7 +3,7 @@
 Retrieves the starting character position of the selection. You can use this inline function or explicitly send the [EE\_GET\_SEL\_START](../message/ee_get_sel_start) message.
 
 ```cpp
-Editor_GetSelStart( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_GetSelStart( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## Parameters

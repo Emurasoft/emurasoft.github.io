@@ -3,7 +3,7 @@
 ANSI 문자열을 바꿉니다. 이 인라인 함수는 더 이상 사용되지 않습니다. 새 플러그 인에서는 대신 Editor\_FindReplace 인라인 함수를 사용해야 합니다. 이 인라인 함수를 사용하거나 [EE\_REPLACEA](../message/ee_replacea) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
+int Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
 ```
 
 ## 매개 변수
@@ -30,7 +30,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `szFindReplace`
 
-검색할 문자열과 바꿀 문자열을 지정합니다. 검색할 문자열과 바꿀 문자열을 이 순서대로 지정해야 합니다. 두 문자열 사이에는 null 문자('\\0')를 삽입해야 합니다.
+검색할 문자열과 바꿀 문자열을 지정합니다. 검색할 문자열과 바꿀 문자열을 이 순서대로 지정해야 합니다. 두 문자열 사이에는 null 문자('\\0')를 삽입해야 합니다. 문자열은 문서의 코드 페이지로 유니코드로 변환됩니다.
 
 ## 반환 값
 

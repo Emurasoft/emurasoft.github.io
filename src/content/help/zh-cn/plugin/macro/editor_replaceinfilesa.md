@@ -1,9 +1,9 @@
 # Editor\_ReplaceInFilesA
 
-在指定位置的多个文件中搜索一个 ANSI 字符串。你能直接用该内联函数或明确地发送 [EE\_REPLACE\_IN\_FILESA message](../message/ee_replace_in_filesa).
+在指定位置的多个文件中替换一个 ANSI 字符串。你能直接用该内联函数或明确地发送 [EE\_REPLACE\_IN\_FILESA 消息](../message/ee_replace_in_filesa)。
 
 ```cpp
-Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
+BOOL Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA* pGrepInfo );
 ```
 
 ## 参数
@@ -14,7 +14,7 @@ Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA pGrepInfo );
 
 `pGrepInfo`
 
-指定一个指针指向 [GREP\_INFOW 结构](../structure/grep_infow)。
+指定一个指针指向 [GREP\_INFOA 结构](../structure/grep_infoa)。
 
 ## 返回值
 

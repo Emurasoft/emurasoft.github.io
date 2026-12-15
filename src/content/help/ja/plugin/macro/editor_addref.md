@@ -3,7 +3,7 @@
 プラグインの参照数を1つ増加させます。このインライン関数を使うか、または [EE\_ADD\_REF メッセージ](../message/ee_add_ref) を直接送ることができます。
 
 ```cpp
-Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
+int Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
 ```
 
 ## パラメーター

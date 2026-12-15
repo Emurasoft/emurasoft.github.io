@@ -3,7 +3,7 @@
 지정한 문서의 텍스트를 지정한 파일에 저장합니다. 파일 이름은 유니코드 문자열로 지정합니다. 이 인라인 함수를 사용하거나 [EE\_SAVE\_FILEW](../message/ee_save_filew) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_SaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
+BOOL Editor_DocSaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName );
 ```
 
 ## 매개 변수
@@ -22,7 +22,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `szFileName`
 
-전체 경로 파일 이름을 바이트 문자열로 지정합니다.
+전체 경로 파일 이름을 지정합니다.
 
 ## 반환 값
 

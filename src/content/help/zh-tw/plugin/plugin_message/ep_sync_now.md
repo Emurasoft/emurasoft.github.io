@@ -13,17 +13,17 @@ lParam = 0;
 
 `hwndView`
 
-EmEditor 視圖的視窗控點。如果無法確定活動視圖，則此值可以為 NULL。
+活動的 EmEditor 視圖的視窗控點。
 
 `nFlags`
 
-此標志可以包括以下值的組合。SYNC\_SETTINGS\_SEND 和 SYNC\_SETTINGS\_RECEIVE 不能同時指定。
+此標志可以包括以下值的組合。SYNC\_FLAG\_SEND 和 SYNC\_FLAG\_RECEIVE 不能同時指定。
 
 | 值 | 含義 |
 | --- | --- |
-| SYNC\_SETTINGS\_SEND | 外掛程式應發送設定。 |
-| SYNC\_SETTINGS\_RECEIVE | 外掛程式應接收設定。 |
-| SYNC\_FLAG\_FORCE | 即使設定檔案的時間戳記很舊，外掛程式也應該接收設定。 |
+| SYNC\_FLAG\_SEND | 外掛程式應發送設定。 |
+| SYNC\_FLAG\_RECEIVE | 外掛程式應接收設定。 |
+| SYNC\_FLAG\_FORCE | 與 SYNC\_FLAG\_RECEIVE 一起使用時，即使設定檔案的時間戳記很舊，外掛程式也應該接收設定。與 SYNC\_FLAG\_SEND 一起使用時，即使同步資料夾中的設定較新，外掛程式也應該發送設定。 |
 | SYNC\_FLAG\_REFRESH\_UI | 外掛程式應在收到設定後更新 UI。 |
 
 ## 返回值

@@ -4,8 +4,8 @@
 消息。
 
 ```cpp
-Editor_GetVersion( HWND hwnd );
-Editor_GetVersionEx( HWND hwnd, int* pnProductType );
+UINT Editor_GetVersion( HWND hwnd );
+UINT Editor_GetVersionEx( HWND hwnd, UINT* pnProductType );
 ```
 
 ## 參數
@@ -16,13 +16,13 @@ Editor_GetVersionEx( HWND hwnd, int* pnProductType );
 
 `pnProductType`
 
-指定一個指標至整數值。這個消息返回下列值之一。
+指定一個指標至無符號整數值。這個消息返回下列值之一。
 
 |     |     |
 | --- | --- |
 | VERSION\_PRO | EmEditor Professional |
-| VERSION\_STD | EmEditor Standard |
+| VERSION\_FREE | EmEditor Free |
 
 ## 返回值
 
-返回被乘以 10000 的版本號。例如，如果版本號為 25.1.907，則返回值將為 251907。
+返回主版本號乘以 10000，加上次版本號乘以 1000，再加上版本號的第三部分所得的值。例如，如果版本號為 25.1.907，則返回值將為 251907。

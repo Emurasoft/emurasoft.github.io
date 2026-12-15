@@ -3,7 +3,7 @@
 设置选区的原点。你能直接用该内联函数或明确地发送 [EE\_SET\_ANCHOR\_POS](../message/ee_set_anchor_pos) 消息。
 
 ```cpp
-Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+HRESULT Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## 参数
@@ -21,6 +21,8 @@ Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 | POS\_VIEW | 显示坐标 |
 | POS\_LOGICAL\_A | 逻辑坐标（把双字节字符计为两个） |
 | POS\_LOGICAL\_W | 逻辑坐标（把双字节字符计为一个） |
+| POS\_CELL\_LOGICAL | CSV 单元格单位（逻辑坐标） |
+| POS\_CELL\_VIEW | CSV 单元格单位（显示坐标） |
 
 `pptPos`
 
@@ -28,4 +30,4 @@ Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 ## 返回值
 
-不使用返回值。
+如果成功，返回 `S_OK`。如果 `pptPos` 为 NULL 或指定的位置无效，返回 `E_INVALIDARG`。

@@ -7,12 +7,13 @@ typedef struct _JOIN_INFO {
 	UINT cbSize;
 	UINT flags;
 	LPCWSTR pszDocument1;
-	LPCWSTR
-	pszDocument2;
+	LPCWSTR pszDocument2;
 	LPCWSTR pszColumn1;
 	LPCWSTR pszColumn2;
 	LPCWSTR pszSelect;
 	UINT iDocument3;
+	int nLimit;
+	LPCWSTR pszSeparator;
 } JOIN_INFO;
 ```
 
@@ -20,7 +21,7 @@ typedef struct _JOIN_INFO {
 
 `cbSize`
 
-指定這個結構的大小，sizeof( JOIN\_INFO )。
+指定這個結構的大小，sizeof( JOIN\_INFO )。也接受 JOIN\_INFO\_V1\_SIZE，此時不使用 `nLimit` 和 `pszSeparator` 欄位。
 
 `flags`
 
@@ -67,6 +68,14 @@ typedef struct _JOIN_INFO {
 `iDocument3`
 
 這個欄位將充滿輸出文檔的索引，當函數返回時。
+
+`nLimit`
+
+指定每個儲存格的最大分割數。如果指定 0，則不限制分割數。除非指定了 JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 或 JOIN\_FLAG\_MATCH\_SPLIT\_ONE，否則忽略此欄位。
+
+`pszSeparator`
+
+指定一個字串作為分割儲存格時的分隔符。除非指定了 JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 或 JOIN\_FLAG\_MATCH\_SPLIT\_ONE，否則忽略此欄位。
 
 ## 版本
 

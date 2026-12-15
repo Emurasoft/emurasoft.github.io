@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags );
+UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags );
 ```
 
 ## 参数
@@ -25,9 +25,9 @@ Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags 
 
 指定剪贴板记录中的位置。如果指定的（单位）是 -1，那么实际的剪贴板内容会被检索而不是剪贴板记录中的内容。
 
-`nFlags`
+`pnFlags`
 
-这个值被实际的剪贴板格式填充。
+指针指向一个变量，该变量会被实际的剪贴板格式填充。此指针不能为 NULL。该变量也会作为输入被读取，因此请在调用前初始化它：指定 0，或指定 CI\_FLAG\_HTML 以检索剪贴板记录中文本的 HTML 格式。
 
 |     |     |
 | --- | --- |

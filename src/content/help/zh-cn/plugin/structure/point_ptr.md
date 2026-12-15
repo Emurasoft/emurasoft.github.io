@@ -9,12 +9,12 @@ typedef struct tagPOINT_PTR {
 } POINT_PTR, *PPOINT_PTR;
 ```
 
-## Fields
+## 字段
 
 `x`
 
 指定一个 x 轴值。
 
-y
+`y`
 
 指定一个 y 轴值。

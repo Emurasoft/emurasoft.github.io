@@ -3,7 +3,7 @@
 檢索選區的原點。您能直接用該內嵌函式或明確地發送 [EE\_GET\_ANCHOR\_POS](../message/ee_get_anchor_pos) 消息。
 
 ```cpp
-Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
+void Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ```
 
 ## 參數

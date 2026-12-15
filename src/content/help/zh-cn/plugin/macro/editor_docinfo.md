@@ -4,10 +4,14 @@
 [EE\_INFO](../message/ee_info) 消息。
 
 ```cpp
-Editor_DocInfo( HWND hwnd, int iDoc, int nCmd, LPARAM lParam );
+LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
 ```
 
 ## 参数
+
+`hwnd`
+
+指定 EmEditor 视图或框架的窗口句柄。
 
 `nCmd`
 

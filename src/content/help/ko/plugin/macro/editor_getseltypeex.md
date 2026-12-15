@@ -3,7 +3,7 @@
 선택 상태의 유형을 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_SEL\_TYPE](../message/ee_get_sel_type) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
+int Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 ```
 
 ## 매개 변수

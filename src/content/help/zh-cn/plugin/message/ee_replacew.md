@@ -19,9 +19,11 @@ lParam = (LPARAM) (LPCWSTR) szFindReplace;
 | --- | --- |
 | FLAG\_FIND\_CASE | 区分大小写。 |
 | FLAG\_FIND\_CLOSE | 搜索完成后关闭对话框。 |
+| FLAG\_FIND\_EMBEDDED\_NL | 匹配 CSV 文档中的嵌入式换行符，不匹配其他换行符。 |
 | FLAG\_FIND\_ESCAPE | 使用转义序列。 |
 | FLAG\_FIND\_NO\_PROMPT | 禁止显示对话框即使没有找到字符串。 |
 | FLAG\_FIND\_ONLY\_WORD | 匹配整个单词。 |
+| FLAG\_FIND\_OPEN\_DOC | 在同一个框架窗口中搜索所有打开的文档。 |
 | FLAG\_FIND\_REG\_EXP | 使用正则表达式。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 为重复搜索保存搜索过的字符串。 |
 | FLAG\_REPLACE\_ALL | 替换所有匹配结果。 |
@@ -33,4 +35,4 @@ lParam = (LPARAM) (LPCWSTR) szFindReplace;
 
 ## 返回值
 
-如果消息成功，返回值不是零。如果消息不成功，返回值是零。
+如果消息成功，返回值不是零。如果消息不成功，返回值是零。如果指定了 FLAG\_REPLACE\_ALL，返回值是替换的次数；如果未找到字符串，返回值是零；如果发生错误，返回值是 -1。

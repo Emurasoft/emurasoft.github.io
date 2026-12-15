@@ -4,7 +4,7 @@ Opens existing temporary text as a new document. You can use this inline functio
 message.
 
 ```cpp
-Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCaret = NULL );
+UINT Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCaret = NULL );
 ```
 
 ## Parameters

@@ -4,7 +4,7 @@
 消息。
 
 ```cpp
-Editor_GetClipPos( HWND hwnd );
+int Editor_GetClipPos( HWND hwnd );
 ```
 
 ## 參數

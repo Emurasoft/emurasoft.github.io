@@ -7,7 +7,7 @@ You can use this inline function or explicitly send the
 message.
 
 ```cpp
-Editor_LogicalToSerial( HWND hwnd, POINT_PTR* pptLogical );
+UINT_PTR Editor_LogicalToSerial( HWND hwnd, POINT_PTR* pptLogical );
 ```
 
 ## Parameters

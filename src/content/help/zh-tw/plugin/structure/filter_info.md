@@ -4,7 +4,7 @@
 
 ```cpp
 typedef struct _FILTER_INFO {
-	UINT cchSize;
+	UINT cbSize;
 	UINT flags;
 	int iColumn;
 	LPCWSTR pszFilter;
@@ -15,7 +15,7 @@ typedef struct _FILTER_INFO {
 
 ## 欄位
 
-`cch`
+`cbSize`
 
 指定這個結構的大小，sizeof( FILTER\_INFO )。
 
@@ -33,6 +33,7 @@ typedef struct _FILTER_INFO {
 | FLAG\_FIND\_NEGATIVE | 顯示篩選工具列并排除與指定字串符合的行。 |
 | FLAG\_FIND\_ONLY\_WORD | 整個單字需符合。 |
 | FLAG\_FIND\_REG\_EXP | 使用一個規則運算式。 |
+| FLAG\_FIND\_REMOVE\_LAST | 移除最後添加的篩選層級。 |
 | eeFindRemoveLast | 刪除前一次添加的篩選級別。 |
 
 `iColumn`

@@ -37,15 +37,15 @@ typedef struct _EDIT_COLUMN_INFO {
 
 `iColumn1`
 
-指定要应用此消息的首列。
+指定要应用此消息的首列的索引 (从 1 开始)。
 
 `iColumn2`
 
-指定要应用此消息的最后一列。
+指定要应用此消息的最后一列的索引 (从 1 开始)。
 
 `iColumnTo`
 
-如果指定了 COLUMN\_MOV E或 COLUMN\_COPY，则指定在此列之前要移动或复制的列。仅当指定了 COLUMN\_MOVE 或 COLUMN\_COPY 时，才使用此字段。
+如果指定了 COLUMN\_MOVE 或 COLUMN\_COPY，则指定在此列之前要移动或复制的列的索引 (从 1 开始)。仅当指定了 COLUMN\_MOVE 或 COLUMN\_COPY 时，才使用此字段。
 
 `pszInsert`
 

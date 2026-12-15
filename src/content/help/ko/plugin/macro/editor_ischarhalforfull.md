@@ -3,9 +3,9 @@
 (1) UTF-16 문자 값 또는 (2) 스칼라 값으로 표현된 지정한 문자가 반각 문자인지 전각 문자인지 확인합니다. (3) 지정한 문자열의 너비 합계를 셀 수도 있습니다. 이 인라인 함수를 사용하거나 [EE\_IS\_CHAR\_HALF\_OR\_FULL](../message/ee_is_char_half_or_full) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-(1) Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
-(2) Editor_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
-(3) Editor_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT_PTR cchStr )
+(1) int Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );
+(2) int Editor_IsCharHalfOrFull( HWND hwnd, UINT nScaler );
+(3) INT_PTR Editor_IsCharHalfOrFull( HWND hwnd, LPCWSTR pStr, INT_PTR cchStr );
 ```
 
 ## 매개 변수

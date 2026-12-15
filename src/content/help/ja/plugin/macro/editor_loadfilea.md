@@ -4,8 +4,7 @@
 [EE\_LOAD\_FILEA メッセージ](../message/ee_load_filea) を直接送ることができます。
 
 ```cpp
-Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFileName
-);
+BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* pLoadFileInfo, LPCSTR szFileName );
 ```
 
 ## パラメーター

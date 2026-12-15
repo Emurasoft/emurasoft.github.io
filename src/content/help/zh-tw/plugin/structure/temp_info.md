@@ -59,8 +59,9 @@ typedef struct _TEMP_INFO {
 | TEMP\_INFO\_OPEN | 打開一個臨時文字檔案如果 nID 為零。啟動已存在的臨時文字檔案如果 nID 不是零。 |
 | TEMP\_INFO\_CLOSE | 關閉用 nID 指定的臨時文字檔案。 |
 | TEMP\_INFO\_SAVE | 儲存用 nID 指定的臨時文字檔案。 |
-| TEMP\_INFO\_QUIT | 關閉由 nID 指定的臨時文字檔案而不儲存。 |
 | TEMP\_INFO\_NO\_ID | 打開一個臨時文字檔案，不設定 ID。使用此旗標打開的文檔可以在使用者選擇 **「檔案」** 功能表中的 **「另存新檔」** 時儲存到檔案中。 |
+
+在 [EVENT\_TEMP\_SAVING](../event/index) 事件中，如果 nID 指定的臨時文字檔案正在被關閉，則此欄位為 TEMP\_INFO\_QUIT。[EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息會忽略 TEMP\_INFO\_QUIT。
 
 ## 支持版本
 

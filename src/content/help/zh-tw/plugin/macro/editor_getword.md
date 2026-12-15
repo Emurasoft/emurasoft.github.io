@@ -3,7 +3,7 @@
 檢索游標位置處的一個單字。您能直接用該內嵌函式或明確地發送 [EE\_GET\_WORD](../message/ee_get_word) 消息。
 
 ```cpp
-Editor_GetWord( HWND hwnd, UINT nBufferSize, LPWSTR szBuffer );
+UINT_PTR Editor_GetWord( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 ```
 
 ## 參數

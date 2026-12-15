@@ -5,7 +5,7 @@
 消息。
 
 ```cpp
-Editor_ViewToLogical( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptLogical );
+void Editor_ViewToLogical( HWND hwnd, const POINT_PTR* pptView, POINT_PTR* pptLogical );
 ```
 
 ## 參數

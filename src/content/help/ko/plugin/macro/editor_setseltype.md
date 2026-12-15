@@ -3,7 +3,7 @@
 선택 상태의 유형을 설정합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_SEL\_TYPE 메시지](../message/ee_set_sel_type)를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_SetSelType( hwnd, nSelType );
+void Editor_SetSelType( HWND hwnd, UINT nSelType );
 ```
 
 ## 매개 변수

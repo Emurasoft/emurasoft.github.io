@@ -4,7 +4,7 @@
 [EE\_INFO](../message/ee_info) 消息。
 
 ```cpp
-Editor_Info( HWND hwnd, int nCmd, LPARAM lParam );
+LRESULT Editor_Info( HWND hwnd, WPARAM nCmd, LPARAM lParam );
 ```
 
 ## 参数

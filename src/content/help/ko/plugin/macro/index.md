@@ -82,6 +82,7 @@
 | [Editor\_GetTextW](editor_gettextw) | 문서의 텍스트를 가져옵니다. |
 | [Editor\_GetUnicodeName](editor_getunicodename) | 지정한 문자 또는 문자열의 유니코드 이름을 가져옵니다. |
 | [Editor\_GetVersion](editor_getversion) | 버전 번호를 반환합니다. |
+| [Editor\_GetVersionEx](editor_getversion) | 버전 번호와 제품 유형을 반환합니다. |
 | [Editor\_GetWord](editor_getword) | 커서 위치의 단어를 가져옵니다. |
 | [Editor\_Help](editor_help) | 도움말의 지정한 페이지를 표시합니다. |
 | [Editor\_Info](editor_info) | EmEditor에서 사용하는 정보 매개 변수 중 하나의 값을 가져오거나 설정합니다. |
@@ -107,6 +108,7 @@
 | [Editor\_MatchRegex](editor_matchregex) | 문자열이 지정한 정규식과 일치하는지 확인합니다. |
 | [Editor\_Numbering](editor_numbering) | 커서 위치 또는 세로 선택 영역에 번호를 삽입합니다. |
 | [Editor\_OutputDir](editor_outputdir) | 출력 모음의 현재 디렉터리를 설정합니다. |
+| [Editor\_OutputProcess](editor_outputprocess) | 프로그램을 실행하고 그 출력을 출력 모음으로 리디렉션합니다. |
 | [Editor\_OutputString](editor_outputstring) | 출력 모음에 문자열을 추가합니다. |
 | [Editor\_OverwriteA](editor_overwritea) | 현재 커서 위치의 기존 문자열을 덮어써서 ANSI 문자열을 삽입합니다. |
 | [Editor\_OverwriteW](editor_overwritew) | 현재 커서 위치의 기존 문자열을 덮어써서 유니코드 문자열을 삽입합니다. |
@@ -271,6 +273,7 @@ editor_manageduplicates
 editor_matchregex
 editor_numbering
 editor_outputdir
+editor_outputprocess
 editor_outputstring
 editor_overwritea
 editor_overwritew

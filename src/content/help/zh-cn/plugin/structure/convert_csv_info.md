@@ -30,8 +30,8 @@ typedef struct _CONVERT_CSV_INFO {
 | --- | --- |
 | CSV\_HALF\_WIDTH | 假定所有字符为半角字符以提高速度。 |
 | CSV\_DISCARD\_UNDO | 丢弃撤消信息以提高速度。 |
-| CSV_TRUNCATE_UNFIT | 截断字符串如果字符串长于列宽。 |
-| CSV_PROMPT_INVALID | 发出警告如果检测到无效格式。 |
+| CSV\_TRUNCATE\_UNFIT | 截断字符串如果字符串长于列宽。 |
+| CSV\_PROMPT\_INVALID | 发出警告如果检测到无效格式。 |
 
 `nSepCount`
 

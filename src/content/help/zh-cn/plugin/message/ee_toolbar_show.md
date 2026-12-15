@@ -12,7 +12,7 @@ EE_TOOLBAR_SHOW
 
 `nToolbarID`
 
-指定要关闭的工具栏。这会是 EE\_TOOLBAR\_OPEN 消息的返回值。
+指定要显示或隐藏的工具栏。这会是 EE\_TOOLBAR\_OPEN 消息的返回值。
 
 `bVisible`
 

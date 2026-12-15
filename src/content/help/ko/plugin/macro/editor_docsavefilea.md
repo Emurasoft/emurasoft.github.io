@@ -3,7 +3,7 @@
 지정한 문서의 텍스트를 지정한 파일에 저장합니다. 파일 이름은 ANSI 문자열로 지정합니다. 이 인라인 함수를 사용하거나 [EE\_SAVE\_FILEA](../message/ee_save_filea) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName );
+BOOL Editor_DocSaveFileA( HWND hwnd, int iDoc, BOOL bReplace, LPSTR szFileName );
 ```
 
 ## 매개 변수

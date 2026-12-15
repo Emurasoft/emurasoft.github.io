@@ -3,7 +3,7 @@
 显示指定命令 ID 和配置的键盘属性。你能直接用该内联函数或明确地发送 [EE\_KEYBOARD\_PROP](../message/ee_keyboard_prop) 消息。
 
 ```cpp
-Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
+BOOL Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 ```
 
 ## 参数
@@ -22,4 +22,4 @@ Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 
 ## 返回值
 
-如果用户在配置属性上选择 OK，返回值是 TRUE。如果用户选择 Cancel，返回值是 FALSE。
+如果用户在键盘属性上选择 OK，返回值是 TRUE。如果用户选择 Cancel，返回值是 FALSE。

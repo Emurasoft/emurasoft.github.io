@@ -3,7 +3,7 @@
 追加一個字串到輸出列中。您能直接用該內嵌函式或明確地發送 [EE\_OUTPUT\_STRING](../message/ee_output_string) 消息。
 
 ```cpp
-Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
+BOOL Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
 ```
 
 ## 參數
