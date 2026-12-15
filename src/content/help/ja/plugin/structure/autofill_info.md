@@ -40,7 +40,7 @@ typedef struct _AUTOFILL_INFO {
 
 次の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_FILL\_DEFAULT | EmEditor が目標のセルに入力する値を決定します。 |
 | FLAG\_FILL\_COPY | ソース範囲からターゲット範囲に値をコピーし、必要に応じて繰り返します。 |

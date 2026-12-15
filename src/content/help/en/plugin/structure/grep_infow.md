@@ -1,7 +1,7 @@
 # GREP\_INFOW
 
-Used by [Editor\_FindInFilesW macro](../macro/editor_findinfilesw),
-[Editor\_ReplaceInFilesW macro](../macro/editor_replaceinfilesw) ( [EE\_FIND\_IN\_FILESW message](../message/ee_find_in_filesw), [EE\_REPLACE\_IN\_FILESW message](../message/ee_replace_in_filesw)). This structure is obsolete. Newer plug-ins should use the [GREP\_INFO\_EX structure](grep_info_ex) instead.
+Used by [Editor\_FindInFilesW inline function](../macro/editor_findinfilesw),
+[Editor\_ReplaceInFilesW inline function](../macro/editor_replaceinfilesw) ( [EE\_FIND\_IN\_FILESW message](../message/ee_find_in_filesw), [EE\_REPLACE\_IN\_FILESW message](../message/ee_replace_in_filesw)). This structure is obsolete. Newer plug-ins should use the [GREP\_INFO\_EX structure](grep_info_ex) instead.
 
 ```cpp
 typedef struct _GREP_INFOW {
@@ -20,13 +20,13 @@ typedef struct _GREP_INFOW {
 
 `cbSize`
 
-Specifies size of (GREP\_INFOW).
+Specifies sizeof(GREP\_INFOW).
 
 `nCP`
 
 Specifies a code page by which a file is opened.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | CODEPAGE\_ANSI | Normal ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
@@ -38,7 +38,7 @@ Specifies a code page by which a file is opened.
 | CODEPAGE\_EUC | Japanese EUC |
 | CODEPAGE\_AUTO\_SJIS\_JIS | Converts from Japanese Shift JIS and JIS. |
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Converts from Japanese Shift JIS, JIS, and EUC. |
-| Others | All code pages you can used by system. |
+| Others | Any code page available on the system. |
 | CODEPAGE\_DETECT\_UNICODE | Detects Unicode. Can be combined with another value. |
 | CODEPAGE\_DETECT\_UTF8 | Detects UTF-8. Can be combined with another value. |
 | CODEPAGE\_DETECT\_CHARSET | Detects HTML/XML Charset. Can be combined with another value. |
@@ -48,7 +48,7 @@ Specifies a code page by which a file is opened.
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches cases. |
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. Cannot be combined with FLAG\_FIND\_REG\_EXP. |

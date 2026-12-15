@@ -40,7 +40,7 @@ typedef struct _AUTOFILL_INFO {
 
 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FILL\_DEFAULT | EmEditor 决定填充到目标单元格的值。 |
 | FLAG\_FILL\_COPY | 将源范围中的值复制到目标范围，必要时重复。 |

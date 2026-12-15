@@ -27,7 +27,7 @@ typedef struct _JOIN_INFO {
 
 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | JOIN\_FLAG\_UNIQUE\_KEY\_1 | 在第一个文档中的指定列包含一个唯一键。 |
 | JOIN\_FLAG\_UNIQUE\_KEY\_2 | 在第二个文档中的指定列包含一个唯一键。 |

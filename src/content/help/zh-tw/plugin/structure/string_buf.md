@@ -13,12 +13,12 @@ typedef struct _STRING_BUF {
 
 `pBuf`
 
-指定用於檢索字串的緩沖區。
+指定用於檢索字串的緩衝區。
 
 `cchBuf`
 
-指定以字元為單位的緩沖區大小。
+指定以字元為單位的緩衝區大小。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor Professional Version 20.6 或之後的版本。
+支援 EmEditor Professional Version 20.6 或之後的版本。

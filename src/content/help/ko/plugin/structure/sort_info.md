@@ -57,6 +57,8 @@ typedef struct _SORT_INFO {
 | SORT\_UNQUOTE\_CELLS | CSV 문서의 셀에서 따옴표를 제거한 문자열을 비교합니다. 예를 들어 셀 문자열이 _"a""b"_이면 실제로 비교하는 문자열은 _a"b_가 됩니다. |
 | SORT\_WORDS | 단어 수로 문자열을 정렬합니다. |
 
+SORT\_COLUMNS를 지정하지 않으면 이 필드에서는 SORT\_SELECTION\_ONLY와 비교 옵션(NORM\_IGNORECASE, NORM\_IGNOREKANATYPE, NORM\_IGNORENONSPACE, NORM\_IGNORESYMBOLS, NORM\_IGNOREWIDTH, SORT\_BINARY\_COMPARISON, SORT\_DIGITSASNUMBERS, SORT\_DIGIT\_GROUPING, SORT\_GROUP\_IDENTICAL, SORT\_IGNORE\_PREFIX, SORT\_INSPECT\_NOT\_SEL\_ONLY, SORT\_LENGTH\_VIEW, SORT\_MOVE\_CURSOR, SORT\_STABLE, SORT\_STRINGSORT, SORT\_UNQUOTE\_CELLS)만 읽히며, 이 옵션은 모든 열에 적용됩니다. 정렬 유형(SORT\_TEXT, SORT\_NUM, SORT\_DATE, SORT\_LENGTH, SORT\_WORDS, SORT\_OCCURRENCE, SORT\_RANDOM, SORT\_REVERSE, SORT\_IPV4 또는 SORT\_IPV6), SORT\_ASCEND, SORT\_DELETE\_DUPLICATE는 각 [COLUMN\_INFO 구조체](column_info)의 `nFlags` 멤버에 지정해야 합니다. SORT\_COLUMNS를 지정하면 `nNumOfColumns`는 1이어야 하며, 이 필드는 COLUMN\_INFO 구조체의 `nFlags` 멤버와 조합됩니다.
+
 `pszLocale`
 
 정렬에 사용할 로캘을 지정합니다. 비어 있으면 사용자 지정 대화 상자에서 지정한 로캘이 사용됩니다.

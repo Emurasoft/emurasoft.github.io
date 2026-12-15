@@ -29,10 +29,10 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 僅檢查相鄰兩行。這個標志在文檔已排序后才可用。 |
-| MANAGE\_DUPLICATES\_BOOKMARK | 把重複行設為書籤。如果沒有指定該標志，會刪除復制行。 |
+| MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 僅檢查相鄰兩行。這個旗標在文檔已排序後才可用。 |
+| MANAGE\_DUPLICATES\_BOOKMARK | 把重複行設為書籤。如果沒有指定該旗標，會刪除複製行。 |
 | MANAGE\_DUPLICATES\_IGNORE\_CASE | 忽略大小寫。 |
-| MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | 刪除或把 CSV 文檔中的重複行設為書籤時，忽略所有空白儲存格。當指定多個列時，指定列中的所有儲存格必須為空以便忽略儲存格。 |
+| MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | 刪除或把 CSV 文檔中的重複行設為書籤時，忽略所有空白儲存格。當指定多個欄時，指定欄中的所有儲存格必須為空以便忽略儲存格。 |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | 在刪除或設重複行為書籤時，忽略空白行。 |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | 刪除或把全部的重複行設為書籤。 |
 | MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 當存在垂直選擇或多重選擇時，僅檢查選取的字串。此常數的名稱在 plugin.h 中拼寫為 "DUPLIDATES"。 |
@@ -40,11 +40,11 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 `nFound`
 
-該函數設置刪除或標為書籤的行的總數 (包括已標為書籤的行)。
+該函式設定刪除或標為書籤的行的總數 (包括已標為書籤的行)。
 
 `nNumOfColumns`
 
-指定在 `anColulmns` 欄位中指定的列數。如果值為 0，會檢查所有行。
+指定在 `anColumns` 欄位中指定的欄數。如果值為 0，會檢查所有行。
 
 `anColumns`
 
@@ -64,7 +64,7 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 `nCombineFlags`
 
-你可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他標志結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。
+您可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他旗標結合以指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。
 
 | 值 | 含義 |
 | --- | --- |
@@ -101,4 +101,4 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 ## 版本
 
-支持 EmEditor Professional Version 16.4 或之後的版本。
+支援 EmEditor Professional Version 16.4 或之後的版本。

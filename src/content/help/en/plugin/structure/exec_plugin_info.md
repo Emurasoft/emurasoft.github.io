@@ -23,7 +23,7 @@ Specifies the size of this structure, sizeof( EXEC\_PLUGIN\_INFO ).
 
 Specifies a combination of the following values. PLUGIN\_FLAG\_EXEC\_COMMAND, PLUGIN\_FLAG\_USER\_MSG, and PLUGIN\_FLAG\_QUERY\_STATUS must be mutually exclusively specified.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | PLUGIN\_FLAG\_EXEC\_COMMAND | Runs the plug-in as if a user selected the plug-in command. The wParam and lParam parameters are ignored when this is specified. |
 | PLUGIN\_FLAG\_USER\_MSG | Sends a message to the plug-in using the wParam and lParam parameters. |
@@ -46,7 +46,7 @@ Specifies the second parameter to send to the plug-in. The meaning of the parame
 
 Receives the result. If PLUGIN\_FLAG\_USER\_MSG is specified, this is the value the plug-in returns. If PLUGIN\_FLAG\_QUERY\_STATUS is specified, this is a combination of the following values. Otherwise, this is 0.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | STATUS\_ENABLED | The plug-in command is enabled. |
 | STATUS\_LATCHED | The plug-in command is checked. |

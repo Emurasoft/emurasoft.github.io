@@ -34,7 +34,7 @@ Currently not used.
 
 Specifies one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | SHOW\_TIP\_ACTIVE\_STRING | Displays the tooltip at the active string where the mouse pointer is hovered. |
 | SHOW\_TIP\_CURRENT\_CARET | Displays the tooltip at the caret position. |

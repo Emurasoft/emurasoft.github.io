@@ -27,7 +27,7 @@ typedef struct _FIND_REGEX_INFO {
 
 \[in\] 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 区分大小写。 |
 | FLAG\_FIND\_ONLY\_WORD | 匹配整个单词。 |
@@ -66,4 +66,4 @@ typedef struct _FIND_REGEX_INFO {
 
 ## 版本
 
-支持 EmEditor 6.00 或之后的版本。但是， `pszReplace`， `pszResult`，以及 `cchResult` 参数是在 EmEditor 9.00 之后被添加的。
+支持 EmEditor 6.00 或之后的版本。但是， `pszReplace`、 `pszResult` 以及 `cchResult` 字段是在 EmEditor 9.00 中添加的。

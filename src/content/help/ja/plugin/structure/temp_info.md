@@ -32,7 +32,7 @@ typedef struct _TEMP_INFO {
 
 `pszIconPath`
 
-新規文書として使用したいアイコンのパスとファイル名を指定します。
+新規文書で使用するアイコンのパスとファイル名を指定します。
 
 `pszConfig`
 
@@ -54,7 +54,7 @@ typedef struct _TEMP_INFO {
 
 下記の中から一つを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | nID が０ の場合、一時テキストを開きます。nID が 0 でない場合、存在する一時テキストをアクティブ化します。 |
 | TEMP\_INFO\_CLOSE | nID に指定された一時テキストを閉じます。 |

@@ -32,10 +32,11 @@ typedef struct _BATCH_GREP_INFO {
 
 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 根据结果创建一个常用字符串表。必须与 FLAG\_FIND\_EXTRACT 和 FLAG\_FIND\_OUTPUT\_DISPLAY 合用。 |
-| FLAG\_FIND\_IGNORE\_FILES | I忽略由 `pszFilesToIgnore` 指定的文件或文件夹。 |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 根据结果创建一个常用字符串表。必须与 FLAG\_FIND\_OUTPUT\_DISPLAY 合用。 |
+| FLAG\_FIND\_IGNORE\_BINARY | 忽略二进制文件。 |
+| FLAG\_FIND\_IGNORE\_FILES | 忽略由 `pszFilesToIgnore` 指定的文件或文件夹。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路径的子文件夹中搜索。 |
 | FLAG\_FIND\_REGEX\_BOOST | 使用 Boost.Regex 作为正则表达式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 使用 Onigmo 作为正则表达式引擎，Ruby 语法。 |
@@ -45,18 +46,20 @@ typedef struct _BATCH_GREP_INFO {
 | FLAG\_FIND\_OUTPUT | 在输出栏中以列表形式显示“在文件中查找”结果。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 合用。 |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 将编码名称附加到文件名。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 区别处理 CR 和 LF。 |
+| FLAG\_FIND\_SHOW\_IGNORED | 在结果中显示被忽略的文件。 |
 | FLAG\_REPLACE\_BACKUP | 保存备份。不能与 FLAG\_REPLACE\_KEEP\_OPEN 合用。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | 保持修改的文件为打开状态。不能与 FLAG\_REPLACE\_BACKUP 合用。 |
 
 此外，您可以指定以下值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | 搜索结果将显示文件名和匹配的字符串。 |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 搜索结果将显示文件名，行号和匹配的字符串。 |
 | FLAG\_FIND\_FILENAMES\_ONLY | 搜索结果仅显示文件名，而包含搜索字符串的整行将不显示为结果。 |
 | FLAG\_FIND\_LINE\_ONLY | 搜索结果仅显示包含搜索字符串的整行。 |
 | FLAG\_FIND\_MATCHED\_ONLY | 搜索结果仅显示匹配的字符串。 |
+| FLAG\_FIND\_TRUNCATE | 搜索结果将显示文件名、行号和匹配的行。过长的行将被截断。 |
 
 `nTotalCount`
 
@@ -79,7 +82,7 @@ typedef struct _BATCH_GREP_INFO {
 
 指定用于打开文件的代码页。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | CODEPAGE\_ANSI | 标准 ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
@@ -105,7 +108,7 @@ typedef struct _BATCH_GREP_INFO {
 
 此字段将由结果值填充，其中负值表示错误。错误值包括以下值。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | 检测到数字/IP 地址范围的格式不正确。 |
 | E\_REGEX\_UNKNOWN | 正则表达式引擎中发生未知错误。 |

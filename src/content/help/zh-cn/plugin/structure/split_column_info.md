@@ -71,7 +71,7 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 `nNumOfColumns`
 
-指定在 `anColulmns` 中指定的列数。
+指定在 `anColumns` 中指定的列数。
 
 `nLimit`
 
@@ -87,4 +87,4 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 ## 版本
 
-支持 EmEditor Professional 19.7 或之后的版本。
+支持 EmEditor Professional 19.9 或之后的版本。

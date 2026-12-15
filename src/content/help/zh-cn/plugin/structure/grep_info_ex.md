@@ -1,7 +1,7 @@
 # GREP\_INFO\_EX
 
-用于 [Editor\_FindInFiles 宏](../macro/editor_findinfiles)，
-[Editor\_ReplaceInFiles 宏](../macro/editor_replaceinfiles) ( [EE\_FIND\_IN\_FILESW 消息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 消息](../message/ee_replace_in_filesw)) 中。
+用于 [Editor\_FindInFiles 内联函数](../macro/editor_findinfiles)，
+[Editor\_ReplaceInFiles 内联函数](../macro/editor_replaceinfiles) ( [EE\_FIND\_IN\_FILESW 消息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 消息](../message/ee_replace_in_filesw)) 中。
 
 ```cpp
 typedef struct _GREP_INFO_EX {
@@ -23,13 +23,13 @@ typedef struct _GREP_INFO_EX {
 
 `cbSize`
 
-指定 size\_of(GREP\_INFO\_EX)。
+指定 sizeof(GREP\_INFO\_EX)。
 
 `nCP`
 
 指定打开一个文件的代码页。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | CODEPAGE\_ANSI | 标准 ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
@@ -51,7 +51,7 @@ typedef struct _GREP_INFO_EX {
 
 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 区分大小写。 |
 | FLAG\_FIND\_COUNT\_FREQUENCY | 从查找结果中创建常用字符串列表。必须与 FLAG\_FIND\_OUTPUT\_DISPLAY 同时使用。 |
@@ -78,7 +78,7 @@ typedef struct _GREP_INFO_EX {
 
 此外，您可以指定以下值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | 搜索结果将显示文件名和匹配的字符串。 |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 搜索结果将显示文件名，行号和匹配的字符串。 |
@@ -119,7 +119,7 @@ typedef struct _GREP_INFO_EX {
 
 此字段将由结果值填充，其中负值表示错误。错误值包括以下值。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | 检测到数字/IP 地址范围的格式不正确。 |
 | E\_REGEX\_UNKNOWN | 正则表达式引擎中发生未知错误。 |

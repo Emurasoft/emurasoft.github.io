@@ -35,6 +35,7 @@ typedef struct _BATCH_INFO {
 | FLAG\_FIND\_EMBEDDED\_NL | 匹配 CSV 文档中的嵌入式换行符，不匹配其他换行符。 |
 | FLAG\_FIND\_EOL | 正则表达式 ‘$’ 可匹配选取部分的末尾。 |
 | FLAG\_FIND\_EXTRACT | 把匹配的行提取到一个新的文档中。 |
+| FLAG\_FIND\_FUZZY | 使用模糊匹配。 |
 | FLAG\_FIND\_LOOKAROUND | 只在选区内进行正则表达式搜索时用前后断言。 |
 | FLAG\_FIND\_MULTI | 执行 **多项查找/替换全部**。如果未指定，则执行 **批处理查找/替换全部**。 |
 | FLAG\_FIND\_NEXT | 从光标处往下搜索字符串。如果没有设置该标志，则往上搜索字符串。 |

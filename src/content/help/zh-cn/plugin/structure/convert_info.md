@@ -60,7 +60,7 @@ typedef struct _CONVERT_INFO {
 | FLAG\_MARKDOWN\_TO\_TEXT | 将 Markdown 转换为纯文本。 |
 | FLAG\_HTML\_TO\_TEXT | 将 HTML 转换为纯文本。 |
 | FLAG\_SORT\_SPLIT\_STRINGS | 按 `nSortFlags` 的指定，对由 `pszSeparator` 拆分的字符串进行排序或删除重复项。`pszSeparator` 不能为空，并且 `nSortFlags` 必须包括 SORT\_ENABLED 和/或 SORT\_DELETE\_DUPLICATE。 |
-| FLAG\_CONVERT\_SELECT\_ALL | 转换整个文本。如果没有设置该标志，EE\_CONVERT 只会转换选取部分的字符。 |
+| FLAG\_CONVERT\_SELECT\_ALL | 转换整个文本。如果没有设置该标志，EE\_CONVERT\_EX 只会转换选取部分的字符。 |
 | FLAG\_CONVERT\_KATA | 转换片假名。 |
 | FLAG\_CONVERT\_ALPHANUMERIC | 转换字母和数字字符。 |
 | FLAG\_CONVERT\_MARK | 转换标记。 |

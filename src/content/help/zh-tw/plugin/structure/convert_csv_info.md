@@ -24,12 +24,12 @@ typedef struct _CONVERT_CSV_INFO {
 
 `nFlags`
 
-你能指定一個以下值的組合。
+您能指定一個以下值的組合。
 
 | 值 | 含義 |
 | --- | --- |
 | CSV\_HALF\_WIDTH | 假定所有字元為半形字元以提高速度。 |
-| CSV\_DISCARD\_UNDO | 丟棄復原信息以提高速度。 |
+| CSV\_DISCARD\_UNDO | 丟棄復原資訊以提高速度。 |
 | CSV\_TRUNCATE\_UNFIT | 截斷字串如果字串長於欄寬。 |
 | CSV\_PROMPT\_INVALID | 發出警告如果偵測到無效格式。 |
 
@@ -43,4 +43,4 @@ typedef struct _CONVERT_CSV_INFO {
 
 ## 版本
 
-支持 EmEditor Professional 19.8 或之後的版本。
+支援 EmEditor Professional 19.8 或之後的版本。

@@ -34,7 +34,7 @@ typedef struct _CUSTOM_BAR_INFO {
 
 \[in\] The custom bar initial position.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | 0 | The left side of the window. |
 | 1 | The top of the window. |

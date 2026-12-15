@@ -1,6 +1,6 @@
 # GET\_COLOR\_INFO
 
-Used by [EE\_GET\_COLOR](../message/ee_get_color) messages.
+Used by [EE\_GET\_COLOR](../message/ee_get_color) message.
 
 ```cpp
 typedef struct _GET_COLOR_INFO {
@@ -31,7 +31,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] This member contains the text color after returning from the [EE\_GET\_COLOR](../message/ee_get_color) message. The value can be an RGB value of the color or one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | DEFAULT\_COLOR | The Windows system color is used. |
 | TRANSPARENT\_COLOR | The color is transparent. |
@@ -40,7 +40,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] This member contains the background color after returning from the [EE\_GET\_COLOR](../message/ee_get_color) message. The value can be an RGB value of the color or one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | DEFAULT\_COLOR | The Windows system color is used. |
 | TRANSPARENT\_COLOR | The color is transparent. |
@@ -49,7 +49,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] This member contains the style after returning from the [EE\_GET\_COLOR](../message/ee_get_color) message. The value is one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | SMART\_COLOR\_FONT\_NORMAL | The font is normal. |
 | SMART\_COLOR\_FONT\_UNDERLINE | The font is underlined. |

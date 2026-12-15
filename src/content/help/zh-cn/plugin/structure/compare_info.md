@@ -22,7 +22,7 @@ typedef struct _COMPARE_INFO {
 
 指定以下值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | COMPARE\_GENERATE\_REPORT | 生成一个报告文件。必须在 `pszResultFileName` 中指定路径名称。 |
 | COMPARE\_IGNORE\_CASE | 忽略大小写。 |
@@ -61,7 +61,7 @@ typedef struct _COMPARE_INFO {
 
 `pszDocument2`
 
-指定用于标识第二个文档的字符串。该值的格式与 strDocument1 相同。
+指定用于标识第二个文档的字符串。该值的格式与 `pszDocument1` 相同。
 
 `pszResultFileName`
 

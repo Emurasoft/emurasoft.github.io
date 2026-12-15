@@ -47,12 +47,12 @@ typedef struct _PIVOT_TABLE_INFO {
 | PIVOT\_TYPE\_AVERAGE | 值的平均值。 |
 | PIVOT\_TYPE\_MAX | 最大的值。 |
 | PIVOT\_TYPE\_MIN | 最小的值。 |
-| PIVOT\_FLAG\_TOTAL\_ROW | 顯示列的總值。 |
+| PIVOT\_FLAG\_TOTAL\_ROW | 顯示行的總值。 |
 | PIVOT\_FLAG\_TOTAL\_COL | 顯示欄的總值。 |
 
 `nSortRow`
 
-指定應用於資料列的排序標志組合。如果此項為 0，則不會執行排序。
+指定應用於資料列的排序旗標組合。如果此項為 0，則不會執行排序。
 
 | 值 | 含義 |
 | --- | --- |
@@ -61,8 +61,8 @@ typedef struct _PIVOT_TABLE_INFO {
 | NORM\_IGNORENONSPACE | 忽略非空格字元。 |
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差異。 |
-| SORT\_ASCEND | 以遞增順序排序。 |
-| SORT\_BINARY\_COMPARISON | 使用更快的二進位排序算法進行排序，該算法忽略區域設定信息。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
+| SORT\_BINARY\_COMPARISON | 使用更快的二進位排序算法進行排序，該算法忽略區域設定資訊。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DESCEND | 以遞減順序排序。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也按數字排序。 |
@@ -82,7 +82,11 @@ typedef struct _PIVOT_TABLE_INFO {
 
 `nSortColumn`
 
-指定包含要應用於資料欄的排序標志的組合。如果此項為 0，則不會執行排序。這些標志與 `nSortRow` 參數相同。
+指定包含要應用於資料欄的排序旗標的組合。如果此項為 0，則不會執行排序。這些旗標與 `nSortRow` 參數相同。
+
+`nDecimalPlaces`
+
+指定值的小數位數。
 
 `pszLocale`
 
@@ -90,16 +94,12 @@ typedef struct _PIVOT_TABLE_INFO {
 
 `pszTotalRowLabel`
 
-指定列的總值的標題標籤。只有在 `nFlags` 參數中指定 PIVOT\_FLAG\_TOTAL\_ROW 時才使用此參數。
+指定行的總值的標題標籤。只有在 `nFlags` 參數中指定 PIVOT\_FLAG\_TOTAL\_ROW 時才使用此參數。
 
 `pszTotalColLabel`
 
 指定欄的總值的標題標籤。只有在 `nFlags` 參數中指定 PIVOT\_FLAG\_TOTAL\_COL 時才使用此參數。
 
-`nDecimalPlaces`
-
-指定值的小數位數。
-
 ## 版本
 
-支持 EmEditor Professional 21.4 或之後的版本。
+支援 EmEditor Professional 21.4 或之後的版本。

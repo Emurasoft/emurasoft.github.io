@@ -61,7 +61,7 @@ typedef struct _PIVOT_TABLE_INFO {
 | NORM\_IGNORENONSPACE | 忽略非空格字符。 |
 | NORM\_IGNORESYMBOLS | 忽略符号。 |
 | NORM\_IGNOREWIDTH | 忽略半角和全角字符之间的差异。 |
-| SORT\_ASCEND | 按升序排序。 |
+| SORT\_ASCEND | 按升序排序。如果未指定此标志，则按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 使用更快的二进制排序算法进行排序，该算法忽略区域设置信息。 |
 | SORT\_DATE | 对日期和时间进行排序。 |
 | SORT\_DESCEND | 按降序排序。 |
@@ -84,6 +84,10 @@ typedef struct _PIVOT_TABLE_INFO {
 
 指定包含要应用于列的排序标志的组合。如果此项为 0，则不会执行排序。这些标志与 `nSortRow` 参数相同。
 
+`nDecimalPlaces`
+
+指定值的小数位数。
+
 `pszLocale`
 
 指定用于排序的语言环境，例如：“en-US”。如果此项为空或省略，则使用在 **自定义** 对话框的 **排序** 页面中指定的区域设置。
@@ -95,10 +99,6 @@ typedef struct _PIVOT_TABLE_INFO {
 `pszTotalColLabel`
 
 指定列的总值的标题标签。只有在 `nFlags` 参数中指定 PIVOT\_FLAG\_TOTAL\_COL 时才使用此参数。
-
-`nDecimalPlaces`
-
-指定值的小数位数。
 
 ## 版本
 

@@ -1,6 +1,6 @@
 # FILTER\_INFO
 
-用于 [EE\_FILTER](../message/ee_filter) 消息。
+用于 [EE\_FILTER](../message/ee_filter) 消息。此结构已过时。新插件应使用 [FILTER\_INFO\_EX 结构](filter_info_ex)。
 
 ```cpp
 typedef struct _FILTER_INFO {
@@ -23,7 +23,7 @@ typedef struct _FILTER_INFO {
 
 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大小写需符合。 |
 | FLAG\_FIND\_CONTINUE | 指定下次调用的 EE\_FILTER 消息不会清除筛选记录。在调用这个消息之后，这个筛选不会被马上应用。你可以在你要进行多个级别的筛选时，使用这个标志。它与 FLAG\_FIND\_KEEP\_PREVIOUS 标志相同，但由于实际的筛选不会在每次调用消息时被应用，这个方法更适用于多个筛选级别。 |

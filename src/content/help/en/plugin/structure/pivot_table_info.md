@@ -39,7 +39,7 @@ Specifies the index of the column of the CSV document to be extended to the valu
 
 `nFlags`
 
-Specifies a combination of following values.
+Specifies a combination of the following values.
 
 | Value | Meaning |
 | --- | --- |
@@ -53,7 +53,7 @@ Specifies a combination of following values.
 
 `nSortRow`
 
-Specifies a combination of sort flags be applied to the row. If this is 0, no sort will be performed.
+Specifies a combination of sort flags to be applied to the row. If this is 0, no sort will be performed.
 
 | Value | Meaning |
 | --- | --- |
@@ -62,7 +62,7 @@ Specifies a combination of sort flags be applied to the row. If this is 0, no so
 | NORM\_IGNORENONSPACE | Nonspacing characters are ignored. |
 | NORM\_IGNORESYMBOLS | Symbols are ignored. |
 | NORM\_IGNOREWIDTH | The difference between half-width and full-width characters is ignored. |
-| SORT\_ASCEND | Sorts in ascending order. |
+| SORT\_ASCEND | Sorts in ascending order. If this flag is not specified, the sort is in descending order. |
 | SORT\_BINARY\_COMPARISON | Fast binary comparison is used to sort. The locale information is ignored. |
 | SORT\_DATE | Sorts date and time. |
 | SORT\_DESCEND | Sorts in descending order. |
@@ -85,6 +85,10 @@ Specifies a combination of sort flags be applied to the row. If this is 0, no so
 
 Specifies a combination of sort flags to be applied to the column. If this is 0, no sort will be performed. The flags are the same as the `nSortRow` parameter.
 
+`nDecimalPlaces`
+
+Specifies the decimal places of the values.
+
 `pszLocale`
 
 Specifies the locale used for sorting, for example: "en-US". If this is empty or omitted, the locale specified in the **Sort** page of the **Customize** dialog box is used.
@@ -96,10 +100,6 @@ Specifies the heading label for the total row values. This parameter is used onl
 `pszTotalColLabel`
 
 Specifies the heading label for the total column values. This parameter is used only if PIVOT\_FLAG\_TOTAL\_COL is specified in the `nFlags` parameter.
-
-`nDecimalPlaces`
-
-Specifies the decimal places of the values.
 
 ## Version
 

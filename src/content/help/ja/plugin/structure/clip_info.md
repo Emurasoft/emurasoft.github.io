@@ -35,7 +35,7 @@ typedef struct _CLIP_INFO {
 
 値を下記の中からひとつ指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | CI\_GET\_CLIP | クリップボード履歴にある特定の位置でテキストを取り込みます。 |
 | CI\_INSERT\_CLIP | クリップボード履歴にある特定の位置でテキストを入力します。 |
@@ -51,7 +51,7 @@ typedef struct _CLIP_INFO {
 
 nAction が CI\_INSERT\_CLIP または CI\_REMOVE\_CLIP の場合、この値は入力または消去されたクリップボード フォーマットで指定します。 nAction が CI\_GET\_CLIP または CI\_GET\_CLIP\_TYPE の場合、この値は実際のクリップボード フォーマットで満たされます。nAction が CI\_MOVE\_CLIP の場合、移動先の位置を指定します。そうでなければ、下記のフラグを除き、この値は 0 でなければなりません。フォーマットが必要な場合は下記の中の一つになります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 文字単位で通常に選択されています |
 | SEL\_TYPE\_LINE | 行単位で選択されています |
@@ -60,7 +60,7 @@ nAction が CI\_INSERT\_CLIP または CI\_REMOVE\_CLIP の場合、この値は
 
 次の値をこのフィールドに組み合わせることができます。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 現在の実際のクリップボードの内容がクリップボード履歴によって置換されることを防ぎます。 |
 | CI\_FLAG\_HTML | nAction が CI\_GET\_CLIP の場合、プレーン テキストの代わりに HTML テキストを取得します。nAction が CI\_CLIP\_AVAILABLE の場合、HTML テキストを確認します。 |

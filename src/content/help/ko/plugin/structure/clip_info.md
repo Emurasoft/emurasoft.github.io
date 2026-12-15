@@ -35,7 +35,7 @@ typedef struct _CLIP_INFO {
 
 다음 값 중 하나를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | CI\_GET\_CLIP | 클립보드 기록의 지정한 위치에 있는 텍스트를 가져옵니다. |
 | CI\_INSERT\_CLIP | 클립보드 기록의 지정한 위치에 텍스트를 삽입합니다. |
@@ -51,7 +51,7 @@ typedef struct _CLIP_INFO {
 
 nAction이 CI\_INSERT\_CLIP 또는 CI\_REMOVE\_CLIP이면 이 값은 삽입하거나 제거할 클립보드의 형식을 지정합니다. nAction이 CI\_GET\_CLIP 또는 CI\_GET\_CLIP\_TYPE이면 이 값에 실제 클립보드 형식이 채워집니다. nAction이 CI\_MOVE\_CLIP이면 이 값은 대상 위치입니다. 그 밖의 경우 아래에 나열된 플래그를 제외하고 이 값은 0이어야 합니다. 형식이 필요한 경우 다음 값 중 하나입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 클립보드 형식이 일반 텍스트입니다. |
 | SEL\_TYPE\_LINE | 클립보드 형식이 텍스트 줄입니다. |
@@ -60,7 +60,7 @@ nAction이 CI\_INSERT\_CLIP 또는 CI\_REMOVE\_CLIP이면 이 값은 삽입하�
 
 이 필드에는 다음 값을 조합할 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 현재 실제 클립보드 내용이 클립보드 기록으로 바뀌지 않도록 합니다. |
 | CI\_FLAG\_HTML | nAction이 CI\_GET\_CLIP이면 일반 텍스트 대신 HTML 텍스트를 가져오고, nAction이 CI\_CLIP\_AVAILABLE이면 HTML 텍스트를 확인합니다. |

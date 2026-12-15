@@ -24,7 +24,7 @@ typedef struct _MATCH_REGEX_INFO {
 
 \[in\] Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches cases. |
 
@@ -50,4 +50,4 @@ typedef struct _MATCH_REGEX_INFO {
 
 ## Version
 
-Supported on Version 6.00 or later.
+Supported on Version 6.00 or later. However, the `pszReplace`, `pszResult`, and `cchResult` fields were added in Version 9.00.

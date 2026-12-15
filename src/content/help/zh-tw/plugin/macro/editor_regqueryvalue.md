@@ -14,7 +14,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `dwKey`
 
-用下列值之一來指定一個金鑰。EEREG\_CONFIG 和 EEREG\_EMEDITORPLUGIN 需要 pszConfig 參數來指定金鑰。
+用下列值之一來指定一個金鑰。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 參數來指定金鑰。
 
 | 值 | 含義 |
 | --- | --- |

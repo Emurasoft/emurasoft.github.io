@@ -36,7 +36,7 @@ Clipboard history.
 
 Specifies one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | CI\_GET\_CLIP | Retrieves text at the specified position in the Clipboard history. |
 | CI\_INSERT\_CLIP | Inserts text at the specified position in the Clipboard history. |
@@ -52,7 +52,7 @@ Specifies one of the following values.
 
 When nAction is CI\_INSERT\_CLIP or CI\_REMOVE\_CLIP, this value specifies the format of the Clipboard to be inserted or removed. When nAction is CI\_GET\_CLIP or CI\_GET\_CLIP\_TYPE, this value is filled with the actual Clipboard format. When nAction is CI\_MOVE\_CLIP, this value is the destination position. Otherwise this value must be zero, except for the flags listed below. If a format is needed, it is one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | SEL\_TYPE\_CHAR | The Clipboard format is normal text. |
 | SEL\_TYPE\_LINE | The Clipboard format is lines of text. |
@@ -61,7 +61,7 @@ When nAction is CI\_INSERT\_CLIP or CI\_REMOVE\_CLIP, this value specifies the f
 
 The following values can be combined with this field.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | Prevents the current real Clipboard contents from being replaced by the Clipboard history. |
 | CI\_FLAG\_HTML | Retrieves the HTML text instead of the plain text when nAction is CI\_GET\_CLIP, or checks the HTML text when nAction is CI\_CLIP\_AVAILABLE. |

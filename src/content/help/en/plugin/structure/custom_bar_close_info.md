@@ -20,7 +20,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 \[in\] The position of the custom bar immediately before it is closed.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | 0 | The left side of the window. |
 | 1 | The top of the window. |
@@ -31,7 +31,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 \[out\] The reason that the custom bar is closed.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | 0 | The custom bar is closed by a user. |
 | CLOSED\_FRAME\_WINDOW | The frame window is being closed. |

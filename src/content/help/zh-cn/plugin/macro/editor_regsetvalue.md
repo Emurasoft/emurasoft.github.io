@@ -14,7 +14,7 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 `dwKey`
 
-用下列值之一来指定一个键值。EEREG\_CONFIG 和 EEREG\_EMEDITORPLUGIN 需要 pszConfig 参数来指定键值。
+用下列值之一来指定一个键值。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 参数来指定键值。
 
 | 值 | 含义 |
 | --- | --- |

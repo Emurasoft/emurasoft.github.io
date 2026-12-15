@@ -20,12 +20,11 @@ Size of this data structure, in bytes. Set this member to sizeof( QUERY\_STRING\
 
 `nCmdID`
 
-Specifies an integer indicating the Command ID to execute. Only following commands can be used. See the
+Specifies an integer indicating the Command ID to execute. Only the following commands can be used. See the
 **[Command Reference](../../cmd/index)** for details.
 
-|     |     |     |
-| --- | --- | --- |
 | nID | Command Name | Return Value |
+| --- | --- | --- |
 | 4609 through 4609 + 63 | [**List of Recent Documents**](../../cmd/file/file_mru_file1) | file path and name |
 | 4864 through 4864 + 63 | [**List of Recent Files to Insert**](../../cmd/insert/file_mru_insert1) | file path and name |
 | 4992 through 4992 + 63 | [**List of Recent Folders**](../../cmd/file/file_mru_folder1) | file path and name |
@@ -39,7 +38,7 @@ Specifies an integer indicating the Command ID to execute. Only following comman
 
 Specifies one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | QUERY\_STRING\_LONG\_TITLE | Specifies the long version of the string is needed. |
 | QUERY\_STRING\_SHORT\_TITLE | Specifies the short version of the string is needed. |

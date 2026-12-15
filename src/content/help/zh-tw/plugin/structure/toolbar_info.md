@@ -21,29 +21,29 @@ typedef struct _TOOLBAR_INFO {
 } TOOLBAR_INFO;
 ```
 
-## 構成
+## 成員
 
 `cbSize`
 
-用位元數表示該數據結構的大小。把這個構成部分設為 sizeof( TOOLBAR\_INFO ) 在發送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息前。
+以位元組數表示該資料結構的大小。把這個成員設為 sizeof( TOOLBAR\_INFO ) 在發送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息前。
 
 `hwndRebar`
 
-EmEditor 存儲處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 消息處理器中創建工具列時。
+EmEditor 儲存處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 消息處理常式中建立工具列時。
 
 `hwndClient`
 
-指定客戶端工具列視窗的處理。
+指定用戶端工具列視窗的處理。
 
 `pszTitle`
 
-指定工具列的標題字符串。
+指定工具列的標題字串。
 
 `nMask`
 
 指定下列值的組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | TIM\_REBAR | hwndRebar 參數有效。 |
 | TIM\_CLIENT | hwndClient 參數有效。 |
@@ -65,14 +65,14 @@ EmEditor 存儲處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 消息處理器
 
 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息不使用。在 EVENT\_TOOLBAR\_CLOSED 事件中，這個欄位包含工具列被關閉的原因。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
-| 0 | 工具列被用戶關閉。 |
+| 0 | 工具列被使用者關閉。 |
 | CLOSED\_FRAME\_WINDOW | 框架視窗被關閉。 |
 
 `fStyle`
 
-指定區段樣式的標志。包括 RBBS\_HIDDEN 來隱藏工具列。這個參數與 REBARBANDINFO 結構中的 fStyle 參數相同。
+指定區段樣式的旗標。包括 RBBS\_HIDDEN 來隱藏工具列。這個參數與 REBARBANDINFO 結構中的 fStyle 參數相同。
 
 `cxMinChild`
 
@@ -92,12 +92,12 @@ EmEditor 存儲處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 消息處理器
 
 `nBand`
 
-插入區段位置處的已零為基準的索引。如果您把這個參數設為 -1，rebar 控制會添加新的區段在最后的位置處。
+插入區段位置處的已零為基準的索引。如果您把這個參數設為 -1，rebar 控制會添加新的區段在最後的位置處。
 
 `wPlugInCmdID`
 
 該外掛程式的命令 ID。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 7.00 或之後的版本。
+支援 EmEditor 7.00 或之後的版本。

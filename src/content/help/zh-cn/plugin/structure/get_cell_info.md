@@ -16,13 +16,13 @@ typedef struct _GET_CELL_INFO {
 
 `cch`
 
-指定要复制到缓冲区的字符的最大数目 ( [Editor\_GetCell](../macro/editor_getcell) 的 szString 参数或 lParam of [EE\_GET\_CELL](../message/ee_get_cell) 消息的 1Param 包括空字符)。 如果指定的值为零，那么通过 Editor\_GetCell 宏或 EE\_GET\_CELL 消息所返回的值是一个缓冲区能接收文本的必需的大小，以字符为单位。然而，如果 iColumn 字段上的值是 -1，这个值会被忽略。
+与 [Editor\_GetCell](../macro/editor_getcell) 内联函数 ( [EE\_GET\_CELL](../message/ee_get_cell) 消息) 一起使用时，此字段指定缓冲区 (`szString`) 的大小，以字符为单位，包括终止空字符。如果指定为零，则不复制文本。无论此字段是否为零，返回值都是能接收文本的缓冲区所需的大小，以字符为单位。如果 `iColumn` 字段为 -1，则忽略此字段。与 [Editor\_SetCell](../macro/editor_setcell) 内联函数 ( [EE\_SET\_CELL](../message/ee_set_cell) 消息) 一起使用时，不使用此字段。
 
 `flags`
 
-指定下列值之一。
+与 Editor\_GetCell 内联函数 (EE\_GET\_CELL 消息) 一起使用时，指定下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | CELL\_INCLUDE\_NONE | 返回的文本不包括加在文本上的双引号或分隔符。 |
 | CELL\_INCLUDE\_QUOTES | 返回的文本可以包括加在文本上的双引号，但不包括分隔符。 |
@@ -30,7 +30,7 @@ typedef struct _GET_CELL_INFO {
 
 如果用 Editor\_SetCell 内联函数或 EE\_SET\_CELL 消息，指定下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | CELL\_AUTO\_QUOTE | 查看字符串是否包含分隔符，换行符，或引号，跳过这些字符，必要时添加引号。 |
 | CELL\_DONT\_QUOTE | 不做上述过程。 |
@@ -38,8 +38,12 @@ typedef struct _GET_CELL_INFO {
 
 `yLine`
 
-指定要检索的文本的行号。
+指定要检索或设置的单元格的逻辑行号，从零开始。
 
 `iColumn`
 
-指定要检索的文本的列索引。
+指定要检索或设置的列的索引，从零开始。如果与 Editor\_GetCell 内联函数 (EE\_GET\_CELL 消息) 一起使用时指定 -1，返回值是列数；如果文档不在 CSV 模式下，则为 0。
+
+## 版本
+
+支持 EmEditor Professional 14.7 或之后的版本。

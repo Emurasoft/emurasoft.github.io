@@ -35,6 +35,7 @@ sizeof( BATCH\_INFO )를 지정합니다.
 | FLAG\_FIND\_EMBEDDED\_NL | CSV 문서에 포함된 개행 문자와 일치하고 다른 개행 문자와는 일치하지 않습니다. |
 | FLAG\_FIND\_EOL | 정규식 ‘$’가 선택 영역의 끝과 일치할 수 있습니다. |
 | FLAG\_FIND\_EXTRACT | 일치하는 줄을 새 문서로 추출합니다. |
+| FLAG\_FIND\_FUZZY | 유사 일치를 사용합니다. |
 | FLAG\_FIND\_LOOKAROUND | 선택 영역만 대상으로 하는 정규식 검색에서 주변(lookaround)을 확인합니다. |
 | FLAG\_FIND\_MULTI | **대량 찾기/모두 바꾸기**를 수행합니다. 이 값을 지정하지 않으면 **일괄 찾기/모두 바꾸기**를 수행합니다. |
 | FLAG\_FIND\_NEXT | 커서 위치에서 아래쪽으로 문자열을 검색합니다. 이 플래그를 설정하지 않으면 위쪽으로 검색합니다. |

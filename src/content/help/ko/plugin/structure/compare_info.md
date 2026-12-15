@@ -22,7 +22,7 @@ typedef struct _COMPARE_INFO {
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | COMPARE\_GENERATE\_REPORT | 보고서 파일을 생성합니다. `pszResultFileName`에 파일 경로를 지정해야 합니다. |
 | COMPARE\_IGNORE\_CASE | 대/소문자를 무시합니다. |

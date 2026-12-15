@@ -56,13 +56,13 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 `anColumnsToCombine`
 
-結合するカラムの 0 を基底とするインデックスの配列を指定します。 `nNumOfColumns` フィールドが 0 の場合 NULL を指定することができます。
+結合するカラムの 0 を基底とするインデックスの配列を指定します。 `nNumOfColumnsToCombine` フィールドが 0 の場合 NULL を指定することができます。
 
 `pszInsert`
 
 CSV 文書の上下隣の重複したセルを結合する時に挿入する文字列を指定します。
 
-`nFlags`
+`nCombineFlags`
 
 次の値の組み合わせを指定します。文字列を並べ替えるには SORT\_ENABLED を指定する必要があり、他のフラグと組み合わせて並べ替えの動作を指定します。重複した文字列を削除するには SORT\_DELETE\_DUPLICATE を指定する必要があります。
 
@@ -80,7 +80,6 @@ CSV 文書の上下隣の重複したセルを結合する時に挿入する文�
 | SORT\_DIGITSASNUMBERS | \[AからZへ並べ替え\] コマンドまたは \[ZからAへ並べ替え\] コマンドを使用時でも、数字が数として扱われます。例えば、「2」は「10」の前に並べ替えられます。 |
 | SORT\_ENABLED | 文字列を並べ替えます。 |
 | SORT\_IGNORE\_PREFIX | 数字を並べ替える際、先頭の数字以外の文字は無視されます。 |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | 箱型選択または複数選択が存在する時でも、行全体を調べます。 |
 | SORT\_IPV4 | IPv4 アドレスを並べ替えます。 |
 | SORT\_IPV6 | IPv6 アドレスを並べ替えます。 |
 | SORT\_LENGTH | 文字数で並べ替えます。 |

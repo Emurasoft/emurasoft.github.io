@@ -23,7 +23,7 @@ typedef struct _HISTORY_INFO {
 
 次の値の組み合わせです。HISTORY\_TYPE\_MASK でマスクした値が、HISTORY\_INSERT\_CHAR などの操作の種類です。plugin.h で定義されている他の HISTORY\_\* の種類やフラグが設定されることもあります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | HISTORY\_INSERT\_CHAR | 文字が挿入されました。 |
 | HISTORY\_BACK\_SPACE | BackSpace キーが押されて文字が削除されました。 |

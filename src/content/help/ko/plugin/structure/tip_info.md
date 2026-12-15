@@ -34,7 +34,7 @@ typedef struct _TIP_INFO {
 
 다음 값 중 하나를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | SHOW\_TIP\_ACTIVE\_STRING | 마우스 포인터가 놓인 활성 문자열에 도구 설명을 표시합니다. |
 | SHOW\_TIP\_CURRENT\_CARET | 캐럿 위치에 도구 설명을 표시합니다. |

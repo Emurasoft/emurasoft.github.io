@@ -29,7 +29,7 @@ You can specify a combination of the following values.
 | FLAG\_MAKE\_LOWER | Converts to lowercase characters. |
 | FLAG\_MAKE\_UPPER | Converts to uppercase characters. |
 | FLAG\_HAN\_TO\_ZEN | Converts to full-size characters. |
-| FLAG\_ZEN\_TO\_HAN | Converts to half-size characters |
+| FLAG\_ZEN\_TO\_HAN | Converts to half-width characters. |
 | FLAG\_CAPITALIZE | Capitalizes the first letter of each word. |
 | FLAG\_MAKE\_LOWER\_L | Converts to lowercase characters (locale-dependent). |
 | FLAG\_MAKE\_UPPER\_L | Converts to uppercase characters (locale-dependent). |
@@ -61,7 +61,7 @@ You can specify a combination of the following values.
 | FLAG\_MARKDOWN\_TO\_TEXT | Converts Markdown to plain text. |
 | FLAG\_HTML\_TO\_TEXT | Converts HTML to plain text. |
 | FLAG\_SORT\_SPLIT\_STRINGS | Sorts the strings split by `pszSeparator`, or removes their duplicates, as specified by `nSortFlags`. `pszSeparator` must not be empty, and `nSortFlags` must include SORT\_ENABLED and/or SORT\_DELETE\_DUPLICATE. |
-| FLAG\_CONVERT\_SELECT\_ALL | Converts the entire text. If this flag is not set, EE\_CONVERT converts the characters only in the selection. |
+| FLAG\_CONVERT\_SELECT\_ALL | Converts the entire text. If this flag is not set, EE\_CONVERT\_EX converts the characters only in the selection. |
 | FLAG\_CONVERT\_KATA | Converts Katakana. |
 | FLAG\_CONVERT\_ALPHANUMERIC | Converts Alphabets and numeric characters. |
 | FLAG\_CONVERT\_MARK | Converts marks. |

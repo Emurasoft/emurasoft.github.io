@@ -18,8 +18,7 @@ typedef struct _GET_LINE_INFO {
 
 `cch`
 
-[Editor\_GetLineA マクロ](../macro/editor_getlinea)、 [Editor\_GetLineW マクロ](../macro/editor_getlinew) の `szString` パラメーター、または [EE\_GET\_LINEA メッセージ](../message/ee_get_linea)、 [EE\_GET\_LINEW メッセージ](../message/ee_get_linew) の `lParam` パラメーターで、テキストを取得するバッファーに格納することができる文字列の文字数を終端 Null
-文字を含めて指定します。 0 を指定すると、バッファーに必要な文字数を返すように指定することになります。
+テキストを取得するバッファーのサイズを、終端 Null 文字を含めて指定します。サイズの単位は、 [Editor\_GetLineA](../macro/editor_getlinea) インライン関数 ( [EE\_GET\_LINEA](../message/ee_get_linea) メッセージ) ではバイト、 [Editor\_GetLineW](../macro/editor_getlinew) インライン関数 ( [EE\_GET\_LINEW](../message/ee_get_linew) メッセージ) では文字です。0 を指定すると、バッファーに必要なサイズを同じ単位で返します。
 
 `flags`
 
@@ -27,7 +26,7 @@ typedef struct _GET_LINE_INFO {
 
 | 定数 | 説明 |
 | --- | --- |
-| FLAG\_LOGICAL | `yLine` フィールドを論理座標で指定します |
+| FLAG\_LOGICAL | `yLine` フィールドを論理座標で指定します。 |
 | FLAG\_WITH\_CRLF | 結果のテキストに改行コードを追加します |
 | FLAG\_GET\_CRLF\_BYTE | byteCrLf フィールドに改行コードを示すフラグを入れるように指示します。FLAG\_LOGICAL と共に指定する必要があります。 |
 

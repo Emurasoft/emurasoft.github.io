@@ -15,7 +15,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `dwKey`
 
-以下の値のいずれかを指定して、キーを指定します。EEREG\_CONFIG および EEREG\_EMEDITORPLUGIN には pszConfig パラメーターが必要です。
+以下の値のいずれかを指定して、キーを指定します。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN および EEREG\_EMEDITORUSERS には pszConfig パラメーターが必要です。
 
 | 値 | 説明 |
 | --- | --- |

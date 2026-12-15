@@ -23,9 +23,8 @@ typedef struct _QUERY_STRING_INFO {
 指定一个表示要执行的命令 ID 的整数。只能使用下列命令。详细信息请访问
 **[命令参考](../../cmd/index)**。
 
-|     |     |     |
-| --- | --- | --- |
 | nID | 命令名称 | 返回值 |
+| --- | --- | --- |
 | 4609 到 4609 + 63 | [**最近文档列表**](../../cmd/file/file_mru_file1) | 文件路径和名称 |
 | 4864 到 4864 + 63 | [**要插入的最近文件列表**](../../cmd/insert/file_mru_insert1) | 文件路径和名称 |
 | 4992 到 4992 + 63 | [**最近文件夹列表**](../../cmd/file/file_mru_folder1) | 文件路径和名称 |
@@ -39,7 +38,7 @@ typedef struct _QUERY_STRING_INFO {
 
 指定以下值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | QUERY\_STRING\_LONG\_TITLE | 指定需要该字符串的长版本。 |
 | QUERY\_STRING\_SHORT\_TITLE | 指定需要该字符串的简短版本。 |

@@ -1,6 +1,6 @@
 # FILTER\_INFO
 
-用於 [EE\_FILTER](../message/ee_filter) 消息。
+用於 [EE\_FILTER](../message/ee_filter) 消息。此結構已過時。新的外掛程式應使用 [FILTER\_INFO\_EX 結構](filter_info_ex)。
 
 ```cpp
 typedef struct _FILTER_INFO {
@@ -23,14 +23,14 @@ typedef struct _FILTER_INFO {
 
 從如下值中指定一個組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大小寫需符合。 |
-| FLAG\_FIND\_CONTINUE | 指定下次調用的 EE\_FILTER 消息不會清除篩選記錄。在調用這個消息之後，這個篩選不會被馬上應用。您可以在您要進行多個級別的篩選時，使用這個標志。它與 FLAG\_FIND\_KEEP\_PREVIOUS 標志相同，但由于實際的篩選不會在每次調用消息時被應用，這個方法更適用於多個篩選級別。 |
+| FLAG\_FIND\_CONTINUE | 指定下次調用的 EE\_FILTER 消息不會清除篩選記錄。在調用這個消息之後，這個篩選不會被馬上應用。您可以在您要進行多個級別的篩選時，使用這個旗標。它與 FLAG\_FIND\_KEEP\_PREVIOUS 旗標相同，但由於實際的篩選不會在每次調用消息時被應用，這個方法更適用於多個篩選級別。 |
 | FLAG\_FIND\_ESCAPE | 使用逸出序列。 |
-| FLAG\_FIND\_KEEP\_PREVIOUS | 指定 EE\_FILTER 消息不會在應用新篩選前清除已存在的篩選記錄。您可以在您要進行多個級別的篩選時，使用這個標志。 |
+| FLAG\_FIND\_KEEP\_PREVIOUS | 指定 EE\_FILTER 消息不會在應用新篩選前清除已存在的篩選記錄。您可以在您要進行多個級別的篩選時，使用這個旗標。 |
 | FLAG\_FIND\_LOGICAL\_OR | 指定一個運算邏輯分離 (logical OR) 到之前的層級上在多層級篩選的情況下。 |
-| FLAG\_FIND\_NEGATIVE | 顯示篩選工具列并排除與指定字串符合的行。 |
+| FLAG\_FIND\_NEGATIVE | 顯示篩選工具列並排除與指定字串符合的行。 |
 | FLAG\_FIND\_ONLY\_WORD | 整個單字需符合。 |
 | FLAG\_FIND\_REG\_EXP | 使用一個規則運算式。 |
 | FLAG\_FIND\_REMOVE\_LAST | 移除最後添加的篩選層級。 |
@@ -46,7 +46,7 @@ typedef struct _FILTER_INFO {
 
 `xBegin`
 
-指定您想要搜尋的文字的欄位開始的索引 (用邏輯字元數) ；您也可以指定 -1 如果您想要把文字的最后一部分作為 `xEnd`。要使這個欄位有效， `iColumn` 值必須是 -2。
+指定您想要搜尋的文字的欄位開始的索引 (用邏輯字元數) ；您也可以指定 -1 如果您想要把文字的最後一部分作為 `xEnd`。要使這個欄位有效， `iColumn` 值必須是 -2。
 
 `xEnd`
 
@@ -54,4 +54,4 @@ typedef struct _FILTER_INFO {
 
 ## 版本
 
-支持 EmEditor Professional 14.7 或之後的版本。
+支援 EmEditor Professional 14.7 或之後的版本。

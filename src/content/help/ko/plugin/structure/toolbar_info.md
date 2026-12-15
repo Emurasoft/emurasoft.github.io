@@ -43,7 +43,7 @@ EE\_TOOLBAR\_OPEN 메시지 처리기 안에서 도구 모음이 만들어지면
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | TIM\_REBAR | hwndRebar 매개 변수가 유효합니다. |
 | TIM\_CLIENT | hwndClient 매개 변수가 유효합니다. |
@@ -65,7 +65,7 @@ EE\_TOOLBAR\_OPEN 메시지 처리기 안에서 도구 모음이 만들어지면
 
 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 메시지에서는 사용되지 않습니다. EVENT\_TOOLBAR\_CLOSED 이벤트에서는 이 필드에 도구 모음이 닫힌 이유가 들어 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | 0 | 사용자가 도구 모음을 닫았습니다. |
 | CLOSED\_FRAME\_WINDOW | 프레임 창이 닫히고 있습니다. |

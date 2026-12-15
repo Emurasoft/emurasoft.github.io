@@ -15,11 +15,11 @@ typedef struct _ACTIVE_STRING_INFO {
 
 `cbSize`
 
-以字節為單位的數據結構大小。在發送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息之前，把這個成員設為 sizeof( ACTIVE\_STRING\_INFO )。
+以位元組為單位的資料結構大小。在發送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息之前，把這個成員設為 sizeof( ACTIVE\_STRING\_INFO )。
 
 `pBuf`
 
-指定要接收主動字串的緩衝區。
+指定要接收使用中的字串的緩衝區。
 
 `cchBuf`
 
@@ -31,4 +31,4 @@ typedef struct _ACTIVE_STRING_INFO {
 
 ## 版本
 
-支持 EmEditor Professional 16.9 或之後的版本。
+支援 EmEditor Professional 16.9 或之後的版本。

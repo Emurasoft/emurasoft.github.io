@@ -1,7 +1,7 @@
 # GREP\_INFOW
 
-用于 [Editor\_FindInFilesW 宏](../macro/editor_findinfilesw)，
-[Editor\_ReplaceInFilesW 宏](../macro/editor_replaceinfilesw) ( [EE\_FIND\_IN\_FILESW 消息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 消息](../message/ee_replace_in_filesw))。
+用于 [Editor\_FindInFilesW 内联函数](../macro/editor_findinfilesw)，
+[Editor\_ReplaceInFilesW 内联函数](../macro/editor_replaceinfilesw) ( [EE\_FIND\_IN\_FILESW 消息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 消息](../message/ee_replace_in_filesw))。此结构已过时。新插件应使用 [GREP\_INFO\_EX 结构](grep_info_ex)。
 
 ```cpp
 typedef struct _GREP_INFOW {
@@ -26,7 +26,7 @@ typedef struct _GREP_INFOW {
 
 按文件被打开的方式指定一个代码页。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | CODEPAGE\_ANSI | 标准 ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
@@ -48,7 +48,7 @@ typedef struct _GREP_INFOW {
 
 指定一个下列值的组合:
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 区分大小写。 |
 | FLAG\_FIND\_ESCAPE | 使用转义序列。不能与 FLAG\_FIND\_REG\_EXP 联用。 |

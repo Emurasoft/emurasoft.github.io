@@ -37,8 +37,8 @@ typedef struct _UNPIVOT_INFO {
 
 `nFooter`
 
-指定頁腳中的列數。頁腳列不會被轉換。
+指定頁尾中的行數。頁尾行不會被轉換。
 
 ## 版本
 
-支持 EmEditor Professional 21.4 或之後的版本。
+支援 EmEditor Professional 21.4 或之後的版本。

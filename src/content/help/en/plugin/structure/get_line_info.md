@@ -19,19 +19,15 @@ typedef struct _GET_LINE_INFO {
 
 `cch`
 
-Specifies the maximum number of characters to copy to the buffer (szString
-parameter of [Editor\_GetLine](../macro/editor_getlinea)
-macro or lParam of [EE\_GET\_LINE](../message/ee_get_linea) message including the NULL character). If zero is specified,
-the return value by Editor\_GetLine macro or EE\_GET\_LINE message is the
-required size, in characters, for a buffer that can receive the text.
+Specifies the size of the buffer that receives the text, including the terminating NULL character. The size is in bytes for the [Editor\_GetLineA](../macro/editor_getlinea) inline function ( [EE\_GET\_LINEA](../message/ee_get_linea) message), and in characters for the [Editor\_GetLineW](../macro/editor_getlinew) inline function ( [EE\_GET\_LINEW](../message/ee_get_linew) message). If zero is specified, the return value is the required size of the buffer, in the same unit.
 
 `flags`
 
 The low word of this parameter is a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
-| FLAG\_LOGICAL | Specifies `yLine` field by logical coordinates `yLine`. |
+| FLAG\_LOGICAL | Specifies that the `yLine` field is in logical coordinates. |
 | FLAG\_WITH\_CRLF | Adds return codes to the text. |
 | FLAG\_GET\_CRLF\_BYTE | Instructs the `byteCrLf` field to be filled with the flag indicating the newline characters. FLAG\_LOGICAL must also be specified. |
 
@@ -46,7 +42,7 @@ Specifies a line number of the text to retrieve.
 
 Receives the flag indicating the newline characters of the specified line. This field is used only when both FLAG\_LOGICAL and FLAG\_GET\_CRLF\_BYTE are specified in the `flags` field. It will become one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | 0 | CR+LF or the end of file. |
 | FLAG\_CR\_ONLY | CR only. |

@@ -20,7 +20,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 \[in\] 在关闭自定义分栏之前的位置。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | 0 | 窗口的左边。 |
 | 1 | 窗口的顶部。 |
@@ -31,7 +31,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 \[out\] 自定义分栏被关闭的原因。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | 0 | 自定义分栏被用户关闭。 |
 | CLOSED\_FRAME\_WINDOW | 框架窗口被关闭。 |

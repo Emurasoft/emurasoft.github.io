@@ -26,10 +26,10 @@ sizeof( SEL\_INFO ) を指定する必要があります。
 
 選択終了位置を指定します。
 
-`ptEnd`
+`ptCaret`
 
 カーソル位置を指定します。
 
 ## バージョン
 
-Version 13 以上で利用できます。
+Version 13 以上で利用できます。`cbSize` と `ptCaret` フィールドは Version 20.2 で追加されました。

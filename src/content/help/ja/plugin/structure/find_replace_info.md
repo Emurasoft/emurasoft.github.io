@@ -63,11 +63,11 @@ sizeof( FIND\_REPLACE\_INFO ) を指定します。
 
 \[in\] 置換後の文字列を指定します。置換でない場合には、NULL を指定する必要があります。
 
-`pnCount`
+`nCount`
 
 \[out\] nFlags が FLAG\_FIND\_COUNT、FLAG\_FIND\_BOOKMARK、FLAG\_FIND\_SELECT\_ALL、FLAG\_FIND\_EXTRACT、FLAG\_FIND\_FILTER、または FLAG\_REPLACE\_ALL を含んでいる場合、一致する数を受け取る変数へのポインターを指定します。
 
-`pnMatchedLines`
+`nMatchedLines`
 
 \[out\] nFlags が FLAG\_FIND\_COUNT、FLAG\_FIND\_BOOKMARK、FLAG\_FIND\_SELECT\_ALL、FLAG\_FIND\_EXTRACT、FLAG\_FIND\_FILTER、または FLAG\_REPLACE\_ALL を含んでいる場合、一致する行数を受け取る変数へのポインターを指定します。
 

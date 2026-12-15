@@ -34,14 +34,14 @@ typedef struct _RUN_MACRO_INFO {
 
 다음 값 중 하나를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | RUN\_FILE | pszMacroFile 매개 변수가 유효합니다. |
 | RUN\_TEXT | pszText 매개 변수가 유효합니다. |
 
 다음 값을 조합할 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | MACRO\_SYNC\_ONLY | 매크로를 동기적으로 실행합니다. |
 
@@ -49,7 +49,7 @@ typedef struct _RUN_MACRO_INFO {
 
 다음 값 중 하나를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | MACRO\_LANG\_JSCRIPT | 매크로가 JScript입니다. |
 | MACRO\_LANG\_V8 | 매크로가 V8입니다. |

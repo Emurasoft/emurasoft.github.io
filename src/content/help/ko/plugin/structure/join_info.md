@@ -27,7 +27,7 @@ typedef struct _JOIN_INFO {
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | JOIN\_FLAG\_UNIQUE\_KEY\_1 | 첫 번째 문서의 지정한 열에 고유 키가 포함되어 있습니다. |
 | JOIN\_FLAG\_UNIQUE\_KEY\_2 | 두 번째 문서의 지정한 열에 고유 키가 포함되어 있습니다. |

@@ -23,7 +23,7 @@ typedef struct _HISTORY_INFO {
 
 指定一个下列值的组合。用 HISTORY\_TYPE\_MASK 屏蔽后的值是操作的类型，例如 HISTORY\_INSERT\_CHAR。也可能设置 plugin.h 中定义的其他 HISTORY\_\* 类型和标志。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | HISTORY\_INSERT\_CHAR | 插入了一个字符。 |
 | HISTORY\_BACK\_SPACE | 按了后退键来移除字符。 |

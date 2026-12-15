@@ -24,7 +24,7 @@ Specifies the size of this structure, sizeof( FILTER\_INFO ).
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches cases. |
 | FLAG\_FIND\_CONTINUE | Specifies the EE\_FILTER message called next time should not clear the filter. This filter is not applied immediately after this message is called. This flag is used when you want to create multiple levels of the filter. It is similar to the FLAG\_FIND\_KEEP\_PREVIOUS flag, but since the actual filter is not applied each time the message is called, this method works faster if there are multiple filter levels. |

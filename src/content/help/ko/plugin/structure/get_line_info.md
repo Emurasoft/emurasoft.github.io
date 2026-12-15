@@ -16,13 +16,13 @@ typedef struct _GET_LINE_INFO {
 
 `cch`
 
-버퍼([Editor\_GetLine](../macro/editor_getlinea) 매크로의 szString 매개 변수 또는 [EE\_GET\_LINE](../message/ee_get_linea) 메시지의 lParam)에 복사할 최대 문자 수를 NULL 문자를 포함하여 지정합니다. 0을 지정하면 Editor\_GetLine 매크로 또는 EE\_GET\_LINE 메시지의 반환 값은 텍스트를 받을 수 있는 버퍼에 필요한 크기(문자 단위)입니다.
+텍스트를 받을 버퍼의 크기를 종료 NULL 문자를 포함하여 지정합니다. 크기의 단위는 [Editor\_GetLineA](../macro/editor_getlinea) 인라인 함수( [EE\_GET\_LINEA](../message/ee_get_linea) 메시지)에서는 바이트이고, [Editor\_GetLineW](../macro/editor_getlinew) 인라인 함수( [EE\_GET\_LINEW](../message/ee_get_linew) 메시지)에서는 문자입니다. 0을 지정하면 반환 값은 버퍼에 필요한 크기(같은 단위)입니다.
 
 `flags`
 
 이 매개 변수의 하위 워드는 다음 값의 조합입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_LOGICAL | `yLine` 필드를 논리 좌표로 지정합니다. |
 | FLAG\_WITH\_CRLF | 텍스트에 줄 바꿈 코드를 추가합니다. |
@@ -38,7 +38,7 @@ typedef struct _GET_LINE_INFO {
 
 지정한 줄의 개행 문자를 나타내는 플래그를 받습니다. 이 필드는 `flags` 필드에 FLAG\_LOGICAL과 FLAG\_GET\_CRLF\_BYTE가 모두 지정된 경우에만 사용됩니다. 다음 값 중 하나가 됩니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | 0 | CR+LF 또는 파일의 끝. |
 | FLAG\_CR\_ONLY | CR만. |

@@ -14,7 +14,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `dwKey`
 
-키를 지정하려면 다음 값 중 하나를 지정합니다. EEREG\_CONFIG 및 EEREG\_EMEDITORPLUGIN은 키를 지정하기 위해 pszConfig 매개 변수가 필요합니다.
+키를 지정하려면 다음 값 중 하나를 지정합니다. EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN 및 EEREG\_EMEDITORUSERS는 키를 지정하기 위해 pszConfig 매개 변수가 필요합니다.
 
 | 값 | 의미 |
 | --- | --- |

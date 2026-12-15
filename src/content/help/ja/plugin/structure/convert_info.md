@@ -28,7 +28,7 @@ typedef struct _CONVERT_INFO {
 | FLAG\_MAKE\_LOWER | 小文字に変換します |
 | FLAG\_MAKE\_UPPER | 大文字に変換します |
 | FLAG\_HAN\_TO\_ZEN | 全角に変換します |
-| FLAG\_ZEN\_TO\_HAN | 半角に変換します |
+| FLAG\_ZEN\_TO\_HAN | 半角に変換します。 |
 | FLAG\_CAPITALIZE | 単語の最初の文字を大文字に変換します |
 | FLAG\_MAKE\_LOWER\_L | 小文字に変換します (ロケール依存) |
 | FLAG\_MAKE\_UPPER\_L | 大文字に変換します (ロケール依存) |
@@ -102,7 +102,6 @@ FLAG\_SORT\_SPLIT\_STRINGS が指定されている場合、文字列を分割�
 | SORT\_DIGITSASNUMBERS | \[AからZへ並べ替え\] コマンドまたは \[ZからAへ並べ替え\] コマンドを使用時でも、数字が数として扱われます。例えば、「2」は「10」の前に並べ替えられます。 |
 | SORT\_ENABLED | 分割文字列を並べ替えます。 |
 | SORT\_IGNORE\_PREFIX | 数字を並べ替える際、先頭の数字以外の文字は無視されます。 |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | 箱型選択または複数選択が存在する時でも、行全体を調べます。 |
 | SORT\_IPV4 | IPv4 アドレスを並べ替えます。 |
 | SORT\_IPV6 | IPv6 アドレスを並べ替えます。 |
 | SORT\_LENGTH | 文字数で並べ替えます。 |

@@ -23,7 +23,7 @@ typedef struct _HISTORY_INFO {
 
 다음 값의 조합을 지정합니다. HISTORY\_TYPE\_MASK로 마스크한 값은 HISTORY\_INSERT\_CHAR 같은 작업 유형입니다. plugin.h에 정의된 다른 HISTORY\_\* 유형과 플래그도 설정될 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | HISTORY\_INSERT\_CHAR | 문자가 삽입되었습니다. |
 | HISTORY\_BACK\_SPACE | 문자를 제거하기 위해 백스페이스 키를 눌렀습니다. |

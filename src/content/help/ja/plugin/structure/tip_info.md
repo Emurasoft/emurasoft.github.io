@@ -34,7 +34,7 @@ typedef struct _TIP_INFO {
 
 次の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | SHOW\_TIP\_ACTIVE\_STRING | マウス ポインターがポイントされているアクティブな文字列にツール チップを表示します。 |
 | SHOW\_TIP\_CURRENT\_CARET | キャレット位置にツール チップを表示します。 |

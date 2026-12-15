@@ -57,6 +57,8 @@ typedef struct _SORT_INFO {
 | SORT\_UNQUOTE\_CELLS | 比较 CSV 文档单元格中未加引号的字符串。例如，当单元格字符串是 _"a""b"_ 时，要比较的实际字符串将是 _a"b_。 |
 | SORT\_WORDS | 按字数对字符串排序。 |
 
+如果未指定 SORT\_COLUMNS，则从此字段中只读取 SORT\_SELECTION\_ONLY 和比较选项（NORM\_IGNORECASE、NORM\_IGNOREKANATYPE、NORM\_IGNORENONSPACE、NORM\_IGNORESYMBOLS、NORM\_IGNOREWIDTH、SORT\_BINARY\_COMPARISON、SORT\_DIGITSASNUMBERS、SORT\_DIGIT\_GROUPING、SORT\_GROUP\_IDENTICAL、SORT\_IGNORE\_PREFIX、SORT\_INSPECT\_NOT\_SEL\_ONLY、SORT\_LENGTH\_VIEW、SORT\_MOVE\_CURSOR、SORT\_STABLE、SORT\_STRINGSORT、SORT\_UNQUOTE\_CELLS），它们适用于所有列。排序类型（SORT\_TEXT、SORT\_NUM、SORT\_DATE、SORT\_LENGTH、SORT\_WORDS、SORT\_OCCURRENCE、SORT\_RANDOM、SORT\_REVERSE、SORT\_IPV4 或 SORT\_IPV6）、SORT\_ASCEND 和 SORT\_DELETE\_DUPLICATE 必须在每个 [COLUMN\_INFO 结构](column_info) 的 `nFlags` 成员中指定。如果指定了 SORT\_COLUMNS，`nNumOfColumns` 必须为 1，并且此字段会与 COLUMN\_INFO 结构的 `nFlags` 成员组合。
+
 `pszLocale`
 
 指定排序的区域设置信息。如果该值为空，将使用在自定义对话框中指定的区域设置。
@@ -71,7 +73,7 @@ typedef struct _SORT_INFO {
 
 `anColumns`
 
-指定一个 [COLUMN\_INFO 结构](../structure/column_info) 数组，每个结构包含要排序的列和要使用的标志。 此字段不能为NULL。
+指定一个 [COLUMN\_INFO 结构](column_info) 数组，每个结构包含要排序的列和要使用的标志。 此字段不能为NULL。
 
 ## 版本
 

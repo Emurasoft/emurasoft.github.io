@@ -22,7 +22,7 @@ typedef struct _COMPARE_INFO {
 
 次の値を組み合わせて指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | COMPARE\_GENERATE\_REPORT | レポート ファイルを作成します。ファイルのパスは `pszResultFileName` フィールドに指定する必要があります。 |
 | COMPARE\_IGNORE\_CASE | 大文字と小文字を区別しません。 |
@@ -61,7 +61,7 @@ typedef struct _COMPARE_INFO {
 
 `pszDocument2`
 
-第2文書を特定する文字列を指定します。この値のフォーマットは strDocument1 と同じです。
+第2文書を特定する文字列を指定します。この値のフォーマットは `pszDocument1` と同じです。
 
 `pszResultFileName`
 

@@ -1,6 +1,6 @@
 # GREP\_INFO\_EX
 
-[Editor\_FindInFiles 매크로](../macro/editor_findinfiles), [Editor\_ReplaceInFiles 매크로](../macro/editor_replaceinfiles)( [EE\_FIND\_IN\_FILESW 메시지](../message/ee_find_in_filesw), [EE\_REPLACE\_IN\_FILESW 메시지](../message/ee_replace_in_filesw))에서 사용됩니다.
+[Editor\_FindInFiles 인라인 함수](../macro/editor_findinfiles), [Editor\_ReplaceInFiles 인라인 함수](../macro/editor_replaceinfiles)( [EE\_FIND\_IN\_FILESW 메시지](../message/ee_find_in_filesw), [EE\_REPLACE\_IN\_FILESW 메시지](../message/ee_replace_in_filesw))에서 사용됩니다.
 
 ```cpp
 typedef struct _GREP_INFO_EX {
@@ -22,13 +22,13 @@ typedef struct _GREP_INFO_EX {
 
 `cbSize`
 
-size\_of(GREP\_INFO\_EX)를 지정합니다.
+sizeof(GREP\_INFO\_EX)를 지정합니다.
 
 `nCP`
 
 파일을 열 때 사용할 코드 페이지를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | CODEPAGE\_ANSI | 일반 ANSI |
 | CODEPAGE\_UNICODE | 유니코드 리틀 엔디언 |
@@ -50,7 +50,7 @@ size\_of(GREP\_INFO\_EX)를 지정합니다.
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 대/소문자를 구분합니다. |
 | FLAG\_FIND\_COUNT\_FREQUENCY | 결과에서 자주 나오는 문자열의 표를 만듭니다. FLAG\_FIND\_OUTPUT\_DISPLAY와 함께 사용해야 합니다. |
@@ -77,7 +77,7 @@ size\_of(GREP\_INFO\_EX)를 지정합니다.
 
 또한 다음 값 중 하나를 지정할 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | 파일 이름과 일치하는 문자열이 표시됩니다. |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 파일 이름, 줄 번호 및 일치하는 문자열이 표시됩니다. |
@@ -118,7 +118,7 @@ size\_of(GREP\_INFO\_EX)를 지정합니다.
 
 이 필드에는 결과 값이 채워지며, 음수 값은 오류를 나타냅니다. 오류 값에는 다음 값이 포함됩니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | 숫자/IP 주소 범위의 형식이 잘못되었습니다. |
 | E\_REGEX\_UNKNOWN | 정규식 엔진에서 알 수 없는 오류가 발생했습니다. |

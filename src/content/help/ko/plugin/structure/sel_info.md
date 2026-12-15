@@ -1,6 +1,6 @@
 # SEL\_INFO
 
-[Editor\_GetMultiSel](../macro/editor_getmultisel) 인라인 함수( [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) 메시지)와 [Editor\_SetMultiSel](../macro/editor_setmultisel) 인라인 함수( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 메시지)에서 사용됩니다.
+[Editor\_GetMultiSel](../macro/editor_getmultisel) 인라인 함수( [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 메시지)와 [Editor\_SetMultiSel](../macro/editor_setmultisel) 인라인 함수( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 메시지)에서 사용됩니다.
 
 ```cpp
 typedef struct _SEL_INFO {
@@ -31,4 +31,4 @@ sizeof( SEL\_INFO )를 지정해야 합니다.
 
 ## 버전
 
-버전 13 이상에서 지원됩니다.
+버전 13 이상에서 지원됩니다. `cbSize` 및 `ptCaret` 필드는 버전 20.2에서 추가되었습니다.

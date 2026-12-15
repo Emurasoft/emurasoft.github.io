@@ -43,7 +43,7 @@ EmEditor は、ツール バーが EE\_TOOLBAR\_OPEN メッセージ ハンド�
 
 以下の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | TIM\_REBAR | hwndRebar パラメーターは有効です。 |
 | TIM\_CLIENT | hwndClient パラメーターは有効です。 |
@@ -65,7 +65,7 @@ EmEditor は、ツール バーが EE\_TOOLBAR\_OPEN メッセージ ハンド�
 
 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) メッセージでは使用されません。EVENT\_TOOLBAR\_CLOSED イベントでは、このフィールドはツールバーが閉じた原因を含みます。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | 0 | ユーザーによって閉じられます。 |
 | CLOSED\_FRAME\_WINDOW | フレーム ウィンドウが閉じられます。 |

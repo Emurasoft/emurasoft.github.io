@@ -54,7 +54,7 @@ typedef struct _TEMP_INFO {
 
 다음 값 중 하나를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | nID가 0이면 임시 텍스트를 엽니다. nID가 0이 아니면 기존 임시 텍스트를 활성화합니다. |
 | TEMP\_INFO\_CLOSE | nID로 지정한 임시 텍스트를 닫습니다. |

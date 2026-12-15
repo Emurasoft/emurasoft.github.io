@@ -16,16 +16,15 @@ typedef struct _QUERY_STRING_INFO {
 
 `cbSize`
 
-以位元組為單位的數據結構大小。把這個成員設為 sizeof( QUERY\_STRING\_INFO )。
+以位元組為單位的資料結構大小。把這個成員設為 sizeof( QUERY\_STRING\_INFO )。
 
 `nCmdID`
 
-指定一個表示要執行的命令 ID 的整數。只能使用下列命令。詳細信息請訪問
+指定一個表示要執行的命令 ID 的整數。只能使用下列命令。詳細資訊請參閱
 **[命令參考](../../cmd/index)**。
 
-|     |     |     |
-| --- | --- | --- |
 | nID | 命令名稱 | 返回值 |
+| --- | --- | --- |
 | 4609 到 4609 + 63 | [**最近文檔清單**](../../cmd/file/file_mru_file1) | 檔案路徑和名稱 |
 | 4864 到 4864 + 63 | [**要插入的最近檔案清單**](../../cmd/insert/file_mru_insert1) | 檔案路徑和名稱 |
 | 4992 到 4992 + 63 | [**最近資料夾清單**](../../cmd/file/file_mru_folder1) | 檔案路徑和名稱 |
@@ -39,19 +38,19 @@ typedef struct _QUERY_STRING_INFO {
 
 指定以下值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | QUERY\_STRING\_LONG\_TITLE | 指定需要該字串的長版本。 |
 | QUERY\_STRING\_SHORT\_TITLE | 指定需要該字串的簡短版本。 |
 
 `cchBuf`
 
-指定以字元為單位的緩沖區大小。
+指定以字元為單位的緩衝區大小。
 
 `pBuf`
 
-指定用於檢索字串的緩沖區。
+指定用於檢索字串的緩衝區。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor Professional Version 20.6 或之後的版本。
+支援 EmEditor Professional Version 20.6 或之後的版本。

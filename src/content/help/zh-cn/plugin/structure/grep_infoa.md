@@ -1,7 +1,7 @@
 # GREP\_INFOA
 
-用于 [Editor\_FindInFilesA 宏](../macro/editor_findinfilesa)，
-[Editor\_ReplaceInFilesA 内联函数](../macro/editor_replaceinfilesa) ( [EE\_FIND\_IN\_FILESA 消息](../message/ee_find_in_filesa)， [EE\_REPLACE\_IN\_FILESA 消息](../message/ee_replace_in_filesa) s) 中。
+用于 [Editor\_FindInFilesA 内联函数](../macro/editor_findinfilesa)，
+[Editor\_ReplaceInFilesA 内联函数](../macro/editor_replaceinfilesa) ( [EE\_FIND\_IN\_FILESA 消息](../message/ee_find_in_filesa)， [EE\_REPLACE\_IN\_FILESA 消息](../message/ee_replace_in_filesa)) 中。
 
 ```cpp
 typedef struct _GREP_INFOA {
@@ -26,7 +26,7 @@ typedef struct _GREP_INFOA {
 
 按文件被打开的方式指定一个代码页。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | CODEPAGE\_ANSI | 标准 ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
@@ -46,9 +46,9 @@ typedef struct _GREP_INFOA {
 
 `nFlags`
 
-指定一个下列值得组合。
+指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 区分大小写。 |
 | FLAG\_FIND\_ESCAPE | 使用转义序列。不能与 FLAG\_FIND\_REG\_EXP 联用。 |

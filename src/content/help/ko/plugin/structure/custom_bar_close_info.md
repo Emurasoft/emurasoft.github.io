@@ -20,7 +20,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 \[in\] 닫히기 직전의 사용자 지정 바 위치입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | 0 | 창의 왼쪽. |
 | 1 | 창의 위쪽. |
@@ -31,7 +31,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 \[out\] 사용자 지정 바가 닫힌 이유입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | 0 | 사용자가 사용자 지정 바를 닫았습니다. |
 | CLOSED\_FRAME\_WINDOW | 프레임 창이 닫히고 있습니다. |

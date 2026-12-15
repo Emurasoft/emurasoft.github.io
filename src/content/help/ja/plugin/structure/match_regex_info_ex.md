@@ -24,7 +24,7 @@ sizeof( MATCH\_REGEX\_INFO\_EX ) を指定します。
 
 次の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大文字と小文字を区別して検索します。 |
 | FLAG\_FIND\_FUZZY | この特別なフラグは、あいまい一致を使用し、正規表現を無効にします。正規表現とあいまい一致と組み合わせることはできません。FLAG\_FIND\_REGEX\_BOOST、FLAG\_FIND\_REGEX\_ONIGMO、FLAG\_FIND\_REGEX\_ONIGMO\_PERL、FLAG\_FIND\_SEPARATE\_CRLF と組み合わせることはできません。 |

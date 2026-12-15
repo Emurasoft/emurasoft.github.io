@@ -23,9 +23,9 @@ Size of this data structure, in bytes. Set this member to sizeof( REG\_SET\_VALU
 
 `dwKey`
 
-Specifies one of the following values to specify a key. EEREG\_CONFIG and EEREG\_EMEDITORPLUGIN require the pszConfig parameter to specify the key.
+Specifies one of the following values to specify a key. EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN, and EEREG\_EMEDITORUSERS require the pszConfig parameter to specify the key.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | EEREG\_COMMON | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Common or eeCommon.ini\\\[Common\] |
 | EEREG\_REGIST | HKEY\_CURRENT\_USER\\Software\\EmSoft\\Regist or eeCommon.ini\\\[Regist\] |
@@ -47,7 +47,7 @@ Specifies the name of the value to be set. If this parameter is NULL and the dwT
 
 Specifies one of the following values to specify the type of data pointed to by the lpData parameter.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | REG\_BINARY | Binary data in any form. |
 | REG\_DWORD | A 32-bit number. |

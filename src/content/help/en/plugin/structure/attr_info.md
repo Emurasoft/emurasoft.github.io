@@ -27,7 +27,7 @@ typedef struct _ATTR_INFO {
 
 \[In\] Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | AI\_NEED\_CONFIG\_SCOPE | Needs the name of the configuration (scope) at the specified position on the active document. |
 | AI\_NEED\_CONFIG\_DOC | Needs the name of the configuration selected for the active document. |
@@ -38,7 +38,7 @@ typedef struct _ATTR_INFO {
 
 \[Out\] This member contains one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | ATTR\_NONE | Normal text. |
 | ATTR\_COMMENT | A comment. |

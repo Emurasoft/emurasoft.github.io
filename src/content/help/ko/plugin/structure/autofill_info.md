@@ -40,7 +40,7 @@ typedef struct _AUTOFILL_INFO {
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FILL\_DEFAULT | 대상 셀을 채울 값을 EmEditor가 결정합니다. |
 | FLAG\_FILL\_COPY | 원본 범위의 값을 대상 범위에 복사하며, 필요하면 반복합니다. |

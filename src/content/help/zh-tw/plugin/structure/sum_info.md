@@ -32,4 +32,4 @@ typedef struct _SUM_INFO
 
 ## 版本
 
-支持 Version 21.5 或之後的版本。
+支援 Version 21.5 或之後的版本。

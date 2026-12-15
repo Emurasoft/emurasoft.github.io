@@ -32,7 +32,7 @@ typedef struct _TEMP_INFO {
 
 `pszIconPath`
 
-指定你想要用作新文档的图标路径以及文件名。
+指定用于新文档的图标的路径以及文件名。
 
 `pszConfig`
 
@@ -54,7 +54,7 @@ typedef struct _TEMP_INFO {
 
 指定下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | 打开一个临时文本如果 nID 为零。激活已存在的临时文本如果 nID 不是零。 |
 | TEMP\_INFO\_CLOSE | 关闭用 nID 指定的临时文本。 |

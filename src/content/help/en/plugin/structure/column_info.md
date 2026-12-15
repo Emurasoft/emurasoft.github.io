@@ -13,20 +13,25 @@ typedef struct _COLUMN_INFO {
 
 `iCol`
 
-Specifies the column to be sorted.
+Specifies the zero-based index of the column to be sorted, or -1 to sort by the whole lines. If SORT\_COLUMNS is specified in the `nFlags` field of the [SORT\_INFO structure](sort_info), this field specifies the zero-based logical line number whose cells are used to sort the columns.
 
 `nFlags`
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | SORT\_ASCEND | Sorts in ascending order. |
 | SORT\_DESCEND | Sorts in descending order. |
 | SORT\_DATE | Sorts date and time. |
+| SORT\_DELETE\_DUPLICATE | Deletes duplicate lines instead of sorting the lines. |
+| SORT\_IPV4 | Sorts IPv4 addresses. |
+| SORT\_IPV6 | Sorts IPv6 addresses. |
 | SORT\_LENGTH | Sorts text by length. |
 | SORT\_NUM | Sorts numbers. |
 | SORT\_OCCURRENCE | Sorts by occurrence. |
+| SORT\_RANDOM | Sorts randomly. |
+| SORT\_REVERSE | Sorts in reverse order. |
 | SORT\_TEXT | Sorts text in alphabetical order. |
 | SORT\_WORDS | Sorts text by the number of words. |
 

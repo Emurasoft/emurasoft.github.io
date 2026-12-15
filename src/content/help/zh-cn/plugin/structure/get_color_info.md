@@ -31,7 +31,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] 该成员包含文本颜色在从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后。该值可以是一个颜色的 RGB 值或下列的值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | DEFAULT\_COLOR | 使用 Windows 系统颜色。 |
 | TRANSPARENT\_COLOR | 颜色是透明的。 |
@@ -40,7 +40,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] 该成员包含背景颜色在从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后。该值可以是一个颜色的 RGB 值或下列的值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | DEFAULT\_COLOR | 使用 Windows 系统颜色。 |
 | TRANSPARENT\_COLOR | 颜色是透明的。 |
@@ -49,7 +49,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] 该成员包含样式在从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后。该值可以是一个颜色的 RGB 值或下列的值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | SMART\_COLOR\_FONT\_NORMAL | 字体为标准。 |
 | SMART\_COLOR\_FONT\_UNDERLINE | 字体带下划线。 |

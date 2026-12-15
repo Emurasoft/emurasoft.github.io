@@ -32,7 +32,7 @@ Specifies the title of the new document.
 
 `pszIconPath`
 
-Specifies the path and file name of the icon that you want to use as a new document.
+Specifies the path and file name of the icon to use for the new document.
 
 `pszConfig`
 
@@ -54,7 +54,7 @@ Specifies the encoding of the file.
 
 Specifies one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | TEMP\_INFO\_OPEN | Opens a temporary text if nID is zero. Activates the existing temporary text if nID is not zero. |
 | TEMP\_INFO\_CLOSE | Closes the temporary text specified by nID. |

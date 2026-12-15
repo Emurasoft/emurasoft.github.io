@@ -28,7 +28,7 @@ sizeof(GREP\_INFO\_EX) を指定します。
 
 開く時に指定するCODEPAGE\_ で始まるコードページを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | CODEPAGE\_ANSI | 標準ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
@@ -50,7 +50,7 @@ sizeof(GREP\_INFO\_EX) を指定します。
 
 次の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大文字と小文字を区別して検索します。 |
 | FLAG\_FIND\_COUNT\_FREQUENCY | 結果より頻出文字列の表を作成します。FLAG\_FIND\_OUTPUT\_DISPLAY と組み合わせて使用します。 |
@@ -77,7 +77,7 @@ sizeof(GREP\_INFO\_EX) を指定します。
 
 さらに、次の値のどれか1つを指定することができます。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | ファイル名と一致した文字列が結果として表示されます。 |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | ファイル名、行番号、一致した文字列が結果として表示されます。 |
@@ -120,7 +120,7 @@ sizeof(GREP\_INFO\_EX) を指定します。
 
 このフィールドには結果の値が格納され、負の値はエラーを示します。エラー値には、以下の値を含みます。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | 数値/IPアドレス範囲の不正なフォーマットが検出されました。 |
 | E\_REGEX\_UNKNOWN | 正規表現エンジンで未知のエラーが発生しました。 |

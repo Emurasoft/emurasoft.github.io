@@ -1,7 +1,7 @@
 # GREP\_INFO\_EX
 
-Used by [Editor\_FindInFiles macro](../macro/editor_findinfiles),
-[Editor\_ReplaceInFiles macro](../macro/editor_replaceinfiles) ( [EE\_FIND\_IN\_FILESW message](../message/ee_find_in_filesw), [EE\_REPLACE\_IN\_FILESW message](../message/ee_replace_in_filesw)).
+Used by [Editor\_FindInFiles inline function](../macro/editor_findinfiles),
+[Editor\_ReplaceInFiles inline function](../macro/editor_replaceinfiles) ( [EE\_FIND\_IN\_FILESW message](../message/ee_find_in_filesw), [EE\_REPLACE\_IN\_FILESW message](../message/ee_replace_in_filesw)).
 
 ```cpp
 typedef struct _GREP_INFO_EX {
@@ -23,13 +23,13 @@ typedef struct _GREP_INFO_EX {
 
 `cbSize`
 
-Specifies size\_of(GREP\_INFO\_EX).
+Specifies sizeof(GREP\_INFO\_EX).
 
 `nCP`
 
 Specifies a code page by which a file is opened.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | CODEPAGE\_ANSI | Normal ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
@@ -41,7 +41,7 @@ Specifies a code page by which a file is opened.
 | CODEPAGE\_EUC | Japanese EUC |
 | CODEPAGE\_AUTO\_SJIS\_JIS | Converts from Japanese Shift JIS and JIS. |
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Converts from Japanese Shift JIS, JIS, and EUC. |
-| Others | All code pages you can used by system. |
+| Others | Any code page available on the system. |
 | CODEPAGE\_DETECT\_UNICODE | Detects Unicode. Can be combined with another value. |
 | CODEPAGE\_DETECT\_UTF8 | Detects UTF-8. Can be combined with another value. |
 | CODEPAGE\_DETECT\_CHARSET | Detects HTML/XML Charset. Can be combined with another value. |
@@ -51,7 +51,7 @@ Specifies a code page by which a file is opened.
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches cases. |
 | FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the results. Must combine with FLAG\_FIND\_OUTPUT\_DISPLAY. |
@@ -78,7 +78,7 @@ Specifies a combination of the following values.
 
 Additionally, you may specify one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | File names and matched strings will be displayed. |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | File names, line numbers and matched strings will be displayed. |
@@ -123,7 +123,7 @@ This field will receive the total number of the occurrences of the matched strin
 
 This field will be filled with the result value where the negative value indicates an error. Error values include the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | An incorrect format of a number/IP address range was detected. |
 | E\_REGEX\_UNKNOWN | An unknown error occurred in the regular expression engine. |

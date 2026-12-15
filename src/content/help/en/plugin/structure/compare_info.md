@@ -22,7 +22,7 @@ Specifies the size of this structure, sizeof( COMPARE\_INFO ).
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | COMPARE\_GENERATE\_REPORT | Generates a report file. A file path must be specified in `pszResultFileName`. |
 | COMPARE\_IGNORE\_CASE | Ignores case. |
@@ -35,7 +35,7 @@ Specifies a combination of the following values.
 | COMPARE\_OPEN\_REPORT | Opens the report file. COMPARE\_GENERATE\_REPORT must also be specified. |
 | COMPARE\_REPORT\_3\_COL | Outputs report in a 3 column format. |
 | COMPARE\_REPORT\_DIFF\_ONLY | Reports non-identical lines only. |
-| COMPARE\_QUALITY\_1 | Fastest method that that searches nearby lines. |
+| COMPARE\_QUALITY\_1 | Fastest method that searches nearby lines. |
 | COMPARE\_QUALITY\_2 | Faster method. |
 | COMPARE\_QUALITY\_3 | Medium speed. |
 | COMPARE\_QUALITY\_4 | More precise method. |

@@ -23,7 +23,7 @@ typedef struct _EXEC_PLUGIN_INFO {
 
 指定一个下列值的组合。PLUGIN\_FLAG\_EXEC\_COMMAND，PLUGIN\_FLAG\_USER\_MSG，和 PLUGIN\_FLAG\_QUERY\_STATUS 必须互斥地指定。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | PLUGIN\_FLAG\_EXEC\_COMMAND | 如同选择插件命令一样运行插件。如果指定该值，那么忽略 wParam 和 lParam 参数。 |
 | PLUGIN\_FLAG\_USER\_MSG | 用 wParam 和 lParam 参数发送消息至插件。 |
@@ -46,7 +46,7 @@ typedef struct _EXEC_PLUGIN_INFO {
 
 接收结果。如果指定了 PLUGIN\_FLAG\_USER\_MSG，这是插件返回的值。如果指定了 PLUGIN\_FLAG\_QUERY\_STATUS，这是下列值的组合。否则为 0。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | STATUS\_ENABLED | 插件命令已启用。 |
 | STATUS\_LATCHED | 插件命令已选中。 |

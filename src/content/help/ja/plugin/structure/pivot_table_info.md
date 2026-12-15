@@ -61,7 +61,7 @@ typedef struct _PIVOT_TABLE_INFO {
 | NORM\_IGNORENONSPACE | 場所を取らない文字を区別しないで並べ替えます。 |
 | NORM\_IGNORESYMBOLS | 記号を無視して並べ替えます。 |
 | NORM\_IGNOREWIDTH | 半角文字と全角文字の違いは無視されます。例えば、「Ｃａｔ」と「cat」は同一とみなされます。全角文字は中国語と日本語の文章で使用されているフォーマットです。 |
-| SORT\_ASCEND | 昇順に並べ替えます。 |
+| SORT\_ASCEND | 昇順に並べ替えます。このフラグが指定されていない場合は、降順に並べ替えます。 |
 | SORT\_BINARY\_COMPARISON | ロケールを無視して、高速にバイナリ比較を行います。 |
 | SORT\_DATE | 日付と時刻で並べ替えます。 |
 | SORT\_DESCEND | 降順に並べ替えます。 |
@@ -84,6 +84,10 @@ typedef struct _PIVOT_TABLE_INFO {
 
 行に適用する並べ替えのためのフラグの組み合わせを指定します。0 の場合、並べ替えは行われません。使用できるフラグは `nSortRow` パラメーターと同じです。
 
+`nDecimalPlaces`
+
+値の小数点以下の桁数を指定します。
+
 `pszLocale`
 
 並べ替えで使用するロケールを指定します。これが空の場合、\[カスタマイズ\] ダイアログ ボックスで \[並べ替え\] ページで指定されているロケールを使用します。
@@ -95,10 +99,6 @@ typedef struct _PIVOT_TABLE_INFO {
 `pszTotalColLabel`
 
 列の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 `nFlags` パラメーターに PIVOT\_FLAG\_TOTAL\_COL が指定されている場合のみ使用されます。
-
-`nDecimalPlaces`
-
-値の小数点以下の桁数を指定します。
 
 ## バージョン
 

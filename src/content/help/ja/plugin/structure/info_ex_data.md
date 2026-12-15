@@ -28,3 +28,7 @@ sizeof( INFO\_EX\_DATA ) を指定します。
 `lParam`
 
 `nCmd` によって意味が異なります。
+
+## バージョン
+
+EmEditor Professional Version 21.8 以上で利用できます。

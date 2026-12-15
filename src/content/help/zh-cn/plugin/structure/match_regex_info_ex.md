@@ -1,6 +1,6 @@
 # MATCH\_REGEX\_INFO\_EX
 
-用于 [Editor\_MatchRegex inline function](../macro/editor_matchregex) ( [EE\_MATCH\_REGEX message](../message/ee_match_regex)) 中。
+用于 [Editor\_MatchRegex 内联函数](../macro/editor_matchregex) ( [EE\_MATCH\_REGEX 消息](../message/ee_match_regex)) 中。
 
 ```cpp
 typedef struct _MATCH_REGEX_INFO_EX {
@@ -24,7 +24,7 @@ typedef struct _MATCH_REGEX_INFO_EX {
 
 \[in\] 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 区分大小写。 |
 | FLAG\_FIND\_FUZZY | 此特殊标志使用模糊匹配，并禁用正则表达式。你不能将模糊匹配与正则表达式结合使用。即不能与 FLAG\_FIND\_REGEX\_BOOST，FLAG\_FIND\_REGEX\_ONIGMO，FLAG\_FIND\_REGEX\_ONIGMO\_PERL，或 FLAG\_FIND\_SEPARATE\_CRLF 合用。 |

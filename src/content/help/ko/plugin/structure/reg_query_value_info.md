@@ -23,9 +23,9 @@ typedef struct _REG_QUERY_VALUE_INFO {
 
 `dwKey`
 
-키를 지정하려면 다음 값 중 하나를 지정합니다. EEREG\_CONFIG 및 EEREG\_EMEDITORPLUGIN은 키를 지정하기 위해 pszConfig 매개 변수가 필요합니다.
+키를 지정하려면 다음 값 중 하나를 지정합니다. EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN 및 EEREG\_EMEDITORUSERS는 키를 지정하기 위해 pszConfig 매개 변수가 필요합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | EEREG\_COMMON | HKEY\_CURRENT\_USER\\Software\\EmSoft\\EmEditor v3\\Common 또는 eeCommon.ini\\\[Common\] |
 | EEREG\_REGIST | HKEY\_CURRENT\_USER\\Software\\EmSoft\\Regist 또는 eeCommon.ini\\\[Regist\] |
@@ -47,7 +47,7 @@ EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN 또는 EEREG\_EMEDITORUSERS를 선택한 �
 
 lpData 매개 변수가 가리키는 데이터의 유형을 지정하려면 다음 값 중 하나를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | REG\_BINARY | 임의 형식의 이진 데이터입니다. |
 | REG\_DWORD | 32비트 숫자입니다. |
@@ -63,7 +63,11 @@ lpData 매개 변수가 가리키는 버퍼의 크기(바이트 단위)를 지�
 
 `dwFlags`
 
-이 매개 변수는 예약되어 있으며 0이어야 합니다.
+0 또는 다음 값을 지정합니다.
+
+| 값 | 의미 |
+| --- | --- |
+| REG\_QUERY\_DEFAULT | 현재 값 대신 기본값을 가져옵니다. 이 값은 `dwKey`가 EEREG\_COMMON이고 `dwType`이 REG\_DWORD인 경우에만 지원됩니다. |
 
 ## 버전
 

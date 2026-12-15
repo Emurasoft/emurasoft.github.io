@@ -24,7 +24,7 @@ sizeof( MATCH\_REGEX\_INFO ) を指定します。
 
 次の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大文字と小文字を区別して検索します。 |
 
@@ -50,4 +50,4 @@ sizeof( MATCH\_REGEX\_INFO ) を指定します。
 
 ## バージョン
 
-Version 6.00 以上で利用できます。
+Version 6.00 以上で利用できます。ただし、 `pszReplace`、 `pszResult`、および `cchResult` フィールドは Version 9.00 で追加されました。

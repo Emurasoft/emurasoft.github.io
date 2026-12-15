@@ -1,6 +1,6 @@
 # GREP\_INFOA
 
-[Editor\_FindInFilesA 매크로](../macro/editor_findinfilesa), [Editor\_ReplaceInFilesA 인라인 함수](../macro/editor_replaceinfilesa)( [EE\_FIND\_IN\_FILESA 메시지](../message/ee_find_in_filesa), [EE\_REPLACE\_IN\_FILESA 메시지](../message/ee_replace_in_filesa))에서 사용됩니다.
+[Editor\_FindInFilesA 인라인 함수](../macro/editor_findinfilesa), [Editor\_ReplaceInFilesA 인라인 함수](../macro/editor_replaceinfilesa)( [EE\_FIND\_IN\_FILESA 메시지](../message/ee_find_in_filesa), [EE\_REPLACE\_IN\_FILESA 메시지](../message/ee_replace_in_filesa))에서 사용됩니다.
 
 ```cpp
 typedef struct _GREP_INFOA {
@@ -19,13 +19,13 @@ typedef struct _GREP_INFOA {
 
 `cbSize`
 
-size of (GREP\_INFOA)를 지정합니다.
+sizeof(GREP\_INFOA)를 지정합니다.
 
 `nCP`
 
 파일을 열 때 사용할 코드 페이지를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | CODEPAGE\_ANSI | 일반 ANSI |
 | CODEPAGE\_UNICODE | 유니코드 리틀 엔디언 |
@@ -47,7 +47,7 @@ size of (GREP\_INFOA)를 지정합니다.
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 대/소문자를 구분합니다. |
 | FLAG\_FIND\_ESCAPE | 이스케이프 시퀀스를 사용합니다. FLAG\_FIND\_REG\_EXP와 함께 사용할 수 없습니다. |

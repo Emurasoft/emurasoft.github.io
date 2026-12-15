@@ -34,14 +34,14 @@ typedef struct _RUN_MACRO_INFO {
 
 次の値のいずれかを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | RUN\_FILE | pszMacroFile パラメーターは有効です。 |
 | RUN\_TEXT | pszText パラメーターは有効です。 |
 
 次の値を組み合わせることができます。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | MACRO\_SYNC\_ONLY | マクロを同期実行します。 |
 
@@ -49,7 +49,7 @@ typedef struct _RUN_MACRO_INFO {
 
 次の値のいずれかを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | MACRO\_LANG\_JSCRIPT | マクロは JScript です。 |
 | MACRO\_LANG\_V8 | マクロは V8 です。 |

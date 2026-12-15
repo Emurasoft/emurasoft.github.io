@@ -2,7 +2,7 @@
 
 用於
 [Editor\_GetMultiSel](../macro/editor_getmultisel)
-內嵌函式 ( [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) 消息) 以及 [Editor\_SetMultiSel](../macro/editor_setmultisel) 內嵌函式 ( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 消息)。
+內嵌函式 ( [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 消息) 以及 [Editor\_SetMultiSel](../macro/editor_setmultisel) 內嵌函式 ( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 消息)。
 
 ```cpp
 typedef struct _SEL_INFO {
@@ -31,6 +31,6 @@ typedef struct _SEL_INFO {
 
 指定所選內容的游標位置。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 13 或之後的版本。
+支援 EmEditor 13 或之後的版本。`cbSize` 和 `ptCaret` 欄位是在 EmEditor 20.2 中新增的。

@@ -46,7 +46,7 @@ Must be sizeof(LOAD\_FILE\_INFO\_EX), or sizeof(LOAD\_FILE\_INFO\_EX\_V2) to use
 
 Specifies a code page by which a file is opened.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | CODEPAGE\_CONFIG | Uses file encodings specified in the configuration associated with the opened file. |
 | CODEPAGE\_ANSI | Normal ANSI |
@@ -81,7 +81,7 @@ If TRUE, UTF-8 will be detected.
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | LFI\_ALLOW\_ASYNC\_OPEN | Allows a file to be opened asynchronously. |
 | LFI\_ALLOW\_NEW\_WINDOW | Opens a file in a new window. |

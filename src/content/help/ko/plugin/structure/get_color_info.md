@@ -31,7 +31,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] [EE\_GET\_COLOR](../message/ee_get_color) 메시지에서 반환된 후 이 멤버에는 텍스트 색이 들어 있습니다. 값은 색의 RGB 값이거나 다음 값 중 하나일 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | DEFAULT\_COLOR | Windows 시스템 색이 사용됩니다. |
 | TRANSPARENT\_COLOR | 색이 투명합니다. |
@@ -40,7 +40,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] [EE\_GET\_COLOR](../message/ee_get_color) 메시지에서 반환된 후 이 멤버에는 배경색이 들어 있습니다. 값은 색의 RGB 값이거나 다음 값 중 하나일 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | DEFAULT\_COLOR | Windows 시스템 색이 사용됩니다. |
 | TRANSPARENT\_COLOR | 색이 투명합니다. |
@@ -49,7 +49,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] [EE\_GET\_COLOR](../message/ee_get_color) 메시지에서 반환된 후 이 멤버에는 스타일이 들어 있습니다. 값은 다음 값 중 하나입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | SMART\_COLOR\_FONT\_NORMAL | 글꼴이 보통입니다. |
 | SMART\_COLOR\_FONT\_UNDERLINE | 글꼴에 밑줄이 있습니다. |

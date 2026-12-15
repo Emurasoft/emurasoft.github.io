@@ -13,19 +13,19 @@ typedef struct _CLIP_INFO {
 } CLIP_INFO;
 ```
 
-## 構成
+## 成員
 
 `cbSize`
 
-以位元為單位的數據結構大小。在發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 消息之前，把這個成員設為sizeof( CLIP\_INFO )。
+以位元組為單位的資料結構大小。在發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 消息之前，把這個成員設為sizeof( CLIP\_INFO )。
 
 `pszBuf`
 
-指定接收文字的緩沖區，或要插入的文字。
+指定接收文字的緩衝區，或要插入的文字。
 
 `cchBuf`
 
-指定以字元為單位的緩沖區大小，包括終止空字元。
+指定以字元為單位的緩衝區大小，包括終止空字元。
 
 `iPos`
 
@@ -35,7 +35,7 @@ typedef struct _CLIP_INFO {
 
 指定下列值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | CI\_GET\_CLIP | 在剪貼簿歷史記錄中的指定位置處檢索文字。 |
 | CI\_INSERT\_CLIP | 在剪貼簿歷史記錄中的指定位置處插入文字。 |
@@ -51,7 +51,7 @@ typedef struct _CLIP_INFO {
 
 當 nAction 是 CI\_INSERT\_CLIP 或 CI\_REMOVE\_CLIP 時，這個值指定要被插入或刪除的剪貼簿格式。當 nAction 是 CI\_GET\_CLIP 或 CI\_GET\_CLIP\_TYPE 時，這個值被實際的剪貼簿格式所填充。當 nAction 是 CI\_MOVE\_CLIP 時，這個值則是目標位置。不然的話，除了下面列出的旗標之外，這個值一定是零。如果需要格式，它會是下列值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 剪貼簿格式是標準文字。 |
 | SEL\_TYPE\_LINE | 剪貼簿格式是文字行。 |
@@ -60,11 +60,11 @@ typedef struct _CLIP_INFO {
 
 下列值可以與這個欄位組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 防止目前的真正的剪貼簿上的內容被剪貼簿歷史記錄所取代。 |
 | CI\_FLAG\_HTML | 當 nAction 是 CI\_GET\_CLIP 時，檢索 HTML 文字而不是純文字；當 nAction 是 CI\_CLIP\_AVAILABLE 時，檢查 HTML 文字。 |
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 9.00 或之後的版本。
+支援 EmEditor 9.00 或之後的版本。

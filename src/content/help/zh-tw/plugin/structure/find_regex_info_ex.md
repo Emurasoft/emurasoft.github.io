@@ -21,21 +21,21 @@ typedef struct _FIND_REGEX_INFO_EX {
 } FIND_REGEX_INFO_EX;
 ```
 
-## 構成
+## 成員
 
 `cbSize`
 
-\[in\] 以字節為單位的數據結構大小。在發送 EE\_FIND\_REGEX 消息之前，把這個構成設為 sizeof( FIND\_REGEX\_INFO\_EX )。
+\[in\] 以位元組為單位的資料結構大小。在發送 EE\_FIND\_REGEX 消息之前，把這個成員設為 sizeof( FIND\_REGEX\_INFO\_EX )。
 
 `nFlags`
 
 \[in\] 指定一個下列值的組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 區分大小寫。 |
-| FLAG\_FIND\_FUZZY | 此特殊旗標使用模糊比對，並停用規則運算式。你不能將模糊比對與規則運算式結合使用。不能與 FLAG\_FIND\_REGEX\_BOOST，FLAG\_FIND\_REGEX\_ONIGMO，FLAG\_FIND\_REGEX\_ONIGMO\_PERL，或 FLAG\_FIND\_SEPARATE\_CRLF 合用。 |
-| FLAG\_FIND\_ONLY\_WORD | 僅搜索單字。 |
+| FLAG\_FIND\_FUZZY | 此特殊旗標使用模糊比對，並停用規則運算式。您不能將模糊比對與規則運算式結合使用。不能與 FLAG\_FIND\_REGEX\_BOOST，FLAG\_FIND\_REGEX\_ONIGMO，FLAG\_FIND\_REGEX\_ONIGMO\_PERL，或 FLAG\_FIND\_SEPARATE\_CRLF 合用。 |
+| FLAG\_FIND\_ONLY\_WORD | 僅搜尋單字。 |
 | FLAG\_FIND\_REGEX\_BOOST | 把 Boost.Regex 作為規則運算式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 把 Onigmo 作為規則運算式引擎，Ruby 語法。 |
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |
@@ -43,31 +43,31 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `pszRegex`
 
-\[in\] 指定要搜索的規則運算式。
+\[in\] 指定要搜尋的規則運算式。
 
 `pszText`
 
-\[in\] 指定要搜索的字串。
+\[in\] 指定要搜尋的字串。
 
 `ppszStart`
 
-\[out\] 指針位于與規則運算式符合的字串的開始處。
+\[out\] 指標位於與規則運算式符合的字串的開始處。如果指定了 FLAG\_FIND\_FUZZY，則不會設定此指標。
 
 `ppszEnd`
 
-\[out\] 指針位于與規則運算式符合的字串的結尾處。
+\[out\] 指標位於與規則運算式符合的字串的結尾處。如果指定了 FLAG\_FIND\_FUZZY，則不會設定此指標。
 
 `ppszNext`
 
-\[out\] 如果必要的話，指針位于下一個規則運算式搜索應當發生的位置。
+\[out\] 如果必要的話，指標位於下一個規則運算式搜尋應當發生的位置。
 
 `pszReplace`
 
-\[in\] 指定一個取代表達式。
+\[in\] 指定一個取代運算式。
 
 `pszResult`
 
-\[out\] 指定一個指針指向要接收被取代的字串的緩衝區。
+\[out\] 指定一個指標指向要接收被取代的字串的緩衝區。
 
 `cchResult`
 
@@ -75,7 +75,7 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `pszStartAt`
 
-\[in\] 指定搜索開始的起始位置。如果這個值是 NULL，搜索從字串起始處開始 (pszText)。
+\[in\] 指定搜尋開始的起始位置。如果這個值是 NULL，搜尋從字串起始處開始 (pszText)。
 
 `nBackRefResult`
 
@@ -83,7 +83,7 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `nBackRefBuf`
 
-\[in\] 這個欄位應該是 MAX\_BACK\_REF 如果你想要接收反向參考，或 0 如果你不需要接收反向參考。
+\[in\] 這個欄位應該是 MAX\_BACK\_REF 如果您想要接收反向參考，或 0 如果您不需要接收反向參考。
 
 `BackRef`
 
@@ -100,4 +100,4 @@ typedef struct _BACK_REF {
 
 ## 版本
 
-支持 Version 15.7 或之後的版本。
+支援 Version 15.7 或之後的版本。

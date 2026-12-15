@@ -34,14 +34,14 @@ Specifies a macro text on memory that you want to run.
 
 Specifies one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | RUN\_FILE | pszMacroFile parameter is valid. |
 | RUN\_TEXT | pszText parameter is valid. |
 
 The following value can be combined.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | MACRO\_SYNC\_ONLY | Executes the macro synchronously. |
 
@@ -49,7 +49,7 @@ The following value can be combined.
 
 Specifies one of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | MACRO\_LANG\_JSCRIPT | The macro is JScript. |
 | MACRO\_LANG\_V8 | The macro is V8. |

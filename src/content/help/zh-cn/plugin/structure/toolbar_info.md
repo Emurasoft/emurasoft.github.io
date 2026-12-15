@@ -43,7 +43,7 @@ EmEditor 存储处理到 rebar 窗口中当在 EE\_TOOLBAR\_OPEN 消息处理器
 
 指定下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | TIM\_REBAR | hwndRebar 参数有效。 |
 | TIM\_CLIENT | hwndClient 参数有效。 |
@@ -65,7 +65,7 @@ EmEditor 存储处理到 rebar 窗口中当在 EE\_TOOLBAR\_OPEN 消息处理器
 
 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息不使用此字段。在 EVENT\_TOOLBAR\_CLOSED 事件中，此字段包含工具栏被关闭的原因。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | 0 | 工具栏被用户关闭。 |
 | CLOSED\_FRAME\_WINDOW | 框架窗口被关闭。 |

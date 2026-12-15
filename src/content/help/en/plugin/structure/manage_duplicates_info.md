@@ -1,6 +1,6 @@
 # MANAGE\_DUPLICATES\_INFO
 
-Used by [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) messages.
+Used by [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) message.
 
 ```cpp
 typedef struct _MANAGE_DUPLICATES_INFO {

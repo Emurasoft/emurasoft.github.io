@@ -27,7 +27,7 @@ typedef struct _FIND_REGEX_INFO {
 
 \[in\] Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches cases. |
 | FLAG\_FIND\_ONLY\_WORD | Searches only words. |
@@ -66,4 +66,4 @@ typedef struct _FIND_REGEX_INFO {
 
 ## Version
 
-Supported on Version 6.00 or later. However, the `pszReplace`, `pszResult`, and `cchResult` parameters were added on Version 9.00.
+Supported on Version 6.00 or later. However, the `pszReplace`, `pszResult`, and `cchResult` fields were added in Version 9.00.

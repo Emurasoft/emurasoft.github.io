@@ -26,7 +26,7 @@ typedef struct _FILTER_INFO_EX {
 
 次の値を組み合わせて指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_FIND\_BOOKMARKED\_ONLY | ブックマークが設定された行のみ一致します。このフラグは FLAG\_FIND\_UNBOOKMARKED\_ONLY と一緒に指定することはできません。 |
 | FLAG\_FIND\_CASE | 大文字と小文字を区別して検索します。 |
@@ -81,3 +81,7 @@ typedef struct _FILTER_INFO_EX {
 `nVisibleLinesBelow`
 
 一致した行の下に表示する追加の行数を指定します。-1 を指定すると以前に使用されていた値を使用します。
+
+## バージョン
+
+EmEditor Professional Version 16.0 以上で利用できます。

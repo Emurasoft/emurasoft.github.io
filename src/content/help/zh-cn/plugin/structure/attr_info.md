@@ -27,7 +27,7 @@ typedef struct _ATTR_INFO {
 
 \[In\] 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | AI\_NEED\_CONFIG\_SCOPE | 需要配置名称（范围）在活动文档上的指定位置处。 |
 | AI\_NEED\_CONFIG\_DOC | 需要为活动文档选取的配置名称。 |
@@ -38,7 +38,7 @@ typedef struct _ATTR_INFO {
 
 \[Out\] 该成员包含下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | ATTR\_NONE | 标准文本。 |
 | ATTR\_COMMENT | 一个注释。 |

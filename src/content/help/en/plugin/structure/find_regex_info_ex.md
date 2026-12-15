@@ -31,7 +31,7 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 \[in\] Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches cases. |
 | FLAG\_FIND\_FUZZY | This special flag uses fuzzy matching, and disables regular expressions. You cannot combine fuzzy matching with regular expressions. Cannot be combined with FLAG\_FIND\_REGEX\_BOOST, FLAG\_FIND\_REGEX\_ONIGMO, FLAG\_FIND\_REGEX\_ONIGMO\_PERL, or FLAG\_FIND\_SEPARATE\_CRLF. |
@@ -51,11 +51,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `ppszStart`
 
-\[out\] The pointer at the beginning of the string where the regular expression matches.
+\[out\] The pointer at the beginning of the string where the regular expression matches. If FLAG\_FIND\_FUZZY is specified, this pointer is not set.
 
 `ppszEnd`
 
-\[out\] The pointer at the end of the string where the regular expression matches.
+\[out\] The pointer at the end of the string where the regular expression matches. If FLAG\_FIND\_FUZZY is specified, this pointer is not set.
 
 `ppszNext`
 

@@ -36,6 +36,7 @@ Specifies the number of FIND\_REPLACE\_INFO structures specified in `lParam`.
 | FLAG\_FIND\_EMBEDDED\_NL | Matches embedded newlines in CSV documents and does not match other newlines. |
 | FLAG\_FIND\_EOL | The regular expression ‘$’ can match the end of the selection. |
 | FLAG\_FIND\_EXTRACT | Extracts matched lines to a new document. |
+| FLAG\_FIND\_FUZZY | Uses fuzzy matching. |
 | FLAG\_FIND\_LOOKAROUND | Looks around during selection only regular-expression searches. |
 | FLAG\_FIND\_MULTI | Performs **Bulk Find/Replace All**. If this is not specified, performs **Batch Find/Replace All**. |
 | FLAG\_FIND\_NEXT | Searches the string downward from the cursor position. If this flag is not set, searches the string upward. |

@@ -22,9 +22,9 @@ typedef struct _MATCH_REGEX_INFO {
 
 `nFlags`
 
-\[in\] 指定一个下列值得组合。
+\[in\] 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 区分大小写。 |
 
@@ -50,4 +50,4 @@ typedef struct _MATCH_REGEX_INFO {
 
 ## 版本
 
-支持 EmEditor 6.00 或之后的版本。
+支持 EmEditor 6.00 或之后的版本。但是， `pszReplace`、 `pszResult` 以及 `cchResult` 字段是在 EmEditor 9.00 中添加的。

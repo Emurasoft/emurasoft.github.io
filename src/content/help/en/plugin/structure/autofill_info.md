@@ -40,7 +40,7 @@ Specifies the ending position of the destination cells.
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | FLAG\_FILL\_DEFAULT | EmEditor determines the values to fill the destination cells. |
 | FLAG\_FILL\_COPY | Copies the values from the source range to the target range, repeating if necessary. |
@@ -52,7 +52,7 @@ Specifies a combination of the following values.
 
 `nIncrement`
 
-Specifies the number of increment for a series if only one cell is specified for the source range and if **FLAG\_FILL\_SERIES** is specified for the `dwFlags` member.
+Specifies the increment for a series if only one cell is specified for the source range and if **FLAG\_FILL\_SERIES** is specified for the `dwFlags` member.
 
 ## Version
 

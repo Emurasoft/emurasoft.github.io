@@ -27,14 +27,14 @@ typedef struct _JOIN_INFO {
 
 從如下值中指定一個組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | JOIN\_FLAG\_UNIQUE\_KEY\_1 | 第一個文檔中指定的索引鍵資料欄包含一個唯一索引鍵。 |
 | JOIN\_FLAG\_UNIQUE\_KEY\_2 | 第二個文檔中指定的索引鍵資料欄包含一個唯一索引鍵。 |
 | JOIN\_FLAG\_INCLUDE\_ALL\_1 | 第一個文檔中的所有資料列都會被包括在輸出中。輸出文檔將包含空的資料格如果第一個文檔中的行沒有符合的結果。 |
-| JOIN\_FLAG\_INCLUDE\_ALL\_2 | 第一個文檔中的所有資料列都會被包括在輸出中。輸出文檔將包含空的資料格如果第一個文檔中的行沒有符合的結果。 |
+| JOIN\_FLAG\_INCLUDE\_ALL\_2 | 第二個文檔中的所有資料列都會被包括在輸出中。輸出文檔將包含空的資料格如果第二個文檔中的行沒有符合的結果。 |
 | JOIN\_FLAG\_MATCH\_CASE | 大小寫符合。 |
-| JOIN\_FLAG\_SIMPLE\_JOIN | 合併兩個文檔而不比較索引鍵。如果指定了此標志，則會忽略 `pszColumn1` 和 `pszColumn2` 參數。 |
+| JOIN\_FLAG\_SIMPLE\_JOIN | 合併兩個文檔而不比較索引鍵。如果指定了此旗標，則會忽略 `pszColumn1` 和 `pszColumn2` 參數。 |
 | JOIN\_FLAG\_IGNORE\_HEADINGS\_1 | 忽略第一個文檔中的標題，以便將第一個文檔中的標題保留在合併的文檔中。 |
 | JOIN\_FLAG\_IGNORE\_HEADINGS\_2 | 忽略第二個文檔中的標題。 |
 | JOIN\_FLAG\_CONTAIN | Key1 包含 Key2。 |
@@ -47,7 +47,7 @@ typedef struct _JOIN_INFO {
 
 `pszDocument1`
 
-指定字串來識別第一個文檔。這個值可以是檔案名，檔案名以及路徑，或一個冒號 (:) 后跟目前的群組中指定文檔的索引號。例如，"filename.csv"，"C:\\data\\filename.csv" (如果是 JavaScript，"C:\\\data\\\filename.csv")，或 ":2"。
+指定字串來識別第一個文檔。這個值可以是檔案名，檔案名以及路徑，或一個冒號 (:) 後跟目前的群組中指定文檔的索引號。例如，"filename.csv"，"C:\\data\\filename.csv" (如果是 JavaScript，"C:\\\data\\\filename.csv")，或 ":2"。
 
 `pszDocument2`
 
@@ -55,7 +55,7 @@ typedef struct _JOIN_INFO {
 
 `pszColumn1`
 
-指定字串來識別第一個文檔的索引鍵資料欄。這個值可以是指定欄的第一行或一個冒號 (:) 后跟指定欄的索引號。例如，"first\_name" 或 ":5"。
+指定字串來識別第一個文檔的索引鍵資料欄。這個值可以是指定欄的第一行或一個冒號 (:) 後跟指定欄的索引號。例如，"first\_name" 或 ":5"。
 
 `pszColumn2`
 
@@ -67,7 +67,7 @@ typedef struct _JOIN_INFO {
 
 `iDocument3`
 
-這個欄位將充滿輸出文檔的索引，當函數返回時。
+這個欄位將充滿輸出文檔的索引，當函式返回時。
 
 `nLimit`
 
@@ -79,4 +79,4 @@ typedef struct _JOIN_INFO {
 
 ## 版本
 
-支持 EmEditor 14.8 或之後的版本。
+支援 EmEditor 14.8 或之後的版本。

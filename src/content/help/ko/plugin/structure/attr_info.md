@@ -27,7 +27,7 @@ typedef struct _ATTR_INFO {
 
 \[In\] 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | AI\_NEED\_CONFIG\_SCOPE | 활성 문서의 지정한 위치에 있는 구성(범위)의 이름이 필요합니다. |
 | AI\_NEED\_CONFIG\_DOC | 활성 문서에 선택된 구성의 이름이 필요합니다. |
@@ -38,7 +38,7 @@ typedef struct _ATTR_INFO {
 
 \[Out\] 이 멤버에는 다음 값 중 하나가 들어 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | ATTR\_NONE | 일반 텍스트. |
 | ATTR\_COMMENT | 주석. |

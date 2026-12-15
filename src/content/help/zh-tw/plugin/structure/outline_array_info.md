@@ -34,8 +34,8 @@ typedef struct _OUTLINE_ARRAY_INFO {
 
 `pLevelData`
 
-指定一個決定大綱級別的位元數組。
+指定一個決定大綱級別的位元組陣列。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 13 或之後的版本。
+支援 EmEditor 13 或之後的版本。

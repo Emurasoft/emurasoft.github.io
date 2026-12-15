@@ -34,14 +34,14 @@ typedef struct _RUN_MACRO_INFO {
 
 指定下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | RUN\_FILE | pszMacroFile 参数有效。 |
 | RUN\_TEXT | pszText 参数有效。 |
 
 可以组合下列值。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | MACRO\_SYNC\_ONLY | 同步执行宏。 |
 
@@ -49,7 +49,7 @@ typedef struct _RUN_MACRO_INFO {
 
 指定下列值之一。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | MACRO\_LANG\_JSCRIPT | 该宏是 JScript。 |
 | MACRO\_LANG\_V8 | 该宏是 V8。 |

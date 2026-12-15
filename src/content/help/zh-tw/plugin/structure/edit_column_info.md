@@ -23,12 +23,12 @@ typedef struct _EDIT_COLUMN_INFO {
 
 `nFlags`
 
-你可以指定以下值之一。
+您可以指定以下值之一。
 
 | 值 | 含義 |
 | --- | --- |
 | COLUMN\_MOVE | 把從 `iColumn1` 到 `iColumn2` 的欄移動到 `iColumnTo` 的欄之前。 |
-| COLUMN\_COPY | 把從 `iColumn1` 到 `iColumn2` 的欄復制到 `iColumnTo` 的欄之前。 |
+| COLUMN\_COPY | 把從 `iColumn1` 到 `iColumn2` 的欄複製到 `iColumnTo` 的欄之前。 |
 | COLUMN\_CONCAT | 連接從 `iColumn1` 到 `iColumn2` 的欄，可以選擇使用 `pszInsert` 作為分隔符號。 |
 | COLUMN\_COALESCE | 用第一個非空置把從 `iColumn1` 到 `iColumn2` 的欄合併為一欄。 |
 | COLUMN\_DELETE | 刪除從 `iColumn1` 到 `iColumn2` 的欄。 |
@@ -41,7 +41,7 @@ typedef struct _EDIT_COLUMN_INFO {
 
 `iColumn2`
 
-指定要應用此消息的最后一欄的索引 (從 1 開始)。
+指定要應用此消息的最後一欄的索引 (從 1 開始)。
 
 `iColumnTo`
 
@@ -53,7 +53,7 @@ typedef struct _EDIT_COLUMN_INFO {
 
 `nCombineFlags`
 
-您可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他標志結合以指定排序行為。 必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。只有在 `nFlags` 欄位中指定了 COLUMN\_CONCAT 時，才使用此欄位。
+您可以指定以下值的組合。必須指定 SORT\_ENABLED 對字串進行排序，並與其他旗標結合以指定排序行為。 必須指定 SORT\_DELETE\_DUPLICATE 才能刪除重複的字串。只有在 `nFlags` 欄位中指定了 COLUMN\_CONCAT 時，才使用此欄位。
 
 | 值 | 含義 |
 | --- | --- |
@@ -63,7 +63,7 @@ typedef struct _EDIT_COLUMN_INFO {
 | NORM\_IGNORESYMBOLS | 忽略符號。 |
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差異。 |
 | SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
-| SORT\_BINARY\_COMPARISON | 用忽略地區設定信息的快速二進位排序算法進行排序。 |
+| SORT\_BINARY\_COMPARISON | 用忽略地區設定資訊的快速二進位排序算法進行排序。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DELETE\_DUPLICATE | 刪除重複的字串。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也按數字大小進行排序。 |
@@ -90,4 +90,4 @@ typedef struct _EDIT_COLUMN_INFO {
 
 ## 版本
 
-支持 EmEditor Professional 19.7 或之後的版本。
+支援 EmEditor Professional 19.7 或之後的版本。

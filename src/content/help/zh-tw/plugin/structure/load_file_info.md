@@ -20,7 +20,7 @@ typedef struct _LOAD_FILE_INFO_EX {
 } LOAD_FILE_INFO_EX;
 ```
 
-[EE\_LOAD\_FILEA](../message/ee_load_filea) 和 [EE\_LOAD\_FILEW](../message/ee_load_filew) 消息也接受 LOAD\_FILE\_INFO\_EX\_V2 結構，它增加了初始的光標位置。
+[EE\_LOAD\_FILEA](../message/ee_load_filea) 和 [EE\_LOAD\_FILEW](../message/ee_load_filew) 消息也接受 LOAD\_FILE\_INFO\_EX\_V2 結構，它增加了初始的游標位置。
 
 ```cpp
 typedef struct _LOAD_FILE_INFO_EX_V2 {
@@ -44,11 +44,11 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 
 `nCP`
 
-按檔案被打開的方式指定一個代碼頁。
+按檔案被打開的方式指定一個字碼頁。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
-| CODEPAGE\_CONFIG | 使用與打開的檔案相關聯的配置中指定的檔案編碼。 |
+| CODEPAGE\_CONFIG | 使用與打開的檔案相關聯的組態中指定的檔案編碼。 |
 | CODEPAGE\_ANSI | 標準 ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
 | CODEPAGE\_UNICODE\_BIGENDIAN | Unicode big endian |
@@ -59,7 +59,7 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 | CODEPAGE\_EUC | 日文 EUC |
 | CODEPAGE\_AUTO\_SJIS\_JIS | 從日文 Shift JIS 和 JIS 轉換。 |
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 從日文 Shift JIS、JIS、EUC 轉換。 |
-| Others | 您能通過系統使用的所有代碼頁。 |
+| Others | 系統上可用的任何字碼頁。 |
 
 `bDetectUnicode`
 
@@ -67,7 +67,7 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 
 `bDetectAll`
 
-如果 TRUE，所有代碼頁會被偵測。
+如果 TRUE，所有字碼頁會被偵測。
 
 `bDetectCharset`
 
@@ -81,7 +81,7 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 
 從如下值中指定一個組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | LFI\_ALLOW\_ASYNC\_OPEN | 允許異步打開一個檔案。 |
 | LFI\_ALLOW\_NEW\_WINDOW | 在新視窗中打開一個檔案。 |
@@ -91,8 +91,8 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 
 `xCursor`
 
-僅限 LOAD\_FILE\_INFO\_EX\_V2。以邏輯坐標指定打開檔案後放置光標的欄 (從 0 開始)。如果 `xCursor` 和 `yCursor` 都指定 INT\_MIN，則保持預設的光標位置。
+僅限 LOAD\_FILE\_INFO\_EX\_V2。以邏輯坐標指定打開檔案後放置游標的欄 (從 0 開始)。如果 `xCursor` 和 `yCursor` 都指定 INT\_MIN，則保持預設的游標位置。
 
 `yCursor`
 
-僅限 LOAD\_FILE\_INFO\_EX\_V2。以邏輯坐標指定打開檔案後放置光標的行 (從 0 開始)。
+僅限 LOAD\_FILE\_INFO\_EX\_V2。以邏輯坐標指定打開檔案後放置游標的行 (從 0 開始)。

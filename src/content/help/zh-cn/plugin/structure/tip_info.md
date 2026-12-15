@@ -34,7 +34,7 @@ typedef struct _TIP_INFO {
 
 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | SHOW\_TIP\_ACTIVE\_STRING | 在鼠标悬停的活动字符串处显示工具提示。 |
 | SHOW\_TIP\_CURRENT\_CARET | 在插入符号位置显示工具提示。 |

@@ -21,7 +21,7 @@ typedef struct _BATCH_GREP_INFO {
 
 `cbSize`
 
-size\_of(BATCH\_GREP\_INFO)를 지정합니다.
+sizeof(BATCH\_GREP\_INFO)를 지정합니다.
 
 `nBatchCount`
 
@@ -31,9 +31,10 @@ size\_of(BATCH\_GREP\_INFO)를 지정합니다.
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_COUNT\_FREQUENCY | 결과에서 자주 나오는 문자열의 표를 만듭니다. FLAG\_FIND\_OUTPUT\_DISPLAY와 함께 사용해야 합니다. |
+| FLAG\_FIND\_IGNORE\_BINARY | 이진 파일을 무시합니다. |
 | FLAG\_FIND\_IGNORE\_FILES | `pszFilesToIgnore`로 지정한 파일 또는 폴더를 무시합니다. |
 | FLAG\_FIND\_RECURSIVE | 지정한 경로의 하위 폴더에서도 검색합니다. |
 | FLAG\_FIND\_REGEX\_BOOST | 정규식 엔진으로 Boost.Regex를 사용합니다. |
@@ -44,18 +45,20 @@ size\_of(BATCH\_GREP\_INFO)를 지정합니다.
 | FLAG\_FIND\_OUTPUT | 파일 내 찾기 결과를 출력 모음에 목록으로 표시합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OPEN\_FILTER와 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 파일 이름에 인코딩 이름을 덧붙입니다. |
 | FLAG\_FIND\_SEPARATE\_CRLF | CR과 LF를 별도로 취급합니다. |
+| FLAG\_FIND\_SHOW\_IGNORED | 무시된 파일을 결과에 표시합니다. |
 | FLAG\_REPLACE\_BACKUP | 백업을 저장합니다. FLAG\_REPLACE\_KEEP\_OPEN과 함께 사용할 수 없습니다. |
 | FLAG\_REPLACE\_KEEP\_OPEN | 수정한 파일을 열어 둡니다. FLAG\_REPLACE\_BACKUP과 함께 사용할 수 없습니다. |
 
 또한 다음 값 중 하나를 지정할 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | 파일 이름과 일치하는 문자열이 표시됩니다. |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 파일 이름, 줄 번호 및 일치하는 문자열이 표시됩니다. |
 | FLAG\_FIND\_FILENAMES\_ONLY | 파일 이름만 표시되며, 검색한 문자열이 포함된 줄 전체는 결과로 표시되지 않습니다. |
 | FLAG\_FIND\_LINE\_ONLY | 검색한 문자열이 포함된 줄 전체만 결과로 표시됩니다. |
 | FLAG\_FIND\_MATCHED\_ONLY | 일치하는 문자열만 결과로 표시됩니다. |
+| FLAG\_FIND\_TRUNCATE | 파일 이름, 줄 번호 및 일치하는 줄이 표시됩니다. 긴 줄은 잘립니다. |
 
 `nTotalCount`
 
@@ -77,7 +80,7 @@ size\_of(BATCH\_GREP\_INFO)를 지정합니다.
 
 파일을 열 때 사용할 코드 페이지를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | CODEPAGE\_ANSI | 일반 ANSI |
 | CODEPAGE\_UNICODE | 유니코드 리틀 엔디언 |
@@ -103,7 +106,7 @@ size\_of(BATCH\_GREP\_INFO)를 지정합니다.
 
 이 필드에는 결과 값이 채워지며, 음수 값은 오류를 나타냅니다. 오류 값에는 다음 값이 포함됩니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | 숫자/IP 주소 범위의 형식이 잘못되었습니다. |
 | E\_REGEX\_UNKNOWN | 정규식 엔진에서 알 수 없는 오류가 발생했습니다. |

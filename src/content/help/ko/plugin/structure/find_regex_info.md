@@ -27,7 +27,7 @@ typedef struct _FIND_REGEX_INFO {
 
 \[in\] 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 대/소문자를 구분합니다. |
 | FLAG\_FIND\_ONLY\_WORD | 단어 단위로만 검색합니다. |
@@ -66,4 +66,4 @@ typedef struct _FIND_REGEX_INFO {
 
 ## 버전
 
-버전 6.00 이상에서 지원됩니다. 단, `pszReplace`, `pszResult`, `cchResult` 매개 변수는 버전 9.00에서 추가되었습니다.
+버전 6.00 이상에서 지원됩니다. 단, `pszReplace`, `pszResult`, `cchResult` 필드는 버전 9.00에서 추가되었습니다.

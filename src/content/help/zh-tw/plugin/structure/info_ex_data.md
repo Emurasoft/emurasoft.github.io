@@ -23,7 +23,7 @@ typedef struct _INFO_EX_DATA {
 
 `hDoc`
 
-指定目標文件的控點。如果指定 NULL，則目前使用中的文件將成為目標。根據 `nCmd`，也有可能不使用該欄位。
+指定目標文檔的控制代碼。如果指定 NULL，則目前使用中的文檔將成為目標。根據 `nCmd`，也有可能不使用該欄位。
 
 `lParam`
 
@@ -31,4 +31,4 @@ typedef struct _INFO_EX_DATA {
 
 ## 版本
 
-支持 EmEditor Professional v21.8 或之後的版本。
+支援 EmEditor Professional v21.8 或之後的版本。

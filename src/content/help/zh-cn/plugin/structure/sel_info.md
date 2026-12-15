@@ -2,7 +2,7 @@
 
 用于
 [Editor\_GetMultiSel](../macro/editor_getmultisel)
-内联函数 ( [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) 消息) 和 [Editor\_SetMultiSel](../macro/editor_setmultisel) 内联函数 ( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 消息)。
+内联函数 ( [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 消息) 和 [Editor\_SetMultiSel](../macro/editor_setmultisel) 内联函数 ( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 消息)。
 
 ```cpp
 typedef struct _SEL_INFO {
@@ -33,4 +33,4 @@ typedef struct _SEL_INFO {
 
 ## 支持版本
 
-支持 EmEditor 13 或之后的版本。
+支持 EmEditor 13 或之后的版本。`cbSize` 和 `ptCaret` 字段是在 EmEditor 20.2 中添加的。

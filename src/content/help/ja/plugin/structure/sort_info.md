@@ -57,6 +57,8 @@ typedef struct _SORT_INFO {
 | SORT\_UNQUOTE\_CELLS | CSV 文書で引用符を取り除いた文字列で比較します。例えば、セル文字列が _"a""b"_ の場合、実際に比較する文字列は _a"b_ になります。 |
 | SORT\_WORDS | 単語数で並べ替えます。 |
 
+SORT\_COLUMNS が指定されていない場合、このフィールドから読み取られるのは SORT\_SELECTION\_ONLY と比較オプション (NORM\_IGNORECASE、NORM\_IGNOREKANATYPE、NORM\_IGNORENONSPACE、NORM\_IGNORESYMBOLS、NORM\_IGNOREWIDTH、SORT\_BINARY\_COMPARISON、SORT\_DIGITSASNUMBERS、SORT\_DIGIT\_GROUPING、SORT\_GROUP\_IDENTICAL、SORT\_IGNORE\_PREFIX、SORT\_INSPECT\_NOT\_SEL\_ONLY、SORT\_LENGTH\_VIEW、SORT\_MOVE\_CURSOR、SORT\_STABLE、SORT\_STRINGSORT、SORT\_UNQUOTE\_CELLS) のみで、これらはすべての列に適用されます。並べ替えの種類 (SORT\_TEXT、SORT\_NUM、SORT\_DATE、SORT\_LENGTH、SORT\_WORDS、SORT\_OCCURRENCE、SORT\_RANDOM、SORT\_REVERSE、SORT\_IPV4、または SORT\_IPV6)、SORT\_ASCEND、および SORT\_DELETE\_DUPLICATE は、各 [COLUMN\_INFO 構造体](column_info) の `nFlags` フィールドに指定する必要があります。SORT\_COLUMNS が指定されている場合、`nNumOfColumns` は 1 でなければならず、このフィールドは COLUMN\_INFO 構造体の `nFlags` フィールドと組み合わされます。
+
 `pszLocale`
 
 並べ替えで使用するロケールを指定します。これが空の場合、カスタマイズ ダイアログ ボックスで指定されているロケールを使用します。
@@ -71,7 +73,7 @@ typedef struct _SORT_INFO {
 
 `anColumns`
 
-重複行を調べる列とフラグを含む COLUMN\_INFO 構造体の配列を指定します。このフィールドは NULL にすることはできません。
+並べ替える列とフラグを含む [COLUMN\_INFO 構造体](column_info) の配列を指定します。このフィールドは NULL にすることはできません。
 
 ## バージョン
 

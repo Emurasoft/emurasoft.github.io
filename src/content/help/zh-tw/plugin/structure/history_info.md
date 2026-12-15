@@ -23,7 +23,7 @@ typedef struct _HISTORY_INFO {
 
 指定下列值的組合。以 HISTORY\_TYPE\_MASK 遮罩後的值是操作的類型，例如 HISTORY\_INSERT\_CHAR。plugin.h 中定義的其他 HISTORY\_\* 類型和旗標也可能被設定。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | HISTORY\_INSERT\_CHAR | 插入了一個字元。 |
 | HISTORY\_BACK\_SPACE | 按了 Backspace 鍵刪除字元。 |
@@ -40,7 +40,7 @@ typedef struct _HISTORY_INFO {
 
 `ptTop`
 
-此成員包含之前的光標位置。如果 nFlags 成員包含 HISTORY\_INSERT\_STRING，此成員是選取範圍的開始位置。
+此成員包含之前的游標位置。如果 nFlags 成員包含 HISTORY\_INSERT\_STRING，此成員是選取範圍的開始位置。
 
 `ptBottom`
 
@@ -54,6 +54,6 @@ typedef struct _HISTORY_INFO {
 
 如果 nFlags 成員包含 HISTORY\_DELETE\_STRING，此成員包含被刪除的字串。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor 9.00 或之後的版本。
+支援 EmEditor 9.00 或之後的版本。

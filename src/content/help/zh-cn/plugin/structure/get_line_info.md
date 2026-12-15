@@ -19,16 +19,15 @@ typedef struct _GET_LINE_INFO {
 
 `cch`
 
-指定要复制到缓冲区的字符的最大数 ( [Editor\_GetLine](../macro/editor_getlinea)
-宏中的 szString 参数或 [EE\_GET\_LINE](../message/ee_get_linea) 消息中的 lParam 包括 NULL 字符)。如果零被指定，按 Editor\_GetLine 宏或 EE\_GET\_LINE 消息得到的返回值是以字符为单位的能接收文本的缓冲区的必需大小。
+指定接收文本的缓冲区的大小，包括终止空字符。对于 [Editor\_GetLineA](../macro/editor_getlinea) 内联函数 ( [EE\_GET\_LINEA](../message/ee_get_linea) 消息)，以字节为单位；对于 [Editor\_GetLineW](../macro/editor_getlinew) 内联函数 ( [EE\_GET\_LINEW](../message/ee_get_linew) 消息)，以字符为单位。如果指定为零，返回值是缓冲区所需的大小，单位相同。
 
 `flags`
 
 该参数的低位字是一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
-| FLAG\_LOGICAL | 按逻辑坐标 `yLine` 指定 `yLine` 字段。 |
+| FLAG\_LOGICAL | 指定 `yLine` 字段使用逻辑坐标。 |
 | FLAG\_WITH\_CRLF | 添加返回代码到文本上。 |
 | FLAG\_GET\_CRLF\_BYTE | 指示 `byteCrLf` 字段要装满表示换行方式的标志。FLAG\_LOGICAL 同样必须被指定。 |
 
@@ -42,7 +41,7 @@ typedef struct _GET_LINE_INFO {
 
 检索表示指定行的换行方式的标志。这个字段仅用在当在 `flags` 字段处指定 FLAG\_LOGICAL 以及 FLAG\_GET\_CRLF\_BYTE 时。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | 0 | CR+LF 或文件末尾。 |
 | FLAG\_CR\_ONLY | 仅 CR。 |

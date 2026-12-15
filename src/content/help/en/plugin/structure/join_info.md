@@ -27,7 +27,7 @@ Specifies the size of this structure, sizeof( JOIN\_INFO ). JOIN\_INFO\_V1\_SIZE
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | JOIN\_FLAG\_UNIQUE\_KEY\_1 | The specified column in the first document contains a unique key. |
 | JOIN\_FLAG\_UNIQUE\_KEY\_2 | The specified column in the second document contains a unique key. |

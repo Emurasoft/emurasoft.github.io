@@ -2,7 +2,7 @@
 
 Used by
 [Editor\_GetMultiSel](../macro/editor_getmultisel)
-inline function ( [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) message) and [Editor\_SetMultiSel](../macro/editor_setmultisel) inline function ( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) message).
+inline function ( [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) message) and [Editor\_SetMultiSel](../macro/editor_setmultisel) inline function ( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) message).
 
 ```cpp
 typedef struct _SEL_INFO {
@@ -33,4 +33,4 @@ Specifies the cursor position of the selection.
 
 ## Version
 
-Supported on Version 13 or later.
+Supported on Version 13 or later. The `cbSize` and `ptCaret` fields were added in Version 20.2.

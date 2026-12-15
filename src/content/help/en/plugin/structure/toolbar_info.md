@@ -43,7 +43,7 @@ Specifies a title string for the toolbar.
 
 Specifies a combination of the following values.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | TIM\_REBAR | hwndRebar parameter is valid. |
 | TIM\_CLIENT | hwndClient parameter is valid. |
@@ -65,7 +65,7 @@ Specifies an ID for the toolbar.
 
 Not used by the [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) message. In the EVENT\_TOOLBAR\_CLOSED event, this field contains the reason that the toolbar is closed.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | 0 | The toolbar is closed by a user. |
 | CLOSED\_FRAME\_WINDOW | The frame window is being closed. |

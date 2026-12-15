@@ -16,11 +16,11 @@ typedef struct _TEMP_INFO {
 } TEMP_INFO;
 ```
 
-## 構成
+## 成員
 
 `cbSize`
 
-用位元數表示該數據結構的大小。把這個構成部分設為 sizeof( TEMP\_INFO ) 在發送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息前。
+以位元組數表示該資料結構的大小。把這個成員設為 sizeof( TEMP\_INFO ) 在發送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息前。
 
 `pszTempText`
 
@@ -32,7 +32,7 @@ typedef struct _TEMP_INFO {
 
 `pszIconPath`
 
-指定您想要用作新文檔的圖示路徑以及檔案名。
+指定用於新文檔的圖示的路徑以及檔案名稱。
 
 `pszConfig`
 
@@ -54,7 +54,7 @@ typedef struct _TEMP_INFO {
 
 指定下列值之一。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | 打開一個臨時文字檔案如果 nID 為零。啟動已存在的臨時文字檔案如果 nID 不是零。 |
 | TEMP\_INFO\_CLOSE | 關閉用 nID 指定的臨時文字檔案。 |
@@ -63,6 +63,6 @@ typedef struct _TEMP_INFO {
 
 在 [EVENT\_TEMP\_SAVING](../event/index) 事件中，如果 nID 指定的臨時文字檔案正在被關閉，則此欄位為 TEMP\_INFO\_QUIT。[EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息會忽略 TEMP\_INFO\_QUIT。
 
-## 支持版本
+## 支援版本
 
-支持 EmEditor ９.00 或之後的版本.
+支援 EmEditor 9.00 或之後的版本。

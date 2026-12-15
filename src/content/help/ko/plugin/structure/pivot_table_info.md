@@ -61,7 +61,7 @@ sizeof( PIVOT\_TABLE\_INFO )를 지정합니다.
 | NORM\_IGNORENONSPACE | 공간을 차지하지 않는 문자(결합 문자)를 무시합니다. |
 | NORM\_IGNORESYMBOLS | 기호를 무시합니다. |
 | NORM\_IGNOREWIDTH | 반각 문자와 전각 문자의 차이를 무시합니다. |
-| SORT\_ASCEND | 오름차순으로 정렬합니다. |
+| SORT\_ASCEND | 오름차순으로 정렬합니다. 이 플래그를 지정하지 않으면 내림차순으로 정렬합니다. |
 | SORT\_BINARY\_COMPARISON | 빠른 이진 비교를 사용하여 정렬합니다. 로캘 정보는 무시됩니다. |
 | SORT\_DATE | 날짜와 시간을 정렬합니다. |
 | SORT\_DESCEND | 내림차순으로 정렬합니다. |
@@ -84,6 +84,10 @@ sizeof( PIVOT\_TABLE\_INFO )를 지정합니다.
 
 열에 적용할 정렬 플래그의 조합을 지정합니다. 0이면 정렬하지 않습니다. 플래그는 `nSortRow` 매개 변수와 같습니다.
 
+`nDecimalPlaces`
+
+값의 소수 자릿수를 지정합니다.
+
 `pszLocale`
 
 정렬에 사용할 로캘을 지정합니다(예: "en-US"). 비어 있거나 생략하면 **사용자 지정** 대화 상자의 **정렬** 페이지에서 지정한 로캘이 사용됩니다.
@@ -95,10 +99,6 @@ sizeof( PIVOT\_TABLE\_INFO )를 지정합니다.
 `pszTotalColLabel`
 
 열 합계 값의 머리글 레이블을 지정합니다. 이 매개 변수는 `nFlags` 매개 변수에 PIVOT\_FLAG\_TOTAL\_COL을 지정한 경우에만 사용됩니다.
-
-`nDecimalPlaces`
-
-값의 소수 자릿수를 지정합니다.
 
 ## 버전
 

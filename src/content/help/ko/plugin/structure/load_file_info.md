@@ -40,7 +40,7 @@ sizeof(LOAD\_FILE\_INFO\_EX)여야 하며, `xCursor` 및 `yCursor` 필드를 사
 
 파일을 열 때 사용할 코드 페이지를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | CODEPAGE\_CONFIG | 열린 파일과 연결된 구성에 지정된 파일 인코딩을 사용합니다. |
 | CODEPAGE\_ANSI | 일반 ANSI |
@@ -75,7 +75,7 @@ TRUE이면 UTF-8을 감지합니다.
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | LFI\_ALLOW\_ASYNC\_OPEN | 파일을 비동기적으로 열 수 있도록 합니다. |
 | LFI\_ALLOW\_NEW\_WINDOW | 새 창에서 파일을 엽니다. |

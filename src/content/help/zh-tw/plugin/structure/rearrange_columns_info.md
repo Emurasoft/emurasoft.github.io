@@ -26,4 +26,4 @@ typedef struct _REARRANGE_COLUMNS_INFO {
 
 ## 版本
 
-支持 EmEditor Professional v22.1 或之後的版本。
+支援 EmEditor Professional v22.1 或之後的版本。

@@ -22,7 +22,7 @@ typedef struct _COMPARE_INFO {
 
 指定以下值的組合。
 
-|     |     |
+| 值 | 含義 |
 | --- | --- |
 | COMPARE\_GENERATE\_REPORT | 生成一個報告檔案。必須在 `pszResultFileName` 中指定路徑名稱。 |
 | COMPARE\_IGNORE\_CASE | 忽略大小寫。 |
@@ -35,11 +35,11 @@ typedef struct _COMPARE_INFO {
 | COMPARE\_OPEN\_REPORT | 打開報告檔案。必須指定 COMPARE\_GENERATE\_REPORT。 |
 | COMPARE\_REPORT\_3\_COL | 使用 3 欄格式匯出報告。 |
 | COMPARE\_REPORT\_DIFF\_ONLY | 僅報告不相同的行。 |
-| COMPARE\_QUALITY\_1 | 搜索附近行的最快的方法。 |
+| COMPARE\_QUALITY\_1 | 搜尋附近行的最快的方法。 |
 | COMPARE\_QUALITY\_2 | 較快的方法。 |
 | COMPARE\_QUALITY\_3 | 中等速度。 |
 | COMPARE\_QUALITY\_4 | 較精確的方法。 |
-| COMPARE\_QUALITY\_5 | 搜索整個檔案最精確的方法（有一定的限制）。 |
+| COMPARE\_QUALITY\_5 | 搜尋整個檔案最精確的方法（有一定的限制）。 |
 | COMPARE\_QUICK | 快速比較，不會亮顯差異。此旗標不能與除 COMPARE\_QUIET 之外的其他選項結合使用。 |
 | COMPARE\_QUIET | 不顯示任何匯出消息。 |
 | COMPARE\_RESET | 重設比較或同步捲動模式並清除比較結果。 |
@@ -57,11 +57,11 @@ typedef struct _COMPARE_INFO {
 
 `pszDocument1`
 
-指定用於標識第一個文檔的字串。該值可以是檔案名，帶完整路徑的檔案名或一個冒號 (:) 后跟目前的組中的文檔索引。例如，"filename.csv"，"C:\\data\\filename.csv"，或 ":2"。
+指定用於標識第一個文檔的字串。該值可以是檔案名，帶完整路徑的檔案名或一個冒號 (:) 後跟目前的組中的文檔索引。例如，"filename.csv"，"C:\\data\\filename.csv"，或 ":2"。
 
 `pszDocument2`
 
-指定用於標識第二個文檔的字串。該值的格式與 strDocument1 相同。
+指定用於標識第二個文檔的字串。該值的格式與 `pszDocument1` 相同。
 
 `pszResultFileName`
 
@@ -69,4 +69,4 @@ typedef struct _COMPARE_INFO {
 
 ## 版本
 
-支持 EmEditor Professional v17.7 或之後的版本。
+支援 EmEditor Professional v17.7 或之後的版本。

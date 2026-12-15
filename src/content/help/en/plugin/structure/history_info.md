@@ -23,7 +23,7 @@ Size of this data structure, in bytes. This member should be sizeof( HISTORY\_IN
 
 Specifies a combination of the following values. The value masked by HISTORY\_TYPE\_MASK is the type of the operation, such as HISTORY\_INSERT\_CHAR. Other HISTORY\_\* types and flags defined in plugin.h may also be set.
 
-|     |     |
+| Value | Meaning |
 | --- | --- |
 | HISTORY\_INSERT\_CHAR | A character was inserted. |
 | HISTORY\_BACK\_SPACE | The back space key was pressed to remove a character. |

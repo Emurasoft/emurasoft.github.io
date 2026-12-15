@@ -25,7 +25,6 @@ typedef struct _CONVERT_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| **值** | **含義** |
 | FLAG\_MAKE\_LOWER | 轉換為小寫字元。 |
 | FLAG\_MAKE\_UPPER | 轉換為大寫字元。 |
 | FLAG\_HAN\_TO\_ZEN | 轉換為全形字元。 |
@@ -61,7 +60,7 @@ typedef struct _CONVERT_INFO {
 | FLAG\_MARKDOWN\_TO\_TEXT | 將 Markdown 轉換為純文字。 |
 | FLAG\_HTML\_TO\_TEXT | 將 HTML 轉換為純文字。 |
 | FLAG\_SORT\_SPLIT\_STRINGS | 依照 `nSortFlags` 的指定，對以 `pszSeparator` 分割的字串進行排序或刪除重複。`pszSeparator` 不能是空的，且 `nSortFlags` 必須包含 SORT\_ENABLED 和/或 SORT\_DELETE\_DUPLICATE。 |
-| FLAG\_CONVERT\_SELECT\_ALL | 轉換整個文字。如果沒有設置該標志，EE\_CONVERT 只會轉換選取部分的字元。 |
+| FLAG\_CONVERT\_SELECT\_ALL | 轉換整個文字。如果沒有設定該旗標，EE\_CONVERT\_EX 只會轉換選取部分的字元。 |
 | FLAG\_CONVERT\_KATA | 轉換片假名。 |
 | FLAG\_CONVERT\_ALPHANUMERIC | 轉換字母和數字字元。 |
 | FLAG\_CONVERT\_MARK | 轉換標記。 |
@@ -87,7 +86,7 @@ typedef struct _CONVERT_INFO {
 
 `nSortFlags`
 
-你可以指定以下值的組合。必須指定 SORT\_ENABLED 以對分割字串進行排序，可以與其他標志合用來指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 以刪除重複的分割字串。
+您可以指定以下值的組合。必須指定 SORT\_ENABLED 以對分割字串進行排序，可以與其他旗標合用來指定排序行為。必須指定 SORT\_DELETE\_DUPLICATE 以刪除重複的分割字串。
 
 | 值 | 含義 |
 | --- | --- |
@@ -119,4 +118,4 @@ typedef struct _CONVERT_INFO {
 
 ## 版本
 
-支持 EmEditor Professional 22.1 或之後的版本。
+支援 EmEditor Professional 22.1 或之後的版本。

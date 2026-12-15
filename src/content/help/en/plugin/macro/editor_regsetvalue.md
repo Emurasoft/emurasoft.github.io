@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `dwKey`
 
-Specifies one of the following values to specify a key. EEREG\_CONFIG and EEREG\_EMEDITORPLUGIN require the pszConfig parameter to specify the key.
+Specifies one of the following values to specify a key. EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN, and EEREG\_EMEDITORUSERS require the pszConfig parameter to specify the key.
 
 | Value | Meaning |
 | --- | --- |

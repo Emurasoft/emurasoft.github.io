@@ -28,9 +28,9 @@ You can specify one of the following values.
 
 | Value | Meaning |
 | --- | --- |
-| COLUMN\_SPLIT\_TO\_COLUMNS | Splits specified columns by the separator and put them into the right columns. |
-| COLUMN\_SPLIT\_TO\_LINES | Splits specified columns by the separator and put them into the lines beneath. |
-| COLUMN\_SPLIT\_TO\_NONE | Does not split but sort or remove duplicate split strings in specified columns. |
+| COLUMN\_SPLIT\_TO\_COLUMNS | Splits specified columns by the separator and puts them into the right columns. |
+| COLUMN\_SPLIT\_TO\_LINES | Splits specified columns by the separator and puts them into the lines beneath. |
+| COLUMN\_SPLIT\_TO\_NONE | Does not split the columns, but sorts or removes duplicate split strings in specified columns. |
 
 `nFlags`
 

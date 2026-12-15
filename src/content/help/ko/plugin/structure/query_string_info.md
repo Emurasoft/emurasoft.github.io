@@ -22,9 +22,8 @@ typedef struct _QUERY_STRING_INFO {
 
 실행할 명령 ID를 나타내는 정수를 지정합니다. 다음 명령만 사용할 수 있습니다. 자세한 내용은 [**명령 참조**](../../cmd/index)를 참조하십시오.
 
-|     |     |     |
-| --- | --- | --- |
 | nID | 명령 이름 | 반환 값 |
+| --- | --- | --- |
 | 4609 ~ 4609 + 63 | [**최근 문서 목록**](../../cmd/file/file_mru_file1) | 파일 경로와 이름 |
 | 4864 ~ 4864 + 63 | [**최근 삽입 파일 목록**](../../cmd/insert/file_mru_insert1) | 파일 경로와 이름 |
 | 4992 ~ 4992 + 63 | [**최근 폴더 목록**](../../cmd/file/file_mru_folder1) | 파일 경로와 이름 |
@@ -38,7 +37,7 @@ typedef struct _QUERY_STRING_INFO {
 
 다음 값 중 하나를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | QUERY\_STRING\_LONG\_TITLE | 문자열의 긴 버전이 필요함을 지정합니다. |
 | QUERY\_STRING\_SHORT\_TITLE | 문자열의 짧은 버전이 필요함을 지정합니다. |

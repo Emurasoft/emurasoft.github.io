@@ -60,7 +60,7 @@ sizeof( CONVERT\_INFO )를 지정합니다.
 | FLAG\_MARKDOWN\_TO\_TEXT | Markdown을 일반 텍스트로 변환합니다. |
 | FLAG\_HTML\_TO\_TEXT | HTML을 일반 텍스트로 변환합니다. |
 | FLAG\_SORT\_SPLIT\_STRINGS | `pszSeparator`로 분리한 문자열을 `nSortFlags`의 지정에 따라 정렬하거나 중복을 제거합니다. `pszSeparator`는 비어 있으면 안 되며, `nSortFlags`에는 SORT\_ENABLED 또는 SORT\_DELETE\_DUPLICATE(또는 둘 다)가 포함되어야 합니다. |
-| FLAG\_CONVERT\_SELECT\_ALL | 전체 텍스트를 변환합니다. 이 플래그를 설정하지 않으면 EE\_CONVERT는 선택 영역의 문자만 변환합니다. |
+| FLAG\_CONVERT\_SELECT\_ALL | 전체 텍스트를 변환합니다. 이 플래그를 설정하지 않으면 EE\_CONVERT\_EX는 선택 영역의 문자만 변환합니다. |
 | FLAG\_CONVERT\_KATA | 가타카나를 변환합니다. |
 | FLAG\_CONVERT\_ALPHANUMERIC | 영문자와 숫자를 변환합니다. |
 | FLAG\_CONVERT\_MARK | 기호를 변환합니다. |

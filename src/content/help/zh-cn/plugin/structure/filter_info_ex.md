@@ -26,7 +26,7 @@ typedef struct _FILTER_INFO_EX {
 
 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_BOOKMARKED\_ONLY | 仅匹配书签行。此标志不能与 FLAG\_FIND\_UNBOOKMARKED\_ONLY 合用。 |
 | FLAG\_FIND\_CASE | 大小写需符合。 |

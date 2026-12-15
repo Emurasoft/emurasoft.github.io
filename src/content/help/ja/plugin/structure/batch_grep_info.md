@@ -31,9 +31,10 @@ sizeof(BATCH\_GREP\_INFO) を指定します。
 
 次の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_FIND\_COUNT\_FREQUENCY | 結果より頻出文字列の表を作成します。FLAG\_FIND\_OUTPUT\_DISPLAY と組み合わせて使用します。 |
+| FLAG\_FIND\_IGNORE\_BINARY | バイナリ ファイルを無視します。 |
 | FLAG\_FIND\_IGNORE\_FILES | pszFilesToIgnore で指定する名前のファイルまたはフォルダーを無視します。 |
 | FLAG\_FIND\_RECURSIVE | サブフォルダーも検索します。 |
 | FLAG\_FIND\_REGEX\_BOOST | 正規表現エンジンとして Boost.Regex を使用します。 |
@@ -44,18 +45,20 @@ sizeof(BATCH\_GREP\_INFO) を指定します。
 | FLAG\_FIND\_OUTPUT | ファイルから検索の結果を一覧としてアウトプット バーに表示します。FLAG\_FIND\_OPEN\_DIRECT または FLAG\_FIND\_OPEN\_FILTER と組み合わせて指定できません。 |
 | FLAG\_FIND\_OUTPUT\_ENCODING | ファイル名にエンコード名を追加します。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | CRとLFを区別して扱います。 |
+| FLAG\_FIND\_SHOW\_IGNORED | 無視したファイルを結果に表示します。 |
 | FLAG\_REPLACE\_BACKUP | ファイルから置換の場合、バックアップを保存します。FLAG\_REPLACE\_KEEP\_OPEN と組み合わせて指定できません。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | ファイルから置換の場合、変更したファイルを開いたままにします。FLAG\_REPLACE\_BACKUP と組み合わせて指定できません。 |
 
 さらに、次の値のどれか1つを指定することができます。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_FIND\_FILE\_AND\_MATCHED | ファイル名と一致した文字列が結果として表示されます。 |
 | FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | ファイル名、行番号、一致した文字列が結果として表示されます。 |
 | FLAG\_FIND\_FILENAMES\_ONLY | 見つかったファイルのファイル名だけを結果として表示し、検索した文字列を含む行の内容は表示しません。 |
 | FLAG\_FIND\_LINE\_ONLY | 検索した文字列を含む行の内容だけが結果として表示されます。 |
 | FLAG\_FIND\_MATCHED\_ONLY | 一致した文字列のみが結果として表示されます。 |
+| FLAG\_FIND\_TRUNCATE | ファイル名、行番号、一致した行が結果として表示されます。長い行は切り詰められます。 |
 
 `nTotalCount`
 
@@ -79,7 +82,7 @@ sizeof(BATCH\_GREP\_INFO) を指定します。
 
 開く時に指定するCODEPAGE\_ で始まるコードページを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | CODEPAGE\_ANSI | 標準ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
@@ -105,7 +108,7 @@ sizeof(BATCH\_GREP\_INFO) を指定します。
 
 このフィールドには結果の値が格納され、負の値はエラーを示します。エラー値には、以下の値を含みます。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | 数値/IPアドレス範囲の不正なフォーマットが検出されました。 |
 | E\_REGEX\_UNKNOWN | 正規表現エンジンで未知のエラーが発生しました。 |

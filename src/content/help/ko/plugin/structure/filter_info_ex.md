@@ -26,7 +26,7 @@ typedef struct _FILTER_INFO_EX {
 
 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_BOOKMARKED\_ONLY | 책갈피가 설정된 줄만 일치합니다. 이 플래그는 FLAG\_FIND\_UNBOOKMARKED\_ONLY와 함께 지정할 수 없습니다. |
 | FLAG\_FIND\_CASE | 대/소문자를 구분합니다. |

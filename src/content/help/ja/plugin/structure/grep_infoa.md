@@ -25,7 +25,7 @@ sizeof(GREP\_INFOA) を指定します。
 
 開く時に指定するCODEPAGE\_ で始まるコードページを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | CODEPAGE\_ANSI | 標準ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
@@ -47,7 +47,7 @@ sizeof(GREP\_INFOA) を指定します。
 
 次の値の組み合わせを指定します。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大文字と小文字を区別して検索します。 |
 | FLAG\_FIND\_ESCAPE | 文字列をエスケープ シーケンスで指定します。FLAG\_FIND\_REG\_EXP と組み合わせて指定できません。 |

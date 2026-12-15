@@ -20,11 +20,11 @@ typedef struct _UNICODE_NAME_INFO {
 
 `cchBuf`
 
-以字節為單位指定緩衝區大小，包括終止空字元。
+以位元組為單位指定緩衝區大小，包括終止空字元。
 
 `pBuf`
 
-指定指針指向的能檢索 Unicode 名的緩衝區。
+指定指標指向的能檢索 Unicode 名的緩衝區。
 
 `pstrSrc`
 
@@ -36,4 +36,4 @@ typedef struct _UNICODE_NAME_INFO {
 
 ## 版本
 
-支持 EmEditor Professional 19.1 或之後的版本。
+支援 EmEditor Professional 19.1 或之後的版本。

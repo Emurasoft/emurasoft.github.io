@@ -31,7 +31,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] [EE\_GET\_COLOR](../message/ee_get_color) メッセージから戻ると、このフィールドには文字色が格納されます。この値は、RGB値、または次のいずれかの値になります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | DEFAULT\_COLOR | Windows システム色が使用されます。 |
 | TRANSPARENT\_COLOR | 透明色です。 |
@@ -40,7 +40,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] [EE\_GET\_COLOR](../message/ee_get_color) メッセージから戻ると、このフィールドには背景色が格納されます。この値は、RGB値、または次のいずれかの値になります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | DEFAULT\_COLOR | Windows システム色が使用されます。 |
 | TRANSPARENT\_COLOR | 透明色です。 |
@@ -49,7 +49,7 @@ typedef struct _GET_COLOR_INFO {
 
 \[out\] [EE\_GET\_COLOR](../message/ee_get_color) メッセージから戻ると、このフィールドにはスタイルが格納されます。この値は、次のいずれかの値になります。
 
-|     |     |
+| 値 | 説明 |
 | --- | --- |
 | SMART\_COLOR\_FONT\_NORMAL | 通常のフォントです。 |
 | SMART\_COLOR\_FONT\_UNDERLINE | 下線付きフォントです。 |

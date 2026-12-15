@@ -24,7 +24,7 @@ typedef struct _MATCH_REGEX_INFO_EX {
 
 \[in\] 다음 값의 조합을 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 대/소문자를 구분합니다. |
 | FLAG\_FIND\_FUZZY | 이 특수 플래그는 유사 일치를 사용하며 정규식을 사용하지 않습니다. 유사 일치는 정규식과 함께 사용할 수 없습니다. FLAG\_FIND\_REGEX\_BOOST, FLAG\_FIND\_REGEX\_ONIGMO, FLAG\_FIND\_REGEX\_ONIGMO\_PERL 또는 FLAG\_FIND\_SEPARATE\_CRLF와 함께 사용할 수 없습니다. |

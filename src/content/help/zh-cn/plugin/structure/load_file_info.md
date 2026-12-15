@@ -46,7 +46,7 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 
 按文件被打开的方式指定一个代码页。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | CODEPAGE\_CONFIG | 使用与打开的文件相关联的配置中指定的文件编码。 |
 | CODEPAGE\_ANSI | 标准 ANSI |
@@ -81,7 +81,7 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 
 指定一个下列值的组合。
 
-|     |     |
+| 值 | 含义 |
 | --- | --- |
 | LFI\_ALLOW\_ASYNC\_OPEN | 允许异步打开一个文件。 |
 | LFI\_ALLOW\_NEW\_WINDOW | 在新窗口中打开一个文件。 |
