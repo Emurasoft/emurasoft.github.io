@@ -20,7 +20,7 @@ the **Replace** dialog box and in the **Replace in Files** dialog box.
 | \\F | Forces all subsequent substituted characters to be in full-width characters. |
 | \\Nc | Forces all subsequent substituted characters to be converted using [Unicode Normalization Form C (Canonical Composition)](../../cmd/convert/unicode_norm_fc). |
 | \\Nd | Forces all subsequent substituted characters to be converted using [Unicode Normalization Form D (Canonical Decomposition)](../../cmd/convert/unicode_norm_fd). |
-| \\NC | Forces all subsequent substituted characters to converted using [Unicode Normalization Form KC (Compatibility Composition)](../../cmd/convert/unicode_norm_fkc). |
+| \\NC | Forces all subsequent substituted characters to be converted using [Unicode Normalization Form KC (Compatibility Composition)](../../cmd/convert/unicode_norm_fkc). |
 | \\ND | Forces all subsequent substituted characters to be converted using [Unicode Normalization Form KD (Compatibility Decomposition)](../../cmd/convert/unicode_norm_fkd). |
 | \\E | Turns off previous \\L, \\U, \\F, \\H, \\Nc, \\Nd, \\NC, or \\ND. |
 | \\J | Specifies that JavaScript is used as the expression. \\J must be placed at the beginning of the replacement expression. Can be combined with back references. The **cell** function can also be used in the script. See [cell function (beta)](#cell-function-beta). |
@@ -79,7 +79,7 @@ If the matched date/time is "2022-03-31 21:30": <table><tbody><tr><th>Replacemen
 
 ## Notes
 
-Many new methods in modern JavaScript/ECMAScript are not available in EmEditor. The Replace Expressions use Chakra (equivalent to Microsoft Edge Legacy), and support up to ECMAScript 5.1, thus newer methods introduced after ECMAScript 5.1 are not supported.
+Many new methods in modern JavaScript/ECMAScript are not available in EmEditor. When \\J is used, the replacement expressions use Chakra (equivalent to Microsoft Edge Legacy), and support up to ECMAScript 5.1, thus newer methods introduced after ECMAScript 5.1 are not supported. To use newer methods, use \\V, which uses the V8 engine.
 
 ## See Also
 

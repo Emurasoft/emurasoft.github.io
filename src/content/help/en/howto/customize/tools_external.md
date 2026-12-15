@@ -1,16 +1,18 @@
 # External Tool Examples
 
-- Open **Internet Explorer**
+In the examples below, **Icon file** is the file to specify in **Sample icon from this file** after you check **Custom icon** in the [**External Tool Properties** dialog box](../../dlg/tools/properties/index).
 
-**Command**: C:\\Program Files\\Internet Explorer\\iexplore.exe
+- Open **Microsoft Edge**
 
-**Arguments**: $(Path)
+**Command**: C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
+
+**Arguments**: "$(Path)"
 
 **Initial folder**: $(Dir)
 
-**Icon Path**: C:\\Program Files\\Internet Explorer\\iexplore.exe
+**Icon file**: C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
 
-Check **Save File**
+Check **Save file**
 
 - Open **Explorer**
 
@@ -20,7 +22,7 @@ Check **Save File**
 
 **Initial folder**: $(Dir)
 
-**Icon Path**: %WinDir%\\explorer.exe
+**Icon file**: %WinDir%\\explorer.exe
 
 - Open **Command Prompt**
 
@@ -30,19 +32,19 @@ Check **Save File**
 
 **Initial folder**: $(Dir)
 
-**Icon Path**: %WinDir%\\system32\\cmd.exe
+**Icon file**: %WinDir%\\system32\\cmd.exe
 
 - Compile by **Visual C++**
 
 **Command**: %WinDir%\\system32\\cmd.exe
 
-**Arguments**: /k "C:\\Program Files\\Visual Studio\\Vc7\\bin\\vcvars32.bat"&&cl $(Path)
+**Arguments**: /k "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat"&&cl $(Path)
 
 **Initial folder**: $(Dir)
 
-**Icon Path**: C:\\Program Files\\Visual Studio\\Common7\\IDE\\devenv.exe
+**Icon file**: C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\devenv.exe
 
-Check **Save File**
+Check **Save file**
 
 - Run associated program
 
@@ -52,45 +54,21 @@ Check **Save File**
 
 **Initial folder**: $(Dir)
 
-**Icon Path**:
+**Icon file**:
 
-Check **Save File**
+Check **Save file**
 
 - Search **Google** for a word at cursor or a selected text.
 
-**Command**: http://google.com/search?q=$(CurText)
+**Command**: https://www.google.com/search?q=$(CurText)
 
 **Arguments**:
 
 **Initial folder**:
 
-**Icon Path**:
+**Icon file**:
 
-- Check out from **Microsoft Visual SourceSafe**
-
-**Command**: %WinDir%\\system32\\cmd.exe
-
-**Arguments**: /k C:\\(SourceSafe path)\\Common\\VSS\\win32\\SS.EXE checkout
-$/(path)/$(Filename).$(Ext) -y(user name)
-
-**Initial folder**: $(Dir)
-
-**Icon Path**: C:\\(SourceSafe path)\\Common\\VSS\\win32\\SSEXP.EXE
-
-- Check in to **Microsoft Visual SourceSafe**
-
-**Command**: %WinDir%\\system32\\cmd.exe
-
-**Arguments**: /k C:\\(SourceSafe path)\\Common\\VSS\\win32\\SS.EXE checkin
-$/(path)/$(Filename).$(Ext) -y(user name)
-
-**Initial folder**: $(Dir)
-
-**Icon Path**: C:\\(SourceSafe path)\\Common\\VSS\\win32\\SSEXP.EXE
-
-Check **Save File**
-
-You can use the following predefined arguments in **Command**, **Arguments**, **Initial folder**, and **Icon Path**.
+You can use the following predefined arguments in **Command**, **Arguments**, and **Initial folder**.
 
 $(Path) The full path name of the file.
 

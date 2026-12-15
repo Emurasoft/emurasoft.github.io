@@ -58,11 +58,11 @@ Documents in Fast View mode are included in workspaces. When a workspace is save
 The following features are not available in Fast View mode. To use them, switch to the normal mode.
 
 - **File** menu: [**Verify**](../../cmd/file/file_verify), [**Print**](../../cmd/file/file_print), [**Print Now**](../../cmd/file/file_print_direct), and [**Print Preview**](../../cmd/file/print_preview).
-- **Edit** menu: [**Find Matching Tag**](../../cmd/edit/next_tag), [**Matching Tag Extend**](../../cmd/edit/shift_next_tag), the **Markdown/HTML** submenu (including [**Markdown Design View**](../../cmd/edit/markdown_view)), [**Spelling**](../../cmd/edit/spell_toggle), and [**Syntax Check**](../../cmd/edit/csv_validate).
+- **Edit** menu: the **Markdown/HTML** submenu (including [**Markdown Design View**](../../cmd/edit/markdown_view)), [**Spelling**](../../cmd/edit/spell_toggle), and [**Syntax Check**](../../cmd/edit/csv_validate).
 - **Insert** menu: [**AutoFill/AutoRepeat**](../../cmd/insert/auto_fill).
 - **Convert** menu: [**Remove Newline Characters**](../../cmd/convert/delete_cr_wrap), [**Join Lines**](../../cmd/convert/join_lines), and the Base64, Markdown, and HTML conversions of **Encode/Decode Selection**.
 - **Bookmarks** menu: [**Invert Bookmarks**](../../cmd/bookmarks/bookmark_invert) and [**Select Bookmarked Lines**](../../cmd/bookmarks/bookmark_select).
-- **Search** menu: [**Find Next/Previous Warning Character/Unicode**](../../cmd/search/find_next_unicode) and [**Clear Unicode Highlight**](../../cmd/search/erase_unicode_hilite).
+- **Search** menu: [**Find Matching Tag**](../../cmd/edit/next_tag), [**Select Current Tag**](../../cmd/edit/shift_next_tag), [**Find Next/Previous Warning Character/Unicode**](../../cmd/search/find_next_unicode) and [**Clear Unicode Highlight**](../../cmd/search/erase_unicode_hilite).
 - **Find** dialog box and **Find** toolbar: **Incremental search**. With **Search all documents in the group**, **Select All** and **Extract** skip the Fast View documents other than the active document. (**Find Next**, **Count**, and **Bookmark** search all of them.)
 - **Filter** toolbar: **Incremental Search** and **Block Multiline Changes**.
 - **View** menu: the **Wrap** commands, the [**Syntax Checker**](../../cmd/view/toggle_validation_bar), the [**Outline Bar**](../../cmd/view/outline_bar) and [**Outline Guide**](../../cmd/view/outline_guide), the **Tab/Indent** options, [**Tag Links**](../../cmd/view/tag_links), [**Clear Markers for Saved Lines**](../../cmd/view/clear_saved_markers), and the [**Minimap**](../../cmd/window/minimap_toggle).

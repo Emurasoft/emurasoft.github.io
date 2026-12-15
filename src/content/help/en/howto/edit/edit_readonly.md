@@ -4,6 +4,5 @@ Select **Read-Only** under the **Edit** menu.
 
 ## Notes
 
-- If the document has been modified, the warning message **Are you sure to**
-**want to abandon the change and continue?** will appear. Selecting **Yes**
-will abandon the changes.
+- Your unsaved changes are kept when you turn on **Read-Only**.
+- In Fast View mode, if the document has unsaved edits, EmEditor asks whether to save them.

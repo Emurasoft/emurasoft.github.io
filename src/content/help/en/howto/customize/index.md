@@ -21,7 +21,6 @@ usage_linespace
 usage_overwrite
 usage_quotecolor
 usage_ruler
-usage_scroll
 virtual_space
 wrap_indent
 tools_external.md

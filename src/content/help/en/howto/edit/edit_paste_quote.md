@@ -5,4 +5,4 @@
 
 **Tips**
 
-By default, you can press CTRL + B to paste in quotes.
+This command has no default keyboard shortcut. You can assign one on the [**Keyboard** page](../../dlg/properties/keyboard/index) of the **Properties** dialog box.

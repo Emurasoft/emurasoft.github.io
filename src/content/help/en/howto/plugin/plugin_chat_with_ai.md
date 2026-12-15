@@ -151,7 +151,7 @@ The LM Studio integration requires initial setup. Follow these steps to set up L
 
 MCP (Model Context Protocol) lets AI connect to external services. In the **MCP Connectors** settings page, you can toggle the switch next to a connector to enable or disable it.
 
-- Click **+ Add MCP Connector** to connect to an new MCP server.
+- Click **+ Add MCP Connector** to connect to a new MCP server.
   1. First, paste your MCP server configuration JSON into the text box. This is an example of a configuration JSON:
      ```json
      {

@@ -6,7 +6,7 @@ MCP (Model Context Protocol) lets AI apps connect to external services. EmEditor
 
 The EmEditor MCP server (MCP server name `emeditor`) lets an AI app like Claude control EmEditor. The AI can read, search, and edit documents, open and save files, use CSV tools, and run macros.
 
-The server is built into EmEditor. To start it, go to **Customize** > **AI Options** and turn on **Enable AI** and **Enable MCP Server**. It connects to EmEditor locally instead of over the internet, so EmEditor must be running for the AI app to use its tools. The server uses the standard input/output (stdio) transport, and MCP clients start it with the `emeditor-mcp` command, or with the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH. On a Mac, the command is `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`. If EmEditor for Windows runs as administrator, the AI app must also run as administrator.
+The server is built into EmEditor. To start it, go to **Customize** > **AI Options** and turn on **Enable AI** and **Enable MCP Server**. It connects to EmEditor locally instead of over the internet. If EmEditor is not running, the AI can open it with the `StartEmEditor` tool; the other tools need EmEditor to be running. The server uses the standard input/output (stdio) transport, and MCP clients start it with the `emeditor-mcp` command, or with the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH. On a Mac, the command is `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`. If EmEditor for Windows runs as administrator, the AI app must also run as administrator.
 
 ## EmEditor Help Pages MCP
 
@@ -38,7 +38,7 @@ Follow the instructions below for your AI app.
 
 The plugins load in Claude Code as `emeditor-mcp@synced` and `emeditor-help-pages@synced` the next time you start a session signed in to the same account.
 
-The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server** turned on. If EmEditor runs as administrator, Claude must also run as administrator.
+The EmEditor MCP server requires **Enable MCP Server** to be turned on in EmEditor. If EmEditor is not running, ask the AI to open it. If EmEditor runs as administrator, Claude must also run as administrator.
 
 ### Claude Code
 
@@ -57,7 +57,7 @@ claude plugin install emeditor-help-pages@emurasoft
 
 3. Start a new session, or run `/reload-plugins`, and check that the `emeditor` and `help` servers are connected with `/mcp`.
 
-The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server** turned on. If EmEditor runs as administrator, Claude Code must also run as administrator.
+The EmEditor MCP server requires **Enable MCP Server** to be turned on in EmEditor. If EmEditor is not running, ask the AI to open it. If EmEditor runs as administrator, Claude Code must also run as administrator.
 
 ### ChatGPT
 
@@ -86,7 +86,7 @@ For the EmEditor MCP server:
 - **Command**: `emeditor-mcp`, or the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH. On a Mac: `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`
 - **Transport protocol**: stdio
 
-The EmEditor MCP server requires EmEditor to be running with **Enable MCP Server** turned on. On Windows, the app must run at the same elevation as EmEditor. On a Mac, the server can open only the files and folders that EmEditor may use; see [Files, Folders, and Permissions on a Mac](../mac/mac_files_permissions).
+The EmEditor MCP server requires **Enable MCP Server** to be turned on in EmEditor. If EmEditor is not running, ask the AI to open it. On Windows, the app must run at the same elevation as EmEditor. On a Mac, the server can open only the files and folders that EmEditor may use; see [Files, Folders, and Permissions on a Mac](../mac/mac_files_permissions).
 
 ## Using the MCP server in a chat app
 

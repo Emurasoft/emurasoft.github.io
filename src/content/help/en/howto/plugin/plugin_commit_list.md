@@ -12,7 +12,7 @@ Current changes and staged changes are shown in the sidebar. Staged changes are 
 
 Right-clicking on a changed file in the sidebar will show a menu with commands for that changed file. These are the options in this menu.
 
-- **View Changes** shows a comparision in the editor to show what changed to the file. Specifically, the versions of the file being compared are the last commit and the index version for staged files or the index version and worktree version for unstaged files.
+- **View Changes** shows a comparison in the editor to show what changed to the file. Specifically, the versions of the file being compared are the last commit and the index version for staged files or the index version and worktree version for unstaged files.
 - **Open File** opens that file in the editor.
 - **Stage** and **Unstage** are equivalent to the commands `git add` and `git reset`.
 - **Undo Changes** can be selected on unstaged files. It calls `git checkout` to overwrite the file with the contents in the index. Untracked files are deleted.

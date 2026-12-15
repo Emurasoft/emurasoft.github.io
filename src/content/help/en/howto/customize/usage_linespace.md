@@ -5,7 +5,7 @@
 ![Properties for All Configuration](../../images/allproperties.webp)
 (if you want to change all configurations) to
 display the **Display** page.
-2. Change **Line Space** to adjust the space between lines.
+2. Change **Line spacing** to adjust the space between lines.
 
 ## Tips
 

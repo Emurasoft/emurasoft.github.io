@@ -4,8 +4,8 @@ The **Projects** plug-in is installed by default with EmEditor Professional. Thi
 
 To create a new project using the **Projects** plug-in:
 
-1. Click **![Projects button](../../images/projects.webp)** on the **Projects** bar. Or on the **Tools** menu, point to **Plug-ins**, and then click **Projects**. The **Projects** custom bar will appear.
-2. Right-click in the **Projects** bar, and select **New Projects**.
+1. Click **![Projects button](../../images/projects.webp)** on the **Projects** bar. Or on the **Plug-ins** menu, click **Projects**. The **Projects** custom bar will appear.
+2. Right-click in the **Projects** bar, and select **New Project**.
 3. Right-click on **Untitled Project**, and select **Add Existing Files**.
 4. Select all files you want to include in the project.
 
@@ -22,7 +22,7 @@ Right clicking on the Projects bar shows the following options:
 | **Open with Encoding** | opens the file with a specified encoding. |
 | **New Folder** | creates a new folder. |
 | **Cut** | cuts the selected item and moves it to the Clipboard. |
-| **Copy** | copies the selected item and pastes it to the Clipboard. |
+| **Copy** | copies the selected item to the Clipboard. |
 | **Paste** | inserts the contents of the Clipboard. |
 | **Remove** | removes the selected item. |
 | **Rename** | renames the selected item. |
@@ -35,11 +35,11 @@ Right clicking on the Projects bar shows the following options:
 | **Open Project** | opens an existing project. |
 | **Save Project As** | saves the project file with a new name. |
 | **Add Existing Files** | adds existing files to the project. |
-| **Add Active File** | adds the active file to the project. |
-| **Add All Open Files** | adds the all open files to the project. |
+| **Add Current File** | adds the current file to the project. |
+| **Add All Open Files** | adds all open files to the project. |
 | **List of Recent Projects** | opens a specified recently accessed project (multiple items). |
 | **Set as Startup Project** | sets the specified project as the startup project. |
-| **File Name Only** | displays the file name only for each item. |
+| **File Names Only** | displays the file name only for each item. |
 | **Relative Path** | displays the relative path for each item. |
 | **Full Path** | displays the full path for each item. |
 | **Refresh Symbol List** | refreshes the symbol list for the current project. |
@@ -84,7 +84,7 @@ This dialog box appears when you click the ![Solution Templates button](../../im
 | --- | --- |
 | **Solution Format** | selects a solution format. Currently, only **EmEditor** and **Visual Studio** can be selected. |
 | **File Extension** | specifies the file extension for solution files. When you open a solution file, a solution template associated with the file extension is selected. |
-| **Read-only** | specifies whether the solution is read-only. If you set to read-only, you won't be able to add files to the solution, and the project files won't be overridden when a solution is saved. |
+| **Read-only** | specifies whether the solution is read-only. If you set to read-only, you won't be able to add files to the solution, and the project files won't be overwritten when a solution is saved. |
 | **Files to Include** | specifies file types that are included when you drag and drop files to a project tree. For example, you would specify "\*.c;\*.cpp" if you would like to include both .c and .cpp files. |
 | **Files to Exclude** | specifies file types that are excluded when you drag and drop files to a project tree. For example, you would specify "\*.com;\*.exe" if you would like to exclude both .com and .exe files. |
 | **Folder to Exclude** | specifies folder names that are excluded when you drag and drop files to a project tree. For example, you would specify "\*folder1;folder2" if you would like to exclude both "folder1" and "folder2" folders. |
@@ -152,8 +152,8 @@ options. The Tools Properties provides some predefined Arguments, such as File P
 4. Specify the Argument, for example, $(OPTIONS) $(Path).
 5. Specify the Initial folder, for example, $(Dir).
 6. Specify the Icon Path and Current Icon.
-7. Click the Saves Files button to direct the tool to save the files.
-8. Click the Use Output Bar to specify the desired Output Encoding.
+7. Check **Save files** to save the files before the tool runs.
+8. Check **Use Output Bar**, and specify the desired Output Encoding.
 9. When finished, click OK.
 
 ### Predefined Arguments

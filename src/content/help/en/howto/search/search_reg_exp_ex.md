@@ -15,7 +15,7 @@
 - URL
 
 (\\S+)://(\[^:/\]+)(:(\\d+))?(/\[^#\\s\]\*)(#(\\S+))?
-- lines followed by a tab
+- a tab and the rest of the line after it
 
 \\t.\*$
 - Hiragana

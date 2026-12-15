@@ -12,7 +12,7 @@
 | ![](../../images/reload.webp)[Reload](../../cmd/file/file_reload) | Reload the file. |
 | ![](../../images/fileprint.webp)[Print](../../cmd/file/file_print) | Print the file. |
 | ![](../../images/printpreview.webp)[Print Preview](../../cmd/file/print_preview) | Displays preview of how this document will print. |
-| ![](../../images/appexit.webp)[Exit](../../cmd/file/app_exit) | Quit EmEditor. |
+| ![](../../images/appexit.webp)[Close](../../cmd/file/app_exit) | Quit EmEditor. |
 | ![](../../images/exitall.webp)[Close All](../../cmd/file/exit_all) | Save the file and exit. |
 | ![](../../images/cut.webp)[Cut](../../cmd/edit/edit_cut) | Cut the selection and put it on the Clipboard. |
 | ![](../../images/copy.webp)[Copy](../../cmd/edit/edit_copy) | Copy the selection and put it on the Clipboard. |
@@ -24,7 +24,7 @@
 | ![](../../images/editrepeatback.webp)[Find Previous](../../cmd/search/edit_repeat_back) | Find previous occurrence. |
 | ![](../../images/editrepeat.webp)[Find Next](../../cmd/search/edit_repeat) | Find next occurrence. |
 | ![](../../images/replace.webp)[Replace](../../cmd/search/edit_replace) | Replace a word. |
-| ![](../../images/erasefindhilite.webp)[Erase Highlight](../../cmd/search/erase_find_hilite) | Erase highlight. |
+| ![](../../images/erasefindhilite.webp)[Clear Find Highlight](../../cmd/search/erase_find_hilite) | Erase highlight. |
 | ![](../../images/grep.webp)[Find in Files](../../cmd/search/grep) | Search for a string in multiple files. |
 | ![](../../images/wrapnone.webp)[No Wrap](../../cmd/view/wrap_none) | Show lines without wrapping. |
 | ![](../../images/wrapbychar.webp)[Wrap by Characters](../../cmd/view/wrap_by_char) | Show lines wrapping by specified characters. |
@@ -36,12 +36,12 @@
 | ![](../../images/configpopup.webp)[Select Configuration (Pop-up Menu)](../../cmd/tools/config_popup) | Show a popup menu to select a configuration. |
 | ![](../../images/commonsettings.webp)[Customize](../../cmd/tools/common_settings) | Customize the common application settings. |
 | ![](../../images/macrorecord.webp)[Record or Finish Quick Macro](../../cmd/macros/quick_macro_record) | Record or Finish Quick Macro. |
-| ![](../../images/macrorun.webp)[Run Quick Macro](../../cmd/macros/quick_macro_run) | Run Quick Macro. |
+| ![](../../images/macrorun.webp)[Run Macro](../../cmd/macros/quick_macro_run) | Run Quick Macro. |
 | ![](../../images/windowalwaystop.webp)[Always on Top](../../cmd/window/window_always_top) | Toggle to show this window always on top. |
 | ![](../../images/bookmarktoggle.webp)[Toggle Bookmark](../../cmd/bookmarks/bookmark_toggle) | Toggle bookmark on the current line. |
-| ![](../../images/bookmarkprev.webp)[Previous Bookmark](../../cmd/bookmarks/bookmark_prev) | Go to the previous bookmark. |
-| ![](../../images/bookmarknext.webp)[Next Bookmark](../../cmd/bookmarks/bookmark_next) | Go to the next bookmark. |
-| ![](../../images/bookmarkclear.webp)[Clear bookmarks](../../cmd/bookmarks/bookmark_clear) | Clear all bookmarks. |
+| ![](../../images/bookmarkprev.webp)[Previous Bookmark in This Group](../../cmd/bookmarks/bookmark_prev) | Go to the previous bookmark. |
+| ![](../../images/bookmarknext.webp)[Next Bookmark in This Group](../../cmd/bookmarks/bookmark_next) | Go to the next bookmark. |
+| ![](../../images/bookmarkclear.webp)[Clear All Bookmarks in This Document](../../cmd/bookmarks/bookmark_clear) | Clear all bookmarks. |
 | ![](../../images/filesaveexit.webp)[Save and Close](../../cmd/file/file_save_exit) | Save and Close the current file. |
 | ![](../../images/saveexitall.webp)[Save and Close All](../../cmd/file/save_exit_all) | Save and Close all open files. |
 | ![](../../images/nextparen.webp)[Find Matching Parenthesis/Bracket](../../cmd/edit/next_paren) | Moves the cursor to the corresponding parenthesis/bracket. |
@@ -56,14 +56,14 @@
 | ![](../../images/macroedit.webp)[Edit Macro](../../cmd/macros/macro_edit) | Edit the selected macro. |
 | ![](../../images/macroselect.webp)[Select Macro](../../cmd/macros/macro_select) | Select a macro. |
 | ![](../../images/windowsplithorzfix.webp)[Toggle Horizontal Split](../../cmd/window/window_split_horz_toggle) | Toggle the horizontal window split. |
-| ![](../../images/windowcombine.webp)[Combine Windows](../../cmd/window/window_combine) | Combine multiple windows. |
+| ![](../../images/windowcombine.webp)[Enable Tabs](../../cmd/window/window_combine) | Combine multiple windows. |
 | ![](../../images/increasefontsize.webp)[Increase Font Size](../../cmd/view/increase_font_size) | Increase the display font size. |
 | ![](../../images/decreasefontsize.webp)[Decrease Font Size](../../cmd/view/decrease_font_size) | Decrease the display font size. |
 | ![](../../images/replaceinfiles.webp)[Replace in Files](../../cmd/search/replace_in_files) | Replace text in multiple files. |
-| ![](../../images/bookmarkprevwithin.webp)[Previous Bookmark in This Window](../../cmd/bookmarks/bookmark_prev_within) | Go to the previous bookmark in this window. |
-| ![](../../images/bookmarknextwithin.webp)[Next Bookmark in This Window](../../cmd/bookmarks/bookmark_next_within) | Go to the next bookmark in this window. |
+| ![](../../images/bookmarkprevwithin.webp)[Previous Bookmark in This Document](../../cmd/bookmarks/bookmark_prev_within) | Go to the previous bookmark in this window. |
+| ![](../../images/bookmarknextwithin.webp)[Next Bookmark in This Document](../../cmd/bookmarks/bookmark_next_within) | Go to the next bookmark in this window. |
 | ![](../../images/delete.webp)[Delete](../../cmd/edit/delete) | Deletes the selection, or deletes one character at the right of the cursor. |
-| ![](../../images/full_screen.webp)[Full Screen](../../cmd/view/full_screen) | Toggles the full screen mode. |
+| ![](../../images/full_screen.webp)[Layout 1](../../cmd/view/full_screen) | Toggles the full screen mode. |
 | ![](../../images/sticky.webp)[Sticky Vertical Mode](../../cmd/edit/vertical_mode) | Toggles the sticky vertical mode. |
 | ![](../../images/outline_min.webp)[Collapse All](../../cmd/edit/outline_collapse_all) | Collapses the entire document while the outlining is displayed. |
 | ![](../../images/outline_exp.webp)[Expand All](../../cmd/edit/outline_expand_all) | Expands the entire document while the outlining is displayed. |
@@ -72,7 +72,7 @@
 | ![](../../images/default_mode.webp)[Normal Mode](../../cmd/csv/mode_normal) | Clears the CSV (Comma-separated), TSV (Tab-separated), and DSV (User-defined Delimiter-separated) modes. |
 | ![](../../images/csv.webp)[CSV Mode](../../cmd/csv/mode_csv) | Selects the CSV (Comma-separated) mode. |
 | ![](../../images/tsv.webp)[TSV Mode](../../cmd/csv/mode_tsv) | Selects the TSV (Tab-separated) mode. |
-| ![](../../images/dsv.webp)[DSV Mode](../../cmd/csv/mode_dsv) | Selects the user-defined DSV (Delimiter-separated) mode. |
+| ![](../../images/dsv.webp)[User-Defined DSV Mode](../../cmd/csv/mode_dsv) | Selects the user-defined DSV (Delimiter-separated) mode. |
 | ![](../../images/narrowing.webp)[Toggle Narrowing](../../cmd/edit/narrowing_toggle) | Sets or resets only the selection as editable area and make the rest inaccessible. |
 | ![](../../images/sortinga-z.webp)[Sort A to Z](../../cmd/sort/sort_text_a) | Sort text at the current column in ascending order. |
 | ![](../../images/sortingz-a.webp)[Sort Z to A](../../cmd/sort/sort_text_d) | Sort text at the current column in descending order. |
@@ -91,7 +91,7 @@
 | ![](../../images/tab_column24x16.webp)[Tab Columns](../../cmd/view/tab_column_popup) | Displays a popup menu to select tab columns. |
 | ![](../../images/indent_column24x16.webp)[Indent Columns](../../cmd/view/indent_column_popup) | Displays a popup menu to select indent columns. |
 | ![](../../images/html2uni24x16.webp)[HTML/XML Character Reference to Unicode](../../cmd/convert/decode_html_char_ref) | Decodes the selected text from HTML/XML Character Reference. |
-| ![](../../images/uni2html24x16.webp)[Unicode to HTML/XML Character Reference](../../cmd/convert/encode_html_char_ref) | Encodes the selected text to HTML/XML Character Reference. |
+| ![](../../images/uni2html24x16.webp)[Unicode to HTML/XML Numeric Character Reference](../../cmd/convert/encode_html_char_ref) | Encodes the selected text to HTML/XML Character Reference. |
 | ![](../../images/ucs2uni24x16.webp)[Universal Character Names to Unicode](../../cmd/convert/decode_ucn) | Decodes the selected text from Universal Character Names. |
 | ![](../../images/uni2ucs24x16.webp)[Unicode to Universal Character Names](../../cmd/convert/encode_ucn) | Encodes the selected text to Universal Character Names. |
 | ![](../../images/spelling24x16.webp)[Check Spelling](../../cmd/edit/spell_toggle) | Checks spelling of the document. |
@@ -102,11 +102,11 @@
 | ![](../../images/columns_separators.webp)[Columns/Separators](../../cmd/csv/sv_sep_popup) | Shows a popup menu to work with columns or separators. |
 | ![](../../images/heading.webp)[Heading](../../cmd/csv/heading_popup) | Shows a popup menu to set headings. |
 | ![](../../images/deleteduplicatelines.webp)[Delete Duplicate Lines](../../cmd/sort/delete_duplicate) | Deletes duplicate lines in the selection or in the entire document. |
-| ![](../../images/sortbymultiple.webp)[Sort by Multiple Columns](../../cmd/sort/sort_multi) | Sorts the document by multiple columns. |
+| ![](../../images/sortbymultiple.webp)[Advanced Sort](../../cmd/sort/sort_multi) | Sorts the document by multiple columns. |
 | ![](../../images/togglefilterbar.webp)[Filter Toolbar](../../cmd/view/show_filter_bar) | Shows or hides the filter toolbar. |
 | ![](../../images/sort_length_a.webp)[Sort Shortest to Longest](../../cmd/sort/sort_length_a) | Sorts text at the current column by length in ascending order. |
 | ![](../../images/sort_length_d.webp)[Sort Longest to Shortest](../../cmd/sort/sort_length_d) | Sorts text at the current column by length in descending order. |
-| ![](../../images/deleteduplicatelines_advanced.webp)[Delete Duplicate Lines (Advanced)](../../cmd/sort/delete_duplicate_advanced) | Displays a dialog box to specify settings and deletes duplicate lines in the selection or in the entire document. |
+| ![](../../images/deleteduplicatelines_advanced.webp)[Delete/Bookmark Duplicate Lines (Advanced)](../../cmd/sort/delete_duplicate_advanced) | Displays a dialog box to specify settings and deletes duplicate lines in the selection or in the entire document. |
 | ![](../../images/join_csv.webp)[Join CSV](../../cmd/csv/join_csv) | Joins two CSV documents. |
 | ![](../../images/extract_columns.webp)[Extract Columns](../../cmd/csv/extract_columns) | Extracts specified columns from the current CSV document. |
 | ![](../../images/plugin_commit_list.webp)[CommitList](../plugin/plugin_commit_list) | CommitList Plug-in. |

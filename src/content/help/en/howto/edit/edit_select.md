@@ -6,7 +6,7 @@ button.
 
 ## Tips
 
-- Alternatively, press arrow keys while pressing the SHIFTkey.
+- Alternatively, press arrow keys while pressing the SHIFT key.
 - Alternatively, press the F8 key, and then press arrow keys.
 - To select lines, click on the left edge of the window, or press CTRL +
 F8.

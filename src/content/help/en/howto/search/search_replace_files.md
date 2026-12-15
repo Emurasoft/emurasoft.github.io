@@ -20,8 +20,4 @@ and select **File** \> **Close** \> [**Close All without Saving** command](../..
 - Check **Look in Subfolders**, to also search subfolders.
 - If you do not check the
 **Keep Modified Files Open** check box,
-changes to files will be made immediately. If this is checked, the number of files replaced will be limited to the
-**Maximum Number of Files to Replace if**
-**Kept Open** text box on the
-[**Search** page](../../dlg/customize/search/index) of the
-[**Customize** dialog box](../../dlg/customize/index).
+changes to files will be made immediately.

@@ -1,18 +1,14 @@
 # To Customize the Toolbar
 
 1. Right-click a toolbar, and then select **Customize Toolbars**.
-2. Select the toolbar you would like to customize and click the **Customize**
-button.
-3. Select a command from the Available Toolbar Buttons list on the left and
-click the **Add** button to add it to the Current Toolbar Buttons list and
-thus your toolbar. Select from the Current Toolbar Buttons list on the right
-and click the **Remove** button to remove a command from your current
-toolbar. You can also drag and drop commands between the two lists.
+The [**Toolbar Buttons** page](../../dlg/customize/toolbar_buttons/index) of the **Customize** dialog box appears.
+2. Select the toolbar you would like to customize. To create a new toolbar, click **New Toolbar**.
+3. To add a button, select a position in the list of buttons, click **Insert Above** or **Insert Below**,
+and then select a command.
+4. To change or remove a button, select it and click **Properties** or **Delete**. To move a button,
+click **Up** or **Down**.
 
 ## Tips
 
-- Alternatively, double-click an empty area on the Toolbar to display **Customize Toolbars**.
-- Drag a button on the toolbar while pressing the SHIFT key to change
-its position. Drag a button off the Toolbar to remove it.
-- Selecting **Toolbar** from the **View** menu will show or hide the
-Toolbar.
+- To restore the default buttons, click **Reset**.
+- To show or hide a toolbar, select **Toolbars** on the **View** menu, and then select the toolbar.

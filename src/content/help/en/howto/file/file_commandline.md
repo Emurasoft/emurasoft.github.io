@@ -240,10 +240,10 @@ opens filename in read-only mode.
 ### `/c`
 
 ```
-/c "Normal" "filename"
+/c "Text" "filename"
 ```
 
-opens filename in the default configuration.
+opens filename in the Text configuration, which is the default configuration.
 
 ### `/l`
 
@@ -335,7 +335,7 @@ The command runs per-machine registration of EmEditor. This allows all users on 
 
 The command returns an error for Portable and Store installations, because they cannot modify local machine registry entries. It cannot be used while another EmEditor.exe process is running.
 
-The `/register` command requires the `/regname`, `/regkey`, `/reglabel`, and `/regemail` parameters. The registration name is required, but it is neither sent to the service nor stored. For details about the registration fields, see [Register Product dialog box](../../dlg/regist/index).
+The `/register` command requires the `/regname`, `/regkey`, and `/regemail` parameters. `/reglabel` is optional. The registration name is not sent to the service, but it is stored in the registry for all users on the machine. For details about the registration fields, see [Register Product dialog box](../../dlg/regist/index).
 
 If EmEditor is already registered, the command first unregisters the current registration. It then calls an API on `support.emeditor.com` to register EmEditor. Finally, it displays a UAC prompt so that it can store device data in `HKEY_LOCAL_MACHINE\SOFTWARE\EmSoft\EmEditor v3\Common`.
 
@@ -374,6 +374,6 @@ The command returns an error for Portable and Store installations. If an error o
 - If /c is not specified and the associated extensions of the configuration are the same, open the file with that configuration.
 - If a folder name is specified instead of a file name, the Open dialog box with that folder will be displayed.
 - Command line options are case sensitive. For instance /r will not be recognized if written as /R.
-- Escape sequences are always on when searching from the command line.
+- When searching in files from the command line, escape sequences are on unless /x or /xnr is specified. /ff does not use escape sequences.
 - A hyphen (-) can be used instead of a slash (/). For instance, -sp can be used instead of /sp.
 - To set EmEditor as the default text editor for Git, open Git Bash and type: git config --global core.editor "emeditor.exe -sp".

@@ -1,7 +1,6 @@
 # To Insert Special Characters
 
-Select **Advanced** under the **Edit** menu, and then select **Insert**
-**Special Character.**
+Select **Special Character** under the **Insert** menu.
 
 To insert emoji, kaomoji, or symbols from the Windows emoji panel, select [**Emoji**](../../cmd/insert/insert_emoji)
 under the **Insert** menu (Windows 10 version 1709 or later).
@@ -33,7 +32,7 @@ CTRL + SHIFT + ; (semi colon), the letter
 
 **A letter with a diaeresis and a grave**  Ǜ, ǜ
 
-CTRL + SHIFT + : (colon), CTRL + ' (apostrophe), the letter
+CTRL + SHIFT + : (colon), CTRL + \` (grave accent), the letter
 
 **A letter with a diaeresis and an acute**  Ǘ, ǘ, Ḯ, ḯ
 

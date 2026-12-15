@@ -3,7 +3,7 @@
 The **Snippets** plug-in is installed by default with EmEditor Professional. This plug-in allows you to insert words and phrases quickly. A snippet is a piece of text that you insert into your document and may contain plain text, placeholders, shell code, a macro, or regular expressions to
 transform text and various built-in and user-defined parameters. In the Snippets plug-in, you can create two types of items - snippets and macros.
 
-To use the **Snippets** plug-in, Click **![Snippets](../../images/plugin_snippets.webp)** on the **Plug-ins** bar. Or on the **Tools** menu, point to **Plug-ins**, and then click **Snippets**. The **Snippets** custom bar will appear.
+To use the **Snippets** plug-in, Click **![Snippets](../../images/plugin_snippets.webp)** on the **Plug-ins** bar. Or on the **Plug-ins** menu, click **Snippets**. The **Snippets** custom bar will appear.
 
 Right-clicking on the Snippets bar shows the following options:
 
@@ -46,7 +46,7 @@ To adjust the properties of the Snippets plug-in, right-click the Snippets Plug-
 |     |     |
 | --- | --- |
 | Custom Bar Position | sets the custom bar position. |
-| Run Background | allows the snippets to work even if you close the Snippets custom bar. |
+| Run in background | allows the snippets to work even if you close the Snippets custom bar. |
 | Default Shortcut Key | specifies the default shortcut key; the initial default shortcut key is TAB. |
 | Verbosity | adjusts the frequency of tips. |
 | Delay Time | adjusts the delay time before a tip appears. |

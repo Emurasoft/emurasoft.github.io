@@ -5,9 +5,8 @@
 ![Properties for All Configuration](../../images/allproperties.webp)
 (if you want to change all configurations) to display
 the **Display** page.
-2. Select **Quoted Line** from the list and click the **Text** button
-to change the color.
+2. Select **Quoted lines** from the list, and select a color from the **Text color** list box.
 
 ## Tips
 
-- Set characters in **Quote Marks** to define a line as **Quoted Line**.
+- Set characters in **Quote marks** to define which lines are **Quoted lines**.

@@ -65,7 +65,7 @@ is the set of all whitespace characters.
 | upper | Any uppercase character A-Z, and other uppercase character. |
 | xdigit | Any hexadecimal digit character, 0-9, a-f and A-F. |
 | word | Any word character - all alphanumeric characters plus the underscore. |
-| unicode | Any character whose code is greater than 255. (Regex.Boost only) |
+| unicode | Any character whose code is greater than 255. (Boost.Regex only) |
 
 ## Character Properties
 
@@ -94,7 +94,7 @@ The following property names can be used. For instance, "\\p{alnum}" is any alph
 | upper | Any uppercase character A-Z, and other uppercase character. |
 | xdigit | Any hexadecimal digit character, 0-9, a-f and A-F. |
 | word | Any word character - all alphanumeric characters plus the underscore. |
-| unicode | Any character whose code is greater than 255. (Regex.Boost only) |
+| unicode | Any character whose code is greater than 255. (Boost.Regex only) |
 | ascii | Any ASCII characters. (Onigmo only) |
 | Hiragana | Any Hiragana character. (Onigmo only) |
 | Katakana | Any Katakana character. (Onigmo only) |

@@ -6,4 +6,4 @@ or the [**Remove newline characters** command](../../cmd/convert/delete_cr_wrap)
 
 ## Tips
 
-- This operation will be disabled when lines are not wrapped.
+- **Insert Newline Characters** is disabled when lines are not wrapped. **Remove Newline Characters** is available whether or not lines are wrapped.

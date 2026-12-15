@@ -6,23 +6,23 @@ The following tables show how to specify newline characters.
 
 |     |     |
 | --- | --- |
-| Use Regular Expressions is on | \\n or \\r\\n (same meaning) |
-| Use Regular Expressions is off (Use Escape Sequence) | \\n or \\r\\n (same meaning) |
+| **Regular expressions** is selected | \\n or \\r\\n (same meaning) |
+| **Escape sequence** is selected | \\n or \\r\\n (same meaning) |
 
 ## Find in Files dialog box, Replace in Files dialog box - Find
 
 |     |     |
 | --- | --- |
-| Use Regular Expressions is on | \\r\\n, \\r, or \\n (depends on actual newline character) |
-| Use Regular Expressions is off (Use Escape Sequence) | \\n or \\r\\n (same meaning) |
+| **Regular expressions** is selected | \\r\\n, \\r, or \\n (depends on actual newline character) |
+| **Escape sequence** is selected | \\n or \\r\\n (same meaning) |
 
 ## Replace in Files dialog box - Replace with
 
 |     |     |     |
 | --- | --- | --- |
-|  | Keep Modified Files Open is on | Keep Modified Files Open is off |
-| Use Regular Expressions is on | \\r\\n, \\r, or \\n (depends on actual newline character) | \\r\\n, \\r, or \\n (depends on actual newline character) |
-| Use Regular Expressions is off (Use Escape Sequence) | \\n or \\r\\n (same meaning) | \\r\\n, \\r, or \\n (depends on actual newline character) |
+|  | **Keep modified files open** is on | **Keep modified files open** is off |
+| **Regular expressions** is selected | \\r\\n, \\r, or \\n (depends on actual newline character) | \\r\\n, \\r, or \\n (depends on actual newline character) |
+| **Escape sequence** is selected | \\n or \\r\\n (same meaning) | \\r\\n, \\r, or \\n (depends on actual newline character) |
 
 ## Tips
 
