@@ -1,7 +1,6 @@
 # Editor\_InsertClip
 
-클립보드 기록의 지정된 위치에 텍스트를 삽입합니다. 이 인라인 함수를 사용하거나 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
-메시지를 명시적으로 보낼 수 있습니다.
+클립보드 기록의 지정한 위치에 텍스트를 삽입합니다. 이 인라인 함수를 사용하거나 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
@@ -11,30 +10,30 @@ Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 `hwnd`
 
-보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `pszText`
 
-삽입될 텍스트를 지정합니다.
+삽입할 텍스트를 지정합니다.
 
 `iPos`
 
-클립보드 기록 내 이전 위치를 지정합니다.
+클립보드 기록에서의 이전 위치를 지정합니다.
 
 `nFlags`
 
-삽입되거나 삭제될 클립보드의 유형을 지정합니다.
+삽입하거나 제거할 클립보드 형식을 지정합니다.
 
 |     |     |
 | --- | --- |
-| SEL\_TYPE\_CHAR | 클립보드 유형은 일반 텍스트입니다. |
-| SEL\_TYPE\_LINE | 클립보드 유형은 텍스트의 줄입니다. |
-| SEL\_TYPE\_BOX | 클립보드 유형은 텍스트의 수직 선택입니다. |
+| SEL\_TYPE\_CHAR | 클립보드 형식이 일반 텍스트입니다. |
+| SEL\_TYPE\_LINE | 클립보드 형식이 텍스트 줄입니다. |
+| SEL\_TYPE\_BOX | 클립보드 형식이 텍스트의 세로 선택 영역입니다. |
 
 ## 반환 값
 
-반환 값은 새로운 텍스트가 삽입되는 클립보드 기록 내 위치입니다. 메시지가 실패한 경우, 반환 값은 -1입니다.
+반환 값은 새 텍스트가 삽입된 클립보드 기록에서의 위치입니다. 메시지가 실패하면 반환 값은 -1입니다.
 
 ## 버전
 
-EmEditor 버전 9 이상에서만 지원됩니다.
+EmEditor 버전 9.00 이상에서 지원됩니다.

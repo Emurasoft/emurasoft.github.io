@@ -1,7 +1,6 @@
 # EE\_REG\_SET\_VALUE
 
-EmEditor 설정에 따라 레지스트리 또는 INI 파일에 값을 설정합니다. 이 메시지를 명시적으로 또는
-[Editor\_RegSetValue](../macro/editor_regsetvalue) 인라인 함수를 사용하여 보낼 수 있습니다.
+EmEditor 설정에 따라 레지스트리 또는 INI 파일에 값을 설정합니다. 이 메시지를 명시적으로 보내거나 [Editor\_RegSetValue](../macro/editor_regsetvalue) 인라인 함수를 사용할 수 있습니다.
 
 ```cpp
 EE_REG_SET_VALUE
@@ -13,14 +12,14 @@ wParam = 0;
 
 `pRegSetValueInfo`
 
-[REG\_SET\_VALUE\_INFO 구조](../structure/reg_set_value_info) 에 대한 포인터입니다.
+[REG\_SET\_VALUE\_INFO 구조체](../structure/reg_set_value_info)에 대한 포인터입니다.
 
 ## 반환 값
 
-메시지가 성공한 경우, 반환 값은 ERROR\_SUCCESS입니다.
+메시지가 성공하면 반환 값은 ERROR\_SUCCESS입니다.
 
-메시지가 실패한 경우, 반환 값은 Winerror.h에서 정의된 0이아닌 오류 코드입니다.
+메시지가 실패하면 반환 값은 Winerror.h에 정의된 0이 아닌 오류 코드입니다.
 
 ## 버전
 
-EmEditor 버전 7 이상에서만 지원됩니다.
+EmEditor 버전 7.00 이상에서 지원됩니다.

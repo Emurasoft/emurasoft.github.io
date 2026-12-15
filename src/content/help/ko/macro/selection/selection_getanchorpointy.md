@@ -1,6 +1,6 @@
 # GetAnchorPointY 메서드 (Selection 개체)
 
-선택 영역의 원점의 줄 번호를 반환합니다.
+선택 영역의 기준 지점의 줄 번호를 반환합니다.
 
 ### \[JavaScript\]
 
@@ -18,13 +18,15 @@ yPos = document.selection.GetAnchorPointY( nFlags )
 
 `nFlags`
 
-다음의 값들의 결합을 지정합니다:
+다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
-| eePosView | 줄 번호를 보이게 반환합니다. |
-| eePosLogical | 문서의 시작으로부터 새로운 줄의 숫자로 정해진<br> 논리 줄 번호를 반환합니다. |
+| eePosView | 보기의 줄 번호를 반환합니다. |
+| eePosLogical | 문서의 처음부터의 개행 수로 결정되는 논리 줄 번호를 반환합니다. |
+| eePosCellLogical | 논리 좌표의 CSV 셀 단위입니다. |
+| eePosCellView | 보기 좌표의 CSV 셀 단위입니다. |
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.03 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.03 이상에서 지원됩니다.

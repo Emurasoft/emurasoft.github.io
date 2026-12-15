@@ -1,30 +1,36 @@
 # GetActivePointY 메서드 (Selection 개체)
 
-커서 위치에 줄 번호를 반환합니다.
+커서 위치의 줄 번호를 반환합니다.
 
 ### \[JavaScript\]
 
 ```javascript
-yPos = document.selection.GetActivePointY( nFlags );
+yPos = document.selection.GetActivePointY( nFlags [, iSel ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-yPos = document.selection.GetActivePointY( nFlags )
+yPos = document.selection.GetActivePointY( nFlags [, iSel ] )
 ```
 
 ## 매개 변수
 
 `nFlags`
 
-다음의 값들의 결합을 지정합니다:
+다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
-| eePosView | 줄 번호를 보이게 반환합니다. |
-| eePosLogical | 문서의 시작으로부터 새로운 줄의 숫자로 정해진<br> 논리 줄 번호를 반환합니다. |
+| eePosView | 보기의 줄 번호를 반환합니다. |
+| eePosLogical | 문서의 처음부터의 개행 수로 결정되는 논리 줄 번호를 반환합니다. |
+| eePosCellLogical | 논리 좌표의 CSV 셀 단위입니다. |
+| eePosCellView | 보기 좌표의 CSV 셀 단위입니다. |
+
+`iSel`
+
+선택 사항입니다. 선택 영역의 1부터 시작하는 인덱스를 지정합니다. 0을 지정하거나 생략하면 일반 선택 영역이 지정됩니다. 1 이상을 지정하면 `nFlags` 매개 변수는 eePosLogical이어야 합니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

@@ -1,6 +1,6 @@
 # Editor\_RegQueryValue
 
-EmEditor 설정에 따라 레지스트리 또는 INI 파일로부터 값을 검색합니다. 이 인라인 함수를 사용하거나 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 메시지를 명시적으로 보낼 수 있습니다.
+EmEditor 설정에 따라 레지스트리 또는 INI 파일에서 지정한 값의 데이터를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
@@ -10,12 +10,11 @@ Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValu
 
 `hwnd`
 
-보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `dwKey`
 
-키를 지정하려면 다음의 값들 중 하나를 지정합니다. EEREG\_CONFIG와 EEREG\_EMEDITORPLUGIN는 키를 지정하기 위해 pszConfig
-매개 변수를 필요로 합니다.
+키를 지정하려면 다음 값 중 하나를 지정합니다. EEREG\_CONFIG 및 EEREG\_EMEDITORPLUGIN은 키를 지정하기 위해 pszConfig 매개 변수가 필요합니다.
 
 |     |     |
 | --- | --- |
@@ -29,43 +28,40 @@ Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValu
 
 `pszConfig`
 
-EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN, 또는 EEREG\_EMEDITORUSERS가 선택되었을 때
-키를 지정하기 위해 추가할 문자열을 지정합니다.
+EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN 또는 EEREG\_EMEDITORUSERS를 선택한 경우 키를 지정하는 추가 문자열을 지정합니다.
 
 `pszValue`
 
-검색할 값의 이름을 지정합니다.
+가져올 값의 이름을 지정합니다.
 
 `dwType`
 
-lpData 매개 변수에 의해 가리키는 데이터의 유형을 지정할 다음의 값들 중 하나를 지정합니다.
+lpData 매개 변수가 가리키는 데이터의 유형을 지정하려면 다음 값 중 하나를 지정합니다.
 
 |     |     |
 | --- | --- |
-| REG\_BINARY | 어떤 형식의 바이너리 데이터. |
-| REG\_DWORD | 32 비트 숫자. |
-| REG\_SZ | null로 종료되는 유니코드 문자열 |
+| REG\_BINARY | 임의 형식의 이진 데이터입니다. |
+| REG\_DWORD | 32비트 숫자입니다. |
+| REG\_SZ | null로 끝나는 유니코드 문자열입니다. |
 
 `lpData`
 
-값의 데이터를 수신할 버퍼의 포인터입니다.
-이 매개 변수는 데이터가 REG\_BINARY 유형인 경우에만 NULL이 될 수 있습니다.
+값의 데이터를 받을 버퍼에 대한 포인터입니다. 데이터가 REG\_BINARY 유형인 경우에만 이 매개 변수는 NULL일 수 있습니다.
 
 `lpcbData`
 
-lpData 매개 변수에 의해 가리킨 버퍼의 크기를 바이트로 지정하는 변수에 대한 포인터 입니다.
-기능이 반환됬을 때 이 변수는 lpData에 복사된 데이터의 크기를 포함합니다.
+lpData 매개 변수가 가리키는 버퍼의 크기(바이트 단위)를 지정하는 변수에 대한 포인터입니다. 함수가 반환되면 이 변수에는 lpData에 복사된 데이터의 크기가 들어 있습니다.
 
 `dwFlags`
 
-이 매개 변수는 예정 되어있고 반드시 0 이어야 합니다.
+이 매개 변수는 예약되어 있으며 0이어야 합니다.
 
 ## 반환 값
 
-이 기능이 성공한 경우, 반환 값은 ERROR\_SUCCESS입니다.
+함수가 성공하면 반환 값은 ERROR\_SUCCESS입니다.
 
-이 기능이 실패한 경우, 반환 값은 Winerror.h에서 정의된 0이 아닌 오류 코드입니다.
+함수가 실패하면 반환 값은 Winerror.h에 정의된 0이 아닌 오류 코드입니다.
 
 ## 버전
 
-EmEditor 버전 7 이상에서만 지원됩니다.
+EmEditor 버전 7.00 이상에서 지원됩니다.

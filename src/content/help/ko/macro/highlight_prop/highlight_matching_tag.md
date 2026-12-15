@@ -1,7 +1,6 @@
 # HighlightMatchingTag 속성 (HighlightProp 개체)
 
-Corresponds to the **Highlight**
-**Matching Tag** 체크 박스 in the [**Highlight (2)** 탭](../../dlg/properties/highlight2/index) of 구성 속성.
+구성 속성의 [**강조 표시 (2)** 페이지](../../dlg/properties/highlight2/index)에 있는 **대응태그 강조하기** 체크 박스에 해당합니다.
 
 ### \[JavaScript\]
 
@@ -19,4 +18,4 @@ object.HighlightMatchingTag = b
 
 ## 버전
 
-Supported on 엠에디터 Professional Version 13.0.4 또는 later.
+EmEditor Professional 버전 13.0.4 이상에서 지원됩니다.

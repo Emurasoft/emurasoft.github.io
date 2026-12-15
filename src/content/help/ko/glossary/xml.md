@@ -1,3 +1,3 @@
 # XML
 
-다음을 참조하십시오: [확장 가능한 표시 언어](extensiblemarkuplanguage)
+[확장성 생성 언어](extensiblemarkuplanguage)를 _참조하십시오_.

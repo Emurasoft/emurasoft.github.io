@@ -1,0 +1,27 @@
+# EE\_GET\_FILTER
+
+현재 문서의 필터 문자열과 설정을 가져옵니다. 이 메시지를 명시적으로 보내거나 [Editor\_GetFilter](../macro/editor_filter) 인라인 함수를 사용할 수 있습니다.
+
+```cpp
+EE_GET_FILTER
+wParam = (WPARAM) (FILTER_INFO_EX*) pFilterInfo;
+lParam = (LPARAM)(int)iFilter;
+```
+
+## 매개 변수
+
+`pFilterInfo`
+
+[FILTER\_INFO\_EX](../structure/filter_info_ex) 구조체에 대한 포인터입니다.
+
+`iFilter`
+
+문자열과 설정을 가져올 필터의 인덱스를 지정합니다. 필터의 개수를 가져오려면 -1을 지정합니다.
+
+## 반환 값
+
+iFilter가 0 이상이고 메시지가 성공하면 반환 값은 TRUE입니다. iFilter가 -1이면 반환 값은 필터의 개수입니다.
+
+## 버전
+
+EmEditor Professional 버전 16.0 이상에서 지원됩니다.

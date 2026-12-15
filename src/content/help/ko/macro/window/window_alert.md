@@ -1,25 +1,29 @@
 # alert 메서드 (Window 개체)
 
-OK 버튼을 가진 간단한 대화 상자에 메시지를 표시합니다.
+확인 버튼이 있는 간단한 대화 상자에 메시지를 표시합니다.
 
 ### \[JavaScript\]
 
 ```javascript
-alert( strMessage );
+alert( strMessage, strMessage2 );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-alert strMessage
+alert strMessage, strMessage2
 ```
 
 ## 매개 변수
 
 `strMessage`
 
-나타낼 메시지를 지정합니다.
+표시할 메시지를 지정합니다.
+
+`strMessage2`
+
+선택 사항입니다. 첫 번째 메시지 아래에 표시할 추가 메시지를 지정합니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

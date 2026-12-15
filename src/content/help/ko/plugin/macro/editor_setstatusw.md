@@ -3,19 +3,31 @@
 상태 표시줄에 유니코드 메시지를 표시합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_STATUSW](../message/ee_set_statusw) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
-Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus );
+Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
 ```
 
 ## 매개 변수
 
 `hwnd`
 
-보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `szStatus`
 
 상태 표시줄에 표시할 메시지 텍스트를 지정합니다.
 
+`nFlags`
+
+다음 값의 조합을 지정합니다.
+
+| 값 | 의미 |
+| --- | --- |
+| STATUS\_FLAG\_NONE | 일반 색으로 메시지를 표시합니다. |
+| STATUS\_FLAG\_MESSAGE | 기본 강조 색으로 메시지를 표시합니다. |
+| STATUS\_FLAG\_WARNING | 노란색으로 메시지를 표시합니다. |
+| STATUS\_FLAG\_ERROR | 빨간색으로 메시지를 표시합니다. |
+| STATUS\_FLAG\_ERASE\_SHORTLY | 몇 초 동안 메시지를 표시한 다음 지웁니다. |
+
 ## 반환 값
 
-반환 값이 사용되지 않습니다.
+반환 값은 사용되지 않습니다.

@@ -1,6 +1,6 @@
 # StartOfLine 메서드 (Selection 개체)
 
-줄의 시작점으로 커서를 이동합니다.
+커서를 줄의 처음으로 이동합니다.
 
 ### \[JavaScript\]
 
@@ -19,18 +19,18 @@ document.selection.StartOfLine [ bExtend [, nFlags ] ]
 
 `bExtend`
 
-선택 사항입니다. 이동한 텍스트가 축소하였는지 아닌지의 여부를 지정합니다. 기본값은 false이고 이동한 텍스트는 축소됩니다.
+선택 사항입니다. 이동한 텍스트를 축소할지 여부를 지정합니다. 기본값은 false이며 이동한 텍스트는 축소됩니다.
 
 `nFlags`
 
-다음의 값들의 결합을 지정합니다:
+다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
-| eeLineView | 선을 보이게 지정합니다. |
+| eeLineView | 표시 줄을 지정합니다. |
 | eeLineLogical | 논리 줄을 지정합니다. |
-| eeLineHomeText | 공백을 제외한 텍스트의 시작점으로 이동합니다. |
+| eeLineHomeText | 공백을 제외한 텍스트의 처음으로 이동합니다. |
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

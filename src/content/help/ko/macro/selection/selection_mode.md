@@ -20,18 +20,16 @@ document.selection.Mode = nMode
 
 `nMode`
 
-다음의 값들의 결합을 지정합니다: 하지만, eeModeStream, eeModeLine, 및 eeModeBox은
-함께 결합될 수 없습니다. eeModeKeyboard만이 eeModeStream, eeModeLine, 또는 eeModeBox과 결합될 수 있습니다.
-속성을 설정할 때 eeModeSelected은 무시됩니다.
+다음 값의 조합을 지정합니다. 단, eeModeStream, eeModeLine, eeModeBox는 함께 사용할 수 없습니다. eeModeKeyboard만 eeModeStream, eeModeLine 또는 eeModeBox와 함께 사용할 수 있습니다. 속성을 설정할 때 eeModeSelected는 무시됩니다.
 
 |     |     |
 | --- | --- |
-| eeModeStream | 스트림 선택 모드. |
-| eeModeLine | 라인 선택 모드. |
-| eeModeBox | 수직 선택 모드. |
-| eeModeMask | 선택모드를 검사하는 마스크입니다. 속성을 설정하는데 사용할 수 없습니다.<br> Mode 속성을 검사하려면 AND 연산자를 사용하고 eeModeStream, eeModeLine, 및 eeModeBox와<br> 결과를 비교합니다. |
-| eeModeKeyboard | 키보드 선택 모드를 지정합니다. 이 값은 다른 값과 결합될 수 있습니다. |
-| eeModeSelected | 선택이 비어있지 않습니다. 속성을 검색할 때만 유효합니다. |
+| eeModeStream | 스트림 선택 모드입니다. |
+| eeModeLine | 줄 선택 모드입니다. |
+| eeModeBox | 세로 선택 모드입니다. |
+| eeModeMask | 선택 모드를 검사하기 위한 마스크입니다. 속성을 설정하는 데는 사용할 수 없습니다. Mode 속성을 검사하려면 AND 연산자를 사용하고 그 결과를 eeModeStream, eeModeLine, eeModeBox와 비교합니다. |
+| eeModeKeyboard | 키보드 선택 모드를 지정합니다. 이 값은 다른 값과 함께 사용할 수 있습니다. |
+| eeModeSelected | 선택 영역이 비어 있지 않습니다. 속성을 검색할 때만 유효합니다. |
 
 ## 예시
 
@@ -73,6 +71,4 @@ End If
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
-하지만, eeModeSelected은 엠에디터 프로페셔널 버전 5.00 이상에서만 지원되고,
-이 속성은 선택 모드가 비어있을 때라도 선택 모드를 반환합니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다. 단, EmEditor Professional 버전 5.00 이상에서는 eeModeSelected를 지원하며, 선택 영역이 비어 있어도 이 속성은 선택 모드를 반환합니다.

@@ -1,6 +1,6 @@
 # DetectDSV 속성 (FileProp 개체)
 
-구성 속성 [**파일** 탭](../../dlg/properties/file/index) 의 **DSV 검색 (사용자 정의된 구분 기호 구분)** 체크 박스에 해당합니다.
+구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **DSV 감지 (사용자 정의 구분 기호 구분)** 체크 박스에 해당합니다.
 
 ### \[JavaScript\]
 
@@ -18,4 +18,4 @@ object.DetectDSV = b
 
 ## 버전
 
-엠에디터 프로페셔널 버전 9.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 9.00 이상에서 지원됩니다.

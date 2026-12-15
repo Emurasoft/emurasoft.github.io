@@ -25,18 +25,16 @@ lParam = (LPARAM) (LPTSTR) pszUninstallParam;
 
 ## 반환 값
 
-반환 값은 다음의 값 중 하나입니다.
+반환 값은 다음 값 중 하나입니다.
 
 |     |     |
 | --- | --- |
 | UNINSTALL\_FALSE | 제거하지 않습니다. |
-| UNINSTALL\_SIMPLE\_DELETE | 플러그 인 DLL파일을 간단히 제거합니다. |
-| UNINSTALL\_RUN\_COMMAND | 지정된 명령을 실행합니다. |
+| UNINSTALL\_SIMPLE\_DELETE | 플러그 인 DLL 파일을 단순히 삭제합니다. |
+| UNINSTALL\_RUN\_COMMAND | 지정한 명령을 실행합니다. |
 
-반환 값이 TRUE인 경우, 플러그 인이 제거됩니다. 반환 값이 FALSE인 경우 플러그 인은 제거되지 않습니다.
+반환 값이 TRUE이면 플러그 인이 제거됩니다. 반환 값이 FALSE이면 플러그 인이 제거되지 않습니다.
 
 ## 버전
 
-버전 3 이상에서만 지원됩니다.
-하지만, 반환 값 UNINSTALL\_RUN\_COMMAND 와 pszUninstallCommand 매개변수와 pszUninstallParam 매개변수는
-EmEditor 버전 6 이상에서만 지원됩니다.
+버전 3.00 이상에서 지원됩니다. 단, 반환 값 UNINSTALL\_RUN\_COMMAND와 pszUninstallCommand 매개 변수 및 pszUninstallParam 매개 변수는 버전 6.00 이상에서 지원됩니다.

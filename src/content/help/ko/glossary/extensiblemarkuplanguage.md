@@ -1,3 +1,3 @@
-# 확장 가능한 표시 언어(XML)
+# 확장성 생성 언어 (XML)
 
-표준 일반화 표시 언어(Standard Generalized Markup Language (SGML))의 하위 모음. XML은 고정되지 않은 형식을 갖고 있으며, 더 유연하고 웹에 적합합니다.
+SGML(Standard Generalized Markup Language)의 하위 집합입니다. XML은 고정되지 않은 형식을 가지므로 웹에서 더 유연하고 적응성 있게 사용할 수 있습니다.

@@ -1,0 +1,33 @@
+# EE\_COMPARE
+
+두 파일을 비교합니다. 이 메시지를 명시적으로 보내거나 [Editor\_Compare](../macro/editor_compare) 인라인 함수를 사용할 수 있습니다.
+
+```cpp
+EE_COMPARE
+wParam = (WPARAM) (COMPARE_INFO*) pCompareInfo;
+lParam = 0;
+```
+
+## 매개 변수
+
+`pCompareInfo`
+
+[COMPARE\_INFO](../structure/compare_info) 구조체에 대한 포인터입니다.
+
+## 반환 값
+
+반환 값은 다음 값 중 하나일 수 있습니다. 오류가 발생하면 반환 값은 음수 값입니다.
+
+|     |     |
+| --- | --- |
+| E\_DOCUMENT\_1\_NOT\_FOUND | 첫 번째 문서를 찾을 수 없습니다. |
+| E\_DOCUMENT\_2\_NOT\_FOUND | 두 번째 문서를 찾을 수 없습니다. |
+| E\_FAIL | 지정되지 않은 오류입니다. |
+| E\_NOT\_MDI | 탭을 사용하도록 설정해야 합니다. |
+| S\_DIFF | 두 문서가 동일하지 않습니다. |
+| S\_MATCHED | 두 문서가 동일합니다. |
+| S\_MATCHED\_IGNORED | 무시한 부분을 제외하면 두 문서가 동일합니다. |
+
+## 버전
+
+EmEditor Professional 버전 17.7 이상에서 지원됩니다.

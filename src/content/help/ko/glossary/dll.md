@@ -1,3 +1,3 @@
-# 동적 링크 라이브러리 (DLL)
+# DLL
 
-더 자세한 내용을 위해 다음을 참조해 주십시오: [(동적 링크 라이브러리) Dynamic Link Library](dynamiclinklibrary)
+[동적 연결 라이브러리](dynamiclinklibrary)를 참조하십시오.

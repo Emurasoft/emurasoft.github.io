@@ -1,13 +1,12 @@
 # 연결 구성 명령
-
 ## 요약
 
-파일 유형의 구성을 연결합니다.
+파일 형식을 구성과 연결합니다.
 
 ## 설명
 
-어느 엠에디터의 구성이 특정한 파일 유형과 연결되는지 선택할 수 있는
-[**연결 구성** 대화 상자](../../dlg/configuration_associations/index) 를 표시합니다.
+특정 파일 형식에 연결할 EmEditor 구성을 선택할 수 있는
+[**연결 구성** 대화 상자](../../dlg/configuration_associations/index)를 표시합니다.
 
 ## 실행하는 방법
 
@@ -25,13 +24,13 @@ EEID_CONFIG_ASSOCIATE (3847)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(3847);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 3847

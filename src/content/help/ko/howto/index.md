@@ -1,4 +1,4 @@
-# 이용 방법
+# 방법
 
 ```{toctree}
 :maxdepth: 1
@@ -10,5 +10,9 @@ customize/index
 macro/index
 plugin/index
 window/index
+offline_registration/index
+stripe_sign_in/index
+registration/index
 mcp/index
+mac/index
 ```

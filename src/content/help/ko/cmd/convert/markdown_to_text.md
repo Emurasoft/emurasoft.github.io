@@ -1,0 +1,37 @@
+# Markdown에서 일반 텍스트로 명령
+
+## 요약
+
+선택한 텍스트를 Markdown에서 일반 텍스트로 변환합니다.
+
+## 설명
+
+선택한 텍스트를 Markdown에서 일반 텍스트로 변환합니다.
+
+## 실행하는 방법
+
+- 기본 메뉴: **변환** \> **인코드/디코드** \> **Markdown에서 일반 텍스트로**
+- [모든 명령](../tools/all_commands): **변환** \> **인코드/디코드** \> **Markdown에서 일반 텍스트로**
+- 도구 모음: 없음
+- 상태 표시줄: 없음
+- 기본 바로 가기 키: 없음
+
+## 플러그인 명령 ID
+
+```
+EEID_MARKDOWN_TO_TEXT (23282)
+```
+
+## 매크로
+
+### \[JavaScript\]
+
+```javascript
+editor.ExecuteCommandByID(23282);
+```
+
+### \[VBScript\]
+
+```vbscript
+editor.ExecuteCommandByID 23282
+```

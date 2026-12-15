@@ -1,0 +1,37 @@
+# 유니코드 정규형 폼 D(정규형 분해) 명령
+
+## 요약
+
+선택한 문자열에 유니코드 정규화 폼 D(정규형 분해) 적용.
+
+## 설명
+
+"[Unicode Standard Annex #15 Unicode Normalization Forms](http://unicode.org/reports/tr15/)"에 정의된 유니코드 정규화 형식 D(정준 분해)를 선택한 문자열에 적용합니다.
+
+## 실행하는 방법
+
+- 기본 메뉴: **변환** \> **인코드/디코드** \> **유니코드 정규형 폼 D(정규형 분해)**
+- [모든 명령](../tools/all_commands): **변환** \> **인코드/디코드** \> **유니코드 정규형 폼 D(정규형 분해)**
+- 도구 모음: 없음
+- 상태 표시줄: 없음
+- 기본 바로 가기 키: 없음
+
+## 플러그인 명령 ID
+
+```
+EEID_UNICODE_NORM_FD (4054)
+```
+
+## 매크로
+
+### \[JavaScript\]
+
+```javascript
+editor.ExecuteCommandByID(4054);
+```
+
+### \[VBScript\]
+
+```vbscript
+editor.ExecuteCommandByID 4054
+```

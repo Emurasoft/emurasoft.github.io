@@ -1,6 +1,6 @@
 # Count 속성 (DroppedFiles 컬렉션)
 
-삭제된 파일의 이름을 검색합니다.
+끌어서 놓은 파일의 수를 검색합니다.
 
 ### \[JavaScript\]
 
@@ -16,4 +16,4 @@ nCount = DroppedFiles.Count
 
 ## 버전
 
-엠에디터 프로페셔널 버전 8.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 8.00 이상에서 지원됩니다.

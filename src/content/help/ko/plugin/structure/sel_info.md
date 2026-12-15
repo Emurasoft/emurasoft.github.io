@@ -1,25 +1,34 @@
 # SEL\_INFO
 
-Editor\_GetMultiSel 인라인 함수
-( [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) 메시지)에 의해 사용됩니다.
+[Editor\_GetMultiSel](../macro/editor_getmultisel) 인라인 함수( [EE\_GET\_MULTI\_SEL](../../plugin/message/ee_get_multi_sel) 메시지)에서 사용됩니다.
 
 ```cpp
 typedef struct _SEL_INFO {
+	size_t cbSize;
 	POINT_PTR ptStart;
 	POINT_PTR ptEnd;
+	POINT_PTR ptCaret;
 } SET_INFO;
 ```
 
 ## 필드
 
+`cbSize`
+
+sizeof( SEL\_INFO )를 지정해야 합니다.
+
 `ptStart`
 
-선택 영역의 시작 지점을 지정합니다.
+선택 영역의 시작 위치를 지정합니다.
 
 `ptEnd`
 
-선택 영역의 끝 지점을 지정합니다.
+선택 영역의 끝 위치를 지정합니다.
+
+`ptCaret`
+
+선택 영역의 커서 위치를 지정합니다.
 
 ## 버전
 
-EmEditor 버전 13 이상에서만 지원됩니다.
+버전 13 이상에서 지원됩니다.

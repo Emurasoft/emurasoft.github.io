@@ -2,11 +2,11 @@
 
 ## 요약
 
-올바른 철자의 제안을 선택합니다 (여러 항목).
+올바른 맞춤법으로 이 제안을 선택합니다 (여러 항목).
 
 ## 설명
 
-올바른 철자의 제안을 선택하고 맞춤법이 틀린 단어를 제안된 문자로 대체합니다 (문서 전체는 아님).
+올바른 맞춤법으로 이 제안을 선택하고, 철자가 틀린 단어를 선택한 제안으로 바꿉니다 (문서 전체에는 적용되지 않음).
 
 ## 실행하는 방법
 
@@ -24,13 +24,13 @@ From EEID_SPELL_SUGGEST through EEID_SPELL_SUGGEST + 31 (from 8768 through 8768 
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(8768 + i);  // i is an integer from 0 through 31
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 8768 + i  ' i is an integer from 0 through 31

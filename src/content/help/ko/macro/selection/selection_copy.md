@@ -1,6 +1,6 @@
 # Copy 메서드 (Selection 개체)
 
-클립보드에 선택 영역을 복사합니다.
+선택 영역을 클립보드에 복사합니다.
 
 ### \[JavaScript\]
 
@@ -18,13 +18,13 @@ document.selection.Copy nFlags
 
 `nFlags`
 
-다음의 값들의 결합을 지정합니다:
+다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
-| eeCopyUnicode | 유니코드로 복사하기 (기본값). |
-| eeCopyQuotes | 따옴표안에 복사하기. |
+| eeCopyUnicode | 유니코드로 복사합니다(기본값). |
+| eeCopyQuotes | 따옴표로 묶어 복사합니다. |
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

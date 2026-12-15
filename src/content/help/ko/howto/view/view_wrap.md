@@ -1,21 +1,7 @@
-# 줄 바꾸기 모드 바꾸기
+# 줄 바꿈 모드를 변경하려면
 
-줄 바꾸기 모드를 하지 않기 위해서 도구 모음의
-![No Wrap](../../images/wrapnone.webp)
-를 클릭하고,  일정 개수의 문자로 줄바꾸기 하기 위해서는
-![Wrap by Characters](../../images/wrapbychar.webp) 를 클릭하고,
-창의 크기에 맞춰서 줄 바꾸기 하려면
-![Wrap by Window](../../images/wrapbywindow.webp)를 클릭하고
-페이지 크기에 맞춰 줄 바꾸기를 하려면
-![Wrap by Page](../../images/wrapbypage.webp)
-를 클릭하십시오.
+도구 모음에서 줄을 전혀 바꾸지 않으려면 ![줄 바꾸기 없음](../../images/wrapnone.webp)을, 지정한 문자 수로 줄을 바꾸려면 ![문자에 맞춰 줄 바꿈](../../images/wrapbychar.webp)을, 창 크기로 줄을 바꾸려면 ![창에 맞춰 줄 바꿈](../../images/wrapbywindow.webp)을, 페이지 크기로 줄을 바꾸려면 ![페이지에 줄 바꾸기](../../images/wrapbypage.webp)를 클릭합니다.
 
 ## 팁
 
-- 지정된 문자로 줄 바꾸기 할 때 문자를 바꾸려면
-
-![Properties for Current Configuration](../../images/properties.webp)
-(현재 구성만을 바꾸려면) 혹은
-![Properties for All Configuration](../../images/allproperties.webp)
-(모든 구성을 바꾸려면) 를 클릭해서
-**일반** 탭을 보이고 **일반 줄 마진** 그리고 **따옴표로 된 줄 마진** 을 바꾸십시오.
+- 문자에 맞춰 줄을 바꿀 때의 문자 수를 변경하려면 ![현재 구성 속성](../../images/properties.webp)(현재 구성만 변경하려는 경우) 또는 ![모든 구성의 속성](../../images/allproperties.webp)(모든 구성을 변경하려는 경우)을 클릭하여 **일반** 페이지를 표시하고 **일반 줄 여백** 및 **따옴표 붙은 줄여백**을 변경합니다.

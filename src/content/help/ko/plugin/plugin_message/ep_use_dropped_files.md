@@ -1,9 +1,9 @@
 # EP\_USE\_DROPPED\_FILES
 
-플러그 인이 삭제된 파일을 사용하기 원하는 지 여부를 검색합니다.
+플러그 인이 끌어 놓은 파일을 사용하려는지 여부를 조회합니다.
 
 ```
-EP_PRE_TRANSLATE_MSG
+EP_USE_DROPPED_FILES
 hwnd = hwndView;
 wParam = 0;
 lParam = 0;
@@ -13,12 +13,12 @@ lParam = 0;
 
 `hwndView`
 
-EmEditor 보기를 위한 창 핸들입니다.
+EmEditor 보기의 창 핸들입니다.
 
 ## 반환 값
 
-반환 값이 TRUE면 EmEditor는 삭제된 파일을 열지 않습니다.
+반환 값이 TRUE이면 EmEditor는 끌어 놓은 파일을 열지 않습니다.
 
 ## 버전
 
-EmEditor 버전 8 이상에서만 지원됩니다.
+버전 8.00 이상에서 지원됩니다.

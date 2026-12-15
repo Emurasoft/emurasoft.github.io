@@ -1,6 +1,6 @@
 # Paste 메서드 (Selection 개체)
 
-커서에 클립보드 내용을 삽입합니다.
+커서 위치에 클립보드의 내용을 삽입합니다.
 
 ### \[JavaScript\]
 
@@ -18,15 +18,15 @@ document.selection.Paste nFlags
 
 `nFlags`
 
-다음의 값들의 결합을 지정합니다:
+다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
-| eeCopyUnicode | 유니코드로 붙여넣습니다 (기본값). |
-| eeCopyQuotes | 따옴표 안에 붙여넣습니다. |
-| eeCopyNL | 새로운 줄과 붙여넣습니다. |
-| eeCopySystemDefault | [시스템 초기 인코딩](../../glossary/systemdefaultencoding) 으로 붙여넣습니다. |
+| eeCopyUnicode | 유니코드로 붙여 넣습니다(기본값). |
+| eeCopyQuotes | 따옴표로 묶어 붙여 넣습니다. |
+| eeCopyNL | 개행 문자와 함께 붙여 넣습니다. |
+| eeCopySystemDefault | [시스템 기본 인코딩](../../glossary/index)으로 붙여 넣습니다. |
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

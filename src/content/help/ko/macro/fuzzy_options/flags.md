@@ -1,0 +1,32 @@
+# Flags 속성 (FuzzyOptions 개체)
+
+플래그를 설정하거나 검색합니다.
+
+값은 0이거나 다음 값의 조합이어야 합니다.
+
+|  |  |
+| --- | --- |
+| eeFuzzyIgnoreCombining | 분음 부호, 탁점, 반탁점과 같은 결합 문자를 무시합니다. |
+| eeFuzzyIgnoreEmoji | 이모지 시퀀스를 무시합니다. |
+| eeFuzzyIgnoreKanaSize | 작은 가나 문자와 큰 가나 문자의 차이를 무시합니다. |
+| eeFuzzyIgnoreKanaType | 히라가나 문자와 가타카나 문자의 차이를 무시합니다. |
+| eeFuzzyIgnoreVS | 이체자 선택자(Variation Selector)를 무시합니다. |
+| eeFuzzyIgnoreWidth | 반자와 전자 문자의 차이를 무시합니다. 전자 형식은 중국어 및 일본어 문자에서 사용되는 서식 구분입니다. |
+
+### \[JavaScript\]
+
+```javascript
+n = obj.Flags;
+obj.Flags = n;
+```
+
+### \[VBScript\]
+
+```vbscript
+n = obj.Flags;
+obj.Flags = n;
+```
+
+## 버전
+
+EmEditor Professional 버전 22.0 이상에서 지원됩니다.

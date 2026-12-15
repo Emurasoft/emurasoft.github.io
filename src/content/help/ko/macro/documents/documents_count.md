@@ -1,6 +1,6 @@
 # Count 속성 (Documents 컬렉션)
 
-문서의 수를 검색합니다.
+문서 수를 검색합니다.
 
 ### \[JavaScript\]
 
@@ -30,4 +30,4 @@ alert "Number of Documents: " & editor.Documents.Count
 
 ## 버전
 
-엠에디터 프로페셔널 버전 5.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 5.00 이상에서 지원됩니다.

@@ -1,6 +1,6 @@
 # Editor\_DocGetConfigA
 
-ASNI 문자열로 지정된 문서를 위해 선택된 구성 이름을 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_CONFIGA](../message/ee_get_configa) 메시지를 명시적으로 보낼 수 있습니다.
+지정한 문서에 선택된 구성 이름을 ANSI 문자열로 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_CONFIGA](../message/ee_get_configa) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
@@ -10,20 +10,20 @@ Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
 
 `hwnd`
 
-보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `iDoc`
 
-대상 문서의 인덱스를 지정합니다. -1이 지정된 경우, 현재 활성화 중인 문서가 대상으로 지정됩니다.
+대상 문서의 인덱스를 지정합니다. -1을 지정하면 현재 활성 문서가 대상이 됩니다.
 
 `szConfigName`
 
-구성 이름을 수신할 버퍼를 지정합니다. 버퍼의 크기는 최소 MAX\_CONFIG\_NAME 바이트이어야 합니다.
+구성 이름을 받을 버퍼를 지정합니다. 버퍼의 크기는 최소 MAX\_CONFIG\_NAME바이트여야 합니다.
 
 ## 반환 값
 
-반환 값이 사용되지 않습니다.
+반환 값은 사용되지 않습니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 5.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 5.00 이상에서 지원됩니다.

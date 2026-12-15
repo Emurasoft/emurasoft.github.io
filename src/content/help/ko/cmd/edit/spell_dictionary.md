@@ -2,15 +2,11 @@
 
 ## 요약
 
-맞춤법을 확인하기 위해 이 사전을 선택합니다 (여러 항목).
+맞춤법 검사에 사용할 이 사전을 선택합니다 (여러 항목).
 
 ## 설명
 
-맞춤법을 확인하기 위해 이 사전을 선택합니다. 엠에디터의 설치 프로그램은 미국 영어 사전을 포함하고 있습니다.
-추가 사전은 **[OpenOffice.org wiki](http://wiki.services.openoffice.org/wiki/Dictionaries)**
-에서 다운로드 할수 있습니다.
-사전을 추가하기 위해서는, `*.dic` 과 `*.aff` 파일을 복사하여 엠에디터 설치 폴더의 **사전** 하위 폴더에
-넣습니다. (일반적으로, C:\\Program Files\\EmEditor\\Dictionaries 입니다.)
+맞춤법 검사에 사용할 이 사전을 선택합니다. EmEditor 설치 프로그램에는 미국 영어 사전이 포함되어 있습니다. 추가 사전은 **[OpenOffice.org wiki](https://wiki.openoffice.org/wiki/Dictionaries)**에서 다운로드할 수 있습니다. 사전을 추가하려면 `*.dic` 및 `*.aff` 파일을 EmEditor 설치 폴더(보통 C:\\Program Files\\EmEditor\\Dictionaries)의 **Dictionaries** 하위 폴더에 복사하십시오.
 
 ## 실행하는 방법
 

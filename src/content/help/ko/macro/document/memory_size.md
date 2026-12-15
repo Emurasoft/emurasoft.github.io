@@ -1,0 +1,21 @@
+# MemorySize 속성
+
+문서의 큰 청크당 최대 메모리 크기를 검색하거나 설정합니다. 기본값은 **사용자 지정** 대화 상자의 [**고급** 페이지](../../dlg/customize/advanced/index)에 있는 **메모리 사이즈** 텍스트 상자에서 지정할 수 있습니다. 속성 getter(n = document.MemorySize)는 항상 성공하지만, 문서가 이미 지정한 크기보다 큰 메모리를 사용하고 있으면 setter(document.MemorySize = n)가 예외를 발생시킬 수 있습니다.
+
+### \[JavaScript\]
+
+```javascript
+n = document.MemorySize;
+document.MemorySize = n;
+```
+
+### \[VBScript\]
+
+```vbscript
+n = document.MemorySize
+document.MemorySize = n
+```
+
+## 버전
+
+EmEditor Professional 버전 17.8 이상에서 지원됩니다.

@@ -1,7 +1,6 @@
 # EE\_EXEC\_COMMAND
 
-지정된 명령을 실행합니다. 이 메시지를 명시적으로 보내거나
-[Editor\_ExecCommand](../macro/editor_execcommand) 인라인 함수를 사용할 수 있습니다.
+지정한 명령을 실행합니다. 이 메시지를 명시적으로 보내거나 [Editor\_ExecCommand](../macro/editor_execcommand) 인라인 함수를 사용할 수 있습니다.
 
 ```cpp
 EE_EXEC_COMMAND
@@ -13,8 +12,8 @@ lParam = 0;
 
 `nCmdID`
 
-실행될 명령의 식별자입니다. [Command IDs](../cmdid/index) 를 참고하십시오.
+실행할 명령의 식별자입니다. [명령 ID](../cmdid/index)를 참조하십시오.
 
 ## 반환 값
 
-반환 값이 사용되지 않습니다.
+반환 값은 사용되지 않습니다.

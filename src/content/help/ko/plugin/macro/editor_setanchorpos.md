@@ -1,6 +1,6 @@
 # Editor\_SetAnchorPos
 
-선택 영역의 원점을 설정합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_ANCHOR\_POS](../message/ee_set_anchor_pos) 메시지를 명시적으로 보낼 수 있습니다.
+선택 영역의 시작점을 설정합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_ANCHOR\_POS](../message/ee_set_anchor_pos) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
@@ -10,24 +10,22 @@ Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 `hwnd`
 
-보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `nLogical`
 
-다음의 값 중 하나를 지정합니다.
+다음 값 중 하나를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
-| **값** | **의미** |
-| POS\_VIEW | 좌표를 표시합니다. |
-| POS\_LOGICAL\_A | 논리 좌표 (더블 바이트 문자를 2로 계산) |
-| POS\_LOGICAL\_W | 논리 좌표 (더블 바이트 문자를 1로 계산) |
+| POS\_VIEW | 표시 좌표 |
+| POS\_LOGICAL\_A | 논리 좌표(더블바이트 문자를 2로 계산) |
+| POS\_LOGICAL\_W | 논리 좌표(더블바이트 문자를 1로 계산) |
 
 `pptPos`
 
-선택 영역의 원점을 지정하는 [POINT\_PTR 구조](../structure/point_ptr) 에 대한
-포인터입니다.
+선택 영역의 시작점을 지정하는 [POINT\_PTR 구조체](../structure/point_ptr)에 대한 포인터입니다.
 
 ## 반환 값
 
-반환 값이 사용되지 않습니다.
+반환 값은 사용되지 않습니다.

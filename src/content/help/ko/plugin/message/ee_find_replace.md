@@ -1,0 +1,27 @@
+# EE\_FIND\_REPLACE
+
+문자열을 검색하거나 바꿉니다. 이 메시지를 명시적으로 보내거나 [Editor\_FindReplace](../macro/editor_findreplace) or [Editor\_BatchFindReplace](../macro/editor_batchfindreplace) 인라인 함수를 사용할 수 있습니다.
+
+```cpp
+EE_FIND_REPLACE
+wParam = (WPARAM) (BATCH_INFO*) pBatchInfo;
+lParam = (LPARAM) (FIND_REPLACE_INFO*) pFindReplaceInfo;
+```
+
+## 매개 변수
+
+`pBatchInfo`
+
+[BATCH\_INFO 구조체](../structure/batch_info)에 대한 포인터입니다. 일괄 검색을 지정하지 않으면 이 매개 변수는 NULL일 수 있습니다.
+
+`pFindReplaceInfo`
+
+[FIND\_REPLACE\_INFO 구조체](../structure/find_replace_info)에 대한 포인터입니다. pBatchInfo가 NULL이 아니면 이 매개 변수로 FIND\_REPLACE\_INFO 구조체의 배열을 지정할 수 있습니다.
+
+## 반환 값
+
+검색한 문자열을 찾으면 S\_OK를, 찾지 못하면 S\_FALSE를 반환합니다. 오류가 발생하면 반환 값은 음수 값입니다. 음수 값에는 사용자가 검색을 취소한 경우의 E\_ABORT와 심각한 오류가 발생한 경우의 E\_FAIL이 있습니다.
+
+## 버전
+
+버전 15.7 이상에서 지원됩니다.

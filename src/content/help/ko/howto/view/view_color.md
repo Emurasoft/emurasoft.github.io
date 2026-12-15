@@ -1,9 +1,5 @@
-# 텍스트 색깔을 바꾸기
+# 텍스트 색을 변경하려면
 
-1. **디스플레이** 탭을 디스플레이 하기 위해서
-![Properties for Current Configuration](../../images/properties.webp)
-(현재 구성만을 바꾸려면) 혹은
-![Properties for All Configuration](../../images/allproperties.webp)
-(모든 구성을 바꾸려면) 을 클릭해 주십시오.
-2. 아이템 혹은 목록의 아이템을 선택해 주십시오.
-3. **텍스트 색깔** 버튼 혹은 **배경 색** 버튼을 색깔을 바꾸기 위해서 클릭해 주십시오.
+1. ![현재 구성 속성](../../images/properties.webp)(현재 구성만 변경하려는 경우) 또는 ![모든 구성의 속성](../../images/allproperties.webp)(모든 구성을 변경하려는 경우)을 클릭하여 **디스플레이** 페이지를 표시합니다.
+2. 목록에서 항목을 하나 이상 선택합니다.
+3. **텍스트 색** 버튼이나 **배경색** 버튼을 클릭하여 색을 변경합니다.

@@ -1,7 +1,4 @@
-# 다른 표시로 CR 과 LF 나타내기
+# CR과 LF를 다른 기호로 표시하려면
 
-1. **표시** 탭을 나타내기 위해서  ![Properties for Current Configuration](../../images/properties.webp)
-(현재 구성만 바꾸고 싶다면) 또는
-![Properties for All Configuration](../../images/allproperties.webp)
-(모든 구성을 바꾸고 싶다면)를 클릭하십시오.
-2. **다른 표시로 CR 그리고 LF 보이기를 체크하십시오.**
+1. ![현재 구성 속성](../../images/properties.webp)(현재 구성만 변경하려는 경우) 또는 ![모든 구성 속성](../../images/allproperties.webp)(모든 구성을 변경하려는 경우)을 클릭하여 **표시** 페이지를 표시합니다.
+2. **CR과 LF를 다른 편집 기호로 보이기**를 선택합니다.

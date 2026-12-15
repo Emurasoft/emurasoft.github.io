@@ -1,14 +1,11 @@
 # 링크
 
-## 공식 엠에디터 웹사이트
+## 공식 EmEditor 웹 사이트
 
- \- 엠에디터 사용자 웹사이트
+EmEditor 사용자 웹 사이트
 
- \- AutoAppend, ColorPicker, and CopyOnSelect plug-ins.
+ \- AutoAppend, ColorPicker, CopyOnSelect 플러그 인.
 
- \- AspellChecker (spellcheck with Aspell), Ctagger (interface to ctags), and MoveEd plug-ins.
+ \- 웹 마스터를 위한 정규식 및 EmEditor 설정에 관한 토론.
 
- \- Regular expression and discussion on setting up 엠에디터
-for webmasters.
-
- \- 도움말과 매뉴얼 사용에 대한 커뮤니티.
+ \- Help & Manual 사용자를 위한 커뮤니티.

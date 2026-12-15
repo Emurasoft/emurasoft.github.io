@@ -1,0 +1,37 @@
+# Editor\_Unpivot
+
+CSV 데이터를 평면화하여 열을 행으로 변환합니다. 이 인라인 함수를 사용하거나 [EE\_UNPIVOT](../message/ee_unpivot) 메시지를 명시적으로 보낼 수 있습니다.
+
+```cpp
+HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );
+```
+
+## 매개 변수
+
+`hwnd`
+
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
+
+`pszSelect`
+
+피벗을 해제할 열을 선택하는 문자열을 지정합니다. 예: "2-5", "3-", "1,3,5". 이 필드는 비워 둘 수 없습니다.
+
+`pszAttrLabel`
+
+만들 특성 열의 머리글 레이블을 지정합니다.
+
+`pszValueLabel`
+
+만들 값 열의 머리글 레이블을 지정합니다.
+
+`nFooter`
+
+바닥글의 행 수를 지정합니다. 바닥글 행은 변환되지 않습니다.
+
+## 반환 값
+
+실패하면 반환 값은 음수 값입니다.
+
+## 버전
+
+버전 21.4 이상에서 지원됩니다.

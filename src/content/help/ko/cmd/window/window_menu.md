@@ -2,12 +2,12 @@
 
 ## 요약
 
-지정된 문서로 전환합니다 (여러 문서).
+지정한 문서로 전환합니다(여러 항목).
 
 ## 설명
 
-지정된 엠에디터 문서로 전환합니다. 지정된 문서가 최소화된 경우, 일반 크기로 복원합니다.
-이 명령은 여러 메뉴 항목을 포함하고 있습니다.
+지정한 EmEditor 문서로 전환합니다. 지정한 문서가 최소화되어 있으면 원래
+크기로 복원됩니다. 이 명령은 여러 메뉴 항목으로 구성됩니다.
 
 ## 실행하는 방법
 
@@ -25,14 +25,14 @@ From EEID_WINDOW_MENU through EEID_WINDOW_MENU + 255 (from 5376 through 5376 + 2
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(5376 + i);  // i is an integer from 0
 through 255
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 5376 + i   ' i is an integer from 0

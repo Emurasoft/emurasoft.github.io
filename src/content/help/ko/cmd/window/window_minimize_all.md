@@ -6,7 +6,7 @@
 
 ## 설명
 
-열려있는 모든 엠에디터 창을 최소화합니다.
+열려 있는 모든 EmEditor 창을 최소화합니다.
 
 ## 실행하는 방법
 
@@ -24,13 +24,13 @@ EEID_WINDOW_MINIMIZE_ALL (4244)
 
 ## 매크로
 
-### \[JavaScript\]
+## \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4244);
 ```
 
-### \[VBScript\]
+## \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4244

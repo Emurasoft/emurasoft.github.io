@@ -1,6 +1,6 @@
 # EndOfLine 메서드 (Selection 개체)
 
-현재 줄의 끝 지점으로 커서를 이동합니다.
+커서를 현재 줄의 끝으로 이동합니다.
 
 ### \[JavaScript\]
 
@@ -18,17 +18,17 @@ document.selection.EndOfLine [ bExtend [, nFlags ] ]
 
 `bExtend`
 
-선택 사항입니다. 이동한 텍스트가 축소하였는지 아닌지의 여부를 지정합니다. 기본값은 false이고 이동한 텍스트는 축소됩니다.
+선택 사항입니다. 이동한 텍스트를 축소할지 여부를 지정합니다. 기본값은 false이며 이동한 텍스트는 축소됩니다.
 
 `nFlags`
 
-선택 사항입니다. 다음의 값들의 결합을 지정합니다:
+선택 사항입니다. 다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
-| eeLineView | 보이기 선을 지정합니다. |
-| eeLineLogical | 논리적 선을 지정합니다. |
+| eeLineView | 보기 줄을 지정합니다. |
+| eeLineLogical | 논리 줄을 지정합니다. |
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

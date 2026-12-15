@@ -1,7 +1,6 @@
 # TEMP\_INFO
 
-[EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지와
-[EVENT\_TEMP\_SAVING 이벤트](../event/index) 에 의해 사용됩니다.
+[EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지 및 [EVENT\_TEMP\_SAVING 이벤트](../event/index)에서 사용됩니다.
 
 ```cpp
 typedef struct _TEMP_INFO {
@@ -21,24 +20,23 @@ typedef struct _TEMP_INFO {
 
 `cbSize`
 
-바이트로 나타낸 데이터 구조의 크기입니다. [EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지를 보내기 이전에 이 멤버를
-sizeof( TEMP\_INFO )로 설정합니다.
+이 데이터 구조체의 크기(바이트 단위)입니다. [EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지를 보내기 전에 이 멤버를 sizeof( TEMP\_INFO )로 설정하십시오.
 
 `pszTempText`
 
-새로운 문서로 열기 원하는 메모리에 임시 텍스트를 지정합니다.
+새 문서로 열 메모리상의 임시 텍스트를 지정합니다.
 
 `pszTitle`
 
-새로운 문서의 제목을 지정합니다.
+새 문서의 제목을 지정합니다.
 
 `pszIconPath`
 
-새로운 문서로 사용하기 원하는 아이콘의 경로와 파일 이름을 지정합니다.
+새 문서에 사용할 아이콘의 경로와 파일 이름을 지정합니다.
 
 `pszConfig`
 
-새로운 문서가 사용되어야 하는 구성의 이름을 지정합니다.
+새 문서가 사용할 구성의 이름을 지정합니다.
 
 `ptInitialCaret`
 
@@ -46,7 +44,7 @@ sizeof( TEMP\_INFO )로 설정합니다.
 
 `nID`
 
-임시 텍스트를 활성화하거나 닫기 원할 때 ID를 지정합니다.
+임시 텍스트를 활성화하거나 닫을 때 ID를 지정합니다.
 
 `nEncoding`
 
@@ -54,14 +52,16 @@ sizeof( TEMP\_INFO )로 설정합니다.
 
 `nFlags`
 
-다음의 값 중 하나를 지정합니다.
+다음 값 중 하나를 지정합니다.
 
 |     |     |
 | --- | --- |
-| TEMP\_INFO\_OPEN | nID가 0인 경우 임시 텍스트를 엽니다. nID가 0이 아닌 경우 기존의 임시 텍스트를 활성화합니다. |
-| TEMP\_INFO\_CLOSE | nID로 지정된 임시 텍스트를 닫습니다. |
-| TEMP\_INFO\_SAVE | nID로 지정된 임시 텍스트를 저장합니다. |
+| TEMP\_INFO\_OPEN | nID가 0이면 임시 텍스트를 엽니다. nID가 0이 아니면 기존 임시 텍스트를 활성화합니다. |
+| TEMP\_INFO\_CLOSE | nID로 지정한 임시 텍스트를 닫습니다. |
+| TEMP\_INFO\_SAVE | nID로 지정한 임시 텍스트를 저장합니다. |
+| TEMP\_INFO\_QUIT | nID로 지정한 임시 텍스트를 저장하지 않고 닫습니다. |
+| TEMP\_INFO\_NO\_ID | ID를 설정하지 않고 임시 텍스트를 엽니다. 이 플래그로 연 문서는 사용자가 **파일** 메뉴에서 **다른 이름으로 저장**을 선택하면 파일로 저장할 수 있습니다. |
 
 ## 버전
 
-EmEditor 버전 9 이상에서만 지원됩니다.
+버전 9.00 이상에서 지원됩니다.

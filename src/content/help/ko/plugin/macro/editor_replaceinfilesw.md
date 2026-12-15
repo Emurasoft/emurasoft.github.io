@@ -1,6 +1,6 @@
 # Editor\_ReplaceInFilesW
 
-지정된 위치의 다중 파일에 유니코드 문자열을 교체합니다. 이 인라인 함수를 사용하거나 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 메시지를 명시적으로 보낼 수 있습니다.
+지정한 위치의 여러 파일에서 유니코드 문자열을 바꿉니다. 이 인라인 함수를 사용하거나 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 메시지를 명시적으로 보낼 수 있습니다. 이 인라인 함수는 더 이상 사용되지 않습니다. 새 플러그 인에서는 대신 [Editor\_ReplaceInFiles 인라인 함수](editor_replaceinfiles)를 사용해야 합니다.
 
 ```cpp
 Editor_ReplaceInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
@@ -10,16 +10,16 @@ Editor_ReplaceInFilesW( HWND hwnd, GREP_INFOW pGrepInfo );
 
 `hwnd`
 
-보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `pGrepInfo`
 
-[GREP\_INFOW 구조](../structure/grep_infow) 에 대한 포인터를 지정합니다.
+[GREP\_INFOW 구조체](../structure/grep_infow)에 대한 포인터를 지정합니다.
 
 ## 반환 값
 
-사용자가 중단하는 경우 FALSE를 반환하고, 그렇지 않는 경우 TRUE를 반환합니다.
+사용자가 중단하면 FALSE를 반환하고, 그렇지 않으면 TRUE를 반환합니다.
 
 ## 버전
 
-EmEditor 버전 4.02 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.02 이상에서 지원됩니다.

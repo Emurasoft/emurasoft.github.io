@@ -1,0 +1,39 @@
+# DeleteFile 메서드 (Shell 개체)
+
+지정한 하나 이상의 파일을 삭제합니다.
+
+### \[JavaScript\]
+
+```javascript
+shell.DeleteFile( strFile );
+```
+
+### \[VBScript\]
+
+```vbscript
+shell.DeleteFile strFile
+```
+
+## 매개 변수
+
+`strFile`
+
+삭제할 파일의 이름입니다. 경로의 마지막 구성 요소에 와일드카드 문자를 포함할 수 있습니다.
+
+## 예시
+
+### \[JavaScript\]
+
+```javascript
+shell.DeleteFile( "C:\\\\Test\\\\\*.txt" );
+```
+
+### \[VBScript\]
+
+```vbscript
+shell.DeleteFile "C:\\Test\\\*.txt"
+```
+
+## 버전
+
+EmEditor Professional 버전 22.1 이상에서 지원됩니다.

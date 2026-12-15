@@ -1,8 +1,4 @@
-# 백업 만들기
+# 백업을 만들려면
 
-1. **백업** 탭을 디스플레이 하기 위해
-![Properties for Current Configuration](../../images/properties.webp)
-(현재 구성만을 바꾸려면) 혹은
-![Properties for All Configuration](../../images/allproperties.webp)
-(모든 구성을 바꾸려면)을 클릭해 주십시오.
-2. **백업 폴더에 백업을 저장하기** 를 체크하시고, **백업 폴더** 를 지정해 주십시오.
+1. ![현재 구성 속성](../../images/properties.webp)(현재 구성만 변경하려는 경우) 또는 ![모든 구성 속성](../../images/allproperties.webp)(모든 구성을 변경하려는 경우)을 클릭하여 **백업** 페이지를 표시합니다.
+2. **백업 폴더에 백업 저장**을 선택하고 **백업 폴더**를 지정합니다.

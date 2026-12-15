@@ -1,6 +1,6 @@
 # CUSTOM\_BAR\_CLOSE\_INFO
 
-[EVENT\_CUSTOM\_BAR\_CLOSED 이벤트](../event/index) 에 의해 사용됩니다.
+[EVENT\_CUSTOM\_BAR\_CLOSED 이벤트](../event/index)에서 사용됩니다.
 
 ```cpp
 typedef struct _CUSTOM_BAR_CLOSE_INFO {
@@ -14,29 +14,29 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 `nID`
 
-\[입력\] custom bar ID (사용자 지정 모음 ID).
+\[in\] 사용자 지정 바 ID입니다.
 
 `iPos`
 
-\[입력\] 닫히기 바로 직전 사용자 지정 모음의 위치
+\[in\] 닫히기 직전의 사용자 지정 바 위치입니다.
 
 |     |     |
 | --- | --- |
-| 0 | 창의 왼쪽 |
-| 1 | 창의 상단 |
-| 2 | 창의 오른쪽 |
-| 3 | 창의 하단 |
+| 0 | 창의 왼쪽. |
+| 1 | 창의 위쪽. |
+| 2 | 창의 오른쪽. |
+| 3 | 창의 아래쪽. |
 
 `dwFlags`
 
-\[출력\] 사용자 지정 모음이 닫히게 된 원인.
+\[out\] 사용자 지정 바가 닫힌 이유입니다.
 
 |     |     |
 | --- | --- |
-| 0 | 사용자 지정 모음이 사용자에 의해 닫힘. |
-| CLOSED\_FRAME\_WINDOW | 프레임 창이 닫힘. |
-| CLOSED\_ANOTHER\_CUSTOM\_BAR | 사용자 지정 모음이 또다른 사용자 지정 모음이 열림으로 인해 닫힘. |
+| 0 | 사용자가 사용자 지정 바를 닫았습니다. |
+| CLOSED\_FRAME\_WINDOW | 프레임 창이 닫히고 있습니다. |
+| CLOSED\_ANOTHER\_CUSTOM\_BAR | 다른 사용자 지정 바가 열렸기 때문에 사용자 지정 바가 닫혔습니다. |
 
 ## 버전
 
-엠에디터 프로페셔널 버전 6.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 6.00 이상에서 지원됩니다.

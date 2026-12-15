@@ -1,6 +1,6 @@
 # 사용자 지정
 
-이용 방법
+방법
 
 ```{toctree}
 :maxdepth: 1
@@ -24,4 +24,5 @@ usage_ruler
 usage_scroll
 virtual_space
 wrap_indent
+tools_external.md
 ```

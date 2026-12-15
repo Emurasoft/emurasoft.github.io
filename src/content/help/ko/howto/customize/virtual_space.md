@@ -1,7 +1,4 @@
-# 가상 공간 활성화하기
+# 가상 공간을 사용하려면
 
-1. **일반** 탭을 디스플레이 하기 위해서 ![Properties for Current Configuration](../../images/properties.webp)
-(현재 구성만을 바꾸려면)또는
-![Properties for All Configuration](../../images/allproperties.webp)
-(모든 구성을 바꾸려면)를 클릭해 주십시오.
-2. **가상 공간 활성화** 를 체크해 주십시오.
+1. ![현재 구성 속성](../../images/properties.webp)(현재 구성만 변경하려는 경우) 또는 ![모든 구성 속성](../../images/allproperties.webp)(모든 구성을 변경하려는 경우)을 클릭하여 **일반** 페이지를 표시합니다.
+2. **가상 공간 활성화**를 선택합니다.

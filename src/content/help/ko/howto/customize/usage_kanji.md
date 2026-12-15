@@ -1,5 +1,4 @@
-# 일본어 JIS 혹은 EUC 코드 파일 열기
+# 일본어 JIS 또는 EUC 코드 파일을 열려면
 
-1. 파일 탭을 디스플레이 하기 위해서![Properties for Current Configuration](../../images/properties.webp)
-을 클릭하십시오.
-2. **인코딩 열기** 콤보 상자로부터 **일본어 (자동검색)** 을 선택하십시오.
+1. ![현재 구성 속성](../../images/properties.webp)을 클릭하여 파일 페이지를 표시합니다.
+2. **여는 인코딩** 콤보 상자에서 **일본어 (자동 검색)**를 선택합니다.

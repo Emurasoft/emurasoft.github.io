@@ -1,6 +1,6 @@
 # SetAnchorPoint 메서드 (Selection 개체)
 
-선택 영역의 원점을 설정합니다.
+선택 영역의 기준 지점을 설정합니다.
 
 ### \[JavaScript\]
 
@@ -19,22 +19,24 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 `nFlags`
 
-다음의 값들의 결합을 지정합니다:
+다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
-| eePosView | 줄 번호와 열 위치를 반환합니다. |
-| eePosLogical | 이전의 새로운 줄 (첫번째 줄인 경우 문서의 시작) 로부터 문자의 수를 반환합니다. |
-| eePosLogicalA | eePosLogical과 같지만 전각 문자를 2로 계산합니다. |
+| eePosView | 보기의 열 위치와 줄 번호로 지정합니다. |
+| eePosLogical | 이전 개행 문자(첫 줄이면 문서의 처음)부터의 문자 수와 줄 수로 지정합니다. |
+| eePosLogicalA | eePosLogical과 같지만 전각 문자를 2로 셉니다. |
+| eePosCellLogical | 논리 좌표의 CSV 셀 단위입니다. |
+| eePosCellView | 보기 좌표의 CSV 셀 단위입니다. |
 
 `xPos`
 
-선택 영역의 원점의 열 번호를 지정합니다.
+선택 영역의 기준 지점의 열 번호를 지정합니다.
 
 `yPos`
 
-선택 영역의 원점의 행 번호를 지정합니다.
+선택 영역의 기준 지점의 줄 번호를 지정합니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.03 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.03 이상에서 지원됩니다.

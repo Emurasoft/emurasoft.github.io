@@ -1,11 +1,8 @@
-# 줄 사이 간격을 조정하기
+# 줄 간격을 조정하려면
 
-1. **디스플레이** 탭을 디스플레이 하기 위해서 ![Properties for Current Configuration](../../images/properties.webp)
-(현재 구성만을 바꾸려면) 혹은
-![Properties for All Configuration](../../images/allproperties.webp)
-(모든 구성을 바꾸려면) 을 클릭해 주십시오.
-2. 줄 사이의 간격을 조정하기 위해서 **줄 간격** 을 바꾸어 주십시오.
+1. ![현재 구성 속성](../../images/properties.webp)(현재 구성만 변경하려는 경우) 또는 ![모든 구성 속성](../../images/allproperties.webp)(모든 구성을 변경하려는 경우)을 클릭하여 **디스플레이** 페이지를 표시합니다.
+2. **줄 간격**을 변경하여 줄 사이의 간격을 조정합니다.
 
 ## 팁
 
-- 값 1은 열의 문자 높이의 1/10과 같습니다.
+- 값 1은 문자 높이의 10분의 1에 해당합니다.

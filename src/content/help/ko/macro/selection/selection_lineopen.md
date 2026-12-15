@@ -18,11 +18,8 @@ document.selection.LineOpen [ bAbove ]
 
 `bAbove`
 
-선택 사항입니다.
-true가 지정되면 현재 줄의 시작점에 새로운 줄을 삽입합니다.
-false가 지정되면, 현재 줄의 끝에 새로운 줄을 삽입합니다.
-기본 값은 false입니다.
+선택 사항입니다. true를 지정하면 현재 줄의 처음에 새 줄을 삽입합니다. false를 지정하면 현재 줄의 끝에 새 줄을 삽입합니다. 기본값은 false입니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

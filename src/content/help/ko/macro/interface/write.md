@@ -18,7 +18,7 @@ Interface.write str
 
 `str`
 
-전달될 문자열을 지정합니다.
+전달할 문자열을 지정합니다.
 
 ## 예시
 
@@ -36,4 +36,4 @@ Interface.write "Hello"
 
 ## 버전
 
-엠에디터 프로페셔널 버전 9.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 9.00 이상에서 지원됩니다.

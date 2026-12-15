@@ -1,6 +1,6 @@
 # GetProfileString 메서드 (Editor 개체)
 
-엠에디터 설정에 따라 레지스트리 또는 INI 파일로부터 지정된 항목의 문자열 값을 검색합니다.
+EmEditor 설정에 따라 레지스트리 또는 INI 파일에서 지정한 항목의 문자열 값을 검색합니다.
 
 ### \[JavaScript\]
 
@@ -18,8 +18,7 @@ str = editor.GetProfileString( nKey, strConfig, strEntry, strDefault )
 
 `nKey`
 
-키를 지정하려면 다음의 값들 중 하나를 지정합니다.
-eeRegConfig 과 eeRegEmEditorPlugin은 키를 지정하기 위해 `pszConfig` 를 필요로합니다.
+키를 지정하려면 다음 값 중 하나를 지정합니다. eeRegConfig와 eeRegEmEditorPlugin은 키를 지정하기 위해 `pszConfig` 매개 변수가 필요합니다.
 
 |     |     |
 | --- | --- |
@@ -33,17 +32,32 @@ eeRegConfig 과 eeRegEmEditorPlugin은 키를 지정하기 위해 `pszConfig` �
 
 `strConfig`
 
-eeRegConfig, eeRegEmEditorPlugin, 또는 eeRegEmEditorUsers가 선택되었을 때,
-키를 지정하기 위해 추가적 문자열을 지정합니다.
+eeRegConfig, eeRegEmEditorPlugin 또는 eeRegEmEditorUsers를 선택한 경우 키를 지정하기 위한 추가 문자열을 지정합니다.
 
 `strEntry`
 
-검색 할 값의 이름을 지정합니다.
+검색할 값의 이름을 지정합니다.
 
 `strDefault`
 
-값이 발견되지 않거나 검색할 수 없는 경우를 위해 기본 값을 지정합니다.
+값을 찾을 수 없거나 검색할 수 없는 경우의 기본값을 지정합니다.
+
+## 예시
+
+이 예시는 64비트 정수 값을 검색하는 방법을 보여 줍니다.
+
+### \[JavaScript\]
+
+```javascript
+nHigh = 0;
+nLow = 0;
+s = editor.GetProfileString( eeRegCommon, "", "FindFlag", "0" );
+if( s.length == 18 && s.substr( 0, 2 ) == "0x" ) {
+nHigh = parseInt( s.substr( 2, 8 ), 16 );
+nLow = parseInt( s.substr( 10, 8 ), 16 );
+}
+```
 
 ## 버전
 
-엠에디터 프로페셔널 버전 8.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 8.00 이상에서 지원됩니다.

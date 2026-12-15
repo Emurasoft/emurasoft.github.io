@@ -1,0 +1,23 @@
+# EE\_EDIT\_COLUMN
+
+현재 CSV 문서의 지정한 열을 이동, 복사, 삭제 또는 결합합니다. 이 메시지를 명시적으로 보내거나 [Editor\_EditColumn](../macro/editor_editcolumn) 인라인 함수를 사용할 수 있습니다.
+
+```cpp
+EE_EDIT_COLUMN
+wParam = (WPARAM)(EDIT_COLUMN_INFO*)pInfo;
+lParam = 0;
+```
+
+## 매개 변수
+
+`pInfo`
+
+[EDIT\_COLUMN\_INFO](../structure/edit_column_info) 구조체에 대한 포인터를 지정합니다.
+
+## 반환 값
+
+성공하면 반환 값은 S\_OK입니다.
+
+## 버전
+
+버전 19.7 이상에서 지원됩니다.

@@ -1,6 +1,6 @@
 # Editor\_OutputString
 
-출력 표시줄에 문자열을 추가합니다. 이 인라인 함수를 사용하거나 [EE\_OUTPUT\_STRING](../message/ee_output_string) 메시지를 명시적으로 보낼 수 있습니다.
+출력 모음에 문자열을 추가합니다. 이 인라인 함수를 사용하거나 [EE\_OUTPUT\_STRING](../message/ee_output_string) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
@@ -10,7 +10,7 @@ Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
 
 `hwnd`
 
-보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `szString`
 
@@ -18,19 +18,19 @@ Editor_OutputString( HWND hwnd, LPCWSTR szString, UINT nFlags );
 
 `nFlags`
 
-다음의 값들의 결합을 지정합니다.
+다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
-| FLAG\_OPEN\_OUTPUT | 출력 표시줄을 엽니다. |
-| FLAG\_CLOSE\_OUTPUT | 출력 표시줄을 닫습니다. |
-| FLAG\_FOCUS\_OUTPUT | 키보드 포커스를 출력 표시줄에 설정합니다. |
-| FLAG\_CLEAR\_OUTPUT | 출력 표시줄의 내용을 지웁니다. |
+| FLAG\_OPEN\_OUTPUT | 출력 모음을 엽니다. |
+| FLAG\_CLOSE\_OUTPUT | 출력 모음을 닫습니다. |
+| FLAG\_FOCUS\_OUTPUT | 키보드 포커스를 출력 모음으로 설정합니다. |
+| FLAG\_CLEAR\_OUTPUT | 출력 모음을 지웁니다. |
 
 ## 반환 값
 
-메시지가 성공한 경우, 반환 값은 0 이 아닙니다. 메시지가 실패한 경우, 반환 값은 0입니다.
+메시지가 성공하면 반환 값은 0이 아닌 값입니다. 메시지가 실패하면 반환 값은 0입니다.
 
 ## 버전
 
-EmEditor 버전 7 이상에서만 지원됩니다.
+EmEditor 버전 7.00 이상에서 지원됩니다.

@@ -2,11 +2,11 @@
 
 ## 요약
 
-커서의 오른쪽에 있는 단어를 삭제합니다.
+현재 커서 위치의 오른쪽 단어를 삭제합니다.
 
 ## 설명
 
-커서 위치로부터 현재 행의 다음 단어의 첫 문자까지의 텍스트를 삭제합니다. 이 명령은 공백을 삭제합니다.
+커서 위치에서 현재 줄의 다음 단어의 첫 문자까지 텍스트를 삭제합니다. 이 명령은 공백도 삭제합니다.
 
 ## 실행하는 방법
 
@@ -15,6 +15,7 @@
 - 도구 모음: 없음
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: CTRL+DELETE
+- 기본 바로 가기 키 (Mac): ⌥⌦
 
 ## 플러그인 명령 ID
 
@@ -24,14 +25,14 @@ EEID_DELETE_RIGHT_WORD (4275)
 
 ## 매크로
 
-### \[JavaScript\]
+## \[JavaScript\]
 
 ```javascript
 document.selection.WordRight(true,1);
 document.selection.Delete(1);
 ```
 
-### \[VBScript\]
+## \[VBScript\]
 
 ```vbscript
 document.selection.WordRight true,1

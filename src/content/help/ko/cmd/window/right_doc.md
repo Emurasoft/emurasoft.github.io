@@ -2,11 +2,11 @@
 
 ## 요약
 
-탭 표시 줄의 오른쪽 문서로 전환합니다.
+탭 표시줄의 오른쪽으로 문서를 전환합니다.
 
 ## 설명
 
-탭 표시 줄에서 현재 열려있는 문서 오른쪽 문서로 전환합니다.
+탭 표시줄에서 현재 열려 있는 문서의 오른쪽에 있는 문서로 전환합니다.
 
 ## 실행하는 방법
 
@@ -15,6 +15,7 @@
 - 도구 모음: 없음
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: CTRL + F6
+- 기본 바로 가기 키 (Mac): ⇧⌘], ⌘F6
 
 ## 플러그인 명령 ID
 
@@ -24,13 +25,13 @@ EEID_RIGHT_DOC (4547)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4547);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4547

@@ -1,6 +1,6 @@
 # REG\_QUERY\_VALUE\_INFO
 
-[EE\_REG\_QUERY\_VALUE 메시지](../message/ee_reg_query_value) 에 의해 사용됩니다.
+[EE\_REG\_QUERY\_VALUE 메시지](../message/ee_reg_query_value)에서 사용됩니다.
 
 ```cpp
 typedef struct _REG_QUERY_VALUE_INFO {
@@ -19,12 +19,11 @@ typedef struct _REG_QUERY_VALUE_INFO {
 
 `cbSize`
 
-바이트로 나타낸 데이터 구조의 크기입니다. 이 멤버를 sizeof( REG\_QUERY\_VALUE\_INFO )로 설정합니다.
+이 데이터 구조체의 크기(바이트 단위)입니다. 이 멤버를 sizeof( REG\_QUERY\_VALUE\_INFO )로 설정하십시오.
 
 `dwKey`
 
-키를 지정하려면 다음의 값들 중 하나를 지정합니다. EEREG\_CONFIG 와 EEREG\_EMEDITORPLUGIN는 키를 지정하기
-위해 pszConfig 매개 변수가 필요합니다.
+키를 지정하려면 다음 값 중 하나를 지정합니다. EEREG\_CONFIG 및 EEREG\_EMEDITORPLUGIN은 키를 지정하기 위해 pszConfig 매개 변수가 필요합니다.
 
 |     |     |
 | --- | --- |
@@ -38,37 +37,34 @@ typedef struct _REG_QUERY_VALUE_INFO {
 
 `pszConfig`
 
-EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN, 또는 EEREG\_EMEDITORUSERS이 선택되었을 때 키를 지정하기
-위해 추가 문자열을 지정합니다.
+EEREG\_CONFIG, EEREG\_EMEDITORPLUGIN 또는 EEREG\_EMEDITORUSERS를 선택한 경우 키를 지정하는 추가 문자열을 지정합니다.
 
 `pszValue`
 
-검색할 값의 이름을 지정합니다.
+가져올 값의 이름을 지정합니다.
 
 `dwType`
 
-lpData 매개 변수에 의해 포인트된 데이터의 유형을 지정하기 위해 다음의 값들 중 하나를 지정합니다.
+lpData 매개 변수가 가리키는 데이터의 유형을 지정하려면 다음 값 중 하나를 지정합니다.
 
 |     |     |
 | --- | --- |
-| REG\_BINARY | 어떤 형식의 바이너리 데이터. |
-| REG\_DWORD | 32 비트 숫자. |
-| REG\_SZ | null로 종료되는 유니코드 문자열 |
+| REG\_BINARY | 임의 형식의 이진 데이터입니다. |
+| REG\_DWORD | 32비트 숫자입니다. |
+| REG\_SZ | null로 끝나는 유니코드 문자열입니다. |
 
 `lpData`
 
-값의 데이터를 수신할 버퍼의 포인터입니다.
-이 매개 변수는 데이터가 REG\_BINARY 유형인 경우에만 NULL이 될 수 있습니다.
+값의 데이터를 받을 버퍼에 대한 포인터입니다. 데이터가 REG\_BINARY 유형인 경우에만 이 매개 변수는 NULL일 수 있습니다.
 
 `lpcbData`
 
-lpData 매개 변수에 의해 가리킨 버퍼의 크기를 바이트로 지정하는 변수에 대한 포인터 입니다.
-기능이 반환됬을 때 이 변수는 lpData에 복사된 데이터의 크기를 포함합니다.
+lpData 매개 변수가 가리키는 버퍼의 크기(바이트 단위)를 지정하는 변수에 대한 포인터입니다. 함수가 반환되면 이 변수에는 lpData에 복사된 데이터의 크기가 들어 있습니다.
 
 `dwFlags`
 
-이 매개 변수는 예정 되어있고 반드시 0 이어야 합니다.
+이 매개 변수는 예약되어 있으며 0이어야 합니다.
 
 ## 버전
 
-EmEditor 버전 7 이상에서만 지원됩니다.
+버전 7.00 이상에서 지원됩니다.

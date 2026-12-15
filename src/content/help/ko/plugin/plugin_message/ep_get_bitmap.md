@@ -1,6 +1,6 @@
 # EP\_GET\_BITMAP
 
-도구 모음에 표시되는 플러그 인의 다양한 크기와 색 농도를 위해 비트맵 resource IDs를 검색합니다.
+도구 모음에 표시되는 플러그 인의 다양한 크기와 색 농도에 대한 비트맵 리소스 ID를 가져옵니다.
 
 ```
 EP_GET_BITMAP
@@ -17,21 +17,19 @@ EmEditor 프레임 창의 창 핸들입니다.
 
 `flags`
 
-검색할 비트맵의 색 농도와 비트맵 크기를 지정합니다. 다음의 flag들의 결합입니다.
+가져올 비트맵의 크기와 색 농도를 지정합니다. 다음 플래그의 조합입니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
-| **값** | **의미** |
-| BITMAP\_SMALL | 스몰 비트맵 (16x16 픽셀) |
-| BITMAP\_LARGE | 라지 비트맵 (24x24 픽셀) |
-| BITMAP\_16\_COLOR | 16 색상 비트맵 |
-| BITMAP\_24BIT\_COLOR | 24비트 색상 (트루 컬러) 비트맵 |
-| BITMAP\_256\_COLOR | 256 색상 비트맵 |
+| BITMAP\_SMALL | 작은 비트맵(16x16 픽셀) |
+| BITMAP\_LARGE | 큰 비트맵(24x24 픽셀) |
+| BITMAP\_16\_COLOR | 16색 비트맵 |
+| BITMAP\_24BIT\_COLOR | 24비트 색(트루 컬러) 비트맵 |
+| BITMAP\_256\_COLOR | 256색 비트맵 |
 | BITMAP\_DEFAULT | 기본 상태 비트맵 |
-| BITMAP\_DISABLED | 비활성화 상태 비트맵 |
+| BITMAP\_DISABLED | 사용 안 함 상태 비트맵 |
 | BITMAP\_HOT | 핫 상태 비트맵 |
 
 ## 반환 값
 
-필요한 크가와 색농도의 비트맵 resource ID를 반환해야 합니다. 반환 값이 0인경우, EmEditor는 스몰 16 색상
-비트맵을 검색하기 위해 GetBitmapID 내보내기 기능을 사용합니다.
+요청된 크기와 색 농도에 대한 비트맵 리소스 ID를 반환해야 합니다. 반환 값이 0이면 EmEditor는 GetBitmapID 내보내기 함수를 사용하여 작은 16색 비트맵을 가져옵니다.

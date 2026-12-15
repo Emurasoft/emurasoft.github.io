@@ -1,17 +1,20 @@
-# AI와 채팅 플러그인 사용
+# AI와 채팅 플러그 인을 사용하려면
 
 ## 설치
-AI와 채팅은 EmEditor의 Microsoft Store, `.appinstaller` 및 `.msix` 버전에 포함되어 있으므로 별도로 설치할 필요가 없습니다. `.msi` 또는 포터블 버전을 사용하는 경우 아래 설치 단계를 따르십시오.
 
-**AI와 채팅** 기능은 **ChatAI** 플러그인에서 제공됩니다.
+EmEditor for Mac에는 AI와 채팅이 기본 제공되므로 설치할 필요가 없습니다. EmEditor for Mac에서는 PowerShell 도구와 MCP 커넥터를 사용할 수 없습니다.
+
+AI와 채팅은 EmEditor의 Microsoft Store, `.appinstaller` 및 `.msix` 버전에 포함되어 있으므로 별도로 설치할 필요가 없습니다. `.msi` 또는 휴대용 버전을 사용하는 경우 아래 설치 단계를 따르십시오.
+
+**AI와 채팅** 기능은 **ChatAI** 플러그 인에서 제공됩니다.
 
 ### EmEditor .msi 설치 프로그램
-1. [ChatAI 플러그인 다운로드](https://www.emeditor.com/download-chatai/)에서 설치 프로그램을 다운로드합니다.
+1. [ChatAI 플러그 인 다운로드](https://www.emeditor.com/download-chatai/)에서 설치 프로그램을 다운로드합니다.
 2. 다운로드한 설치 프로그램을 실행합니다.
 3. EmEditor를 열고 **사용자 지정** > **AI 옵션**으로 이동합니다. **AI 활성화**를 선택합니다.
 
-### 포터블
-1. [ChatAI 플러그인 다운로드](https://www.emeditor.com/download-chatai/)에서 zip 아카이브를 다운로드합니다.
+### 휴대용
+1. [ChatAI 플러그 인 다운로드](https://www.emeditor.com/download-chatai/)에서 zip 아카이브를 다운로드합니다.
 2. `ChatAI.dll` 파일의 압축을 EmEditor 폴더의 `PlugIns` 폴더에 풉니다.
 3. EmEditor에서 [**플러그 인 사용자 지정**](../../cmd/tools/customize_plug_ins)으로 이동하고 `ChatAI.dll` 파일을 **추가**합니다.
 4. EmEditor를 열고 **사용자 지정** > **AI 옵션**으로 이동합니다. **AI 활성화**를 선택합니다.
@@ -144,7 +147,7 @@ LM Studio 통합에는 초기 설정이 필요합니다. 다음 단계에 따라
 
 - 컴퓨터를 다시 시작할 때마다 LM Studio 서비스는 자동으로 시작됩니다. 그러나 AI와 채팅에서 사용하려면 먼저 모델을 수동으로 로드해야 합니다.
 
-## MCP 커넥터
+## MCP 커넥터 {{win}}
 
 MCP(Model Context Protocol)를 사용하면 AI가 외부 서비스에 연결할 수 있습니다. **MCP 커넥터** 설정 페이지에서 커넥터 옆의 스위치를 전환하여 커넥터를 활성화하거나 비활성화할 수 있습니다.
 

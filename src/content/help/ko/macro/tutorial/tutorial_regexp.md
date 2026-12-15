@@ -1,8 +1,8 @@
-# 정규식 표현 사용 (튜토리얼)
+# 정규식 사용 (튜토리얼)
 
-정규식 표현을 사용하려면 RegExp 개체를 사용합니다.
+정규식을 사용하려면 RegExp 개체를 사용합니다.
 
-다음의 예제 코드는 지정된 문자열이 이메일 주소인지 아닌지의 여부를 구분하는 정규식 표현을 사용합니다.
+다음 예제 코드는 정규식을 사용하여 지정한 문자열이 전자 메일 주소인지 여부를 판단합니다.
 
 ### \[JavaScript\]
 
@@ -34,3 +34,9 @@ Else
 alert "The email address is invalid."
 End If
 ```
+
+## 참고 자료
+
+[Microsoft MSDN 라이브러리: 정규식 개체 (JavaScript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
+
+[Microsoft MSDN 라이브러리: RegExp 개체 (VBScript)](https://docs.microsoft.com/en-us/previous-versions//yab2dx62(v=vs.85))

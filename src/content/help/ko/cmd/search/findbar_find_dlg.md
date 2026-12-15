@@ -1,0 +1,36 @@
+# << 찾기 (찾기 도구 모음) 명령
+## 요약
+
+찾기 도구 모음을 찾기 모드로 변환.
+
+## 설명
+
+찾기 도구 모음의 << 찾기 버튼을 켜거나 끕니다.
+
+## 실행하는 방법
+
+- 기본 메뉴: 없음
+- [모든 명령](../tools/all_commands): **검색** \> **찾기 도구 모음** \> **<< 찾기**
+- 도구 모음: ![찾기 대화 상자](../../images/findbar_find_dlg.webp) (찾기 도구 모음)
+- 상태 표시줄: 없음
+- 기본 바로 가기 키: 없음
+
+## 플러그인 명령 ID
+
+```
+EEID_FINDBAR_FIND_DLG (4070)
+```
+
+## 매크로
+
+### \[JavaScript\]
+
+```javascript
+editor.ExecuteCommandByID(4070);
+```
+
+### \[VBScript\]
+
+```vbscript
+editor.ExecuteCommandByID 4070
+```

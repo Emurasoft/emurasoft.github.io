@@ -1,3 +1,3 @@
 # 문자열
 
-다음을 참조해 주십시오: [문자열](characterstring)
+[문자열](characterstring)을 참조하십시오.

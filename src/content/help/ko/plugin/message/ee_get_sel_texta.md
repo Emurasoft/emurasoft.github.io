@@ -1,7 +1,6 @@
 # EE\_GET\_SEL\_TEXTA
 
-선택된 ANSI 텍스트를 검색합니다. 이 메시지를 명시적으로 또는
-[Editor\_GetSelTextA](../macro/editor_getseltexta) 인라인 함수를 사용하여 보낼 수 있습니다.
+선택한 ANSI 텍스트를 가져옵니다. 이 메시지를 명시적으로 보내거나 [Editor\_GetSelTextA](../macro/editor_getseltexta) 인라인 함수를 사용할 수 있습니다.
 
 ```cpp
 EE_GET_SEL_TEXTA
@@ -13,13 +12,12 @@ lParam = (LPARAM) (LPSTR) szBuffer;
 
 `nBufferSize`
 
-NULL문자를 포함하여 버퍼에 복사하려는 문자의 최대 수는 바이트로 지정합니다.
+NULL 문자를 포함하여 버퍼에 복사할 최대 문자 수를 바이트 단위로 지정합니다.
 
 `szBuffer`
 
-텍스트를 수신 할 버퍼에 대한 포인터 입니다.
+텍스트를 받을 버퍼에 대한 포인터입니다.
 
 ## 반환 값
 
-`nBufferSize`. 가 0인 경우, 반환 값은 텍스트를 수신 할 수 있는 버퍼를 위해 필요한 크기 (바이트) 입니다.
-`nBufferSize`.가 0이 아닌 경우, 반환 값이 사용되지 않습니다.
+`nBufferSize`가 0이면 반환 값은 텍스트를 받을 수 있는 버퍼에 필요한 크기(바이트 단위)입니다. `nBufferSize`가 0이 아니면 반환 값은 사용되지 않습니다.

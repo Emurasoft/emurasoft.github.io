@@ -1,12 +1,12 @@
-# 홈 또는 텍스트 시작점 선택 명령
+# 텍스트 확장 홈 또는 시작 명령
 
 ## 요약
 
-현재 줄의 시작 또는 텍스트의 시작 부분으로 선택을 확장합니다.
+선택 영역을 현재 줄 또는 텍스트의 시작으로 확장합니다.
 
 ## 설명
 
-현재 줄 첫 비공백 문자의 시작과 커서 위치 사이의 모든 텍스트를 선택합니다.
+커서 위치와 현재 줄 앞부분에서 공백이 아닌 첫 번째 문자 사이의 모든 텍스트를 선택합니다.
 
 ## 실행하는 방법
 
@@ -15,6 +15,7 @@
 - 도구 모음: 없음
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: SHIFT+HOME
+- 기본 바로 가기 키 (Mac): ⇧Home
 
 ## 플러그인 명령 ID
 
@@ -27,11 +28,11 @@ EEID_SHIFT_HOME_TEXT (4297)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.StartOfLine(true,eeLineView \| eeLineHomeText);
+document.selection.StartOfLine(true,eeLineView | eeLineHomeText);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.StartOfLine true,eeLineView 또는 eeLineHomeText
+document.selection.StartOfLine true,eeLineView Or eeLineHomeText
 ```

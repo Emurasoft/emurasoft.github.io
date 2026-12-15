@@ -1,10 +1,10 @@
 # 파일 복사 (튜토리얼)
 
-파일을 복사하려면 FileSystem 개체의 CopyFile 메서드를 사용합니다.
+파일을 복사하려면 FileSystemObject의 CopyFile 메서드를 사용합니다.
 
-다음의 예제 코드는 열린 파일의 백업을 생성합니다.
+다음 예제 코드는 열려 있는 파일의 백업을 만듭니다.
 
-### \[JavaScript\]
+### \[JavaScript (JScript)\]
 
 ```javascript
 if( document.FullName == '' ){
@@ -27,6 +27,6 @@ fso.CopyFile document.FullName, document.FullName + ".bak"
 End If
 ```
 
-## 참조:
+## 참고 자료
 
-[Microsoft MSDN Library: CopyFile Method](https://docs.microsoft.com/en-us/previous-versions//e1wf9e7w(v=vs.85))
+[Microsoft MSDN 라이브러리: CopyFile 메서드](https://docs.microsoft.com/en-us/previous-versions//e1wf9e7w(v=vs.85))

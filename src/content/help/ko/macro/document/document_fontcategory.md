@@ -20,7 +20,7 @@ document.FontCategory = nCategory
 
 `nCategory`
 
-다음의 값에서 선택합니다.
+다음 값에서 선택합니다.
 
 |     |     |
 | --- | --- |
@@ -30,7 +30,7 @@ document.FontCategory = nCategory
 | eeFontCategoryCentralEuropean | 중앙 유럽어 |
 | eeFontCategoryChineseSimplified | 중국어 간체 |
 | eeFontCategoryChineseTraditional | 중국어 번체 |
-| eeFontCategoryCyrillic | 키릴어 |
+| eeFontCategoryCyrillic | 키릴 자모 |
 | eeFontCategoryGreek | 그리스어 |
 | eeFontCategoryHebrew | 히브리어 |
 | eeFontCategoryJapanese | 일본어 |
@@ -43,4 +43,4 @@ document.FontCategory = nCategory
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

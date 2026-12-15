@@ -6,7 +6,7 @@
 
 ## 설명
 
-이 명령이 체크되어 있는 경우, 엠에디터는 탭을 자동으로 정렬합니다.
+이 명령이 선택되어 있으면 EmEditor가 탭을 자동으로 정렬합니다.
 
 ## 실행하는 방법
 
@@ -24,13 +24,13 @@ EEID_AUTO_SORT (4404)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4404);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4404

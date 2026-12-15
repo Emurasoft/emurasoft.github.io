@@ -2,11 +2,11 @@
 
 ## 요약
 
-현재 줄을 삭제합니다.
+선택된 줄 또는 현재 줄을 삭제합니다.
 
 ## 설명
 
-커서 위치의 논리 줄을 삭제합니다.
+선택한 줄 또는 커서 위치의 논리 줄 하나를 삭제합니다.
 
 ## 실행하는 방법
 
@@ -15,6 +15,7 @@
 - 도구 모음: 없음
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: CTRL+SHIFT+L
+- 기본 바로 가기 키 (Mac): ⇧⌘L
 
 ## 플러그인 명령 ID
 
@@ -24,16 +25,14 @@ EEID_DELETE_LINE (4190)
 
 ## 매크로
 
-### \[JavaScript\]
+## \[JavaScript\]
 
 ```javascript
-document.selection.SelectLine();
-document.selection.Delete(1);
+editor.ExecuteCommandByID(4190);
 ```
 
-### \[VBScript\]
+## \[VBScript\]
 
 ```vbscript
-document.selection.SelectLine
-document.selection.Delete 1
+editor.ExecuteCommandByID 4190
 ```

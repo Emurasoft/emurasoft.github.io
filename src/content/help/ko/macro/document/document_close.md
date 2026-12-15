@@ -1,19 +1,19 @@
-# close 메서드 (Document 개체)
+# Close 메서드 (Document 개체)
 
 문서를 닫습니다.
 
 ### \[JavaScript\]
 
 ```javascript
-document.close();
+document.Close();
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.close
+document.Close
 ```
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

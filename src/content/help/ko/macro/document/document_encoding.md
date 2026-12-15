@@ -20,9 +20,9 @@ document.Encoding = nEncoding
 
 `nEncoding`
 
-**[인코딩 상수](../const/const_encoding)** 로부터
-선택하거나 Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다.
+**[인코딩 상수](../const/const_encoding)**에서 선택하거나
+Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

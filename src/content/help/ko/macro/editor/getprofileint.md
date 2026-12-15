@@ -1,6 +1,6 @@
 # GetProfileInt 메서드 (Editor 개체)
 
-엠에디터의 설정에 따라 레지스트리 또는 INI 파일로부터 지정된 엔트리의 정수 값을 검색합니다.
+EmEditor 설정에 따라 레지스트리 또는 INI 파일에서 지정한 항목의 정수 값을 검색합니다.
 
 ### \[JavaScript\]
 
@@ -18,8 +18,7 @@ n = editor.GetProfileInt( nKey, strConfig, strEntry, nDefault )
 
 `nKey`
 
-키를 지정하기 위해 다음의 값 중에 하나를 지정합니다.
-eeRegConfig 과 eeRegEmEditorPlugin은 키를 지정하기 위해 `pszConfig` 매개 변수를 필요로 합니다.
+키를 지정하려면 다음 값 중 하나를 지정합니다. eeRegConfig와 eeRegEmEditorPlugin은 키를 지정하기 위해 `pszConfig` 매개 변수가 필요합니다.
 
 |     |     |
 | --- | --- |
@@ -33,17 +32,16 @@ eeRegConfig 과 eeRegEmEditorPlugin은 키를 지정하기 위해 `pszConfig` �
 
 `strConfig`
 
-eeRegConfig, eeRegEmEditorPlugin, 또는 eeRegEmEditorUsers 이 선택되었을 때
-키를 지정하기 위해 추가적인 문자열을 지정합니다.
+eeRegConfig, eeRegEmEditorPlugin 또는 eeRegEmEditorUsers를 선택한 경우 키를 지정하기 위한 추가 문자열을 지정합니다.
 
 `strEntry`
 
-검색하려는 값의 이름을 지정합니다.
+검색할 값의 이름을 지정합니다.
 
 `nDefault`
 
-값이 발견되지 않거나 검색할 수 없는 경우를 위해 기본 값을 지정합니다.
+값을 찾을 수 없거나 검색할 수 없는 경우의 기본값을 지정합니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 8.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 8.00 이상에서 지원됩니다.

@@ -1,10 +1,10 @@
-# 바로가기 생성 (튜토리얼)
+# 바로 가기 만들기 (튜토리얼)
 
-바로가기를 생성하려면 WshShell 개체의 CreateShortcut 메서드를 사용합니다.
+바로 가기를 만들려면 WshShell 개체의 CreateShortcut 메서드를 사용합니다.
 
-다음의 예제 코드는 바탕 화면에 열려져 있는 파일의 바로가기를 생성합니다.
+다음 예제 코드는 열려 있는 파일의 바로 가기를 바탕 화면에 만듭니다.
 
-### \[JavaScript\]
+### \[JavaScript (JScript)\]
 
 ```javascript
 if( document.FullName == "" ) {
@@ -13,7 +13,7 @@ if( document.FullName == "" ) {
 else {
     WshShell = new ActiveXObject( "WScript.Shell" );
     strDesktop = WshShell.SpecialFolders("Desktop");
-    oShellLink = WshShell.CreateShortcut(strDesktop + "\\\Shortcut to My File.lnk");
+    oShellLink = WshShell.CreateShortcut(strDesktop + "\\\\Shortcut to My File.lnk");
     oShellLink.TargetPath = document.FullName;
     oShellLink.WindowStyle = 1;
     oShellLink.Description = "Shortcut to My File";
@@ -40,6 +40,6 @@ oShellLink.Save
 End If
 ```
 
-## 참조:
+## 참고 자료
 
-[Microsoft MSDN Library: CreateShortcut Method](https://docs.microsoft.com/en-us/previous-versions//xsy6k3ys(v=vs.85))
+[Microsoft MSDN 라이브러리: CreateShortcut 메서드](https://docs.microsoft.com/en-us/previous-versions//xsy6k3ys(v=vs.85))

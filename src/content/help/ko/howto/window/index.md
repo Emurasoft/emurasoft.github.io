@@ -1,6 +1,6 @@
 # 창
 
-이용 방법
+방법
 
 ```{toctree}
 :maxdepth: 1

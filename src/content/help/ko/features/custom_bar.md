@@ -1,13 +1,12 @@
-# 사용자 지정 모음
+# 사용자 지정 바
 
-**사용자 지정 모음** 엠에디터 창에서 디스플레이될 수 있습니다.이 기능으로 사용이 편리한 **윤곽**, **웹 미리보기**, 그리고 **검색 모음** 등이 발전할 수 있습니다. 많은 기능들이 윤곽과 사용자 지정 모음을 지원하기 위해 추가되었습니다.
+EmEditor 창 안에 **사용자 지정 바**를 표시할 수 있습니다. 이 기능을 사용하여 **윤곽**, **웹 미리 보기**, **검색 바**와 같은 유용한 플러그 인을 개발할 수 있습니다. 윤곽과 사용자 지정 바를 지원하기 위해 많은 기능이 추가되었습니다.
 
-엠에디터 Professional은 기본값으로 다음 플러그인을 포함하고 있습니다. (단어 개수 플러그인으로 사용자 지정 모음을 사용할 수 없습니다.)
+EmEditor Professional에는 기본적으로 다음 플러그 인이 포함되어 있습니다. (단어 개수 플러그 인은 사용자 지정 바를 사용하지 않습니다.)
 
-- [익스플로러 플러그인](../howto/plugin/plugin_explorer)
-- [문서 열기 플러그인](../howto/plugin/plugin_opendocuments)
-- [윤곽 플러그인](../howto/plugin/plugin_outlinetext)
-- [검색 플러그인](../howto/plugin/plugin_search)
-- [코드조각 플러그인](../howto/plugin/plugin_snippets)
-- [웹 미리보기 플러그인](../howto/plugin/plugin_webpreview)
-- [단어 개수 플러그인](../howto/plugin/plugin_wordcount)
+- [탐색기 플러그 인](../howto/plugin/plugin_explorer)
+- [열린 문서 플러그 인](../howto/plugin/plugin_opendocuments)
+- [검색 플러그 인](../howto/plugin/plugin_search)
+- [코드 조각 플러그 인](../howto/plugin/plugin_snippets)
+- [웹 미리 보기 플러그 인](../howto/plugin/plugin_webpreview)
+- [단어 개수 플러그 인](../howto/plugin/plugin_wordcount)

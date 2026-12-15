@@ -1,7 +1,6 @@
 # EE\_GET\_SEL\_END
 
-선택 영역의 마지막 문자 위치를 검색합니다. 이 메시지를 명시적으로 보내거나
-[Editor\_GetSelEnd](../macro/editor_getselend) 인라인 함수를 사용할 수 있습니다.
+선택 영역의 끝 문자 위치를 가져옵니다. 이 메시지를 명시적으로 보내거나 [Editor\_GetSelEnd](../macro/editor_getselend) 인라인 함수를 사용할 수 있습니다.
 
 ```cpp
 EE_GET_SEL_END
@@ -13,19 +12,18 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `nLogical`
 
-다음의 값 중 하나를 지정합니다.
+다음 값 중 하나를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
-| **값** | **의미** |
-| POS\_VIEW | 좌표를 표시합니다. |
-| POS\_LOGICAL\_A | 논리 좌표(더블 바이트 문자를 2로 계산) |
-| POS\_LOGICAL\_W | 논리 좌표(더블 바이트 문자를 1로 계산) |
+| POS\_VIEW | 표시 좌표 |
+| POS\_LOGICAL\_A | 논리 좌표(더블바이트 문자를 2로 계산) |
+| POS\_LOGICAL\_W | 논리 좌표(더블바이트 문자를 1로 계산) |
 
 `pptPos`
 
-선택 영역의 마지막 문자 위치를 수신 할 [POINT\_PTR 구조](../structure/point_ptr) 에 대한 포인터 입니다.
+선택 영역의 끝 문자 위치를 받을 [POINT\_PTR 구조체](../structure/point_ptr)에 대한 포인터입니다.
 
 ## 반환 값
 
-반환 값이 사용되지 않습니다.
+반환 값은 사용되지 않습니다.

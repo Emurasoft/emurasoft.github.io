@@ -1,0 +1,37 @@
+# 인용구 명령
+
+## 요약
+
+현재 줄을 인용구로 설정.
+
+## 설명
+
+현재 줄을 인용구로 설정.
+
+## 실행하는 방법
+
+- 기본 메뉴: **편집** \> **Markdown/HTML** \> **인용구**
+- [모든 명령](../tools/all_commands): **편집** \> **Markdown/HTML** \> **인용구**
+- 도구 모음: 없음
+- 상태 표시줄: 없음
+- 기본 바로 가기 키: 없음
+
+## 플러그인 명령 ID
+
+```
+EEID_MARKDOWN_BLOCKQUOTE (23263)
+```
+
+## 매크로
+
+### \[JavaScript\]
+
+```javascript
+editor.ExecuteCommandByID(23263);
+```
+
+### \[VBScript\]
+
+```vbscript
+editor.ExecuteCommandByID 23263
+```

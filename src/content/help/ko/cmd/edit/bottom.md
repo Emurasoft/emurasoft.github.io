@@ -1,12 +1,12 @@
-# 아래쪽 명령
+# 하위 명령
 
 ## 요약
 
-문서의 맨 아래쪽으로 커서를 이동합니다.
+문서의 하위로 커서를 이동합니다.
 
 ## 설명
 
-문서의 맨 아래쪽으로 커서를 이동합니다.
+커서를 문서의 끝으로 이동합니다.
 
 ## 실행하는 방법
 
@@ -15,6 +15,7 @@
 - 도구 모음: 없음
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: CTRL+END
+- 기본 바로 가기 키 (Mac): ⌘↓, ⌘End
 
 ## 플러그인 명령 ID
 
@@ -24,13 +25,13 @@ EEID_BOTTOM (4169)
 
 ## 매크로
 
-### \[JavaScript\]
+## \[JavaScript\]
 
 ```javascript
 document.selection.EndOfDocument(false);
 ```
 
-### \[VBScript\]
+## \[VBScript\]
 
 ```vbscript
 document.selection.EndOfDocument false

@@ -16,4 +16,4 @@ lParam = (LPARAM) (LPCSTR) szStatus;
 
 ## 반환 값
 
-반환 값이 사용되지 않습니다.
+반환 값은 사용되지 않습니다.

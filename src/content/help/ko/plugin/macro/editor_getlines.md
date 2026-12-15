@@ -1,6 +1,6 @@
 # Editor\_GetLines
 
-현재 문서에 줄의 수를 검색합니다. 이 인라인 함수를 사용하거나 [EE\_GET\_LINES](../message/ee_get_lines) 메시지를 명시적으로 보낼 수 있습니다.
+현재 문서의 줄 수를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_LINES](../message/ee_get_lines) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 Editor_GetLines( HWND hwnd, int nLogical );
@@ -10,20 +10,18 @@ Editor_GetLines( HWND hwnd, int nLogical );
 
 `hwnd`
 
-보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `nLogical`
 
-다음의 값 중 하나를 지정합니다.
+다음 값 중 하나를 지정합니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
-| **값** | **의미** |
-| POS\_VIEW | 좌표를 표시합니다. |
-| POS\_LOGICAL\_A | 논리 좌표(더블 바이트 문자를 2로 계산) |
-| POS\_LOGICAL\_W | 논리 좌표(더블 바이트 문자를 1로 계산) |
+| POS\_VIEW | 표시 좌표 |
+| POS\_LOGICAL\_A | 논리 좌표(더블바이트 문자를 2로 계산) |
+| POS\_LOGICAL\_W | 논리 좌표(더블바이트 문자를 1로 계산) |
 
 ## 반환 값
 
-EmEditor 내 줄의 수를 반환합니다. 마지막 줄이 반환과 함께 끝나는 경우, 마지막 줄도 계산됩니다.
-텍스트가 비어있는 경우, 1이 반환됩니다.
+EmEditor의 줄 수를 반환합니다. 마지막 줄이 줄 바꿈으로 끝나면 그 다음 줄도 셉니다. 텍스트가 비어 있으면 1을 반환합니다.

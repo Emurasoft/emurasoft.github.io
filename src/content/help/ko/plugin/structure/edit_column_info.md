@@ -1,0 +1,92 @@
+# EDIT\_COLUMN\_INFO
+
+[EE\_EDIT\_COLUMN](../message/ee_edit_column) 메시지에서 사용됩니다.
+
+```cpp
+typedef struct _EDIT_COLUMN_INFO {
+	UINT cbSize;
+	UINT nFlags;
+	int iColumn1;
+	int iColumn2;
+	int iColumnTo;
+	LPCWSTR pszInsert;
+	UINT nCombineFlags;
+	LPCWSTR pszLocale;
+} EDIT_COLUMN_INFO;
+```
+
+## 필드
+
+`cbSize`
+
+sizeof( EDIT\_COLUMN\_INFO )를 지정합니다.
+
+`nFlags`
+
+다음 값 중 하나를 지정할 수 있습니다.
+
+| 값 | 의미 |
+| --- | --- |
+| COLUMN\_MOVE | `iColumn1`부터 `iColumn2`까지의 열을 `iColumnTo` 앞으로 이동합니다. |
+| COLUMN\_COPY | `iColumn1`부터 `iColumn2`까지의 열을 `iColumnTo` 앞으로 복사합니다. |
+| COLUMN\_CONCAT | `iColumn1`부터 `iColumn2`까지의 열을 연결하며, 필요에 따라 `pszInsert`를 구분 기호로 사용합니다. |
+| COLUMN\_COALESCE | `iColumn1`부터 `iColumn2`까지의 열을 비어 있지 않은 첫 번째 값을 사용하여 하나의 열로 결합합니다. |
+| COLUMN\_DELETE | `iColumn1`부터 `iColumn2`까지의 열을 삭제합니다. |
+| COLUMN\_SELECT | `iColumn1`부터 `iColumn2`까지의 열을 선택합니다. |
+| COLUMN\_SELECT\_NO\_HEADINGS | 머리글을 제외하고 `iColumn1`부터 `iColumn2`까지의 열을 선택합니다. |
+
+`iColumn1`
+
+메시지를 적용할 첫 번째 열을 지정합니다.
+
+`iColumn2`
+
+메시지를 적용할 마지막 열을 지정합니다.
+
+`iColumnTo`
+
+COLUMN\_MOVE 또는 COLUMN\_COPY를 지정한 경우, 열을 그 앞으로 이동하거나 복사할 열을 지정합니다. 이 필드는 COLUMN\_MOVE 또는 COLUMN\_COPY를 지정한 경우에만 사용됩니다.
+
+`pszInsert`
+
+열을 연결할 때 구분 기호로 사용할 문자열을 지정합니다. 이 필드는 COLUMN\_CONCAT을 지정한 경우에만 사용됩니다.
+
+`nCombineFlags`
+
+다음 값의 조합을 지정할 수 있습니다. 문자열을 정렬하려면 SORT\_ENABLED를 지정하고, 다른 플래그와 조합하여 정렬 동작을 지정해야 합니다. 중복 문자열을 제거하려면 SORT\_DELETE\_DUPLICATE를 지정해야 합니다. 이 필드는 `nFlags` 필드에 COLUMN\_CONCAT을 지정한 경우에만 사용됩니다.
+
+| 값 | 의미 |
+| --- | --- |
+| NORM\_IGNORECASE | 대/소문자를 무시합니다. |
+| NORM\_IGNOREKANATYPE | 히라가나와 가타카나 문자를 같은 것으로 비교합니다. |
+| NORM\_IGNORENONSPACE | 공간을 차지하지 않는 문자(결합 문자)를 무시합니다. |
+| NORM\_IGNORESYMBOLS | 기호를 무시합니다. |
+| NORM\_IGNOREWIDTH | 반각 문자와 전각 문자의 차이를 무시합니다. |
+| SORT\_BINARY\_COMPARISON | 빠른 이진 비교를 사용하여 정렬합니다. 로캘 정보는 무시됩니다. |
+| SORT\_DATE | 날짜와 시간을 정렬합니다. |
+| SORT\_DELETE\_DUPLICATE | 중복 문자열을 제거합니다. |
+| SORT\_DIGITSASNUMBERS | 알파벳 순으로 정렬할 때에도 숫자를 수치로 정렬합니다. |
+| SORT\_ENABLED | 분리된 문자열을 정렬합니다. |
+| SORT\_IGNORE\_PREFIX | 오름차순 정렬 또는 내림차순 정렬 명령을 사용할 때 앞에 있는 숫자가 아닌 문자를 무시합니다. |
+| SORT\_IPV4 | IPv4 주소를 정렬합니다. |
+| SORT\_IPV6 | IPv6 주소를 정렬합니다. |
+| SORT\_LENGTH | 문자 수로 문자열을 정렬합니다. |
+| SORT\_LENGTH\_VIEW | 최단길이부터 최장길이로 정렬 또는 최장길이부터 최단길이로 정렬 명령을 사용할 때 전각 문자를 2문자로 취급합니다. |
+| SORT\_NUM | 숫자를 정렬합니다. |
+| SORT\_GROUP\_IDENTICAL | 출현 빈도로 정렬할 때 동일한 문자열을 그룹으로 묶습니다. SORT\_OCCURRENCE와 함께 지정해야 합니다. |
+| SORT\_OCCURRENCE | 출현 빈도로 정렬합니다. |
+| SORT\_RANDOM | 무작위로 정렬합니다. |
+| SORT\_REMOVE\_EMPTY | 빈 문자열을 제거합니다. |
+| SORT\_REVERSE | 역순으로 정렬합니다. |
+| SORT\_STABLE | 안정적 정렬을 사용합니다. 안정적 정렬은 레코드의 상대적인 순서를 유지합니다. 안정적 정렬은 일반적으로 더 느립니다. |
+| SORT\_STRINGSORT | 문장 부호를 기호와 같게 취급합니다. |
+| SORT\_TEXT | 텍스트를 정렬합니다. |
+| SORT\_WORDS | 단어 수로 문자열을 정렬합니다. |
+
+`pszLocale`
+
+정렬에 사용할 로캘을 지정합니다. 비어 있으면 사용자 지정 대화 상자에서 지정한 로캘이 사용됩니다.
+
+## 버전
+
+버전 19.7 이상에서 지원됩니다.

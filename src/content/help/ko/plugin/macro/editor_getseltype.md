@@ -10,22 +10,20 @@ Editor_GetSelType( HWND hwnd );
 
 `hwnd`
 
-보기의 창 핸들 또는 EmEditor의 프레임을 지정합니다.
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 반환 값
 
-다음 값의 결합을 반환합니다. SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, 및 SEL\_TYPE\_BOX은
-결합될 수 없습니다. SEL\_TYPE\_KEYBOARD만 다른 값들과 결합될 수 있습니다.
+다음 값의 조합을 반환합니다. SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, SEL\_TYPE\_BOX는 서로 조합할 수 없습니다. SEL\_TYPE\_KEYBOARD만 다른 값과 조합할 수 있습니다.
 
-|     |     |
+| 값 | 의미 |
 | --- | --- |
-| **값** | **의미** |
-| SEL\_TYPE\_NONE | 선택된 곳이 없습니다. |
+| SEL\_TYPE\_NONE | 아무것도 선택되지 않았습니다. |
 | SEL\_TYPE\_CHAR | 문자가 선택되었습니다. |
 | SEL\_TYPE\_LINE | 줄이 선택되었습니다. |
-| SEL\_TYPE\_BOX | 박스가 선택되었습니다. |
-| SEL\_TYPE\_KEYBOARD | 키보드에 의해 선택되었습니다. |
+| SEL\_TYPE\_BOX | 상자가 선택되었습니다. |
+| SEL\_TYPE\_KEYBOARD | 키보드로 선택되었습니다. |
 
 ## 버전
 
-엠에디터 프로페셔널 버전 3.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 3.00 이상에서 지원됩니다.

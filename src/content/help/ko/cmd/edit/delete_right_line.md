@@ -6,7 +6,7 @@
 
 ## 설명
 
-커서 위치에서 커서의 논리 줄 마지막 부분의 텍스트까지 삭제합니다.
+커서 위치에서 커서가 있는 논리 줄의 끝까지 텍스트를 삭제합니다.
 
 ## 실행하는 방법
 
@@ -27,13 +27,11 @@ EEID_DELETE_RIGHT_LINE (4191)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.EndOfLine(true,eeLineLogical);
-document.selection.Delete(1);
+editor.ExecuteCommandByID(4191);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.EndOfLine true,eeLineLogical
-document.selection.Delete 1
+editor.ExecuteCommandByID 4191
 ```

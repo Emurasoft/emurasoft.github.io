@@ -5,13 +5,13 @@
 ### \[JavaScript\]
 
 ```javascript
-strAnswer =prompt( strMessage, strDefault);
+strAnswer = prompt( strMessage, strDefault, flags );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-strAnswer =prompt( strMessage, strDefault )
+strAnswer = prompt( strMessage, strDefault, flags )
 ```
 
 ## 매개 변수
@@ -22,12 +22,21 @@ strAnswer =prompt( strMessage, strDefault )
 
 `strDefault`
 
-텍스트 박스에 표시될 기본 문자열을 지정합니다.
+텍스트 상자에 표시할 기본 문자열을 지정합니다.
+
+`flags`
+
+선택 사항입니다. 다음 값 중 하나를 지정합니다. 생략하면 0이 지정됩니다.
+
+|     |     |
+| --- | --- |
+| 0 | 한 줄 텍스트 상자를 표시합니다. |
+| eePromptMultiline | 여러 줄 텍스트 상자를 표시합니다. |
 
 ## 반환 값
 
-확인 버튼이 선택되면 텍스트 박스에 사용자가 입력한 문자열로, 또는 취소 버튼을 선택하면 빈 문자열로 반환됩니다.
+확인 버튼을 선택하면 사용자가 텍스트 상자에 입력한 문자열을, 취소 버튼을 선택하면 빈 문자열을 반환합니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

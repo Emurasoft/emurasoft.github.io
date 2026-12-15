@@ -1,0 +1,43 @@
+# Csv 개체
+
+## 속성
+
+|     |     |
+| --- | --- |
+| [`AllowDelimiter`](allow_delimiter) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **따옴표내의 구분 기호 허용** 체크 박스에 해당합니다. |
+| [`AllowNL`](allow_nl) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **따옴표 안의 개행 문자 허용** 체크 박스에 해당합니다. |
+| [`Delimiter`](delimiter) | 현재 Csv 개체의 구분 기호를 검색하거나 설정합니다. |
+| [`EnableTitle`](enable_title) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **도구모음 단추 제목** 체크 박스에 해당합니다. |
+| [`Escape`](escape) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **이스케이프 문자 사용** 체크 박스에 해당합니다. |
+| [`FirstDetectLine`](first_detect_line) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **감지할 첫 번째 줄** 텍스트 상자에 해당합니다. |
+| [`Heading`](heading) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **열 제목** 텍스트 상자에 해당합니다. |
+| [`LinesCell`](lines_cell) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **셀 내의 최대 개행 수** 텍스트 상자에 해당합니다. |
+| [`MaxDetectLines`](max_detect_lines) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **감지할 최대 줄 수** 텍스트 상자에 해당합니다. |
+| [`MinDetectDelimiter`](min_detect_delimiter) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **감지할 최소 구분 기호 수** 텍스트 상자에 해당합니다. |
+| [`Name`](name) | 현재 Csv 개체의 이름을 검색하거나 설정합니다. |
+| [`QuotationMark`](quotation_mark) | 현재 Csv 개체의 따옴표를 검색하거나 설정합니다. |
+| [`RowHeading`](row_heading) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **행 제목** 텍스트 상자에 해당합니다. |
+| [`Title`](title) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **도구모음 단추 제목** 텍스트 상자에 해당합니다. |
+
+## 버전
+
+EmEditor Professional 버전 15.2 이상에서 지원됩니다.
+
+```{toctree}
+:hidden:
+:maxdepth: 1
+allow_delimiter
+allow_nl
+delimiter
+enable_title
+escape
+first_detect_line
+heading
+lines_cell
+max_detect_lines
+min_detect_delimiter
+name
+quotation_mark
+row_heading
+title
+```

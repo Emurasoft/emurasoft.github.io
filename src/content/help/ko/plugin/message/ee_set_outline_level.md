@@ -1,7 +1,6 @@
 # EE\_SET\_OUTLINE\_LEVEL
 
-지정된 논리 줄에 대한 개요 수준을 설정합니다. 이 메시지를 명시적으로 보내거나 [Editor\_SetOutlineLevel](../macro/editor_setoutlinelevel) 인라인 함수를
-사용할 수 있습니다.
+지정한 논리 줄의 개요 수준을 설정합니다. 이 메시지를 명시적으로 보내거나 [Editor\_SetOutlineLevel](../macro/editor_setoutlinelevel) 인라인 함수를 사용할 수 있습니다.
 
 ```cpp
 EE_SET_OUTLINE_LEVEL
@@ -21,8 +20,8 @@ lParam = (LPARAM) (int) nLevel;
 
 ## 반환 값
 
-반환 값은 지정된 논리 줄의 이전 개요 수준입니다. 오류가 발생하는 경우, 반환 값은 -1입니다.
+반환 값은 지정한 논리 줄의 이전 개요 수준입니다. 오류가 발생하면 반환 값은 -1입니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 6.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 6.00 이상에서 지원됩니다.

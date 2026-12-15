@@ -1,9 +1,6 @@
 # LOAD\_FILE\_INFO\_EX
 
-[Editor\_LoadFileA](../macro/editor_loadfilea) 와
-[Editor\_LoadFileW](../macro/editor_loadfilew)
-인라인 함수 ( [EE\_LOAD\_FILEA](../message/ee_load_filea) 와
-[EE\_LOAD\_FILEW](../message/ee_load_filew) 메시지)에 의해 사용됩니다.
+[Editor\_LoadFileA](../macro/editor_loadfilea) 및 [Editor\_LoadFileW](../macro/editor_loadfilew) 인라인 함수( [EE\_LOAD\_FILEA](../message/ee_load_filea) 및 [EE\_LOAD\_FILEW](../message/ee_load_filew) 메시지)에서 사용됩니다.
 
 ```cpp
 typedef struct _LOAD_FILE_INFO_EX {
@@ -21,47 +18,51 @@ typedef struct _LOAD_FILE_INFO_EX {
 
 `cbSize`
 
-sizeof(LOAD\_FILE\_INFO\_EX)이어야만 합니다.
+sizeof(LOAD\_FILE\_INFO\_EX)여야 합니다.
 
 `nCP`
 
-파일이 열린 코드 페이지를 지정합니다.
+파일을 열 때 사용할 코드 페이지를 지정합니다.
 
 |     |     |
 | --- | --- |
+| CODEPAGE\_CONFIG | 열린 파일과 연결된 구성에 지정된 파일 인코딩을 사용합니다. |
 | CODEPAGE\_ANSI | 일반 ANSI |
-| CODEPAGE\_UNICODE | 유니코드 (little-endian) |
-| CODEPAGE\_UNICODE\_BIGENDIAN | 유니코드 (big-endian) |
+| CODEPAGE\_UNICODE | 유니코드 리틀 엔디언 |
+| CODEPAGE\_UNICODE\_BIGENDIAN | 유니코드 빅 엔디언 |
 | CODEPAGE\_UTF8 | UTF-8 |
 | CODEPAGE\_UTF7 | UTF-7 |
-| CODEPAGE\_932 | Japanese Shift JIS |
-| CODEPAGE\_JIS | Japanese JIS |
-| CODEPAGE\_EUC | Japanese EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | Japanese Shift JIS 와 JIS로부터 변환. |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Japanese Shift JIS、JIS、EUC 로부터 변환. |
-| Others | 시스템으로 사용 가능한 모든 코드 페이지. |
+| CODEPAGE\_932 | 일본어 Shift JIS |
+| CODEPAGE\_JIS | 일본어 JIS |
+| CODEPAGE\_EUC | 일본어 EUC |
+| CODEPAGE\_AUTO\_SJIS\_JIS | 일본어 Shift JIS 및 JIS에서 변환합니다. |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 일본어 Shift JIS, JIS, EUC에서 변환합니다. |
+| 기타 | 시스템에서 사용할 수 있는 모든 코드 페이지. |
 
 `bDetectUnicode`
 
-TRUE인 경우, 유니코드가 검색됩니다.
+TRUE이면 유니코드를 감지합니다.
 
 `bDetectAll`
 
-TRUE인 경우, 모든 코드 페이지가 검색됩니다.
+TRUE이면 모든 코드 페이지를 감지합니다.
 
 `bDetectCharset`
 
-TRUE인 경우, HTML/XML 문자 조합이 검색됩니다.
+TRUE이면 HTML/XML 문자 집합을 감지합니다.
 
 `bDetectUTF8`
 
-TRUE인 경우, UTF-8이 검색됩니다.
+TRUE이면 UTF-8을 감지합니다.
 
 `nFlags`
 
-다음의 값들의 결합을 지정합니다.
+다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
-| LFI\_ALLOW\_ASYNC\_OPEN | 비동기적으로 파일을 열도록 합니다. |
-| LFI\_ALLOW\_NEW\_WINDOW | 새로운 창에 파일을 엽니다. |
+| LFI\_ALLOW\_ASYNC\_OPEN | 파일을 비동기적으로 열 수 있도록 합니다. |
+| LFI\_ALLOW\_NEW\_WINDOW | 새 창에서 파일을 엽니다. |
+| LFI\_USE\_DISK\_MODE | 파일을 열 때 디스크 기반 모드를 사용합니다. |
+| LFI\_DONT\_USE\_DISK\_MODE | 파일을 열 때 디스크 기반 모드를 사용하지 않습니다. LFI\_USE\_DISK\_MODE와 LFI\_DONT\_USE\_DISK\_MODE를 모두 지정하지 않으면 EmEditor는 열려는 파일의 크기에 따라 디스크 기반 모드 사용 여부를 자동으로 선택합니다. |
+| LFI\_DONT\_ADD\_RECENT | 최근 파일 목록에 파일 경로를 추가하지 않습니다. |

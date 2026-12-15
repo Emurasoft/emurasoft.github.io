@@ -1,39 +1,67 @@
 # 대화 상자
 
-엠에디터에는 다음 대화 상자들이 있습니다.
+EmEditor에는 다음 대화 상자가 있습니다.
 
 ```{toctree}
 :maxdepth: 1
 save_all_as/index
+advanced_open/index
 detect_result/index
+file_verify_result/index
+undo_history/index
+repeat_count/index
+select_location/index
+table/index
 jump/index
 insert_numbering/index
+auto_fill/index
 insert_special/index
 convert/index
+delete_duplicate_advanced/index
+move_column/index
+manage_columns/index
+combine_columns/index
+split_column/index
+combine_lines/index
+pivot_table/index
+unpivot/index
+join_csv/index
+extract_columns/index
+sort_multi/index
+sort_sel/index
+sort_columns/index
 find/index
+extract_options/index
+batch_options/index
 replace/index
 find_in_files/index
 replace_in_files/index
 advanced/index
+number_range/index
+fuzzy_options/index
+extract_frequent/index
+advanced_filter/index
+filter_extract_options/index
+character_code_value_dialog/index
 properties/index
 configurations/index
 configuration_associations/index
 customize/index
+customize_start/index
 file_associate/index
-toolbars/index
-menus/index
-customize_markers/index
-encodings/index
+clear_history/index
 tray/index
 import_export/index
 plugins/index
 tools/index
+new_prompt/index
 split_to_files/index
 combine_files/index
 macro_temp_options/index
 macro_customize/index
 about/index
 regist/index
-enter_maintenance/index
 opening/index
+registration_info/index
+filter_propsheet/index
 ```

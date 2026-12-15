@@ -6,7 +6,7 @@
 
 ## 설명
 
-현재 문서를 이전 그룹으로 이동합니다 (하나의 창으로 재결합).
+현재 문서를 이전 그룹으로 이동합니다(하나의 창으로 다시 통합합니다).
 
 ## 실행하는 방법
 
@@ -24,13 +24,13 @@ EEID_MOVE_PREV_GROUP (4396)
 
 ## 매크로
 
-## \[JavaScript\]
+### \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4396);
 ```
 
-## \[VBScript\]
+### \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4396

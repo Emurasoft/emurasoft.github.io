@@ -1,12 +1,12 @@
-# 논리적 홈 또는 텍스트 시작점 선택 명령
+# 논리 홈 또는 텍스트 시작 확장 명령
 
 ## 요약
 
-현재 논리 줄의 시작 또는 텍스트의 시작 부분으로 선택을 확장합니다.
+선택 영역을 논리 줄 시작 또는 텍스트의 시작점으로 확장합니다.
 
 ## 설명
 
-현재 논리 줄의 시작 부분으로 선택을 확장합니다. 문자 전에 공백이 존재한다면 현재 행의 첫 비공백 문자까지 선택을 확장합니다.
+선택 영역을 현재 논리 줄의 시작까지 확장합니다. 텍스트 앞에 공백이 있으면 선택 영역은 현재 줄에서 공백이 아닌 첫 번째 문자까지 확장됩니다.
 
 ## 실행하는 방법
 
@@ -27,11 +27,11 @@ EEID_SHIFT_LOGICAL_HOME_TEXT (4334)
 ### \[JavaScript\]
 
 ```javascript
-document.selection.StartOfLine(true,eeLineLogical \| eeLineHomeText);
+document.selection.StartOfLine(true,eeLineLogical | eeLineHomeText);
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.StartOfLine true,eeLineLogical \| eeLineHomeText
+document.selection.StartOfLine true,eeLineLogical Or eeLineHomeText
 ```

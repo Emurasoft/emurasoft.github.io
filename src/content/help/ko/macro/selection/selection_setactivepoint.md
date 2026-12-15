@@ -5,27 +5,28 @@
 ### \[JavaScript\]
 
 ```javascript
-document.selection.SetActivePoint( nFlags, xPos, yPos, bExtend
-);
+document.selection.SetActivePoint( nFlags, xPos, yPos [ [, bExtend ] , iSel ] );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-document.selection.SetActivePoint nFlags, xPos, yPos, bExtend
+document.selection.SetActivePoint nFlags, xPos, yPos [ [, bExtend ] , iSel ]
 ```
 
 ## 매개 변수
 
 `nFlags`
 
-다음의 값들의 결합을 지정합니다:
+다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
-| eePosView | 줄 번호와 열 위치를 반환합니다. |
-| eePosLogical | 이전의 새로운 줄 (첫번째 줄인 경우 문서의 시작) 로부터 문자의 수를 반환합니다. |
-| eePosLogicalA | eePosLogical과 같지만 전각 문자를 2로 계산합니다. |
+| eePosView | 보기의 열 위치와 줄 번호로 지정합니다. |
+| eePosLogical | 이전 개행 문자(첫 줄이면 문서의 처음)부터의 문자 수와 줄 수로 지정합니다. |
+| eePosLogicalA | eePosLogical과 같지만 전각 문자를 2로 셉니다. |
+| eePosCellLogical | 논리 좌표의 CSV 셀 단위입니다. |
+| eePosCellView | 보기 좌표의 CSV 셀 단위입니다. |
 
 `xPos`
 
@@ -37,10 +38,12 @@ document.selection.SetActivePoint nFlags, xPos, yPos, bExtend
 
 `bExtend`
 
-선택 사항입니다. 현재 선택을 확장할 지 여부를 결정합니다.
-`bExtend` 이 true라면 기준 위치의 끝이 있는 곳에 남아있는 동안 활성화된 선택 영역의 끝을 그 위치로 이동합니다.
-그렇지 않은 경우, 두 끝 모두 지정된 위치로 이동됩니다.
+선택 사항입니다. 현재 선택 영역을 확장할지 여부를 결정합니다. `bExtend`가 true이면 선택 영역의 기준 끝은 그대로 두고 활성 끝만 해당 위치로 이동합니다. 그렇지 않으면 양쪽 끝이 모두 지정한 위치로 이동합니다.
+
+`iSel`
+
+선택 사항입니다. 선택 영역의 1부터 시작하는 인덱스를 지정합니다. 0을 지정하거나 생략하면 일반 선택 영역이 지정됩니다. 1 이상을 지정하면 `nFlags` 매개 변수는 eePosLogical이어야 합니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 4.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 4.00 이상에서 지원됩니다.

@@ -1,0 +1,49 @@
+# Editor\_ExecPlugin
+
+지정한 플러그 인을 실행합니다. 이 인라인 함수를 사용하거나 [EE\_EXEC\_PLUGIN](../message/ee_exec_plugin) 메시지를 명시적으로 보낼 수 있습니다.
+
+```cpp
+HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wParam, LPARAM lParam, LONG_PTR* pnResult );
+```
+
+## 매개 변수
+
+`hwnd`
+
+EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
+
+`pszName`
+
+플러그 인 파일 이름을 지정합니다.
+
+`nFlags`
+
+다음 값의 조합을 지정합니다. PLUGIN\_FLAG\_EXEC\_COMMAND, PLUGIN\_FLAG\_USER\_MSG, PLUGIN\_FLAG\_QUERY\_STATUS는 서로 배타적으로 지정해야 합니다.
+
+|     |     |
+| --- | --- |
+| PLUGIN\_FLAG\_EXEC\_COMMAND | 사용자가 플러그 인 명령을 선택한 것처럼 플러그 인을 실행합니다. 이 값을 지정하면 wParam 및 lParam 매개 변수는 무시됩니다. |
+| PLUGIN\_FLAG\_USER\_MSG | wParam 및 lParam 매개 변수를 사용하여 플러그 인에 메시지를 보냅니다. |
+| PLUGIN\_FLAG\_QUERY\_STATUS | 플러그 인의 상태를 가져옵니다. 이 값을 지정하면 wParam 및 lParam 매개 변수는 무시됩니다. |
+| PLUGIN\_FLAG\_ABSOLUTE\_PATH | pszName에 파일의 전체 경로가 포함됩니다. 이 플래그를 지정하지 않으면 플러그 인은 기본 플러그 인 폴더, 즉 EmEditor 설치 폴더의 PlugIns 하위 폴더에 있어야 합니다. |
+
+`wParam`
+
+플러그 인에 보낼 첫 번째 매개 변수를 지정합니다. 매개 변수의 의미는 각 플러그 인에 따라 다릅니다.
+
+`lParam`
+
+플러그 인에 보낼 두 번째 매개 변수를 지정합니다. 매개 변수의 의미는 각 플러그 인에 따라 다릅니다.
+
+## 반환 값
+
+오류가 발생하면 반환 값은 음수 값입니다. 그 외의 경우, PLUGIN\_FLAG\_EXEC\_COMMAND를 지정했으면 반환 값은 0입니다. PLUGIN\_FLAG\_USER\_MSG를 지정했으면 반환 값의 의미는 각 플러그 인에 따라 다릅니다. PLUGIN\_FLAG\_QUERY\_STATUS를 지정했으면 다음 값의 조합을 반환합니다.
+
+|     |     |
+| --- | --- |
+| STATUS\_ENABLED | 플러그 인이 사용 가능합니다. |
+| STATUS\_LATCHED | 플러그 인이 선택(체크)되어 있습니다. |
+
+## 버전
+
+EmEditor Professional 버전 15.5 이상에서 지원됩니다.

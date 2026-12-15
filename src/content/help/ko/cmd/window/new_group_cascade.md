@@ -2,11 +2,11 @@
 
 ## 요약
 
-새 그룹으로 결합된 창으로부터 현재의 문서를 분리하고, 그들이 중복되도록 창을 배열합니다.
+현재 문서를 통합 창에서 분리하여 새 그룹으로 만든 후, 창을 겹치도록 정렬합니다.
 
 ## 설명
 
-새 그룹으로 결합된 창으로부터 현재의 문서를 분리하고, 그들이 중복되도록 창을 배열합니다.
+현재 문서를 통합 창에서 분리하여 새 그룹으로 만든 후, 창을 겹치도록 정렬합니다.
 
 ## 실행하는 방법
 
@@ -24,13 +24,13 @@ EEID_NEW_GROUP_CASCADE (4393)
 
 ## 매크로
 
-### \[JavaScript\]
+## \[JavaScript\]
 
 ```javascript
 editor.ExecuteCommandByID(4393);
 ```
 
-### \[VBScript\]
+## \[VBScript\]
 
 ```vbscript
 editor.ExecuteCommandByID 4393

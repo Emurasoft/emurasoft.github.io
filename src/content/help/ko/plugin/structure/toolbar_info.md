@@ -1,8 +1,6 @@
 # TOOLBAR\_INFO
 
-Used by [Editor\_ToolbarOpen 인라인 함수](../macro/editor_toolbaropen)
-( [EE\_TOOLBAR\_OPEN 메시지](../message/ee_toolbar_open))와 사용자 지정 도구 모음에 관련된
-이벤트에 의해 사용됩니다.
+[Editor\_ToolbarOpen 인라인 함수](../macro/editor_toolbaropen)( [EE\_TOOLBAR\_OPEN 메시지](../message/ee_toolbar_open)) 및 사용자 지정 도구 모음과 관련된 이벤트에서 사용됩니다.
 
 ```cpp
 typedef struct _TOOLBAR_INFO {
@@ -27,25 +25,23 @@ typedef struct _TOOLBAR_INFO {
 
 `cbSize`
 
-바이트로 나타낸 데이터 구조의 크기입니다. TOOLBAR\_INFO 메시지를 보내기 이전에 이 멤버를 sizeof(
-TOOLBAR\_INFO )로 설정합니다.
+이 데이터 구조체의 크기(바이트 단위)입니다. TOOLBAR\_INFO 메시지를 보내기 전에 이 멤버를 sizeof( TOOLBAR\_INFO )로 설정하십시오.
 
 `hwndRebar`
 
-EE\_TOOLBAR\_OPEN 메시지 핸들러 내부에 도구 모음을 생성할 때, EmEditor는 rebar(크기 조정 막대) 창에 대한
-핸들을 저장합니다.
+EE\_TOOLBAR\_OPEN 메시지 처리기 안에서 도구 모음이 만들어지면 EmEditor는 리바 창의 핸들을 저장합니다.
 
 `hwndClient`
 
-클라이언트 도구 모음 창에 대한 핸들을 지정합니다.
+클라이언트 도구 모음 창의 핸들을 지정합니다.
 
 `pszTitle`
 
-도구 모음을 위한 제목 문자열을 지정합니다.
+도구 모음의 제목 문자열을 지정합니다.
 
 `nMask`
 
-다음의 값들의 결합을 지정합니다.
+다음 값의 조합을 지정합니다.
 
 |     |     |
 | --- | --- |
@@ -55,7 +51,7 @@ EE\_TOOLBAR\_OPEN 메시지 핸들러 내부에 도구 모음을 생성할 때, 
 | TIM\_ID | nID 매개 변수가 유효합니다. |
 | TIM\_FLAGS | nFlags 매개 변수가 유효합니다. |
 | TIM\_STYLE | fStyle 매개 변수가 유효합니다. |
-| TIM\_MINCHILD | cxMinChild와 cyMinChild 매개 변수가 유효합니다. |
+| TIM\_MINCHILD | cxMinChild 및 cyMinChild 매개 변수가 유효합니다. |
 | TIM\_CX | cx 매개 변수가 유효합니다. |
 | TIM\_CXIDEAL | cxIdeal 매개 변수가 유효합니다. |
 | TIM\_BAND | nBand 매개 변수가 유효합니다. |
@@ -63,49 +59,45 @@ EE\_TOOLBAR\_OPEN 메시지 핸들러 내부에 도구 모음을 생성할 때, 
 
 `nID`
 
-도구 모음에 대한 ID를 지정합니다.
+도구 모음의 ID를 지정합니다.
 
 `nFlags`
 
-도구 모음이 닫히게 된 원인.
+도구 모음이 닫힌 이유입니다.
 
 |     |     |
 | --- | --- |
-| 0 | 도구 모음이 사용자에 의해 닫혔습니다. |
-| CLOSED\_FRAME\_WINDOW | 프레임 창이 닫혔습니다. |
+| 0 | 사용자가 도구 모음을 닫았습니다. |
+| CLOSED\_FRAME\_WINDOW | 프레임 창이 닫히고 있습니다. |
 
 `fStyle`
 
-밴드 스타일을 지정하는 flags 입니다. 도구 모음을 숨기는 RBBS\_HIDDEN을 포함합니다. 이 매개 변수는
-REBARBANDINFO 구조의 fStyle 매개 변수와 동일합니다.
+밴드 스타일을 지정하는 플래그입니다. 도구 모음을 숨기려면 RBBS\_HIDDEN을 포함하십시오. 이 매개 변수는 REBARBANDINFO 구조체의 fStyle 매개 변수와 같습니다.
 
 `cxMinChild`
 
-픽셀로 나타내는 자식 창의 최소 너비입니다. 이 매개 변수는 REBARBANDINFO 구조의 cxMinChild 매개 변수와
-동일합니다.
+자식 창의 최소 너비(픽셀 단위)입니다. 이 매개 변수는 REBARBANDINFO 구조체의 cxMinChild 매개 변수와 같습니다.
 
 `cyMinChild`
 
-픽셀로 나타내는 자식 창의 최소 높이입니다. 이 매개 변수는 REBARBANDINFO 구조의 cyMinChild 매개 변수와
-동일합니다.
+자식 창의 최소 높이(픽셀 단위)입니다. 이 매개 변수는 REBARBANDINFO 구조체의 cyMinChild 매개 변수와 같습니다.
 
 `cx`
 
-픽셀로 나타내는 밴드의 길이입니다. 이 매개 변수는 REBARBANDINFO 구조의 cx 매개 변수와 동일합니다.
+밴드의 길이(픽셀 단위)입니다. 이 매개 변수는 REBARBANDINFO 구조체의 cx 매개 변수와 같습니다.
 
 `cxIdeal`
 
-픽셀로 나타내는 밴드의 적합한 너비입니다. 이 매개 변수는 REBARBANDINFO 구조의 cxIdeal 매개 변수와 동일합니다.
+밴드의 이상적인 너비(픽셀 단위)입니다. 이 매개 변수는 REBARBANDINFO 구조체의 cxIdeal 매개 변수와 같습니다.
 
 `nBand`
 
-밴드가 삽입될 위치의 0으로 시작하는 인덱스입니다. 이 매개 변수를 -1로 설정하는 경우, rebar(크기 조정 막대) 컨트롤은 마지막
-위치에 새로운 밴드를 추가합니다.
+밴드가 삽입될 위치의 0부터 시작하는 인덱스입니다. 이 매개 변수를 -1로 설정하면 리바 컨트롤은 새 밴드를 마지막 위치에 추가합니다.
 
 `wPlugInCmdID`
 
-플러그 인의 command ID입니다.
+플러그 인의 명령 ID입니다.
 
 ## 버전
 
-EmEditor 버전 7 이상에서만 지원됩니다.
+버전 7.00 이상에서 지원됩니다.

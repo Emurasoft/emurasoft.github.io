@@ -1,0 +1,19 @@
+# Point 개체
+
+## 속성
+
+|  |  |
+| --- | --- |
+| [x](x) | Point 개체의 가로(또는 문자) 위치를 나타냅니다. |
+| [y](y) | Point 개체의 세로(또는 줄) 위치를 나타냅니다. |
+
+## 버전
+
+EmEditor Professional 버전 17.0 이상에서 지원됩니다.
+
+```{toctree}
+:hidden:
+:maxdepth: 1
+x
+y
+```

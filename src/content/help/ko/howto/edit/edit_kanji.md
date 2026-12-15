@@ -1,8 +1,7 @@
-# IME 열기/닫기
+# 입력기를 열거나 닫으려면
 
-IME를 열거나 닫기 위해서 CTRL + F11를 눌러주십시오.
+CTRL + F11을 눌러 입력기(IME)를 열거나 닫습니다.
 
 ## 팁
 
-- 엠에디터가 실행되는 동안IME를 자동적으로 열기 위해서 도구 모음에서
-![Properties for Current Configuration](../../images/properties.webp)**일반** 탭을 디스플레이 한 후, **IME 실행하기** 를 선택해 주십시오.
+- EmEditor를 실행할 때 IME가 자동으로 열리게 하려면 도구 모음에서 ![현재 구성 속성](../../images/properties.webp)을 클릭하고 **일반** 페이지를 표시한 다음 **입력 방법 편집기 실행**을 선택합니다.

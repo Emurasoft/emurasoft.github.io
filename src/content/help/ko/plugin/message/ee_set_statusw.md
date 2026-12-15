@@ -4,7 +4,7 @@
 
 ```cpp
 EE_SET_STATUSW
-wParam = 0;
+wParam = (WPARAM) (UINT) nFlags;
 lParam = (LPARAM) (LPCWSTR) szStatus;
 ```
 
@@ -14,6 +14,18 @@ lParam = (LPARAM) (LPCWSTR) szStatus;
 
 상태 표시줄에 표시할 메시지 텍스트를 지정합니다.
 
+`nFlags`
+
+다음 값의 조합을 지정합니다.
+
+| 값 | 의미 |
+| --- | --- |
+| STATUS\_FLAG\_NONE | 일반 색으로 메시지를 표시합니다. |
+| STATUS\_FLAG\_MESSAGE | 기본 강조 색으로 메시지를 표시합니다. |
+| STATUS\_FLAG\_WARNING | 노란색으로 메시지를 표시합니다. |
+| STATUS\_FLAG\_ERROR | 빨간색으로 메시지를 표시합니다. |
+| STATUS\_FLAG\_ERASE\_SHORTLY | 메시지를 몇 초 동안 표시한 후 지웁니다. |
+
 ## 반환 값
 
-반환 값이 사용되지 않습니다.
+반환 값은 사용되지 않습니다.

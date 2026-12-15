@@ -22,8 +22,8 @@ list.Add sName, bEnabled
 
 `bEnabled`
 
-항목을 활성화 할지 여부를 지정합니다.
+항목을 사용할지 여부를 지정합니다.
 
 ## 버전
 
-엠에디터 프로페셔널 버전 7.00 이상에서만 지원됩니다.
+EmEditor Professional 버전 7.00 이상에서 지원됩니다.

@@ -1,8 +1,5 @@
-# 줄 바꿔서 들여쓰기 활성화하기
+# 줄 바꿈 들여쓰기를 사용하려면
 
-1. **일반** 탭을 디스플레이 하기 위해서 Click ![Properties for Current Configuration](../../images/properties.webp)
-(현재 구성만을 바꾸려면) 또는
-![Properties for All Configuration](../../images/allproperties.webp)
-(모든 구성을 바꾸려면)를 클릭해 주십시오.
-2. **탭/들여쓰기** 버튼을 클릭해 주십시오.
-3. **줄 바꿔서 들여쓰기** 를 선택해 주십시오.
+1. ![현재 구성 속성](../../images/properties.webp)(현재 구성만 변경하려는 경우) 또는 ![모든 구성 속성](../../images/allproperties.webp)(모든 구성을 변경하려는 경우)을 클릭하여 **일반** 페이지를 표시합니다.
+2. **탭/들여쓰기** 버튼을 클릭합니다.
+3. **줄 바꿈 들여쓰기**를 선택합니다.
