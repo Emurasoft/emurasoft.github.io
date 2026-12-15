@@ -1,3 +1,3 @@
 # WSH
 
-[Windows Scripting Host](windowsscriptinghost)를 참조하십시오.
+[Windows Script Host](windowsscriptinghost)를 참조하십시오.

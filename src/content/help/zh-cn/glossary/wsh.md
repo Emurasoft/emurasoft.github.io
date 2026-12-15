@@ -1,3 +1,3 @@
 # WSH
 
-请见 [Windows Scripting Host](windowsscriptinghost)。
+请见 [Windows Script Host](windowsscriptinghost)。

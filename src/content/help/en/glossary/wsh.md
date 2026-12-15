@@ -1,3 +1,3 @@
 # WSH
 
-see [Windows Scripting Host](windowsscriptinghost)
+see [Windows Script Host](windowsscriptinghost)

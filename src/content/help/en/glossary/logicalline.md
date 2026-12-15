@@ -1,4 +1,3 @@
 # Logical Line
 
-Logical lines are sums of the actual number of newline characters in a document,
-regardless of line wrapping.
+A line of text that ends with an actual newline character, or at the end of the document. A logical line is counted as one line even if it is wrapped and displayed as several lines.

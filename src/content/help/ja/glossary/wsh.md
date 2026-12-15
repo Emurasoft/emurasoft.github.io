@@ -1,3 +1,3 @@
 # WSH
 
-[Windows スクリプティング ホスト](windowsscriptinghost) を参照してください。
+[Windows Script Host](windowsscriptinghost) を参照してください。

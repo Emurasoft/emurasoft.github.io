@@ -1,6 +1,6 @@
-# Windows Scripting Host (Features)
+# Windows Script Host (Features)
 
-EmEditor macros are based on the Windows Scripting Host (WSH) engine, so you
+EmEditor macros are based on the Windows Script Host (WSH) engine, so you
 can use various Windows Component Object Model (COM) objects. For
 example, you can perform regular expression searches using the RegExp object,
 manipulate files using the FileSystemObject object, create a short-cut,

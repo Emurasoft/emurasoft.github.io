@@ -1,4 +1,3 @@
 # JavaScript
 
-A scripting language that can enhance the look of a Web site. JavaScript scripts can run on
-any type of server.
+A scripting language used to add functionality to Web pages. JavaScript runs in all major Web browsers, and also in other environments such as servers. EmEditor macros can be written in JavaScript. EmEditor for Windows can run them with the JScript engine or the V8 engine. See also [#language directive](../macro/directive/language).

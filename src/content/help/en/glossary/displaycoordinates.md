@@ -1,5 +1,3 @@
 # Display Coordinates
 
-Coordinates in which line numbers include actual newline characters (either carriage returns
-(CR)
-or line feeds (LF)) and wrapped lines in their sums, as opposed to logical lines.
+Coordinates in which each line displayed on the screen is counted as one line. When a long line is wrapped, each of its wrapped parts is counted, unlike in [logical coordinates](logicalcoordinates).
