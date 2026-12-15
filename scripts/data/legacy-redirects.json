@@ -50044,8 +50044,8 @@
     "sourceFile": "ko/cmd_edit_adjust_column.html",
     "sourceUrl": "/ko/cmd_edit_adjust_column",
     "sourceUrlWithHtml": "/ko/cmd_edit_adjust_column.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/adjust_column.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/adjust_column",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/csv/adjust_column.html",
+    "target": "https://help.emeditor.com/ko/cmd/csv/adjust_column",
     "external": false,
     "targetExists": true
   },
@@ -50064,8 +50064,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_clear.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_clear",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_clear.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_clear.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_clear",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_clear.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_clear",
     "external": false,
     "targetExists": true
   },
@@ -50074,8 +50074,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_copy.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_copy",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_copy.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_copy.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_copy",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_copy.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_copy",
     "external": false,
     "targetExists": true
   },
@@ -50084,8 +50084,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_cut.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_cut",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_cut.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_cut.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_cut",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_cut.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_cut",
     "external": false,
     "targetExists": true
   },
@@ -50094,8 +50094,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_delete.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_delete",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_delete.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_delete.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_delete",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_delete.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_delete",
     "external": false,
     "targetExists": true
   },
@@ -50104,8 +50104,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_extract.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_extract",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_extract.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_extract.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_extract",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_extract.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_extract",
     "external": false,
     "targetExists": true
   },
@@ -50114,8 +50114,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_group_clear.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_group_clear",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_group_clear.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_group_clear.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_group_clear",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_group_clear.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_group_clear",
     "external": false,
     "targetExists": true
   },
@@ -50124,8 +50124,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_group_delete.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_group_delete",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_group_delete.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_group_delete.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_group_delete",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_group_delete.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_group_delete",
     "external": false,
     "targetExists": true
   },
@@ -50134,8 +50134,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_group_extract.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_group_extract",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_group_extract.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_group_extract.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_group_extract",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_group_extract.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_group_extract",
     "external": false,
     "targetExists": true
   },
@@ -50144,8 +50144,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_group_invert.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_group_invert",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_group_invert.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_group_invert.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_group_invert",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_group_invert.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_group_invert",
     "external": false,
     "targetExists": true
   },
@@ -50154,8 +50154,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_invert.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_invert",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_invert.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_invert.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_invert",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_invert.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_invert",
     "external": false,
     "targetExists": true
   },
@@ -50164,8 +50164,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_next.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_next",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_next.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_next.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_next",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_next.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_next",
     "external": false,
     "targetExists": true
   },
@@ -50174,8 +50174,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_next_within.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_next_within",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_next_within.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_next_within.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_next_within",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_next_within.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_next_within",
     "external": false,
     "targetExists": true
   },
@@ -50184,8 +50184,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_prev.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_prev",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_prev.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_prev.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_prev",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_prev.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_prev",
     "external": false,
     "targetExists": true
   },
@@ -50194,8 +50194,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_prev_within.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_prev_within",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_prev_within.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_prev_within.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_prev_within",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_prev_within.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_prev_within",
     "external": false,
     "targetExists": true
   },
@@ -50204,8 +50204,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_reset.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_reset",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_reset.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_reset.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_reset",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_reset.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_reset",
     "external": false,
     "targetExists": true
   },
@@ -50214,8 +50214,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_select.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_select",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_select.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_select.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_select",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_select.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_select",
     "external": false,
     "targetExists": true
   },
@@ -50224,8 +50224,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_set.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_set",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_set.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_set.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_set",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_set.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_set",
     "external": false,
     "targetExists": true
   },
@@ -50234,8 +50234,8 @@
     "sourceFile": "ko/cmd_edit_bookmark_toggle.html",
     "sourceUrl": "/ko/cmd_edit_bookmark_toggle",
     "sourceUrlWithHtml": "/ko/cmd_edit_bookmark_toggle.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/bookmark_toggle.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/bookmark_toggle",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_toggle.html",
+    "target": "https://help.emeditor.com/ko/cmd/bookmarks/bookmark_toggle",
     "external": false,
     "targetExists": true
   },
@@ -50254,8 +50254,8 @@
     "sourceFile": "ko/cmd_edit_capitalize.html",
     "sourceUrl": "/ko/cmd_edit_capitalize",
     "sourceUrlWithHtml": "/ko/cmd_edit_capitalize.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/capitalize.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/capitalize",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/capitalize.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/capitalize",
     "external": false,
     "targetExists": true
   },
@@ -50294,8 +50294,8 @@
     "sourceFile": "ko/cmd_edit_decode_html_char_ref.html",
     "sourceUrl": "/ko/cmd_edit_decode_html_char_ref",
     "sourceUrlWithHtml": "/ko/cmd_edit_decode_html_char_ref.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/decode_html_char_ref.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/decode_html_char_ref",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/decode_html_char_ref.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/decode_html_char_ref",
     "external": false,
     "targetExists": true
   },
@@ -50304,8 +50304,8 @@
     "sourceFile": "ko/cmd_edit_decode_percent.html",
     "sourceUrl": "/ko/cmd_edit_decode_percent",
     "sourceUrlWithHtml": "/ko/cmd_edit_decode_percent.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/decode_percent.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/decode_percent",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/decode_percent.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/decode_percent",
     "external": false,
     "targetExists": true
   },
@@ -50314,8 +50314,8 @@
     "sourceFile": "ko/cmd_edit_decode_percent_utf8.html",
     "sourceUrl": "/ko/cmd_edit_decode_percent_utf8",
     "sourceUrlWithHtml": "/ko/cmd_edit_decode_percent_utf8.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/decode_percent_utf8.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/decode_percent_utf8",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/decode_percent_utf8.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/decode_percent_utf8",
     "external": false,
     "targetExists": true
   },
@@ -50324,8 +50324,8 @@
     "sourceFile": "ko/cmd_edit_decode_ucn.html",
     "sourceUrl": "/ko/cmd_edit_decode_ucn",
     "sourceUrlWithHtml": "/ko/cmd_edit_decode_ucn.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/decode_ucn.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/decode_ucn",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/decode_ucn.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/decode_ucn",
     "external": false,
     "targetExists": true
   },
@@ -50344,8 +50344,8 @@
     "sourceFile": "ko/cmd_edit_delete_cr_wrap.html",
     "sourceUrl": "/ko/cmd_edit_delete_cr_wrap",
     "sourceUrlWithHtml": "/ko/cmd_edit_delete_cr_wrap.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/delete_cr_wrap.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/delete_cr_wrap",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/delete_cr_wrap.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/delete_cr_wrap",
     "external": false,
     "targetExists": true
   },
@@ -50354,8 +50354,8 @@
     "sourceFile": "ko/cmd_edit_delete_duplicate.html",
     "sourceUrl": "/ko/cmd_edit_delete_duplicate",
     "sourceUrlWithHtml": "/ko/cmd_edit_delete_duplicate.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/delete_duplicate.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/delete_duplicate",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/sort/delete_duplicate.html",
+    "target": "https://help.emeditor.com/ko/cmd/sort/delete_duplicate",
     "external": false,
     "targetExists": true
   },
@@ -50434,8 +50434,8 @@
     "sourceFile": "ko/cmd_edit_duplicate_line.html",
     "sourceUrl": "/ko/cmd_edit_duplicate_line",
     "sourceUrlWithHtml": "/ko/cmd_edit_duplicate_line.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/duplicate_line.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/duplicate_line",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/duplicate_line.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/duplicate_line",
     "external": false,
     "targetExists": true
   },
@@ -50444,8 +50444,8 @@
     "sourceFile": "ko/cmd_edit_edit_comment.html",
     "sourceUrl": "/ko/cmd_edit_edit_comment",
     "sourceUrlWithHtml": "/ko/cmd_edit_edit_comment.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/edit_comment.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/edit_comment",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/edit_comment.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/edit_comment",
     "external": false,
     "targetExists": true
   },
@@ -50594,8 +50594,8 @@
     "sourceFile": "ko/cmd_edit_edit_uncomment.html",
     "sourceUrl": "/ko/cmd_edit_edit_uncomment",
     "sourceUrlWithHtml": "/ko/cmd_edit_edit_uncomment.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/edit_uncomment.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/edit_uncomment",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/edit_uncomment.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/edit_uncomment",
     "external": false,
     "targetExists": true
   },
@@ -50614,8 +50614,8 @@
     "sourceFile": "ko/cmd_edit_encode_html_char_entity_ref.html",
     "sourceUrl": "/ko/cmd_edit_encode_html_char_entity_ref",
     "sourceUrlWithHtml": "/ko/cmd_edit_encode_html_char_entity_ref.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/encode_html_char_entity_ref.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/encode_html_char_entity_ref",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/encode_html_char_entity_ref.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/encode_html_char_entity_ref",
     "external": false,
     "targetExists": true
   },
@@ -50624,8 +50624,8 @@
     "sourceFile": "ko/cmd_edit_encode_html_char_ref.html",
     "sourceUrl": "/ko/cmd_edit_encode_html_char_ref",
     "sourceUrlWithHtml": "/ko/cmd_edit_encode_html_char_ref.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/encode_html_char_ref.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/encode_html_char_ref",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/encode_html_char_ref.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/encode_html_char_ref",
     "external": false,
     "targetExists": true
   },
@@ -50634,8 +50634,8 @@
     "sourceFile": "ko/cmd_edit_encode_percent.html",
     "sourceUrl": "/ko/cmd_edit_encode_percent",
     "sourceUrlWithHtml": "/ko/cmd_edit_encode_percent.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/encode_percent.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/encode_percent",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/encode_percent.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/encode_percent",
     "external": false,
     "targetExists": true
   },
@@ -50644,8 +50644,8 @@
     "sourceFile": "ko/cmd_edit_encode_percent_utf8.html",
     "sourceUrl": "/ko/cmd_edit_encode_percent_utf8",
     "sourceUrlWithHtml": "/ko/cmd_edit_encode_percent_utf8.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/encode_percent_utf8.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/encode_percent_utf8",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/encode_percent_utf8.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/encode_percent_utf8",
     "external": false,
     "targetExists": true
   },
@@ -50654,8 +50654,8 @@
     "sourceFile": "ko/cmd_edit_encode_ucn.html",
     "sourceUrl": "/ko/cmd_edit_encode_ucn",
     "sourceUrlWithHtml": "/ko/cmd_edit_encode_ucn.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/encode_ucn.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/encode_ucn",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/encode_ucn.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/encode_ucn",
     "external": false,
     "targetExists": true
   },
@@ -50694,8 +50694,8 @@
     "sourceFile": "ko/cmd_edit_han_to_zen.html",
     "sourceUrl": "/ko/cmd_edit_han_to_zen",
     "sourceUrlWithHtml": "/ko/cmd_edit_han_to_zen.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/han_to_zen.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/han_to_zen",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/han_to_zen.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/han_to_zen",
     "external": false,
     "targetExists": true
   },
@@ -50724,8 +50724,8 @@
     "sourceFile": "ko/cmd_edit_indent.html",
     "sourceUrl": "/ko/cmd_edit_indent",
     "sourceUrlWithHtml": "/ko/cmd_edit_indent.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/indent.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/indent",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/indent.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/indent",
     "external": false,
     "targetExists": true
   },
@@ -50744,8 +50744,8 @@
     "sourceFile": "ko/cmd_edit_insert.html",
     "sourceUrl": "/ko/cmd_edit_insert",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert",
     "external": false,
     "targetExists": true
   },
@@ -50754,8 +50754,8 @@
     "sourceFile": "ko/cmd_edit_insert_acute.html",
     "sourceUrl": "/ko/cmd_edit_insert_acute",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_acute.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_acute.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_acute",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_acute.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_acute",
     "external": false,
     "targetExists": true
   },
@@ -50764,8 +50764,8 @@
     "sourceFile": "ko/cmd_edit_insert_caron.html",
     "sourceUrl": "/ko/cmd_edit_insert_caron",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_caron.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_caron.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_caron",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_caron.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_caron",
     "external": false,
     "targetExists": true
   },
@@ -50774,8 +50774,8 @@
     "sourceFile": "ko/cmd_edit_insert_cedilla.html",
     "sourceUrl": "/ko/cmd_edit_insert_cedilla",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_cedilla.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_cedilla.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_cedilla",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_cedilla.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_cedilla",
     "external": false,
     "targetExists": true
   },
@@ -50784,8 +50784,8 @@
     "sourceFile": "ko/cmd_edit_insert_circumflex.html",
     "sourceUrl": "/ko/cmd_edit_insert_circumflex",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_circumflex.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_circumflex.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_circumflex",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_circumflex.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_circumflex",
     "external": false,
     "targetExists": true
   },
@@ -50794,8 +50794,8 @@
     "sourceFile": "ko/cmd_edit_insert_control.html",
     "sourceUrl": "/ko/cmd_edit_insert_control",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_control.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_control.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_control",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_control.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_control",
     "external": false,
     "targetExists": true
   },
@@ -50804,8 +50804,8 @@
     "sourceFile": "ko/cmd_edit_insert_copyright.html",
     "sourceUrl": "/ko/cmd_edit_insert_copyright",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_copyright.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_copyright.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_copyright",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_copyright.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_copyright",
     "external": false,
     "targetExists": true
   },
@@ -50814,8 +50814,8 @@
     "sourceFile": "ko/cmd_edit_insert_cr.html",
     "sourceUrl": "/ko/cmd_edit_insert_cr",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_cr.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_cr.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_cr",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_cr.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_cr",
     "external": false,
     "targetExists": true
   },
@@ -50824,8 +50824,8 @@
     "sourceFile": "ko/cmd_edit_insert_cr_lf.html",
     "sourceUrl": "/ko/cmd_edit_insert_cr_lf",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_cr_lf.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_cr_lf.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_cr_lf",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_cr_lf.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_cr_lf",
     "external": false,
     "targetExists": true
   },
@@ -50834,8 +50834,8 @@
     "sourceFile": "ko/cmd_edit_insert_cr_wrap.html",
     "sourceUrl": "/ko/cmd_edit_insert_cr_wrap",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_cr_wrap.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_cr_wrap.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_cr_wrap",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/insert_cr_wrap.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/insert_cr_wrap",
     "external": false,
     "targetExists": true
   },
@@ -50844,8 +50844,8 @@
     "sourceFile": "ko/cmd_edit_insert_date.html",
     "sourceUrl": "/ko/cmd_edit_insert_date",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_date.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_date.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_date",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_date.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_date",
     "external": false,
     "targetExists": true
   },
@@ -50854,8 +50854,8 @@
     "sourceFile": "ko/cmd_edit_insert_date_time.html",
     "sourceUrl": "/ko/cmd_edit_insert_date_time",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_date_time.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_date_time.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_date_time",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_date_time.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_date_time",
     "external": false,
     "targetExists": true
   },
@@ -50864,8 +50864,8 @@
     "sourceFile": "ko/cmd_edit_insert_diaeresis.html",
     "sourceUrl": "/ko/cmd_edit_insert_diaeresis",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_diaeresis.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_diaeresis.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_diaeresis",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_diaeresis.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_diaeresis",
     "external": false,
     "targetExists": true
   },
@@ -50874,8 +50874,8 @@
     "sourceFile": "ko/cmd_edit_insert_euro.html",
     "sourceUrl": "/ko/cmd_edit_insert_euro",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_euro.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_euro.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_euro",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_euro.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_euro",
     "external": false,
     "targetExists": true
   },
@@ -50884,8 +50884,8 @@
     "sourceFile": "ko/cmd_edit_insert_grave.html",
     "sourceUrl": "/ko/cmd_edit_insert_grave",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_grave.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_grave.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_grave",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_grave.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_grave",
     "external": false,
     "targetExists": true
   },
@@ -50894,8 +50894,8 @@
     "sourceFile": "ko/cmd_edit_insert_inverted_exclamation.html",
     "sourceUrl": "/ko/cmd_edit_insert_inverted_exclamation",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_inverted_exclamation.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_inverted_exclamation.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_inverted_exclamation",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_inverted_exclamation.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_inverted_exclamation",
     "external": false,
     "targetExists": true
   },
@@ -50904,8 +50904,8 @@
     "sourceFile": "ko/cmd_edit_insert_inverted_question.html",
     "sourceUrl": "/ko/cmd_edit_insert_inverted_question",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_inverted_question.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_inverted_question.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_inverted_question",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_inverted_question.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_inverted_question",
     "external": false,
     "targetExists": true
   },
@@ -50914,8 +50914,8 @@
     "sourceFile": "ko/cmd_edit_insert_lf.html",
     "sourceUrl": "/ko/cmd_edit_insert_lf",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_lf.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_lf.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_lf",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_lf.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_lf",
     "external": false,
     "targetExists": true
   },
@@ -50924,8 +50924,8 @@
     "sourceFile": "ko/cmd_edit_insert_ligature.html",
     "sourceUrl": "/ko/cmd_edit_insert_ligature",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_ligature.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_ligature.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_ligature",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_ligature.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_ligature",
     "external": false,
     "targetExists": true
   },
@@ -50934,8 +50934,8 @@
     "sourceFile": "ko/cmd_edit_insert_macron.html",
     "sourceUrl": "/ko/cmd_edit_insert_macron",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_macron.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_macron.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_macron",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_macron.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_macron",
     "external": false,
     "targetExists": true
   },
@@ -50944,8 +50944,8 @@
     "sourceFile": "ko/cmd_edit_insert_registered.html",
     "sourceUrl": "/ko/cmd_edit_insert_registered",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_registered.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_registered.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_registered",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_registered.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_registered",
     "external": false,
     "targetExists": true
   },
@@ -50954,8 +50954,8 @@
     "sourceFile": "ko/cmd_edit_insert_ring_above.html",
     "sourceUrl": "/ko/cmd_edit_insert_ring_above",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_ring_above.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_ring_above.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_ring_above",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_ring_above.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_ring_above",
     "external": false,
     "targetExists": true
   },
@@ -50964,8 +50964,8 @@
     "sourceFile": "ko/cmd_edit_insert_stroke.html",
     "sourceUrl": "/ko/cmd_edit_insert_stroke",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_stroke.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_stroke.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_stroke",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_stroke.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_stroke",
     "external": false,
     "targetExists": true
   },
@@ -50974,8 +50974,8 @@
     "sourceFile": "ko/cmd_edit_insert_tilde.html",
     "sourceUrl": "/ko/cmd_edit_insert_tilde",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_tilde.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_tilde.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_tilde",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_tilde.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_tilde",
     "external": false,
     "targetExists": true
   },
@@ -50984,8 +50984,8 @@
     "sourceFile": "ko/cmd_edit_insert_trademark.html",
     "sourceUrl": "/ko/cmd_edit_insert_trademark",
     "sourceUrlWithHtml": "/ko/cmd_edit_insert_trademark.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/insert_trademark.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/insert_trademark",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/insert_trademark.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/insert_trademark",
     "external": false,
     "targetExists": true
   },
@@ -50994,8 +50994,8 @@
     "sourceFile": "ko/cmd_edit_join_lines.html",
     "sourceUrl": "/ko/cmd_edit_join_lines",
     "sourceUrlWithHtml": "/ko/cmd_edit_join_lines.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/join_lines.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/join_lines",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/join_lines.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/join_lines",
     "external": false,
     "targetExists": true
   },
@@ -51054,8 +51054,8 @@
     "sourceFile": "ko/cmd_edit_line_open_above.html",
     "sourceUrl": "/ko/cmd_edit_line_open_above",
     "sourceUrlWithHtml": "/ko/cmd_edit_line_open_above.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/line_open_above.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/line_open_above",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/line_open_above.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/line_open_above",
     "external": false,
     "targetExists": true
   },
@@ -51064,8 +51064,8 @@
     "sourceFile": "ko/cmd_edit_line_open_below.html",
     "sourceUrl": "/ko/cmd_edit_line_open_below",
     "sourceUrlWithHtml": "/ko/cmd_edit_line_open_below.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/line_open_below.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/line_open_below",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/line_open_below.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/line_open_below",
     "external": false,
     "targetExists": true
   },
@@ -51114,8 +51114,8 @@
     "sourceFile": "ko/cmd_edit_make_lower.html",
     "sourceUrl": "/ko/cmd_edit_make_lower",
     "sourceUrlWithHtml": "/ko/cmd_edit_make_lower.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/make_lower.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/make_lower",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/make_lower.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/make_lower",
     "external": false,
     "targetExists": true
   },
@@ -51124,8 +51124,8 @@
     "sourceFile": "ko/cmd_edit_make_upper.html",
     "sourceUrl": "/ko/cmd_edit_make_upper",
     "sourceUrlWithHtml": "/ko/cmd_edit_make_upper.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/make_upper.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/make_upper",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/make_upper.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/make_upper",
     "external": false,
     "targetExists": true
   },
@@ -51134,8 +51134,8 @@
     "sourceFile": "ko/cmd_edit_mode_csv.html",
     "sourceUrl": "/ko/cmd_edit_mode_csv",
     "sourceUrlWithHtml": "/ko/cmd_edit_mode_csv.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/mode_csv.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/mode_csv",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/csv/mode_csv.html",
+    "target": "https://help.emeditor.com/ko/cmd/csv/mode_csv",
     "external": false,
     "targetExists": true
   },
@@ -51144,8 +51144,8 @@
     "sourceFile": "ko/cmd_edit_mode_dsv.html",
     "sourceUrl": "/ko/cmd_edit_mode_dsv",
     "sourceUrlWithHtml": "/ko/cmd_edit_mode_dsv.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/mode_dsv.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/mode_dsv",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/csv/mode_dsv.html",
+    "target": "https://help.emeditor.com/ko/cmd/csv/mode_dsv",
     "external": false,
     "targetExists": true
   },
@@ -51154,8 +51154,8 @@
     "sourceFile": "ko/cmd_edit_mode_normal.html",
     "sourceUrl": "/ko/cmd_edit_mode_normal",
     "sourceUrlWithHtml": "/ko/cmd_edit_mode_normal.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/mode_normal.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/mode_normal",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/csv/mode_normal.html",
+    "target": "https://help.emeditor.com/ko/cmd/csv/mode_normal",
     "external": false,
     "targetExists": true
   },
@@ -51164,8 +51164,8 @@
     "sourceFile": "ko/cmd_edit_mode_tsv.html",
     "sourceUrl": "/ko/cmd_edit_mode_tsv",
     "sourceUrlWithHtml": "/ko/cmd_edit_mode_tsv.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/mode_tsv.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/mode_tsv",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/csv/mode_tsv.html",
+    "target": "https://help.emeditor.com/ko/cmd/csv/mode_tsv",
     "external": false,
     "targetExists": true
   },
@@ -51234,8 +51234,8 @@
     "sourceFile": "ko/cmd_edit_next_cell.html",
     "sourceUrl": "/ko/cmd_edit_next_cell",
     "sourceUrlWithHtml": "/ko/cmd_edit_next_cell.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/next_cell.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/next_cell",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/csv/next_cell.html",
+    "target": "https://help.emeditor.com/ko/cmd/csv/next_cell",
     "external": false,
     "targetExists": true
   },
@@ -51274,8 +51274,8 @@
     "sourceFile": "ko/cmd_edit_numbering.html",
     "sourceUrl": "/ko/cmd_edit_numbering",
     "sourceUrlWithHtml": "/ko/cmd_edit_numbering.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/numbering.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/numbering",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/numbering.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/numbering",
     "external": false,
     "targetExists": true
   },
@@ -51424,8 +51424,8 @@
     "sourceFile": "ko/cmd_edit_prev_cell.html",
     "sourceUrl": "/ko/cmd_edit_prev_cell",
     "sourceUrlWithHtml": "/ko/cmd_edit_prev_cell.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/prev_cell.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/prev_cell",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/csv/prev_cell.html",
+    "target": "https://help.emeditor.com/ko/cmd/csv/prev_cell",
     "external": false,
     "targetExists": true
   },
@@ -51454,8 +51454,8 @@
     "sourceFile": "ko/cmd_edit_reconvert.html",
     "sourceUrl": "/ko/cmd_edit_reconvert",
     "sourceUrlWithHtml": "/ko/cmd_edit_reconvert.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/reconvert.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/reconvert",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/reconvert.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/reconvert",
     "external": false,
     "targetExists": true
   },
@@ -51514,8 +51514,8 @@
     "sourceFile": "ko/cmd_edit_select_cell.html",
     "sourceUrl": "/ko/cmd_edit_select_cell",
     "sourceUrlWithHtml": "/ko/cmd_edit_select_cell.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/select_cell.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/select_cell",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/csv/select_cell.html",
+    "target": "https://help.emeditor.com/ko/cmd/csv/select_cell",
     "external": false,
     "targetExists": true
   },
@@ -51534,8 +51534,8 @@
     "sourceFile": "ko/cmd_edit_select_column.html",
     "sourceUrl": "/ko/cmd_edit_select_column",
     "sourceUrlWithHtml": "/ko/cmd_edit_select_column.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/select_column.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/select_column",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/csv/select_column.html",
+    "target": "https://help.emeditor.com/ko/cmd/csv/select_column",
     "external": false,
     "targetExists": true
   },
@@ -51794,8 +51794,8 @@
     "sourceFile": "ko/cmd_edit_sort_num_a.html",
     "sourceUrl": "/ko/cmd_edit_sort_num_a",
     "sourceUrlWithHtml": "/ko/cmd_edit_sort_num_a.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/sort_num_a.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/sort_num_a",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/sort/sort_num_a.html",
+    "target": "https://help.emeditor.com/ko/cmd/sort/sort_num_a",
     "external": false,
     "targetExists": true
   },
@@ -51804,8 +51804,8 @@
     "sourceFile": "ko/cmd_edit_sort_num_d.html",
     "sourceUrl": "/ko/cmd_edit_sort_num_d",
     "sourceUrlWithHtml": "/ko/cmd_edit_sort_num_d.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/sort_num_d.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/sort_num_d",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/sort/sort_num_d.html",
+    "target": "https://help.emeditor.com/ko/cmd/sort/sort_num_d",
     "external": false,
     "targetExists": true
   },
@@ -51814,8 +51814,8 @@
     "sourceFile": "ko/cmd_edit_sort_text_a.html",
     "sourceUrl": "/ko/cmd_edit_sort_text_a",
     "sourceUrlWithHtml": "/ko/cmd_edit_sort_text_a.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/sort_text_a.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/sort_text_a",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/sort/sort_text_a.html",
+    "target": "https://help.emeditor.com/ko/cmd/sort/sort_text_a",
     "external": false,
     "targetExists": true
   },
@@ -51824,8 +51824,8 @@
     "sourceFile": "ko/cmd_edit_sort_text_d.html",
     "sourceUrl": "/ko/cmd_edit_sort_text_d",
     "sourceUrlWithHtml": "/ko/cmd_edit_sort_text_d.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/sort_text_d.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/sort_text_d",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/sort/sort_text_d.html",
+    "target": "https://help.emeditor.com/ko/cmd/sort/sort_text_d",
     "external": false,
     "targetExists": true
   },
@@ -51994,8 +51994,8 @@
     "sourceFile": "ko/cmd_edit_split_lines.html",
     "sourceUrl": "/ko/cmd_edit_split_lines",
     "sourceUrlWithHtml": "/ko/cmd_edit_split_lines.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/split_lines.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/split_lines",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/split_lines.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/split_lines",
     "external": false,
     "targetExists": true
   },
@@ -52034,8 +52034,8 @@
     "sourceFile": "ko/cmd_edit_tabify.html",
     "sourceUrl": "/ko/cmd_edit_tabify",
     "sourceUrlWithHtml": "/ko/cmd_edit_tabify.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/tabify.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/tabify",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/tabify.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/tabify",
     "external": false,
     "targetExists": true
   },
@@ -52084,8 +52084,8 @@
     "sourceFile": "ko/cmd_edit_unindent.html",
     "sourceUrl": "/ko/cmd_edit_unindent",
     "sourceUrlWithHtml": "/ko/cmd_edit_unindent.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/unindent.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/unindent",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/unindent.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/unindent",
     "external": false,
     "targetExists": true
   },
@@ -52094,8 +52094,8 @@
     "sourceFile": "ko/cmd_edit_untabify.html",
     "sourceUrl": "/ko/cmd_edit_untabify",
     "sourceUrlWithHtml": "/ko/cmd_edit_untabify.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/untabify.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/untabify",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/untabify.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/untabify",
     "external": false,
     "targetExists": true
   },
@@ -52164,8 +52164,8 @@
     "sourceFile": "ko/cmd_edit_zen_to_han.html",
     "sourceUrl": "/ko/cmd_edit_zen_to_han",
     "sourceUrlWithHtml": "/ko/cmd_edit_zen_to_han.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/zen_to_han.html",
-    "target": "https://help.emeditor.com/ko/cmd/edit/zen_to_han",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/convert/zen_to_han.html",
+    "target": "https://help.emeditor.com/ko/cmd/convert/zen_to_han",
     "external": false,
     "targetExists": true
   },
@@ -52264,8 +52264,8 @@
     "sourceFile": "ko/cmd_file_file_insert.html",
     "sourceUrl": "/ko/cmd_file_file_insert",
     "sourceUrlWithHtml": "/ko/cmd_file_file_insert.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/file/file_insert.html",
-    "target": "https://help.emeditor.com/ko/cmd/file/file_insert",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/file_insert.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/file_insert",
     "external": false,
     "targetExists": true
   },
@@ -52294,8 +52294,8 @@
     "sourceFile": "ko/cmd_file_file_mru_insert1.html",
     "sourceUrl": "/ko/cmd_file_file_mru_insert1",
     "sourceUrlWithHtml": "/ko/cmd_file_file_mru_insert1.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/file/file_mru_insert1.html",
-    "target": "https://help.emeditor.com/ko/cmd/file/file_mru_insert1",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/insert/file_mru_insert1.html",
+    "target": "https://help.emeditor.com/ko/cmd/insert/file_mru_insert1",
     "external": false,
     "targetExists": true
   },
@@ -53137,7 +53137,7 @@
     "targetRaw": "https://help.emeditor.com/ko/cmd/macros/record_mouse.html",
     "target": "https://help.emeditor.com/ko/cmd/macros/record_mouse",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -53697,7 +53697,7 @@
     "targetRaw": "https://help.emeditor.com/ko/cmd/tools/customize_menu.html",
     "target": "https://help.emeditor.com/ko/cmd/tools/customize_menu",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -53827,7 +53827,7 @@
     "targetRaw": "https://help.emeditor.com/ko/cmd/tools/define_code_page.html",
     "target": "https://help.emeditor.com/ko/cmd/tools/define_code_page",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -54014,8 +54014,8 @@
     "sourceFile": "ko/cmd_tools_repeat_last_command.html",
     "sourceUrl": "/ko/cmd_tools_repeat_last_command",
     "sourceUrlWithHtml": "/ko/cmd_tools_repeat_last_command.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/tools/repeat_last_command.html",
-    "target": "https://help.emeditor.com/ko/cmd/tools/repeat_last_command",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/edit/repeat_last_command.html",
+    "target": "https://help.emeditor.com/ko/cmd/edit/repeat_last_command",
     "external": false,
     "targetExists": true
   },
@@ -55154,8 +55154,8 @@
     "sourceFile": "ko/cmd_window_scroll_bottom.html",
     "sourceUrl": "/ko/cmd_window_scroll_bottom",
     "sourceUrlWithHtml": "/ko/cmd_window_scroll_bottom.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll_bottom.html",
-    "target": "https://help.emeditor.com/ko/cmd/window/scroll_bottom",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll-bottom.html",
+    "target": "https://help.emeditor.com/ko/cmd/window/scroll-bottom",
     "external": false,
     "targetExists": true
   },
@@ -55194,8 +55194,8 @@
     "sourceFile": "ko/cmd_window_scroll_page_down.html",
     "sourceUrl": "/ko/cmd_window_scroll_page_down",
     "sourceUrlWithHtml": "/ko/cmd_window_scroll_page_down.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll_page_down.html",
-    "target": "https://help.emeditor.com/ko/cmd/window/scroll_page_down",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll-pagedown.html",
+    "target": "https://help.emeditor.com/ko/cmd/window/scroll-pagedown",
     "external": false,
     "targetExists": true
   },
@@ -55204,8 +55204,8 @@
     "sourceFile": "ko/cmd_window_scroll_page_left.html",
     "sourceUrl": "/ko/cmd_window_scroll_page_left",
     "sourceUrlWithHtml": "/ko/cmd_window_scroll_page_left.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll_page_left.html",
-    "target": "https://help.emeditor.com/ko/cmd/window/scroll_page_left",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll-pageleft.html",
+    "target": "https://help.emeditor.com/ko/cmd/window/scroll-pageleft",
     "external": false,
     "targetExists": true
   },
@@ -55214,8 +55214,8 @@
     "sourceFile": "ko/cmd_window_scroll_page_right.html",
     "sourceUrl": "/ko/cmd_window_scroll_page_right",
     "sourceUrlWithHtml": "/ko/cmd_window_scroll_page_right.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll_page_right.html",
-    "target": "https://help.emeditor.com/ko/cmd/window/scroll_page_right",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll-pageright.html",
+    "target": "https://help.emeditor.com/ko/cmd/window/scroll-pageright",
     "external": false,
     "targetExists": true
   },
@@ -55224,8 +55224,8 @@
     "sourceFile": "ko/cmd_window_scroll_page_up.html",
     "sourceUrl": "/ko/cmd_window_scroll_page_up",
     "sourceUrlWithHtml": "/ko/cmd_window_scroll_page_up.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll_page_up.html",
-    "target": "https://help.emeditor.com/ko/cmd/window/scroll_page_up",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll-pageup.html",
+    "target": "https://help.emeditor.com/ko/cmd/window/scroll-pageup",
     "external": false,
     "targetExists": true
   },
@@ -55254,8 +55254,8 @@
     "sourceFile": "ko/cmd_window_scroll_top.html",
     "sourceUrl": "/ko/cmd_window_scroll_top",
     "sourceUrlWithHtml": "/ko/cmd_window_scroll_top.html",
-    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll_top.html",
-    "target": "https://help.emeditor.com/ko/cmd/window/scroll_top",
+    "targetRaw": "https://help.emeditor.com/ko/cmd/window/scroll-top.html",
+    "target": "https://help.emeditor.com/ko/cmd/window/scroll-top",
     "external": false,
     "targetExists": true
   },
@@ -55537,7 +55537,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/combine_files/combine_files.html",
     "target": "https://help.emeditor.com/ko/dlg/combine_files/combine_files",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -55677,7 +55677,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/customize_markers/auto_marker/index.html",
     "target": "https://help.emeditor.com/ko/dlg/customize_markers/auto_marker/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -55687,7 +55687,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/customize_markers/index.html",
     "target": "https://help.emeditor.com/ko/dlg/customize_markers/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -55697,7 +55697,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/customize_markers/marker_list/index.html",
     "target": "https://help.emeditor.com/ko/dlg/customize_markers/marker_list/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -55707,7 +55707,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/customize_markers/marker_options/index.html",
     "target": "https://help.emeditor.com/ko/dlg/customize_markers/marker_options/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -55757,7 +55757,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/customize/shortcut/more_shortcuts/index.html",
     "target": "https://help.emeditor.com/ko/dlg/customize/shortcut/more_shortcuts/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -55827,7 +55827,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/encodings/index.html",
     "target": "https://help.emeditor.com/ko/dlg/encodings/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -55837,7 +55837,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/encodings/properties/index.html",
     "target": "https://help.emeditor.com/ko/dlg/encodings/properties/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -55847,7 +55847,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/enter_maintenance/index.html",
     "target": "https://help.emeditor.com/ko/dlg/enter_maintenance/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -55997,7 +55997,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/menus/index.html",
     "target": "https://help.emeditor.com/ko/dlg/menus/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56007,7 +56007,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/menus/properties/index.html",
     "target": "https://help.emeditor.com/ko/dlg/menus/properties/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56037,7 +56037,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/properties/associate/index.html",
     "target": "https://help.emeditor.com/ko/dlg/properties/associate/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56357,7 +56357,7 @@
     "targetRaw": "https://help.emeditor.com/ko/dlg/toolbars/index.html",
     "target": "https://help.emeditor.com/ko/dlg/toolbars/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56397,7 +56397,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_asp.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_asp",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56407,7 +56407,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_copy_prop.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_copy_prop",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56417,7 +56417,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_create_window.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_create_window",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56427,7 +56427,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_date.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_date",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56437,7 +56437,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_encoding.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_encoding",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56447,7 +56447,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_font_size.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_font_size",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56457,7 +56457,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_html.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_html",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56467,7 +56467,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_ime.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_ime",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56477,7 +56477,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_mail.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_mail",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56487,7 +56487,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_save_html.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_save_html",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56497,7 +56497,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_shortcut.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_shortcut",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56507,7 +56507,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_twokeystroke.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_twokeystroke",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56517,7 +56517,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/customize_url.html",
     "target": "https://help.emeditor.com/ko/faq/customize/customize_url",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56527,7 +56527,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/customize/index.html",
     "target": "https://help.emeditor.com/ko/faq/customize/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56537,7 +56537,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/download/download_emeditor_free.html",
     "target": "https://help.emeditor.com/ko/faq/download/download_emeditor_free",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56547,7 +56547,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/download/download_older_version.html",
     "target": "https://help.emeditor.com/ko/faq/download/download_older_version",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56557,7 +56557,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/download/index.html",
     "target": "https://help.emeditor.com/ko/faq/download/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56567,7 +56567,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_box_select.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_box_select",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56577,7 +56577,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_global_ime.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_global_ime",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56587,7 +56587,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_insert_control.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_insert_control",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56597,7 +56597,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_keyboard.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_keyboard",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56607,7 +56607,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_paste_clipboard.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_paste_clipboard",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56617,7 +56617,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_paste_command.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_paste_command",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56627,7 +56627,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_shortcut_special_character.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_shortcut_special_character",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56637,7 +56637,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_sort_lines.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_sort_lines",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56647,7 +56647,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_special_character.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_special_character",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56657,7 +56657,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_spelling.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_spelling",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56667,7 +56667,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_undo_and_redo.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_undo_and_redo",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56677,7 +56677,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/edit_undo_char_by_char.html",
     "target": "https://help.emeditor.com/ko/faq/edit/edit_undo_char_by_char",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56687,7 +56687,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/edit/index.html",
     "target": "https://help.emeditor.com/ko/faq/edit/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56697,7 +56697,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_convert.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_convert",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56707,7 +56707,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_exit_all.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_exit_all",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56717,7 +56717,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_ext_doubleclick.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_ext_doubleclick",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56727,7 +56727,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_ie_source.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_ie_source",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56737,7 +56737,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_java.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_java",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56747,7 +56747,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_large_size.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_large_size",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56757,7 +56757,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_mac.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_mac",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56767,7 +56767,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_network.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_network",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56777,7 +56777,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_new_not_utf8.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_new_not_utf8",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56787,7 +56787,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_open_dialog.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_open_dialog",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56797,7 +56797,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_open_not_utf8.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_open_not_utf8",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56807,7 +56807,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_print_color.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_print_color",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56817,7 +56817,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_print_size.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_print_size",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56827,7 +56827,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_save_japanese.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_save_japanese",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56837,7 +56837,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_save_no_ext.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_save_no_ext",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56847,7 +56847,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_size0.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_size0",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56857,7 +56857,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/file_western_european.html",
     "target": "https://help.emeditor.com/ko/faq/file/file_western_european",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56867,7 +56867,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/gb18030.html",
     "target": "https://help.emeditor.com/ko/faq/file/gb18030",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56877,7 +56877,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/index.html",
     "target": "https://help.emeditor.com/ko/faq/file/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56887,7 +56887,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/open_exclusively.html",
     "target": "https://help.emeditor.com/ko/faq/file/open_exclusively",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56897,7 +56897,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/file/separate_process.html",
     "target": "https://help.emeditor.com/ko/faq/file/separate_process",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56907,7 +56907,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/index.html",
     "target": "https://help.emeditor.com/ko/faq/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56917,7 +56917,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/macros/index.html",
     "target": "https://help.emeditor.com/ko/faq/macros/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56927,7 +56927,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/macros/macros_msgbox.html",
     "target": "https://help.emeditor.com/ko/faq/macros/macros_msgbox",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56937,7 +56937,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/plug-ins/index.html",
     "target": "https://help.emeditor.com/ko/faq/plug-ins/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56947,7 +56947,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/plug-ins/plug-in_close_findbar.html",
     "target": "https://help.emeditor.com/ko/faq/plug-ins/plug-in_close_findbar",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56957,7 +56957,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/plug-ins/plug-in_outline_guide.html",
     "target": "https://help.emeditor.com/ko/faq/plug-ins/plug-in_outline_guide",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56967,7 +56967,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/purchase/how_to_find_version.html",
     "target": "https://help.emeditor.com/ko/faq/purchase/how_to_find_version",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56977,7 +56977,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/purchase/index.html",
     "target": "https://help.emeditor.com/ko/faq/purchase/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56987,7 +56987,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/purchase/licensing_permanent.html",
     "target": "https://help.emeditor.com/ko/faq/purchase/licensing_permanent",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -56997,7 +56997,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/purchase/licensing_purchase_upgrade.html",
     "target": "https://help.emeditor.com/ko/faq/purchase/licensing_purchase_upgrade",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57007,7 +57007,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/purchase/purchase_new_version.html",
     "target": "https://help.emeditor.com/ko/faq/purchase/purchase_new_version",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57017,7 +57017,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/search/index.html",
     "target": "https://help.emeditor.com/ko/faq/search/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57027,7 +57027,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/search/search_big_dialog_box.html",
     "target": "https://help.emeditor.com/ko/faq/search/search_big_dialog_box",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57037,7 +57037,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/search/search_erase.html",
     "target": "https://help.emeditor.com/ko/faq/search/search_erase",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57047,7 +57047,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/search/search_highlight_nl.html",
     "target": "https://help.emeditor.com/ko/faq/search/search_highlight_nl",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57057,7 +57057,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/search/search_japanese.html",
     "target": "https://help.emeditor.com/ko/faq/search/search_japanese",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57067,7 +57067,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/search/search_multi-string_line.html",
     "target": "https://help.emeditor.com/ko/faq/search/search_multi-string_line",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57077,7 +57077,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/search/search_reg_exp.html",
     "target": "https://help.emeditor.com/ko/faq/search/search_reg_exp",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57087,7 +57087,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/search/search_reg_exp_ex.html",
     "target": "https://help.emeditor.com/ko/faq/search/search_reg_exp_ex",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57097,7 +57097,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/search/search_sentence.html",
     "target": "https://help.emeditor.com/ko/faq/search/search_sentence",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57107,7 +57107,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/change_folder.html",
     "target": "https://help.emeditor.com/ko/faq/setup/change_folder",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57117,7 +57117,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/index.html",
     "target": "https://help.emeditor.com/ko/faq/setup/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57127,7 +57127,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/setup_app_error.html",
     "target": "https://help.emeditor.com/ko/faq/setup/setup_app_error",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57137,7 +57137,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/setup_download.html",
     "target": "https://help.emeditor.com/ko/faq/setup/setup_download",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57147,7 +57147,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/setup_folder_emeditor3.html",
     "target": "https://help.emeditor.com/ko/faq/setup/setup_folder_emeditor3",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57157,7 +57157,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/setup_icons.html",
     "target": "https://help.emeditor.com/ko/faq/setup/setup_icons",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57167,7 +57167,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/setup_new_version.html",
     "target": "https://help.emeditor.com/ko/faq/setup/setup_new_version",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57177,7 +57177,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/setup_quiet.html",
     "target": "https://help.emeditor.com/ko/faq/setup/setup_quiet",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57187,7 +57187,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/setup_syntax.html",
     "target": "https://help.emeditor.com/ko/faq/setup/setup_syntax",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57197,7 +57197,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/setup_tray_icon.html",
     "target": "https://help.emeditor.com/ko/faq/setup/setup_tray_icon",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57207,7 +57207,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/setup_two_versions.html",
     "target": "https://help.emeditor.com/ko/faq/setup/setup_two_versions",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57217,7 +57217,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/setup/setup_version.html",
     "target": "https://help.emeditor.com/ko/faq/setup/setup_version",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57227,7 +57227,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/tools/index.html",
     "target": "https://help.emeditor.com/ko/faq/tools/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57237,7 +57237,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/tools/tools_comp.html",
     "target": "https://help.emeditor.com/ko/faq/tools/tools_comp",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57247,7 +57247,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/tools/tools_external.html",
     "target": "https://help.emeditor.com/ko/faq/tools/tools_external",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57257,7 +57257,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/tools/tools_google.html",
     "target": "https://help.emeditor.com/ko/faq/tools/tools_google",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57267,7 +57267,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/tools/tools_no_close.html",
     "target": "https://help.emeditor.com/ko/faq/tools/tools_no_close",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57277,7 +57277,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/tools/tools_save_macro.html",
     "target": "https://help.emeditor.com/ko/faq/tools/tools_save_macro",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57287,7 +57287,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/troubleshooting/erase_workspace.html",
     "target": "https://help.emeditor.com/ko/faq/troubleshooting/erase_workspace",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57297,7 +57297,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/troubleshooting/index.html",
     "target": "https://help.emeditor.com/ko/faq/troubleshooting/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57307,7 +57307,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/troubleshooting/report_a_crash.html",
     "target": "https://help.emeditor.com/ko/faq/troubleshooting/report_a_crash",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57317,7 +57317,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/uninstall/how_to_uninstall.html",
     "target": "https://help.emeditor.com/ko/faq/uninstall/how_to_uninstall",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57327,7 +57327,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/uninstall/index.html",
     "target": "https://help.emeditor.com/ko/faq/uninstall/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57337,7 +57337,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/uninstall/uninstall_associate.html",
     "target": "https://help.emeditor.com/ko/faq/uninstall/uninstall_associate",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57347,7 +57347,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/uninstall/uninstall_emedtray.html",
     "target": "https://help.emeditor.com/ko/faq/uninstall/uninstall_emedtray",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57357,7 +57357,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/uninstall/uninstall_ie_view_source.html",
     "target": "https://help.emeditor.com/ko/faq/uninstall/uninstall_ie_view_source",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57367,7 +57367,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/index.html",
     "target": "https://help.emeditor.com/ko/faq/view/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57377,7 +57377,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_coordinates.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_coordinates",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57387,7 +57387,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_cursor.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_cursor",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57397,7 +57397,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_decode_ncr.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_decode_ncr",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57407,7 +57407,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_enable_tabs.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_enable_tabs",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57417,7 +57417,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_find_highlight.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_find_highlight",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57427,7 +57427,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_font.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_font",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57437,7 +57437,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_font_default.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_font_default",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57447,7 +57447,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_half_space.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_half_space",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57457,7 +57457,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_language.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_language",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57467,7 +57467,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_line_numbers.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_line_numbers",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57477,7 +57477,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_marks_toolbar.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_marks_toolbar",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57487,7 +57487,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_number.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_number",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57497,7 +57497,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_page_number.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_page_number",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57507,7 +57507,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_return_type.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_return_type",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57517,7 +57517,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_stop_highlight.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_stop_highlight",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57527,7 +57527,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_taskbar.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_taskbar",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57537,7 +57537,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_thin_cursor.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_thin_cursor",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57547,7 +57547,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_toolbar.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_toolbar",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57557,7 +57557,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_underline.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_underline",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57567,7 +57567,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_url.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_url",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57577,7 +57577,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/view/view_word_count.html",
     "target": "https://help.emeditor.com/ko/faq/view/view_word_count",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57587,7 +57587,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/window/index.html",
     "target": "https://help.emeditor.com/ko/faq/window/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57597,7 +57597,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/window/tab_cascade_tile.html",
     "target": "https://help.emeditor.com/ko/faq/window/tab_cascade_tile",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57607,7 +57607,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/window/tabs_sequential_order.html",
     "target": "https://help.emeditor.com/ko/faq/window/tabs_sequential_order",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57617,7 +57617,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/window/window_combine.html",
     "target": "https://help.emeditor.com/ko/faq/window/window_combine",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57627,7 +57627,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/window/window_max.html",
     "target": "https://help.emeditor.com/ko/faq/window/window_max",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57637,7 +57637,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/window/window_same_size.html",
     "target": "https://help.emeditor.com/ko/faq/window/window_same_size",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57647,7 +57647,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/window/window_split.html",
     "target": "https://help.emeditor.com/ko/faq/window/window_split",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57657,7 +57657,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/window/window_window_stay_open.html",
     "target": "https://help.emeditor.com/ko/faq/window/window_window_stay_open",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -57667,7 +57667,7 @@
     "targetRaw": "https://help.emeditor.com/ko/faq/window/window_workspace.html",
     "target": "https://help.emeditor.com/ko/faq/window/window_workspace",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -59857,7 +59857,7 @@
     "targetRaw": "https://help.emeditor.com/ko/howto/plugin/plugin_findbar.html",
     "target": "https://help.emeditor.com/ko/howto/plugin/plugin_findbar",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -59867,7 +59867,7 @@
     "targetRaw": "https://help.emeditor.com/ko/howto/plugin/plugin_htmlbar.html",
     "target": "https://help.emeditor.com/ko/howto/plugin/plugin_htmlbar",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -59897,7 +59897,7 @@
     "targetRaw": "https://help.emeditor.com/ko/howto/plugin/plugin_outlinetext.html",
     "target": "https://help.emeditor.com/ko/howto/plugin/plugin_outlinetext",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60217,7 +60217,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_item/enabled.html",
     "target": "https://help.emeditor.com/ko/macro/association_item/enabled",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60227,7 +60227,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_item/index.html",
     "target": "https://help.emeditor.com/ko/macro/association_item/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60237,7 +60237,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_item/name.html",
     "target": "https://help.emeditor.com/ko/macro/association_item/name",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60247,7 +60247,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_list/add.html",
     "target": "https://help.emeditor.com/ko/macro/association_list/add",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60257,7 +60257,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_list/count.html",
     "target": "https://help.emeditor.com/ko/macro/association_list/count",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60267,7 +60267,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_list/index.html",
     "target": "https://help.emeditor.com/ko/macro/association_list/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60277,7 +60277,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_list/item.html",
     "target": "https://help.emeditor.com/ko/macro/association_list/item",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60287,7 +60287,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_list/remove.html",
     "target": "https://help.emeditor.com/ko/macro/association_list/remove",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60297,7 +60297,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_prop/enabled.html",
     "target": "https://help.emeditor.com/ko/macro/association_prop/enabled",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60307,7 +60307,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_prop/index.html",
     "target": "https://help.emeditor.com/ko/macro/association_prop/",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60317,7 +60317,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/association_prop/list.html",
     "target": "https://help.emeditor.com/ko/macro/association_prop/list",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -60497,7 +60497,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/config/association.html",
     "target": "https://help.emeditor.com/ko/macro/config/association",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -62277,7 +62277,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/general_prop/undo_buffer_size.html",
     "target": "https://help.emeditor.com/ko/macro/general_prop/undo_buffer_size",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -62957,7 +62957,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/link_prop/mail_to.html",
     "target": "https://help.emeditor.com/ko/macro/link_prop/mail_to",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -62967,7 +62967,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/link_prop/open_file_in_quotes.html",
     "target": "https://help.emeditor.com/ko/macro/link_prop/open_file_in_quotes",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -62977,7 +62977,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/link_prop/select_in_quotes.html",
     "target": "https://help.emeditor.com/ko/macro/link_prop/select_in_quotes",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
@@ -62987,7 +62987,7 @@
     "targetRaw": "https://help.emeditor.com/ko/macro/link_prop/url.html",
     "target": "https://help.emeditor.com/ko/macro/link_prop/url",
     "external": false,
-    "targetExists": true
+    "targetExists": false
   },
   {
     "lang": "ko",
