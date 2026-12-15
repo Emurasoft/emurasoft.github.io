@@ -16,9 +16,17 @@ When you use this MCP server with your AI app, the AI is able to answer EmEditor
 
 The server is hosted at `https://help.emeditor.com/mcp`. It does not require authentication to connect, and it uses the Streamable HTTP transport protocol.
 
+## Enabling EmEditor MCP
+
+EmEditor MCP is off by default. Follow these instructions to enable EmEditor MCP before connecting apps to it.
+
+1. On the **AI** menu, select **Customize AI Options**.
+2. Turn on **Enable AI** and **Enable MCP Server**.
+3. Add the server to your AI app. For the steps for Claude, Claude Code, ChatGPT, and other apps, see [EmEditor MCP Servers](https://help.emeditor.com/en/howto/mcp/) in the EmEditor Help.
+
 ## Adding MCP servers
 
-Follow the instructions below for your AI app.
+Follow the instructions below to connect your AI app to EmEditor MCP and EmEditor Help Pages MCP.
 
 ### EmEditor Chat with AI
 
@@ -95,3 +103,22 @@ Once the MCP connector is enabled for your app, try asking an EmEditor-related q
 > What is Chat with AI for EmEditor?
 
 While generating a response, the app may show a message indicating that the AI is using the EmEditor Help Pages connector to retrieve information. The response should include accurate, up-to-date information on the topic, sourced directly from the help pages.
+
+## Security for EmEditor MCP
+
+EmEditor MCP takes several measures to ensure only authorized connections are made.
+
+The AI app makes an MCP connection to `emeditor-mcp.exe`, which is a shim. The shim then connects to `EmEditor.exe` through a named pipe on Windows, or a Unix socket on a Mac.
+
+```text
++----------+    MCP (stdio)    +------------------+   named pipe   +--------------+
+|  AI app  | <---------------> | emeditor-mcp.exe | <------------> | EmEditor.exe |
++----------+                   |      (shim)      |                +--------------+
+                               +------------------+
+```
+
+- The MCP connection to EmEditor is local via STDIO, not over the internet.
+- The MCP server and EmEditor verify each other's digital signatures.
+- On Windows, the named pipe between them is set to EmEditor's integrity level, so an MCP server running with normal permissions cannot connect to EmEditor running as administrator. If EmEditor runs as administrator, the AI app and the MCP server must also run as administrator.
+- On a Mac, the connection uses a Unix socket that only your user account can open, and both sides check that the other runs as the same user. An MCP server running with normal permissions cannot connect to EmEditor running as root.
+- Each tool carries an annotation that indicates whether it is read-only or may modify your document, so your AI app is aware about which tools only read and which ones can modify files.
