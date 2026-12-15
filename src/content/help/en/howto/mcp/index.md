@@ -117,4 +117,6 @@ The AI app makes an MCP connection to `emeditor-mcp.exe`, which is a shim. The s
                                └──────────────────┘
 ```
 
-The connection is local and limited to the current user. On Windows, the named pipe exists only in the current user's session, cannot be reached from other computers, and cannot be opened by a process running at a lower integrity level; if EmEditor runs as administrator, the AI app and the shim must also run as administrator. The shim and EmEditor check the identity of the process at the other end of the pipe or socket, and released builds also verify its Emurasoft signature.
+- The MCP server and EmEditor verify each other's digital signature, so each side accepts only an official Emurasoft program.
+- On Windows, the named pipe between them is set to EmEditor's integrity level, so an MCP server running with normal permissions cannot connect to EmEditor running as administrator. If EmEditor runs as administrator, the AI app and the MCP server must also run as administrator.
+- On a Mac, the connection uses a Unix socket that only your user account can open, and both sides check that the other runs as the same user. An MCP server running with normal permissions cannot connect to EmEditor running as root.
