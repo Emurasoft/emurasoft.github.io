@@ -6,7 +6,7 @@
 
 ## 说明
 
-将在“ [Unicode 标准附录 #15 Unicode Normalization Forms](http://unicode.org/reports/tr15/)”中定义的 Unicode 标准化表单 D（规范分解）应用于所选字符串。
+将在“ [Unicode 标准附录 #15 Unicode Normalization Forms](https://unicode.org/reports/tr15/)”中定义的 Unicode 标准化表单 D（规范分解）应用于所选字符串。
 
 如果没有选择内容，EmEditor 会询问是否选择整个文档。
 

@@ -6,7 +6,7 @@ Applies Unicode Normalization Form KD (Compatibility Decomposition) to the selec
 
 ## Description
 
-Apply Unicode Normalization Form KD (Compatibility Decomposition) defined in " [Unicode Standard Annex #15 Unicode Normalization Forms](http://unicode.org/reports/tr15/)" to the selected string.
+Apply Unicode Normalization Form KD (Compatibility Decomposition) defined in " [Unicode Standard Annex #15 Unicode Normalization Forms](https://unicode.org/reports/tr15/)" to the selected string.
 
 If there is no selection, EmEditor asks whether to select the entire document.
 
