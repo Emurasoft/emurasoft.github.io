@@ -60,6 +60,19 @@ const linksAvailable = (() => {
 	}
 })();
 
+const fileLinksAvailable = (() => {
+	const root = mkdtempSync(join(tmpdir(), 'webp-convert-file-links-'));
+	try {
+		writeFileSync(join(root, 'target'), '');
+		symlinkSync(join(root, 'target'), join(root, 'link'), 'file');
+		return true;
+	} catch {
+		return false;
+	} finally {
+		rmSync(root, { recursive: true, force: true, maxRetries: 5 });
+	}
+})();
+
 const withRoot = async (run: (root: string) => Promise<void> | void): Promise<void> => {
 	const root = mkdtempSync(join(tmpdir(), 'webp-convert-'));
 	mkdirSync(join(root, 'public', 'en', '_images'), { recursive: true });
@@ -288,6 +301,35 @@ describe('main', () => {
 			expect(result.stderr.join('\n')).toContain('convert: 1 converted, 0 unchanged, 0 failed');
 			expect(existsSync(join(imagesDir(root), 'shot.webp'))).toBe(true);
 		});
+	});
+
+	test.skipIf(!fileLinksAvailable)('skips an image whose destination is a symbolic link', async () => {
+		const outside = mkdtempSync(join(tmpdir(), 'webp-outside-'));
+		try {
+			const outsideTarget = join(outside, 'target.webp');
+			writeFileSync(outsideTarget, 'keep');
+			await withRoot(async (root) => {
+				const original = await solidPng(4, 4, { r: 1, g: 2, b: 3 });
+				writeImage(root, 'shot.png', original);
+				writeImage(root, 'other.png', await solidPng(4, 4, { r: 3, g: 2, b: 1 }));
+				symlinkSync(outsideTarget, join(imagesDir(root), 'shot.webp'), 'file');
+
+				const result = await captureMain(['--dir', 'public/en/_images'], root);
+
+				expect(result.code).toBe(1);
+				expect(result.stderr.join('\n')).toContain(
+					'error: symbolic links are not allowed: public/en/_images/shot.webp',
+				);
+				expect(readFileSync(join(imagesDir(root), 'shot.png')).equals(original)).toBe(true);
+				expect(readFileSync(outsideTarget, 'utf8')).toBe('keep');
+				expect(existsSync(join(imagesDir(root), 'other.webp'))).toBe(true);
+				expect(result.stderr.join('\n')).toContain(
+					'convert: public/en/_images: 1 converted, 0 unchanged, 1 failed',
+				);
+			});
+		} finally {
+			rmSync(outside, { recursive: true, force: true, maxRetries: 5 });
+		}
 	});
 
 	test('exits 1 when an image fails', async () => {
