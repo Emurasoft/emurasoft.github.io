@@ -56,7 +56,7 @@ EmEditor가 클립보드를 열 수 없을 때 사용자에게 확인하는 대�
 
 ## 모호한 폭 문자들을 전각으로 취급 체크 박스
 
-"[Unicode Standard Annex #11 - East Asian Width](http://www.unicode.org/reports/tr11/)"에 정의된 모호한 폭 문자를 전각으로 처리합니다.
+"[Unicode Standard Annex #11 - East Asian Width](https://www.unicode.org/reports/tr11/)"에 정의된 모호한 폭 문자를 전각으로 처리합니다.
 
 ## 실행 취소/다시 실행 내역에 추가 정보 기록 체크 박스
 

@@ -61,7 +61,7 @@ This option allows you to copy the selection automatically to the Clipboard with
 
 ## Treat ambiguous-width characters as full-width checkbox
 
-Treats ambiguous characters defined in " [Unicode Standard Annex #11 - East Asian Width](http://www.unicode.org/reports/tr11/)" as Fullwidth.
+Treats ambiguous characters defined in " [Unicode Standard Annex #11 - East Asian Width](https://www.unicode.org/reports/tr11/)" as Fullwidth.
 
 ## Add additional information to the Undo/Redo history checkbox
 

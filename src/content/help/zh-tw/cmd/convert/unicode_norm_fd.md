@@ -6,7 +6,7 @@
 
 ## 說明
 
-將在「 [Unicode 標準第 15 號附件 Unicode Normalization Forms](http://unicode.org/reports/tr15/)」中定義的 Unicode 正規化表單 D (標準分解) 應用於所選字串。
+將在「 [Unicode 標準第 15 號附件 Unicode Normalization Forms](https://unicode.org/reports/tr15/)」中定義的 Unicode 正規化表單 D (標準分解) 應用於所選字串。
 
 如果沒有選取範圍，EmEditor 會詢問是否要選取整個文件。
 
