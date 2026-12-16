@@ -14,7 +14,7 @@ Run it from the repository root:
 bun run webp
 ```
 
-With no argument it converts every existing `public/<lang>/_images` folder. `--dir` narrows the run to a directory relative to the repository root and may be repeated; it must resolve strictly inside `<root>/public`, and an explicit directory that does not exist is an error. `-h` and `--help` print the usage; `--` ends flag parsing.
+With no argument it converts every existing `public/<lang>/_images` folder. `--dir` narrows the run to a directory relative to the repository root and may be repeated; it must resolve strictly inside `<root>/public`, and an explicit directory that does not exist is an error. A symbolic link anywhere in the path below the repository root is rejected, even when it points inside `public/`, and each source and destination is checked again around writes and deletion. `-h` and `--help` print the usage; `--` ends flag parsing.
 
 ```powershell
 bun run webp --dir public/en/_images
