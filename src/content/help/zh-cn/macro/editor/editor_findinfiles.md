@@ -39,6 +39,7 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags[, nEncoding[, strFilesToIg
 | eeFindReplaceIgnoreFiles | 忽略由 `strFilesToIgnore` 指定的文件或文件夹。 |
 | eeFindReplaceOnlyWord | 匹配整个单词。 |
 | eeFindReplaceRegExp | 使用正则表达式。不能与 eeFindReplaceEscSeq 联用。 |
+| eeFindSaveHistory | 为重复搜索保存搜索过的字符串（EmEditor Professional 26.5 或更高版本）。 |
 | eeOpenDetectAll | 检测所有编码。 |
 | eeOpenDetectCharset | 检测 HTML/XML 字符集。 |
 | eeOpenDetectUnicode | 检测 Unicode 签名 (BOM)。 |

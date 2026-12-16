@@ -39,6 +39,7 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags[, nEncoding[, strFilesToIg
 | eeFindReplaceIgnoreFiles | `strFilesToIgnore`로 지정한 파일 또는 폴더를 무시합니다. |
 | eeFindReplaceOnlyWord | 단어 단위로만 검색합니다. |
 | eeFindReplaceRegExp | 정규식을 사용합니다. eeFindReplaceEscSeq와 함께 사용할 수 없습니다. |
+| eeFindSaveHistory | 반복 검색을 위해 검색한 문자열을 저장합니다(EmEditor Professional 26.5 이상). |
 | eeOpenDetectAll | 모든 인코딩을 감지합니다. |
 | eeOpenDetectCharset | HTML/XML 문자 집합을 감지합니다. |
 | eeOpenDetectUnicode | 유니코드 서명(BOM)을 감지합니다. |

@@ -40,6 +40,7 @@ Specifies a combination of the following values.
 | eeFindReplaceIgnoreFiles | Ignores the files or folders specified by `strFilesToIgnore`. |
 | eeFindReplaceOnlyWord | Searches only words. |
 | eeFindReplaceRegExp | Uses a regular expression. Cannot combine with eeFindReplaceEscSeq. |
+| eeFindSaveHistory | Saves the searched string for repeated search (EmEditor Professional 26.5 or later). |
 | eeOpenDetectAll | Detects all encodings. |
 | eeOpenDetectCharset | Detects HTML/XML Charset. |
 | eeOpenDetectUnicode | Detects Unicode signature (BOM). |

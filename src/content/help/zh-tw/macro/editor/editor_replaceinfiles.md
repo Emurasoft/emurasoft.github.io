@@ -40,6 +40,7 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags[, nEncoding
 | eeFindReplaceIgnoreFiles | 忽略由 `strFilesToIgnore` 指定的檔案或資料夾。 |
 | eeFindReplaceOnlyWord | 符合整個單字。 |
 | eeFindReplaceRegExp | 使用規則運算式。不能與 eeFindReplaceEscSeq 合用。 |
+| eeFindSaveHistory | 為重複搜尋儲存搜尋過的字串（EmEditor Professional 26.5 或更高版本）。 |
 | eeOpenDetectAll | 偵測所有編碼。 |
 | eeOpenDetectCharset | 偵測 HTML/XML 字元集。 |
 | eeOpenDetectUnicode | 偵測 Unicode 簽章 (BOM)。 |
