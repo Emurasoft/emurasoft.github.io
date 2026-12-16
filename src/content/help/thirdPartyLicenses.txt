@@ -5482,7 +5482,9 @@ Adapted from https://git-scm.com/downloads/logos By Jason Long
 Licensed under CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
 ```
 
-### fluentui-system-icons
+### Fluent UI System Icons
+
+The Modern style of the toolbar images is made from [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons).
 
 ```
 MIT License
