@@ -58,8 +58,9 @@ const isExcluded = (relative: string): boolean => {
 		// The archive ships the embedded runtime and index instead.
 		return true;
 	}
-	if (relative === 'about/thirdPartyLicenses.html') {
-		// The license page stays on the website; the archive does not carry it.
+	if (relative === 'about/thirdPartyLicenses.html' || relative === 'about/thirdPartyLicenses.md') {
+		// The license page stays on the website; the archive does not carry it
+		// or its Markdown copy.
 		return true;
 	}
 	return relative === '404.html' || relative === 'sitemap.xml';
