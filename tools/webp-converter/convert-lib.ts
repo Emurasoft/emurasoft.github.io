@@ -16,7 +16,15 @@ import type { Diagnostic } from './media-key';
 import { mapPool, mediaPoolLimit, writeFileAtomic } from './media-key';
 import type { PreparedImage } from './media-encode';
 import { prepareImage } from './media-encode';
-import { compareText, describeError, formatBytes, isInside, relativeToRoot, walkFiles } from './media-shared';
+import {
+	compareText,
+	describeError,
+	findSymlinkUnder,
+	formatBytes,
+	isInside,
+	relativeToRoot,
+	walkFiles,
+} from './media-shared';
 
 interface ConvertDirectoryOptions {
 	/** The repository root. */
@@ -223,6 +231,10 @@ export const convertDirectories = async (options: ConvertDirectoryOptions): Prom
 		const shown = displayPath(root, directory);
 		if (!isInside(publicRoot, directory)) {
 			throw new ConvertError(`directory must stay inside public/: ${shown}`);
+		}
+		const link = findSymlinkUnder(root, directory);
+		if (link !== null) {
+			throw new ConvertError(`symbolic links are not allowed in a directory path: ${displayPath(root, link)}`);
 		}
 		if (!existsSync(directory) || !statSync(directory).isDirectory()) {
 			throw new ConvertError(`directory not found: ${shown}`);
