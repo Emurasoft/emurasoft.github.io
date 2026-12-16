@@ -12,6 +12,7 @@ export type PanelSide = 'left' | 'right';
 interface PanelAnimator {
 	open(): void;
 	close(): void;
+	applyInitialState(): void;
 }
 
 interface PanelSubject {
@@ -53,6 +54,9 @@ export const createPanelAnimator = (
 		close(): void {
 			closePanel(subject, state);
 		},
+		applyInitialState(): void {
+			applySettledState(subject, state.isOpen);
+		},
 	};
 };
 
@@ -63,16 +67,13 @@ const openPanel = (subject: PanelSubject, state: AnimatorState): void => {
 	state.isOpen = true;
 	stopAnimations(state);
 	if (prefersReducedMotion()) {
-		applyInstant(subject, true);
+		applySettledState(subject, true);
 		return;
 	}
-	// Below the rail breakpoint the content has no gutter, so an inline margin
-	// left by a desktop close must not survive and overlap the open panel after
-	// the window widens again.
-	if (railWidth(subject) <= 0) {
-		clearContentMargin(subject);
-	}
+	// A closed panel pins the content margin to zero; opening in flow restores
+	// the stylesheet value so the pinned margin cannot survive widening again.
 	if (isInFlow(subject.panel)) {
+		clearContentMargin(subject);
 		openInFlow(subject, state);
 	} else {
 		openFixed(subject, state);
@@ -86,7 +87,7 @@ const closePanel = (subject: PanelSubject, state: AnimatorState): void => {
 	state.isOpen = false;
 	stopAnimations(state);
 	if (prefersReducedMotion()) {
-		applyInstant(subject, false);
+		applySettledState(subject, false);
 		return;
 	}
 	if (isInFlow(subject.panel)) {
@@ -208,6 +209,7 @@ const closeInFlow = (subject: PanelSubject, state: AnimatorState): void => {
 			panel.style.display = 'none';
 			panel.style.height = '';
 			panel.style.opacity = '';
+			applySettledContentMargin(subject, false);
 		},
 	);
 };
@@ -253,8 +255,8 @@ const naturalHeight = (panel: HTMLElement): number => {
 	return height;
 };
 
-const applyInstant = (subject: PanelSubject, open: boolean): void => {
-	const { panel, content } = subject;
+const applySettledState = (subject: PanelSubject, open: boolean): void => {
+	const { panel } = subject;
 	panel.style.transform = '';
 	panel.style.height = '';
 	panel.style.opacity = '';
@@ -263,7 +265,17 @@ const applyInstant = (subject: PanelSubject, open: boolean): void => {
 	} else {
 		panel.style.display = 'none';
 	}
-	if (content === null || railWidth(subject) <= 0) {
+	applySettledContentMargin(subject, open);
+};
+
+/**
+ * A closed panel pins the content margin to zero so widening the window never
+ * gives the article a gutter for a hidden panel. An open panel removes the
+ * inline value so the stylesheet supplies the desktop gutter or phone's zero.
+ */
+const applySettledContentMargin = (subject: PanelSubject, open: boolean): void => {
+	const { content } = subject;
+	if (content === null) {
 		return;
 	}
 	const property = contentMarginProperty(subject.side);

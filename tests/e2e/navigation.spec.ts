@@ -603,26 +603,62 @@ test('the page contents sidebar has no right padding', async ({ page }) => {
 test('resizing the window does not change the page contents state', async ({ page }) => {
 	const panel = page.locator('#right_sidebar');
 	const showButton = page.locator('#show_right_sidebar');
+	const content = page.locator('.document');
 
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await page.goto('/en/cmd/csv/align_center');
 	await expect(panel).toBeHidden();
 
-	// Closed on mobile stays closed when widened.
+	// Closed on mobile stays closed and gutter-free when widened.
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await expect(panel).toBeHidden();
 	await expect(showButton).toBeVisible();
+	await expect(content).toHaveCSS('margin-right', '0px');
 
-	// Opened stays open across the breakpoint.
+	// Opened stays open across the breakpoint and follows the stylesheet gutter.
 	await showButton.click();
 	await expect(panel).toBeVisible();
+	await expect(content).toHaveCSS('margin-right', '240px');
 	await page.setViewportSize(MOBILE_VIEWPORT);
 	await expect(panel).toBeVisible();
 	await expect(showButton).toBeHidden();
 	await expect(panel).toHaveCSS('position', 'static');
+	await expect(content).toHaveCSS('margin-right', '0px');
 	await page.setViewportSize(DESKTOP_VIEWPORT);
 	await expect(panel).toBeVisible();
 	await expect(panel).toHaveCSS('position', 'fixed');
+	await expect(content).toHaveCSS('margin-right', '240px');
+
+	// Closed on mobile stays closed and gutter-free when widened.
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await page.locator('#toggle_right_sidebar').click();
+	await expect(panel).toBeHidden();
+	await expect(content).toHaveCSS('margin-right', '0px');
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await expect(panel).toBeHidden();
+	await expect(content).toHaveCSS('margin-right', '0px');
+});
+
+test('the page contents gutter follows the panel with reduced motion', async ({ page }) => {
+	await page.emulateMedia({ reducedMotion: 'reduce' });
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await page.goto('/en/cmd/csv/align_center');
+	const panel = page.locator('#right_sidebar');
+	const showButton = page.locator('#show_right_sidebar');
+	const content = page.locator('.document');
+
+	await page.locator('#toggle_right_sidebar').click();
+	await expect(panel).toBeHidden();
+	await expect(content).toHaveCSS('margin-right', '0px');
+
+	await page.setViewportSize(MOBILE_VIEWPORT);
+	await showButton.click();
+	await expect(panel).toBeVisible();
+	await expect(content).toHaveCSS('margin-right', '0px');
+
+	await page.setViewportSize(DESKTOP_VIEWPORT);
+	await expect(panel).toBeVisible();
+	await expect(content).toHaveCSS('margin-right', '240px');
 });
 
 test('the page contents controls are labeled buttons', async ({ page }) => {
