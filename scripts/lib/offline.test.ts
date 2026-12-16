@@ -408,6 +408,73 @@ describe('rewriteHtml', () => {
 		expect(root.querySelector('main h1')?.textContent).toBe('Page');
 		expect(problems).toEqual([]);
 	});
+
+	test('keeps a strong label inside an anchor whose minified href ends in a slash', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(
+			'<p>See <a href=/en/cmd/><strong>Command</strong></a> page.</p>',
+			'en/cmd/csv/align_center.html',
+			ctx,
+			problems,
+		);
+		const root = parse(html);
+		const anchor = root.querySelector('p a');
+		expect(anchor?.getAttribute('href')).toBe('../index.html');
+		expect(anchor?.querySelector('strong')?.textContent).toBe('Command');
+		expect(root.querySelector('p > strong')).toBeNull();
+		expect(problems).toEqual([]);
+	});
+
+	test('keeps every child node inside an anchor whose minified href ends in a slash', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(
+			'<p><a href=/en/cmd/><code>Command</code> and <strong>more</strong> text</a></p>',
+			'en/cmd/csv/align_center.html',
+			ctx,
+			problems,
+		);
+		const root = parse(html);
+		const anchor = root.querySelector('p a');
+		expect(anchor?.getAttribute('href')).toBe('../index.html');
+		expect(anchor?.querySelector('code')?.textContent).toBe('Command');
+		expect(anchor?.querySelector('strong')?.textContent).toBe('more');
+		expect(anchor?.textContent).toBe('Command and more text');
+		expect(root.querySelector('p > code')).toBeNull();
+		expect(root.querySelector('p > strong')).toBeNull();
+		expect(problems).toEqual([]);
+	});
+
+	test('keeps and rewrites an image inside an anchor whose minified href ends in a slash', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(
+			'<a href=/en/cmd/><img src=/en/_images/picture.png alt=Command></a>',
+			'en/index.html',
+			ctx,
+			problems,
+		);
+		const root = parse(html);
+		const anchor = root.querySelector('a');
+		expect(anchor?.getAttribute('href')).toBe('cmd/index.html');
+		expect(anchor?.querySelector('img')?.getAttribute('src')).toBe('_images/picture.png');
+		expect(root.querySelector('a + img')).toBeNull();
+		expect(problems).toEqual([]);
+	});
+
+	test('keeps an external trailing-slash href and its image label together', () => {
+		const problems: OfflineProblem[] = [];
+		const html = rewriteHtml(
+			'<a href=https://www.emeditor.com/><img src=https://www.emeditor.com/logo.png alt=EmEditor></a>',
+			'en/index.html',
+			ctx,
+			problems,
+		);
+		const root = parse(html);
+		const anchor = root.querySelector('a');
+		expect(anchor?.getAttribute('href')).toBe('https://www.emeditor.com/');
+		expect(anchor?.querySelector('img')?.getAttribute('src')).toBe('https://www.emeditor.com/logo.png');
+		expect(root.querySelector('a + img')).toBeNull();
+		expect(problems).toEqual([]);
+	});
 });
 
 describe('rewriteCss', () => {
