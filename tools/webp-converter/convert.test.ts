@@ -1,5 +1,14 @@
 import { describe, expect, spyOn, test } from 'bun:test';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import {
+	existsSync,
+	mkdirSync,
+	mkdtempSync,
+	readFileSync,
+	readdirSync,
+	rmSync,
+	symlinkSync,
+	writeFileSync,
+} from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import sharp from 'sharp';
@@ -323,9 +332,7 @@ describe('main', () => {
 				expect(readFileSync(join(imagesDir(root), 'shot.png')).equals(original)).toBe(true);
 				expect(readFileSync(outsideTarget, 'utf8')).toBe('keep');
 				expect(existsSync(join(imagesDir(root), 'other.webp'))).toBe(true);
-				expect(result.stderr.join('\n')).toContain(
-					'convert: public/en/_images: 1 converted, 0 unchanged, 1 failed',
-				);
+				expect(result.stderr.join('\n')).toContain('convert: public/en/_images: 1 converted, 0 unchanged, 1 failed');
 			});
 		} finally {
 			rmSync(outside, { recursive: true, force: true, maxRetries: 5 });
