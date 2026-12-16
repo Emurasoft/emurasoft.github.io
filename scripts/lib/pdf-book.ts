@@ -529,11 +529,7 @@ const isInside = (directory: string, candidate: string): boolean => {
 };
 
 /** Copy recorded static assets that stay inside the source and destination roots. */
-export const copyStaticFiles = (
-	staticSource: string,
-	staticDirectory: string,
-	files: readonly string[],
-): void => {
+export const copyStaticFiles = (staticSource: string, staticDirectory: string, files: readonly string[]): void => {
 	const sourceRoot = resolve(staticSource);
 	if (!existsSync(sourceRoot)) {
 		return;
