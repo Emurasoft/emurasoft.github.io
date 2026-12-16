@@ -300,10 +300,15 @@ const scrollToCurrent = (): void => {
 	target.scrollIntoView({ block: 'center' });
 };
 
+/**
+ * Hides a header row with no text at all, which Markdown requires even for a
+ * table without headings. A row with some headings keeps its empty cells, or
+ * the other headings would shift away from their columns.
+ */
 const hideEmptyTableHeaders = (): void => {
-	for (const cell of document.querySelectorAll<HTMLTableCellElement>('thead th')) {
-		if (cell.textContent.trim() === '') {
-			cell.style.display = 'none';
+	for (const row of document.querySelectorAll<HTMLTableRowElement>('thead tr')) {
+		if (row.textContent.trim() === '') {
+			row.style.display = 'none';
 		}
 	}
 };

@@ -57,3 +57,21 @@ test('a wide table stays inside the article column on desktop', async ({ page })
 		expect(table.right).toBeLessThanOrEqual(metrics.mainRight + 1);
 	}
 });
+
+test('an empty first heading keeps the other headings above their columns', async ({ page }) => {
+	await page.goto('/en/history/v26_5');
+	const table = page.locator('.body table', { hasText: 'v26.4' }).first();
+	const heading = await table.locator('thead th').nth(1).boundingBox();
+	const cell = await table.locator('tbody tr').first().locator('td').nth(1).boundingBox();
+
+	expect(heading).not.toBeNull();
+	expect(heading?.x).toBe(cell?.x);
+});
+
+test('a header row without any text is hidden', async ({ page }) => {
+	await page.goto('/en/cmd/bookmarks/');
+	const table = page.locator('.body table').first();
+
+	await expect(table.locator('thead tr')).toBeHidden();
+	await expect(table.locator('tbody tr').first()).toBeVisible();
+});
