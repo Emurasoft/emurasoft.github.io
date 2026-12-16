@@ -57,7 +57,7 @@
 
 ## \[曖昧な幅の文字を全角として扱う\] チェック ボックス
 
-「 [Unicode Standard Annex #11 East Asian Width](http://www.unicode.org/reports/tr11/)」で定義された曖昧な文字を全角として扱います。
+「 [Unicode Standard Annex #11 East Asian Width](https://www.unicode.org/reports/tr11/)」で定義された曖昧な文字を全角として扱います。
 
 ## \[元に戻す/やり直しの履歴に追加情報を追加する\] チェック ボックス
 
