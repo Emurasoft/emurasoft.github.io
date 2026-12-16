@@ -5,7 +5,7 @@
  * This module imports neither sharp nor the key helpers, so a module can share
  * these helpers without pulling in an encoder.
  */
-import { readdirSync } from 'node:fs';
+import { lstatSync, readdirSync } from 'node:fs';
 import { isAbsolute, join, relative, sep } from 'node:path';
 import { describeError } from '../../src/lib/errors';
 
@@ -51,6 +51,36 @@ export const isInside = (directory: string, path: string): boolean => {
 		return false;
 	}
 	return relativePath !== '..' && !relativePath.startsWith(`..${sep}`);
+};
+
+/**
+ * Returns the first symbolic link among the components of `path` strictly
+ * below `root`, or null when every existing component is a real directory or
+ * file. Missing components are allowed so callers can check a destination
+ * that does not exist yet. `path` must already be lexically inside `root`.
+ */
+export const findSymlinkUnder = (root: string, path: string): string | null => {
+	let current = root;
+	for (const part of relative(root, path).split(sep)) {
+		if (part === '' || part === '.') {
+			continue;
+		}
+		current = join(current, part);
+		let entry;
+		try {
+			entry = lstatSync(current);
+		} catch (error) {
+			const code = (error as NodeJS.ErrnoException).code;
+			if (code === 'ENOENT' || code === 'ENOTDIR') {
+				return null;
+			}
+			throw error;
+		}
+		if (entry.isSymbolicLink()) {
+			return current;
+		}
+	}
+	return null;
 };
 
 /**

@@ -1,5 +1,14 @@
 import { describe, expect, spyOn, test } from 'bun:test';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import {
+	existsSync,
+	mkdirSync,
+	mkdtempSync,
+	readFileSync,
+	readdirSync,
+	rmSync,
+	symlinkSync,
+	writeFileSync,
+} from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import sharp from 'sharp';
@@ -35,6 +44,43 @@ const imageDimensions = async (bytes: Buffer): Promise<{ width?: number; height?
 	const metadata = await sharp(bytes).metadata();
 	return { width: metadata.width, height: metadata.height };
 };
+
+const createDirectoryLink = (target: string, path: string): void => {
+	try {
+		symlinkSync(target, path, 'dir');
+	} catch (error) {
+		if (process.platform !== 'win32' || (error as NodeJS.ErrnoException).code !== 'EPERM') {
+			throw error;
+		}
+		symlinkSync(target, path, 'junction');
+	}
+};
+
+const linksAvailable = (() => {
+	const root = mkdtempSync(join(tmpdir(), 'webp-convert-links-'));
+	try {
+		mkdirSync(join(root, 'target'));
+		createDirectoryLink(join(root, 'target'), join(root, 'link'));
+		return true;
+	} catch {
+		return false;
+	} finally {
+		rmSync(root, { recursive: true, force: true, maxRetries: 5 });
+	}
+})();
+
+const fileLinksAvailable = (() => {
+	const root = mkdtempSync(join(tmpdir(), 'webp-convert-file-links-'));
+	try {
+		writeFileSync(join(root, 'target'), '');
+		symlinkSync(join(root, 'target'), join(root, 'link'), 'file');
+		return true;
+	} catch {
+		return false;
+	} finally {
+		rmSync(root, { recursive: true, force: true, maxRetries: 5 });
+	}
+})();
 
 const withRoot = async (run: (root: string) => Promise<void> | void): Promise<void> => {
 	const root = mkdtempSync(join(tmpdir(), 'webp-convert-'));
@@ -266,6 +312,33 @@ describe('main', () => {
 		});
 	});
 
+	test.skipIf(!fileLinksAvailable)('skips an image whose destination is a symbolic link', async () => {
+		const outside = mkdtempSync(join(tmpdir(), 'webp-outside-'));
+		try {
+			const outsideTarget = join(outside, 'target.webp');
+			writeFileSync(outsideTarget, 'keep');
+			await withRoot(async (root) => {
+				const original = await solidPng(4, 4, { r: 1, g: 2, b: 3 });
+				writeImage(root, 'shot.png', original);
+				writeImage(root, 'other.png', await solidPng(4, 4, { r: 3, g: 2, b: 1 }));
+				symlinkSync(outsideTarget, join(imagesDir(root), 'shot.webp'), 'file');
+
+				const result = await captureMain(['--dir', 'public/en/_images'], root);
+
+				expect(result.code).toBe(1);
+				expect(result.stderr.join('\n')).toContain(
+					'error: symbolic links are not allowed: public/en/_images/shot.webp',
+				);
+				expect(readFileSync(join(imagesDir(root), 'shot.png')).equals(original)).toBe(true);
+				expect(readFileSync(outsideTarget, 'utf8')).toBe('keep');
+				expect(existsSync(join(imagesDir(root), 'other.webp'))).toBe(true);
+				expect(result.stderr.join('\n')).toContain('convert: public/en/_images: 1 converted, 0 unchanged, 1 failed');
+			});
+		} finally {
+			rmSync(outside, { recursive: true, force: true, maxRetries: 5 });
+		}
+	});
+
 	test('exits 1 when an image fails', async () => {
 		await withRoot(async (root) => {
 			writeImage(root, 'notes.txt', 'hello');
@@ -274,6 +347,67 @@ describe('main', () => {
 
 			expect(result.code).toBe(1);
 			expect(result.stderr.join('\n')).toContain('convert: 0 converted, 0 unchanged, 1 failed');
+		});
+	});
+
+	test.skipIf(!linksAvailable)('rejects a requested directory that is a link to an outside directory', async () => {
+		const outside = mkdtempSync(join(tmpdir(), 'webp-outside-'));
+		try {
+			writeFileSync(join(outside, 'shot.png'), 'original');
+			await withRoot(async (root) => {
+				mkdirSync(join(root, 'public', 'ja'));
+				createDirectoryLink(outside, join(root, 'public', 'ja', '_images'));
+
+				const result = await captureMain(['--dir', 'public/ja/_images'], root);
+
+				expect(result.code).toBe(1);
+				expect(result.stderr.join('\n')).toContain(
+					'error: symbolic links are not allowed in a directory path: public/ja/_images',
+				);
+				expect(readFileSync(join(outside, 'shot.png'), 'utf8')).toBe('original');
+				expect(readdirSync(outside)).toEqual(['shot.png']);
+			});
+		} finally {
+			rmSync(outside, { recursive: true, force: true, maxRetries: 5 });
+		}
+	});
+
+	test.skipIf(!linksAvailable)('rejects a directory reached through a linked ancestor', async () => {
+		const outside = mkdtempSync(join(tmpdir(), 'webp-outside-'));
+		try {
+			mkdirSync(join(outside, '_images'));
+			writeFileSync(join(outside, '_images', 'shot.png'), 'original');
+			await withRoot(async (root) => {
+				createDirectoryLink(outside, join(root, 'public', 'ja'));
+
+				const result = await captureMain(['--dir', 'public/ja/_images'], root);
+
+				expect(result.code).toBe(1);
+				expect(result.stderr.join('\n')).toContain(
+					'error: symbolic links are not allowed in a directory path: public/ja',
+				);
+				expect(readFileSync(join(outside, '_images', 'shot.png'), 'utf8')).toBe('original');
+				expect(readdirSync(join(outside, '_images'))).toEqual(['shot.png']);
+			});
+		} finally {
+			rmSync(outside, { recursive: true, force: true, maxRetries: 5 });
+		}
+	});
+
+	test.skipIf(!linksAvailable)('rejects a directory that links to another directory inside public', async () => {
+		await withRoot(async (root) => {
+			writeImage(root, 'shot.png', 'original');
+			mkdirSync(join(root, 'public', 'ja'));
+			createDirectoryLink(imagesDir(root), join(root, 'public', 'ja', '_images'));
+
+			const result = await captureMain(['--dir', 'public/ja/_images'], root);
+
+			expect(result.code).toBe(1);
+			expect(result.stderr.join('\n')).toContain(
+				'error: symbolic links are not allowed in a directory path: public/ja/_images',
+			);
+			expect(readFileSync(join(imagesDir(root), 'shot.png'), 'utf8')).toBe('original');
+			expect(existsSync(join(imagesDir(root), 'shot.webp'))).toBe(false);
 		});
 	});
 

@@ -10,13 +10,21 @@
  * files with identical pixels may both be referenced by name, so each one has
  * to convert.
  */
-import { existsSync, readFileSync, statSync, unlinkSync } from 'node:fs';
+import { existsSync, lstatSync, readFileSync, statSync, unlinkSync } from 'node:fs';
 import { basename, dirname, extname, join, resolve } from 'node:path';
 import type { Diagnostic } from './media-key';
 import { mapPool, mediaPoolLimit, writeFileAtomic } from './media-key';
 import type { PreparedImage } from './media-encode';
 import { prepareImage } from './media-encode';
-import { compareText, describeError, formatBytes, isInside, relativeToRoot, walkFiles } from './media-shared';
+import {
+	compareText,
+	describeError,
+	findSymlinkUnder,
+	formatBytes,
+	isInside,
+	relativeToRoot,
+	walkFiles,
+} from './media-shared';
 
 interface ConvertDirectoryOptions {
 	/** The repository root. */
@@ -80,6 +88,45 @@ const displayPath = (root: string, path: string): string => {
 	return path;
 };
 
+/**
+ * Returns why a source or destination path cannot be used, or null when it has
+ * no symbolic link below the root and is absent or a regular file. A missing
+ * path is left to the operation that needs it to report the failure.
+ */
+const filePathError = (root: string, path: string): string | null => {
+	const shown = displayPath(root, path);
+	try {
+		if (findSymlinkUnder(root, path) !== null) {
+			return `symbolic links are not allowed: ${shown}`;
+		}
+		try {
+			if (!lstatSync(path).isFile()) {
+				return `not a regular file: ${shown}`;
+			}
+		} catch (error) {
+			const code = (error as NodeJS.ErrnoException).code;
+			if (code !== 'ENOENT' && code !== 'ENOTDIR') {
+				throw error;
+			}
+		}
+	} catch (error) {
+		return `cannot check path: ${shown}: ${describeError(error)}`;
+	}
+	return null;
+};
+
+/** The first problem with a file plan's paths, checking each path once. */
+const planPathError = (root: string, source: string, target: string): string | null => {
+	const sourceError = filePathError(root, source);
+	if (sourceError !== null) {
+		return sourceError;
+	}
+	if (pathKey(source) === pathKey(target)) {
+		return null;
+	}
+	return filePathError(root, target);
+};
+
 /** The destination beside the source: the same stem with the prepared extension. */
 const targetFor = (source: string, prepared: PreparedImage): string => {
 	const name = basename(source);
@@ -106,6 +153,10 @@ const wroteLine = (display: string, sourceSize: number, prepared: PreparedImage)
 /** Reads and encodes one file, turning every failure into an outcome. */
 const prepareOne = async (root: string, source: string, onDiagnostic: Diagnostic): Promise<PreparedOutcome> => {
 	const display = displayPath(root, source);
+	const pathError = filePathError(root, source);
+	if (pathError !== null) {
+		return { ok: false, source, sourceBytes: 0, error: pathError };
+	}
 	let bytes: Buffer;
 	try {
 		bytes = readFileSync(source);
@@ -182,9 +233,21 @@ const writePlans = async (
 		if (result === undefined) {
 			continue;
 		}
+		let pathError = planPathError(root, plan.source, plan.target);
+		if (pathError !== null) {
+			onDiagnostic(`error: ${pathError}`);
+			result.failed += 1;
+			continue;
+		}
 		const existing = readExisting(plan.source, plan.target);
 		if (existing !== null && existing.equals(plan.prepared.bytes)) {
 			result.unchanged += 1;
+			continue;
+		}
+		pathError = planPathError(root, plan.source, plan.target);
+		if (pathError !== null) {
+			onDiagnostic(`error: ${pathError}`);
+			result.failed += 1;
 			continue;
 		}
 		const shownTarget = displayPath(root, plan.target);
@@ -197,6 +260,12 @@ const writePlans = async (
 		}
 		onDiagnostic(wroteLine(shownTarget, plan.sourceBytes, plan.prepared));
 		if (pathKey(plan.source) !== plan.targetKey) {
+			pathError = filePathError(root, plan.source);
+			if (pathError !== null) {
+				onDiagnostic(`error: ${pathError}`);
+				result.failed += 1;
+				continue;
+			}
 			try {
 				unlinkSync(plan.source);
 			} catch (error) {
@@ -223,6 +292,10 @@ export const convertDirectories = async (options: ConvertDirectoryOptions): Prom
 		const shown = displayPath(root, directory);
 		if (!isInside(publicRoot, directory)) {
 			throw new ConvertError(`directory must stay inside public/: ${shown}`);
+		}
+		const link = findSymlinkUnder(root, directory);
+		if (link !== null) {
+			throw new ConvertError(`symbolic links are not allowed in a directory path: ${displayPath(root, link)}`);
 		}
 		if (!existsSync(directory) || !statSync(directory).isDirectory()) {
 			throw new ConvertError(`directory not found: ${shown}`);
