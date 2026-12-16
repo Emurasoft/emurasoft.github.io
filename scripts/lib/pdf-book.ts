@@ -1,5 +1,5 @@
-import { copyFileSync, existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
-import { dirname, join, resolve } from 'node:path';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, realpathSync, writeFileSync } from 'node:fs';
+import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import { parse } from 'node-html-parser';
 import { readVersion } from '../../src/i18n/substitutions';
 import { CONTENTS_LABEL, HTML_LANG, TITLE_SUFFIX } from '../../src/i18n/ui';
@@ -271,20 +271,64 @@ const rewriteFragment = (href: string, anchor: string, ids: ReadonlySet<string>)
 	return `#${anchor}`;
 };
 
+/**
+ * Whether an asset path is relative and stays inside its asset directory:
+ * no empty, `.`, or `..` segments, separators, drive/stream colons, or NULs,
+ * including percent-encoded forms.
+ */
+export const isSafeAssetPath = (path: string): boolean => {
+	if (path === '') {
+		return false;
+	}
+	for (const segment of path.split('/')) {
+		if (segment === '' || hasUnsafeSegment(segment)) {
+			return false;
+		}
+		let decoded: string;
+		try {
+			decoded = decodeURIComponent(segment);
+		} catch {
+			return false;
+		}
+		if (hasUnsafeSegment(decoded)) {
+			return false;
+		}
+	}
+	return true;
+};
+
+const hasUnsafeSegment = (segment: string): boolean => {
+	if (segment === '.' || segment === '..') {
+		return true;
+	}
+	return segment.includes('/') || segment.includes('\\') || segment.includes(':') || segment.includes('\0');
+};
+
 /** Rewrite a served `_images` or `_static` URL to the book's local copy. */
 const rewriteAssetUrl = (value: string, lang: Lang, staticFiles: Set<string>): string | null => {
 	const imagesPrefix = `/${lang}/_images/`;
 	const staticPrefix = `/${lang}/_static/`;
 	if (value.startsWith(imagesPrefix)) {
-		return `${IMAGE_PREFIX}${value.slice(imagesPrefix.length)}`;
+		const file = value.slice(imagesPrefix.length);
+		if (!isSafeAssetPath(file)) {
+			return null;
+		}
+		return `${IMAGE_PREFIX}${file}`;
 	}
 	if (value.startsWith(staticPrefix)) {
 		const file = value.slice(staticPrefix.length);
+		if (!isSafeAssetPath(file)) {
+			return null;
+		}
 		staticFiles.add(file);
 		return `${STATIC_PREFIX}${file}`;
 	}
 	if (value.startsWith(STATIC_PREFIX)) {
-		staticFiles.add(value.slice(STATIC_PREFIX.length));
+		const file = value.slice(STATIC_PREFIX.length);
+		if (!isSafeAssetPath(file)) {
+			return null;
+		}
+		staticFiles.add(file);
 		return value;
 	}
 	return null;
@@ -470,16 +514,50 @@ export const writeBookHtml = (structure: BookStructure, outputDirectory: string)
 		}
 	}
 	const staticSource = join(sourceRoot, 'public', structure.lang, '_static');
-	for (const file of book.staticFiles) {
-		const source = join(staticSource, file);
-		if (!existsSync(source)) {
-			continue;
-		}
-		const destination = join(staticDirectory, file);
-		mkdirSync(dirname(destination), { recursive: true });
-		copyFileSync(source, destination);
-	}
+	copyStaticFiles(staticSource, staticDirectory, book.staticFiles);
 	const htmlPath = join(outputDirectory, 'book.html');
 	writeFileSync(htmlPath, book.html, 'utf8');
 	return { htmlPath, imagesDirectory, staticDirectory };
+};
+
+const isInside = (directory: string, candidate: string): boolean => {
+	const relativePath = relative(resolve(directory), resolve(candidate));
+	if (relativePath === '' || isAbsolute(relativePath)) {
+		return false;
+	}
+	return relativePath !== '..' && !relativePath.startsWith(`..${sep}`);
+};
+
+/** Copy recorded static assets that stay inside the source and destination roots. */
+export const copyStaticFiles = (staticSource: string, staticDirectory: string, files: readonly string[]): void => {
+	const sourceRoot = resolve(staticSource);
+	if (!existsSync(sourceRoot)) {
+		return;
+	}
+	const realSourceRoot = realpathSync(sourceRoot);
+	const destinationRoot = resolve(staticDirectory);
+	for (const file of files) {
+		if (!isSafeAssetPath(file)) {
+			continue;
+		}
+		const source = resolve(sourceRoot, file);
+		if (!isInside(sourceRoot, source) || !existsSync(source)) {
+			continue;
+		}
+		let realSource: string;
+		try {
+			realSource = realpathSync(source);
+		} catch {
+			continue;
+		}
+		if (!isInside(realSourceRoot, realSource)) {
+			continue;
+		}
+		const destination = resolve(destinationRoot, file);
+		if (!isInside(destinationRoot, destination)) {
+			continue;
+		}
+		mkdirSync(dirname(destination), { recursive: true });
+		copyFileSync(realSource, destination);
+	}
 };
