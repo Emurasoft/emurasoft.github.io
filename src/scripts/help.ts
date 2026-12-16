@@ -266,6 +266,7 @@ const setupPanelToggle = (panelId: string, showId: string, hideId: string, side:
 	let open = window.getComputedStyle(panel).display !== 'none';
 	const content = document.querySelector<HTMLElement>('.document');
 	const animator = createPanelAnimator(panel, content, side, open);
+	animator.applyInitialState();
 	const applyButtons = (): void => {
 		applyToggleButtons(showButton, hideButton, open);
 	};
@@ -283,11 +284,6 @@ const setupPanelToggle = (panelId: string, showId: string, hideId: string, side:
 			window.scrollTo({ top: 0 });
 		}
 	});
-	if (open) {
-		panel.style.display = 'block';
-	} else {
-		panel.style.display = 'none';
-	}
 	applyButtons();
 };
 
