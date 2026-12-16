@@ -1,8 +1,13 @@
 import { describe, expect, test } from 'bun:test';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import {
 	buildBookStructure,
+	copyStaticFiles,
 	deriveChapterDocnames,
 	formatCoverDate,
+	isSafeAssetPath,
 	pageDepth,
 	type PageTarget,
 	rewriteCrossPageLinks,
@@ -192,6 +197,93 @@ describe('rewritePageHtml', () => {
 		const source =
 			'<a href="https://example.com/">a</a><a href="//example.com/">b</a><a href="mailto:help@example.com">c</a>';
 		expect(rewritePageHtml(source, PAGE, 'en').html).toBe(source);
+	});
+
+	test('leaves unsafe asset URLs alone and does not record them', () => {
+		const source =
+			'<img src="/en/_images/../../secret.png" alt="">' +
+			'<img src="/en/_static/../../secret.txt" alt="">' +
+			'<a href="_static/../secret.txt">a</a>' +
+			'<img src="/en/_static/%2e%2e/%2e%2e/secret.txt" alt="">';
+		const { html, images, staticFiles } = rewritePageHtml(source, PAGE, 'en');
+		expect(html).toBe(source);
+		expect(images).toEqual([]);
+		expect(staticFiles).toEqual([]);
+	});
+
+	test('rewrites nested static assets in the book language', () => {
+		const { html, staticFiles } = rewritePageHtml('<img src="/en/_static/fonts/a.woff2" alt="">', PAGE, 'en');
+		expect(html).toContain('src="_static/fonts/a.woff2"');
+		expect(staticFiles).toEqual(['fonts/a.woff2']);
+	});
+});
+
+describe('isSafeAssetPath', () => {
+	test('accepts flat and nested relative paths', () => {
+		expect(isSafeAssetPath('logo.svg')).toBe(true);
+		expect(isSafeAssetPath('fonts/a.woff2')).toBe(true);
+		expect(isSafeAssetPath('images/foo%20bar.png')).toBe(true);
+	});
+
+	test('rejects empty segments, traversal, separators, and encoded escapes', () => {
+		for (const path of [
+			'',
+			'.',
+			'..',
+			'../x',
+			'a/../../x',
+			'/logo.svg',
+			'a//b',
+			'a\\b',
+			'..\\x',
+			'C:logo.svg',
+			'a:b',
+			'%2e%2e/x',
+			'a/%2e%2e/b',
+			'foo%2fbar',
+			'a%00b',
+			'%zz',
+		]) {
+			expect(isSafeAssetPath(path), path).toBe(false);
+		}
+	});
+});
+
+describe('copyStaticFiles', () => {
+	test('copies safe files and ignores traversal and symlink escapes', () => {
+		const base = mkdtempSync(join(tmpdir(), 'pdf-book-'));
+		try {
+			const sourceParent = join(base, 'source-parent');
+			const destinationParent = join(base, 'destination-parent');
+			const source = join(sourceParent, '_static');
+			const destination = join(destinationParent, '_static');
+			const outside = join(base, 'outside.txt');
+			mkdirSync(join(source, 'fonts'), { recursive: true });
+			mkdirSync(destination, { recursive: true });
+			writeFileSync(join(source, 'fonts', 'a.woff2'), 'font');
+			writeFileSync(join(sourceParent, 'secret.txt'), 'secret');
+			writeFileSync(join(destinationParent, 'secret.txt'), 'original');
+			writeFileSync(outside, 'outside');
+			const files = ['../secret.txt', 'fonts/a.woff2'];
+			const link = join(source, 'link.txt');
+			let linked = false;
+			try {
+				symlinkSync(outside, link, 'file');
+				files.push('link.txt');
+				linked = true;
+			} catch {
+				// Creating symbolic links may require elevated privileges on Windows.
+			}
+			copyStaticFiles(source, destination, files);
+			expect(readFileSync(join(destination, 'fonts', 'a.woff2'), 'utf8')).toBe('font');
+			expect(readFileSync(join(destinationParent, 'secret.txt'), 'utf8')).toBe('original');
+			expect(readFileSync(outside, 'utf8')).toBe('outside');
+			if (linked) {
+				expect(existsSync(join(destination, 'link.txt'))).toBe(false);
+			}
+		} finally {
+			rmSync(base, { recursive: true, force: true });
+		}
 	});
 });
 
