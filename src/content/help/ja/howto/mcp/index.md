@@ -6,7 +6,7 @@ MCP (Model Context Protocol) を使用すると、AI アプリを外部サービ
 
 EmEditor MCP サーバー (MCP サーバー名 `emeditor`) を使用すると、Claude などの AI アプリが EmEditor を操作できます。AI は、文書の読み取り、検索、編集、ファイルを開く、保存する、CSV ツールの使用、マクロの実行ができます。
 
-このサーバーは EmEditor に組み込まれています。サーバーを開始するには、**カスタマイズ** > **AIオプション** で、**AI を有効にする** と **MCP サーバーを有効にする** をオンにします。サーバーはインターネット経由ではなくローカルで EmEditor に接続します。EmEditor が実行されていない場合、AI は `StartEmEditor` ツールで EmEditor を起動できます。その他のツールを使用するには、EmEditor が実行されている必要があります。サーバーは標準入出力 (stdio) トランスポートを使用し、MCP クライアントは `emeditor-mcp` コマンドで、または EmEditor のフォルダーが PATH にない場合は `emeditor-mcp.exe` のフル パスでサーバーを開始します。Mac では、コマンドは `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp` です。EmEditor for Windows を管理者として実行している場合は、AI アプリも管理者として実行する必要があります。
+このサーバーは EmEditor に組み込まれています。Windows では、**ChatAI** プラグインも必要です。ChatAI は Microsoft Store 版、`.appinstaller` 版、および `.msix` 版の EmEditor に含まれています。`.msi` インストーラー版またはポータブル版を使用している場合は、先に[プラグインをインストール](../plugin/plugin_chat_with_ai)してください。EmEditor for Mac では、プラグインは不要です。サーバーを開始するには、**カスタマイズ** > **AIオプション** で、**AI を有効にする** と **MCP サーバーを有効にする** をオンにします。サーバーはインターネット経由ではなくローカルで EmEditor に接続します。EmEditor が実行されていない場合、AI は `StartEmEditor` ツールで EmEditor を起動できます。その他のツールを使用するには、EmEditor が実行されている必要があります。サーバーは標準入出力 (stdio) トランスポートを使用し、MCP クライアントは `emeditor-mcp` コマンドで、または EmEditor のフォルダーが PATH にない場合は `emeditor-mcp.exe` のフル パスでサーバーを開始します。Mac では、コマンドは `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp` です。EmEditor for Windows を管理者として実行している場合は、AI アプリも管理者として実行する必要があります。
 
 ## EmEditor ヘルプ ページ MCP
 

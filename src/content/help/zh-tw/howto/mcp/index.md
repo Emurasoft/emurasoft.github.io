@@ -6,7 +6,7 @@ MCP (Model Context Protocol) 可讓 AI 應用程式連線到外部服務。EmEdi
 
 EmEditor MCP 伺服器（MCP 伺服器名稱 `emeditor`）讓 Claude 等 AI 應用程式能夠操作 EmEditor。AI 可以讀取、搜尋和編輯文檔，開啟和儲存檔案，使用 CSV 工具，以及執行巨集。
 
-此伺服器內建於 EmEditor 中。若要啟動它，請前往 **自訂** > **AI 選項**，然後開啟 **啟用 AI** 和 **啟用 MCP 伺服器**。它在本機連線到 EmEditor，而不是透過網際網路連線。如果 EmEditor 沒有執行，AI 可以使用 `StartEmEditor` 工具開啟它；其他工具需要 EmEditor 正在執行。伺服器使用標準輸入/輸出 (stdio) 傳輸，MCP 用戶端使用 `emeditor-mcp` 命令啟動它；如果 EmEditor 資料夾不在 PATH 中，則使用 `emeditor-mcp.exe` 的完整路徑。在 Mac 上，該命令為 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`。如果 EmEditor for Windows 以系統管理員身分執行，AI 應用程式也必須以系統管理員身分執行。
+此伺服器內建於 EmEditor 中。在 Windows 上，還需要 **ChatAI** 外掛程式。EmEditor 的 Microsoft Store、`.appinstaller` 和 `.msix` 版本已包含此外掛程式。如果您使用 `.msi` 安裝程式版或可攜式版，請先[安裝此外掛程式](../plugin/plugin_chat_with_ai)。EmEditor for Mac 不需要此外掛程式。若要啟動伺服器，請前往 **自訂** > **AI 選項**，然後開啟 **啟用 AI** 和 **啟用 MCP 伺服器**。它在本機連線到 EmEditor，而不是透過網際網路連線。如果 EmEditor 沒有執行，AI 可以使用 `StartEmEditor` 工具開啟它；其他工具需要 EmEditor 正在執行。伺服器使用標準輸入/輸出 (stdio) 傳輸，MCP 用戶端使用 `emeditor-mcp` 命令啟動它；如果 EmEditor 資料夾不在 PATH 中，則使用 `emeditor-mcp.exe` 的完整路徑。在 Mac 上，該命令為 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`。如果 EmEditor for Windows 以系統管理員身分執行，AI 應用程式也必須以系統管理員身分執行。
 
 ## EmEditor 說明頁面 MCP
 
