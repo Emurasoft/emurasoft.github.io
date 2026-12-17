@@ -57,7 +57,7 @@
 
 다음 기능은 빠른 보기 모드에서 사용할 수 없습니다. 이러한 기능을 사용하려면 일반 모드로 전환하십시오.
 
-- **파일** 메뉴: [**확인**](../../cmd/file/file_verify), [**인쇄**](../../cmd/file/file_print), [**지금 인쇄**](../../cmd/file/file_print_direct), [**인쇄 미리보기**](../../cmd/file/print_preview).
+- **파일** 메뉴: [**검증**](../../cmd/file/file_verify), [**인쇄**](../../cmd/file/file_print), [**지금 인쇄**](../../cmd/file/file_print_direct), [**인쇄 미리보기**](../../cmd/file/print_preview).
 - **편집** 메뉴: **Markdown/HTML** 하위 메뉴([**Markdown 디자인 보기**](../../cmd/edit/markdown_view) 포함), [**맞춤법**](../../cmd/edit/spell_toggle), [**구문 검사**](../../cmd/edit/csv_validate).
 - **삽입** 메뉴: [**자동채우기/자동반복**](../../cmd/insert/auto_fill).
 - **변환** 메뉴: [**개행 문자 제거**](../../cmd/convert/delete_cr_wrap), [**줄 합치기**](../../cmd/convert/join_lines), **선택 영역 인코드/디코드**의 Base64, Markdown, HTML 변환.
