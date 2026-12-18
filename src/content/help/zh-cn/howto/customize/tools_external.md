@@ -8,7 +8,7 @@
 
 **参数**: "$(Path)"
 
-**初始目录**: $(Dir)
+**初始文件夹**: $(Dir)
 
 **图标文件**: C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
 
@@ -20,7 +20,7 @@
 
 **参数**: $(Dir)
 
-**初始目录**: $(Dir)
+**初始文件夹**: $(Dir)
 
 **图标文件**: %WinDir%\\explorer.exe
 
@@ -30,7 +30,7 @@
 
 **参数**: $(Dir)
 
-**初始目录**: $(Dir)
+**初始文件夹**: $(Dir)
 
 **图标文件**: %WinDir%\\system32\\cmd.exe
 
@@ -40,7 +40,7 @@
 
 **参数**: /k "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat"&&cl $(Path)
 
-**初始目录**: $(Dir)
+**初始文件夹**: $(Dir)
 
 **图标文件**: C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\devenv.exe
 
@@ -52,7 +52,7 @@
 
 **参数**:
 
-**初始目录**: $(Dir)
+**初始文件夹**: $(Dir)
 
 **图标文件**:
 
@@ -64,11 +64,11 @@
 
 **参数**:
 
-**初始目录**:
+**初始文件夹**:
 
 **图标文件**:
 
-你可以在**命令**、**参数**和**初始目录**中使用以下预定义参数。
+你可以在**命令**、**参数**和**初始文件夹**中使用以下预定义参数。
 
 $(Path) 文件的完整路径名。
 

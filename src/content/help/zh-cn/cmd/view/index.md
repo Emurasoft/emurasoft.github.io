@@ -6,14 +6,14 @@
 | **[按字符换行](wrap_by_char)** | 按指定的字符换行。 |
 | **[按窗口换行](wrap_by_window)** | 按窗口大小换行。 |
 | **[按页面换行](wrap_by_paper)** | 按页面宽度换行。 |
-| **[主菜单](main_menu)** | 显示或隐藏主菜单。 |
+| **[主菜单命令 {{win}}](main_menu)** | 显示或隐藏主菜单。 |
 | [**切换工具栏**](toolbar1) | 显示或隐藏指定的工具栏（多个项目）。 |
 | [**切换所有基本工具栏**](all_basic_toolbars) | 显示或隐藏所有基本工具栏。 |
 | [**切换所有特殊工具栏**](all_special_toolbars) | 显示或隐藏所有特殊工具栏。 |
 | [**快捷功能栏**](view_function_bar) | 显示或隐藏快捷功能栏。 |
 | **[状态栏](view_status_bar)** | 显示或隐藏状态栏。 |
 | **[输出栏](view_output)** | 显示或隐藏输出栏。 |
-| **[清空输出栏窗口](output_clear)** | 清除输出栏窗口中的内容。 |
+| **[清空输出栏](output_clear)** | 清除输出栏中的内容。 |
 | **[启用快捷键 (输出栏)](toggle_output_shortcuts)** | 启用或禁用输出栏内的快捷键。 |
 | **[按窗口换行 (输出栏)](toggle_output_wrap)** | 在输出栏中按窗口大小自动换行。 |
 | **[语法检查器](toggle_validation_bar)** | 显示语法检查器栏并检查语法，或隐藏语法检查器栏。 |
@@ -46,29 +46,29 @@
 | **[刷新工具栏](refresh_toolbars)** | 刷新工具栏。 |
 | **[字体列表](mru_font1)** | 选择最近使用过的字体（多个项目）。 |
 | **[字体](font_popup)** | 显示弹出菜单来选择一个字体。 |
-| **[增大字体](increase_font_size)** | 增大显示的字体大小。 |
-| **[减小字体](decrease_font_size)** | 减小显示的字体大小。 |
+| **[增大字体大小](increase_font_size)** | 增大显示的字体大小。 |
+| **[减小字体大小](decrease_font_size)** | 减小显示的字体大小。 |
 | **[重设字体大小](reset_font_size)** | 重设显示字体大小。 |
 | **[把当前字体大小设为默认值](set_default_font_size)** | 把当前字体大小设为默认大小。 |
-| **[标准字体](charset_default)** | 以标准字体显示文本。 |
-| **[阿拉伯文字体](charset_arabic)** | 以阿拉伯文字体显示文本。 |
-| **[波罗的海文字体](charset_baltic)** | 以波罗的海文字体显示文本。 |
-| **[中欧文字体](charset_central_europe)** | 以中欧文字体显示文本。 |
-| **[简体中文字体](charset_chinese_simplified)** | 以简体中文字体显示文本。 |
-| **[繁体中文字体](charset_chinese_traditional)** | 以繁体中文字体显示文本。 |
-| **[西里尔文字体](charset_cyrillic)** | 以西里尔文字体显示文本。 |
-| **[希腊文字体](charset_greek)** | 以希腊文字体显示文本。 |
-| **[希伯来文字体](charset_hebrew)** | 以希伯来文字体显示文本。 |
-| **[日文字体](charset_japanese)** | 以日文字体显示文本。 |
-| **[韩文字体](charset_korean)** | 以韩文字体显示文本。 |
-| **[泰文字体](charset_thai)** | 以泰文字体显示文本。 |
-| **[土耳其文字体](charset_turkish)** | 以土耳其文字体显示文本。 |
-| **[越南文字体](charset_vietnamese)** | 以越南文字体显示文本。 |
-| **[西欧文字体](charset_western_europe)** | 以西欧文字体显示文本。 |
-| **[OEM/DOS字体](charset_oem)** | 以OEM/DOS字体显示文本。 |
+| **[标准字体命令 {{win}}](charset_default)** | 以标准字体显示文本。 |
+| **[阿拉伯文字体命令 {{win}}](charset_arabic)** | 以阿拉伯文字体显示文本。 |
+| **[波罗的海文字体命令 {{win}}](charset_baltic)** | 以波罗的海文字体显示文本。 |
+| **[中欧文字体命令 {{win}}](charset_central_europe)** | 以中欧文字体显示文本。 |
+| **[简体中文字体命令 {{win}}](charset_chinese_simplified)** | 以简体中文字体显示文本。 |
+| **[繁体中文字体命令 {{win}}](charset_chinese_traditional)** | 以繁体中文字体显示文本。 |
+| **[西里尔文字体命令 {{win}}](charset_cyrillic)** | 以西里尔文字体显示文本。 |
+| **[希腊文字体命令 {{win}}](charset_greek)** | 以希腊文字体显示文本。 |
+| **[希伯来文字体命令 {{win}}](charset_hebrew)** | 以希伯来文字体显示文本。 |
+| **[日文字体命令 {{win}}](charset_japanese)** | 以日文字体显示文本。 |
+| **[韩文字体命令 {{win}}](charset_korean)** | 以韩文字体显示文本。 |
+| **[泰文字体命令 {{win}}](charset_thai)** | 以泰文字体显示文本。 |
+| **[土耳其文字体命令 {{win}}](charset_turkish)** | 以土耳其文字体显示文本。 |
+| **[越南文字体命令 {{win}}](charset_vietnamese)** | 以越南文字体显示文本。 |
+| **[西欧文字体命令 {{win}}](charset_western_europe)** | 以西欧文字体显示文本。 |
+| **[OEM/DOS字体命令 {{win}}](charset_oem)** | 以OEM/DOS字体显示文本。 |
 | **[自定义字体](font)** | 显示自定义字体对话框。 |
-| **[使用 DirectWrite](use_directwrite)** | 指定是否使用 DirectWrite 进行文本呈现。 |
-| **[字符代码值](watch_char_code)** | 显示Unicode字符值。 |
+| **[使用 DirectWrite 命令 {{win}}](use_directwrite)** | 指定是否使用 DirectWrite 进行文本呈现。 |
+| **[字符代码值](watch_char_code)** | 显示 Unicode 字符值。 |
 | **[行号](view_line_numbers)** | 显示或隐藏行号。 |
 | **[标尺](view_ruler)** | 显示或隐藏标尺。 |
 | **[换行符](view_return)** | 显示或隐藏换行符。 |
@@ -76,9 +76,9 @@
 | **[制表符](view_tab)** | 显示或隐藏制表符标记。 |
 | **[空格](view_space)** | 显示或隐藏空格标记。 |
 | **[全角空格](view_wide_space)** | 显示或隐藏全角空格。 |
-| **[不同段落标记的CR和LF](view_cr_lf_separate)** | 显示带不同段落标记的CR和LF。 |
+| **[用不同标记显示 CR 和 LF](view_cr_lf_separate)** | 显示带不同段落标记的CR和LF。 |
 | **[控制字符](view_control)** | 显示或隐藏控制字符。 |
-| **[段落标记](view_marks)** | 显示或隐藏换行符、文件结尾或制表符标记。 |
+| **[段落标记](view_marks)** | 显示或隐藏换行符、文件结尾和制表符标记。 |
 | **[所有段落标记](view_all_marks)** | 显示或隐藏所有段落标记。 |
 | **[缩进参考线](view_indent_guides)** | 显示或隐藏缩进参考线。 |
 | **[用户自定义参考线](view_user_defined_guides)** | 显示或隐藏用户自定义参考线。 |

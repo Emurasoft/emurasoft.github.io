@@ -4,7 +4,7 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`DrawSeparatingLines`](draw_separating_lines) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **插入分隔线** 复选框相对应。 |
+| [`DrawSeparatingLines`](draw_separating_lines) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **绘制分隔线** 复选框相对应。 |
 | [`Footer`](footer) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **页脚** 文本框相对应。 |
 | [`Header`](header) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **页眉** 文本框相对应。 |
 | [`IgnoreColor`](ignore_color) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **忽略颜色与下划线** 复选框相对应。 |

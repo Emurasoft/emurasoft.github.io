@@ -4,7 +4,7 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`AutoCompleteBrackets`](auto_complete_brackets) | 与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **自动完成括号/引号标记** 复选框相对应。 |
+| [`AutoCompleteBrackets`](auto_complete_brackets) | 与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **自动完成括号/引号** 复选框相对应。 |
 | [`CommentBegin`](comment_begin) | 与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **注释** 群组框 \- **开始** 文本框相对应。 |
 | [`CommentEnd`](comment_end) | 与配置属性中 [**高亮（2）** 页面](../../dlg/properties/highlight2/index) 上的 **注释** 群组框 \- **结束** 文本框相对应。 |
 | [`Enabled`](enabled) | 与配置属性中 [**高亮（1）** 页面](../../dlg/properties/highlight1/index) 上的 **启用关键词高亮** 复选框相对应。 |

@@ -4,7 +4,7 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`CrLfDifferent`](cr_lf_different) | 与配置属性中 [**标记** 页面](../../dlg/properties/marks/index) 上的 **用不同的段落标记显示CR与LF** 复选框相对应。 |
+| [`CrLfDifferent`](cr_lf_different) | 与配置属性中 [**标记** 页面](../../dlg/properties/marks/index) 上的 **用不同的标记显示 CR 和 LF** 复选框相对应。 |
 | [`ShowControlCharacters`](show_control_characters) | 与配置属性中 [**标记** 页面](../../dlg/properties/marks/index) 上的 **显示控制字符** 复选框相对应。 |
 | [`ShowDBSpaces`](show_db_spaces) | 与配置属性中 [**标记** 页面](../../dlg/properties/marks/index) 上的 **显示全角空格** 复选框相对应。 |
 | [`ShowEOF`](show_eof) | 与配置属性中 [**标记** 页面](../../dlg/properties/marks/index) 上的 **显示文件结束标记** 复选框相对应。 |

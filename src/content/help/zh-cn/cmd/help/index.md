@@ -7,7 +7,7 @@
 | **[搜索选项](../tools/ql_options)** | 打开快速启动窗口并选择选项。 |
 | **[键盘布局](keyboard_map)** | 显示所有可用的键盘快捷键。 |
 | **[如何购买](help_regist)** | 显示如何购买 EmEditor 的信息。 |
-| **[在线帮助](help_internet)** | 选择在线帮助作为要显示的帮助。 |
+| **[在线帮助命令 {{win}}](help_internet)** | 选择在线帮助作为要显示的帮助。 |
 | [**本地帮助**](help_local) | 选择本地帮助作为要显示的帮助。 |
 | **[打开 EmEditor 主页](web_home)** | 打开 EmEditor 主页。 |
 | **[检查更新](check_updates)** | 连接到 Emurasoft 服务器检查可用的新版本的EmEditor。 |

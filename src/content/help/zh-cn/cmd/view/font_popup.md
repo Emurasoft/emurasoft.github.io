@@ -6,7 +6,7 @@
 
 ## 说明
 
-这个命令会显示一个弹出菜单，其中包括 [**最近使用的字体** (多个项目) 命令](mru_font1)，[**增大字体大小**](increase_font_size)、[**减小字体大小**](decrease_font_size)、[**重设字体大小**](reset_font_size) 和 [**把当前字体大小设为默认值**](set_default_font_size) 命令，**字体类别** 子菜单，[**字体** 命令](font)，以及 [**使用 DirectWrite** 命令](use_directwrite)。
+这个命令会显示一个弹出菜单，其中包括 [**最近使用的字体** (多个项目) 命令](mru_font1)，[**增大字体大小**](increase_font_size)、[**减小字体大小**](decrease_font_size)、[**重设字体大小**](reset_font_size) 和 [**把当前字体大小设为默认值**](set_default_font_size) 命令，**字体分类** 子菜单，[**字体** 命令](font)，以及 [**使用 DirectWrite** 命令](use_directwrite)。
 
 ## 运行方法
 

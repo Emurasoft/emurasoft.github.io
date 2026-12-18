@@ -1,6 +1,6 @@
 # EP\_DISABLE\_AUTO\_COMPLETE
 
-查询是否应该停用括号/引号自动完成功能。这个功能由配置属性中 [**高亮 (2)** 页面](../../dlg/properties/highlight2/index) 上的 **自动完成括号/引号标记** 复选框定义。
+查询是否应该停用括号/引号自动完成功能。这个功能由配置属性中 [**高亮 (2)** 页面](../../dlg/properties/highlight2/index) 上的 **自动完成括号/引号** 复选框定义。
 
 ```
 EP_DISABLE_AUTO_COMPLETE

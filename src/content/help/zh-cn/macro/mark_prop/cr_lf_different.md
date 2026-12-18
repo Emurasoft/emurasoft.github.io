@@ -1,6 +1,6 @@
 # CrLfDifferent 属性 (MarkProp 对象)
 
-与配置属性中 [**标记** 页面](../../dlg/properties/marks/index) 上的 **用不同的段落标记显示CR与LF** 复选框相对应。
+与配置属性中 [**标记** 页面](../../dlg/properties/marks/index) 上的 **用不同的标记显示 CR 和 LF** 复选框相对应。
 
 ### \[JavaScript\]
 
