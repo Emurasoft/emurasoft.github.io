@@ -70,7 +70,7 @@
 | [`Sort`](sort) | 文書を並べ替えます。 |
 | [`SplitColumn`](split_column) | CSV モードで指定された列を区切り文字で分割して右の列または下の行に置きます。 |
 | [`Undo`](document_undo) | 直前の操作を元に戻します。 |
-| [`Unpivot`](unpivot) | CSVデータを平らにして行に変換します。 |
+| [`Unpivot`](unpivot) | CSVデータのピボットを解除して、列を行に変換します。 |
 | [`ValidateCsv`](validatecsv) | CSV文書の正当性を確認してエラーを出力し、オプションによりセパレーター位置を調節します。 |
 | [`ViewToLogical`](viewtological) | 表示座標を論理座標に変換し、[`Point` オブジェクト](../point/index) で位置を取得します。 |
 | [`write`](document_write) | 現在のカーソル位置に文字列を挿入、または上書きします。 |

@@ -219,8 +219,8 @@ Windows と同じように、設定のプロパティの \[キーボード\] ペ
 [箱型選択範囲を1行下へ](../../cmd/edit/box_extend_down) | ⌃⇧↓ | ⌥⌘↓ | ALT+CTRL+DOWN
 [箱型選択範囲を1文字左へ](../../cmd/edit/box_extend_left) | ⌃⇧← | ⌥⌘← | ALT+CTRL+LEFT
 [箱型選択範囲を1文字右へ](../../cmd/edit/box_extend_right) | ⌃⇧→ | ⌥⌘→ | ALT+CTRL+RIGHT
-[複数選択から文頭の選択を解除](../../cmd/edit/cancel_top_sel) | ⌃⌥⌘↓ | ⌥⇧⌘↓ | Alt+Ctrl+Shift+下
-[複数選択から文末の選択を解除](../../cmd/edit/cancel_bottom_sel) | ⌃⌥⌘↑ | ⌥⇧⌘↑ | Alt+Ctrl+Shift+上
+[複数選択から一番上の選択を解除](../../cmd/edit/cancel_top_sel) | ⌃⌥⌘↓ | ⌥⇧⌘↓ | Alt+Ctrl+Shift+下
+[複数選択から一番下の選択を解除](../../cmd/edit/cancel_bottom_sel) | ⌃⌥⌘↑ | ⌥⇧⌘↑ | Alt+Ctrl+Shift+上
 [選択のキャンセル](../../cmd/edit/escape) | Esc | Esc | Esc
 
 ### カーソル移動と削除

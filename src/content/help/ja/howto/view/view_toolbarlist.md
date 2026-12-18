@@ -11,7 +11,7 @@
 | ![](../../images/filesaveall.webp)[すべて保存](../../cmd/file/file_save_all) | 開いているファイルをすべて保存します。 |
 | ![](../../images/reload.webp)[同じエンコードで読み直し](../../cmd/file/file_reload) | ファイルを同じエンコードで読み直します。 |
 | ![](../../images/fileprint.webp)[印刷](../../cmd/file/file_print) | ファイルを印刷します。 |
-| ![](../../images/printpreview.webp)[印刷プレビュー](../../cmd/file/print_preview) | この文書の印刷方法を表示します。 |
+| ![](../../images/printpreview.webp)[印刷プレビュー](../../cmd/file/print_preview) | この文書の印刷イメージを表示します。 |
 | ![](../../images/appexit.webp)[閉じる](../../cmd/file/app_exit) | このウィンドウを閉じます。 |
 | ![](../../images/exitall.webp)[すべて閉じる](../../cmd/file/exit_all) | すべてのウィンドウを閉じます。 |
 | ![](../../images/cut.webp)[切り取り](../../cmd/edit/edit_cut) | 選択範囲を切り取ってクリップボードに保存します。 |
@@ -85,9 +85,9 @@
 | ![](../../images/line_number24x16.webp)[行番号](../../cmd/view/view_line_numbers) | 行番号の表示/非表示を切り替えます。 |
 | ![](../../images/ruler24x16.webp)[ルーラー](../../cmd/view/view_ruler) | ルーラーの表示/非表示を切り替えます。 |
 | ![](../../images/plugin_outline.webp)[アウトライン](../../cmd/view/outline_bar_guide) | アウトライン バーとガイドの表示/非表示を切り替えます。 |
-| ![](../../images/auto_indent24x16.webp)[自動インデント](../../cmd/view/toggle_auto_indent) | 自動インデントを有効にします。 |
+| ![](../../images/auto_indent24x16.webp)[自動インデント](../../cmd/view/toggle_auto_indent) | 自動インデントの有効/無効を切り替えます。 |
 | ![](../../images/space_tab24x16.webp)[タブの代わりに空白を挿入](../../cmd/view/toggle_spaces_tab) | タブの代わりに空白を挿入します。 |
-| ![](../../images/wrap_indent24x16.webp)[折り返しインデント](../../cmd/view/toggle_wrap_indent) | 折り返しインデントを有効にします。 |
+| ![](../../images/wrap_indent24x16.webp)[折り返しインデント](../../cmd/view/toggle_wrap_indent) | 折り返しインデントの有効/無効を切り替えます。 |
 | ![](../../images/tab_column24x16.webp)[タブの桁数](../../cmd/view/tab_column_popup) | ポップアップ メニューを表示してタブの桁数を選択します。 |
 | ![](../../images/indent_column24x16.webp)[インデントの桁数](../../cmd/view/indent_column_popup) | ポップアップ メニューを表示してインデントの桁数を選択します。 |
 | ![](../../images/html2uni24x16.webp)[HTML/XML文字参照をUnicodeに変換](../../cmd/convert/decode_html_char_ref) | 選択テキストをHTML/XML文字参照からUnicodeに変換します。 |

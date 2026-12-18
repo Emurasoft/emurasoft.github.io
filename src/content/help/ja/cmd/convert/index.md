@@ -18,7 +18,7 @@
 | [コメント](../convert/edit_comment) | 選択範囲または現在行をコメントにします。 |
 | [コメント解除](../convert/edit_uncomment) | 選択範囲または現在行のコメントを解除します。 |
 | [先頭の空白を削除](../convert/sel_trim_left) | 選択範囲の先頭の空白、タブ、全角空白を削除します。 |
-| [最後の空白を削除](../convert/sel_trim_right) | 選択範囲の最後の空白、タブ、全角空白を削除します。 |
+| [末尾の空白を削除](../convert/sel_trim_right) | 選択範囲の末尾の空白、タブ、全角空白を削除します。 |
 | [空行を削除](../convert/remove_empty_lines) | 選択範囲または文書全体の空行を削除します。 |
 | [空列を削除](../convert/remove_empty_columns) | CSV文書から空列を削除します。 |
 | [再変換](../convert/reconvert) | 再変換対応の IME を使って確定文字列の再変換を行います。 |
