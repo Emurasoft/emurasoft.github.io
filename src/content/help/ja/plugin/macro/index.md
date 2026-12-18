@@ -15,20 +15,20 @@
 | [Editor\_CustomBarOpen](editor_custombaropen) | カスタム バーを開きます。 |
 | [Editor\_CustomBarClose](editor_custombarclose) | カスタム バーを閉じます。 |
 | [Editor\_DevToView](editor_devtoview) | デバイス座標 (クライアント座標) を表示座標に変換します |
-| [Editor\_DocGetConfigA](editor_docgetconfiga) | 指定する文書に選択されている設定の名前をANSI文字列で取得します |
-| [Editor\_DocGetConfigW](editor_docgetconfigw) | 指定する文書に選択されている設定の名前をUnicode文字列で取得します |
+| [Editor\_DocGetConfigA](editor_docgetconfiga) | 指定する文書に選択されている構成の名前をANSI文字列で取得します |
+| [Editor\_DocGetConfigW](editor_docgetconfigw) | 指定する文書に選択されている構成の名前をUnicode文字列で取得します |
 | [Editor\_DocGetLines](editor_docgetlines) | 指定する文書の全体の行数を取得します。 |
 | [Editor\_DocGetModified](editor_docgetmodified) | 指定する文書が更新されているかどうかのフラグを取得します |
 | [Editor\_DocInfo](editor_docinfo) | 実行中の EmEditor または指定するドキュメントに関する情報を取得または設定を行います。 |
 | [Editor\_DocInfoEx](editor_docinfoex) | 実行中の EmEditor または指定するドキュメントに関する情報を取得または設定を行います。 |
 | [Editor\_DocSaveFileA](editor_docsavefilea) | 指定する文書を指定するファイルに保存します（ANSI) |
 | [Editor\_DocSaveFileW](editor_docsavefilew) | 指定する文書を指定するファイルに保存します(Unicode) |
-| [Editor\_DocSetConfigA](editor_docsetconfiga) | 指定する文書に選択されている設定の名前をANSI文字列で設定します |
-| [Editor\_DocSetConfigW](editor_docsetconfigw) | 指定する文書に選択されている設定の名前をUnicode文字列で設定します |
+| [Editor\_DocSetConfigA](editor_docsetconfiga) | 指定する文書に選択されている構成の名前をANSI文字列で設定します |
+| [Editor\_DocSetConfigW](editor_docsetconfigw) | 指定する文書に選択されている構成の名前をUnicode文字列で設定します |
 | [Editor\_DoIdle](editor_doidle) | ツール バー、タイトル、タブなどの表示更新を行います。 |
 | [Editor\_EditColumn](editor_editcolumn) | 現在の CSV 文書の指定された列を移動、コピー、削除、または結合します。 |
 | [Editor\_EditTemp](editor_edittemp) | 新規文書として一時テキストを開きます。 |
-| [Editor\_EnumConfig](editor_enumconfig) | 利用可能な設定の一覧を取得します。 |
+| [Editor\_EnumConfig](editor_enumconfig) | 利用可能な構成の一覧を取得します。 |
 | [Editor\_EnumHighlight](editor_enumhighlight) | 強調文字列の一覧を取得します。 |
 | [Editor\_EmptyUndoBuffer](editor_emptyundobuffer) | 元に戻す、やり直しのバッファーを空にします |
 | [Editor\_ExecCommand](editor_execcommand) | 指定するコマンドIDを実行します |
@@ -54,8 +54,8 @@
 | [Editor\_GetCmdID](editor_getcmdid) | プラグインのコマンドIDを取得します。 |
 | [Editor\_GetColor](editor_getcolor) | 指定する部分の文字色、背景色、スタイルを取得します。 |
 | [Editor\_GetColumn](editor_getcolumn) | 指定する列の文字列を取得します。 |
-| [Editor\_GetConfigA](editor_getconfiga) | 選択されている設定の名前をANSI文字列で取得します。 |
-| [Editor\_GetConfigW](editor_getconfigw) | 選択されている設定の名前をUnicode文字列で取得します |
+| [Editor\_GetConfigA](editor_getconfiga) | 選択されている構成の名前をANSI文字列で取得します。 |
+| [Editor\_GetConfigW](editor_getconfigw) | 選択されている構成の名前をUnicode文字列で取得します |
 | [Editor\_GetDroppedFile](editor_getdroppedfile) | 最近ドロップされたファイルを取得します。 |
 | [Editor\_GetFilter](editor_getfilter) | 現在の文書にかけられているフィルターの文字列と設定を取得します。 |
 | [Editor\_GetLineA](editor_getlinea) | 指定する行のANSIテキストを取得します |
@@ -95,11 +95,11 @@
 | [Editor\_InsertW](editor_insertw) | カーソル位置にUnicode文字列を挿入します |
 | [Editor\_IsCharHalfOrFull](editor_ischarhalforfull) | 指定する文字が半角か全角かを調べます |
 | [Editor\_Join](editor_join) | SQL においての JOIN 操作と同様な方法を使って、2個の CSV 文書を結合して新規文書を作成します。 |
-| [Editor\_KeyboardProp](editor_keyboardprop) | 指定したコマンド ID と設定のキーボード プロパティを表示します。 |
+| [Editor\_KeyboardProp](editor_keyboardprop) | 指定したコマンド ID と構成のキーボード プロパティを表示します。 |
 | [Editor\_LineFromChar](editor_linefromchar) | 指定したシリアル位置の行番号を返します |
 | [Editor\_LineIndex](editor_lineindex) | 指定した行番号のシリアル位置を返します |
-| [Editor\_LoadConfigA](editor_loadconfiga) | ANSI文字列で指定する設定を読み直します |
-| [Editor\_LoadConfigW](editor_loadconfigw) | Unicode文字列で指定する設定を読み直します |
+| [Editor\_LoadConfigA](editor_loadconfiga) | ANSI文字列で指定する構成を読み直します |
+| [Editor\_LoadConfigW](editor_loadconfigw) | Unicode文字列で指定する構成を読み直します |
 | [Editor\_LoadFileA](editor_loadfilea) | 文書を指定するファイルから読みこんで表示します（ANSI) |
 | [Editor\_LoadFileW](editor_loadfilew) | 文書を指定するファイルから読みこんで表示します(Unicode) |
 | [Editor\_LogicalToSerial](editor_logicaltoserial) | 論理座標をシリアル位置に変換します |
@@ -139,8 +139,8 @@
 | [Editor\_SetCell](editor_setcell) | 指定するセルのテキストを指定します。 |
 | [Editor\_SetClipPos](editor_setclippos) | クリップボード履歴にある現在の位置を設定します。 |
 | [Editor\_SetColumn](editor_setcolumn) | 指定する列に文字列を設定または挿入します。 |
-| [Editor\_SetConfigA](editor_setconfiga) | 選択されている設定の名前をANSI文字列で設定します。 |
-| [Editor\_SetConfigW](editor_setconfigw) | 選択されている設定の名前をUnicode文字列で設定します。 |
+| [Editor\_SetConfigA](editor_setconfiga) | 選択されている構成の名前をANSI文字列で設定します。 |
+| [Editor\_SetConfigW](editor_setconfigw) | 選択されている構成の名前をUnicode文字列で設定します。 |
 | [Editor\_SetModified](editor_setmodified) | 文書が更新されているかどうかのフラグを設定します。 |
 | [Editor\_SetMultiSel](editor_setmultisel) | 複数選択が利用可能な場合、指定する選択の情報を設定します。 |
 | [Editor\_SetOutlineArray](editor_setoutlinearray) | 指定する複数行のアウトラインのレベルを設定します。 |

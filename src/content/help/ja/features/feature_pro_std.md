@@ -8,7 +8,7 @@
 ## 新オプションが追加された既存のダイアログ ボックス
 
 - [\[カスタマイズ\] ダイアログ ボックス](../dlg/customize/index)
-- [設定のプロパティ](../dlg/properties/index) の [\[ファイル\] ページ](../dlg/properties/file/index)
+- [構成のプロパティ](../dlg/properties/index) の [\[ファイル\] ページ](../dlg/properties/file/index)
 
 ## その他の新機能
 

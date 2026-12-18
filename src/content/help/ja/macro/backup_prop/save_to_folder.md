@@ -1,6 +1,6 @@
 # SaveToFolder プロパティ (BackupProp オブジェクト)
 
-設定のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップをバックアップ フォルダーに保存\] に相当します。
+構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップをバックアップ フォルダーに保存\] に相当します。
 
 ### \[JavaScript\]
 

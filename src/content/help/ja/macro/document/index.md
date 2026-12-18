@@ -8,7 +8,7 @@
 | [`BookmarkCount`](bookmark_count) | 文書内のブックマークの数を取得します。 |
 | [`CellMode`](cell_mode) | CSV セル選択モードかどうかを示すフラグを取得、または設定します。 |
 | [`Config`](config) | [`Config` オブジェクト](../config/index) を取得します。 |
-| [`ConfigName`](document_configname) | 現在の設定の名前を取得、または設定します。 |
+| [`ConfigName`](document_configname) | 現在の構成の名前を取得、または設定します。 |
 | [`Csv`](csv) | [`Csv` オブジェクト](../csv/index) を取得します。 |
 | [`Encoding`](document_encoding) | 開いているファイルの現在のエンコードを取得、または設定します。 |
 | [`FastView`](fast_view) | 文書が高速ビュー モードかどうかを取得、または設定します。 |

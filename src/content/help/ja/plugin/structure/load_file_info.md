@@ -48,7 +48,7 @@ sizeof(LOAD\_FILE\_INFO\_EX) を指定します。 `xCursor` と `yCursor` フ�
 
 | 定数 | 説明 |
 | --- | --- |
-| CODEPAGE\_CONFIG | 開かれるファイルに関連付けられている設定に指定されているファイル エンコードを使用します。 |
+| CODEPAGE\_CONFIG | 開かれるファイルに関連付けられている構成に指定されているファイル エンコードを使用します。 |
 | CODEPAGE\_ANSI | 標準ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
 | CODEPAGE\_UNICODE\_BIGENDIAN | Unicode big endian |

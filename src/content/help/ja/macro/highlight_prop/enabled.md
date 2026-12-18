@@ -1,6 +1,6 @@
 # Enabled プロパティ (HighlightProp オブジェクト)
 
-設定のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の
+構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の
 \[強調文字列を有効にする\] チェック ボックスに相当します。
 
 ### \[JavaScript\]

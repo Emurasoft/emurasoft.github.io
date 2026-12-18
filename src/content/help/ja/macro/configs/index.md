@@ -1,13 +1,13 @@
 # Configs コレクション
 
-Configs コレクションは、設定 ( [Config オブジェクト](../config/index)) のコレクションを提供します。
+Configs コレクションは、構成 ( [Config オブジェクト](../config/index)) のコレクションを提供します。
 
 ## プロパティ
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`Count`](count) | 設定の数を取得します。 |
-| [`Item`](item) | 指定するインデックスの設定の [Config オブジェクト](../config/index) を取得します。 |
+| [`Count`](count) | 構成の数を取得します。 |
+| [`Item`](item) | 指定するインデックスの構成の [Config オブジェクト](../config/index) を取得します。 |
 
 ## 例
 

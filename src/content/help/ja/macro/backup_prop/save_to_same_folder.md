@@ -1,6 +1,6 @@
 # SaveToSameFolder プロパティ (BackupProp オブジェクト)
 
-設定のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の
+構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の
 \[バックアップをバックアップ フォルダーに保存\] チェック ボックスに相当します。
 
 ### \[JavaScript\]

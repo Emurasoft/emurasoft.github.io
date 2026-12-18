@@ -1,6 +1,6 @@
 # Word プロパティ (HighlightItem オブジェクト)
 
-設定のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の
+構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の
 \[単語のみ\] チェック ボックスに相当します。
 
 ### \[JavaScript\]

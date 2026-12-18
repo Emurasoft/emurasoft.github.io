@@ -1,6 +1,6 @@
 # EE\_SET\_CONFIGW
 
-選択されている設定の名前をUnicode文字列で設定します。このメッセージを直接送るか、 [Editor\_DocSetConfigW インライン関数](../macro/editor_docsetconfigw)、または
+選択されている構成の名前をUnicode文字列で設定します。このメッセージを直接送るか、 [Editor\_DocSetConfigW インライン関数](../macro/editor_docsetconfigw)、または
 [Editor\_SetConfigW インライン関数](../macro/editor_setconfigw) を使うことができます。
 
 ```cpp
@@ -17,11 +17,11 @@ lParam = (LPARAM) (LPCWSTR) szConfigName;
 
 `szConfigName`
 
-設定の名前を指定します。
+構成の名前を指定します。
 
 ## 戻り値
 
-設定が存在して選択された場合は TRUE を返します。それ以外の場合は FALSE を返します。
+構成が存在して選択された場合は TRUE を返します。それ以外の場合は FALSE を返します。
 
 ## バージョン
 

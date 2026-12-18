@@ -54,7 +54,7 @@ nFound = editor.BatchFindInFiles( filters, strPath, nFlags[, nEncoding[, strFile
 `nEncoding`
 
 開くファイルのエンコードを指定します。 [エンコード定数](../const/const_encoding) から選択するか、または
-Windows で使用されるエンコードを指定します。0 を指定するか省略すると、検索されたファイル名に関連付けられている設定のプロパティに指定されているエンコードが使用されます。
+Windows で使用されるエンコードを指定します。0 を指定するか省略すると、検索されたファイル名に関連付けられている構成のプロパティに指定されているエンコードが使用されます。
 
 `strFilesToIgnore`
 

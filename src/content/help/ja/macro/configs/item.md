@@ -1,6 +1,6 @@
 # Item プロパティ (Configs コレクション)
 
-指定するインデックスの設定の [Config オブジェクト](../config/index) を取得します。
+指定するインデックスの構成の [Config オブジェクト](../config/index) を取得します。
 
 ### \[JavaScript\]
 
@@ -18,20 +18,20 @@ Set cfg = editor.Configs.Item( Index )
 
 `Index`
 
-設定のインデックスを 1 を基底とする整数で指定します。設定名は指定できません。
+構成のインデックスを 1 を基底とする整数で指定します。構成名は指定できません。
 
 ## 例
 
 ### \[JavaScript\]
 
 ```javascript
-alert( "最初の設定の名前: " + editor.Configs.Item(1).Name );
+alert( "最初の構成の名前: " + editor.Configs.Item(1).Name );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-alert "最初の設定の名前: " & editor.Configs.Item(1).Name
+alert "最初の構成の名前: " & editor.Configs.Item(1).Name
 ```
 
 ## バージョン

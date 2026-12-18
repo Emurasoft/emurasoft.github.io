@@ -1,6 +1,6 @@
 # Enabled プロパティ (SpellProp オブジェクト)
 
-設定のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の
+構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の
 \[スペル チェックを行う\] チェック ボックスに相当します。
 
 ### \[JavaScript\]

@@ -1,6 +1,6 @@
 # DoubleQuotes プロパティ (SpellProp オブジェクト)
 
-設定のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の
+構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の
 \[2重引用符で囲まれた文字列\] チェック ボックスに相当します。
 
 ### \[JavaScript\]

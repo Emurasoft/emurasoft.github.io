@@ -1,6 +1,6 @@
 # VerticalPage プロパティ (ScrollProp オブジェクト)
 
-設定のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の
+構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の
 \[1頁の垂直スクロールを常に有効\] チェック ボックスに相当します。
 
 ### \[JavaScript\]

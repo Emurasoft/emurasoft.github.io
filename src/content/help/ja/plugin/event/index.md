@@ -7,7 +7,7 @@
 | EVENT\_CHAR | 文字が挿入された時に呼ばれます。LOWORD(lParam) は挿入された文字の Unicode 文字コードを表します。 |
 | EVENT\_CLOSE | EmEditor が終了する直前、またはプラグインが解放される前、またはユーザーが [\[プラグインの設定\] ダイアログ ボックス](../../dlg/plugins/index) からプラグインをアンインストールしようとした時に呼ばれます。プラグインは、このイベントを受け取ったら、ただちに使用中のリソースを解放して、プラグイン DLL ファイルが削除可能な状態にする必要があります。このイベントでは、 [OnEvents 関数](../exports/index) の第 1 引数 hwnd は、通常は NULL になりますが、ビューのウィンドウ ハンドルになる場合もあります。ただし、このイベントが呼ばれても、必ずしもプラグインが解放されるとは限りません。 |
 | EVENT\_CLOSE\_FRAME | EmEditor フレーム ウィンドウが閉じられる時に呼ばれます。(EmEditor Version 5.00 以上で対応) |
-| EVENT\_CONFIG\_CHANGED | 現在の設定のプロパティが変更された時に呼ばれます。新しいドキュメントが作成された時にも呼ばれます。ファイルを開いた時やドキュメントを切り替えた時には、通常は呼ばれないため、これらを検出するには EVENT\_FILE\_OPENED と EVENT\_DOC\_SEL\_CHANGED を使用してください。 |
+| EVENT\_CONFIG\_CHANGED | 現在の構成のプロパティが変更された時に呼ばれます。新しいドキュメントが作成された時にも呼ばれます。ファイルを開いた時やドキュメントを切り替えた時には、通常は呼ばれないため、これらを検出するには EVENT\_FILE\_OPENED と EVENT\_DOC\_SEL\_CHANGED を使用してください。 |
 | EVENT\_CREATE | EmEditor が起動した直後、またはプラグインを追加した時に呼ばれます。LOWORD(lParam) は、プラグイン自身のコマンド ID を示します。 |
 | EVENT\_CREATE\_FRAME | 新しい EmEditor フレーム ウィンドウが作成された時に呼ばれます。タブの有効、無効が切り替えられた時や、プラグインが再読み込みされた後にも、開いているフレーム ウィンドウごとに呼ばれます。LOWORD(lParam) は、プラグイン自身のコマンド ID を示します。(EmEditor Version 5.00 以上で対応) |
 | EVENT\_CUSTOM\_BAR\_CLOSED | カスタム バーが閉じられた後に呼ばれます。EmEditor は、カスタム バーを閉じるときに、そのクライアント ウィンドウに対して、DestroyWindow() を呼びます。lParam には、 [CUSTOM\_BAR\_CLOSE\_INFO 構造体](../structure/custom_bar_close_info) へのポインターが格納されます。このイベントはすべてのプラグインに送られ、EmEditor 自身のカスタム バーに対しても送られるため、nID メンバーを自分のカスタム バーの ID と比較してください。(EmEditor Version 6.00 以上で対応) |

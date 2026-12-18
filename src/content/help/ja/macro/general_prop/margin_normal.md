@@ -1,6 +1,6 @@
 # MarginNormal プロパティ (GeneralProp オブジェクト)
 
-設定のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
+構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
 \[普通行の文字数\] テキスト ボックスに相当します。
 
 ### \[JavaScript\]

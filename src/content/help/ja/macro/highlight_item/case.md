@@ -1,6 +1,6 @@
 # Case プロパティ (HighlightItem オブジェクト)
 
-設定のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の
+構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の
 \[大文字と小文字を区別する\] チェック ボックスに相当します。
 
 ### \[JavaScript\]

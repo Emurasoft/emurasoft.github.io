@@ -1,6 +1,6 @@
 # Footer プロパティ (PrintProp オブジェクト)
 
-設定のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の
+構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の
 \[フッター\] テキスト ボックスに相当します。
 
 ### \[JavaScript\]

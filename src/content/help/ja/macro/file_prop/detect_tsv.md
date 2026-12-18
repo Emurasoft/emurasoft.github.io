@@ -1,6 +1,6 @@
 # DetectTSV プロパティ (FileProp オブジェクト)
 
-設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
+構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
 \[検出するCSV\] リスト ボックスの 2 番目の CSV フォーマットに相当します。
 
 ### \[JavaScript\]

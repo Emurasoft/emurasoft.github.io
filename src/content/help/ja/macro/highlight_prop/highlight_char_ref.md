@@ -1,6 +1,6 @@
 # HighlightCharRef プロパティ (HighlightProp オブジェクト)
 
-設定のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[アクティブな文字列\] リスト ボックスの \[HTML文字参照\] 項目に相当します。このプロパティは、Universal Character Names (UCN) には影響しません。
+構成のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[アクティブな文字列\] リスト ボックスの \[HTML文字参照\] 項目に相当します。このプロパティは、Universal Character Names (UCN) には影響しません。
 
 ### \[JavaScript\]
 

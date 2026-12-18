@@ -1,6 +1,6 @@
 # EE\_SET\_CONFIGA
 
-選択されている設定の名前をANSI文字列で設定します。このメッセージを直接送るか、 [Editor\_DocSetConfigA インライン関数](../macro/editor_docsetconfiga)、または
+選択されている構成の名前をANSI文字列で設定します。このメッセージを直接送るか、 [Editor\_DocSetConfigA インライン関数](../macro/editor_docsetconfiga)、または
 [Editor\_SetConfigA インライン関数](../macro/editor_setconfiga) を使うことができます。
 
 ```cpp
@@ -17,11 +17,11 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 `szConfigName`
 
-設定の名前を指定します。
+構成の名前を指定します。
 
 ## 戻り値
 
-設定が存在して選択された場合は TRUE を返します。それ以外の場合は FALSE を返します。
+構成が存在して選択された場合は TRUE を返します。それ以外の場合は FALSE を返します。
 
 ## バージョン
 

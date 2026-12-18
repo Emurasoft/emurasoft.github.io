@@ -31,9 +31,9 @@
 | ![](../../images/wrapbywindow.webp)[ウィンドウの右端で折り返し](../../cmd/view/wrap_by_window) | 行をウィンドウの右端で折り返します。 |
 | ![](../../images/wrapbypage.webp)[ページの右端で折り返し](../../cmd/view/wrap_by_paper) | ページの右端で折り返します。 |
 | ![](../../images/fontpopup.webp)[フォントの設定](../../cmd/view/font) | フォントを設定します。 |
-| ![](../../images/properties.webp)[現在の設定のプロパティ](../../cmd/tools/customize) | 現在の設定のプロパティを変更します。 |
-| ![](../../images/allproperties.webp)[すべての設定のプロパティ](../../cmd/tools/all_prop) | すべての設定のプロパティを変更します。 |
-| ![](../../images/configpopup.webp)[設定の選択](../../cmd/tools/config_popup) | 設定を定義します。 |
+| ![](../../images/properties.webp)[現在の構成のプロパティ](../../cmd/tools/customize) | 現在の構成のプロパティを変更します。 |
+| ![](../../images/allproperties.webp)[すべての構成のプロパティ](../../cmd/tools/all_prop) | すべての構成のプロパティを変更します。 |
+| ![](../../images/configpopup.webp)[構成の選択](../../cmd/tools/config_popup) | 構成を定義します。 |
 | ![](../../images/commonsettings.webp)[カスタマイズ](../../cmd/tools/common_settings) | アプリケーション共通の設定を行います。 |
 | ![](../../images/macrorecord.webp)[マクロの記録/停止](../../cmd/macros/quick_macro_record) | マクロの記録を開始または終了します。 |
 | ![](../../images/macrorun.webp)[マクロの実行](../../cmd/macros/quick_macro_run) | マクロを実行します。 |

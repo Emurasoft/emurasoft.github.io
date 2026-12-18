@@ -1,6 +1,6 @@
 # PromptInconsistentReturns プロパティ (FileProp オブジェクト)
 
-設定のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
+構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
 \[改行コードが不統一ファイルで警告\] チェック ボックスに相当します。
 
 ### \[JavaScript\]

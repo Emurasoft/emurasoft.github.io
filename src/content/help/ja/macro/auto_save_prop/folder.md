@@ -1,6 +1,6 @@
 # Folder プロパティ (AutoSaveProp オブジェクト)
 
-設定のプロパティの [\[自動保存\] ページ](../../dlg/properties/autosave/index) の
+構成のプロパティの [\[自動保存\] ページ](../../dlg/properties/autosave/index) の
 \[自動保存フォルダー\] テキスト ボックスに相当します。
 
 ### \[JavaScript\]

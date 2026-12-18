@@ -1,6 +1,6 @@
 # EE\_KEYBOARD\_PROP
 
-指定したコマンド ID と設定のキーボード プロパティを表示します。このメッセージを直接送るか、または [Editor\_KeyboardProp インライン関数](../macro/editor_keyboardprop) を使うことができます。
+指定したコマンド ID と構成のキーボード プロパティを表示します。このメッセージを直接送るか、または [Editor\_KeyboardProp インライン関数](../macro/editor_keyboardprop) を使うことができます。
 
 ```cpp
 EE_KEYBOARD_PROP
@@ -16,7 +16,7 @@ lParam = (LPARAM)(LPCWSTR)pszConfigName;
 
 `pszConfigName`
 
-EmEditor が表示するキーボード プロパティの設定を指定します。
+EmEditor が表示するキーボード プロパティの構成を指定します。
 
 ## 戻り値
 

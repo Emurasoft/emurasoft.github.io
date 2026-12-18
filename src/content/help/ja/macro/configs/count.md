@@ -1,6 +1,6 @@
 # Count プロパティ (Configs コレクション)
 
-設定の数を取得します。
+構成の数を取得します。
 
 ### \[JavaScript\]
 
@@ -19,13 +19,13 @@ nCount = editor.Configs.Count
 ### \[JavaScript\]
 
 ```javascript
-alert( "設定の数: " + editor.Configs.Count );
+alert( "構成の数: " + editor.Configs.Count );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
-alert "設定の数: " & editor.Configs.Count
+alert "構成の数: " & editor.Configs.Count
 ```
 
 ## バージョン

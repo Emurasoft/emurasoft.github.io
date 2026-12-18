@@ -1,6 +1,6 @@
 # InTag プロパティ (SpellProp オブジェクト)
 
-設定のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[タグ\] チェック ボックスに相当します。
+構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[タグ\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 

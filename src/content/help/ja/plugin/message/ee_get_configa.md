@@ -1,6 +1,6 @@
 # EE\_GET\_CONFIGA
 
-選択されている設定の名前をANSI文字列で取得します。このメッセージを直接送るか、 [Editor\_DocGetConfigA インライン関数](../macro/editor_docgetconfiga)、または
+選択されている構成の名前をANSI文字列で取得します。このメッセージを直接送るか、 [Editor\_DocGetConfigA インライン関数](../macro/editor_docgetconfiga)、または
 [Editor\_GetConfigA インライン関数](../macro/editor_getconfiga) を使うことができます。
 
 ```cpp
@@ -17,7 +17,7 @@ lParam = (LPARAM) (LPSTR) szConfigName;
 
 `szConfigName`
 
-設定の名前を取得するバッファーを指定します。バッファーは、ヌル文字 ('\\0') を含めて MAX\_CONFIG\_NAME の長さを確保します。
+構成の名前を取得するバッファーを指定します。バッファーは、ヌル文字 ('\\0') を含めて MAX\_CONFIG\_NAME の長さを確保します。
 
 ## 戻り値
 

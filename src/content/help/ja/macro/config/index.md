@@ -18,7 +18,7 @@
 | [`LanguageServer`](language_server) | [LanguageServerProp オブジェクト](../language_server_prop/index) を取得します。 |
 | [`Link`](link) | [LinkProp オブジェクト](../link_prop/index) を取得します。 |
 | [`Mark`](mark) | [MarkProp オブジェクト](../mark_prop/index) を取得します。 |
-| [`Name`](name) | 現在の設定のオブジェクトの名前を取得します。 |
+| [`Name`](name) | 現在の構成のオブジェクトの名前を取得します。 |
 | [`NoWrap`](no_wrap) | [NoWrapProp オブジェクト](../no_wrap_prop/index) 取得します。 |
 | [`Print`](print) | [PrintProp オブジェクト](../print_prop/index) を取得します。 |
 | [`Scroll`](scroll) | [ScrollProp オブジェクト](../scroll_prop/index) を取得します。 |
@@ -29,9 +29,9 @@
 
 | メソッド | 説明 |
 | --- | --- |
-| [`Load`](load) | 設定をロードします。 |
-| [`Reset`](reset) | 現在の設定をリセットします。 |
-| [`Save`](save) | 現在の設定を保存します。 |
+| [`Load`](load) | 構成をロードします。 |
+| [`Reset`](reset) | 現在の構成をリセットします。 |
+| [`Save`](save) | 現在の構成を保存します。 |
 
 ## バージョン
 

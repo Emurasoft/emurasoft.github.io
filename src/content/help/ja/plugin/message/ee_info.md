@@ -126,8 +126,8 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_SYNC | 同期フォルダーへのパスを取得します。 | (LPWSTR)szDir<br>フォルダー名を取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | SYNC\_SETTINGS\_SEND、SYNC\_SETTINGS\_RECEIVE、SYNC\_VIA\_NETWORK\_FOLDER の組み合わせを返します。このコンピューターが同期フォルダーに参加するまでは、SYNC\_SETTINGS\_SEND は含まれません。プラグインの同期が有効でない場合は 0 を返します。 |
 | EI\_GET\_SPLIT | 分割の状態を取得します。 | 使用されません。 | 次の値のどれかを返します:<br>SPLIT\_NONE, SPLIT\_HORZ, SPLIT\_VERT, SPLIT\_BOTH, SPLIT\_2\_HORZ, SPLIT\_2\_VERT |
 | EI\_GET\_SUM | 選択範囲に含まれる数の合計と出現数を取得します。 | (SUM\_INFO\*)pSumInfo<br>cbSize フィールドには sizeof(SUM\_INFO) を設定する必要があります。 | cbSize が正しく、アクティブなビューがある場合は TRUE を、それ以外の場合は FALSE を返します。合計を計算できない場合、その他のフィールドは変更されません。 |
-| EI\_GET\_CONFIG | 選択されている設定の名前を取得します。 | 設定の名前を取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_CONFIG\_NAME 文字分を確保しておく必要があります。 | 使用されません。 |
-| EI\_SET\_CONFIG | 指定する設定に変更します。 | 設定の名前を指定します。 | (BOOL)bSuccess |
+| EI\_GET\_CONFIG | 選択されている構成の名前を取得します。 | 構成の名前を取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_CONFIG\_NAME 文字分を確保しておく必要があります。 | 使用されません。 |
+| EI\_SET\_CONFIG | 指定する構成に変更します。 | 構成の名前を指定します。 | (BOOL)bSuccess |
 | EI\_SAVE\_FILE | 文書を保存します。 | 完全パスのファイル名を指定します。 | (BOOL)bSuccess |
 | EI\_INDEX\_TO\_DOC\_REAL | ドキュメントのインデックスからハンドルに変換します。EI\_INDEX\_TO\_DOC と異なり、このコマンドは分割ウィンドウ内の個々の文書を数えます。 | ドキュメントの 0 を基底とするインデックスを指定します。 | (HEEDOC)hDoc<br>ドキュメントへのハンドルを返します。 |
 | EI\_DOC\_TO\_INDEX\_REAL | ドキュメントのハンドルからインデックスに変換します。EI\_DOC\_TO\_INDEX と異なり、このコマンドは分割ウィンドウ内の個々の文書を数えます。 | ドキュメントへのハンドルを指定します。 | (int)nIndex<br>ドキュメントの 0 を基底とするインデックスを返します。 |

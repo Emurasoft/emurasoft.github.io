@@ -18,7 +18,7 @@
 | [EE\_EDIT\_COLUMN](ee_edit_column) | 現在の CSV 文書の指定された列を移動、コピー、削除、結合、または選択します。 |
 | [EE\_EDIT\_TEMP](ee_edit_temp) | 一時テキストを新規文書として開くか、アクティブにするか、保存するか、または閉じます。 |
 | [EE\_EMPTY\_UNDO\_BUFFER](ee_empty_undo_buffer) | 元に戻す、やり直しのバッファーを空にします。 |
-| [EE\_ENUM\_CONFIG](ee_enum_config) | 利用可能な設定の一覧を取得します。 |
+| [EE\_ENUM\_CONFIG](ee_enum_config) | 利用可能な構成の一覧を取得します。 |
 | [EE\_ENUM\_HIGHLIGHT](ee_enum_highlight) | 強調文字列の一覧を取得します。 |
 | [EE\_EXEC\_COMMAND](ee_exec_command) | 指定するコマンドIDを実行します |
 | [EE\_EXEC\_PLUGIN](ee_exec_plugin) | 指定するプラグインを実行します |
@@ -40,8 +40,8 @@
 | [EE\_GET\_CMD\_ID](ee_get_cmd_id) | プラグインのコマンドIDを取得します。 |
 | [EE\_GET\_COLOR](ee_get_color) | 指定する部分の文字色、背景色、スタイルを取得します。 |
 | [EE\_GET\_COLUMN](ee_get_column) | CSV モードで指定する列の文字列を取得します。 |
-| [EE\_GET\_CONFIGA](ee_get_configa) | 選択されている設定の名前をANSI文字列で取得します。 |
-| [EE\_GET\_CONFIGW](ee_get_configw) | 選択されている設定の名前をUnicode文字列で取得します。 |
+| [EE\_GET\_CONFIGA](ee_get_configa) | 選択されている構成の名前をANSI文字列で取得します。 |
+| [EE\_GET\_CONFIGW](ee_get_configw) | 選択されている構成の名前をUnicode文字列で取得します。 |
 | [EE\_GET\_DROPPED\_FILE](ee_get_dropped_file) | 最近ドロップされたファイルを取得します。 |
 | [EE\_GET\_FILTER](ee_get_filter) | 現在の文書にかけられているフィルターの文字列と設定を取得します。 |
 | [EE\_GET\_LINEA](ee_get_linea) | 指定する行のANSIテキストを取得します。 |
@@ -77,11 +77,11 @@
 | [EE\_INSERT\_STRINGW](ee_insert_stringw) | カーソル位置にUnicode文字列を挿入します。 |
 | [EE\_IS\_CHAR\_HALF\_OR\_FULL](ee_is_char_half_or_full) | 指定する文字が半角か全角かを調べます。 |
 | [EE\_JOIN](ee_join) | SQL においての JOIN 操作と同様な方法を使って、2個の CSV 文書を結合して新規文書を作成します。 |
-| [EE\_KEYBOARD\_PROP](ee_keyboard_prop) | 指定したコマンド ID と設定のキーボード プロパティを表示します。 |
+| [EE\_KEYBOARD\_PROP](ee_keyboard_prop) | 指定したコマンド ID と構成のキーボード プロパティを表示します。 |
 | [EE\_LINE\_FROM\_CHAR](ee_line_from_char) | 指定したシリアル位置の行番号を返します。 |
 | [EE\_LINE\_INDEX](ee_line_index) | 指定した行番号のシリアル位置を返します。 |
-| [EE\_LOAD\_CONFIGA](ee_load_configa) | ANSI文字列で指定する設定を読み直します。 |
-| [EE\_LOAD\_CONFIGW](ee_load_configw) | Unicode文字列で指定する設定を読み直します。 |
+| [EE\_LOAD\_CONFIGA](ee_load_configa) | ANSI文字列で指定する構成を読み直します。 |
+| [EE\_LOAD\_CONFIGW](ee_load_configw) | Unicode文字列で指定する構成を読み直します。 |
 | [EE\_LOAD\_FILEA](ee_load_filea) | 文書を指定するファイルから読みこんで表示します (ANSI)。 |
 | [EE\_LOAD\_FILEW](ee_load_filew) | 文書を指定するファイルから読みこんで表示します (Unicode)。 |
 | [EE\_LOGICAL\_TO\_SERIAL](ee_logical_to_serial) | 論理座標をシリアル位置に変換します。 |
@@ -113,8 +113,8 @@
 | [EE\_SET\_CARET\_POS](ee_set_caret_pos) | カーソル位置を移動し、選択範囲を伸縮することもできます。 |
 | [EE\_SET\_CELL](ee_set_cell) | CSV モードで指定するセルに文字列を設定します。 |
 | [EE\_SET\_COLUMN](ee_set_column) | CSV モードで指定する列に文字列を設定または挿入します。 |
-| [EE\_SET\_CONFIGA](ee_set_configa) | 選択されている設定の名前をANSI文字列で設定します。 |
-| [EE\_SET\_CONFIGW](ee_set_configw) | 選択されている設定の名前をUnicode文字列で設定します。 |
+| [EE\_SET\_CONFIGA](ee_set_configa) | 選択されている構成の名前をANSI文字列で設定します。 |
+| [EE\_SET\_CONFIGW](ee_set_configw) | 選択されている構成の名前をUnicode文字列で設定します。 |
 | [EE\_SET\_MODIFIED](ee_set_modified) | 文書が更新されているかどうかのフラグを設定します。 |
 | [EE\_SET\_MULTI\_SEL](ee_set_multi_sel) | 複数選択が利用可能な場合、指定する選択の情報を設定します。 |
 | [EE\_SET\_OUTLINE\_ARRAY](ee_set_outline_array) | 指定する複数行のアウトラインのレベルを設定します。 |

@@ -16,7 +16,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `plfi`
 
-[LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULLを指定すると、現在の設定のエンコードでファイルを挿入します。
+[LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULLを指定すると、現在の構成のエンコードでファイルを挿入します。
 
 `szFileName`
 

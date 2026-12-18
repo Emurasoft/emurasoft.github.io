@@ -1,6 +1,6 @@
 # Folder プロパティ (BackupProp オブジェクト)
 
-設定のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の
+構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の
 \[バックアップ フォルダー\] テキスト ボックスに相当します。
 
 ### \[JavaScript\]

@@ -20,7 +20,7 @@
 
 ## \[\[すべて自動検出\] オプションが設定されている時、uchardet を使用してファイル エンコードを検出する\] チェック ボックス
 
-設定のプロパティの [\[ファイル\] ページ](../../properties/file/index) で \[すべて自動検出\] オプションが設定されている場合、 [uchardet](https://github.com/BYVoid/uchardet) (Mozilla 文字セット検出のフォーク) を使用してファイル エンコードの自動検出を行います。
+構成のプロパティの [\[ファイル\] ページ](../../properties/file/index) で \[すべて自動検出\] オプションが設定されている場合、 [uchardet](https://github.com/BYVoid/uchardet) (Mozilla 文字セット検出のフォーク) を使用してファイル エンコードの自動検出を行います。
 
 ## \[US-ASCII をシステム既定エンコードで開く\] チェック ボックス
 

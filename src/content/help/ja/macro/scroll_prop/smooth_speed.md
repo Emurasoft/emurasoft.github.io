@@ -1,6 +1,6 @@
 # SmoothSpeed プロパティ (ScrollProp オブジェクト)
 
-設定のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[スムーズ スクロール\] スライダーに相当します。
+構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[スムーズ スクロール\] スライダーに相当します。
 
 ### \[JavaScript\]
 
