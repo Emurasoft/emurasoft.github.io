@@ -93,7 +93,7 @@ Windows と同じように、設定のプロパティの \[キーボード\] ペ
 [対応するタグへ](../../cmd/edit/next_tag) | ⌃. | ⌘. | Ctrl+.
 [選択範囲を対応するタグへ](../../cmd/edit/shift_next_tag) | ⌃⇧. | ⇧⌘. | Ctrl+Shift+.
 [最後のコマンドの繰り返し](../../cmd/edit/repeat_last_command) | ⇧⌘R | ⇧⌘G | CTRL+Shift+G
-[挿入/上書](../../cmd/insert/insert) | Insert | Insert | Insert
+[挿入/上書き](../../cmd/insert/insert) | Insert | Insert | Insert
 [現在の設定のプロパティ](../../cmd/tools/customize) | ⌥⌘, | ⌥↩, ⌥⌘, | Alt+Enter
 
 ### 挿入
