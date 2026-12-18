@@ -1,4 +1,4 @@
-# 檔案關聯組態命令
+# 關聯組態命令
 
 ## 摘要
 
@@ -6,7 +6,7 @@
 
 ## 說明
 
-顯示 [**檔案關聯組態** 對話方塊](../../dlg/configuration_associations/index)，讓您能選取與特定檔案類型相關聯的 EmEditor 組態。
+顯示 [**關聯組態** 對話方塊](../../dlg/configuration_associations/index)，讓您能選取與特定檔案類型相關聯的 EmEditor 組態。
 
 ## 運行方法
 

@@ -1,6 +1,6 @@
 # DBCharURL 屬性 (LinkProp 對象)
 
-與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **URI 以及電郵地址可以包括全形 Unicode 字元** 核取方塊相對應。
+與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **URI 和電子郵件地址可包含全形 Unicode 字元** 核取方塊相對應。
 
 ### \[JavaScript\]
 

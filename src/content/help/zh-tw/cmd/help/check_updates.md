@@ -2,7 +2,7 @@
 
 ## 摘要
 
-連結到 Emurasoft 伺服器以檢查 EmEditor 可用的更新版本。
+連線到 Emurasoft 伺服器以檢查 EmEditor 可用的更新版本。
 
 ## 說明
 

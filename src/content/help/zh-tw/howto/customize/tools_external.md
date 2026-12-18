@@ -8,7 +8,7 @@
 
 **參數**: "$(Path)"
 
-**初始目錄**: $(Dir)
+**初始資料夾**: $(Dir)
 
 **圖示檔案**: C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
 
@@ -20,7 +20,7 @@
 
 **參數**: $(Dir)
 
-**初始目錄**: $(Dir)
+**初始資料夾**: $(Dir)
 
 **圖示檔案**: %WinDir%\\explorer.exe
 
@@ -30,7 +30,7 @@
 
 **參數**: $(Dir)
 
-**初始目錄**: $(Dir)
+**初始資料夾**: $(Dir)
 
 **圖示檔案**: %WinDir%\\system32\\cmd.exe
 
@@ -40,7 +40,7 @@
 
 **參數**: /k "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat"&&cl $(Path)
 
-**初始目錄**: $(Dir)
+**初始資料夾**: $(Dir)
 
 **圖示檔案**: C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\devenv.exe
 
@@ -52,7 +52,7 @@
 
 **參數**:
 
-**初始目錄**: $(Dir)
+**初始資料夾**: $(Dir)
 
 **圖示檔案**:
 
@@ -64,11 +64,11 @@
 
 **參數**:
 
-**初始目錄**:
+**初始資料夾**:
 
 **圖示檔案**:
 
-你可以在**命令**、**參數**和**初始目錄**中使用以下預定義參數。
+你可以在**命令**、**參數**和**初始資料夾**中使用以下預定義參數。
 
 $(Path) 檔案的完整路徑名。
 

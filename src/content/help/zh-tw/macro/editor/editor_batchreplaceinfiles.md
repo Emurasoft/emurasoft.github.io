@@ -57,7 +57,7 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strF
 
 |     |     |
 | --- | --- |
-| eeExFindMulti | 執行 **多項取代全部**。如果未指定，則執行 **批次取代全部**。詳情請參閱 [**批次取代全部和多項取代全部之間的區別**](../../howto/search/batch_vs_bulk)。 |
+| eeExFindMulti | 執行 **多項全部取代**。如果未指定，則執行 **批次全部取代**。詳情請參閱 [**批次取代全部和多項取代全部之間的區別**](../../howto/search/batch_vs_bulk)。 |
 | eeExFindRegexBoost | 使用 Boost.Regex 作為規則運算式引擎。 |
 | eeExFindRegexOnigmo | 使用 Onigmo 作為規則運算式引擎，Ruby 語法。 |
 | eeExFindRegexOnigmoPerl | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |

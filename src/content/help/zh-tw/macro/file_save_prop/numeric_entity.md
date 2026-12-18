@@ -1,6 +1,6 @@
 # NumericEntity 屬性 (FileSaveProp 對象)
 
-與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **把 Unicode 儲存為 HTML/XML 字元參考** 核取方塊相對應。
+與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **將 Unicode 儲存為 HTML/XML 字元參照** 核取方塊相對應。
 
 ### \[JavaScript\]
 

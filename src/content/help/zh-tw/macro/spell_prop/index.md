@@ -5,7 +5,7 @@
 | 屬性 | 說明 |
 | --- | --- |
 | [`CamelCase`](camelcase) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **支援駝峰式命名法** 核取方塊相對應。 |
-| [`Comment`](comment) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **注釋** 核取方塊相對應。 |
+| [`Comment`](comment) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **註解** 核取方塊相對應。 |
 | [`DoubleQuotes`](doublequotes) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **雙引號中的字串** 核取方塊相對應。 |
 | [`Enabled`](enabled) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **進行拼字檢查** 核取方塊相對應。 |
 | [`Highlight`](highlight) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **亮顯文字** 核取方塊相對應。 |

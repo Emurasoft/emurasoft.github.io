@@ -1,4 +1,4 @@
-# 關於EmEditor 命令
+# 關於 EmEditor 命令
 
 ## 摘要
 

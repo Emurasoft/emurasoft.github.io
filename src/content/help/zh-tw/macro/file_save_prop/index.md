@@ -10,14 +10,14 @@
 | [`DeleteSpacesAtEnd`](delete_spaces_at_end) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **刪除行尾空格** 核取方塊相對應。 |
 | [`Encoding`](encoding) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **編碼** 下拉清單方塊相對應。 |
 | [`InsertReturns`](insert_returns) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **儲存時插入換行字元** 核取方塊相對應。 |
-| [`NamedEntity`](named_entity) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **使用具名實體參考** 核取方塊相對應。 |
+| [`NamedEntity`](named_entity) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **使用具名實體參照** 核取方塊相對應。 |
 | [`NameUntitled`](name_untitled) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **自動命名未命名的文件** 核取方塊相對應。 |
-| [`NumericEntity`](numeric_entity) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **把 Unicode 儲存為 HTML/XML 字元參考** 核取方塊相對應。 |
+| [`NumericEntity`](numeric_entity) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **將 Unicode 儲存為 HTML/XML 字元參照** 核取方塊相對應。 |
 | [`PromptRename`](prompt_rename) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **更名時在刪除舊檔前提示** 核取方塊相對應。 |
 | [`PromptUnicode`](prompt_unicode) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **當儲存 Unicode 為 ANSI 時提示** 核取方塊相對應。 |
 | [`ReturnMethod`](return_method) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **換行字元** 下拉清單方塊相對應。 |
-| [`TabsAsSpaces`](tabs_as_spaces) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **把定位儲存為空格** 核取方塊相對應。 |
-| [`UnicodeSignature`](unicode_signature) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **添加一個 Unicode 簽名(BOM)** 核取方塊相對應。 |
+| [`TabsAsSpaces`](tabs_as_spaces) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **將 Tab 儲存為空格** 核取方塊相對應。 |
+| [`UnicodeSignature`](unicode_signature) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **加上 Unicode 簽名(BOM)** 核取方塊相對應。 |
 
 ## 版本
 

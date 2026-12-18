@@ -45,7 +45,7 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 | eeExFindEOL | 規則運算式 ‘$’ 可符合選取部分的末尾。 |
 | eeExFindInsertColumn | 為擷取的欄建立一個新的 CSV 欄。必須在 nFlags 中指定 eeFindExtract。新欄將插入到原始欄的右側。 |
 | eeExFindLookaround | 只在選區內進行規則運算式搜尋時用環顧。 |
-| eeExFindMulti | 執行 **多項取代全部**。如果未指定，則執行 **批次取代全部**。詳情請參閱 [**批次和多項之間的區別**](../../howto/search/batch_vs_bulk)。 |
+| eeExFindMulti | 執行 **多項全部取代**。如果未指定，則執行 **批次全部取代**。詳情請參閱 [**批次和多項之間的區別**](../../howto/search/batch_vs_bulk)。 |
 | eeExFindRegexBoost | 把 Boost.Regex 作為規則運算式引擎。 |
 | eeExFindRegexOnigmo | 把 Onigmo 作為規則運算式引擎，Ruby 語法。 |
 | eeExFindRegexOnigmoPerl | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |

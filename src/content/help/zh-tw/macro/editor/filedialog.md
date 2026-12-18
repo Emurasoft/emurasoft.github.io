@@ -33,7 +33,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 | --- | --- |
 | eeFileDialogCreatePrompt | 如果使用者指定一個不存在的檔案，這個旗標會彈出一個對話方塊詢問使用者是否允許建立該檔案。 |
 | eeFileDialogDontAddToRecent | 防止系統添加一個連結到檔案系統目錄上被選取的檔案中，該檔案系統目錄包含使用者最近使用的文檔。 |
-| eeFileDialogFileMustExist | 指定使用者只能輸入已存在檔案的檔案名在 **檔案名** 輸入欄位。如果指定了該旗標而使用者輸入了一個無效的名稱，對話方塊會顯示一條警告消息。如果指定了該旗標，eeFileDialogPathMustExist 也會被用到。 |
+| eeFileDialogFileMustExist | 指定使用者只能輸入已存在檔案的檔案名在 **檔案名稱** 輸入欄位。如果指定了該旗標而使用者輸入了一個無效的名稱，對話方塊會顯示一條警告消息。如果指定了該旗標，eeFileDialogPathMustExist 也會被用到。 |
 | eeFileDialogNoChangeDir | 把目前目錄還原到它初始值如果使用者在搜尋檔案時更改了該目錄。 |
 | eeFileDialogNoDereferenceLinks | 引導對話方塊返回所選擇的捷徑 (.LNK) 檔案的路徑和檔案名。若不指定任何值，則對話方塊返回由該捷徑引用的檔案的路徑和檔案名。 |
 | eeFileDialogNoNetworkButton | 隱藏並停用 **網路** 按鈕。 |

@@ -6,7 +6,7 @@
 | --- | --- |
 | [`AllowControlCharacter`](allow_control_character) | 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **允許插入控制字元** 核取方塊相對應。 |
 | [`LineColumnMode`](line_column_mode) | 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **行和欄顯示為** 下拉清單方塊相對應。 |
-| [`LineNumbersZeroBase`](line_numbers_zero_base) | 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **顯示基底為0的行/欄號** 核取方塊相對應。 |
+| [`LineNumbersZeroBase`](line_numbers_zero_base) | 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **顯示從 0 開始的行/欄號** 核取方塊相對應。 |
 | [`MarginNormal`](margin_normal) | 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **標準行邊界** 文字方塊相對應。 |
 | [`MarginQuote`](margin_quote) | 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **引用行邊界** 文字方塊相對應。 |
 | [`NoSpaceEdge`](no_space_edge) | 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **視窗左邊緣不顯示空白** 核取方塊相對應。 |

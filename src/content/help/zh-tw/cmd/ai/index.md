@@ -7,8 +7,8 @@
 | **[AI 助理屬性](property_ai_assist)** | 目前的組態的 AI 助理屬性。 |
 | **[自訂 AI 提示](customize_ai_list)** | 開啟自訂對話方塊中的 AI 提示頁面。 |
 | **[自訂 AI 選項](customize_ai)** | 開啟自訂對話方塊中的 AI 選項頁面。 |
-| **[新提示](new_prompt)** | 輸入一個新提示來詢問 AI。 |
-| **[AI 提示](ai_item1)** | 詢問指定的 AI 提示(多個項目)。 |
+| **[新提示](new_prompt)** | 建立一個新提示來詢問 AI。 |
+| **[AI 提示](ai_item1)** | 執行指定的 AI 提示(多個項目)。 |
 
 ```{toctree}
 :hidden:

@@ -40,7 +40,7 @@
 
 ## 「關聯」按鈕
 
-點擊該按鈕前往 [**檔案關聯組態** 對話方塊](../configuration_associations/index)。
+點擊該按鈕前往 [**關聯組態** 對話方塊](../configuration_associations/index)。
 
 ## 「全部重設」按鈕
 
@@ -50,7 +50,7 @@
 
 [**新增**對話方塊](new_config/index) (選擇 **「新增」** 按鈕)
 
-[**檔案關聯組態**對話方塊](../configuration_associations/index) (選擇 **「關聯」** 按鈕)
+[**關聯組態**對話方塊](../configuration_associations/index) (選擇 **「關聯」** 按鈕)
 
 ```{toctree}
 :maxdepth: 1
