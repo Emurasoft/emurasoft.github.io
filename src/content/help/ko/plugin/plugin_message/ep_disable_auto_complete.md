@@ -1,6 +1,6 @@
 # EP\_DISABLE\_AUTO\_COMPLETE
 
-괄호/따옴표 자동 완성 기능을 사용하지 않도록 할지 여부를 조회합니다. 이 기능은 구성 속성의 [**강조 표시 (2)** 페이지](../../dlg/properties/highlight2/index)에 있는 **자동 완성 괄호/따옴표** 체크 박스로 정의됩니다.
+괄호/따옴표 자동 완성 기능을 사용하지 않도록 할지 여부를 조회합니다. 이 기능은 구성 속성의 [**강조 표시 (2)** 페이지](../../dlg/properties/highlight2/index)에 있는 **괄호/따옴표 자동 완성** 체크 박스로 정의됩니다.
 
 ```
 EP_DISABLE_AUTO_COMPLETE

@@ -1,6 +1,6 @@
 # MarginQuote 속성 (GeneralProp 개체)
 
-구성 속성의 [**일반** 페이지](../../dlg/properties/general/index)에 있는 **따옴표 붙은 줄여백** 텍스트 상자에 해당합니다.
+구성 속성의 [**일반** 페이지](../../dlg/properties/general/index)에 있는 **따옴표 붙은 줄 여백** 텍스트 상자에 해당합니다.
 
 ### \[JavaScript\]
 

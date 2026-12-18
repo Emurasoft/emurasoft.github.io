@@ -40,4 +40,4 @@ document.selection.ChangeWidth eeWidthFullWidth Or eeWidthAllTypes
 
 ## 참고
 
-이 명령은 [**반각/전각 변환** 대화 상자](../../dlg/convert/index)에서 **기본값으로 옵션 설정** 버튼으로 저장한 옵션도 적용합니다. 위의 매크로는 전달한 플래그만 적용합니다. 해당 옵션을 적용하려면 `eeWidthJapaneseYen`, `eeWidthKoreanWon`, `eeWidthRightSingleQuotation` 또는 `eeWidthRightDoubleQuotation`을 추가하십시오.
+이 명령은 [**반각/전각 변환** 대화 상자](../../dlg/convert/index)에서 **옵션을 기본값으로 설정** 버튼으로 저장한 옵션도 적용합니다. 위의 매크로는 전달한 플래그만 적용합니다. 해당 옵션을 적용하려면 `eeWidthJapaneseYen`, `eeWidthKoreanWon`, `eeWidthRightSingleQuotation` 또는 `eeWidthRightDoubleQuotation`을 추가하십시오.

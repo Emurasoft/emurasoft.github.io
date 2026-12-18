@@ -1,6 +1,6 @@
 # EnableTitle 속성 (Csv 개체)
 
-사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **도구모음 단추 제목** 체크 박스에 해당합니다.
+사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **도구 모음 단추 제목** 체크 박스에 해당합니다.
 
 ### \[JavaScript\]
 

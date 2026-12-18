@@ -1,6 +1,6 @@
 # DrawSeparatingLines 속성 (PrintProp 개체)
 
-구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **구분 선 그리기** 체크 박스에 해당합니다.
+구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **구분선 그리기** 체크 박스에 해당합니다.
 
 ### \[JavaScript\]
 

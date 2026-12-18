@@ -25,7 +25,7 @@ object.WrapMode = nMode
 |  |  |
 | --- | --- |
 | eeWrapNone | 줄을 바꾸지 않습니다. |
-| eeWrapByChar | 지정된 문자 길이(바이트 단위)로 줄을 바꿉니다. 문자 길이는 [**일반 줄 여백** 텍스트 상자](../../dlg/properties/general/index) 또는 [**따옴표 붙은 줄여백** 텍스트 상자](../../dlg/properties/general/index)에서 지정할 수 있습니다. |
+| eeWrapByChar | 지정된 문자 길이(바이트 단위)로 줄을 바꿉니다. 문자 길이는 [**일반 줄 여백** 텍스트 상자](../../dlg/properties/general/index) 또는 [**따옴표 붙은 줄 여백** 텍스트 상자](../../dlg/properties/general/index)에서 지정할 수 있습니다. |
 | eeWrapByWindow | 창 너비에 따라 줄을 바꿉니다. 창 크기가 바뀌면 줄 바꿈 위치도 바뀝니다. |
 | eeWrapByPage | 인쇄된 페이지 너비에 따라 줄을 바꿉니다. |
 

@@ -4,7 +4,7 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`CheckFileChanged`](check_file_changed) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **기타 프로그램에 의하여 변경됨** 드롭다운 목록 상자에 해당합니다. |
+| [`CheckFileChanged`](check_file_changed) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **다른 프로그램에 의해 변경됨** 드롭다운 목록 상자에 해당합니다. |
 | [`DetectAll`](detect_all) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **모두 감지** 체크 박스에 해당합니다. |
 | [`DetectCharset`](detect_charset) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **HTML/XML 문자 집합 감지** 체크 박스에 해당합니다. |
 | [`DetectCSV`](detect_csv) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **감지할 CSV 파일** 목록 상자의 첫 번째 CSV 형식에 해당합니다. |

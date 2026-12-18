@@ -2,7 +2,7 @@
 
 ## 요약
 
-Emurasoft 서버에 접속하여 이용가능한 EmEditor 최신 버전을 확인합니다.
+Emurasoft 서버에 연결하여 EmEditor의 새 버전을 확인합니다.
 
 ## 설명
 

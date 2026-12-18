@@ -1,6 +1,6 @@
 # WrapPage 속성 (PrintProp 개체)
 
-구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **인쇄 시 페이지에 따라 줄 바꾸기** 체크 박스에 해당합니다.
+구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **인쇄 시 페이지 기준 줄 바꿈** 체크 박스에 해당합니다.
 
 ### \[JavaScript\]
 

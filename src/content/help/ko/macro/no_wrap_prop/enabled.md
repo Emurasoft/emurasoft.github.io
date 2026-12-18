@@ -1,6 +1,6 @@
 # Enabled 속성 (NoWrapProp 개체)
 
-구성 속성의 [**줄 바꾸기 없음** 페이지](../../dlg/properties/no_wrap/index)에 있는 **줄 바꾸기 없는 단어 활성화** 체크 박스에 해당합니다.
+구성 속성의 [**줄 바꿈 없음** 페이지](../../dlg/properties/no_wrap/index)에 있는 **줄 바꿈 없는 단어 활성화** 체크 박스에 해당합니다.
 
 ### \[JavaScript\]
 

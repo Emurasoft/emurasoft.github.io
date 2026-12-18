@@ -1,6 +1,6 @@
 # LineSpace 속성 (DisplayProp 개체)
 
-구성 속성의 [**디스플레이** 페이지](../../dlg/properties/display/index)에 있는 **줄 공백** 텍스트 상자에 해당합니다.
+구성 속성의 [**디스플레이** 페이지](../../dlg/properties/display/index)에 있는 **줄 간격** 텍스트 상자에 해당합니다.
 
 ### \[JavaScript\]
 

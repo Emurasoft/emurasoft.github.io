@@ -42,7 +42,7 @@
 
 차이 파일은 파일에 대한 편집 내용과 줄의 위치를 저장하므로, 다음에 매우 큰 파일을 열 때 줄을 다시 찾지 않고 즉시 열 수 있습니다. 차이 파일은 원본 파일 옆이 아니라 EmEditor 로컬 응용 프로그램 데이터 폴더의 **FastView** 폴더에 저장됩니다.
 
-- **대용량 파일의 줄의 위치를 저장하여 다음에 바로 열 수 있도록 하기** 옵션이 켜져 있으면(기본값), 최소 파일 크기보다 큰 파일의 줄 위치는 찾은 후 한 번, 그리고 파일을 저장할 때 다시 저장됩니다.
+- **다음에 바로 열 수 있도록 대용량 파일의 줄 위치 저장** 옵션이 켜져 있으면(기본값), 최소 파일 크기보다 큰 파일의 줄 위치는 찾은 후 한 번, 그리고 파일을 저장할 때 다시 저장됩니다.
 - EmEditor 밖에서 파일 이름을 바꾸거나 파일을 이동해도 차이 파일은 계속 해당 파일에 적용됩니다.
 - 차이 파일을 저장한 후 파일이 변경되었거나, 파일을 다른 인코딩으로 열었거나, 따옴표로 묶인 셀 안의 개행 문자를 허용하는 CSV 설정이 다른 경우에는 차이 파일을 적용할 수 없습니다.
 - 줄 위치만 포함된 차이 파일은 해당 파일의 크기가 변경되거나 파일이 30일 넘게 없으면 자동으로 삭제됩니다. 이러한 차이 파일은 최신 100개만 보관됩니다. 편집 내용이 포함된 차이 파일은 자동으로 삭제되지 않습니다.
@@ -57,16 +57,16 @@
 
 다음 기능은 빠른 보기 모드에서 사용할 수 없습니다. 이러한 기능을 사용하려면 일반 모드로 전환하십시오.
 
-- **파일** 메뉴: [**검증**](../../cmd/file/file_verify), [**인쇄**](../../cmd/file/file_print), [**지금 인쇄**](../../cmd/file/file_print_direct), [**인쇄 미리보기**](../../cmd/file/print_preview).
+- **파일** 메뉴: [**검증**](../../cmd/file/file_verify), [**인쇄**](../../cmd/file/file_print), [**지금 인쇄**](../../cmd/file/file_print_direct), [**인쇄 미리 보기**](../../cmd/file/print_preview).
 - **편집** 메뉴: **Markdown/HTML** 하위 메뉴([**Markdown 디자인 보기**](../../cmd/edit/markdown_view) 포함), [**맞춤법**](../../cmd/edit/spell_toggle), [**구문 검사**](../../cmd/edit/csv_validate).
-- **삽입** 메뉴: [**자동채우기/자동반복**](../../cmd/insert/auto_fill).
+- **삽입** 메뉴: [**자동 채우기/자동 반복**](../../cmd/insert/auto_fill).
 - **변환** 메뉴: [**개행 문자 제거**](../../cmd/convert/delete_cr_wrap), [**줄 합치기**](../../cmd/convert/join_lines), **선택 영역 인코드/디코드**의 Base64, Markdown, HTML 변환.
 - **책갈피** 메뉴: [**책갈피 반전**](../../cmd/bookmarks/bookmark_invert), [**책갈피된 줄 선택하기**](../../cmd/bookmarks/bookmark_select).
-- **검색** 메뉴: [**대응태그 찾기**](../../cmd/edit/next_tag), [**현재 태그 선택**](../../cmd/edit/shift_next_tag), [**다음/이전 경고 문자/유니코드 찾기**](../../cmd/search/find_next_unicode), [**유니코드 강조 표시 삭제**](../../cmd/search/erase_unicode_hilite).
+- **검색** 메뉴: [**일치 태그 찾기**](../../cmd/edit/next_tag), [**현재 태그 선택**](../../cmd/edit/shift_next_tag), [**다음/이전 경고 문자/유니코드 찾기**](../../cmd/search/find_next_unicode), [**유니코드 강조 표시 삭제**](../../cmd/search/erase_unicode_hilite).
 - **찾기** 대화 상자 및 **찾기** 도구 모음: **증분 검색**. **그룹 내 모든 열린 문서 검색**을 사용하면 **모두 선택**과 **추출**은 활성 문서를 제외한 빠른 보기 문서를 건너뜁니다. (**다음 찾기**, **카운트**, **책갈피**는 모든 문서를 검색합니다.)
 - **필터** 도구 모음: **증분 검색**, **여러 줄 변경 차단**.
 - **보기** 메뉴: **줄 바꿈** 명령, [**구문 검사기**](../../cmd/view/toggle_validation_bar), [**윤곽 모음**](../../cmd/view/outline_bar) 및 [**윤곽 가이드**](../../cmd/view/outline_guide), **탭/들여쓰기** 옵션, [**태그 링크**](../../cmd/view/tag_links), [**저장된 줄에 대한 표식 지우기**](../../cmd/view/clear_saved_markers), [**미니맵**](../../cmd/window/minimap_toggle).
-- **CSV** 메뉴: [**고정 너비 열로 변환**](../../cmd/csv/convert_to_fixed_width), [**빠른 채우기**](../../cmd/csv/flash_fill), [**행/열 바꾸기**](../../cmd/csv/transpose), [**피벗 테이블**](../../cmd/csv/pivot_table), [**피벗 해제**](../../cmd/csv/unpivot), **구분기호** 하위 메뉴, **CSV 변환기** 바의 **변환**, [**구분 기호 자동 추가**](../../cmd/csv/auto_add_separators), **맞지 않는 부분 자르기**.
+- **CSV** 메뉴: [**고정 너비 열로 변환**](../../cmd/csv/convert_to_fixed_width), [**빠른 채우기**](../../cmd/csv/flash_fill), [**행/열 바꾸기**](../../cmd/csv/transpose), [**피벗 테이블**](../../cmd/csv/pivot_table), [**피벗 해제**](../../cmd/csv/unpivot), **구분 기호** 하위 메뉴, **CSV 변환기** 바의 **변환**, [**구분 기호 자동 추가**](../../cmd/csv/auto_add_separators), **맞지 않는 부분 자르기**.
 - 매크로: **Document** 개체의 **AutoFill**, **ConvertCsv**, **PivotTable**, **Unpivot** 메서드는 실패합니다. {{pro}}
 
 ## 참조

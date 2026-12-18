@@ -6,12 +6,12 @@
 | --- | --- |
 | [`Case`](case) | 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **대/소문자 구분** 체크 박스에 해당합니다. |
 | [`Color`](color) | 개체의 색을 지정합니다. |
-| [`InsideTag`](inside_tag) | 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **내부 태그 만** 체크 박스에 해당합니다. |
+| [`InsideTag`](inside_tag) | 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **태그 내부만** 체크 박스에 해당합니다. |
 | [`Name`](name) | 개체의 이름을 지정합니다. |
 | [`RegExp`](reg_exp) | 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **정규식** 체크 박스에 해당합니다. |
 | [`RightAll`](right_all) | 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **오른쪽 모두 강조 표시** 체크 박스에 해당합니다. |
 | [`RightSide`](right_side) | 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **오른쪽 강조 표시** 체크 박스에 해당합니다. |
-| [`Word`](word) | 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **전체 단어 만** 체크 박스에 해당합니다. |
+| [`Word`](word) | 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **전체 단어만** 체크 박스에 해당합니다. |
 
 ## 버전
 

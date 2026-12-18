@@ -1,6 +1,6 @@
 # KinsokuEnd 속성 (WrapProp 개체)
 
-구성 속성의 [**줄 바꿈** 페이지](../../dlg/properties/wrap/index)에 있는 **줄 끝 점에서 불가능** 텍스트 상자에 해당합니다.
+구성 속성의 [**줄 바꿈** 페이지](../../dlg/properties/wrap/index)에 있는 **줄 끝에 허용 안 함** 텍스트 상자에 해당합니다.
 
 ### \[JavaScript\]
 

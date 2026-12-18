@@ -1,6 +1,6 @@
 # InsideTag 속성 (HighlightItem 개체)
 
-구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **내부 태그 만** 체크 박스에 해당합니다.
+구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **태그 내부만** 체크 박스에 해당합니다.
 
 ### \[JavaScript\]
 

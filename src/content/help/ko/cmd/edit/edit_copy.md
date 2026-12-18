@@ -14,7 +14,7 @@
 - [모든 명령](../tools/all_commands): **편집** \> **복사** \> **복사**
 - 도구 모음: ![복사 버튼](../../images/copy.webp)
 - 상태 표시줄: 없음
-- 기본 바로 가기 키: CTRL+C or CTRL+INSERT
+- 기본 바로 가기 키: CTRL+C 또는 CTRL+INSERT
 - 기본 바로 가기 키 (Mac): ⌘C
 
 ## 플러그인 명령 ID

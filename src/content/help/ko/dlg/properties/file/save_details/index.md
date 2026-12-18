@@ -60,7 +60,7 @@
 
 ## 줄 바꿈 문자 드롭다운 목록 상자
 
-줄 바꿈을 저장하는 방법을 지정합니다. **변경 없음**은 줄 바꿈 형식을 바꾸지 않습니다. **CR+LF** (Windows)는 모든 줄 바꿈을 CR과 LF 쌍으로 바꿉니다. **CR 만** (Macintosh)은 모든 줄 바꿈을 CR로 바꿉니다. **LF 만** (UNIX)은 줄 바꿈을 LF로 바꿉니다. 일반적으로 Windows는 모든 줄 바꿈에 CR+LF를 사용하고, Classic Mac OS는 CR만, UNIX, Linux, macOS는 LF만 사용합니다.
+줄 바꿈을 저장하는 방법을 지정합니다. **변경 없음**은 줄 바꿈 형식을 바꾸지 않습니다. **CR+LF** (Windows)는 모든 줄 바꿈을 CR과 LF 쌍으로 바꿉니다. **CR만** (Macintosh)은 모든 줄 바꿈을 CR로 바꿉니다. **LF만** (UNIX)은 줄 바꿈을 LF로 바꿉니다. 일반적으로 Windows는 모든 줄 바꿈에 CR+LF를 사용하고, Classic Mac OS는 CR만, UNIX, Linux, macOS는 LF만 사용합니다.
 
 ## 초기화 버튼
 

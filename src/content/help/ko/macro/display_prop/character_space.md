@@ -1,6 +1,6 @@
 # CharacterSpace 속성 (DisplayProp 개체)
 
-구성 속성의 [**디스플레이** 페이지](../../dlg/properties/display/index)에 있는 **문자 공백** 텍스트 상자에 해당합니다.
+구성 속성의 [**디스플레이** 페이지](../../dlg/properties/display/index)에 있는 **문자 간격** 텍스트 상자에 해당합니다.
 
 ### \[JavaScript\]
 

@@ -10,10 +10,10 @@
 | [`EndOfStatement`](end_of_statement) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **구문의 끝** 텍스트 상자에 해당합니다. |
 | [`IgnoreAfter`](ignore_after) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **(정규식) 다음 무시** 텍스트 상자에 해당합니다. |
 | [`IndentColumns`](indent_columns) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **들여쓰기 열** 텍스트 상자에 해당합니다. |
-| [`InsertSpaces`](insert_spaces) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **탭을 위한 공백 삽입** 체크 박스에 해당합니다. |
+| [`InsertSpaces`](insert_spaces) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **탭 대신 공백 삽입** 체크 박스에 해당합니다. |
 | [`RegExp`](reg_exp) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **정규식 사용** 체크 박스에 해당합니다. |
 | [`TabColumns`](tab_columns) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **탭 열** 텍스트 상자에 해당합니다. |
-| [`WrapIndent`](wrap_indent) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **줄 바꿔서 들여쓰기** 체크 박스에 해당합니다. |
+| [`WrapIndent`](wrap_indent) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **줄 바꿈 들여쓰기** 체크 박스에 해당합니다. |
 
 ## 버전
 

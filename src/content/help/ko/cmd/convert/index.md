@@ -22,8 +22,8 @@
 | **[빈 줄 제거](../convert/remove_empty_lines)** | 선택 영역 또는 전체 문서에서 빈 줄을 제거합니다. |
 | **[빈 열 제거](../convert/remove_empty_columns)** | CSV 문서에서 빈 열을 제거합니다. |
 | **[다시 변환](../convert/reconvert)** | 재변환을 지원하는 IME를 사용하여 선택 영역을 다시 변환합니다. |
-| **[문서 서식 지정](format_document)** | 언어 서버 프로토콜을 사용하여 전체 문서의 서식을 지정합니다. |
-| **[선택 영역 서식](format_selection)** | 언어 서버 프로토콜을 사용하여 선택한 항목의 서식을 지정합니다. |
+| **[문서 서식](format_document)** | 언어 서버 프로토콜을 사용하여 전체 문서의 서식을 지정합니다. |
+| **[선택 영역 서식 명령 {{win}}](format_selection)** | 언어 서버 프로토콜을 사용하여 선택 영역의 서식을 지정합니다. |
 | **[HTML/XML 문자 참조를 유니코드로](../convert/decode_html_char_ref)** | HTML/XML 문자 참조에서 선택된 텍스트를 디코딩합니다. |
 | **[유니코드를 HTML/XML 숫자 참조로](../convert/encode_html_char_ref)** | 선택한 텍스트를 HTML/XML 숫자 문자 참조로 인코딩합니다. |
 | **[유니코드를 HTML 문자 항목 참조로](../convert/encode_html_char_entity_ref)** | 선택한 텍스트를 HTML 문자 엔터티 참조로 인코딩합니다. |

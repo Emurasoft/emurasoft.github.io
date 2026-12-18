@@ -1,4 +1,4 @@
-# Japanese Shift JIS로 다시 로드 명령
+# 일본어 Shift JIS로 다시 로드 명령
 
 ## 요약
 

@@ -14,7 +14,7 @@
 - [모든 명령](../tools/all_commands): **편집** \> **실행 취소** \> **실행 취소**
 - 도구 모음: ![실행 취소 버튼](../../images/editundo.webp)
 - 상태 표시줄: 없음
-- 기본 바로 가기 키: CTRL+Z or ALT+BACKSPACE
+- 기본 바로 가기 키: CTRL+Z 또는 ALT+BACKSPACE
 - 기본 바로 가기 키 (Mac): ⌘Z
 
 ## 플러그인 명령 ID

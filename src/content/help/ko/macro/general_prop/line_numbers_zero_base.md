@@ -1,6 +1,6 @@
 # LineNumbersZeroBase 속성 (GeneralProp 개체)
 
-구성 속성의 [**일반** 페이지](../../dlg/properties/general/index)에 있는 **줄/열 숫자에 0부터 시작 번호 표시하기** 체크 박스에 해당합니다.
+구성 속성의 [**일반** 페이지](../../dlg/properties/general/index)에 있는 **0부터 시작하는 줄/열 번호 표시** 체크 박스에 해당합니다.
 
 ### \[JavaScript\]
 
