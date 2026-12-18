@@ -12,7 +12,7 @@
 | [`filters`](filters) | 检索 Filters 集合。 |
 | [`FullName`](editor_fullname) | 检索 EmEditor 可执行文件 (emeditor.exe) 的完整规格，包括路径。 |
 | [`FuzzyOptions`](fuzzy_options) | 检索 FuzzyOptions 对象。 |
-| [`LangID`](langid) | 检索当前选取的语言 ID。 |
+| [`LangID`](langid) | 检索当前所选的语言 ID。 |
 | [`regex`](regex) | 检索 Regex 对象。 |
 | [`RegisteredName`](registeredname) | 检索注册名。 |
 | [`Version`](editor_version) | 检索表示当前 EmEditor 版本的字符串。 |

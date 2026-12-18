@@ -1,6 +1,6 @@
 # EE\_GET\_CONFIGW
 
-检索所选取的配置名称为 Unicode 字符串。你能明确地发送该消息或用 [Editor\_DocGetConfigW](../macro/editor_docgetconfigw) 内联函数或
+检索所所选的配置名称为 Unicode 字符串。你能明确地发送该消息或用 [Editor\_DocGetConfigW](../macro/editor_docgetconfigw) 内联函数或
 [Editor\_GetConfigW](../macro/editor_getconfigw)
 内联函数。
 

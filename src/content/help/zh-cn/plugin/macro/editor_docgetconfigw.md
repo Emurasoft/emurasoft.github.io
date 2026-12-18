@@ -1,6 +1,6 @@
 # Editor\_DocGetConfigW
 
-为指定的文档检索选取的配置名称并把它作为一个 Unicode 字符串。你能直接用该内联函数或明确地发送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 消息。
+为指定的文档检索所选的配置名称并把它作为一个 Unicode 字符串。你能直接用该内联函数或明确地发送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 消息。
 
 ```cpp
 void Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );

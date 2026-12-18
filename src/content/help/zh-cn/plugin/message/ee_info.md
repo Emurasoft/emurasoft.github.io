@@ -68,7 +68,7 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_CURRENT\_FOLDER | 检索当前运作的文件夹。 | (LPWSTR)szDir<br> 指定要检索字符串的缓冲区。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | 不使用。 |
 | EI\_IS\_LARGE\_DOC | 检索标志来指出文档是否很大。 | 不使用。 | (BOOL)bLarge<br> 返回 TRUE 如果文档很大。否则的话，返回 FALSE。 |
 | EI\_USE\_INI | 检索是否用 INI 文件，而不是注册表。 | 不使用。 | (BOOL)bIni<br> 返回 TRUE 如果用 INI 文件，或 FALSE 如果用注册表。 |
-| EI\_GET\_LANGUAGE | 检索当前为用户界面选取的语言。 | (LPWSTR)szFolder<br> 指定要检索字符串的缓冲区。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | (UINT)nLangID<br> 返回当前被选取的语言 ID。 |
+| EI\_GET\_LANGUAGE | 检索当前为用户界面所选的语言。 | (LPWSTR)szFolder<br> 指定要检索字符串的缓冲区。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | (UINT)nLangID<br> 返回当前所选的语言 ID。 |
 | EI\_COMBINE\_HISTORY | 指定是否要合并上一变更与下一变更，让它们一起作为一个撤消记录。 | (BOOL)bCombine<br> 合并的话，返回 TRUE。 | 不使用。 |
 | EI\_GET\_BAR\_TEXT\_COLOR | 检索自定义分栏的文本颜色。 | 不使用。 | (COLORREF)clrText<br> 返回文本颜色的 RGB 值。 |
 | EI\_GET\_BAR\_BACK\_COLOR | 检索自定义分栏的背景颜色。 | 不使用。 | (COLORREF)clrBack<br> 返回背景颜色的 RGB 值。 |
@@ -89,7 +89,7 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_NARROWING\_BOTTOM | 设置仅编辑选定区域的末行（y 坐标）。-1 表示未设置仅编辑选定区域。 | (int)nNarrowingBottom | 不使用。 |
 | EI\_SET\_HILITE\_FILTER | 使用上次使用的查找信息设置筛选。仅允许使用激活的文档。 | 不使用。 | 不使用。 |
 | EI\_GET\_CSV | 检索当前 CSV 模式的索引，如果不是 CSV 模式，则返回 -1。 | 不使用。 | (int)iCSV |
-| EI\_GET\_PRINT\_PAGES | 检索当前指定打印的页数。仅允许激活的文档。 | (BOOL)bSelOnly<br>指定是否仅计算选取区域的页数。 | (int)nPages |
+| EI\_GET\_PRINT\_PAGES | 检索当前指定打印的页数。仅允许激活的文档。 | (BOOL)bSelOnly<br>指定是否仅计算选区的页数。 | (int)nPages |
 | EI\_GET\_COMBINE\_HISTORY | 检索能显示是否要在撤消记录中把下个变更与上一个变更合并为一个的标志。 | 不使用。 | (BOOL)bCombine |
 | EI\_GET\_CELL\_MODE | 检索标志，显示选择模式是否是单元格选择模式。 | 不使用。 | (BOOL)bCellMode |
 | EI\_SET\_CELL\_MODE | 设置标志，显示选择模式是否是单元格选择模式。 | (BOOL)bCellMode | 不使用。 |
@@ -127,7 +127,7 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_SYNC | 检索同步文件夹的路径。 | (LPWSTR)szDir<br>指定用于检索字符串的缓冲区。缓冲区必须是 MAX\_PATH 字符长，包括终止的 NULL 字符。 | 返回 SYNC\_SETTINGS\_SEND，SYNC\_SETTINGS\_RECEIVE 和 SYNC\_VIA\_NETWORK\_FOLDER 的组合。在此计算机加入同步文件夹之前，不包括 SYNC\_SETTINGS\_SEND。如果未启用插件的同步，则返回 0。 |
 | EI\_GET\_SPLIT | 检索拆分状态。 | 不使用。 | 返回以下值之一：SPLIT\_NONE，SPLIT\_HORZ，SPLIT\_VERT，SPLIT\_BOTH，SPLIT\_2\_HORZ，或 SPLIT\_2\_VERT。 |
 | EI\_GET\_SUM | 检索所选内容中包含的数字的总和以及次数。 | (SUM\_INFO\*)pSumInfo<br>cbSize 成员必须设置为 sizeof(SUM\_INFO)。 | 如果 cbSize 有效并且存在活动视图，则返回 TRUE，否则返回 FALSE。如果无法计算总和，则其他成员不会更改。 |
-| EI\_GET\_CONFIG | 检索选取的配置名称。 | 指定指向缓冲区的指针以检索配置名称。缓冲区的长度必须为 MAX\_CONFIG\_NAME 指定的字符，包括终止 NULL 字符。 | 不使用。 |
+| EI\_GET\_CONFIG | 检索所选的配置名称。 | 指定指向缓冲区的指针以检索配置名称。缓冲区的长度必须为 MAX\_CONFIG\_NAME 指定的字符，包括终止 NULL 字符。 | 不使用。 |
 | EI\_SET\_CONFIG | 对指定配置的更改。 | 指定一个配置名称。 | (BOOL)bSuccess |
 | EI\_SAVE\_FILE | 保存一个文档。 | 指定完整的文件路径名称。 | (BOOL)bSuccess |
 | EI\_INDEX\_TO\_DOC\_REAL | 将文档索引转换为文档句柄。与 EI\_INDEX\_TO\_DOC 不同，此命令计算在拆分窗口中唯一的单个文档。 | 指定从零开始的文档索引。 | (HEEDOC)hDoc<br>返回文档的句柄。 |

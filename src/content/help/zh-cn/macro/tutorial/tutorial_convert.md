@@ -26,7 +26,7 @@ document.selection.CharRight True, 9
 document.selection.ChangeCase eeCaseUpperCase
 ```
 
-保存该宏并在一个新的 EmEditor 窗口中运行它。注意，所选取的文本的字符已被转换为大写:
+保存该宏并在一个新的 EmEditor 窗口中运行它。注意，所所选的文本的字符已被转换为大写:
 TEXT EDITor.
 [ChangeCase 方法](../selection/selection_changecase) 接受一个参数，这个参数指定
 字符是要被转换为大写还是小写。

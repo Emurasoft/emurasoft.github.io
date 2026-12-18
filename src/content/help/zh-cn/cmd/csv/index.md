@@ -32,21 +32,21 @@
 | **[CSV 转换器](../csv/csv_converter)** | 显示或隐藏 CSV 转换器。 |
 | **[调整分隔符位置 (整个文档)](../csv/adjust_column)** | 调整 CSV 文档中所有分隔符的位置。 |
 | **[调整分隔符位置 (仅可见行)](../csv/adjust_column_visible)** | 仅在 CSV 文档的可见行上调整分隔符位置。 |
-| **[隐藏列](../csv/hide_column)** | 隐藏选取的列或当前列。 |
+| **[隐藏列](../csv/hide_column)** | 隐藏所选的列或当前列。 |
 | **[取消隐藏列](../csv/unhide_column)** | 显示选取列之间的隐藏列。 |
 | **[重置列宽](../csv/reset_column_width)** | 重置 CSV 文档中所选列的宽度。 |
-| **[左对齐](../csv/align_left)** | 把选取的列或当前列中的文本向左对齐。 |
-| **[居中对齐](../csv/align_center)** | 把选取的列或当前列中的文本居中对齐。 |
-| **[右对齐](../csv/align_right)** | 把选取的列或当前列中的文本向右对齐。 |
+| **[左对齐](../csv/align_left)** | 把所选的列或当前列中的文本向左对齐。 |
+| **[居中对齐](../csv/align_center)** | 把所选的列或当前列中的文本居中对齐。 |
+| **[右对齐](../csv/align_right)** | 把所选的列或当前列中的文本向右对齐。 |
 | **[选择不包括标题的 CSV 列](../csv/select_column)** | 在 CSV 文档中用垂直选择模式选择当前列但不包括标题。 |
 | **[选择包括标题的 CSV 列](../csv/select_column_with_headings)** | 在 CSV 文档中用垂直选择模式选择当前列并包括标题。 |
 | **[在左边插入一列](../csv/insert_column)** | 在含有分隔值的文档中的当前列的左边插入新的一列。 |
 | **[在右边插入一列](../csv/insert_column_right)** | 在含有分隔值的文档中的当前列的右边插入新的一列。 |
 | **[添加列](../csv/add_column)** | 在含有分隔值的文档中的最后一列的右边添加新的一列。 |
-| **[重复列](../csv/duplicate_column)** | 重复 CSV 文档中选取的列。 |
-| **[移动/复制列](../csv/move_column)** | 将 CSV 文档中选取的列或当前列移动或复制到指定位置。 |
-| **[合并列](../csv/combine_columns)** | 合并 CSV 文档中选取的列。 |
-| **[拆分列](../csv/split_column)** | 拆分 CSV 文档中选取的列。 |
+| **[重复列](../csv/duplicate_column)** | 重复 CSV 文档中所选的列。 |
+| **[移动/复制列](../csv/move_column)** | 将 CSV 文档中所选的列或当前列移动或复制到指定位置。 |
+| **[合并列](../csv/combine_columns)** | 合并 CSV 文档中所选的列。 |
+| **[拆分列](../csv/split_column)** | 拆分 CSV 文档中所选的列。 |
 | **[使列数相同](../csv/make_columns_same)** | 使 CSV 文档中的列数相同。 |
 | **[删除不需要的引号](../csv/remove_unnecessary_quotes)** | 删除 CSV 文档中不需要的双引号。 |
 | **[在 CSV 中删除嵌入式换行符](../csv/remove_embedded_nl)** | 在 CSV 文档中删除嵌入式换行符。 |

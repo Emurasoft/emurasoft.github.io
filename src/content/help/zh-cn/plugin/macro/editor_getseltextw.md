@@ -1,6 +1,6 @@
 # Editor\_GetSelTextW
 
-检索被选取的 Unicode 文本。你能直接用该内联函数或明确地发送 [EE\_GET\_SEL\_TEXTW](../message/ee_get_sel_textw) 消息。
+检索所选的 Unicode 文本。你能直接用该内联函数或明确地发送 [EE\_GET\_SEL\_TEXTW](../message/ee_get_sel_textw) 消息。
 
 ```cpp
 UINT_PTR Editor_GetSelTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );

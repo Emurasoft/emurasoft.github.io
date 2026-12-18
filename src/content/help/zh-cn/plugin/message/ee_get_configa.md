@@ -1,6 +1,6 @@
 # EE\_GET\_CONFIGA
 
-检索所选取的配置名称为 ANSI 字符串。你能明确地发送该消息或用 [Editor\_DocGetConfigA](../macro/editor_docgetconfiga) 内联函数或
+检索所所选的配置名称为 ANSI 字符串。你能明确地发送该消息或用 [Editor\_DocGetConfigA](../macro/editor_docgetconfiga) 内联函数或
 [Editor\_GetConfigA](../macro/editor_getconfiga) 内联函数。
 
 ```cpp

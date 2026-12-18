@@ -6,7 +6,7 @@
 
 ## 说明
 
-打开当前选取的宏文件以便编辑。如果当前宏是用 [**开始/停止宏录制** 命令](quick_macro_record) 录制的临时宏，这个命令会打开转换为 JavaScript 或 VBScript 的已录制宏。
+打开当前所选的宏文件以便编辑。如果当前宏是用 [**开始/停止宏录制** 命令](quick_macro_record) 录制的临时宏，这个命令会打开转换为 JavaScript 或 VBScript 的已录制宏。
 
 ## 运行方法
 

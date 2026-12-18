@@ -30,7 +30,7 @@ typedef struct _ATTR_INFO {
 | 值 | 含义 |
 | --- | --- |
 | AI\_NEED\_CONFIG\_SCOPE | 需要配置名称（范围）在活动文档上的指定位置处。 |
-| AI\_NEED\_CONFIG\_DOC | 需要为活动文档选取的配置名称。 |
+| AI\_NEED\_CONFIG\_DOC | 需要为活动文档所选的配置名称。 |
 | AI\_NEED\_ATTR\_SUB | 需要指定位置处的属性 (nAttr)。 |
 | AI\_NEED\_ALL | 需要以上全部信息。 |
 
@@ -52,7 +52,7 @@ typedef struct _ATTR_INFO {
 
 `szConfigDoc`
 
-\[Out\] 该成员包含为活动文档选取的配置名称如果 nFlags 包含 AI\_NEED\_CONFIG\_DOC。
+\[Out\] 该成员包含为活动文档所选的配置名称如果 nFlags 包含 AI\_NEED\_CONFIG\_DOC。
 
 ## 版本
 

@@ -1,6 +1,6 @@
 # ChangeCase 方法 (Selection 对象)
 
-变更所选取的文本的大小写。
+变更所所选的文本的大小写。
 
 ### \[JavaScript\]
 

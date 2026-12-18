@@ -35,8 +35,8 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | 删除或把 CSV 文档中的重复行设为书签时，忽略所有空白单元格。当指定多个列时，指定列中的所有单元格必须为空以便忽略单元格。 |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | 在删除或设重复行为书签时，忽略空行。 |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | 删除或把全部的重复行设为书签。 |
-| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 当存在垂直选择或多重选择时，仅检查选取的字符串。在 plugin.h 中，此常量的名称拼写为 "DUPLIDATES"。 |
-| MANAGE\_DUPLICATES\_SELECTION\_ONLY | 仅检查选取的部分。 |
+| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 当存在垂直选择或多重选择时，仅检查所选的字符串。在 plugin.h 中，此常量的名称拼写为 "DUPLIDATES"。 |
+| MANAGE\_DUPLICATES\_SELECTION\_ONLY | 仅检查所选的部分。 |
 
 `nFound`
 

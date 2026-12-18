@@ -56,5 +56,5 @@ vbObjectError + 1, "Find Error", "Cannot find xx"
 | --- | --- |
 | eeFindRepeatNext | 从光标位置向下再次搜索你之前搜索过的字符串。等同于 F3。 |
 | eeFindRepeatPrevious | 从光标位置向上再次搜索你之前搜索过的字符串。等同于 Shift + F3。 |
-| eeFindRepeatNext + eeFindRepeatWord | 从光标位置向下搜索被选取的字符串或光标处的单词。等同于 CTRL + F3。 |
-| eeFindRepeatPrevious + eeFindRepeatWord | 从光标位置向上搜索被选取的字符串或光标处的单词。等同于 CTRL + SHIFT + F3。 |
+| eeFindRepeatNext + eeFindRepeatWord | 从光标位置向下搜索所选的字符串或光标处的单词。等同于 CTRL + F3。 |
+| eeFindRepeatPrevious + eeFindRepeatWord | 从光标位置向上搜索所选的字符串或光标处的单词。等同于 CTRL + SHIFT + F3。 |

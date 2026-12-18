@@ -24,12 +24,12 @@ document.selection.DeleteLeft 15
 保存该宏并在一个新的 EmEditor 窗口中运行它。注意，"text editor" 左边的 15 个字符（即，"(tab)EmEditor is a "）被删除了。EmEditor 会显示如下的文本:
 "EmEditor supports macros."
 "text editor."
-[DeleteLeft 方法](../selection/selection_deleteleft) 删除一个字符串左边的指定的字符数。如果被选取的是文本，那被选取的文本会被删除；与在键盘上按后退键有相同的功能。
+[DeleteLeft 方法](../selection/selection_deleteleft) 删除一个字符串左边的指定的字符数。如果所选的是文本，那所选的文本会被删除；与在键盘上按后退键有相同的功能。
 同样，下列方法也可以删除字符:
 |     |     |
 | --- | --- |
-|[Delete](../selection/selection_delete) | 删除被选取的文本。如果没有选取文本，它会删除一个字符串右边的指定的字符数。等同于 Delete 键。 |
-| [DeleteLeft](../selection/selection_deleteleft) | 删除被选取的文本。如果没有选取文本，它会删除一个字符串左边的指定的字符数。等同于后退键。 |
+|[Delete](../selection/selection_delete) | 删除所选的文本。如果没有选取文本，它会删除一个字符串右边的指定的字符数。等同于 Delete 键。 |
+| [DeleteLeft](../selection/selection_deleteleft) | 删除所选的文本。如果没有选取文本，它会删除一个字符串左边的指定的字符数。等同于后退键。 |
 
 你能通过合并方法来删除单词或行:
 

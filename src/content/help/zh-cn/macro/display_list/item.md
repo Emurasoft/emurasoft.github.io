@@ -114,8 +114,8 @@ Set item = list.Item( Index )
 | eeColorRgbColor | RGB 颜色 - rgb(255,0,128) |
 | eeColorLineNumberHovered | 行号 (悬停) |
 | eeColorRulerHovered | 标尺/列标题 (悬停) |
-| eeColorLineNumberSel | 行号 (选取的行) |
-| eeColorRulerSel | 标尺/列标题 (选取的列) |
+| eeColorLineNumberSel | 行号 (所选的行) |
+| eeColorRulerSel | 标尺/列标题 (所选的列) |
 | eeColorLineNumberCurr | 行号 (选区) |
 | eeColorRulerCurr | 标尺/列标题 (选区) |
 | eeColorOpenFilter | 开启筛选 |

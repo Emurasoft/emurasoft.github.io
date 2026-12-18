@@ -23,7 +23,7 @@
 | **[删除空列](../convert/remove_empty_columns)** | 删除 CSV 文档中的空列。 |
 | **[重新转换](../convert/reconvert)** | 使用可以进行重新转换的输入法进行重新转换。 |
 | **[格式化文档](format_document)** | 用语言服务器协议格式化整个文档。 |
-| **[格式化选区命令 {{win}}](format_selection)** | 用语言服务器协议格式化选取区域。 |
+| **[格式化选区命令 {{win}}](format_selection)** | 用语言服务器协议格式化选区。 |
 | **[将 HTML/XML 字符引用转换为 Unicode](../convert/decode_html_char_ref)** | 解码选中的 HTML/XML 字符引用文本。 |
 | **[将 Unicode 转换为 HTML/XML 数字字符引用](../convert/encode_html_char_ref)** | 将已选中的文本用 HTML/XML 数字字符引用编码。 |
 | **[将 Unicode 转换为 HTML 字符实体引用](../convert/encode_html_char_entity_ref)** | 将已选中的文本用 HTML 字符实体引用编码。 |
@@ -33,20 +33,20 @@
 | **[将 Unicode 转换为百分比编码 (当前编码)](../convert/encode_percent)** | 用当前编码对选中的文本进行百分比编码。 |
 | **[将百分比编码字符转换为 Unicode (UTF-8)](../convert/decode_percent_utf8)** | 用UTF-8编码把选中的百分比编码文本解码为 Unicode。 |
 | **[将 Unicode 转换为百分比编码 (UTF-8)](../convert/encode_percent_utf8)** | 用 UTF-8 编码对选中的文本进行百分比编码。 |
-| **[将 Base64 转换为纯文本 (当前编码)](../convert/decode_base64)** | 用当前编码把选取的 Base64 编码文本解码为纯文本。 |
-| **[将纯文本转换为 Base64 (当前编码)](../convert/encode_base64)** | 用当前编码将选取的纯文本编码为 Base64 编码。 |
-| **[将 Base64 转换为纯文本 (UTF-8)](../convert/decode_base64_utf8)** | 用 UTF-8 编码把选取的 Base64 编码文本解码为纯文本。 |
-| **[将纯文本转换为 Base64 (UTF-8)](../convert/encode_base64_utf8)** | 用 UTF-8 编码将选取的纯文本编码为 Base64 编码。 |
-| **[Base64 转换为二进制文件](../convert/decode_base64_binary)** | 把选取的 Base64 编码文本解码为一个二进制文件。 |
+| **[将 Base64 转换为纯文本 (当前编码)](../convert/decode_base64)** | 用当前编码把所选的 Base64 编码文本解码为纯文本。 |
+| **[将纯文本转换为 Base64 (当前编码)](../convert/encode_base64)** | 用当前编码将所选的纯文本编码为 Base64 编码。 |
+| **[将 Base64 转换为纯文本 (UTF-8)](../convert/decode_base64_utf8)** | 用 UTF-8 编码把所选的 Base64 编码文本解码为纯文本。 |
+| **[将纯文本转换为 Base64 (UTF-8)](../convert/encode_base64_utf8)** | 用 UTF-8 编码将所选的纯文本编码为 Base64 编码。 |
+| **[Base64 转换为二进制文件](../convert/decode_base64_binary)** | 把所选的 Base64 编码文本解码为一个二进制文件。 |
 | **[二进制文件转换为 Base64](../convert/encode_base64_binary)** | 对一个二进制文件进行 Base64 编码。 |
 | **[Unicode 标准化形式 C（规范组合）](../convert/unicode_norm_fc)** | 将 Unicode 标准化形式 C（规范组合）应用于所选字符串。 |
 | **[Unicode 标准化形式 D（规范分解）](../convert/unicode_norm_fd)** | 将 Unicode 标准化形式 D（规范分解）应用于所选字符串。 |
 | **[Unicode 标准化形式 KC（兼容组合）](../convert/unicode_norm_fkc)** | 将 Unicode 标准化形式 KC（兼容组合）应用于所选字符串。 |
 | **[Unicode 标准化形式 KD（兼容分解）](../convert/unicode_norm_fkd)** | 将 Unicode 标准化形式 KD（兼容分解）应用于所选字符串。 |
-| **[Markdown 转 HTML](../convert/markdown_to_html)** | 将选取的文本从 Markdown 转换为 HTML。 |
-| **[HTML 转 Markdown](../convert/html_to_markdown)** | 将选取的文本从 HTML 转换为 Markdown。 |
-| **[Markdown 转纯文本](../convert/markdown_to_text)** | 将选取的文本从 Markdown 转换为纯文本。 |
-| **[HTML 转纯文本](../convert/html_to_text)** | 将选取的文本从 HTML 转换为纯文本。 |
+| **[Markdown 转 HTML](../convert/markdown_to_html)** | 将所选的文本从 Markdown 转换为 HTML。 |
+| **[HTML 转 Markdown](../convert/html_to_markdown)** | 将所选的文本从 HTML 转换为 Markdown。 |
+| **[Markdown 转纯文本](../convert/markdown_to_text)** | 将所选的文本从 Markdown 转换为纯文本。 |
+| **[HTML 转纯文本](../convert/html_to_text)** | 将所选的文本从 HTML 转换为纯文本。 |
 
 ```{toctree}
 :maxdepth: 1

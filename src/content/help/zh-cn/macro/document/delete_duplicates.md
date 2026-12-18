@@ -32,8 +32,8 @@ nCount = document.DeleteDuplicates( [ strColumns, [ flags ] ] )
 | eeIgnoreEmptyLines | 在删除或设复制行为书签时，忽略空行。 |
 | eeIncludeAll | 删除或把每次重复的所有行设为书签。 |
 | eeSortIgnoreCase | 忽略大小写。 |
-| eeSortInspectSelOnly | 当存在垂直选择或多重选择时，仅检查选取的字符串。如果指定了 strColumns 参数，则忽略此标志。 |
-| eeSortSelectionOnly | 仅检查选取的部分。 |
+| eeSortInspectSelOnly | 当存在垂直选择或多重选择时，仅检查所选的字符串。如果指定了 strColumns 参数，则忽略此标志。 |
+| eeSortSelectionOnly | 仅检查所选的部分。 |
 
 ## 返回值
 

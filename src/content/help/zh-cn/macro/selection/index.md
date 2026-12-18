@@ -5,13 +5,13 @@
 | 属性 | 说明 |
 | --- | --- |
 | [`Average`](average) | 获取所选内容中包含的数字的平均值。 |
-| [`Count`](selection_count) | 获取在当前文档中所选取的数目。 |
+| [`Count`](selection_count) | 获取在当前文档中所所选的数目。 |
 | [`IsActiveEndGreater`](selection_isactiveendgreater) | 表示活动点是否与底部点相同。 |
 | [`IsEmpty`](selection_isempty) | 表示活动点是否与锚点相同。 |
 | [`Mode`](selection_mode) | 设置或获取表示选取模式的标志。 |
 | [`OverwriteMode`](selection_overwritemode) | 设置或获取表示改写或插入模式的标志。 |
 | [`Sum`](sum) | 获取选择中包含的数字的总和。 |
-| [`Text`](selection_text) | 获取被选取的文本，或在光标位置处插入一个字符串。 |
+| [`Text`](selection_text) | 获取所选的文本，或在光标位置处插入一个字符串。 |
 | [`TextLength`](text_length) | 获取所选文本的长度。 |
 
 ## 方法
@@ -20,15 +20,15 @@
 | --- | --- |
 | [`BatchFind`](batch_find) | 搜索多个字符串。 |
 | [`BatchReplace`](batch_replace) | 替换多个字符串。 |
-| [`ChangeCase`](selection_changecase) | 变更所选取的文本的大小写。 |
-| [`ChangeWidth`](selection_changewidth) | 变更所选取的文本的宽度。 |
+| [`ChangeCase`](selection_changecase) | 变更所所选的文本的大小写。 |
+| [`ChangeWidth`](selection_changewidth) | 变更所所选的文本的宽度。 |
 | [`CharLeft`](selection_charleft) | 把光标向左移动指定的字符数。 |
 | [`CharRight`](selection_charright) | 把光标向右移动指定的字符数。 |
 | [`ClearBookmark`](selection_clearbookmark) | 清除当前行上的书签。 |
 | [`Collapse`](selection_collapse) | 折叠所选的部分到活动点。 |
 | [`Copy`](selection_copy) | 复制选定内容到剪贴板上。 |
 | [`CopyLink`](selection_copylink) | 复制光标处的超链接到剪贴板上。 |
-| [`Cut`](selection_cut) | 把选取的文本移动到剪贴板上。 |
+| [`Cut`](selection_cut) | 把所选的文本移动到剪贴板上。 |
 | [`Delete`](selection_delete) | 删除所选内容。 |
 | [`DeleteLeft`](selection_deleteleft) | 删除所选内容或光标左边的指定字符数。 |
 | [`DestructiveInsert`](selection_destructiveinsert) | 插入文本，覆盖已存在的文本。 |
@@ -48,7 +48,7 @@
 | [`GetTopPointX`](selection_gettoppointx) | 返回选定内容顶部的列号。 |
 | [`GetTopPointY`](selection_gettoppointy) | 返回选定内容顶部的行号。 |
 | [`GoToBrace`](selection_gotobrace) | 把光标移动到相对应的括号处。 |
-| [`Indent`](selection_indent) | 按指定的缩进等级数来缩进被选取的行。 |
+| [`Indent`](selection_indent) | 按指定的缩进等级数来缩进所选的行。 |
 | [`InsertDate`](selection_insertdate) | 插入当前时间和日期。 |
 | [`InsertFromFile`](selection_insertfromfile) | 在光标位置处插入指定文件的内容。 |
 | [`LineDown`](selection_linedown) | 把光标下移指定的行数。 |
@@ -74,7 +74,7 @@
 | [`StartOfLine`](selection_startofline) | 把光标移动到行首。 |
 | [`Tabify`](selection_tabify) | 把选定内容中的空格转换为 tab。 |
 | [`TagJump`](selection_tagjump) | 跳转到光标所在的标签。 |
-| [`UnIndent`](selection_unindent) | 按指定的缩进等级数从被选取的文本中删除缩进。 |
+| [`UnIndent`](selection_unindent) | 按指定的缩进等级数从所选的文本中删除缩进。 |
 | [`Untabify`](selection_untabify) | 把选定内容中的 tab 转换为空格。 |
 | [`WordLeft`](selection_wordleft) | 把光标向左移指定的单词数。 |
 | [`WordRight`](selection_wordright) | 把光标向右移指定的单词数。 |

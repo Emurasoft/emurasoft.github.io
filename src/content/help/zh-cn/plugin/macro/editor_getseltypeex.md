@@ -18,7 +18,7 @@ int Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 
 ## 返回值
 
-返回一个下列值的组合。SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，和 SEL\_TYPE\_BOX 不能被组合。SEL\_TYPE\_KEYBOARD，SEL\_TYPE\_KEEP，SEL\_TYPE\_MULTI 和 SEL\_TYPE\_SELECTED 能与其他值组合。用 `(nSelType & SEL_TYPE_MASK)` 可以检索不含这些值的类型。如果 bNeedAlways 是 TRUE，并且文本被选取的话，一个用 SEL\_TYPE\_SELECTED 的逻辑总数会被返回。如果 bNeedAlways 是 FALSE，不会使用 SEL\_TYPE\_SELECTED。
+返回一个下列值的组合。SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，和 SEL\_TYPE\_BOX 不能被组合。SEL\_TYPE\_KEYBOARD，SEL\_TYPE\_KEEP，SEL\_TYPE\_MULTI 和 SEL\_TYPE\_SELECTED 能与其他值组合。用 `(nSelType & SEL_TYPE_MASK)` 可以检索不含这些值的类型。如果 bNeedAlways 是 TRUE，并且文本所选的话，一个用 SEL\_TYPE\_SELECTED 的逻辑总数会被返回。如果 bNeedAlways 是 FALSE，不会使用 SEL\_TYPE\_SELECTED。
 
 | 值 | 含义 |
 | --- | --- |

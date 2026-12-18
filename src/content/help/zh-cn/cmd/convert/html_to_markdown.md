@@ -2,11 +2,11 @@
 
 ## 摘要
 
-将选取的文本从 HTML 转换为 Markdown。
+将所选的文本从 HTML 转换为 Markdown。
 
 ## 说明
 
-将选取的文本从 HTML 转换为 Markdown。
+将所选的文本从 HTML 转换为 Markdown。
 
 如果没有选择内容，EmEditor 会询问是否选择整个文档。
 

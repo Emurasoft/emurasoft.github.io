@@ -38,8 +38,8 @@
 | [EE\_GET\_CMD\_ID](ee_get_cmd_id) | 获得插件命令 ID。 |
 | [EE\_GET\_COLOR](ee_get_color) | 检索指定部分的文本、背景颜色以及样式。 |
 | [EE\_GET\_COLUMN](ee_get_column) | 在 CSV 模式中检索一列文本。 |
-| [EE\_GET\_CONFIGA](ee_get_configa) | 检索所选取的配置名称为 ANSI 字符串。 |
-| [EE\_GET\_CONFIGW](ee_get_configw) | 检索所选取的配置名称为 Unicode 字符串。 |
+| [EE\_GET\_CONFIGA](ee_get_configa) | 检索所所选的配置名称为 ANSI 字符串。 |
+| [EE\_GET\_CONFIGW](ee_get_configw) | 检索所所选的配置名称为 Unicode 字符串。 |
 | [EE\_GET\_DROPPED\_FILE](ee_get_dropped_file) | 检索最近拖放的文件。 |
 | [EE\_GET\_FILTER](ee_get_filter) | 检索当前文档的筛选字符串及设定。 |
 | [EE\_GET\_LINEA](ee_get_linea) | 在指定行检索 ANSI 文本。 |
@@ -57,8 +57,8 @@
 | [EE\_GET\_SEL\_END](ee_get_sel_end) | 检索选区的结尾字符位置。 |
 | [EE\_GET\_SEL\_LENGTH](ee_get_sel_length) | 检索所选文本的长度。 |
 | [EE\_GET\_SEL\_START](ee_get_sel_start) | 检索选区的开始字符位置。 |
-| [EE\_GET\_SEL\_TEXTA](ee_get_sel_texta) | 检索被选取的 ANSI 文本。 |
-| [EE\_GET\_SEL\_TEXTW](ee_get_sel_textw) | 检索被选取的 Unicode 文本。 |
+| [EE\_GET\_SEL\_TEXTA](ee_get_sel_texta) | 检索所选的 ANSI 文本。 |
+| [EE\_GET\_SEL\_TEXTW](ee_get_sel_textw) | 检索所选的 Unicode 文本。 |
 | [EE\_GET\_SEL\_TYPE](ee_get_sel_type) | 获得选区状态的类型。 |
 | [EE\_GET\_STATUSA](ee_get_statusa) | 检索显示在状态栏上的 ANSI 文本。 |
 | [EE\_GET\_STATUSW](ee_get_statusw) | 检索显示在状态栏上的 Unicode 文本。 |

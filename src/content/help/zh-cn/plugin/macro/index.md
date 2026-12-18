@@ -15,8 +15,8 @@
 | [Editor\_CustomBarOpen](editor_custombaropen) | 打开自定义分栏。 |
 | [Editor\_CustomBarClose](editor_custombarclose) | 关闭自定义分栏。 |
 | [Editor\_DevToView](editor_devtoview) | 转换指定位置的设备（客户端）坐标来显示坐标。 |
-| [Editor\_DocGetConfigA](editor_docgetconfiga) | 用一个 ANSI 字符串检索选取的配置名称。 |
-| [Editor\_DocGetConfigW](editor_docgetconfigw) | 为指定的文档检索选取的配置名称并把它作为一个 Unicode 字符串。 |
+| [Editor\_DocGetConfigA](editor_docgetconfiga) | 用一个 ANSI 字符串检索所选的配置名称。 |
+| [Editor\_DocGetConfigW](editor_docgetconfigw) | 为指定的文档检索所选的配置名称并把它作为一个 Unicode 字符串。 |
 | [Editor\_DocGetLines](editor_docgetlines) | 检索指定文档的行数。 |
 | [Editor\_DocGetModified](editor_docgetmodified) | 检索指定文档的文本的修改状态。 |
 | [Editor\_DocInfo](editor_docinfo) | 检索或设置用于 EmEditor 的信息参数之一的值。 |
@@ -73,8 +73,8 @@
 | [Editor\_GetSelEnd](editor_getselend) | 检索选区的结尾字符位置。 |
 | [Editor\_GetSelLength](editor_getsellength) | 检索所选文本的长度。 |
 | [Editor\_GetSelStart](editor_getselstart) | 检索选区的开始字符位置。 |
-| [Editor\_GetSelTextA](editor_getseltexta) | 检索被选取的 ANSI 文本。 |
-| [Editor\_GetSelTextW](editor_getseltextw) | 检索被选取的 Unicode 文本。 |
+| [Editor\_GetSelTextA](editor_getseltexta) | 检索所选的 ANSI 文本。 |
+| [Editor\_GetSelTextW](editor_getseltextw) | 检索所选的 Unicode 文本。 |
 | [Editor\_GetSelType](editor_getseltype) | 获得选区状态的类型。 |
 | [Editor\_GetSelTypeEx](editor_getseltypeex) | 获得选区状态的类型。 |
 | [Editor\_GetStatusA](editor_getstatusa) | 检索显示在状态栏上的 ANSI 文本。 |
