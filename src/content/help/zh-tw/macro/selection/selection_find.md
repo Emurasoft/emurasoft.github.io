@@ -47,7 +47,7 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 | eeFindReplaceRegExp | 使用規則運算式搜尋字串。不能與 eeFindReplaceEscSeq 聯用。 |
 | eeFindReplaceSelOnly | 僅在選區內搜尋。 |
 | eeFindSaveHistory | 為重複搜尋儲存搜尋過的字串。 |
-| eeFindSelectAll | 選擇所有符合的字串。 |
+| eeFindSelectAll | 選取所有符合的字串。 |
 
 `nExFlags`
 

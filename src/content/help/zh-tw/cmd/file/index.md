@@ -35,8 +35,8 @@
 | [**儲存為二進位編碼(ASCII 視圖)**](file_save_binary) | 用二進位編碼(ASCII 視圖)儲存目前的檔案。 |
 | [**儲存為二進位編碼(十六進位視圖)**](file_save_hex) | 用二進位編碼(十六進位視圖)儲存目前的檔案。 |
 | **[儲存為日文 Shift JIS](file_save_932)** | 使用日文 Shift JIS 編碼儲存目前的檔案。 |
-| **[儲存為日語JIS](file_save_jis)** | 用JIS編碼儲存目前的檔案。 |
-| **[儲存為日語EUC](file_save_euc)** | 用EUC編碼儲存目前的檔案。 |
+| **[儲存為日文 JIS](file_save_jis)** | 用JIS編碼儲存目前的檔案。 |
+| **[儲存為日文 EUC](file_save_euc)** | 用EUC編碼儲存目前的檔案。 |
 | [**要儲存的編碼清單**](file_save_defined) | 用一個指定的編碼(多個項目)儲存目前的檔案。 |
 | **[換行字元儲存為CR+LF](save_as_crlf)** | 換行字元儲存為CR+LF。 |
 | **[僅儲存換行字元為CR](save_as_cr)** | 僅儲存換行字元為CR。 |
@@ -54,8 +54,8 @@
 | [**重新載入為二進位(ASCII 視圖)**](file_reload_binary) | 用二進位(ASCII 視圖)重新載入目前的檔案。 |
 | [**重新載入為二進位(十六進位視圖)**](file_reload_hex) | 用二進位(十六進位視圖)重新載入目前的檔案。 |
 | **[使用日文 Shift JIS 重新載入](file_reload_932)** | 使用日文 Shift JIS 編碼重新載入目前的檔案。 |
-| **[以日語JIS重新載入](file_reload_jis)** | 以JIS編碼方式重新載入目前的檔案。 |
-| **[以日語EUC重新載入](file_reload_euc)** | 以EUC編碼方式重新載入目前的檔案。 |
+| **[以日文 JIS重新載入](file_reload_jis)** | 以JIS編碼方式重新載入目前的檔案。 |
+| **[以日文 EUC重新載入](file_reload_euc)** | 以EUC編碼方式重新載入目前的檔案。 |
 | [**要重新載入的編碼清單**](file_reload_defined) | 用一個指定的編碼(多個項目)重新載入目前的檔案。 |
 | **[驗證](file_verify)** | 驗證目前的文件與原始檔案是否相同。 |
 | **[列印](file_print)** | 列印目前的檔案。 |

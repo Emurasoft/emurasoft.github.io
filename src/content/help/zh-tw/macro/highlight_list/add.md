@@ -22,31 +22,31 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 `nColor`
 
-指定被亮顯的字串的顏色。有關值，請參閱 [Color 屬性](../highlight_item/color)。
+指定被醒目提示的字串的顏色。有關值，請參閱 [Color 屬性](../highlight_item/color)。
 
 `bWord`
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **全字拼寫須相符** 核取方塊相對應。
+與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **全字拼寫須相符** 核取方塊相對應。
 
 `bRightSide`
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **亮顯單字及其右側文字** 核取方塊相對應。
+與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **醒目提示單字及其右側文字** 核取方塊相對應。
 
 `bRightAll`
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **亮顯單字及其右側區域** 核取方塊相對應。
+與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **醒目提示單字及其右側區域** 核取方塊相對應。
 
 `bCase`
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **大小寫須相符** 核取方塊相對應。
+與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **大小寫須相符** 核取方塊相對應。
 
 `bInsideTag`
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **僅限標籤內** 核取方塊相對應。
+與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **僅限標籤內** 核取方塊相對應。
 
 `bRegExp`
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **規則運算式** 核取方塊相對應。
+與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **規則運算式** 核取方塊相對應。
 
 ## 版本
 

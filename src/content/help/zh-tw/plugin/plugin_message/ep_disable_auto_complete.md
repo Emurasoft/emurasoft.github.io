@@ -1,6 +1,6 @@
 # EP\_DISABLE\_AUTO\_COMPLETE
 
-查詢是否應該停用括弧/引號自動完成功能。這個功能由組態屬性中 [**亮顯 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **自動完成括弧/引號** 核取方塊定義。
+查詢是否應該停用括弧/引號自動完成功能。這個功能由組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **自動完成括弧/引號** 核取方塊定義。
 
 ```
 EP_DISABLE_AUTO_COMPLETE

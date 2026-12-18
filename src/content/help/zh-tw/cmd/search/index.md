@@ -10,11 +10,11 @@
 | **[尋找上一個字](find_prev_word)** | 尋找指定文字的前一個符合結果。 |
 | **[加入下一個符合結果](add_next_occurrence)** | 將指定文字的下一個符合結果加入選取範圍。 |
 | **[加入下下個符合結果](add_next2_occurrence)** | 將指定文字的下下個符合結果加入選取範圍。 |
-| **[選擇所有符合的結果](select_all_occurrences)** | 選取指定文字的所有符合結果。 |
+| **[選取所有符合的結果](select_all_occurrences)** | 選取指定文字的所有符合結果。 |
 | [**取代下一個**](replace_next) | 取代下一個符合併再次尋找符合。 |
 | **[設定尋找單字](retrieve_find_text)** | 將目前的單字或選取範圍設為尋找字串。 |
 | [**設定取代單字**](retrieve_replace_text) | 設置目前的游標所在的單字為取代字串。 |
-| **[取消尋找亮顯](erase_find_hilite)** | 清除搜尋字串的亮顯。 |
+| **[取消尋找醒目提示](erase_find_hilite)** | 清除搜尋字串的醒目提示。 |
 | **[尋找下一個警告/Unicode 字元](find_next_unicode)** | 尋找下一個無法轉換為要儲存的編碼的警告或 Unicode 字元。 |
 | **[尋找上一個警告/Unicode 字元](find_prev_unicode)** | 尋找上一個無法轉換為要儲存的編碼的警告或 Unicode 字元。 |
 | **[取消 Unicode 醒目提示](erase_unicode_hilite)** | 清除標示無法轉換為所選編碼之 Unicode 字元的醒目提示。 |

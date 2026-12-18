@@ -38,7 +38,7 @@ typedef struct _SORT_INFO {
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也會作為序號被排序。 |
 | SORT\_DIGIT\_GROUPING | 允許對數字進行數字分位。 |
 | SORT\_IGNORE\_PREFIX | 當用數字升序或數字降序命令時，排序時前導非數字字元會被忽略。 |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | 檢查整行即使存在垂直選擇或多重選擇時。此值與 SORT\_REMOVE\_EMPTY 相同，在沒有指定 SORT\_COLUMNS 時具有此含義。 |
+| SORT\_INSPECT\_NOT\_SEL\_ONLY | 檢查整行即使存在垂直選取或多重選取時。此值與 SORT\_REMOVE\_EMPTY 相同，在沒有指定 SORT\_COLUMNS 時具有此含義。 |
 | SORT\_IPV4 | 對 IPv4 位址進行排序。 |
 | SORT\_IPV6 | 對 IPv6 位址進行排序。 |
 | SORT\_LENGTH | 按字元數對字串排序。 |

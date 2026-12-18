@@ -1,6 +1,6 @@
 # EE\_NUMBERING
 
-在游標位置或垂直選擇處，插入編號。您能明確地發送該消息或用 [Editor\_Numbering 內嵌函式](../macro/editor_numbering)。
+在游標位置或垂直選取處，插入編號。您能明確地發送該消息或用 [Editor\_Numbering 內嵌函式](../macro/editor_numbering)。
 
 ```cpp
 EE_NUMBERING

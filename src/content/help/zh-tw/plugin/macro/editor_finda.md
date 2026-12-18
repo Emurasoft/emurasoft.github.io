@@ -32,7 +32,7 @@ BOOL Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind );
 | FLAG\_FIND\_OPEN\_DOC | 搜尋同一框架視窗中所有打開的文檔。 |
 | FLAG\_FIND\_REG\_EXP | 使用規則運算式。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 為重複搜尋儲存搜尋過的字串。 |
-| FLAG\_FIND\_SELECT\_ALL | 選擇所有符合的字串。 |
+| FLAG\_FIND\_SELECT\_ALL | 選取所有符合的字串。 |
 | FLAG\_FIND\_SEL\_ONLY | 僅在選取範圍內搜尋。 |
 
 `szFind`

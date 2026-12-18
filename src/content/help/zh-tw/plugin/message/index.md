@@ -17,7 +17,7 @@
 | [EE\_EDIT\_TEMP](ee_edit_temp) | 把臨時文字作為一個新文檔打開，或啟用、儲存或關閉已存在的臨時文字。 |
 | [EE\_EMPTY\_UNDO\_BUFFER](ee_empty_undo_buffer) | 為復原和重做命令清空緩衝區。 |
 | [EE\_ENUM\_CONFIG](ee_enum_config) | 列舉可用的組態。 |
-| [EE\_ENUM\_HIGHLIGHT](ee_enum_highlight) | 列舉亮顯的字串。 |
+| [EE\_ENUM\_HIGHLIGHT](ee_enum_highlight) | 列舉醒目提示的字串。 |
 | [EE\_EXEC\_COMMAND](ee_exec_command) | 執行一個指定的命令。 |
 | [EE\_EXEC\_PLUGIN](ee_exec_plugin) | 執行一個指定的外掛程式。 |
 | [EE\_EXTRACT\_FREQUENT](ee_extract_frequent) | 將常用字串抽出到新文檔中。 |
@@ -86,7 +86,7 @@
 | [EE\_LOGICAL\_TO\_VIEW](ee_logical_to_view) | 把邏輯坐標轉換為顯示坐標。 |
 | [EE\_MANAGE\_DUPLICATES](ee_manage_duplicates) | 刪除或把重複行設為書籤。 |
 | [EE\_MATCH\_REGEX](ee_match_regex) | 決定一個字串是否與一個指定的規則運算式相符合。 |
-| [EE\_NUMBERING](ee_numbering) | 在游標位置或垂直選擇處，插入編號。 |
+| [EE\_NUMBERING](ee_numbering) | 在游標位置或垂直選取處，插入編號。 |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | 為輸出列設定目前的目錄。 |
 | [EE\_OUTPUT\_PROCESS](ee_output_process) | 執行程式並將其輸出重新導向到輸出列，或傳送文字給執行中的程式。 |
 | [EE\_OUTPUT\_STRING](ee_output_string) | 追加一個字串到輸出列中。 |

@@ -6,7 +6,7 @@
 
 ## 說明
 
-清除由 [**尋找下一個警告/Unicode 字元** 命令](find_next_unicode)、[**尋找上一個警告/Unicode 字元** 命令](find_prev_unicode) 或已取消的儲存所檢查的編碼無法轉換的 Unicode 字元的亮顯。這個命令不會變更用來儲存檔案的編碼，也不會清除警告字元的亮顯。
+清除由 [**尋找下一個警告/Unicode 字元** 命令](find_next_unicode)、[**尋找上一個警告/Unicode 字元** 命令](find_prev_unicode) 或已取消的儲存所檢查的編碼無法轉換的 Unicode 字元的醒目提示。這個命令不會變更用來儲存檔案的編碼，也不會清除警告字元的醒目提示。
 
 ## 運行方法
 

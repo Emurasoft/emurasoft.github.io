@@ -40,4 +40,4 @@ text editor.
 | --- | --- |
 |[IsActiveEndGreater](../selection/selection_isactiveendgreater) | 顯示活動點是否與選取範圍的結尾部分符合。 |
 |[IsEmpty](../selection/selection_isempty) | 顯示是否選取範圍為空。 |
-|[Mode](../selection/selection_mode) | 獲取或設定選擇類型 (垂直選擇，行選擇等等) 。 |
+|[Mode](../selection/selection_mode) | 獲取或設定選擇類型 (垂直選取，行選擇等等) 。 |

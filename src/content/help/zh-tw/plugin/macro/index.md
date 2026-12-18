@@ -29,7 +29,7 @@
 | [Editor\_EditColumn](editor_editcolumn) | 移動，複製，刪除，或合併目前的 CSV 文檔中的指定欄。 |
 | [Editor\_EditTemp](editor_edittemp) | 把臨時文字作為一個新文檔打開。 |
 | [Editor\_EnumConfig](editor_enumconfig) | 列舉可用的組態。 |
-| [Editor\_EnumHighlight](editor_enumhighlight) | 列舉亮顯的字串。 |
+| [Editor\_EnumHighlight](editor_enumhighlight) | 列舉醒目提示的字串。 |
 | [Editor\_EmptyUndoBuffer](editor_emptyundobuffer) | 為復原和重做命令清空緩衝區。 |
 | [Editor\_ExecCommand](editor_execcommand) | 執行一個指定的命令。 |
 | [Editor\_ExecPlugin](editor_execplugin) | 執行一個指定的外掛程式。 |
@@ -106,7 +106,7 @@
 | [Editor\_LogicalToView](editor_logicaltoview) | 把邏輯坐標轉換為顯示坐標。 |
 | [Editor\_ManageDuplicates](editor_manageduplicates) | 刪除或把重複行設為書籤。 |
 | [Editor\_MatchRegex](editor_matchregex) | 決定一個字串是否與一個指定的規則運算式相符合。 |
-| [Editor\_Numbering](editor_numbering) | 在游標位置或垂直選擇處，插入編號。 |
+| [Editor\_Numbering](editor_numbering) | 在游標位置或垂直選取處，插入編號。 |
 | [Editor\_OutputDir](editor_outputdir) | 為輸出列設定目前的目錄。 |
 | [Editor\_OutputProcess](editor_outputprocess) | 執行一個程式並將其輸出重新導向到輸出列。 |
 | [Editor\_OutputString](editor_outputstring) | 追加一個字串到輸出列中。 |

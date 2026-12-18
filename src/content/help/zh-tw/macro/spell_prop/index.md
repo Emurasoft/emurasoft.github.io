@@ -8,7 +8,7 @@
 | [`Comment`](comment) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **註解** 核取方塊相對應。 |
 | [`DoubleQuotes`](doublequotes) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **雙引號中的字串** 核取方塊相對應。 |
 | [`Enabled`](enabled) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **進行拼字檢查** 核取方塊相對應。 |
-| [`Highlight`](highlight) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **亮顯文字** 核取方塊相對應。 |
+| [`Highlight`](highlight) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **醒目提示文字** 核取方塊相對應。 |
 | [`Hyperlink`](hyperlink) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **超連結** 核取方塊相對應。 |
 | [`InTag`](intag) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **標籤** 核取方塊相對應。 |
 | [`Quote`](quote) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **引用行** 核取方塊相對應。 |

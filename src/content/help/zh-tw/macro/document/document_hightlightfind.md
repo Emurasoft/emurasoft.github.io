@@ -1,6 +1,6 @@
 # HighlightFind 屬性 (Document 對象)
 
-決定是否要亮顯搜尋字串。
+決定是否要醒目提示搜尋字串。
 
 ### \[JavaScript\]
 

@@ -24,7 +24,7 @@
 | ![](../../images/editrepeatback.webp)[尋找上一個](../../cmd/search/edit_repeat_back) | 尋找上一個符合。 |
 | ![](../../images/editrepeat.webp)[尋找下一個](../../cmd/search/edit_repeat) | 尋找下一個符合。 |
 | ![](../../images/replace.webp)[取代](../../cmd/search/edit_replace) | 取代一個字串。 |
-| ![](../../images/erasefindhilite.webp)[取消尋找亮顯](../../cmd/search/erase_find_hilite) | 取消搜尋字串的亮顯。 |
+| ![](../../images/erasefindhilite.webp)[取消尋找醒目提示](../../cmd/search/erase_find_hilite) | 取消搜尋字串的醒目提示。 |
 | ![](../../images/grep.webp)[多檔尋找](../../cmd/search/grep) | 在多個檔案中搜尋符合的字串。 |
 | ![](../../images/wrapnone.webp)[不換行](../../cmd/view/wrap_none) | 以不換行的方式呈現每一行。 |
 | ![](../../images/wrapbychar.webp)[按字元換行](../../cmd/view/wrap_by_char) | 按指定的字元換行。 |
@@ -64,7 +64,7 @@
 | ![](../../images/bookmarknextwithin.webp)[目前文件中的下一個書籤](../../cmd/bookmarks/bookmark_next_within) | 去到目前的視窗中的下一個書籤處。 |
 | ![](../../images/delete.webp)[刪除](../../cmd/edit/delete) | 刪除選定內容，或刪除游標右邊的字元。 |
 | ![](../../images/full_screen.webp)[版面配置 1](../../cmd/view/full_screen) | 切換全屏模式。 |
-| ![](../../images/sticky.webp)[垂直選擇模式](../../cmd/edit/vertical_mode) | 切換粘滯垂直模式。 |
+| ![](../../images/sticky.webp)[垂直選取模式](../../cmd/edit/vertical_mode) | 切換粘滯垂直模式。 |
 | ![](../../images/outline_min.webp)[全部摺疊](../../cmd/edit/outline_collapse_all) | 當顯示大綱視圖時折疊整個文檔。 |
 | ![](../../images/outline_exp.webp)[全部展開](../../cmd/edit/outline_expand_all) | 當顯示大綱視圖時展開整個文檔。 |
 | ![](../../images/save_as.webp)[另存新檔](../../cmd/file/file_save_as) | 使用一個新的名稱儲存目前的檔案。 |

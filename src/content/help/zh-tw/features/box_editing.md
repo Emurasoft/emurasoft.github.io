@@ -12,7 +12,7 @@ name3
 
 name4
 
-現在，您想要把「name1」到「name4」的首字母大寫。在「name1」的左邊點擊一下，然后按住 ALT 鍵并垂直選擇所有的「n」 (或者您也可以按 CTRL + SHIFT + F8)，然后再按一次向右鍵 (RIGHT)，按四次向下鍵 (DOWN)。
+現在，您想要把「name1」到「name4」的首字母大寫。在「name1」的左邊點擊一下，然后按住 ALT 鍵并垂直選取所有的「n」 (或者您也可以按 CTRL + SHIFT + F8)，然后再按一次向右鍵 (RIGHT)，按四次向下鍵 (DOWN)。
 
 name1
 

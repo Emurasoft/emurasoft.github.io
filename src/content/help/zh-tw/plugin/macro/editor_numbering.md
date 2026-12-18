@@ -1,6 +1,6 @@
 # Editor\_Numbering
 
-在游標位置或垂直選擇處，插入編號。您能直接用該內嵌函式或明確地發送 [EE\_NUMBERING](../message/ee_numbering) 消息。
+在游標位置或垂直選取處，插入編號。您能直接用該內嵌函式或明確地發送 [EE\_NUMBERING](../message/ee_numbering) 消息。
 
 ```cpp
 HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMaxLines, UINT nFlags );
@@ -31,8 +31,8 @@ HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMa
 | 值 | 含義 |
 | --- | --- |
 | NUM\_FLAG\_CAPITAL\_LETTERS | 以大寫字母插入十六進位值。 |
-| NUM\_FLAG\_SKIP\_EMPTY\_LINES | 在空行後繼續編號，而不會在垂直選擇模式或多選區模式期間對空行進行編號。 |
-| NUM\_FLAG\_RESTART\_NUM\_EMPTY | 在垂直選擇模式或多選區模式下，編號在空行後將從第一個值重新開始。 |
+| NUM\_FLAG\_SKIP\_EMPTY\_LINES | 在空行後繼續編號，而不會在垂直選取模式或多選區模式期間對空行進行編號。 |
+| NUM\_FLAG\_RESTART\_NUM\_EMPTY | 在垂直選取模式或多選區模式下，編號在空行後將從第一個值重新開始。 |
 | NUM\_FLAG\_RESTART\_NUM\_DISCONTINUOUS | 在多選區模式下，編號將在不連續的行處從第一個值重新開始。 |
 | NUM\_FLAG\_DECIMAL | 以十進位形式插入數字。 |
 | NUM\_FLAG\_HEXADECIMAL | 以十六進位形式插入數字。 |

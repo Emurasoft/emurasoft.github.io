@@ -20,11 +20,11 @@ void Editor_SetSelType( HWND hwnd, UINT nSelType );
 | 值 | 含義 |
 | --- | --- |
 | SEL\_TYPE\_NONE | 沒有選擇。 |
-| SEL\_TYPE\_CHAR | 流選擇模式。 |
-| SEL\_TYPE\_LINE | 行選擇模式。 |
-| SEL\_TYPE\_BOX | 垂直選擇模式。 |
-| SEL\_TYPE\_KEYBOARD | 指定鍵盤選擇模式。這個值能與另一個值進行組合。 |
-| SEL\_TYPE\_KEEP | 方向鍵在不帶選取的情況下移動游標時保持選取，就像再次選擇「選擇字元」或「選擇行」時一樣。這個值只有在啟用多重選取時才有效，如果同時指定了 SEL\_TYPE\_KEYBOARD，則會被忽略。 |
+| SEL\_TYPE\_CHAR | 流選取模式。 |
+| SEL\_TYPE\_LINE | 行選取模式。 |
+| SEL\_TYPE\_BOX | 垂直選取模式。 |
+| SEL\_TYPE\_KEYBOARD | 指定鍵盤選取模式。這個值能與另一個值進行組合。 |
+| SEL\_TYPE\_KEEP | 方向鍵在不帶選取的情況下移動游標時保持選取，就像再次選擇「選取字元」或「選擇行」時一樣。這個值只有在啟用多重選取時才有效，如果同時指定了 SEL\_TYPE\_KEYBOARD，則會被忽略。 |
 
 ## 返回值
 

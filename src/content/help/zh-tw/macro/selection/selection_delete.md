@@ -22,7 +22,7 @@ document.selection.Delete [ nCount [, bComplete ] ]
 
 `bComplete`
 
-選用。指定在儲存格選擇模式中是否要完全刪除選區。如果省略，指定 False。
+選用。指定在儲存格選取模式中是否要完全刪除選區。如果省略，指定 False。
 
 ## 版本
 

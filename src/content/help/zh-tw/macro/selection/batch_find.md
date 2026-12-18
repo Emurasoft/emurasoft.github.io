@@ -42,7 +42,7 @@ nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 | eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有打開的文檔。 |
 | eeFindReplaceQuiet | 狀態列上不顯示消息如果沒有找到任何字串的話。 |
 | eeFindReplaceSelOnly | 僅在選區內搜尋。 |
-| eeFindSelectAll | 選擇所有符合的字串。 |
+| eeFindSelectAll | 選取所有符合的字串。 |
 
 `nExFlags`
 

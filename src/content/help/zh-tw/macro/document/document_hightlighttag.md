@@ -1,6 +1,6 @@
 # HighlightTag 屬性 (Document 對象)
 
-決定是否要亮顯標籤。
+決定是否要醒目提示標籤。
 
 ### \[JavaScript\]
 

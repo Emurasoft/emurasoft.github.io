@@ -15,10 +15,10 @@
 ## 在快速檢視模式中可以執行的操作
 
 - 捲動（包括平滑捲動）、選取文字（包括垂直選取和多重選取）、複製、跳轉，以及使用 [**篩選**](../../cmd/edit/filter_word) 和 [**僅編輯選定區域**](../../cmd/edit/narrowing_toggle)。在僅編輯選定區域時，編輯以及會變更整個文檔的命令只會影響選定區域內的行。
-- 顯示亮顯字串、註釋、引號字串、標記、書籤、尺規以及 [**段落標記**](../../cmd/view/view_marks)。
+- 顯示醒目提示字串、註釋、引號字串、標記、書籤、尺規以及 [**段落標記**](../../cmd/view/view_marks)。
 - 尋找、計數、取代和擷取文字，包括使用規則運算式以及跨行的文字。**尋找** 對話方塊、**搜尋** 工具列以及 [**進階** 對話方塊](../../dlg/advanced/index) 中的許多選項都可以使用。{{profree}}
 - 以不同的編碼重新載入檔案、[**比較**](../../cmd/diff/index) 文檔，以及執行[外部工具](../../cmd/external_tools/index)、巨集、外掛程式和 [**AI** 功能表](../../cmd/ai/index) 中的命令。{{pro}}
-- 使用 CSV 模式，包括 [**儲存格選擇模式**](../../cmd/csv/csv_cell_mode)。{{pro}}
+- 使用 CSV 模式，包括 [**儲存格選取模式**](../../cmd/csv/csv_cell_mode)。{{pro}}
 - 您可以編輯，並使用大多數會變更文檔的命令，包括 [**復原**](../../cmd/edit/edit_undo)/[**重做**](../../cmd/edit/edit_redo)、[**插入**](../../cmd/insert/index)、[**轉換**](../../cmd/convert/index)、[**排序**](../../cmd/sort/index) 和 [**CSV**](../../cmd/csv/index) 功能表，以及巨集和外掛程式。有關快速檢視模式不支援的功能，請參見[限制](#fast-view-limitations)。
 
 如果檔案為唯讀、以二進位（十六進位檢視）開啟、使用 [**大檔案控制器**](../../cmd/view/large_file_bar) 部分開啟、正在套用篩選，或正在比較文檔，則無法編輯文檔。若要停止編輯，請開啟 [**唯讀**](../../cmd/edit/read_only)。會變更許多行的命令會以多執行緒執行。EmEditor 會將您的編輯內容保存在記憶體中，如果編輯內容需要的記憶體超過可用量，則會顯示訊息。發生這種情況時，請儲存編輯內容，或切換至一般模式。
@@ -61,8 +61,8 @@
 - **編輯** 功能表: **Markdown/HTML** 子功能表（包括 [**Markdown 設計檢視**](../../cmd/edit/markdown_view)）、[**拼字檢查**](../../cmd/edit/spell_toggle) 和 [**語法檢查**](../../cmd/edit/csv_validate)。
 - **插入** 功能表: [**自動填滿/自動重複**](../../cmd/insert/auto_fill)。
 - **轉換** 功能表: [**移除換行字元**](../../cmd/convert/delete_cr_wrap)、[**連接行**](../../cmd/convert/join_lines)，以及 **編碼/解碼** 中的 Base64、Markdown 和 HTML 轉換。
-- **書籤** 功能表: [**反轉書籤**](../../cmd/bookmarks/bookmark_invert) 和 [**選擇書籤標示行**](../../cmd/bookmarks/bookmark_select)。
-- **搜尋** 功能表: [**搜尋符合的標籤**](../../cmd/edit/next_tag)、[**選擇目前的標籤**](../../cmd/edit/shift_next_tag)、[**尋找下一個/上一個警告/Unicode 字元**](../../cmd/search/find_next_unicode) 和 [**取消 Unicode 醒目提示**](../../cmd/search/erase_unicode_hilite)。
+- **書籤** 功能表: [**反轉書籤**](../../cmd/bookmarks/bookmark_invert) 和 [**選取書籤標示行**](../../cmd/bookmarks/bookmark_select)。
+- **搜尋** 功能表: [**搜尋符合的標籤**](../../cmd/edit/next_tag)、[**選取目前的標籤**](../../cmd/edit/shift_next_tag)、[**尋找下一個/上一個警告/Unicode 字元**](../../cmd/search/find_next_unicode) 和 [**取消 Unicode 醒目提示**](../../cmd/search/erase_unicode_hilite)。
 - **尋找** 對話方塊和 **搜尋** 工具列: **漸進式搜尋**。勾選 **搜尋群組中所有文件** 時，**全部選取** 和 **擷取** 會略過使用中文檔以外的快速檢視文檔。（**尋找下一個**、**計數** 和 **設為書籤** 會搜尋所有文檔。）
 - **篩選** 工具列: **漸進式搜尋** 和 **阻止對多行進行修改**。
 - **檢視** 功能表: **換行** 命令、[**語法檢查器**](../../cmd/view/toggle_validation_bar)、[**大綱顯示條**](../../cmd/view/outline_bar) 和 [**大綱導引**](../../cmd/view/outline_guide)、**Tab/縮排** 選項、[**標籤連結**](../../cmd/view/tag_links)、[**清除儲存過的行的標記**](../../cmd/view/clear_saved_markers)，以及 [**迷你地圖**](../../cmd/window/minimap_toggle)。

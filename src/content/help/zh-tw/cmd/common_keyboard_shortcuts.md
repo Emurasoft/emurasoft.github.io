@@ -22,14 +22,14 @@
 
 | | |
 --|--
-垂直選擇| Alt+E,E
-向上延伸一行(垂直選擇模式)|Alt+Ctrl+向上鍵
-向下延伸一行(垂直選擇模式)|Alt+Ctrl+向下鍵
+垂直選取| Alt+E,E
+向上延伸一行(垂直選取模式)|Alt+Ctrl+向上鍵
+向下延伸一行(垂直選取模式)|Alt+Ctrl+向下鍵
 取消多選區最下方選取|Alt+Ctrl+Shift+向上鍵
 取消多選區最上方選取|Alt+Ctrl+Shift+向下鍵
-選擇字元|F8
+選取字元|F8
 選擇行|Ctrl+F8
-垂直選擇|Ctrl+Shift+F8
+垂直選取|Ctrl+Shift+F8
 
 ## 刪除
 
@@ -52,7 +52,7 @@
 尋找上一個字|Ctrl+Shift+F3
 添加下一個符合結果|Ctrl+R
 選取所有符合結果|Ctrl+Shift+A
-取消尋找亮顯|Alt+F3
+取消尋找醒目提示|Alt+F3
 
 ## 插入
 
@@ -85,7 +85,7 @@
 [字元碼值](https://zh-tw.emeditor.com/text-editor-features/more-features/character-code-value/)|Ctrl+I
 [切換書籤](https://zh-tw.emeditor.com/text-editor-features/more-features/bookmarks/)|Ctrl+F2
 
-## CSV 儲存格選擇模式
+## CSV 儲存格選取模式
 
 | | |
 --|--

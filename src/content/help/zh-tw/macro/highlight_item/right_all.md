@@ -1,6 +1,6 @@
 # RightAll 屬性 (HighlightItem 對象)
 
-與組態屬性中 [**亮顯 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **亮顯單字及其右側區域** 核取方塊相對應。
+與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **醒目提示單字及其右側區域** 核取方塊相對應。
 
 ### \[JavaScript\]
 

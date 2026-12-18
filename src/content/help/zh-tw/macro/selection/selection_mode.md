@@ -24,11 +24,11 @@ document.selection.Mode = nMode
 
 |     |     |
 | --- | --- |
-| eeModeStream | 流選擇模式。 |
-| eeModeLine | 行選擇模式。 |
-| eeModeBox | 垂直選擇模式。 |
-| eeModeMask | 一個來檢查選擇模式的掩碼。不能用於設定屬性。要檢查 Mode 屬性，用一個 AND 運算符並用 eeModeStream，eeModeLine，和 eeModeBox 比較結果。 |
-| eeModeKeyboard | 指定鍵盤選擇模式。這個值能與另一個值進行組合。 |
+| eeModeStream | 流選取模式。 |
+| eeModeLine | 行選取模式。 |
+| eeModeBox | 垂直選取模式。 |
+| eeModeMask | 一個來檢查選取模式的掩碼。不能用於設定屬性。要檢查 Mode 屬性，用一個 AND 運算符並用 eeModeStream，eeModeLine，和 eeModeBox 比較結果。 |
+| eeModeKeyboard | 指定鍵盤選取模式。這個值能與另一個值進行組合。 |
 | eeModeSelected | 選定內容不是空的。僅當檢索屬性時有效。 |
 | eeModeKeep | 保持選定內容，方向鍵移動游標而不變更選定內容。這個值能與另一個值進行組合。 |
 | eeModeMulti | 存在多重選取。僅當檢索屬性時有效。 |
@@ -72,4 +72,4 @@ End If
 
 ## 版本
 
-支援 EmEditor 4.00 或之後的版本。EmEditor 5.00 或之後的版本支援 eeModeSelected，而且這個屬性會返回選擇模式即使選定內容為空。
+支援 EmEditor 4.00 或之後的版本。EmEditor 5.00 或之後的版本支援 eeModeSelected，而且這個屬性會返回選取模式即使選定內容為空。

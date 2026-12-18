@@ -37,16 +37,16 @@ Set item = list.Item( Index )
 | eeColorScript | 指令碼 |
 | eeColorBraces | 配對的圓括號/方括號 |
 | eeColorInsideTag | HTML/XML 標籤 |
-| eeColorHighlight1 | 亮顯 (1) |
-| eeColorHighlight2 | 亮顯 (2) |
-| eeColorHighlight3 | 亮顯 (3) |
-| eeColorHighlight4 | 亮顯 (4) |
-| eeColorHighlight5 | 亮顯 (5) |
-| eeColorHighlight6 | 亮顯 (6) |
-| eeColorHighlight7 | 亮顯 (7) |
-| eeColorHighlight8 | 亮顯 (8) |
-| eeColorHighlight9 | 亮顯 (9) |
-| eeColorHighlight10 | 亮顯 (10) |
+| eeColorHighlight1 | 醒目提示 (1) |
+| eeColorHighlight2 | 醒目提示 (2) |
+| eeColorHighlight3 | 醒目提示 (3) |
+| eeColorHighlight4 | 醒目提示 (4) |
+| eeColorHighlight5 | 醒目提示 (5) |
+| eeColorHighlight6 | 醒目提示 (6) |
+| eeColorHighlight7 | 醒目提示 (7) |
+| eeColorHighlight8 | 醒目提示 (8) |
+| eeColorHighlight9 | 醒目提示 (9) |
+| eeColorHighlight10 | 醒目提示 (10) |
 | eeColorReturn | 換行字元，Tab鍵，檔案結尾標記 |
 | eeColorCursorLine | 水平/垂直行 |
 | eeColorPageBreak | 分頁符/僅編輯選定區域 |
@@ -60,7 +60,7 @@ Set item = list.Item( Index )
 | eeColorCompareBlank | 比較 \- 空白 |
 | eeColorSpell | 錯誤拼字 |
 | eeColorUnicode | Unicode 字元 |
-| eeColorVerticalSel | 垂直選擇方塊架 |
+| eeColorVerticalSel | 垂直選取方塊架 |
 | eeColorHexSel | 十六進位檢視選取框架 |
 | eeColorIndentGuides | 縮排參考線 |
 | eeColorHorzGrid | 水平網格 |
@@ -102,7 +102,7 @@ Set item = list.Item( Index )
 | eeColorLinkIdVisited | 郵件地址 (瀏覽過的) |
 | eeColorLinkTagVisited | 「多檔尋找」結果的超連結 (瀏覽過的) |
 | eeColorCellText | CSV 儲存格選取文字 |
-| eeColorCellBorder | CSV 儲存格選擇框架 |
+| eeColorCellBorder | CSV 儲存格選取框架 |
 | eeColorFilterSeparator | 篩選分隔符號 |
 | eeColorMinimapBackground | 迷你地圖背景 |
 | eeColorMinimapView | 迷你地圖檢視 |

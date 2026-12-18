@@ -1,6 +1,6 @@
 # CellMode 屬性 (Document 對象)
 
-設定或檢索一個旗標來顯示選擇模式是否是儲存格選擇模式。
+設定或檢索一個旗標來顯示選取模式是否是儲存格選取模式。
 
 ### \[JavaScript\]
 
@@ -21,17 +21,17 @@ document.CellMode = b
 ### \[JavaScript\]
 
 ```javascript
-if( document.CellMode )  alert( "儲存格選擇模式." );
-else  alert( "不是儲存格選擇模式." );
+if( document.CellMode )  alert( "儲存格選取模式." );
+else  alert( "不是儲存格選取模式." );
 ```
 
 ### \[VBScript\]
 
 ```vbscript
 If document.CellMode Then
-alert( "儲存格選擇模式." )
+alert( "儲存格選取模式." )
 Else
-alert( "不是儲存格選擇模式." )
+alert( "不是儲存格選取模式." )
 End If
 ```
 

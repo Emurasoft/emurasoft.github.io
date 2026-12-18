@@ -33,16 +33,16 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_FONT\_CHARSET | 設定要一個要顯示的字元集。 | (int)nCharset<br> 指定一個以 CHARSET\_ 為開始值的字元集。 | 不使用。 |
 | EI\_GET\_FONT\_CP | 檢索所使用的字型顯示的代碼頁。 | 不使用。 | (UINT)nCP<br> 該代碼頁。 |
 | EI\_GET\_INPUT\_CP | 檢索所使用的輸入語言的代碼頁。 | 不使用。 | (UINT)nCP<br> 該代碼頁。 |
-| EI\_GET\_SHOW\_TAG | 檢索是否顯示被亮顯的標籤。 | 不使用。 | (BOOL)bShowTag<br> TRUE 表示亮顯標籤。 |
-| EI\_SET\_SHOW\_TAG | 設定是否顯示被亮顯的標籤。 | (BOOL)bShowTag<br> TRUE 表示亮顯標籤。 | 不使用。 |
+| EI\_GET\_SHOW\_TAG | 檢索是否顯示被醒目提示的標籤。 | 不使用。 | (BOOL)bShowTag<br> TRUE 表示醒目提示標籤。 |
+| EI\_SET\_SHOW\_TAG | 設定是否顯示被醒目提示的標籤。 | (BOOL)bShowTag<br> TRUE 表示醒目提示標籤。 | 不使用。 |
 | EI\_GET\_FILE\_NAMEA | 用位元組檢索目前的打開的檔案名。 | (LPSTR)szFileName<br> 指定一個指標指向緩衝區來檢索檔案名。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
 | EI\_GET\_FILE\_NAME\_EX | 用 Unicode 檢索目前打開的檔案名。 | (STRING\_BUF\*)pStringBuf<br> 指定一個指標指向檢索檔案名的 [STRING\_BUF](../structure/string_buf) 結構。 | 不使用。 |
 | EI\_GET\_FILE\_NAMEW | 檢索目前的打開的檔案名，用 Unicode 表示。 | (LPWSTR)szFileName<br> 指定一個指標指向緩衝區來檢索檔案名。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
 | EI\_SET\_FILE\_NAMEW | 重新命名目前打開的檔案名。如果文檔沒有標題，則重新命名文檔標題而不儲存檔案。 | (LPCWSTR)pszName<br> 指定新名稱。 | (HRESULT)hr<br>如果失敗則返回負值。 |
 | EI\_IS\_PROPORTIONAL\_FONT | 檢索是否顯示的字型是成比例的。 | 不使用。 | (BOOL)bProportionalFont |
 | EI\_GET\_NEXT\_BOOKMARK | 尋找下一個書籤位置。 | (int)yLine<br> 指定一個要搜尋的起始邏輯行位置。-1 會從文檔開始處搜尋。 | (int)yLine<br> 返回被搜尋的邏輯行。-1 會被返回如果沒有被尋找到任何符合的結果的話。 |
-| EI\_GET\_HILITE\_FIND | 檢索被搜尋的字串是否被亮顯。 | 不使用。 | (BOOL)bShowFindHilite |
-| EI\_SET\_HILITE\_FIND | 設定被搜尋的字串是否被亮顯。 | (BOOL)bShowFindHilite | 不使用。 |
+| EI\_GET\_HILITE\_FIND | 檢索被搜尋的字串是否被醒目提示。 | 不使用。 | (BOOL)bShowFindHilite |
+| EI\_SET\_HILITE\_FIND | 設定被搜尋的字串是否被醒目提示。 | (BOOL)bShowFindHilite | 不使用。 |
 | EI\_GET\_APP\_VERSIONA | 檢索版本名稱為一個 ANSI 字串。 | (LPSTR)szVersionName<br> 指定一個指標指向一個緩衝區來檢索版本字串。緩衝區必須是 MAX\_PATH 字元長度包括終止空字元。 | 不使用。 |
 | EI\_GET\_APP\_VERSIONW | 檢索版本名稱為一個 Unicode 字串。 | (LPWSTR)szVersionName<br> 指定一個指標指向一個緩衝區來檢索版本字串。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
 | EI\_GET\_READ\_ONLY | 檢索文檔是否為唯讀模式。 | 不使用。 | (BOOL)bReadOnly |
@@ -91,8 +91,8 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_CSV | 檢索目前的 CSV 模式的索引，如果不是 CSV 模式，則返回 -1。 | 不使用。 | (int)iCSV |
 | EI\_GET\_PRINT\_PAGES | 檢索目前指定列印的頁數。僅能用於使用中的文檔。 | (BOOL)bSelOnly<br>指定是否僅計算選取區域的頁數。 | (int)nPages |
 | EI\_GET\_COMBINE\_HISTORY | 檢索能顯示是否要在復原記錄中把下個變更與上一個變更合併為一個的旗標。 | 不使用。 | (BOOL)bCombine |
-| EI\_GET\_CELL\_MODE | 檢索旗標，顯示選擇模式是否是儲存格選擇模式。 | 不使用。 | (BOOL)bCellMode |
-| EI\_SET\_CELL\_MODE | 設定旗標，顯示選擇模式是否是儲存格選擇模式。 | (BOOL)bCellMode | 不使用。 |
+| EI\_GET\_CELL\_MODE | 檢索旗標，顯示選取模式是否是儲存格選取模式。 | 不使用。 | (BOOL)bCellMode |
+| EI\_SET\_CELL\_MODE | 設定旗標，顯示選取模式是否是儲存格選取模式。 | (BOOL)bCellMode | 不使用。 |
 | EI\_GET\_UNTITLED | 檢索顯示文檔是否未命名的旗標。 | 不使用。 | (BOOL)bUntitled |
 | EI\_GET\_DPI | 檢索目前的監視器的 DPI 值。 | 不使用。 | (long)nDPI |
 | EI\_GET\_FILTER\_VISIBLE\_LINES\_ABOVE | 檢索用篩選器符合的行以上的可見行數。 | 不使用。 | (long)nLines |
@@ -121,8 +121,8 @@ lParam = (LPARAM)lParam;
 | EI\_WM\_THEMECHANGED | 在對話方塊程序中的 WM\_THEMECHANGED 消息內部呼叫，以支援很暗的模式。 | (HWND)hWnd | 不使用。 |
 | EI\_INIT\_LISTVIEW | 初始化一個清單檢視控制項以支援很暗模式。 | (HWND)hWnd | 不使用。 |
 | EI\_GET\_VIEW\_FONT | 檢索目前的選擇的編輯器字型的控制代碼。 | 不使用。 | (HFONT)hFont |
-| EI\_GET\_HIDE\_QUOTES | 檢索一個旗標，該旗標指示在 CSV 儲存格選擇模式下是否啟用了「隱藏引號」顯示畫面。 | 不使用。 | (BOOL)bHideQuotes |
-| EI\_SET\_HIDE\_QUOTES | 設定一個旗標，該旗標指示在 CSV儲存格選擇模式下是否啟用了「隱藏引號」顯示畫面。 | (BOOL)bHideQuotes | 不使用。 |
+| EI\_GET\_HIDE\_QUOTES | 檢索一個旗標，該旗標指示在 CSV 儲存格選取模式下是否啟用了「隱藏引號」顯示畫面。 | 不使用。 | (BOOL)bHideQuotes |
+| EI\_SET\_HIDE\_QUOTES | 設定一個旗標，該旗標指示在 CSV儲存格選取模式下是否啟用了「隱藏引號」顯示畫面。 | (BOOL)bHideQuotes | 不使用。 |
 | EI\_ENABLE\_WM\_CHAR | 內部使用。 | 不使用。 | 內部使用。 |
 | EI\_GET\_SYNC | 檢索同步資料夾的路徑。 | (LPWSTR)szDir<br>指定用於檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長，包括終止的 NULL 字元。 | 返回 SYNC\_SETTINGS\_SEND、SYNC\_SETTINGS\_RECEIVE 和 SYNC\_VIA\_NETWORK\_FOLDER 的組合。在這台電腦加入同步資料夾之前，不包含 SYNC\_SETTINGS\_SEND。如果未啟用外掛程式的同步，則返回 0。 |
 | EI\_GET\_SPLIT | 檢索分割狀態。 | 不使用。 | 返回以下值之一：SPLIT\_NONE，SPLIT\_HORZ，SPLIT\_VERT，SPLIT\_BOTH，SPLIT\_2\_HORZ，或 SPLIT\_2\_VERT。 |

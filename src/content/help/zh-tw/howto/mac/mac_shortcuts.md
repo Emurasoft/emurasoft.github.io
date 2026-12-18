@@ -72,7 +72,7 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [顯示剪貼簿記錄](../../cmd/edit/clipboard_history) | ⇧⌘V | ⇧⌘V, ⇧⌘Insert | CTRL+SHIFT+V, CTRL+SHIFT+INSERT
 [貼為系統預設編碼](../../cmd/edit/edit_paste_ansi) | 無 | 無 | ALT+CTRL+V
 [貼上包含換行字元](../../cmd/edit/paste_return) | ⌘J | ⌘J | CTRL+J
-[複製為引用文字並取消選擇](../../cmd/edit/edit_copy_prefix_deselect) | ⌥⌘C | ⌥⌘C | CTRL+SHIFT+Q
+[複製為引用文字並取消選取](../../cmd/edit/edit_copy_prefix_deselect) | ⌥⌘C | ⌥⌘C | CTRL+SHIFT+Q
 [剪下行](../../cmd/edit/edit_cut_line) | ⌥⌘X | ⌘L | CTRL+L
 [刪除行](../../cmd/edit/delete_line) | ⇧⌘L | ⇧⌘L | CTRL+SHIFT+L
 [重複行](../../cmd/insert/duplicate_line) | ⌥⇧⌘↓ | ⇧⌘Y | CTRL+SHIFT+Y
@@ -152,7 +152,7 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [尋找上一個](../../cmd/search/edit_repeat_back) | ⇧⌘G, ⇧F3 | ⇧F3 | SHIFT+F3
 [尋找下一個字](../../cmd/search/find_next_word) | ⌥⌘G, ⌘F3 | ⌘F3 | Ctrl+F3
 [尋找上一個字](../../cmd/search/find_prev_word) | ⌥⇧⌘G, ⇧⌘F3 | ⇧⌘F3 | CTRL+SHIFT+F3
-[取消尋找亮顯](../../cmd/search/erase_find_hilite) | ⌥F3 | ⌥F3 | ALT+F3
+[取消尋找醒目提示](../../cmd/search/erase_find_hilite) | ⌥F3 | ⌥F3 | ALT+F3
 [取代](../../cmd/search/edit_replace) | ⌥⌘F | ⌘H | CTRL+H
 [多檔尋找](../../cmd/search/grep) | ⇧⌘F | ⇧⌘F | CTRL+SHIFT+F
 [多檔取代](../../cmd/search/replace_in_files) | ⌥⇧⌘F | ⇧⌘H | CTRL+SHIFT+H
@@ -160,7 +160,7 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [將焦點設在篩選工具列](../../cmd/search/focus_filter_bar) | ⇧⌘D | ⇧⌘D | CTRL+SHIFT+D
 [尋找下一個警告/Unicode 字元](../../cmd/search/find_next_unicode) | F9 | F9 | F9
 [尋找上一個警告/Unicode 字元](../../cmd/search/find_prev_unicode) | ⇧F9 | ⇧F9 | SHIFT+F9
-[清除 Unicode 亮顯](../../cmd/search/erase_unicode_hilite) | ⌥F9 | ⌥F9 | ALT+F9
+[清除 Unicode 醒目提示](../../cmd/search/erase_unicode_hilite) | ⌥F9 | ⌥F9 | ALT+F9
 [下一個拼字錯誤](../../cmd/edit/spell_next) | ⌘; | ⌘M | CTRL+M
 [上一個拼字錯誤](../../cmd/edit/spell_prev) | ⌥⌘; | ⇧⌘M | CTRL+SHIFT+M
 [跳躍到下一個](../../cmd/edit/jump_next) | ⌘', F4 | F4 | F4
@@ -210,15 +210,15 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 
 命令 | Mac 預設 | Windows 樣式 | EmEditor for Windows
 --|--|--|--
-[選擇字元](../../cmd/edit/select_char) | F8 | F8 | F8
+[選取字元](../../cmd/edit/select_char) | F8 | F8 | F8
 [選擇行](../../cmd/edit/select_line) | ⌘F8 | ⌘F8 | CTRL+F8
-[垂直選擇](../../cmd/edit/select_box) | ⇧⌘F8 | ⇧⌘F8 | CTRL+Shift+F8
-[選擇單字](../../cmd/edit/select_word) | ⌥F8 | ⌥F8 | ALT+F8
+[垂直選取](../../cmd/edit/select_box) | ⇧⌘F8 | ⇧⌘F8 | CTRL+Shift+F8
+[選取單字](../../cmd/edit/select_word) | ⌥F8 | ⌥F8 | ALT+F8
 [交換開始位置和結束位置](../../cmd/edit/switch_start_end_select) | ⇧F8 | ⇧F8 | Shift + F8
-[向上延伸一行 (垂直選擇模式)](../../cmd/edit/box_extend_up) | ⌃⇧↑ | ⌥⌘↑ | ALT+CTRL+向上鍵
-[向下延伸一行 (垂直選擇模式)](../../cmd/edit/box_extend_down) | ⌃⇧↓ | ⌥⌘↓ | ALT+CTRL+向下鍵
-[向左延伸一個字元 (垂直選擇模式)](../../cmd/edit/box_extend_left) | ⌃⇧← | ⌥⌘← | ALT+CTRL+向左鍵
-[向右延伸一個字元 (垂直選擇模式)](../../cmd/edit/box_extend_right) | ⌃⇧→ | ⌥⌘→ | ALT+CTRL+向右鍵
+[向上延伸一行 (垂直選取模式)](../../cmd/edit/box_extend_up) | ⌃⇧↑ | ⌥⌘↑ | ALT+CTRL+向上鍵
+[向下延伸一行 (垂直選取模式)](../../cmd/edit/box_extend_down) | ⌃⇧↓ | ⌥⌘↓ | ALT+CTRL+向下鍵
+[向左延伸一個字元 (垂直選取模式)](../../cmd/edit/box_extend_left) | ⌃⇧← | ⌥⌘← | ALT+CTRL+向左鍵
+[向右延伸一個字元 (垂直選取模式)](../../cmd/edit/box_extend_right) | ⌃⇧→ | ⌥⌘→ | ALT+CTRL+向右鍵
 [取消多選區最上方選取](../../cmd/edit/cancel_top_sel) | ⌃⌥⌘↓ | ⌥⇧⌘↓ | ALT+CTRL+SHIFT+向下鍵
 [取消多選區最下方選取](../../cmd/edit/cancel_bottom_sel) | ⌃⌥⌘↑ | ⌥⇧⌘↑ | ALT+CTRL+SHIFT+向上鍵
 [取消](../../cmd/edit/escape) | Esc | Esc | ESC
@@ -262,16 +262,16 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [視窗底部](../../cmd/edit/window_bottom) | ⌃⌥Page Down | ⌥Page Down | ALT+PAGE DOWN
 [向上捲動一行](../../cmd/window/scroll_up) | ⌥⌘↑ | ⌘↑ | CTRL+向上鍵
 [向下捲動一行](../../cmd/window/scroll_down) | ⌥⌘↓ | ⌘↓ | CTRL+向下鍵
-[上邊緣 (僅限儲存格選擇模式)](../../cmd/csv/top_edge) | 無 | 無 | CTRL+向上鍵 (僅限儲存格選擇模式)
-[下邊緣 (僅限儲存格選擇模式)](../../cmd/csv/bottom_edge) | 無 | 無 | CTRL+向下鍵 (僅限儲存格選擇模式)
-[左邊緣 (僅限儲存格選擇模式)](../../cmd/csv/left_edge) | 無 | 無 | CTRL+向左鍵 (僅限儲存格選擇模式)
-[右邊緣 (僅限儲存格選擇模式)](../../cmd/csv/right_edge) | 無 | 無 | CTRL+向右鍵 (僅限儲存格選擇模式)
-[延伸到上邊緣 (僅限儲存格選擇模式)](../../cmd/csv/shift_top_edge) | 無 | 無 | CTRL+SHIFT+向上鍵 (僅限儲存格選擇模式)
-[延伸到下邊緣 (僅限儲存格選擇模式)](../../cmd/csv/shift_bottom_edge) | 無 | 無 | CTRL+SHIFT+向下鍵 (僅限儲存格選擇模式)
-[延伸到左邊緣 (僅限儲存格選擇模式)](../../cmd/csv/shift_left_edge) | 無 | 無 | CTRL+SHIFT+向左鍵 (僅限儲存格選擇模式)
-[延伸到右邊緣 (僅限儲存格選擇模式)](../../cmd/csv/shift_right_edge) | 無 | 無 | CTRL+SHIFT+向右鍵 (僅限儲存格選擇模式)
-[編輯儲存格 (僅限儲存格選擇模式)](../../cmd/csv/csv_edit_cell) | 無 | 無 | F2 (僅限儲存格選擇模式)
-[清除內容 (僅限儲存格選擇模式)](../../cmd/csv/clear_contents) | 無 | 無 | **DELETE** 鍵 (僅限儲存格選擇模式)
+[上邊緣 (僅限儲存格選取模式)](../../cmd/csv/top_edge) | 無 | 無 | CTRL+向上鍵 (僅限儲存格選取模式)
+[下邊緣 (僅限儲存格選取模式)](../../cmd/csv/bottom_edge) | 無 | 無 | CTRL+向下鍵 (僅限儲存格選取模式)
+[左邊緣 (僅限儲存格選取模式)](../../cmd/csv/left_edge) | 無 | 無 | CTRL+向左鍵 (僅限儲存格選取模式)
+[右邊緣 (僅限儲存格選取模式)](../../cmd/csv/right_edge) | 無 | 無 | CTRL+向右鍵 (僅限儲存格選取模式)
+[延伸到上邊緣 (僅限儲存格選取模式)](../../cmd/csv/shift_top_edge) | 無 | 無 | CTRL+SHIFT+向上鍵 (僅限儲存格選取模式)
+[延伸到下邊緣 (僅限儲存格選取模式)](../../cmd/csv/shift_bottom_edge) | 無 | 無 | CTRL+SHIFT+向下鍵 (僅限儲存格選取模式)
+[延伸到左邊緣 (僅限儲存格選取模式)](../../cmd/csv/shift_left_edge) | 無 | 無 | CTRL+SHIFT+向左鍵 (僅限儲存格選取模式)
+[延伸到右邊緣 (僅限儲存格選取模式)](../../cmd/csv/shift_right_edge) | 無 | 無 | CTRL+SHIFT+向右鍵 (僅限儲存格選取模式)
+[編輯儲存格 (僅限儲存格選取模式)](../../cmd/csv/csv_edit_cell) | 無 | 無 | F2 (僅限儲存格選取模式)
+[清除內容 (僅限儲存格選取模式)](../../cmd/csv/clear_contents) | 無 | 無 | **DELETE** 鍵 (僅限儲存格選取模式)
 [上一儲存格](../../cmd/csv/prev_cell) | ⌃⌥← | ⌥⇧← | ALT+SHIFT+向左鍵
 [下一儲存格](../../cmd/csv/next_cell) | ⌃⌥→ | ⌥⇧→ | ALT+SHIFT+向右鍵
 [上一節點](../../cmd/edit/outline_prev_node) | ⌃⌥↑ | ⌥↑ | Alt+Up

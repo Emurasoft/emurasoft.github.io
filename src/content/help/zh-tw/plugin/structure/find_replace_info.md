@@ -49,7 +49,7 @@ typedef struct _FIND_REPLACE_INFO {
 | FLAG\_FIND\_REGEX\_ONIGMO | 把 Onigmo 作為規則運算式引擎，Ruby 語法。 |
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 為重複搜尋儲存搜尋過的字串。 |
-| FLAG\_FIND\_SELECT\_ALL | 選擇所有符合的字串。 |
+| FLAG\_FIND\_SELECT\_ALL | 選取所有符合的字串。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 區分 CR 和 LF 。 |
 | FLAG\_FIND\_SEL\_ONLY | 僅搜尋選區。 |
 | FLAG\_REPLACE\_ALL | 取代所有符合結果。 |

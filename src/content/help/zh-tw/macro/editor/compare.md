@@ -29,7 +29,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeCompareQuality3 | 中等速度。 |
 | eeCompareQuality4 | 較精確的方法。 |
 | eeCompareQuality5 | 搜尋整個檔案最精確的方法（有一定的限制）。 |
-| eeCompareQuick | 快速比較，不會亮顯差異。此旗標不能與除 eeCompareQuiet 之外的其他選項結合使用。 |
+| eeCompareQuick | 快速比較，不會醒目提示差異。此旗標不能與除 eeCompareQuiet 之外的其他選項結合使用。 |
 | eeCompareQuiet | 不顯示任何輸出消息。 |
 | eeCompareReport3Col | 使用 3 欄格式輸出報告。 |
 | eeCompareReportDiffOnly | 僅報告不相同的行。 |
@@ -40,7 +40,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeCompareSwitchNoWrap | 切換到不換行。 |
 | eeCompareSyncCaret | 同步游標位置。 |
 | eeCompareSyncScrollHorz | 同步水平捲動。 |
-| eeCompareSyncScrollOnly | 顯示比較文檔但不用亮顯差異。 |
+| eeCompareSyncScrollOnly | 顯示比較文檔但不用醒目提示差異。 |
 | eeCompareSyncScrollVert | 同步垂直捲動。 |
 | eeCompareTileHorz | 水平平鋪檔案。 |
 | eeCompareTileVert | 垂直平鋪檔案。 |

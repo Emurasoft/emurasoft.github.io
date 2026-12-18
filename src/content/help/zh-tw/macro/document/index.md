@@ -6,7 +6,7 @@
 | --- | --- |
 | [`ActiveString`](active_string) | 檢索滑鼠指標所指位置的使用中字串。 |
 | [`BookmarkCount`](bookmark_count) | 檢索文檔中的書籤數。 |
-| [`CellMode`](cell_mode) | 設定或檢索一個旗標來顯示選擇模式是否是儲存格選擇模式。 |
+| [`CellMode`](cell_mode) | 設定或檢索一個旗標來顯示選取模式是否是儲存格選取模式。 |
 | [`Config`](config) | 檢索 [`Config` 對象](../config/index)。 |
 | [`ConfigName`](document_configname) | 檢索或設定目前的組態名稱。 |
 | [`Csv`](csv) | 檢索 [`Csv` 對象](../csv/index)。 |
@@ -16,9 +16,9 @@
 | [`FontCategory`](document_fontcategory) | 檢索或設定目前的字型類別。 |
 | [`FullName`](document_fullname) | 檢索文檔的完整路徑以及檔案名稱。 |
 | [`HeadingLines`](heading_lines) | 檢索或設定標題的行數 (不能捲動的區域)。 |
-| [`HideQuotes`](hide_quotes) | 檢索或設定一個旗標，該旗標指示在 CSV 儲存格選擇模式下是否啟用了「隱藏引號」顯示畫面。 |
-| [`HighlightFind`](document_hightlightfind) | 決定是否要亮顯搜尋字串。 |
-| [`HighlightTag`](document_hightlighttag) | 決定是否要亮顯標籤。 |
+| [`HideQuotes`](hide_quotes) | 檢索或設定一個旗標，該旗標指示在 CSV 儲存格選取模式下是否啟用了「隱藏引號」顯示畫面。 |
+| [`HighlightFind`](document_hightlightfind) | 決定是否要醒目提示搜尋字串。 |
+| [`HighlightTag`](document_hightlighttag) | 決定是否要醒目提示標籤。 |
 | [`MemorySize`](memory_size) | 檢索或設定文檔的每個大記憶體區塊的最大大小，以 2 的冪次表示。 |
 | [`Name`](document_name) | 檢索不帶路徑的文檔的檔案名，或重新命名文檔的檔案名。如果文檔沒有標題，則重新命名文檔標題而不儲存檔案。 |
 | [`NarrowingBottom`](narrowing_bottom) | 檢索或設定僅編輯區域的底部 ( y 軸)。 |
@@ -59,7 +59,7 @@
 | [`LogicalToSerial`](logicaltoserial) | 將指定位置的邏輯坐標轉換為從 1 開始的串行位置。 |
 | [`LogicalToView`](logicaltoview) | 將指定位置的邏輯坐標轉換為顯示坐標，並檢索 [`Point` 對象](../point/index) 中的位置。 |
 | [`MoveColumn`](movecolumn) | 在 CSV 模式下移動或複製指定欄。 |
-| [`Numbering`](numbering) | 在游標位置或垂直選擇處，插入編號。 |
+| [`Numbering`](numbering) | 在游標位置或垂直選取處，插入編號。 |
 | [`PivotTable`](pivot_table) | 在 CSV 文檔中建立樞紐分析表。 |
 | [`RearrangeColumns`](rearrange_columns) | 重排 CSV 欄。 |
 | [`Redo`](document_redo) | 用 [**Undo** 命令](../../cmd/edit/edit_undo) 重做上次復原的動作。 |

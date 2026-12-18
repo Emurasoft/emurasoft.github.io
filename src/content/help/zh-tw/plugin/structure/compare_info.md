@@ -40,17 +40,17 @@ typedef struct _COMPARE_INFO {
 | COMPARE\_QUALITY\_3 | 中等速度。 |
 | COMPARE\_QUALITY\_4 | 較精確的方法。 |
 | COMPARE\_QUALITY\_5 | 搜尋整個檔案最精確的方法（有一定的限制）。 |
-| COMPARE\_QUICK | 快速比較，不會亮顯差異。此旗標不能與除 COMPARE\_QUIET 之外的其他選項結合使用。 |
+| COMPARE\_QUICK | 快速比較，不會醒目提示差異。此旗標不能與除 COMPARE\_QUIET 之外的其他選項結合使用。 |
 | COMPARE\_QUIET | 不顯示任何匯出消息。 |
 | COMPARE\_RESET | 重設比較或同步捲動模式並清除比較結果。 |
 | COMPARE\_RESET\_AFTER | 重設比較或同步捲動模式並在比較和報告生成後清除比較結果。另外，必須被指定 COMPARE\_GENERATE\_REPORT。 |
 | COMPARE\_RESTORE\_POS | 完成後恢復視窗位置。 |
 | COMPARE\_SPLIT\_VERT | 垂直分割視窗以顯示文檔。 |
-| COMPARE\_SPLIT\_VIEW\_ONLY | 在分割視窗中顯示兩個文檔，而不亮顯差異。 |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 在分割視窗中顯示兩個文檔，而不醒目提示差異。 |
 | COMPARE\_SWITCH\_NO\_WRAP | 切換到不換行。 |
 | COMPARE\_SYNC\_CARET | 同步游標位置。 |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 同步水平捲動。 |
-| COMPARE\_SYNC\_SCROLL\_ONLY | 顯示比較文檔但不用亮顯顯示差異。 |
+| COMPARE\_SYNC\_SCROLL\_ONLY | 顯示比較文檔但不用醒目提示顯示差異。 |
 | COMPARE\_SYNC\_SCROLL\_VERT | 同步垂直捲動。 |
 | COMPARE\_TILE\_HORZ | 水平平鋪檔案。 |
 | COMPARE\_TILE\_VERT | 垂直平鋪檔案。 |
