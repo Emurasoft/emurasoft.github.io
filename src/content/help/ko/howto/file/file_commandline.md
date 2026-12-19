@@ -353,7 +353,7 @@ UTF-16LE 파일 c:\\test\\utf16.txt를 유니코드 서명이 없는 UTF-8로 �
 
 AI 앱이 EmEditor에 연결하기 위해 실행하는 명령입니다. EmEditor 창은 열리지 않으며, 명령 프롬프트 창에 직접 입력하여 사용하는 명령이 아닙니다.
 
-AI 앱에 서버를 추가하려면 유형으로 STDIO를 선택하고, 명령에 `EmEditor.exe`의 전체 경로를, 인수에 `/mcp`를 지정하십시오. Microsoft Store, `.appinstaller` 및 `.msix` 버전에서는 명령에 `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe`를 지정하십시오.
+AI 앱에 서버를 추가하려면 유형으로 STDIO를 선택하고, 명령에 `emeditor.exe`를, 인수에 `/mcp`를 지정하십시오. 휴대용 버전에서는 명령에 `EmEditor.exe`의 전체 경로를 지정하십시오.
 
 Mac에서는 명령에 `/Applications/EmEditor.app/Contents/MacOS/EmEditor`를 지정하십시오. EmEditor for Mac v26.5.1 이상이 필요합니다.
 

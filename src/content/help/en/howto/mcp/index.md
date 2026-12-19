@@ -14,11 +14,11 @@ An AI app starts the EmEditor MCP server by running EmEditor with the [`/mcp` op
 
 | EmEditor | Command | Argument |
 | --- | --- | --- |
-| Microsoft Store, `.appinstaller`, and `.msix` versions | `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe` | `/mcp` |
-| `.msi` and portable versions | The full path of `EmEditor.exe`, such as `C:\Program Files\EmEditor\EmEditor.exe` | `/mcp` |
+| Microsoft Store, `.appinstaller`, `.msix`, and `.msi` versions | `emeditor.exe` | `/mcp` |
+| Portable version | The full path of `EmEditor.exe` in your EmEditor folder | `/mcp` |
 | EmEditor for Mac | `/Applications/EmEditor.app/Contents/MacOS/EmEditor` | `/mcp` |
 
-- If the app does not expand `%LOCALAPPDATA%`, specify the actual path, such as `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`.
+- If the app cannot find `emeditor.exe`, restart the app, or use the full path: `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe` for the Microsoft Store, `.appinstaller`, and `.msix` versions, or usually `C:\Program Files\EmEditor\EmEditor.exe` for the `.msi` version.
 - On a Mac, `/mcp` requires EmEditor for Mac v26.5.1 or later. In v26.5.0, set the command to `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp` without an argument.
 - With `/mcp`, EmEditor does not open a window. It runs `emeditor-mcp`, which connects the AI app to the running EmEditor.
 

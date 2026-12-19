@@ -355,7 +355,7 @@ c:\\test のフォルダー上の拡張子が htm または txt のファイル�
 
 AI アプリが EmEditor に接続するために実行するコマンドです。EmEditor のウィンドウは開きません。コマンド プロンプトに直接入力して使用するものではありません。
 
-AI アプリにサーバーを追加するには、種類として STDIO を選択し、コマンドに `EmEditor.exe` のフル パス、引数に `/mcp` を指定します。Microsoft Store 版、`.appinstaller` 版、および `.msix` 版では、コマンドに `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe` を指定します。
+AI アプリにサーバーを追加するには、種類として STDIO を選択し、コマンドに `emeditor.exe`、引数に `/mcp` を指定します。ポータブル版では、コマンドに `EmEditor.exe` のフル パスを指定します。
 
 Mac では、コマンドに `/Applications/EmEditor.app/Contents/MacOS/EmEditor` を指定します。EmEditor for Mac v26.5.1 以降が必要です。
 

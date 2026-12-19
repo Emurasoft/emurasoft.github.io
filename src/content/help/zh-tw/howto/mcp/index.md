@@ -14,11 +14,11 @@ AI 應用程式透過使用 [`/mcp` 選項](../file/file_commandline#commandline
 
 | EmEditor | 命令 | 引數 |
 | --- | --- | --- |
-| Microsoft Store、`.appinstaller` 和 `.msix` 版本 | `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe` | `/mcp` |
-| `.msi` 安裝程式版和可攜式版 | `EmEditor.exe` 的完整路徑，例如 `C:\Program Files\EmEditor\EmEditor.exe` | `/mcp` |
+| Microsoft Store、`.appinstaller`、`.msix` 和 `.msi` 安裝程式版 | `emeditor.exe` | `/mcp` |
+| 可攜式版 | EmEditor 資料夾中 `EmEditor.exe` 的完整路徑 | `/mcp` |
 | EmEditor for Mac | `/Applications/EmEditor.app/Contents/MacOS/EmEditor` | `/mcp` |
 
-- 如果應用程式不展開 `%LOCALAPPDATA%`，請指定實際路徑，例如 `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`。
+- 如果應用程式找不到 `emeditor.exe`，請重新啟動該應用程式，或使用完整路徑：Microsoft Store、`.appinstaller` 和 `.msix` 版本為 `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`，`.msi` 安裝程式版通常為 `C:\Program Files\EmEditor\EmEditor.exe`。
 - 在 Mac 上，`/mcp` 需要 EmEditor for Mac v26.5.1 或更新版本。在 v26.5.0 中，請將命令設為 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`，不要指定引數。
 - 指定 `/mcp` 時，EmEditor 不會開啟視窗，而是執行 `emeditor-mcp`，將 AI 應用程式連線到正在執行的 EmEditor。
 

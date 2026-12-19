@@ -355,7 +355,7 @@ uses the "Focus Mode" layout.
 
 An AI app runs this command to connect to EmEditor. It does not open an EmEditor window, and it is not intended to be typed in a Command Prompt window.
 
-To add the server to an AI app, select the STDIO type, set the command to the full path of `EmEditor.exe`, and set the argument to `/mcp`. For the Microsoft Store, `.appinstaller`, and `.msix` versions, use `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe` as the command.
+To add the server to an AI app, select the STDIO type, set the command to `emeditor.exe`, and set the argument to `/mcp`. For the portable version, use the full path of `EmEditor.exe` as the command.
 
 On a Mac, set the command to `/Applications/EmEditor.app/Contents/MacOS/EmEditor`. This requires EmEditor for Mac v26.5.1 or later.
 

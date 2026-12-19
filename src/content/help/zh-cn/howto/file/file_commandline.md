@@ -353,7 +353,7 @@
 
 AI 应用运行此命令来连接 EmEditor。此命令不会打开 EmEditor 窗口，也不适合在命令提示符窗口中直接输入使用。
 
-要将服务器添加到 AI 应用，请选择 STDIO 类型，将命令设为 `EmEditor.exe` 的完整路径，并将参数设为 `/mcp`。对于 Microsoft Store、`.appinstaller` 和 `.msix` 版本，请将命令设为 `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe`。
+要将服务器添加到 AI 应用，请选择 STDIO 类型，将命令设为 `emeditor.exe`，并将参数设为 `/mcp`。对于便携版，请将命令设为 `EmEditor.exe` 的完整路径。
 
 在 Mac 上，请将命令设为 `/Applications/EmEditor.app/Contents/MacOS/EmEditor`。这需要 EmEditor for Mac v26.5.1 或更高版本。
 
