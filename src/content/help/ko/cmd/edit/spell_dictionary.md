@@ -6,7 +6,18 @@
 
 ## 설명
 
-맞춤법 검사에 사용할 이 사전을 선택합니다. EmEditor 설치 프로그램에는 미국 영어 사전이 포함되어 있습니다. 추가 사전은 **[OpenOffice.org wiki](https://wiki.openoffice.org/wiki/Dictionaries)**에서 다운로드할 수 있습니다. 사전을 추가하려면 `*.dic` 및 `*.aff` 파일을 EmEditor 설치 폴더(보통 C:\\Program Files\\EmEditor\\Dictionaries)의 **Dictionaries** 하위 폴더에 복사하십시오.
+맞춤법 검사에 사용할 이 사전을 선택합니다. Windows용 EmEditor에는 미국 영어 사전이 포함되어 있습니다. 추가 사전은 [OpenOffice.org wiki](https://wiki.openoffice.org/wiki/Dictionaries)에서 다운로드할 수 있습니다.
+
+### 사전을 추가하려면
+
+사전의 `.dic` 파일과 `.aff` 파일은 `de_DE.dic`과 `de_DE.aff`처럼 이름이 같아야 합니다. 복사할 위치는 EmEditor 버전에 따라 다릅니다.
+
+- **이전 설치 프로그램(MSI) 버전과 휴대용 버전**: EmEditor 폴더의 **Dictionaries** 하위 폴더에 파일을 복사하십시오. 이전 설치 프로그램의 경우 보통 `%LOCALAPPDATA%\Programs\EmEditor\Dictionaries`입니다.
+- **스토어 버전과 MSIX 버전**: 설치 폴더는 Windows가 보호하므로 별도의 폴더를 사용하십시오.
+  1. `C:\Dictionaries`와 같은 폴더를 만들고 파일을 복사하십시오. 폴더 경로에는 영문자와 숫자만 사용하십시오.
+  2. EmEditor를 닫고 레지스트리 편집기를 실행하여 `HKEY_CURRENT_USER\Software\EmSoft\EmEditor v3\Common`을 여십시오.
+  3. `DicFolder`라는 문자열 값을 만들고 폴더 경로로 설정하십시오.
+  4. EmEditor를 다시 시작하십시오. 이후 EmEditor는 이 폴더의 사전만 사용합니다. 포함된 사전으로 되돌리려면 `DicFolder` 값을 삭제하십시오.
 
 ## 실행하는 방법
 
