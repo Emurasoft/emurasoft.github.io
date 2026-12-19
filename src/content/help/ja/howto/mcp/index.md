@@ -18,7 +18,7 @@ AI アプリは、[`/mcp` オプション](../file/file_commandline#commandline-
 | ポータブル版 | EmEditor のフォルダーにある `EmEditor.exe` のフル パス | `/mcp` |
 | EmEditor for Mac | `/Applications/EmEditor.app/Contents/MacOS/EmEditor` | `/mcp` |
 
-- アプリが `emeditor.exe` を見つけられない場合は、アプリを再起動するか、フル パスを指定してください。Microsoft Store 版、`.appinstaller` 版、`.msix` 版では `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`、`.msi` インストーラー版では通常 `C:\Program Files\EmEditor\EmEditor.exe` です。
+- アプリが `emeditor.exe` を見つけられない場合は、アプリを再起動するか、フル パスを指定してください。Microsoft Store 版、`.appinstaller` 版、`.msix` 版では `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`、`.msi` インストーラー版では通常 `C:\Users\Example\AppData\Local\Programs\EmEditor\EmEditor.exe` です。
 - Mac で `/mcp` を使用するには、EmEditor for Mac v26.5.1 以降が必要です。v26.5.0 では、コマンドに `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp` を指定し、引数は指定しません。
 - `/mcp` を指定すると、EmEditor のウィンドウは開きません。AI アプリを実行中の EmEditor に接続する `emeditor-mcp` が実行されます。
 

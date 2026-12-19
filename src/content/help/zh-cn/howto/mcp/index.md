@@ -18,7 +18,7 @@ AI 应用通过使用 [`/mcp` 选项](../file/file_commandline#commandline-optio
 | 便携版 | EmEditor 文件夹中 `EmEditor.exe` 的完整路径 | `/mcp` |
 | EmEditor for Mac | `/Applications/EmEditor.app/Contents/MacOS/EmEditor` | `/mcp` |
 
-- 如果应用找不到 `emeditor.exe`，请重新启动该应用，或使用完整路径：Microsoft Store、`.appinstaller` 和 `.msix` 版本为 `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`，`.msi` 安装程序版通常为 `C:\Program Files\EmEditor\EmEditor.exe`。
+- 如果应用找不到 `emeditor.exe`，请重新启动该应用，或使用完整路径：Microsoft Store、`.appinstaller` 和 `.msix` 版本为 `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`，`.msi` 安装程序版通常为 `C:\Users\Example\AppData\Local\Programs\EmEditor\EmEditor.exe`。
 - 在 Mac 上，`/mcp` 需要 EmEditor for Mac v26.5.1 或更高版本。在 v26.5.0 中，请将命令设为 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`，不要指定参数。
 - 指定 `/mcp` 时，EmEditor 不会打开窗口，而是运行 `emeditor-mcp`，将 AI 应用连接到正在运行的 EmEditor。
 

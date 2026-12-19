@@ -18,7 +18,7 @@ AI 앱은 [`/mcp` 옵션](../file/file_commandline#commandline-options)을 지�
 | 휴대용 버전 | EmEditor 폴더에 있는 `EmEditor.exe`의 전체 경로 | `/mcp` |
 | EmEditor for Mac | `/Applications/EmEditor.app/Contents/MacOS/EmEditor` | `/mcp` |
 
-- 앱이 `emeditor.exe`를 찾지 못하면 앱을 다시 시작하거나 전체 경로를 사용하십시오. Microsoft Store, `.appinstaller` 및 `.msix` 버전에서는 `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`, `.msi` 버전에서는 일반적으로 `C:\Program Files\EmEditor\EmEditor.exe`입니다.
+- 앱이 `emeditor.exe`를 찾지 못하면 앱을 다시 시작하거나 전체 경로를 사용하십시오. Microsoft Store, `.appinstaller` 및 `.msix` 버전에서는 `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`, `.msi` 버전에서는 일반적으로 `C:\Users\Example\AppData\Local\Programs\EmEditor\EmEditor.exe`입니다.
 - Mac에서 `/mcp`를 사용하려면 EmEditor for Mac v26.5.1 이상이 필요합니다. v26.5.0에서는 명령에 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`를 지정하고 인수는 지정하지 마십시오.
 - `/mcp`를 지정하면 EmEditor 창이 열리지 않습니다. AI 앱을 실행 중인 EmEditor에 연결하는 `emeditor-mcp`가 실행됩니다.
 
