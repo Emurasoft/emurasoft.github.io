@@ -76,13 +76,13 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [剪下行](../../cmd/edit/edit_cut_line) | ⌥⌘X | ⌘L | CTRL+L
 [刪除行](../../cmd/edit/delete_line) | ⇧⌘L | ⇧⌘L | CTRL+SHIFT+L
 [重複行](../../cmd/insert/duplicate_line) | ⌥⇧⌘↓ | ⇧⌘Y | CTRL+SHIFT+Y
-[向上移動行](../../cmd/edit/move_line_up) | ⌥⌘[ | ⇧⌘↑ | CTRL + SHIFT + UP
-[向下移動行](../../cmd/edit/move_line_down) | ⌥⌘] | ⇧⌘↓ | CTRL + SHIFT + DOWN
+[將此行上移](../../cmd/edit/move_line_up) | ⌥⌘[ | ⇧⌘↑ | CTRL + SHIFT + UP
+[將此行下移](../../cmd/edit/move_line_down) | ⌥⌘] | ⇧⌘↓ | CTRL + SHIFT + DOWN
 [在上方插入一行](../../cmd/insert/line_open_above) | ⇧↩ | ⇧↩ | SHIFT+ENTER
 [在下方插入一行](../../cmd/insert/line_open_below) | ⇧⌘↩ | ⇧⌘↩ | CTRL+SHIFT+ENTER
-[全選](../../cmd/edit/edit_select_all) | ⌘A | ⌘A | CTRL+A
-[選取所有符合結果](../../cmd/search/select_all_occurrences) | ⇧⌘A | ⇧⌘A | CTRL+Shift+A
-[添加下一個符合結果](../../cmd/search/add_next_occurrence) | ⌘R | ⌘R | CTRL+R
+[全部選取](../../cmd/edit/edit_select_all) | ⌘A | ⌘A | CTRL+A
+[選取所有符合的結果](../../cmd/search/select_all_occurrences) | ⇧⌘A | ⇧⌘A | CTRL+Shift+A
+[加入下一個符合結果](../../cmd/search/add_next_occurrence) | ⌘R | ⌘R | CTRL+R
 [跳躍](../../cmd/edit/jump) | ⌘L | ⌘G | CTRL+G
 [後退](../../cmd/edit/caret_back) | ⌃- | ⌥← | ALT + LEFT
 [前進](../../cmd/edit/caret_forward) | ⌃⇧- | ⌥→ | ALT + RIGHT
@@ -90,11 +90,11 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [還原視窗位置](../../cmd/window/restore_pos) | ⌘9 | ⌘9 | CTRL + 9
 [尋找符合的括弧](../../cmd/edit/next_paren) | ⌃] | ⌘] | CTRL+\]
 [延伸選取到符合的括弧](../../cmd/edit/shift_next_paren) | ⌃⇧] | ⇧⌘] | CTRL+SHIFT+\]
-[搜尋符合的標籤](../../cmd/edit/next_tag) | ⌃. | ⌘. | CTRL+.
-[延伸選取到配對的標籤](../../cmd/edit/shift_next_tag) | ⌃⇧. | ⇧⌘. | CTRL+SHIFT+.
-[重複上一命令](../../cmd/edit/repeat_last_command) | ⇧⌘R | ⇧⌘G | CTRL+Shift+G
+[尋找對應的標籤](../../cmd/edit/next_tag) | ⌃. | ⌘. | CTRL+.
+[延伸選取到對應的標籤](../../cmd/edit/shift_next_tag) | ⌃⇧. | ⇧⌘. | CTRL+SHIFT+.
+[重複上一個命令](../../cmd/edit/repeat_last_command) | ⇧⌘R | ⇧⌘G | CTRL+Shift+G
 [插入/覆寫](../../cmd/insert/insert) | Insert | Insert | Insert
-[目前的組態屬性](../../cmd/tools/customize) | ⌥⌘, | ⌥↩, ⌥⌘, | ALT+ENTER
+[目前組態的屬性](../../cmd/tools/customize) | ⌥⌘, | ⌥↩, ⌥⌘, | ALT+ENTER
 
 ### 插入
 
@@ -106,19 +106,19 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [編號](../../cmd/insert/numbering) | ⌥⌘N | ⌥⌘N | ALT+N
 [插入尖音符號](../../cmd/insert/insert_acute) | 無 | ⌘' | CTRL+'
 [插入抑音符號](../../cmd/insert/insert_grave) | 無 | 無 | CTRL+\`
-[插入抑揚符號](../../cmd/insert/insert_circumflex) | 無 | ⇧⌘6 | CTRL+SHIFT+6
+[插入揚抑符號](../../cmd/insert/insert_circumflex) | 無 | ⇧⌘6 | CTRL+SHIFT+6
 [插入波狀符號](../../cmd/insert/insert_tilde) | 無 | 無 | CTRL+SHIFT+\`
 [插入分音符號](../../cmd/insert/insert_diaeresis) | 無 | ⇧⌘; | CTRL + SHIFT + ;
 [插入下加符號](../../cmd/insert/insert_cedilla) | 無 | 無 | CTRL + ,
 [插入圓環重音符號](../../cmd/insert/insert_ring_above) | 無 | ⇧⌘2 | CTRL+SHIFT+2
 [插入連字符號](../../cmd/insert/insert_ligature) | 無 | ⇧⌘7 | CTRL+SHIFT+7
 [插入畫線符號](../../cmd/insert/insert_stroke) | 無 | ⌘/ | CTRL+/
-[插入變音符號](../../cmd/insert/insert_caron) | 無 | ⌥⇧⌘6 | ALT+SHIFT+6
+[插入抑揚符號](../../cmd/insert/insert_caron) | 無 | ⌥⇧⌘6 | ALT+SHIFT+6
 [插入長音符號](../../cmd/insert/insert_macron) | 無 | 無 | ALT + -
-[插入版權符](../../cmd/insert/insert_copyright) | 無 | 無 | ALT+CTRL+C
-[插入註冊符](../../cmd/insert/insert_registered) | 無 | ⌥⌘R | ALT+CTRL+R
-[插入商標符](../../cmd/insert/insert_trademark) | 無 | ⌥⌘T | ALT+CTRL+T
-[插入歐元符](../../cmd/insert/insert_euro) | 無 | ⌥⌘E | ALT+CTRL+E
+[插入版權符號](../../cmd/insert/insert_copyright) | 無 | 無 | ALT+CTRL+C
+[插入註冊符號](../../cmd/insert/insert_registered) | 無 | ⌥⌘R | ALT+CTRL+R
+[插入商標符號](../../cmd/insert/insert_trademark) | 無 | ⌥⌘T | ALT+CTRL+T
+[插入歐元符號](../../cmd/insert/insert_euro) | 無 | ⌥⌘E | ALT+CTRL+E
 [插入倒轉的驚嘆號](../../cmd/insert/insert_inverted_exclamation) | 無 | ⌥⇧⌘1 | ALT+CTRL+SHIFT+1
 [插入倒轉的問號](../../cmd/insert/insert_inverted_question) | 無 | ⌥⇧⌘/ | ALT+CTRL+SHIFT+/
 
@@ -138,9 +138,9 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 
 命令 | Mac 預設 | Windows 樣式 | EmEditor for Windows
 --|--|--|--
-[設置或清除書籤](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | CTRL+F2 或 Ctrl+K, K
-[轉到本組文件的下一個書籤](../../cmd/bookmarks/bookmark_next) | F2 | F2 | F2
-[轉到本組文件的上一個書籤](../../cmd/bookmarks/bookmark_prev) | ⇧F2 | ⇧F2 | SHIFT+F2
+[切換書籤](../../cmd/bookmarks/bookmark_toggle) | ⌘F2 | ⌘F2 | CTRL+F2 或 Ctrl+K, K
+[此群組中的下一個書籤](../../cmd/bookmarks/bookmark_next) | F2 | F2 | F2
+[此群組中的上一個書籤](../../cmd/bookmarks/bookmark_prev) | ⇧F2 | ⇧F2 | SHIFT+F2
 [清除目前文件中的所有書籤](../../cmd/bookmarks/bookmark_clear) | ⇧⌘F2 | ⇧⌘F2 | CTRL+SHIFT+F2 或 Ctrl+K, L
 
 ### 搜尋
@@ -156,11 +156,11 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [取代](../../cmd/search/edit_replace) | ⌥⌘F | ⌘H | CTRL+H
 [多檔尋找](../../cmd/search/grep) | ⇧⌘F | ⇧⌘F | CTRL+SHIFT+F
 [多檔取代](../../cmd/search/replace_in_files) | ⌥⇧⌘F | ⇧⌘H | CTRL+SHIFT+H
-[焦點移至搜尋工具列](../../cmd/search/focus_find_bar) | ⌘D | ⌘D | CTRL+D
+[將焦點設在搜尋工具列](../../cmd/search/focus_find_bar) | ⌘D | ⌘D | CTRL+D
 [將焦點設在篩選工具列](../../cmd/search/focus_filter_bar) | ⇧⌘D | ⇧⌘D | CTRL+SHIFT+D
 [尋找下一個警告/Unicode 字元](../../cmd/search/find_next_unicode) | F9 | F9 | F9
 [尋找上一個警告/Unicode 字元](../../cmd/search/find_prev_unicode) | ⇧F9 | ⇧F9 | SHIFT+F9
-[清除 Unicode 醒目提示](../../cmd/search/erase_unicode_hilite) | ⌥F9 | ⌥F9 | ALT+F9
+[取消 Unicode 醒目提示](../../cmd/search/erase_unicode_hilite) | ⌥F9 | ⌥F9 | ALT+F9
 [下一個拼字錯誤](../../cmd/edit/spell_next) | ⌘; | ⌘M | CTRL+M
 [上一個拼字錯誤](../../cmd/edit/spell_prev) | ⌥⌘; | ⇧⌘M | CTRL+SHIFT+M
 [跳躍到下一個](../../cmd/edit/jump_next) | ⌘', F4 | F4 | F4
@@ -183,7 +183,7 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [輸出列](../../cmd/view/view_output) | ⌥⌘2 | ⌥⌘2 | ALT+2
 [版面配置](../../cmd/view/layout1) | ⌃⌘L, F11 | F11 | F11
 [選取組態 (快顯功能表)](../../cmd/tools/config_popup) | ⇧F11 | ⇧F11 | SHIFT + F11
-[自訂欄選項](../../cmd/window/pane_menu) | ⌥⌘. | ⌥⌘. | ALT+.
+[自訂列選項](../../cmd/window/pane_menu) | ⌥⌘. | ⌥⌘. | ALT+.
 [分割](../../cmd/window/window_split) | ⌘F12 | ⌘F12 | CTRL+F12
 [移除分割](../../cmd/window/window_delete_panes) | ⇧F12 | ⇧F12 | SHIFT+F12
 [切換水平分割](../../cmd/window/window_split_horz_toggle) | ⌥⌘- | ⌘- | CTRL + -
@@ -194,7 +194,7 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [右邊的文件](../../cmd/window/right_doc) | ⇧⌘], ⌘F6 | ⌘F6 | CTRL + F6
 [左邊的文件](../../cmd/window/left_doc) | ⇧⌘[, ⇧⌘F6 | ⇧⌘F6 | CTRL + SHIFT + F6
 [搜尋說明主題](../../cmd/help/help_finder) | ⌘?, ⌘F1 | ⌘?, ⌘F1 | CTRL+F1
-[找到巨集關鍵字](../../cmd/macros/macro_help_word) | F1 | F1 | F1
+[尋找巨集關鍵字](../../cmd/macros/macro_help_word) | F1 | F1 | F1
 
 ### 比較
 
@@ -202,8 +202,8 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 --|--|--|--
 [下一更改](../../cmd/diff/compare_next) | ⌃⌘↓, F7 | F7 | F7
 [上一更改](../../cmd/diff/compare_prev) | ⌃⌘↑, ⇧F7 | ⇧F7 | SHIFT+F7
-[下一更改的字元](../../cmd/diff/compare_next_char) | ⌘F7 | ⌘F7 | CTRL+F7
-[上一更改的字元](../../cmd/diff/compare_prev_char) | ⇧⌘F7 | ⇧⌘F7 | CTRL+SHIFT+F7
+[下一個變更的字元](../../cmd/diff/compare_next_char) | ⌘F7 | ⌘F7 | CTRL+F7
+[上一個變更的字元](../../cmd/diff/compare_prev_char) | ⇧⌘F7 | ⇧⌘F7 | CTRL+SHIFT+F7
 [重新掃描](../../cmd/diff/compare_rescan) | F5 | F5 | **F5**
 
 ### 選取
@@ -219,8 +219,8 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [向下延伸一行 (垂直選取模式)](../../cmd/edit/box_extend_down) | ⌃⇧↓ | ⌥⌘↓ | ALT+CTRL+向下鍵
 [向左延伸一個字元 (垂直選取模式)](../../cmd/edit/box_extend_left) | ⌃⇧← | ⌥⌘← | ALT+CTRL+向左鍵
 [向右延伸一個字元 (垂直選取模式)](../../cmd/edit/box_extend_right) | ⌃⇧→ | ⌥⌘→ | ALT+CTRL+向右鍵
-[取消多選區最上方選取](../../cmd/edit/cancel_top_sel) | ⌃⌥⌘↓ | ⌥⇧⌘↓ | ALT+CTRL+SHIFT+向下鍵
-[取消多選區最下方選取](../../cmd/edit/cancel_bottom_sel) | ⌃⌥⌘↑ | ⌥⇧⌘↑ | ALT+CTRL+SHIFT+向上鍵
+[取消多重選取最上方的選取](../../cmd/edit/cancel_top_sel) | ⌃⌥⌘↓ | ⌥⇧⌘↓ | ALT+CTRL+SHIFT+向下鍵
+[取消多重選取最下方的選取](../../cmd/edit/cancel_bottom_sel) | ⌃⌥⌘↑ | ⌥⇧⌘↑ | ALT+CTRL+SHIFT+向上鍵
 [取消](../../cmd/edit/escape) | Esc | Esc | ESC
 
 ### 游標移動和刪除
@@ -237,15 +237,15 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [延伸選取到下一行](../../cmd/edit/shift_down) | ⇧↓ | ⇧↓ | SHIFT+向下鍵
 [左移一個單字](../../cmd/edit/left_word) | ⌥← | ⌘← | CTRL+LEFT ARROW
 [右移一個單字](../../cmd/edit/right_word) | ⌥→ | ⌘→ | CTRL+向右鍵
-[向左延伸選取文字](../../cmd/edit/shift_left_word) | ⌥⇧← | ⇧⌘← | CTRL+SHIFT+LEFT ARROW
-[向右延伸選取文字](../../cmd/edit/shift_right_word) | ⌥⇧→ | ⇧⌘→ | CTRL+SHIFT+向右鍵
+[向左延伸選取單字](../../cmd/edit/shift_left_word) | ⌥⇧← | ⇧⌘← | CTRL+SHIFT+LEFT ARROW
+[向右延伸選取單字](../../cmd/edit/shift_right_word) | ⌥⇧→ | ⇧⌘→ | CTRL+SHIFT+向右鍵
 [移至行首或文字開頭](../../cmd/edit/home_text) | Home | Home | HOME
 [延伸選取到行首或文字開頭](../../cmd/edit/shift_home_text) | ⇧Home | ⇧Home | SHIFT+HOME
-[移至行末](../../cmd/edit/end) | ⌘→, End | End | END
+[移至行尾](../../cmd/edit/end) | ⌘→, End | End | END
 [延伸選取到行尾](../../cmd/edit/shift_end) | ⇧⌘→, ⇧End | ⇧End | SHIFT+END
 [移至行首](../../cmd/edit/home) | ⌘← | ⌥⌘Home | ALT+CTRL+HOME
 [移至邏輯行行首](../../cmd/edit/logical_home) | ⌥↑, ⌃A | ⌥Home | ALT+HOME
-[移至邏輯行行末](../../cmd/edit/logical_end) | ⌥↓, ⌃E | ⌥End | ALT+END
+[移至邏輯行行尾](../../cmd/edit/logical_end) | ⌥↓, ⌃E | ⌥End | ALT+END
 [延伸選取到邏輯行行首](../../cmd/edit/shift_logical_home) | ⌥⇧↑ | ⌥⇧Home | ALT+SHIFT+HOME
 [延伸選取到邏輯行行尾](../../cmd/edit/shift_logical_end) | ⌥⇧↓ | ⌥⇧End | ALT+SHIFT+END
 [上一個邏輯行](../../cmd/edit/prev_logical_line) | ⌘Page Up | ⌘Page Up | CTRL+PAGE UP
@@ -272,8 +272,8 @@ EmEditor for Mac 有兩組預設鍵盤快速鍵：
 [延伸到右邊緣 (僅限儲存格選取模式)](../../cmd/csv/shift_right_edge) | 無 | 無 | CTRL+SHIFT+向右鍵 (僅限儲存格選取模式)
 [編輯儲存格 (僅限儲存格選取模式)](../../cmd/csv/csv_edit_cell) | 無 | 無 | F2 (僅限儲存格選取模式)
 [清除內容 (僅限儲存格選取模式)](../../cmd/csv/clear_contents) | 無 | 無 | **DELETE** 鍵 (僅限儲存格選取模式)
-[上一儲存格](../../cmd/csv/prev_cell) | ⌃⌥← | ⌥⇧← | ALT+SHIFT+向左鍵
-[下一儲存格](../../cmd/csv/next_cell) | ⌃⌥→ | ⌥⇧→ | ALT+SHIFT+向右鍵
+[上一個儲存格](../../cmd/csv/prev_cell) | ⌃⌥← | ⌥⇧← | ALT+SHIFT+向左鍵
+[下一個儲存格](../../cmd/csv/next_cell) | ⌃⌥→ | ⌥⇧→ | ALT+SHIFT+向右鍵
 [上一節點](../../cmd/edit/outline_prev_node) | ⌃⌥↑ | ⌥↑ | Alt+Up
 [下一節點](../../cmd/edit/outline_next_node) | ⌃⌥↓ | ⌥↓ | Alt+Down
 [延伸選取到上一節點](../../cmd/edit/shift_prev_node) | ⌃⌥⇧↑ | ⌥⇧↑ | Alt+Shift+Up

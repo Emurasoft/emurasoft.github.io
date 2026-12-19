@@ -89,8 +89,8 @@ EmEditor for Mac 有两套默认键盘快捷键：
 [移动到上次编辑位置](../../cmd/edit/move_last_edit) | ⌥⌘Z | ⇧⌘Z | CTRL + SHIFT + Z
 [还原窗口位置](../../cmd/window/restore_pos) | ⌘9 | ⌘9 | CTRL + 9
 [查找配对的括号](../../cmd/edit/next_paren) | ⌃] | ⌘] | CTRL+\]
-[扩展选区到配对的括号](../../cmd/edit/shift_next_paren) | ⌃⇧] | ⇧⌘] | CTRL+SHIFT+\]
-[查找匹配标签](../../cmd/edit/next_tag) | ⌃. | ⌘. | CTRL+.
+[扩展选区到匹配的括号](../../cmd/edit/shift_next_paren) | ⌃⇧] | ⇧⌘] | CTRL+SHIFT+\]
+[查找匹配的标签](../../cmd/edit/next_tag) | ⌃. | ⌘. | CTRL+.
 [扩展选区至匹配的标签](../../cmd/edit/shift_next_tag) | ⌃⇧. | ⇧⌘. | CTRL+SHIFT+.
 [重复上一命令](../../cmd/edit/repeat_last_command) | ⇧⌘R | ⇧⌘G | CTRL+Shift+G
 [插入/改写](../../cmd/insert/insert) | Insert | Insert | Insert
@@ -111,9 +111,9 @@ EmEditor for Mac 有两套默认键盘快捷键：
 [插入分音符](../../cmd/insert/insert_diaeresis) | 无 | ⇧⌘; | CTRL + SHIFT + ;
 [插入下加符](../../cmd/insert/insert_cedilla) | 无 | 无 | CTRL + ,
 [插入上圆圈符](../../cmd/insert/insert_ring_above) | 无 | ⇧⌘2 | CTRL+SHIFT+2
-[插入合字](../../cmd/insert/insert_ligature) | 无 | ⇧⌘7 | CTRL+SHIFT+7
+[插入连字](../../cmd/insert/insert_ligature) | 无 | ⇧⌘7 | CTRL+SHIFT+7
 [插入划线符](../../cmd/insert/insert_stroke) | 无 | ⌘/ | CTRL+/
-[插入变音符](../../cmd/insert/insert_caron) | 无 | ⌥⇧⌘6 | ALT+SHIFT+6
+[插入抑扬符](../../cmd/insert/insert_caron) | 无 | ⌥⇧⌘6 | ALT+SHIFT+6
 [插入长音符](../../cmd/insert/insert_macron) | 无 | 无 | ALT + -
 [插入版权符](../../cmd/insert/insert_copyright) | 无 | 无 | ALT+CTRL+C
 [插入注册符](../../cmd/insert/insert_registered) | 无 | ⌥⌘R | ALT+CTRL+R
@@ -156,7 +156,7 @@ EmEditor for Mac 有两套默认键盘快捷键：
 [替换](../../cmd/search/edit_replace) | ⌥⌘F | ⌘H | CTRL+H
 [在文件中查找](../../cmd/search/grep) | ⇧⌘F | ⇧⌘F | CTRL+SHIFT+F
 [在文件中替换](../../cmd/search/replace_in_files) | ⌥⇧⌘F | ⇧⌘H | CTRL+SHIFT+H
-[将焦点移至查找工具栏](../../cmd/search/focus_find_bar) | ⌘D | ⌘D | CTRL+D
+[将焦点设置在查找工具栏](../../cmd/search/focus_find_bar) | ⌘D | ⌘D | CTRL+D
 [将焦点设置在筛选工具栏](../../cmd/search/focus_filter_bar) | ⇧⌘D | ⇧⌘D | CTRL+SHIFT+D
 [查找下一个警告/Unicode 字符](../../cmd/search/find_next_unicode) | F9 | F9 | F9
 [查找上一个警告/Unicode 字符](../../cmd/search/find_prev_unicode) | ⇧F9 | ⇧F9 | SHIFT+F9
@@ -183,12 +183,12 @@ EmEditor for Mac 有两套默认键盘快捷键：
 [输出栏](../../cmd/view/view_output) | ⌥⌘2 | ⌥⌘2 | ALT+2
 [布局](../../cmd/view/layout1) | ⌃⌘L, F11 | F11 | F11
 [选择配置（弹出菜单）](../../cmd/tools/config_popup) | ⇧F11 | ⇧F11 | SHIFT + F11
-[自定义栏选项](../../cmd/window/pane_menu) | ⌥⌘. | ⌥⌘. | ALT+.
+[自定义分栏选项](../../cmd/window/pane_menu) | ⌥⌘. | ⌥⌘. | ALT+.
 [分割](../../cmd/window/window_split) | ⌘F12 | ⌘F12 | CTRL+F12
 [移除分割](../../cmd/window/window_delete_panes) | ⇧F12 | ⇧F12 | SHIFT+F12
 [切换水平分割](../../cmd/window/window_split_horz_toggle) | ⌥⌘- | ⌘- | CTRL + -
-[下一个窗格](../../cmd/window/next_pane) | F6 | F6 | F6
-[上一个窗格](../../cmd/window/prev_pane) | ⇧F6 | ⇧F6 | SHIFT+F6
+[下一窗格](../../cmd/window/next_pane) | F6 | F6 | F6
+[上一窗格](../../cmd/window/prev_pane) | ⇧F6 | ⇧F6 | SHIFT+F6
 [下一个](../../cmd/window/next_window) | ⌃⇥ | ⌃⇥ | CTRL+TAB
 [上一个](../../cmd/window/prev_window) | ⌃⇧⇥ | ⌃⇧⇥ | CTRL+SHIFT+TAB
 [右边的文档](../../cmd/window/right_doc) | ⇧⌘], ⌘F6 | ⌘F6 | CTRL + F6
@@ -214,7 +214,7 @@ EmEditor for Mac 有两套默认键盘快捷键：
 [选择行](../../cmd/edit/select_line) | ⌘F8 | ⌘F8 | CTRL+F8
 [垂直选择](../../cmd/edit/select_box) | ⇧⌘F8 | ⇧⌘F8 | CTRL+Shift+F8
 [选择单词](../../cmd/edit/select_word) | ⌥F8 | ⌥F8 | ALT+F8
-[交换开始位置和结束位置](../../cmd/edit/switch_start_end_select) | ⇧F8 | ⇧F8 | Shift + F8
+[交换起点和终点](../../cmd/edit/switch_start_end_select) | ⇧F8 | ⇧F8 | Shift + F8
 [向上扩展一行 (垂直选择模式)](../../cmd/edit/box_extend_up) | ⌃⇧↑ | ⌥⌘↑ | ALT+CTRL+向上键
 [向下扩展一行 (垂直选择模式)](../../cmd/edit/box_extend_down) | ⌃⇧↓ | ⌥⌘↓ | ALT+CTRL+向下键
 [向左扩展一个字符 (垂直选择模式)](../../cmd/edit/box_extend_left) | ⌃⇧← | ⌥⌘← | ALT+CTRL+向左键
@@ -274,8 +274,8 @@ EmEditor for Mac 有两套默认键盘快捷键：
 [清除内容 (仅限单元格选择模式)](../../cmd/csv/clear_contents) | 无 | 无 | **DELETE** 键 (仅限单元格选择模式)
 [上一单元格](../../cmd/csv/prev_cell) | ⌃⌥← | ⌥⇧← | ALT+SHIFT+向左键
 [下一单元格](../../cmd/csv/next_cell) | ⌃⌥→ | ⌥⇧→ | ALT+SHIFT+向右键
-[上一个节点](../../cmd/edit/outline_prev_node) | ⌃⌥↑ | ⌥↑ | Alt+Up
-[下一个节点](../../cmd/edit/outline_next_node) | ⌃⌥↓ | ⌥↓ | Alt+Down
+[上一节点](../../cmd/edit/outline_prev_node) | ⌃⌥↑ | ⌥↑ | Alt+Up
+[下一节点](../../cmd/edit/outline_next_node) | ⌃⌥↓ | ⌥↓ | Alt+Down
 [扩展到上一个节点](../../cmd/edit/shift_prev_node) | ⌃⌥⇧↑ | ⌥⇧↑ | Alt+Shift+Up
 [扩展到下一个节点](../../cmd/edit/shift_next_node) | ⌃⌥⇧↓ | ⌥⇧↓ | Alt+Shift+Down
 [删除左侧字符](../../cmd/edit/back) | ⌫, ⌃H | ⌫ | Backspace
