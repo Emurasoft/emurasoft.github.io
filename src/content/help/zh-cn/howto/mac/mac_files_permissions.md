@@ -55,10 +55,10 @@ App、文档或网址由 macOS 打开。但是，命令行程序起初在 EmEdit
 
 ## MCP 服务器
 
-[EmEditor MCP 服务器](../mcp/index)的 `emeditor-mcp` 命令位于 App 内：
+启动 [EmEditor MCP 服务器](../mcp/index#mcp-command)的命令位于应用内（EmEditor for Mac v26.5.1 或更高版本）：
 
 ```text
-/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp
+/Applications/EmEditor.app/Contents/MacOS/EmEditor /mcp
 ```
 
 使用该 MCP 服务器的 AI 应用只能打开 EmEditor 可以打开的文件，并且只能搜索你已授予访问权限的文件夹。

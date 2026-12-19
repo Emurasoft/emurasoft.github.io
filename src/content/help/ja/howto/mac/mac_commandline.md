@@ -54,6 +54,9 @@ emeditor /cps 65001 /slf /sa out.txt in.txt
 ワークスペース | `/ws`, `/wsf`, `/wss`, `/wsse`, `/wssf`, `/wssef`, `/clw`
 ファイルから検索、ファイルから置換 | `/fi`, `/fc`, `/fr`, `/x`, `/fw`, `/fd`, `/max`, `/fu`, `/fn`, `/fn2` ～ `/fn6`, `/uob`, `/gcf`, `/gib`, `/ffminmd`, `/ffmaxmd`, `/extla`, `/extlb`, `/extsep`, `/rw`, `/bk`, `/ko`
 開いたファイル内の検索と置換 | `/ff`, `/mc`, `/ri`, `/rw`, `/rc`, `/fw`, `/x`
+MCP サーバー | `/mcp`
+
+`/mcp` は、AI アプリが EmEditor MCP サーバーを開始するために使用します。EmEditor for Mac v26.5.1 以降が必要です。[EmEditor MCP サーバー](../mcp/index#mcp-command)を参照してください。
 
 ## Windows との違い
 

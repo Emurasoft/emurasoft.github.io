@@ -54,6 +54,9 @@ emeditor /cps 65001 /slf /sa out.txt in.txt
 工作区 | `/ws`, `/wsf`, `/wss`, `/wsse`, `/wssf`, `/wssef`, `/clw`
 在文件中查找、在文件中替换 | `/fi`, `/fc`, `/fr`, `/x`, `/fw`, `/fd`, `/max`, `/fu`, `/fn`, `/fn2` 至 `/fn6`, `/uob`, `/gcf`, `/gib`, `/ffminmd`, `/ffmaxmd`, `/extla`, `/extlb`, `/extsep`, `/rw`, `/bk`, `/ko`
 在打开的文件中查找和替换 | `/ff`, `/mc`, `/ri`, `/rw`, `/rc`, `/fw`, `/x`
+MCP 服务器 | `/mcp`
+
+AI 应用使用 `/mcp` 启动 EmEditor MCP 服务器。这需要 EmEditor for Mac v26.5.1 或更高版本。请参阅 [EmEditor MCP 服务器](../mcp/index#mcp-command)。
 
 ## 与 Windows 的区别
 

@@ -55,10 +55,10 @@ If you click **Run in the Sandbox** instead, EmEditor does not ask again.
 
 ## MCP server
 
-The `emeditor-mcp` command of the [EmEditor MCP server](../mcp/index) is inside the app:
+The command that starts the [EmEditor MCP server](../mcp/index#mcp-command) is inside the app (EmEditor for Mac v26.5.1 or later):
 
 ```text
-/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp
+/Applications/EmEditor.app/Contents/MacOS/EmEditor /mcp
 ```
 
 An AI app that uses the MCP server can open only the files that EmEditor may open, and can search only the folders that you granted.

@@ -55,10 +55,10 @@ App、文件或網址由 macOS 開啟。但命令列程式一開始是在 EmEdit
 
 ## MCP 伺服器
 
-[EmEditor MCP 伺服器](../mcp/index)的 `emeditor-mcp` 命令位於 App 內：
+啟動 [EmEditor MCP 伺服器](../mcp/index#mcp-command)的命令位於應用程式內（EmEditor for Mac v26.5.1 或更新版本）：
 
 ```text
-/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp
+/Applications/EmEditor.app/Contents/MacOS/EmEditor /mcp
 ```
 
 使用 MCP 伺服器的 AI 應用程式只能開啟 EmEditor 可開啟的檔案，並且只能搜尋您已授與存取權的資料夾。

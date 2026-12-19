@@ -55,10 +55,10 @@ EmEditor는 폴더에 대한 접근 권한이 없으면 원본 파일 옆에 백
 
 ## MCP 서버
 
-[EmEditor MCP 서버](../mcp/index)의 `emeditor-mcp` 명령은 앱 안에 있습니다.
+[EmEditor MCP 서버](../mcp/index#mcp-command)를 시작하는 명령은 앱 안에 있습니다(EmEditor for Mac v26.5.1 이상).
 
 ```text
-/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp
+/Applications/EmEditor.app/Contents/MacOS/EmEditor /mcp
 ```
 
 MCP 서버를 사용하는 AI 앱은 EmEditor가 열 수 있는 파일만 열 수 있으며, 사용자가 허용한 폴더만 검색할 수 있습니다.

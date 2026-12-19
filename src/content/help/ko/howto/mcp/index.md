@@ -6,7 +6,21 @@ MCP(Model Context Protocol)를 사용하면 AI 앱을 외부 서비스에 연결
 
 EmEditor MCP 서버(MCP 서버 이름 `emeditor`)를 사용하면 Claude 같은 AI 앱이 EmEditor를 제어할 수 있습니다. AI는 문서를 읽고, 검색하고, 편집하며, 파일을 열고 저장하고, CSV 도구를 사용하고, 매크로를 실행할 수 있습니다.
 
-이 서버는 EmEditor에 기본 제공됩니다. Windows에서는 **ChatAI** 플러그 인도 필요합니다. 이 플러그 인은 EmEditor의 Microsoft Store, `.appinstaller` 및 `.msix` 버전에 포함되어 있습니다. `.msi` 또는 휴대용 버전을 사용하는 경우 먼저 [플러그 인을 설치](../plugin/plugin_chat_with_ai)하십시오. EmEditor for Mac에는 플러그 인이 필요하지 않습니다. 서버를 시작하려면 **사용자 지정** > **AI 옵션**으로 이동하여 **AI 활성화**와 **MCP 서버 활성화**를 켭니다. 서버는 인터넷을 통하지 않고 로컬에서 EmEditor에 연결합니다. EmEditor가 실행 중이 아니면 AI가 `StartEmEditor` 도구로 EmEditor를 열 수 있습니다. 다른 도구를 사용하려면 EmEditor가 실행 중이어야 합니다. 서버는 표준 입출력(stdio) 전송을 사용하며, MCP 클라이언트는 `emeditor-mcp` 명령으로 서버를 시작합니다. EmEditor 폴더가 PATH에 없으면 `emeditor-mcp.exe`의 전체 경로를 사용합니다. Mac에서는 명령이 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`입니다. EmEditor for Windows가 관리자 권한으로 실행되는 경우 AI 앱도 관리자 권한으로 실행해야 합니다.
+이 서버는 EmEditor에 기본 제공됩니다. Windows에서는 **ChatAI** 플러그 인도 필요합니다. 이 플러그 인은 EmEditor의 Microsoft Store, `.appinstaller` 및 `.msix` 버전에 포함되어 있습니다. `.msi` 또는 휴대용 버전을 사용하는 경우 먼저 [플러그 인을 설치](../plugin/plugin_chat_with_ai)하십시오. EmEditor for Mac에는 플러그 인이 필요하지 않습니다. 서버를 시작하려면 **사용자 지정** > **AI 옵션**으로 이동하여 **AI 활성화**와 **MCP 서버 활성화**를 켭니다. 서버는 인터넷을 통하지 않고 로컬에서 EmEditor에 연결합니다. EmEditor가 실행 중이 아니면 AI가 `StartEmEditor` 도구로 EmEditor를 열 수 있습니다. 다른 도구를 사용하려면 EmEditor가 실행 중이어야 합니다. 서버는 표준 입출력(stdio) 전송을 사용하며, MCP 클라이언트는 EmEditor의 `/mcp` 옵션으로 서버를 시작합니다. [서버를 시작하는 명령](#mcp-command)을 참조하십시오. EmEditor for Windows가 관리자 권한으로 실행되는 경우 AI 앱도 관리자 권한으로 실행해야 합니다.
+
+### 서버를 시작하는 명령 {#mcp-command}
+
+AI 앱은 [`/mcp` 옵션](../file/file_commandline#commandline-options)을 지정하여 EmEditor를 실행함으로써 EmEditor MCP 서버를 시작합니다. `/mcp`는 첫 번째 인수여야 하며 소문자로 지정해야 합니다.
+
+| EmEditor | 명령 | 인수 |
+| --- | --- | --- |
+| Microsoft Store, `.appinstaller` 및 `.msix` 버전 | `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe` | `/mcp` |
+| `.msi` 및 휴대용 버전 | `EmEditor.exe`의 전체 경로(예: `C:\Program Files\EmEditor\EmEditor.exe`) | `/mcp` |
+| EmEditor for Mac | `/Applications/EmEditor.app/Contents/MacOS/EmEditor` | `/mcp` |
+
+- 앱이 `%LOCALAPPDATA%`를 확장하지 않으면 `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`와 같이 실제 경로를 지정하십시오.
+- Mac에서 `/mcp`를 사용하려면 EmEditor for Mac v26.5.1 이상이 필요합니다. v26.5.0에서는 명령에 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`를 지정하고 인수는 지정하지 마십시오.
+- `/mcp`를 지정하면 EmEditor 창이 열리지 않습니다. AI 앱을 실행 중인 EmEditor에 연결하는 `emeditor-mcp`가 실행됩니다.
 
 ## EmEditor 도움말 페이지 MCP
 
@@ -64,7 +78,7 @@ EmEditor MCP 서버를 사용하려면 EmEditor에서 **MCP 서버 활성화**�
 ChatGPT 데스크톱 앱은 로컬 EmEditor MCP 서버를 시작할 수 있습니다. 웹의 ChatGPT는 EmEditor 도움말 페이지 MCP만 실행할 수 있으며 EmEditor MCP는 실행할 수 없습니다.
 
 1. ChatGPT 데스크톱 앱을 열고 **편집** > **설정** > **플러그인**으로 이동합니다.
-2. **추가** > **MCP 서버 추가**를 클릭합니다. **이름**을 `EmEditor`로 설정하고 **STDIO**를 선택한 다음 **명령**을 `emeditor-mcp`(EmEditor 폴더가 PATH에 없으면 `emeditor-mcp.exe`의 전체 경로)로 설정합니다. **저장**을 클릭합니다.
+2. **추가** > **MCP 서버 추가**를 클릭합니다. **이름**을 `EmEditor`로 설정하고 **STDIO**를 선택한 다음 [서버를 시작하는 명령](#mcp-command)에 따라 명령과 인수(`/mcp`)를 설정합니다. **저장**을 클릭합니다.
 3. **서버 추가**를 다시 클릭합니다. **이름**을 `EmEditor Help Pages`로 설정하고 **Streamable HTTP**를 선택한 다음 **URL**을 `https://help.emeditor.com/mcp`로 설정합니다. **저장**을 클릭합니다.
 4. **다시 시작**을 클릭합니다.
 5. 입력란에 `/mcp`를 입력하고 EmEditor 및 EmEditor 도움말 페이지 서버가 연결되어 있는지 확인합니다.
@@ -83,7 +97,8 @@ EmEditor 도움말 페이지 MCP 서버:
 EmEditor MCP 서버:
 
 - **이름**: `EmEditor`
-- **명령**: `emeditor-mcp`. EmEditor 폴더가 PATH에 없으면 `emeditor-mcp.exe`의 전체 경로. Mac에서는 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`
+- **명령**: [서버를 시작하는 명령](#mcp-command)을 참조하십시오.
+- **인수**: `/mcp`
 - **전송 프로토콜**: stdio
 
 EmEditor MCP 서버를 사용하려면 EmEditor에서 **MCP 서버 활성화**를 켜야 합니다. EmEditor가 실행 중이 아니면 AI에게 열어 달라고 요청하십시오. Windows에서는 앱이 EmEditor와 같은 권한 수준으로 실행되어야 합니다. Mac에서는 서버가 EmEditor가 사용할 수 있는 파일과 폴더만 열 수 있습니다. [Mac의 파일, 폴더 및 권한](../mac/mac_files_permissions)을 참조하십시오.

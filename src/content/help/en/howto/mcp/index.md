@@ -6,7 +6,21 @@ MCP (Model Context Protocol) lets AI apps connect to external services. EmEditor
 
 The EmEditor MCP server (MCP server name `emeditor`) lets an AI app like Claude control EmEditor. The AI can read, search, and edit documents, open and save files, use CSV tools, and run macros.
 
-The server is built into EmEditor. On Windows, it also requires the **ChatAI** plug-in, which is included with the Microsoft Store, `.appinstaller`, and `.msix` versions of EmEditor. If you use the `.msi` or portable version, [install the plug-in](../plugin/plugin_chat_with_ai) first. EmEditor for Mac does not need the plug-in. To start the server, go to **Customize** > **AI Options** and turn on **Enable AI** and **Enable MCP Server**. It connects to EmEditor locally instead of over the internet. If EmEditor is not running, the AI can open it with the `StartEmEditor` tool; the other tools need EmEditor to be running. The server uses the standard input/output (stdio) transport, and MCP clients start it with the `emeditor-mcp` command, or with the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH. On a Mac, the command is `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`. If EmEditor for Windows runs as administrator, the AI app must also run as administrator.
+The server is built into EmEditor. On Windows, it also requires the **ChatAI** plug-in, which is included with the Microsoft Store, `.appinstaller`, and `.msix` versions of EmEditor. If you use the `.msi` or portable version, [install the plug-in](../plugin/plugin_chat_with_ai) first. EmEditor for Mac does not need the plug-in. To start the server, go to **Customize** > **AI Options** and turn on **Enable AI** and **Enable MCP Server**. It connects to EmEditor locally instead of over the internet. If EmEditor is not running, the AI can open it with the `StartEmEditor` tool; the other tools need EmEditor to be running. The server uses the standard input/output (stdio) transport, and MCP clients start it with the `/mcp` option of EmEditor. See [Command to start the server](#mcp-command). If EmEditor for Windows runs as administrator, the AI app must also run as administrator.
+
+### Command to start the server {#mcp-command}
+
+An AI app starts the EmEditor MCP server by running EmEditor with the [`/mcp` option](../file/file_commandline#commandline-options). `/mcp` must be the first argument, in lowercase.
+
+| EmEditor | Command | Argument |
+| --- | --- | --- |
+| Microsoft Store, `.appinstaller`, and `.msix` versions | `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe` | `/mcp` |
+| `.msi` and portable versions | The full path of `EmEditor.exe`, such as `C:\Program Files\EmEditor\EmEditor.exe` | `/mcp` |
+| EmEditor for Mac | `/Applications/EmEditor.app/Contents/MacOS/EmEditor` | `/mcp` |
+
+- If the app does not expand `%LOCALAPPDATA%`, specify the actual path, such as `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`.
+- On a Mac, `/mcp` requires EmEditor for Mac v26.5.1 or later. In v26.5.0, set the command to `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp` without an argument.
+- With `/mcp`, EmEditor does not open a window. It runs `emeditor-mcp`, which connects the AI app to the running EmEditor.
 
 ## EmEditor Help Pages MCP
 
@@ -72,7 +86,7 @@ The EmEditor MCP server requires **Enable MCP Server** to be turned on in EmEdit
 The ChatGPT desktop app can start the local EmEditor MCP server. ChatGPT on the web can only run EmEditor Help Pages MCP, not EmEditor MCP.
 
 1. Open the ChatGPT desktop app and go to **Edit** > **Settings** > **Plugins**.
-2. Click **Add** > **Add MCP server**. Set **Name** to `EmEditor`, select **STDIO**, and set **Command** to `emeditor-mcp` (or the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH). Click **Save**.
+2. Click **Add** > **Add MCP server**. Set **Name** to `EmEditor`, select **STDIO**, and set the command and the argument (`/mcp`) as described in [Command to start the server](#mcp-command). Click **Save**.
 3. Click **Add server** again. Set **Name** to `EmEditor Help Pages`, select **Streamable HTTP**, and set **URL** to `https://help.emeditor.com/mcp`. Click **Save**.
 4. Click **Restart**.
 5. Type `/mcp` in the composer and check that the EmEditor and EmEditor Help Pages servers are connected.
@@ -91,7 +105,8 @@ For the EmEditor Help Pages MCP server:
 For the EmEditor MCP server:
 
 - **Name**: `EmEditor`
-- **Command**: `emeditor-mcp`, or the full path to `emeditor-mcp.exe` if the EmEditor folder is not on the PATH. On a Mac: `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`
+- **Command**: See [Command to start the server](#mcp-command).
+- **Argument**: `/mcp`
 - **Transport protocol**: stdio
 
 The EmEditor MCP server requires **Enable MCP Server** to be turned on in EmEditor. If EmEditor is not running, ask the AI to open it. On Windows, the app must run at the same elevation as EmEditor. On a Mac, the server can open only the files and folders that EmEditor may use; see [Files, Folders, and Permissions on a Mac](../mac/mac_files_permissions).

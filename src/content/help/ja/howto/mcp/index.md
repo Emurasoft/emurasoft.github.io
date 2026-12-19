@@ -6,7 +6,21 @@ MCP (Model Context Protocol) を使用すると、AI アプリを外部サービ
 
 EmEditor MCP サーバー (MCP サーバー名 `emeditor`) を使用すると、Claude などの AI アプリが EmEditor を操作できます。AI は、文書の読み取り、検索、編集、ファイルを開く、保存する、CSV ツールの使用、マクロの実行ができます。
 
-このサーバーは EmEditor に組み込まれています。Windows では、**ChatAI** プラグインも必要です。ChatAI は Microsoft Store 版、`.appinstaller` 版、および `.msix` 版の EmEditor に含まれています。`.msi` インストーラー版またはポータブル版を使用している場合は、先に[プラグインをインストール](../plugin/plugin_chat_with_ai)してください。EmEditor for Mac では、プラグインは不要です。サーバーを開始するには、**カスタマイズ** > **AIオプション** で、**AI を有効にする** と **MCP サーバーを有効にする** をオンにします。サーバーはインターネット経由ではなくローカルで EmEditor に接続します。EmEditor が実行されていない場合、AI は `StartEmEditor` ツールで EmEditor を起動できます。その他のツールを使用するには、EmEditor が実行されている必要があります。サーバーは標準入出力 (stdio) トランスポートを使用し、MCP クライアントは `emeditor-mcp` コマンドで、または EmEditor のフォルダーが PATH にない場合は `emeditor-mcp.exe` のフル パスでサーバーを開始します。Mac では、コマンドは `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp` です。EmEditor for Windows を管理者として実行している場合は、AI アプリも管理者として実行する必要があります。
+このサーバーは EmEditor に組み込まれています。Windows では、**ChatAI** プラグインも必要です。ChatAI は Microsoft Store 版、`.appinstaller` 版、および `.msix` 版の EmEditor に含まれています。`.msi` インストーラー版またはポータブル版を使用している場合は、先に[プラグインをインストール](../plugin/plugin_chat_with_ai)してください。EmEditor for Mac では、プラグインは不要です。サーバーを開始するには、**カスタマイズ** > **AIオプション** で、**AI を有効にする** と **MCP サーバーを有効にする** をオンにします。サーバーはインターネット経由ではなくローカルで EmEditor に接続します。EmEditor が実行されていない場合、AI は `StartEmEditor` ツールで EmEditor を起動できます。その他のツールを使用するには、EmEditor が実行されている必要があります。サーバーは標準入出力 (stdio) トランスポートを使用し、MCP クライアントは EmEditor の `/mcp` オプションでサーバーを開始します。[サーバーを開始するコマンド](#mcp-command)を参照してください。EmEditor for Windows を管理者として実行している場合は、AI アプリも管理者として実行する必要があります。
+
+### サーバーを開始するコマンド {#mcp-command}
+
+AI アプリは、[`/mcp` オプション](../file/file_commandline#commandline-options)を付けて EmEditor を実行し、EmEditor MCP サーバーを開始します。`/mcp` は最初の引数として、小文字で指定する必要があります。
+
+| EmEditor | コマンド | 引数 |
+| --- | --- | --- |
+| Microsoft Store 版、`.appinstaller` 版、`.msix` 版 | `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe` | `/mcp` |
+| `.msi` インストーラー版、ポータブル版 | `EmEditor.exe` のフル パス (例: `C:\Program Files\EmEditor\EmEditor.exe`) | `/mcp` |
+| EmEditor for Mac | `/Applications/EmEditor.app/Contents/MacOS/EmEditor` | `/mcp` |
+
+- アプリが `%LOCALAPPDATA%` を展開しない場合は、`C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe` のように実際のパスを指定してください。
+- Mac で `/mcp` を使用するには、EmEditor for Mac v26.5.1 以降が必要です。v26.5.0 では、コマンドに `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp` を指定し、引数は指定しません。
+- `/mcp` を指定すると、EmEditor のウィンドウは開きません。AI アプリを実行中の EmEditor に接続する `emeditor-mcp` が実行されます。
 
 ## EmEditor ヘルプ ページ MCP
 
@@ -64,7 +78,7 @@ EmEditor MCP サーバーを使用するには、EmEditor で **MCP サーバー
 ChatGPT デスクトップ アプリは、ローカルの EmEditor MCP サーバーを開始できます。Web 版の ChatGPT では、EmEditor ヘルプ ページ MCP のみ使用でき、EmEditor MCP は使用できません。
 
 1. ChatGPT デスクトップ アプリを開き、**編集** > **設定** > **プラグイン** に移動します。
-2. **追加** > **MCP サーバーを追加** をクリックします。**名前** を `EmEditor` に設定し、**STDIO** を選択して、**コマンド** を `emeditor-mcp` (EmEditor のフォルダーが PATH にない場合は `emeditor-mcp.exe` のフル パス) に設定します。**保存**をクリックします。
+2. **追加** > **MCP サーバーを追加** をクリックします。**名前** を `EmEditor` に設定し、**STDIO** を選択して、[サーバーを開始するコマンド](#mcp-command)に従ってコマンドと引数 (`/mcp`) を設定します。**保存**をクリックします。
 3. もう一度 **サーバーを追加** をクリックします。**名前** を `EmEditor Help Pages` に設定し、**Streamable HTTP** を選択して、**URL** を `https://help.emeditor.com/mcp` に設定します。**保存**をクリックします。
 4. **再起動**をクリックします。
 5. 入力欄に `/mcp` と入力し、EmEditor と EmEditor Help Pages サーバーが接続されていることを確認します。
@@ -83,7 +97,8 @@ EmEditor ヘルプ ページ MCP サーバーの場合:
 EmEditor MCP サーバーの場合:
 
 - **名前**: `EmEditor`
-- **コマンド**: `emeditor-mcp`、または EmEditor のフォルダーが PATH にない場合は `emeditor-mcp.exe` のフル パス。Mac の場合: `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`
+- **コマンド**: [サーバーを開始するコマンド](#mcp-command)を参照してください。
+- **引数**: `/mcp`
 - **トランスポート プロトコル**: stdio
 
 EmEditor MCP サーバーを使用するには、EmEditor で **MCP サーバーを有効にする** をオンにしておく必要があります。EmEditor が実行されていない場合は、AI に起動を依頼してください。Windows では、アプリは EmEditor と同じ権限レベルで実行する必要があります。Mac では、サーバーは EmEditor が使用できるファイルとフォルダーだけを開くことができます。[Mac のファイル、フォルダー、アクセス許可](../mac/mac_files_permissions)を参照してください。

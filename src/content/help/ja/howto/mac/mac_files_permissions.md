@@ -55,10 +55,10 @@ EmEditor は、フォルダーへのアクセスが許可されていない限�
 
 ## MCP サーバー
 
-[EmEditor MCP サーバー](../mcp/index)の `emeditor-mcp` コマンドは、アプリの中にあります。
+[EmEditor MCP サーバー](../mcp/index#mcp-command)を開始するコマンドは、アプリの中にあります (EmEditor for Mac v26.5.1 以降):
 
 ```text
-/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp
+/Applications/EmEditor.app/Contents/MacOS/EmEditor /mcp
 ```
 
 MCP サーバーを使用する AI アプリは、EmEditor が開けるファイルだけを開くことができ、アクセスを許可したフォルダーだけを検索できます。

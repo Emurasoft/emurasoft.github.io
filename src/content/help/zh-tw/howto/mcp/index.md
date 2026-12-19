@@ -6,7 +6,21 @@ MCP (Model Context Protocol) 可讓 AI 應用程式連線到外部服務。EmEdi
 
 EmEditor MCP 伺服器（MCP 伺服器名稱 `emeditor`）讓 Claude 等 AI 應用程式能夠操作 EmEditor。AI 可以讀取、搜尋和編輯文件，開啟和儲存檔案，使用 CSV 工具，以及執行巨集。
 
-此伺服器內建於 EmEditor 中。在 Windows 上，還需要 **ChatAI** 外掛程式。EmEditor 的 Microsoft Store、`.appinstaller` 和 `.msix` 版本已包含此外掛程式。如果您使用 `.msi` 安裝程式版或可攜式版，請先[安裝此外掛程式](../plugin/plugin_chat_with_ai)。EmEditor for Mac 不需要此外掛程式。若要啟動伺服器，請前往 **自訂** > **AI 選項**，然後開啟 **啟用 AI** 和 **啟用 MCP 伺服器**。它在本機連線到 EmEditor，而不是透過網際網路連線。如果 EmEditor 沒有執行，AI 可以使用 `StartEmEditor` 工具開啟它；其他工具需要 EmEditor 正在執行。伺服器使用標準輸入/輸出 (stdio) 傳輸，MCP 用戶端使用 `emeditor-mcp` 命令啟動它；如果 EmEditor 資料夾不在 PATH 中，則使用 `emeditor-mcp.exe` 的完整路徑。在 Mac 上，該命令為 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`。如果 EmEditor for Windows 以系統管理員身分執行，AI 應用程式也必須以系統管理員身分執行。
+此伺服器內建於 EmEditor 中。在 Windows 上，還需要 **ChatAI** 外掛程式。EmEditor 的 Microsoft Store、`.appinstaller` 和 `.msix` 版本已包含此外掛程式。如果您使用 `.msi` 安裝程式版或可攜式版，請先[安裝此外掛程式](../plugin/plugin_chat_with_ai)。EmEditor for Mac 不需要此外掛程式。若要啟動伺服器，請前往 **自訂** > **AI 選項**，然後開啟 **啟用 AI** 和 **啟用 MCP 伺服器**。它在本機連線到 EmEditor，而不是透過網際網路連線。如果 EmEditor 沒有執行，AI 可以使用 `StartEmEditor` 工具開啟它；其他工具需要 EmEditor 正在執行。伺服器使用標準輸入/輸出 (stdio) 傳輸，MCP 用戶端使用 EmEditor 的 `/mcp` 選項啟動它。請參見[啟動伺服器的命令](#mcp-command)。如果 EmEditor for Windows 以系統管理員身分執行，AI 應用程式也必須以系統管理員身分執行。
+
+### 啟動伺服器的命令 {#mcp-command}
+
+AI 應用程式透過使用 [`/mcp` 選項](../file/file_commandline#commandline-options)執行 EmEditor 來啟動 EmEditor MCP 伺服器。`/mcp` 必須是第一個引數，且必須為小寫。
+
+| EmEditor | 命令 | 引數 |
+| --- | --- | --- |
+| Microsoft Store、`.appinstaller` 和 `.msix` 版本 | `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe` | `/mcp` |
+| `.msi` 安裝程式版和可攜式版 | `EmEditor.exe` 的完整路徑，例如 `C:\Program Files\EmEditor\EmEditor.exe` | `/mcp` |
+| EmEditor for Mac | `/Applications/EmEditor.app/Contents/MacOS/EmEditor` | `/mcp` |
+
+- 如果應用程式不展開 `%LOCALAPPDATA%`，請指定實際路徑，例如 `C:\Users\Example\AppData\Local\Microsoft\WindowsApps\emeditor.exe`。
+- 在 Mac 上，`/mcp` 需要 EmEditor for Mac v26.5.1 或更新版本。在 v26.5.0 中，請將命令設為 `/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`，不要指定引數。
+- 指定 `/mcp` 時，EmEditor 不會開啟視窗，而是執行 `emeditor-mcp`，將 AI 應用程式連線到正在執行的 EmEditor。
 
 ## EmEditor 說明頁面 MCP
 
@@ -64,7 +78,7 @@ EmEditor MCP 伺服器需要在 EmEditor 中開啟 **啟用 MCP 伺服器**。�
 ChatGPT 桌面應用程式可以啟動本機 EmEditor MCP 伺服器。網頁版 ChatGPT 只能使用 EmEditor 說明頁面 MCP，無法使用 EmEditor MCP。
 
 1. 開啟 ChatGPT 桌面應用程式，前往**編輯** > **設定** > **外掛程式**。
-2. 按一下**新增** > **新增 MCP 伺服器**。將**名稱**設為 `EmEditor`，選擇 **STDIO**，並將**命令**設為 `emeditor-mcp`（如果 EmEditor 資料夾不在 PATH 中，則設為 `emeditor-mcp.exe` 的完整路徑）。按一下**儲存**。
+2. 按一下**新增** > **新增 MCP 伺服器**。將**名稱**設為 `EmEditor`，選擇 **STDIO**，並依照[啟動伺服器的命令](#mcp-command)設定命令和引數 (`/mcp`)。按一下**儲存**。
 3. 再次按一下**新增伺服器**。將**名稱**設為 `EmEditor Help Pages`，選擇 **Streamable HTTP**，並將 **URL** 設為 `https://help.emeditor.com/mcp`。按一下**儲存**。
 4. 按一下**重新啟動**。
 5. 在輸入框中輸入 `/mcp`，檢查 EmEditor 和 EmEditor Help Pages 伺服器是否已連線。
@@ -83,7 +97,8 @@ EmEditor 說明頁面 MCP 伺服器：
 EmEditor MCP 伺服器：
 
 - **名稱**：`EmEditor`
-- **命令**：`emeditor-mcp`，如果 EmEditor 資料夾不在 PATH 中，則為 `emeditor-mcp.exe` 的完整路徑。在 Mac 上：`/Applications/EmEditor.app/Contents/Helpers/emeditor-mcp`
+- **命令**：請參見[啟動伺服器的命令](#mcp-command)。
+- **引數**：`/mcp`
 - **傳輸協定**：stdio
 
 EmEditor MCP 伺服器需要在 EmEditor 中開啟 **啟用 MCP 伺服器**。如果 EmEditor 沒有執行，請要求 AI 開啟它。在 Windows 上，應用程式必須以與 EmEditor 相同的權限等級執行。在 Mac 上，伺服器只能開啟 EmEditor 可使用的檔案和資料夾；請參見[Mac 上的檔案、資料夾與權限](../mac/mac_files_permissions)。

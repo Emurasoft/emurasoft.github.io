@@ -183,6 +183,7 @@ This command is called from the Tray Icon when the shortcut key to grab text wit
 | `/layout "Layout"` | uses a specified layout. |
 | `/max limit` | Stops find or replace in files when the number of matches reaches this number. |
 | `/mc` | matches cases when /ff is used to find a string. |
+| `/mcp` | runs the [EmEditor MCP server](../mcp/index), which lets an AI app control EmEditor. `/mcp` must be the first option. See Examples for details. {{pro}} |
 | `/mf` | specifies a macro file to run. {{pro}} |
 | `/n` | always start as a new file. |
 | `/ncp` | suppresses "The specified file does not exist. Open as a new file?" prompt when a specified file is not found. This option does not apply when restoring files from a workspace. |
@@ -346,6 +347,20 @@ converts a UTF-16LE file c:\\test\\utf16.txt to UTF-8 without a Unicode signatur
 
 uses the "Focus Mode" layout.
 
+### `/mcp`
+
+```
+/mcp
+```
+
+An AI app runs this command to connect to EmEditor. It does not open an EmEditor window, and it is not intended to be typed in a Command Prompt window.
+
+To add the server to an AI app, select the STDIO type, set the command to the full path of `EmEditor.exe`, and set the argument to `/mcp`. For the Microsoft Store, `.appinstaller`, and `.msix` versions, use `%LOCALAPPDATA%\Microsoft\WindowsApps\emeditor.exe` as the command.
+
+On a Mac, set the command to `/Applications/EmEditor.app/Contents/MacOS/EmEditor`. This requires EmEditor for Mac v26.5.1 or later.
+
+**Enable AI** and **Enable MCP Server** must be turned on in EmEditor. See [EmEditor MCP Servers](../mcp/index).
+
 ### `/register`
 
 ```
@@ -395,7 +410,7 @@ The command returns an error for Portable and Store installations. If an error o
 - If /c is not specified and the associated extensions of the configuration are the same, open the file with that configuration.
 - If a folder name is specified instead of a file name, the Open dialog box with that folder will be displayed. If /rr is also specified, all files in the folder and its sub folders will be opened.
 - Wildcards (\* and ?) can be used in file names. Use /rr to include sub folders.
-- /sp and /act must be the first option on the command line.
+- /sp, /act, and /mcp must be the first option on the command line.
 - Command line options are case sensitive. For instance /r will not be recognized if written as /R.
 - When searching in files from the command line, escape sequences are on unless /x or /xnr is specified. /ff does not use escape sequences.
 - A hyphen (-) can be used instead of a slash (/). For instance, -sp can be used instead of /sp.

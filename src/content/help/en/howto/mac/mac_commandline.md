@@ -54,6 +54,9 @@ Convert and save | `/sa`, `/cps`, `/ss+`, `/ss-`, `/scrlf`, `/scr`, `/slf`
 Workspaces | `/ws`, `/wsf`, `/wss`, `/wsse`, `/wssf`, `/wssef`, `/clw`
 Find in Files, Replace in Files | `/fi`, `/fc`, `/fr`, `/x`, `/fw`, `/fd`, `/max`, `/fu`, `/fn`, `/fn2` to `/fn6`, `/uob`, `/gcf`, `/gib`, `/ffminmd`, `/ffmaxmd`, `/extla`, `/extlb`, `/extsep`, `/rw`, `/bk`, `/ko`
 Find and replace in the opened files | `/ff`, `/mc`, `/ri`, `/rw`, `/rc`, `/fw`, `/x`
+MCP server | `/mcp`
+
+An AI app uses `/mcp` to start the EmEditor MCP server. It requires EmEditor for Mac v26.5.1 or later. See [EmEditor MCP Servers](../mcp/index#mcp-command).
 
 ## Differences from Windows
 

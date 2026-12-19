@@ -54,6 +54,9 @@ emeditor /cps 65001 /slf /sa out.txt in.txt
 작업 영역 | `/ws`, `/wsf`, `/wss`, `/wsse`, `/wssf`, `/wssef`, `/clw`
 파일 내 찾기, 파일 내 바꾸기 | `/fi`, `/fc`, `/fr`, `/x`, `/fw`, `/fd`, `/max`, `/fu`, `/fn`, `/fn2` - `/fn6`, `/uob`, `/gcf`, `/gib`, `/ffminmd`, `/ffmaxmd`, `/extla`, `/extlb`, `/extsep`, `/rw`, `/bk`, `/ko`
 열린 파일에서 찾기 및 바꾸기 | `/ff`, `/mc`, `/ri`, `/rw`, `/rc`, `/fw`, `/x`
+MCP 서버 | `/mcp`
+
+`/mcp`는 AI 앱이 EmEditor MCP 서버를 시작할 때 사용합니다. EmEditor for Mac v26.5.1 이상이 필요합니다. [EmEditor MCP 서버](../mcp/index#mcp-command)를 참조하십시오.
 
 ## Windows와의 차이점
 
