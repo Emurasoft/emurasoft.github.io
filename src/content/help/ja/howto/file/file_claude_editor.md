@@ -16,12 +16,12 @@ Claude Code の[対話モード](https://code.claude.com/docs/ja/interactive-mod
 ```json
 {
   "env": {
-    "VISUAL": "emeditor /sp"
+    "VISUAL": "emeditor -sp"
   }
 }
 ```
 
-   - `"env"` セクションがすでにある場合は、その中に `"VISUAL": "emeditor /sp"` の行を追加し、直前の行がカンマで終わっていることを確認します。
+   - `"env"` セクションがすでにある場合は、その中に `"VISUAL": "emeditor -sp"` の行を追加し、直前の行がカンマで終わっていることを確認します。
    - `"env"` セクションがない場合は、上のブロック全体を追加します。ファイルに他の設定がすでにある場合は、カンマで区切って `"env"` を並べて追加します。
    - ファイルを保存します。
 5. Claude Code を実行します。Ctrl+G を押すと、EmEditor が開きます。開いた文書にテキストを入力して保存し、EmEditor を閉じます。入力したテキストが Claude Code の入力ボックスに表示されます。
@@ -34,7 +34,7 @@ Claude Code の[対話モード](https://code.claude.com/docs/ja/interactive-mod
 ```json
 {
   "env": {
-    "VISUAL": "C:\\path_to\\EmEditor\\EmEditor.exe /sp"
+    "VISUAL": "C:\\path_to\\EmEditor\\EmEditor.exe -sp"
   }
 }
 ```

@@ -16,12 +16,12 @@ Claude Code의 [대화형 모드](https://code.claude.com/docs/en/interactive-mo
 ```json
 {
   "env": {
-    "VISUAL": "emeditor /sp"
+    "VISUAL": "emeditor -sp"
   }
 }
 ```
 
-   - `"env"` 섹션이 이미 있으면 그 안에 `"VISUAL": "emeditor /sp"` 줄을 추가하고, 바로 앞 줄이 쉼표로 끝나는지 확인합니다.
+   - `"env"` 섹션이 이미 있으면 그 안에 `"VISUAL": "emeditor -sp"` 줄을 추가하고, 바로 앞 줄이 쉼표로 끝나는지 확인합니다.
    - `"env"` 섹션이 없으면 위에 표시된 블록 전체를 추가합니다. 파일에 이미 다른 설정이 있으면 쉼표로 구분하여 그 옆에 `"env"`를 추가합니다.
    - 파일을 저장합니다.
 5. Claude Code를 실행합니다. Ctrl+G를 누르면 EmEditor가 열립니다. 열린 문서에 텍스트를 입력하고 EmEditor를 닫습니다. 입력한 텍스트가 Claude Code 입력 상자에 나타납니다.
@@ -34,7 +34,7 @@ Claude Code의 [대화형 모드](https://code.claude.com/docs/en/interactive-mo
 ```json
 {
   "env": {
-    "VISUAL": "C:\\path_to\\EmEditor\\EmEditor.exe /sp"
+    "VISUAL": "C:\\path_to\\EmEditor\\EmEditor.exe -sp"
   }
 }
 ```

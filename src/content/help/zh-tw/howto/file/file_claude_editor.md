@@ -16,12 +16,12 @@
 ```json
 {
   "env": {
-    "VISUAL": "emeditor /sp"
+    "VISUAL": "emeditor -sp"
   }
 }
 ```
 
-   - 如果已有 `"env"` 區段，請在其中新增 `"VISUAL": "emeditor /sp"` 這一行，並確認前一行以逗號結尾。
+   - 如果已有 `"env"` 區段，請在其中新增 `"VISUAL": "emeditor -sp"` 這一行，並確認前一行以逗號結尾。
    - 如果沒有 `"env"` 區段，請新增上面顯示的整個區塊。如果檔案中已有其他設定，請將 `"env"` 與它們並列新增，並以逗號分隔。
    - 儲存檔案。
 5. 執行 Claude Code。按 Ctrl+G 時，應該會開啟 EmEditor。在開啟的文件中輸入文字，然後關閉 EmEditor。輸入的文字會顯示在 Claude Code 的輸入方塊中。
@@ -34,7 +34,7 @@
 ```json
 {
   "env": {
-    "VISUAL": "C:\\path_to\\EmEditor\\EmEditor.exe /sp"
+    "VISUAL": "C:\\path_to\\EmEditor\\EmEditor.exe -sp"
   }
 }
 ```
