@@ -1,4 +1,4 @@
-# scrollY 屬性（WebBar 對象）
+# scrollY 屬性（WebBar 物件）
 
 返回捲軸的垂直位置。
 

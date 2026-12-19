@@ -1,4 +1,4 @@
-# Collapse 方法 (Selection 對象)
+# Collapse 方法 (Selection 物件)
 
 折疊所選的部分到活動點。
 

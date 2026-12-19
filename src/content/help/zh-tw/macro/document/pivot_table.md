@@ -1,4 +1,4 @@
-# PivotTable 方法 (Document 對象)
+# PivotTable 方法 (Document 物件)
 
 在 CSV 文件中建立樞紐分析表。
 

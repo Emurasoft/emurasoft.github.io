@@ -1,4 +1,4 @@
-# CsvList 屬性 (Editor 對象)
+# CsvList 屬性 (Editor 物件)
 
 檢索或設定 [`CsvList` 集合](../csv_list/index)。
 
@@ -18,7 +18,7 @@ editor.CsvList = csvs
 
 ## 備註
 
-要設定的對象必須是從此屬性檢索到的 CsvList 集合。如果指定了其他對象，會發生錯誤。
+要設定的物件必須是從此屬性檢索到的 CsvList 集合。如果指定了其他物件，會發生錯誤。
 
 ## 版本
 

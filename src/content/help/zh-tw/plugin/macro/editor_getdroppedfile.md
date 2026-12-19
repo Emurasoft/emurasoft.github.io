@@ -1,7 +1,7 @@
 # Editor\_GetDroppedFile
 
-檢索最近拖放的檔案。您能直接用該內嵌函式或明確地發送 [EE\_GET\_DROPPED\_FILE](../message/ee_get_dropped_file)
-消息。
+檢索最近拖放的檔案。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_DROPPED\_FILE](../message/ee_get_dropped_file)
+訊息。
 
 ```cpp
 UINT Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );

@@ -1,4 +1,4 @@
-# SaveToFolder 屬性 (AutoSaveProp 對象)
+# SaveToFolder 屬性 (AutoSaveProp 物件)
 
 與組態屬性中 [**自動儲存** 頁面](../../dlg/properties/autosave/index) 上的 **儲存到自動儲存資料夾** 核取方塊相對應。
 

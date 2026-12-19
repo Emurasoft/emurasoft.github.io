@@ -8,7 +8,7 @@
 
 顯示 [**與 EmEditor 關聯** 對話方塊](../../dlg/file_associate/index)，讓使用者可以指定要與 EmEditor 相關聯的檔案副檔名。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: 無
 - [所有命令](all_commands): **工具** \> **關聯到 EmEditor**

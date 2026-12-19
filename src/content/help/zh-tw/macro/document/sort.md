@@ -1,4 +1,4 @@
-# Sort 方法 (Document 對象)
+# Sort 方法 (Document 物件)
 
 排序文件。
 

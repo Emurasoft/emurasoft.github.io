@@ -1,4 +1,4 @@
-# FileNewProp 對象
+# FileNewProp 物件
 
 ## 屬性
 

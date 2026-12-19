@@ -1,6 +1,6 @@
 # Editor\_GetTextW
 
-檢索文件文字。如果文件包含超過 `0x7fffffff` 個 UTF-16 程式碼單元，文字會被截斷至該長度。您可以使用此內嵌函式，或是明確傳送 [EE\_GET\_TEXTW](../message/ee_get_textw) 消息。
+檢索文件文字。如果文件包含超過 `0x7fffffff` 個 UTF-16 程式碼單元，文字會被截斷至該長度。您可以使用此內嵌函式，或是明確傳送 [EE\_GET\_TEXTW](../message/ee_get_textw) 訊息。
 
 ```cpp
 UINT_PTR Editor_GetTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );

@@ -1,4 +1,4 @@
-# Enabled 屬性 (Window 對象)
+# Enabled 屬性 (Window 物件)
 
 返回視窗是否啟用了滑鼠和鍵盤輸入。
 

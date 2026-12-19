@@ -1,6 +1,6 @@
 # Editor\_BatchReplaceInFiles
 
-在指定位置取代多個檔案中的多個字串。您能直接用該內嵌函式或明確地發送 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 消息。
+在指定位置取代多個檔案中的多個字串。您能直接用該內嵌函式或明確地傳送 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) 訊息。
 
 ```cpp
 BOOL Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );

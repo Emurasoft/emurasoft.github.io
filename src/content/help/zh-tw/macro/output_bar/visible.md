@@ -1,4 +1,4 @@
-# Visible 屬性 (OutputBar 對象)
+# Visible 屬性 (OutputBar 物件)
 
 顯示或隱藏輸出列。
 

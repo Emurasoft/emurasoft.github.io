@@ -1,6 +1,6 @@
 # Editor\_Join
 
-按指定索引鍵資料欄,用一個與 JOIN 操作類似的方法合併兩個 CSV 文件,並建立一個新文件。您可以用該內嵌函式或直接發送 [EE\_JOIN](../message/ee_join) 消息。
+按指定索引鍵資料欄,用一個與 JOIN 操作類似的方法合併兩個 CSV 文件,並建立一個新文件。您可以用該內嵌函式或直接傳送 [EE\_JOIN](../message/ee_join) 訊息。
 
 ```cpp
 int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn1, LPCWSTR pszDocument2, LPCWSTR pszColumn2, LPCWSTR pszSelect, LPCWSTR pszSeparator, int nLimit, int* piDocument3 );

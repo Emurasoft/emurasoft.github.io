@@ -1,6 +1,6 @@
 # UNICODE\_NAME\_INFO
 
-用於 [EE\_GET\_UNICODE\_NAME 消息](../message/ee_get_unicode_name)。
+用於 [EE\_GET\_UNICODE\_NAME 訊息](../message/ee_get_unicode_name)。
 
 ```cpp
 typedef struct _UNICODE_NAME_INFO {

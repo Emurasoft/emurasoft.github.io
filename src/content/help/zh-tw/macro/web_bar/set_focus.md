@@ -1,4 +1,4 @@
-# SetFocus 方法 (WebBar 對象)
+# SetFocus 方法 (WebBar 物件)
 
 將鍵盤焦點設定到網頁瀏覽器。
 

@@ -1,6 +1,6 @@
-# 變更選取範圍 (教程)
+# 變更選取範圍 (教學)
 
-要更改選取範圍，添加第六行到我們所示範的巨集中:
+要更改選取範圍，新增第六行到我們所示範的巨集中:
 
 ### \[JavaScript\]
 
@@ -23,17 +23,17 @@ document.selection.CharLeft False, 12
 document.selection.DeleteLeft 15
 document.selection.CharRight True, 9
 ```
-儲存該巨集并在一個新的 EmEditor 視窗中執行它。注意，"text edit" 部分會如下圖所示被反白顯示:
+儲存該巨集並在一個新的 EmEditor 視窗中執行它。注意，"text edit" 部分會如下圖所示被反白顯示:
 text editor.
-我們把 true 傳遞到 [CharRight 方法](../selection/selection_charright) 的第一個參數中，這樣就變更了游標位置并且改變了選取範圍；您也可以當按住 SHIFT 鍵的同時按右箭頭鍵來進行相同的操作。
+我們把 true 傳遞到 [CharRight 方法](../selection/selection_charright) 的第一個參數中，這樣就變更了游標位置並且改變了選取範圍；您也可以當按住 SHIFT 鍵的同時按右箭頭鍵來進行相同的操作。
 同樣，許多游標移動方法接收參數來變更選取範圍 (詳見 [移動游標](tutorial_move)) 。
 更多變更選取範圍的可用方法:
 |     |     |
 | --- | --- |
-|[SelectAll](../selection/selection_selectall) | 選擇整個文字。等同于 CTRL + A 鍵。 |
+|[SelectAll](../selection/selection_selectall) | 選擇整個文字。等同於 CTRL + A 鍵。 |
 |[SelectLine](../selection/selection_selectline) | 選擇游標所在處的行。 |
 |[SelectWord](../selection/selection_selectword) | 選擇游標位置處的整個單字。 |
-|[Collapse](../selection/selection_collapse) | 取消選取範圍。等同于 ESC 鍵。 |
+|[Collapse](../selection/selection_collapse) | 取消選取範圍。等同於 ESC 鍵。 |
 
 您能用下列屬性設定或檢查選取範圍的狀態:
 |     |     |

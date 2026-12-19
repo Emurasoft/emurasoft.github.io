@@ -1,6 +1,6 @@
-# FindWindow 方法 (Window 對象)
+# FindWindow 方法 (Window 物件)
 
-透過類別名稱和/或一個視窗標題尋找子 [Window 對象](../window/index)。
+透過類別名稱和/或一個視窗標題尋找子 [Window 物件](../window/index)。
 
 ### \[JavaScript\]
 

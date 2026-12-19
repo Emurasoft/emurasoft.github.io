@@ -1,4 +1,4 @@
-# status 屬性 (Window 對象)
+# status 屬性 (Window 物件)
 
 檢索或設定在狀態列上顯示的一個字串。
 
@@ -18,7 +18,7 @@ status = str
 
 ## 備註
 
-如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
+如果 Window 物件不是 EmEditor 視窗，會發生錯誤。
 
 ## 版本
 

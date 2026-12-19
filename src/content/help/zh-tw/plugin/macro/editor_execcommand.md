@@ -1,7 +1,7 @@
 # Editor\_ExecCommand
 
-執行一個指定的命令。您能直接用該內嵌函式或明確地發送 [EE\_EXEC\_COMMAND](../message/ee_exec_command)
-消息。
+執行一個指定的命令。您能直接用該內嵌函式或明確地傳送 [EE\_EXEC\_COMMAND](../message/ee_exec_command)
+訊息。
 
 ```cpp
 BOOL Editor_ExecCommand( HWND hwnd, UINT nCmdID );

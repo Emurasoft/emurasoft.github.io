@@ -1,6 +1,6 @@
 # EE\_GET\_CMD\_ID
 
-獲得外掛程式命令 ID。您能明確地發送該消息或用 [Editor\_GetCmdID](../macro/editor_getcmdid)
+獲得外掛程式命令 ID。您能明確地傳送該訊息或用 [Editor\_GetCmdID](../macro/editor_getcmdid)
 內嵌函式。
 
 ```cpp

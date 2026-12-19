@@ -1,4 +1,4 @@
-# TagJump 方法 (Selection 對象)
+# TagJump 方法 (Selection 物件)
 
 跳至游標所在的標籤。
 

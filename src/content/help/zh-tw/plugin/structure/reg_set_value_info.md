@@ -1,6 +1,6 @@
 # REG\_SET\_VALUE\_INFO
 
-用於 [EE\_REG\_SET\_VALUE 消息](../message/ee_reg_set_value)。
+用於 [EE\_REG\_SET\_VALUE 訊息](../message/ee_reg_set_value)。
 
 ```cpp
 typedef struct _REG_SET_VALUE_INFO {

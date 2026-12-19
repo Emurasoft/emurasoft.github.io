@@ -1,4 +1,4 @@
-# Close 方法 (Document 對象)
+# Close 方法 (Document 物件)
 
 關閉文件。
 

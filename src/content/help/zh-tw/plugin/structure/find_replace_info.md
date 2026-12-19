@@ -1,6 +1,6 @@
 # FIND\_REPLACE\_INFO
 
-用於 [EE\_FIND\_REPLACE 消息](../message/ee_find_replace) 中。
+用於 [EE\_FIND\_REPLACE 訊息](../message/ee_find_replace) 中。
 
 ```cpp
 typedef struct _FIND_REPLACE_INFO {
@@ -17,7 +17,7 @@ typedef struct _FIND_REPLACE_INFO {
 
 `cbSize`
 
-\[in\] 這個資料結構的大小，以位元組為單位。在發送 EE\_FIND\_REPLACE 消息之前，把這個成員設為 sizeof( FIND\_REPLACE\_INFO )。
+\[in\] 這個資料結構的大小，以位元組為單位。在傳送 EE\_FIND\_REPLACE 訊息之前，把這個成員設為 sizeof( FIND\_REPLACE\_INFO )。
 
 `nFlags`
 

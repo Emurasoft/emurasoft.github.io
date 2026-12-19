@@ -1,4 +1,4 @@
-# IndentProp 對象
+# IndentProp 物件
 
 ## 屬性
 

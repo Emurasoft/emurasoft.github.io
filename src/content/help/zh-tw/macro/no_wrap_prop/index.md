@@ -1,4 +1,4 @@
-# NoWrapProp 對象
+# NoWrapProp 物件
 
 ## 屬性
 

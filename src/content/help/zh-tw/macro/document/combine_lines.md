@@ -1,4 +1,4 @@
-# CombineLines 方法 (Document 對象)
+# CombineLines 方法 (Document 物件)
 
 合併 CSV 文件中垂直相鄰的重複儲存格。
 

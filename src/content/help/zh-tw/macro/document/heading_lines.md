@@ -1,4 +1,4 @@
-# HeadingLines 屬性 (Document 對象)
+# HeadingLines 屬性 (Document 物件)
 
 檢索或設定標題的行數 (不能捲動的區域)。該值必須在 0 到 8 之間。
 

@@ -1,6 +1,6 @@
-# Name 屬性 (Config 對象)
+# Name 屬性 (Config 物件)
 
-為目前的組態對象檢索名稱。
+為目前的組態物件檢索名稱。
 
 ### \[JavaScript\]
 

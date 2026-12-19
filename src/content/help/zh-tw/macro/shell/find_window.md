@@ -1,6 +1,6 @@
-# FindWindow 方法 (Shell 對象)
+# FindWindow 方法 (Shell 物件)
 
-透過類別名稱和/或視窗標題尋找頂層 [Window 對象](../window/index)。
+透過類別名稱和/或視窗標題尋找頂層 [Window 物件](../window/index)。
 
 ### \[JavaScript\]
 

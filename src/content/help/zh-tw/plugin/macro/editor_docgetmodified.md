@@ -1,6 +1,6 @@
 # Editor\_DocGetModified
 
-檢索指定文件的文字的修改狀態。您能直接用該內嵌函式或明確地發送 [EE\_GET\_MODIFIED](../message/ee_get_modified) 消息。
+檢索指定文件的文字的修改狀態。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_MODIFIED](../message/ee_get_modified) 訊息。
 
 ```cpp
 BOOL Editor_DocGetModified( HWND hwnd, int iDoc );

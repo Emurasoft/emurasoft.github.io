@@ -8,7 +8,7 @@
 
 將本產品升級為 EmEditor Professional。這個命令在 EmEditor Professional 中不可用。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: **說明** >
 **升級**

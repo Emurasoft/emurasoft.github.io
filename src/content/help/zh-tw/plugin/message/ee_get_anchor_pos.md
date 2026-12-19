@@ -1,6 +1,6 @@
 # EE\_GET\_ANCHOR\_POS
 
-檢索選區的原點。您能明確地發送該消息或用 [Editor\_GetAnchorPos](../macro/editor_getanchorpos) 內嵌函式。
+檢索選區的原點。您能明確地傳送該訊息或用 [Editor\_GetAnchorPos](../macro/editor_getanchorpos) 內嵌函式。
 
 ```cpp
 EE_GET_ANCHOR_POS

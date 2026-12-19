@@ -1,4 +1,4 @@
-# scrollBy 方法 (Window 對象)
+# scrollBy 方法 (Window 物件)
 
 透過指定的相對數量捲動視窗。
 
@@ -26,7 +26,7 @@ scrollBy dx, dy
 
 ## 備註
 
-如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
+如果 Window 物件不是 EmEditor 視窗，會發生錯誤。
 
 ## 版本
 

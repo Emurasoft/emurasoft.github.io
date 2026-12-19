@@ -1,4 +1,4 @@
-# ScriptName 屬性 (Window 對象)
+# ScriptName 屬性 (Window 物件)
 
 僅檢索目前執行的巨集檔案的檔案名。
 

@@ -1,6 +1,6 @@
 # Editor\_LoadConfigA
 
-重新載入由一個 ANSI 字串指定名稱的組態。您能直接用該內嵌函式或明確地發送 [EE\_LOAD\_CONFIGA](../message/ee_load_configa) 消息。
+重新載入由一個 ANSI 字串指定名稱的組態。您能直接用該內嵌函式或明確地傳送 [EE\_LOAD\_CONFIGA](../message/ee_load_configa) 訊息。
 
 ```cpp
 BOOL Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );

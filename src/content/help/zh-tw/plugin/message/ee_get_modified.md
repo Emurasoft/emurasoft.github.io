@@ -1,6 +1,6 @@
 # EE\_GET\_MODIFIED
 
-檢索文字的修改狀態。您能明確地發送該消息或用 [Editor\_GetModified](../macro/editor_getmodified) 或 [Editor\_DocGetModified](../macro/editor_docgetmodified) 內嵌函式。
+檢索文字的修改狀態。您能明確地傳送該訊息或用 [Editor\_GetModified](../macro/editor_getmodified) 或 [Editor\_DocGetModified](../macro/editor_docgetmodified) 內嵌函式。
 
 ```cpp
 EE_GET_MODIFIED

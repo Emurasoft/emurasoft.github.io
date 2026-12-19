@@ -1,4 +1,4 @@
-# Document 對象
+# Document 物件
 
 ## 屬性
 
@@ -7,9 +7,9 @@
 | [`ActiveString`](active_string) | 檢索滑鼠指標所指位置的使用中字串。 |
 | [`BookmarkCount`](bookmark_count) | 檢索文件中的書籤數。 |
 | [`CellMode`](cell_mode) | 設定或檢索一個旗標來顯示選取模式是否是儲存格選取模式。 |
-| [`Config`](config) | 檢索 [`Config` 對象](../config/index)。 |
+| [`Config`](config) | 檢索 [`Config` 物件](../config/index)。 |
 | [`ConfigName`](document_configname) | 檢索或設定目前的組態名稱。 |
-| [`Csv`](csv) | 檢索 [`Csv` 對象](../csv/index)。 |
+| [`Csv`](csv) | 檢索 [`Csv` 物件](../csv/index)。 |
 | [`Encoding`](document_encoding) | 檢索或設定開啟的檔案的目前的編碼。 |
 | [`FastView`](fast_view) | 檢索或設定文件是否處於快速檢視模式。 |
 | [`filters`](filters) | 檢索或設定 [`Filters` 集合](../filters/index)。 |
@@ -27,11 +27,11 @@
 | [`Path`](document_path) | 檢索不帶檔案名稱的文件路徑。 |
 | [`ReadOnly`](document_readonly) | 檢索或設定文件是否為唯讀。 |
 | [`Saved`](document_saved) | 檢索或設定表示自從上次被儲存或開啟後文件是否已被修改的旗標。 |
-| [`selection`](document_selection) | 檢索 [`Selection` 對象](../selection/index)。 |
+| [`selection`](document_selection) | 檢索 [`Selection` 物件](../selection/index)。 |
 | [`Text`](text) | 檢索文件文字。 |
 | [`TextLength`](text_length) | 檢索文件文字的長度。 |
 | [`Title`](title) | 檢索或設定文件標題。 |
-| [`UnicodeSignature`](document_unicodesignature) | 檢索或設定旗標，表示 EmEditor 是否應添加 Unicode 簽章 (BOM) 當下次儲存該文件時。 |
+| [`UnicodeSignature`](document_unicodesignature) | 檢索或設定旗標，表示 EmEditor 是否應新增 Unicode 簽章 (BOM) 當下次儲存該文件時。 |
 | [`Untitled`](untitled) | 檢索標示文件是否未命名的旗標。 |
 
 ## 方法
@@ -57,14 +57,14 @@
 | [`GetLines`](getlines) | 檢索文件中的行數。 |
 | [`InsertColumn`](insertcolumn) | 在 CSV 模式下插入文字欄。 |
 | [`LogicalToSerial`](logicaltoserial) | 將指定位置的邏輯坐標轉換為從 1 開始的串行位置。 |
-| [`LogicalToView`](logicaltoview) | 將指定位置的邏輯坐標轉換為顯示坐標，並檢索 [`Point` 對象](../point/index) 中的位置。 |
+| [`LogicalToView`](logicaltoview) | 將指定位置的邏輯坐標轉換為顯示坐標，並檢索 [`Point` 物件](../point/index) 中的位置。 |
 | [`MoveColumn`](movecolumn) | 在 CSV 模式下移動或複製指定欄。 |
 | [`Numbering`](numbering) | 在游標位置或垂直選取處，插入編號。 |
 | [`PivotTable`](pivot_table) | 在 CSV 文件中建立樞紐分析表。 |
 | [`RearrangeColumns`](rearrange_columns) | 重排 CSV 欄。 |
 | [`Redo`](document_redo) | 用 [**Undo** 命令](../../cmd/edit/edit_undo) 重做上次復原的動作。 |
 | [`Save`](document_save) | 儲存文件。 |
-| [`SerialToLogical`](serialtological) | 將串行位置轉換為邏輯坐標，並檢索在 [`Point` 對象](../point/index) 中的位置。 |
+| [`SerialToLogical`](serialtological) | 將串行位置轉換為邏輯坐標，並檢索在 [`Point` 物件](../point/index) 中的位置。 |
 | [`SetCell`](setcell) | 在 CSV 模式下指定的儲存格中設定文字。 |
 | [`SetColumn`](setcolumn) | 在 CSV 模式下設定文字欄。 |
 | [`Sort`](sort) | 排序文件。 |
@@ -72,7 +72,7 @@
 | [`Undo`](document_undo) | 復原上一次的動作。 |
 | [`Unpivot`](unpivot) | 透過壓平合併 CSV 資料將欄轉換為行。 |
 | [`ValidateCsv`](validatecsv) | 驗證 CSV 文件並輸出錯誤，並可選擇調整分隔符位置。 |
-| [`ViewToLogical`](viewtological) | 將指定位置的顯示坐標轉換為邏輯坐標，並檢索 [`Point` 對象](../point/index) 中的位置。 |
+| [`ViewToLogical`](viewtological) | 將指定位置的顯示坐標轉換為邏輯坐標，並檢索 [`Point` 物件](../point/index) 中的位置。 |
 | [`write`](document_write) | 在目前的游標位置處插入或覆寫一個字串。 |
 | [`writeln`](document_writeln) | 在目前的游標位置處插入或覆寫一個字串並換行。 |
 

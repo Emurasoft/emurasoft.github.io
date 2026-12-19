@@ -1,4 +1,4 @@
-# SetActivePoint 方法 (Selection 對象)
+# SetActivePoint 方法 (Selection 物件)
 
 設定游標位置。
 

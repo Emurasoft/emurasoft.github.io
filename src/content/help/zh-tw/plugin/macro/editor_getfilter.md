@@ -1,7 +1,7 @@
 # Editor\_GetFilter
 
-檢索目前的文件的篩選字串及設定。您能用該內嵌函式或明確地發送
-the [EE\_GET\_FILTER](../message/ee_get_filter) 消息。
+檢索目前的文件的篩選字串及設定。您能用該內嵌函式或明確地傳送
+the [EE\_GET\_FILTER](../message/ee_get_filter) 訊息。
 
 ```cpp
 int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, int* piColumn, DWORD64* pnFlags, INT_PTR* pxBegin, INT_PTR* pxEnd );
@@ -65,7 +65,7 @@ int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, 
 
 ## 返回值
 
-如果 iFilter 是 0 或更大的數字並且消息成功，返回值為 TRUE。如果 iFilter 是 -1，返回值是篩選器的數目。如果篩選工具列尚未建立，返回值為 0。
+如果 iFilter 是 0 或更大的數字並且訊息成功，返回值為 TRUE。如果 iFilter 是 -1，返回值是篩選器的數目。如果篩選工具列尚未建立，返回值為 0。
 
 ## 支援版本
 

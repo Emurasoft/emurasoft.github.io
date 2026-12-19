@@ -1,4 +1,4 @@
-# List 屬性 (KeyboardProp 對象)
+# List 屬性 (KeyboardProp 物件)
 
 檢索 [`KeyboardList` 集合](../keyboard_list/index)。
 

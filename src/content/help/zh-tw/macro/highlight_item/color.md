@@ -1,6 +1,6 @@
-# Color 屬性 (HighlightItem 對象)
+# Color 屬性 (HighlightItem 物件)
 
-指定對象的顏色。
+指定物件的顏色。
 
 ### \[JavaScript\]
 

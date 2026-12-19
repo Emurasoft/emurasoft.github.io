@@ -1,4 +1,4 @@
-# Script 屬性 (FontItem 對象)
+# Script 屬性 (FontItem 物件)
 
 指定字型的字元集。
 

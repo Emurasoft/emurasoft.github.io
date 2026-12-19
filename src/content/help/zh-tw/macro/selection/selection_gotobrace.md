@@ -1,4 +1,4 @@
-# GoToBrace 方法 (Selection 對象)
+# GoToBrace 方法 (Selection 物件)
 
 把游標移動到相對應的括號處。
 

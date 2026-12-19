@@ -1,4 +1,4 @@
-# Unpivot 方法 (Document 對象)
+# Unpivot 方法 (Document 物件)
 
 透過壓平合併 CSV 資料將欄轉換為行。
 

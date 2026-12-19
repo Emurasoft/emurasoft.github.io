@@ -1,4 +1,4 @@
-# Type 屬性 (LanguageServerProp 對象)
+# Type 屬性 (LanguageServerProp 物件)
 
 與**文件類型**下拉清單方塊相對應，該清單方塊在組態屬性對話方塊中的[**語言伺服器**頁面](../../dlg/properties/language_server/index)上。
 

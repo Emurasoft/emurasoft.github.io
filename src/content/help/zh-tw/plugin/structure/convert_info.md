@@ -1,6 +1,6 @@
 # CONVERT\_INFO
 
-用於 [EE\_CONVERT\_EX](../message/ee_convert_ex) 消息。
+用於 [EE\_CONVERT\_EX](../message/ee_convert_ex) 訊息。
 
 ```cpp
 typedef struct _CONVERT_INFO {

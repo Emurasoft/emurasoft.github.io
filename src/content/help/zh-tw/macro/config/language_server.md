@@ -1,6 +1,6 @@
-# LanguageServer 屬性 (Config 對象)
+# LanguageServer 屬性 (Config 物件)
 
-檢索 [LanguageServerProp 對象](../language_server_prop/index)。
+檢索 [LanguageServerProp 物件](../language_server_prop/index)。
 
 ### \[JavaScript\]
 

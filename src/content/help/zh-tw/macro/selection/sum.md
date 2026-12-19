@@ -1,4 +1,4 @@
-# Sum 屬性 (Selection 對象)
+# Sum 屬性 (Selection 物件)
 
 檢索所選內容中包含的數字的總和。
 

@@ -1,4 +1,4 @@
-# SaveToSameFolder 屬性 (BackupProp 對象)
+# SaveToSameFolder 屬性 (BackupProp 物件)
 
 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **儲存備份檔案到相同的資料夾** 核取方塊對應。
 

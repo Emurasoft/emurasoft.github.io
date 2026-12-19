@@ -1,6 +1,6 @@
 # Editor\_GetSelTypeEx
 
-獲得選區狀態的類型。您能直接用該內嵌函式或明確地發送 [EE\_GET\_SEL\_TYPE](../message/ee_get_sel_type) 消息。
+獲得選區狀態的類型。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_SEL\_TYPE](../message/ee_get_sel_type) 訊息。
 
 ```cpp
 int Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );

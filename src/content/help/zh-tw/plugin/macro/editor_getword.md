@@ -1,6 +1,6 @@
 # Editor\_GetWord
 
-檢索游標位置處的一個單字。您能直接用該內嵌函式或明確地發送 [EE\_GET\_WORD](../message/ee_get_word) 消息。
+檢索游標位置處的一個單字。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_WORD](../message/ee_get_word) 訊息。
 
 ```cpp
 UINT_PTR Editor_GetWord( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );

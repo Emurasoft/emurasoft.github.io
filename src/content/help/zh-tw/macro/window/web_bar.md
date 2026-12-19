@@ -1,6 +1,6 @@
-# WebBar 屬性 (Window 對象)
+# WebBar 屬性 (Window 物件)
 
-返回 [WebBar 對象](../web_bar/index)。
+返回 [WebBar 物件](../web_bar/index)。
 
 ### \[JavaScript\]
 

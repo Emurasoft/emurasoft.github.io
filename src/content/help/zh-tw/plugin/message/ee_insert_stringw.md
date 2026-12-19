@@ -1,6 +1,6 @@
 # EE\_INSERT\_STRINGW
 
-把一個 Unicode 字串插入到目前游標位置處。您能明確地發送該消息或用
+把一個 Unicode 字串插入到目前游標位置處。您能明確地傳送該訊息或用
 [Editor\_InsertStringW 內嵌函式](../macro/editor_insertstringw)， [Editor\_InsertW 內嵌函式](../macro/editor_insertw)，或
 [Editor\_OverwriteW](../macro/editor_overwritew) 內嵌函式。
 

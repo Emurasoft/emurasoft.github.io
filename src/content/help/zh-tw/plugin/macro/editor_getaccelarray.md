@@ -1,6 +1,6 @@
 # Editor\_GetAccelArray
 
-檢索快速鍵的陣列。您能直接用該內嵌函式或明確地發送 [EE\_GET\_ACCEL\_ARRAY](../message/ee_get_accel_array) 消息。
+檢索快速鍵的陣列。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_ACCEL\_ARRAY](../message/ee_get_accel_array) 訊息。
 
 ```cpp
 UINT Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );

@@ -1,6 +1,6 @@
 # EE\_ADD\_REF
 
-遞增外掛程式的引用號。您可以明確地發送該消息或用 [Editor\_AddRef](../macro/editor_addref) 內嵌函式。
+遞增外掛程式的引用號。您可以明確地傳送該訊息或用 [Editor\_AddRef](../macro/editor_addref) 內嵌函式。
 
 ```cpp
 EE_ADD_REF
@@ -16,4 +16,4 @@ lParam = (LPARAM)(HINSTANCE)hInstance;
 
 ## 返回值
 
-返回值是外掛程式在遞增後的引用號。如果返回值小於或等於零的話，指定的外掛程式能安全地從 EmEditor 上被卸載。
+返回值是外掛程式在遞增後的引用號。如果返回值小於或等於零的話，指定的外掛程式能安全地從 EmEditor 上被解除安裝。

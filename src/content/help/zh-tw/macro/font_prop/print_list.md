@@ -1,4 +1,4 @@
-# PrintList 屬性 (FontProp 對象)
+# PrintList 屬性 (FontProp 物件)
 
 檢索用於列印的 [FontList 集合](../font_list/index)。
 

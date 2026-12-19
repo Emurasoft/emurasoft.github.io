@@ -1,4 +1,4 @@
-# ShowUserDefinedGuides 屬性 (MarkProp 對象)
+# ShowUserDefinedGuides 屬性 (MarkProp 物件)
 
 與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示使用者定義的輔助線** 核取方塊相對應。
 

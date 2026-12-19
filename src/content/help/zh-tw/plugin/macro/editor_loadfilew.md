@@ -1,7 +1,7 @@
 # Editor\_LoadFileW
 
-把一個指定檔案載入到 EmEditor 中。檔案名稱由一個 Unicode 字串指定。您能直接用該內嵌函式或明確地發送
-[EE\_LOAD\_FILEW](../message/ee_load_filew) 消息。
+把一個指定檔案載入到 EmEditor 中。檔案名稱由一個 Unicode 字串指定。您能直接用該內嵌函式或明確地傳送
+[EE\_LOAD\_FILEW](../message/ee_load_filew) 訊息。
 
 ```cpp
 BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCWSTR szFileName

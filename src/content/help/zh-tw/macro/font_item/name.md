@@ -1,6 +1,6 @@
-# Name 屬性 (FontItem 對象)
+# Name 屬性 (FontItem 物件)
 
-指定對象的名稱。
+指定物件的名稱。
 
 ### \[JavaScript\]
 

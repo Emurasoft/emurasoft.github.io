@@ -1,4 +1,4 @@
-# NextBookmark 方法 (Selection 對象)
+# NextBookmark 方法 (Selection 物件)
 
 移動到文件中的下一個書籤處。
 

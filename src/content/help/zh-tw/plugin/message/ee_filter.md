@@ -1,6 +1,6 @@
 # EE\_FILTER
 
-用指定字串和設定篩選文件。您能明確地發送這條消息或用 [Editor\_Filter](../macro/editor_filter) 內嵌函式。
+用指定字串和設定篩選文件。您能明確地傳送這條訊息或用 [Editor\_Filter](../macro/editor_filter) 內嵌函式。
 
 ```cpp
 EE_FILTER

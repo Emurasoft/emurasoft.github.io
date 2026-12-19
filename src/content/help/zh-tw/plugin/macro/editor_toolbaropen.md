@@ -1,7 +1,7 @@
 # Editor\_ToolbarOpen
 
-開啟自訂工具列。您能直接用該內嵌函式或明確地發送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open)
-消息。
+開啟自訂工具列。您能直接用該內嵌函式或明確地傳送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open)
+訊息。
 
 ```cpp
 UINT Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
@@ -19,7 +19,7 @@ UINT Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
 
 ## 返回值
 
-返回值是一個自訂工具列 ID。如果消息失敗，返回值為零。
+返回值是一個自訂工具列 ID。如果訊息失敗，返回值為零。
 
 ## 支援版本
 

@@ -1,6 +1,6 @@
 # SUM\_INFO
 
-與 EI\_GET\_SUM 一起用於 [EE\_INFO 消息](../message/ee_info)。
+與 EI\_GET\_SUM 一起用於 [EE\_INFO 訊息](../message/ee_info)。
 
 ```cpp
 typedef struct _SUM_INFO

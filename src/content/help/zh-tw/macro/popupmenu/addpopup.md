@@ -1,4 +1,4 @@
-# AddPopup 方法 (PopupMenu 對象)
+# AddPopup 方法 (PopupMenu 物件)
 
 新增一個新的子功能表到功能表末尾。
 
@@ -22,7 +22,7 @@ popupmenu.AddPopup strText, submenu
 
 `submenu`
 
-指定另一個 [PopupMenu 對象](index)，作為新的子功能表顯示。
+指定另一個 [PopupMenu 物件](index)，作為新的子功能表顯示。
 
 ## 版本
 

@@ -1,13 +1,13 @@
 # HighlightList 集合
 
-HighlightList 集合提供 [HighlightItem 對象](../highlight_item/index) 的集合。
+HighlightList 集合提供 [HighlightItem 物件](../highlight_item/index) 的集合。
 
 ## 屬性
 
 | 屬性 | 說明 |
 | --- | --- |
 | [`Count`](count) | 檢索項目總數。 |
-| [`Item`](item) | 為指定索引檢索 [HighlightItem 對象](../highlight_item/index)。 |
+| [`Item`](item) | 為指定索引檢索 [HighlightItem 物件](../highlight_item/index)。 |
 
 ## 方法
 

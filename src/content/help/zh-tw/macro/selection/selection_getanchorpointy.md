@@ -1,4 +1,4 @@
-# GetAnchorPointY 方法 (Selection 對象)
+# GetAnchorPointY 方法 (Selection 物件)
 
 返回選定內容原點的行號。
 

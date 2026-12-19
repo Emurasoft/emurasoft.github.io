@@ -1,4 +1,4 @@
-# SaveAll 方法 (Editor 對象)
+# SaveAll 方法 (Editor 物件)
 
 儲存所有目前開啟的檔案。
 

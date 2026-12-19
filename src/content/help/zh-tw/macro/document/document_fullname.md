@@ -1,4 +1,4 @@
-# FullName 屬性 (Document 對象)
+# FullName 屬性 (Document 物件)
 
 檢索文件的完整路徑以及檔案名稱。
 

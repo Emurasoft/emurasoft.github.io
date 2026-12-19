@@ -1,4 +1,4 @@
-# SeparateCrLf 屬性 (Regex 對象)
+# SeparateCrLf 屬性 (Regex 物件)
 
 設定或檢索規則運算式是否分開處理 CR 以及 LF。預設值為 false。
 

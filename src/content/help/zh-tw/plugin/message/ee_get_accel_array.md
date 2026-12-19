@@ -1,6 +1,6 @@
 # EE\_GET\_ACCEL\_ARRAY
 
-檢索快捷鍵的陣列。您能明確地發送該消息或用 [Editor\_GetAccelArray](../macro/editor_getaccelarray) 內嵌函式。
+檢索快捷鍵的陣列。您能明確地傳送該訊息或用 [Editor\_GetAccelArray](../macro/editor_getaccelarray) 內嵌函式。
 
 ```cpp
 EE_GET_ACCEL_ARRAY

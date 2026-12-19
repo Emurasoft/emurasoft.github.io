@@ -1,6 +1,6 @@
 # EE\_REPLACEA
 
-取代一個 ANSI 字串。該消息已過時。較新的外掛程式應改用 EE\_FIND\_REPLACE 消息。您能明確地發送該消息或用
+取代一個 ANSI 字串。該訊息已過時。較新的外掛程式應改用 EE\_FIND\_REPLACE 訊息。您能明確地傳送該訊息或用
 [Editor\_ReplaceA](../macro/editor_replacea) 內嵌函式。
 
 ```cpp
@@ -35,4 +35,4 @@ lParam = (LPARAM) (LPCSTR) szFindReplace;
 
 ## 返回值
 
-如果消息成功，返回值不是零。如果消息不成功，返回值是零。如果指定了 FLAG\_REPLACE\_ALL，返回值是取代的次數，如果沒有找到字串則為零，如果發生錯誤則為 -1。
+如果訊息成功，返回值不是零。如果訊息不成功，返回值是零。如果指定了 FLAG\_REPLACE\_ALL，返回值是取代的次數，如果沒有找到字串則為零，如果發生錯誤則為 -1。

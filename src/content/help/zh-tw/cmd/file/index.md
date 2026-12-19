@@ -8,7 +8,7 @@
 | [**新增檔案並貼為引文**](file_new_paste_prefix) | 建立一個新的檔案並插入剪貼簿內容，在每行開頭加上引用字元。 |
 | [**新增檔案，貼為引文並包含換行字元**](file_new_paste_prefix_return) | 建立一個新的檔案並插入剪貼簿內容，在每行開頭加上引用字元，並在自動換行處插入換行字元。 |
 | [**顯示系統匣圖示**](new_tray_icon) | 顯示一個新的系統匣圖示。 |
-| [**新增組態清單**](file_new_config) | 用一個指定組態(多個項目)創建一個新檔案。 |
+| [**新增組態清單**](file_new_config) | 用一個指定組態(多個項目)建立一個新檔案。 |
 | **[開啟](file_open)** | 開啟一個已存在的檔案。 |
 | **[關閉並開啟](file_close_open)** | 關閉目前的檔案並開啟另一個已存在的檔案。 |
 | **[最後關閉的檔案](most_recent_closed_file)** | 開啟最後關閉的一個文件。 |
@@ -32,8 +32,8 @@
 | **[儲存為帶簽名的 UTF-8](save_utf8_sign)** | 用帶簽名的 Unicode (UTF-8) 編碼儲存目前的檔案。 |
 | **[儲存為不帶簽名的 UTF-8](save_utf8_nosign)** | 用不帶簽名的 Unicode (UTF-8) 編碼儲存目前的檔案。 |
 | **[儲存為 UTF-7](file_save_utf7)** | 使用 Unicode UTF-7 編碼儲存目前的檔案。 |
-| [**使用二進位編碼儲存(ASCII 檢視)**](file_save_binary) | 用二進位編碼(ASCII 視圖)儲存目前的檔案。 |
-| [**使用二進位編碼儲存(十六進位檢視)**](file_save_hex) | 用二進位編碼(十六進位視圖)儲存目前的檔案。 |
+| [**使用二進位編碼儲存(ASCII 檢視)**](file_save_binary) | 用二進位編碼(ASCII 檢視)儲存目前的檔案。 |
+| [**使用二進位編碼儲存(十六進位檢視)**](file_save_hex) | 用二進位編碼(十六進位檢視)儲存目前的檔案。 |
 | **[儲存為日文 Shift JIS](file_save_932)** | 使用日文 Shift JIS 編碼儲存目前的檔案。 |
 | **[儲存為日文 JIS](file_save_jis)** | 用JIS編碼儲存目前的檔案。 |
 | **[儲存為日文 EUC](file_save_euc)** | 用EUC編碼儲存目前的檔案。 |
@@ -51,8 +51,8 @@
 | **[使用 UTF-16BE 重新載入](file_reload_unicode_bigendian)** | 使用 Unicode UTF-16BE 編碼重新載入目前的檔案。 |
 | **[使用 UTF-8 重新載入](file_reload_utf8)** | 使用 Unicode UTF-8 編碼重新載入目前的檔案。 |
 | **[使用 UTF-7 重新載入](file_reload_utf7)** | 使用 Unicode UTF-7 編碼重新載入目前的檔案。 |
-| [**使用二進位編碼重新載入(ASCII 檢視)**](file_reload_binary) | 用二進位(ASCII 視圖)重新載入目前的檔案。 |
-| [**使用二進位編碼重新載入(十六進位檢視)**](file_reload_hex) | 用二進位(十六進位視圖)重新載入目前的檔案。 |
+| [**使用二進位編碼重新載入(ASCII 檢視)**](file_reload_binary) | 用二進位(ASCII 檢視)重新載入目前的檔案。 |
+| [**使用二進位編碼重新載入(十六進位檢視)**](file_reload_hex) | 用二進位(十六進位檢視)重新載入目前的檔案。 |
 | **[使用日文 Shift JIS 重新載入](file_reload_932)** | 使用日文 Shift JIS 編碼重新載入目前的檔案。 |
 | **[以日文 JIS重新載入](file_reload_jis)** | 以JIS編碼方式重新載入目前的檔案。 |
 | **[以日文 EUC重新載入](file_reload_euc)** | 以EUC編碼方式重新載入目前的檔案。 |
@@ -67,7 +67,7 @@
 | [**開啟工作區**](workspace_open) | 開啟一個被儲存的工作區檔案。 |
 | [**儲存工作區**](workspace_save_current) | 儲存工作區到目前的工作區檔案中。 |
 | [**另存新工作區**](workspace_save_as) | 用一個新檔名儲存工作區。 |
-| [**新增到我的最愛**](add_to_favorites) | 將目前的檔案添加到我的最愛清單中。 |
+| [**新增到我的最愛**](add_to_favorites) | 將目前的檔案新增到我的最愛清單中。 |
 | [**要開啟的我的最愛檔案**](favorite_file1) | 開啟指定的我的最愛檔案(多個項目)。 |
 | **[儲存並關閉](file_save_exit)** | 儲存並關閉目前的檔案。 |
 | **[關閉](app_exit)** | 關閉目前的檔案。 |
@@ -84,11 +84,11 @@
 | **[儲存工作區並全部關閉(僅目前的桌面)](save_workspace_quit_desktop)** | 在目前的虛擬桌面上，儲存該工作區並關閉所有開啟的檔案。 |
 | **[儲存工作區與所有檔案並全部關閉](save_workspace_exit_all)** | 儲存工作區，然後儲存並關閉所有開啟的檔案。 |
 | **[儲存工作區並全部關閉](save_workspace_quit_all)** | 儲存該工作區並關閉所有開啟的檔案。 |
-| [**最近使用的文件清單**](file_mru_file1) | 開啟一個指定的最近訪問的文件(多個項目)。 |
-| [**最近使用的資料夾清單**](file_mru_folder1) | 開啟一個指定的最近訪問的資料夾(多個項目)。 |
+| [**最近使用的文件清單**](file_mru_file1) | 開啟一個指定的最近使用的文件(多個項目)。 |
+| [**最近使用的資料夾清單**](file_mru_folder1) | 開啟一個指定的最近使用的資料夾(多個項目)。 |
 | [**最近關閉的檔案**](recent_closed_file1) | 開啟一個指定的最近關閉的文件(多個項目)。 |
 | [**最近使用的工作區**](workspace_recent_file1) | 開啟一個指定的最近使用過的工作區 (多個項目) 。 |
-| **[激活或新增](activate_or_new)** | 激活 EmEditor 或創建一個新檔案 (僅用於系統匣圖示) 。 |
+| **[啟用或新增](activate_or_new)** | 啟用 EmEditor 或建立一個新檔案 (僅用於系統匣圖示) 。 |
 
 ```{toctree}
 :hidden:

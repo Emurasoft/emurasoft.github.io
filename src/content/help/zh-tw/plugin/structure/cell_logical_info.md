@@ -1,6 +1,6 @@
 # CELL\_LOGICAL\_INFO
 
-與 EI\_CELL\_TO\_LOGICAL 和 EI\_LOGICAL\_TO\_CELL 一起用於 [EE\_INFO 消息](../message/ee_info)。
+與 EI\_CELL\_TO\_LOGICAL 和 EI\_LOGICAL\_TO\_CELL 一起用於 [EE\_INFO 訊息](../message/ee_info)。
 
 ```cpp
 typedef struct _CELL_LOGICAL_INFO

@@ -1,4 +1,4 @@
-# Load 方法 (FuzzyOptions 對象)
+# Load 方法 (FuzzyOptions 物件)
 
 從應用資料資料夾載入模糊選項。
 

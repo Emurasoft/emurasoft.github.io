@@ -1,4 +1,4 @@
-# Reset 方法 (Config 對象)
+# Reset 方法 (Config 物件)
 
 重設目前的組態。
 
@@ -22,7 +22,7 @@ object.Reset [ strName ]
 
 ## 備註
 
-此方法只重設此對象的設定。要套用這些設定，請呼叫 [Save](save) 方法。
+此方法只重設此物件的設定。要套用這些設定，請呼叫 [Save](save) 方法。
 
 ## 版本
 

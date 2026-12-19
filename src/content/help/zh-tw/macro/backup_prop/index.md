@@ -1,4 +1,4 @@
-# BackupProp 對象
+# BackupProp 物件
 
 ## 屬性
 

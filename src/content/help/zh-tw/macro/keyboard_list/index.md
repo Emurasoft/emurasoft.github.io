@@ -1,13 +1,13 @@
 # KeyboardList 集合
 
-KeyboardList 集合提供了 [KeyboardItem 對象](../keyboard_item/index) 的集合。
+KeyboardList 集合提供了 [KeyboardItem 物件](../keyboard_item/index) 的集合。
 
 ## 屬性
 
 | 屬性 | 說明 |
 | --- | --- |
 | [`Count`](count) | 檢索項目總數。 |
-| [`Item`](item) | 為指定索引檢索 [KeyboardItem 對象](../keyboard_item/index)。 |
+| [`Item`](item) | 為指定索引檢索 [KeyboardItem 物件](../keyboard_item/index)。 |
 
 ## 方法
 

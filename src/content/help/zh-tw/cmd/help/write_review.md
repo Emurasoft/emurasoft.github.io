@@ -8,7 +8,7 @@
 
 開啟 Microsoft Store 中的 EmEditor 頁面，您可以在其中撰寫有關 EmEditor 的評論。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: **說明** \> **撰寫評論**
 - [全部命令](../tools/all_commands): **說明** >

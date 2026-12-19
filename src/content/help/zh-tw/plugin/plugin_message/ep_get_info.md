@@ -22,11 +22,11 @@ EmEditor 框架視窗或 EmEditor 檢視的視窗控制代碼。
 | 值 | 含義 |
 | --- | --- |
 | EPGI\_ALLOW\_OPEN\_SAME\_GROUP | 如果外掛程式允許 EmEditor 在同一個群組中開啟新檔案，則返回 TRUE。 |
-| EPGI\_ALLOW\_MULTIPLE\_INSTANCES | 如果外掛程式支援多個執行個體，則返回 TRUE。要允許外掛程式同時在多個框架中執行，這個消息應該返回 TRUE。請注意，當多個執行個體執行時，全域變數是共用的。 |
-| EPGI\_MAX\_EE\_VERSION | 返回支援的 EmEditor 的最新版本號 \* 1000。EmEditor 不會發送。 |
-| EPGI\_MIN\_EE\_VERSION | 返回支援的 EmEditor 最舊的版本號 \* 1000。EmEditor 不會發送。 |
-| EPGI\_SUPPORT\_EE\_PRO | 如果支援 EmEditor Professional，則返回 TRUE。EmEditor 不會發送。 |
-| EPGI\_SUPPORT\_EE\_STD | 如果支援 EmEditor Standard，則返回 TRUE。EmEditor 不會發送。 |
+| EPGI\_ALLOW\_MULTIPLE\_INSTANCES | 如果外掛程式支援多個執行個體，則返回 TRUE。要允許外掛程式同時在多個框架中執行，這個訊息應該返回 TRUE。請注意，當多個執行個體執行時，全域變數是共用的。 |
+| EPGI\_MAX\_EE\_VERSION | 返回支援的 EmEditor 的最新版本號 \* 1000。EmEditor 不會傳送。 |
+| EPGI\_MIN\_EE\_VERSION | 返回支援的 EmEditor 最舊的版本號 \* 1000。EmEditor 不會傳送。 |
+| EPGI\_SUPPORT\_EE\_PRO | 如果支援 EmEditor Professional，則返回 TRUE。EmEditor 不會傳送。 |
+| EPGI\_SUPPORT\_EE\_STD | 如果支援 EmEditor Standard，則返回 TRUE。EmEditor 不會傳送。 |
 | EPGI\_USE\_CUSTOM\_BAR | 如果外掛程式顯示自訂分欄，則返回 TRUE。該外掛程式會與其他分欄一起列在[自訂欄選項](../../cmd/window/pane_menu)功能表中。(支援 25.1 或之後的版本) |
 
 ## 返回值

@@ -1,4 +1,4 @@
-# HideQuotes 屬性 (Document 對象)
+# HideQuotes 屬性 (Document 物件)
 
 檢索或設定一個旗標，該旗標指示在 CSV 儲存格選取模式下是否啟用了「隱藏引號」顯示畫面。
 

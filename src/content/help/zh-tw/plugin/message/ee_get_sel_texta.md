@@ -1,6 +1,6 @@
 # EE\_GET\_SEL\_TEXTA
 
-檢索被選取的 ANSI 文字。您能明確地發送該消息或用 [Editor\_GetSelTextA](../macro/editor_getseltexta) 內嵌函式。
+檢索被選取的 ANSI 文字。您能明確地傳送該訊息或用 [Editor\_GetSelTextA](../macro/editor_getseltexta) 內嵌函式。
 
 ```cpp
 EE_GET_SEL_TEXTA

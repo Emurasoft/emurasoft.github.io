@@ -1,6 +1,6 @@
 # Editor\_UpdateToolbar
 
-在工具列中更新一個按鈕的狀態。您能直接用該內嵌函式或明確地發送 [EE\_UPDATE\_TOOLBAR](../message/ee_update_toolbar) 消息。
+在工具列中更新一個按鈕的狀態。您能直接用該內嵌函式或明確地傳送 [EE\_UPDATE\_TOOLBAR](../message/ee_update_toolbar) 訊息。
 
 ```cpp
 void Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );

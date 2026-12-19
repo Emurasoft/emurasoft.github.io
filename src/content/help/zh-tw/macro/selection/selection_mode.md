@@ -1,4 +1,4 @@
-# Mode 屬性 (Selection 對象)
+# Mode 屬性 (Selection 物件)
 
 設定或檢索表示選取模式的旗標。
 

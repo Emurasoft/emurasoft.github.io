@@ -1,6 +1,6 @@
 # TEMP\_INFO
 
-用於 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息以及 [EVENT\_TEMP\_SAVING 事件](../event/index) 中。
+用於 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 訊息以及 [EVENT\_TEMP\_SAVING 事件](../event/index) 中。
 
 ```cpp
 typedef struct _TEMP_INFO {
@@ -20,7 +20,7 @@ typedef struct _TEMP_INFO {
 
 `cbSize`
 
-以位元組數表示該資料結構的大小。把這個成員設為 sizeof( TEMP\_INFO ) 在發送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息前。
+以位元組數表示該資料結構的大小。把這個成員設為 sizeof( TEMP\_INFO ) 在傳送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 訊息前。
 
 `pszTempText`
 
@@ -61,7 +61,7 @@ typedef struct _TEMP_INFO {
 | TEMP\_INFO\_SAVE | 儲存用 nID 指定的臨時文字檔案。 |
 | TEMP\_INFO\_NO\_ID | 開啟一個臨時文字檔案，不設定 ID。使用此旗標開啟的文件可以在使用者選擇 **「檔案」** 功能表中的 **「另存新檔」** 時儲存到檔案中。 |
 
-在 [EVENT\_TEMP\_SAVING](../event/index) 事件中，如果 nID 指定的臨時文字檔案正在被關閉，則此欄位為 TEMP\_INFO\_QUIT。[EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息會忽略 TEMP\_INFO\_QUIT。
+在 [EVENT\_TEMP\_SAVING](../event/index) 事件中，如果 nID 指定的臨時文字檔案正在被關閉，則此欄位為 TEMP\_INFO\_QUIT。[EE\_EDIT\_TEMP](../message/ee_edit_temp) 訊息會忽略 TEMP\_INFO\_QUIT。
 
 ## 支援版本
 

@@ -1,6 +1,6 @@
-# Font 屬性 (Config 對象)
+# Font 屬性 (Config 物件)
 
-檢索 [FontProp 對象](../font_prop/index)。
+檢索 [FontProp 物件](../font_prop/index)。
 
 ### \[JavaScript\]
 

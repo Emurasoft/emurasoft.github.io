@@ -1,4 +1,4 @@
-# ShowCompletionList 屬性 (LanguageServerProp 對象)
+# ShowCompletionList 屬性 (LanguageServerProp 物件)
 
 與**顯示自動完成清單**核取方塊相對應，該核取方塊在組態屬性對話方塊中的[**語言伺服器**頁面](../../dlg/properties/language_server/index)上。
 

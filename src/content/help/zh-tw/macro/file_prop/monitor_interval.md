@@ -1,4 +1,4 @@
-# MonitorInterval 屬性 (FileProp 對象)
+# MonitorInterval 屬性 (FileProp 物件)
 
 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **監控時間間隔** 文字方塊相對應。
 

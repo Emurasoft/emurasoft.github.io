@@ -1,4 +1,4 @@
-# DoubleClickOnly 屬性 (LinkProp 對象)
+# DoubleClickOnly 屬性 (LinkProp 物件)
 
 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **僅允許按兩下** 核取方塊相對應。
 

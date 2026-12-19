@@ -1,4 +1,4 @@
-# RefreshCommonSettings 方法 (Editor 對象)
+# RefreshCommonSettings 方法 (Editor 物件)
 
 載入常用設定並重新整理 EmEditor 視窗。
 

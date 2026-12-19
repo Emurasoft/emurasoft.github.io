@@ -21,9 +21,9 @@ lParam = 0;
 
 | 值 | 含義 |
 | --- | --- |
-| SYNC\_FLAG\_SEND | 外掛程式應發送設定。 |
+| SYNC\_FLAG\_SEND | 外掛程式應傳送設定。 |
 | SYNC\_FLAG\_RECEIVE | 外掛程式應接收設定。 |
-| SYNC\_FLAG\_FORCE | 與 SYNC\_FLAG\_RECEIVE 一起使用時，即使設定檔案的時間戳記很舊，外掛程式也應該接收設定。與 SYNC\_FLAG\_SEND 一起使用時，即使同步資料夾中的設定較新，外掛程式也應該發送設定。 |
+| SYNC\_FLAG\_FORCE | 與 SYNC\_FLAG\_RECEIVE 一起使用時，即使設定檔案的時間戳記很舊，外掛程式也應該接收設定。與 SYNC\_FLAG\_SEND 一起使用時，即使同步資料夾中的設定較新，外掛程式也應該傳送設定。 |
 | SYNC\_FLAG\_REFRESH\_UI | 外掛程式應在收到設定後更新 UI。 |
 
 ## 返回值

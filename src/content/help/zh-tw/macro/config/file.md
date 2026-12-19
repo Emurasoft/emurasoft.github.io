@@ -1,6 +1,6 @@
-# File 屬性 (Config 對象)
+# File 屬性 (Config 物件)
 
-檢索 [FileProp 對象](../file_prop/index)。
+檢索 [FileProp 物件](../file_prop/index)。
 
 ### \[JavaScript\]
 

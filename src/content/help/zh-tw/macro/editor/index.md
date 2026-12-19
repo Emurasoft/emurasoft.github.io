@@ -1,19 +1,19 @@
-# Editor 對象
+# Editor 物件
 
 ## 屬性
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`ActiveDocument`](editor_activedocument) | 為目前文件，檢索 Document 對象。 |
+| [`ActiveDocument`](editor_activedocument) | 為目前文件，檢索 Document 物件。 |
 | [`Configs`](configs) | 檢索 Configs 集合。 |
 | [`CsvList`](csv_list) | 檢索或設定 CsvList 集合。 |
 | [`Documents`](editor_documents) | 為目前開啟的文件，檢索 Documents 集合。 |
 | [`EnableTab`](editor_enabletab) | 設定或檢索是否標籤頁被啟用。 |
 | [`filters`](filters) | 檢索 Filters 集合。 |
 | [`FullName`](editor_fullname) | 檢索 EmEditor 可執行檔案 (emeditor.exe) 的完整規格，包括路徑。 |
-| [`FuzzyOptions`](fuzzy_options) | 檢索 FuzzyOptions 對象。 |
+| [`FuzzyOptions`](fuzzy_options) | 檢索 FuzzyOptions 物件。 |
 | [`LangID`](langid) | 檢索目前選取的語言 ID。 |
-| [`regex`](regex) | 檢索 Regex 對象。 |
+| [`regex`](regex) | 檢索 Regex 物件。 |
 | [`RegisteredName`](registeredname) | 檢索註冊名。 |
 | [`Version`](editor_version) | 檢索表示目前 EmEditor 版本的字串。 |
 

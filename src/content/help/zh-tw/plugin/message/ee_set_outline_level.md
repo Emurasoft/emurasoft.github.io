@@ -1,6 +1,6 @@
 # EE\_SET\_OUTLINE\_LEVEL
 
-為指定的邏輯行設定大綱級別。您能明確地發送該消息或用 [Editor\_SetOutlineLevel](../macro/editor_setoutlinelevel) 內嵌函式。
+為指定的邏輯行設定大綱級別。您能明確地傳送該訊息或用 [Editor\_SetOutlineLevel](../macro/editor_setoutlinelevel) 內嵌函式。
 
 ```cpp
 EE_SET_OUTLINE_LEVEL

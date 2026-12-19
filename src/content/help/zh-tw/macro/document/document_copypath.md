@@ -1,4 +1,4 @@
-# CopyPath 方法 (Document 對象)
+# CopyPath 方法 (Document 物件)
 
 僅複製文件的路徑到剪貼簿上。
 

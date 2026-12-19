@@ -1,4 +1,4 @@
-# SetPosition 方法 (Window 對象)
+# SetPosition 方法 (Window 物件)
 
 設定視窗的大小和位置。
 

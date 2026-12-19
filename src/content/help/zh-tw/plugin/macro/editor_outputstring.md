@@ -1,6 +1,6 @@
 # Editor\_OutputString
 
-追加一個字串到輸出列中。您能直接用該內嵌函式或明確地發送 [EE\_OUTPUT\_STRING](../message/ee_output_string) 消息。
+追加一個字串到輸出列中。您能直接用該內嵌函式或明確地傳送 [EE\_OUTPUT\_STRING](../message/ee_output_string) 訊息。
 
 ```cpp
 BOOL Editor_OutputString( HWND hwnd, LPCWSTR pszString, UINT flags );
@@ -30,7 +30,7 @@ BOOL Editor_OutputString( HWND hwnd, LPCWSTR pszString, UINT flags );
 
 ## 返回值
 
-如果消息成功，返回值為非零值。如果消息不成功，返回值為零。
+如果訊息成功，返回值為非零值。如果訊息不成功，返回值為零。
 
 ## 支援版本
 

@@ -8,7 +8,7 @@
 
 這個命令會顯示 [**字元碼值** 對話方塊](../../dlg/character_code_value_dialog/index)，其中會顯示游標處字元的 Unicode 值、編碼值和 Unicode 名稱。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: **檢視** \> **字元碼值**
 - [全部命令](../tools/all_commands): **檢視** >

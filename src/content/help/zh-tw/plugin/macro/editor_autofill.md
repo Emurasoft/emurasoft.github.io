@@ -1,6 +1,6 @@
 # Editor\_AutoFill
 
-對 CSV 文件執行自動填滿或快速填入操作。您能直接用該內嵌函式或明確地發送 [EE\_AUTOFILL](../message/ee_autofill) 消息。
+對 CSV 文件執行自動填滿或快速填入操作。您能直接用該內嵌函式或明確地傳送 [EE\_AUTOFILL](../message/ee_autofill) 訊息。
 
 ```cpp
 HRESULT Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
@@ -18,7 +18,7 @@ HRESULT Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
 
 ## 返回值
 
-如果消息成功，則返回值可以是以下值的組合。返回值 0 意味著消息無法檢測到模式以完成自動填滿或快速填入操作。負值表示消息失敗。文件必須處於 CSV 儲存格選取模式，否則返回值為 E\_FAIL。
+如果訊息成功，則返回值可以是以下值的組合。返回值 0 意味著訊息無法檢測到模式以完成自動填滿或快速填入操作。負值表示訊息失敗。文件必須處於 CSV 儲存格選取模式，否則返回值為 E\_FAIL。
 
 | 值 | 含義 |
 | --- | --- |

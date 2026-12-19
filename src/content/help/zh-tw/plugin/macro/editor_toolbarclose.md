@@ -1,7 +1,7 @@
 # Editor\_ToolbarClose
 
-關閉一個自訂工具列。您能直接用該內嵌函式或明確地發送 [EE\_TOOLBAR\_CLOSE](../message/ee_toolbar_close)
-消息。
+關閉一個自訂工具列。您能直接用該內嵌函式或明確地傳送 [EE\_TOOLBAR\_CLOSE](../message/ee_toolbar_close)
+訊息。
 
 ```cpp
 BOOL Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
@@ -15,11 +15,11 @@ BOOL Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 
 `nCustomRebarID`
 
-指定要關閉的工具列。這會是 EE\_TOOLBAR\_OPEN 消息的返回值。
+指定要關閉的工具列。這會是 EE\_TOOLBAR\_OPEN 訊息的返回值。
 
 ## 返回值
 
-如果消息成功並且工具列狀態被改變，返回值是 TRUE。如果消息不成功或工具列狀態沒有更改，返回值是 FALSE。
+如果訊息成功並且工具列狀態被改變，返回值是 TRUE。如果訊息不成功或工具列狀態沒有更改，返回值是 FALSE。
 
 ## 支援版本
 

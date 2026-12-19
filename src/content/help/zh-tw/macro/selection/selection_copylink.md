@@ -1,4 +1,4 @@
-# CopyLink 方法 (Selection 對象)
+# CopyLink 方法 (Selection 物件)
 
 複製游標處的超連結到剪貼簿上。
 

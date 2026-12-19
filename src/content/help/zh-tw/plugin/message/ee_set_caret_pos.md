@@ -1,6 +1,6 @@
 # EE\_SET\_CARET\_POS
 
-移動游標位置並且選擇性地延伸選區。您能明確地發送該消息或用 [Editor\_SetCaretPos](../macro/editor_setcaretpos) 內嵌函式或 [Editor\_SetCaretPosEx](../macro/editor_setcaretposex) 內嵌函式。
+移動游標位置並且選擇性地延伸選區。您能明確地傳送該訊息或用 [Editor\_SetCaretPos](../macro/editor_setcaretpos) 內嵌函式或 [Editor\_SetCaretPosEx](../macro/editor_setcaretposex) 內嵌函式。
 
 ```cpp
 EE_SET_CARET_POS

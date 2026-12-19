@@ -1,4 +1,4 @@
-# Version 屬性 (Editor 對象)
+# Version 屬性 (Editor 物件)
 
 檢索表示目前 EmEditor 版本的字串。
 

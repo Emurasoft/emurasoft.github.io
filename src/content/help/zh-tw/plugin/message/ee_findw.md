@@ -1,6 +1,6 @@
 # EE\_FINDW
 
-搜尋一個 Unicode 字串。該消息已過時。較新的外掛程式應改用 EE\_FIND\_REPLACE 消息。您能明確地發送該消息或用
+搜尋一個 Unicode 字串。該訊息已過時。較新的外掛程式應改用 EE\_FIND\_REPLACE 訊息。您能明確地傳送該訊息或用
 [Editor\_FindW](../macro/editor_findw) 內嵌函式。
 
 ```cpp

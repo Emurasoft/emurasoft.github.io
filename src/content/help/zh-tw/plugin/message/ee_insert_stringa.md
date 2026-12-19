@@ -1,6 +1,6 @@
 # EE\_INSERT\_STRINGA
 
-把一個 ANSI 字串插入到目前游標位置處。您能明確地發送該消息或用
+把一個 ANSI 字串插入到目前游標位置處。您能明確地傳送該訊息或用
 [Editor\_InsertStringA](../macro/editor_insertstringa)， [Editor\_InsertA](../macro/editor_inserta)，或
 [Editor\_OverwriteA](../macro/editor_overwritea) 內嵌函式。
 

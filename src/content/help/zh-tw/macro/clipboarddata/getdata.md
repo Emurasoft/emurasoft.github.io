@@ -1,4 +1,4 @@
-# getData 方法 (clipboardData 對象)
+# getData 方法 (clipboardData 物件)
 
 以指定格式從剪貼簿檢索資料。
 

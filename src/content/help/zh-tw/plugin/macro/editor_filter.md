@@ -1,6 +1,6 @@
 # Editor\_Filter
 
-用指定的字串以及設定來篩選文件。您能用這個內嵌函式或明確地發送 [EE\_FILTER](../message/ee_filter) 消息。
+用指定的字串以及設定來篩選文件。您能用這個內嵌函式或明確地傳送 [EE\_FILTER](../message/ee_filter) 訊息。
 
 ```cpp
 int Editor_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT64 nFlags,
@@ -29,12 +29,12 @@ INT_PTR xBegin, INT_PTR xEnd, int nVisibleLinesAbove = -1, int nVisibleLinesBelo
 | --- | --- |
 | FLAG\_FIND\_BOOKMARKED\_ONLY | 僅符合書籤行。此旗標不能與 FLAG\_FIND\_UNBOOKMARKED\_ONLY 合用。 |
 | FLAG\_FIND\_CASE | 大小寫需符合。 |
-| FLAG\_FIND\_CONTINUE | 指定下次調用的 EE\_FILTER 消息不清除篩選記錄。此篩選在調用這個消息後不會馬上應用。當您想要進行多個級別的篩選時，可以使用這個旗標。它與 FLAG\_FIND\_KEEP\_PREVIOUS 旗標相同，但由於實際的篩選不會在每次調用消息時被應用，這個方法更適用於多個篩選級別。 |
+| FLAG\_FIND\_CONTINUE | 指定下次呼叫的 EE\_FILTER 訊息不清除篩選記錄。此篩選在呼叫這個訊息後不會馬上應用。當您想要進行多個級別的篩選時，可以使用這個旗標。它與 FLAG\_FIND\_KEEP\_PREVIOUS 旗標相同，但由於實際的篩選不會在每次呼叫訊息時被應用，這個方法更適用於多個篩選級別。 |
 | FLAG\_FIND\_CR\_LF | 符合換行符為 CR 和 LF 的行。此旗標必須與 FLAG\_FIND\_MATCH\_NL 合用。 |
 | FLAG\_FIND\_CR\_ONLY | 符合換行符為僅 CR 的行。此旗標必須與 FLAG\_FIND\_MATCH\_NL 合用。 |
 | FLAG\_FIND\_ESCAPE | 使用逸出序列。 |
 | FLAG\_FIND\_FUZZY | 使用模糊比對。 |
-| FLAG\_FIND\_KEEP\_PREVIOUS | 指定 EE\_FILTER 消息不會在應用新篩選前清除已存在的篩選記錄。您可以在您要進行多個級別的篩選時，使用這個旗標。 |
+| FLAG\_FIND\_KEEP\_PREVIOUS | 指定 EE\_FILTER 訊息不會在應用新篩選前清除已存在的篩選記錄。您可以在您要進行多個級別的篩選時，使用這個旗標。 |
 | FLAG\_FIND\_LOGICAL\_OR | 指定一個運算邏輯分離 (logical OR) 到之前的層級上在多層級篩選的情況下。 |
 | FLAG\_FIND\_LF\_ONLY | 符合換行符為僅 LF 的行。此旗標必須與 FLAG\_FIND\_MATCH\_NL 合用。 |
 | FLAG\_FIND\_LINK\_FILE | 指定 `szFilter` 是連結檔案的檔案路徑，該連結檔案包含多個由換行符分隔的搜尋字串。如果一行中包含 Tab，則搜尋字串是第一個不包含 Tab的字串。 `szFilter` 可能是 EmEditor 安裝路徑的相對路徑。它可能包含環境變數，例如 %USERPROFILE%。 |
@@ -44,7 +44,7 @@ INT_PTR xBegin, INT_PTR xEnd, int nVisibleLinesAbove = -1, int nVisibleLinesBelo
 | FLAG\_FIND\_NUMBER\_RANGE | 符合數字範圍。此旗標不能與 FLAG\_FIND\_ESCAPE 或 FLAG\_FIND\_REG\_EXP 合用。 |
 | FLAG\_FIND\_ONLY\_WORD | 整個單字需符合。 |
 | FLAG\_FIND\_REG\_EXP | 使用一個規則運算式。 |
-| FLAG\_FIND\_REMOVE\_LAST | 刪除前一次添加的篩選級別。 |
+| FLAG\_FIND\_REMOVE\_LAST | 刪除前一次新增的篩選級別。 |
 | FLAG\_FIND\_UNBOOKMARKED\_ONLY | 僅符合未標記書籤的行。此旗標不能與 FLAG\_FIND\_BOOKMARKED\_ONLY 合用。 |
 | FLAG\_FIND\_WHOLE\_STRING | 符合整個字串。 |
 | FLAG\_FILTER\_BEGIN | 指定一個開始篩選。此旗標不能與 FLAG\_FILTER\_END 合用。 |

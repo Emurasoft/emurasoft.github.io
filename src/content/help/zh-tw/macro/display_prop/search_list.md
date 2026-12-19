@@ -1,4 +1,4 @@
-# SearchList 屬性 (DisplayProp 對象)
+# SearchList 屬性 (DisplayProp 物件)
 
 為搜尋顏色清單檢索 [`DisplayList` 集合](../display_list/index)。
 

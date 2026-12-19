@@ -1,4 +1,4 @@
-# WriteProfileInt 方法 (Editor 對象)
+# WriteProfileInt 方法 (Editor 物件)
 
 設一個整數值到登錄中或一個取決於 EmEditor 設定的 INI 檔案中。
 

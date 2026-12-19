@@ -1,6 +1,6 @@
 # FAST\_VIEW\_DIFF\_PATH\_INFO
 
-與 EI\_GET\_FAST\_VIEW\_DIFF\_PATH 一起用於 [EE\_INFO 消息](../message/ee_info)。
+與 EI\_GET\_FAST\_VIEW\_DIFF\_PATH 一起用於 [EE\_INFO 訊息](../message/ee_info)。
 
 ```cpp
 typedef struct _FAST_VIEW_DIFF_PATH_INFO {
@@ -27,7 +27,7 @@ typedef struct _FAST_VIEW_DIFF_PATH_INFO {
 
 `pBuf`
 
-指定一個指標指向用來檢索差異檔路徑的緩衝區。如果此值為 NULL 或緩衝區太小，則不會複製路徑。若要取得所需的大小，請將 `pBuf` 設為 NULL 來呼叫此消息，然後將返回值加 1。
+指定一個指標指向用來檢索差異檔路徑的緩衝區。如果此值為 NULL 或緩衝區太小，則不會複製路徑。若要取得所需的大小，請將 `pBuf` 設為 NULL 來呼叫此訊息，然後將返回值加 1。
 
 ## 版本
 

@@ -1,6 +1,6 @@
 # EE\_GET\_ACTIVE\_STRING
 
-檢索使用中的字串。您能明確地發送該消息或用 [Editor\_GetActiveString](../macro/editor_getactivestring) 內嵌函式。
+檢索使用中的字串。您能明確地傳送該訊息或用 [Editor\_GetActiveString](../macro/editor_getactivestring) 內嵌函式。
 
 ```cpp
 EE_GET_ACTIVE_STRING

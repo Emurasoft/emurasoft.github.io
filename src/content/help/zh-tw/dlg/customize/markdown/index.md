@@ -6,9 +6,9 @@
 
 如果勾選了該核取方塊，EmEditor 會在開啟 Markdown 檔案時自動顯示 Markdown 工具列。
 
-## 「自動切換到 Markdown 設計視圖」核取方塊
+## 「自動切換到 Markdown 設計檢視」核取方塊
 
-如果勾選了該核取方塊，EmEditor 會在開啟 Markdown 檔案時自動切換到 Markdown 設計視圖。
+如果勾選了該核取方塊，EmEditor 會在開啟 Markdown 檔案時自動切換到 Markdown 設計檢視。
 
 ## 「超連結可以省略 .md 檔案副檔名」核取方塊
 

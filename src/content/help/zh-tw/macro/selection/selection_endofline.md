@@ -1,4 +1,4 @@
-# EndOfLine 方法 (Selection 對象)
+# EndOfLine 方法 (Selection 物件)
 
 把游標移到目前行的尾端。
 

@@ -1,6 +1,6 @@
 # Editor\_GetCaretPos
 
-檢索目前的游標位置。您能直接用該內嵌函式或明確地發送 [EE\_GET\_CARET\_POS](../message/ee_get_caret_pos) 消息。
+檢索目前的游標位置。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_CARET\_POS](../message/ee_get_caret_pos) 訊息。
 
 ```cpp
 void Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );

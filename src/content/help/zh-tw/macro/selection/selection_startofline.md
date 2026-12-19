@@ -1,4 +1,4 @@
-# StartOfLine 方法 (Selection 對象)
+# StartOfLine 方法 (Selection 物件)
 
 把游標移動到行首。
 

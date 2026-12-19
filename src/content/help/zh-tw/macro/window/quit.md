@@ -1,4 +1,4 @@
-# Quit 方法 (Window 對象)
+# Quit 方法 (Window 物件)
 
 終止執行巨集。
 

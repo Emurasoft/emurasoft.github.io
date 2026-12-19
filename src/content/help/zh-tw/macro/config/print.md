@@ -1,6 +1,6 @@
-# Print 屬性 (Config 對象)
+# Print 屬性 (Config 物件)
 
-檢索 [PrintProp 對象](../print_prop/index)。
+檢索 [PrintProp 物件](../print_prop/index)。
 
 ### \[JavaScript\]
 

@@ -1,4 +1,4 @@
-# Flags 屬性 (Regex 對象)
+# Flags 屬性 (Regex 物件)
 
 設定或檢索搜尋旗標。[`IgnoreCase`](ignore_case) 和 [`OnlyWord`](only_word) 屬性會變更此值中的 eeFindReplaceCase 和 eeFindReplaceOnlyWord 旗標。
 

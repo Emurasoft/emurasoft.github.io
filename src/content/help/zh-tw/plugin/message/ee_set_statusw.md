@@ -1,6 +1,6 @@
 # EE\_SET\_STATUSW
 
-在狀態列上顯示一條 Unicode 消息。您能明確地發送該消息或用 [Editor\_SetStatusW](../macro/editor_setstatusw) 內嵌函式。
+在狀態列上顯示一條 Unicode 訊息。您能明確地傳送該訊息或用 [Editor\_SetStatusW](../macro/editor_setstatusw) 內嵌函式。
 
 ```cpp
 EE_SET_STATUSW
@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCWSTR) szStatus;
 
 `szStatus`
 
-指定要顯示在狀態列上的消息文字。
+指定要顯示在狀態列上的訊息文字。
 
 `nFlags`
 
@@ -20,11 +20,11 @@ lParam = (LPARAM) (LPCWSTR) szStatus;
 
 | 值 | 含義 |
 | --- | --- |
-| STATUS\_FLAG\_NONE | 用正常顏色顯示消息。 |
-| STATUS\_FLAG\_MESSAGE | 用預設醒目提示顏色顯示消息。 |
-| STATUS\_FLAG\_WARNING | 用黃色背景顯示消息。 |
-| STATUS\_FLAG\_ERROR | 用紅色背景顯示消息。 |
-| STATUS\_FLAG\_ERASE\_SHORTLY | 顯示消息約一秒鐘後將其清除。 |
+| STATUS\_FLAG\_NONE | 用正常顏色顯示訊息。 |
+| STATUS\_FLAG\_MESSAGE | 用預設醒目提示顏色顯示訊息。 |
+| STATUS\_FLAG\_WARNING | 用黃色背景顯示訊息。 |
+| STATUS\_FLAG\_ERROR | 用紅色背景顯示訊息。 |
+| STATUS\_FLAG\_ERASE\_SHORTLY | 顯示訊息約一秒鐘後將其清除。 |
 
 ## 返回值
 

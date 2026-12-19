@@ -1,4 +1,4 @@
-# FuzzyOptions 對象
+# FuzzyOptions 物件
 
 ## 屬性
 

@@ -1,4 +1,4 @@
-# CopyFullName 方法 (Document 對象)
+# CopyFullName 方法 (Document 物件)
 
 複製文件的完整路徑以及檔案名稱到剪貼簿上。
 

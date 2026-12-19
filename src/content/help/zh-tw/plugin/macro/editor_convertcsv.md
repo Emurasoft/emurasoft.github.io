@@ -1,6 +1,6 @@
 # Editor\_ConvertCsv
 
-轉換目前的文件的 CSV 格式。您能直接用該內嵌函式或明確地發送 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 消息。
+轉換目前的文件的 CSV 格式。您能直接用該內嵌函式或明確地傳送 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 訊息。
 
 ```cpp
 HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCount = 0, const int* pcxSepWidths = NULL );
@@ -37,7 +37,7 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 ## 返回值
 
-返回值是 HRESULT：如果消息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
+返回值是 HRESULT：如果訊息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
 
 ## 支援版本
 

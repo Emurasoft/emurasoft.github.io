@@ -1,6 +1,6 @@
 # EDIT\_COLUMN\_INFO
 
-用於 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 消息。
+用於 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 訊息。
 
 ```cpp
 typedef struct _EDIT_COLUMN_INFO {
@@ -37,11 +37,11 @@ typedef struct _EDIT_COLUMN_INFO {
 
 `iColumn1`
 
-指定要應用此消息的第一欄的索引 (從 1 開始)。
+指定要應用此訊息的第一欄的索引 (從 1 開始)。
 
 `iColumn2`
 
-指定要應用此消息的最後一欄的索引 (從 1 開始)。
+指定要應用此訊息的最後一欄的索引 (從 1 開始)。
 
 `iColumnTo`
 

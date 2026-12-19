@@ -1,4 +1,4 @@
-# TabColumns 屬性 (IndentProp 對象)
+# TabColumns 屬性 (IndentProp 物件)
 
 與 [**Tab/縮排** 對話方塊](../../dlg/properties/general/indent/index) 上的 **Tab 間距** 文字方塊相對應。
 

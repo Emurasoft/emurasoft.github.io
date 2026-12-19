@@ -29,4 +29,4 @@ lParam = szName;
 
 ## 備註
 
-定義了 \_UNICODE 時，EP\_GET\_NAME 被定義為 EP\_GET\_NAMEW (szName 為 LPWSTR)，否則被定義為 EP\_GET\_NAMEA (szName 為 LPSTR)。EmEditor 先發送 EP\_GET\_NAMEW，如果外掛程式沒有返回名稱，再發送 EP\_GET\_NAMEA。
+定義了 \_UNICODE 時，EP\_GET\_NAME 被定義為 EP\_GET\_NAMEW (szName 為 LPWSTR)，否則被定義為 EP\_GET\_NAMEA (szName 為 LPSTR)。EmEditor 先傳送 EP\_GET\_NAMEW，如果外掛程式沒有返回名稱，再傳送 EP\_GET\_NAMEA。

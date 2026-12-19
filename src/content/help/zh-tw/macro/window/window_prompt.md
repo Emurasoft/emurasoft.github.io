@@ -1,4 +1,4 @@
-# prompt 方法 (Window 對象)
+# prompt 方法 (Window 物件)
 
 顯示一個對話方塊來輸入字串。
 
@@ -18,7 +18,7 @@ strAnswer = prompt( strMessage, strDefault[, flags] )
 
 `strMessage`
 
-指定要顯示的消息。
+指定要顯示的訊息。
 
 `strDefault`
 

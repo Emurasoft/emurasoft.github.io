@@ -8,7 +8,7 @@
 
 開啟或關閉 Markdown 設計檢視。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: **編輯** \> **Markdown/HTML** \> **Markdown 設計檢視**
 - [全部命令](../tools/all_commands): **編輯** \> **Markdown/HTML** \> **Markdown 設計檢視**

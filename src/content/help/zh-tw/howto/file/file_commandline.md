@@ -1,6 +1,6 @@
 # 使用命令列選項
 
-命令列選項能在「開始」功能表中的「運行」對話方塊中或一個命令提示符視窗中被指定。在 Mac 上，相同的選項可搭配終端機中的 `emeditor` 命令使用；請參見[在終端機中使用 emeditor 命令](../mac/mac_commandline)。
+命令列選項能在「開始」功能表中的「執行」對話方塊中或一個命令提示符視窗中被指定。在 Mac 上，相同的選項可搭配終端機中的 `emeditor` 命令使用；請參見[在終端機中使用 emeditor 命令](../mac/mac_commandline)。
 
 ## 語法
 
@@ -94,7 +94,7 @@
 "File" /rc "FindWhat" [/fw] [/x] [/cp encoding] /rw "ReplaceWith"
 ```
 
-當執行「多檔取代」命令時，該命令被內部調用。要進行不區分大小的搜尋，用 /ri 而不是 /rc。
+當執行「多檔取代」命令時，該命令被內部呼叫。要進行不區分大小的搜尋，用 /ri 而不是 /rc。
 
 ### 還原工作區
 
@@ -118,7 +118,7 @@
 /eh
 ```
 
-該命令從系統匣圖示上被調用，當按下在「自訂系統匣圖示」對話方塊中定義的用 EmEditor 抓取文字的快速鍵時。
+該命令從系統匣圖示上被呼叫，當按下在「自訂系統匣圖示」對話方塊中定義的用 EmEditor 抓取文字的快速鍵時。
 
 ### 顯示「說明」
 
@@ -144,7 +144,7 @@
 | `/cp Encoding` | 設定一個用來開啟的編碼。一個編碼可以是 [編碼常數](../../macro/const/const_encoding) 之一。可以指定帶有下列數值的組合。<br><table><tr><td>`131072`</td><td>偵測 Unicode 簽名 (BOM)。</td></tr><tr><td>`262144`</td><td>偵測 UTF-8。</td></tr><tr><td>`524288`</td><td>偵測 HTML/XML 字元集。</td></tr><tr><td>`1048576`</td><td>偵測所有編碼。</td></tr></table> |
 | `/cps Encoding` | 設定用來儲存的編碼。與 /sa 一起使用。編碼可以是[編碼常數](../../macro/const/const_encoding)之一。 |
 | `/csv "CSVName"` | 設定初始 CSV 模式，停用 CSV 檢測。 _CSVName_ 可以是 CSV 格式的名稱或索引號。如果指定為 0，則使用普通模式。 |
-| `/di "Folder"` | 指定工作資料夾當創建一個新文件時。EmEditor 內部使用。 |
+| `/di "Folder"` | 指定工作資料夾當建立一個新文件時。EmEditor 內部使用。 |
 | `/eh` | 抓取文字塊內容。 |
 | `/eesln "SolutionFile"` | 在專案外掛程式中開啟解決方案檔案。{{pro}} |
 | `/extla Lines` | 多檔尋找時，指定在符合的行以上額外顯示的行數。請參見[「抽出選項」對話方塊](../../dlg/extract_options/index)。 |
@@ -185,11 +185,11 @@
 | `/mc` | 符合大小寫當 /ff 被用來尋找一個字串時。 |
 | `/mf` | 指定一個要執行的巨集檔案。{{pro}} |
 | `/n` | 總是作為一個新檔案開始。 |
-| `/ncp` | 隱藏 "指定的檔案不存在。要開啟一個新檔案嗎？" 的提示消息當一個指定的檔案無法找到時。<br> 此選項不適用於從工作區恢復檔案。 |
+| `/ncp` | 隱藏 "指定的檔案不存在。要開啟一個新檔案嗎？" 的提示訊息當一個指定的檔案無法找到時。<br> 此選項不適用於從工作區恢復檔案。 |
 | `/ne` | 指定停用由事件觸發的巨集。 |
 | `/ng` | 總是建立一個新的群組視窗。 |
 | `/notmp` | 不使用磁碟式模式開啟檔案。 |
-| `/nr` | 不添加檔案路徑到最近檔案清單中。 |
+| `/nr` | 不新增檔案路徑到最近檔案清單中。 |
 | `/od` | 顯示「開啟」對話方塊來選擇要開啟的檔案。 |
 | `/ol "licenseFilePath"` | 使用[離線授權](../offline_registration/index)來註冊 EmEditor。`licenseFilePath` 是授權檔案的路徑。對於桌面安裝，授權資訊寫入 `HKEY_CURRENT_USER`；對於可攜式版本，授權資訊寫入 `eeCommon.ini`。 |
 | `/ola "licenseFilePath"` | 使用[離線授權](../offline_registration/index)來註冊 EmEditor。 `licenseFilePath` 是授權檔案的路徑。授權資訊寫入 `HKEY_LOCAL_MACHINE`，這需要系統管理員權限。 |

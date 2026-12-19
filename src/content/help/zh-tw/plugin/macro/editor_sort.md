@@ -1,6 +1,6 @@
 # Editor\_Sort
 
-排序文件。您能用這個內嵌函式或明確地發送 [EE\_SORT](../message/ee_sort) 消息。
+排序文件。您能用這個內嵌函式或明確地傳送 [EE\_SORT](../message/ee_sort) 訊息。
 
 ```cpp
 HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN_INFO* anColumns, BOOL* pbModified );
@@ -25,7 +25,7 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差別。 |
 | SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用快速二進位比較來排序。將忽略地區設定資訊。 |
-| SORT\_COLUMNS | 對欄進行排序。如果未指定，則消息對行進行排序。 |
+| SORT\_COLUMNS | 對欄進行排序。如果未指定，則訊息對行進行排序。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DELETE\_DUPLICATE | 如果還指定了 SORT\_COLUMNS，則刪除指定行中具有相同儲存格的欄。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也會作為序號被排序。 |
@@ -58,7 +58,7 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 
 `pbModified`
 
-指向一個變數的指標，如果在處理消息時修改文件，則該變數將設定為 TRUE，否則將設定為 FALSE。
+指向一個變數的指標，如果在處理訊息時修改文件，則該變數將設定為 TRUE，否則將設定為 FALSE。
 
 `nNumOfColumns`
 

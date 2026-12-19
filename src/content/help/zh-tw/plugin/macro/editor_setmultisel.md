@@ -1,6 +1,6 @@
 # Editor\_SetMultiSel
 
-當多個選取內容可用時，設定指定的選取內容的資訊。您能直接用該內嵌函式或明確地發送 [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 消息。
+當多個選取內容可用時，設定指定的選取內容的資訊。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 訊息。
 
 ```cpp
 UINT_PTR Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo );

@@ -1,4 +1,4 @@
-# GetProfileString 方法 (Editor 對象)
+# GetProfileString 方法 (Editor 物件)
 
 按 EmEditor 的設定，從登錄或一個 INI 檔案上檢索指定項目的字串值。
 

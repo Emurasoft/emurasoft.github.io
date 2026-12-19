@@ -1,4 +1,4 @@
-# Clear 方法 (OutputBar 對象)
+# Clear 方法 (OutputBar 物件)
 
 清除輸出列的內容。
 

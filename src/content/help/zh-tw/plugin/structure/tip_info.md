@@ -1,6 +1,6 @@
 # TIP\_INFO
 
-用於 [EE\_SHOW\_TIP](../message/ee_show_tip) 消息。
+用於 [EE\_SHOW\_TIP](../message/ee_show_tip) 訊息。
 
 ```cpp
 typedef struct _TIP_INFO {
@@ -16,11 +16,11 @@ typedef struct _TIP_INFO {
 
 `cbSize`
 
-以位元組為單位的資料結構大小。在發送 [EE\_SHOW\_TIP](../message/ee_show_tip) 消息之前，把這個成員設為sizeof ( TIP\_INFO )。
+以位元組為單位的資料結構大小。在傳送 [EE\_SHOW\_TIP](../message/ee_show_tip) 訊息之前，把這個成員設為sizeof ( TIP\_INFO )。
 
 `pszTip`
 
-指定在工具提示中顯示的文字。文字長度不能超過 3,999 個字元。該字串可包含以這種格式指定的可點擊文字："\<a href="url"\>可點擊文字\</a\>"。
+指定在工具提示中顯示的文字。文字長度不能超過 3,999 個字元。該字串可包含以這種格式指定的可按一下文字："\<a href="url"\>可按一下文字\</a\>"。
 
 `ptCaret`
 

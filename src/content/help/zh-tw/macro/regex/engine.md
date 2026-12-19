@@ -1,4 +1,4 @@
-# Engine 屬性 (Regex 對象)
+# Engine 屬性 (Regex 物件)
 
 設定或檢索規則運算式引擎類型。
 

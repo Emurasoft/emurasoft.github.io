@@ -1,4 +1,4 @@
-# OverwriteMode 屬性 (Selection 對象)
+# OverwriteMode 屬性 (Selection 物件)
 
 設定或檢索表示覆蓋或插入模式的旗標。
 

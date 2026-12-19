@@ -1,6 +1,6 @@
 # Editor\_EditColumn
 
-移動，複製，刪除，或合併目前的 CSV 文件中的指定欄。您能直接用該內嵌函式或明確地發送 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 消息。
+移動，複製，刪除，或合併目前的 CSV 文件中的指定欄。您能直接用該內嵌函式或明確地傳送 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 訊息。
 
 ```cpp
 HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );
@@ -28,11 +28,11 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 `iColumnFrom1`
 
-指定要應用此消息的第一欄。此函式的欄索引從 1 開始。
+指定要應用此訊息的第一欄。此函式的欄索引從 1 開始。
 
 `iColumnFrom2`
 
-指定要應用此消息的最後一欄。
+指定要應用此訊息的最後一欄。
 
 `iColumnTo`
 
@@ -81,7 +81,7 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 ## 返回值
 
-返回值是 HRESULT：如果消息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
+返回值是 HRESULT：如果訊息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
 
 ## 支援版本
 

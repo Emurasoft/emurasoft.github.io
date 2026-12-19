@@ -1,4 +1,4 @@
-# Save 方法 (Config 對象)
+# Save 方法 (Config 物件)
 
 儲存目前的組態。
 

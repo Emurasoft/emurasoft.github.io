@@ -1,4 +1,4 @@
-# IsActiveEndGreater 屬性 (Selection 對象)
+# IsActiveEndGreater 屬性 (Selection 物件)
 
 表示活動點是否與底部點相同。
 

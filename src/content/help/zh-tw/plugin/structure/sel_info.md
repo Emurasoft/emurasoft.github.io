@@ -2,7 +2,7 @@
 
 用於
 [Editor\_GetMultiSel](../macro/editor_getmultisel)
-內嵌函式 ( [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 消息) 以及 [Editor\_SetMultiSel](../macro/editor_setmultisel) 內嵌函式 ( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 消息)。
+內嵌函式 ( [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 訊息) 以及 [Editor\_SetMultiSel](../macro/editor_setmultisel) 內嵌函式 ( [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 訊息)。
 
 ```cpp
 typedef struct _SEL_INFO {

@@ -1,6 +1,6 @@
-# Highlight 屬性 (Config 對象)
+# Highlight 屬性 (Config 物件)
 
-檢索 [HighlightProp 對象](../highlight_prop/index)。
+檢索 [HighlightProp 物件](../highlight_prop/index)。
 
 ### \[JavaScript\]
 

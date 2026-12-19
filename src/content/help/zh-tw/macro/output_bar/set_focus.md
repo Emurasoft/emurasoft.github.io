@@ -1,4 +1,4 @@
-# SetFocus 方法 (OutputBar 對象)
+# SetFocus 方法 (OutputBar 物件)
 
 把鍵盤焦點設定到輸出列上。
 

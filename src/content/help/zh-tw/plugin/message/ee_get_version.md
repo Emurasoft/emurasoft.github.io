@@ -1,6 +1,6 @@
 # EE\_GET\_VERSION
 
-返回版本號。您能明確地發送該消息或用 [Editor\_GetVersion](../macro/editor_getversion)
+返回版本號。您能明確地傳送該訊息或用 [Editor\_GetVersion](../macro/editor_getversion)
 內嵌函式。
 
 ```cpp
@@ -13,7 +13,7 @@ lParam = 0;
 
 `pnProductType`
 
-指定一個指標指向整數值。這個消息返回下列值之一。
+指定一個指標指向整數值。這個訊息返回下列值之一。
 
 | 值 | 含義 |
 | --- | --- |

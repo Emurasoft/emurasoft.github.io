@@ -1,4 +1,4 @@
-# RegisteredName 屬性 (Editor 對象)
+# RegisteredName 屬性 (Editor 物件)
 
 檢索註冊名。
 

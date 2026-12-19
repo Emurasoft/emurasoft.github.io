@@ -1,6 +1,6 @@
 # EE\_SAVE\_FILEW
 
-儲存文字到一個指定的檔案中。檔案名稱被指定為一個 Unicode 字串。您能明確地發送該消息或用
+儲存文字到一個指定的檔案中。檔案名稱被指定為一個 Unicode 字串。您能明確地傳送該訊息或用
 [Editor\_SaveFileW](../macro/editor_savefilew) 內嵌函式或 [Editor\_DocSaveFileW](../macro/editor_docsavefilew) 內嵌函式。
 
 ```cpp
@@ -25,4 +25,4 @@ lParam = (LPARAM) (LPWSTR) szFileName;
 
 ## 返回值
 
-如果消息成功，返回值不是零。如果消息不成功，返回值是零。
+如果訊息成功，返回值不是零。如果訊息不成功，返回值是零。

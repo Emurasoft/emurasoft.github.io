@@ -1,4 +1,4 @@
-# SpellProp 對象
+# SpellProp 物件
 
 ## 屬性
 

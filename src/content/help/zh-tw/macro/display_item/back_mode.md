@@ -1,4 +1,4 @@
-# BackMode 屬性 (DisplayItem 對象)
+# BackMode 屬性 (DisplayItem 物件)
 
 指定背景顏色模式。
 

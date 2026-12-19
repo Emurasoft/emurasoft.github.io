@@ -1,4 +1,4 @@
-# Style 屬性 (Window 對象)
+# Style 屬性 (Window 物件)
 
 返回指定視窗的樣式。
 

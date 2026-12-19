@@ -1,4 +1,4 @@
-# RearrangeColumns 方法 (Document 對象)
+# RearrangeColumns 方法 (Document 物件)
 
 重排 CSV 欄。
 

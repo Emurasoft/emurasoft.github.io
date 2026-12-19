@@ -1,4 +1,4 @@
-# GetFileAttributes 方法 (Shell 對象)
+# GetFileAttributes 方法 (Shell 物件)
 
 返回指定檔案或資料夾的屬性。
 

@@ -1,4 +1,4 @@
-# EscapeCharacter 屬性 (HighlightProp 對象)
+# EscapeCharacter 屬性 (HighlightProp 物件)
 
 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **引號內的字串** 群組方塊 \- **逸出字元** 文字方塊相對應。
 

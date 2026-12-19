@@ -1,6 +1,6 @@
 # EE\_GET\_LINEW
 
-檢索指定行的 Unicode 文字。您能明確地發送該消息或用
+檢索指定行的 Unicode 文字。您能明確地傳送該訊息或用
 [Editor\_GetLineW](../macro/editor_getlinew) 內嵌函式。
 
 ```cpp

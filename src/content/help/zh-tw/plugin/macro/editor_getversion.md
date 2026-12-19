@@ -1,7 +1,7 @@
 # Editor\_GetVersion
 
-返回版本號。您能直接用該內嵌函式或明確地發送 [EE\_GET\_VERSION](../message/ee_get_version)
-消息。
+返回版本號。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_VERSION](../message/ee_get_version)
+訊息。
 
 ```cpp
 UINT Editor_GetVersion( HWND hwnd );
@@ -16,7 +16,7 @@ UINT Editor_GetVersionEx( HWND hwnd, UINT* pnProductType );
 
 `pnProductType`
 
-指定一個指標至無符號整數值。這個消息返回下列值之一。
+指定一個指標至無符號整數值。這個訊息返回下列值之一。
 
 | 值 | 含義 |
 | --- | --- |

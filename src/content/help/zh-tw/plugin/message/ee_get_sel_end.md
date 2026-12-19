@@ -1,6 +1,6 @@
 # EE\_GET\_SEL\_END
 
-檢索選區的結尾字元位置。您能明確地發送該消息或用
+檢索選區的結尾字元位置。您能明確地傳送該訊息或用
 [Editor\_GetSelEnd](../macro/editor_getselend) 內嵌函式。
 
 ```cpp

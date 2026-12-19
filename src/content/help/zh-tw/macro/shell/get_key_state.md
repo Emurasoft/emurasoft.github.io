@@ -1,4 +1,4 @@
-# GetKeyState 方法 (Shell 對象)
+# GetKeyState 方法 (Shell 物件)
 
 檢索指定虛擬按鍵的狀態。
 

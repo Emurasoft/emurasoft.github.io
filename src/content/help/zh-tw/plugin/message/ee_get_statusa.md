@@ -1,6 +1,6 @@
 # EE\_GET\_STATUSA
 
-檢索顯示在狀態列上的 ANSI 文字。您能明確地發送該消息或用 [Editor\_GetStatusA 內嵌函式](../macro/editor_getstatusa)。
+檢索顯示在狀態列上的 ANSI 文字。您能明確地傳送該訊息或用 [Editor\_GetStatusA 內嵌函式](../macro/editor_getstatusa)。
 
 ```cpp
 EE_GET_STATUSA

@@ -1,7 +1,7 @@
 # Editor\_GetRedraw
 
-檢索在 EmEditor 中允許或禁止重繪變更的旗標。您能直接用該內嵌函式或明確地發送
-[EE\_GET\_REDRAW](../message/ee_get_redraw) 消息。
+檢索在 EmEditor 中允許或禁止重繪變更的旗標。您能直接用該內嵌函式或明確地傳送
+[EE\_GET\_REDRAW](../message/ee_get_redraw) 訊息。
 
 ```cpp
 BOOL Editor_GetRedraw( HWND hwnd );

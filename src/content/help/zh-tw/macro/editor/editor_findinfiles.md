@@ -1,6 +1,6 @@
-# FindInFiles 方法 (Editor 對象)
+# FindInFiles 方法 (Editor 物件)
 
-在多個檔案中搜尋字串。除非指定 eeFindOutput、eeFindOpenDirect 或 eeFindOpenFilter，否則結果將顯示在目前視窗中。使用目前視窗時，如果其文件尚未儲存，則會顯示是否儲存檔案的提示消息。
+在多個檔案中搜尋字串。除非指定 eeFindOutput、eeFindOpenDirect 或 eeFindOpenFilter，否則結果將顯示在目前視窗中。使用目前視窗時，如果其文件尚未儲存，則會顯示是否儲存檔案的提示訊息。
 
 ### \[JavaScript\]
 

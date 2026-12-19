@@ -1,6 +1,6 @@
 # AUTOFILL\_INFO
 
-用於 [EE\_AUTOFILL](../message/ee_autofill) 消息。
+用於 [EE\_AUTOFILL](../message/ee_autofill) 訊息。
 
 ```cpp
 typedef struct _AUTOFILL_INFO {
@@ -18,7 +18,7 @@ typedef struct _AUTOFILL_INFO {
 
 `cbSize`
 
-以位元組為單位的資料結構大小。在發送 [EE\_AUTOFILL](../message/ee_autofill) 消息之前，把這個成員設為 sizeof ( AUTOFILL\_INFO )。
+以位元組為單位的資料結構大小。在傳送 [EE\_AUTOFILL](../message/ee_autofill) 訊息之前，把這個成員設為 sizeof ( AUTOFILL\_INFO )。
 
 `ptSrcCellStart`
 

@@ -1,4 +1,4 @@
-# OpenLink 方法 (Selection 對象)
+# OpenLink 方法 (Selection 物件)
 
 開啟游標處的超連結。
 

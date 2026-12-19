@@ -1,13 +1,13 @@
 # Filters 集合
 
-Filters 集合提供 [Filter 對象](../filter/index) 的集合。
+Filters 集合提供 [Filter 物件](../filter/index) 的集合。
 
 ## 屬性
 
 | 屬性 | 說明 |
 | --- | --- |
 | [`Count`](count) | 檢索項目的數目。 |
-| [`Item`](item) | 為指定的索引檢索 [Filter 對象](../filter/index)。 |
+| [`Item`](item) | 為指定的索引檢索 [Filter 物件](../filter/index)。 |
 | [`VisibleLinesAbove`](visible_lines_above) | 指定符合行以上可見行的行數。 |
 | [`VisibleLinesBelow`](visible_lines_below) | 指定符合行以下可見行的行數。 |
 

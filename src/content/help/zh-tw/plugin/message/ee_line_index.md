@@ -1,6 +1,6 @@
 # EE\_LINE\_INDEX
 
-檢索在 EmEditor 中一個指定行的第一個字元的字元索引。一個字元索引是以零為初始值的文字起始處的字元的索引。您能明確地發送該消息或用 [Editor\_LineIndex](../macro/editor_lineindex) 內嵌函式。
+檢索在 EmEditor 中一個指定行的第一個字元的字元索引。一個字元索引是以零為初始值的文字起始處的字元的索引。您能明確地傳送該訊息或用 [Editor\_LineIndex](../macro/editor_lineindex) 內嵌函式。
 
 ```cpp
 EE_LINE_INDEX

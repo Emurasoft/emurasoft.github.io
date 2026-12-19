@@ -1,4 +1,4 @@
-# Untabify 方法 (Selection 對象)
+# Untabify 方法 (Selection 物件)
 
 把選定內容中的定位字元轉換為空白。
 

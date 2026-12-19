@@ -1,4 +1,4 @@
-# Italic 屬性 (FontItem 對象)
+# Italic 屬性 (FontItem 物件)
 
 如果字型設定為斜體，則為 True。
 

@@ -6,11 +6,11 @@
 
 ## 說明
 
-把選中的文字從 HTML/XML 字元參照解碼為相對應的 Unicode 。
+把選取的文字從 HTML/XML 字元參照解碼為相對應的 Unicode 。
 
 如果沒有選取範圍，EmEditor 會詢問是否要選取整個文件。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: **轉換** \> **編碼/解碼** \> **將 HTML/XML 字元參照轉換為 Unicode**
 - [全部命令](../tools/all_commands): **轉換** \> **編碼/解碼** \> **將 HTML/XML 字元參照轉換為 Unicode**

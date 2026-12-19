@@ -1,6 +1,6 @@
 # Editor\_RegQueryValue
 
-根據 EmEditor 的設定，從登錄或一個 INI 檔案中檢索資料的特定值。您能直接用該內嵌函式或明確地發送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 消息。
+根據 EmEditor 的設定，從登錄或一個 INI 檔案中檢索資料的特定值。您能直接用該內嵌函式或明確地傳送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 訊息。
 
 ```cpp
 LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
@@ -62,9 +62,9 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 ## 返回值
 
-如果消息成功，返回值是 ERROR\_SUCCESS。
+如果訊息成功，返回值是 ERROR\_SUCCESS。
 
-如果消息不成功，返回值是一個在 Winerror.h 中被定義的非零的錯誤代碼。
+如果訊息不成功，返回值是一個在 Winerror.h 中被定義的非零的錯誤代碼。
 
 ## 支援版本
 

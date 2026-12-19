@@ -1,6 +1,6 @@
 # Item 屬性 (NoWrapList 集合)
 
-為指定索引檢索 [NoWrapItem 對象](../no_wrap_item/index)。
+為指定索引檢索 [NoWrapItem 物件](../no_wrap_item/index)。
 
 ### \[JavaScript\]
 

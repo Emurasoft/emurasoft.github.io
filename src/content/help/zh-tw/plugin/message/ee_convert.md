@@ -1,7 +1,7 @@
 # EE\_CONVERT
 
-轉換字元。您能明確地發送該消息。
-[Editor\_Convert](../macro/editor_convert) 內嵌函式則會改為發送 [EE\_CONVERT\_EX](ee_convert_ex) 消息。
+轉換字元。您能明確地傳送該訊息。
+[Editor\_Convert](../macro/editor_convert) 內嵌函式則會改為傳送 [EE\_CONVERT\_EX](ee_convert_ex) 訊息。
 
 ```cpp
 EE_CONVERT
@@ -69,4 +69,4 @@ lParam = (LPARAM) (LPCWSTR) szChars;
 
 ## 返回值
 
-如果消息成功，返回值為非零值。如果該消息不成功，返回值為零。
+如果訊息成功，返回值為非零值。如果該訊息不成功，返回值為零。

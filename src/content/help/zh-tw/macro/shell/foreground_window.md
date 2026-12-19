@@ -1,4 +1,4 @@
-# ForegroundWindow 屬性 (Shell 對象)
+# ForegroundWindow 屬性 (Shell 物件)
 
 檢索目前置前視窗。
 

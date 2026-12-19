@@ -2,7 +2,7 @@
 
 用於
 [Editor\_SetOutlineArray](../macro/editor_setoutlinearray)
-內嵌函式 ( [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) 消息) 中。
+內嵌函式 ( [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) 訊息) 中。
 
 ```cpp
 typedef struct _OUTLINE_ARRAY_INFO {

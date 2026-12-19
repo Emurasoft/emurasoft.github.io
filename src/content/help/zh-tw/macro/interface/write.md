@@ -1,4 +1,4 @@
-# write 方法 (Interface 對象)
+# write 方法 (Interface 物件)
 
 把一個字串傳遞到一個支援的外掛程式中。
 

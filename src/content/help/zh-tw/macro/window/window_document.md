@@ -1,6 +1,6 @@
-# document 屬性 (Window 對象)
+# document 屬性 (Window 物件)
 
-返回 [`Document` 對象](../document/index)。
+返回 [`Document` 物件](../document/index)。
 
 ### \[JavaScript\]
 
@@ -16,7 +16,7 @@ Set doc = document
 
 ## 備註
 
-如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
+如果 Window 物件不是 EmEditor 視窗，會發生錯誤。
 
 ## 版本
 

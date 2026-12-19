@@ -1,4 +1,4 @@
-# WrapProp 對象
+# WrapProp 物件
 
 ## 屬性
 

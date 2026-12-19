@@ -1,6 +1,6 @@
 # EE\_INFO
 
-檢索或設定用於 EmEditor 的資訊參數之一的值。您能明確地發送該消息或用
+檢索或設定用於 EmEditor 的資訊參數之一的值。您能明確地傳送該訊息或用
 [Editor\_Info](../macro/editor_info)， [Editor\_DocInfo](../macro/editor_docinfo)，或 [Editor\_DocInfoEx](../macro/editor_docinfoex) 內嵌函式。
 
 ```cpp
@@ -68,7 +68,7 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_CURRENT\_FOLDER | 檢索目前工作資料夾。 | (LPWSTR)szDir<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
 | EI\_IS\_LARGE\_DOC | 檢索旗標來指出文件是否很大。 | 不使用。 | (BOOL)bLarge<br> 返回 TRUE 如果文件很大。否則的話，返回 FALSE。 |
 | EI\_USE\_INI | 檢索是否用 INI 檔案，而不是登錄。 | 不使用。 | (BOOL)bIni<br> 返回 TRUE 如果用 INI 檔案，或 FALSE 如果用登錄。 |
-| EI\_GET\_LANGUAGE | 檢索目前的為使用者界面選取的語言。 | (LPWSTR)szFolder<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | (UINT)nLangID<br> 返回目前的被選取的語言 ID。 |
+| EI\_GET\_LANGUAGE | 檢索目前的為使用者介面選取的語言。 | (LPWSTR)szFolder<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | (UINT)nLangID<br> 返回目前的被選取的語言 ID。 |
 | EI\_COMBINE\_HISTORY | 指定是否要合併上一變更與下一變更，讓它們一起作為一個復原記錄。 | (BOOL)bCombine<br> 合併的話，返回 TRUE。 | 不使用。 |
 | EI\_GET\_BAR\_TEXT\_COLOR | 檢索自訂顯示條的文字顏色。 | 不使用。 | (COLORREF)clrText<br> 返回文字顏色的 RGB 值。 |
 | EI\_GET\_BAR\_BACK\_COLOR | 檢索自訂顯示條的背景顏色。 | 不使用。 | (COLORREF)clrBack<br> 返回背景顏色的 RGB 值。 |
@@ -116,9 +116,9 @@ lParam = (LPARAM)lParam;
 | EI\_CELL\_TO\_LOGICAL | 將儲存格位置轉換為邏輯位置。 | (CELL\_LOGICAL\_INFO\*)pCellLogicalInfo | 不使用。 |
 | EI\_LOGICAL\_TO\_CELL | 將邏輯位置轉換為儲存格位置。 | (CELL\_LOGICAL\_INFO\*)pCellLogicalInfo | 不使用。 |
 | EI\_IS\_VERY\_DARK | 檢查系統是否支援夜間模式，如果支援，則檢查使用者是否選擇了很暗模式。 | 不使用。 | 如果使用者選擇了很暗模式，則返回 TRUE；否則，返回FALSE；如果系統不支援夜間模式，則返回 NOT\_SUPPORTED。 |
-| EI\_WM\_INITDIALOG | 在對話方塊程序中的 WM\_INITDIALOG 消息內部呼叫，以支援很暗模式。 | (HWND)hWnd | 不使用。 |
-| EI\_WM\_CTLCOLOR | 在對話方塊程序中的 WM\_CTLCOLORDLG，WM\_CTLCOLORSTATIC，WM\_CTLCOLOREDIT，WM\_CTLCOLORBTN，以及 WM\_CTLCOLORLISTBOX 消息內部呼叫，以支援很暗的模式。 | (WPARAM)wParam<br>您可以轉發傳遞 WM\_CTLCOLORxxx 消息。 | 如果選擇了很暗模式，則返回畫筆。您必須將此值傳遞給對話方塊程序的返回值。 |
-| EI\_WM\_THEMECHANGED | 在對話方塊程序中的 WM\_THEMECHANGED 消息內部呼叫，以支援很暗的模式。 | (HWND)hWnd | 不使用。 |
+| EI\_WM\_INITDIALOG | 在對話方塊程序中的 WM\_INITDIALOG 訊息內部呼叫，以支援很暗模式。 | (HWND)hWnd | 不使用。 |
+| EI\_WM\_CTLCOLOR | 在對話方塊程序中的 WM\_CTLCOLORDLG，WM\_CTLCOLORSTATIC，WM\_CTLCOLOREDIT，WM\_CTLCOLORBTN，以及 WM\_CTLCOLORLISTBOX 訊息內部呼叫，以支援很暗的模式。 | (WPARAM)wParam<br>您可以轉發傳遞 WM\_CTLCOLORxxx 訊息。 | 如果選擇了很暗模式，則返回畫筆。您必須將此值傳遞給對話方塊程序的返回值。 |
+| EI\_WM\_THEMECHANGED | 在對話方塊程序中的 WM\_THEMECHANGED 訊息內部呼叫，以支援很暗的模式。 | (HWND)hWnd | 不使用。 |
 | EI\_INIT\_LISTVIEW | 初始化一個清單檢視控制項以支援很暗模式。 | (HWND)hWnd | 不使用。 |
 | EI\_GET\_VIEW\_FONT | 檢索目前的選擇的編輯器字型的控制代碼。 | 不使用。 | (HFONT)hFont |
 | EI\_GET\_HIDE\_QUOTES | 檢索一個旗標，該旗標指示在 CSV 儲存格選取模式下是否啟用了「隱藏引號」顯示畫面。 | 不使用。 | (BOOL)bHideQuotes |

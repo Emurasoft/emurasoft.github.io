@@ -1,6 +1,6 @@
 # Editor\_GetConfigW
 
-檢索所選取的組態名稱為 Unicode 字串。您能直接用該內嵌函式或明確地發送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 消息。
+檢索所選取的組態名稱為 Unicode 字串。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 訊息。
 
 ```cpp
 void Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );

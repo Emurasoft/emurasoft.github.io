@@ -1,6 +1,6 @@
 # Item 屬性 (DisplayList 集合)
 
-為指定索引檢索 [DisplayItem 對象](../display_item/index)。
+為指定索引檢索 [DisplayItem 物件](../display_item/index)。
 
 ### \[JavaScript\]
 
@@ -20,7 +20,7 @@ Set item = list.Item( Index )
 
 指定以 1 為基準的整數為項目的索引。
 
-如果對象是一個顏色清單，項目會是下列值之一。
+如果物件是一個顏色清單，項目會是下列值之一。
 
 |     |     |
 | --- | --- |
@@ -122,11 +122,11 @@ Set item = list.Item( Index )
 | eeColorMultiSelection | 有多選區的行 |
 | eeColorValidatorError | 語法檢查錯誤 |
 | eeColorValidatorWarning | 語法檢查警告 |
-| eeColorValidatorMessage | 語法檢查消息 |
+| eeColorValidatorMessage | 語法檢查訊息 |
 | eeColorEvenLines | 偶數行 |
 | eeColorInvalidCharacters | 警告字元 |
 
-如果對象是一個搜尋清單，項目指定搜尋字串顏色的編號：1 代表搜尋字串(1)，2 代表搜尋字串(2)，依此類推。
+如果物件是一個搜尋清單，項目指定搜尋字串顏色的編號：1 代表搜尋字串(1)，2 代表搜尋字串(2)，依此類推。
 
 ## 版本
 

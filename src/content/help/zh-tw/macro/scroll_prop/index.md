@@ -1,4 +1,4 @@
-# ScrollProp 對象
+# ScrollProp 物件
 
 ## 屬性
 
@@ -11,7 +11,7 @@
 | [`HorizontalGrid`](horizontal_grid) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **水平格線** 核取方塊相對應。 |
 | [`HorizontalLine`](horizontal_line) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **水平線** 核取方塊相對應。 |
 | [`HorizontalPage`](horizontal_page) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **總是允許1頁水平捲動** 核取方塊相對應。 |
-| [`MoveCursorScroll`](move_cursor_scroll) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **通過捲動來移動游標** 核取方塊相對應。 |
+| [`MoveCursorScroll`](move_cursor_scroll) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **透過捲動來移動游標** 核取方塊相對應。 |
 | [`ShowOnlyActive`](show_only_active) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **只在現用窗格中顯示捲軸** 核取方塊相對應。 |
 | [`Smooth`](smooth) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **平滑捲動** 核取方塊相對應。 |
 | [`SmoothSpeed`](smooth_speed) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **平滑捲動** 滑桿 相對應。 |

@@ -1,6 +1,6 @@
 # EE\_SET\_CONFIGW
 
-變更為一個用 Unicode 字串指定的組態。您能明確地發送該消息或用
+變更為一個用 Unicode 字串指定的組態。您能明確地傳送該訊息或用
 [Editor\_SetConfigW](../macro/editor_setconfigw)
 內嵌函式或 [Editor\_DocSetConfigW](../macro/editor_docsetconfigw) 內嵌函式。
 

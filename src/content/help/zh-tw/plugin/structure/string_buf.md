@@ -1,6 +1,6 @@
 # STRING\_BUF
 
-用於 [EE\_INFO 消息](../message/ee_info) 中。
+用於 [EE\_INFO 訊息](../message/ee_info) 中。
 
 ```cpp
 typedef struct _STRING_BUF {

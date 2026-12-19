@@ -1,4 +1,4 @@
-# Width 屬性 (Window 對象)
+# Width 屬性 (Window 物件)
 
 返回或設定視窗的寬度。
 

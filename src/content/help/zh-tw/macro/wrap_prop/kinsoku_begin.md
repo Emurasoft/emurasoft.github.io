@@ -1,4 +1,4 @@
-# KinsokuBegin 屬性 (WrapProp 對象)
+# KinsokuBegin 屬性 (WrapProp 物件)
 
 與組態屬性中 [**換行** 頁面](../../dlg/properties/wrap/index) 上的 **行首處不允許** 文字方塊相對應。
 

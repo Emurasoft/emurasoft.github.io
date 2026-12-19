@@ -1,6 +1,6 @@
-# AutoSave 屬性 (Config 對象)
+# AutoSave 屬性 (Config 物件)
 
-檢索 [AutoSaveProp 對象](../auto_save_prop/index)。
+檢索 [AutoSaveProp 物件](../auto_save_prop/index)。
 
 ### \[JavaScript\]
 

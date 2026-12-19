@@ -1,4 +1,4 @@
-# ExecuteCommandByID 方法 (Editor 對象)
+# ExecuteCommandByID 方法 (Editor 物件)
 
 執行由一個表示命令 ID 整數標識的命令。
 
@@ -19,7 +19,7 @@ editor.ExecuteCommandByID nID
 `nID`
 
 指定一個表示要執行的命令 ID 的整數。詳見
-**[命令參考](../../cmd/index)** 來檢視可用命令列表。不是所有的命令都可用或被支援。
+**[命令參考](../../cmd/index)** 來檢視可用命令清單。不是所有的命令都可用或被支援。
 
 ## 版本
 

@@ -1,6 +1,6 @@
-# FileSave 屬性 (Config 對象)
+# FileSave 屬性 (Config 物件)
 
-檢索 [FileSaveProp 對象](../file_save_prop/index)。
+檢索 [FileSaveProp 物件](../file_save_prop/index)。
 
 ### \[JavaScript\]
 

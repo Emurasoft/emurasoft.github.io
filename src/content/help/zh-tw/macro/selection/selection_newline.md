@@ -1,4 +1,4 @@
-# NewLine 方法 (Selection 對象)
+# NewLine 方法 (Selection 物件)
 
 在游標處插入指定的新行數。
 

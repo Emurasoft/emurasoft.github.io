@@ -1,6 +1,6 @@
-# editor 屬性 (Window 對象)
+# editor 屬性 (Window 物件)
 
-返回 [Editor 對象](../editor/index)。
+返回 [Editor 物件](../editor/index)。
 
 ### \[JavaScript\]
 

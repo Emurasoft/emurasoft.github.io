@@ -1,4 +1,4 @@
-# GetTopPointX 方法 (Selection 對象)
+# GetTopPointX 方法 (Selection 物件)
 
 返回選定內容頂部的欄號。
 

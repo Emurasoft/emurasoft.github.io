@@ -1,6 +1,6 @@
 # Editor\_QueryStringEx
 
-查詢與指定的命令相關聯的字串。此內嵌函式支援超過 MAX\_PATH 字元的長檔案路徑。您能直接用該內嵌函式或明確地發送 [EE\_QUERY\_STRING\_EX](../message/ee_query_string_ex) 消息。
+查詢與指定的命令相關聯的字串。此內嵌函式支援超過 MAX\_PATH 字元的長檔案路徑。您能直接用該內嵌函式或明確地傳送 [EE\_QUERY\_STRING\_EX](../message/ee_query_string_ex) 訊息。
 
 ```cpp
 HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, UINT nFlags );

@@ -1,4 +1,4 @@
-# ExFlags 屬性 (Filter 對象)
+# ExFlags 屬性 (Filter 物件)
 
 指定以下值的組合。
 

@@ -1,4 +1,4 @@
-# clearData 方法 (clipboardData 對象)
+# clearData 方法 (clipboardData 物件)
 
 從剪貼簿上刪除指定的資料格式，或刪除所有可用的格式。
 

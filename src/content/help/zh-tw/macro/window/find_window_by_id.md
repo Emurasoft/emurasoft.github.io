@@ -1,6 +1,6 @@
-# FindWindowByID 方法 (Window 對象)
+# FindWindowByID 方法 (Window 物件)
 
-透過視窗識別碼尋找子 Window 對象。
+透過視窗識別碼尋找子 Window 物件。
 
 ### \[JavaScript\]
 

@@ -1,4 +1,4 @@
-# Selection 對象
+# Selection 物件
 
 ## 屬性
 

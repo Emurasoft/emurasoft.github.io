@@ -1,4 +1,4 @@
-# TabsAsSpaces 屬性 (FileSaveProp 對象)
+# TabsAsSpaces 屬性 (FileSaveProp 物件)
 
 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **將 Tab 儲存為空格** 核取方塊相對應。
 

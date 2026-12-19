@@ -1,7 +1,7 @@
 # Editor\_GetCell
 
-在指定的儲存格內檢索 Unicode 文字。您能用該內嵌函式或明確地發送
-[EE\_GET\_CELL](../message/ee_get_cell) 消息。
+在指定的儲存格內檢索 Unicode 文字。您能用該內嵌函式或明確地傳送
+[EE\_GET\_CELL](../message/ee_get_cell) 訊息。
 
 ```cpp
 UINT_PTR Editor_GetCell( HWND hwnd, GET_CELL_INFO* pGetCellInfo, LPWSTR szString );

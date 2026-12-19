@@ -1,7 +1,7 @@
 # Editor\_GetClip
 
-在剪貼簿記錄中的指定位置處檢索文字。您能直接用該內嵌函式或明確地發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
-消息。
+在剪貼簿記錄中的指定位置處檢索文字。您能直接用該內嵌函式或明確地傳送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
+訊息。
 
 ```cpp
 UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnFlags );
@@ -37,7 +37,7 @@ UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnF
 
 ## 返回值
 
-返回值是 pszBuf 緩衝區大小， 用包括終止空字元在內的需要接收文字的字元數表示。如果消息不成功，返回值是 -1。
+返回值是 pszBuf 緩衝區大小， 用包括終止空字元在內的需要接收文字的字元數表示。如果訊息不成功，返回值是 -1。
 
 ## 支援版本
 

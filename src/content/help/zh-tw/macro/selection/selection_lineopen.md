@@ -1,4 +1,4 @@
-# LineOpen 方法 (Selection 對象)
+# LineOpen 方法 (Selection 物件)
 
 在兩行之間插入一個空行。
 

@@ -1,4 +1,4 @@
-# OutputBar 對象
+# OutputBar 物件
 
 ## 屬性
 

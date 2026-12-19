@@ -1,7 +1,7 @@
 # Editor\_Convert
 
-轉換字元。您能直接用該內嵌函式或明確地發送
-[EE\_CONVERT](../message/ee_convert) 或 [EE\_CONVERT\_EX](../message/ee_convert_ex) 消息。
+轉換字元。您能直接用該內嵌函式或明確地傳送
+[EE\_CONVERT](../message/ee_convert) 或 [EE\_CONVERT\_EX](../message/ee_convert_ex) 訊息。
 
 ```cpp
 BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR pszSeparator = NULL, UINT nSortFlags = 0, LPCWSTR pszLocale = NULL );
@@ -113,7 +113,7 @@ BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR psz
 
 ## 返回值
 
-如果消息成功，返回值為非零值。如果該消息不成功，返回值為零。
+如果訊息成功，返回值為非零值。如果該訊息不成功，返回值為零。
 
 ## 支援版本
 

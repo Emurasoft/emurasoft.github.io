@@ -8,7 +8,7 @@
 
 顯示讓你能定義通用應用設定的 [**自訂** 對話方塊](../../dlg/customize/index) 中的 [**快速檢視** 頁面](../../dlg/customize/fast_view/index)。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: 無
 - [所有命令](all_commands): **工具** >

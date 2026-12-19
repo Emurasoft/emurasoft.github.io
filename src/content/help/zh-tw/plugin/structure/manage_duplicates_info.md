@@ -1,6 +1,6 @@
 # MANAGE\_DUPLICATES\_INFO
 
-用於 [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) 消息。
+用於 [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) 訊息。
 
 ```cpp
 typedef struct _MANAGE_DUPLICATES_INFO {

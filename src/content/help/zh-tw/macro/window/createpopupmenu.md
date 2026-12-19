@@ -1,4 +1,4 @@
-# CreatePopupMenu 方法 (Window 對象)
+# CreatePopupMenu 方法 (Window 物件)
 
 建立一個快顯功能表。
 
@@ -16,7 +16,7 @@ Set popupmenu = CreatePopupMenu
 
 ## 返回值
 
-返回一個新建立的 PopupMenu 對象。
+返回一個新建立的 PopupMenu 物件。
 
 ## 版本
 

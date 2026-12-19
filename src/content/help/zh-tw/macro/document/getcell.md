@@ -1,4 +1,4 @@
-# GetCell 方法 (Document 對象)
+# GetCell 方法 (Document 物件)
 
 在 CSV 模式中指定的儲存格中檢索文字。
 

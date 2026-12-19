@@ -1,7 +1,7 @@
 # Editor\_Redraw
 
-在 EmEditor 中允許或禁止重繪變更。您能直接用該內嵌函式或明確地發送
-[EE\_REDRAW](../message/ee_redraw) 消息。
+在 EmEditor 中允許或禁止重繪變更。您能直接用該內嵌函式或明確地傳送
+[EE\_REDRAW](../message/ee_redraw) 訊息。
 
 ```cpp
 void Editor_Redraw( HWND hwnd, BOOL bRedraw );

@@ -1,4 +1,4 @@
-# ScriptFullName 屬性 (Window 對象)
+# ScriptFullName 屬性 (Window 物件)
 
 檢索目前執行的巨集檔案的完整路徑以及檔案名稱。
 

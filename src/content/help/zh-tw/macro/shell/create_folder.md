@@ -1,4 +1,4 @@
-# CreateFolder 方法 (Shell 對象)
+# CreateFolder 方法 (Shell 物件)
 
 建立一個資料夾。
 

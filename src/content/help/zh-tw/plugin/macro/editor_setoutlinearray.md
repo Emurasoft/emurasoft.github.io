@@ -1,7 +1,7 @@
 # Editor\_SetOutlineArray
 
-為指定的多行設定大綱級別。您能直接用該內嵌函式或明確地發送
-[EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) 消息。
+為指定的多行設定大綱級別。您能直接用該內嵌函式或明確地傳送
+[EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) 訊息。
 
 ```cpp
 BOOL Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE* pLevelData );

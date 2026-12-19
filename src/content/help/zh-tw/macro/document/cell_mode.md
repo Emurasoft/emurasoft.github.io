@@ -1,4 +1,4 @@
-# CellMode 屬性 (Document 對象)
+# CellMode 屬性 (Document 物件)
 
 設定或檢索一個旗標來顯示選取模式是否是儲存格選取模式。
 

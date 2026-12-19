@@ -1,4 +1,4 @@
-# HighlightTag 屬性 (Document 對象)
+# HighlightTag 屬性 (Document 物件)
 
 決定是否要醒目提示標籤。
 

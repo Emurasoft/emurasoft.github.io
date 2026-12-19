@@ -1,6 +1,6 @@
 # EP\_USER\_MSG
 
-向外掛程式發送使用者定義的消息。
+向外掛程式傳送使用者定義的訊息。
 
 ```
 EP_USER_MSG
@@ -29,7 +29,7 @@ EmEditor 檢視的視窗控制代碼。
 
 ## 備註
 
-當另一個外掛程式用 PLUGIN\_FLAG\_USER\_MSG 調用 [Editor\_ExecPlugin](../macro/editor_execplugin) 內嵌函式，或者巨集用 eePluginUserMessage 調用 [`ExecutePlugin`](../../macro/editor/editor_executeplugin) 方法時，會發送這個消息。
+當另一個外掛程式用 PLUGIN\_FLAG\_USER\_MSG 呼叫 [Editor\_ExecPlugin](../macro/editor_execplugin) 內嵌函式，或者巨集用 eePluginUserMessage 呼叫 [`ExecutePlugin`](../../macro/editor/editor_executeplugin) 方法時，會傳送這個訊息。
 
 ## 版本
 

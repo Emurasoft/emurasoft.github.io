@@ -1,4 +1,4 @@
-# Value 屬性 (Filter 對象)
+# Value 屬性 (Filter 物件)
 
 指定要搜尋的字串。
 

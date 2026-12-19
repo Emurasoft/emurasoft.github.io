@@ -1,6 +1,6 @@
-# selection 屬性 (Document 對象)
+# selection 屬性 (Document 物件)
 
-檢索 [Selection 對象](../selection/index)。
+檢索 [Selection 物件](../selection/index)。
 
 ### \[JavaScript\]
 

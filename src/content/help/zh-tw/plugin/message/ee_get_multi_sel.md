@@ -1,6 +1,6 @@
 # EE\_GET\_MULTI\_SEL
 
-當多個選區都可用時，檢索一個指定選區的資訊。您能明確地發送該消息或用 [Editor\_GetMultiSel](../macro/editor_getmultisel) 內嵌函式。
+當多個選區都可用時，檢索一個指定選區的資訊。您能明確地傳送該訊息或用 [Editor\_GetMultiSel](../macro/editor_getmultisel) 內嵌函式。
 
 ```cpp
 EE_GET_MULTI_SEL

@@ -1,4 +1,4 @@
-# FontItem 對象
+# FontItem 物件
 
 ## 屬性
 
@@ -6,7 +6,7 @@
 | --- | --- |
 | [`Bold`](bold) | 如果字型設定為粗體，則為 True。 |
 | [`Italic`](italic) | 如果字型設定為斜體，則為 True。 |
-| [`Name`](name) | 指定對象的名稱。 |
+| [`Name`](name) | 指定物件的名稱。 |
 | [`Script`](script) | 指定字型的字元集。 |
 | [`Size`](size) | 用點數(pt)指定字型大小。 |
 

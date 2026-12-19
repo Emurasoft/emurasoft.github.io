@@ -1,4 +1,4 @@
-# ConfigName 屬性 (Document 對象)
+# ConfigName 屬性 (Document 物件)
 
 檢索或設定目前組態名稱。
 

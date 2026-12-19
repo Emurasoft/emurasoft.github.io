@@ -1,6 +1,6 @@
 # Editor\_SetCaretPosEx
 
-移動游標位置並且選擇性地延伸選區。您能直接用該內嵌函式或明確地發送 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 消息。
+移動游標位置並且選擇性地延伸選區。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 訊息。
 
 ```cpp
 HRESULT Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos, BOOL bExtend );

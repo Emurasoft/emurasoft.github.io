@@ -1,4 +1,4 @@
-# FontCategory 屬性 (Document 對象)
+# FontCategory 屬性 (Document 物件)
 
 檢索或設定目前字型類別。
 

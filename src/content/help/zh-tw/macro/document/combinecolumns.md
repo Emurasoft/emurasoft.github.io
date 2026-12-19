@@ -1,4 +1,4 @@
-# CombineColumns 方法 (Document 對象)
+# CombineColumns 方法 (Document 物件)
 
 在 CSV 模式下合併指定欄。
 

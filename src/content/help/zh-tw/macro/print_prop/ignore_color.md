@@ -1,4 +1,4 @@
-# IgnoreColor 屬性 (PrintProp 對象)
+# IgnoreColor 屬性 (PrintProp 物件)
 
 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **忽略顏色和底線** 核取方塊相對應。
 

@@ -1,6 +1,6 @@
 # EE\_GET\_CARET\_POS
 
-檢索目前的游標位置。您能明確地發送該消息或用 [Editor\_GetCaretPos](../macro/editor_getcaretpos) 內嵌函式。
+檢索目前的游標位置。您能明確地傳送該訊息或用 [Editor\_GetCaretPos](../macro/editor_getcaretpos) 內嵌函式。
 
 ```cpp
 EE_GET_CARET_POS

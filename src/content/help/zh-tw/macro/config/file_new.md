@@ -1,6 +1,6 @@
-# FileNew 屬性 (Config 對象)
+# FileNew 屬性 (Config 物件)
 
-檢索 [FileNewProp 對象](../file_new_prop/index)。
+檢索 [FileNewProp 物件](../file_new_prop/index)。
 
 ### \[JavaScript\]
 

@@ -1,4 +1,4 @@
-# Height 屬性 (Window 對象)
+# Height 屬性 (Window 物件)
 
 返回或設定視窗高度。
 

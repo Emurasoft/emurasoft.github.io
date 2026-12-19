@@ -1,4 +1,4 @@
-# scrollBy 方法（WebBar 對象）
+# scrollBy 方法（WebBar 物件）
 
 依指定的相對距離捲動視窗。
 

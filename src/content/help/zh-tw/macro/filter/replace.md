@@ -1,4 +1,4 @@
-# Replace 屬性 (Filter 對象)
+# Replace 屬性 (Filter 物件)
 
 指定要取代為的字串。
 

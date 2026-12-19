@@ -1,6 +1,6 @@
 # Editor\_PivotTable
 
-在 CSV 文件中建立樞紐分析表。您能直接用該內嵌函式或明確地發送 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 消息。
+在 CSV 文件中建立樞紐分析表。您能直接用該內嵌函式或明確地傳送 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 訊息。
 
 ```cpp
 HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );

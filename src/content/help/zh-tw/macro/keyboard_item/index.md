@@ -1,12 +1,12 @@
-# KeyboardItem 對象
+# KeyboardItem 物件
 
 ## 屬性
 
 | 屬性 | 說明 |
 | --- | --- |
 | [`Command`](command) | 指定命令 ID。 |
-| [`Flags`](flags) | 指定對象的旗標。 |
-| [`Key`](key) | 指定對象的按鍵。 |
+| [`Flags`](flags) | 指定物件的旗標。 |
+| [`Key`](key) | 指定物件的按鍵。 |
 
 ## 版本
 

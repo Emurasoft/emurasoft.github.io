@@ -1,4 +1,4 @@
-# FontProp 對象
+# FontProp 物件
 
 ## 屬性
 

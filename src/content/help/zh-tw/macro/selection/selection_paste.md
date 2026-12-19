@@ -1,4 +1,4 @@
-# Paste 方法 (Selection 對象)
+# Paste 方法 (Selection 物件)
 
 在游標處插入剪貼簿內容。
 

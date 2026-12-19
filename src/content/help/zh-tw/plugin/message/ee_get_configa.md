@@ -1,6 +1,6 @@
 # EE\_GET\_CONFIGA
 
-檢索所選取的組態名稱為 ANSI 字串。您能明確地發送該消息或用 [Editor\_DocGetConfigA](../macro/editor_docgetconfiga) 內嵌函式或
+檢索所選取的組態名稱為 ANSI 字串。您能明確地傳送該訊息或用 [Editor\_DocGetConfigA](../macro/editor_docgetconfiga) 內嵌函式或
 [Editor\_GetConfigA](../macro/editor_getconfiga) 內嵌函式。
 
 ```cpp

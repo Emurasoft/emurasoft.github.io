@@ -1,6 +1,6 @@
-# 插入字元 (教程)
+# 插入字元 (教學)
 
-要用巨集來插入字元，用 **[Text 屬性](../selection/selection_text)**。您可以按下列步驟修改教程檔案:
+要用巨集來插入字元，用 **[Text 屬性](../selection/selection_text)**。您可以按下列步驟修改教學檔案:
 
 ### \[JavaScript\]
 
@@ -17,7 +17,7 @@ document.selection.Text = "EmEditor supports macros."
 document.selection.NewLine
 document.selection.Text = Chr(9) & "EmEditor is a text editor."
 ```
-被添加到第二行的 [NewLine 方法](../selection/selection_newline) 會在游標位置插入一個新的行。在第三行的代碼會在字串起始位置插入一個 tab 字元。一個 tab 字元在 JavaScript 中由 "\\t" 表示，在 VBScript 中由 Chr(9) 表示。您同樣能用 VBScript 常數，vbTab，作為一個 tab 字元。
+被新增到第二行的 [NewLine 方法](../selection/selection_newline) 會在游標位置插入一個新的行。在第三行的代碼會在字串起始位置插入一個 tab 字元。一個 tab 字元在 JavaScript 中由 "\\t" 表示，在 VBScript 中由 Chr(9) 表示。您同樣能用 VBScript 常數，vbTab，作為一個 tab 字元。
 下列表格列出了在 JavaScript 和 VBScript 常用的逸出序列。
 
 ### \[JavaScript\]
@@ -45,7 +45,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 | vbCrLf | Chr(13) & Chr(10) | 歸位 \+ 新行組合。 |
 | vbFormFeed | Chr(12) | 換頁。 |
 | vbLf | Chr(10) | 新行。 |
-| vbNewLine | Chr(13) & Chr(10) or Chr(10) | 特定平臺的新行字元。相當于 Windows 中的 vbCrLf。 |
+| vbNewLine | Chr(13) & Chr(10) or Chr(10) | 特定平臺的新行字元。相當於 Windows 中的 vbCrLf。 |
 | vbTab | Chr(9) | 水平 tab。 |
 | vbVerticalTab | Chr(11) | 垂直 tab。 |
 

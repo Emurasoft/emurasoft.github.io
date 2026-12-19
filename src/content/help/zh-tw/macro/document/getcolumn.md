@@ -1,4 +1,4 @@
-# GetColumn 方法 (Document 對象)
+# GetColumn 方法 (Document 物件)
 
 在 CSV 模式中檢索文字欄。
 

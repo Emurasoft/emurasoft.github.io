@@ -1,6 +1,6 @@
-# confirm 方法 (Window 對象)
+# confirm 方法 (Window 物件)
 
-在一個簡單的對話方塊中顯示一條消息以及 **確定** 和 **取消** 按鈕。
+在一個簡單的對話方塊中顯示一條訊息以及 **確定** 和 **取消** 按鈕。
 
 ### \[JavaScript\]
 
@@ -18,11 +18,11 @@ bAnswer = confirm( strQuestion[, strMessage2] )
 
 `strQuestion`
 
-指定要顯示的消息。
+指定要顯示的訊息。
 
 `strMessage2`
 
-選用。指定要在第一條消息下方顯示的額外的消息。
+選用。指定要在第一條訊息下方顯示的額外的訊息。
 
 ## 返回值
 

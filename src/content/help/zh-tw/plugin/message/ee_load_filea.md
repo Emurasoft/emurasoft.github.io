@@ -1,6 +1,6 @@
 # EE\_LOAD\_FILEA
 
-把一個指定檔案載入到 EmEditor 中。檔案名稱由一個 ANSI 字串指定。您能明確地發送該消息或用
+把一個指定檔案載入到 EmEditor 中。檔案名稱由一個 ANSI 字串指定。您能明確地傳送該訊息或用
 [Editor\_LoadFileA](../macro/editor_loadfilea) 內嵌函式。
 
 ```cpp

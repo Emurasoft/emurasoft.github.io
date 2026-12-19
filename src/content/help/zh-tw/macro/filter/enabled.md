@@ -1,6 +1,6 @@
-# Enabled 屬性 (Filter 對象)
+# Enabled 屬性 (Filter 物件)
 
-指定表示對象是否啟用的旗標。
+指定表示物件是否啟用的旗標。
 
 ### \[JavaScript\]
 

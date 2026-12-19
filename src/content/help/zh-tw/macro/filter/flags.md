@@ -1,4 +1,4 @@
-# Flags 屬性 (Filter 對象)
+# Flags 屬性 (Filter 物件)
 
 指定下列值的組合。
 

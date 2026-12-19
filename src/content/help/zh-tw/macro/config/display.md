@@ -1,7 +1,7 @@
-# Display 屬性 (Config 對象)
+# Display 屬性 (Config 物件)
 
 檢索
-[DisplayProp 對象](../display_prop/index)。
+[DisplayProp 物件](../display_prop/index)。
 
 ### \[JavaScript\]
 

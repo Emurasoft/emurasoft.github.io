@@ -1,4 +1,4 @@
-# UsePrinterFont 屬性 (FontProp 對象)
+# UsePrinterFont 屬性 (FontProp 物件)
 
 與自訂字型對話方塊中的 [**在下面的清單中包含預設印表機字型** 核取方塊](../../dlg/properties/font/index) 相對應。
 

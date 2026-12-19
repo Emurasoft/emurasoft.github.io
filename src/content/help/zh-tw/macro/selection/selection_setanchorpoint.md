@@ -1,4 +1,4 @@
-# SetAnchorPoint 方法 (Selection 對象)
+# SetAnchorPoint 方法 (Selection 物件)
 
 設定選定內容的原點。
 

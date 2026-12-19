@@ -1,6 +1,6 @@
 # EE\_SET\_SEL\_LENGTH
 
-變更選區的字元長度。您能明確地發送該消息或用
+變更選區的字元長度。您能明確地傳送該訊息或用
 [Editor\_SetSelLength](../macro/editor_setsellength)
 內嵌函式。
 

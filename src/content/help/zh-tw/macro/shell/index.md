@@ -1,4 +1,4 @@
-# Shell 對象
+# Shell 物件
 
 ## 屬性
 
@@ -16,13 +16,13 @@
 | [`DeleteFile`](delete_file) | 刪除一個或多個指定的檔案。 |
 | [`DeleteFolder`](delete_folder) | 刪除一個或多個指定的資料夾及其內容。 |
 | [`FileExists`](file_exists) | 如果指定檔案存在則返回 true；如果沒有，則為 false。 |
-| [`FindWindow`](find_window) | 透過類別名稱和/或視窗標題尋找頂層 [Window 對象](../window/index)。 |
+| [`FindWindow`](find_window) | 透過類別名稱和/或視窗標題尋找頂層 [Window 物件](../window/index)。 |
 | [`FolderExists`](folder_exists) | 如果指定資料夾存在則返回 true；如果沒有，則為 false。 |
 | [`GetEnv`](get_env) | 檢索環境變數。 |
 | [`GetFileAttributes`](get_file_attributes) | 返回指定檔案或資料夾的屬性。 |
 | [`GetKeyState`](get_key_state) | 檢索指定虛擬按鍵的狀態。 |
 | [`Run`](run) | 在新處理程序中執行程式。 |
-| [`SendKeys`](send_keys) | 發送一個或多個按鍵（或滑鼠活動）到活動視窗中。 |
+| [`SendKeys`](send_keys) | 傳送一個或多個按鍵（或滑鼠活動）到活動視窗中。 |
 | [`SetFileAttributes`](set_file_attributes) | 設定指定檔案或資料夾的屬性。 |
 
 ## 版本

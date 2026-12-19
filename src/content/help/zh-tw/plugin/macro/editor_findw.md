@@ -1,7 +1,7 @@
 # Editor\_FindW
 
-搜尋一個 Unicode 字串。此內嵌函式已過時。較新的外掛程式應改用 Editor\_FindReplace 內嵌函式。您能直接用該內嵌函式或明確地發送
-[EE\_FINDW](../message/ee_findw) 消息。
+搜尋一個 Unicode 字串。此內嵌函式已過時。較新的外掛程式應改用 Editor\_FindReplace 內嵌函式。您能直接用該內嵌函式或明確地傳送
+[EE\_FINDW](../message/ee_findw) 訊息。
 
 ```cpp
 int Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind );

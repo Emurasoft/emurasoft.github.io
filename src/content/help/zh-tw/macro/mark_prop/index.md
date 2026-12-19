@@ -1,4 +1,4 @@
-# MarkProp 對象
+# MarkProp 物件
 
 ## 屬性
 

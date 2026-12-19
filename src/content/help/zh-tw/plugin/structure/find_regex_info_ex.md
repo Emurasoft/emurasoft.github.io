@@ -1,6 +1,6 @@
 # FIND\_REGEX\_INFO\_EX
 
-用於 [Editor\_FindRegex 內嵌函式](../macro/editor_findregex) ( [EE\_FIND\_REGEX 消息](../message/ee_find_regex))中。
+用於 [Editor\_FindRegex 內嵌函式](../macro/editor_findregex) ( [EE\_FIND\_REGEX 訊息](../message/ee_find_regex))中。
 
 ```cpp
 typedef struct _FIND_REGEX_INFO_EX {
@@ -25,7 +25,7 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `cbSize`
 
-\[in\] 以位元組為單位的資料結構大小。在發送 EE\_FIND\_REGEX 消息之前，把這個成員設為 sizeof( FIND\_REGEX\_INFO\_EX )。
+\[in\] 以位元組為單位的資料結構大小。在傳送 EE\_FIND\_REGEX 訊息之前，把這個成員設為 sizeof( FIND\_REGEX\_INFO\_EX )。
 
 `nFlags`
 

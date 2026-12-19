@@ -1,13 +1,13 @@
 # Documents 集合
 
-Documents 集合在一個框架視窗中提供文件對象的集合。
+Documents 集合在一個框架視窗中提供文件物件的集合。
 
 ## 屬性
 
 | 屬性 | 說明 |
 | --- | --- |
 | [`Count`](documents_count) | 檢索文件的數目。 |
-| [`Item`](documents_item) | 為指定索引的文件檢索文件對象。 |
+| [`Item`](documents_item) | 為指定索引的文件檢索文件物件。 |
 
 ## 範例
 

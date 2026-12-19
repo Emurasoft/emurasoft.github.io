@@ -29,4 +29,4 @@ lParam = szVersion;
 
 ## 備註
 
-定義了 \_UNICODE 時，EP\_GET\_VERSION 被定義為 EP\_GET\_VERSIONW (szVersion 為 LPWSTR)，否則被定義為 EP\_GET\_VERSIONA (szVersion 為 LPSTR)。EmEditor 先發送 EP\_GET\_VERSIONW，如果外掛程式沒有返回版本，再發送 EP\_GET\_VERSIONA。如果兩者都沒有返回版本，EmEditor 會顯示外掛程式 DLL 的檔案版本。
+定義了 \_UNICODE 時，EP\_GET\_VERSION 被定義為 EP\_GET\_VERSIONW (szVersion 為 LPWSTR)，否則被定義為 EP\_GET\_VERSIONA (szVersion 為 LPSTR)。EmEditor 先傳送 EP\_GET\_VERSIONW，如果外掛程式沒有返回版本，再傳送 EP\_GET\_VERSIONA。如果兩者都沒有返回版本，EmEditor 會顯示外掛程式 DLL 的檔案版本。

@@ -1,4 +1,4 @@
-# FolderExists 方法 (Shell 對象)
+# FolderExists 方法 (Shell 物件)
 
 如果指定資料夾存在則返回 true；如果沒有，則為 false。
 

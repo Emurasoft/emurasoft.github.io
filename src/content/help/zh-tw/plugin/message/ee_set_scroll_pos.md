@@ -1,6 +1,6 @@
 # EE\_SET\_SCROLL\_POS
 
-指定捲軸位置。您能明確地發送該消息或用 [Editor\_SetScrollPos](../macro/editor_setscrollpos) 內嵌函式或 [Editor\_SetScrollPosEx](../macro/editor_setscrollposex) 內嵌函式。
+指定捲軸位置。您能明確地傳送該訊息或用 [Editor\_SetScrollPos](../macro/editor_setscrollpos) 內嵌函式或 [Editor\_SetScrollPosEx](../macro/editor_setscrollposex) 內嵌函式。
 
 ```cpp
 EE_SET_SCROLL_POS

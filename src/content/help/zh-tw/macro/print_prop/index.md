@@ -1,4 +1,4 @@
-# PrintProp 對象
+# PrintProp 物件
 
 ## 屬性
 

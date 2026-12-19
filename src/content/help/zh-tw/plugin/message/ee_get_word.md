@@ -1,6 +1,6 @@
 # EE\_GET\_WORD
 
-檢索游標位置處的一個單字。您能明確地發送該消息或用 [Editor\_GetWord](../macro/editor_getword) 內嵌函式。
+檢索游標位置處的一個單字。您能明確地傳送該訊息或用 [Editor\_GetWord](../macro/editor_getword) 內嵌函式。
 
 ```cpp
 EE_GET_WORD

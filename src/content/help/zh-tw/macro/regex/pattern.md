@@ -1,4 +1,4 @@
-# Pattern 屬性 (Regex 對象)
+# Pattern 屬性 (Regex 物件)
 
 設定或檢索規則運算式模式。
 

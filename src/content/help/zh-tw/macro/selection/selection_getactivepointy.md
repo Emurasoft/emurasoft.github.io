@@ -1,4 +1,4 @@
-# GetActivePointY 方法 (Selection 對象)
+# GetActivePointY 方法 (Selection 物件)
 
 返回游標位置處的行號。
 

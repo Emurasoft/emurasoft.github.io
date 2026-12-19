@@ -1,4 +1,4 @@
-# hWnd 屬性 (Window 對象)
+# hWnd 屬性 (Window 物件)
 
 檢索或設定視窗的控制代碼值。
 

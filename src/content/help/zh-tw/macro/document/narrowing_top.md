@@ -1,4 +1,4 @@
-# NarrowingTop 屬性 (Document 對象)
+# NarrowingTop 屬性 (Document 物件)
 
 檢索或設定僅編輯區域的頂部 ( y 軸)。-1 代表沒有設定僅編輯選區。該值是僅編輯區域第一行的行號（從 0 開始），因此文件的第一行為 0。
 

@@ -1,6 +1,6 @@
 # Item 屬性 (KeyboardList 集合)
 
-為指定索引檢索 [KeyboardItem 對象](../keyboard_item/index)。
+為指定索引檢索 [KeyboardItem 物件](../keyboard_item/index)。
 
 ### \[JavaScript\]
 

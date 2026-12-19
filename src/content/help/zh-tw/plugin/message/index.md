@@ -1,6 +1,6 @@
-# 消息
+# 訊息
 
-| 消息 | 說明 |
+| 訊息 | 說明 |
 | --- | --- |
 | [EE\_ADD\_REF](ee_add_ref) | 遞增該外掛程式的引用號。 |
 | [EE\_AUTOFILL](ee_autofill) | 對 CSV 文件執行自動填滿或快速填入操作。 |
@@ -91,9 +91,9 @@
 | [EE\_OUTPUT\_PROCESS](ee_output_process) | 執行程式並將其輸出重新導向到輸出列，或傳送文字給執行中的程式。 |
 | [EE\_OUTPUT\_STRING](ee_output_string) | 追加一個字串到輸出列中。 |
 | [EE\_PIVOT\_TABLE](ee_pivot_table) | 在 CSV 文件中建立樞紐分析表。 |
-| [EE\_QUERY\_STATUS](ee_query_status) | 查詢命令的狀態，無論命令是否被啟用，也不管命令是否處於被選中的狀態。 |
+| [EE\_QUERY\_STATUS](ee_query_status) | 查詢命令的狀態，無論命令是否被啟用，也不管命令是否處於被選取的狀態。 |
 | [EE\_QUERY\_STRING](ee_query_string) | 查詢與指定的命令相關聯的字串。 |
-| [EE\_QUERY\_STRING\_EX](ee_query_string_ex) | 查詢與指定的命令相關聯的字串。此消息支援超過 MAX\_PATH 的長檔案路徑。 |
+| [EE\_QUERY\_STRING\_EX](ee_query_string_ex) | 查詢與指定的命令相關聯的字串。此訊息支援超過 MAX\_PATH 的長檔案路徑。 |
 | [EE\_REARRANGE\_COLUMNS](ee_rearrange_columns) | 重排 CSV 欄。 |
 | [EE\_REDRAW](ee_redraw) | 在 EmEditor 中允許或禁止重繪變更。 |
 | [EE\_REG\_QUERY\_VALUE](ee_reg_query_value) | 根據 EmEditor 的設定，從登錄或一個 INI 檔案中查詢一個值。 |
@@ -121,8 +121,8 @@
 | [EE\_SET\_SEL\_LENGTH](ee_set_sel_length) | 變更選區的字元長度。 |
 | [EE\_SET\_SEL\_TYPE](ee_set_sel_type) | 設定選區狀態的類型。 |
 | [EE\_SET\_SEL\_VIEW](ee_set_sel_view) | 變更選區的開始和結束位置。 |
-| [EE\_SET\_STATUSA](ee_set_statusa) | 在狀態列上顯示一條 ANSI 消息。 |
-| [EE\_SET\_STATUSW](ee_set_statusw) | 在狀態列上顯示一條 Unicode 消息。 |
+| [EE\_SET\_STATUSA](ee_set_statusa) | 在狀態列上顯示一條 ANSI 訊息。 |
+| [EE\_SET\_STATUSW](ee_set_statusw) | 在狀態列上顯示一條 Unicode 訊息。 |
 | [EE\_SHOW\_OUTLINE](ee_show_outline) | 顯示或隱藏大綱。 |
 | [EE\_SHOW\_TIP](ee_show_tip) | 顯示或隱藏工具提示。 |
 | [EE\_SORT](ee_sort) | 排序文件。 |
@@ -137,9 +137,9 @@
 
 這些常數在標頭檔 (plugin.h) 中被定義。
 
-同樣支援下列 Windows API 消息。其中，有一些消息的支援可能不完整。消息的視窗控制代碼參數應指定檢視的視窗控制代碼，而不是 EmEditor 框架的視窗控制代碼。有關這些消息的更多資訊請參閱 Microsoft Learn。
+同樣支援下列 Windows API 訊息。其中，有一些訊息的支援可能不完整。訊息的視窗控制代碼參數應指定檢視的視窗控制代碼，而不是 EmEditor 框架的視窗控制代碼。有關這些訊息的更多資訊請參閱 Microsoft Learn。
 
-| 消息 | 說明 |
+| 訊息 | 說明 |
 | --- | --- |
 | EM\_GETSEL | 檢索目前的選區的開始和結束字元位置。 |
 | EM\_SCROLLCARET | 捲動游標到檢視。 |

@@ -1,8 +1,8 @@
 # Editor\_OverwriteA
 
-把一個 ANSI 字串插入到目前的游標位置處。這會覆寫已存在的字串。您能直接用該內嵌函式或明確地發送
+把一個 ANSI 字串插入到目前的游標位置處。這會覆寫已存在的字串。您能直接用該內嵌函式或明確地傳送
 [EE\_INSERT\_STRINGA](../message/ee_insert_stringa)
-消息。
+訊息。
 
 ```cpp
 void Editor_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );

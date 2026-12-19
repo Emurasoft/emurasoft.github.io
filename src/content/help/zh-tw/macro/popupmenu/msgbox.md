@@ -1,6 +1,6 @@
-# MsgBox 方法 (PopupMenu 對象)
+# MsgBox 方法 (PopupMenu 物件)
 
-根據對象提供的資訊顯示對話方塊，並檢索所選按鈕、選項按鈕或命令連結的識別碼。此方法忽略分隔項和子功能表。
+根據物件提供的資訊顯示對話方塊，並檢索所選按鈕、選項按鈕或命令連結的識別碼。此方法忽略分隔項和子功能表。
 
 ### \[JavaScript\]
 
@@ -18,11 +18,11 @@ id = popupmenu.MsgBox( strMessage[, strMessage2[, flags]] )
 
 `strMessage`
 
-指定要顯示的消息。
+指定要顯示的訊息。
 
 `strMessage2`
 
-選用。指定要在第一條消息下方顯示的附加消息。
+選用。指定要在第一條訊息下方顯示的附加訊息。
 
 `flags`
 

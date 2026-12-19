@@ -1,6 +1,6 @@
 # EE\_UNPIVOT
 
-透過壓平合併 CSV 資料將欄轉換為列。您能明確地發送該消息或用 [Editor\_Unpivot](../macro/editor_unpivot) 內嵌函式。
+透過壓平合併 CSV 資料將欄轉換為列。您能明確地傳送該訊息或用 [Editor\_Unpivot](../macro/editor_unpivot) 內嵌函式。
 
 ```cpp
 EE_UNPIVOT

@@ -1,6 +1,6 @@
-# Style 屬性 (DisplayItem 對象)
+# Style 屬性 (DisplayItem 物件)
 
-指定對象的樣式。
+指定物件的樣式。
 
 ### \[JavaScript\]
 

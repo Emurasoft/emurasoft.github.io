@@ -1,4 +1,4 @@
-# Visible 屬性 (Window 對象)
+# Visible 屬性 (Window 物件)
 
 返回視窗是否可見。
 

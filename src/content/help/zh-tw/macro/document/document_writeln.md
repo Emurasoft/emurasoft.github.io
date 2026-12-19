@@ -1,4 +1,4 @@
-# writeln 方法 (Document 對象)
+# writeln 方法 (Document 物件)
 
 在目前游標位置處插入或改寫一個字串並換行。
 

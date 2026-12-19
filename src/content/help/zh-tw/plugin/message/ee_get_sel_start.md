@@ -1,6 +1,6 @@
 # EE\_GET\_SEL\_START
 
-檢索選區的開始字元位置。您能明確地發送該消息或用
+檢索選區的開始字元位置。您能明確地傳送該訊息或用
 [Editor\_GetSelStart](../macro/editor_getselstart)
 內嵌函式。
 

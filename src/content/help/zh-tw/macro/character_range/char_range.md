@@ -1,6 +1,6 @@
-# CharRange 屬性 (CharacterRange 對象)
+# CharRange 屬性 (CharacterRange 物件)
 
-指定對象是字元範圍 (true) 還是字串 (false)。
+指定物件是字元範圍 (true) 還是字串 (false)。
 
 ### \[JavaScript\]
 

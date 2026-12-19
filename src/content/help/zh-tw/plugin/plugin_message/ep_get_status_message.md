@@ -29,4 +29,4 @@ EmEditor 檢視的視窗控制代碼。這個值可以是 NULL。
 
 ## 備註
 
-當 [GetStatusMessageID](../exports/index) 導出函數返回零時，EmEditor 會發送這個消息。
+當 [GetStatusMessageID](../exports/index) 匯出函式返回零時，EmEditor 會傳送這個訊息。

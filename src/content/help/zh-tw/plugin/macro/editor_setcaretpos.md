@@ -1,6 +1,6 @@
 # Editor\_SetCaretPos
 
-指定游標位置。您能直接用該內嵌函式或明確地發送 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 消息。
+指定游標位置。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_CARET\_POS](../message/ee_set_caret_pos) 訊息。
 
 ```cpp
 void Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );

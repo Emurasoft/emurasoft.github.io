@@ -1,6 +1,6 @@
 # Editor\_GetActiveString
 
-檢索使用中的字串。您能用這個內嵌函式或明確地發送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息。
+檢索使用中的字串。您能用這個內嵌函式或明確地傳送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 訊息。
 
 ```cpp
 int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );

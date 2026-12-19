@@ -1,7 +1,7 @@
 # Editor\_RunMacro
 
-執行一個巨集。您能直接用該內嵌函式或明確地發送 [EE\_RUN\_MACRO](../message/ee_run_macro)
-消息。
+執行一個巨集。您能直接用該內嵌函式或明確地傳送 [EE\_RUN\_MACRO](../message/ee_run_macro)
+訊息。
 
 ```cpp
 HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR pszMacroFile, LPCWSTR pszText, const POINT_PTR* pptOrgPos, const POINT_PTR* pptCodePos, POINT_PTR* pptErrorPos, HGLOBAL* phstrResult );
@@ -40,7 +40,7 @@ HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR psz
 
 `pszText`
 
-在內存上指定您想要執行的一段巨集文字。
+在記憶體上指定您想要執行的一段巨集文字。
 
 `pptOrgPos`
 
@@ -66,7 +66,7 @@ HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR psz
 | --- | --- |
 | S\_OK | 成功。 |
 | S\_FALSE | 存在一個巨集錯誤，如語法錯誤。 |
-| S\_EDIT\_TEMP | 存在一個巨集錯誤，但無法開啟原始碼來編輯因為原始碼不是一個文字檔案。調用方應當用被按照 pptErrorPos 參數提供的資訊設定的游標位置來開啟原始檔案。 |
+| S\_EDIT\_TEMP | 存在一個巨集錯誤，但無法開啟原始碼來編輯因為原始碼不是一個文字檔案。呼叫方應當用被按照 pptErrorPos 參數提供的資訊設定的游標位置來開啟原始檔案。 |
 | E\_FAIL | 存在一個嚴重錯誤。 |
 
 ## 支援版本

@@ -1,6 +1,6 @@
 # Editor\_SetAnchorPos
 
-設定選區的原點。您能直接用該內嵌函式或明確地發送 [EE\_SET\_ANCHOR\_POS](../message/ee_set_anchor_pos) 消息。
+設定選區的原點。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_ANCHOR\_POS](../message/ee_set_anchor_pos) 訊息。
 
 ```cpp
 HRESULT Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );

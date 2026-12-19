@@ -1,6 +1,6 @@
 # EE\_COMPARE
 
-比較兩個文件。您能明確地發送該消息或用 [Editor\_Compare](../macro/editor_compare) 內嵌函式。
+比較兩個文件。您能明確地傳送該訊息或用 [Editor\_Compare](../macro/editor_compare) 內嵌函式。
 
 ```cpp
 EE_COMPARE

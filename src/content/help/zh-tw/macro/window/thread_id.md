@@ -1,4 +1,4 @@
-# ThreadID 屬性 (Window 對象)
+# ThreadID 屬性 (Window 物件)
 
 返回建立視窗的執行緒的識別碼。
 

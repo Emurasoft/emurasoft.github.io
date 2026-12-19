@@ -1,4 +1,4 @@
-# Visible 屬性 (WebBar 對象)
+# Visible 屬性 (WebBar 物件)
 
 顯示或隱藏網頁瀏覽器。
 

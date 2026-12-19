@@ -1,6 +1,6 @@
-# ActiveDocument 屬性 (Editor 對象)
+# ActiveDocument 屬性 (Editor 物件)
 
-為目前文件，檢索 [Document 對象](../document/index)。
+為目前文件，檢索 [Document 物件](../document/index)。
 
 ### \[JavaScript\]
 

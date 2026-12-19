@@ -1,6 +1,6 @@
 # Editor\_ExecPlugin
 
-執行一個指定的外掛程式。您能直接用該內嵌函式或明確地發送 [EE\_EXEC\_PLUGIN](../message/ee_exec_plugin) 消息。
+執行一個指定的外掛程式。您能直接用該內嵌函式或明確地傳送 [EE\_EXEC\_PLUGIN](../message/ee_exec_plugin) 訊息。
 
 ```cpp
 HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wParam, LPARAM lParam, LONG_PTR* pnResult );
@@ -23,7 +23,7 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 | 值 | 含義 |
 | --- | --- |
 | PLUGIN\_FLAG\_EXEC\_COMMAND | 如同選擇外掛程式命令一樣執行外掛程式。如果指定該值，那麼忽略 wParam 和 lParam 參數。 |
-| PLUGIN\_FLAG\_USER\_MSG | 用 wParam 和 lParam 參數發送消息至外掛程式。 |
+| PLUGIN\_FLAG\_USER\_MSG | 用 wParam 和 lParam 參數傳送訊息至外掛程式。 |
 | PLUGIN\_FLAG\_QUERY\_STATUS | 檢索外掛程式狀態。如果指定該值，那麼忽略 wParam 和 lParam 參數。 |
 | PLUGIN\_FLAG\_ABSOLUTE\_PATH | pszName 包含檔案的完整路徑。如果不指定這個旗標，外掛程式一定要在預設外掛程式資料夾中，即 EmEditor 安裝資料夾中的 PlugIns 子資料夾中。 |
 
@@ -46,7 +46,7 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 ## 返回值
 
-如果外掛程式已執行，返回值為 S\_OK。如果找不到外掛程式，返回值為 E\_CANNOT\_FIND\_PLUGIN。如果指定 PLUGIN\_FLAG\_USER\_MSG 而外掛程式沒有導出 PlugInProc 函式，返回值為 E\_NOTIMPL。
+如果外掛程式已執行，返回值為 S\_OK。如果找不到外掛程式，返回值為 E\_CANNOT\_FIND\_PLUGIN。如果指定 PLUGIN\_FLAG\_USER\_MSG 而外掛程式沒有匯出 PlugInProc 函式，返回值為 E\_NOTIMPL。
 
 ## 支援版本
 

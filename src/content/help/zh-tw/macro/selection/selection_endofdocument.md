@@ -1,4 +1,4 @@
-# EndOfDocument 方法 (Selection 對象)
+# EndOfDocument 方法 (Selection 物件)
 
 把游標移到文件末尾。
 

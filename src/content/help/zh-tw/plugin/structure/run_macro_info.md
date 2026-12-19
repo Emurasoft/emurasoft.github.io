@@ -1,6 +1,6 @@
 # RUN\_MACRO\_INFO
 
-用於 [EE\_RUN\_MACRO](../message/ee_run_macro) 消息。
+用於 [EE\_RUN\_MACRO](../message/ee_run_macro) 訊息。
 
 ```cpp
 typedef struct _RUN_MACRO_INFO {
@@ -20,7 +20,7 @@ typedef struct _RUN_MACRO_INFO {
 
 `cbSize`
 
-以位元組為單位的資料結構大小。在發送 EE\_RUN\_MACRO 消息之前，把該成員設為 sizeof( RUN\_MACRO\_INFO )。
+以位元組為單位的資料結構大小。在傳送 EE\_RUN\_MACRO 訊息之前，把該成員設為 sizeof( RUN\_MACRO\_INFO )。
 
 `pszMacroFile`
 
@@ -70,7 +70,7 @@ typedef struct _RUN_MACRO_INFO {
 
 `hstrResult`
 
-輸出。接收控制代碼到巨集所返回的輸出字串中。調用方負責使用 GlobalFree 函式來釋放該控制代碼。
+輸出。接收控制代碼到巨集所返回的輸出字串中。呼叫方負責使用 GlobalFree 函式來釋放該控制代碼。
 
 ## 支援版本
 

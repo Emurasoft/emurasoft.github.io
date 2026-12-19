@@ -1,6 +1,6 @@
 # ACTIVE\_STRING\_INFO
 
-用於 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息。
+用於 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 訊息。
 
 ```cpp
 typedef struct _ACTIVE_STRING_INFO {
@@ -15,7 +15,7 @@ typedef struct _ACTIVE_STRING_INFO {
 
 `cbSize`
 
-以位元組為單位的資料結構大小。在發送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息之前，把這個成員設為 sizeof( ACTIVE\_STRING\_INFO )。
+以位元組為單位的資料結構大小。在傳送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 訊息之前，把這個成員設為 sizeof( ACTIVE\_STRING\_INFO )。
 
 `pBuf`
 

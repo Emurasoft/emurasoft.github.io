@@ -1,6 +1,6 @@
-# Max 屬性 (CharacterRange 對象)
+# Max 屬性 (CharacterRange 物件)
 
-以 Unicode 碼位指定對象的最大字元。
+以 Unicode 碼位指定物件的最大字元。
 
 ### \[JavaScript\]
 

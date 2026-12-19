@@ -1,4 +1,4 @@
-# HighlightProp 對象
+# HighlightProp 物件
 
 ## 屬性
 

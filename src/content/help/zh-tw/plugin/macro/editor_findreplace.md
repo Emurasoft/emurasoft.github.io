@@ -1,6 +1,6 @@
 # Editor\_FindReplace
 
-搜尋或取代一個字串。您能直接用該內嵌函式或明確地發送 [EE\_FIND\_REPLACE](../message/ee_find_replace) 消息。
+搜尋或取代一個字串。您能直接用該內嵌函式或明確地傳送 [EE\_FIND\_REPLACE](../message/ee_find_replace) 訊息。
 
 ```cpp
 HRESULT Editor_FindReplace( HWND hwnd, UINT64 nFlags, LPCWSTR pszFind, LPCWSTR pszReplace, UINT64* pnCount, UINT64* pnMatchedLines );

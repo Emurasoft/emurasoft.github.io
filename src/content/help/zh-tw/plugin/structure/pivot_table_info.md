@@ -1,6 +1,6 @@
 # PIVOT\_TABLE\_INFO
 
-用於 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 消息。
+用於 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 訊息。
 
 ```cpp
 typedef struct _PIVOT_TABLE_INFO {

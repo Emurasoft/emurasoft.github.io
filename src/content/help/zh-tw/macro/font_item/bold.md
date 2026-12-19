@@ -1,4 +1,4 @@
-# Bold 屬性 (FontItem 對象)
+# Bold 屬性 (FontItem 物件)
 
 如果字型設定為粗體，則為 True。
 

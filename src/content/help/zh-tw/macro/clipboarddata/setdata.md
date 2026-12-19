@@ -1,4 +1,4 @@
-# setData 方法 (clipboardData 對象)
+# setData 方法 (clipboardData 物件)
 
 以指定格式將資料設定到剪貼簿。
 

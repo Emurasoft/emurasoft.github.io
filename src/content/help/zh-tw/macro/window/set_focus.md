@@ -1,4 +1,4 @@
-# SetFocus 方法 (Window 對象)
+# SetFocus 方法 (Window 物件)
 
 把鍵盤焦點設定到該視窗中。
 

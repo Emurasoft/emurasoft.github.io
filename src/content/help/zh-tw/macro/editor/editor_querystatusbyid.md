@@ -1,4 +1,4 @@
-# QueryStatusByID 方法 (Editor 對象)
+# QueryStatusByID 方法 (Editor 物件)
 
 檢索指定命令的目前狀態，是否已被勾選和啟用。
 

@@ -1,6 +1,6 @@
-# ViewToLogical 方法 (Document 對象)
+# ViewToLogical 方法 (Document 物件)
 
-將指定位置的顯示坐標轉換為邏輯坐標，並檢索 [`Point` 對象](../point/index) 中的位置。
+將指定位置的顯示坐標轉換為邏輯坐標，並檢索 [`Point` 物件](../point/index) 中的位置。
 
 ### \[JavaScript\]
 

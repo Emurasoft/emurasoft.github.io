@@ -1,6 +1,6 @@
 # EE\_EXTRACT\_FREQUENT
 
-將常用字串抽出到新文件中。您可以明確地發送該消息或用 [Editor\_ExtractFrequent](../macro/editor_extractfrequent) 內嵌函式。
+將常用字串抽出到新文件中。您可以明確地傳送該訊息或用 [Editor\_ExtractFrequent](../macro/editor_extractfrequent) 內嵌函式。
 
 ```cpp
 EE_EXTRACT_FREQUENT

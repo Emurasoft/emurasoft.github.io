@@ -1,6 +1,6 @@
 # Editor\_BatchFindReplace
 
-搜尋或取代多個字串。您能直接用該內嵌函式或明確地發送 [EE\_FIND\_REPLACE](../message/ee_find_replace) 消息。
+搜尋或取代多個字串。您能直接用該內嵌函式或明確地傳送 [EE\_FIND\_REPLACE](../message/ee_find_replace) 訊息。
 
 ```cpp
 HRESULT Editor_BatchFindReplace( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, UINT nBatchCount, UINT64 nBatchFlags, UINT64* pnTotalCount );

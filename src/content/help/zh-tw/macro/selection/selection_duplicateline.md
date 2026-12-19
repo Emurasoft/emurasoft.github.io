@@ -1,4 +1,4 @@
-# DuplicateLine 方法 (Selection 對象)
+# DuplicateLine 方法 (Selection 物件)
 
 複製目前行。
 

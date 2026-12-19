@@ -17,7 +17,7 @@ EmEditor 框架視窗的視窗控制代碼，或外掛程式設定對話方塊�
 
 `flags`
 
-為一個要檢索的點陣圖指定點陣圖顏色深度。EmEditor 目前只發送 BITMAP\_24BIT\_COLOR。
+為一個要檢索的點陣圖指定點陣圖顏色深度。EmEditor 目前只傳送 BITMAP\_24BIT\_COLOR。
 
 | 值 | 含義 |
 | --- | --- |

@@ -1,6 +1,6 @@
 # EE\_GET\_SEL\_TEXTW
 
-檢索被選取的 Unicode 文字。您能明確地發送該消息或用 [Editor\_GetSelTextW](../macro/editor_getseltextw) 內嵌函式。
+檢索被選取的 Unicode 文字。您能明確地傳送該訊息或用 [Editor\_GetSelTextW](../macro/editor_getseltextw) 內嵌函式。
 
 ```cpp
 EE_GET_SEL_TEXTW

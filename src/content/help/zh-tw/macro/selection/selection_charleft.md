@@ -1,4 +1,4 @@
-# CharLeft 方法 (Selection 對象)
+# CharLeft 方法 (Selection 物件)
 
 把游標向左移動指定的字元數。
 

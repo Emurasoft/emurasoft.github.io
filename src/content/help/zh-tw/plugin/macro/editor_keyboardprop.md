@@ -1,6 +1,6 @@
 # Editor\_KeyboardProp
 
-顯示指定命令 ID 和組態的鍵盤屬性。您能直接用該內嵌函式或明確地發送 [EE\_KEYBOARD\_PROP](../message/ee_keyboard_prop) 消息。
+顯示指定命令 ID 和組態的鍵盤屬性。您能直接用該內嵌函式或明確地傳送 [EE\_KEYBOARD\_PROP](../message/ee_keyboard_prop) 訊息。
 
 ```cpp
 BOOL Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );

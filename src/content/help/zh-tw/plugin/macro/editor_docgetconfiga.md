@@ -1,6 +1,6 @@
 # Editor\_DocGetConfigA
 
-用一個 ANSI 字串檢索選取的組態名稱。您能直接用該內嵌函式或明確地發送 [EE\_GET\_CONFIGA](../message/ee_get_configa) 消息。
+用一個 ANSI 字串檢索選取的組態名稱。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_CONFIGA](../message/ee_get_configa) 訊息。
 
 ```cpp
 void Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );

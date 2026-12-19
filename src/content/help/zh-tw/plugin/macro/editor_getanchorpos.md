@@ -1,6 +1,6 @@
 # Editor\_GetAnchorPos
 
-檢索選區的原點。您能直接用該內嵌函式或明確地發送 [EE\_GET\_ANCHOR\_POS](../message/ee_get_anchor_pos) 消息。
+檢索選區的原點。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_ANCHOR\_POS](../message/ee_get_anchor_pos) 訊息。
 
 ```cpp
 void Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );

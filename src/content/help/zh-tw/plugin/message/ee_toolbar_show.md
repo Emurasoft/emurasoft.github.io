@@ -1,6 +1,6 @@
 # EE\_TOOLBAR\_SHOW
 
-顯示或隱藏一個自訂工具列。您能明確地發送該消息或用 [Editor\_ToolbarShow](../macro/editor_toolbarshow) 內嵌函式。
+顯示或隱藏一個自訂工具列。您能明確地傳送該訊息或用 [Editor\_ToolbarShow](../macro/editor_toolbarshow) 內嵌函式。
 
 ```cpp
 EE_TOOLBAR_SHOW
@@ -12,7 +12,7 @@ EE_TOOLBAR_SHOW
 
 `nToolbarID`
 
-指定要顯示或隱藏的工具列。這會是 EE\_TOOLBAR\_OPEN 消息的返回值。
+指定要顯示或隱藏的工具列。這會是 EE\_TOOLBAR\_OPEN 訊息的返回值。
 
 `bVisible`
 
@@ -20,7 +20,7 @@ EE_TOOLBAR_SHOW
 
 ## 返回值
 
-如果消息成功並且工具列狀態被改變，返回值是 TRUE。如果消息不成功或工具列狀態沒有更改，返回值是 FALSE。
+如果訊息成功並且工具列狀態被改變，返回值是 TRUE。如果訊息不成功或工具列狀態沒有更改，返回值是 FALSE。
 
 ## 支援版本
 

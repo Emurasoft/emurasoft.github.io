@@ -1,4 +1,4 @@
-# ActiveString 屬性 (Document 對象)
+# ActiveString 屬性 (Document 物件)
 
 檢索滑鼠指標所指位置的使用中字串。
 

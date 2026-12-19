@@ -1,7 +1,7 @@
 # Editor\_GetOutputString
 
-檢索輸出列中的文字。您能直接用該內嵌函式或明確地發送 [EE\_GET\_OUTPUT\_STRING](../message/ee_get_output_string)
-消息。
+檢索輸出列中的文字。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_OUTPUT\_STRING](../message/ee_get_output_string)
+訊息。
 
 ```cpp
 UINT Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );

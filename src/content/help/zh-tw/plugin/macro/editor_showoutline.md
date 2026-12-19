@@ -1,6 +1,6 @@
 # Editor\_ShowOutline
 
-顯示或隱藏大綱。您能直接用該內嵌函式或明確地發送 [EE\_SHOW\_OUTLINE](../message/ee_show_outline) 消息。
+顯示或隱藏大綱。您能直接用該內嵌函式或明確地傳送 [EE\_SHOW\_OUTLINE](../message/ee_show_outline) 訊息。
 
 ```cpp
 void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );

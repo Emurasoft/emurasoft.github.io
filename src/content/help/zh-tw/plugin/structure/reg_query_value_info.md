@@ -1,6 +1,6 @@
 # REG\_QUERY\_VALUE\_INFO
 
-用於 [EE\_REG\_QUERY\_VALUE 消息](../message/ee_reg_query_value) 中。
+用於 [EE\_REG\_QUERY\_VALUE 訊息](../message/ee_reg_query_value) 中。
 
 ```cpp
 typedef struct _REG_QUERY_VALUE_INFO {

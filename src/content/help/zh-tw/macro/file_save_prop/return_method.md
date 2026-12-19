@@ -1,4 +1,4 @@
-# ReturnMethod 屬性 (FileSaveProp 對象)
+# ReturnMethod 屬性 (FileSaveProp 物件)
 
 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **換行字元** 下拉清單方塊相對應。
 

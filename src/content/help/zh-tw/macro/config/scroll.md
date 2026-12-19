@@ -1,6 +1,6 @@
-# Scroll 屬性 (Config 對象)
+# Scroll 屬性 (Config 物件)
 
-檢索 [ScrollProp 對象](../scroll_prop/index)。
+檢索 [ScrollProp 物件](../scroll_prop/index)。
 
 ### \[JavaScript\]
 

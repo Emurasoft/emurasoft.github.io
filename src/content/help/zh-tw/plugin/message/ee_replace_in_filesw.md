@@ -1,6 +1,6 @@
 # EE\_REPLACE\_IN\_FILESW
 
-在指定路徑的多個檔案中取代一個 Unicode 字串。您能明確地發送該消息或用
+在指定路徑的多個檔案中取代一個 Unicode 字串。您能明確地傳送該訊息或用
 [Editor\_ReplaceInFilesW](../macro/editor_replaceinfilesw) 或 [Editor\_BatchReplaceInFiles](../macro/editor_batchreplaceinfiles) 內嵌函式。
 
 ```cpp

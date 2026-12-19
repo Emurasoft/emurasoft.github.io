@@ -1,4 +1,4 @@
-# Path 屬性 (Document 對象)
+# Path 屬性 (Document 物件)
 
 檢索不帶檔案名稱的文件路徑。
 

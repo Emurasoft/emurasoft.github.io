@@ -1,6 +1,6 @@
 # EE\_EDIT\_COLUMN
 
-移動，複製，刪除，合併，或選擇目前的 CSV 文件中的指定欄。您能明確地發送該消息或用 [Editor\_EditColumn](../macro/editor_editcolumn) 內嵌函式。
+移動，複製，刪除，合併，或選擇目前的 CSV 文件中的指定欄。您能明確地傳送該訊息或用 [Editor\_EditColumn](../macro/editor_editcolumn) 內嵌函式。
 
 ```cpp
 EE_EDIT_COLUMN

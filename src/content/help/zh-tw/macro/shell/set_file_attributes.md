@@ -1,4 +1,4 @@
-# SetFileAttributes 方法 (Shell 對象)
+# SetFileAttributes 方法 (Shell 物件)
 
 設定指定檔案或資料夾的屬性。
 

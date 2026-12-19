@@ -1,6 +1,6 @@
 # FILE\_POS\_INFO
 
-與 EI\_FILE\_POS\_TO\_LOGICAL 和 EI\_LOGICAL\_TO\_FILE\_POS 一起用於 [EE\_INFO 消息](../message/ee_info)。
+與 EI\_FILE\_POS\_TO\_LOGICAL 和 EI\_LOGICAL\_TO\_FILE\_POS 一起用於 [EE\_INFO 訊息](../message/ee_info)。
 
 ```cpp
 typedef struct _FILE_POS_INFO

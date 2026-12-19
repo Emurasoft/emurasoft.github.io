@@ -1,4 +1,4 @@
-# NoSpaceEdge 屬性 (GeneralProp 對象)
+# NoSpaceEdge 屬性 (GeneralProp 物件)
 
 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **視窗左邊緣不顯示空白** 核取方塊相對應。
 

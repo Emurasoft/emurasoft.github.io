@@ -1,4 +1,4 @@
-# Untitled 屬性 (Document 對象)
+# Untitled 屬性 (Document 物件)
 
 檢索標示文件是否未命名的旗標。
 

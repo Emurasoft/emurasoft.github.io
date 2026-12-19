@@ -1,4 +1,4 @@
-# BatchFind 方法 (Selection 對象)
+# BatchFind 方法 (Selection 物件)
 
 搜尋多個字串。
 
@@ -40,7 +40,7 @@ nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 | eeFindPrevious | 從游標處往上搜尋字串。 |
 | eeFindReplaceEmbeddedNL | 在 CSV 文件中只符合嵌入式換行，不符合其他換行。 |
 | eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有開啟的文件。 |
-| eeFindReplaceQuiet | 狀態列上不顯示消息如果沒有找到任何字串的話。 |
+| eeFindReplaceQuiet | 狀態列上不顯示訊息如果沒有找到任何字串的話。 |
 | eeFindReplaceSelOnly | 僅在選區內搜尋。 |
 | eeFindSelectAll | 選取所有符合的字串。 |
 

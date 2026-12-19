@@ -1,4 +1,4 @@
-# scrollTo 方法 (Window 對象)
+# scrollTo 方法 (Window 物件)
 
 把視窗捲動至指定的位置。
 
@@ -26,7 +26,7 @@ scrollTo x, y
 
 ## 備註
 
-如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
+如果 Window 物件不是 EmEditor 視窗，會發生錯誤。
 
 ## 版本
 

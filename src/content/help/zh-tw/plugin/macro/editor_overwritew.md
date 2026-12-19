@@ -1,8 +1,8 @@
 # Editor\_OverwriteW
 
-把一個 Unicode 字串插入到目前的游標位置處。這會覆寫已存在的字串。您能直接用該內嵌函式或明確地發送
+把一個 Unicode 字串插入到目前的游標位置處。這會覆寫已存在的字串。您能直接用該內嵌函式或明確地傳送
 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw)
-消息。
+訊息。
 
 ```cpp
 void Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );

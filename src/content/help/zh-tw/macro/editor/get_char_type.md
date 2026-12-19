@@ -1,4 +1,4 @@
-# GetCharType 方法 (Editor 對象)
+# GetCharType 方法 (Editor 物件)
 
 檢索指定字元的類型。
 

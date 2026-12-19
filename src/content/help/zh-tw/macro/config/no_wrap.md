@@ -1,6 +1,6 @@
-# NoWrap 屬性 (Config 對象)
+# NoWrap 屬性 (Config 物件)
 
-檢索 [NoWrapProp 對象](../no_wrap_prop/index)。
+檢索 [NoWrapProp 物件](../no_wrap_prop/index)。
 
 ### \[JavaScript\]
 

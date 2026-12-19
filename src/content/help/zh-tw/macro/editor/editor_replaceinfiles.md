@@ -1,4 +1,4 @@
-# ReplaceInFiles 方法 (Editor 對象)
+# ReplaceInFiles 方法 (Editor 物件)
 
 在多個檔案中取代文字。
 

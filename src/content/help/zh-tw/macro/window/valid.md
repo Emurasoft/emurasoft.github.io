@@ -1,4 +1,4 @@
-# Valid 屬性 (Window 對象)
+# Valid 屬性 (Window 物件)
 
 返回視窗控制代碼是否有效。
 

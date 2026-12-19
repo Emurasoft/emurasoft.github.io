@@ -1,4 +1,4 @@
-# List 屬性 (HighlightProp 對象)
+# List 屬性 (HighlightProp 物件)
 
 檢索 [`HighlightList` 集合](../highlight_list/index)。
 

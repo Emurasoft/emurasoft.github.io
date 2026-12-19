@@ -1,11 +1,11 @@
-# NoWrapItem 對象
+# NoWrapItem 物件
 
 ## 屬性
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Enabled`](enabled) | 指定表示對象是否被啟用的旗標。 |
-| [`Name`](name) | 指定對象的名稱。 |
+| [`Enabled`](enabled) | 指定表示物件是否被啟用的旗標。 |
+| [`Name`](name) | 指定物件的名稱。 |
 
 ## 版本
 

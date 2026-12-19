@@ -1,6 +1,6 @@
 # MATCH\_REGEX\_INFO\_EX
 
-用於 [Editor\_MatchRegex 內嵌函式](../macro/editor_matchregex) ( [EE\_MATCH\_REGEX 消息](../message/ee_match_regex)) 中。
+用於 [Editor\_MatchRegex 內嵌函式](../macro/editor_matchregex) ( [EE\_MATCH\_REGEX 訊息](../message/ee_match_regex)) 中。
 
 ```cpp
 typedef struct _MATCH_REGEX_INFO_EX {
@@ -18,7 +18,7 @@ typedef struct _MATCH_REGEX_INFO_EX {
 
 `cbSize`
 
-\[in\] 這個資料結構的大小，以位元組為單位。在發送 EE\_MATCH\_REGEX 消息之前，把這個成員設為 sizeof( MATCH\_REGEX\_INFO\_EX ) 。
+\[in\] 這個資料結構的大小，以位元組為單位。在傳送 EE\_MATCH\_REGEX 訊息之前，把這個成員設為 sizeof( MATCH\_REGEX\_INFO\_EX ) 。
 
 `nFlags`
 

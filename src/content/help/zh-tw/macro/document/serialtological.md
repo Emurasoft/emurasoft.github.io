@@ -1,6 +1,6 @@
-# SerialToLogical 方法 (Document 對象)
+# SerialToLogical 方法 (Document 物件)
 
-將串行位置轉換為邏輯坐標，並檢索在 [`Point` 對象](../point/index) 中的位置。
+將串行位置轉換為邏輯坐標，並檢索在 [`Point` 物件](../point/index) 中的位置。
 
 ### \[JavaScript\]
 

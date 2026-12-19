@@ -1,6 +1,6 @@
 # Editor\_GetSelTextA
 
-檢索被選取的 ANSI 文字。您能直接用該內嵌函式或明確地發送 [EE\_GET\_SEL\_TEXTA](../message/ee_get_sel_texta) 消息。
+檢索被選取的 ANSI 文字。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_SEL\_TEXTA](../message/ee_get_sel_texta) 訊息。
 
 ```cpp
 UINT_PTR Editor_GetSelTextA( HWND hwnd, UINT_PTR nBufferSize, LPSTR szBuffer );

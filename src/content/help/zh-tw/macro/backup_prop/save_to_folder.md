@@ -1,4 +1,4 @@
-# SaveToFolder 屬性 (BackupProp 對象)
+# SaveToFolder 屬性 (BackupProp 物件)
 
 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **儲存到備份資料夾** 核取方塊對應。
 

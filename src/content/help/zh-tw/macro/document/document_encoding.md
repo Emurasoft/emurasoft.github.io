@@ -1,4 +1,4 @@
-# Encoding 屬性 (Document 對象)
+# Encoding 屬性 (Document 物件)
 
 檢索或設定開啟的檔案的目前編碼。
 

@@ -1,8 +1,8 @@
 # Editor\_SetSelLength
 
-變更選區的字元長度。您能直接用該內嵌函式或明確地發送
+變更選區的字元長度。您能直接用該內嵌函式或明確地傳送
 [EE\_SET\_SEL\_LENGTH](../message/ee_set_sel_length)
-消息。
+訊息。
 
 ```cpp
 void Editor_SetSelLength( HWND hwnd, UINT_PTR nLen );

@@ -1,6 +1,6 @@
 # GET\_COLOR\_INFO
 
-用於 [EE\_GET\_COLOR](../message/ee_get_color) 消息。
+用於 [EE\_GET\_COLOR](../message/ee_get_color) 訊息。
 
 ```cpp
 typedef struct _GET_COLOR_INFO {
@@ -17,11 +17,11 @@ typedef struct _GET_COLOR_INFO {
 
 `cbSize`
 
-\[In\] 以位元組為單位的資料結構大小。在發送 [EE\_GET\_COLOR](../message/ee_get_color) 消息之前，把該成員設為 sizeof( GET\_COLOR\_INFO )。
+\[In\] 以位元組為單位的資料結構大小。在傳送 [EE\_GET\_COLOR](../message/ee_get_color) 訊息之前，把該成員設為 sizeof( GET\_COLOR\_INFO )。
 
 `bFind`
 
-\[in\] 指定 TRUE 如果檢索查找的顏色，或 FALSE 如果檢索其他部分的顏色。
+\[in\] 指定 TRUE 如果檢索尋找的顏色，或 FALSE 如果檢索其他部分的顏色。
 
 `nIndex`
 
@@ -29,7 +29,7 @@ typedef struct _GET_COLOR_INFO {
 
 `clrText`
 
-\[out\] 該成員包含文字顏色在從 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回後。該值可以是一個顏色的 RGB 值或下列的值之一。
+\[out\] 該成員包含文字顏色在從 [EE\_GET\_COLOR](../message/ee_get_color) 訊息返回後。該值可以是一個顏色的 RGB 值或下列的值之一。
 
 | 值 | 含義 |
 | --- | --- |
@@ -38,7 +38,7 @@ typedef struct _GET_COLOR_INFO {
 
 `clrBack`
 
-\[out\] 該成員包含背景顏色在從 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回後。該值可以是一個顏色的 RGB 值或下列的值之一。
+\[out\] 該成員包含背景顏色在從 [EE\_GET\_COLOR](../message/ee_get_color) 訊息返回後。該值可以是一個顏色的 RGB 值或下列的值之一。
 
 | 值 | 含義 |
 | --- | --- |
@@ -47,15 +47,15 @@ typedef struct _GET_COLOR_INFO {
 
 `nAttr`
 
-\[out\] 該成員包含樣式在從 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回後。該值可以是一個顏色的 RGB 值或下列的值之一。
+\[out\] 該成員包含樣式在從 [EE\_GET\_COLOR](../message/ee_get_color) 訊息返回後。該值可以是一個顏色的 RGB 值或下列的值之一。
 
 | 值 | 含義 |
 | --- | --- |
-| SMART\_COLOR\_FONT\_NORMAL | 字體為標準。 |
-| SMART\_COLOR\_FONT\_UNDERLINE | 字體帶下劃線。 |
-| SMART\_COLOR\_FONT\_BOLD | 字體是粗體。 |
-| SMART\_COLOR\_FONT\_ITALIC | 字體是斜體。 |
-| SMART\_COLOR\_FONT\_WIGGLY | 字體彎曲。 |
+| SMART\_COLOR\_FONT\_NORMAL | 字型為標準。 |
+| SMART\_COLOR\_FONT\_UNDERLINE | 字型帶底線。 |
+| SMART\_COLOR\_FONT\_BOLD | 字型是粗體。 |
+| SMART\_COLOR\_FONT\_ITALIC | 字型是斜體。 |
+| SMART\_COLOR\_FONT\_WIGGLY | 字型彎曲。 |
 | SMART\_COLOR\_FONT\_DOTTED | 如果是行，指定的行帶虛線。 |
 | SMART\_COLOR\_FONT\_THICK\_LINE | 如果是行，指定的行是粗線。 |
 

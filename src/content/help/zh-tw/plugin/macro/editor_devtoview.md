@@ -1,7 +1,7 @@
 # Editor\_DevToView
 
-轉換指定位置的裝置 (用戶端) 坐標來顯示坐標。您能直接用該內嵌函式或明確地發送
-[EE\_DEV\_TO\_VIEW](../message/ee_dev_to_view) 消息。
+轉換指定位置的裝置 (用戶端) 坐標來顯示坐標。您能直接用該內嵌函式或明確地傳送
+[EE\_DEV\_TO\_VIEW](../message/ee_dev_to_view) 訊息。
 
 ```cpp
 void Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );

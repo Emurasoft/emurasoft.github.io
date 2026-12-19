@@ -1,6 +1,6 @@
 # EE\_QUERY\_STRING\_EX
 
-查詢與指定的命令相關聯的字串。此消息支援超過 MAX\_PATH 字元的長檔案路徑。您能明確地發送該消息或用 [Editor\_QueryStringEx](../macro/editor_querystringex) 內嵌函式。
+查詢與指定的命令相關聯的字串。此訊息支援超過 MAX\_PATH 字元的長檔案路徑。您能明確地傳送該訊息或用 [Editor\_QueryStringEx](../macro/editor_querystringex) 內嵌函式。
 
 ```cpp
 EE_QUERY_STRING_EX

@@ -1,6 +1,6 @@
 # Count 屬性 (CsvList 集合)
 
-檢索 Csv 對象的數目。
+檢索 Csv 物件的數目。
 
 ### \[JavaScript\]
 

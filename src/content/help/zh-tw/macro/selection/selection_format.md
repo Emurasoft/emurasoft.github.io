@@ -1,4 +1,4 @@
-# Format 方法 (Selection 對象)
+# Format 方法 (Selection 物件)
 
 插入或刪除選定內容中的新行。
 

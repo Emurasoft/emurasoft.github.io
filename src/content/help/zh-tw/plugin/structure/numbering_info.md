@@ -1,6 +1,6 @@
 # NUMBERING\_INFO
 
-用於 [EE\_NUMBERING 消息](../message/ee_numbering)。
+用於 [EE\_NUMBERING 訊息](../message/ee_numbering)。
 
 ```cpp
 typedef struct _NUMBERING_INFO {

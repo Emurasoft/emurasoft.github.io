@@ -1,6 +1,6 @@
-# Wrap 屬性 (Config 對象)
+# Wrap 屬性 (Config 物件)
 
-檢索 [WrapProp 對象](../wrap_prop/index)。
+檢索 [WrapProp 物件](../wrap_prop/index)。
 
 ### \[JavaScript\]
 

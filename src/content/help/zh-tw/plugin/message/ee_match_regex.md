@@ -1,6 +1,6 @@
 # EE\_MATCH\_REGEX
 
-決定一個字串是否與一個指定的規則運算式相符合。您能明確地發送該消息或用 [Editor\_MatchRegex](../macro/editor_matchregex) 內嵌函式。
+決定一個字串是否與一個指定的規則運算式相符合。您能明確地傳送該訊息或用 [Editor\_MatchRegex](../macro/editor_matchregex) 內嵌函式。
 
 ```cpp
 EE_MATCH_REGEX

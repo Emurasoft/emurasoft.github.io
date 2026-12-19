@@ -1,4 +1,4 @@
-# TreatAs 屬性 (CharacterRange 對象)
+# TreatAs 屬性 (CharacterRange 物件)
 
 指定用來代替指定範圍的字串。如果指定空字串，則在用於模糊比對時會忽略指定的範圍。
 

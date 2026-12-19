@@ -1,6 +1,6 @@
 # Editor\_GetMultiSel
 
-當多個選區都可用時，檢索一個指定選區的資訊。您能直接用該內嵌函式或明確地發送 [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 消息。
+當多個選區都可用時，檢索一個指定選區的資訊。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 訊息。
 
 ```cpp
 UINT_PTR Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );

@@ -1,4 +1,4 @@
-# Configs 屬性 (Editor 對象)
+# Configs 屬性 (Editor 物件)
 
 檢索 [`Configs` 集合](../configs/index)。
 

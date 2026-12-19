@@ -1,6 +1,6 @@
 # EE\_GET\_SCROLL\_POS
 
-檢索捲軸的目前游標位置。您能明確地發送該消息或用
+檢索捲軸的目前游標位置。您能明確地傳送該訊息或用
 [Editor\_GetScrollPos](../macro/editor_getscrollpos)
 內嵌函式。
 

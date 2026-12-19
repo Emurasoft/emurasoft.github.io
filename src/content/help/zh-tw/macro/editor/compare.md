@@ -1,4 +1,4 @@
-# Compare 方法 (Editor 對象)
+# Compare 方法 (Editor 物件)
 
 比較兩個文件。必須啟用標籤頁，否則會發生錯誤。
 
@@ -30,7 +30,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeCompareQuality4 | 較精確的方法。 |
 | eeCompareQuality5 | 搜尋整個檔案最精確的方法（有一定的限制）。 |
 | eeCompareQuick | 快速比較，不會醒目提示差異。此旗標不能與除 eeCompareQuiet 之外的其他選項結合使用。 |
-| eeCompareQuiet | 不顯示任何輸出消息。 |
+| eeCompareQuiet | 不顯示任何輸出訊息。 |
 | eeCompareReport3Col | 使用 3 欄格式輸出報告。 |
 | eeCompareReportDiffOnly | 僅報告不相同的行。 |
 | eeCompareReset | 重設比較或同步捲動模式並清除比較結果。 |

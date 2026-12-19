@@ -1,6 +1,6 @@
 # Editor\_SetScrollPosEx
 
-指定捲軸位置。您能直接用該內嵌函式或明確地發送 [EE\_SET\_SCROLL\_POS](../message/ee_set_scroll_pos) 消息。
+指定捲軸位置。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_SCROLL\_POS](../message/ee_set_scroll_pos) 訊息。
 
 ```cpp
 void Editor_SetScrollPosEx( HWND hwnd, POINT_PTR* pptPos, BOOL bCanMoveCursor );

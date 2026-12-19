@@ -1,4 +1,4 @@
-# ConvertCsv 方法 (Document 對象)
+# ConvertCsv 方法 (Document 物件)
 
 轉換 CSV 格式。
 

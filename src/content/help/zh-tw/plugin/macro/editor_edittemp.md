@@ -1,7 +1,7 @@
 # Editor\_EditTemp
 
-把臨時文字作為一個新文件開啟。您能直接用該內嵌函式或明確地發送 [EE\_EDIT\_TEMP](../message/ee_edit_temp)
-消息。
+把臨時文字作為一個新文件開啟。您能直接用該內嵌函式或明確地傳送 [EE\_EDIT\_TEMP](../message/ee_edit_temp)
+訊息。
 
 ```cpp
 UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR pszIconPath, LPCWSTR pszConfig, UINT nEncoding, const POINT_PTR* pptInitialCaret = NULL, UINT nFlags = 0 );
@@ -15,7 +15,7 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 `pszTempText`
 
-指定您想要作為一個新文件開啟的內存上的臨時文字。
+指定您想要作為一個新文件開啟的記憶體上的臨時文字。
 
 `pszTitle`
 

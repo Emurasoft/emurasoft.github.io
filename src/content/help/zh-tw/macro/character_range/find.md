@@ -1,6 +1,6 @@
-# Find 屬性 (CharacterRange 對象)
+# Find 屬性 (CharacterRange 物件)
 
-如果對象是字串，指定要搜尋的字串。
+如果物件是字串，指定要搜尋的字串。
 
 ### \[JavaScript\]
 

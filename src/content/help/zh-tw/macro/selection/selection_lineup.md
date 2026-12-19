@@ -1,4 +1,4 @@
-# LineUp 方法 (Selection 對象)
+# LineUp 方法 (Selection 物件)
 
 把游標上移指定的行數。
 

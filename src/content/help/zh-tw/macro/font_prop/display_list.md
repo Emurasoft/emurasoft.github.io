@@ -1,4 +1,4 @@
-# DisplayList 屬性 (FontProp 對象)
+# DisplayList 屬性 (FontProp 物件)
 
 檢索用於顯示的 [FontList 集合](../font_list/index)。
 

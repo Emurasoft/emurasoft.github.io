@@ -12,7 +12,7 @@
 
 ### 「文件類型」下拉清單方塊
 
-指定要使用的語言伺服器。HTML、CSS、JavaScript 和 Perl 服務器隨 EmEditor 安裝並可以使用。其他語言伺服器需要額外的安裝步驟。有關安裝語言伺服器的資訊，請參閱下面的「語言伺服器安裝」部分。
+指定要使用的語言伺服器。HTML、CSS、JavaScript 和 Perl 伺服器隨 EmEditor 安裝並可以使用。其他語言伺服器需要額外的安裝步驟。有關安裝語言伺服器的資訊，請參閱下面的「語言伺服器安裝」部分。
 
 ### 「顯示停留工具提示」核取方塊
 
@@ -30,7 +30,7 @@
 
 ### C/C++
 
-安裝 [clangd](https://clangd.llvm.org/installation)。通過開啟命令提示符並調用 `clangd --version` 來測試安裝。 它支持基於 CMake 和 Bazel 的項目。您需要按照上述頁面上的項目設定步驟來生成 `compile_commands.json` 檔案。
+安裝 [clangd](https://clangd.llvm.org/installation)。透過開啟命令提示符並呼叫 `clangd --version` 來測試安裝。 它支援基於 CMake 和 Bazel 的項目。您需要按照上述頁面上的項目設定步驟來生成 `compile_commands.json` 檔案。
 
 ### Python
 
@@ -38,7 +38,7 @@
 
 ### HTML，CSS，JavaScript，JSON 和 Perl
 
-EmEditor 內置了這些服務器。以下清單提供了指向其源存儲庫的連結。
+EmEditor 內置了這些伺服器。以下清單提供了指向其源存儲庫的連結。
 
 - HTML，CSS 和 JSON： [VSCode extensions](https://github.com/microsoft/vscode)
 - JavaScript： [TypeScript Language Server](https://github.com/typescript-language-server/typescript-language-server)

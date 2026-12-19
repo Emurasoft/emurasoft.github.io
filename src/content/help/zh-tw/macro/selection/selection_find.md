@@ -1,4 +1,4 @@
-# Find 方法 (Selection 對象)
+# Find 方法 (Selection 物件)
 
 搜尋指定的字串。
 
@@ -43,7 +43,7 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 | eeFindReplaceEscSeq | 使用逸出序列。不能與 eeFindReplaceRegExp 聯用。 |
 | eeFindReplaceOnlyWord | 符合整個單字。 |
 | eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有開啟的文件。 |
-| eeFindReplaceQuiet | 狀態列上不顯示消息如果沒有找到任何字串的話。 |
+| eeFindReplaceQuiet | 狀態列上不顯示訊息如果沒有找到任何字串的話。 |
 | eeFindReplaceRegExp | 使用規則運算式搜尋字串。不能與 eeFindReplaceEscSeq 聯用。 |
 | eeFindReplaceSelOnly | 僅在選區內搜尋。 |
 | eeFindSaveHistory | 為重複搜尋儲存搜尋過的字串。 |

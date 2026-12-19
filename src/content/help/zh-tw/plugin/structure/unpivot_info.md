@@ -1,6 +1,6 @@
 # UNPIVOT\_INFO
 
-用於 [EE\_UNPIVOT](../message/ee_unpivot) 消息中。
+用於 [EE\_UNPIVOT](../message/ee_unpivot) 訊息中。
 
 ```cpp
 typedef struct _UNPIVOT_INFO {

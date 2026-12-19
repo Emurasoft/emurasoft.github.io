@@ -1,4 +1,4 @@
-# Text 屬性 (OutputBar 對象)
+# Text 屬性 (OutputBar 物件)
 
 在輸出列中檢索整個文字。
 

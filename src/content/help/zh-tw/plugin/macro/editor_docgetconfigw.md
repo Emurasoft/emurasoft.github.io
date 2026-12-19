@@ -1,6 +1,6 @@
 # Editor\_DocGetConfigW
 
-為指定的文件檢索選取的組態名稱並把它作為一個 Unicode 字串。您能直接用該內嵌函式或明確地發送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 消息。
+為指定的文件檢索選取的組態名稱並把它作為一個 Unicode 字串。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 訊息。
 
 ```cpp
 void Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );

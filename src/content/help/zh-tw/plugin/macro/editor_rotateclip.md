@@ -1,7 +1,7 @@
 # Editor\_RotateClip
 
-在剪貼簿記錄上旋轉目前的位置。您能直接用該內嵌函式或明確地發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
-消息。
+在剪貼簿記錄上旋轉目前的位置。您能直接用該內嵌函式或明確地傳送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
+訊息。
 
 ```cpp
 UINT Editor_RotateClip( HWND hwnd, int iDirection );

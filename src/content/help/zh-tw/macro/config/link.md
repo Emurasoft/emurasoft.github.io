@@ -1,6 +1,6 @@
-# Link 屬性 (Config 對象)
+# Link 屬性 (Config 物件)
 
-檢索 [LinkProp 對象](../link_prop/index)。
+檢索 [LinkProp 物件](../link_prop/index)。
 
 ### \[JavaScript\]
 

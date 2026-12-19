@@ -1,6 +1,6 @@
-# Indent 屬性 (Config 對象)
+# Indent 屬性 (Config 物件)
 
-檢索 [IndentProp 對象](../indent_prop/index)。
+檢索 [IndentProp 物件](../indent_prop/index)。
 
 ### \[JavaScript\]
 

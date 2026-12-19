@@ -1,6 +1,6 @@
 # EE\_SET\_MULTI\_SEL
 
-當多個選取內容可用時，設定指定的選取內容的資訊。您能明確地發送該消息或用
+當多個選取內容可用時，設定指定的選取內容的資訊。您能明確地傳送該訊息或用
 [Editor\_SetMultiSel](../macro/editor_setmultisel) 內嵌函式。
 
 ```cpp

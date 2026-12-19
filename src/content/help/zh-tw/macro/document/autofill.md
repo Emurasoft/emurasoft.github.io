@@ -1,4 +1,4 @@
-# AutoFill 方法 (Document 對象)
+# AutoFill 方法 (Document 物件)
 
 對 CSV 文件執行自動填滿或快速填入操作。
 

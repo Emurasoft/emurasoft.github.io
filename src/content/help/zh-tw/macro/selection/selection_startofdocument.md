@@ -1,4 +1,4 @@
-# StartOfDocument 方法 (Selection 對象)
+# StartOfDocument 方法 (Selection 物件)
 
 把游標移動到文件的開始位置。
 

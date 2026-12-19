@@ -1,4 +1,4 @@
-# Interface 對象
+# Interface 物件
 
 ## 屬性
 

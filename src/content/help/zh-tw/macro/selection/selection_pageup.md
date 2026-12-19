@@ -1,4 +1,4 @@
-# PageUp 方法 (Selection 對象)
+# PageUp 方法 (Selection 物件)
 
 在文件中，把游標上移指定的頁數。
 

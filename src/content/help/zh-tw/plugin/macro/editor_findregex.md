@@ -1,6 +1,6 @@
 # Editor\_FindRegex
 
-用規則運算式搜尋一個字串。您能直接用該內嵌函式或明確地發送 [EE\_FIND\_REGEX](../message/ee_find_regex) 消息。
+用規則運算式搜尋一個字串。您能直接用該內嵌函式或明確地傳送 [EE\_FIND\_REGEX](../message/ee_find_regex) 訊息。
 
 ```cpp
 BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO_EX* pFindRegexInfo );

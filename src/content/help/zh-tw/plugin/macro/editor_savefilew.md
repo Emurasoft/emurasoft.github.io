@@ -1,7 +1,7 @@
 # Editor\_SaveFileW
 
-儲存文字到一個指定的檔案中。檔案名稱被指定為一個 Unicode 字串。您能直接用該內嵌函式或明確地發送
-[EE\_SAVE\_FILEW](../message/ee_save_filew) 消息。
+儲存文字到一個指定的檔案中。檔案名稱被指定為一個 Unicode 字串。您能直接用該內嵌函式或明確地傳送
+[EE\_SAVE\_FILEW](../message/ee_save_filew) 訊息。
 
 ```cpp
 BOOL Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
@@ -23,4 +23,4 @@ BOOL Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
 
 ## 返回值
 
-如果消息成功，返回值不是零。如果消息不成功，返回值是零。
+如果訊息成功，返回值不是零。如果訊息不成功，返回值是零。

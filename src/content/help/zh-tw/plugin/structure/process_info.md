@@ -1,6 +1,6 @@
 # PROCESS\_INFO
 
-用於 [Editor\_OutputProcess](../macro/editor_outputprocess) 內嵌函式 ( [EE\_OUTPUT\_PROCESS](../message/ee_output_process) 消息) 中。
+用於 [Editor\_OutputProcess](../macro/editor_outputprocess) 內嵌函式 ( [EE\_OUTPUT\_PROCESS](../message/ee_output_process) 訊息) 中。
 
 ```cpp
 typedef struct _PROCESS_INFO {
@@ -44,8 +44,8 @@ typedef struct _PROCESS_INFO {
 | FLAG\_KEEP\_DEST\_RETURN\_TYPE | 與 FLAG\_INSERT\_VIEW 一起使用時，將輸出的換行轉換為文件的換行類型。 |
 | FLAG\_STDIN | 不啟動程式。將 `pszCmdLine` 傳送到已經在執行的程式的標準輸入。 |
 | FLAG\_WAIT\_FINISHED | 程式結束之前不返回。 |
-| FLAG\_CLOSE\_ON\_EXIT | 消息返回時關閉輸出列。 |
-| FLAG\_ADD\_EOF | 在標準輸入的末尾添加檔案結束字元 (0x1A)。 |
+| FLAG\_CLOSE\_ON\_EXIT | 訊息返回時關閉輸出列。 |
+| FLAG\_ADD\_EOF | 在標準輸入的末尾新增檔案結束字元 (0x1A)。 |
 
 `nCP`
 

@@ -8,7 +8,7 @@
 
 顯示 **[組態屬性](../../dlg/properties/index)** 對話方塊中的 [**AI 助理** 頁面](../../dlg/properties/ai_assist/index)。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: **AI** \> **AI 助理屬性**
 - [所有命令](../tools/all_commands): **AI** \> **AI 助理屬性**

@@ -1,6 +1,6 @@
 # EE\_REARRANGE\_COLUMNS
 
-重排 CSV 欄。您能明確地發送該消息或用 [Editor\_RearrangeColumns](../macro/editor_rearrangecolumns) 內嵌函式。
+重排 CSV 欄。您能明確地傳送該訊息或用 [Editor\_RearrangeColumns](../macro/editor_rearrangecolumns) 內嵌函式。
 
 ```cpp
 EE_REARRANGE_COLUMNS
@@ -16,7 +16,7 @@ lParam = 0;
 
 ## 返回值
 
-返回值是 HRESULT。如果消息成功，則返回值為 S\_OK (零)。如果消息失敗，則返回值為錯誤值。在快速檢視中，除非已啟用編輯，否則返回值為 E\_NOTIMPL。
+返回值是 HRESULT。如果訊息成功，則返回值為 S\_OK (零)。如果訊息失敗，則返回值為錯誤值。在快速檢視中，除非已啟用編輯，否則返回值為 E\_NOTIMPL。
 
 ## 版本
 

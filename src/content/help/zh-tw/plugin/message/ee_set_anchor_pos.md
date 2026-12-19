@@ -1,6 +1,6 @@
 # EE\_SET\_ANCHOR\_POS
 
-設定選區的原點。您能明確地發送該消息或用 [Editor\_SetAnchorPos](../macro/editor_setanchorpos)
+設定選區的原點。您能明確地傳送該訊息或用 [Editor\_SetAnchorPos](../macro/editor_setanchorpos)
 內嵌函式。
 
 ```cpp

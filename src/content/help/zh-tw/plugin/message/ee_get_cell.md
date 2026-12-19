@@ -1,6 +1,6 @@
 # EE\_GET\_CELL
 
-在指定儲存格內檢索 Unicode 文字。您能明確地發送這條消息或用 [Editor\_GetCell](../macro/editor_getcell) 內嵌函式。
+在指定儲存格內檢索 Unicode 文字。您能明確地傳送這條訊息或用 [Editor\_GetCell](../macro/editor_getcell) 內嵌函式。
 
 ```cpp
 EE_GET_CELL

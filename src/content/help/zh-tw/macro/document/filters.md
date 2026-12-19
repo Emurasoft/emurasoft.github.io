@@ -1,4 +1,4 @@
-# filters 屬性 (Document 對象)
+# filters 屬性 (Document 物件)
 
 擷取或設定 [`Filters` 集合](../filters/index)。
 

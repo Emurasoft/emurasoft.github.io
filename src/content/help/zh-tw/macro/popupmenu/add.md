@@ -1,4 +1,4 @@
-# Add 方法 (PopupMenu 對象)
+# Add 方法 (PopupMenu 物件)
 
 新增一個新的項目到功能表末尾。
 
@@ -30,7 +30,7 @@ popupmenu.Add strText, id[, flags]
 
 |     |     |
 | --- | --- |
-| eeMenuChecked | 把一個選中標記放在功能表項目旁。 |
+| eeMenuChecked | 把一個選取標記放在功能表項目旁。 |
 | eeMenuGrayed | 停用功能表項目並且讓它變為灰色，這樣就不能選擇它。 |
 | eeMenuSeparator | 畫一條水平分隔線。這個旗標不能與其他旗標合用。 |
 

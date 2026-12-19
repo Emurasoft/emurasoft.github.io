@@ -1,4 +1,4 @@
-# ExtractColumns 方法 (Document 對象)
+# ExtractColumns 方法 (Document 物件)
 
 抽出 CSV 文件中的指定欄並建立新文件。
 

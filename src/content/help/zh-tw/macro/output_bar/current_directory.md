@@ -1,4 +1,4 @@
-# CurrentDirectory 屬性 (OutputBar 對象)
+# CurrentDirectory 屬性 (OutputBar 物件)
 
 為輸出列設定目前目錄。如果文字包含只能從目前目錄跳至的相對路徑，則需要此資訊。
 

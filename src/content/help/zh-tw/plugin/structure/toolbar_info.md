@@ -1,6 +1,6 @@
 # TOOLBAR\_INFO
 
-用於 [Editor\_ToolbarOpen 內嵌函式](../macro/editor_toolbaropen) ( [EE\_TOOLBAR\_OPEN 消息](../message/ee_toolbar_open)) 以及與自訂工具列相關的事件中。
+用於 [Editor\_ToolbarOpen 內嵌函式](../macro/editor_toolbaropen) ( [EE\_TOOLBAR\_OPEN 訊息](../message/ee_toolbar_open)) 以及與自訂工具列相關的事件中。
 
 ```cpp
 typedef struct _TOOLBAR_INFO {
@@ -25,11 +25,11 @@ typedef struct _TOOLBAR_INFO {
 
 `cbSize`
 
-以位元組數表示該資料結構的大小。把這個成員設為 sizeof( TOOLBAR\_INFO ) 在發送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息前。
+以位元組數表示該資料結構的大小。把這個成員設為 sizeof( TOOLBAR\_INFO ) 在傳送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 訊息前。
 
 `hwndRebar`
 
-EmEditor 儲存處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 消息處理常式中建立工具列時。
+EmEditor 儲存處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 訊息處理常式中建立工具列時。
 
 `hwndClient`
 
@@ -63,7 +63,7 @@ EmEditor 儲存處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 消息處理常
 
 `nFlags`
 
-[EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息不使用。在 EVENT\_TOOLBAR\_CLOSED 事件中，這個欄位包含工具列被關閉的原因。
+[EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 訊息不使用。在 EVENT\_TOOLBAR\_CLOSED 事件中，這個欄位包含工具列被關閉的原因。
 
 | 值 | 含義 |
 | --- | --- |
@@ -92,7 +92,7 @@ EmEditor 儲存處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 消息處理常
 
 `nBand`
 
-插入區段位置處的已零為基準的索引。如果您把這個參數設為 -1，rebar 控制會添加新的區段在最後的位置處。
+插入區段位置處的已零為基準的索引。如果您把這個參數設為 -1，rebar 控制會新增新的區段在最後的位置處。
 
 `wPlugInCmdID`
 

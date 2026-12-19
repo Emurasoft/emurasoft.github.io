@@ -1,4 +1,4 @@
-# GetText 方法 (PopupMenu 對象)
+# GetText 方法 (PopupMenu 物件)
 
 檢索由識別碼指定的功能表項目的文字字串。
 

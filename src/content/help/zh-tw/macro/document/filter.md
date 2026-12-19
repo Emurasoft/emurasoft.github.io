@@ -1,4 +1,4 @@
-# Filter 方法 (Document 對象)
+# Filter 方法 (Document 物件)
 
 用指定的字串以及設定來篩選文件。
 
@@ -30,11 +30,11 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 |     |     |
 | --- | --- |
-| eeFindContinue | 指定下次調用的 Filter 方法不會清除篩選記錄。在調用 Filter 方法之後，這個篩選不會被馬上應用。您可以在您要進行多個級別的篩選時，使用這個旗標。它與 eeFindKeepPrevious 旗標相同，但由於實際的篩選不會在每次調用消息時被應用，這個方法更適用於多個篩選級別。 |
+| eeFindContinue | 指定下次呼叫的 Filter 方法不會清除篩選記錄。在呼叫 Filter 方法之後，這個篩選不會被馬上應用。您可以在您要進行多個級別的篩選時，使用這個旗標。它與 eeFindKeepPrevious 旗標相同，但由於實際的篩選不會在每次呼叫訊息時被應用，這個方法更適用於多個篩選級別。 |
 | eeFindKeepPrevious | 指定 Filter 方法不能在應用新篩選前清除已存在的篩選記錄。您可以在您要進行多個級別的篩選時，使用這個旗標。 |
 | eeFindLogicalOr | 指定一個邏輯分離 (logical OR) 到之前的層級上在多層級篩選的情況下。 |
 | eeFindNegative | 顯示篩選工具列並排除與指定字串符合的行。 |
-| eeFindRemoveLast | 刪除前一次添加的篩選級別。 |
+| eeFindRemoveLast | 刪除前一次新增的篩選級別。 |
 | eeFindReplaceCase | 大小寫需符合。 |
 | eeFindReplaceEscSeq | 使用逸出序列。不能與 eeFindReplaceRegExp 或 eeExFindNumberRange 合用。 |
 | eeFindReplaceOnlyWord | 整個單字需符合。 |

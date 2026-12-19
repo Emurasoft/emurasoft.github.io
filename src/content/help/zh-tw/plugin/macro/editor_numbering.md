@@ -1,6 +1,6 @@
 # Editor\_Numbering
 
-在游標位置或垂直選取處，插入編號。您能直接用該內嵌函式或明確地發送 [EE\_NUMBERING](../message/ee_numbering) 消息。
+在游標位置或垂直選取處，插入編號。您能直接用該內嵌函式或明確地傳送 [EE\_NUMBERING](../message/ee_numbering) 訊息。
 
 ```cpp
 HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMaxLines, UINT nFlags );
@@ -42,7 +42,7 @@ HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMa
 
 ## 返回值
 
-返回值是 HRESULT：如果消息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
+返回值是 HRESULT：如果訊息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
 
 ## 支援版本
 

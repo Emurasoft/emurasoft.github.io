@@ -1,4 +1,4 @@
-# Activate 方法 (Document 對象)
+# Activate 方法 (Document 物件)
 
 啟用文件。
 

@@ -1,6 +1,6 @@
 # EE\_FREE
 
-釋放一個指定的外掛程式。您能明確地發送該消息或用 [Editor\_Free](../macro/editor_free) 內嵌函式。
+釋放一個指定的外掛程式。您能明確地傳送該訊息或用 [Editor\_Free](../macro/editor_free) 內嵌函式。
 
 ```cpp
 EE_FREE

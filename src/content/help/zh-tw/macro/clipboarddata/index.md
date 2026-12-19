@@ -1,4 +1,4 @@
-# clipboardData 對象
+# clipboardData 物件
 
 ## 方法
 

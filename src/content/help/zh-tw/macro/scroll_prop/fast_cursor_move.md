@@ -1,4 +1,4 @@
-# FastCursorMove 屬性 (ScrollProp 對象)
+# FastCursorMove 屬性 (ScrollProp 物件)
 
 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **加快移動游標** 核取方塊相對應。
 

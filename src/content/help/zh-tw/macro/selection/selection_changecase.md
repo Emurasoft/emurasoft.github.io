@@ -1,4 +1,4 @@
-# ChangeCase 方法 (Selection 對象)
+# ChangeCase 方法 (Selection 物件)
 
 變更所選取的文字的大小寫。
 

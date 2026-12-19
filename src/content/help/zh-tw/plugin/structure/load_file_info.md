@@ -3,10 +3,10 @@
 用於 [Editor\_LoadFileA](../macro/editor_loadfilea)
 和 [Editor\_LoadFileW](../macro/editor_loadfilew)
 內嵌函式 ( [EE\_LOAD\_FILEA](../message/ee_load_filea) 和
-[EE\_LOAD\_FILEW](../message/ee_load_filew) 消息)，以及 [Editor\_InsertFileA](../macro/editor_insertfilea)
+[EE\_LOAD\_FILEW](../message/ee_load_filew) 訊息)，以及 [Editor\_InsertFileA](../macro/editor_insertfilea)
 和 [Editor\_InsertFileW](../macro/editor_insertfilew)
 內嵌函式 ( [EE\_INSERT\_FILEA](../message/ee_insert_filea) 和
-[EE\_INSERT\_FILEW](../message/ee_insert_filew) 消息) 中。
+[EE\_INSERT\_FILEW](../message/ee_insert_filew) 訊息) 中。
 
 ```cpp
 typedef struct _LOAD_FILE_INFO_EX {
@@ -20,7 +20,7 @@ typedef struct _LOAD_FILE_INFO_EX {
 } LOAD_FILE_INFO_EX;
 ```
 
-[EE\_LOAD\_FILEA](../message/ee_load_filea) 和 [EE\_LOAD\_FILEW](../message/ee_load_filew) 消息也接受 LOAD\_FILE\_INFO\_EX\_V2 結構，它增加了初始的游標位置。
+[EE\_LOAD\_FILEA](../message/ee_load_filea) 和 [EE\_LOAD\_FILEW](../message/ee_load_filew) 訊息也接受 LOAD\_FILE\_INFO\_EX\_V2 結構，它增加了初始的游標位置。
 
 ```cpp
 typedef struct _LOAD_FILE_INFO_EX_V2 {
@@ -87,7 +87,7 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 | LFI\_ALLOW\_NEW\_WINDOW | 在新視窗中開啟一個檔案。 |
 | LFI\_USE\_DISK\_MODE | 開啟檔案時使用啟用磁碟模式。 |
 | LFI\_DONT\_USE\_DISK\_MODE | 開啟檔案時不使用啟用磁碟模式。如果既沒有指定 LFI\_USE\_DISK\_MODE 也沒有指定 LFI\_DONT\_USE\_DISK\_MODE，EmEditor 會根據將要開啟的檔案大小自動選擇使用啟用磁碟模式。 |
-| LFI\_DONT\_ADD\_RECENT | 不將檔案路徑添加到最近的檔案清單中。 |
+| LFI\_DONT\_ADD\_RECENT | 不將檔案路徑新增到最近的檔案清單中。 |
 
 `xCursor`
 

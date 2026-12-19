@@ -45,7 +45,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 | 值 | 含義 |
 | --- | --- |
 | SMART\_COLOR\_FONT\_NORMAL | 字型為標準。 |
-| SMART\_COLOR\_FONT\_UNDERLINE | 字型帶下劃線。 |
+| SMART\_COLOR\_FONT\_UNDERLINE | 字型帶底線。 |
 | SMART\_COLOR\_FONT\_BOLD | 字型是粗體。 |
 | SMART\_COLOR\_FONT\_ITALIC | 字型是斜體。 |
 | SMART\_COLOR\_FONT\_WIGGLY | 字型彎曲。 |
@@ -54,7 +54,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 
 ## 返回值
 
-返回值是 TRUE 如果通過的話，或 FALSE 如果未通過的話。
+返回值是 TRUE 如果透過的話，或 FALSE 如果未透過的話。
 
 ## 支援版本
 

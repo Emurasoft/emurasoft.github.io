@@ -1,6 +1,6 @@
 # Editor\_DocGetLines
 
-檢索指定文件的行數。您能直接用該內嵌函式或明確地發送 [EE\_GET\_LINES](../message/ee_get_lines) 消息。
+檢索指定文件的行數。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_LINES](../message/ee_get_lines) 訊息。
 
 ```cpp
 UINT_PTR Editor_DocGetLines( HWND hwnd, int iDoc, int nLogical );
@@ -33,4 +33,4 @@ UINT_PTR Editor_DocGetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
 
 ## 返回值
 
-返回在 EmEditor 中的行數。如果最後的一行以回車結尾，那麼最後的一行也會被算在內。如果文字為空，返回 1。
+返回在 EmEditor 中的行數。如果最後的一行以歸位字元結尾，那麼最後的一行也會被算在內。如果文字為空，返回 1。

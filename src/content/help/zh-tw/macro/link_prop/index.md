@@ -1,4 +1,4 @@
-# LinkProp 對象
+# LinkProp 物件
 
 ## 屬性
 

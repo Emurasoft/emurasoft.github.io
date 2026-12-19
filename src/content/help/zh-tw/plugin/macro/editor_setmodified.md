@@ -1,6 +1,6 @@
 # Editor\_SetModified
 
-變更文字的修改狀態。您能直接用該內嵌函式或明確地發送 [EE\_SET\_MODIFIED](../message/ee_set_modified) 消息。
+變更文字的修改狀態。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_MODIFIED](../message/ee_set_modified) 訊息。
 
 ```cpp
 void Editor_SetModified( HWND hwnd, BOOL bModified );

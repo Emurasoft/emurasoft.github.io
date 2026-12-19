@@ -1,4 +1,4 @@
-# KeepRunning 屬性 (Shell 對象)
+# KeepRunning 屬性 (Shell 物件)
 
 檢索或設定旗標以在使用 V8 時繼續執行巨集。
 

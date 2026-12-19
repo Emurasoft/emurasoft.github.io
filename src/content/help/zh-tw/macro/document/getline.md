@@ -1,4 +1,4 @@
-# GetLine 方法 (Document 對象)
+# GetLine 方法 (Document 物件)
 
 檢索指定行上的文字。
 

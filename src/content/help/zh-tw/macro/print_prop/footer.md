@@ -1,4 +1,4 @@
-# Footer 屬性 (PrintProp 對象)
+# Footer 屬性 (PrintProp 物件)
 
 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **頁尾** 文字方塊相對應。
 

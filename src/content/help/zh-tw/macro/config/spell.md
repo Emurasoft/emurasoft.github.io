@@ -1,6 +1,6 @@
-# Spell 屬性 (Config 對象)
+# Spell 屬性 (Config 物件)
 
-檢索 [SpellProp 對象](../spell_prop/index)。
+檢索 [SpellProp 物件](../spell_prop/index)。
 
 ### \[JavaScript\]
 

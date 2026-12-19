@@ -1,7 +1,7 @@
 # Editor\_GetAttr
 
-在指定位置檢索組態與屬性。您能直接用該內嵌函式或明確地發送 [EE\_GET\_ATTR](../message/ee_get_attr)
-消息。
+在指定位置檢索組態與屬性。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_ATTR](../message/ee_get_attr)
+訊息。
 
 ```cpp
 BOOL Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );

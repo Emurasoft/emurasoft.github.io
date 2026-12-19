@@ -1,6 +1,6 @@
 # Editor\_SetStatusW
 
-在狀態列上顯示一條 Unicode 消息。您能直接用該內嵌函式或明確地發送 [EE\_SET\_STATUSW](../message/ee_set_statusw) 消息。
+在狀態列上顯示一條 Unicode 訊息。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_STATUSW](../message/ee_set_statusw) 訊息。
 
 ```cpp
 void Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
@@ -14,7 +14,7 @@ void Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
 
 `szStatus`
 
-指定要顯示在狀態列上的消息文字。
+指定要顯示在狀態列上的訊息文字。
 
 `nFlags`
 
@@ -22,11 +22,11 @@ void Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
 
 | 值 | 含義 |
 | --- | --- |
-| STATUS\_FLAG\_NONE | 用正常顏色顯示消息。 |
-| STATUS\_FLAG\_MESSAGE | 用預設醒目提示顏色顯示消息。 |
-| STATUS\_FLAG\_WARNING | 用黃色背景顯示消息。 |
-| STATUS\_FLAG\_ERROR | 用紅色背景顯示消息。 |
-| STATUS\_FLAG\_ERASE\_SHORTLY | 顯示消息約一秒鐘後將其清除。 |
+| STATUS\_FLAG\_NONE | 用正常顏色顯示訊息。 |
+| STATUS\_FLAG\_MESSAGE | 用預設醒目提示顏色顯示訊息。 |
+| STATUS\_FLAG\_WARNING | 用黃色背景顯示訊息。 |
+| STATUS\_FLAG\_ERROR | 用紅色背景顯示訊息。 |
+| STATUS\_FLAG\_ERASE\_SHORTLY | 顯示訊息約一秒鐘後將其清除。 |
 
 ## 返回值
 

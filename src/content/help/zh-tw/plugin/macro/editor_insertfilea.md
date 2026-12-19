@@ -1,7 +1,7 @@
 # Editor\_InsertFileA
 
-在游標處插入指定檔案內容。檔案名用一個 ANSI 字串指定。您能直接用該內嵌函式或明確地發送
-[EE\_INSERT\_FILEA 消息](../message/ee_insert_filea)。
+在游標處插入指定檔案內容。檔案名用一個 ANSI 字串指定。您能直接用該內嵌函式或明確地傳送
+[EE\_INSERT\_FILEA 訊息](../message/ee_insert_filea)。
 
 ```cpp
 BOOL Editor_InsertFileA( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCSTR

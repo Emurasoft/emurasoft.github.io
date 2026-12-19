@@ -108,7 +108,7 @@ CTRL + SHIFT + 2, 空白
 
 ALT + CTRL + C
 
-**一個注冊符**  ®
+**一個註冊符**  ®
 
 ALT + CTRL + R
 

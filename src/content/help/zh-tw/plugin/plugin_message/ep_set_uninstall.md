@@ -1,6 +1,6 @@
 # EP\_SET\_UNINSTALL
 
-卸載外掛程式。
+解除安裝外掛程式。
 
 ```
 EP_SET_UNINSTALL
@@ -29,7 +29,7 @@ lParam = (LPARAM) (LPWSTR) pszUninstallParam;
 
 | 值 | 含義 |
 | --- | --- |
-| UNINSTALL\_FALSE | 不卸載。 |
+| UNINSTALL\_FALSE | 不解除安裝。 |
 | UNINSTALL\_SIMPLE\_DELETE | 只移除 DLL 外掛程式檔案。 |
 | UNINSTALL\_RUN\_COMMAND | 執行指定的命令。 |
 
@@ -37,7 +37,7 @@ TRUE (1) 與 UNINSTALL\_SIMPLE\_DELETE 意思相同，FALSE (0) 與 UNINSTALL\_F
 
 ## 備註
 
-如果返回值不是 UNINSTALL\_FALSE，EmEditor 會先發送 [EVENT\_CLOSE](../event/index) 事件並釋放外掛程式 DLL，然後再刪除 DLL 檔案或執行命令。
+如果返回值不是 UNINSTALL\_FALSE，EmEditor 會先傳送 [EVENT\_CLOSE](../event/index) 事件並釋放外掛程式 DLL，然後再刪除 DLL 檔案或執行命令。
 
 ## 版本
 

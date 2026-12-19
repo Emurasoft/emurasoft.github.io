@@ -1,4 +1,4 @@
-# SelectLine 方法 (Selection 對象)
+# SelectLine 方法 (Selection 物件)
 
 在游標處選擇一行。
 

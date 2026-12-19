@@ -1,6 +1,6 @@
 # EE\_GET\_COLUMN
 
-在 CSV 模式中檢索一欄文字。您能明確地發送這條消息或用 [Editor\_GetColumn](../macro/editor_getcolumn) 內嵌函式。
+在 CSV 模式中檢索一欄文字。您能明確地傳送這條訊息或用 [Editor\_GetColumn](../macro/editor_getcolumn) 內嵌函式。
 
 ```cpp
 EE_GET_COLUMN

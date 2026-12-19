@@ -1,6 +1,6 @@
 # EE\_GET\_CONFIGW
 
-檢索所選取的組態名稱為 Unicode 字串。您能明確地發送該消息或用 [Editor\_DocGetConfigW](../macro/editor_docgetconfigw) 內嵌函式或
+檢索所選取的組態名稱為 Unicode 字串。您能明確地傳送該訊息或用 [Editor\_DocGetConfigW](../macro/editor_docgetconfigw) 內嵌函式或
 [Editor\_GetConfigW](../macro/editor_getconfigw)
 內嵌函式。
 

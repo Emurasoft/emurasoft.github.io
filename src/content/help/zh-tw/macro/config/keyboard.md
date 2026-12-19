@@ -1,6 +1,6 @@
-# Keyboard 屬性 (Config 對象)
+# Keyboard 屬性 (Config 物件)
 
-檢索 [KeyboardProp 對象](../keyboard_prop/index)。
+檢索 [KeyboardProp 物件](../keyboard_prop/index)。
 
 ### \[JavaScript\]
 

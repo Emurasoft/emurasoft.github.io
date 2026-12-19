@@ -1,4 +1,4 @@
-# BookmarkCount 屬性 (Document 對象)
+# BookmarkCount 屬性 (Document 物件)
 
 檢索文件中的書籤數。
 

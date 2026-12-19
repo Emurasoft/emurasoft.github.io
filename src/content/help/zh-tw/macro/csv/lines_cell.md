@@ -1,4 +1,4 @@
-# LinesCell 屬性 (Csv 對象)
+# LinesCell 屬性 (Csv 物件)
 
 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **一個儲存格中的最大換行數** 文字方塊對應。該值必須在 1 到 10,000,000 之間。
 

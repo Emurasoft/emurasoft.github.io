@@ -1,4 +1,4 @@
-# Indent 方法 (Selection 對象)
+# Indent 方法 (Selection 物件)
 
 按指定的縮排等級數來縮排被選取的行。
 

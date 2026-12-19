@@ -1,6 +1,6 @@
 # CLIP\_INFO
 
-用於 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 消息。
+用於 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 訊息。
 
 ```cpp
 typedef struct _CLIP_INFO {
@@ -17,7 +17,7 @@ typedef struct _CLIP_INFO {
 
 `cbSize`
 
-以位元組為單位的資料結構大小。在發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 消息之前，把這個成員設為sizeof( CLIP\_INFO )。
+以位元組為單位的資料結構大小。在傳送 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 訊息之前，把這個成員設為sizeof( CLIP\_INFO )。
 
 `pszBuf`
 

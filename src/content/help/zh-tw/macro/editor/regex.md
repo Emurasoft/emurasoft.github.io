@@ -1,6 +1,6 @@
-# regex 屬性 (Editor 對象)
+# regex 屬性 (Editor 物件)
 
-檢索 [`Regex` 對象](../regex/index)。
+檢索 [`Regex` 物件](../regex/index)。
 
 ### \[JavaScript\]
 

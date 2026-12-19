@@ -1,4 +1,4 @@
-# MaxEditDistance 屬性 (FuzzyOptions 對象)
+# MaxEditDistance 屬性 (FuzzyOptions 物件)
 
 檢索或設定最大編輯距離。
 

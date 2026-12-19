@@ -1,4 +1,4 @@
-# DrawSeparatingLines 屬性 (PrintProp 對象)
+# DrawSeparatingLines 屬性 (PrintProp 物件)
 
 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **繪製分隔線** 核取方塊相對應。
 

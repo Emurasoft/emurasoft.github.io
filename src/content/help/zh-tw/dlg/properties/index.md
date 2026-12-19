@@ -1,6 +1,6 @@
 # 組態屬性
 
-這個對話方塊會出現當以下幾種情況發生: 當您在 [**定義組態** 對話方塊](../configurations/index) 中點擊 **「屬性」** 按鈕時， 當您選擇 [**目前的組態屬性** 命令](../../cmd/tools/customize) 時，或當您選擇 [**所有組態屬性** 命令](../../cmd/tools/all_prop) 時。下列頁面會顯示在該對話方塊上。
+這個對話方塊會出現當以下幾種情況發生: 當您在 [**定義組態** 對話方塊](../configurations/index) 中按一下 **「屬性」** 按鈕時， 當您選擇 [**目前的組態屬性** 命令](../../cmd/tools/customize) 時，或當您選擇 [**所有組態屬性** 命令](../../cmd/tools/all_prop) 時。下列頁面會顯示在該對話方塊上。
 
 ```{toctree}
 :maxdepth: 1
@@ -28,7 +28,7 @@ font/index
 reset/index
 ```
 
-下列對話方塊同樣能通過組態屬性對話方塊訪問。
+下列對話方塊同樣能透過組態屬性對話方塊存取。
 
 [\[Tab/縮排\] 對話方塊](general/indent/index) (在 [**一般** 頁面](general/index) 上選擇 **「Tab/縮排」** 按鈕)
 
@@ -38,6 +38,6 @@ reset/index
 
 [\[自訂字型\] 對話方塊](font/index) (在 [**顯示** 頁面](display/index) 上或 [**列印** 頁面](print/index) 上)選擇 **「字型」** 按鈕)
 
-[\[字元範圍\] 對話方塊](char_check/char_range/index)（選擇 **「添加」** 按鈕在 [**字元檢查** 頁面](char_check/index) 上）
+[\[字元範圍\] 對話方塊](char_check/char_range/index)（選擇 **「新增」** 按鈕在 [**字元檢查** 頁面](char_check/index) 上）
 
 [\[重設\] 對話方塊](reset/index) (選擇 **「重設」** 按鈕在對話方塊的每一頁上)

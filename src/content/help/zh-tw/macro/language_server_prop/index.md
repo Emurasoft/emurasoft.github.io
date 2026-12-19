@@ -1,4 +1,4 @@
-# LanguageServerProp 對象
+# LanguageServerProp 物件
 
 ## 屬性
 

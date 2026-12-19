@@ -1,7 +1,7 @@
 # Editor\_FindInFilesW
 
-在指定路徑的多個檔案中搜尋一個 Unicode 字串。被搜尋的檔案清單會顯示在目前的視窗內。如果目前的文件被修改，EmEditor 會顯示是否將更改儲存到目前的檔案的提示消息方塊。此內嵌函式已過時。較新的外掛程式應改用 [Editor\_FindInFiles](editor_findinfiles) 內嵌函式。您能直接用該內嵌函式或明確地發送
-[EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) 消息。
+在指定路徑的多個檔案中搜尋一個 Unicode 字串。被搜尋的檔案清單會顯示在目前的視窗內。如果目前的文件被修改，EmEditor 會顯示是否將更改儲存到目前的檔案的提示訊息方塊。此內嵌函式已過時。較新的外掛程式應改用 [Editor\_FindInFiles](editor_findinfiles) 內嵌函式。您能直接用該內嵌函式或明確地傳送
+[EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) 訊息。
 
 ```cpp
 BOOL Editor_FindInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );

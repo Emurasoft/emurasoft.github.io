@@ -1,4 +1,4 @@
-# FileSaveProp 對象
+# FileSaveProp 物件
 
 ## 屬性
 

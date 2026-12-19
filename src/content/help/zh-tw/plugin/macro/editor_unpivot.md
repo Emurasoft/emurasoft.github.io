@@ -1,6 +1,6 @@
 # Editor\_Unpivot
 
-透過壓平合併 CSV 資料將欄轉換為列。您能直接用該內嵌函式或明確地發送 [EE\_UNPIVOT](../message/ee_unpivot) 消息。
+透過壓平合併 CSV 資料將欄轉換為列。您能直接用該內嵌函式或明確地傳送 [EE\_UNPIVOT](../message/ee_unpivot) 訊息。
 
 ```cpp
 HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );

@@ -1,6 +1,6 @@
-# Parent 屬性 (Window 對象)
+# Parent 屬性 (Window 物件)
 
-返回父視窗對象。
+返回父視窗物件。
 
 ### \[JavaScript\]
 

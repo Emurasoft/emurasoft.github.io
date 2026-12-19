@@ -1,6 +1,6 @@
-# OutputBar 屬性 (Window 對象)
+# OutputBar 屬性 (Window 物件)
 
-返回 [OutputBar 對象](../output_bar/index)。
+返回 [OutputBar 物件](../output_bar/index)。
 
 ### \[JavaScript\]
 

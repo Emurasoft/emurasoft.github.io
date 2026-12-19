@@ -1,6 +1,6 @@
 # EE\_LOAD\_FILEW
 
-把一個指定檔案載入到 EmEditor 中。檔案名稱由一個 Unicode 字串指定。您能明確地發送該消息或用
+把一個指定檔案載入到 EmEditor 中。檔案名稱由一個 Unicode 字串指定。您能明確地傳送該訊息或用
 [Editor\_LoadFileW](../macro/editor_loadfilew) 內嵌函式。
 
 ```cpp

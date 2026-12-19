@@ -1,6 +1,6 @@
 # EE\_GET\_ATTR
 
-在指定位置檢索組態與屬性。您能明確地發送該消息或用 [Editor\_GetAttr](../macro/editor_getattr) 內嵌函式。
+在指定位置檢索組態與屬性。您能明確地傳送該訊息或用 [Editor\_GetAttr](../macro/editor_getattr) 內嵌函式。
 
 ```cpp
 EE_GET_ATTR

@@ -1,4 +1,4 @@
-# ShowTip 方法 (Window 對象)
+# ShowTip 方法 (Window 物件)
 
 顯示工具提示。
 

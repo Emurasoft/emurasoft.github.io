@@ -1,6 +1,6 @@
 # Editor\_DoIdle
 
-重新整理工具列，視窗標題，標籤頁及其他。您能直接用該內嵌函式或明確地發送 [EE\_DO\_IDLE](../message/ee_do_idle) 消息。
+重新整理工具列，視窗標題，標籤頁及其他。您能直接用該內嵌函式或明確地傳送 [EE\_DO\_IDLE](../message/ee_do_idle) 訊息。
 
 ```cpp
 void Editor_DoIdle( HWND hwnd, BOOL bResetTab );

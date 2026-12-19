@@ -1,6 +1,6 @@
 # EE\_GET\_PAGE\_SIZE
 
-檢索頁面大小。您能明確地發送該消息或用
+檢索頁面大小。您能明確地傳送該訊息或用
 [Editor\_GetPageSize](../macro/editor_getpagesize)
 內嵌函式。
 

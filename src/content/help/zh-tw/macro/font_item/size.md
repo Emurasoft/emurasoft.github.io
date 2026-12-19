@@ -1,4 +1,4 @@
-# Size 屬性 (FontItem 對象)
+# Size 屬性 (FontItem 物件)
 
 用點數(pt)指定字型大小。
 

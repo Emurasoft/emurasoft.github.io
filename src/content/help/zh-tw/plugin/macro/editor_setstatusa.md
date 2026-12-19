@@ -1,6 +1,6 @@
 # Editor\_SetStatusA
 
-在狀態列上顯示一條 ANSI 消息。您能直接用該內嵌函式或明確地發送 [EE\_SET\_STATUSA](../message/ee_set_statusa) 消息。
+在狀態列上顯示一條 ANSI 訊息。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_STATUSA](../message/ee_set_statusa) 訊息。
 
 ```cpp
 void Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
@@ -14,7 +14,7 @@ void Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 
 `szStatus`
 
-指定要顯示在狀態列上的消息文字。
+指定要顯示在狀態列上的訊息文字。
 
 ## 返回值
 

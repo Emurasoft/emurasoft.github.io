@@ -1,4 +1,4 @@
-# InsertColumn 方法 (Document 對象)
+# InsertColumn 方法 (Document 物件)
 
 在 CSV 模式下插入文字欄。
 
@@ -36,7 +36,7 @@ document.InsertColumn iColumn, strInsert, strDelimiter, flags, yTop, yLines
 | --- | --- |
 | eeAutoQuote | 檢查字串是否包含分隔符、換行符號或引號，必要時對這些字元進行逸出並加上引號。 |
 | eeDontQuote | 不做上述過程。 |
-| eeAlwaysQuote | 總是添加引號。 |
+| eeAlwaysQuote | 總是新增引號。 |
 
 `yTop`
 

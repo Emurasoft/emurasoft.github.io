@@ -1,6 +1,6 @@
 # EE\_SHOW\_OUTLINE
 
-顯示或隱藏大綱。您能明確地發送該消息或用 [Editor\_ShowOutline](../macro/editor_showoutline) 內嵌函式。
+顯示或隱藏大綱。您能明確地傳送該訊息或用 [Editor\_ShowOutline](../macro/editor_showoutline) 內嵌函式。
 
 ```cpp
 EE_SHOW_OUTLINE

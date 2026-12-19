@@ -1,6 +1,6 @@
 # SORT\_INFO
 
-用於 [EE\_SORT](../message/ee_sort) 消息。
+用於 [EE\_SORT](../message/ee_sort) 訊息。
 
 ```cpp
 typedef struct _SORT_INFO {
@@ -32,7 +32,7 @@ typedef struct _SORT_INFO {
 | NORM\_IGNOREWIDTH | 忽略半形和全形字元之間的差別。 |
 | SORT\_ASCEND | 按升序排序。如果未指定此旗標，則按降序排序。 |
 | SORT\_BINARY\_COMPARISON | 用快速二進位比較來排序。將忽略地區設定資訊。 |
-| SORT\_COLUMNS | 對欄進行排序。如果未指定，則消息對行進行排序。 |
+| SORT\_COLUMNS | 對欄進行排序。如果未指定，則訊息對行進行排序。 |
 | SORT\_DATE | 對日期和時間進行排序。 |
 | SORT\_DELETE\_DUPLICATE | 如果還指定了 SORT\_COLUMNS，則刪除指定行中具有相同儲存格的欄。 |
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也會作為序號被排序。 |
@@ -65,7 +65,7 @@ typedef struct _SORT_INFO {
 
 `bModified`
 
-如果在處理消息時修改文件，則此欄位將設定為 TRUE，否則將設定為 FALSE。
+如果在處理訊息時修改文件，則此欄位將設定為 TRUE，否則將設定為 FALSE。
 
 `nNumOfColumns`
 

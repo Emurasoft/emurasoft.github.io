@@ -1,4 +1,4 @@
-# DisplayProp 對象
+# DisplayProp 物件
 
 ## 屬性
 

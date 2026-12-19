@@ -1,4 +1,4 @@
-# ReadOnly 屬性 (Document 對象)
+# ReadOnly 屬性 (Document 物件)
 
 檢索或設定文件是否為唯讀。
 

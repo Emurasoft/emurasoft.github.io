@@ -1,4 +1,4 @@
-# HighlightMatchingBrackets 屬性 (HighlightProp 對象)
+# HighlightMatchingBrackets 屬性 (HighlightProp 物件)
 
 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **醒目提示配對括弧** 核取方塊相對應。
 

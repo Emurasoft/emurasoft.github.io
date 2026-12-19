@@ -1,6 +1,6 @@
 # Editor\_SplitColumn
 
-分割目前的 CSV 文件的指定欄。您能直接用該內嵌函式或明確地發送 [EE\_SPLIT\_COLUMN](../message/ee_split_column) 消息。
+分割目前的 CSV 文件的指定欄。您能直接用該內嵌函式或明確地傳送 [EE\_SPLIT\_COLUMN](../message/ee_split_column) 訊息。
 
 ```cpp
 HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, int nNumOfColumns, int nLimit, LPCWSTR pszSeparator, LPCWSTR pszLocale );

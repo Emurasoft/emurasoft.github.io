@@ -8,7 +8,7 @@
 
 顯示 [**自訂** 對話方塊](../../dlg/customize/index)中的 [**工具列選項** 頁面](../../dlg/customize/toolbar_options/index)，讓您能自訂工具列選項。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: 無
 - [所有命令](all_commands): **工具** \> **自訂** \> **工具列選項**

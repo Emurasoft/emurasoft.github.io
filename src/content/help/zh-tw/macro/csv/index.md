@@ -1,4 +1,4 @@
-# Csv 對象
+# Csv 物件
 
 ## 屬性
 
@@ -6,7 +6,7 @@
 | --- | --- |
 | [`AllowDelimiter`](allow_delimiter) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **允許分隔符號在引號內** 核取方塊對應。 |
 | [`AllowNL`](allow_nl) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **允許換行字元在引號內** 核取方塊對應。 |
-| [`Delimiter`](delimiter) | 檢索或設定目前的 Csv 對象的分隔符號。 |
+| [`Delimiter`](delimiter) | 檢索或設定目前的 Csv 物件的分隔符號。 |
 | [`EnableTitle`](enable_title) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **工具列按鈕標題** 核取方塊對應。 |
 | [`Escape`](escape) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **使用逸出字元** 核取方塊對應。 |
 | [`FirstDetectLine`](first_detect_line) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **要偵測的第一行** 文字方塊對應。 |
@@ -14,14 +14,14 @@
 | [`LinesCell`](lines_cell) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **一個儲存格中的最大換行數** 文字方塊對應。 |
 | [`MaxDetectLines`](max_detect_lines) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **要偵測的最大行數** 文字方塊對應。 |
 | [`MinDetectDelimiter`](min_detect_delimiter) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **要偵測的最少分隔符號數** 文字方塊對應。 |
-| [`Name`](name) | 檢索或設定目前的 Csv 對象的名稱。 |
-| [`QuotationMark`](quotation_mark) | 檢索或設定目前的 Csv 對象的引號標記。 |
+| [`Name`](name) | 檢索或設定目前的 Csv 物件的名稱。 |
+| [`QuotationMark`](quotation_mark) | 檢索或設定目前的 Csv 物件的引號標記。 |
 | [`RowHeading`](row_heading) | 與在自訂對話方塊中 [**CSV 格式** 頁面](../../dlg/customize/csv/index) 上的 **列標題** 文字方塊對應。 |
 | [`Title`](title) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **工具列按鈕標題** 文字方塊對應。 |
 
 ## 備註
 
-只有將 `Csv` 對象所屬的集合分配給 Editor 對象的 [`CsvList` 屬性](../editor/csv_list) 時 (例如 `editor.CsvList = csvs;`)，對其屬性所做的變更才會被儲存。
+只有將 `Csv` 物件所屬的集合分配給 Editor 物件的 [`CsvList` 屬性](../editor/csv_list) 時 (例如 `editor.CsvList = csvs;`)，對其屬性所做的變更才會被儲存。
 
 ## 版本
 

@@ -1,6 +1,6 @@
 # EE\_UPDATE\_TOOLBAR
 
-更新工具列中按鈕的狀態。您能明確地發送該消息或用 [Editor\_UpdateToolbar](../macro/editor_updatetoolbar) 內嵌函式。
+更新工具列中按鈕的狀態。您能明確地傳送該訊息或用 [Editor\_UpdateToolbar](../macro/editor_updatetoolbar) 內嵌函式。
 
 ```cpp
 EE_UPDATE_TOOLBAR

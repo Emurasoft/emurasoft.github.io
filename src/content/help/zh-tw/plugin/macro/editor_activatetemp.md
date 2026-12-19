@@ -1,6 +1,6 @@
 # Editor\_ActivateTemp
 
-將已存在的臨時文字設為使用中。您能直接用該內嵌函式或明確地發送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息。
+將已存在的臨時文字設為使用中。您能直接用該內嵌函式或明確地傳送 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 訊息。
 
 ```cpp
 UINT Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCaret = NULL );

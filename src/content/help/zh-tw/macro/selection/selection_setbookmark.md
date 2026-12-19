@@ -1,4 +1,4 @@
-# SetBookmark 方法 (Selection 對象)
+# SetBookmark 方法 (Selection 物件)
 
 在游標位置處設一個書籤。
 

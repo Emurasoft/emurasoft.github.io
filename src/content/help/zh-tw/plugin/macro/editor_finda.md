@@ -1,7 +1,7 @@
 # Editor\_FindA
 
-搜尋一個 ANSI 字串。此內嵌函式已過時。較新的外掛程式應改用 Editor\_FindReplace 內嵌函式。您能直接用該內嵌函式或明確地發送
-[EE\_FINDA](../message/ee_finda) 消息。
+搜尋一個 ANSI 字串。此內嵌函式已過時。較新的外掛程式應改用 Editor\_FindReplace 內嵌函式。您能直接用該內嵌函式或明確地傳送
+[EE\_FINDA](../message/ee_finda) 訊息。
 
 ```cpp
 BOOL Editor_FindA( HWND hwnd, UINT nFlags, LPCSTR szFind );

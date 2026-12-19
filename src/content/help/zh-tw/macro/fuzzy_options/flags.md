@@ -1,4 +1,4 @@
-# Flags 屬性 (FuzzyOptions 對象)
+# Flags 屬性 (FuzzyOptions 物件)
 
 設定或檢索旗標。
 

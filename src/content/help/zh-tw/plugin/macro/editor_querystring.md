@@ -1,6 +1,6 @@
 # Editor\_QueryString
 
-查詢與指定的命令相關聯的字串。您能直接用該內嵌函式或明確地發送 [EE\_QUERY\_STRING](../message/ee_query_string) 消息。
+查詢與指定的命令相關聯的字串。您能直接用該內嵌函式或明確地傳送 [EE\_QUERY\_STRING](../message/ee_query_string) 訊息。
 
 ```cpp
 BOOL Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = FALSE );

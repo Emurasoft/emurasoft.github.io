@@ -1,4 +1,4 @@
-# DiscardUndo 屬性 (Window 對象)
+# DiscardUndo 屬性 (Window 物件)
 
 返回或設定 EmEditor 是否捨棄復原資訊以提高取代、插入或刪除的速度。
 
@@ -18,7 +18,7 @@ DiscardUndo = b
 
 ## 備註
 
-巨集結束時，此屬性會重設為 false。如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
+巨集結束時，此屬性會重設為 false。如果 Window 物件不是 EmEditor 視窗，會發生錯誤。
 
 ## 版本
 

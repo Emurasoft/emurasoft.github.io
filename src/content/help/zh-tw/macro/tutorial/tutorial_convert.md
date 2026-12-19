@@ -1,6 +1,6 @@
-# 在選取範圍內轉換字元 (教程)
+# 在選取範圍內轉換字元 (教學)
 
-要在選取範圍內轉換字元，添加第七行到我們所示範的巨集中:
+要在選取範圍內轉換字元，新增第七行到我們所示範的巨集中:
 
 ### \[JavaScript\]
 
@@ -26,7 +26,7 @@ document.selection.CharRight True, 9
 document.selection.ChangeCase eeCaseUpperCase
 ```
 
-儲存該巨集并在一個新的 EmEditor 視窗中執行它。注意，所選取的文字的字元已被轉換為大寫:
+儲存該巨集並在一個新的 EmEditor 視窗中執行它。注意，所選取的文字的字元已被轉換為大寫:
 TEXT EDITor.
 [ChangeCase 方法](../selection/selection_changecase) 接受一個參數，這個參數指定
 字元是要被轉換為大寫還是小寫。

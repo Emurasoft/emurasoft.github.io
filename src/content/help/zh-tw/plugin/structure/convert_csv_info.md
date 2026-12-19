@@ -1,6 +1,6 @@
 # CONVERT\_CSV\_INFO
 
-用於 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 消息。
+用於 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 訊息。
 
 ```cpp
 typedef struct _CONVERT_CSV_INFO {

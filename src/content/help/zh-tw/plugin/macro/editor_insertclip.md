@@ -1,7 +1,7 @@
 # Editor\_InsertClip
 
-在剪貼簿記錄上的指定位置處插入文字。您能直接用該內嵌函式或明確地發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
-消息。
+在剪貼簿記錄上的指定位置處插入文字。您能直接用該內嵌函式或明確地傳送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
+訊息。
 
 ```cpp
 UINT Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
@@ -33,7 +33,7 @@ UINT Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 ## 返回值
 
-返回值是剪貼簿記錄上的新文字被插入的位置處。如果消息失敗，返回值是 -1。
+返回值是剪貼簿記錄上的新文字被插入的位置處。如果訊息失敗，返回值是 -1。
 
 ## 支援版本
 

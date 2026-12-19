@@ -17,7 +17,7 @@ typedef struct _ATTR_INFO {
 
 `cbSize`
 
-\[In\] 以位元組為單位的資料結構大小。在發送 [EE\_GET\_ATTR](../message/ee_get_attr) 消息之前，把這個成員設為sizeof ( ATTR\_INFO )。
+\[In\] 以位元組為單位的資料結構大小。在傳送 [EE\_GET\_ATTR](../message/ee_get_attr) 訊息之前，把這個成員設為sizeof ( ATTR\_INFO )。
 
 `ptLogical`
 

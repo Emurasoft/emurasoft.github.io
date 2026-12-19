@@ -1,4 +1,4 @@
-# UnicodeSignature 屬性 (FileNewProp 對象)
+# UnicodeSignature 屬性 (FileNewProp 物件)
 
 與 [**新增檔案詳細資料** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **加上 Unicode 簽名(BOM)** 核取方塊相對應。
 

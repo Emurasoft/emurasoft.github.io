@@ -1,4 +1,4 @@
-# GetBottomPointY 方法 (Selection 對象)
+# GetBottomPointY 方法 (Selection 物件)
 
 返回選定內容底部的行號。
 

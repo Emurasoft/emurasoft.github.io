@@ -1,4 +1,4 @@
-# ExecuteMacro 方法 (Editor 對象)
+# ExecuteMacro 方法 (Editor 物件)
 
 執行一個指定的巨集。
 

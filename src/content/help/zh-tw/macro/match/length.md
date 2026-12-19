@@ -1,4 +1,4 @@
-# Length 屬性 (Match 對象)
+# Length 屬性 (Match 物件)
 
 一個包含符合字串總長度的唯讀值。
 

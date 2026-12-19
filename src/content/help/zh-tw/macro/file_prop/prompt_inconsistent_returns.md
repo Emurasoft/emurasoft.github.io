@@ -1,4 +1,4 @@
-# PromptInconsistentReturns 屬性 (FileProp 對象)
+# PromptInconsistentReturns 屬性 (FileProp 物件)
 
 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **換行字元不一致時進行提示** 核取方塊相對應。
 

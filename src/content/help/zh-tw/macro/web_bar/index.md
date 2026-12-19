@@ -1,4 +1,4 @@
-# WebBar 對象
+# WebBar 物件
 
 ## 屬性
 

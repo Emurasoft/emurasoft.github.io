@@ -16,7 +16,7 @@ lParam = (LPARAM) (GET_COLOR_INFO*) pGetColorInfo;
 
 ## 返回值
 
-返回值是 TRUE 如果通過的話，或 FALSE 如果未通過的話。
+返回值是 TRUE 如果透過的話，或 FALSE 如果未透過的話。
 
 ## 支援版本
 

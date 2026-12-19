@@ -10,7 +10,7 @@
 
 如果在屬性對話方塊中的 [**一般** 頁面](../../dlg/properties/general/index) 上的 **貼為系統預設編碼** 核取方塊被勾選，這個命令會用 [**系統預設編碼**](../../glossary/systemdefaultencoding)，否則會用 Unicode。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: 無
 - [全部命令](../tools/all_commands): **編輯** \> **貼上** \> **貼為引文並包含換行字元**

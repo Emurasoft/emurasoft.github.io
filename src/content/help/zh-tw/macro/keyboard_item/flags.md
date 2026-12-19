@@ -1,6 +1,6 @@
-# Flags 屬性 (KeyboardItem 對象)
+# Flags 屬性 (KeyboardItem 物件)
 
-指定對象的旗標。
+指定物件的旗標。
 
 ### \[JavaScript\]
 
@@ -24,7 +24,7 @@ item.Flags = n
 
 |     |     |
 | --- | --- |
-| eeVirtualKey | 指定對象的 Key 成員是一個虛擬鍵代碼。如果這個旗標沒有指定，那麼對象的 Key 成員被假定為指定一個字元代碼。 |
+| eeVirtualKey | 指定物件的 Key 成員是一個虛擬鍵代碼。如果這個旗標沒有指定，那麼物件的 Key 成員被假定為指定一個字元代碼。 |
 | eeShift | 指定按下快速鍵時必須同時按下 SHIFT 鍵。 |
 | eeCtrl | 指定按下快速鍵時必須同時按下 CTRL 鍵。 |
 | eeAlt | 指定按下快速鍵時必須同時按下 ALT 鍵。 |

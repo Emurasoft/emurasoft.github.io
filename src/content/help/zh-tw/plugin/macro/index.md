@@ -110,10 +110,10 @@
 | [Editor\_OutputDir](editor_outputdir) | 為輸出列設定目前的目錄。 |
 | [Editor\_OutputProcess](editor_outputprocess) | 執行一個程式並將其輸出重新導向到輸出列。 |
 | [Editor\_OutputString](editor_outputstring) | 追加一個字串到輸出列中。 |
-| [Editor\_OverwriteA](editor_overwritea) | 通過在目前的游標位置處覆寫已存在的字串插入一個 ANSI 字串。 |
-| [Editor\_OverwriteW](editor_overwritew) | 通過在目前的游標位置處覆寫已存在的字串插入一個 Unicode 字串。 |
+| [Editor\_OverwriteA](editor_overwritea) | 透過在目前的游標位置處覆寫已存在的字串插入一個 ANSI 字串。 |
+| [Editor\_OverwriteW](editor_overwritew) | 透過在目前的游標位置處覆寫已存在的字串插入一個 Unicode 字串。 |
 | [Editor\_PivotTable](editor_pivottable) | 在 CSV 文件中建立樞紐分析表。 |
-| [Editor\_QueryStatus](editor_querystatus) | 查詢命令的狀態，無論命令是否被啟用，也不管命令是否處於被選中的狀態。 |
+| [Editor\_QueryStatus](editor_querystatus) | 查詢命令的狀態，無論命令是否被啟用，也不管命令是否處於被選取的狀態。 |
 | [Editor\_QueryString](editor_querystring) | 查詢與指定的命令相關聯的字串。 |
 | [Editor\_QueryStringEx](editor_querystringex) | 查詢與指定的命令相關聯的字串。此內嵌函式支援超過 MAX\_PATH 的長檔案路徑。 |
 | [Editor\_RearrangeColumns](editor_rearrangecolumns) | 重排 CSV 欄。 |
@@ -151,8 +151,8 @@
 | [Editor\_SetSelType](editor_setseltype) | 設定選區狀態的類型。 |
 | [Editor\_SetSelTypeEx](editor_setseltypeex) | 設定選區狀態的類型。 |
 | [Editor\_SetSelView](editor_setselview) | 變更選區的開始和結束位置。 |
-| [Editor\_SetStatusA](editor_setstatusa) | 在狀態列上顯示一條 ANSI 消息。 |
-| [Editor\_SetStatusW](editor_setstatusw) | 在狀態列上顯示一條 Unicode 消息。 |
+| [Editor\_SetStatusA](editor_setstatusa) | 在狀態列上顯示一條 ANSI 訊息。 |
+| [Editor\_SetStatusW](editor_setstatusw) | 在狀態列上顯示一條 Unicode 訊息。 |
 | [Editor\_ShowOutline](editor_showoutline) | 顯示或隱藏大綱。 |
 | [Editor\_ShowTip](editor_showtip) | 顯示或隱藏工具提示。 |
 | [Editor\_Sort](editor_sort) | 排序文件。 |

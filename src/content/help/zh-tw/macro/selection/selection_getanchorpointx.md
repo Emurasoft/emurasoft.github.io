@@ -1,4 +1,4 @@
-# GetAnchorPointX 方法 (Selection 對象)
+# GetAnchorPointX 方法 (Selection 物件)
 
 返回選定內容原點的欄號。
 

@@ -1,7 +1,7 @@
 # SPLIT\_COLUMN\_INFO
 
 用於
-[EE\_SPLIT\_COLUMN](../message/ee_split_column) 消息。
+[EE\_SPLIT\_COLUMN](../message/ee_split_column) 訊息。
 
 ```cpp
 typedef struct _SPLIT_COLUMN_INFO {

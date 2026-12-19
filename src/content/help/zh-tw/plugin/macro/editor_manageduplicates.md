@@ -1,6 +1,6 @@
 # Editor\_ManageDuplicates
 
-刪除或把重複行設為書籤。您能用這個內嵌函式或明確地發送 [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) 消息。
+刪除或把重複行設為書籤。您能用這個內嵌函式或明確地傳送 [EE\_MANAGE\_DUPLICATES](../message/ee_manage_duplicates) 訊息。
 
 ```cpp
 HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int* anColumns, INT_PTR* pnFound, int nNumOfColumnsToCombine = 0, int* anColumnsToCombine = NULL, LPCWSTR pszInsert = NULL, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );

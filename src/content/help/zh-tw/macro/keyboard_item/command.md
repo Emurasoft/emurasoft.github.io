@@ -1,4 +1,4 @@
-# Command 屬性 (KeyboardItem 對象)
+# Command 屬性 (KeyboardItem 物件)
 
 指定命令 ID。
 

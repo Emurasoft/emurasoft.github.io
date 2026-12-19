@@ -1,6 +1,6 @@
-# shell 屬性 (Window 對象)
+# shell 屬性 (Window 物件)
 
-返回 [`Shell` 對象](../shell/index)。
+返回 [`Shell` 物件](../shell/index)。
 
 ### \[JavaScript\]
 

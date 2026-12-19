@@ -1,6 +1,6 @@
 # 功能
 
-EmEditor Professional 讓您能用 JavaScript 或 VBScript 創建功能豐富的巨集。巨集的功能包括:
+EmEditor Professional 讓您能用 JavaScript 或 VBScript 建立功能豐富的巨集。巨集的功能包括:
 
 ```{toctree}
 :maxdepth: 1

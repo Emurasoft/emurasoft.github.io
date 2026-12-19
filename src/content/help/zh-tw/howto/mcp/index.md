@@ -25,16 +25,16 @@ EmEditor MCP 伺服器（MCP 伺服器名稱 `emeditor`）讓 Claude 等 AI 應�
 [與 AI 聊天](../plugin/plugin_chat_with_ai) 內建了 EmEditor 和 EmEditor 說明頁面 MCP 連接器。只需啟用這些連接器即可開始使用。**EmEditor** 連接器是操作編輯器的本機伺服器，**EmEditor 說明頁面** 連接器提供說明頁面。
 
 1. 在 EmEditor 中開啟與 AI 聊天。如果未安裝與 AI 聊天，請參閱[這些說明](../plugin/plugin_chat_with_ai)。
-2. 在與 AI 聊天中，點擊側邊欄頂部的 **⚙️** 按鈕，然後選擇**設定**。前往 **MCP 連接器**頁面。
+2. 在與 AI 聊天中，按一下側邊欄頂部的 **⚙️** 按鈕，然後選擇**設定**。前往 **MCP 連接器**頁面。
 3. 啟用 **EmEditor** 和 **EmEditor 說明頁面**。這些連接器將在新的聊天中可用。
 
 ### Claude
 
 1. 開啟 Claude，然後前往**外掛程式**。
-2. 點擊**新增** > **新增市集**，然後選擇**從儲存庫新增**。
-3. 輸入 `Emurasoft/claude-plugin`。可選擇**自動同步**。點擊**同步**。
-4. 返回**外掛程式**清單。點擊 **EmEditor**，然後點擊**新增**。這會安裝 EmEditor MCP 伺服器。
-5. 點擊 **EmEditor 說明頁面**，然後點擊**完成設定**。在 **help** 連接器上點擊**新增**。使用預設連接器設定進行確認。在 **help** 連接器上點擊**連線**，然後點擊**完成**。
+2. 按一下**新增** > **新增市集**，然後選擇**從儲存庫新增**。
+3. 輸入 `Emurasoft/claude-plugin`。可選擇**自動同步**。按一下**同步**。
+4. 返回**外掛程式**清單。按一下 **EmEditor**，然後按一下**新增**。這會安裝 EmEditor MCP 伺服器。
+5. 按一下 **EmEditor 說明頁面**，然後按一下**完成設定**。在 **help** 連接器上按一下**新增**。使用預設連接器設定進行確認。在 **help** 連接器上按一下**連線**，然後按一下**完成**。
 
 下次使用相同帳戶登入並啟動工作階段時，這些外掛程式會以 `emeditor-mcp@synced` 和 `emeditor-help-pages@synced` 的形式載入到 Claude Code 中。
 
@@ -64,9 +64,9 @@ EmEditor MCP 伺服器需要在 EmEditor 中開啟 **啟用 MCP 伺服器**。�
 ChatGPT 桌面應用程式可以啟動本機 EmEditor MCP 伺服器。網頁版 ChatGPT 只能使用 EmEditor 說明頁面 MCP，無法使用 EmEditor MCP。
 
 1. 開啟 ChatGPT 桌面應用程式，前往**編輯** > **設定** > **外掛程式**。
-2. 點擊**新增** > **新增 MCP 伺服器**。將**名稱**設為 `EmEditor`，選擇 **STDIO**，並將**命令**設為 `emeditor-mcp`（如果 EmEditor 資料夾不在 PATH 中，則設為 `emeditor-mcp.exe` 的完整路徑）。點擊**儲存**。
-3. 再次點擊**新增伺服器**。將**名稱**設為 `EmEditor Help Pages`，選擇 **Streamable HTTP**，並將 **URL** 設為 `https://help.emeditor.com/mcp`。點擊**儲存**。
-4. 點擊**重新啟動**。
+2. 按一下**新增** > **新增 MCP 伺服器**。將**名稱**設為 `EmEditor`，選擇 **STDIO**，並將**命令**設為 `emeditor-mcp`（如果 EmEditor 資料夾不在 PATH 中，則設為 `emeditor-mcp.exe` 的完整路徑）。按一下**儲存**。
+3. 再次按一下**新增伺服器**。將**名稱**設為 `EmEditor Help Pages`，選擇 **Streamable HTTP**，並將 **URL** 設為 `https://help.emeditor.com/mcp`。按一下**儲存**。
+4. 按一下**重新啟動**。
 5. 在輸入框中輸入 `/mcp`，檢查 EmEditor 和 EmEditor Help Pages 伺服器是否已連線。
 
 ### 其他應用程式

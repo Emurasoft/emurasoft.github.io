@@ -1,4 +1,4 @@
-# HighlightFind 屬性 (Document 對象)
+# HighlightFind 屬性 (Document 物件)
 
 決定是否要醒目提示搜尋字串。
 

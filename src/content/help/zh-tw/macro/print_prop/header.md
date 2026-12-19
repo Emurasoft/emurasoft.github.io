@@ -1,4 +1,4 @@
-# Header 屬性 (PrintProp 對象)
+# Header 屬性 (PrintProp 物件)
 
 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **頁首** 文字方塊相對應。
 

@@ -1,7 +1,7 @@
 # Editor\_GetLineW
 
-檢索指定行的 Unicode 文字。您能直接用該內嵌函式或明確地發送
-[EE\_GET\_LINEW](../message/ee_get_linew) 消息。
+檢索指定行的 Unicode 文字。您能直接用該內嵌函式或明確地傳送
+[EE\_GET\_LINEW](../message/ee_get_linew) 訊息。
 
 ```cpp
 UINT_PTR Editor_GetLineW( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPWSTR szString );
@@ -44,8 +44,8 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 
 | 值 | 含義 |
 | --- | --- |
-| FLAG\_LOGICAL | 通過邏輯座標 `yLine` 指定 `yLine` 欄位。 |
-| FLAG\_WITH\_CRLF | 在文字中添加返回碼。 |
+| FLAG\_LOGICAL | 透過邏輯座標 `yLine` 指定 `yLine` 欄位。 |
+| FLAG\_WITH\_CRLF | 在文字中新增返回碼。 |
 
 該參數的高字會被忽略。目標文件由 `hDoc` 參數指定。
 

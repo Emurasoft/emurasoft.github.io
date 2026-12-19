@@ -1,4 +1,4 @@
-# GetLines 方法 (Document 對象)
+# GetLines 方法 (Document 物件)
 
 檢索文件中的行數。
 

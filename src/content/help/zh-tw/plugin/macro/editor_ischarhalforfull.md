@@ -1,7 +1,7 @@
 # Editor\_IsCharHalfOrFull
 
-決定以（1）UTF-16字元值或（2）純量值表示的指定字元是半形還是全形字元。（3）它也可以計算指定字串的總寬度。您能直接用該內嵌函式或明確地發送
-[EE\_IS\_CHAR\_HALF\_OR\_FULL](../message/ee_is_char_half_or_full) 消息。
+決定以（1）UTF-16字元值或（2）純量值表示的指定字元是半形還是全形字元。（3）它也可以計算指定字串的總寬度。您能直接用該內嵌函式或明確地傳送
+[EE\_IS\_CHAR\_HALF\_OR\_FULL](../message/ee_is_char_half_or_full) 訊息。
 
 ```cpp
 (1) int Editor_IsCharHalfOrFull( HWND hwnd, WCHAR ch );

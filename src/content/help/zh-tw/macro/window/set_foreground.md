@@ -1,4 +1,4 @@
-# SetForeground 方法 (Window 對象)
+# SetForeground 方法 (Window 物件)
 
 將視窗置前。
 

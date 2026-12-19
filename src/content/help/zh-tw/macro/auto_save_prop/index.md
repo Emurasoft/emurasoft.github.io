@@ -1,4 +1,4 @@
-# AutoSaveProp 對象
+# AutoSaveProp 物件
 
 ## 屬性
 

@@ -1,4 +1,4 @@
-# write 方法 (OutputBar 對象)
+# write 方法 (OutputBar 物件)
 
 附加一個字串到輸出列上。
 

@@ -1,6 +1,6 @@
 # EE\_DEV\_TO\_VIEW
 
-轉換指定位置的裝置 (用戶端) 坐標來顯示坐標。您能明確地發送該消息或用
+轉換指定位置的裝置 (用戶端) 坐標來顯示坐標。您能明確地傳送該訊息或用
 [Editor\_DevToView](../macro/editor_devtoview) 內嵌函式。
 
 ```cpp

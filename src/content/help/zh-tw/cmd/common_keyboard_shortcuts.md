@@ -38,7 +38,7 @@
 刪除右側單字|Ctrl+Delete
 刪除左側單字|Ctrl+Backspace
 
-## 搜索
+## 搜尋
 
 - [尋找和取代](https://zh-tw.emeditor.com/text-editor-features/coding/find-replace/)
 
@@ -50,7 +50,7 @@
 尋找上一個|Shift+F3
 尋找下一個字|Ctrl+F3
 尋找上一個字|Ctrl+Shift+F3
-添加下一個符合結果|Ctrl+R
+新增下一個符合結果|Ctrl+R
 選取所有符合結果|Ctrl+Shift+A
 取消尋找醒目提示|Alt+F3
 

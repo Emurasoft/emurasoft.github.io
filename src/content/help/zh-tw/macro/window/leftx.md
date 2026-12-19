@@ -1,4 +1,4 @@
-# LeftX 屬性 (Window 對象)
+# LeftX 屬性 (Window 物件)
 
 以像素為單位返回或設定指定視窗的水平位置。
 

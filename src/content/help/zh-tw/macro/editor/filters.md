@@ -1,4 +1,4 @@
-# filters 屬性 (Editor 對象)
+# filters 屬性 (Editor 物件)
 
 檢索 [Filters 集合](../filters/index)。
 

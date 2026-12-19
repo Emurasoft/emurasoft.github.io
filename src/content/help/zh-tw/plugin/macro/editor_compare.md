@@ -1,6 +1,6 @@
 # Editor\_Compare
 
-比較兩個檔案。您能直接用該內嵌函式或明確地發送 [EE\_COMPARE](../message/ee_compare) 消息。
+比較兩個檔案。您能直接用該內嵌函式或明確地傳送 [EE\_COMPARE](../message/ee_compare) 訊息。
 
 ```cpp
 int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDocument2, LPCWSTR pszResultFileName );
@@ -35,7 +35,7 @@ int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDoc
 | COMPARE\_QUALITY\_4 | 較精確的方法。 |
 | COMPARE\_QUALITY\_5 | 搜尋整個檔案最精確的方法（有一定的限制）。 |
 | COMPARE\_QUICK | 快速比較，不會醒目提示差異。此旗標不能與除 COMPARE\_QUIET 之外的其他選項結合使用。 |
-| COMPARE\_QUIET | 不顯示任何匯出消息。 |
+| COMPARE\_QUIET | 不顯示任何匯出訊息。 |
 | COMPARE\_RESET | 重設比較或同步捲動模式並清除比較結果。 |
 | COMPARE\_RESET\_AFTER | 重設比較或同步捲動模式並在比較和報告生成後清除比較結果。另外，必須被指定 COMPARE\_GENERATE\_REPORT。 |
 | COMPARE\_RESTORE\_POS | 完成後恢復視窗位置。 |

@@ -1,4 +1,4 @@
-# SetCell 方法 (Document 對象)
+# SetCell 方法 (Document 物件)
 
 在 CSV 模式下指定的儲存格中設定文字。
 
@@ -36,7 +36,7 @@ document.SetCell yLine, iColumn, str, flags
 | --- | --- |
 | eeAutoQuote | 檢查字串是否包含分隔符、換行符號或引號，必要時對這些字元進行逸出並加上引號。 |
 | eeDontQuote | 不做上述過程。 |
-| eeAlwaysQuote | 總是添加引號。 |
+| eeAlwaysQuote | 總是新增引號。 |
 
 ## 範例
 

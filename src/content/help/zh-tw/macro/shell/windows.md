@@ -1,4 +1,4 @@
-# windows 屬性 (Shell 對象)
+# windows 屬性 (Shell 物件)
 
 返回頂層 [Windows 集合](../windows/index)。
 

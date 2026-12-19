@@ -1,7 +1,7 @@
 # Editor\_GetClipPos
 
-檢索剪貼簿記錄中的目前的位置。您能直接用該內嵌函式或明確地發送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
-消息。
+檢索剪貼簿記錄中的目前的位置。您能直接用該內嵌函式或明確地傳送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
+訊息。
 
 ```cpp
 int Editor_GetClipPos( HWND hwnd );
@@ -15,7 +15,7 @@ int Editor_GetClipPos( HWND hwnd );
 
 ## 返回值
 
-返回值是剪貼簿記錄中的目前位置。如果消息失敗，返回值是 -1。
+返回值是剪貼簿記錄中的目前位置。如果訊息失敗，返回值是 -1。
 
 ## 支援版本
 

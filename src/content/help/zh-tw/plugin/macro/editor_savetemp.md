@@ -1,7 +1,7 @@
 # Editor\_SaveTemp
 
-儲存臨時文字。您能直接用該內嵌函式或明確地發送 [EE\_EDIT\_TEMP](../message/ee_edit_temp)
-消息。
+儲存臨時文字。您能直接用該內嵌函式或明確地傳送 [EE\_EDIT\_TEMP](../message/ee_edit_temp)
+訊息。
 
 ```cpp
 UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );

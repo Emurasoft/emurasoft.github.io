@@ -1,4 +1,4 @@
-# ValidateCsv 方法 (Document 對象)
+# ValidateCsv 方法 (Document 物件)
 
 驗證 CSV 文件並輸出錯誤，並可選擇調整分隔符位置。
 

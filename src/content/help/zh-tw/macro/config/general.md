@@ -1,6 +1,6 @@
-# General 屬性 (Config 對象)
+# General 屬性 (Config 物件)
 
-檢索 [GeneralProp 對象](../general_prop/index)。
+檢索 [GeneralProp 物件](../general_prop/index)。
 
 ### \[JavaScript\]
 

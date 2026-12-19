@@ -1,6 +1,6 @@
 # EE\_REPLACE\_IN\_FILESA
 
-在指定路徑的多個檔案中取代一個 ANSI 字串。您能明確地發送該消息或用
+在指定路徑的多個檔案中取代一個 ANSI 字串。您能明確地傳送該訊息或用
 [Editor\_ReplaceInFilesA](../macro/editor_replaceinfilesa) 內嵌函式。
 
 ```cpp

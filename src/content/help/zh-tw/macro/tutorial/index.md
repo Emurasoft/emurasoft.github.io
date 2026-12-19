@@ -1,6 +1,6 @@
-# 教程
+# 教學
 
-本節將通過簡單的方式一步一步地教您如何使用巨集。
+本節將透過簡單的方式一步一步地教您如何使用巨集。
 
 在 Mac 上，只能使用 JavaScript 範例。標示為僅限 Windows 的頁面使用了 EmEditor for Mac 不支援的 Windows 物件。請參考 [Mac 上的巨集](../../howto/mac/mac_macros)。
 

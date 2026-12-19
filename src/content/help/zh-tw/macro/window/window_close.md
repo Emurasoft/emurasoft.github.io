@@ -1,4 +1,4 @@
-# close 方法 (Window 對象)
+# close 方法 (Window 物件)
 
 關閉視窗。
 
@@ -16,7 +16,7 @@ close
 
 ## 備註
 
-此方法會結束 EmEditor，與 **關閉** 命令相同。如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
+此方法會結束 EmEditor，與 **關閉** 命令相同。如果 Window 物件不是 EmEditor 視窗，會發生錯誤。
 
 ## 版本
 

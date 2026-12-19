@@ -1,6 +1,6 @@
 # Item 屬性 (Matches 集合)
 
-為指定索引檢索 [Match 對象](../match/index)。
+為指定索引檢索 [Match 物件](../match/index)。
 
 ### \[JavaScript\]
 

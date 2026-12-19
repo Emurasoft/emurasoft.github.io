@@ -1,6 +1,6 @@
 # EE\_GET\_STATUSW
 
-檢索顯示在狀態列上的 Unicode 文字。您能明確地發送該消息或用 [Editor\_GetStatusW](../macro/editor_getstatusw) 內嵌函式。
+檢索顯示在狀態列上的 Unicode 文字。您能明確地傳送該訊息或用 [Editor\_GetStatusW](../macro/editor_getstatusw) 內嵌函式。
 
 ```cpp
 EE_GET_STATUSW

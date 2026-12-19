@@ -1,7 +1,7 @@
 # Editor\_GetMargin
 
-檢索邊距大小。您能直接用該內嵌函式或明確地發送 [EE\_GET\_MARGIN](../message/ee_get_margin)
-消息。
+檢索邊距大小。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_MARGIN](../message/ee_get_margin)
+訊息。
 
 ```cpp
 UINT_PTR Editor_GetMargin( HWND hwnd );

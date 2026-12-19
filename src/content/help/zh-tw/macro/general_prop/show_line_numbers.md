@@ -1,4 +1,4 @@
-# ShowLineNumbers 屬性 (GeneralProp 對象)
+# ShowLineNumbers 屬性 (GeneralProp 物件)
 
 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **顯示行號** 核取方塊相對應。
 

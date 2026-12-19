@@ -1,8 +1,8 @@
-# 創建對象 (教程) {{win}}
+# 建立物件 (教學) {{win}}
 
-這個章節介紹使用其他在 Windows 中可用的對象的簡便方法。要使用對象，用 JavaScript (JScript) 中的 ActiveXObject 對象或 VBScript 中的 CreateObject 函數。JavaScript (V8) 不支持此方法。
+這個章節介紹使用其他在 Windows 中可用的物件的簡便方法。要使用物件，用 JavaScript (JScript) 中的 ActiveXObject 物件或 VBScript 中的 CreateObject 函式。JavaScript (V8) 不支援此方法。
 
-下面的例子用 WScript.Shell 對象來顯示目前的目錄。
+下面的例子用 WScript.Shell 物件來顯示目前的目錄。
 
 ### \[JavaScript (JScript)\]
 

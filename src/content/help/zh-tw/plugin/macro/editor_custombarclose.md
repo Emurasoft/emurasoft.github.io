@@ -1,6 +1,6 @@
 # Editor\_CustomBarClose
 
-關閉自訂顯示條。您能直接用該內嵌函式或明確地發送 [EE\_CUSTOM\_BAR\_CLOSE](../message/ee_custom_bar_close) 消息。
+關閉自訂顯示條。您能直接用該內嵌函式或明確地傳送 [EE\_CUSTOM\_BAR\_CLOSE](../message/ee_custom_bar_close) 訊息。
 
 ```cpp
 BOOL Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
@@ -18,7 +18,7 @@ BOOL Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 
 ## 返回值
 
-如果消息成功，返回值為非零值。如果該消息不成功，返回值為零。
+如果訊息成功，返回值為非零值。如果該訊息不成功，返回值為零。
 
 ## 支援版本
 

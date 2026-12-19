@@ -1,4 +1,4 @@
-# Replace 方法 (Selection 對象)
+# Replace 方法 (Selection 物件)
 
 在文件中取代一個字串。
 
@@ -39,7 +39,7 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 | eeFindReplaceEscSeq | 使用逸出序列。不能與 eeFindReplaceRegExp 聯用。 |
 | eeFindReplaceOnlyWord | 符合整個單字。 |
 | eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有開啟的文件。 |
-| eeFindReplaceQuiet | 狀態列上不顯示消息如果沒有找到任何字串的話。 |
+| eeFindReplaceQuiet | 狀態列上不顯示訊息如果沒有找到任何字串的話。 |
 | eeFindReplaceRegExp | 為 strFind 用規則運算式。不能與 eeFindReplaceEscSeq 聯用。如果此旗標與 eeFindExtract 聯用，則產生的符合項將被取代為 strReplace。 |
 | eeFindReplaceSelOnly | 僅在選區內搜尋。 |
 | eeFindSaveHistory | 為重複搜尋儲存搜尋過的字串。 |

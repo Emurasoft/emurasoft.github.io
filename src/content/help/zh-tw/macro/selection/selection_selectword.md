@@ -1,4 +1,4 @@
-# SelectWord 方法 (Selection 對象)
+# SelectWord 方法 (Selection 物件)
 
 選擇游標處的整個單字。
 

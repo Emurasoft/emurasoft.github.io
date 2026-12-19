@@ -1,4 +1,4 @@
-# GeneralProp 對象
+# GeneralProp 物件
 
 ## 屬性
 

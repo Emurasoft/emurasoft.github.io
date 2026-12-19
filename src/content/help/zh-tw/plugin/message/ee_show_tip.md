@@ -1,6 +1,6 @@
 # EE\_SHOW\_TIP
 
-顯示或隱藏工具提示。您能明確地發送該消息或用 [Editor\_ShowTip](../macro/editor_showtip) 內嵌函式。
+顯示或隱藏工具提示。您能明確地傳送該訊息或用 [Editor\_ShowTip](../macro/editor_showtip) 內嵌函式。
 
 ```cpp
 EE_SHOW_TIP

@@ -1,4 +1,4 @@
-# Undo 方法 (Document 對象)
+# Undo 方法 (Document 物件)
 
 復原上一次的動作。
 

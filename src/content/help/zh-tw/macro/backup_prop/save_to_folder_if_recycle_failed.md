@@ -1,4 +1,4 @@
-# SaveToFolderIfRecycleFailed 屬性 (BackupProp 對象)
+# SaveToFolderIfRecycleFailed 屬性 (BackupProp 物件)
 
 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **資源回收筒不可用，儲存到備份資料夾** 核取方塊對應。
 

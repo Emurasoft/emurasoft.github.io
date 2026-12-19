@@ -1,6 +1,6 @@
-# Properties 屬性 (CharacterRange 對象)
+# Properties 屬性 (CharacterRange 物件)
 
-指定表示對象的 Unicode 指令碼和/或 Unicode 一般類別屬性的字串。
+指定表示物件的 Unicode 指令碼和/或 Unicode 一般類別屬性的字串。
 
 ### \[JavaScript\]
 

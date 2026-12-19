@@ -22,11 +22,11 @@
 | \\NC | 強制使用 [Unicode 正規化表單 KC（相容性組合）](../../cmd/convert/unicode_norm_fkc) 轉換所有後續取代字元。 |
 | \\ND | 強制使用 [Unicode 正規化表單 KD（相容性分解）](../../cmd/convert/unicode_norm_fkd) 轉換所有後續取代字元。 |
 | \\E | 關閉之前的 \\L，\\U，\\F，\\H，\\Nc，\\Nd，\\NC，或 \\ND。 |
-| \\J | 指定運算式使用 JavaScript。\\J 必須放在取代運算式的開頭。可以與反向參考結合使用。還可以在指令碼中使用 **cell** 函數。請看 [cell function (beta)](#cell-function-beta)。 |
+| \\J | 指定運算式使用 JavaScript。\\J 必須放在取代運算式的開頭。可以與反向參考結合使用。還可以在指令碼中使用 **cell** 函式。請看 [cell function (beta)](#cell-function-beta)。 |
 | \\V | 與 \\J 相同，只是 \\V 使用 **V8 JavaScript** 引擎而不是 **Chakra** 引擎。 |
 | \\D | 如果 [**數字範圍運算式**](number_range_syntax) 的類型為日期/時間，並用於符合字串，則該運算式指定了一種日期格式。它可以與 **\\T** 結合使用。[請參閱可用的日、月和年格式圖片。](https://docs.microsoft.com/zh-tw/windows/win32/intl/day--month--year--and-era-format-pictures) 參見[日期格式範例](#date-format-example) |
 | \\T | 如果 [**數字範圍運算式**](number_range_syntax) 的類型為日期/時間，並用於符合字串，則該運算式指定了一種時間格式。它可以與 **\\D** 結合使用。[請參閱可用的小時、分鐘和秒格式圖片。](https://docs.microsoft.com/zh-tw/windows/win32/intl/hour--minute--and-second-format-pictures) 參見[時間格式範例](#time-format-example) |
-| (?n:true\_expression:false\_expression) | 如果符合子運算式 N，則評估 true\_expression 並將其發送到匯出，否則評估 false\_expression 並將其發送到匯出。例如，(?1foo:bar)，如果符合子運算式 \\1，會用 foo取代每個符合，反之則用 bar。另外，您也可以用這種方式寫該運算式：(?{1}foo:bar) |
+| (?n:true\_expression:false\_expression) | 如果符合子運算式 N，則評估 true\_expression 並將其傳送到匯出，否則評估 false\_expression 並將其傳送到匯出。例如，(?1foo:bar)，如果符合子運算式 \\1，會用 foo取代每個符合，反之則用 bar。另外，您也可以用這種方式寫該運算式：(?{1}foo:bar) |
 | $(Path) | 檔案路徑。 |
 | $(Dir) | 檔案目錄。 |
 | $(Filename) | 不含副檔名的檔案名。 |
@@ -35,9 +35,9 @@
 | $(Lines) | 行數（不能用於 **多檔取代**）。 |
 | $(CsvColumns) | CSV 欄數（不能用於 **多檔取代**）。 |
 
-## cell 函數 (beta) {#cell-function-beta}
+## cell 函式 (beta) {#cell-function-beta}
 
-如果指定了 **\\J**，則可以在 JavaScript 中使用 **cell** 函數。此函數檢索指定 CSV 儲存格中的文字。
+如果指定了 **\\J**，則可以在 JavaScript 中使用 **cell** 函式。此函式檢索指定 CSV 儲存格中的文字。
 
 <table><tbody><tr><th>取代運算式</th><th>含義</th></tr><tr><td>\J &quot;\0&quot; + &quot;abc&quot;</td><td>串連符合到的字串和 「abc」</td></tr><tr><td>\J &quot;\0&quot;.substr( 0, 5 );</td><td>返回符合字串的前 5 個字元</td></tr><tr><td>\J \0 * 100;</td><td>將符合到的數字乘以100</td></tr><tr><td>\J parseFloat( \0 ).toFixed(2);</td><td>將符合到的數字保留兩位小數</td></tr><tr><td>\J cell( -1 )</td><td>返回符合儲存格左側相鄰儲存格的文字</td></tr><tr><td>\J parseFloat( cell( -1 ) ) <br>+ parseFloat( cell( -2 ) ) </td><td>返回左側兩個相鄰儲存格的總和</td></tr></tbody></table>
 
@@ -78,7 +78,7 @@ _flags_
 
 ## 注意
 
-EmEditor 中沒有目前的 JavaScript/ECMAScript 中的許多新方法。使用 \\J 時，取代運算式使用 Chakra（相當於 Microsoft Edge Legacy），並且最多支持到 ECMAScript 5.1，因此不支援 ECMAScript 5.1 之後引入的新方法。若要使用新方法，請使用採用 V8 引擎的 \\V。
+EmEditor 中沒有目前的 JavaScript/ECMAScript 中的許多新方法。使用 \\J 時，取代運算式使用 Chakra（相當於 Microsoft Edge Legacy），並且最多支援到 ECMAScript 5.1，因此不支援 ECMAScript 5.1 之後引入的新方法。若要使用新方法，請使用採用 V8 引擎的 \\V。
 
 ## 請同樣參考
 

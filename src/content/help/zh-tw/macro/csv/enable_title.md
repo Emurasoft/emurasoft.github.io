@@ -1,4 +1,4 @@
-# EnableTitle 屬性 (Csv 對象)
+# EnableTitle 屬性 (Csv 物件)
 
 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **工具列按鈕標題** 核取方塊對應。
 

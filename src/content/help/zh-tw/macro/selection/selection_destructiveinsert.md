@@ -1,4 +1,4 @@
-# DestructiveInsert 方法 (Selection 對象)
+# DestructiveInsert 方法 (Selection 物件)
 
 插入文字，覆蓋已存在的文字。
 

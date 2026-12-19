@@ -1,4 +1,4 @@
-# SaveCloseAll 方法 (Editor 對象)
+# SaveCloseAll 方法 (Editor 物件)
 
 儲存並關閉所有開啟的檔案。
 

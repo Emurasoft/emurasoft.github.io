@@ -1,6 +1,6 @@
 # EE\_SET\_STATUSA
 
-在狀態列上顯示一條 ANSI 消息。您能明確地發送該消息或用 [Editor\_SetStatusA](../macro/editor_setstatusa) 內嵌函式。
+在狀態列上顯示一條 ANSI 訊息。您能明確地傳送該訊息或用 [Editor\_SetStatusA](../macro/editor_setstatusa) 內嵌函式。
 
 ```cpp
 EE_SET_STATUSA
@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPCSTR) szStatus;
 
 `szStatus`
 
-指定要顯示在狀態列上的消息文字。
+指定要顯示在狀態列上的訊息文字。
 
 ## 返回值
 

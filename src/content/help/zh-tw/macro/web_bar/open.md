@@ -1,4 +1,4 @@
-# Open 方法 (WebBar 對象)
+# Open 方法 (WebBar 物件)
 
 開啟指定 URL 的網站。
 

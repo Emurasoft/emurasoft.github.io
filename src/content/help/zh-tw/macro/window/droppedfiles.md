@@ -1,4 +1,4 @@
-# DroppedFiles 屬性 (Window 對象)
+# DroppedFiles 屬性 (Window 物件)
 
 返回 [`DroppedFiles` 集合](../dropped_files/index)。
 

@@ -1,6 +1,6 @@
 # EE\_JOIN
 
-按指定索引鍵資料欄，用一個與 JOIN 操作類似的方法合併兩個 CSV 文件，並建立一個新文件。您可以明確地發送該消息或用 [Editor\_Join](../macro/editor_join) 內嵌函式。
+按指定索引鍵資料欄，用一個與 JOIN 操作類似的方法合併兩個 CSV 文件，並建立一個新文件。您可以明確地傳送該訊息或用 [Editor\_Join](../macro/editor_join) 內嵌函式。
 
 ```cpp
 EE_JOIN

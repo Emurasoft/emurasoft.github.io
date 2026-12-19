@@ -1,4 +1,4 @@
-# CombineHistory 屬性 (Window 對象)
+# CombineHistory 屬性 (Window 物件)
 
 返回或設定是否合併復原/重做記錄。
 
@@ -18,7 +18,7 @@ CombineHistory = b
 
 ## 備註
 
-巨集結束時，此屬性會重設為 false。如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
+巨集結束時，此屬性會重設為 false。如果 Window 物件不是 EmEditor 視窗，會發生錯誤。
 
 ## 範例
 

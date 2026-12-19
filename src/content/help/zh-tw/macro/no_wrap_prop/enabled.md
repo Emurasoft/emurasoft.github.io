@@ -1,4 +1,4 @@
-# Enabled 屬性 (NoWrapProp 對象)
+# Enabled 屬性 (NoWrapProp 物件)
 
 與組態屬性中 [**不換行** 選項卡](../../dlg/properties/no_wrap/index) 上的 **啟用不自動換行單字** 核取方塊相對應。
 

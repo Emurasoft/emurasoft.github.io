@@ -10,7 +10,7 @@
 
 在 HTML 文件中，此命令會插入 HTML 標籤而不是 Markdown 語法。文件為唯讀時無法使用此命令。
 
-## 運行方法
+## 執行方法
 
 - 預設功能表: **編輯** \> **Markdown/HTML** \> **四級標題**
 - [全部命令](../tools/all_commands): **編輯** \> **Markdown/HTML** \> **四級標題**

@@ -1,6 +1,6 @@
 # EE\_GET\_REDRAW
 
-檢索在 EmEditor 中允許或禁止重繪變更的旗標。您能明確地發送該消息或用 [Editor\_GetRedraw](../macro/editor_getredraw) 內嵌函式。
+檢索在 EmEditor 中允許或禁止重繪變更的旗標。您能明確地傳送該訊息或用 [Editor\_GetRedraw](../macro/editor_getredraw) 內嵌函式。
 
 ```cpp
 EE_GET_REDRAW

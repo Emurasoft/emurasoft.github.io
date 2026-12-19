@@ -1,4 +1,4 @@
-# Sleep 方法 (Window 對象)
+# Sleep 方法 (Window 物件)
 
 在以毫秒為單位的指定時間內暫停執行巨集。
 

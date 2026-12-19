@@ -1,6 +1,6 @@
 # Editor\_GetOutlineLevel
 
-檢索指定邏輯行的大綱級別。您能直接用該內嵌函式或明確地發送 [EE\_GET\_OUTLINE\_LEVEL](../message/ee_get_outline_level) 消息。
+檢索指定邏輯行的大綱級別。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_OUTLINE\_LEVEL](../message/ee_get_outline_level) 訊息。
 
 ```cpp
 int Editor_GetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine );

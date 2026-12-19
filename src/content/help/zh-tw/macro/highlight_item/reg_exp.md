@@ -1,4 +1,4 @@
-# RegExp 屬性 (HighlightItem 對象)
+# RegExp 屬性 (HighlightItem 物件)
 
 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **規則運算式** 核取方塊相對應。
 

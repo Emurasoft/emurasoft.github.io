@@ -1,7 +1,7 @@
 # GREP\_INFOA
 
 用於 [Editor\_FindInFilesA 內嵌函式](../macro/editor_findinfilesa)，
-[Editor\_ReplaceInFilesA 內嵌函式](../macro/editor_replaceinfilesa) ( [EE\_FIND\_IN\_FILESA 消息](../message/ee_find_in_filesa)， [EE\_REPLACE\_IN\_FILESA 消息](../message/ee_replace_in_filesa)) 中。
+[Editor\_ReplaceInFilesA 內嵌函式](../macro/editor_replaceinfilesa) ( [EE\_FIND\_IN\_FILESA 訊息](../message/ee_find_in_filesa)， [EE\_REPLACE\_IN\_FILESA 訊息](../message/ee_replace_in_filesa)) 中。
 
 ```cpp
 typedef struct _GREP_INFOA {

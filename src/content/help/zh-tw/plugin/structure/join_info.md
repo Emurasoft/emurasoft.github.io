@@ -1,6 +1,6 @@
 # JOIN\_INFO
 
-用於 [EE\_JOIN](../message/ee_join) 消息。
+用於 [EE\_JOIN](../message/ee_join) 訊息。
 
 ```cpp
 typedef struct _JOIN_INFO {

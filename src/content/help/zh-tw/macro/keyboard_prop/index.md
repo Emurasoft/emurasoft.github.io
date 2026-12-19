@@ -1,4 +1,4 @@
-# KeyboardProp 對象
+# KeyboardProp 物件
 
 ## 屬性
 

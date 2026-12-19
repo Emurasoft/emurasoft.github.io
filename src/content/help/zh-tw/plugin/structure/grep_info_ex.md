@@ -1,7 +1,7 @@
 # GREP\_INFO\_EX
 
 用於 [Editor\_FindInFiles 內嵌函式](../macro/editor_findinfiles)，
-[Editor\_ReplaceInFiles 內嵌函式](../macro/editor_replaceinfiles) ( [EE\_FIND\_IN\_FILESW 消息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 消息](../message/ee_replace_in_filesw)) 中。
+[Editor\_ReplaceInFiles 內嵌函式](../macro/editor_replaceinfiles) ( [EE\_FIND\_IN\_FILESW 訊息](../message/ee_find_in_filesw)， [EE\_REPLACE\_IN\_FILESW 訊息](../message/ee_replace_in_filesw)) 中。
 
 ```cpp
 typedef struct _GREP_INFO_EX {

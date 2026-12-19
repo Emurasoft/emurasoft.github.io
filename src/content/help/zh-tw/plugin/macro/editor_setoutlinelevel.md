@@ -1,6 +1,6 @@
 # Editor\_SetOutlineLevel
 
-為指定的邏輯行設定大綱級別。您能直接用該內嵌函式或明確地發送 [EE\_SET\_OUTLINE\_LEVEL](../message/ee_set_outline_level) 消息。
+為指定的邏輯行設定大綱級別。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_OUTLINE\_LEVEL](../message/ee_set_outline_level) 訊息。
 
 ```cpp
 int Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );

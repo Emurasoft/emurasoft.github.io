@@ -1,8 +1,8 @@
 # Editor\_ViewToLogical
 
-把一個指定位置的顯示坐標轉換為邏輯坐標。您能直接用該內嵌函式或明確地發送
+把一個指定位置的顯示坐標轉換為邏輯坐標。您能直接用該內嵌函式或明確地傳送
 [EE\_VIEW\_TO\_LOGICAL](../message/ee_view_to_logical)
-消息。
+訊息。
 
 ```cpp
 void Editor_ViewToLogical( HWND hwnd, const POINT_PTR* pptView, POINT_PTR* pptLogical );

@@ -1,6 +1,6 @@
-# Key 屬性 (KeyboardItem 對象)
+# Key 屬性 (KeyboardItem 物件)
 
-指定對象的按鍵。
+指定物件的按鍵。
 
 ### \[JavaScript\]
 

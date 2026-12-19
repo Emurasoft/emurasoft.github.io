@@ -1,4 +1,4 @@
-# GetEnv 方法 (Shell 對象)
+# GetEnv 方法 (Shell 物件)
 
 檢索環境變數。
 

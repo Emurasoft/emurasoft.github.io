@@ -1,6 +1,6 @@
 # Item 屬性 (HighlightList 集合)
 
-為指定索引檢索 [HighlightItem 對象](../highlight_item/index)。
+為指定索引檢索 [HighlightItem 物件](../highlight_item/index)。
 
 ### \[JavaScript\]
 

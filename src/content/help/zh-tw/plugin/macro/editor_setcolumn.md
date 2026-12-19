@@ -1,7 +1,7 @@
 # Editor\_SetColumn
 
-設定一欄文字。您能用該內嵌函式或明確地發送
-[EE\_SET\_COLUMN](../message/ee_set_column) 消息。
+設定一欄文字。您能用該內嵌函式或明確地傳送
+[EE\_SET\_COLUMN](../message/ee_set_column) 訊息。
 
 ```cpp
 HRESULT Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );

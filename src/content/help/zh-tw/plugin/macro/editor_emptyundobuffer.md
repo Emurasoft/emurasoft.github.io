@@ -1,8 +1,8 @@
 # Editor\_EmptyUndoBuffer
 
-為復原和重做命令清空緩衝區。您能直接用該內嵌函式或明確地發送
+為復原和重做命令清空緩衝區。您能直接用該內嵌函式或明確地傳送
 [EE\_EMPTY\_UNDO\_BUFFER](../message/ee_empty_undo_buffer)
-消息。
+訊息。
 
 ```cpp
 void Editor_EmptyUndoBuffer( HWND hwnd );

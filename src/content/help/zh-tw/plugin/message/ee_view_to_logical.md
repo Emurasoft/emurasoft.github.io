@@ -1,6 +1,6 @@
 # EE\_VIEW\_TO\_LOGICAL
 
-把一個指定位置的顯示坐標轉換為邏輯坐標。您能明確地發送該消息或用
+把一個指定位置的顯示坐標轉換為邏輯坐標。您能明確地傳送該訊息或用
 [Editor\_ViewToLogical](../macro/editor_viewtological)
 內嵌函式。
 

@@ -35,7 +35,7 @@ Mac 沒有 ActiveX (COM) 物件，但 EmEditor 提供了巨集最常用的物件
 - **`editor.ExecuteCommandByID`。** EmEditor for Mac 沒有的命令不會執行任何動作。
 - **`editor.ExecutePlugin`。** 可用於 EmEditor 隨附的外掛程式，並使用其 Windows 檔案名稱，例如 `"WordCount.dll"`。
 - **`editor.Version`。** 傳回 EmEditor for Mac 的版本，它與 EmEditor for Windows 的版本不同。
-- **`editor.GetProfileInt`、`GetProfileString`、`WriteProfileInt`、`WriteProfileString`。** Mac 沒有登錄。使用 `eeRegCommon` 時，Windows 通用設定的名稱會對應到 Mac 的設定。其他值則保存在僅供巨集使用的儲存區中。
+- **`editor.GetProfileInt`、`GetProfileString`、`WriteProfileInt`、`WriteProfileString`。** Mac 沒有登錄。使用 `eeRegCommon` 時，Windows 通用設定的名稱會對應到 Mac 的設定。其他值則儲存在僅供巨集使用的儲存區中。
 - **`document.Config`。** EmEditor for Mac 沒有的設定，其屬性無法讀取或寫入。
 - **編碼。** 系統預設編碼 (`eeEncodingSystemDefault`) 為 UTF-8。
 - **`shell.FindWindow`、`shell.ForegroundWindow`。** 只能找到 EmEditor 的視窗。

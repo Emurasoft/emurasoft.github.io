@@ -1,8 +1,8 @@
-# 創建一個捷徑 (教程) {{win}}
+# 建立一個捷徑 (教學) {{win}}
 
-要創建一個捷徑，用 WshShell 對象的 CreateShortcut 方法。
+要建立一個捷徑，用 WshShell 物件的 CreateShortcut 方法。
 
-下面的示例代碼在桌面上創建一個已開啟的檔案的捷徑。
+下面的範例代碼在桌面上建立一個已開啟的檔案的捷徑。
 
 ### \[JavaScript (JScript)\]
 

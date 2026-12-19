@@ -1,4 +1,4 @@
-# WriteProfileString 方法 (Editor 對象)
+# WriteProfileString 方法 (Editor 物件)
 
 按 EmEditor 設定，設定一個字串值到登錄或一個 INI 檔案中。
 

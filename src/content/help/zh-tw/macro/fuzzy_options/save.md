@@ -1,4 +1,4 @@
-# Save 方法 (FuzzyOptions 對象)
+# Save 方法 (FuzzyOptions 物件)
 
 將模糊選項儲存到應用資料資料夾。
 

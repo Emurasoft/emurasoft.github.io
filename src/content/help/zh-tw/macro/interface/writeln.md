@@ -1,4 +1,4 @@
-# writeln 方法 (Interface 對象)
+# writeln 方法 (Interface 物件)
 
 把一個字串和新行傳遞到一個支援的外掛程式中。
 

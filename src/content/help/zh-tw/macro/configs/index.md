@@ -1,13 +1,13 @@
 # Configs 集合
 
-Configs 集合提供 [`Config` 對象](../config/index) 的集合。
+Configs 集合提供 [`Config` 物件](../config/index) 的集合。
 
 ## 屬性
 
 | 屬性 | 說明 |
 | --- | --- |
 | [`Count`](count) | 檢索組態的數目。 |
-| [`Item`](item) | 為指定索引的組態檢索 [`Config` 對象](../config/index)。 |
+| [`Item`](item) | 為指定索引的組態檢索 [`Config` 物件](../config/index)。 |
 
 ## 範例
 

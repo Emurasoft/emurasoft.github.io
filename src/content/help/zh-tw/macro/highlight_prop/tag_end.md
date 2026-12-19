@@ -1,4 +1,4 @@
-# TagEnd 屬性 (HighlightProp 對象)
+# TagEnd 屬性 (HighlightProp 物件)
 
 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **結束標籤** 文字方塊相對應。
 

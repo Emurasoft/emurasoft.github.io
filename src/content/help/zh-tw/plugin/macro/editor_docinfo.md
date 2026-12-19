@@ -1,7 +1,7 @@
 # Editor\_DocInfo
 
-檢索或設定用於 EmEditor 的資訊參數之一的值。您能直接用該內嵌函式或明確地發送
-[EE\_INFO](../message/ee_info) 消息。
+檢索或設定用於 EmEditor 的資訊參數之一的值。您能直接用該內嵌函式或明確地傳送
+[EE\_INFO](../message/ee_info) 訊息。
 
 ```cpp
 LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
@@ -15,7 +15,7 @@ LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
 
 `nCmd`
 
-指定要檢索或設定的參數。命令清單請參考 [EE\_INFO](../message/ee_info) 消息。
+指定要檢索或設定的參數。命令清單請參考 [EE\_INFO](../message/ee_info) 訊息。
 
 `iDoc`
 

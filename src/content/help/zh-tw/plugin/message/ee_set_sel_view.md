@@ -1,6 +1,6 @@
 # EE\_SET\_SEL\_VIEW
 
-變更選區的開始和結束位置。您能明確地發送該消息或用
+變更選區的開始和結束位置。您能明確地傳送該訊息或用
 [Editor\_SetSelView](../macro/editor_setselview)
 內嵌函式。
 

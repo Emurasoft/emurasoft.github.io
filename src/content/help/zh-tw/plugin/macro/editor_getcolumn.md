@@ -1,6 +1,6 @@
 # Editor\_GetColumn
 
-在 CSV 模式中取得一欄文字。您能用該內嵌函式或明確地發送 [EE\_GET\_COLUMN](../message/ee_get_column) 消息。
+在 CSV 模式中取得一欄文字。您能用該內嵌函式或明確地傳送 [EE\_GET\_COLUMN](../message/ee_get_column) 訊息。
 
 ```cpp
 HRESULT Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );

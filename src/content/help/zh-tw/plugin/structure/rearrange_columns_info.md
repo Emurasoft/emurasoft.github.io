@@ -1,6 +1,6 @@
 # REARRANGE\_COLUMNS\_INFO
 
-用於 [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) 消息中。
+用於 [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) 訊息中。
 
 ```cpp
 typedef struct _REARRANGE_COLUMNS_INFO {

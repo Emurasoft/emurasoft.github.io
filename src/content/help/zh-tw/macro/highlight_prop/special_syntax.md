@@ -1,4 +1,4 @@
-# SpecialSyntax 屬性 (HighlightProp 對象)
+# SpecialSyntax 屬性 (HighlightProp 物件)
 
 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **特殊語法** 下拉清單方塊相對應。
 

@@ -3,7 +3,7 @@
 用於 [Editor\_GetLineA](../macro/editor_getlinea)
 和 [Editor\_GetLineW](../macro/editor_getlinew)
 內嵌函式 ( [EE\_GET\_LINEA](../message/ee_get_linea) 和
-[EE\_GET\_LINEW](../message/ee_get_linew) 消息) 中。
+[EE\_GET\_LINEW](../message/ee_get_linew) 訊息) 中。
 
 ```cpp
 typedef struct _GET_LINE_INFO {
@@ -19,7 +19,7 @@ typedef struct _GET_LINE_INFO {
 
 `cch`
 
-指定接收文字的緩衝區的大小，包括終止空字元。對於 [Editor\_GetLineA](../macro/editor_getlinea) 內嵌函式 ( [EE\_GET\_LINEA](../message/ee_get_linea) 消息)，以位元組為單位；對於 [Editor\_GetLineW](../macro/editor_getlinew) 內嵌函式 ( [EE\_GET\_LINEW](../message/ee_get_linew) 消息)，以字元為單位。如果指定為零，返回值是緩衝區所需的大小，單位相同。
+指定接收文字的緩衝區的大小，包括終止空字元。對於 [Editor\_GetLineA](../macro/editor_getlinea) 內嵌函式 ( [EE\_GET\_LINEA](../message/ee_get_linea) 訊息)，以位元組為單位；對於 [Editor\_GetLineW](../macro/editor_getlinew) 內嵌函式 ( [EE\_GET\_LINEW](../message/ee_get_linew) 訊息)，以字元為單位。如果指定為零，返回值是緩衝區所需的大小，單位相同。
 
 `flags`
 
@@ -28,7 +28,7 @@ typedef struct _GET_LINE_INFO {
 | 值 | 含義 |
 | --- | --- |
 | FLAG\_LOGICAL | 指定 `yLine` 欄位使用邏輯坐標。 |
-| FLAG\_WITH\_CRLF | 添加返回代碼到文字上。 |
+| FLAG\_WITH\_CRLF | 新增返回代碼到文字上。 |
 | FLAG\_GET\_CRLF\_BYTE | 指示 `byteCrLf` 欄位要裝滿表示換行方式的旗標。FLAG\_LOGICAL 同樣必須被指定。 |
 
 該參數的高字為目標文件的索引。應在旗標的較高字處指定從 1 開始的索引。如果在旗標的較高字處指定 0，則目前使用中的文件將成為目標。如果在旗標的較高字處指定了 USE\_HDOC，則 `hDoc` 欄位指定目標文件的控制代碼。

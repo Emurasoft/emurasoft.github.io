@@ -1,6 +1,6 @@
 # EE\_SET\_MODIFIED
 
-變更文字的修改狀態。您能明確地發送該消息或用
+變更文字的修改狀態。您能明確地傳送該訊息或用
 [Editor\_SetModified](../macro/editor_setmodified) 內嵌函式。
 
 ```cpp

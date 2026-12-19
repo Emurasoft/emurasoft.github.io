@@ -1,4 +1,4 @@
-# ClearBookmark 方法 (Selection 對象)
+# ClearBookmark 方法 (Selection 物件)
 
 清除目前行上的書籤。
 

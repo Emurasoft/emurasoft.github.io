@@ -1,6 +1,6 @@
-# Enabled 屬性 (NoWrapItem 對象)
+# Enabled 屬性 (NoWrapItem 物件)
 
-指定表示對象是否被啟用的旗標。
+指定表示物件是否被啟用的旗標。
 
 ### \[JavaScript\]
 

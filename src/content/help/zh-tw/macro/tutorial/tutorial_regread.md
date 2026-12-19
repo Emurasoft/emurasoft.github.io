@@ -1,8 +1,8 @@
-# 操作注冊表 (教程) {{win}}
+# 操作登錄 (教學) {{win}}
 
-要操作注冊表，用 RegRead 方法，RegWrite 方法，和 WshShell 對象 的 RegDelete 方法。
+要操作登錄，用 RegRead 方法，RegWrite 方法，和 WshShell 物件 的 RegDelete 方法。
 
-下面的示例代碼會從注冊表上讀取所選巨集的檔案名稱，并顯示它。
+下面的範例代碼會從登錄上讀取所選巨集的檔案名稱，並顯示它。
 
 ### \[JavaScript (JScript)\]
 

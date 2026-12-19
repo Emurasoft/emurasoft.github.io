@@ -1,4 +1,4 @@
-# PageDown 方法 (Selection 對象)
+# PageDown 方法 (Selection 物件)
 
 在文件中，把游標下移指定的頁數。
 

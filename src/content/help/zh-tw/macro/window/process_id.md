@@ -1,4 +1,4 @@
-# ProcessID 屬性 (Window 對象)
+# ProcessID 屬性 (Window 物件)
 
 返回處理程序識別碼。
 

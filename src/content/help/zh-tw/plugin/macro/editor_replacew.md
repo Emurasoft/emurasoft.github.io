@@ -1,7 +1,7 @@
 # Editor\_ReplaceW
 
-取代一個 Unicode 字串。此內嵌函式已過時。較新的外掛程式應改用 Editor\_FindReplace 內嵌函式。您能直接用該內嵌函式或明確地發送
-[EE\_REPLACEW](../message/ee_replacew) 消息。
+取代一個 Unicode 字串。此內嵌函式已過時。較新的外掛程式應改用 Editor\_FindReplace 內嵌函式。您能直接用該內嵌函式或明確地傳送
+[EE\_REPLACEW](../message/ee_replacew) 訊息。
 
 ```cpp
 int Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
@@ -37,4 +37,4 @@ int Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
 
 ## 返回值
 
-如果消息成功，返回值不是零。如果消息不成功，返回值是零。如果指定了 FLAG\_REPLACE\_ALL，返回值是取代的次數，如果沒有找到字串則為零，如果發生錯誤則為 -1。
+如果訊息成功，返回值不是零。如果訊息不成功，返回值是零。如果指定了 FLAG\_REPLACE\_ALL，返回值是取代的次數，如果沒有找到字串則為零，如果發生錯誤則為 -1。

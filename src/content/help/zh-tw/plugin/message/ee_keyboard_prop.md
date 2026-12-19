@@ -1,6 +1,6 @@
 # EE\_KEYBOARD\_PROP
 
-顯示指定命令 ID 和組態的鍵盤屬性。您能明確地發送該消息或用
+顯示指定命令 ID 和組態的鍵盤屬性。您能明確地傳送該訊息或用
 [Editor\_KeyboardProp](../macro/editor_keyboardprop) 內嵌函式。
 
 ```cpp

@@ -1,4 +1,4 @@
-# URLCharacters 屬性 (LinkProp 對象)
+# URLCharacters 屬性 (LinkProp 物件)
 
 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **識別這些字元** 文字方塊相對應。
 

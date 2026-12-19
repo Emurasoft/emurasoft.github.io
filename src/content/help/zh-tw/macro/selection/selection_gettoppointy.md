@@ -1,4 +1,4 @@
-# GetTopPointY 方法 (Selection 對象)
+# GetTopPointY 方法 (Selection 物件)
 
 返回選定內容頂部的行號。
 

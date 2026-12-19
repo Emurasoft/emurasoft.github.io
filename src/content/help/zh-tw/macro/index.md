@@ -10,14 +10,14 @@ features/index
 tutorial/index
 ```
 
-## 常用對象
+## 常用物件
 
 - [Document 对象](document/index)
 - [Editor 对象](editor/index)
 - [Selection 对象](selection/index)
 - [Window 对象](window/index)
 
-## 所有對象
+## 所有物件
 
 ```{toctree}
 :maxdepth: 1

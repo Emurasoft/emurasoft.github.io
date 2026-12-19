@@ -1,6 +1,6 @@
 # EE\_CONVERT\_EX
 
-轉換字元。您能明確地發送該消息或用 [Editor\_Convert](../macro/editor_convert) 內嵌函式。
+轉換字元。您能明確地傳送該訊息或用 [Editor\_Convert](../macro/editor_convert) 內嵌函式。
 
 ```cpp
 EE_CONVERT_EX
@@ -16,7 +16,7 @@ lParam = 0;
 
 ## 返回值
 
-如果消息成功，返回值為 S\_OK。否則，返回值為表示錯誤的 HRESULT 值。如果 `pInfo` 為 NULL 或其 `cbSize` 成員無效，返回值為 E\_INVALIDARG。
+如果訊息成功，返回值為 S\_OK。否則，返回值為表示錯誤的 HRESULT 值。如果 `pInfo` 為 NULL 或其 `cbSize` 成員無效，返回值為 E\_INVALIDARG。
 
 ## 版本
 

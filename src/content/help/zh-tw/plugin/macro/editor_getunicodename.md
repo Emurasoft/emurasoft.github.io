@@ -1,6 +1,6 @@
 # Editor\_GetUnicodeName
 
-檢索指定字元或字串的 Unicode 名。您能直接用該內嵌函式或明確地發送 [EE\_GET\_UNICODE\_NAME](../message/ee_get_unicode_name) 消息。
+檢索指定字元或字串的 Unicode 名。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_UNICODE\_NAME](../message/ee_get_unicode_name) 訊息。
 
 ```cpp
 int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, int cchSrc );
@@ -18,7 +18,7 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 `cchBuf`
 
-以字節為單位指定緩衝區大小，包括終止空字元。
+以位元組為單位指定緩衝區大小，包括終止空字元。
 
 `pstrSrc`
 

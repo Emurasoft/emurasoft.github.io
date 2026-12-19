@@ -1,13 +1,13 @@
 # CsvList 集合
 
-CsvList 集合提供 [`Csv` 對象](../csv/index) 的集合。
+CsvList 集合提供 [`Csv` 物件](../csv/index) 的集合。
 
 ## 屬性
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Count`](count) | 檢索 Csv 對象的數目。 |
-| [`Item`](item) | 檢索指定索引的 [`Csv` 對象](../csv/index)。 |
+| [`Count`](count) | 檢索 Csv 物件的數目。 |
+| [`Item`](item) | 檢索指定索引的 [`Csv` 物件](../csv/index)。 |
 
 ## 方法
 
@@ -20,7 +20,7 @@ CsvList 集合提供 [`Csv` 對象](../csv/index) 的集合。
 
 ## 備註
 
-只有將集合分配給 Editor 對象的 [`CsvList` 屬性](../editor/csv_list) 時 (例如 `editor.CsvList = csvs;`)，對集合所做的變更 (包括對其 `Csv` 對象屬性所做的變更) 才會被儲存。
+只有將集合分配給 Editor 物件的 [`CsvList` 屬性](../editor/csv_list) 時 (例如 `editor.CsvList = csvs;`)，對集合所做的變更 (包括對其 `Csv` 物件屬性所做的變更) 才會被儲存。
 
 ## 範例
 

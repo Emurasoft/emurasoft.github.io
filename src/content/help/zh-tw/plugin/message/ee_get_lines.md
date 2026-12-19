@@ -1,6 +1,6 @@
 # EE\_GET\_LINES
 
-檢索在 EmEditor 中的行數。您能明確地發送該消息或用 [Editor\_DocGetLines](../macro/editor_docgetlines) 內嵌函式或 [Editor\_GetLines](../macro/editor_getlines) 內嵌函式。
+檢索在 EmEditor 中的行數。您能明確地傳送該訊息或用 [Editor\_DocGetLines](../macro/editor_docgetlines) 內嵌函式或 [Editor\_GetLines](../macro/editor_getlines) 內嵌函式。
 
 ```cpp
 EE_GET_LINES
@@ -30,4 +30,4 @@ lParam = hDoc;
 
 ## 返回值
 
-返回在 EmEditor 中的行數。如果最後的一行以回車結尾，那麼最後的一行也會被算在內。如果文字為空，返回 1。
+返回在 EmEditor 中的行數。如果最後的一行以歸位字元結尾，那麼最後的一行也會被算在內。如果文字為空，返回 1。

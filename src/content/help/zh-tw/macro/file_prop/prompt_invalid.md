@@ -1,4 +1,4 @@
-# PromptInvalid 屬性 (FileProp 對象)
+# PromptInvalid 屬性 (FileProp 物件)
 
 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **發現無效字元時進行提示** 核取方塊相對應。
 

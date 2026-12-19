@@ -1,6 +1,6 @@
 # Editor\_GetStatusA
 
-檢索顯示在狀態列上的 ANSI 文字。您能直接用該內嵌函式或明確地發送 [EE\_GET\_STATUSA 消息](../message/ee_get_statusa)。
+檢索顯示在狀態列上的 ANSI 文字。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_STATUSA 訊息](../message/ee_get_statusa)。
 
 ```cpp
 UINT_PTR Editor_GetStatusA( HWND hwnd, LPCSTR szStatus, UINT_PTR nBufSize );

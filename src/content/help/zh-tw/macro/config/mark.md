@@ -1,6 +1,6 @@
-# Mark 屬性 (Config 對象)
+# Mark 屬性 (Config 物件)
 
-檢索 [MarkProp 對象](../mark_prop/index)。
+檢索 [MarkProp 物件](../mark_prop/index)。
 
 ### \[JavaScript\]
 

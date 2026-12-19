@@ -1,6 +1,6 @@
 # Item 屬性 (Filters 集合)
 
-為指定的索引檢索 [Filter 對象](../filter/index)。
+為指定的索引檢索 [Filter 物件](../filter/index)。
 
 ### \[JavaScript\]
 

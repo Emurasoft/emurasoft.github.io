@@ -1,7 +1,7 @@
-# Backup 屬性 (Config 對象)
+# Backup 屬性 (Config 物件)
 
 檢索
-[BackupProp 對象](../backup_prop/index)。
+[BackupProp 物件](../backup_prop/index)。
 
 ### \[JavaScript\]
 

@@ -1,13 +1,13 @@
 # NoWrapList 集合
 
-NoWrapList 集合提供一個集合的 [NoWrapItem 對象](../no_wrap_item/index)。
+NoWrapList 集合提供一個集合的 [NoWrapItem 物件](../no_wrap_item/index)。
 
 ## 屬性
 
 | 屬性 | 說明 |
 | --- | --- |
 | [`Count`](count) | 檢索項目的總數。 |
-| [`Item`](item) | 為指定索引檢索 [NoWrapItem 對象](../no_wrap_item/index)。 |
+| [`Item`](item) | 為指定索引檢索 [NoWrapItem 物件](../no_wrap_item/index)。 |
 
 ## 方法
 

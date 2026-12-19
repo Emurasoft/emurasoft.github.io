@@ -1,7 +1,7 @@
 # Editor\_DocInfoEx
 
-檢索或設定用於 EmEditor 的資訊參數之一的值。您能直接用該內嵌函式或明確地發送
-[EE\_INFO\_EX 消息](../message/ee_info_ex)。
+檢索或設定用於 EmEditor 的資訊參數之一的值。您能直接用該內嵌函式或明確地傳送
+[EE\_INFO\_EX 訊息](../message/ee_info_ex)。
 
 ```cpp
 LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
@@ -15,7 +15,7 @@ LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 
 `nCmd`
 
-指定要檢索或設定的參數。命令條目請參考 [EE\_INFO](../message/ee_info) 消息。
+指定要檢索或設定的參數。命令條目請參考 [EE\_INFO](../message/ee_info) 訊息。
 
 `hDoc`
 

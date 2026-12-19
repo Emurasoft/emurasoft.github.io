@@ -1,4 +1,4 @@
-# scrollX 屬性（WebBar 對象）
+# scrollX 屬性（WebBar 物件）
 
 返回捲軸的水平位置。
 

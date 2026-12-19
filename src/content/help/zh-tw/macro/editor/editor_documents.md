@@ -1,4 +1,4 @@
-# Documents 屬性 (Editor 對象)
+# Documents 屬性 (Editor 物件)
 
 為目前開啟的文件，檢索 [Documents 集合](../documents/index)。
 

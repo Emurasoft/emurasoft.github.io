@@ -1,4 +1,4 @@
-# OnlyWord 屬性 (Regex 對象)
+# OnlyWord 屬性 (Regex 物件)
 
 設定或檢索規則運算式是否僅符合整個單字。
 

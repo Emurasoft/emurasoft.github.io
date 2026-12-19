@@ -1,4 +1,4 @@
-# Numbering 方法 (Document 對象)
+# Numbering 方法 (Document 物件)
 
 在游標位置或垂直選取處，插入編號。
 

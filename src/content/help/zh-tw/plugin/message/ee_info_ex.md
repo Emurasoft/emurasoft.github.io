@@ -1,6 +1,6 @@
 # EE\_INFO\_EX
 
-檢索或設定用於 EmEditor 的資訊參數之一的值。您能明確地發送該消息或用 [Editor\_DocInfoEx](../macro/editor_docinfoex) 內嵌函式。
+檢索或設定用於 EmEditor 的資訊參數之一的值。您能明確地傳送該訊息或用 [Editor\_DocInfoEx](../macro/editor_docinfoex) 內嵌函式。
 
 ```cpp
 EE_INFO_EX

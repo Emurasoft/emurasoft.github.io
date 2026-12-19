@@ -1,6 +1,6 @@
 # EE\_INSERT\_FILEW
 
-在游標處插入指定檔案內容。檔案名用一個 Unicode 字串指定。您能明確地發送該消息或用
+在游標處插入指定檔案內容。檔案名用一個 Unicode 字串指定。您能明確地傳送該訊息或用
 [Editor\_InsertFileW](../macro/editor_insertfilew) 內嵌函式。
 
 ```cpp

@@ -1,4 +1,4 @@
-# GetActivePointX 方法 (Selection 對象)
+# GetActivePointX 方法 (Selection 物件)
 
 返回游標位置處的欄號。
 

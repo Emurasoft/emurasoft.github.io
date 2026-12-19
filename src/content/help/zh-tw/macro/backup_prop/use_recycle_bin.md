@@ -1,4 +1,4 @@
-# UseRecycleBin 屬性 (BackupProp 對象)
+# UseRecycleBin 屬性 (BackupProp 物件)
 
 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **儲存備份到資源回收筒** 核取方塊對應。
 

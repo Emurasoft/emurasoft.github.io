@@ -1,4 +1,4 @@
-# Caption 屬性 (Window 對象)
+# Caption 屬性 (Window 物件)
 
 返回視窗的描述文字。
 

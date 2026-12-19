@@ -1,6 +1,6 @@
 # EE\_LOAD\_CONFIGA
 
-重新載入由一個 ANSI 字串指定名稱的組態。您能明確地發送該消息或用
+重新載入由一個 ANSI 字串指定名稱的組態。您能明確地傳送該訊息或用
 [Editor\_LoadConfigA](../macro/editor_loadconfiga)
 內嵌函式。
 

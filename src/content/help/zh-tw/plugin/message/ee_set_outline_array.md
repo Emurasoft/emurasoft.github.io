@@ -1,6 +1,6 @@
 # EE\_SET\_OUTLINE\_ARRAY
 
-為指定的多行設定大綱級別。您能明確地發送該消息或用
+為指定的多行設定大綱級別。您能明確地傳送該訊息或用
 [Editor\_SetOutlineArray](../macro/editor_setoutlinearray) 內嵌函式。
 
 ```cpp

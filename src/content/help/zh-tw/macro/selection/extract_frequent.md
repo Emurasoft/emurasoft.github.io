@@ -1,4 +1,4 @@
-# ExtractFrequent 方法 (Selection 對象)
+# ExtractFrequent 方法 (Selection 物件)
 
 將常用字串擷取到新文件中。
 

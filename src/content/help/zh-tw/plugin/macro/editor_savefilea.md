@@ -1,7 +1,7 @@
 # Editor\_SaveFileA
 
-儲存文字到一個指定的檔案中。檔案名稱被指定為一個 ANSI 字串。您能直接用該內嵌函式或明確地發送
-[EE\_SAVE\_FILEA](../message/ee_save_filea) 消息。
+儲存文字到一個指定的檔案中。檔案名稱被指定為一個 ANSI 字串。您能直接用該內嵌函式或明確地傳送
+[EE\_SAVE\_FILEA](../message/ee_save_filea) 訊息。
 
 ```cpp
 BOOL Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
@@ -23,7 +23,7 @@ BOOL Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
 
 ## 返回值
 
-如果消息成功，返回值不是零。如果消息不成功，返回值是零。
+如果訊息成功，返回值不是零。如果訊息不成功，返回值是零。
 
 ## 支援版本
 

@@ -1,4 +1,4 @@
-# ClassName 屬性 (Window 對象)
+# ClassName 屬性 (Window 物件)
 
 返回視窗的類別名稱。
 

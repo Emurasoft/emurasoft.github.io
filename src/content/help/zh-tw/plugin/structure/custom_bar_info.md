@@ -1,6 +1,6 @@
 # CUSTOM\_BAR\_INFO
 
-用於 [Editor\_CustomBarOpen](../macro/editor_custombaropen) 內嵌函式 ( [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) 消息) 中。
+用於 [Editor\_CustomBarOpen](../macro/editor_custombaropen) 內嵌函式 ( [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) 訊息) 中。
 
 ```cpp
 typedef struct _CUSTOM_BAR_INFO {
@@ -16,11 +16,11 @@ typedef struct _CUSTOM_BAR_INFO {
 
 `cbSize`
 
-\[in\] 以位元組為單位的資料結構大小。在發送 EE\_CUSTOM\_BAR\_OPEN 消息之前，把這個成員設為 sizeof( CUSTOM\_BAR\_INFO )。
+\[in\] 以位元組為單位的資料結構大小。在傳送 EE\_CUSTOM\_BAR\_OPEN 訊息之前，把這個成員設為 sizeof( CUSTOM\_BAR\_INFO )。
 
 `hwndCustomBar`
 
-\[out\] 當 EE\_CUSTOM\_BAR\_OPEN 消息成功時，到自訂顯示條視窗上的控制代碼會被儲存。
+\[out\] 當 EE\_CUSTOM\_BAR\_OPEN 訊息成功時，到自訂顯示條視窗上的控制代碼會被儲存。
 
 `hwndClient`
 

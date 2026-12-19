@@ -1,4 +1,4 @@
-# LogicalToSerial 方法 (Document 對象)
+# LogicalToSerial 方法 (Document 物件)
 
 將指定位置的邏輯坐標轉換為從 1 開始的串行位置。
 

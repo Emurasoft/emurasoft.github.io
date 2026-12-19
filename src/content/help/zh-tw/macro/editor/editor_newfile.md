@@ -1,4 +1,4 @@
-# NewFile 方法 (Editor 對象)
+# NewFile 方法 (Editor 物件)
 
 新建一個檔案。
 

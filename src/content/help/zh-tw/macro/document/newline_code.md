@@ -1,4 +1,4 @@
-# NewlineCode 屬性 (Document 對象)
+# NewlineCode 屬性 (Document 物件)
 
 檢索文件的目前的新行字元碼。
 

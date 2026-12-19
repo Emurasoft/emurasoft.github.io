@@ -1,4 +1,4 @@
-# IgnoreCase 屬性 (Regex 對象)
+# IgnoreCase 屬性 (Regex 物件)
 
 設定或檢索規則運算式是否忽略大小寫。
 

@@ -1,4 +1,4 @@
-# 多檔取代 (教程)
+# 多檔取代 (教學)
 
 要在指定路徑的多個檔案中取代字串，用 [ReplaceInFiles 方法](../editor/editor_replaceinfiles)。
 

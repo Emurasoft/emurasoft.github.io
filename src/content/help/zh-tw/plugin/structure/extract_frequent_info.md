@@ -1,6 +1,6 @@
 # EXTRACT\_FREQUENT\_INFO
 
-用於 [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 消息。
+用於 [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 訊息。
 
 ```cpp
 typedef struct _EXTRACT_FREQUENT_INFO {

@@ -1,6 +1,6 @@
 # EE\_OUTPUT\_STRING
 
-追加一個字串到輸出列中。您能明確地發送該消息或用 [Editor\_OutputString](../macro/editor_outputstring) 內嵌函式。
+追加一個字串到輸出列中。您能明確地傳送該訊息或用 [Editor\_OutputString](../macro/editor_outputstring) 內嵌函式。
 
 ```cpp
 EE_OUTPUT_STRING
@@ -28,7 +28,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## 返回值
 
-如果消息成功，返回值為非零值。如果消息不成功，返回值為零。
+如果訊息成功，返回值為非零值。如果訊息不成功，返回值為零。
 
 ## 支援版本
 

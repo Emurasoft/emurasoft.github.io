@@ -1,4 +1,4 @@
-# Save 方法 (Document 對象)
+# Save 方法 (Document 物件)
 
 儲存文件。
 

@@ -1,4 +1,4 @@
-# Global 屬性 (Regex 對象)
+# Global 屬性 (Regex 物件)
 
 設定或檢索全域旗標。
 

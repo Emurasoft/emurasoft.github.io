@@ -1,6 +1,6 @@
 # EE\_SET\_CONFIGA
 
-變更為一個用 ANSI 字串指定的組態。您能明確地發送該消息或用
+變更為一個用 ANSI 字串指定的組態。您能明確地傳送該訊息或用
 [Editor\_SetConfigA](../macro/editor_setconfiga)
 內嵌函式或 [Editor\_DocSetConfigA](../macro/editor_docsetconfiga) 內嵌函式。
 

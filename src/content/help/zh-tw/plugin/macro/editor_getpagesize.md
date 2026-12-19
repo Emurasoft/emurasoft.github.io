@@ -1,8 +1,8 @@
 # Editor\_GetPageSize
 
-檢索頁面大小。您能直接用該內嵌函式或明確地發送
+檢索頁面大小。您能直接用該內嵌函式或明確地傳送
 [EE\_GET\_PAGE\_SIZE](../message/ee_get_page_size)
-消息。
+訊息。
 
 ```cpp
 void Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );

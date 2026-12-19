@@ -1,4 +1,4 @@
-# print 方法 (Window 對象)
+# print 方法 (Window 物件)
 
 顯示「列印」對話方塊。
 
@@ -16,7 +16,7 @@ print
 
 ## 備註
 
-如果 Window 對象不是 EmEditor 視窗，會發生錯誤。
+如果 Window 物件不是 EmEditor 視窗，會發生錯誤。
 
 ## 版本
 
