@@ -16,7 +16,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 | 值 | 含義 |
 | --- | --- |
-| FLAG\_OPEN\_OUTPUT | 打開輸出列。 |
+| FLAG\_OPEN\_OUTPUT | 開啟輸出列。 |
 | FLAG\_CLOSE\_OUTPUT | 關閉輸出列。 |
 | FLAG\_FOCUS\_OUTPUT | 把鍵盤焦點設定到輸出列上。 |
 | FLAG\_CLEAR\_OUTPUT | 清除輸出列中的內容。 |

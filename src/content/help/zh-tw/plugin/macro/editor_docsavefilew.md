@@ -1,6 +1,6 @@
 # Editor\_DocSaveFileW
 
-儲存指定文檔中的文字到另一個指定的檔案中。檔案名稱被指定為一個 Unicode 字串。您能直接用該內嵌函式或明確地發送
+儲存指定文件中的文字到另一個指定的檔案中。檔案名稱被指定為一個 Unicode 字串。您能直接用該內嵌函式或明確地發送
 [EE\_SAVE\_FILEW](../message/ee_save_filew) 消息。
 
 ```cpp
@@ -15,7 +15,7 @@ BOOL Editor_DocSaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName 
 
 `iDoc`
 
-指定目標文檔的索引。如果指定值為 -1，目前的使用中的文檔會被設為目標文檔。
+指定目標文件的索引。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
 
 `bReplace`
 

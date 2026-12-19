@@ -1,6 +1,6 @@
 # Editor\_ToolbarOpen
 
-打開自訂工具列。您能直接用該內嵌函式或明確地發送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open)
+開啟自訂工具列。您能直接用該內嵌函式或明確地發送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open)
 消息。
 
 ```cpp

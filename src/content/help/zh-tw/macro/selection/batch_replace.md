@@ -26,11 +26,11 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 
 |     |     |
 | --- | --- |
-| eeFindExtract | 擷取符合的字串，並將其取代為取代字串。如果在 `nExFlags` 中未指定 eeExFindInsertColumn，則將結果擷取到新文檔中。此時，每個篩選必須使用規則運算式或數字範圍，並且取代字串不能為空。<br>如果在 `nExFlags` 中指定 eeExFindInsertColumn，則將結果插入為新欄。此時，CSV 文檔必須處於使用中狀態，並且必須選擇一欄或多欄。如果每個篩選不使用規則運算式或數字範圍，則取代字串必須為空，新欄將包含符合的字串。 |
+| eeFindExtract | 擷取符合的字串，並將其取代為取代字串。如果在 `nExFlags` 中未指定 eeExFindInsertColumn，則將結果擷取到新文件中。此時，每個篩選必須使用規則運算式或數字範圍，並且取代字串不能為空。<br>如果在 `nExFlags` 中指定 eeExFindInsertColumn，則將結果插入為新欄。此時，CSV 文件必須處於使用中狀態，並且必須選擇一欄或多欄。如果每個篩選不使用規則運算式或數字範圍，則取代字串必須為空，新欄將包含符合的字串。 |
 | eeFindMatchDotNL | 規則運算式 "." 符合換行符。 |
 | eeFindOutput | 把擷取結果顯示在輸出列中。一定要與 eeFindExtract 合用。 |
-| eeFindReplaceEmbeddedNL | 在 CSV 文檔中只符合嵌入式換行，不符合其他換行。 |
-| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有打開的文檔。 |
+| eeFindReplaceEmbeddedNL | 在 CSV 文件中只符合嵌入式換行，不符合其他換行。 |
+| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有開啟的文件。 |
 | eeFindReplaceQuiet | 狀態列上不顯示消息如果沒有找到任何字串的話。 |
 | eeFindReplaceSelOnly | 僅在選區內搜尋。 |
 | eeReplaceAll | 一次性全部取代。 |

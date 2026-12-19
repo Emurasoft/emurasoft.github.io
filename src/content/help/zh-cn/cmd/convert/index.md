@@ -11,8 +11,8 @@
 | **[首字母大写](../convert/capitalize)** | 让选区中每一个单词的首字母大写。 |
 | **[半角](../convert/zen_to_han)** | 转换全角字符为半角字符。 |
 | **[全角](../convert/han_to_zen)** | 转换半角字符为全角字符。 |
-| **[制表位化](../convert/tabify)** | 将空格转换为制表符。 |
-| **[非制表位化](../convert/untabify)** | 将制表符转换为空格。 |
+| **[将空格转换为制表符](../convert/tabify)** | 将空格转换为制表符。 |
+| **[将制表符转换为空格](../convert/untabify)** | 将制表符转换为空格。 |
 | **[增加行缩进](../convert/indent)** | 增加选定区域的行缩进。 |
 | **[减少行缩进](../convert/unindent)** | 减少选定区域的行缩进。 |
 | **[注释](../convert/edit_comment)** | 注释选定区域或当前行。 |
@@ -31,18 +31,18 @@
 | **[将 Unicode 转换为通用字符名称](../convert/encode_ucn)** | 将选中的文本用通用字符名称编码。 |
 | **[将百分比编码字符转换为 Unicode (当前编码)](../convert/decode_percent)** | 用当前编码把选中的百分比编码文本解码为 Unicode。 |
 | **[将 Unicode 转换为百分比编码 (当前编码)](../convert/encode_percent)** | 用当前编码对选中的文本进行百分比编码。 |
-| **[将百分比编码字符转换为 Unicode (UTF-8)](../convert/decode_percent_utf8)** | 用UTF-8编码把选中的百分比编码文本解码为 Unicode。 |
+| **[将百分号编码字符转换为 Unicode (UTF-8)](../convert/decode_percent_utf8)** | 用UTF-8编码把选中的百分比编码文本解码为 Unicode。 |
 | **[将 Unicode 转换为百分比编码 (UTF-8)](../convert/encode_percent_utf8)** | 用 UTF-8 编码对选中的文本进行百分比编码。 |
 | **[将 Base64 转换为纯文本 (当前编码)](../convert/decode_base64)** | 用当前编码把所选的 Base64 编码文本解码为纯文本。 |
 | **[将纯文本转换为 Base64 (当前编码)](../convert/encode_base64)** | 用当前编码将所选的纯文本编码为 Base64 编码。 |
 | **[将 Base64 转换为纯文本 (UTF-8)](../convert/decode_base64_utf8)** | 用 UTF-8 编码把所选的 Base64 编码文本解码为纯文本。 |
 | **[将纯文本转换为 Base64 (UTF-8)](../convert/encode_base64_utf8)** | 用 UTF-8 编码将所选的纯文本编码为 Base64 编码。 |
-| **[Base64 转换为二进制文件](../convert/decode_base64_binary)** | 把所选的 Base64 编码文本解码为一个二进制文件。 |
-| **[二进制文件转换为 Base64](../convert/encode_base64_binary)** | 对一个二进制文件进行 Base64 编码。 |
-| **[Unicode 标准化形式 C（规范组合）](../convert/unicode_norm_fc)** | 将 Unicode 标准化形式 C（规范组合）应用于所选字符串。 |
-| **[Unicode 标准化形式 D（规范分解）](../convert/unicode_norm_fd)** | 将 Unicode 标准化形式 D（规范分解）应用于所选字符串。 |
-| **[Unicode 标准化形式 KC（兼容组合）](../convert/unicode_norm_fkc)** | 将 Unicode 标准化形式 KC（兼容组合）应用于所选字符串。 |
-| **[Unicode 标准化形式 KD（兼容分解）](../convert/unicode_norm_fkd)** | 将 Unicode 标准化形式 KD（兼容分解）应用于所选字符串。 |
+| **[将 Base64 转换为二进制文件](../convert/decode_base64_binary)** | 把所选的 Base64 编码文本解码为一个二进制文件。 |
+| **[将二进制文件转换为 Base64](../convert/encode_base64_binary)** | 对一个二进制文件进行 Base64 编码。 |
+| **[Unicode 规范化形式 C（规范组合）](../convert/unicode_norm_fc)** | 将 Unicode 标准化形式 C（规范组合）应用于所选字符串。 |
+| **[Unicode 规范化形式 D（规范分解）](../convert/unicode_norm_fd)** | 将 Unicode 标准化形式 D（规范分解）应用于所选字符串。 |
+| **[Unicode 规范化形式 KC（兼容组合）](../convert/unicode_norm_fkc)** | 将 Unicode 标准化形式 KC（兼容组合）应用于所选字符串。 |
+| **[Unicode 规范化形式 KD（兼容分解）](../convert/unicode_norm_fkd)** | 将 Unicode 标准化形式 KD（兼容分解）应用于所选字符串。 |
 | **[Markdown 转 HTML](../convert/markdown_to_html)** | 将所选的文本从 Markdown 转换为 HTML。 |
 | **[HTML 转 Markdown](../convert/html_to_markdown)** | 将所选的文本从 HTML 转换为 Markdown。 |
 | **[Markdown 转纯文本](../convert/markdown_to_text)** | 将所选的文本从 Markdown 转换为纯文本。 |

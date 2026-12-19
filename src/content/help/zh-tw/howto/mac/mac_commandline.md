@@ -46,7 +46,7 @@ emeditor /cps 65001 /slf /sa out.txt in.txt
 用途 | 選項
 --|--
 開啟檔案 | `/l`, `/cl`, `/r`, `/rh`, `/cp`, `/c`, `/csv`, `/fast`, `/tail`, `/nr`, `/ncp`, `/ng`, `/pos`, `/fh`, `/ims`, `/rr`, `/eesln`
-新文檔、對話方塊 | `/n`, `/od`, `/i`, `/iq`, `/iqr`
+新文件、對話方塊 | `/n`, `/od`, `/i`, `/iq`, `/iqr`
 關閉 | `/ca`, `/car`, `/sca`
 比較 | `/cmp`
 列印 | `/p`

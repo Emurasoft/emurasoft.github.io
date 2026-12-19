@@ -32,7 +32,7 @@
 | ![](../../images/wrapbypage.webp)[按页面换行](../../cmd/view/wrap_by_paper) | 按页面宽度换行。 |
 | ![](../../images/fontpopup.webp)[字体](../../cmd/view/font) | 更改字体设定。 |
 | ![](../../images/properties.webp)[当前配置属性](../../cmd/tools/customize) | 更改当前选定配置的属性。 |
-| ![](../../images/allproperties.webp)[所有配置属性](../../cmd/tools/all_prop) | 更改所有配置的属性。 |
+| ![](../../images/allproperties.webp)[所有配置的属性](../../cmd/tools/all_prop) | 更改所有配置的属性。 |
 | ![](../../images/configpopup.webp)[选择配置（弹出菜单）](../../cmd/tools/config_popup) | 显示一个弹出菜单来选择配置。 |
 | ![](../../images/commonsettings.webp)[自定义](../../cmd/tools/common_settings) | 自定义常用应用程序设置。 |
 | ![](../../images/macrorecord.webp)[开始/停止宏录制](../../cmd/macros/quick_macro_record) | 开始或停止宏录制。 |
@@ -57,18 +57,18 @@
 | ![](../../images/macroselect.webp)[选择宏](../../cmd/macros/macro_select) | 选择一个宏。 |
 | ![](../../images/windowsplithorzfix.webp)[切换水平分割](../../cmd/window/window_split_horz_toggle) | 切换水平窗口分割。 |
 | ![](../../images/windowcombine.webp)[启用标签页](../../cmd/window/window_combine) | 合并多个窗口。 |
-| ![](../../images/increasefontsize.webp)[增大字体](../../cmd/view/increase_font_size) | 增大显示的字体大小。 |
-| ![](../../images/decreasefontsize.webp)[减小字体](../../cmd/view/decrease_font_size) | 减小显示的字体大小。 |
+| ![](../../images/increasefontsize.webp)[增大字体大小](../../cmd/view/increase_font_size) | 增大显示的字体大小。 |
+| ![](../../images/decreasefontsize.webp)[减小字体大小](../../cmd/view/decrease_font_size) | 减小显示的字体大小。 |
 | ![](../../images/replaceinfiles.webp)[在文件中替换](../../cmd/search/replace_in_files) | 替换多个文件中的文本。 |
-| ![](../../images/bookmarkprevwithin.webp)[当前文档中的上一个书签](../../cmd/bookmarks/bookmark_prev_within) | 去到当前窗口中的上一个书签处。 |
-| ![](../../images/bookmarknextwithin.webp)[当前文档中的下一个书签](../../cmd/bookmarks/bookmark_next_within) | 去到当前窗口中的下一个书签处。 |
+| ![](../../images/bookmarkprevwithin.webp)[转到当前文档中的上一个书签](../../cmd/bookmarks/bookmark_prev_within) | 去到当前窗口中的上一个书签处。 |
+| ![](../../images/bookmarknextwithin.webp)[转到当前文档中的下一个书签](../../cmd/bookmarks/bookmark_next_within) | 去到当前窗口中的下一个书签处。 |
 | ![](../../images/delete.webp)[删除](../../cmd/edit/delete) | 删除选定内容，或删除光标右边的字符。 |
 | ![](../../images/full_screen.webp)[布局 1](../../cmd/view/full_screen) | 切换全屏模式。 |
 | ![](../../images/sticky.webp)[粘滞垂直模式](../../cmd/edit/vertical_mode) | 切换粘滞垂直模式。 |
 | ![](../../images/outline_min.webp)[全部折叠](../../cmd/edit/outline_collapse_all) | 当显示大纲视图时折叠整个文档。 |
 | ![](../../images/outline_exp.webp)[全部展开](../../cmd/edit/outline_expand_all) | 当显示大纲视图时展开整个文档。 |
 | ![](../../images/save_as.webp)[另存为](../../cmd/file/file_save_as) | 使用一个新的名称保存当前文件。 |
-| ![](../../images/cycle_clipboard_ring.webp)[循环粘贴](../../cmd/edit/paste_history) | 在光标位置处插入剪贴板中的历史内容。 |
+| ![](../../images/cycle_clipboard_ring.webp)[循环剪贴板上的字符串](../../cmd/edit/paste_history) | 在光标位置处插入剪贴板中的历史内容。 |
 | ![](../../images/default_mode.webp)[标准模式](../../cmd/csv/mode_normal) | 清除 CSV (逗号分隔)，TSV (制表符分隔)，以及 DSV (分隔符分隔) 模式。 |
 | ![](../../images/csv.webp)[CSV 模式](../../cmd/csv/mode_csv) | 选择 CSV (逗号分隔) 模式。 |
 | ![](../../images/tsv.webp)[TSV 模式](../../cmd/csv/mode_tsv) | 选择 TSV (制表符分隔) 模式。 |
@@ -94,7 +94,7 @@
 | ![](../../images/uni2html24x16.webp)[将 Unicode 转换为 HTML/XML 数字字符引用](../../cmd/convert/encode_html_char_ref) | 把选中的文本编码为 HTML/XML 数字字符引用。 |
 | ![](../../images/ucs2uni24x16.webp)[将通用字符名称转换为 Unicode](../../cmd/convert/decode_ucn) | 解码选中的选中的通用字符名称文本。 |
 | ![](../../images/uni2ucs24x16.webp)[将 Unicode 转换为通用字符名称](../../cmd/convert/encode_ucn) | 将选中的文本用通用字符名称编码。 |
-| ![](../../images/spelling24x16.webp)[拼写检查](../../cmd/edit/spell_toggle) | 对文档进行拼写检查。 |
+| ![](../../images/spelling24x16.webp)[进行拼写检查](../../cmd/edit/spell_toggle) | 对文档进行拼写检查。 |
 | ![](../../images/emeditor12_toggle_find_bar_button.webp)[查找工具栏](../../cmd/view/show_find_bar) | 显示或隐藏查找工具栏。 |
 | ![](../../images/emeditor12_back_button.webp)[后退](../../cmd/edit/caret_back) | 移动光标至上一位置。 |
 | ![](../../images/emeditor12_forward_button.webp)[前进](../../cmd/edit/caret_forward) | 移动光标至下一位置。 |
@@ -112,7 +112,7 @@
 | ![](../../images/markdown_code.webp)[代码](../../cmd/edit/markdown_code) | 切换代码样式。 |
 | ![](../../images/markdown_clear.webp)[清除所有格式](../../cmd/edit/markdown_clear) | 清除所选文本的粗体和斜体格式。 |
 | ![](../../images/hyperlink.webp)[超链接](../../cmd/edit/markdown_hyperlink) | 插入超链接。 |
-| ![](../../images/remove_hyperlinks.webp)[移除超链接](../../cmd/edit/markdown_remove_hyperlinks) | 移除超链接。 |
+| ![](../../images/remove_hyperlinks.webp)[删除超链接](../../cmd/edit/markdown_remove_hyperlinks) | 移除超链接。 |
 | ![](../../images/image.webp)[图像](../../cmd/edit/markdown_image) | 插入一个图像。 |
 | ![](../../images/table.webp)[表格](../../cmd/edit/markdown_table) | 插入表格。 |
 | ![](../../images/hr.webp)[水平线](../../cmd/edit/markdown_hr) | 插入水平线。 |

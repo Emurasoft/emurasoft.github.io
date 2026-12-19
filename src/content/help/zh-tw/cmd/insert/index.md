@@ -6,21 +6,21 @@
 | **[日期和時間](../insert/insert_date_time)** | 插入日期和時間。 |
 | **[插入抑音符號](../insert/insert_grave)** | 以輸入字母、\` 或 "的方式插入帶抑音符號的字元。 |
 | **[插入尖音符號](../insert/insert_acute)** | 以輸入字母、' 或 "的方式插入帶尖音符號的字元。 |
-| **[插入抑揚符號](../insert/insert_circumflex)** | 以輸入字母的方式插入帶抑揚符號的字元。 |
+| **[插入揚抑符號](../insert/insert_circumflex)** | 以輸入字母的方式插入帶抑揚符號的字元。 |
 | **[插入波狀符號](../insert/insert_tilde)** | 以鍵入字母的方式插入帶波狀符號的字元。 |
 | **[插入分音符號](../insert/insert_diaeresis)** | 以鍵入字母或空格的方式插入帶分音符號的字元。 |
 | **[插入圓環重音符號](../insert/insert_ring_above)** | 以鍵入a, u, A, U或空格的方式插入帶圓環重音符號的字元。 |
 | **[插入連字符號](../insert/insert_ligature)** | 以鍵入a, o, s, A或O的方式插入連字符號。 |
 | **[插入下加符號](../insert/insert_cedilla)** | 以鍵入c或C的方式插入一個下加符號。 |
 | **[插入畫線符號](../insert/insert_stroke)** | 以鍵入o, l, e, O, L, E, A或C的方式插入帶畫線符號的字元，或以鍵入c的方式插入美分符號。 |
-| **[插入變音符號](../insert/insert_caron)** | 以輸入字母或空格的方式插入帶變音符號的字元。 |
+| **[插入抑揚符號](../insert/insert_caron)** | 以輸入字母或空格的方式插入帶變音符號的字元。 |
 | **[插入長音符號](../insert/insert_macron)** | 以鍵入字母或空格的方式插入帶長音符號的字元。 |
 | **[插入倒轉的問號](../insert/insert_inverted_question)** | 插入一個倒轉的問號。 |
 | **[插入倒轉的驚嘆號](../insert/insert_inverted_exclamation)** | 插入一個倒轉的驚嘆號。 |
-| **[插入版權符](../insert/insert_copyright)** | 插入版權符號。 |
-| **[插入註冊符](../insert/insert_registered)** | 插入註冊符號。 |
-| **[插入商標符](../insert/insert_trademark)** | 插入商標符號。 |
-| **[插入歐元符](../insert/insert_euro)** | 插入歐元符號。 |
+| **[插入版權符號](../insert/insert_copyright)** | 插入版權符號。 |
+| **[插入註冊符號](../insert/insert_registered)** | 插入註冊符號。 |
+| **[插入商標符號](../insert/insert_trademark)** | 插入商標符號。 |
+| **[插入歐元符號](../insert/insert_euro)** | 插入歐元符號。 |
 | **[插入特殊字元](../insert/insert_control)** | 插入一個特殊字元。 |
 | **[插入表情符號](../insert/insert_emoji)** | 開啟 Windows 表情符號面板，插入表情符號、顏文字和符號。 |
 | **[編號](../insert/numbering)** | 在目前的游標或垂直選區中插入編號。 |

@@ -4,9 +4,9 @@
 | --- | --- |
 | **[设置或清除书签](../bookmarks/bookmark_toggle)** | 为当前行设置书签,或清除当前行的书签。 |
 | **[设置书签](../bookmarks/bookmark_set)** | 在当前行设置书签。 |
-| **[重置书签](../bookmarks/bookmark_reset)** | 清除当前行的书签。 |
-| **[当前文档中的下一个书签](../bookmarks/bookmark_next_within)** | 转到当前文档中的下一个书签。 |
-| **[当前文档中的上一个书签](../bookmarks/bookmark_prev_within)** | 转到当前文档中的上一个书签。 |
+| **[清除书签](../bookmarks/bookmark_reset)** | 清除当前行的书签。 |
+| **[转到当前文档中的下一个书签](../bookmarks/bookmark_next_within)** | 转到当前文档中的下一个书签。 |
+| **[转到当前文档中的上一个书签](../bookmarks/bookmark_prev_within)** | 转到当前文档中的上一个书签。 |
 | **[当前文档中的下一个书签 (循环)](../bookmarks/bookmark_next_around)** | 转到当前文档的下一个书签处，如果找不到，就转到当前文档的第一个书签处。 |
 | **[当前文档中的上一个书签 (循环)](../bookmarks/bookmark_prev_around)** | 转到当前文档的上一书签处，如果找不到，就转到当前文档的最后一个书签处。 |
 | **[清除当前文档中的所有书签](../bookmarks/bookmark_clear)** | 清除当前文档中的所有书签。 |

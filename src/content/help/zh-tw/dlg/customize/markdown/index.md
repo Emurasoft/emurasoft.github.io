@@ -4,19 +4,19 @@
 
 ## 「自動顯示 Markdown 工具列」核取方塊
 
-如果勾選了該核取方塊，EmEditor 會在打開 Markdown 檔案時自動顯示 Markdown 工具列。
+如果勾選了該核取方塊，EmEditor 會在開啟 Markdown 檔案時自動顯示 Markdown 工具列。
 
 ## 「自動切換到 Markdown 設計視圖」核取方塊
 
-如果勾選了該核取方塊，EmEditor 會在打開 Markdown 檔案時自動切換到 Markdown 設計視圖。
+如果勾選了該核取方塊，EmEditor 會在開啟 Markdown 檔案時自動切換到 Markdown 設計視圖。
 
 ## 「超連結可以省略 .md 檔案副檔名」核取方塊
 
 如果勾選了該核取方塊，你可以在超連結中省略 .md 檔案副檔名。
 
-## 「為 AI 響應建立新文檔時切換到 Markdown 檢視」核取方塊
+## 「為 AI 響應建立新文件時切換到 Markdown 檢視」核取方塊
 
-如果勾選了該核取方塊，EmEditor 會在為 AI 響應建立新文檔時切換到 Markdown 檢視。
+如果勾選了該核取方塊，EmEditor 會在為 AI 響應建立新文件時切換到 Markdown 檢視。
 
 ## 「轉義這些字元」核取方塊
 

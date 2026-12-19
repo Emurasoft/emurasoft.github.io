@@ -32,15 +32,15 @@ typedef struct _BATCH_INFO {
 | FLAG\_FIND\_BOOKMARK | 在有符合的字串的行上設定書籤。 |
 | FLAG\_FIND\_COUNT | 計算符合字串的出現次數。 |
 | FLAG\_FIND\_COUNT\_FREQUENCY | 根據抽出結果建立一個常用字串表。必須與 FLAG\_FIND\_EXTRACT 和 FLAG\_FIND\_OUTPUT\_DISPLAY 合用。必須啟用視窗標籤頁。 |
-| FLAG\_FIND\_EMBEDDED\_NL | 符合 CSV 文檔中的嵌入式換行符，不符合其他換行符。 |
+| FLAG\_FIND\_EMBEDDED\_NL | 符合 CSV 文件中的嵌入式換行符，不符合其他換行符。 |
 | FLAG\_FIND\_EOL | 規則運算式 ‘$’ 可符合選取部分的末尾。 |
-| FLAG\_FIND\_EXTRACT | 把符合的行抽出到一個新的文檔中。 |
+| FLAG\_FIND\_EXTRACT | 把符合的行抽出到一個新的文件中。 |
 | FLAG\_FIND\_FUZZY | 使用模糊比對。 |
 | FLAG\_FIND\_LOOKAROUND | 只在選區內進行規則運算式搜尋時用合樣判斷提示。 |
 | FLAG\_FIND\_MULTI | 執行 **多項尋找/取代全部**。如果未指定，則執行 **批次尋找/取代全部**。 |
 | FLAG\_FIND\_NEXT | 從游標處往下搜尋字串。如果沒有設定該旗標，則往上搜尋字串。 |
 | FLAG\_FIND\_NO\_PROMPT | 禁止顯示對話方塊即使沒有找到任何字串。 |
-| FLAG\_FIND\_OPEN\_DOC | 在同一個框架視窗中，搜尋所有打開的文檔。 |
+| FLAG\_FIND\_OPEN\_DOC | 在同一個框架視窗中，搜尋所有開啟的文件。 |
 | FLAG\_FIND\_OUTPUT | 將抽出結果顯示為匯出欄中的清單。必須與 FLAG\_FIND\_EXTRACT 結合使用。 |
 | FLAG\_FIND\_REGEX\_BOOST | 把 Boost.Regex 作為規則運算式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 把 Onigmo 作為規則運算式引擎，Ruby 語法。 |

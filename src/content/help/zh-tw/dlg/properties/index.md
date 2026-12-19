@@ -32,9 +32,9 @@ reset/index
 
 [\[Tab/縮排\] 對話方塊](general/indent/index) (在 [**一般** 頁面](general/index) 上選擇 **「Tab/縮排」** 按鈕)
 
-[\[新增檔案詳細信息\] 對話方塊](file/new_details/index) (在 [**檔案** 頁面](file/index) 上選擇 **「新增檔案」** 按鈕)
+[\[新增檔案詳細資料\] 對話方塊](file/new_details/index) (在 [**檔案** 頁面](file/index) 上選擇 **「新增檔案」** 按鈕)
 
-[\[儲存詳細信息\] 對話方塊](file/save_details/index) (在 [**檔案** 頁面](file/index) 上選擇 **「儲存中」** 按鈕)
+[\[儲存詳細資料\] 對話方塊](file/save_details/index) (在 [**檔案** 頁面](file/index) 上選擇 **「儲存中」** 按鈕)
 
 [\[自訂字型\] 對話方塊](font/index) (在 [**顯示** 頁面](display/index) 上或 [**列印** 頁面](print/index) 上)選擇 **「字型」** 按鈕)
 

@@ -1,6 +1,6 @@
 # SaveAll 方法 (Editor 對象)
 
-儲存所有目前打開的檔案。
+儲存所有目前開啟的檔案。
 
 ### \[JavaScript\]
 

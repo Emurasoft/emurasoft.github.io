@@ -6,7 +6,7 @@
 
 ## 說明
 
-在「EmEditor 說明」中打開有關「如何購買」的章節。此命令在 Microsoft Store 版本中無法使用。
+在「EmEditor 說明」中開啟有關「如何購買」的章節。此命令在 Microsoft Store 版本中無法使用。
 
 ## 運行方法
 

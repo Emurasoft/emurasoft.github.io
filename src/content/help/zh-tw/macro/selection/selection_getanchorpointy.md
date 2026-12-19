@@ -23,7 +23,7 @@ yPos = document.selection.GetAnchorPointY( nFlags )
 |     |     |
 | --- | --- |
 | eePosView | 返回檢視中的行號。 |
-| eePosLogical | 返回邏輯行號，取決於從文檔起始位置開始的新行數。 |
+| eePosLogical | 返回邏輯行號，取決於從文件起始位置開始的新行數。 |
 | eePosCellLogical | 邏輯坐標中的 CSV 儲存格單位。 |
 | eePosCellView | 顯示坐標中的 CSV 儲存格單位。 |
 

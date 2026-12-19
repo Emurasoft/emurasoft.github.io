@@ -56,7 +56,7 @@ typedef struct _CLIP_INFO {
 | SEL\_TYPE\_CHAR | 剪貼簿格式是標準文字。 |
 | SEL\_TYPE\_LINE | 剪貼簿格式是文字行。 |
 | SEL\_TYPE\_BOX | 剪貼簿格式是文字的垂直選區。 |
-| SEL\_TYPE\_CELL | 剪貼簿格式是 CSV 文檔的儲存格。 |
+| SEL\_TYPE\_CELL | 剪貼簿格式是 CSV 文件的儲存格。 |
 
 下列值可以與這個欄位組合。
 

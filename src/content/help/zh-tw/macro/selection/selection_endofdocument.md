@@ -1,6 +1,6 @@
 # EndOfDocument 方法 (Selection 對象)
 
-把游標移到文檔末尾。
+把游標移到文件末尾。
 
 ### \[JavaScript\]
 

@@ -15,7 +15,7 @@ BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCSTR szFileName );
 
 `plfi`
 
-指標至一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileA 會透過屬性中預設的方式打開一個檔案。
+指標至一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileA 會透過屬性中預設的方式開啟一個檔案。
 
 `szFileName`
 
@@ -23,4 +23,4 @@ BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCSTR szFileName );
 
 ## 返回值
 
-如果檔案成功打開，返回值就不是零。如果無法打開檔案，返回值是零。
+如果檔案成功開啟，返回值就不是零。如果無法開啟檔案，返回值是零。

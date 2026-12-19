@@ -5,7 +5,7 @@
 EmEditor Professional 預設包含以下的外掛程式。 (字數統計外掛程式不使用自訂工具條。)
 
 - [檔案總管外掛程式](../howto/plugin/plugin_explorer)
-- [打開的文檔外掛程式](../howto/plugin/plugin_opendocuments)
+- [開啟的文件外掛程式](../howto/plugin/plugin_opendocuments)
 - [搜尋外掛程式](../howto/plugin/plugin_search)
 - [程式碼片段外掛程式](../howto/plugin/plugin_snippets)
 - [網頁預覽外掛程式](../howto/plugin/plugin_webpreview)

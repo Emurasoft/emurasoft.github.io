@@ -48,7 +48,7 @@ typedef struct _EXTRACT_FREQUENT_INFO {
 | 值 | 含義 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大小寫需符合。 |
-| FLAG\_FIND\_OPEN\_DOC | 在同一個框架視窗中，搜尋所有打開的文檔。 |
+| FLAG\_FIND\_OPEN\_DOC | 在同一個框架視窗中，搜尋所有開啟的文件。 |
 | FLAG\_FIND\_SEL\_ONLY | 僅在選區內搜尋。 |
 
 `pszIgnore`

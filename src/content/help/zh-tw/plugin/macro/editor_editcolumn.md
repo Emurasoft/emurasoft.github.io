@@ -1,6 +1,6 @@
 # Editor\_EditColumn
 
-移動，複製，刪除，或合併目前的 CSV 文檔中的指定欄。您能直接用該內嵌函式或明確地發送 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 消息。
+移動，複製，刪除，或合併目前的 CSV 文件中的指定欄。您能直接用該內嵌函式或明確地發送 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 消息。
 
 ```cpp
 HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );

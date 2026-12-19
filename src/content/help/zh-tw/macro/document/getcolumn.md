@@ -37,7 +37,7 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 
 `yTop`
 
-指定要檢索的第一行的行號（從 1 開始）。如果為零或省略，則指定文檔的第一行。
+指定要檢索的第一行的行號（從 1 開始）。如果為零或省略，則指定文件的第一行。
 
 `yLines`
 
@@ -45,7 +45,7 @@ str = document.GetColumn( iColumn, strDelimiter, flags, yTop, yLines )
 
 ## 範例
 
-以下範例檢索第一欄，並插入一個與第一欄長度相同的新欄作為第二欄。執行此巨集之前，CSV 文檔必須是使用中的文檔。 由於使用換行符號(\\n, Chr(10)) 作為分隔符，我們假定每個儲存格不包含換行符。
+以下範例檢索第一欄，並插入一個與第一欄長度相同的新欄作為第二欄。執行此巨集之前，CSV 文件必須是使用中的文件。 由於使用換行符號(\\n, Chr(10)) 作為分隔符，我們假定每個儲存格不包含換行符。
 
 ### \[JavaScript\]
 

@@ -24,19 +24,19 @@ typedef struct _TEMP_INFO {
 
 `pszTempText`
 
-指定要打開一個新文檔的記憶體中的臨時文字檔案。
+指定要開啟一個新文件的記憶體中的臨時文字檔案。
 
 `pszTitle`
 
-指定新文檔的標題。
+指定新文件的標題。
 
 `pszIconPath`
 
-指定用於新文檔的圖示的路徑以及檔案名稱。
+指定用於新文件的圖示的路徑以及檔案名稱。
 
 `pszConfig`
 
-指定新文檔應使用的組態名稱。
+指定新文件應使用的組態名稱。
 
 `ptInitialCaret`
 
@@ -56,10 +56,10 @@ typedef struct _TEMP_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| TEMP\_INFO\_OPEN | 打開一個臨時文字檔案如果 nID 為零。啟動已存在的臨時文字檔案如果 nID 不是零。 |
+| TEMP\_INFO\_OPEN | 開啟一個臨時文字檔案如果 nID 為零。啟動已存在的臨時文字檔案如果 nID 不是零。 |
 | TEMP\_INFO\_CLOSE | 關閉用 nID 指定的臨時文字檔案。 |
 | TEMP\_INFO\_SAVE | 儲存用 nID 指定的臨時文字檔案。 |
-| TEMP\_INFO\_NO\_ID | 打開一個臨時文字檔案，不設定 ID。使用此旗標打開的文檔可以在使用者選擇 **「檔案」** 功能表中的 **「另存新檔」** 時儲存到檔案中。 |
+| TEMP\_INFO\_NO\_ID | 開啟一個臨時文字檔案，不設定 ID。使用此旗標開啟的文件可以在使用者選擇 **「檔案」** 功能表中的 **「另存新檔」** 時儲存到檔案中。 |
 
 在 [EVENT\_TEMP\_SAVING](../event/index) 事件中，如果 nID 指定的臨時文字檔案正在被關閉，則此欄位為 TEMP\_INFO\_QUIT。[EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息會忽略 TEMP\_INFO\_QUIT。
 

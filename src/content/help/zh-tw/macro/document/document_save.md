@@ -1,6 +1,6 @@
 # Save 方法 (Document 對象)
 
-儲存文檔。
+儲存文件。
 
 ### \[JavaScript\]
 

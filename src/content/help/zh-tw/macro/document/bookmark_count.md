@@ -1,6 +1,6 @@
 # BookmarkCount 屬性 (Document 對象)
 
-檢索文檔中的書籤數。
+檢索文件中的書籤數。
 
 ### \[JavaScript\]
 

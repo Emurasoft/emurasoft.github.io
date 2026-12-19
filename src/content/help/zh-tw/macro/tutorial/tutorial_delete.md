@@ -43,7 +43,7 @@ document.selection.DeleteLeft 15
 | 刪除一行。 | document.selection.SelectLine();<br> document.selection.Delete(); |
 | 刪除游標左邊的行。 | document.selection.StartOfLine(true, eeLineLogical);<br> document.selection.Delete(); |
 | 刪除游標右邊的行。 | document.selection.EndOfLine(true, eeLineLogical);<br> document.selection.Delete(); |
-| 刪除整個文檔。 | document.selection.SelectAll();<br> document.selection.Delete(); |
+| 刪除整個文件。 | document.selection.SelectAll();<br> document.selection.Delete(); |
 
 ### \[VBScript\]
 
@@ -55,4 +55,4 @@ document.selection.DeleteLeft 15
 | 刪除一行。 | document.selection.SelectLine<br> document.selection.Delete |
 | 刪除游標左邊的行。 | document.selection.StartOfLine True, eeLineLogical<br> document.selection.Delete |
 | 刪除游標右邊的行。 | document.selection.EndOfLine True, eeLineLogical<br> document.selection.Delete |
-| 刪除整個文檔。 | document.selection.SelectAll<br> document.selection.Delete |
+| 刪除整個文件。 | document.selection.SelectAll<br> document.selection.Delete |

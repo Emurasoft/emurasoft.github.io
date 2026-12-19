@@ -29,10 +29,10 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 僅檢查相鄰兩行。這個旗標在文檔已排序後才可用。 |
+| MANAGE\_DUPLICATES\_ADJACENT\_ONLY | 僅檢查相鄰兩行。這個旗標在文件已排序後才可用。 |
 | MANAGE\_DUPLICATES\_BOOKMARK | 把重複行設為書籤。如果沒有指定該旗標，會刪除複製行。 |
 | MANAGE\_DUPLICATES\_IGNORE\_CASE | 忽略大小寫。 |
-| MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | 刪除或把 CSV 文檔中的重複行設為書籤時，忽略所有空白儲存格。當指定多個欄時，指定欄中的所有儲存格必須為空以便忽略儲存格。 |
+| MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | 刪除或把 CSV 文件中的重複行設為書籤時，忽略所有空白儲存格。當指定多個欄時，指定欄中的所有儲存格必須為空以便忽略儲存格。 |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | 在刪除或設重複行為書籤時，忽略空白行。 |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | 刪除或把全部的重複行設為書籤。 |
 | MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | 當存在垂直選取或多重選取時，僅檢查選取的字串。此常數的名稱在 plugin.h 中拼寫為 "DUPLIDATES"。 |
@@ -60,7 +60,7 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 `pszInsert`
 
-指定在合併 CSV 文檔中垂直相鄰的重複儲存格時要插入的字串。
+指定在合併 CSV 文件中垂直相鄰的重複儲存格時要插入的字串。
 
 `nCombineFlags`
 

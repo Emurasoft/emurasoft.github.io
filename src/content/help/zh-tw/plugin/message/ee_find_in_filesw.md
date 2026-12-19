@@ -1,6 +1,6 @@
 # EE\_FIND\_IN\_FILESW
 
-在指定路徑的多個檔案中搜尋一個 Unicode 字串。被搜尋的檔案列表會顯示在目前視窗內。如果目前文檔被修改，EmEditor 會顯示是否將更改儲存到目前檔案的提示消息框。您能明確地發送該消息或用
+在指定路徑的多個檔案中搜尋一個 Unicode 字串。被搜尋的檔案列表會顯示在目前視窗內。如果目前文件被修改，EmEditor 會顯示是否將更改儲存到目前檔案的提示消息框。您能明確地發送該消息或用
 [Editor\_FindInFiles](../macro/editor_findinfiles)、[Editor\_FindInFilesW](../macro/editor_findinfilesw) 或 [Editor\_BatchFindInFiles](../macro/editor_batchfindinfiles) 內嵌函式。
 
 ```cpp

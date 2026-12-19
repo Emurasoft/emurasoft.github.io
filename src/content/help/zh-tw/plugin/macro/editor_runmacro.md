@@ -66,7 +66,7 @@ HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR psz
 | --- | --- |
 | S\_OK | 成功。 |
 | S\_FALSE | 存在一個巨集錯誤，如語法錯誤。 |
-| S\_EDIT\_TEMP | 存在一個巨集錯誤，但無法打開原始碼來編輯因為原始碼不是一個文字檔案。調用方應當用被按照 pptErrorPos 參數提供的資訊設定的游標位置來打開原始檔案。 |
+| S\_EDIT\_TEMP | 存在一個巨集錯誤，但無法開啟原始碼來編輯因為原始碼不是一個文字檔案。調用方應當用被按照 pptErrorPos 參數提供的資訊設定的游標位置來開啟原始檔案。 |
 | E\_FAIL | 存在一個嚴重錯誤。 |
 
 ## 支援版本

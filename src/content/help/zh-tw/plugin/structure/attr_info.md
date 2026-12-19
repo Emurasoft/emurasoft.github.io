@@ -29,8 +29,8 @@ typedef struct _ATTR_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| AI\_NEED\_CONFIG\_SCOPE | 需要組態名稱 (範圍) 在使用中的文檔上的指定位置處。 |
-| AI\_NEED\_CONFIG\_DOC | 需要為使用中的文檔選取的組態名稱。 |
+| AI\_NEED\_CONFIG\_SCOPE | 需要組態名稱 (範圍) 在使用中的文件上的指定位置處。 |
+| AI\_NEED\_CONFIG\_DOC | 需要為使用中的文件選取的組態名稱。 |
 | AI\_NEED\_ATTR\_SUB | 需要指定位置處的屬性 (nAttr)。 |
 | AI\_NEED\_ALL | 需要以上全部資訊。 |
 
@@ -48,11 +48,11 @@ typedef struct _ATTR_INFO {
 
 `szConfigScope`
 
-\[Out\] 該成員包含組態名稱 (範圍) 在使用中的文檔上指定位置處，如果 nFlags 包含 AI\_NEED\_CONFIG\_SCOPE。
+\[Out\] 該成員包含組態名稱 (範圍) 在使用中的文件上指定位置處，如果 nFlags 包含 AI\_NEED\_CONFIG\_SCOPE。
 
 `szConfigDoc`
 
-\[Out\] 該成員包含為使用中的文檔選取的組態名稱如果 nFlags 包含 AI\_NEED\_CONFIG\_DOC。
+\[Out\] 該成員包含為使用中的文件選取的組態名稱如果 nFlags 包含 AI\_NEED\_CONFIG\_DOC。
 
 ## 支援版本
 

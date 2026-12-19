@@ -21,7 +21,7 @@ EmEditor 框架視窗或 EmEditor 檢視的視窗控制代碼。
 
 | 值 | 含義 |
 | --- | --- |
-| EPGI\_ALLOW\_OPEN\_SAME\_GROUP | 如果外掛程式允許 EmEditor 在同一個群組中打開新檔案，則返回 TRUE。 |
+| EPGI\_ALLOW\_OPEN\_SAME\_GROUP | 如果外掛程式允許 EmEditor 在同一個群組中開啟新檔案，則返回 TRUE。 |
 | EPGI\_ALLOW\_MULTIPLE\_INSTANCES | 如果外掛程式支援多個執行個體，則返回 TRUE。要允許外掛程式同時在多個框架中執行，這個消息應該返回 TRUE。請注意，當多個執行個體執行時，全域變數是共用的。 |
 | EPGI\_MAX\_EE\_VERSION | 返回支援的 EmEditor 的最新版本號 \* 1000。EmEditor 不會發送。 |
 | EPGI\_MIN\_EE\_VERSION | 返回支援的 EmEditor 最舊的版本號 \* 1000。EmEditor 不會發送。 |

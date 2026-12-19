@@ -1,6 +1,6 @@
 # Compare 方法 (Editor 對象)
 
-比較兩個文檔。必須啟用標籤頁，否則會發生錯誤。
+比較兩個文件。必須啟用標籤頁，否則會發生錯誤。
 
 ### \[JavaScript\]
 
@@ -23,7 +23,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 |     |     |
 | --- | --- |
 | eeCompareGenerateReport | 產生一個報告檔案。必須在 strResultFileName 中指定路徑名。 |
-| eeCompareOpenReport | 打開報告檔案。必須指定 eeCompareGenerateReport。 |
+| eeCompareOpenReport | 開啟報告檔案。必須指定 eeCompareGenerateReport。 |
 | eeCompareQuality1 | 搜尋附近行的最快的方法。 |
 | eeCompareQuality2 | 較快的方法。 |
 | eeCompareQuality3 | 中等速度。 |
@@ -36,11 +36,11 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeCompareReset | 重設比較或同步捲動模式並清除比較結果。 |
 | eeCompareResetAfter | 重設比較或同步捲動模式並在比較和報告產生後清除比較結果。另外，必須被指定 eeCompareGenerateReport。 |
 | eeCompareRestorePos | 完成後還原視窗位置。 |
-| eeCompareSplitVert | 垂直分割視窗以顯示文檔。 |
+| eeCompareSplitVert | 垂直分割視窗以顯示文件。 |
 | eeCompareSwitchNoWrap | 切換到不換行。 |
 | eeCompareSyncCaret | 同步游標位置。 |
 | eeCompareSyncScrollHorz | 同步水平捲動。 |
-| eeCompareSyncScrollOnly | 顯示比較文檔但不用醒目提示差異。 |
+| eeCompareSyncScrollOnly | 顯示比較文件但不用醒目提示差異。 |
 | eeCompareSyncScrollVert | 同步垂直捲動。 |
 | eeCompareTileHorz | 水平平鋪檔案。 |
 | eeCompareTileVert | 垂直平鋪檔案。 |
@@ -54,11 +54,11 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 
 `strDocument1`
 
-指定用於標識第一個文檔的字串。該值可以是檔案名，帶完整路徑的檔案名或一個冒號 (:) 後跟目前群組中的文檔索引。 例如，"filename.csv"，"C:\\data\\filename.csv" (在 JavaScript 中是"C:\\\\data\\\\filename.csv")，或 ":2"。如果 strDocument1 和 strDocument2 都為空字串，EmEditor 將選擇最近使用的文檔。
+指定用於標識第一個文件的字串。該值可以是檔案名，帶完整路徑的檔案名或一個冒號 (:) 後跟目前群組中的文件索引。 例如，"filename.csv"，"C:\\data\\filename.csv" (在 JavaScript 中是"C:\\\\data\\\\filename.csv")，或 ":2"。如果 strDocument1 和 strDocument2 都為空字串，EmEditor 將選擇最近使用的文件。
 
 `strDocument2`
 
-指定用於標識第二個文檔的字串。該值的格式與 strDocument1 相同。
+指定用於標識第二個文件的字串。該值的格式與 strDocument1 相同。
 
 `strResultFileName`
 
@@ -70,9 +70,9 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 
 |     |     |
 | --- | --- |
-| eeDiff | 兩個文檔不相同。 |
-| eeMatched | 兩個文檔相同。 |
-| eeMatchedIgnored | 除了被忽略的地方外，兩個文檔是相同的。 |
+| eeDiff | 兩個文件不相同。 |
+| eeMatched | 兩個文件相同。 |
+| eeMatchedIgnored | 除了被忽略的地方外，兩個文件是相同的。 |
 
 ## 版本
 

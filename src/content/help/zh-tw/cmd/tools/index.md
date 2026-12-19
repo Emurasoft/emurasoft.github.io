@@ -28,13 +28,13 @@
 | **[所有組態屬性](all_prop)** | 更改所有組態屬性。 |
 | **[組態清單](select_config)** | 選擇一個指定的組態 (多個項目) 。 |
 | **[定義組態](config)** | 定義組態。 |
-| [**選擇組態**(快顯功能表)](config_popup) | 選擇一個組態。 |
+| [**選取組態**(快顯功能表)](config_popup) | 選擇一個組態。 |
 | **[關聯組態](configuration_associations)** | 將檔案類型關聯到組態。 |
 | **[自訂](common_settings)** | 自訂一般應用程式設定值。 |
 | **[自訂檔案](customize_file)** | 開啟自訂對話方塊中的檔案頁面。 |
-| [**自訂編輯**](customize_edit) | 打開自訂對話方塊中的編輯頁面。 |
-| [**自訂剪貼簿**](customize_clipboard) | 打開自訂對話方塊中的剪貼簿頁面。 |
-| [**自訂排序**](customize_sort) | 打開自訂對話方塊中的排序頁面。 |
+| [**自訂編輯**](customize_edit) | 開啟自訂對話方塊中的編輯頁面。 |
+| [**自訂剪貼簿**](customize_clipboard) | 開啟自訂對話方塊中的剪貼簿頁面。 |
+| [**自訂排序**](customize_sort) | 開啟自訂對話方塊中的排序頁面。 |
 | **[自訂搜尋](customize_search)** | 開啟自訂對話方塊中的搜尋頁面。 |
 | **[自訂記錄](customize_history)** | 開啟自訂對話方塊中的記錄頁面。 |
 | **[自訂檢視](customize_view)** | 開啟自訂對話方塊中的檢視頁面。 |
@@ -46,9 +46,9 @@
 | **[自訂滑鼠](customize_mouse)** | 開啟自訂對話方塊中的滑鼠頁面。 |
 | **[自訂狀態](customize_status)** | 開啟自訂對話方塊中的狀態頁面。 |
 | **[自訂捷徑命令 {{win}}](customize_shortcut)** | 開啟自訂對話方塊中的捷徑頁面。 |
-| [**自訂段落標記**](customize_marks) | 打開自訂對話方塊中的段落標記頁面。 |
-| [**自訂格式**](customize_format) | 打開自訂對話方塊中的格式頁面。 |
-| [**自訂大綱**](customize_outline) | 打開自訂對話方塊中的大綱頁面。 |
+| [**自訂段落標記**](customize_marks) | 開啟自訂對話方塊中的段落標記頁面。 |
+| [**自訂格式**](customize_format) | 開啟自訂對話方塊中的格式頁面。 |
+| [**自訂大綱**](customize_outline) | 開啟自訂對話方塊中的大綱頁面。 |
 | **[自訂進階](customize_advanced)** | 開啟自訂對話方塊中的進階頁面。 |
 | **[自訂 CSV 格式](customize_sv)** | 開啟自訂對話方塊中的 CSV 格式頁面。 |
 | **[自訂CSV 選項](customize_csv_options)** | 開啟自訂對話方塊中的 CSV 選項頁面。 |

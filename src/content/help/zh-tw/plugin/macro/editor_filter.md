@@ -1,6 +1,6 @@
 # Editor\_Filter
 
-用指定的字串以及設定來篩選文檔。您能用這個內嵌函式或明確地發送 [EE\_FILTER](../message/ee_filter) 消息。
+用指定的字串以及設定來篩選文件。您能用這個內嵌函式或明確地發送 [EE\_FILTER](../message/ee_filter) 消息。
 
 ```cpp
 int Editor_Filter( HWND hwnd, LPCWSTR szFilter, int iColumn, UINT64 nFlags,

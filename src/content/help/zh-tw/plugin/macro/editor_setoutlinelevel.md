@@ -22,7 +22,7 @@ int Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );
 
 ## 返回值
 
-返回值是舊的指定邏輯行的大綱級別。如果發生錯誤，返回值是 -1。如果文檔非常大 (EI\_IS\_LARGE\_DOC 返回 TRUE)，也會發生錯誤。
+返回值是舊的指定邏輯行的大綱級別。如果發生錯誤，返回值是 -1。如果文件非常大 (EI\_IS\_LARGE\_DOC 返回 TRUE)，也會發生錯誤。
 
 ## 支援版本
 

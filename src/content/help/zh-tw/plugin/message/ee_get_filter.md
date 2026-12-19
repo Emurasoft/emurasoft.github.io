@@ -1,6 +1,6 @@
 # EE\_GET\_FILTER
 
-檢索目前的文檔的篩選字串及設定。您能明確地發送該消息或用 [Editor\_GetFilter](../macro/editor_getfilter) 內嵌函式。
+檢索目前的文件的篩選字串及設定。您能明確地發送該消息或用 [Editor\_GetFilter](../macro/editor_getfilter) 內嵌函式。
 
 ```cpp
 EE_GET_FILTER

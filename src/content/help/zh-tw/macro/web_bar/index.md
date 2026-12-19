@@ -12,7 +12,7 @@
 
 | 方法 | 說明 |
 | --- | --- |
-| [`Open`](open) | 打開指定 URL 的網站。 |
+| [`Open`](open) | 開啟指定 URL 的網站。 |
 | [`scrollBy`](scrollby) | 依指定的相對距離捲動視窗。 |
 | [`scrollTo`](scrollto) | 將視窗捲動到指定的位置。 |
 | [`SetFocus`](set_focus) | 將鍵盤焦點設定到網頁瀏覽器。 |

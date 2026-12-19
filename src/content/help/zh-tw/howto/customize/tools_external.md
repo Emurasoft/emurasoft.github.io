@@ -2,7 +2,7 @@
 
 在下面的範例中，**圖示檔案** 是在 [**外部工具屬性** 對話方塊](../../dlg/tools/properties/index) 中勾選 **自訂圖示** 後，在 **來自此檔案的範例圖示** 中指定的檔案。
 
-- 打開 **Microsoft Edge**
+- 開啟 **Microsoft Edge**
 
 **命令**: C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
 
@@ -14,7 +14,7 @@
 
 勾選 **儲存檔案**
 
-- 打開 **檔案總管**
+- 開啟 **檔案總管**
 
 **命令**: %WinDir%\\explorer.exe
 
@@ -24,7 +24,7 @@
 
 **圖示檔案**: %WinDir%\\explorer.exe
 
-- 打開 **命令提示符**
+- 開啟 **命令提示符**
 
 **命令**: %WinDir%\\system32\\cmd.exe
 

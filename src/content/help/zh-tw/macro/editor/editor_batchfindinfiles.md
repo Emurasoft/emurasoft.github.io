@@ -1,6 +1,6 @@
 # BatchFindInFiles 方法 (Editor 對象)
 
-在多個檔案中搜尋多個字串。除非指定 eeFindOutput、eeFindOpenDirect 或 eeFindOpenFilter，否則結果將顯示在目前視窗中。使用目前視窗時，如果其文檔尚未儲存，則會顯示是否儲存檔案的提示消息。
+在多個檔案中搜尋多個字串。除非指定 eeFindOutput、eeFindOpenDirect 或 eeFindOpenFilter，否則結果將顯示在目前視窗中。使用目前視窗時，如果其文件尚未儲存，則會顯示是否儲存檔案的提示消息。
 
 ### \[JavaScript\]
 
@@ -30,8 +30,8 @@ nFound = editor.BatchFindInFiles( filters, strPath, nFlags[, nEncoding[, strFile
 
 |     |     |
 | --- | --- |
-| eeFindOpenDirect | 直接打開包含指定字串的文檔。不能與 eeFindOpenFilter 或 eeFindOutput 合用。 |
-| eeFindOpenFilter | 直接打開包含指定字串的文檔，並將指定字串設為篩選。不能與 eeFindOpenDirect 或 eeFindOutput 合用。 |
+| eeFindOpenDirect | 直接開啟包含指定字串的文件。不能與 eeFindOpenFilter 或 eeFindOutput 合用。 |
+| eeFindOpenFilter | 直接開啟包含指定字串的文件，並將指定字串設為篩選。不能與 eeFindOpenDirect 或 eeFindOutput 合用。 |
 | eeFindOutput | 在輸出列中以清單形式顯示「多檔尋找」結果。不能與 eeFindOpenDirect 或 eeFindOpenFilter 合用。 |
 | eeFindRecursive | 在指定路徑的子資料夾中搜尋。 |
 | eeFindReplaceIgnoreFiles | 忽略由 `strFilesToIgnore` 指定的檔案或資料夾。 |

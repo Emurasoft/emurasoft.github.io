@@ -1,6 +1,6 @@
 # EmEditor for Mac
 
-EmEditor for Mac 是 EmEditor 的 macOS 版本。它與 EmEditor for Windows 共用文檔引擎，因此巨型檔案、快速檢視模式、CSV、尋找和取代、篩選、排序、比較、巨集以及大多數其他功能在兩個平台上的運作方式相同。本說明的其餘部分描述的是 EmEditor for Windows；本節的頁面則說明在 Mac 上的不同之處。
+EmEditor for Mac 是 EmEditor 的 macOS 版本。它與 EmEditor for Windows 共用文件引擎，因此巨型檔案、快速檢視模式、CSV、尋找和取代、篩選、排序、比較、巨集以及大多數其他功能在兩個平台上的運作方式相同。本說明的其餘部分描述的是 EmEditor for Windows；本節的頁面則說明在 Mac 上的不同之處。
 
 ```{toctree}
 :maxdepth: 1

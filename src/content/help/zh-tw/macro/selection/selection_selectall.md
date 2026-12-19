@@ -1,6 +1,6 @@
 # SelectAll 方法 (Selection 對象)
 
-選擇整個文檔。
+選擇整個文件。
 
 ### \[JavaScript\]
 

@@ -6,7 +6,7 @@
 
 ## 說明
 
-顯示或隱藏換行符、檔案結尾或 Tab標記。這些標記可以在 **[組態屬性](../../dlg/properties/index)** 對話方塊 [**標記** 頁面](../../dlg/properties/marks/index) 上被單獨設置。
+顯示或隱藏換行符、檔案結尾或 Tab標記。這些標記可以在 **[組態屬性](../../dlg/properties/index)** 對話方塊 [**標記** 頁面](../../dlg/properties/marks/index) 上被單獨設定。
 
 ## 運行方法
 

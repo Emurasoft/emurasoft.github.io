@@ -8,7 +8,7 @@ EmEditor for Mac 在 macOS 的 App 沙盒中執行。它只能讀取和寫入您
 
 - **檔案** 功能表上的 **開啟**，以及最近使用的檔案清單
 - 拖曳到 EmEditor 視窗或 Dock 中 EmEditor 圖示上的檔案
-- Finder 中的 **打開檔案的應用程式** > **EmEditor**
+- Finder 中的 **開啟檔案的應用程式** > **EmEditor**
 - 終端機中的 [`emeditor` 命令](mac_commandline)
 
 ## EmEditor 何時會要求取得資料夾
@@ -21,8 +21,8 @@ EmEditor 在以下情況會要求取得資料夾：
 - [**同步** 頁面](../../dlg/customize/sync/index)：同步資料夾
 - 專案外掛程式：方案或專案的資料夾
 - 檔案總管外掛程式：要顯示的資料夾
-- 提交清單外掛程式：倉儲的資料夾，以及用於讀取您的 Git 設定的個人專屬資料夾
-- Markdown 和 HTML 預覽：文檔中影像所在的資料夾
+- 提交清單外掛程式：存放庫的資料夾，以及用於讀取您的 Git 設定的個人專屬資料夾
+- Markdown 和 HTML 預覽：文件中影像所在的資料夾
 - `.editorconfig` 檔案：包含這些檔案的專案資料夾
 - **匯入匯出**：EmEditor for Windows 設定所在的資料夾
 - 會開啟資料夾的外部工具，例如終端機
@@ -35,7 +35,7 @@ EmEditor 在以下情況會要求取得資料夾：
 
 - **服務。** Finder 中檔案的快顯功能表上有 **用 EmEditor 編輯**。資料夾的快顯功能表上有 **用 EmEditor 進行多檔尋找**，它會開啟已填入該資料夾的 **多檔尋找** 對話方塊。這些項目取代了 EmEditor for Windows 的檔案總管內容功能表。
 - **檔案類型。** 按兩下 EmEditor 自己的檔案類型時，EmEditor 會開啟它們：巨集 (`.jsee`)、工作區 (`.eeWorkspace`) 以及專案外掛程式的方案 (`.eesln`)。
-- **預設 App。** 若要預設使用 EmEditor 開啟某種類型的檔案，請在 Finder 中選取一個檔案，選取 **檔案** 功能表上的 **取得資訊**，在 **打開檔案的應用程式** 下選取 **EmEditor**，然後點擊 **全部更改**。EmEditor for Windows 的 **關聯到 EmEditor** 按鈕無法使用。
+- **預設 App。** 若要預設使用 EmEditor 開啟某種類型的檔案，請在 Finder 中選取一個檔案，選取 **檔案** 功能表上的 **取得資訊**，在 **開啟檔案的應用程式** 下選取 **EmEditor**，然後點擊 **全部更改**。EmEditor for Windows 的 **關聯到 EmEditor** 按鈕無法使用。
 
 ## 外部工具
 

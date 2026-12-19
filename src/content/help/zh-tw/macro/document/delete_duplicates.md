@@ -18,7 +18,7 @@ nCount = document.DeleteDuplicates( [ strColumns, [ flags ] ] )
 
 `strColumns`
 
-指定一個字串，如果使用中的文檔是 CSV 文檔，則包含以逗號分隔的、基於 1 的欄的索引。例如，"1,3,5" 表示第 1 欄，第 3 欄和第 5 欄。刪除或設重複行為書籤時，將檢查指定的欄。 如果字串為空，則檢查整個行。如果使用中的文檔不是 CSV 文檔，則此值必須為空。 如果省略，則檢查整行。
+指定一個字串，如果使用中的文件是 CSV 文件，則包含以逗號分隔的、基於 1 的欄的索引。例如，"1,3,5" 表示第 1 欄，第 3 欄和第 5 欄。刪除或設重複行為書籤時，將檢查指定的欄。 如果字串為空，則檢查整個行。如果使用中的文件不是 CSV 文件，則此值必須為空。 如果省略，則檢查整行。
 
 `flags`
 
@@ -26,9 +26,9 @@ nCount = document.DeleteDuplicates( [ strColumns, [ flags ] ] )
 
 |     |     |
 | --- | --- |
-| eeAdjacentOnly | 僅檢查相鄰兩行。這個旗標在文檔已排序後才可用。 |
+| eeAdjacentOnly | 僅檢查相鄰兩行。這個旗標在文件已排序後才可用。 |
 | eeBookmark | 把重複行設為書籤。如果沒有指定該旗標，會刪除重複的行。 |
-| eeIgnoreEmptyCells | 在 CSV 文檔中搜尋重複行時忽略所有空儲存格。 |
+| eeIgnoreEmptyCells | 在 CSV 文件中搜尋重複行時忽略所有空儲存格。 |
 | eeIgnoreEmptyLines | 在刪除或設複製行為書籤時，忽略空行。 |
 | eeIncludeAll | 刪除或把每次重複的所有行設為書籤。 |
 | eeSortIgnoreCase | 忽略大小寫。 |

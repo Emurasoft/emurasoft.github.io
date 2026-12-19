@@ -23,7 +23,7 @@ xPos = document.selection.GetAnchorPointX( nFlags )
 |     |     |
 | --- | --- |
 | eePosView | 返回欄位置。 |
-| eePosLogical | 從先前的新行 (或如果是第一行的話，就是文檔的開頭) 返回字元數。 |
+| eePosLogical | 從先前的新行 (或如果是第一行的話，就是文件的開頭) 返回字元數。 |
 | eePosLogicalA | 與 eePosLogical 相同，但把一個全形字元計為 2。 |
 | eePosCell | CSV 儲存格單位 |
 

@@ -18,7 +18,7 @@ document.selection.InsertFromFile strFileName, nEncoding, nFlags
 
 `strFileName`
 
-指定要打開的檔案的完整路徑以及名稱。
+指定要開啟的檔案的完整路徑以及名稱。
 
 `nEncoding`
 

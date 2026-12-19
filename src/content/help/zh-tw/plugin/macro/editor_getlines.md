@@ -1,6 +1,6 @@
 # Editor\_GetLines
 
-檢索目前的文檔的行數。您能直接用該內嵌函式或明確地發送 [EE\_GET\_LINES](../message/ee_get_lines) 消息。
+檢索目前的文件的行數。您能直接用該內嵌函式或明確地發送 [EE\_GET\_LINES](../message/ee_get_lines) 消息。
 
 ```cpp
 UINT_PTR Editor_GetLines( HWND hwnd, int nLogical );

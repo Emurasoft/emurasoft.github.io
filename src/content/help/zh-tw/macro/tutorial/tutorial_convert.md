@@ -30,7 +30,7 @@ document.selection.ChangeCase eeCaseUpperCase
 TEXT EDITor.
 [ChangeCase 方法](../selection/selection_changecase) 接受一個參數，這個參數指定
 字元是要被轉換為大寫還是小寫。
-同樣，下列方法也能在選取範圍內轉換字元。更多信息，例如有關方法所接受的參數的說明等等，請參考每一個方法。
+同樣，下列方法也能在選取範圍內轉換字元。更多資訊，例如有關方法所接受的參數的說明等等，請參考每一個方法。
 |     |     |
 | --- | --- |
 |[ChangeCase](../selection/selection_changecase) | 把字元轉換為大寫或小寫。 |

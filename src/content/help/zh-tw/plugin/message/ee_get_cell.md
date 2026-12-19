@@ -20,4 +20,4 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 ## 返回值
 
-無論 _pGetCellInfo->cch_ 是否為零，返回值都是一個緩衝區能接收文字的必需的大小，以字元為單位。如果 _pGetCellInfo->iColumn_ 是 -1，返回值是欄數，如果文檔不是 CSV 模式，則為 0。
+無論 _pGetCellInfo->cch_ 是否為零，返回值都是一個緩衝區能接收文字的必需的大小，以字元為單位。如果 _pGetCellInfo->iColumn_ 是 -1，返回值是欄數，如果文件不是 CSV 模式，則為 0。

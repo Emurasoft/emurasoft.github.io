@@ -4,7 +4,7 @@
 
 ## 語法
 
-### 打開一個或多個檔案
+### 開啟一個或多個檔案
 
 ```
 [/sp] "File1" "File2" "File3" ... [/r] [/fh] [/nr] [/l LineNumber] [/cl ColumnNumber] [/tail] [/cp encoding] [/c "Config"] [/mf "MacroPath"]
@@ -58,7 +58,7 @@
 [/sp] "SrcFile" [/nr] [/cp EncodingToOpen] [/c "Config"] /cps EncodingToSave [/ss+] [/scrlf] /sa "DestFile"
 ```
 
-如果不用 Unicode 簽名 (BOM) 儲存，請用 /ss- 而不是 /ss+。/cps 和 /sa 都是必需的；如果沒有指定，檔案只會被打開而不會被轉換。一次只能轉換一個檔案。
+如果不用 Unicode 簽名 (BOM) 儲存，請用 /ss- 而不是 /ss+。/cps 和 /sa 都是必需的；如果沒有指定，檔案只會被開啟而不會被轉換。一次只能轉換一個檔案。
 
 ### 顯示「多檔尋找」對話方塊
 
@@ -88,7 +88,7 @@
 
 要進行不區分大小寫的搜尋，請用 /fi 而不是 /fc。/ko 和 /bk 不能同時被指定。
 
-### 打開一個檔案並取代
+### 開啟一個檔案並取代
 
 ```
 "File" /rc "FindWhat" [/fw] [/x] [/cp encoding] /rw "ReplaceWith"
@@ -102,7 +102,7 @@
 /ws
 ```
 
-系統匣圖示和跳轉清單使用該命令來還原工作區。
+系統匣圖示和跳躍清單使用該命令來還原工作區。
 
 ### 儲存工作區
 
@@ -110,7 +110,7 @@
 /wss
 ```
 
-系統匣圖示和跳轉清單使用該命令來儲存工作區。
+系統匣圖示和跳躍清單使用該命令來儲存工作區。
 
 ### 用 EmEditor 抓取文字
 
@@ -134,19 +134,19 @@
 | `/act` | 如果 EmEditor 已經在執行，則啟用其視窗；否則啟動 EmEditor。`/act` 必須是第一個選項。如果 EmEditor 已經在執行，命令列的其餘部分將被忽略。 |
 | `/bk "BackupFolder"` | 指定一個備份資料夾當多檔取代時。 |
 | `/c "Config"` | 設定組態。 |
-| `/ca` | 關閉所有文檔。 |
-| `/car` | 關閉所有文檔；如果啟用了「高速啟動」選項，也關閉隱藏的視窗。 |
-| `/cd` | 在「打開」文字方塊中把目前的目錄設為預設資料夾。 |
-| `/cjl` | 自訂跳轉清單。 |
+| `/ca` | 關閉所有文件。 |
+| `/car` | 關閉所有文件；如果啟用了「高速啟動」選項，也關閉隱藏的視窗。 |
+| `/cd` | 在「開啟」文字方塊中把目前的目錄設為預設資料夾。 |
+| `/cjl` | 自訂跳躍清單。 |
 | `/cl ColumnNumber` | 邏輯欄號。負數表示從行尾開始的字元數。 |
 | `/clw` | 清除工作區。 |
 | `/cmp` | 比較兩個檔案。必須剛好指定兩個檔案。 |
-| `/cp Encoding` | 設定一個用來打開的編碼。一個編碼可以是 [編碼常數](../../macro/const/const_encoding) 之一。可以指定帶有下列數值的組合。<br><table><tr><td>`131072`</td><td>偵測 Unicode 簽名 (BOM)。</td></tr><tr><td>`262144`</td><td>偵測 UTF-8。</td></tr><tr><td>`524288`</td><td>偵測 HTML/XML 字元集。</td></tr><tr><td>`1048576`</td><td>偵測所有編碼。</td></tr></table> |
+| `/cp Encoding` | 設定一個用來開啟的編碼。一個編碼可以是 [編碼常數](../../macro/const/const_encoding) 之一。可以指定帶有下列數值的組合。<br><table><tr><td>`131072`</td><td>偵測 Unicode 簽名 (BOM)。</td></tr><tr><td>`262144`</td><td>偵測 UTF-8。</td></tr><tr><td>`524288`</td><td>偵測 HTML/XML 字元集。</td></tr><tr><td>`1048576`</td><td>偵測所有編碼。</td></tr></table> |
 | `/cps Encoding` | 設定用來儲存的編碼。與 /sa 一起使用。編碼可以是[編碼常數](../../macro/const/const_encoding)之一。 |
 | `/csv "CSVName"` | 設定初始 CSV 模式，停用 CSV 檢測。 _CSVName_ 可以是 CSV 格式的名稱或索引號。如果指定為 0，則使用普通模式。 |
-| `/di "Folder"` | 指定工作資料夾當創建一個新文檔時。EmEditor 內部使用。 |
+| `/di "Folder"` | 指定工作資料夾當創建一個新文件時。EmEditor 內部使用。 |
 | `/eh` | 抓取文字塊內容。 |
-| `/eesln "SolutionFile"` | 在專案外掛程式中打開解決方案檔案。{{pro}} |
+| `/eesln "SolutionFile"` | 在專案外掛程式中開啟解決方案檔案。{{pro}} |
 | `/extla Lines` | 多檔尋找時，指定在符合的行以上額外顯示的行數。請參見[「抽出選項」對話方塊](../../dlg/extract_options/index)。 |
 | `/extlb Lines` | 多檔尋找時，指定在符合的行以下額外顯示的行數。 |
 | `/extsep "Separator"` | 指定與 /extla 和 /extlb 一起使用的分隔符號。 |
@@ -154,7 +154,7 @@
 | `/fc "FindWhat"` | 多檔尋找 (區分大小寫) 。 |
 | `/fcrlf` | 區別 CR 和 LF。與 /fc、/fi、/rc 或 /ri 一起使用。 |
 | `/fd` | 顯示 [**多檔尋找** 對話方塊](../../dlg/find_in_files/index)。 |
-| `/ff "FindWhat"` | 直接在打開的文檔中尋找一個字串。可以與 /mc 以及 /x 或 /xnr 搭配使用。/fw 沒有作用。 |
+| `/ff "FindWhat"` | 直接在開啟的文件中尋找一個字串。可以與 /mc 以及 /x 或 /xnr 搭配使用。/fw 沒有作用。 |
 | `/ffmaxmd yyyy-mm-dd` | 多檔尋找或取代時，僅處理在此日期或之前修改的檔案。請在檔案路徑之後指定。 |
 | `/ffminmd yyyy-mm-dd` | 多檔尋找或取代時，僅處理在此日期或之後修改的檔案。請在檔案路徑之後指定。 |
 | `/fi "FindWhat"` | 多檔尋找 (不區分大小寫) 。 |
@@ -178,26 +178,26 @@
 | `/ipi` | 重新整理外掛程式清單。從外掛程式安裝程式中使用。 |
 | `/iq` | 從剪貼簿上貼上一個文字字串為引用文字。 |
 | `/iqr` | 從剪貼簿上貼上一個文字字串為引用文字並換行。 |
-| `/ko` | 保持修改的檔案打開當多檔取代時。 |
+| `/ko` | 保持修改的檔案開啟當多檔取代時。 |
 | `/l LineNumber` | 把游標移到邏輯行的行號處。負數表示從檔案底部開始的行數。 |
 | `/layout "Layout"` | 使用指定的版面配置。 |
 | `/max limit` | 當符合數達到此數量時停止多檔尋找或取代。 |
 | `/mc` | 符合大小寫當 /ff 被用來尋找一個字串時。 |
 | `/mf` | 指定一個要執行的巨集檔案。{{pro}} |
 | `/n` | 總是作為一個新檔案開始。 |
-| `/ncp` | 隱藏 "指定的檔案不存在。要打開一個新檔案嗎？" 的提示消息當一個指定的檔案無法找到時。<br> 此選項不適用於從工作區恢復檔案。 |
+| `/ncp` | 隱藏 "指定的檔案不存在。要開啟一個新檔案嗎？" 的提示消息當一個指定的檔案無法找到時。<br> 此選項不適用於從工作區恢復檔案。 |
 | `/ne` | 指定停用由事件觸發的巨集。 |
 | `/ng` | 總是建立一個新的群組視窗。 |
-| `/notmp` | 不使用磁碟式模式打開檔案。 |
+| `/notmp` | 不使用磁碟式模式開啟檔案。 |
 | `/nr` | 不添加檔案路徑到最近檔案清單中。 |
-| `/od` | 顯示「打開」對話方塊來選擇要打開的檔案。 |
-| `/ol "licenseFilePath"` | 使用[離線授權](../offline_registration/index)來註冊 EmEditor。`licenseFilePath` 是授權檔案的路徑。對於桌面安裝，授權信息寫入 `HKEY_CURRENT_USER`；對於可攜式版本，授權信息寫入 `eeCommon.ini`。 |
-| `/ola "licenseFilePath"` | 使用[離線授權](../offline_registration/index)來註冊 EmEditor。 `licenseFilePath` 是授權檔案的路徑。授權信息寫入 `HKEY_LOCAL_MACHINE`，這需要系統管理員權限。 |
+| `/od` | 顯示「開啟」對話方塊來選擇要開啟的檔案。 |
+| `/ol "licenseFilePath"` | 使用[離線授權](../offline_registration/index)來註冊 EmEditor。`licenseFilePath` 是授權檔案的路徑。對於桌面安裝，授權資訊寫入 `HKEY_CURRENT_USER`；對於可攜式版本，授權資訊寫入 `eeCommon.ini`。 |
+| `/ola "licenseFilePath"` | 使用[離線授權](../offline_registration/index)來註冊 EmEditor。 `licenseFilePath` 是授權檔案的路徑。授權資訊寫入 `HKEY_LOCAL_MACHINE`，這需要系統管理員權限。 |
 | `/p` | 列印檔案。一次只能列印一個檔案。 |
 | `/pos left top right bottom` | 用四個整數指定視窗位置 (左，頂，右，底) 。 |
 | `/r` | 唯讀模式。 |
 | `/rboost` | 多檔尋找或取代時，使用 Boost.Regex 作為規則運算式引擎。與 /x 一起使用。 |
-| `/rc "FindWhat"` | 在打開的檔案中取代 (區分大小寫)。與 /rw 一起使用。 |
+| `/rc "FindWhat"` | 在開啟的檔案中取代 (區分大小寫)。與 /rw 一起使用。 |
 | `/rd` | 顯示 [**多檔取代** 對話方塊](../../dlg/replace_in_files/index)。 |
 | `/regemail "email"` | 指定註冊用的電子郵件地址。 |
 | `/register` | 以電腦為單位註冊 EmEditor。詳細資訊請參見範例。 |
@@ -205,13 +205,13 @@
 | `/regkey "regKey"` | 指定註冊用的註冊金鑰。 |
 | `/reglabel "label"` | 指定註冊用的裝置標籤。 |
 | `/regname "name"` | 指定註冊用的授權使用者名稱。 |
-| `/rh` | 把 HTML 檔案打開為唯讀。內部使用。 |
-| `/ri "FindWhat"` | 在打開的檔案中取代 (不區分大小寫)。與 /rw 一起使用。 |
+| `/rh` | 把 HTML 檔案開啟為唯讀。內部使用。 |
+| `/ri "FindWhat"` | 在開啟的檔案中取代 (不區分大小寫)。與 /rw 一起使用。 |
 | `/ronigmo` | 多檔尋找或取代時，使用 Onigmo 作為規則運算式引擎。與 /x 一起使用。 |
-| `/rr` | 在資料夾中以遞歸方式打開檔案。 |
+| `/rr` | 在資料夾中以遞歸方式開啟檔案。 |
 | `/rw` | 指定要用來取代的字串。 |
 | `/sa "DestFile"` | 指定轉換編碼後要儲存為的檔案名稱。與 /cps 一起使用。一次只能轉換一個檔案。 |
-| `/sca` | 儲存並關閉所有打開的文檔。 |
+| `/sca` | 儲存並關閉所有開啟的文件。 |
 | `/scrlf` | 在轉換編碼後用 CR+LF 作為換行方式來儲存檔案。與 /cps 和 /sa 一起使用。 |
 | `/scr` | 在轉換編碼後用僅 CR 作為換行方式來儲存檔案。與 /cps 和 /sa 一起使用。 |
 | `/slf` | 在轉換編碼後用僅 LF 作為換行方式來儲存檔案。與 /cps 和 /sa 一起使用。 |
@@ -222,7 +222,7 @@
 | `/ti` | 顯示系統匣圖示。 |
 | `/unregister` | 取消以電腦為單位及以使用者為單位的 EmEditor 註冊。詳細資訊請參見範例。 |
 | `/uob` | 用匯出欄來顯示多檔尋找的結果。 |
-| `/usetmp` | 無論檔案大小，都使用磁碟式模式打開檔案。 |
+| `/usetmp` | 無論檔案大小，都使用磁碟式模式開啟檔案。 |
 | `/x` | 用規則運算式尋找或多檔尋找。 |
 | `/xnr` | 使用數字範圍運算式多檔尋找或尋找。 |
 | `/ws` | 還原工作區。 |
@@ -240,7 +240,7 @@
 /rr *.htm
 ```
 
-打開所有 .htm 檔案包括所有子資料夾。
+開啟所有 .htm 檔案包括所有子資料夾。
 
 ### `/p`
 
@@ -256,7 +256,7 @@
 /r "filename"
 ```
 
-用唯讀模式打開 filename 檔案。
+用唯讀模式開啟 filename 檔案。
 
 ### `/c`
 
@@ -264,7 +264,7 @@
 /c "Text" "filename"
 ```
 
-用 Text 組態（預設組態）打開 filename 檔案。
+用 Text 組態（預設組態）開啟 filename 檔案。
 
 ### `/l`
 
@@ -272,19 +272,19 @@
 /l 123 "filename"
 ```
 
-打開 filename 檔案，跳到第 123 行並顯示。
+開啟 filename 檔案，跳到第 123 行並顯示。
 
 ```
 /l -1 "filename"
 ```
 
-打開 filename 檔案，跳到最後一行並顯示。
+開啟 filename 檔案，跳到最後一行並顯示。
 
 ```
 /tail "filename"
 ```
 
-以快速檢視模式打開 filename 檔案，跳到最後一行並顯示。即使仍在為行的位置建立索引，也會立即顯示檔案的結尾。
+以快速檢視模式開啟 filename 檔案，跳到最後一行並顯示。即使仍在為行的位置建立索引，也會立即顯示檔案的結尾。
 
 ### `/ff`
 
@@ -292,7 +292,7 @@
 /ff "what" /mc "filename"
 ```
 
-打開 filename 檔案，並區分大小寫尋找 what。
+開啟 filename 檔案，並區分大小寫尋找 what。
 
 ```
 /fh
@@ -306,7 +306,7 @@
 /ti
 ```
 
-作為一個系統匣圖示打開。
+作為一個系統匣圖示開啟。
 
 ### `/fi`
 
@@ -382,19 +382,19 @@ EmEditor 會自動更新以使用者為單位的註冊，但以電腦為單位�
 
 此命令會取消 EmEditor 的註冊。它與 `/register` 相對應，且不接受任何參數。它不能與 `/register` 或 `/registerrenew` 一起使用。當另一個 EmEditor.exe 處理程序正在執行時，不能使用此命令。
 
-此命令會在 `support.emeditor.com` 上取消為目前使用者註冊的裝置和以電腦為單位註冊的裝置，然後從登錄中刪除註冊資料。如果 EmEditor 是以電腦為單位註冊的，它會顯示 UAC 提示，以便從 `HKEY_LOCAL_MACHINE\SOFTWARE\EmSoft\EmEditor v3\Common` 刪除裝置資料。它還會刪除由 `/ol` 和 `/ola` 建立的離線授權項目。與[「註冊信息」對話方塊](../../dlg/registration_info/index)的 **取消註冊** 按鈕不同，此命令不會要求確認。
+此命令會在 `support.emeditor.com` 上取消為目前使用者註冊的裝置和以電腦為單位註冊的裝置，然後從登錄中刪除註冊資料。如果 EmEditor 是以電腦為單位註冊的，它會顯示 UAC 提示，以便從 `HKEY_LOCAL_MACHINE\SOFTWARE\EmSoft\EmEditor v3\Common` 刪除裝置資料。它還會刪除由 `/ol` 和 `/ola` 建立的離線授權項目。與[「註冊資訊」對話方塊](../../dlg/registration_info/index)的 **取消註冊** 按鈕不同，此命令不會要求確認。
 
 對於可攜式版本和市集版本的安裝，此命令會傳回錯誤。如果發生錯誤，此命令會將錯誤訊息寫入 stderr。
 
 ## 提示
 
 - 在檔案中搜尋的字串必須跟在 /fc 或 /fi 之後。
-- 如果不指定任何選項，被選取的檔案只會被打開。
-- 如果 /c 沒有被指定，並且與某個組態相關聯的副檔名相同，那麼會用該組態打開檔案。
-- 如果指定的是資料夾名稱而不是檔案名稱，EmEditor 會用「打開」對話方塊顯示該資料夾。如果同時指定 /rr，則會打開該資料夾及其子資料夾中的所有檔案。
+- 如果不指定任何選項，被選取的檔案只會被開啟。
+- 如果 /c 沒有被指定，並且與某個組態相關聯的副檔名相同，那麼會用該組態開啟檔案。
+- 如果指定的是資料夾名稱而不是檔案名稱，EmEditor 會用「開啟」對話方塊顯示該資料夾。如果同時指定 /rr，則會開啟該資料夾及其子資料夾中的所有檔案。
 - 檔案名稱中可以使用萬用字元（\* 和 ?）。若要包括子資料夾，請使用 /rr。
 - /sp 和 /act 必須是命令列中的第一個選項。
 - 命令列選項區分大小寫。例如 /r 無法被識別如果寫作 /R 的話。
 - 從命令列在檔案中搜尋時，除非指定 /x 或 /xnr，否則會使用逸出序列。/ff 不使用逸出序列。
 - 可以使用連字號（-）代替斜線（/）。例如，可以使用 -sp 代替 /sp。
-- 要將 EmEditor 設定為 Git 的預設文字編輯器，請打開 Git Bash 並鍵入：git config --global core.editor "emeditor.exe -sp"。
+- 要將 EmEditor 設定為 Git 的預設文字編輯器，請開啟 Git Bash 並鍵入：git config --global core.editor "emeditor.exe -sp"。

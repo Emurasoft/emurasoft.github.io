@@ -1,6 +1,6 @@
 # 支持的檔案類型
 
-EmEditor 能打開并編輯文字檔案，用 Unicode，Unicode big endian，UTF-8，UTF-7，波羅的海文，中歐，簡體中文，繁體中文，西里爾文，希臘文，日文 (Shift-JIS)，日文 (EUC)，韓文，泰文，土耳其文，越南文，西歐文，或任何其他在 Windows 上可用的編碼。
+EmEditor 能開啟并編輯文字檔案，用 Unicode，Unicode big endian，UTF-8，UTF-7，波羅的海文，中歐，簡體中文，繁體中文，西里爾文，希臘文，日文 (Shift-JIS)，日文 (EUC)，韓文，泰文，土耳其文，越南文，西歐文，或任何其他在 Windows 上可用的編碼。
 
 您想要使用的編碼可以在**自訂**對話方塊的[**檔案編碼**頁面](../../dlg/customize/encodings/index)中新增。
 

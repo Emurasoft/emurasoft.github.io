@@ -30,7 +30,7 @@ typedef struct _HISTORY_INFO {
 | HISTORY\_DELETE\_CHAR | 按了 Delete 鍵刪除字元。 |
 | HISTORY\_INSERT\_STRING | 插入了一個字串。 |
 | HISTORY\_DELETE\_STRING | 刪除了一個字串。 |
-| HISTORY\_MODIFIED | 文檔被修改。 |
+| HISTORY\_MODIFIED | 文件被修改。 |
 | HISTORY\_COMBINED | 此歷史記錄事件應與之前的事件合併。 |
 | HISTORY\_CR\_ONLY | 被刪除的字元僅是 CR。 |
 | HISTORY\_LF\_ONLY | 被刪除的字元僅是 LF。 |

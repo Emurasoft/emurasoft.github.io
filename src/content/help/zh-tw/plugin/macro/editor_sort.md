@@ -1,6 +1,6 @@
 # Editor\_Sort
 
-排序文檔。您能用這個內嵌函式或明確地發送 [EE\_SORT](../message/ee_sort) 消息。
+排序文件。您能用這個內嵌函式或明確地發送 [EE\_SORT](../message/ee_sort) 消息。
 
 ```cpp
 HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumns, COLUMN_INFO* anColumns, BOOL* pbModified );
@@ -47,7 +47,7 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 | SORT\_STABLE | 使用平穩排序來維護相同記錄的相對順序，但通常較慢。 |
 | SORT\_STRINGSORT | 連字號和縮寫符號被視為正常字元。 |
 | SORT\_TEXT | 對文字進行排序。 |
-| SORT\_UNQUOTE\_CELLS | 比較 CSV 文檔儲存格中未加引號的字串。例如，當儲存格字串是 _"a""b"_ 時，要比較的實際字串將是 _a"b_。 |
+| SORT\_UNQUOTE\_CELLS | 比較 CSV 文件儲存格中未加引號的字串。例如，當儲存格字串是 _"a""b"_ 時，要比較的實際字串將是 _a"b_。 |
 | SORT\_WORDS | 按字數對字串排序。 |
 
 如果未指定 SORT\_COLUMNS，則只會從此參數讀取 SORT\_SELECTION\_ONLY 和比較選項（NORM\_IGNORECASE、NORM\_IGNOREKANATYPE、NORM\_IGNORENONSPACE、NORM\_IGNORESYMBOLS、NORM\_IGNOREWIDTH、SORT\_BINARY\_COMPARISON、SORT\_DIGITSASNUMBERS、SORT\_DIGIT\_GROUPING、SORT\_GROUP\_IDENTICAL、SORT\_IGNORE\_PREFIX、SORT\_INSPECT\_NOT\_SEL\_ONLY、SORT\_LENGTH\_VIEW、SORT\_MOVE\_CURSOR、SORT\_STABLE、SORT\_STRINGSORT、SORT\_UNQUOTE\_CELLS），並套用到每一欄。排序類型（SORT\_TEXT、SORT\_NUM、SORT\_DATE、SORT\_LENGTH、SORT\_WORDS、SORT\_OCCURRENCE、SORT\_RANDOM、SORT\_REVERSE、SORT\_IPV4 或 SORT\_IPV6）、SORT\_ASCEND 和 SORT\_DELETE\_DUPLICATE 必須在每個 [COLUMN\_INFO 結構](../structure/column_info) 的 `nFlags` 成員中指定。如果指定了 SORT\_COLUMNS，`nNumOfColumns` 必須為 1，並且此參數會與 COLUMN\_INFO 結構的 `nFlags` 成員組合。
@@ -58,7 +58,7 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 
 `pbModified`
 
-指向一個變數的指標，如果在處理消息時修改文檔，則該變數將設定為 TRUE，否則將設定為 FALSE。
+指向一個變數的指標，如果在處理消息時修改文件，則該變數將設定為 TRUE，否則將設定為 FALSE。
 
 `nNumOfColumns`
 

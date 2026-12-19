@@ -4,6 +4,6 @@ EmEditor 把 JavaScript 或 VBScript 作為它的巨集語言，所以對於熟�
 
 try { ... } catch(e) { ... }
 
-當存在一個錯誤，例如無法打開檔案，try-catch 語句會允許指令碼繼續執行，而不是強制終止它。
+當存在一個錯誤，例如無法開啟檔案，try-catch 語句會允許指令碼繼續執行，而不是強制終止它。
 
 建議用 JavaScript 編寫新的巨集。Microsoft 已淘汰 VBScript，並計劃在將來的 Windows 版本中將其移除。此外，VBScript 巨集不能在 Mac 上執行。

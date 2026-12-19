@@ -1,6 +1,6 @@
 # GetLines 方法 (Document 對象)
 
-檢索文檔中的行數。
+檢索文件中的行數。
 
 ### \[JavaScript\]
 

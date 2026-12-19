@@ -10,10 +10,10 @@
 | **[插入波形符](../insert/insert_tilde)** | 在输入字母时插入带波形符的字符 |
 | **[插入分音符](../insert/insert_diaeresis)** | 在输入字母或空格时插入带分音符的字符 |
 | **[插入上圆圈符](../insert/insert_ring_above)** | 在输入 a、u、A、U 或空格时插入带上圆圈符的字符 |
-| **[插入合字](../insert/insert_ligature)** | 在输入字符 a、o、s、A 或 O 时插入合字 |
+| **[插入连字](../insert/insert_ligature)** | 在输入字符 a、o、s、A 或 O 时插入合字 |
 | **[插入下加符](../insert/insert_cedilla)** | 在输入字符 c 或 C 时在该字符上插入下加符。 |
 | **[插入划线符](../insert/insert_stroke)** | 在输入 o、l、e、O、L、E、A 或 C 时插入带划线符的字符，输入 c 时插入美分符号。 |
-| **[插入变音符](../insert/insert_caron)** | 在输入字母或空格时插入带变音符的字符 |
+| **[插入抑扬符](../insert/insert_caron)** | 在输入字母或空格时插入带变音符的字符 |
 | **[插入长音符](../insert/insert_macron)** | 以键入字母或空格的方式插入带长音符的字符。 |
 | **[插入倒转的问号](../insert/insert_inverted_question)** | 插入一个倒转的问号。 |
 | **[插入倒转的感叹号](../insert/insert_inverted_exclamation)** | 插入一个倒转的感叹号。 |

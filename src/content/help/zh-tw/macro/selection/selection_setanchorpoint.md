@@ -23,7 +23,7 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 |     |     |
 | --- | --- |
 | eePosView | 按檢視中的欄位置以及行號指定。 |
-| eePosLogical | 按從先前的新行 (或如果是第一行的話，就是文檔的開頭) 計起的字元和行數。 |
+| eePosLogical | 按從先前的新行 (或如果是第一行的話，就是文件的開頭) 計起的字元和行數。 |
 | eePosLogicalA | 與 eePosLogical 相同，但把一個全形字元計為 2。 |
 | eePosCellLogical | 邏輯坐標中的 CSV 儲存格單位。 |
 | eePosCellView | 顯示坐標中的 CSV 儲存格單位。 |

@@ -44,11 +44,11 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 
 `nCP`
 
-按檔案被打開的方式指定一個字碼頁。
+按檔案被開啟的方式指定一個字碼頁。
 
 | 值 | 含義 |
 | --- | --- |
-| CODEPAGE\_CONFIG | 使用與打開的檔案相關聯的組態中指定的檔案編碼。 |
+| CODEPAGE\_CONFIG | 使用與開啟的檔案相關聯的組態中指定的檔案編碼。 |
 | CODEPAGE\_ANSI | 標準 ANSI |
 | CODEPAGE\_UNICODE | Unicode little endian |
 | CODEPAGE\_UNICODE\_BIGENDIAN | Unicode big endian |
@@ -83,16 +83,16 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 
 | 值 | 含義 |
 | --- | --- |
-| LFI\_ALLOW\_ASYNC\_OPEN | 允許異步打開一個檔案。 |
-| LFI\_ALLOW\_NEW\_WINDOW | 在新視窗中打開一個檔案。 |
-| LFI\_USE\_DISK\_MODE | 打開檔案時使用啟用磁碟模式。 |
-| LFI\_DONT\_USE\_DISK\_MODE | 打開檔案時不使用啟用磁碟模式。如果既沒有指定 LFI\_USE\_DISK\_MODE 也沒有指定 LFI\_DONT\_USE\_DISK\_MODE，EmEditor 會根據將要打開的檔案大小自動選擇使用啟用磁碟模式。 |
+| LFI\_ALLOW\_ASYNC\_OPEN | 允許異步開啟一個檔案。 |
+| LFI\_ALLOW\_NEW\_WINDOW | 在新視窗中開啟一個檔案。 |
+| LFI\_USE\_DISK\_MODE | 開啟檔案時使用啟用磁碟模式。 |
+| LFI\_DONT\_USE\_DISK\_MODE | 開啟檔案時不使用啟用磁碟模式。如果既沒有指定 LFI\_USE\_DISK\_MODE 也沒有指定 LFI\_DONT\_USE\_DISK\_MODE，EmEditor 會根據將要開啟的檔案大小自動選擇使用啟用磁碟模式。 |
 | LFI\_DONT\_ADD\_RECENT | 不將檔案路徑添加到最近的檔案清單中。 |
 
 `xCursor`
 
-僅限 LOAD\_FILE\_INFO\_EX\_V2。以邏輯坐標指定打開檔案後放置游標的欄 (從 0 開始)。如果 `xCursor` 和 `yCursor` 都指定 INT\_MIN，則保持預設的游標位置。
+僅限 LOAD\_FILE\_INFO\_EX\_V2。以邏輯坐標指定開啟檔案後放置游標的欄 (從 0 開始)。如果 `xCursor` 和 `yCursor` 都指定 INT\_MIN，則保持預設的游標位置。
 
 `yCursor`
 
-僅限 LOAD\_FILE\_INFO\_EX\_V2。以邏輯坐標指定打開檔案後放置游標的行 (從 0 開始)。
+僅限 LOAD\_FILE\_INFO\_EX\_V2。以邏輯坐標指定開啟檔案後放置游標的行 (從 0 開始)。

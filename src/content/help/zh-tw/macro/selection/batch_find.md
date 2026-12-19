@@ -26,10 +26,10 @@ nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 
 |     |     |
 | --- | --- |
-| eeFindAround | 當達到文檔末尾時，移動到文檔的開始位置處。 |
+| eeFindAround | 當達到文件末尾時，移動到文件的開始位置處。 |
 | eeFindBookmark | 在有符合的字串的行上設定書籤。 |
 | eeFindCount | 計算符合字串的出現次數。 |
-| eeFindExtract | 把符合的行擷取到一個新文檔中。可以與 eeFindFileAndLine，eeFindFileNamesOnly，eeFindLineOnly，或 eeFindMatchedOnly 合用。如果沒有與這些旗標合用，會假定 eeFindLineOnly。 |
+| eeFindExtract | 把符合的行擷取到一個新文件中。可以與 eeFindFileAndLine，eeFindFileNamesOnly，eeFindLineOnly，或 eeFindMatchedOnly 合用。如果沒有與這些旗標合用，會假定 eeFindLineOnly。 |
 | eeFindFileAndLine | 在搜尋結果中顯示檔案名，行號，以及包含搜尋字串的行。一定要與 eeFindExtract 合用。不能與 eeFindFileNamesOnly，eeFindLineOnly 或 eeFindMatchedOnly 合用。 |
 | eeFindFileNamesOnly | 僅在搜尋結果中顯示檔案名，包含搜尋字串的行不會被顯示。一定要與 eeFindExtract 合用。不能與 eeFindFileAndLine，eeFindLineOnly 或 eeFindMatchedOnly 合用。 |
 | eeFindLineOnly | 僅在搜尋結果中顯示包含搜尋字串的行。一定要與 eeFindExtract 合用。不能與 eeFindFileAndLine，eeFindMatchedOnly 或 eeFindFileNamesOnly 合用。 |
@@ -38,8 +38,8 @@ nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 | eeFindMatchDotNL | 規則運算式 "." 符合換行符。 |
 | eeFindOutput | 把擷取結果顯示在輸出列中。一定要與 eeFindExtract 合用。 |
 | eeFindPrevious | 從游標處往上搜尋字串。 |
-| eeFindReplaceEmbeddedNL | 在 CSV 文檔中只符合嵌入式換行，不符合其他換行。 |
-| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有打開的文檔。 |
+| eeFindReplaceEmbeddedNL | 在 CSV 文件中只符合嵌入式換行，不符合其他換行。 |
+| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有開啟的文件。 |
 | eeFindReplaceQuiet | 狀態列上不顯示消息如果沒有找到任何字串的話。 |
 | eeFindReplaceSelOnly | 僅在選區內搜尋。 |
 | eeFindSelectAll | 選取所有符合的字串。 |
@@ -61,7 +61,7 @@ nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 
 ## 返回值
 
-返回 1 如果搜尋字串被找到；如果沒有找到搜尋字串，則返回 0。如果 eeFindCount，eeFindBookmark，eeFindSelectAll，eeFindExtract 旗標被指定，那麼返回值就是文檔中符合的字串所出現的次數。
+返回 1 如果搜尋字串被找到；如果沒有找到搜尋字串，則返回 0。如果 eeFindCount，eeFindBookmark，eeFindSelectAll，eeFindExtract 旗標被指定，那麼返回值就是文件中符合的字串所出現的次數。
 
 ## 版本
 

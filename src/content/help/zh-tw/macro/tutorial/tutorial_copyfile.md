@@ -2,7 +2,7 @@
 
 要複製一個檔案，用 FileSystemObject 中的 CopyFile 方法。
 
-下面的示例代碼會創建一個打開檔案的備份。
+下面的示例代碼會創建一個開啟檔案的備份。
 
 ### \[JavaScript (JScript)\]
 

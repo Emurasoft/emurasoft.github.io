@@ -14,7 +14,7 @@ typedef struct _FILE_POS_INFO
 
 `nFilePos`
 
-與 EI\_FILE\_POS\_TO\_LOGICAL 一起使用時，以文檔編碼的位元組數指定檔案中的位置。與 EI\_LOGICAL\_TO\_FILE\_POS 一起使用時，接收檔案中的位置。如果無法確定位置，則接收 -1。
+與 EI\_FILE\_POS\_TO\_LOGICAL 一起使用時，以文件編碼的位元組數指定檔案中的位置。與 EI\_LOGICAL\_TO\_FILE\_POS 一起使用時，接收檔案中的位置。如果無法確定位置，則接收 -1。
 
 `ptLogical`
 

@@ -1,6 +1,6 @@
 # Close 方法 (Document 對象)
 
-關閉文檔。
+關閉文件。
 
 ### \[JavaScript\]
 

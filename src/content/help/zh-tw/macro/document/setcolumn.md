@@ -40,7 +40,7 @@ document.SetColumn iColumn, strInsert, strDelimiter, flags, yTop, yLines
 
 `yTop`
 
-指定要設定的第一行的行號（從 1 開始）。如果為零或省略，則指定文檔的第一行。
+指定要設定的第一行的行號（從 1 開始）。如果為零或省略，則指定文件的第一行。
 
 `yLines`
 
@@ -48,7 +48,7 @@ document.SetColumn iColumn, strInsert, strDelimiter, flags, yTop, yLines
 
 ## 範例
 
-下面的範例會在第三欄的左邊插入一個空欄，並合併第一欄和第二欄的內容作為插入的這個欄的內容。在執行這個巨集之前，CSV 文檔必須是使用中的文檔。由於換行符號 (\\n, Chr(10)) 被當作分隔符，我們假設每個儲存格不包含換行符號。
+下面的範例會在第三欄的左邊插入一個空欄，並合併第一欄和第二欄的內容作為插入的這個欄的內容。在執行這個巨集之前，CSV 文件必須是使用中的文件。由於換行符號 (\\n, Chr(10)) 被當作分隔符，我們假設每個儲存格不包含換行符號。
 
 ### \[JavaScript\]
 

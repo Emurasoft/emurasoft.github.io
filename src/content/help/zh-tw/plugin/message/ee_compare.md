@@ -1,6 +1,6 @@
 # EE\_COMPARE
 
-比較兩個文檔。您能明確地發送該消息或用 [Editor\_Compare](../macro/editor_compare) 內嵌函式。
+比較兩個文件。您能明確地發送該消息或用 [Editor\_Compare](../macro/editor_compare) 內嵌函式。
 
 ```cpp
 EE_COMPARE
@@ -20,13 +20,13 @@ lParam = 0;
 
 | 值 | 含義 |
 | --- | --- |
-| E\_DOCUMENT\_1\_NOT\_FOUND | 找不到第一個文檔。 |
-| E\_DOCUMENT\_2\_NOT\_FOUND | 找不到第二個文檔。 |
+| E\_DOCUMENT\_1\_NOT\_FOUND | 找不到第一個文件。 |
+| E\_DOCUMENT\_2\_NOT\_FOUND | 找不到第二個文件。 |
 | E\_FAIL | 未指定的錯誤。 |
 | E\_NOT\_MDI | 必須啟用 Tab。 |
-| S\_DIFF | 兩個文檔不相同。 |
-| S\_MATCHED | 兩個文檔相同。 |
-| S\_MATCHED\_IGNORED | 除了被忽略的地方外，兩個文檔是相同的。 |
+| S\_DIFF | 兩個文件不相同。 |
+| S\_MATCHED | 兩個文件相同。 |
+| S\_MATCHED\_IGNORED | 除了被忽略的地方外，兩個文件是相同的。 |
 
 ## 支援版本
 

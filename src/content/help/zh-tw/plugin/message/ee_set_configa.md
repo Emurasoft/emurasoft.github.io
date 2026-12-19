@@ -14,7 +14,7 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 `iDoc`
 
-指定目標文檔的索引。應當指定一個從 1 開始的索引在 wParam 的高字處。如果 wParam 的高字處指定了 0，那麼目前使用中的文檔就會成為目標文檔。
+指定目標文件的索引。應當指定一個從 1 開始的索引在 wParam 的高字處。如果 wParam 的高字處指定了 0，那麼目前使用中的文件就會成為目標文件。
 
 `szConfigName`
 

@@ -1,6 +1,6 @@
 # OpenFile 方法 (Editor 對象)
 
-打開一個已存在的檔案。
+開啟一個已存在的檔案。
 
 ### \[JavaScript\]
 
@@ -18,11 +18,11 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 
 `strFileName`
 
-指定要打開的檔案的完整路徑和名稱。
+指定要開啟的檔案的完整路徑和名稱。
 
 `nEncoding`
 
-從 **[編碼常數](../const/const_encoding)** 中選擇或指定任一用於 Windows 操作系統的編碼。如果 0 被指定或省略，這個方法會用屬性預設的編碼打開檔案。
+從 **[編碼常數](../const/const_encoding)** 中選擇或指定任一用於 Windows 操作系統的編碼。如果 0 被指定或省略，這個方法會用屬性預設的編碼開啟檔案。
 
 `nFlags`
 
@@ -30,17 +30,17 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 
 |     |     |
 | --- | --- |
-| eeOpenAllowNewWindow | 如果目前文檔已有標題或已修改，則在新視窗中打開。 |
+| eeOpenAllowNewWindow | 如果目前文件已有標題或已修改，則在新視窗中開啟。 |
 | eeOpenDetectUnicode | 偵測 Unicode 簽章 (BOM)。 |
 | eeOpenDetectUTF8 | 偵測 UTF-8。 |
 | eeOpenDetectCharset | 偵測 HTML/XML 字元集。 |
 | eeOpenDetectAll | 偵測所有編碼。 |
-| eeUseDiskMode | 打開檔案時用啟用磁碟的模式。 |
-| eeDontUseDiskMode | 打開檔案時不使用啟用磁碟的模式。如果既沒有指定 eeUseDiskMode 也沒有指定 eeDontUseDiskMode，EmEditor 會根據要打開的檔案大小自動選擇使用啟用磁碟的模式。 |
+| eeUseDiskMode | 開啟檔案時用啟用磁碟的模式。 |
+| eeDontUseDiskMode | 開啟檔案時不使用啟用磁碟的模式。如果既沒有指定 eeUseDiskMode 也沒有指定 eeDontUseDiskMode，EmEditor 會根據要開啟的檔案大小自動選擇使用啟用磁碟的模式。 |
 
 ## 備註
 
-如果無法打開檔案，會發生錯誤。
+如果無法開啟檔案，會發生錯誤。
 
 ## 版本
 

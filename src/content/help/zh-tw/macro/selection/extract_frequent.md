@@ -1,6 +1,6 @@
 # ExtractFrequent 方法 (Selection 對象)
 
-將常用字串擷取到新文檔中。
+將常用字串擷取到新文件中。
 
 ### \[JavaScript\]
 
@@ -24,7 +24,7 @@ document.selection.ExtractFrequent [ nType [, nFlags [, nCsvFormat [, nNumOfLine
 | --- | --- |
 | eeFreqTypeLines | 建立一個常用行清單。 |
 | eeFreqTypeWords | 建立一個常用詞清單。單字是由非字母數字字元包圍的字串，可以透過在 **自訂** 對話方塊中的 [**編輯** 頁面](../../dlg/customize/edit/index) 上的 **將以下字元識別為英數字元** 文字方塊來自訂。 |
-| eeFreqTypeCells | 建立一個常用儲存格清單。僅當 CSV 文檔處於使用中狀態時可用。 |
+| eeFreqTypeCells | 建立一個常用儲存格清單。僅當 CSV 文件處於使用中狀態時可用。 |
 | eeFreqTypeIPv4 | 建立一個常用 IPv4 地址清單。 |
 | eeFreqTypeIPv6 | 建立一個常用 IPv6 地址清單。 |
 | eeFreqTypeUri | 建立一個常用 URI 的清單。 |
@@ -37,7 +37,7 @@ document.selection.ExtractFrequent [ nType [, nFlags [, nCsvFormat [, nNumOfLine
 | 值 | 含義 |
 | --- | --- |
 | eeFindReplaceCase | 大小寫需符合。 |
-| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有打開的文檔。 |
+| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有開啟的文件。 |
 | eeFindReplaceSelOnly | 僅在選區內搜尋。 |
 
 `nCsvFormat`

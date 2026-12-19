@@ -18,7 +18,7 @@ HRESULT Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const int* pi
 
 `piColumn`
 
-指定一個整數陣列，指示要重新排列的欄的順序。例如，"0, 2, 4" 表示結果將包括原始 CSV 文檔的第一欄、第三欄和第五欄。
+指定一個整數陣列，指示要重新排列的欄的順序。例如，"0, 2, 4" 表示結果將包括原始 CSV 文件的第一欄、第三欄和第五欄。
 
 ## 返回值
 

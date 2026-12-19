@@ -19,11 +19,11 @@ lParam = (LPARAM) (LPCWSTR) szFindReplace;
 | --- | --- |
 | FLAG\_FIND\_CASE | 區分大小寫。 |
 | FLAG\_FIND\_CLOSE | 搜尋完成後關閉對話方塊。 |
-| FLAG\_FIND\_EMBEDDED\_NL | 比對 CSV 文檔中的內嵌新行字元，不比對其他新行字元。 |
+| FLAG\_FIND\_EMBEDDED\_NL | 比對 CSV 文件中的內嵌新行字元，不比對其他新行字元。 |
 | FLAG\_FIND\_ESCAPE | 使用轉義序列。 |
 | FLAG\_FIND\_NO\_PROMPT | 禁止顯示對話方塊即使沒有找到字串。 |
 | FLAG\_FIND\_ONLY\_WORD | 符合整個單字。 |
-| FLAG\_FIND\_OPEN\_DOC | 搜尋同一框架視窗中所有打開的文檔。 |
+| FLAG\_FIND\_OPEN\_DOC | 搜尋同一框架視窗中所有開啟的文件。 |
 | FLAG\_FIND\_REG\_EXP | 使用規則運算式。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 為重複搜尋儲存搜尋過的字串。 |
 | FLAG\_REPLACE\_ALL | 取代所有符合的結果。 |

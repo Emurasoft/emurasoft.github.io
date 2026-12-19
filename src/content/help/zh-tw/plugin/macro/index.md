@@ -4,37 +4,37 @@
 | --- | --- |
 | [Editor\_ActivateTemp](editor_activatetemp) | 啟用臨時文字。 |
 | [Editor\_AddRef](editor_addref) | 遞增外掛程式的引用號。 |
-| [Editor\_AutoFill](editor_autofill) | 對 CSV 文檔執行自動填滿或快速填入操作。 |
+| [Editor\_AutoFill](editor_autofill) | 對 CSV 文件執行自動填滿或快速填入操作。 |
 | [Editor\_BatchFindInFiles](editor_batchfindinfiles) | 從指定路徑中的多個檔案中搜尋多個字串。 |
 | [Editor\_BatchFindReplace](editor_batchfindreplace) | 搜尋或取代多個字串。 |
 | [Editor\_BatchReplaceInFiles](editor_batchreplaceinfiles) | 在指定位置取代多個檔案中的多個字串。 |
 | [Editor\_CloseTemp](editor_closetemp) | 關閉臨時文字。 |
 | [Editor\_Compare](editor_compare) | 比較兩個檔案。 |
 | [Editor\_Convert](editor_convert) | 轉換字元。 |
-| [Editor\_ConvertCsv](editor_convertcsv) | 轉換目前的文檔的 CSV 格式。 |
-| [Editor\_CustomBarOpen](editor_custombaropen) | 打開自訂顯示條。 |
+| [Editor\_ConvertCsv](editor_convertcsv) | 轉換目前的文件的 CSV 格式。 |
+| [Editor\_CustomBarOpen](editor_custombaropen) | 開啟自訂顯示條。 |
 | [Editor\_CustomBarClose](editor_custombarclose) | 關閉自訂顯示條。 |
 | [Editor\_DevToView](editor_devtoview) | 轉換指定位置的裝置 (用戶端) 坐標來顯示坐標。 |
 | [Editor\_DocGetConfigA](editor_docgetconfiga) | 用一個 ANSI 字串檢索選取的組態名稱。 |
-| [Editor\_DocGetConfigW](editor_docgetconfigw) | 為指定的文檔檢索選取的組態名稱並把它作為一個 Unicode 字串。 |
-| [Editor\_DocGetLines](editor_docgetlines) | 檢索指定文檔的行數。 |
-| [Editor\_DocGetModified](editor_docgetmodified) | 檢索指定文檔的文字的修改狀態。 |
+| [Editor\_DocGetConfigW](editor_docgetconfigw) | 為指定的文件檢索選取的組態名稱並把它作為一個 Unicode 字串。 |
+| [Editor\_DocGetLines](editor_docgetlines) | 檢索指定文件的行數。 |
+| [Editor\_DocGetModified](editor_docgetmodified) | 檢索指定文件的文字的修改狀態。 |
 | [Editor\_DocInfo](editor_docinfo) | 檢索或設定用於 EmEditor 的資訊參數之一的值。 |
 | [Editor\_DocInfoEx](editor_docinfoex) | 檢索或設定用於 EmEditor 的資訊參數之一的值。 |
-| [Editor\_DocSaveFileA](editor_docsavefilea) | 儲存指定文檔中的文字到另一個指定的檔案中 (ANSI)。 |
-| [Editor\_DocSaveFileW](editor_docsavefilew) | 儲存指定文檔中的文字到另一個指定的檔案中 (Unicode)。 |
-| [Editor\_DocSetConfigA](editor_docsetconfiga) | 把指定文檔變更為一個用 ANSI 字串指定的組態。 |
-| [Editor\_DocSetConfigW](editor_docsetconfigw) | 把指定文檔變更為一個用 Unicode 字串指定的組態。 |
+| [Editor\_DocSaveFileA](editor_docsavefilea) | 儲存指定文件中的文字到另一個指定的檔案中 (ANSI)。 |
+| [Editor\_DocSaveFileW](editor_docsavefilew) | 儲存指定文件中的文字到另一個指定的檔案中 (Unicode)。 |
+| [Editor\_DocSetConfigA](editor_docsetconfiga) | 把指定文件變更為一個用 ANSI 字串指定的組態。 |
+| [Editor\_DocSetConfigW](editor_docsetconfigw) | 把指定文件變更為一個用 Unicode 字串指定的組態。 |
 | [Editor\_DoIdle](editor_doidle) | 重新整理工具列，視窗標題，標籤頁及其他。 |
-| [Editor\_EditColumn](editor_editcolumn) | 移動，複製，刪除，或合併目前的 CSV 文檔中的指定欄。 |
-| [Editor\_EditTemp](editor_edittemp) | 把臨時文字作為一個新文檔打開。 |
+| [Editor\_EditColumn](editor_editcolumn) | 移動，複製，刪除，或合併目前的 CSV 文件中的指定欄。 |
+| [Editor\_EditTemp](editor_edittemp) | 把臨時文字作為一個新文件開啟。 |
 | [Editor\_EnumConfig](editor_enumconfig) | 列舉可用的組態。 |
 | [Editor\_EnumHighlight](editor_enumhighlight) | 列舉醒目提示的字串。 |
 | [Editor\_EmptyUndoBuffer](editor_emptyundobuffer) | 為復原和重做命令清空緩衝區。 |
 | [Editor\_ExecCommand](editor_execcommand) | 執行一個指定的命令。 |
 | [Editor\_ExecPlugin](editor_execplugin) | 執行一個指定的外掛程式。 |
-| [Editor\_ExtractFrequent](editor_extractfrequent) | 將常用字串抽出到新文檔中。 |
-| [Editor\_Filter](editor_filter) | 用指定的字串以及設定來篩選文檔。 |
+| [Editor\_ExtractFrequent](editor_extractfrequent) | 將常用字串抽出到新文件中。 |
+| [Editor\_Filter](editor_filter) | 用指定的字串以及設定來篩選文件。 |
 | [Editor\_FindA](editor_finda) | 搜尋一個 ANSI 字串。 |
 | [Editor\_FindInFiles](editor_findinfiles) | 在指定路徑的多個檔案中搜尋一個字串。 |
 | [Editor\_FindInFilesA](editor_findinfilesa) | 在指定路徑的多個檔案中搜尋一個 ANSI 字串。 |
@@ -57,9 +57,9 @@
 | [Editor\_GetConfigA](editor_getconfiga) | 檢索所選取的組態名稱為 ANSI 字串。 |
 | [Editor\_GetConfigW](editor_getconfigw) | 檢索所選取的組態名稱為 Unicode 字串。 |
 | [Editor\_GetDroppedFile](editor_getdroppedfile) | 檢索最近拖放的檔案。 |
-| [Editor\_GetFilter](editor_getfilter) | 檢索目前文檔的篩選字串及設定。 |
+| [Editor\_GetFilter](editor_getfilter) | 檢索目前文件的篩選字串及設定。 |
 | [Editor\_GetLineA](editor_getlinea) | 在指定行檢索 ANSI 文字。 |
-| [Editor\_GetLines](editor_getlines) | 檢索目前的文檔的行數。 |
+| [Editor\_GetLines](editor_getlines) | 檢索目前的文件的行數。 |
 | [Editor\_GetLineW](editor_getlinew) | 檢索指定行的 Unicode 文字。 |
 | [Editor\_GetMargin](editor_getmargin) | 檢索邊距大小。 |
 | [Editor\_GetModified](editor_getmodified) | 檢索文字的修改狀態。 |
@@ -79,7 +79,7 @@
 | [Editor\_GetSelTypeEx](editor_getseltypeex) | 獲得選區狀態的類型。 |
 | [Editor\_GetStatusA](editor_getstatusa) | 檢索顯示在狀態列上的 ANSI 文字。 |
 | [Editor\_GetStatusW](editor_getstatusw) | 檢索顯示在狀態列上的 Unicode 文字。 |
-| [Editor\_GetTextW](editor_gettextw) | 檢索文檔文字。 |
+| [Editor\_GetTextW](editor_gettextw) | 檢索文件文字。 |
 | [Editor\_GetUnicodeName](editor_getunicodename) | 檢索指定字元或字串的 Unicode 名。 |
 | [Editor\_GetVersion](editor_getversion) | 返回版本號。 |
 | [Editor\_GetVersionEx](editor_getversion) | 返回版本號和產品類型。 |
@@ -94,7 +94,7 @@
 | [Editor\_InsertStringW](editor_insertstringw) | 把一個 Unicode 字串插入到目前的游標位置處。取決於目前的屬性，這可能會覆寫已存在的字串。 |
 | [Editor\_InsertW](editor_insertw) | 把一個 Unicode 字串插入到目前的游標位置處。 |
 | [Editor\_IsCharHalfOrFull](editor_ischarhalforfull) | 決定一個指定的字元是全形還是半形。它也可以計算指定字串的總寬度。 |
-| [Editor\_Join](editor_join) | 按指定索引鍵資料欄,用一個與 JOIN 操作類似的方法合併兩個 CSV 文檔,並建立一個新文檔。 |
+| [Editor\_Join](editor_join) | 按指定索引鍵資料欄,用一個與 JOIN 操作類似的方法合併兩個 CSV 文件,並建立一個新文件。 |
 | [Editor\_KeyboardProp](editor_keyboardprop) | 顯示指定命令 ID 和組態的鍵盤屬性。 |
 | [Editor\_LineFromChar](editor_linefromchar) | 檢索包含指定字元索引 (序列位置) 的行的索引。 |
 | [Editor\_LineIndex](editor_lineindex) | 檢索在 EmEditor 中一個指定行的第一個字元的字元索引。 |
@@ -112,7 +112,7 @@
 | [Editor\_OutputString](editor_outputstring) | 追加一個字串到輸出列中。 |
 | [Editor\_OverwriteA](editor_overwritea) | 通過在目前的游標位置處覆寫已存在的字串插入一個 ANSI 字串。 |
 | [Editor\_OverwriteW](editor_overwritew) | 通過在目前的游標位置處覆寫已存在的字串插入一個 Unicode 字串。 |
-| [Editor\_PivotTable](editor_pivottable) | 在 CSV 文檔中建立樞紐分析表。 |
+| [Editor\_PivotTable](editor_pivottable) | 在 CSV 文件中建立樞紐分析表。 |
 | [Editor\_QueryStatus](editor_querystatus) | 查詢命令的狀態，無論命令是否被啟用，也不管命令是否處於被選中的狀態。 |
 | [Editor\_QueryString](editor_querystring) | 查詢與指定的命令相關聯的字串。 |
 | [Editor\_QueryStringEx](editor_querystringex) | 查詢與指定的命令相關聯的字串。此內嵌函式支援超過 MAX\_PATH 的長檔案路徑。 |
@@ -155,10 +155,10 @@
 | [Editor\_SetStatusW](editor_setstatusw) | 在狀態列上顯示一條 Unicode 消息。 |
 | [Editor\_ShowOutline](editor_showoutline) | 顯示或隱藏大綱。 |
 | [Editor\_ShowTip](editor_showtip) | 顯示或隱藏工具提示。 |
-| [Editor\_Sort](editor_sort) | 排序文檔。 |
-| [Editor\_SplitColumn](editor_splitcolumn) | 分割目前的 CSV 文檔的指定欄。 |
+| [Editor\_Sort](editor_sort) | 排序文件。 |
+| [Editor\_SplitColumn](editor_splitcolumn) | 分割目前的 CSV 文件的指定欄。 |
 | [Editor\_ToolbarClose](editor_toolbarclose) | 關閉一個自訂工具列。 |
-| [Editor\_ToolbarOpen](editor_toolbaropen) | 打開自訂工具列。 |
+| [Editor\_ToolbarOpen](editor_toolbaropen) | 開啟自訂工具列。 |
 | [Editor\_ToolbarShow](editor_toolbarshow) | 顯示或隱藏一個自訂工具列。 |
 | [Editor\_Unpivot](editor_unpivot) | 透過壓平合併 CSV 資料將欄轉換為列。 |
 | [Editor\_UpdateToolbar](editor_updatetoolbar) | 在工具列中更新一個按鈕的狀態。 |

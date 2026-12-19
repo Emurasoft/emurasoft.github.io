@@ -1,6 +1,6 @@
 # NewlineCode 屬性 (Document 對象)
 
-檢索文檔的目前的新行字元碼。
+檢索文件的目前的新行字元碼。
 
 ### \[JavaScript\]
 

@@ -1,6 +1,6 @@
 # ReadOnly 屬性 (Document 對象)
 
-檢索或設定文檔是否為唯讀。
+檢索或設定文件是否為唯讀。
 
 ### \[JavaScript\]
 

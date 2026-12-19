@@ -1,6 +1,6 @@
 # Count 屬性 (Documents 集合)
 
-檢索文檔的數目。
+檢索文件的數目。
 
 ### \[JavaScript\]
 

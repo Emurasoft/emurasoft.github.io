@@ -34,11 +34,11 @@ document.selection.CharLeft False, 12
 |[PageUp](../selection/selection_pageup) | 把游標上移一頁。等同于向上翻頁鍵。 |
 |[StartOfLine](../selection/selection_startofline) | 把游標移到行的起始位置。等同于 HOME 鍵。 |
 |[EndOfLine](../selection/selection_endofline) | 把游標移到行的結尾位置。等同于 END 鍵。 |
-|[StartOfDocument](../selection/selection_startofdocument) | 把游標移到文檔的開始。等同于 CTRL+ HOME。 |
-|[EndOfDocument](../selection/selection_endofdocument) | 把游標移到文檔的結尾。等同于 CTRL+ END。 |
+|[StartOfDocument](../selection/selection_startofdocument) | 把游標移到文件的開始。等同于 CTRL+ HOME。 |
+|[EndOfDocument](../selection/selection_endofdocument) | 把游標移到文件的結尾。等同于 CTRL+ END。 |
 |[GoToBrace](../selection/selection_gotobrace) | 把游標移到符合的括號處。 |
 
 下列方法移動游標到指定的行或列。
 |     |     |
 | --- | --- |
-|[SetActivePoint](../selection/selection_setactivepoint) | 設置游標位置。 |
+|[SetActivePoint](../selection/selection_setactivepoint) | 設定游標位置。 |

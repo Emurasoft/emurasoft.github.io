@@ -1,6 +1,6 @@
 # Editor\_GetFilter
 
-檢索目前的文檔的篩選字串及設定。您能用該內嵌函式或明確地發送
+檢索目前的文件的篩選字串及設定。您能用該內嵌函式或明確地發送
 the [EE\_GET\_FILTER](../message/ee_get_filter) 消息。
 
 ```cpp
@@ -27,7 +27,7 @@ int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, 
 
 `piColumn`
 
-指定指標指向整數來檢索用篩選器過濾的文字的欄索引。如果篩選文檔的所有欄，即搜尋「一整行」而非特定的欄，那麼這個索引值是 -1。
+指定指標指向整數來檢索用篩選器過濾的文字的欄索引。如果篩選文件的所有欄，即搜尋「一整行」而非特定的欄，那麼這個索引值是 -1。
 
 `pnFlags`
 

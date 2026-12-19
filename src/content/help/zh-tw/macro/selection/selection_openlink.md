@@ -1,6 +1,6 @@
 # OpenLink 方法 (Selection 對象)
 
-打開游標處的超連結。
+開啟游標處的超連結。
 
 ### \[JavaScript\]
 

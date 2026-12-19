@@ -52,7 +52,7 @@
 | **[重新载入为 UTF-8](file_reload_utf8)** | 用Unicode UTF-8编码重新载入当前文件。 |
 | **[重新载入为 UTF-7](file_reload_utf7)** | 用Unicode UTF-7编码重新载入当前文件。 |
 | [**重新载入为二进制编码(ASCII视图)**](file_reload_binary) | 用二进制(ASCII 视图)重新载入当前文件。 |
-| [**重新载入为二进制(十六进制视图)**](file_reload_hex) | 用二进制(十六进制视图)重新载入当前文件。 |
+| [**重新载入为二进制编码(十六进制视图)**](file_reload_hex) | 用二进制(十六进制视图)重新载入当前文件。 |
 | **[重新载入为日文 Shift JIS](file_reload_932)** | 用日文 Shift JIS编码重新载入当前文件。 |
 | **[重新载入为日文 JIS](file_reload_jis)** | 用日文 JIS编码重新载入当前文件。 |
 | **[重新载入为日文 EUC](file_reload_euc)** | 用日文 EUC编码重新载入当前文件。 |

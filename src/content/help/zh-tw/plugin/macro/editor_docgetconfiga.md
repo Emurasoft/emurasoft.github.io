@@ -14,7 +14,7 @@ void Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
 
 `iDoc`
 
-指定目標文檔的索引。如果指定值為 -1，目前的使用中的文檔會被設為目標文檔。
+指定目標文件的索引。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
 
 `szConfigName`
 

@@ -18,7 +18,7 @@ BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* plfi, LPCWSTR szFileName
 
 `plfi`
 
-指標至一個 [LOAD\_FILE\_INFO\_EX 或 LOAD\_FILE\_INFO\_EX\_V2](../structure/load_file_info) 結構。使用 LOAD\_FILE\_INFO\_EX\_V2 可以指定初始游標位置。如果該參數為空 (NULL)，Editor\_LoadFileW 會透過屬性中預設的方式打開一個檔案。
+指標至一個 [LOAD\_FILE\_INFO\_EX 或 LOAD\_FILE\_INFO\_EX\_V2](../structure/load_file_info) 結構。使用 LOAD\_FILE\_INFO\_EX\_V2 可以指定初始游標位置。如果該參數為空 (NULL)，Editor\_LoadFileW 會透過屬性中預設的方式開啟一個檔案。
 
 `szFileName`
 
@@ -26,4 +26,4 @@ BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* plfi, LPCWSTR szFileName
 
 ## 返回值
 
-如果檔案成功打開，返回值就不是零。如果無法打開檔案，返回值是零。
+如果檔案成功開啟，返回值就不是零。如果無法開啟檔案，返回值是零。

@@ -5,7 +5,7 @@
 | 屬性 | 說明 |
 | --- | --- |
 | [`Average`](average) | 檢索所選內容中包含的數字的平均值。 |
-| [`Count`](selection_count) | 檢索在目前的文檔中所選取的數目。 |
+| [`Count`](selection_count) | 檢索在目前的文件中所選取的數目。 |
 | [`IsActiveEndGreater`](selection_isactiveendgreater) | 表示活動點是否與底部點相同。 |
 | [`IsEmpty`](selection_isempty) | 表示活動點是否與錨點相同。 |
 | [`Mode`](selection_mode) | 設定或檢索表示選取模式的旗標。 |
@@ -33,9 +33,9 @@
 | [`DeleteLeft`](selection_deleteleft) | 刪除所選內容或游標左邊的指定字元數。 |
 | [`DestructiveInsert`](selection_destructiveinsert) | 插入文字，覆蓋已存在的文字。 |
 | [`DuplicateLine`](selection_duplicateline) | 複製目前行。 |
-| [`EndOfDocument`](selection_endofdocument) | 把游標移到文檔末尾。 |
+| [`EndOfDocument`](selection_endofdocument) | 把游標移到文件末尾。 |
 | [`EndOfLine`](selection_endofline) | 把游標移到目前行的尾端。 |
-| [`ExtractFrequent`](extract_frequent) | 將常用字串擷取到新文檔中。 |
+| [`ExtractFrequent`](extract_frequent) | 將常用字串擷取到新文件中。 |
 | [`Find`](selection_find) | 搜尋指定的字串。 |
 | [`FindRepeat`](selection_findrepeat) | 對同一個字串重複上一次搜尋。 |
 | [`Format`](selection_format) | 插入或刪除選定內容中的新行。 |
@@ -55,14 +55,14 @@
 | [`LineOpen`](selection_lineopen) | 在兩行之間插入一個空行。 |
 | [`LineUp`](selection_lineup) | 把游標上移指定的行數。 |
 | [`NewLine`](selection_newline) | 在游標處插入指定的新行數。 |
-| [`NextBookmark`](selection_nextbookmark) | 移動到文檔中的下一個書籤處。 |
-| [`OpenLink`](selection_openlink) | 打開游標處的超連結。 |
-| [`PageDown`](selection_pagedown) | 在文檔中，把游標下移指定的頁數。 |
-| [`PageUp`](selection_pageup) | 在文檔中，把游標上移指定的頁數。 |
+| [`NextBookmark`](selection_nextbookmark) | 移動到文件中的下一個書籤處。 |
+| [`OpenLink`](selection_openlink) | 開啟游標處的超連結。 |
+| [`PageDown`](selection_pagedown) | 在文件中，把游標下移指定的頁數。 |
+| [`PageUp`](selection_pageup) | 在文件中，把游標上移指定的頁數。 |
 | [`Paste`](selection_paste) | 在游標處插入剪貼簿內容。 |
-| [`PreviousBookmark`](selection_previousbookmark) | 移動到文檔中的上一個書籤處。 |
-| [`Replace`](selection_replace) | 在文檔中取代一個字串。 |
-| [`SelectAll`](selection_selectall) | 選擇整個文檔。 |
+| [`PreviousBookmark`](selection_previousbookmark) | 移動到文件中的上一個書籤處。 |
+| [`Replace`](selection_replace) | 在文件中取代一個字串。 |
+| [`SelectAll`](selection_selectall) | 選擇整個文件。 |
 | [`SelectColumn`](select_column) | 在 CSV 模式中選擇指定的欄。 |
 | [`SelectLine`](selection_selectline) | 在游標處選擇一行。 |
 | [`SelectWord`](selection_selectword) | 選擇游標處的整個單字。 |
@@ -70,10 +70,10 @@
 | [`SetAnchorPoint`](selection_setanchorpoint) | 設定選定內容的原點。 |
 | [`SetBookmark`](selection_setbookmark) | 在游標位置處設一個書籤。 |
 | [`Sort`](sort) | 排序或刪除選區內的重複的分割字串。 |
-| [`StartOfDocument`](selection_startofdocument) | 把游標移動到文檔的開始位置。 |
+| [`StartOfDocument`](selection_startofdocument) | 把游標移動到文件的開始位置。 |
 | [`StartOfLine`](selection_startofline) | 把游標移動到行首。 |
 | [`Tabify`](selection_tabify) | 把選定內容中的空白轉換為定位字元。 |
-| [`TagJump`](selection_tagjump) | 跳轉到游標所在的標籤。 |
+| [`TagJump`](selection_tagjump) | 跳至游標所在的標籤。 |
 | [`UnIndent`](selection_unindent) | 按指定的縮排等級數從被選取的文字中刪除縮排。 |
 | [`Untabify`](selection_untabify) | 把選定內容中的定位字元轉換為空白。 |
 | [`WordLeft`](selection_wordleft) | 把游標向左移指定的單字數。 |

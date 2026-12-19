@@ -1,6 +1,6 @@
 # Editor\_ConvertCsv
 
-轉換目前的文檔的 CSV 格式。您能直接用該內嵌函式或明確地發送 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 消息。
+轉換目前的文件的 CSV 格式。您能直接用該內嵌函式或明確地發送 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 消息。
 
 ```cpp
 HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCount = 0, const int* pcxSepWidths = NULL );
@@ -14,7 +14,7 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 `iDestMode`
 
-指定要將目前的文檔轉換為 CSV 格式的索引。0 表示固定寬度的欄格式（非 CSV）。1 表示「自訂」對話方塊中 「CSV」 頁面上的第一個定義的格式（預設情況下是「逗號分隔」）。
+指定要將目前的文件轉換為 CSV 格式的索引。0 表示固定寬度的欄格式（非 CSV）。1 表示「自訂」對話方塊中 「CSV」 頁面上的第一個定義的格式（預設情況下是「逗號分隔」）。
 
 `nFlags`
 
@@ -29,7 +29,7 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 `nSepCount`
 
-如果目前的文檔是非 CSV 文檔，並且要將目前的固定欄寬的文檔轉換為 CSV 文檔，則此參數指定分隔符號數，並且它必須與在 `pcxSepWidths` 參數中指定的陣列大小相同。如果目前的文檔是 CSV 文檔，則可忽略此參數。
+如果目前的文件是非 CSV 文件，並且要將目前的固定欄寬的文件轉換為 CSV 文件，則此參數指定分隔符號數，並且它必須與在 `pcxSepWidths` 參數中指定的陣列大小相同。如果目前的文件是 CSV 文件，則可忽略此參數。
 
 `pcxSepWidths`
 

@@ -6,7 +6,7 @@
 
 ## 說明
 
-此命令會顯示 [**合併欄** 對話方塊](../../dlg/combine_columns/index) 來合併 CSV 文檔中選取的欄。
+此命令會顯示 [**合併欄** 對話方塊](../../dlg/combine_columns/index) 來合併 CSV 文件中選取的欄。
 
 ## 運行方法
 

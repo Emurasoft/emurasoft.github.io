@@ -1,6 +1,6 @@
 # FileDialog 方法 (Editor 對象)
 
-顯示一個「打開」或「另存新檔」對話方塊，讓使用者指定磁碟機、目錄以及要打開的檔案名。
+顯示一個「開啟」或「另存新檔」對話方塊，讓使用者指定磁碟機、目錄以及要開啟的檔案名。
 
 ### \[JavaScript\]
 
@@ -22,7 +22,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 |     |     |
 | --- | --- |
-| eeFileDialogOpen | 建立一個「打開」對話方塊。 |
+| eeFileDialogOpen | 建立一個「開啟」對話方塊。 |
 | eeFileDialogSaveAs | 建立一個「另存新檔」對話方塊。 |
 
 `nFlags`
@@ -32,7 +32,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 |     |     |
 | --- | --- |
 | eeFileDialogCreatePrompt | 如果使用者指定一個不存在的檔案，這個旗標會彈出一個對話方塊詢問使用者是否允許建立該檔案。 |
-| eeFileDialogDontAddToRecent | 防止系統添加一個連結到檔案系統目錄上被選取的檔案中，該檔案系統目錄包含使用者最近使用的文檔。 |
+| eeFileDialogDontAddToRecent | 防止系統添加一個連結到檔案系統目錄上被選取的檔案中，該檔案系統目錄包含使用者最近使用的文件。 |
 | eeFileDialogFileMustExist | 指定使用者只能輸入已存在檔案的檔案名在 **檔案名稱** 輸入欄位。如果指定了該旗標而使用者輸入了一個無效的名稱，對話方塊會顯示一條警告消息。如果指定了該旗標，eeFileDialogPathMustExist 也會被用到。 |
 | eeFileDialogNoChangeDir | 把目前目錄還原到它初始值如果使用者在搜尋檔案時更改了該目錄。 |
 | eeFileDialogNoDereferenceLinks | 引導對話方塊返回所選擇的捷徑 (.LNK) 檔案的路徑和檔案名。若不指定任何值，則對話方塊返回由該捷徑引用的檔案的路徑和檔案名。 |
@@ -46,7 +46,7 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 `strTitle`
 
-選用。指定對話方塊的標題。如果這是一個空的字串，會使用預設的標題 (**打開** 或 **另存新檔**) 。
+選用。指定對話方塊的標題。如果這是一個空的字串，會使用預設的標題 (**開啟** 或 **另存新檔**) 。
 
 `strFilter`
 

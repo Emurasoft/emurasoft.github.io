@@ -35,7 +35,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 | --- | --- |
 | 0 | 自訂顯示條被使用者關閉。 |
 | CLOSED\_FRAME\_WINDOW | 框架視窗被關閉。 |
-| CLOSED\_ANOTHER\_CUSTOM\_BAR | 自訂顯示條被關閉因為另一個自訂顯示條被打開。 |
+| CLOSED\_ANOTHER\_CUSTOM\_BAR | 自訂顯示條被關閉因為另一個自訂顯示條被開啟。 |
 
 ## 支援版本
 

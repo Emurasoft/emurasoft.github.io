@@ -69,7 +69,7 @@
 --|--
 注解|Ctrl+K,C
 取消注解|Ctrl+K,U
-[格式化文檔](https://zh-tw.emeditor.com/text-editor-features/coding/format-selection/)|Ctrl+K,D
+[格式化文件](https://zh-tw.emeditor.com/text-editor-features/coding/format-selection/)|Ctrl+K,D
 格式化選區|Ctrl+K,F
 包含 HTML/XML 標籤（巨集）|Ctrl+Shift+,
 移至定義（巨集）|F12
@@ -80,7 +80,7 @@
 
 | | |
 --|--
-[啟動視窗](https://zh-tw.emeditor.com/text-editor-features/user-experience/start-window/)|在新文檔上按向下鍵
+[啟動視窗](https://zh-tw.emeditor.com/text-editor-features/user-experience/start-window/)|在新文件上按向下鍵
 [快速啟動](https://zh-tw.emeditor.com/text-editor-features/user-experience/quick-launch/)|Ctrl+Q
 [字元碼值](https://zh-tw.emeditor.com/text-editor-features/more-features/character-code-value/)|Ctrl+I
 [切換書籤](https://zh-tw.emeditor.com/text-editor-features/more-features/bookmarks/)|Ctrl+F2

@@ -24,7 +24,7 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 
 `hDoc`
 
-指定目標文檔的控制代碼。
+指定目標文件的控制代碼。
 
 `yLine`
 
@@ -47,7 +47,7 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 | FLAG\_LOGICAL | 通過邏輯座標 `yLine` 指定 `yLine` 欄位。 |
 | FLAG\_WITH\_CRLF | 在文字中添加返回碼。 |
 
-該參數的高字會被忽略。目標文檔由 `hDoc` 參數指定。
+該參數的高字會被忽略。目標文件由 `hDoc` 參數指定。
 
 `byteCrLf`
 

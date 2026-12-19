@@ -1,6 +1,6 @@
 # EE\_CONVERT\_CSV
 
-轉換目前的文檔的 CSV 格式。您能明確地發送該消息或用 [Editor\_ConvertCsv](../macro/editor_convertcsv) 內嵌函式。
+轉換目前的文件的 CSV 格式。您能明確地發送該消息或用 [Editor\_ConvertCsv](../macro/editor_convertcsv) 內嵌函式。
 
 ```cpp
 EE_CONVERT_CSV

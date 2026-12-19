@@ -1,6 +1,6 @@
 # Open 方法 (WebBar 對象)
 
-打開指定 URL 的網站。
+開啟指定 URL 的網站。
 
 ### \[JavaScript\]
 

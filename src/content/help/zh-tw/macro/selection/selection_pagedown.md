@@ -1,6 +1,6 @@
 # PageDown 方法 (Selection 對象)
 
-在文檔中，把游標下移指定的頁數。
+在文件中，把游標下移指定的頁數。
 
 ### \[JavaScript\]
 

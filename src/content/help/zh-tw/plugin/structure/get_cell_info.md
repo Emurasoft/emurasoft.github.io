@@ -42,7 +42,7 @@ typedef struct _GET_CELL_INFO {
 
 `iColumn`
 
-指定要檢索或設定的欄的索引，從零開始。如果與 Editor\_GetCell 內嵌函式 (EE\_GET\_CELL 消息) 一起使用時指定 -1，返回值是欄數；如果文檔不在 CSV 模式下，則為 0。
+指定要檢索或設定的欄的索引，從零開始。如果與 Editor\_GetCell 內嵌函式 (EE\_GET\_CELL 消息) 一起使用時指定 -1，返回值是欄數；如果文件不在 CSV 模式下，則為 0。
 
 ## 版本
 

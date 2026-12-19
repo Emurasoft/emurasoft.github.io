@@ -1,6 +1,6 @@
 # PreviousBookmark 方法 (Selection 對象)
 
-移動到文檔中的上一個書籤處。
+移動到文件中的上一個書籤處。
 
 ### \[JavaScript\]
 

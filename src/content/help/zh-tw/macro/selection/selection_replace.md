@@ -1,6 +1,6 @@
 # Replace 方法 (Selection 對象)
 
-在文檔中取代一個字串。
+在文件中取代一個字串。
 
 ### \[JavaScript\]
 
@@ -30,15 +30,15 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 
 |     |     |
 | --- | --- |
-| eeFindAround | 到達文檔末尾時，移至文檔開頭再搜尋。 |
-| eeFindExtract | 擷取符合的字串，並將其取代為 `strReplace`。如果在 `nExFlags` 中未指定 eeExFindInsertColumn，則將結果擷取到新文檔中。此時，`strFind` 必須使用規則運算式或數字範圍，並且 `strReplace` 不能為空。<br>如果在 `nExFlags` 中指定 eeExFindInsertColumn，則將結果插入為新欄。此時，CSV 文檔必須處於使用中狀態，並且必須選擇一欄或多欄。如果 `strFind` 不使用規則運算式或數字範圍，則 `strReplace` 必須為空，新欄將包含符合的字串。 |
+| eeFindAround | 到達文件末尾時，移至文件開頭再搜尋。 |
+| eeFindExtract | 擷取符合的字串，並將其取代為 `strReplace`。如果在 `nExFlags` 中未指定 eeExFindInsertColumn，則將結果擷取到新文件中。此時，`strFind` 必須使用規則運算式或數字範圍，並且 `strReplace` 不能為空。<br>如果在 `nExFlags` 中指定 eeExFindInsertColumn，則將結果插入為新欄。此時，CSV 文件必須處於使用中狀態，並且必須選擇一欄或多欄。如果 `strFind` 不使用規則運算式或數字範圍，則 `strReplace` 必須為空，新欄將包含符合的字串。 |
 | eeFindMatchDotNL | 規則運算式 "." 符合新行字元。 |
 | eeFindOutput | 將擷取結果顯示為輸出列中的清單。必須與 eeFindExtract 結合使用。 |
 | eeFindReplaceCase | 區分大小寫。 |
-| eeFindReplaceEmbeddedNL | 在 CSV 文檔中只比對內嵌新行，不比對其他新行。 |
+| eeFindReplaceEmbeddedNL | 在 CSV 文件中只比對內嵌新行，不比對其他新行。 |
 | eeFindReplaceEscSeq | 使用逸出序列。不能與 eeFindReplaceRegExp 聯用。 |
 | eeFindReplaceOnlyWord | 符合整個單字。 |
-| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有打開的文檔。 |
+| eeFindReplaceOpenDoc | 在同一個框架視窗中，搜尋所有開啟的文件。 |
 | eeFindReplaceQuiet | 狀態列上不顯示消息如果沒有找到任何字串的話。 |
 | eeFindReplaceRegExp | 為 strFind 用規則運算式。不能與 eeFindReplaceEscSeq 聯用。如果此旗標與 eeFindExtract 聯用，則產生的符合項將被取代為 strReplace。 |
 | eeFindReplaceSelOnly | 僅在選區內搜尋。 |

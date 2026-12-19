@@ -6,7 +6,7 @@
 
 ## 說明
 
-顯示 **[組態屬性](../../dlg/properties/index)** 對話方塊 **檔案** 頁面上的 [**儲存詳細信息** 子對話方塊](../../dlg/properties/file/save_details/index)。
+顯示 **[組態屬性](../../dlg/properties/index)** 對話方塊 **檔案** 頁面上的 [**儲存詳細資料** 子對話方塊](../../dlg/properties/file/save_details/index)。
 
 ## 運行方法
 

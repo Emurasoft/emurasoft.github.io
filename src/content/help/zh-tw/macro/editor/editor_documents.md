@@ -1,6 +1,6 @@
 # Documents 屬性 (Editor 對象)
 
-為目前打開的文檔，檢索 [Documents 集合](../documents/index)。
+為目前開啟的文件，檢索 [Documents 集合](../documents/index)。
 
 ### \[JavaScript\]
 

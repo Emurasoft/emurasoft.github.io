@@ -1,6 +1,6 @@
 # Item 屬性 (Documents 集合)
 
-為指定索引的文檔檢索文檔對象。
+為指定索引的文件檢索文件對象。
 
 ### \[JavaScript\]
 
@@ -18,7 +18,7 @@ Set doc = editor.Documents.Item( Index )
 
 `Index`
 
-指定以 1 為基準的整數為文檔的索引。
+指定以 1 為基準的整數為文件的索引。
 
 ## 範例
 

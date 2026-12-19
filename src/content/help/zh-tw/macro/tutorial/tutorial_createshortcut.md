@@ -2,7 +2,7 @@
 
 要創建一個捷徑，用 WshShell 對象的 CreateShortcut 方法。
 
-下面的示例代碼在桌面上創建一個已打開的檔案的捷徑。
+下面的示例代碼在桌面上創建一個已開啟的檔案的捷徑。
 
 ### \[JavaScript (JScript)\]
 

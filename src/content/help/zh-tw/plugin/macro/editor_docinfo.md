@@ -19,7 +19,7 @@ LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
 
 `iDoc`
 
-指定從零開始的目標文檔的索引。如果指定值為 -1，目前的使用中的文檔會被設為目標文檔。
+指定從零開始的目標文件的索引。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
 
 `lParam`
 

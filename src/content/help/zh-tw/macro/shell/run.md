@@ -46,7 +46,7 @@ nReturnCode = shell.Run( strCommand[, nWindowStyle[, bWaitOnReturn[, strParamete
 
 ## 備註
 
-如果 `nWindowStyle` 為 0 或被省略，則使用 1。`strCommand` 也可以是文檔檔案或 URL，此時由關聯的程式打開。如果無法執行程式，會發生錯誤。
+如果 `nWindowStyle` 為 0 或被省略，則使用 1。`strCommand` 也可以是文件檔案或 URL，此時由關聯的程式開啟。如果無法執行程式，會發生錯誤。
 
 ## 範例
 

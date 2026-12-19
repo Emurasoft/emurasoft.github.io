@@ -1,6 +1,6 @@
 # Editor\_ExtractFrequent
 
-將常用字串抽出到新文檔中。您能直接用該內嵌函式或明確地發送 [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 消息。
+將常用字串抽出到新文件中。您能直接用該內嵌函式或明確地發送 [EE\_EXTRACT\_FREQUENT](../message/ee_extract_frequent) 消息。
 
 ```cpp
 LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iCsvFormat, UINT64 nFlags, LPCWSTR pszIgnore );
@@ -41,7 +41,7 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 | 值 | 含義 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大小寫需符合。 |
-| FLAG\_FIND\_OPEN\_DOC | 在同一個框架視窗中，搜尋所有打開的文檔。 |
+| FLAG\_FIND\_OPEN\_DOC | 在同一個框架視窗中，搜尋所有開啟的文件。 |
 | FLAG\_FIND\_SEL\_ONLY | 僅在選區內搜尋。 |
 
 `pszIgnore`

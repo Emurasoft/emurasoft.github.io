@@ -3,25 +3,25 @@
 | 消息 | 說明 |
 | --- | --- |
 | [EE\_ADD\_REF](ee_add_ref) | 遞增該外掛程式的引用號。 |
-| [EE\_AUTOFILL](ee_autofill) | 對 CSV 文檔執行自動填滿或快速填入操作。 |
+| [EE\_AUTOFILL](ee_autofill) | 對 CSV 文件執行自動填滿或快速填入操作。 |
 | [EE\_CLIP\_HISTORY](ee_clip_history) | 控制剪貼簿記錄。 |
-| [EE\_COMPARE](ee_compare) | 比較兩個文檔。 |
+| [EE\_COMPARE](ee_compare) | 比較兩個文件。 |
 | [EE\_CONVERT](ee_convert) | 轉換字元。 |
-| [EE\_CONVERT\_CSV](ee_convert_csv) | 轉換目前的文檔的 CSV 格式。 |
+| [EE\_CONVERT\_CSV](ee_convert_csv) | 轉換目前的文件的 CSV 格式。 |
 | [EE\_CONVERT\_EX](ee_convert_ex) | 轉換字元。 |
 | [EE\_CUSTOM\_BAR\_CLOSE](ee_custom_bar_close) | 關閉自訂顯示條。 |
-| [EE\_CUSTOM\_BAR\_OPEN](ee_custom_bar_open) | 打開自訂顯示條。 |
+| [EE\_CUSTOM\_BAR\_OPEN](ee_custom_bar_open) | 開啟自訂顯示條。 |
 | [EE\_DEV\_TO\_VIEW](ee_dev_to_view) | 轉換指定位置的裝置 (用戶端) 坐標來顯示坐標。 |
 | [EE\_DO\_IDLE](ee_do_idle) | 重新整理工具列，視窗標題，標籤頁及其他。 |
-| [EE\_EDIT\_COLUMN](ee_edit_column) | 移動，複製，刪除，合併，或選擇目前的 CSV 文檔中的指定欄。 |
-| [EE\_EDIT\_TEMP](ee_edit_temp) | 把臨時文字作為一個新文檔打開，或啟用、儲存或關閉已存在的臨時文字。 |
+| [EE\_EDIT\_COLUMN](ee_edit_column) | 移動，複製，刪除，合併，或選擇目前的 CSV 文件中的指定欄。 |
+| [EE\_EDIT\_TEMP](ee_edit_temp) | 把臨時文字作為一個新文件開啟，或啟用、儲存或關閉已存在的臨時文字。 |
 | [EE\_EMPTY\_UNDO\_BUFFER](ee_empty_undo_buffer) | 為復原和重做命令清空緩衝區。 |
 | [EE\_ENUM\_CONFIG](ee_enum_config) | 列舉可用的組態。 |
 | [EE\_ENUM\_HIGHLIGHT](ee_enum_highlight) | 列舉醒目提示的字串。 |
 | [EE\_EXEC\_COMMAND](ee_exec_command) | 執行一個指定的命令。 |
 | [EE\_EXEC\_PLUGIN](ee_exec_plugin) | 執行一個指定的外掛程式。 |
-| [EE\_EXTRACT\_FREQUENT](ee_extract_frequent) | 將常用字串抽出到新文檔中。 |
-| [EE\_FILTER](ee_filter) | 用指定字串和設定篩選文檔。 |
+| [EE\_EXTRACT\_FREQUENT](ee_extract_frequent) | 將常用字串抽出到新文件中。 |
+| [EE\_FILTER](ee_filter) | 用指定字串和設定篩選文件。 |
 | [EE\_FINDA](ee_finda) | 搜尋一個 ANSI 字串。 |
 | [EE\_FINDW](ee_findw) | 搜尋一個 Unicode 字串。 |
 | [EE\_FIND\_IN\_FILESA](ee_find_in_filesa) | 在指定路徑的多個檔案中搜尋一個 ANSI 字串。 |
@@ -41,7 +41,7 @@
 | [EE\_GET\_CONFIGA](ee_get_configa) | 檢索所選取的組態名稱為 ANSI 字串。 |
 | [EE\_GET\_CONFIGW](ee_get_configw) | 檢索所選取的組態名稱為 Unicode 字串。 |
 | [EE\_GET\_DROPPED\_FILE](ee_get_dropped_file) | 檢索最近拖放的檔案。 |
-| [EE\_GET\_FILTER](ee_get_filter) | 檢索目前的文檔的篩選字串及設定。 |
+| [EE\_GET\_FILTER](ee_get_filter) | 檢索目前的文件的篩選字串及設定。 |
 | [EE\_GET\_LINEA](ee_get_linea) | 在指定行檢索 ANSI 文字。 |
 | [EE\_GET\_LINES](ee_get_lines) | 檢索在 EmEditor 中的行數。 |
 | [EE\_GET\_LINEW](ee_get_linew) | 檢索指定行的 Unicode 文字。 |
@@ -62,7 +62,7 @@
 | [EE\_GET\_SEL\_TYPE](ee_get_sel_type) | 獲得選區狀態的類型。 |
 | [EE\_GET\_STATUSA](ee_get_statusa) | 檢索顯示在狀態列上的 ANSI 文字。 |
 | [EE\_GET\_STATUSW](ee_get_statusw) | 檢索顯示在狀態列上的 Unicode 文字。 |
-| [EE\_GET\_TEXTW](ee_get_textw) | 檢索文檔文字。 |
+| [EE\_GET\_TEXTW](ee_get_textw) | 檢索文件文字。 |
 | [EE\_GET\_UNICODE\_NAME](ee_get_unicode_name) | 檢索指定字元或字串的 Unicode 名。 |
 | [EE\_GET\_VERSION](ee_get_version) | 返回版本號。 |
 | [EE\_GET\_WORD](ee_get_word) | 檢索游標位置處的一個單字。 |
@@ -74,7 +74,7 @@
 | [EE\_INSERT\_STRINGA](ee_insert_stringa) | 把一個 ANSI 字串插入到目前的游標位置處。 |
 | [EE\_INSERT\_STRINGW](ee_insert_stringw) | 把一個 Unicode 字串插入到目前的游標位置處。 |
 | [EE\_IS\_CHAR\_HALF\_OR\_FULL](ee_is_char_half_or_full) | 決定一個指定的字元是全形還是半形。它也可以計算指定字串的總寬度。 |
-| [EE\_JOIN](ee_join) | 按指定索引鍵資料欄，用一個與 JOIN 操作類似的方法合併兩個 CSV 文檔，並建立一個新文檔。 |
+| [EE\_JOIN](ee_join) | 按指定索引鍵資料欄，用一個與 JOIN 操作類似的方法合併兩個 CSV 文件，並建立一個新文件。 |
 | [EE\_KEYBOARD\_PROP](ee_keyboard_prop) | 顯示指定命令 ID 和組態的鍵盤屬性。 |
 | [EE\_LINE\_FROM\_CHAR](ee_line_from_char) | 檢索包含指定字元索引 (序列位置) 的行的索引。 |
 | [EE\_LINE\_INDEX](ee_line_index) | 檢索在 EmEditor 中一個指定行的第一個字元的字元索引。 |
@@ -90,7 +90,7 @@
 | [EE\_OUTPUT\_DIR](ee_output_dir) | 為輸出列設定目前的目錄。 |
 | [EE\_OUTPUT\_PROCESS](ee_output_process) | 執行程式並將其輸出重新導向到輸出列，或傳送文字給執行中的程式。 |
 | [EE\_OUTPUT\_STRING](ee_output_string) | 追加一個字串到輸出列中。 |
-| [EE\_PIVOT\_TABLE](ee_pivot_table) | 在 CSV 文檔中建立樞紐分析表。 |
+| [EE\_PIVOT\_TABLE](ee_pivot_table) | 在 CSV 文件中建立樞紐分析表。 |
 | [EE\_QUERY\_STATUS](ee_query_status) | 查詢命令的狀態，無論命令是否被啟用，也不管命令是否處於被選中的狀態。 |
 | [EE\_QUERY\_STRING](ee_query_string) | 查詢與指定的命令相關聯的字串。 |
 | [EE\_QUERY\_STRING\_EX](ee_query_string_ex) | 查詢與指定的命令相關聯的字串。此消息支援超過 MAX\_PATH 的長檔案路徑。 |
@@ -125,10 +125,10 @@
 | [EE\_SET\_STATUSW](ee_set_statusw) | 在狀態列上顯示一條 Unicode 消息。 |
 | [EE\_SHOW\_OUTLINE](ee_show_outline) | 顯示或隱藏大綱。 |
 | [EE\_SHOW\_TIP](ee_show_tip) | 顯示或隱藏工具提示。 |
-| [EE\_SORT](ee_sort) | 排序文檔。 |
-| [EE\_SPLIT\_COLUMN](ee_split_column) | 分割目前的 CSV 文檔的指定欄。 |
+| [EE\_SORT](ee_sort) | 排序文件。 |
+| [EE\_SPLIT\_COLUMN](ee_split_column) | 分割目前的 CSV 文件的指定欄。 |
 | [EE\_TOOLBAR\_CLOSE](ee_toolbar_close) | 關閉自訂工具列。 |
-| [EE\_TOOLBAR\_OPEN](ee_toolbar_open) | 打開自訂工具列。 |
+| [EE\_TOOLBAR\_OPEN](ee_toolbar_open) | 開啟自訂工具列。 |
 | [EE\_TOOLBAR\_SHOW](ee_toolbar_show) | 顯示或隱藏一個自訂工具列。 |
 | [EE\_UNPIVOT](ee_unpivot) | 透過壓平合併 CSV 資料將欄轉換為列。 |
 | [EE\_UPDATE\_TOOLBAR](ee_update_toolbar) | 在工具列中更新一個按鈕的狀態。 |
@@ -143,15 +143,15 @@
 | --- | --- |
 | EM\_GETSEL | 檢索目前的選區的開始和結束字元位置。 |
 | EM\_SCROLLCARET | 捲動游標到檢視。 |
-| EM\_SETSEL | 選擇一個字元範圍。如果文檔是唯讀的，則不執行任何操作。 |
-| EM\_REPLACESEL | 用指定的文字取代目前的選區。如果文檔是唯讀的，則不執行任何操作。 |
+| EM\_SETSEL | 選擇一個字元範圍。如果文件是唯讀的，則不執行任何操作。 |
+| EM\_REPLACESEL | 用指定的文字取代目前的選區。如果文件是唯讀的，則不執行任何操作。 |
 | WM\_CLEAR | 刪除目前的選區。 |
 | WM\_COPY | 把目前的選區複製到剪貼簿上。 |
 | WM\_CUT | 刪除目前的選區並複製被刪除的文字到剪貼簿上。 |
-| WM\_GETTEXT | 複製整個文檔到一個緩衝區。 |
-| WM\_GETTEXTLENGTH | 檢索用來檢索整個文檔，除了終止空字元外的緩衝區大小。如果文檔過大 (超過 536,870,911 個字元)，則返回 0。 |
+| WM\_GETTEXT | 複製整個文件到一個緩衝區。 |
+| WM\_GETTEXTLENGTH | 檢索用來檢索整個文件，除了終止空字元外的緩衝區大小。如果文件過大 (超過 536,870,911 個字元)，則返回 0。 |
 | WM\_PASTE | 在目前的游標位置複製目前的在剪貼簿上的內容。 |
-| WM\_SETTEXT | 設定整個文檔。 |
+| WM\_SETTEXT | 設定整個文件。 |
 | WM\_UNDO | 復原最後的操作。 |
 
 ```{toctree}

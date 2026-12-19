@@ -41,14 +41,14 @@ typedef struct _BATCH_GREP_INFO {
 | FLAG\_FIND\_REGEX\_BOOST | 使用 Boost.Regex 作為規則運算式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 使用 Onigmo 作為規則運算式引擎，Ruby 語法。 |
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |
-| FLAG\_FIND\_OPEN\_DIRECT | 直接打開包含指定字串的文檔。不能與 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 合用。 |
-| FLAG\_FIND\_OPEN\_FILTER | 直接打開包含指定字串的文檔，並將指定字串設為篩選。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 合用。 |
+| FLAG\_FIND\_OPEN\_DIRECT | 直接開啟包含指定字串的文件。不能與 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 合用。 |
+| FLAG\_FIND\_OPEN\_FILTER | 直接開啟包含指定字串的文件，並將指定字串設為篩選。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 合用。 |
 | FLAG\_FIND\_OUTPUT | 在匯出欄中以清單形式顯示「多檔尋找」結果。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 合用。 |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 將編碼名稱附加到檔案名。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 區別處理 CR 和 LF。 |
 | FLAG\_FIND\_SHOW\_IGNORED | 在結果中顯示被忽略的檔案。 |
 | FLAG\_REPLACE\_BACKUP | 儲存備份。不能與 FLAG\_REPLACE\_KEEP\_OPEN 合用。 |
-| FLAG\_REPLACE\_KEEP\_OPEN | 保持修改的檔案為打開狀態。不能與 FLAG\_REPLACE\_BACKUP 合用。 |
+| FLAG\_REPLACE\_KEEP\_OPEN | 保持修改的檔案為開啟狀態。不能與 FLAG\_REPLACE\_BACKUP 合用。 |
 
 此外，您可以指定以下值之一。
 
@@ -80,7 +80,7 @@ typedef struct _BATCH_GREP_INFO {
 
 `nCP`
 
-指定用於打開檔案的字碼頁。
+指定用於開啟檔案的字碼頁。
 
 | 值 | 含義 |
 | --- | --- |

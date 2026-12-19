@@ -40,8 +40,8 @@ typedef struct _PROCESS_INFO {
 | FLAG\_FOCUS\_OUTPUT | 把鍵盤焦點設定到輸出列上。 |
 | FLAG\_CLEAR\_OUTPUT | 在程式啟動前清除輸出列中的內容。 |
 | FLAG\_INCLUDE\_STDERR | 包含標準錯誤輸出。 |
-| FLAG\_INSERT\_VIEW | 將輸出插入到文檔中的游標位置，而不是輸出列。 |
-| FLAG\_KEEP\_DEST\_RETURN\_TYPE | 與 FLAG\_INSERT\_VIEW 一起使用時，將輸出的換行轉換為文檔的換行類型。 |
+| FLAG\_INSERT\_VIEW | 將輸出插入到文件中的游標位置，而不是輸出列。 |
+| FLAG\_KEEP\_DEST\_RETURN\_TYPE | 與 FLAG\_INSERT\_VIEW 一起使用時，將輸出的換行轉換為文件的換行類型。 |
 | FLAG\_STDIN | 不啟動程式。將 `pszCmdLine` 傳送到已經在執行的程式的標準輸入。 |
 | FLAG\_WAIT\_FINISHED | 程式結束之前不返回。 |
 | FLAG\_CLOSE\_ON\_EXIT | 消息返回時關閉輸出列。 |

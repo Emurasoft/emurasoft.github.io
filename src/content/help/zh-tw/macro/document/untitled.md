@@ -1,6 +1,6 @@
 # Untitled 屬性 (Document 對象)
 
-檢索標示文檔是否未命名的旗標。
+檢索標示文件是否未命名的旗標。
 
 ### \[JavaScript\]
 

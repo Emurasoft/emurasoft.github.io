@@ -1,6 +1,6 @@
 # Activate 方法 (Document 對象)
 
-啟用文檔。
+啟用文件。
 
 ### \[JavaScript\]
 

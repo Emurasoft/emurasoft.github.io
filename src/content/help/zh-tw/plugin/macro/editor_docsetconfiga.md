@@ -1,6 +1,6 @@
 # Editor\_DocSetConfigA
 
-把指定文檔變更為一個用 ANSI 字串指定的組態。您能直接用該內嵌函式或明確地發送 [EE\_SET\_CONFIGA](../message/ee_set_configa) 消息。
+把指定文件變更為一個用 ANSI 字串指定的組態。您能直接用該內嵌函式或明確地發送 [EE\_SET\_CONFIGA](../message/ee_set_configa) 消息。
 
 ```cpp
 BOOL Editor_DocSetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
@@ -14,7 +14,7 @@ BOOL Editor_DocSetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
 
 `iDoc`
 
-指定目標文檔的索引。如果指定值為 -1，目前的使用中的文檔會被設為目標文檔。
+指定目標文件的索引。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
 
 `szConfigName`
 

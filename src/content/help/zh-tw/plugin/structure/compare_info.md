@@ -32,7 +32,7 @@ typedef struct _COMPARE_INFO {
 | COMPARE\_IGNORE\_ENCODING | 忽略編碼差異。 |
 | COMPARE\_IGNORE\_LEAD\_SPACE | 忽略一行中第一個非空格字元之前的空格。 |
 | COMPARE\_IGNORE\_TRAIL\_SPACE | 忽略一行中最後一個非空格字元後的空格。 |
-| COMPARE\_OPEN\_REPORT | 打開報告檔案。必須指定 COMPARE\_GENERATE\_REPORT。 |
+| COMPARE\_OPEN\_REPORT | 開啟報告檔案。必須指定 COMPARE\_GENERATE\_REPORT。 |
 | COMPARE\_REPORT\_3\_COL | 使用 3 欄格式匯出報告。 |
 | COMPARE\_REPORT\_DIFF\_ONLY | 僅報告不相同的行。 |
 | COMPARE\_QUALITY\_1 | 搜尋附近行的最快的方法。 |
@@ -45,23 +45,23 @@ typedef struct _COMPARE_INFO {
 | COMPARE\_RESET | 重設比較或同步捲動模式並清除比較結果。 |
 | COMPARE\_RESET\_AFTER | 重設比較或同步捲動模式並在比較和報告生成後清除比較結果。另外，必須被指定 COMPARE\_GENERATE\_REPORT。 |
 | COMPARE\_RESTORE\_POS | 完成後恢復視窗位置。 |
-| COMPARE\_SPLIT\_VERT | 垂直分割視窗以顯示文檔。 |
-| COMPARE\_SPLIT\_VIEW\_ONLY | 在分割視窗中顯示兩個文檔，而不醒目提示差異。 |
+| COMPARE\_SPLIT\_VERT | 垂直分割視窗以顯示文件。 |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 在分割視窗中顯示兩個文件，而不醒目提示差異。 |
 | COMPARE\_SWITCH\_NO\_WRAP | 切換到不換行。 |
 | COMPARE\_SYNC\_CARET | 同步游標位置。 |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 同步水平捲動。 |
-| COMPARE\_SYNC\_SCROLL\_ONLY | 顯示比較文檔但不用醒目提示顯示差異。 |
+| COMPARE\_SYNC\_SCROLL\_ONLY | 顯示比較文件但不用醒目提示顯示差異。 |
 | COMPARE\_SYNC\_SCROLL\_VERT | 同步垂直捲動。 |
 | COMPARE\_TILE\_HORZ | 水平平鋪檔案。 |
 | COMPARE\_TILE\_VERT | 垂直平鋪檔案。 |
 
 `pszDocument1`
 
-指定用於標識第一個文檔的字串。該值可以是檔案名，帶完整路徑的檔案名或一個冒號 (:) 後跟目前的組中的文檔索引。例如，"filename.csv"，"C:\\data\\filename.csv"，或 ":2"。
+指定用於標識第一個文件的字串。該值可以是檔案名，帶完整路徑的檔案名或一個冒號 (:) 後跟目前的組中的文件索引。例如，"filename.csv"，"C:\\data\\filename.csv"，或 ":2"。
 
 `pszDocument2`
 
-指定用於標識第二個文檔的字串。該值的格式與 `pszDocument1` 相同。
+指定用於標識第二個文件的字串。該值的格式與 `pszDocument1` 相同。
 
 `pszResultFileName`
 

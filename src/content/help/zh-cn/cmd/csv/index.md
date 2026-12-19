@@ -49,8 +49,8 @@
 | **[拆分列](../csv/split_column)** | 拆分 CSV 文档中所选的列。 |
 | **[使列数相同](../csv/make_columns_same)** | 使 CSV 文档中的列数相同。 |
 | **[删除不需要的引号](../csv/remove_unnecessary_quotes)** | 删除 CSV 文档中不需要的双引号。 |
-| **[在 CSV 中删除嵌入式换行符](../csv/remove_embedded_nl)** | 在 CSV 文档中删除嵌入式换行符。 |
-| **[添加引号到所有单元格上](../csv/add_quotes)** | 添加双引号到 CSV 文档中的所有单元格上。 |
+| **[删除嵌入式换行符](../csv/remove_embedded_nl)** | 在 CSV 文档中删除嵌入式换行符。 |
+| **[为所有单元格添加引号](../csv/add_quotes)** | 添加双引号到 CSV 文档中的所有单元格上。 |
 | **[合并行](../csv/combine_lines)** | 合并 CSV 文档中垂直相邻的重复单元格。 |
 | **[快速填充 (仅限单元格选择模式)](../csv/flash_fill)** | 自动填充 CSV 文档的整个列中的值。 |
 | **[转置](../csv/transpose)** | 切换 CSV 文档的行和列。 |

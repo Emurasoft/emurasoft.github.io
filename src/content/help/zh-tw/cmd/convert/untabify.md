@@ -6,7 +6,7 @@
 
 ## 說明
 
-把選取的行中所有的 Tab 字元轉換為等量的空格字元。一個 Tab 所設置的空白字元數可以在 [**Tab/縮排** 對話方塊](../../dlg/properties/general/indent/index) 中設定。
+把選取的行中所有的 Tab 字元轉換為等量的空格字元。一個 Tab 所設定的空白字元數可以在 [**Tab/縮排** 對話方塊](../../dlg/properties/general/indent/index) 中設定。
 
 如果沒有選取範圍，EmEditor 會詢問是否要選取整個文件。
 

@@ -1,6 +1,6 @@
 # AutoFill 方法 (Document 對象)
 
-對 CSV 文檔執行自動填滿或快速填入操作。
+對 CSV 文件執行自動填滿或快速填入操作。
 
 ### \[JavaScript\]
 

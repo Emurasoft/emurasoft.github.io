@@ -27,7 +27,7 @@ typedef struct _GREP_INFO_EX {
 
 `nCP`
 
-指定打開一個檔案的字碼頁。
+指定開啟一個檔案的字碼頁。
 
 | 值 | 含義 |
 | --- | --- |
@@ -66,8 +66,8 @@ typedef struct _GREP_INFO_EX {
 | FLAG\_FIND\_REGEX\_BOOST | 把 Boost.Regex 作為規則運算式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 把 Onigmo 作為規則運算式引擎，Ruby 語法。 |
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |
-| FLAG\_FIND\_OPEN\_DIRECT | 直接打開包含指定字串的文檔。不能與 FLAG\_FIND\_OPEN\_FILTER or FLAG\_FIND\_OUTPUT 合併使用。 |
-| FLAG\_FIND\_OPEN\_FILTER | 直接打開包含指定字串的文檔，並且把指定字串設為篩選器。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 合併使用。 |
+| FLAG\_FIND\_OPEN\_DIRECT | 直接開啟包含指定字串的文件。不能與 FLAG\_FIND\_OPEN\_FILTER or FLAG\_FIND\_OUTPUT 合併使用。 |
+| FLAG\_FIND\_OPEN\_FILTER | 直接開啟包含指定字串的文件，並且把指定字串設為篩選器。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 合併使用。 |
 | FLAG\_FIND\_OUTPUT | 在輸出列清單中顯示多檔尋找搜尋結果。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 合併使用。 |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 將編碼名稱附加到檔案名。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 將搜尋過的字串儲存到歷史記錄中。 |

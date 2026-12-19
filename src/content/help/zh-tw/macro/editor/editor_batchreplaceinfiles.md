@@ -37,7 +37,7 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strF
 | eeOpenDetectUnicode | 偵測 Unicode 簽章 (BOM)。 |
 | eeOpenDetectUTF8 | 偵測 UTF-8。 |
 | eeReplaceBackup | 儲存備份。不能與 eeReplaceKeepOpen 合用。 |
-| eeReplaceKeepOpen | 保持修改的檔案為打開狀態。不能與 eeReplaceBackup 合用。 |
+| eeReplaceKeepOpen | 保持修改的檔案為開啟狀態。不能與 eeReplaceBackup 合用。 |
 
 `nEncoding`
 

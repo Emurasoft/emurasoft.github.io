@@ -8,8 +8,8 @@
 2. **創建於**：訂閱建立的日期
 3. **數量**：此訂閱的許可數量
 4. **狀態**：可用訂閱標記為 `active`（活躍）。如果您取消了訂閱，它將標記為 `canceled`（已取消）。[檢視其他狀態值](https://docs.stripe.com/api/subscriptions/object#subscription_object-status)。
-5. **註冊的設備**：與此訂閱關聯的註冊的設備數量。您可以檢視[註冊的設備](https://support.emeditor.com/en/account/devices)以獲取有關您設備的詳細信息。
+5. **註冊的設備**：與此訂閱關聯的註冊的設備數量。您可以檢視[註冊的設備](https://support.emeditor.com/en/account/devices)以獲取有關您設備的詳細資料。
 
 ## 支持
 
-如果訂閱清單包含不正確的信息，請[聯繫我們](https://www.emeditor.com/support/#contact)。
+如果訂閱清單包含不正確的資訊，請[聯繫我們](https://www.emeditor.com/support/#contact)。

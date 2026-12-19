@@ -13,7 +13,7 @@
 | **[選取所有符合的結果](select_all_occurrences)** | 選取指定文字的所有符合結果。 |
 | [**取代下一個**](replace_next) | 取代下一個符合併再次尋找符合。 |
 | **[設定尋找單字](retrieve_find_text)** | 將目前的單字或選取範圍設為尋找字串。 |
-| [**設定取代單字**](retrieve_replace_text) | 設置目前的游標所在的單字為取代字串。 |
+| [**設定取代單字**](retrieve_replace_text) | 設定目前的游標所在的單字為取代字串。 |
 | **[取消尋找醒目提示](erase_find_hilite)** | 清除搜尋字串的醒目提示。 |
 | **[尋找下一個警告/Unicode 字元](find_next_unicode)** | 尋找下一個無法轉換為要儲存的編碼的警告或 Unicode 字元。 |
 | **[尋找上一個警告/Unicode 字元](find_prev_unicode)** | 尋找上一個無法轉換為要儲存的編碼的警告或 Unicode 字元。 |
@@ -73,7 +73,7 @@
 | **[取代下一個 (搜尋工具列)](findbar_replace_next)** | 使用搜尋工具列取代下一個符合的字串。 |
 | **[取代全部 (搜尋工具列)](findbar_replace_all)** | 使用搜尋工具列全部取代符合的字串。 |
 | **[僅限於選擇的範圍內 (搜尋工具列)](findbar_sel_only)** | 切換搜尋工具列上[僅限於選擇的範圍內]按鈕的狀態。 |
-| **[搜尋符號](../search/ql_symbols)** | 打開快速啟動視窗並選擇符號。 |
+| **[搜尋符號](../search/ql_symbols)** | 開啟快速啟動視窗並選擇符號。 |
 
 ```{toctree}
 :hidden:

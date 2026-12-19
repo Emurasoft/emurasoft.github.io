@@ -24,7 +24,7 @@ typedef struct _GREP_INFOW {
 
 `nCP`
 
-按檔案被打開的方式指定一個字碼頁。
+按檔案被開啟的方式指定一個字碼頁。
 
 | 值 | 含義 |
 | --- | --- |
@@ -59,8 +59,8 @@ typedef struct _GREP_INFOW {
 | FLAG\_FIND\_ONLY\_WORD | 符合整個單字。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路徑的子資料夾中搜尋。 |
 | FLAG\_FIND\_REG\_EXP | 使用規則運算式。不能與 FLAG\_FIND\_ESCAPE 合用。 |
-| FLAG\_FIND\_OPEN\_DIRECT | 直接打開包含指定字串的文檔。不能與 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 合用。 |
-| FLAG\_FIND\_OPEN\_FILTER | 直接打開包含指定字串的文檔，並將指定字串設為篩選。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 合用。 |
+| FLAG\_FIND\_OPEN\_DIRECT | 直接開啟包含指定字串的文件。不能與 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 合用。 |
+| FLAG\_FIND\_OPEN\_FILTER | 直接開啟包含指定字串的文件，並將指定字串設為篩選。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 合用。 |
 | FLAG\_FIND\_OUTPUT | 在輸出列中以清單顯示多檔尋找的結果。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 合用。 |
 | FLAG\_REPLACE\_BACKUP | 儲存備份。不能與 FLAG\_REPLACE\_KEEP\_OPEN 合用。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | 保持修改過的檔案開啟。不能與 FLAG\_REPLACE\_BACKUP 合用。 |

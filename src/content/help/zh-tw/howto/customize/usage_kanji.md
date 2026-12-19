@@ -1,4 +1,4 @@
-# 打開日文 JIS 或 EUC 編碼檔案
+# 開啟日文 JIS 或 EUC 編碼檔案
 
 1. 點擊 ![Properties for Current Configuration](../../images/properties.webp)
 來顯示 **檔案** 頁面。

@@ -1,6 +1,6 @@
 # StartOfDocument 方法 (Selection 對象)
 
-把游標移動到文檔的開始位置。
+把游標移動到文件的開始位置。
 
 ### \[JavaScript\]
 

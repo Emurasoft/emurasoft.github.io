@@ -17,7 +17,7 @@ EmEditor 檢視的視窗控制代碼。
 
 ## 返回值
 
-如果返回值是 TRUE，EmEditor 不會打開被拖放的檔案。
+如果返回值是 TRUE，EmEditor 不會開啟被拖放的檔案。
 
 ## 支援版本
 
