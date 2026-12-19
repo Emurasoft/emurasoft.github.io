@@ -36,7 +36,7 @@ Mac には ActiveX (COM) オブジェクトはありませんが、EmEditor は�
 - **`editor.ExecutePlugin`。** EmEditor に付属のプラグインを、`"WordCount.dll"` のように Windows のファイル名で指定して実行できます。
 - **`editor.Version`。** EmEditor for Mac のバージョンを返します。EmEditor for Windows のバージョンとは異なります。
 - **`editor.GetProfileInt`、`GetProfileString`、`WriteProfileInt`、`WriteProfileString`。** Mac にはレジストリがありません。`eeRegCommon` を指定すると、Windows の共通設定の名前が Mac の設定に対応付けられます。そのほかの値は、マクロ専用の保存場所に保存されます。
-- **`document.Config`。** EmEditor for Mac にない設定のプロパティは、読み書きできません。
+- **`document.Config`。** EmEditor for Mac にない構成のプロパティは、読み書きできません。
 - **エンコード。** システム既定エンコード (`eeEncodingSystemDefault`) は UTF-8 です。
 - **`shell.FindWindow`、`shell.ForegroundWindow`。** EmEditor のウィンドウだけが見つかります。
 - **`shell.GetKeyState`。** Alt キーは ⌥ (Option)、Windows キーは ⌘ (Command) です。
