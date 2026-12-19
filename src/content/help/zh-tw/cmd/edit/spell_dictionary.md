@@ -14,10 +14,11 @@
 
 - **舊安裝程式（MSI）版和可攜式版本**：將檔案複製到 EmEditor 資料夾的 **Dictionaries** 子資料夾中。舊安裝程式版通常為 `%LOCALAPPDATA%\Programs\EmEditor\Dictionaries`。
 - **Store 版和 MSIX 版**：安裝資料夾受 Windows 保護，因此請使用您自己的資料夾：
-  1. 建立一個資料夾（例如 `C:\Dictionaries`），並將檔案複製到其中。資料夾路徑請僅使用英文字母和數字。
-  2. 關閉 EmEditor，執行登錄編輯程式，然後開啟 `HKEY_CURRENT_USER\Software\EmSoft\EmEditor v3\Common`。
-  3. 新增一個名為 `DicFolder` 的字串值，並將其設為該資料夾的路徑。
-  4. 重新啟動 EmEditor。此後，EmEditor 只會使用該資料夾中的字典。若要恢復使用隨附的字典，請刪除 `DicFolder` 值。
+  1. 建立一個資料夾（例如 `C:\Dictionaries`），並將檔案複製到其中。
+  2. 在 **工具** 功能表中選擇 **自訂**，然後選擇 **編輯** 頁面。
+  3. 在 **拼字檢查字典資料夾** 文字方塊中指定該資料夾，然後按一下 **OK**。
+
+其他版本也可以使用您自己的資料夾。此時，EmEditor 只會使用該資料夾中的字典。如果還需要隨附的美式英文字典，請將其檔案也複製到該資料夾中。若要恢復使用隨附的字典，請清空該文字方塊。請參閱 [**編輯** 頁面](../../dlg/customize/edit/index)。
 
 ## 執行方法
 

@@ -14,10 +14,11 @@ The `.dic` and `.aff` files of a dictionary must have the same name, for example
 
 - **Old installer (MSI) and portable versions**: Copy the files into the **Dictionaries** subfolder of the EmEditor folder. For the old installer, this is usually `%LOCALAPPDATA%\Programs\EmEditor\Dictionaries`.
 - **Microsoft Store and MSIX versions**: Windows protects the install folder, so use a folder of your own:
-  1. Create a folder, for example `C:\Dictionaries`, and copy the files into it. Use only English letters and numbers in the folder path.
-  2. Close EmEditor, run Registry Editor, and open `HKEY_CURRENT_USER\Software\EmSoft\EmEditor v3\Common`.
-  3. Create a string value named `DicFolder`, and set it to the path of the folder.
-  4. Start EmEditor again. EmEditor then uses only the dictionaries in this folder. To go back to the included dictionary, delete the `DicFolder` value.
+  1. Create a folder, for example `C:\Dictionaries`, and copy the files into it.
+  2. Select **Customize** on the **Tools** menu, and select the **Edit** page.
+  3. Specify the folder in the **Spelling dictionary folder** text box, and click **OK**.
+
+You can also use a folder of your own with the other versions. EmEditor then uses only the dictionaries in this folder. If you also need the included U.S. English dictionary, copy its files into the folder too. To go back to the included dictionary, clear the text box. See [**Edit** page](../../dlg/customize/edit/index).
 
 ## How to Run
 

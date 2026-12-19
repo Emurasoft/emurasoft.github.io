@@ -98,6 +98,10 @@
 
 使用 .editorconfig 文件来格式化编码风格。如果启用此选项，部分 EmEditor 功能将被禁用。请参阅 [EditorConfig](https://editorconfig.org/)。
 
+## “拼写检查字典文件夹”文本框
+
+指定用于检查拼写的字典的文件夹。请输入路径，或单击 **...** 按钮选择文件夹。如果此文本框为空，EmEditor 将使用 EmEditor 文件夹的 **Dictionaries** 子文件夹，并以灰色显示其路径。如果指定了文件夹，EmEditor 只使用该文件夹中的字典。请参阅[字典命令](../../../cmd/edit/spell_dictionary)。此设置仅适用于 Windows。Mac 版 EmEditor 使用 macOS 内置的字典。
+
 ## “将下列字符识别为字母数字”文本框
 
 在编辑时，将下列字符识别为字母数字。例如，当你双击一个单词时，这些字符被识别为是单词的一部分。但是，此设置不适用于“查找”对话框中正则表达式 \\w 运算符。

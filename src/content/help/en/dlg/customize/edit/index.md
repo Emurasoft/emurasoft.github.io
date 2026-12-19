@@ -103,6 +103,10 @@ If this is checked, the **Uppercase**, **Lowercase**, and **Capitalize** command
 
 Uses .editorconfig file to format coding styles. If this option is turned on, some of EmEditor features will be disabled. See [EditorConfig](https://editorconfig.org/).
 
+## Spelling dictionary folder text box
+
+Specifies the folder of the dictionaries used to check spelling. Type the path, or click the **...** button to select a folder. If this text box is empty, EmEditor uses the **Dictionaries** subfolder of the EmEditor folder, and the path is displayed in gray. If you specify a folder, EmEditor uses only the dictionaries in that folder. See [Dictionary command](../../../cmd/edit/spell_dictionary). This setting is for Windows only. EmEditor for Mac uses the dictionaries built into macOS.
+
 ## Treat the following characters as alphanumeric text box
 
 Treats the following characters as alphanumeric when editing. For instance, when you double-click a word, these characters are treated as a part of the word. However, this setting does not apply to the regular expression \\w operator in the Find dialog box.
