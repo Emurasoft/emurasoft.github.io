@@ -103,6 +103,8 @@
     - [OpenAI](https://platform.openai.com/docs/api-reference/chat/create)
 - **檔案**
   - 這些用於 OpenAI 檔案搜尋功能的選項，可用來控制檔案與向量儲存（Vector Store）的到期時間。
+- **MCP 連接器**
+  - MCP 連接器用於連線到外部服務。MCP 會在另一個章節中說明。
 - **工具呼叫**
   - 這些 EmEditor 工具可以讓 AI 存取，以閱讀或修改您的文件。
   - 可以透過按一下聊天輸入框上的 **工具** 按鈕來啟用工具呼叫功能。
@@ -141,6 +143,42 @@
 9. 返回 **AI 串連**，按一下**測試串連**以確保可以串連到 LM Studio。
 
 - 每次重啟電腦後，LM Studio 服務會自動啟動。但在與 AI 聊天中使用前，您需要手動加載模型。
+
+## MCP 連接器 {{win}}
+
+MCP（Model Context Protocol，模型脈絡協定）讓 AI 可以連線到外部服務。在 **MCP 連接器** 設定頁面上，您可以切換連接器旁邊的開關來啟用或停用該連接器。
+
+- 按一下 **+ 新增 MCP 連接器** 以連線到新的 MCP 伺服器。
+  1. 首先，將 MCP 伺服器的組態 JSON 貼到文字方塊中。以下是組態 JSON 的範例：
+     ```json
+     {
+       "mcpServers": {
+         "cloudflare-api": {
+           "url": "https://mcp.cloudflare.com/mcp"
+         }
+       }
+     }
+     ```
+    - 支援 HTTP 和 STDIO 伺服器，不支援 SSE 連線。
+    - 對於 HTTP 伺服器，可以在組態中包含自訂標頭，也支援 OAuth 2.0 驗證。
+    - STDIO 伺服器以本機命令（例如 `npx` 或 `uvx`）在您的電腦上執行，需要 EmEditor v26.5 或更新版本。請指定 `command` 和 `args`，而不是 `url`：
+      ```json
+      {
+        "mcpServers": {
+          "my-server": {
+            "command": "npx",
+            "args": ["-y", "my-mcp-server"]
+          }
+        }
+      }
+      ```
+    - 您也可以用 Claude CLI 命令的形式貼上 MCP 組態，例如：
+      ```
+        claude mcp add --transport http stripe https://mcp.stripe.com/
+      ```
+
+  2. 如果伺服器需要 OAuth 驗證，系統會提示您使用網頁瀏覽器登入該服務。
+  3. 輸入 MCP 連接器的名稱。新增連接器後，即可在新的聊天中使用。
 
 ## 適用於其他應用程式的 EmEditor 說明頁面 MCP
 
