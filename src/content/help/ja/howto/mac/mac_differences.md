@@ -17,7 +17,7 @@
 | マクロ | JavaScript、JavaScript (V8)、VBScript、そのほかのスクリプト言語 | JavaScript (JavaScriptCore)。[Mac のマクロ](mac_macros)を参照 |
 | EmEditor に付属のプラグイン (単語数、開いている文書、検索、エクスプローラー、単語補完、スニペット、プロジェクト、コミット リスト、Web プレビュー、AIとチャット) | ○ | ○ |
 | サードパーティ製プラグイン | ○ | × |
-| AI メニュー、AI による支援執筆、AIとチャット | ○ | ○ (AIとチャットの PowerShell ツールと MCP コネクターなし) |
+| AI メニュー、AIによる執筆支援、AIとチャット | ○ | ○ (AIとチャットの PowerShell ツールと MCP コネクターなし) |
 | MCP サーバー | ○ | ○ |
 | 外部ツール、アウトプット バー、Webブラウザー バー | ○ | ○。[Mac のファイル、フォルダー、アクセス許可](mac_files_permissions)を参照 |
 | 同期フォルダーによる設定の同期 | ○ | ○ (Windows と共有)。[Mac で設定を移行、同期するには](mac_settings)を参照 |

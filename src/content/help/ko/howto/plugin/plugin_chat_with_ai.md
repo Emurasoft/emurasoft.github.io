@@ -162,7 +162,19 @@ MCP(Model Context Protocol)를 사용하면 AI가 외부 서비스에 연결할 
        }
      }
      ```
-    - 현재 HTTP 서버만 지원합니다(STDIO 및 SSE 연결은 지원하지 않음). 구성에 사용자 지정 헤더를 포함할 수 있습니다. OAuth 2.0 인증도 지원됩니다.
+    - HTTP 서버와 STDIO 서버를 지원합니다. SSE 연결은 지원하지 않습니다.
+    - HTTP 서버의 경우 구성에 사용자 지정 헤더를 포함할 수 있습니다. OAuth 2.0 인증도 지원됩니다.
+    - STDIO 서버는 `npx`나 `uvx` 같은 로컬 명령으로 사용자 컴퓨터에서 실행됩니다. EmEditor v26.5 이상이 필요합니다. `url` 대신 `command`와 `args`를 지정합니다.
+      ```json
+      {
+        "mcpServers": {
+          "my-server": {
+            "command": "npx",
+            "args": ["-y", "my-mcp-server"]
+          }
+        }
+      }
+      ```
     - MCP 구성을 Claude CLI 명령 형식으로 붙여 넣을 수도 있습니다. 예:
       ```
         claude mcp add --transport http stripe https://mcp.stripe.com/

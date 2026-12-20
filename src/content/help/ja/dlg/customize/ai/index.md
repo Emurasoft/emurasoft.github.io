@@ -4,7 +4,9 @@
 
 ## \[AI を有効にする\] チェック ボックス
 
-[OpenAI](https://openai.com/) を使用した執筆支援を有効にします。本オプションを有効にした後、さらに、各構成のプロパティの [\[AI支援\]](../../properties/ai_assist/index) ページの [AIによる支援執筆] チェック ボックスを設定する必要があります。本機能を使用するには、[OpenAI API キー](https://platform.openai.com/api-keys)が必要です。
+AI による執筆支援、AI プロンプト、\[AIとチャット\] など、EmEditor の AI 機能を有効にします。使用するには、AI プロバイダー (Anthropic、DeepSeek、Google、OpenAI、または OpenAI 互換サービス) の API キー、または LM Studio などのローカル モデルが必要です。API キーは、\[AIとチャット\] の設定で入力します。
+
+入力中に提案を表示するには、さらに、各構成のプロパティの [\[AI支援\]](../../properties/ai_assist/index) ページの \[AIによる執筆支援\] チェック ボックスを設定する必要があります。
 
 ## \[プロバイダー\] ドロップ ダウン リスト ボックス
 

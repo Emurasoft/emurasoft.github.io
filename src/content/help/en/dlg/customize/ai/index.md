@@ -4,7 +4,9 @@ The **AI Options** page allows you to customize settings related to AI.
 
 ## Enable AI checkbox
 
-Enables writing assistance using [**OpenAI**](https://openai.com/) in EmEditor. You must also set the **Enable AI-assisted writing** checkbox in the [**AI Assist**](../../properties/ai_assist/index) page of each configuration's properties after enabling this option. The feature requires an [**OpenAI API key**](https://platform.openai.com/api-keys) to use.
+Enables the AI features of EmEditor, such as AI-assisted writing, AI prompts, and **Chat with AI**. They require an API key from an AI provider (Anthropic, DeepSeek, Google, OpenAI, or an OpenAI-compatible service), or a local model, for instance, in LM Studio. Enter the API key in the **Chat with AI** settings.
+
+To see suggestions while you type, also set the **Enable AI-assisted writing** checkbox in the [**AI Assist**](../../properties/ai_assist/index) page of each configuration's properties.
 
 ## Provider drop-down list box
 
@@ -12,7 +14,7 @@ Selects the provider you want to use for the **AI-assisted writing** feature.
 
 ## Model drop-down list box
 
-Specifies the name of the model you want to use for the **AI-assisted writing** feature. You can either select an already defined model name from the list or directly enter an undefined model name. Depending on the model used, the AI's responses may differ, and OpenAI's usage fees may vary.
+Specifies the name of the model you want to use for the **AI-assisted writing** feature. You can either select an already defined model name from the list or directly enter an undefined model name. Depending on the model used, the AI's responses may differ, and the usage fees may vary.
 
 ## Show additional information on status bar check box
 

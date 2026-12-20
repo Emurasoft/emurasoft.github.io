@@ -161,7 +161,19 @@ MCP (Model Context Protocol) を使用すると、AI を外部サービスに接
        }
      }
      ```
-     - 現在は HTTP サーバーのみサポートしています (STDIO と SSE の接続はサポートしていません)。構成にはカスタム ヘッダーを含めることができます。OAuth 2.0 認証もサポートしています。
+     - HTTP サーバーと STDIO サーバーをサポートしています。SSE の接続はサポートしていません。
+     - HTTP サーバーでは、構成にカスタム ヘッダーを含めることができます。OAuth 2.0 認証もサポートしています。
+     - STDIO サーバーは、`npx` や `uvx` などのローカル コマンドとして、お使いのコンピューター上で動作します。EmEditor v26.5 以降が必要です。`url` の代わりに `command` と `args` を指定します。
+       ```json
+       {
+         "mcpServers": {
+           "my-server": {
+             "command": "npx",
+             "args": ["-y", "my-mcp-server"]
+           }
+         }
+       }
+       ```
      - MCP の構成は、次のような Claude CLI コマンドの形式で貼り付けることもできます。
        ```
        claude mcp add --transport http stripe https://mcp.stripe.com/
