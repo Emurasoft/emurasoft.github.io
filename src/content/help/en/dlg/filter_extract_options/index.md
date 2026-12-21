@@ -15,6 +15,8 @@ If this is checked, extracts all matched strings.
 
 Specifies a delimiter to separate matched strings when more than one strings are matched per line. This option is available only when the **Extract all matched strings** radio button is selected.
 
+You can use escape sequences such as **\\t** (tab) and **\\n** (newline); the default is **\\t**. If the delimiter contains a newline, each matched string is extracted to a line of its own.
+
 ## Reset button
 
 Resets to default settings.
