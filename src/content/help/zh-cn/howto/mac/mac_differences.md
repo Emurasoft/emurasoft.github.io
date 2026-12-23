@@ -17,7 +17,7 @@
 | 宏 | JavaScript、JavaScript (V8)、VBScript 以及其他脚本语言 | JavaScript (JavaScriptCore)。请参阅 [Mac 上的宏](mac_macros) |
 | EmEditor 附带的插件（字数统计、打开的文档、搜索、资源管理器、单词自动完成、代码片段、项目、提交列表、网页预览、与 AI 聊天） | 是 | 是 |
 | 第三方插件 | 是 | 否 |
-| AI 菜单、AI 辅助写作、与 AI 聊天 | 是 | 是（与 AI 聊天中没有 PowerShell 工具和 MCP 连接器） |
+| AI 菜单、AI 辅助写作、与 AI 聊天 | 是 | 是（与 AI 聊天中没有 PowerShell 工具） |
 | MCP 服务器 | 是 | 是 |
 | 外部工具、输出栏、网页浏览器栏 | 是 | 是。请参阅 [Mac 上的文件、文件夹和权限](mac_files_permissions) |
 | 通过同步文件夹同步设置 | 是 | 是（与 Windows 共享）。请参阅[在 Mac 上迁移和同步设置](mac_settings) |
@@ -93,7 +93,7 @@ EmEditor 附带的插件内置于 EmEditor for Mac 中。{{pro}} 你不能添加
 - **提交列表**：用于本地仓库。**拉取**、**推送** 和 **获取** 不可用。
 - **网页预览**：使用 macOS 的网页视图 (WebKit)。
 - **代码片段**：代码片段不能运行命令行。
-- **与 AI 聊天**：PowerShell 工具和 MCP 连接器不可用。有关 EmEditor 自身的 MCP 服务器，请参阅 [EmEditor MCP 服务器](../mcp/index)。
+- **与 AI 聊天**：PowerShell 工具不可用。MCP 连接器需要 EmEditor for Mac v26.5.2 或更高版本。有关 EmEditor 自身的 MCP 服务器，请参阅 [EmEditor MCP 服务器](../mcp/index)。
 
 ## 打印
 

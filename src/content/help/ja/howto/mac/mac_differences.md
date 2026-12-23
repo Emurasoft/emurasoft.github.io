@@ -17,7 +17,7 @@
 | マクロ | JavaScript、JavaScript (V8)、VBScript、そのほかのスクリプト言語 | JavaScript (JavaScriptCore)。[Mac のマクロ](mac_macros)を参照 |
 | EmEditor に付属のプラグイン (単語数、開いている文書、検索、エクスプローラー、単語補完、スニペット、プロジェクト、コミット リスト、Web プレビュー、AIとチャット) | ○ | ○ |
 | サードパーティ製プラグイン | ○ | × |
-| AI メニュー、AIによる執筆支援、AIとチャット | ○ | ○ (AIとチャットの PowerShell ツールと MCP コネクターなし) |
+| AI メニュー、AIによる執筆支援、AIとチャット | ○ | ○ (AIとチャットの PowerShell ツールなし) |
 | MCP サーバー | ○ | ○ |
 | 外部ツール、アウトプット バー、Webブラウザー バー | ○ | ○。[Mac のファイル、フォルダー、アクセス許可](mac_files_permissions)を参照 |
 | 同期フォルダーによる設定の同期 | ○ | ○ (Windows と共有)。[Mac で設定を移行、同期するには](mac_settings)を参照 |
@@ -93,7 +93,7 @@ EmEditor に付属のプラグインは、EmEditor for Mac に組み込まれて
 - **コミット リスト**: ローカル リポジトリで動作します。\[プル\]、\[プッシュ\]、\[フェッチ\] は使用できません。
 - **Web プレビュー**: macOS の Web ビュー (WebKit) を使用します。
 - **スニペット**: スニペットからコマンド ラインを実行することはできません。
-- **AIとチャット**: PowerShell ツールと MCP コネクターは使用できません。EmEditor 自体の MCP サーバーについては、[EmEditor MCP サーバー](../mcp/index)を参照してください。
+- **AIとチャット**: PowerShell ツールは使用できません。MCP コネクターを使用するには、EmEditor for Mac v26.5.2 以降が必要です。EmEditor 自体の MCP サーバーについては、[EmEditor MCP サーバー](../mcp/index)を参照してください。
 
 ## 印刷
 

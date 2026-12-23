@@ -17,7 +17,7 @@
 | 매크로 | JavaScript, JavaScript (V8), VBScript 및 기타 스크립트 언어 | JavaScript (JavaScriptCore). [Mac의 매크로](mac_macros)를 참조하십시오. |
 | EmEditor에 포함된 플러그 인 (단어 개수, 열린 문서, 검색, 탐색기, 단어 완성, 코드 조각, 프로젝트, CommitList, 웹 미리 보기, AI와 채팅) | 예 | 예 |
 | 타사 플러그 인 | 예 | 아니요 |
-| AI 메뉴, AI 보조 글쓰기, AI와 채팅 | 예 | 예 (AI와 채팅에 PowerShell 도구와 MCP 커넥터 없음) |
+| AI 메뉴, AI 보조 글쓰기, AI와 채팅 | 예 | 예 (AI와 채팅에 PowerShell 도구 없음) |
 | MCP 서버 | 예 | 예 |
 | 외부 도구, 출력 모음, 웹 브라우저 바 | 예 | 예. [Mac의 파일, 폴더 및 권한](mac_files_permissions)을 참조하십시오. |
 | 동기화 폴더를 통한 설정 동기화 | 예 | 예 (Windows와 공유). [Mac에서 설정을 옮기고 동기화하려면](mac_settings)을 참조하십시오. |
@@ -93,7 +93,7 @@ EmEditor에 포함된 플러그 인은 EmEditor for Mac에 기본 제공됩니�
 - **CommitList**: 로컬 리포지토리에서 작동합니다. **Pull**, **Push**, **Fetch**는 사용할 수 없습니다.
 - **웹 미리 보기**: macOS의 웹 보기(WebKit)를 사용합니다.
 - **코드 조각**: 코드 조각에서 명령 줄을 실행할 수 없습니다.
-- **AI와 채팅**: PowerShell 도구와 MCP 커넥터는 사용할 수 없습니다. EmEditor 자체의 MCP 서버에 대해서는 [EmEditor MCP 서버](../mcp/index)를 참조하십시오.
+- **AI와 채팅**: PowerShell 도구는 사용할 수 없습니다. MCP 커넥터를 사용하려면 EmEditor for Mac v26.5.2 이상이 필요합니다. EmEditor 자체의 MCP 서버에 대해서는 [EmEditor MCP 서버](../mcp/index)를 참조하십시오.
 
 ## 인쇄
 

@@ -2,7 +2,7 @@
 
 ## インストール
 
-EmEditor for Mac では、AIとチャットは組み込まれており、インストールは不要です。PowerShell ツールと MCP コネクターは、EmEditor for Mac では使用できません。
+EmEditor for Mac では、AIとチャットは組み込まれており、インストールは不要です。PowerShell ツールは、EmEditor for Mac では使用できません。
 **AIとチャット** 機能は **ChatAI** プラグインによって提供されます。ChatAI は Microsoft Store 版、`.appinstaller` 版、および `.msix` 版の EmEditor に含まれているため、別途インストールする必要はありません。`.msi` インストーラー版またはポータブル版をご利用の場合は、以下の手順に従ってください。
 
 ### EmEditor .msi インストーラー
@@ -146,9 +146,9 @@ LM Studio との連携には初期設定が必要です。以下の手順に従�
 
 - コンピューターを再起動するたびにLM Studioのサービスは自動的に起動しますが、「AIとチャット」で使用する前にモデルを手動で読み込む必要があります。
 
-## MCP コネクター {{win}}
+## MCP コネクター
 
-MCP (Model Context Protocol) を使用すると、AI を外部サービスに接続できます。**MCP コネクター** 設定ページでは、コネクターの横にあるスイッチで、コネクターの有効と無効を切り替えられます。
+MCP (Model Context Protocol) を使用すると、AI を外部サービスに接続できます。**MCP コネクター** 設定ページでは、コネクターの横にあるスイッチで、コネクターの有効と無効を切り替えられます。Mac で MCP コネクターを使用するには、EmEditor for Mac v26.5.2 以降が必要です。
 
 - 新しい MCP サーバーに接続するには、**+ MCP コネクターを追加** をクリックします。
   1. まず、MCP サーバーの構成 JSON をテキスト ボックスに貼り付けます。構成 JSON の例を次に示します。
@@ -174,6 +174,7 @@ MCP (Model Context Protocol) を使用すると、AI を外部サービスに接
          }
        }
        ```
+     - EmEditor for Mac は、STDIO サーバーのプログラムを初めて実行する前にコマンドを表示して確認します。ローカルのプログラムの実行に必要なヘルパー スクリプトの保存を求められることもあります。{{mac}}
      - MCP の構成は、次のような Claude CLI コマンドの形式で貼り付けることもできます。
        ```
        claude mcp add --transport http stripe https://mcp.stripe.com/

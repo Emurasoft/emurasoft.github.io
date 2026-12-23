@@ -17,7 +17,7 @@
 | 巨集 | JavaScript、JavaScript (V8)、VBScript 及其他指令碼語言 | JavaScript (JavaScriptCore)。請參見[Mac 上的巨集](mac_macros) |
 | EmEditor 隨附的外掛程式（字數統計、開啟的文件、搜尋、檔案總管、字詞自動完成、程式碼片段、專案、提交清單、網頁預覽、與 AI 聊天） | 是 | 是 |
 | 第三方外掛程式 | 是 | 否 |
-| AI 功能表、AI 協助寫作、與 AI 聊天 | 是 | 是（與 AI 聊天中沒有 PowerShell 工具和 MCP 連接器） |
+| AI 功能表、AI 協助寫作、與 AI 聊天 | 是 | 是（與 AI 聊天中沒有 PowerShell 工具） |
 | MCP 伺服器 | 是 | 是 |
 | 外部工具、輸出列、網頁瀏覽器列 | 是 | 是。請參見[Mac 上的檔案、資料夾與權限](mac_files_permissions) |
 | 透過同步資料夾同步設定 | 是 | 是（與 Windows 共用）。請參見[在 Mac 上移轉和同步設定](mac_settings) |
@@ -93,7 +93,7 @@ EmEditor 隨附的外掛程式已內建於 EmEditor for Mac 中。{{pro}} 您無
 - **提交清單**：可用於本機存放庫。**提取**、**推送** 和 **獲取** 無法使用。
 - **網頁預覽**：使用 macOS 的網頁檢視 (WebKit)。
 - **程式碼片段**：程式碼片段無法執行命令列。
-- **與 AI 聊天**：PowerShell 工具和 MCP 連接器無法使用。有關 EmEditor 本身的 MCP 伺服器，請參見[EmEditor MCP 伺服器](../mcp/index)。
+- **與 AI 聊天**：PowerShell 工具無法使用。MCP 連接器需要 EmEditor for Mac v26.5.2 或更新版本。有關 EmEditor 本身的 MCP 伺服器，請參見[EmEditor MCP 伺服器](../mcp/index)。
 
 ## 列印
 

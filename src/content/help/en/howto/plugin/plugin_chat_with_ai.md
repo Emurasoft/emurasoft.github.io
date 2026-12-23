@@ -2,7 +2,7 @@
 
 ## Installation
 
-In EmEditor for Mac, Chat with AI is built in, and no installation is needed. The PowerShell tool and MCP connectors are not available in EmEditor for Mac.
+In EmEditor for Mac, Chat with AI is built in, and no installation is needed. The PowerShell tool is not available in EmEditor for Mac.
 
 Chat with AI is included with the Microsoft Store, `.appinstaller`, and `.msix` versions of EmEditor, so no separate installation is required. If you use the `.msi` or portable version, follow the installation steps below.
 
@@ -147,9 +147,9 @@ The LM Studio integration requires initial setup. Follow these steps to set up L
 
 - Each time you restart your computer, the LM Studio service starts automatically. However, you’ll need to manually load a model before you can use it in Chat with AI.
 
-## MCP connectors {{win}}
+## MCP connectors
 
-MCP (Model Context Protocol) lets AI connect to external services. In the **MCP Connectors** settings page, you can toggle the switch next to a connector to enable or disable it.
+MCP (Model Context Protocol) lets AI connect to external services. In the **MCP Connectors** settings page, you can toggle the switch next to a connector to enable or disable it. On a Mac, MCP connectors require EmEditor for Mac v26.5.2 or later.
 
 - Click **+ Add MCP Connector** to connect to a new MCP server.
   1. First, paste your MCP server configuration JSON into the text box. This is an example of a configuration JSON:
@@ -175,6 +175,7 @@ MCP (Model Context Protocol) lets AI connect to external services. In the **MCP 
         }
       }
       ```
+    - EmEditor for Mac shows the command of a STDIO server and asks before it runs the program for the first time. It may also ask you to save a helper script, which it needs to run local programs. {{mac}}
     - You can also paste the MCP configuration in the form of a Claude CLI command, such as:
       ```
         claude mcp add --transport http stripe https://mcp.stripe.com/

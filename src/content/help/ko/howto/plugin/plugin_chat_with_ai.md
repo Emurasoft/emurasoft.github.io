@@ -2,7 +2,7 @@
 
 ## 설치
 
-EmEditor for Mac에는 AI와 채팅이 기본 제공되므로 설치할 필요가 없습니다. EmEditor for Mac에서는 PowerShell 도구와 MCP 커넥터를 사용할 수 없습니다.
+EmEditor for Mac에는 AI와 채팅이 기본 제공되므로 설치할 필요가 없습니다. EmEditor for Mac에서는 PowerShell 도구를 사용할 수 없습니다.
 
 AI와 채팅은 EmEditor의 Microsoft Store, `.appinstaller` 및 `.msix` 버전에 포함되어 있으므로 별도로 설치할 필요가 없습니다. `.msi` 또는 휴대용 버전을 사용하는 경우 아래 설치 단계를 따르십시오.
 
@@ -147,9 +147,9 @@ LM Studio 통합에는 초기 설정이 필요합니다. 다음 단계에 따라
 
 - 컴퓨터를 다시 시작할 때마다 LM Studio 서비스는 자동으로 시작됩니다. 그러나 AI와 채팅에서 사용하려면 먼저 모델을 수동으로 로드해야 합니다.
 
-## MCP 커넥터 {{win}}
+## MCP 커넥터
 
-MCP(Model Context Protocol)를 사용하면 AI가 외부 서비스에 연결할 수 있습니다. **MCP 커넥터** 설정 페이지에서 커넥터 옆의 스위치를 전환하여 커넥터를 활성화하거나 비활성화할 수 있습니다.
+MCP(Model Context Protocol)를 사용하면 AI가 외부 서비스에 연결할 수 있습니다. **MCP 커넥터** 설정 페이지에서 커넥터 옆의 스위치를 전환하여 커넥터를 활성화하거나 비활성화할 수 있습니다. Mac에서 MCP 커넥터를 사용하려면 EmEditor for Mac v26.5.2 이상이 필요합니다.
 
 - **+ MCP 커넥터 추가**를 클릭하여 새 MCP 서버에 연결합니다.
   1. 먼저 MCP 서버 구성 JSON을 텍스트 상자에 붙여 넣습니다. 구성 JSON의 예는 다음과 같습니다.
@@ -175,6 +175,7 @@ MCP(Model Context Protocol)를 사용하면 AI가 외부 서비스에 연결할 
         }
       }
       ```
+    - EmEditor for Mac은 STDIO 서버의 프로그램을 처음 실행하기 전에 명령을 표시하고 확인을 요청합니다. 로컬 프로그램을 실행하는 데 필요한 도우미 스크립트를 저장하라는 메시지가 표시될 수도 있습니다. {{mac}}
     - MCP 구성을 Claude CLI 명령 형식으로 붙여 넣을 수도 있습니다. 예:
       ```
         claude mcp add --transport http stripe https://mcp.stripe.com/

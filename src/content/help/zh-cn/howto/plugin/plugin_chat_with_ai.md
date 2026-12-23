@@ -1,7 +1,7 @@
 # 使用与 AI 聊天插件
 
 ## 安装
-在 EmEditor for Mac 中，与 AI 聊天已内置，无需安装。PowerShell 工具和 MCP 连接器在 EmEditor for Mac 中不可用。
+在 EmEditor for Mac 中，与 AI 聊天已内置，无需安装。PowerShell 工具在 EmEditor for Mac 中不可用。
 
 **与 AI 聊天** 功能由 **ChatAI** 插件提供。ChatAI 已包含在 Microsoft Store、`.appinstaller` 和 `.msix` 版本的 EmEditor 中，因此无需单独安装。如果您使用 `.msi` 安装程序版或便携版，请按照以下步骤安装。
 
@@ -144,9 +144,9 @@
 
 - 每次重启电脑后，LM Studio 服务会自动启动。但在与 AI 聊天中使用前，您需要手动加载模型。
 
-## MCP 连接器 {{win}}
+## MCP 连接器
 
-MCP（Model Context Protocol，模型上下文协议）让 AI 可以连接外部服务。在 **MCP 连接器** 设置页面上，您可以切换连接器旁边的开关来启用或禁用该连接器。
+MCP（Model Context Protocol，模型上下文协议）让 AI 可以连接外部服务。在 **MCP 连接器** 设置页面上，您可以切换连接器旁边的开关来启用或禁用该连接器。在 Mac 上，MCP 连接器需要 EmEditor for Mac v26.5.2 或更高版本。
 
 - 单击 **+ 添加 MCP 连接器** 以连接新的 MCP 服务器。
   1. 首先，将 MCP 服务器的配置 JSON 粘贴到文本框中。以下是配置 JSON 的示例：
@@ -172,6 +172,7 @@ MCP（Model Context Protocol，模型上下文协议）让 AI 可以连接外部
         }
       }
       ```
+    - EmEditor for Mac 在首次运行 STDIO 服务器的程序之前会显示命令并询问您。它还可能要求您保存一个辅助脚本，运行本地程序需要该脚本。{{mac}}
     - 您也可以用 Claude CLI 命令的形式粘贴 MCP 配置，例如：
       ```
         claude mcp add --transport http stripe https://mcp.stripe.com/

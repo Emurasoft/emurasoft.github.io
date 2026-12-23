@@ -17,7 +17,7 @@ In this help, items marked {{mac}} apply only to EmEditor for Mac, and items mar
 | Macros | JavaScript, JavaScript (V8), VBScript, and other script languages | JavaScript (JavaScriptCore). See [Macros on a Mac](mac_macros) |
 | Plug-ins that come with EmEditor (Word Count, Open Documents, Search, Explorer, Word Complete, Snippets, Projects, CommitList, Web Preview, Chat with AI) | Yes | Yes |
 | Third-party plug-ins | Yes | No |
-| AI menu, AI-assisted writing, Chat with AI | Yes | Yes (no PowerShell tool and no MCP connectors in Chat with AI) |
+| AI menu, AI-assisted writing, Chat with AI | Yes | Yes (no PowerShell tool in Chat with AI) |
 | MCP server | Yes | Yes |
 | External tools, Output bar, Web Browser bar | Yes | Yes. See [Files, Folders, and Permissions on a Mac](mac_files_permissions) |
 | Sync of settings through a sync folder | Yes | Yes (shared with Windows). See [To Move and Sync Settings on a Mac](mac_settings) |
@@ -93,7 +93,7 @@ The plug-ins that come with EmEditor are built into EmEditor for Mac. {{pro}} Yo
 - **CommitList**: works with the local repository. **Pull**, **Push**, and **Fetch** are not available.
 - **Web Preview**: uses the web view of macOS (WebKit).
 - **Snippets**: a snippet cannot run a command line.
-- **Chat with AI**: the PowerShell tool and MCP connectors are not available. See [EmEditor MCP Servers](../mcp/index) for the MCP server of EmEditor itself.
+- **Chat with AI**: the PowerShell tool is not available. MCP connectors require EmEditor for Mac v26.5.2 or later. See [EmEditor MCP Servers](../mcp/index) for the MCP server of EmEditor itself.
 
 ## Printing
 
