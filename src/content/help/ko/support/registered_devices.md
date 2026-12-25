@@ -29,4 +29,4 @@
 
 ## 추가 정보
 
-등록 및 확인 과정에 대한 기술 정보는 [블로그를 참조하십시오](https://www.emeditor.com/emeditor-core/29683/).
+등록 및 확인 과정에 대한 기술 정보는 [블로그를 참조하십시오](https://ko.emeditor.com/general/new-validation-system-explained/).

@@ -30,4 +30,4 @@
 
 ## 更多信息
 
-[阅读此文章](https://www.emeditor.com/emeditor-core/29683/)来了解更多有关注册和验证过程的技术信息。
+[阅读此文章](https://www.emeditor.com/general/new-validation-system-explained/)来了解更多有关注册和验证过程的技术信息。
