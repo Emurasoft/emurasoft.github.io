@@ -23,7 +23,7 @@ const item = getSiteDataSync(lang).index.get(docname);
 if (item === undefined) {
 	throw new Error(`Missing Help entry: ${lang}/${docname}`);
 }
-const { html, headings } = renderHelpPageFile(helpPageFilePath(lang, docname));
+const { html, headings, description } = renderHelpPageFile(helpPageFilePath(lang, docname));
 ---
 
 <HelpLayout
@@ -31,6 +31,7 @@ const { html, headings } = renderHelpPageFile(helpPageFilePath(lang, docname));
 	title={item.title}
 	docname={docname}
 	headings={headings}
+	description={description}
 	markdownHref={markdownUrl(lang, docname)}
 	showSidebar={false}
 	showPageContents={false}

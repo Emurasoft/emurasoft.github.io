@@ -2,6 +2,7 @@ import { hastToHtml, type HastNode } from 'satteri';
 import { assignHeadingIds, type PageHeading } from '../headings';
 import { resolveHelpLink } from '../links';
 import { buildToctreeTree, type ToctreeItem } from '../nav';
+import { describeHelpTree } from '../page-description';
 import { isBoilerplateSearchHeading } from '../search-headings';
 import { parseToctreeBody } from '../toctree';
 import type { HelpTransformContext } from './context';
@@ -39,6 +40,8 @@ const SRC_ATTRIBUTE = /(?:^|\s)src\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+))/i;
 export interface HelpTransformResult {
 	html: string;
 	headings: PageHeading[];
+	/** The page's own words for its meta description, or an empty string. */
+	description: string;
 }
 
 /**
@@ -52,9 +55,10 @@ export const transformHelpTree = (tree: HelpHastTree, context: HelpTransformCont
 	rewriteImages(tree, context);
 	fillRawImageAttributes(tree, context);
 	renderDirectives(tree, context);
+	const description = describeHelpTree(tree);
 	highlightCodeBlocks(tree, context.page.sourcePath);
 	const headings = applyHeadingIds(tree);
-	return { html: hastToHtml(tree as unknown as HastNode), headings };
+	return { html: hastToHtml(tree as unknown as HastNode), headings, description };
 };
 
 const applySubstitutions = (parent: HelpHastNode, context: HelpTransformContext): void => {

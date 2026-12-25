@@ -15,7 +15,7 @@ export const renderHelpPage = (source: string, fileURL: URL): HelpTransformResul
 		position: true,
 	});
 	const result = transformHelpTree(tree as unknown as HelpHastTree, context);
-	return { html: ensureTrailingNewline(result.html), headings: result.headings };
+	return { html: ensureTrailingNewline(result.html), headings: result.headings, description: result.description };
 };
 
 // satteri's `markdownToHtml` ends the document with a newline; `hastToHtml`,

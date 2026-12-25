@@ -11,6 +11,7 @@ import type { PageHeading } from '../lib/headings';
 import type { Lang } from '../lib/langs';
 import { languageLinks } from '../lib/language-links';
 import { breadcrumbTrail, previousNext, sidebarState } from '../lib/nav';
+import { metaDescription } from '../lib/page-description';
 import { getSiteDataSync } from '../lib/site';
 import { breadcrumbListJsonLd, serializeJsonLd } from '../lib/structured-data';
 import { MODES, THEME_STORAGE_KEY, themeBootstrapScript } from '../lib/theme';
@@ -22,6 +23,7 @@ interface Props {
 	title: string;
 	docname: string;
 	headings: PageHeading[];
+	description?: string;
 	showSearch?: boolean;
 	showSidebar?: boolean;
 	showPageContents?: boolean;
@@ -35,6 +37,7 @@ const {
 	title,
 	docname,
 	headings,
+	description = '',
 	showSearch = true,
 	showSidebar = true,
 	showPageContents = true,
@@ -98,7 +101,7 @@ if (indexable) {
 		<title>{fullTitle}</title>
 		<meta
 			name="description"
-			content={fullTitle}
+			content={metaDescription(description === '' ? fullTitle : title, description)}
 		/>
 		{noindexPage && (
 			<meta
