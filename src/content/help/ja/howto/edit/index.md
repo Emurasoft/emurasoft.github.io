@@ -3,7 +3,9 @@
 ```{toctree}
 :maxdepth: 1
 edit_all
+edit_compare
 edit_cr
+edit_csv
 edit_cursor
 edit_kanji
 edit_paste_quote

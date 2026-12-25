@@ -6,6 +6,7 @@ batch_vs_bulk
 number_range_syntax
 replacement_expression_syntax
 search_erase
+search_filter
 search_find
 search_grep
 search_nl
