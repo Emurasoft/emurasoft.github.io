@@ -11,7 +11,7 @@
 1. [お問い合わせフォーム](https://jp.emeditor.com/support/#contact) を使用してライセンス ファイルをリクエストしてください。フォームには、[エムソフト カスタマー センター](https://support.emeditor.com/)で使用されているメール アドレスを指定してください。登録キーまたは [Stripe サブスクリプションID](https://support.emeditor.com/ja/account/subscriptions) を含めてください。
 2. リクエストに対する返信メールにライセンス ファイルが添付されます。ライセンス ファイルを管理者権限が不要なローカル ディスクのフォルダーにダウンロードしてください。
 3. EmEditorをまだインストールしていない場合は、EmEditorをインストールしてください。
-  - EmEditor はユーザーごとにインストールすることをお勧めしますが、コンピューターごとにインストールする必要がある場合は、[インストールおよび登録ガイド](https://help.emeditor.com/en/howto/registration/)を参照してください。
+  - EmEditor はユーザーごとにインストールすることをお勧めしますが、コンピューターごとにインストールする必要がある場合は、[インストールおよび登録ガイド](../registration/index)を参照してください。
 4. すでに EmEditor を登録している場合は、[登録情報](../../dlg/registration_info/index) を使用して登録を解除してください。
 5. EmEditor を閉じます。[コマンド ライン オプション](../file/file_commandline#commandline-options) `/ol "licenseFilePath"` を使用します。`licenseFilePath` はライセンス ファイルの完全パスです。以下はコマンドの例です。
 

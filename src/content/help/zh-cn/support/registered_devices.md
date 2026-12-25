@@ -2,14 +2,13 @@
 
 [注册的设备页面](https://support.emeditor.com/zh-hans/account/devices)包含您已注册过 EmEditor 的所有设备的列表。
 
-## Columns
+## 列
 
 每个设备记录包含以下信息。
 
-1. **设备 ID**：这是此设备的标识符，是注册表项、用户 ID 和机器 ID 的唯一组合。当您把 EmEditor 注册到新设备时，会创建一条新的设备记录。
+1. **设备 ID**：这是此设备的标识符，是注册表项、用户 ID 和机器 ID 的唯一组合。当您把 EmEditor 注册到新设备时，会创建一条新的设备记录。续订 EmEditor 时，也会创建一个新设备。
 2. **注册密钥**：这是用于注册该设备的注册密钥。如果您购买 Stripe 订阅，则此字段为空。
-3. **Stripe 订阅 ID**: 这是用于注册该设备的 Stripe 订阅。如果您使用注册密钥，则此字段为空。
-3. **机器 ID**：此 ID 标识了这是一个 Windows 安装。该值是从 `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography\MachineGuid` 的 Windows 注册表值复制而来的。
+3. **Stripe 订阅 ID**：这是用于注册该设备的 Stripe 订阅。如果您使用注册密钥，则此字段为空。
 4. **注册日期**：您在设备上注册 EmEditor 的日期。
 5. **最后验证日期**：EmEditor 最后一次连接到我们的服务器以验证注册的日期。每次当您在设备上打开 EmEditor 时都会进行一次验证。EmEditor 可能会在验证期间连接到我们的服务器，但这并不是每次都会发生。因此，最后一次验证日期可能不是您上次打开 EmEditor 的时间。
 6. **安装类型**：该值取决于您如何安装 EmEditor，可以是“桌面版”、“便携版”、或“商店应用版”。
