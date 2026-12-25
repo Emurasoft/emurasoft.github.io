@@ -34,9 +34,9 @@ The server is hosted at `https://help.emeditor.com/mcp`. It does not require aut
 
 EmEditor MCP is off by default. Follow these instructions to enable EmEditor MCP before connecting apps to it.
 
-1. On the **AI** menu, select **Customize AI Options**.
+1. On the **AI** menu, select **Customize** > **AI Options**.
 2. Turn on **Enable AI** and **Enable MCP Server**.
-3. Add the server to your AI app. For the steps for Claude, Claude Code, ChatGPT, and other apps, see [EmEditor MCP Servers](https://help.emeditor.com/en/howto/mcp/) in the EmEditor Help.
+3. Add the server to your AI app. For the steps for Claude, Claude Code, ChatGPT, and other apps, see [Adding MCP servers](#adding-mcp-servers).
 
 ## Adding MCP servers
 
@@ -123,7 +123,7 @@ While generating a response, the app may show a message indicating that the AI i
 
 EmEditor MCP takes several measures to ensure only authorized connections are made.
 
-The AI app makes an MCP connection to `emeditor-mcp.exe`, which is a shim. The shim then connects to `EmEditor.exe` through a named pipe on Windows, or a Unix socket on a Mac.
+When the AI app runs EmEditor with the `/mcp` option, EmEditor starts `emeditor-mcp`, which is a shim. The AI app makes an MCP connection to the shim, and the shim connects to the running EmEditor through a named pipe on Windows, or a Unix socket on a Mac. The following diagram shows the connection on Windows.
 
 ```text
 +----------+    MCP (stdio)    +------------------+   named pipe   +--------------+

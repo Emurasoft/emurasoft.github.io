@@ -30,7 +30,15 @@ AI 앱은 [`/mcp` 옵션](../file/file_commandline#commandline-options)을 지�
 
 서버는 `https://help.emeditor.com/mcp`에 호스팅되어 있습니다. 연결에는 인증이 필요하지 않으며 Streamable HTTP 전송 프로토콜을 사용합니다.
 
-## MCP 서버 추가
+## EmEditor MCP 사용
+
+EmEditor MCP는 기본적으로 꺼져 있습니다. 앱을 연결하기 전에 다음 지침에 따라 EmEditor MCP를 켜십시오.
+
+1. 메뉴에서 **AI** > **사용자 지정** > **AI 옵션**을 선택합니다.
+2. **AI 활성화**와 **MCP 서버 활성화**를 켭니다.
+3. 사용하는 AI 앱에 서버를 추가합니다. Claude, Claude Code, ChatGPT 및 기타 앱에서의 단계는 [MCP 서버 추가](#adding-mcp-servers)를 참조하십시오.
+
+## MCP 서버 추가 {#adding-mcp-servers}
 
 사용하는 AI 앱에 따라 아래 지침을 따르십시오.
 
@@ -110,3 +118,22 @@ EmEditor MCP 서버를 사용하려면 EmEditor에서 **MCP 서버 활성화**�
 > EmEditor의 AI와 채팅이란 무엇입니까?
 
 응답을 생성하는 동안 앱에 AI가 EmEditor 도움말 페이지 커넥터를 사용하여 정보를 가져오고 있다는 메시지가 표시될 수 있습니다. 응답에는 도움말 페이지에서 직접 가져온 정확한 최신 정보가 포함되어야 합니다.
+
+## EmEditor MCP의 보안
+
+EmEditor MCP는 허가된 연결만 이루어지도록 여러 가지 조치를 취합니다.
+
+AI 앱이 `/mcp` 옵션으로 EmEditor를 실행하면 EmEditor는 중계 프로그램(shim)인 `emeditor-mcp`를 시작합니다. AI 앱은 중계 프로그램에 MCP로 연결하고, 중계 프로그램은 Windows에서는 명명된 파이프, Mac에서는 Unix 소켓을 통해 실행 중인 EmEditor에 연결합니다. 다음 그림은 Windows에서의 연결을 보여 줍니다.
+
+```text
++----------+    MCP (stdio)    +------------------+   named pipe   +--------------+
+|  AI app  | <---------------> | emeditor-mcp.exe | <------------> | EmEditor.exe |
++----------+                   |      (shim)      |                +--------------+
+                               +------------------+
+```
+
+- EmEditor에 대한 MCP 연결은 인터넷을 거치지 않고 STDIO를 통해 로컬로 이루어집니다.
+- MCP 서버와 EmEditor는 서로의 디지털 서명을 확인합니다.
+- Windows에서는 둘 사이의 명명된 파이프가 EmEditor의 무결성 수준으로 설정되므로, 일반 권한으로 실행되는 MCP 서버는 관리자 권한으로 실행되는 EmEditor에 연결할 수 없습니다. EmEditor를 관리자 권한으로 실행하는 경우 AI 앱과 MCP 서버도 관리자 권한으로 실행해야 합니다.
+- Mac에서는 사용자 계정만 열 수 있는 Unix 소켓을 사용하며, 양쪽 모두 상대방이 같은 사용자로 실행되고 있는지 확인합니다. 일반 권한으로 실행되는 MCP 서버는 root로 실행되는 EmEditor에 연결할 수 없습니다.
+- 각 도구에는 읽기 전용인지 또는 문서를 수정할 수 있는지를 나타내는 주석이 있으므로, AI 앱은 읽기만 하는 도구와 파일을 수정할 수 있는 도구를 구분할 수 있습니다.

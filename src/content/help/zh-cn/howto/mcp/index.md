@@ -30,7 +30,15 @@ AI 应用通过使用 [`/mcp` 选项](../file/file_commandline#commandline-optio
 
 服务器托管在 `https://help.emeditor.com/mcp`。连接不需要身份验证，它使用 Streamable HTTP 传输协议。
 
-## 添加 MCP 服务器
+## 启用 EmEditor MCP
+
+EmEditor MCP 默认处于关闭状态。在将应用连接到 EmEditor MCP 之前，请按照以下步骤启用它。
+
+1. 在菜单中选择 **AI** > **自定义** > **AI 选项**。
+2. 打开 **启用 AI** 和 **启用 MCP 服务器**。
+3. 将服务器添加到你的 AI 应用。有关 Claude、Claude Code、ChatGPT 和其他应用的步骤，请参阅[添加 MCP 服务器](#adding-mcp-servers)。
+
+## 添加 MCP 服务器 {#adding-mcp-servers}
 
 请根据你使用的 AI 应用，按照下面的说明操作。
 
@@ -110,3 +118,22 @@ EmEditor MCP 服务器要求在 EmEditor 中打开 **启用 MCP 服务器**。�
 > 什么是 EmEditor 的与 AI 聊天？
 
 在生成回答时，应用可能会显示一条消息，表明 AI 正在使用 EmEditor 帮助页面连接器检索信息。回答应包含直接来自帮助页面的准确、最新的相关信息。
+
+## EmEditor MCP 的安全性
+
+EmEditor MCP 采取了多项措施，以确保只建立经过授权的连接。
+
+当 AI 应用使用 `/mcp` 选项运行 EmEditor 时，EmEditor 会启动中转程序 (shim) `emeditor-mcp`。AI 应用通过 MCP 连接到中转程序，中转程序再连接到正在运行的 EmEditor：在 Windows 上使用命名管道，在 Mac 上使用 Unix 套接字。下图显示了 Windows 上的连接。
+
+```text
++----------+    MCP (stdio)    +------------------+   named pipe   +--------------+
+|  AI app  | <---------------> | emeditor-mcp.exe | <------------> | EmEditor.exe |
++----------+                   |      (shim)      |                +--------------+
+                               +------------------+
+```
+
+- 与 EmEditor 的 MCP 连接是通过 STDIO 进行的本地连接，不经过互联网。
+- MCP 服务器和 EmEditor 会相互验证对方的数字签名。
+- 在 Windows 上，两者之间的命名管道设置为 EmEditor 的完整性级别，因此以普通权限运行的 MCP 服务器无法连接到以管理员身份运行的 EmEditor。如果 EmEditor 以管理员身份运行，则 AI 应用和 MCP 服务器也必须以管理员身份运行。
+- 在 Mac 上，连接使用只有你的用户帐户才能打开的 Unix 套接字，并且双方都会检查对方是否以同一用户身份运行。以普通权限运行的 MCP 服务器无法连接到以 root 身份运行的 EmEditor。
+- 每个工具都带有注释，指明它是只读的还是可能会修改文档，因此你的 AI 应用能够区分哪些工具只读取内容，哪些工具可以修改文件。
