@@ -74,6 +74,7 @@
 | **[取代全部 (搜尋工具列)](findbar_replace_all)** | 使用搜尋工具列全部取代符合的字串。 |
 | **[僅限於選擇的範圍內 (搜尋工具列)](findbar_sel_only)** | 切換搜尋工具列上[僅限於選擇的範圍內]按鈕的狀態。 |
 | **[搜尋符號](../search/ql_symbols)** | 開啟快速啟動視窗並選擇符號。 |
+| **[移至定義](go_to_definition)** | 移至符號定義。 |
 
 ```{toctree}
 :hidden:
@@ -145,6 +146,7 @@ focus_filter_bar
 focus_find_bar
 grep
 ql_symbols
+go_to_definition
 replace_in_files
 replace_next
 retrieve_find_text

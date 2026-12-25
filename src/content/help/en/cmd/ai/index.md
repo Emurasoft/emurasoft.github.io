@@ -3,6 +3,7 @@
 |     |     |
 | --- | --- |
 | **[Chat with AI](view_chat_ai)** | Shows or hides the Chat with AI bar. |
+| **[AI-Assisted Writing](ai_assisted_writing)** | Enables or disables AI-assisted writing. |
 | **[AI Toolbar](show_ai_bar)** | Shows or hides the AI toolbar. |
 | **[AI Assist Properties](property_ai_assist)** | AI Assist properties for the current configuration. |
 | **[Customize AI Prompts](customize_ai_list)** | Opens the AI Prompts page of the Customize dialog box. |
@@ -14,6 +15,7 @@
 :hidden:
 :maxdepth: 1
 view_chat_ai
+ai_assisted_writing
 show_ai_bar
 property_ai_assist
 customize_ai_list

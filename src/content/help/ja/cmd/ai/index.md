@@ -4,6 +4,7 @@
 | --- | --- |
 | コマンド名 | 説明 |
 | [AIとチャット](view_chat_ai) | AIとチャット バーの表示/非表示を切り替えます。 |
+| [AIによる執筆支援](ai_assisted_writing) | AIによる執筆支援の有効/無効を切り替えます。 |
 | [AI ツール バー](show_ai_bar) | AI ツール バーの表示/非表示を切り替えます。 |
 | [AI支援のプロパティ](property_ai_assist) | 現在の構成のAI支援のプロパティを変更します。 |
 | [AIプロンプトのカスタマイズ](customize_ai_list) | \[カスタマイズ\] ダイアログ ボックスの \[AIプロンプト\] ページを開きます。 |
@@ -15,6 +16,7 @@
 :hidden:
 :maxdepth: 1
 view_chat_ai
+ai_assisted_writing
 show_ai_bar
 property_ai_assist
 customize_ai_list

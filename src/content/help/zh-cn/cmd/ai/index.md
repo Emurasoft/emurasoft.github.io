@@ -3,6 +3,7 @@
 |     |     |
 | --- | --- |
 | **[与 AI 聊天](view_chat_ai)** | 显示或隐藏“与 AI 聊天”栏。 |
+| **[AI 辅助写作](ai_assisted_writing)** | 启用或禁用 AI 辅助写作。 |
 | **[AI 工具栏](show_ai_bar)** | 显示或隐藏 AI 工具栏。 |
 | **[AI 辅助属性](property_ai_assist)** | 当前配置的 AI 辅助属性。 |
 | **[自定义 AI 提示](customize_ai_list)** | 打开自定义对话框中的 AI 提示页面。 |
@@ -14,6 +15,7 @@
 :hidden:
 :maxdepth: 1
 view_chat_ai
+ai_assisted_writing
 show_ai_bar
 property_ai_assist
 customize_ai_list

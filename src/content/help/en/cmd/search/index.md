@@ -74,6 +74,7 @@
 | **[Find Non-empty Shortest Line/Cell](find_shortest)** | Finds the shortest non-empty line in a non-CSV document or the shortest non-empty cell in the current column of a CSV document. |
 | **[Find Shortest Line/Cell](find_empty_or_shortest)** | Finds the shortest line in a non-CSV document or the shortest cell in the current column of a CSV document. |
 | **[Search Symbols](ql_symbols)** | Displays the **Quick Launch** window and selects **Symbols** mode. |
+| **[Go To Definition](go_to_definition)** | Goes to the symbol definition. |
 
 ```{toctree}
 :hidden:
@@ -145,6 +146,7 @@ focus_filter_bar
 focus_find_bar
 grep
 ql_symbols
+go_to_definition
 replace_in_files
 replace_next
 retrieve_find_text

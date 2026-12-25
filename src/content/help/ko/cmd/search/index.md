@@ -74,6 +74,7 @@
 | **[비어 있지 않은 가장 짧은 줄/셀 찾기](find_shortest)** | CSV가 아닌 문서에서 비어 있지 않은 가장 짧은 줄을 찾거나 CSV 문서의 현재 열에서 비어 있지 않은 가장 짧은 셀을 찾습니다. |
 | **[가장 짧은 줄/셀 찾기](find_empty_or_shortest)** | CSV가 아닌 문서에서 가장 짧은 줄을 찾거나 CSV 문서의 현재 열에서 가장 짧은 셀을 찾습니다. |
 | **[기호 검색 명령 {{win}}](ql_symbols)** | **빠른 실행** 창을 표시하고 **기호** 모드를 선택합니다. |
+| **[정의로 이동 명령 {{win}}](go_to_definition)** | 기호 정의로 이동합니다. |
 
 ```{toctree}
 :hidden:
@@ -145,6 +146,7 @@ focus_filter_bar
 focus_find_bar
 grep
 ql_symbols
+go_to_definition
 replace_in_files
 replace_next
 retrieve_find_text
