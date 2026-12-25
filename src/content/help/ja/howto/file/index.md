@@ -16,6 +16,8 @@ file_open
 file_recent_folder
 file_save
 file_saveallexit
+file_split_combine
 file_types
+file_workspace
 gb18030
 ```
