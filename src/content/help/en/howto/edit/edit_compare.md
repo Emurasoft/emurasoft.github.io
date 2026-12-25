@@ -29,6 +29,8 @@ On the **Compare** menu, select [**Compare with Options**](../../cmd/diff/compar
 - whether the documents are in one split window or in two windows, and whether they scroll together
 - whether to generate a report
 
+For all the options, see the [**Compare Files** wizard](../../dlg/compare_wizard/index).
+
 To use the same options the next time, select **Save options** on the last page. The options to ignore differences are also on the **Compare** menu, so that you can change them while you are comparing.
 
 ## To Jump Between Changes

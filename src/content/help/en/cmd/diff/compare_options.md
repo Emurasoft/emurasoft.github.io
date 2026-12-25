@@ -6,7 +6,7 @@ Compares the two most recently viewed documents with an option to specify settin
 
 ## Description
 
-Compares the two most recently viewed documents with the choice to specify options.
+Opens the [**Compare Files** wizard](../../dlg/compare_wizard/index), where you can specify options, and compares the two most recently viewed documents.
 
 Documents in Fast View mode can also be compared, after all the lines of the documents are found. The [**Ignore Comments**](ignore_comment), [**Copy to Other**](copy_to_other), and [**Copy All to Other**](copy_all_to_other) commands are not available when a document is in Fast View mode.
 

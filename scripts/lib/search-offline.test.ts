@@ -38,6 +38,7 @@ describe('isIndexFile', () => {
 			'wasm.en.pagefind',
 			'wasm.unknown.pagefind',
 			'index/en_1062ba1.pf_index',
+			'filter/en_3cbf5a3.pf_filter',
 			'fragment/en_group_0f17559.pf_fragment',
 			'fragment\\en_group_0f17559.pf_fragment',
 		]) {

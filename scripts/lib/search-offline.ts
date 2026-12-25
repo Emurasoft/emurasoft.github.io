@@ -59,6 +59,9 @@ export const isIndexFile = (relative: string): boolean => {
 	if (path.startsWith('index/') && path.endsWith('.pf_index')) {
 		return true;
 	}
+	if (path.startsWith('filter/') && path.endsWith('.pf_filter')) {
+		return true;
+	}
 	if (path.startsWith('fragment/') && path.endsWith('.pf_fragment')) {
 		return true;
 	}

@@ -6,6 +6,7 @@ The following dialog boxes exist in EmEditor.
 :maxdepth: 1
 save_all_as/index
 advanced_open/index
+encoding_prompts/index
 detect_result/index
 file_verify_result/index
 undo_history/index
@@ -17,6 +18,7 @@ insert_numbering/index
 auto_fill/index
 insert_special/index
 convert/index
+compare_wizard/index
 delete_duplicate_advanced/index
 move_column/index
 manage_columns/index

@@ -8,6 +8,7 @@ import {
 } from '../i18n/ui';
 import { isLang, type Lang } from '../lib/langs';
 import { localSearchHref, webSearchHref } from '../lib/search-links';
+import { mergeSections, SEARCH_SECTION_FILTER, type SearchSection } from '../lib/search-ranking';
 
 interface ResultData {
 	url: string;
@@ -16,12 +17,12 @@ interface ResultData {
 }
 
 interface Result {
+	score: number;
 	data(): Promise<ResultData>;
 }
 
 interface SearchResponse {
 	results: Result[];
-	unfilteredResultCount: number;
 }
 
 interface RankingOptions {
@@ -36,7 +37,7 @@ interface RankingOptions {
 interface Instance {
 	init(): Promise<void>;
 	options(options: { ranking?: RankingOptions }): Promise<void>;
-	search(query: string): Promise<SearchResponse>;
+	search(query: string, options: { filters: Record<string, string> }): Promise<SearchResponse>;
 }
 
 interface Runtime {
@@ -199,14 +200,14 @@ const search = async (query: string): Promise<void> => {
 		if (requestId !== currentRequest) {
 			return;
 		}
-		const response = await instance.search(query);
+		const results = await searchSections(instance, query);
 		if (requestId !== currentRequest) {
 			return;
 		}
 		activeSearch = {
 			query,
-			results: response.results,
-			total: response.results.length,
+			results,
+			total: results.length,
 			shown: 0,
 			requestId,
 		};
@@ -218,6 +219,18 @@ const search = async (query: string): Promise<void> => {
 		clearResults();
 		page.status.textContent = SEARCH_UNAVAILABLE[page.lang];
 	}
+};
+
+/** Search each section by itself, because a result carries its score but not its section. */
+const searchSections = async (instance: Instance, query: string): Promise<Result[]> => {
+	const inSection = async (section: SearchSection): Promise<Result[]> => {
+		const response = await instance.search(query, { filters: { [SEARCH_SECTION_FILTER]: section } });
+		return response.results;
+	};
+	const guide = await inSection('guide');
+	const reference = await inSection('reference');
+	const archive = await inSection('archive');
+	return mergeSections({ guide, reference, archive }, query);
 };
 
 const getEnvironment = (lang: Lang): Promise<Instance> => {
