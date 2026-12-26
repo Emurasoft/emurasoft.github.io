@@ -4,6 +4,7 @@ import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { mapConcurrent } from '../../src/lib/concurrency';
+import { extractTitle } from '../../src/lib/content-index';
 import { describeError } from '../../src/lib/errors';
 import { LANGS } from '../../src/lib/langs';
 import { toPosixPath } from './paths';
@@ -15,6 +16,8 @@ import { toPosixPath } from './paths';
 
 /** Changing this name, or the instance's metadata schema, re-indexes every page. */
 const HASH_FIELD = 'content_hash';
+/** The help MCP server ranks pages by this field and shows it in the results. */
+const TITLE_FIELD = 'title';
 
 /** Pages left out of the index, relative to the language folder. */
 const EXCLUDED_PAGES = new Set(['about/thirdPartyLicenses.md']);
@@ -49,6 +52,7 @@ const FATAL_CODES = new Map([
 export interface BuiltPage {
 	key: string;
 	file: string;
+	title: string;
 	hash: string;
 }
 
@@ -110,6 +114,10 @@ const itemKey = (root: string, file: string): string => {
 	return file;
 };
 
+/** The hash covers the title too, so a change to how titles are read uploads the pages it affects. */
+const hashPage = (title: string, content: Buffer): string =>
+	createHash('sha256').update(`${title}\n`).update(content).digest('hex');
+
 /** Every page of the built site that belongs in the index. */
 export const collectPages = async (root: string): Promise<{ pages: BuiltPage[]; excluded: number }> => {
 	const pages: BuiltPage[] = [];
@@ -129,10 +137,9 @@ export const collectPages = async (root: string): Promise<{ pages: BuiltPage[]; 
 				if (key.length > MAX_KEY_LENGTH) {
 					throw new Error(`The key is longer than ${MAX_KEY_LENGTH} characters: ${key}`);
 				}
-				const hash = createHash('sha256')
-					.update(await readFile(file))
-					.digest('hex');
-				pages.push({ key, file, hash });
+				const content = await readFile(file);
+				const title = extractTitle(content.toString('utf8'), key);
+				pages.push({ key, file, title, hash: hashPage(title, content) });
 			}
 		}
 		// A missing language would otherwise look like thousands of removed pages.
@@ -344,7 +351,7 @@ export class SearchClient {
 		const body = await this.#request<ApiItem>('', () => {
 			const form = new FormData();
 			form.append('file', new Blob([content], { type: 'text/markdown' }), page.key);
-			form.append('metadata', JSON.stringify({ [HASH_FIELD]: page.hash }));
+			form.append('metadata', JSON.stringify({ [HASH_FIELD]: page.hash, [TITLE_FIELD]: page.title }));
 			return { method: 'POST', body: form };
 		});
 		// Under another key the page would look new, and be uploaded, on every run.

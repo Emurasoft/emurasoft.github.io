@@ -32,14 +32,16 @@ An HTML page response carries a strong `ETag` derived from the page body, and a 
 
 The `search` tool of the help MCP server queries the Cloudflare AI Search instance `emeditor-help-search`. The instance uses built-in storage: it has no website source, so nothing crawls the sitemaps, and it holds only the files we upload. AI Search indexes and bills for every file it receives, including one it already holds, so only changed pages may be uploaded.
 
-`bun run sync:search` compares the Markdown copies in `dist/web` with the index. Each upload stores the SHA-256 hash of the page in the item's `content_hash` metadata, and a later run uploads the pages whose hash differs, deletes the items whose page is gone, and leaves the rest alone. The index is the only record of what it holds, so a run that fails or is cancelled is completed by the next one. A failure turns the workflow red but does not undo the deploy. The third-party license pages are left out. An item's key is the page's path, with a section page written as `en/cmd/index.md`, because the MCP server turns the key back into the page URL.
+`bun run sync:search` compares the Markdown copies in `dist/web` with the index. Each upload stores two metadata fields. `title` is the page's level-one heading, which the MCP server ranks by and shows in the results. `content_hash` is the SHA-256 hash of the title and the page, and a later run uploads the pages whose hash differs, deletes the items whose page is gone, and leaves the rest alone. The index is the only record of what it holds, so a run that fails or is cancelled is completed by the next one. A failure turns the workflow red but does not undo the deploy. The third-party license pages are left out. An item's key is the page's path, with a section page written as `en/cmd/index.md`, because the MCP server turns the key back into the page URL.
+
+The instance must declare both `title` and `content_hash` as custom metadata of type text. A change to these fields, the keyword tokenizer, or the search method makes AI Search index every page again.
 
 To run it locally, set `CLOUDFLARE_AI_SEARCH_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` and build the tag that is deployed, so the index matches the live site.
 
 | Option | Effect |
 | --- | --- |
 | `--dry-run` | Print what would be uploaded and deleted, and change nothing. |
-| `--allow-bulk` | Allow a run that uploads more than half of the built pages, or deletes more than half of the indexed ones. Without it such a run stops before changing anything. Use it by hand to fill an empty index, never in the workflow. |
+| `--allow-bulk` | Allow a run that uploads more than half of the built pages, or deletes more than half of the indexed ones. Without it such a run stops before changing anything. Use it by hand to fill an empty index, or after a change to the hash or the title that affects most pages, never in the workflow. |
 | `--limit <pages>` | Upload at most this many pages, and delete nothing. |
 
 Do not change the instance's embedding model, chunk settings, or metadata schema, and do not add a data source to it, unless indexing every page again is intended. Do not pause the instance either: a paused instance refuses uploads, and the sync step fails.

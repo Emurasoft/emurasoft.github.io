@@ -19,7 +19,7 @@ import {
 
 let root: string;
 
-const write = (relative: string, content = ''): string => {
+const write = (relative: string, content = '# Page\n'): string => {
 	const path = join(root, relative);
 	mkdirSync(dirname(path), { recursive: true });
 	writeFileSync(path, content);
@@ -36,7 +36,7 @@ afterEach(() => {
 
 const writeHomes = (): void => {
 	for (const lang of LANGS) {
-		write(`${lang}/index.md`, `${lang} home`);
+		write(`${lang}/index.md`, `# ${lang} \\[home\\]\n`);
 		write(`${lang}/index.html`);
 	}
 };
@@ -51,7 +51,12 @@ const failureOf = async (promise: Promise<unknown>): Promise<string> => {
 	throw new Error('expected the promise to fail');
 };
 
-const page = (key: string, hash = 'same'): BuiltPage => ({ key, file: write(key, `# ${key}\n`), hash });
+const page = (key: string, hash = 'same'): BuiltPage => ({
+	key,
+	file: write(key, `# ${key}\n`),
+	title: key,
+	hash,
+});
 
 const item = (key: string, hash: string | null = 'same', status = 'completed'): IndexedItem => ({
 	id: `id-${key}`,
@@ -172,14 +177,22 @@ describe('collectPages', () => {
 		expect(keys.toSorted()).toEqual(['en/cmd/file/file_new.md', 'en/cmd/index.md', 'en/index.md']);
 	});
 
-	test('hashes the bytes of the file', async () => {
+	test('reads the title, and hashes it with the bytes of the file', async () => {
 		writeHomes();
 
 		const { pages } = await collectPages(root);
 
-		expect(pages.find((entry) => entry.key === 'ja/index.md')?.hash).toBe(
-			createHash('sha256').update('ja home').digest('hex'),
-		);
+		expect(pages.find((entry) => entry.key === 'ja/index.md')).toMatchObject({
+			title: 'ja [home]',
+			hash: createHash('sha256').update('ja [home]\n# ja \\[home\\]\n').digest('hex'),
+		});
+	});
+
+	test('rejects a page without a title', async () => {
+		writeHomes();
+		write('en/broken.md', 'No heading');
+
+		expect(await failureOf(collectPages(root))).toContain('en/broken.md has no level-1 heading');
 	});
 
 	test('leaves out the third-party licenses', async () => {
@@ -274,7 +287,7 @@ describe('bulkProblem', () => {
 });
 
 describe('runSync', () => {
-	test('uploads only the changed page, with its hash', async () => {
+	test('uploads only the changed page, with its hash and title', async () => {
 		const pages = unchangedPages(3);
 		const { client, calls } = createApi(itemsFor(pages));
 		pages[1].hash = 'after';
@@ -287,7 +300,7 @@ describe('runSync', () => {
 		expect(file.name).toBe('en/page_1.md');
 		expect(file.type).toStartWith('text/markdown');
 		expect(await file.text()).toBe('# en/page_1.md\n');
-		expect(upload.body?.get('metadata')).toBe('{"content_hash":"after"}');
+		expect(upload.body?.get('metadata')).toBe('{"content_hash":"after","title":"en/page_1.md"}');
 	});
 
 	test('changes nothing when the index is up to date', async () => {
