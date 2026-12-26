@@ -239,7 +239,7 @@ const toApiError = async (response: Response): Promise<ApiError> => {
 
 const throwIfFatal = (error: ApiError): void => {
 	if (error.status === 401 || error.status === 403) {
-		throw new FatalSyncError(`Check the permissions of AI_SEARCH_API_TOKEN. ${error.message}`);
+		throw new FatalSyncError(`Check the permissions of CLOUDFLARE_AI_SEARCH_API_TOKEN. ${error.message}`);
 	}
 	for (const code of error.codes) {
 		const advice = FATAL_CODES.get(code);

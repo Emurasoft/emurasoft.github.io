@@ -422,7 +422,7 @@ describe('failed requests', () => {
 	test('names the token when Cloudflare refuses it', async () => {
 		const { client } = createApi([], () => errorResponse(403, 10000));
 
-		expect(await failureOf(client.listItems())).toContain('Check the permissions of AI_SEARCH_API_TOKEN');
+		expect(await failureOf(client.listItems())).toContain('Check the permissions of CLOUDFLARE_AI_SEARCH_API_TOKEN');
 	});
 
 	test('replaces an item when its key is refused as a duplicate', async () => {

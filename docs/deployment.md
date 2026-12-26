@@ -6,7 +6,7 @@ The help site is deployed to Cloudflare Workers as static assets by `.github/wor
 
 `check:served-urls` fails the deploy if a page or a sitemap still points at a `.html` URL, which would only reach the visitor through an extensionless redirect.
 
-The deploy requires the repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts: Edit, Workers Routes: Edit, and Account Settings: Read), `CLOUDFLARE_ACCOUNT_ID`, and `AI_SEARCH_API_TOKEN` (AI Search: Edit and AI Search: Run). The AI Search token is separate so that the sync step cannot change the Worker.
+The deploy requires the repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts: Edit, Workers Routes: Edit, and Account Settings: Read), `CLOUDFLARE_ACCOUNT_ID`, and `CLOUDFLARE_AI_SEARCH_API_TOKEN` (AI Search: Edit and AI Search: Run). The AI Search token is separate so that the sync step cannot change the Worker.
 
 The workflow runs only when a tag is pushed; pushes to `main` do not deploy, and the workflow has no `workflow_dispatch` trigger. Push a release tag when the site should be deployed, and the `version` written into the About page is the tag name. The `0.0.0` tag is skipped.
 
@@ -34,7 +34,7 @@ The `search` tool of the help MCP server queries the Cloudflare AI Search instan
 
 `bun run sync:search` compares the Markdown copies in `dist/web` with the index. Each upload stores the SHA-256 hash of the page in the item's `content_hash` metadata, and a later run uploads the pages whose hash differs, deletes the items whose page is gone, and leaves the rest alone. The index is the only record of what it holds, so a run that fails or is cancelled is completed by the next one. A failure turns the workflow red but does not undo the deploy. The third-party license pages are left out. An item's key is the page's path, with a section page written as `en/cmd/index.md`, because the MCP server turns the key back into the page URL.
 
-To run it locally, set `AI_SEARCH_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` and build the tag that is deployed, so the index matches the live site.
+To run it locally, set `CLOUDFLARE_AI_SEARCH_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` and build the tag that is deployed, so the index matches the live site.
 
 | Option | Effect |
 | --- | --- |

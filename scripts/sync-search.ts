@@ -46,7 +46,7 @@ const main = async (): Promise<void> => {
 	const options = parseArgs(process.argv.slice(2));
 	const client = new SearchClient({
 		accountId: requireEnv('CLOUDFLARE_ACCOUNT_ID'),
-		token: requireEnv('AI_SEARCH_API_TOKEN'),
+		token: requireEnv('CLOUDFLARE_AI_SEARCH_API_TOKEN'),
 	});
 	const { pages, excluded } = await collectPages(OUT_DIR);
 	console.log(`Built pages: ${pages.length} (${excluded} excluded)`);

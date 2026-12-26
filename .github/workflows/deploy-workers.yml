@@ -68,6 +68,6 @@ jobs:
       # failure leaves search behind until the next run and does not undo the deploy.
       - name: Sync changed pages to AI Search
         env:
-          AI_SEARCH_API_TOKEN: ${{ secrets.AI_SEARCH_API_TOKEN }}
+          CLOUDFLARE_AI_SEARCH_API_TOKEN: ${{ secrets.CLOUDFLARE_AI_SEARCH_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: bun run sync:search
