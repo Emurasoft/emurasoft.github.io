@@ -26,6 +26,7 @@
 		"check:links": "bun run scripts/check-links.ts dist/web",
 		"check:all": "bun run scripts/check-all.ts",
 		"check:budget": "bun run scripts/check-budget.ts",
+		"sync:search": "bun run scripts/sync-search.ts",
 		"redirects": "bun run scripts/build-redirects.ts",
 		"webp": "bun tools/webp-converter/convert.ts",
 		"webp:refs": "bun tools/webp-converter/rewrite-references.ts"
