@@ -1,0 +1,462 @@
+import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
+import { createHash } from 'node:crypto';
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join } from 'node:path';
+import { describeError } from '../../src/lib/errors';
+import { LANGS } from '../../src/lib/langs';
+import {
+	bulkProblem,
+	collectPages,
+	planSync,
+	runSync,
+	SearchClient,
+	type BuiltPage,
+	type IndexedItem,
+	type SyncOptions,
+	type SyncResult,
+} from './search-sync';
+
+let root: string;
+
+const write = (relative: string, content = ''): string => {
+	const path = join(root, relative);
+	mkdirSync(dirname(path), { recursive: true });
+	writeFileSync(path, content);
+	return path;
+};
+
+beforeEach(() => {
+	root = mkdtempSync(join(tmpdir(), 'search-sync-'));
+});
+
+afterEach(() => {
+	rmSync(root, { recursive: true, force: true });
+});
+
+const writeHomes = (): void => {
+	for (const lang of LANGS) {
+		write(`${lang}/index.md`, `${lang} home`);
+		write(`${lang}/index.html`);
+	}
+};
+
+/** The message a promise fails with. */
+const failureOf = async (promise: Promise<unknown>): Promise<string> => {
+	try {
+		await promise;
+	} catch (error) {
+		return describeError(error);
+	}
+	throw new Error('expected the promise to fail');
+};
+
+const page = (key: string, hash = 'same'): BuiltPage => ({ key, file: write(key, `# ${key}\n`), hash });
+
+const item = (key: string, hash: string | null = 'same', status = 'completed'): IndexedItem => ({
+	id: `id-${key}`,
+	key,
+	status,
+	hash,
+});
+
+interface Call {
+	method: string;
+	url: URL;
+	body: FormData | null;
+}
+
+const fileOf = (call: Call): File => {
+	const file = call.body?.get('file');
+	if (!(file instanceof File)) {
+		throw new Error('expected an uploaded file');
+	}
+	return file;
+};
+
+type Reply = (call: Call) => Response | null;
+
+const errorResponse = (status: number, code: number, headers: Record<string, string> = {}): Response =>
+	Response.json({ success: false, errors: [{ code, message: 'failed' }] }, { status, headers });
+
+/** An Items API that holds `items`. A `reply` answers a call before it does. */
+const createApi = (
+	items: IndexedItem[],
+	reply: Reply = () => null,
+): { client: SearchClient; calls: Call[]; sleeps: number[] } => {
+	const calls: Call[] = [];
+	const sleeps: number[] = [];
+	const answer = (call: Call): Response => {
+		if (call.method === 'POST') {
+			const file = fileOf(call);
+			return Response.json({ result: { id: 'new', key: file.name, status: 'queued', metadata: null } });
+		}
+		if (call.method === 'DELETE') {
+			return Response.json({ result: {} });
+		}
+		const status = call.url.searchParams.get('status');
+		const key = call.url.searchParams.get('key');
+		const matches = items.filter(
+			(entry) => (status === null || entry.status === status) && (key === null || entry.key === key),
+		);
+		const size = Number(call.url.searchParams.get('per_page') ?? 20);
+		const start = (Number(call.url.searchParams.get('page') ?? 1) - 1) * size;
+		return Response.json({
+			result: matches.slice(start, start + size).map((entry) => ({
+				id: entry.id,
+				key: entry.key,
+				status: entry.status,
+				metadata: { filename: entry.key, content_hash: entry.hash },
+			})),
+			result_info: { total_count: matches.length },
+		});
+	};
+	const client = new SearchClient({
+		accountId: 'account',
+		token: 'secret',
+		fetch: (url, init) => {
+			let body: FormData | null = null;
+			if (init.body instanceof FormData) {
+				body = init.body;
+			}
+			const call = { method: init.method ?? 'GET', url: new URL(url), body };
+			calls.push(call);
+			return Promise.resolve(reply(call) ?? answer(call));
+		},
+		sleep: (milliseconds) => {
+			sleeps.push(milliseconds);
+			return Promise.resolve();
+		},
+	});
+	return { client, calls, sleeps };
+};
+
+const run = (
+	client: SearchClient,
+	pages: BuiltPage[],
+	options: Partial<SyncOptions> = {},
+	log: string[] = [],
+): Promise<SyncResult> =>
+	runSync({
+		client,
+		pages,
+		options: { dryRun: false, allowBulk: false, limit: null, ...options },
+		log: (message) => log.push(message),
+		sleep: () => Promise.resolve(),
+	});
+
+const uploadedKeys = (calls: Call[]): string[] =>
+	calls.filter((call) => call.method === 'POST').map((call) => fileOf(call).name);
+
+const deletedPaths = (calls: Call[]): string[] =>
+	calls.filter((call) => call.method === 'DELETE').map((call) => decodeURIComponent(call.url.pathname));
+
+const changes = (calls: Call[]): Call[] => calls.filter((call) => call.method !== 'GET');
+
+const unchangedPages = (count: number): BuiltPage[] =>
+	Array.from({ length: count }, (_, index) => page(`en/page_${index}.md`));
+
+const itemsFor = (pages: BuiltPage[]): IndexedItem[] => pages.map((entry) => item(entry.key));
+
+describe('collectPages', () => {
+	test('names leaf pages, section pages, and language homes', async () => {
+		writeHomes();
+		write('en/cmd.md');
+		write('en/cmd/index.html');
+		write('en/cmd/file/file_new.md');
+		write('en/cmd/file/file_new.html');
+
+		const { pages } = await collectPages(root);
+		const keys = pages.map((entry) => entry.key).filter((key) => key.startsWith('en/'));
+
+		expect(keys.toSorted()).toEqual(['en/cmd/file/file_new.md', 'en/cmd/index.md', 'en/index.md']);
+	});
+
+	test('hashes the bytes of the file', async () => {
+		writeHomes();
+
+		const { pages } = await collectPages(root);
+
+		expect(pages.find((entry) => entry.key === 'ja/index.md')?.hash).toBe(
+			createHash('sha256').update('ja home').digest('hex'),
+		);
+	});
+
+	test('leaves out the third-party licenses', async () => {
+		writeHomes();
+		write('en/about/thirdPartyLicenses.md');
+		write('ja/about/thirdPartyLicenses.md');
+
+		const { pages, excluded } = await collectPages(root);
+
+		expect(excluded).toBe(2);
+		expect(pages).toHaveLength(LANGS.length);
+	});
+
+	test('rejects a key that Cloudflare would refuse', async () => {
+		writeHomes();
+		write(`en/${'a'.repeat(60)}/${'b'.repeat(70)}.md`);
+
+		expect(await failureOf(collectPages(root))).toContain('longer than 128 characters');
+	});
+
+	test('rejects a build that lacks a language', async () => {
+		writeHomes();
+		rmSync(join(root, 'ko'), { recursive: true });
+
+		expect(await failureOf(collectPages(root))).toContain('No Markdown pages found');
+	});
+});
+
+describe('planSync', () => {
+	test('uploads every page to an empty index', () => {
+		const pages = [page('en/a.md'), page('en/b.md')];
+
+		expect(planSync(pages, [])).toMatchObject({ upload: pages, added: 2, remove: [], unchanged: 0 });
+	});
+
+	test('separates new, changed, unchanged, and removed pages', () => {
+		const added = page('en/new.md');
+		const changed = page('en/changed.md', 'after');
+		const removed = item('en/removed.md');
+
+		const plan = planSync(
+			[added, changed, page('en/same.md')],
+			[item('en/changed.md', 'before'), item('en/same.md'), removed],
+		);
+
+		expect(plan).toEqual({
+			upload: [added, changed],
+			added: 1,
+			remove: [removed],
+			unchanged: 1,
+			pending: [],
+			skipped: [],
+		});
+	});
+
+	test('uploads a page again when indexing it failed or its hash is missing', () => {
+		const failed = page('en/failed.md');
+		const unknown = page('en/unknown.md');
+
+		const plan = planSync([failed, unknown], [item(failed.key, 'same', 'error'), item(unknown.key, null)]);
+
+		expect(plan.upload).toEqual([failed, unknown]);
+	});
+
+	test('leaves a page alone while it is being indexed without a hash', () => {
+		const plan = planSync([page('en/a.md')], [item('en/a.md', null, 'queued')]);
+
+		expect(plan).toMatchObject({ upload: [], pending: ['en/a.md'], unchanged: 0 });
+	});
+
+	test('uploads a page that changed again while it was being indexed', () => {
+		const plan = planSync([page('en/a.md', 'after')], [item('en/a.md', 'before', 'running')]);
+
+		expect(plan.upload).toHaveLength(1);
+	});
+
+	test('reports a page that AI Search skipped without uploading it again', () => {
+		const plan = planSync([page('en/a.md')], [item('en/a.md', 'same', 'skipped')]);
+
+		expect(plan).toMatchObject({ upload: [], skipped: ['en/a.md'], unchanged: 1 });
+	});
+});
+
+describe('bulkProblem', () => {
+	test('accepts exactly half and refuses more', () => {
+		expect(bulkProblem({ uploads: 5, pages: 10, removals: 5, items: 10 })).toBeNull();
+		expect(bulkProblem({ uploads: 7100, pages: 12265, removals: 0, items: 12265 })).toBe(
+			'Refusing to upload 7100 of 12265 pages (limit 50%). Check the build, then rerun with --allow-bulk.',
+		);
+		expect(bulkProblem({ uploads: 0, pages: 10, removals: 6, items: 10 })).toStartWith('Refusing to delete 6 of 10');
+	});
+});
+
+describe('runSync', () => {
+	test('uploads only the changed page, with its hash', async () => {
+		const pages = unchangedPages(3);
+		const { client, calls } = createApi(itemsFor(pages));
+		pages[1].hash = 'after';
+
+		const result = await run(client, pages);
+
+		expect(result).toEqual({ uploaded: 1, deleted: 0, failed: [] });
+		const [upload] = changes(calls);
+		const file = fileOf(upload);
+		expect(file.name).toBe('en/page_1.md');
+		expect(file.type).toStartWith('text/markdown');
+		expect(await file.text()).toBe('# en/page_1.md\n');
+		expect(upload.body?.get('metadata')).toBe('{"content_hash":"after"}');
+	});
+
+	test('changes nothing when the index is up to date', async () => {
+		const pages = unchangedPages(120);
+		const { client, calls } = createApi(itemsFor(pages));
+
+		expect(await run(client, pages)).toEqual({ uploaded: 0, deleted: 0, failed: [] });
+		expect(changes(calls)).toEqual([]);
+	});
+
+	test('deletes a removed page, after the uploads', async () => {
+		const pages = unchangedPages(3);
+		const { client, calls } = createApi([...itemsFor(pages), item('en/gone.md')]);
+		pages[0].hash = 'after';
+
+		await run(client, pages);
+
+		expect(changes(calls).map((call) => call.method)).toEqual(['POST', 'DELETE']);
+		expect(deletedPaths(calls)[0]).toEndWith('/items/id-en/gone.md');
+	});
+
+	test('stops without changes when the list of indexed pages is incomplete', async () => {
+		const pages = unchangedPages(3);
+		const { client, calls } = createApi([], (call) => {
+			if (call.url.searchParams.has('page')) {
+				return Response.json({ result: [], result_info: { total_count: 3 } });
+			}
+			return null;
+		});
+
+		expect(await failureOf(run(client, pages, { allowBulk: true }))).toContain('incomplete 3 times');
+		expect(changes(calls)).toEqual([]);
+	});
+
+	test('refuses a bulk upload unless it is allowed', async () => {
+		const pages = unchangedPages(4);
+		const { client, calls } = createApi([]);
+
+		expect(await failureOf(run(client, pages))).toContain('Refusing to upload 4 of 4 pages');
+		expect(changes(calls)).toEqual([]);
+
+		expect(await run(client, pages, { allowBulk: true })).toMatchObject({ uploaded: 4 });
+	});
+
+	test('caps the uploads and deletes nothing with a limit', async () => {
+		const pages = unchangedPages(4);
+		const { client, calls } = createApi([item('en/gone.md')]);
+
+		expect(await run(client, pages, { limit: 2 })).toEqual({ uploaded: 2, deleted: 0, failed: [] });
+		expect(changes(calls)).toHaveLength(2);
+	});
+
+	test('changes nothing in a dry run', async () => {
+		const pages = unchangedPages(2);
+		const { client, calls } = createApi([item('en/gone.md')]);
+		const log: string[] = [];
+
+		await run(client, pages, { dryRun: true }, log);
+
+		expect(changes(calls)).toEqual([]);
+		expect(log).toContain('  en/page_0.md');
+		expect(log).toContain('  en/gone.md');
+		expect(log.at(-1)).toStartWith('A real run would stop: Refusing to upload 2 of 2 pages');
+	});
+
+	test('waits for earlier uploads to be indexed before comparing', async () => {
+		const pages = unchangedPages(1);
+		const items = [item(pages[0].key, null, 'queued')];
+		let checks = 0;
+		const { client, calls } = createApi(items, (call) => {
+			if (call.url.searchParams.get('status') === 'queued') {
+				checks++;
+				if (checks === 3) {
+					items[0] = item(pages[0].key);
+				}
+			}
+			return null;
+		});
+
+		expect(await run(client, pages)).toEqual({ uploaded: 0, deleted: 0, failed: [] });
+		expect(checks).toBe(3);
+		expect(changes(calls)).toEqual([]);
+	});
+});
+
+describe('failed requests', () => {
+	test('retries after the delay Cloudflare names', async () => {
+		let refused = false;
+		const { client, calls, sleeps } = createApi([], (call) => {
+			if (call.method === 'POST' && !refused) {
+				refused = true;
+				return errorResponse(429, 7095, { 'Retry-After': '7' });
+			}
+			return null;
+		});
+
+		await client.upload(page('en/a.md'));
+
+		expect(uploadedKeys(calls)).toEqual(['en/a.md', 'en/a.md']);
+		expect(sleeps).toContain(7000);
+	});
+
+	test('reports a page that keeps failing, and uploads the others', async () => {
+		const pages = unchangedPages(3);
+		const { client, calls } = createApi([], (call) => {
+			if (call.method === 'POST' && uploadedKeys([call])[0] === 'en/page_1.md') {
+				return errorResponse(500, 7001);
+			}
+			return null;
+		});
+
+		const result = await run(client, pages, { allowBulk: true });
+
+		expect(result.uploaded).toBe(2);
+		expect(result.failed).toEqual(['en/page_1.md: Cloudflare answered 500: failed (7001)']);
+		expect(uploadedKeys(calls).filter((key) => key === 'en/page_1.md')).toHaveLength(5);
+	});
+
+	test('stops at once when a quota is used up', async () => {
+		const pages = unchangedPages(40);
+		const { client, calls } = createApi([], (call) => {
+			if (call.method === 'POST') {
+				return errorResponse(429, 7116);
+			}
+			return null;
+		});
+
+		expect(await failureOf(run(client, pages, { allowBulk: true }))).toContain('quota is used up');
+		expect(changes(calls).length).toBeLessThanOrEqual(4);
+	});
+
+	test('names the token when Cloudflare refuses it', async () => {
+		const { client } = createApi([], () => errorResponse(403, 10000));
+
+		expect(await failureOf(client.listItems())).toContain('Check the permissions of AI_SEARCH_API_TOKEN');
+	});
+
+	test('replaces an item when its key is refused as a duplicate', async () => {
+		let refused = false;
+		const { client, calls } = createApi([item('en/a.md')], (call) => {
+			if (call.method === 'POST' && !refused) {
+				refused = true;
+				return errorResponse(409, 7042);
+			}
+			return null;
+		});
+
+		await client.upload(page('en/a.md', 'after'));
+
+		expect(changes(calls).map((call) => call.method)).toEqual(['POST', 'DELETE', 'POST']);
+		expect(deletedPaths(calls)[0]).toEndWith('/items/id-en/a.md');
+	});
+
+	test('stops when Cloudflare stores a page under another key', async () => {
+		const { client } = createApi([], (call) => {
+			if (call.method === 'POST') {
+				return Response.json({ result: { id: 'new', key: 'a.md', status: 'queued', metadata: null } });
+			}
+			return null;
+		});
+
+		expect(await failureOf(client.upload(page('en/a.md')))).toContain('under another key: a.md');
+	});
+
+	test('treats a page that is already gone as deleted', async () => {
+		const { client, calls } = createApi([], () => errorResponse(404, 7003));
+
+		await client.delete('gone');
+
+		expect(calls).toHaveLength(1);
+	});
+});
