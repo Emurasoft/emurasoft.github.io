@@ -2,11 +2,11 @@
 
 ## Deploy workflow
 
-The help site is deployed to Cloudflare Workers as static assets by `.github/workflows/deploy-workers.yml`. One Bun job installs dependencies, writes `version` from the pushed tag, runs `bun run build` into `dist/web`, runs `bun run check:output` and `bun run check:served-urls`, and then runs `wrangler deploy` using `wrangler.jsonc`.
+The help site is deployed to Cloudflare Workers as static assets by `.github/workflows/deploy-workers.yml`. One Bun job installs dependencies, writes `version` from the pushed tag, runs `bun run build` into `dist/web`, runs `bun run check:output` and `bun run check:served-urls`, runs `wrangler deploy` using `wrangler.jsonc`, and then uploads the changed pages to AI Search with `bun run sync:search` (see [AI Search index](#ai-search-index)).
 
 `check:served-urls` fails the deploy if a page or a sitemap still points at a `.html` URL, which would only reach the visitor through an extensionless redirect.
 
-The deploy requires the repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts: Edit, Workers Routes: Edit, and Account Settings: Read) and `CLOUDFLARE_ACCOUNT_ID`.
+The deploy requires the repository secrets `CLOUDFLARE_API_TOKEN` (Workers Scripts: Edit, Workers Routes: Edit, and Account Settings: Read), `CLOUDFLARE_ACCOUNT_ID`, and `CLOUDFLARE_AI_SEARCH_API_TOKEN` (AI Search: Edit and AI Search: Run). The AI Search token is separate so that the sync step cannot change the Worker.
 
 The workflow runs only when a tag is pushed; pushes to `main` do not deploy, and the workflow has no `workflow_dispatch` trigger. Push a release tag when the site should be deployed, and the `version` written into the About page is the tag name. The `0.0.0` tag is skipped.
 
@@ -27,6 +27,24 @@ An HTML page response carries a strong `ETag` derived from the page body, and a 
 ## Local Help archives and PDFs
 
 `create-artifacts.yml` builds the local Help ZIP archives with Bun from the Astro output and attaches them to the GitHub release on a tag push; a branch push only uploads `archive.zip` as an Actions artifact. Run `bun run build`, then `bun run local-help`, to reproduce the archives locally. The command rewrites `dist/web` into the self-contained tree `dist/local-help/Help/<lang>/` and writes `archive.zip` plus one ZIP per language beside it; it never modifies `dist/web`. The offline pages drop the page contents sidebar and keep the left navigation, along with the right gutter that centers the article. `bun run test:local-help` checks the tree over `file://` with Playwright. PDFs are built by `build-pdf.yml`, which requires Python and WeasyPrint; on a tag push it attaches `emeditor-en.pdf`, `emeditor-ja.pdf`, `emeditor-zh-cn.pdf`, `emeditor-zh-tw.pdf`, and the legacy English `emeditor.pdf` to the GitHub release, so `https://github.com/Emurasoft/emurasoft.github.io/releases/latest/download/emeditor-en.pdf` resolves to the newest release.
+
+## AI Search index
+
+The `search` tool of the help MCP server queries the Cloudflare AI Search instance `emeditor-help-search`. The instance uses built-in storage: it has no website source, so nothing crawls the sitemaps, and it holds only the files we upload. AI Search indexes and bills for every file it receives, including one it already holds, so only changed pages may be uploaded.
+
+`bun run sync:search` compares the Markdown copies in `dist/web` with the index. Each upload stores two metadata fields. `title` is the page's level-one heading, which the MCP server ranks by and shows in the results. `content_hash` is the SHA-256 hash of the title and the page, and a later run uploads the pages whose hash differs, deletes the items whose page is gone, and leaves the rest alone. The index is the only record of what it holds, so a run that fails or is cancelled is completed by the next one. A failure turns the workflow red but does not undo the deploy. The third-party license pages are left out. An item's key is the page's path, with a section page written as `en/cmd/index.md`, because the MCP server turns the key back into the page URL.
+
+The instance must declare both `title` and `content_hash` as custom metadata of type text. A change to these fields, the keyword tokenizer, or the search method makes AI Search index every page again.
+
+To run it locally, set `CLOUDFLARE_AI_SEARCH_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` and build the tag that is deployed, so the index matches the live site.
+
+| Option | Effect |
+| --- | --- |
+| `--dry-run` | Print what would be uploaded and deleted, and change nothing. |
+| `--allow-bulk` | Allow a run that uploads more than half of the built pages, or deletes more than half of the indexed ones. Without it such a run stops before changing anything. Use it by hand to fill an empty index, or after a change to the hash or the title that affects most pages, never in the workflow. |
+| `--limit <pages>` | Upload at most this many pages, and delete nothing. |
+
+Do not change the instance's embedding model, chunk settings, or metadata schema, and do not add a data source to it, unless indexing every page again is intended. Do not pause the instance either: a paused instance refuses uploads, and the sync step fails.
 
 ## Domains and related services
 
