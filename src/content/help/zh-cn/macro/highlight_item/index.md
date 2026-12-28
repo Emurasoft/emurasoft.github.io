@@ -1,5 +1,7 @@
 # HighlightItem 对象
 
+此对象是一个要高亮显示的单词。要获取此对象，请使用 [`HighlightList` 集合](../highlight_list/index)。
+
 ## 属性
 
 | 属性 | 说明 |

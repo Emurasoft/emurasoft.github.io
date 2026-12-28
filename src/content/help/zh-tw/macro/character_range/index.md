@@ -1,5 +1,7 @@
 # CharacterRange 物件
 
+此物件是模糊搜尋選項中的一個字元範圍或一個字串。若要取得此物件，請使用 [`CharacterRanges` 集合](../character_ranges/index)。
+
 ## 屬性
 
 | 屬性 | 說明 |

@@ -1,5 +1,7 @@
 # Filter 개체
 
+이 개체는 필터의 조건 중 하나입니다. 이 개체를 가져오려면 [`Filters` 컬렉션](../filters/index)을 사용합니다. [줄 필터링 (튜토리얼)](../tutorial/tutorial_filter)도 참조하십시오.
+
 ## 속성
 
 | 속성 | 설명 |

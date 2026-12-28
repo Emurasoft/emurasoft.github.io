@@ -91,6 +91,23 @@ option: 以下のテーブルから並べ替えオプションを選択します
 
 並べ替えで使用するロケールを指定します。これが空の場合、カスタマイズ ダイアログ ボックスで指定されているロケールを使用します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、大文字と小文字を区別しないで、すべての行を昇順に並べ替えます。
+
+```javascript
+document.Sort( "A+", eeSortIgnoreCase );
+```
+
+次の例では、CSV 文書を 3 列目の数値の降順に並べ替えます。最初の行は一番上に残ります。
+
+```javascript
+document.HeadingLines = 1;
+document.Sort( "3>N-", 0 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 16.4 以上で利用できます。

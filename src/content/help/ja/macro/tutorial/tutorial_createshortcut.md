@@ -41,4 +41,4 @@ End If
 
 ## 参考
 
-[Microsoft MSDN Library: CreateShortcut Method](https://docs.microsoft.com/en-us/previous-versions//xsy6k3ys(v=vs.85))
+[Microsoft Learn: CreateShortcut Method](https://learn.microsoft.com/en-us/previous-versions/xsy6k3ys(v=vs.85))

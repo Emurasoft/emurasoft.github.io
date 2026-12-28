@@ -25,7 +25,7 @@ nResults = document.ValidateCsv( nFlags )
 | eeValidateAdjustColumns | セパレーター位置を調節します。 |
 | eeValidateAdjustEnlargeOnly | eeValidateAdjustColumns と組み合わせて指定することにより、列の幅を狭くすることはできませんが広くすることはできます。 |
 | eeValidateAdjustVisibleOnly | eeValidateAdjustColumns と組み合わせて指定することにより、表示されている行のみのセパレーター位置を調節します。 |
-| eeValidateDetectNL | 改行コードを検出し2重引用符の内側で見つけた場合はセルの中に埋め込みます。このフラグは、定義されたCSVフォーマットが \[2重引用符の内の改行コードを許可\] オプションが有効な場合にのみ意味があります。 |
+| eeValidateDetectNL | 改行コードを検出し2重引用符の内側で見つけた場合はセルの中に埋め込みます。このフラグは、定義された [CSV フォーマット](../../dlg/customize/csv/index) で \[2重引用符の内の改行コードを許可\] オプションが有効な場合にのみ意味があります。 |
 | eeValidateDontClearOutput | 使用されません。 |
 | eeValidateQuiet | アウトプット バーに情報やエラーを表示しません。 |
 | eeValidateQuietIfNoError | エラーが無い場合、アウトプット バーに情報を表示しません。 |

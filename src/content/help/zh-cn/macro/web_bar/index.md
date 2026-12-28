@@ -1,5 +1,7 @@
 # WebBar 对象
 
+此对象是 EmEditor 的网页浏览器。要使用此对象，请写 `WebBar`。V8 宏还可以使用 `onLoad` 函数和 `web` 对象读取网页的内容。请参阅[读取网页 (教程)](../tutorial/tutorial_webpage)。
+
 ## 属性
 
 | 属性 | 说明 |

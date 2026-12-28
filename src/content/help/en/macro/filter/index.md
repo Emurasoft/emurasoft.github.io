@@ -1,5 +1,7 @@
 # Filter Object
 
+This object is one of the conditions of a filter. To get it, use the [`Filters` collection](../filters/index). See also [Filter Lines (Tutorial)](../tutorial/tutorial_filter).
+
 ## Properties
 
 | Property | Description |

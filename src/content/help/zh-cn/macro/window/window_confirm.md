@@ -32,6 +32,19 @@ bAnswer = confirm( strQuestion[, strMessage2] )
 
 该对话框中有一个 **停止宏** 复选框。如果用户勾选它，宏将停止。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在清空文档之前进行确认。
+
+```javascript
+if( confirm( "Delete all the text?" ) ) {
+	document.selection.SelectAll();
+	document.selection.Delete();
+}
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。`strMessage2` 参数是在版本 20.2 中添加的。

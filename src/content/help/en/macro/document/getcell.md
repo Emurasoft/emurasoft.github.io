@@ -34,6 +34,17 @@ Specifies one of the following values. If omitted, eeCellIncludeNone is specifie
 | eeCellIncludeQuotes | The returned text includes the surrounding double-quotes, if any, but no delimiters. |
 | eeCellIncludeQuotesAndDelimiter | The returned text includes the surrounding double-quotes and the delimiter, if any. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the cell of line 2 and column 1.
+
+```javascript
+str = document.GetCell( 2, 1, eeCellIncludeNone );
+alert( str );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 14.7 or later.

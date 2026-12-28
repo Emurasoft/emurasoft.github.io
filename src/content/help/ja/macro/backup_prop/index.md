@@ -1,5 +1,7 @@
 # BackupProp オブジェクト
 
+このオブジェクトには、構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の設定が含まれています。取得するには、[`Config` オブジェクト](../config/index)の [`Backup`](../config/backup) プロパティを使用します。設定を変更した後は、[`Save` メソッド](../config/save)を呼び出してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |

@@ -14,6 +14,18 @@ b = document.Untitled;
 b = document.Untitled
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서가 아직 파일로 저장되지 않았으면 메시지를 표시합니다.
+
+```javascript
+if( document.Untitled ) {
+	alert( "This document is not a file yet." );
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 16.0 이상에서 지원됩니다.

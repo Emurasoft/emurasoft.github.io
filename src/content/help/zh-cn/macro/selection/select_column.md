@@ -36,6 +36,16 @@ document.selection.SelectColumn iColumn [, iColumn2 [, nFlags ] ]
 
 此方法不返回值。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例选择 CSV 文档的第 1 列和第 2 列。
+
+```javascript
+document.selection.SelectColumn( 1, 2 );
+```
+
 ## 版本
 
 支持 EmEditor Professional 21.0 或之后的版本。

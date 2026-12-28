@@ -89,6 +89,23 @@ option: 从下表中选择一个排序选项：
 
 指定排序的区域设置信息，例如："en-US"。如果该值为空，将使用在自定义对话框中“排序”选项卡上指定的区域设置。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例按升序对所有行进行排序，并忽略大小写。
+
+```javascript
+document.Sort( "A+", eeSortIgnoreCase );
+```
+
+下面的示例按第 3 列中的数字以降序对 CSV 文档进行排序。第一行始终位于顶部。
+
+```javascript
+document.HeadingLines = 1;
+document.Sort( "3>N-", 0 );
+```
+
 ## 版本
 
 支持 EmEditor Professional 16.4 或之后的版本。

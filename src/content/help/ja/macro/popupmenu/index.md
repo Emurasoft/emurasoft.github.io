@@ -1,5 +1,7 @@
 # PopupMenu オブジェクト
 
+このオブジェクトは、マクロが表示するメニューを表します。作成するには、[`CreatePopupMenu` メソッド](../window/createpopupmenu)を使用します。[ユーザーに入力を求める (チュートリアル)](../tutorial/tutorial_input)も参照してください。
+
 ## メソッド
 
 | メソッド | 説明 |

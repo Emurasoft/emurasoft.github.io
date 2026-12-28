@@ -1,5 +1,7 @@
 # ScrollProp オブジェクト
 
+このオブジェクトには、構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の設定が含まれています。取得するには、[`Config` オブジェクト](../config/index)の [`Scroll`](../config/scroll) プロパティを使用します。設定を変更した後は、[`Save` メソッド](../config/save)を呼び出してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |

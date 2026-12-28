@@ -1,5 +1,7 @@
 # NoWrapItem 物件
 
+此物件是一個 EmEditor 不會在行尾拆開的單字。若要取得此物件，請使用 [`NoWrapList` 集合](../no_wrap_list/index)。
+
 ## 屬性
 
 | 屬性 | 說明 |

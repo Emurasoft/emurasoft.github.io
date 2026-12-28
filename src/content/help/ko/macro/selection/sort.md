@@ -83,6 +83,17 @@ R과 V에는 (+/-)가 영향을 주지 않으므로 생략합니다.
 
 정렬에 사용할 로캘을 지정합니다(예: "en-US"). 비어 있거나 생략하면 사용자 지정 대화 상자의 "정렬" 탭에서 지정한 로캘이 사용됩니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 선택 영역에 있는 쉼표로 구분된 문자열을 정렬하고 중복된 문자열을 제거합니다.
+
+```javascript
+document.selection.SelectAll();
+document.selection.Sort( ",", "A+", eeRemoveDuplicates );
+```
+
 ## 버전
 
 EmEditor Professional 버전 22.1 이상에서 지원됩니다.

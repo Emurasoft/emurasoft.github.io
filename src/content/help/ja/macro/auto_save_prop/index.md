@@ -1,5 +1,7 @@
 # AutoSaveProp オブジェクト
 
+このオブジェクトには、構成のプロパティの [\[自動保存\] ページ](../../dlg/properties/autosave/index) の設定が含まれています。取得するには、[`Config` オブジェクト](../config/index)の [`AutoSave`](../config/auto_save) プロパティを使用します。設定を変更した後は、[`Save` メソッド](../config/save)を呼び出してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |

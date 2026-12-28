@@ -16,6 +16,16 @@ strName = document.ConfigName
 document.ConfigName = strName
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將組態變更為 JavaScript。
+
+```javascript
+document.ConfigName = "JavaScript";
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

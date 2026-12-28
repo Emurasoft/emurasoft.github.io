@@ -14,6 +14,17 @@ str = document.Text;
 str = document.Text
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書の単語数を表示します。
+
+```javascript
+words = document.Text.match( /\S+/g );
+alert( words ? words.length : 0 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 26.3 以上で利用できます。

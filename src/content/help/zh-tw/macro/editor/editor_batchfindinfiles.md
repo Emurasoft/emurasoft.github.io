@@ -80,6 +80,19 @@ nFound = editor.BatchFindInFiles( filters, strPath, nFlags[, nEncoding[, strFile
 
 返回值是在所有搜尋的檔案中包含符合字串的行數。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會在資料夾的文字檔案中搜尋「apple」和「banana」，並在輸出列中顯示結果。
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple", 0 );
+fs.AddFind( "banana", 0 );
+n = editor.BatchFindInFiles( fs, "C:\\Test\\*.txt", eeFindRecursive | eeFindOutput );
+```
+
 ## 版本
 
 支援 EmEditor Professional 20.0 或之後的版本。

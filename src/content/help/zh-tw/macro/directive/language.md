@@ -62,11 +62,7 @@ document.write "Hello!"
 
 ## 備註
 
-如果 JavaScript 和 VBScript 之外的指令碼語言被使用，巨集的常數則 (以 "ee" 開始) 不會被定義。要使用這些常數，您必須把這些常數指定為整數值。您能檢查這些值，例如，用 JavaScript 執行下面的一行:
-
-```javascript
-alert( eeEncodingSystemDefault );
-```
+如果 JavaScript 和 VBScript 之外的指令碼語言被使用，巨集的常數則 (以 "ee" 開始) 不會被定義。要使用這些常數，您必須把這些常數指定為整數值。常數的值列在[常數的值 (常數)](../const/const_values)中。
 
 這些常數值可能以後會被更改。
 

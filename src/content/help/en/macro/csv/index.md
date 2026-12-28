@@ -1,5 +1,7 @@
 # Csv Object
 
+This object has the settings of a CSV format. To get the format of the current document, use `document.Csv`. To get another one, use the [`CsvList` collection](../csv_list/index). See also [Work with CSV (Tutorial)](../tutorial/tutorial_csv).
+
 ## Properties
 
 | Property | Description |
@@ -22,6 +24,17 @@
 ## Remarks
 
 Changes made to the properties of a `Csv` object are saved only when its collection is assigned to the [`CsvList` property](../editor/csv_list) of the Editor object, for example `editor.CsvList = csvs;`.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the settings of the CSV format of the current document.
+
+```javascript
+mycsv = document.Csv;
+alert( mycsv.Name + "\r\n" + mycsv.Delimiter + "\r\n" + mycsv.Heading );
+```
 
 ## Version
 

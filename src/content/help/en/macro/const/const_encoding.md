@@ -2,7 +2,7 @@
 
 |     |     |
 | --- | --- |
-| eeEncodingSystemDefault (65536) | [System Default Encoding](../../glossary/index) |
+| eeEncodingSystemDefault (65536) | [System Default Encoding](../../glossary/systemdefaultencoding) |
 | eeEncodingUnicode (65537) | Unicode (UTF-16LE) |
 | eeEncodingUnicodeBigendian (65538) | Unicode (UTF-16BE) |
 | eeEncodingUTF8 (65001) | Unicode (UTF-8) |

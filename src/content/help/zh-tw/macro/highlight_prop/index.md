@@ -1,5 +1,7 @@
 # HighlightProp 物件
 
+此物件包含 **組態屬性** 中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index)和[**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 的設定。若要取得此物件，請使用 [`Config` 物件](../config/index)的 [`Highlight`](../config/highlight) 屬性。變更設定之後，請呼叫 [`Save` 方法](../config/save)。
+
 ## 屬性
 
 | 屬性 | 說明 |

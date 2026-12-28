@@ -80,6 +80,35 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 返回值是與指定字串符合的行數。如果指定的字串為空，並且未指定 eeExFindBookmarkedOnly、eeExFindUnbookmarkedOnly 和 eeExFindMatchNL 中的任何一個，則返回值為 -1。如果指定了 eeFindContinue，則返回值為 0。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例只顯示包含「apple」或「cherry」的行。
+
+```javascript
+document.Filter( "apple|cherry", 0, eeFindReplaceRegExp );
+```
+
+以下範例只顯示 CSV 文件中第 2 欄為「Rome」的行。
+
+```javascript
+document.Filter( "Rome", 2, eeFindWholeString );
+```
+
+以下範例會隱藏包含「apple」的行，並顯示符合的行數。
+
+```javascript
+nCount = document.Filter( "apple", 0, eeFindNegative );
+alert( nCount + " lines" );
+```
+
+以下範例會移除篩選。
+
+```javascript
+document.Filter( "", 0, 0 );
+```
+
 ## 版本
 
 支援 EmEditor Professional 14.7 或之後的版本。

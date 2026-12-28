@@ -1,5 +1,7 @@
 # Window 개체
 
+이 개체는 EmEditor의 창입니다. 속성과 메서드는 `alert( "Hello!" )` 또는 `status = "Done!"`처럼 개체 이름 없이 쓸 수 있습니다.
+
 ## 속성
 
 | 속성 | 설명 |

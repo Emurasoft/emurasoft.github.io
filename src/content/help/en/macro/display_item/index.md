@@ -1,5 +1,7 @@
 # DisplayItem Object
 
+This object has the colors and the style of one item, such as the selected text. To get it, use the [`DisplayList` collection](../display_list/index).
+
 ## Properties
 
 | Property | Description |

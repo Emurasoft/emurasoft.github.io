@@ -83,6 +83,19 @@ EmEditor stops searching files when the number of matches reaches this number. I
 
 The return value is the total number of lines containing matched strings in all the searched files.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example searches for "apple" and "banana" in the text files of a folder, and shows the results in the Output Bar.
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple", 0 );
+fs.AddFind( "banana", 0 );
+n = editor.BatchFindInFiles( fs, "C:\\Test\\*.txt", eeFindRecursive | eeFindOutput );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 20.0 or later.

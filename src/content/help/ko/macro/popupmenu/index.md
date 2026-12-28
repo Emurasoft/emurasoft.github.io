@@ -1,5 +1,7 @@
 # PopupMenu 개체
 
+이 개체는 매크로가 표시하는 메뉴입니다. 이 개체를 만들려면 [`CreatePopupMenu` 메서드](../window/createpopupmenu)를 사용합니다. [입력 요청 (튜토리얼)](../tutorial/tutorial_input)도 참조하십시오.
+
 ## 메서드
 
 | 메서드 | 설명 |

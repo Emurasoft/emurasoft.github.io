@@ -20,6 +20,16 @@ document.Save [ strName ]
 
 可选项。指定要保存的文件的完整路径名称。如果被省略，会显示 **另存为** 对话框。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例将文档保存为指定的文件。
+
+```javascript
+document.Save( "C:\\Test\\file.txt" );
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

@@ -1,5 +1,7 @@
 # CharacterRange 对象
 
+此对象是模糊匹配选项中的一个字符范围或一个字符串。要获取此对象，请使用 [`CharacterRanges` 集合](../character_ranges/index)。
+
 ## 属性
 
 | 属性 | 说明 |

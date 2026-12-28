@@ -27,6 +27,18 @@ nNewlineCode = document.NewlineCode
 | eeLfOnly | LF only |
 | eeNewlineMixed | Mixed |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書に異なる種類の改行コードが含まれている場合にメッセージを表示します。
+
+```javascript
+if( document.NewlineCode == eeNewlineMixed ) {
+	alert( "Different newline characters" );
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 17.6 以上で利用できます。

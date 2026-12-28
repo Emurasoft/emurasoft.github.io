@@ -80,6 +80,35 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 반환 값은 지정한 문자열과 일치하는 줄의 수입니다. 지정한 문자열이 빈 문자열이고 eeExFindBookmarkedOnly, eeExFindUnbookmarkedOnly, eeExFindMatchNL 중 어느 것도 지정하지 않으면 반환 값은 -1입니다. eeFindContinue를 지정하면 반환 값은 0입니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 "apple" 또는 "cherry"가 포함된 줄만 표시합니다.
+
+```javascript
+document.Filter( "apple|cherry", 0, eeFindReplaceRegExp );
+```
+
+다음 예시는 CSV 문서에서 열 2가 "Rome"인 줄만 표시합니다.
+
+```javascript
+document.Filter( "Rome", 2, eeFindWholeString );
+```
+
+다음 예시는 "apple"이 포함된 줄을 숨기고 일치하는 줄의 수를 표시합니다.
+
+```javascript
+nCount = document.Filter( "apple", 0, eeFindNegative );
+alert( nCount + " lines" );
+```
+
+다음 예시는 필터를 제거합니다.
+
+```javascript
+document.Filter( "", 0, 0 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 14.7 이상에서 지원됩니다.

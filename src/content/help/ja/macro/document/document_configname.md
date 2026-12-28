@@ -16,6 +16,16 @@ strName = document.ConfigName
 document.ConfigName = strName
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、構成を JavaScript に変更します。
+
+```javascript
+document.ConfigName = "JavaScript";
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

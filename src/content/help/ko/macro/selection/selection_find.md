@@ -71,6 +71,25 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 
 검색한 문자열을 찾으면 1을, 찾지 못하면 0을 반환합니다. 단, eeFindCount, eeFindBookmark, eeFindSelectAll, eeFindExtract 플래그를 지정한 경우 반환 값은 문서에서 일치하는 문자열의 출현 횟수입니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 다음 숫자를 선택합니다.
+
+```javascript
+if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp ) ) {
+	alert( "Not found" );
+}
+```
+
+다음 예시는 문서에 "apple"이 몇 번 나타나는지 표시합니다.
+
+```javascript
+n = document.selection.Find( "apple", eeFindCount | eeFindReplaceCase );
+alert( n );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

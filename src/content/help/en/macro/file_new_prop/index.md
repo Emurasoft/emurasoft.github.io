@@ -1,5 +1,7 @@
 # FileNewProp Object
 
+This object has the settings of the [**New File Details** dialog box](../../dlg/properties/file/new_details/index) of **Configuration Properties**. To get it, use the [`FileNew`](../config/file_new) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

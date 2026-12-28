@@ -35,6 +35,16 @@ document.selection.InsertFromFile strFileName, nEncoding, nFlags
 | eeOpenDetectCharset | HTML/XML の Charset を検出します。 |
 | eeOpenDetectAll | すべて自動検出します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソル位置にファイルの内容を挿入します。
+
+```javascript
+document.selection.InsertFromFile( "C:\\Test\\file.txt", eeEncodingUTF8, 0 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

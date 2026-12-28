@@ -4,6 +4,8 @@
 
 이 참조는 Windows용 EmEditor의 매크로에 대해 설명합니다. Mac용 EmEditor도 같은 JavaScript 매크로를 실행합니다. 차이점은 [Mac에서의 매크로](../howto/mac/mac_macros)를 참조하십시오.
 
+매크로를 작성하려면 EmEditor Professional이 필요합니다. [EmEditor Free](../howto/free/index)에서는 매크로를 기록하고 실행할 수만 있습니다.
+
 ```{toctree}
 :maxdepth: 1
 features/index

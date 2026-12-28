@@ -14,6 +14,17 @@ str = document.Text;
 str = document.Text
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the number of words in the document.
+
+```javascript
+words = document.Text.match( /\S+/g );
+alert( words ? words.length : 0 );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 26.3 or later.

@@ -14,6 +14,16 @@ clip = clipboardData;
 Set clip = clipboardData
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書のパスをクリップボードにコピーします。
+
+```javascript
+clipboardData.setData( "text", document.FullName );
+```
+
 ## バージョン
 
 EmEditor Professional Version 5.00 以上で利用できます。

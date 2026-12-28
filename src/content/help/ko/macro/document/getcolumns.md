@@ -14,6 +14,21 @@ n = document.GetColumns();
 n = document.GetColumns()
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 줄 2의 모든 셀을 표시합니다.
+
+```javascript
+str = "";
+nColumns = document.GetColumns();
+for( i = 1; i <= nColumns; i++ ) {
+	str += document.GetCell( 2, i, eeCellIncludeNone ) + "\r\n";
+}
+alert( str );
+```
+
 ## 버전
 
 EmEditor Professional 버전 14.7 이상에서 지원됩니다.

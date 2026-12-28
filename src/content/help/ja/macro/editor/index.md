@@ -1,5 +1,7 @@
 # Editor オブジェクト
 
+このオブジェクトは、EmEditor 本体を表します。ファイルを開いたり、ファイルから検索したり、コマンドを実行したりできます。使用するには、`editor` と書きます。
+
 ## プロパティ
 
 | プロパティ | 説明 |
@@ -49,7 +51,7 @@
 
 ## バージョン
 
-EmEditor Professional Version 8.00 以上で利用できます。
+EmEditor Professional Version 4.00 以上で利用できます。
 
 ```{toctree}
 :hidden:

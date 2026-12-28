@@ -1,5 +1,7 @@
 # Config オブジェクト
 
+このオブジェクトには、構成のすべての設定が含まれています。現在の文書の構成を取得するには、`document.Config` を使用します。ほかの構成を取得するには、[`Configs` コレクション](../configs/index)を使用します。[設定を取得、変更する (チュートリアル)](../tutorial/tutorial_settings)も参照してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |
@@ -32,6 +34,17 @@
 | [`Load`](load) | 構成をロードします。 |
 | [`Reset`](reset) | 現在の構成をリセットします。 |
 | [`Save`](save) | 現在の構成を保存します。 |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成の名前とタブのサイズを表示します。
+
+```javascript
+cfg = document.Config;
+alert( cfg.Name + ": " + cfg.Indent.TabColumns );
+```
 
 ## バージョン
 

@@ -32,6 +32,19 @@ bAnswer = confirm( strQuestion[, strMessage2] )
 
 ダイアログ ボックスには \[マクロの停止\] チェック ボックスがあります。ユーザーがこれをチェックすると、マクロは停止します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書の内容を消去する前に確認します。
+
+```javascript
+if( confirm( "Delete all the text?" ) ) {
+	document.selection.SelectAll();
+	document.selection.Delete();
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。`strMessage2` パラメーターは Version 20.2 で追加されました。

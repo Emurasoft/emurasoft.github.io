@@ -1,5 +1,7 @@
 # NoWrapItem 对象
 
+此对象是一个不换行单词，即 EmEditor 不会在行末断开的单词。要获取此对象，请使用 [`NoWrapList` 集合](../no_wrap_list/index)。
+
 ## 属性
 
 | 属性 | 说明 |

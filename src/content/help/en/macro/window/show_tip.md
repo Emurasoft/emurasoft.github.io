@@ -31,6 +31,16 @@ Specifies one of the following values.
 | eeShowTipCurrentMouse | Displays the tooltip at the mouse pointer position. |
 | eeShowTipHide | Hides the tooltip if already displayed. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the number of characters in the selection as a tooltip at the cursor.
+
+```javascript
+ShowTip( document.selection.Text.length + " characters", eeShowTipCurrentCaret );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 16.9 or later.

@@ -1,5 +1,7 @@
 # OutputBar Object
 
+This object is the Output Bar, in which a macro can show its results. To use it, write `OutputBar`. See also [Show Results (Tutorial)](../tutorial/tutorial_output).
+
 ## Properties
 
 | Property | Description |

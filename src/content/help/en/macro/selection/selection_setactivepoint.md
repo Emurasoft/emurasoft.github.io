@@ -48,6 +48,23 @@ specified location.
 Optional. Specifies the one-based index of the selection. If 0 is specified
 or omitted, the normal selection is specified. If 1 or larger is specified, the `nFlags` parameter must be eePosLogical.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example moves the cursor to the beginning of line 3.
+
+```javascript
+document.selection.SetActivePoint( eePosLogical, 1, 3 );
+```
+
+The following example selects from the beginning of line 2 to the beginning of line 4.
+
+```javascript
+document.selection.SetActivePoint( eePosLogical, 1, 2 );
+document.selection.SetActivePoint( eePosLogical, 1, 4, true );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

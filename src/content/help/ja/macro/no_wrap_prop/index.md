@@ -1,5 +1,7 @@
 # NoWrapProp オブジェクト
 
+このオブジェクトには、構成のプロパティの [\[分割禁止単語\] ページ](../../dlg/properties/no_wrap/index) の設定が含まれています。取得するには、[`Config` オブジェクト](../config/index)の [`NoWrap`](../config/no_wrap) プロパティを使用します。設定を変更した後は、[`Save` メソッド](../config/save)を呼び出してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |

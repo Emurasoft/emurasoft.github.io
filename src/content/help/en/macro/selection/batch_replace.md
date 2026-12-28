@@ -55,6 +55,19 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 
 Returns the number of matched strings that were replaced or extracted, or 0 if none was found.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example replaces "apple" with "banana", and "banana" with "apple". With eeExFindMulti, a replaced string is not replaced again.
+
+```javascript
+fs = editor.filters;
+fs.AddReplace( "apple", "banana", 0 );
+fs.AddReplace( "banana", "apple", 0 );
+n = document.selection.BatchReplace( fs, eeReplaceAll, eeExFindMulti );
+```
+
 ## Version
 
 Supported in EmEditor Professional Version 19.9 or later.

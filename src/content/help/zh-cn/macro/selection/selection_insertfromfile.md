@@ -33,6 +33,16 @@ document.selection.InsertFromFile strFileName, nEncoding, nFlags
 | eeOpenDetectCharset | 检测 HTML/XML 字符集。 |
 | eeOpenDetectAll | 检测所有编码。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在光标处插入文件的文本。
+
+```javascript
+document.selection.InsertFromFile( "C:\\Test\\file.txt", eeEncodingUTF8, 0 );
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

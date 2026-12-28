@@ -1,5 +1,7 @@
 # HighlightItem Object
 
+This object is one of the words to highlight. To get it, use the [`HighlightList` collection](../highlight_list/index).
+
 ## Properties
 
 | Property | Description |

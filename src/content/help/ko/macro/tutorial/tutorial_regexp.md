@@ -37,6 +37,6 @@ End If
 
 ## 참고 자료
 
-[Microsoft MSDN 라이브러리: 정규식 개체 (JavaScript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
+[Microsoft Learn: 정규식 개체 (JavaScript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
 
-[Microsoft MSDN 라이브러리: RegExp 개체 (VBScript)](https://docs.microsoft.com/en-us/previous-versions//yab2dx62(v=vs.85))
+[Microsoft Learn: RegExp 개체 (VBScript)](https://learn.microsoft.com/en-us/previous-versions/yab2dx62(v=vs.85))

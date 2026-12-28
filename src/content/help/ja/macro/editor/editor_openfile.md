@@ -43,6 +43,22 @@ Windows で使用されるエンコードを指定します。0 を指定する�
 
 ファイルを開けない場合は、エラーが発生します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、ファイルを UTF-8 として開きます。
+
+```javascript
+editor.OpenFile( "C:\\Test\\file.txt", eeEncodingUTF8, eeOpenAllowNewWindow );
+```
+
+次の例では、UTF-8 と Unicode サイン (BOM) を自動的に検出して、ファイルを開きます。
+
+```javascript
+editor.OpenFile( "C:\\Test\\file.txt", eeEncodingSystemDefault, eeOpenAllowNewWindow | eeOpenDetectUnicode | eeOpenDetectUTF8 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。ただし、Version 5.00 以上で nEncoding、nFlags を省略することができます。

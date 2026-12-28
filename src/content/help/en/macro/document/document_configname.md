@@ -16,6 +16,16 @@ strName = document.ConfigName
 document.ConfigName = strName
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example changes the configuration to JavaScript.
+
+```javascript
+document.ConfigName = "JavaScript";
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

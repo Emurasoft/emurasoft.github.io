@@ -1,5 +1,7 @@
 # Point オブジェクト
 
+このオブジェクトは、文書内の位置を表します。[`LogicalToView`](../document/logicaltoview)、[`SerialToLogical`](../document/serialtological)、[`ViewToLogical`](../document/viewtological) の各メソッドが、このオブジェクトを返します。
+
 ## プロパティ
 
 | プロパティ | 説明 |

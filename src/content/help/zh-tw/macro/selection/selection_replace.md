@@ -68,6 +68,23 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 
 如果指定 eeReplaceAll 或 eeFindExtract，則返回被取代的字串數。否則，如果找到字串，返回 1；如果沒有找到，返回 0。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將所有「apple」取代為「orange」，並顯示已取代的字串數目。
+
+```javascript
+n = document.selection.Replace( "apple", "orange", eeReplaceAll | eeFindReplaceCase );
+alert( n );
+```
+
+以下範例會使用規則運算式，將每一行的單字和數字對調。
+
+```javascript
+document.selection.Replace( "^(\\w+) (\\d+)$", "\\2 \\1", eeReplaceAll | eeFindReplaceRegExp );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

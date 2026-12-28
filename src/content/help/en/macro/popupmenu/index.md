@@ -1,5 +1,7 @@
 # PopupMenu Object
 
+This object is a menu that a macro shows. To make it, use the [`CreatePopupMenu` method](../window/createpopupmenu). See also [Ask for Input (Tutorial)](../tutorial/tutorial_input).
+
 ## Methods
 
 | Method | Description |

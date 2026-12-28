@@ -71,6 +71,25 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 
 Returns 1 if the searched string is found, or 0 if not found. However, if the eeFindCount, eeFindBookmark, eeFindSelectAll, or eeFindExtract flag is specified, the return value is the number of the occurrences of the matched string in the document.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example selects the next number.
+
+```javascript
+if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp ) ) {
+	alert( "Not found" );
+}
+```
+
+The following example displays how many times "apple" appears in the document.
+
+```javascript
+n = document.selection.Find( "apple", eeFindCount | eeFindReplaceCase );
+alert( n );
+```
+
 ## Version
 
 Supported in EmEditor Professional Version 4.00 or later.

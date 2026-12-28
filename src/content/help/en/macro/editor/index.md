@@ -1,5 +1,7 @@
 # Editor Object
 
+This object is EmEditor itself. It opens files, searches in files, and runs commands. To use it, write `editor`.
+
 ## Properties
 
 | Property | Description |

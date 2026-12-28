@@ -1,5 +1,7 @@
 # PopupMenu 物件
 
+此物件是巨集所顯示的功能表。若要建立此物件，請使用 [`CreatePopupMenu` 方法](../window/createpopupmenu)。另請參閱[要求輸入 (教學)](../tutorial/tutorial_input)。
+
 ## 方法
 
 | 方法 | 說明 |

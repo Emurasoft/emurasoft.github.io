@@ -55,6 +55,19 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 
 바꾸거나 추출한 일치 문자열의 수를 반환합니다. 문자열을 찾지 못하면 0을 반환합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 "apple"을 "banana"로, "banana"를 "apple"로 바꿉니다. eeExFindMulti를 지정하면 이미 바뀐 문자열은 다시 바뀌지 않습니다.
+
+```javascript
+fs = editor.filters;
+fs.AddReplace( "apple", "banana", 0 );
+fs.AddReplace( "banana", "apple", 0 );
+n = document.selection.BatchReplace( fs, eeReplaceAll, eeExFindMulti );
+```
+
 ## 버전
 
 EmEditor Professional 버전 19.9 이상에서 지원됩니다.

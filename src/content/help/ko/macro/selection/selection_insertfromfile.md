@@ -35,6 +35,16 @@ document.selection.InsertFromFile strFileName, nEncoding, nFlags
 | eeOpenDetectCharset | HTML/XML 문자 집합을 감지합니다. |
 | eeOpenDetectAll | 모든 인코딩을 감지합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 커서 위치에 파일의 텍스트를 삽입합니다.
+
+```javascript
+document.selection.InsertFromFile( "C:\\Test\\file.txt", eeEncodingUTF8, 0 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

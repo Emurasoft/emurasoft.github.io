@@ -1,5 +1,7 @@
 # LanguageServerProp Object
 
+This object has the settings of the [**Language Server** page](../../dlg/properties/language_server/index) of **Configuration Properties**. To get it, use the [`LanguageServer`](../config/language_server) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

@@ -1,5 +1,7 @@
 # PopupMenu 对象
 
+此对象是宏显示的菜单。要创建此对象，请使用 [`CreatePopupMenu` 方法](../window/createpopupmenu)。另请参阅[请求用户输入 (教程)](../tutorial/tutorial_input)。
+
 ## 方法
 
 | 方法 | 说明 |

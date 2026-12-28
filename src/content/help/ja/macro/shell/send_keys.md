@@ -94,7 +94,7 @@ shell.SendKeys str
 | SHIFT 上 | {SHIFT UP} |
 | TAB | {TAB} |
 | 上矢印 | {UP} |
-| [仮想キー コード](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) #nnn | {VKnnn} |
+| [仮想キー コード](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) #nnn | {VKnnn} |
 
 button: LEFT, RIGHT, MIDDLE
 

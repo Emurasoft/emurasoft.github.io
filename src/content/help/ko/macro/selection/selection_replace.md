@@ -68,6 +68,23 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 
 eeReplaceAll 또는 eeFindExtract를 지정하면 바뀐 문자열의 수를 반환합니다. 그렇지 않으면 일치하는 문자열을 찾은 경우 1을, 찾지 못한 경우 0을 반환합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 모든 "apple"을 "orange"로 바꾸고 바뀐 문자열의 수를 표시합니다.
+
+```javascript
+n = document.selection.Replace( "apple", "orange", eeReplaceAll | eeFindReplaceCase );
+alert( n );
+```
+
+다음 예시는 정규식을 사용하여 각 줄의 단어와 숫자의 위치를 서로 바꿉니다.
+
+```javascript
+document.selection.Replace( "^(\\w+) (\\d+)$", "\\2 \\1", eeReplaceAll | eeFindReplaceRegExp );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

@@ -42,6 +42,22 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 
 如果無法開啟檔案，會發生錯誤。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會以 UTF-8 開啟檔案。
+
+```javascript
+editor.OpenFile( "C:\\Test\\file.txt", eeEncodingUTF8, eeOpenAllowNewWindow );
+```
+
+以下範例會開啟檔案，並讓 EmEditor 偵測 UTF-8 和簽名 (BOM)。
+
+```javascript
+editor.OpenFile( "C:\\Test\\file.txt", eeEncodingSystemDefault, eeOpenAllowNewWindow | eeOpenDetectUnicode | eeOpenDetectUTF8 );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。但是，nEncoding 和 nFlags 參數能在 5.00 或之後的版本上被省略。

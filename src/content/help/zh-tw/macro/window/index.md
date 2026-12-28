@@ -1,5 +1,7 @@
 # Window 物件
 
+此物件是 EmEditor 的視窗。使用它的屬性和方法時，可以省略物件的名稱，例如 `alert( "Hello!" )` 或 `status = "Done!"`。
+
 ## 屬性
 
 | 屬性 | 說明 |

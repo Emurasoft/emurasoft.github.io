@@ -62,11 +62,7 @@ document.write "Hello!"
 
 ## 备注
 
-如果 JavaScript 和 VBScript 之外的脚本语言被使用，宏的常数则（以 "ee" 开始）不会被定义。要使用这些常数，你必须把这些常数指定为整数值。你能检查这些值，例如，用 JavaScript 运行下面的一行:
-
-```javascript
-alert( eeEncodingSystemDefault );
-```
+如果 JavaScript 和 VBScript 之外的脚本语言被使用，宏的常数则（以 "ee" 开始）不会被定义。要使用这些常数，你必须把这些常数指定为整数值。有关这些常数的值，请参阅[常数的值 (常数)](../const/const_values)。
 
 这些常数值可能以后会被更改。
 

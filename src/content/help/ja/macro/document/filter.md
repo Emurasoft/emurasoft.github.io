@@ -82,6 +82,35 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 戻り値は、指定する文字列に一致する行数になります。指定文字列が空で、かつ eeExFindBookmarkedOnly、eeExFindUnbookmarkedOnly、eeExFindMatchNL のいずれも指定されていない場合、戻り値は -1 になります。eeFindContinue が指定されている場合、戻り値は 0 になります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、「apple」または「cherry」を含む行だけを表示します。
+
+```javascript
+document.Filter( "apple|cherry", 0, eeFindReplaceRegExp );
+```
+
+次の例では、CSV 文書で、2 列目が「Rome」の行だけを表示します。
+
+```javascript
+document.Filter( "Rome", 2, eeFindWholeString );
+```
+
+次の例では、「apple」を含む行を隠し、一致した行の数を表示します。
+
+```javascript
+nCount = document.Filter( "apple", 0, eeFindNegative );
+alert( nCount + " lines" );
+```
+
+次の例では、フィルターを解除します。
+
+```javascript
+document.Filter( "", 0, 0 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 14.7 以上で利用できます。

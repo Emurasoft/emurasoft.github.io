@@ -1,5 +1,7 @@
 # WebBar 物件
 
+此物件是 EmEditor 的網頁瀏覽器。若要使用此物件，請寫 `WebBar`。V8 巨集還可以使用 `onLoad` 函式和 `web` 物件來讀取網頁的內容。請參閱[讀取網頁 (教學)](../tutorial/tutorial_webpage)。
+
 ## 屬性
 
 | 屬性 | 說明 |

@@ -87,6 +87,17 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags[, nEncoding[, strFilesToIg
 
 返回值是在所有搜索的文件中包含匹配字符串的行数。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在文件夹及其子文件夹的文本文件中查找 "apple"，并在输出栏中显示结果。
+
+```javascript
+n = editor.FindInFiles( "apple", "C:\\Test\\*.txt", eeFindRecursive | eeFindOutput );
+alert( n );
+```
+
 ## 版本
 
 支持 EmEditor 4.02 或之后的版本。

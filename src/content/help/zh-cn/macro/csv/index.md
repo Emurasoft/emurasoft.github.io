@@ -1,5 +1,7 @@
 # Csv 对象
 
+此对象包含一个 CSV 格式的设置。要获取当前文档的格式，请使用 `document.Csv`。要获取其他格式，请使用 [`CsvList` 集合](../csv_list/index)。另请参阅[处理 CSV (教程)](../tutorial/tutorial_csv)。
+
 ## 属性
 
 | 属性 | 说明 |
@@ -22,6 +24,17 @@
 ## 备注
 
 只有将集合分配给 Editor 对象的 [`CsvList` 属性](../editor/csv_list) 时（例如 `editor.CsvList = csvs;`），对 `Csv` 对象属性所做的更改才会被保存。
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示当前文档的 CSV 格式的设置。
+
+```javascript
+mycsv = document.Csv;
+alert( mycsv.Name + "\r\n" + mycsv.Delimiter + "\r\n" + mycsv.Heading );
+```
 
 ## 版本
 

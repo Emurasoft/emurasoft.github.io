@@ -14,6 +14,17 @@ document.Close();
 document.Close
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例关闭文档，而不显示有关未保存更改的消息。
+
+```javascript
+document.Saved = true;
+document.Close();
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

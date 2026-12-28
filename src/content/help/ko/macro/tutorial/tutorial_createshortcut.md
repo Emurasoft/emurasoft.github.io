@@ -41,4 +41,4 @@ End If
 
 ## 참고 자료
 
-[Microsoft MSDN 라이브러리: CreateShortcut 메서드](https://docs.microsoft.com/en-us/previous-versions//xsy6k3ys(v=vs.85))
+[Microsoft Learn: CreateShortcut 메서드](https://learn.microsoft.com/en-us/previous-versions/xsy6k3ys(v=vs.85))

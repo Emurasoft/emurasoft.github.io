@@ -14,6 +14,17 @@ str = document.Text;
 str = document.Text
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서의 단어 수를 표시합니다.
+
+```javascript
+words = document.Text.match( /\S+/g );
+alert( words ? words.length : 0 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 26.3 이상에서 지원됩니다.

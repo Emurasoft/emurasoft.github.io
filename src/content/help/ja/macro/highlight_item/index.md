@@ -1,5 +1,7 @@
 # HighlightItem オブジェクト
 
+このオブジェクトは、強調表示する単語の 1 つを表します。取得するには、[`HighlightList` コレクション](../highlight_list/index)を使用します。
+
 ## プロパティ
 
 | プロパティ | 説明 |

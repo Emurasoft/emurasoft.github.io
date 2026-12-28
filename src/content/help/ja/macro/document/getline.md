@@ -29,6 +29,21 @@ str = document.GetLine( yLine [, nFlags ] )
 | eeGetLineView | 表示座標を指定します。 |
 | eeGetLineWithNewLines | テキストに改行コードを追加します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、最初の 3 行を表示します。
+
+```javascript
+str = "";
+nLines = document.GetLines();
+for( y = 1; y <= nLines && y <= 3; y++ ) {
+	str += document.GetLine( y ) + "\r\n";
+}
+alert( str );
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

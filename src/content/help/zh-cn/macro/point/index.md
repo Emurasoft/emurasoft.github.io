@@ -1,5 +1,7 @@
 # Point 对象
 
+此对象是文档中的一个位置，由 [`LogicalToView`](../document/logicaltoview)、[`SerialToLogical`](../document/serialtological) 和 [`ViewToLogical`](../document/viewtological) 方法返回。
+
 ## 属性
 
 | 属性 | 说明 |

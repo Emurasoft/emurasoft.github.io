@@ -85,6 +85,17 @@ nFound = editor.ReplaceInFiles( strFind, strReplace, strPath, nFlags[, nEncoding
 
 这个动作不能被撤消除非 `nFlags` 指定 eeReplaceKeepOpen。建议您把 eeReplaceBackup 指定为 `nFlags` 并保存备份。如果相同的文件名称存在在备份文件夹中，那么新的备份会改写旧的文件。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在文件夹的文本文件中，将 "apple" 替换为 "orange"。原始文件会保存在备份文件夹中。
+
+```javascript
+n = editor.ReplaceInFiles( "apple", "orange", "C:\\Test\\*.txt", eeReplaceBackup, 0, "", "C:\\Backup" );
+alert( n );
+```
+
 ## 版本
 
 支持 EmEditor 4.02 或之后的版本。

@@ -63,6 +63,19 @@ nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 
 返回 1 如果搜索字符串被找到；如果没有找到搜索字符串，则返回 0。如果 eeFindCount，eeFindBookmark，eeFindSelectAll，eeFindExtract 标志被指定，那么返回值就是文档中匹配的字符串所出现的次数。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例为包含 "apple" 或 "banana" 的行设置书签。
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple", 0 );
+fs.AddFind( "banana", 0 );
+document.selection.BatchFind( fs, eeFindBookmark );
+```
+
 ## 版本
 
 支持 EmEditor Professional 19.9 或之后的版本。

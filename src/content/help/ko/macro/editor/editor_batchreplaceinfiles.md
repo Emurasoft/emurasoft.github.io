@@ -41,7 +41,7 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strF
 
 `nEncoding`
 
-**[인코딩 상수](../const/const_encoding)**에서 선택하거나
+[**인코딩 상수**](../const/const_encoding)에서 선택하거나
 Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0을 지정하거나 생략하면 검색한 파일 이름에 연결된 구성 속성에 지정된 인코딩이 사용됩니다.
 
 `strFilesToIgnore`
@@ -76,6 +76,20 @@ Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0�
 `nFlags`에 eeReplaceKeepOpen을 지정하지 않으면 이 동작은 실행 취소할 수 없습니다.
 `nFlags`에 eeReplaceBackup을 지정하여 백업을 저장하는 것이 좋습니다.
 백업 폴더에 같은 파일 이름이 있으면 새 백업이 이전 파일을 덮어씁니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 폴더의 텍스트 파일에서 "apple"을 "orange"로, "banana"를 "lemon"으로 바꿉니다. 원본 파일은 백업 폴더에 저장됩니다.
+
+```javascript
+fs = editor.filters;
+fs.AddReplace( "apple", "orange", 0 );
+fs.AddReplace( "banana", "lemon", 0 );
+n = editor.BatchReplaceInFiles( fs, "C:\\Test\\*.txt", eeReplaceBackup, 0, "", "C:\\Backup" );
+alert( n );
+```
 
 ## 버전
 

@@ -1,5 +1,7 @@
 # OutputBar 物件
 
+此物件是輸出列，巨集可以在其中顯示結果。若要使用此物件，請寫 `OutputBar`。另請參閱[顯示結果 (教學)](../tutorial/tutorial_output)。
+
 ## 屬性
 
 | 屬性 | 說明 |

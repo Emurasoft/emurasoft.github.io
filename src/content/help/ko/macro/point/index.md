@@ -1,5 +1,7 @@
 # Point 개체
 
+이 개체는 문서 안의 위치입니다. [`LogicalToView`](../document/logicaltoview), [`SerialToLogical`](../document/serialtological) 및 [`ViewToLogical`](../document/viewtological) 메서드가 이 개체를 반환합니다.
+
 ## 속성
 
 | 속성 | 설명 |

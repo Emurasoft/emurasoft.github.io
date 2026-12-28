@@ -14,6 +14,17 @@ str = ScriptFullName;
 str = ScriptFullName
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、実行中のマクロがあるフォルダーを表示します。
+
+```javascript
+str = ScriptFullName;
+alert( str.substr( 0, str.lastIndexOf( "\\" ) ) );
+```
+
 ## バージョン
 
 EmEditor Professional Version 5.00 以上で利用できます。

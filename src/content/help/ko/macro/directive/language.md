@@ -62,11 +62,7 @@ document.write "Hello!"
 
 ## 참고
 
-JavaScript 또는 VBScript 이외의 스크립트 언어를 사용하면 매크로 상수("ee"로 시작)가 정의되지 않습니다. 이러한 상수를 사용하려면 정수 값으로 지정해야 합니다. 예를 들어 JavaScript로 다음 줄을 실행하여 이 값을 확인할 수 있습니다.
-
-```javascript
-alert( eeEncodingSystemDefault );
-```
+JavaScript 또는 VBScript 이외의 스크립트 언어를 사용하면 매크로 상수("ee"로 시작)가 정의되지 않습니다. 이러한 상수를 사용하려면 정수 값으로 지정해야 합니다. 상수의 값은 [상수 값 (상수)](../const/const_values)를 참조하십시오.
 
 이러한 상수 값은 나중에 변경될 수 있습니다.
 

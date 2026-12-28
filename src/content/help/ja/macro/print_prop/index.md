@@ -1,5 +1,7 @@
 # PrintProp オブジェクト
 
+このオブジェクトには、構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の設定が含まれています。取得するには、[`Config` オブジェクト](../config/index)の [`Print`](../config/print) プロパティを使用します。設定を変更した後は、[`Save` メソッド](../config/save)を呼び出してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |

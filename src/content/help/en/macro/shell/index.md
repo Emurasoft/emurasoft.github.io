@@ -1,5 +1,7 @@
 # Shell Object
 
+This object starts programs, and reads information from Windows. To use it, write `shell`.
+
 ## Properties
 
 | Property | Description |

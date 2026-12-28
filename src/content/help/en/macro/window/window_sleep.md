@@ -20,6 +20,16 @@ Sleep nMilliseconds
 
 Specifies a time to pause in milliseconds.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example waits for one second.
+
+```javascript
+Sleep( 1000 );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.02 or later.

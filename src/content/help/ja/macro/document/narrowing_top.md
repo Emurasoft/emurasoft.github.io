@@ -16,6 +16,17 @@ n = document.NarrowingTop
 document.NarrowingTop = n
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、2 行目から 3 行目までだけを編集できるようにします。
+
+```javascript
+document.NarrowingTop = 1;
+document.NarrowingBottom = 3;
+```
+
 ## バージョン
 
 EmEditor Professional Version 14.6 以上で利用できます。

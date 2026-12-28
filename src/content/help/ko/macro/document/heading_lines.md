@@ -16,6 +16,16 @@ n = document.HeadingLines
 document.HeadingLines = n
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 첫 번째 줄을 항상 창의 맨 위에 표시합니다.
+
+```javascript
+document.HeadingLines = 1;
+```
+
 ## 버전
 
 EmEditor Professional 버전 14.6 이상에서 지원됩니다.

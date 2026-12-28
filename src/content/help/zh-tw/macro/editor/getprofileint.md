@@ -40,7 +40,18 @@ n = editor.GetProfileInt( nKey, strConfig, strEntry, nDefault )
 
 `nDefault`
 
-指定預設值假如沒有找到或不能檢索該值。
+指定預設值假如沒有找到或不能檢索該值。指定 `eeQueryDefault` 可檢索 EmEditor 中此項目的預設值。如果 EmEditor 沒有此項目，會發生錯誤。
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示巨集使用 WriteProfileInt 方法儲存的數字。
+
+```javascript
+n = editor.GetProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", 0 );
+alert( n );
+```
 
 ## 版本
 

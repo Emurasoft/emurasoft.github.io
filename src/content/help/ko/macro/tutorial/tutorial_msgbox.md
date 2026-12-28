@@ -20,4 +20,4 @@ n = WshShell.Popup( "Continue?", 0, "EmEditor", 3 )
 
 ## 참고 자료
 
-[Microsoft MSDN 라이브러리: Popup 메서드](https://docs.microsoft.com/en-us/previous-versions//x83z1d9f(v=vs.85))
+[Microsoft Learn: Popup 메서드](https://learn.microsoft.com/en-us/previous-versions/x83z1d9f(v=vs.85))

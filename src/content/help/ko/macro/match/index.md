@@ -1,5 +1,7 @@
 # Match 개체
 
+이 개체는 정규식과 일치하는 문자열입니다. 이 개체를 가져오려면 [`Matches` 컬렉션](../matches/index)을 사용합니다. 이 컬렉션은 `Regex` 개체의 [`Find` 메서드](../regex/find)가 반환합니다. [일치하는 문자열 수집 및 변경 (튜토리얼)](../tutorial/tutorial_matches)도 참조하십시오.
+
 ## 속성
 
 | 속성 | 설명 |

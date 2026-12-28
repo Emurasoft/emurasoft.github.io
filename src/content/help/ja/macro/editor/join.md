@@ -70,6 +70,16 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 戻り値は、出力文書の行数になります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、開いている 2 つの CSV 文書を、それぞれの 1 列目をキーとして結合します。
+
+```javascript
+n = editor.Join( eeJoinIncludeAll1, "names.csv", ":1", "cities.csv", ":1", "names.csv>:1,names.csv>:2,cities.csv>:2" );
+```
+
 ## バージョン
 
 EmEditor Professional Version 14.8 以上で利用できます。

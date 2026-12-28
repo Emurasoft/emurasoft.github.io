@@ -14,6 +14,16 @@ clip = clipboardData;
 Set clip = clipboardData
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example copies the path of the document to the Clipboard.
+
+```javascript
+clipboardData.setData( "text", document.FullName );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

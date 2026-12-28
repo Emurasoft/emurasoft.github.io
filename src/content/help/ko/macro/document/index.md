@@ -1,5 +1,7 @@
 # Document 개체
 
+이 개체는 열려 있는 문서입니다. 활성 문서를 사용하려면 `document`라고 씁니다. 다른 문서를 사용하려면 [`Documents` 컬렉션](../documents/index)을 참조하십시오. [열려 있는 모든 문서 처리 (튜토리얼)](../tutorial/tutorial_documents)도 참조하십시오.
+
 ## 속성
 
 | 속성 | 설명 |

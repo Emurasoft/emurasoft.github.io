@@ -29,6 +29,18 @@ nStatus = editor.QueryStatusByID( nID )
 | eeStatusEnabled | コマンドが有効です。 |
 | eeStatusLatched | コマンドがチェックされた状態になっています。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、行の折り返しがオンの場合に、オフにします。\[折り返さない\] コマンドの ID は 4208 です。
+
+```javascript
+if( !( editor.QueryStatusByID( 4208 ) & eeStatusLatched ) ) {
+	editor.ExecuteCommandByID( 4208 );
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

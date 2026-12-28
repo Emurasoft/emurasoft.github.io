@@ -36,6 +36,16 @@ document.selection.SelectColumn iColumn [, iColumn2 [, nFlags ] ]
 
 戻り値はありません。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、CSV 文書の 1 列目と 2 列目を選択します。
+
+```javascript
+document.selection.SelectColumn( 1, 2 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 21.0 以上で利用できます。

@@ -42,6 +42,17 @@ eeRegConfig, eeRegEmEditorPlugins 또는 eeRegEmEditorUsers를 선택한 경우 
 
 저장할 데이터를 지정합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 매크로가 실행된 횟수를 셉니다.
+
+```javascript
+n = editor.GetProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", 0 );
+editor.WriteProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", n + 1 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 8.00 이상에서 지원됩니다.

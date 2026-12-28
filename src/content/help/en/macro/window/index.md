@@ -1,5 +1,7 @@
 # Window Object
 
+This object is the window of EmEditor. You can write its properties and methods without the name of the object, for example, `alert( "Hello!" )` or `status = "Done!"`.
+
 ## Properties
 
 | Property | Description |

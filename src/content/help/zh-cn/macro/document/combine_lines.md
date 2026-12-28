@@ -95,6 +95,16 @@ option: 从下表中选择一种排序选项：
 
 返回值是找到的重复行的数量。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例合并第 1 列文本相同的相邻行。第 2 列的单元格用斜杠连接。
+
+```javascript
+document.CombineLines( "1", "2", "/" );
+```
+
 ## 版本
 
 支持 EmEditor Professional 20.0 或之后的版本。

@@ -1,5 +1,7 @@
 # Match 对象
 
+此对象是与正则表达式匹配的字符串。要获取此对象，请使用 [`Matches` 集合](../matches/index)，该集合由 `Regex` 对象的 [`Find` 方法](../regex/find)返回。另请参阅[收集或更改匹配的字符串 (教程)](../tutorial/tutorial_matches)。
+
 ## 属性
 
 | 属性 | 说明 |

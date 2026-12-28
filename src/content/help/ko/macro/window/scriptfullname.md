@@ -14,6 +14,17 @@ str = ScriptFullName;
 str = ScriptFullName
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 실행 중인 매크로가 있는 폴더를 표시합니다.
+
+```javascript
+str = ScriptFullName;
+alert( str.substr( 0, str.lastIndexOf( "\\" ) ) );
+```
+
 ## 버전
 
 EmEditor Professional 버전 5.00 이상에서 지원됩니다.

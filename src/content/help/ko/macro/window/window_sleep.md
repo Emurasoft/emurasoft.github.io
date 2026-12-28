@@ -20,6 +20,16 @@ Sleep nMilliseconds
 
 일시 중지할 시간을 밀리초 단위로 지정합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 1초 동안 기다립니다.
+
+```javascript
+Sleep( 1000 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.02 이상에서 지원됩니다.

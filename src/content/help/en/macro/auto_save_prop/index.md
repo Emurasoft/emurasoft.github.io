@@ -1,5 +1,7 @@
 # AutoSaveProp Object
 
+This object has the settings of the [**Auto Save** page](../../dlg/properties/autosave/index) of **Configuration Properties**. To get it, use the [`AutoSave`](../config/auto_save) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

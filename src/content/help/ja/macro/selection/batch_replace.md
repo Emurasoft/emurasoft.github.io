@@ -55,6 +55,19 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 
 置換または抽出した文字列の数を返します。文字列が見つからない場合は 0 を返します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、「apple」を「banana」に、「banana」を「apple」に置換します。eeExFindMulti を指定すると、置換した文字列がもう一度置換されることはありません。
+
+```javascript
+fs = editor.filters;
+fs.AddReplace( "apple", "banana", 0 );
+fs.AddReplace( "banana", "apple", 0 );
+n = document.selection.BatchReplace( fs, eeReplaceAll, eeExFindMulti );
+```
+
 ## バージョン
 
 EmEditor Professional Version 19.9 以上で利用できます。

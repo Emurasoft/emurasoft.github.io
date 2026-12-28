@@ -1,5 +1,7 @@
 # FontProp Object
 
+This object has the settings of the [**Customize Font** dialog box](../../dlg/properties/font/index) of **Configuration Properties**. To get it, use the [`Font`](../config/font) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

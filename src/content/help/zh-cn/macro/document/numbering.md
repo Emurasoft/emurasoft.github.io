@@ -43,6 +43,17 @@ document.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 | eeNumBinary | 以二进制形式插入数字。 |
 | eeNumOther | 插入字符而不是数字。从 `strFirst` 参数中指定的字符开始，此选项插入用在 `strInc` 参数中指定的 Unicode 值的增量的连续字符。每行只能插入一个字符。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例插入编号为 001 到 003 的三行。
+
+```javascript
+document.selection.StartOfDocument();
+document.Numbering( "001", "1", 3 );
+```
+
 ## 版本
 
 支持 EmEditor Professional v19.1 或之后的版本。

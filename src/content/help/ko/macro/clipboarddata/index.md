@@ -1,5 +1,7 @@
 # clipboardData 개체
 
+이 개체는 클립보드를 읽고 씁니다. 사용하려면 `clipboardData`라고 씁니다.
+
 ## 메서드
 
 | 메서드 | 설명 |

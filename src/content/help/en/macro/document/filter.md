@@ -83,6 +83,35 @@ Specifies the number of additional lines (0 to 20) to display below matched line
 The return value
 is the number of the lines that match the specified string. If the specified string is an empty string, and neither eeExFindBookmarkedOnly, eeExFindUnbookmarkedOnly, nor eeExFindMatchNL is specified, the return value is -1. If eeFindContinue is specified, the return value is 0.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example shows only the lines that contain "apple" or "cherry".
+
+```javascript
+document.Filter( "apple|cherry", 0, eeFindReplaceRegExp );
+```
+
+The following example shows only the lines of a CSV document of which column 2 is "Rome".
+
+```javascript
+document.Filter( "Rome", 2, eeFindWholeString );
+```
+
+The following example hides the lines that contain "apple", and displays the number of the matched lines.
+
+```javascript
+nCount = document.Filter( "apple", 0, eeFindNegative );
+alert( nCount + " lines" );
+```
+
+The following example removes the filter.
+
+```javascript
+document.Filter( "", 0, 0 );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 14.7 or later.

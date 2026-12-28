@@ -1,5 +1,7 @@
 # OutputBar 对象
 
+此对象是输出栏，宏可以在其中显示结果。要使用此对象，请写 `OutputBar`。另请参阅[显示结果 (教程)](../tutorial/tutorial_output)。
+
 ## 属性
 
 | 属性 | 说明 |

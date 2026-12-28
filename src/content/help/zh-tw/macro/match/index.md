@@ -1,5 +1,7 @@
 # Match 物件
 
+此物件是符合規則運算式的字串。若要取得此物件，請使用 [`Matches` 集合](../matches/index)，此集合由 `Regex` 物件的 [`Find` 方法](../regex/find)傳回。另請參閱[收集或變更符合的字串 (教學)](../tutorial/tutorial_matches)。
+
 ## 屬性
 
 | 屬性 | 說明 |

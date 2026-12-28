@@ -1,5 +1,7 @@
 # Selection 개체
 
+이 개체는 문서의 선택 영역 또는 커서입니다. 텍스트를 변경, 이동, 찾기 및 바꾸기 할 수 있습니다. 사용하려면 `document.selection`이라고 씁니다. [여러 선택 영역 사용 (튜토리얼)](../tutorial/tutorial_selections)도 참조하십시오.
+
 ## 속성
 
 | 속성 | 설명 |

@@ -63,13 +63,7 @@ document.write "Hello!"
 
 ## 注意
 
-JavaScript、VBScript 以外の言語を使用する場合、ee で始まる定数は定義されないため、これらの定数を使用する場合は、整数の値で指定する必要があります。例えば、eeEncodingSystemDefault 定数の値を調べるには、JavaScript で
-
-```javascript
-alert( eeEncodingSystemDefault );
-```
-
-を実行して調べることができます。ee で始まる定数の値は、将来のバージョンで変更になる可能性があります。
+JavaScript、VBScript 以外の言語を使用する場合、ee で始まる定数は定義されないため、これらの定数を使用する場合は、整数の値で指定する必要があります。定数の値の一覧は、[定数の値 (定数)](../const/const_values)を参照してください。ee で始まる定数の値は、将来のバージョンで変更になる可能性があります。
 
 JavaScript、VBScript 以外の言語でマクロを自動的に記録することはできません。JavaScript、VBScript 以外の言語の使用方法は、サポートの対象外となります。
 

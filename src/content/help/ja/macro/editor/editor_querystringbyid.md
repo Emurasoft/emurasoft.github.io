@@ -53,6 +53,16 @@ str = editor.QueryStringByID( nID )
 
 nID パラメーターによって異なる文字列を返します。nID パラメーターが不正の場合は、空の文字列を返します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、最近使用した文書のうち、最も新しいもののパスを表示します。
+
+```javascript
+alert( editor.QueryStringByID( 4609 ) );
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

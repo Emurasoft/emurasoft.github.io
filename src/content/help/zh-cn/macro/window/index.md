@@ -1,5 +1,7 @@
 # Window 对象
 
+此对象是 EmEditor 的窗口。使用它的属性和方法时，可以省略对象名称，例如 `alert( "Hello!" )` 或 `status = "Done!"`。
+
 ## 属性
 
 | 属性 | 说明 |

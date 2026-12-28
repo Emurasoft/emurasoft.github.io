@@ -32,6 +32,19 @@ bAnswer = confirm( strQuestion[, strMessage2] )
 
 該對話方塊有一個 **停止巨集** 核取方塊。如果使用者選取它，巨集會停止。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會在清除文件之前先詢問。
+
+```javascript
+if( confirm( "Delete all the text?" ) ) {
+	document.selection.SelectAll();
+	document.selection.Delete();
+}
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。`strMessage2` 參數是在版本 20.2 中新增的。

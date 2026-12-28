@@ -14,6 +14,17 @@ v = document.selection.Sum;
 v = document.selection.Sum
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the total and the average of column 3.
+
+```javascript
+document.selection.SelectColumn( 3 );
+alert( document.selection.Sum + " / " + document.selection.Average );
+```
+
 ## Version
 
 Supported in EmEditor Professional Version 21.5 or later.

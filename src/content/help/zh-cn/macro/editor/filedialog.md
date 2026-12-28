@@ -76,6 +76,19 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 如果成功，返回被选取文件的完整路径以及名称。返回一个空字符串如果用户选择了 **取消** 按钮。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例让用户选择一个文本文件，然后打开该文件。
+
+```javascript
+strFile = editor.FileDialog( eeFileDialogOpen, eeFileDialogFileMustExist, "", "Text Files|*.txt|All Files|*.*||" );
+if( strFile != "" ) {
+	editor.OpenFile( strFile );
+}
+```
+
 ## 版本
 
 支持 EmEditor 8.00 或之后的版本。

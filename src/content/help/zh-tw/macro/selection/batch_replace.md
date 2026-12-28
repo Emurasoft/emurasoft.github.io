@@ -55,6 +55,19 @@ nFound = document.selection.BatchReplace( filters, nFlags[, nExFlags] )
 
 返回被取代或擷取的符合字串數。如果沒有找到字串，則返回 0。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將「apple」取代為「banana」，並將「banana」取代為「apple」。使用 eeExFindMulti 時，已取代的字串不會再次被取代。
+
+```javascript
+fs = editor.filters;
+fs.AddReplace( "apple", "banana", 0 );
+fs.AddReplace( "banana", "apple", 0 );
+n = document.selection.BatchReplace( fs, eeReplaceAll, eeExFindMulti );
+```
+
 ## 版本
 
 支援 EmEditor Professional 19.9 或之後的版本。

@@ -40,7 +40,18 @@ eeRegConfig、eeRegEmEditorPlugins または eeRegEmEditorUsers が選択され�
 
 `nDefault`
 
-値が見つからない場合や取得できない場合に備えて既定値を指定します。
+値が見つからない場合や取得できない場合に備えて既定値を指定します。`eeQueryDefault` を指定すると、この項目の EmEditor の既定値を取得できます。EmEditor にない項目の場合は、エラーが発生します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、マクロが WriteProfileInt メソッドで保存した数値を表示します。
+
+```javascript
+n = editor.GetProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", 0 );
+alert( n );
+```
 
 ## バージョン
 

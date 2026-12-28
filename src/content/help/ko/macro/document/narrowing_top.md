@@ -16,6 +16,17 @@ n = document.NarrowingTop
 document.NarrowingTop = n
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 줄 2부터 줄 3까지만 편집할 수 있게 합니다.
+
+```javascript
+document.NarrowingTop = 1;
+document.NarrowingBottom = 3;
+```
+
 ## 버전
 
 EmEditor Professional 버전 14.6 이상에서 지원됩니다.

@@ -76,6 +76,19 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 성공하면 선택한 파일의 전체 경로와 이름을 반환합니다. 사용자가 **취소** 버튼을 선택하면 빈 문자열을 반환합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 사용자가 텍스트 파일을 선택하게 하고 그 파일을 엽니다.
+
+```javascript
+strFile = editor.FileDialog( eeFileDialogOpen, eeFileDialogFileMustExist, "", "Text Files|*.txt|All Files|*.*||" );
+if( strFile != "" ) {
+	editor.OpenFile( strFile );
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 8.00 이상에서 지원됩니다.

@@ -1,5 +1,7 @@
 # DisplayItem 对象
 
+此对象包含一个显示项目（例如所选文本）的颜色和样式。要获取此对象，请使用 [`DisplayList` 集合](../display_list/index)。
+
 ## 属性
 
 | 属性 | 说明 |

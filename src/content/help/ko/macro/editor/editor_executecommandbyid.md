@@ -18,7 +18,18 @@ editor.ExecuteCommandByID nID
 
 `nID`
 
-실행할 명령 ID를 나타내는 정수를 지정합니다. 사용할 수 있는 명령 목록은 **[명령 참조](../../cmd/index)**를 참조하십시오. 모든 명령을 사용할 수 있거나 지원되는 것은 아닙니다.
+실행할 명령 ID를 나타내는 정수를 지정합니다. 사용할 수 있는 명령 목록은 [**명령 참조**](../../cmd/index)를 참조하십시오. 모든 명령을 사용할 수 있거나 지원되는 것은 아닙니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 창의 너비에서 줄을 나눕니다. 이 명령의 ID는 4379입니다.
+
+```javascript
+document.selection.SelectAll();
+editor.ExecuteCommandByID( 4379 );
+```
 
 ## 버전
 

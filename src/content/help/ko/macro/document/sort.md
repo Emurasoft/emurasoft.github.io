@@ -89,6 +89,23 @@ n>: CSV 문서의 지정한 열을 정렬할 때 1 이상의 정수 뒤에 '>' �
 
 정렬에 사용할 로캘을 지정합니다(예: "en-US"). 비어 있으면 사용자 지정 대화 상자의 "정렬" 탭에서 지정한 로캘이 사용됩니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 대/소문자를 구분하지 않고 모든 줄을 오름차순으로 정렬합니다.
+
+```javascript
+document.Sort( "A+", eeSortIgnoreCase );
+```
+
+다음 예시는 CSV 문서를 열 3의 숫자를 기준으로 내림차순으로 정렬합니다. 첫 번째 줄은 맨 위에 그대로 있습니다.
+
+```javascript
+document.HeadingLines = 1;
+document.Sort( "3>N-", 0 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 16.4 이상에서 지원됩니다.

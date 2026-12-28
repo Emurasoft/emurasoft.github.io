@@ -4,6 +4,8 @@
 
 本参考介绍 EmEditor for Windows 的宏。EmEditor for Mac 运行相同的 JavaScript 宏；有关区别，请参阅 [Mac 上的宏](../howto/mac/mac_macros)。
 
+编写宏需要 EmEditor Professional。使用 [EmEditor Free](../howto/free/index) 只能录制和运行宏。
+
 ```{toctree}
 :maxdepth: 1
 features/index

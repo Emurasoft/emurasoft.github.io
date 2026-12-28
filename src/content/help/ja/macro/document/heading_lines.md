@@ -16,6 +16,16 @@ n = document.HeadingLines
 document.HeadingLines = n
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、最初の行を常にウィンドウの一番上に表示します。
+
+```javascript
+document.HeadingLines = 1;
+```
+
 ## バージョン
 
 EmEditor Professional Version 14.6 以上で利用できます。

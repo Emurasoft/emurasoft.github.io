@@ -1,5 +1,7 @@
 # FuzzyOptions Object
 
+This object has the options of the fuzzy search. To get it, use [`editor.FuzzyOptions`](../editor/fuzzy_options). After you change the options, call the [`Save` method](save).
+
 ## Properties
 
 | Property | Description |
@@ -16,6 +18,17 @@
 | [`Load`](load) | Loads the fuzzy options from the app data folder. |
 | [`Reset`](reset) | Resets the fuzzy options to default values. |
 | [`Save`](save) | Saves the fuzzy options to the app data folder. |
+
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the fuzzy matching options that EmEditor uses.
+
+```javascript
+fz = editor.FuzzyOptions;
+alert( fz.MaxEditDistance + ", " + fz.Percent + "%" );
+```
 
 ## Version
 

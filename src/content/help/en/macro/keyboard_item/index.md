@@ -1,5 +1,7 @@
 # KeyboardItem Object
 
+This object is one of the shortcut keys of a configuration. To get it, use the [`KeyboardList` collection](../keyboard_list/index).
+
 ## Properties
 
 | Property | Description |

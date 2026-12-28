@@ -16,6 +16,21 @@ NumOfSelections = document.selection.Count;
 NumOfSelections = document.selection.Count
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example selects all "apple", and displays the line number of each selection.
+
+```javascript
+document.selection.Find( "apple", eeFindSelectAll );
+str = "";
+for( i = 1; i <= document.selection.Count; i++ ) {
+	str += document.selection.GetTopPointY( eePosLogical, i ) + "\r\n";
+}
+alert( str );
+```
+
 ## Version
 
 Supported in EmEditor Professional Version 13 or later.

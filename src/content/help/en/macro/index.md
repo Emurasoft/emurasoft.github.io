@@ -4,6 +4,8 @@
 
 This reference describes the macros of EmEditor for Windows. EmEditor for Mac runs the same JavaScript macros; see [Macros on a Mac](../howto/mac/mac_macros) for the differences.
 
+To write macros, you need EmEditor Professional. With [EmEditor Free](../howto/free/index), you can only record a macro and run it.
+
 ```{toctree}
 :maxdepth: 1
 features/index

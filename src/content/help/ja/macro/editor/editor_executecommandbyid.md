@@ -20,6 +20,17 @@ editor.ExecuteCommandByID nID
 
 実行したいコマンドを整数の ID で指定します。利用できるコマンドの一覧は、 [コマンド リファレンス](../../cmd/index) を参照してください。すべてのコマンドが利用できないことがあります。その場合、ExecuteCommandByID の利用はサポートの対象外になることがあります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、ウィンドウの幅で行を分割します。このコマンドの ID は 4379 です。
+
+```javascript
+document.selection.SelectAll();
+editor.ExecuteCommandByID( 4379 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

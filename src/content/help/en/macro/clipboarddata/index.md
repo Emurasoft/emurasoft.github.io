@@ -1,5 +1,7 @@
 # clipboardData Object
 
+This object reads and writes the Clipboard. To use it, write `clipboardData`.
+
 ## Methods
 
 | Method | Description |

@@ -78,6 +78,19 @@ Optional. Specifies the default file extension.
 
 Returns the full path and name of the selected file when successful. Returns an empty string if the user selects the **Cancel** button.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example lets the user select a text file, and opens the file.
+
+```javascript
+strFile = editor.FileDialog( eeFileDialogOpen, eeFileDialogFileMustExist, "", "Text Files|*.txt|All Files|*.*||" );
+if( strFile != "" ) {
+	editor.OpenFile( strFile );
+}
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 8.00 or later.

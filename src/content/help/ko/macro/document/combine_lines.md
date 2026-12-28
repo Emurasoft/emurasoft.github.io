@@ -95,6 +95,16 @@ nCount = document.CombineLines( strColumnsToInspect, strColumnsToCombine, strIns
 
 반환 값은 발견된 중복 줄의 수입니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 열 1의 텍스트가 같은 인접한 줄을 결합합니다. 열 2의 셀은 슬래시로 연결됩니다.
+
+```javascript
+document.CombineLines( "1", "2", "/" );
+```
+
 ## 버전
 
 EmEditor Professional 버전 20.0 이상에서 지원됩니다.

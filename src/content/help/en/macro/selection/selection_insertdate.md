@@ -29,6 +29,16 @@ Specifies one of the following values:
 
 The formats used for the time and date can be configured in the [**Format** page](../../dlg/customize/format/index) of the Customize dialog box. If the **Use system format** check box is set, the formats configured in Windows are used.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example inserts the date and the time.
+
+```javascript
+document.selection.InsertDate( eeDateDateTime );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

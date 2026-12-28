@@ -44,6 +44,17 @@ Specifies the name of the value to be written.
 
 Specifies the data to be stored.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example counts how many times the macro has run.
+
+```javascript
+n = editor.GetProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", 0 );
+editor.WriteProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", n + 1 );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 8.00 or later.

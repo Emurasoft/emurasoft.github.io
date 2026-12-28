@@ -14,6 +14,21 @@ n = document.GetColumns();
 n = document.GetColumns()
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays all the cells of line 2.
+
+```javascript
+str = "";
+nColumns = document.GetColumns();
+for( i = 1; i <= nColumns; i++ ) {
+	str += document.GetCell( 2, i, eeCellIncludeNone ) + "\r\n";
+}
+alert( str );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 14.7 or later.

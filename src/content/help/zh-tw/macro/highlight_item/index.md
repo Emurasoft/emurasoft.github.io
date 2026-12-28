@@ -1,5 +1,7 @@
 # HighlightItem 物件
 
+此物件是一個要醒目提示的單字。若要取得此物件，請使用 [`HighlightList` 集合](../highlight_list/index)。
+
 ## 屬性
 
 | 屬性 | 說明 |

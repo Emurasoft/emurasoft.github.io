@@ -32,6 +32,19 @@ bAnswer = confirm( strQuestion[, strMessage2] )
 
 대화 상자에는 **매크로 중지** 체크 박스가 있습니다. 사용자가 이 체크 박스를 선택하면 매크로가 중지됩니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서의 내용을 지우기 전에 확인합니다.
+
+```javascript
+if( confirm( "Delete all the text?" ) ) {
+	document.selection.SelectAll();
+	document.selection.Delete();
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다. `strMessage2` 매개 변수는 버전 20.2에서 추가되었습니다.

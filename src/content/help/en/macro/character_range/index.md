@@ -1,5 +1,7 @@
 # CharacterRange Object
 
+This object is one of the ranges of characters, or one of the strings, in the options of the fuzzy search. To get it, use the [`CharacterRanges` collection](../character_ranges/index).
+
 ## Properties
 
 | Property | Description |

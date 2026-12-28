@@ -1,5 +1,7 @@
 # SpellProp Object
 
+This object has the settings of the [**Spelling** page](../../dlg/properties/spell/index) of **Configuration Properties**. To get it, use the [`Spell`](../config/spell) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

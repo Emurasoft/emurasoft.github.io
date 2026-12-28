@@ -20,6 +20,6 @@ alert WshShell.CurrentDirectory
 
 ## 참고 자료
 
-[ActiveXObject 개체 (JavaScript)](https://docs.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/scripting-articles/7sw4ddf8%28v=vs.84%29)
+[ActiveXObject 개체 (JavaScript)](https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/scripting-articles/7sw4ddf8%28v=vs.84%29)
 
-[Microsoft MSDN 라이브러리: CreateObject 함수 (VBScript)](https://docs.microsoft.com/en-us/previous-versions//dcw63t7z%28v=vs.85%29)
+[Microsoft Learn: CreateObject 함수 (VBScript)](https://learn.microsoft.com/en-us/previous-versions/dcw63t7z%28v=vs.85%29)

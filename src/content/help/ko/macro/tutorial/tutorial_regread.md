@@ -26,4 +26,4 @@ JavaScript에서 문자열 안에 백슬래시 "\\"를 포함하려면 그 앞�
 
 ## 참고 자료
 
-[Microsoft MSDN 라이브러리: RegRead 메서드](https://docs.microsoft.com/en-us/previous-versions//x05fawxd(v=vs.85))
+[Microsoft Learn: RegRead 메서드](https://learn.microsoft.com/en-us/previous-versions/x05fawxd(v=vs.85))

@@ -29,6 +29,21 @@ str = document.GetLine( yLine [, nFlags ] )
 | eeGetLineView | 指定显示坐标。 |
 | eeGetLineWithNewLines | 在文本中添加换行符。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示前三行。
+
+```javascript
+str = "";
+nLines = document.GetLines();
+for( y = 1; y <= nLines && y <= 3; y++ ) {
+	str += document.GetLine( y ) + "\r\n";
+}
+alert( str );
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

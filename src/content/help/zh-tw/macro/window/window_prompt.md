@@ -37,6 +37,19 @@ strAnswer = prompt( strMessage, strDefault[, flags] )
 
 如果選擇 **確定** 按鈕，則返回使用者在文字方塊中輸入的字串；如果選擇 **取消** 按鈕，則返回空字串。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會要求輸入行號，並將游標移動到該行。
+
+```javascript
+str = prompt( "Line number", "1" );
+if( str != "" ) {
+	document.selection.SetActivePoint( eePosLogical, 1, parseInt( str, 10 ) );
+}
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。`flags` 參數是在版本 20.3 中新增的。

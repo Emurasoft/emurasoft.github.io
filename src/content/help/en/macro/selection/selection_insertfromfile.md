@@ -35,6 +35,16 @@ Specifies a combination of the following values:
 | eeOpenDetectCharset | Detects HTML/XML Charset. |
 | eeOpenDetectAll | Detects all encodings. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example inserts the text of a file at the cursor.
+
+```javascript
+document.selection.InsertFromFile( "C:\\Test\\file.txt", eeEncodingUTF8, 0 );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

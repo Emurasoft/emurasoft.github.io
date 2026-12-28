@@ -1,5 +1,7 @@
 # FontItem Object
 
+This object is the font of one of the font categories, such as Japanese. To get it, use the [`FontList` collection](../font_list/index).
+
 ## Properties
 
 | Property | Description |

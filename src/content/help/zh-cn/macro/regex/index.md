@@ -1,5 +1,7 @@
 # Regex 对象
 
+此对象使用 EmEditor 的正则表达式搜索字符串。要获取此对象，请使用 [`editor.regex`](../editor/regex)。另请参阅[收集或更改匹配的字符串 (教程)](../tutorial/tutorial_matches)。
+
 ## 属性
 
 | 属性 | 说明 |
@@ -22,6 +24,24 @@
 | [`Find`](find) | 在指定的字符串中搜索正则表达式，如果找到匹配，则返回 Matches 集合。 |
 | [`Replace`](replace) | 在指定的字符串中搜索正则表达式，并替换为指定的字符串。 |
 | [`Test`](test) | 测试正则表达式是否与指定字符串成功匹配。 |
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示文档中的所有数字。
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+re.Global = true;
+strText = document.Text;
+str = "";
+while( m = re.Find( strText ) ) {
+	str += m.Item( 0 ).Value + "\r\n";
+}
+alert( str );
+```
 
 ## 版本
 

@@ -1,5 +1,7 @@
 # Point 物件
 
+此物件是文件中的一個位置。[`LogicalToView`](../document/logicaltoview)、[`SerialToLogical`](../document/serialtological) 和 [`ViewToLogical`](../document/viewtological) 方法會傳回此物件。
+
 ## 屬性
 
 | 屬性 | 說明 |

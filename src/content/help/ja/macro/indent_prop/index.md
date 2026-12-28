@@ -1,5 +1,7 @@
 # IndentProp オブジェクト
 
+このオブジェクトには、構成のプロパティの [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の設定が含まれています。取得するには、[`Config` オブジェクト](../config/index)の [`Indent`](../config/indent) プロパティを使用します。設定を変更した後は、[`Save` メソッド](../config/save)を呼び出してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |

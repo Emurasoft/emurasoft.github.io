@@ -72,6 +72,16 @@ Specifies the maximum number of splits per cell. If omitted or 0 is specified, t
 
 The return value is the number of lines in the new document.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example joins two open CSV documents by their first columns.
+
+```javascript
+n = editor.Join( eeJoinIncludeAll1, "names.csv", ":1", "cities.csv", ":1", "names.csv>:1,names.csv>:2,cities.csv>:2" );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 14.8 or later.

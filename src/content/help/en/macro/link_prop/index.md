@@ -1,5 +1,7 @@
 # LinkProp Object
 
+This object has the settings of the [**Link** page](../../dlg/properties/link/index) of **Configuration Properties**. To get it, use the [`Link`](../config/link) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

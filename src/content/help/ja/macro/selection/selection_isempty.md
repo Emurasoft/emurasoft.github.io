@@ -14,6 +14,18 @@ bEmpty = document.selection.IsEmpty;
 bEmpty = document.selection.IsEmpty
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、何も選択されていない場合に、カーソル位置の単語を選択します。
+
+```javascript
+if( document.selection.IsEmpty ) {
+	document.selection.SelectWord();
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

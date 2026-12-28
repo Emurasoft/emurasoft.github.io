@@ -56,6 +56,16 @@ document.selection.ExtractFrequent [ nType [, nFlags [, nCsvFormat [, nNumOfLine
 
 必须启用窗口标签页。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在新文档中列出文档中的常用单词。
+
+```javascript
+document.selection.ExtractFrequent( eeFreqTypeWords );
+```
+
 ## 版本
 
 支持 EmEditor Professional Version 21.9 或之后的版本。

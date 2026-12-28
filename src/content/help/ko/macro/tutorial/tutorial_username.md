@@ -20,4 +20,4 @@ alert "User Name = " & WshNetwork.UserName
 
 ## 참고 자료
 
-[Microsoft MSDN 라이브러리: UserName 속성](https://docs.microsoft.com/en-us/previous-versions/3fxhka75(v=vs.71))
+[Microsoft Learn: UserName 속성](https://learn.microsoft.com/en-us/previous-versions/3fxhka75(v=vs.71))

@@ -2,7 +2,7 @@
 
 |  |  |
 | --- | --- |
-| eeEncodingSystemDefault (65536) | [시스템 기본 인코딩](../../glossary/index) |
+| eeEncodingSystemDefault (65536) | [시스템 기본 인코딩](../../glossary/systemdefaultencoding) |
 | eeEncodingUnicode (65537) | 유니코드 (UTF-16LE) |
 | eeEncodingUnicodeBigendian (65538) | 유니코드 (UTF-16BE) |
 | eeEncodingUTF8 (65001) | 유니코드 (UTF-8) |

@@ -56,6 +56,16 @@ Optional. Specifies strings to be ignored while counting frequent strings. Multi
 
 Window Tabs must be enabled.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example lists the frequent words of the document in a new document.
+
+```javascript
+document.selection.ExtractFrequent( eeFreqTypeWords );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 21.9 or later.

@@ -29,6 +29,21 @@ str = document.GetLine( yLine [, nFlags ] )
 | eeGetLineView | 보기 좌표를 지정합니다. |
 | eeGetLineWithNewLines | 텍스트에 개행 코드를 추가합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 처음 세 줄을 표시합니다.
+
+```javascript
+str = "";
+nLines = document.GetLines();
+for( y = 1; y <= nLines && y <= 3; y++ ) {
+	str += document.GetLine( y ) + "\r\n";
+}
+alert( str );
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

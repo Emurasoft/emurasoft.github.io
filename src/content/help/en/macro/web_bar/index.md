@@ -1,5 +1,7 @@
 # WebBar Object
 
+This object is the Web Browser of EmEditor. To use it, write `WebBar`. A V8 macro can also read the contents of a page, with the `onLoad` function and the `web` object. See [Read a Web Page (Tutorial)](../tutorial/tutorial_webpage).
+
 ## Properties
 
 | Property | Description |

@@ -24,6 +24,16 @@ strName = editor.GetUnicodeName( strChar )
 
 返回值是指定的字元或字串的 Unicode 名。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示「A」的 Unicode 名稱。
+
+```javascript
+alert( editor.GetUnicodeName( "A" ) );
+```
+
 ## 版本
 
 支援 EmEditor Professional v19.1 或之後的版本。

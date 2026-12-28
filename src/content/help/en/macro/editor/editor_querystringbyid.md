@@ -54,6 +54,16 @@ Specifies an integer indicating the Command ID to query. Only the following comm
 
 Returns a string whose meaning depends on the nID parameter. If the nID parameter is invalid, the method returns an empty string.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the path of the most recent document.
+
+```javascript
+alert( editor.QueryStringByID( 4609 ) );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

@@ -1,5 +1,7 @@
 # clipboardData 物件
 
+此物件可讀取和寫入剪貼簿。若要使用此物件，請寫 `clipboardData`。
+
 ## 方法
 
 | 方法 | 說明 |

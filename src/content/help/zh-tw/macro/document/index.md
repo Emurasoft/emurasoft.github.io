@@ -1,5 +1,7 @@
 # Document 物件
 
+此物件是一個開啟的文件。若要使用作用中的文件，請寫 `document`。若要使用其他文件，請參閱 [`Documents` 集合](../documents/index)。另請參閱[處理所有開啟的文件 (教學)](../tutorial/tutorial_documents)。
+
 ## 屬性
 
 | 屬性 | 說明 |

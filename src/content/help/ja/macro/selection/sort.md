@@ -83,6 +83,17 @@ R と V では (+/-) の効果がないため、省略します。
 
 並べ替えで使用するロケールを指定します。これが空の場合、カスタマイズ ダイアログ ボックスで指定されているロケールを使用します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、選択範囲内のカンマ区切りの文字列を並べ替え、重複する文字列を削除します。
+
+```javascript
+document.selection.SelectAll();
+document.selection.Sort( ",", "A+", eeRemoveDuplicates );
+```
+
 ## バージョン
 
 EmEditor Professional Version 22.1 以上で利用できます。

@@ -38,7 +38,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 | \\xXX |  | 두 자리 16진수로 지정한 인코딩의 Latin-1 문자. |
 | \\uXXXX |  | 네 자리 16진수로 지정한 인코딩의 유니코드 문자. |
 
-### ![참조 링크 아이콘](../../images/g.webp) 참조:  [JScript \ 특수 문자 (Microsoft MSDN 라이브러리)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar\#String_literals)
+### ![참조 링크 아이콘](../../images/g.webp) 참조:  [JScript \ 특수 문자 (Microsoft Learn)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar\#String_literals)
 
 ### \[VBScript\]
 
@@ -52,7 +52,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 | vbTab | Chr(9) | 가로 탭. |
 | vbVerticalTab | Chr(11) | 세로 탭. |
 
-### ![참조 링크 아이콘](../../images/g.webp) 참조:  [VBScript \ 문자열 상수 (Microsoft MSDN 라이브러리)](https://docs.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/scripting-articles/hh277t8e(v=vs.84))
+### ![참조 링크 아이콘](../../images/g.webp) 참조:  [VBScript \ 문자열 상수 (Microsoft Learn)](https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/scripting-articles/hh277t8e(v=vs.84))
 
 ## 팁
 

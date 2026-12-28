@@ -31,6 +31,16 @@ ShowTip strTip, flags
 | eeShowTipCurrentMouse | マウス ポインター位置にツール チップを表示します。 |
 | eeShowTipHide | 既にツール チップが表示されている場合、非表示にします。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、選択範囲の文字数を、カーソル位置にツール チップで表示します。
+
+```javascript
+ShowTip( document.selection.Text.length + " characters", eeShowTipCurrentCaret );
+```
+
 ## バージョン
 
 EmEditor Professional Version 16.9 以上で利用できます。

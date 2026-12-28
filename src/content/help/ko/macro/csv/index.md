@@ -1,5 +1,7 @@
 # Csv 개체
 
+이 개체에는 CSV 형식의 설정이 들어 있습니다. 현재 문서의 형식을 가져오려면 `document.Csv`를 사용합니다. 다른 형식을 가져오려면 [`CsvList` 컬렉션](../csv_list/index)을 사용합니다. [CSV 다루기 (튜토리얼)](../tutorial/tutorial_csv)도 참조하십시오.
+
 ## 속성
 
 | 속성 | 설명 |
@@ -22,6 +24,17 @@
 ## 참고
 
 `Csv` 개체의 속성에 대한 변경 내용은 해당 컬렉션을 Editor 개체의 [`CsvList` 속성](../editor/csv_list)에 할당할 때만 저장됩니다(예: `editor.CsvList = csvs;`).
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 문서의 CSV 형식 설정을 표시합니다.
+
+```javascript
+mycsv = document.Csv;
+alert( mycsv.Name + "\r\n" + mycsv.Delimiter + "\r\n" + mycsv.Heading );
+```
 
 ## 버전
 

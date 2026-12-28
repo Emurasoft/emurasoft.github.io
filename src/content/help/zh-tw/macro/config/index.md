@@ -1,5 +1,7 @@
 # Config 物件
 
+此物件包含組態的所有設定。若要取得目前文件的組態，請使用 `document.Config`。若要取得其他組態，請使用 [`Configs` 集合](../configs/index)。另請參閱[讀取和變更設定 (教學)](../tutorial/tutorial_settings)。
+
 ## 屬性
 
 | 屬性 | 說明 |
@@ -32,6 +34,17 @@
 | [`Load`](load) | 載入一個組態。 |
 | [`Reset`](reset) | 重設目前的組態。 |
 | [`Save`](save) | 儲存目前的組態。 |
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示目前組態的名稱和 Tab 大小。
+
+```javascript
+cfg = document.Config;
+alert( cfg.Name + ": " + cfg.Indent.TabColumns );
+```
 
 ## 版本
 

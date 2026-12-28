@@ -41,7 +41,7 @@ languages.
 | \\xXX |  | The Latin-1 character with the encoding specified by the two hexadecimal digits. |
 | \\uXXXX |  | The Unicode character with the encoding specified by the four hexadecimal digits. |
 
-### ![Reference link icon](../../images/g.webp) Reference:  [JScript \ Special Characters (Microsoft MSDN Library)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar\#String_literals)
+### ![Reference link icon](../../images/g.webp) Reference:  [JScript \ Special Characters (Microsoft Learn)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar\#String_literals)
 
 ### \[VBScript\]
 
@@ -55,7 +55,7 @@ languages.
 | vbTab | Chr(9) | Horizontal tab. |
 | vbVerticalTab | Chr(11) | Vertical tab. |
 
-### ![Reference link icon](../../images/g.webp) Reference:  [VBScript \ String Constants (Microsoft MSDN Library)](https://docs.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/scripting-articles/hh277t8e(v=vs.84))
+### ![Reference link icon](../../images/g.webp) Reference:  [VBScript \ String Constants (Microsoft Learn)](https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/scripting-articles/hh277t8e(v=vs.84))
 
 ## Tips
 

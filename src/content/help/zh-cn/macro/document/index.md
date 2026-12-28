@@ -1,5 +1,7 @@
 # Document 对象
 
+此对象是一个打开的文档。要使用活动文档，请写 `document`。要使用其他文档，请参阅 [`Documents` 集合](../documents/index)。另请参阅[处理所有打开的文档 (教程)](../tutorial/tutorial_documents)。
+
 ## 属性
 
 | 属性 | 说明 |

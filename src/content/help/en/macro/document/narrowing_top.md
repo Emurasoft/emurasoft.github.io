@@ -16,6 +16,17 @@ n = document.NarrowingTop
 document.NarrowingTop = n
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example allows editing only from line 2 through line 3.
+
+```javascript
+document.NarrowingTop = 1;
+document.NarrowingBottom = 3;
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 14.6 or later.

@@ -45,6 +45,23 @@ document.selection.SetActivePoint nFlags, xPos, yPos [, bExtend [, iSel ] ]
 
 省略可能。複数選択の場合、1 から始まる選択のインデックスを指定します。0 を指定するか省略すると、通常の選択を指定します。1 以上を指定した場合、 `nFlags` には eePosLogical を指定する必要があります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソルを 3 行目の先頭に移動します。
+
+```javascript
+document.selection.SetActivePoint( eePosLogical, 1, 3 );
+```
+
+次の例では、2 行目の先頭から 4 行目の先頭までを選択します。
+
+```javascript
+document.selection.SetActivePoint( eePosLogical, 1, 2 );
+document.selection.SetActivePoint( eePosLogical, 1, 4, true );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。ただし、 `bExtend` パラメーターは

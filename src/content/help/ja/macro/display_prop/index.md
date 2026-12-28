@@ -1,5 +1,7 @@
 # DisplayProp オブジェクト
 
+このオブジェクトには、構成のプロパティの [\[表示\] ページ](../../dlg/properties/display/index) の設定が含まれています。取得するには、[`Config` オブジェクト](../config/index)の [`Display`](../config/display) プロパティを使用します。設定を変更した後は、[`Save` メソッド](../config/save)を呼び出してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |

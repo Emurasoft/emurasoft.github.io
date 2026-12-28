@@ -31,6 +31,16 @@ ShowTip strTip, flags
 | eeShowTipCurrentMouse | 在鼠标指针位置显示工具提示。 |
 | eeShowTipHide | 如果已经显示，隐藏工具提示。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在光标处以工具提示显示选区中的字符数。
+
+```javascript
+ShowTip( document.selection.Text.length + " characters", eeShowTipCurrentCaret );
+```
+
 ## 版本
 
 支持 EmEditor 16.9 或之后的版本。

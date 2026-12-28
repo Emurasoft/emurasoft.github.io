@@ -37,6 +37,19 @@ strAnswer = prompt( strMessage, strDefault[, flags] )
 
 \[OK\] ボタンを選択した場合は、テキスト ボックスに入力された文字列を返します。\[キャンセル\] ボタンを選択した場合は、空の文字列を返します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、行番号の入力を求め、その行にカーソルを移動します。
+
+```javascript
+str = prompt( "Line number", "1" );
+if( str != "" ) {
+	document.selection.SetActivePoint( eePosLogical, 1, parseInt( str, 10 ) );
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。`flags` パラメーターは Version 20.3 で追加されました。

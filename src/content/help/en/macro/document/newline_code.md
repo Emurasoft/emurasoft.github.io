@@ -27,6 +27,18 @@ Returns one of the following values.
 | eeLfOnly | LF only |
 | eeNewlineMixed | Mixed |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays a message if the document contains different newline characters.
+
+```javascript
+if( document.NewlineCode == eeNewlineMixed ) {
+	alert( "Different newline characters" );
+}
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 17.6 or later.

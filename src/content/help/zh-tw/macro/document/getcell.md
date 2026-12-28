@@ -34,6 +34,17 @@ str = document.GetCell( yLine, iColumn, flags )
 | eeCellIncludeQuotes | 返回的文字包括兩端的雙引號（如果有），但不包括分隔符。 |
 | eeCellIncludeQuotesAndDelimiter | 返回的文字包括兩端的雙引號和分隔符（如果有）。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示第 2 行第 1 欄的儲存格。
+
+```javascript
+str = document.GetCell( 2, 1, eeCellIncludeNone );
+alert( str );
+```
+
 ## 版本
 
 支援 EmEditor Professional 14.7 或之後的版本。

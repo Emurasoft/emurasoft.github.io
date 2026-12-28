@@ -54,6 +54,16 @@ str = editor.QueryStringByID( nID )
 
 返回字串，該字串取決於 nID 參數的含義。如果 nID 參數無效，該方法會返回一個空字串。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示最近使用的文件的路徑。
+
+```javascript
+alert( editor.QueryStringByID( 4609 ) );
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

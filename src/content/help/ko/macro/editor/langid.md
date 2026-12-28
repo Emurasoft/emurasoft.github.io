@@ -1,6 +1,6 @@
 # LangID 속성 (Editor 개체)
 
-현재 선택된 언어 ID를 검색합니다. 이 값은 [Microsoft에서 할당한 로캘 ID](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-lcid/a9eac961-e77d-41a6-90a5-ce1a8b0cdb9c) 중 하나입니다.
+현재 선택된 언어 ID를 검색합니다. 이 값은 [Microsoft에서 할당한 로캘 ID](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-lcid/a9eac961-e77d-41a6-90a5-ce1a8b0cdb9c) 중 하나입니다.
 
 ### \[JavaScript\]
 

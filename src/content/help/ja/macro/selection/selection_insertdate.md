@@ -29,6 +29,16 @@ document.selection.InsertDate nFlags
 
 時刻と日付の形式は、 \[カスタマイズ\] ダイアログ ボックスの [\[形式\] ページ](../../dlg/customize/format/index) で設定できます。 \[システムの形式を使用する\] チェック ボックスがオンの場合は、Windows で設定された形式が使用されます。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、日付と時刻を挿入します。
+
+```javascript
+document.selection.InsertDate( eeDateDateTime );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

@@ -20,6 +20,18 @@ DiscardUndo = b
 
 매크로가 끝나면 이 속성은 false로 재설정됩니다. Window 개체가 EmEditor 창이 아니면 오류가 발생합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 매우 큰 파일에서 실행 취소 정보를 보관하지 않고 문자열을 바꿉니다.
+
+```javascript
+DiscardUndo = true;
+document.selection.Replace( "apple", "orange", eeReplaceAll );
+DiscardUndo = false;
+```
+
 ## 버전
 
 EmEditor Professional 버전 14.4 이상에서 지원됩니다.

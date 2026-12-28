@@ -89,6 +89,23 @@ option: 從下表中選擇一個排序選項：
 
 指定排序的地區設定資訊，例如："en-US"。如果該值為空，將使用在自訂對話方塊中「排序」頁面上指定的地區設定資訊。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會以遞增順序排序所有行，並忽略大小寫。
+
+```javascript
+document.Sort( "A+", eeSortIgnoreCase );
+```
+
+以下範例會依第 3 欄的數字，以遞減順序排序 CSV 文件。第一行會保持在頂端。
+
+```javascript
+document.HeadingLines = 1;
+document.Sort( "3>N-", 0 );
+```
+
 ## 版本
 
 支援 EmEditor Professional 16.4 或之後的版本。

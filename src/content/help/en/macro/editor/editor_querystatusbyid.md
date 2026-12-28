@@ -32,6 +32,18 @@ Returns a combination of the following values.
 | eeStatusEnabled | The command is enabled. |
 | eeStatusLatched | The command is checked. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example turns off the wrapping of lines if it is on. The ID of the No Wrap command is 4208.
+
+```javascript
+if( !( editor.QueryStatusByID( 4208 ) & eeStatusLatched ) ) {
+	editor.ExecuteCommandByID( 4208 );
+}
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

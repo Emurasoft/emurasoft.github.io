@@ -39,6 +39,23 @@ CSV 文書がアクティブな場合、重複行を調べる列の 1 を基底�
 
 戻り値は、見つかった重複行の数になります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、重複行を削除し、その行数を表示します。
+
+```javascript
+nCount = document.DeleteDuplicates();
+alert( nCount + " duplicate lines" );
+```
+
+次の例では、CSV 文書の 1 列目だけを比較し、重複行を削除する代わりにブックマークを設定します。
+
+```javascript
+nCount = document.DeleteDuplicates( "1", eeBookmark );
+```
+
 ## バージョン
 
 EmEditor Professional Version 16.4 以上で利用できます。

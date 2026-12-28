@@ -45,6 +45,23 @@ true，那麼選區的活動端會移動到要延伸的地方，而定位端則�
 
 選用。指定選定內容的索引，以 1 為基準。如果 0 被指定或省略，會指定標準選擇。如果指定 1 或更大值，則 `nFlags` 參數必須為 eePosLogical。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將游標移動到第 3 行的開頭。
+
+```javascript
+document.selection.SetActivePoint( eePosLogical, 1, 3 );
+```
+
+以下範例會從第 2 行的開頭選取到第 4 行的開頭。
+
+```javascript
+document.selection.SetActivePoint( eePosLogical, 1, 2 );
+document.selection.SetActivePoint( eePosLogical, 1, 4, true );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

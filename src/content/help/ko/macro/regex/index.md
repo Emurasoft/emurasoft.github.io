@@ -1,5 +1,7 @@
 # Regex 개체
 
+이 개체는 EmEditor의 정규식으로 문자열을 검색합니다. 이 개체를 가져오려면 [`editor.regex`](../editor/regex)를 사용합니다. [일치하는 문자열 수집 및 변경 (튜토리얼)](../tutorial/tutorial_matches)도 참조하십시오.
+
 ## 속성
 
 | 속성 | 설명 |
@@ -22,6 +24,24 @@
 | [`Find`](find) | 지정한 문자열에서 정규식을 검색하고, 일치 항목이 있으면 Matches 컬렉션을 반환합니다. |
 | [`Replace`](replace) | 지정한 문자열에서 정규식을 검색하여 지정한 문자열로 바꿉니다. |
 | [`Test`](test) | 정규식이 지정한 문자열과 일치하는지 테스트합니다. |
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서에 있는 모든 숫자를 표시합니다.
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+re.Global = true;
+strText = document.Text;
+str = "";
+while( m = re.Find( strText ) ) {
+	str += m.Item( 0 ).Value + "\r\n";
+}
+alert( str );
+```
 
 ## 버전
 

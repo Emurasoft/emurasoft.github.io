@@ -39,6 +39,23 @@ Specifies a combination of the following values. If this is omitted, no flags ar
 
 The return value is the number of duplicate lines that were found.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example deletes duplicate lines, and displays the number of the lines.
+
+```javascript
+nCount = document.DeleteDuplicates();
+alert( nCount + " duplicate lines" );
+```
+
+The following example compares only column 1 of a CSV document, and bookmarks the duplicate lines instead of deleting them.
+
+```javascript
+nCount = document.DeleteDuplicates( "1", eeBookmark );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 16.4 or later.

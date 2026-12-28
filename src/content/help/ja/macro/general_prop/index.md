@@ -1,5 +1,7 @@
 # GeneralProp オブジェクト
 
+このオブジェクトには、構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の設定が含まれています。取得するには、[`Config` オブジェクト](../config/index)の [`General`](../config/general) プロパティを使用します。設定を変更した後は、[`Save` メソッド](../config/save)を呼び出してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |

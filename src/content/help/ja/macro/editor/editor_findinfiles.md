@@ -90,6 +90,17 @@ Windows で使用されるエンコードを指定します。0 を指定する�
 
 戻り値は検索したすべてのファイル内で一致した文字列を含む行数になります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、フォルダーとそのサブフォルダーのテキスト ファイルから「apple」を検索し、結果をアウトプット バーに表示します。
+
+```javascript
+n = editor.FindInFiles( "apple", "C:\\Test\\*.txt", eeFindRecursive | eeFindOutput );
+alert( n );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.02 以上で利用できます。

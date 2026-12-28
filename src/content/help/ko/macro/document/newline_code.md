@@ -27,6 +27,18 @@ nNewlineCode = document.NewlineCode
 | eeLfOnly | LF만 |
 | eeNewlineMixed | 혼합 |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서에 서로 다른 개행 문자가 섞여 있으면 메시지를 표시합니다.
+
+```javascript
+if( document.NewlineCode == eeNewlineMixed ) {
+	alert( "Different newline characters" );
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 17.6 이상에서 지원됩니다.

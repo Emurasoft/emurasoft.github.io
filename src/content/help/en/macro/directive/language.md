@@ -63,12 +63,7 @@ ProgID for that language.
 
 ## Notes
 
-If a scripting language other than JavaScript or VBScript is used, Macro constants (beginning with "ee") will not be defined. To use these constants, you must specify these constants as integer values. These values can be inspected, for instance,
-by running the following line with JavaScript:
-
-```javascript
-alert( eeEncodingSystemDefault );
-```
+If a scripting language other than JavaScript or VBScript is used, Macro constants (beginning with "ee") will not be defined. To use these constants, you must specify these constants as integer values. The values of the constants are listed in [Values of Constants (Constants)](../const/const_values).
 
 These constant values might be changed in the future.
 

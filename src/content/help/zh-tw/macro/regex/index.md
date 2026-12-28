@@ -1,5 +1,7 @@
 # Regex 物件
 
+此物件使用 EmEditor 的規則運算式來搜尋字串。若要取得此物件，請使用 [`editor.regex`](../editor/regex)。另請參閱[收集或變更符合的字串 (教學)](../tutorial/tutorial_matches)。
+
 ## 屬性
 
 | 屬性 | 說明 |
@@ -22,6 +24,24 @@
 | [`Find`](find) | 在指定的字串中搜尋規則運算式，如果找到符合的項目，則返回 Matches 集合。 |
 | [`Replace`](replace) | 在指定的字串中搜尋規則運算式，並取代為指定的字串。 |
 | [`Test`](test) | 測試規則運算式是否與指定的字串相符。 |
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示文件中的所有數字。
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+re.Global = true;
+strText = document.Text;
+str = "";
+while( m = re.Find( strText ) ) {
+	str += m.Item( 0 ).Value + "\r\n";
+}
+alert( str );
+```
 
 ## 版本
 

@@ -83,6 +83,17 @@ option：從下表中選擇一種排序選項：
 
 指定排序的地區設定資訊，例如："en-US"。如果該值為空或被省略，將使用在自訂對話方塊中「排序」頁面上指定的地區設定資訊。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會排序選取範圍中以逗號分隔的字串，並移除重複的字串。
+
+```javascript
+document.selection.SelectAll();
+document.selection.Sort( ",", "A+", eeRemoveDuplicates );
+```
+
 ## 版本
 
 支援 EmEditor Professional 22.1 或之後的版本。

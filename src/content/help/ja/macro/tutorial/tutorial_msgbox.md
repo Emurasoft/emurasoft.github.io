@@ -21,4 +21,4 @@ n = WshShell.Popup( "Continue?", 0, "EmEditor", 3 )
 
 ## 参考
 
-[Microsoft MSDN Library: Popup Method](https://docs.microsoft.com/en-us/previous-versions//x83z1d9f(v=vs.85))
+[Microsoft Learn: Popup Method](https://learn.microsoft.com/en-us/previous-versions/x83z1d9f(v=vs.85))

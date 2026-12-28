@@ -1,5 +1,7 @@
 # Interface Object
 
+This object exchanges text and a position with a plug-in that supports it. To use it, write `Interface`.
+
 ## Properties
 
 | Property | Description |

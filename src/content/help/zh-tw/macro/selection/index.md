@@ -1,5 +1,7 @@
 # Selection 物件
 
+此物件是文件的選取範圍或游標。它可以變更、移動、尋找和取代文字。若要使用此物件，請寫 `document.selection`。另請參閱[使用多重選取 (教學)](../tutorial/tutorial_selections)。
+
 ## 屬性
 
 | 屬性 | 說明 |

@@ -1,5 +1,7 @@
 # KeyboardItem 物件
 
+此物件是組態的一個快速鍵。若要取得此物件，請使用 [`KeyboardList` 集合](../keyboard_list/index)。
+
 ## 屬性
 
 | 屬性 | 說明 |

@@ -14,6 +14,18 @@ bEmpty = document.selection.IsEmpty;
 bEmpty = document.selection.IsEmpty
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 아무것도 선택되어 있지 않으면 커서 위치의 단어를 선택합니다.
+
+```javascript
+if( document.selection.IsEmpty ) {
+	document.selection.SelectWord();
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

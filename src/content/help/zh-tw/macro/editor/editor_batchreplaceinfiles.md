@@ -76,6 +76,20 @@ nFound = editor.BatchReplaceInFiles( filters, strPath, nFlags[, nEncoding[, strF
 建議將 eeReplaceBackup 指定為 `nFlags` 並儲存備份。
 如果備份資料夾中存在相同的檔案名，則新備份將覆蓋舊檔案。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會在資料夾的文字檔案中，將「apple」取代為「orange」，並將「banana」取代為「lemon」。原始檔案會儲存在備份資料夾中。
+
+```javascript
+fs = editor.filters;
+fs.AddReplace( "apple", "orange", 0 );
+fs.AddReplace( "banana", "lemon", 0 );
+n = editor.BatchReplaceInFiles( fs, "C:\\Test\\*.txt", eeReplaceBackup, 0, "", "C:\\Backup" );
+alert( n );
+```
+
 ## 版本
 
 支援 EmEditor Professional 20.0 或之後的版本。

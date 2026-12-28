@@ -63,6 +63,19 @@ nFound = document.selection.BatchFind( filters, nFlags[, nExFlags] )
 
 文字列が見つかった場合は 1 を返します。見つからない場合は 0 を返します。ただし、eeFindCount、eeFindBookmark、eeFindSelectAll、eeFindExtract フラグが指定されている場合、戻り値は文書内で一致した文字列の数になります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、「apple」または「banana」を含む行にブックマークを設定します。
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple", 0 );
+fs.AddFind( "banana", 0 );
+document.selection.BatchFind( fs, eeFindBookmark );
+```
+
 ## バージョン
 
 EmEditor Professional Version 19.9 以上で利用できます。

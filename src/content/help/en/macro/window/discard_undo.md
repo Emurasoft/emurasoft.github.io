@@ -20,6 +20,18 @@ DiscardUndo = b
 
 This property is set to false when the macro ends. An error occurs if the Window object is not the EmEditor window.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example replaces strings in a very large file without keeping the information for Undo.
+
+```javascript
+DiscardUndo = true;
+document.selection.Replace( "apple", "orange", eeReplaceAll );
+DiscardUndo = false;
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 14.4 or later.

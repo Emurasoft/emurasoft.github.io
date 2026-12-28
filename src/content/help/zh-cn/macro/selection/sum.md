@@ -14,6 +14,17 @@ v = document.selection.Sum;
 v = document.selection.Sum
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示第 3 列的总和与平均值。
+
+```javascript
+document.selection.SelectColumn( 3 );
+alert( document.selection.Sum + " / " + document.selection.Average );
+```
+
 ## 版本
 
 支持 EmEditor Professional v21.5 或之后的版本。

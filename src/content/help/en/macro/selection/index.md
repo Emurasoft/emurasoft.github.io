@@ -1,5 +1,7 @@
 # Selection Object
 
+This object is the selection or the cursor of a document. It changes, moves, finds, and replaces text. To use it, write `document.selection`. See also [Work with Two or More Selections (Tutorial)](../tutorial/tutorial_selections).
+
 ## Properties
 
 | Property | Description |

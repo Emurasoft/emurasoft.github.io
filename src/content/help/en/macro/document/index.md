@@ -1,5 +1,7 @@
 # Document Object
 
+This object is an open document. To use the active document, write `document`. To use another one, see the [`Documents` collection](../documents/index). See also [Work with All Open Documents (Tutorial)](../tutorial/tutorial_documents).
+
 ## Properties
 
 | Property | Description |

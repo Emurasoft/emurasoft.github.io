@@ -1,5 +1,7 @@
 # NoWrapProp Object
 
+This object has the settings of the [**No Wrap** page](../../dlg/properties/no_wrap/index) of **Configuration Properties**. To get it, use the [`NoWrap`](../config/no_wrap) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

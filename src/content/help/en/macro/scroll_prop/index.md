@@ -1,5 +1,7 @@
 # ScrollProp Object
 
+This object has the settings of the [**Scroll** page](../../dlg/properties/scroll/index) of **Configuration Properties**. To get it, use the [`Scroll`](../config/scroll) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

@@ -42,6 +42,17 @@ eeRegConfig、eeRegEmEditorPlugins または eeRegEmEditorUsers が選択され�
 
 保存するデータを指定します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、マクロを実行した回数を数えます。
+
+```javascript
+n = editor.GetProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", 0 );
+editor.WriteProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", n + 1 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 8.00 以上で利用できます。

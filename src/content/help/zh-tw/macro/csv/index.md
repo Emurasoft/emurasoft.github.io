@@ -1,5 +1,7 @@
 # Csv 物件
 
+此物件包含 CSV 格式的設定。若要取得目前文件的格式，請使用 `document.Csv`。若要取得其他格式，請使用 [`CsvList` 集合](../csv_list/index)。另請參閱[處理 CSV (教學)](../tutorial/tutorial_csv)。
+
 ## 屬性
 
 | 屬性 | 說明 |
@@ -22,6 +24,17 @@
 ## 備註
 
 只有將 `Csv` 物件所屬的集合分配給 Editor 物件的 [`CsvList` 屬性](../editor/csv_list) 時 (例如 `editor.CsvList = csvs;`)，對其屬性所做的變更才會被儲存。
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示目前文件的 CSV 格式的設定。
+
+```javascript
+mycsv = document.Csv;
+alert( mycsv.Name + "\r\n" + mycsv.Delimiter + "\r\n" + mycsv.Heading );
+```
 
 ## 版本
 

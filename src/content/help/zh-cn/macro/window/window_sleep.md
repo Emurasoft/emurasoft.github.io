@@ -20,6 +20,16 @@ Sleep nMilliseconds
 
 指定以毫秒为单位的暂停时间。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例等待一秒钟。
+
+```javascript
+Sleep( 1000 );
+```
+
 ## 版本
 
 支持 EmEditor 4.02 或之后的版本。

@@ -1,5 +1,7 @@
 # FileSaveProp 物件
 
+此物件包含 **組態屬性** 中 [**儲存詳細資料**對話方塊](../../dlg/properties/file/save_details/index) 的設定。若要取得此物件，請使用 [`Config` 物件](../config/index)的 [`FileSave`](../config/file_save) 屬性。變更設定之後，請呼叫 [`Save` 方法](../config/save)。
+
 ## 屬性
 
 | 屬性 | 說明 |

@@ -29,4 +29,4 @@ End If
 
 ## 参考
 
-[Microsoft MSDN Library: CopyFile Method](https://docs.microsoft.com/en-us/previous-versions//e1wf9e7w(v=vs.85))
+[Microsoft Learn: CopyFile Method](https://learn.microsoft.com/en-us/previous-versions/e1wf9e7w(v=vs.85))

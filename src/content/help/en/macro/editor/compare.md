@@ -37,6 +37,7 @@ You can specify a combination of the following values.
 | eeCompareResetAfter | Resets comparison or synchronized scrolling mode and clears comparison results after comparison and report generation. eeCompareGenerateReport must also be specified. |
 | eeCompareRestorePos | Restores window positions when finished. |
 | eeCompareSplitVert | Splits the window vertically to display documents. |
+| eeCompareSplitViewOnly | Shows the two documents side by side in one window, without comparing them. |
 | eeCompareSwitchNoWrap | Switches to no wrap. |
 | eeCompareSyncCaret | Synchronizes cursor positions. |
 | eeCompareSyncScrollHorz | Synchronizes horizontal scrolling. |
@@ -74,6 +75,19 @@ The return value is one of the following values.
 | eeDiff | Two documents are NOT identical. |
 | eeMatched | Two documents are identical. |
 | eeMatchedIgnored | Two documents are identical except for ignored places. |
+
+## Examples
+
+### \[JavaScript\]
+
+The following example compares the first and the second documents of the group.
+
+```javascript
+n = editor.Compare( eeCompareQuality3 | eeCompareTileVert, ":1", ":2" );
+if( n == eeMatched ) {
+	alert( "Identical" );
+}
+```
 
 ## Version
 

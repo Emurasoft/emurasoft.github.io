@@ -1,5 +1,7 @@
 # IndentProp Object
 
+This object has the settings of the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index) of **Configuration Properties**. To get it, use the [`Indent`](../config/indent) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

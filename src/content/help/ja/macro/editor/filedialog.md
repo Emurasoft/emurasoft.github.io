@@ -76,6 +76,19 @@ strFileName = editor.FileDialog( nType [, nFlags [, strTitle [, strFilter [, nDe
 
 成功すると選択されたファイルの完全パスと名前を返します。ユーザーがキャンセルをクリックすると空の文字列を返します 。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、ユーザーがテキスト ファイルを選択し、そのファイルを開きます。
+
+```javascript
+strFile = editor.FileDialog( eeFileDialogOpen, eeFileDialogFileMustExist, "", "Text Files|*.txt|All Files|*.*||" );
+if( strFile != "" ) {
+	editor.OpenFile( strFile );
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 8.00 以上で利用できます。

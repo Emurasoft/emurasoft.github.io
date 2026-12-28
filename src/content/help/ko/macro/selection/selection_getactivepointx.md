@@ -31,6 +31,18 @@ xPos = document.selection.GetActivePointX( nFlags [, iSel ] )
 
 선택 사항입니다. 선택 영역의 1부터 시작하는 인덱스를 지정합니다. 0을 지정하거나 생략하면 일반 선택 영역이 지정됩니다. 1 이상을 지정하면 `nFlags` 매개 변수는 eePosLogical이어야 합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 커서의 위치를 표시합니다.
+
+```javascript
+x = document.selection.GetActivePointX( eePosLogical );
+y = document.selection.GetActivePointY( eePosLogical );
+alert( "Line " + y + ", Column " + x );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

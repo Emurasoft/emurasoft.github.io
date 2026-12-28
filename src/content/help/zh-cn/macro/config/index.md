@@ -1,5 +1,7 @@
 # Config 对象
 
+此对象包含一个配置的所有设置。要获取当前文档的配置，请使用 `document.Config`。要获取其他配置，请使用 [`Configs` 集合](../configs/index)。另请参阅[读取和更改设置 (教程)](../tutorial/tutorial_settings)。
+
 ## 属性
 
 | 属性 | 说明 |
@@ -32,6 +34,17 @@
 | [`Load`](load) | 加载一个配置。 |
 | [`Reset`](reset) | 重设当前配置。 |
 | [`Save`](save) | 保存当前配置。 |
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示当前配置的名称和制表符大小。
+
+```javascript
+cfg = document.Config;
+alert( cfg.Name + ": " + cfg.Indent.TabColumns );
+```
 
 ## 版本
 

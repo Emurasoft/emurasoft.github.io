@@ -40,7 +40,18 @@ eeRegConfig, eeRegEmEditorPlugins 또는 eeRegEmEditorUsers를 선택한 경우 
 
 `nDefault`
 
-값을 찾을 수 없거나 검색할 수 없는 경우의 기본값을 지정합니다.
+값을 찾을 수 없거나 검색할 수 없는 경우의 기본값을 지정합니다. 이 항목에 대한 EmEditor의 기본값을 검색하려면 `eeQueryDefault`를 지정합니다. EmEditor에 해당 항목이 없으면 오류가 발생합니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 매크로가 WriteProfileInt 메서드로 저장한 숫자를 표시합니다.
+
+```javascript
+n = editor.GetProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", 0 );
+alert( n );
+```
 
 ## 버전
 

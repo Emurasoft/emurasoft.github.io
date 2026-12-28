@@ -42,7 +42,18 @@ Specifies the name of the value to be retrieved.
 `nDefault`
 
 Specifies the default value in case the value is not found or
-cannot be retrieved.
+cannot be retrieved. Specify `eeQueryDefault` to retrieve the default value of EmEditor for this entry. If EmEditor does not have the entry, an error occurs.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the number that a macro saved with the WriteProfileInt method.
+
+```javascript
+n = editor.GetProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", 0 );
+alert( n );
+```
 
 ## Version
 

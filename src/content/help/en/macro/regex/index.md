@@ -1,5 +1,7 @@
 # Regex Object
 
+This object searches a string with the regular expressions of EmEditor. To get it, use [`editor.regex`](../editor/regex). See also [Collect or Change Matched Strings (Tutorial)](../tutorial/tutorial_matches).
+
 ## Properties
 
 | Property | Description |
@@ -22,6 +24,24 @@
 | [`Find`](find) | Searches the specified string for the regular expression and returns a Matches collection if a match is found. |
 | [`Replace`](replace) | Searches the specified string for the regular expression and replaces it with the specified string. |
 | [`Test`](test) | Tests whether the regular expression matches the specified string. |
+
+## Examples
+
+### \[JavaScript\]
+
+The following example displays all the numbers in the document.
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+re.Global = true;
+strText = document.Text;
+str = "";
+while( m = re.Find( strText ) ) {
+	str += m.Item( 0 ).Value + "\r\n";
+}
+alert( str );
+```
 
 ## Version
 

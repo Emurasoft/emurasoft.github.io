@@ -1,5 +1,7 @@
 # KeyboardItem 对象
 
+此对象是配置的一个快捷键。要获取此对象，请使用 [`KeyboardList` 集合](../keyboard_list/index)。
+
 ## 属性
 
 | 属性 | 说明 |

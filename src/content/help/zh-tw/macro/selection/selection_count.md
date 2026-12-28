@@ -14,6 +14,21 @@ NumOfSelections = document.selection.Count;
 NumOfSelections = document.selection.Count
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會選取所有「apple」，並顯示每個選取範圍的行號。
+
+```javascript
+document.selection.Find( "apple", eeFindSelectAll );
+str = "";
+for( i = 1; i <= document.selection.Count; i++ ) {
+	str += document.selection.GetTopPointY( eePosLogical, i ) + "\r\n";
+}
+alert( str );
+```
+
 ## 版本
 
 支援 EmEditor 13 或之後的版本。

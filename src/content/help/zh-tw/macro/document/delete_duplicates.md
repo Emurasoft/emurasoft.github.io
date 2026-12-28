@@ -39,6 +39,23 @@ nCount = document.DeleteDuplicates( [ strColumns, [ flags ] ] )
 
 返回值是找到的重複的行的數目。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會刪除重複行，並顯示重複行的數目。
+
+```javascript
+nCount = document.DeleteDuplicates();
+alert( nCount + " duplicate lines" );
+```
+
+以下範例只比較 CSV 文件的第 1 欄，並在重複行上設定書籤，而不刪除這些行。
+
+```javascript
+nCount = document.DeleteDuplicates( "1", eeBookmark );
+```
+
 ## 版本
 
 支援 EmEditor Professional 16.4 或之後的版本。

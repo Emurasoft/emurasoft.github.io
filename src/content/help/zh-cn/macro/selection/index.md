@@ -1,5 +1,7 @@
 # Selection 对象
 
+此对象是文档的选区或光标，用于更改、移动、查找和替换文本。要使用此对象，请写 `document.selection`。另请参阅[处理多个选区 (教程)](../tutorial/tutorial_selections)。
+
 ## 属性
 
 | 属性 | 说明 |

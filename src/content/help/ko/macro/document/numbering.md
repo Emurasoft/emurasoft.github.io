@@ -43,6 +43,17 @@ document.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 | eeNumBinary | 2진수 표기로 숫자를 삽입합니다. |
 | eeNumOther | 숫자 대신 문자를 삽입합니다. 이 옵션은 `strFirst` 매개 변수에 지정한 문자부터 시작하여 `strInc` 매개 변수에 지정한 유니코드 값의 증가값을 사용해 연속된 문자를 삽입합니다. 각 줄에는 한 문자만 삽입할 수 있습니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 001부터 003까지의 번호가 있는 세 줄을 삽입합니다.
+
+```javascript
+document.selection.StartOfDocument();
+document.Numbering( "001", "1", 3 );
+```
+
 ## 버전
 
 버전 19.1 이상에서 지원됩니다.

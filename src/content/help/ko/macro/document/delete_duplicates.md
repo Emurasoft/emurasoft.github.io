@@ -39,6 +39,23 @@ CSV 문서가 활성 상태인 경우 쉼표로 구분된 1부터 시작하는 �
 
 반환 값은 발견된 중복 줄의 수입니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 중복된 줄을 삭제하고 그 줄의 수를 표시합니다.
+
+```javascript
+nCount = document.DeleteDuplicates();
+alert( nCount + " duplicate lines" );
+```
+
+다음 예시는 CSV 문서의 열 1만 비교하고, 중복된 줄을 삭제하는 대신 책갈피를 설정합니다.
+
+```javascript
+nCount = document.DeleteDuplicates( "1", eeBookmark );
+```
+
 ## 버전
 
 EmEditor Professional 버전 16.4 이상에서 지원됩니다.

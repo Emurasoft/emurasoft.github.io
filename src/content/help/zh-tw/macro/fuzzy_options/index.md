@@ -1,5 +1,7 @@
 # FuzzyOptions 物件
 
+此物件包含模糊搜尋的選項。若要取得此物件，請使用 [`editor.FuzzyOptions`](../editor/fuzzy_options)。變更選項之後，請呼叫 [`Save` 方法](save)。
+
 ## 屬性
 
 | 屬性 | 說明 |
@@ -16,6 +18,17 @@
 | [`Load`](load) | 從應用資料資料夾載入模糊選項。 |
 | [`Reset`](reset) | 將模糊選項重設為預設值。 |
 | [`Save`](save) | 將模糊選項儲存到應用資料資料夾。 |
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示 EmEditor 所使用的模糊比對選項。
+
+```javascript
+fz = editor.FuzzyOptions;
+alert( fz.MaxEditDistance + ", " + fz.Percent + "%" );
+```
 
 ## 版本
 

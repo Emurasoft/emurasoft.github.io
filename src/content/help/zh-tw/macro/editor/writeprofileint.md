@@ -43,6 +43,17 @@ eeRegEmEditorPlugins 和 eeRegEmEditorUsers 需要 `strConfig` 參數來指定�
 
 指定要儲存的資料。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會計算巨集已執行的次數。
+
+```javascript
+n = editor.GetProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", 0 );
+editor.WriteProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", n + 1 );
+```
+
 ## 版本
 
 支援 EmEditor 8.00 或之後的版本。

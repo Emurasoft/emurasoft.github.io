@@ -56,6 +56,16 @@ document.selection.ExtractFrequent [ nType [, nFlags [, nCsvFormat [, nNumOfLine
 
 창 탭이 사용으로 설정되어 있어야 합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서에서 자주 사용되는 단어의 목록을 새 문서에 만듭니다.
+
+```javascript
+document.selection.ExtractFrequent( eeFreqTypeWords );
+```
+
 ## 버전
 
 EmEditor Professional 버전 21.9 이상에서 지원됩니다.

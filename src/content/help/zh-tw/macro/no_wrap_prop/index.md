@@ -1,5 +1,7 @@
 # NoWrapProp 物件
 
+此物件包含 **組態屬性** 中 [**不換行**頁面](../../dlg/properties/no_wrap/index) 的設定。若要取得此物件，請使用 [`Config` 物件](../config/index)的 [`NoWrap`](../config/no_wrap) 屬性。變更設定之後，請呼叫 [`Save` 方法](../config/save)。
+
 ## 屬性
 
 | 屬性 | 說明 |

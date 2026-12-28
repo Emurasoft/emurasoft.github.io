@@ -63,6 +63,19 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 
 Returns 1 if the searched string is found, or 0 if not found. However, if the eeFindCount, eeFindBookmark, eeFindSelectAll, or eeFindExtract flag is specified, the return value is the number of the occurrences of the matched string in the document.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example bookmarks the lines that contain "apple" or "banana".
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple", 0 );
+fs.AddFind( "banana", 0 );
+document.selection.BatchFind( fs, eeFindBookmark );
+```
+
 ## Version
 
 Supported in EmEditor Professional Version 19.9 or later.

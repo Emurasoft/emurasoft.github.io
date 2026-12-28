@@ -1,5 +1,7 @@
 # clipboardData 对象
 
+此对象用于读取和写入剪贴板。要使用此对象，请写 `clipboardData`。
+
 ## 方法
 
 | 方法 | 说明 |

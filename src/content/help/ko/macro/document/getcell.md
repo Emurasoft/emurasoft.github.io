@@ -34,6 +34,17 @@ str = document.GetCell( yLine, iColumn, flags )
 | eeCellIncludeQuotes | 반환되는 텍스트에는 둘러싼 큰따옴표(있는 경우)가 포함되지만 구분 기호는 포함되지 않습니다. |
 | eeCellIncludeQuotesAndDelimiter | 반환되는 텍스트에는 둘러싼 큰따옴표와 구분 기호(있는 경우)가 포함됩니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 줄 2, 열 1의 셀을 표시합니다.
+
+```javascript
+str = document.GetCell( 2, 1, eeCellIncludeNone );
+alert( str );
+```
+
 ## 버전
 
 EmEditor Professional 버전 14.7 이상에서 지원됩니다.

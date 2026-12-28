@@ -14,6 +14,17 @@ str = document.Text;
 str = document.Text
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示文档中的单词数。
+
+```javascript
+words = document.Text.match( /\S+/g );
+alert( words ? words.length : 0 );
+```
+
 ## 版本
 
 支持 EmEditor Professional 26.3 或更高的版本。

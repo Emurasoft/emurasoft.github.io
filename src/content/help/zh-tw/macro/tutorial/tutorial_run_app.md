@@ -56,4 +56,4 @@ shell.SendKeys "="
 
 ## 參考
 
-[Microsoft MSDN Library: Run Method](https://docs.microsoft.com/en-us/previous-versions//d5fk67ky(v=vs.85))
+[Microsoft Learn: Run Method](https://learn.microsoft.com/en-us/previous-versions/d5fk67ky(v=vs.85))

@@ -1,5 +1,7 @@
 # CharacterRange 개체
 
+이 개체는 유사 일치 옵션에 있는 문자 범위 또는 문자열 중 하나입니다. 이 개체를 가져오려면 [`CharacterRanges` 컬렉션](../character_ranges/index)을 사용합니다.
+
 ## 속성
 
 | 속성 | 설명 |

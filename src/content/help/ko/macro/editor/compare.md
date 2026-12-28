@@ -37,6 +37,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeCompareResetAfter | 비교와 보고서 생성 후에 비교 또는 동기 스크롤 모드를 재설정하고 비교 결과를 지웁니다. eeCompareGenerateReport도 지정해야 합니다. |
 | eeCompareRestorePos | 완료되면 창 위치를 복원합니다. |
 | eeCompareSplitVert | 창을 세로로 분할하여 문서를 표시합니다. |
+| eeCompareSplitViewOnly | 비교하지 않고 두 문서를 한 창에 나란히 표시합니다. |
 | eeCompareSwitchNoWrap | 줄 바꿈 안 함으로 전환합니다. |
 | eeCompareSyncCaret | 커서 위치를 동기화합니다. |
 | eeCompareSyncScrollHorz | 가로 스크롤을 동기화합니다. |
@@ -74,6 +75,19 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeDiff | 두 문서가 같지 않습니다. |
 | eeMatched | 두 문서가 같습니다. |
 | eeMatchedIgnored | 무시된 부분을 제외하면 두 문서가 같습니다. |
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 그룹의 첫 번째 문서와 두 번째 문서를 비교합니다.
+
+```javascript
+n = editor.Compare( eeCompareQuality3 | eeCompareTileVert, ":1", ":2" );
+if( n == eeMatched ) {
+	alert( "Identical" );
+}
+```
 
 ## 버전
 

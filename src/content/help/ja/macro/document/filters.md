@@ -16,6 +16,20 @@ Set fs = document.filters
 document.filters = fs
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、「apple」を含み、「10」を含まない行だけを表示します。
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "apple", true );
+fs.Add( "10", true, 0, eeFindNegative );
+document.filters = fs;
+```
+
 ## バージョン
 
 EmEditor Professional Version 16.0 以上で利用できます。

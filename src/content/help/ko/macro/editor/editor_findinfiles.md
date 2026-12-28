@@ -58,7 +58,7 @@ nFound = editor.FindInFiles( strFind, strPath, nFlags[, nEncoding[, strFilesToIg
 
 `nEncoding`
 
-**[인코딩 상수](../const/const_encoding)**에서 선택하거나
+[**인코딩 상수**](../const/const_encoding)에서 선택하거나
 Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0을 지정하거나 생략하면 검색한 파일 이름에 연결된 구성 속성에 지정된 인코딩이 사용됩니다.
 
 `strFilesToIgnore`
@@ -87,6 +87,17 @@ Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0�
 ## 반환 값
 
 반환 값은 검색한 모든 파일에서 일치하는 문자열을 포함하는 줄의 총 수입니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 폴더와 그 하위 폴더의 텍스트 파일에서 "apple"을 검색하고 결과를 출력 모음에 표시합니다.
+
+```javascript
+n = editor.FindInFiles( "apple", "C:\\Test\\*.txt", eeFindRecursive | eeFindOutput );
+alert( n );
+```
 
 ## 버전
 

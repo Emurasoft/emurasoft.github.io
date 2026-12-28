@@ -1,6 +1,6 @@
 # close Method (Window Object)
 
-Closes the window.
+Runs the [**Close** command](../../cmd/file/app_exit).
 
 ### \[JavaScript\]
 
@@ -16,7 +16,11 @@ close
 
 ## Remarks
 
-This method exits EmEditor, as the **Close** command does. An error occurs if the Window object is not the EmEditor window.
+This method closes the current document. If it is the last document, **Do not close the last document when selecting the Close command** on the [**Window** page](../../dlg/customize/window/index) decides whether the window closes too.
+
+To close all documents and EmEditor, run the [**Close All** command](../../cmd/file/exit_all) with `editor.ExecuteCommandByID( 4119 );`.
+
+An error occurs if the Window object is not the EmEditor window.
 
 ## Version
 

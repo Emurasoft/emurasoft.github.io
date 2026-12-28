@@ -68,6 +68,23 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 
 eeReplaceAll または eeFindExtract を指定すると、置換した文字列の数を返します。それ以外の場合、文字列が見つかった場合は 1 を返し、見つからない場合は 0 を返します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、すべての「apple」を「orange」に置換し、置換した文字列の数を表示します。
+
+```javascript
+n = document.selection.Replace( "apple", "orange", eeReplaceAll | eeFindReplaceCase );
+alert( n );
+```
+
+次の例では、正規表現を使用して、各行の単語と数値を入れ替えます。
+
+```javascript
+document.selection.Replace( "^(\\w+) (\\d+)$", "\\2 \\1", eeReplaceAll | eeFindReplaceRegExp );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

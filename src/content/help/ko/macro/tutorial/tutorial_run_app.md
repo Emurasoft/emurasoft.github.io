@@ -56,4 +56,4 @@ shell.SendKeys "="
 
 ## 참고 자료
 
-[Microsoft MSDN 라이브러리: Run 메서드](https://docs.microsoft.com/en-us/previous-versions//d5fk67ky(v=vs.85))
+[Microsoft Learn: Run 메서드](https://learn.microsoft.com/en-us/previous-versions/d5fk67ky(v=vs.85))

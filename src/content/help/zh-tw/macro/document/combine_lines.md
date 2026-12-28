@@ -95,6 +95,16 @@ option: 從下表中選擇一種排序選項：
 
 返回值是找到的重複行的數量。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會合併第 1 欄文字相同的相鄰行。第 2 欄的儲存格會以斜線連接。
+
+```javascript
+document.CombineLines( "1", "2", "/" );
+```
+
 ## 版本
 
 支援 EmEditor Professional 20.0 或之後的版本。

@@ -26,4 +26,4 @@ alert str
 
 ## 參考
 
-[Microsoft MSDN Library: RegRead Method](https://docs.microsoft.com/en-us/previous-versions//x05fawxd(v=vs.85))
+[Microsoft Learn: RegRead Method](https://learn.microsoft.com/en-us/previous-versions/x05fawxd(v=vs.85))

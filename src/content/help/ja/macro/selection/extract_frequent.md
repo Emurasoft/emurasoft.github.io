@@ -56,6 +56,16 @@ document.selection.ExtractFrequent [ nType [, nFlags [, nCsvFormat [, nNumOfLine
 
 ウィンドウのタブが有効である必要があります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書の頻出単語の一覧を新しい文書に作成します。
+
+```javascript
+document.selection.ExtractFrequent( eeFreqTypeWords );
+```
+
 ## バージョン
 
 EmEditor Professional Version 21.9 以上で利用できます。

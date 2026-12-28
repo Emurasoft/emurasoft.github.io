@@ -79,6 +79,20 @@ Windows で使用されるエンコードを指定します。0 を指定する�
 に eeReplaceBackup
 を指定して、バックアップを保存することをおすすめします。バックアップ先フォルダーに同じファイル名が存在する場合、以前のファイル上に上書き保存されます。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、フォルダー内のテキスト ファイルで、「apple」を「orange」に、「banana」を「lemon」に置換します。元のファイルは、バックアップ フォルダーに保存されます。
+
+```javascript
+fs = editor.filters;
+fs.AddReplace( "apple", "orange", 0 );
+fs.AddReplace( "banana", "lemon", 0 );
+n = editor.BatchReplaceInFiles( fs, "C:\\Test\\*.txt", eeReplaceBackup, 0, "", "C:\\Backup" );
+alert( n );
+```
+
 ## バージョン
 
 EmEditor Professional Version 20.0 以上で利用できます。

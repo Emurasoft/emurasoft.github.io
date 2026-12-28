@@ -14,6 +14,17 @@ editor.SaveAll();
 editor.SaveAll
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 그룹의 모든 문서에서 문자열을 바꾸고 모든 문서를 저장합니다.
+
+```javascript
+document.selection.Replace( "apple", "orange", eeReplaceAll | eeFindReplaceOpenDoc );
+editor.SaveAll();
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

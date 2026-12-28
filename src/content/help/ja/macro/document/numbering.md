@@ -43,6 +43,17 @@ document.Numbering strFirst, strInc, nMaxLines [, nFlags ]
 | eeNumBinary | 番号を 2 進数で指定します。 |
 | eeNumOther | 番号の代わりに文字を挿入します。`strFirst` パラメーターで指定した文字から始まり、 `strInc` パラメーターで指定する Unicode の文字コード値の増加量で連続する文字を挿入します。1 行に 1 文字のみ挿入することができます。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、001 から 003 までの番号を付けた 3 行を挿入します。
+
+```javascript
+document.selection.StartOfDocument();
+document.Numbering( "001", "1", 3 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 19.1 以上で利用できます。

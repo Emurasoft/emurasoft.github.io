@@ -1,5 +1,7 @@
 # Config 개체
 
+이 개체에는 구성의 모든 설정이 들어 있습니다. 현재 문서의 구성을 가져오려면 `document.Config`를 사용합니다. 다른 구성을 가져오려면 [`Configs` 컬렉션](../configs/index)을 사용합니다. [설정 읽기 및 변경 (튜토리얼)](../tutorial/tutorial_settings)도 참조하십시오.
+
 ## 속성
 
 | 속성 | 설명 |
@@ -32,6 +34,17 @@
 | [`Load`](load) | 구성을 로드합니다. |
 | [`Reset`](reset) | 현재 구성을 초기화합니다. |
 | [`Save`](save) | 현재 구성을 저장합니다. |
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 구성의 이름과 탭 크기를 표시합니다.
+
+```javascript
+cfg = document.Config;
+alert( cfg.Name + ": " + cfg.Indent.TabColumns );
+```
 
 ## 버전
 

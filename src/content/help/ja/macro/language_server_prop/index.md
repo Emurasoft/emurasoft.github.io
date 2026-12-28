@@ -1,5 +1,7 @@
 # LanguageServerProp オブジェクト
 
+このオブジェクトには、構成のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の設定が含まれています。取得するには、[`Config` オブジェクト](../config/index)の [`LanguageServer`](../config/language_server) プロパティを使用します。設定を変更した後は、[`Save` メソッド](../config/save)を呼び出してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |

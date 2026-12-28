@@ -1,5 +1,7 @@
 # DisplayProp Object
 
+This object has the settings of the [**Display** page](../../dlg/properties/display/index) of **Configuration Properties**. To get it, use the [`Display`](../config/display) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

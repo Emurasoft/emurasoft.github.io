@@ -1,5 +1,7 @@
 # LinkProp 개체
 
+이 개체에는 **구성 속성**의 [**링크** 페이지](../../dlg/properties/link/index) 설정이 들어 있습니다. 이 개체를 가져오려면 [`Config` 개체](../config/index)의 [`Link`](../config/link) 속성을 사용합니다. 설정을 변경한 후에는 [`Save` 메서드](../config/save)를 호출합니다.
+
 ## 속성
 
 | 속성 | 설명 |

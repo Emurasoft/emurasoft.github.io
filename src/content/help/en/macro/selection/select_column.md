@@ -36,6 +36,16 @@ Optional. Specifies 0 or the following value:
 
 This method does not return values.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example selects columns 1 and 2 of a CSV document.
+
+```javascript
+document.selection.SelectColumn( 1, 2 );
+```
+
 ## Version
 
 Supported in EmEditor Professional Version 21.0 or later.

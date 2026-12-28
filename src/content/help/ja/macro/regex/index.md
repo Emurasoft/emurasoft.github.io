@@ -1,5 +1,7 @@
 # Regex オブジェクト
 
+このオブジェクトは、EmEditor の正規表現を使用して文字列を検索します。取得するには、[`editor.regex`](../editor/regex) を使用します。[一致する文字列を抽出、変更する (チュートリアル)](../tutorial/tutorial_matches)も参照してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |
@@ -22,6 +24,24 @@
 | [`Find`](find) | 指定する文字列から正規表現を検索し、見つかったら Matches コレクションを返します。 |
 | [`Replace`](replace) | 指定する文字列から正規表現を検索し、指定する文字列で置換します。 |
 | [`Test`](test) | 正規表現が指定する文字列にマッチするかどうかをテストします。 |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書内のすべての数値を表示します。
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+re.Global = true;
+strText = document.Text;
+str = "";
+while( m = re.Find( strText ) ) {
+	str += m.Item( 0 ).Value + "\r\n";
+}
+alert( str );
+```
 
 ## バージョン
 

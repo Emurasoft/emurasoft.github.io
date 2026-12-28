@@ -22,7 +22,7 @@ editor.OpenFile strFileName[, nEncoding[, nFlags]]
 
 `nEncoding`
 
-**[인코딩 상수](../const/const_encoding)**에서 선택하거나
+[**인코딩 상수**](../const/const_encoding)에서 선택하거나
 Windows 운영 체제에서 사용되는 인코딩을 지정합니다. 0을 지정하거나 생략하면 이 메서드는 속성에 미리 정의된 인코딩으로 파일을 엽니다.
 
 `nFlags`
@@ -42,6 +42,22 @@ Windows 운영 체제에서 사용되는 인코딩을 지정합니다. 0을 지�
 ## 참고
 
 파일을 열 수 없으면 오류가 발생합니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 파일을 UTF-8로 엽니다.
+
+```javascript
+editor.OpenFile( "C:\\Test\\file.txt", eeEncodingUTF8, eeOpenAllowNewWindow );
+```
+
+다음 예시는 파일을 열고, EmEditor가 UTF-8과 서명(BOM)을 감지하게 합니다.
+
+```javascript
+editor.OpenFile( "C:\\Test\\file.txt", eeEncodingSystemDefault, eeOpenAllowNewWindow | eeOpenDetectUnicode | eeOpenDetectUTF8 );
+```
 
 ## 버전
 

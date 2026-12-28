@@ -83,6 +83,19 @@ Windows で使用されるエンコードを指定します。0 を指定する�
 
 戻り値は検索したすべてのファイル内で一致した文字列を含む行数の合計になります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、フォルダー内のテキスト ファイルから「apple」と「banana」を検索し、結果をアウトプット バーに表示します。
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple", 0 );
+fs.AddFind( "banana", 0 );
+n = editor.BatchFindInFiles( fs, "C:\\Test\\*.txt", eeFindRecursive | eeFindOutput );
+```
+
 ## バージョン
 
 EmEditor Professional Version 20.0 以上で利用できます。

@@ -1,5 +1,7 @@
 # WebBar 개체
 
+이 개체는 EmEditor의 웹 브라우저입니다. 사용하려면 `WebBar`라고 씁니다. V8 매크로에서는 `onLoad` 함수와 `web` 개체를 사용하여 페이지의 내용도 읽을 수 있습니다. [웹 페이지 읽기 (튜토리얼)](../tutorial/tutorial_webpage)을 참조하십시오.
+
 ## 속성
 
 | 속성 | 설명 |

@@ -1,5 +1,7 @@
 # NoWrapItem Object
 
+This object is one of the words that EmEditor does not divide at the end of a line. To get it, use the [`NoWrapList` collection](../no_wrap_list/index).
+
 ## Properties
 
 | Property | Description |

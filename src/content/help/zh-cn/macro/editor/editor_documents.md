@@ -14,6 +14,21 @@ docs = editor.Documents;
 Set docs = editor.Documents
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示群组中所有文档的名称。
+
+```javascript
+str = "";
+docs = editor.Documents;
+for( i = 1; i <= docs.Count; i++ ) {
+	str += docs.Item( i ).Name + "\r\n";
+}
+alert( str );
+```
+
 ## 版本
 
 支持 EmEditor 5.00 或之后的版本。

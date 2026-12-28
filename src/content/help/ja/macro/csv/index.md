@@ -1,5 +1,7 @@
 # Csv オブジェクト
 
+このオブジェクトには、CSV フォーマットの設定が含まれています。現在の文書のフォーマットを取得するには、`document.Csv` を使用します。ほかのフォーマットを取得するには、[`CsvList` コレクション](../csv_list/index)を使用します。[CSV を処理する (チュートリアル)](../tutorial/tutorial_csv)も参照してください。
+
 ## プロパティ
 
 | プロパティ | 説明 |
@@ -22,6 +24,17 @@
 ## 解説
 
 `Csv` オブジェクトのプロパティに対する変更は、そのコレクションが Editor オブジェクトの [`CsvList` プロパティ](../editor/csv_list) に代入されたときにだけ保存されます (例: `editor.CsvList = csvs;`)。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の文書の CSV フォーマットの設定を表示します。
+
+```javascript
+mycsv = document.Csv;
+alert( mycsv.Name + "\r\n" + mycsv.Delimiter + "\r\n" + mycsv.Heading );
+```
 
 ## バージョン
 

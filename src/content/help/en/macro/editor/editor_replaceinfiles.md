@@ -91,6 +91,17 @@ It is recommended to specify eeReplaceBackup in `nFlags` to save backups.
 If the same file name exists in the backup folder, the new backup will overwrite
 the old file.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example replaces "apple" with "orange" in the text files of a folder. The original files are saved in a backup folder.
+
+```javascript
+n = editor.ReplaceInFiles( "apple", "orange", "C:\\Test\\*.txt", eeReplaceBackup, 0, "", "C:\\Backup" );
+alert( n );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.02 or later.

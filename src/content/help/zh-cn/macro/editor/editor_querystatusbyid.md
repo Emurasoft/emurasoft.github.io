@@ -29,6 +29,18 @@ nStatus = editor.QueryStatusByID( nID )
 | eeStatusEnabled | 命令被启用。 |
 | eeStatusLatched | 命令被勾选。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在换行处于打开状态时将其关闭。**不换行** 命令的 ID 是 4208。
+
+```javascript
+if( !( editor.QueryStatusByID( 4208 ) & eeStatusLatched ) ) {
+	editor.ExecuteCommandByID( 4208 );
+}
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

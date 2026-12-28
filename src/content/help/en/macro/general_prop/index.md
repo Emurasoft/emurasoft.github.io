@@ -1,5 +1,7 @@
 # GeneralProp Object
 
+This object has the settings of the [**General** page](../../dlg/properties/general/index) of **Configuration Properties**. To get it, use the [`General`](../config/general) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

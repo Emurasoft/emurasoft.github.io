@@ -4,6 +4,8 @@
 
 本參考說明 EmEditor for Windows 的巨集。EmEditor for Mac 可執行相同的 JavaScript 巨集；有關差異，請參見[Mac 上的巨集](../howto/mac/mac_macros)。
 
+撰寫巨集需要 EmEditor Professional。使用 [EmEditor Free](../howto/free/index) 只能錄製和執行巨集。
+
 ```{toctree}
 :maxdepth: 1
 features/index

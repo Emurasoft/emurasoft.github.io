@@ -1,5 +1,7 @@
 # Filter 物件
 
+此物件是篩選的一個條件。若要取得此物件，請使用 [`Filters` 集合](../filters/index)。另請參閱[篩選行 (教學)](../tutorial/tutorial_filter)。
+
 ## 屬性
 
 | 屬性 | 說明 |

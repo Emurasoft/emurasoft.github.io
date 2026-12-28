@@ -53,6 +53,16 @@ str = editor.QueryStringByID( nID )
 
 返回字符串，该字符串取决于 nID 参数的含义。如果 nID 参数无效，该方法会返回一个空字符串。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示最近使用的文档的路径。
+
+```javascript
+alert( editor.QueryStringByID( 4609 ) );
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

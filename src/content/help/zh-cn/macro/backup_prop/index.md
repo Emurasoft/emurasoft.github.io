@@ -1,5 +1,7 @@
 # BackupProp 对象
 
+此对象包含配置属性的 [**备份**页面](../../dlg/properties/backup/index)中的设置。要获取此对象，请使用 [`Config` 对象](../config/index)的 [`Backup`](../config/backup) 属性。更改设置后，请调用 [`Save` 方法](../config/save)。
+
 ## 属性
 
 | 属性 | 说明 |

@@ -71,6 +71,25 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 
 返回 1 如果搜索字符串被找到；如果没有找到搜索字符串，则返回 0。如果 eeFindCount，eeFindBookmark，eeFindSelectAll，eeFindExtract 标志被指定，那么返回值就是文档中匹配的字符串所出现的次数。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例选择下一个数字。
+
+```javascript
+if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp ) ) {
+	alert( "Not found" );
+}
+```
+
+下面的示例显示 "apple" 在文档中出现的次数。
+
+```javascript
+n = document.selection.Find( "apple", eeFindCount | eeFindReplaceCase );
+alert( n );
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

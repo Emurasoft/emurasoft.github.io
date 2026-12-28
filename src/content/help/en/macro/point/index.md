@@ -1,5 +1,7 @@
 # Point Object
 
+This object is a position in a document. The [`LogicalToView`](../document/logicaltoview), [`SerialToLogical`](../document/serialtological), and [`ViewToLogical`](../document/viewtological) methods return it.
+
 ## Properties
 
 | Property | Description |

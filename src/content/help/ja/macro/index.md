@@ -4,6 +4,8 @@
 
 このリファレンスは、EmEditor for Windows のマクロについて説明しています。EmEditor for Mac でも同じ JavaScript マクロを実行できます。違いについては、[Mac のマクロ](../howto/mac/mac_macros)を参照してください。
 
+マクロを作成するには、EmEditor Professional が必要です。[EmEditor Free](../howto/free/index) では、マクロの記録と実行だけができます。
+
 ```{toctree}
 :maxdepth: 1
 features/index

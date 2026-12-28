@@ -44,6 +44,22 @@ Specifies a combination of the following values. If nEncoding is 0 or omitted, e
 
 If the file cannot be opened, an error occurs.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example opens a file as UTF-8.
+
+```javascript
+editor.OpenFile( "C:\\Test\\file.txt", eeEncodingUTF8, eeOpenAllowNewWindow );
+```
+
+The following example opens a file, and lets EmEditor detect UTF-8 and a signature (BOM).
+
+```javascript
+editor.OpenFile( "C:\\Test\\file.txt", eeEncodingSystemDefault, eeOpenAllowNewWindow | eeOpenDetectUnicode | eeOpenDetectUTF8 );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later. However, nEncoding and nFlags parameters can be omitted on Version 5.00 or later.

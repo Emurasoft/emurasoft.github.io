@@ -31,6 +31,16 @@ ShowTip strTip, flags
 | eeShowTipCurrentMouse | 마우스 포인터 위치에 도구 설명을 표시합니다. |
 | eeShowTipHide | 도구 설명이 이미 표시되어 있으면 숨깁니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 선택 영역의 글자 수를 커서 위치에 도구 설명으로 표시합니다.
+
+```javascript
+ShowTip( document.selection.Text.length + " characters", eeShowTipCurrentCaret );
+```
+
 ## 버전
 
 EmEditor Professional 버전 16.9 이상에서 지원됩니다.

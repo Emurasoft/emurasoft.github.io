@@ -29,6 +29,16 @@ document.selection.InsertDate nFlags
 
 시간과 날짜에 사용되는 형식은 사용자 지정 대화 상자의 [**서식** 페이지](../../dlg/customize/format/index)에서 구성할 수 있습니다. **시스템 형식 사용** 체크 박스를 설정하면 Windows에서 구성한 형식이 사용됩니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 날짜와 시간을 삽입합니다.
+
+```javascript
+document.selection.InsertDate( eeDateDateTime );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

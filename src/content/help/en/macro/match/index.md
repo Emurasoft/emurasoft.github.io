@@ -1,5 +1,7 @@
 # Match Object
 
+This object is a string that matched a regular expression. To get it, use the [`Matches` collection](../matches/index), which the [`Find` method](../regex/find) of the `Regex` object returns. See also [Collect or Change Matched Strings (Tutorial)](../tutorial/tutorial_matches).
+
 ## Properties
 
 | Property | Description |

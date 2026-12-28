@@ -36,6 +36,16 @@ document.selection.SelectColumn iColumn [, iColumn2 [, nFlags ] ]
 
 이 메서드는 값을 반환하지 않습니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 CSV 문서의 열 1과 열 2를 선택합니다.
+
+```javascript
+document.selection.SelectColumn( 1, 2 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 21.0 이상에서 지원됩니다.

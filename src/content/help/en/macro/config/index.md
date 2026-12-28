@@ -1,5 +1,7 @@
 # Config Object
 
+This object has all the settings of a configuration. To get the configuration of the current document, use `document.Config`. To get another one, use the [`Configs` collection](../configs/index). See also [Read and Change Settings (Tutorial)](../tutorial/tutorial_settings).
+
 ## Properties
 
 | Property | Description |
@@ -32,6 +34,17 @@
 | [`Load`](load) | Loads a configuration. |
 | [`Reset`](reset) | Resets the current configuration. |
 | [`Save`](save) | Saves the current configuration. |
+
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the name and the tab size of the current configuration.
+
+```javascript
+cfg = document.Config;
+alert( cfg.Name + ": " + cfg.Indent.TabColumns );
+```
 
 ## Version
 

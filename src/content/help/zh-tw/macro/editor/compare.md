@@ -37,6 +37,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeCompareResetAfter | 重設比較或同步捲動模式並在比較和報告產生後清除比較結果。另外，必須被指定 eeCompareGenerateReport。 |
 | eeCompareRestorePos | 完成後還原視窗位置。 |
 | eeCompareSplitVert | 垂直分割視窗以顯示文件。 |
+| eeCompareSplitViewOnly | 在一個視窗中並排顯示兩個文件，而不進行比較。 |
 | eeCompareSwitchNoWrap | 切換到不換行。 |
 | eeCompareSyncCaret | 同步游標位置。 |
 | eeCompareSyncScrollHorz | 同步水平捲動。 |
@@ -73,6 +74,19 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeDiff | 兩個文件不相同。 |
 | eeMatched | 兩個文件相同。 |
 | eeMatchedIgnored | 除了被忽略的地方外，兩個文件是相同的。 |
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會比較群組中的第一個和第二個文件。
+
+```javascript
+n = editor.Compare( eeCompareQuality3 | eeCompareTileVert, ":1", ":2" );
+if( n == eeMatched ) {
+	alert( "Identical" );
+}
+```
 
 ## 版本
 

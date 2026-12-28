@@ -43,6 +43,17 @@ You can specify a combination of the following values. If 0 is specified or omit
 | eeNumBinary | Inserts numbers in binary notation. |
 | eeNumOther | Inserts characters instead of numbers. Starting with the character specified in the `strFirst` parameter, this option inserts sequential characters using the increment of the Unicode value specified in the `strInc` parameter. Only one character can be inserted at each line. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example inserts three lines with the numbers 001 through 003.
+
+```javascript
+document.selection.StartOfDocument();
+document.Numbering( "001", "1", 3 );
+```
+
 ## Version
 
 Supported on Version 19.1 or later.

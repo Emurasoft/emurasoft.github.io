@@ -83,6 +83,17 @@ You can specify a combination of the following values. To remove duplicate split
 
 Specifies the locale used for sorting, for example: "en-US". If this is empty or omitted, the locale specified in the "Sort" tab in the Customize dialog box is used.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example sorts the comma-separated strings in the selection, and removes the duplicate strings.
+
+```javascript
+document.selection.SelectAll();
+document.selection.Sort( ",", "A+", eeRemoveDuplicates );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 22.1 or later.

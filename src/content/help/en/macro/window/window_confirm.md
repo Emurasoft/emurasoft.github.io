@@ -34,6 +34,19 @@ selected.
 
 The dialog box has a **Stop Macro** check box. If the user selects it, the macro stops.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example asks before it clears the document.
+
+```javascript
+if( confirm( "Delete all the text?" ) ) {
+	document.selection.SelectAll();
+	document.selection.Delete();
+}
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later. The `strMessage2` parameter was added in Version 20.2.

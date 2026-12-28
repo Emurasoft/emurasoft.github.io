@@ -70,6 +70,16 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 返回值是新文档的行数。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例按第一列合并两个打开的 CSV 文档。
+
+```javascript
+n = editor.Join( eeJoinIncludeAll1, "names.csv", ":1", "cities.csv", ":1", "names.csv>:1,names.csv>:2,cities.csv>:2" );
+```
+
 ## 版本
 
 支持 EmEditor 14.8 或之后的版本。

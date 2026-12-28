@@ -27,6 +27,18 @@ nNewlineCode = document.NewlineCode
 | eeLfOnly | 僅 LF |
 | eeNewlineMixed | 混合 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會在文件包含不同的換行字元時顯示訊息。
+
+```javascript
+if( document.NewlineCode == eeNewlineMixed ) {
+	alert( "Different newline characters" );
+}
+```
+
 ## 版本
 
 支援 EmEditor Professional 17.6 或之後的版本。

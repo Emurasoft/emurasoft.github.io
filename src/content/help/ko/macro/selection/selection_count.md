@@ -14,6 +14,21 @@ NumOfSelections = document.selection.Count;
 NumOfSelections = document.selection.Count
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 모든 "apple"을 선택하고 각 선택 영역의 줄 번호를 표시합니다.
+
+```javascript
+document.selection.Find( "apple", eeFindSelectAll );
+str = "";
+for( i = 1; i <= document.selection.Count; i++ ) {
+	str += document.selection.GetTopPointY( eePosLogical, i ) + "\r\n";
+}
+alert( str );
+```
+
 ## 버전
 
 EmEditor Professional 버전 13 이상에서 지원됩니다.

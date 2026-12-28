@@ -37,6 +37,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeCompareResetAfter | 比較とレポート作成の後、比較や同期スクロールをリセットして比較結果をクリアします。eeCompareGenerateReport も指定する必要があります。 |
 | eeCompareRestorePos | 終了時、ウィンドウ位置を復元します。 |
 | eeCompareSplitVert | ウィンドウを左右に分割して文書を表示します。 |
+| eeCompareSplitViewOnly | 2 つの文書を比較せずに、1 つのウィンドウに左右に並べて表示します。 |
 | eeCompareSwitchNoWrap | 折り返さないに切り替えます。 |
 | eeCompareSyncCaret | カーソル位置を同期します。 |
 | eeCompareSyncScrollHorz | 水平スクロールを同期します。 |
@@ -73,6 +74,19 @@ nFlags パラメーターに eeCompareGenerateReport が指定されていると
 | eeDiff | 2個の文書は同じではありません。 |
 | eeMatched | 2個の文書は同じです。 |
 | eeMatchedIgnored | 2個の文書は無視した場所を除き同じです。 |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、グループの 1 番目と 2 番目の文書を比較します。
+
+```javascript
+n = editor.Compare( eeCompareQuality3 | eeCompareTileVert, ":1", ":2" );
+if( n == eeMatched ) {
+	alert( "Identical" );
+}
+```
 
 ## バージョン
 

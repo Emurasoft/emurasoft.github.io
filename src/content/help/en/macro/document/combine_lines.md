@@ -95,6 +95,16 @@ Specifies the locale used for sorting, for example: "en-US". If this is empty or
 
 The return value is the number of duplicate lines that were found.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example combines the adjacent lines that have the same text in column 1. The cells of column 2 are joined with a slash.
+
+```javascript
+document.CombineLines( "1", "2", "/" );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 20.0 or later.

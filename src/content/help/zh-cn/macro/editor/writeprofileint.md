@@ -43,6 +43,17 @@ eeRegEmEditorPlugins 和 eeRegEmEditorUsers 需要 `strConfig` 参数来指定�
 
 指定要储存的数据。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例统计宏的运行次数。
+
+```javascript
+n = editor.GetProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", 0 );
+editor.WriteProfileInt( eeRegEmEditorUsers, "MyMacro", "Count", n + 1 );
+```
+
 ## 版本
 
 支持 EmEditor 8.00 或之后的版本。

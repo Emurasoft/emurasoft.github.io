@@ -1,5 +1,7 @@
 # PrintProp Object
 
+This object has the settings of the [**Print** page](../../dlg/properties/print/index) of **Configuration Properties**. To get it, use the [`Print`](../config/print) property of the [`Config` object](../config/index). After you change the settings, call the [`Save` method](../config/save).
+
 ## Properties
 
 | Property | Description |

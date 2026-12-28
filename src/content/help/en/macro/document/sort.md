@@ -89,6 +89,23 @@ Specifies a combination of the following values.
 
 Specifies the locale used for sorting, for example: "en-US". If this is empty, the locale specified in the "Sort" tab in the Customize dialog box is used.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example sorts all the lines in ascending order, and ignores case.
+
+```javascript
+document.Sort( "A+", eeSortIgnoreCase );
+```
+
+The following example sorts a CSV document by the numbers in column 3 in descending order. The first line stays at the top.
+
+```javascript
+document.HeadingLines = 1;
+document.Sort( "3>N-", 0 );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 16.4 or later.

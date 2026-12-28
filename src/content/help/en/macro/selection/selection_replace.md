@@ -68,6 +68,23 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 
 Returns the number of replaced strings if eeReplaceAll or eeFindExtract is specified. Otherwise, returns 1 if a matching string was found, or 0 if it was not found.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example replaces all "apple" with "orange", and displays the number of the replaced strings.
+
+```javascript
+n = document.selection.Replace( "apple", "orange", eeReplaceAll | eeFindReplaceCase );
+alert( n );
+```
+
+The following example swaps the word and the number of each line with a regular expression.
+
+```javascript
+document.selection.Replace( "^(\\w+) (\\d+)$", "\\2 \\1", eeReplaceAll | eeFindReplaceRegExp );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

@@ -1,5 +1,7 @@
 # DisplayItem 物件
 
+此物件包含一個項目（例如選取的文字）的色彩和樣式。若要取得此物件，請使用 [`DisplayList` 集合](../display_list/index)。
+
 ## 屬性
 
 | 屬性 | 說明 |

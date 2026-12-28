@@ -1,5 +1,7 @@
 # HighlightItem 개체
 
+이 개체는 강조 표시할 단어 중 하나입니다. 이 개체를 가져오려면 [`HighlightList` 컬렉션](../highlight_list/index)을 사용합니다.
+
 ## 속성
 
 | 속성 | 설명 |

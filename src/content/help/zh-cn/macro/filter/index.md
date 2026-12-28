@@ -1,5 +1,7 @@
 # Filter 对象
 
+此对象是筛选的一个条件。要获取此对象，请使用 [`Filters` 集合](../filters/index)。另请参阅[筛选行 (教程)](../tutorial/tutorial_filter)。
+
 ## 属性
 
 | 属性 | 说明 |

@@ -20,6 +20,20 @@ Redraw = b
 
 An error occurs if the Window object is not the EmEditor window.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example does not redraw the window while the macro changes the text, so the macro runs faster.
+
+```javascript
+Redraw = false;
+for( i = 1; i <= 1000; i++ ) {
+	document.writeln( i );
+}
+Redraw = true;
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

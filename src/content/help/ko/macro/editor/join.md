@@ -71,6 +71,16 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 
 반환 값은 새 문서의 줄 수입니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 열려 있는 두 CSV 문서를 첫 번째 열을 기준으로 조인합니다.
+
+```javascript
+n = editor.Join( eeJoinIncludeAll1, "names.csv", ":1", "cities.csv", ":1", "names.csv>:1,names.csv>:2,cities.csv>:2" );
+```
+
 ## 버전
 
 EmEditor Professional 버전 14.8 이상에서 지원됩니다.
