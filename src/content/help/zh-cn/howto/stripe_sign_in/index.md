@@ -1,30 +1,27 @@
-# 使用 Stripe 登录 EmEditor
-
-Stripe 是 EmEditor 新的支付处理器。通过 Stripe 购买 EmEditor 的订阅，您将不再需要注册码。
+# 购买订阅并登录
 
 ## 购买订阅
 
-1. 访问 [emeditor.com](https://zh-cn.emeditor.com/)，向下滚动，然后点击“立即购买”以购买年订阅。
-2. 在支付页面上，输入支付信息。如果您已经登录 [Emurasoft 客户中心](https://support.emeditor.com/en/account/subscriptions)，支付页面上会直接显示您注册的电子邮件。如果您想使用其他账户购买订阅，请先退出客户中心，然后再次进入支付页面。您可以在支付页面输入新的电子邮件地址。
-3. 购买后，您将收到来自 `emurasoft.com` 的两封电子邮件：
-    - 订阅详情和登录说明
-    - 发票和收据
+1. 打开[购买页面](https://zh-cn.emeditor.com/buy/)，然后选择月度或年度订阅。
+2. 在付款页面上，检查电子邮件地址。如果你已登录 [Emurasoft 客户中心](https://support.emeditor.com/zh-hans/)，页面会显示你的账户的地址。要使用其他账户，请退出客户中心，然后重新打开付款页面。
+3. 购买后，你会收到两封来自 `emurasoft.com` 的电子邮件：一封包含订阅的详细信息和登录说明，另一封包含发票和收据。
 
-- 您可以在 [Emurasoft 客户中心](https://support.emeditor.com/en/account/subscriptions) 管理您的订阅。
+## 注册 EmEditor
 
-## 登录 EmEditor
+1. 在 **帮助** 菜单上选择 [**注册信息**](../../cmd/help/registration_info)，然后点击 **登录/输入密钥**。
+2. 执行以下操作之一：
+   - 选择 **登录**，然后使用 Emurasoft 客户中心的电子邮件地址和密码登录。
+   - 选择 **输入注册密钥**，然后输入你的姓名、购买时使用的电子邮件地址和注册密钥。你可以从[“订阅”页面](https://support.emeditor.com/zh-hans/account/subscriptions)复制密钥。
+3. 要在[“注册设备”页面](https://support.emeditor.com/zh-hans/account/devices)上为这台计算机命名，请勾选 **标记设备**。
+4. 点击 **确定**。
 
-您可以登录 EmEditor 或输入注册密钥来注册 EmEditor。
+在 Mac 上，请参阅[注册 EmEditor for Mac](../mac/mac_registration)。如果没有互联网连接，请使用[离线授权](../offline_registration/index)。
 
-1. 打开 EmEditor。进入 **帮助** &gt; **关于 EmEditor**，然后点击 **如何购买/输入密钥**。点击 **输入密钥/登录**。  
-2. 选择登录或使用注册密钥。  
-    - 选择 **登录** 选项。使用 Emurasoft 客户中心的电子邮件和密码登录。  
-    - 或选择 **输入注册密钥** 选项。输入您的姓名和用于购买订阅的电子邮件地址。从 [Stripe 订阅](https://support.emeditor.com/en/account/subscriptions) 复制注册密钥，并将其粘贴到 **注册密钥** 字段。（需要 EmEditor v24.5.3 或更高版本。）  
-3. 您可以启用 **设备标签** 来在 Emurasoft 客户中心的 [注册设备](https://support.emeditor.com/en/account/devices) 页面为设备打标签。点击确定。
+## 更改订阅或付款方式
 
-- 您可以在 [客户门户](https://stripe.emeditor.com/p/login/14k7w2fK6g9Ca9q9AA) 中更改您的支付信息。
+- 要查看或更改订阅，请打开 Emurasoft 客户中心的[“订阅”页面](https://support.emeditor.com/zh-hans/account/subscriptions)。
+- 要更改付款方式，请打开[客户门户](https://stripe.emeditor.com/p/login/14k7w2fK6g9Ca9q9AA)。
 
-## 离线注册
+## 另请参阅
 
-- 离线注册取代了之前通过 2Checkout 商家购买时发放的注册密钥。
-- 如果您希望在没有互联网连接的情况下注册 EmEditor，可以使用 [离线注册](../offline_registration/index)。
+- [安装和注册指南](../registration/index)

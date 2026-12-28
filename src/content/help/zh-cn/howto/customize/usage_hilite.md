@@ -1,8 +1,26 @@
-# 高亮指定的字符串
+# 高亮指定的单词
 
-1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
-（如果你只想更改当前配置）或
-![Properties for All Configuration](../../images/allproperties.webp)
-（如果你想要更改所有配置）并到 **高亮(1)** 页面上。
-2. 确认 **启用关键词高亮** 被勾选。
-3. 点击 **「添加」** 按钮，输入要高亮的字符串。
+你可以在使用某个配置的所有文件中，用颜色显示特定的单词。
+
+1. 在 **工具** 菜单上选择 [**当前配置属性**](../../cmd/tools/customize)，然后打开 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index)。
+2. 勾选 **启用关键词高亮**。
+3. 要保留编程语言的颜色，请在旁边的列表中选择 **用户定义的字符串和默认关键词**。
+4. 点击 **添加**，然后输入单词。
+5. 在 **颜色** 列表中选择颜色。
+6. 点击 **确定**。
+
+如果只想匹配整个单词，或要使用[正则表达式](../search/search_regexp)，请勾选列表下方的复选框。
+
+## 临时高亮单词
+
+右键点击单词，然后选择 [**添加/删除标记**](../../cmd/edit/add_remove_markers)。EmEditor 会在所有文档中高亮该单词。要取消高亮，请再次选择同一命令。
+
+## 更改颜色
+
+**颜色** 列表中的编号对应于 [**显示** 页面](../../dlg/properties/display/index)上的项目。请参阅[更改颜色](../view/view_color)。
+
+## 另请参阅
+
+- [创建语法文件](syntax_file)
+- [创建新配置](config_new)
+- [使用标记高亮单词](../edit/edit_marker)

@@ -1,6 +1,6 @@
 # 工具栏上的按钮
 
-## 在 EmEditor Professional 上可用的按钮
+[自定义工具栏](view_toolbar)时，可以使用以下按钮。部分命令需要 EmEditor Professional。
 
 |     |     |
 | --- | --- |
@@ -12,8 +12,8 @@
 | ![](../../images/reload.webp)[重新载入](../../cmd/file/file_reload) | 重新载入当前文件。 |
 | ![](../../images/fileprint.webp)[打印](../../cmd/file/file_print) | 打印当前文件。 |
 | ![](../../images/printpreview.webp)[打印预览](../../cmd/file/print_preview) | 预览当前文档的打印预览。 |
-| ![](../../images/appexit.webp)[关闭](../../cmd/file/app_exit) | 退出 EmEditor。 |
-| ![](../../images/exitall.webp)[全部关闭](../../cmd/file/exit_all) | 保存文件并退出 EmEditor。 |
+| ![](../../images/appexit.webp)[关闭](../../cmd/file/app_exit) | 关闭当前文档。 |
+| ![](../../images/exitall.webp)[全部关闭](../../cmd/file/exit_all) | 关闭所有文档。 |
 | ![](../../images/cut.webp)[剪切](../../cmd/edit/edit_cut) | 剪切选定内容至剪贴板。 |
 | ![](../../images/copy.webp)[复制](../../cmd/edit/edit_copy) | 复制选定内容至剪贴板。 |
 | ![](../../images/paste.webp)[粘贴](../../cmd/edit/edit_paste) | 插入剪贴板内容。 |
@@ -63,7 +63,7 @@
 | ![](../../images/bookmarkprevwithin.webp)[转到当前文档中的上一个书签](../../cmd/bookmarks/bookmark_prev_within) | 去到当前窗口中的上一个书签处。 |
 | ![](../../images/bookmarknextwithin.webp)[转到当前文档中的下一个书签](../../cmd/bookmarks/bookmark_next_within) | 去到当前窗口中的下一个书签处。 |
 | ![](../../images/delete.webp)[删除](../../cmd/edit/delete) | 删除选定内容，或删除光标右边的字符。 |
-| ![](../../images/full_screen.webp)[布局 1](../../cmd/view/full_screen) | 切换全屏模式。 |
+| ![](../../images/full_screen.webp)[全屏](../../cmd/view/layout1) | 切换全屏模式。 |
 | ![](../../images/sticky.webp)[粘滞垂直模式](../../cmd/edit/vertical_mode) | 切换粘滞垂直模式。 |
 | ![](../../images/outline_min.webp)[全部折叠](../../cmd/edit/outline_collapse_all) | 当显示大纲视图时折叠整个文档。 |
 | ![](../../images/outline_exp.webp)[全部展开](../../cmd/edit/outline_expand_all) | 当显示大纲视图时展开整个文档。 |

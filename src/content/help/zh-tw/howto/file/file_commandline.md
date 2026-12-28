@@ -412,4 +412,4 @@ EmEditor 會自動更新以使用者為單位的註冊，但以電腦為單位�
 - 命令列選項區分大小寫。例如 /r 無法被識別如果寫作 /R 的話。
 - 從命令列在檔案中搜尋時，除非指定 /x 或 /xnr，否則會使用逸出序列。/ff 不使用逸出序列。
 - 可以使用連字號（-）代替斜線（/）。例如，可以使用 -sp 代替 /sp。
-- 要將 EmEditor 設定為 Git 的預設文字編輯器，請開啟 Git Bash 並鍵入：git config --global core.editor "emeditor.exe -sp"。
+- 要將 EmEditor 設定為 Git 的預設文字編輯器，請參閱[將 EmEditor 用作 Git 的編輯器](file_git_editor)。

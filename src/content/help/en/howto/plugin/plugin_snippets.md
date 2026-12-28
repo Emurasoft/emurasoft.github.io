@@ -47,9 +47,9 @@ To adjust the properties of the Snippets plug-in, right-click the Snippets Plug-
 | --- | --- |
 | Custom Bar Position | sets the custom bar position. |
 | Run in background | allows the snippets to work even if you close the Snippets custom bar. |
-| Default Shortcut Key | specifies the default shortcut key; the initial default shortcut key is TAB. |
+| Default shortcut key | specifies the default shortcut key; the initial default shortcut key is TAB. |
 | Verbosity | adjusts the frequency of tips. |
-| Delay Time | adjusts the delay time before a tip appears. |
+| Delay time | adjusts the delay time before a tip appears. |
 
 ### Global Parameters page
 
@@ -63,8 +63,8 @@ To adjust the properties of the Snippets plug-in, right-click the Snippets Plug-
 |     |     |
 | --- | --- |
 | Commands | lists available commands. (Pop-up Menu or Select Snippets) |
-| Press New Shortcut Key | allows you to enter shortcut key for the selected command. |
-| Current Keys | Current keys assigned to the selected command. |
+| Press new shortcut key | allows you to enter shortcut key for the selected command. |
+| Current keys | Current keys assigned to the selected command. |
 | Description | Description for the selected command. |
 | Assign button | Assign the shortcut key to the currently selected command. |
 | Delete button | Delete the currently selected shortcut key. |
@@ -170,6 +170,13 @@ The following example copies characters entered in the first line to the second 
 ```
 $1
 ${1/./\U\0/}
+```
+
+A replace format can also contain a condition. `(?1:then:else)` inserts `then` if group 1 of the regular expression matched, and `else` if not. `(?1:then)` inserts nothing if group 1 did not match. The following example inserts `public` if the first character is uppercase, and `private` if not. This requires EmEditor v26.5 or later.
+
+```
+$1
+${1/^([A-Z])?.*/(?1:public:private)/}
 ```
 
 ### Predefined parameters:

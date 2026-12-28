@@ -1,12 +1,23 @@
 # To Use Web Preview Plug-in
 
-The **Web Preview** plug-in is installed by default with EmEditor Professional. This plug-in shows a preview of the current HTML or Markdown document in an embedded web browser. To use the **Web Preview** plug-in:
+The Web Preview plug-in shows the current HTML or Markdown document as a web page.
 
-1. Click ![Web Preview](../../images/plugin_webpreview.webp) on the **Plug-ins** bar. Or on the **Plug-ins** menu, click **Web Preview**. The **Web Preview** custom bar will appear.
-2. Open an HTML file in EmEditor, and the web preview appears in the custom bar.
-3. If you edit the web page and want to have the change reflected on the preview, right click on the custom bar, and select **Refresh**.
+1. Open an HTML or Markdown file.
+2. On the **Plug-ins** menu, select **Web Preview**, or click ![Web Preview](../../images/plugin_webpreview.webp) on the **Plug-ins** toolbar.
+3. After you change the document, right-click the preview, and select **Refresh**. You do not need to save the document first.
 
-## Tips
+When you go to another document, the preview changes too.
 
-- Press the **F6** key or **ESC** key to set the keyboard focus back to the editor.
-- The custom bar position can be set from top, bottom, right or left by right-clicking the plug-in button on the **Plug-ins** bar, and selecting the **Properties**.
+## To Open the Preview Automatically
+
+1. On the **Plug-ins** toolbar, right-click ![Web Preview](../../images/plugin_webpreview.webp), and select **Properties**.
+2. Select **Automatically display the web preview for selected configurations**, and select the configurations, such as HTML and Markdown.
+3. Click **OK**.
+
+In the same dialog box, you can change the position of the preview in **Custom bar position**.
+
+To go back to the text from the plug-in, press **F6** or **Esc**.
+
+## See Also
+
+- [To Edit Markdown Documents](../edit/edit_markdown)

@@ -41,3 +41,5 @@
 - [取代字串](search_replace)
 - [在多個檔案中尋找字串](search_grep)
 - [刪除找到的字串醒目提示](search_erase)
+- [計算單字出現的次數](search_extract_frequent)
+- [尋找隱形字元](search_invisible)

@@ -1,17 +1,18 @@
 # To Use Search Plug-in
 
-The **Search** plug-in is installed by default with EmEditor Professional. This plug-in searches opened documents for a string. To use the **Search** plug-in:
+The Search plug-in finds a string in all the open documents, and shows the lines in a list.
 
-1. Click **![Search](../../images/plugin_search.webp)** on the **Plug-ins** bar. Or on the **Plug-ins** menu, click **Search**. The **Search** custom bar will appear.
-2. Enter any word, phrase, or regular expression you want to search for in the **Find** text box.
+1. On the **Plug-ins** menu, select **Search**, or click ![Search](../../images/plugin_search.webp) on the **Plug-ins** toolbar.
+2. Type the string in the **Find** box.
+3. If you need to, select **Match case** or **Use regular expressions**.
+4. Click **Search**.
+5. To go to a line, click it in the list.
 
-- Click the **Match Case** check box if the cases should be matched.
-- Click the **Regular Expressions** check box, if searching for regular expressions.
-3. Click **Search** or press the **Enter** key to start searching.
-4. The list of lines, including the searched string, will appear.
-5. Clicking an item in the list will jump to the specified line on the specified searched file.
+To go back to the text from the plug-in, press **F6** or **Esc**.
 
-## Tips
+To find a string in files that are not open, see [To Find in Files](../search/search_grep).
 
-- Press the **F6** key or **ESC** key to set the keyboard focus back to the editor.
-- The custom bar position can be changed from the plug-in **Properties**.
+## See Also
+
+- [To Find a Text String](../search/search_find)
+- [To Use Regular Expressions](../search/search_regexp)

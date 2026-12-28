@@ -118,4 +118,4 @@ Use this button to select from a list of predefined arguments.
 
 ## See also
 
-[External Tool Examples](../../../howto/customize/tools_external)
+[To Use External Tools](../../../howto/customize/tools_external)

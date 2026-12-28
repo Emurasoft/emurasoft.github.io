@@ -1,8 +1,12 @@
 # 指定不換行單字
 
-1. 按一下 ![Properties for Current Configuration](../../images/properties.webp)
-(如果您只想更改目前的組態) 或
-![Properties for All Configuration](../../images/allproperties.webp)
-(如果您想要更改所有組態) 並到 **不換行** 頁面上。
-2. 確認勾選 **啟用不自動換行單字**。
-3. 按一下 **「新增」** 按鈕來輸入您不想要因換行而分開的單字。
+您可以指定在行尾不得被拆開的單字，例如 `:-)`。{{pro}}
+
+1. 在 **工具** 功能表中選擇 [**目前的組態屬性**](../../cmd/tools/customize)，然後開啟 [**不換行** 頁面](../../dlg/properties/no_wrap/index)。
+2. 勾選 **啟用不自動換行單字**。
+3. 按一下 **新增**，然後輸入單字。
+4. 按一下 **確定**。
+
+## 另請參閱
+
+- [變更換行方式](../view/view_wrap)

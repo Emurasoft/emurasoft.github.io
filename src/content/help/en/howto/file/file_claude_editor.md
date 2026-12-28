@@ -28,7 +28,7 @@ When you press Ctrl+G in Claude Code's [interactive mode](https://code.claude.co
 
 ## Troubleshooting
 
-- **EmEditor does not open when you press Ctrl+G in Claude Code** Open Terminal and run `emeditor`. If EmEditor starts, `PATH` is set correctly. If EmEditor does not start, see step 2.
+- **EmEditor does not open when you press Ctrl+G in Claude Code.** Open Terminal and run `emeditor`. If EmEditor starts, `PATH` is set correctly. If EmEditor does not start, see step 2.
 - **EmEditor does not open on Ctrl+G and `PATH` is correct.** Change the value of `VISUAL` to the full path of `emeditor.exe`. In JSON, backslashes must be escaped by doubling them. For example:
 
 ```json

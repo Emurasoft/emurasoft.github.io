@@ -1,14 +1,20 @@
-# To Define a New Configuration
+# To Create a Configuration
 
-1. Click
-![Select Configuration](../../images/configpopup.webp) and select
-**Define Configurations** from the menu.
-2. Click the **New** button, and name the new configuration.
-3. Click the **Properties** button to change the new configuration
-properties.
+A configuration is a set of properties for one type of file, such as the colors, the font, the tab size, and the encoding. EmEditor comes with configurations for many programming languages. Create your own to use different properties for other files.
 
-## Tips
+1. On the **Tools** menu, select **Select Configuration**, and then select [**Define Configurations**](../../cmd/tools/config).
+2. Select a configuration that is similar to the one you need, and click **Copy**. To start with the default properties, click **New** instead.
+3. Type a name, and click **OK**.
+4. Click **Properties**, and change the properties.
 
-- By defining multiple configurations, you can effectively select other configurations.
+EmEditor uses the new configuration only after you [associate it with a file type](../file/file_associate_config) or [select it](config_select).
 
-- To copy and modify from another configuration, select a configuration and click the **Copy** button.
+## To Use a Configuration for New Documents
+
+In the **Define Configurations** dialog box, select the configuration, and click **Set as Default**.
+
+## See Also
+
+- [**Define Configurations** dialog box](../../dlg/configurations/index)
+- [Configuration Properties](../../dlg/properties/index)
+- [To Back Up, Move, or Reset the Settings](config_backup)

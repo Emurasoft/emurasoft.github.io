@@ -19,7 +19,7 @@ EmEditor for Mac을 처음 시작한 후 7일 동안 EmEditor Professional의 �
 1. **도움말** 메뉴에서 **등록 정보**를 선택합니다.
 2. **로그인/등록 키 입력**을 클릭합니다.
 3. 다음 중 하나를 수행합니다.
-   - **로그인**을 선택하고 [Emurasoft 고객 센터](https://support.emeditor.com/) 계정의 전자 메일 주소와 암호를 입력합니다. Stripe 구독을 사용하는 방법입니다. [로그인하여 등록하려면](../stripe_sign_in/index)도 참조하십시오.
+   - **로그인**을 선택하고 [Emurasoft 고객 센터](https://support.emeditor.com/) 계정의 전자 메일 주소와 암호를 입력합니다. Stripe 구독을 사용하는 방법입니다. [구독을 구입하고 로그인하려면](../stripe_sign_in/index)도 참조하십시오.
    - 전자 메일 주소와 등록 키를 입력합니다.
 
 **EmEditor 소개** 창에서 **EmEditor 등록**을 클릭할 수도 있습니다.

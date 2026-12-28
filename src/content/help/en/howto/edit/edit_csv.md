@@ -96,3 +96,5 @@ These commands on the **CSV** \> **Advanced** submenu repair the whole file at o
 - [**CSV** commands](../../cmd/csv/index)
 - [To Show Only the Lines You Need (Filter)](../search/search_filter)
 - [To Compare Two Documents](edit_compare)
+- [To Join Two CSV Files](edit_csv_join)
+- [To Make a Pivot Table](edit_csv_pivot)

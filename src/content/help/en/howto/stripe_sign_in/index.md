@@ -1,29 +1,27 @@
-# Signing into EmEditor with Stripe
+# To Buy a Subscription and Sign In
 
-Stripe is the new payment processor for EmEditor.
+## To Buy a Subscription
 
-## Purchasing a subscription
+1. Open the [Buy page](https://www.emeditor.com/buy/), and choose a monthly or an annual subscription.
+2. On the payment page, check the email address. If you are signed in to the [Emurasoft Customer Center](https://support.emeditor.com/), the page shows the address of your account. To use another account, sign out of the Customer Center, and open the payment page again.
+3. After the purchase, you receive two emails from `emurasoft.com`: one with the details of the subscription and the instructions to sign in, and one with the invoice and the receipt.
 
-1. Visit [emeditor.com](https://www.emeditor.com/), scroll down, and click 'Buy Now' to purchase a subscription.
-2. On the payment page, your [Emurasoft Customer Center](https://support.emeditor.com/) email is displayed. If you would like to purchase a subscription using a different account, please log out of [Emurasoft Customer Center](https://support.emeditor.com/) and go to the payment page again. You can then enter your email address in the payment page.
-3. After purchase, you will receive two emails from `emurasoft.com`:
-    - Subscription details and sign-in instructions
-    - Invoice and receipt
+## To Register EmEditor
 
-- You can manage your subscriptions in [Emurasoft Customer Center](https://support.emeditor.com/en/account/subscriptions).
+1. On the **Help** menu, select [**Registration Information**](../../cmd/help/registration_info), and click **Sign In/Enter Registration Key**.
+2. Do one of these:
+   - Select **Sign in**, and sign in with the email address and the password of the Emurasoft Customer Center.
+   - Select **Enter registration key**, and enter your name, the email address of the purchase, and the registration key. You can copy the key from the [Subscriptions page](https://support.emeditor.com/en/account/subscriptions).
+3. To give this computer a name on the [Registered Devices page](https://support.emeditor.com/en/account/devices), select **Label device**.
+4. Click **OK**.
 
-## Signing into EmEditor
+On a Mac, see [To Register EmEditor for Mac](../mac/mac_registration). Without an internet connection, use an [offline license](../offline_registration/index).
 
-You can sign into EmEditor or enter the registration key to register EmEditor.
+## To Change the Subscription or the Payment Method
 
-1. Open EmEditor. Go to **Help** &gt; **About EmEditor**, and click on **How to Purchase/Enter Key**. Click on **Enter Key/Sign in**.
-2. Choose between signing in or using a registration key.
-    - Select the **Sign in** option. Sign in with your Emurasoft Customer Center email and password.
-    - Or, select the **Enter Registration Key** option. Enter your name and the email address used to purchase the subscription. Copy the registration key from [Stripe Subscriptions](https://support.emeditor.com/en/account/subscriptions), and paste it to the **Registration Key** field. (EmEditor v24.5.3 or later is required.)
-3. You can enable **Label device** to label the device in the [Registered Devices](https://support.emeditor.com/en/account/devices) page of Emurasoft Customer Center. Click OK.
+- To see or change your subscriptions, open the [Subscriptions page](https://support.emeditor.com/en/account/subscriptions) of the Emurasoft Customer Center.
+- To change the payment method, open the [customer portal](https://stripe.emeditor.com/p/login/14k7w2fK6g9Ca9q9AA).
 
-- You can make changes to your payment information in the [customer portal](https://stripe.emeditor.com/p/login/14k7w2fK6g9Ca9q9AA).
+## See Also
 
-## Offline registration
-
-- If you would like to register EmEditor without an internet connection, you can do so using an [offline license](../offline_registration/index).
+- [Installation and Registration Guide](../registration/index)

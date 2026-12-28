@@ -1,10 +1,17 @@
 # To Uninstall Plug-ins {{win}}
 
-1. With Plug-ins that have uninstalling functions, select **Customize Plug-ins** under the **Plug-ins** menu.
-2. Select the plug-in that you want to uninstall, and click **Uninstall**.
+## To Turn Off a Plug-in
 
-## Tips
+If you do not need a plug-in, you can turn it off. You can turn it on again later.
 
-- With plug-ins that do not have uninstalling functions, manually delete the .DLL files
-from the C:\\Program Files\\EmEditor\\PlugIns folder in order to uninstall.
-- Instead of uninstalling, you can just disable a plug-in. To disable a plug-in, clear the check box of the item you want to disable in the **Customize Plug-ins** dialog box.
+1. On the **Plug-ins** menu, select [**Customize Plug-ins**](../../cmd/tools/customize_plug_ins). {{pro}}
+2. Clear the check box of the plug-in, and click **OK**.
+
+## To Uninstall a Plug-in
+
+1. In the same dialog box, select the plug-in, and click **Uninstall**.
+2. If **Uninstall** is not available, click **Remove**, close EmEditor, and then delete the `.dll` file of the plug-in.
+
+## See Also
+
+- [To Install Plug-ins](plugin_install)

@@ -41,3 +41,5 @@
 - [置換するには](search_replace)
 - [ファイルから検索するには](search_grep)
 - [検索文字列の強調を解除するには](search_erase)
+- [単語の出現回数を数えるには](search_extract_frequent)
+- [目に見えない文字を見つけるには](search_invisible)

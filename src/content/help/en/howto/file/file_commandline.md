@@ -414,4 +414,4 @@ The command returns an error for Portable and Store installations. If an error o
 - Command line options are case sensitive. For instance /r will not be recognized if written as /R.
 - When searching in files from the command line, escape sequences are on unless /x or /xnr is specified. /ff does not use escape sequences.
 - A hyphen (-) can be used instead of a slash (/). For instance, -sp can be used instead of /sp.
-- To set EmEditor as the default text editor for Git, open Git Bash and type: git config --global core.editor "emeditor.exe -sp".
+- To set EmEditor as the default text editor for Git, see [To Use EmEditor as the Editor for Git](file_git_editor).

@@ -5,4 +5,5 @@ EmEditor Professional では、マクロをファイルに保存することが�
 ```{toctree}
 :maxdepth: 1
 macro_record
+macro_run
 ```

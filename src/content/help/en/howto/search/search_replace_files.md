@@ -1,23 +1,23 @@
 # To Replace in Files
 
-1. Select the [**Replace in Files** command](../../cmd/search/replace_in_files) under the Search menu to display the
-[**Replace in Files** dialog box](../../dlg/replace_in_files/index).
-2. Enter the text string to search for, the text string to replace with, the file type(s) (separated with a semicolon if more than one) and the folder(s) to search, then press the
-**Replace All**
-button.
-3. If you check the **Keep Modified Files Open** check box,
-all files that have had changes made will be left open, so that you can verify
-the changes.
-4. If the changes are correct, you can select the
-[**Save and Close All** command](../../cmd/file/save_exit_all).
-If you want to cancel the changes, you can select the
-[**All Commands** command](../../cmd/tools/all_commands),
-and select **File** \> **Close** \> [**Close All without Saving** command](../../cmd/file/quit_all).
+You can replace text in all the files of a folder without opening them.
 
-## Tips
+1. On the **Search** menu, select [**Replace in Files**](../../cmd/search/replace_in_files), or press **Ctrl+Shift+H** (**⌥⇧⌘F** on a Mac).
+2. Type the text in **Find**, and the new text in **Replace with**.
+3. In **File types**, type the files to change, such as `*.txt;*.html`.
+4. In **In folder**, specify the folder. To include the folders in it, select **Look in subfolders**.
+5. To see what will change, click **Find** first.
+6. Click **Replace All**.
 
-- Check **Match Case** to differentiate between uppercase and lowercase.
-- Check **Look in Subfolders**, to also search subfolders.
-- If you do not check the
-**Keep Modified Files Open** check box,
-changes to files will be made immediately.
+## To Be Able to Go Back
+
+EmEditor changes the files at once, and you cannot undo this. Before you click **Replace All**, select one of these check boxes:
+
+- **Save backups** keeps a copy of each original file in the folder that you specify in **Backup folder**.
+- **Keep modified files open** does not save the changes. EmEditor opens the changed files, so that you can check them. To keep the changes, [save and close all](../file/file_saveallexit). To cancel them, close the documents without saving.
+
+## See Also
+
+- [**Replace in Files** dialog box](../../dlg/replace_in_files/index)
+- [To Find a String in Files](search_grep)
+- [To Replace a String](search_replace)

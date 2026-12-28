@@ -1,7 +1,10 @@
-# 启用虚拟空间
+# 将光标移到行尾之后
 
-1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
-（如果你只想更改当前配置）或
-![Properties for All Configuration](../../images/allproperties.webp)
-（如果你想要更改所有配置）并到 **常规** 页面上。
-2. 勾选“ **启用虚拟空间**”复选框。
+启用虚空格后，你可以在任何位置点击或输入，包括行尾的右侧。EmEditor 会添加所需的空格。
+
+1. 在 **工具** 菜单上选择 [**所有配置的属性**](../../cmd/tools/all_prop)，然后打开 [**常规** 页面](../../dlg/properties/general/index)。
+2. 勾选 **启用虚空格**，然后点击 **确定**。
+
+## 另请参阅
+
+- [选择文档的一部分](../edit/edit_select)

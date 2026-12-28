@@ -1,26 +1,28 @@
-# To Open a File by Double Clicking in Explorer
+# To Open Files in EmEditor by Double-Clicking
 
-1. Select the [**Customize** command](../../cmd/tools/common_settings) under the **Tools** menu.
-2. Select the [**File** page](../../dlg/customize/file/index).
-3. Click the [**Associate with EmEditor** button](../../dlg/customize/file/index).
-4. Click the **Add** button.
-5. Enter the file extension you want to associate in the **Extension**
-text box, enter any name in the **File Types** text box, select an icon from the
-**Sample Icon from This File** text box and the **Current Icon** list
-box.
-6. In Explorer, icons whose extension have been associated with EmEditor
-will change to the specified icons, and double-clicking on those icons
-will open those files with EmEditor.
+Make EmEditor the default app of a file type, so that these files open in EmEditor when you double-click them.
 
-## Tips
+## On Windows
 
-- If you try to enter an extension already associated with another program,
-the message box "This extension is already associated with '...'. Are you
-sure you want to change the association?" appears. Selecting Yes will change
-the association, and double-clicking the file will no longer run the old
-associated program. However, deleting the new extension in the
-[**Associate with EmEditor** dialog box](../../dlg/file_associate/index)
-will restore the association with the old program.
-- If you do not want to change the association, you can still open a file
-in Explorer by selecting EmEditor in the menu displayed by right clicking on
-the file.
+1. In File Explorer, right-click a file of the type, such as a `.txt` file.
+2. Select **Open with**, and then select **Choose another app**.
+3. Select **EmEditor**, and click **Always**.
+
+Repeat these steps for each file type.
+
+If you installed the desktop version of EmEditor, you can also set many file types in one place, with an icon for each. On the **Tools** menu, select **Customize**, open the [**File** page](../../dlg/customize/file/index), and click [**Associate with EmEditor**](../../dlg/file_associate/index). Windows can still ask which app to use the first time that you open a file. This button is not available in the Microsoft Store version and the MSIX installer version.
+
+## On a Mac
+
+1. In the Finder, select a file of the type, and select **Get Info** on the **File** menu.
+2. Under **Open with**, select **EmEditor**.
+3. Click **Change All**.
+
+## To Open a File Without Changing the Default App
+
+On Windows, right-click the file, and select **Edit in EmEditor**. You can also drag the file to the EmEditor window.
+
+## See Also
+
+- [To Associate a File Type with a Configuration](file_associate_config)
+- [To Open an Existing File](file_open)

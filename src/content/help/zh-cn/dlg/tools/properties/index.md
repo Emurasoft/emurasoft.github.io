@@ -112,4 +112,4 @@
 
 ## 请同样参考
 
-[外部工具示例](../../../howto/customize/tools_external)
+[使用外部工具](../../../howto/customize/tools_external)

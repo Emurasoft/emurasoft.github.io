@@ -146,8 +146,8 @@
 
 1. 在“工具”页面上点击「新建」。
 2. 把工具命名为“编译”。
-3. 指定命令，例如，C:\\Program Files (x86)\\Microsoft Visual Studio 9.0\\VC\\bin\\cl.exe.
-4. 指定参数，例如，$(OPTIONS) $(Path)。
+3. 指定命令，例如，%WinDir%\\system32\\cmd.exe.
+4. 指定参数，例如，/k ""C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat" && cl $(OPTIONS) "$(Path)""。
 5. 指定起始位置，例如 $(Dir)。
 6. 指定图标路径以及当前图标。
 7. 勾选“保存文件”复选框，以便在工具运行前保存文件。

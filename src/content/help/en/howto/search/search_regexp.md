@@ -1,23 +1,35 @@
 # To Use Regular Expressions
 
-Regular expressions can be used to find text patterns within an open document
-or in multiple files. A regular expression is a pattern of text that consists of
-ordinary characters, or literals, (for example, letters a-z) and special
-characters, known as metacharacters. The pattern describes one or more strings
-to match when searching text.
+A regular expression describes a pattern of text. Use it to find text that is not always the same, such as numbers, dates, or email addresses.
 
-To use regular expressions:
+1. On the **Search** menu, select [**Find**](../../cmd/search/edit_find), [**Replace**](../../cmd/search/edit_replace), or [**Find in Files**](../../cmd/search/grep).
+2. Select **Regular expressions**.
+3. In the **Find** box, type the pattern. To insert a special character, click the **\>** button next to the box.
+4. Click **Find Next**, or the button that you need.
 
-1. Select the **Find**(to find text patterns in the current file), **Replace** (to find text patterns and replace them), or **Find in Files**
-option (to find text patterns in multiple files) under the **Search** menu.
-2. Select **Regular expressions**, and check any other search
-options, such as **Match case**.
-3. Enter the regular expression to search for and click **Find**. If using **Find in Files,** also enter the file type(s) (separated with a semicolon if
-more than one) and the folder(s) to search. If using **Replace**, also
-enter the text to replace the found text pattern with (back references can
-also be used - see below).
+For example, `\d+` finds a number, and `^Error` finds lines that start with "Error".
 
-## **See Also**
+## Characters with a Special Meaning
+
+These characters do not match themselves in a regular expression:
+
+```text
+. * + ? ^ $ | \ ( ) [ ] { }
+```
+
+To find one of them, type `\` before it. For example, `\(` finds an opening parenthesis. If you do not need a pattern, select **(None)** instead.
+
+## To Use the Found Text in the Replacement
+
+Put parentheses around a part of the pattern, and type `\1` in the **Replace with** box for the first part, `\2` for the second, and so on.
+
+For example, to change "John Smith" to "Smith, John":
+
+- **Find**: `(\w+) (\w+)`
+- **Replace with**: `\2, \1`
+
+## See Also
 
 - [Regular Expression Syntax](search_regexp_syntax)
 - [Regular Expression Search Examples](search_reg_exp_ex)
+- [Replacement Expression Syntax](replacement_expression_syntax)

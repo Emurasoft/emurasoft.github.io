@@ -1,8 +1,15 @@
-# To Change Plug-in Properties
+# To Change the Properties of a Plug-in
 
-1. With advanced plug-ins that have properties, select **Customize Plug-ins** under the **Plug-ins** menu.
-2. Select the plug-in that you want to change and click **Properties**.
+1. On the **Plug-ins** menu, select [**Customize Plug-ins**](../../cmd/tools/customize_plug_ins). {{pro}}
+2. Select the plug-in, and click **Properties**.
 
-## Tips
+You can also right-click the button of the plug-in on the **Plug-ins** toolbar, and select **Properties**. Some plug-ins do not have properties.
 
-- With plug-ins that do not have properties, you cannot change the properties.
+## To Change the Order of the Plug-ins
+
+In the same dialog box, select the plug-in, and click **Up** or **Down**.
+
+## See Also
+
+- [**Customize Plug-ins** dialog box](../../dlg/plugins/index)
+- [To Uninstall Plug-ins](plugin_uninstall)

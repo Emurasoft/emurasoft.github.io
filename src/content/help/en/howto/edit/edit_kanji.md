@@ -1,9 +1,8 @@
-# To Open or Close the Input Method Editor
+# To Turn the Input Method Editor On or Off {{win}}
 
-Press CTRL + F11 to open or close the Input Method Editor (IME).
+Press **Ctrl+F11** to turn the Input Method Editor (IME) on or off.
 
-## Tips
+## To Turn On the IME When EmEditor Starts
 
-- To open the IME automatically when running EmEditor, click
-![Properties for Current Configuration](../../images/properties.webp) on the
-Toolbar, display the **General** page, and check **Run Input Method Editor**.
+1. On the **Tools** menu, select [**Properties for All Configurations**](../../cmd/tools/all_prop), and open the [**General** page](../../dlg/properties/general/index).
+2. Select **Run input method editor**, and click **OK**.

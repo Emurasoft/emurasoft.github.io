@@ -74,3 +74,4 @@
 - [**빠른 보기** 명령](../../cmd/edit/fast_view)
 - **사용자 지정** 대화 상자의 [**빠른 보기** 페이지](../../dlg/customize/fast_view/index)
 - **Document** 개체의 [**FastView** 속성](../../macro/document/fast_view)
+- [대용량 파일의 일부를 열려면](file_large_part)

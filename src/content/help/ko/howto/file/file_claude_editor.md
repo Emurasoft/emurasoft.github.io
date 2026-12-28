@@ -28,7 +28,7 @@ Claude Code의 [대화형 모드](https://code.claude.com/docs/en/interactive-mo
 
 ## 문제 해결
 
-- **Claude Code에서 Ctrl+G를 눌러도 EmEditor가 열리지 않는 경우** 터미널을 열고 `emeditor`를 실행합니다. EmEditor가 시작되면 `PATH`가 올바르게 설정된 것입니다. EmEditor가 시작되지 않으면 2단계를 참조하십시오.
+- **Claude Code에서 Ctrl+G를 눌러도 EmEditor가 열리지 않는 경우.** 터미널을 열고 `emeditor`를 실행합니다. EmEditor가 시작되면 `PATH`가 올바르게 설정된 것입니다. EmEditor가 시작되지 않으면 2단계를 참조하십시오.
 - **`PATH`가 올바른데도 Ctrl+G로 EmEditor가 열리지 않는 경우** `VISUAL` 값을 `emeditor.exe`의 전체 경로로 변경합니다. JSON에서는 백슬래시를 두 번 써서 이스케이프해야 합니다. 예:
 
 ```json

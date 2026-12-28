@@ -1,17 +1,17 @@
 # To Close All
 
-Click in the top, right-hand corner of the window while pressing the SHIFT
-key.
+On the **File** menu, select [**Close All**](../../cmd/file/exit_all), or press **Alt+Shift+X** (**⌥⌘W** on a Mac). If a document has changes, EmEditor asks whether to save them.
 
-## Tips
+On Windows, you can also hold down **Shift** and click the close button of the window.
 
-Alternatively, you can exit all in the following ways.
+| To close | Do this |
+| --- | --- |
+| The current document | Press **Ctrl+W** (**⌘W** on a Mac). |
+| All the other documents in the window | Right-click the tab, and select **Close All Others in Group**. |
+| The documents on one side of the tab | Right-click the tab, and select **Close All Left** or **Close All Right**. |
+| All the documents without saving | On the **Tools** menu, select [**All Commands**](../../cmd/tools/all_commands), and select **File** \> **Close** \> [**Close All without Saving**](../../cmd/file/quit_all). |
 
-- Press ALT + SHIFT + F4.
-- Press ALT + SHIFT + X.
-- Select **Close All** from the **File** menu.
-- Select **Close** from the **File** menu while pressing the
-SHIFT key.
-- Add the **Close All** button on the Toolbar, and click that
-button.
-- Click the tray icon and select **Close All** from the menu.
+## See Also
+
+- [To Save and Close All](file_saveallexit)
+- [To Save and Reopen Your Open Files (Workspaces)](file_workspace)

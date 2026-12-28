@@ -33,3 +33,4 @@
 
 - [매크로 참조](../../macro/index)
 - [**매크로 임시 옵션** 대화 상자](../../dlg/macro_temp_options/index)
+- [매크로 파일을 실행하려면](macro_run)

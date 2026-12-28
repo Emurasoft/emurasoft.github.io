@@ -146,8 +146,8 @@
 
 1. 在「工具」頁面上按一下「新增」。
 2. 把工具命名為「編譯」。
-3. 指定命令，例如，C:\\Program Files (x86)\\Microsoft Visual Studio 9.0\\VC\\bin\\cl.exe.
-4. 指定引數，例如，$(OPTIONS) $(Path)。
+3. 指定命令，例如，%WinDir%\\system32\\cmd.exe.
+4. 指定引數，例如，/k ""C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat" && cl $(OPTIONS) "$(Path)""。
 5. 指定初始資料夾，例如 $(Dir)。
 6. 指定圖示路徑以及目前圖示。
 7. 勾選「儲存檔案」核取方塊，在工具執行前儲存檔案。

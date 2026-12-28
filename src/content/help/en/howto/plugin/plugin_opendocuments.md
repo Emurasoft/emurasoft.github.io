@@ -1,33 +1,30 @@
 # To Use Open Documents Plug-in
 
-The **Open Documents** plug-in is installed by default with EmEditor Professional. This plug-in displays the list of open documents, and allows you to activate, close, or save selected documents within the list. To use the **Open Documents** plug-in:
+The Open Documents plug-in shows the open documents in a list. This is useful when you have many tabs.
 
-1. Make sure the tabs are enabled. When the tabs are enabled, the **Enable Tabs** menu item is checked on the **Window** menu.
-2. Click the **![Open Documents](../../images/plugin_opendocuments.webp)** on the **Plug-ins** bar. Or on the **Plug-ins** menu, click **Open Documents**.
-The list of open documents will appear in the **Open**
-**Documents** custom bar.
+1. On the **Plug-ins** menu, select **Open Documents**, or click ![Open Documents](../../images/plugin_opendocuments.webp) on the **Plug-ins** toolbar.
+2. To go to a document, click it in the list. To close a document, click it with the middle mouse button.
 
-## Context Menu Options
+If the list is not available, select [**Enable Tabs**](../../cmd/window/window_combine) on the **Window** menu.
 
-Right-click on the list of open documents and the context menu will appear.
+## Right-Click Menu
 
-Choose to:
+Select one or more documents in the list, and right-click them.
 
-**Activate**, **Save**, **Close** or other operations against the selected document.
+| Command | What it does |
+| --- | --- |
+| **Save**, **Close** | Saves or closes the selected documents. |
+| **Close All Others in Group** | Closes all the other documents of the same window. |
+| **Close All Previous**, **Close All Next** | Closes the documents above or below. |
+| **New Group** | Moves the documents to a new window. |
+| **Move to Previous Group**, **Move to Next Group** | Moves the documents to another window. |
+| **Name**, **Type**, **Modified**, **Active** | Sorts the list by the name, the extension, the time of the last change, or the time of the last use. |
+| **Auto Arrange** | Keeps the list sorted. |
+| **Full Path**, **Title**, **Blend** | Shows the whole path, only the file name, or the whole path only for files in other folders. |
 
-**Refresh** or **Select All** documents.
+To go back to the text from the plug-in, press **F6** or **Esc**.
 
-**Close All Others in Group**, **Close All Previous**, or **Close All Next**.
+## See Also
 
-**Create** a **New Group** or **New Minimized Group**.
-
-**Move** a document to **Next Group** or **Previous Group**.
-
-**Arrange** the documents by **Name**, **Type**, **Modified**, **Active**, **Ascending Order**, **Descending Order**, or **Auto Arrange**.
-
-**View** the **Full Path**, or **Title**, or a **Blend** of the two.
-
-## Tips
-
-- Press the **F6** key or **ESC** key to set the keyboard focus back to the editor.
-- Click the middle mouse button to close the selected document in the list.
+- [To Use Tabs](../window/window_tab)
+- [To Save and Reopen Your Open Files (Workspaces)](../file/file_workspace)

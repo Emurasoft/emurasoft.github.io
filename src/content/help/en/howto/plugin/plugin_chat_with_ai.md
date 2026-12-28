@@ -111,6 +111,8 @@ To start using Chat with AI, create and copy an API key from one of these AI pro
 - **Tool Calling**
   - These EmEditor tools can be made accessible to the AI to read or modify your document.
   - Tool calling can be enabled from the chat input by clicking on the **Tools** button.
+  - **Auto mode** runs tool calls that would normally ask for confirmation. Risky calls still ask you first, and harmful ones are blocked. It is off by default, and it uses extra tokens. It requires EmEditor v26.5 or later.
+  - **Deferred loading** loads the definitions of the MCP tools only when the AI needs them. This saves tokens when many tools are available. It is on by default.
 - **Debug Log Options**
   - The debug log helps diagnose technical issues with the app.
 - **Reset Settings**

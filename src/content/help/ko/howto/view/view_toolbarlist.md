@@ -1,6 +1,6 @@
 # 도구 모음의 버튼
 
-## EmEditor Professional에서 사용할 수 있는 버튼
+[도구 모음을 사용자 지정](view_toolbar)할 때 다음 버튼을 사용할 수 있습니다. 일부 명령에는 EmEditor Professional이 필요합니다.
 
 |     |     |
 | --- | --- |
@@ -12,8 +12,8 @@
 | ![](../../images/reload.webp)[같은 인코딩으로 다시 로드](../../cmd/file/file_reload) | 파일을 다시 로드합니다. |
 | ![](../../images/fileprint.webp)[인쇄](../../cmd/file/file_print) | 파일을 인쇄합니다. |
 | ![](../../images/printpreview.webp)[인쇄 미리보기](../../cmd/file/print_preview) | 이 문서가 인쇄될 모양을 미리 보여 줍니다. |
-| ![](../../images/appexit.webp)[닫기](../../cmd/file/app_exit) | EmEditor를 종료합니다. |
-| ![](../../images/exitall.webp)[모두 닫기](../../cmd/file/exit_all) | 파일을 저장하고 종료합니다. |
+| ![](../../images/appexit.webp)[닫기](../../cmd/file/app_exit) | 현재 문서를 닫습니다. |
+| ![](../../images/exitall.webp)[모두 닫기](../../cmd/file/exit_all) | 모든 문서를 닫습니다. |
 | ![](../../images/cut.webp)[잘라내기](../../cmd/edit/edit_cut) | 선택 영역을 잘라내어 클립보드에 넣습니다. |
 | ![](../../images/copy.webp)[복사](../../cmd/edit/edit_copy) | 선택 영역을 복사하여 클립보드에 넣습니다. |
 | ![](../../images/paste.webp)[붙여넣기](../../cmd/edit/edit_paste) | 클립보드 내용을 삽입합니다. |
@@ -63,7 +63,7 @@
 | ![](../../images/bookmarkprevwithin.webp)[이 문서 내 이전 책갈피](../../cmd/bookmarks/bookmark_prev_within) | 이 창에서 이전 책갈피로 이동합니다. |
 | ![](../../images/bookmarknextwithin.webp)[이 문서 내 다음 책갈피](../../cmd/bookmarks/bookmark_next_within) | 이 창에서 다음 책갈피로 이동합니다. |
 | ![](../../images/delete.webp)[삭제](../../cmd/edit/delete) | 선택 영역을 삭제하거나 커서 오른쪽의 문자 하나를 삭제합니다. |
-| ![](../../images/full_screen.webp)[레이아웃 1](../../cmd/view/full_screen) | 전체 화면 모드를 전환합니다. |
+| ![](../../images/full_screen.webp)[전체 화면](../../cmd/view/layout1) | 전체 화면 모드를 전환합니다. |
 | ![](../../images/sticky.webp)[세로 고정 모드](../../cmd/edit/vertical_mode) | 세로 고정 모드를 전환합니다. |
 | ![](../../images/outline_min.webp)[모두 축소](../../cmd/edit/outline_collapse_all) | 윤곽이 표시되어 있을 때 문서 전체를 축소합니다. |
 | ![](../../images/outline_exp.webp)[모두 확장](../../cmd/edit/outline_expand_all) | 윤곽이 표시되어 있을 때 문서 전체를 확장합니다. |

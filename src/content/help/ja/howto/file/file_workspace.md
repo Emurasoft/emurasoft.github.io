@@ -36,3 +36,4 @@
 
 - [\[ワークスペース\] ページ](../../dlg/customize/workspace/index)
 - [\[ファイル\] コマンド](../../cmd/file/index)
+- [タブを使用するには](../window/window_tab)

@@ -1,8 +1,8 @@
-# 開啟或關閉輸入法編輯器
+# 開啟或關閉輸入法編輯器 {{win}}
 
-按 CTRL + F11 來開啟或關閉輸入法編輯器 (IME)。
+按 **Ctrl+F11** 可以開啟或關閉輸入法編輯器 (IME)。
 
-## 提示
+## 在 EmEditor 啟動時開啟 IME
 
-- 自動開啟 IME 當執行 EmEditor 時，按一下工具列上的
-![Properties for Current Configuration](../../images/properties.webp) ，顯示 **一般** 頁面，勾選 **執行輸入法編輯器**。
+1. 在 **工具** 功能表中選擇 [**所有組態屬性**](../../cmd/tools/all_prop)，然後開啟 [**一般** 頁面](../../dlg/properties/general/index)。
+2. 勾選 **執行輸入法編輯程式**，然後按一下 **確定**。

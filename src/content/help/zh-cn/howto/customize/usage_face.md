@@ -1,8 +1,12 @@
-# 指定不换行单词
+# 防止单词断行
 
-1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
-（如果你只想更改当前配置）或
-![Properties for All Configuration](../../images/allproperties.webp)
-（如果你想要更改所有配置）并到 **不换行** 页面上。
-2. 确认勾选 **启用单词不断行**。
-3. 点击 **「添加」** 按钮来输入你不想要因换行而分开的单词。
+你可以指定不能在行尾断开的单词，例如 `:-)`。{{pro}}
+
+1. 在 **工具** 菜单上选择 [**当前配置属性**](../../cmd/tools/customize)，然后打开 [**不换行** 页面](../../dlg/properties/no_wrap/index)。
+2. 勾选 **启用单词不断行**。
+3. 点击 **添加**，然后输入单词。
+4. 点击 **确定**。
+
+## 另请参阅
+
+- [更改换行方式](../view/view_wrap)

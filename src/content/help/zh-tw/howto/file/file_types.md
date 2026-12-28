@@ -1,13 +1,28 @@
 # 支援的檔案類型
 
-EmEditor 能開啟並編輯文字檔案，用 Unicode，Unicode big endian，UTF-8，UTF-7，波羅的海文，中歐，簡體中文，繁體中文，西里爾文，希臘文，日文 (Shift-JIS)，日文 (EUC)，韓文，泰文，土耳其文，越南文，西歐文，或任何其他在 Windows 上可用的編碼。
+EmEditor 可以開啟任何文字檔，例如 `.txt`、`.log`、`.csv`、`.html` 和原始碼，檔案大小最大可達 16 TB。
 
-您想要使用的編碼可以在**自訂**對話方塊的[**檔案編碼**頁面](../../dlg/customize/encodings/index)中新增。
+## 編碼
 
-換行標記可以是僅僅歸位符 (CR)，換行符 (LF)，或歸位和換行符 (CR+LF)。
+EmEditor 支援 UTF-8、UTF-16LE、UTF-16BE、UTF-7，以及電腦上可用的所有其他編碼，例如西歐語言、日文 (Shift-JIS)、簡體中文 (GBK) 和韓文。若要變更編碼清單，請參閱[定義編碼](../customize/usage_code_page)。
 
-## 備注
+## 換行字元
 
-- 您能編輯 Unicode 文字檔案，但是對於書寫方式是從右到左的語言，例如阿拉伯語以及希伯來語，被編輯時可能出現失誤。不是所有的 Uniocode 控制字元都支援。
-- 您能編輯 Unicode 文字檔案，但這取決於字型。一些顯示字元沒有被支援。您需要選擇適合您要使用的語言的字型。
-- 當一個檔案包含 [空字元](../../glossary/nullcharacter) 時， [空字元](../../glossary/nullcharacter) 會被轉換成空白。
+檔案可以使用 CR+LF (Windows)、LF (Linux 和 macOS) 或 CR。一個檔案中也可以有多種換行字元。
+
+## 二進位檔案
+
+若要檢視不是文字的檔案，請在 **檔案** 功能表中選擇 **重新載入**，然後選擇 [**二進位(十六進位檢視)**](../../cmd/file/file_reload_hex) 或 [**二進位(ASCII檢視)**](../../cmd/file/file_reload_binary)。
+
+EmEditor 不會顯示 Word、Excel 或 PDF 檔案的內容。
+
+## 注意事項
+
+- 如果將包含[空字元](../../glossary/nullcharacter)的檔案以文字形式開啟，EmEditor 會將空字元取代為空格。如果在屬性的 [**檔案** 頁面](../../dlg/properties/file/index)上勾選了 **發現空值字元時進行提示**，EmEditor 會就此發出警告。若要保留空字元，請以二進位檢視開啟檔案。
+- 如果有些字元顯示為方框，請選擇支援該語言的[字型](../view/view_font)。
+- 在阿拉伯文和希伯來文等從右到左書寫的語言中，游標的移動方式可能會出乎意料。
+
+## 另請參閱
+
+- [變更檔案的編碼](file_encoding)
+- [在快速檢視模式中開啟和編輯巨型檔案](file_fast_view)

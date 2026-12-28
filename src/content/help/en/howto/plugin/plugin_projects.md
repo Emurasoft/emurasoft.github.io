@@ -82,12 +82,12 @@ This dialog box appears when you click the ![Solution Templates button](../../im
 
 |     |     |
 | --- | --- |
-| **Solution Format** | selects a solution format. Currently, only **EmEditor** and **Visual Studio** can be selected. |
+| **Solution format** | selects a solution format. Currently, only **EmEditor** and **Visual Studio** can be selected. |
 | **File Extension** | specifies the file extension for solution files. When you open a solution file, a solution template associated with the file extension is selected. |
 | **Read-only** | specifies whether the solution is read-only. If you set to read-only, you won't be able to add files to the solution, and the project files won't be overwritten when a solution is saved. |
-| **Files to Include** | specifies file types that are included when you drag and drop files to a project tree. For example, you would specify "\*.c;\*.cpp" if you would like to include both .c and .cpp files. |
-| **Files to Exclude** | specifies file types that are excluded when you drag and drop files to a project tree. For example, you would specify "\*.com;\*.exe" if you would like to exclude both .com and .exe files. |
-| **Folder to Exclude** | specifies folder names that are excluded when you drag and drop files to a project tree. For example, you would specify "\*folder1;folder2" if you would like to exclude both "folder1" and "folder2" folders. |
+| **Files to include** | specifies file types that are included when you drag and drop files to a project tree. For example, you would specify "\*.c;\*.cpp" if you would like to include both .c and .cpp files. |
+| **Files to exclude** | specifies file types that are excluded when you drag and drop files to a project tree. For example, you would specify "\*.com;\*.exe" if you would like to exclude both .com and .exe files. |
+| **Folder to exclude** | specifies folder names that are excluded when you drag and drop files to a project tree. For example, you would specify "\*folder1;folder2" if you would like to exclude both "folder1" and "folder2" folders. |
 
 **Configurations page**
 
@@ -104,8 +104,8 @@ This dialog box appears when you click the ![Solution Templates button](../../im
 
 |     |     |
 | --- | --- |
-| **Refresh All Symbol Lists Automatically** | specifies whether to update the symbol list when a new file is added. |
-| **Additional Parameters to Ctags (advanced option)** | specifies additional parameters to Ctags. This is an advanced option, and setting wrong parameters may prevent the symbol list from working properly. |
+| **Refresh all symbol lists automatically** | specifies whether to update the symbol list when a new file is added. |
+| **Additional parameters for ctags (advanced option)** | specifies additional parameters to Ctags. This is an advanced option, and setting wrong parameters may prevent the symbol list from working properly. |
 
 **Tools page**
 
@@ -124,8 +124,8 @@ This dialog box appears when you click the ![Solution Templates button](../../im
 |     |     |
 | --- | --- |
 | **Commands** | lists available commands. |
-| **Press New Shortcut Key** | enter shortcut key for the selected command. |
-| **Current Keys** | current keys assigned to the selected command. |
+| **Press new shortcut key** | enter shortcut key for the selected command. |
+| **Current keys** | current keys assigned to the selected command. |
 | **Assign** | assigns the shortcut key to the currently selected command. |
 | **Delete** | deletes the selected key. |
 
@@ -148,8 +148,8 @@ options. The Tools Properties provides some predefined Arguments, such as File P
 
 1. Click New in the Tools Properties dialog box.
 2. Name the tool, Compile.
-3. Specify the Command, for example, C:\\Program Files (x86)\\Microsoft Visual Studio 9.0\\VC\\bin\\cl.exe.
-4. Specify the Argument, for example, $(OPTIONS) $(Path).
+3. Specify the Command, for example, %WinDir%\\system32\\cmd.exe.
+4. Specify the Argument, for example, /k ""C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat" && cl $(OPTIONS) "$(Path)"".
 5. Specify the Initial folder, for example, $(Dir).
 6. Specify the Icon Path and Current Icon.
 7. Check **Save files** to save the files before the tool runs.

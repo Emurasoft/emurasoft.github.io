@@ -77,7 +77,7 @@ Imports highlighted strings from CSV or ESY type file. The CSV file contents are
 
 **See Also**
 
-- [To Create a New Syntax File](../../../howto/customize/syntax_file)
+- [To Create a Syntax File](../../../howto/customize/syntax_file)
 
 ## Export button
 
@@ -85,7 +85,7 @@ Export highlighted strings to CSV or ESY type file. The CSV file contents are or
 
 **See Also**
 
-- [To Create a New Syntax File](../../../howto/customize/syntax_file)
+- [To Create a Syntax File](../../../howto/customize/syntax_file)
 
 ## Reset button
 

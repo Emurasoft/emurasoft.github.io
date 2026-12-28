@@ -41,3 +41,5 @@
 - [替换字符串](search_replace)
 - [在多个文件中查找字符串](search_grep)
 - [删除找到的字符串高亮](search_erase)
+- [统计单词出现的次数](search_extract_frequent)
+- [查找不可见字符](search_invisible)

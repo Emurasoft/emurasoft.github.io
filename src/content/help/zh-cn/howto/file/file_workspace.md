@@ -36,3 +36,4 @@
 
 - [**工作区** 页面](../../dlg/customize/workspace/index)
 - [**文件** 命令](../../cmd/file/index)
+- [使用标签页](../window/window_tab)

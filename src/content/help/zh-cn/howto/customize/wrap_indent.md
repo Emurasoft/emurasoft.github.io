@@ -1,8 +1,12 @@
-# 启用换行缩进
+# 缩进自动换行的行
 
-1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
-（如果你只想更改当前配置）或
-![Properties for All Configuration](../../images/allproperties.webp)
-（如果你想要更改所有配置）并到 **常规** 页面上。
-2. 点击 **「制表符/缩进」** 按钮。
-3. 勾选“ **换行缩进**”复选框。
+当一行自动换行时，EmEditor 可以让后续部分与第一部分以相同的缩进开始。
+
+在 **查看** 菜单上选择 **制表符/缩进**，然后选择 [**换行缩进**](../../cmd/view/toggle_wrap_indent)。
+
+你也可以在 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index)中勾选 **换行缩进**。该对话框可以从属性的 **常规** 页面打开。
+
+## 另请参阅
+
+- [更改换行方式](../view/view_wrap)
+- [更改缩进](../edit/edit_tab)

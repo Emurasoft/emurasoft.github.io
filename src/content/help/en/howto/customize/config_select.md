@@ -1,14 +1,21 @@
 # To Select a Configuration
 
-- If you associate a file extension or extensions with a configuration, the
-configuration associated with the file name extension will be selected
-automatically when a file is opened. If syntax keywords are defined for the
-configuration, the syntax will be highlighted accordingly.
-- If you are creating a new document, select the correct configuration under
-the **Tools** menu and syntax will automatically be highlighted as you type
-if syntax keywords are defined for that configuration.
+EmEditor selects a configuration from the name of the file when you open it. For example, a file with the `.html` extension uses the **HTML** configuration.
 
-## Tips
+To use another configuration for the current document:
 
-- Most options related to how syntax is highlighted can be changed on the **Highlight (1)** and **Highlight (2)** pages in **Properties for Current**
-**Configuration** under the **Tools** menu
+1. On the **Tools** menu, select **Select Configuration**.
+2. Select the name of the configuration.
+
+You can also double-click the name of the configuration on the status bar.
+
+Select a configuration in this way when you type source code in a new document, so that EmEditor shows it in colors before you save it.
+
+## To Always Use the Same Configuration for a File Type
+
+See [To Associate a File Type with a Configuration](../file/file_associate_config).
+
+## See Also
+
+- [To Create a Configuration](config_new)
+- [To Change Colors](../view/view_color)

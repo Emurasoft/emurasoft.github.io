@@ -1,12 +1,12 @@
 # To Save and Close All
 
-Select **Save and Close** under the **File** menu while pressing the
-SHIFT key.
+On the **File** menu, select [**Save and Close All**](../../cmd/file/save_exit_all), or press **Ctrl+Shift+E** (**⌃⌥⌘W** on a Mac).
 
-## Tips
+EmEditor saves all the open documents, and closes them. You can also click the EmEditor icon in the notification area of the Windows taskbar, and select the same command. {{win}}
 
-Alternatively, you can save and exit all in the following ways.
+To save and close only the current document, select [**Save and Close**](../../cmd/file/file_save_exit), or press **Ctrl+E** (**⌃⌘W** on a Mac).
 
-- Press CTRL + SHIFT + E.
-- Select **Save and Close All** from the **File** menu.
-- Click the tray icon, and select **Save and Close All** from the menu.
+## See Also
+
+- [To Close All](file_exitall)
+- [To Save and Reopen Your Open Files (Workspaces)](file_workspace)

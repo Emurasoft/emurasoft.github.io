@@ -44,3 +44,4 @@ AI 보조 글쓰기가 켜져 있으면 입력하다가 멈출 때마다 EmEdito
 
 - [**AI 보조 글쓰기** 명령](../../cmd/ai/ai_assisted_writing)
 - [**AI와 채팅** 플러그 인](../plugin/plugin_chat_with_ai)
+- [AI 프롬프트를 만들려면](edit_ai_prompt)

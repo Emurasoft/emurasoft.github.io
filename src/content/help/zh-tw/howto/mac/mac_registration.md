@@ -19,7 +19,7 @@
 1. 選取 **說明** 功能表上的 **註冊資訊**。
 2. 按一下 **登入/輸入註冊金鑰**。
 3. 執行下列其中一項：
-   - 選取 **登入**，然後輸入您的 [Emurasoft Customer Center](https://support.emeditor.com/) 帳戶的電子郵件地址和密碼。這是使用 Stripe 訂閱的方式。另請參見[使用 Stripe 登入 EmEditor](../stripe_sign_in/index)。
+   - 選取 **登入**，然後輸入您的 [Emurasoft Customer Center](https://support.emeditor.com/) 帳戶的電子郵件地址和密碼。這是使用 Stripe 訂閱的方式。另請參見[購買訂閱並登入](../stripe_sign_in/index)。
    - 輸入您的電子郵件地址和註冊金鑰。
 
 您也可以在 **關於 EmEditor** 視窗中按一下 **註冊 EmEditor**。

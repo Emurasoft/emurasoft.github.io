@@ -44,3 +44,4 @@ AIによる執筆支援が有効な間は、入力が途切れるたびに、カ
 
 - [\[AIによる執筆支援\] コマンド](../../cmd/ai/ai_assisted_writing)
 - [\[AIとチャット\] プラグイン](../plugin/plugin_chat_with_ai)
+- [AI プロンプトを作成するには](edit_ai_prompt)

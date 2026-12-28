@@ -1,85 +1,65 @@
-# 外部ツールの定義例
+# 外部ツールを使用するには
 
-次の例の \[アイコン ファイル\] は、[\[外部ツールのプロパティ\] ダイアログ ボックス](../../dlg/tools/properties/index) で \[カスタム アイコン\] をチェックしてから、\[アイコン抽出元ファイル名\] に指定するファイルです。
+外部ツールは、Web ブラウザーやコンパイラーなど、EmEditor から起動する別のプログラムです。現在のファイルの名前や選択した文字列を、外部ツールに渡すことができます。
 
-- Microsoft Edge を開く
+1. \[ツール\] メニューの \[外部ツール\] から [\[外部ツールの設定\]](../../cmd/tools/customize_tools) を選択します。
+2. \[新規作成\] をクリックします。
+3. \[タイトル\] に、名前を入力します。
+4. \[コマンド\] に、プログラムを指定します。ファイルを選択するには、**...** ボタンをクリックします。
+5. \[引数\] に、プログラムに渡す内容を指定します。ファイルのパスなどの項目を挿入するには、**\>** ボタンをクリックします。
+6. プログラムがファイルを読み込む場合は、先に変更が保存されるように、\[ファイルを保存する\] をチェックします。
+7. プログラムの出力を EmEditor で表示するには、\[アウトプット バーを使用する\] をチェックします。
+8. \[OK\] をクリックします。
 
-\[コマンド\] C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
+ツールを実行するには、\[ツール\] メニューの \[外部ツール\] でその名前を選択します。ツールをボタンとして表示するには、\[表示\] メニューの \[ツール バー\] から [\[ツール\]](../../cmd/view/show_tools_bar) を選択します。
 
-\[引数\] "$(Path)"
+アウトプット バーを使用するツールが終わらない場合は、**Ctrl+Break** を押します。 {{win}}
 
-\[初期フォルダー\] $(Dir)
+## 例
 
-\[アイコン ファイル\] C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
+次の例は、Windows 用です。Mac については、[Mac のファイル、フォルダー、アクセス許可](../mac/mac_files_permissions)を参照してください。
 
-\[ファイルを保存する\] をチェック
+| ツール | \[コマンド\] | \[引数\] | \[ファイルを保存する\] |
+| --- | --- | --- | --- |
+| Microsoft Edge | `C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe` | `"$(Path)"` | チェックする |
+| ファイルのフォルダーでコマンド プロンプトを開く | `%WinDir%\system32\cmd.exe` | `/k cd /d "$(Dir)"` | |
+| Python | `py.exe` | `"$(Path)"` | チェックする |
+| Visual C++ | `%WinDir%\system32\cmd.exe` | `/k ""C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat" && cl "$(Path)""` | チェックする |
+| Windows でファイルに関連付けられたプログラム | `$(Path)` | | チェックする |
+| 選択した文字列を Google で検索 | `https://www.google.com/search?q=$(CurText)` | | |
 
-- エクスプローラーを開く
+ファイルのフォルダーでプログラムを実行するには、\[初期フォルダー\] に `$(Dir)` と入力します。
 
-\[コマンド\] %WinDir%\\explorer.exe
+Python では、結果を EmEditor で表示するために、\[アウトプット バーを使用する\] もチェックします。
 
-\[引数\] $(Dir)
+## 使用できる引数 {#arguments}
 
-\[初期フォルダー\] $(Dir)
+| 引数 | 意味 |
+| --- | --- |
+| `$(Path)` | ファイルのパス |
+| `$(Dir)` | ファイルのフォルダー |
+| `$(Filename)` | 拡張子を除いたファイル名 |
+| `$(FilenameEx)` | 拡張子を含むファイル名 |
+| `$(Ext)` | 拡張子 |
+| `$(SelText)` | 選択した文字列 |
+| `$(CurText)` | 選択した文字列。何も選択していない場合は、カーソル位置の単語 |
+| `$(SelOrDoc)` | 選択した文字列。何も選択していない場合は、文書全体 |
+| `$(WordText)` | カーソル位置の単語 |
+| `$(LineText)` | カーソルのある行 |
+| `$(DocText)` | 文書全体 |
+| `$(CurLine)`、`$(CurCol)` | カーソルの行番号と桁番号 |
+| `$(Lines)` | 行数 |
+| `$(FirstLine)` | 文書の最初の行 |
+| `$(ActiveString)` | カーソル位置にある、リンクとして、または色付きで表示されている文字列 |
+| `$(CsvColumns)` | CSV の列数 |
+| `$(TabSize)`、`$(IndentSize)` | タブのサイズとインデントのサイズ |
+| `$(Clipboard)` | クリップボードの文字列 |
+| `$(AppDir)`、`$(AppDrive)` | EmEditor のフォルダーとドライブ |
+| `$(AppVersion)` | EmEditor のバージョン |
 
-\[アイコン ファイル\] %WinDir%\\explorer.exe
+`%WinDir%` などの環境変数も使用できます。
 
-- コマンド プロンプトを開く
+## 関連項目
 
-\[コマンド\] %WinDir%\\system32\\cmd.exe
-
-\[引数\] $(Dir)
-
-\[初期フォルダー\] $(Dir)
-
-\[アイコン ファイル\] %WinDir%\\system32\\cmd.exe
-
-- Visual C++ でコンパイル
-
-\[コマンド\] %WinDir%\\system32\\cmd.exe
-
-\[引数\] /k "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat"&&cl $(Path)
-
-\[初期フォルダー\] $(Dir)
-
-\[アイコン ファイル\] C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\devenv.exe
-
-\[ファイルを保存する\] をチェック
-
-- 関連付けられたファイルを実行
-
-\[コマンド\] $(Path)
-
-\[引数\]
-
-\[初期フォルダー\] $(Dir)
-
-\[アイコン ファイル\]
-
-\[ファイルを保存する\] をチェック
-
-- Google でカーソル位置の単語 (または選択した文字列) を検索
-
-\[コマンド\] https://www.google.com/search?q=$(CurText)
-
-\[引数\]
-
-\[初期フォルダー\]
-
-\[アイコン ファイル\]
-
-\[コマンド\]、\[引数\]、\[初期フォルダー\] には、次のあらかじめ定義された引数を使うことができます。
-
-$(Path) ファイルの完全パス名
-
-$(Dir) ファイルのフォルダー
-
-$(Filename) 拡張子を除くファイル名
-
-$(Ext) ファイルの拡張子
-
-$(CurLine) カーソル位置の論理行番号
-
-$(CurText) テキストが選択されている場合は選択した文字列、選択されていない場合はカーソル位置の単語
-
-その他、%WinDir% などの環境変数が利用できます。
+- [\[外部ツールのプロパティ\] ダイアログ ボックス](../../dlg/tools/properties/index)
+- [別のファイルの行にジャンプするには](../edit/edit_tagjump)

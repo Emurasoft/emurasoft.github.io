@@ -8,4 +8,5 @@ information about macros, see [Macro Reference](../../macro/index). For macros i
 ```{toctree}
 :maxdepth: 1
 macro_record
+macro_run
 ```

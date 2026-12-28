@@ -1,21 +1,30 @@
-# To Move the Cursor Position
+# To Move the Cursor
 
-Press the arrow keys to move the cursor up, down, left, or right.
+Click the place where you want the cursor, or use the keyboard.
 
-## Tips
+| Windows | Mac | Goes to |
+| --- | --- | --- |
+| Arrow keys | Arrow keys | The next or previous character or line |
+| **Ctrl+Left**, **Ctrl+Right** | **⌥←**, **⌥→** | The previous or next word |
+| **Home**, **End** | **Home**, **End** | The first text of the line, or the end of the line |
+| **Alt+Home**, **Alt+End** | **⌥↑**, **⌥↓** | The start or end of the logical line, when the line wraps |
+| **Page Up**, **Page Down** | **⌥Page Up**, **⌥Page Down** | One page up or down |
+| **Ctrl+Home**, **Ctrl+End** | **⌘↑**, **⌘↓** | The start or end of the document |
+| **Ctrl+]** | **⌃]** | The matching bracket |
 
-- To move the cursor position with the mouse, simply click the destination
-point.
+To select text at the same time, hold down **Shift**.
 
-Alternatively, you can use the following shortcut keys.
+## To Go to a Line
 
-- **CTRL+ RIGHT** Move one word to the right.
-- **CTRL+ LEFT** Move one word to the left.
-- **HOME** Move to the start of the current line.
-- **ALT+ HOME** Move to the start of the current logical line.
-- **END** Move to the end of the current line.
-- **ALT+ END** Move to the end of the current logical line.
-- **PAGE UP** Move up one page.
-- **PAGE DOWN** Move down one page.
-- **CTRL+ HOME** Move to the top of the file.
-- **CTRL+ END** Move to the bottom of the file.
+1. On the **Edit** menu, select [**Jump**](../../cmd/edit/jump), or press **Ctrl+G** (**⌘L** on a Mac).
+2. Type the line number, and click **OK**.
+
+## To Go Back to an Earlier Position
+
+- To go to the previous position of the cursor, press **Alt+Left** (**⌃-** on a Mac). To go forward again, press **Alt+Right** (**⌃⇧-** on a Mac).
+- To go to the place that you edited last, press **Ctrl+Shift+Z** (**⌥⌘Z** on a Mac).
+
+## See Also
+
+- [To Select a Portion of a Document](edit_select)
+- [To Use Bookmarks](edit_bookmark)

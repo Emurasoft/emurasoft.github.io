@@ -1,17 +1,26 @@
-# 更改換行方式
+# 變更換行方式
 
-在工具列上按一下
-![No Wrap](../../images/wrapnone.webp)
-不換行，
-![Wrap by Characters](../../images/wrapbychar.webp) 按指定字元數換行，
-![Wrap by Window](../../images/wrapbywindow.webp) 按視窗大小換行，或
-![Wrap by Page](../../images/wrapbypage.webp)
-按頁面大小換行。
+自動換行會將較長的行在視窗中顯示為兩行或更多行，但不會在檔案中新增換行字元。
+
+在 **檢視** 功能表中選擇下列其中一個命令：
+
+| 命令 | 快速鍵 | 換行的位置 |
+| --- | --- | --- |
+| [**不換行**](../../cmd/view/wrap_none) | **Ctrl+1** | 不換行。若要檢視較長行的其餘部分，請捲動視窗。 |
+| [**按字元換行**](../../cmd/view/wrap_by_char) | **Ctrl+2** | 在指定的字元數之後。 |
+| [**按視窗換行**](../../cmd/view/wrap_by_window) | **Ctrl+3** | 在視窗的右邊緣。 |
+| [**按頁面換行**](../../cmd/view/wrap_by_paper) | **Ctrl+4** | 在列印頁面的右邊緣。 |
+
+在 Mac 上，請按 **⌘** 代替 **Ctrl**。
+
+## 一律使用相同的方式
+
+1. 在 **工具** 功能表中選擇 [**所有組態屬性**](../../cmd/tools/all_prop)，然後開啟 [**一般** 頁面](../../dlg/properties/general/index)。
+2. 在 **自動換行** 清單中選擇換行方式。
+3. 如果選擇 **指定字元**，請在 **標準行邊界** 方塊中輸入字元數。
 
 ## 提示
 
-- 要更改按字元換行的字元數，按一下
-![Properties for Current Configuration](../../images/properties.webp)
-(如果您只想更改目前的組態) 或
-![Properties for All Configuration](../../images/allproperties.webp)
-(如果您想要更改所有組態) 並到 **一般** 頁面上更改 **標準行邊距** 以及 **引用行邊距。**
+- 對於巨型檔案，**不換行** 的速度最快。
+- 若要在換行處新增換行字元，請參閱[分割或連接行](../edit/edit_cr)。
+- 若要縮排換行後的部分，請參閱[啟用換行縮排](../customize/wrap_indent)。

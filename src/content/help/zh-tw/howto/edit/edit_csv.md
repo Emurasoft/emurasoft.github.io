@@ -96,3 +96,5 @@ CSV 模式需要 EmEditor Professional。
 - [**CSV** 命令](../../cmd/csv/index)
 - [只顯示所需的行（篩選）](../search/search_filter)
 - [比較兩個文件](edit_compare)
+- [合併兩個 CSV 檔案](edit_csv_join)
+- [建立樞紐分析表](edit_csv_pivot)

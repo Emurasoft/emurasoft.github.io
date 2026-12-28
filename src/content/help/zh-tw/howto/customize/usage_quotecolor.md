@@ -1,11 +1,13 @@
-# 在引用行上更改顏色
+# 變更引用行的色彩
 
-1. 按一下 ![Properties for Current Configuration](../../images/properties.webp)
-(如果您只想更改目前的組態) 或
-![Properties for All Configuration](../../images/allproperties.webp)
-(如果您想要更改所有組態) 並到 **顯示** 頁面上。
-2. 從清單中選擇 **引用文字**，並從 **文字色彩** 清單方塊中選擇顏色。
+引用行是以引用符號開頭的行，例如電子郵件中的 `>`。
 
-## 提示
+1. 在 **工具** 功能表中選擇 [**目前的組態屬性**](../../cmd/tools/customize)，然後開啟 [**顯示** 頁面](../../dlg/properties/display/index)。
+2. 在 **指定部分** 清單中，選擇 **引用文字**。
+3. 在 **文字色彩** 中選擇色彩，然後按一下 **確定**。
 
-- 在 **引用標記** 中設定字元來定義哪些行是 **引用文字**。
+若要變更引用符號，請參閱[複製或貼上引用文字](../edit/edit_paste_quote)。
+
+## 另請參閱
+
+- [變更色彩](../view/view_color)

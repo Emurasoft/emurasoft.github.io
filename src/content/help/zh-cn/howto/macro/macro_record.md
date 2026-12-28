@@ -33,3 +33,4 @@
 
 - [宏参考](../../macro/index)
 - [“宏临时选项”对话框](../../dlg/macro_temp_options/index)
+- [运行宏文件](macro_run)

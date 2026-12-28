@@ -38,3 +38,4 @@
 
 - [**작업 영역** 페이지](../../dlg/customize/workspace/index)
 - [**파일** 명령](../../cmd/file/index)
+- [탭을 사용하려면](../window/window_tab)

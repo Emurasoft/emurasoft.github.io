@@ -7,6 +7,7 @@ How to...
 view_color
 view_font
 view_menu
+view_quick_launch
 view_statusbar
 view_toolbar
 view_toolbarlist

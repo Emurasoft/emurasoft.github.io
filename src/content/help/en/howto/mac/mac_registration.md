@@ -19,7 +19,7 @@ You can use all features of EmEditor Professional for 7 days after you start EmE
 1. Select **Registration Information** on the **Help** menu.
 2. Click **Sign In/Enter Registration Key**.
 3. Do one of these:
-   - Select **Sign in**, and enter the email address and the password of your [Emurasoft Customer Center](https://support.emeditor.com/) account. This is the way to use a Stripe subscription. See also [To Sign In to Register](../stripe_sign_in/index).
+   - Select **Sign in**, and enter the email address and the password of your [Emurasoft Customer Center](https://support.emeditor.com/) account. This is the way to use a Stripe subscription. See also [To Buy a Subscription and Sign In](../stripe_sign_in/index).
    - Enter your email address and your registration key.
 
 You can also click **Register EmEditor** in the **About EmEditor** window.

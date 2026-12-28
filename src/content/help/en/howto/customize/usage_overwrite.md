@@ -1,8 +1,7 @@
-# To Set Overwrite Mode
+# To Use Overwrite Mode
 
-By pressing the **Insert** key, overwrite mode is activated. Note that the
-Status Bar displays **OVR** when in overwrite mode.
+In overwrite mode, the characters that you type replace the characters at the right of the cursor.
 
-## Tips
+Press **Insert** to turn overwrite mode on or off. The status bar shows **OVR** in overwrite mode.
 
-- Press the **Insert** key to return to Insert mode.
+If new text replaces your old text by accident, press **Insert** once.

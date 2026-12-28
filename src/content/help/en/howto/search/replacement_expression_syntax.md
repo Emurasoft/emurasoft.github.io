@@ -2,7 +2,7 @@
 
 Replacement expressions can be used when using regular expression or number range to replace.
 
-The following expressions are available for the **Replace With** box in
+The following expressions are available for the **Replace with** box in
 the **Replace** dialog box and in the **Replace in Files** dialog box.
 
 | | |

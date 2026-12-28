@@ -1,8 +1,13 @@
-# To Set Read-Only Mode
+# To Prevent Changes to a Document
 
-Select **Read-Only** under the **Edit** menu.
+On the **Edit** menu, select [**Read-Only**](../../cmd/edit/read_only). You cannot edit the document until you select the same command again.
 
-## Notes
+Changes that you made before stay in the document. In [Fast View mode](../file/file_fast_view), EmEditor asks whether to save them first.
 
-- Your unsaved changes are kept when you turn on **Read-Only**.
-- In Fast View mode, if the document has unsaved edits, EmEditor asks whether to save them.
+## If You Cannot Edit a File
+
+The status bar shows **READ** when the document is read-only. The file can also be read-only itself, or another program can be using it.
+
+## See Also
+
+- [To Edit Only a Part of a Document](edit_narrowing)

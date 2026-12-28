@@ -74,3 +74,4 @@
 - [**快速查看** 命令](../../cmd/edit/fast_view)
 - **自定义** 对话框的 [**快速查看** 页面](../../dlg/customize/fast_view/index)
 - **Document** 对象的 [**FastView** 属性](../../macro/document/fast_view)
+- [打开大文件的一部分](file_large_part)

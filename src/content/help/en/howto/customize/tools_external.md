@@ -1,86 +1,65 @@
-# External Tool Examples
+# To Use External Tools
 
-In the examples below, **Icon file** is the file to specify in **Sample icon from this file** after you check **Custom icon** in the [**External Tool Properties** dialog box](../../dlg/tools/properties/index).
+An external tool is another program that you start from EmEditor, such as a web browser or a compiler. EmEditor can give it the name of the current file or the selected text.
 
-- Open **Microsoft Edge**
+1. On the **Tools** menu, select **External Tools**, and select [**Customize Tools**](../../cmd/tools/customize_tools).
+2. Click **New**.
+3. Type a name in **Title**.
+4. In **Command**, specify the program. To select the file, click the **...** button.
+5. In **Arguments**, specify what to give to the program. Click the **\>** button to insert an item, such as the path of the file.
+6. If the program reads the file, select **Save file**, so that EmEditor saves your changes first.
+7. To see the output of the program in EmEditor, select **Use Output Bar**.
+8. Click **OK**.
 
-**Command**: C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
+To run the tool, select its name in **External Tools** on the **Tools** menu. To show the tools as buttons, select **Toolbars** on the **View** menu, and select [**Tools**](../../cmd/view/show_tools_bar).
 
-**Arguments**: "$(Path)"
+If a tool that uses the Output Bar does not end, press **Ctrl+Break**. {{win}}
 
-**Initial folder**: $(Dir)
+## Examples
 
-**Icon file**: C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe
+These examples are for Windows. On a Mac, see [Files, Folders, and Permissions on a Mac](../mac/mac_files_permissions).
 
-Check **Save file**
+| Tool | **Command** | **Arguments** | **Save file** |
+| --- | --- | --- | --- |
+| Microsoft Edge | `C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe` | `"$(Path)"` | Select |
+| Command Prompt in the folder of the file | `%WinDir%\system32\cmd.exe` | `/k cd /d "$(Dir)"` | |
+| Python | `py.exe` | `"$(Path)"` | Select |
+| Visual C++ | `%WinDir%\system32\cmd.exe` | `/k ""C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvars64.bat" && cl "$(Path)""` | Select |
+| The program that Windows uses for the file | `$(Path)` | | Select |
+| Google search for the selected text | `https://www.google.com/search?q=$(CurText)` | | |
 
-- Open **Explorer**
+In **Initial folder**, type `$(Dir)` to run the program in the folder of the file.
 
-**Command**: %WinDir%\\explorer.exe
+For Python, also select **Use Output Bar** to see the result in EmEditor.
 
-**Arguments**: $(Dir)
+## Arguments That You Can Use {#arguments}
 
-**Initial folder**: $(Dir)
+| Argument | Meaning |
+| --- | --- |
+| `$(Path)` | The path of the file |
+| `$(Dir)` | The folder of the file |
+| `$(Filename)` | The file name without the extension |
+| `$(FilenameEx)` | The file name with the extension |
+| `$(Ext)` | The extension |
+| `$(SelText)` | The selected text |
+| `$(CurText)` | The selected text, or the word at the cursor if no text is selected |
+| `$(SelOrDoc)` | The selected text, or the whole document if no text is selected |
+| `$(WordText)` | The word at the cursor |
+| `$(LineText)` | The line at the cursor |
+| `$(DocText)` | The whole document |
+| `$(CurLine)`, `$(CurCol)` | The line number and the column number of the cursor |
+| `$(Lines)` | The number of lines |
+| `$(FirstLine)` | The first line of the document |
+| `$(ActiveString)` | The string at the cursor that is shown as a link or in color |
+| `$(CsvColumns)` | The number of CSV columns |
+| `$(TabSize)`, `$(IndentSize)` | The tab size and the indent size |
+| `$(Clipboard)` | The text on the Clipboard |
+| `$(AppDir)`, `$(AppDrive)` | The folder and the drive of EmEditor |
+| `$(AppVersion)` | The version of EmEditor |
 
-**Icon file**: %WinDir%\\explorer.exe
+You can also use environment variables, such as `%WinDir%`.
 
-- Open **Command Prompt**
+## See Also
 
-**Command**: %WinDir%\\system32\\cmd.exe
-
-**Arguments**: $(Dir)
-
-**Initial folder**: $(Dir)
-
-**Icon file**: %WinDir%\\system32\\cmd.exe
-
-- Compile by **Visual C++**
-
-**Command**: %WinDir%\\system32\\cmd.exe
-
-**Arguments**: /k "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat"&&cl $(Path)
-
-**Initial folder**: $(Dir)
-
-**Icon file**: C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\devenv.exe
-
-Check **Save file**
-
-- Run associated program
-
-**Command**: $(Path)
-
-**Arguments**:
-
-**Initial folder**: $(Dir)
-
-**Icon file**:
-
-Check **Save file**
-
-- Search **Google** for a word at cursor or a selected text.
-
-**Command**: https://www.google.com/search?q=$(CurText)
-
-**Arguments**:
-
-**Initial folder**:
-
-**Icon file**:
-
-You can use the following predefined arguments in **Command**, **Arguments**, and **Initial folder**.
-
-$(Path) The full path name of the file.
-
-$(Dir) The folder name of the file.
-
-$(Filename) The file name without its extension.
-
-$(Ext) The file name extension.
-
-$(CurLine) The logical line number of the cursor.
-
-$(CurText) The selected text if selected, or the word at the cursor if not
-selected.
-
-You can also specify environment variables, such as %WinDir%
+- [**External Tool Properties** dialog box](../../dlg/tools/properties/index)
+- [To Jump to a Line in Another File](../edit/edit_tagjump)

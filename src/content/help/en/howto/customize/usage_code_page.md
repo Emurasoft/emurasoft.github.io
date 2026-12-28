@@ -1,9 +1,11 @@
 # To Define Encodings
 
-1. Select the [**File Encodings** page](../../dlg/customize/encodings/index) of the **Customize** dialog box.
-2. Check the encoding you want to include.
+You can choose which encodings are shown in the lists of the dialog boxes and menus. {{pro}}
 
-## Tips
+1. On the **Tools** menu, select [**Customize**](../../cmd/tools/common_settings), and open the [**File Encodings** page](../../dlg/customize/encodings/index).
+2. Select the encodings to show, and click **OK**.
 
-To open a file with a defined encoding, select the specified encoding in the
-**Open** dialog box.
+## See Also
+
+- [To Change the Encoding of a File](../file/file_encoding)
+- [Supported File Types](../file/file_types)

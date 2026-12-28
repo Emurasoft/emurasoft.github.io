@@ -147,8 +147,8 @@
 
 1. 도구 속성 대화 상자에서 새로 만들기를 클릭합니다.
 2. 도구 이름을 Compile로 지정합니다.
-3. 명령을 지정합니다. 예: C:\\Program Files (x86)\\Microsoft Visual Studio 9.0\\VC\\bin\\cl.exe.
-4. 인수를 지정합니다. 예: $(OPTIONS) $(Path).
+3. 명령을 지정합니다. 예: %WinDir%\\system32\\cmd.exe.
+4. 인수를 지정합니다. 예: /k ""C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat" && cl $(OPTIONS) "$(Path)"".
 5. 초기 폴더를 지정합니다. 예: $(Dir).
 6. 아이콘 경로와 현재 아이콘을 지정합니다.
 7. 도구를 실행하기 전에 파일을 저장하려면 **파일 저장**을 선택합니다.

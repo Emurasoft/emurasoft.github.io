@@ -1,6 +1,8 @@
-# To Change the File types on the Open Dialog
+# To Change the File Types in the Open Dialog Box
 
-1. Select the [**Customize** command](../../cmd/tools/common_settings) to display the **File** page of the [**Customize** dialog box](../../dlg/customize/index).
-2. Specify file types as `*.txt;*.bat` in the **Custom File Filter**
-text box.
-3. Select **Custom** from the **File Types** drop-down list box in the **Open** dialog.
+You can define a filter of your own for the list of file types in the **Open** and **Save As** dialog boxes. {{pro}}
+
+1. On the **Tools** menu, select [**Customize**](../../cmd/tools/common_settings), and open the [**File** page](../../dlg/customize/file/index).
+2. In the **Custom file filter** box, type the file types, such as `*.txt;*.log`.
+3. Click **OK**.
+4. In the **Open** dialog box, select **Custom** in the list of file types.

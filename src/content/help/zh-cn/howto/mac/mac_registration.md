@@ -19,7 +19,7 @@
 1. 选择 **帮助** 菜单上的 **注册信息**。
 2. 点击 **登录/输入密钥**。
 3. 执行以下操作之一：
-   - 选择 **登录**，然后输入你的 [Emurasoft 客户中心](https://support.emeditor.com/)账户的电子邮件地址和密码。使用 Stripe 订阅时需采用这种方式。另请参阅[使用 Stripe 登录 EmEditor](../stripe_sign_in/index)。
+   - 选择 **登录**，然后输入你的 [Emurasoft 客户中心](https://support.emeditor.com/)账户的电子邮件地址和密码。使用 Stripe 订阅时需采用这种方式。另请参阅[购买订阅并登录](../stripe_sign_in/index)。
    - 输入你的电子邮件地址和注册密钥。
 
 你也可以在 **关于 EmEditor** 窗口中点击 **注册 EmEditor**。

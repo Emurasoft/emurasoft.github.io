@@ -113,4 +113,4 @@
 
 ## 参考
 
-[外部ツールの定義例](../../../howto/customize/tools_external)
+[外部ツールを使用するには](../../../howto/customize/tools_external)

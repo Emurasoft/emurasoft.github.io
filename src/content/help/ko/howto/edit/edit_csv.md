@@ -96,3 +96,5 @@ EmEditor for Mac에서는 이 표의 **F2**, **Delete** 및 **Ctrl**을 사용�
 - [**CSV** 명령](../../cmd/csv/index)
 - [필요한 줄만 표시하려면(필터)](../search/search_filter)
 - [두 문서를 비교하려면](edit_compare)
+- [두 CSV 파일을 조인하려면](edit_csv_join)
+- [피벗 테이블을 만들려면](edit_csv_pivot)

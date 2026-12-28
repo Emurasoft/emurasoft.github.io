@@ -1,17 +1,26 @@
 # 更改换行方式
 
-在工具栏上点击
-![No Wrap](../../images/wrapnone.webp)
-不换行，
-![Wrap by Characters](../../images/wrapbychar.webp) 按指定字符数换行，
-![Wrap by Window](../../images/wrapbywindow.webp) 按窗口大小换行，或
-![Wrap by Page](../../images/wrapbypage.webp)
-按页面大小换行。
+自动换行会将较长的行在窗口中显示为两行或更多行，但不会在文件中添加换行符。
+
+在 **查看** 菜单上选择以下命令之一：
+
+| 命令 | 快捷键 | 换行的位置 |
+| --- | --- | --- |
+| [**不换行**](../../cmd/view/wrap_none) | **Ctrl+1** | 不换行。要查看较长行的其余部分，请滚动窗口。 |
+| [**按字符换行**](../../cmd/view/wrap_by_char) | **Ctrl+2** | 在指定的字符数之后。 |
+| [**按窗口换行**](../../cmd/view/wrap_by_window) | **Ctrl+3** | 在窗口的右边缘。 |
+| [**按页面换行**](../../cmd/view/wrap_by_paper) | **Ctrl+4** | 在打印页面的右边缘。 |
+
+在 Mac 上，请按 **⌘** 代替 **Ctrl**。
+
+## 始终使用相同的方式
+
+1. 在 **工具** 菜单上选择 [**所有配置的属性**](../../cmd/tools/all_prop)，然后打开 [**常规** 页面](../../dlg/properties/general/index)。
+2. 在 **自动换行** 列表中选择换行方式。
+3. 如果选择 **指定字符**，请在 **标准行边距** 框中输入字符数。
 
 ## 提示
 
-- 要更改按字符换行的字符数，点击
-![Properties for Current Configuration](../../images/properties.webp)
-（如果你只想更改当前配置）或
-![Properties for All Configuration](../../images/allproperties.webp)
-（如果你想要更改所有配置）并到 **常规** 页面上更改 **标准行边距** 以及 **引用行边距。**
+- 对于超大文件，**不换行** 的速度最快。
+- 要在换行处添加换行符，请参阅[分割或连接行](../edit/edit_cr)。
+- 要缩进换行后的部分，请参阅[缩进自动换行的行](../customize/wrap_indent)。

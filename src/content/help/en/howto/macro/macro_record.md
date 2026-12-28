@@ -33,3 +33,4 @@ To show the macro on the **Macros** menu, select **Customize** on this menu, ope
 
 - [Macro Reference](../../macro/index)
 - [**Macro Temporary Options** dialog box](../../dlg/macro_temp_options/index)
+- [To Run a Macro File](macro_run)

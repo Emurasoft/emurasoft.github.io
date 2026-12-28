@@ -40,4 +40,6 @@ To hide the lines that do not match, use the [filter](search_filter).
 - [**Find** dialog box](../../dlg/find/index)
 - [To Replace a String](search_replace)
 - [To Find a String in Files](search_grep)
-- [To Remove Highlight from Found Strings](search_erase)
+- [To Remove the Highlight from Found Strings](search_erase)
+- [To Count How Often Words Appear](search_extract_frequent)
+- [To Find Invisible Characters](search_invisible)

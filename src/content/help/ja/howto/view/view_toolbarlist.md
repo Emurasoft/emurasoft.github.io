@@ -1,6 +1,6 @@
 # ツール バーのボタン一覧
 
-## EmEditor Professional で利用できるボタン
+[ツール バーをカスタマイズ](view_toolbar)するときに、次のボタンを利用できます。一部のコマンドには EmEditor Professional が必要です。
 
 |     |     |
 | --- | --- |
@@ -12,8 +12,8 @@
 | ![](../../images/reload.webp)[同じエンコードで読み直し](../../cmd/file/file_reload) | ファイルを同じエンコードで読み直します。 |
 | ![](../../images/fileprint.webp)[印刷](../../cmd/file/file_print) | ファイルを印刷します。 |
 | ![](../../images/printpreview.webp)[印刷プレビュー](../../cmd/file/print_preview) | この文書の印刷イメージを表示します。 |
-| ![](../../images/appexit.webp)[閉じる](../../cmd/file/app_exit) | このウィンドウを閉じます。 |
-| ![](../../images/exitall.webp)[すべて閉じる](../../cmd/file/exit_all) | すべてのウィンドウを閉じます。 |
+| ![](../../images/appexit.webp)[閉じる](../../cmd/file/app_exit) | 現在の文書を閉じます。 |
+| ![](../../images/exitall.webp)[すべて閉じる](../../cmd/file/exit_all) | すべての文書を閉じます。 |
 | ![](../../images/cut.webp)[切り取り](../../cmd/edit/edit_cut) | 選択範囲を切り取ってクリップボードに保存します。 |
 | ![](../../images/copy.webp)[コピー](../../cmd/edit/edit_copy) | 選択範囲をコピーしてクリップボードに保存します。 |
 | ![](../../images/paste.webp)[貼り付け](../../cmd/edit/edit_paste) | クリップボードの内容を貼り付けます。 |
@@ -63,7 +63,7 @@
 | ![](../../images/bookmarkprevwithin.webp)[この文書の前のブックマーク](../../cmd/bookmarks/bookmark_prev_within) | このウィンドウの前のブックマークに移動します。 |
 | ![](../../images/bookmarknextwithin.webp)[この文書の次のブックマーク](../../cmd/bookmarks/bookmark_next_within) | このウィンドウの次のブックマークに移動します。 |
 | ![](../../images/delete.webp)[削除](../../cmd/edit/delete) | 選択範囲またはカーソル上の文字を 1 文字削除します。 |
-| ![](../../images/full_screen.webp)[集中モード](../../cmd/view/full_screen) | 全画面表示を切り替えます。 |
+| ![](../../images/full_screen.webp)[全画面表示](../../cmd/view/layout1) | 全画面表示を切り替えます。 |
 | ![](../../images/sticky.webp)[固定箱型選択](../../cmd/edit/vertical_mode) | 固定箱型選択モードに切り替えます。 |
 | ![](../../images/outline_min.webp)[すべて縮小](../../cmd/edit/outline_collapse_all) | アウトライン表示時、文書全体を縮小して表示します。 |
 | ![](../../images/outline_exp.webp)[すべて展開](../../cmd/edit/outline_expand_all) | アウトライン表示時、文書全体を展開して表示します。 |

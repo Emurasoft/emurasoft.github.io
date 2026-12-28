@@ -1,8 +1,5 @@
 # 启用平滑滚动
 
-1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
-（如果你只想更改当前配置）或
-![Properties for All Configuration](../../images/allproperties.webp)
-（如果你想要更改所有配置）并到 **滚动** 页面上。
-2. 勾选“ **平滑滚动**”。
-3. 调整“ **速度**”滑块。
+1. 在 **工具** 菜单上选择 [**所有配置的属性**](../../cmd/tools/all_prop)，然后打开 [**滚动** 页面](../../dlg/properties/scroll/index)。
+2. 勾选 **平滑滚动**。
+3. 移动 **速度** 滑块，然后点击 **确定**。

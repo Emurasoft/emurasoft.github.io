@@ -1,7 +1,17 @@
 # 显示行号或标尺
 
-1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
-（如果你只想更改当前配置）或
-![Properties for All Configuration](../../images/allproperties.webp)
-（如果你想要更改所有配置）并到 **常规** 页面上。
-2. 勾选 **显示行号** 来显示行号，或勾选 **显示标尺** 来显示标尺。
+在 **查看** 菜单上选择 [**行号**](../../cmd/view/view_line_numbers) 或 [**标尺**](../../cmd/view/view_ruler)。要隐藏它们，请再次选择该命令。
+
+## 对所有文件类型显示
+
+1. 在 **工具** 菜单上选择 [**所有配置的属性**](../../cmd/tools/all_prop)，然后打开 [**常规** 页面](../../dlg/properties/general/index)。
+2. 勾选 **显示行号** 或 **显示标尺**。
+
+## 如果行号与预期不同
+
+当较长的行自动换行时，EmEditor 可以按窗口中显示的每一行计数，也可以按文件中的每一行计数。请在 **常规** 页面的 **行列显示** 列表中选择计数方式。要按文件中的行计数，请选择 **逻辑坐标(全角字符计为1列)**。
+
+## 另请参阅
+
+- [更改换行方式](../view/view_wrap)
+- [**常规** 页面](../../dlg/properties/general/index)

@@ -96,3 +96,5 @@ EmEditor for Mac では、この表の **F2**、**Delete**、**Ctrl** を使う�
 - [\[CSV\] カテゴリ](../../cmd/csv/index)
 - [必要な行だけを表示するには (フィルター)](../search/search_filter)
 - [2 つの文書を比較するには](edit_compare)
+- [2 つの CSV ファイルを列で結合するには](edit_csv_join)
+- [ピボット テーブルを作成するには](edit_csv_pivot)

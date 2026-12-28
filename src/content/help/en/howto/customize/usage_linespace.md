@@ -1,12 +1,10 @@
-# To Adjust Space Between Lines
+# To Change the Space Between Lines
 
-1. Click ![Properties for Current Configuration](../../images/properties.webp)
-(if you want to change only the current configuration) or
-![Properties for All Configuration](../../images/allproperties.webp)
-(if you want to change all configurations) to
-display the **Display** page.
-2. Change **Line spacing** to adjust the space between lines.
+1. On the **Tools** menu, select [**Properties for All Configurations**](../../cmd/tools/all_prop), and open the [**Display** page](../../dlg/properties/display/index).
+2. Change the number in **Line spacing**, and click **OK**.
 
-## Tips
+One unit is a tenth of the height of a character. For example, 5 adds half a line.
 
-- The value 1 is equal to one tenth of the character's height.
+## See Also
+
+- [To Change Fonts](../view/view_font)

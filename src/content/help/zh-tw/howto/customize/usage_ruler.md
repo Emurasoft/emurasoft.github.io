@@ -1,7 +1,17 @@
 # 顯示行號或尺規
 
-1. 按一下 ![Properties for Current Configuration](../../images/properties.webp)
-(如果您只想更改目前的組態) 或
-![Properties for All Configuration](../../images/allproperties.webp)
-(如果您想要更改所有組態) 並到 **一般** 頁面上。
-2. 勾選 **顯示行號** 來顯示行號，或勾選 **顯示尺規** 來顯示尺規。
+在 **檢視** 功能表中選擇 [**行號**](../../cmd/view/view_line_numbers) 或 [**尺規**](../../cmd/view/view_ruler)。若要隱藏它們，請再次選擇該命令。
+
+## 對所有檔案類型顯示
+
+1. 在 **工具** 功能表中選擇 [**所有組態屬性**](../../cmd/tools/all_prop)，然後開啟 [**一般** 頁面](../../dlg/properties/general/index)。
+2. 勾選 **顯示行號** 或 **顯示尺規**。
+
+## 如果行號與預期不同
+
+當較長的行自動換行時，EmEditor 可以按視窗中顯示的每一行計數，也可以按檔案中的每一行計數。請在 **一般** 頁面的 **行和欄顯示為** 清單中選擇計數方式。若要按檔案中的行計數，請選擇 **邏輯座標(全形字元計為 1 欄)**。
+
+## 另請參閱
+
+- [變更換行方式](../view/view_wrap)
+- [**一般** 頁面](../../dlg/properties/general/index)

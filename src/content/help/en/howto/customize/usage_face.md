@@ -1,9 +1,12 @@
-# To Specify Non-wrap Words
+# To Keep Words from Wrapping
 
-1. Click ![Properties for Current Configuration](../../images/properties.webp)
-(if you want to change only the current configuration) or
-![Properties for All Configuration](../../images/allproperties.webp)
-(if you want to change all configurations) to display the **No Wrap** page in Properties.
-2. Make sure that **Enable no-wrap words** is checked.
-3. Click the **Add** button to enter words you do not want separated in the
-process of wrapping lines.
+You can specify words that must not be divided at the end of a line, such as `:-)`. {{pro}}
+
+1. On the **Tools** menu, select [**Properties for Current Configuration**](../../cmd/tools/customize), and open the [**No Wrap** page](../../dlg/properties/no_wrap/index).
+2. Select **Enable no-wrap words**.
+3. Click **Add**, and type the word.
+4. Click **OK**.
+
+## See Also
+
+- [To Change Wrapping Mode](../view/view_wrap)

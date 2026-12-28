@@ -44,3 +44,4 @@ While AI-assisted writing is on, EmEditor sends the text just before the cursor 
 
 - [**AI-Assisted Writing** command](../../cmd/ai/ai_assisted_writing)
 - [Chat with AI plug-in](../plugin/plugin_chat_with_ai)
+- [To Create an AI Prompt](edit_ai_prompt)

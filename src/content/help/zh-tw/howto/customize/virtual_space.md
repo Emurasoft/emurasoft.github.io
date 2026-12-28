@@ -1,7 +1,10 @@
-# 啟用虛擬空間
+# 將游標移到行尾之後
 
-1. 按一下 ![Properties for Current Configuration](../../images/properties.webp)
-(如果您只想更改目前的組態) 或
-![Properties for All Configuration](../../images/allproperties.webp)
-(如果您想要更改所有組態) 並到 **一般** 頁面上。
-2. 勾選「 **啟用虛擬空間**」核取方塊。
+如果啟用虛擬空格，您可以在任何位置按一下或輸入文字，包括行尾右側的位置。EmEditor 會加入所需的空格。
+
+1. 在 **工具** 功能表中選擇 [**所有組態屬性**](../../cmd/tools/all_prop)，然後開啟 [**一般** 頁面](../../dlg/properties/general/index)。
+2. 勾選 **啟用虛擬空格**，然後按一下 **確定**。
+
+## 另請參閱
+
+- [選取文件的一部分](../edit/edit_select)

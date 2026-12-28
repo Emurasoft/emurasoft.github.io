@@ -1,7 +1,7 @@
 # To Select the Entire Document
 
-Select **Select All** under the **Edit** menu.
+On the **Edit** menu, select [**Select All**](../../cmd/edit/edit_select_all), or press **Ctrl+A** (**⌘A** on a Mac).
 
-## Tips
+## See Also
 
-- Alternatively, press CTRL + A to select the entire document.
+- [To Select a Portion of a Document](edit_select)

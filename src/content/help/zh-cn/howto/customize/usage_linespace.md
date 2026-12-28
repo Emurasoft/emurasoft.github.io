@@ -1,11 +1,10 @@
-# 调整行间距
+# 更改行间距
 
-1. 点击 ![Properties for Current Configuration](../../images/properties.webp)
-（如果你只想更改当前配置）或
-![Properties for All Configuration](../../images/allproperties.webp)
-（如果你想要更改所有配置）并到 **显示** 页面上。
-2. 更改 **行间距** 来调整行与行之间的距离。
+1. 在 **工具** 菜单上选择 [**所有配置的属性**](../../cmd/tools/all_prop)，然后打开 [**显示** 页面](../../dlg/properties/display/index)。
+2. 更改 **行间距** 中的数字，然后点击 **确定**。
 
-## 提示
+一个单位是字符高度的十分之一。例如，5 会增加半行的间距。
 
-- 数值 1 等于字符高度的十分之一。
+## 另请参阅
+
+- [更改字体](../view/view_font)

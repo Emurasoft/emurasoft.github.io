@@ -1,34 +1,36 @@
 # To Specify Newline Characters
 
-The following tables show how to specify newline characters.
+To find or insert a newline character, select **Regular expressions** or **Escape sequence**, and type `\n`.
 
-## Find Dialog box, Replace dialog box - Find, Replace with
-
-|     |     |
-| --- | --- |
-| **Regular expressions** is selected | \\n or \\r\\n (same meaning) |
-| **Escape sequence** is selected | \\n or \\r\\n (same meaning) |
-
-## Find in Files dialog box, Replace in Files dialog box - Find
-
-|     |     |
-| --- | --- |
-| **Regular expressions** is selected | \\r\\n, \\r, or \\n (depends on actual newline character) |
-| **Escape sequence** is selected | \\n or \\r\\n (same meaning) |
-
-## Replace in Files dialog box - Replace with
-
-|     |     |     |
+| To do this | **Find** | **Replace with** |
 | --- | --- | --- |
-|  | **Keep modified files open** is on | **Keep modified files open** is off |
-| **Regular expressions** is selected | \\r\\n, \\r, or \\n (depends on actual newline character) | \\r\\n, \\r, or \\n (depends on actual newline character) |
-| **Escape sequence** is selected | \\n or \\r\\n (same meaning) | \\r\\n, \\r, or \\n (depends on actual newline character) |
+| Join the lines | `\n` | |
+| Remove the newline after a comma | `,\n` | `,` |
+| Start a new line after each comma | `,` | `,\n` |
 
-## Tips
+To remove empty lines, you can also select **Remove Empty Lines** in **Advanced** on the **Edit** menu.
 
-- In case of "\\n or \\r\\n (same meaning)", you cannot search newline characters by
-distinguishing CR+LF, CR only, and LF only.
-- In case of "\\r\\n, \\r, or \\n (depends on actual newline character)", you
-need to specify "\\r\\n" if the actual newline character is CR+LF, "\\r" if CR only, or
-"\\n" if LF only. Usually CR+LF (\\r\\n) is used on Windows Operating Systems,
-CR (\\r) is used on Macintosh, and LF (\\n) is used on Unix.
+## To Tell CR+LF, LF, and CR Apart
+
+In the **Find** and **Replace** dialog boxes, `\n` matches any newline character. To match only one type, click **Advanced**, and select [**Treat CR and LF separately**](../../dlg/advanced/index). Then use these:
+
+| Newline character | Type this |
+| --- | --- |
+| CR+LF (Windows) | `\r\n` |
+| LF (Linux and macOS) | `\n` |
+| CR | `\r` |
+
+In [**Find in Files**](search_grep) and [**Replace in Files**](search_replace_files), **Regular expressions** always treats CR and LF separately. For files that use CR+LF, type `\r\n`.
+
+## To Match Text Across Lines
+
+If a regular expression must match text that goes over many lines, click **Advanced**, and type the largest number of these lines in **Additional lines to search for regular expressions**. To let a period (`.`) match newline characters too, select **Regular expression “.” can match newline characters**.
+
+## To Change All the Newline Characters of a File
+
+You do not need to replace them. Save the file with another type. See [To Change the Encoding of a File](../file/file_encoding).
+
+## See Also
+
+- [Regular Expression Syntax](search_regexp_syntax)
+- [To Split or Join Lines](../edit/edit_cr)

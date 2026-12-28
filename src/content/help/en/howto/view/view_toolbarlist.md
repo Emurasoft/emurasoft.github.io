@@ -1,6 +1,6 @@
 # Buttons on the Toolbar
 
-## Buttons available on EmEditor Professional
+These buttons are available when you [customize the toolbar](view_toolbar). Some of the commands require EmEditor Professional.
 
 |     |     |
 | --- | --- |
@@ -12,8 +12,8 @@
 | ![](../../images/reload.webp)[Reload](../../cmd/file/file_reload) | Reload the file. |
 | ![](../../images/fileprint.webp)[Print](../../cmd/file/file_print) | Print the file. |
 | ![](../../images/printpreview.webp)[Print Preview](../../cmd/file/print_preview) | Displays preview of how this document will print. |
-| ![](../../images/appexit.webp)[Close](../../cmd/file/app_exit) | Quit EmEditor. |
-| ![](../../images/exitall.webp)[Close All](../../cmd/file/exit_all) | Save the file and exit. |
+| ![](../../images/appexit.webp)[Close](../../cmd/file/app_exit) | Close the current document. |
+| ![](../../images/exitall.webp)[Close All](../../cmd/file/exit_all) | Close all the documents. |
 | ![](../../images/cut.webp)[Cut](../../cmd/edit/edit_cut) | Cut the selection and put it on the Clipboard. |
 | ![](../../images/copy.webp)[Copy](../../cmd/edit/edit_copy) | Copy the selection and put it on the Clipboard. |
 | ![](../../images/paste.webp)[Paste](../../cmd/edit/edit_paste) | Insert Clipboard contents. |
@@ -63,7 +63,7 @@
 | ![](../../images/bookmarkprevwithin.webp)[Previous Bookmark in This Document](../../cmd/bookmarks/bookmark_prev_within) | Go to the previous bookmark in this window. |
 | ![](../../images/bookmarknextwithin.webp)[Next Bookmark in This Document](../../cmd/bookmarks/bookmark_next_within) | Go to the next bookmark in this window. |
 | ![](../../images/delete.webp)[Delete](../../cmd/edit/delete) | Deletes the selection, or deletes one character at the right of the cursor. |
-| ![](../../images/full_screen.webp)[Layout 1](../../cmd/view/full_screen) | Toggles the full screen mode. |
+| ![](../../images/full_screen.webp)[Full Screen](../../cmd/view/layout1) | Toggles the full screen mode. |
 | ![](../../images/sticky.webp)[Sticky Vertical Mode](../../cmd/edit/vertical_mode) | Toggles the sticky vertical mode. |
 | ![](../../images/outline_min.webp)[Collapse All](../../cmd/edit/outline_collapse_all) | Collapses the entire document while the outlining is displayed. |
 | ![](../../images/outline_exp.webp)[Expand All](../../cmd/edit/outline_expand_all) | Expands the entire document while the outlining is displayed. |

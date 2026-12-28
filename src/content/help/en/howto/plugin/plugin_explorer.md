@@ -1,14 +1,38 @@
 # To Use Explorer Plug-in
 
-The **Explorer** plug-in is installed by default with EmEditor Professional. This plug-in displays the folder tree and allows you to open a file from the folder tree. To use the **Explorer** plug-in:
+The Explorer plug-in shows your folders in EmEditor, so that you can open files from there.
 
-1. Click **![Explorer](../../images/plugin_explorer.webp)** on the **Plug-ins** bar. Or on the **Plug-ins** menu, click **Explorer**. The **Explorer** custom bar will appear.
-2. Find and click a file to open from the folder tree, and the file will be opened with EmEditor.
+1. On the **Plug-ins** menu, select **Explorer**, or click ![Explorer](../../images/plugin_explorer.webp) on the **Plug-ins** toolbar.
+2. Open the folder, and click a file.
 
-## Tips
+To go to a folder directly, type its path in the **Path** box.
 
-- Press the **F6** key or **ESC** key to set the keyboard focus back to the editor.
-- To enter the path directly, use the **Path** drop-down list.
--  To display only certain file types, set the filter in the Filter drop-down list. Wild cards (`*`, `?`) can be used. To separate multiple file specifications, use a semicolon (**;**).
-- Right-click on the list to view hidden files, refresh, or clear the **Path** and **Filter** history.
-- Single-click opens an item by default. You can change this behavior from the plug-in properties.
+## To Show Only Some Files
+
+- In the **Include** box, type the files to show, such as `*.txt;*.log`.
+- In the **Exclude** box, type the files to hide, such as `*.exe;*.dll`.
+
+If you do not see these boxes, right-click the list, and select **Include Filter** or **Exclude Filter**.
+
+## Right-Click Menu
+
+| Command | What it does |
+| --- | --- |
+| **Open as Read-Only** | Opens the file, but does not let you change it. |
+| **Run This Macro with EmEditor** | Runs the selected macro file. |
+| **Make this Root** | Shows only the selected folder and the folders in it. |
+| **Desktop as Root** | Shows all the folders again. |
+| **View Hidden Files** | Shows or hides the hidden files. |
+| **Refresh** | Reads the folders again. |
+| **Clear History** | Clears the lists of the boxes. |
+
+## To Open Files with a Double-Click
+
+Right-click the list, select **Plug-in Properties**, and clear **Single-click to open an item**.
+
+To go back to the text from the plug-in, press **F6** or **Esc**.
+
+## See Also
+
+- [To Open an Existing File](../file/file_open)
+- [To Use Projects Plug-in](plugin_projects)

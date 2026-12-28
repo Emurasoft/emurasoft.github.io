@@ -143,8 +143,8 @@ EmEditor Professional では、既定でプロジェクト (Projects) プラグ�
 
 1. ソリューション テンプレートのプロパティの \[ツール\] ページで、\[新規作成\] ボタンをクリックします。
 2. ツールのタイトルに、好きな名前、たとえば、「コンパイル」と入力します。
-3. コマンドにツールのパス、たとえば、C:\\Program Files\\Microsoft Visual Studio 9.0\\VC\\bin\\cl.exe と入力します。
-4. 引数にツールの引数、たとえば、$(OPTIONS) $(Path) を入力します。
+3. コマンドにツールのパス、たとえば、%WinDir%\\system32\\cmd.exe と入力します。
+4. 引数にツールの引数、たとえば、/k ""C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvars64.bat" && cl $(OPTIONS) "$(Path)"" を入力します。
 5. 初期フォルダー、たとえば、$(Dir) を入力します。
 6. アイコン パスと現在のアイコンを指定します。
 7. \[ファイルを保存する\] チェック ボックスをチェックして、ツール実行時にファイルを保存するように指定します。

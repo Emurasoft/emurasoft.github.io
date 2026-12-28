@@ -1,8 +1,19 @@
-# To Activate Another Window
+# To Switch to Another Document
 
-Select the desired window from the **Window** menu.
+Click the tab of the document, or select the document on the **Window** menu.
 
-**Tips**
+You can also use the keyboard:
 
-Alternatively, click the tray icon with the right mouse button, and select
-the desired menu.
+| Windows | Mac | Goes to |
+| --- | --- | --- |
+| **Ctrl+Tab** | **⌃⇥** | The next document |
+| **Ctrl+Shift+Tab** | **⌃⇧⇥** | The previous document |
+| **Ctrl+F6** | **⌘F6** | The document on the right |
+| **Ctrl+Shift+F6** | **⇧⌘F6** | The document on the left |
+
+To see all the documents in a list, use the [Open Documents plug-in](../plugin/plugin_opendocuments).
+
+## See Also
+
+- [To Use Tabs](window_tab)
+- [To Save and Reopen Your Open Files (Workspaces)](../file/file_workspace)

@@ -2,7 +2,7 @@
 
 EmEditor allows you to use number range expressions as search expressions.
 
-To use a number range in **Find**, **Replace**, **Find in Files**, **Replace in Files**, or **Advanced Filter** dialog box select **Number Range** from the **Mode** drop-down list box.
+To use a number range in **Find**, **Replace**, **Find in Files**, **Replace in Files**, or **Advanced Filter** dialog box, select the **Number range** option.
 
 To use a number range in **Find**, **Replace**, **FindInFiles**, **ReplaceInFiles**, or **Filter** methods of macros, include the `eeExFindNumberRange` flag to the **ExFlags** parameter.
 

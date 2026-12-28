@@ -41,3 +41,5 @@
 - [문자열을 바꾸려면](search_replace)
 - [파일에서 문자열을 찾으려면](search_grep)
 - [찾은 문자열의 강조 표시를 제거하려면](search_erase)
+- [단어가 나타나는 횟수를 세려면](search_extract_frequent)
+- [보이지 않는 문자를 찾으려면](search_invisible)
