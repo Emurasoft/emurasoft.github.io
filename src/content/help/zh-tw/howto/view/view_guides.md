@@ -30,3 +30,4 @@
 - [顯示行號或尺規](../customize/usage_ruler)
 - [變更縮排](../edit/edit_tab)
 - [變更色彩](view_color)
+- [使用固定欄寬的檔案](../edit/edit_fixed_width)

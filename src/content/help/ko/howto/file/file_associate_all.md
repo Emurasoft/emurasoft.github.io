@@ -26,3 +26,4 @@ Windows에서는 파일을 마우스 오른쪽 버튼으로 클릭하고 **EmEdi
 
 - [파일 유형을 구성과 연결하려면](file_associate_config)
 - [기존 파일을 열려면](file_open)
+- [파일 탐색기나 작업 표시줄에서 EmEditor를 열려면](../customize/usage_explorer)

@@ -63,3 +63,4 @@
 
 - [**外部工具屬性** 對話方塊](../../dlg/tools/properties/index)
 - [跳至另一個檔案中的某一行](../edit/edit_tagjump)
+- [在網路上搜尋單字](../search/search_web)

@@ -68,3 +68,5 @@ emeditor /register /regname "Your Name" /regemail "example@example.com" /regkey 
 - [使用可攜式版](../portable/index)
 - [購買訂閱並登入](../stripe_sign_in/index)
 - [更新或解除安裝 EmEditor](../update/index)
+- [將授權移到另一台電腦](../license_move/index)
+- [使用 EmEditor Free](../free/index)

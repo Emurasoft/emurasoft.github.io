@@ -36,3 +36,4 @@
 - [建立新組態](config_new)
 - [如果 EmEditor 無法正常運作](../troubleshoot/index)
 - [使用可攜式版](../portable/index)
+- [將授權移到另一台電腦](../license_move/index)

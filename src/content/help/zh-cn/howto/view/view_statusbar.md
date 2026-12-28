@@ -23,3 +23,4 @@
 
 - [使用全屏或焦点模式](../window/window_fullscreen)
 - [自定义工具栏](view_toolbar)
+- [统计字符数、单词数或行数](view_count)

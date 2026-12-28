@@ -46,3 +46,5 @@
 - [여러 단어를 한 번에 찾거나 바꾸려면](search_batch)
 - [일치하는 모든 항목을 새 문서로 복사하려면](search_extract)
 - [철자가 다른 텍스트를 찾으려면](search_fuzzy)
+- [범위 안의 숫자나 날짜를 찾으려면](search_number)
+- [웹에서 단어를 검색하려면](search_web)

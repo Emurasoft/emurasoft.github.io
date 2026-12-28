@@ -36,3 +36,4 @@ EmEditor가 파일을 [빠른 보기 모드](file_fast_view)로 열고 마지막
 
 - [필요한 줄만 표시하려면(필터)](../search/search_filter)
 - [지정한 단어를 강조 표시하려면](../customize/usage_hilite)
+- [로그 파일을 보려면](file_log)

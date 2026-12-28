@@ -20,3 +20,4 @@
 ## 另請參閱
 
 - [錄製或執行巨集](../macro/macro_record)
+- [檢視變更過的行](../view/view_changes)

@@ -26,3 +26,4 @@ On Windows, right-click the file, and select **Edit in EmEditor**. You can also 
 
 - [To Associate a File Type with a Configuration](file_associate_config)
 - [To Open an Existing File](file_open)
+- [To Open EmEditor from File Explorer or the Taskbar](../customize/usage_explorer)

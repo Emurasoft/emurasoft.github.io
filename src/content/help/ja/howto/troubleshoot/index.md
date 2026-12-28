@@ -36,6 +36,9 @@
 | 見えている文字列が検索で見つからない | [目に見えない文字を見つけるには](../search/search_invisible) |
 | メニューやツール バーが表示されない | [ツール バーの表示を変更するには](../view/view_toolbar) |
 | EmEditor がインターネットに接続できない | [プロキシ サーバーを使用するには](../customize/usage_proxy) |
+| 絵文字がカラーで表示されない、または文字がはっきり見えない | [絵文字をカラーで表示し、文字を読みやすくするには](../view/view_rendering) |
+| エクスプローラーに \[EmEditorで編集\] が表示されない | [エクスプローラーやタスク バーから EmEditor を開くには](../customize/usage_explorer) |
+| このヘルプにある機能が見つからない | [EmEditor Free を使用するには](../free/index) |
 
 ## 問い合わせるには
 

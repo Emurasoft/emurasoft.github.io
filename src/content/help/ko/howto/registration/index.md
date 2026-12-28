@@ -68,3 +68,5 @@ emeditor /register /regname "Your Name" /regemail "example@example.com" /regkey 
 - [휴대용 버전을 사용하려면](../portable/index)
 - [구독을 구입하고 로그인하려면](../stripe_sign_in/index)
 - [EmEditor를 업데이트하거나 제거하려면](../update/index)
+- [라이선스를 다른 컴퓨터로 옮기려면](../license_move/index)
+- [EmEditor Free를 사용하려면](../free/index)

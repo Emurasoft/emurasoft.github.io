@@ -25,3 +25,4 @@ To show the original items again, click **Reset** in the **Customize Queries** d
 
 - [To Count How Often Words Appear](../search/search_extract_frequent)
 - [To Use the Status Bar](../view/view_statusbar)
+- [To Count Characters, Words, or Lines](../view/view_count)

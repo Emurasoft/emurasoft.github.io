@@ -20,3 +20,4 @@
 
 - [\[フォントの設定\] ダイアログ ボックス](../../dlg/properties/font/index)
 - [表示の色を変更するには](view_color)
+- [絵文字をカラーで表示し、文字を読みやすくするには](view_rendering)

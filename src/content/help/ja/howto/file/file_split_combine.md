@@ -42,3 +42,4 @@ EmEditor では、大きいファイルを小さいファイルに分割した�
 
 - [\[ファイルを分割\] ウィザード](../../dlg/split_to_files/index)
 - [\[ファイルを結合\] ウィザード](../../dlg/combine_files/index)
+- [ログ ファイルを読むには](file_log)

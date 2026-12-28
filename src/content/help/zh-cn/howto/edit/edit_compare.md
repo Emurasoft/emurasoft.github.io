@@ -72,3 +72,4 @@ emeditor /cmp "C:\Data\old.txt" "C:\Data\new.txt"
 
 - [**比较** 命令](../../cmd/diff/index)
 - [命令行选项](../file/file_commandline)
+- [查看更改过的行](../view/view_changes)

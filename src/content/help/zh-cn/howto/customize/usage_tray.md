@@ -33,3 +33,4 @@
 - [**自定义托盘图标** 对话框](../../dlg/tray/index)
 - [更改 EmEditor 的启动方式](start_window)
 - [从最近的文件夹中打开文件](../file/file_recent_folder)
+- [从文件资源管理器或任务栏打开 EmEditor](usage_explorer)

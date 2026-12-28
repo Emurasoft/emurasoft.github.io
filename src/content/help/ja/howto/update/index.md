@@ -27,3 +27,4 @@
 - [インストールおよび登録ガイド](../registration/index)
 - [バージョン履歴](../../history/index)
 - [EmEditor が正しく動作しない場合は](../troubleshoot/index)
+- [ライセンスを別のコンピューターに移すには](../license_move/index)

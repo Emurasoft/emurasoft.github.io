@@ -1,6 +1,6 @@
 # ShowEOF 屬性 (MarkProp 物件)
 
-與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示檔案末尾** 核取方塊相對應。
+與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示檔案末尾** 核取方塊相對應。
 
 ### \[JavaScript\]
 

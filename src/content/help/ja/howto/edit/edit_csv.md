@@ -101,3 +101,5 @@ EmEditor for Mac では、この表の **F2**、**Delete**、**Ctrl** を使う�
 - [CSV の列を分割、結合、または移動するには](edit_csv_columns)
 - [CSV のセルに自動的に入力するには](edit_fill)
 - [CSV や JSON などのファイルのエラーを見つけるには](edit_syntax_check)
+- [Excel と EmEditor の間でデータをやり取りするには](edit_excel)
+- [固定長フィールドのファイルを表示、編集するには](edit_fixed_width)

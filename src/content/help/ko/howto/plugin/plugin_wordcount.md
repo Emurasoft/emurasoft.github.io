@@ -25,3 +25,4 @@
 
 - [단어가 나타나는 횟수를 세려면](../search/search_extract_frequent)
 - [상태 표시줄을 사용하려면](../view/view_statusbar)
+- [글자, 단어 또는 줄의 수를 세려면](../view/view_count)

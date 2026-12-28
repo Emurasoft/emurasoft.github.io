@@ -45,3 +45,4 @@
 - [피벗 테이블을 만들려면](edit_csv_pivot)
 - [줄 또는 CSV 행을 정렬하려면](edit_sort)
 - [CSV 셀을 자동으로 채우려면](edit_fill)
+- [고정 너비 파일로 작업하려면](edit_fixed_width)

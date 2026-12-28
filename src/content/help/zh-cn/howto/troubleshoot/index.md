@@ -36,6 +36,9 @@
 | 搜索找不到你能看到的文本 | [查找不可见字符](../search/search_invisible) |
 | 菜单或工具栏不见了 | [自定义工具栏](../view/view_toolbar) |
 | EmEditor 无法连接到互联网 | [使用代理服务器](../customize/usage_proxy) |
+| 表情符号不是彩色的，或文字不清晰 | [以彩色显示表情符号并使文本更清晰](../view/view_rendering) |
+| 文件资源管理器中没有 **用 EmEditor 编辑** | [从文件资源管理器或任务栏打开 EmEditor](../customize/usage_explorer) |
+| 找不到本帮助中介绍的某项功能 | [使用 EmEditor Free](../free/index) |
 
 ## 寻求帮助
 

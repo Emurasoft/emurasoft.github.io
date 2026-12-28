@@ -58,6 +58,8 @@ edit_csv_columns
 edit_fill
 edit_csv_join
 edit_csv_pivot
+edit_excel
+edit_fixed_width
 ```
 
 ## 소스 코드, HTML 및 Markdown

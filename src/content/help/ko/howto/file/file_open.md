@@ -29,3 +29,4 @@
 - [자주 사용하는 파일과 폴더를 열려면](file_favorite)
 - [파일의 경로를 복사하거나 폴더를 열려면](file_path)
 - [닫은 파일을 다시 열려면](file_reopen)
+- [파일 탐색기나 작업 표시줄에서 EmEditor를 열려면](../customize/usage_explorer)

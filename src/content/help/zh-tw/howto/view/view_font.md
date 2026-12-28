@@ -20,3 +20,4 @@
 
 - [「自訂字型」對話方塊](../../dlg/properties/font/index)
 - [變更色彩](view_color)
+- [以彩色顯示表情符號並讓文字更清晰](view_rendering)

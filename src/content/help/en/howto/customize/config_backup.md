@@ -36,3 +36,4 @@ This replaces the settings of EmEditor on that computer.
 - [To Create a Configuration](config_new)
 - [If EmEditor Does Not Work as Expected](../troubleshoot/index)
 - [To Use the Portable Version](../portable/index)
+- [To Move Your License to Another Computer](../license_move/index)

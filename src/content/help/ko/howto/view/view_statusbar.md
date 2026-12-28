@@ -23,3 +23,4 @@
 
 - [전체 화면 또는 포커스 모드를 사용하려면](../window/window_fullscreen)
 - [도구 모음을 사용자 지정하려면](view_toolbar)
+- [글자, 단어 또는 줄의 수를 세려면](view_count)

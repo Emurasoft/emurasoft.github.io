@@ -6,7 +6,7 @@
 
 ## 說明
 
-顯示 **[組態屬性](../../dlg/properties/index)** 對話方塊中的 [**標記** 頁面](../../dlg/properties/marks/index)。
+顯示 **[組態屬性](../../dlg/properties/index)** 對話方塊中的 [**段落標記** 頁面](../../dlg/properties/marks/index)。
 
 ## 執行方法
 

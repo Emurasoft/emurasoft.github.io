@@ -26,3 +26,4 @@
 
 - [將檔案類型與組態關聯](file_associate_config)
 - [開啟一個已存在的檔案](file_open)
+- [從檔案總管或工作列開啟 EmEditor](../customize/usage_explorer)

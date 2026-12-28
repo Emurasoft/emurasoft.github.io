@@ -38,3 +38,4 @@ EmEditor 会从到期前 30 天开始提示你授权即将到期。授权到期�
 
 - EmEditor for Mac 不支持离线注册。注册时，Mac 必须连接到互联网。
 - 如果你输入终身注册密钥，EmEditor 会显示一条消息，说明 EmEditor for Mac 不支持终身授权。
+- [将授权转移到另一台计算机](../license_move/index)

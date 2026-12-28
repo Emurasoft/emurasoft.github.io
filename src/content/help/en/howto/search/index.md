@@ -9,6 +9,7 @@ search_replace
 search_grep
 search_replace_files
 search_filter
+search_number
 search_batch
 batch_vs_bulk
 search_fuzzy
@@ -18,6 +19,7 @@ search_symbols
 search_erase
 search_extract
 search_extract_frequent
+search_web
 ```
 
 ## Regular Expressions and Number Ranges

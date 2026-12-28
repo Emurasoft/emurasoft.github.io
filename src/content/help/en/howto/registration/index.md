@@ -68,3 +68,5 @@ Notes
 - [To Use the Portable Version](../portable/index)
 - [To Buy a Subscription and Sign In](../stripe_sign_in/index)
 - [To Update or Uninstall EmEditor](../update/index)
+- [To Move Your License to Another Computer](../license_move/index)
+- [To Use EmEditor Free](../free/index)

@@ -30,3 +30,4 @@
 - [显示行号或标尺](../customize/usage_ruler)
 - [更改缩进](../edit/edit_tab)
 - [更改颜色](view_color)
+- [处理固定列宽的文件](../edit/edit_fixed_width)

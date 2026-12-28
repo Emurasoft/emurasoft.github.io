@@ -36,6 +36,9 @@ If EmEditor asks you to send a report, please send it. It helps us find the caus
 | A search does not find text that you can see | [To Find Invisible Characters](../search/search_invisible) |
 | A menu or a toolbar is missing | [To Customize the Toolbar](../view/view_toolbar) |
 | EmEditor cannot connect to the internet | [To Use a Proxy Server](../customize/usage_proxy) |
+| Emoji are not in color, or letters are not clear | [To Show Emoji in Color and Make Text Clearer](../view/view_rendering) |
+| **Edit in EmEditor** is missing in File Explorer | [To Open EmEditor from File Explorer or the Taskbar](../customize/usage_explorer) |
+| A feature in this help is missing | [To Use EmEditor Free](../free/index) |
 
 ## To Ask for Help
 

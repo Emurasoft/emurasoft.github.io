@@ -36,3 +36,4 @@ EmEditor.exe /tail "C:\Logs\server.log"
 
 - [必要な行だけを表示するには (フィルター)](../search/search_filter)
 - [指定する単語を強調表示するには](../customize/usage_hilite)
+- [ログ ファイルを読むには](file_log)

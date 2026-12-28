@@ -23,3 +23,4 @@
 - [指定する単語を強調表示するには](../customize/usage_hilite)
 - [フォントを変更するには](view_font)
 - [ガイド線を表示するには](view_guides)
+- [絵文字をカラーで表示し、文字を読みやすくするには](view_rendering)

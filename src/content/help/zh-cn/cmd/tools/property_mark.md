@@ -6,7 +6,7 @@
 
 ## 说明
 
-显示 **[配置属性](../../dlg/properties/index)** 对话框中的 [**标记** 页面](../../dlg/properties/marks/index)。
+显示 **[配置属性](../../dlg/properties/index)** 对话框中的 [**段落标记** 页面](../../dlg/properties/marks/index)。
 
 ## 运行方法
 

@@ -25,3 +25,4 @@ On a Mac, see [To Register EmEditor for Mac](../mac/mac_registration). Without a
 ## See Also
 
 - [Installation and Registration Guide](../registration/index)
+- [To Move Your License to Another Computer](../license_move/index)

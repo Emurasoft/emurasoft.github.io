@@ -143,7 +143,7 @@ describe('English book structure', () => {
 			'notice/illegal_usage',
 			'notice/range',
 			'howto/index',
-			'howto/file/index',
+			'howto/first_steps/index',
 		]);
 		expect(pages.map((page) => page.anchor)).toEqual(['page-0001', 'page-0002', 'page-0003', 'page-0004', 'page-0005']);
 		expect(chapters.map((chapter) => chapter.docname)).toEqual(['notice/index', 'howto/index']);

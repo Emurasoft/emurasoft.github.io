@@ -1,6 +1,6 @@
 # To Find Errors in CSV, JSON, and Other Files
 
-EmEditor can check the syntax of a file, and show where the errors are. For example, it finds a missing quotation mark in a CSV file, or a missing comma in a JSON file.
+EmEditor can check the syntax of a file, and show where the errors are. For example, it finds a missing quotation mark in a CSV file, or a missing comma in a JSON file. {{pro}}
 
 On the **View** menu, select [**Syntax Checker**](../../cmd/view/toggle_validation_bar). The errors appear in a list. To go to an error, double-click it.
 

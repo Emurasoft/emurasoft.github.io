@@ -23,3 +23,4 @@
 
 - [全画面表示または集中モードを使用するには](../window/window_fullscreen)
 - [ツール バーの表示を変更するには](view_toolbar)
+- [文字数、単語数、行数を数えるには](view_count)

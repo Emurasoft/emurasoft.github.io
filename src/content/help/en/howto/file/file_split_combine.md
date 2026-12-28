@@ -42,3 +42,4 @@ To combine only certain lines, set bookmarks on them, and select **Bookmarked li
 
 - [**Split a File** wizard](../../dlg/split_to_files/index)
 - [**Combine Files** wizard](../../dlg/combine_files/index)
+- [To Read a Log File](file_log)

@@ -25,3 +25,4 @@
 
 - [単語の出現回数を数えるには](../search/search_extract_frequent)
 - [ステータス バーを使用するには](../view/view_statusbar)
+- [文字数、単語数、行数を数えるには](../view/view_count)

@@ -76,3 +76,4 @@
 - **Document** 개체의 [**FastView** 속성](../../macro/document/fast_view)
 - [대용량 파일의 일부를 열려면](file_large_part)
 - [다른 프로그램이 변경하는 파일을 계속 확인하려면](file_follow)
+- [로그 파일을 보려면](file_log)

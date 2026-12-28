@@ -63,3 +63,4 @@ Python では、結果を EmEditor で表示するために、\[アウトプッ�
 
 - [\[外部ツールのプロパティ\] ダイアログ ボックス](../../dlg/tools/properties/index)
 - [別のファイルの行にジャンプするには](../edit/edit_tagjump)
+- [単語を Web で検索するには](../search/search_web)

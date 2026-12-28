@@ -29,3 +29,4 @@ The file was opened in the wrong encoding. See [To Change the Encoding of a File
 - [To Open Files and Folders That You Use Often](file_favorite)
 - [To Copy the Path of a File or Open Its Folder](file_path)
 - [To Reopen a File That You Closed](file_reopen)
+- [To Open EmEditor from File Explorer or the Taskbar](../customize/usage_explorer)

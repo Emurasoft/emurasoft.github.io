@@ -25,3 +25,4 @@
 ## 另请参阅
 
 - [安装和注册指南](../registration/index)
+- [将授权转移到另一台计算机](../license_move/index)

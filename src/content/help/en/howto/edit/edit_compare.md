@@ -72,3 +72,4 @@ To read two documents side by side without comparing them, select [**Synchronize
 
 - [**Compare** commands](../../cmd/diff/index)
 - [Command line options](../file/file_commandline)
+- [To See the Lines That You Changed](../view/view_changes)

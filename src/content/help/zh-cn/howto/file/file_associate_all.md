@@ -26,3 +26,4 @@
 
 - [将文件类型与配置关联](file_associate_config)
 - [打开现有文件](file_open)
+- [从文件资源管理器或任务栏打开 EmEditor](../customize/usage_explorer)

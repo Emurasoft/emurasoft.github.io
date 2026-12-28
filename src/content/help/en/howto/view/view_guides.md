@@ -30,3 +30,4 @@ On the same page, you can also select **Horizontal Grid** to show a line below e
 - [To Display Line Numbers or the Ruler](../customize/usage_ruler)
 - [To Change the Indentation](../edit/edit_tab)
 - [To Change Colors](view_color)
+- [To Work with Fixed-Width Files](../edit/edit_fixed_width)

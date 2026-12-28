@@ -72,3 +72,4 @@ emeditor /cmp "C:\Data\old.txt" "C:\Data\new.txt"
 
 - [**비교** 명령](../../cmd/diff/index)
 - [명령줄 옵션](../file/file_commandline)
+- [변경한 줄을 확인하려면](../view/view_changes)

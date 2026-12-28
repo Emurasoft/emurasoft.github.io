@@ -16,7 +16,7 @@
 
 ## 卸载 EmEditor
 
-1. 如果要在另一台计算机上使用你的许可证，请在 **帮助** 菜单上选择 [**注册信息**](../../cmd/help/registration_info)，然后点击 **取消注册**。
+1. 如果要在另一台计算机上使用你的授权，请在 **帮助** 菜单上选择 [**注册信息**](../../cmd/help/registration_info)，然后点击 **取消注册**。
 2. 要保留设置的副本，请[将设置保存到文件](../customize/config_backup)。
 3. 关闭 EmEditor。
 4. 在 Windows 的 **设置** 应用中，选择 **应用**，然后选择 **安装的应用**。
@@ -27,3 +27,4 @@
 - [安装和注册指南](../registration/index)
 - [版本历史记录](../../history/index)
 - [如果 EmEditor 无法正常工作](../troubleshoot/index)
+- [将授权转移到另一台计算机](../license_move/index)

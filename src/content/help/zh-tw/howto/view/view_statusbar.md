@@ -23,3 +23,4 @@
 
 - [使用全螢幕或焦點模式](../window/window_fullscreen)
 - [自訂工具列](view_toolbar)
+- [計算字元數、單字數或行數](view_count)

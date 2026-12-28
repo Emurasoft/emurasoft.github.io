@@ -9,7 +9,7 @@ If you repeat the same steps, record them once as a macro, and let EmEditor do t
 
 ## To Run a Macro Many Times
 
-1. On the **Macros** menu, select [**Run with Temporary Options**](../../cmd/macros/macro_run_options).
+1. On the **Macros** menu, select [**Run with Temporary Options**](../../cmd/macros/macro_run_options). {{pro}}
 2. Select the **Set repeat count** check box, and type the number of times.
 3. If the macro searches for text, select the **Stop if search fails** check box, so that the macro stops when the text is no longer found.
 4. Click **Run**.
@@ -18,7 +18,7 @@ To run the macro on two or more files, select the **Run the macro against each o
 
 ## To Keep a Macro
 
-The next recording replaces a recorded macro. To keep the macro, select [**Save As**](../../cmd/macros/macro_save) on the **Macros** menu.
+The next recording replaces a recorded macro. To keep the macro, select [**Save As**](../../cmd/macros/macro_save) on the **Macros** menu. {{pro}}
 
 To show the macro on the **Macros** menu, select **Customize** on this menu, open the [**My Macros** page](../../dlg/macro_customize/my_macros/index), and add the file. You can then assign a [keyboard shortcut](../customize/usage_keyboard) to it.
 

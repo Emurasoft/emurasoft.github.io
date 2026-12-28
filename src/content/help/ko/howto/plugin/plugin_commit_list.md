@@ -70,3 +70,4 @@
 
 - [두 문서를 비교하려면](../edit/edit_compare)
 - [EmEditor를 Git 편집기로 사용하려면](../file/file_git_editor)
+- [변경한 줄을 확인하려면](../view/view_changes)

@@ -23,3 +23,4 @@ To show or hide the status bar, select [**Status Bar**](../../cmd/view/view_stat
 
 - [To Use Full Screen or Focus Mode](../window/window_fullscreen)
 - [To Customize the Toolbar](view_toolbar)
+- [To Count Characters, Words, or Lines](view_count)

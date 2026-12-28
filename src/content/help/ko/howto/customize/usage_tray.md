@@ -33,3 +33,4 @@
 - [**트레이 아이콘 사용자 지정** 대화 상자](../../dlg/tray/index)
 - [EmEditor의 시작 방식을 변경하려면](start_window)
 - [최근 폴더에서 파일을 열려면](../file/file_recent_folder)
+- [파일 탐색기나 작업 표시줄에서 EmEditor를 열려면](usage_explorer)

@@ -4,15 +4,15 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`CrLfDifferent`](cr_lf_different) | 與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **以不同標記顯示 CR 和 LF** 核取方塊相對應。 |
-| [`ShowControlCharacters`](show_control_characters) | 與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示控制字元** 核取方塊相對應。 |
-| [`ShowDBSpaces`](show_db_spaces) | 與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示全形空格** 核取方塊相對應。 |
-| [`ShowEOF`](show_eof) | 與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示檔案末尾** 核取方塊相對應。 |
-| [`ShowIndentGuides`](show_indent_guides) | 與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示縮排輔助線** 核取方塊相對應。 |
-| [`ShowReturns`](show_returns) | 與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示換行字元** 核取方塊相對應。 |
-| [`ShowSpaces`](show_spaces) | 與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示空格** 核取方塊相對應。 |
-| [`ShowTabs`](show_tabs) | 與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示定位點** 核取方塊相對應。 |
-| [`ShowUserDefinedGuides`](show_user_defined_guides) | 與組態屬性中 [**標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示使用者定義的輔助線** 核取方塊相對應。 |
+| [`CrLfDifferent`](cr_lf_different) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **以不同標記顯示 CR 和 LF** 核取方塊相對應。 |
+| [`ShowControlCharacters`](show_control_characters) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示控制字元** 核取方塊相對應。 |
+| [`ShowDBSpaces`](show_db_spaces) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示全形空格** 核取方塊相對應。 |
+| [`ShowEOF`](show_eof) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示檔案末尾** 核取方塊相對應。 |
+| [`ShowIndentGuides`](show_indent_guides) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示縮排輔助線** 核取方塊相對應。 |
+| [`ShowReturns`](show_returns) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示換行字元** 核取方塊相對應。 |
+| [`ShowSpaces`](show_spaces) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示空格** 核取方塊相對應。 |
+| [`ShowTabs`](show_tabs) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示定位點** 核取方塊相對應。 |
+| [`ShowUserDefinedGuides`](show_user_defined_guides) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示使用者定義的輔助線** 核取方塊相對應。 |
 
 ## 版本
 

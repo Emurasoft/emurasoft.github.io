@@ -35,3 +35,4 @@
 - [**시작 창 사용자 지정** 대화 상자](../../dlg/customize_start/index)
 - [모두 닫으려면](../file/file_exitall)
 - [트레이 아이콘을 사용하려면](usage_tray)
+- [EmEditor 사용을 시작하려면](../first_steps/index)

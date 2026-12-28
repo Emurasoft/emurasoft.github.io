@@ -51,3 +51,4 @@ The following formats can be used to make date and/or time formats.
 ## See Also
 
 - [Replacement Expression Syntax](replacement_expression_syntax)
+- [To Find Numbers or Dates in a Range](search_number)

@@ -80,3 +80,4 @@
 - [尋找一個文字字串](search_find)
 - [檢視和編輯 CSV 檔案](../edit/edit_csv)
 - [將所有符合項目複製到新文件](search_extract)
+- [尋找某個範圍內的數字或日期](search_number)

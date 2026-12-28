@@ -6,7 +6,7 @@
 
 ## 说明
 
-显示或隐藏换行符、文件结尾或制表符标记。这些标记可以在 **[配置属性](../../dlg/properties/index)** 对话框 [**标记** 页面](../../dlg/properties/marks/index) 上被单独设置。
+显示或隐藏换行符、文件结尾或制表符标记。这些标记可以在 **[配置属性](../../dlg/properties/index)** 对话框 [**段落标记** 页面](../../dlg/properties/marks/index) 上被单独设置。
 
 ## 运行方法
 

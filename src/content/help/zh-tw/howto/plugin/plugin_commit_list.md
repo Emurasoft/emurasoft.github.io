@@ -68,3 +68,4 @@
 
 - [比較兩個文件](../edit/edit_compare)
 - [將 EmEditor 用作 Git 的編輯器](../file/file_git_editor)
+- [檢視變更過的行](../view/view_changes)

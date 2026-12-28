@@ -35,3 +35,4 @@ To open EmEditor from the notification area of the taskbar, select **Display a t
 - [**Customize Start Window** dialog box](../../dlg/customize_start/index)
 - [To Close All Documents](../file/file_exitall)
 - [To Use the Tray Icon](usage_tray)
+- [To Get Started with EmEditor](../first_steps/index)

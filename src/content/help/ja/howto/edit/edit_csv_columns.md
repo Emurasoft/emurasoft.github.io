@@ -45,3 +45,4 @@
 - [ピボット テーブルを作成するには](edit_csv_pivot)
 - [行や CSV の行を並べ替えるには](edit_sort)
 - [CSV のセルに自動的に入力するには](edit_fill)
+- [固定長フィールドのファイルを表示、編集するには](edit_fixed_width)

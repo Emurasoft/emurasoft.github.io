@@ -30,3 +30,4 @@
 - [行番号、ルーラーを表示するには](../customize/usage_ruler)
 - [インデントを変更するには](../edit/edit_tab)
 - [表示の色を変更するには](view_color)
+- [固定長フィールドのファイルを表示、編集するには](../edit/edit_fixed_width)

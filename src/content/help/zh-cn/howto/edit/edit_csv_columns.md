@@ -45,3 +45,4 @@
 - [创建数据透视表](edit_csv_pivot)
 - [对行或 CSV 行进行排序](edit_sort)
 - [自动填充 CSV 单元格](edit_fill)
+- [处理固定列宽的文件](edit_fixed_width)

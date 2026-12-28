@@ -5,7 +5,7 @@ EmEditor 有许多命令和选项。如果不知道某个命令或选项在哪�
 | 查找对象 | Windows | Mac | **帮助** 菜单 |
 | --- | --- | --- | --- |
 | 命令 | **Ctrl+Shift+C** | **⇧⌘C** | [**搜索命令**](../../cmd/tools/ql_commands) |
-| 选项 | **Ctrl+Shift+O** | **⇧⌘O** | [**搜索选项**](../../cmd/tools/ql_options) |
+| 选项 | **Ctrl+Shift+O** | **⇧⌘O** | [**搜索选项**](../../cmd/tools/ql_options) {{pro}} |
 
 1. 按快捷键，然后输入单词，例如“排序”或“字体”。
 2. 在列表中选择命令或选项，然后按 **Enter** 键。

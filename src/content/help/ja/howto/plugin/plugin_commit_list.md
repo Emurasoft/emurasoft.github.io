@@ -62,3 +62,4 @@ EmEditor Professional では、既定で \[コミット リスト\](CommitList) 
 
 - [2 つの文書を比較するには](../edit/edit_compare)
 - [EmEditor を Git のエディターとして使用するには](../file/file_git_editor)
+- [変更した行を確認するには](../view/view_changes)

@@ -46,3 +46,5 @@ To hide the lines that do not match, use the [filter](search_filter).
 - [To Find or Replace Several Words at Once](search_batch)
 - [To Copy All the Matches to a New Document](search_extract)
 - [To Find Text with Different Spellings](search_fuzzy)
+- [To Find Numbers or Dates in a Range](search_number)
+- [To Search the Web for a Word](search_web)

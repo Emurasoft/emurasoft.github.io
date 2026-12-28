@@ -25,3 +25,4 @@
 
 - [計算單字出現的次數](../search/search_extract_frequent)
 - [使用狀態列](../view/view_statusbar)
+- [計算字元數、單字數或行數](../view/view_count)

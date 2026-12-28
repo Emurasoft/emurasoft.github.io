@@ -33,3 +33,4 @@
 - [**自訂系統匣圖示** 對話方塊](../../dlg/tray/index)
 - [變更 EmEditor 的啟動方式](start_window)
 - [從最近使用的資料夾開啟檔案](../file/file_recent_folder)
+- [從檔案總管或工作列開啟 EmEditor](usage_explorer)

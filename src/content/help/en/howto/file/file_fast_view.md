@@ -76,3 +76,4 @@ The following features are not available in Fast View mode. To use them, switch 
 - [**FastView** property](../../macro/document/fast_view) of the **Document** object
 - [To Open a Part of a Large File](file_large_part)
 - [To Watch a File That Another Program Changes](file_follow)
+- [To Read a Log File](file_log)

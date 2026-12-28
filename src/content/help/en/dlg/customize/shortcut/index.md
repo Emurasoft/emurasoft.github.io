@@ -35,10 +35,9 @@ Adds an EmEditor icon to the context menu. This option is enabled only if the **
 This option adds a shortcut to the modern context menu in Windows 11 Explorer. To use this feature, the EmEditor tray icon must be visible in the notification area of the Windows taskbar. This checkbox is enabled only when all the following conditions are satisfied:
 
 - The operating system is **Windows 11**.
-- A Desktop Installer version of EmEditor is running.
-- The **Display a tray icon to the task bar** checkbox is set.
-- The **Display a tray icon when Windows starts** checkbox is set.
-- The **Add a shortcut to the context menu in Explorer** checkbox is set.
+- EmEditor is not the portable version.
+- The **Display a tray icon in the taskbar** checkbox is set.
+- The **Display a tray icon when Windows starts** checkbox is set. (Only for the version that is installed with the `.msi` file.)
 
 ## Customize tray icon button
 

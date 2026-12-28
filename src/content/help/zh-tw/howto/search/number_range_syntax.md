@@ -50,3 +50,4 @@ EmEditor 讓你能把數字範圍運算式作為搜尋運算式。
 ## 另請參閱
 
 - [取代運算式語法](replacement_expression_syntax)
+- [尋找某個範圍內的數字或日期](search_number)

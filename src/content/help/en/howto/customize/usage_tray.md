@@ -33,3 +33,4 @@ This works only in programs that use the standard text boxes of Windows. It does
 - [**Customize Tray Icon** dialog box](../../dlg/tray/index)
 - [To Change How EmEditor Starts](start_window)
 - [To Open a File from a Recent Folder](../file/file_recent_folder)
+- [To Open EmEditor from File Explorer or the Taskbar](usage_explorer)

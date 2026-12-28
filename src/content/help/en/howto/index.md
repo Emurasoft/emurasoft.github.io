@@ -4,6 +4,7 @@
 
 ```{toctree}
 :maxdepth: 1
+first_steps/index
 file/index
 edit/index
 search/index
@@ -27,8 +28,10 @@ mcp/index
 ```{toctree}
 :maxdepth: 1
 registration/index
-portable/index
 stripe_sign_in/index
+license_move/index
+free/index
+portable/index
 offline_registration/index
 update/index
 ```

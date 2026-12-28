@@ -23,3 +23,4 @@
 - [高亮指定的单词](../customize/usage_hilite)
 - [更改字体](view_font)
 - [显示参考线](view_guides)
+- [以彩色显示表情符号并使文本更清晰](view_rendering)

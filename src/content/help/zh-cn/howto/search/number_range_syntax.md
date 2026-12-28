@@ -50,3 +50,4 @@ EmEditor 让你能把数字范围表达式作为搜索表达式。
 ## 请同样参考
 
 - [替换表达式语法](replacement_expression_syntax)
+- [查找指定范围内的数字或日期](search_number)

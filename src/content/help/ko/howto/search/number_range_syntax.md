@@ -50,3 +50,4 @@ v19.6부터 숫자 범위에서 지정한 증분의 숫자 집합을 지정할 �
 ## 참조
 
 - [바꾸기 식 구문](replacement_expression_syntax)
+- [범위 안의 숫자나 날짜를 찾으려면](search_number)

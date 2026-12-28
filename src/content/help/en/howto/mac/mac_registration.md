@@ -38,3 +38,4 @@ EmEditor tells you when the license is about to expire, starting 30 days before.
 
 - Offline registration is not available in EmEditor for Mac. The Mac must be connected to the internet when you register.
 - If you enter a lifetime registration key, EmEditor shows a message that EmEditor for Mac does not support lifetime licenses.
+- [To Move Your License to Another Computer](../license_move/index)

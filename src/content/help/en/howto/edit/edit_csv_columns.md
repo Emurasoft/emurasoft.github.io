@@ -45,3 +45,4 @@ The columns appear in a new document. The original document does not change.
 - [To Make a Pivot Table](edit_csv_pivot)
 - [To Sort Lines or CSV Rows](edit_sort)
 - [To Fill CSV Cells Automatically](edit_fill)
+- [To Work with Fixed-Width Files](edit_fixed_width)

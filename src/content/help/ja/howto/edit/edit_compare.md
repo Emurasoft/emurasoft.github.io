@@ -72,3 +72,4 @@ emeditor /cmp "C:\Data\old.txt" "C:\Data\new.txt"
 
 - [\[比較\] カテゴリ](../../cmd/diff/index)
 - [コマンド ライン オプション](../file/file_commandline)
+- [変更した行を確認するには](../view/view_changes)

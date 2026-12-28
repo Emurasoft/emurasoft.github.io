@@ -20,3 +20,4 @@ Consolas와 같은 고정 폭 글꼴은 모든 글자의 너비가 같습니다.
 
 - [**글꼴 사용자 지정** 대화 상자](../../dlg/properties/font/index)
 - [색을 변경하려면](view_color)
+- [이모지를 컬러로 표시하고 텍스트를 선명하게 하려면](view_rendering)

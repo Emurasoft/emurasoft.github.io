@@ -365,7 +365,7 @@ AI 应用运行此命令来连接 EmEditor。此命令不会打开 EmEditor 窗�
 /register /regname "Your Name" /regkey "Registration Key" /reglabel "Device label" /regemail "example@example.com"
 ```
 
-该命令会按计算机注册 EmEditor。这样同一台 Windows 计算机上的所有用户都可以使用同一个许可证。要只为当前用户注册，请使用[“注册产品”对话框](../../dlg/regist/index)。
+该命令会按计算机注册 EmEditor。这样同一台 Windows 计算机上的所有用户都可以使用同一个授权。要只为当前用户注册，请使用[“注册产品”对话框](../../dlg/regist/index)。
 
 对于便携版和商店版安装，该命令会返回错误，因为它们无法修改本地计算机的注册表项。当另一个 EmEditor.exe 进程正在运行时，不能使用该命令。
 

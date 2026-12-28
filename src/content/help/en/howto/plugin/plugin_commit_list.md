@@ -70,3 +70,4 @@ If a file that is in the current repo is opened in the editor, the **View Histor
 
 - [To Compare Two Documents](../edit/edit_compare)
 - [To Use EmEditor as the Editor for Git](../file/file_git_editor)
+- [To See the Lines That You Changed](../view/view_changes)

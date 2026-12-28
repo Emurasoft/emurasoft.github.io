@@ -29,3 +29,4 @@
 - [よく使うファイルやフォルダーを開くには](file_favorite)
 - [ファイルのパスをコピーする、またはフォルダーを開くには](file_path)
 - [閉じたファイルをもう一度開くには](file_reopen)
+- [エクスプローラーやタスク バーから EmEditor を開くには](../customize/usage_explorer)

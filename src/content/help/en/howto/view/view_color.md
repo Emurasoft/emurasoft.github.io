@@ -23,3 +23,4 @@ On the **Display** page, click **>** next to the **Theme** list, and select **Ex
 - [To Highlight Specified Words](../customize/usage_hilite)
 - [To Change Fonts](view_font)
 - [To Show Guide Lines](view_guides)
+- [To Show Emoji in Color and Make Text Clearer](view_rendering)

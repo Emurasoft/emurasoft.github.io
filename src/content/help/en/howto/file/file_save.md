@@ -11,6 +11,12 @@ A tab with an asterisk (\*) has changes that are not saved.
 | Save all the open documents | [**Save All**](../../cmd/file/file_save_all) |
 | Save all the open documents in another encoding | [**Save All with Encoding**](../../cmd/file/file_save_all_as) |
 
+## To Check That a File Is Saved Correctly
+
+Before you edit an important file, you can check that EmEditor reads it and saves it without any difference. Select [**Verify**](../../cmd/file/file_verify) on the **File** menu. EmEditor saves the document as a temporary file, and compares it with your file.
+
+You can use this command only while the document has no unsaved changes. See [File Verification Results Dialog Box](../../dlg/file_verify_result/index).
+
 ## See Also
 
 - [To Change the Encoding of a File](file_encoding)

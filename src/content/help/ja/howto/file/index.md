@@ -36,6 +36,7 @@ file_workspace
 :maxdepth: 1
 file_fast_view
 file_large_part
+file_log
 file_follow
 file_split_combine
 ```

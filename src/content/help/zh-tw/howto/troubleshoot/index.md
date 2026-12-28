@@ -36,6 +36,9 @@
 | 搜尋找不到看得見的文字 | [尋找隱形字元](../search/search_invisible) |
 | 找不到功能表或工具列 | [自訂工具列](../view/view_toolbar) |
 | EmEditor 無法連線到網際網路 | [使用代理伺服器](../customize/usage_proxy) |
+| 表情符號沒有色彩，或文字不清晰 | [以彩色顯示表情符號並讓文字更清晰](../view/view_rendering) |
+| 檔案總管中沒有 **用 EmEditor 編輯** | [從檔案總管或工作列開啟 EmEditor](../customize/usage_explorer) |
+| 找不到本說明中介紹的功能 | [使用 EmEditor Free](../free/index) |
 
 ## 尋求協助
 

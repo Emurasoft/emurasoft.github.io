@@ -27,3 +27,4 @@
 - [安裝和註冊指南](../registration/index)
 - [版本歷史](../../history/index)
 - [如果 EmEditor 無法正常運作](../troubleshoot/index)
+- [將授權移到另一台電腦](../license_move/index)

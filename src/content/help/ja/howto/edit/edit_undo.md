@@ -20,3 +20,4 @@
 ## 関連項目
 
 - [マクロを記録、実行するには](../macro/macro_record)
+- [変更した行を確認するには](../view/view_changes)

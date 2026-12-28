@@ -101,3 +101,5 @@ These commands on the **CSV** \> **Advanced** submenu repair the whole file at o
 - [To Split, Combine, or Rearrange CSV Columns](edit_csv_columns)
 - [To Fill CSV Cells Automatically](edit_fill)
 - [To Find Errors in CSV, JSON, and Other Files](edit_syntax_check)
+- [To Move Data Between Excel and EmEditor](edit_excel)
+- [To Work with Fixed-Width Files](edit_fixed_width)

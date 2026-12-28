@@ -26,3 +26,4 @@ Windows では、ファイルを右クリックし、\[EmEditorで編集\] を�
 
 - [ファイルの種類を構成に関連付けるには](file_associate_config)
 - [既存のファイルを開くには](file_open)
+- [エクスプローラーやタスク バーから EmEditor を開くには](../customize/usage_explorer)

@@ -46,3 +46,5 @@
 - [一次查找或替换多个单词](search_batch)
 - [将所有匹配项复制到新文档](search_extract)
 - [查找拼写不同的文本](search_fuzzy)
+- [查找指定范围内的数字或日期](search_number)
+- [在网上搜索单词](search_web)

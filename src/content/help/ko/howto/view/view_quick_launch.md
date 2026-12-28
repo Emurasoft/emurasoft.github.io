@@ -5,7 +5,7 @@ EmEditor에는 많은 명령과 옵션이 있습니다. 어디에 있는지 모�
 | 찾을 대상 | Windows | Mac | **도움말** 메뉴 |
 | --- | --- | --- | --- |
 | 명령 | **Ctrl+Shift+C** | **⇧⌘C** | [**명령어 검색**](../../cmd/tools/ql_commands) |
-| 옵션 | **Ctrl+Shift+O** | **⇧⌘O** | [**옵션 검색**](../../cmd/tools/ql_options) |
+| 옵션 | **Ctrl+Shift+O** | **⇧⌘O** | [**옵션 검색**](../../cmd/tools/ql_options) {{pro}} |
 
 1. 키를 누르고 "정렬"이나 "글꼴"과 같은 단어를 입력합니다.
 2. 목록에서 명령이나 옵션을 선택하고 **Enter** 키를 누릅니다.

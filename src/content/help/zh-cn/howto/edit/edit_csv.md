@@ -101,3 +101,5 @@ CSV 模式需要 EmEditor Professional。
 - [拆分、合并或重新排列 CSV 列](edit_csv_columns)
 - [自动填充 CSV 单元格](edit_fill)
 - [查找 CSV、JSON 和其他文件中的错误](edit_syntax_check)
+- [在 Excel 和 EmEditor 之间传递数据](edit_excel)
+- [处理固定列宽的文件](edit_fixed_width)

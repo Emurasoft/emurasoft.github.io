@@ -5,7 +5,7 @@ EmEditor has many commands and options. If you do not know where one is, type a 
 | To find | Windows | Mac | **Help** menu |
 | --- | --- | --- | --- |
 | A command | **Ctrl+Shift+C** | **⇧⌘C** | [**Search Commands**](../../cmd/tools/ql_commands) |
-| An option | **Ctrl+Shift+O** | **⇧⌘O** | [**Search Options**](../../cmd/tools/ql_options) |
+| An option | **Ctrl+Shift+O** | **⇧⌘O** | [**Search Options**](../../cmd/tools/ql_options) {{pro}} |
 
 1. Press the keys, and type a word, such as "sort" or "font".
 2. Select the command or the option in the list, and press **Enter**.

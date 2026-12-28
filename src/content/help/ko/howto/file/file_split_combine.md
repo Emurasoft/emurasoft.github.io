@@ -42,3 +42,4 @@ EmEditor에서는 큰 파일을 작은 파일로 분리하거나, 두 개 이상
 
 - [**파일 분리** 마법사](../../dlg/split_to_files/index)
 - [**파일 병합** 마법사](../../dlg/combine_files/index)
+- [로그 파일을 보려면](file_log)

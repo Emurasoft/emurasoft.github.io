@@ -42,3 +42,4 @@ EmEditor 可以將大型檔案分割成較小的檔案，也可以將兩個以�
 
 - [**分割檔案** 精靈](../../dlg/split_to_files/index)
 - [**合併檔案** 精靈](../../dlg/combine_files/index)
+- [閱讀記錄檔](file_log)

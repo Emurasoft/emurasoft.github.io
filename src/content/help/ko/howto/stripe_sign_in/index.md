@@ -25,3 +25,4 @@ Mac에서는 [EmEditor for Mac을 등록하려면](../mac/mac_registration)을 �
 ## 참조
 
 - [설치 및 등록 가이드](../registration/index)
+- [라이선스를 다른 컴퓨터로 옮기려면](../license_move/index)

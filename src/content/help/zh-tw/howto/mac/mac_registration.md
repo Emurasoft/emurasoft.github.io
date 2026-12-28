@@ -38,3 +38,4 @@ EmEditor 會從到期前 30 天開始，提醒您授權即將到期。授權到�
 
 - EmEditor for Mac 無法使用離線註冊。註冊時，Mac 必須連線到網際網路。
 - 如果您輸入永久註冊金鑰，EmEditor 會顯示訊息，說明 EmEditor for Mac 不支援永久授權。
+- [將授權移到另一台電腦](../license_move/index)

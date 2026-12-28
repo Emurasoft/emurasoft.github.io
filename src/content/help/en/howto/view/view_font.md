@@ -20,3 +20,4 @@ In the **Customize Font** dialog box, clear the **Use display font as printer fo
 
 - [**Customize Font** dialog box](../../dlg/properties/font/index)
 - [To Change Colors](view_color)
+- [To Show Emoji in Color and Make Text Clearer](view_rendering)

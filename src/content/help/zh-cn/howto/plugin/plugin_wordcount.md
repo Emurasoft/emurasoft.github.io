@@ -25,3 +25,4 @@
 
 - [统计单词出现的次数](../search/search_extract_frequent)
 - [使用状态栏](../view/view_statusbar)
+- [统计字符数、单词数或行数](../view/view_count)

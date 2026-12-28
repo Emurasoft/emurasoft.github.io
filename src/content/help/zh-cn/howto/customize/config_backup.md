@@ -36,3 +36,4 @@
 - [创建新配置](config_new)
 - [如果 EmEditor 无法正常工作](../troubleshoot/index)
 - [使用便携版](../portable/index)
+- [将授权转移到另一台计算机](../license_move/index)

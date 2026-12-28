@@ -20,3 +20,4 @@
 
 - [“自定义字体”对话框](../../dlg/properties/font/index)
 - [更改颜色](view_color)
+- [以彩色显示表情符号并使文本更清晰](view_rendering)

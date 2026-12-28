@@ -20,3 +20,4 @@ To do your last edits again, for example on each line, select [**Repeat Steps**]
 ## See Also
 
 - [To Record or Run a Macro](../macro/macro_record)
+- [To See the Lines That You Changed](../view/view_changes)

@@ -63,3 +63,4 @@ Python의 경우 결과를 EmEditor에서 보려면 **출력 모음 사용**도 
 
 - [**외부 도구 속성** 대화 상자](../../dlg/tools/properties/index)
 - [다른 파일의 줄로 이동하려면](../edit/edit_tagjump)
+- [웹에서 단어를 검색하려면](../search/search_web)

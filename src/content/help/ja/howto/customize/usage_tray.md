@@ -33,3 +33,4 @@
 - [\[トレイ アイコンのカスタマイズ\] ダイアログ ボックス](../../dlg/tray/index)
 - [EmEditor の起動時の動作を変更するには](start_window)
 - [最近使ったフォルダーからファイルを開くには](../file/file_recent_folder)
+- [エクスプローラーやタスク バーから EmEditor を開くには](usage_explorer)

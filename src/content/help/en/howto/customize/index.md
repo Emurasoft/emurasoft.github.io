@@ -12,6 +12,7 @@ usage_keyboard
 usage_mouse
 usage_language
 start_window
+usage_explorer
 usage_tray
 usage_proxy
 usage_clearhistory

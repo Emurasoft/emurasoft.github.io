@@ -80,3 +80,4 @@
 - [텍스트 문자열을 찾으려면](search_find)
 - [CSV 파일을 보고 편집하려면](../edit/edit_csv)
 - [일치하는 모든 항목을 새 문서로 복사하려면](search_extract)
+- [범위 안의 숫자나 날짜를 찾으려면](search_number)

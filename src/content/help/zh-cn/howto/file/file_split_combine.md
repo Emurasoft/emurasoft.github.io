@@ -42,3 +42,4 @@ EmEditor 可以将大文件分割成较小的文件，也可以将两个或更�
 
 - [**分割文件** 向导](../../dlg/split_to_files/index)
 - [**合并文件** 向导](../../dlg/combine_files/index)
+- [查看日志文件](file_log)

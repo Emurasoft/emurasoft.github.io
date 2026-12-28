@@ -63,3 +63,4 @@ You can also use environment variables, such as `%WinDir%`.
 
 - [**External Tool Properties** dialog box](../../dlg/tools/properties/index)
 - [To Jump to a Line in Another File](../edit/edit_tagjump)
+- [To Search the Web for a Word](../search/search_web)

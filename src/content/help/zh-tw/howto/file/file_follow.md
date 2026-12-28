@@ -36,3 +36,4 @@ EmEditor 會以[快速檢視模式](file_fast_view)開啟檔案，並立即顯�
 
 - [只顯示所需的行（篩選）](../search/search_filter)
 - [醒目提示指定的單字](../customize/usage_hilite)
+- [閱讀記錄檔](file_log)

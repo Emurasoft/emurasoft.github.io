@@ -46,3 +46,5 @@
 - [同時尋找或取代多個單字](search_batch)
 - [將所有符合項目複製到新文件](search_extract)
 - [尋找拼法不同的文字](search_fuzzy)
+- [尋找某個範圍內的數字或日期](search_number)
+- [在網路上搜尋單字](search_web)

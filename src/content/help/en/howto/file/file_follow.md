@@ -36,3 +36,4 @@ EmEditor opens the file in [Fast View mode](file_fast_view), and shows the last 
 
 - [To Show Only the Lines You Need (Filter)](../search/search_filter)
 - [To Highlight Specified Words](../customize/usage_hilite)
+- [To Read a Log File](file_log)

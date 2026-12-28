@@ -30,3 +30,4 @@
 - [줄 번호나 눈금자를 표시하려면](../customize/usage_ruler)
 - [들여쓰기를 변경하려면](../edit/edit_tab)
 - [색을 변경하려면](view_color)
+- [고정 너비 파일로 작업하려면](../edit/edit_fixed_width)

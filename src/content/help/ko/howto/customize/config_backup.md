@@ -36,3 +36,4 @@ Mac의 경우 [Mac에서 설정을 옮기고 동기화하려면](../mac/mac_sett
 - [새 구성을 만들려면](config_new)
 - [EmEditor가 예상대로 작동하지 않으면](../troubleshoot/index)
 - [휴대용 버전을 사용하려면](../portable/index)
+- [라이선스를 다른 컴퓨터로 옮기려면](../license_move/index)

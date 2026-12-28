@@ -20,3 +20,4 @@
 ## 另请参阅
 
 - [录制或运行宏](../macro/macro_record)
+- [查看更改过的行](../view/view_changes)

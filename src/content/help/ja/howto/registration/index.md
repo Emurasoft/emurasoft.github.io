@@ -68,3 +68,5 @@ emeditor /register /regname "Your Name" /regemail "example@example.com" /regkey 
 - [ポータブル版を使用するには](../portable/index)
 - [サブスクリプションを購入してサインインするには](../stripe_sign_in/index)
 - [EmEditor を更新またはアンインストールするには](../update/index)
+- [ライセンスを別のコンピューターに移すには](../license_move/index)
+- [EmEditor Free を使用するには](../free/index)

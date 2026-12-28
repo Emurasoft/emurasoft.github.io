@@ -36,6 +36,9 @@ EmEditor가 보고서를 보낼지 물으면 보내 주십시오. 원인을 찾�
 | 화면에 보이는 텍스트가 검색되지 않음 | [보이지 않는 문자를 찾으려면](../search/search_invisible) |
 | 메뉴나 도구 모음이 없음 | [도구 모음을 사용자 지정하려면](../view/view_toolbar) |
 | EmEditor가 인터넷에 연결할 수 없음 | [프록시 서버를 사용하려면](../customize/usage_proxy) |
+| 이모지가 컬러로 표시되지 않거나 글자가 선명하지 않음 | [이모지를 컬러로 표시하고 텍스트를 선명하게 하려면](../view/view_rendering) |
+| 파일 탐색기에 **EmEditor로 편집하기**가 없음 | [파일 탐색기나 작업 표시줄에서 EmEditor를 열려면](../customize/usage_explorer) |
+| 이 도움말에 있는 기능이 없음 | [EmEditor Free를 사용하려면](../free/index) |
 
 ## 도움을 요청하려면
 

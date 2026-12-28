@@ -20,3 +20,4 @@
 ## 참조
 
 - [매크로를 기록하거나 실행하려면](../macro/macro_record)
+- [변경한 줄을 확인하려면](../view/view_changes)

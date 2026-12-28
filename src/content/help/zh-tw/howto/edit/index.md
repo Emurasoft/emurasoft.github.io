@@ -58,6 +58,8 @@ edit_csv_columns
 edit_fill
 edit_csv_join
 edit_csv_pivot
+edit_excel
+edit_fixed_width
 ```
 
 ## 原始程式碼、HTML 和 Markdown
