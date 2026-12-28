@@ -38,3 +38,8 @@ Claude Code の[対話モード](https://code.claude.com/docs/ja/interactive-mod
   }
 }
 ```
+
+## 関連項目
+
+- [EmEditor を Git のエディターとして使用するには](file_git_editor)
+- [EmEditor MCP サーバー](../mcp/index)

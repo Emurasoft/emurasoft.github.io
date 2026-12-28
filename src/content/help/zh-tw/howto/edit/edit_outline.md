@@ -26,3 +26,4 @@ EmEditor 會根據大括弧、行首的空格或您指定的字串來劃分各�
 - [只編輯文件的一部分](edit_narrowing)
 - [使用書籤](edit_bookmark)
 - [尋找對應的括弧和標籤](edit_bracket)
+- [移至原始碼中的函式](../search/search_symbols)

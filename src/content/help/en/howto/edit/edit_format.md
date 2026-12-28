@@ -30,3 +30,4 @@ You can format JSON, HTML, CSS, and JavaScript. For other languages, it depends 
 - [**Format Document** command](../../cmd/convert/format_document)
 - [To Change the Indentation](edit_tab)
 - [To Find Matching Brackets and Tags](edit_bracket)
+- [To Find Errors in CSV, JSON, and Other Files](edit_syntax_check)

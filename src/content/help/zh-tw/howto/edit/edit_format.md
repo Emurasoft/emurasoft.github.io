@@ -30,3 +30,4 @@ EmEditor 可以在原始碼中加入換行字元和縮排，讓原始碼更容�
 - [**格式化文件** 命令](../../cmd/convert/format_document)
 - [變更縮排](edit_tab)
 - [尋找對應的括弧和標籤](edit_bracket)
+- [尋找 CSV、JSON 和其他檔案中的錯誤](edit_syntax_check)

@@ -9,3 +9,8 @@ You can delete the lists of recent files, search strings, and other items. {{pro
 To delete the history each time you close EmEditor, click **Clear history on exit** instead.
 
 To keep the files of some folders out of the history, add the folders to the list on the same page.
+
+## See Also
+
+- [To Reopen a File That You Closed](../file/file_reopen)
+- [To Open an Existing File](../file/file_open)

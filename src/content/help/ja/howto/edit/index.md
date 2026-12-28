@@ -1,46 +1,74 @@
 # 編集
 
+## 基本操作
+
 ```{toctree}
 :maxdepth: 1
-edit_ai_prompt
-edit_ai_writing
-edit_all
-edit_bookmark
-edit_bracket
-edit_clipboard
-edit_comment
-edit_compare
-edit_cr
-edit_csv
-edit_csv_columns
-edit_csv_join
-edit_csv_pivot
 edit_cursor
-edit_duplicates
-edit_encode
-edit_format
-edit_html
-edit_insert
-edit_kanji
-edit_lines
-edit_markdown
-edit_marker
-edit_multiple
-edit_narrowing
-edit_numbering
-edit_outline
-edit_paste_quote
-edit_readonly
 edit_select
-edit_snippet
-edit_sort
-edit_spaces
-edit_special_char
-edit_spell
-edit_tab
-edit_tagjump
+edit_all
+edit_multiple
 edit_undo
+edit_clipboard
+edit_paste_quote
+edit_lines
+edit_readonly
+edit_narrowing
+edit_outline
+edit_bookmark
+edit_marker
+edit_compare
+```
+
+## テキストの挿入
+
+```{toctree}
+:maxdepth: 1
+edit_insert
+edit_snippet
+edit_numbering
+edit_special_char
+special_char_sample
+edit_kanji
+edit_ai_writing
+edit_ai_prompt
+```
+
+## テキストの変更
+
+```{toctree}
+:maxdepth: 1
 edit_upper
 edit_width
-special_char_sample
+edit_spaces
+edit_cr
+edit_tab
+edit_sort
+edit_duplicates
+edit_encode
+edit_spell
+```
+
+## CSV ファイル
+
+```{toctree}
+:maxdepth: 1
+edit_csv
+edit_csv_columns
+edit_fill
+edit_csv_join
+edit_csv_pivot
+```
+
+## ソース コード、HTML、Markdown
+
+```{toctree}
+:maxdepth: 1
+edit_comment
+edit_bracket
+edit_format
+edit_syntax_check
+edit_tagjump
+edit_html
+edit_markdown
 ```

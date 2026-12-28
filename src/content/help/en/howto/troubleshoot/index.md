@@ -14,6 +14,8 @@ A plug-in or another program can be the cause.
 2. If this helps, select the check boxes one by one to find the plug-in.
 3. Close programs that work inside other programs, such as programs for the clipboard or for translation, and try again.
 
+If only very large files are slow, see [To Open and Edit Very Large Files in Fast View Mode](../file/file_fast_view).
+
 If EmEditor asks you to send a report, please send it. It helps us find the cause.
 
 ## If the Settings Are Not What You Expect
@@ -29,6 +31,8 @@ If EmEditor asks you to send a report, please send it. It helps us find the caus
 | The characters are not correct | [To Change the Encoding of a File](../file/file_encoding) |
 | You cannot type in the document | [To Prevent Changes to a Document](../edit/edit_readonly) |
 | You cannot save the file | [To Save a File in a Protected Folder](../file/file_protected) |
+| You closed a file by mistake | [To Reopen a File That You Closed](../file/file_reopen) |
+| The file is not a text file | [To View or Edit a Binary File](../file/file_binary) |
 | A search does not find text that you can see | [To Find Invisible Characters](../search/search_invisible) |
 | A menu or a toolbar is missing | [To Customize the Toolbar](../view/view_toolbar) |
 | EmEditor cannot connect to the internet | [To Use a Proxy Server](../customize/usage_proxy) |
@@ -40,3 +44,8 @@ If EmEditor asks you to send a report, please send it. It helps us find the caus
 3. Write the version, what you did, and what happened. A screenshot also helps.
 
 Before you send a file, remove personal data from it.
+
+## See Also
+
+- [To Update or Uninstall EmEditor](../update/index)
+- [Installation and Registration Guide](../registration/index)

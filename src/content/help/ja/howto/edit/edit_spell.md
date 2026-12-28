@@ -32,7 +32,7 @@ Windows 版の EmEditor には米国英語の辞書が含まれており、ほ�
 
 EmEditor for Mac では、macOS のスペル チェック機能とその辞書が使用されます。
 
-## 参照
+## 関連項目
 
 - [\[スペル チェック\] ページ](../../dlg/properties/spell/index)
 - [\[編集\] コマンド](../../cmd/edit/index)

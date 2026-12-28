@@ -10,7 +10,7 @@
 | `.appinstaller` 파일로 설치 | Windows가 EmEditor를 자동으로 업데이트합니다. |
 | `.msix` 파일로 설치 | [다운로드 페이지](https://www.emeditor.com/download/)에서 새 버전을 설치합니다. |
 | `.msi` 설치 프로그램으로 설치 | **도움말** 메뉴에서 [**업데이트 확인**](../../cmd/help/check_updates)을 선택합니다. 이 명령은 2027년 3월 31일(UTC)까지 사용할 수 있습니다. 이 날짜 이후에는 [다운로드 페이지](https://www.emeditor.com/download/)에서 새 버전을 다운로드합니다. |
-| 휴대용 버전 | [다운로드 페이지](https://www.emeditor.com/download/)에서 새 버전을 다운로드합니다. |
+| 휴대용 버전 | [휴대용 버전을 사용하려면](../portable/index)을 참조하십시오. |
 
 업데이트한 후에도 설정은 그대로 유지됩니다.
 

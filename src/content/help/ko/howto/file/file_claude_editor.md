@@ -38,3 +38,8 @@ Claude Code의 [대화형 모드](https://code.claude.com/docs/en/interactive-mo
   }
 }
 ```
+
+## 참조
+
+- [EmEditor를 Git 편집기로 사용하려면](file_git_editor)
+- [EmEditor MCP 서버](../mcp/index)

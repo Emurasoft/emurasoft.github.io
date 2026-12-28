@@ -30,3 +30,4 @@ EmEditor では、文書がそれぞれタブに表示されます。1 つのウ
 - [別の文書に切り替えるには](window_other)
 - [整列して表示するには](window_cascade)
 - [開いているファイルを保存して次回も開くには (ワークスペース)](../file/file_workspace)
+- [マウスの動作を変更するには](../customize/usage_mouse)

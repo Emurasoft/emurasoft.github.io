@@ -132,3 +132,7 @@ These buttons are available when you [customize the toolbar](view_toolbar). Some
 | ![](../../images/bullets.webp)[Bullets](../../cmd/edit/markdown_bullets) | Inserts an unordered list. |
 | ![](../../images/markdown_view.webp)[Markdown Design View](../../cmd/edit/markdown_view) | Displays the Markdown design view. |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML Preview](../../cmd/edit/markdown_preview) | Displays the Markdown preview of the current document. |
+
+## See Also
+
+- [To Customize the Toolbar](view_toolbar)

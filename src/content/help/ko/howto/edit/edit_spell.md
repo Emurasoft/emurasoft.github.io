@@ -32,7 +32,7 @@ Windows용 EmEditor에는 미국 영어 사전이 포함되어 있으며, 다른
 
 EmEditor for Mac은 macOS의 맞춤법 검사기와 사전을 사용합니다.
 
-## 참고 항목
+## 참조
 
 - [**맞춤법** 페이지](../../dlg/properties/spell/index)
 - [**편집** 명령](../../cmd/edit/index)

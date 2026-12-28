@@ -99,3 +99,5 @@ These commands on the **CSV** \> **Advanced** submenu repair the whole file at o
 - [To Join Two CSV Files](edit_csv_join)
 - [To Make a Pivot Table](edit_csv_pivot)
 - [To Split, Combine, or Rearrange CSV Columns](edit_csv_columns)
+- [To Fill CSV Cells Automatically](edit_fill)
+- [To Find Errors in CSV, JSON, and Other Files](edit_syntax_check)

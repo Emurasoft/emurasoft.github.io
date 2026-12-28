@@ -12,3 +12,8 @@ click **Up** or **Down**.
 
 - To restore the default buttons, click **Reset**.
 - To show or hide a toolbar, select **Toolbars** on the **View** menu, and then select the toolbar.
+
+## See Also
+
+- [To Customize Menus](view_menu)
+- [Buttons on the Toolbar](view_toolbarlist)

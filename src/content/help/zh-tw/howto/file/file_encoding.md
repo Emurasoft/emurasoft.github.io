@@ -39,3 +39,4 @@
 - [支援的檔案類型](file_types)
 - [定義編碼](../customize/usage_code_page)
 - [尋找隱形字元](../search/search_invisible)
+- [檢視或編輯二進位檔案](file_binary)

@@ -44,3 +44,4 @@ The columns appear in a new document. The original document does not change.
 - [To Join Two CSV Files](edit_csv_join)
 - [To Make a Pivot Table](edit_csv_pivot)
 - [To Sort Lines or CSV Rows](edit_sort)
+- [To Fill CSV Cells Automatically](edit_fill)

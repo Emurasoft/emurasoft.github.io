@@ -132,3 +132,7 @@
 | ![](../../images/bullets.webp)[글머리 기호](../../cmd/edit/markdown_bullets) | 글머리 기호 목록을 삽입합니다. |
 | ![](../../images/markdown_view.webp)[Markdown 디자인 보기](../../cmd/edit/markdown_view) | Markdown 디자인 보기를 표시합니다. |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML 미리 보기](../../cmd/edit/markdown_preview) | 현재 문서의 Markdown 미리 보기를 표시합니다. |
+
+## 참조
+
+- [도구 모음을 사용자 지정하려면](view_toolbar)

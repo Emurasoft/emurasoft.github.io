@@ -7,6 +7,7 @@ EmEditor 有多种安装和注册方法。请选择适合你的环境的方法�
 | Microsoft Store | 按用户 | 自动 | 希望快速开始使用的用户 |
 | 按用户安装 | 按用户 | 自动 | 高级用户 |
 | 按计算机安装 | 按计算机 | 手动 | IT 管理员 |
+| [便携版](../portable/index) | 无 | 手动 | 从 U 盘使用 |
 
 ## Microsoft Store（按用户）
 
@@ -61,3 +62,9 @@ emeditor /register /regname "Your Name" /regemail "example@example.com" /regkey 
 - 用户启动 EmEditor 时，它会从整台计算机的注册表项中读取注册数据，因此无需按用户注册。
 - 按计算机安装的 EmEditor 不会自动更新。要更新，请使用新的 `.msix` 安装程序重复步骤 2。
 - 要取消注册授权，请使用 `emeditor /unregister`。
+
+## 另请参阅
+
+- [使用便携版](../portable/index)
+- [购买订阅并登录](../stripe_sign_in/index)
+- [更新或卸载 EmEditor](../update/index)

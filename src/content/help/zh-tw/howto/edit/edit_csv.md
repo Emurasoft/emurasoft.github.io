@@ -91,7 +91,7 @@ CSV 模式需要 EmEditor Professional。
 - CSV 模式和上述大多數命令也適用於快速檢視模式中的巨型檔案。有關無法使用的命令，請參閱[限制](../file/file_fast_view#fast-view-limitations)。
 - 若要變更儲存格選取模式的行為，請使用 **自訂** 對話方塊的 [**CSV 選項** 頁面](../../dlg/customize/csv_options/index)。
 
-## 請同樣參考
+## 另請參閱
 
 - [**CSV** 命令](../../cmd/csv/index)
 - [只顯示所需的行（篩選）](../search/search_filter)
@@ -99,3 +99,5 @@ CSV 模式需要 EmEditor Professional。
 - [合併兩個 CSV 檔案](edit_csv_join)
 - [建立樞紐分析表](edit_csv_pivot)
 - [分割、合併或重新排列 CSV 欄](edit_csv_columns)
+- [自動填滿 CSV 儲存格](edit_fill)
+- [尋找 CSV、JSON 和其他檔案中的錯誤](edit_syntax_check)

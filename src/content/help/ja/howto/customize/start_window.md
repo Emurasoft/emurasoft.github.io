@@ -34,3 +34,4 @@
 
 - [\[スタート ウィンドウのカスタマイズ\] ダイアログ ボックス](../../dlg/customize_start/index)
 - [すべて閉じるには](../file/file_exitall)
+- [トレイ アイコンを使用するには](usage_tray)

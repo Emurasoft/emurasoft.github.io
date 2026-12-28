@@ -9,7 +9,7 @@ To create a new project using the **Projects** plug-in:
 3. Right-click on **Untitled Project**, and select **Add Existing Files**.
 4. Select all files you want to include in the project.
 
-### The Projects Plug-in Commands
+## The Projects Plug-in Commands
 
 Right clicking on the Projects bar shows the following options:
 
@@ -52,7 +52,7 @@ Right clicking on the Projects bar shows the following options:
 | **Plug-in Properties** | displays the plug-in properties. |
 | **List of Tools** | runs a specified tool. |
 
-### The Projects plug-in toolbar
+## The Projects plug-in toolbar
 
 |     |     |
 | --- | --- |
@@ -67,18 +67,18 @@ Right clicking on the Projects bar shows the following options:
 | **![Solution Templates](../../images/solutiontemplates.webp) Solution Templates** | displays the **Solution Template** dialog box. |
 | **![Plug-in Properties](../../images/pluginproperties.webp) Plug-in Properties** | displays the plug-in Properties. |
 
-### Solution Templates
+## Solution Templates
 
 Every solution you create, open or save in the Projects plug-in belongs to a solution template. Each solution template specifies the associated file extension's characteristics, including solution formats, macros, tools, and keyboard shortcuts.
 When you open a solution file, a solution template associated with the file extension is selected and behaves per the characteristics defined for the template.
 
-### Solution Templates dialog box
+## Solution Templates dialog box
 
 This dialog box appears when you click the ![Solution Templates button](../../images/solutiontemplates.webp) button. Available solution templates are displayed in the list. Click the Properties button to display the properties of the selected solution template.
 
-### Solution Template Properties
+## Solution Template Properties
 
-**General page**
+### General page
 
 |     |     |
 | --- | --- |
@@ -89,7 +89,7 @@ This dialog box appears when you click the ![Solution Templates button](../../im
 | **Files to exclude** | specifies file types that are excluded when you drag and drop files to a project tree. For example, you would specify "\*.com;\*.exe" if you would like to exclude both .com and .exe files. |
 | **Folder to exclude** | specifies folder names that are excluded when you drag and drop files to a project tree. For example, you would specify "\*folder1;folder2" if you would like to exclude both "folder1" and "folder2" folders. |
 
-**Configurations page**
+### Configurations page
 
 |     |     |
 | --- | --- |
@@ -100,14 +100,14 @@ This dialog box appears when you click the ![Solution Templates button](../../im
 | **Delete** | deletes a selected macro. |
 | **Rename** | renames a selected macro. |
 
-**Symbols page**
+### Symbols page
 
 |     |     |
 | --- | --- |
 | **Refresh all symbol lists automatically** | specifies whether to update the symbol list when a new file is added. |
 | **Additional parameters for ctags (advanced option)** | specifies additional parameters to Ctags. This is an advanced option, and setting wrong parameters may prevent the symbol list from working properly. |
 
-**Tools page**
+### Tools page
 
 |     |     |
 | --- | --- |
@@ -119,7 +119,7 @@ This dialog box appears when you click the ![Solution Templates button](../../im
 | **Down** | moves the selected tool down on the list. |
 | **Properties** | shows or edits the selected tool properties. |
 
-**Keyboard page**
+### Keyboard page
 
 |     |     |
 | --- | --- |
@@ -129,7 +129,7 @@ This dialog box appears when you click the ![Solution Templates button](../../im
 | **Assign** | assigns the shortcut key to the currently selected command. |
 | **Delete** | deletes the selected key. |
 
-### Creating Configurations and Macros for Solutions
+## Creating Configurations and Macros for Solutions
 
 Under Configurations properties in the Properties for Current Solution Template dialog box, you can create new and edit configurations and macros. To create a new configuration:
 
@@ -141,7 +141,7 @@ Under Configurations properties in the Properties for Current Solution Template 
 6. Under the Release configuration, for the macro named OPTIONS, specify its value as /O1.
 7. Now you have specified configurations, and macros for each configuration.
 
-### Creating Tools for Solutions
+## Creating Tools for Solutions
 
 Under Tools properties, in the Properties for Current Solution Template dialog box, you can create new tools. Tools Properties allows you to specify the Title, Command, Arguments, Initial folder, Icon Path, and Current Icon, among other
 options. The Tools Properties provides some predefined Arguments, such as File Path and Current Line. To create a new tool:
@@ -156,7 +156,7 @@ options. The Tools Properties provides some predefined Arguments, such as File P
 8. Check **Use Output Bar**, and specify the desired Output Encoding.
 9. When finished, click OK.
 
-### Predefined Arguments
+## Predefined Arguments
 
 |     |     |
 | --- | --- |
@@ -180,7 +180,7 @@ options. The Tools Properties provides some predefined Arguments, such as File P
 | **$(SourceSafe)** | full path and name of Visual SourceSafe executable (ss.exe). |
 | **$(SccProjectName)** | the project name for SourceSafe. |
 
-### Sub Arguments
+## Sub Arguments
 
 |     |     |
 | --- | --- |
@@ -188,7 +188,7 @@ options. The Tools Properties provides some predefined Arguments, such as File P
 | **d** | folder. |
 | **x** | file extension. |
 
-### Examples
+## Examples
 
 |     |     |
 | --- | --- |
@@ -200,3 +200,8 @@ options. The Tools Properties provides some predefined Arguments, such as File P
 
 - Press the **F6** key or **ESC** key to set the keyboard focus back to the editor.
 - You may save **Untitled Project** by right-clicking on **Untitled Project**, and selecting **Save Project As**.
+
+## See Also
+
+- [To Use Explorer Plug-in](plugin_explorer)
+- [To Save and Reopen Your Open Files (Workspaces)](../file/file_workspace)

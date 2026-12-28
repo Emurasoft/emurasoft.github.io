@@ -7,3 +7,9 @@
 The menus, the dialog boxes, and the help use this language. To use the language of Windows again, select **Use system language**.
 
 To check the spelling in another language, see [To Check Spelling](../edit/edit_spell).
+
+For a Mac, see [EmEditor for Mac](../mac/index).
+
+## See Also
+
+- [To Check Spelling](../edit/edit_spell)

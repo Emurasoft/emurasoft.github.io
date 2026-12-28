@@ -99,3 +99,5 @@ CSV 模式需要 EmEditor Professional。
 - [合并两个 CSV 文件](edit_csv_join)
 - [创建数据透视表](edit_csv_pivot)
 - [拆分、合并或重新排列 CSV 列](edit_csv_columns)
+- [自动填充 CSV 单元格](edit_fill)
+- [查找 CSV、JSON 和其他文件中的错误](edit_syntax_check)

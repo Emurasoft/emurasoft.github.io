@@ -26,3 +26,4 @@ EmEditor는 중괄호, 줄의 시작 부분에 있는 공백 또는 지정한 �
 - [문서의 일부만 편집하려면](edit_narrowing)
 - [책갈피를 사용하려면](edit_bookmark)
 - [짝이 맞는 괄호와 태그를 찾으려면](edit_bracket)
+- [소스 코드에서 함수로 이동하려면](../search/search_symbols)

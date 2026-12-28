@@ -7,6 +7,7 @@ EmEditor can be installed and registered in several ways. Choose the method that
 | Microsoft Store | Per user | Automatic | Quick set up |
 | Per-user installation | Per user | Automatic | Power users |
 | Per-machine installation | Per machine | Manual | IT admins |
+| [Portable version](../portable/index) | None | Manual | Use from a USB drive |
 
 ## Microsoft Store (per-user)
 
@@ -61,3 +62,9 @@ Notes
 - When the user launches EmEditor, it reads the registration data from the machine-wide registry entries, so no per-user registration is required.
 - Per-machine installations do not update automatically. To update, repeat step 2 with the newer `.msix` installer.
 - To unregister the license, use `emeditor /unregister`.
+
+## See Also
+
+- [To Use the Portable Version](../portable/index)
+- [To Buy a Subscription and Sign In](../stripe_sign_in/index)
+- [To Update or Uninstall EmEditor](../update/index)

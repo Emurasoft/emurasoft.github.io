@@ -38,3 +38,8 @@
   }
 }
 ```
+
+## 另请参阅
+
+- [将 EmEditor 用作 Git 的编辑器](file_git_editor)
+- [EmEditor MCP 服务器](../mcp/index)

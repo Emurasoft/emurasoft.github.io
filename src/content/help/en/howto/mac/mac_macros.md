@@ -28,7 +28,7 @@ Any other `ActiveXObject` | Not supported; the macro stops with an error
 
 When a macro uses something that is not available, the macro stops with the message that it "is not supported on the Mac".
 
-## Other differences
+## Other Differences
 
 - **Paths.** A backslash in a path is read as a slash, and `~` is your home folder. There are no drive letters or UNC paths.
 - **Files and folders.** A macro can read and write only the files and folders that EmEditor may use. See [Files, Folders, and Permissions on a Mac](mac_files_permissions).
@@ -41,7 +41,7 @@ When a macro uses something that is not available, the macro stops with the mess
 - **`shell.FindWindow`, `shell.ForegroundWindow`.** Only the windows of EmEditor are found.
 - **`shell.GetKeyState`.** The Alt key is ⌥ (Option), and the Windows key is ⌘ (Command).
 
-## To write a macro for both platforms
+## To Write a Macro for Both Platforms
 
 The environment variable `OS` is `Windows_NT` on Windows and is not set on a Mac:
 
@@ -54,7 +54,7 @@ if (isWindows) {
 }
 ```
 
-## To record and run macros
+## To Record and Run Macros
 
 The **Macros** menu works as on Windows: **Start/Stop Recording** (⌃⇧R), **Run** (⌃⇧P), **Save As**, **Select**, **Edit**, **Customize**, and **My Macros**.
 

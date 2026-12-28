@@ -37,3 +37,5 @@ EmEditor 会在每个错误下方显示红色波浪线。要在列表中查看�
 - [将行转换为注释](../edit/edit_comment)
 - [高亮指定的单词](usage_hilite)
 - [格式化 JSON 和其他源代码](../edit/edit_format)
+- [转到源代码中的函数](../search/search_symbols)
+- [查找 CSV、JSON 和其他文件中的错误](../edit/edit_syntax_check)

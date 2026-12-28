@@ -121,3 +121,7 @@
 | ![](../../images/bullets.webp)[項目符號](../../cmd/edit/markdown_bullets) | 插入項目符號清單。 |
 | ![](../../images/markdown_view.webp)[Markdown 設計檢視](../../cmd/edit/markdown_view) | 顯示 Markdown 設計檢視。 |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML 預覽](../../cmd/edit/markdown_preview) | 顯示目前的文件的 Markdown 預覽。 |
+
+## 另請參閱
+
+- [自訂工具列](view_toolbar)

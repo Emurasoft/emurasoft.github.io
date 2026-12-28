@@ -18,3 +18,8 @@ To change a setting, double-click it on the status bar. For example, double-clic
 2. Select the items to show, such as **Newline character** or **Number of words in the selection**, and click **OK**.
 
 To show or hide the status bar, select [**Status Bar**](../../cmd/view/view_status_bar) on the **View** menu.
+
+## See Also
+
+- [To Use Full Screen or Focus Mode](../window/window_fullscreen)
+- [To Customize the Toolbar](view_toolbar)

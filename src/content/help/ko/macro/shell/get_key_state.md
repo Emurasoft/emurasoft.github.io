@@ -18,7 +18,7 @@ nStatus = shell.GetKeyState( nVirtKey )
 
 `nVirtKey`
 
-가상 키입니다. 원하는 가상 키가 문자 또는 숫자(A~Z, a~z 또는 0~9)이면 nVirtKey를 해당 문자의 ASCII 값으로 설정해야 합니다. 다른 키의 경우 [가상 키 코드](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes)여야 합니다.
+가상 키입니다. 원하는 가상 키가 문자 또는 숫자(A-Z, a-z 또는 0-9)이면 nVirtKey를 해당 문자의 ASCII 값으로 설정해야 합니다. 다른 키의 경우 [가상 키 코드](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes)여야 합니다.
 
 ## 예시
 

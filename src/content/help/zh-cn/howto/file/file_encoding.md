@@ -39,3 +39,4 @@
 - [支持的文件类型](file_types)
 - [定义编码](../customize/usage_code_page)
 - [查找不可见字符](../search/search_invisible)
+- [查看或编辑二进制文件](file_binary)

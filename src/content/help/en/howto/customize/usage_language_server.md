@@ -37,3 +37,5 @@ The [Word Complete plug-in](../plugin/plugin_wordcomplete) suggests the words of
 - [To Comment Out Lines](../edit/edit_comment)
 - [To Highlight Specified Words](usage_hilite)
 - [To Format JSON and Other Source Code](../edit/edit_format)
+- [To Go to a Function in Source Code](../search/search_symbols)
+- [To Find Errors in CSV, JSON, and Other Files](../edit/edit_syntax_check)

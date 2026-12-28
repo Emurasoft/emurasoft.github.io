@@ -7,6 +7,7 @@ EmEditor는 여러 가지 방법으로 설치하고 등록할 수 있습니다. 
 | Microsoft Store | 사용자별 | 자동 | 빠른 설정 |
 | 사용자별 설치 | 사용자별 | 자동 | 고급 사용자 |
 | 컴퓨터별 설치 | 컴퓨터별 | 수동 | IT 관리자 |
+| [휴대용 버전](../portable/index) | 없음 | 수동 | USB 드라이브에서 사용 |
 
 ## Microsoft Store (사용자별)
 
@@ -61,3 +62,9 @@ emeditor /register /regname "Your Name" /regemail "example@example.com" /regkey 
 - 사용자가 EmEditor를 시작하면 컴퓨터 전체 레지스트리 항목에서 등록 데이터를 읽으므로 사용자별 등록이 필요하지 않습니다.
 - 컴퓨터별 설치는 자동으로 업데이트되지 않습니다. 업데이트하려면 새 `.msix` 설치 프로그램으로 2단계를 반복합니다.
 - 라이선스 등록을 해제하려면 `emeditor /unregister`를 사용합니다.
+
+## 참조
+
+- [휴대용 버전을 사용하려면](../portable/index)
+- [구독을 구입하고 로그인하려면](../stripe_sign_in/index)
+- [EmEditor를 업데이트하거나 제거하려면](../update/index)

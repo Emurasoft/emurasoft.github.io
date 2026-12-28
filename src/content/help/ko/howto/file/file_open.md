@@ -28,3 +28,4 @@
 - [명령 줄 옵션 사용](file_commandline)
 - [자주 사용하는 파일과 폴더를 열려면](file_favorite)
 - [파일의 경로를 복사하거나 폴더를 열려면](file_path)
+- [닫은 파일을 다시 열려면](file_reopen)

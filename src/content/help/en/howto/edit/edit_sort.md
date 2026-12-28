@@ -6,7 +6,7 @@ Sorting requires EmEditor Professional.
 
 ![The Sort menu open over a CSV file](../../images/howto_sort.webp)
 
-## To sort the lines of a document
+## To Sort the Lines of a Document
 
 On the [**Sort** menu](../../cmd/sort/index), select a command. EmEditor sorts the whole document. If you select two or more lines first, it sorts only those lines.
 
@@ -22,9 +22,9 @@ On the [**Sort** menu](../../cmd/sort/index), select a command. EmEditor sorts t
 | The opposite of the current order | [**Sort Reverse**](../../cmd/sort/sort_reverse) |
 | Random order | [**Sort Randomly**](../../cmd/sort/sort_random) |
 
-To restore the previous order, press **Ctrl+Z** (**⌘Z** on the Mac).
+To restore the previous order, press **Ctrl+Z** (**⌘Z** on a Mac).
 
-## To sort a CSV file by a column
+## To Sort a CSV File by a Column
 
 1. Open the file in a [CSV mode](../edit/edit_csv).
 2. If the first row contains the column names, select **Headings (Freeze Panes)** \> [**Column Heading 1**](../../cmd/csv/heading_1) on the **CSV** menu, so that this row stays at the top.
@@ -33,7 +33,7 @@ To restore the previous order, press **Ctrl+Z** (**⌘Z** on the Mac).
 
 Each row stays whole, even if a cell contains commas or newlines.
 
-## To sort by two or more columns
+## To Sort by Two or More Columns
 
 1. On the **Sort** menu, select [**Advanced Sort**](../../cmd/sort/sort_multi).
 2. Click **Add**, and select a column and how to sort it. Repeat this for each column, the most important one first.
@@ -41,7 +41,7 @@ Each row stays whole, even if a cell contains commas or newlines.
 
 For example, sort by date first, and then by name for the rows with the same date. For all the options, see the [**Advanced Sort** dialog box](../../dlg/sort_multi/index).
 
-## If the order is not what you expect
+## If the Order Is Not What You Expect
 
 Select **Sort Options** on the **Sort** menu to open the [**Sort** page](../../dlg/customize/sort/index) of the **Customize** dialog box.
 

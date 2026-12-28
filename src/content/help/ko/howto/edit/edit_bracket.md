@@ -29,3 +29,4 @@ HTML 또는 XML에서는 커서를 태그로 이동하고 **검색** 메뉴에�
 - [텍스트를 축소하고 확장하려면](edit_outline)
 - [JSON 및 기타 소스 코드의 서식을 지정하려면](edit_format)
 - [가이드 선을 표시하려면](../view/view_guides)
+- [소스 코드에서 함수로 이동하려면](../search/search_symbols)

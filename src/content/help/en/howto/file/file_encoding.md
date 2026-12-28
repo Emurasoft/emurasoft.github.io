@@ -39,3 +39,4 @@ If the new encoding does not have some of the characters, EmEditor warns you, be
 - [Supported File Types](file_types)
 - [To Define Encodings](../customize/usage_code_page)
 - [To Find Invisible Characters](../search/search_invisible)
+- [To View or Edit a Binary File](file_binary)

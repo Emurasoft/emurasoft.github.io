@@ -15,3 +15,4 @@ Windows에서는 **Shift** 키를 누른 채 창의 닫기 버튼을 클릭해�
 
 - [모두 저장하고 닫으려면](file_saveallexit)
 - [열린 파일을 저장하고 다시 열려면(작업 영역)](file_workspace)
+- [닫은 파일을 다시 열려면](file_reopen)

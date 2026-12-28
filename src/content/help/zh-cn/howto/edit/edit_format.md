@@ -30,3 +30,4 @@ EmEditor 可以在源代码中添加换行符和缩进，使其易于阅读。�
 - [**格式化文档** 命令](../../cmd/convert/format_document)
 - [更改缩进](edit_tab)
 - [查找配对的括号和标签](edit_bracket)
+- [查找 CSV、JSON 和其他文件中的错误](edit_syntax_check)

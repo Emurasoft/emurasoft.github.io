@@ -65,3 +65,8 @@ If a file that is in the current repo is opened in the editor, the **View Histor
 ## Tips
 
 - Press the **F6** key or **ESC** key to set the keyboard focus back to the editor.
+
+## See Also
+
+- [To Compare Two Documents](../edit/edit_compare)
+- [To Use EmEditor as the Editor for Git](../file/file_git_editor)

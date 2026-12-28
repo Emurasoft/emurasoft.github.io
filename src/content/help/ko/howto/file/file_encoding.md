@@ -39,3 +39,4 @@ EmEditor가 파일을 잘못된 인코딩으로 연 것입니다. 올바른 인�
 - [지원되는 파일 형식](file_types)
 - [인코딩을 정의하려면](../customize/usage_code_page)
 - [보이지 않는 문자를 찾으려면](../search/search_invisible)
+- [이진 파일을 보거나 편집하려면](file_binary)

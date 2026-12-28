@@ -1,4 +1,4 @@
-# To Close All
+# To Close All Documents
 
 On the **File** menu, select [**Close All**](../../cmd/file/exit_all), or press **Alt+Shift+X** (**⌥⌘W** on a Mac). If a document has changes, EmEditor asks whether to save them.
 
@@ -13,5 +13,6 @@ On Windows, you can also hold down **Shift** and click the close button of the w
 
 ## See Also
 
-- [To Save and Close All](file_saveallexit)
+- [To Save and Close All Documents](file_saveallexit)
 - [To Save and Reopen Your Open Files (Workspaces)](file_workspace)
+- [To Reopen a File That You Closed](file_reopen)

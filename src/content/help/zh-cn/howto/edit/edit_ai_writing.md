@@ -45,3 +45,4 @@ AI 辅助写作需要 EmEditor Professional，以及 AI 供应商的 API 密钥�
 - [**AI 辅助写作** 命令](../../cmd/ai/ai_assisted_writing)
 - [**与 AI 聊天** 插件](../plugin/plugin_chat_with_ai)
 - [创建 AI 提示](edit_ai_prompt)
+- [设置 AI 功能](../ai/ai_setup)

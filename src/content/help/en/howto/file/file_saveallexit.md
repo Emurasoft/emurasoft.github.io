@@ -1,4 +1,4 @@
-# To Save and Close All
+# To Save and Close All Documents
 
 On the **File** menu, select [**Save and Close All**](../../cmd/file/save_exit_all), or press **Ctrl+Shift+E** (**⌃⌥⌘W** on a Mac).
 
@@ -8,5 +8,5 @@ To save and close only the current document, select [**Save and Close**](../../c
 
 ## See Also
 
-- [To Close All](file_exitall)
+- [To Close All Documents](file_exitall)
 - [To Save and Reopen Your Open Files (Workspaces)](file_workspace)

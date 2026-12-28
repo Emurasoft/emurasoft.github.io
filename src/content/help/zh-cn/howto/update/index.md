@@ -10,7 +10,7 @@
 | 使用 `.appinstaller` 文件安装 | Windows 会自动更新 EmEditor。 |
 | 使用 `.msix` 文件安装 | 从[下载页面](https://zh-cn.emeditor.com/download/)安装新版本。 |
 | 使用 `.msi` 安装程序安装 | 在 **帮助** 菜单上选择 [**检查更新**](../../cmd/help/check_updates)。此功能可使用到 2027 年 3 月 31 日 (UTC)。在此日期之后，请从[下载页面](https://zh-cn.emeditor.com/download/)下载新版本。 |
-| 便携版 | 从[下载页面](https://zh-cn.emeditor.com/download/)下载新版本。 |
+| 便携版 | 请参阅[使用便携版](../portable/index)。 |
 
 更新后，你的设置保持不变。
 

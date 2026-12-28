@@ -35,3 +35,4 @@
 - [**导入和导出** 向导](../../dlg/import_export/index)
 - [创建新配置](config_new)
 - [如果 EmEditor 无法正常工作](../troubleshoot/index)
+- [使用便携版](../portable/index)

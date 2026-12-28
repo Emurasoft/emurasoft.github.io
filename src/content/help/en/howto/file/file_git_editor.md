@@ -23,6 +23,6 @@ git config --global core.editor "'C:/Program Files/EmEditor/EmEditor.exe' -sp"
 
 ## See Also
 
-- [Using EmEditor as the editor for Claude Code](file_claude_editor)
+- [To Use EmEditor as the Editor for Claude Code](file_claude_editor)
 - [To Use CommitList Plug-in](../plugin/plugin_commit_list)
-- [Using Command Line Options](file_commandline)
+- [To Use Command Line Options](file_commandline)

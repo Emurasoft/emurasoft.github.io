@@ -17,3 +17,8 @@ EmEditor 会运行该命令，或打开包含该选项的页面。
 在 **工具** 菜单上选择 [**所有命令**](../../cmd/tools/all_commands)。有些命令只在这里出现，而不在菜单上。你可以将它们添加到[菜单](view_menu)或[工具栏](view_toolbar)，或[分配键盘快捷键](../customize/usage_keyboard)。
 
 要查看所有快捷键，请在 **帮助** 菜单上选择 [**键盘映射**](../../cmd/help/keyboard_map)。
+
+## 另请参阅
+
+- [自定义菜单](view_menu)
+- [更改键盘快捷键](../customize/usage_keyboard)

@@ -34,3 +34,4 @@
 
 - [**自訂啟動視窗** 對話方塊](../../dlg/customize_start/index)
 - [全部關閉](../file/file_exitall)
+- [使用系統匣圖示](usage_tray)

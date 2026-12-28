@@ -27,8 +27,7 @@
 
 ## 여러 곳을 선택할 수 없으면
 
-- **도구** 메뉴에서 [**사용자 지정**](../../cmd/tools/common_settings)을 선택하고 [**편집** 페이지](../../dlg/customize/edit/index)를 엽니다. **다중 선택 가능**을 선택합니다.
-- 매우 큰 파일은 [빠른 보기 모드](../file/file_fast_view)로 열리며, 이 모드에서는 한 곳만 선택할 수 있습니다. 여러 곳을 변경하려면 [바꾸기](../search/search_replace)를 사용합니다.
+**도구** 메뉴에서 [**사용자 지정**](../../cmd/tools/common_settings)을 선택하고 [**편집** 페이지](../../dlg/customize/edit/index)를 엽니다. **다중 선택 가능**을 선택합니다.
 
 ## 참조
 

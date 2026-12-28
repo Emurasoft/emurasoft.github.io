@@ -17,3 +17,8 @@ EmEditor 會執行該命令，或開啟包含該選項的頁面。
 在 **工具** 功能表中，選擇 [**全部命令**](../../cmd/tools/all_commands)。有些命令只在這裡，而不在其他功能表中。您可以將這些命令新增到[功能表](view_menu)或[工具列](view_toolbar)，或為其[指派快速鍵](../customize/usage_keyboard)。
 
 若要檢視所有快速鍵，請在 **說明** 功能表中選擇 [**鍵盤配置**](../../cmd/help/keyboard_map)。
+
+## 另請參閱
+
+- [自訂功能表](view_menu)
+- [變更鍵盤快速鍵](../customize/usage_keyboard)

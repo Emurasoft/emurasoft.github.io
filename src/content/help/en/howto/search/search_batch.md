@@ -18,7 +18,7 @@ You can make a list of words, and search for all of them at the same time. {{pro
 | Replace all the words, one after the other | **Batch Replace All** |
 | Replace all the words at the same time | **Bulk Replace All** |
 
-The last two can give different results, for example when you exchange two words. See [Difference between Batch Replace All and Bulk Replace All](batch_vs_bulk).
+The last two can give different results, for example when you exchange two words. See [Difference Between Batch Replace All and Bulk Replace All](batch_vs_bulk).
 
 ## To Use a List That You Already Have
 

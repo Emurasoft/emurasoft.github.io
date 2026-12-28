@@ -22,3 +22,9 @@
 在 **键盘** 页面上点击 **重置**，选择 **重置为默认值**，然后点击 **确定**。
 
 在 Mac 上，可以选择两套默认快捷键之一。请参阅 [EmEditor for Mac 的键盘快捷键](../mac/mac_shortcuts)。
+
+## 另请参阅
+
+- [更改鼠标操作](usage_mouse)
+- [自定义菜单](../view/view_menu)
+- [查找命令或选项](../view/view_quick_launch)

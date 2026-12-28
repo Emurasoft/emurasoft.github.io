@@ -15,3 +15,5 @@
 - [既存のファイルを開くには](file_open)
 - [\[エクスプローラー\] プラグインの使い方](../plugin/plugin_explorer)
 - [よく使うファイルやフォルダーを開くには](file_favorite)
+- [閉じたファイルをもう一度開くには](file_reopen)
+- [トレイ アイコンを使用するには](../customize/usage_tray)

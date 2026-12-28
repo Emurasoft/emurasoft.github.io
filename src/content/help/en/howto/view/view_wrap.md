@@ -24,3 +24,8 @@ On a Mac, press **⌘** instead of **Ctrl**.
 - With very large files, **No Wrap** is the fastest mode.
 - To add newlines where the lines wrap, see [To Split or Join Lines](../edit/edit_cr).
 - To indent the wrapped part of a line, see [To Indent Wrapped Lines](../customize/wrap_indent).
+
+## See Also
+
+- [To Keep Words from Wrapping](../customize/usage_face)
+- [To Split or Join Lines](../edit/edit_cr)

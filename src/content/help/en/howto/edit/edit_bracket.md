@@ -29,3 +29,4 @@ On the same page, select **Auto-complete brackets/quotation marks**. When you ty
 - [To Collapse and Expand Text](edit_outline)
 - [To Format JSON and Other Source Code](edit_format)
 - [To Show Guide Lines](../view/view_guides)
+- [To Go to a Function in Source Code](../search/search_symbols)

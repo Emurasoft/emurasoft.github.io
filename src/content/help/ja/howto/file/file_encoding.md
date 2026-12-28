@@ -39,3 +39,4 @@
 - [EmEditor で編集できるファイルは](file_types)
 - [エンコードを定義するには](../customize/usage_code_page)
 - [目に見えない文字を見つけるには](../search/search_invisible)
+- [バイナリ ファイルを表示、編集するには](file_binary)

@@ -11,7 +11,7 @@ A file that you open is one you gave to EmEditor, and no question is asked:
 - **Open With** > **EmEditor** in the Finder
 - The [`emeditor` command](mac_commandline) in Terminal
 
-## When EmEditor asks for a folder
+## When EmEditor Asks for a Folder
 
 Some features need a whole folder. The first time, EmEditor shows a dialog with the folder and the **Grant Access** button. Click **Grant Access** to allow the folder and everything in it. EmEditor remembers the folder, also after you quit, and does not ask again.
 
@@ -37,7 +37,7 @@ EmEditor cannot write a backup file next to the original file unless it has acce
 - **File types.** EmEditor opens its own file types when you double-click them: macros (`.jsee`), workspaces (`.eeWorkspace`), and solutions of the Projects plug-in (`.eesln`).
 - **Default app.** To open a type of file with EmEditor by default, select a file in the Finder, select **Get Info** on the **File** menu, select **EmEditor** under **Open with**, and click **Change All**. The **Associate with EmEditor** button of EmEditor for Windows is not available.
 
-## External tools
+## External Tools
 
 [External tools](../customize/tools_external) work as on Windows. The default tools are Safari, Finder, Terminal, and **Associated Program**.
 
@@ -53,7 +53,7 @@ After that, all programs of external tools run through the script, outside the s
 
 If you click **Run in the Sandbox** instead, EmEditor does not ask again.
 
-## MCP server
+## MCP Server
 
 The command that starts the [EmEditor MCP server](../mcp/index#mcp-command) is inside the app (EmEditor for Mac v26.5.1 or later):
 

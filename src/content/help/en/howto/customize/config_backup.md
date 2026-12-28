@@ -35,3 +35,4 @@ This replaces the settings of EmEditor on that computer.
 - [**Import and Export** wizard](../../dlg/import_export/index)
 - [To Create a Configuration](config_new)
 - [If EmEditor Does Not Work as Expected](../troubleshoot/index)
+- [To Use the Portable Version](../portable/index)

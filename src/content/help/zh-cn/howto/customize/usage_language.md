@@ -7,3 +7,9 @@
 菜单、对话框和帮助都会使用这种语言。要重新使用 Windows 的语言，请选择 **使用系统语言**。
 
 要检查其他语言的拼写，请参阅[检查拼写](../edit/edit_spell)。
+
+在 Mac 上，请参阅 [EmEditor for Mac](../mac/index)。
+
+## 另请参阅
+
+- [检查拼写](../edit/edit_spell)

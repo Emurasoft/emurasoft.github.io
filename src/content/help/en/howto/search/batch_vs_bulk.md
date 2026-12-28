@@ -1,4 +1,4 @@
-# Difference between Batch Replace All and Bulk Replace All
+# Difference Between Batch Replace All and Bulk Replace All
 
 **Batch Replace All** searches a whole document for one string at a time, and repeats this procedure for the number of search strings. **Bulk Replace All** searches for all search strings simultaneously. The difference may lead to different results if search/replace string pairs contain, for instance:
 

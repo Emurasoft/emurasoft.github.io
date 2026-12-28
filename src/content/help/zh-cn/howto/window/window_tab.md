@@ -30,3 +30,4 @@ EmEditor 将每个文档显示在一个标签页中。同一窗口中的文档�
 - [切换到另一个文档](window_other)
 - [排列窗口](window_cascade)
 - [保存并重新打开已打开的文件（工作区）](../file/file_workspace)
+- [更改鼠标操作](../customize/usage_mouse)

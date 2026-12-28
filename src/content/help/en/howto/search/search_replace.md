@@ -32,7 +32,7 @@ You can also change the case of the text or calculate with numbers. See [Replace
 
 1. In the **Replace** dialog box, enter the text to find and the new text, and click **Add to Batch**. Repeat for each pair.
 2. Click **Batch >>** to show the list.
-3. Click **Batch Replace All** or **Bulk Replace All**. For the difference, see [Difference between Batch Replace All and Bulk Replace All](batch_vs_bulk).
+3. Click **Batch Replace All** or **Bulk Replace All**. For the difference, see [Difference Between Batch Replace All and Bulk Replace All](batch_vs_bulk).
 
 ## See Also
 

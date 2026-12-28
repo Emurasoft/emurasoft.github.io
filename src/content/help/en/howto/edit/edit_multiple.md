@@ -27,8 +27,7 @@ You can also hold down **Ctrl** (**⌘** on a Mac), and select each place with t
 
 ## If You Cannot Make Several Selections
 
-- On the **Tools** menu, select [**Customize**](../../cmd/tools/common_settings), and open the [**Edit** page](../../dlg/customize/edit/index). Select **Enable Multiple Selections**.
-- A very large file opens in [Fast View mode](../file/file_fast_view), where you can make only one selection. Use [Replace](../search/search_replace) to change many places.
+On the **Tools** menu, select [**Customize**](../../cmd/tools/common_settings), and open the [**Edit** page](../../dlg/customize/edit/index). Select **Enable Multiple Selections**.
 
 ## See Also
 

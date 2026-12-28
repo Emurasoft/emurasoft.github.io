@@ -1,20 +1,42 @@
 # 방법
 
+## EmEditor 사용
+
 ```{toctree}
 :maxdepth: 1
 file/index
 edit/index
 search/index
 view/index
+window/index
 customize/index
 macro/index
 plugin/index
-window/index
-offline_registration/index
-stripe_sign_in/index
-registration/index
+```
+
+## AI 사용
+
+```{toctree}
+:maxdepth: 1
+ai/index
 mcp/index
-troubleshoot/index
+```
+
+## 설치 및 등록
+
+```{toctree}
+:maxdepth: 1
+registration/index
+portable/index
+stripe_sign_in/index
+offline_registration/index
 update/index
+```
+
+## Mac 및 문제 해결
+
+```{toctree}
+:maxdepth: 1
 mac/index
+troubleshoot/index
 ```

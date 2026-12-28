@@ -30,3 +30,4 @@ EmEditor는 각 문서를 탭으로 표시합니다. 한 창에 있는 문서들
 - [다른 문서로 전환하려면](window_other)
 - [창을 정렬하려면](window_cascade)
 - [열린 파일을 저장하고 다시 열려면(작업 영역)](../file/file_workspace)
+- [마우스의 동작을 변경하려면](../customize/usage_mouse)

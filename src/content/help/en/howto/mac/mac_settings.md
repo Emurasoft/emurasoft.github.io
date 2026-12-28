@@ -2,7 +2,7 @@
 
 EmEditor for Mac keeps its settings in files of its own, not in a registry. You can export and import them, import the settings of EmEditor for Windows, and keep the settings of several computers the same through a sync folder.
 
-## Where the settings are kept
+## Where the Settings Are Kept
 
 The settings are in this folder:
 
@@ -12,7 +12,7 @@ The settings are in this folder:
 
 The folder contains `Settings.json`, one file for each configuration in `Configurations`, and the folders for backups, workspaces, and macros. EmEditor for Mac does not have the portable (INI file) setup of EmEditor for Windows.
 
-## To export and import the settings of EmEditor for Mac
+## To Export and Import the Settings of EmEditor for Mac
 
 1. Select **Import and Export** on the **Tools** menu.
 2. Select **Export all settings to a file** or **Import all settings from a file**, and click **Next**.
@@ -20,7 +20,7 @@ The folder contains `Settings.json`, one file for each configuration in `Configu
 
 The file does not include the histories, the recorded macro, the workspace, or the license. When you import a file, EmEditor replaces the settings, closes its documents, and restarts.
 
-## To import the settings of EmEditor for Windows
+## To Import the Settings of EmEditor for Windows
 
 1. On Windows, export the settings with **Import and Export** on the **Tools** menu to a registry file (.reg). If EmEditor for Windows uses INI files, you can use `eeCommon.ini` and `eeConfig.ini` instead.
 2. Copy the file or files to the Mac.
@@ -30,7 +30,7 @@ EmEditor merges the settings that both platforms have: the common options, the c
 
 These settings are not imported, because they depend on Windows: fonts, paths, external tools, keyboard shortcuts, toolbars, macros, language servers, and the newline of new files.
 
-## To sync the settings
+## To Sync the Settings
 
 The [**Sync** page](../../dlg/customize/sync/index) of the **Customize** dialog box works as on Windows. {{pro}}
 
@@ -41,11 +41,11 @@ If the folder already has settings from another computer, EmEditor asks whether 
 
 EmEditor for Mac receives the settings when it starts, when the Mac wakes, and at the monitor interval. It sends them when you switch to another app, when the Mac goes to sleep, and when you quit EmEditor.
 
-### Between two Macs
+### Between Two Macs
 
 Everything that **Import and Export** exports is synced, including keyboard shortcuts and toolbars. The settings of plug-ins and the snippets of the Snippets plug-in are synced when **Include supported plug-ins** is selected. The favorites, macros, the options of the **Sync** page itself, **Enable AI**, the printer setup, and the layout of the bars are not synced.
 
-### Between a Mac and a Windows computer
+### Between a Mac and a Windows Computer
 
 EmEditor for Windows and EmEditor for Mac can use the same sync folder. The options and configurations that both platforms have are synced, together with CSV formats, markers, active strings, file associations of configurations, batch lists, AI prompts, and snippets.
 

@@ -12,3 +12,8 @@ When you open the file again, EmEditor adds the time and date at the end, so tha
 ## To Insert the Time and Date Yourself
 
 On the **Insert** menu, select [**Time and Date**](../../cmd/insert/insert_date) or [**Date and Time**](../../cmd/insert/insert_date_time). For **Date and Time**, you can press **Shift+F5** (**⇧F5** on a Mac).
+
+## See Also
+
+- [To Insert the Date or Another File](../edit/edit_insert)
+- [To Create a New File](../file/file_new)

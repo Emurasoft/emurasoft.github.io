@@ -57,3 +57,8 @@ EmEditor Professional では、既定で \[コミット リスト\](CommitList) 
 ## ヒント
 
 - F6 キーまたは ESC キーを押すと、エディターにキーボード フォーカスが戻ります。
+
+## 関連項目
+
+- [2 つの文書を比較するには](../edit/edit_compare)
+- [EmEditor を Git のエディターとして使用するには](../file/file_git_editor)

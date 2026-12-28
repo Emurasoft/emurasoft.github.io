@@ -68,7 +68,7 @@ emeditor /cmp "C:\Data\old.txt" "C:\Data\new.txt"
 - 快速檢視模式中的文件要在找到所有行之後才能比較。對於這些文件，無法使用 **忽略註解**、**複製到另一窗格** 和 **全部複製到另一窗格**。
 - 若要變更色彩，請使用組態屬性的 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index)。
 
-## 請同樣參考
+## 另請參閱
 
 - [**比較** 命令](../../cmd/diff/index)
 - [命令列選項](../file/file_commandline)

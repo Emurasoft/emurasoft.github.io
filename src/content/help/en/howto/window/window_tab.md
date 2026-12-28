@@ -30,3 +30,4 @@ To open each document in a window of its own, clear [**Enable Tabs**](../../cmd/
 - [To Switch to Another Document](window_other)
 - [To Arrange Windows](window_cascade)
 - [To Save and Reopen Your Open Files (Workspaces)](../file/file_workspace)
+- [To Change What the Mouse Does](../customize/usage_mouse)

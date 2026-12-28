@@ -121,3 +121,7 @@
 | ![](../../images/bullets.webp)[无序列表](../../cmd/edit/markdown_bullets) | 插入无序列表。 |
 | ![](../../images/markdown_view.webp)[Markdown 设计视图](../../cmd/edit/markdown_view) | 显示 Markdown 设计视图。 |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML 预览](../../cmd/edit/markdown_preview) | 显示当前文档的 Markdown 预览。 |
+
+## 另请参阅
+
+- [自定义工具栏](view_toolbar)

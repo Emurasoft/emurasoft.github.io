@@ -70,3 +70,8 @@ To use the Word Complete plug-in:
 By default, EmEditor monitors the keystrokes and automatically display the list when you start typing a word. To disable this behavior, right-click the plug-in button on the **Plug-ins** bar, select the **Properties**, and clear the **Automatically show the candidate list as you type** check box. You can still display the list by pressing the keyboard
 shortcut. The default keyboard shortcut is **CTRL + SPACE**, but you can assign another keyboard shortcut by selecting the Keyboard page on the **Properties**. The options in the **Plug-in Properties** can be
 set for each configuration.
+
+## See Also
+
+- [To Use Snippets Plug-in](plugin_snippets)
+- [To Use Code Completion and Other Help for Source Code](../customize/usage_language_server)

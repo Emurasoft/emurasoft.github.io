@@ -99,3 +99,5 @@ EmEditor for Mac では、この表の **F2**、**Delete**、**Ctrl** を使う�
 - [2 つの CSV ファイルを列で結合するには](edit_csv_join)
 - [ピボット テーブルを作成するには](edit_csv_pivot)
 - [CSV の列を分割、結合、または移動するには](edit_csv_columns)
+- [CSV のセルに自動的に入力するには](edit_fill)
+- [CSV や JSON などのファイルのエラーを見つけるには](edit_syntax_check)

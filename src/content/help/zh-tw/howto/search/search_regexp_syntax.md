@@ -125,7 +125,7 @@ EmEditor 使用 Boost library Regex++ 的規則運算式慣例。
 
 Copyright (c) 1998-2001 Dr John Maddock
 
-## 請同樣參考
+## 另請參閱
 
 - [規則運算式搜尋範例](search_reg_exp_ex)
 - [指定換行](search_nl)

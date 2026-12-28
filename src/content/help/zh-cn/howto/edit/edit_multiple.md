@@ -27,8 +27,7 @@
 
 ## 如果无法选择多处文本
 
-- 在 **工具** 菜单上选择 [**自定义**](../../cmd/tools/common_settings)，然后打开 [**编辑** 页面](../../dlg/customize/edit/index)。勾选 **启用多重选区**。
-- 超大文件会以[快速查看模式](../file/file_fast_view)打开，在该模式下只能选择一处文本。要更改多个位置，请使用[替换](../search/search_replace)。
+在 **工具** 菜单上选择 [**自定义**](../../cmd/tools/common_settings)，然后打开 [**编辑** 页面](../../dlg/customize/edit/index)。勾选 **启用多重选区**。
 
 ## 另请参阅
 

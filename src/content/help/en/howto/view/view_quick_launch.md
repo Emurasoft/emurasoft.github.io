@@ -17,3 +17,8 @@ EmEditor runs the command, or opens the page that has the option.
 On the **Tools** menu, select [**All Commands**](../../cmd/tools/all_commands). Some commands are only here and not on the menus. You can add them to a [menu](view_menu) or a [toolbar](view_toolbar), or [assign a keyboard shortcut](../customize/usage_keyboard).
 
 To see all the shortcuts, select [**Keyboard Map**](../../cmd/help/keyboard_map) on the **Help** menu.
+
+## See Also
+
+- [To Customize Menus](view_menu)
+- [To Change the Keyboard Shortcuts](../customize/usage_keyboard)

@@ -37,3 +37,5 @@ EmEditor가 각 오류 아래에 빨간색 물결선을 표시합니다. 오류�
 - [줄을 주석으로 처리하려면](../edit/edit_comment)
 - [지정한 단어를 강조 표시하려면](usage_hilite)
 - [JSON 및 기타 소스 코드의 서식을 지정하려면](../edit/edit_format)
+- [소스 코드에서 함수로 이동하려면](../search/search_symbols)
+- [CSV, JSON 등의 파일에서 오류를 찾으려면](../edit/edit_syntax_check)

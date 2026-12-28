@@ -40,8 +40,9 @@ AI 보조 글쓰기를 사용하려면 EmEditor Professional과 함께 AI 공급
 
 AI 보조 글쓰기가 켜져 있으면 입력하다가 멈출 때마다 EmEditor가 커서 바로 앞의 텍스트를 선택한 공급자에게 보냅니다. 공급자가 요금을 청구할 수 있습니다. 보내는 양을 줄이려면 **AI 지원** 페이지에서 **입력 길이**를 줄이거나 **Ctrl+Space를 누를 때만 제안 표시**를 선택합니다.
 
-## 참고 항목
+## 참조
 
 - [**AI 보조 글쓰기** 명령](../../cmd/ai/ai_assisted_writing)
 - [**AI와 채팅** 플러그 인](../plugin/plugin_chat_with_ai)
 - [AI 프롬프트를 만들려면](edit_ai_prompt)
+- [AI 기능을 설정하려면](../ai/ai_setup)

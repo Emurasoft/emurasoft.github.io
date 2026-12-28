@@ -30,3 +30,4 @@ JSON, HTML, CSS, JavaScript의 서식을 지정할 수 있습니다. 다른 언�
 - [**문서 서식** 명령](../../cmd/convert/format_document)
 - [들여쓰기를 변경하려면](edit_tab)
 - [짝이 맞는 괄호와 태그를 찾으려면](edit_bracket)
+- [CSV, JSON 등의 파일에서 오류를 찾으려면](edit_syntax_check)

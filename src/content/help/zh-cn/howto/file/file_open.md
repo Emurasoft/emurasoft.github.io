@@ -28,3 +28,4 @@
 - [使用命令行选项](file_commandline)
 - [打开常用的文件和文件夹](file_favorite)
 - [复制文件的路径或打开其文件夹](file_path)
+- [重新打开已关闭的文件](file_reopen)

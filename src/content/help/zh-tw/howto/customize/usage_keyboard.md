@@ -22,3 +22,9 @@
 在 **鍵盤** 頁面中按一下 **重設**，選擇 **重設為預設值**，然後按一下 **確定**。
 
 在 Mac 上，可以選擇兩組預設快速鍵之一。請參閱 [EmEditor for Mac 的鍵盤快速鍵](../mac/mac_shortcuts)。
+
+## 另請參閱
+
+- [變更滑鼠的動作](usage_mouse)
+- [自訂功能表](../view/view_menu)
+- [尋找命令或選項](../view/view_quick_launch)

@@ -10,7 +10,7 @@
 | `.appinstaller` ファイル | Windows が EmEditor を自動的に更新します。 |
 | `.msix` ファイル | [ダウンロード ページ](https://jp.emeditor.com/download/)から新しいバージョンをインストールします。 |
 | `.msi` インストーラー | \[ヘルプ\] メニューの [\[更新のチェック\]](../../cmd/help/check_updates) を選択します。この方法は、2027 年 3 月 31 日 (UTC) まで使用できます。それ以降は、[ダウンロード ページ](https://jp.emeditor.com/download/)から新しいバージョンをダウンロードします。 |
-| ポータブル版 | [ダウンロード ページ](https://jp.emeditor.com/download/)から新しいバージョンをダウンロードします。 |
+| ポータブル版 | [ポータブル版を使用するには](../portable/index)を参照してください。 |
 
 更新しても、設定は変わりません。
 

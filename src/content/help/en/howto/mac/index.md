@@ -13,12 +13,12 @@ mac_macros
 mac_registration
 ```
 
-## System requirements
+## System Requirements
 
 - macOS 26 or later
 - A Mac with Apple silicon
 
-## To install EmEditor
+## To Install EmEditor
 
 1. Download the disk image (`emeditor-<version>.dmg`) from the [EmEditor download page](https://www.emeditor.com/download/).
 2. Open the disk image, and drag **EmEditor** to the **Applications** folder.
@@ -26,13 +26,13 @@ mac_registration
 
 To use the `emeditor` command in Terminal, see [To Use the emeditor Command in Terminal](mac_commandline).
 
-## To update EmEditor
+## To Update EmEditor
 
 EmEditor checks for updates automatically. The second time you start EmEditor, it asks whether you want this. To check now, select **Check for Updates** on the **EmEditor** menu.
 
 The [**Update** page](../../dlg/customize/update/index) of the **Customize** dialog box has the options **Automatically check for updates**, **Automatically install on exit**, **Include preview versions**, and **Check frequency**. The options about the downloads folder and log files are not available on a Mac.
 
-## To open the settings
+## To Open the Settings
 
 Select **Settings** on the **EmEditor** menu (⌘,) or **Customize** on the **Tools** menu. Both open the **Customize** dialog box. To change the settings of a configuration, select **Properties for Current Configuration** on the **Tools** menu (⌥⌘,).
 
@@ -40,7 +40,7 @@ Select **Settings** on the **EmEditor** menu (⌘,) or **Customize** on the **To
 
 EmEditor uses the first of your preferred languages in macOS that it supports, or English. To use another language, select it on the [**Language/Icon** page](../../dlg/customize/lang/index) of the **Customize** dialog box or in the Start window, and restart EmEditor.
 
-## To uninstall EmEditor
+## To Uninstall EmEditor
 
 1. If this Mac is registered, select **Registration Information** on the **Help** menu and click **Unregister**, so that the license can be used on another device.
 2. Quit EmEditor, and move **EmEditor** from the **Applications** folder to the Trash.

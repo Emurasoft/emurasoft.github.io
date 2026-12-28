@@ -37,3 +37,5 @@ C/C++ と Python では、先にサーバーをインストールします。[\[
 - [行をコメントにするには](../edit/edit_comment)
 - [指定する単語を強調表示するには](usage_hilite)
 - [JSON などのソース コードを整形するには](../edit/edit_format)
+- [ソース コードの関数に移動するには](../search/search_symbols)
+- [CSV や JSON などのファイルのエラーを見つけるには](../edit/edit_syntax_check)

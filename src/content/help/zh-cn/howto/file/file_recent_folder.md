@@ -15,3 +15,5 @@
 - [打开现有文件](file_open)
 - [使用资源管理器插件](../plugin/plugin_explorer)
 - [打开常用的文件和文件夹](file_favorite)
+- [重新打开已关闭的文件](file_reopen)
+- [使用托盘图标](../customize/usage_tray)

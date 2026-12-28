@@ -6,13 +6,13 @@ Removing duplicate lines requires EmEditor Professional.
 
 ![A CSV file with bookmarks on the rows whose phone numbers are repeated](../../images/howto_duplicates.webp)
 
-## To delete duplicate lines
+## To Delete Duplicate Lines
 
 On the **Sort** menu, select [**Delete Duplicate Lines**](../../cmd/sort/delete_duplicate). EmEditor keeps the first of the identical lines and deletes the others. The remaining lines stay in their order, so you do not need to sort the document first.
 
-If you select text first, only the selection is checked. To restore the deleted lines, press **Ctrl+Z** (**⌘Z** on the Mac).
+If you select text first, only the selection is checked. To restore the deleted lines, press **Ctrl+Z** (**⌘Z** on a Mac).
 
-## To compare only certain columns
+## To Compare Only Certain Columns
 
 Two rows can be duplicates even though they are not identical, for example when the same customer is entered twice with different spellings.
 
@@ -21,11 +21,11 @@ Two rows can be duplicates even though they are not identical, for example when 
 3. Select **Inspect specified columns only**, and select the check boxes of the columns to compare. If you select two or more columns, the values must be the same in all of them.
 4. Click **Delete**.
 
-## To check the duplicates before you delete them
+## To Check the Duplicates Before You Delete Them
 
 In the same dialog box, click **Bookmark** instead of **Delete**. EmEditor deletes nothing and sets a bookmark on each repeated line. You can then look through the bookmarked lines and decide what to keep.
 
-## To keep only the lines that appear once
+## To Keep Only the Lines That Appear Once
 
 In the same dialog box, select **Include all lines of each duplicate**, and click **Delete**. The first of the identical lines is deleted too.
 

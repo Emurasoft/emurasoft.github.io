@@ -30,3 +30,4 @@ JSON、HTML、CSS、JavaScript を整形できます。ほかの言語を整形�
 - [\[文書のフォーマット\] コマンド](../../cmd/convert/format_document)
 - [インデントを変更するには](edit_tab)
 - [対応する括弧やタグを見つけるには](edit_bracket)
+- [CSV や JSON などのファイルのエラーを見つけるには](edit_syntax_check)

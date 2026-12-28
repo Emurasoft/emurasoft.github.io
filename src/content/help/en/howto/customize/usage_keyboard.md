@@ -22,3 +22,9 @@ On the **Keyboard** page, select the command, select the shortcut in the **Curre
 On the **Keyboard** page, click **Reset**, select **Reset to default**, and click **OK**.
 
 On a Mac, you can choose between two sets of default shortcuts. See [Keyboard Shortcuts of EmEditor for Mac](../mac/mac_shortcuts).
+
+## See Also
+
+- [To Change What the Mouse Does](usage_mouse)
+- [To Customize Menus](../view/view_menu)
+- [To Find a Command or an Option](../view/view_quick_launch)

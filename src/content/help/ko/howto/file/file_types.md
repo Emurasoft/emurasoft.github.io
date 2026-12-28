@@ -12,7 +12,7 @@ EmEditor는 UTF-8, UTF-16LE, UTF-16BE, UTF-7뿐만 아니라 서유럽어, 일�
 
 ## 이진 파일
 
-텍스트가 아닌 파일을 보려면 **파일** 메뉴에서 **다시 로드**를 선택한 다음 [**이진 (16진수 보기)**](../../cmd/file/file_reload_hex) 또는 [**이진 (ASCII 보기)**](../../cmd/file/file_reload_binary)를 선택합니다.
+텍스트가 아닌 파일을 보려면 **파일** 메뉴에서 **다시 로드**를 선택한 다음 [**이진 (16진수 보기)**](../../cmd/file/file_reload_hex) 또는 [**이진 (ASCII 보기)**](../../cmd/file/file_reload_binary)를 선택합니다. 바이트를 찾거나 변경하려면 [이진 파일을 보거나 편집하려면](file_binary)을 참조하십시오.
 
 EmEditor는 Word, Excel, PDF 파일의 내용을 표시하지 않습니다.
 
@@ -26,3 +26,4 @@ EmEditor는 Word, Excel, PDF 파일의 내용을 표시하지 않습니다.
 
 - [파일의 인코딩을 변경하려면](file_encoding)
 - [빠른 보기 모드에서 대용량 파일을 열고 편집하려면](file_fast_view)
+- [이진 파일을 보거나 편집하려면](file_binary)

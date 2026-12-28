@@ -347,3 +347,8 @@ example can be rewritten as:
 
 - Press the **F6** key or **ESC** key to set the keyboard focus back to the editor.
 - The custom bar position can be set from top, bottom, right or left by right-clicking the plug-in button on the **Plug-ins** bar, and selecting the **Properties**.
+
+## See Also
+
+- [To Insert Text That You Use Often](../edit/edit_snippet)
+- [To Use Word Complete Plug-in](plugin_wordcomplete)

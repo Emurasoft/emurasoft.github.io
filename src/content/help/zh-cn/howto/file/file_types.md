@@ -12,7 +12,7 @@ EmEditor 支持 UTF-8、UTF-16LE、UTF-16BE、UTF-7，以及计算机上可用�
 
 ## 二进制文件
 
-要查看非文本文件，请在 **文件** 菜单上选择 **重新载入**，然后选择 [**二进制(十六进制视图)**](../../cmd/file/file_reload_hex) 或 [**二进制(ASCII视图)**](../../cmd/file/file_reload_binary)。
+要查看非文本文件，请在 **文件** 菜单上选择 **重新载入**，然后选择 [**二进制(十六进制视图)**](../../cmd/file/file_reload_hex) 或 [**二进制(ASCII视图)**](../../cmd/file/file_reload_binary)。要查找或更改字节，请参阅[查看或编辑二进制文件](file_binary)。
 
 EmEditor 不能显示 Word、Excel 或 PDF 文件的内容。
 
@@ -26,3 +26,4 @@ EmEditor 不能显示 Word、Excel 或 PDF 文件的内容。
 
 - [更改文件的编码](file_encoding)
 - [以快速查看模式打开和编辑超大文件](file_fast_view)
+- [查看或编辑二进制文件](file_binary)

@@ -69,7 +69,7 @@
 - **CSV** 功能表: [**固定欄寬**](../../cmd/csv/convert_to_fixed_width)、[**快速填入**](../../cmd/csv/flash_fill)、[**轉置**](../../cmd/csv/transpose)、[**樞紐分析表**](../../cmd/csv/pivot_table)、[**取消樞紐**](../../cmd/csv/unpivot)、**分隔符號** 子功能表，以及 **CSV 轉換器** 上的 **轉換**、[**自動新增分隔符號**](../../cmd/csv/auto_add_separators) 和 **截斷不符合欄寬的字串**。
 - 巨集: **Document** 物件的 **AutoFill**、**ConvertCsv**、**PivotTable** 和 **Unpivot** 方法會失敗。{{pro}}
 
-## 請同樣參考
+## 另請參閱
 
 - [**快速檢視** 命令](../../cmd/edit/fast_view)
 - **自訂** 對話方塊的 [**快速檢視** 頁面](../../dlg/customize/fast_view/index)

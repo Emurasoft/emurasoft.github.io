@@ -12,7 +12,7 @@ EmEditor 支援 UTF-8、UTF-16LE、UTF-16BE、UTF-7，以及電腦上可用的�
 
 ## 二進位檔案
 
-若要檢視不是文字的檔案，請在 **檔案** 功能表中選擇 **重新載入**，然後選擇 [**二進位(十六進位檢視)**](../../cmd/file/file_reload_hex) 或 [**二進位(ASCII檢視)**](../../cmd/file/file_reload_binary)。
+若要檢視不是文字的檔案，請在 **檔案** 功能表中選擇 **重新載入**，然後選擇 [**二進位(十六進位檢視)**](../../cmd/file/file_reload_hex) 或 [**二進位(ASCII檢視)**](../../cmd/file/file_reload_binary)。若要尋找或變更位元組，請參閱[檢視或編輯二進位檔案](file_binary)。
 
 EmEditor 不會顯示 Word、Excel 或 PDF 檔案的內容。
 
@@ -26,3 +26,4 @@ EmEditor 不會顯示 Word、Excel 或 PDF 檔案的內容。
 
 - [變更檔案的編碼](file_encoding)
 - [在快速檢視模式中開啟和編輯巨型檔案](file_fast_view)
+- [檢視或編輯二進位檔案](file_binary)

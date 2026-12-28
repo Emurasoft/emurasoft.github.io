@@ -4,11 +4,11 @@ EmEditor can check your spelling while you type, in plain text and in source cod
 
 ![JavaScript code with misspelled words underlined in red](../../images/howto_spell.webp)
 
-## To turn on spell checking
+## To Turn On Spell Checking
 
 On the **Edit** menu, select **Spelling** \> [**Check Spelling**](../../cmd/edit/spell_toggle). EmEditor remembers this setting for each configuration, so you can check the spelling in text files and leave it off in log files, for example.
 
-## To correct a word
+## To Correct a Word
 
 Right-click an underlined word, and select one of these commands:
 
@@ -16,15 +16,15 @@ Right-click an underlined word, and select one of these commands:
 - **Ignore All** ignores the word until you exit EmEditor.
 - **Add to Dictionary** adds the word to your own dictionary, so that EmEditor always accepts it.
 
-To go to the [next misspelling](../../cmd/edit/spell_next), press **Ctrl+M** (**⌘;** on the Mac). To go to the [previous one](../../cmd/edit/spell_prev), press **Ctrl+Shift+M** (**⌥⌘;** on the Mac).
+To go to the [next misspelling](../../cmd/edit/spell_next), press **Ctrl+M** (**⌘;** on a Mac). To go to the [previous one](../../cmd/edit/spell_prev), press **Ctrl+Shift+M** (**⌥⌘;** on a Mac).
 
-## To choose which parts are checked
+## To Choose Which Parts Are Checked
 
 On the **Edit** menu, select **Spelling** \> **Check Spelling in**, and select the parts, such as **Comments** or [**Strings Enclosed in Double Quotation Marks**](../../cmd/edit/spell_double_quotes).
 
 You can also set them on the [**Spelling** page](../../dlg/properties/spell/index) of configuration properties. To check each part of a name such as `getOrderMessage` as a separate word, select **Support camel case** there.
 
-## To check another language
+## To Check Another Language
 
 EmEditor for Windows includes a U.S. English dictionary, and you can add dictionaries for other languages. See [To add a dictionary](../../cmd/edit/spell_dictionary#to-add-a-dictionary) for the steps.
 

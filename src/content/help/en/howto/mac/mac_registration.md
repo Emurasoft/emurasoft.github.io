@@ -14,7 +14,7 @@ You can use all features of EmEditor Professional for 7 days after you start EmE
 - To go back to EmEditor Free before the trial ends, select **Downgrade** on the **Help** menu.
 - The **About EmEditor** window shows whether you are using EmEditor Professional or EmEditor Free.
 
-## To register
+## To Register
 
 1. Select **Registration Information** on the **Help** menu.
 2. Click **Sign In/Enter Registration Key**.
@@ -26,11 +26,11 @@ You can also click **Register EmEditor** in the **About EmEditor** window.
 
 If the license has reached its number of devices, unregister a device in the Emurasoft Customer Center first. See [Registered Devices](../../support/registered_devices).
 
-## To unregister
+## To Unregister
 
 Select **Registration Information** on the **Help** menu, and click **Unregister**. The Mac is removed from the devices of the license, and EmEditor works as EmEditor Free.
 
-## When a license expires
+## When a License Expires
 
 EmEditor tells you when the license is about to expire, starting 30 days before. After the license has expired, EmEditor works as EmEditor Free. Click **Renew License** in the **About EmEditor** window to renew it.
 

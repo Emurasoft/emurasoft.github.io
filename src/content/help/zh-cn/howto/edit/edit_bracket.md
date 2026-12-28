@@ -29,3 +29,4 @@
 - [折叠和展开文本](edit_outline)
 - [格式化 JSON 和其他源代码](edit_format)
 - [显示参考线](../view/view_guides)
+- [转到源代码中的函数](../search/search_symbols)

@@ -80,6 +80,6 @@ _flags_
 
 EmEditor 中沒有目前的 JavaScript/ECMAScript 中的許多新方法。使用 \\J 時，取代運算式使用 Chakra（相當於 Microsoft Edge Legacy），並且最多支援到 ECMAScript 5.1，因此不支援 ECMAScript 5.1 之後引入的新方法。若要使用新方法，請使用採用 V8 引擎的 \\V。
 
-## 請同樣參考
+## 另請參閱
 
 - [規則運算式語法](search_regexp_syntax)

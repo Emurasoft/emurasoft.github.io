@@ -12,3 +12,8 @@
 ## 自行插入时间和日期
 
 在 **插入** 菜单上选择 [**时间和日期**](../../cmd/insert/insert_date) 或 [**日期与时间**](../../cmd/insert/insert_date_time)。对于 **日期与时间**，你可以按 **Shift+F5**（Mac 上为 **⇧F5**）。
+
+## 另请参阅
+
+- [插入日期或其他文件](../edit/edit_insert)
+- [创建新文件](../file/file_new)

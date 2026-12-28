@@ -34,3 +34,4 @@
 
 - [**自定义启动窗口** 对话框](../../dlg/customize_start/index)
 - [全部关闭](../file/file_exitall)
+- [使用托盘图标](usage_tray)

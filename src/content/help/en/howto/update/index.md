@@ -10,7 +10,7 @@ To see the version that you use, select [**About EmEditor**](../../cmd/help/app_
 | With the `.appinstaller` file | Windows updates EmEditor automatically. |
 | With the `.msix` file | Install the new version from the [Download page](https://www.emeditor.com/download/). |
 | With the `.msi` installer | On the **Help** menu, select [**Check for Updates**](../../cmd/help/check_updates). You can use this until March 31, 2027 (UTC). After this date, download the new version from the [Download page](https://www.emeditor.com/download/). |
-| Portable version | Download the new version from the [Download page](https://www.emeditor.com/download/). |
+| Portable version | See [To Use the Portable Version](../portable/index). |
 
 Your settings stay the same after an update.
 

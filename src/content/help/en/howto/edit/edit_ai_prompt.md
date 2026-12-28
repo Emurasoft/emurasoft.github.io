@@ -32,4 +32,5 @@ On the **AI** menu, select [**New Prompt**](../../cmd/ai/new_prompt), type the q
 
 - [**AI Prompts** page](../../dlg/customize/ai_list/index)
 - [To Write with AI Suggestions](edit_ai_writing)
-- [To use Chat with AI plug-in](../plugin/plugin_chat_with_ai)
+- [To Use Chat with AI Plug-in](../plugin/plugin_chat_with_ai)
+- [To Set Up the AI Features](../ai/ai_setup)

@@ -1,8 +1,8 @@
 # To Use the emeditor Command in Terminal
 
-EmEditor for Mac comes with the `emeditor` command, which opens files in EmEditor from Terminal. It takes the same options as `EmEditor.exe` on Windows, which are described in [Using Command Line Options](../file/file_commandline).
+EmEditor for Mac comes with the `emeditor` command, which opens files in EmEditor from Terminal. It takes the same options as `EmEditor.exe` on Windows, which are described in [To Use Command Line Options](../file/file_commandline).
 
-## To set up the command
+## To Set Up the Command
 
 1. Make sure that EmEditor is in the **Applications** folder and that you opened it from there.
 2. Select **Install Command Line Tool** on the **EmEditor** menu.
@@ -16,7 +16,7 @@ sudo mkdir -p /usr/local/bin && sudo ln -sf '/Applications/EmEditor.app/Contents
 
 If EmEditor runs from the disk image or from the folder it was downloaded to, **Install Command Line Tool** asks you to move EmEditor to the **Applications** folder first.
 
-## To use the command
+## To Use the Command
 
 ```text
 emeditor [options] [file ...]
@@ -41,7 +41,7 @@ emeditor /fi needle /fr ~/src/*.txt
 emeditor /cps 65001 /slf /sa out.txt in.txt
 ```
 
-## Options that work on a Mac
+## Options That Work on a Mac
 
 Purpose | Options
 --|--

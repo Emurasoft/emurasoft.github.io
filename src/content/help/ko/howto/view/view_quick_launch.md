@@ -17,3 +17,8 @@ EmEditor가 명령을 실행하거나 옵션이 있는 페이지를 엽니다.
 **도구** 메뉴에서 [**모든 명령**](../../cmd/tools/all_commands)을 선택합니다. 일부 명령은 메뉴에는 없고 여기에만 있습니다. 이러한 명령을 [메뉴](view_menu) 또는 [도구 모음](view_toolbar)에 추가하거나 [바로 가기 키를 할당](../customize/usage_keyboard)할 수 있습니다.
 
 모든 바로 가기 키를 보려면 **도움말** 메뉴에서 [**키보드 맵**](../../cmd/help/keyboard_map)을 선택합니다.
+
+## 참조
+
+- [메뉴를 사용자 지정하려면](view_menu)
+- [바로 가기 키를 변경하려면](../customize/usage_keyboard)

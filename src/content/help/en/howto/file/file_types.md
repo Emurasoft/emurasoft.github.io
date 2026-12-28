@@ -12,7 +12,7 @@ A file can use CR+LF (Windows), LF (Linux and macOS), or CR. A file can also hav
 
 ## Binary Files
 
-To see a file that is not text, select **Reload** on the **File** menu, and then select [**Binary (Hexadecimal View)**](../../cmd/file/file_reload_hex) or [**Binary (ASCII View)**](../../cmd/file/file_reload_binary).
+To see a file that is not text, select **Reload** on the **File** menu, and then select [**Binary (Hexadecimal View)**](../../cmd/file/file_reload_hex) or [**Binary (ASCII View)**](../../cmd/file/file_reload_binary). To find or change bytes, see [To View or Edit a Binary File](file_binary).
 
 EmEditor does not show the contents of Word, Excel, or PDF files.
 
@@ -26,3 +26,4 @@ EmEditor does not show the contents of Word, Excel, or PDF files.
 
 - [To Change the Encoding of a File](file_encoding)
 - [To Open and Edit Very Large Files in Fast View Mode](file_fast_view)
+- [To View or Edit a Binary File](file_binary)

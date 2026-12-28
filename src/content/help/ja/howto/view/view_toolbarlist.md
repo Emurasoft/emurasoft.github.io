@@ -132,3 +132,7 @@
 | ![](../../images/bullets.webp)[箇条書き](../../cmd/edit/markdown_bullets) | 箇条書きを挿入します。 |
 | ![](../../images/markdown_view.webp)[Markdown デザイン ビュー](../../cmd/edit/markdown_view) | Markdown デザイン ビューを表示します。 |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML プレビュー](../../cmd/edit/markdown_preview) | 現在の文書の Markdown プレビューを表示します。 |
+
+## 関連項目
+
+- [ツール バーの表示を変更するには](view_toolbar)

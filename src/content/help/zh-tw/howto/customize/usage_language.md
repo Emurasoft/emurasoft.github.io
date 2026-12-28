@@ -7,3 +7,9 @@
 功能表、對話方塊和說明都會使用該語言。若要重新使用 Windows 的語言，請選擇 **使用系統語言**。
 
 若要檢查其他語言的拼字，請參閱[檢查拼字](../edit/edit_spell)。
+
+在 Mac 上，請參閱 [EmEditor for Mac](../mac/index)。
+
+## 另請參閱
+
+- [檢查拼字](../edit/edit_spell)

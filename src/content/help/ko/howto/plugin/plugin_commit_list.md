@@ -65,3 +65,8 @@
 ## 팁
 
 - **F6** 키나 **ESC** 키를 누르면 키보드 포커스가 편집기로 돌아갑니다.
+
+## 참조
+
+- [두 문서를 비교하려면](../edit/edit_compare)
+- [EmEditor를 Git 편집기로 사용하려면](../file/file_git_editor)

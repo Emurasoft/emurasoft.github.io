@@ -27,8 +27,7 @@
 
 ## 如果無法選取多處
 
-- 在 **工具** 功能表中選擇 [**自訂**](../../cmd/tools/common_settings)，然後開啟 [**編輯** 頁面](../../dlg/customize/edit/index)。勾選 **啟用多重選取**。
-- 非常大的檔案會以[快速檢視模式](../file/file_fast_view)開啟，在此模式中只能選取一處。若要變更多處，請使用[取代](../search/search_replace)。
+在 **工具** 功能表中選擇 [**自訂**](../../cmd/tools/common_settings)，然後開啟 [**編輯** 頁面](../../dlg/customize/edit/index)。勾選 **啟用多重選取**。
 
 ## 另請參閱
 

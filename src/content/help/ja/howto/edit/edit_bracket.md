@@ -29,3 +29,4 @@ HTML や XML では、カーソルをタグに移動し、\[検索\] メニュ�
 - [文書の一部を折りたたむ、または展開するには](edit_outline)
 - [JSON などのソース コードを整形するには](edit_format)
 - [ガイド線を表示するには](../view/view_guides)
+- [ソース コードの関数に移動するには](../search/search_symbols)

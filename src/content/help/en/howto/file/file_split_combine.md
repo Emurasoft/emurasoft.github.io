@@ -6,7 +6,7 @@ Splitting and combining files requires EmEditor Professional.
 
 ![The first page of the Split a File wizard](../../images/howto_split.webp)
 
-## To split a file
+## To Split a File
 
 1. On the **Tools** menu, select [**Split a File**](../../cmd/tools/split_to_files).
 2. Select **Current document**, or select **Specify a file** to split a file without opening it.
@@ -14,14 +14,14 @@ Splitting and combining files requires EmEditor Professional.
 4. If you want, enter text to add to the top or bottom of each new file. For a CSV file, select **Repeat the first line as a header**, so that each file starts with the column names. Click **Next**.
 5. Specify the folder and the file name of the new files, and finish the wizard.
 
-## To start a new file at certain text
+## To Start a New File at Certain Text
 
 To split at each chapter or date, for example, set bookmarks on those lines first.
 
 1. In the [**Find** dialog box](../../dlg/find/index), type the text, and click **Bookmark**.
 2. Split the document, and select **Before every bookmarked line**.
 
-## To combine files
+## To Combine Files
 
 1. On the **Tools** menu, select [**Combine Files**](../../cmd/tools/combine_files).
 2. Select **Currently open documents**, or select **Existing files** and click **Add** to add the files.

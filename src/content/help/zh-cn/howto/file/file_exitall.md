@@ -15,3 +15,4 @@
 
 - [保存并全部关闭](file_saveallexit)
 - [保存并重新打开已打开的文件（工作区）](file_workspace)
+- [重新打开已关闭的文件](file_reopen)

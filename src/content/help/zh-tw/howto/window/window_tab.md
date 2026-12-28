@@ -30,3 +30,4 @@ EmEditor 會在索引標籤中顯示每個文件。同一個視窗中的文件�
 - [切換到另一個文件](window_other)
 - [排列視窗](window_cascade)
 - [儲存並重新開啟已開啟的檔案（工作區）](../file/file_workspace)
+- [變更滑鼠的動作](../customize/usage_mouse)

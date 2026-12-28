@@ -1,33 +1,47 @@
 # Customize
 
-How to...
+## Settings
 
 ```{toctree}
 :maxdepth: 1
-config_backup
 config_new
 config_select
+config_backup
 editorconfig
-smooth_scroll
-start_window
-syntax_file
-tools_external.md
-usage_clearhistory
-usage_code_page
-usage_crlf
-usage_diary
-usage_face
-usage_filefilter
-usage_hilite
-usage_kanji
 usage_keyboard
+usage_mouse
 usage_language
-usage_language_server
-usage_linespace
-usage_overwrite
+start_window
+usage_tray
 usage_proxy
-usage_quotecolor
+usage_clearhistory
+tools_external
+```
+
+## How the Text Looks
+
+```{toctree}
+:maxdepth: 1
+usage_hilite
+syntax_file
 usage_ruler
-virtual_space
+usage_linespace
+usage_crlf
+usage_quotecolor
 wrap_indent
+usage_face
+smooth_scroll
+```
+
+## How You Type and Open Files
+
+```{toctree}
+:maxdepth: 1
+usage_language_server
+virtual_space
+usage_overwrite
+usage_diary
+usage_filefilter
+usage_kanji
+usage_code_page
 ```

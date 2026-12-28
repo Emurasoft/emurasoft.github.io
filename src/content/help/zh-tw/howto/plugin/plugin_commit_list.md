@@ -63,3 +63,8 @@
 ## 提示
 
 - 按 **F6** 鍵或 **ESC** 鍵可以讓鍵盤焦點返回到編輯器中。
+
+## 另請參閱
+
+- [比較兩個文件](../edit/edit_compare)
+- [將 EmEditor 用作 Git 的編輯器](../file/file_git_editor)
