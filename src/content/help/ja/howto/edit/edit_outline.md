@@ -25,3 +25,4 @@ EmEditor は、括弧、行頭の空白、または指定した文字列をも�
 
 - [文書の一部だけを編集するには](edit_narrowing)
 - [ブックマークを使用するには](edit_bookmark)
+- [対応する括弧やタグを見つけるには](edit_bracket)

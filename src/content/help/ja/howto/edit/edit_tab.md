@@ -19,3 +19,5 @@
 
 - [折り返した行をインデントするには](../customize/wrap_indent)
 - [行をコメントにするには](edit_comment)
+- [JSON などのソース コードを整形するには](edit_format)
+- [ガイド線を表示するには](../view/view_guides)

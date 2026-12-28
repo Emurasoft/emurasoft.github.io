@@ -34,3 +34,4 @@
 
 - [**匯入和匯出** 精靈](../../dlg/import_export/index)
 - [建立新組態](config_new)
+- [如果 EmEditor 無法正常運作](../troubleshoot/index)

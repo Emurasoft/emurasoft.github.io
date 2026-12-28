@@ -98,3 +98,4 @@ CSV 模式需要 EmEditor Professional。
 - [比較兩個文件](edit_compare)
 - [合併兩個 CSV 檔案](edit_csv_join)
 - [建立樞紐分析表](edit_csv_pivot)
+- [分割、合併或重新排列 CSV 欄](edit_csv_columns)

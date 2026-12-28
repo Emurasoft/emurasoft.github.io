@@ -26,3 +26,4 @@
 
 - [설치 및 등록 가이드](../registration/index)
 - [버전 기록](../../history/index)
+- [EmEditor가 예상대로 작동하지 않으면](../troubleshoot/index)

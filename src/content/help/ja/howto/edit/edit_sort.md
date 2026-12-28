@@ -18,6 +18,9 @@ EmEditor では、テキスト ファイルの行や CSV ファイルの行を�
 | 行の長さ | [\[短い文字列から長い文字列へ並べ替え\]](../../cmd/sort/sort_length_a) または [\[長い文字列から短い文字列へ並べ替え\]](../../cmd/sort/sort_length_d) |
 | 値が出現する回数 | [\[出現頻度が少ないから多いへ並べ替え\]](../../cmd/sort/sort_occurrence_a) または [\[出現頻度が多いから少ないへ並べ替え\]](../../cmd/sort/sort_occurrence_d) |
 | 現在の行との類似度 (表記の揺れを探す場合) | [\[類似度で並べ替え\]](../../cmd/sort/sort_similarity) |
+| IPv4 アドレス | [\[IPv4 アドレス昇順に並べ替え\]](../../cmd/sort/sort_ipv4_a) または [\[IPv4 アドレス降順に並べ替え\]](../../cmd/sort/sort_ipv4_d) |
+| 現在の順序の逆 | [\[逆順に並べ替え\]](../../cmd/sort/sort_reverse) |
+| ランダムな順序 | [\[ランダムに並べ替え\]](../../cmd/sort/sort_random) |
 
 元の順序に戻すには、**Ctrl+Z** (Mac では **⌘Z**) を押します。
 
@@ -52,3 +55,4 @@ EmEditor では、テキスト ファイルの行や CSV ファイルの行を�
 - [\[並べ替え\] コマンド](../../cmd/sort/index)
 - [重複する行を削除するには](edit_duplicates)
 - [CSV ファイルを表示、編集するには](edit_csv)
+- [行を移動、コピー、または削除するには](edit_lines)

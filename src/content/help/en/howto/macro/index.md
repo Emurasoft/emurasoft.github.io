@@ -9,4 +9,5 @@ information about macros, see [Macro Reference](../../macro/index). For macros i
 :maxdepth: 1
 macro_record
 macro_run
+macro_write
 ```

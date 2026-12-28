@@ -10,6 +10,8 @@ EmEditor 自带 HTML、CSS、JSON、JavaScript 和 Perl 的语言服务器。
 4. 在 **文档类型** 列表中选择语言。
 5. 勾选 **显示完成列表** 和 **显示悬停工具提示**，然后点击 **确定**。
 
+对于 HTML、CSS、JSON、JavaScript 和 Perl 文件，这些选项默认已勾选。
+
 对于 C/C++ 和 Python，请先安装语言服务器。请参阅 [**语言服务器** 页面](../../dlg/properties/language_server/index)。
 
 ## 可以执行的操作
@@ -34,3 +36,4 @@ EmEditor 会在每个错误下方显示红色波浪线。要在列表中查看�
 
 - [将行转换为注释](../edit/edit_comment)
 - [高亮指定的单词](usage_hilite)
+- [格式化 JSON 和其他源代码](../edit/edit_format)

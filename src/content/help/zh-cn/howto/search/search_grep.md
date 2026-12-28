@@ -30,3 +30,4 @@ EmEditor 会列出每个匹配项及其文件名和行号。
 - [“在文件中查找”对话框](../../dlg/find_in_files/index)
 - [在多个文件中替换](search_replace_files)
 - [使用正则表达式](search_regexp)
+- [查找拼写不同的文本](search_fuzzy)

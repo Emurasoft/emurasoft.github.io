@@ -15,3 +15,4 @@
 ## 참조
 
 - [플러그 인을 설치하려면](plugin_install)
+- [EmEditor가 예상대로 작동하지 않으면](../troubleshoot/index)

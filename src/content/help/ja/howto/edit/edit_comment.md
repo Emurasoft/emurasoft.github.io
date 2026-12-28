@@ -22,3 +22,4 @@ Windows では、**Ctrl+K** に続けて **C** を押すとコメント記号が
 
 - [インデントを変更するには](edit_tab)
 - [ソース コードの入力候補などの支援機能を使用するには](../customize/usage_language_server)
+- [対応する括弧やタグを見つけるには](edit_bracket)

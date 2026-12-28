@@ -27,3 +27,4 @@
 
 - [**번호 매기기 삽입** 대화 상자](../../dlg/insert_numbering/index)
 - [CSV 파일을 보고 편집하려면](edit_csv)
+- [여러 줄을 한 번에 편집하려면](edit_multiple)

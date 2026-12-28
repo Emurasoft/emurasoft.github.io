@@ -16,3 +16,4 @@
 - [파일의 인코딩을 변경하려면](file_encoding)
 - [파일을 자동으로 저장하려면](file_auto_save)
 - [백업을 만들려면](file_backup)
+- [보호된 폴더에 파일을 저장하려면](file_protected)

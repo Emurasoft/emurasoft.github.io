@@ -26,3 +26,4 @@ EmEditor 可以將文字轉換為 Base64 和 URL 的百分號編碼等格式，�
 
 - [變更檔案的編碼](../file/file_encoding)
 - [檢視字元的字元碼](../view/view_watch)
+- [編輯 HTML](edit_html)

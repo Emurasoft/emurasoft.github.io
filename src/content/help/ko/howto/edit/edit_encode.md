@@ -26,3 +26,4 @@ EmEditor는 텍스트를 Base64나 URL의 퍼센트 인코딩 등의 형식으�
 
 - [파일의 인코딩을 변경하려면](../file/file_encoding)
 - [문자의 코드를 확인하려면](../view/view_watch)
+- [HTML을 편집하려면](edit_html)

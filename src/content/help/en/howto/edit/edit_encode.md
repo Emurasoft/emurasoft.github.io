@@ -26,3 +26,4 @@ Unicode can write the same character in two ways. For example, "é" can be one c
 
 - [To Change the Encoding of a File](../file/file_encoding)
 - [To See the Code of a Character](../view/view_watch)
+- [To Edit HTML](edit_html)

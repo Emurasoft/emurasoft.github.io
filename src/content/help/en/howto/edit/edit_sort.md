@@ -18,6 +18,9 @@ On the [**Sort** menu](../../cmd/sort/index), select a command. EmEditor sorts t
 | Length of the line | [**Sort Shortest to Longest**](../../cmd/sort/sort_length_a) or [**Sort Longest to Shortest**](../../cmd/sort/sort_length_d) |
 | How often a value appears | [**Sort by Occurrence Ascending**](../../cmd/sort/sort_occurrence_a) or [**Sort by Occurrence Descending**](../../cmd/sort/sort_occurrence_d) |
 | Likeness to the current line, to find different spellings | [**Sort by Similarity**](../../cmd/sort/sort_similarity) |
+| IPv4 address | [**Sort IPv4 Addresses Ascending**](../../cmd/sort/sort_ipv4_a) or [**Sort IPv4 Addresses Descending**](../../cmd/sort/sort_ipv4_d) |
+| The opposite of the current order | [**Sort Reverse**](../../cmd/sort/sort_reverse) |
+| Random order | [**Sort Randomly**](../../cmd/sort/sort_random) |
 
 To restore the previous order, press **Ctrl+Z** (**⌘Z** on the Mac).
 
@@ -52,3 +55,4 @@ Select **Sort Options** on the **Sort** menu to open the [**Sort** page](../../d
 - [**Sort** commands](../../cmd/sort/index)
 - [To Remove Duplicate Lines](edit_duplicates)
 - [To View and Edit CSV Files](edit_csv)
+- [To Move, Copy, or Delete Lines](edit_lines)

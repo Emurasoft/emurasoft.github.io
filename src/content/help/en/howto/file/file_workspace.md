@@ -39,3 +39,4 @@ The unsaved text exists only in the workspace, so save important documents as fi
 - [**Workspace** page](../../dlg/customize/workspace/index)
 - [**File** commands](../../cmd/file/index)
 - [To Use Tabs](../window/window_tab)
+- [To Change How EmEditor Starts](../customize/start_window)

@@ -26,3 +26,5 @@ The file was opened in the wrong encoding. See [To Change the Encoding of a File
 - [To Open Files in EmEditor by Double-Clicking](file_associate_all)
 - [To Open and Edit Very Large Files in Fast View Mode](file_fast_view)
 - [Using Command Line Options](file_commandline)
+- [To Open Files and Folders That You Use Often](file_favorite)
+- [To Copy the Path of a File or Open Its Folder](file_path)

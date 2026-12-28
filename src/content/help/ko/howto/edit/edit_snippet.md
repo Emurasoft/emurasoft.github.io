@@ -21,3 +21,4 @@
 
 - [**코드 조각** 페이지](../../dlg/customize/snippets/index)
 - [매크로를 기록하거나 실행하려면](../macro/macro_record)
+- [날짜나 다른 파일을 삽입하려면](edit_insert)

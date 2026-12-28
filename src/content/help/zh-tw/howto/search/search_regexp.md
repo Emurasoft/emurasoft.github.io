@@ -33,3 +33,4 @@
 - [規則運算式語法](search_regexp_syntax)
 - [規則運算式搜尋範例](search_reg_exp_ex)
 - [取代運算式語法](replacement_expression_syntax)
+- [將所有符合項目複製到新文件](search_extract)

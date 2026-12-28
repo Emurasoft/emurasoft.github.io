@@ -16,3 +16,4 @@ A tab with an asterisk (\*) has changes that are not saved.
 - [To Change the Encoding of a File](file_encoding)
 - [To Save Files Automatically](file_auto_save)
 - [To Create Backups](file_backup)
+- [To Save a File in a Protected Folder](file_protected)

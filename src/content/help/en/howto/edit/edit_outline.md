@@ -25,3 +25,4 @@ EmEditor finds the parts from the braces, the spaces at the start of the lines, 
 
 - [To Edit Only a Part of a Document](edit_narrowing)
 - [To Use Bookmarks](edit_bookmark)
+- [To Find Matching Brackets and Tags](edit_bracket)

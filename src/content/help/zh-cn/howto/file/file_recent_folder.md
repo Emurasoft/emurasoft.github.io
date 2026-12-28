@@ -14,3 +14,4 @@
 
 - [打开现有文件](file_open)
 - [使用资源管理器插件](../plugin/plugin_explorer)
+- [打开常用的文件和文件夹](file_favorite)

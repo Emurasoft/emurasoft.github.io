@@ -43,3 +43,6 @@
 - [刪除找到的字串醒目提示](search_erase)
 - [計算單字出現的次數](search_extract_frequent)
 - [尋找隱形字元](search_invisible)
+- [同時尋找或取代多個單字](search_batch)
+- [將所有符合項目複製到新文件](search_extract)
+- [尋找拼法不同的文字](search_fuzzy)

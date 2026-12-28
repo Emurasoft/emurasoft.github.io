@@ -15,3 +15,4 @@
 
 - [줄 바꿈 모드를 변경하려면](../view/view_wrap)
 - [**일반** 페이지](../../dlg/properties/general/index)
+- [가이드 선을 표시하려면](../view/view_guides)

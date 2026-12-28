@@ -26,3 +26,4 @@
 
 - [安装和注册指南](../registration/index)
 - [版本历史记录](../../history/index)
+- [如果 EmEditor 无法正常工作](../troubleshoot/index)

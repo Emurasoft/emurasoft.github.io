@@ -12,3 +12,7 @@
 ## To Convert Only Some Words
 
 [Replace](../search/search_replace) with a regular expression. In **Replace with**, `\U` starts uppercase, and `\L` starts lowercase. See [Regular Expression Search Examples](../search/search_reg_exp_ex).
+
+## See Also
+
+- [To Convert Between Full-Width and Half-Width Characters](edit_width)

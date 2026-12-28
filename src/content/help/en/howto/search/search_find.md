@@ -43,3 +43,6 @@ To hide the lines that do not match, use the [filter](search_filter).
 - [To Remove the Highlight from Found Strings](search_erase)
 - [To Count How Often Words Appear](search_extract_frequent)
 - [To Find Invisible Characters](search_invisible)
+- [To Find or Replace Several Words at Once](search_batch)
+- [To Copy All the Matches to a New Document](search_extract)
+- [To Find Text with Different Spellings](search_fuzzy)

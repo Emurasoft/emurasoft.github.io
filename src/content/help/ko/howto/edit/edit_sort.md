@@ -18,6 +18,9 @@ EmEditor에서는 텍스트 파일의 줄이나 CSV 파일의 행을 텍스트, 
 | 줄의 길이 | [**최단 길이부터 최장 길이로 정렬**](../../cmd/sort/sort_length_a) 또는 [**최장 길이부터 최단 길이로 정렬**](../../cmd/sort/sort_length_d) |
 | 값이 나타나는 횟수 | [**발생 횟수 오름차순 정렬**](../../cmd/sort/sort_occurrence_a) 또는 [**발생 횟수 내림차순 정렬**](../../cmd/sort/sort_occurrence_d) |
 | 현재 줄과 비슷한 정도(표기가 조금씩 다른 값을 찾을 때) | [**유사도로 정렬**](../../cmd/sort/sort_similarity) |
+| IPv4 주소 | [**오름차순으로 IPv4 주소 정렬**](../../cmd/sort/sort_ipv4_a) 또는 [**내림차순으로 IPv4 주소 정렬**](../../cmd/sort/sort_ipv4_d) |
+| 현재 순서의 반대 | [**역순으로 정렬**](../../cmd/sort/sort_reverse) |
+| 무작위 순서 | [**무작위 정렬**](../../cmd/sort/sort_random) |
 
 이전 순서로 되돌리려면 **Ctrl+Z**(Mac에서는 **⌘Z**)를 누릅니다.
 
@@ -52,3 +55,4 @@ EmEditor에서는 텍스트 파일의 줄이나 CSV 파일의 행을 텍스트, 
 - [**정렬** 명령](../../cmd/sort/index)
 - [중복된 줄을 제거하려면](edit_duplicates)
 - [CSV 파일을 보고 편집하려면](edit_csv)
+- [줄을 이동, 복사 또는 삭제하려면](edit_lines)

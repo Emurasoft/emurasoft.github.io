@@ -19,3 +19,5 @@
 
 - [줄 바꿈된 줄을 들여쓰려면](../customize/wrap_indent)
 - [줄을 주석으로 처리하려면](edit_comment)
+- [JSON 및 기타 소스 코드의 서식을 지정하려면](edit_format)
+- [가이드 선을 표시하려면](../view/view_guides)

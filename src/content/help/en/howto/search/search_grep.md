@@ -30,3 +30,4 @@ Move the cursor to a line of the results, and press **F10** (**⌃⌘J** on a Ma
 - [**Find in Files** dialog box](../../dlg/find_in_files/index)
 - [To Replace in Files](search_replace_files)
 - [To Use Regular Expressions](search_regexp)
+- [To Find Text with Different Spellings](search_fuzzy)

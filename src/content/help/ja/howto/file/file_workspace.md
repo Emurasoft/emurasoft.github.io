@@ -37,3 +37,4 @@
 - [\[ワークスペース\] ページ](../../dlg/customize/workspace/index)
 - [\[ファイル\] コマンド](../../cmd/file/index)
 - [タブを使用するには](../window/window_tab)
+- [EmEditor の起動時の動作を変更するには](../customize/start_window)

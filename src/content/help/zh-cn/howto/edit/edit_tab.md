@@ -19,3 +19,5 @@ EmEditor 不会将所选文本替换为制表符，而是移动所有选中的�
 
 - [缩进自动换行的行](../customize/wrap_indent)
 - [将行转换为注释](edit_comment)
+- [格式化 JSON 和其他源代码](edit_format)
+- [显示参考线](../view/view_guides)

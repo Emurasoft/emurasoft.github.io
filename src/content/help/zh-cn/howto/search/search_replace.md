@@ -39,3 +39,4 @@
 - [“替换”对话框](../../dlg/replace/index)
 - [查找文本字符串](search_find)
 - [正则表达式语法](search_regexp_syntax)
+- [一次查找或替换多个单词](search_batch)

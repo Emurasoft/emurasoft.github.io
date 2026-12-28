@@ -39,3 +39,4 @@
 - [**바꾸기** 대화 상자](../../dlg/replace/index)
 - [텍스트 문자열을 찾으려면](search_find)
 - [정규식 구문](search_regexp_syntax)
+- [여러 단어를 한 번에 찾거나 바꾸려면](search_batch)

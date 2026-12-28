@@ -30,3 +30,4 @@ EmEditor에서는 파일을 열지 않고 폴더에 있는 모든 파일을 검�
 - [**파일 내 찾기** 대화 상자](../../dlg/find_in_files/index)
 - [파일 내에서 바꾸려면](search_replace_files)
 - [정규식을 사용하려면](search_regexp)
+- [철자가 다른 텍스트를 찾으려면](search_fuzzy)

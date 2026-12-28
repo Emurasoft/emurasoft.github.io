@@ -16,3 +16,4 @@
 - [變更檔案的編碼](file_encoding)
 - [自動儲存檔案](file_auto_save)
 - [建立備份](file_backup)
+- [在受保護的資料夾中儲存檔案](file_protected)

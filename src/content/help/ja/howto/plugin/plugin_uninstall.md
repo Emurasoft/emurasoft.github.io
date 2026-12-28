@@ -15,3 +15,4 @@
 ## 関連項目
 
 - [プラグインをインストールするには](plugin_install)
+- [EmEditor が正しく動作しない場合は](../troubleshoot/index)

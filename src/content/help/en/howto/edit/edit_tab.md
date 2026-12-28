@@ -19,3 +19,5 @@ Select the lines, and select [**Tabify**](../../cmd/convert/tabify) or [**Untabi
 
 - [To Indent Wrapped Lines](../customize/wrap_indent)
 - [To Comment Out Lines](edit_comment)
+- [To Format JSON and Other Source Code](edit_format)
+- [To Show Guide Lines](../view/view_guides)

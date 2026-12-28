@@ -37,3 +37,4 @@
 - [**工作區** 頁面](../../dlg/customize/workspace/index)
 - [**檔案** 命令](../../cmd/file/index)
 - [使用索引標籤](../window/window_tab)
+- [變更 EmEditor 的啟動方式](../customize/start_window)

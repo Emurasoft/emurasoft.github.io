@@ -18,6 +18,9 @@ EmEditor 可以按文本、数字、日期、长度等对文本文件的行或 C
 | 行的长度 | [**按文本长度从短到长排序**](../../cmd/sort/sort_length_a) 或 [**按文本长度从长到短排序**](../../cmd/sort/sort_length_d) |
 | 值出现的次数 | [**按出现次数升序排序**](../../cmd/sort/sort_occurrence_a) 或 [**按出现次数降序排序**](../../cmd/sort/sort_occurrence_d) |
 | 与当前行的相似程度（用于查找不同的写法） | [**按相似度排序**](../../cmd/sort/sort_similarity) |
+| IPv4 地址 | [**IPv4 地址升序排序**](../../cmd/sort/sort_ipv4_a) 或 [**IPv4 地址降序排序**](../../cmd/sort/sort_ipv4_d) |
+| 与当前顺序相反 | [**反向排序**](../../cmd/sort/sort_reverse) |
+| 随机顺序 | [**随机排序**](../../cmd/sort/sort_random) |
 
 要恢复之前的顺序，请按 **Ctrl+Z**（Mac 上为 **⌘Z**）。
 
@@ -52,3 +55,4 @@ EmEditor 可以按文本、数字、日期、长度等对文本文件的行或 C
 - [**排序** 命令](../../cmd/sort/index)
 - [删除重复的行](edit_duplicates)
 - [查看和编辑 CSV 文件](edit_csv)
+- [移动、复制或删除行](edit_lines)

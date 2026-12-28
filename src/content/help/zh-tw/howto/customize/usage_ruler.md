@@ -15,3 +15,4 @@
 
 - [變更換行方式](../view/view_wrap)
 - [**一般** 頁面](../../dlg/properties/general/index)
+- [顯示輔助線](../view/view_guides)

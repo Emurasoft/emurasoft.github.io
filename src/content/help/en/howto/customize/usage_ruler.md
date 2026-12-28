@@ -15,3 +15,4 @@ If long lines are wrapped, EmEditor can count each row of the window or each lin
 
 - [To Change Wrapping Mode](../view/view_wrap)
 - [**General** page](../../dlg/properties/general/index)
+- [To Show Guide Lines](../view/view_guides)

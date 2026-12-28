@@ -33,3 +33,4 @@
 - [正则表达式语法](search_regexp_syntax)
 - [正则表达式搜索示例](search_reg_exp_ex)
 - [替换表达式语法](replacement_expression_syntax)
+- [将所有匹配项复制到新文档](search_extract)

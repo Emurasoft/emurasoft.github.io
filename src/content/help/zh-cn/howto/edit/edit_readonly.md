@@ -11,3 +11,4 @@
 ## 另请参阅
 
 - [只编辑文档的一部分](edit_narrowing)
+- [在受保护的文件夹中保存文件](../file/file_protected)

@@ -11,3 +11,4 @@
 ## 참조
 
 - [문서의 일부만 편집하려면](edit_narrowing)
+- [보호된 폴더에 파일을 저장하려면](../file/file_protected)

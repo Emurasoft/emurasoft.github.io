@@ -32,3 +32,4 @@
 - [매크로를 기록하거나 실행하려면](macro_record)
 - [매크로 참조](../../macro/index)
 - [Mac의 매크로](../mac/mac_macros)
+- [매크로를 작성하려면](macro_write)

@@ -39,3 +39,4 @@ You can also change the case of the text or calculate with numbers. See [Replace
 - [**Replace** dialog box](../../dlg/replace/index)
 - [To Find a Text String](search_find)
 - [Regular Expression Syntax](search_regexp_syntax)
+- [To Find or Replace Several Words at Once](search_batch)

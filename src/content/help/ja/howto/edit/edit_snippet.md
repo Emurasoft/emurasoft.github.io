@@ -21,3 +21,4 @@
 
 - [\[スニペット\] ページ](../../dlg/customize/snippets/index)
 - [マクロを記録、実行するには](../macro/macro_record)
+- [日付や別のファイルの内容を挿入するには](edit_insert)

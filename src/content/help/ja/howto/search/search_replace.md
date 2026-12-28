@@ -39,3 +39,4 @@
 - [\[置換\] ダイアログ ボックス](../../dlg/replace/index)
 - [検索するには](search_find)
 - [正規表現の構文](search_regexp_syntax)
+- [複数の単語を一度に検索または置換するには](search_batch)

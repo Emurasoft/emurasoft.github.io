@@ -30,3 +30,4 @@ Mac에서는 **Ctrl** 대신 **⌘** 키를, **Alt** 대신 **⌥** 키를 누�
 - [문서 전체를 선택하려면](edit_all)
 - [커서 위치를 이동하려면](edit_cursor)
 - [책갈피를 사용하려면](edit_bookmark)
+- [여러 줄을 한 번에 편집하려면](edit_multiple)

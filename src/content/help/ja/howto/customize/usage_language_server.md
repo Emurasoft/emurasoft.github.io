@@ -10,6 +10,8 @@ HTML、CSS、JSON、JavaScript、Perl のサーバーは、EmEditor に含まれ
 4. \[文書タイプ\] の一覧で、言語を選択します。
 5. \[入力候補一覧を表示する\] と \[ポイントした時、ツール チップを表示する\] をチェックし、\[OK\] をクリックします。
 
+HTML、CSS、JSON、JavaScript、Perl のファイルでは、これらのオプションは初めからチェックされています。
+
 C/C++ と Python では、先にサーバーをインストールします。[\[言語サーバー\] ページ](../../dlg/properties/language_server/index)を参照してください。
 
 ## できること
@@ -34,3 +36,4 @@ C/C++ と Python では、先にサーバーをインストールします。[\[
 
 - [行をコメントにするには](../edit/edit_comment)
 - [指定する単語を強調表示するには](usage_hilite)
+- [JSON などのソース コードを整形するには](../edit/edit_format)

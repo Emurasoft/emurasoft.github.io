@@ -32,3 +32,4 @@ You can also run a macro with the `/mf` [command line option](../file/file_comma
 - [To Record or Run a Macro](macro_record)
 - [Macro Reference](../../macro/index)
 - [Macros on a Mac](../mac/mac_macros)
+- [To Write a Macro](macro_write)

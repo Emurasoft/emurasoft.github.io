@@ -27,3 +27,4 @@ On the **View** menu, select [**Line Numbers**](../../cmd/view/view_line_numbers
 
 - [**Insert Numbering** dialog box](../../dlg/insert_numbering/index)
 - [To View and Edit CSV Files](edit_csv)
+- [To Edit Many Lines at Once](edit_multiple)

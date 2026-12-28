@@ -79,3 +79,4 @@
 - [**搜尋** 命令](../../cmd/search/index)
 - [尋找一個文字字串](search_find)
 - [檢視和編輯 CSV 檔案](../edit/edit_csv)
+- [將所有符合項目複製到新文件](search_extract)

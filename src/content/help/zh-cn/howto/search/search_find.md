@@ -43,3 +43,6 @@
 - [删除找到的字符串高亮](search_erase)
 - [统计单词出现的次数](search_extract_frequent)
 - [查找不可见字符](search_invisible)
+- [一次查找或替换多个单词](search_batch)
+- [将所有匹配项复制到新文档](search_extract)
+- [查找拼写不同的文本](search_fuzzy)

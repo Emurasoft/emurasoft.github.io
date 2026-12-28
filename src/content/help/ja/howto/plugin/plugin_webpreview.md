@@ -21,3 +21,4 @@ Web プレビュー プラグインは、現在の HTML 文書または Markdown
 ## 関連項目
 
 - [Markdown 文書を編集するには](../edit/edit_markdown)
+- [HTML を編集するには](../edit/edit_html)

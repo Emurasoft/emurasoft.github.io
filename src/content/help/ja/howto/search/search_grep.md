@@ -30,3 +30,4 @@ EmEditor では、ファイルを開かずに、フォルダー内のすべて�
 - [\[ファイルから検索\] ダイアログ ボックス](../../dlg/find_in_files/index)
 - [ファイルから置換するには](search_replace_files)
 - [正規表現を使用するには](search_regexp)
+- [つづりや表記の異なる文字列を検索するには (あいまい一致)](search_fuzzy)

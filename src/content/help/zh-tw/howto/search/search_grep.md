@@ -30,3 +30,4 @@ EmEditor 會列出每個符合項目及其檔案名稱和行號。
 - [「多檔尋找」對話方塊](../../dlg/find_in_files/index)
 - [在多個檔案中取代](search_replace_files)
 - [使用規則運算式](search_regexp)
+- [尋找拼法不同的文字](search_fuzzy)

@@ -22,3 +22,4 @@ EmEditor 使用配置中的注释标记，例如 `//` 或 `#`。
 
 - [更改缩进](edit_tab)
 - [使用代码完成和其他源代码辅助功能](../customize/usage_language_server)
+- [查找配对的括号和标签](edit_bracket)

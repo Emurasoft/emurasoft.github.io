@@ -30,3 +30,4 @@
 - [选择整个文档](edit_all)
 - [移动光标](edit_cursor)
 - [使用书签](edit_bookmark)
+- [同时编辑多行](edit_multiple)

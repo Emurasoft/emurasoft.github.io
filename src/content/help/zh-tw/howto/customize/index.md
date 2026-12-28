@@ -7,7 +7,9 @@
 config_backup
 config_new
 config_select
+editorconfig
 smooth_scroll
+start_window
 syntax_file
 tools_external
 usage_clearhistory
@@ -23,6 +25,7 @@ usage_language
 usage_language_server
 usage_linespace
 usage_overwrite
+usage_proxy
 usage_quotecolor
 usage_ruler
 virtual_space

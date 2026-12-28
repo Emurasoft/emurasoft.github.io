@@ -26,3 +26,5 @@
 - [ダブルクリックでファイルを EmEditor で開くには](file_associate_all)
 - [高速ビュー モードで巨大ファイルを開いて編集する](file_fast_view)
 - [コマンド ラインを指定するには](file_commandline)
+- [よく使うファイルやフォルダーを開くには](file_favorite)
+- [ファイルのパスをコピーする、またはフォルダーを開くには](file_path)

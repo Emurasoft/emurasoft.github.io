@@ -32,3 +32,4 @@
 - [錄製或執行巨集](macro_record)
 - [巨集參考](../../macro/index)
 - [Mac 上的巨集](../mac/mac_macros)
+- [撰寫巨集](macro_write)

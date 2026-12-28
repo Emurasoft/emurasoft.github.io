@@ -14,3 +14,4 @@
 
 - [開啟一個已存在的檔案](file_open)
 - [使用檔案總管外掛程式](../plugin/plugin_explorer)
+- [開啟常用的檔案和資料夾](file_favorite)

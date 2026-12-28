@@ -26,3 +26,5 @@
 - [双击时用 EmEditor 打开文件](file_associate_all)
 - [以快速查看模式打开和编辑超大文件](file_fast_view)
 - [使用命令行选项](file_commandline)
+- [打开常用的文件和文件夹](file_favorite)
+- [复制文件的路径或打开其文件夹](file_path)

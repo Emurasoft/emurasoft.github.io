@@ -10,6 +10,8 @@ The servers for HTML, CSS, JSON, JavaScript, and Perl come with EmEditor.
 4. In the **Document Type** list, select the language.
 5. Select **Show completion list** and **Show hover tooltip**, and click **OK**.
 
+For HTML, CSS, JSON, JavaScript, and Perl files, these options are already selected.
+
 For C/C++ and Python, first install the server. See the [**Language Server** page](../../dlg/properties/language_server/index).
 
 ## What You Can Do
@@ -34,3 +36,4 @@ The [Word Complete plug-in](../plugin/plugin_wordcomplete) suggests the words of
 
 - [To Comment Out Lines](../edit/edit_comment)
 - [To Highlight Specified Words](usage_hilite)
+- [To Format JSON and Other Source Code](../edit/edit_format)

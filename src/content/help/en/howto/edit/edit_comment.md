@@ -22,3 +22,4 @@ EmEditor uses the comment marks of the configuration, such as `//` or `#`.
 
 - [To Change the Indentation](edit_tab)
 - [To Use Code Completion and Other Help for Source Code](../customize/usage_language_server)
+- [To Find Matching Brackets and Tags](edit_bracket)

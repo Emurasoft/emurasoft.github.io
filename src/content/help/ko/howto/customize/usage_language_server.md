@@ -10,6 +10,8 @@ HTML, CSS, JSON, JavaScript, Perl용 서버는 EmEditor에 포함되어 있습�
 4. **문서 유형** 목록에서 언어를 선택합니다.
 5. **완성 목록 표시**와 **호버 도구 설명 표시**를 선택하고 **확인**을 클릭합니다.
 
+HTML, CSS, JSON, JavaScript, Perl 파일에서는 이러한 옵션이 처음부터 선택되어 있습니다.
+
 C/C++ 및 Python의 경우 먼저 서버를 설치합니다. [**언어 서버** 페이지](../../dlg/properties/language_server/index)를 참조하십시오.
 
 ## 할 수 있는 작업
@@ -34,3 +36,4 @@ EmEditor가 각 오류 아래에 빨간색 물결선을 표시합니다. 오류�
 
 - [줄을 주석으로 처리하려면](../edit/edit_comment)
 - [지정한 단어를 강조 표시하려면](usage_hilite)
+- [JSON 및 기타 소스 코드의 서식을 지정하려면](../edit/edit_format)

@@ -34,3 +34,4 @@ Mac의 경우 [Mac에서 설정을 옮기고 동기화하려면](../mac/mac_sett
 
 - [**가져오기 및 내보내기** 마법사](../../dlg/import_export/index)
 - [새 구성을 만들려면](config_new)
+- [EmEditor가 예상대로 작동하지 않으면](../troubleshoot/index)

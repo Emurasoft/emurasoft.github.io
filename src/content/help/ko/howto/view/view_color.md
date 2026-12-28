@@ -22,3 +22,4 @@
 
 - [지정한 단어를 강조 표시하려면](../customize/usage_hilite)
 - [글꼴을 변경하려면](view_font)
+- [가이드 선을 표시하려면](view_guides)

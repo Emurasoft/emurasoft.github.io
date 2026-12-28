@@ -26,3 +26,4 @@ Unicode 可以用两种方式表示同一个字符。例如，“é”可以是�
 
 - [更改文件的编码](../file/file_encoding)
 - [查看字符的代码](../view/view_watch)
+- [编辑 HTML](edit_html)

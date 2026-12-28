@@ -22,3 +22,4 @@ EmEditor 會使用組態中的註解符號，例如 `//` 或 `#`。
 
 - [變更縮排](edit_tab)
 - [使用程式碼自動完成和其他原始碼輔助功能](../customize/usage_language_server)
+- [尋找對應的括弧和標籤](edit_bracket)

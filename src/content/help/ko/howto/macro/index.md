@@ -8,4 +8,5 @@ EmEditor Professional에서는 매크로를 파일로 저장할 수 있습니다
 :maxdepth: 1
 macro_record
 macro_run
+macro_write
 ```

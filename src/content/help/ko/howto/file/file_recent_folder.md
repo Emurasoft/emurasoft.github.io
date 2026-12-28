@@ -14,3 +14,4 @@
 
 - [기존 파일을 열려면](file_open)
 - [탐색기 플러그 인을 사용하려면](../plugin/plugin_explorer)
+- [자주 사용하는 파일과 폴더를 열려면](file_favorite)

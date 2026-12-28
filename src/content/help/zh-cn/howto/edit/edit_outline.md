@@ -25,3 +25,4 @@ EmEditor 根据大括号、行首的空格或你指定的字符串来识别各�
 
 - [只编辑文档的一部分](edit_narrowing)
 - [使用书签](edit_bookmark)
+- [查找配对的括号和标签](edit_bracket)

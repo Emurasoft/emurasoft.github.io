@@ -22,3 +22,4 @@ EmEditor는 `//` 또는 `#`과 같이 구성에 설정된 주석 기호를 사�
 
 - [들여쓰기를 변경하려면](edit_tab)
 - [코드 완성 등 소스 코드 작성에 도움이 되는 기능을 사용하려면](../customize/usage_language_server)
+- [짝이 맞는 괄호와 태그를 찾으려면](edit_bracket)

@@ -43,3 +43,6 @@
 - [検索文字列の強調を解除するには](search_erase)
 - [単語の出現回数を数えるには](search_extract_frequent)
 - [目に見えない文字を見つけるには](search_invisible)
+- [複数の単語を一度に検索または置換するには](search_batch)
+- [一致する文字列をすべて新しい文書にコピーするには](search_extract)
+- [つづりや表記の異なる文字列を検索するには (あいまい一致)](search_fuzzy)

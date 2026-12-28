@@ -21,3 +21,4 @@
 
 - [**程式碼片段** 頁面](../../dlg/customize/snippets/index)
 - [錄製或執行巨集](../macro/macro_record)
+- [插入日期或其他檔案](edit_insert)

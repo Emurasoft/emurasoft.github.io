@@ -30,3 +30,4 @@ To select the same word in other places, select it, and use one of these command
 - [To Select the Entire Document](edit_all)
 - [To Move the Cursor](edit_cursor)
 - [To Use Bookmarks](edit_bookmark)
+- [To Edit Many Lines at Once](edit_multiple)

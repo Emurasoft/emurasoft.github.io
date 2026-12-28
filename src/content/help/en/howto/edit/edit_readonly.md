@@ -11,3 +11,4 @@ The status bar shows **READ** when the document is read-only. The file can also 
 ## See Also
 
 - [To Edit Only a Part of a Document](edit_narrowing)
+- [To Save a File in a Protected Folder](../file/file_protected)

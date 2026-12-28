@@ -22,3 +22,4 @@
 
 - [醒目提示指定的單字](../customize/usage_hilite)
 - [變更字型](view_font)
+- [顯示輔助線](view_guides)

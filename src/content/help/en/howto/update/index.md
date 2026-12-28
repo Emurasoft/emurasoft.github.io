@@ -26,3 +26,4 @@ Your settings stay the same after an update.
 
 - [Installation and Registration Guide](../registration/index)
 - [Version history](../../history/index)
+- [If EmEditor Does Not Work as Expected](../troubleshoot/index)

@@ -20,3 +20,5 @@
 
 - [줄 바꿈 모드를 변경하려면](../view/view_wrap)
 - [개행 문자를 지정하려면](../search/search_nl)
+- [줄을 이동, 복사 또는 삭제하려면](edit_lines)
+- [불필요한 공백과 빈 줄을 제거하려면](edit_spaces)

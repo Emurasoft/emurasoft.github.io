@@ -26,3 +26,5 @@
 - [두 번 클릭하여 EmEditor에서 파일을 열려면](file_associate_all)
 - [빠른 보기 모드에서 대용량 파일을 열고 편집하려면](file_fast_view)
 - [명령 줄 옵션 사용](file_commandline)
+- [자주 사용하는 파일과 폴더를 열려면](file_favorite)
+- [파일의 경로를 복사하거나 폴더를 열려면](file_path)

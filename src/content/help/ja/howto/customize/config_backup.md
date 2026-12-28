@@ -34,3 +34,4 @@ Mac については、[Mac で設定を移行、同期するには](../mac/mac_s
 
 - [\[インポートとエクスポート\] ウィザード](../../dlg/import_export/index)
 - [新しい構成を作成するには](config_new)
+- [EmEditor が正しく動作しない場合は](../troubleshoot/index)

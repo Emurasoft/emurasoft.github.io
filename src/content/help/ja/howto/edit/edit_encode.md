@@ -26,3 +26,4 @@ Unicode では、同じ文字を 2 通りの方法で表せることがありま
 
 - [ファイルのエンコードを変更するには](../file/file_encoding)
 - [文字コードを表示するには](../view/view_watch)
+- [HTML を編集するには](edit_html)

@@ -33,3 +33,4 @@
 - [정규식 구문](search_regexp_syntax)
 - [정규식 검색 예시](search_reg_exp_ex)
 - [바꾸기 식 구문](replacement_expression_syntax)
+- [일치하는 모든 항목을 새 문서로 복사하려면](search_extract)

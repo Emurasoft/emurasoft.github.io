@@ -15,3 +15,4 @@
 ## 另請參閱
 
 - [安裝外掛程式](plugin_install)
+- [如果 EmEditor 無法正常運作](../troubleshoot/index)

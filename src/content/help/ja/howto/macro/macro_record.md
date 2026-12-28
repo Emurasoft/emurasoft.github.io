@@ -34,3 +34,4 @@
 - [マクロ リファレンス](../../macro/index)
 - [\[マクロ一時オプション\] ダイアログ ボックス](../../dlg/macro_temp_options/index)
 - [マクロ ファイルを実行するには](macro_run)
+- [マクロを書くには](macro_write)

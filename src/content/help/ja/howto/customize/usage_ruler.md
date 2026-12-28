@@ -15,3 +15,4 @@
 
 - [行の折り返し位置を変更するには](../view/view_wrap)
 - [\[基本\] ページ](../../dlg/properties/general/index)
+- [ガイド線を表示するには](../view/view_guides)

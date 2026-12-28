@@ -34,3 +34,4 @@
 - [巨集參考](../../macro/index)
 - [「巨集暫時選項」對話方塊](../../dlg/macro_temp_options/index)
 - [執行巨集檔案](macro_run)
+- [撰寫巨集](macro_write)

@@ -75,3 +75,4 @@
 - \[カスタマイズ\] ダイアログ ボックスの [\[高速ビュー\] ページ](../../dlg/customize/fast_view/index)
 - **Document** オブジェクトの [**FastView** プロパティ](../../macro/document/fast_view)
 - [巨大ファイルの一部だけを開くには](file_large_part)
+- [別のプログラムが変更するファイルを監視するには](file_follow)

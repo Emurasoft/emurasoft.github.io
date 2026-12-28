@@ -14,3 +14,4 @@
 
 - [既存のファイルを開くには](file_open)
 - [\[エクスプローラー\] プラグインの使い方](../plugin/plugin_explorer)
+- [よく使うファイルやフォルダーを開くには](file_favorite)

@@ -7,10 +7,13 @@ How to...
 batch_vs_bulk
 number_range_syntax
 replacement_expression_syntax
+search_batch
 search_erase
+search_extract
 search_extract_frequent
 search_filter
 search_find
+search_fuzzy
 search_grep
 search_invisible
 search_nl

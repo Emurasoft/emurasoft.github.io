@@ -32,3 +32,4 @@
 - [录制或运行宏](macro_record)
 - [宏参考](../../macro/index)
 - [Mac 上的宏](../mac/mac_macros)
+- [编写宏](macro_write)

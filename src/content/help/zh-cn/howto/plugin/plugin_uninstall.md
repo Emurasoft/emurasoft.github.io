@@ -15,3 +15,4 @@
 ## 另请参阅
 
 - [安装插件](plugin_install)
+- [如果 EmEditor 无法正常工作](../troubleshoot/index)

@@ -15,3 +15,4 @@ If you do not need a plug-in, you can turn it off. You can turn it on again late
 ## See Also
 
 - [To Install Plug-ins](plugin_install)
+- [If EmEditor Does Not Work as Expected](../troubleshoot/index)

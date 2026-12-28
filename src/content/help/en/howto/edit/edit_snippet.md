@@ -21,3 +21,4 @@ Use the [Snippets plug-in](../plugin/plugin_snippets) to:
 
 - [**Snippets** page](../../dlg/customize/snippets/index)
 - [To Record or Run a Macro](../macro/macro_record)
+- [To Insert the Date or Another File](edit_insert)

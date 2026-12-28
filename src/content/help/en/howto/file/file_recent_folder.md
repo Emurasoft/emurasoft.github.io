@@ -14,3 +14,4 @@ Right-click the tab of the document, and select **Open from This Folder**. To se
 
 - [To Open an Existing File](file_open)
 - [To Use Explorer Plug-in](../plugin/plugin_explorer)
+- [To Open Files and Folders That You Use Often](file_favorite)

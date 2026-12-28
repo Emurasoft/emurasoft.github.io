@@ -30,3 +30,4 @@
 - [選擇整個文件](edit_all)
 - [移動游標位置](edit_cursor)
 - [使用書籤](edit_bookmark)
+- [同時編輯多行](edit_multiple)

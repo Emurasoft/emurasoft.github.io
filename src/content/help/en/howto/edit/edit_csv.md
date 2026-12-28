@@ -98,3 +98,4 @@ These commands on the **CSV** \> **Advanced** submenu repair the whole file at o
 - [To Compare Two Documents](edit_compare)
 - [To Join Two CSV Files](edit_csv_join)
 - [To Make a Pivot Table](edit_csv_pivot)
+- [To Split, Combine, or Rearrange CSV Columns](edit_csv_columns)

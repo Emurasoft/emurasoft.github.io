@@ -19,3 +19,5 @@ EmEditor 不會將選取的文字取代為定位字元，而是移動所有選�
 
 - [啟用換行縮排](../customize/wrap_indent)
 - [將行變為註解](edit_comment)
+- [格式化 JSON 和其他原始碼](edit_format)
+- [顯示輔助線](../view/view_guides)

@@ -33,3 +33,4 @@ For example, to change "John Smith" to "Smith, John":
 - [Regular Expression Syntax](search_regexp_syntax)
 - [Regular Expression Search Examples](search_reg_exp_ex)
 - [Replacement Expression Syntax](replacement_expression_syntax)
+- [To Copy All the Matches to a New Document](search_extract)

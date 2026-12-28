@@ -22,3 +22,4 @@
 
 - [指定する単語を強調表示するには](../customize/usage_hilite)
 - [フォントを変更するには](view_font)
+- [ガイド線を表示するには](view_guides)

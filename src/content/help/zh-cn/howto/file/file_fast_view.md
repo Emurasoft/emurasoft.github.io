@@ -75,3 +75,4 @@
 - **自定义** 对话框的 [**快速查看** 页面](../../dlg/customize/fast_view/index)
 - **Document** 对象的 [**FastView** 属性](../../macro/document/fast_view)
 - [打开大文件的一部分](file_large_part)
+- [查看其他程序正在更改的文件](file_follow)

@@ -21,3 +21,4 @@ To go back to the text from the plug-in, press **F6** or **Esc**.
 ## See Also
 
 - [To Edit Markdown Documents](../edit/edit_markdown)
+- [To Edit HTML](../edit/edit_html)

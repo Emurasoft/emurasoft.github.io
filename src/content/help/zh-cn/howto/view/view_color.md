@@ -22,3 +22,4 @@
 
 - [高亮指定的单词](../customize/usage_hilite)
 - [更改字体](view_font)
+- [显示参考线](view_guides)

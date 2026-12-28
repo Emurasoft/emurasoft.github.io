@@ -20,3 +20,5 @@
 
 - [變更換行方式](../view/view_wrap)
 - [指定換行符號](../search/search_nl)
+- [移動、複製或刪除行](edit_lines)
+- [刪除多餘的空格和空行](edit_spaces)

@@ -6,4 +6,5 @@ EmEditor Professional では、マクロをファイルに保存することが�
 :maxdepth: 1
 macro_record
 macro_run
+macro_write
 ```

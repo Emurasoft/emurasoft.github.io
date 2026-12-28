@@ -79,3 +79,4 @@ To filter by a long list of strings, save the strings in a text file, one on eac
 - [**Search** commands](../../cmd/search/index)
 - [To Find a String](search_find)
 - [To View and Edit CSV Files](../edit/edit_csv)
+- [To Copy All the Matches to a New Document](search_extract)

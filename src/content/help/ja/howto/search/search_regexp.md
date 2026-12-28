@@ -33,3 +33,4 @@
 - [正規表現構文](search_regexp_syntax)
 - [正規表現による検索例](search_reg_exp_ex)
 - [置換表現構文](replacement_expression_syntax)
+- [一致する文字列をすべて新しい文書にコピーするには](search_extract)

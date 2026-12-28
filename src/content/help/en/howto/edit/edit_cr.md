@@ -20,3 +20,5 @@ The last two commands keep empty lines, so the paragraphs stay apart.
 
 - [To Change Wrapping Mode](../view/view_wrap)
 - [To Specify Newline Characters](../search/search_nl)
+- [To Move, Copy, or Delete Lines](edit_lines)
+- [To Remove Extra Spaces and Empty Lines](edit_spaces)

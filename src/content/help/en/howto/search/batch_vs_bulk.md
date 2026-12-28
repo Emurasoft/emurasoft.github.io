@@ -31,3 +31,7 @@ as you expect.
 **Bulk Replace All** will replace much faster than **Batch Replace All**. In our test, **Bulk Replace All** completed 6310 times faster than **Batch Replace All** when one million search/replace pairs existed (See [Version 21.7](../../history/v21_7) for test results).
 
 **Bulk Replace All** does not support fuzzy matching or strings including newlines. In Version 21.8 or later, it supports regular expressions and number ranges.
+
+## See Also
+
+- [To Find or Replace Several Words at Once](search_batch)

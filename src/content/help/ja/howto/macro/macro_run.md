@@ -32,3 +32,4 @@ Web ページや AI からコピーしたマクロを実行するには、\[マ�
 - [マクロを記録、実行するには](macro_record)
 - [マクロ リファレンス](../../macro/index)
 - [Mac のマクロ](../mac/mac_macros)
+- [マクロを書くには](macro_write)
