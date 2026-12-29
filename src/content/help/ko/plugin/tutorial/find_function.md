@@ -80,3 +80,5 @@
 - [인라인 함수](../macro/index)
 - [메시지](../message/index)
 - [매크로에서 플러그 인으로 (튜토리얼)](from_macro)
+- [선택 영역 다루기 (튜토리얼)](selections)
+- [표 정렬 및 필터링 (튜토리얼)](table)

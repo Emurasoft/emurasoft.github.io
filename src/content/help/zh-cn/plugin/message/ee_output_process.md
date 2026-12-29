@@ -26,7 +26,7 @@ lParam = (LPARAM) (PROCESS_INFO*) pProcessInfo;
 | FLAG\_INSERT\_VIEW | 把输出插入到文档的光标位置处，而不是输出栏中。 |
 | FLAG\_KEEP\_DEST\_RETURN\_TYPE | 与 FLAG\_INSERT\_VIEW 一起使用时，把输出的换行转换为文档的换行方式。 |
 | FLAG\_STDIN | 不启动程序。把 `pszCmdLine` 发送到已经在运行的程序的标准输入。 |
-| FLAG\_WAIT\_FINISHED | 直到程序结束才返回。 |
+| FLAG\_WAIT\_FINISHED | 直到程序结束才返回。如果同时指定 FLAG\_INSERT\_VIEW，则忽略此标志。 |
 | FLAG\_CLOSE\_ON\_EXIT | 消息返回时关闭输出栏。 |
 | FLAG\_ADD\_EOF | 在标准输入的末尾添加文件结束字符 (0x1A)。 |
 

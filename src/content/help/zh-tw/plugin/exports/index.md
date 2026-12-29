@@ -15,3 +15,5 @@
 PlugInProc 是可選的。如果缺少 OnEvents，EmEditor 不會載入該外掛程式。如果缺少其他任何函式，EmEditor 會載入該外掛程式，但在首次需要該函式時會停用該外掛程式。
 
 詳情請參考 [GitHub 上的範例外掛程式](https://github.com/Emurasoft)。
+
+如需不使用框架的簡單範例，請參閱[不使用框架的外掛程式 (教學)](../tutorial/no_framework)。

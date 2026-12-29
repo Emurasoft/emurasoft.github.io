@@ -80,3 +80,5 @@ This page lists the functions of the Plug-in Reference by task. {{win}}
 - [Inline Functions](../macro/index)
 - [Messages](../message/index)
 - [From a Macro to a Plug-in (Tutorial)](from_macro)
+- [Working with Selections (Tutorial)](selections)
+- [Sorting and Filtering a Table (Tutorial)](table)

@@ -77,6 +77,29 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+## Search Files
+
+[`Editor_FindInFiles`](../macro/editor_findinfiles) searches files that are not open. EmEditor shows the matches in a document, and the member `nTotalCount` returns how many there are.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GREP_INFO_EX gi = { 0 };
+	gi.cbSize = sizeof( gi );
+	gi.nCP = CODEPAGE_UTF8;
+	gi.nFlags = FLAG_FIND_CASE | FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
+	gi.pszFind = L"TODO";
+	gi.pszPath = L"C:\\Projects\\*.txt";
+	if( !Editor_FindInFiles( hwndView, &gi ) )  return;   // the user stopped the search
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%I64u matches", gi.nTotalCount );
+	Editor_SetStatusW( m_hWnd, sz );
+}
+```
+
+After the search, the document with the matches is the active document. Use `m_hWnd` to work with it. Each line has the path, the line number, and the text of the line. `pszPath` specifies the folder and the types of the files.
+
 ## See Also
 
 - [Editor\_FindReplace](../macro/editor_findreplace)

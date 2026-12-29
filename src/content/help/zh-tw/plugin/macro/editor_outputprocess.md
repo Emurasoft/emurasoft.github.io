@@ -36,7 +36,7 @@ BOOL Editor_OutputProcess( HWND hwnd, LPCWSTR pszAppName, LPCWSTR pszCmdLine, LP
 | FLAG\_INSERT\_VIEW | 將輸出插入到文件的游標位置，而不是輸出列。 |
 | FLAG\_KEEP\_DEST\_RETURN\_TYPE | 與 FLAG\_INSERT\_VIEW 一起使用時，將輸出的換行符轉換為文件的換行符類型。 |
 | FLAG\_STDIN | 不啟動程式。將 `pszCmdLine` 傳送到已在執行的程式的標準輸入。 |
-| FLAG\_WAIT\_FINISHED | 直到程式結束才返回。 |
+| FLAG\_WAIT\_FINISHED | 直到程式結束才返回。如果同時指定 FLAG\_INSERT\_VIEW，則忽略此旗標。 |
 | FLAG\_CLOSE\_ON\_EXIT | 函式返回時關閉輸出列。 |
 | FLAG\_ADD\_EOF | 在標準輸入的末尾新增檔案結束字元 (0x1A)。 |
 

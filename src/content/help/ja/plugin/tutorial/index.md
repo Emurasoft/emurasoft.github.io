@@ -24,10 +24,12 @@ troubleshoot
 text
 lines
 positions
+selections
 search
 undo
 mark_text
 csv
+table
 large_files
 ```
 
@@ -46,6 +48,7 @@ dropped_files
 ```{toctree}
 :maxdepth: 1
 events
+event_order
 typing
 keys
 ```
@@ -57,6 +60,7 @@ keys
 commands
 messages
 output
+external_program
 windows
 settings
 editor_settings
@@ -81,6 +85,7 @@ toolbar
 reliable
 thread
 localized
+no_framework
 share
 update_plugin
 ```

@@ -76,3 +76,4 @@ EmEditor can insert the closing bracket when the user types the opening one. If 
 - [Handling Keys (Tutorial)](keys)
 - [Responding to Events (Tutorial)](events)
 - [Events](../event/index)
+- [Order of the Events (Tutorial)](event_order)

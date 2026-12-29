@@ -43,7 +43,7 @@ sizeof( PROCESS\_INFO ) を指定する必要があります。
 | FLAG\_INSERT\_VIEW | 出力をアウトプット バーの代わりに、文書のカーソル位置に挿入します。 |
 | FLAG\_KEEP\_DEST\_RETURN\_TYPE | FLAG\_INSERT\_VIEW と共に指定した場合、出力の改行を文書の改行の種類に変換します。 |
 | FLAG\_STDIN | プログラムを開始しません。既に実行中のプログラムの標準入力に `pszCmdLine` を送ります。 |
-| FLAG\_WAIT\_FINISHED | プログラムが終了するまで戻りません。 |
+| FLAG\_WAIT\_FINISHED | プログラムが終了するまで戻りません。FLAG\_INSERT\_VIEW も指定した場合、このフラグは無視されます。 |
 | FLAG\_CLOSE\_ON\_EXIT | メッセージから戻る時に、アウトプット バーを閉じます。 |
 | FLAG\_ADD\_EOF | 標準入力の最後にファイルの終わりを示す文字 (0x1A) を追加します。 |
 

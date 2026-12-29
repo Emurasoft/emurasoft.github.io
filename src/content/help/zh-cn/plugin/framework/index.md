@@ -63,3 +63,4 @@
 - [你的第一个插件 (教程)](../tutorial/first_plugin)
 - [保存设置 (教程)](../tutorial/settings)
 - [插件和多个窗口 (教程)](../tutorial/windows)
+- [不使用框架的插件 (教程)](../tutorial/no_framework)

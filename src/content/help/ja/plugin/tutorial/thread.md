@@ -81,3 +81,4 @@ HWND m_hwndNotify = NULL;
 
 - [イベントに応答する (チュートリアル)](events)
 - [文書とファイルを処理する (チュートリアル)](documents)
+- [ほかのプログラムを実行する (チュートリアル)](external_program)

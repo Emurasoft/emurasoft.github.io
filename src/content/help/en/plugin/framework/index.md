@@ -63,3 +63,4 @@ The class must also have the constants of [CETLFrame Member Variables](../member
 - [Your First Plug-in (Tutorial)](../tutorial/first_plugin)
 - [Saving Settings (Tutorial)](../tutorial/settings)
 - [Plug-ins and Several Windows (Tutorial)](../tutorial/windows)
+- [A Plug-in without the Framework (Tutorial)](../tutorial/no_framework)

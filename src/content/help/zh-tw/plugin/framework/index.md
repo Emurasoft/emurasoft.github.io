@@ -63,3 +63,4 @@
 - [您的第一個外掛程式 (教學)](../tutorial/first_plugin)
 - [儲存設定 (教學)](../tutorial/settings)
 - [外掛程式和多個視窗 (教學)](../tutorial/windows)
+- [不使用框架的外掛程式 (教學)](../tutorial/no_framework)

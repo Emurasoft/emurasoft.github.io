@@ -41,7 +41,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	cs.pBuf = &str[0];
 	cs.cchBuf = str.size() + 1;
 	cs.pszDelimiter = L"\n";
-	cs.flags = CELL_AUTO_QUOTE | SET_COLUMN_INSERT;
+	cs.flags = CELL_AUTO_QUOTE | SET_COLUMN_INSERT | SET_COLUMN_IGNORE_INCONSISTENT;   // 마지막 줄이 비어 있을 수 있음
 	Editor_SetColumn( hwndView, &cs );
 }
 ```

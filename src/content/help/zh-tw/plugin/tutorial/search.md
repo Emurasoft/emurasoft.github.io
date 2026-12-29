@@ -77,6 +77,29 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+## 搜尋檔案
+
+[`Editor_FindInFiles`](../macro/editor_findinfiles) 搜尋未開啟的檔案。EmEditor 在文件中顯示相符項目，並在成員 `nTotalCount` 中傳回相符項目的數量。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GREP_INFO_EX gi = { 0 };
+	gi.cbSize = sizeof( gi );
+	gi.nCP = CODEPAGE_UTF8;
+	gi.nFlags = FLAG_FIND_CASE | FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
+	gi.pszFind = L"TODO";
+	gi.pszPath = L"C:\\Projects\\*.txt";
+	if( !Editor_FindInFiles( hwndView, &gi ) )  return;   // 使用者已停止搜尋
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%I64u matches", gi.nTotalCount );
+	Editor_SetStatusW( m_hWnd, sz );
+}
+```
+
+搜尋結束後，顯示相符項目的文件是使用中的文件。請使用 `m_hWnd` 處理該文件。每行包含路徑、行號和該行的文字。請在 `pszPath` 中指定要搜尋的資料夾和檔案類型。
+
 ## 另請參閱
 
 - [Editor\_FindReplace](../macro/editor_findreplace)

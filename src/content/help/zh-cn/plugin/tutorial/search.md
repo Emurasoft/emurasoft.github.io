@@ -77,6 +77,29 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+## 搜索文件
+
+[`Editor_FindInFiles`](../macro/editor_findinfiles) 搜索未打开的文件。EmEditor 在文档中显示匹配项，并在成员 `nTotalCount` 中返回匹配项的数量。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GREP_INFO_EX gi = { 0 };
+	gi.cbSize = sizeof( gi );
+	gi.nCP = CODEPAGE_UTF8;
+	gi.nFlags = FLAG_FIND_CASE | FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
+	gi.pszFind = L"TODO";
+	gi.pszPath = L"C:\\Projects\\*.txt";
+	if( !Editor_FindInFiles( hwndView, &gi ) )  return;   // 用户停止了搜索
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%I64u matches", gi.nTotalCount );
+	Editor_SetStatusW( m_hWnd, sz );
+}
+```
+
+搜索结束后，显示匹配项的文档是活动文档。请使用 `m_hWnd` 处理该文档。每行包含路径、行号和该行的文本。请在 `pszPath` 中指定要搜索的文件夹和文件类型。
+
 ## 另请参阅
 
 - [Editor\_FindReplace](../macro/editor_findreplace)

@@ -80,3 +80,5 @@
 - [内联函数](../macro/index)
 - [消息](../message/index)
 - [从宏到插件 (教程)](from_macro)
+- [处理选区 (教程)](selections)
+- [对表格进行排序和筛选 (教程)](table)

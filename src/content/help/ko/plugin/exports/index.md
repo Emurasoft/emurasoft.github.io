@@ -15,3 +15,5 @@
 PlugInProc는 선택 사항입니다. OnEvents가 없으면 EmEditor는 플러그 인을 로드하지 않습니다. 다른 함수가 없으면 EmEditor는 플러그 인을 로드하지만, 해당 함수가 처음 필요할 때 플러그 인을 사용 안 함으로 설정합니다.
 
 자세한 내용은 [GitHub의 샘플 플러그 인](https://github.com/Emurasoft)을 참조하십시오.
+
+프레임워크를 사용하지 않는 간단한 예시는 [프레임워크 없이 플러그 인 만들기 (튜토리얼)](../tutorial/no_framework)을 참조하십시오.

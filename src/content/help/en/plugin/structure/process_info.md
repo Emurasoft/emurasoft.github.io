@@ -43,7 +43,7 @@ Specifies a combination of the following values.
 | FLAG\_INSERT\_VIEW | Inserts the output into the document at the cursor position instead of the Output Bar. |
 | FLAG\_KEEP\_DEST\_RETURN\_TYPE | With FLAG\_INSERT\_VIEW, converts the newlines of the output to the newline type of the document. |
 | FLAG\_STDIN | Does not start a program. Sends `pszCmdLine` to the standard input of the program that is already running. |
-| FLAG\_WAIT\_FINISHED | Does not return until the program ends. |
+| FLAG\_WAIT\_FINISHED | Does not return until the program ends. This flag has no effect if FLAG\_INSERT\_VIEW is also specified. |
 | FLAG\_CLOSE\_ON\_EXIT | Closes the Output Bar when the message returns. |
 | FLAG\_ADD\_EOF | Adds an end-of-file character (0x1A) to the end of the standard input. |
 

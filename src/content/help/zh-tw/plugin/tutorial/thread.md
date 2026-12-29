@@ -81,3 +81,4 @@ HWND m_hwndNotify = NULL;
 
 - [回應事件 (教學)](events)
 - [處理文件和檔案 (教學)](documents)
+- [執行其他程式 (教學)](external_program)

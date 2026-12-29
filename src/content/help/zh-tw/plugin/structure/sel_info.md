@@ -31,6 +31,8 @@ typedef struct _SEL_INFO {
 
 指定所選內容的游標位置。
 
+位置是邏輯座標 (POS\_LOGICAL\_W)，從 0 開始。
+
 ## 支援版本
 
 支援 EmEditor 13 或之後的版本。`cbSize` 和 `ptCaret` 欄位是在 EmEditor 20.2 中新增的。

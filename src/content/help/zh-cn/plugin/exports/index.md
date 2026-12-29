@@ -15,3 +15,5 @@
 PlugInProc 是可选的。如果缺少 OnEvents，EmEditor 不会加载该插件。如果缺少任何其他函数，EmEditor 会加载该插件，但在首次需要该函数时会禁用该插件。
 
 详情请参考 [GitHub 上的示例插件](https://github.com/Emurasoft)。
+
+有关不使用框架的简单示例，请参阅[不使用框架的插件 (教程)](../tutorial/no_framework)。

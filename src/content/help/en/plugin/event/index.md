@@ -1,15 +1,15 @@
 # Events
 
-For examples, see [Responding to Events (Tutorial)](../tutorial/events).
+For examples, see [Responding to Events (Tutorial)](../tutorial/events) and [Order of the Events (Tutorial)](../tutorial/event_order).
 
 | Event | Description |
 | --- | --- |
 | EVENT\_CARET\_MOVED | The cursor position has been moved. |
 | EVENT\_CHANGE | The text has been altered. |
-| EVENT\_CHAR | A character has been inserted. The LOWORD (lParam) represents the inserted Unicode character code. |
-| EVENT\_CLOSE | Called immediately before closing EmEditor or the plug-in may be freed. A plug-in should release the resource and make the DLL file available to be removed. The first parameter hwnd of the [OnEvents function](../exports/index) is usually NULL, but it can be the view window handle. This event does not mean that the plug-in will actually be freed. |
+| EVENT\_CHAR | A character has been inserted. The LOWORD (lParam) represents the inserted Unicode character code. This event also comes for Enter (10), but not for Backspace, Delete, or pasted text. |
+| EVENT\_CLOSE | Called before the plug-in is unloaded while EmEditor keeps running, for example when the user removes or uninstalls the plug-in, or when the plug-ins are reloaded. A plug-in should release the resource and make the DLL file available to be removed. The first parameter hwnd of the [OnEvents function](../exports/index) is usually NULL, but it can be the view window handle. This event is not sent when EmEditor is closed, so save the data of the plug-in when EVENT\_CLOSE\_FRAME comes. |
 | EVENT\_CLOSE\_FRAME | Called when an EmEditor frame window is being closed. (Supported in EmEditor Version 5.00 or later) |
-| EVENT\_CONFIG\_CHANGED | The properties of the current configuration have been changed. This event is also called when a new document is created. Opening a file or switching documents does not normally call this event, so use EVENT\_FILE\_OPENED and EVENT\_DOC\_SEL\_CHANGED to detect them. |
+| EVENT\_CONFIG\_CHANGED | The properties of the current configuration have been changed. This event is also called when a new document is created, and when the user switches to a document that uses a different configuration. Opening a file or switching to a document with the same configuration does not normally call this event, so use EVENT\_FILE\_OPENED and EVENT\_DOC\_SEL\_CHANGED to detect them. |
 | EVENT\_CREATE | Called immediately after starting EmEditor or the plug-in has been loaded. LOWORD(lParam) represents the command ID of the plug-in itself. |
 | EVENT\_CREATE\_FRAME | Called when a new EmEditor frame window is created. This event is also called when the tab is enabled or disabled, and for each open frame window after the plug-ins are reloaded. LOWORD(lParam) represents the command ID of the plug-in itself. (Supported in EmEditor Version 5.00 or later) |
 | EVENT\_CUSTOM\_BAR\_CLOSED | Called when a custom bar has been closed. EmEditor calls DestroyWindow() against the client window when the custom bar is closed. lParam represents a pointer to the [CUSTOM\_BAR\_CLOSE\_INFO structure](../structure/custom_bar_close_info). This event is sent to all plug-ins, and also for the custom bars of EmEditor itself, so compare the nID member with the ID of your custom bar. (Supported in EmEditor Version 6.00 or later) |
@@ -18,7 +18,7 @@ For examples, see [Responding to Events (Tutorial)](../tutorial/events).
 | EVENT\_DOC\_SEL\_CHANGED | Called when an active document is changed. (Supported in EmEditor Version 5.00 or later) |
 | EVENT\_DROPPED | A file has been dropped onto the EmEditor frame window. (Supported in EmEditor Version 8.00 or later) |
 | EVENT\_FILE\_OPENED | A file has been opened. |
-| EVENT\_HISTORY | Called each time the text has been altered. This event is not called for Replace All, and it is called at most once for each Undo or Redo. lParam represents a pointer to the [HISTORY\_INFO structure](../structure/history_info). (Supported in EmEditor Version 9.00 or later) |
+| EVENT\_HISTORY | Called each time the text has been altered. This event is not called for Replace All, and it is called at most once for each Undo or Redo. It is also not called for sorting and for deleting duplicate lines. lParam represents a pointer to the [HISTORY\_INFO structure](../structure/history_info). (Supported in EmEditor Version 9.00 or later) |
 | EVENT\_IDLE | Called when idle. (Supported in EmEditor Version 6.00 or later) |
 | EVENT\_KILL\_FOCUS | The focus has been lost. |
 | EVENT\_MODIFIED | The modified status has been changed. |

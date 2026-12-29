@@ -81,3 +81,4 @@ The user can change the text or select another tab while the thread runs. Keep t
 
 - [Responding to Events (Tutorial)](events)
 - [Working with Documents and Files (Tutorial)](documents)
+- [Running Other Programs (Tutorial)](external_program)

@@ -31,6 +31,8 @@ Specifies the ending position of the selection.
 
 Specifies the cursor position of the selection.
 
+The positions are logical coordinates (POS\_LOGICAL\_W) and begin at 0.
+
 ## Version
 
 Supported on Version 13 or later. The `cbSize` and `ptCaret` fields were added in Version 20.2.

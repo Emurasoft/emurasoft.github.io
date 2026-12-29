@@ -80,3 +80,5 @@
 - [內嵌函式](../macro/index)
 - [訊息](../message/index)
 - [從巨集到外掛程式 (教學)](from_macro)
+- [處理選取範圍 (教學)](selections)
+- [排序和篩選表格 (教學)](table)

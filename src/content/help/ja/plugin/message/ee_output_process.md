@@ -27,7 +27,7 @@ lParam = (LPARAM) (PROCESS_INFO*) pProcessInfo;
 | FLAG\_INSERT\_VIEW | 出力をアウトプット バーではなく、文書のカーソル位置に挿入します。 |
 | FLAG\_KEEP\_DEST\_RETURN\_TYPE | FLAG\_INSERT\_VIEW とともに指定すると、出力の改行コードを文書の改行コードに変換します。 |
 | FLAG\_STDIN | プログラムを開始しません。既に実行中のプログラムの標準入力に `pszCmdLine` を送ります。 |
-| FLAG\_WAIT\_FINISHED | プログラムが終了するまで戻りません。 |
+| FLAG\_WAIT\_FINISHED | プログラムが終了するまで戻りません。FLAG\_INSERT\_VIEW も指定した場合、このフラグは無視されます。 |
 | FLAG\_CLOSE\_ON\_EXIT | メッセージが戻るときにアウトプット バーを閉じます。 |
 | FLAG\_ADD\_EOF | 標準入力の最後にファイルの終わりを示す文字 (0x1A) を追加します。 |
 

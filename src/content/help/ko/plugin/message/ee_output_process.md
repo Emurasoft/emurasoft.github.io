@@ -26,7 +26,7 @@ lParam = (LPARAM) (PROCESS_INFO*) pProcessInfo;
 | FLAG\_INSERT\_VIEW | 출력을 출력 모음 대신 문서의 커서 위치에 삽입합니다. |
 | FLAG\_KEEP\_DEST\_RETURN\_TYPE | FLAG\_INSERT\_VIEW와 함께 지정하면 출력의 줄 바꿈을 문서의 줄 바꿈 유형으로 변환합니다. |
 | FLAG\_STDIN | 프로그램을 시작하지 않습니다. 이미 실행 중인 프로그램의 표준 입력에 `pszCmdLine`을 보냅니다. |
-| FLAG\_WAIT\_FINISHED | 프로그램이 끝날 때까지 반환하지 않습니다. |
+| FLAG\_WAIT\_FINISHED | 프로그램이 끝날 때까지 반환하지 않습니다. FLAG\_INSERT\_VIEW도 함께 지정하면 이 플래그는 무시됩니다. |
 | FLAG\_CLOSE\_ON\_EXIT | 메시지가 반환될 때 출력 모음을 닫습니다. |
 | FLAG\_ADD\_EOF | 표준 입력의 끝에 파일 끝 문자(0x1A)를 추가합니다. |
 

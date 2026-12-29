@@ -30,6 +30,8 @@ sizeof( SEL\_INFO ) を指定する必要があります。
 
 カーソル位置を指定します。
 
+位置は、論理座標 (POS\_LOGICAL\_W) で、0 から始まります。
+
 ## バージョン
 
 Version 13 以上で利用できます。`cbSize` と `ptCaret` フィールドは Version 20.2 で追加されました。

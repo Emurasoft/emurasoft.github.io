@@ -15,3 +15,5 @@ Each function must be exported as `extern "C"` with the `__stdcall` calling conv
 PlugInProc is optional. If OnEvents is missing, EmEditor does not load the plug-in. If any other function is missing, EmEditor loads the plug-in, but disables it the first time that the function is needed.
 
 For details, see the [sample plug-ins on GitHub](https://github.com/Emurasoft).
+
+For a small example without the framework, see [A Plug-in without the Framework (Tutorial)](../tutorial/no_framework).

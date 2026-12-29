@@ -42,7 +42,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	cs.pBuf = &str[0];
 	cs.cchBuf = str.size() + 1;
 	cs.pszDelimiter = L"\n";
-	cs.flags = CELL_AUTO_QUOTE | SET_COLUMN_INSERT;
+	cs.flags = CELL_AUTO_QUOTE | SET_COLUMN_INSERT | SET_COLUMN_IGNORE_INCONSISTENT;   // the last line may be empty
 	Editor_SetColumn( hwndView, &cs );
 }
 ```

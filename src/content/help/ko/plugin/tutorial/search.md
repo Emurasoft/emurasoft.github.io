@@ -77,6 +77,29 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+## 파일을 검색하려면
+
+[`Editor_FindInFiles`](../macro/editor_findinfiles)는 열려 있지 않은 파일을 검색합니다. EmEditor는 일치하는 항목을 문서에 표시하고, 멤버 `nTotalCount`에 일치하는 항목의 수를 반환합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GREP_INFO_EX gi = { 0 };
+	gi.cbSize = sizeof( gi );
+	gi.nCP = CODEPAGE_UTF8;
+	gi.nFlags = FLAG_FIND_CASE | FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
+	gi.pszFind = L"TODO";
+	gi.pszPath = L"C:\\Projects\\*.txt";
+	if( !Editor_FindInFiles( hwndView, &gi ) )  return;   // 사용자가 검색을 중지했음
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%I64u matches", gi.nTotalCount );
+	Editor_SetStatusW( m_hWnd, sz );
+}
+```
+
+검색이 끝나면 일치하는 항목이 표시된 문서가 활성 문서가 됩니다. 이 문서를 처리하려면 `m_hWnd`를 사용하십시오. 각 줄에는 경로, 줄 번호, 해당 줄의 텍스트가 표시됩니다. 검색할 폴더와 파일 형식은 `pszPath`에 지정합니다.
+
 ## 참조
 
 - [Editor\_FindReplace](../macro/editor_findreplace)

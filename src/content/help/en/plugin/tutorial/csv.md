@@ -68,3 +68,4 @@ Not all functions count the columns in the same way:
 - [Editor\_GetColumn](../macro/editor_getcolumn)
 - [Editor\_Sort](../macro/editor_sort)
 - [Editor\_ConvertCsv](../macro/editor_convertcsv)
+- [Sorting and Filtering a Table (Tutorial)](table)

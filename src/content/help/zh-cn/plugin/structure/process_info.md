@@ -43,7 +43,7 @@ typedef struct _PROCESS_INFO {
 | FLAG\_INSERT\_VIEW | 将输出插入到文档的光标位置，而不是输出栏。 |
 | FLAG\_KEEP\_DEST\_RETURN\_TYPE | 与 FLAG\_INSERT\_VIEW 一起使用时，将输出的换行符转换为文档的换行符类型。 |
 | FLAG\_STDIN | 不启动程序。将 `pszCmdLine` 发送到已在运行的程序的标准输入。 |
-| FLAG\_WAIT\_FINISHED | 程序结束之前不返回。 |
+| FLAG\_WAIT\_FINISHED | 程序结束之前不返回。如果同时指定 FLAG\_INSERT\_VIEW，则忽略此标志。 |
 | FLAG\_CLOSE\_ON\_EXIT | 消息返回时关闭输出栏。 |
 | FLAG\_ADD\_EOF | 在标准输入的末尾添加文件结束字符 (0x1A)。 |
 

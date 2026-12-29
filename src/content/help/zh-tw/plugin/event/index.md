@@ -1,15 +1,15 @@
 # 事件
 
-如需範例，請參閱[回應事件 (教學)](../tutorial/events)。
+如需範例，請參閱[回應事件 (教學)](../tutorial/events)、[事件的順序 (教學)](../tutorial/event_order)。
 
 | 事件 | 說明 |
 | --- | --- |
 | EVENT\_CARET\_MOVED | 游標位置已移動。 |
 | EVENT\_CHANGE | 文字已變更。 |
-| EVENT\_CHAR | 已插入一個字元。LOWORD(lParam) 表示插入的 Unicode 字元代碼。 |
-| EVENT\_CLOSE | 在關閉 EmEditor 或外掛程式可能被釋放之前立即被呼叫。外掛程式應該釋放資源，並使 DLL 檔案處於可以被刪除的狀態。[OnEvents 函式](../exports/index) 的第一個參數 hwnd 通常是 NULL，但也可能是檢視視窗的控制代碼。這個事件並不表示該外掛程式實際上會被釋放。 |
+| EVENT\_CHAR | 已插入一個字元。LOWORD(lParam) 表示插入的 Unicode 字元代碼。按 Enter 鍵 (10) 時也會呼叫這個事件，但按 Backspace 鍵、Delete 鍵或貼上文字時不會呼叫。 |
+| EVENT\_CLOSE | EmEditor 仍在執行時，會在卸載外掛程式之前呼叫此事件，例如使用者移除或解除安裝外掛程式，或重新載入外掛程式時。外掛程式應釋放資源，使 DLL 檔案可以被刪除。[OnEvents 函式](../exports/index)的第一個參數 hwnd 通常是 NULL，但也可能是檢視的視窗控制代碼。關閉 EmEditor 時不會傳送此事件，因此請在收到 EVENT\_CLOSE\_FRAME 時儲存外掛程式的資料。 |
 | EVENT\_CLOSE\_FRAME | 當 EmEditor 框架視窗正在關閉時被呼叫（支援 EmEditor 5.00 或之後的版本）。 |
-| EVENT\_CONFIG\_CHANGED | 目前組態的屬性已變更。新建文件時也會呼叫這個事件。開啟檔案或切換文件時通常不會呼叫這個事件，因此請使用 EVENT\_FILE\_OPENED 和 EVENT\_DOC\_SEL\_CHANGED 來偵測這些操作。 |
+| EVENT\_CONFIG\_CHANGED | 目前組態的屬性已變更。新增文件時，以及切換到使用其他組態的文件時，也會呼叫此事件。開啟檔案或切換到使用相同組態的文件時，通常不會呼叫此事件，因此請使用 EVENT\_FILE\_OPENED 和 EVENT\_DOC\_SEL\_CHANGED 來偵測這些操作。 |
 | EVENT\_CREATE | 在啟動 EmEditor 或載入外掛程式後立即被呼叫。LOWORD(lParam) 表示該外掛程式本身的命令 ID。 |
 | EVENT\_CREATE\_FRAME | 當新建 EmEditor 框架視窗時被呼叫。啟用或停用索引標籤時，以及重新載入外掛程式後，也會對每個開啟的框架視窗呼叫這個事件。LOWORD(lParam) 表示該外掛程式本身的命令 ID（支援 EmEditor 5.00 或之後的版本）。 |
 | EVENT\_CUSTOM\_BAR\_CLOSED | 當自訂列已關閉時被呼叫。關閉自訂列時，EmEditor 會對用戶端視窗呼叫 DestroyWindow()。lParam 表示指向 [CUSTOM\_BAR\_CLOSE\_INFO 結構](../structure/custom_bar_close_info) 的指標。這個事件會傳送給所有外掛程式，EmEditor 自身的自訂列也會觸發它，因此請將 nID 成員與您的自訂列的 ID 進行比較（支援 EmEditor 6.00 或之後的版本）。 |
@@ -18,7 +18,7 @@
 | EVENT\_DOC\_SEL\_CHANGED | 當使用中的文件切換為另一個文件時被呼叫（支援 EmEditor 5.00 或之後的版本）。 |
 | EVENT\_DROPPED | 檔案已被拖放到 EmEditor 框架視窗中（支援 EmEditor 8.00 或之後的版本）。 |
 | EVENT\_FILE\_OPENED | 檔案已開啟。 |
-| EVENT\_HISTORY | 每次變更文字時被呼叫。全部取代時不會呼叫這個事件，每次復原或重做時最多呼叫一次。lParam 表示指向 [HISTORY\_INFO 結構](../structure/history_info) 的指標（支援 EmEditor 9.00 或之後的版本）。 |
+| EVENT\_HISTORY | 每次變更文字時被呼叫。全部取代時不會呼叫這個事件，每次復原或重做時最多呼叫一次。排序和刪除重複行時也不會呼叫。lParam 表示指向 [HISTORY\_INFO 結構](../structure/history_info) 的指標（支援 EmEditor 9.00 或之後的版本）。 |
 | EVENT\_IDLE | 閒置時被呼叫（支援 EmEditor 6.00 或之後的版本）。 |
 | EVENT\_KILL\_FOCUS | 已失去焦點。 |
 | EVENT\_MODIFIED | 修改狀態已改變。 |

@@ -63,3 +63,4 @@
 - [最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)
 - [設定を保存する (チュートリアル)](../tutorial/settings)
 - [複数のウィンドウに対応する (チュートリアル)](../tutorial/windows)
+- [フレームワークを使用せずにプラグインを作成する (チュートリアル)](../tutorial/no_framework)

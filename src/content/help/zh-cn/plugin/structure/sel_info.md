@@ -31,6 +31,8 @@ typedef struct _SEL_INFO {
 
 指定所选内容的光标位置。
 
+位置是逻辑坐标 (POS\_LOGICAL\_W)，从 0 开始。
+
 ## 支持版本
 
 支持 EmEditor 13 或之后的版本。`cbSize` 和 `ptCaret` 字段是在 EmEditor 20.2 中添加的。
