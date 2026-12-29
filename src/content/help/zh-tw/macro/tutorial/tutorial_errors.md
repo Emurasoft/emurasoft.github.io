@@ -8,9 +8,10 @@ EmEditor 會顯示訊息，其中包含原因、行和檔案。按一下 **編�
 | --- | --- |
 | 物件不支援此屬性或方法 | 名稱不正確，或巨集使用了 JScript 沒有的新 JavaScript 方法。 |
 | 語法錯誤，或必須要有 ';' | 缺少括號或引號，或巨集在沒有 `#language = "V8"` 的情況下使用了 `let` 或 `=>`。 |
+| Unexpected token、Unexpected end of input，或 missing ) after argument list (V8) | 缺少括號、大括號或引號，或多了一個。 |
 | ... 尚未定義，或 ... is not defined | 巨集讀取了沒有值的變數。大寫和小寫會視為不同。 |
 
-語法有錯誤的 V8 巨集可能會在沒有訊息的情況下結束。請參閱[JScript 和 V8 (功能)](../features/engines)。
+在 26.5.3 和更早的版本中，語法有錯誤的 V8 巨集會在沒有訊息的情況下結束。請參閱[JScript 和 V8 (功能)](../features/engines)。
 
 ## 發生錯誤後繼續執行
 

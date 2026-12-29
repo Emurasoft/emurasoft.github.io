@@ -8,9 +8,10 @@ EmEditor 会显示一条消息，说明原因、行号和文件。点击 **编�
 | --- | --- |
 | 对象不支持此属性或方法 | 名称不正确，或者宏使用了 JScript 中没有的较新的 JavaScript 方法。 |
 | 语法错误，或 缺少 ';' | 缺少括号或引号，或者宏在没有 `#language = "V8"` 的情况下使用了 `let` 或 `=>`。 |
+| Unexpected token、Unexpected end of input，或 missing ) after argument list (V8) | 缺少括号、大括号或引号，或者多了一个。 |
 | ... 未定义，或 ... is not defined | 宏读取了没有值的变量。大写和小写被视为不同的字符。 |
 
-语法有误的 V8 宏可能会直接结束，而不显示消息。请参阅[JScript 和 V8 (功能)](../features/engines)。
+在 26.5.3 及更早的版本中，语法有误的 V8 宏会直接结束，而不显示消息。请参阅[JScript 和 V8 (功能)](../features/engines)。
 
 ## 发生错误后继续运行
 

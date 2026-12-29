@@ -38,9 +38,9 @@ A macro without this line runs on the engine that is selected in **Use V8 as the
 
 ## Notes for V8
 
-- **Names of EmEditor.** V8 macros cannot use the names of the [`Window` object](../window/index), such as `status`, `Top`, `Width`, `document`, or `editor`, as the name of a variable or as a key without quotation marks. Write `{ "status": 1 }` instead of `{ status: 1 }`.
-- **Text in backquotes.** Do not write these names as plain text between backquotes. In `` `the document` ``, the word becomes `__ee.document`. Use quotation marks for such text. An expression, such as `` `${document.Name}` ``, is correct.
-- **Syntax errors.** If a V8 macro does nothing and no message appears, look for a mistake in the syntax, such as a missing parenthesis or one of the names above.
+- **Names of EmEditor.** The names of the [`Window` object](../window/index), such as `status`, `Top`, `Width`, `document`, or `editor`, can also be keys, such as `{ status: 1 }`, or the names of your own variables and functions. In the function or block that declares such a variable, the name means your variable, not the one of EmEditor.
+- **Names in Version 26.5.3 and earlier.** In these versions, a V8 macro cannot use the names above as keys without quotation marks or as names of variables, and they are also changed in plain text between backquotes: `` `the document` `` becomes `` `the __ee.document` ``. If a macro must also run on these versions, write `{ "status": 1 }`, use other names for variables, and put such text in quotation marks.
+- **Syntax errors.** EmEditor shows a message with the reason and the line. In Version 26.5.3 and earlier, or with a very old version of WebView2, the macro ends without a message.
 - **Collections.** `for...of` does not work with the collections of EmEditor, such as `editor.Documents`. Use `Count` and `Item`, or the `Enumerator` object.
 - **Asynchronous code.** After the last line, the macro ends and does not wait for `await` or `setTimeout`. Set the [`KeepRunning` property](../shell/keep_running) to `true` to wait.
 

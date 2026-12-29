@@ -38,9 +38,9 @@ EmEditor for Windows 可以使用两种引擎之一运行 JavaScript 宏：默�
 
 ## V8 的注意事项
 
-- **EmEditor 的名称。** V8 宏不能将 [`Window` 对象](../window/index)的名称（例如 `status`、`Top`、`Width`、`document` 或 `editor`）用作变量名，也不能用作不带引号的键。请写成 `{ "status": 1 }`，而不是 `{ status: 1 }`。
-- **反引号中的文本。** 请不要在反引号之间将这些名称写成普通文本。在 `` `the document` `` 中，该单词会变成 `__ee.document`。此类文本请使用引号。像 `` `${document.Name}` `` 这样的表达式则没有问题。
-- **语法错误。** 如果 V8 宏没有任何反应，也不显示消息，请检查语法是否有误，例如缺少括号，或使用了上述名称。
+- **EmEditor 的名称。** [`Window` 对象](../window/index)的名称（例如 `status`、`Top`、`Width`、`document` 或 `editor`）也可以用作键（例如 `{ status: 1 }`），或用作宏自己的变量名和函数名。在声明了这种变量的函数或代码块中，该名称表示您声明的变量，而不是 EmEditor 的对应名称。
+- **26.5.3 及更早版本中的名称。** 在这些版本中，V8 宏不能将上述名称用作不带引号的键或变量名，而且反引号之间的普通文本也会被更改：`` `the document` `` 会变成 `` `the __ee.document` ``。如果宏还需要在这些版本中运行，请写成 `{ "status": 1 }`，为变量使用其他名称，并将此类文本放在引号中。
+- **语法错误。** EmEditor 会显示一条消息，说明原因和行号。在 26.5.3 及更早的版本中，或者 WebView2 的版本非常旧时，宏会直接结束，而不显示消息。
 - **集合。** `for...of` 不能用于 EmEditor 的集合，例如 `editor.Documents`。请使用 `Count` 和 `Item`，或 `Enumerator` 对象。
 - **异步代码。** 执行完最后一行后，宏就会结束，不会等待 `await` 或 `setTimeout`。要让宏等待，请将 [`KeepRunning` 属性](../shell/keep_running)设置为 `true`。
 
