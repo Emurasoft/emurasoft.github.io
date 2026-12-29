@@ -1,6 +1,6 @@
 # Reliable Plug-ins (Tutorial)
 
-A plug-in runs inside EmEditor. If it crashes, EmEditor closes, and the user can lose text. This page shows how to avoid the most frequent mistakes. {{win}}
+A plug-in runs inside EmEditor. An error in the plug-in can close EmEditor, and the user can lose text. This page shows how to avoid the most frequent mistakes. To find the place of an error, see [If a Plug-in Causes an Error (Tutorial)](crash). {{win}}
 
 ## Catch Exceptions
 
@@ -100,3 +100,5 @@ bool m_bUpdate = true;
 - [If a Plug-in Does Not Work (Tutorial)](troubleshoot)
 - [Long Work in the Background (Tutorial)](thread)
 - [Large Files (Tutorial)](large_files)
+- [If a Plug-in Causes an Error (Tutorial)](crash)
+- [Making a Plug-in Faster (Tutorial)](speed)

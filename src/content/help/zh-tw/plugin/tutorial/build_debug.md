@@ -42,3 +42,5 @@ Editor_OutputString( hwndView, sz, FLAG_OPEN_OUTPUT );
 - [如果外掛程式無法運作 (教學)](troubleshoot)
 - [與其他人共用外掛程式 (教學)](share)
 - [自動測試外掛程式 (教學)](auto_test)
+- [從命令列建置 (教學)](command_line)
+- [如果外掛程式導致錯誤 (教學)](crash)

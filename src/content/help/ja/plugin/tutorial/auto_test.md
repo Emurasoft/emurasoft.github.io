@@ -81,3 +81,4 @@ failed: 0
 - [ビルドとデバッグ (チュートリアル)](build_debug)
 - [プラグインが動作しない場合は (チュートリアル)](troubleshoot)
 - [コマンド ラインからマクロを実行する (チュートリアル)](../../macro/tutorial/tutorial_commandline)
+- [コマンド ラインからビルドする (チュートリアル)](command_line)

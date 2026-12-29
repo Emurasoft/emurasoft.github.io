@@ -35,3 +35,4 @@ If you want to publish your plug-in, see [Sharing a Plug-in (Tutorial)](tutorial
 - [How to Create Plug-ins for EmEditor](https://github.com/Emurasoft/tutorial)
 - [Plug-in library files](https://github.com/Emurasoft/emeditor-plugin-library)
 - [Frequently Asked Questions about Plug-ins](faq)
+- [Useful Short Plug-ins (Tutorial)](tutorial/recipes)

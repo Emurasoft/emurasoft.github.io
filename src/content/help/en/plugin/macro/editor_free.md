@@ -23,3 +23,19 @@ Specifies a global atom (`GlobalAddAtom`) of the file name of the plug-in, for e
 
 If the plug-in is freed, the return value is TRUE. If the plug-in is not
 freed, the return value is FALSE.
+
+## Examples
+
+The following example frees the plug-in WordCount.dll if no other plug-in uses it.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const ATOM atom = GlobalAddAtomW( L"WordCount.dll" );
+	if( Editor_GetRef( hwndView, atom ) <= 0 ){   // no other plug-in uses it
+		const BOOL b = Editor_Free( hwndView, atom );
+		Editor_SetStatusW( hwndView, b ? L"The plug-in was freed." : L"The plug-in is not loaded." );
+	}
+	GlobalDeleteAtom( atom );
+}
+```

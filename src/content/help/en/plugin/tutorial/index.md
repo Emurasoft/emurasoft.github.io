@@ -11,10 +11,14 @@ Start with [Your First Plug-in](first_plugin). The examples of the other pages, 
 first_plugin
 from_macro
 build_debug
+command_line
+with_ai
 appearance
 helpers
+recipes
 auto_test
 troubleshoot
+crash
 ```
 
 ## Text
@@ -75,6 +79,7 @@ editor_settings
 ```{toctree}
 :maxdepth: 1
 ask_user
+word_list
 dialog
 custom_bar
 dark_mode
@@ -87,6 +92,7 @@ toolbar
 ```{toctree}
 :maxdepth: 1
 reliable
+speed
 thread
 localized
 no_framework

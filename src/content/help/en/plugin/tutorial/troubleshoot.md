@@ -42,6 +42,7 @@ See [Saving Settings (Tutorial)](settings).
 - Do not use an empty pointer (NULL) for a string unless the page of the function allows it. For [`Editor_EditTemp`](../macro/editor_edittemp), use `L""` if there is no icon.
 - Stop threads and timers when `EVENT_CLOSE_FRAME` comes.
 - To see whether your plug-in is the reason, turn it off in **Customize Plug-ins**.
+- If EmEditor displays "**An error occurred in the plug-in.**", or if it closes, see [If a Plug-in Causes an Error (Tutorial)](crash).
 
 ## See Also
 
@@ -50,3 +51,4 @@ See [Saving Settings (Tutorial)](settings).
 - [Reliable Plug-ins (Tutorial)](reliable)
 - [Testing a Plug-in Automatically (Tutorial)](auto_test)
 - [Frequently Asked Questions about Plug-ins](../faq)
+- [If a Plug-in Causes an Error (Tutorial)](crash)

@@ -35,3 +35,12 @@ EmEditor 프레임 창의 창 핸들 또는 플러그 인 설정 대화 상자�
 요청된 크기와 색 농도에 대한 비트맵 리소스 ID를 반환해야 합니다. 반환 값이 0이면 EmEditor는 GetBitmapID 내보내기 함수를 사용하여 작은 16색 비트맵을 가져옵니다.
 
 [프레임워크](../framework/index)를 사용하는 경우에는 이 메시지를 처리하지 마십시오. 대신 클래스에서 `_IDB_BITMAP`, `_IDB_16C_24`, `_IDB_TRUE_...`을(를) 설정하십시오. 자세한 내용은 [CETLFrame 멤버 변수](../member_variables/index)를 참조하십시오.
+
+## 예시
+
+프레임워크를 사용하지 않는 경우에는 [프레임워크 없이 플러그 인 만들기 (튜토리얼)](../tutorial/no_framework)에 있는 `PlugInProc`의 `switch` 문에 다음 줄을 추가하십시오. `IDB_ICON_16`과 `IDB_ICON_24`는 리소스 파일에 있는 16 x 16픽셀과 24 x 24픽셀의 비트맵입니다.
+
+```cpp
+case EP_GET_BITMAP:
+	return ( wParam & BITMAP_LARGE ) ? IDB_ICON_24 : IDB_ICON_16;
+```

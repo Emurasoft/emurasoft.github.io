@@ -64,3 +64,4 @@ BOOL PreTranslateMessage( HWND hwndView, MSG* pMsg );
 - [입력한 문자에 반응하기 (튜토리얼)](typing)
 - [Editor\_KeyboardProp](../macro/editor_keyboardprop)
 - [플러그 인 하나에 여러 명령 넣기 (튜토리얼)](several_commands)
+- [커서 위치에 목록 표시 (튜토리얼)](word_list)

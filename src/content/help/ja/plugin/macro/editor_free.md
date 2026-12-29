@@ -22,3 +22,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 プラグインの解放に成功したら TRUE を返します。失敗すると FALSE を返します。
+
+## 例
+
+次の例では、ほかのプラグインが使用していない場合に、プラグイン WordCount.dll を解放します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const ATOM atom = GlobalAddAtomW( L"WordCount.dll" );
+	if( Editor_GetRef( hwndView, atom ) <= 0 ){   // ほかのプラグインは使用していない
+		const BOOL b = Editor_Free( hwndView, atom );
+		Editor_SetStatusW( hwndView, b ? L"The plug-in was freed." : L"The plug-in is not loaded." );
+	}
+	GlobalDeleteAtom( atom );
+}
+```

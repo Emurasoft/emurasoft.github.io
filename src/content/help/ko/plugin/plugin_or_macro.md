@@ -36,3 +36,4 @@ EmEditor의 기능은 매크로와 플러그 인으로 확장할 수 있습니�
 - [매크로에서 플러그 인으로 (튜토리얼)](tutorial/from_macro)
 - [샘플 플러그 인](samples)
 - [플러그 인에 대해 자주 묻는 질문](faq)
+- [AI로 플러그 인 작성 (튜토리얼)](tutorial/with_ai)

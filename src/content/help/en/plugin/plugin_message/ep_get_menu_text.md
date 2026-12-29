@@ -34,3 +34,5 @@ text.
 EmEditor sends this message when the [GetMenuTextID](../exports/index) export function returns zero.
 
 If you use the [framework](../framework/index), do not handle this message. Set `_IDS_MENU` in your class instead. See [CETLFrame Member Variables](../member_variables/index).
+
+For an example without the framework, see [A Plug-in without the Framework (Tutorial)](../tutorial/no_framework).

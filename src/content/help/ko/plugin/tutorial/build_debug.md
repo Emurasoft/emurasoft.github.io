@@ -42,3 +42,5 @@ Editor_OutputString( hwndView, sz, FLAG_OPEN_OUTPUT );
 - [플러그 인이 작동하지 않으면 (튜토리얼)](troubleshoot)
 - [플러그 인 공유 (튜토리얼)](share)
 - [플러그 인 자동 테스트 (튜토리얼)](auto_test)
+- [명령 줄에서 빌드 (튜토리얼)](command_line)
+- [플러그 인에서 오류가 발생하면 (튜토리얼)](crash)

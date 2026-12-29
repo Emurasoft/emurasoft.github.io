@@ -21,3 +21,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 플러그 인이 해제되면 반환 값은 TRUE입니다. 플러그 인이 해제되지 않으면 반환 값은 FALSE입니다.
+
+## 예시
+
+다음 예시는 다른 플러그 인이 사용하지 않는 경우 WordCount.dll 플러그 인을 해제합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const ATOM atom = GlobalAddAtomW( L"WordCount.dll" );
+	if( Editor_GetRef( hwndView, atom ) <= 0 ){   // 다른 플러그 인이 사용하지 않음
+		const BOOL b = Editor_Free( hwndView, atom );
+		Editor_SetStatusW( hwndView, b ? L"The plug-in was freed." : L"The plug-in is not loaded." );
+	}
+	GlobalDeleteAtom( atom );
+}
+```

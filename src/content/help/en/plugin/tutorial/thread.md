@@ -83,3 +83,4 @@ The user can change the text or select another tab while the thread runs. Keep t
 - [Running Other Programs (Tutorial)](external_program)
 - [Timers and Delayed Work (Tutorial)](timer)
 - [Using a Web Service (Tutorial)](web_service)
+- [Making a Plug-in Faster (Tutorial)](speed)

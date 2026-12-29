@@ -72,3 +72,5 @@ EmEditor がファイルを使用しているためです。ビルドする前�
 - [プラグインとマクロの使い分け](plugin_or_macro)
 - [プラグインが動作しない場合は (チュートリアル)](tutorial/troubleshoot)
 - [プラグイン リファレンスの用語](terms)
+- [プラグインでエラーが発生した場合は (チュートリアル)](tutorial/crash)
+- [AI を使用してプラグインを作成する (チュートリアル)](tutorial/with_ai)

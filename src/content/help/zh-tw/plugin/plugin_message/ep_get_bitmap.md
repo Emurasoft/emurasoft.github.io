@@ -35,3 +35,12 @@ EmEditor 框架視窗的視窗控制代碼，或外掛程式設定對話方塊�
 您必須為所要求的大小和顏色深度返回一個點陣圖資源 ID。如果返回值是零，EmEditor 會用 GetBitmapID 匯出函式來檢索小 16 色點陣圖。
 
 如果使用[框架](../framework/index)，則無需處理此訊息，只需在類別中設定 `_IDB_BITMAP`、`_IDB_16C_24`、`_IDB_TRUE_...`。請參閱[所需的成員變數](../member_variables/index)。
+
+## 範例
+
+如果不使用框架，請將以下幾行加入[不使用框架的外掛程式 (教學)](../tutorial/no_framework)中 `PlugInProc` 的 `switch` 陳述式。`IDB_ICON_16` 和 `IDB_ICON_24` 是資源檔中 16 x 16 像素和 24 x 24 像素的點陣圖。
+
+```cpp
+case EP_GET_BITMAP:
+	return ( wParam & BITMAP_LARGE ) ? IDB_ICON_24 : IDB_ICON_16;
+```

@@ -35,3 +35,4 @@
 - [EmEditor 用プラグインの作成方法 (英語)](https://github.com/Emurasoft/tutorial)
 - [プラグイン ライブラリ ファイル](https://github.com/Emurasoft/emeditor-plugin-library)
 - [プラグインに関するよくある質問](faq)
+- [短くて便利なプラグインの例 (チュートリアル)](tutorial/recipes)

@@ -61,3 +61,4 @@ To replace one string with another, the function [`Editor_FindReplace`](../macro
 - [Undo and Many Changes (Tutorial)](undo)
 - [Useful Helper Functions (Tutorial)](helpers)
 - [Clipboard and Clipboard History (Tutorial)](clipboard)
+- [Useful Short Plug-ins (Tutorial)](recipes)

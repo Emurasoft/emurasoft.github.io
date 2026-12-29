@@ -32,3 +32,12 @@ EmEditor のフレーム、またはプラグインの設定ダイアログ ボ�
 192 )を既定のマスク カラーとして使用します。
 
 [フレームワーク](../framework/index)を使用する場合は、このメッセージを処理する必要はありません。代わりに、クラスで `_MASK_TRUE_COLOR` を設定します。[CETLFrame 内部で必要なメンバー変数](../member_variables/index)を参照してください。
+
+## 例
+
+フレームワークを使用しない場合は、[フレームワークを使用せずにプラグインを作成する (チュートリアル)](../tutorial/no_framework)の `PlugInProc` の `switch` 文に次の行を追加します。
+
+```cpp
+case EP_GET_MASK:
+	return RGB( 255, 255, 255 );
+```

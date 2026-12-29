@@ -35,3 +35,4 @@ Emurasoft 在 GitHub 上公開了多個外掛程式的原始程式碼。這些�
 - [如何建立 EmEditor 外掛程式 (英文)](https://github.com/Emurasoft/tutorial)
 - [外掛程式程式庫檔案](https://github.com/Emurasoft/emeditor-plugin-library)
 - [外掛程式的常見問題](faq)
+- [實用的簡短外掛程式 (教學)](tutorial/recipes)

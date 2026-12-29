@@ -65,3 +65,4 @@ Check the definition of `VERIFY` in your header file. The functions that write s
 - [Editor\_RegSetValue](../macro/editor_regsetvalue)
 - [Framework Functions](../framework/index)
 - [Settings of EmEditor (Tutorial)](editor_settings)
+- [EP\_SYNC\_NOW](../plugin_message/ep_sync_now)

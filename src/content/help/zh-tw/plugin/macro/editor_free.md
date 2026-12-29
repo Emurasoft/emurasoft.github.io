@@ -21,3 +21,19 @@ BOOL Editor_Free( HWND hwnd, ATOM atom );
 ## 返回值
 
 如果外掛程式被釋放，返回值是 TRUE。如果外掛程式沒有被釋放，返回值是 FALSE。
+
+## 範例
+
+以下範例會在沒有其他外掛程式使用時釋放外掛程式 WordCount.dll。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const ATOM atom = GlobalAddAtomW( L"WordCount.dll" );
+	if( Editor_GetRef( hwndView, atom ) <= 0 ){   // 沒有其他外掛程式使用它
+		const BOOL b = Editor_Free( hwndView, atom );
+		Editor_SetStatusW( hwndView, b ? L"The plug-in was freed." : L"The plug-in is not loaded." );
+	}
+	GlobalDeleteAtom( atom );
+}
+```

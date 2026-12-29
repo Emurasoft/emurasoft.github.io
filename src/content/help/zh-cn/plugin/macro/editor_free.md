@@ -21,3 +21,19 @@ BOOL Editor_Free( HWND hwnd, ATOM atom );
 ## 返回值
 
 如果插件被释放，返回值是 TRUE。如果插件没有被释放，返回值是 FALSE。
+
+## 示例
+
+下面的示例在没有其他插件使用时释放插件 WordCount.dll。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const ATOM atom = GlobalAddAtomW( L"WordCount.dll" );
+	if( Editor_GetRef( hwndView, atom ) <= 0 ){   // 没有其他插件使用它
+		const BOOL b = Editor_Free( hwndView, atom );
+		Editor_SetStatusW( hwndView, b ? L"The plug-in was freed." : L"The plug-in is not loaded." );
+	}
+	GlobalDeleteAtom( atom );
+}
+```

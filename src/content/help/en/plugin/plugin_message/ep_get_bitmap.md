@@ -39,3 +39,12 @@ depth. If the return value is zero, EmEditor will use GetBitmapID export
 function to retrieve the small 16-color bitmap.
 
 If you use the [framework](../framework/index), do not handle this message. Set `_IDB_BITMAP`, `_IDB_16C_24`, `_IDB_TRUE_...` in your class instead. See [CETLFrame Member Variables](../member_variables/index).
+
+## Examples
+
+If you do not use the framework, add these lines to the `switch` statement of `PlugInProc` in [A Plug-in without the Framework (Tutorial)](../tutorial/no_framework). `IDB_ICON_16` and `IDB_ICON_24` are bitmaps of 16 x 16 and 24 x 24 pixels in the resource file.
+
+```cpp
+case EP_GET_BITMAP:
+	return ( wParam & BITMAP_LARGE ) ? IDB_ICON_24 : IDB_ICON_16;
+```

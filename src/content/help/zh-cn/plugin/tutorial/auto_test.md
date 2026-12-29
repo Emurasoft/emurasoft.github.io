@@ -81,3 +81,4 @@ failed: 0
 - [生成和调试 (教程)](build_debug)
 - [如果插件无法正常工作 (教程)](troubleshoot)
 - [从命令行运行宏 (教程)](../../macro/tutorial/tutorial_commandline)
+- [从命令行生成 (教程)](command_line)

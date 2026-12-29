@@ -64,3 +64,4 @@ BOOL PreTranslateMessage( HWND hwndView, MSG* pMsg );
 - [回應輸入的字元 (教學)](typing)
 - [Editor\_KeyboardProp](../macro/editor_keyboardprop)
 - [在一個外掛程式中提供多個命令 (教學)](several_commands)
+- [在游標處顯示清單 (教學)](word_list)

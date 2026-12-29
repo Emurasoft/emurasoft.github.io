@@ -83,3 +83,4 @@ std::atomic<bool> m_bStop{ false };
 - [运行其他程序 (教程)](external_program)
 - [计时器和延迟执行 (教程)](timer)
 - [使用 Web 服务 (教程)](web_service)
+- [提高插件的速度 (教程)](speed)

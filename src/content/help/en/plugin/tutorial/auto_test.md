@@ -81,3 +81,4 @@ Put the parts that do not need EmEditor, such as the conversion of a string, int
 - [Building and Debugging (Tutorial)](build_debug)
 - [If a Plug-in Does Not Work (Tutorial)](troubleshoot)
 - [Run a Macro from the Command Line (Tutorial)](../../macro/tutorial/tutorial_commandline)
+- [Building from the Command Line (Tutorial)](command_line)

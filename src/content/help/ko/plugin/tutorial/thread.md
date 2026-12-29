@@ -83,3 +83,4 @@ std::atomic<bool> m_bStop{ false };
 - [다른 프로그램 실행 (튜토리얼)](external_program)
 - [타이머와 지연 실행 (튜토리얼)](timer)
 - [웹 서비스 사용 (튜토리얼)](web_service)
+- [플러그 인 속도 높이기 (튜토리얼)](speed)

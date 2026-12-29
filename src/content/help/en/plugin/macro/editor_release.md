@@ -21,3 +21,19 @@ Specifies the instance handle for the plug-in.
 The return value is the reference number of the plug-in after it's been decremented.
 If the return value is less than or equal to zero, the specified plug-in can
 be safely unloaded from EmEditor.
+
+## Examples
+
+The following example increments the reference number of the plug-in itself, and then decrements it again. Do this if EmEditor must not unload the plug-in for some time, for example while a thread runs.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nRef = Editor_AddRef( hwndView, EEGetInstanceHandle() );   // from now on, the plug-in must stay loaded
+	const int nRef2 = Editor_Release( hwndView, EEGetInstanceHandle() );   // the plug-in may be unloaded again
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"With the reference: %d, without it: %d", nRef, nRef2 );
+	Editor_SetStatusW( hwndView, sz );
+}
+```

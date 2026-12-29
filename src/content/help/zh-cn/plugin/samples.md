@@ -35,3 +35,4 @@ Emurasoft 在 GitHub 上公开了多个插件的源代码。这些示例采用 M
 - [如何创建 EmEditor 插件 (英文)](https://github.com/Emurasoft/tutorial)
 - [插件库文件](https://github.com/Emurasoft/emeditor-plugin-library)
 - [插件常见问题](faq)
+- [实用的小插件 (教程)](tutorial/recipes)

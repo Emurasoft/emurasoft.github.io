@@ -160,3 +160,6 @@ The definition of `VERIFY` is important. If you define it as `_ASSERTE(f)` in al
 - [A Plug-in without the Framework (Tutorial)](no_framework)
 - [Terms in the Plug-in Reference](../terms)
 - [Frequently Asked Questions about Plug-ins](../faq)
+- [Useful Short Plug-ins (Tutorial)](recipes)
+- [Building from the Command Line (Tutorial)](command_line)
+- [Writing a Plug-in with an AI (Tutorial)](with_ai)

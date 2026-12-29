@@ -72,3 +72,5 @@ EmEditor가 파일을 사용하고 있기 때문입니다. 빌드하기 전에 E
 - [플러그 인과 매크로 비교](plugin_or_macro)
 - [플러그 인이 작동하지 않으면 (튜토리얼)](tutorial/troubleshoot)
 - [플러그 인 참조의 용어](terms)
+- [플러그 인에서 오류가 발생하면 (튜토리얼)](tutorial/crash)
+- [AI로 플러그 인 작성 (튜토리얼)](tutorial/with_ai)

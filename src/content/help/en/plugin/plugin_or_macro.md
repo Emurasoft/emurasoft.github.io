@@ -36,3 +36,4 @@ You can also combine them. A macro can run a plug-in with [`ExecutePlugin`](../m
 - [From a Macro to a Plug-in (Tutorial)](tutorial/from_macro)
 - [Sample Plug-ins](samples)
 - [Frequently Asked Questions about Plug-ins](faq)
+- [Writing a Plug-in with an AI (Tutorial)](tutorial/with_ai)

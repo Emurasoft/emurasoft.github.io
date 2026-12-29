@@ -32,3 +32,5 @@ lParam = szName;
 如果定义了 \_UNICODE，EP\_GET\_NAME 被定义为 EP\_GET\_NAMEW（szName 为 LPWSTR），否则被定义为 EP\_GET\_NAMEA（szName 为 LPSTR）。EmEditor 首先发送 EP\_GET\_NAMEW，如果插件没有返回名称，则发送 EP\_GET\_NAMEA。
 
 如果使用[框架](../framework/index)，则无需处理此消息，只需在类中设置 `_IDS_NAME`。请参阅[所需的成员变量](../member_variables/index)。
+
+有关不使用框架的示例，请参阅[不使用框架的插件 (教程)](../tutorial/no_framework)。

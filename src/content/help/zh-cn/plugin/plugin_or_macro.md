@@ -36,3 +36,4 @@
 - [从宏到插件 (教程)](tutorial/from_macro)
 - [示例插件](samples)
 - [插件常见问题](faq)
+- [用 AI 编写插件 (教程)](tutorial/with_ai)

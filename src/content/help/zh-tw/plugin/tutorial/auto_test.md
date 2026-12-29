@@ -81,3 +81,4 @@ failed: 0
 - [建置和偵錯 (教學)](build_debug)
 - [如果外掛程式無法運作 (教學)](troubleshoot)
 - [從命令列執行巨集 (教學)](../../macro/tutorial/tutorial_commandline)
+- [從命令列建置 (教學)](command_line)

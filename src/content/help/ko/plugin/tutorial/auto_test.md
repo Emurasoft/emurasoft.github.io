@@ -81,3 +81,4 @@ failed: 0
 - [빌드 및 디버그 (튜토리얼)](build_debug)
 - [플러그 인이 작동하지 않으면 (튜토리얼)](troubleshoot)
 - [명령 줄에서 매크로 실행 (튜토리얼)](../../macro/tutorial/tutorial_commandline)
+- [명령 줄에서 빌드 (튜토리얼)](command_line)

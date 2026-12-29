@@ -35,6 +35,15 @@ EmEditor 框架視窗或 EmEditor 檢視的視窗控制代碼。
 
 如果使用[框架](../framework/index)，則無需處理此訊息，只需在類別中設定 `_ALLOW_OPEN_SAME_GROUP`、`_ALLOW_MULTIPLE_INSTANCES`、`_USE_CUSTOM_BAR`。請參閱[所需的成員變數](../member_variables/index)。
 
+## 範例
+
+如果不使用框架，請將以下幾行加入[不使用框架的外掛程式 (教學)](../tutorial/no_framework)中 `PlugInProc` 的 `switch` 陳述式。
+
+```cpp
+case EP_GET_INFO:
+	return wParam == EPGI_ALLOW_OPEN_SAME_GROUP || wParam == EPGI_ALLOW_MULTIPLE_INSTANCES;
+```
+
 ## 支援版本
 
 支援 EmEditor 5.00 或之後的版本。

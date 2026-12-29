@@ -32,3 +32,5 @@ EmEditor ビューのウィンドウ ハンドルが格納されています。�
 [GetStatusMessageID](../exports/index) エクスポート関数が 0 を返した場合に、EmEditor はこのメッセージを送信します。
 
 [フレームワーク](../framework/index)を使用する場合は、このメッセージを処理する必要はありません。代わりに、クラスで `_IDS_STATUS` を設定します。[CETLFrame 内部で必要なメンバー変数](../member_variables/index)を参照してください。
+
+フレームワークを使用しない例については、[フレームワークを使用せずにプラグインを作成する (チュートリアル)](../tutorial/no_framework)を参照してください。

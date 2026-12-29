@@ -19,3 +19,19 @@ int Editor_AddRef( HWND hwnd, HINSTANCE hInstance );
 ## 返回值
 
 返回值是外掛程式在遞增後的參考計數。如果返回值小於或等於零的話，指定的外掛程式可以安全地從 EmEditor 卸載。
+
+## 範例
+
+以下範例會遞增外掛程式本身的參考計數，然後再遞減。如果在一段時間內（例如執行緒執行期間）不能讓 EmEditor 卸載外掛程式，請使用此方法。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nRef = Editor_AddRef( hwndView, EEGetInstanceHandle() );   // 從現在開始，外掛程式必須保持載入
+	const int nRef2 = Editor_Release( hwndView, EEGetInstanceHandle() );   // 可以再次卸載外掛程式
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"With the reference: %d, without it: %d", nRef, nRef2 );
+	Editor_SetStatusW( hwndView, sz );
+}
+```

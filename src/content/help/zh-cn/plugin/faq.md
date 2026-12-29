@@ -72,3 +72,5 @@ Windows 版的 EmEditor Professional 可以加载。EmEditor Free 和 EmEditor f
 - [插件还是宏？](plugin_or_macro)
 - [如果插件无法正常工作 (教程)](tutorial/troubleshoot)
 - [插件参考中的术语](terms)
+- [如果插件导致错误 (教程)](tutorial/crash)
+- [用 AI 编写插件 (教程)](tutorial/with_ai)

@@ -34,3 +34,12 @@ color for 16 color bitmaps. If the return value is zero, EmEditor will use
 RGB(192,192,192) as a default mask color.
 
 If you use the [framework](../framework/index), do not handle this message. Set `_MASK_TRUE_COLOR` in your class instead. See [CETLFrame Member Variables](../member_variables/index).
+
+## Examples
+
+If you do not use the framework, add these lines to the `switch` statement of `PlugInProc` in [A Plug-in without the Framework (Tutorial)](../tutorial/no_framework).
+
+```cpp
+case EP_GET_MASK:
+	return RGB( 255, 255, 255 );
+```

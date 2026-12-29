@@ -36,3 +36,4 @@
 - [從巨集到外掛程式 (教學)](tutorial/from_macro)
 - [範例外掛程式](samples)
 - [外掛程式的常見問題](faq)
+- [使用 AI 撰寫外掛程式 (教學)](tutorial/with_ai)

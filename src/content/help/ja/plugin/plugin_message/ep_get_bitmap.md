@@ -36,3 +36,12 @@ EmEditor のフレーム、またはプラグインの設定ダイアログ ボ�
 GetBitmapID を使って、小さいサイズ、16色ビットマップのリソースIDを取得します。
 
 [フレームワーク](../framework/index)を使用する場合は、このメッセージを処理する必要はありません。代わりに、クラスで `_IDB_BITMAP`、`_IDB_16C_24`、`_IDB_TRUE_...` を設定します。[CETLFrame 内部で必要なメンバー変数](../member_variables/index)を参照してください。
+
+## 例
+
+フレームワークを使用しない場合は、[フレームワークを使用せずにプラグインを作成する (チュートリアル)](../tutorial/no_framework)の `PlugInProc` の `switch` 文に次の行を追加します。`IDB_ICON_16` と `IDB_ICON_24` は、リソース ファイルにある 16 x 16 ピクセルと 24 x 24 ピクセルのビットマップです。
+
+```cpp
+case EP_GET_BITMAP:
+	return ( wParam & BITMAP_LARGE ) ? IDB_ICON_24 : IDB_ICON_16;
+```

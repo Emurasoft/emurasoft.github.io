@@ -97,3 +97,4 @@ If the document is read-only, changes have no effect. Check `EI_GET_READ_ONLY` b
 - [Finding and Replacing (Tutorial)](search)
 - [Long Work in the Background (Tutorial)](thread)
 - [Editor\_Info](../macro/editor_info)
+- [Making a Plug-in Faster (Tutorial)](speed)

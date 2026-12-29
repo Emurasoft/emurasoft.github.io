@@ -136,6 +136,7 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 - The timer function does not run while a macro runs, or while EmEditor works on a long command.
 - In the timer function, another document can be active than when the timer started. The example `CountWords` uses the document that is active now.
 - Do not show a message box in a timer function that repeats. The timer continues to run while the box is open.
+- If an error occurs in the timer function, such as an exception that you do not catch, nothing is displayed. The rest of the function does not run. If a timer seems to do nothing, start EmEditor in the [debugger](build_debug).
 
 ## See Also
 

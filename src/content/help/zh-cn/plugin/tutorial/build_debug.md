@@ -42,3 +42,5 @@ Editor_OutputString( hwndView, sz, FLAG_OPEN_OUTPUT );
 - [如果插件无法正常工作 (教程)](troubleshoot)
 - [共享插件 (教程)](share)
 - [自动测试插件 (教程)](auto_test)
+- [从命令行生成 (教程)](command_line)
+- [如果插件导致错误 (教程)](crash)

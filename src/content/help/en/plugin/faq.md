@@ -72,3 +72,5 @@ The pages of most [inline functions](macro/index) have an example that was run i
 - [Plug-in or Macro?](plugin_or_macro)
 - [If a Plug-in Does Not Work (Tutorial)](tutorial/troubleshoot)
 - [Terms in the Plug-in Reference](terms)
+- [If a Plug-in Causes an Error (Tutorial)](tutorial/crash)
+- [Writing a Plug-in with an AI (Tutorial)](tutorial/with_ai)

@@ -72,3 +72,5 @@ Windows 版的 EmEditor Professional。EmEditor Free 和 EmEditor for Mac 不會
 - [外掛程式還是巨集？](plugin_or_macro)
 - [如果外掛程式無法運作 (教學)](tutorial/troubleshoot)
 - [外掛程式參考的用語](terms)
+- [如果外掛程式導致錯誤 (教學)](tutorial/crash)
+- [使用 AI 撰寫外掛程式 (教學)](tutorial/with_ai)

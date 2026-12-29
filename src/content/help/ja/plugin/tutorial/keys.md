@@ -64,3 +64,4 @@ BOOL PreTranslateMessage( HWND hwndView, MSG* pMsg );
 - [入力された文字に応答する (チュートリアル)](typing)
 - [Editor\_KeyboardProp](../macro/editor_keyboardprop)
 - [1 つのプラグインに複数のコマンドを用意する (チュートリアル)](several_commands)
+- [カーソルの位置に一覧を表示する (チュートリアル)](word_list)

@@ -64,3 +64,4 @@ BOOL PreTranslateMessage( HWND hwndView, MSG* pMsg );
 - [响应键入的字符 (教程)](typing)
 - [Editor\_KeyboardProp](../macro/editor_keyboardprop)
 - [一个插件中的多个命令 (教程)](several_commands)
+- [光标处的列表 (教程)](word_list)
