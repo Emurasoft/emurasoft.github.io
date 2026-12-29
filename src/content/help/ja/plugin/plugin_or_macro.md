@@ -32,3 +32,5 @@ EmEditor の機能は、マクロとプラグインで拡張できます。ほ�
 
 - [最初のプラグインを作成する (チュートリアル)](tutorial/first_plugin)
 - [マクロ リファレンス](../macro/index)
+- [マクロをプラグインに書き換える (チュートリアル)](tutorial/from_macro)
+- [サンプル プラグイン](samples)

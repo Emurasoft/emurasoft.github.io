@@ -2,6 +2,8 @@
 
 将所选配置名称检索为 Unicode 字符串。你能直接用该内联函数或明确地发送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 消息。
 
+要读取配置的属性（例如 Tab 间距），请参阅[EmEditor 的设置 (教程)](../tutorial/editor_settings)。
+
 ```cpp
 void Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
 ```

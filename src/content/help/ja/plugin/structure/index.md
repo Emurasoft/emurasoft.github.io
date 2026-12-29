@@ -14,6 +14,7 @@
 | [COMPARE\_INFO](compare_info) | [EE\_COMPARE](../message/ee_compare) メッセージで使用します。 |
 | [CONVERT\_CSV\_INFO](convert_csv_info) | [EE\_CONVERT\_CSV](../message/ee_convert_csv) メッセージで使用します。 |
 | [CONVERT\_INFO](convert_info) | [EE\_CONVERT\_EX](../message/ee_convert_ex) メッセージで使用します。 |
+| [CCustomizeInfo](customize_info) | 構成のプロパティを表します。[EmEditor の設定を取得、変更する (チュートリアル)](../tutorial/editor_settings)を参照してください。 |
 | [CUSTOM\_BAR\_CLOSE\_INFO](custom_bar_close_info) | [EVENT\_CUSTOM\_BAR\_CLOSED](../event/index) イベントで使用します。 |
 | [CUSTOM\_BAR\_INFO](custom_bar_info) | [Editor\_CustomBarOpen](../macro/editor_custombaropen) インライン関数 ( [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) メッセージ) で使用します。 |
 | [EDIT\_COLUMN\_INFO](edit_column_info) | [EE\_EDIT\_COLUMN メッセージ](../message/ee_edit_column) で使用します。 |

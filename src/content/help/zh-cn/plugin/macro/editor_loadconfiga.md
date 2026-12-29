@@ -2,6 +2,8 @@
 
 重新载入由一个 ANSI 字符串指定名称的配置。你能直接用该内联函数或明确地发送 [EE\_LOAD\_CONFIGA](../message/ee_load_configa) 消息。
 
+使用 `WriteProfileBinary` 更改配置的属性之后，请使用此功能重新载入配置。这样，EmEditor 的所有窗口都会使用新的设置。有关示例，请参阅[EmEditor 的设置 (教程)](../tutorial/editor_settings)。
+
 ```cpp
 BOOL Editor_LoadConfigA( HWND hwnd, LPCSTR szConfigName );
 ```

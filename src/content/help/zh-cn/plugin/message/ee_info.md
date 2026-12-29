@@ -37,7 +37,7 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_SHOW\_TAG | 设置是否显示被高亮的标签。 | (BOOL)bShowTag<br> TRUE 表示高亮标签。 | 不使用。 |
 | EI\_GET\_FILE\_NAMEA | 用字节检索当前打开的文件名。 | (LPSTR)szFileName<br> 指定一个指针指向缓冲区来检索文件名。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | 不使用。 |
 | EI\_GET\_FILE\_NAME\_EX | 用 Unicode 检索当前打开的文件名。 | (STRING\_BUF\*)pStringBuf<br> 指定一个指针指向检索文件名的 [STRING\_BUF](../structure/string_buf) 结构。 | 不使用。 |
-| EI\_GET\_FILE\_NAMEW | 检索当前打开的文件名，用 Unicode 表示。 | (LPWSTR)szFileName<br> 指定一个指针指向缓冲区来检索文件名。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | 不使用。 |
+| EI\_GET\_FILE\_NAMEW | 检索当前打开的文件名，用 Unicode 表示。如果路径达到或超过 MAX\_PATH 个字符，则结果为空字符串。对于长路径，请使用 EI\_GET\_FILE\_NAME\_EX。 | (LPWSTR)szFileName<br> 指定一个指针指向缓冲区来检索文件名。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | 不使用。 |
 | EI\_SET\_FILE\_NAMEW | 重命名当前打开的文件名。如果文档没有标题，则重命名文档标题而不保存文件。 | (LPCWSTR)pszName<br> 指定新名称。 | (HRESULT)hr<br>如果失败则返回负值。 |
 | EI\_IS\_PROPORTIONAL\_FONT | 检索是否显示的字体是成比例的。 | 不使用。 | (BOOL)bProportionalFont |
 | EI\_GET\_NEXT\_BOOKMARK | 查找下一个书签位置。 | (int)yLine<br> 指定一个要搜索的起始逻辑行位置。-1 会从文档开始处搜索。 | (int)yLine<br> 返回被搜索的逻辑行。-1 会被返回如果没有被查找到任何匹配结果的话。 |

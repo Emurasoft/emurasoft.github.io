@@ -33,6 +33,7 @@ versions
 
 ```{toctree}
 :maxdepth: 1
+samples
 EmEditor 플러그 인을 만드는 방법 <https://github.com/Emurasoft/tutorial>
 플러그 인 라이브러리 파일 <https://github.com/Emurasoft/emeditor-plugin-library>
 HelloWorld 샘플 플러그 인 <https://github.com/Emurasoft/HelloWorld>

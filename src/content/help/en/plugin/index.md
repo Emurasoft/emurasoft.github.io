@@ -33,6 +33,7 @@ versions
 
 ```{toctree}
 :maxdepth: 1
+samples
 How to Create Plug-ins for EmEditor <https://github.com/Emurasoft/tutorial>
 Plug-in library files <https://github.com/Emurasoft/emeditor-plugin-library>
 HelloWorld sample plug-in <https://github.com/Emurasoft/HelloWorld>

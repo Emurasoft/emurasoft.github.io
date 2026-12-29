@@ -3,6 +3,8 @@
 現在アクティブな文書に選択されている構成の名前をUnicode文字列で取得します。このインライン関数を使うか、または
 [EE\_GET\_CONFIGW](../message/ee_get_configw) メッセージを直接送ることができます。
 
+タブの桁数など、構成のプロパティを読み取る方法については、[EmEditor の設定を取得、変更する (チュートリアル)](../tutorial/editor_settings)を参照してください。
+
 ```cpp
 void Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
 ```

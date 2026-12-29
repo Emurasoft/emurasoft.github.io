@@ -32,3 +32,5 @@ You can also combine them. A macro can run a plug-in with [`ExecutePlugin`](../m
 
 - [Your First Plug-in (Tutorial)](tutorial/first_plugin)
 - [Macro Reference](../macro/index)
+- [From a Macro to a Plug-in (Tutorial)](tutorial/from_macro)
+- [Sample Plug-ins](samples)

@@ -5,6 +5,8 @@ send this message explicitly or use the
 [Editor\_LoadConfigA](../macro/editor_loadconfiga)
 inline function.
 
+Call it after you changed the settings of the configuration with `WriteProfileBinary`. All windows of EmEditor then use the new settings. For an example, see [Settings of EmEditor (Tutorial)](../tutorial/editor_settings).
+
 ```cpp
 EE_LOAD_CONFIGA
 wParam = 0;

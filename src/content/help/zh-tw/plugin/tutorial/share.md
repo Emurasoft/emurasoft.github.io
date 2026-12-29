@@ -42,3 +42,4 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 - [建置和偵錯 (教學)](build_debug)
 - [多種語言的文字 (教學)](localized)
+- [範例外掛程式](../samples)

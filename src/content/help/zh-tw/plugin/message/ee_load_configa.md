@@ -4,6 +4,8 @@
 [Editor\_LoadConfigA](../macro/editor_loadconfiga)
 內嵌函式。
 
+使用 `WriteProfileBinary` 變更組態的設定之後，請呼叫此函式或傳送此訊息。EmEditor 的所有視窗隨後都會使用新的設定。如需範例，請參閱[EmEditor 的設定 (教學)](../tutorial/editor_settings)。
+
 ```cpp
 EE_LOAD_CONFIGA
 wParam = 0;

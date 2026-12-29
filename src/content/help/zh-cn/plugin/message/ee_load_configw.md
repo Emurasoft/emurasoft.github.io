@@ -4,6 +4,8 @@
 [Editor\_LoadConfigW](../macro/editor_loadconfigw)
 内联函数。
 
+使用 `WriteProfileBinary` 更改配置的属性之后，请使用此功能重新载入配置。这样，EmEditor 的所有窗口都会使用新的设置。有关示例，请参阅[EmEditor 的设置 (教程)](../tutorial/editor_settings)。
+
 ```cpp
 EE_LOAD_CONFIGW
 wParam = 0;

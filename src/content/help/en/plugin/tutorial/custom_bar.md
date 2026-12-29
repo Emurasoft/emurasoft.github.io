@@ -178,3 +178,4 @@ In the class, remove the empty `PreTranslateMessage` and declare this one. The f
 - [Custom Toolbar (Tutorial)](toolbar)
 - [Responding to Events (Tutorial)](events)
 - [Dark Mode and High Resolutions (Tutorial)](dark_mode)
+- [Web Page in a Custom Bar (Tutorial)](web_bar)

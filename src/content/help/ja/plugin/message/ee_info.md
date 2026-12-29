@@ -36,7 +36,7 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_SHOW\_TAG | タグを下線表示するかどうかを設定します。 | (BOOL)bShowTag<br> TRUEならタグを下線表示します。 | 使用されません。 |
 | EI\_GET\_FILE\_NAMEA | 開いているファイル名をANSI文字列で取得します。 | (LPSTR)szFileName<br> ファイル名を取得するバッファーへのポインターを指定します。バッファーには、NULL文字を含めてMAX\_PATHバイトを確保しておく必要があります。 | 使用されません。 |
 | EI\_GET\_FILE\_NAME\_EX | 開いているファイル名をUnicode文字列で取得します。 | (STRING\_BUF\*)pStringBuf<br> ファイル名を取得するための [STRING\_BUF 構造体](../structure/string_buf) へのポインターを指定します。 | 使用されません。 |
-| EI\_GET\_FILE\_NAMEW | 開いているファイル名をUnicode文字列で取得します。 | (LPWSTR)szFileName<br> ファイル名を取得するバッファーへのポインターを指定します。バッファーには、NULL文字を含めてMAX\_PATH文字分を確保しておく必要があります。 | 使用されません。 |
+| EI\_GET\_FILE\_NAMEW | 開いているファイル名をUnicode文字列で取得します。パスが MAX\_PATH 文字以上の場合は、空の文字列になります。長いパスには EI\_GET\_FILE\_NAME\_EX を使ってください。 | (LPWSTR)szFileName<br> ファイル名を取得するバッファーへのポインターを指定します。バッファーには、NULL文字を含めてMAX\_PATH文字分を確保しておく必要があります。 | 使用されません。 |
 | EI\_SET\_FILE\_NAMEW | 現在開いているファイル名をリネームします。文書が無題の場合、ファイルを保存しないで文書のタイトルを変更します。 | (LPCWSTR)pszName<br>新しい名前を指定します。 | (HRESULT)hr<br>失敗すると負の値を返します。 |
 | EI\_IS\_PROPORTIONAL\_FONT | 表示フォントがプロポーショナル フォントかどうかを取得します。 | 使用されません。 | (BOOL)bProportionalFont<br> プロポーショナル フォントなら TRUE を、固定幅なら FALSE を返します。 |
 | EI\_GET\_NEXT\_BOOKMARK | 次のブックマーク位置を取得します。 | (INT\_PTR)yLine<br> 検索を開始する論理行を指定します。-1 を指定すると、文書の先頭から検索を始めます。 | (INT\_PTR)yLine<br> 検索したブックマークの論理行を返します。見つからない場合は -1 を返します。 |

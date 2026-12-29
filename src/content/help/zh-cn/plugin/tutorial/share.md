@@ -42,3 +42,4 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 - [生成和调试 (教程)](build_debug)
 - [多种语言的文本 (教程)](localized)
+- [示例插件](../samples)

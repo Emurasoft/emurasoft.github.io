@@ -14,6 +14,7 @@
 | [COMPARE\_INFO](compare_info) | 用於 [EE\_COMPARE](../message/ee_compare) 訊息。 |
 | [CONVERT\_CSV\_INFO](convert_csv_info) | 用於 [EE\_CONVERT\_CSV](../message/ee_convert_csv) 訊息。 |
 | [CONVERT\_INFO](convert_info) | 用於 [EE\_CONVERT\_EX](../message/ee_convert_ex) 訊息。 |
+| [CCustomizeInfo](customize_info) | 包含組態的屬性。請參閱[EmEditor 的設定 (教學)](../tutorial/editor_settings)。 |
 | [CUSTOM\_BAR\_CLOSE\_INFO](custom_bar_close_info) | 用於 [EVENT\_CUSTOM\_BAR\_CLOSED 事件](../event/index) 中。 |
 | [CUSTOM\_BAR\_INFO](custom_bar_info) | 用於 [Editor\_CustomBarOpen](../macro/editor_custombaropen) 內嵌函式 ( [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) 訊息) 中。 |
 | [EDIT\_COLUMN\_INFO](edit_column_info) | 用於 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 訊息。 |

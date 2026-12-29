@@ -9,8 +9,11 @@
 ```{toctree}
 :maxdepth: 1
 first_plugin
+from_macro
 build_debug
 appearance
+helpers
+auto_test
 troubleshoot
 ```
 
@@ -56,6 +59,7 @@ messages
 output
 windows
 settings
+editor_settings
 ```
 
 ## 對話方塊和自訂列
@@ -66,6 +70,7 @@ ask_user
 dialog
 custom_bar
 dark_mode
+web_bar
 toolbar
 ```
 

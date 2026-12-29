@@ -41,3 +41,4 @@ Give other people only the release version. A debug version needs files that onl
 
 - [If a Plug-in Does Not Work (Tutorial)](troubleshoot)
 - [Sharing a Plug-in (Tutorial)](share)
+- [Testing a Plug-in Automatically (Tutorial)](auto_test)

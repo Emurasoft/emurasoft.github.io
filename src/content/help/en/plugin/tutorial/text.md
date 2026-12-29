@@ -57,3 +57,4 @@ To replace one string with another, the function [`Editor_FindReplace`](../macro
 - [Finding and Replacing (Tutorial)](search)
 - [Editor\_GetSelTextW](../macro/editor_getseltextw)
 - [Undo and Many Changes (Tutorial)](undo)
+- [Useful Helper Functions (Tutorial)](helpers)

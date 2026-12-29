@@ -33,6 +33,7 @@ versions
 
 ```{toctree}
 :maxdepth: 1
+samples
 EmEditor 用プラグインの作成方法 (英語) <https://github.com/Emurasoft/tutorial>
 プラグイン ライブラリ ファイル <https://github.com/Emurasoft/emeditor-plugin-library>
 HelloWorld サンプル プラグイン <https://github.com/Emurasoft/HelloWorld>

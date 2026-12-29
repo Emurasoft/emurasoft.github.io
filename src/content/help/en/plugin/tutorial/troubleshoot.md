@@ -47,3 +47,4 @@ See [Saving Settings (Tutorial)](settings).
 - [Building and Debugging (Tutorial)](build_debug)
 - [Your First Plug-in (Tutorial)](first_plugin)
 - [Reliable Plug-ins (Tutorial)](reliable)
+- [Testing a Plug-in Automatically (Tutorial)](auto_test)

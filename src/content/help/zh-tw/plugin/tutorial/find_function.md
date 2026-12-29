@@ -59,6 +59,7 @@
 | 讀取路徑、編碼和其他資訊 | [`Editor_Info`](../macro/editor_info), [`Editor_DocInfoEx`](../macro/editor_docinfoex) |
 | 比較兩個文件 | [`Editor_Compare`](../macro/editor_compare) |
 | 讀取或變更組態 | [`Editor_GetConfigW`](../macro/editor_getconfigw), [`Editor_SetConfigW`](../macro/editor_setconfigw) |
+| 讀取或變更組態的屬性 | [`CCustomizeInfo`](../structure/customize_info) |
 | 儲存外掛程式的設定 | [`Editor_RegSetValue`](../macro/editor_regsetvalue) 或[框架](../framework/index) |
 | 編輯不是檔案的文字 | [`Editor_EditTemp`](../macro/editor_edittemp) |
 
@@ -78,3 +79,4 @@
 
 - [內嵌函式](../macro/index)
 - [訊息](../message/index)
+- [從巨集到外掛程式 (教學)](from_macro)

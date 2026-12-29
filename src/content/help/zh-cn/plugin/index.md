@@ -33,6 +33,7 @@ versions
 
 ```{toctree}
 :maxdepth: 1
+samples
 如何创建 EmEditor 插件 (英文) <https://github.com/Emurasoft/tutorial>
 插件库文件 <https://github.com/Emurasoft/emeditor-plugin-library>
 HelloWorld 示例插件 <https://github.com/Emurasoft/HelloWorld>

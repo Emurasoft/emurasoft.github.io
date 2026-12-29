@@ -14,6 +14,7 @@
 | [COMPARE\_INFO](compare_info) | Used by [EE\_COMPARE](../message/ee_compare) message. |
 | [CONVERT\_CSV\_INFO](convert_csv_info) | Used by [EE\_CONVERT\_CSV](../message/ee_convert_csv) message. |
 | [CONVERT\_INFO](convert_info) | Used by [EE\_CONVERT\_EX](../message/ee_convert_ex) message. |
+| [CCustomizeInfo](customize_info) | Contains the properties of a configuration. See [Settings of EmEditor (Tutorial)](../tutorial/editor_settings). |
 | [CUSTOM\_BAR\_CLOSE\_INFO](custom_bar_close_info) | Used by [EVENT\_CUSTOM\_BAR\_CLOSED](../event/index) event. |
 | [CUSTOM\_BAR\_INFO](custom_bar_info) | Used by [Editor\_CustomBarOpen](../macro/editor_custombaropen) inline function ( [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) message). |
 | [EDIT\_COLUMN\_INFO](edit_column_info) | Used by [EE\_EDIT\_COLUMN](../message/ee_edit_column) message. |

@@ -64,3 +64,4 @@ Check the definition of `VERIFY` in your header file. The functions that write s
 - [Dialog Box for the Properties (Tutorial)](dialog)
 - [Editor\_RegSetValue](../macro/editor_regsetvalue)
 - [Framework Functions](../framework/index)
+- [Settings of EmEditor (Tutorial)](editor_settings)

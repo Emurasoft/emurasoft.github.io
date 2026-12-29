@@ -68,3 +68,4 @@ Editor_FindReplace( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_REG_EXP | FLAG_FIND_N
 - [Editor\_GetLines](../macro/editor_getlines)
 - [Editor\_Info](../macro/editor_info)
 - [大きなファイルを処理する (チュートリアル)](large_files)
+- [便利な補助関数を使用する (チュートリアル)](helpers)

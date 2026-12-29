@@ -2,6 +2,8 @@
 
 Retrieves the selected configuration name as a Unicode string. You can use this inline function or explicitly send the [EE\_GET\_CONFIGW](../message/ee_get_configw) message.
 
+To read the settings of a configuration, such as the tab columns, see [Settings of EmEditor (Tutorial)](../tutorial/editor_settings).
+
 ```cpp
 void Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
 ```

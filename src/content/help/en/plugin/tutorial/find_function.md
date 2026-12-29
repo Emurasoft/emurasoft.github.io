@@ -59,6 +59,7 @@ This page lists the functions of the Plug-in Reference by task. {{win}}
 | Read the path, the encoding, and other information | [`Editor_Info`](../macro/editor_info), [`Editor_DocInfoEx`](../macro/editor_docinfoex) |
 | Compare two documents | [`Editor_Compare`](../macro/editor_compare) |
 | Read or change the configuration | [`Editor_GetConfigW`](../macro/editor_getconfigw), [`Editor_SetConfigW`](../macro/editor_setconfigw) |
+| Read or change the properties of a configuration | [`CCustomizeInfo`](../structure/customize_info) |
 | Save the settings of the plug-in | [`Editor_RegSetValue`](../macro/editor_regsetvalue), or the [framework](../framework/index) |
 | Edit a text that is not a file | [`Editor_EditTemp`](../macro/editor_edittemp) |
 
@@ -78,3 +79,4 @@ This page lists the functions of the Plug-in Reference by task. {{win}}
 
 - [Inline Functions](../macro/index)
 - [Messages](../message/index)
+- [From a Macro to a Plug-in (Tutorial)](from_macro)

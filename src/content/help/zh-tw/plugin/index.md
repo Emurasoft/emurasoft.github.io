@@ -33,6 +33,7 @@ versions
 
 ```{toctree}
 :maxdepth: 1
+samples
 如何建立 EmEditor 外掛程式 (英文) <https://github.com/Emurasoft/tutorial>
 外掛程式程式庫檔案 <https://github.com/Emurasoft/emeditor-plugin-library>
 HelloWorld 範例外掛程式 <https://github.com/Emurasoft/HelloWorld>

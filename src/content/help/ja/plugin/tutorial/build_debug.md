@@ -41,3 +41,4 @@ Editor_OutputString( hwndView, sz, FLAG_OPEN_OUTPUT );
 
 - [プラグインが動作しない場合は (チュートリアル)](troubleshoot)
 - [プラグインをほかの人と共有する (チュートリアル)](share)
+- [プラグインを自動的にテストする (チュートリアル)](auto_test)

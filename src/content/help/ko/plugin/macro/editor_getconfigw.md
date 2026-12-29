@@ -2,6 +2,8 @@
 
 선택된 구성 이름을 유니코드 문자열로 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_CONFIGW](../message/ee_get_configw) 메시지를 명시적으로 보낼 수 있습니다.
 
+탭 열 수와 같은 구성의 속성을 읽는 방법은 [EmEditor의 설정 (튜토리얼)](../tutorial/editor_settings)을 참조하십시오.
+
 ```cpp
 void Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
 ```

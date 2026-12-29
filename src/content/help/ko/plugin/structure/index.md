@@ -14,6 +14,7 @@
 | [COMPARE\_INFO](compare_info) | [EE\_COMPARE](../message/ee_compare) 메시지에서 사용됩니다. |
 | [CONVERT\_CSV\_INFO](convert_csv_info) | [EE\_CONVERT\_CSV](../message/ee_convert_csv) 메시지에서 사용됩니다. |
 | [CONVERT\_INFO](convert_info) | [EE\_CONVERT\_EX](../message/ee_convert_ex) 메시지에서 사용됩니다. |
+| [CCustomizeInfo](customize_info) | 구성의 속성을 담고 있습니다. [EmEditor의 설정 (튜토리얼)](../tutorial/editor_settings)을 참조하십시오. |
 | [CUSTOM\_BAR\_CLOSE\_INFO](custom_bar_close_info) | [EVENT\_CUSTOM\_BAR\_CLOSED](../event/index) 이벤트에서 사용됩니다. |
 | [CUSTOM\_BAR\_INFO](custom_bar_info) | [Editor\_CustomBarOpen](../macro/editor_custombaropen) 인라인 함수( [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) 메시지)에서 사용됩니다. |
 | [EDIT\_COLUMN\_INFO](edit_column_info) | [EE\_EDIT\_COLUMN](../message/ee_edit_column) 메시지에서 사용됩니다. |

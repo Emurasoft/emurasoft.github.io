@@ -4,6 +4,8 @@
 [Editor\_GetConfigW](../macro/editor_getconfigw)
 內嵌函式。
 
+若要讀取組態的設定 (例如 Tab 間距)，請參閱[EmEditor 的設定 (教學)](../tutorial/editor_settings)。
+
 ```cpp
 EE_GET_CONFIGW
 wParam = MAKEWPARAM(0, (iDoc)+1);

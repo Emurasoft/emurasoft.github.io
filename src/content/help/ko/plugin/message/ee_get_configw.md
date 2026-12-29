@@ -2,6 +2,8 @@
 
 선택된 구성 이름을 유니코드 문자열로 가져옵니다. 이 메시지를 명시적으로 보내거나 [Editor\_DocGetConfigW](../macro/editor_docgetconfigw) 인라인 함수 또는 [Editor\_GetConfigW](../macro/editor_getconfigw) 인라인 함수를 사용할 수 있습니다.
 
+탭 열 수와 같은 구성의 속성을 읽는 방법은 [EmEditor의 설정 (튜토리얼)](../tutorial/editor_settings)을 참조하십시오.
+
 ```cpp
 EE_GET_CONFIGW
 wParam = MAKEWPARAM(0, (iDoc)+1);

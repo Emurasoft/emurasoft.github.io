@@ -59,6 +59,7 @@
 | 读取路径、编码和其他信息 | [`Editor_Info`](../macro/editor_info)、[`Editor_DocInfoEx`](../macro/editor_docinfoex) |
 | 比较两个文档 | [`Editor_Compare`](../macro/editor_compare) |
 | 读取或更改配置 | [`Editor_GetConfigW`](../macro/editor_getconfigw)、[`Editor_SetConfigW`](../macro/editor_setconfigw) |
+| 读取或更改配置的属性 | [`CCustomizeInfo`](../structure/customize_info) |
 | 保存插件的设置 | [`Editor_RegSetValue`](../macro/editor_regsetvalue)，或[框架](../framework/index) |
 | 编辑不是文件的文本 | [`Editor_EditTemp`](../macro/editor_edittemp) |
 
@@ -78,3 +79,4 @@
 
 - [内联函数](../macro/index)
 - [消息](../message/index)
+- [从宏到插件 (教程)](from_macro)

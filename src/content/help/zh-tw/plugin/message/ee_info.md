@@ -37,7 +37,7 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_SHOW\_TAG | 設定是否顯示被醒目提示的標籤。 | (BOOL)bShowTag<br> TRUE 表示醒目提示標籤。 | 不使用。 |
 | EI\_GET\_FILE\_NAMEA | 用位元組檢索目前的開啟的檔案名。 | (LPSTR)szFileName<br> 指定一個指標指向緩衝區來檢索檔案名。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
 | EI\_GET\_FILE\_NAME\_EX | 用 Unicode 檢索目前開啟的檔案名。 | (STRING\_BUF\*)pStringBuf<br> 指定一個指標指向檢索檔案名的 [STRING\_BUF](../structure/string_buf) 結構。 | 不使用。 |
-| EI\_GET\_FILE\_NAMEW | 檢索目前的開啟的檔案名，用 Unicode 表示。 | (LPWSTR)szFileName<br> 指定一個指標指向緩衝區來檢索檔案名。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
+| EI\_GET\_FILE\_NAMEW | 檢索目前的開啟的檔案名，用 Unicode 表示。如果路徑達到或超過 MAX\_PATH 個字元，則結果為空字串。對於長路徑，請使用 EI\_GET\_FILE\_NAME\_EX。 | (LPWSTR)szFileName<br> 指定一個指標指向緩衝區來檢索檔案名。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
 | EI\_SET\_FILE\_NAMEW | 重新命名目前開啟的檔案名。如果文件沒有標題，則重新命名文件標題而不儲存檔案。 | (LPCWSTR)pszName<br> 指定新名稱。 | (HRESULT)hr<br>如果失敗則返回負值。 |
 | EI\_IS\_PROPORTIONAL\_FONT | 檢索是否顯示的字型是成比例的。 | 不使用。 | (BOOL)bProportionalFont |
 | EI\_GET\_NEXT\_BOOKMARK | 尋找下一個書籤位置。 | (int)yLine<br> 指定一個要搜尋的起始邏輯行位置。-1 會從文件開始處搜尋。 | (int)yLine<br> 返回被搜尋的邏輯行。-1 會被返回如果沒有被尋找到任何符合的結果的話。 |

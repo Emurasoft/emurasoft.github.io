@@ -59,6 +59,7 @@
 | パス、エンコードなどの情報を取得する | [`Editor_Info`](../macro/editor_info)、[`Editor_DocInfoEx`](../macro/editor_docinfoex) |
 | 2 つの文書を比較する | [`Editor_Compare`](../macro/editor_compare) |
 | 構成を取得する、変更する | [`Editor_GetConfigW`](../macro/editor_getconfigw)、[`Editor_SetConfigW`](../macro/editor_setconfigw) |
+| 構成のプロパティを取得する、変更する | [`CCustomizeInfo`](../structure/customize_info) |
 | プラグインの設定を保存する | [`Editor_RegSetValue`](../macro/editor_regsetvalue)、または[フレームワーク](../framework/index) |
 | ファイルではない文字列を編集する | [`Editor_EditTemp`](../macro/editor_edittemp) |
 
@@ -78,3 +79,4 @@
 
 - [インライン関数](../macro/index)
 - [メッセージ](../message/index)
+- [マクロをプラグインに書き換える (チュートリアル)](from_macro)

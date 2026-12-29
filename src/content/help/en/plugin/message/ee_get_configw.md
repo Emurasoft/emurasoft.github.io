@@ -5,6 +5,8 @@ this message explicitly or use the [Editor\_DocGetConfigW](../macro/editor_docge
 [Editor\_GetConfigW](../macro/editor_getconfigw)
 inline function.
 
+To read the settings of a configuration, such as the tab columns, see [Settings of EmEditor (Tutorial)](../tutorial/editor_settings).
+
 ```cpp
 EE_GET_CONFIGW
 wParam = MAKEWPARAM(0, (iDoc)+1);

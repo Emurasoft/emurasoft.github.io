@@ -3,6 +3,8 @@
 選択されている構成の名前をUnicode文字列で取得します。このメッセージを直接送るか、 [Editor\_DocGetConfigW インライン関数](../macro/editor_docgetconfigw)、または
 [Editor\_GetConfigW インライン関数](../macro/editor_getconfigw) を使うことができます。
 
+タブの桁数など、構成のプロパティを読み取る方法については、[EmEditor の設定を取得、変更する (チュートリアル)](../tutorial/editor_settings)を参照してください。
+
 ```cpp
 EE_GET_CONFIGW
 wParam = MAKEWPARAM(0, (iDoc)+1);

@@ -36,7 +36,7 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_SHOW\_TAG | 태그를 강조 표시할지 여부를 설정합니다. | (BOOL)bShowTag<br> 태그를 강조 표시하려면 TRUE. | 사용되지 않습니다. |
 | EI\_GET\_FILE\_NAMEA | 현재 열려 있는 파일 이름을 바이트 문자열로 가져옵니다. | (LPSTR)szFileName<br> 파일 이름을 받을 버퍼에 대한 포인터를 지정합니다. 버퍼의 길이는 종료 NULL 문자를 포함하여 MAX\_PATH 문자여야 합니다. | 사용되지 않습니다. |
 | EI\_GET\_FILE\_NAME\_EX | 현재 열려 있는 파일 이름을 유니코드로 가져옵니다. | (STRING\_BUF\*)pStringBuf<br> 파일 이름을 받을 [STRING\_BUF](../structure/string_buf) 구조체에 대한 포인터를 지정합니다. | 사용되지 않습니다. |
-| EI\_GET\_FILE\_NAMEW | 현재 열려 있는 파일 이름을 유니코드로 가져옵니다. | (LPWSTR)szFileName<br> 파일 이름을 받을 버퍼에 대한 포인터를 지정합니다. 버퍼의 길이는 종료 NULL 문자를 포함하여 MAX\_PATH 문자여야 합니다. | 사용되지 않습니다. |
+| EI\_GET\_FILE\_NAMEW | 현재 열려 있는 파일 이름을 유니코드로 가져옵니다. 경로가 MAX\_PATH자 이상이면 빈 문자열이 됩니다. 긴 경로에는 EI\_GET\_FILE\_NAME\_EX를 사용하십시오. | (LPWSTR)szFileName<br> 파일 이름을 받을 버퍼에 대한 포인터를 지정합니다. 버퍼의 길이는 종료 NULL 문자를 포함하여 MAX\_PATH 문자여야 합니다. | 사용되지 않습니다. |
 | EI\_SET\_FILE\_NAMEW | 현재 열려 있는 파일의 이름을 바꿉니다. 문서가 제목 없음이면 파일을 저장하지 않고 문서 제목을 바꿉니다. | (LPCWSTR)pszName<br> 새 이름을 지정합니다. | (HRESULT)hr<br>실패하면 음수 값을 반환합니다. |
 | EI\_IS\_PROPORTIONAL\_FONT | 표시 글꼴이 가변 폭 글꼴인지 여부를 가져옵니다. | 사용되지 않습니다. | (BOOL)bProportionalFont |
 | EI\_GET\_NEXT\_BOOKMARK | 다음 책갈피 위치를 찾습니다. | (int)yLine<br> 검색을 시작할 논리 줄을 지정합니다. -1이면 문서의 처음부터 검색합니다. | (int)yLine<br> 찾은 논리 줄을 반환합니다. 찾지 못하면 -1이 반환됩니다. |

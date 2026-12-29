@@ -4,6 +4,8 @@
 [Editor\_GetConfigW](../macro/editor_getconfigw)
 内联函数。
 
+要读取配置的属性（例如 Tab 间距），请参阅[EmEditor 的设置 (教程)](../tutorial/editor_settings)。
+
 ```cpp
 EE_GET_CONFIGW
 wParam = MAKEWPARAM(0, (iDoc)+1);

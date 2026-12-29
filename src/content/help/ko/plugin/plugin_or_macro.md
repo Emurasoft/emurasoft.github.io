@@ -32,3 +32,5 @@ EmEditor의 기능은 매크로와 플러그 인으로 확장할 수 있습니�
 
 - [첫 번째 플러그 인 (튜토리얼)](tutorial/first_plugin)
 - [매크로 참조](../macro/index)
+- [매크로에서 플러그 인으로 (튜토리얼)](tutorial/from_macro)
+- [샘플 플러그 인](samples)

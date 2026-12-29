@@ -42,3 +42,4 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 - [Building and Debugging (Tutorial)](build_debug)
 - [Texts in Several Languages (Tutorial)](localized)
+- [Sample Plug-ins](../samples)

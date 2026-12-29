@@ -2,6 +2,8 @@
 
 檢索所選取的組態名稱為 Unicode 字串。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_CONFIGW](../message/ee_get_configw) 訊息。
 
+若要讀取組態的設定 (例如 Tab 間距)，請參閱[EmEditor 的設定 (教學)](../tutorial/editor_settings)。
+
 ```cpp
 void Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
 ```

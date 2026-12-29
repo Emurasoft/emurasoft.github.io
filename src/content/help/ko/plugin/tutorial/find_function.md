@@ -59,6 +59,7 @@
 | 경로, 인코딩 및 다른 정보 읽기 | [`Editor_Info`](../macro/editor_info), [`Editor_DocInfoEx`](../macro/editor_docinfoex) |
 | 두 문서 비교 | [`Editor_Compare`](../macro/editor_compare) |
 | 구성 읽기 또는 변경 | [`Editor_GetConfigW`](../macro/editor_getconfigw), [`Editor_SetConfigW`](../macro/editor_setconfigw) |
+| 구성의 속성을 읽거나 변경 | [`CCustomizeInfo`](../structure/customize_info) |
 | 플러그 인의 설정 저장 | [`Editor_RegSetValue`](../macro/editor_regsetvalue) 또는 [프레임워크](../framework/index) |
 | 파일이 아닌 텍스트 편집 | [`Editor_EditTemp`](../macro/editor_edittemp) |
 
@@ -78,3 +79,4 @@
 
 - [인라인 함수](../macro/index)
 - [메시지](../message/index)
+- [매크로에서 플러그 인으로 (튜토리얼)](from_macro)
