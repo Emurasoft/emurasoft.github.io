@@ -4,6 +4,8 @@ Inserts the specified file contents at the cursor. The file name is specified
 as a Unicode string. You can send this message explicitly or use the
 [Editor\_InsertFileW](../macro/editor_insertfilew) inline function.
 
+If text is selected, the contents of the file replace the selection.
+
 ```cpp
 EE_INSERT_FILEW
 wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
@@ -23,5 +25,4 @@ will fail.
 
 ## Return Values
 
-If the command is successful, the return value is nonzero. If the command
-is not successful, the return value is zero.
+If the file does not exist, the return value is zero. Otherwise, the return value is usually nonzero, even if EmEditor could not read the file.

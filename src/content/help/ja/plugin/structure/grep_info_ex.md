@@ -26,7 +26,7 @@ sizeof(GREP\_INFO\_EX) を指定します。
 
 `nCP`
 
-開く時に指定するCODEPAGE\_ で始まるコードページを指定します。
+開く時に指定するCODEPAGE\_ で始まるコードページを指定します。0 を指定すると、各ファイルの構成に指定されているエンコードが使用されます。
 
 | 値 | 説明 |
 | --- | --- |
@@ -53,9 +53,9 @@ sizeof(GREP\_INFO\_EX) を指定します。
 | 値 | 説明 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大文字と小文字を区別して検索します。 |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 結果より頻出文字列の表を作成します。FLAG\_FIND\_LINE\_ONLY または FLAG\_FIND\_MATCHED\_ONLY のいずれかと組み合わせて使用します。 |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 結果より頻出文字列の表を作成します。FLAG\_FIND\_LINE\_ONLY または FLAG\_FIND\_MATCHED\_ONLY のいずれかと組み合わせて使用します。FLAG\_FIND\_OUTPUT、FLAG\_FIND\_OPEN\_DIRECT、または FLAG\_FIND\_OPEN\_FILTER と組み合わせた場合は無視されます。Version 19.5 以上で利用できます。 |
 | FLAG\_FIND\_ESCAPE | 文字列をエスケープ シーケンスで指定します。FLAG\_FIND\_REG\_EXP と組み合わせて指定できません。 |
-| FLAG\_FIND\_FUZZY | あいまい一致を使用します。 |
+| FLAG\_FIND\_FUZZY | あいまい一致を使用します。Version 22.0 以上で利用できます。 |
 | FLAG\_FIND\_IGNORE\_BINARY | バイナリ ファイルを無視します。 |
 | FLAG\_FIND\_IGNORE\_FILES | pszFilesToIgnore で指定する名前のファイルまたはフォルダーを無視します。 |
 | FLAG\_FIND\_NUMBER\_RANGE | 数値範囲に一致します。このフラグは、FLAG\_FIND\_ESCAPE または FLAG\_FIND\_REG\_EXP と一緒に指定することはできません。 |
@@ -64,11 +64,11 @@ sizeof(GREP\_INFO\_EX) を指定します。
 | FLAG\_FIND\_REG\_EXP | 文字列を正規表現で指定します。FLAG\_FIND\_ESCAPE と組み合わせて指定できません。 |
 | FLAG\_FIND\_REGEX\_BOOST | 正規表現エンジンとして Boost.Regex を使用します。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 正規表現エンジンとして Onigmo を使用し、Ruby 構文を使用します。 |
-| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 正規表現エンジンとして Onigmo を使用し、Perl 構文を使用します。 |
+| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 正規表現エンジンとして Onigmo を使用し、Perl 構文を使用します。Version 24.4 以上で利用できます。 |
 | FLAG\_FIND\_OPEN\_DIRECT | ファイルから検索の結果を一覧としては表示せずに、検索文字列を含むファイルを直接開きます。FLAG\_FIND\_OPEN\_FILTER または FLAG\_FIND\_OUTPUT と組み合わせて指定できません。 |
 | FLAG\_FIND\_OPEN\_FILTER | ファイルから検索の結果を一覧としては表示せずに、検索文字列を含むファイルを直接開き、さらにフィルターに検索文字列を設定します。FLAG\_FIND\_OPEN\_DIRECT または FLAG\_FIND\_OUTPUT と組み合わせて指定できません。 |
 | FLAG\_FIND\_OUTPUT | ファイルから検索の結果を一覧としてアウトプット バーに表示します。FLAG\_FIND\_OPEN\_DIRECT または FLAG\_FIND\_OPEN\_FILTER と組み合わせて指定できません。 |
-| FLAG\_FIND\_OUTPUT\_ENCODING | ファイル名にエンコード名を追加します。 |
+| FLAG\_FIND\_OUTPUT\_ENCODING | ファイル名にエンコード名を追加します。Version 19.8 以上で利用できます。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 検索文字列を履歴に保存します。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | CRとLFを区別して扱います。 |
 | FLAG\_FIND\_SHOW\_IGNORED | 無視したファイルを結果に表示します。 |
@@ -79,9 +79,9 @@ sizeof(GREP\_INFO\_EX) を指定します。
 
 | 値 | 説明 |
 | --- | --- |
-| FLAG\_FIND\_FILE\_AND\_MATCHED | ファイル名と一致した文字列が結果として表示されます。 |
-| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | ファイル名、行番号、一致した文字列が結果として表示されます。 |
-| FLAG\_FIND\_TRUNCATE | ファイル名、行番号、一致した行が結果として表示されます。長い行は切り詰められます。 |
+| FLAG\_FIND\_FILE\_AND\_MATCHED | ファイル名と一致した文字列が結果として表示されます。Version 20.4 以上で利用できます。 |
+| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | ファイル名、行番号、一致した文字列が結果として表示されます。Version 20.4 以上で利用できます。 |
+| FLAG\_FIND\_TRUNCATE | ファイル名、行番号、一致した行が結果として表示されます。長い行は切り詰められます。Version 25.4 以上で利用できます。 |
 | FLAG\_FIND\_FILENAMES\_ONLY | 見つかったファイルのファイル名だけを結果として表示し、検索した文字列を含む行の内容は表示しません。 |
 | FLAG\_FIND\_LINE\_ONLY | 検索した文字列を含む行の内容だけが結果として表示されます。 |
 | FLAG\_FIND\_MATCHED\_ONLY | 一致した文字列のみが結果として表示されます。 |
@@ -114,7 +114,7 @@ sizeof(GREP\_INFO\_EX) を指定します。
 
 `nTotalCount`
 
-このフィールドには検索したすべてのファイル内で一致した文字列の合計数が返されます。ファイルから置換でない場合は、戻り値は検索したすべてのファイル内で一致した文字列を含む行数になります。
+このフィールドには検索したすべてのファイル内で一致した文字列の合計数が返されます。ファイルから置換でない場合は、戻り値は検索したすべてのファイル内で一致した文字列を含む行数になります。エラーが発生した場合、このフィールドは変更されません。
 
 `hr`
 
@@ -124,6 +124,8 @@ sizeof(GREP\_INFO\_EX) を指定します。
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | 数値/IPアドレス範囲の不正なフォーマットが検出されました。 |
 | E\_REGEX\_UNKNOWN | 正規表現エンジンで未知のエラーが発生しました。 |
+| E\_ABORT | ユーザーによって検索が中止されました。 |
+| E\_INVALIDARG | バックアップ フォルダーを使用できません。 |
 
 ## バージョン
 

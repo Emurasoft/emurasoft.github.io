@@ -2,7 +2,7 @@
 
 이 페이지에는 EmEditor의 버전마다 헤더 파일 `plugin.h`에 추가된 함수, 구조체 및 상수가 있습니다. 플러그 인에서 이 중 하나를 사용하면 해당 버전 이상이 필요합니다. {{win}}
 
-EmEditor의 버전을 확인하는 방법은 [플러그 인 공유 (튜토리얼)](tutorial/share)을 참조하십시오. 이 페이지에 없는 항목은 모두 버전 6.00 이상에서 사용할 수 있거나, 사용할 수 있는 버전이 각 항목의 페이지에 나와 있습니다. 목록의 각 함수에는 이름이 비슷한 [메시지](message/index)도 있습니다. 새 명령은 여기에 없으므로 [명령 ID 목록](cmdid/list)과 [버전 기록](../history/index)을 참조하십시오.
+EmEditor의 버전을 확인하는 방법은 [플러그 인 공유 (튜토리얼)](tutorial/share)을 참조하십시오. 이 페이지에 없는 항목은 모두 버전 6.00 이상에서 사용할 수 있거나, 사용할 수 있는 버전이 각 항목의 페이지나 표의 행에 나와 있습니다. 목록의 각 함수에는 이름이 비슷한 [메시지](message/index)도 있습니다. 새 명령은 여기에 없으므로 [명령 ID 목록](cmdid/list)과 [버전 기록](../history/index)을 참조하십시오.
 
 ## 버전 26.5
 
@@ -17,14 +17,28 @@ EmEditor의 버전을 확인하는 방법은 [플러그 인 공유 (튜토리얼
 
 - [EE\_INFO 명령](message/ee_info): EI\_GET\_FAST\_VIEW
 
+## 버전 26.2
+
+- 함수: [Editor\_GetTextW](macro/editor_gettextw) (26.2.7)
+
 ## 버전 26.1
 
 - 함수: [Editor\_GetSelLength](macro/editor_getsellength)
+- 상수: SORT\_MOVE\_CURSOR
+
+## 버전 25.4
+
+- 상수: FLAG\_FIND\_TRUNCATE, TEMP\_INFO\_NO\_ID (25.4.3)
+
+## 버전 25.3
+
+- 상수: SORT\_SIMILARITY
 
 ## 버전 25.1
 
 - [EE\_INFO 명령](message/ee_info): EI\_BRING\_CUSTOM\_BAR\_TOP, EI\_RESET\_BOOKMARK
 - [플러그 인에 보내는 메시지](plugin_message/index): EPGI\_USE\_CUSTOM\_BAR
+- 상수: REG\_QUERY\_DEFAULT (25.1.3)
 
 ## 버전 25.0
 
@@ -34,27 +48,42 @@ EmEditor의 버전을 확인하는 방법은 [플러그 인 공유 (튜토리얼
 ## 버전 24.4
 
 - [EE\_INFO 명령](message/ee_info): EI\_GET\_MARKDOWN\_PREVIEW, EI\_SET\_MARKDOWN\_PREVIEW
+- 상수: FLAG\_FIND\_REGEX\_ONIGMO\_PERL
+
+## 버전 24.0
+
+- 상수: FLAG\_INDENT, FLAG\_UNINDENT, FREQ\_TYPE\_EMAIL, FREQ\_TYPE\_URI
+
+## 버전 23.1
+
+- 상수: INSERT\_STRING\_BSTR
 
 ## 버전 23.0
 
 - [EE\_INFO 명령](message/ee_info): EI\_OPEN\_WEB, EI\_SET\_WEB
+- 상수: CSV\_PROMPT\_INVALID, CSV\_TRUNCATE\_UNFIT, SET\_COLUMN\_IGNORE\_INCONSISTENT
 
 ## 버전 22.5
 
-- 상수: SMART\_COLOR\_INDICATOR\_BOOKMARK\_HOVERED
+- 상수: FLAG\_DECODE\_MIME\_BASE64 (22.5.1), SMART\_COLOR\_INDICATOR\_BOOKMARK\_HOVERED
 
 ## 버전 22.3
 
 - 상수: SORT\_DIGIT\_GROUPING
 
+## 버전 22.2
+
+- 상수: COMPARE\_QUICK (22.2.1), MACRO\_SYNC\_ONLY
+
 ## 버전 22.1
 
 - 함수: [Editor\_Convert](macro/editor_convert), [Editor\_RearrangeColumns](macro/editor_rearrangecolumns)
 - 구조체: [CONVERT\_INFO](structure/convert_info), [REARRANGE\_COLUMNS\_INFO](structure/rearrange_columns_info)
+- 상수: MACRO\_LANG\_V8, SORT\_COLUMNS, SPLIT\_DONT\_DISCARD\_EXTRA, STATUS\_FLAG\_ERASE\_SHORTLY (22.1.3), STATUS\_FLAG\_ERROR (22.1.3), STATUS\_FLAG\_MESSAGE (22.1.3), STATUS\_FLAG\_NONE (22.1.3), STATUS\_FLAG\_WARNING (22.1.3)
 
 ## 버전 22.0
 
-- 상수: FLAG\_FIND\_FUZZY
+- 상수: CI\_GET\_CLIP\_TYPE, FLAG\_FIND\_FUZZY, JOIN\_FLAG\_FUZZY
 
 ## 버전 21.9
 
@@ -70,7 +99,7 @@ EmEditor의 버전을 확인하는 방법은 [플러그 인 공유 (튜토리얼
 
 ## 버전 21.7
 
-- 상수: COMPARE\_SPLIT\_VERT, LFI\_DONT\_ADD\_RECENT
+- 상수: COMPARE\_SPLIT\_VERT, FLAG\_FIND\_MULTI, LFI\_DONT\_ADD\_RECENT
 
 ## 버전 21.6
 
@@ -88,16 +117,24 @@ EmEditor의 버전을 확인하는 방법은 [플러그 인 공유 (튜토리얼
 - 함수: [Editor\_PivotTable](macro/editor_pivottable), [Editor\_Unpivot](macro/editor_unpivot)
 - 구조체: [PIVOT\_TABLE\_INFO](structure/pivot_table_info), [UNPIVOT\_INFO](structure/unpivot_info)
 - [EE\_INFO 명령](message/ee_info): EI\_GET\_SPLIT
-- 상수: FLAG\_CAPITALIZE\_L, FLAG\_MAKE\_LOWER\_L, FLAG\_MAKE\_UPPER\_L, FLAG\_TRIM\_LEFT, FLAG\_TRIM\_RIGHT
+- 상수: FLAG\_CAPITALIZE\_L, FLAG\_DECODE\_BASE64, FLAG\_DECODE\_BASE64\_UTF8, FLAG\_ENCODE\_BASE64, FLAG\_ENCODE\_BASE64\_UTF8, FLAG\_MAKE\_LOWER\_L, FLAG\_MAKE\_UPPER\_L, FLAG\_TRIM\_LEFT, FLAG\_TRIM\_RIGHT
+
+## 버전 21.3
+
+- 상수: FLAG\_DECODE\_HTML\_CHAR\_REF, FLAG\_DECODE\_PERCENT, FLAG\_DECODE\_PERCENT\_UTF8, FLAG\_DECODE\_UCN, FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF, FLAG\_ENCODE\_HTML\_CHAR\_REF, FLAG\_ENCODE\_PERCENT, FLAG\_ENCODE\_PERCENT\_UTF8, FLAG\_ENCODE\_UCN
 
 ## 버전 21.0
 
-- 상수: COLUMN\_DELETE, COLUMN\_SELECT, COLUMN\_SELECT\_NO\_HEADINGS
+- 상수: CI\_CLIP\_AVAILABLE, CI\_FLAG\_HTML, COLUMN\_DELETE, COLUMN\_SELECT, COLUMN\_SELECT\_NO\_HEADINGS
 
 ## 버전 20.9
 
 - [EE\_INFO 명령](message/ee_info): EI\_GET\_SYNC
 - [플러그 인에 보내는 메시지](plugin_message/index): [EP\_SYNC\_NOW](plugin_message/ep_sync_now)
+
+## 버전 20.8
+
+- [EE\_INFO 명령](message/ee_info): EI\_ENABLE\_WM\_CHAR
 
 ## 버전 20.7
 
@@ -112,10 +149,16 @@ EmEditor의 버전을 확인하는 방법은 [플러그 인 공유 (튜토리얼
 ## 버전 20.5
 
 - [EE\_INFO 명령](message/ee_info): EI\_INIT\_LISTVIEW, EI\_IS\_VERY\_DARK, EI\_WM\_CTLCOLOR, EI\_WM\_INITDIALOG, EI\_WM\_THEMECHANGED
+- 상수: FLAG\_COL\_CONT
+
+## 버전 20.4
+
+- 상수: FLAG\_FIND\_FILE\_AND\_MATCHED, FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED
 
 ## 버전 20.2
 
 - 함수: [Editor\_SetMultiSel](macro/editor_setmultisel)
+- 상수: COLUMN\_SPLIT\_TO\_NONE
 
 ## 버전 20.1
 
@@ -127,7 +170,7 @@ EmEditor의 버전을 확인하는 방법은 [플러그 인 공유 (튜토리얼
 
 - 함수: [Editor\_BatchFindInFiles](macro/editor_batchfindinfiles), [Editor\_BatchReplaceInFiles](macro/editor_batchreplaceinfiles)
 - 구조체: [BATCH\_GREP\_INFO](structure/batch_grep_info)
-- 상수: JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH, JOIN\_FLAG\_MATCH\_SPLIT\_ONE, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_SWAP
+- 상수: JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH, JOIN\_FLAG\_MATCH\_SPLIT\_ONE, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_SWAP, SORT\_REMOVE\_EMPTY
 
 ## 버전 19.9
 
@@ -138,11 +181,16 @@ EmEditor의 버전을 확인하는 방법은 [플러그 인 공유 (튜토리얼
 
 - 함수: [Editor\_ConvertCsv](macro/editor_convertcsv)
 - 구조체: [CONVERT\_CSV\_INFO](structure/convert_csv_info)
+- 상수: FLAG\_FIND\_OUTPUT\_ENCODING, FLAG\_NORM\_FORM\_C, FLAG\_NORM\_FORM\_D, FLAG\_NORM\_FORM\_KC, FLAG\_NORM\_FORM\_KD, SORT\_GROUP\_IDENTICAL
 
 ## 버전 19.7
 
 - 함수: [Editor\_EditColumn](macro/editor_editcolumn)
 - 구조체: [EDIT\_COLUMN\_INFO](structure/edit_column_info)
+
+## 버전 19.5
+
+- 상수: FLAG\_FIND\_COUNT\_FREQUENCY
 
 ## 버전 19.1
 

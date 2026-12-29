@@ -16,7 +16,7 @@ lParam = (LPARAM) (SORT_INFO*) pSortInfo;
 
 ## 返回值
 
-返回 HRESULT 值。0 或正值表示成功，负值表示失败。
+如果对行或列进行了排序，返回 S\_OK；如果没有进行任何排序，例如因为文档正在应用筛选器，返回 S\_FALSE。负值表示失败。如果指定了 SORT\_SELECTION\_ONLY 但没有选择任何内容，返回值为 E\_NO\_SELECTION；如果 `nNumOfColumns` 为 0，或者在非 CSV 文档中指定了列，返回值为 E\_INVALIDARG。在快速查看模式下，除非启用了编辑，否则返回值为 E\_NOTIMPL。
 
 ## 版本
 

@@ -25,15 +25,15 @@ typedef struct _TOOLBAR_INFO {
 
 `cbSize`
 
-用字节数表示该数据结构的大小。把这个构成部分设为 sizeof( TOOLBAR\_INFO ) 在发送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息前。
+用字节数表示该数据结构的大小。在发送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 消息之前，把这个成员设为 sizeof( TOOLBAR\_INFO )。
 
 `hwndRebar`
 
-EmEditor 存储处理到 rebar 窗口中当在 EE\_TOOLBAR\_OPEN 消息处理器中创建工具栏时。
+在 EE\_TOOLBAR\_OPEN 消息处理器中创建工具栏时，EmEditor 会存储 rebar 窗口的句柄。
 
 `hwndClient`
 
-指定客户端工具栏窗口的处理。
+指定客户端工具栏窗口的句柄。
 
 `pszTitle`
 
@@ -92,7 +92,7 @@ EmEditor 存储处理到 rebar 窗口中当在 EE\_TOOLBAR\_OPEN 消息处理器
 
 `nBand`
 
-插入区段位置处的已零为基准的索引。如果你把这个参数设为 -1，rebar 控制会添加新的区段在最后的位置处。
+要插入区段的位置的索引（从零开始）。如果你把这个参数设为 -1，rebar 控件会把新的区段添加到最后的位置。
 
 `wPlugInCmdID`
 

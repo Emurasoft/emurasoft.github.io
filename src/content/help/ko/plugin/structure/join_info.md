@@ -37,17 +37,19 @@ typedef struct _JOIN_INFO {
 | JOIN\_FLAG\_SIMPLE\_JOIN | 키를 비교하지 않고 두 문서를 병합합니다. 이 값을 지정하면 `pszColumn1` 및 `pszColumn2` 매개 변수는 무시됩니다. |
 | JOIN\_FLAG\_IGNORE\_HEADINGS\_1 | 첫 번째 문서의 머리글을 무시하여, 첫 번째 문서의 머리글이 병합된 문서에 유지되도록 합니다. |
 | JOIN\_FLAG\_IGNORE\_HEADINGS\_2 | 두 번째 문서의 머리글을 무시합니다. |
-| JOIN\_FLAG\_CONTAIN | Key1이 Key2를 포함합니다. |
-| JOIN\_FLAG\_START\_WITH | Key1이 Key2로 시작합니다. |
-| JOIN\_FLAG\_END\_WITH | Key1이 Key2로 끝납니다. |
-| JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | 분리된 두 문자열이 일치합니다. |
-| JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1이 분리된 Key2와 일치합니다. |
-| JOIN\_FLAG\_FUZZY | 유사 일치를 사용합니다. 이 플래그는 JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 또는 JOIN\_FLAG\_MATCH\_SPLIT\_ONE과 함께 지정할 수 없습니다. 이 플래그를 지정하면 처리가 느려집니다. |
-| JOIN\_FLAG\_SWAP | JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_END\_WITH 또는 JOIN\_FLAG\_MATCH\_SPLIT\_ONE도 지정한 경우 Key1과 Key2를 서로 바꿉니다. |
+| JOIN\_FLAG\_CONTAIN | Key1이 Key2를 포함합니다. 버전 20.0 이상에서 지원됩니다. |
+| JOIN\_FLAG\_START\_WITH | Key1이 Key2로 시작합니다. 버전 20.0 이상에서 지원됩니다. |
+| JOIN\_FLAG\_END\_WITH | Key1이 Key2로 끝납니다. 버전 20.0 이상에서 지원됩니다. |
+| JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | 분리된 두 문자열이 일치합니다. 버전 20.0 이상에서 지원됩니다. |
+| JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1이 분리된 Key2와 일치합니다. 버전 20.0 이상에서 지원됩니다. |
+| JOIN\_FLAG\_FUZZY | 유사 일치를 사용합니다. 이 플래그는 JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 또는 JOIN\_FLAG\_MATCH\_SPLIT\_ONE과 함께 지정할 수 없습니다. 이 플래그를 지정하면 처리가 느려집니다. 버전 22.0 이상에서 지원됩니다. |
+| JOIN\_FLAG\_SWAP | JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_END\_WITH 또는 JOIN\_FLAG\_MATCH\_SPLIT\_ONE도 지정한 경우 Key1과 Key2를 서로 바꿉니다. 이때 \_1로 끝나는 플래그는 두 번째 문서에 적용되고, \_2로 끝나는 플래그는 첫 번째 문서에 적용됩니다. 버전 20.0 이상에서 지원됩니다. |
+
+JOIN\_FLAG\_SIMPLE\_JOIN, JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH, JOIN\_FLAG\_MATCH\_SPLIT\_ONE은 서로 조합할 수 없습니다. 이 중 어느 것도 지정하지 않으면 키 전체가 일치해야 합니다.
 
 `pszDocument1`
 
-첫 번째 문서를 식별하는 문자열을 지정합니다. 이 값은 파일 이름, 전체 경로를 포함한 파일 이름 또는 콜론(:) 뒤에 현재 그룹에서의 문서 인덱스를 붙인 값일 수 있습니다. 예: "filename.csv", "C:\\data\\filename.csv" 또는 ":2".
+첫 번째 문서를 식별하는 문자열을 지정합니다. 이 값은 파일 이름, 전체 경로를 포함한 파일 이름 또는 콜론(:) 뒤에 현재 그룹에서의 1부터 시작하는 문서 인덱스를 붙인 값일 수 있습니다. 예: "filename.csv", "C:\\data\\filename.csv" 또는 ":2". 빈 문자열이면 활성 문서가 사용됩니다.
 
 `pszDocument2`
 
@@ -55,7 +57,7 @@ typedef struct _JOIN_INFO {
 
 `pszColumn1`
 
-첫 번째 문서의 키 열을 식별하는 문자열을 지정합니다. 이 값은 열의 첫 줄이거나 콜론(:) 뒤에 열 인덱스를 붙인 값일 수 있습니다. 예: "first\_name" 또는 ":5".
+첫 번째 문서의 키 열을 식별하는 문자열을 지정합니다. 이 값은 열의 첫 줄이거나 콜론(:) 뒤에 1부터 시작하는 열 인덱스를 붙인 값일 수 있습니다. 예: "first\_name" 또는 ":5".
 
 `pszColumn2`
 
@@ -63,7 +65,7 @@ typedef struct _JOIN_INFO {
 
 `pszSelect`
 
-출력 문서에 포함할 열을 선택하는 문자열을 지정합니다. 예: "file1.csv>column1,file2.csv>column2". 앞 열과 연결하려면 ',' 대신 '+'를, 비어 있지 않은 첫 번째 값을 사용하려면 '\|'를 사용하십시오.
+출력 문서에 포함할 열을 선택하는 문자열을 지정합니다. 예: "file1.csv>column1,file2.csv>column2". 앞 열과 연결하려면 ',' 대신 '+'를, 비어 있지 않은 첫 번째 값을 사용하려면 '\|'를 사용하십시오. 열은 콜론(:) 뒤에 1부터 시작하는 인덱스를 붙인 값이나 범위로도 지정할 수 있습니다. 예: ":1>:2" 또는 "file1.csv>1-3". 빈 문자열이면 두 문서의 모든 열이 포함됩니다. NULL은 지정할 수 없습니다.
 
 `iDocument3`
 

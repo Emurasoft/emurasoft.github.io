@@ -31,9 +31,9 @@ typedef struct _EDIT_COLUMN_INFO {
 | COLUMN\_COPY | `iColumn1` から `iColumn2` までの列を `iColumnTo` の前にコピーします。 |
 | COLUMN\_CONCAT | `iColumn1` から `iColumn2` までの列を連結します。オプションとして `pszInsert` を区切りとして使用することができます。 |
 | COLUMN\_COALESCE | `iColumn1` から `iColumn2` までの列を、最初の空でない値を使用して、結合します。 |
-| COLUMN\_DELETE | `iColumn1` から `iColumn2` までの列を削除します。 |
-| COLUMN\_SELECT | `iColumn1` から `iColumn2` までの列を選択します。 |
-| COLUMN\_SELECT\_NO\_HEADINGS | `iColumn1` から `iColumn2` までの列をヘディングを除き選択します。 |
+| COLUMN\_DELETE | `iColumn1` から `iColumn2` までの列を削除します。Version 21.0 以上で利用できます。 |
+| COLUMN\_SELECT | `iColumn1` から `iColumn2` までの列を選択します。Version 21.0 以上で利用できます。 |
+| COLUMN\_SELECT\_NO\_HEADINGS | `iColumn1` から `iColumn2` までの列をヘディングを除き選択します。Version 21.0 以上で利用できます。 |
 
 `iColumn1`
 
@@ -45,11 +45,11 @@ typedef struct _EDIT_COLUMN_INFO {
 
 `iColumnTo`
 
-COLUMN\_MOVE または COLUMN\_COPY が指定されていると、どの列の前に移動またはコピーするかを、列のインデックス (1 から始まる値) で指定します。このフィールドは COLUMN\_MOVE または COLUMN\_COPY が選択されている場合のみ使用されます。
+COLUMN\_MOVE または COLUMN\_COPY が指定されていると、どの列の前に移動またはコピーするかを、列のインデックス (1 から始まる値) で指定します。このフィールドは COLUMN\_MOVE または COLUMN\_COPY が選択されている場合のみ使用されます。最後の列の後に移動またはコピーするには、列の数 + 1 を指定します。
 
 `pszInsert`
 
-列を分割する際に使用する区切り文字列を指定します。このフィールドは COLUMN\_CONCAT が選択されている場合のみ使用されます。
+列を連結する際に使用する区切り文字列を指定します。このフィールドは COLUMN\_CONCAT が選択されている場合のみ使用されます。
 
 `nCombineFlags`
 
@@ -74,10 +74,10 @@ COLUMN\_MOVE または COLUMN\_COPY が指定されていると、どの列の�
 | SORT\_LENGTH | 文字数で並べ替えます。 |
 | SORT\_LENGTH\_VIEW | \[短い文字列から長い文字列へ並べ替え\] コマンドまたは \[長い文字列から短い文字列へ並べ替え\] コマンドを使用時、全角文字が2文字として扱われます。 |
 | SORT\_NUM | 数字を並べ替えます。 |
-| SORT\_GROUP\_IDENTICAL | 出現頻度で並べ替える時、同じ文字列をグループ化します。SORT\_OCCURRENCE と共に指定する必要があります。 |
+| SORT\_GROUP\_IDENTICAL | 出現頻度で並べ替える時、同じ文字列をグループ化します。SORT\_OCCURRENCE と共に指定する必要があります。Version 19.8 以上で利用できます。 |
 | SORT\_OCCURRENCE | 出現頻度で並べ替えます。 |
 | SORT\_RANDOM | ランダムに並べ替えます。 |
-| SORT\_REMOVE\_EMPTY | 空の文字列を削除します。 |
+| SORT\_REMOVE\_EMPTY | 空の文字列を削除します。Version 20.0 以上で利用できます。 |
 | SORT\_REVERSE | 逆順に並べ替えます。 |
 | SORT\_STABLE | 常に順位の位置関係を保ったままソートを行います。このフラグが指定されていると、指定されていない場合に比べて、通常、遅くなります。 |
 | SORT\_STRINGSORT | 句読点が記号と同様に扱われます。 |
@@ -86,7 +86,7 @@ COLUMN\_MOVE または COLUMN\_COPY が指定されていると、どの列の�
 
 `pszLocale`
 
-並べ替えで使用するロケールを指定します。これが空の場合、\[カスタマイズ\] ダイアログ ボックスで \[並べ替え\] ページで指定されているロケールを使用します。
+並べ替えで使用するロケールを指定します。これが空の場合、\[カスタマイズ\] ダイアログ ボックスの \[並べ替え\] ページで指定されているロケールを使用します。
 
 ## バージョン
 

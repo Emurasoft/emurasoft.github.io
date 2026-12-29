@@ -5,7 +5,7 @@
 | 内联函数 | 说明 |
 | --- | --- |
 | [Editor\_ActivateTemp](editor_activatetemp) | 激活临时文本。 |
-| [Editor\_AddRef](editor_addref) | 递增插件的引用号。 |
+| [Editor\_AddRef](editor_addref) | 递增插件的引用计数。 |
 | [Editor\_AutoFill](editor_autofill) | 对 CSV 文档执行自动填充或快速填充操作。 |
 | [Editor\_BatchFindInFiles](editor_batchfindinfiles) | 从指定路径中的多个文件中搜索多个字符串。 |
 | [Editor\_BatchFindReplace](editor_batchfindreplace) | 搜索或替换多个字符串。 |
@@ -16,8 +16,8 @@
 | [Editor\_ConvertCsv](editor_convertcsv) | 转换当前文档的 CSV 格式。 |
 | [Editor\_CustomBarOpen](editor_custombaropen) | 打开自定义分栏。 |
 | [Editor\_CustomBarClose](editor_custombarclose) | 关闭自定义分栏。 |
-| [Editor\_DevToView](editor_devtoview) | 转换指定位置的设备（客户端）坐标来显示坐标。 |
-| [Editor\_DocGetConfigA](editor_docgetconfiga) | 用一个 ANSI 字符串检索所选的配置名称。 |
+| [Editor\_DevToView](editor_devtoview) | 将指定位置的设备（客户端）坐标转换为显示坐标。 |
+| [Editor\_DocGetConfigA](editor_docgetconfiga) | 以 ANSI 字符串的形式检索指定文档所选的配置名称。 |
 | [Editor\_DocGetConfigW](editor_docgetconfigw) | 为指定的文档检索所选的配置名称并把它作为一个 Unicode 字符串。 |
 | [Editor\_DocGetLines](editor_docgetlines) | 检索指定文档的行数。 |
 | [Editor\_DocGetModified](editor_docgetmodified) | 检索指定文档的文本的修改状态。 |
@@ -65,13 +65,13 @@
 | [Editor\_GetLineW](editor_getlinew) | 检索指定行的 Unicode 文本。 |
 | [Editor\_GetMargin](editor_getmargin) | 检索边距大小。 |
 | [Editor\_GetModified](editor_getmodified) | 检索文本的修改状态。 |
-| [Editor\_GetMultiSel](editor_getmultisel) | 当多个选区都可用时，检索一个指定选区的信息。 |
+| [Editor\_GetMultiSel](editor_getmultisel) | 当存在多个选区时，检索一个指定选区的信息。 |
 | [Editor\_GetOutlineLevel](editor_getoutlinelevel) | 检索指定逻辑行的大纲级别。 |
 | [Editor\_GetOutputString](editor_getoutputstring) | 检索输出栏中的文本。 |
 | [Editor\_GetPageSize](editor_getpagesize) | 检索页面大小。 |
-| [Editor\_GetRef](editor_getref) | 检索一个指定插件的引用号。 |
+| [Editor\_GetRef](editor_getref) | 检索一个指定插件的引用计数。 |
 | [Editor\_GetRedraw](editor_getredraw) | 检索在 EmEditor 中允许或禁止重绘变更的标志。 |
-| [Editor\_GetScrollPos](editor_getscrollpos) | 检索滚动条的当前光标位置。 |
+| [Editor\_GetScrollPos](editor_getscrollpos) | 检索滚动条的当前位置。 |
 | [Editor\_GetSelEnd](editor_getselend) | 检索选区的结尾字符位置。 |
 | [Editor\_GetSelLength](editor_getsellength) | 检索所选文本的长度。 |
 | [Editor\_GetSelStart](editor_getselstart) | 检索选区的开始字符位置。 |
@@ -95,8 +95,8 @@
 | [Editor\_InsertStringA](editor_insertstringa) | 把一个 ANSI 字符串插入到当前光标位置处。取决于当前属性，这可能会改写已存在的字符串。 |
 | [Editor\_InsertStringW](editor_insertstringw) | 把一个 Unicode 字符串插入到当前光标位置处。取决于当前属性，这可能会改写已存在的字符串。 |
 | [Editor\_InsertW](editor_insertw) | 把一个 Unicode 字符串插入到当前光标位置处。 |
-| [Editor\_IsCharHalfOrFull](editor_ischarhalforfull) | 决定一个指定的字符是全角还是半角。它也可以计算指定字符串的总宽度。 |
-| [Editor\_Join](editor_join) | 按指定键列,用一个与 JOIN 操作类似的方法合并两个 CSV 文档,并创建一个新文档。 |
+| [Editor\_IsCharHalfOrFull](editor_ischarhalforfull) | 判断一个指定的字符是全角还是半角。它也可以计算指定字符串的总宽度。 |
+| [Editor\_Join](editor_join) | 按指定键列，用一个与 JOIN 操作类似的方法合并两个 CSV 文档，并创建一个新文档。 |
 | [Editor\_KeyboardProp](editor_keyboardprop) | 显示指定命令 ID 和配置的键盘属性。 |
 | [Editor\_LineFromChar](editor_linefromchar) | 检索包含指定字符索引（序列位置）的行的索引。 |
 | [Editor\_LineIndex](editor_lineindex) | 检索在 EmEditor 中一个指定行的第一个字符的字符索引。 |
@@ -106,23 +106,23 @@
 | [Editor\_LoadFileW](editor_loadfilew) | 把一个指定文件载入到 EmEditor 中 (Unicode)。 |
 | [Editor\_LogicalToSerial](editor_logicaltoserial) | 把逻辑坐标转换为序列位置。 |
 | [Editor\_LogicalToView](editor_logicaltoview) | 把逻辑坐标转换为显示坐标。 |
-| [Editor\_ManageDuplicates](editor_manageduplicates) | 删除或把重复行设为书签。 |
-| [Editor\_MatchRegex](editor_matchregex) | 决定一个字符串是否与一个指定的正则表达式相匹配。 |
-| [Editor\_Numbering](editor_numbering) | 在鼠标位置或垂直选择处，插入编号。 |
+| [Editor\_ManageDuplicates](editor_manageduplicates) | 删除重复行或为重复行添加书签。 |
+| [Editor\_MatchRegex](editor_matchregex) | 判断一个字符串是否与一个指定的正则表达式相匹配。 |
+| [Editor\_Numbering](editor_numbering) | 在光标位置或垂直选区处，插入编号。 |
 | [Editor\_OutputDir](editor_outputdir) | 为输出栏设置当前目录。 |
 | [Editor\_OutputProcess](editor_outputprocess) | 运行一个程序并将其输出重定向到输出栏。 |
 | [Editor\_OutputString](editor_outputstring) | 追加一个字符串到输出栏中。 |
 | [Editor\_OverwriteA](editor_overwritea) | 通过在当前光标位置处改写已存在的字符串插入一个 ANSI 字符串。 |
 | [Editor\_OverwriteW](editor_overwritew) | 通过在当前光标位置处改写已存在的字符串插入一个 Unicode 字符串。 |
 | [Editor\_PivotTable](editor_pivottable) | 在 CSV 文档中创建数据透视表。 |
-| [Editor\_QueryStatus](editor_querystatus) | 查询命令的状态，无论命令是否被启用，也不管命令是否处于被选中的状态。 |
+| [Editor\_QueryStatus](editor_querystatus) | 查询命令的状态，即命令是否可用，以及命令是否处于选中状态。 |
 | [Editor\_QueryString](editor_querystring) | 查询与指定的命令相关联的字符串。 |
 | [Editor\_QueryStringEx](editor_querystringex) | 查询与指定的命令相关联的字符串。此内联函数支持超过 MAX\_PATH 的长文件路径。 |
 | [Editor\_RearrangeColumns](editor_rearrangecolumns) | 重排 CSV 列。 |
 | [Editor\_Redraw](editor_redraw) | 在 EmEditor 中允许或禁止重绘变更。 |
 | [Editor\_RegQueryValue](editor_regqueryvalue) | 根据 EmEditor 的设定，从注册表或一个 INI 文件中查询一个值。 |
 | [Editor\_RegSetValue](editor_regsetvalue) | 根据 EmEditor 的设定，设一个值到注册表或一个 INI 文件中。 |
-| [Editor\_Release](editor_release) | 递减插件的引用号。 |
+| [Editor\_Release](editor_release) | 递减插件的引用计数。 |
 | [Editor\_RemoveClip](editor_removeclip) | 在剪贴板记录上的指定位置处删除文本。 |
 | [Editor\_ReplaceA](editor_replacea) | 替换一个 ANSI 字符串。 |
 | [Editor\_ReplaceW](editor_replacew) | 替换一个 Unicode 字符串。 |
@@ -139,16 +139,16 @@
 | [Editor\_SetCaretPos](editor_setcaretpos) | 指定光标位置。 |
 | [Editor\_SetCaretPosEx](editor_setcaretposex) | 移动光标位置并且选择性地扩展选区。 |
 | [Editor\_SetCell](editor_setcell) | 在指定的单元格中设置文本。 |
-| [Editor\_SetColumn](editor_setcolumn) | 设置一列文本。 |
+| [Editor\_SetColumn](editor_setcolumn) | 在 CSV 模式中设置一列文本。 |
 | [Editor\_SetClipPos](editor_setclippos) | 在剪贴板记录上设置当前位置。 |
 | [Editor\_SetConfigA](editor_setconfiga) | 变更为一个用 ANSI 字符串指定的配置。 |
 | [Editor\_SetConfigW](editor_setconfigw) | 变更为一个用 Unicode 字符串指定的配置。 |
 | [Editor\_SetModified](editor_setmodified) | 变更文本的修改状态。 |
-| [Editor\_SetMultiSel](editor_setmultisel) | 当多个选取内容可用时，设置指定的选取内容的信息。 |
+| [Editor\_SetMultiSel](editor_setmultisel) | 当存在多个选区时，设置指定选区的信息。 |
 | [Editor\_SetOutlineArray](editor_setoutlinearray) | 为指定的多行设置大纲级别。 |
 | [Editor\_SetOutlineLevel](editor_setoutlinelevel) | 为指定的逻辑行设置大纲级别。 |
-| [Editor\_SetScrollPos](editor_setscrollpos) | 指定滚动栏位置。 |
-| [Editor\_SetScrollPosEx](editor_setscrollposex) | 指定滚动栏位置。 |
+| [Editor\_SetScrollPos](editor_setscrollpos) | 指定滚动条位置。 |
+| [Editor\_SetScrollPosEx](editor_setscrollposex) | 指定滚动条位置。 |
 | [Editor\_SetSelLength](editor_setsellength) | 变更选区的字符长度。 |
 | [Editor\_SetSelType](editor_setseltype) | 设置选区状态的类型。 |
 | [Editor\_SetSelTypeEx](editor_setseltypeex) | 设置选区状态的类型。 |
@@ -164,7 +164,7 @@
 | [Editor\_ToolbarShow](editor_toolbarshow) | 显示或隐藏一个自定义工具栏。 |
 | [Editor\_Unpivot](editor_unpivot) | 通过平展 CSV 数据将列转换为行。 |
 | [Editor\_UpdateToolbar](editor_updatetoolbar) | 在工具栏中更新一个按钮的状态。 |
-| [Editor\_ViewToDev](editor_viewtodev) | 把显示指定位置的显示坐标转换为设备（客户端）坐标。 |
+| [Editor\_ViewToDev](editor_viewtodev) | 把指定位置的显示坐标转换为设备（客户端）坐标。 |
 | [Editor\_ViewToLogical](editor_viewtological) | 把一个指定位置的显示坐标转换为逻辑坐标。 |
 
 ```{toctree}

@@ -1,7 +1,7 @@
 # Editor\_ReplaceInFiles
 
-指定するパスの複数のファイルから文字列を置換します。このメッセージを直接送るか、または
-[EE\_REPLACE\_IN\_FILESW メッセージ](../message/ee_replace_in_filesw) を使うことができます。
+指定するパスの複数のファイル内の文字列を置換します。このインライン関数を使うか、または
+[EE\_REPLACE\_IN\_FILESW メッセージ](../message/ee_replace_in_filesw) を直接送ることができます。
 
 ```cpp
 BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );

@@ -14,7 +14,7 @@ BOOL Editor_OutputString( HWND hwnd, LPCWSTR pszString, UINT flags );
 
 `pszString`
 
-指定要被追加的字符串。
+指定要被追加的字符串。如果只想打开、关闭或清除输出栏，此参数可以为 NULL。
 
 `flags`
 
@@ -26,7 +26,7 @@ BOOL Editor_OutputString( HWND hwnd, LPCWSTR pszString, UINT flags );
 | FLAG\_CLOSE\_OUTPUT | 关闭输出栏。 |
 | FLAG\_FOCUS\_OUTPUT | 把键盘焦点设置到输出栏上。 |
 | FLAG\_CLEAR\_OUTPUT | 清除输出栏中的内容。 |
-| FLAG\_GREP\_OUTPUT | 将输出栏的内容视为在文件中查找的结果，这样双击一行就会跳转到该文件和行，并且不对行进行换行。清除输出栏时会重置该设置。 |
+| FLAG\_GREP\_OUTPUT | 将输出栏的内容视为在文件中查找的结果，这样双击一行就会跳转到该文件和行。如果输出栏尚未打开过，则也不对行进行换行。清除输出栏时会重置该设置。 |
 
 ## 返回值
 

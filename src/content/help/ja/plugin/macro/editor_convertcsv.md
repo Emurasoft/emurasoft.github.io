@@ -25,8 +25,8 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | --- | --- |
 | CSV\_HALF\_WIDTH | すべて半角文字とみなします |
 | CSV\_DISCARD\_UNDO | 元に戻す情報を破棄します |
-| CSV\_TRUNCATE\_UNFIT | 列の幅よりも長い文字列は切り詰めます |
-| CSV\_PROMPT\_INVALID | 無効な形式が検出された場合に警告します |
+| CSV\_TRUNCATE\_UNFIT | 列の幅よりも長い文字列は切り詰めます。Version 23.0 以上で利用できます。 |
+| CSV\_PROMPT\_INVALID | 無効な形式が検出された場合に警告します。Version 23.0 以上で利用できます。 |
 
 `nSepCount`
 

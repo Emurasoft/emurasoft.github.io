@@ -20,7 +20,7 @@
 | [EE\_EMPTY\_UNDO\_BUFFER](ee_empty_undo_buffer) | 元に戻す、やり直しのバッファーを空にします。 |
 | [EE\_ENUM\_CONFIG](ee_enum_config) | 利用可能な構成の一覧を取得します。 |
 | [EE\_ENUM\_HIGHLIGHT](ee_enum_highlight) | 強調文字列の一覧を取得します。 |
-| [EE\_EXEC\_COMMAND](ee_exec_command) | 指定するコマンドIDを実行します |
+| [EE\_EXEC\_COMMAND](ee_exec_command) | 指定するコマンドを実行します |
 | [EE\_EXEC\_PLUGIN](ee_exec_plugin) | 指定するプラグインを実行します |
 | [EE\_EXTRACT\_FREQUENT](ee_extract_frequent) | 頻出文字列を抽出して新規文書を作成します。 |
 | [EE\_FILTER](ee_filter) | 指定する文字列と設定で文書にフィルターをかけます。 |
@@ -30,11 +30,11 @@
 | [EE\_FIND\_IN\_FILESW](ee_find_in_filesw) | 指定するパスの複数のファイルから Unicode 文字列を検索します。 |
 | [EE\_FIND\_REGEX](ee_find_regex) | 正規表現を指定して文字列から検索します。 |
 | [EE\_FIND\_REPLACE](ee_find_replace) | 文字列を検索または置換します。 |
-| [EE\_FREE](ee_free) | プラグインを開放します。 |
+| [EE\_FREE](ee_free) | プラグインを解放します。 |
 | [EE\_GET\_ACCEL\_ARRAY](ee_get_accel_array) | ショートカット キーの配列を取得します。 |
 | [EE\_GET\_ACTIVE\_STRING](ee_get_active_string) | マウス ポインターがポイントしているアクティブな文字列を取得します。 |
-| [EE\_GET\_ANCHOR\_POS](ee_get_anchor_pos) | 選択範囲の開始位置を取得します。 |
-| [EE\_GET\_ATTR](ee_get_attr) | 構成を取得して、指定した位置に返します。 |
+| [EE\_GET\_ANCHOR\_POS](ee_get_anchor_pos) | 選択範囲の起点を取得します。 |
+| [EE\_GET\_ATTR](ee_get_attr) | 指定した位置の構成と属性を取得します。 |
 | [EE\_GET\_CARET\_POS](ee_get_caret_pos) | カーソル位置を取得します。 |
 | [EE\_GET\_CELL](ee_get_cell) | 指定するセルのUnicodeテキストを取得します。 |
 | [EE\_GET\_CMD\_ID](ee_get_cmd_id) | プラグインのコマンドIDを取得します。 |
@@ -69,8 +69,8 @@
 | [EE\_GET\_VERSION](ee_get_version) | バージョン番号を返します。 |
 | [EE\_GET\_WORD](ee_get_word) | カーソル位置の単語を返します。 |
 | [EE\_HELP](ee_help) | 指定するヘルプのページを表示します。 |
-| [EE\_INFO](ee_info) | 実行中のEmEditorに関する情報を取得または設定を行います。 |
-| [EE\_INFO\_EX](ee_info_ex) | 実行中のEmEditorに関する情報を取得または設定を行います。 |
+| [EE\_INFO](ee_info) | 実行中のEmEditorに関する情報の取得または設定を行います。 |
+| [EE\_INFO\_EX](ee_info_ex) | 実行中のEmEditorに関する情報の取得または設定を行います。 |
 | [EE\_INSERT\_FILEA](ee_insert_filea) | 指定するファイルの中身をカーソル位置に挿入します(ANSI)。 |
 | [EE\_INSERT\_FILEW](ee_insert_filew) | 指定するファイルの中身をカーソル位置に挿入します(Unicode)。 |
 | [EE\_INSERT\_STRINGA](ee_insert_stringa) | カーソル位置にANSI文字列を挿入します。 |
@@ -87,8 +87,8 @@
 | [EE\_LOGICAL\_TO\_SERIAL](ee_logical_to_serial) | 論理座標をシリアル位置に変換します。 |
 | [EE\_LOGICAL\_TO\_VIEW](ee_logical_to_view) | 論理座標を表示座標に変換します。 |
 | [EE\_MANAGE\_DUPLICATES](ee_manage_duplicates) | 重複行を削除またはブックマークします。 |
-| [EE\_MATCH\_REGEX](ee_match_regex) | 正規表現で指定する文字列が一致するかどうかを調べます。 |
-| [EE\_NUMBERING](ee_numbering) | カーソル位置または垂直選択に番号を挿入します。 |
+| [EE\_MATCH\_REGEX](ee_match_regex) | 文字列が指定した正規表現に一致するかどうかを調べます。 |
+| [EE\_NUMBERING](ee_numbering) | カーソル位置または箱型選択に番号を挿入します。 |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | アウトプット バーにカレント ディレクトリを設定します。 |
 | [EE\_OUTPUT\_PROCESS](ee_output_process) | プログラムを実行してその出力をアウトプット バーにリダイレクトするか、実行中のプログラムにテキストを送ります。 |
 | [EE\_OUTPUT\_STRING](ee_output_string) | アウトプット バーに文字列を追加します。 |
@@ -101,20 +101,20 @@
 | [EE\_REG\_SET\_VALUE](ee_reg_set_value) | EmEditor の設定に応じて、レジストリまたは INI ファイルに値を設定します。 |
 | [EE\_REG\_QUERY\_VALUE](ee_reg_query_value) | EmEditor の設定に応じて、レジストリまたは INI ファイルの値を取得します。 |
 | [EE\_RELEASE](ee_release) | プラグインの参照数を1つ減少させます。 |
-| [EE\_REPLACE\_IN\_FILESA](ee_replace_in_filesa) | 指定するパスの複数のファイルから ANSI 文字列を置換します。 |
-| [EE\_REPLACE\_IN\_FILESW](ee_replace_in_filesw) | 指定するパスの複数のファイルから Unicode 文字列を置換します。 |
+| [EE\_REPLACE\_IN\_FILESA](ee_replace_in_filesa) | 指定するパスの複数のファイル内の ANSI 文字列を置換します。 |
+| [EE\_REPLACE\_IN\_FILESW](ee_replace_in_filesw) | 指定するパスの複数のファイル内の Unicode 文字列を置換します。 |
 | [EE\_REPLACEA](ee_replacea) | ANSI 文字列を置換します。 |
 | [EE\_REPLACEW](ee_replacew) | Unicode文字列を置換します。 |
 | [EE\_RUN\_MACRO](ee_run_macro) | マクロを起動します。 |
 | [EE\_SAVE\_FILEA](ee_save_filea) | 文書を指定するファイルに保存します (ANSI)。 |
 | [EE\_SAVE\_FILEW](ee_save_filew) | 文書を指定するファイルに保存します (Unicode)。 |
 | [EE\_SERIAL\_TO\_LOGICAL](ee_serial_to_logical) | シリアル位置を論理座標に変換します。 |
-| [EE\_SET\_ANCHOR\_POS](ee_set_anchor_pos) | 選択範囲の開始位置を設定します。 |
+| [EE\_SET\_ANCHOR\_POS](ee_set_anchor_pos) | 選択範囲の起点を設定します。 |
 | [EE\_SET\_CARET\_POS](ee_set_caret_pos) | カーソル位置を移動し、選択範囲を伸縮することもできます。 |
 | [EE\_SET\_CELL](ee_set_cell) | CSV モードで指定するセルに文字列を設定します。 |
 | [EE\_SET\_COLUMN](ee_set_column) | CSV モードで指定する列に文字列を設定または挿入します。 |
-| [EE\_SET\_CONFIGA](ee_set_configa) | 選択されている構成の名前をANSI文字列で設定します。 |
-| [EE\_SET\_CONFIGW](ee_set_configw) | 選択されている構成の名前をUnicode文字列で設定します。 |
+| [EE\_SET\_CONFIGA](ee_set_configa) | ANSI文字列で指定する名前の構成に変更します。 |
+| [EE\_SET\_CONFIGW](ee_set_configw) | Unicode文字列で指定する名前の構成に変更します。 |
 | [EE\_SET\_MODIFIED](ee_set_modified) | 文書が更新されているかどうかのフラグを設定します。 |
 | [EE\_SET\_MULTI\_SEL](ee_set_multi_sel) | 複数選択が利用可能な場合、指定する選択の情報を設定します。 |
 | [EE\_SET\_OUTLINE\_ARRAY](ee_set_outline_array) | 指定する複数行のアウトラインのレベルを設定します。 |
@@ -132,7 +132,7 @@
 | [EE\_TOOLBAR\_CLOSE](ee_toolbar_close) | カスタム ツール バーを閉じます。 |
 | [EE\_TOOLBAR\_OPEN](ee_toolbar_open) | カスタム ツール バーを開きます。 |
 | [EE\_TOOLBAR\_SHOW](ee_toolbar_show) | カスタム ツール バーの表示/非表示を切り替えます。 |
-| [EE\_UNPIVOT](ee_unpivot) | CSV データを平らにして行に変換します。 |
+| [EE\_UNPIVOT](ee_unpivot) | CSV データを平坦化して、列を行に変換します。 |
 | [EE\_UPDATE\_TOOLBAR](ee_update_toolbar) | 指定するコマンドIDのツール バーの状態を更新します。 |
 | [EE\_VIEW\_TO\_DEV](ee_view_to_dev) | 表示座標をデバイス座標 (クライアント座標) に変換します。 |
 | [EE\_VIEW\_TO\_LOGICAL](ee_view_to_logical) | 表示座標を論理座標に変換します。 |
@@ -148,11 +148,11 @@
 | EM\_SETSEL | 選択範囲の開始位置と終了位置を設定します。書き換え禁止の文書では何もしません。 |
 | EM\_REPLACESEL | 選択テキストを置き換えます。書き換え禁止の文書では何もしません。 |
 | WM\_CLEAR | 選択範囲を削除します。 |
-| WM\_COPY | 選択範囲をクリップ ボードにコピーします。 |
-| WM\_CUT | 選択範囲を切り取ってクリップ ボードにコピーします。 |
+| WM\_COPY | 選択範囲をクリップボードにコピーします。 |
+| WM\_CUT | 選択範囲を切り取ってクリップボードにコピーします。 |
 | WM\_GETTEXT | 文書全体を取得します。 |
 | WM\_GETTEXTLENGTH | 文書全体を取得するのに必要な終端ヌル文字を除く文字数を取得します。文書が大きすぎる場合 (536,870,911 文字を超える場合) は 0 を返します。 |
-| WM\_PASTE | クリップ ボードの中身をカーソル位置に貼り付けます。 |
+| WM\_PASTE | クリップボードの中身をカーソル位置に貼り付けます。 |
 | WM\_SETTEXT | 文書全体を設定します。 |
 | WM\_UNDO | 最後の操作を元に戻します。 |
 

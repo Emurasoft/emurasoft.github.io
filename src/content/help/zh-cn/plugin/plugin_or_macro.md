@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | 语言 | JavaScript、VBScript 等 | C++ |
 | 所需工具 | 只需要 EmEditor | Visual Studio |
+| EmEditor Free | 可以录制和运行宏 | 不加载插件 |
 | 更改和测试 | 编辑宏，然后运行 | 生成 DLL，然后重新启动 EmEditor |
 | 速度 | 足以完成大多数任务 | 需要处理每个字符或每一行时更快 |
 | 自己的窗口 | 仅限消息、[输入框](../macro/tutorial/tutorial_input)和[菜单](../macro/tutorial/tutorial_menu) | 任何 Windows 控件、分栏和工具栏 |

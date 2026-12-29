@@ -16,7 +16,7 @@ lParam = (LPARAM)(LPCWSTR)pszConfigName;
 
 `pszConfigName`
 
-EmEditor가 키보드 속성을 표시할 구성을 지정합니다.
+EmEditor가 키보드 속성을 표시할 구성을 지정합니다. NULL이면 모든 구성의 키보드 설정이 표시됩니다.
 
 ## 반환 값
 

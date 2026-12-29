@@ -29,6 +29,8 @@ BOOL Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE
 
 如果沒有變更，返回值是 FALSE。否則，返回值是 TRUE。以磁碟式模式開啟 (EI\_IS\_LARGE\_DOC 返回 TRUE) 或處於快速檢視模式的文件不會被變更。
 
+如果 EmEditor 的大綱顯示條或大綱導引已開啟，EmEditor 會自行計算級別，並取代您設定的級別。
+
 ## 範例
 
 以下範例會一次設定前四行的大綱級別。第一行和第三行可以摺疊。
@@ -36,10 +38,9 @@ BOOL Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
 	BYTE aLevels[] = { 0, 1, 0, 1 };
 	Editor_SetOutlineArray( hwndView, 0, _countof( aLevels ), aLevels );
-	Editor_Redraw( hwndView, TRUE );
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );   // displays the new levels
 }
 ```
 

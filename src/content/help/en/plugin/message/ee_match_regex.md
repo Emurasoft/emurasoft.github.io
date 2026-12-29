@@ -17,8 +17,7 @@ Pointer to the [MATCH\_REGEX\_INFO\_EX structure](../structure/match_regex_info_
 
 ## Return Values
 
-If a string matches the specified regular expression, the return value is TRUE. If a string does not match the specified regular expression, the return
-value is FALSE. If the regular expression has a syntax error or another fatal error occurs,
+If the whole string matches the specified regular expression, the return value is TRUE. If only a part of the string matches, or the string does not match, the return value is FALSE. If the regular expression has a syntax error or another fatal error occurs,
 the return value is negative.
 
 ## Version

@@ -14,7 +14,7 @@ BOOL Editor_OutputString( HWND hwnd, LPCWSTR pszString, UINT flags );
 
 `pszString`
 
-指定要被追加的字串。
+指定要被追加的字串。如果您只想開啟、關閉或清除輸出列，此參數可以是 NULL。
 
 `flags`
 
@@ -26,7 +26,7 @@ BOOL Editor_OutputString( HWND hwnd, LPCWSTR pszString, UINT flags );
 | FLAG\_CLOSE\_OUTPUT | 關閉輸出列。 |
 | FLAG\_FOCUS\_OUTPUT | 把鍵盤焦點設定到輸出列上。 |
 | FLAG\_CLEAR\_OUTPUT | 清除輸出列中的內容。 |
-| FLAG\_GREP\_OUTPUT | 把輸出列的內容當作「多檔尋找」的結果，因此按兩下一行會跳到該檔案和行，並且不換行。清除輸出列時，這個設定會被重設。 |
+| FLAG\_GREP\_OUTPUT | 把輸出列的內容當作「多檔尋找」的結果，因此按兩下一行會跳到該檔案和行。如果輸出列尚未開啟過，也不會自動換行。清除輸出列時，這個設定會被重設。 |
 
 ## 返回值
 

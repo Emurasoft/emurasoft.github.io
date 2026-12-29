@@ -22,9 +22,9 @@ You can specify one of the following values.
 | COLUMN\_COPY | Copies columns from `iColumnFrom1` through `iColumnFrom2` before `iColumnTo`. |
 | COLUMN\_CONCAT | Concatenates columns from `iColumnFrom1` through `iColumnFrom2`, optionally using `pszInsert` as a separator. |
 | COLUMN\_COALESCE | Combines columns from `iColumnFrom1` through `iColumnFrom2` into one column using the first non-empty value. |
-| COLUMN\_DELETE | Deletes columns from `iColumnFrom1` through `iColumnFrom2`. |
-| COLUMN\_SELECT | Selects columns from `iColumnFrom1` through `iColumnFrom2`. |
-| COLUMN\_SELECT\_NO\_HEADINGS | Selects columns from `iColumnFrom1` through `iColumnFrom2`, excluding headings. |
+| COLUMN\_DELETE | Deletes columns from `iColumnFrom1` through `iColumnFrom2`. Supported on Version 21.0 or later. |
+| COLUMN\_SELECT | Selects columns from `iColumnFrom1` through `iColumnFrom2`. Supported on Version 21.0 or later. |
+| COLUMN\_SELECT\_NO\_HEADINGS | Selects columns from `iColumnFrom1` through `iColumnFrom2`, excluding headings. Supported on Version 21.0 or later. |
 
 `iColumnFrom1`
 
@@ -36,7 +36,7 @@ Specifies the last column to apply the message.
 
 `iColumnTo`
 
-Specifies the column to move or copy the columns before if COLUMN\_MOVE or COLUMN\_COPY is specified. This field is used only when COLUMN\_MOVE or COLUMN\_COPY is specified.
+Specifies the column to move or copy the columns before if COLUMN\_MOVE or COLUMN\_COPY is specified. This field is used only when COLUMN\_MOVE or COLUMN\_COPY is specified. To move or copy the columns after the last column, specify the number of columns + 1.
 
 `pszInsert`
 
@@ -65,10 +65,10 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_LENGTH | Sorts strings by the number of characters. |
 | SORT\_LENGTH\_VIEW | Full width characters are treated as 2 characters when using Sort Shortest to Longest or Sort Longest to Shortest commands. |
 | SORT\_NUM | Sorts numbers. |
-| SORT\_GROUP\_IDENTICAL | Groups identical strings when sorted by occurrence. Must be specified with SORT\_OCCURRENCE. |
+| SORT\_GROUP\_IDENTICAL | Groups identical strings when sorted by occurrence. Must be specified with SORT\_OCCURRENCE. Supported on Version 19.8 or later. |
 | SORT\_OCCURRENCE | Sorts by occurrence. |
 | SORT\_RANDOM | Sorts randomly. |
-| SORT\_REMOVE\_EMPTY | Removes empty strings. |
+| SORT\_REMOVE\_EMPTY | Removes empty strings. Supported on Version 20.0 or later. |
 | SORT\_REVERSE | Sorts in reverse order. |
 | SORT\_STABLE | Stable sort is used. The stable sort maintains the relative order of records. The stable sort is usually slower. |
 | SORT\_STRINGSORT | Punctuation marks are treated the same as symbols. |

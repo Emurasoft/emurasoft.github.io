@@ -13,7 +13,7 @@ lParam = 0;
 
 `hwndView`
 
-活動的 EmEditor 檢視的視窗控制代碼。
+使用中的 EmEditor 檢視的視窗控制代碼。
 
 `nFlags`
 

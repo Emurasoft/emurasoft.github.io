@@ -3,6 +3,8 @@
 在指定路徑的多個檔案中搜尋一個 Unicode 字串。被搜尋的檔案清單會顯示在目前視窗內。如果目前文件被修改，EmEditor 會顯示是否將更改儲存到目前檔案的提示訊息框。您能明確地傳送該訊息或用
 [Editor\_FindInFiles](../macro/editor_findinfiles)、[Editor\_FindInFilesW](../macro/editor_findinfilesw) 或 [Editor\_BatchFindInFiles](../macro/editor_batchfindinfiles) 內嵌函式。
 
+如果指定了 FLAG\_FIND\_OUTPUT、FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER，目前的文件不會變更。
+
 ```cpp
 EE_FIND_IN_FILESW
 wParam = 0;

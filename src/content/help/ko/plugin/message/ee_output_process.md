@@ -24,7 +24,7 @@ lParam = (LPARAM) (PROCESS_INFO*) pProcessInfo;
 | FLAG\_CLEAR\_OUTPUT | 프로그램을 시작하기 전에 출력 모음의 내용을 지웁니다. |
 | FLAG\_INCLUDE\_STDERR | 표준 오류 출력을 포함합니다. |
 | FLAG\_INSERT\_VIEW | 출력을 출력 모음 대신 문서의 커서 위치에 삽입합니다. |
-| FLAG\_KEEP\_DEST\_RETURN\_TYPE | FLAG\_INSERT\_VIEW와 함께 지정하면 출력의 줄 바꿈을 문서의 줄 바꿈 유형으로 변환합니다. |
+| FLAG\_KEEP\_DEST\_RETURN\_TYPE | FLAG\_INSERT\_VIEW와 함께 지정하면 출력의 개행을 문서의 개행 유형으로 변환합니다. |
 | FLAG\_STDIN | 프로그램을 시작하지 않습니다. 이미 실행 중인 프로그램의 표준 입력에 `pszCmdLine`을 보냅니다. |
 | FLAG\_WAIT\_FINISHED | 프로그램이 끝날 때까지 반환하지 않습니다. FLAG\_INSERT\_VIEW도 함께 지정하면 이 플래그는 무시됩니다. |
 | FLAG\_CLOSE\_ON\_EXIT | 메시지가 반환될 때 출력 모음을 닫습니다. |
@@ -34,4 +34,4 @@ lParam = (LPARAM) (PROCESS_INFO*) pProcessInfo;
 
 ## 반환 값
 
-프로그램이 시작되었으면 반환 값은 0이 아닌 값입니다. FLAG\_STDIN을 지정한 경우 실행 중인 프로그램에 텍스트를 보냈으면 반환 값은 0이 아닌 값입니다. 그렇지 않으면 반환 값은 0입니다. FLAG\_STDIN을 지정하지 않았는데 이전에 시작한 프로그램이 아직 실행 중이면, EmEditor는 먼저 그 프로그램을 종료합니다. 확인 메시지가 사용 가능하면 종료하기 전에 사용자에게 묻고, 사용자가 취소하면 반환 값은 0입니다.
+프로그램이 시작되었으면 반환 값은 0이 아닌 값입니다. FLAG\_STDIN을 지정한 경우 실행 중인 프로그램에 텍스트를 보냈으면 반환 값은 0이 아닌 값입니다. 그렇지 않으면 반환 값은 0입니다. FLAG\_STDIN을 지정하지 않았는데 이전에 시작한 프로그램이 아직 실행 중이면, EmEditor는 먼저 그 프로그램을 종료합니다. 확인 메시지를 표시하도록 설정되어 있으면 종료하기 전에 사용자에게 묻고, 사용자가 취소하면 반환 값은 0입니다.

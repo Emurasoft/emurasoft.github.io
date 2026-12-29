@@ -27,7 +27,7 @@ typedef struct _GREP_INFO_EX {
 
 `nCP`
 
-指定打开一个文件的代码页。
+指定打开一个文件的代码页。如果为 0，则使用每个文件的配置中指定的编码。
 
 | 值 | 含义 |
 | --- | --- |
@@ -41,7 +41,7 @@ typedef struct _GREP_INFO_EX {
 | CODEPAGE\_EUC | 日文 EUC |
 | CODEPAGE\_AUTO\_SJIS\_JIS | 检测日文 Shift JIS 和 JIS。 |
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 检测日文 Shift JIS、JIS 和 EUC。 |
-| Others | 你能通过系统使用的所有代码页。 |
+| 其他 | 你能通过系统使用的所有代码页。 |
 | CODEPAGE\_DETECT\_UNICODE | 检测 Unicode。可以与其他值合并。 |
 | CODEPAGE\_DETECT\_UTF8 | 检测 UTF-8。可以与其他值合并。 |
 | CODEPAGE\_DETECT\_CHARSET | 检测 HTML/XML 字符集。可以与其他值合并。 |
@@ -54,9 +54,9 @@ typedef struct _GREP_INFO_EX {
 | 值 | 含义 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 区分大小写。 |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 从查找结果中创建常用字符串列表。必须与 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 同时使用。 |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 从查找结果中创建常用字符串列表。必须与 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 同时使用。如果与 FLAG\_FIND\_OUTPUT、FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 组合，则会被忽略。支持 Version 19.5 或之后的版本。 |
 | FLAG\_FIND\_ESCAPE | 使用转义符。不能与 FLAG\_FIND\_REG\_EXP 同时使用。 |
-| FLAG\_FIND\_FUZZY | 使用模糊匹配。 |
+| FLAG\_FIND\_FUZZY | 使用模糊匹配。支持 Version 22.0 或之后的版本。 |
 | FLAG\_FIND\_IGNORE\_BINARY | 忽略二进制文件。 |
 | FLAG\_FIND\_IGNORE\_FILES | 忽略被 `pszFilesToIgnore` 指定的文件或文件夹。 |
 | FLAG\_FIND\_NUMBER\_RANGE | 匹配数字范围。此标志不能与 FLAG\_FIND\_ESCAPE 或 FLAG\_FIND\_REG\_EXP 同时使用。 |
@@ -65,24 +65,24 @@ typedef struct _GREP_INFO_EX {
 | FLAG\_FIND\_REG\_EXP | 使用正则表达式。不能与 FLAG\_FIND\_ESCAPE 同时使用。 |
 | FLAG\_FIND\_REGEX\_BOOST | 把 Boost.Regex 作为正则表达式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 把 Onigmo 作为正则表达式引擎，Ruby 语法。 |
-| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作为正则表达式引擎，Perl 语法。 |
+| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作为正则表达式引擎，Perl 语法。支持 Version 24.4 或之后的版本。 |
 | FLAG\_FIND\_OPEN\_DIRECT | 直接打开包含指定字符串的文档。不能与 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 同时使用。 |
 | FLAG\_FIND\_OPEN\_FILTER | 直接打开包含指定字符串的文档，并且把指定字符串设为筛选器。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 同时使用。 |
-| FLAG\_FIND\_OUTPUT | 在输出栏列表中显示在文件中查找搜索结果。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 同时使用。 |
-| FLAG\_FIND\_OUTPUT\_ENCODING | 将编码名称附加到文件名。 |
+| FLAG\_FIND\_OUTPUT | 在输出栏中以列表形式显示“在文件中查找”的结果。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 同时使用。 |
+| FLAG\_FIND\_OUTPUT\_ENCODING | 将编码名称附加到文件名。支持 Version 19.8 或之后的版本。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 在历史记录中保存搜索过的字符串。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 区分 CR 和 LF。 |
 | FLAG\_FIND\_SHOW\_IGNORED | 在结果中显示被忽略的文件。 |
 | FLAG\_REPLACE\_BACKUP | 保存备份。不能与 FLAG\_REPLACE\_KEEP\_OPEN 同时使用。 |
-| FLAG\_REPLACE\_KEEP\_OPEN | 保存修改的文件开启。不能与 FLAG\_REPLACE\_BACKUP 同时使用。 |
+| FLAG\_REPLACE\_KEEP\_OPEN | 保持修改的文件为打开状态。不能与 FLAG\_REPLACE\_BACKUP 同时使用。 |
 
-此外，您可以指定以下值之一。
+此外，你可以指定以下值之一。
 
 | 值 | 含义 |
 | --- | --- |
-| FLAG\_FIND\_FILE\_AND\_MATCHED | 搜索结果将显示文件名和匹配的字符串。 |
-| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 搜索结果将显示文件名，行号和匹配的字符串。 |
-| FLAG\_FIND\_TRUNCATE | 搜索结果将显示文件名、行号和匹配的行。过长的行将被截断。 |
+| FLAG\_FIND\_FILE\_AND\_MATCHED | 搜索结果将显示文件名和匹配的字符串。支持 Version 20.4 或之后的版本。 |
+| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 搜索结果将显示文件名，行号和匹配的字符串。支持 Version 20.4 或之后的版本。 |
+| FLAG\_FIND\_TRUNCATE | 搜索结果将显示文件名、行号和匹配的行。过长的行将被截断。支持 Version 25.4 或之后的版本。 |
 | FLAG\_FIND\_FILENAMES\_ONLY | 搜索结果仅显示文件名，而包含搜索字符串的整行将不显示为结果。 |
 | FLAG\_FIND\_LINE\_ONLY | 搜索结果仅显示包含搜索字符串的整行。 |
 | FLAG\_FIND\_MATCHED\_ONLY | 搜索结果仅显示匹配的字符串。 |
@@ -101,7 +101,7 @@ typedef struct _GREP_INFO_EX {
 
 `pszBackupPath`
 
-当多个文件替换时，指定备份文件夹，如果 `nFlags` 包含 FLAG\_REPLACE\_BACKUP 的话。
+当在多个文件中替换时，如果 `nFlags` 包含 FLAG\_REPLACE\_BACKUP，则指定备份文件夹。
 
 `pszFilesToIgnore`
 
@@ -113,7 +113,7 @@ typedef struct _GREP_INFO_EX {
 
 `nTotalCount`
 
-返回时，此字段将接收所有搜索的文件中匹配字符串出现的总数。如果不用于替换文件，则返回值为所有搜索的文件中包含匹配字符串的行总数。
+返回时，此字段将接收所有搜索的文件中匹配字符串出现的总数。如果不用于在文件中替换，则返回值为所有搜索的文件中包含匹配字符串的行总数。如果发生错误，不会更改此字段。
 
 `hr`
 
@@ -123,6 +123,8 @@ typedef struct _GREP_INFO_EX {
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | 检测到数字/IP 地址范围的格式不正确。 |
 | E\_REGEX\_UNKNOWN | 正则表达式引擎中发生未知错误。 |
+| E\_ABORT | 用户中止了搜索。 |
+| E\_INVALIDARG | 无法使用备份文件夹。 |
 
 ## 版本
 

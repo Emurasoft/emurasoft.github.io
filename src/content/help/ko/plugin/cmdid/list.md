@@ -460,7 +460,7 @@
 | 4206 | `EEID_ERASE_FIND_HILITE` | [찾기 강조 표시 지우기 명령](../../cmd/search/erase_find_hilite) |
 | 4207 | `EEID_GREP` | [파일 내 찾기 명령](../../cmd/search/grep) |
 | 4325 | `EEID_RETRIEVE_FIND_TEXT` | [찾을 단어 설정 명령](../../cmd/search/retrieve_find_text) |
-| 4362 | `EEID_REPLACE_IN_FILES` | [파일 내 바꾸기 명령](../../cmd/search/replace_in_files) |
+| 4362 | `EEID_REPLACE_IN_FILES` | [파일에서 바꾸기 명령](../../cmd/search/replace_in_files) |
 | 4375 | `EEID_FIND_NEXT_UNICODE` | [다음 경고 문자/유니코드 찾기 명령](../../cmd/search/find_next_unicode) |
 | 4376 | `EEID_FIND_PREV_UNICODE` | [이전 경고 문자/유니코드 찾기 명령](../../cmd/search/find_prev_unicode) |
 | 4377 | `EEID_ERASE_UNICODE_HILITE` | [유니코드 강조 표시 지우기 명령](../../cmd/search/erase_unicode_hilite) |

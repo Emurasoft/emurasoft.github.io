@@ -23,15 +23,15 @@ lParam = (LPARAM) (LPCWSTR) szFind;
 | FLAG\_FIND\_COUNT | 计算匹配字符串的出现次数。 |
 | FLAG\_FIND\_EMBEDDED\_NL | 匹配 CSV 文档中的嵌入式换行符，不匹配其他换行符。 |
 | FLAG\_FIND\_ESCAPE | 使用转义序列。 |
-| FLAG\_FIND\_EXTRACT | 把匹配的行提取到一个新文档中。 |
+| FLAG\_FIND\_EXTRACT | 把匹配的行提取到一个新文档中。支持 Version 14.6 或之后的版本。 |
 | FLAG\_FIND\_NEXT | 从光标处往下搜索字符串。如果没有设置该标志，则往上搜索字符串。 |
-| FLAG\_FIND\_NO\_PROMPT | 禁止显示对话框即使没有找到任何字符串。 |
+| FLAG\_FIND\_NO\_PROMPT | 即使没有找到任何字符串，也不显示对话框。 |
 | FLAG\_FIND\_ONLY\_WORD | 匹配整个单词。 |
 | FLAG\_FIND\_OPEN\_DOC | 在同一个框架窗口中搜索所有打开的文档。 |
 | FLAG\_FIND\_REG\_EXP | 使用正则表达式。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 为重复搜索保存搜索过的字符串。 |
 | FLAG\_FIND\_SELECT\_ALL | 选择所有匹配的字符串。 |
-| FLAG\_FIND\_SEL\_ONLY | 仅在选区内搜索。 |
+| FLAG\_FIND\_SEL\_ONLY | 仅在选区内搜索。支持 Version 14.6 或之后的版本。 |
 
 `szFind`
 

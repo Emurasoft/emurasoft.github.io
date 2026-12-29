@@ -1,6 +1,6 @@
 # Editor\_GetStatusA
 
-Retrieves the ANSI text displayed on the status bar. You can use this inline function
+Retrieves the last message that was displayed on the status bar, as an ANSI string. The size of the file and the number of lines that EmEditor displays after it opens a file are not retrieved. You can use this inline function
 or explicitly send the [EE\_GET\_STATUSA message](../message/ee_get_statusa).
 
 ```cpp

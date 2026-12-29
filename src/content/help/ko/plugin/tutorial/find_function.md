@@ -71,7 +71,7 @@
 | 출력 모음에 쓰기 | [`Editor_OutputString`](../macro/editor_outputstring) |
 | 프로그램을 실행하고 출력 표시 | [`Editor_OutputProcess`](../macro/editor_outputprocess) |
 | 도구 설명 표시 | [`Editor_ShowTip`](../macro/editor_showtip) |
-| 바 열기 | [`Editor_CustomBarOpen`](../macro/editor_custombaropen) |
+| 사용자 지정 모음 열기 | [`Editor_CustomBarOpen`](../macro/editor_custombaropen) |
 | 도구 모음 열기 | [`Editor_ToolbarOpen`](../macro/editor_toolbaropen) |
 | 명령, 매크로 또는 다른 플러그 인 실행 | [`Editor_ExecCommand`](../macro/editor_execcommand), [`Editor_RunMacro`](../macro/editor_runmacro), [`Editor_ExecPlugin`](../macro/editor_execplugin) |
 

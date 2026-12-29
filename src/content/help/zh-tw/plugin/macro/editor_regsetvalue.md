@@ -14,7 +14,7 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 `dwKey`
 
-用下列值之一來指定一個鍵值。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 參數來指定鍵值。
+用下列值之一來指定一個機碼。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 參數來指定機碼。
 
 | 值 | 含義 |
 | --- | --- |
@@ -28,11 +28,11 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 `pszConfig`
 
-用一個額外的字串來指定鍵值當 EEREG\_CONFIG，EEREG\_EMEDITORPLUGIN，或 EEREG\_EMEDITORUSERS 被選取時。
+當 EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 或 EEREG\_EMEDITORUSERS 被選取時，用一個額外的字串來指定機碼。
 
 `pszValue`
 
-指定要被設定的值的名稱。如果該參數是 NULL 並且 dwType 參數是 REG\_SZ，dwKey 和 pszConfig 參數所指向的整個鍵值包括這個鍵值內的所有項目都會被刪除。
+指定要被設定的值的名稱。如果該參數是 NULL 並且 dwType 參數是 REG\_SZ，dwKey 和 pszConfig 參數所指向的整個機碼，包括這個機碼內的所有項目，都會被刪除。
 
 `dwType`
 
@@ -41,7 +41,7 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 | 值 | 含義 |
 | --- | --- |
 | REG\_BINARY | 任何形式的二進位資料。 |
-| REG\_DWORD | 一個 32 位數字。 |
+| REG\_DWORD | 一個 32 位元的數字。 |
 | REG\_SZ | 一個以 null 結尾的 Unicode 字串。 |
 
 `lpData`
@@ -54,7 +54,7 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 `dwFlags`
 
-這個參數可以是 EE\_REG\_VARIABLE\_SIZE 如果二進位資料是一個可變的大小。否則的話，它必須是零。
+如果二進位資料的大小可變，這個參數可以是 EE\_REG\_VARIABLE\_SIZE。否則的話，它必須是零。
 
 ## 返回值
 

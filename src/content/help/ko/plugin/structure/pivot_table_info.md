@@ -47,8 +47,8 @@ sizeof( PIVOT\_TABLE\_INFO )를 지정합니다.
 | PIVOT\_TYPE\_AVERAGE | 값의 평균입니다. |
 | PIVOT\_TYPE\_MAX | 가장 큰 값입니다. |
 | PIVOT\_TYPE\_MIN | 가장 작은 값입니다. |
-| PIVOT\_FLAG\_TOTAL\_ROW | 행 합계 값을 표시합니다. |
-| PIVOT\_FLAG\_TOTAL\_COL | 열 합계 값을 표시합니다. |
+| PIVOT\_FLAG\_TOTAL\_ROW | 각 행의 합계가 있는 열을 추가합니다. `iColumn`이 -1이면 이 플래그는 무시됩니다. |
+| PIVOT\_FLAG\_TOTAL\_COL | 각 열의 합계가 있는 줄을 추가합니다. |
 
 `nSortRow`
 
@@ -86,7 +86,7 @@ sizeof( PIVOT\_TABLE\_INFO )를 지정합니다.
 
 `nDecimalPlaces`
 
-값의 소수 자릿수를 지정합니다.
+값의 소수 자릿수를 지정합니다. 0이면 모든 값을 정수로 읽으며, 각 셀의 소수점 뒤의 숫자는 무시됩니다. PIVOT\_TYPE\_COUNT는 이 값을 사용하지 않습니다.
 
 `pszLocale`
 
@@ -94,11 +94,11 @@ sizeof( PIVOT\_TABLE\_INFO )를 지정합니다.
 
 `pszTotalRowLabel`
 
-행 합계 값의 머리글 레이블을 지정합니다. 이 매개 변수는 `nFlags` 매개 변수에 PIVOT\_FLAG\_TOTAL\_ROW를 지정한 경우에만 사용됩니다.
+행 합계 값의 머리글 레이블을 지정합니다. 이 매개 변수는 `nFlags` 매개 변수에 PIVOT\_FLAG\_TOTAL\_ROW를 지정한 경우에만 사용됩니다. 레이블은 MAX\_TOTAL\_LABEL (80) 문자보다 짧아야 합니다.
 
 `pszTotalColLabel`
 
-열 합계 값의 머리글 레이블을 지정합니다. 이 매개 변수는 `nFlags` 매개 변수에 PIVOT\_FLAG\_TOTAL\_COL을 지정한 경우에만 사용됩니다.
+열 합계 값의 머리글 레이블을 지정합니다. 이 매개 변수는 `nFlags` 매개 변수에 PIVOT\_FLAG\_TOTAL\_COL을 지정한 경우에만 사용됩니다. 레이블은 MAX\_TOTAL\_LABEL (80) 문자보다 짧아야 합니다.
 
 ## 버전
 

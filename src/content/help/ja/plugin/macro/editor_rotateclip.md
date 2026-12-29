@@ -1,6 +1,6 @@
 # Editor\_RotateClip
 
-クリップボード履歴にある現在の位置を回転します。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
+クリップボード履歴の項目を回転させます。クリップボードの内容は、新しく最初になった項目に置換されます。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
 
 ```cpp
 UINT Editor_RotateClip( HWND hwnd, int iDirection );

@@ -32,30 +32,30 @@ typedef struct _SORT_INFO {
 | NORM\_IGNOREWIDTH | 半角文字と全角文字の違いは無視されます。例えば、「Ｃａｔ」と「cat」は同一とみなされます。全角文字は中国語と日本語の文章で使用されているフォーマットです。 |
 | SORT\_ASCEND | 昇順に並べ替えます。このフラグが指定されていない場合は、降順に並べ替えます。 |
 | SORT\_BINARY\_COMPARISON | ロケールを無視して、高速にバイナリ比較を行います。 |
-| SORT\_COLUMNS | 列を並べ替えます。これが指定されていない場合、行を並べ替えます。 |
+| SORT\_COLUMNS | 列を並べ替えます。これが指定されていない場合、行を並べ替えます。Version 22.1 以上で利用できます。 |
 | SORT\_DATE | 日付と時刻で並べ替えます。 |
-| SORT\_DELETE\_DUPLICATE | SORT\_COLUMNS と共に指定されている場合、指定行の重複するセルを削除します。 |
+| SORT\_DELETE\_DUPLICATE | SORT\_COLUMNS と共に指定されている場合、指定行のセルが重複する列を削除します。 |
 | SORT\_DIGITSASNUMBERS | \[AからZへ並べ替え\] コマンドまたは \[ZからAへ並べ替え\] コマンドを使用時でも、数字が数として扱われます。例えば、「2」は「10」の前に並べ替えられます。 |
-| SORT\_DIGIT\_GROUPING | 数字に桁区切りを許可します。 |
+| SORT\_DIGIT\_GROUPING | 数字に桁区切りを許可します。Version 22.3 以上で利用できます。 |
 | SORT\_IGNORE\_PREFIX | 数字を並べ替える際、先頭の数字以外の文字は無視されます。 |
-| SORT\_INSPECT\_NOT\_SEL\_ONLY | 箱型選択または複数選択が存在する時でも、行全体を調べます。この値は SORT\_REMOVE\_EMPTY と同じ値で、SORT\_COLUMNS が指定されていない場合にこの意味になります。 |
-| SORT\_IPV4 | IPv4 アドレスを並べ替えます。 |
-| SORT\_IPV6 | IPv6 アドレスを並べ替えます。 |
+| SORT\_INSPECT\_NOT\_SEL\_ONLY | 箱型選択または複数選択が存在する時でも、行全体を調べます。この値は SORT\_REMOVE\_EMPTY と同じ値で、SORT\_COLUMNS が指定されていない場合にこの意味になります。Version 19.0 以上で利用できます。 |
+| SORT\_IPV4 | IPv4 アドレスを並べ替えます。Version 18.9 以上で利用できます。 |
+| SORT\_IPV6 | IPv6 アドレスを並べ替えます。Version 18.9 以上で利用できます。 |
 | SORT\_LENGTH | 文字数で並べ替えます。 |
 | SORT\_LENGTH\_VIEW | \[短い文字列から長い文字列へ並べ替え\] コマンドまたは \[長い文字列から短い文字列へ並べ替え\] コマンドを使用時、全角文字が2文字として扱われます。 |
-| SORT\_MOVE\_CURSOR | 並べ替え時、カーソルを正しい位置に移動します。 |
+| SORT\_MOVE\_CURSOR | 並べ替え時、カーソルを正しい位置に移動します。Version 26.1 以上で利用できます。 |
 | SORT\_NUM | 数字を並べ替えます。 |
-| SORT\_GROUP\_IDENTICAL | 出現頻度で並べ替える時、同じ文字列をグループ化します。SORT\_OCCURRENCE と共に指定する必要があります。 |
+| SORT\_GROUP\_IDENTICAL | 出現頻度で並べ替える時、同じ文字列をグループ化します。SORT\_OCCURRENCE と共に指定する必要があります。Version 19.8 以上で利用できます。 |
 | SORT\_OCCURRENCE | 出現頻度で並べ替えます。 |
 | SORT\_RANDOM | ランダムに並べ替えます。 |
-| SORT\_REMOVE\_EMPTY | SORT\_COLUMNS と共に指定されている場合、指定した行で空のセルを持つ列を削除します。この値は SORT\_INSPECT\_NOT\_SEL\_ONLY と同じ値です。 |
-| SORT\_REVERSE | 逆順に並べ替えます。 |
-| SORT\_SIMILARITY | 現在の行との類似度で並べ替えます。Version 25.1 以上で利用できます。 |
+| SORT\_REMOVE\_EMPTY | SORT\_COLUMNS と共に指定されている場合、指定した行で空のセルを持つ列を削除します。この値は SORT\_INSPECT\_NOT\_SEL\_ONLY と同じ値です。Version 20.0 以上で利用できます。 |
+| SORT\_REVERSE | 逆順に並べ替えます。Version 19.0 以上で利用できます。 |
+| SORT\_SIMILARITY | 現在の行との類似度で並べ替えます。Version 25.3 以上で利用できます。 |
 | SORT\_SELECTION\_ONLY | 選択された行のみ並べ替えます。 |
 | SORT\_STABLE | 常に順位の位置関係を保ったままソートを行います。このフラグが指定されていると、指定されていない場合に比べて、通常、遅くなります。 |
 | SORT\_STRINGSORT | 句読点が記号と同様に扱われます。 |
 | SORT\_TEXT | テキストを並べ替えます。 |
-| SORT\_UNQUOTE\_CELLS | CSV 文書で引用符を取り除いた文字列で比較します。例えば、セル文字列が _"a""b"_ の場合、実際に比較する文字列は _a"b_ になります。 |
+| SORT\_UNQUOTE\_CELLS | CSV 文書で引用符を取り除いた文字列で比較します。例えば、セル文字列が _"a""b"_ の場合、実際に比較する文字列は _a"b_ になります。Version 17.6 以上で利用できます。 |
 | SORT\_WORDS | 単語数で並べ替えます。 |
 
 SORT\_COLUMNS が指定されていない場合、このフィールドから読み取られるのは SORT\_SELECTION\_ONLY と比較オプション (NORM\_IGNORECASE、NORM\_IGNOREKANATYPE、NORM\_IGNORENONSPACE、NORM\_IGNORESYMBOLS、NORM\_IGNOREWIDTH、SORT\_BINARY\_COMPARISON、SORT\_DIGITSASNUMBERS、SORT\_DIGIT\_GROUPING、SORT\_GROUP\_IDENTICAL、SORT\_IGNORE\_PREFIX、SORT\_INSPECT\_NOT\_SEL\_ONLY、SORT\_LENGTH\_VIEW、SORT\_MOVE\_CURSOR、SORT\_STABLE、SORT\_STRINGSORT、SORT\_UNQUOTE\_CELLS) のみで、これらはすべての列に適用されます。並べ替えの種類 (SORT\_TEXT、SORT\_NUM、SORT\_DATE、SORT\_LENGTH、SORT\_WORDS、SORT\_OCCURRENCE、SORT\_RANDOM、SORT\_REVERSE、SORT\_SIMILARITY、SORT\_IPV4、または SORT\_IPV6)、SORT\_ASCEND、および SORT\_DELETE\_DUPLICATE は、各 [COLUMN\_INFO 構造体](column_info) の `nFlags` フィールドに指定する必要があります。SORT\_COLUMNS が指定されている場合、`nNumOfColumns` は 1 でなければならず、このフィールドは COLUMN\_INFO 構造体の `nFlags` フィールドと組み合わされます。
@@ -70,7 +70,7 @@ SORT\_COLUMNS が指定されていない場合、このフィールドから読
 
 `nNumOfColumns`
 
-`anColumns` パラメーターに指定されているカラムの数を指定します。
+`anColumns` パラメーターに指定されている列の数を指定します。
 
 `anColumns`
 

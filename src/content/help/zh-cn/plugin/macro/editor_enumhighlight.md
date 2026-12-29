@@ -14,7 +14,7 @@ size_t Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 
 `cchBuf`
 
-用字符数指定缓冲区大小。要注意的是两个空字符会被添加到高亮字符串列表末尾。如果指定的数值为 0，该消息会返回需要检索高亮字符串列表的大小。
+用字符数指定缓冲区大小。要注意的是两个空字符会被添加到高亮字符串列表末尾。如果指定的数值为 0，该消息会返回检索高亮字符串列表所需的大小。
 
 `pBuf`
 
@@ -27,7 +27,7 @@ size_t Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 | 从 0 到 9 | 颜色。用 HIGHLIGHT\_COLOR\_MASK 作为掩码。 |
 | HIGHLIGHT\_WORD | 全词匹配时高亮 |
 | HIGHLIGHT\_RIGHT\_SIDE | 高亮到选定单词右侧。 |
-| HIGHLIGHT\_INSIDE\_TAG | 仅在标记内。 |
+| HIGHLIGHT\_INSIDE\_TAG | 仅在标签内。 |
 | HIGHLIGHT\_REG\_EXP | 正则表达式。 |
 | HIGHLIGHT\_CASE | 匹配大小写。 |
 | HIGHLIGHT\_RIGHT\_ALL | 高亮单词与其右侧区域。 |

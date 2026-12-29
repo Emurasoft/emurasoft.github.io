@@ -2,6 +2,8 @@
 
 在状态栏上显示一条 ANSI 消息。你能明确地发送该消息或用 [Editor\_SetStatusA](../macro/editor_setstatusa) 内联函数。
 
+如果状态栏已隐藏，则不执行任何操作。
+
 ```cpp
 EE_SET_STATUSA
 wParam = 0;

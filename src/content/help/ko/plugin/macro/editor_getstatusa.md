@@ -1,6 +1,6 @@
 # Editor\_GetStatusA
 
-상태 표시줄에 표시된 ANSI 텍스트를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_STATUSA 메시지](../message/ee_get_statusa)를 명시적으로 보낼 수 있습니다.
+상태 표시줄에 마지막으로 표시된 메시지를 ANSI 문자열로 가져옵니다. EmEditor가 파일을 연 후 표시하는 파일의 크기와 줄 수는 가져오지 않습니다. 이 인라인 함수를 사용하거나 [EE\_GET\_STATUSA 메시지](../message/ee_get_statusa)를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 UINT_PTR Editor_GetStatusA( HWND hwnd, LPCSTR szStatus, UINT_PTR nBufSize );

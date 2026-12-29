@@ -1,6 +1,6 @@
 # Editor\_SetMultiSel
 
-当多个选取内容可用时，设置指定的选取内容的信息。你能直接用该内联函数或明确地发送 [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 消息。
+当存在多个选区时，设置指定选区的信息。你能直接用该内联函数或明确地发送 [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 消息。
 
 ```cpp
 UINT_PTR Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo );
@@ -14,7 +14,7 @@ UINT_PTR Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo 
 
 `iSel`
 
-将设置其信息的选取内容的索引。
+要设置其信息的选区的索引（从零开始）。选区从文档顶部开始按顺序排列。
 
 `pSelInfo`
 
@@ -23,7 +23,7 @@ UINT_PTR Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo 
 
 ## 返回值
 
-如果设置了指定的选取内容信息，则为 TRUE。如果选取内容不是多选模式或函数中发生错误，则返回值为 FALSE。在快速查看模式下，返回值也为 FALSE。
+如果设置了指定选区的信息，则为 TRUE。如果选区不是多重选择模式或函数中发生错误，则返回值为 FALSE。在快速查看模式下，返回值也为 FALSE。如果新选区与另一个选区重叠，它们会合并，选区的数目会减少。如果将一个选区移动到另一个选区的另一侧，索引会改变。
 
 ## 示例
 

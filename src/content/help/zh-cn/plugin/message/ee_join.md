@@ -16,7 +16,7 @@ lParam = 0;
 
 ## 返回值
 
-返回值是新文档的行数。返回值为负数如果发生错误的话。如果发生错误，返回值是下列值之一:
+返回值是新文档的行数。如果发生错误，返回值为负数。如果发生错误，返回值是下列值之一:
 
 | 值 | 含义 |
 | --- | --- |
@@ -24,11 +24,11 @@ lParam = 0;
 | E\_DOCUMENT\_2\_NOT\_FOUND | 无法找到第二个文档。 |
 | E\_COLUMN\_1\_NOT\_FOUND | 无法找到第一列。 |
 | E\_COLUMN\_2\_NOT\_FOUND | 无法找到第二列。 |
-| E\_SELECT\_SYNTAX | 选择的字符串中有语法错误。 |
-| E\_SELECT\_DOCUMENT\_NOT\_FOUND | 无法在选择的字符串中找到指定的文档。 |
-| E\_SELECT\_COLUMN\_NOT\_FOUND | 无法在选择的字符串中找到指定列。 |
+| E\_SELECT\_SYNTAX | Select 字符串中有语法错误。 |
+| E\_SELECT\_DOCUMENT\_NOT\_FOUND | 找不到 Select 字符串中指定的文档。 |
+| E\_SELECT\_COLUMN\_NOT\_FOUND | 找不到 Select 字符串中指定的列。 |
 | E\_DIFFERENT\_CSV\_MODE | 不同的 CSV 模式。 |
-| E\_NOT\_MDI | 必须启用 Tab。 |
+| E\_NOT\_MDI | 必须启用标签页。 |
 | E\_FILTER\_NOT\_SUPPORTED | 其中一个文档正在应用筛选器。 |
 | E\_INVALIDARG | 标志的组合无效。 |
 | E\_WRITE\_TEMP\_FILE | 临时文件写入错误。 |

@@ -8,7 +8,7 @@ For examples, see [Responding to Events (Tutorial)](../tutorial/events) and [Ord
 | EVENT\_CHANGE | The text has been altered. |
 | EVENT\_CHAR | A character has been inserted. The LOWORD (lParam) represents the inserted Unicode character code. This event also comes for Enter (10), but not for Backspace, Delete, or pasted text. |
 | EVENT\_CLOSE | Called before the plug-in is unloaded while EmEditor keeps running, for example when the user removes or uninstalls the plug-in, or when the plug-ins are reloaded. A plug-in should release the resource and make the DLL file available to be removed. The first parameter hwnd of the [OnEvents function](../exports/index) is usually NULL, but it can be the view window handle. This event is not sent when EmEditor is closed, so save the data of the plug-in when EVENT\_CLOSE\_FRAME comes. |
-| EVENT\_CLOSE\_FRAME | Called when an EmEditor frame window is being closed. (Supported in EmEditor Version 5.00 or later) |
+| EVENT\_CLOSE\_FRAME | Called when an EmEditor frame window is being closed. With the [framework](../framework/index), it also comes when the plug-in is removed while EmEditor keeps running, and hwndView is then NULL. (Supported in EmEditor Version 5.00 or later) |
 | EVENT\_CONFIG\_CHANGED | The properties of the current configuration have been changed. This event is also called when a new document is created, and when the user switches to a document that uses a different configuration. Opening a file or switching to a document with the same configuration does not normally call this event, so use EVENT\_FILE\_OPENED and EVENT\_DOC\_SEL\_CHANGED to detect them. |
 | EVENT\_CREATE | Called immediately after starting EmEditor or the plug-in has been loaded. LOWORD(lParam) represents the command ID of the plug-in itself. |
 | EVENT\_CREATE\_FRAME | Called when a new EmEditor frame window is created. This event is also called when the tab is enabled or disabled, and for each open frame window after the plug-ins are reloaded. LOWORD(lParam) represents the command ID of the plug-in itself. (Supported in EmEditor Version 5.00 or later) |
@@ -18,11 +18,11 @@ For examples, see [Responding to Events (Tutorial)](../tutorial/events) and [Ord
 | EVENT\_DOC\_SEL\_CHANGED | Called when an active document is changed. (Supported in EmEditor Version 5.00 or later) |
 | EVENT\_DROPPED | A file has been dropped onto the EmEditor frame window. (Supported in EmEditor Version 8.00 or later) |
 | EVENT\_FILE\_OPENED | A file has been opened. |
-| EVENT\_HISTORY | Called each time the text has been altered. This event is not called for Replace All, and it is called at most once for each Undo or Redo. It is also not called for sorting and for deleting duplicate lines. lParam represents a pointer to the [HISTORY\_INFO structure](../structure/history_info). (Supported in EmEditor Version 9.00 or later) |
+| EVENT\_HISTORY | Called each time the text has been altered. This event is not called for Replace All, and it is called at most once for each Undo or Redo. It is also not called for sorting, for deleting duplicate lines, and in Fast View mode. lParam represents a pointer to the [HISTORY\_INFO structure](../structure/history_info). (Supported in EmEditor Version 9.00 or later) |
 | EVENT\_IDLE | Called when idle. (Supported in EmEditor Version 6.00 or later) |
 | EVENT\_KILL\_FOCUS | The focus has been lost. |
 | EVENT\_MODIFIED | The modified status has been changed. |
-| EVENT\_SAVING | The document is about to be saved. lParam represents a handle (HEEDOC) to the document being saved. (Supported in EmEditor Version 8.00 or later) |
+| EVENT\_SAVING | The document is about to be saved. lParam represents a handle (HEEDOC) to the document being saved, which may not be the active document. This event is not sent if a copy of the document is saved, or if the document is in Fast View mode. (Supported in EmEditor Version 8.00 or later) |
 | EVENT\_SCROLL | A scroll bar position has been changed. |
 | EVENT\_SEL\_CHANGED | The selection of the text has been changed. |
 | EVENT\_SET\_FOCUS | The focus has been set. |

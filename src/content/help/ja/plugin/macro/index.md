@@ -8,7 +8,7 @@
 | [Editor\_AddRef](editor_addref) | プラグインの参照数を1つ増加させます。 |
 | [Editor\_AutoFill](editor_autofill) | CSV 文書に対してオートフィル、またはフラッシュ フィルを実行します。 |
 | [Editor\_BatchFindInFiles](editor_batchfindinfiles) | 指定するパスの複数のファイルから複数の文字列を検索します。 |
-| [Editor\_BatchReplaceInFiles](editor_batchreplaceinfiles) | 指定するパスの複数のファイルから複数の文字列を置換します。 |
+| [Editor\_BatchReplaceInFiles](editor_batchreplaceinfiles) | 指定するパスの複数のファイルに含まれる複数の文字列を置換します。 |
 | [Editor\_BatchFindReplace](editor_batchfindreplace) | 複数の文字列を検索または置換します。 |
 | [Editor\_CloseTemp](editor_closetemp) | 一時テキストを閉じます。 |
 | [Editor\_Compare](editor_compare) | 2個の文書を比較します。 |
@@ -21,37 +21,37 @@
 | [Editor\_DocGetConfigW](editor_docgetconfigw) | 指定する文書に選択されている構成の名前をUnicode文字列で取得します |
 | [Editor\_DocGetLines](editor_docgetlines) | 指定する文書の全体の行数を取得します。 |
 | [Editor\_DocGetModified](editor_docgetmodified) | 指定する文書が更新されているかどうかのフラグを取得します |
-| [Editor\_DocInfo](editor_docinfo) | 実行中の EmEditor または指定するドキュメントに関する情報を取得または設定を行います。 |
-| [Editor\_DocInfoEx](editor_docinfoex) | 実行中の EmEditor または指定するドキュメントに関する情報を取得または設定を行います。 |
+| [Editor\_DocInfo](editor_docinfo) | 実行中の EmEditor または指定するドキュメントに関する情報の取得または設定を行います。 |
+| [Editor\_DocInfoEx](editor_docinfoex) | 実行中の EmEditor または指定するドキュメントに関する情報の取得または設定を行います。 |
 | [Editor\_DocSaveFileA](editor_docsavefilea) | 指定する文書を指定するファイルに保存します（ANSI) |
 | [Editor\_DocSaveFileW](editor_docsavefilew) | 指定する文書を指定するファイルに保存します(Unicode) |
-| [Editor\_DocSetConfigA](editor_docsetconfiga) | 指定する文書に選択されている構成の名前をANSI文字列で設定します |
-| [Editor\_DocSetConfigW](editor_docsetconfigw) | 指定する文書に選択されている構成の名前をUnicode文字列で設定します |
+| [Editor\_DocSetConfigA](editor_docsetconfiga) | 指定する文書の構成を、ANSI文字列で指定する名前の構成に変更します |
+| [Editor\_DocSetConfigW](editor_docsetconfigw) | 指定する文書の構成を、Unicode文字列で指定する名前の構成に変更します |
 | [Editor\_DoIdle](editor_doidle) | ツール バー、タイトル、タブなどの表示更新を行います。 |
 | [Editor\_EditColumn](editor_editcolumn) | 現在の CSV 文書の指定された列を移動、コピー、削除、または結合します。 |
 | [Editor\_EditTemp](editor_edittemp) | 新規文書として一時テキストを開きます。 |
 | [Editor\_EnumConfig](editor_enumconfig) | 利用可能な構成の一覧を取得します。 |
 | [Editor\_EnumHighlight](editor_enumhighlight) | 強調文字列の一覧を取得します。 |
 | [Editor\_EmptyUndoBuffer](editor_emptyundobuffer) | 元に戻す、やり直しのバッファーを空にします |
-| [Editor\_ExecCommand](editor_execcommand) | 指定するコマンドIDを実行します |
+| [Editor\_ExecCommand](editor_execcommand) | 指定するコマンドを実行します |
 | [Editor\_ExecPlugin](editor_execplugin) | 指定するプラグインを実行します |
 | [Editor\_ExtractFrequent](editor_extractfrequent) | 頻出文字列を抽出して新規文書を作成します。 |
 | [Editor\_Filter](editor_filter) | 指定する文字列と設定で文書にフィルターをかけます。 |
-| [Editor\_FindA](editor_finda) | ANSI文字列検索します |
+| [Editor\_FindA](editor_finda) | ANSI文字列を検索します |
 | [Editor\_FindInFiles](editor_findinfiles) | 指定するパスの複数のファイルから文字列を検索します。 |
 | [Editor\_FindInFilesA](editor_findinfilesa) | 指定するパスの複数のファイルから ANSI 文字列を検索します。 |
 | [Editor\_FindInFilesW](editor_findinfilesw) | 指定するパスの複数のファイルから Unicode 文字列を検索します。 |
-| [Editor\_FindRegex](editor_findregex) | 正規表現を指定した文字列から検索します。 |
+| [Editor\_FindRegex](editor_findregex) | 指定した文字列から、正規表現に一致する部分を検索します。 |
 | [Editor\_FindReplace](editor_findreplace) | 文字列を検索または置換します。 |
 | [Editor\_FindW](editor_findw) | Unicode文字列を検索します |
-| [Editor\_Free](editor_free) | 指定するプラグインを開放します |
+| [Editor\_Free](editor_free) | 指定するプラグインを解放します |
 | [Editor\_GetAccelArray](editor_getaccelarray) | ショートカット キーの配列を取得します。 |
 | [Editor\_GetActiveString](editor_getactivestring) | アクティブな文字列を取得します。 |
-| [Editor\_GetAnchorPos](editor_getanchorpos) | 選択範囲の開始位置を取得します |
+| [Editor\_GetAnchorPos](editor_getanchorpos) | 選択範囲の起点を取得します |
 | [Editor\_GetAttr](editor_getattr) | 指定した位置の構成と属性を取得します。 |
 | [Editor\_GetCaretPos](editor_getcaretpos) | カーソル位置を取得します |
 | [Editor\_GetCell](editor_getcell) | 指定するセルのUnicodeテキストを取得します |
-| [Editor\_GetClip](editor_getclip) | クリップボード履歴にある特定の位置でテキストを取得します。 |
+| [Editor\_GetClip](editor_getclip) | クリップボード履歴の指定した位置にあるテキストを取得します。 |
 | [Editor\_GetClipPos](editor_getclippos) | クリップボード履歴にある現在の位置を取得します。 |
 | [Editor\_GetCmdID](editor_getcmdid) | プラグインのコマンドIDを取得します。 |
 | [Editor\_GetColor](editor_getcolor) | 指定する部分の文字色、背景色、スタイルを取得します。 |
@@ -87,9 +87,9 @@
 | [Editor\_GetVersion](editor_getversion) | バージョン番号を返します。 |
 | [Editor\_GetVersionEx](editor_getversion) | バージョン番号と製品タイプを返します。 |
 | [Editor\_Help](editor_help) | 指定するヘルプのページを表示します。 |
-| [Editor\_Info](editor_info) | 実行中の EmEditor または現在アクティブなドキュメントに関する情報を取得または設定を行います。 |
+| [Editor\_Info](editor_info) | 実行中の EmEditor または現在アクティブなドキュメントに関する情報の取得または設定を行います。 |
 | [Editor\_InsertA](editor_inserta) | カーソル位置にANSI文字列を挿入します |
-| [Editor\_InsertClip](editor_insertclip) | クリップボード履歴にある特定の位置にテキストを入力します。 |
+| [Editor\_InsertClip](editor_insertclip) | クリップボード履歴の指定した位置にテキストを挿入します。 |
 | [Editor\_InsertFileA](editor_insertfilea) | 指定するファイルの中身をカーソル位置に挿入します(ANSI) |
 | [Editor\_InsertFileW](editor_insertfilew) | 指定するファイルの中身をカーソル位置に挿入します(Unicode) |
 | [Editor\_InsertStringA](editor_insertstringa) | カーソル位置にANSI文字列を挿入または上書きします |
@@ -107,8 +107,8 @@
 | [Editor\_LogicalToSerial](editor_logicaltoserial) | 論理座標をシリアル位置に変換します |
 | [Editor\_LogicalToView](editor_logicaltoview) | 論理座標を表示座標に変換します |
 | [Editor\_ManageDuplicates](editor_manageduplicates) | 重複行を削除またはブックマークします。 |
-| [Editor\_MatchRegex](editor_matchregex) | 正規表現で指定する文字列が一致するかどうかを調べます。 |
-| [Editor\_Numbering](editor_numbering) | カーソル位置または垂直選択に番号を挿入します。 |
+| [Editor\_MatchRegex](editor_matchregex) | 文字列が指定した正規表現に一致するかどうかを調べます。 |
+| [Editor\_Numbering](editor_numbering) | カーソル位置または箱型選択に番号を挿入します。 |
 | [Editor\_OutputDir](editor_outputdir) | アウトプット バーにカレント ディレクトリを設定します。 |
 | [Editor\_OutputProcess](editor_outputprocess) | プログラムを実行し、その出力をアウトプット バーにリダイレクトします。 |
 | [Editor\_OutputString](editor_outputstring) | アウトプット バーに文字列を追加します。 |
@@ -125,9 +125,9 @@
 | [Editor\_RegSetValue](editor_regsetvalue) | EmEditor の設定に応じて、レジストリまたは INI ファイルに、値を設定します。 |
 | [Editor\_Release](editor_release) | プラグインの参照数を1つ減少させます |
 | [Editor\_ReplaceA](editor_replacea) | ANSI文字列を置換します |
-| [Editor\_ReplaceInFiles](editor_replaceinfiles) | 指定するパスの複数のファイルから文字列を置換します。 |
-| [Editor\_ReplaceInFilesA](editor_replaceinfilesa) | 指定するパスの複数のファイルから ANSI 文字列を置換します。 |
-| [Editor\_ReplaceInFilesW](editor_replaceinfilesw) | 指定するパスの複数のファイルから Unicode 文字列を置換します。 |
+| [Editor\_ReplaceInFiles](editor_replaceinfiles) | 指定するパスの複数のファイル内の文字列を置換します。 |
+| [Editor\_ReplaceInFilesA](editor_replaceinfilesa) | 指定するパスの複数のファイル内の ANSI 文字列を置換します。 |
+| [Editor\_ReplaceInFilesW](editor_replaceinfilesw) | 指定するパスの複数のファイル内の Unicode 文字列を置換します。 |
 | [Editor\_ReplaceW](editor_replacew) | Unicode文字列を置換します |
 | [Editor\_RotateClip](editor_rotateclip) | クリップボード履歴にある現在の位置を回転します。 |
 | [Editor\_RunMacro](editor_runmacro) | マクロを起動します。 |
@@ -135,14 +135,14 @@
 | [Editor\_SaveFileW](editor_savefilew) | 現在アクティブな文書を指定するファイルに保存します(Unicode) |
 | [Editor\_SaveTemp](editor_savetemp) | 一時テキストを保存します。 |
 | [Editor\_SerialToLogical](editor_serialtological) | シリアル位置を論理座標に変換します |
-| [Editor\_SetAnchorPos](editor_setanchorpos) | 選択範囲の開始位置を設定します |
+| [Editor\_SetAnchorPos](editor_setanchorpos) | 選択範囲の起点を設定します |
 | [Editor\_SetCaretPos](editor_setcaretpos) | カーソル位置を移動します |
 | [Editor\_SetCaretPosEx](editor_setcaretposex) | カーソル位置を移動し、選択範囲を伸縮することもできます。 |
-| [Editor\_SetCell](editor_setcell) | 指定するセルのテキストを指定します。 |
+| [Editor\_SetCell](editor_setcell) | 指定するセルに文字列を設定します。 |
 | [Editor\_SetClipPos](editor_setclippos) | クリップボード履歴にある現在の位置を設定します。 |
 | [Editor\_SetColumn](editor_setcolumn) | 指定する列に文字列を設定または挿入します。 |
-| [Editor\_SetConfigA](editor_setconfiga) | 選択されている構成の名前をANSI文字列で設定します。 |
-| [Editor\_SetConfigW](editor_setconfigw) | 選択されている構成の名前をUnicode文字列で設定します。 |
+| [Editor\_SetConfigA](editor_setconfiga) | ANSI文字列で指定する名前の構成に変更します。 |
+| [Editor\_SetConfigW](editor_setconfigw) | Unicode文字列で指定する名前の構成に変更します。 |
 | [Editor\_SetModified](editor_setmodified) | 文書が更新されているかどうかのフラグを設定します。 |
 | [Editor\_SetMultiSel](editor_setmultisel) | 複数選択が利用可能な場合、指定する選択の情報を設定します。 |
 | [Editor\_SetOutlineArray](editor_setoutlinearray) | 指定する複数行のアウトラインのレベルを設定します。 |
@@ -162,7 +162,7 @@
 | [Editor\_ToolbarClose](editor_toolbarclose) | カスタム ツール バーを閉じます。 |
 | [Editor\_ToolbarOpen](editor_toolbaropen) | カスタム ツール バーを開きます。 |
 | [Editor\_ToolbarShow](editor_toolbarshow) | カスタム ツール バーの表示/非表示を切り替えます。 |
-| [Editor\_Unpivot](editor_unpivot) | CSV データを平らにして行に変換します。 |
+| [Editor\_Unpivot](editor_unpivot) | CSV データを平坦化して、列を行に変換します。 |
 | [Editor\_UpdateToolbar](editor_updatetoolbar) | 指定するコマンドIDのツールバーの状態を更新します。 |
 | [Editor\_ViewToDev](editor_viewtodev) | 表示座標をデバイス座標 (クライアント座標) に変換します。 |
 | [Editor\_ViewToLogical](editor_viewtological) | 表示座標を論理座標に変換します。 |

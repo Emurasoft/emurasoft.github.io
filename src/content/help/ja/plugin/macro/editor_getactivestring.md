@@ -14,7 +14,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `pInfo`
 
-[ACTIVE\_STRING\_INFO](../structure/active_string_info) 構造体へポインターします。
+[ACTIVE\_STRING\_INFO](../structure/active_string_info) 構造体へのポインターを指定します。
 
 ## 戻り値
 

@@ -17,7 +17,7 @@ Pointer to the [MANAGE\_DUPLICATES\_INFO](../structure/manage_duplicates_info) s
 
 ## Return Value
 
-Returns the HRESULT value. A zero or positive value means success while a negative value means failure.
+Returns the HRESULT value. A zero or positive value means success while a negative value means failure. The return value is S\_FALSE if nothing was changed, for example because the document is filtered. In Fast View mode, the return value is E\_NOTIMPL if MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY is specified, or if lines are to be deleted and editing is not enabled.
 
 ## Version
 

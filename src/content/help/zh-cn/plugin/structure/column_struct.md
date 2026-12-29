@@ -37,7 +37,7 @@ typedef struct _COLUMN_STRUCT {
 
 `pBuf`
 
-与 Editor\_SetColumn 内联函数 (EE\_SET\_COLUMN 消息) 一起使用时，指定要设置或插入的字符串。字符串可以用在 `pszDelimiter` 中指定的分隔符分隔开。与 Editor\_GetColumn 内联函数 (EE\_GET\_COLUMN 消息) 一起使用时，此字段必须为 NULL。文本会在 `hGlobalData` 中返回。
+与 Editor\_SetColumn 内联函数 (EE\_SET\_COLUMN 消息) 一起使用时，指定要设置或插入的字符串。字符串可以用在 `pszDelimiter` 中指定的分隔符分隔开。不能指定 NULL。要清除单元格或插入空列，请指定空字符串。与 Editor\_GetColumn 内联函数 (EE\_GET\_COLUMN 消息) 一起使用时，此字段必须为 NULL。文本会在 `hGlobalData` 中返回。
 
 `cchBuf`
 
@@ -53,7 +53,7 @@ typedef struct _COLUMN_STRUCT {
 
 | 值 | 含义 |
 | --- | --- |
-| CELL\_AUTO\_QUOTE | 检查字符串是否包含分隔符，换行符或引号，并在必要时跳过这些字符并添加引号。 |
+| CELL\_AUTO\_QUOTE | 检查字符串是否包含分隔符，换行符或引号，并在必要时转义这些字符并添加引号。 |
 | CELL\_DONT\_QUOTE | 不做上述过程。 |
 | CELL\_ALWAYS\_QUOTE | 总是添加引号。 |
 
@@ -62,7 +62,7 @@ typedef struct _COLUMN_STRUCT {
 | 值 | 含义 |
 | --- | --- |
 | SET\_COLUMN\_INSERT | 在 `iColumn` 处插入新列，而不是设置现有的列。如果 `iColumn` 不是现有的列，则在末尾添加新列。 |
-| SET\_COLUMN\_IGNORE\_INCONSISTENT | 当 `pBuf` 中由 `pszDelimiter` 分隔的字符串多于行数时，忽略多余的字符串。如果未指定此标志，消息会以 E\_INCONSISTENT\_NUM\_OF\_CELLS 失败。 |
+| SET\_COLUMN\_IGNORE\_INCONSISTENT | 当 `pBuf` 中由 `pszDelimiter` 分隔的字符串多于行数时，忽略多余的字符串。如果未指定此标志，消息会以 E\_INCONSISTENT\_NUM\_OF\_CELLS 失败。支持 Version 23.0 或之后的版本。 |
 
 与 Editor\_GetColumn 内联函数 (EE\_GET\_COLUMN 消息) 一起使用时，指定下列值之一。
 

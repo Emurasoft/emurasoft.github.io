@@ -2,6 +2,8 @@
 
 현재 커서 위치에 ANSI 문자열을 삽입합니다. 기존 문자열을 덮어씁니다. 이 인라인 함수를 사용하거나 [EE\_INSERT\_STRINGA](../message/ee_insert_stringa) 메시지를 명시적으로 보낼 수 있습니다.
 
+커서 뒤의 문자를 문자열의 문자 수만큼, 줄의 끝까지만 덮어씁니다. 텍스트가 선택되어 있으면 먼저 선택 영역을 삭제한 다음 그 뒤의 문자를 덮어씁니다. 세로 선택과 다중 선택은 바꾸기만 합니다.
+
 ```cpp
 void Editor_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
 ```
@@ -18,7 +20,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `bKeepDestReturnType`
 
-대상의 줄 바꿈 유형(CR만, LF만 또는 CR과 LF 모두)을 유지하도록 지정합니다. 이 매개 변수를 생략하면 EmEditor는 szString 매개 변수에 지정된 줄 바꿈 유형을 유지합니다.
+대상의 개행 유형(CR만, LF만 또는 CR과 LF 모두)을 유지하도록 지정합니다. 이 매개 변수를 생략하면 EmEditor는 szString 매개 변수에 지정된 개행 유형을 유지합니다.
 
 ## 반환 값
 

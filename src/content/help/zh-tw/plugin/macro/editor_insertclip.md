@@ -23,13 +23,13 @@ UINT Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 `nFlags`
 
-指定要插入的文字的格式。
+指定要插入的文字的格式。如果 `iPos` 為 0，剪貼簿的內容也會被剪貼簿記錄的第一個項目取代。若要避免這種情況，請組合 CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP。
 
 | 值 | 含義 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 剪貼簿格式是標準文字。 |
 | SEL\_TYPE\_LINE | 剪貼簿格式是文字行。 |
-| SEL\_TYPE\_BOX | 剪貼簿格式是文字的垂直選區。 |
+| SEL\_TYPE\_BOX | 剪貼簿格式是文字的垂直選取範圍。 |
 | SEL\_TYPE\_CELL | 剪貼簿格式是 CSV 文件的儲存格。 |
 
 ## 返回值

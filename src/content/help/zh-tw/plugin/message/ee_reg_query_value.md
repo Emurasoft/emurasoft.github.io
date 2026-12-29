@@ -1,6 +1,6 @@
 # EE\_REG\_QUERY\_VALUE
 
-根據 EmEditor 的設定，從登錄或一個 INI 檔案中檢索資料的特定值。您能明確地傳送該訊息或用 [Editor\_RegQueryValue](../macro/editor_regqueryvalue) 內嵌函式。
+根據 EmEditor 的設定，從登錄或一個 INI 檔案中檢索指定值的資料。您能明確地傳送該訊息或用 [Editor\_RegQueryValue](../macro/editor_regqueryvalue) 內嵌函式。
 
 ```cpp
 EE_REG_QUERY_VALUE

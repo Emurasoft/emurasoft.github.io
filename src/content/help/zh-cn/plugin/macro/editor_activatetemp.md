@@ -14,7 +14,7 @@ UINT Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCa
 
 `nEditID`
 
-指定你想要激活的临时文本的 ID。
+指定你想要激活的临时文本的 ID。ID 不能为 0。如果为 0，EmEditor 会改用窗口中的第一个普通文档。
 
 `pptInitialCaret`
 
@@ -29,14 +29,20 @@ UINT Editor_ActivateTemp( HWND hwnd, UINT nEditID, const POINT_PTR* pptInitialCa
 下面的示例第一次运行时在新标签页中打开文本，下次运行时激活同一个标签页。
 
 ```cpp
-static UINT s_nTempID = 0;
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
-	s_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+	if( m_nTempID != 0 && Editor_ActivateTemp( hwndView, m_nTempID ) != 0 )  return;
+	m_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
 }
 ```
+
+将以下行添加到类中：
+
+```cpp
+UINT m_nTempID = 0;
+```
+
+ID 只属于一个窗口，因此它是类的成员，而不是静态变量。
 
 此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
 

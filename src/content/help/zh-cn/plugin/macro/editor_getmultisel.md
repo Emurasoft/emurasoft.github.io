@@ -1,6 +1,6 @@
 # Editor\_GetMultiSel
 
-当多个选区都可用时，检索一个指定选区的信息。你能直接用该内联函数或明确地发送 [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 消息。
+当存在多个选区时，检索一个指定选区的信息。你能直接用该内联函数或明确地发送 [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 消息。
 
 ```cpp
 UINT_PTR Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
@@ -14,7 +14,7 @@ UINT_PTR Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
 
 `iSel`
 
-要检索信息的选区的索引。如果数值是 -1，那么选区的数目会被返回。
+要检索信息的选区的索引（从零开始）。选区从文档顶部开始按顺序排列。如果数值是 -1，那么选区的数目会被返回。如果不存在多个选区，即使选择了文本，该数目也是 0。在这种情况下，请使用 [Editor\_GetSelStart](editor_getselstart) 和 [Editor\_GetSelEnd](editor_getselend)。
 
 `pSelInfo`
 
@@ -23,7 +23,7 @@ UINT_PTR Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
 
 ## 返回值
 
-如果 `iSel` 是 -1，返回值是选区的数目。否则，返回值是 TRUE 如果指定选区的信息被检索。返回值是 FALSE 如果选区不是多个选区或者函数发生错误。
+如果 `iSel` 是 -1，返回值是选区的数目。否则，如果检索到指定选区的信息，返回值是 TRUE。如果不是多重选择模式或者函数发生错误，返回值是 FALSE。
 
 ## 示例
 

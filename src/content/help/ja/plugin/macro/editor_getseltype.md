@@ -16,6 +16,8 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 次の値の組み合わせになります。SEL\_TYPE\_NONE、SEL\_TYPE\_CHAR、SEL\_TYPE\_LINE および SEL\_TYPE\_BOX が同時に返されることはありません。SEL\_TYPE\_KEYBOARD、SEL\_TYPE\_KEEP、および SEL\_TYPE\_MULTI は、他の値と組み合わされることがあります。これらの値を除いた種類を取得するには、`(nSelType & SEL_TYPE_MASK)` を使用します。
 
+セル選択モードでは、セルを編集していない間、選択されているセルは戻り値に反映されず、種類は何も選択されていない場合と同じになります。選択されているセルを取得するには、POS\_CELL\_LOGICAL を指定して [Editor\_GetSelStart](editor_getselstart) と [Editor\_GetSelEnd](editor_getselend) を使用してください。
+
 | 値 | 説明 |
 | --- | --- |
 | SEL\_TYPE\_NONE | 選択されていません |

@@ -17,7 +17,7 @@ typedef struct _PROCESS_INFO {
 
 `cbSize`
 
-一定是 sizeof( PROCESS\_INFO )。
+必須是 sizeof( PROCESS\_INFO )。
 
 `pszAppName`
 

@@ -3,6 +3,8 @@
 指定するファイルの中身をカーソル位置に挿入します。ファイル名は、Unicode文字列で指定します。このメッセージを直接送るか、または
 [Editor\_InsertFileW インライン関数](../macro/editor_insertfilew) を使うことができます。
 
+テキストが選択されている場合は、選択範囲がファイルの中身に置き換えられます。
+
 ```cpp
 EE_INSERT_FILEW
 wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
@@ -21,4 +23,4 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 ## 戻り値
 
-成功すると 0 以外を返します。失敗すると 0 を返します。
+ファイルが存在しない場合は 0 を返します。それ以外の場合は、EmEditor がファイルを読み取れなかった場合でも、通常は 0 以外を返します。

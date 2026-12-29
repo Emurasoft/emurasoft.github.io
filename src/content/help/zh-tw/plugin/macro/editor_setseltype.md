@@ -1,7 +1,6 @@
 # Editor\_SetSelType
 
-設定選區狀態的類型。您能直接用該內嵌函式或明確地傳送
-the [EE\_SET\_SEL\_TYPE message](../message/ee_set_sel_type).
+設定選取範圍狀態的類型。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_SEL\_TYPE 訊息](../message/ee_set_sel_type)。
 
 ```cpp
 void Editor_SetSelType( HWND hwnd, UINT nSelType );
@@ -24,7 +23,7 @@ void Editor_SetSelType( HWND hwnd, UINT nSelType );
 | SEL\_TYPE\_LINE | 行選取模式。 |
 | SEL\_TYPE\_BOX | 垂直選取模式。 |
 | SEL\_TYPE\_KEYBOARD | 指定鍵盤選取模式。這個值能與另一個值進行組合。 |
-| SEL\_TYPE\_KEEP | 方向鍵在不帶選取的情況下移動游標時保持選取，就像再次選擇「選取字元」或「選擇行」時一樣。這個值只有在啟用多重選取時才有效，如果同時指定了 SEL\_TYPE\_KEYBOARD，則會被忽略。 |
+| SEL\_TYPE\_KEEP | 方向鍵在不帶選取的情況下移動游標時保持選取，就像再次選擇「選取字元」或「選取行」時一樣。這個值只有在啟用多重選取時才有效，如果同時指定了 SEL\_TYPE\_KEYBOARD，則會被忽略。 |
 
 ## 返回值
 

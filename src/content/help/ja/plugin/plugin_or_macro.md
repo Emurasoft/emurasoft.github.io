@@ -6,6 +6,7 @@ EmEditor の機能は、マクロとプラグインで拡張できます。ほ�
 | --- | --- | --- |
 | 言語 | JavaScript、VBScript など | C++ |
 | 必要なもの | EmEditor のみ | Visual Studio |
+| EmEditor Free | マクロを記録して実行できます | プラグインは読み込まれません |
 | 変更とテスト | マクロを編集して実行する | DLL をビルドし、EmEditor を起動し直す |
 | 速度 | ほとんどの作業に十分 | 1 文字ずつ、または 1 行ずつ処理する場合は、マクロより高速 |
 | 独自のウィンドウ | メッセージ、[入力ボックス](../macro/tutorial/tutorial_input)、[メニュー](../macro/tutorial/tutorial_menu)のみ | Windows のすべてのコントロール、バー、ツール バー |

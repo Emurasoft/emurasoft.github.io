@@ -8,7 +8,7 @@
 | `UINT GetMenuTextID()` | 플러그 인 메뉴 항목 텍스트의 리소스 ID를 가져옵니다. 반환 값이 0이면 EmEditor는 [EP\_GET\_MENU\_TEXT](../plugin_message/ep_get_menu_text) 메시지를 보내 텍스트를 가져옵니다. |
 | `UINT GetStatusMessageID()` | 상태 표시줄 텍스트와 도구 모음 도구 설명 텍스트를 \\n으로 결합한 문자열의 리소스 ID를 가져옵니다. 반환 값이 0이면 EmEditor는 [EP\_GET\_STATUS\_MESSAGE](../plugin_message/ep_get_status_message) 메시지를 보내 텍스트를 가져옵니다. |
 | `UINT GetBitmapID()` | 도구 모음에 표시되는 플러그 인의 비트맵 리소스 ID를 가져옵니다. EmEditor는 먼저 [EP\_GET\_BITMAP](../plugin_message/ep_get_bitmap) 메시지를 보내고, 결과가 0이거나 플러그 인이 PlugInProc를 내보내지 않는 경우에만 이 함수를 호출합니다. |
-| `LRESULT PlugInProc( HWND hwnd, UINT nMsg, WPARAM wParam, LPARAM lParam )` | 설정을 가져오거나 지정하는 [플러그 인에 보내는 메시지](../plugin_message/index)를 받습니다. |
+| `LRESULT PlugInProc( HWND hwnd, UINT nMsg, WPARAM wParam, LPARAM lParam )` | 설정을 가져오거나 지정하는 [플러그 인 메시지](../plugin_message/index)를 받습니다. |
 
 각 함수는 `__stdcall` 호출 규약을 사용하여 `extern "C"`로 내보내야 합니다. 샘플 플러그 인은 DEF 파일에서 이 순서대로 함수를 내보냅니다. EmEditor는 이름으로 함수를 찾습니다.
 

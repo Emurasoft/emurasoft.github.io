@@ -1,6 +1,6 @@
 # EE\_SET\_COLUMN
 
-設定一欄文字。您能明確地傳送這條訊息或用 [Editor\_SetColumn](../macro/editor_setcolumn) 內嵌函式。
+在 CSV 模式中設定一欄文字。您能明確地傳送這條訊息或用 [Editor\_SetColumn](../macro/editor_setcolumn) 內嵌函式。
 
 ```cpp
 EE_SET_COLUMN

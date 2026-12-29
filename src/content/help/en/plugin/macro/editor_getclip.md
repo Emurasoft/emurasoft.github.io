@@ -19,11 +19,11 @@ Specifies the buffer that receives the text
 
 `cchBuf`
 
-Specifies the size of the buffer in characters including the terminating NULL character.
+Specifies the size of the buffer in characters including the terminating NULL character. If this is 0, only the required size is returned, and `pszBuf` can be NULL. If the buffer is too small for an entry of the Clipboard history, the text is not copied.
 
 `iPos`
 
-Specifies the position in the Clipboard history. If (UINT)-1 is specified, the actual clipboard contents are retrieved rather than getting from the Clipboard history.
+Specifies the position in the Clipboard history. If (UINT)-1 is specified, the actual clipboard contents are retrieved rather than getting from the Clipboard history. If the Clipboard history is empty, the return value is -1.
 
 `pnFlags`
 

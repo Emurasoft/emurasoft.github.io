@@ -1,7 +1,6 @@
 # Editor\_GetStatusW
 
-ステータス バーに表示されている文字列をUnicodeで取得します。このインライン関数を使うか、または
-[EE\_GET\_STATUSW](../message/ee_get_statusw) メッセージを直接送ることができます。
+ステータス バーに最後に表示されたメッセージを、Unicode 文字列で取得します。EmEditor がファイルを開いた後に表示するファイルのサイズと行数は取得されません。このインライン関数を使うか、または [EE\_GET\_STATUSW](../message/ee_get_statusw) メッセージを直接送ることができます。
 
 ```cpp
 UINT_PTR Editor_GetStatusW( HWND hwnd, LPCWSTR szStatus, UINT_PTR nBufSize );
@@ -13,18 +12,18 @@ UINT_PTR Editor_GetStatusW( HWND hwnd, LPCWSTR szStatus, UINT_PTR nBufSize );
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`szStatus`
-
-文字列を取得するバッファーを指定します。NULL を指定すると、文字列を取得するのに必要なバッファーの大きさを知ることができます。
-
 `nBufSize`
 
 文字列を取得するバッファーの大きさを、ヌル文字 ('\\0') を含めて文字単位で指定します。 `szStatus` が NULL の場合は 0
 を指定することができます。バッファーのサイズが足りないと、文字列を取得しません。
 
+`szStatus`
+
+文字列を取得するバッファーを指定します。NULL を指定すると、文字列を取得するのに必要なバッファーの大きさを知ることができます。
+
 ## 戻り値
 
-文字列を取得するのに必要なバッファーの大きさを、ヌル文字 ('\\0') を含めて文字単位で返されます。
+文字列を取得するのに必要なバッファーの大きさを、ヌル文字 ('\\0') を含めて文字単位で返します。ステータス バーが非表示の場合、戻り値は 0 になります。
 
 ## 例
 

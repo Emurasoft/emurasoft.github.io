@@ -1,6 +1,6 @@
 # Editor\_SetOutlineLevel
 
-지정한 논리 줄의 개요 수준을 설정합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_OUTLINE\_LEVEL](../message/ee_set_outline_level) 메시지를 명시적으로 보낼 수 있습니다.
+지정한 논리 줄의 윤곽 수준을 설정합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_OUTLINE\_LEVEL](../message/ee_set_outline_level) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 int Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );
@@ -18,20 +18,21 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `nLevel`
 
-개요 수준을 지정합니다. 첫 번째 수준은 0이고 최대 수준은 31입니다. 수준을 표시하려면 [`Editor_ShowOutline`](editor_showoutline)으로 윤곽 가이드를 표시하십시오.
+윤곽 수준을 지정합니다. 첫 번째 수준은 0이고 최대 수준은 31입니다. 수준을 표시하려면 수준을 설정한 후 [`Editor_ShowOutline`](editor_showoutline)을 호출하십시오.
 
 ## 반환 값
 
-반환 값은 지정한 논리 줄의 이전 개요 수준입니다. 오류가 발생하면 반환 값은 -1입니다. 문서가 디스크 기반 모드(EI\_IS\_LARGE\_DOC가 TRUE를 반환하는 경우) 또는 빠른 보기 모드로 열려 있는 경우에도 오류가 발생합니다.
+반환 값은 지정한 논리 줄의 이전 윤곽 수준입니다. 오류가 발생하면 반환 값은 -1입니다. 문서가 디스크 기반 모드(EI\_IS\_LARGE\_DOC가 TRUE를 반환하는 경우) 또는 빠른 보기 모드로 열려 있는 경우에도 오류가 발생합니다.
+
+EmEditor의 윤곽 모음 또는 윤곽 가이드가 열려 있으면 EmEditor가 직접 수준을 계산하여, 설정한 수준을 바꿉니다.
 
 ## 예시
 
-다음 예시는 텍스트의 개요를 만듭니다. `# `는 섹션을 시작하고, `## `는 하위 섹션을 시작합니다. 다음 줄의 수준이 더 높으면 줄을 축소할 수 있습니다.
+다음 예시는 텍스트의 윤곽을 만듭니다. `# `는 섹션을 시작하고, `## `는 하위 섹션을 시작합니다. 다음 줄의 수준이 더 높으면 줄을 축소할 수 있습니다.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
 
 	int nLevel = 0;   // 마지막 제목 아래에 있는 텍스트의 수준
 	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
@@ -54,7 +55,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 			Editor_SetOutlineLevel( hwndView, y, nLevel );
 		}
 	}
-	Editor_Redraw( hwndView, TRUE );
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );   // displays the new levels
 }
 ```
 

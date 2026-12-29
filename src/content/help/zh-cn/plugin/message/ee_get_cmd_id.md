@@ -17,4 +17,4 @@ lParam = (LPARAM) (HINSTANCE) hInstance
 
 ## 返回值
 
-返回命令 ID 来运行该插件。
+返回用于运行该插件的命令 ID。

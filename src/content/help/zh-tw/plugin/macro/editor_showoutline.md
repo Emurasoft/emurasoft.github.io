@@ -27,6 +27,8 @@ void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 如果文件以磁碟式模式開啟 (EI\_IS\_LARGE\_DOC 返回 TRUE) 或處於快速檢視模式，則不執行任何動作。
 
+此設定不會儲存。切換到其他文件時，EmEditor 會重新使用該文件的組態設定。若要保留大綱，請在 EVENT\_DOC\_SEL\_CHANGED 中呼叫此函式。
+
 ## 範例
 
 以下範例會顯示大綱導引，並在再次執行外掛程式時將其隱藏。

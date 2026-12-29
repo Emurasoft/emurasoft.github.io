@@ -17,6 +17,7 @@
 
 ## 插件没有出现在 EmEditor 中
 
+- EmEditor Free 不会加载插件。请确认正在使用 EmEditor Professional。
 - DLL 必须是 64 位 DLL。请检查平台是否为 **x64**。
 - 必须导出函数。请检查在你要生成的配置中，**模块定义文件** 是否为 `exports.def`。
 - 如果更改了 `OnEvents` 或导出文件，请检查所有[需要导出的函数](../exports/index)是否仍然存在。

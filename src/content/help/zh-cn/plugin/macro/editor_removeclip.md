@@ -19,7 +19,7 @@ UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 `nFlags`
 
-指定下列值之一。
+指定下列值之一。如果 `iPos` 为 0，剪贴板的内容也会被剪贴板记录的第一项替换。要避免这种情况，请组合 CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP。
 
 | 值 | 含义 |
 | --- | --- |

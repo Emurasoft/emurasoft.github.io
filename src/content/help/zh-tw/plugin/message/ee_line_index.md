@@ -1,6 +1,6 @@
 # EE\_LINE\_INDEX
 
-檢索在 EmEditor 中一個指定行的第一個字元的字元索引。一個字元索引是以零為初始值的文字起始處的字元的索引。您能明確地傳送該訊息或用 [Editor\_LineIndex](../macro/editor_lineindex) 內嵌函式。
+檢索在 EmEditor 中一個指定行的第一個字元的字元索引。字元索引是從文字的開頭算起的索引，從零開始。您能明確地傳送該訊息或用 [Editor\_LineIndex](../macro/editor_lineindex) 內嵌函式。
 
 ```cpp
 EE_LINE_INDEX
@@ -12,7 +12,7 @@ lParam = (LPARAM) (UINT_PTR) yLine;
 
 `bLogical`
 
-指定 TRUE，如果行號是按邏輯坐標。指定 FALSE，如果行號是按顯示坐標。
+如果行號是按邏輯座標標示，指定 TRUE。如果行號是按顯示座標標示，指定 FALSE。
 
 `yLine`
 

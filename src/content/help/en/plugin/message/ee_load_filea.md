@@ -18,11 +18,11 @@ Pointer to a [LOAD\_FILE\_INFO\_EX or LOAD\_FILE\_INFO\_EX\_V2](../structure/loa
 
 `szFileName`
 
-Specifies a full path file name in bytes. If the file does not exist, EmEditor creates an empty file with this name. If `plfi` is not NULL, EmEditor asks the user first, and EE\_LOAD\_FILEA fails if the user cancels. If you do not want this, check whether the file exists first.
+Specifies a full path file name in bytes. If the file does not exist, EmEditor creates an empty file with this name. If `pLoadFileInfo` is not NULL, EmEditor asks the user first, and EE\_LOAD\_FILEA fails if the user cancels. If you do not want this, check whether the file exists first.
 
 ## Return Values
 
 If the file is opened successfully, the return value is nonzero. If the file
 cannot be opened, the return value is zero.
 
-If `plfi` is NULL and the file is already open, EmEditor activates its document, but the return value is zero.
+If `pLoadFileInfo` is NULL and the file is already open, EmEditor activates its document, but the return value is zero.

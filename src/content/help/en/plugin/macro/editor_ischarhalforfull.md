@@ -26,7 +26,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `pStr`
 
-(3) The UTF-16 string to be queried.
+(3) The UTF-16 string to be queried. A tab counts as 1.
 
 `cchStr`
 

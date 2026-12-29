@@ -1,7 +1,6 @@
 # EE\_GET\_STATUSA
 
-ステータス バーに表示されている文字列をANSIで取得します。このメッセージを直接送るか、または
-[Editor\_GetStatusA インライン関数](../macro/editor_getstatusa) を使うことができます。
+ステータス バーに最後に表示されたメッセージを、ANSI 文字列で取得します。EmEditor がファイルを開いた後に表示するファイルのサイズと行数は取得されません。このメッセージを直接送るか、または [Editor\_GetStatusA インライン関数](../macro/editor_getstatusa) を使うことができます。
 
 ```cpp
 EE_GET_STATUSA

@@ -1,6 +1,6 @@
 # Editor\_LineIndex
 
-EmEditor에서 지정한 줄의 첫 문자의 문자 인덱스를 가져옵니다. 문자 인덱스는 편집 컨트롤의 시작부터 센 문자의 0부터 시작하는 인덱스입니다. 이 인라인 함수를 사용하거나 [EE\_LINE\_INDEX](../message/ee_line_index) 메시지를 명시적으로 보낼 수 있습니다.
+EmEditor에서 지정한 줄의 첫 문자의 문자 인덱스를 가져옵니다. 문자 인덱스는 텍스트의 시작부터 센 문자의 0부터 시작하는 인덱스입니다. 이 인라인 함수를 사용하거나 [EE\_LINE\_INDEX](../message/ee_line_index) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 UINT_PTR Editor_LineIndex( HWND hwnd, BOOL bLogical, UINT_PTR yLine );

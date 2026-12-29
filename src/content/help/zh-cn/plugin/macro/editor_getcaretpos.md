@@ -24,6 +24,8 @@ void Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 | POS\_CELL\_LOGICAL | CSV 单元格单位（逻辑） |
 | POS\_CELL\_VIEW | CSV 单元格单位（显示） |
 
+所有位置都从 0 开始。使用 POS\_CELL\_LOGICAL 和 POS\_CELL\_VIEW 时，`x` 是 CSV 的列，`y` 是行。
+
 `pptPos`
 
 指针指向一个会接收当前光标位置的 [POINT\_PTR 结构](../structure/point_ptr)。

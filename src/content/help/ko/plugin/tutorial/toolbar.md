@@ -92,7 +92,7 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 }
 ```
 
-도구 모음의 창에는 텍스트 상자나 목록과 같은 어떤 컨트롤이든 넣을 수 있습니다. [사용자 지정 바](custom_bar)와 달리 도구 모음을 닫아도 EmEditor는 창을 소멸시키지 않습니다. 플러그 인이 직접 소멸시켜야 합니다.
+도구 모음의 창에는 텍스트 상자나 목록과 같은 어떤 컨트롤이든 넣을 수 있습니다. [사용자 지정 모음](custom_bar)과 달리 도구 모음을 닫아도 EmEditor는 창을 소멸시키지 않습니다. 플러그 인이 직접 소멸시켜야 합니다.
 
 ## 참조
 

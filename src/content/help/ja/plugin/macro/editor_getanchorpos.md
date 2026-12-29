@@ -1,6 +1,6 @@
 # Editor\_GetAnchorPos
 
-選択範囲の開始位置を取得します。このインライン関数を使うか、または [EE\_GET\_ANCHOR\_POS メッセージ](../message/ee_get_anchor_pos) を直接送ることができます。
+選択範囲の起点を取得します。このインライン関数を使うか、または [EE\_GET\_ANCHOR\_POS メッセージ](../message/ee_get_anchor_pos) を直接送ることができます。
 
 ```cpp
 void Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
@@ -24,9 +24,11 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | POS\_CELL\_LOGICAL | CSV セル単位 (論理座標) |
 | POS\_CELL\_VIEW | CSV セル単位 (表示座標) |
 
+位置はすべて 0 から始まります。POS\_CELL\_LOGICAL と POS\_CELL\_VIEW の場合、`x` は CSV の列、`y` は行です。
+
 `pptPos`
 
-選択範囲の開始位置を格納するための [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
+選択範囲の起点を格納するための [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。何も選択されていない場合は、カーソル位置が返されます。
 
 ## 戻り値
 

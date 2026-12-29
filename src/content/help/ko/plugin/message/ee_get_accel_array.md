@@ -12,7 +12,7 @@ lParam = (ACCEL*) pAccel;
 
 `nBufSize`
 
-바로 가기 키 배열을 받을 버퍼의 크기를 ACCEL 단위로 지정합니다.
+바로 가기 키 배열을 받을 버퍼의 크기를 ACCEL 단위로 지정합니다. 필요한 크기보다 작으면 아무것도 복사되지 않습니다. 0이면 `pAccel`은 NULL일 수 있습니다.
 
 `pAccel`
 

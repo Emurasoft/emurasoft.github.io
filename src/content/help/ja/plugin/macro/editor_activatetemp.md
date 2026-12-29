@@ -14,7 +14,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `nEditID`
 
-アクティブ化したい一時テキストの ID を指定します。
+アクティブ化したい一時テキストの ID を指定します。ID に 0 を指定しないでください。0 を指定すると、EmEditor は、代わりにウィンドウの最初の通常の文書を使用します。
 
 `pptInitialCaret`
 
@@ -29,14 +29,20 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 次の例では、最初の実行時には文字列を新しいタブで開き、次からは同じタブをアクティブにします。
 
 ```cpp
-static UINT s_nTempID = 0;
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
-	s_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+	if( m_nTempID != 0 && Editor_ActivateTemp( hwndView, m_nTempID ) != 0 )  return;
+	m_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
 }
 ```
+
+クラスに次の行を追加します。
+
+```cpp
+UINT m_nTempID = 0;
+```
+
+ID はウィンドウごとに異なるため、静的変数ではなく、クラスのメンバーにします。
 
 このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
 

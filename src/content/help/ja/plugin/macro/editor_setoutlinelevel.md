@@ -19,11 +19,13 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `nLevel`
 
-アウトラインのレベルを指定します。最初のレベルは 0、最大のレベルは 31 です。レベルを表示するには、[`Editor_ShowOutline`](editor_showoutline) でアウトライン ガイドを表示してください。
+アウトラインのレベルを指定します。最初のレベルは 0、最大のレベルは 31 です。レベルを表示するには、レベルを設定した後に [`Editor_ShowOutline`](editor_showoutline) を呼び出してください。
 
 ## 戻り値
 
 指定する論理行の以前のアウトラインのレベルを返します。エラーが発生すると -1 を返します。ディスク モードで開かれた文書 (EI\_IS\_LARGE\_DOC が TRUE を返す文書) の場合、または高速ビュー モードの場合もエラーになります。
+
+EmEditor のアウトライン バーまたはアウトライン ガイドが開いている場合は、EmEditor が自動的にレベルを計算し、設定したレベルを置き換えます。
 
 ## 例
 
@@ -32,7 +34,6 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
 
 	int nLevel = 0;   // 直前の見出しの下にある文字列のレベル
 	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
@@ -55,7 +56,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 			Editor_SetOutlineLevel( hwndView, y, nLevel );
 		}
 	}
-	Editor_Redraw( hwndView, TRUE );
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );   // displays the new levels
 }
 ```
 

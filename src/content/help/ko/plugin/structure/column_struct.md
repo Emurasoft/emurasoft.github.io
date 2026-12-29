@@ -36,7 +36,7 @@ typedef struct _COLUMN_STRUCT {
 
 `pBuf`
 
-Editor\_SetColumn 인라인 함수(EE\_SET\_COLUMN 메시지)와 함께 사용할 때 설정하거나 삽입할 문자열을 지정합니다. 문자열은 `pszDelimiter`에 지정한 구분 기호로 구분할 수 있습니다. Editor\_GetColumn 인라인 함수(EE\_GET\_COLUMN 메시지)와 함께 사용할 때 이 필드는 NULL이어야 합니다. 텍스트는 `hGlobalData`로 반환됩니다.
+Editor\_SetColumn 인라인 함수(EE\_SET\_COLUMN 메시지)와 함께 사용할 때 설정하거나 삽입할 문자열을 지정합니다. 문자열은 `pszDelimiter`에 지정한 구분 기호로 구분할 수 있습니다. NULL은 지정할 수 없습니다. 셀을 비우거나 빈 열을 삽입하려면 빈 문자열을 지정하십시오. Editor\_GetColumn 인라인 함수(EE\_GET\_COLUMN 메시지)와 함께 사용할 때 이 필드는 NULL이어야 합니다. 텍스트는 `hGlobalData`로 반환됩니다.
 
 `cchBuf`
 
@@ -61,7 +61,7 @@ Editor\_SetColumn 인라인 함수(EE\_SET\_COLUMN 메시지)와 함께 사용�
 | 값 | 의미 |
 | --- | --- |
 | SET\_COLUMN\_INSERT | 기존 열을 설정하는 대신 `iColumn` 위치에 새 열을 삽입합니다. `iColumn`이 기존 열이 아니면 새 열은 끝에 추가됩니다. |
-| SET\_COLUMN\_IGNORE\_INCONSISTENT | `pBuf`에 `pszDelimiter`로 구분된 문자열이 줄 수보다 많으면 남는 문자열을 무시합니다. 이 플래그를 지정하지 않으면 메시지는 E\_INCONSISTENT\_NUM\_OF\_CELLS로 실패합니다. |
+| SET\_COLUMN\_IGNORE\_INCONSISTENT | `pBuf`에 `pszDelimiter`로 구분된 문자열이 줄 수보다 많으면 남는 문자열을 무시합니다. 이 플래그를 지정하지 않으면 메시지는 E\_INCONSISTENT\_NUM\_OF\_CELLS로 실패합니다. 버전 23.0 이상에서 지원됩니다. |
 
 Editor\_GetColumn 인라인 함수(EE\_GET\_COLUMN 메시지)와 함께 사용할 때는 다음 값 중 하나를 지정합니다.
 

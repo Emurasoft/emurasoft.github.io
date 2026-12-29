@@ -4,6 +4,8 @@
 [EE\_INSERT\_STRINGA](../message/ee_insert_stringa)
 訊息。
 
+會覆寫游標之後與字串相同數目的字元，最多到行尾為止。如果選取了文字，會先刪除選取範圍，然後覆寫其後的字元。垂直選取和多重選取只會被取代。
+
 ```cpp
 void Editor_OverwriteA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );
 ```

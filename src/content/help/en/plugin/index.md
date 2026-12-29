@@ -1,6 +1,6 @@
 # Plug-in Reference
 
-You can develop plug-ins that extend EmEditor functions by using the C++ programming language. {{win}}
+You can develop plug-ins that extend EmEditor functions by using the C++ programming language. Plug-ins need EmEditor Professional: EmEditor Free does not load them. {{win}}
 
 If you are new to plug-ins, start with [Plug-in Tutorials](tutorial/index). [Plug-in or Macro?](plugin_or_macro) helps you to decide which one you need.
 

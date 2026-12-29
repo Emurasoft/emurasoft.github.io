@@ -38,7 +38,7 @@ typedef struct _COLUMN_STRUCT {
 
 `pBuf`
 
-與 Editor\_SetColumn 內嵌函式 (EE\_SET\_COLUMN 訊息) 一起使用時，指定要設定或插入的字串。字串可以用在 `pszDelimiter` 中指定的分隔符分隔開。與 Editor\_GetColumn 內嵌函式 (EE\_GET\_COLUMN 訊息) 一起使用時，此欄位必須為 NULL。文字會在 `hGlobalData` 中返回。
+與 Editor\_SetColumn 內嵌函式 (EE\_SET\_COLUMN 訊息) 一起使用時，指定要設定或插入的字串。字串可以用在 `pszDelimiter` 中指定的分隔符分隔開。不能指定 NULL。若要清除儲存格或插入空欄，請指定空字串。與 Editor\_GetColumn 內嵌函式 (EE\_GET\_COLUMN 訊息) 一起使用時，此欄位必須為 NULL。文字會在 `hGlobalData` 中返回。
 
 `cchBuf`
 
@@ -54,7 +54,7 @@ typedef struct _COLUMN_STRUCT {
 
 | 值 | 含義 |
 | --- | --- |
-| CELL\_AUTO\_QUOTE | 檢查字串是否包含分隔符，換行符或引號，並在必要時跳過這些字元並新增引號。 |
+| CELL\_AUTO\_QUOTE | 檢查字串是否包含分隔符，換行符或引號，並在必要時逸出這些字元並新增引號。 |
 | CELL\_DONT\_QUOTE | 不做上述過程。 |
 | CELL\_ALWAYS\_QUOTE | 總是新增引號。 |
 
@@ -63,7 +63,7 @@ typedef struct _COLUMN_STRUCT {
 | 值 | 含義 |
 | --- | --- |
 | SET\_COLUMN\_INSERT | 在 `iColumn` 插入新的欄，而不是設定現有的欄。如果 `iColumn` 不是現有的欄，新的欄會被新增到末尾。 |
-| SET\_COLUMN\_IGNORE\_INCONSISTENT | 當 `pBuf` 中以 `pszDelimiter` 分隔的字串比行數多時，忽略多出的字串。如果沒有指定此旗標，訊息會以 E\_INCONSISTENT\_NUM\_OF\_CELLS 失敗。 |
+| SET\_COLUMN\_IGNORE\_INCONSISTENT | 當 `pBuf` 中以 `pszDelimiter` 分隔的字串比行數多時，忽略多出的字串。如果沒有指定此旗標，訊息會以 E\_INCONSISTENT\_NUM\_OF\_CELLS 失敗。支援 23.0 或之後的版本。 |
 
 與 Editor\_GetColumn 內嵌函式 (EE\_GET\_COLUMN 訊息) 一起使用時，指定下列值之一。
 
@@ -82,7 +82,7 @@ typedef struct _COLUMN_STRUCT {
 
 `hGlobalData`
 
-指定一個變數，與 Editor\_GetColumn 內嵌函式 (EE\_GET\_COLUMN 訊息) 一起使用時，接收新組態的全域記憶體物件的控制代碼。呼叫者必須用 GlobalFree 函式釋放這個記憶體物件。
+指定一個變數，與 Editor\_GetColumn 內嵌函式 (EE\_GET\_COLUMN 訊息) 一起使用時，接收新配置的全域記憶體物件的控制代碼。呼叫者必須用 GlobalFree 函式釋放這個記憶體物件。
 
 ## 版本
 

@@ -16,7 +16,7 @@ lParam = 0;
 
 ## 返回值
 
-返回值是與指定字串相符合的行數。如果指定字串是一個空字串，且 FLAG\_FIND\_BOOKMARKED\_ONLY、FLAG\_FIND\_UNBOOKMARKED\_ONLY、FLAG\_FIND\_MATCH\_NL 和 FLAG\_FIND\_WHOLE\_STRING 都沒有被指定，那麼返回值是 -1。如果指定的是 FLAG\_FIND\_CONTINUE，那返回值是 0。
+返回值是與篩選相符合的行數。如果沒有剩下任何篩選，例如指定字串是一個空字串，且 FLAG\_FIND\_BOOKMARKED\_ONLY、FLAG\_FIND\_UNBOOKMARKED\_ONLY、FLAG\_FIND\_MATCH\_NL 和 FLAG\_FIND\_WHOLE\_STRING 都沒有被指定，那麼返回值是 -1。如果發生錯誤，例如規則運算式的語法錯誤，返回值也是 -1。如果指定的是 FLAG\_FIND\_CONTINUE，那返回值是 0。
 
 ## 支援版本
 

@@ -16,7 +16,7 @@ UINT Editor_GetVersionEx( HWND hwnd, UINT* pnProductType );
 
 `pnProductType`
 
-指定一個指標至無符號整數值。這個訊息返回下列值之一。
+指定一個指標指向無符號整數值。這個訊息返回下列值之一。
 
 | 值 | 含義 |
 | --- | --- |

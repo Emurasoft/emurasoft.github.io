@@ -2,7 +2,7 @@
 
 本頁列出 EmEditor 每個版本在標頭檔 `plugin.h` 中新增的函式、結構和常數。如果您的外掛程式使用其中任何一項，就需要該版本或之後的版本。 {{win}}
 
-如需檢查 EmEditor 版本的方法，請參閱[與其他人共用外掛程式 (教學)](tutorial/share)。未列在本頁的項目，在版本 6.00 和之後的所有版本中都可以使用，或者會在其各自的頁面中說明從哪個版本開始可以使用。清單中的每個函式也都有名稱相似的[訊息](message/index)。此處不會列出新的命令：請參閱[命令 ID 清單](cmdid/list)和[歷史記錄](../history/index)。
+如需檢查 EmEditor 版本的方法，請參閱[與其他人共用外掛程式 (教學)](tutorial/share)。未列在本頁的項目，在版本 6.00 和之後的所有版本中都可以使用，或者會在其各自的頁面或表格列中說明從哪個版本開始可以使用。清單中的每個函式也都有名稱相似的[訊息](message/index)。此處不會列出新的命令：請參閱[命令 ID 清單](cmdid/list)和[歷史記錄](../history/index)。
 
 ## 版本 26.5
 
@@ -17,14 +17,28 @@
 
 - [EE\_INFO 命令](message/ee_info)：EI\_GET\_FAST\_VIEW
 
+## 版本 26.2
+
+- 函式：[Editor\_GetTextW](macro/editor_gettextw)（26.2.7）
+
 ## 版本 26.1
 
 - 函式：[Editor\_GetSelLength](macro/editor_getsellength)
+- 常數：SORT\_MOVE\_CURSOR
+
+## 版本 25.4
+
+- 常數：FLAG\_FIND\_TRUNCATE、TEMP\_INFO\_NO\_ID（25.4.3）
+
+## 版本 25.3
+
+- 常數：SORT\_SIMILARITY
 
 ## 版本 25.1
 
 - [EE\_INFO 命令](message/ee_info)：EI\_BRING\_CUSTOM\_BAR\_TOP、EI\_RESET\_BOOKMARK
 - [傳送到外掛程式的訊息](plugin_message/index)：EPGI\_USE\_CUSTOM\_BAR
+- 常數：REG\_QUERY\_DEFAULT（25.1.3）
 
 ## 版本 25.0
 
@@ -34,27 +48,42 @@
 ## 版本 24.4
 
 - [EE\_INFO 命令](message/ee_info)：EI\_GET\_MARKDOWN\_PREVIEW、EI\_SET\_MARKDOWN\_PREVIEW
+- 常數：FLAG\_FIND\_REGEX\_ONIGMO\_PERL
+
+## 版本 24.0
+
+- 常數：FLAG\_INDENT、FLAG\_UNINDENT、FREQ\_TYPE\_EMAIL、FREQ\_TYPE\_URI
+
+## 版本 23.1
+
+- 常數：INSERT\_STRING\_BSTR
 
 ## 版本 23.0
 
 - [EE\_INFO 命令](message/ee_info)：EI\_OPEN\_WEB、EI\_SET\_WEB
+- 常數：CSV\_PROMPT\_INVALID、CSV\_TRUNCATE\_UNFIT、SET\_COLUMN\_IGNORE\_INCONSISTENT
 
 ## 版本 22.5
 
-- 常數：SMART\_COLOR\_INDICATOR\_BOOKMARK\_HOVERED
+- 常數：FLAG\_DECODE\_MIME\_BASE64（22.5.1）、SMART\_COLOR\_INDICATOR\_BOOKMARK\_HOVERED
 
 ## 版本 22.3
 
 - 常數：SORT\_DIGIT\_GROUPING
 
+## 版本 22.2
+
+- 常數：COMPARE\_QUICK（22.2.1）、MACRO\_SYNC\_ONLY
+
 ## 版本 22.1
 
 - 函式：[Editor\_Convert](macro/editor_convert)、[Editor\_RearrangeColumns](macro/editor_rearrangecolumns)
 - 結構：[CONVERT\_INFO](structure/convert_info)、[REARRANGE\_COLUMNS\_INFO](structure/rearrange_columns_info)
+- 常數：MACRO\_LANG\_V8、SORT\_COLUMNS、SPLIT\_DONT\_DISCARD\_EXTRA、STATUS\_FLAG\_ERASE\_SHORTLY（22.1.3）、STATUS\_FLAG\_ERROR（22.1.3）、STATUS\_FLAG\_MESSAGE（22.1.3）、STATUS\_FLAG\_NONE（22.1.3）、STATUS\_FLAG\_WARNING（22.1.3）
 
 ## 版本 22.0
 
-- 常數：FLAG\_FIND\_FUZZY
+- 常數：CI\_GET\_CLIP\_TYPE、FLAG\_FIND\_FUZZY、JOIN\_FLAG\_FUZZY
 
 ## 版本 21.9
 
@@ -70,7 +99,7 @@
 
 ## 版本 21.7
 
-- 常數：COMPARE\_SPLIT\_VERT、LFI\_DONT\_ADD\_RECENT
+- 常數：COMPARE\_SPLIT\_VERT、FLAG\_FIND\_MULTI、LFI\_DONT\_ADD\_RECENT
 
 ## 版本 21.6
 
@@ -88,16 +117,24 @@
 - 函式：[Editor\_PivotTable](macro/editor_pivottable)、[Editor\_Unpivot](macro/editor_unpivot)
 - 結構：[PIVOT\_TABLE\_INFO](structure/pivot_table_info)、[UNPIVOT\_INFO](structure/unpivot_info)
 - [EE\_INFO 命令](message/ee_info)：EI\_GET\_SPLIT
-- 常數：FLAG\_CAPITALIZE\_L、FLAG\_MAKE\_LOWER\_L、FLAG\_MAKE\_UPPER\_L、FLAG\_TRIM\_LEFT、FLAG\_TRIM\_RIGHT
+- 常數：FLAG\_CAPITALIZE\_L、FLAG\_DECODE\_BASE64、FLAG\_DECODE\_BASE64\_UTF8、FLAG\_ENCODE\_BASE64、FLAG\_ENCODE\_BASE64\_UTF8、FLAG\_MAKE\_LOWER\_L、FLAG\_MAKE\_UPPER\_L、FLAG\_TRIM\_LEFT、FLAG\_TRIM\_RIGHT
+
+## 版本 21.3
+
+- 常數：FLAG\_DECODE\_HTML\_CHAR\_REF、FLAG\_DECODE\_PERCENT、FLAG\_DECODE\_PERCENT\_UTF8、FLAG\_DECODE\_UCN、FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF、FLAG\_ENCODE\_HTML\_CHAR\_REF、FLAG\_ENCODE\_PERCENT、FLAG\_ENCODE\_PERCENT\_UTF8、FLAG\_ENCODE\_UCN
 
 ## 版本 21.0
 
-- 常數：COLUMN\_DELETE、COLUMN\_SELECT、COLUMN\_SELECT\_NO\_HEADINGS
+- 常數：CI\_CLIP\_AVAILABLE、CI\_FLAG\_HTML、COLUMN\_DELETE、COLUMN\_SELECT、COLUMN\_SELECT\_NO\_HEADINGS
 
 ## 版本 20.9
 
 - [EE\_INFO 命令](message/ee_info)：EI\_GET\_SYNC
 - [傳送到外掛程式的訊息](plugin_message/index)：[EP\_SYNC\_NOW](plugin_message/ep_sync_now)
+
+## 版本 20.8
+
+- [EE\_INFO 命令](message/ee_info)：EI\_ENABLE\_WM\_CHAR
 
 ## 版本 20.7
 
@@ -112,10 +149,16 @@
 ## 版本 20.5
 
 - [EE\_INFO 命令](message/ee_info)：EI\_INIT\_LISTVIEW、EI\_IS\_VERY\_DARK、EI\_WM\_CTLCOLOR、EI\_WM\_INITDIALOG、EI\_WM\_THEMECHANGED
+- 常數：FLAG\_COL\_CONT
+
+## 版本 20.4
+
+- 常數：FLAG\_FIND\_FILE\_AND\_MATCHED、FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED
 
 ## 版本 20.2
 
 - 函式：[Editor\_SetMultiSel](macro/editor_setmultisel)
+- 常數：COLUMN\_SPLIT\_TO\_NONE
 
 ## 版本 20.1
 
@@ -127,7 +170,7 @@
 
 - 函式：[Editor\_BatchFindInFiles](macro/editor_batchfindinfiles)、[Editor\_BatchReplaceInFiles](macro/editor_batchreplaceinfiles)
 - 結構：[BATCH\_GREP\_INFO](structure/batch_grep_info)
-- 常數：JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH、JOIN\_FLAG\_MATCH\_SPLIT\_ONE、JOIN\_FLAG\_START\_WITH、JOIN\_FLAG\_SWAP
+- 常數：JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH、JOIN\_FLAG\_MATCH\_SPLIT\_ONE、JOIN\_FLAG\_START\_WITH、JOIN\_FLAG\_SWAP、SORT\_REMOVE\_EMPTY
 
 ## 版本 19.9
 
@@ -138,11 +181,16 @@
 
 - 函式：[Editor\_ConvertCsv](macro/editor_convertcsv)
 - 結構：[CONVERT\_CSV\_INFO](structure/convert_csv_info)
+- 常數：FLAG\_FIND\_OUTPUT\_ENCODING、FLAG\_NORM\_FORM\_C、FLAG\_NORM\_FORM\_D、FLAG\_NORM\_FORM\_KC、FLAG\_NORM\_FORM\_KD、SORT\_GROUP\_IDENTICAL
 
 ## 版本 19.7
 
 - 函式：[Editor\_EditColumn](macro/editor_editcolumn)
 - 結構：[EDIT\_COLUMN\_INFO](structure/edit_column_info)
+
+## 版本 19.5
+
+- 常數：FLAG\_FIND\_COUNT\_FREQUENCY
 
 ## 版本 19.1
 

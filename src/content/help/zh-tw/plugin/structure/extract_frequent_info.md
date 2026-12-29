@@ -28,10 +28,10 @@ typedef struct _EXTRACT_FREQUENT_INFO {
 | FREQ\_TYPE\_LINES | 建立一個常用行清單。 |
 | FREQ\_TYPE\_WORDS | 建立一個常用詞清單。單字是由非字母數字字元包圍的字串，可以透過在 **自訂** 對話方塊中的 [**編輯** 頁面](../../dlg/customize/edit/index) 上的 **將下列字元識別為字母數字** 文字方塊來自訂。 |
 | FREQ\_TYPE\_CELLS | 建立一個常用儲存格清單。 |
-| FREQ\_TYPE\_IPV4 | 建立一個常用 IPv4 地址清單。 |
-| FREQ\_TYPE\_IPV6 | 建立一個常用 IPv6 地址清單。 |
-| FREQ\_TYPE\_URI | 建立一個常用 URI 的清單。 |
-| FREQ\_TYPE\_EMAIL | 建立一個常用電子郵件地址清單。 |
+| FREQ\_TYPE\_IPV4 | 建立一個常用 IPv4 位址清單。 |
+| FREQ\_TYPE\_IPV6 | 建立一個常用 IPv6 位址清單。 |
+| FREQ\_TYPE\_URI | 建立一個常用 URI 的清單。支援 24.0 或之後的版本。 |
+| FREQ\_TYPE\_EMAIL | 建立一個常用電子郵件地址清單。支援 24.0 或之後的版本。 |
 
 `nNumOfLines`
 
@@ -49,11 +49,11 @@ typedef struct _EXTRACT_FREQUENT_INFO {
 | --- | --- |
 | FLAG\_FIND\_CASE | 大小寫需符合。 |
 | FLAG\_FIND\_OPEN\_DOC | 在同一個框架視窗中，搜尋所有開啟的文件。 |
-| FLAG\_FIND\_SEL\_ONLY | 僅在選區內搜尋。 |
+| FLAG\_FIND\_SEL\_ONLY | 僅在選取範圍內搜尋。如果與 FLAG\_FIND\_OPEN\_DOC 合用，則會忽略。 |
 
 `pszIgnore`
 
-指定在計算常用字串時要忽略的字串。多個字串必須用換行符 (\\n) 分隔。
+指定在計算常用字串時要忽略的字串。多個字串必須用換行符 (\\n) 分隔。此值可以是 NULL。
 
 ## 版本
 

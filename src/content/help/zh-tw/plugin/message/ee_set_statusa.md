@@ -2,6 +2,8 @@
 
 在狀態列上顯示一條 ANSI 訊息。您能明確地傳送該訊息或用 [Editor\_SetStatusA](../macro/editor_setstatusa) 內嵌函式。
 
+如果狀態列已隱藏，則不執行任何動作。
+
 ```cpp
 EE_SET_STATUSA
 wParam = 0;

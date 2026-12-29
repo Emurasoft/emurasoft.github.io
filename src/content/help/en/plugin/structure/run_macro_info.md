@@ -43,7 +43,7 @@ The following value can be combined.
 
 | Value | Meaning |
 | --- | --- |
-| MACRO\_SYNC\_ONLY | Executes the macro synchronously. |
+| MACRO\_SYNC\_ONLY | Executes the macro synchronously. Supported on Version 22.2 or later. |
 
 `nDefMacroLang`
 
@@ -52,21 +52,21 @@ Specifies one of the following values.
 | Value | Meaning |
 | --- | --- |
 | MACRO\_LANG\_JSCRIPT | The macro is JScript. |
-| MACRO\_LANG\_V8 | The macro is V8. |
+| MACRO\_LANG\_V8 | The macro is V8. Supported on Version 22.1 or later. |
 | MACRO\_LANG\_VBSCRIPT | The macro is VBScript. |
 | MACRO\_LANG\_UNKNOWN | The macro language is unknown. |
 
 `ptOrgPos`
 
-Specifies the original position of the macro.
+Specifies the zero-based position that the macro reads with the `x` and `y` properties of its `Interface` object. The macro gets one-based values. Specify { 0, 0 } if you do not need it.
 
 `ptCodePos`
 
-Specifies the code position of the macro.
+Specifies the zero-based position of the macro text in your document. EmEditor adds it to the position of an error. Specify { 0, 0 } if the text is not a part of a document.
 
 `ptErrorPos`
 
-Specifies the error position of the macro.
+Output. Receives the zero-based position of the error if the return value is S\_EDIT\_TEMP. Otherwise, it is not changed.
 
 `hstrResult`
 

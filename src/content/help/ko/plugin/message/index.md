@@ -9,8 +9,8 @@
 | [EE\_CONVERT](ee_convert) | 문자를 변환합니다. |
 | [EE\_CONVERT\_CSV](ee_convert_csv) | 현재 문서의 CSV 형식을 변환합니다. |
 | [EE\_CONVERT\_EX](ee_convert_ex) | 문자를 변환합니다. |
-| [EE\_CUSTOM\_BAR\_CLOSE](ee_custom_bar_close) | 사용자 지정 바를 닫습니다. |
-| [EE\_CUSTOM\_BAR\_OPEN](ee_custom_bar_open) | 사용자 지정 바를 엽니다. |
+| [EE\_CUSTOM\_BAR\_CLOSE](ee_custom_bar_close) | 사용자 지정 모음을 닫습니다. |
+| [EE\_CUSTOM\_BAR\_OPEN](ee_custom_bar_open) | 사용자 지정 모음을 엽니다. |
 | [EE\_DEV\_TO\_VIEW](ee_dev_to_view) | 지정한 위치의 장치(클라이언트) 좌표를 표시 좌표로 변환합니다. |
 | [EE\_DO\_IDLE](ee_do_idle) | 도구 모음, 창 제목, 탭 등을 새로 고칩니다. |
 | [EE\_EDIT\_COLUMN](ee_edit_column) | 현재 CSV 문서의 지정한 열을 이동, 복사, 삭제, 결합 또는 선택합니다. |
@@ -43,12 +43,12 @@
 | [EE\_GET\_DROPPED\_FILE](ee_get_dropped_file) | 가장 최근에 끌어 놓은 파일을 가져옵니다. |
 | [EE\_GET\_FILTER](ee_get_filter) | 현재 문서의 필터 문자열과 설정을 가져옵니다. |
 | [EE\_GET\_LINEA](ee_get_linea) | 지정한 줄의 ANSI 텍스트를 가져옵니다. |
-| [EE\_GET\_LINES](ee_get_lines) | EmEditor의 줄 수를 가져옵니다. |
+| [EE\_GET\_LINES](ee_get_lines) | 문서의 줄 수를 가져옵니다. |
 | [EE\_GET\_LINEW](ee_get_linew) | 지정한 줄의 유니코드 텍스트를 가져옵니다. |
 | [EE\_GET\_MARGIN](ee_get_margin) | 여백 크기를 가져옵니다. |
 | [EE\_GET\_MODIFIED](ee_get_modified) | 텍스트의 수정 상태를 가져옵니다. |
-| [EE\_GET\_MULTI\_SEL](ee_get_multi_sel) | 다중 선택을 사용할 수 있을 때 지정한 선택의 정보를 가져옵니다. |
-| [EE\_GET\_OUTLINE\_LEVEL](ee_get_outline_level) | 지정한 논리 줄의 개요 수준을 가져옵니다. |
+| [EE\_GET\_MULTI\_SEL](ee_get_multi_sel) | 선택 영역이 여러 개 있을 때 지정한 선택의 정보를 가져옵니다. |
+| [EE\_GET\_OUTLINE\_LEVEL](ee_get_outline_level) | 지정한 논리 줄의 윤곽 수준을 가져옵니다. |
 | [EE\_GET\_OUTPUT\_STRING](ee_get_output_string) | 출력 모음의 텍스트를 가져옵니다. |
 | [EE\_GET\_PAGE\_SIZE](ee_get_page_size) | 페이지 크기를 가져옵니다. |
 | [EE\_GET\_REDRAW](ee_get_redraw) | EmEditor의 변경 내용을 다시 그리도록 허용하는지 또는 다시 그리지 않도록 하는지를 나타내는 플래그를 가져옵니다. |
@@ -73,7 +73,7 @@
 | [EE\_INSERT\_FILEW](ee_insert_filew) | 지정한 파일 내용을 커서 위치에 삽입합니다(유니코드). |
 | [EE\_INSERT\_STRINGA](ee_insert_stringa) | 현재 커서 위치에 ANSI 문자열을 삽입합니다. |
 | [EE\_INSERT\_STRINGW](ee_insert_stringw) | 현재 커서 위치에 유니코드 문자열을 삽입합니다. |
-| [EE\_IS\_CHAR\_HALF\_OR\_FULL](ee_is_char_half_or_full) | 지정한 문자가 반자인지 전자인지 확인합니다. 지정한 문자열의 전체 너비를 계산할 수도 있습니다. |
+| [EE\_IS\_CHAR\_HALF\_OR\_FULL](ee_is_char_half_or_full) | 지정한 문자가 반각 문자인지 전각 문자인지 확인합니다. 지정한 문자열의 전체 너비를 계산할 수도 있습니다. |
 | [EE\_JOIN](ee_join) | 키 열을 지정하여 JOIN 연산과 비슷한 방법으로 두 CSV 문서를 결합하고 새 문서를 만듭니다. |
 | [EE\_KEYBOARD\_PROP](ee_keyboard_prop) | 지정한 명령 ID와 구성의 키보드 속성을 표시합니다. |
 | [EE\_LINE\_FROM\_CHAR](ee_line_from_char) | 지정한 문자 인덱스(일련 위치)가 포함된 줄의 인덱스를 가져옵니다. |
@@ -114,16 +114,16 @@
 | [EE\_SET\_CONFIGA](ee_set_configa) | ANSI 문자열로 지정한 구성으로 변경합니다. |
 | [EE\_SET\_CONFIGW](ee_set_configw) | 유니코드 문자열로 지정한 구성으로 변경합니다. |
 | [EE\_SET\_MODIFIED](ee_set_modified) | 텍스트의 수정 상태를 변경합니다. |
-| [EE\_SET\_MULTI\_SEL](ee_set_multi_sel) | 다중 선택을 사용할 수 있을 때 지정한 선택의 정보를 설정합니다. |
-| [EE\_SET\_OUTLINE\_ARRAY](ee_set_outline_array) | 지정한 여러 줄의 개요 수준을 설정합니다. |
-| [EE\_SET\_OUTLINE\_LEVEL](ee_set_outline_level) | 지정한 논리 줄의 개요 수준을 설정합니다. |
+| [EE\_SET\_MULTI\_SEL](ee_set_multi_sel) | 선택 영역이 여러 개 있을 때 지정한 선택의 정보를 설정합니다. |
+| [EE\_SET\_OUTLINE\_ARRAY](ee_set_outline_array) | 지정한 여러 줄의 윤곽 수준을 설정합니다. |
+| [EE\_SET\_OUTLINE\_LEVEL](ee_set_outline_level) | 지정한 논리 줄의 윤곽 수준을 설정합니다. |
 | [EE\_SET\_SCROLL\_POS](ee_set_scroll_pos) | 스크롤 막대의 위치를 지정합니다. |
 | [EE\_SET\_SEL\_LENGTH](ee_set_sel_length) | 선택 영역의 문자 길이를 변경합니다. |
 | [EE\_SET\_SEL\_TYPE](ee_set_sel_type) | 선택 상태의 유형을 설정합니다. |
 | [EE\_SET\_SEL\_VIEW](ee_set_sel_view) | 선택 영역의 시작 위치와 끝 위치를 변경합니다. |
 | [EE\_SET\_STATUSA](ee_set_statusa) | 상태 표시줄에 ANSI 메시지를 표시합니다. |
 | [EE\_SET\_STATUSW](ee_set_statusw) | 상태 표시줄에 유니코드 메시지를 표시합니다. |
-| [EE\_SHOW\_OUTLINE](ee_show_outline) | 개요를 표시하거나 숨깁니다. |
+| [EE\_SHOW\_OUTLINE](ee_show_outline) | 윤곽을 표시하거나 숨깁니다. |
 | [EE\_SHOW\_TIP](ee_show_tip) | 도구 설명을 표시하거나 숨깁니다. |
 | [EE\_SORT](ee_sort) | 문서를 정렬합니다. |
 | [EE\_SPLIT\_COLUMN](ee_split_column) | 현재 CSV 문서의 지정한 열을 분리합니다. |
@@ -131,13 +131,13 @@
 | [EE\_TOOLBAR\_OPEN](ee_toolbar_open) | 사용자 지정 도구 모음을 엽니다. |
 | [EE\_TOOLBAR\_SHOW](ee_toolbar_show) | 사용자 지정 도구 모음을 표시하거나 숨깁니다. |
 | [EE\_UNPIVOT](ee_unpivot) | CSV 데이터를 평면화하여 열을 행으로 변환합니다. |
-| [EE\_UPDATE\_TOOLBAR](ee_update_toolbar) | 도구 모음의 단추 상태를 업데이트합니다. |
+| [EE\_UPDATE\_TOOLBAR](ee_update_toolbar) | 도구 모음의 버튼 상태를 업데이트합니다. |
 | [EE\_VIEW\_TO\_DEV](ee_view_to_dev) | 지정한 위치의 표시 좌표를 장치(클라이언트) 좌표로 변환합니다. |
 | [EE\_VIEW\_TO\_LOGICAL](ee_view_to_logical) | 지정한 위치의 표시 좌표를 논리 좌표로 변환합니다. |
 
 이 상수는 헤더 파일(plugin.h)에 정의되어 있습니다.
 
-다음 Windows API 메시지도 지원됩니다. 일부는 완전히 지원되지 않을 수 있습니다. 메시지의 창 핸들 매개 변수로는 EmEditor의 프레임이 아닌 보기의 창 핸들을 지정하십시오. 이러한 메시지에 대한 자세한 내용은 Microsoft MSDN 라이브러리를 참조하십시오.
+다음 Windows API 메시지도 지원됩니다. 일부는 완전히 지원되지 않을 수 있습니다. 메시지의 창 핸들 매개 변수로는 EmEditor의 프레임이 아닌 보기의 창 핸들을 지정하십시오. 이러한 메시지에 대한 자세한 내용은 Microsoft Learn을 참조하십시오.
 
 | 메시지 | 설명 |
 | --- | --- |

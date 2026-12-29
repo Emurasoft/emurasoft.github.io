@@ -56,7 +56,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - [`Editor_Redraw`](../macro/editor_redraw) stops the drawing of the window. This makes the plug-in much faster.
 - `EI_COMBINE_HISTORY` combines the changes, so the user needs only one **Undo**. Always set it to FALSE at the end.
 
-If a document has many lines, one insertion for each line is slow. Then create the new text in a string and insert it once, or use a regular expression: this line does the same as the example above.
+If a document has many lines, one insertion for each line is slow. Then create the new text in a string and insert it once, or use a regular expression. This line does the same as the example above, but it does not change the empty line after the last newline:
 
 ```cpp
 Editor_FindReplace( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_REG_EXP | FLAG_FIND_NO_PROMPT, L"^", L"> ", NULL, NULL );

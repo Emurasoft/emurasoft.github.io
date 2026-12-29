@@ -17,7 +17,7 @@
 | 函数 | 调用的时机 |
 | --- | --- |
 | `void OnCommand( HWND hwndView )` | 用户运行插件时。 |
-| `void OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )` | 发生一个或多个[事件](../event/index)时。 |
+| `void OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )` | 发生一个或多个[事件](../event/index)时。EVENT\_CREATE 和 EVENT\_CLOSE 不会传递到这里。请使用 EVENT\_CREATE\_FRAME 和 EVENT\_CLOSE\_FRAME。 |
 | `BOOL QueryStatus( HWND hwndView, LPBOOL pbChecked )` | EmEditor 绘制菜单或工具栏时。 |
 | `BOOL QueryProperties( HWND hDlg )` | [EP\_QUERY\_PROPERTIES](../plugin_message/ep_query_properties)：如果有用于设置的对话框，请返回 TRUE。 |
 | `BOOL SetProperties( HWND hDlg )` | [EP\_SET\_PROPERTIES](../plugin_message/ep_set_properties)：请显示该对话框。 |

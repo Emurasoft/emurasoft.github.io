@@ -24,7 +24,7 @@ Specifies sizeof(GREP\_INFOA).
 
 `nCP`
 
-Specifies a code page by which a file is opened.
+Specifies a code page by which a file is opened. If this is 0, the encoding specified in the configuration for each file is used.
 
 | Value | Meaning |
 | --- | --- |
@@ -65,6 +65,11 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_OUTPUT | Displays the Find in Files results as a list in the Output Bar. Cannot combine with FLAG\_FIND\_OPEN\_DIRECT or FLAG\_FIND\_OPEN\_FILTER. |
 | FLAG\_REPLACE\_BACKUP | Saves the backups. Cannot be combined with FLAG\_REPLACE\_KEEP\_OPEN. |
 | FLAG\_REPLACE\_KEEP\_OPEN | Keeps the modified files open. Cannot be combined with FLAG\_REPLACE\_BACKUP. |
+| FLAG\_FIND\_IGNORE\_BINARY | Ignores binary files. |
+| FLAG\_FIND\_SHOW\_IGNORED | Shows ignored files in the results. |
+| FLAG\_FIND\_FILE\_AND\_MATCHED | File names and matched strings will be displayed. Supported on Version 20.4 or later. |
+| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | File names, line numbers and matched strings will be displayed. Supported on Version 20.4 or later. |
+| FLAG\_FIND\_TRUNCATE | File names, line numbers and matched lines will be displayed. Long lines will be truncated. Supported on Version 25.4 or later. |
 
 `pszFind`
 

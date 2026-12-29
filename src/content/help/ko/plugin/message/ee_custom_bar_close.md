@@ -1,6 +1,6 @@
 # EE\_CUSTOM\_BAR\_CLOSE
 
-사용자 지정 바를 닫습니다. 이 메시지를 명시적으로 보내거나 [Editor\_CustomBarClose](../macro/editor_custombarclose) 인라인 함수를 사용할 수 있습니다.
+사용자 지정 모음을 닫습니다. 이 메시지를 명시적으로 보내거나 [Editor\_CustomBarClose](../macro/editor_custombarclose) 인라인 함수를 사용할 수 있습니다.
 
 ```cpp
 EE_CUSTOM_BAR_CLOSE
@@ -12,7 +12,7 @@ lParam = 0;
 
 `nCustomBarID`
 
-닫을 사용자 지정 바를 지정합니다. 이 값은 EE\_CUSTOM\_BAR\_OPEN 메시지의 반환 값입니다.
+닫을 사용자 지정 모음을 지정합니다. 이 값은 EE\_CUSTOM\_BAR\_OPEN 메시지의 반환 값입니다.
 
 ## 반환 값
 

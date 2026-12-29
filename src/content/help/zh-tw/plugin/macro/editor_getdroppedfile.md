@@ -19,15 +19,15 @@ UINT Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
 
 `pszBuf`
 
-指定接收拖放檔案名稱的一個緩衝區。緩衝區大小必須至少是 MAX\_PATH 個字元。這個參數可以為空 (NULL)，如果 -1 在 nIndex 中被指定的話。
+指定接收拖放檔案名稱的一個緩衝區。緩衝區大小必須至少是 MAX\_PATH 個字元。如果 nIndex 指定為 -1，這個參數可以是 NULL。
 
 ## 返回值
 
-返回值為非零值如果拖放檔案存在在指定的索引中。如果在 nIndex 中指定 -1，返回值是拖放檔案的總數。
+如果指定的索引有對應的拖放檔案，返回值為非零值。如果在 nIndex 中指定 -1，返回值是拖放檔案的總數。
 
 ## 範例
 
-以下範例會插入拖放到視窗中的檔案的路徑。EmEditor 也會開啟這些檔案。若要避免這種情況，請讓 `UseDroppedFiles` 傳回 TRUE。請參閱[拖放的檔案 (教學)](../tutorial/dropped_files)。
+以下範例會插入拖放到視窗中的檔案的路徑。`UseDroppedFiles` 會傳回 TRUE，因此 EmEditor 不會開啟這些檔案。如果沒有此函式，EmEditor 會在事件發生之前開啟檔案，路徑就會插入到最後開啟的檔案中。請參閱[拖放的檔案 (教學)](../tutorial/dropped_files)。
 
 ```cpp
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
@@ -41,6 +41,11 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 			Editor_InsertW( hwndView, L"\r\n" );
 		}
 	}
+}
+
+BOOL CMyFrame::UseDroppedFiles( HWND /*hwndView*/ )
+{
+	return TRUE;
 }
 ```
 

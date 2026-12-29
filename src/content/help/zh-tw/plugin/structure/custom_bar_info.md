@@ -20,11 +20,11 @@ typedef struct _CUSTOM_BAR_INFO {
 
 `hwndCustomBar`
 
-\[out\] 當 EE\_CUSTOM\_BAR\_OPEN 訊息成功時，到自訂列視窗上的控制代碼會被儲存。如果同一個用戶端視窗的自訂列已經開啟，則不會儲存。
+\[out\] 當 EE\_CUSTOM\_BAR\_OPEN 訊息成功時，自訂列視窗的控制代碼會被儲存。如果同一個用戶端視窗的自訂列已經開啟，則不會儲存。
 
 `hwndClient`
 
-\[in\] 到用戶端視窗上的控制代碼。
+\[in\] 用戶端視窗的控制代碼。
 
 `pszTitle`
 

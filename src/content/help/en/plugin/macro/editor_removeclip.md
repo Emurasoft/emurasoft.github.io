@@ -19,7 +19,7 @@ Specifies the position in the Clipboard history.
 
 `nFlags`
 
-Specifies one of the following values.
+Specifies one of the following values. If `iPos` is 0, the contents of the Clipboard are also replaced by the first entry of the Clipboard history. To prevent this, combine CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP.
 
 | Value | Meaning |
 | --- | --- |

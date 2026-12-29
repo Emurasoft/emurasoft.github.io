@@ -14,7 +14,7 @@ Windows 版の EmEditor は、Version 25.2 以降、64 ビット版のみです�
 
 ## エラーと修正方法
 
-| コンパイラのメッセージ | 修正方法 |
+| コンパイラーのメッセージ | 修正方法 |
 | --- | --- |
 | C2664: `POINT *` から `POINT_PTR *` へ変換できません | 文書内の位置には、[`POINT_PTR`](../structure/point_ptr) を使用します。 |
 | C2664: `SIZE *` から `SIZE_PTR *` へ変換できません | [`SIZE_PTR`](../structure/size_ptr) を使用します。 |

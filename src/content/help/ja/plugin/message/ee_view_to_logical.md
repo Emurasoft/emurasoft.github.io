@@ -16,7 +16,7 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 `pptLogical`
 
-論理座標を指定した [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
+変換後の論理座標を受け取る [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 
 ## 戻り値
 

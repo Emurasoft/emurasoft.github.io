@@ -1,6 +1,6 @@
 # Editor\_FindRegex
 
-正規表現を指定した文字列から検索します。このインライン関数を使うか、または [EE\_FIND\_REGEX メッセージ](../message/ee_find_regex) を直接送ることができます。
+指定した文字列から、正規表現に一致する部分を検索します。このインライン関数を使うか、または [EE\_FIND\_REGEX メッセージ](../message/ee_find_regex) を直接送ることができます。
 
 ```cpp
 BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO_EX* pFindRegexInfo );

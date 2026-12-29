@@ -7,9 +7,9 @@ Emurasoft는 여러 플러그 인의 소스 코드를 GitHub에 공개하고 있
 | 샘플 | 플러그 인의 기능 | 배울 수 있는 것 |
 | --- | --- | --- |
 | [HelloWorld](https://github.com/Emurasoft/HelloWorld) | 텍스트를 삽입합니다. | 프레임워크를 사용하는 가장 작은 프로젝트 |
-| [OpenDocuments](https://github.com/Emurasoft/OpenDocuments) | 열려 있는 문서의 목록을 바에 표시합니다. | 목록 보기, 아이콘, 바로 가기 메뉴가 있는 사용자 지정 바 |
-| [Search](https://github.com/Emurasoft/Search) | 문서에서 일치하는 문자열을 모두 찾아 바에 목록으로 표시합니다. | 정규식으로 검색하고, 이벤트가 발생할 때 결과를 업데이트하는 방법 |
-| [WordCount](https://github.com/Emurasoft/WordCount) | 문자, 단어, 줄 및 정규식과 일치하는 문자열의 수를 셉니다. | 사용자 지정 바의 목록 보기와 설정용 대화 상자 |
+| [OpenDocuments](https://github.com/Emurasoft/OpenDocuments) | 열려 있는 문서의 목록을 모음에 표시합니다. | 목록 보기, 아이콘, 바로 가기 메뉴가 있는 사용자 지정 모음 |
+| [Search](https://github.com/Emurasoft/Search) | 문서에서 일치하는 문자열을 모두 찾아 모음에 목록으로 표시합니다. | 정규식으로 검색하고, 이벤트가 발생할 때 결과를 업데이트하는 방법 |
+| [WordCount](https://github.com/Emurasoft/WordCount) | 문자, 단어, 줄 및 정규식과 일치하는 문자열의 수를 셉니다. | 사용자 지정 모음의 목록 보기와 설정용 대화 상자 |
 | [CharacterCount](https://github.com/Emurasoft/CharacterCount) | 문자 수를 셉니다. | 설정 및 GoogleTest를 사용한 테스트 |
 | [HTMLBar](https://github.com/Emurasoft/HTMLBar) | HTML 태그를 삽입하는 도구 모음을 추가합니다. | 사용자 지정이 가능한 도구 모음 |
 

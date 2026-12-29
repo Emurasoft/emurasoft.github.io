@@ -1,6 +1,6 @@
 # Editor\_QueryStatus
 
-查询命令的状态，无论命令是否被启用，也不管命令是否处于被选中的状态。你能直接用该内联函数或明确地发送 [EE\_QUERY\_STATUS](../message/ee_query_status) 消息。
+查询命令的状态，即命令是否可用，以及命令是否处于选中状态。你能直接用该内联函数或明确地发送 [EE\_QUERY\_STATUS](../message/ee_query_status) 消息。
 
 ```cpp
 BOOL Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
@@ -19,7 +19,7 @@ BOOL Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
 
 `pbChecked`
 
-指针指向一个接收勾选状态的变量（TRUE 表示所选命令已被选中，FALSE 则表示所选命令没有被勾选）。
+指针指向一个接收勾选状态的变量（TRUE 表示所选命令已被选中，FALSE 则表示所选命令没有被勾选）。此参数不能为 NULL。如果为 NULL，返回值是零。
 
 ## 返回值
 

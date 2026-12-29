@@ -22,7 +22,7 @@ EmEditor holds will not be changed.
 
 `szFileName`
 
-Specifies a full path file name.
+Specifies a full path file name. If this parameter is NULL, the user is prompted for a file name with the **Save As** dialog box.
 
 ## Return Values
 

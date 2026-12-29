@@ -2,9 +2,9 @@
 
 플러그 인이 직접 그리는 창은 EmEditor의 색을 사용해야 하며, 고해상도 모니터에서도 충분히 커야 합니다. {{win}}
 
-## 알맞은 색의 바를 만들려면
+## 알맞은 색의 모음을 만들려면
 
-다음 예시는 줄 수를 표시하는 [사용자 지정 바](custom_bar)를 엽니다. 이 바는 다른 바와 같은 색을 사용하며, 텍스트의 크기는 항상 9포인트입니다.
+다음 예시는 줄 수를 표시하는 [사용자 지정 모음](custom_bar)을 엽니다. 이 모음은 다른 모음과 같은 색을 사용하며, 텍스트의 크기는 항상 9포인트입니다.
 
 ```cpp
 static LRESULT CALLBACK InfoProc( HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam )
@@ -134,7 +134,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 ## 참조
 
-- [사용자 지정 바 (튜토리얼)](custom_bar)
+- [사용자 지정 모음 (튜토리얼)](custom_bar)
 - [속성 대화 상자 (튜토리얼)](dialog)
 - [Editor\_Info](../macro/editor_info)
 - [Editor\_GetColor](../macro/editor_getcolor)

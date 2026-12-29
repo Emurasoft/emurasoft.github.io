@@ -45,6 +45,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+이 방법은 필터가 적용되어 있지 않고 문서에 머리글 줄이 없는 경우에만 사용하십시오. `Editor_GetTextW`는 CSV 문서의 머리글 줄과 필터로 숨겨진 줄도 반환하지만, `EEID_EDIT_SELECT_ALL`은 이러한 줄을 선택하지 않으므로 문서에 이러한 줄이 두 번 들어가게 됩니다.
+
 문자열을 다른 문자열로 바꾸기만 한다면 [`Editor_FindReplace`](../macro/editor_findreplace) 함수가 더 쉽고 빠릅니다. 전체 텍스트를 사용하는 방법은 검색으로 할 수 없는 변경에만 사용하십시오. 1GB 파일을 이렇게 복사하려면 2GB가 넘는 메모리가 필요하므로, 파일이 클 수 있으면 [줄](lines) 단위로 처리하십시오.
 
 ## 텍스트의 개행

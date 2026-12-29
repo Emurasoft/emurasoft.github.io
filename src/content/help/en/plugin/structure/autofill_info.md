@@ -22,19 +22,19 @@ Size of this data structure, in bytes. Set this member to sizeof( AUTOFILL\_INFO
 
 `ptSrcCellStart`
 
-Specifies the starting position of the source cells.
+Specifies the first cell of the source range. The `x` member is the zero-based index of the column, and the `y` member is the zero-based logical line number. The other three positions are specified in the same way.
 
 `ptSrcCellEnd`
 
-Specifies the ending position of the source cells.
+Specifies the last cell of the source range.
 
 `ptDestCellStart`
 
-Specifies the starting position of the destination cells.
+Specifies the first cell of the destination range. The destination range must have the same columns as the source range to fill vertically, or the same lines to fill horizontally. Otherwise, the message fails with E\_INVALIDARG.
 
 `ptDestCellEnd`
 
-Specifies the ending position of the destination cells.
+Specifies the last cell of the destination range.
 
 `dwFlags`
 

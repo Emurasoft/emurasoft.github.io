@@ -7,11 +7,12 @@ EE_GET_SEL_LENGTH
 wParam = (WPARAM) (size_t) nMaxLen;
 lParam = (LPARAM) 0;
 ```
+
 ## 參數
 
 `nMaxLen`
 
-指定最大長度。如果長度超過此值，則返回此值。如果此參數為 0，則不限制長度。
+指定最大長度。如果長度超過此值，則返回此值。如果此參數為 0，則不限制長度。在多重選取時，返回值可能會大於此值。在快速檢視模式中，如果選取超過 67,108,864 個字元，則會返回此值，因此如果此參數為 0，返回值為 0。
 
 ## 返回值
 
@@ -19,4 +20,4 @@ lParam = (LPARAM) 0;
 
 ## 版本
 
-支援 EmEditor Professional 26.1 或更新版本。
+支援 EmEditor Professional 26.1 或之後的版本。

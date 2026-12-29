@@ -16,7 +16,7 @@ Pointer to the [AUTOFILL\_INFO](../structure/autofill_info) structure.
 
 ## Return Values
 
-The return value can be a combination of the following values if the message succeeds. The return value of 0 means the message couldn't detect the pattern to complete the AutoFill or Flash Fill action. A negative value means the message failed. The document must be in CSV cell selection mode. Otherwise, the return value is E\_FAIL.
+The return value can be a combination of the following values if the message succeeds. The return value of 0 means the message couldn't detect the pattern to complete the AutoFill or Flash Fill action. A negative value means the message failed. The document must be in CSV cell selection mode. Otherwise, the return value is E\_FAIL. If `pInfo` is NULL or its `cbSize` member is not valid, the return value is E\_INVALIDARG. In Fast View mode, the return value is E\_NOTIMPL.
 
 | Value | Meaning |
 | --- | --- |

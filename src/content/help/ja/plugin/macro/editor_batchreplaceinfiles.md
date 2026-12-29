@@ -1,6 +1,6 @@
 # Editor\_BatchReplaceInFiles
 
-指定するパスの複数のファイルから複数の文字列を置換します。このインライン関数を使うか、または
+指定するパスの複数のファイルに含まれる複数の文字列を置換します。このインライン関数を使うか、または
 [EE\_REPLACE\_IN\_FILESW](../message/ee_replace_in_filesw) メッセージを直接送ることができます。
 
 ```cpp
@@ -21,7 +21,7 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 
 `pGrepInfo`
 
-[BATCH\_GREP\_INFO 構造体へのポインターを指定します。](../structure/batch_grep_info)
+[BATCH\_GREP\_INFO 構造体](../structure/batch_grep_info) へのポインターを指定します。
 
 ## 戻り値
 

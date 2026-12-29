@@ -1,6 +1,6 @@
 # CUSTOM\_BAR\_CLOSE\_INFO
 
-用於 [EVENT\_CUSTOM\_BAR\_CLOSED 事件](../event/index)。
+用於 EVENT\_CUSTOM\_BAR\_CLOSING 和 EVENT\_CUSTOM\_BAR\_CLOSED [事件](../event/index)。
 
 ```cpp
 typedef struct _CUSTOM_BAR_CLOSE_INFO {
@@ -29,7 +29,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 `dwFlags`
 
-\[out\] 自訂列被關閉的原因。
+\[in\] 自訂列被關閉的原因。
 
 | 值 | 含義 |
 | --- | --- |

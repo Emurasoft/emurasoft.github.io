@@ -158,6 +158,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - `hwnd` 可以是檢視或框架的視窗。如果是框架，函式會使用使用中的文件。
 - 這些函式會複製文字。如果文件非常大，請不要呼叫 `GetText`，而要逐行讀取。請參閱[大型檔案 (教學)](large_files)。
 - `GetText` 和 `GetSelText` 會依照文件中的原樣傳回換行字元。
+- `GetText` 也會傳回 CSV 文件的標題行和被篩選隱藏的行，但 `SelectAll` 不會選取這些行。如果文件有這樣的行，請不要以這種方式取代全部文字。
 
 ## 另請參閱
 

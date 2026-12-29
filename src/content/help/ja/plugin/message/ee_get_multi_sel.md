@@ -13,7 +13,7 @@ lParam = (LPARAM) (SEL_INFO*) pSelInfo;
 
 `iSel`
 
-情報を取得する選択のインデックスを指定します。-1 を指定すると、選択の個数を返します。
+情報を取得する選択の 0 を基底とするインデックスを指定します。選択は、文書の先頭から順に並んでいます。-1 を指定すると、選択の個数を返します。複数選択でない場合は、テキストが選択されていても個数は 0 になります。この場合は、[Editor\_GetSelStart](../macro/editor_getselstart) と [Editor\_GetSelEnd](../macro/editor_getselend) を使用してください。
 
 `pSelInfo`
 

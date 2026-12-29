@@ -40,7 +40,7 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 
 `cbSize`
 
-一定是 sizeof(LOAD\_FILE\_INFO\_EX)，或者要使用 `xCursor` 和 `yCursor` 字段时为 sizeof(LOAD\_FILE\_INFO\_EX\_V2)。
+必须是 sizeof(LOAD\_FILE\_INFO\_EX)，或者要使用 `xCursor` 和 `yCursor` 字段时为 sizeof(LOAD\_FILE\_INFO\_EX\_V2)。
 
 `nCP`
 
@@ -59,7 +59,7 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 | CODEPAGE\_EUC | 日文 EUC |
 | CODEPAGE\_AUTO\_SJIS\_JIS | 检测日文 Shift JIS 和 JIS。 |
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 检测日文 Shift JIS、JIS 和 EUC。 |
-| Others | 你能通过系统使用的所有代码页。 |
+| 其他 | 你能通过系统使用的所有代码页。 |
 
 `bDetectUnicode`
 
@@ -85,9 +85,9 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 | --- | --- |
 | LFI\_ALLOW\_ASYNC\_OPEN | 允许异步打开一个文件。 |
 | LFI\_ALLOW\_NEW\_WINDOW | 在新标签页或新窗口中打开该文件。如果没有此标志，该文件会取代活动文档；如果活动文档已修改，EmEditor 会询问用户是否保存。 |
-| LFI\_USE\_DISK\_MODE | 打开文件时使用启用硬盘模式。 |
-| LFI\_DONT\_USE\_DISK\_MODE | 打开文件时不使用启用硬盘模式。如果既没有指定 LFI\_USE\_DISK\_MODE 也没有指定 LFI\_DONT\_USE\_DISK\_MODE，EmEditor 会根据要打开的文件大小自动选择使用启用硬盘模式。 |
-| LFI\_DONT\_ADD\_RECENT | 不将文件路径添加到最近的文件列表中。 |
+| LFI\_USE\_DISK\_MODE | 打开文件时使用基于磁盘的模式。支持 Version 17.8 或之后的版本。在 Version 22.5 及更早版本的 `plugin.h` 中，名称为 LFI\_USE\_TEMP\_FILE。 |
+| LFI\_DONT\_USE\_DISK\_MODE | 打开文件时不使用基于磁盘的模式。如果既没有指定 LFI\_USE\_DISK\_MODE 也没有指定 LFI\_DONT\_USE\_DISK\_MODE，EmEditor 会根据要打开的文件大小自动选择使用基于磁盘的模式。支持 Version 17.8 或之后的版本。在 Version 22.5 及更早版本的 `plugin.h` 中，名称为 LFI\_DONT\_USE\_TEMP\_FILE。 |
+| LFI\_DONT\_ADD\_RECENT | 不将文件路径添加到最近的文件列表中。支持 Version 21.7 或之后的版本。 |
 
 `xCursor`
 

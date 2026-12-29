@@ -18,9 +18,9 @@ UINT_PTR Editor_GetLines( HWND hwnd, int nLogical );
 
 | 值 | 含義 |
 | --- | --- |
-| POS\_VIEW | 顯示坐標 |
-| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元組字元計為兩個) |
-| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元組字元計為一個) |
+| POS\_VIEW | 顯示座標 |
+| POS\_LOGICAL\_A | 邏輯座標 (把雙位元組字元計為兩個) |
+| POS\_LOGICAL\_W | 邏輯座標 (把雙位元組字元計為一個) |
 
 ## 返回值
 

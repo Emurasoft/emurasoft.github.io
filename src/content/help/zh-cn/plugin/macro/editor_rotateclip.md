@@ -1,7 +1,6 @@
 # Editor\_RotateClip
 
-在剪贴板记录上旋转当前位置。你能直接用该内联函数或明确地发送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
-消息。
+轮换剪贴板记录中的项。剪贴板的内容会被新的第一项替换。你能直接用该内联函数或明确地发送 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 消息。
 
 ```cpp
 UINT Editor_RotateClip( HWND hwnd, int iDirection );

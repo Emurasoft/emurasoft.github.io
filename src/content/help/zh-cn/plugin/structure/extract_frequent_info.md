@@ -30,8 +30,8 @@ typedef struct _EXTRACT_FREQUENT_INFO {
 | FREQ\_TYPE\_CELLS | 创建一个常用单元格列表。 |
 | FREQ\_TYPE\_IPV4 | 创建一个常用 IPv4 地址列表。 |
 | FREQ\_TYPE\_IPV6 | 创建一个常用 IPv6 地址列表。 |
-| FREQ\_TYPE\_URI | 创建一个常用 URI 的列表。 |
-| FREQ\_TYPE\_EMAIL | 创建一个常用电子邮件地址列表。 |
+| FREQ\_TYPE\_URI | 创建一个常用 URI 的列表。支持 Version 24.0 或之后的版本。 |
+| FREQ\_TYPE\_EMAIL | 创建一个常用电子邮件地址列表。支持 Version 24.0 或之后的版本。 |
 
 `nNumOfLines`
 
@@ -49,11 +49,11 @@ typedef struct _EXTRACT_FREQUENT_INFO {
 | --- | --- |
 | FLAG\_FIND\_CASE | 大小写需符合。 |
 | FLAG\_FIND\_OPEN\_DOC | 在同一个框架窗口中，搜索所有打开的文档。 |
-| FLAG\_FIND\_SEL\_ONLY | 仅在选区内搜索。 |
+| FLAG\_FIND\_SEL\_ONLY | 仅在选区内搜索。如果与 FLAG\_FIND\_OPEN\_DOC 组合，则会被忽略。 |
 
 `pszIgnore`
 
-指定在计算常用字符串时要忽略的字符串。多个字符串必须用换行符 (\\n) 分隔。
+指定在计算常用字符串时要忽略的字符串。多个字符串必须用换行符 (\\n) 分隔。此值可以为 NULL。
 
 ## 版本
 

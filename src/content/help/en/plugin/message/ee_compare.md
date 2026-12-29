@@ -27,8 +27,9 @@ The return value can be one of the following values. The return value is a negat
 | E\_NOT\_MDI | Tabs must be enabled. |
 | E\_ABORT | Aborted by a user. |
 | E\_INVALIDARG | The combination of flags is not valid. |
-| S\_OK | The comparison was reset (COMPARE\_RESET). |
+| S\_OK | The comparison was reset (COMPARE\_RESET), or the documents are shown without a comparison (COMPARE\_SYNC\_SCROLL\_ONLY or COMPARE\_SPLIT\_VIEW\_ONLY). |
 | S\_DIFF | Two documents are NOT identical. |
+| E\_DIFF | Two documents are NOT identical. This negative value is returned instead of S\_DIFF if COMPARE\_QUICK is specified and the numbers of lines are different. |
 | S\_MATCHED | Two documents are identical. |
 | S\_MATCHED\_IGNORED | Two documents are identical except for ignored places. |
 

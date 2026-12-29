@@ -20,7 +20,7 @@ typedef struct _UNICODE_NAME_INFO {
 
 `cchBuf`
 
-以字节为单位指定缓冲区大小，包括终止空字符。
+以字符为单位指定缓冲区大小，包括终止空字符。
 
 `pBuf`
 

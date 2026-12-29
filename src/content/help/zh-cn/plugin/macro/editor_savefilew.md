@@ -19,7 +19,7 @@ BOOL Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
 
 `szFileName`
 
-指定一个完整的路径文件名称。
+指定一个完整的路径文件名称。如果此参数为 NULL，则会显示 **另存为** 对话框，提示用户输入文件名。
 
 ## 返回值
 

@@ -13,15 +13,15 @@ lParam = (LPARAM)(LPCWSTR)pszConfigName;
 
 `nCmdID`
 
-给键盘属性上的初始选区指定命令 ID。
+指定在键盘属性中最初选中的命令的 ID。
 
 `pszConfigName`
 
-指定 EmEditor 显示键盘属性的配置。
+指定 EmEditor 显示键盘属性的配置。如果为 NULL，则显示所有配置的键盘设置。
 
 ## 返回值
 
-如果用户在键盘属性上选择 OK，返回值是 TRUE。如果用户选择 Cancel，返回值是 FALSE。
+如果用户在键盘属性上选择“确定”，返回值是 TRUE。如果用户选择“取消”，返回值是 FALSE。
 
 ## 支持版本
 

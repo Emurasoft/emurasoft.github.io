@@ -17,6 +17,7 @@
 
 ## 外掛程式沒有出現在 EmEditor 中
 
+- EmEditor Free 不會載入外掛程式。請確認您使用的是 EmEditor Professional。
 - DLL 必須是 64 位元的 DLL。請確認平台是 **x64**。
 - 函式必須匯出。請確認在您建置的組態中，**模組定義檔** 設為 `exports.def`。
 - 如果您變更了 `OnEvents` 或匯出用的檔案，請確認所有[要匯出的函式](../exports/index)都還在。

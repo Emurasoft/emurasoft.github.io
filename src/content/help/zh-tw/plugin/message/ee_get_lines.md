@@ -1,6 +1,6 @@
 # EE\_GET\_LINES
 
-檢索在 EmEditor 中的行數。您能明確地傳送該訊息或用 [Editor\_DocGetLines](../macro/editor_docgetlines) 內嵌函式或 [Editor\_GetLines](../macro/editor_getlines) 內嵌函式。
+檢索指定文件的行數。您能明確地傳送該訊息或用 [Editor\_DocGetLines](../macro/editor_docgetlines) 內嵌函式或 [Editor\_GetLines](../macro/editor_getlines) 內嵌函式。
 
 ```cpp
 EE_GET_LINES
@@ -16,13 +16,13 @@ lParam = hDoc;
 
 | 值 | 含義 |
 | --- | --- |
-| POS\_VIEW | 顯示坐標 |
-| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元組字元計為兩個) |
-| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元組字元計為一個) |
+| POS\_VIEW | 顯示座標 |
+| POS\_LOGICAL\_A | 邏輯座標 (把雙位元組字元計為兩個) |
+| POS\_LOGICAL\_W | 邏輯座標 (把雙位元組字元計為一個) |
 
 `iDoc`
 
-指定目標文件的索引。應當指定一個從 1 開始的索引在 wParam 參數的高字處。如果 wParam 參數的高字處指定了 0，那麼目前使用中的文件就會成為目標文件。
+指定目標文件的索引標籤的索引。如果該索引標籤在分割視窗中有兩個文件，則以使用中的文件為目標文件。應當在 wParam 的高位字組指定一個從 1 開始的索引。如果 wParam 的高位字組指定了 0，那麼目前使用中的文件就會成為目標文件。
 
 `hDoc`
 

@@ -30,6 +30,8 @@ Specifies an array of BYTE that specifies the outline levels. The first level is
 The return value is FALSE if there was no change. Otherwise, the return
 value is TRUE. Documents opened in disk-based mode (EI\_IS\_LARGE\_DOC returns TRUE) or in Fast View mode are not changed.
 
+If the Outline bar or the outline guide of EmEditor is open, EmEditor calculates the levels itself and replaces the levels that you set.
+
 ## Examples
 
 The following example sets the outline levels of the first four lines at once. The first line and the third line can be collapsed.
@@ -37,10 +39,9 @@ The following example sets the outline levels of the first four lines at once. T
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
 	BYTE aLevels[] = { 0, 1, 0, 1 };
 	Editor_SetOutlineArray( hwndView, 0, _countof( aLevels ), aLevels );
-	Editor_Redraw( hwndView, TRUE );
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );   // displays the new levels
 }
 ```
 

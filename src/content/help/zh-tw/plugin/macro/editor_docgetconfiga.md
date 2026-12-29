@@ -1,6 +1,6 @@
 # Editor\_DocGetConfigA
 
-用一個 ANSI 字串檢索選取的組態名稱。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_CONFIGA](../message/ee_get_configa) 訊息。
+為指定的文件檢索選取的組態名稱並把它作為一個 ANSI 字串。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_CONFIGA](../message/ee_get_configa) 訊息。
 
 ```cpp
 void Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
@@ -14,7 +14,7 @@ void Editor_DocGetConfigA( HWND hwnd, int iDoc, LPSTR szConfigName );
 
 `iDoc`
 
-指定目標文件的索引。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
+指定目標文件的索引標籤的索引，從零開始。如果該索引標籤在分割視窗中有兩個文件，則以使用中的文件為目標文件。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
 
 `szConfigName`
 

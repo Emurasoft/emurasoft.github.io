@@ -34,37 +34,37 @@ typedef struct _BATCH_GREP_INFO {
 
 | 值 | 含义 |
 | --- | --- |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 根据结果创建一个常用字符串表。必须与 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 合用。 |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 根据结果创建一个常用字符串表。必须与 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 合用。如果与 FLAG\_FIND\_OUTPUT、FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 组合，则会被忽略。 |
 | FLAG\_FIND\_IGNORE\_BINARY | 忽略二进制文件。 |
 | FLAG\_FIND\_IGNORE\_FILES | 忽略由 `pszFilesToIgnore` 指定的文件或文件夹。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路径的子文件夹中搜索。 |
 | FLAG\_FIND\_REGEX\_BOOST | 使用 Boost.Regex 作为正则表达式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 使用 Onigmo 作为正则表达式引擎，Ruby 语法。 |
-| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作为正则表达式引擎，Perl 语法。 |
+| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作为正则表达式引擎，Perl 语法。支持 Version 24.4 或之后的版本。 |
 | FLAG\_FIND\_OPEN\_DIRECT | 直接打开包含指定字符串的文档。不能与 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 合用。 |
 | FLAG\_FIND\_OPEN\_FILTER | 直接打开包含指定字符串的文档，并将指定字符串设为筛选。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 合用。 |
 | FLAG\_FIND\_OUTPUT | 在输出栏中以列表形式显示“在文件中查找”结果。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 合用。 |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 将编码名称附加到文件名。 |
-| FLAG\_FIND\_MULTI | 执行 **多项在文件中查找/替换**。如果未指定，则执行 **批处理在文件中查找/替换**。替换时，此标志必须与 FLAG\_REPLACE\_KEEP\_OPEN 合用，并且必须启用窗口标签页。 |
+| FLAG\_FIND\_MULTI | 执行 **多项在文件中查找/替换**。如果未指定，则执行 **批处理在文件中查找/替换**。替换时，此标志必须与 FLAG\_REPLACE\_KEEP\_OPEN 合用，并且必须启用窗口标签页。支持 Version 21.7 或之后的版本。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 区别处理 CR 和 LF。 |
 | FLAG\_FIND\_SHOW\_IGNORED | 在结果中显示被忽略的文件。 |
 | FLAG\_REPLACE\_BACKUP | 保存备份。不能与 FLAG\_REPLACE\_KEEP\_OPEN 合用。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | 保持修改的文件为打开状态。不能与 FLAG\_REPLACE\_BACKUP 合用。 |
 
-此外，您可以指定以下值之一。
+此外，你可以指定以下值之一。
 
 | 值 | 含义 |
 | --- | --- |
-| FLAG\_FIND\_FILE\_AND\_MATCHED | 搜索结果将显示文件名和匹配的字符串。 |
-| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 搜索结果将显示文件名，行号和匹配的字符串。 |
+| FLAG\_FIND\_FILE\_AND\_MATCHED | 搜索结果将显示文件名和匹配的字符串。支持 Version 20.4 或之后的版本。 |
+| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 搜索结果将显示文件名，行号和匹配的字符串。支持 Version 20.4 或之后的版本。 |
 | FLAG\_FIND\_FILENAMES\_ONLY | 搜索结果仅显示文件名，而包含搜索字符串的整行将不显示为结果。 |
 | FLAG\_FIND\_LINE\_ONLY | 搜索结果仅显示包含搜索字符串的整行。 |
 | FLAG\_FIND\_MATCHED\_ONLY | 搜索结果仅显示匹配的字符串。 |
-| FLAG\_FIND\_TRUNCATE | 搜索结果将显示文件名、行号和匹配的行。过长的行将被截断。 |
+| FLAG\_FIND\_TRUNCATE | 搜索结果将显示文件名、行号和匹配的行。过长的行将被截断。支持 Version 25.4 或之后的版本。 |
 
 `nTotalCount`
 
-返回时，此字段将接收所有搜索的文件中匹配字符串出现的总数。如果不用于替换文件，则返回值为所有搜索的文件中包含匹配字符串的行总数。
+返回时，此字段将接收所有搜索的文件中匹配字符串出现的总数。如果不用于在文件中替换，则返回值为所有搜索的文件中包含匹配字符串的行总数。如果发生错误，不会更改此字段。
 
 `pszPath`
 
@@ -72,8 +72,7 @@ typedef struct _BATCH_GREP_INFO {
 
 `pszBackupPath`
 
-当在文件中替换时，指定备份文件夹，如果 `nBatchFlags`
-包括 FLAG\_REPLACE\_BACKUP。
+当在文件中替换时，如果 `nBatchFlags` 包括 FLAG\_REPLACE\_BACKUP，则指定备份文件夹。
 
 `pszFilesToIgnore`
 
@@ -81,7 +80,7 @@ typedef struct _BATCH_GREP_INFO {
 
 `nCP`
 
-指定用于打开文件的代码页。
+指定用于打开文件的代码页。如果为 0，则使用每个文件的配置中指定的编码。
 
 | 值 | 含义 |
 | --- | --- |
@@ -95,7 +94,7 @@ typedef struct _BATCH_GREP_INFO {
 | CODEPAGE\_EUC | 日文 EUC |
 | CODEPAGE\_AUTO\_SJIS\_JIS | 检测日文 Shift JIS 和 JIS。 |
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 检测日文 Shift JIS、JIS 和 EUC。 |
-| Others | 你能通过系统使用的所有代码页。 |
+| 其他 | 你能通过系统使用的所有代码页。 |
 | CODEPAGE\_DETECT\_UNICODE | 检测 Unicode。能与另一个值进行组合。 |
 | CODEPAGE\_DETECT\_UTF8 | 检测 UTF-8。能与另一个值进行组合。 |
 | CODEPAGE\_DETECT\_CHARSET | 检测 HTML/XML Charset。能与另一个值进行组合。 |
@@ -113,6 +112,8 @@ typedef struct _BATCH_GREP_INFO {
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | 检测到数字/IP 地址范围的格式不正确。 |
 | E\_REGEX\_UNKNOWN | 正则表达式引擎中发生未知错误。 |
+| E\_ABORT | 用户中止了搜索。 |
+| E\_INVALIDARG | 无法使用备份文件夹。 |
 
 ## 版本
 

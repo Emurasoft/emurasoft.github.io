@@ -4,6 +4,8 @@ Inserts the specified file contents at the cursor. The file name is specified
 as a Unicode string. You can use this inline function or explicitly send the
 [EE\_INSERT\_FILEW message](../message/ee_insert_filew).
 
+If text is selected, the contents of the file replace the selection.
+
 ```cpp
 BOOL Editor_InsertFileW( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCWSTR
 szFileName );
@@ -27,8 +29,7 @@ will fail.
 
 ## Return Values
 
-If the command is successful, the return value is nonzero. If the command
-is not successful, the return value is zero.
+If the file does not exist, the return value is zero. Otherwise, the return value is usually nonzero, even if EmEditor could not read the file.
 
 ## Examples
 

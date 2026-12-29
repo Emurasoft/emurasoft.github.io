@@ -16,7 +16,7 @@ lParam = (LPARAM) (ATTR_INFO*) pAI;
 
 ## 返回值
 
-返回值是 TRUE 如果成功，或 FALSE 如果不成功。
+如果成功，返回值是 TRUE；如果不成功，返回值是 FALSE。
 
 ## 支持版本
 

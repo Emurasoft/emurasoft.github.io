@@ -31,7 +31,7 @@
 - 即使没有选择任何内容，也可能发生 EVENT\_SEL\_CHANGED。使用选区之前，请先读取它。
 - 按 Backspace 键、Delete 键或粘贴文本时，不会发生 EVENT\_CHAR。要检测所有更改，请使用 EVENT\_CHANGE。
 - 全部替换、排序以及其他一次更改许多行的命令不会引发 EVENT\_HISTORY。
-- 关闭 EmEditor 时不会发生 EVENT\_CLOSE，框架也不会将此事件传递给您的类。请在发生 EVENT\_CLOSE\_FRAME 时保存数据。
+- 关闭 EmEditor 时不会发生 EVENT\_CLOSE，框架也不会将此事件传递给你的类。请在发生 EVENT\_CLOSE\_FRAME 时保存数据。
 
 ## 自己查看事件
 

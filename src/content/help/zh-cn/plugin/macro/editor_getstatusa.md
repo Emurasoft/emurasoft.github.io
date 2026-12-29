@@ -1,6 +1,6 @@
 # Editor\_GetStatusA
 
-检索显示在状态栏上的 ANSI 文本。你能直接用该内联函数或明确地发送 [EE\_GET\_STATUSA 消息](../message/ee_get_statusa)。
+以 ANSI 字符串的形式检索上次显示在状态栏上的消息。不会检索 EmEditor 在打开文件后显示的文件大小和行数。你能直接用该内联函数或明确地发送 [EE\_GET\_STATUSA 消息](../message/ee_get_statusa)。
 
 ```cpp
 UINT_PTR Editor_GetStatusA( HWND hwnd, LPCSTR szStatus, UINT_PTR nBufSize );

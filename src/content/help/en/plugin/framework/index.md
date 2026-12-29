@@ -17,7 +17,7 @@ Write `_ETL_IMPLEMENT` in one `.cpp` file. It creates the functions that create 
 | Function | When it is called |
 | --- | --- |
 | `void OnCommand( HWND hwndView )` | The user runs the plug-in. |
-| `void OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )` | One or more [events](../event/index) happened. |
+| `void OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )` | One or more [events](../event/index) happened. EVENT\_CREATE and EVENT\_CLOSE do not come here. Use EVENT\_CREATE\_FRAME and EVENT\_CLOSE\_FRAME. |
 | `BOOL QueryStatus( HWND hwndView, LPBOOL pbChecked )` | EmEditor draws the menu or the toolbar. |
 | `BOOL QueryProperties( HWND hDlg )` | [EP\_QUERY\_PROPERTIES](../plugin_message/ep_query_properties): return TRUE if there is a dialog box for the settings. |
 | `BOOL SetProperties( HWND hDlg )` | [EP\_SET\_PROPERTIES](../plugin_message/ep_set_properties): show the dialog box. |

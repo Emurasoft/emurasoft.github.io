@@ -1,6 +1,6 @@
 # Editor\_SetSelLength
 
-變更選區的字元長度。您能直接用該內嵌函式或明確地傳送
+變更選取範圍的字元長度。您能直接用該內嵌函式或明確地傳送
 [EE\_SET\_SEL\_LENGTH](../message/ee_set_sel_length)
 訊息。
 
@@ -16,7 +16,7 @@ void Editor_SetSelLength( HWND hwnd, UINT_PTR nLen );
 
 `nLen`
 
-指定所選內容的字元長度。
+以字元為單位指定選取範圍的長度。CR+LF 計為兩個字元。新的選取範圍從目前選取範圍的開頭開始；如果沒有選取任何內容，則從游標位置開始。如果此參數為 0，會取消選取，游標會移動到選取範圍的開頭。
 
 ## 返回值
 

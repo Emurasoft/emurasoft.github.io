@@ -45,6 +45,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+只有在沒有作用中的篩選，且文件沒有標題行時，才能使用這種方式。`Editor_GetTextW` 也會傳回 CSV 文件的標題行和被篩選隱藏的行，但 `EEID_EDIT_SELECT_ALL` 不會選取這些行，因此它們會在文件中出現兩次。
+
 若只要將一個字串取代為另一個字串，使用 [`Editor_FindReplace`](../macro/editor_findreplace) 函式更簡單，也更快速。只有在搜尋無法完成變更時，才需要讀取全部文字。對於 1 GB 的檔案，這樣的複本需要超過 2 GB 的記憶體，因此如果檔案可能很大，請以[行](lines)為單位處理。
 
 ## 文字中的換行字元

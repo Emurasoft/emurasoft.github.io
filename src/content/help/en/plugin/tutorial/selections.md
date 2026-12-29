@@ -10,7 +10,7 @@ The user can select one part of the text, several parts, or a box. This page sho
 | --- | --- | --- |
 | Characters or lines | `SEL_TYPE_CHAR`, `SEL_TYPE_LINE` | The selected text |
 | Box | `SEL_TYPE_BOX` | One line for each line of the box |
-| Several selections | `SEL_TYPE_MULTI` | The text of each selection, with a newline behind each one |
+| Several selections | `SEL_TYPE_MULTI` | The text of each selection, with a newline behind each one if the **Always insert newlines when copying multiple selections** check box is selected (default) |
 
 Compare the first three types with `( nType & SEL_TYPE_MASK )`. `SEL_TYPE_MULTI` is a flag, so test it with `&`.
 

@@ -20,7 +20,7 @@ typedef struct _UNICODE_NAME_INFO {
 
 `cchBuf`
 
-終端 NULL 文字を含めた文字のバッファーのサイズを指定します。
+バッファーのサイズを、終端 NULL 文字を含めて文字単位で指定します。
 
 `pBuf`
 

@@ -341,10 +341,10 @@
 
 | 编号 | 常数 | 命令 |
 | ---: | --- | --- |
-| 3854 | `EEID_DECODE_PERCENT` | [将百分比编码字符转换为 Unicode (当前编码)命令](../../cmd/convert/decode_percent) |
-| 3855 | `EEID_ENCODE_PERCENT` | [将 Unicode 转换为百分比编码 (当前编码)命令](../../cmd/convert/encode_percent) |
+| 3854 | `EEID_DECODE_PERCENT` | [将百分号编码字符转换为 Unicode (当前编码)命令](../../cmd/convert/decode_percent) |
+| 3855 | `EEID_ENCODE_PERCENT` | [将 Unicode 转换为百分号编码 (当前编码)命令](../../cmd/convert/encode_percent) |
 | 3856 | `EEID_DECODE_PERCENT_UTF8` | [将百分号编码字符转换为 Unicode (UTF-8) 命令](../../cmd/convert/decode_percent_utf8) |
-| 3857 | `EEID_ENCODE_PERCENT_UTF8` | [将 Unicode 转换为百分比编码 (UTF-8) 命令](../../cmd/convert/encode_percent_utf8) |
+| 3857 | `EEID_ENCODE_PERCENT_UTF8` | [将 Unicode 转换为百分号编码 (UTF-8) 命令](../../cmd/convert/encode_percent_utf8) |
 | 3939 | `EEID_DECODE_BASE64` | [将 Base64 转换为纯文本 (当前编码) 命令](../../cmd/convert/decode_base64) |
 | 3940 | `EEID_ENCODE_BASE64` | [将纯文本转换为 Base64 (当前编码) 命令](../../cmd/convert/encode_base64) |
 | 3941 | `EEID_DECODE_BASE64_UTF8` | [将 Base64 转换为纯文本 (UTF-8) 命令](../../cmd/convert/decode_base64_utf8) |

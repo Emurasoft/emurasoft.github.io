@@ -1,6 +1,6 @@
 # EE\_GET\_MULTI\_SEL
 
-當多個選區都可用時，檢索一個指定選區的資訊。您能明確地傳送該訊息或用 [Editor\_GetMultiSel](../macro/editor_getmultisel) 內嵌函式。
+當多個選取範圍都可用時，檢索一個指定選取範圍的資訊。您能明確地傳送該訊息或用 [Editor\_GetMultiSel](../macro/editor_getmultisel) 內嵌函式。
 
 ```cpp
 EE_GET_MULTI_SEL
@@ -12,7 +12,7 @@ lParam = (LPARAM) (SEL_INFO*) pSelInfo;
 
 `iSel`
 
-要檢索資訊的選區的索引。如果數值是 -1，那麼選區的數目會被返回。
+要檢索資訊的選取範圍的索引，從零開始。選取範圍從文件的頂端開始依序排列。如果數值是 -1，那麼選取範圍的數目會被返回。如果沒有多重選取，即使選取了文字，數目也是 0。在這種情況下，請使用 [Editor\_GetSelStart](../macro/editor_getselstart) 和 [Editor\_GetSelEnd](../macro/editor_getselend)。
 
 `pSelInfo`
 
@@ -21,7 +21,7 @@ lParam = (LPARAM) (SEL_INFO*) pSelInfo;
 
 ## 返回值
 
-如果 `iSel` 是 -1，返回值是選區的數目。否則，返回值是 TRUE 如果指定選區的資訊被檢索。返回值是 FALSE 如果選區不是多個選區或者函式發生錯誤。
+如果 `iSel` 是 -1，返回值是選取範圍的數目。否則，返回值是 TRUE 如果指定選取範圍的資訊被檢索。返回值是 FALSE 如果選取範圍不是多個選取範圍或者函式發生錯誤。
 
 ## 支援版本
 

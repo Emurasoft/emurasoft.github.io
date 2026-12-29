@@ -23,10 +23,12 @@ Specifies one of the following values.
 | POS\_CELL\_LOGICAL | CSV Cell Unit (Logical) |
 | POS\_CELL\_VIEW | CSV Cell Unit (Display) |
 
+All positions begin at 0. With POS\_CELL\_LOGICAL and POS\_CELL\_VIEW, `x` is the column of the CSV, and `y` is the line.
+
 `pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive the origin point of the
-selection.
+selection. If nothing is selected, the cursor position is returned.
 
 ## Return Values
 

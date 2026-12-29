@@ -20,7 +20,7 @@ typedef struct _CONVERT_CSV_INFO {
 
 `iDestMode`
 
-指定要將目前的文件轉換為 CSV 格式的索引。0 表示固定寬度的欄格式（非 CSV）。1 表示**自訂** 對話方塊中 **CSV 格式** 頁面上的第一個定義的格式（預設情況下是「逗號分隔」）。
+指定目前的文件所要轉換成的 CSV 格式的索引。0 表示固定寬度的欄格式（非 CSV）。1 表示**自訂** 對話方塊中 **CSV 格式** 頁面上的第一個定義的格式（預設情況下是「逗號分隔」）。
 
 `nFlags`
 
@@ -30,8 +30,8 @@ typedef struct _CONVERT_CSV_INFO {
 | --- | --- |
 | CSV\_HALF\_WIDTH | 假定所有字元為半形字元以提高速度。 |
 | CSV\_DISCARD\_UNDO | 丟棄復原資訊以提高速度。 |
-| CSV\_TRUNCATE\_UNFIT | 截斷字串如果字串長於欄寬。 |
-| CSV\_PROMPT\_INVALID | 發出警告如果偵測到無效格式。 |
+| CSV\_TRUNCATE\_UNFIT | 截斷字串如果字串長於欄寬。支援 23.0 或之後的版本。 |
+| CSV\_PROMPT\_INVALID | 發出警告如果偵測到無效格式。支援 23.0 或之後的版本。 |
 
 `nSepCount`
 

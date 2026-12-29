@@ -1,7 +1,7 @@
 # Editor\_ReplaceInFilesA
 
-指定するパスの複数のファイルから ANSI 文字列を置換します。このメッセージを直接送るか、または
-[EE\_REPLACE\_IN\_FILESA メッセージ](../message/ee_replace_in_filesa) を使うことができます。
+指定するパスの複数のファイル内の ANSI 文字列を置換します。このインライン関数を使うか、または
+[EE\_REPLACE\_IN\_FILESA メッセージ](../message/ee_replace_in_filesa) を直接送ることができます。
 
 ```cpp
 BOOL Editor_ReplaceInFilesA( HWND hwnd, GREP_INFOA* pGrepInfo );

@@ -32,6 +32,8 @@ typedef struct _FIND_REGEX_INFO {
 | FLAG\_FIND\_CASE | 區分大小寫。 |
 | FLAG\_FIND\_ONLY\_WORD | 符合整個單字。 |
 
+設定成員之前，請先將結構初始化為零，例如使用 `= { 0 }`。此欄位之後未使用的位元組必須為 0。
+
 `pszRegex`
 
 \[in\] 指定一個要搜尋的規則運算式。
@@ -58,11 +60,11 @@ typedef struct _FIND_REGEX_INFO {
 
 `pszResult`
 
-\[out\] 指定一個接收轉換後的取代運算式的緩衝區。
+\[out\] 指定一個指標指向緩衝區，該緩衝區會接收依取代運算式為符合結果產生的字串。不包括 `pszText` 的其餘部分。如果沒有符合的結果，緩衝區不會變更。如果 `pszReplace` 為 NULL 或 `cchResult` 為 0，則不使用此欄位。
 
 `cchResult`
 
-\[in\] 指定以字元為單位的緩衝區 `pszResult` 大小，包括終止空字元。
+\[in\] 指定以字元為單位的緩衝區 `pszResult` 大小，包括終止空字元。緩衝區必須足以容納整個字串和終止空字元。字串不會被截斷。
 
 ## 支援版本
 

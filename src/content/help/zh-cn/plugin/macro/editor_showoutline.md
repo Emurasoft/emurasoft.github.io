@@ -27,6 +27,8 @@ void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 如果文档以基于磁盘的模式打开（EI\_IS\_LARGE\_DOC 返回 TRUE）或处于快速查看模式，则不执行任何操作。
 
+此设置不会被保存。激活另一个文档时，EmEditor 会重新使用该文档的配置中的设置。要保持大纲，请在 EVENT\_DOC\_SEL\_CHANGED 中调用此函数。
+
 ## 示例
 
 下面的示例显示大纲导航，并在再次运行插件时将其隐藏。

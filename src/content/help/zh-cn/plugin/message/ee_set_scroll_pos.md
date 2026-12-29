@@ -1,6 +1,6 @@
 # EE\_SET\_SCROLL\_POS
 
-指定滚动栏位置。你能明确地发送该消息或用 [Editor\_SetScrollPos](../macro/editor_setscrollpos) 内联函数或 [Editor\_SetScrollPosEx](../macro/editor_setscrollposex) 内联函数。
+指定滚动条位置。你能明确地发送该消息或用 [Editor\_SetScrollPos](../macro/editor_setscrollpos) 内联函数或 [Editor\_SetScrollPosEx](../macro/editor_setscrollposex) 内联函数。
 
 ```cpp
 EE_SET_SCROLL_POS
@@ -16,7 +16,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `pptPos`
 
-指针指向一个指定滚动栏位置的 [POINT\_PTR 结构](../structure/point_ptr)。
+指针指向一个指定滚动条位置的 [POINT\_PTR 结构](../structure/point_ptr)。`y` 是向下滚动的显示行数，`x` 是向右滚动的列数。两者都从 0 开始。如果标题行固定在顶部，请将标题行数与 `y` 相加，以得到第一个会滚动的显示行。如果其中一个为负数，则不执行任何操作。超出末尾的位置会被限制在有效范围内。
 
 ## 返回值
 

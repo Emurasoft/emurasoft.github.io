@@ -14,8 +14,8 @@
 | [Editor\_Compare](editor_compare) | 두 파일을 비교합니다. |
 | [Editor\_Convert](editor_convert) | 문자를 변환합니다. |
 | [Editor\_ConvertCsv](editor_convertcsv) | 현재 문서의 CSV 형식을 변환합니다. |
-| [Editor\_CustomBarOpen](editor_custombaropen) | 사용자 지정 바를 엽니다. |
-| [Editor\_CustomBarClose](editor_custombarclose) | 사용자 지정 바를 닫습니다. |
+| [Editor\_CustomBarOpen](editor_custombaropen) | 사용자 지정 모음을 엽니다. |
+| [Editor\_CustomBarClose](editor_custombarclose) | 사용자 지정 모음을 닫습니다. |
 | [Editor\_DevToView](editor_devtoview) | 지정한 위치의 장치(클라이언트) 좌표를 표시 좌표로 변환합니다. |
 | [Editor\_DocGetConfigA](editor_docgetconfiga) | 지정한 문서에 선택된 구성 이름을 ANSI 문자열로 가져옵니다. |
 | [Editor\_DocGetConfigW](editor_docgetconfigw) | 지정한 문서에 선택된 구성 이름을 유니코드 문자열로 가져옵니다. |
@@ -48,7 +48,7 @@
 | [Editor\_GetAccelArray](editor_getaccelarray) | 바로 가기 키의 배열을 가져옵니다. |
 | [Editor\_GetActiveString](editor_getactivestring) | 활성 문자열을 가져옵니다. |
 | [Editor\_GetAnchorPos](editor_getanchorpos) | 선택 영역의 시작점을 가져옵니다. |
-| [Editor\_GetAttr](editor_getattr) | 지정한 위치의 구성과 속성을 가져옵니다. |
+| [Editor\_GetAttr](editor_getattr) | 지정한 위치의 구성과 특성을 가져옵니다. |
 | [Editor\_GetCaretPos](editor_getcaretpos) | 현재 커서 위치를 가져옵니다. |
 | [Editor\_GetCell](editor_getcell) | 지정한 셀의 유니코드 텍스트를 가져옵니다. |
 | [Editor\_GetClip](editor_getclip) | 클립보드 기록의 지정한 위치에 있는 텍스트를 가져옵니다. |
@@ -65,8 +65,8 @@
 | [Editor\_GetLineW](editor_getlinew) | 지정한 줄의 유니코드 텍스트를 가져옵니다. |
 | [Editor\_GetMargin](editor_getmargin) | 여백 크기를 가져옵니다. |
 | [Editor\_GetModified](editor_getmodified) | 텍스트의 수정 상태를 가져옵니다. |
-| [Editor\_GetMultiSel](editor_getmultisel) | 다중 선택을 사용할 수 있을 때 지정한 선택 영역의 정보를 가져옵니다. |
-| [Editor\_GetOutlineLevel](editor_getoutlinelevel) | 지정한 논리 줄의 개요 수준을 가져옵니다. |
+| [Editor\_GetMultiSel](editor_getmultisel) | 선택 영역이 여러 개 있을 때 지정한 선택 영역의 정보를 가져옵니다. |
+| [Editor\_GetOutlineLevel](editor_getoutlinelevel) | 지정한 논리 줄의 윤곽 수준을 가져옵니다. |
 | [Editor\_GetOutputString](editor_getoutputstring) | 출력 모음의 텍스트를 가져옵니다. |
 | [Editor\_GetPageSize](editor_getpagesize) | 페이지 크기를 가져옵니다. |
 | [Editor\_GetRef](editor_getref) | 지정한 플러그 인의 참조 수를 가져옵니다. |
@@ -144,9 +144,9 @@
 | [Editor\_SetConfigA](editor_setconfiga) | ANSI 문자열로 지정한 구성으로 변경합니다. |
 | [Editor\_SetConfigW](editor_setconfigw) | 유니코드 문자열로 지정한 구성으로 변경합니다. |
 | [Editor\_SetModified](editor_setmodified) | 텍스트의 수정 상태를 변경합니다. |
-| [Editor\_SetMultiSel](editor_setmultisel) | 다중 선택을 사용할 수 있을 때 지정한 선택 영역의 정보를 설정합니다. |
-| [Editor\_SetOutlineArray](editor_setoutlinearray) | 지정한 여러 줄의 개요 수준을 설정합니다. |
-| [Editor\_SetOutlineLevel](editor_setoutlinelevel) | 지정한 논리 줄의 개요 수준을 설정합니다. |
+| [Editor\_SetMultiSel](editor_setmultisel) | 선택 영역이 여러 개 있을 때 지정한 선택 영역의 정보를 설정합니다. |
+| [Editor\_SetOutlineArray](editor_setoutlinearray) | 지정한 여러 줄의 윤곽 수준을 설정합니다. |
+| [Editor\_SetOutlineLevel](editor_setoutlinelevel) | 지정한 논리 줄의 윤곽 수준을 설정합니다. |
 | [Editor\_SetScrollPos](editor_setscrollpos) | 스크롤 막대 위치를 지정합니다. |
 | [Editor\_SetScrollPosEx](editor_setscrollposex) | 스크롤 막대 위치를 지정합니다. |
 | [Editor\_SetSelLength](editor_setsellength) | 선택 영역의 문자 길이를 변경합니다. |
@@ -155,7 +155,7 @@
 | [Editor\_SetSelView](editor_setselview) | 선택 영역의 시작 위치와 끝 위치를 변경합니다. |
 | [Editor\_SetStatusA](editor_setstatusa) | 상태 표시줄에 ANSI 메시지를 표시합니다. |
 | [Editor\_SetStatusW](editor_setstatusw) | 상태 표시줄에 유니코드 메시지를 표시합니다. |
-| [Editor\_ShowOutline](editor_showoutline) | 개요를 표시하거나 숨깁니다. |
+| [Editor\_ShowOutline](editor_showoutline) | 윤곽을 표시하거나 숨깁니다. |
 | [Editor\_ShowTip](editor_showtip) | 도구 설명을 표시하거나 숨깁니다. |
 | [Editor\_Sort](editor_sort) | 문서를 정렬합니다. |
 | [Editor\_SplitColumn](editor_splitcolumn) | 현재 CSV 문서의 지정한 열을 분리합니다. |

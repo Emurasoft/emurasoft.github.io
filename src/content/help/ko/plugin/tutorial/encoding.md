@@ -26,7 +26,8 @@ Windows-1252나 Shift-JIS와 같은 인코딩에는 전체 문자 중 일부만 
 static bool CanSave( UINT nCP, const std::wstring& str )
 {
 	if( str.empty() || nCP == 54936 )  return true;   // GB18030은 모든 문자를 포함합니다
-	if( nCP == CODEPAGE_UTF8 || nCP == CODEPAGE_UTF16LE || nCP == CODEPAGE_UTF16BE )  return true;   // 모든 문자
+	if( nCP == CODEPAGE_ANSI )  nCP = GetACP();   // 시스템 기본 인코딩
+	if( nCP == CODEPAGE_UTF8 || nCP == CODEPAGE_UTF7 || nCP == CODEPAGE_UTF16LE || nCP == CODEPAGE_UTF16BE )  return true;   // 모든 문자
 	BOOL bUsed = FALSE;
 	const int cb = WideCharToMultiByte( nCP, WC_NO_BEST_FIT_CHARS, str.c_str(), (int)str.length(), NULL, 0, NULL, &bUsed );
 	return cb > 0 && !bUsed;

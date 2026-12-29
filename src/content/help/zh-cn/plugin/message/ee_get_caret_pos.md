@@ -22,6 +22,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_CELL\_LOGICAL | CSV 单元格单位（逻辑） |
 | POS\_CELL\_VIEW | CSV 单元格单位（显示） |
 
+所有位置都从 0 开始。使用 POS\_CELL\_LOGICAL 和 POS\_CELL\_VIEW 时，`x` 是 CSV 的列，`y` 是行。
+
 使用 POS\_VIEW，POS\_LOGICAL\_A 或 POS\_LOGICAL\_W 时，还可以组合下列标志之一。
 
 | 值 | 含义 |

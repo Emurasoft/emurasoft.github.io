@@ -2,6 +2,8 @@
 
 CSV 文書のピボット テーブルを作成します。このインライン関数を使うか、または [EE\_PIVOT\_TABLE](../message/ee_pivot_table) メッセージを直接送ることができます。
 
+文書のテキストは、ピボット テーブルに置き換えられます。ヘディングの行数には、文書の現在のヘディングの設定が使用されます。ヘディングがオフの場合、最初の行はデータとして使用されます。フィルターが有効な場合、戻り値は E\_FAIL になります。
+
 ```cpp
 HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );
 ```
@@ -35,8 +37,8 @@ PIVOT\_TYPE\_\* 値のいずれかを指定します。PIVOT\_FLAG\_\* 値と組
 | PIVOT\_TYPE\_AVERAGE | 値の平均値。 |
 | PIVOT\_TYPE\_MAX | 最大値。 |
 | PIVOT\_TYPE\_MIN | 最小値。 |
-| PIVOT\_FLAG\_TOTAL\_ROW | 行の合計を表示します。 |
-| PIVOT\_FLAG\_TOTAL\_COL | 列の合計を表示します。 |
+| PIVOT\_FLAG\_TOTAL\_ROW | 各行の合計を示す列を追加します。`iColumn` が -1 の場合、このフラグは無視されます。 |
+| PIVOT\_FLAG\_TOTAL\_COL | 各列の合計を示す行を追加します。 |
 
 `nSortRow`
 
@@ -69,23 +71,23 @@ PIVOT\_TYPE\_\* 値のいずれかを指定します。PIVOT\_FLAG\_\* 値と組
 
 `nSortColumn`
 
-行に適用する並べ替えのためのフラグの組み合わせを指定します。0 の場合、並べ替えは行われません。使用できるフラグは `nSortRow` パラメーターと同じです。
+列に適用する並べ替えのためのフラグの組み合わせを指定します。0 の場合、並べ替えは行われません。使用できるフラグは `nSortRow` パラメーターと同じです。
 
 `pszLocale`
 
-並べ替えで使用するロケールを指定します。これが空の場合、\[カスタマイズ\] ダイアログ ボックスで \[並べ替え\] ページで指定されているロケールを使用します。
+並べ替えで使用するロケールを指定します。これが空の場合、\[カスタマイズ\] ダイアログ ボックスの \[並べ替え\] ページで指定されているロケールを使用します。
 
 `pszTotalRowLabel`
 
-行の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 `nFlags` パラメーターに PIVOT\_FLAG\_TOTAL\_ROW が指定されている場合のみ使用されます。
+行の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 `nFlags` パラメーターに PIVOT\_FLAG\_TOTAL\_ROW が指定されている場合のみ使用されます。ラベルは、MAX\_TOTAL\_LABEL (80) 文字未満である必要があります。
 
 `pszTotalColLabel`
 
-列の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 `nFlags` パラメーターに PIVOT\_FLAG\_TOTAL\_COL が指定されている場合のみ使用されます。
+列の合計値に使用するヘディングのラベルを指定します。このパラメーターは、 `nFlags` パラメーターに PIVOT\_FLAG\_TOTAL\_COL が指定されている場合のみ使用されます。ラベルは、MAX\_TOTAL\_LABEL (80) 文字未満である必要があります。
 
 `nDecimalPlaces`
 
-値の小数点以下の桁数を指定します。
+値の小数点以下の桁数を指定します。0 を指定すると、すべての値は整数として読み取られ、各セルの小数点以下の数字は無視されます。PIVOT\_TYPE\_COUNT では、この値は使用されません。
 
 ## 戻り値
 

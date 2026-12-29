@@ -21,7 +21,7 @@ typedef struct _CONVERT_INFO {
 
 `nFlags`
 
-次の値の組み合わせになります。
+FLAG\_MAKE\_LOWER から FLAG\_SORT\_SPLIT\_STRINGS までの値のいずれかを指定します。これらの値を互いに組み合わせることはできません。FLAG\_CONVERT\_SELECT\_ALL およびそれより後の値と組み合わせることができます。
 
 | 定数 | 説明 |
 | --- | --- |
@@ -39,26 +39,26 @@ typedef struct _CONVERT_INFO {
 | FLAG\_NORM\_FORM\_KD | Unicode 正規化形式 KD に正規化します |
 | FLAG\_TRIM\_RIGHT | 行末の空白を削除します |
 | FLAG\_TRIM\_LEFT | 行頭の空白を削除します |
-| FLAG\_INDENT | 行をインデントします |
-| FLAG\_UNINDENT | 行を逆インデントします |
+| FLAG\_INDENT | 行をインデントします。Version 24.0 以上で利用できます。 |
+| FLAG\_UNINDENT | 行を逆インデントします。Version 24.0 以上で利用できます。 |
 | FLAG\_ENCODE\_HTML\_CHAR\_REF | HTML 文字参照に変換します |
 | FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | HTML 文字実体参照に変換します |
-| FLAG\_DECODE\_HTML\_CHAR\_REF | HTML 文字参照を変換します |
+| FLAG\_DECODE\_HTML\_CHAR\_REF | HTML 文字参照をデコードします |
 | FLAG\_ENCODE\_UCN | Universal Character Names に変換します |
-| FLAG\_DECODE\_UCN | Universal Character Names を変換します |
+| FLAG\_DECODE\_UCN | Universal Character Names をデコードします |
 | FLAG\_ENCODE\_PERCENT | パーセント エンコーディングに変換します |
 | FLAG\_ENCODE\_PERCENT\_UTF8 | パーセント エンコーディング (UTF-8) に変換します |
-| FLAG\_DECODE\_PERCENT | パーセント エンコーディングを変換します |
-| FLAG\_DECODE\_PERCENT\_UTF8 | パーセント エンコーディング (UTF-8) を変換します |
+| FLAG\_DECODE\_PERCENT | パーセント エンコーディングをデコードします |
+| FLAG\_DECODE\_PERCENT\_UTF8 | パーセント エンコーディング (UTF-8) をデコードします |
 | FLAG\_ENCODE\_BASE64 | Base64 に変換します |
 | FLAG\_ENCODE\_BASE64\_UTF8 | Base64 (UTF-8) に変換します |
-| FLAG\_DECODE\_BASE64 | Base64 を変換します |
-| FLAG\_DECODE\_BASE64\_UTF8 | Base64 (UTF-8) を変換します |
-| FLAG\_DECODE\_MIME\_BASE64 | MIME Base64 を変換します |
-| FLAG\_MARKDOWN\_TO\_HTML | Markdown を HTML に変換します |
-| FLAG\_HTML\_TO\_MARKDOWN | HTML を Markdown に変換します |
-| FLAG\_MARKDOWN\_TO\_TEXT | Markdown をプレーン テキストに変換します |
-| FLAG\_HTML\_TO\_TEXT | HTML をプレーン テキストに変換します |
+| FLAG\_DECODE\_BASE64 | Base64 をデコードします |
+| FLAG\_DECODE\_BASE64\_UTF8 | Base64 (UTF-8) をデコードします |
+| FLAG\_DECODE\_MIME\_BASE64 | MIME Base64 をデコードします。Version 22.5.1 以上で利用できます。 |
+| FLAG\_MARKDOWN\_TO\_HTML | Markdown を HTML に変換します。Version 25.0 以上で利用できます。 |
+| FLAG\_HTML\_TO\_MARKDOWN | HTML を Markdown に変換します。Version 25.0 以上で利用できます。 |
+| FLAG\_MARKDOWN\_TO\_TEXT | Markdown をプレーン テキストに変換します。Version 25.0 以上で利用できます。 |
+| FLAG\_HTML\_TO\_TEXT | HTML をプレーン テキストに変換します。Version 25.0 以上で利用できます。 |
 | FLAG\_SORT\_SPLIT\_STRINGS | `pszSeparator` で分割した文字列を、 `nSortFlags` の指定に従って並べ替えるか、重複を削除します。 `pszSeparator` は空であってはならず、 `nSortFlags` には SORT\_ENABLED と SORT\_DELETE\_DUPLICATE のどちらかまたは両方を含める必要があります。 |
 | FLAG\_CONVERT\_SELECT\_ALL | テキスト全部を対象とします。これが指定されていない場合、選択テキストのみを対象とします。 |
 | FLAG\_CONVERT\_KATA | かたかなを対象とします |
@@ -71,6 +71,8 @@ typedef struct _CONVERT_INFO {
 | FLAG\_KOREAN\_WON | U+005C (REVERSE SOLIDUS) を U+FFE6 (FULLWIDTH WON SIGN) に変換します。逆も同じです。 |
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | U+0027 (APOSTROPHE) を U+2019 (RIGHT SINGLE QUOTATION MARK) に変換します。逆も同じです。 |
 | FLAG\_RIGHT\_DOUBLE\_QUOTATION | U+0022 (QUOTATION MARK) を U+201D (RIGHT DOUBLE QUOTATION MARK) に変換します。逆も同じです。 |
+
+FLAG\_HAN\_TO\_ZEN または FLAG\_ZEN\_TO\_HAN を指定する場合は、FLAG\_CONVERT\_KATA、FLAG\_CONVERT\_ALPHANUMERIC、FLAG\_CONVERT\_MARK、FLAG\_CONVERT\_SPACE、FLAG\_CONVERT\_KANA\_MARK、FLAG\_CONVERT\_CUSTOM のうち 1 つ以上も指定する必要があります。指定しない場合、変換は失敗します。
 
 `pszCustomChars`
 

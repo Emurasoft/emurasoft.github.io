@@ -12,7 +12,7 @@ lParam = (LPARAM) nSelType;
 
 `bNeedAlways`
 
-如果该参数是 TRUE，你能设置选区状态的类型即使没有选取任何文本。如果该参数是 FALSE，SEL\_TYPE\_NONE 将会取消对选择部分的选取。
+只有当 `nSelType` 是 SEL\_TYPE\_NONE 时，此参数才有效。如果为 FALSE，则取消选择。如果为 TRUE，则只重置选择模式，所选文本仍保持选择状态。
 
 `nSelType`
 
@@ -20,7 +20,7 @@ lParam = (LPARAM) nSelType;
 
 | 值 | 含义 |
 | --- | --- |
-| SEL\_TYPE\_NONE | 没有选择。 |
+| SEL\_TYPE\_NONE | 没有选择。请参阅 `bNeedAlways`。 |
 | SEL\_TYPE\_CHAR | 流选择模式。 |
 | SEL\_TYPE\_LINE | 行选择模式。 |
 | SEL\_TYPE\_BOX | 垂直选择模式。 |

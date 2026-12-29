@@ -24,7 +24,7 @@ typedef struct _GREP_INFOW {
 
 `nCP`
 
-按檔案被開啟的方式指定一個字碼頁。
+按檔案被開啟的方式指定一個字碼頁。如果此值為 0，則使用每個檔案的組態中指定的編碼。
 
 | 值 | 含義 |
 | --- | --- |
@@ -38,7 +38,7 @@ typedef struct _GREP_INFOW {
 | CODEPAGE\_EUC | 日文 EUC |
 | CODEPAGE\_AUTO\_SJIS\_JIS | 偵測日文 Shift JIS 和 JIS。 |
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 偵測日文 Shift JIS、JIS 和 EUC。 |
-| Others | 系統上可用的任何字碼頁。 |
+| 其他 | 系統上可用的任何字碼頁。 |
 | CODEPAGE\_DETECT\_UNICODE | 偵測 Unicode。能與另一個值進行組合。 |
 | CODEPAGE\_DETECT\_UTF8 | 偵測 UTF-8。能與另一個值進行組合。 |
 | CODEPAGE\_DETECT\_CHARSET | 偵測 HTML/XML Charset。能與另一個值進行組合。 |
@@ -65,6 +65,11 @@ typedef struct _GREP_INFOW {
 | FLAG\_FIND\_OUTPUT | 在輸出列中以清單顯示多檔尋找的結果。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 合用。 |
 | FLAG\_REPLACE\_BACKUP | 儲存備份。不能與 FLAG\_REPLACE\_KEEP\_OPEN 合用。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | 保持修改過的檔案開啟。不能與 FLAG\_REPLACE\_BACKUP 合用。 |
+| FLAG\_FIND\_IGNORE\_BINARY | 忽略二進位檔案。 |
+| FLAG\_FIND\_SHOW\_IGNORED | 在結果中顯示被忽略的檔案。 |
+| FLAG\_FIND\_FILE\_AND\_MATCHED | 搜尋結果將顯示檔案名和符合的字串。支援 20.4 或之後的版本。 |
+| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 搜尋結果將顯示檔案名、行號和符合的字串。支援 20.4 或之後的版本。 |
+| FLAG\_FIND\_TRUNCATE | 搜尋結果將顯示檔案名、行號與符合的行。過長的行將被截斷。支援 25.4 或之後的版本。 |
 
 `pszFind`
 
@@ -76,7 +81,7 @@ typedef struct _GREP_INFOW {
 
 `pszPath`
 
-指定搜尋路徑。它可以包括通配符，例如 \* 和 ?。
+指定搜尋路徑。它可以包括萬用字元，例如 \* 和 ?。
 
 `pszBackupPath`
 
@@ -85,7 +90,7 @@ typedef struct _GREP_INFOW {
 
 `pszFilesToIgnore`
 
-如果 `nFlags` 包括 FLAG\_FIND\_IGNORE\_FILES，指定要忽略的檔案或資料夾名稱。它能包括通配符，例如 \* 和 ?。要指定多個檔案，用分號 (;) 來區分它們。
+如果 `nFlags` 包括 FLAG\_FIND\_IGNORE\_FILES，指定要忽略的檔案或資料夾名稱。它能包括萬用字元，例如 \* 和 ?。要指定多個檔案，用分號 (;) 來區分它們。
 
 ## 支援版本
 

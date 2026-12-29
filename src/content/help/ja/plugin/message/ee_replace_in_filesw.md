@@ -1,6 +1,6 @@
 # EE\_REPLACE\_IN\_FILESW
 
-指定するパスの複数のファイルから Unicode 文字列を置換します。このメッセージを直接送るか、または
+指定するパスの複数のファイル内の Unicode 文字列を置換します。このメッセージを直接送るか、または
 [Editor\_ReplaceInFilesW インライン関数](../macro/editor_replaceinfilesw) または [Editor\_BatchReplaceInFiles インライン関数](../macro/editor_batchreplaceinfiles) を使うことができます。
 
 ```cpp
@@ -21,15 +21,15 @@ lParam = (LPARAM) (FIND_REPLACE_INFO*) pBatchArray;
 
 `pGrepInfo`
 
-一括置換を指定しない場合、このパラメーターは [GREP\_INFO\_EX 構造体](../structure/grep_info_ex) または [GREP\_INFOW 構造体](../structure/grep_infow) へのポインターを指定します。新しいプラグインは [GREP\_INFO\_EX 構造体](../structure/grep_info_ex) を使用してください。
+連続置換を指定しない場合、このパラメーターは [GREP\_INFO\_EX 構造体](../structure/grep_info_ex) または [GREP\_INFOW 構造体](../structure/grep_infow) へのポインターを指定します。新しいプラグインは [GREP\_INFO\_EX 構造体](../structure/grep_info_ex) を使用してください。
 
 `pBatchGrepInfo`
 
-一括置換を指定する場合、このパラメーターは [BATCH\_GREP\_INFO 構造体](../structure/batch_grep_info) へのポインターを指定します。
+連続置換を指定する場合、このパラメーターは [BATCH\_GREP\_INFO 構造体](../structure/batch_grep_info) へのポインターを指定します。
 
 `pBatchArray`
 
-一括置換を指定する場合、このパラメーターは [FIND\_REPLACE\_INFO 構造体](../structure/find_replace_info) の配列へのポインターを指定します。
+連続置換を指定する場合、このパラメーターは [FIND\_REPLACE\_INFO 構造体](../structure/find_replace_info) の配列へのポインターを指定します。
 
 ## 戻り値
 

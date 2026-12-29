@@ -19,7 +19,7 @@ BOOL Editor_SaveFileA( HWND hwnd, BOOL bReplace, LPSTR szFileName );
 
 `szFileName`
 
-用位元指定一個完整的路徑檔案名稱。
+用位元指定一個完整的路徑檔案名稱。如果此參數為 NULL，會顯示 **另存新檔** 對話方塊，提示使用者輸入檔案名稱。
 
 ## 返回值
 

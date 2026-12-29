@@ -1,6 +1,6 @@
 # Editor\_InsertW
 
-現在使用しているカーソルでユニコードの文字列を挿入します。すでに存在している文字列に上書きはしません。このインライン関数を使うか、または
+カーソル位置にUnicode文字列を挿入します。すでに存在している文字列に上書きはしません。このインライン関数を使うか、または
 [EE\_INSERT\_STRINGW メッセージ](../message/ee_insert_stringw) を直接送ることができます。
 
 ```cpp
@@ -42,4 +42,4 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 ## バージョン
 
-EmEditor Version 7.00 以上で利用できます。
+bKeepDestReturnType パラメーターは、EmEditor Version 7.00 以上で利用できます。

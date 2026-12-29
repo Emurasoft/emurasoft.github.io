@@ -15,8 +15,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `iSel`
 
-Index of the selection of which the information will be retrieved. If -1 is
-specified, the number of selections will be returned.
+Zero-based index of the selection of which the information will be retrieved. The selections are ordered from the top of the document. If -1 is specified, the number of selections will be returned. The number is 0 if there are no multiple selections, even if text is selected. In this case, use [Editor\_GetSelStart](editor_getselstart) and [Editor\_GetSelEnd](editor_getselend).
 
 `pSelInfo`
 

@@ -2,6 +2,8 @@
 
 釋放一個指定的外掛程式。您能直接用該內嵌函式或明確地傳送 [EE\_FREE](../message/ee_free) 訊息。
 
+EmEditor 不會檢查外掛程式的參考計數。如果其他外掛程式可能正在使用它，請先使用 [EE\_GET\_REF](../message/ee_get_ref) 檢查參考計數。外掛程式不能釋放自己。
+
 ```cpp
 BOOL Editor_Free( HWND hwnd, ATOM atom );
 ```

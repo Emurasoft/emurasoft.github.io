@@ -16,7 +16,7 @@ lParam = 0;
 
 ## 返回值
 
-如果消息成功，返回值为 S\_OK；如果没有任何更改，返回值为 S\_FALSE。否则，返回值为表示错误的 HRESULT 值。如果 `pInfo` 为 NULL 或其 `cbSize` 成员无效，返回值为 E\_INVALIDARG。
+如果消息成功，返回值为 S\_OK；如果没有任何更改，返回值为 S\_FALSE。否则，返回值为表示错误的 HRESULT 值。如果 `pInfo` 为 NULL 或其 `cbSize` 成员无效，返回值为 E\_INVALIDARG。如果文档是只读的，或者没有选择任何内容并且未指定 FLAG\_CONVERT\_SELECT\_ALL，返回值为 E\_FAIL。如果没有选择任何内容，FLAG\_INDENT 和 FLAG\_UNINDENT 会转换当前行。
 
 ## 版本
 

@@ -13,7 +13,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `nLogical`
 
-Specifies a combination of the following values.
+Specifies one of the POS\_VIEW, POS\_LOGICAL\_\*, and POS\_CELL\_\* values. It can be combined with the POS\_SCROLL\_\* values.
 
 | Value | Meaning |
 | --- | --- |
@@ -26,6 +26,8 @@ Specifies a combination of the following values.
 | POS\_SCROLL\_CENTER | The cursor position becomes near the center of the window. |
 | POS\_SCROLL\_TOP | The cursor position becomes the top of the window. |
 | POS\_SCROLL\_ALWAYS | Used with POS\_SCROLL\_CENTER or POS\_SCROLL\_TOP. Scrolls even if the new cursor position is already visible. In Version 26.5.3 and earlier, POS\_SCROLL\_CENTER with this flag moves the cursor position to the top of the window, except in Fast View mode. |
+
+All positions begin at 0. With POS\_CELL\_LOGICAL and POS\_CELL\_VIEW, `x` is the column of the CSV, and `y` is the line.
 
 `bExtend`
 
@@ -40,7 +42,7 @@ Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the c
 
 ## Return Values
 
-Returns `S_OK` if successful. Returns `E_INVALIDARG` if the specified cell position is invalid. If the specified line does not exist, the cursor does not move, but `S_OK` is returned.
+Returns `S_OK` if successful. Returns `E_INVALIDARG` if POS\_CELL\_LOGICAL or POS\_CELL\_VIEW is specified and the document is not in CSV mode. If the specified line does not exist, the cursor does not move, but `S_OK` is returned.
 
 ## Version
 

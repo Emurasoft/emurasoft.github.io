@@ -14,7 +14,7 @@ HRESULT Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos, BOOL b
 
 `nLogical`
 
-指定下列值之一。
+指定 POS\_VIEW、POS\_LOGICAL\_\* 和 POS\_CELL\_\* 值之一。可以与 POS\_SCROLL\_\* 值组合。
 
 | 值 | 含义 |
 | --- | --- |
@@ -25,8 +25,10 @@ HRESULT Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos, BOOL b
 | POS\_CELL\_VIEW | CSV 单元格单位（显示坐标） |
 | POS\_SCROLL\_ALWAYS | 与 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用。即使新的光标位置已经可见，也会滚动。在 26.5.3 及更早的版本中，POS\_SCROLL\_CENTER 与此标志一起使用时，会将光标位置移动到窗口顶部（快速查看模式除外）。 |
 | POS\_SCROLL\_CENTER | 光标位置向窗口中心靠近。 |
-| POS\_SCROLL\_DONT\_CARE | 光标位置成为滚动变得最小的地方。 |
+| POS\_SCROLL\_DONT\_CARE | 以最小的滚动量显示光标位置。 |
 | POS\_SCROLL\_TOP | 光标位置成为窗口的顶部。 |
+
+所有位置都从 0 开始。使用 POS\_CELL\_LOGICAL 和 POS\_CELL\_VIEW 时，`x` 是 CSV 的列，`y` 是行。
 
 `pptPos`
 
@@ -38,7 +40,7 @@ HRESULT Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos, BOOL b
 
 ## 返回值
 
-如果成功，返回 `S_OK`。如果指定的单元格位置无效，返回 `E_INVALIDARG`。如果指定的行不存在，光标不会移动，但会返回 `S_OK`。
+如果成功，返回 `S_OK`。如果指定了 POS\_CELL\_LOGICAL 或 POS\_CELL\_VIEW，但文档不处于 CSV 模式，返回 `E_INVALIDARG`。如果指定的行不存在，光标不会移动，但会返回 `S_OK`。
 
 ## 示例
 

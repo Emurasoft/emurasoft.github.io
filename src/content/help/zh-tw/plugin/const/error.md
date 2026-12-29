@@ -22,7 +22,7 @@
 | E\_CELL\_INCLUDES\_DELIMITER | 0xa0000013 | 在文件中的儲存格內找到一個分隔符號。 |
 | E\_INCONSISTENT\_NUM\_OF\_CELLS | 0xa0000014 | 要插入的儲存格數量大於文件中現有行數。 |
 | E\_FILTER\_NOT\_SUPPORTED | 0xa0000018 | 此命令不支援被篩選的文件。 |
-| E\_SEL\_CONTAINS\_READONLY | 0xa0000019 | 選取內容包含唯讀標題，或已啟用僅編輯選定區域模式。 |
+| E\_SEL\_CONTAINS\_READONLY | 0xa0000019 | 選取範圍包含唯讀標題，或已啟用僅編輯選定區域模式。 |
 | E\_EMPTY\_MULTI\_SEL | 0xa0000020 | 所有多重選取都是空的。 |
 | E\_FAILED\_TO\_OPEN | 0xa0000021 | 無法開啟。 |
 | E\_MULTI\_BYTE\_TO\_WIDE\_CHAR | 0xa0000022 | 將字元字串轉換為 UTF-16 字串時出錯。 |

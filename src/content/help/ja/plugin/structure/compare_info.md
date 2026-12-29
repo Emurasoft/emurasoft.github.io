@@ -24,9 +24,9 @@ typedef struct _COMPARE_INFO {
 
 | 値 | 説明 |
 | --- | --- |
-| COMPARE\_GENERATE\_REPORT | レポート ファイルを作成します。ファイルのパスは `pszResultFileName` フィールドに指定する必要があります。 |
+| COMPARE\_GENERATE\_REPORT | レポート ファイルを作成します。ファイルのパスは `pszResultFileName` フィールドに指定する必要があります。2 つの文書が同じ場合、レポート ファイルは作成されません。 |
 | COMPARE\_IGNORE\_CASE | 大文字と小文字を区別しません。 |
-| COMPARE\_IGNORE\_COMMENT | コメントを無視します。 |
+| COMPARE\_IGNORE\_COMMENT | 構成でコメントとして指定されている文字列を無視します。 |
 | COMPARE\_IGNORE\_CRLF | 改行コードの違いを無視します。 |
 | COMPARE\_IGNORE\_EMBEDDED\_SPACE | 行の中間に埋め込まれた空白を無視します。 |
 | COMPARE\_IGNORE\_ENCODING | エンコードの違いを無視します。 |
@@ -39,15 +39,17 @@ typedef struct _COMPARE_INFO {
 | COMPARE\_QUALITY\_2 | より速い方法。 |
 | COMPARE\_QUALITY\_3 | 中間の速度。 |
 | COMPARE\_QUALITY\_4 | より正確な方法。 |
-| COMPARE\_QUALITY\_5 | 最も正確な方法で最も多くの行を検索します。 |
-| COMPARE\_QUICK | 高速に比較し、相違点を強調表示しません。このフラグは COMPARE\_QUIET 以外のオプションと組み合わせて使用できません。 |
+| COMPARE\_QUALITY\_5 | ファイル全体 (一定の上限まで) を検索する最も正確な方法。 |
+| COMPARE\_QUICK | 高速に比較し、相違点を強調表示しません。このフラグは COMPARE\_QUIET 以外のオプションと組み合わせて使用できません。行数が異なる場合、戻り値は E\_DIFF になります。Version 22.2.1 以上で利用できます。 |
 | COMPARE\_QUIET | メッセージを表示しません。 |
 | COMPARE\_RESET | 比較や同期スクロールをリセットして比較結果をクリアします。 |
 | COMPARE\_RESET\_AFTER | 比較とレポート作成の後、比較や同期スクロールをリセットして比較結果をクリアします。COMPARE\_GENERATE\_REPORT も指定する必要があります。 |
 | COMPARE\_RESTORE\_POS | 終了時、ウィンドウ位置を復元します。 |
-| COMPARE\_SPLIT\_VERT | ウィンドウを左右に分割して文書を表示します。 |
-| COMPARE\_SPLIT\_VIEW\_ONLY | 相違を強調表示せずに、2 つの文書を分割したウィンドウに表示します。 |
-| COMPARE\_SWITCH\_NO\_WRAP | 折り返さないに切り替えます。 |
+| COMPARE\_SAVE\_OPTIONS | 指定したオプションを、比較の既定のオプションとして保存します。 |
+| COMPARE\_SPLIT\_VERT | ウィンドウを左右に分割して文書を表示します。Version 21.7 以上で利用できます。 |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 相違を強調表示せずに、2 つの文書を分割したウィンドウに表示します。Version 21.8 以上で利用できます。 |
+| COMPARE\_SWAP\_FILES | 2 つの文書の左右の位置を入れ替えます。 |
+| COMPARE\_SWITCH\_NO\_WRAP | 「折り返さない」に切り替えます。 |
 | COMPARE\_SYNC\_CARET | カーソル位置を同期します。 |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 水平スクロールを同期します。 |
 | COMPARE\_SYNC\_SCROLL\_ONLY | 比較は行わず、同期スクロールのみを行います。 |
@@ -57,7 +59,7 @@ typedef struct _COMPARE_INFO {
 
 `pszDocument1`
 
-第1文書を特定する文字列を指定します。この値は、ファイル名、完全パスの付いたファイル名、またはコロン (:) で始まる現在のグループ内の文書のインデックスになります。例えば、"filename.csv"、"C:\\data\\filename.csv"、または ":2" と指定することができます。
+第1文書を特定する文字列を指定します。この値は、ファイル名、完全パスの付いたファイル名、またはコロン (:) で始まる現在のグループ内の文書の 1 を基底とするインデックスになります。例えば、"filename.csv"、"C:\\data\\filename.csv"、または ":2" と指定することができます。文書は開かれている必要があります。`pszDocument1` と `pszDocument2` の両方が空の文字列の場合は、アクティブな文書と、その前に最後にアクティブだった文書を比較します。NULL は指定できません。
 
 `pszDocument2`
 

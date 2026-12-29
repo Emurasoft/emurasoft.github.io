@@ -1,9 +1,6 @@
 # Editor\_SerialToLogical
 
-把序列位置轉換為邏輯坐標。序列位置是以零為初始值的整個文字起始處的字元的索引。
-您能直接用該內嵌函式或明確地傳送
-[EE\_SERIAL\_TO\_LOGICAL](../message/ee_serial_to_logical)
-訊息。
+把序列位置轉換為邏輯座標。序列位置是從整個文字的開頭算起的字元索引，從零開始。換行字元也會計算在內：CR+LF 計為兩個字元，僅 CR 或僅 LF 計為一個字元。您能直接用該內嵌函式或明確地傳送 [EE\_SERIAL\_TO\_LOGICAL](../message/ee_serial_to_logical) 訊息。
 
 ```cpp
 void Editor_SerialToLogical( HWND hwnd, UINT_PTR nSerial, POINT_PTR* pptLogical );
@@ -21,11 +18,11 @@ void Editor_SerialToLogical( HWND hwnd, UINT_PTR nSerial, POINT_PTR* pptLogical 
 
 `pptLogical`
 
-指標至一個將接收轉換後的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標指向一個將接收轉換後的邏輯座標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 ## 返回值
 
-返回序列位置。
+不使用返回值。
 
 ## 範例
 

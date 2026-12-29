@@ -23,7 +23,7 @@ Specifies one of the following values.
 
 `iDoc`
 
-Specifies the index of the target document. A one-based index should be specified at the higher word of wParam. If 0 is specified at the higher word of wParam, the currently active document will
+Specifies the index of the tab of the target document. If the tab has two documents in a split window, the active one is targeted. A one-based index should be specified at the higher word of wParam. If 0 is specified at the higher word of wParam, the currently active document will
 be targeted.
 
 `hDoc`

@@ -1,6 +1,6 @@
 # Editor\_RotateClip
 
-Rotates the current position in the Clipboard history. You can use this inline function or explicitly send the [EE\_CLIP\_HISTORY](../message/ee_clip_history)
+Rotates the entries of the Clipboard history. The contents of the Clipboard are replaced by the new first entry. You can use this inline function or explicitly send the [EE\_CLIP\_HISTORY](../message/ee_clip_history)
 message.
 
 ```cpp

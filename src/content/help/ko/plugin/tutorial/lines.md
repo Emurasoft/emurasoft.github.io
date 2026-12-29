@@ -56,7 +56,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - [`Editor_Redraw`](../macro/editor_redraw)는 창을 다시 그리지 않게 합니다. 이렇게 하면 플러그 인이 훨씬 빨라집니다.
 - `EI_COMBINE_HISTORY`는 변경을 하나로 묶으므로 사용자는 **실행 취소**를 한 번만 하면 됩니다. 마지막에 반드시 FALSE로 설정하십시오.
 
-줄이 많은 문서에서는 줄마다 한 번씩 삽입하면 느립니다. 이런 경우에는 새 텍스트를 문자열로 만들어 한 번에 삽입하거나 정규식을 사용하십시오. 다음 한 줄은 위의 예시와 같은 일을 합니다.
+줄이 많은 문서에서는 줄마다 한 번씩 삽입하면 느립니다. 이런 경우에는 새 텍스트를 문자열로 만들어 한 번에 삽입하거나 정규식을 사용하십시오. 다음 한 줄은 위의 예시와 같은 일을 하지만, 마지막 개행 뒤의 빈 줄은 변경하지 않습니다.
 
 ```cpp
 Editor_FindReplace( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_REG_EXP | FLAG_FIND_NO_PROMPT, L"^", L"> ", NULL, NULL );

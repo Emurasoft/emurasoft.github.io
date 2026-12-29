@@ -1,6 +1,6 @@
 # Editor\_GetRef
 
-检索一个指定插件的引用号。你能直接用该内联函数或明确地发送 [EE\_GET\_REF](../message/ee_get_ref) 消息。
+检索一个指定插件的引用计数。你能直接用该内联函数或明确地发送 [EE\_GET\_REF](../message/ee_get_ref) 消息。
 
 ```cpp
 int Editor_GetRef( HWND hwnd, ATOM atom );
@@ -18,4 +18,4 @@ int Editor_GetRef( HWND hwnd, ATOM atom );
 
 ## 返回值
 
-返回值是一个指定插件的引用号。如果返回值小于或等于零，指定的插件能从 EmEditor 上安全卸载。
+返回值是一个指定插件的引用计数。如果返回值小于或等于零，指定的插件能从 EmEditor 上安全卸载。

@@ -34,18 +34,18 @@ Specifies a combination of the following values.
 
 | Value | Meaning |
 | --- | --- |
-| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the results. Must be combined with either FLAG\_FIND\_LINE\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the results. Must be combined with either FLAG\_FIND\_LINE\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. Ignored if combined with FLAG\_FIND\_OUTPUT, FLAG\_FIND\_OPEN\_DIRECT, or FLAG\_FIND\_OPEN\_FILTER. |
 | FLAG\_FIND\_IGNORE\_BINARY | Ignores binary files. |
 | FLAG\_FIND\_IGNORE\_FILES | Ignores the files or folders specified by `pszFilesToIgnore`. |
 | FLAG\_FIND\_RECURSIVE | Searches in subfolders of the specified path. |
 | FLAG\_FIND\_REGEX\_BOOST | Uses Boost.Regex as the regular expression engine. |
 | FLAG\_FIND\_REGEX\_ONIGMO | Uses Onigmo as the regular expression engine, using the Ruby syntax. |
-| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | Uses Onigmo as the regular expression engine, using the Perl syntax. |
+| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | Uses Onigmo as the regular expression engine, using the Perl syntax. Supported on Version 24.4 or later. |
 | FLAG\_FIND\_OPEN\_DIRECT | Directly opens the document that includes the specified string. Cannot combine with FLAG\_FIND\_OPEN\_FILTER or FLAG\_FIND\_OUTPUT. |
 | FLAG\_FIND\_OPEN\_FILTER | Directly opens the document that includes the specified string, and set the specified string as the filter. Cannot combine with FLAG\_FIND\_OPEN\_DIRECT or FLAG\_FIND\_OUTPUT. |
 | FLAG\_FIND\_OUTPUT | Displays the Find in Files results as a list in the Output Bar. Cannot combine with FLAG\_FIND\_OPEN\_DIRECT or FLAG\_FIND\_OPEN\_FILTER. |
 | FLAG\_FIND\_OUTPUT\_ENCODING | Appends encoding names to file names. |
-| FLAG\_FIND\_MULTI | Performs **Bulk Find/Replace in Files**. If this is not specified, performs **Batch Find/Replace in Files**. When replacing, this flag must be combined with FLAG\_REPLACE\_KEEP\_OPEN, and Window Tabs must be enabled. |
+| FLAG\_FIND\_MULTI | Performs **Bulk Find/Replace in Files**. If this is not specified, performs **Batch Find/Replace in Files**. When replacing, this flag must be combined with FLAG\_REPLACE\_KEEP\_OPEN, and Window Tabs must be enabled. Supported on Version 21.7 or later. |
 | FLAG\_FIND\_SEPARATE\_CRLF | Treats CR and LF separately. |
 | FLAG\_FIND\_SHOW\_IGNORED | Shows ignored files in the results. |
 | FLAG\_REPLACE\_BACKUP | Saves the backups. Cannot be combined with FLAG\_REPLACE\_KEEP\_OPEN. |
@@ -55,16 +55,16 @@ Additionally, you may specify one of the following values.
 
 | Value | Meaning |
 | --- | --- |
-| FLAG\_FIND\_FILE\_AND\_MATCHED | File names and matched strings will be displayed. |
-| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | File names, line numbers and matched strings will be displayed. |
+| FLAG\_FIND\_FILE\_AND\_MATCHED | File names and matched strings will be displayed. Supported on Version 20.4 or later. |
+| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | File names, line numbers and matched strings will be displayed. Supported on Version 20.4 or later. |
 | FLAG\_FIND\_FILENAMES\_ONLY | Only file names will be displayed and the whole lines containing the searched string will not be displayed as results. |
 | FLAG\_FIND\_LINE\_ONLY | Only the whole lines containing the searched string will be displayed as results. |
 | FLAG\_FIND\_MATCHED\_ONLY | Only the matched strings will be displayed as results. |
-| FLAG\_FIND\_TRUNCATE | File names, line numbers and matched lines will be displayed. Long lines will be truncated. |
+| FLAG\_FIND\_TRUNCATE | File names, line numbers and matched lines will be displayed. Long lines will be truncated. Supported on Version 25.4 or later. |
 
 `nTotalCount`
 
-On return, this field will contain the total number of the occurrences of the matched string in all the searched files. If this is not used for replacing in files, the return value is the total number of lines containing matched strings in all the searched files.
+On return, this field will contain the total number of the occurrences of the matched string in all the searched files. If this is not used for replacing in files, the return value is the total number of lines containing matched strings in all the searched files. This field is not changed if an error occurs.
 
 `pszPath`
 
@@ -84,7 +84,7 @@ specify multiple files, use semicolons (;) to separate them.
 
 `nCP`
 
-Specifies a code page by which a file is opened.
+Specifies a code page by which a file is opened. If this is 0, the encoding specified in the configuration for each file is used.
 
 | Value | Meaning |
 | --- | --- |
@@ -116,6 +116,8 @@ This field will be filled with the result value where the negative value indicat
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | An incorrect format of a number/IP address range was detected. |
 | E\_REGEX\_UNKNOWN | An unknown error occurred in the regular expression engine. |
+| E\_ABORT | The user aborted the search. |
+| E\_INVALIDARG | The backup folder cannot be used. |
 
 ## Version
 

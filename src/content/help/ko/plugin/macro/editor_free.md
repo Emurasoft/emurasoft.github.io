@@ -2,6 +2,8 @@
 
 지정한 플러그 인을 해제합니다. 이 인라인 함수를 사용하거나 [EE\_FREE](../message/ee_free) 메시지를 명시적으로 보낼 수 있습니다.
 
+EmEditor는 플러그 인의 참조 수를 확인하지 않습니다. 다른 플러그 인이 사용할 가능성이 있으면 먼저 [EE\_GET\_REF](../message/ee_get_ref)로 참조 수를 확인하십시오. 플러그 인은 자기 자신을 해제하면 안 됩니다.
+
 ```cpp
 BOOL Editor_Free( HWND hwnd, ATOM atom );
 ```

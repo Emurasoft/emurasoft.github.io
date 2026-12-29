@@ -1,6 +1,6 @@
 # Editor\_SetSelTypeEx
 
-設定選區狀態的類型。您能直接用該內嵌函式或明確地傳送
+設定選取範圍狀態的類型。您能直接用該內嵌函式或明確地傳送
 the [EE\_SET\_SEL\_TYPE message](../message/ee_set_sel_type).
 
 ```cpp
@@ -15,7 +15,7 @@ void Editor_SetSelTypeEx( HWND hwnd, BOOL bNeedAlways, UINT nSelType );
 
 `bNeedAlways`
 
-如果該參數是 TRUE，您能設定選區狀態的類型即使沒有選取任何文字。如果該參數是 FALSE，SEL\_TYPE\_NONE 將會取消對選擇部分的選取。
+此參數只有在 `nSelType` 為 SEL\_TYPE\_NONE 時才有作用。如果是 FALSE，會取消選取。如果是 TRUE，只會重設選取模式，選取的文字會保持選取狀態。
 
 `nSelType`
 
@@ -23,7 +23,7 @@ void Editor_SetSelTypeEx( HWND hwnd, BOOL bNeedAlways, UINT nSelType );
 
 | 值 | 含義 |
 | --- | --- |
-| SEL\_TYPE\_NONE | 沒有選擇。 |
+| SEL\_TYPE\_NONE | 沒有選擇。請參閱 `bNeedAlways`。 |
 | SEL\_TYPE\_CHAR | 流選取模式。 |
 | SEL\_TYPE\_LINE | 行選取模式。 |
 | SEL\_TYPE\_BOX | 垂直選取模式。 |

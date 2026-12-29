@@ -12,7 +12,7 @@ lParam = (LPARAM) (TOOLBAR_INFO*) pToolbarInfo;
 
 `pToolbarInfo`
 
-[TOOLBAR\_INFO構造体](../structure/toolbar_info) に指示します。
+[TOOLBAR\_INFO 構造体](../structure/toolbar_info) へのポインターを指定します。
 
 ## 戻り値
 

@@ -17,7 +17,7 @@ typedef struct _GET_COLOR_INFO {
 
 `cbSize`
 
-\[In\] データ構造体をバイト単位で指定します。 [EE\_GET\_COLOR](../message/ee_get_color) メッセージを送信する前に、sizeof( GET\_COLOR\_INFO ) を指定します。
+\[In\] データ構造体のサイズをバイト単位で指定します。 [EE\_GET\_COLOR](../message/ee_get_color) メッセージを送信する前に、sizeof( GET\_COLOR\_INFO ) を指定します。
 
 `bFind`
 

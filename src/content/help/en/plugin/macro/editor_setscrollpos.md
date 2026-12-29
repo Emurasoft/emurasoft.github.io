@@ -15,7 +15,7 @@ Specifies the window handle of the view or frame of EmEditor.
 `pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the scroll bar positions. The
-cursor position will not be changed.
+cursor position will not be changed. `y` is the number of display lines scrolled down, and `x` is the number of columns scrolled to the right. Both begin at 0. If heading lines are fixed at the top, add their number to `y` to get the first display line that scrolls. Nothing happens if one of them is negative. If a position is beyond the end, the end is used.
 
 ## Return Values
 

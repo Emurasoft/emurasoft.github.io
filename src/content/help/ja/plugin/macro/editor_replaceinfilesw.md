@@ -1,7 +1,7 @@
 # Editor\_ReplaceInFilesW
 
-指定するパスの複数のファイルから Unicode 文字列を置換します。このインライン関数は使用されなくなります。新しいプラグインは、 [Editor\_ReplaceInFiles インライン関数](editor_replaceinfiles) を使用してください。このメッセージを直接送るか、または
-[EE\_REPLACE\_IN\_FILESW メッセージ](../message/ee_replace_in_filesw) を使うことができます。
+指定するパスの複数のファイル内の Unicode 文字列を置換します。このインライン関数は使用されなくなります。新しいプラグインは、 [Editor\_ReplaceInFiles インライン関数](editor_replaceinfiles) を使用してください。このインライン関数を使うか、または
+[EE\_REPLACE\_IN\_FILESW メッセージ](../message/ee_replace_in_filesw) を直接送ることができます。
 
 ```cpp
 BOOL Editor_ReplaceInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );

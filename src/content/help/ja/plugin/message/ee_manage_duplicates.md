@@ -17,7 +17,7 @@ lParam = (LPARAM) (MANAGE_DUPLICATES_INFO*) pManageDuplicatesInfo;
 
 ## 戻り値
 
-戻り値は HRESULT 値になります。0 以上の整数は成功を意味し、0 未満の整数は失敗を意味します。
+戻り値は HRESULT 値になります。0 以上の整数は成功を意味し、0 未満の整数は失敗を意味します。文書にフィルターがかけられている場合など、何も変更されなかった場合、戻り値は S\_FALSE になります。高速ビュー モードでは、MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY が指定されている場合、または行を削除する操作で編集が有効でない場合、戻り値は E\_NOTIMPL になります。
 
 ## バージョン
 

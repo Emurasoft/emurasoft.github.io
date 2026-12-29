@@ -6,6 +6,7 @@
 | --- | --- | --- |
 | 語言 | JavaScript、VBScript 等 | C++ |
 | 需要的工具 | 只需要 EmEditor | Visual Studio |
+| EmEditor Free | 可以錄製和執行巨集 | 不會載入外掛程式 |
 | 變更和測試 | 編輯巨集，然後執行 | 建置 DLL，然後重新啟動 EmEditor |
 | 速度 | 足以應付大多數工作 | 必須處理每個字元或每一行時速度較快 |
 | 自己的視窗 | 僅限訊息、[輸入方塊](../macro/tutorial/tutorial_input)和[功能表](../macro/tutorial/tutorial_menu) | 任何 Windows 控制項、自訂列和工具列 |

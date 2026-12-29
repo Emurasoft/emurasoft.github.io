@@ -16,7 +16,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nLen`
 
-Specifies the character length of the selection.
+Specifies the length of the selection in characters. CR+LF counts as two characters. The new selection begins at the beginning of the current selection, or at the cursor position if nothing is selected. If this parameter is 0, the selection is canceled, and the cursor moves to its beginning.
 
 ## Return Values
 

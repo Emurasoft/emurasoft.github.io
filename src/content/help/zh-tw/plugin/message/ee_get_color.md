@@ -1,6 +1,6 @@
 # EE\_GET\_COLOR
 
-檢索指定部分的文字、背景顏色以及樣式。您能明確地送出該資訊或用 [Editor\_GetColor](../macro/editor_getcolor) 內嵌函式。
+檢索指定部分的文字、背景顏色以及樣式。您能明確地傳送該訊息或用 [Editor\_GetColor](../macro/editor_getcolor) 內嵌函式。
 
 ```cpp
 EE_GET_COLOR

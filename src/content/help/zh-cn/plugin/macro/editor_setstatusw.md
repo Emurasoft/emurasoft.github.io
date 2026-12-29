@@ -2,6 +2,8 @@
 
 在状态栏上显示一条 Unicode 消息。你能直接用该内联函数或明确地发送 [EE\_SET\_STATUSW](../message/ee_set_statusw) 消息。
 
+如果状态栏已隐藏，则不执行任何操作。
+
 ```cpp
 void Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
 ```
@@ -22,11 +24,11 @@ void Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
 
 | 值 | 含义 |
 | --- | --- |
-| STATUS\_FLAG\_NONE | 用正常颜色显示消息。 |
-| STATUS\_FLAG\_MESSAGE | 用默认高亮颜色显示消息。 |
-| STATUS\_FLAG\_WARNING | 用黄色背景显示消息。 |
-| STATUS\_FLAG\_ERROR | 用红色背景显示消息。 |
-| STATUS\_FLAG\_ERASE\_SHORTLY | 显示消息约一秒钟后将其清除。 |
+| STATUS\_FLAG\_NONE | 用正常颜色显示消息。支持 Version 22.1.3 或之后的版本。 |
+| STATUS\_FLAG\_MESSAGE | 用默认高亮颜色显示消息。支持 Version 22.1.3 或之后的版本。 |
+| STATUS\_FLAG\_WARNING | 用黄色背景显示消息。支持 Version 22.1.3 或之后的版本。 |
+| STATUS\_FLAG\_ERROR | 用红色背景显示消息。支持 Version 22.1.3 或之后的版本。 |
+| STATUS\_FLAG\_ERASE\_SHORTLY | 显示消息约一秒钟后将其清除。支持 Version 22.1.3 或之后的版本。 |
 
 ## 返回值
 

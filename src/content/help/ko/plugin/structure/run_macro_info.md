@@ -43,7 +43,7 @@ typedef struct _RUN_MACRO_INFO {
 
 | 값 | 의미 |
 | --- | --- |
-| MACRO\_SYNC\_ONLY | 매크로를 동기적으로 실행합니다. |
+| MACRO\_SYNC\_ONLY | 매크로를 동기적으로 실행합니다. 버전 22.2 이상에서 지원됩니다. |
 
 `nDefMacroLang`
 
@@ -52,21 +52,21 @@ typedef struct _RUN_MACRO_INFO {
 | 값 | 의미 |
 | --- | --- |
 | MACRO\_LANG\_JSCRIPT | 매크로가 JScript입니다. |
-| MACRO\_LANG\_V8 | 매크로가 V8입니다. |
+| MACRO\_LANG\_V8 | 매크로가 V8입니다. 버전 22.1 이상에서 지원됩니다. |
 | MACRO\_LANG\_VBSCRIPT | 매크로가 VBScript입니다. |
 | MACRO\_LANG\_UNKNOWN | 매크로 언어를 알 수 없습니다. |
 
 `ptOrgPos`
 
-매크로의 원래 위치를 지정합니다.
+매크로가 `Interface` 개체의 `x` 및 `y` 속성으로 읽는 위치를 0부터 시작하는 값으로 지정합니다. 매크로는 1부터 시작하는 값을 받습니다. 필요하지 않으면 { 0, 0 }을 지정하십시오.
 
 `ptCodePos`
 
-매크로의 코드 위치를 지정합니다.
+문서에서 매크로 텍스트가 있는 위치를 0부터 시작하는 값으로 지정합니다. EmEditor는 이 위치를 오류의 위치에 더합니다. 텍스트가 문서의 일부가 아니면 { 0, 0 }을 지정하십시오.
 
 `ptErrorPos`
 
-매크로의 오류 위치를 지정합니다.
+출력. 반환 값이 S\_EDIT\_TEMP이면 오류의 0부터 시작하는 위치를 받습니다. 그렇지 않으면 변경되지 않습니다.
 
 `hstrResult`
 

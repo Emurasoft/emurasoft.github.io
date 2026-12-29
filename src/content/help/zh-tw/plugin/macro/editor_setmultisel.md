@@ -1,6 +1,6 @@
 # Editor\_SetMultiSel
 
-當多個選取內容可用時，設定指定的選取內容的資訊。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 訊息。
+當多個選取範圍可用時，設定指定的選取範圍的資訊。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 訊息。
 
 ```cpp
 UINT_PTR Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo );
@@ -14,7 +14,7 @@ UINT_PTR Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo 
 
 `iSel`
 
-將設定其資訊的選取內容的索引。
+將設定其資訊的選取範圍的索引，從零開始。選取範圍從文件的頂端開始依序排列。
 
 `pSelInfo`
 
@@ -23,7 +23,7 @@ UINT_PTR Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo 
 
 ## 返回值
 
-如果設定了指定的選取內容資訊，則為 TRUE。如果選取內容不是多選模式或函式中發生錯誤，則返回值為 FALSE。在快速檢視模式中，返回值也是 FALSE。
+如果設定了指定的選取範圍資訊，則為 TRUE。如果不是多重選取模式或函式中發生錯誤，則返回值為 FALSE。在快速檢視模式中，返回值也是 FALSE。如果新的選取範圍與其他選取範圍重疊，它們會合併，選取範圍的數目會減少。如果您將選取範圍移動到另一個選取範圍之後或之前，索引會改變。
 
 ## 範例
 

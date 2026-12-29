@@ -26,8 +26,9 @@ lParam = 0;
 | E\_NOT\_MDI | 必須啟用 Tab。 |
 | E\_ABORT | 被使用者中止。 |
 | E\_INVALIDARG | 旗標的組合無效。 |
-| S\_OK | 已重設比較 (COMPARE\_RESET)。 |
+| S\_OK | 已重設比較 (COMPARE\_RESET)，或已顯示文件而不進行比較 (COMPARE\_SYNC\_SCROLL\_ONLY 或 COMPARE\_SPLIT\_VIEW\_ONLY)。 |
 | S\_DIFF | 兩個文件不相同。 |
+| E\_DIFF | 兩個文件不相同。如果指定了 COMPARE\_QUICK 且行數不同，則會返回此負值，而不是 S\_DIFF。 |
 | S\_MATCHED | 兩個文件相同。 |
 | S\_MATCHED\_IGNORED | 除了被忽略的地方外，兩個文件是相同的。 |
 

@@ -17,6 +17,7 @@ BOOL CMyFrame::PreTranslateMessage( HWND hwndView, MSG* pMsg )
 {
 	if( pMsg->message != WM_KEYDOWN || pMsg->wParam != VK_TAB || pMsg->hwnd != hwndView )  return FALSE;
 	if( GetKeyState( VK_CONTROL ) < 0 || GetKeyState( VK_SHIFT ) < 0 )  return FALSE;
+	if( Editor_GetSelTypeEx( hwndView, FALSE ) != SEL_TYPE_NONE )  return FALSE;   // 文字列が選択されている: TAB キーは選択した文字列を置き換えるか、インデントする
 
 	struct { LPCWSTR pszShort; LPCWSTR pszLong; } const list[] = {
 		{ L"btw", L"by the way" },

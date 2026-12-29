@@ -1,6 +1,6 @@
 # Editor\_GetMultiSel
 
-다중 선택을 사용할 수 있을 때 지정한 선택 영역의 정보를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 메시지를 명시적으로 보낼 수 있습니다.
+선택 영역이 여러 개 있을 때 지정한 선택 영역의 정보를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 UINT_PTR Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
@@ -14,7 +14,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `iSel`
 
-정보를 가져올 선택 영역의 인덱스입니다. -1을 지정하면 선택 영역의 개수가 반환됩니다.
+정보를 가져올 선택 영역의 0부터 시작하는 인덱스입니다. 선택 영역의 순서는 문서의 위쪽부터입니다. -1을 지정하면 선택 영역의 개수가 반환됩니다. 다중 선택이 없으면 텍스트가 선택되어 있어도 개수는 0입니다. 이 경우에는 [Editor\_GetSelStart](editor_getselstart)와 [Editor\_GetSelEnd](editor_getselend)를 사용하십시오.
 
 `pSelInfo`
 

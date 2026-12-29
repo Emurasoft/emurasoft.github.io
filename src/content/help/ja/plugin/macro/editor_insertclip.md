@@ -1,6 +1,6 @@
 # Editor\_InsertClip
 
-クリップボード履歴にある特定の位置にテキストを入力します。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
+クリップボード履歴の指定した位置にテキストを挿入します。このインライン関数を使うか、または [EE\_CLIP\_HISTORY](../message/ee_clip_history) メッセージを直接送ることができます。
 
 ```cpp
 UINT Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
@@ -14,7 +14,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `pszText`
 
-挿入されたテキストを指定します。
+挿入するテキストを指定します。
 
 `iPos`
 
@@ -22,14 +22,14 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `nFlags`
 
-挿入するテキストのフォーマットを指定します。
+挿入するテキストのフォーマットを指定します。`iPos` が 0 の場合、クリップボードの内容も、クリップボード履歴の最初の項目に置換されます。これを防ぐには、CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP を組み合わせてください。
 
 | 値 | 説明 |
 | --- | --- |
-| SEL\_TYPE\_CHAR | 文字単位で通常に選択されています。 |
-| SEL\_TYPE\_LINE | 行単位で選択されています。 |
-| SEL\_TYPE\_BOX | 箱型選択されています。 |
-| SEL\_TYPE\_CELL | CSV 文書のセル単位で選択されています。 |
+| SEL\_TYPE\_CHAR | クリップボードのフォーマットは通常のテキストです。 |
+| SEL\_TYPE\_LINE | クリップボードのフォーマットは行単位のテキストです。 |
+| SEL\_TYPE\_BOX | クリップボードのフォーマットは箱型選択のテキストです。 |
+| SEL\_TYPE\_CELL | クリップボードのフォーマットは CSV 文書のセルです。 |
 
 ## 戻り値
 

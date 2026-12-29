@@ -1,6 +1,6 @@
 # CUSTOM\_BAR\_CLOSE\_INFO
 
-Used by [EVENT\_CUSTOM\_BAR\_CLOSED event](../event/index).
+Used by the EVENT\_CUSTOM\_BAR\_CLOSING and EVENT\_CUSTOM\_BAR\_CLOSED [events](../event/index).
 
 ```cpp
 typedef struct _CUSTOM_BAR_CLOSE_INFO {
@@ -29,7 +29,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 `dwFlags`
 
-\[out\] The reason that the custom bar is closed.
+\[in\] The reason that the custom bar is closed.
 
 | Value | Meaning |
 | --- | --- |

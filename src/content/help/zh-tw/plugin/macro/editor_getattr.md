@@ -15,11 +15,11 @@ BOOL Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
 
 `pAI`
 
-指標至 [ATTR\_INFO](../structure/attr_info) 結構。
+指標指向 [ATTR\_INFO](../structure/attr_info) 結構。
 
 ## 返回值
 
-返回值是 TRUE 如果成功，或 FALSE 如果不成功。
+如果成功，返回值是 TRUE；如果不成功，返回值是 FALSE。
 
 ## 範例
 

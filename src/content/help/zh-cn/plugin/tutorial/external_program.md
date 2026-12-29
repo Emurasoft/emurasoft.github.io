@@ -35,7 +35,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 ## 用输出替换选区
 
-使用 `FLAG_INSERT_VIEW` 时，输出会写入文档，而不是输出栏。命令行中第一行之后的所有内容都是程序的输入。此示例将所选文本发送到 Python 脚本，并用脚本的输出替换选区。
+使用 `FLAG_INSERT_VIEW` 时，输出会写入文档，而不是输出栏。命令中第一行之后的所有内容都是程序的输入。此示例将所选文本发送到 Python 脚本，并用脚本的输出替换选区。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

@@ -1,6 +1,6 @@
 # Editor\_LineFromChar
 
-지정한 문자 인덱스(일련 위치)를 포함하는 줄의 인덱스를 가져옵니다. 문자 인덱스는 전체 텍스트의 시작부터 센 문자의 0부터 시작하는 인덱스입니다. 이 인라인 함수를 사용하거나 [EE\_LINE\_FROM\_CHAR](../message/ee_line_from_char) 메시지를 명시적으로 보낼 수 있습니다.
+지정한 문자 인덱스(일련 위치)를 포함하는 줄의 인덱스를 가져옵니다. 문자 인덱스는 전체 텍스트의 시작부터 센 문자의 0부터 시작하는 인덱스입니다. 개행도 셉니다. CR+LF는 두 문자로, CR만 또는 LF만은 한 문자로 셉니다. 이 인라인 함수를 사용하거나 [EE\_LINE\_FROM\_CHAR](../message/ee_line_from_char) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 UINT_PTR Editor_LineFromChar( HWND hwnd, int nLogical, UINT_PTR nSerialIndex );

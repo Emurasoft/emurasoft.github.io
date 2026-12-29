@@ -28,7 +28,7 @@ typedef struct _RUN_MACRO_INFO {
 
 `pszText`
 
-在記憶體中指定您想要執行的一段巨集文字。
+指定記憶體中您想要執行的一段巨集文字。
 
 `nFlags`
 
@@ -43,7 +43,7 @@ typedef struct _RUN_MACRO_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| MACRO\_SYNC\_ONLY | 同步執行巨集。 |
+| MACRO\_SYNC\_ONLY | 同步執行巨集。支援 22.2 或之後的版本。 |
 
 `nDefMacroLang`
 
@@ -52,25 +52,25 @@ typedef struct _RUN_MACRO_INFO {
 | 值 | 含義 |
 | --- | --- |
 | MACRO\_LANG\_JSCRIPT | 該巨集是 JScript。 |
-| MACRO\_LANG\_V8 | 該巨集是 V8。 |
+| MACRO\_LANG\_V8 | 該巨集是 V8。支援 22.1 或之後的版本。 |
 | MACRO\_LANG\_VBSCRIPT | 該巨集是 VBScript。 |
 | MACRO\_LANG\_UNKNOWN | 該巨集語言未知。 |
 
 `ptOrgPos`
 
-指定巨集的原始位置。
+指定巨集透過其 `Interface` 物件的 `x` 和 `y` 屬性讀取的位置，從零開始。巨集取得的值則從 1 開始。如果您不需要，請指定 { 0, 0 }。
 
 `ptCodePos`
 
-指定巨集的代碼位置。
+指定巨集文字在您的文件中的位置，從零開始。EmEditor 會將它加到錯誤的位置。如果文字不是文件的一部分，請指定 { 0, 0 }。
 
 `ptErrorPos`
 
-接收巨集的錯誤位置。
+輸出。如果返回值是 S\_EDIT\_TEMP，則接收錯誤的位置，從零開始。否則，不會變更。
 
 `hstrResult`
 
-輸出。接收控制代碼到巨集所返回的輸出字串中。呼叫方負責使用 GlobalFree 函式來釋放該控制代碼。
+輸出。接收巨集所返回的輸出字串的控制代碼。呼叫方負責使用 GlobalFree 函式來釋放該控制代碼。
 
 ## 支援版本
 

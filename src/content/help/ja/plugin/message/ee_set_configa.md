@@ -1,6 +1,6 @@
 # EE\_SET\_CONFIGA
 
-選択されている構成の名前をANSI文字列で設定します。このメッセージを直接送るか、 [Editor\_DocSetConfigA インライン関数](../macro/editor_docsetconfiga)、または
+ANSI文字列で指定する名前の構成に変更します。このメッセージを直接送るか、 [Editor\_DocSetConfigA インライン関数](../macro/editor_docsetconfiga)、または
 [Editor\_SetConfigA インライン関数](../macro/editor_setconfiga) を使うことができます。
 
 ```cpp
@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCSTR) szConfigName;
 
 `iDoc`
 
-対象となる文書のインデックスを指定します。wParam の上位ワードには 1 を基底とするインデックスを指定します。wParam の上位ワードが 0 の場合、現在アクティブな文書を対象とします。
+対象となる文書のタブのインデックスを指定します。タブの分割ウィンドウに 2 つの文書がある場合は、アクティブな文書を対象とします。wParam の上位ワードには 1 を基底とするインデックスを指定します。wParam の上位ワードが 0 の場合、現在アクティブな文書を対象とします。
 
 `szConfigName`
 

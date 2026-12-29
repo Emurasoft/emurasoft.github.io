@@ -15,7 +15,7 @@ BOOL Editor_LoadFileA( HWND hwnd, LOAD_FILE_INFO_EX* plfi, LPCSTR szFileName );
 
 `plfi`
 
-指標至一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileA 會使用組態的設定，而且該檔案會取代使用中的文件。
+指標指向一個 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 結構。如果該參數為空 (NULL)，Editor\_LoadFileA 會使用組態的設定，而且該檔案會取代使用中的文件。
 
 `szFileName`
 

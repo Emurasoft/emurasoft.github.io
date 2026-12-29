@@ -16,11 +16,11 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 
 `pGetLineInfo`
 
-指標至 [GET\_LINE\_INFO](../structure/get_line_info) 結構。
+指標指向 [GET\_LINE\_INFO](../structure/get_line_info) 結構。
 
 `szString`
 
-指標至會接收文字的緩衝區。
+指標指向會接收文字的緩衝區。
 
 `hDoc`
 
@@ -28,7 +28,7 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 
 `yLine`
 
-指定要檢索的文字的行號。
+指定要檢索的文字的行號，從零開始。該行必須存在。
 
 `pBuf`
 
@@ -40,14 +40,14 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 
 `flags`
 
-該參數的低字是以下值的組合。
+該參數的低位字組是以下值的組合。
 
 | 值 | 含義 |
 | --- | --- |
 | FLAG\_LOGICAL | 指定 `yLine` 參數為邏輯座標。如果未指定，則為顯示座標。 |
-| FLAG\_WITH\_CRLF | 在文字中新增返回碼。 |
+| FLAG\_WITH\_CRLF | 在文字中加入換行字元。 |
 
-該參數的高字會被忽略。目標文件由 `hDoc` 參數指定。
+該參數的高位字組會被忽略。目標文件由 `hDoc` 參數指定。
 
 `byteCrLf`
 

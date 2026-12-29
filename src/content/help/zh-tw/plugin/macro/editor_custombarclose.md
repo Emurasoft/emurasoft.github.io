@@ -18,7 +18,7 @@ BOOL Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 
 ## 返回值
 
-如果訊息成功，返回值為非零值。如果該訊息不成功，返回值為零。
+如果訊息成功，返回值為 TRUE。如果該訊息不成功，返回值為 FALSE。
 
 ## 範例
 

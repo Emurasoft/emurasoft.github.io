@@ -15,7 +15,7 @@ BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
 
 `pFindRegexInfo`
 
-指標至 [FIND\_REGEX\_INFO\_EX 結構](../structure/find_regex_info_ex) 或 [FIND\_REGEX\_INFO 結構](../structure/find_regex_info)。
+指標指向 [FIND\_REGEX\_INFO\_EX 結構](../structure/find_regex_info_ex) 或 [FIND\_REGEX\_INFO 結構](../structure/find_regex_info)。
 
 ## 返回值
 

@@ -24,12 +24,12 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 | --- | --- |
 | CSV\_HALF\_WIDTH | 假定所有字符为半角字符以提高速度。 |
 | CSV\_DISCARD\_UNDO | 丢弃撤消信息以提高速度。 |
-| CSV\_TRUNCATE\_UNFIT | 截断字符串如果字符串长于列宽。 |
-| CSV\_PROMPT\_INVALID | 发出警告如果检测到无效格式。 |
+| CSV\_TRUNCATE\_UNFIT | 如果字符串长于列宽，则截断字符串。支持 Version 23.0 或之后的版本。 |
+| CSV\_PROMPT\_INVALID | 如果检测到无效格式，则发出警告。支持 Version 23.0 或之后的版本。 |
 
 `nSepCount`
 
-如果当前文档是非 CSV 文档，并且要将当前固定列宽的文档转换为 CSV 文档，则此参数指定分隔符数，并且它必须与在 `pcxSepWidths` 参数中指定的数组大小相同。如果当前文档是 CSV 文档，则可忽略此参数。
+如果当前文档是非 CSV 文档，并且要将当前固定列宽的文档转换为 CSV 文档，则此参数指定分隔符数，并且它必须与在 `pcxSepWidths` 参数中指定的数组大小相同。如果当前文档是 CSV 文档，则忽略此参数。
 
 `pcxSepWidths`
 

@@ -1,6 +1,6 @@
 # Editor\_GetStatusW
 
-상태 표시줄에 표시된 유니코드 텍스트를 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_STATUSW 메시지](../message/ee_get_statusw)를 명시적으로 보낼 수 있습니다.
+상태 표시줄에 마지막으로 표시된 메시지를 유니코드 문자열로 가져옵니다. EmEditor가 파일을 연 후 표시하는 파일의 크기와 줄 수는 가져오지 않습니다. 이 인라인 함수를 사용하거나 [EE\_GET\_STATUSW 메시지](../message/ee_get_statusw)를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 UINT_PTR Editor_GetStatusW( HWND hwnd, LPCWSTR szStatus, UINT_PTR nBufSize );
@@ -22,7 +22,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 반환 값
 
-종료 null 문자를 포함하여 문자열을 받기에 충분한 버퍼의 크기를 문자 단위로 반환합니다.
+종료 null 문자를 포함하여 문자열을 받기에 충분한 버퍼의 크기를 문자 단위로 반환합니다. 상태 표시줄이 숨겨져 있으면 반환 값은 0입니다.
 
 ## 예시
 

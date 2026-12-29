@@ -1,6 +1,6 @@
 # Editor\_InsertA
 
-カーソル位置にANSI文字列を挿入します。このインライン関数を使うか、または [EE\_INSERT\_STRINGAメッセージ](../message/ee_insert_stringa) を直接送ることができます。
+カーソル位置にANSI文字列を挿入します。既存の文字列は上書きしません。このインライン関数を使うか、または [EE\_INSERT\_STRINGAメッセージ](../message/ee_insert_stringa) を直接送ることができます。
 
 ```cpp
 void Editor_InsertA( HWND hwnd, LPCSTR szString, bool bKeepDestReturnType = false );

@@ -14,7 +14,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `nEditID`
 
-閉じたい一時テキストの ID を指定します。
+閉じたい一時テキストの ID を指定します。ID に 0 を指定しないでください。0 を指定すると、EmEditor は、代わりにウィンドウの最初の通常の文書を使用します。
 
 ## 戻り値
 
@@ -25,19 +25,25 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 次の例では、文字列を新しいタブで開き、プラグインをもう一度実行するとタブを閉じます。
 
 ```cpp
-static UINT s_nTempID = 0;
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_nTempID == 0 ){
-		s_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+	if( m_nTempID == 0 ){
+		m_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
 	}
 	else {
-		Editor_CloseTemp( hwndView, s_nTempID );
-		s_nTempID = 0;
+		Editor_CloseTemp( hwndView, m_nTempID );
+		m_nTempID = 0;
 	}
 }
 ```
+
+クラスに次の行を追加します。
+
+```cpp
+UINT m_nTempID = 0;
+```
+
+ID はウィンドウごとに異なるため、静的変数ではなく、クラスのメンバーにします。
 
 このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
 

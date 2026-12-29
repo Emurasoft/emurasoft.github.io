@@ -18,7 +18,7 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 `cchBuf`
 
-以位元組為單位指定緩衝區大小，包括終止空字元。
+以字元為單位指定緩衝區大小，包括終止空字元。
 
 `pstrSrc`
 

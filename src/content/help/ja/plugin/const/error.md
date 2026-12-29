@@ -8,9 +8,9 @@
 | E\_DOCUMENT\_2\_NOT\_FOUND | 0xa0000002 | 第2文書が開かれていません。 |
 | E\_COLUMN\_1\_NOT\_FOUND | 0xa0000003 | 1列目が見つかりません。 |
 | E\_COLUMN\_2\_NOT\_FOUND | 0xa0000004 | 2列目が見つかりません。 |
-| E\_SELECT\_SYNTAX | 0xa0000005 | 選択文字列の中に構文エラーがあります。 |
-| E\_SELECT\_DOCUMENT\_NOT\_FOUND | 0xa0000006 | 選択文字列の中に指定した文書が見つかりません。 |
-| E\_SELECT\_COLUMN\_NOT\_FOUND | 0xa0000007 | 選択文字列の中に指定した列が見つかりません。 |
+| E\_SELECT\_SYNTAX | 0xa0000005 | 列を選択する文字列 (`pszSelect`) の中に構文エラーがあります。 |
+| E\_SELECT\_DOCUMENT\_NOT\_FOUND | 0xa0000006 | 列を選択する文字列 (`pszSelect`) の中に指定した文書が見つかりません。 |
+| E\_SELECT\_COLUMN\_NOT\_FOUND | 0xa0000007 | 列を選択する文字列 (`pszSelect`) の中に指定した列が見つかりません。 |
 | E\_DIFFERENT\_CSV\_MODE | 0xa0000008 | 2個の文書のCSVモードが異なります。 |
 | E\_NOT\_MDI | 0xa0000009 | タブを有効にするか、またはこのツールには異なる出力を選択する必要があります。 |
 | E\_WRITE\_TEMP\_FILE | 0xa000000a | 一時ファイル書き込みエラー。 |

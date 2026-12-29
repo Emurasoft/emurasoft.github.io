@@ -1,6 +1,6 @@
 # EE\_GET\_STATUSA
 
-检索显示在状态栏上的 ANSI 文本。你能明确地发送该消息或用 [Editor\_GetStatusA 内联函数](../macro/editor_getstatusa)。
+以 ANSI 字符串的形式检索上次显示在状态栏上的消息。不会检索 EmEditor 在打开文件后显示的文件大小和行数。你能明确地发送该消息或用 [Editor\_GetStatusA 内联函数](../macro/editor_getstatusa)。
 
 ```cpp
 EE_GET_STATUSA
@@ -16,7 +16,7 @@ lParam = (LPARAM) (LPSTR) szMessage;
 
 `szMessage`
 
-指定要检索字符串的缓冲区。如果指定的是空 (NULL)，返回足够的缓冲区大小来检索字符串。
+指定要检索字符串的缓冲区。如果指定的是空 (NULL)，返回足以检索字符串的缓冲区大小。
 
 ## 返回值
 

@@ -2,6 +2,8 @@
 
 释放一个指定的插件。你能直接用该内联函数或明确地发送 [EE\_FREE](../message/ee_free) 消息。
 
+EmEditor 不会检查插件的引用计数。如果其他插件可能正在使用该插件，请先用 [EE\_GET\_REF](../message/ee_get_ref) 检查引用计数。插件不得释放自身。
+
 ```cpp
 BOOL Editor_Free( HWND hwnd, ATOM atom );
 ```

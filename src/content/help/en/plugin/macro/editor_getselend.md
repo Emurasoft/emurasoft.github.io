@@ -24,10 +24,14 @@ Specifies one of the following values.
 | POS\_CELL\_LOGICAL | CSV Cell Unit (Logical Coordinates) |
 | POS\_CELL\_VIEW | CSV Cell Unit (Display Coordinates) |
 
+All positions begin at 0. With POS\_CELL\_LOGICAL and POS\_CELL\_VIEW, `x` is the column of the CSV, and `y` is the line.
+
 `pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive the ending character
-position of the selection.
+position of the selection. If nothing is selected, the cursor position is returned. If there are multiple selections, the beginning of the first selection and the end of the last selection are returned. To retrieve each selection, use [Editor\_GetMultiSel](editor_getmultisel).
+
+In the Cell Selection mode, use POS\_CELL\_LOGICAL or POS\_CELL\_VIEW to retrieve the first and the last selected cell. With the other values, the cursor position is returned.
 
 ## Return Values
 

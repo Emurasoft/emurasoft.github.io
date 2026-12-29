@@ -1,7 +1,6 @@
 # Editor\_GetStatusA
 
-ステータス バーに表示されている文字列をANSIで取得します。このインライン関数を使うか、または
-[EE\_GET\_STATUSA](../message/ee_get_statusa) メッセージを直接送ることができます。
+ステータス バーに最後に表示されたメッセージを、ANSI 文字列で取得します。EmEditor がファイルを開いた後に表示するファイルのサイズと行数は取得されません。このインライン関数を使うか、または [EE\_GET\_STATUSA](../message/ee_get_statusa) メッセージを直接送ることができます。
 
 ```cpp
 UINT_PTR Editor_GetStatusA( HWND hwnd, LPCSTR szStatus, UINT_PTR nBufSize );
@@ -13,14 +12,14 @@ UINT_PTR Editor_GetStatusA( HWND hwnd, LPCSTR szStatus, UINT_PTR nBufSize );
 
 EmEditor ビューまたはフレームのウィンドウ ハンドルを指定します。
 
-`szStatus`
-
-文字列を取得するバッファーを指定します。NULL を指定すると、文字列を取得するのに必要なバッファーの大きさを知ることができます。
-
 `nBufSize`
 
 文字列を取得するバッファーの大きさを、ヌル文字 ('\\0') を含めてバイト単位で指定します。 `szStatus` が NULL の場合は 0
 を指定する必要があります。バッファーのサイズが足りない場合、戻り値は 0 になり、バッファーの内容は無効です。
+
+`szStatus`
+
+文字列を取得するバッファーを指定します。NULL を指定すると、文字列を取得するのに必要なバッファーの大きさを知ることができます。
 
 ## 戻り値
 

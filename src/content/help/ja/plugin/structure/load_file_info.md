@@ -83,11 +83,11 @@ TRUEなら、UTF-8を検出します。
 
 | 定数 | 説明 |
 | --- | --- |
-| LFI\_ALLOW\_ASYNC\_OPEN | ファイルが非同期に開くことを許します。 |
+| LFI\_ALLOW\_ASYNC\_OPEN | ファイルを非同期で開くことを許可します。 |
 | LFI\_ALLOW\_NEW\_WINDOW | ファイルを新しいタブまたはウィンドウで開きます。このフラグがない場合、ファイルはアクティブな文書と置き換わり、その文書が変更されている場合は、保存するかどうかをユーザーに確認します。 |
-| LFI\_USE\_DISK\_MODE | ファイルを開く際、ディスク モードを使用します。 |
-| LFI\_DONT\_USE\_DISK\_MODE | ファイルを開く際、ディスク モードを使用しません。LFI\_USE\_DISK\_MODE も LFI\_DONT\_USE\_DISK\_MODE も指定されていない場合、EmEditor は開こうとするファイルのサイズによって自動的にディスク モードを使用するかどうかを選択します。 |
-| LFI\_DONT\_ADD\_RECENT | 最近使ったファイルにファイル パスを追加しません。 |
+| LFI\_USE\_DISK\_MODE | ファイルを開く際、ディスク モードを使用します。Version 17.8 以上で利用できます。Version 22.5 以前の `plugin.h` での名前は LFI\_USE\_TEMP\_FILE です。 |
+| LFI\_DONT\_USE\_DISK\_MODE | ファイルを開く際、ディスク モードを使用しません。LFI\_USE\_DISK\_MODE も LFI\_DONT\_USE\_DISK\_MODE も指定されていない場合、EmEditor は開こうとするファイルのサイズによって自動的にディスク モードを使用するかどうかを選択します。Version 17.8 以上で利用できます。Version 22.5 以前の `plugin.h` での名前は LFI\_DONT\_USE\_TEMP\_FILE です。 |
+| LFI\_DONT\_ADD\_RECENT | 最近使ったファイルにファイル パスを追加しません。Version 21.7 以上で利用できます。 |
 
 `xCursor`
 

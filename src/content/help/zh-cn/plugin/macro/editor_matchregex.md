@@ -1,6 +1,6 @@
 # Editor\_MatchRegex
 
-决定一个字符串是否与一个指定的正则表达式相匹配。你能直接用该内联函数或明确地发送 [EE\_MATCH\_REGEX](../message/ee_match_regex) 消息。
+判断一个字符串是否与一个指定的正则表达式相匹配。你能直接用该内联函数或明确地发送 [EE\_MATCH\_REGEX](../message/ee_match_regex) 消息。
 
 ```cpp
 int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO_EX* pMatchRegexInfo );
@@ -19,7 +19,7 @@ int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 
 ## 返回值
 
-如果一个字符串与指定的正则表达式相匹配，返回值是 TRUE。如果一个字符串与指定的正则表达式不匹配，返回值是 FALSE。如果正则表达式有语法错误或存在另一个严重错误，返回值是负数。
+如果整个字符串与指定的正则表达式相匹配，返回值是 TRUE。如果只有字符串的一部分匹配，或者字符串不匹配，返回值是 FALSE。如果正则表达式有语法错误或存在另一个严重错误，返回值是负数。
 
 ## 示例
 

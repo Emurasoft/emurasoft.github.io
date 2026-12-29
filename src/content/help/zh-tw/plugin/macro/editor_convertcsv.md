@@ -24,12 +24,12 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 | --- | --- |
 | CSV\_HALF\_WIDTH | 假定所有字元為半形字元以提高速度。 |
 | CSV\_DISCARD\_UNDO | 丟棄復原資訊以提高速度。 |
-| CSV\_TRUNCATE\_UNFIT | 截斷字串如果字串長於欄寬。 |
-| CSV\_PROMPT\_INVALID | 發出警告如果偵測到無效格式。 |
+| CSV\_TRUNCATE\_UNFIT | 如果字串長度超過欄寬，則截斷字串。支援 23.0 或之後的版本。 |
+| CSV\_PROMPT\_INVALID | 如果偵測到無效格式，則發出警告。支援 23.0 或之後的版本。 |
 
 `nSepCount`
 
-如果目前的文件是非 CSV 文件，並且要將目前的固定欄寬的文件轉換為 CSV 文件，則此參數指定分隔符號數，並且它必須與在 `pcxSepWidths` 參數中指定的陣列大小相同。如果目前的文件是 CSV 文件，則可忽略此參數。
+如果目前的文件是非 CSV 文件，並且要將目前的固定欄寬的文件轉換為 CSV 文件，則此參數指定分隔符號數，並且它必須與在 `pcxSepWidths` 參數中指定的陣列大小相同。如果目前的文件是 CSV 文件，則會忽略此參數。
 
 `pcxSepWidths`
 

@@ -1,6 +1,6 @@
 # Editor\_GetRedraw
 
-ウィンドウの再描画を行うかどうかフラグを取得します。このインライン関数を使うか、または [EE\_GET\_REDRAW メッセージ](../message/ee_get_redraw) を直接送ることができます。
+ウィンドウの再描画を行うかどうかのフラグを取得します。このインライン関数を使うか、または [EE\_GET\_REDRAW メッセージ](../message/ee_get_redraw) を直接送ることができます。
 
 ```cpp
 BOOL Editor_GetRedraw( HWND hwnd );

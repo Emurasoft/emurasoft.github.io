@@ -24,6 +24,8 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | POS\_CELL\_LOGICAL | CSV セル単位 (論理座標) |
 | POS\_CELL\_VIEW | CSV セル単位 (表示座標) |
 
+位置はすべて 0 から始まります。POS\_CELL\_LOGICAL と POS\_CELL\_VIEW の場合、`x` は CSV の列、`y` は行です。
+
 `pptPos`
 
 カーソル位置を格納するための [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。

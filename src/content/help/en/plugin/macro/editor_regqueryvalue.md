@@ -58,7 +58,7 @@ Specifies 0 or the following value.
 
 | Value | Meaning |
 | --- | --- |
-| REG\_QUERY\_DEFAULT | Retrieves the default value instead of the current value. This is supported only when `dwKey` is EEREG\_COMMON and `dwType` is REG\_DWORD. |
+| REG\_QUERY\_DEFAULT | Retrieves the default value instead of the current value. This is supported only when `dwKey` is EEREG\_COMMON and `dwType` is REG\_DWORD. Supported on Version 25.1.3 or later. |
 
 ## Return Values
 

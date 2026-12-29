@@ -3,6 +3,8 @@
 カーソル位置にUnicode文字列を上書きします。このインライン関数を使うか、または
 [EE\_INSERT\_STRINGWメッセージ](../message/ee_insert_stringw) を直接送ることができます。
 
+カーソルの後ろの文字を、文字列の文字数と同じ数だけ上書きします。上書きするのは行末までです。テキストが選択されている場合は、先に選択範囲を削除してから、その後ろの文字を上書きします。箱型選択と複数選択の場合は、選択範囲を置き換えるだけです。
+
 ```cpp
 void Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```

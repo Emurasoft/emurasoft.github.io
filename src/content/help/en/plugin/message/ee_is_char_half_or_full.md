@@ -33,7 +33,7 @@ character. (3) It can also count the total widths of the specified string. You c
 
 `pStr`
 
-(3) The UTF-16 string to be queried.
+(3) The UTF-16 string to be queried. A tab counts as 1.
 
 `cchStr`
 

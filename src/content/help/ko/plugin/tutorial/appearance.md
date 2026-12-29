@@ -35,7 +35,7 @@ END
 
 ## 체크 표시
 
-바가 있는 플러그 인처럼 켜고 끄는 플러그 인은 현재 상태를 표시할 수 있습니다. `QueryStatus`에서 `*pbChecked`를 설정하십시오. `QueryStatus`가 FALSE를 반환하면 플러그 인이 흐리게 표시됩니다.
+모음이 있는 플러그 인처럼 켜고 끄는 플러그 인은 현재 상태를 표시할 수 있습니다. `QueryStatus`에서 `*pbChecked`를 설정하십시오. `QueryStatus`가 FALSE를 반환하면 플러그 인이 흐리게 표시됩니다.
 
 ```cpp
 BOOL CMyFrame::QueryStatus( HWND hwndView, LPBOOL pbChecked )

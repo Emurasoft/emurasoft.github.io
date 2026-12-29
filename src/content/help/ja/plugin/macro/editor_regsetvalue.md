@@ -41,7 +41,7 @@ EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN または EEREG\_EMEDITORUSERS が選択�
 
 | 値 | 説明 |
 | --- | --- |
-| REG\_BINARY | 様々なフォームのバイナリ データ |
+| REG\_BINARY | 任意の形式のバイナリ データ |
 | REG\_DWORD | 32 ビット数 |
 | REG\_SZ | ヌル文字で終了する Unicode 文字列 |
 

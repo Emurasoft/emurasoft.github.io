@@ -29,6 +29,8 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 変更が無い場合には FALSE が返されます。それ以外では TRUE が返されます。ディスク モードで開かれた文書 (EI\_IS\_LARGE\_DOC が TRUE を返す文書) と、高速ビュー モードの文書は変更されません。
 
+EmEditor のアウトライン バーまたはアウトライン ガイドが開いている場合は、EmEditor が自動的にレベルを計算し、設定したレベルを置き換えます。
+
 ## 例
 
 次の例では、最初の 4 行のアウトラインのレベルを一度に設定します。1 行目と 3 行目を折りたたむことができます。
@@ -36,10 +38,9 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
 	BYTE aLevels[] = { 0, 1, 0, 1 };
 	Editor_SetOutlineArray( hwndView, 0, _countof( aLevels ), aLevels );
-	Editor_Redraw( hwndView, TRUE );
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );   // displays the new levels
 }
 ```
 

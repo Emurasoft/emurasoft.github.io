@@ -13,12 +13,14 @@ lParam = (LPARAM)0;
 
 `bNeedAlways`
 
-If this parameter is TRUE, EE\_GET\_SEL\_TYPE returns the type of selection status even if none is selected. If this parameter is FALSE, EE\_GET\_SEL\_TYPE returns SEL\_TYPE\_NONE if none is selected.
+If this parameter is TRUE, EE\_GET\_SEL\_TYPE returns the type of selection status even if none is selected. If this parameter is FALSE, EE\_GET\_SEL\_TYPE returns SEL\_TYPE\_NONE if none is selected. If this parameter is TRUE, SEL\_TYPE\_NONE is not returned, and the type is usually SEL\_TYPE\_CHAR if none is selected. To know whether text is selected, test SEL\_TYPE\_SELECTED.
 
 ## Return Values
 
 Returns a combination of the following values. SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, and SEL\_TYPE\_BOX cannot be combined. SEL\_TYPE\_KEYBOARD, SEL\_TYPE\_KEEP, SEL\_TYPE\_MULTI, and SEL\_TYPE\_SELECTED can be combined with other
 values. Use `(nSelType & SEL_TYPE_MASK)` to retrieve the type without these values. If bNeedAlways is TRUE and if text is selected, a logical sum with SEL\_TYPE\_SELECTED will be returned. If bNeedAlways is FALSE, SEL\_TYPE\_SELECTED will not be used.
+
+In the Cell Selection mode, selected cells are not reported while no cell is being edited: the type is the same as if none is selected. To retrieve the selected cells, use [Editor\_GetSelStart](../macro/editor_getselstart) and [Editor\_GetSelEnd](../macro/editor_getselend) with POS\_CELL\_LOGICAL.
 
 | Value | Meaning |
 | --- | --- |

@@ -2,6 +2,8 @@
 
 在指定位置的多个文件中搜索多个字符串。搜索文件列表将显示在当前窗口中。如果当前文档被修改，则会出现一条消息提示，要求将变更保存到当前文件。你能直接用该内联函数或明确地发送 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) 消息。
 
+如果指定了 FLAG\_FIND\_OUTPUT、FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER，则不会更改当前文档。
+
 ```cpp
 BOOL Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pBatchGrepInfo );
 ```

@@ -1,8 +1,6 @@
 # Editor\_GetDroppedFile
 
-最近ドロップされたファイルを取得します。このインライン関数を使うか、または
-
-[EE\_GET\_DROPPED\_FILE メッセージ](../message/ee_get_dropped_file) を直接送ることができます。
+最近ドロップされたファイルを取得します。このインライン関数を使うか、または [EE\_GET\_DROPPED\_FILE メッセージ](../message/ee_get_dropped_file) を直接送ることができます。
 
 ```cpp
 UINT Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
@@ -20,7 +18,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `pszBuf`
 
-ドロップされたファイル名を取得するバッファーを指定します。バッファー サイズは、MAX\_PATH の文字数である必要があります。nIndex に -1
+ドロップされたファイル名を取得するバッファーを指定します。バッファーは、少なくとも MAX\_PATH 文字の大きさが必要です。nIndex に -1
 を指定した場合、このパラメーターには NULL を指定することができます。
 
 ## 戻り値
@@ -30,7 +28,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 例
 
-次の例では、ウィンドウにドロップされたファイルのパスを挿入します。EmEditor はファイルも開きます。開かないようにするには、`UseDroppedFiles` で TRUE を返します。[ドロップされたファイルを処理する (チュートリアル)](../tutorial/dropped_files)を参照してください。
+次の例では、ウィンドウにドロップされたファイルのパスを挿入します。`UseDroppedFiles` が TRUE を返すため、EmEditor はファイルを開きません。この関数がない場合、EmEditor はイベントを送る前にファイルを開くため、パスは最後に開いたファイルに挿入されます。[ドロップされたファイルを処理する (チュートリアル)](../tutorial/dropped_files)を参照してください。
 
 ```cpp
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
@@ -44,6 +42,11 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 			Editor_InsertW( hwndView, L"\r\n" );
 		}
 	}
+}
+
+BOOL CMyFrame::UseDroppedFiles( HWND /*hwndView*/ )
+{
+	return TRUE;
 }
 ```
 

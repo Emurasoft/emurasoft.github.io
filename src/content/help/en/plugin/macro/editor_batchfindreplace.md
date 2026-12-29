@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `pBatchArray`
 
-Pointer to the array of [FIND\_REPLACE\_INFO structure](../structure/find_replace_info).
+Pointer to the array of [FIND\_REPLACE\_INFO structure](../structure/find_replace_info). If `pszReplace` of the first structure is NULL, the strings are only searched for. Otherwise, the strings are replaced, and FLAG\_REPLACE\_ALL must be specified in `nBatchFlags`. If `pszReplace` of another structure is NULL, the string is replaced with an empty string. `pszFind` cannot be NULL in any structure.
 
 `nBatchCount`
 
@@ -37,28 +37,29 @@ Specifies the number of FIND\_REPLACE\_INFO structures specified in `pBatchArray
 | FLAG\_FIND\_FILENAMES\_ONLY | Extracts only file names. Must be combined with FLAG\_FIND\_EXTRACT. Cannot be combined with FLAG\_FIND\_LINE\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. |
 | FLAG\_FIND\_LINE\_ONLY | Extracts only the whole lines containing the searched string. This has the same value as FLAG\_FIND\_OUTPUT\_DISPLAY. Must be combined with FLAG\_FIND\_EXTRACT. |
 | FLAG\_FIND\_MATCHED\_ONLY | Extracts only the matched strings. Must be combined with FLAG\_FIND\_EXTRACT. |
-| FLAG\_FIND\_FUZZY | Uses fuzzy matching. |
+| FLAG\_FIND\_FUZZY | Uses fuzzy matching. Supported on Version 22.0 or later. |
 | FLAG\_FIND\_LOOKAROUND | Looks around during selection only regular-expression searches. |
-| FLAG\_FIND\_MULTI | Performs **Bulk Find/Replace All**. If this is not specified, performs **Batch Find/Replace All**. |
+| FLAG\_FIND\_MULTI | Performs **Bulk Find/Replace All**. If this is not specified, performs **Batch Find/Replace All**. Supported on Version 21.7 or later. |
 | FLAG\_FIND\_NEXT | Searches the string downward from the cursor position. If this flag is not set, searches the string upward. |
 | FLAG\_FIND\_NO\_PROMPT | Suppresses displaying a dialog box even if no string is found. |
 | FLAG\_FIND\_OPEN\_DOC | Searches all open documents in the same frame window. |
 | FLAG\_FIND\_OUTPUT | Displays the Extract results as a list in the Output Bar. Must combine with FLAG\_FIND\_EXTRACT. |
 | FLAG\_FIND\_REGEX\_BOOST | Uses Boost.Regex as the regular expression engine. |
 | FLAG\_FIND\_REGEX\_ONIGMO | Uses Onigmo as the regular expression engine, using the Ruby syntax. |
-| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | Uses Onigmo as the regular expression engine, using the Perl syntax. |
+| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | Uses Onigmo as the regular expression engine, using the Perl syntax. Supported on Version 24.4 or later. |
 | FLAG\_FIND\_SEPARATE\_CRLF | Treats CR and LF separately. |
 | FLAG\_FIND\_SEL\_ONLY | Searches only in the selection. |
+| FLAG\_FIND\_SELECT\_ALL | Selects all matched strings. |
 | FLAG\_REPLACE\_ALL | Replaces all occurrences. |
 | FLAG\_REPLACE\_SEL\_ONLY | Replaces only in the selection when specified with FLAG\_REPLACE\_ALL. |
 
 `pnTotalCount`
 
-\[out\] Specifies a pointer to the variable that receives the number of occurrences when nBatchFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, or FLAG\_REPLACE\_ALL.
+\[out\] Specifies a pointer to the variable that receives the number of occurrences when nBatchFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, or FLAG\_REPLACE\_ALL. This parameter can be NULL. The variable is not changed if the function fails.
 
 ## Return Values
 
-Returns S\_OK if the searched string is found, S\_FALSE if not found. The return value is a negative value if an error occurs. The negative value includes E\_ABORT if a user cancels the search, and E\_FAIL if a fatal error occurs. E\_FAIL is also returned if the `cbSize` member of a structure is not valid, or if a batch replace is specified without FLAG\_REPLACE\_ALL. E\_INVALIDARG is returned if the specified flags cannot be used together.
+Returns S\_OK if the searched string is found, S\_FALSE if not found. The return value is a negative value if an error occurs. The negative value includes E\_ABORT if a user cancels the search, and E\_FAIL if a fatal error occurs. E\_FAIL is also returned if the `cbSize` member of a structure is not valid, or if a batch replace is specified without FLAG\_REPLACE\_ALL. E\_INVALIDARG is returned if the specified flags cannot be used together. E\_INVALIDARG is also returned if FLAG\_FIND\_SELECT\_ALL is specified and multiple selections are disabled. E\_NO\_SELECTION is returned if FLAG\_FIND\_SEL\_ONLY is specified and nothing is selected. In Fast View mode, if a string to replace with is specified, the return value is E\_NOTIMPL unless editing is enabled.
 
 ## Examples
 

@@ -30,7 +30,7 @@ int Editor_GetUnicodeName( HWND hwnd, LPWSTR pBuf, int cchBuf, LPCWSTR pstrSrc, 
 
 ## 返回值
 
-如果 `cchBuf` 是零，那返回值则是用字符数表示的一个会接收文本的缓冲区的必需大小，包括终止空字符。如果 `cchBuf` 不是零，返回值是复制到缓冲区的字符数，不包括终止空字符。如果 `pstrSrc` 为 NULL，返回值是 0。
+如果 `cchBuf` 是零，返回值是接收文本所需的缓冲区大小（以字符为单位），包括终止空字符。如果 `cchBuf` 不是零，返回值是复制到缓冲区的字符数，不包括终止空字符。如果 `pstrSrc` 为 NULL，返回值是 0。
 
 ## 示例
 

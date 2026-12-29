@@ -21,7 +21,7 @@ typedef struct _ATTR_INFO {
 
 `ptLogical`
 
-\[In\] 指定邏輯坐標中資訊能被檢索的位置。
+\[In\] 指定邏輯座標中資訊能被檢索的位置。
 
 `nFlags`
 
@@ -29,7 +29,7 @@ typedef struct _ATTR_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| AI\_NEED\_CONFIG\_SCOPE | 需要組態名稱 (範圍) 在使用中的文件上的指定位置處。 |
+| AI\_NEED\_CONFIG\_SCOPE | 需要使用中的文件上指定位置處的組態名稱 (範圍)。 |
 | AI\_NEED\_CONFIG\_DOC | 需要為使用中的文件選取的組態名稱。 |
 | AI\_NEED\_ATTR\_SUB | 需要指定位置處的屬性 (nAttr)。 |
 | AI\_NEED\_ALL | 需要以上全部資訊。 |
@@ -41,18 +41,18 @@ typedef struct _ATTR_INFO {
 | 值 | 含義 |
 | --- | --- |
 | ATTR\_NONE | 標準文字。 |
-| ATTR\_COMMENT | 一個注釋。 |
+| ATTR\_COMMENT | 一個註解。 |
 | ATTR\_DOUBLE\_QUOTE | 在雙引號內。 |
 | ATTR\_SINGLE\_QUOTE | 在單引號內。 |
 | ATTR\_TAG | 在一個標籤內。 |
 
 `szConfigScope`
 
-\[Out\] 該成員包含組態名稱 (範圍) 在使用中的文件上指定位置處，如果 nFlags 包含 AI\_NEED\_CONFIG\_SCOPE。
+\[In, Out\] 如果 nFlags 包含 AI\_NEED\_CONFIG\_SCOPE，該成員包含使用中的文件上指定位置處的組態名稱 (範圍)。每次呼叫之前，請將此成員設為空字串。否則，可能會保留舊的文字。
 
 `szConfigDoc`
 
-\[Out\] 該成員包含為使用中的文件選取的組態名稱如果 nFlags 包含 AI\_NEED\_CONFIG\_DOC。
+\[Out\] 如果 nFlags 包含 AI\_NEED\_CONFIG\_DOC，該成員包含為使用中的文件選取的組態名稱。
 
 ## 支援版本
 

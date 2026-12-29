@@ -22,7 +22,7 @@ Specifies sizeof( CONVERT\_INFO ).
 
 `nFlags`
 
-You can specify a combination of the following values.
+Specify one of the values from FLAG\_MAKE\_LOWER to FLAG\_SORT\_SPLIT\_STRINGS. These values cannot be combined with each other. You can combine the value with FLAG\_CONVERT\_SELECT\_ALL and the values after it.
 
 | Value | Meaning |
 | --- | --- |
@@ -40,8 +40,8 @@ You can specify a combination of the following values.
 | FLAG\_NORM\_FORM\_KD | Normalizes to Normalization Form KD. |
 | FLAG\_TRIM\_RIGHT | Deletes white spaces at the end of lines. |
 | FLAG\_TRIM\_LEFT | Deletes white spaces at the beginning of lines. |
-| FLAG\_INDENT | Indents the lines. |
-| FLAG\_UNINDENT | Unindents the lines. |
+| FLAG\_INDENT | Indents the lines. Supported on Version 24.0 or later. |
+| FLAG\_UNINDENT | Unindents the lines. Supported on Version 24.0 or later. |
 | FLAG\_ENCODE\_HTML\_CHAR\_REF | Encodes to HTML character references. |
 | FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | Encodes to HTML character entity references. |
 | FLAG\_DECODE\_HTML\_CHAR\_REF | Decodes HTML character references. |
@@ -55,11 +55,11 @@ You can specify a combination of the following values.
 | FLAG\_ENCODE\_BASE64\_UTF8 | Encodes with Base64 (UTF-8). |
 | FLAG\_DECODE\_BASE64 | Decodes Base64. |
 | FLAG\_DECODE\_BASE64\_UTF8 | Decodes Base64 (UTF-8). |
-| FLAG\_DECODE\_MIME\_BASE64 | Decodes MIME Base64. |
-| FLAG\_MARKDOWN\_TO\_HTML | Converts Markdown to HTML. |
-| FLAG\_HTML\_TO\_MARKDOWN | Converts HTML to Markdown. |
-| FLAG\_MARKDOWN\_TO\_TEXT | Converts Markdown to plain text. |
-| FLAG\_HTML\_TO\_TEXT | Converts HTML to plain text. |
+| FLAG\_DECODE\_MIME\_BASE64 | Decodes MIME Base64. Supported on Version 22.5.1 or later. |
+| FLAG\_MARKDOWN\_TO\_HTML | Converts Markdown to HTML. Supported on Version 25.0 or later. |
+| FLAG\_HTML\_TO\_MARKDOWN | Converts HTML to Markdown. Supported on Version 25.0 or later. |
+| FLAG\_MARKDOWN\_TO\_TEXT | Converts Markdown to plain text. Supported on Version 25.0 or later. |
+| FLAG\_HTML\_TO\_TEXT | Converts HTML to plain text. Supported on Version 25.0 or later. |
 | FLAG\_SORT\_SPLIT\_STRINGS | Sorts the strings split by `pszSeparator`, or removes their duplicates, as specified by `nSortFlags`. `pszSeparator` must not be empty, and `nSortFlags` must include SORT\_ENABLED and/or SORT\_DELETE\_DUPLICATE. |
 | FLAG\_CONVERT\_SELECT\_ALL | Converts the entire text. If this flag is not set, EE\_CONVERT\_EX converts the characters only in the selection. |
 | FLAG\_CONVERT\_KATA | Converts Katakana. |
@@ -72,6 +72,8 @@ You can specify a combination of the following values.
 | FLAG\_KOREAN\_WON | Converts U+005C (REVERSE SOLIDUS) to U+FFE6 (FULLWIDTH WON SIGN), and vice versa. |
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | Converts U+0027 (APOSTROPHE) to U+2019 (RIGHT SINGLE QUOTATION MARK), and vice versa. |
 | FLAG\_RIGHT\_DOUBLE\_QUOTATION | Converts U+0022 (QUOTATION MARK) to U+201D (RIGHT DOUBLE QUOTATION MARK), and vice versa. |
+
+If FLAG\_HAN\_TO\_ZEN or FLAG\_ZEN\_TO\_HAN is specified, one or more of FLAG\_CONVERT\_KATA, FLAG\_CONVERT\_ALPHANUMERIC, FLAG\_CONVERT\_MARK, FLAG\_CONVERT\_SPACE, FLAG\_CONVERT\_KANA\_MARK, and FLAG\_CONVERT\_CUSTOM must also be specified. Otherwise, the conversion fails.
 
 `pszCustomChars`
 

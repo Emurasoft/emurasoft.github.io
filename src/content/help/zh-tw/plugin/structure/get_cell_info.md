@@ -32,7 +32,7 @@ typedef struct _GET_CELL_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| CELL\_AUTO\_QUOTE | 檢視字串是否包含分隔符，換行符，或引號，跳過這些字元，必要時新增引號。 |
+| CELL\_AUTO\_QUOTE | 檢視字串是否包含分隔符，換行符，或引號，並在必要時逸出這些字元並新增引號。 |
 | CELL\_DONT\_QUOTE | 不做上述過程。 |
 | CELL\_ALWAYS\_QUOTE | 總是新增引號。 |
 

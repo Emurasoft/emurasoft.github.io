@@ -16,15 +16,17 @@ int Editor_GetSelType( HWND hwnd );
 
 返回一个下列值的组合。SEL\_TYPE\_NONE，SEL\_TYPE\_CHAR，SEL\_TYPE\_LINE，和 SEL\_TYPE\_BOX 不能相互组合。SEL\_TYPE\_KEYBOARD，SEL\_TYPE\_KEEP，和 SEL\_TYPE\_MULTI 能与其他值组合。使用 `(nSelType & SEL_TYPE_MASK)` 可以获得不含这些值的类型。
 
+在单元格选择模式下，如果没有正在编辑的单元格，则不会报告所选单元格：类型与没有选择任何内容时相同。要检索所选单元格，请使用带有 POS\_CELL\_LOGICAL 的 [Editor\_GetSelStart](editor_getselstart) 和 [Editor\_GetSelEnd](editor_getselend)。
+
 | 值 | 含义 |
 | --- | --- |
-| SEL\_TYPE\_NONE | 没有选取。 |
-| SEL\_TYPE\_CHAR | 字符被选取。 |
-| SEL\_TYPE\_LINE | 行被选取。 |
-| SEL\_TYPE\_BOX | 垂直选区被选取。 |
-| SEL\_TYPE\_KEYBOARD | 用键盘选取。 |
+| SEL\_TYPE\_NONE | 没有选择任何内容。 |
+| SEL\_TYPE\_CHAR | 字符被选择。 |
+| SEL\_TYPE\_LINE | 行被选择。 |
+| SEL\_TYPE\_BOX | 存在垂直选区。 |
+| SEL\_TYPE\_KEYBOARD | 用键盘选择。 |
 | SEL\_TYPE\_KEEP | 移动光标时保持选区。 |
-| SEL\_TYPE\_MULTI | 可以使用多重选区。 |
+| SEL\_TYPE\_MULTI | 存在多个选区。 |
 
 ## 示例
 

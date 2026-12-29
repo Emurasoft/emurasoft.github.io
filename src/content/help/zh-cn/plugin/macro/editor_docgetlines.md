@@ -15,7 +15,7 @@ UINT_PTR Editor_DocGetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
 
 `iDoc`
 
-指定目标文档的索引。如果指定值为 -1，当前活动文档会被设为目标文档。
+指定目标文档的标签页的索引（从零开始）。如果该标签页的拆分窗口中有两个文档，则以活动文档为目标。如果指定值为 -1，当前活动文档会被设为目标文档。
 
 `hDoc`
 
@@ -33,7 +33,7 @@ UINT_PTR Editor_DocGetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
 
 ## 返回值
 
-返回在 EmEditor 中的行数。如果最后的一行以回车结尾，那么最后的一行也会被算在内。如果文本为空，返回 1。
+返回文档的行数。如果最后的一行以回车结尾，那么最后的一行也会被算在内。如果文本为空，返回 1。
 
 ## 示例
 

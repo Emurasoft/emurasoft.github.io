@@ -24,6 +24,8 @@ Specifies one of the following values.
 | POS\_CELL\_LOGICAL | CSV Cell Unit (Logical Coordinates) |
 | POS\_CELL\_VIEW | CSV Cell Unit (Display Coordinates) |
 
+All positions begin at 0. With POS\_CELL\_LOGICAL and POS\_CELL\_VIEW, `x` is the column of the CSV, and `y` is the line.
+
 `pptPos`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the origin point of the
@@ -31,7 +33,7 @@ selection.
 
 ## Return Values
 
-Returns `S_OK` if successful. Returns `E_INVALIDARG` if `pptPos` is NULL or the specified cell position is invalid.
+Returns `S_OK` if successful. Returns `E_INVALIDARG` if `pptPos` is NULL, or if POS\_CELL\_LOGICAL or POS\_CELL\_VIEW is specified and the document is not in CSV mode.
 
 ## Examples
 

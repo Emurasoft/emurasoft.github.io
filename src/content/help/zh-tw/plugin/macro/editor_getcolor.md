@@ -1,6 +1,6 @@
 # Editor\_GetColor
 
-檢索指定部分的文字、背景顏色以及樣式。您能用內嵌函式或直接送出 [EE\_GET\_COLOR](../message/ee_get_color) 資訊。
+檢索指定部分的文字、背景顏色以及樣式。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_COLOR](../message/ee_get_color) 訊息。
 
 ```cpp
 BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, COLORREF* pclrBack, int* pnAttr );
@@ -14,7 +14,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 
 `bFind`
 
-指定 TRUE 如果檢索的顏色是尋找顏色；如果檢索的是其他部分的顏色，指定 FALSE。
+如果檢索的顏色是尋找顏色，指定 TRUE；如果檢索的是其他部分的顏色，指定 FALSE。
 
 `nIndex`
 
@@ -49,12 +49,12 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 | SMART\_COLOR\_FONT\_BOLD | 字型是粗體。 |
 | SMART\_COLOR\_FONT\_ITALIC | 字型是斜體。 |
 | SMART\_COLOR\_FONT\_WIGGLY | 字型彎曲。 |
-| SMART\_COLOR\_FONT\_DOTTED | 如果是行，指定的行帶虛線。 |
-| SMART\_COLOR\_FONT\_THICK\_LINE | 如果是行，指定的行是粗線。 |
+| SMART\_COLOR\_FONT\_DOTTED | 如果是線條，指定的線條為虛線。 |
+| SMART\_COLOR\_FONT\_THICK\_LINE | 如果是線條，指定的線條為粗線。 |
 
 ## 返回值
 
-返回值是 TRUE 如果透過的話，或 FALSE 如果未透過的話。
+如果成功，返回值是 TRUE；如果失敗，返回值是 FALSE。
 
 ## 範例
 

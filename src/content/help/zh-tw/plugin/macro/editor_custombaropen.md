@@ -1,6 +1,6 @@
 # Editor\_CustomBarOpen
 
-開啟自訂列。如果在同一位置已經開啟了其他自訂列，新的自訂列會作為標籤頁加入。如果同一用戶端視窗的自訂列已經開啟，EmEditor 會將其置於最前。您能直接用該內嵌函式或明確地傳送 [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) 訊息。
+開啟自訂列。如果在同一位置已經開啟了其他自訂列，新的自訂列會作為索引標籤加入。如果同一用戶端視窗的自訂列已經開啟，EmEditor 會將其置於最前。您能直接用該內嵌函式或明確地傳送 [EE\_CUSTOM\_BAR\_OPEN](../message/ee_custom_bar_open) 訊息。
 
 ```cpp
 UINT Editor_CustomBarOpen( HWND hwnd, CUSTOM_BAR_INFO* pCustomBarInfo );
@@ -14,11 +14,11 @@ UINT Editor_CustomBarOpen( HWND hwnd, CUSTOM_BAR_INFO* pCustomBarInfo );
 
 `pCustomBarInfo`
 
-指標至 [CUSTOM\_BAR\_INFO 結構](../structure/custom_bar_info)。
+指標指向 [CUSTOM\_BAR\_INFO 結構](../structure/custom_bar_info)。
 
 ## 返回值
 
-返回值是一個自訂列 ID。這個 ID 是必要的當用 Editor\_CustomBarClose 內嵌函式來關閉該自訂列時。如果訊息不成功，返回值則是零。如果同一用戶端視窗的自訂列已經開啟，則返回該自訂列的 ID。
+返回值是一個自訂列 ID。用 Editor\_CustomBarClose 內嵌函式關閉該自訂列時，需要這個 ID。如果訊息不成功，返回值則是零。如果同一用戶端視窗的自訂列已經開啟，則返回該自訂列的 ID。
 
 ## 範例
 

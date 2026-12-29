@@ -17,6 +17,7 @@ BOOL CMyFrame::PreTranslateMessage( HWND hwndView, MSG* pMsg )
 {
 	if( pMsg->message != WM_KEYDOWN || pMsg->wParam != VK_TAB || pMsg->hwnd != hwndView )  return FALSE;
 	if( GetKeyState( VK_CONTROL ) < 0 || GetKeyState( VK_SHIFT ) < 0 )  return FALSE;
+	if( Editor_GetSelTypeEx( hwndView, FALSE ) != SEL_TYPE_NONE )  return FALSE;   // 텍스트가 선택됨: TAB 키로 텍스트를 바꾸거나 들여씀
 
 	struct { LPCWSTR pszShort; LPCWSTR pszLong; } const list[] = {
 		{ L"btw", L"by the way" },
@@ -51,11 +52,11 @@ BOOL PreTranslateMessage( HWND hwndView, MSG* pMsg );
 ## 규칙
 
 - 이 함수는 마우스 이동을 포함한 모든 메시지에 대해 실행됩니다. 필요한 메시지가 아니면 즉시 반환하십시오.
-- `pMsg->hwnd`를 `hwndView`와 비교하십시오. 비교하지 않으면 사용자가 찾기 도구 모음이나 다른 바에서 입력하는 키도 플러그 인이 처리하게 됩니다.
+- `pMsg->hwnd`를 `hwndView`와 비교하십시오. 비교하지 않으면 사용자가 찾기 도구 모음이나 다른 모음에서 입력하는 키도 플러그 인이 처리하게 됩니다.
 - CTRL 키와 SHIFT 키는 `GetKeyState`로, ALT 키는 `WM_SYSKEYDOWN` 메시지로 확인하십시오.
 - 키를 실제로 처리한 경우에만 TRUE를 반환하십시오.
 
-플러그 인이 사용자 지정 바에 컨트롤이 있는 창을 표시하는 경우, 그 창의 키도 이 함수에서 처리합니다. 예시는 [사용자 지정 바 (튜토리얼)](custom_bar)에 있습니다.
+플러그 인이 사용자 지정 모음에 컨트롤이 있는 창을 표시하는 경우, 그 창의 키도 이 함수에서 처리합니다. 예시는 [사용자 지정 모음 (튜토리얼)](custom_bar)에 있습니다.
 
 ## 참조
 

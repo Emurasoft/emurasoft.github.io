@@ -41,7 +41,7 @@ EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN または EEREG\_EMEDITORUSERS が選択�
 
 | 値 | 説明 |
 | --- | --- |
-| REG\_BINARY | 様々なフォームのバイナリ データ |
+| REG\_BINARY | 任意の形式のバイナリ データ |
 | REG\_DWORD | 32 ビット数 |
 | REG\_SZ | ヌル文字で終了する Unicode 文字列 |
 
@@ -59,11 +59,11 @@ lpData パラメーターで指定されたバッファーのサイズをバイ�
 
 | 値 | 説明 |
 | --- | --- |
-| REG\_QUERY\_DEFAULT | 現在の値の代わりに既定値を取得します。これは `dwKey` が EEREG\_COMMON で、かつ `dwType` が REG\_DWORD の場合のみサポートされます。 |
+| REG\_QUERY\_DEFAULT | 現在の値の代わりに既定値を取得します。これは `dwKey` が EEREG\_COMMON で、かつ `dwType` が REG\_DWORD の場合のみサポートされます。Version 25.1.3 以上で利用できます。 |
 
 ## 戻り値
 
-成功すると ERROR\_SUCCESS に返します。失敗すると Winerror.h で定義された 0 でないエラー コードに返します。
+成功すると ERROR\_SUCCESS を返します。失敗すると Winerror.h で定義された 0 でないエラー コードを返します。
 
 ## 例
 

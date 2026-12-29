@@ -1,6 +1,6 @@
 # EE\_GET\_ATTR
 
-構成を取得して、指定した位置に返します。このメッセージを直接送るか、または [Editor\_GetAttrインライン関数](../macro/editor_getattr) を使うことができます。
+指定した位置の構成と属性を取得します。このメッセージを直接送るか、または [Editor\_GetAttrインライン関数](../macro/editor_getattr) を使うことができます。
 
 ```cpp
 EE_GET_ATTR

@@ -12,7 +12,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `nLogical`
 
-다음 값의 조합을 지정합니다.
+POS\_VIEW, POS\_LOGICAL\_\*, POS\_CELL\_\* 값 중 하나를 지정합니다. POS\_SCROLL\_\* 값과 조합할 수 있습니다.
 
 | 값 | 의미 |
 | --- | --- |
@@ -26,6 +26,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_SCROLL\_TOP | 커서 위치가 창의 맨 위가 됩니다. |
 | POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER 또는 POS\_SCROLL\_TOP과 함께 사용합니다. 새 커서 위치가 이미 보이는 경우에도 스크롤합니다. 버전 26.5.3 이하에서는 POS\_SCROLL\_CENTER를 이 플래그와 함께 지정하면, 빠른 보기 모드를 제외하고 커서 위치가 창의 맨 위로 이동합니다. |
 
+모든 위치는 0부터 시작합니다. POS\_CELL\_LOGICAL 및 POS\_CELL\_VIEW에서 `x`는 CSV의 열이고 `y`는 줄입니다.
+
 `bExtend`
 
 현재 선택 영역을 확장할지 여부를 결정합니다. `bExtend`가 TRUE이면 선택 영역의 활성 끝이 그 위치로 이동하고 기준 끝은 그대로 유지됩니다. 그렇지 않으면 양쪽 끝이 모두 지정한 위치로 이동합니다.
@@ -36,7 +38,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 반환 값
 
-성공하면 `S_OK`를 반환합니다. 지정한 셀 위치가 올바르지 않으면 `E_INVALIDARG`를 반환합니다. 지정한 줄이 존재하지 않으면 커서는 이동하지 않지만 `S_OK`를 반환합니다.
+성공하면 `S_OK`를 반환합니다. POS\_CELL\_LOGICAL 또는 POS\_CELL\_VIEW를 지정했는데 문서가 CSV 모드가 아니면 `E_INVALIDARG`를 반환합니다. 지정한 줄이 존재하지 않으면 커서는 이동하지 않지만 `S_OK`를 반환합니다.
 
 ## 버전
 

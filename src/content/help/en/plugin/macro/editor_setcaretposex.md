@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nLogical`
 
-Specifies one of the following values.
+Specifies one of the POS\_VIEW, POS\_LOGICAL\_\*, and POS\_CELL\_\* values. It can be combined with the POS\_SCROLL\_\* values.
 
 | Value | Meaning |
 | --- | --- |
@@ -27,6 +27,8 @@ Specifies one of the following values.
 | POS\_SCROLL\_CENTER | The cursor position becomes near the center of the window. |
 | POS\_SCROLL\_DONT\_CARE | The cursor position becomes where the scrolling becomes minimum. |
 | POS\_SCROLL\_TOP | The cursor position becomes the top of the window. |
+
+All positions begin at 0. With POS\_CELL\_LOGICAL and POS\_CELL\_VIEW, `x` is the column of the CSV, and `y` is the line.
 
 `pptPos`
 
@@ -41,7 +43,7 @@ specified location.
 
 ## Return Values
 
-Returns `S_OK` if successful. Returns `E_INVALIDARG` if the specified cell position is invalid. If the specified line does not exist, the cursor does not move, but `S_OK` is returned.
+Returns `S_OK` if successful. Returns `E_INVALIDARG` if POS\_CELL\_LOGICAL or POS\_CELL\_VIEW is specified and the document is not in CSV mode. If the specified line does not exist, the cursor does not move, but `S_OK` is returned.
 
 ## Examples
 

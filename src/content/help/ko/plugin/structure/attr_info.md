@@ -31,7 +31,7 @@ typedef struct _ATTR_INFO {
 | --- | --- |
 | AI\_NEED\_CONFIG\_SCOPE | 활성 문서의 지정한 위치에 있는 구성(범위)의 이름이 필요합니다. |
 | AI\_NEED\_CONFIG\_DOC | 활성 문서에 선택된 구성의 이름이 필요합니다. |
-| AI\_NEED\_ATTR\_SUB | 지정한 위치의 속성(nAttr)이 필요합니다. |
+| AI\_NEED\_ATTR\_SUB | 지정한 위치의 특성(nAttr)이 필요합니다. |
 | AI\_NEED\_ALL | 위의 모든 정보가 필요합니다. |
 
 `nAttr`
@@ -48,7 +48,7 @@ typedef struct _ATTR_INFO {
 
 `szConfigScope`
 
-\[Out\] nFlags에 AI\_NEED\_CONFIG\_SCOPE가 포함되어 있으면 이 멤버에는 활성 문서의 지정한 위치에 있는 구성(범위)의 이름이 들어 있습니다.
+\[In, Out\] nFlags에 AI\_NEED\_CONFIG\_SCOPE가 포함되어 있으면 이 멤버에는 활성 문서의 지정한 위치에 있는 구성(범위)의 이름이 들어 있습니다. 호출할 때마다 먼저 이 멤버를 빈 문자열로 설정하십시오. 그렇지 않으면 이전 텍스트가 남아 있을 수 있습니다.
 
 `szConfigDoc`
 

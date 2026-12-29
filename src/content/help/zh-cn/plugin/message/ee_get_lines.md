@@ -1,6 +1,6 @@
 # EE\_GET\_LINES
 
-检索在 EmEditor 中的行数。你能明确地发送该消息或用 [Editor\_DocGetLines](../macro/editor_docgetlines) 内联函数或 [Editor\_GetLines](../macro/editor_getlines) 内联函数。
+检索指定文档的行数。你能明确地发送该消息或用 [Editor\_DocGetLines](../macro/editor_docgetlines) 内联函数或 [Editor\_GetLines](../macro/editor_getlines) 内联函数。
 
 ```cpp
 EE_GET_LINES
@@ -22,7 +22,7 @@ lParam = hDoc;
 
 `iDoc`
 
-指定目标文档的索引。应当指定一个以 1 为基准的索引在 wParam 参数的高字处。如果 wParam 参数的高字处指定了 0，那么当前活动的文档就会成为目标文档。
+指定目标文档的标签页的索引。如果该标签页的拆分窗口中有两个文档，则以活动文档为目标。应当在 wParam 的高字处指定一个以 1 为基准的索引。如果 wParam 的高字处指定了 0，那么当前活动的文档就会成为目标文档。
 
 `hDoc`
 

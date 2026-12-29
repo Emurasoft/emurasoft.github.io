@@ -2,6 +2,8 @@
 
 Creates a pivot table in the CSV document. You can use this inline function or explicitly send the [EE\_PIVOT\_TABLE](../message/ee_pivot_table) message.
 
+The pivot table replaces the text of the document. The number of heading lines is taken from the current headings setting of the document. If headings are off, the first line is used as data. If a filter is active, the return value is E\_FAIL.
+
 ```cpp
 HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nFlags, UINT nSortRow, UINT nSortColumn, LPCWSTR pszLocale, LPCWSTR pszTotalRowLabel, LPCWSTR pszTotalColLabel, int nDecimalPlaces );
 ```
@@ -35,8 +37,8 @@ Specifies one of the PIVOT\_TYPE\_\* values, which can be combined with the PIVO
 | PIVOT\_TYPE\_AVERAGE | The average of the values. |
 | PIVOT\_TYPE\_MAX | The largest value. |
 | PIVOT\_TYPE\_MIN | The smallest value. |
-| PIVOT\_FLAG\_TOTAL\_ROW | Displays the total row values. |
-| PIVOT\_FLAG\_TOTAL\_COL | Displays the total column values. |
+| PIVOT\_FLAG\_TOTAL\_ROW | Adds a column with the total of each row. This flag is ignored if `iColumn` is -1. |
+| PIVOT\_FLAG\_TOTAL\_COL | Adds a line with the total of each column. |
 
 `nSortRow`
 
@@ -77,15 +79,15 @@ Specifies the locale used for sorting, for example: "en-US". If this is empty or
 
 `pszTotalRowLabel`
 
-Specifies the heading label for the total row values. This parameter is used only if PIVOT\_FLAG\_TOTAL\_ROW is specified in the `nFlags` parameter.
+Specifies the heading label for the total row values. This parameter is used only if PIVOT\_FLAG\_TOTAL\_ROW is specified in the `nFlags` parameter. The label must be shorter than MAX\_TOTAL\_LABEL (80) characters.
 
 `pszTotalColLabel`
 
-Specifies the heading label for the total column values. This parameter is used only if PIVOT\_FLAG\_TOTAL\_COL is specified in the `nFlags` parameter.
+Specifies the heading label for the total column values. This parameter is used only if PIVOT\_FLAG\_TOTAL\_COL is specified in the `nFlags` parameter. The label must be shorter than MAX\_TOTAL\_LABEL (80) characters.
 
 `nDecimalPlaces`
 
-Specifies the decimal places of the values.
+Specifies the decimal places of the values. If this is 0, all values are read as integers, and the digits after the decimal point of each cell are ignored. PIVOT\_TYPE\_COUNT does not use this value.
 
 ## Return Values
 

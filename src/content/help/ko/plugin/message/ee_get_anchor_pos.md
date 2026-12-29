@@ -22,9 +22,11 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_CELL\_LOGICAL | CSV 셀 단위(논리) |
 | POS\_CELL\_VIEW | CSV 셀 단위(표시) |
 
+모든 위치는 0부터 시작합니다. POS\_CELL\_LOGICAL 및 POS\_CELL\_VIEW에서 `x`는 CSV의 열이고 `y`는 줄입니다.
+
 `pptPos`
 
-선택 영역의 시작점을 받을 [POINT\_PTR 구조체](../structure/point_ptr)에 대한 포인터입니다.
+선택 영역의 시작점을 받을 [POINT\_PTR 구조체](../structure/point_ptr)에 대한 포인터입니다. 아무것도 선택되지 않은 경우 커서 위치가 반환됩니다.
 
 ## 반환 값
 

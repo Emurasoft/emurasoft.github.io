@@ -28,6 +28,8 @@ HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, 
 | 7680 到 7680 + 255 | [**要儲存的編碼清單**](../../cmd/file/file_save_defined) | 編碼名稱 |
 | 9216 到 9216 + 1023 | **[巨集清單命令](../../cmd/macros/macro1)** | 巨集路徑和名稱 |
 
+此表格顯示的是完整版本。簡短版本是外掛程式的名稱、巨集的標題，或不含路徑的檔案名稱。
+
 `pBuf`
 
 指定用於檢索字串的緩衝區。

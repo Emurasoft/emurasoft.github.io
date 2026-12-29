@@ -25,11 +25,11 @@ typedef struct _CLIP_INFO {
 
 `cchBuf`
 
-종료 NULL 문자를 포함한 버퍼의 크기를 문자 단위로 지정합니다.
+종료 NULL 문자를 포함한 버퍼의 크기를 문자 단위로 지정합니다. CI\_GET\_CLIP에서 0이면 필요한 크기만 반환되며, `pszBuf`는 NULL일 수 있습니다. 버퍼가 클립보드 기록의 항목보다 작으면 텍스트는 복사되지 않습니다.
 
 `iPos`
 
-클립보드 기록의 위치를 지정합니다. `nAction`에 CI\_GET\_CLIP을 지정한 상태에서 (UINT)-1을 지정하면 클립보드 기록이 아닌 실제 클립보드 내용을 가져옵니다.
+클립보드 기록의 위치를 지정합니다. `nAction`에 CI\_GET\_CLIP을 지정한 상태에서 (UINT)-1을 지정하면 클립보드 기록이 아닌 실제 클립보드 내용을 가져옵니다. 클립보드 기록이 비어 있으면 반환 값은 -1입니다.
 
 `nAction`
 
@@ -43,9 +43,9 @@ typedef struct _CLIP_INFO {
 | CI\_GET\_CLIP\_POS | 클립보드 기록의 현재 위치를 가져옵니다. |
 | CI\_SET\_CLIP\_POS | 클립보드 기록의 현재 위치를 설정합니다. |
 | CI\_ROTATE\_CLIP | 클립보드 기록을 순환합니다. `iPos`가 양수이면 첫 번째 항목이 끝으로 이동합니다. `iPos`가 음수이면(예: (UINT)-1) 마지막 항목이 맨 앞으로 이동합니다. |
-| CI\_MOVE\_CLIP | 클립보드 기록의 지정한 위치를 다른 위치로 이동합니다. |
-| CI\_GET\_CLIP\_TYPE | 텍스트를 가져오지 않고 지정한 위치의 클립보드 형식을 `nFlags` 필드로 가져옵니다. |
-| CI\_CLIP\_AVAILABLE | 클립보드 기록의 지정한 위치에 텍스트가 있으면 TRUE를 반환합니다. `nFlags`에 CI\_FLAG\_HTML이 포함되어 있으면 HTML 텍스트가 있을 때 TRUE를 반환합니다. 위치가 존재하지 않으면 -1을 반환하므로, 반환 값을 TRUE와 비교하십시오. |
+| CI\_MOVE\_CLIP | 클립보드 기록의 지정한 위치를 다른 위치로 이동합니다. 버전 20.1 이상에서 지원됩니다. |
+| CI\_GET\_CLIP\_TYPE | 텍스트를 가져오지 않고 지정한 위치의 클립보드 형식을 `nFlags` 필드로 가져옵니다. 버전 22.0 이상에서 지원됩니다. |
+| CI\_CLIP\_AVAILABLE | 클립보드 기록의 지정한 위치에 텍스트가 있으면 TRUE를 반환합니다. `nFlags`에 CI\_FLAG\_HTML이 포함되어 있으면 HTML 텍스트가 있을 때 TRUE를 반환합니다. 위치가 존재하지 않으면 -1을 반환하므로, 반환 값을 TRUE와 비교하십시오. 버전 21.0 이상에서 지원됩니다. |
 
 `nFlags`
 
@@ -58,12 +58,12 @@ nAction이 CI\_INSERT\_CLIP이면 이 값은 삽입할 텍스트의 형식을 �
 | SEL\_TYPE\_BOX | 클립보드 형식이 텍스트의 세로 선택 영역입니다. |
 | SEL\_TYPE\_CELL | 클립보드 형식이 CSV 문서의 셀입니다. |
 
-이 필드에는 다음 값을 조합할 수 있습니다.
+nAction이 CI\_MOVE\_CLIP인 경우를 제외하고, 이 필드에는 다음 값을 조합할 수 있습니다.
 
 | 값 | 의미 |
 | --- | --- |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 현재 실제 클립보드 내용이 클립보드 기록으로 바뀌지 않도록 합니다. |
-| CI\_FLAG\_HTML | nAction이 CI\_GET\_CLIP이면 일반 텍스트 대신 HTML 텍스트를 가져오고, nAction이 CI\_CLIP\_AVAILABLE이면 HTML 텍스트를 확인합니다. |
+| CI\_FLAG\_HTML | nAction이 CI\_GET\_CLIP이면 일반 텍스트 대신 HTML 텍스트를 가져오고, nAction이 CI\_CLIP\_AVAILABLE이면 HTML 텍스트를 확인합니다. 버전 21.0 이상에서 지원됩니다. |
 
 ## 버전
 

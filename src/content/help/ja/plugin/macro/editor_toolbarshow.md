@@ -1,6 +1,6 @@
 # Editor\_ToolbarShow
 
-カスタム ツール バーの表示/非表示を切り替えます。このインライン関数を直接送るか、または [EE\_TOOLBAR\_SHOW メッセージ](../message/ee_toolbar_show) を使うことができます。
+カスタム ツール バーの表示/非表示を切り替えます。このインライン関数を使うか、または [EE\_TOOLBAR\_SHOW メッセージ](../message/ee_toolbar_show) を使うことができます。
 
 ```cpp
 BOOL Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );

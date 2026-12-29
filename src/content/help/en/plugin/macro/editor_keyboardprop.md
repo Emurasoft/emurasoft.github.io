@@ -18,7 +18,7 @@ Specifies the command ID for the initial selection on the Keyboard Properties.
 
 `pszConfigName`
 
-Specifies the configuration for which EmEditor displays the Keyboard Properties.
+Specifies the configuration for which EmEditor displays the Keyboard Properties. If this is NULL, the keyboard settings of all configurations are displayed.
 
 ## Return Values
 

@@ -18,7 +18,7 @@ If this parameter is TRUE and if the
 
 `pptPos`
 
-Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the scroll bar positions.
+Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the scroll bar positions. `y` is the number of display lines scrolled down, and `x` is the number of columns scrolled to the right. Both begin at 0. If heading lines are fixed at the top, add their number to `y` to get the first display line that scrolls. Nothing happens if one of them is negative. If a position is beyond the end, the end is used.
 
 ## Return Values
 

@@ -26,6 +26,8 @@ The return value is not used.
 
 Nothing happens if the document is opened in disk-based mode (EI\_IS\_LARGE\_DOC returns TRUE) or in Fast View mode.
 
+This setting is not saved. When another document is activated, EmEditor uses the setting of its configuration again. To keep the outline, send this message in EVENT\_DOC\_SEL\_CHANGED.
+
 ## Version
 
 Supported on EmEditor Professional Version 6.00 or later.

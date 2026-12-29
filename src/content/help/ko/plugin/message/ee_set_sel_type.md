@@ -12,7 +12,7 @@ lParam = (LPARAM) nSelType;
 
 `bNeedAlways`
 
-이 매개 변수가 TRUE이면 아무것도 선택되지 않은 경우에도 선택 상태의 유형을 설정할 수 있습니다. 이 매개 변수가 FALSE이면 SEL\_TYPE\_NONE은 선택을 취소합니다.
+이 매개 변수는 `nSelType`이 SEL\_TYPE\_NONE인 경우에만 효과가 있습니다. FALSE이면 선택이 취소됩니다. TRUE이면 선택 모드만 초기화되고, 선택한 텍스트는 선택된 상태로 유지됩니다.
 
 `nSelType`
 
@@ -20,7 +20,7 @@ lParam = (LPARAM) nSelType;
 
 | 값 | 의미 |
 | --- | --- |
-| SEL\_TYPE\_NONE | 선택되지 않음. |
+| SEL\_TYPE\_NONE | 선택되지 않음. `bNeedAlways`를 참조하십시오. |
 | SEL\_TYPE\_CHAR | 스트림 선택 모드. |
 | SEL\_TYPE\_LINE | 줄 선택 모드. |
 | SEL\_TYPE\_BOX | 세로 선택 모드. |

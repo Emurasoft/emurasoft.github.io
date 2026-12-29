@@ -19,7 +19,7 @@ UINT Editor_GetOutputString( HWND hwnd, UINT cchBuf, LPWSTR pBuf );
 
 `pBuf`
 
-指定指標至接收文字的緩衝區。
+指定指標指向接收文字的緩衝區。
 
 ## 返回值
 

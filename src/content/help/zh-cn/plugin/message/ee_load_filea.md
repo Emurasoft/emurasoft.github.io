@@ -17,10 +17,10 @@ lParam = (LPARAM) (LPCSTR) szFileName;
 
 `szFileName`
 
-用字节指定一个完整路径文件名称。如果该文件不存在，EmEditor 会以此名称创建一个空文件。如果 `plfi` 不是 NULL，EmEditor 会先询问用户；如果用户取消，EE\_LOAD\_FILEA 会失败。如果你不希望这样，请先检查该文件是否存在。
+用 ANSI 字符串指定包含完整路径的文件名。如果该文件不存在，EmEditor 会以此名称创建一个空文件。如果 `pLoadFileInfo` 不是 NULL，EmEditor 会先询问用户；如果用户取消，EE\_LOAD\_FILEA 会失败。如果你不希望这样，请先检查该文件是否存在。
 
 ## 返回值
 
 如果文件成功打开，返回值就不是零。如果文件无法打开，返回值是零。
 
-如果 `plfi` 是 NULL 并且该文件已经打开，EmEditor 会激活其文档，但返回值是零。
+如果 `pLoadFileInfo` 是 NULL 并且该文件已经打开，EmEditor 会激活其文档，但返回值是零。

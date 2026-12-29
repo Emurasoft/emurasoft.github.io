@@ -27,7 +27,7 @@ EmEditor 프레임 창 또는 EmEditor 보기의 창 핸들입니다.
 | EPGI\_MIN\_EE\_VERSION | 지원되는 EmEditor의 가장 오래된 버전 번호 \* 1000을 반환합니다. EmEditor는 보내지 않습니다. |
 | EPGI\_SUPPORT\_EE\_PRO | EmEditor Professional이 지원되면 TRUE를 반환합니다. EmEditor는 보내지 않습니다. |
 | EPGI\_SUPPORT\_EE\_STD | EmEditor Standard가 지원되면 TRUE를 반환합니다. EmEditor는 보내지 않습니다. |
-| EPGI\_USE\_CUSTOM\_BAR | 플러그 인이 사용자 지정 바를 표시하면 TRUE를 반환합니다. 이 경우 플러그 인은 [사용자 지정 막대 옵션](../../cmd/window/pane_menu) 메뉴에 다른 바와 함께 표시됩니다. (버전 25.1 이상에서 지원됩니다.) |
+| EPGI\_USE\_CUSTOM\_BAR | 플러그 인이 사용자 지정 모음을 표시하면 TRUE를 반환합니다. 이 경우 플러그 인은 [사용자 지정 모음 옵션](../../cmd/window/pane_menu) 메뉴에 다른 모음과 함께 표시됩니다. (버전 25.1 이상에서 지원됩니다.) |
 
 ## 반환 값
 

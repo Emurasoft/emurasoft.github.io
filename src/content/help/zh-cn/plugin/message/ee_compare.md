@@ -23,11 +23,12 @@ lParam = 0;
 | E\_DOCUMENT\_1\_NOT\_FOUND | 找不到第一个文档。 |
 | E\_DOCUMENT\_2\_NOT\_FOUND | 找不到第二个文档。 |
 | E\_FAIL | 未指定的错误。 |
-| E\_NOT\_MDI | 必须启用 Tab。 |
+| E\_NOT\_MDI | 必须启用标签页。 |
 | E\_ABORT | 被用户中止。 |
 | E\_INVALIDARG | 标志的组合无效。 |
-| S\_OK | 比较已被重置 (COMPARE\_RESET)。 |
+| S\_OK | 比较已被重置 (COMPARE\_RESET)，或者显示了文档但未进行比较（COMPARE\_SYNC\_SCROLL\_ONLY 或 COMPARE\_SPLIT\_VIEW\_ONLY）。 |
 | S\_DIFF | 两个文档不相同。 |
+| E\_DIFF | 两个文档不相同。如果指定了 COMPARE\_QUICK 并且行数不同，则返回此负值而不是 S\_DIFF。 |
 | S\_MATCHED | 两个文档相同。 |
 | S\_MATCHED\_IGNORED | 除了被忽略的地方外，两个文档是相同的。 |
 

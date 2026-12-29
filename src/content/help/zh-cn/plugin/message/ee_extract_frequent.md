@@ -8,7 +8,7 @@ wParam = (WPARAM) (EXTRACT_FREQUENT_INFO*) pInfo;
 lParam = 0;
 ```
 
-## 参数s
+## 参数
 
 `pInfo`
 

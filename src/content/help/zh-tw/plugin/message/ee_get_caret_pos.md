@@ -16,18 +16,20 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 | 值 | 含義 |
 | --- | --- |
-| POS\_VIEW | 顯示坐標 |
-| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元組字元計為兩個) |
-| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元組字元計為一個) |
-| POS\_CELL\_LOGICAL | CSV 儲存格單位 (邏輯坐標) |
-| POS\_CELL\_VIEW | CSV 儲存格單位 (顯示坐標) |
+| POS\_VIEW | 顯示座標 |
+| POS\_LOGICAL\_A | 邏輯座標 (把雙位元組字元計為兩個) |
+| POS\_LOGICAL\_W | 邏輯座標 (把雙位元組字元計為一個) |
+| POS\_CELL\_LOGICAL | CSV 儲存格單位 (邏輯座標) |
+| POS\_CELL\_VIEW | CSV 儲存格單位 (顯示座標) |
+
+所有位置都從 0 開始。使用 POS\_CELL\_LOGICAL 和 POS\_CELL\_VIEW 時，`x` 是 CSV 的欄，`y` 是行。
 
 使用 POS\_VIEW、POS\_LOGICAL\_A 或 POS\_LOGICAL\_W 時，也可以組合下列其中一個旗標。
 
 | 值 | 含義 |
 | --- | --- |
-| POS\_WANT\_X | 返回游標位置的 x 坐標。 |
-| POS\_WANT\_Y | 返回游標位置的 y 坐標。 |
+| POS\_WANT\_X | 返回游標位置的 x 座標。 |
+| POS\_WANT\_Y | 返回游標位置的 y 座標。 |
 
 `pptPos`
 
@@ -35,4 +37,4 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 返回值
 
-如果 `nLogical` 包含 POS\_WANT\_X 或 POS\_WANT\_Y，返回值是游標位置的 x 或 y 坐標 (在快速檢視模式下為 0)。否則，不使用返回值。
+如果 `nLogical` 包含 POS\_WANT\_X 或 POS\_WANT\_Y，返回值是游標位置的 x 或 y 座標 (在快速檢視模式下為 0)。否則，不使用返回值。

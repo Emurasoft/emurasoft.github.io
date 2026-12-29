@@ -3,6 +3,8 @@
 指定するパスの複数のファイルから複数の文字列を検索します。検索したファイルの一覧は現在のウィンドウに表示されます。ファイルを保存していない場合は、ファイルを保存するかどうかを選択するメッセージ ボックスが表示されます。このインライン関数を使うか、または
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) メッセージを直接送ることができます。
 
+FLAG\_FIND\_OUTPUT、FLAG\_FIND\_OPEN\_DIRECT、または FLAG\_FIND\_OPEN\_FILTER が指定されている場合、現在の文書は変更されません。
+
 ```cpp
 BOOL Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pBatchGrepInfo );
 ```
@@ -21,7 +23,7 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 
 `pBatchGrepInfo`
 
-[BATCH\_GREP\_INFO 構造体へのポインターを指定します。](../structure/batch_grep_info)
+[BATCH\_GREP\_INFO 構造体](../structure/batch_grep_info) へのポインターを指定します。
 
 ## 戻り値
 

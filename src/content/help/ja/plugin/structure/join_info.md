@@ -37,17 +37,19 @@ typedef struct _JOIN_INFO {
 | JOIN\_FLAG\_SIMPLE\_JOIN | キーを使用しないで、単純に結合します。これを指定した場合、 `pszColumn1` と `pszColumn2` パラメーターは無視されます。 |
 | JOIN\_FLAG\_IGNORE\_HEADINGS\_1 | 第1文書のヘディングを無視します。第1文書のヘディングは、結合された文書に残ります。 |
 | JOIN\_FLAG\_IGNORE\_HEADINGS\_2 | 第2文書のヘディングを無視します。 |
-| JOIN\_FLAG\_CONTAIN | Key1 は Key2 を含みます。 |
-| JOIN\_FLAG\_START\_WITH | Key1 は Key2 から始まります。 |
-| JOIN\_FLAG\_END\_WITH | Key1 は Key2 で終わります。 |
-| JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | 両方の分割文字列が一致します。 |
-| JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1 は 分割した Key2 に一致します。 |
-| JOIN\_FLAG\_FUZZY | あいまい一致を使用します。このフラグは、JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH、または JOIN\_FLAG\_MATCH\_SPLIT\_ONE と共に指定することはできません。このフラグは動作を遅くします。 |
-| JOIN\_FLAG\_SWAP | JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_START\_WITH、JOIN\_FLAG\_END\_WITH、または JOIN\_FLAG\_MATCH\_SPLIT\_ONE と共に指定されている場合、Key1 と Key2 を入れ替えます。 |
+| JOIN\_FLAG\_CONTAIN | Key1 は Key2 を含みます。Version 20.0 以上で利用できます。 |
+| JOIN\_FLAG\_START\_WITH | Key1 は Key2 から始まります。Version 20.0 以上で利用できます。 |
+| JOIN\_FLAG\_END\_WITH | Key1 は Key2 で終わります。Version 20.0 以上で利用できます。 |
+| JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | 両方の分割文字列が一致します。Version 20.0 以上で利用できます。 |
+| JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1 は 分割した Key2 に一致します。Version 20.0 以上で利用できます。 |
+| JOIN\_FLAG\_FUZZY | あいまい一致を使用します。このフラグは、JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH、または JOIN\_FLAG\_MATCH\_SPLIT\_ONE と共に指定することはできません。このフラグは動作を遅くします。Version 22.0 以上で利用できます。 |
+| JOIN\_FLAG\_SWAP | JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_START\_WITH、JOIN\_FLAG\_END\_WITH、または JOIN\_FLAG\_MATCH\_SPLIT\_ONE と共に指定されている場合、Key1 と Key2 を入れ替えます。この場合、\_1 で終わるフラグは第2文書に、\_2 で終わるフラグは第1文書に適用されます。Version 20.0 以上で利用できます。 |
+
+JOIN\_FLAG\_SIMPLE\_JOIN、JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_START\_WITH、JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH、JOIN\_FLAG\_MATCH\_SPLIT\_ONE を互いに組み合わせることはできません。いずれも指定されていない場合は、キー全体が一致する必要があります。
 
 `pszDocument1`
 
-第1文書を特定する文字列を指定します。この値は、ファイル名、完全パスの付いたファイル名、またはコロン (:) で始まる現在のグループ内の文書のインデックスになります。例えば、"filename.csv"、"C:\\data\\filename.csv"、または ":2" と指定することができます。
+第1文書を特定する文字列を指定します。この値は、ファイル名、完全パスの付いたファイル名、またはコロン (:) で始まる現在のグループ内の文書の 1 を基底とするインデックスになります。例えば、"filename.csv"、"C:\\data\\filename.csv"、または ":2" と指定することができます。空の文字列を指定すると、アクティブな文書が使用されます。
 
 `pszDocument2`
 
@@ -55,7 +57,7 @@ typedef struct _JOIN_INFO {
 
 `pszColumn1`
 
-第1文書のキー列を特定する文字列を指定します。この値は、列の最初の行、またはコロン (:) で始まる列のインデックスになります。例えば、"first\_name"、":5" と指定することができます。
+第1文書のキー列を特定する文字列を指定します。この値は、列の最初の行、またはコロン (:) で始まる列の 1 を基底とするインデックスになります。例えば、"first\_name"、":5" と指定することができます。
 
 `pszColumn2`
 
@@ -63,7 +65,7 @@ typedef struct _JOIN_INFO {
 
 `pszSelect`
 
-出力文書にどの列を選択するかを示す文字列を指定します。例えば、"file1.csv>column1,file2.csv>column2" と指定することができます。前の列と連結するには「,」の代わりに「+」を、最初の空でない値を使用するには「,」の代わりに「\|」を使用します。
+出力文書にどの列を選択するかを示す文字列を指定します。例えば、"file1.csv>column1,file2.csv>column2" と指定することができます。前の列と連結するには「,」の代わりに「+」を、最初の空でない値を使用するには「,」の代わりに「\|」を使用します。列は、コロン (:) とそれに続く 1 を基底とするインデックス、または範囲で指定することもできます。例えば、":1>:2"、"file1.csv>1-3" と指定することができます。空の文字列を指定すると、両方の文書のすべての列が含まれます。NULL は指定できません。
 
 `iDocument3`
 

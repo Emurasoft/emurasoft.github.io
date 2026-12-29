@@ -6,9 +6,10 @@ EmEditor의 기능은 매크로와 플러그 인으로 확장할 수 있습니�
 | --- | --- | --- |
 | 언어 | JavaScript, VBScript 등 | C++ |
 | 필요한 것 | EmEditor만 있으면 됨 | Visual Studio |
+| EmEditor Free | 매크로를 기록하고 실행할 수 있음 | 플러그 인을 로드하지 않음 |
 | 변경 및 테스트 | 매크로를 편집하고 실행 | DLL을 빌드하고 EmEditor를 다시 시작 |
 | 속도 | 대부분의 작업에 충분함 | 문자나 줄을 하나씩 처리해야 할 때 더 빠름 |
-| 자체 창 | 메시지, [입력 상자](../macro/tutorial/tutorial_input), [메뉴](../macro/tutorial/tutorial_menu)만 가능 | 모든 Windows 컨트롤, 바 및 도구 모음 |
+| 자체 창 | 메시지, [입력 상자](../macro/tutorial/tutorial_input), [메뉴](../macro/tutorial/tutorial_menu)만 가능 | 모든 Windows 컨트롤, 모음 및 도구 모음 |
 | 이벤트 | 파일 열기와 같은 [이벤트](../macro/tutorial/tutorial_events)가 발생할 때 실행 가능 | 입력과 커서 이동을 포함한 모든 [이벤트](event/index) |
 | 공유 | 누구나 읽고 변경할 수 있는 텍스트 파일 | DLL 파일 |
 | EmEditor for Mac | 대부분의 매크로가 작동함 | 직접 만든 플러그 인은 작동하지 않음 |

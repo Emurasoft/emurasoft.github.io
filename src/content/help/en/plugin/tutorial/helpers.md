@@ -158,6 +158,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - `hwnd` can be the window of the view or of the frame. If it is the frame, the functions use the active document.
 - The functions copy the text. If a document is very large, do not call `GetText`: read one line after the other. See [Large Files (Tutorial)](large_files).
 - `GetText` and `GetSelText` return the newlines as they are in the document.
+- `GetText` also returns the heading lines of a CSV document and the lines that a filter hides, but `SelectAll` does not select them. Do not replace the whole text in this way if the document has such lines.
 
 ## See Also
 

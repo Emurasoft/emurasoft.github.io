@@ -23,7 +23,7 @@ typedef struct _REG_SET_VALUE_INFO {
 
 `dwKey`
 
-用下列值之一指定一个键值。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 参数来指定键值。
+用下列值之一指定一个键。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 参数来指定键。
 
 | 值 | 含义 |
 | --- | --- |
@@ -63,7 +63,7 @@ typedef struct _REG_SET_VALUE_INFO {
 
 `dwFlags`
 
-这个参数可以是 EE\_REG\_VARIABLE\_SIZE 如果二进制数据是一个可变的大小。否则的话，它必须是零。
+如果二进制数据的大小可变，这个参数可以是 EE\_REG\_VARIABLE\_SIZE。否则的话，它必须是零。
 
 ## 版本
 

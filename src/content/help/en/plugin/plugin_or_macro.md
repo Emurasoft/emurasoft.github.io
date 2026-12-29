@@ -6,6 +6,7 @@ You can extend EmEditor with macros and with plug-ins. Macros are sufficient for
 | --- | --- | --- |
 | Language | JavaScript, VBScript, and others | C++ |
 | You need | Only EmEditor | Visual Studio |
+| EmEditor Free | You can record and run a macro | Plug-ins are not loaded |
 | Change and test | Edit the macro, and run it | Build a DLL, and start EmEditor again |
 | Speed | Sufficient for most tasks | Faster when each character or line must be processed |
 | Own window | Messages, [input boxes](../macro/tutorial/tutorial_input), and [menus](../macro/tutorial/tutorial_menu) only | Any Windows control, bars, and toolbars |

@@ -16,7 +16,7 @@ typedef struct _SUM_INFO
 
 `cbSize`
 
-一定是 sizeof( SUM\_INFO )。
+必須是 sizeof( SUM\_INFO )。
 
 `nCount`
 

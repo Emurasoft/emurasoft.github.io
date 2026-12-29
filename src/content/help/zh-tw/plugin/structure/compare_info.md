@@ -24,9 +24,9 @@ typedef struct _COMPARE_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| COMPARE\_GENERATE\_REPORT | 生成一個報告檔案。必須在 `pszResultFileName` 中指定路徑名稱。 |
+| COMPARE\_GENERATE\_REPORT | 生成一個報告檔案。必須在 `pszResultFileName` 中指定路徑名稱。如果兩個文件相同，則不會建立報告檔案。 |
 | COMPARE\_IGNORE\_CASE | 忽略大小寫。 |
-| COMPARE\_IGNORE\_COMMENT | 忽略組態標記為注釋的文字。 |
+| COMPARE\_IGNORE\_COMMENT | 忽略組態標記為註解的文字。 |
 | COMPARE\_IGNORE\_CRLF | 忽略換行符的差異。 |
 | COMPARE\_IGNORE\_EMBEDDED\_SPACE | 忽略一行中第一個和最後一個非空格字元之間的空格。 |
 | COMPARE\_IGNORE\_ENCODING | 忽略編碼差異。 |
@@ -40,13 +40,15 @@ typedef struct _COMPARE_INFO {
 | COMPARE\_QUALITY\_3 | 中等速度。 |
 | COMPARE\_QUALITY\_4 | 較精確的方法。 |
 | COMPARE\_QUALITY\_5 | 搜尋整個檔案最精確的方法（有一定的限制）。 |
-| COMPARE\_QUICK | 快速比較，不會醒目提示差異。此旗標不能與除 COMPARE\_QUIET 之外的其他選項結合使用。 |
+| COMPARE\_QUICK | 快速比較，不會醒目提示差異。此旗標不能與除 COMPARE\_QUIET 之外的其他選項結合使用。如果行數不同，返回值為 E\_DIFF。支援 22.2.1 或之後的版本。 |
 | COMPARE\_QUIET | 不顯示任何匯出訊息。 |
 | COMPARE\_RESET | 重設比較或同步捲動模式並清除比較結果。 |
 | COMPARE\_RESET\_AFTER | 重設比較或同步捲動模式並在比較和報告生成後清除比較結果。另外，必須被指定 COMPARE\_GENERATE\_REPORT。 |
 | COMPARE\_RESTORE\_POS | 完成後恢復視窗位置。 |
-| COMPARE\_SPLIT\_VERT | 垂直分割視窗以顯示文件。 |
-| COMPARE\_SPLIT\_VIEW\_ONLY | 在分割視窗中顯示兩個文件，而不醒目提示差異。 |
+| COMPARE\_SAVE\_OPTIONS | 將指定的選項儲存為比較的預設選項。 |
+| COMPARE\_SPLIT\_VERT | 垂直分割視窗以顯示文件。支援 21.7 或之後的版本。 |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 在分割視窗中顯示兩個文件，而不醒目提示差異。支援 21.8 或之後的版本。 |
+| COMPARE\_SWAP\_FILES | 交換兩個文件的左右位置。 |
 | COMPARE\_SWITCH\_NO\_WRAP | 切換到不換行。 |
 | COMPARE\_SYNC\_CARET | 同步游標位置。 |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 同步水平捲動。 |
@@ -57,7 +59,7 @@ typedef struct _COMPARE_INFO {
 
 `pszDocument1`
 
-指定用於標識第一個文件的字串。該值可以是檔案名，帶完整路徑的檔案名或一個冒號 (:) 後跟目前的組中的文件索引。例如，"filename.csv"，"C:\\data\\filename.csv"，或 ":2"。
+指定用於標識第一個文件的字串。該值可以是檔案名，帶完整路徑的檔案名或一個冒號 (:) 後跟目前群組中的文件索引（從 1 開始）。例如，"filename.csv"，"C:\\data\\filename.csv"，或 ":2"。文件必須已開啟。如果 `pszDocument1` 和 `pszDocument2` 都是空字串，則會比較使用中的文件和在它之前最後一個使用中的文件。不能指定 NULL。
 
 `pszDocument2`
 

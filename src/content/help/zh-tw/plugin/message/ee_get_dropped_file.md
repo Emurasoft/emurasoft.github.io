@@ -17,7 +17,7 @@ lParam = (LPARAM) (LPWSTR) pszBuf;
 
 `pszBuf`
 
-指定接收拖放檔案名稱的一個緩衝區。緩衝區大小必須是 MAX\_PATH 個字元。這個參數可以為空 (NULL)，如果 -1 在 nIndex 中被指定的話。
+指定接收拖放檔案名稱的一個緩衝區。緩衝區大小必須至少是 MAX\_PATH 個字元。如果 nIndex 指定為 -1，這個參數可以是 NULL。
 
 ## 返回值
 

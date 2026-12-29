@@ -2,6 +2,8 @@
 
 釋放一個指定的外掛程式。您能明確地傳送該訊息或用 [Editor\_Free](../macro/editor_free) 內嵌函式。
 
+EmEditor 不會檢查外掛程式的參考計數。如果其他外掛程式可能正在使用它，請先使用 [EE\_GET\_REF](ee_get_ref) 檢查參考計數。外掛程式不能釋放自己。
+
 ```cpp
 EE_FREE
 wParam = 0;

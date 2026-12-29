@@ -38,7 +38,7 @@ document.Save(RESULT);
 editor.ExecuteCommandByID(4119);   // 关闭所有文档和 EmEditor
 ```
 
-此宏假定 DLL 文件位于宏所在文件夹下的 `x64\Debug` 文件夹中。如果您的项目在其他文件夹中生成该文件，请更改 `PLUGIN`。由于 DLL 不在 EmEditor 的 `PlugIns` 文件夹中，因此需要 `eePluginAbsolutePath` 标志。
+此宏假定 DLL 文件位于宏所在文件夹下的 `x64\Debug` 文件夹中。如果你的项目在其他文件夹中生成该文件，请更改 `PLUGIN`。由于 DLL 不在 EmEditor 的 `PlugIns` 文件夹中，因此需要 `eePluginAbsolutePath` 标志。
 
 函数 `test` 创建包含文本的文档，选择全部文本，运行插件，然后将文档与预期的文本进行比较。之后，文件 `result.txt` 中每项测试各占一行：
 

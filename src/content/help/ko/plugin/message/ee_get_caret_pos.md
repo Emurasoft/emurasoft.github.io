@@ -22,6 +22,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_CELL\_LOGICAL | CSV 셀 단위(논리) |
 | POS\_CELL\_VIEW | CSV 셀 단위(표시) |
 
+모든 위치는 0부터 시작합니다. POS\_CELL\_LOGICAL 및 POS\_CELL\_VIEW에서 `x`는 CSV의 열이고 `y`는 줄입니다.
+
 POS\_VIEW, POS\_LOGICAL\_A 또는 POS\_LOGICAL\_W에는 다음 플래그 중 하나를 조합할 수도 있습니다.
 
 | 값 | 의미 |

@@ -20,7 +20,7 @@ You can specify one of the following values.
 | --- | --- |
 | COLUMN\_SPLIT\_TO\_COLUMNS | Splits specified columns by the separator and put them into the right columns. |
 | COLUMN\_SPLIT\_TO\_LINES | Splits specified columns by the separator and put them into the lines beneath. |
-| COLUMN\_SPLIT\_TO\_NONE | Does not split but sort or remove duplicate split strings in specified columns. |
+| COLUMN\_SPLIT\_TO\_NONE | Does not split but sort or remove duplicate split strings in specified columns. SORT\_ENABLED or SORT\_DELETE\_DUPLICATE must be specified in `nFlags`. Otherwise, nothing is changed. Supported on Version 20.2 or later. |
 
 `nFlags`
 
@@ -53,7 +53,7 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_STRINGSORT | Punctuation marks are treated the same as symbols. |
 | SORT\_TEXT | Sorts text. |
 | SORT\_WORDS | Sorts strings by the number of words. |
-| SPLIT\_DONT\_DISCARD\_EXTRA | Does not discard extra split strings when `nLimit` is not 0. |
+| SPLIT\_DONT\_DISCARD\_EXTRA | Does not discard extra split strings when `nLimit` is not 0. Supported on Version 22.1 or later. |
 
 `anColumns`
 
@@ -69,7 +69,7 @@ Specifies the maximum number of splits per cell. If 0 is specified, the number o
 
 `pszSeparator`
 
-Specifies a string as a separator when splitting columns.
+Specifies a string as a separator when splitting columns. This string cannot be empty.
 
 `pszLocale`
 

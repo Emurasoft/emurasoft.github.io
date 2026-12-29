@@ -26,7 +26,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 예시
 
-다음 예시는 창에 끌어다 놓은 파일의 경로를 삽입합니다. EmEditor는 파일도 엽니다. 파일을 열지 않게 하려면 `UseDroppedFiles`에서 TRUE를 반환하십시오. 자세한 내용은 [끌어다 놓은 파일 처리 (튜토리얼)](../tutorial/dropped_files)을 참조하십시오.
+다음 예시는 창에 끌어다 놓은 파일의 경로를 삽입합니다. `UseDroppedFiles`가 TRUE를 반환하므로 EmEditor는 파일을 열지 않습니다. 이 함수가 없으면 이벤트가 발생하기 전에 EmEditor가 파일을 열기 때문에, 경로가 마지막으로 열린 파일에 삽입됩니다. 자세한 내용은 [끌어다 놓은 파일 처리 (튜토리얼)](../tutorial/dropped_files)을 참조하십시오.
 
 ```cpp
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
@@ -40,6 +40,11 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 			Editor_InsertW( hwndView, L"\r\n" );
 		}
 	}
+}
+
+BOOL CMyFrame::UseDroppedFiles( HWND /*hwndView*/ )
+{
+	return TRUE;
 }
 ```
 

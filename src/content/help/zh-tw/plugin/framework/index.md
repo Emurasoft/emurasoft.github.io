@@ -17,7 +17,7 @@
 | 函式 | 呼叫的時機 |
 | --- | --- |
 | `void OnCommand( HWND hwndView )` | 使用者執行外掛程式時。 |
-| `void OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )` | 發生一個或多個[事件](../event/index)時。 |
+| `void OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )` | 發生一個或多個[事件](../event/index)時。EVENT\_CREATE 和 EVENT\_CLOSE 不會傳到這裡。請使用 EVENT\_CREATE\_FRAME 和 EVENT\_CLOSE\_FRAME。 |
 | `BOOL QueryStatus( HWND hwndView, LPBOOL pbChecked )` | EmEditor 繪製功能表或工具列時。 |
 | `BOOL QueryProperties( HWND hDlg )` | [EP\_QUERY\_PROPERTIES](../plugin_message/ep_query_properties)：如果有用於設定的對話方塊，請傳回 TRUE。 |
 | `BOOL SetProperties( HWND hDlg )` | [EP\_SET\_PROPERTIES](../plugin_message/ep_set_properties)：顯示對話方塊。 |

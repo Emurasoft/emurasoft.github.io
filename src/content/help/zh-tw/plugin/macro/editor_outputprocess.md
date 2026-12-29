@@ -42,7 +42,7 @@ BOOL Editor_OutputProcess( HWND hwnd, LPCWSTR pszAppName, LPCWSTR pszCmdLine, LP
 
 `nCP`
 
-指定程式輸入和輸出的代碼頁。0 表示系統 ANSI 代碼頁。
+指定程式輸入和輸出的字碼頁。0 表示系統 ANSI 字碼頁。
 
 ## 返回值
 

@@ -47,8 +47,8 @@ typedef struct _PIVOT_TABLE_INFO {
 | PIVOT\_TYPE\_AVERAGE | 值的平均值。 |
 | PIVOT\_TYPE\_MAX | 最大的值。 |
 | PIVOT\_TYPE\_MIN | 最小的值。 |
-| PIVOT\_FLAG\_TOTAL\_ROW | 显示行的总值。 |
-| PIVOT\_FLAG\_TOTAL\_COL | 显示列的总值。 |
+| PIVOT\_FLAG\_TOTAL\_ROW | 添加一列，其中包含每行的总值。如果 `iColumn` 为 -1，则忽略此标志。 |
+| PIVOT\_FLAG\_TOTAL\_COL | 添加一行，其中包含每列的总值。 |
 
 `nSortRow`
 
@@ -58,7 +58,7 @@ typedef struct _PIVOT_TABLE_INFO {
 | --- | --- |
 | NORM\_IGNORECASE | 忽略大小写。 |
 | NORM\_IGNOREKANATYPE | 平假名和片假名字符比较相等。 |
-| NORM\_IGNORENONSPACE | 忽略非空格字符。 |
+| NORM\_IGNORENONSPACE | 忽略非间距字符。 |
 | NORM\_IGNORESYMBOLS | 忽略符号。 |
 | NORM\_IGNOREWIDTH | 忽略半角和全角字符之间的差异。 |
 | SORT\_ASCEND | 按升序排序。如果未指定此标志，则按降序排序。 |
@@ -73,7 +73,7 @@ typedef struct _PIVOT_TABLE_INFO {
 | SORT\_LENGTH | 按字符数对字符串进行排序。 |
 | SORT\_LENGTH\_VIEW | 使用按文本长度从短到长排序或按文本长度从长到短排序命令时，全角字符被视为 2 个字符。 |
 | SORT\_NUM | 对数字进行排序。在 26.5.3 及更早的版本中，此值会返回 E\_INVALIDARG。请改用 SORT\_TEXT 和 SORT\_DIGITSASNUMBERS 的组合。 |
-| SORT\_GROUP\_IDENTICAL | 按出现次数排序时将相同的字符串群组。 必须用 SORT\_OCCURRENCE 指定。 |
+| SORT\_GROUP\_IDENTICAL | 按出现次数排序时将相同的字符串群组。 必须与 SORT\_OCCURRENCE 一起指定。 |
 | SORT\_OCCURRENCE | 按出现次数排序。 |
 | SORT\_STABLE | 使用稳定排序。稳定排序会维护相同记录的相对顺序，但会比较慢。 |
 | SORT\_STRINGSORT | 标点符号的处理方式与符号相同。 |
@@ -86,19 +86,19 @@ typedef struct _PIVOT_TABLE_INFO {
 
 `nDecimalPlaces`
 
-指定值的小数位数。
+指定值的小数位数。如果为 0，所有值都会作为整数读取，每个单元格中小数点后的数字会被忽略。PIVOT\_TYPE\_COUNT 不使用此值。
 
 `pszLocale`
 
-指定用于排序的语言环境，例如：“en-US”。如果此项为空或省略，则使用在 **自定义** 对话框的 **排序** 页面中指定的区域设置。
+指定用于排序的区域设置，例如：“en-US”。如果此项为空或省略，则使用在 **自定义** 对话框的 **排序** 页面中指定的区域设置。
 
 `pszTotalRowLabel`
 
-指定行的总值的标题标签。只有在 `nFlags` 参数中指定 PIVOT\_FLAG\_TOTAL\_ROW 时才使用此参数。
+指定行的总值的标题标签。只有在 `nFlags` 参数中指定 PIVOT\_FLAG\_TOTAL\_ROW 时才使用此参数。标签必须少于 MAX\_TOTAL\_LABEL (80) 个字符。
 
 `pszTotalColLabel`
 
-指定列的总值的标题标签。只有在 `nFlags` 参数中指定 PIVOT\_FLAG\_TOTAL\_COL 时才使用此参数。
+指定列的总值的标题标签。只有在 `nFlags` 参数中指定 PIVOT\_FLAG\_TOTAL\_COL 时才使用此参数。标签必须少于 MAX\_TOTAL\_LABEL (80) 个字符。
 
 ## 版本
 

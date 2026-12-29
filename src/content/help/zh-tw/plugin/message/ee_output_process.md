@@ -12,7 +12,7 @@ lParam = (LPARAM) (PROCESS_INFO*) pProcessInfo;
 
 `pProcessInfo`
 
-指標指向 [PROCESS\_INFO](../structure/process_info) 結構，該結構指定程式、命令列、目前目錄、旗標和代碼頁。`cbSize` 成員必須設定為 `sizeof(PROCESS_INFO)`。
+指標指向 [PROCESS\_INFO](../structure/process_info) 結構，該結構指定程式、命令列、目前目錄、旗標和字碼頁。`cbSize` 成員必須設定為 `sizeof(PROCESS_INFO)`。
 
 `pszCmdLine` 的第一行是命令列。第一行之後的各行會被傳送到程式的標準輸入。
 
@@ -30,7 +30,7 @@ lParam = (LPARAM) (PROCESS_INFO*) pProcessInfo;
 | FLAG\_CLOSE\_ON\_EXIT | 訊息返回時關閉輸出列。 |
 | FLAG\_ADD\_EOF | 在標準輸入的末尾新增檔案結束字元 (0x1A)。 |
 
-`nCP` 指定程式輸入和輸出的代碼頁。0 表示系統的 ANSI 代碼頁。
+`nCP` 指定程式輸入和輸出的字碼頁。0 表示系統的 ANSI 字碼頁。
 
 ## 返回值
 

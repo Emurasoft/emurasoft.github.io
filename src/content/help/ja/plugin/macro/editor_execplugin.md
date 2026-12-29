@@ -23,7 +23,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | 値 | 説明 |
 | --- | --- |
 | PLUGIN\_FLAG\_EXEC\_COMMAND | ユーザーがプラグイン コマンドを選択したかのようにプラグインを実行します。これが指定されていると、wParam と lParam パラメーターは無視されます。 |
-| PLUGIN\_FLAG\_USER\_MSG | wParam と lParam パラメーターを使用して、プラグインにメッセージを送ります 。 |
+| PLUGIN\_FLAG\_USER\_MSG | wParam と lParam パラメーターを使用して、プラグインにメッセージを送ります。 |
 | PLUGIN\_FLAG\_QUERY\_STATUS | プラグインの状態を取得します。これが指定されていると、wParam と lParam パラメーターは無視されます。 |
 | PLUGIN\_FLAG\_ABSOLUTE\_PATH | pszName にはファイルへの完全パスが含まれます。このフラグが指定されていない場合は、プラグインは既定のプラグインフォルダー (EmEditor インストール フォルダーの中の PlugIns サブフォルダー) に存在する必要があります。 |
 

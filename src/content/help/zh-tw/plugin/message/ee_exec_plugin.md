@@ -12,7 +12,7 @@ lParam = 0;
 
 `pPluginInfo`
 
-指向 [**EXEC\_PLUGIN\_INFO** 結構](../structure/exec_plugin_info)。
+指標指向 [**EXEC\_PLUGIN\_INFO** 結構](../structure/exec_plugin_info)。
 
 ## 返回值
 

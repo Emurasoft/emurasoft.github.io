@@ -138,7 +138,7 @@ pub extern "system" fn PlugInProc(hwnd: Hwnd, msg: u32, wparam: usize, lparam: i
 請使用 `cargo build --release` 建置，然後在 [**自訂外掛程式**](../../cmd/tools/customize_plug_ins) 中新增 `target\release\my_plugin.dll`。
 
 - [內嵌函式](../macro/index)只能在 C++ 中使用。在其他語言中，請使用 `SendMessageW` 傳送[訊息](../message/index)。每個內嵌函式的頁面都有對應訊息的連結。
-- `plugin.h` 包含訊息、旗標和結構的值。結構的大小和成員的順序必須與 C++ 相同。
+- `plugin.h` 包含訊息和旗標的值，以及結構的定義。結構的大小和成員的順序必須與 C++ 相同。
 - 字串使用 UTF-16，並以空字元結尾。
 - 外掛程式中的錯誤 (例如 Rust 的 panic) 會導致 EmEditor 關閉。請在函式返回之前攔截錯誤。
 

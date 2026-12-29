@@ -107,7 +107,7 @@
 | 3859 | `EEID_MOVE_LINE_DOWN` | [將此行下移命令](../../cmd/edit/move_line_down) |
 | 3879 | `EEID_OUTLINE_SYNC_BAR_TO_GUIDE` | [同步大綱顯示條和大綱導引命令](../../cmd/edit/outline_sync_bar_to_guide) |
 | 3889 | `EEID_VERTICAL_SELECTION` | [垂直選取命令](../../cmd/edit/vertical_selection) |
-| 3929 | `EEID_FILTER_WORD` | [用選取內容或游標處的單字篩選](../../cmd/edit/filter_word) |
+| 3929 | `EEID_FILTER_WORD` | [用選取範圍或游標處的單字篩選](../../cmd/edit/filter_word) |
 | 3947 | `EEID_CLEAR_VISIT_HISTORY` | [清除已瀏覽的連結記錄命令](../../cmd/edit/clear_visit_history) |
 | 3961 | `EEID_DELETE_COMPLETE` | [完全刪除命令](../../cmd/edit/delete_complete) |
 | 3962 | `EEID_DELETE_COLUMN` | [刪除欄命令](../../cmd/edit/delete_column) |
@@ -381,7 +381,7 @@
 | 4528 | `EEID_DECODE_UCN` | [將通用字元名稱轉換為 Unicode 命令](../../cmd/convert/decode_ucn) |
 | 4563 | `EEID_ENCODE_HTML_CHAR_ENTITY_REF` | [Unicode 轉成 HTML 字元實體參照命令](../../cmd/convert/encode_html_char_entity_ref) |
 | 23244 | `EEID_FORMAT_DOCUMENT` | [格式化文件命令](../../cmd/convert/format_document) |
-| 23245 | `EEID_FORMAT_SELECTION` | [格式化選區命令 {{win}}](../../cmd/convert/format_selection) |
+| 23245 | `EEID_FORMAT_SELECTION` | [格式化選取範圍命令 {{win}}](../../cmd/convert/format_selection) |
 | 23280 | `EEID_MARKDOWN_TO_HTML` | [Markdown 轉 HTML 命令](../../cmd/convert/markdown_to_html) |
 | 23281 | `EEID_HTML_TO_MARKDOWN` | [HTML 轉 Markdown 命令](../../cmd/convert/html_to_markdown) |
 | 23282 | `EEID_MARKDOWN_TO_TEXT` | [Markdown 轉純文字命令](../../cmd/convert/markdown_to_text) |

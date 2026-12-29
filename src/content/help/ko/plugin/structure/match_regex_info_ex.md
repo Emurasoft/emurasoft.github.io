@@ -27,19 +27,19 @@ typedef struct _MATCH_REGEX_INFO_EX {
 | 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 대/소문자를 구분합니다. |
-| FLAG\_FIND\_FUZZY | 이 특수 플래그는 유사 일치를 사용하며 정규식을 사용하지 않습니다. 유사 일치는 정규식과 함께 사용할 수 없습니다. FLAG\_FIND\_REGEX\_BOOST, FLAG\_FIND\_REGEX\_ONIGMO, FLAG\_FIND\_REGEX\_ONIGMO\_PERL 또는 FLAG\_FIND\_SEPARATE\_CRLF와 함께 사용할 수 없습니다. |
+| FLAG\_FIND\_FUZZY | 이 특수 플래그는 유사 일치를 사용하며 정규식을 사용하지 않습니다. 유사 일치는 정규식과 함께 사용할 수 없습니다. FLAG\_FIND\_REGEX\_BOOST, FLAG\_FIND\_REGEX\_ONIGMO, FLAG\_FIND\_REGEX\_ONIGMO\_PERL 또는 FLAG\_FIND\_SEPARATE\_CRLF와 함께 사용할 수 없습니다. 버전 22.0 이상에서 지원됩니다. |
 | FLAG\_FIND\_REGEX\_BOOST | 정규식 엔진으로 Boost.Regex를 사용합니다. |
 | FLAG\_FIND\_REGEX\_ONIGMO | 정규식 엔진으로 Onigmo를 사용하며, Ruby 구문을 사용합니다. |
-| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 정규식 엔진으로 Onigmo를 사용하며, Perl 구문을 사용합니다. |
+| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 정규식 엔진으로 Onigmo를 사용하며, Perl 구문을 사용합니다. 버전 24.4 이상에서 지원됩니다. |
 | FLAG\_FIND\_SEPARATE\_CRLF | CR과 LF를 별도로 취급합니다. |
 
 `pszRegex`
 
-\[in\] 검색할 정규식을 지정합니다.
+\[in\] 문자열 전체가 일치해야 하는 정규식을 지정합니다.
 
 `pszText`
 
-\[in\] 검색 대상 문자열을 지정합니다.
+\[in\] 정규식과 비교할 문자열을 지정합니다.
 
 `pszReplace`
 
@@ -47,11 +47,11 @@ typedef struct _MATCH_REGEX_INFO_EX {
 
 `pszResult`
 
-\[out\] 바뀐 문자열을 받을 버퍼에 대한 포인터를 지정합니다.
+\[out\] 일치하는 부분에 대해 바꾸기 식으로 만든 문자열을 받을 버퍼에 대한 포인터를 지정합니다. `pszText`의 나머지 부분은 포함되지 않습니다. 일치하는 항목이 없으면 버퍼는 변경되지 않습니다. `pszReplace`가 NULL이거나 `cchResult`가 0이면 이 필드는 사용되지 않습니다.
 
 `cchResult`
 
-\[in\] 버퍼의 크기를 문자 단위로 지정합니다.
+\[in\] 버퍼의 크기를 문자 단위로 지정합니다. 버퍼는 전체 문자열과 종료 NULL 문자가 들어갈 만큼 커야 합니다. 문자열은 잘리지 않습니다.
 
 ## 버전
 

@@ -21,7 +21,7 @@ typedef struct _GET_COLOR_INFO {
 
 `bFind`
 
-\[in\] 指定 TRUE 如果檢索尋找的顏色，或 FALSE 如果檢索其他部分的顏色。
+\[in\] 如果檢索尋找的顏色，指定 TRUE；如果檢索其他部分的顏色，指定 FALSE。
 
 `nIndex`
 
@@ -29,7 +29,7 @@ typedef struct _GET_COLOR_INFO {
 
 `clrText`
 
-\[out\] 該成員包含文字顏色在從 [EE\_GET\_COLOR](../message/ee_get_color) 訊息返回後。該值可以是一個顏色的 RGB 值或下列的值之一。
+\[out\] 從 [EE\_GET\_COLOR](../message/ee_get_color) 訊息返回後，該成員包含文字顏色。該值可以是一個顏色的 RGB 值或下列的值之一。
 
 | 值 | 含義 |
 | --- | --- |
@@ -38,7 +38,7 @@ typedef struct _GET_COLOR_INFO {
 
 `clrBack`
 
-\[out\] 該成員包含背景顏色在從 [EE\_GET\_COLOR](../message/ee_get_color) 訊息返回後。該值可以是一個顏色的 RGB 值或下列的值之一。
+\[out\] 從 [EE\_GET\_COLOR](../message/ee_get_color) 訊息返回後，該成員包含背景顏色。該值可以是一個顏色的 RGB 值或下列的值之一。
 
 | 值 | 含義 |
 | --- | --- |
@@ -47,7 +47,7 @@ typedef struct _GET_COLOR_INFO {
 
 `nAttr`
 
-\[out\] 該成員包含樣式在從 [EE\_GET\_COLOR](../message/ee_get_color) 訊息返回後。該值可以是一個顏色的 RGB 值或下列的值之一。
+\[out\] 從 [EE\_GET\_COLOR](../message/ee_get_color) 訊息返回後，該成員包含樣式。該值是下列的值之一。
 
 | 值 | 含義 |
 | --- | --- |

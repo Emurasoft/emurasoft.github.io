@@ -33,18 +33,18 @@ sizeof(BATCH\_GREP\_INFO)를 지정합니다.
 
 | 값 | 의미 |
 | --- | --- |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 결과에서 자주 나오는 문자열의 표를 만듭니다. FLAG\_FIND\_LINE\_ONLY 또는 FLAG\_FIND\_MATCHED\_ONLY 중 하나와 함께 사용해야 합니다. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 결과에서 자주 나오는 문자열의 표를 만듭니다. FLAG\_FIND\_LINE\_ONLY 또는 FLAG\_FIND\_MATCHED\_ONLY 중 하나와 함께 사용해야 합니다. FLAG\_FIND\_OUTPUT, FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OPEN\_FILTER와 함께 지정하면 무시됩니다. |
 | FLAG\_FIND\_IGNORE\_BINARY | 이진 파일을 무시합니다. |
 | FLAG\_FIND\_IGNORE\_FILES | `pszFilesToIgnore`로 지정한 파일 또는 폴더를 무시합니다. |
 | FLAG\_FIND\_RECURSIVE | 지정한 경로의 하위 폴더에서도 검색합니다. |
 | FLAG\_FIND\_REGEX\_BOOST | 정규식 엔진으로 Boost.Regex를 사용합니다. |
 | FLAG\_FIND\_REGEX\_ONIGMO | 정규식 엔진으로 Onigmo를 사용하며, Ruby 구문을 사용합니다. |
-| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 정규식 엔진으로 Onigmo를 사용하며, Perl 구문을 사용합니다. |
+| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 정규식 엔진으로 Onigmo를 사용하며, Perl 구문을 사용합니다. 버전 24.4 이상에서 지원됩니다. |
 | FLAG\_FIND\_OPEN\_DIRECT | 지정한 문자열이 포함된 문서를 직접 엽니다. FLAG\_FIND\_OPEN\_FILTER 또는 FLAG\_FIND\_OUTPUT과 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OPEN\_FILTER | 지정한 문자열이 포함된 문서를 직접 열고 지정한 문자열을 필터로 설정합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OUTPUT과 함께 사용할 수 없습니다. |
-| FLAG\_FIND\_OUTPUT | 파일 내 찾기 결과를 출력 모음에 목록으로 표시합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OPEN\_FILTER와 함께 사용할 수 없습니다. |
+| FLAG\_FIND\_OUTPUT | 파일에서 찾기 결과를 출력 모음에 목록으로 표시합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OPEN\_FILTER와 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 파일 이름에 인코딩 이름을 덧붙입니다. |
-| FLAG\_FIND\_MULTI | **파일에서 대량 찾기/바꾸기**를 수행합니다. 이 값을 지정하지 않으면 **파일에서 일괄 찾기/바꾸기**를 수행합니다. 바꿀 때는 이 플래그를 FLAG\_REPLACE\_KEEP\_OPEN과 함께 지정해야 하며, 창 탭을 사용하도록 설정해야 합니다. |
+| FLAG\_FIND\_MULTI | **파일에서 대량 찾기/바꾸기**를 수행합니다. 이 값을 지정하지 않으면 **파일에서 일괄 찾기/바꾸기**를 수행합니다. 바꿀 때는 이 플래그를 FLAG\_REPLACE\_KEEP\_OPEN과 함께 지정해야 하며, 창 탭을 사용하도록 설정해야 합니다. 버전 21.7 이상에서 지원됩니다. |
 | FLAG\_FIND\_SEPARATE\_CRLF | CR과 LF를 별도로 취급합니다. |
 | FLAG\_FIND\_SHOW\_IGNORED | 무시된 파일을 결과에 표시합니다. |
 | FLAG\_REPLACE\_BACKUP | 백업을 저장합니다. FLAG\_REPLACE\_KEEP\_OPEN과 함께 사용할 수 없습니다. |
@@ -54,16 +54,16 @@ sizeof(BATCH\_GREP\_INFO)를 지정합니다.
 
 | 값 | 의미 |
 | --- | --- |
-| FLAG\_FIND\_FILE\_AND\_MATCHED | 파일 이름과 일치하는 문자열이 표시됩니다. |
-| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 파일 이름, 줄 번호 및 일치하는 문자열이 표시됩니다. |
+| FLAG\_FIND\_FILE\_AND\_MATCHED | 파일 이름과 일치하는 문자열이 표시됩니다. 버전 20.4 이상에서 지원됩니다. |
+| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 파일 이름, 줄 번호 및 일치하는 문자열이 표시됩니다. 버전 20.4 이상에서 지원됩니다. |
 | FLAG\_FIND\_FILENAMES\_ONLY | 파일 이름만 표시되며, 검색한 문자열이 포함된 줄 전체는 결과로 표시되지 않습니다. |
 | FLAG\_FIND\_LINE\_ONLY | 검색한 문자열이 포함된 줄 전체만 결과로 표시됩니다. |
 | FLAG\_FIND\_MATCHED\_ONLY | 일치하는 문자열만 결과로 표시됩니다. |
-| FLAG\_FIND\_TRUNCATE | 파일 이름, 줄 번호 및 일치하는 줄이 표시됩니다. 긴 줄은 잘립니다. |
+| FLAG\_FIND\_TRUNCATE | 파일 이름, 줄 번호 및 일치하는 줄이 표시됩니다. 긴 줄은 잘립니다. 버전 25.4 이상에서 지원됩니다. |
 
 `nTotalCount`
 
-반환 시 이 필드에는 검색한 모든 파일에서 일치하는 문자열이 나타난 총 횟수가 들어 있습니다. 파일 내 바꾸기에 사용하지 않는 경우 반환 값은 검색한 모든 파일에서 일치하는 문자열이 포함된 줄의 총 수입니다.
+반환 시 이 필드에는 검색한 모든 파일에서 일치하는 문자열이 나타난 총 횟수가 들어 있습니다. 파일에서 바꾸기에 사용하지 않는 경우 반환 값은 검색한 모든 파일에서 일치하는 문자열이 포함된 줄의 총 수입니다. 오류가 발생하면 이 필드는 변경되지 않습니다.
 
 `pszPath`
 
@@ -71,7 +71,7 @@ sizeof(BATCH\_GREP\_INFO)를 지정합니다.
 
 `pszBackupPath`
 
-파일 내 바꾸기를 할 때 `nBatchFlags`에 FLAG\_REPLACE\_BACKUP이 포함되어 있으면 백업 폴더를 지정합니다.
+파일에서 바꾸기를 할 때 `nBatchFlags`에 FLAG\_REPLACE\_BACKUP이 포함되어 있으면 백업 폴더를 지정합니다.
 
 `pszFilesToIgnore`
 
@@ -79,7 +79,7 @@ sizeof(BATCH\_GREP\_INFO)를 지정합니다.
 
 `nCP`
 
-파일을 열 때 사용할 코드 페이지를 지정합니다.
+파일을 열 때 사용할 코드 페이지를 지정합니다. 0이면 각 파일의 구성에 지정된 인코딩이 사용됩니다.
 
 | 값 | 의미 |
 | --- | --- |
@@ -111,6 +111,8 @@ sizeof(BATCH\_GREP\_INFO)를 지정합니다.
 | --- | --- |
 | E\_WRONG\_NUM\_FORMAT | 숫자/IP 주소 범위의 형식이 잘못되었습니다. |
 | E\_REGEX\_UNKNOWN | 정규식 엔진에서 알 수 없는 오류가 발생했습니다. |
+| E\_ABORT | 사용자가 검색을 중단했습니다. |
+| E\_INVALIDARG | 백업 폴더를 사용할 수 없습니다. |
 
 ## 버전
 

@@ -29,7 +29,7 @@ sizeof( SPLIT\_COLUMN\_INFO )를 지정합니다.
 | --- | --- |
 | COLUMN\_SPLIT\_TO\_COLUMNS | 지정한 열을 구분 기호로 분리하여 오른쪽 열에 넣습니다. |
 | COLUMN\_SPLIT\_TO\_LINES | 지정한 열을 구분 기호로 분리하여 아래쪽 줄에 넣습니다. |
-| COLUMN\_SPLIT\_TO\_NONE | 분리하지 않고, 지정한 열에서 분리된 문자열을 정렬하거나 중복을 제거합니다. |
+| COLUMN\_SPLIT\_TO\_NONE | 분리하지 않고, 지정한 열에서 분리된 문자열을 정렬하거나 중복을 제거합니다. `nFlags`에 SORT\_ENABLED 또는 SORT\_DELETE\_DUPLICATE를 지정해야 합니다. 그렇지 않으면 아무것도 변경되지 않습니다. 버전 20.2 이상에서 지원됩니다. |
 
 `nFlags`
 
@@ -62,7 +62,7 @@ sizeof( SPLIT\_COLUMN\_INFO )를 지정합니다.
 | SORT\_STRINGSORT | 문장 부호를 기호와 같게 취급합니다. |
 | SORT\_TEXT | 텍스트를 정렬합니다. |
 | SORT\_WORDS | 단어 수로 문자열을 정렬합니다. |
-| SPLIT\_DONT\_DISCARD\_EXTRA | `nLimit`가 0이 아닐 때 초과로 분리된 문자열을 버리지 않습니다. |
+| SPLIT\_DONT\_DISCARD\_EXTRA | `nLimit`가 0이 아닐 때 초과로 분리된 문자열을 버리지 않습니다. 버전 22.1 이상에서 지원됩니다. |
 
 `anColumns`
 
@@ -78,7 +78,7 @@ sizeof( SPLIT\_COLUMN\_INFO )를 지정합니다.
 
 `pszSeparator`
 
-열을 분리할 때 구분 기호로 사용할 문자열을 지정합니다.
+열을 분리할 때 구분 기호로 사용할 문자열을 지정합니다. 이 문자열은 비어 있으면 안 됩니다.
 
 `pszLocale`
 

@@ -22,20 +22,20 @@ lParam = (LPARAM) (LPCSTR) szFind;
 | FLAG\_FIND\_CASE | 區分大小寫。 |
 | FLAG\_FIND\_COUNT | 計算符合字串的出現次數。 |
 | FLAG\_FIND\_EMBEDDED\_NL | 比對 CSV 文件中的內嵌新行字元，不比對其他新行字元。 |
-| FLAG\_FIND\_ESCAPE | 使用轉義序列。 |
-| FLAG\_FIND\_EXTRACT | 將符合的行擷取到新文件。 |
+| FLAG\_FIND\_ESCAPE | 使用逸出序列。 |
+| FLAG\_FIND\_EXTRACT | 將符合的行擷取到新文件。支援 14.6 或之後的版本。 |
 | FLAG\_FIND\_NEXT | 從游標處往下搜尋字串。如果沒有設定該旗標，則往上搜尋字串。 |
-| FLAG\_FIND\_NO\_PROMPT | 禁止顯示對話方塊即使沒有找到任何字串。 |
+| FLAG\_FIND\_NO\_PROMPT | 即使沒有找到任何字串，也不顯示對話方塊。 |
 | FLAG\_FIND\_ONLY\_WORD | 符合整個單字。 |
 | FLAG\_FIND\_OPEN\_DOC | 搜尋同一框架視窗中所有開啟的文件。 |
 | FLAG\_FIND\_REG\_EXP | 使用規則運算式。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 為重複搜尋儲存搜尋過的字串。 |
 | FLAG\_FIND\_SELECT\_ALL | 選取所有符合的字串。 |
-| FLAG\_FIND\_SEL\_ONLY | 僅在選取範圍中搜尋。 |
+| FLAG\_FIND\_SEL\_ONLY | 僅在選取範圍中搜尋。支援 14.6 或之後的版本。 |
 
 `szFind`
 
-指定一個要搜尋的字串。
+指定一個要搜尋的字串。字串會使用文件編碼對應的 ANSI 字碼頁轉換為 Unicode。如果編碼是 Unicode (包括 UTF-8)，則使用系統 ANSI 字碼頁。
 
 ## 返回值
 

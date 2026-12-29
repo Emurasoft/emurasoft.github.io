@@ -21,7 +21,7 @@ Specifies a parameter to retrieve or set. Please see the
 
 `hDoc`
 
-Specifies the handle to the target document. If NULL is specified, the currently active document will be targeted. This parameter may not be used depending on nCmd.
+Specifies the handle to the target document. If NULL is specified, the currently active document will be targeted. This parameter may not be used depending on nCmd. The document must still be open in the frame window.
 
 `lParam`
 

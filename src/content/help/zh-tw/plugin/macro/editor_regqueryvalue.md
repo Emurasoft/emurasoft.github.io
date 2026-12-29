@@ -1,6 +1,6 @@
 # Editor\_RegQueryValue
 
-根據 EmEditor 的設定，從登錄或一個 INI 檔案中檢索資料的特定值。您能直接用該內嵌函式或明確地傳送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 訊息。
+根據 EmEditor 的設定，從登錄或一個 INI 檔案中檢索指定值的資料。您能直接用該內嵌函式或明確地傳送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 訊息。
 
 ```cpp
 LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
@@ -14,7 +14,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `dwKey`
 
-用下列值之一來指定一個金鑰。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 參數來指定金鑰。
+用下列值之一來指定一個機碼。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 參數來指定機碼。
 
 | 值 | 含義 |
 | --- | --- |
@@ -28,7 +28,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `pszConfig`
 
-用一個額外的字串來指定金鑰當 EEREG\_CONFIG，EEREG\_EMEDITORPLUGIN，或 EEREG\_EMEDITORUSERS 被選取時。
+當 EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 或 EEREG\_EMEDITORUSERS 被選取時，用一個額外的字串來指定機碼。
 
 `pszValue`
 
@@ -36,12 +36,12 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `dwType`
 
-按 lpData 參數用下列值之一來指定被指向的資料類型。
+用下列值之一來指定 lpData 參數指向的資料類型。
 
 | 值 | 含義 |
 | --- | --- |
 | REG\_BINARY | 任何形式的二進位資料。 |
-| REG\_DWORD | 一個 32 位數字。 |
+| REG\_DWORD | 一個 32 位元的數字。 |
 | REG\_SZ | 一個以 null 結尾的 Unicode 字串。 |
 
 `lpData`
@@ -58,7 +58,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 | 值 | 含義 |
 | --- | --- |
-| REG\_QUERY\_DEFAULT | 檢索預設值而非目前的值。只有在 `dwKey` 為 EEREG\_COMMON 且 `dwType` 為 REG\_DWORD 時才支援。 |
+| REG\_QUERY\_DEFAULT | 檢索預設值而非目前的值。只有在 `dwKey` 為 EEREG\_COMMON 且 `dwType` 為 REG\_DWORD 時才支援。支援 25.1.3 或之後的版本。 |
 
 ## 返回值
 

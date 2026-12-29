@@ -48,7 +48,7 @@ typedef struct _ATTR_INFO {
 
 `szConfigScope`
 
-\[Out\] This member contains the name of the configuration (scope) at the specified position on the active document if nFlags contains AI\_NEED\_CONFIG\_SCOPE.
+\[In, Out\] This member contains the name of the configuration (scope) at the specified position on the active document if nFlags contains AI\_NEED\_CONFIG\_SCOPE. Set this member to an empty string before every call. Otherwise, the old text can stay.
 
 `szConfigDoc`
 

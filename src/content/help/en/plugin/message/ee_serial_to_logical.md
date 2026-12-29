@@ -1,7 +1,7 @@
 # EE\_SERIAL\_TO\_LOGICAL
 
 Converts the serial position to the logical coordinates. The serial position
-is the zero-based index of the character from the beginning of the entire text.
+is the zero-based index of the character from the beginning of the entire text. Newlines are also counted: CR+LF counts as two characters, and CR only or LF only counts as one.
 You can send this message explicitly or use the
 [Editor\_SerialToLogical](../macro/editor_serialtological)
 inline function.

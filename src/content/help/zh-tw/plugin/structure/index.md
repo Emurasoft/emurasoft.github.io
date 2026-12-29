@@ -43,7 +43,7 @@
 | [NUMBERING\_INFO](numbering_info) | 用於 [EE\_NUMBERING 訊息](../message/ee_numbering)。 |
 | [OUTLINE\_ARRAY\_INFO](outline_array_info) | 用於 [Editor\_SetOutlineArray](../macro/editor_setoutlinearray) 內嵌函式 ( [EE\_SET\_OUTLINE\_ARRAY](../message/ee_set_outline_array) 訊息) 中。 |
 | [PIVOT\_TABLE\_INFO](pivot_table_info) | 用於 [EE\_PIVOT\_TABLE](../message/ee_pivot_table) 訊息中。 |
-| [POINT\_PTR](point_ptr) | 用來指定一個點的位置。在 32 位的外掛程式中，POINT\_PTR 與 POINT 結構相同。在 64 位外掛程式中，每一個欄位從 32 位整數被延伸到 64 位整數。 |
+| [POINT\_PTR](point_ptr) | 用來指定一個點的位置。在 32 位元的外掛程式中，POINT\_PTR 與 POINT 結構相同。在 64 位元外掛程式中，每一個欄位從 32 位元整數被延伸到 64 位元整數。 |
 | [PROCESS\_INFO](process_info) | 用於 [Editor\_OutputProcess](../macro/editor_outputprocess) 內嵌函式 ( [EE\_OUTPUT\_PROCESS](../message/ee_output_process) 訊息) 中。 |
 | [QUERY\_STRING\_INFO](query_string_info) | 用於 [EE\_QUERY\_STRING\_EX 訊息](../message/ee_query_string_ex) 中。 |
 | [REARRANGE\_COLUMNS\_INFO](rearrange_columns_info) | 用於 [EE\_REARRANGE\_COLUMNS](../message/ee_rearrange_columns) 訊息中。 |
@@ -51,7 +51,7 @@
 | [REG\_SET\_VALUE\_INFO](reg_set_value_info) | 用於 [EE\_REG\_SET\_VALUE 訊息](../message/ee_reg_set_value) 中。 |
 | [RUN\_MACRO\_INFO](run_macro_info) | 用於 [EE\_RUN\_MACRO](../message/ee_run_macro) 訊息。 |
 | [SEL\_INFO](sel_info) | 用於 [Editor\_GetMultiSel](../macro/editor_getmultisel) 和 [Editor\_SetMultiSel](../macro/editor_setmultisel) 內嵌函式 ( [EE\_GET\_MULTI\_SEL](../message/ee_get_multi_sel) 和 [EE\_SET\_MULTI\_SEL](../message/ee_set_multi_sel) 訊息) 中。 |
-| [SIZE\_PTR](size_ptr) | 用來指定一個大小。在 32 位外掛程式中，SIZE\_PTR 與 SIZE 結構相同。在 64 位外掛程式中，每一個欄位都從 32 位整數被延伸到 64 位整數。 |
+| [SIZE\_PTR](size_ptr) | 用來指定一個大小。在 32 位元外掛程式中，SIZE\_PTR 與 SIZE 結構相同。在 64 位元外掛程式中，每一個欄位都從 32 位元整數被延伸到 64 位元整數。 |
 | [SORT\_INFO](sort_info) | 用於 [EE\_SORT](../message/ee_sort) 訊息。 |
 | [SPLIT\_COLUMN\_INFO](split_column_info) | 用於 [EE\_SPLIT\_COLUMN](../message/ee_split_column) 訊息。 |
 | [STRING\_BUF](string_buf) | 用於 [EE\_INFO](../message/ee_info) 訊息。 |

@@ -12,7 +12,7 @@ lParam = (LPARAM) (FIND_REPLACE_INFO*) pFindReplaceInfo;
 
 `pBatchInfo`
 
-指標指向 [BATCH\_INFO 結構](../structure/batch_info)。此參數可以是 NULL 如果沒有指定批次搜尋。
+指標指向 [BATCH\_INFO 結構](../structure/batch_info)。如果沒有指定批次搜尋，此參數可以是 NULL。
 
 `pFindReplaceInfo`
 
@@ -20,7 +20,7 @@ lParam = (LPARAM) (FIND_REPLACE_INFO*) pFindReplaceInfo;
 
 ## 返回值
 
-如果找到搜尋字串，返回 S\_OK。如果找不到則返回 S\_FALSE。如果發生錯誤，返回值是負數。如果一個使用者取消搜尋，負數值包含 E\_ABORT，如果發生嚴重錯誤，返回 E\_FAIL。如果結構的 `cbSize` 成員無效，或者指定了批次取代而沒有指定 FLAG\_REPLACE\_ALL，也會返回 E\_FAIL。如果指定的旗標不能一起使用，則返回 E\_INVALIDARG。
+如果找到搜尋字串，返回 S\_OK。如果找不到則返回 S\_FALSE。如果發生錯誤，返回值是負數。如果一個使用者取消搜尋，負數值包含 E\_ABORT，如果發生嚴重錯誤，返回 E\_FAIL。如果結構的 `cbSize` 成員無效，或者指定了批次取代而沒有指定 FLAG\_REPLACE\_ALL，也會返回 E\_FAIL。如果指定的旗標不能一起使用，則返回 E\_INVALIDARG。如果指定了 FLAG\_FIND\_SELECT\_ALL 但多重選取已停用，也會返回 E\_INVALIDARG。如果指定了 FLAG\_FIND\_SEL\_ONLY 但沒有選取任何內容，會返回 E\_NO\_SELECTION。在快速檢視模式中，如果指定了取代字串，除非已啟用編輯，否則返回值為 E\_NOTIMPL。
 
 ## 版本
 

@@ -17,7 +17,7 @@
 | 함수 | 호출되는 시점 |
 | --- | --- |
 | `void OnCommand( HWND hwndView )` | 사용자가 플러그 인을 실행할 때. |
-| `void OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )` | 하나 이상의 [이벤트](../event/index)가 발생했을 때. |
+| `void OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )` | 하나 이상의 [이벤트](../event/index)가 발생했을 때. EVENT\_CREATE와 EVENT\_CLOSE는 여기로 오지 않습니다. EVENT\_CREATE\_FRAME과 EVENT\_CLOSE\_FRAME을 사용하십시오. |
 | `BOOL QueryStatus( HWND hwndView, LPBOOL pbChecked )` | EmEditor가 메뉴나 도구 모음을 그릴 때. |
 | `BOOL QueryProperties( HWND hDlg )` | [EP\_QUERY\_PROPERTIES](../plugin_message/ep_query_properties): 설정용 대화 상자가 있으면 TRUE를 반환합니다. |
 | `BOOL SetProperties( HWND hDlg )` | [EP\_SET\_PROPERTIES](../plugin_message/ep_set_properties): 대화 상자를 표시합니다. |
@@ -50,7 +50,7 @@
 
 | 함수 | 설명 |
 | --- | --- |
-| `CETLFrameX* GetFrame( HWND hwnd )` | 보기, 프레임, 바 또는 대화 상자에 해당하는 개체를 반환합니다. 개체가 없으면 NULL을 반환합니다. `GetFrameFromView`와 `GetFrameFromDlg`도 같은 일을 합니다. |
+| `CETLFrameX* GetFrame( HWND hwnd )` | 보기, 프레임, 모음 또는 대화 상자에 해당하는 개체를 반환합니다. 개체가 없으면 NULL을 반환합니다. `GetFrameFromView`와 `GetFrameFromDlg`도 같은 일을 합니다. |
 | `CETLFrameX* GetFrameFromFrame( HWND hwndFrame )` | 프레임의 핸들에 해당하는 개체를 반환합니다. |
 | `HINSTANCE EEGetInstanceHandle()` | 플러그 인의 인스턴스 핸들을 반환합니다. |
 | `HINSTANCE EEGetLocaleInstanceHandle()` | 텍스트가 있는 DLL의 인스턴스 핸들을 반환합니다. `_USE_LOC_DLL`에 따라 달라집니다. |

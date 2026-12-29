@@ -3,6 +3,8 @@
 Frees a specified plug-in. You can send this message explicitly or by using
 the [Editor\_Free](../macro/editor_free) inline function.
 
+EmEditor does not check the reference number of the plug-in. If other plug-ins may use it, check the number with [EE\_GET\_REF](ee_get_ref) first. A plug-in must not free itself.
+
 ```cpp
 EE_FREE
 wParam = 0;

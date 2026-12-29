@@ -79,9 +79,9 @@ TRUE이면 UTF-8을 감지합니다.
 | --- | --- |
 | LFI\_ALLOW\_ASYNC\_OPEN | 파일을 비동기적으로 열 수 있도록 합니다. |
 | LFI\_ALLOW\_NEW\_WINDOW | 파일을 새 탭 또는 새 창에서 엽니다. 이 플래그를 지정하지 않으면 파일이 활성 문서를 대체하며, 활성 문서가 수정되었으면 EmEditor가 저장할지 묻습니다. |
-| LFI\_USE\_DISK\_MODE | 파일을 열 때 디스크 기반 모드를 사용합니다. |
-| LFI\_DONT\_USE\_DISK\_MODE | 파일을 열 때 디스크 기반 모드를 사용하지 않습니다. LFI\_USE\_DISK\_MODE와 LFI\_DONT\_USE\_DISK\_MODE를 모두 지정하지 않으면 EmEditor는 열려는 파일의 크기에 따라 디스크 기반 모드 사용 여부를 자동으로 선택합니다. |
-| LFI\_DONT\_ADD\_RECENT | 최근 파일 목록에 파일 경로를 추가하지 않습니다. |
+| LFI\_USE\_DISK\_MODE | 파일을 열 때 디스크 기반 모드를 사용합니다. 버전 17.8 이상에서 지원됩니다. 버전 22.5 이하의 `plugin.h`에서는 이름이 LFI\_USE\_TEMP\_FILE입니다. |
+| LFI\_DONT\_USE\_DISK\_MODE | 파일을 열 때 디스크 기반 모드를 사용하지 않습니다. LFI\_USE\_DISK\_MODE와 LFI\_DONT\_USE\_DISK\_MODE 중 어느 것도 지정하지 않으면 EmEditor는 열려는 파일의 크기에 따라 디스크 기반 모드 사용 여부를 자동으로 선택합니다. 버전 17.8 이상에서 지원됩니다. 버전 22.5 이하의 `plugin.h`에서는 이름이 LFI\_DONT\_USE\_TEMP\_FILE입니다. |
+| LFI\_DONT\_ADD\_RECENT | 최근 파일 목록에 파일 경로를 추가하지 않습니다. 버전 21.7 이상에서 지원됩니다. |
 
 `xCursor`
 

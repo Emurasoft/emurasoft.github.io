@@ -21,10 +21,10 @@ Specifies a combination of the following values.
 | --- | --- |
 | OVERWRITE\_PER\_PROP | Inserts or Overwrites depending on the current Insert/Overwrite status. |
 | OVERWRITE\_INSERT | Always inserts, and does not overwrite the existing string. |
-| OVERWRITE\_OVERWRITE | Always overwrites the existing string. |
+| OVERWRITE\_OVERWRITE | Overwrites as many characters after the cursor as the string has, up to the end of the line. If text is selected, the selection is deleted first, and then the characters after it are overwritten. A vertical selection and multiple selections are only replaced. |
 | KEEP\_SOURCE\_RETURN\_TYPE | Keep the return type (CR only, LF only or both CR and LF) specified in the szString parameter. |
 | KEEP\_DEST\_RETURN\_TYPE | Keep the destination return type (CR only, LF only or both CR and LF). |
-| INSERT\_STRING\_BSTR | `szString` is a BSTR. Its length is taken from `SysStringLen`, so the string may contain null characters. |
+| INSERT\_STRING\_BSTR | `szString` is a BSTR. Its length is taken from `SysStringLen`, so the string may contain null characters. Supported on Version 23.1 or later. |
 
 `szString`
 

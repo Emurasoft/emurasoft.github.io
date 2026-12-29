@@ -1,6 +1,6 @@
 # HISTORY\_INFO
 
-用於 [EVENT\_HISTORY 事件](../event/index) 中。
+用於 [EVENT\_HISTORY 事件](../event/index) 中。在快速檢視模式中，不會傳送此事件。
 
 ```cpp
 typedef struct _HISTORY_INFO {
@@ -30,7 +30,7 @@ typedef struct _HISTORY_INFO {
 | HISTORY\_DELETE\_CHAR | 按了 Delete 鍵刪除字元。 |
 | HISTORY\_INSERT\_STRING | 插入了一個字串。 |
 | HISTORY\_DELETE\_STRING | 刪除了一個字串。 |
-| HISTORY\_MODIFIED | 文件被修改。 |
+| HISTORY\_MODIFIED | 在這次變更之前，文件已經被修改過。輸入字元時不會設定此旗標。 |
 | HISTORY\_COMBINED | 此歷史記錄事件應與之前的事件合併。 |
 | HISTORY\_CR\_ONLY | 被刪除的字元僅是 CR。 |
 | HISTORY\_LF\_ONLY | 被刪除的字元僅是 LF。 |
@@ -42,11 +42,11 @@ typedef struct _HISTORY_INFO {
 
 `ptTop`
 
-此成員包含之前的游標位置。如果 nFlags 成員包含 HISTORY\_INSERT\_STRING，此成員是選取範圍的開始位置。
+變更的位置，以邏輯座標表示，從 0 開始。如果類型是 HISTORY\_INSERT\_CHAR，這是插入的字元之後的位置。如果類型是 HISTORY\_BACK\_SPACE 或 HISTORY\_DELETE\_CHAR，這是被刪除的字元原來所在的位置。如果類型是 HISTORY\_INSERT\_STRING，這是插入的字串開始的位置。如果類型是 HISTORY\_DELETE\_STRING，這是被刪除的字串原來開始的位置。
 
 `ptBottom`
 
-如果 nFlags 成員包含 HISTORY\_INSERT\_STRING，此成員是選取範圍的結束位置。否則，忽略此成員。
+如果類型是 HISTORY\_INSERT\_STRING，這是插入的字串結束的位置。否則，請勿使用此成員。
 
 `nChar`
 
@@ -55,6 +55,8 @@ typedef struct _HISTORY_INFO {
 `pszString`
 
 如果類型是 HISTORY\_DELETE\_STRING，此成員包含被刪除的字串。如果類型是 HISTORY\_INSERT\_STRING，此成員可能包含插入的字串，但對於某些操作，它是空的。若要檢索插入的文字，請使用 `ptTop` 和 `ptBottom`。
+
+此結構不是副本。如果您在事件中變更 `ptTop` (如果類型是 HISTORY\_INSERT\_STRING，則為 `ptBottom`)，EmEditor 可能會將游標移動到該位置。如果您不希望如此，請勿變更此結構。
 
 ## 支援版本
 

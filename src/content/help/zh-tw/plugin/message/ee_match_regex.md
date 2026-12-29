@@ -1,6 +1,6 @@
 # EE\_MATCH\_REGEX
 
-決定一個字串是否與一個指定的規則運算式相符合。您能明確地傳送該訊息或用 [Editor\_MatchRegex](../macro/editor_matchregex) 內嵌函式。
+判斷一個字串是否與一個指定的規則運算式相符合。您能明確地傳送該訊息或用 [Editor\_MatchRegex](../macro/editor_matchregex) 內嵌函式。
 
 ```cpp
 EE_MATCH_REGEX
@@ -16,7 +16,7 @@ lParam = (LPARAM) (MATCH_REGEX_INFO_EX*) pMatchRegexInfo;
 
 ## 返回值
 
-如果一個字串與指定的規則運算式相符合，返回值是 TRUE。如果一個字串與指定的規則運算式不符合，返回值是 FALSE。如果規則運算式存在語法錯誤或其他嚴重錯誤，返回值為負值。
+如果整個字串與指定的規則運算式相符合，返回值是 TRUE。如果只有字串的一部分符合，或字串不符合，返回值是 FALSE。如果規則運算式存在語法錯誤或其他嚴重錯誤，返回值為負值。
 
 ## 支援版本
 

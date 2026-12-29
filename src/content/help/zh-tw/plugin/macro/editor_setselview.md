@@ -1,6 +1,6 @@
 # Editor\_SetSelView
 
-變更選區的開始和結束位置。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_SEL\_VIEW](../message/ee_set_sel_view) 訊息。
+變更選取範圍的開始和結束位置。您能直接用該內嵌函式或明確地傳送 [EE\_SET\_SEL\_VIEW](../message/ee_set_sel_view) 訊息。
 
 ```cpp
 void Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd );
@@ -14,11 +14,11 @@ void Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd 
 
 `pptSelStart`
 
-指標至一個指定選區開始位置的 [POINT\_PTR 結構](../structure/point_ptr)。該位置由顯示坐標標示。
+指標指向一個指定選取範圍開始位置的 [POINT\_PTR 結構](../structure/point_ptr)。該位置由顯示座標標示。
 
 `pptSelEnd`
 
-指標至一個指定選區結束位置的 [POINT\_PTR 結構](../structure/point_ptr)。該位置由顯示坐標標示。
+指標指向一個指定選取範圍結束位置的 [POINT\_PTR 結構](../structure/point_ptr)。該位置由顯示座標標示。
 
 ## 返回值
 
@@ -26,7 +26,7 @@ void Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd 
 
 ## 範例
 
-以下範例會選取文件的第一行，但不包含換行字元。位置使用顯示坐標。
+以下範例會選取文件的第一行，但不包含換行字元。位置使用顯示座標。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

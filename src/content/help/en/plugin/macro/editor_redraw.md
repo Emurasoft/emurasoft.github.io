@@ -18,7 +18,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 Specifies the redraw state. If this parameter is TRUE, the content can be
 redrawn after a change. If this parameter is FALSE, the content cannot be
-redrawn after a change.
+redrawn after a change. If redrawing is not stopped, TRUE does nothing. Calls are not counted: one call with TRUE ends all previous calls with FALSE.
 
 ## Return Values
 

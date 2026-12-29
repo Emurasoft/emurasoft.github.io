@@ -24,13 +24,15 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | POS\_CELL\_LOGICAL | CSV 셀 단위(논리 좌표) |
 | POS\_CELL\_VIEW | CSV 셀 단위(표시 좌표) |
 
+모든 위치는 0부터 시작합니다. POS\_CELL\_LOGICAL 및 POS\_CELL\_VIEW에서 `x`는 CSV의 열이고 `y`는 줄입니다.
+
 `pptPos`
 
 선택 영역의 시작점을 지정하는 [POINT\_PTR 구조체](../structure/point_ptr)에 대한 포인터입니다.
 
 ## 반환 값
 
-성공하면 `S_OK`를 반환합니다. `pptPos`가 NULL이거나 지정한 셀 위치가 올바르지 않으면 `E_INVALIDARG`를 반환합니다.
+성공하면 `S_OK`를 반환합니다. `pptPos`가 NULL이거나, POS\_CELL\_LOGICAL 또는 POS\_CELL\_VIEW를 지정했는데 문서가 CSV 모드가 아니면 `E_INVALIDARG`를 반환합니다.
 
 ## 예시
 

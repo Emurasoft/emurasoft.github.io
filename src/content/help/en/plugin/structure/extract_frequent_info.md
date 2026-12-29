@@ -31,8 +31,8 @@ Specifies one of the following values.
 | FREQ\_TYPE\_CELLS | Creates a list of frequent cells. |
 | FREQ\_TYPE\_IPV4 | Creates a list of frequent IPv4 addresses. |
 | FREQ\_TYPE\_IPV6 | Creates a list of frequent IPv6 addresses. |
-| FREQ\_TYPE\_URI | Creates a list of frequent URIs. |
-| FREQ\_TYPE\_EMAIL | Creates a list of frequent email addresses. |
+| FREQ\_TYPE\_URI | Creates a list of frequent URIs. Supported on Version 24.0 or later. |
+| FREQ\_TYPE\_EMAIL | Creates a list of frequent email addresses. Supported on Version 24.0 or later. |
 
 `nNumOfLines`
 
@@ -50,11 +50,11 @@ Specifies a combination of the following values.
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches cases. |
 | FLAG\_FIND\_OPEN\_DOC | Searches all open documents in the same frame window. |
-| FLAG\_FIND\_SEL\_ONLY | Searches only in the selection. |
+| FLAG\_FIND\_SEL\_ONLY | Searches only in the selection. Ignored if combined with FLAG\_FIND\_OPEN\_DOC. |
 
 `pszIgnore`
 
-Specifies strings to be ignored while counting frequent strings. Multiple strings must be separated by a line-feed (\\n).
+Specifies strings to be ignored while counting frequent strings. Multiple strings must be separated by a line-feed (\\n). This can be NULL.
 
 ## Version
 

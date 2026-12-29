@@ -6,6 +6,8 @@ document is modified, a message prompt will ask to save the changes to the
 current file. You can use this inline function or explicitly send the
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) message.
 
+If FLAG\_FIND\_OUTPUT, FLAG\_FIND\_OPEN\_DIRECT, or FLAG\_FIND\_OPEN\_FILTER is specified, the current document is not changed.
+
 ```cpp
 BOOL Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pBatchGrepInfo );
 ```

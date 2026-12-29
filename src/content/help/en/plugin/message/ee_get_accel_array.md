@@ -12,7 +12,7 @@ lParam = (ACCEL*) pAccel;
 
 `nBufSize`
 
-Specifies the size of the buffer, in ACCEL, that will receive the shortcut key arrays.
+Specifies the size of the buffer, in ACCEL, that will receive the shortcut key arrays. If this is smaller than the required size, nothing is copied. If this is 0, `pAccel` can be NULL.
 
 `pAccel`
 

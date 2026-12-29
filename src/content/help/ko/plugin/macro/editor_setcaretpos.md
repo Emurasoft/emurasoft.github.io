@@ -14,7 +14,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `nLogical`
 
-다음 값 중 하나를 지정합니다.
+POS\_VIEW, POS\_LOGICAL\_\*, POS\_CELL\_\* 값 중 하나를 지정합니다. POS\_SCROLL\_\* 값과 조합할 수 있습니다.
 
 | 값 | 의미 |
 | --- | --- |
@@ -27,6 +27,8 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | POS\_SCROLL\_CENTER | 커서 위치가 창의 가운데 근처가 됩니다. |
 | POS\_SCROLL\_DONT\_CARE | 커서 위치가 스크롤이 최소가 되는 위치가 됩니다. |
 | POS\_SCROLL\_TOP | 커서 위치가 창의 맨 위가 됩니다. |
+
+모든 위치는 0부터 시작합니다. POS\_CELL\_LOGICAL 및 POS\_CELL\_VIEW에서 `x`는 CSV의 열이고 `y`는 줄입니다.
 
 `pptPos`
 

@@ -1,8 +1,6 @@
 # EE\_LINE\_FROM\_CHAR
 
-检索包含指定字符索引（序列位置）的行的索引。一个字符索引是以零为初始值的整个文本起始处的字符的索引。你能明确地发送该消息或用
-[Editor\_LineFromChar](../macro/editor_linefromchar)
-内联函数。
+检索包含指定字符索引（序列位置）的行的索引。字符索引是从整个文本的开头算起的字符的索引（从零开始）。换行符也计算在内：CR+LF 计为两个字符，仅 CR 或仅 LF 计为一个字符。你能明确地发送该消息或用 [Editor\_LineFromChar](../macro/editor_linefromchar) 内联函数。
 
 ```cpp
 EE_LINE_FROM_CHAR
@@ -24,7 +22,7 @@ lParam = (LPARAM) (UINT_PTR) nSerialIndex;
 
 `nSerialIndex`
 
-指定被包含在要被检索的行号中的字符的字符索引。如果参数是 -1，EE\_LINE\_FROM\_CHAR 检索当前行（光标所在行）的行号。
+指定要检索其行号的行中所包含的字符的字符索引。如果参数是 -1，EE\_LINE\_FROM\_CHAR 检索当前行（光标所在行）的行号。
 
 ## 返回值
 

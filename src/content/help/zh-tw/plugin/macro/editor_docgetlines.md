@@ -15,7 +15,7 @@ UINT_PTR Editor_DocGetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
 
 `iDoc`
 
-指定目標文件的索引。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
+指定目標文件的索引標籤的索引，從零開始。如果該索引標籤在分割視窗中有兩個文件，則以使用中的文件為目標文件。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
 
 `hDoc`
 
@@ -27,13 +27,13 @@ UINT_PTR Editor_DocGetLines( HWND hwnd, HEEDOC hDoc, int nLogical );
 
 | 值 | 含義 |
 | --- | --- |
-| POS\_VIEW | 顯示坐標 |
-| POS\_LOGICAL\_A | 邏輯坐標 (把雙位元組字元計為兩個) |
-| POS\_LOGICAL\_W | 邏輯坐標 (把雙位元組字元計為一個) |
+| POS\_VIEW | 顯示座標 |
+| POS\_LOGICAL\_A | 邏輯座標 (把雙位元組字元計為兩個) |
+| POS\_LOGICAL\_W | 邏輯座標 (把雙位元組字元計為一個) |
 
 ## 返回值
 
-返回在 EmEditor 中的行數。如果最後的一行以歸位字元結尾，那麼最後的一行也會被算在內。如果文字為空，返回 1。
+返回文件中的行數。如果最後的一行以換行字元結尾，那麼最後的一行也會被算在內。如果文字為空，返回 1。
 
 ## 範例
 

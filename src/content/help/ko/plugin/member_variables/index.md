@@ -24,4 +24,4 @@ CETLFrame 안의 이 멤버 변수들은 플러그 인의 이름과 아이콘 �
 | \_MIN\_EE\_VERSION | 지원하는 EmEditor의 가장 오래된 버전 번호 \* 1000입니다. EmEditor에서는 사용되지 않습니다. |
 | \_SUPPORT\_EE\_PRO | EmEditor Professional을 지원하면 TRUE입니다. EmEditor에서는 사용되지 않습니다. |
 | \_SUPPORT\_EE\_STD | EmEditor Standard를 지원하면 TRUE입니다. EmEditor에서는 사용되지 않습니다. |
-| \_USE\_CUSTOM\_BAR | 플러그 인이 사용자 지정 바를 표시하면 TRUE입니다. 이 경우 플러그 인은 [사용자 지정 막대 옵션](../../cmd/window/pane_menu) 메뉴에 다른 바와 함께 표시됩니다. |
+| \_USE\_CUSTOM\_BAR | 플러그 인이 사용자 지정 모음을 표시하면 TRUE입니다. 이 경우 플러그 인은 [사용자 지정 모음 옵션](../../cmd/window/pane_menu) 메뉴에 다른 모음과 함께 표시됩니다. |

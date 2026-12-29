@@ -23,13 +23,15 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_CELL\_LOGICAL | CSV 单元格单位（逻辑坐标） |
 | POS\_CELL\_VIEW | CSV 单元格单位（显示坐标） |
 
+所有位置都从 0 开始。使用 POS\_CELL\_LOGICAL 和 POS\_CELL\_VIEW 时，`x` 是 CSV 的列，`y` 是行。
+
 `pptPos`
 
 指针指向一个指定选区原点的 [POINT\_PTR 结构](../structure/point_ptr)。
 
 ## 返回值
 
-如果成功，返回 `S_OK`。如果 `pptPos` 为 NULL 或指定的单元格位置无效，返回 `E_INVALIDARG`。
+如果成功，返回 `S_OK`。如果 `pptPos` 为 NULL，或者指定了 POS\_CELL\_LOGICAL 或 POS\_CELL\_VIEW 但文档不处于 CSV 模式，返回 `E_INVALIDARG`。
 
 ## 支持版本
 

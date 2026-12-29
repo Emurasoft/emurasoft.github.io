@@ -12,7 +12,7 @@ lParam = (LPARAM) nSelType;
 
 `bNeedAlways`
 
-TRUE の場合は、選択されていなくても、選択状態の種類を設定できます。FALSE の場合は、SEL\_TYPE\_NONE を指定すると選択を解除します。
+このパラメーターは、`nSelType` が SEL\_TYPE\_NONE の場合のみ有効です。FALSE の場合は、選択を解除します。TRUE の場合は、選択モードのみがリセットされ、選択されているテキストは選択されたままになります。
 
 `nSelType`
 
@@ -21,7 +21,7 @@ TRUE の場合は、選択されていなくても、選択状態の種類を設
 
 | 値 | 説明 |
 | --- | --- |
-| SEL\_TYPE\_NONE | 選択されていません (bNeedAlways = TRUE の場合) |
+| SEL\_TYPE\_NONE | 選択されていません (bNeedAlways = TRUE の場合)`bNeedAlways` を参照してください。 |
 | SEL\_TYPE\_CHAR | 文字単位で通常に選択されています |
 | SEL\_TYPE\_LINE | 行単位で選択されています |
 | SEL\_TYPE\_BOX | 箱型選択されています |
@@ -34,4 +34,4 @@ TRUE の場合は、選択されていなくても、選択状態の種類を設
 
 ## バージョン
 
-Version 3.00 以上で利用できます。ただし、bNeedAlways は、Version 5.00 以上で利用できます。Version 5.00 未満では、bNeedAlways は常に FALSE を指定することになります。
+Version 3.00 以上で利用できます。ただし、bNeedAlways は、Version 5.00 以上で利用できます。Version 5.00 未満では、bNeedAlways は常に FALSE とみなされます。

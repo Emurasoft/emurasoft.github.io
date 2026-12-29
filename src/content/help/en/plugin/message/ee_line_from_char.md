@@ -2,7 +2,7 @@
 
 Retrieves the index of the line that contains the specified character index
 (the serial position). A character index is the zero-based index of the
-character from the beginning of the entire text. You can send this message
+character from the beginning of the entire text. Newlines are also counted: CR+LF counts as two characters, and CR only or LF only counts as one. You can send this message
 explicitly or use the
 [Editor\_LineFromChar](../macro/editor_linefromchar)
 inline function.

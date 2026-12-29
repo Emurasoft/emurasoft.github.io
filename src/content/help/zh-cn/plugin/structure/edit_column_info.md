@@ -30,10 +30,10 @@ typedef struct _EDIT_COLUMN_INFO {
 | COLUMN\_MOVE | 把从 `iColumn1` 到 `iColumn2` 的列移动到 `iColumnTo` 的列之前。 |
 | COLUMN\_COPY | 把从 `iColumn1` 到 `iColumn2` 的列复制到 `iColumnTo` 的列之前。 |
 | COLUMN\_CONCAT | 连接从 `iColumn1` 到 `iColumn2` 的列，可以选择使用 `pszInsert` 作为分隔符。 |
-| COLUMN\_COALESCE | 用第一个非空置把从 `iColumn1` 到 `iColumn2` 的列合并为一列。 |
-| COLUMN\_DELETE | 删除从 `iColumn1` 到 `iColumn2` 的列。 |
-| COLUMN\_SELECT | 选取从 `iColumn1` 到 `iColumn2` 的列。 |
-| COLUMN\_SELECT\_NO\_HEADINGS | 选取从 `iColumn1` 到 `iColumn2` 的列，排除标题。 |
+| COLUMN\_COALESCE | 用第一个非空值把从 `iColumn1` 到 `iColumn2` 的列合并为一列。 |
+| COLUMN\_DELETE | 删除从 `iColumn1` 到 `iColumn2` 的列。支持 Version 21.0 或之后的版本。 |
+| COLUMN\_SELECT | 选择从 `iColumn1` 到 `iColumn2` 的列。支持 Version 21.0 或之后的版本。 |
+| COLUMN\_SELECT\_NO\_HEADINGS | 选择从 `iColumn1` 到 `iColumn2` 的列，排除标题。支持 Version 21.0 或之后的版本。 |
 
 `iColumn1`
 
@@ -45,7 +45,7 @@ typedef struct _EDIT_COLUMN_INFO {
 
 `iColumnTo`
 
-如果指定了 COLUMN\_MOVE 或 COLUMN\_COPY，则指定在此列之前要移动或复制的列的索引 (从 1 开始)。仅当指定了 COLUMN\_MOVE 或 COLUMN\_COPY 时，才使用此字段。
+如果指定了 COLUMN\_MOVE 或 COLUMN\_COPY，则指定目标列的索引，列会移动或复制到该列之前 (从 1 开始)。仅当指定了 COLUMN\_MOVE 或 COLUMN\_COPY 时，才使用此字段。要将列移动或复制到最后一列之后，请指定列数 + 1。
 
 `pszInsert`
 
@@ -53,13 +53,13 @@ typedef struct _EDIT_COLUMN_INFO {
 
 `nCombineFlags`
 
-您可以指定以下值的组合。必须指定 SORT\_ENABLED 对字符串进行排序，并与其他标志结合以指定排序行为。 必须指定 SORT\_DELETE\_DUPLICATE 才能删除重复的字符串。只有在 `nFlags` 字段中指定了 COLUMN\_CONCAT 时，才使用此字段。
+你可以指定以下值的组合。必须指定 SORT\_ENABLED 对字符串进行排序，并与其他标志结合以指定排序行为。 必须指定 SORT\_DELETE\_DUPLICATE 才能删除重复的字符串。只有在 `nFlags` 字段中指定了 COLUMN\_CONCAT 时，才使用此字段。
 
 | 值 | 含义 |
 | --- | --- |
 | NORM\_IGNORECASE | 忽略大小写。 |
-| NORM\_IGNOREKANATYPE | 平假名和片假名字符作为相同比较。 |
-| NORM\_IGNORENONSPACE | 忽略非空格字符。 |
+| NORM\_IGNOREKANATYPE | 平假名和片假名字符视为相同。 |
+| NORM\_IGNORENONSPACE | 忽略非间距字符。 |
 | NORM\_IGNORESYMBOLS | 忽略符号。 |
 | NORM\_IGNOREWIDTH | 忽略半角和全角字符之间的差异。 |
 | SORT\_ASCEND | 按升序排序。如果未指定此标志，则按降序排序。 |
@@ -74,10 +74,10 @@ typedef struct _EDIT_COLUMN_INFO {
 | SORT\_LENGTH | 按字符数对字符串进行排序。 |
 | SORT\_LENGTH\_VIEW | 按文本长度排序时，全角字符被视为 2 个字符。 |
 | SORT\_NUM | 对数字进行排序。 |
-| SORT\_GROUP\_IDENTICAL | 按出现次数排序时群组相同的字符串。必须用 SORT\_OCCURRENCE 指定。 |
+| SORT\_GROUP\_IDENTICAL | 按出现次数排序时群组相同的字符串。必须与 SORT\_OCCURRENCE 一起指定。支持 Version 19.8 或之后的版本。 |
 | SORT\_OCCURRENCE | 按出现次数排序。 |
 | SORT\_RANDOM | 随机排序。 |
-| SORT\_REMOVE\_EMPTY | 删除空字符串。 |
+| SORT\_REMOVE\_EMPTY | 删除空字符串。支持 Version 20.0 或之后的版本。 |
 | SORT\_REVERSE | 反向排序。 |
 | SORT\_STABLE | 使用稳定排序来维持相同记录的相对顺序。稳定排序的速度会较慢。 |
 | SORT\_STRINGSORT | 标点符号的处理方式与符号相同。 |
@@ -86,7 +86,7 @@ typedef struct _EDIT_COLUMN_INFO {
 
 `pszLocale`
 
-指定用于排序的语言环境。如果此项为空或省略，则使用“自定义”对话框中指定的区域设置。
+指定用于排序的区域设置。如果此项为空或省略，则使用“自定义”对话框中指定的区域设置。
 
 ## 版本
 

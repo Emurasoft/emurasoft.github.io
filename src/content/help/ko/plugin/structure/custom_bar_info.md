@@ -20,7 +20,7 @@ typedef struct _CUSTOM_BAR_INFO {
 
 `hwndCustomBar`
 
-\[out\] EE\_CUSTOM\_BAR\_OPEN 메시지가 성공하면 사용자 지정 바 창의 핸들이 저장됩니다. 같은 클라이언트 창의 사용자 지정 바가 이미 열려 있으면 저장되지 않습니다.
+\[out\] EE\_CUSTOM\_BAR\_OPEN 메시지가 성공하면 사용자 지정 모음 창의 핸들이 저장됩니다. 같은 클라이언트 창의 사용자 지정 모음이 이미 열려 있으면 저장되지 않습니다.
 
 `hwndClient`
 
@@ -28,11 +28,11 @@ typedef struct _CUSTOM_BAR_INFO {
 
 `pszTitle`
 
-\[in\] 사용자 지정 바 제목에 사용할 문자열입니다.
+\[in\] 사용자 지정 모음 제목에 사용할 문자열입니다.
 
 `iPos`
 
-\[in\] 사용자 지정 바의 초기 위치입니다.
+\[in\] 사용자 지정 모음의 초기 위치입니다.
 
 | 값 | 의미 |
 | --- | --- |

@@ -1,6 +1,6 @@
 # EE\_DEV\_TO\_VIEW
 
-转换指定位置的设备（客户端）坐标来显示坐标。你能明确地发送该消息或用
+将指定位置的设备（客户端）坐标转换为显示坐标。你能明确地发送该消息或用
 [Editor\_DevToView](../macro/editor_devtoview) 内联函数。
 
 ```cpp

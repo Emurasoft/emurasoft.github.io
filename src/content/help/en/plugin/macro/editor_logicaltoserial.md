@@ -1,7 +1,7 @@
 # Editor\_LogicalToSerial
 
 Converts the logical coordinates to the serial position. The serial position
-is the zero-based index of the character from the beginning of the entire text.
+is the zero-based index of the character from the beginning of the entire text. Newlines are also counted: CR+LF counts as two characters, and CR only or LF only counts as one.
 You can use this inline function or explicitly send the
 [EE\_LOGICAL\_TO\_SERIAL](../message/ee_logical_to_serial)
 message.
@@ -19,7 +19,7 @@ Specifies the window handle of the view or frame of EmEditor.
 `pptLogical`
 
 Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the logical coordinates to be
-converted.
+converted. The position must exist in the document. A position beyond the end of the line or of the document returns a wrong value.
 
 ## Return Values
 

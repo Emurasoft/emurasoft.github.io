@@ -28,7 +28,7 @@ Specifies the handle to the target document.
 
 `yLine`
 
-Specifies a line number of the text to retrieve.
+Specifies the zero-based line number of the text to retrieve. The line must exist.
 
 `pBuf`
 

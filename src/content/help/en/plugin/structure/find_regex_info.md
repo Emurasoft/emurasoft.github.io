@@ -32,6 +32,8 @@ typedef struct _FIND_REGEX_INFO {
 | FLAG\_FIND\_CASE | Matches cases. |
 | FLAG\_FIND\_ONLY\_WORD | Searches only words. |
 
+Initialize the structure with zeros before you set its members, for example with `= { 0 }`. The unused bytes after this field must be 0.
+
 `pszRegex`
 
 \[in\] Specifies a regular expression to search for.
@@ -58,11 +60,11 @@ typedef struct _FIND_REGEX_INFO {
 
 `pszResult`
 
-\[out\] Specifies a pointer to the buffer to receive the replaced string.
+\[out\] Specifies a pointer to the buffer to receive the string made from the replace expression for the match. The rest of `pszText` is not included. The buffer is not changed if there is no match. This field is not used if `pszReplace` is NULL or `cchResult` is 0.
 
 `cchResult`
 
-\[in\] Specifies the size of the buffer in characters.
+\[in\] Specifies the size of the buffer in characters. The buffer must be large enough for the whole string and the terminating null character. The string is not truncated.
 
 ## Version
 

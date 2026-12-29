@@ -2,6 +2,8 @@
 
 在状态栏上显示一条 ANSI 消息。你能直接用该内联函数或明确地发送 [EE\_SET\_STATUSA](../message/ee_set_statusa) 消息。
 
+如果状态栏已隐藏，则不执行任何操作。
+
 ```cpp
 void Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 ```

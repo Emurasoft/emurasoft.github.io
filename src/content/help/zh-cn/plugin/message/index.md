@@ -2,7 +2,7 @@
 
 | 消息 | 说明 |
 | --- | --- |
-| [EE\_ADD\_REF](ee_add_ref) | 递增该插件的引用号。 |
+| [EE\_ADD\_REF](ee_add_ref) | 递增该插件的引用计数。 |
 | [EE\_AUTOFILL](ee_autofill) | 对 CSV 文档执行自动填充或快速填充操作。 |
 | [EE\_CLIP\_HISTORY](ee_clip_history) | 控制剪贴板记录。 |
 | [EE\_COMPARE](ee_compare) | 比较两个文档。 |
@@ -11,7 +11,7 @@
 | [EE\_CONVERT\_EX](ee_convert_ex) | 转换字符。 |
 | [EE\_CUSTOM\_BAR\_CLOSE](ee_custom_bar_close) | 关闭自定义分栏。 |
 | [EE\_CUSTOM\_BAR\_OPEN](ee_custom_bar_open) | 打开自定义分栏。 |
-| [EE\_DEV\_TO\_VIEW](ee_dev_to_view) | 转换指定位置的设备（客户端）坐标来显示坐标。 |
+| [EE\_DEV\_TO\_VIEW](ee_dev_to_view) | 将指定位置的设备（客户端）坐标转换为显示坐标。 |
 | [EE\_DO\_IDLE](ee_do_idle) | 刷新工具栏，窗口标题，标签页及其他。 |
 | [EE\_EDIT\_COLUMN](ee_edit_column) | 移动，复制，删除，合并，或选择当前 CSV 文档中的指定列。 |
 | [EE\_EDIT\_TEMP](ee_edit_temp) | 把临时文本作为一个新文档打开，或激活、保存或关闭已存在的临时文本。 |
@@ -38,8 +38,8 @@
 | [EE\_GET\_CMD\_ID](ee_get_cmd_id) | 获得插件命令 ID。 |
 | [EE\_GET\_COLOR](ee_get_color) | 检索指定部分的文本、背景颜色以及样式。 |
 | [EE\_GET\_COLUMN](ee_get_column) | 在 CSV 模式中检索一列文本。 |
-| [EE\_GET\_CONFIGA](ee_get_configa) | 检索所所选的配置名称为 ANSI 字符串。 |
-| [EE\_GET\_CONFIGW](ee_get_configw) | 检索所所选的配置名称为 Unicode 字符串。 |
+| [EE\_GET\_CONFIGA](ee_get_configa) | 检索所选的配置名称为 ANSI 字符串。 |
+| [EE\_GET\_CONFIGW](ee_get_configw) | 检索所选的配置名称为 Unicode 字符串。 |
 | [EE\_GET\_DROPPED\_FILE](ee_get_dropped_file) | 检索最近拖放的文件。 |
 | [EE\_GET\_FILTER](ee_get_filter) | 检索当前文档的筛选字符串及设定。 |
 | [EE\_GET\_LINEA](ee_get_linea) | 在指定行检索 ANSI 文本。 |
@@ -47,13 +47,13 @@
 | [EE\_GET\_LINEW](ee_get_linew) | 检索指定行的 Unicode 文本。 |
 | [EE\_GET\_MARGIN](ee_get_margin) | 检索边距大小。 |
 | [EE\_GET\_MODIFIED](ee_get_modified) | 检索文本的修改状态。 |
-| [EE\_GET\_MULTI\_SEL](ee_get_multi_sel) | 当多个选区都可用时，检索一个指定选区的信息。 |
+| [EE\_GET\_MULTI\_SEL](ee_get_multi_sel) | 当存在多个选区时，检索一个指定选区的信息。 |
 | [EE\_GET\_OUTLINE\_LEVEL](ee_get_outline_level) | 检索指定逻辑行的大纲级别。 |
 | [EE\_GET\_OUTPUT\_STRING](ee_get_output_string) | 检索输出栏中的文本。 |
 | [EE\_GET\_PAGE\_SIZE](ee_get_page_size) | 检索页面大小。 |
 | [EE\_GET\_REDRAW](ee_get_redraw) | 检索在 EmEditor 中允许或禁止重绘变更的标志。 |
-| [EE\_GET\_REF](ee_get_ref) | 检索一个指定插件的引用号。 |
-| [EE\_GET\_SCROLL\_POS](ee_get_scroll_pos) | 检索滚动条的当前光标位置。 |
+| [EE\_GET\_REF](ee_get_ref) | 检索一个指定插件的引用计数。 |
+| [EE\_GET\_SCROLL\_POS](ee_get_scroll_pos) | 检索滚动条的当前位置。 |
 | [EE\_GET\_SEL\_END](ee_get_sel_end) | 检索选区的结尾字符位置。 |
 | [EE\_GET\_SEL\_LENGTH](ee_get_sel_length) | 检索所选文本的长度。 |
 | [EE\_GET\_SEL\_START](ee_get_sel_start) | 检索选区的开始字符位置。 |
@@ -73,7 +73,7 @@
 | [EE\_INSERT\_FILEW](ee_insert_filew) | 在光标处插入指定文件内容 (Unicode)。 |
 | [EE\_INSERT\_STRINGA](ee_insert_stringa) | 把一个 ANSI 字符串插入到当前光标位置处。 |
 | [EE\_INSERT\_STRINGW](ee_insert_stringw) | 把一个 Unicode 字符串插入到当前光标位置处。 |
-| [EE\_IS\_CHAR\_HALF\_OR\_FULL](ee_is_char_half_or_full) | 决定一个指定的字符是全角还是半角。它也可以计算指定字符串的总宽度。 |
+| [EE\_IS\_CHAR\_HALF\_OR\_FULL](ee_is_char_half_or_full) | 判断一个指定的字符是全角还是半角。它也可以计算指定字符串的总宽度。 |
 | [EE\_JOIN](ee_join) | 按指定键列，用一个与 JOIN 操作类似的方法合并两个 CSV 文档，并创建一个新文档。 |
 | [EE\_KEYBOARD\_PROP](ee_keyboard_prop) | 显示指定命令 ID 和配置的键盘属性。 |
 | [EE\_LINE\_FROM\_CHAR](ee_line_from_char) | 检索包含指定字符索引（序列位置）的行的索引。 |
@@ -84,21 +84,21 @@
 | [EE\_LOAD\_FILEW](ee_load_filew) | 把一个指定文件载入到 EmEditor 中 (Unicode)。 |
 | [EE\_LOGICAL\_TO\_SERIAL](ee_logical_to_serial) | 把逻辑坐标转换为序列位置。 |
 | [EE\_LOGICAL\_TO\_VIEW](ee_logical_to_view) | 把逻辑坐标转换为显示坐标。 |
-| [EE\_MANAGE\_DUPLICATES](ee_manage_duplicates) | 删除或把重复行设为书签。 |
-| [EE\_MATCH\_REGEX](ee_match_regex) | 决定一个字符串是否与一个指定的正则表达式相匹配。 |
+| [EE\_MANAGE\_DUPLICATES](ee_manage_duplicates) | 删除重复行或为重复行添加书签。 |
+| [EE\_MATCH\_REGEX](ee_match_regex) | 判断一个字符串是否与一个指定的正则表达式相匹配。 |
 | [EE\_NUMBERING](ee_numbering) | 在光标位置或垂直选择处，插入编号。 |
 | [EE\_OUTPUT\_DIR](ee_output_dir) | 为输出栏设置当前目录。 |
 | [EE\_OUTPUT\_PROCESS](ee_output_process) | 运行程序并将其输出重定向到输出栏，或将文本发送到正在运行的程序。 |
 | [EE\_OUTPUT\_STRING](ee_output_string) | 追加一个字符串到输出栏中。 |
 | [EE\_PIVOT\_TABLE](ee_pivot_table) | 在 CSV 文档中创建数据透视表。 |
-| [EE\_QUERY\_STATUS](ee_query_status) | 查询命令的状态，无论命令是否被启用，也不管命令是否处于被选中的状态。 |
+| [EE\_QUERY\_STATUS](ee_query_status) | 查询命令的状态，即命令是否可用，以及命令是否处于选中状态。 |
 | [EE\_QUERY\_STRING](ee_query_string) | 查询与指定的命令相关联的字符串。 |
 | [EE\_QUERY\_STRING\_EX](ee_query_string_ex) | 查询与指定的命令相关联的字符串。此消息支持超过 MAX\_PATH 的长文件路径。 |
 | [EE\_REARRANGE\_COLUMNS](ee_rearrange_columns) | 重排 CSV 列。 |
 | [EE\_REDRAW](ee_redraw) | 在 EmEditor 中允许或禁止重绘变更。 |
 | [EE\_REG\_QUERY\_VALUE](ee_reg_query_value) | 根据 EmEditor 的设定，从注册表或一个 INI 文件中查询一个值。 |
 | [EE\_REG\_SET\_VALUE](ee_reg_set_value) | 根据 EmEditor 的设定，设一个值到注册表或一个 INI 文件中。 |
-| [EE\_RELEASE](ee_release) | 递减插件的引用号。 |
+| [EE\_RELEASE](ee_release) | 递减插件的引用计数。 |
 | [EE\_REPLACE\_IN\_FILESA](ee_replace_in_filesa) | 在指定路径的多个文件中替换一个 ANSI 字符串。 |
 | [EE\_REPLACE\_IN\_FILESW](ee_replace_in_filesw) | 在指定路径的多个文件中替换一个 Unicode 字符串。 |
 | [EE\_REPLACEA](ee_replacea) | 替换一个 ANSI 字符串。 |
@@ -110,14 +110,14 @@
 | [EE\_SET\_ANCHOR\_POS](ee_set_anchor_pos) | 设置选区的原点。 |
 | [EE\_SET\_CARET\_POS](ee_set_caret_pos) | 移动光标位置并且选择性地扩展选区。 |
 | [EE\_SET\_CELL](ee_set_cell) | 在指定单元格内设置文本。 |
-| [EE\_SET\_COLUMN](ee_set_column) | 设置一列文本。 |
+| [EE\_SET\_COLUMN](ee_set_column) | 在 CSV 模式中设置一列文本。 |
 | [EE\_SET\_CONFIGA](ee_set_configa) | 变更为一个用 ANSI 字符串指定的配置。 |
 | [EE\_SET\_CONFIGW](ee_set_configw) | 变更为一个用 Unicode 字符串指定的配置。 |
 | [EE\_SET\_MODIFIED](ee_set_modified) | 变更文本的修改状态。 |
-| [EE\_SET\_MULTI\_SEL](ee_set_multi_sel) | 当多个选取内容可用时，设置指定的选取内容的信息。 |
+| [EE\_SET\_MULTI\_SEL](ee_set_multi_sel) | 当存在多个选区时，设置指定选区的信息。 |
 | [EE\_SET\_OUTLINE\_ARRAY](ee_set_outline_array) | 为指定的多行设置大纲级别。 |
 | [EE\_SET\_OUTLINE\_LEVEL](ee_set_outline_level) | 为指定的逻辑行设置大纲级别。 |
-| [EE\_SET\_SCROLL\_POS](ee_set_scroll_pos) | 指定滚动栏位置。 |
+| [EE\_SET\_SCROLL\_POS](ee_set_scroll_pos) | 指定滚动条位置。 |
 | [EE\_SET\_SEL\_LENGTH](ee_set_sel_length) | 变更选区的字符长度。 |
 | [EE\_SET\_SEL\_TYPE](ee_set_sel_type) | 设置选区状态的类型。 |
 | [EE\_SET\_SEL\_VIEW](ee_set_sel_view) | 变更选区的开始和结束位置。 |
@@ -132,7 +132,7 @@
 | [EE\_TOOLBAR\_SHOW](ee_toolbar_show) | 显示或隐藏一个自定义工具栏。 |
 | [EE\_UNPIVOT](ee_unpivot) | 通过平展 CSV 数据将列转换为行。 |
 | [EE\_UPDATE\_TOOLBAR](ee_update_toolbar) | 在工具栏中更新一个按钮的状态。 |
-| [EE\_VIEW\_TO\_DEV](ee_view_to_dev) | 把显示指定位置的显示坐标转换为设备（客户端）坐标。 |
+| [EE\_VIEW\_TO\_DEV](ee_view_to_dev) | 把指定位置的显示坐标转换为设备（客户端）坐标。 |
 | [EE\_VIEW\_TO\_LOGICAL](ee_view_to_logical) | 把一个指定位置的显示坐标转换为逻辑坐标。 |
 
 这些常数在头文件 (plugin.h) 中被定义。
@@ -149,8 +149,8 @@
 | WM\_COPY | 把当前选区复制到剪贴板上。 |
 | WM\_CUT | 删除当前选区并复制被删除的文本到剪贴板上。 |
 | WM\_GETTEXT | 复制整个文档到一个缓冲区。 |
-| WM\_GETTEXTLENGTH | 检索用来检索整个文档，除了终止空字符外的缓冲区大小。如果文档过大（超过 536,870,911 个字符），则返回 0。 |
-| WM\_PASTE | 在当前光标位置复制当前在剪贴板上的内容。 |
+| WM\_GETTEXTLENGTH | 检索接收整个文档所需的缓冲区大小（不包括终止空字符）。如果文档过大（超过 536,870,911 个字符），则返回 0。 |
+| WM\_PASTE | 把剪贴板的当前内容粘贴到当前光标位置。 |
 | WM\_SETTEXT | 设置整个文档。 |
 | WM\_UNDO | 撤回最后的操作。 |
 

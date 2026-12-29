@@ -1,9 +1,6 @@
 # Editor\_SerialToLogical
 
-把序列位置转换为逻辑坐标。序列位置是以零为初始值的整个文本起始处的字符的索引。
-你能直接用该内联函数或明确地发送
-[EE\_SERIAL\_TO\_LOGICAL](../message/ee_serial_to_logical)
-消息。
+把序列位置转换为逻辑坐标。序列位置是从整个文本的开头算起的字符的索引（从零开始）。换行符也计算在内：CR+LF 计为两个字符，仅 CR 或仅 LF 计为一个字符。你能直接用该内联函数或明确地发送 [EE\_SERIAL\_TO\_LOGICAL](../message/ee_serial_to_logical) 消息。
 
 ```cpp
 void Editor_SerialToLogical( HWND hwnd, UINT_PTR nSerial, POINT_PTR* pptLogical );
@@ -25,7 +22,7 @@ void Editor_SerialToLogical( HWND hwnd, UINT_PTR nSerial, POINT_PTR* pptLogical 
 
 ## 返回值
 
-返回序列位置。
+不使用返回值。
 
 ## 示例
 

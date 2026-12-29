@@ -15,7 +15,7 @@ UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
 
 `nEditID`
 
-指定您想要保持的臨時文字的 ID。
+指定您想要儲存的臨時文字的 ID。ID 不能是 0。如果是 0，EmEditor 會改用視窗中的第一個一般文件。
 
 ## 返回值
 
@@ -26,24 +26,30 @@ UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
 以下範例會在新的索引標籤中開啟文字，並在再次執行外掛程式時儲存該文字。如果文字已修改，EmEditor 接著會傳送包含該文字的 `EVENT_TEMP_SAVING`。
 
 ```cpp
-static UINT s_nTempID = 0;
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_nTempID != 0 && Editor_SaveTemp( hwndView, s_nTempID ) != 0 )  return;
-	s_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+	if( m_nTempID != 0 && Editor_SaveTemp( hwndView, m_nTempID ) != 0 )  return;
+	m_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
 }
 
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 {
 	if( nEvent & EVENT_TEMP_SAVING ){
 		TEMP_INFO* pInfo = (TEMP_INFO*)lParam;
-		if( pInfo->nID == s_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
+		if( pInfo->nID == m_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
 			MessageBoxW( hwndView, pInfo->pszTempText, L"My Plug-in", MB_OK );
 		}
 	}
 }
 ```
+
+請將這一行加入類別：
+
+```cpp
+UINT m_nTempID = 0;
+```
+
+ID 只屬於一個視窗，因此它是類別的成員，而不是靜態變數。
 
 此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
 

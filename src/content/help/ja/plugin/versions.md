@@ -2,7 +2,7 @@
 
 このページでは、EmEditor の各バージョンでヘッダー ファイル `plugin.h` に追加された関数、構造体、定数を示します。プラグインでこれらを使用する場合は、そのバージョン以降の EmEditor が必要です。 {{win}}
 
-EmEditor のバージョンを調べる方法については、[プラグインをほかの人と共有する (チュートリアル)](tutorial/share)を参照してください。このページにないものは、Version 6.00 以降のすべてのバージョンで利用できるか、それぞれのページに利用できるバージョンが書かれています。一覧の各関数には、似た名前の[メッセージ](message/index)もあります。新しいコマンドは、ここには含まれていません。[コマンド ID の一覧](cmdid/list)と[バージョン履歴](../history/index)を参照してください。
+EmEditor のバージョンを調べる方法については、[プラグインをほかの人と共有する (チュートリアル)](tutorial/share)を参照してください。このページにないものは、Version 6.00 以降のすべてのバージョンで利用できるか、それぞれのページまたは表の行に利用できるバージョンが書かれています。一覧の各関数には、似た名前の[メッセージ](message/index)もあります。新しいコマンドは、ここには含まれていません。[コマンド ID の一覧](cmdid/list)と[バージョン履歴](../history/index)を参照してください。
 
 ## バージョン 26.5
 
@@ -17,14 +17,28 @@ EmEditor のバージョンを調べる方法については、[プラグイン�
 
 - [EE\_INFO のコマンド](message/ee_info): EI\_GET\_FAST\_VIEW
 
+## バージョン 26.2
+
+- 関数: [Editor\_GetTextW](macro/editor_gettextw) (26.2.7)
+
 ## バージョン 26.1
 
 - 関数: [Editor\_GetSelLength](macro/editor_getsellength)
+- 定数: SORT\_MOVE\_CURSOR
+
+## バージョン 25.4
+
+- 定数: FLAG\_FIND\_TRUNCATE、TEMP\_INFO\_NO\_ID (25.4.3)
+
+## バージョン 25.3
+
+- 定数: SORT\_SIMILARITY
 
 ## バージョン 25.1
 
 - [EE\_INFO のコマンド](message/ee_info): EI\_BRING\_CUSTOM\_BAR\_TOP、EI\_RESET\_BOOKMARK
 - [プラグインへのメッセージ](plugin_message/index): EPGI\_USE\_CUSTOM\_BAR
+- 定数: REG\_QUERY\_DEFAULT (25.1.3)
 
 ## バージョン 25.0
 
@@ -34,27 +48,42 @@ EmEditor のバージョンを調べる方法については、[プラグイン�
 ## バージョン 24.4
 
 - [EE\_INFO のコマンド](message/ee_info): EI\_GET\_MARKDOWN\_PREVIEW、EI\_SET\_MARKDOWN\_PREVIEW
+- 定数: FLAG\_FIND\_REGEX\_ONIGMO\_PERL
+
+## バージョン 24.0
+
+- 定数: FLAG\_INDENT、FLAG\_UNINDENT、FREQ\_TYPE\_EMAIL、FREQ\_TYPE\_URI
+
+## バージョン 23.1
+
+- 定数: INSERT\_STRING\_BSTR
 
 ## バージョン 23.0
 
 - [EE\_INFO のコマンド](message/ee_info): EI\_OPEN\_WEB、EI\_SET\_WEB
+- 定数: CSV\_PROMPT\_INVALID、CSV\_TRUNCATE\_UNFIT、SET\_COLUMN\_IGNORE\_INCONSISTENT
 
 ## バージョン 22.5
 
-- 定数: SMART\_COLOR\_INDICATOR\_BOOKMARK\_HOVERED
+- 定数: FLAG\_DECODE\_MIME\_BASE64 (22.5.1)、SMART\_COLOR\_INDICATOR\_BOOKMARK\_HOVERED
 
 ## バージョン 22.3
 
 - 定数: SORT\_DIGIT\_GROUPING
 
+## バージョン 22.2
+
+- 定数: COMPARE\_QUICK (22.2.1)、MACRO\_SYNC\_ONLY
+
 ## バージョン 22.1
 
 - 関数: [Editor\_Convert](macro/editor_convert)、[Editor\_RearrangeColumns](macro/editor_rearrangecolumns)
 - 構造体: [CONVERT\_INFO](structure/convert_info)、[REARRANGE\_COLUMNS\_INFO](structure/rearrange_columns_info)
+- 定数: MACRO\_LANG\_V8、SORT\_COLUMNS、SPLIT\_DONT\_DISCARD\_EXTRA、STATUS\_FLAG\_ERASE\_SHORTLY (22.1.3)、STATUS\_FLAG\_ERROR (22.1.3)、STATUS\_FLAG\_MESSAGE (22.1.3)、STATUS\_FLAG\_NONE (22.1.3)、STATUS\_FLAG\_WARNING (22.1.3)
 
 ## バージョン 22.0
 
-- 定数: FLAG\_FIND\_FUZZY
+- 定数: CI\_GET\_CLIP\_TYPE、FLAG\_FIND\_FUZZY、JOIN\_FLAG\_FUZZY
 
 ## バージョン 21.9
 
@@ -70,7 +99,7 @@ EmEditor のバージョンを調べる方法については、[プラグイン�
 
 ## バージョン 21.7
 
-- 定数: COMPARE\_SPLIT\_VERT、LFI\_DONT\_ADD\_RECENT
+- 定数: COMPARE\_SPLIT\_VERT、FLAG\_FIND\_MULTI、LFI\_DONT\_ADD\_RECENT
 
 ## バージョン 21.6
 
@@ -88,16 +117,24 @@ EmEditor のバージョンを調べる方法については、[プラグイン�
 - 関数: [Editor\_PivotTable](macro/editor_pivottable)、[Editor\_Unpivot](macro/editor_unpivot)
 - 構造体: [PIVOT\_TABLE\_INFO](structure/pivot_table_info)、[UNPIVOT\_INFO](structure/unpivot_info)
 - [EE\_INFO のコマンド](message/ee_info): EI\_GET\_SPLIT
-- 定数: FLAG\_CAPITALIZE\_L、FLAG\_MAKE\_LOWER\_L、FLAG\_MAKE\_UPPER\_L、FLAG\_TRIM\_LEFT、FLAG\_TRIM\_RIGHT
+- 定数: FLAG\_CAPITALIZE\_L、FLAG\_DECODE\_BASE64、FLAG\_DECODE\_BASE64\_UTF8、FLAG\_ENCODE\_BASE64、FLAG\_ENCODE\_BASE64\_UTF8、FLAG\_MAKE\_LOWER\_L、FLAG\_MAKE\_UPPER\_L、FLAG\_TRIM\_LEFT、FLAG\_TRIM\_RIGHT
+
+## バージョン 21.3
+
+- 定数: FLAG\_DECODE\_HTML\_CHAR\_REF、FLAG\_DECODE\_PERCENT、FLAG\_DECODE\_PERCENT\_UTF8、FLAG\_DECODE\_UCN、FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF、FLAG\_ENCODE\_HTML\_CHAR\_REF、FLAG\_ENCODE\_PERCENT、FLAG\_ENCODE\_PERCENT\_UTF8、FLAG\_ENCODE\_UCN
 
 ## バージョン 21.0
 
-- 定数: COLUMN\_DELETE、COLUMN\_SELECT、COLUMN\_SELECT\_NO\_HEADINGS
+- 定数: CI\_CLIP\_AVAILABLE、CI\_FLAG\_HTML、COLUMN\_DELETE、COLUMN\_SELECT、COLUMN\_SELECT\_NO\_HEADINGS
 
 ## バージョン 20.9
 
 - [EE\_INFO のコマンド](message/ee_info): EI\_GET\_SYNC
 - [プラグインへのメッセージ](plugin_message/index): [EP\_SYNC\_NOW](plugin_message/ep_sync_now)
+
+## バージョン 20.8
+
+- [EE\_INFO のコマンド](message/ee_info): EI\_ENABLE\_WM\_CHAR
 
 ## バージョン 20.7
 
@@ -112,10 +149,16 @@ EmEditor のバージョンを調べる方法については、[プラグイン�
 ## バージョン 20.5
 
 - [EE\_INFO のコマンド](message/ee_info): EI\_INIT\_LISTVIEW、EI\_IS\_VERY\_DARK、EI\_WM\_CTLCOLOR、EI\_WM\_INITDIALOG、EI\_WM\_THEMECHANGED
+- 定数: FLAG\_COL\_CONT
+
+## バージョン 20.4
+
+- 定数: FLAG\_FIND\_FILE\_AND\_MATCHED、FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED
 
 ## バージョン 20.2
 
 - 関数: [Editor\_SetMultiSel](macro/editor_setmultisel)
+- 定数: COLUMN\_SPLIT\_TO\_NONE
 
 ## バージョン 20.1
 
@@ -127,7 +170,7 @@ EmEditor のバージョンを調べる方法については、[プラグイン�
 
 - 関数: [Editor\_BatchFindInFiles](macro/editor_batchfindinfiles)、[Editor\_BatchReplaceInFiles](macro/editor_batchreplaceinfiles)
 - 構造体: [BATCH\_GREP\_INFO](structure/batch_grep_info)
-- 定数: JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH、JOIN\_FLAG\_MATCH\_SPLIT\_ONE、JOIN\_FLAG\_START\_WITH、JOIN\_FLAG\_SWAP
+- 定数: JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH、JOIN\_FLAG\_MATCH\_SPLIT\_ONE、JOIN\_FLAG\_START\_WITH、JOIN\_FLAG\_SWAP、SORT\_REMOVE\_EMPTY
 
 ## バージョン 19.9
 
@@ -138,11 +181,16 @@ EmEditor のバージョンを調べる方法については、[プラグイン�
 
 - 関数: [Editor\_ConvertCsv](macro/editor_convertcsv)
 - 構造体: [CONVERT\_CSV\_INFO](structure/convert_csv_info)
+- 定数: FLAG\_FIND\_OUTPUT\_ENCODING、FLAG\_NORM\_FORM\_C、FLAG\_NORM\_FORM\_D、FLAG\_NORM\_FORM\_KC、FLAG\_NORM\_FORM\_KD、SORT\_GROUP\_IDENTICAL
 
 ## バージョン 19.7
 
 - 関数: [Editor\_EditColumn](macro/editor_editcolumn)
 - 構造体: [EDIT\_COLUMN\_INFO](structure/edit_column_info)
+
+## バージョン 19.5
+
+- 定数: FLAG\_FIND\_COUNT\_FREQUENCY
 
 ## バージョン 19.1
 

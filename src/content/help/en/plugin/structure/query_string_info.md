@@ -34,6 +34,8 @@ Specifies the command ID of the string to retrieve. The following commands can b
 | 7680 through 7680 + 255 | [**List of Encodings to Save**](../../cmd/file/file_save_defined) | encoding name |
 | 9216 through 9216 + 1023 | **[Macros List command](../../cmd/macros/macro1)** | macro path and name |
 
+The table shows the long version. The short version is the name of the plug-in, the title of the macro, or the file name without the path.
+
 `nFlags`
 
 Specifies one of the following values.

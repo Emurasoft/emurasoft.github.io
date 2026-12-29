@@ -25,16 +25,18 @@ typedef struct _COLUMN_INFO {
 | SORT\_DESCEND | 내림차순으로 정렬합니다. |
 | SORT\_DATE | 날짜와 시간을 정렬합니다. |
 | SORT\_DELETE\_DUPLICATE | 줄을 정렬하는 대신 중복된 줄을 삭제합니다. |
-| SORT\_IPV4 | IPv4 주소를 정렬합니다. |
-| SORT\_IPV6 | IPv6 주소를 정렬합니다. |
+| SORT\_IPV4 | IPv4 주소를 정렬합니다. 버전 18.9 이상에서 지원됩니다. |
+| SORT\_IPV6 | IPv6 주소를 정렬합니다. 버전 18.9 이상에서 지원됩니다. |
 | SORT\_LENGTH | 텍스트를 길이순으로 정렬합니다. |
 | SORT\_NUM | 숫자를 정렬합니다. |
 | SORT\_OCCURRENCE | 출현 빈도로 정렬합니다. |
 | SORT\_RANDOM | 무작위로 정렬합니다. |
-| SORT\_REVERSE | 역순으로 정렬합니다. |
-| SORT\_SIMILARITY | 현재 줄과의 유사도로 정렬합니다. 버전 25.1 이상에서 지원됩니다. |
+| SORT\_REVERSE | 역순으로 정렬합니다. 버전 19.0 이상에서 지원됩니다. |
+| SORT\_SIMILARITY | 현재 줄과의 유사도로 정렬합니다. 버전 25.3 이상에서 지원됩니다. |
 | SORT\_TEXT | 텍스트를 알파벳순으로 정렬합니다. |
 | SORT\_WORDS | 텍스트를 단어 수에 따라 정렬합니다. |
+
+정렬 유형(SORT\_TEXT, SORT\_NUM, SORT\_DATE, SORT\_LENGTH, SORT\_WORDS, SORT\_OCCURRENCE, SORT\_RANDOM, SORT\_REVERSE, SORT\_SIMILARITY, SORT\_IPV4, SORT\_IPV6)은 하나만 지정할 수 있습니다.
 
 ## 버전
 

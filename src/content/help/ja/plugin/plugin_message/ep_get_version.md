@@ -5,7 +5,7 @@
 ```
 EP_GET_VERSION
 hwnd = hwndParent;
-wParam = cch;
+wParam = cb;
 lParam = szVersion;
 ```
 
@@ -15,7 +15,7 @@ lParam = szVersion;
 
 プラグインの設定ダイアログ ボックスのウィンドウ ハンドルが格納されています。
 
-`cch`
+`cb`
 
 文字列の終端ヌル文字を含むバッファーのサイズが文字数で格納されています。
 

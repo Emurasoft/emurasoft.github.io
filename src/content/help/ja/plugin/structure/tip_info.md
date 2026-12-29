@@ -36,7 +36,7 @@ typedef struct _TIP_INFO {
 
 | 値 | 説明 |
 | --- | --- |
-| SHOW\_TIP\_ACTIVE\_STRING | マウス ポインターがポイントされているアクティブな文字列にツール チップを表示します。 |
+| SHOW\_TIP\_ACTIVE\_STRING | マウス ポインターの位置にあるアクティブな文字列にツール チップを表示します。 |
 | SHOW\_TIP\_CURRENT\_CARET | キャレット位置にツール チップを表示します。 |
 | SHOW\_TIP\_CURRENT\_MOUSE | マウス ポインター位置にツール チップを表示します。 |
 | SHOW\_TIP\_HIDE | 既にツール チップが表示されている場合、非表示にします。 |

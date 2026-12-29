@@ -1,6 +1,6 @@
 # Editor\_RegQueryValue
 
-根据 EmEditor 的设定，从注册表或一个 INI 文件中检索数据的特定值。你能直接用该内联函数或明确地发送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 消息。
+根据 EmEditor 的设定，从注册表或一个 INI 文件中检索指定值的数据。你能直接用该内联函数或明确地发送 [EE\_REG\_QUERY\_VALUE](../message/ee_reg_query_value) 消息。
 
 ```cpp
 LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszValue, DWORD dwType, BYTE* lpData, DWORD* lpcbData, DWORD dwFlags );
@@ -14,7 +14,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `dwKey`
 
-用下列值之一来指定一个密钥。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 参数来指定密钥。
+用下列值之一来指定一个键。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 参数来指定键。
 
 | 值 | 含义 |
 | --- | --- |
@@ -28,7 +28,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `pszConfig`
 
-用一个额外的字符串来指定密钥当 EEREG\_CONFIG，EEREG\_EMEDITORPLUGIN，或 EEREG\_EMEDITORUSERS 被选取时。
+选择 EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 或 EEREG\_EMEDITORUSERS 时，用一个额外的字符串来指定键。
 
 `pszValue`
 
@@ -36,7 +36,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `dwType`
 
-按 lpData 参数用下列值之一来指定被指向的数据类型。
+用下列值之一来指定 lpData 参数指向的数据类型。
 
 | 值 | 含义 |
 | --- | --- |
@@ -58,7 +58,7 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 | 值 | 含义 |
 | --- | --- |
-| REG\_QUERY\_DEFAULT | 检索默认值而不是当前值。仅当 `dwKey` 是 EEREG\_COMMON 并且 `dwType` 是 REG\_DWORD 时才支持。 |
+| REG\_QUERY\_DEFAULT | 检索默认值而不是当前值。仅当 `dwKey` 是 EEREG\_COMMON 并且 `dwType` 是 REG\_DWORD 时才支持。支持 Version 25.1.3 或之后的版本。 |
 
 ## 返回值
 

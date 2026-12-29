@@ -1,6 +1,6 @@
 # EE\_UNPIVOT
 
-CSV データを平らにして行に変換します。このメッセージを直接送るか、または [Editor\_Unpivot インライン関数](../macro/editor_unpivot) を使うことができます。
+CSV データを平坦化して、列を行に変換します。このメッセージを直接送るか、または [Editor\_Unpivot インライン関数](../macro/editor_unpivot) を使うことができます。
 
 ```cpp
 EE_UNPIVOT

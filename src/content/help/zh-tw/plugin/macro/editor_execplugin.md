@@ -18,7 +18,7 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 `nFlags`
 
-指定一個下列值的組合。PLUGIN\_FLAG\_EXEC\_COMMAND，PLUGIN\_FLAG\_USER\_MSG，和 PLUGIN\_FLAG\_QUERY\_STATUS 一定要專門指定。
+指定一個下列值的組合。PLUGIN\_FLAG\_EXEC\_COMMAND，PLUGIN\_FLAG\_USER\_MSG，和 PLUGIN\_FLAG\_QUERY\_STATUS 互斥，只能指定其中一個。
 
 | 值 | 含義 |
 | --- | --- |
@@ -41,8 +41,8 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 | 值 | 含義 |
 | --- | --- |
-| STATUS\_ENABLED | 啟用外掛程式。 |
-| STATUS\_LATCHED | 勾選外掛程式。 |
+| STATUS\_ENABLED | 外掛程式已啟用。 |
+| STATUS\_LATCHED | 外掛程式已勾選。 |
 
 ## 返回值
 

@@ -23,11 +23,11 @@ lParam = 0;
 | --- | --- |
 | E\_DOCUMENT\_1\_NOT\_FOUND | 第1文書が見つかりません。 |
 | E\_DOCUMENT\_2\_NOT\_FOUND | 第2文書が見つかりません。 |
-| E\_COLUMN\_1\_NOT\_FOUND | 1列目が見つかりません。 |
-| E\_COLUMN\_2\_NOT\_FOUND | 2列目が見つかりません。 |
-| E\_SELECT\_SYNTAX | 選択文字列の中に構文エラーがあります。 |
-| E\_SELECT\_DOCUMENT\_NOT\_FOUND | 選択文字列の中に指定した文書が見つかりません。 |
-| E\_SELECT\_COLUMN\_NOT\_FOUND | 選択文字列の中に指定した列が見つかりません。 |
+| E\_COLUMN\_1\_NOT\_FOUND | 1 つ目の列 (`pszColumn1`) が見つかりません。 |
+| E\_COLUMN\_2\_NOT\_FOUND | 2 つ目の列 (`pszColumn2`) が見つかりません。 |
+| E\_SELECT\_SYNTAX | 列を選択する文字列 (`pszSelect`) の中に構文エラーがあります。 |
+| E\_SELECT\_DOCUMENT\_NOT\_FOUND | 列を選択する文字列 (`pszSelect`) の中に指定した文書が見つかりません。 |
+| E\_SELECT\_COLUMN\_NOT\_FOUND | 列を選択する文字列 (`pszSelect`) の中に指定した列が見つかりません。 |
 | E\_DIFFERENT\_CSV\_MODE | 異なる CSV モードです。 |
 | E\_NOT\_MDI | タブが有効になっている必要があります。 |
 | E\_FILTER\_NOT\_SUPPORTED | いずれかの文書でフィルターが有効になっています。 |

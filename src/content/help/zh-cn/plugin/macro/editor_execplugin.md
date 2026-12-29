@@ -41,8 +41,8 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 | 值 | 含义 |
 | --- | --- |
-| STATUS\_ENABLED | 启用插件。 |
-| STATUS\_LATCHED | 勾选插件。 |
+| STATUS\_ENABLED | 插件已启用。 |
+| STATUS\_LATCHED | 插件处于选中状态。 |
 
 ## 返回值
 

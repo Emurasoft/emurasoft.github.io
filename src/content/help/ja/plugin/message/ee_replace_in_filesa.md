@@ -1,6 +1,6 @@
 # EE\_REPLACE\_IN\_FILESA
 
-指定するパスの複数のファイルから ANSI 文字列を置換します。このメッセージを直接送るか、または
+指定するパスの複数のファイル内の ANSI 文字列を置換します。このメッセージを直接送るか、または
 [Editor\_ReplaceInFilesA インライン関数](../macro/editor_replaceinfilesa) を使うことができます。
 
 ```cpp

@@ -20,7 +20,7 @@ typedef struct _RUN_MACRO_INFO {
 
 `cbSize`
 
-このデータ構造体のバイトのサイズ。 [EE\_RUN\_MACRO](../message/ee_run_macro) メッセージを送る前にこのメンバーを sizeof( RUN\_MACRO\_INFO ) に設定します。
+このデータ構造体のサイズ (バイト単位)。 [EE\_RUN\_MACRO](../message/ee_run_macro) メッセージを送る前にこのメンバーを sizeof( RUN\_MACRO\_INFO ) に設定します。
 
 `pszMacroFile`
 
@@ -28,7 +28,7 @@ typedef struct _RUN_MACRO_INFO {
 
 `pszText`
 
-起動したいメモリのマクロ テキストを指定します。
+起動したいマクロのテキスト (メモリ上の文字列) を指定します。
 
 `nFlags`
 
@@ -43,7 +43,7 @@ typedef struct _RUN_MACRO_INFO {
 
 | 値 | 説明 |
 | --- | --- |
-| MACRO\_SYNC\_ONLY | マクロを同期実行します。 |
+| MACRO\_SYNC\_ONLY | マクロを同期実行します。Version 22.2 以上で利用できます。 |
 
 `nDefMacroLang`
 
@@ -52,25 +52,25 @@ typedef struct _RUN_MACRO_INFO {
 | 値 | 説明 |
 | --- | --- |
 | MACRO\_LANG\_JSCRIPT | マクロは JScript です。 |
-| MACRO\_LANG\_V8 | マクロは V8 です。 |
+| MACRO\_LANG\_V8 | マクロは V8 です。Version 22.1 以上で利用できます。 |
 | MACRO\_LANG\_VBSCRIPT | マクロは VBScript です。 |
 | MACRO\_LANG\_UNKNOWN | マクロ言語は不明です。 |
 
 `ptOrgPos`
 
-マクロの既定位置を指定します。
+マクロが `Interface` オブジェクトの `x` プロパティと `y` プロパティで読み取る位置を、0 を基底として指定します。マクロが取得する値は 1 を基底とします。必要がない場合は { 0, 0 } を指定します。
 
 `ptCodePos`
 
-マクロのコード位置を指定します。
+文書の中でのマクロのテキストの位置を、0 を基底として指定します。EmEditor は、この位置をエラーの位置に加えます。テキストが文書の一部でない場合は { 0, 0 } を指定します。
 
 `ptErrorPos`
 
-マクロのエラー位置を指定します。
+出力。戻り値が S\_EDIT\_TEMP の場合、エラーの 0 を基底とする位置を受け取ります。それ以外の場合は変更されません。
 
 `hstrResult`
 
-出力。マクロが戻る出力の文字列へのハンドルを受信します。発信者は GlobalFree 機能を使用して、このハンドルをフリーにすることができます。
+出力。マクロが返す出力文字列へのハンドルを受け取ります。呼び出し側は、GlobalFree 関数を使用してこのハンドルを解放する必要があります。
 
 ## バージョン
 

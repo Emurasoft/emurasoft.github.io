@@ -1,6 +1,6 @@
 # Editor\_GetStatusA
 
-檢索顯示在狀態列上的 ANSI 文字。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_STATUSA 訊息](../message/ee_get_statusa)。
+以 ANSI 字串檢索最後顯示在狀態列上的訊息。EmEditor 在開啟檔案後顯示的檔案大小和行數不會被檢索。您能直接用該內嵌函式或明確地傳送 [EE\_GET\_STATUSA 訊息](../message/ee_get_statusa)。
 
 ```cpp
 UINT_PTR Editor_GetStatusA( HWND hwnd, LPCSTR szStatus, UINT_PTR nBufSize );

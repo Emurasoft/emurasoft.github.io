@@ -10,6 +10,8 @@ A plug-in is one DLL file, so it is easy to give it to other people. {{win}}
 4. Test it with a dark theme if it has a window.
 5. Increase the version number (`_IDS_VER`).
 
+The user needs EmEditor Professional, because EmEditor Free does not load plug-ins.
+
 ## Installation
 
 The user copies the DLL to a folder and adds it with [**Customize Plug-ins**](../../cmd/tools/customize_plug_ins). [To Install Plug-ins](../../howto/plugin/plugin_install) describes the steps. EmEditor does not copy the file, so it must stay in that folder.

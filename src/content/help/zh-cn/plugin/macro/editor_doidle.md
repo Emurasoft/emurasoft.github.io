@@ -14,7 +14,7 @@ void Editor_DoIdle( HWND hwnd, BOOL bResetTab );
 
 `bResetTab`
 
-刷新标签页。
+重置标签页。
 
 ## 返回值
 

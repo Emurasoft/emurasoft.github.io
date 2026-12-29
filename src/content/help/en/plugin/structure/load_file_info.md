@@ -85,9 +85,9 @@ Specifies a combination of the following values.
 | --- | --- |
 | LFI\_ALLOW\_ASYNC\_OPEN | Allows a file to be opened asynchronously. |
 | LFI\_ALLOW\_NEW\_WINDOW | Opens the file in a new tab or window. Without this flag, the file replaces the active document, and EmEditor asks the user to save this document if it is modified. |
-| LFI\_USE\_DISK\_MODE | Uses the disk-based mode when opening a file. |
-| LFI\_DONT\_USE\_DISK\_MODE | Doesn't use the disk-based mode when opening a file. If neither LFI\_USE\_DISK\_MODE nor LFI\_DONT\_USE\_DISK\_MODE is specified, EmEditor automatically selects to use the disk-based mode depending on the size of the file that is about to be opened. |
-| LFI\_DONT\_ADD\_RECENT | Doesn't add the file path to the recent file list. |
+| LFI\_USE\_DISK\_MODE | Uses the disk-based mode when opening a file. Supported on Version 17.8 or later. In Version 22.5 and earlier, `plugin.h` has the name LFI\_USE\_TEMP\_FILE. |
+| LFI\_DONT\_USE\_DISK\_MODE | Doesn't use the disk-based mode when opening a file. If neither LFI\_USE\_DISK\_MODE nor LFI\_DONT\_USE\_DISK\_MODE is specified, EmEditor automatically selects to use the disk-based mode depending on the size of the file that is about to be opened. Supported on Version 17.8 or later. In Version 22.5 and earlier, `plugin.h` has the name LFI\_DONT\_USE\_TEMP\_FILE. |
+| LFI\_DONT\_ADD\_RECENT | Doesn't add the file path to the recent file list. Supported on Version 21.7 or later. |
 
 `xCursor`
 

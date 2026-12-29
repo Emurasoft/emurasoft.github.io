@@ -23,7 +23,7 @@ Specifies the position in the Clipboard history where the text is inserted. If t
 
 `nFlags`
 
-Specifies the format of the text to be inserted.
+Specifies the format of the text to be inserted. If `iPos` is 0, the contents of the Clipboard are also replaced by the first entry of the Clipboard history. To prevent this, combine CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP.
 
 | Value | Meaning |
 | --- | --- |

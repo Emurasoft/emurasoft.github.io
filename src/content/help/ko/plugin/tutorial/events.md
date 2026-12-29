@@ -67,7 +67,7 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 
 ## 편집기의 속도를 유지하려면
 
-`EVENT_CHANGE`와 `EVENT_CARET_MOVED`는 사용자가 키를 누를 때마다 발생합니다. 이때는 간단한 작업만 하십시오. 작업에 시간이 더 걸리면 플래그만 설정해 두고 `EVENT_IDLE`이 발생할 때 작업을 하십시오. [사용자 지정 바 (튜토리얼)](custom_bar)에 예시가 있습니다.
+`EVENT_CHANGE`와 `EVENT_CARET_MOVED`는 사용자가 키를 누를 때마다 발생합니다. 이때는 간단한 작업만 하십시오. 작업에 시간이 더 걸리면 플래그만 설정해 두고 `EVENT_IDLE`이 발생할 때 작업을 하십시오. [사용자 지정 모음 (튜토리얼)](custom_bar)에 예시가 있습니다.
 
 `EVENT_CREATE`와 `EVENT_CLOSE`는 프레임워크가 직접 사용하므로 클래스에 전달되지 않습니다. `EVENT_CREATE_FRAME`과 `EVENT_CLOSE_FRAME`을 사용하십시오.
 

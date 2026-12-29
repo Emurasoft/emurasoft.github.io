@@ -4,7 +4,7 @@
 
 ## 建立專案
 
-1. 在 Visual Studio 中，使用 C++ 的 **Empty Project** 範本建立新專案，並命名為 `MyPlugin`。
+1. 在 Visual Studio 中，使用 C++ 的 **空白專案** 範本建立新專案，並命名為 `MyPlugin`。
 2. 從 [GitHub 上的外掛程式程式庫](https://github.com/Emurasoft/emeditor-plugin-library)將 `plugin.h`、`etlframe.h` 和 `exports.def` 檔案複製到專案的資料夾。
 3. 在工具列上，將平台變更為 **x64**。EmEditor 無法載入 32 位元的外掛程式。
 4. 在 **專案** 功能表中，選擇 **屬性**。在頂端選擇 **所有組態** 和 **x64**，然後變更下列設定：

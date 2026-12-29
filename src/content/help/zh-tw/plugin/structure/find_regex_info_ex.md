@@ -34,11 +34,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 | 值 | 含義 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 區分大小寫。 |
-| FLAG\_FIND\_FUZZY | 此特殊旗標使用模糊比對，並停用規則運算式。您不能將模糊比對與規則運算式結合使用。不能與 FLAG\_FIND\_REGEX\_BOOST，FLAG\_FIND\_REGEX\_ONIGMO，FLAG\_FIND\_REGEX\_ONIGMO\_PERL，或 FLAG\_FIND\_SEPARATE\_CRLF 合用。 |
+| FLAG\_FIND\_FUZZY | 此特殊旗標使用模糊比對，並停用規則運算式。您不能將模糊比對與規則運算式結合使用。不能與 FLAG\_FIND\_REGEX\_BOOST，FLAG\_FIND\_REGEX\_ONIGMO，FLAG\_FIND\_REGEX\_ONIGMO\_PERL，或 FLAG\_FIND\_SEPARATE\_CRLF 合用。支援 22.0 或之後的版本。 |
 | FLAG\_FIND\_ONLY\_WORD | 僅搜尋單字。 |
 | FLAG\_FIND\_REGEX\_BOOST | 把 Boost.Regex 作為規則運算式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 把 Onigmo 作為規則運算式引擎，Ruby 語法。 |
-| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作為規則運算式引擎，Perl 語法。 |
+| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作為規則運算式引擎，Perl 語法。支援 24.4 或之後的版本。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 區分 CR 和 LF 。 |
 
 `pszRegex`
@@ -51,11 +51,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `ppszStart`
 
-\[out\] 指標位於與規則運算式符合的字串的開始處。如果指定了 FLAG\_FIND\_FUZZY，則不會設定此指標。
+\[out\] 指標位於與規則運算式符合的字串的開始處。如果指定了 FLAG\_FIND\_FUZZY，則不會設定此指標。請改用 BackRef\[0\]。
 
 `ppszEnd`
 
-\[out\] 指標位於與規則運算式符合的字串的結尾處。如果指定了 FLAG\_FIND\_FUZZY，則不會設定此指標。
+\[out\] 指標位於與規則運算式符合的字串的結尾處。如果指定了 FLAG\_FIND\_FUZZY，則不會設定此指標。請改用 BackRef\[0\]。
 
 `ppszNext`
 
@@ -67,11 +67,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `pszResult`
 
-\[out\] 指定一個指標指向要接收被取代的字串的緩衝區。
+\[out\] 指定一個指標指向緩衝區，該緩衝區會接收依取代運算式為符合結果產生的字串。不包括 `pszText` 的其餘部分。如果沒有符合的結果，緩衝區不會變更。如果 `pszReplace` 為 NULL 或 `cchResult` 為 0，則不使用此欄位。
 
 `cchResult`
 
-\[in\] 指定以字元為單位的緩衝區大小。
+\[in\] 指定以字元為單位的緩衝區大小。緩衝區必須足以容納整個字串和終止空字元。字串不會被截斷。
 
 `pszStartAt`
 
@@ -79,11 +79,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `nBackRefResult`
 
-\[out\] 返回儲存在 BackRef 欄位的反向參考的數目。
+\[out\] 返回儲存在 `BackRef` 欄位的元素數目，包括代表整個符合結果的 BackRef\[0\]。如果某個群組沒有參與比對，則不會返回該群組及其後的群組。只有在找到字串時才會設定此欄位。
 
 `nBackRefBuf`
 
-\[in\] 這個欄位應該是 MAX\_BACK\_REF 如果您想要接收反向參考，或 0 如果您不需要接收反向參考。
+\[in\] 指定要在 `BackRef` 欄位中接收的元素數目上限，最多為 MAX\_BACK\_REF；如果您不需要接收反向參考，則指定 0。
 
 `BackRef`
 

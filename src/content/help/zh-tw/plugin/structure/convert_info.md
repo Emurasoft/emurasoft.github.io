@@ -21,7 +21,7 @@ typedef struct _CONVERT_INFO {
 
 `nFlags`
 
-您能從如下值中指定一個組合。
+請指定從 FLAG\_MAKE\_LOWER 到 FLAG\_SORT\_SPLIT\_STRINGS 的其中一個值。這些值不能互相組合。您可以將該值與 FLAG\_CONVERT\_SELECT\_ALL 及其後的值組合。
 
 | 值 | 含義 |
 | --- | --- |
@@ -39,8 +39,8 @@ typedef struct _CONVERT_INFO {
 | FLAG\_NORM\_FORM\_KD | 正規化為正規化形式 KD。 |
 | FLAG\_TRIM\_RIGHT | 刪除行尾的空白。 |
 | FLAG\_TRIM\_LEFT | 刪除行首的空白。 |
-| FLAG\_INDENT | 縮排各行。 |
-| FLAG\_UNINDENT | 取消縮排各行。 |
+| FLAG\_INDENT | 縮排各行。支援 24.0 或之後的版本。 |
+| FLAG\_UNINDENT | 取消縮排各行。支援 24.0 或之後的版本。 |
 | FLAG\_ENCODE\_HTML\_CHAR\_REF | 編碼為 HTML 字元參考。 |
 | FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | 編碼為 HTML 字元實體參考。 |
 | FLAG\_DECODE\_HTML\_CHAR\_REF | 解碼 HTML 字元參考。 |
@@ -54,11 +54,11 @@ typedef struct _CONVERT_INFO {
 | FLAG\_ENCODE\_BASE64\_UTF8 | 以 Base64 進行編碼 (UTF-8)。 |
 | FLAG\_DECODE\_BASE64 | 解碼 Base64。 |
 | FLAG\_DECODE\_BASE64\_UTF8 | 解碼 Base64 (UTF-8)。 |
-| FLAG\_DECODE\_MIME\_BASE64 | 解碼 MIME Base64。 |
-| FLAG\_MARKDOWN\_TO\_HTML | 將 Markdown 轉換為 HTML。 |
-| FLAG\_HTML\_TO\_MARKDOWN | 將 HTML 轉換為 Markdown。 |
-| FLAG\_MARKDOWN\_TO\_TEXT | 將 Markdown 轉換為純文字。 |
-| FLAG\_HTML\_TO\_TEXT | 將 HTML 轉換為純文字。 |
+| FLAG\_DECODE\_MIME\_BASE64 | 解碼 MIME Base64。支援 22.5.1 或之後的版本。 |
+| FLAG\_MARKDOWN\_TO\_HTML | 將 Markdown 轉換為 HTML。支援 25.0 或之後的版本。 |
+| FLAG\_HTML\_TO\_MARKDOWN | 將 HTML 轉換為 Markdown。支援 25.0 或之後的版本。 |
+| FLAG\_MARKDOWN\_TO\_TEXT | 將 Markdown 轉換為純文字。支援 25.0 或之後的版本。 |
+| FLAG\_HTML\_TO\_TEXT | 將 HTML 轉換為純文字。支援 25.0 或之後的版本。 |
 | FLAG\_SORT\_SPLIT\_STRINGS | 依照 `nSortFlags` 的指定，對以 `pszSeparator` 分割的字串進行排序或刪除重複。`pszSeparator` 不能是空的，且 `nSortFlags` 必須包含 SORT\_ENABLED 和/或 SORT\_DELETE\_DUPLICATE。 |
 | FLAG\_CONVERT\_SELECT\_ALL | 轉換整個文字。如果沒有設定該旗標，EE\_CONVERT\_EX 只會轉換選取部分的字元。 |
 | FLAG\_CONVERT\_KATA | 轉換片假名。 |
@@ -71,6 +71,8 @@ typedef struct _CONVERT_INFO {
 | FLAG\_KOREAN\_WON | 將 U+005C（反斜線）轉換為 U+FFE6（全形韓幣標記），反之亦然。 |
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | 將 U+0027（縮寫符號）轉換為 U+2019（右單引號），反之亦然。 |
 | FLAG\_RIGHT\_DOUBLE\_QUOTATION | 將 U+0022（引號）轉換為 U+201D（右雙引號），反之亦然。 |
+
+如果指定了 FLAG\_HAN\_TO\_ZEN 或 FLAG\_ZEN\_TO\_HAN，還必須指定 FLAG\_CONVERT\_KATA、FLAG\_CONVERT\_ALPHANUMERIC、FLAG\_CONVERT\_MARK、FLAG\_CONVERT\_SPACE、FLAG\_CONVERT\_KANA\_MARK 和 FLAG\_CONVERT\_CUSTOM 中的一個或多個。否則，轉換會失敗。
 
 `pszCustomChars`
 
@@ -102,8 +104,8 @@ typedef struct _CONVERT_INFO {
 | SORT\_DIGITSASNUMBERS | 即使按字母順序排序，數字也會作為序號被排序。 |
 | SORT\_ENABLED | 排序分割字串。 |
 | SORT\_IGNORE\_PREFIX | 當用數字升序或數字降序命令時，排序時開頭非數字字元會被忽略。 |
-| SORT\_IPV4 | 對 IPv4 地址進行排序。 |
-| SORT\_IPV6 | 對 IPv6 地址進行排序。 |
+| SORT\_IPV4 | 對 IPv4 位址進行排序。 |
+| SORT\_IPV6 | 對 IPv6 位址進行排序。 |
 | SORT\_LENGTH | 按字元數對字串排序。 |
 | SORT\_LENGTH\_VIEW | 當選擇按文字長度排序命令時，全形字元會被視為 2 個字元。 |
 | SORT\_NUM | 對數字進行排序。 |
@@ -111,7 +113,7 @@ typedef struct _CONVERT_INFO {
 | SORT\_OCCURRENCE | 按出現次數排序。 |
 | SORT\_RANDOM | 隨機排序。 |
 | SORT\_REVERSE | 反向排序。 |
-| SORT\_STABLE | 使用平穩排序。平穩排序維護記錄的相對順序，但通常較慢。 |
+| SORT\_STABLE | 使用穩定排序。穩定排序維護記錄的相對順序，但通常較慢。 |
 | SORT\_STRINGSORT | 把標點符號視為符號。 |
 | SORT\_TEXT | 對文字進行排序。 |
 | SORT\_WORDS | 按字數對字串排序。 |

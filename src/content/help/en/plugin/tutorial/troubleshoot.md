@@ -17,6 +17,7 @@ These are the most frequent problems when you write a plug-in. {{win}}
 
 ## The Plug-in Does Not Appear in EmEditor
 
+- EmEditor Free does not load plug-ins. Check that EmEditor Professional is active.
 - The DLL must be a 64-bit DLL. Check that the platform is **x64**.
 - The functions must be exported. Check that **Module Definition File** has `exports.def` for the configuration that you build.
 - If you changed `OnEvents` or the export file, check that all [functions to export](../exports/index) are still there.

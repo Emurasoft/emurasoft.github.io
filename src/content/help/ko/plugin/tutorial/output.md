@@ -61,5 +61,5 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 - [Editor\_OutputProcess](../macro/editor_outputprocess)
 - [Editor\_EditTemp](../macro/editor_edittemp)
-- [사용자 지정 바 (튜토리얼)](custom_bar)
+- [사용자 지정 모음 (튜토리얼)](custom_bar)
 - [다른 프로그램 실행 (튜토리얼)](external_program)

@@ -16,7 +16,7 @@ EE_TOOLBAR_SHOW
 
 `bVisible`
 
-指定 TRUE 如果要显示工具栏，或 FALSE，如果要隐藏工具栏。
+如果要显示工具栏，指定 TRUE；如果要隐藏工具栏，指定 FALSE。
 
 ## 返回值
 

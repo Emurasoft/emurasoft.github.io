@@ -24,7 +24,7 @@ typedef struct _CUSTOM_BAR_INFO {
 
 `hwndClient`
 
-\[in\] 到客户端窗口上的句柄。
+\[in\] 客户端窗口的句柄。
 
 `pszTitle`
 

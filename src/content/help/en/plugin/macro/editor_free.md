@@ -3,6 +3,8 @@
 Frees a specified plug-in. You can use this inline function or explicitly send
 the [EE\_FREE](../message/ee_free) message.
 
+EmEditor does not check the reference number of the plug-in. If other plug-ins may use it, check the number with [EE\_GET\_REF](../message/ee_get_ref) first. A plug-in must not free itself.
+
 ```cpp
 BOOL Editor_Free( HWND hwnd, ATOM atom );
 ```

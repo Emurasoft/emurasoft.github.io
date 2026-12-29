@@ -38,7 +38,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 CMyFrame* pFrame = static_cast<CMyFrame*>( GetFrame( hwnd ) );
 ```
 
-`GetFrame`은 보기, 바, 대화 상자와 같이 EmEditor 창에 속하는 모든 창에서 작동합니다. 창이 닫히는 동안에는 NULL을 반환할 수 있으므로 결과를 확인하십시오.
+`GetFrame`은 보기, 모음, 대화 상자와 같이 EmEditor 창에 속하는 모든 창에서 작동합니다. 창이 닫히는 동안에는 NULL을 반환할 수 있으므로 결과를 확인하십시오.
 
 ## 개체와 플러그 인의 종료
 

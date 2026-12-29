@@ -1,6 +1,6 @@
 # EE\_VIEW\_TO\_LOGICAL
 
-把一個指定位置的顯示坐標轉換為邏輯坐標。您能明確地傳送該訊息或用
+把一個指定位置的顯示座標轉換為邏輯座標。您能明確地傳送該訊息或用
 [Editor\_ViewToLogical](../macro/editor_viewtological)
 內嵌函式。
 
@@ -14,11 +14,11 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 `pptView`
 
-指標指向一個指定要被轉換的顯示坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標指向一個指定要被轉換的顯示座標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 `pptLogical`
 
-指標指向一個要接收轉換後的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標指向一個要接收轉換後的邏輯座標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 ## 返回值
 

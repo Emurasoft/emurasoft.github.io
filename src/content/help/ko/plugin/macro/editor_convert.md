@@ -14,14 +14,14 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `nFlags`
 
-다음 값의 조합을 지정할 수 있습니다.
+FLAG\_MAKE\_LOWER부터 FLAG\_SORT\_SPLIT\_STRINGS까지의 값 중 하나를 지정합니다. 이 값들은 서로 조합할 수 없습니다. 이 값에 FLAG\_CONVERT\_SELECT\_ALL과 그 뒤에 나오는 값을 조합할 수 있습니다.
 
 | 값 | 의미 |
 | --- | --- |
 | FLAG\_MAKE\_LOWER | 소문자로 변환합니다. |
 | FLAG\_MAKE\_UPPER | 대문자로 변환합니다. |
-| FLAG\_HAN\_TO\_ZEN | 전자(전각) 문자로 변환합니다. |
-| FLAG\_ZEN\_TO\_HAN | 반자(반각) 문자로 변환합니다. |
+| FLAG\_HAN\_TO\_ZEN | 전각 문자로 변환합니다. |
+| FLAG\_ZEN\_TO\_HAN | 반각 문자로 변환합니다. |
 | FLAG\_CAPITALIZE | 각 단어의 첫 글자를 대문자로 변환합니다. |
 | FLAG\_MAKE\_LOWER\_L | 소문자로 변환합니다(로캘 종속). |
 | FLAG\_MAKE\_UPPER\_L | 대문자로 변환합니다(로캘 종속). |
@@ -32,8 +32,8 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | FLAG\_NORM\_FORM\_KD | 정규화 형식 KD(NFKD)로 정규화합니다. |
 | FLAG\_TRIM\_RIGHT | 뒤쪽 공백을 삭제합니다. |
 | FLAG\_TRIM\_LEFT | 앞쪽 공백을 삭제합니다. |
-| FLAG\_INDENT | 선택한 줄을 들여씁니다. |
-| FLAG\_UNINDENT | 선택한 줄의 들여쓰기를 해제합니다. |
+| FLAG\_INDENT | 선택한 줄을 들여씁니다. 버전 24.0 이상에서 지원됩니다. |
+| FLAG\_UNINDENT | 선택한 줄의 들여쓰기를 해제합니다. 버전 24.0 이상에서 지원됩니다. |
 | FLAG\_ENCODE\_HTML\_CHAR\_REF | 문자를 HTML 문자 참조로 인코딩합니다. |
 | FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF | 문자를 HTML 문자 엔터티 참조로 인코딩합니다. |
 | FLAG\_DECODE\_HTML\_CHAR\_REF | HTML 문자 참조를 디코딩합니다. |
@@ -47,11 +47,11 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | FLAG\_ENCODE\_BASE64\_UTF8 | UTF-8의 Base64로 인코딩합니다. |
 | FLAG\_DECODE\_BASE64 | Base64를 디코딩합니다. |
 | FLAG\_DECODE\_BASE64\_UTF8 | UTF-8의 Base64를 디코딩합니다. |
-| FLAG\_DECODE\_MIME\_BASE64 | MIME Base64를 디코딩합니다. |
-| FLAG\_MARKDOWN\_TO\_HTML | Markdown을 HTML로 변환합니다. |
-| FLAG\_HTML\_TO\_MARKDOWN | HTML을 Markdown으로 변환합니다. |
-| FLAG\_MARKDOWN\_TO\_TEXT | Markdown을 일반 텍스트로 변환합니다. |
-| FLAG\_HTML\_TO\_TEXT | HTML을 일반 텍스트로 변환합니다. |
+| FLAG\_DECODE\_MIME\_BASE64 | MIME Base64를 디코딩합니다. 버전 22.5.1 이상에서 지원됩니다. |
+| FLAG\_MARKDOWN\_TO\_HTML | Markdown을 HTML로 변환합니다. 버전 25.0 이상에서 지원됩니다. |
+| FLAG\_HTML\_TO\_MARKDOWN | HTML을 Markdown으로 변환합니다. 버전 25.0 이상에서 지원됩니다. |
+| FLAG\_MARKDOWN\_TO\_TEXT | Markdown을 일반 텍스트로 변환합니다. 버전 25.0 이상에서 지원됩니다. |
+| FLAG\_HTML\_TO\_TEXT | HTML을 일반 텍스트로 변환합니다. 버전 25.0 이상에서 지원됩니다. |
 | FLAG\_SORT\_SPLIT\_STRINGS | 선택 영역의 문자열을 `pszSeparator` 매개 변수로 분리하고, 분리된 문자열을 `nSortFlags` 매개 변수의 지정에 따라 정렬하거나 중복을 제거합니다. `pszSeparator`는 비어 있으면 안 되며, `nSortFlags`에는 SORT\_ENABLED 또는 SORT\_DELETE\_DUPLICATE가 포함되어야 합니다. |
 | FLAG\_CONVERT\_SELECT\_ALL | 전체 텍스트를 변환합니다. 이 플래그를 설정하지 않으면 EE\_CONVERT는 선택 영역의 문자만 변환합니다. |
 | FLAG\_CONVERT\_KATA | 가타카나를 변환합니다. |
@@ -64,6 +64,8 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | FLAG\_KOREAN\_WON | U+005C (REVERSE SOLIDUS)를 U+FFE6 (FULLWIDTH WON SIGN)으로, 또는 그 반대로 변환합니다. |
 | FLAG\_RIGHT\_SINGLE\_QUOTATION | U+0027 (APOSTROPHE)을 U+2019 (RIGHT SINGLE QUOTATION MARK)로, 또는 그 반대로 변환합니다. |
 | FLAG\_RIGHT\_DOUBLE\_QUOTATION | U+0022 (QUOTATION MARK)를 U+201D (RIGHT DOUBLE QUOTATION MARK)로, 또는 그 반대로 변환합니다. |
+
+FLAG\_HAN\_TO\_ZEN 또는 FLAG\_ZEN\_TO\_HAN을 지정하는 경우 FLAG\_CONVERT\_KATA, FLAG\_CONVERT\_ALPHANUMERIC, FLAG\_CONVERT\_MARK, FLAG\_CONVERT\_SPACE, FLAG\_CONVERT\_KANA\_MARK, FLAG\_CONVERT\_CUSTOM 중 하나 이상도 지정해야 합니다. 그렇지 않으면 변환이 실패합니다.
 
 `szChars`
 
@@ -111,7 +113,7 @@ FLAG\_CONVERT\_CUSTOM을 지정한 경우 변환할 개별 문자의 조합을 �
 
 ## 반환 값
 
-메시지가 성공하면 반환 값은 0이 아닌 값입니다. 메시지가 실패하면 반환 값은 0입니다.
+메시지가 성공하면 반환 값은 0이 아닌 값입니다. 메시지가 실패하면 반환 값은 0입니다. 변경된 내용이 없어도 메시지는 성공합니다. 문서가 읽기 전용이거나, 아무것도 선택되지 않았는데 FLAG\_CONVERT\_SELECT\_ALL을 지정하지 않으면 메시지는 실패합니다. 아무것도 선택되지 않은 경우 FLAG\_INDENT와 FLAG\_UNINDENT는 현재 줄을 변환합니다.
 
 ## 예시
 

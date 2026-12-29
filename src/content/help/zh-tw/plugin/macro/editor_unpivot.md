@@ -2,6 +2,8 @@
 
 透過壓平合併 CSV 資料將欄轉換為列。您能直接用該內嵌函式或明確地傳送 [EE\_UNPIVOT](../message/ee_unpivot) 訊息。
 
+結果會取代文件的文字。如果標題已關閉，第一行會作為標題使用。如果有作用中的篩選，則不會進行轉換。
+
 ```cpp
 HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCWSTR pszValueLabel, int nFooter );
 ```
@@ -14,19 +16,19 @@ HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCW
 
 `pszSelect`
 
-指定用於選擇要取消樞紐的欄的字串。例如，"2-5", "3-", "1,3,5"。此欄位不能為空。
+指定用於選擇要取消樞紐的欄的字串。例如，"2-5", "3-", "1,3,5"。此欄位不能為空。欄號從 1 開始。也可以指定欄的標題。
 
 `pszAttrLabel`
 
-指定要建立的屬性欄的標題標籤。
+指定要建立的屬性欄的標題標籤。標籤必須少於 MAX\_TOTAL\_LABEL (80) 個字元。
 
 `pszValueLabel`
 
-指定要建立的值欄的標題標籤。
+指定要建立的值欄的標題標籤。標籤必須少於 MAX\_TOTAL\_LABEL (80) 個字元。
 
 `nFooter`
 
-指定頁腳中的列數。頁腳列不會被轉換。
+指定頁尾中的列數。頁尾列不會被轉換，並且會從文件中移除。
 
 ## 返回值
 

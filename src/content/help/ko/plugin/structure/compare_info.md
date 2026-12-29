@@ -24,7 +24,7 @@ typedef struct _COMPARE_INFO {
 
 | 값 | 의미 |
 | --- | --- |
-| COMPARE\_GENERATE\_REPORT | 보고서 파일을 생성합니다. `pszResultFileName`에 파일 경로를 지정해야 합니다. |
+| COMPARE\_GENERATE\_REPORT | 보고서 파일을 생성합니다. `pszResultFileName`에 파일 경로를 지정해야 합니다. 두 문서가 동일하면 보고서 파일은 만들어지지 않습니다. |
 | COMPARE\_IGNORE\_CASE | 대/소문자를 무시합니다. |
 | COMPARE\_IGNORE\_COMMENT | 구성에서 주석으로 표시되는 텍스트를 무시합니다. |
 | COMPARE\_IGNORE\_CRLF | 개행 문자의 차이를 무시합니다. |
@@ -40,13 +40,15 @@ typedef struct _COMPARE_INFO {
 | COMPARE\_QUALITY\_3 | 중간 속도입니다. |
 | COMPARE\_QUALITY\_4 | 더 정밀한 방법입니다. |
 | COMPARE\_QUALITY\_5 | 파일 전체를 (일정한 한도까지) 검색하는 가장 정밀한 방법입니다. |
-| COMPARE\_QUICK | 빠르게 비교하며, 차이점을 강조 표시하지 않습니다. 이 플래그는 COMPARE\_QUIET 외의 다른 옵션과 함께 지정할 수 없습니다. |
+| COMPARE\_QUICK | 빠르게 비교하며, 차이점을 강조 표시하지 않습니다. 이 플래그는 COMPARE\_QUIET 외의 다른 옵션과 함께 지정할 수 없습니다. 줄 수가 다르면 반환 값은 E\_DIFF입니다. 버전 22.2.1 이상에서 지원됩니다. |
 | COMPARE\_QUIET | 출력 메시지를 표시하지 않습니다. |
 | COMPARE\_RESET | 비교 또는 스크롤링 동기화 모드를 재설정하고 비교 결과를 지웁니다. |
 | COMPARE\_RESET\_AFTER | 비교와 보고서 생성이 끝난 후 비교 또는 스크롤링 동기화 모드를 재설정하고 비교 결과를 지웁니다. COMPARE\_GENERATE\_REPORT도 지정해야 합니다. |
 | COMPARE\_RESTORE\_POS | 완료되면 창 위치를 복원합니다. |
-| COMPARE\_SPLIT\_VERT | 창을 세로로 분할하여 문서를 표시합니다. |
-| COMPARE\_SPLIT\_VIEW\_ONLY | 차이점을 강조 표시하지 않고 두 문서를 분할 창에 표시합니다. |
+| COMPARE\_SAVE\_OPTIONS | 지정한 옵션을 비교의 기본 옵션으로 저장합니다. |
+| COMPARE\_SPLIT\_VERT | 창을 세로로 분할하여 문서를 표시합니다. 버전 21.7 이상에서 지원됩니다. |
+| COMPARE\_SPLIT\_VIEW\_ONLY | 차이점을 강조 표시하지 않고 두 문서를 분할 창에 표시합니다. 버전 21.8 이상에서 지원됩니다. |
+| COMPARE\_SWAP\_FILES | 두 문서의 왼쪽과 오른쪽 위치를 서로 바꿉니다. |
 | COMPARE\_SWITCH\_NO\_WRAP | 줄 바꿈 안 함으로 전환합니다. |
 | COMPARE\_SYNC\_CARET | 커서 위치를 동기화합니다. |
 | COMPARE\_SYNC\_SCROLL\_HORZ | 가로 스크롤을 동기화합니다. |
@@ -57,7 +59,7 @@ typedef struct _COMPARE_INFO {
 
 `pszDocument1`
 
-첫 번째 문서를 식별하는 문자열을 지정합니다. 이 값은 파일 이름, 전체 경로를 포함한 파일 이름 또는 콜론(:) 뒤에 현재 그룹에서의 문서 인덱스를 붙인 값일 수 있습니다. 예: "filename.csv", "C:\\data\\filename.csv" 또는 ":2".
+첫 번째 문서를 식별하는 문자열을 지정합니다. 이 값은 파일 이름, 전체 경로를 포함한 파일 이름 또는 콜론(:) 뒤에 현재 그룹에서의 1부터 시작하는 문서 인덱스를 붙인 값일 수 있습니다. 예: "filename.csv", "C:\\data\\filename.csv" 또는 ":2". 문서는 열려 있어야 합니다. `pszDocument1`과 `pszDocument2`가 모두 빈 문자열이면 활성 문서와 그 직전에 활성 상태였던 문서를 비교합니다. NULL은 지정할 수 없습니다.
 
 `pszDocument2`
 

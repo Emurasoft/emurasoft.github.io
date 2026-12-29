@@ -27,7 +27,7 @@ EmEditor 框架窗口或 EmEditor 视图的窗口句柄。
 | EPGI\_MIN\_EE\_VERSION | 返回支持的 EmEditor 最旧的版本号 \* 1000。EmEditor 不发送此值。 |
 | EPGI\_SUPPORT\_EE\_PRO | 如果支持 EmEditor Professional，则返回 TRUE。EmEditor 不发送此值。 |
 | EPGI\_SUPPORT\_EE\_STD | 如果支持 EmEditor Standard，则返回 TRUE。EmEditor 不发送此值。 |
-| EPGI\_USE\_CUSTOM\_BAR | 如果插件显示自定义分栏，则返回 TRUE。该插件随后会与其他栏一起列在[自定义栏选项](../../cmd/window/pane_menu)菜单中（支持 Version 25.1 或之后的版本）。 |
+| EPGI\_USE\_CUSTOM\_BAR | 如果插件显示自定义分栏，则返回 TRUE。该插件随后会与其他分栏一起列在[自定义分栏选项](../../cmd/window/pane_menu)菜单中（支持 Version 25.1 或之后的版本）。 |
 
 ## 返回值
 

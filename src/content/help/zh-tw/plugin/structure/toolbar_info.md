@@ -25,15 +25,15 @@ typedef struct _TOOLBAR_INFO {
 
 `cbSize`
 
-以位元組數表示該資料結構的大小。把這個成員設為 sizeof( TOOLBAR\_INFO ) 在傳送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 訊息前。
+以位元組數表示該資料結構的大小。在傳送 [EE\_TOOLBAR\_OPEN](../message/ee_toolbar_open) 訊息之前，把這個成員設為 sizeof( TOOLBAR\_INFO )。
 
 `hwndRebar`
 
-EmEditor 儲存處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 訊息處理常式中建立工具列時。
+在 EE\_TOOLBAR\_OPEN 訊息處理常式中建立工具列時，EmEditor 會儲存 rebar 視窗的控制代碼。
 
 `hwndClient`
 
-指定用戶端工具列視窗的處理。
+指定用戶端工具列視窗的控制代碼。
 
 `pszTitle`
 
@@ -92,7 +92,7 @@ EmEditor 儲存處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 訊息處理常
 
 `nBand`
 
-插入區段位置處的已零為基準的索引。如果您把這個參數設為 -1，rebar 控制會新增新的區段在最後的位置處。
+區段插入位置的索引，從零開始。如果您把這個參數設為 -1，rebar 控制項會將新的區段新增到最後的位置。
 
 `wPlugInCmdID`
 

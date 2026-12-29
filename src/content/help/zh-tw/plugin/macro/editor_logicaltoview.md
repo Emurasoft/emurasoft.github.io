@@ -1,6 +1,6 @@
 # Editor\_LogicalToView
 
-把邏輯坐標轉換為顯示坐標。您能直接用該內嵌函式或明確地傳送 [EE\_LOGICAL\_TO\_VIEW](../message/ee_logical_to_view) 訊息。
+把邏輯座標轉換為顯示座標。您能直接用該內嵌函式或明確地傳送 [EE\_LOGICAL\_TO\_VIEW](../message/ee_logical_to_view) 訊息。
 
 ```cpp
 void Editor_LogicalToView( HWND hwnd, POINT_PTR* pptLogical, POINT_PTR* pptView );
@@ -14,11 +14,11 @@ void Editor_LogicalToView( HWND hwnd, POINT_PTR* pptLogical, POINT_PTR* pptView 
 
 `pptLogical`
 
-指標至一個指定要被轉換的邏輯坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標指向一個指定要被轉換的邏輯座標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 `pptView`
 
-指標至一個要接收轉換後的顯示坐標的 [POINT\_PTR 結構](../structure/point_ptr)。
+指標指向一個要接收轉換後的顯示座標的 [POINT\_PTR 結構](../structure/point_ptr)。
 
 ## 返回值
 
@@ -26,7 +26,7 @@ void Editor_LogicalToView( HWND hwnd, POINT_PTR* pptLogical, POINT_PTR* pptView 
 
 ## 範例
 
-以下範例會以邏輯坐標和顯示坐標顯示游標所在的行。如果有換行顯示的行，兩者會有所不同。
+以下範例會以邏輯座標和顯示座標顯示游標所在的行。如果有換行顯示的行，兩者會有所不同。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

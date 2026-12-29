@@ -17,7 +17,7 @@ lParam = (LPARAM) (LPWSTR) pszUninstallParam;
 
 `pszUninstallCommand`
 
-指针指向一个 MAX\_PATH 个字符的缓冲区，该缓冲区接收当返回值是 UNINSTALL\_RUN\_COMMAND 时要运行的指令。
+指针指向一个 MAX\_PATH 个字符的缓冲区，该缓冲区接收当返回值是 UNINSTALL\_RUN\_COMMAND 时要运行的命令。
 
 `pszUninstallParam`
 

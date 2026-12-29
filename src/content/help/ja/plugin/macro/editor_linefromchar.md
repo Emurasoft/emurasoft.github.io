@@ -1,6 +1,6 @@
 # Editor\_LineFromChar
 
-指定したシリアル位置の行番号を返します。このインライン関数を使うか、または [EE\_LINE\_FROM\_CHAR メッセージ](../message/ee_line_from_char) を直接送ることができます。
+指定したシリアル位置を含む行の、0 を基底とする行番号を返します。シリアル位置は、テキスト全体の先頭からの文字の位置で、0 を基底とします。改行も数えます。CR+LF は 2 文字、CR のみまたは LF のみは 1 文字と数えます。このインライン関数を使うか、または [EE\_LINE\_FROM\_CHAR メッセージ](../message/ee_line_from_char) を直接送ることができます。
 
 ```cpp
 UINT_PTR Editor_LineFromChar( HWND hwnd, int nLogical, UINT_PTR nSerialIndex );

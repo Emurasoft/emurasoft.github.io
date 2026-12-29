@@ -56,7 +56,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - [`Editor_Redraw`](../macro/editor_redraw) 會停止繪製視窗。這會讓外掛程式的速度快很多。
 - `EI_COMBINE_HISTORY` 會合併所有變更，因此使用者只需要執行一次 **復原**。請務必在最後將其設為 FALSE。
 
-如果文件有很多行，逐行插入會很慢。這種情況下，請在字串中建立新的文字，然後一次插入，或使用規則運算式。下面這一行程式碼的作用與上述範例相同。
+如果文件有很多行，逐行插入會很慢。這種情況下，請在字串中建立新的文字，然後一次插入，或使用規則運算式。下面這一行程式碼的作用與上述範例相同，但不會變更最後一個換行字元之後的空行：
 
 ```cpp
 Editor_FindReplace( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_REG_EXP | FLAG_FIND_NO_PROMPT, L"^", L"> ", NULL, NULL );

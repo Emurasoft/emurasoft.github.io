@@ -1,6 +1,6 @@
 # MATCH\_REGEX\_INFO
 
-[Editor\_MatchRegex インライン関数](../macro/editor_matchregex) で （ [EE\_MATCH\_REGEX メッセージ](../message/ee_match_regex)） で使用します。この構造体は使用されなくなります。新しいプラグインは、 [MATCH\_REGEX\_INFO\_EX 構造体](match_regex_info_ex) を使用してください。
+[Editor\_MatchRegex インライン関数](../macro/editor_matchregex) （ [EE\_MATCH\_REGEX メッセージ](../message/ee_match_regex)） で使用します。この構造体は使用されなくなります。新しいプラグインは、 [MATCH\_REGEX\_INFO\_EX 構造体](match_regex_info_ex) を使用してください。
 
 ```cpp
 typedef struct _MATCH_REGEX_INFO {
@@ -28,13 +28,15 @@ sizeof( MATCH\_REGEX\_INFO ) を指定します。
 | --- | --- |
 | FLAG\_FIND\_CASE | 大文字と小文字を区別して検索します。 |
 
+メンバーを設定する前に、`= { 0 }` などを使用して構造体をゼロで初期化してください。このフィールドの後にある未使用のバイトは 0 である必要があります。
+
 `pszRegex`
 
-検索する正規表現文字列を指定します。
+文字列全体が一致する必要がある正規表現を指定します。
 
 `pszText`
 
-検索する対象の文字列を指定します。
+正規表現と比較する文字列を指定します。
 
 `pszReplace`
 
@@ -42,11 +44,11 @@ sizeof( MATCH\_REGEX\_INFO ) を指定します。
 
 `pszResult`
 
-置換後の文字列を受け取るバッファーへのポインターを指定します。
+一致した文字列に対して置換表現から作成された文字列を受け取るバッファーへのポインターを指定します。`pszText` の残りの部分は含まれません。一致する文字列がない場合、バッファーは変更されません。`pszReplace` が NULL の場合、または `cchResult` が 0 の場合、このフィールドは使用されません。
 
 `cchResult`
 
-バッファーのサイズを文字単位で指定します。
+バッファーのサイズを文字単位で指定します。バッファーには、終端のヌル文字を含めて、文字列全体が入る大きさが必要です。文字列は切り詰められません。
 
 ## バージョン
 

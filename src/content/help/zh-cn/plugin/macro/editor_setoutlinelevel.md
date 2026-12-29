@@ -18,11 +18,13 @@ int Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );
 
 `nLevel`
 
-指定一个大纲级别。第一级为 0，最大级别为 31。要显示级别，请使用 [`Editor_ShowOutline`](editor_showoutline) 显示大纲导航。
+指定一个大纲级别。第一级为 0，最大级别为 31。要显示级别，请在设置级别之后调用 [`Editor_ShowOutline`](editor_showoutline)。
 
 ## 返回值
 
 返回值是旧的指定逻辑行的大纲级别。如果发生错误，返回值是 -1。如果文档以基于磁盘的模式打开（EI\_IS\_LARGE\_DOC 返回 TRUE）或处于快速查看模式，也会发生错误。
+
+如果 EmEditor 的大纲栏或大纲导航已打开，EmEditor 会自行计算级别，并替换你设置的级别。
 
 ## 示例
 
@@ -31,7 +33,6 @@ int Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
 
 	int nLevel = 0;   // 上一个标题下方文本的级别
 	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
@@ -54,7 +55,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 			Editor_SetOutlineLevel( hwndView, y, nLevel );
 		}
 	}
-	Editor_Redraw( hwndView, TRUE );
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );   // displays the new levels
 }
 ```
 

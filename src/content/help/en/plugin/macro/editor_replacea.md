@@ -20,7 +20,6 @@ You can specify a combination of the following values.
 | Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches case. |
-| FLAG\_FIND\_CLOSE | Closes the dialog box after finished. |
 | FLAG\_FIND\_EMBEDDED\_NL | Matches embedded newlines in CSV documents and does not match other newlines. |
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. |
 | FLAG\_FIND\_NO\_PROMPT | Suppresses displaying a dialog box even if no string is found. |
@@ -40,4 +39,4 @@ character ('\\0') must be inserted between the two. The strings are converted to
 ## Return Values
 
 If the message succeeds, the return value is nonzero. If the message fails,
-the return value is zero. If FLAG\_REPLACE\_ALL is specified, the return value is the number of replacements, zero if the string is not found, or -1 if an error occurs.
+the return value is zero. If FLAG\_REPLACE\_ALL is specified, the return value is the number of replacements, zero if the string is not found, or -1 if an error occurs. In Fast View mode, the message always fails. Use the [EE\_FIND\_REPLACE](../message/ee_find_replace) message instead.

@@ -14,7 +14,7 @@ lParam = (LPARAM) (const SEL_INFO*) pSelInfo;
 
 `iSel`
 
-Index of the selection of which the information will be set.
+Zero-based index of the selection of which the information will be set. The selections are ordered from the top of the document.
 
 `pSelInfo`
 
@@ -25,7 +25,7 @@ Pointer to the
 
 TRUE if the specified selection information is set. The
 return value is FALSE if the selection is not multiple selection mode or an
-error occurs in the function. The return value is also FALSE in Fast View mode.
+error occurs in the function. The return value is also FALSE in Fast View mode. If the new selection overlaps another selection, they are combined, and the number of selections becomes smaller. If you move a selection past another one, the indexes change.
 
 ## Version
 

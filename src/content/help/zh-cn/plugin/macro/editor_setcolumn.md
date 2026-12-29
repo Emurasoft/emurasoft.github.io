@@ -1,6 +1,6 @@
 # Editor\_SetColumn
 
-设置一列文本。你能用该内联函数或明确地发送
+在 CSV 模式中设置一列文本。你能用该内联函数或明确地发送
 [EE\_SET\_COLUMN](../message/ee_set_column) 消息。
 
 ```cpp

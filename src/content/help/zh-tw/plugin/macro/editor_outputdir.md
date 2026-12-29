@@ -14,7 +14,7 @@ BOOL Editor_OutputDir( HWND hwnd, LPCWSTR pszCurrDir );
 
 `pszCurrDir`
 
-指定目前的目錄。該資訊是必需的如果文字含有一個只能從目前的目錄上跳躍的、可按一下的相對路徑。
+指定目前的目錄。如果文字含有只能從目前的目錄跳躍的相對路徑，則需要此資訊。
 
 ## 返回值
 

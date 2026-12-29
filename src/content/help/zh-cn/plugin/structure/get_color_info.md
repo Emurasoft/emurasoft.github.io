@@ -21,7 +21,7 @@ typedef struct _GET_COLOR_INFO {
 
 `bFind`
 
-\[in\] 指定 TRUE 如果检索查找的颜色，或 FALSE 如果检索其他部分的颜色。
+\[in\] 如果检索查找的颜色，指定 TRUE；如果检索其他部分的颜色，指定 FALSE。
 
 `nIndex`
 
@@ -29,7 +29,7 @@ typedef struct _GET_COLOR_INFO {
 
 `clrText`
 
-\[out\] 该成员包含文本颜色在从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后。该值可以是一个颜色的 RGB 值或下列的值之一。
+\[out\] 从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后，该成员包含文本颜色。该值可以是一个颜色的 RGB 值或下列的值之一。
 
 | 值 | 含义 |
 | --- | --- |
@@ -38,7 +38,7 @@ typedef struct _GET_COLOR_INFO {
 
 `clrBack`
 
-\[out\] 该成员包含背景颜色在从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后。该值可以是一个颜色的 RGB 值或下列的值之一。
+\[out\] 从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后，该成员包含背景颜色。该值可以是一个颜色的 RGB 值或下列的值之一。
 
 | 值 | 含义 |
 | --- | --- |
@@ -47,7 +47,7 @@ typedef struct _GET_COLOR_INFO {
 
 `nAttr`
 
-\[out\] 该成员包含样式在从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后。该值可以是一个颜色的 RGB 值或下列的值之一。
+\[out\] 从 [EE\_GET\_COLOR](../message/ee_get_color) 消息返回后，该成员包含样式。该值是下列值之一。
 
 | 值 | 含义 |
 | --- | --- |
@@ -55,9 +55,9 @@ typedef struct _GET_COLOR_INFO {
 | SMART\_COLOR\_FONT\_UNDERLINE | 字体带下划线。 |
 | SMART\_COLOR\_FONT\_BOLD | 字体是粗体。 |
 | SMART\_COLOR\_FONT\_ITALIC | 字体是斜体。 |
-| SMART\_COLOR\_FONT\_WIGGLY | 字体弯曲。 |
-| SMART\_COLOR\_FONT\_DOTTED | 如果是行，指定的行带虚线。 |
-| SMART\_COLOR\_FONT\_THICK\_LINE | 如果是行，指定的行为粗线。 |
+| SMART\_COLOR\_FONT\_WIGGLY | 字体带波形线。 |
+| SMART\_COLOR\_FONT\_DOTTED | 如果是线条，指定的线条为虚线。 |
+| SMART\_COLOR\_FONT\_THICK\_LINE | 如果是线条，指定的线条为粗线。 |
 
 ## 支持版本
 

@@ -2,6 +2,8 @@
 
 Displays an ANSI message on the status bar. You can use this inline function or explicitly send the [EE\_SET\_STATUSA](../message/ee_set_statusa) message.
 
+If the status bar is hidden, nothing happens.
+
 ```cpp
 void Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 ```

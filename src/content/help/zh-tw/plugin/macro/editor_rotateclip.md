@@ -1,7 +1,6 @@
 # Editor\_RotateClip
 
-在剪貼簿記錄上旋轉目前的位置。您能直接用該內嵌函式或明確地傳送 [EE\_CLIP\_HISTORY](../message/ee_clip_history)
-訊息。
+輪換剪貼簿記錄的項目。剪貼簿的內容會被新的第一個項目取代。您能直接用該內嵌函式或明確地傳送 [EE\_CLIP\_HISTORY](../message/ee_clip_history) 訊息。
 
 ```cpp
 UINT Editor_RotateClip( HWND hwnd, int iDirection );

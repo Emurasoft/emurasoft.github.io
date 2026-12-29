@@ -14,11 +14,11 @@ UINT_PTR Editor_GetLineA( HWND hwnd, GET_LINE_INFO* pGetLineInfo, LPSTR szString
 
 `pGetLineInfo`
 
-指標至 [GET\_LINE\_INFO](../structure/get_line_info) 結構。
+指標指向 [GET\_LINE\_INFO](../structure/get_line_info) 結構。
 
 `szString`
 
-指標指向會接收文字的緩衝區。文字會使用文件編碼對應的 ANSI 代碼頁進行轉換，如果編碼是 Unicode (包括 UTF-8)，則使用系統 ANSI 代碼頁。不在代碼頁中的字元會遺失。若要檢索所有字元，請使用 Unicode 版本。
+指標指向會接收文字的緩衝區。文字會使用文件編碼對應的 ANSI 字碼頁進行轉換，如果編碼是 Unicode (包括 UTF-8)，則使用系統 ANSI 字碼頁。不在字碼頁中的字元會遺失。若要檢索所有字元，請使用 Unicode 版本。
 
 ## 返回值
 

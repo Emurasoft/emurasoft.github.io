@@ -25,16 +25,18 @@ typedef struct _COLUMN_INFO {
 | SORT\_DESCEND | 降順に並べ替えます。 |
 | SORT\_DATE | 日付と時刻を並べ替えます。 |
 | SORT\_DELETE\_DUPLICATE | 行を並べ替える代わりに、重複行を削除します。 |
-| SORT\_IPV4 | IPv4 アドレスを並べ替えます。 |
-| SORT\_IPV6 | IPv6 アドレスを並べ替えます。 |
+| SORT\_IPV4 | IPv4 アドレスを並べ替えます。Version 18.9 以上で利用できます。 |
+| SORT\_IPV6 | IPv6 アドレスを並べ替えます。Version 18.9 以上で利用できます。 |
 | SORT\_LENGTH | テキストの長さで並べ替えます。 |
-| SORT\_OCCURRENCE | 出現回数で並べ替えます。 |
 | SORT\_NUM | 数字を並べ替えます。 |
+| SORT\_OCCURRENCE | 出現回数で並べ替えます。 |
 | SORT\_RANDOM | ランダムに並べ替えます。 |
-| SORT\_REVERSE | 逆順に並べ替えます。 |
-| SORT\_SIMILARITY | 現在の行との類似度で並べ替えます。Version 25.1 以上で利用できます。 |
+| SORT\_REVERSE | 逆順に並べ替えます。Version 19.0 以上で利用できます。 |
+| SORT\_SIMILARITY | 現在の行との類似度で並べ替えます。Version 25.3 以上で利用できます。 |
 | SORT\_TEXT | テキストを ABC 順で並べ替えます。 |
 | SORT\_WORDS | テキストを単語数で並べ替えます。 |
+
+並べ替えの種類 (SORT\_TEXT、SORT\_NUM、SORT\_DATE、SORT\_LENGTH、SORT\_WORDS、SORT\_OCCURRENCE、SORT\_RANDOM、SORT\_REVERSE、SORT\_SIMILARITY、SORT\_IPV4、SORT\_IPV6) は、いずれか 1 つのみ指定できます。
 
 ## バージョン
 

@@ -20,7 +20,7 @@ typedef struct _CONVERT_CSV_INFO {
 
 `iDestMode`
 
-指定要将当前文档转换为 CSV 格式的索引。0 表示固定宽度的列格式（非 CSV）。1 表示**自定义** 对话框中 **CSV 格式** 页面上的第一个定义的格式（默认情况下是“逗号分隔”）。
+指定当前文档要转换成的 CSV 格式的索引。0 表示固定宽度的列格式（非 CSV）。1 表示**自定义** 对话框中 **CSV 格式** 页面上的第一个定义的格式（默认情况下是“逗号分隔”）。
 
 `nFlags`
 
@@ -30,8 +30,8 @@ typedef struct _CONVERT_CSV_INFO {
 | --- | --- |
 | CSV\_HALF\_WIDTH | 假定所有字符为半角字符以提高速度。 |
 | CSV\_DISCARD\_UNDO | 丢弃撤消信息以提高速度。 |
-| CSV\_TRUNCATE\_UNFIT | 截断字符串如果字符串长于列宽。 |
-| CSV\_PROMPT\_INVALID | 发出警告如果检测到无效格式。 |
+| CSV\_TRUNCATE\_UNFIT | 如果字符串长于列宽，则截断字符串。支持 Version 23.0 或之后的版本。 |
+| CSV\_PROMPT\_INVALID | 如果检测到无效格式，则发出警告。支持 Version 23.0 或之后的版本。 |
 
 `nSepCount`
 

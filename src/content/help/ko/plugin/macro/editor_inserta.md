@@ -18,7 +18,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `bKeepDestReturnType`
 
-대상의 줄 바꿈 유형(CR만, LF만 또는 CR과 LF 모두)을 유지하도록 지정합니다. 이 매개 변수를 생략하면 EmEditor는 szString 매개 변수에 지정된 줄 바꿈 유형을 유지합니다.
+대상의 개행 유형(CR만, LF만 또는 CR과 LF 모두)을 유지하도록 지정합니다. 이 매개 변수를 생략하면 EmEditor는 szString 매개 변수에 지정된 개행 유형을 유지합니다.
 
 ## 반환 값
 

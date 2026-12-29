@@ -19,13 +19,13 @@ UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 `nFlags`
 
-指定下列值之一。
+指定下列值之一。如果 `iPos` 為 0，剪貼簿的內容也會被剪貼簿記錄的第一個項目取代。若要避免這種情況，請組合 CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP。
 
 | 值 | 含義 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 從剪貼簿記錄中刪除該項目。 |
 | SEL\_TYPE\_LINE | 如果該項目是文字行，則將其變更為標準文字。該項目不會被刪除。 |
-| SEL\_TYPE\_BOX | 如果該項目是文字的垂直選區，則將其變更為標準文字。該項目不會被刪除。 |
+| SEL\_TYPE\_BOX | 如果該項目是文字的垂直選取範圍，則將其變更為標準文字。該項目不會被刪除。 |
 
 ## 返回值
 

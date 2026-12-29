@@ -24,7 +24,7 @@ typedef struct _GREP_INFOW {
 
 `nCP`
 
-按文件被打开的方式指定一个代码页。
+按文件被打开的方式指定一个代码页。如果为 0，则使用每个文件的配置中指定的编码。
 
 | 值 | 含义 |
 | --- | --- |
@@ -38,7 +38,7 @@ typedef struct _GREP_INFOW {
 | CODEPAGE\_EUC | 日文 EUC |
 | CODEPAGE\_AUTO\_SJIS\_JIS | 检测日文 Shift JIS 和 JIS。 |
 | CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 检测日文 Shift JIS、JIS 和 EUC。 |
-| Others | 你能通过系统使用的所有代码页。 |
+| 其他 | 你能通过系统使用的所有代码页。 |
 | CODEPAGE\_DETECT\_UNICODE | 检测 Unicode。能与另一个值进行组合。 |
 | CODEPAGE\_DETECT\_UTF8 | 检测 UTF-8。能与另一个值进行组合。 |
 | CODEPAGE\_DETECT\_CHARSET | 检测 HTML/XML Charset。能与另一个值进行组合。 |
@@ -62,9 +62,14 @@ typedef struct _GREP_INFOW {
 | FLAG\_FIND\_REG\_EXP | 使用正则表达式。不能与 FLAG\_FIND\_ESCAPE 联用。 |
 | FLAG\_FIND\_OPEN\_DIRECT | 直接打开包含指定字符串的文档。不能与 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 联用。 |
 | FLAG\_FIND\_OPEN\_FILTER | 直接打开包含指定字符串的文档，并且把指定字符串设为筛选器。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 联用。 |
-| FLAG\_FIND\_OUTPUT | 在输出栏列表中显示在文件中查找搜索结果。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 联用。 |
+| FLAG\_FIND\_OUTPUT | 在输出栏中以列表形式显示“在文件中查找”的结果。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 联用。 |
 | FLAG\_REPLACE\_BACKUP | 保存备份。不能与 FLAG\_REPLACE\_KEEP\_OPEN 联用。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | 保持修改过的文件为打开状态。不能与 FLAG\_REPLACE\_BACKUP 联用。 |
+| FLAG\_FIND\_IGNORE\_BINARY | 忽略二进制文件。 |
+| FLAG\_FIND\_SHOW\_IGNORED | 在结果中显示被忽略的文件。 |
+| FLAG\_FIND\_FILE\_AND\_MATCHED | 搜索结果将显示文件名和匹配的字符串。支持 Version 20.4 或之后的版本。 |
+| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 搜索结果将显示文件名、行号和匹配的字符串。支持 Version 20.4 或之后的版本。 |
+| FLAG\_FIND\_TRUNCATE | 搜索结果将显示文件名、行号和匹配的行。过长的行将被截断。支持 Version 25.4 或之后的版本。 |
 
 `pszFind`
 
@@ -80,8 +85,7 @@ typedef struct _GREP_INFOW {
 
 `pszBackupPath`
 
-当在文件中替换时，指定备份文件夹，如果 `nFlags`
-包括 FLAG\_REPLACE\_BACKUP。
+当在文件中替换时，如果 `nFlags` 包括 FLAG\_REPLACE\_BACKUP，则指定备份文件夹。
 
 `pszFilesToIgnore`
 

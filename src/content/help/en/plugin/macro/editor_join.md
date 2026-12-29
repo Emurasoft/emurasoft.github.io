@@ -27,23 +27,24 @@ You can specify a combination of the following values.
 | JOIN\_FLAG\_SIMPLE\_JOIN | Merge two documents without comparing keys. If this is specified, `pszColumn1` and `pszColumn2` parameters are ignored. |
 | JOIN\_FLAG\_IGNORE\_HEADINGS\_1 | Ignore headings in the first document so that headings from the first document are retained in the merged document. |
 | JOIN\_FLAG\_IGNORE\_HEADINGS\_2 | Ignore headings in the second document. |
-| JOIN\_FLAG\_CONTAIN | Key1 contains Key2. |
-| JOIN\_FLAG\_START\_WITH | Key1 starts with Key2. |
-| JOIN\_FLAG\_END\_WITH | Key1 ends with Key2. |
-| JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | Both split strings match. |
-| JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1 matches split Key2. |
-| JOIN\_FLAG\_FUZZY | Uses fuzzy matching. This flag cannot be combined with JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH, or JOIN\_FLAG\_MATCH\_SPLIT\_ONE. This flag makes the process slower. |
-| JOIN\_FLAG\_SWAP | Swaps Key1 and Key2 if JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_END\_WITH, or JOIN\_FLAG\_MATCH\_SPLIT\_ONE is also specified. |
+| JOIN\_FLAG\_CONTAIN | Key1 contains Key2. Supported on Version 20.0 or later. |
+| JOIN\_FLAG\_START\_WITH | Key1 starts with Key2. Supported on Version 20.0 or later. |
+| JOIN\_FLAG\_END\_WITH | Key1 ends with Key2. Supported on Version 20.0 or later. |
+| JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | Both split strings match. Supported on Version 20.0 or later. |
+| JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1 matches split Key2. Supported on Version 20.0 or later. |
+| JOIN\_FLAG\_FUZZY | Uses fuzzy matching. This flag cannot be combined with JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH, or JOIN\_FLAG\_MATCH\_SPLIT\_ONE. This flag makes the process slower. Supported on Version 22.0 or later. |
+| JOIN\_FLAG\_SWAP | Swaps Key1 and Key2 if JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_END\_WITH, or JOIN\_FLAG\_MATCH\_SPLIT\_ONE is also specified. The flags that end with \_1 then apply to the second document, and the flags that end with \_2 apply to the first document. Supported on Version 20.0 or later. |
+
+JOIN\_FLAG\_SIMPLE\_JOIN, JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH, and JOIN\_FLAG\_MATCH\_SPLIT\_ONE cannot be combined with each other. If none of them is specified, the whole keys must match.
 
 `pszDocument1`
 
-Specifies the string to identify the first document. This value can be a file name, file name with the full path, or a colon (:) followed by the index of the document in the current group. For
-example, "filename.csv", "C:\\data\\filename.csv", or ":2".
+Specifies the string to identify the first document. This value can be a file name, file name with the full path, or a colon (:) followed by the one-based index of the document in the current group. For
+example, "filename.csv", "C:\\data\\filename.csv", or ":2". If this is an empty string, the active document is used.
 
 `pszColumn1`
 
-Specifies the string to identify the key column of the first document. This value can be either the first line of the column or a colon (:) followed by the index of the
-column. For
+Specifies the string to identify the key column of the first document. This value can be either the first line of the column or a colon (:) followed by the one-based index of the column. For
 example, "first\_name" or ":5".
 
 `pszDocument2`
@@ -56,7 +57,7 @@ Specifies the string to identify the key column of the second document. The form
 
 `pszSelect`
 
-Specifies the string to select which columns to include in the output document. For example, "file1.csv>column1,file2.csv>column2".
+Specifies the string to select which columns to include in the output document. For example, "file1.csv>column1,file2.csv>column2". Use '+' instead of ',' to concatenate with the previous column, and '\|' to use the first non-empty value. A column can also be specified as a colon (:) and its one-based index, or as a range, for example, ":1>:2" or "file1.csv>1-3". If this is an empty string, all columns of both documents are included. NULL is not allowed.
 
 `pszSeparator`
 

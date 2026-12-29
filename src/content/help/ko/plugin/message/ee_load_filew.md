@@ -16,10 +16,10 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 `szFileName`
 
-전체 경로 파일 이름을 지정합니다. 파일이 존재하지 않으면 EmEditor가 이 이름으로 빈 파일을 만듭니다. `plfi`가 NULL이 아니면 EmEditor가 먼저 사용자에게 묻고, 사용자가 취소하면 EE\_LOAD\_FILEW는 실패합니다. 이를 원하지 않으면 먼저 파일이 존재하는지 확인하십시오.
+전체 경로 파일 이름을 지정합니다. 파일이 존재하지 않으면 EmEditor가 이 이름으로 빈 파일을 만듭니다. `pLoadFileInfo`가 NULL이 아니면 EmEditor가 먼저 사용자에게 묻고, 사용자가 취소하면 EE\_LOAD\_FILEW는 실패합니다. 이를 원하지 않으면 먼저 파일이 존재하는지 확인하십시오.
 
 ## 반환 값
 
 파일을 성공적으로 열면 반환 값은 0이 아닌 값입니다. 파일을 열 수 없으면 반환 값은 0입니다.
 
-`plfi`가 NULL이고 파일이 이미 열려 있으면 EmEditor가 해당 문서를 활성화하지만 반환 값은 0입니다.
+`pLoadFileInfo`가 NULL이고 파일이 이미 열려 있으면 EmEditor가 해당 문서를 활성화하지만 반환 값은 0입니다.

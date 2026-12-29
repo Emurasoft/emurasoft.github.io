@@ -14,15 +14,15 @@ BOOL Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 
 `nCmdID`
 
-給鍵盤屬性上的初始選區指定命令 ID。
+指定在鍵盤屬性中最初選取的命令的 ID。
 
 `pszConfigName`
 
-指定 EmEditor 顯示鍵盤屬性的組態。
+指定 EmEditor 顯示鍵盤屬性的組態。如果此值為 NULL，則會顯示所有組態的鍵盤設定。
 
 ## 返回值
 
-如果使用者在鍵盤屬性上選擇 OK，返回值是 TRUE。如果使用者選擇 Cancel，返回值是 FALSE。
+如果使用者在鍵盤屬性中選擇 [確定]，返回值是 TRUE。如果使用者選擇 [取消]，返回值是 FALSE。
 
 ## 範例
 

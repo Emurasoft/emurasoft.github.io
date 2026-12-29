@@ -1,6 +1,6 @@
 # HISTORY\_INFO
 
-Used by [EVENT\_HISTORY event](../event/index).
+Used by [EVENT\_HISTORY event](../event/index). This event is not sent in Fast View mode.
 
 ```cpp
 typedef struct _HISTORY_INFO {
@@ -30,7 +30,7 @@ Specifies a combination of the following values. The value masked by HISTORY\_TY
 | HISTORY\_DELETE\_CHAR | The Delete key was pressed to remove a character. |
 | HISTORY\_INSERT\_STRING | A string was inserted. |
 | HISTORY\_DELETE\_STRING | A string was deleted. |
-| HISTORY\_MODIFIED | The document was modified. |
+| HISTORY\_MODIFIED | The document had already been modified before this change. This flag is not set for typed characters. |
 | HISTORY\_COMBINED | This history event should be combined with earlier event(s). |
 | HISTORY\_CR\_ONLY | The removed character was CR only. |
 | HISTORY\_LF\_ONLY | The removed character was LF only. |
@@ -42,11 +42,11 @@ EmEditor also sends other values for changes that it uses internally. Ignore the
 
 `ptTop`
 
-This member contains the previous cursor position. If the nFlags member contains HISTORY\_INSERT\_STRING, this member is the starting position of the selection.
+The position of the change in logical coordinates, beginning at 0. If the type is HISTORY\_INSERT\_CHAR, this is the position after the inserted character. If the type is HISTORY\_BACK\_SPACE or HISTORY\_DELETE\_CHAR, this is the position where the removed character was. If the type is HISTORY\_INSERT\_STRING, this is the position where the inserted string begins. If the type is HISTORY\_DELETE\_STRING, this is the position where the removed string began.
 
 `ptBottom`
 
-If the nFlags member contains HISTORY\_INSERT\_STRING, this member is the ending position of the selection. Otherwise, this member is ignored.
+If the type is HISTORY\_INSERT\_STRING, this is the position where the inserted string ends. Otherwise, do not use this member.
 
 `nChar`
 
@@ -55,6 +55,8 @@ If the type is HISTORY\_INSERT\_CHAR, this member contains the character inserte
 `pszString`
 
 If the type is HISTORY\_DELETE\_STRING, this member contains the string removed. If the type is HISTORY\_INSERT\_STRING, this member can contain the string inserted, but it is empty for some operations. Use `ptTop` and `ptBottom` to retrieve the inserted text.
+
+The structure is not a copy. If you change `ptTop` (`ptBottom` if the type is HISTORY\_INSERT\_STRING) in the event, EmEditor can move the cursor to this position. Do not change the structure if you do not want this.
 
 ## Version
 

@@ -24,7 +24,7 @@ typedef struct _OUTLINE_ARRAY_INFO {
 
 `nStartLine`
 
-아웃라인 수준 설정을 시작할 0부터 시작하는 논리 줄을 지정합니다.
+윤곽 수준 설정을 시작할 0부터 시작하는 논리 줄을 지정합니다.
 
 `nCount`
 
@@ -32,7 +32,7 @@ typedef struct _OUTLINE_ARRAY_INFO {
 
 `pLevelData`
 
-개요 수준을 지정하는 BYTE 배열을 지정합니다. 첫 번째 수준은 0이고 최대 수준은 31입니다.
+윤곽 수준을 지정하는 BYTE 배열을 지정합니다. 첫 번째 수준은 0이고 최대 수준은 31입니다.
 
 ## 버전
 

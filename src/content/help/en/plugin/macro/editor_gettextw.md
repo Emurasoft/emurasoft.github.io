@@ -1,6 +1,6 @@
 # Editor\_GetTextW
 
-Retrieves the document text. If the document contains more than `0x7fffffff` UTF-16 code units, the text is truncated to that length. You can use this inline function or explicitly send the [EE\_GET\_TEXTW](../message/ee_get_textw) message.
+Retrieves the document text. If the document contains more than `0x7fffffff` UTF-16 code units, the text is truncated to that length. In Fast View mode, such a document is not retrieved, and the return value is 0. You can use this inline function or explicitly send the [EE\_GET\_TEXTW](../message/ee_get_textw) message.
 
 ```cpp
 UINT_PTR Editor_GetTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
@@ -22,7 +22,7 @@ A pointer to the buffer that receives the document text.
 
 ## Return Values
 
-If `nBufferSize` is 0, returns the required buffer size, in `WCHAR` elements, including the terminating null character. If the document contains more than `0x7fffffff` UTF-16 code units, the return value is `0x80000000`.
+If `nBufferSize` is 0, returns the required buffer size, in `WCHAR` elements, including the terminating null character. If the document contains more than `0x7fffffff` UTF-16 code units, the return value is `0x80000000` (0 in Fast View mode).
 
 If `nBufferSize` is not 0, returns the number of `WCHAR` elements copied to the buffer. This number includes the terminating null character, but not in Fast View. The copied text always ends with a null character, so use `wcslen()` to get its length.
 
@@ -48,3 +48,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 ```
 
 The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
+## Version
+
+Supported on EmEditor Professional Version 26.2.7 or later.

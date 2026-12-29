@@ -25,19 +25,19 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 | FLAG\_FIND\_COUNT | 文字列の一致する数を数えます。 |
 | FLAG\_FIND\_EMBEDDED\_NL | CSV文書に埋め込まれた改行コードを検索し、その他の改行コードは検索しません。 |
 | FLAG\_FIND\_ESCAPE | エスケープ シーケンスを使用します。 |
-| FLAG\_FIND\_EXTRACT | 見つかった行を抽出して新規文書を作成します。 |
+| FLAG\_FIND\_EXTRACT | 見つかった行を抽出して新規文書を作成します。Version 14.6 以上で利用できます。 |
 | FLAG\_FIND\_NEXT | カーソル位置より下方向に検索します。これが指定されていない場合、上方向に検索します。 |
 | FLAG\_FIND\_NO\_PROMPT | 検索する文字列が見つからなくてもプロンプト ダイアログ ボックスを表示しません。 |
-| FLAG\_FIND\_ONLY\_WORD | 単語のみ選択します。 |
+| FLAG\_FIND\_ONLY\_WORD | 単語のみを検索します。 |
 | FLAG\_FIND\_OPEN\_DOC | 同じフレーム ウィンドウ内に開いているすべての文書から検索します。 |
 | FLAG\_FIND\_REG\_EXP | 正規表現を使って検索します。 |
 | FLAG\_FIND\_SAVE\_HISTORY | 次の検索用に、検索文字列を保存します。 |
 | FLAG\_FIND\_SELECT\_ALL | 一致する文字列をすべて選択します。 |
-| FLAG\_FIND\_SEL\_ONLY | 選択範囲のみ検索します。 |
+| FLAG\_FIND\_SEL\_ONLY | 選択範囲のみ検索します。Version 14.6 以上で利用できます。 |
 
 `szFind`
 
-検索する文字列 を指定します。
+検索する文字列を指定します。文字列は、文書のエンコードに対応する ANSI コード ページで Unicode に変換されます。エンコードが Unicode (UTF-8 を含む) の場合は、システムの ANSI コード ページが使用されます。
 
 ## 戻り値
 

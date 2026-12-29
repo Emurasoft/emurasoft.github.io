@@ -21,7 +21,7 @@ typedef struct _ATTR_INFO {
 
 `ptLogical`
 
-\[In\] 指定逻辑坐标中信息能被检索的位置。
+\[In\] 用逻辑坐标指定要检索信息的位置。
 
 `nFlags`
 
@@ -29,7 +29,7 @@ typedef struct _ATTR_INFO {
 
 | 值 | 含义 |
 | --- | --- |
-| AI\_NEED\_CONFIG\_SCOPE | 需要配置名称（范围）在活动文档上的指定位置处。 |
+| AI\_NEED\_CONFIG\_SCOPE | 需要活动文档上指定位置处的配置（范围）名称。 |
 | AI\_NEED\_CONFIG\_DOC | 需要为活动文档所选的配置名称。 |
 | AI\_NEED\_ATTR\_SUB | 需要指定位置处的属性 (nAttr)。 |
 | AI\_NEED\_ALL | 需要以上全部信息。 |
@@ -48,11 +48,11 @@ typedef struct _ATTR_INFO {
 
 `szConfigScope`
 
-\[Out\] 该成员包含配置名称（范围）在活动文档上指定位置处，如果 nFlags 包含 AI\_NEED\_CONFIG\_SCOPE。
+\[In, Out\] 如果 nFlags 包含 AI\_NEED\_CONFIG\_SCOPE，该成员包含活动文档上指定位置处的配置（范围）名称。每次调用之前，请将该成员设置为空字符串。否则，可能会保留旧的文本。
 
 `szConfigDoc`
 
-\[Out\] 该成员包含为活动文档所选的配置名称如果 nFlags 包含 AI\_NEED\_CONFIG\_DOC。
+\[Out\] 如果 nFlags 包含 AI\_NEED\_CONFIG\_DOC，该成员包含为活动文档所选的配置名称。
 
 ## 版本
 

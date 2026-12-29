@@ -3,6 +3,8 @@
 在游標處插入指定檔案內容。檔案名用一個 Unicode 字串指定。您能明確地傳送該訊息或用
 [Editor\_InsertFileW](../macro/editor_insertfilew) 內嵌函式。
 
+如果選取了文字，檔案的內容會取代選取範圍。
+
 ```cpp
 EE_INSERT_FILEW
 wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
@@ -21,4 +23,4 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 ## 返回值
 
-如果命令成功，返回值就不是零。如果命令不成功，返回值是零。
+如果檔案不存在，返回值是零。否則，即使 EmEditor 無法讀取檔案，返回值通常也不是零。

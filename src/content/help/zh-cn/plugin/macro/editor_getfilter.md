@@ -31,7 +31,7 @@ int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, 
 
 `pnFlags`
 
-指定指针指向 64-bit 的整数来检索标志。检索的标志会是下列值的组合。
+指定指针指向 64-bit 的整数来检索标志。检索的标志会是下列值的组合。也可能设置了其他位。要检查某个值，请使用 & 运算符。
 
 | 值 | 含义 |
 | --- | --- |
@@ -40,10 +40,10 @@ int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, 
 | FLAG\_FIND\_CR\_LF | 匹配换行符为“CR + LF”的行。此标志必须与 FLAG\_FIND\_MATCH\_NL 结合使用。 |
 | FLAG\_FIND\_CR\_ONLY | 匹配换行符为“仅 CR”的行。此标志必须与 FLAG\_FIND\_MATCH\_NL 结合使用。 |
 | FLAG\_FIND\_ESCAPE | 使用转义序列。 |
-| FLAG\_FIND\_FUZZY | 使用模糊匹配。 |
-| FLAG\_FIND\_LOGICAL\_OR | 指定一个逻辑或运算 (logical OR) 到之前的层级上在多层级筛选的情况下。 |
+| FLAG\_FIND\_FUZZY | 使用模糊匹配。支持 Version 22.0 或之后的版本。 |
+| FLAG\_FIND\_LOGICAL\_OR | 在多级筛选的情况下，指定与上一级别进行逻辑或运算 (logical OR)。 |
 | FLAG\_FIND\_LF\_ONLY | 匹配换行符为“仅 LF”的行。此标志必须与 FLAG\_FIND\_MATCH\_NL 结合使用。 |
-| FLAG\_FIND\_LINK\_FILE | 指定 `pszFilter` 是链接文件的文件路径，该链接文件包含多个由换行符分隔的搜索字符串。如果一行中包含制表符，则搜索字符串是第一个不包含制表符的字符串。 `pszFilter` 可能是 EmEditor 安装路径的相对路径。它可能包含环境变量，例如 %USERPROFILE%。 |
+| FLAG\_FIND\_LINK\_FILE | 指定 `pszFilter` 是链接文件的文件路径，该链接文件包含多个由换行符分隔的搜索字符串。如果一行中包含制表符，则搜索字符串是第一个不包含制表符的字符串。 `pszFilter` 可以是相对于 EmEditor 安装路径的相对路径。它可以包含环境变量，例如 %USERPROFILE%。支持 Version 21.6 或之后的版本。 |
 | FLAG\_FIND\_MATCH\_NL | 匹配指定的换行符。此标志应与 FLAG\_FIND\_CR\_ONLY，FLAG\_FIND\_CR\_LF，FLAG\_FIND\_LF\_ONLY，和/或 FLAG\_FIND\_NL\_OTHERS 结合使用。 |
 | FLAG\_FIND\_NEGATIVE | 排除与指定字符串匹配的行。 |
 | FLAG\_FIND\_NL\_OTHERS | 匹配没有换行符的行。这些行包括文件的最后一行以及非常长的行，例如继续到下一行而没有换行符的行。此标志必须与 FLAG\_FIND\_MATCH\_NL 结合使用。 |
@@ -52,20 +52,20 @@ int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, 
 | FLAG\_FIND\_REG\_EXP | 使用一个正则表达式。 |
 | FLAG\_FIND\_UNBOOKMARKED\_ONLY | 仅匹配不是书签行的行。此标志不能与 FLAG\_FIND\_BOOKMARKED\_ONLY 合用。 |
 | FLAG\_FIND\_WHOLE\_STRING | 匹配整个字符串。 |
-| FLAG\_FILTER\_BEGIN | 指定一个开始筛选。此标志不能与 FLAG\_FILTER\_END 合用。 |
-| FLAG\_FILTER\_END | 指定一个结束筛选。此标志不能与 FLAG\_FILTER\_BEGIN 合用。 |
+| FLAG\_FILTER\_BEGIN | 指定一个开始筛选。此标志不能与 FLAG\_FILTER\_END 合用。支持 Version 20.1 或之后的版本。 |
+| FLAG\_FILTER\_END | 指定一个结束筛选。此标志不能与 FLAG\_FILTER\_BEGIN 合用。支持 Version 20.1 或之后的版本。 |
 
 `pxBegin`
 
-指定指针指向整数来检索要搜索的文本的起始列的索引（用逻辑字符数）；这个值可以是 -1，如果文本的最后一部分被作为 `xEnd`。
+指定指针指向整数来检索要在每行中搜索的文本的第一个字符的索引（从零开始，用逻辑字符数）。如果搜索的是行尾的若干个字符，这个值是 -1，字符数用 `pxEnd` 检索。
 
 `pxEnd`
 
-指定指针指向整数来检索要搜索的文本的末尾列的索引（用逻辑字符数）；这个值可以是 -1，如果要搜索剩余的文本。
+指定指针指向整数来检索要在每行中搜索的文本之后的那个字符的索引（从零开始，用逻辑字符数）。如果搜索该行所有剩余的文本，这个值是 -1。
 
 ## 返回值
 
-如果 iFilter 是 0 或更大的数字并且消息成功，返回值为 TRUE。如果 iFilter 是 -1，返回值是筛选器的数目。如果尚未创建筛选工具栏，返回值是 0。
+如果 iFilter 是 0 或更大的数字并且消息成功，返回值为 TRUE。如果 iFilter 是 -1，返回值是筛选器的数目。这个数目包括未应用的筛选器，例如中止筛选后其字符串仍保留在筛选工具栏中的筛选器。如果尚未创建筛选工具栏，返回值是 0。
 
 ## 示例
 

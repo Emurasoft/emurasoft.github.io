@@ -1,6 +1,6 @@
 # Editor\_LineIndex
 
-检索在 EmEditor 中一个指定行的第一个字符的字符索引。一个字符索引是以零为初始值的编辑控件起始处的字符的索引。你能直接用该内联函数或明确地发送 [EE\_LINE\_INDEX](../message/ee_line_index)
+检索在 EmEditor 中一个指定行的第一个字符的字符索引。字符索引是从编辑控件的开头算起的字符的索引（从零开始）。你能直接用该内联函数或明确地发送 [EE\_LINE\_INDEX](../message/ee_line_index)
 消息。
 
 ```cpp
@@ -15,7 +15,7 @@ UINT_PTR Editor_LineIndex( HWND hwnd, BOOL bLogical, UINT_PTR yLine );
 
 `bLogical`
 
-指定 TRUE，如果行号是按逻辑坐标标示。指定 FALSE，如果行号是按显示坐标标示。
+如果行号使用逻辑坐标，请指定 TRUE。如果行号使用显示坐标，请指定 FALSE。
 
 `yLine`
 

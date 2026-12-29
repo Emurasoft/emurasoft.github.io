@@ -29,7 +29,7 @@ typedef struct _SPLIT_COLUMN_INFO {
 | --- | --- |
 | COLUMN\_SPLIT\_TO\_COLUMNS | 指定した列を、区切り文字で分割して右の列に置きます。 |
 | COLUMN\_SPLIT\_TO\_LINES | 指定した列を、区切り文字で分割して下の行に置きます。 |
-| COLUMN\_SPLIT\_TO\_NONE | 指定した列を、区切り文字で分割しませんが、並べ替えまたは分割後の重複文字列を削除します。 |
+| COLUMN\_SPLIT\_TO\_NONE | 指定した列を分割せずに、区切り文字で区切られた文字列を並べ替えるか、または重複する文字列を削除します。`nFlags` に SORT\_ENABLED または SORT\_DELETE\_DUPLICATE を指定する必要があります。指定しない場合、何も変更されません。Version 20.2 以上で利用できます。 |
 
 `nFlags`
 
@@ -62,11 +62,11 @@ typedef struct _SPLIT_COLUMN_INFO {
 | SORT\_STRINGSORT | 句読点が記号と同様に扱われます。 |
 | SORT\_TEXT | テキストを並べ替えます。 |
 | SORT\_WORDS | 単語数で並べ替えます。 |
-| SPLIT\_DONT\_DISCARD\_EXTRA | nLimit が 0 でない時、余分な文字列を破棄しません。 |
+| SPLIT\_DONT\_DISCARD\_EXTRA | nLimit が 0 でない時、余分な文字列を破棄しません。Version 22.1 以上で利用できます。 |
 
 `anColumns`
 
-0 で始まる列のインデックスを昇順に含む整数の配列を指定します。
+0 を基底とする列のインデックスを昇順に含む整数の配列を指定します。
 
 `nNumOfColumns`
 
@@ -78,7 +78,7 @@ anColumns で指定した列の数を指定します。
 
 `pszSeparator`
 
-列を分割する際に使用する区切り文字列を指定します。
+列を分割する際に使用する区切り文字列を指定します。この文字列を空にすることはできません。
 
 `pszLocale`
 

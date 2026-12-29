@@ -19,7 +19,7 @@ BOOL Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
 
 `bVisible`
 
-指定 TRUE 如果要顯示工具列，或 FALSE，如果要隱藏工具列。
+如果要顯示工具列，指定 TRUE；如果要隱藏工具列，指定 FALSE。
 
 ## 返回值
 

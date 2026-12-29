@@ -14,7 +14,7 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 `dwKey`
 
-用下列值之一来指定一个键值。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 参数来指定键值。
+用下列值之一来指定一个键。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 参数来指定键。
 
 | 值 | 含义 |
 | --- | --- |
@@ -28,11 +28,11 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 `pszConfig`
 
-用一个额外的字符串来指定键值当 EEREG\_CONFIG，EEREG\_EMEDITORPLUGIN，或 EEREG\_EMEDITORUSERS 被选取时。
+选择 EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 或 EEREG\_EMEDITORUSERS 时，用一个额外的字符串来指定键。
 
 `pszValue`
 
-指定要被设置的值的名称。如果该参数是 NULL 并且 dwType 参数是 REG\_SZ，dwKey 和 pszConfig 参数所指向的整个键值包括这个键值内的所有条目都会被删除。
+指定要被设置的值的名称。如果该参数是 NULL 并且 dwType 参数是 REG\_SZ，dwKey 和 pszConfig 参数所指向的整个键，包括这个键内的所有条目，都会被删除。
 
 `dwType`
 
@@ -54,7 +54,7 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 `dwFlags`
 
-这个参数可以是 EE\_REG\_VARIABLE\_SIZE 如果二进制数据是一个可变的大小。否则的话，它必须是零。
+如果二进制数据的大小可变，这个参数可以是 EE\_REG\_VARIABLE\_SIZE。否则的话，它必须是零。
 
 ## 返回值
 

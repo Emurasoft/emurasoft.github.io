@@ -36,7 +36,7 @@ typedef struct _COLUMN_STRUCT {
 
 `pBuf`
 
-Editor\_SetColumn インライン関数 (EE\_SET\_COLUMN メッセージ) で使用する場合、設定または挿入する文字列を指定します。文字列は、 `pszDelimiter` で指定される区切り文字列で区切ることができます。Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使用する場合、NULL を指定する必要があります。テキストは `hGlobalData` で返されます。
+Editor\_SetColumn インライン関数 (EE\_SET\_COLUMN メッセージ) で使用する場合、設定または挿入する文字列を指定します。文字列は、 `pszDelimiter` で指定される区切り文字列で区切ることができます。NULL は指定できません。セルを空にする場合、または空の列を挿入する場合は、空の文字列を指定してください。Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使用する場合、NULL を指定する必要があります。テキストは `hGlobalData` で返されます。
 
 `cchBuf`
 
@@ -61,7 +61,7 @@ Editor\_SetColumn インライン関数 (EE\_SET\_COLUMN メッセージ) で使
 | 値 | 説明 |
 | --- | --- |
 | SET\_COLUMN\_INSERT | 既存の列を設定する代わりに、 `iColumn` の位置に新しい列を挿入します。 `iColumn` が既存の列でない場合、新しい列は最後に追加されます。 |
-| SET\_COLUMN\_IGNORE\_INCONSISTENT | `pBuf` に `pszDelimiter` で区切られた文字列が行数より多く含まれている場合、余分な文字列を無視します。このフラグを指定しない場合、メッセージは E\_INCONSISTENT\_NUM\_OF\_CELLS で失敗します。 |
+| SET\_COLUMN\_IGNORE\_INCONSISTENT | `pBuf` に `pszDelimiter` で区切られた文字列が行数より多く含まれている場合、余分な文字列を無視します。このフラグを指定しない場合、メッセージは E\_INCONSISTENT\_NUM\_OF\_CELLS で失敗します。Version 23.0 以上で利用できます。 |
 
 Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使用する場合、次のいずれかの値を指定します。
 

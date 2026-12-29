@@ -6,6 +6,8 @@ document is modified, displays the prompt message box whether to save the
 changes to the current file. You can send this message explicitly or use the
 [Editor\_FindInFilesA](../macro/editor_findinfilesa) inline function.
 
+The current document is closed even if FLAG\_FIND\_OUTPUT, FLAG\_FIND\_OPEN\_DIRECT, or FLAG\_FIND\_OPEN\_FILTER is specified. To keep it, use the [Editor\_FindInFiles inline function](../macro/editor_findinfiles) instead.
+
 ```cpp
 EE_FIND_IN_FILESA
 wParam = 0;

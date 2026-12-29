@@ -12,7 +12,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `nLogical`
 
-次の値の組み合わせを指定します。
+POS\_VIEW、POS\_LOGICAL\_\*、POS\_CELL\_\* の値のいずれかを指定します。POS\_SCROLL\_\* の値と組み合わせることができます。
 
 | 定数 | 説明 |
 | --- | --- |
@@ -26,6 +26,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_SCROLL\_TOP | カーソル位置がウィンドウの最上部になるようにします。 |
 | POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER または POS\_SCROLL\_TOP とともに使用します。新しいカーソル位置が既に表示されている場合でもスクロールします。Version 26.5.3 以前では、高速ビュー モードを除き、POS\_SCROLL\_CENTER とこのフラグを指定すると、カーソル位置がウィンドウの一番上に移動します。 |
 
+位置はすべて 0 から始まります。POS\_CELL\_LOGICAL と POS\_CELL\_VIEW の場合、`x` は CSV の列、`y` は行です。
+
 `bExtend`
 
 選択範囲を伸縮するかどうかを指定します。bExtend が TRUE
@@ -37,7 +39,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 戻り値
 
-成功すると `S_OK` を返します。指定したセルの位置が正しくない場合は `E_INVALIDARG` を返します。指定した行が存在しない場合、カーソルは移動しませんが、`S_OK` を返します。
+成功すると `S_OK` を返します。POS\_CELL\_LOGICAL または POS\_CELL\_VIEW が指定されていて、文書が CSV モードでない場合は `E_INVALIDARG` を返します。指定した行が存在しない場合、カーソルは移動しませんが、`S_OK` を返します。
 
 ## バージョン
 

@@ -23,6 +23,8 @@ Specifies one of the following values.
 | POS\_CELL\_LOGICAL | CSV Cell Unit (Logical) |
 | POS\_CELL\_VIEW | CSV Cell Unit (Display) |
 
+All positions begin at 0. With POS\_CELL\_LOGICAL and POS\_CELL\_VIEW, `x` is the column of the CSV, and `y` is the line.
+
 With POS\_VIEW, POS\_LOGICAL\_A, or POS\_LOGICAL\_W, you can also combine one of the following flags.
 
 | Value | Meaning |

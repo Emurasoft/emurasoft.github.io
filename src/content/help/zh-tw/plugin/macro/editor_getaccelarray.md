@@ -14,15 +14,15 @@ UINT Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
 
 `nBufSize`
 
-在會檢索快速鍵數列的 ACCEL 中，指定緩衝區的大小。
+指定接收快速鍵陣列的緩衝區的大小，以 ACCEL 結構的數目表示。如果此值小於必需的大小，則不會複製任何內容。如果此值為 0，`pAccel` 可以是 NULL。
 
 `pAccel`
 
-指定指標至檢索 ACCEL 結構數列的緩衝區。
+指定指標指向接收 ACCEL 結構陣列的緩衝區。
 
 ## 返回值
 
-返回值是在用來接收快速鍵數列的 ACCEL 中的緩衝區大小。
+返回值是接收快速鍵陣列所需的緩衝區大小，以 ACCEL 結構的數目表示。
 
 ## 範例
 

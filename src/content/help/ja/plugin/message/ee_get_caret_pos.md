@@ -22,6 +22,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_CELL\_LOGICAL | CSV セル単位 (論理座標) |
 | POS\_CELL\_VIEW | CSV セル単位 (表示座標) |
 
+位置はすべて 0 から始まります。POS\_CELL\_LOGICAL と POS\_CELL\_VIEW の場合、`x` は CSV の列、`y` は行です。
+
 POS\_VIEW、POS\_LOGICAL\_A、または POS\_LOGICAL\_W には、次のフラグのいずれかを組み合わせることもできます。
 
 | 定数 | 説明 |

@@ -21,7 +21,7 @@ The identifier of the command on which the status is queried. See
 `pbChecked`
 
 Pointer to a variable that receives a status check (TRUE indicates the
-command is checked, FALSE indicates the command is not checked).
+command is checked, FALSE indicates the command is not checked). This parameter cannot be NULL. If it is NULL, the return value is zero.
 
 ## Return Values
 

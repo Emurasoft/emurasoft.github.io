@@ -3,6 +3,8 @@
 在光标处插入指定文件内容。文件名用一个 Unicode 字符串指定。你能明确地发送该消息或用
 [Editor\_InsertFileW](../macro/editor_insertfilew) 内联函数。
 
+如果选择了文本，文件的内容会替换选区。
+
 ```cpp
 EE_INSERT_FILEW
 wParam = (WPARAM) (LOAD_FILE_INFO_EX*) pLoadFileInfo;
@@ -21,4 +23,4 @@ lParam = (LPARAM) (LPCWSTR) szFileName;
 
 ## 返回值
 
-如果命令成功，返回值就不是零。如果命令不成功，返回值是零。
+如果文件不存在，返回值是零。否则，即使 EmEditor 无法读取该文件，返回值通常也不是零。

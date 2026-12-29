@@ -1,10 +1,10 @@
-# 사용자 지정 바 (튜토리얼)
+# 사용자 지정 모음 (튜토리얼)
 
-사용자 지정 바는 [윤곽 모음](../../cmd/view/outline_bar)처럼 EmEditor 창 안에 있는 플러그 인의 창입니다. 사용자는 사용자 지정 바를 다른 쪽으로 옮기거나 닫을 수 있습니다. 다음 예시는 `# `로 시작하는 줄을 목록에 표시합니다. 사용자가 목록의 줄을 클릭하면 커서가 그 줄로 이동합니다. {{win}}
+사용자 지정 모음은 [윤곽 모음](../../cmd/view/outline_bar)처럼 EmEditor 창 안에 있는 플러그 인의 창입니다. 사용자는 사용자 지정 모음을 다른 쪽으로 옮기거나 닫을 수 있습니다. 다음 예시는 `# `로 시작하는 줄을 목록에 표시합니다. 사용자가 목록의 줄을 클릭하면 커서가 그 줄로 이동합니다. {{win}}
 
 ## 클래스
 
-`MyPlugin.h`에서 `_USE_CUSTOM_BAR`를 TRUE로 변경합니다. 그러면 EmEditor가 플러그 인을 다른 바와 함께 목록에 표시합니다. 클래스에 다음 줄을 추가합니다.
+`MyPlugin.h`에서 `_USE_CUSTOM_BAR`를 TRUE로 변경합니다. 그러면 EmEditor가 플러그 인을 다른 모음과 함께 목록에 표시합니다. 클래스에 다음 줄을 추가합니다.
 
 ```cpp
 HWND m_hwndBar = NULL;
@@ -150,14 +150,14 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 
 ## 작동 방식
 
-1. `OpenBar`는 목록이 있는 창을 만들고 [`Editor_CustomBarOpen`](../macro/editor_custombaropen)으로 EmEditor에 전달합니다. EmEditor는 이 창을 바 안에 넣고 크기를 조정합니다.
+1. `OpenBar`는 목록이 있는 창을 만들고 [`Editor_CustomBarOpen`](../macro/editor_custombaropen)으로 EmEditor에 전달합니다. EmEditor는 이 창을 모음 안에 넣고 크기를 조정합니다.
 2. 텍스트가 변경되면 `OnEvents`는 `m_bUpdate`만 설정합니다. 목록은 `EVENT_IDLE`이 발생할 때 다시 만들므로 입력이 느려지지 않습니다.
-3. 바가 닫히면 EmEditor는 플러그 인의 창을 소멸시키고 `EVENT_CUSTOM_BAR_CLOSED`를 보냅니다. 이 이벤트는 다른 플러그 인의 바에 대해서도 보내지므로 ID를 비교하십시오.
-4. 바의 위치는 저장됩니다. 창을 닫을 때 바가 열려 있었으면 다음에도 바가 열립니다.
+3. 모음이 닫히면 EmEditor는 플러그 인의 창을 소멸시키고 `EVENT_CUSTOM_BAR_CLOSED`를 보냅니다. 이 이벤트는 다른 플러그 인의 모음에 대해서도 보내지므로 ID를 비교하십시오.
+4. 모음의 위치는 저장됩니다. 창을 닫을 때 모음이 열려 있었으면 다음에도 모음이 열립니다.
 
 ## 키보드
 
-EmEditor는 많은 키를 플러그 인의 창보다 먼저 바로 가기 키로 처리합니다. 바에서 키를 먼저 처리하려면 `PreTranslateMessage` 함수를 추가하십시오.
+EmEditor는 많은 키를 플러그 인의 창보다 먼저 바로 가기 키로 처리합니다. 모음에서 키를 먼저 처리하려면 `PreTranslateMessage` 함수를 추가하십시오.
 
 ```cpp
 BOOL CMyFrame::PreTranslateMessage( HWND hwndView, MSG* pMsg )
@@ -173,7 +173,7 @@ BOOL CMyFrame::PreTranslateMessage( HWND hwndView, MSG* pMsg )
 }
 ```
 
-클래스에서 비어 있는 `PreTranslateMessage`를 제거하고 이 함수를 선언하십시오. 이 함수는 모든 키에 대해 호출되므로 바에서 사용하는 키에만 TRUE를 반환하십시오.
+클래스에서 비어 있는 `PreTranslateMessage`를 제거하고 이 함수를 선언하십시오. 이 함수는 모든 키에 대해 호출되므로 모음에서 사용하는 키에만 TRUE를 반환하십시오.
 
 ## 참조
 
@@ -182,4 +182,4 @@ BOOL CMyFrame::PreTranslateMessage( HWND hwndView, MSG* pMsg )
 - [사용자 지정 도구 모음 (튜토리얼)](toolbar)
 - [이벤트 처리 (튜토리얼)](events)
 - [어두운 모드와 고해상도 (튜토리얼)](dark_mode)
-- [사용자 지정 바에 웹 페이지 표시 (튜토리얼)](web_bar)
+- [사용자 지정 모음에 웹 페이지 표시 (튜토리얼)](web_bar)

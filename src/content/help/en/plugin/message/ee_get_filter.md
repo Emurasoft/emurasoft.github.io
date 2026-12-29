@@ -22,7 +22,7 @@ Specifies the index of the filter whose string and settings you want to retrieve
 ## Return Value
 
 The return value
-is TRUE if the iFilter is 0 or larger and the message was successful. The return value is the number of filters if the iFilter is -1. The return value is 0 if the `cbSize` member is invalid or the Filter toolbar has not been created.
+is TRUE if the iFilter is 0 or larger and the message was successful. The return value is the number of filters if the iFilter is -1. This number includes filters that are not applied, such as a filter whose string remains in the Filter toolbar after the filter was aborted. The return value is 0 if the `cbSize` member is invalid or the Filter toolbar has not been created.
 
 ## Version
 

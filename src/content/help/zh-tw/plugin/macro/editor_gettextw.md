@@ -1,6 +1,6 @@
 # Editor\_GetTextW
 
-檢索文件文字。如果文件包含超過 `0x7fffffff` 個 UTF-16 程式碼單元，文字會被截斷至該長度。您可以使用此內嵌函式，或是明確傳送 [EE\_GET\_TEXTW](../message/ee_get_textw) 訊息。
+檢索文件文字。如果文件包含超過 `0x7fffffff` 個 UTF-16 程式碼單元，文字會被截斷至該長度。在快速檢視模式中，不會檢索這樣的文件，傳回值為 0。您可以使用此內嵌函式，或是明確傳送 [EE\_GET\_TEXTW](../message/ee_get_textw) 訊息。
 
 ```cpp
 UINT_PTR Editor_GetTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
@@ -22,7 +22,7 @@ UINT_PTR Editor_GetTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 
 ## 返回值
 
-如果 `nBufferSize` 為 0，傳回所需的緩衝區大小，以 `WCHAR` 元素數表示，包含終止的空字元。如果文件包含超過 `0x7fffffff` 個 UTF-16 碼元，傳回值為 `0x80000000`。
+如果 `nBufferSize` 為 0，傳回所需的緩衝區大小，以 `WCHAR` 元素數表示，包含終止的空字元。如果文件包含超過 `0x7fffffff` 個 UTF-16 程式碼單元，傳回值為 `0x80000000` (在快速檢視模式中為 0)。
 
 如果 `nBufferSize` 不為 0，傳回複製到緩衝區的 `WCHAR` 元素數。此數字包含終止的空字元，但在快速檢視中不包含。複製的文字一律以空字元結尾，因此請使用 `wcslen()` 取得其長度。
 
@@ -48,3 +48,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 ```
 
 此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
+## 支援版本
+
+支援 EmEditor Professional v26.2.7 或之後的版本。

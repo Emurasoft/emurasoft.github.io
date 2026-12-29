@@ -1,6 +1,6 @@
 # 外掛程式參考
 
-您能用 C++ 程式語言來開發延伸 EmEditor 功能的外掛程式。 {{win}}
+您能用 C++ 程式語言來開發延伸 EmEditor 功能的外掛程式。使用外掛程式需要 EmEditor Professional，EmEditor Free 不會載入外掛程式。 {{win}}
 
 如果您是第一次撰寫外掛程式，請從[外掛程式教學](tutorial/index)開始。[外掛程式還是巨集？](plugin_or_macro)可協助您決定需要哪一種。
 

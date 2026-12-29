@@ -32,12 +32,12 @@ typedef struct _TIP_INFO {
 
 `nFlags`
 
-指定一個下列值的組合。
+指定下列值之一。
 
 | 值 | 含義 |
 | --- | --- |
-| SHOW\_TIP\_ACTIVE\_STRING | 在游標懸停的使用中的字串處顯示工具提示。 |
-| SHOW\_TIP\_CURRENT\_CARET | 在插入符號位置顯示工具提示。 |
+| SHOW\_TIP\_ACTIVE\_STRING | 在滑鼠指標停留處的使用中的字串上顯示工具提示。 |
+| SHOW\_TIP\_CURRENT\_CARET | 在文字游標位置顯示工具提示。 |
 | SHOW\_TIP\_CURRENT\_MOUSE | 在滑鼠指標位置顯示工具提示。 |
 | SHOW\_TIP\_HIDE | 如果已經顯示，隱藏工具提示。 |
 

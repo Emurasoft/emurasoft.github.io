@@ -16,7 +16,7 @@ lParam = 0;
 
 ## 반환 값
 
-반환 값은 지정한 문자열과 일치하는 줄의 수입니다. 지정한 문자열이 빈 문자열이고 FLAG\_FIND\_BOOKMARKED\_ONLY, FLAG\_FIND\_UNBOOKMARKED\_ONLY, FLAG\_FIND\_MATCH\_NL, FLAG\_FIND\_WHOLE\_STRING 중 어느 것도 지정하지 않은 경우 반환 값은 -1입니다. FLAG\_FIND\_CONTINUE를 지정하면 반환 값은 0입니다.
+반환 값은 필터와 일치하는 줄의 수입니다. 지정한 문자열이 빈 문자열이고 FLAG\_FIND\_BOOKMARKED\_ONLY, FLAG\_FIND\_UNBOOKMARKED\_ONLY, FLAG\_FIND\_MATCH\_NL, FLAG\_FIND\_WHOLE\_STRING 중 어느 것도 지정하지 않은 경우 등 남아 있는 필터가 없으면 반환 값은 -1입니다. 정규식의 구문 오류와 같은 오류가 발생한 경우에도 반환 값은 -1입니다. FLAG\_FIND\_CONTINUE를 지정하면 반환 값은 0입니다.
 
 ## 버전
 

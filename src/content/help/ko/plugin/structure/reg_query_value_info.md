@@ -67,7 +67,7 @@ lpData 매개 변수가 가리키는 버퍼의 크기(바이트 단위)를 지�
 
 | 값 | 의미 |
 | --- | --- |
-| REG\_QUERY\_DEFAULT | 현재 값 대신 기본값을 가져옵니다. 이 값은 `dwKey`가 EEREG\_COMMON이고 `dwType`이 REG\_DWORD인 경우에만 지원됩니다. |
+| REG\_QUERY\_DEFAULT | 현재 값 대신 기본값을 가져옵니다. 이 값은 `dwKey`가 EEREG\_COMMON이고 `dwType`이 REG\_DWORD인 경우에만 지원됩니다. 버전 25.1.3 이상에서 지원됩니다. |
 
 ## 버전
 

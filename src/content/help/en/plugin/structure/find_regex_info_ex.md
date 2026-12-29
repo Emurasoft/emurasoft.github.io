@@ -34,11 +34,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 | Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches cases. |
-| FLAG\_FIND\_FUZZY | This special flag uses fuzzy matching, and disables regular expressions. You cannot combine fuzzy matching with regular expressions. Cannot be combined with FLAG\_FIND\_REGEX\_BOOST, FLAG\_FIND\_REGEX\_ONIGMO, FLAG\_FIND\_REGEX\_ONIGMO\_PERL, or FLAG\_FIND\_SEPARATE\_CRLF. |
+| FLAG\_FIND\_FUZZY | This special flag uses fuzzy matching, and disables regular expressions. You cannot combine fuzzy matching with regular expressions. Cannot be combined with FLAG\_FIND\_REGEX\_BOOST, FLAG\_FIND\_REGEX\_ONIGMO, FLAG\_FIND\_REGEX\_ONIGMO\_PERL, or FLAG\_FIND\_SEPARATE\_CRLF. Supported on Version 22.0 or later. |
 | FLAG\_FIND\_ONLY\_WORD | Searches only words. |
 | FLAG\_FIND\_REGEX\_BOOST | Uses Boost.Regex as the regular expression engine. |
 | FLAG\_FIND\_REGEX\_ONIGMO | Uses Onigmo as the regular expression engine, using the Ruby syntax. |
-| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | Uses Onigmo as the regular expression engine, using the Perl syntax. |
+| FLAG\_FIND\_REGEX\_ONIGMO\_PERL | Uses Onigmo as the regular expression engine, using the Perl syntax. Supported on Version 24.4 or later. |
 | FLAG\_FIND\_SEPARATE\_CRLF | Treats CR and LF separately. |
 
 `pszRegex`
@@ -51,11 +51,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `ppszStart`
 
-\[out\] The pointer at the beginning of the string where the regular expression matches. If FLAG\_FIND\_FUZZY is specified, this pointer is not set.
+\[out\] The pointer at the beginning of the string where the regular expression matches. If FLAG\_FIND\_FUZZY is specified, this pointer is not set. Use BackRef\[0\] instead.
 
 `ppszEnd`
 
-\[out\] The pointer at the end of the string where the regular expression matches. If FLAG\_FIND\_FUZZY is specified, this pointer is not set.
+\[out\] The pointer at the end of the string where the regular expression matches. If FLAG\_FIND\_FUZZY is specified, this pointer is not set. Use BackRef\[0\] instead.
 
 `ppszNext`
 
@@ -67,11 +67,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `pszResult`
 
-\[out\] Specifies a pointer to the buffer to receive the replaced string.
+\[out\] Specifies a pointer to the buffer to receive the string made from the replace expression for the match. The rest of `pszText` is not included. The buffer is not changed if there is no match. This field is not used if `pszReplace` is NULL or `cchResult` is 0.
 
 `cchResult`
 
-\[in\] Specifies the size of the buffer in characters.
+\[in\] Specifies the size of the buffer in characters. The buffer must be large enough for the whole string and the terminating null character. The string is not truncated.
 
 `pszStartAt`
 
@@ -79,11 +79,11 @@ typedef struct _FIND_REGEX_INFO_EX {
 
 `nBackRefResult`
 
-\[out\] Returns the number of backreferences stored in the BackRef field.
+\[out\] Returns the number of elements stored in the `BackRef` field, including BackRef\[0\], which is the whole match. If a group did not take part in the match, that group and the groups after it are not returned. This field is set only if a string is found.
 
 `nBackRefBuf`
 
-\[in\] This field should be MAX\_BACK\_REF if you want to receive backreferences, or 0 if you don't need to receive backreferences.
+\[in\] Specifies the maximum number of elements to receive in the `BackRef` field, up to MAX\_BACK\_REF, or 0 if you don't need to receive backreferences.
 
 `BackRef`
 

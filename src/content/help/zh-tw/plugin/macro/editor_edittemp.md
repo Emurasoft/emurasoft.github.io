@@ -15,7 +15,7 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 `pszTempText`
 
-指定您想要作為一個新文件開啟的記憶體上的臨時文字。
+指定您想要作為一個新文件開啟的記憶體上的臨時文字。不能指定 NULL。若要開啟空文件，請指定空字串 (`L""`)。
 
 `pszTitle`
 
@@ -27,11 +27,11 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 `pszConfig`
 
-指定新文件應使用的組態名稱。
+指定新文件應使用的組態名稱。如果此值為 NULL 或組態不存在，則使用新檔案的組態。
 
 `nEncoding`
 
-指定檔案的編碼。編碼常數列在[「EmEditor 巨集參考：編碼常數」](../../macro/const/const_encoding)中。
+指定檔案的編碼。編碼常數列在[「EmEditor 巨集參考：編碼常數」](../../macro/const/const_encoding)中。如果此值為 0，則使用新檔案的編碼。
 
 `pptInitialCaret`
 
@@ -43,8 +43,8 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 | 值 | 含義 |
 | --- | --- |
-| TEMP\_INFO\_OPEN | 開啟一個臨時文字檔案。 |
-| TEMP\_INFO\_NO\_ID | 開啟一個臨時文字檔案，不設定 ID。使用此旗標開啟的文件可以在使用者選擇 **「檔案」** 功能表中的 **「另存新檔」** 時儲存到檔案中。標題和圖示會被忽略。 |
+| TEMP\_INFO\_OPEN | 開啟一個臨時文字。 |
+| TEMP\_INFO\_NO\_ID | 開啟一個臨時文字，不設定 ID。使用此旗標開啟的文件可以在使用者選擇 **「檔案」** 功能表中的 **「另存新檔」** 時儲存到檔案中。標題和圖示會被忽略。支援 25.4.3 或之後的版本。 |
 
 ## 返回值
 

@@ -17,7 +17,9 @@ lParam = (LPARAM) (OUTLINE_ARRAY_INFO*) pOutlineArrayInfo;
 
 ## 返回值
 
-返回值是 FALSE 如果没有变更。否则，返回值是 TRUE。以基于磁盘的模式打开（EI\_IS\_LARGE\_DOC 返回 TRUE）或处于快速查看模式的文档不会被更改。
+如果没有变更，返回值是 FALSE。否则，返回值是 TRUE。以基于磁盘的模式打开（EI\_IS\_LARGE\_DOC 返回 TRUE）或处于快速查看模式的文档不会被更改。
+
+如果 EmEditor 的大纲栏或大纲导航已打开，EmEditor 会自行计算级别，并替换你设置的级别。
 
 ## 支持版本
 

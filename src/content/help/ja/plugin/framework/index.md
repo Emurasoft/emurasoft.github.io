@@ -17,7 +17,7 @@
 | 関数 | 呼び出される時 |
 | --- | --- |
 | `void OnCommand( HWND hwndView )` | ユーザーがプラグインを実行した時。 |
-| `void OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )` | 1 つ以上の[イベント](../event/index)が発生した時。 |
+| `void OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )` | 1 つ以上の[イベント](../event/index)が発生した時。EVENT\_CREATE と EVENT\_CLOSE では呼び出されません。EVENT\_CREATE\_FRAME と EVENT\_CLOSE\_FRAME を使用してください。 |
 | `BOOL QueryStatus( HWND hwndView, LPBOOL pbChecked )` | EmEditor がメニューまたはツール バーを描画する時。 |
 | `BOOL QueryProperties( HWND hDlg )` | [EP\_QUERY\_PROPERTIES](../plugin_message/ep_query_properties): 設定用のダイアログ ボックスがある場合は TRUE を返します。 |
 | `BOOL SetProperties( HWND hDlg )` | [EP\_SET\_PROPERTIES](../plugin_message/ep_set_properties): ダイアログ ボックスを表示します。 |

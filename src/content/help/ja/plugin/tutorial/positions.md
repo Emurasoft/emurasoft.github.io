@@ -53,6 +53,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	POINT_PTR ptStart, ptEnd;
 	Editor_GetSelStart( hwndView, POS_LOGICAL_W, &ptStart );
 	Editor_GetSelEnd( hwndView, POS_LOGICAL_W, &ptEnd );
+	if( ptEnd.x == 0 && ptEnd.y > ptStart.y )  ptEnd.y--;   // 選択範囲は前の行の改行で終わっている
 	WCHAR sz[80];
 	swprintf_s( sz, L"The selection is from line %Id to line %Id.", ptStart.y + 1, ptEnd.y + 1 );
 	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );

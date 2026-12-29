@@ -4,7 +4,7 @@ If a plug-in needs an answer, it does not always need its own dialog box. {{win}
 
 ## Yes or No
 
-The following example deletes all empty lines after a question.
+The following example deletes all empty lines after a question. If text is selected, the command deletes only the empty lines in the selection.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

@@ -18,7 +18,7 @@ UINT_PTR Editor_GetWord( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 
 `szBuffer`
 
-指標至會接收文字的緩衝區。
+指標指向會接收文字的緩衝區。
 
 ## 返回值
 

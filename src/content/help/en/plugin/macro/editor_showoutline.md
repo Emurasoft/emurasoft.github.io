@@ -27,6 +27,8 @@ The return value is not used.
 
 Nothing happens if the document is opened in disk-based mode (EI\_IS\_LARGE\_DOC returns TRUE) or in Fast View mode.
 
+This setting is not saved. When another document is activated, EmEditor uses the setting of its configuration again. To keep the outline, call this function in EVENT\_DOC\_SEL\_CHANGED.
+
 ## Examples
 
 The following example displays the outline guide, and hides it when the plug-in is run again.

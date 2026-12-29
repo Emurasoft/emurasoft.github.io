@@ -158,6 +158,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - `hwnd` 可以是视图或框架窗口的句柄。如果是框架窗口的句柄，函数会使用活动文档。
 - 这些函数会复制文本。如果文档非常大，请不要调用 `GetText`，而应逐行读取。请参阅[处理大文件 (教程)](large_files)。
 - `GetText` 和 `GetSelText` 按原样返回文档中的换行符。
+- `GetText` 还会返回 CSV 文档的标题行和被筛选器隐藏的行，但 `SelectAll` 不会选择它们。如果文档包含这样的行，请不要用这种方法替换整个文本。
 
 ## 另请参阅
 

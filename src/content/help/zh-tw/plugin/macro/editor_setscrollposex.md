@@ -14,7 +14,7 @@ void Editor_SetScrollPosEx( HWND hwnd, POINT_PTR* pptPos, BOOL bCanMoveCursor );
 
 `pptPos`
 
-指標至一個指定捲軸位置的 [POINT\_PTR](../structure/point_ptr)。
+指標指向一個指定捲軸位置的 [POINT\_PTR](../structure/point_ptr)。`y` 是向下捲動的顯示行數，`x` 是向右捲動的欄數。兩者都從 0 開始。如果有標題行固定在頂端，請將標題行的行數加到 `y`，以取得會捲動的第一個顯示行。如果其中一個值為負數，則不執行任何動作。超出結尾的位置會被限制在有效範圍內。
 
 `bCanMoveCursor`
 

@@ -15,7 +15,7 @@ BOOL Editor_DocSaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName 
 
 `iDoc`
 
-指定目標文件的索引。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
+指定目標文件的索引標籤的索引，從零開始。如果該索引標籤在分割視窗中有兩個文件，則以使用中的文件為目標文件。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
 
 `bReplace`
 
@@ -23,7 +23,7 @@ BOOL Editor_DocSaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName 
 
 `szFileName`
 
-指定一個完整的路徑檔案名稱。
+指定一個完整的路徑檔案名稱。如果此參數為 NULL，會顯示 **另存新檔** 對話方塊，提示使用者輸入檔案名稱。
 
 ## 返回值
 

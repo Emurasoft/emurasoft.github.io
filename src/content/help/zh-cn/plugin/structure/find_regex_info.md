@@ -21,7 +21,7 @@ typedef struct _FIND_REGEX_INFO {
 
 `cbSize`
 
-\[in\] 以字节为单位的数据结构大小。在发送 EE\_FIND\_REGEX 消息之前，把这个构成设为 sizeof( FIND\_REGEX\_INFO )。
+\[in\] 以字节为单位的数据结构大小。在发送 EE\_FIND\_REGEX 消息之前，把这个成员设为 sizeof( FIND\_REGEX\_INFO )。
 
 `nFlags`
 
@@ -31,6 +31,8 @@ typedef struct _FIND_REGEX_INFO {
 | --- | --- |
 | FLAG\_FIND\_CASE | 区分大小写。 |
 | FLAG\_FIND\_ONLY\_WORD | 匹配整个单词。 |
+
+在设置成员之前，请将该结构初始化为零，例如使用 `= { 0 }`。此字段后面未使用的字节必须为 0。
 
 `pszRegex`
 
@@ -58,11 +60,11 @@ typedef struct _FIND_REGEX_INFO {
 
 `pszResult`
 
-\[out\] 指定一个指针指向要接收被替换的字符串的缓冲区。
+\[out\] 指定一个指针指向缓冲区，该缓冲区接收针对匹配项由替换表达式生成的字符串。其中不包括 `pszText` 的其余部分。如果没有匹配项，则不会更改缓冲区。如果 `pszReplace` 为 NULL 或 `cchResult` 为 0，则不使用此字段。
 
 `cchResult`
 
-\[in\] 指定以字符为单位的缓冲区大小。
+\[in\] 指定以字符为单位的缓冲区大小。缓冲区必须足够大，能够容纳整个字符串和终止空字符。字符串不会被截断。
 
 ## 版本
 

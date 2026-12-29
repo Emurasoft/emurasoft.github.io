@@ -1,7 +1,9 @@
 # Editor\_FindInFiles
 
-在指定的多个文件中搜索一个 Unicode 字符串。被搜索的文件列表会显示在当前窗口中。如果当前文档被更改了，会出现一条即时消息询问你是否要保存变更到当前文件中。你能直接用该内联函数或明确地发送
+在指定的多个文件中搜索一个 Unicode 字符串。被搜索的文件列表会显示在当前窗口中。如果当前文档被更改了，会出现一条提示消息询问你是否要保存变更到当前文件中。你能直接用该内联函数或明确地发送
 [EE\_FIND\_IN\_FILESW](../message/ee_find_in_filesw) 消息。
+
+如果指定了 FLAG\_FIND\_OUTPUT、FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER，则不会更改当前文档。
 
 ```cpp
 BOOL Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );

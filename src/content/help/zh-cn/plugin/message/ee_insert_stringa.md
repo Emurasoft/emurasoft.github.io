@@ -20,7 +20,7 @@ lParam = (LPARAM) (LPCSTR) szString;
 | --- | --- |
 | OVERWRITE\_PER\_PROP | 插入或改写取决于当前“插入/改写”状态。 |
 | OVERWRITE\_INSERT | 总是插入，不改写已存在的字符串。 |
-| OVERWRITE\_OVERWRITE | 总是改写已存在的字符串。 |
+| OVERWRITE\_OVERWRITE | 改写光标后面与字符串字符数相同的字符，最多到行尾。如果选择了文本，则先删除所选文本，然后改写其后面的字符。垂直选区和多个选区只会被替换。 |
 | KEEP\_SOURCE\_RETURN\_TYPE | 保持在 szString 指定的换行方式（仅 CR，仅 LF，或 CR 和 LF）。 |
 | KEEP\_DEST\_RETURN\_TYPE | 保持目标的换行方式（仅 CR，仅 LF，或 CR 和 LF）。 |
 

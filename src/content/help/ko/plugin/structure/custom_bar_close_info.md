@@ -1,6 +1,6 @@
 # CUSTOM\_BAR\_CLOSE\_INFO
 
-[EVENT\_CUSTOM\_BAR\_CLOSED 이벤트](../event/index)에서 사용됩니다.
+EVENT\_CUSTOM\_BAR\_CLOSING 및 EVENT\_CUSTOM\_BAR\_CLOSED [이벤트](../event/index)에서 사용됩니다.
 
 ```cpp
 typedef struct _CUSTOM_BAR_CLOSE_INFO {
@@ -14,11 +14,11 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 `nID`
 
-\[in\] 사용자 지정 바 ID입니다.
+\[in\] 사용자 지정 모음 ID입니다.
 
 `iPos`
 
-\[in\] 닫히기 직전의 사용자 지정 바 위치입니다.
+\[in\] 닫히기 직전의 사용자 지정 모음 위치입니다.
 
 | 값 | 의미 |
 | --- | --- |
@@ -29,13 +29,13 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 `dwFlags`
 
-\[out\] 사용자 지정 바가 닫힌 이유입니다.
+\[in\] 사용자 지정 모음이 닫힌 이유입니다.
 
 | 값 | 의미 |
 | --- | --- |
-| 0 | 사용자가 사용자 지정 바를 닫았거나, EE\_CUSTOM\_BAR\_CLOSE 메시지로 닫혔습니다. |
+| 0 | 사용자가 사용자 지정 모음을 닫았거나, EE\_CUSTOM\_BAR\_CLOSE 메시지로 닫혔습니다. |
 | CLOSED\_FRAME\_WINDOW | 프레임 창이 닫히고 있습니다. |
-| CLOSED\_ANOTHER\_CUSTOM\_BAR | 같은 위치에 여러 사용자 지정 바를 열 수 있으므로 현재 버전에서는 이 값을 사용하지 않습니다. |
+| CLOSED\_ANOTHER\_CUSTOM\_BAR | 같은 위치에 여러 사용자 지정 모음을 열 수 있으므로 현재 버전에서는 이 값을 사용하지 않습니다. |
 
 ## 버전
 

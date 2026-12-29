@@ -22,10 +22,10 @@ Specifies a combination of the following values.
 | MANAGE\_DUPLICATES\_ADJACENT\_ONLY | Inspects only adjacent lines. This flag is useful if the document has been already sorted. |
 | MANAGE\_DUPLICATES\_BOOKMARK | Bookmarks duplicate lines. If this flag is not specified, the message deletes the duplicate lines. |
 | MANAGE\_DUPLICATES\_IGNORE\_CASE | Ignores case. |
-| MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | Ignores all the empty cells when deleting or bookmarking duplicate lines in CSV documents. When multiple columns are specified, all cells in the specified columns must be empty in order to be ignored. |
+| MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_CELLS | Ignores all the empty cells when deleting or bookmarking duplicate lines in CSV documents. When multiple columns are specified, all cells in the specified columns must be empty in order to be ignored. Supported on Version 17.6 or later. |
 | MANAGE\_DUPLICATES\_IGNORE\_EMPTY\_LINES | Ignores all the empty lines when deleting or bookmarking duplicate lines. |
 | MANAGE\_DUPLICATES\_INCLUDE\_ALL | Deletes or bookmarks all lines of each duplicate. |
-| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | Inspects only the selected strings when vertical selection or multiple selections exist. This constant is spelled MANAGE\_DUPLIDATES in plugin.h. |
+| MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY | Inspects only the selected strings when vertical selection or multiple selections exist. This constant is spelled MANAGE\_DUPLIDATES in plugin.h. Supported on Version 19.0 or later. |
 | MANAGE\_DUPLICATES\_SELECTION\_ONLY | Inspects only the selected lines. |
 
 `nNumOfColumns`
@@ -38,7 +38,7 @@ Specifies the array of zero-based indexes of columns to be inspected for duplica
 
 `pnFound`
 
-The function sets the number of the lines deleted or bookmarked (including lines already bookmarked).
+The function sets the number of the lines deleted or bookmarked (including lines already bookmarked). This parameter can be NULL. The variable is not changed if the function fails.
 
 `nNumOfColumnsToCombine`
 
@@ -70,16 +70,16 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_DIGITSASNUMBERS | Digits are sorted as numbers even when sorted by alphabetical order. |
 | SORT\_ENABLED | Sorts the strings. |
 | SORT\_IGNORE\_PREFIX | Leading non-numeric characters are ignored when using Sort Smallest to Largest or Sort Largest to Smallest commands. |
-| SORT\_IPV4 | Sorts IPv4 addresses. |
-| SORT\_IPV6 | Sorts IPv6 addresses. |
+| SORT\_IPV4 | Sorts IPv4 addresses. Supported on Version 18.9 or later. |
+| SORT\_IPV6 | Sorts IPv6 addresses. Supported on Version 18.9 or later. |
 | SORT\_LENGTH | Sorts strings by the number of characters. |
 | SORT\_LENGTH\_VIEW | Full width characters are treated as 2 characters when using Sort Shortest to Longest or Sort Longest to Shortest commands. |
 | SORT\_NUM | Sorts numbers. |
-| SORT\_GROUP\_IDENTICAL | Groups identical strings when sorted by occurrence. Must be specified with SORT\_OCCURRENCE. |
+| SORT\_GROUP\_IDENTICAL | Groups identical strings when sorted by occurrence. Must be specified with SORT\_OCCURRENCE. Supported on Version 19.8 or later. |
 | SORT\_OCCURRENCE | Sorts by occurrence. |
 | SORT\_RANDOM | Sorts randomly. |
-| SORT\_REMOVE\_EMPTY | Removes empty strings. |
-| SORT\_REVERSE | Sorts in reverse order. |
+| SORT\_REMOVE\_EMPTY | Removes empty strings. Supported on Version 20.0 or later. |
+| SORT\_REVERSE | Sorts in reverse order. Supported on Version 19.0 or later. |
 | SORT\_STABLE | Stable sort is used. The stable sort maintains the relative order of records. The stable sort is usually slower. |
 | SORT\_STRINGSORT | Punctuation marks are treated the same as symbols. |
 | SORT\_TEXT | Sorts text. |
@@ -91,7 +91,7 @@ Specifies the locale used to sort. If this is empty, the locale specified in the
 
 ## Return Values
 
-Returns the HRESULT value. A zero or positive value means success while a negative value means failure.
+Returns the HRESULT value. A zero or positive value means success while a negative value means failure. The return value is S\_FALSE if nothing was changed, for example because the document is filtered. In Fast View mode, the return value is E\_NOTIMPL if MANAGE\_DUPLIDATES\_INSPECT\_SEL\_ONLY is specified, or if lines are to be deleted and editing is not enabled.
 
 ## Examples
 

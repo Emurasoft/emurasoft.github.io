@@ -45,6 +45,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+Use this way only if no filter is active and the document has no heading lines. `Editor_GetTextW` also returns the heading lines of a CSV document and the lines that a filter hides, but `EEID_EDIT_SELECT_ALL` does not select them, so they would be in the document twice.
+
 To replace one string with another, the function [`Editor_FindReplace`](../macro/editor_findreplace) is easier and faster. Use the whole text only for changes that a search cannot do. A file of 1 GB needs more than 2 GB of memory for such a copy, so work with [lines](lines) if the files can be large.
 
 ## Newlines in the Text

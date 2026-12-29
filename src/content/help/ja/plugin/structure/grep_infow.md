@@ -23,7 +23,7 @@ sizeof(GREP\_INFOW) を指定します。
 
 `nCP`
 
-開く時に指定するCODEPAGE\_ で始まるコードページを指定します。
+開く時に指定するCODEPAGE\_ で始まるコードページを指定します。0 を指定すると、各ファイルの構成に指定されているエンコードが使用されます。
 
 | 値 | 説明 |
 | --- | --- |
@@ -64,6 +64,11 @@ sizeof(GREP\_INFOW) を指定します。
 | FLAG\_FIND\_OUTPUT | ファイルから検索の結果を一覧としてアウトプット バーに表示します。FLAG\_FIND\_OPEN\_DIRECT または FLAG\_FIND\_OPEN\_FILTER と組み合わせて指定できません。 |
 | FLAG\_REPLACE\_BACKUP | ファイルから置換の場合、バックアップを保存します。FLAG\_REPLACE\_KEEP\_OPEN と組み合わせて指定できません。 |
 | FLAG\_REPLACE\_KEEP\_OPEN | ファイルから置換の場合、変更したファイルを開いたままにします。FLAG\_REPLACE\_BACKUP と組み合わせて指定できません。 |
+| FLAG\_FIND\_IGNORE\_BINARY | バイナリ ファイルを無視します。 |
+| FLAG\_FIND\_SHOW\_IGNORED | 無視したファイルを結果に表示します。 |
+| FLAG\_FIND\_FILE\_AND\_MATCHED | ファイル名と一致した文字列が結果として表示されます。Version 20.4 以上で利用できます。 |
+| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | ファイル名、行番号、一致した文字列が結果として表示されます。Version 20.4 以上で利用できます。 |
+| FLAG\_FIND\_TRUNCATE | ファイル名、行番号、一致した行が結果として表示されます。長い行は切り詰められます。Version 25.4 以上で利用できます。 |
 
 `pszFind`
 

@@ -14,7 +14,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `pAI`
 
-[ATTR\_INFO](../structure/attr_info) 構造体へポインターします。
+[ATTR\_INFO](../structure/attr_info) 構造体へのポインターを指定します。
 
 ## 戻り値
 

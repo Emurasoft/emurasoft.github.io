@@ -16,7 +16,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `iDoc`
 
-Specifies the zero-based index of the target document. If -1 is specified, the currently active document will be targeted.
+Specifies the zero-based index of the tab of the target document. If the tab has two documents in a split window, the active one is targeted. If -1 is specified, the currently active document will be targeted.
 
 `bReplace`
 
@@ -27,7 +27,7 @@ EmEditor holds will not be changed.
 
 `szFileName`
 
-Specifies a full path file name in bytes.
+Specifies a full path file name in bytes. If this parameter is NULL, the user is prompted for a file name with the **Save As** dialog box.
 
 ## Return Values
 

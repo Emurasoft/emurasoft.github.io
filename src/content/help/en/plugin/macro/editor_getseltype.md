@@ -16,6 +16,8 @@ Specifies the window handle of the view or frame of EmEditor.
 
 Returns a combination of the following values. SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR, SEL\_TYPE\_LINE, and SEL\_TYPE\_BOX cannot be combined. SEL\_TYPE\_KEYBOARD, SEL\_TYPE\_KEEP, and SEL\_TYPE\_MULTI can be combined with other values. Use `(nSelType & SEL_TYPE_MASK)` to retrieve the type without these values.
 
+In the Cell Selection mode, selected cells are not reported while no cell is being edited: the type is the same as if none is selected. To retrieve the selected cells, use [Editor\_GetSelStart](editor_getselstart) and [Editor\_GetSelEnd](editor_getselend) with POS\_CELL\_LOGICAL.
+
 | Value | Meaning |
 | --- | --- |
 | SEL\_TYPE\_NONE | None is selected. |

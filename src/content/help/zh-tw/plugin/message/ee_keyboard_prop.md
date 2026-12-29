@@ -13,11 +13,11 @@ lParam = (LPARAM)(LPCWSTR)pszConfigName;
 
 `nCmdID`
 
-給鍵盤屬性上的初始選區指定命令 ID。
+給鍵盤屬性上的初始選取範圍指定命令 ID。
 
 `pszConfigName`
 
-指定 EmEditor 顯示鍵盤屬性的組態。
+指定 EmEditor 顯示鍵盤屬性的組態。如果此值為 NULL，則會顯示所有組態的鍵盤設定。
 
 ## 返回值
 

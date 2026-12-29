@@ -8,7 +8,7 @@
 | E\_DOCUMENT\_2\_NOT\_FOUND | 0xa0000002 | 第二个文档未打开。 |
 | E\_COLUMN\_1\_NOT\_FOUND | 0xa0000003 | 找不到第一列。 |
 | E\_COLUMN\_2\_NOT\_FOUND | 0xa0000004 | 找不到第二列。 |
-| E\_SELECT\_SYNTAX | 0xa0000005 | 选择的字符串中有语法错误。 |
+| E\_SELECT\_SYNTAX | 0xa0000005 | Select 字符串中有语法错误。 |
 | E\_SELECT\_DOCUMENT\_NOT\_FOUND | 0xa0000006 | 在选择的字符串中找不到指定的文档。 |
 | E\_SELECT\_COLUMN\_NOT\_FOUND | 0xa0000007 | 在选择的字符串中找不到指定的列。 |
 | E\_DIFFERENT\_CSV\_MODE | 0xa0000008 | 两个文档的 CSV 模式不同。 |

@@ -2,7 +2,7 @@
 
 This page lists the functions, structures, and constants that were added to the header file `plugin.h` in each version of EmEditor. If your plug-in uses one of them, it needs this version or a later one. {{win}}
 
-[Sharing a Plug-in (Tutorial)](tutorial/share) shows how to check the version of EmEditor. Everything that is not on this page is available in Version 6.00 and all later versions, or its own page says from which version it is available. For each function in the list, there is also a [message](message/index) with a similar name. New commands are not listed here: see [List of Command IDs](cmdid/list) and [Version History](../history/index).
+[Sharing a Plug-in (Tutorial)](tutorial/share) shows how to check the version of EmEditor. Everything that is not on this page is available in Version 6.00 and all later versions, or its own page or table row says from which version it is available. For each function in the list, there is also a [message](message/index) with a similar name. New commands are not listed here: see [List of Command IDs](cmdid/list) and [Version History](../history/index).
 
 ## Version 26.5
 
@@ -17,14 +17,28 @@ This page lists the functions, structures, and constants that were added to the 
 
 - [EE\_INFO commands](message/ee_info): EI\_GET\_FAST\_VIEW
 
+## Version 26.2
+
+- Functions: [Editor\_GetTextW](macro/editor_gettextw) (26.2.7)
+
 ## Version 26.1
 
 - Functions: [Editor\_GetSelLength](macro/editor_getsellength)
+- Constants: SORT\_MOVE\_CURSOR
+
+## Version 25.4
+
+- Constants: FLAG\_FIND\_TRUNCATE, TEMP\_INFO\_NO\_ID (25.4.3)
+
+## Version 25.3
+
+- Constants: SORT\_SIMILARITY
 
 ## Version 25.1
 
 - [EE\_INFO commands](message/ee_info): EI\_BRING\_CUSTOM\_BAR\_TOP, EI\_RESET\_BOOKMARK
 - [Messages to plug-ins](plugin_message/index): EPGI\_USE\_CUSTOM\_BAR
+- Constants: REG\_QUERY\_DEFAULT (25.1.3)
 
 ## Version 25.0
 
@@ -34,27 +48,42 @@ This page lists the functions, structures, and constants that were added to the 
 ## Version 24.4
 
 - [EE\_INFO commands](message/ee_info): EI\_GET\_MARKDOWN\_PREVIEW, EI\_SET\_MARKDOWN\_PREVIEW
+- Constants: FLAG\_FIND\_REGEX\_ONIGMO\_PERL
+
+## Version 24.0
+
+- Constants: FLAG\_INDENT, FLAG\_UNINDENT, FREQ\_TYPE\_EMAIL, FREQ\_TYPE\_URI
+
+## Version 23.1
+
+- Constants: INSERT\_STRING\_BSTR
 
 ## Version 23.0
 
 - [EE\_INFO commands](message/ee_info): EI\_OPEN\_WEB, EI\_SET\_WEB
+- Constants: CSV\_PROMPT\_INVALID, CSV\_TRUNCATE\_UNFIT, SET\_COLUMN\_IGNORE\_INCONSISTENT
 
 ## Version 22.5
 
-- Constants: SMART\_COLOR\_INDICATOR\_BOOKMARK\_HOVERED
+- Constants: FLAG\_DECODE\_MIME\_BASE64 (22.5.1), SMART\_COLOR\_INDICATOR\_BOOKMARK\_HOVERED
 
 ## Version 22.3
 
 - Constants: SORT\_DIGIT\_GROUPING
 
+## Version 22.2
+
+- Constants: COMPARE\_QUICK (22.2.1), MACRO\_SYNC\_ONLY
+
 ## Version 22.1
 
 - Functions: [Editor\_Convert](macro/editor_convert), [Editor\_RearrangeColumns](macro/editor_rearrangecolumns)
 - Structures: [CONVERT\_INFO](structure/convert_info), [REARRANGE\_COLUMNS\_INFO](structure/rearrange_columns_info)
+- Constants: MACRO\_LANG\_V8, SORT\_COLUMNS, SPLIT\_DONT\_DISCARD\_EXTRA, STATUS\_FLAG\_ERASE\_SHORTLY (22.1.3), STATUS\_FLAG\_ERROR (22.1.3), STATUS\_FLAG\_MESSAGE (22.1.3), STATUS\_FLAG\_NONE (22.1.3), STATUS\_FLAG\_WARNING (22.1.3)
 
 ## Version 22.0
 
-- Constants: FLAG\_FIND\_FUZZY
+- Constants: CI\_GET\_CLIP\_TYPE, FLAG\_FIND\_FUZZY, JOIN\_FLAG\_FUZZY
 
 ## Version 21.9
 
@@ -70,7 +99,7 @@ This page lists the functions, structures, and constants that were added to the 
 
 ## Version 21.7
 
-- Constants: COMPARE\_SPLIT\_VERT, LFI\_DONT\_ADD\_RECENT
+- Constants: COMPARE\_SPLIT\_VERT, FLAG\_FIND\_MULTI, LFI\_DONT\_ADD\_RECENT
 
 ## Version 21.6
 
@@ -88,16 +117,24 @@ This page lists the functions, structures, and constants that were added to the 
 - Functions: [Editor\_PivotTable](macro/editor_pivottable), [Editor\_Unpivot](macro/editor_unpivot)
 - Structures: [PIVOT\_TABLE\_INFO](structure/pivot_table_info), [UNPIVOT\_INFO](structure/unpivot_info)
 - [EE\_INFO commands](message/ee_info): EI\_GET\_SPLIT
-- Constants: FLAG\_CAPITALIZE\_L, FLAG\_MAKE\_LOWER\_L, FLAG\_MAKE\_UPPER\_L, FLAG\_TRIM\_LEFT, FLAG\_TRIM\_RIGHT
+- Constants: FLAG\_CAPITALIZE\_L, FLAG\_DECODE\_BASE64, FLAG\_DECODE\_BASE64\_UTF8, FLAG\_ENCODE\_BASE64, FLAG\_ENCODE\_BASE64\_UTF8, FLAG\_MAKE\_LOWER\_L, FLAG\_MAKE\_UPPER\_L, FLAG\_TRIM\_LEFT, FLAG\_TRIM\_RIGHT
+
+## Version 21.3
+
+- Constants: FLAG\_DECODE\_HTML\_CHAR\_REF, FLAG\_DECODE\_PERCENT, FLAG\_DECODE\_PERCENT\_UTF8, FLAG\_DECODE\_UCN, FLAG\_ENCODE\_HTML\_CHAR\_ENTITY\_REF, FLAG\_ENCODE\_HTML\_CHAR\_REF, FLAG\_ENCODE\_PERCENT, FLAG\_ENCODE\_PERCENT\_UTF8, FLAG\_ENCODE\_UCN
 
 ## Version 21.0
 
-- Constants: COLUMN\_DELETE, COLUMN\_SELECT, COLUMN\_SELECT\_NO\_HEADINGS
+- Constants: CI\_CLIP\_AVAILABLE, CI\_FLAG\_HTML, COLUMN\_DELETE, COLUMN\_SELECT, COLUMN\_SELECT\_NO\_HEADINGS
 
 ## Version 20.9
 
 - [EE\_INFO commands](message/ee_info): EI\_GET\_SYNC
 - [Messages to plug-ins](plugin_message/index): [EP\_SYNC\_NOW](plugin_message/ep_sync_now)
+
+## Version 20.8
+
+- [EE\_INFO commands](message/ee_info): EI\_ENABLE\_WM\_CHAR
 
 ## Version 20.7
 
@@ -112,10 +149,16 @@ This page lists the functions, structures, and constants that were added to the 
 ## Version 20.5
 
 - [EE\_INFO commands](message/ee_info): EI\_INIT\_LISTVIEW, EI\_IS\_VERY\_DARK, EI\_WM\_CTLCOLOR, EI\_WM\_INITDIALOG, EI\_WM\_THEMECHANGED
+- Constants: FLAG\_COL\_CONT
+
+## Version 20.4
+
+- Constants: FLAG\_FIND\_FILE\_AND\_MATCHED, FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED
 
 ## Version 20.2
 
 - Functions: [Editor\_SetMultiSel](macro/editor_setmultisel)
+- Constants: COLUMN\_SPLIT\_TO\_NONE
 
 ## Version 20.1
 
@@ -127,7 +170,7 @@ This page lists the functions, structures, and constants that were added to the 
 
 - Functions: [Editor\_BatchFindInFiles](macro/editor_batchfindinfiles), [Editor\_BatchReplaceInFiles](macro/editor_batchreplaceinfiles)
 - Structures: [BATCH\_GREP\_INFO](structure/batch_grep_info)
-- Constants: JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH, JOIN\_FLAG\_MATCH\_SPLIT\_ONE, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_SWAP
+- Constants: JOIN\_FLAG\_CONTAIN, JOIN\_FLAG\_END\_WITH, JOIN\_FLAG\_MATCH\_SPLIT\_BOTH, JOIN\_FLAG\_MATCH\_SPLIT\_ONE, JOIN\_FLAG\_START\_WITH, JOIN\_FLAG\_SWAP, SORT\_REMOVE\_EMPTY
 
 ## Version 19.9
 
@@ -138,11 +181,16 @@ This page lists the functions, structures, and constants that were added to the 
 
 - Functions: [Editor\_ConvertCsv](macro/editor_convertcsv)
 - Structures: [CONVERT\_CSV\_INFO](structure/convert_csv_info)
+- Constants: FLAG\_FIND\_OUTPUT\_ENCODING, FLAG\_NORM\_FORM\_C, FLAG\_NORM\_FORM\_D, FLAG\_NORM\_FORM\_KC, FLAG\_NORM\_FORM\_KD, SORT\_GROUP\_IDENTICAL
 
 ## Version 19.7
 
 - Functions: [Editor\_EditColumn](macro/editor_editcolumn)
 - Structures: [EDIT\_COLUMN\_INFO](structure/edit_column_info)
+
+## Version 19.5
+
+- Constants: FLAG\_FIND\_COUNT\_FREQUENCY
 
 ## Version 19.1
 

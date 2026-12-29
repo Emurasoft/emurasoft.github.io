@@ -12,11 +12,11 @@ lParam = (LPARAM) (SORT_INFO*) pSortInfo;
 
 `pSortInfo`
 
-指向 [SORT\_INFO](../structure/sort_info) 結構。
+指標指向 [SORT\_INFO](../structure/sort_info) 結構。
 
 ## 返回值
 
-返回 HRESULT 值。0 或正值表示成功，負值表示失敗。
+如果行或欄已排序，返回 S\_OK；如果沒有進行任何排序 (例如因為文件已套用篩選)，返回 S\_FALSE。負值表示失敗。如果指定了 SORT\_SELECTION\_ONLY 但沒有選取任何內容，返回值為 E\_NO\_SELECTION；如果 `nNumOfColumns` 為 0，或在非 CSV 文件中指定了欄，返回值為 E\_INVALIDARG。在快速檢視模式中，除非已啟用編輯，否則返回值為 E\_NOTIMPL。
 
 ## 版本
 

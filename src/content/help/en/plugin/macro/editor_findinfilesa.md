@@ -6,6 +6,8 @@ document is modified, a message prompt will ask to save the
 changes to the current file. You can use this inline function or explicitly send the
 [EE\_FIND\_IN\_FILESA](../message/ee_find_in_filesa) message.
 
+The current document is closed even if FLAG\_FIND\_OUTPUT, FLAG\_FIND\_OPEN\_DIRECT, or FLAG\_FIND\_OPEN\_FILTER is specified. To keep it, use the [Editor\_FindInFiles inline function](editor_findinfiles) instead.
+
 ```cpp
 BOOL Editor_FindInFilesA( HWND hwnd, GREP_INFOA* pGrepInfo );
 ```

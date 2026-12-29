@@ -25,7 +25,7 @@ You can specify a combination of the following values.
 | FLAG\_FIND\_COUNT | Counts the occurrences of the matched string. |
 | FLAG\_FIND\_EMBEDDED\_NL | Matches embedded newlines in CSV documents and does not match other newlines. |
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. |
-| FLAG\_FIND\_EXTRACT | Extracts matched lines to a new document. |
+| FLAG\_FIND\_EXTRACT | Extracts matched lines to a new document. Supported on Version 14.6 or later. |
 | FLAG\_FIND\_NEXT | Searches the string downward from the cursor position. If this flag is not set, searches the string upward. |
 | FLAG\_FIND\_NO\_PROMPT | Suppresses displaying a dialog box even if no string is found. |
 | FLAG\_FIND\_ONLY\_WORD | Searches only words. |
@@ -33,11 +33,11 @@ You can specify a combination of the following values.
 | FLAG\_FIND\_REG\_EXP | Uses a regular expression. |
 | FLAG\_FIND\_SAVE\_HISTORY | Saves the searched string for repeated search. |
 | FLAG\_FIND\_SELECT\_ALL | Selects all matched strings. |
-| FLAG\_FIND\_SEL\_ONLY | Searches only in the selection. |
+| FLAG\_FIND\_SEL\_ONLY | Searches only in the selection. Supported on Version 14.6 or later. |
 
 `szFind`
 
-Specifies a string to search.
+Specifies a string to search. The string is converted to Unicode with the ANSI code page for the encoding of the document. If the encoding is Unicode (including UTF-8), the system ANSI code page is used.
 
 ## Return Values
 

@@ -15,7 +15,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `bNeedAlways`
 
-If this parameter is TRUE, the type of selection status can be set even if none is selected. If this parameter is FALSE, SEL\_TYPE\_NONE will cancel the selection.
+This parameter has an effect only if `nSelType` is SEL\_TYPE\_NONE. If it is FALSE, the selection is canceled. If it is TRUE, only the selection mode is reset, and the selected text stays selected.
 
 `nSelType`
 
@@ -24,7 +24,7 @@ combined with each other. Each of them can be combined with either SEL\_TYPE\_KE
 
 | Value | Meaning |
 | --- | --- |
-| SEL\_TYPE\_NONE | Not selected. |
+| SEL\_TYPE\_NONE | Not selected. See `bNeedAlways`. |
 | SEL\_TYPE\_CHAR | Stream selection mode. |
 | SEL\_TYPE\_LINE | Line selection mode. |
 | SEL\_TYPE\_BOX | Vertical selection mode. |

@@ -31,7 +31,7 @@ Specifies the pointer to the integer to retrieve the zero-based index of the col
 
 `pnFlags`
 
-Specifies the pointer to the 64-bit integer to retrieve the flags. The retrieved flags can be a combination of the following values.
+Specifies the pointer to the 64-bit integer to retrieve the flags. The retrieved flags can be a combination of the following values. Other bits may also be set. To check a value, use the & operator.
 
 | Value | Meaning |
 | --- | --- |
@@ -40,10 +40,10 @@ Specifies the pointer to the 64-bit integer to retrieve the flags. The retrieved
 | FLAG\_FIND\_CR\_LF | Matches lines of which the newline character is CR and LF. This flag must be combined with FLAG\_FIND\_MATCH\_NL. |
 | FLAG\_FIND\_CR\_ONLY | Matches lines of which the newline character is CR only. This flag must be combined with FLAG\_FIND\_MATCH\_NL. |
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. |
-| FLAG\_FIND\_FUZZY | Uses fuzzy matching. |
+| FLAG\_FIND\_FUZZY | Uses fuzzy matching. Supported on Version 22.0 or later. |
 | FLAG\_FIND\_LOGICAL\_OR | Specifies a logical disjunction (logical OR) to the previous level in case of multiple levels of the filter. |
 | FLAG\_FIND\_LF\_ONLY | Matches lines of which the newline character is LF only. This flag must be combined with FLAG\_FIND\_MATCH\_NL. |
-| FLAG\_FIND\_LINK\_FILE | Specifies `pszFilter` is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. `pszFilter` may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. |
+| FLAG\_FIND\_LINK\_FILE | Specifies `pszFilter` is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. `pszFilter` may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. Supported on Version 21.6 or later. |
 | FLAG\_FIND\_MATCH\_NL | Matches specified newline characters. This flag should be combined with FLAG\_FIND\_CR\_LF, FLAG\_FIND\_CR\_ONLY, FLAG\_FIND\_LF\_ONLY, and/or FLAG\_FIND\_NL\_OTHERS. |
 | FLAG\_FIND\_NEGATIVE | Excludes the lines that match the specified string. |
 | FLAG\_FIND\_NL\_OTHERS | Matches lines without a newline character. These lines includes the last line of the file and very long lines that continue to the next line without a newline character. This flag must be combined with FLAG\_FIND\_MATCH\_NL. |
@@ -52,21 +52,21 @@ Specifies the pointer to the 64-bit integer to retrieve the flags. The retrieved
 | FLAG\_FIND\_REG\_EXP | Uses a regular expression. |
 | FLAG\_FIND\_UNBOOKMARKED\_ONLY | Matches unbookmarked lines only. This flag cannot be combined with FLAG\_FIND\_BOOKMARKED\_ONLY. |
 | FLAG\_FIND\_WHOLE\_STRING | Matches whole strings. |
-| FLAG\_FILTER\_BEGIN | Specifies a begin filter. This flag cannot be combined with FLAG\_FILTER\_END. |
-| FLAG\_FILTER\_END | Specifies an end filter. This flag cannot be combined with FLAG\_FILTER\_BEGIN. |
+| FLAG\_FILTER\_BEGIN | Specifies a begin filter. This flag cannot be combined with FLAG\_FILTER\_END. Supported on Version 20.1 or later. |
+| FLAG\_FILTER\_END | Specifies an end filter. This flag cannot be combined with FLAG\_FILTER\_BEGIN. Supported on Version 20.1 or later. |
 
 `pxBegin`
 
-Specifies the pointer to the integer to retrieve the index of beginning of the column (in logical characters) of the text to be searched. This value can be -1 if the last portion of the text should be counted as specified as `xEnd`.
+Specifies the pointer to the integer to retrieve the zero-based index of the first character (in logical characters) of the text to be searched in each line. This value is -1 if the last characters of the line are searched, the number of which is retrieved with `pxEnd`.
 
 `pxEnd`
 
-Specifies the pointer to the integer to retrieve the index of ending of the column (in logical characters) of the text to be searched. This value can be -1 if all the rest of the text should be searched.
+Specifies the pointer to the integer to retrieve the zero-based index (in logical characters) of the character after the text to be searched in each line. This value is -1 if all the rest of the line is searched.
 
 ## Return Values
 
 The return value
-is TRUE if the iFilter is 0 or larger and the message was successful. The return value is the number of filters if the iFilter is -1. The return value is 0 if the Filter toolbar has not been created.
+is TRUE if the iFilter is 0 or larger and the message was successful. The return value is the number of filters if the iFilter is -1. This number includes filters that are not applied, such as a filter whose string remains in the Filter toolbar after the filter was aborted. The return value is 0 if the Filter toolbar has not been created.
 
 ## Examples
 

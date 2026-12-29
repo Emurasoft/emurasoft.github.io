@@ -23,7 +23,7 @@ typedef struct _REG_SET_VALUE_INFO {
 
 `dwKey`
 
-用下列值之一指定一個鍵值。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 參數來指定鍵值。
+用下列值之一指定一個機碼。EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN 和 EEREG\_EMEDITORUSERS 需要 pszConfig 參數來指定機碼。
 
 | 值 | 含義 |
 | --- | --- |
@@ -50,7 +50,7 @@ typedef struct _REG_SET_VALUE_INFO {
 | 值 | 含義 |
 | --- | --- |
 | REG\_BINARY | 任何形式的二進位資料。 |
-| REG\_DWORD | 一個 32 位數字。 |
+| REG\_DWORD | 一個 32 位元的數字。 |
 | REG\_SZ | 一個以 null 結尾的 Unicode 字串。 |
 
 `lpData`

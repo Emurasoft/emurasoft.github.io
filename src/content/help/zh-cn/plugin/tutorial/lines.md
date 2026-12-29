@@ -56,7 +56,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - [`Editor_Redraw`](../macro/editor_redraw) 会停止窗口的绘制。这会使插件快得多。
 - `EI_COMBINE_HISTORY` 会合并所有更改，因此用户只需执行一次 **撤消**。最后务必将其设置为 FALSE。
 
-如果文档有很多行，逐行插入会很慢。这时，请在字符串中生成新的文本，然后一次性插入，或者使用正则表达式。下面这一行的作用与上面的示例相同。
+如果文档有很多行，逐行插入会很慢。这时，请在字符串中生成新的文本，然后一次性插入，或者使用正则表达式。下面这一行的作用与上面的示例相同，但不会更改最后一个换行符之后的空行：
 
 ```cpp
 Editor_FindReplace( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_REG_EXP | FLAG_FIND_NO_PROMPT, L"^", L"> ", NULL, NULL );

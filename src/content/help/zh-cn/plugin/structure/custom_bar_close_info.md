@@ -1,6 +1,6 @@
 # CUSTOM\_BAR\_CLOSE\_INFO
 
-用于 [EVENT\_CUSTOM\_BAR\_CLOSED 事件](../event/index)。
+用于 EVENT\_CUSTOM\_BAR\_CLOSING 和 EVENT\_CUSTOM\_BAR\_CLOSED [事件](../event/index)。
 
 ```cpp
 typedef struct _CUSTOM_BAR_CLOSE_INFO {
@@ -18,7 +18,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 `iPos`
 
-\[in\] 在关闭自定义分栏之前的位置。
+\[in\] 自定义分栏在即将关闭之前的位置。
 
 | 值 | 含义 |
 | --- | --- |
@@ -29,7 +29,7 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 `dwFlags`
 
-\[out\] 自定义分栏被关闭的原因。
+\[in\] 自定义分栏被关闭的原因。
 
 | 值 | 含义 |
 | --- | --- |

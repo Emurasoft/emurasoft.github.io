@@ -15,7 +15,7 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 `pszTempText`
 
-指定你想要作为一个新文档打开的内存上的临时文本。
+指定你想要作为一个新文档打开的内存上的临时文本。不能指定 NULL。要打开空文档，请指定空字符串 (`L""`)。
 
 `pszTitle`
 
@@ -27,11 +27,11 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 `pszConfig`
 
-指定新文档应使用的配置名称。
+指定新文档应使用的配置名称。如果为 NULL 或该配置不存在，则使用新文件的配置。
 
 `nEncoding`
 
-指定文件的编码。编码常数列在 ["EmEditor 宏参考：编码常数"](../../macro/const/const_encoding) 中。
+指定文件的编码。编码常数列在 ["EmEditor 宏参考：编码常数"](../../macro/const/const_encoding) 中。如果为 0，则使用新文件的编码。
 
 `pptInitialCaret`
 
@@ -44,7 +44,7 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 | 值 | 含义 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | 打开一个临时文本。 |
-| TEMP\_INFO\_NO\_ID | 打开一个临时文本文件，不设置 ID。使用此标志打开的文档可以在用户选择 **“文件”** 菜单中的 **“另存为”** 时保存到文件中。标题和图标会被忽略。 |
+| TEMP\_INFO\_NO\_ID | 打开一个临时文本，不设置 ID。使用此标志打开的文档可以在用户选择 **“文件”** 菜单中的 **“另存为”** 时保存到文件中。标题和图标会被忽略。支持 Version 25.4.3 或之后的版本。 |
 
 ## 返回值
 

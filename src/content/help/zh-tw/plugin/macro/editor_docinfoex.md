@@ -19,7 +19,7 @@ LRESULT Editor_DocInfoEx( HWND hwnd, HEEDOC hDoc, UINT nCmd, LPARAM lParam );
 
 `hDoc`
 
-指定目標文件的控制代碼。如果指定 NULL，則目前使用中的文件將成為目標。根據 nCmd，也有可能不使用此參數。
+指定目標文件的控制代碼。如果指定 NULL，則目前使用中的文件將成為目標。根據 nCmd，也有可能不使用此參數。文件必須仍在框架視窗中開啟。
 
 `lParam`
 

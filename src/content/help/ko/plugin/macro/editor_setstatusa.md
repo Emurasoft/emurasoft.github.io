@@ -2,6 +2,8 @@
 
 상태 표시줄에 ANSI 메시지를 표시합니다. 이 인라인 함수를 사용하거나 [EE\_SET\_STATUSA](../message/ee_set_statusa) 메시지를 명시적으로 보낼 수 있습니다.
 
+상태 표시줄이 숨겨져 있으면 아무 일도 일어나지 않습니다.
+
 ```cpp
 void Editor_SetStatusA( HWND hwnd, LPCSTR szStatus );
 ```

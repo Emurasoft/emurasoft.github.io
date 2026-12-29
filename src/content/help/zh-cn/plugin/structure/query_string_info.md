@@ -34,6 +34,8 @@ typedef struct _QUERY_STRING_INFO {
 | 7680 到 7680 + 255 | [**要保存的编码列表**](../../cmd/file/file_save_defined) | 编码名称 |
 | 9216 到 9216 + 1023 | **[宏列表命令](../../cmd/macros/macro1)** | 宏路径和名称 |
 
+该表显示的是长版本。短版本是插件的名称、宏的标题或不含路径的文件名。
+
 `nFlags`
 
 指定以下值之一。

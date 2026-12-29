@@ -27,9 +27,8 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_ExecCommand( hwndView, EEID_DUPLICATE_LINE );
-	Editor_ExecCommand( hwndView, EEID_DOWN );
-	Editor_ExecCommand( hwndView, EEID_SELECT_LINE );
+	Editor_ExecCommand( hwndView, EEID_DUPLICATE_LINE );   // the cursor moves to the copy
+	Editor_ExecCommand( hwndView, EEID_SELECT_LOGICAL_LINE );
 	Editor_ExecCommand( hwndView, EEID_MAKE_UPPER );
 }
 ```

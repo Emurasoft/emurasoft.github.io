@@ -27,8 +27,9 @@ lParam = 0;
 | E\_NOT\_MDI | タブが有効になっている必要があります。 |
 | E\_ABORT | ユーザーによって中止されました。 |
 | E\_INVALIDARG | フラグの組み合わせが正しくありません。 |
-| S\_OK | 比較がリセットされました (COMPARE\_RESET)。 |
+| S\_OK | 比較がリセットされました (COMPARE\_RESET)。または、文書が比較なしで表示されました (COMPARE\_SYNC\_SCROLL\_ONLY または COMPARE\_SPLIT\_VIEW\_ONLY)。 |
 | S\_DIFF | 2個の文書は同じではありません。 |
+| E\_DIFF | 2個の文書は同じではありません。COMPARE\_QUICK が指定されていて、行数が異なる場合は、S\_DIFF の代わりにこの負の値が返されます。 |
 | S\_MATCHED | 2個の文書は同じです。 |
 | S\_MATCHED\_IGNORED | 2個の文書は無視した場所を除き同じです。 |
 

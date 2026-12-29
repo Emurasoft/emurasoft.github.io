@@ -37,7 +37,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
-Use the same handle for dialog boxes, as in [Dialog Box for the Properties (Tutorial)](dialog). Names, menu texts, and tooltips are read from the DLL of the language automatically. Keep the strings for `_IDS_NAME` and `_IDS_VER` in the plug-in itself as well: the **Customize Plug-ins** dialog box reads them from there while the plug-in is turned off.
+Use the same handle for dialog boxes, as in [Dialog Box for the Properties (Tutorial)](dialog). Names, menu texts, and tooltips are read from the DLL of the language automatically. Keep the strings for `_IDS_NAME` and `_IDS_VER` in the plug-in itself as well: the **Customize Plug-ins** dialog box reads them from there while the plug-in is turned off. The string for `_IDS_STATUS` can have at most 79 characters here, with both parts and the `\n`. The rest is cut.
 
 ## When the User Changes the Language
 

@@ -23,7 +23,7 @@ sizeof(GREP\_INFOW)를 지정합니다.
 
 `nCP`
 
-파일을 열 때 사용할 코드 페이지를 지정합니다.
+파일을 열 때 사용할 코드 페이지를 지정합니다. 0이면 각 파일의 구성에 지정된 인코딩이 사용됩니다.
 
 | 값 | 의미 |
 | --- | --- |
@@ -61,9 +61,14 @@ sizeof(GREP\_INFOW)를 지정합니다.
 | FLAG\_FIND\_REG\_EXP | 정규식을 사용합니다. FLAG\_FIND\_ESCAPE와 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OPEN\_DIRECT | 지정한 문자열이 포함된 문서를 직접 엽니다. FLAG\_FIND\_OPEN\_FILTER 또는 FLAG\_FIND\_OUTPUT과 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OPEN\_FILTER | 지정한 문자열이 포함된 문서를 직접 열고 지정한 문자열을 필터로 설정합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OUTPUT과 함께 사용할 수 없습니다. |
-| FLAG\_FIND\_OUTPUT | 파일 내 찾기 결과를 출력 모음에 목록으로 표시합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OPEN\_FILTER와 함께 사용할 수 없습니다. |
+| FLAG\_FIND\_OUTPUT | 파일에서 찾기 결과를 출력 모음에 목록으로 표시합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OPEN\_FILTER와 함께 사용할 수 없습니다. |
 | FLAG\_REPLACE\_BACKUP | 백업을 저장합니다. FLAG\_REPLACE\_KEEP\_OPEN과 함께 사용할 수 없습니다. |
 | FLAG\_REPLACE\_KEEP\_OPEN | 수정한 파일을 열어 둡니다. FLAG\_REPLACE\_BACKUP과 함께 사용할 수 없습니다. |
+| FLAG\_FIND\_IGNORE\_BINARY | 이진 파일을 무시합니다. |
+| FLAG\_FIND\_SHOW\_IGNORED | 무시된 파일을 결과에 표시합니다. |
+| FLAG\_FIND\_FILE\_AND\_MATCHED | 파일 이름과 일치하는 문자열이 표시됩니다. 버전 20.4 이상에서 지원됩니다. |
+| FLAG\_FIND\_FILE\_LINE\_AND\_MATCHED | 파일 이름, 줄 번호 및 일치하는 문자열이 표시됩니다. 버전 20.4 이상에서 지원됩니다. |
+| FLAG\_FIND\_TRUNCATE | 파일 이름, 줄 번호 및 일치하는 줄이 표시됩니다. 긴 줄은 잘립니다. 버전 25.4 이상에서 지원됩니다. |
 
 `pszFind`
 
@@ -71,7 +76,7 @@ sizeof(GREP\_INFOW)를 지정합니다.
 
 `pszReplace`
 
-파일 내 바꾸기를 할 때 바꿀 문자열을 지정합니다.
+파일에서 바꾸기를 할 때 바꿀 문자열을 지정합니다.
 
 `pszPath`
 
@@ -79,7 +84,7 @@ sizeof(GREP\_INFOW)를 지정합니다.
 
 `pszBackupPath`
 
-파일 내 바꾸기를 할 때 `nFlags`에 FLAG\_REPLACE\_BACKUP이 포함되어 있으면 백업 폴더를 지정합니다.
+파일에서 바꾸기를 할 때 `nFlags`에 FLAG\_REPLACE\_BACKUP이 포함되어 있으면 백업 폴더를 지정합니다.
 
 `pszFilesToIgnore`
 

@@ -4,6 +4,8 @@
 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw)
 消息。
 
+光标后面与字符串字符数相同的字符会被改写，最多到行尾。如果选择了文本，则先删除所选文本，然后改写其后面的字符。垂直选区和多个选区只会被替换。
+
 ```cpp
 void Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```

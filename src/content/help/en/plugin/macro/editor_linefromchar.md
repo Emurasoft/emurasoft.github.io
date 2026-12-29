@@ -2,7 +2,7 @@
 
 Retrieves the index of the line that contains the specified character index
 (the serial position). A character index is the zero-based index of the
-character from the beginning of the entire text. You can use this inline function or explicitly send the
+character from the beginning of the entire text. Newlines are also counted: CR+LF counts as two characters, and CR only or LF only counts as one. You can use this inline function or explicitly send the
 [EE\_LINE\_FROM\_CHAR](../message/ee_line_from_char)
 message.
 

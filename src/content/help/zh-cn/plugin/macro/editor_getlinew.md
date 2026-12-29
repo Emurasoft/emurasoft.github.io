@@ -28,7 +28,7 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 
 `yLine`
 
-指定要检索的文本的行号。
+指定要检索的文本的行号（从零开始）。该行必须存在。
 
 `pBuf`
 
@@ -45,7 +45,7 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 | 值 | 含义 |
 | --- | --- |
 | FLAG\_LOGICAL | 指定 `yLine` 参数使用逻辑坐标。如果未指定，则使用显示坐标。 |
-| FLAG\_WITH\_CRLF | 在文本中添加返回码。 |
+| FLAG\_WITH\_CRLF | 在文本中添加换行符。 |
 
 该参数的高位字被忽略。目标文档由 `hDoc` 参数指定。
 

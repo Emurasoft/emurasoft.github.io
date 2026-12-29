@@ -1,6 +1,6 @@
 # Editor\_GetStatusW
 
-Retrieves the Unicode text displayed on the status bar. You can use this
+Retrieves the last message that was displayed on the status bar, as a Unicode string. The size of the file and the number of lines that EmEditor displays after it opens a file are not retrieved. You can use this
 inline function or explicitly send the [EE\_GET\_STATUSW message](../message/ee_get_statusw).
 
 ```cpp
@@ -28,7 +28,7 @@ the size of the buffer enough to retrieve the string.
 ## Return Values
 
 Returns the size of the buffer in characters enough to retrieve the string
-including the terminating null character.
+including the terminating null character. If the status bar is hidden, the return value is 0.
 
 ## Examples
 

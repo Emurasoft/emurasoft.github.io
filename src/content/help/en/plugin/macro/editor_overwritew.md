@@ -5,6 +5,8 @@ existing string. You can use this inline function or explicitly send the
 [EE\_INSERT\_STRINGW](../message/ee_insert_stringw)
 message.
 
+As many characters after the cursor as the string has are overwritten, up to the end of the line. If text is selected, the selection is deleted first, and then the characters after it are overwritten. A vertical selection and multiple selections are only replaced.
+
 ```cpp
 void Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = false );
 ```

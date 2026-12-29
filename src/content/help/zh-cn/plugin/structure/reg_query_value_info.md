@@ -45,7 +45,7 @@ typedef struct _REG_QUERY_VALUE_INFO {
 
 `dwType`
 
-按 lpData 参数用下列值之一来指定被指向的数据类型。
+用下列值之一来指定 lpData 参数指向的数据类型。
 
 | 值 | 含义 |
 | --- | --- |
@@ -67,7 +67,7 @@ typedef struct _REG_QUERY_VALUE_INFO {
 
 | 值 | 含义 |
 | --- | --- |
-| REG\_QUERY\_DEFAULT | 检索默认值而不是当前值。仅当 `dwKey` 是 EEREG\_COMMON 并且 `dwType` 是 REG\_DWORD 时才支持。 |
+| REG\_QUERY\_DEFAULT | 检索默认值而不是当前值。仅当 `dwKey` 是 EEREG\_COMMON 并且 `dwType` 是 REG\_DWORD 时才支持。支持 Version 25.1.3 或之后的版本。 |
 
 ## 版本
 

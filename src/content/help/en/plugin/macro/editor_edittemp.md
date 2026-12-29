@@ -15,7 +15,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `pszTempText`
 
-Specifies temporary text on memory that you want to open as a new document.
+Specifies temporary text on memory that you want to open as a new document. NULL is not allowed. Specify an empty string (`L""`) to open an empty document.
 
 `pszTitle`
 
@@ -27,11 +27,11 @@ Specifies the path and file name of the icon that you want to use as a new docum
 
 `pszConfig`
 
-Specifies the name of the configuration that the new document should use.
+Specifies the name of the configuration that the new document should use. If this is NULL or the configuration does not exist, the configuration for new files is used.
 
 `nEncoding`
 
-Specifies the encoding of the file. The encoding constants are listed in ["EmEditor Macro Reference: Encoding Constants".](../../macro/const/const_encoding)
+Specifies the encoding of the file. The encoding constants are listed in ["EmEditor Macro Reference: Encoding Constants".](../../macro/const/const_encoding) If this is 0, the encoding for new files is used.
 
 `pptInitialCaret`
 
@@ -44,7 +44,7 @@ Specifies one of the following values.
 | Value | Meaning |
 | --- | --- |
 | TEMP\_INFO\_OPEN | Opens a temporary text. |
-| TEMP\_INFO\_NO\_ID | Opens a temporary text without setting an ID. A document opened with this flag can be saved to a file when a user selects **Save As** on the **File** menu. The title and the icon are ignored. |
+| TEMP\_INFO\_NO\_ID | Opens a temporary text without setting an ID. A document opened with this flag can be saved to a file when a user selects **Save As** on the **File** menu. The title and the icon are ignored. Supported on Version 25.4.3 or later. |
 
 ## Return Values
 

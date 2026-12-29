@@ -18,7 +18,7 @@ size_t Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 
 `pBuf`
 
-指定指標至緩衝區來檢索組態清單。在這個緩衝區內，由一個空字元分隔的可用的組態清單會被檢索。兩個空字元會被新增到組態清單末尾。如果 `cchBuf` 為 0，`pBuf` 可以是 NULL。
+指定指標指向緩衝區來檢索組態清單。在這個緩衝區內，由一個空字元分隔的可用的組態清單會被檢索。兩個空字元會被新增到組態清單末尾。如果 `cchBuf` 為 0，`pBuf` 可以是 NULL。
 
 ## 返回值
 

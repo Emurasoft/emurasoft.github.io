@@ -1,6 +1,6 @@
 # EE\_GET\_STATUSA
 
-檢索顯示在狀態列上的 ANSI 文字。您能明確地傳送該訊息或用 [Editor\_GetStatusA 內嵌函式](../macro/editor_getstatusa)。
+以 ANSI 字串檢索最後顯示在狀態列上的訊息。EmEditor 在開啟檔案後顯示的檔案大小和行數不會被檢索。您能明確地傳送該訊息或用 [Editor\_GetStatusA 內嵌函式](../macro/editor_getstatusa)。
 
 ```cpp
 EE_GET_STATUSA

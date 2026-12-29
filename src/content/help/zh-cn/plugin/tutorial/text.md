@@ -45,6 +45,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+请仅在没有应用筛选器并且文档没有标题行时使用这种方法。`Editor_GetTextW` 还会返回 CSV 文档的标题行和被筛选器隐藏的行，但 `EEID_EDIT_SELECT_ALL` 不会选择它们，因此它们会在文档中出现两次。
+
 如果要将一个字符串替换为另一个字符串，使用函数 [`Editor_FindReplace`](../macro/editor_findreplace) 更简单，也更快。请只在搜索无法完成更改时才使用整个文本。对于 1 GB 的文件，这样的副本需要超过 2 GB 的内存，因此如果文件可能很大，请按[行](lines)处理。
 
 ## 文本中的换行符

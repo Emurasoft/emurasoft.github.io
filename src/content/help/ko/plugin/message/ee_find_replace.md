@@ -20,7 +20,7 @@ lParam = (LPARAM) (FIND_REPLACE_INFO*) pFindReplaceInfo;
 
 ## 반환 값
 
-검색한 문자열을 찾으면 S\_OK를, 찾지 못하면 S\_FALSE를 반환합니다. 오류가 발생하면 반환 값은 음수 값입니다. 음수 값에는 사용자가 검색을 취소한 경우의 E\_ABORT와 심각한 오류가 발생한 경우의 E\_FAIL이 있습니다. 구조체의 `cbSize` 멤버가 올바르지 않거나 FLAG\_REPLACE\_ALL 없이 일괄 바꾸기를 지정한 경우에도 E\_FAIL을 반환합니다. 지정한 플래그를 함께 사용할 수 없으면 E\_INVALIDARG를 반환합니다.
+검색한 문자열을 찾으면 S\_OK를, 찾지 못하면 S\_FALSE를 반환합니다. 오류가 발생하면 반환 값은 음수 값입니다. 음수 값에는 사용자가 검색을 취소한 경우의 E\_ABORT와 심각한 오류가 발생한 경우의 E\_FAIL이 있습니다. 구조체의 `cbSize` 멤버가 올바르지 않거나 FLAG\_REPLACE\_ALL 없이 일괄 바꾸기를 지정한 경우에도 E\_FAIL을 반환합니다. 지정한 플래그를 함께 사용할 수 없으면 E\_INVALIDARG를 반환합니다. FLAG\_FIND\_SELECT\_ALL을 지정했는데 다중 선택을 사용하지 않도록 설정되어 있는 경우에도 E\_INVALIDARG를 반환합니다. FLAG\_FIND\_SEL\_ONLY를 지정했는데 아무것도 선택되지 않은 경우에는 E\_NO\_SELECTION을 반환합니다. 빠른 보기 모드에서 바꿀 문자열을 지정한 경우, 편집을 사용하도록 설정하지 않으면 반환 값은 E\_NOTIMPL입니다.
 
 ## 버전
 

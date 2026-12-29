@@ -19,7 +19,7 @@ UINT Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
 
 ## 返回值
 
-返回命令 ID 來執行該外掛程式。
+返回用於執行該外掛程式的命令 ID。
 
 ## 範例
 
