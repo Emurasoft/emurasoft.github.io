@@ -14,7 +14,7 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 `iDestMode`
 
-指定要将当前文档转换为 CSV 格式的索引。0 表示固定宽度的列格式（非 CSV）。1 表示“自定义”对话框中 “CSV” 页面上的第一个定义的格式（默认情况下是“逗号分隔”）。
+指定要将当前文档转换为的 CSV 格式的索引。0 表示固定宽度的列格式（非 CSV）。1 表示 **自定义** 对话框的 **CSV 格式** 页面上定义的第一个格式（默认情况下是“逗号分隔”）。
 
 `nFlags`
 
@@ -38,6 +38,8 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 ## 返回值
 
 返回值是 HRESULT：如果消息成功，则为 S\_OK (0)；如果失败，则为错误值。
+
+在快速查看模式下，返回值为 E\_NOTIMPL。
 
 ## 示例
 

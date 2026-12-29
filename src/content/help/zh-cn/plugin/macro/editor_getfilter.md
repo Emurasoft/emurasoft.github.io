@@ -23,11 +23,11 @@ int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, 
 
 `cchFilter`
 
-用字符数指定检索筛选字符串的缓冲区的大小。
+用字符数指定检索筛选字符串的缓冲区的大小。缓冲区必须足够容纳整个字符串和终止空字符。字符串不会被截断。
 
 `piColumn`
 
-指定指针指向整数来检索用筛选器过滤的文本的列索引。如果筛选文档的所有列，即搜索“一整行”而非特定的列，那么这个索引值是 -1。
+指定指针指向整数来检索应用筛选器的文本的列索引（从零开始）。如果筛选器搜索整行，那么这个索引值是 -1；如果用 `pxBegin` 和 `pxEnd` 指定了范围，那么这个索引值是 -2。
 
 `pnFlags`
 
@@ -45,7 +45,7 @@ int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, 
 | FLAG\_FIND\_LF\_ONLY | 匹配换行符为“仅 LF”的行。此标志必须与 FLAG\_FIND\_MATCH\_NL 结合使用。 |
 | FLAG\_FIND\_LINK\_FILE | 指定 `pszFilter` 是链接文件的文件路径，该链接文件包含多个由换行符分隔的搜索字符串。如果一行中包含制表符，则搜索字符串是第一个不包含制表符的字符串。 `pszFilter` 可能是 EmEditor 安装路径的相对路径。它可能包含环境变量，例如 %USERPROFILE%。 |
 | FLAG\_FIND\_MATCH\_NL | 匹配指定的换行符。此标志应与 FLAG\_FIND\_CR\_ONLY，FLAG\_FIND\_CR\_LF，FLAG\_FIND\_LF\_ONLY，和/或 FLAG\_FIND\_NL\_OTHERS 结合使用。 |
-| FLAG\_FIND\_NEGATIVE | 显示筛选工具栏并排除与指定字符串匹配的行。 |
+| FLAG\_FIND\_NEGATIVE | 排除与指定字符串匹配的行。 |
 | FLAG\_FIND\_NL\_OTHERS | 匹配没有换行符的行。这些行包括文件的最后一行以及非常长的行，例如继续到下一行而没有换行符的行。此标志必须与 FLAG\_FIND\_MATCH\_NL 结合使用。 |
 | FLAG\_FIND\_NUMBER\_RANGE | 匹配数字范围。此标志不能与 FLAG\_FIND\_ESCAPE 或 FLAG\_FIND\_REG\_EXP 合用。 |
 | FLAG\_FIND\_ONLY\_WORD | 整个单词需匹配。 |

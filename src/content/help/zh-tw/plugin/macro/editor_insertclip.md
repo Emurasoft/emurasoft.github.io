@@ -19,17 +19,18 @@ UINT Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 `iPos`
 
-在剪貼簿記錄上指定舊的位置。
+指定要在剪貼簿記錄中插入文字的位置。如果該位置不存在，文字會被新增到末尾。
 
 `nFlags`
 
-指定要插入或刪除的剪貼簿的格式。
+指定要插入的文字的格式。
 
 | 值 | 含義 |
 | --- | --- |
 | SEL\_TYPE\_CHAR | 剪貼簿格式是標準文字。 |
 | SEL\_TYPE\_LINE | 剪貼簿格式是文字行。 |
 | SEL\_TYPE\_BOX | 剪貼簿格式是文字的垂直選區。 |
+| SEL\_TYPE\_CELL | 剪貼簿格式是 CSV 文件的儲存格。 |
 
 ## 返回值
 

@@ -16,7 +16,7 @@
 
 ## 替换每个选区
 
-[`Editor_InsertStringW`](../macro/editor_insertstringw) 会一次更改所有选区：
+[`Editor_InsertW`](../macro/editor_insertw) 会一次更改所有选区：
 
 - 如果字符串不包含换行符，则每个选区都会替换为该字符串。
 - 如果字符串的行数与选区的数量相同，则每个选区对应其中一行。对于垂直选区，其中的每一行对应字符串中的一行。
@@ -33,7 +33,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	pt = { 5, 2 };
 	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
 
-	Editor_InsertStringW( hwndView, L"X\nY\nZ", true );   // 字符串中的每一行对应垂直选区中的一行
+	Editor_InsertW( hwndView, L"X\nY\nZ", true );   // 字符串中的每一行对应垂直选区中的一行
 }
 ```
 
@@ -83,7 +83,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		std::vector<WCHAR> buf( nSize + 1 );
 		Editor_GetSelTextW( hwndView, nSize, buf.data() );
 		const std::wstring str = L"[" + std::to_wstring( i + 1 ) + L":" + buf.data() + L"]";
-		Editor_InsertStringW( hwndView, str.c_str(), true );
+		Editor_InsertW( hwndView, str.c_str(), true );
 	}
 	Editor_Info( hwndView, EI_COMBINE_HISTORY, FALSE );
 }
@@ -92,7 +92,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - 循环从最后一个选区开始，因此更改不会移动尚未处理的选区。
 - [`SEL_INFO`](../structure/sel_info) 的字段是逻辑坐标 (`POS_LOGICAL_W`)。
 - `EI_COMBINE_HISTORY` 会合并这些更改。只需撤消一次，即可恢复文本。
-- `GetSelections` 会忽略垂直选区。请用 `Editor_GetSelTextW` 读取垂直选区的文本，更改其中的各行，然后用 `Editor_InsertStringW` 写入。
+- `GetSelections` 会忽略垂直选区。请用 `Editor_GetSelTextW` 读取垂直选区的文本，更改其中的各行，然后用 `Editor_InsertW` 写入。
 
 ## 选择所有匹配项
 

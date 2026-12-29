@@ -24,6 +24,9 @@ lParam = 0;
 | E\_DOCUMENT\_2\_NOT\_FOUND | 두 번째 문서를 찾을 수 없습니다. |
 | E\_FAIL | 지정되지 않은 오류입니다. |
 | E\_NOT\_MDI | 탭을 사용하도록 설정해야 합니다. |
+| E\_ABORT | 사용자가 중단했습니다. |
+| E\_INVALIDARG | 플래그의 조합이 올바르지 않습니다. |
+| S\_OK | 비교가 재설정되었습니다(COMPARE\_RESET). |
 | S\_DIFF | 두 문서가 동일하지 않습니다. |
 | S\_MATCHED | 두 문서가 동일합니다. |
 | S\_MATCHED\_IGNORED | 무시한 부분을 제외하면 두 문서가 동일합니다. |

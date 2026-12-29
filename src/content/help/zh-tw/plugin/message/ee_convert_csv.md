@@ -18,6 +18,8 @@ lParam = 0;
 
 如果成功，返回值為 S\_OK。
 
+在快速檢視模式中，返回值為 E\_NOTIMPL。
+
 ## 版本
 
 支援 EmEditor Professional 19.8 或之後的版本。

@@ -45,7 +45,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	for( UINT_PTR y = Editor_GetLines( hwndView, POS_LOGICAL_W ); y-- > 0; ){
 		POINT_PTR pt = { 0, (LONG_PTR)y };
 		Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, FALSE );
-		Editor_InsertStringW( hwndView, L"> ", true );
+		Editor_InsertW( hwndView, L"> ", true );
 	}
 	Editor_Info( hwndView, EI_COMBINE_HISTORY, FALSE );
 	Editor_Redraw( hwndView, TRUE );

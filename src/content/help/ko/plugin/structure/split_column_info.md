@@ -66,7 +66,7 @@ sizeof( SPLIT\_COLUMN\_INFO )를 지정합니다.
 
 `anColumns`
 
-0부터 시작하는 열 인덱스를 포함하는 정수 배열을 지정합니다.
+0부터 시작하는 열 인덱스를 오름차순으로 포함하는 정수 배열을 지정합니다.
 
 `nNumOfColumns`
 

@@ -50,11 +50,11 @@ nFlags メンバーが HISTORY\_INSERT\_STRING を含む場合、このメンバ
 
 `nChar`
 
-nFlags メンバーが HISTORY\_BACK\_SPACE または HISTORY\_DELETE\_CHAR を含む場合、このメンバーは削除された文字を含みます。
+種類が HISTORY\_INSERT\_CHAR の場合、このメンバーは挿入された文字を含みます。種類が HISTORY\_BACK\_SPACE または HISTORY\_DELETE\_CHAR の場合、このメンバーは削除された文字を含みます。
 
 `pszString`
 
-nFlags メンバーが HISTORY\_DELETE\_STRING を含む場合、このメンバーは削除された文字列を含みます。
+種類が HISTORY\_DELETE\_STRING の場合、このメンバーは削除された文字列を含みます。種類が HISTORY\_INSERT\_STRING の場合、このメンバーは挿入された文字列を含むことがありますが、操作によっては空になります。挿入されたテキストを取得するには、`ptTop` と `ptBottom` を使用してください。
 
 ## バージョン
 

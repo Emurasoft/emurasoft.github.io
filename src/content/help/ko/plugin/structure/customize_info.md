@@ -319,7 +319,8 @@ GetProfileBinary( EEREG_CONFIG, szConfig, L"Cust", (LPBYTE)&cust, SIZE_OF_CUSTOM
 | `m_nCrLfWrite` | 0: 변경하지 않음, 1: CR+LF, 2: CR만, 3: LF만 |
 | `m_nCheckFileChanged` | `CHECK_FILE_CHANGED_NONE`, `CHECK_FILE_CHANGED_PROMPT`, `CHECK_FILE_CHANGED_AUTO`, `CHECK_FILE_CHANGED_EXCLUSIVE` |
 | `m_bytePromptCrLf` | `PROMPT_CRLF_NONE`, `PROMPT_CRLF_PROMPT`, `PROMPT_CRLF_NO_BINARY` |
-| `m_byteDetectSV` | 1(CSV), 2(TSV), 4(사용자 정의 구분 기호)의 조합 |
+| `m_byteDetectSV` | **CSV 형식** 목록의 처음 8개 형식에 각각 한 비트씩 해당합니다. 기본 목록에서는 1이 CSV, 2가 TSV, 4가 사용자 정의 구분 기호입니다 |
+| `m_nMaxFindHilite` | **검색 색상** 수에서 1을 뺀 값. -1은 검색 색상을 사용하지 않음을 의미합니다 |
 | `m_byteUntitled` | `UNTITLED_NAME`, `UNTITLED_NO_SEQ_NUM`의 조합 |
 | `m_byteDeleteSpaceEnd` | `DELETE_SPACE_END_NO`, `DELETE_SPACE_END_YES`, `DELETE_SPACE_END_EXCEPT_CURSOR` |
 | `m_bRenameBackup` | `RENAME_BACKUP_ENABLED`, `RENAME_BACKUP_DATETIME`, `BACKUP_ATTR_HIDDEN`, `BACKUP_ATTR_READONLY`의 조합 |

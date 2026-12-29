@@ -38,7 +38,7 @@ HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMa
 | NUM\_FLAG\_HEXADECIMAL | 以十六进制形式插入数字。 |
 | NUM\_FLAG\_OCTAL | 以八进制形式插入数字。 |
 | NUM\_FLAG\_BINARY | 以二进制形式插入数字。 |
-| NUM\_FLAG\_OTHER | 插入字符而不是数字。从 `pszFirst` 参数中指定的数字开始，此选项插入用在 `pszInc` 参数中指定的 Unicode 值的增量的连续字符。每行只能插入一个字符。 |
+| NUM\_FLAG\_OTHER | 插入字符而不是数字。从 `pszFirst` 参数中指定的字符开始，此选项按照 `pszInc` 参数中指定的 Unicode 值的增量插入连续字符。每行只能插入一个字符。 |
 
 ## 返回值
 

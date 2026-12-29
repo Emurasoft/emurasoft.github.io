@@ -18,15 +18,17 @@ BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* plfi, LPCWSTR szFileName
 
 `plfi`
 
-指针指向一个 [LOAD\_FILE\_INFO\_EX 或 LOAD\_FILE\_INFO\_EX\_V2](../structure/load_file_info) 结构。使用 LOAD\_FILE\_INFO\_EX\_V2 来指定初始光标位置。如果该参数为空 (NULL)，Editor\_LoadFileW 会通过属性中预设的方式打开一个文件。
+指针指向一个 [LOAD\_FILE\_INFO\_EX 或 LOAD\_FILE\_INFO\_EX\_V2](../structure/load_file_info) 结构。使用 LOAD\_FILE\_INFO\_EX\_V2 来指定初始光标位置。如果该参数为空 (NULL)，Editor\_LoadFileW 会使用配置的设置，并且该文件会取代活动文档。
 
 `szFileName`
 
-指定一个完整路径文件名称。如果指定了一个不存在的文件，Editor\_LoadFileW 会失败。
+指定一个完整路径文件名称。如果该文件不存在，EmEditor 会以此名称创建一个空文件。如果 `plfi` 不是 NULL，EmEditor 会先询问用户；如果用户取消，Editor\_LoadFileW 会失败。如果你不希望这样，请先检查该文件是否存在。
 
 ## 返回值
 
 如果文件成功打开，返回值就不是零。如果文件无法打开，返回值是零。
+
+如果 `plfi` 是 NULL 并且该文件已经打开，EmEditor 会激活其文档，但返回值是零。
 
 ## 示例
 

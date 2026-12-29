@@ -23,7 +23,7 @@ typedef struct _ACTIVE_STRING_INFO {
 
 `cchBuf`
 
-用字符数指定缓冲区大小。
+用字符数指定缓冲区大小。如果缓冲区太小，它会接收到空字符串。
 
 `nFlags`
 

@@ -34,7 +34,7 @@ If a batch search is specified, this parameter specifies a pointer to the array 
 
 ## Return Value
 
-Returns FALSE if the user aborts, or TRUE if not.
+Returns TRUE if successful, or FALSE if the user aborts or an error occurs.
 
 ## Version
 

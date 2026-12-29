@@ -32,7 +32,7 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 | JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | 兩個分割的字串都符合。 |
 | JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1 符合分割的 Key2。 |
 | JOIN\_FLAG\_FUZZY | 使用模糊比對。 此旗標不能與 JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 或 JOIN\_FLAG\_MATCH\_SPLIT\_ONE 結合使用。此旗標會使過程變慢。 |
-| JOIN\_FLAG\_SWAP | Key1 和 Key2 互換，如果還指定了 JOIN\_FLAG\_CONTAIN，JOIN\_FLAG\_START\_WITH，或 JOIN\_FLAG\_END\_WITH。 |
+| JOIN\_FLAG\_SWAP | Key1 和 Key2 互換，如果還指定了 JOIN\_FLAG\_CONTAIN，JOIN\_FLAG\_START\_WITH，JOIN\_FLAG\_END\_WITH，或 JOIN\_FLAG\_MATCH\_SPLIT\_ONE。 |
 
 `pszDocument1`
 
@@ -64,7 +64,7 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 
 `piDocument3`
 
-這個欄位將充滿輸出文件的索引，當函式返回時。如果這個值為 NULL，這個欄位會被忽略。
+當函式返回時，這個欄位會被填入輸出文件的索引，從零開始。如果這個值為 NULL，這個欄位會被忽略。
 
 ## 返回值
 
@@ -81,6 +81,8 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 | E\_SELECT\_COLUMN\_NOT\_FOUND | 無法在選擇的字串中找到指定欄。 |
 | E\_DIFFERENT\_CSV\_MODE | 不同的 CSV 模式。 |
 | E\_NOT\_MDI | 必須啟用 Tab。 |
+| E\_FILTER\_NOT\_SUPPORTED | 其中一個文件已套用篩選。 |
+| E\_INVALIDARG | 旗標的組合無效。 |
 | E\_WRITE\_TEMP\_FILE | 臨時檔案寫入錯誤。 |
 | E\_ABORT | 被使用者中止。 |
 | E\_FAIL | 未指定的錯誤。 |

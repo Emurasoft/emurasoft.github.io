@@ -25,6 +25,8 @@ Specifies one of the following values.
 
 The return value is not used.
 
+Nothing happens if the document is opened in disk-based mode (EI\_IS\_LARGE\_DOC returns TRUE) or in Fast View mode.
+
 ## Examples
 
 The following example displays the outline guide, and hides it when the plug-in is run again.

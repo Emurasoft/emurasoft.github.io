@@ -24,7 +24,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_SCROLL\_DONT\_CARE | カーソル位置はウィンドウ内のスクロールの量がもっとも少なくなる位置になります。 |
 | POS\_SCROLL\_CENTER | カーソル位置がウィンドウの中央になるようにします。 |
 | POS\_SCROLL\_TOP | カーソル位置がウィンドウの最上部になるようにします。 |
-| POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER または POS\_SCROLL\_TOP とともに使用します。新しいカーソル位置が既に表示されている場合でもスクロールします。 |
+| POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER または POS\_SCROLL\_TOP とともに使用します。新しいカーソル位置が既に表示されている場合でもスクロールします。Version 26.5.3 以前では、高速ビュー モードを除き、POS\_SCROLL\_CENTER とこのフラグを指定すると、カーソル位置がウィンドウの一番上に移動します。 |
 
 `bExtend`
 
@@ -37,8 +37,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 戻り値
 
-成功すると `S_OK` を返します。指定した位置が正しくない場合は `E_INVALIDARG` を返します。
+成功すると `S_OK` を返します。指定したセルの位置が正しくない場合は `E_INVALIDARG` を返します。指定した行が存在しない場合、カーソルは移動しませんが、`S_OK` を返します。
 
 ## バージョン
 
-Version 4.00 以上で利用できます。ただし、bExtend パラメーターは、Version 4.03 以上で追加されました。POS\_SCROLL\_DONT\_CARE、POS\_SCROLL\_CENTER、POS\_SCROLL\_TOP フラグは Version 6.00 で追加されました。
+Version 4.03 以上で利用できます。POS\_SCROLL\_DONT\_CARE、POS\_SCROLL\_CENTER、POS\_SCROLL\_TOP フラグは Version 6.00 で、POS\_SCROLL\_ALWAYS フラグは Version 7.00.4 で追加されました。

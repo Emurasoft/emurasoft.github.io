@@ -26,7 +26,7 @@ void Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 
 ## 範例
 
-以下範例會顯示所有開啟的文件的組態。
+以下範例會顯示所有索引標籤的文件的組態。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

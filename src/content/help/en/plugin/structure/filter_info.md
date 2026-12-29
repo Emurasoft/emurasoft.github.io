@@ -31,14 +31,14 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. |
 | FLAG\_FIND\_KEEP\_PREVIOUS | Specifies the EE\_FILTER message should not clear the existing filter before applying the new filter. This flag is used when you want to create multiple levels of the filter. |
 | FLAG\_FIND\_LOGICAL\_OR | Specifies a logical disjunction (logical OR) to the previous level in case of multiple levels of the filter. |
-| FLAG\_FIND\_NEGATIVE | Shows the Filter toolbar and excludes the lines that match the specified string. |
+| FLAG\_FIND\_NEGATIVE | Excludes the lines that match the specified string. |
 | FLAG\_FIND\_ONLY\_WORD | Searches only words. |
 | FLAG\_FIND\_REG\_EXP | Uses a regular expression. |
 | FLAG\_FIND\_REMOVE\_LAST | Removes the last added filter level. |
 
 `iColumn`
 
-Specifies the index of the column of the text you want to search, or -1 if you want to search whole lines, or -2 if you want to specify the beginning and end of the text in characters as `xBegin` and `xEnd`.
+Specifies the zero-based index of the column of the text you want to search, or -1 if you want to search whole lines, or -2 if you want to specify the beginning and end of the text in characters as `xBegin` and `xEnd`.
 
 `pszFilter`
 

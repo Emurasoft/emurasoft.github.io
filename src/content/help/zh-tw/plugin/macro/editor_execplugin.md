@@ -46,7 +46,7 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 ## 返回值
 
-如果外掛程式已執行，返回值為 S\_OK。如果找不到外掛程式，返回值為 E\_CANNOT\_FIND\_PLUGIN。如果指定 PLUGIN\_FLAG\_USER\_MSG 而外掛程式沒有匯出 PlugInProc 函式，返回值為 E\_NOTIMPL。
+如果找到外掛程式，返回值為 S\_OK。使用 PLUGIN\_FLAG\_EXEC\_COMMAND 時，即使外掛程式的命令已停用而沒有執行任何動作，返回值也是如此。如果外掛程式沒有載入到 EmEditor 中，返回值為 E\_CANNOT\_FIND\_PLUGIN。如果指定 PLUGIN\_FLAG\_USER\_MSG 而外掛程式沒有匯出 PlugInProc 函式，返回值為 E\_NOTIMPL。
 
 ## 範例
 

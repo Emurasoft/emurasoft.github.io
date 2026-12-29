@@ -32,7 +32,7 @@ Specifies the string to be inserted.
 
 ## Return Values
 
-The return value is S\_OK. If INSERT\_STRING\_BSTR is specified and the string contains a null character while the document is not opened in a binary encoding, nothing is inserted and the return value is E\_NULL\_FOUND.
+The return value is S\_OK, even if the document is read-only and nothing is inserted. In Fast View mode, the return value is E\_NOTIMPL if editing is not enabled, or another error value if the string cannot be inserted. If INSERT\_STRING\_BSTR is specified and the string contains a null character while the document is not opened in a binary encoding, nothing is inserted and the return value is E\_NULL\_FOUND.
 
 ## Version
 

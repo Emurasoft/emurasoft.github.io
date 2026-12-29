@@ -16,13 +16,13 @@ void CMyFrame::OnCommand( HWND hwndView )
 	std::wstring str = L"\"";
 	str += buf.data();
 	str += L"\"";
-	Editor_InsertStringW( hwndView, str.c_str(), true );
+	Editor_InsertW( hwndView, str.c_str(), true );
 }
 ```
 
 許多函式都以這種方式使用：先以大小 0 呼叫函式，函式會傳回緩衝區所需的大小。然後再以緩衝區呼叫一次。無論文字有多長，這種方式都很安全。
 
-[`Editor_InsertStringW`](../macro/editor_insertstringw) 會取代選取的文字。如果沒有選取任何文字，則會依照編輯器目前的模式插入或覆寫。[`Editor_InsertW`](../macro/editor_insertw) 一律會插入。
+[`Editor_InsertW`](../macro/editor_insertw) 會取代選取的文字。如果沒有選取任何文字，則會插入文字。[`Editor_InsertStringW`](../macro/editor_insertstringw) 的作用相同，但在覆寫模式下，也會覆寫游標或選取範圍之後的字元。
 
 ## 變更全部文字
 
@@ -41,7 +41,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		else strOut += *p;
 	}
 	Editor_ExecCommand( hwndView, EEID_EDIT_SELECT_ALL );
-	Editor_InsertStringW( hwndView, strOut.c_str(), true );
+	Editor_InsertW( hwndView, strOut.c_str(), true );
 }
 ```
 

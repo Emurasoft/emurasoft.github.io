@@ -59,7 +59,7 @@ EmEditor 存储处理到 rebar 窗口中当在 EE\_TOOLBAR\_OPEN 消息处理器
 
 `nID`
 
-为工具栏指定一个 ID。
+打开工具栏时，EmEditor 会将此字段设置为新工具栏的 ID。在事件中，此字段是该工具栏的 ID。
 
 `nFlags`
 

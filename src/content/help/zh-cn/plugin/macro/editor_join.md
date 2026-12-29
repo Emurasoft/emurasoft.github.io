@@ -64,7 +64,7 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 
 `piDocument3`
 
-这个字段将充满输出文档的索引，当函数返回时。如果这个值为 NULL，这个字段会被忽略。
+函数返回时，这个字段会包含输出文档的索引（从零开始）。如果这个值为 NULL，这个字段会被忽略。
 
 ## 返回值
 
@@ -81,6 +81,8 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 | E\_SELECT\_COLUMN\_NOT\_FOUND | 无法在选择的字符串中找到指定列。 |
 | E\_DIFFERENT\_CSV\_MODE | 不同的 CSV 模式。 |
 | E\_NOT\_MDI | 必须启用 Tab。 |
+| E\_FILTER\_NOT\_SUPPORTED | 其中一个文档正在应用筛选器。 |
+| E\_INVALIDARG | 标志的组合无效。 |
 | E\_WRITE\_TEMP\_FILE | 临时文件写入错误。 |
 | E\_ABORT | 被用户中止。 |
 | E\_FAIL | 未指定的错误。 |

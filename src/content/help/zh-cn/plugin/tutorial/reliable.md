@@ -53,6 +53,8 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 }
 ```
 
+如果用户选择 **撤消**，`EVENT_CHANGE` 会再次发生，示例会再次替换文本。用户无法撤消这样的更改。请仅在文本绝不能包含原来的字符时这样做。
+
 ## 在 EmEditor 空闲时执行工作
 
 有些事件在每次按键时都会发生。请只记录发生了更改，然后在发生 `EVENT_IDLE` 时执行工作。

@@ -132,6 +132,10 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 		}
 	}
 	if( nEvent & EVENT_CLOSE_FRAME ){
+		if( m_nBarID != 0 ){   // the plug-in is being unloaded
+			Editor_CustomBarClose( m_hWnd, m_nBarID );
+			WriteProfileInt( L"Open", TRUE );   // open the bar again when the plug-in is loaded again
+		}
 		UnregisterClass( L"MyPluginBar", EEGetInstanceHandle() );   // fails if another window still has the bar, which is not a problem
 	}
 	if( m_nBarID != 0 && ( nEvent & ( EVENT_CHANGE | EVENT_DOC_SEL_CHANGED | EVENT_FILE_OPENED ) ) ){

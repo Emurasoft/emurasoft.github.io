@@ -25,7 +25,7 @@ typedef struct _GET_COLOR_INFO {
 
 `nIndex`
 
-\[in\] 指定索引來檢索顏色。如果 bFind 是 FALSE，索引必須低於 MAX\_SMART\_COLOR。
+\[in\] 指定索引來檢索顏色。如果 bFind 是 FALSE，索引必須小於 MAX\_SMART\_COLOR。如果 bFind 是 TRUE，索引 0 表示尋找的顏色，1 或更大的索引表示醒目提示的搜尋字串的顏色。
 
 `clrText`
 

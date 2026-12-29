@@ -16,7 +16,7 @@
 
 ## 取代每個選取範圍
 
-[`Editor_InsertStringW`](../macro/editor_insertstringw) 會一次變更所有選取範圍：
+[`Editor_InsertW`](../macro/editor_insertw) 會一次變更所有選取範圍：
 
 - 不含換行字元的字串會取代每一個選取範圍。
 - 如果字串的行數與選取範圍的數目相同，每個選取範圍會分別取得一行。如果是垂直選取，選取範圍的每一行會分別取得一行。
@@ -33,7 +33,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	pt = { 5, 2 };
 	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
 
-	Editor_InsertStringW( hwndView, L"X\nY\nZ", true );   // 字串的每一行對應垂直選取範圍的每一行
+	Editor_InsertW( hwndView, L"X\nY\nZ", true );   // 字串的每一行對應垂直選取範圍的每一行
 }
 ```
 
@@ -83,7 +83,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		std::vector<WCHAR> buf( nSize + 1 );
 		Editor_GetSelTextW( hwndView, nSize, buf.data() );
 		const std::wstring str = L"[" + std::to_wstring( i + 1 ) + L":" + buf.data() + L"]";
-		Editor_InsertStringW( hwndView, str.c_str(), true );
+		Editor_InsertW( hwndView, str.c_str(), true );
 	}
 	Editor_Info( hwndView, EI_COMBINE_HISTORY, FALSE );
 }
@@ -92,7 +92,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - 迴圈從最後一個選取範圍開始，因此變更不會移動尚未處理的選取範圍。
 - [`SEL_INFO`](../structure/sel_info) 的欄位是邏輯座標 (`POS_LOGICAL_W`)。
 - `EI_COMBINE_HISTORY` 會合併所有變更。只要復原一次，就能還原文字。
-- `GetSelections` 會忽略垂直選取。請使用 `Editor_GetSelTextW` 讀取垂直選取的文字，變更其中的各行，然後使用 `Editor_InsertStringW` 寫入。
+- `GetSelections` 會忽略垂直選取。請使用 `Editor_GetSelTextW` 讀取垂直選取的文字，變更其中的各行，然後使用 `Editor_InsertW` 寫入。
 
 ## 選取所有相符項目
 

@@ -25,6 +25,9 @@ The return value can be one of the following values. The return value is a negat
 | E\_DOCUMENT\_2\_NOT\_FOUND | Cannot find the second document. |
 | E\_FAIL | Unspecified error. |
 | E\_NOT\_MDI | Tabs must be enabled. |
+| E\_ABORT | Aborted by a user. |
+| E\_INVALIDARG | The combination of flags is not valid. |
+| S\_OK | The comparison was reset (COMPARE\_RESET). |
 | S\_DIFF | Two documents are NOT identical. |
 | S\_MATCHED | Two documents are identical. |
 | S\_MATCHED\_IGNORED | Two documents are identical except for ignored places. |

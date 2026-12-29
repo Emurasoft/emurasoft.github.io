@@ -21,9 +21,11 @@ and the quoted line margin size are different, the larger margin will be
 returned. If lines are wrapped by the window size, the return value will
 depend on the current window size.
 
+If lines are not wrapped, the return value is not a margin. It depends on the widest line displayed so far.
+
 ## Examples
 
-The following example displays the number of characters after which lines are wrapped.
+The following example displays the number of characters after which lines are wrapped. Use it when lines are wrapped.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

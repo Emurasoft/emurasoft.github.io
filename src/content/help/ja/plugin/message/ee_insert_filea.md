@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCSTR) szFileName;
 
 `pLoadFileInfo`
 
-[LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULLを指定すると、プロパティで設定された既定値で開きます。
+[LOAD\_FILE\_INFO\_EX 構造体](../structure/load_file_info) へのポインターを指定します。NULL を指定すると、現在の構成のエンコードでファイルを挿入します。
 
 `szFileName`
 

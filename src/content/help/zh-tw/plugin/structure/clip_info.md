@@ -45,11 +45,11 @@ typedef struct _CLIP_INFO {
 | CI\_ROTATE\_CLIP | 輪換剪貼簿歷史記錄。如果 `iPos` 為正值，第一個項目會移到末尾。如果 `iPos` 為負值 (例如 (UINT)-1)，最後一個項目會移到開頭。 |
 | CI\_MOVE\_CLIP | 把剪貼簿歷史記錄中的指定位置移動到另一個位置。 |
 | CI\_GET\_CLIP\_TYPE | 在 `nFlags` 欄位中檢索指定位置的剪貼簿格式，而不檢索文字。 |
-| CI\_CLIP\_AVAILABLE | 如果剪貼簿歷史記錄中的指定位置有可用的文字，則返回 TRUE。如果 `nFlags` 包含 CI\_FLAG\_HTML，則在有可用的 HTML 文字時返回 TRUE。 |
+| CI\_CLIP\_AVAILABLE | 如果剪貼簿歷史記錄中的指定位置有可用的文字，則返回 TRUE。如果 `nFlags` 包含 CI\_FLAG\_HTML，則在有可用的 HTML 文字時返回 TRUE。如果該位置不存在，則返回 -1，因此請將返回值與 TRUE 比較。 |
 
 `nFlags`
 
-當 nAction 是 CI\_INSERT\_CLIP 或 CI\_REMOVE\_CLIP 時，這個值指定要被插入或刪除的剪貼簿格式。當 nAction 是 CI\_GET\_CLIP 或 CI\_GET\_CLIP\_TYPE 時，這個值被實際的剪貼簿格式所填充。當 nAction 是 CI\_MOVE\_CLIP 時，這個值則是目標位置。不然的話，除了下面列出的旗標之外，這個值一定是零。如果需要格式，它會是下列值之一。
+當 nAction 是 CI\_INSERT\_CLIP 時，這個值指定要插入的文字的格式。當 nAction 是 CI\_REMOVE\_CLIP 時，請指定 SEL\_TYPE\_CHAR 來刪除項目。SEL\_TYPE\_LINE 或 SEL\_TYPE\_BOX 會將這種格式的項目變更為一般文字，而不會刪除項目。當 nAction 是 CI\_GET\_CLIP 或 CI\_GET\_CLIP\_TYPE 時，這個值被實際的剪貼簿格式所填充。當 nAction 是 CI\_MOVE\_CLIP 時，這個值則是目標位置。不然的話，除了下面列出的旗標之外，這個值一定是零。如果需要格式，它會是下列值之一。
 
 | 值 | 含義 |
 | --- | --- |

@@ -27,7 +27,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 例
 
-次の例では、選択した文字列を二重引用符で囲みます。
+次の例では、選択した文字列を二重引用符で囲みます。上書きモードでは、選択範囲の後ろの文字も上書きされます。常に挿入するには、[Editor\_InsertW](editor_insertw) を使用してください。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

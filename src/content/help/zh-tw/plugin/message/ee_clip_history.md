@@ -17,7 +17,7 @@ lParam = (LPARAM) (CLIP_INFO*) pCI;
 
 ## 返回值
 
-如果訊息沒有成功傳送，那麼返回值是 -1。如果訊息傳送成功，那麼返回值取決於 CLIP\_INFO 結構的 nAction 參數所指定的值。如果 nAction 參數是 CI\_GET\_CLIP，那麼返回值則是以字元數表示的 pszBuf 緩衝區大小，這個緩衝區被用來需要包括終止空字元的文字。如果 nAction 參數是 CI\_INSERT\_CLIP，那返回值是剪貼簿記錄中新文字被插入的位置。如果 nAction 參數是 CI\_REMOVE\_CLIP，那返回值便是剪貼簿記錄中文字被刪除的位置。如果 nAction 參數是 CI\_GET\_CLIP\_POS，那返回值是剪貼簿記錄中的目前位置。如果 nAction 參數是 CI\_SET\_CLIP\_POS，那返回值是剪貼簿記錄中的新位置 (位置最多限制到最後一個項目)。如果 nAction 參數是 CI\_ROTATE\_CLIP，那返回值是 1。正的 iPos 會把第一個項目移到末尾，負的 iPos 會把最後一個項目移到開頭。如果 nAction 參數是 CI\_MOVE\_CLIP，那返回值是 1。如果 nAction 參數是 CI\_GET\_CLIP\_TYPE，那返回值是 TRUE，nFlags 成員會接收選取類型。如果 nAction 參數是 CI\_CLIP\_AVAILABLE，若指定位置的文字可用，返回值是 TRUE，否則是 FALSE。
+如果訊息沒有成功傳送，那麼返回值是 -1。如果訊息傳送成功，那麼返回值取決於 CLIP\_INFO 結構的 nAction 參數所指定的值。如果 nAction 參數是 CI\_GET\_CLIP，那麼返回值則是以字元數表示的 pszBuf 緩衝區大小，這個緩衝區被用來需要包括終止空字元的文字。如果 nAction 參數是 CI\_INSERT\_CLIP，那返回值是剪貼簿記錄中新文字被插入的位置。如果 nAction 參數是 CI\_REMOVE\_CLIP，那返回值便是剪貼簿記錄中文字被刪除的位置。如果 nAction 參數是 CI\_GET\_CLIP\_POS，那返回值是剪貼簿記錄中的目前位置。如果 nAction 參數是 CI\_SET\_CLIP\_POS，那返回值是剪貼簿記錄中的新位置 (位置最多限制到最後一個項目)。如果 nAction 參數是 CI\_ROTATE\_CLIP，那返回值是 1。正的 iPos 會把第一個項目移到末尾，負的 iPos 會把最後一個項目移到開頭。如果 nAction 參數是 CI\_MOVE\_CLIP，那返回值是 1。如果 nAction 參數是 CI\_GET\_CLIP\_TYPE，那返回值是 TRUE，nFlags 成員會接收選取類型。如果 nAction 參數是 CI\_CLIP\_AVAILABLE，若指定位置的文字可用，返回值是 TRUE，若不可用，是 FALSE，若該位置不存在，是 -1。請將返回值與 TRUE 比較。
 
 ## 支援版本
 

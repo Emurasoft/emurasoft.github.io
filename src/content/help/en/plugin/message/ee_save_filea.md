@@ -19,9 +19,7 @@ be targeted.
 
 `bReplace`
 
-Specifies TRUE if the text will be saved by a specified name, and the
-file name EmEditor holds. The title shown on the EmEditor Window will be
-changed. Specifies FALSE if the copy of the text is saved, and the file name
+Specifies TRUE if the text will be saved under a specified name. The file name EmEditor holds and the title shown on the EmEditor Window will be changed. Specifies FALSE if the copy of the text is saved, and the file name
 EmEditor holds will not be changed.
 
 `szFileName`

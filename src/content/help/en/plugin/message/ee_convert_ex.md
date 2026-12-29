@@ -17,7 +17,7 @@ Specifies the pointer to the [CONVERT\_INFO](../structure/convert_info) structur
 
 ## Return Values
 
-If the message succeeds, the return value is S\_OK. Otherwise, the return value is an error HRESULT value. If `pInfo` is NULL or its `cbSize` member is not valid, the return value is E\_INVALIDARG.
+If the message succeeds, the return value is S\_OK, or S\_FALSE if nothing was changed. Otherwise, the return value is an error HRESULT value. If `pInfo` is NULL or its `cbSize` member is not valid, the return value is E\_INVALIDARG.
 
 ## Version
 

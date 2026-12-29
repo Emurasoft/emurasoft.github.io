@@ -57,7 +57,7 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 `anColumns`
 
-指定包含从 0 开始的列的索引的整数数组。
+指定按升序包含从 0 开始的列的索引的整数数组。
 
 `nNumOfColumns`
 
@@ -78,6 +78,8 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 ## 返回值
 
 如果失败，返回值为负。
+
+在快速查看模式下，除非启用了编辑，否则返回值为 E\_NOTIMPL。
 
 ## 示例
 

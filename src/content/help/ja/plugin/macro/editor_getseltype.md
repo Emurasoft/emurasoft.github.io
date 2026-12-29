@@ -38,7 +38,6 @@ void CMyFrame::OnCommand( HWND hwndView )
 	case SEL_TYPE_CHAR:  psz = L"Characters";  break;
 	case SEL_TYPE_LINE:  psz = L"Lines";  break;
 	case SEL_TYPE_BOX:   psz = L"Vertical selection";  break;
-	case SEL_TYPE_CELL:  psz = L"Cells";  break;
 	}
 	MessageBoxW( hwndView, psz, L"My Plug-in", MB_OK );
 }

@@ -12,11 +12,15 @@ lParam = 0;
 
 `pInfo`
 
-指定指针指向 [UNPIVOT\_INFO](../structure/pivot_table_info) 结构。
+指定指针指向 [UNPIVOT\_INFO](../structure/unpivot_info) 结构。
 
 ## 返回值
 
 如果失败，则返回值为负值。
+
+在 26.5.3 及更早的版本中，只要参数有效，即使转换本身失败，返回值也是 S\_OK。
+
+在快速查看模式下，返回值为 E\_NOTIMPL。
 
 ## 支持版本
 

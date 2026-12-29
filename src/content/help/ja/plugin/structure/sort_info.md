@@ -50,6 +50,7 @@ typedef struct _SORT_INFO {
 | SORT\_RANDOM | ランダムに並べ替えます。 |
 | SORT\_REMOVE\_EMPTY | SORT\_COLUMNS と共に指定されている場合、指定した行で空のセルを持つ列を削除します。この値は SORT\_INSPECT\_NOT\_SEL\_ONLY と同じ値です。 |
 | SORT\_REVERSE | 逆順に並べ替えます。 |
+| SORT\_SIMILARITY | 現在の行との類似度で並べ替えます。Version 25.1 以上で利用できます。 |
 | SORT\_SELECTION\_ONLY | 選択された行のみ並べ替えます。 |
 | SORT\_STABLE | 常に順位の位置関係を保ったままソートを行います。このフラグが指定されていると、指定されていない場合に比べて、通常、遅くなります。 |
 | SORT\_STRINGSORT | 句読点が記号と同様に扱われます。 |
@@ -57,7 +58,7 @@ typedef struct _SORT_INFO {
 | SORT\_UNQUOTE\_CELLS | CSV 文書で引用符を取り除いた文字列で比較します。例えば、セル文字列が _"a""b"_ の場合、実際に比較する文字列は _a"b_ になります。 |
 | SORT\_WORDS | 単語数で並べ替えます。 |
 
-SORT\_COLUMNS が指定されていない場合、このフィールドから読み取られるのは SORT\_SELECTION\_ONLY と比較オプション (NORM\_IGNORECASE、NORM\_IGNOREKANATYPE、NORM\_IGNORENONSPACE、NORM\_IGNORESYMBOLS、NORM\_IGNOREWIDTH、SORT\_BINARY\_COMPARISON、SORT\_DIGITSASNUMBERS、SORT\_DIGIT\_GROUPING、SORT\_GROUP\_IDENTICAL、SORT\_IGNORE\_PREFIX、SORT\_INSPECT\_NOT\_SEL\_ONLY、SORT\_LENGTH\_VIEW、SORT\_MOVE\_CURSOR、SORT\_STABLE、SORT\_STRINGSORT、SORT\_UNQUOTE\_CELLS) のみで、これらはすべての列に適用されます。並べ替えの種類 (SORT\_TEXT、SORT\_NUM、SORT\_DATE、SORT\_LENGTH、SORT\_WORDS、SORT\_OCCURRENCE、SORT\_RANDOM、SORT\_REVERSE、SORT\_IPV4、または SORT\_IPV6)、SORT\_ASCEND、および SORT\_DELETE\_DUPLICATE は、各 [COLUMN\_INFO 構造体](column_info) の `nFlags` フィールドに指定する必要があります。SORT\_COLUMNS が指定されている場合、`nNumOfColumns` は 1 でなければならず、このフィールドは COLUMN\_INFO 構造体の `nFlags` フィールドと組み合わされます。
+SORT\_COLUMNS が指定されていない場合、このフィールドから読み取られるのは SORT\_SELECTION\_ONLY と比較オプション (NORM\_IGNORECASE、NORM\_IGNOREKANATYPE、NORM\_IGNORENONSPACE、NORM\_IGNORESYMBOLS、NORM\_IGNOREWIDTH、SORT\_BINARY\_COMPARISON、SORT\_DIGITSASNUMBERS、SORT\_DIGIT\_GROUPING、SORT\_GROUP\_IDENTICAL、SORT\_IGNORE\_PREFIX、SORT\_INSPECT\_NOT\_SEL\_ONLY、SORT\_LENGTH\_VIEW、SORT\_MOVE\_CURSOR、SORT\_STABLE、SORT\_STRINGSORT、SORT\_UNQUOTE\_CELLS) のみで、これらはすべての列に適用されます。並べ替えの種類 (SORT\_TEXT、SORT\_NUM、SORT\_DATE、SORT\_LENGTH、SORT\_WORDS、SORT\_OCCURRENCE、SORT\_RANDOM、SORT\_REVERSE、SORT\_SIMILARITY、SORT\_IPV4、または SORT\_IPV6)、SORT\_ASCEND、および SORT\_DELETE\_DUPLICATE は、各 [COLUMN\_INFO 構造体](column_info) の `nFlags` フィールドに指定する必要があります。SORT\_COLUMNS が指定されている場合、`nNumOfColumns` は 1 でなければならず、このフィールドは COLUMN\_INFO 構造体の `nFlags` フィールドと組み合わされます。
 
 `pszLocale`
 

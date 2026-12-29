@@ -6,7 +6,7 @@
 BOOL Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pBatchGrepInfo );
 ```
 
-只有在包含 plugin.h 之前定義了 `EE_STRICT` 時，此內嵌函式才可用。
+此內嵌函式僅可在 C++ 中使用。
 
 ## 參數
 
@@ -24,7 +24,7 @@ BOOL Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_G
 
 ## 返回值
 
-如果使用者中止，返回 FALSE，否則返回 TRUE。
+如果成功，返回 TRUE。如果使用者中止或發生錯誤，返回 FALSE。
 
 ## 範例
 

@@ -18,6 +18,8 @@ Specifies the pointer to the [CONVERT\_CSV\_INFO](../structure/convert_csv_info)
 
 The return value is S\_OK if succeeds.
 
+In Fast View mode, the return value is E\_NOTIMPL.
+
 ## Version
 
 Supported on Version 19.8 or later.

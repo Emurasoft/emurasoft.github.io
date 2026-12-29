@@ -1,6 +1,6 @@
 # Editor\_GetActiveString
 
-檢索使用中的字串。您能用這個內嵌函式或明確地傳送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 訊息。
+檢索滑鼠指標處的使用中的字串 (例如 URL 或郵件地址)。如果沒有使用中的字串，或處於快速檢視模式，則字串為空。您能用這個內嵌函式或明確地傳送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 訊息。
 
 ```cpp
 int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
@@ -22,7 +22,7 @@ int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 
 ## 範例
 
-以下範例會顯示游標處的字串，例如單字或連結。
+以下範例會顯示滑鼠指標處的連結。請在滑鼠指標位於連結上時，用快速鍵執行它。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

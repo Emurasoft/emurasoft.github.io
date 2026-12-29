@@ -32,7 +32,7 @@ sizeof( UNICODE\_NAME\_INFO )를 지정합니다.
 
 `cchSrc`
 
-`pstrSrc`에 지정한 문자의 수를 지정합니다.
+`pstrSrc`에 지정한 문자의 수를 지정합니다. -1을 지정하면 `pstrSrc`는 null로 끝나야 하며, 그 길이가 사용됩니다.
 
 ## 버전
 

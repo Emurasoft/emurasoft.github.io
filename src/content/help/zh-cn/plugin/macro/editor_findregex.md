@@ -19,7 +19,7 @@ BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
 
 ## 返回值
 
-如果一个匹配指定正则表达式的字符串被找到了，返回值是 TRUE。如果指定的正则表达式没有被找到，返回值是 FALSE。如果正则表达式存在语法错误或其他严重错误，返回值是 -1。
+如果一个匹配指定正则表达式的字符串被找到了，返回值是 TRUE。如果指定的正则表达式没有被找到，返回值是 FALSE。如果正则表达式存在语法错误或其他严重错误，返回值是负数。
 
 ## 示例
 
@@ -43,7 +43,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		fri.ppszStart = &pszStart;
 		fri.ppszEnd = &pszEnd;
 		fri.ppszNext = &pszNext;
-		if( !Editor_FindRegex( hwndView, &fri ) )  break;
+		if( Editor_FindRegex( hwndView, &fri ) <= 0 )  break;   // 未找到，或出错
 		str.append( pszStart, pszEnd );
 		str += L"\n";
 	} while( pszNext != NULL && *pszNext );

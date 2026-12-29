@@ -17,7 +17,7 @@ lParam = (LPARAM) (LPSTR) szFileName;
 
 `bReplace`
 
-指定 TRUE 如果文字用一個指定的名稱儲存，並且 EmEditor 保留該檔案名。另外，顯示在 EmEditor 視窗上的標題也會被改變。指定 FALSE 如果儲存了該文字的副本，並且 EmEditor 所保留的檔案名稱將不會被改變。
+如果要以指定的名稱儲存文字，請指定 TRUE。EmEditor 所保留的檔案名稱以及顯示在 EmEditor 視窗上的標題會被改變。如果要儲存文字的副本，請指定 FALSE。EmEditor 所保留的檔案名稱不會被改變。
 
 `szFileName`
 

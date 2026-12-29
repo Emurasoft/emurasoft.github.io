@@ -57,8 +57,8 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 | CODEPAGE\_932 | 日文 Shift JIS |
 | CODEPAGE\_JIS | 日文 JIS |
 | CODEPAGE\_EUC | 日文 EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | 從日文 Shift JIS 和 JIS 轉換。 |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 從日文 Shift JIS、JIS、EUC 轉換。 |
+| CODEPAGE\_AUTO\_SJIS\_JIS | 偵測日文 Shift JIS 和 JIS。 |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 偵測日文 Shift JIS、JIS 和 EUC。 |
 | Others | 系統上可用的任何字碼頁。 |
 
 `bDetectUnicode`
@@ -84,7 +84,7 @@ typedef struct _LOAD_FILE_INFO_EX_V2 {
 | 值 | 含義 |
 | --- | --- |
 | LFI\_ALLOW\_ASYNC\_OPEN | 允許異步開啟一個檔案。 |
-| LFI\_ALLOW\_NEW\_WINDOW | 在新視窗中開啟一個檔案。 |
+| LFI\_ALLOW\_NEW\_WINDOW | 在新的索引標籤或視窗中開啟檔案。如果沒有指定此旗標，該檔案會取代使用中的文件，而且如果這個文件已修改，EmEditor 會詢問使用者是否儲存。 |
 | LFI\_USE\_DISK\_MODE | 開啟檔案時使用啟用磁碟模式。 |
 | LFI\_DONT\_USE\_DISK\_MODE | 開啟檔案時不使用啟用磁碟模式。如果既沒有指定 LFI\_USE\_DISK\_MODE 也沒有指定 LFI\_DONT\_USE\_DISK\_MODE，EmEditor 會根據將要開啟的檔案大小自動選擇使用啟用磁碟模式。 |
 | LFI\_DONT\_ADD\_RECENT | 不將檔案路徑新增到最近的檔案清單中。 |

@@ -18,7 +18,7 @@ BOOL Editor_GetColor( HWND hwnd, BOOL bFind, UINT nIndex, COLORREF* pclrText, CO
 
 `nIndex`
 
-指定要检索颜色的索引。如果 bFind 是 FALSE，那么索引一定小于 MAX\_SMART\_COLOR 值。
+指定要检索颜色的索引。如果 bFind 是 FALSE，索引必须小于 MAX\_SMART\_COLOR。如果 bFind 是 TRUE，索引 0 表示查找的颜色，1 或更大的索引表示高亮显示的搜索字符串的颜色。
 
 `pclrText`
 

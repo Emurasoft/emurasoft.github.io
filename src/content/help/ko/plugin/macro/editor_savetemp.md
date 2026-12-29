@@ -1,6 +1,6 @@
 # Editor\_SaveTemp
 
-임시 텍스트를 저장합니다. 이 인라인 함수를 사용하거나 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지를 명시적으로 보낼 수 있습니다.
+임시 텍스트가 수정되었으면 저장합니다. 이 인라인 함수를 사용하거나 [EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
@@ -22,7 +22,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 예시
 
-다음 예시는 텍스트를 새 탭에서 열고, 플러그 인을 다시 실행하면 저장합니다. 그러면 EmEditor가 텍스트와 함께 `EVENT_TEMP_SAVING`을 보냅니다.
+다음 예시는 텍스트를 새 탭에서 열고, 플러그 인을 다시 실행하면 저장합니다. 텍스트가 수정되었으면 EmEditor가 텍스트와 함께 `EVENT_TEMP_SAVING`을 보냅니다.
 
 ```cpp
 static UINT s_nTempID = 0;

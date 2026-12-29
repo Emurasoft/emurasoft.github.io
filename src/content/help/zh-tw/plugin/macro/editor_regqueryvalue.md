@@ -46,11 +46,11 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `lpData`
 
-一個指標至接收指定值的資料的緩衝區。只有當資料是 REG\_BINARY 時，這個參數可以是 NULL。
+一個指標指向接收指定值的資料的緩衝區。只有當資料是 REG\_BINARY 類型，並且以 EE\_REG\_VARIABLE\_SIZE 儲存時，這個參數才可以是 NULL。此時，lpcbData 的變數會接收資料的大小。
 
 `lpcbData`
 
-一個指標至一個變數，這個變數以位元組為單位表示由 lpData 參數指定的緩衝區的大小。當函式返回時，這個變數包含被複製到 lpData 上的資料大小。
+一個指標指向一個變數，這個變數以位元組為單位表示由 lpData 參數指定的緩衝區的大小。如果設定儲存在登錄中，函式返回時，這個變數包含被複製到 lpData 的資料大小。如果設定儲存在 INI 檔案中，這個變數不會被變更，而且對於 REG\_BINARY，它必須與儲存的資料的大小完全相同。
 
 `dwFlags`
 

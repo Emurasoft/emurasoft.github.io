@@ -43,7 +43,7 @@ typedef struct _JOIN_INFO {
 | JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | 両方の分割文字列が一致します。 |
 | JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1 は 分割した Key2 に一致します。 |
 | JOIN\_FLAG\_FUZZY | あいまい一致を使用します。このフラグは、JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH、または JOIN\_FLAG\_MATCH\_SPLIT\_ONE と共に指定することはできません。このフラグは動作を遅くします。 |
-| JOIN\_FLAG\_SWAP | JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_START\_WITH、または JOIN\_FLAG\_END\_WITH と共に指定されている場合、Key1 と Key2 を入れ替えます。 |
+| JOIN\_FLAG\_SWAP | JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_START\_WITH、JOIN\_FLAG\_END\_WITH、または JOIN\_FLAG\_MATCH\_SPLIT\_ONE と共に指定されている場合、Key1 と Key2 を入れ替えます。 |
 
 `pszDocument1`
 
@@ -67,7 +67,7 @@ typedef struct _JOIN_INFO {
 
 `iDocument3`
 
-関数が戻ると、このフィールドは出力文書のインデックスが代入されます。
+関数が戻ると、このフィールドには出力文書の 0 を基底とするインデックスが代入されます。
 
 `nLimit`
 

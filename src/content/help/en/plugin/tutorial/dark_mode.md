@@ -96,6 +96,7 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 		InvalidateRect( m_hwndBar, NULL, FALSE );   // draw again: the text, the theme, or the resolution was changed
 	}
 	if( nEvent & EVENT_CLOSE_FRAME ){
+		if( m_nBarID != 0 )  Editor_CustomBarClose( m_hWnd, m_nBarID );   // the plug-in is being unloaded
 		UnregisterClass( L"MyPluginInfo", EEGetInstanceHandle() );
 	}
 }

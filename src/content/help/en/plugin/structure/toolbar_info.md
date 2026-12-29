@@ -59,7 +59,7 @@ Specifies a combination of the following values.
 
 `nID`
 
-Specifies an ID for the toolbar.
+EmEditor sets this field to the ID of the new toolbar when the toolbar is opened. In the events, this field is the ID of the toolbar.
 
 `nFlags`
 

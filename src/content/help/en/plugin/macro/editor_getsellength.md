@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nMaxLen`
 
-Specifies the maximum length. If the length exceeds this value, this value is returned.
+Specifies the maximum length. If the length exceeds this value, this value is returned. If this parameter is 0 or omitted, the length is not limited.
 
 ## Return Values
 

@@ -32,6 +32,7 @@ Specifies a combination of the following values.
 | SORT\_OCCURRENCE | Sorts by occurrence. |
 | SORT\_RANDOM | Sorts randomly. |
 | SORT\_REVERSE | Sorts in reverse order. |
+| SORT\_SIMILARITY | Sorts by similarity to the current line. Supported on Version 25.1 or later. |
 | SORT\_TEXT | Sorts text in alphabetical order. |
 | SORT\_WORDS | Sorts text by the number of words. |
 

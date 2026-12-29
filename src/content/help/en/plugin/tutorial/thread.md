@@ -11,19 +11,14 @@ While a plug-in works, the user cannot type. If the work takes more than a momen
 ## Example
 
 ```cpp
-#include <thread>
-#include <atomic>
-
-static std::thread s_thread;
-static std::atomic<bool> s_bStop{ false };
 constexpr UINT WM_FINISHED = WM_APP + 1;
 
 // This window gets the message of the thread. The function runs in the thread of EmEditor again.
 static LRESULT CALLBACK NotifyProc( HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam )
 {
 	if( msg == WM_FINISHED ){
-		if( s_thread.joinable() )  s_thread.join();
 		CMyFrame* pFrame = (CMyFrame*)GetWindowLongPtr( hwnd, GWLP_USERDATA );
+		if( pFrame->m_thread.joinable() )  pFrame->m_thread.join();
 		WCHAR sz[80];
 		swprintf_s( sz, L"The result is %d.", (int)lParam );
 		MessageBoxW( pFrame->m_hWnd, sz, L"My Plug-in", MB_OK );
@@ -34,7 +29,7 @@ static LRESULT CALLBACK NotifyProc( HWND hwnd, UINT msg, WPARAM wParam, LPARAM l
 
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_thread.joinable() )  return;   // still working
+	if( m_thread.joinable() )  return;   // still working
 	if( m_hwndNotify == NULL ){
 		WNDCLASS wc = { 0 };
 		wc.lpfnWndProc = NotifyProc;
@@ -45,11 +40,11 @@ void CMyFrame::OnCommand( HWND hwndView )
 		if( m_hwndNotify == NULL )  return;
 		SetWindowLongPtr( m_hwndNotify, GWLP_USERDATA, (LONG_PTR)this );
 	}
-	s_bStop = false;
+	m_bStop = false;
 	const HWND hwndNotify = m_hwndNotify;
-	s_thread = std::thread( [hwndNotify]() {
+	m_thread = std::thread( [this, hwndNotify]() {
 		int nResult = 0;
-		for( int i = 0; i < 100 && !s_bStop; i++ ){   // the long work
+		for( int i = 0; i < 100 && !m_bStop; i++ ){   // the long work
 			Sleep( 1 );
 			nResult += i;
 		}
@@ -60,8 +55,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 {
 	if( ( nEvent & EVENT_CLOSE_FRAME ) && m_hwndNotify != NULL ){
-		s_bStop = true;   // the thread must end before the DLL is unloaded
-		if( s_thread.joinable() )  s_thread.join();
+		m_bStop = true;   // the thread must end before the DLL is unloaded
+		if( m_thread.joinable() )  m_thread.join();
 		DestroyWindow( m_hwndNotify );
 		m_hwndNotify = NULL;
 		UnregisterClass( L"MyPluginNotify", EEGetInstanceHandle() );
@@ -69,11 +64,15 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 }
 ```
 
-Add this line to the class:
+In `MyPlugin.h`, include `<thread>` and `<atomic>`, and add these lines to the class:
 
 ```cpp
 HWND m_hwndNotify = NULL;
+std::thread m_thread;
+std::atomic<bool> m_bStop{ false };
 ```
+
+Every window has its own thread, so closing one window does not stop the work of another window.
 
 The user can change the text or select another tab while the thread runs. Keep the handle of the document (`EI_GET_ACTIVE_DOC`), and check that it is still the active document before you write the result.
 

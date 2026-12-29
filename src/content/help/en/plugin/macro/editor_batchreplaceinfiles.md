@@ -8,7 +8,7 @@ use this inline function or explicitly send the
 BOOL Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
 ```
 
-This inline function is available only if `EE_STRICT` is defined before plugin.h is included.
+This inline function is available only in C++.
 
 ## Parameters
 
@@ -26,7 +26,7 @@ Specifies a pointer to the [BATCH\_GREP\_INFO structure](../structure/batch_grep
 
 ## Return Value
 
-Returns FALSE if the user aborts, or TRUE if not.
+Returns TRUE if successful, or FALSE if the user aborts or an error occurs.
 
 ## Examples
 

@@ -96,6 +96,7 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 		InvalidateRect( m_hwndBar, NULL, FALSE );   // 重新繪製：文字、主題或解析度已變更
 	}
 	if( nEvent & EVENT_CLOSE_FRAME ){
+		if( m_nBarID != 0 )  Editor_CustomBarClose( m_hWnd, m_nBarID );   // 正在卸載外掛程式
 		UnregisterClass( L"MyPluginInfo", EEGetInstanceHandle() );
 	}
 }

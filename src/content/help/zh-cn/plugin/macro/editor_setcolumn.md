@@ -21,6 +21,8 @@ HRESULT Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 
 如果成功，返回值为零或正数值，如果失败，返回负数值。
 
+在快速查看模式下，除非启用了编辑，否则返回值为 E\_NOTIMPL。
+
 ## 示例
 
 下面的示例在 CSV 文档的第一列之前插入一列行号。

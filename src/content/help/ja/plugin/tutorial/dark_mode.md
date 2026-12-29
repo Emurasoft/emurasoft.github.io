@@ -96,6 +96,7 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 		InvalidateRect( m_hwndBar, NULL, FALSE );   // 再描画する: 文字列、テーマ、または解像度が変更された
 	}
 	if( nEvent & EVENT_CLOSE_FRAME ){
+		if( m_nBarID != 0 )  Editor_CustomBarClose( m_hWnd, m_nBarID );   // プラグインがアンロードされる
 		UnregisterClass( L"MyPluginInfo", EEGetInstanceHandle() );
 	}
 }

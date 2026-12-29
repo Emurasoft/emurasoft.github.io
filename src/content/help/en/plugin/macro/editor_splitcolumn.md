@@ -57,7 +57,7 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 
 `anColumns`
 
-Specifies the array of integers containing zero-based column indexes.
+Specifies the array of integers containing zero-based column indexes in ascending order.
 
 `nNumOfColumns`
 
@@ -78,6 +78,8 @@ Specifies the locale used to sort. If this is empty, the locale specified in the
 ## Return Values
 
 The return value is a negative value if it fails.
+
+In Fast View mode, the return value is E\_NOTIMPL unless editing is enabled.
 
 ## Examples
 

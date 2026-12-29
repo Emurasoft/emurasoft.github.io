@@ -38,8 +38,8 @@ sizeof(GREP\_INFO\_EX)를 지정합니다.
 | CODEPAGE\_932 | 일본어 Shift JIS |
 | CODEPAGE\_JIS | 일본어 JIS |
 | CODEPAGE\_EUC | 일본어 EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | 일본어 Shift JIS 및 JIS에서 변환합니다. |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 일본어 Shift JIS, JIS, EUC에서 변환합니다. |
+| CODEPAGE\_AUTO\_SJIS\_JIS | 일본어 Shift JIS 및 JIS를 감지합니다. |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 일본어 Shift JIS, JIS, EUC를 감지합니다. |
 | 기타 | 시스템에서 사용할 수 있는 모든 코드 페이지. |
 | CODEPAGE\_DETECT\_UNICODE | 유니코드를 감지합니다. 다른 값과 함께 사용할 수 있습니다. |
 | CODEPAGE\_DETECT\_UTF8 | UTF-8을 감지합니다. 다른 값과 함께 사용할 수 있습니다. |
@@ -53,7 +53,7 @@ sizeof(GREP\_INFO\_EX)를 지정합니다.
 | 값 | 의미 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 대/소문자를 구분합니다. |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 결과에서 자주 나오는 문자열의 표를 만듭니다. FLAG\_FIND\_OUTPUT\_DISPLAY와 함께 사용해야 합니다. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 결과에서 자주 나오는 문자열의 표를 만듭니다. FLAG\_FIND\_LINE\_ONLY 또는 FLAG\_FIND\_MATCHED\_ONLY 중 하나와 함께 사용해야 합니다. |
 | FLAG\_FIND\_ESCAPE | 이스케이프 시퀀스를 사용합니다. FLAG\_FIND\_REG\_EXP와 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_FUZZY | 유사 일치를 사용합니다. |
 | FLAG\_FIND\_IGNORE\_BINARY | 이진 파일을 무시합니다. |
@@ -125,4 +125,4 @@ sizeof(GREP\_INFO\_EX)를 지정합니다.
 
 ## 버전
 
-EmEditor Professional 버전 15.7 이상에서 지원됩니다.
+EmEditor Professional 버전 15.7 이상에서 지원됩니다. 단, `nLimit` 필드는 버전 18.1에서, `nTotalCount` 필드는 버전 20.0에서, `hr` 필드는 버전 20.6에서 추가되었습니다.

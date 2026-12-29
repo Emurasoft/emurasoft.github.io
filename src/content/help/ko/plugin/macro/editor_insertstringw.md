@@ -26,7 +26,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 예시
 
-다음 예시는 선택한 텍스트를 큰따옴표로 묶습니다.
+다음 예시는 선택한 텍스트를 큰따옴표로 묶습니다. 덮어쓰기 모드에서는 선택 영역 뒤의 문자도 덮어씁니다. 항상 텍스트를 삽입하려면 [Editor\_InsertW](editor_insertw)를 사용하십시오.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

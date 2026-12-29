@@ -16,7 +16,7 @@ lParam = (LPARAM) (LPCWSTR) szStatus;
 
 `nFlags`
 
-指定以下值的組合。
+指定 STATUS\_FLAG\_NONE、STATUS\_FLAG\_MESSAGE、STATUS\_FLAG\_WARNING 和 STATUS\_FLAG\_ERROR 其中之一。您可以將它與 STATUS\_FLAG\_ERASE\_SHORTLY 組合。
 
 | 值 | 含義 |
 | --- | --- |

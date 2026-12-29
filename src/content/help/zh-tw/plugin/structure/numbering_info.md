@@ -32,7 +32,7 @@ typedef struct _NUMBERING_INFO {
 | NUM\_FLAG\_HEXADECIMAL | 以十六進位形式插入數字。 |
 | NUM\_FLAG\_OCTAL | 以八進位形式插入數字。 |
 | NUM\_FLAG\_BINARY | 以二進位形式插入數字。 |
-| NUM\_FLAG\_OTHER | 插入字元而不是數字。從 `pszFirst` 參數中指定的數字開始，此選項插入用在 `pszInc` 參數中指定的 Unicode 值的增量的連續字元。每行只能插入一個字元。 |
+| NUM\_FLAG\_OTHER | 插入字元而不是數字。從 `pszFirst` 參數中指定的字元開始，此選項插入用在 `pszInc` 參數中指定的 Unicode 值的增量的連續字元。每行只能插入一個字元。 |
 
 `pszFirst`
 

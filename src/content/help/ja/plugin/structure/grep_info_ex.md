@@ -53,7 +53,7 @@ sizeof(GREP\_INFO\_EX) を指定します。
 | 値 | 説明 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 大文字と小文字を区別して検索します。 |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 結果より頻出文字列の表を作成します。FLAG\_FIND\_OUTPUT\_DISPLAY と組み合わせて使用します。 |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 結果より頻出文字列の表を作成します。FLAG\_FIND\_LINE\_ONLY または FLAG\_FIND\_MATCHED\_ONLY のいずれかと組み合わせて使用します。 |
 | FLAG\_FIND\_ESCAPE | 文字列をエスケープ シーケンスで指定します。FLAG\_FIND\_REG\_EXP と組み合わせて指定できません。 |
 | FLAG\_FIND\_FUZZY | あいまい一致を使用します。 |
 | FLAG\_FIND\_IGNORE\_BINARY | バイナリ ファイルを無視します。 |
@@ -96,7 +96,7 @@ sizeof(GREP\_INFO\_EX) を指定します。
 
 `pszPath`
 
-検索するパスを指定します。ここには、\\* または ? のワイルド カードを含めて指定することができます。
+検索するパスを指定します。ここには、\* または ? のワイルド カードを含めて指定することができます。
 
 `pszBackupPath`
 
@@ -105,7 +105,7 @@ sizeof(GREP\_INFO\_EX) を指定します。
 `pszFilesToIgnore`
 
 `nFlags` に FLAG\_FIND\_IGNORE\_FILES
-を指定した場合、無視するファイルまたはフォルダーの名前を指定します。ここには、\\* または ? のワイルド
+を指定した場合、無視するファイルまたはフォルダーの名前を指定します。ここには、\* または ? のワイルド
 カードを含めて指定することができます。複数のファイルを指定する場合は、; で区切ります。
 
 `nLimit`
@@ -127,4 +127,4 @@ sizeof(GREP\_INFO\_EX) を指定します。
 
 ## バージョン
 
-EmEditor Professional Version 15.7 以上で利用できます。
+EmEditor Professional Version 15.7 以上で利用できます。ただし、`nLimit` フィールドは Version 18.1 で、`nTotalCount` フィールドは Version 20.0 で、`hr` フィールドは Version 20.6 で追加されました。

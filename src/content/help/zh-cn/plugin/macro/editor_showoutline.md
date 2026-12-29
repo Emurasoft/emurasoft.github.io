@@ -25,6 +25,8 @@ void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 不使用返回值。
 
+如果文档以基于磁盘的模式打开（EI\_IS\_LARGE\_DOC 返回 TRUE）或处于快速查看模式，则不执行任何操作。
+
 ## 示例
 
 下面的示例显示大纲导航，并在再次运行插件时将其隐藏。

@@ -21,7 +21,7 @@ typedef struct _STRING_BUF {
 
 ## 예시
 
-메시지를 보내기 전에 `pBuf`와 `cchBuf`를 설정하십시오. 버퍼는 전체 경로가 들어갈 만큼 커야 합니다. EmEditor는 필요한 크기를 반환하지 않으므로 32768자 크기의 버퍼를 사용하십시오. 다음 예시는 문서의 경로를 상태 표시줄에 표시합니다.
+메시지를 보내기 전에 `pBuf`와 `cchBuf`를 설정하십시오. 버퍼는 전체 경로가 들어갈 만큼 커야 합니다. EI\_GET\_FILE\_NAME\_EX의 경우 EmEditor는 필요한 크기를 반환하지 않으므로 32768자 크기의 버퍼를 사용하십시오. EI\_GET\_TITLE의 경우 먼저 lParam을 0으로 설정한 메시지를 보내 필요한 크기를 가져오십시오. 다음 예시는 문서의 경로를 상태 표시줄에 표시합니다.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

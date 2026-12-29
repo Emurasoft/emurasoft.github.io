@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPCSTR) szFileName;
 
 `pLoadFileInfo`
 
-指针指向一个 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 结构。如果该参数为空，EE\_INSERT\_FILEA 会通过属性中预设的方式打开一个文件。
+指针指向一个 [LOAD\_FILE\_INFO\_EX](../structure/load_file_info) 结构。如果该参数为空，EE\_INSERT\_FILEA 会以当前配置的编码插入该文件。
 
 `szFileName`
 

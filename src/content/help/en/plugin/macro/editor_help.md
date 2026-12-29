@@ -16,7 +16,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `szPageURL`
 
-Specifies the URL of the Help page to display.
+Specifies the path of the Help page, relative to the top of the Help, for example `plugin/index.html`. A full URL cannot be used. If this parameter is NULL, the first page of the Help is displayed.
 
 ## Return Values
 
@@ -24,12 +24,12 @@ Return value is not used.
 
 ## Examples
 
-The following example opens a web page with the settings that EmEditor uses for its Help.
+The following example opens the Plug-in Reference in the Help of EmEditor.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_Help( hwndView, L"https://www.emeditor.com/" );
+	Editor_Help( hwndView, L"plugin/index.html" );
 }
 ```
 

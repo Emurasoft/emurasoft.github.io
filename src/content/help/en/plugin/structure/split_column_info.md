@@ -67,7 +67,7 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 
 `anColumns`
 
-Specifies the array of integers containing zero-based column indexes.
+Specifies the array of integers containing zero-based column indexes in ascending order.
 
 `nNumOfColumns`
 

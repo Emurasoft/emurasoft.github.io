@@ -29,6 +29,8 @@ lParam = 0;
 | E\_SELECT\_COLUMN\_NOT\_FOUND | 無法在選擇的字串中找到指定欄。 |
 | E\_DIFFERENT\_CSV\_MODE | 不同的 CSV 模式。 |
 | E\_NOT\_MDI | 必須啟用 Tab。 |
+| E\_FILTER\_NOT\_SUPPORTED | 其中一個文件已套用篩選。 |
+| E\_INVALIDARG | 旗標的組合無效。 |
 | E\_WRITE\_TEMP\_FILE | 臨時檔案寫入錯誤。 |
 | E\_ABORT | 被使用者中止。 |
 | E\_FAIL | 未指定的錯誤。 |

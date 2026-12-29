@@ -23,11 +23,14 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | FLAG\_FIND\_BOOKMARK | 見つかった行にブックマークを設定します。 |
 | FLAG\_FIND\_CASE | 大文字と小文字を区別します。 |
 | FLAG\_FIND\_COUNT | 文字列の一致する数を数えます。 |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 抽出の結果より頻出文字列の表を作成します。FLAG\_FIND\_EXTRACT と FLAG\_FIND\_OUTPUT\_DISPLAY と組み合わせて使用します。ウィンドウのタブが有効である必要があります。 |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 抽出の結果より頻出文字列の表を作成します。FLAG\_FIND\_EXTRACT、および FLAG\_FIND\_LINE\_ONLY または FLAG\_FIND\_MATCHED\_ONLY のいずれかと組み合わせて使用します。ウィンドウのタブが有効である必要があります。 |
 | FLAG\_FIND\_EMBEDDED\_NL | CSV文書に埋め込まれた改行コードを検索し、その他の改行コードは検索しません。 |
 | FLAG\_FIND\_EOL | 正規表現「$」が選択の最後に一致することができます。 |
 | FLAG\_FIND\_ESCAPE | エスケープ シーケンスを使用します。 |
 | FLAG\_FIND\_EXTRACT | 見つかった行を抽出して新規文書を作成します。 |
+| FLAG\_FIND\_FILENAMES\_ONLY | ファイル名だけを抽出します。FLAG\_FIND\_EXTRACT と組み合わせて使用します。FLAG\_FIND\_LINE\_ONLY または FLAG\_FIND\_MATCHED\_ONLY と組み合わせて指定できません。 |
+| FLAG\_FIND\_LINE\_ONLY | 検索した文字列を含む行全体だけを抽出します。FLAG\_FIND\_OUTPUT\_DISPLAY と同じ値です。FLAG\_FIND\_EXTRACT と組み合わせて使用します。 |
+| FLAG\_FIND\_MATCHED\_ONLY | 一致した文字列だけを抽出します。FLAG\_FIND\_EXTRACT と組み合わせて使用します。 |
 | FLAG\_FIND\_FUZZY | あいまい一致を使用します。 |
 | FLAG\_FIND\_LOOKAROUND | 選択範囲のみの正規表現を使用する検索で周辺を見ます。 |
 | FLAG\_FIND\_NEXT | カーソル位置より下方向に検索します。これが指定されていない場合、上方向に検索します。 |
@@ -58,11 +61,11 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `pnCount`
 
-\[out\] nFlags が FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT or FLAG\_FIND\_FILTER を含んでいる場合、一致する数を受け取る変数へのポインターを指定します。
+\[out\] nFlags が FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT または FLAG\_REPLACE\_ALL を含んでいる場合、一致する数を受け取る変数へのポインターを指定します。
 
 `pnMatchedLines`
 
-\[out\] nFlags が FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT or FLAG\_FIND\_FILTER を含んでいる場合、一致する行数を受け取る変数へのポインターを指定します。
+\[out\] nFlags が FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT または FLAG\_REPLACE\_ALL を含んでいる場合、一致する行数を受け取る変数へのポインターを指定します。
 
 ## 戻り値
 

@@ -6,7 +6,7 @@
 BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
 
-仅当在包含 plugin.h 之前定义了 `EE_STRICT` 时，此内联函数才可用。
+此内联函数仅在 C++ 中可用。
 
 ## 参数
 
@@ -20,7 +20,7 @@ BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 
 ## 返回值
 
-返回 FALSE 如果用户终止，或 TRUE 如果没有终止。
+如果成功，返回 TRUE；如果用户中止或发生错误，返回 FALSE。
 
 ## 示例
 

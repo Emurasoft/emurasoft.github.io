@@ -64,10 +64,11 @@ HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR psz
 
 | 值 | 含義 |
 | --- | --- |
-| S\_OK | 成功。 |
-| S\_FALSE | 存在一個巨集錯誤，如語法錯誤。 |
-| S\_EDIT\_TEMP | 存在一個巨集錯誤，但無法開啟原始碼來編輯因為原始碼不是一個文字檔案。呼叫方應當用被按照 pptErrorPos 參數提供的資訊設定的游標位置來開啟原始檔案。 |
-| E\_FAIL | 存在一個嚴重錯誤。 |
+| S\_OK | 巨集已執行。如果巨集中發生錯誤，EmEditor 會在對話方塊中顯示錯誤，返回值也是 S\_OK。 |
+| S\_EDIT\_TEMP | 發生巨集錯誤，使用者在對話方塊中按一下 **編輯**，但原始碼不在文字檔案中。呼叫方應當開啟原始檔案，並按照 pptErrorPos 參數提供的資訊設定游標位置。 |
+| E\_FAIL 或其他負值 | 無法執行巨集。 |
+
+如果沒有指定 MACRO\_SYNC\_ONLY，函式可能會在巨集結束之前返回。此時不會返回錯誤位置和輸出字串。
 
 ## 範例
 
@@ -78,8 +79,11 @@ void CMyFrame::OnCommand( HWND hwndView )
 {
 	LPCWSTR pszMacro =
 		L"document.selection.SelectAll();\r\n"
-		L"const lines = document.selection.Text.split( \"\\r\\n\" );\r\n"
-		L"document.selection.Text = lines.sort().join( \"\\r\\n\" );\r\n";
+		L"const lines = document.selection.Text.split( /\\r\\n|\\r|\\n/ );\r\n"
+		L"const last = lines[lines.length - 1] === \"\" ? lines.pop() : null;\r\n"   // 文字以換行字元結尾
+		L"lines.sort();\r\n"
+		L"if( last !== null )  lines.push( last );\r\n"
+		L"document.selection.Text = lines.join( \"\\r\\n\" );\r\n";
 	Editor_RunMacro( hwndView, RUN_TEXT | MACRO_SYNC_ONLY, MACRO_LANG_V8, NULL, pszMacro, NULL, NULL, NULL, NULL );
 }
 ```

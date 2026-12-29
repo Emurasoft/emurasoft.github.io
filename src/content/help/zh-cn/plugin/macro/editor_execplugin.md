@@ -46,7 +46,7 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 ## 返回值
 
-如果插件已执行，返回值是 S\_OK。如果找不到插件，返回值是 E\_CANNOT\_FIND\_PLUGIN。如果指定了 PLUGIN\_FLAG\_USER\_MSG 而插件没有导出 PlugInProc 函数，返回值是 E\_NOTIMPL。
+如果找到了插件，返回值是 S\_OK。指定 PLUGIN\_FLAG\_EXEC\_COMMAND 时，即使插件的命令已禁用而没有执行任何操作，返回值也是 S\_OK。如果插件未载入 EmEditor，返回值是 E\_CANNOT\_FIND\_PLUGIN。如果指定了 PLUGIN\_FLAG\_USER\_MSG 而插件没有导出 PlugInProc 函数，返回值是 E\_NOTIMPL。
 
 ## 示例
 

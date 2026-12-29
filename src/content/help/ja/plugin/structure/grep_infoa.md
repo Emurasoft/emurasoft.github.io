@@ -57,6 +57,7 @@ sizeof(GREP\_INFOA) を指定します。
 | FLAG\_FIND\_MATCHED\_ONLY | 一致した文字列のみが結果として表示されます。FLAG\_FIND\_FILENAMES\_ONLY または FLAG\_FIND\_LINE\_ONLY と組み合わせて指定できません。 |
 | FLAG\_FIND\_ONLY\_WORD | 単語のみを検索します。 |
 | FLAG\_FIND\_RECURSIVE | サブフォルダーも検索します。 |
+| FLAG\_FIND\_SAVE\_HISTORY | 検索文字列を履歴に保存します。 |
 | FLAG\_FIND\_REG\_EXP | 文字列を正規表現で指定します。FLAG\_FIND\_ESCAPE と組み合わせて指定できません。 |
 | FLAG\_FIND\_OPEN\_DIRECT | ファイルから検索の結果を一覧としては表示せずに、検索文字列を含むファイルを直接開きます。FLAG\_FIND\_OPEN\_FILTER または FLAG\_FIND\_OUTPUT と組み合わせて指定できません。 |
 | FLAG\_FIND\_OPEN\_FILTER | ファイルから検索の結果を一覧としては表示せずに、検索文字列を含むファイルを直接開き、さらにフィルターに検索文字列を設定します。FLAG\_FIND\_OPEN\_DIRECT または FLAG\_FIND\_OUTPUT と組み合わせて指定できません。 |
@@ -74,7 +75,7 @@ sizeof(GREP\_INFOA) を指定します。
 
 `pszPath`
 
-検索するパスを指定します。ここには、\\* または ? のワイルド カードを含めて指定することができます。
+検索するパスを指定します。ここには、\* または ? のワイルド カードを含めて指定することができます。
 
 `pszBackupPath`
 
@@ -83,7 +84,7 @@ sizeof(GREP\_INFOA) を指定します。
 `pszFilesToIgnore`
 
 `nFlags` に FLAG\_FIND\_IGNORE\_FILES
-を指定した場合、無視するファイルまたはフォルダーの名前を指定します。ここには、\\* または ? のワイルド
+を指定した場合、無視するファイルまたはフォルダーの名前を指定します。ここには、\* または ? のワイルド
 カードを含めて指定することができます。複数のファイルを指定する場合は、; で区切ります。
 
 ## バージョン

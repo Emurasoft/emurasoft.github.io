@@ -16,7 +16,7 @@ lParam = 0;
 
 ## 戻り値
 
-成功すると S\_OK を返します。それ以外の場合は、エラーの HRESULT 値を返します。`pInfo` が NULL の場合、またはその `cbSize` フィールドが正しくない場合は、E\_INVALIDARG を返します。
+成功すると S\_OK を返します。何も変更されなかった場合は S\_FALSE を返します。それ以外の場合は、エラーの HRESULT 値を返します。`pInfo` が NULL の場合、またはその `cbSize` フィールドが正しくない場合は、E\_INVALIDARG を返します。
 
 ## バージョン
 

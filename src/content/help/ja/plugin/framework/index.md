@@ -28,6 +28,8 @@
 | `BOOL DisableAutoComplete( HWND hwndView )` | [EP\_DISABLE\_AUTO\_COMPLETE](../plugin_message/ep_disable_auto_complete) |
 | `LRESULT UserMessage( HWND hwndView, WPARAM wParam, LPARAM lParam )` | [EP\_USER\_MSG](../plugin_message/ep_user_msg) |
 
+クラスには、関数 `LRESULT SyncNow( HWND hwnd, UINT nFlags )` を追加することもできます。EmEditor は [EP\_SYNC\_NOW](../plugin_message/ep_sync_now) でこの関数を呼び出します。クラスにこの関数がない場合、フレームワークは 0 を返します。
+
 このほか、クラスには[CETLFrame 内部で必要なメンバー変数](../member_variables/index)の定数も必要です。
 
 ## CETLFrame のメンバー

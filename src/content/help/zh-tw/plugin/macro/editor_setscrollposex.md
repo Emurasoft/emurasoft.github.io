@@ -18,7 +18,7 @@ void Editor_SetScrollPosEx( HWND hwnd, POINT_PTR* pptPos, BOOL bCanMoveCursor );
 
 `bCanMoveCursor`
 
-如果該參數是 TRUE 並且 [**透過捲動位置移動游標** 核取方塊](../../dlg/properties/scroll/index) 被勾選，游標位置也會被移動。如果該參數是 FALSE，游標位置則不會被移動。
+如果該參數是 TRUE 並且 [**透過捲動來移動游標** 核取方塊](../../dlg/properties/scroll/index) 被勾選，游標位置也會被移動。選取文字時或在快速檢視模式中，游標位置不會被移動。如果該參數是 FALSE，游標位置則不會被移動。
 
 ## 返回值
 
@@ -26,7 +26,7 @@ void Editor_SetScrollPosEx( HWND hwnd, POINT_PTR* pptPos, BOOL bCanMoveCursor );
 
 ## 範例
 
-以下範例會向下捲動一頁，如果游標會位於視窗之外，則將游標移動到視窗內。
+以下範例會向下捲動一頁。如果 **透過捲動來移動游標** 核取方塊被勾選，游標會移動相同的行數。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

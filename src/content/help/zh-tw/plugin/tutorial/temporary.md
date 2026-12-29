@@ -10,9 +10,9 @@
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	std::wstring str = L"Name\tLines\r\n";
-	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_REAL_DOC_INDEX );
 	for( int i = 0; i < nDocs; i++ ){
-		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC_REAL, i );
 		WCHAR szTitle[MAX_PATH] = { 0 };
 		Editor_DocInfoEx( hwndView, hDoc, EI_GET_SHORT_TITLEW, (LPARAM)szTitle );
 		str += szTitle;
@@ -33,16 +33,16 @@ void CMyFrame::OnCommand( HWND hwndView )
 以下範例會在索引標籤中編輯外掛程式的設定。
 
 ```cpp
-static UINT s_nTempID = 0;
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;   // 仍然開啟
+	if( m_nTempID != 0 && Editor_ActivateTemp( hwndView, m_nTempID ) != 0 )  return;   // 仍然開啟
 
-	WCHAR sz[1000];
-	GetProfileString( L"Header", sz, _countof( sz ), L"// Copyright (c)\r\n" );
+	std::wstring str = L"// Copyright (c)\r\n";
+	const DWORD cb = (DWORD)GetProfileInt( L"HeaderSize", 0 );   // 大小 (位元組)
+	std::vector<WCHAR> buf( cb / sizeof( WCHAR ) + 1 );
+	if( cb != 0 && GetProfileBinary( L"Header", (LPBYTE)buf.data(), cb ) == cb )  str = buf.data();
 	POINT_PTR pt = { 0, 0 };
-	s_nTempID = Editor_EditTemp( hwndView, sz, L"Header Text", L"", L"C++", CODEPAGE_UTF8, &pt );
+	m_nTempID = Editor_EditTemp( hwndView, str.c_str(), L"Header Text", L"", L"C++", CODEPAGE_UTF8, &pt );
 }
 
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
@@ -50,15 +50,25 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 	if( !( nEvent & EVENT_TEMP_SAVING ) )  return;
 
 	const TEMP_INFO* pInfo = (const TEMP_INFO*)lParam;
-	if( s_nTempID == 0 || pInfo->nID != s_nTempID )  return;   // 其他外掛程式的文件
+	if( m_nTempID == 0 || pInfo->nID != m_nTempID )  return;   // 其他外掛程式的文件
 	if( pInfo->nFlags & TEMP_INFO_QUIT ){
-		s_nTempID = 0;   // 文件即將關閉
+		m_nTempID = 0;   // 文件即將關閉
 	}
 	else if( pInfo->pszTempText != NULL ){
-		WriteProfileString( L"Header", pInfo->pszTempText );
+		const DWORD cb = (DWORD)( ( wcslen( pInfo->pszTempText ) + 1 ) * sizeof( WCHAR ) );
+		WriteProfileBinary( L"Header", (LPBYTE)pInfo->pszTempText, cb, false );
+		WriteProfileInt( L"HeaderSize", (int)cb );
 	}
 }
 ```
+
+請將這一行加入類別：
+
+```cpp
+UINT m_nTempID = 0;
+```
+
+ID 只屬於一個視窗，因此它是類別的成員，而不是靜態變數。
 
 - `Editor_EditTemp` 會傳回文件的 ID。所有外掛程式都會收到 `EVENT_TEMP_SAVING`，因此請將此 ID 與事件中的 ID 進行比較。
 - `TEMP_INFO_QUIT` 表示文件即將關閉。之後該 ID 就會失效。

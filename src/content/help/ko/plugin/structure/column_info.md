@@ -32,6 +32,7 @@ typedef struct _COLUMN_INFO {
 | SORT\_OCCURRENCE | 출현 빈도로 정렬합니다. |
 | SORT\_RANDOM | 무작위로 정렬합니다. |
 | SORT\_REVERSE | 역순으로 정렬합니다. |
+| SORT\_SIMILARITY | 현재 줄과의 유사도로 정렬합니다. 버전 25.1 이상에서 지원됩니다. |
 | SORT\_TEXT | 텍스트를 알파벳순으로 정렬합니다. |
 | SORT\_WORDS | 텍스트를 단어 수에 따라 정렬합니다. |
 

@@ -34,7 +34,7 @@ Specifies a combination of the following values.
 
 | Value | Meaning |
 | --- | --- |
-| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the results. Must combine with FLAG\_FIND\_OUTPUT\_DISPLAY. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the results. Must be combined with either FLAG\_FIND\_LINE\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. |
 | FLAG\_FIND\_IGNORE\_BINARY | Ignores binary files. |
 | FLAG\_FIND\_IGNORE\_FILES | Ignores the files or folders specified by `pszFilesToIgnore`. |
 | FLAG\_FIND\_RECURSIVE | Searches in subfolders of the specified path. |
@@ -45,6 +45,7 @@ Specifies a combination of the following values.
 | FLAG\_FIND\_OPEN\_FILTER | Directly opens the document that includes the specified string, and set the specified string as the filter. Cannot combine with FLAG\_FIND\_OPEN\_DIRECT or FLAG\_FIND\_OUTPUT. |
 | FLAG\_FIND\_OUTPUT | Displays the Find in Files results as a list in the Output Bar. Cannot combine with FLAG\_FIND\_OPEN\_DIRECT or FLAG\_FIND\_OPEN\_FILTER. |
 | FLAG\_FIND\_OUTPUT\_ENCODING | Appends encoding names to file names. |
+| FLAG\_FIND\_MULTI | Performs **Bulk Find/Replace in Files**. If this is not specified, performs **Batch Find/Replace in Files**. When replacing, this flag must be combined with FLAG\_REPLACE\_KEEP\_OPEN, and Window Tabs must be enabled. |
 | FLAG\_FIND\_SEPARATE\_CRLF | Treats CR and LF separately. |
 | FLAG\_FIND\_SHOW\_IGNORED | Shows ignored files in the results. |
 | FLAG\_REPLACE\_BACKUP | Saves the backups. Cannot be combined with FLAG\_REPLACE\_KEEP\_OPEN. |
@@ -95,8 +96,8 @@ Specifies a code page by which a file is opened.
 | CODEPAGE\_932 | Japanese Shift JIS |
 | CODEPAGE\_JIS | Japanese JIS |
 | CODEPAGE\_EUC | Japanese EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | Converts from Japanese Shift JIS and JIS. |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Converts from Japanese Shift JIS, JIS, and EUC. |
+| CODEPAGE\_AUTO\_SJIS\_JIS | Detects Japanese Shift JIS and JIS. |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Detects Japanese Shift JIS, JIS, and EUC. |
 | Others | Any code page available on the system. |
 | CODEPAGE\_DETECT\_UNICODE | Detects Unicode. Can be combined with another value. |
 | CODEPAGE\_DETECT\_UTF8 | Detects UTF-8. Can be combined with another value. |
@@ -118,4 +119,4 @@ This field will be filled with the result value where the negative value indicat
 
 ## Version
 
-Supported on EmEditor Professional Version 20.0 or later.
+Supported on EmEditor Professional Version 20.0 or later. However, the `hr` field was added in Version 20.6.

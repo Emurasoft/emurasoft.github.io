@@ -24,7 +24,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `pptPos`
 
-選択テキストの終了位置を表す POINT\_PTR 構造体へのポインターを指定します。
+選択テキストの終了位置を表す [POINT\_PTR 構造体](../structure/point_ptr) へのポインターを指定します。
 
 ## 戻り値
 

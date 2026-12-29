@@ -79,7 +79,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 ## 파일을 검색하려면
 
-[`Editor_FindInFiles`](../macro/editor_findinfiles)는 열려 있지 않은 파일을 검색합니다. EmEditor는 일치하는 항목을 문서에 표시하고, 멤버 `nTotalCount`에 일치하는 항목의 수를 반환합니다.
+[`Editor_FindInFiles`](../macro/editor_findinfiles)는 열려 있지 않은 파일을 검색합니다. EmEditor는 일치하는 항목을 활성 문서 대신 표시하므로, 이 예시는 먼저 새 문서를 만듭니다. 멤버 `nTotalCount`는 일치하는 항목의 수를 반환합니다.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
@@ -90,7 +90,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 	gi.nFlags = FLAG_FIND_CASE | FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
 	gi.pszFind = L"TODO";
 	gi.pszPath = L"C:\\Projects\\*.txt";
-	if( !Editor_FindInFiles( hwndView, &gi ) )  return;   // 사용자가 검색을 중지했음
+	Editor_ExecCommand( hwndView, EEID_FILE_NEW );   // 결과가 활성 문서를 대체합니다
+	if( !Editor_FindInFiles( m_hWnd, &gi ) )  return;   // 사용자가 검색을 중지했음
 
 	WCHAR sz[80];
 	swprintf_s( sz, L"%I64u matches", gi.nTotalCount );

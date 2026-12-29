@@ -19,7 +19,7 @@ Specifies the index of the target document. If -1 is specified, the currently ac
 
 `bReplace`
 
-Specifies TRUE if the text will be saved as by a specified name; the
+Specifies TRUE if the text will be saved under a specified name; the
 file name EmEditor holds and the title shown on the EmEditor Window will be
 changed. Specifies FALSE if the copy of the text is saved; the file name
 EmEditor holds will not be changed.
@@ -35,7 +35,7 @@ return value is zero.
 
 ## Examples
 
-The following example saves copies of all open documents to the `Temp` folder as `copy1.txt`, `copy2.txt` and so on.
+The following example saves copies of the documents of all tabs to the `Temp` folder as `copy1.txt`, `copy2.txt` and so on.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

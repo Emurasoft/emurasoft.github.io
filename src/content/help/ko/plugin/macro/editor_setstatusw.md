@@ -18,7 +18,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `nFlags`
 
-다음 값의 조합을 지정합니다. 이 매개 변수는 plugin.h를 포함하기 전에 `EE_STRICT`를 정의한 경우에만 사용할 수 있습니다.
+STATUS\_FLAG\_NONE, STATUS\_FLAG\_MESSAGE, STATUS\_FLAG\_WARNING, STATUS\_FLAG\_ERROR 중 하나를 지정합니다. STATUS\_FLAG\_ERASE\_SHORTLY와 조합할 수 있습니다. 이 매개 변수는 C++에서만 사용할 수 있습니다.
 
 | 값 | 의미 |
 | --- | --- |

@@ -12,7 +12,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `bCanMoveCursor`
 
-TRUE の場合、プロパティで [\[スクロールでカーソルも移動\] チェック ボックス](../../dlg/properties/scroll/index) がチェックされている場合 、カーソル位置も移動します。FALSE の場合、カーソル位置は移動しません。
+TRUE の場合、プロパティで [\[スクロールでカーソルも移動\] チェック ボックス](../../dlg/properties/scroll/index) がチェックされている場合、カーソル位置も移動します。文字列が選択されている場合、または高速ビュー モードの場合、カーソル位置は移動しません。FALSE の場合、カーソル位置は移動しません。
 
 `pptPos`
 

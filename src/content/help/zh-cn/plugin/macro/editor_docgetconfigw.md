@@ -26,7 +26,7 @@ void Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 
 ## 示例
 
-下面的示例显示所有打开的文档的配置。
+下面的示例显示所有标签页的文档的配置。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

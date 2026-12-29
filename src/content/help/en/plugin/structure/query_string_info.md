@@ -20,7 +20,7 @@ Size of this data structure, in bytes. Set this member to sizeof( QUERY\_STRING\
 
 `nCmdID`
 
-Specifies an integer indicating the Command ID to execute. Only the following commands can be used. See the
+Specifies the command ID of the string to retrieve. The following commands can be used. Other command lists, such as External Tools, recently closed files, pinned files and folders, favorites, markers, and the Clipboard history, also return their strings. See the
 **[Command Reference](../../cmd/index)** for details.
 
 | nID | Command Name | Return Value |
@@ -45,7 +45,7 @@ Specifies one of the following values.
 
 `cchBuf`
 
-Specifies the size of the buffer in characters.
+Specifies the size of the buffer in characters. The buffer must have at least MAX\_PATH characters.
 
 `pBuf`
 

@@ -28,11 +28,11 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 
 `nNumOfLines`
 
-指定要抽出的最大字串數。實際匯出可能會超過此數字，以便包括所有同一頻率檢測到的多個字串。
+指定要擷取的最大字串數。實際輸出可能會超過此數字，以便包括以同一頻率偵測到的所有字串。如果為 0，則使用上次在 **擷取常用字串** 對話方塊中指定的數字。
 
 `iCsvFormat`
 
-指定要顯示的 CSV 格式。
+指定要顯示的 CSV 格式的索引，從 1 開始。如果為 0，則使用上次在 **擷取常用字串** 對話方塊中選擇的格式。
 
 `nFlags`
 
@@ -51,6 +51,8 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 ## 返回值
 
 如果發生錯誤，則返回值為負。
+
+必須啟用索引標籤。否則，函式會失敗。
 
 ## 範例
 

@@ -24,6 +24,8 @@ lParam = 0;
 
 戻り値は利用されません。
 
+ディスク モードで開かれた文書 (EI\_IS\_LARGE\_DOC が TRUE を返す文書) の場合、または高速ビュー モードの場合は、何も起こりません。
+
 ## バージョン
 
 EmEditor Professional Version 6.00 以上で利用できます。

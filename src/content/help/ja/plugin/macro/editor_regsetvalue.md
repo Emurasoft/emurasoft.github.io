@@ -47,7 +47,7 @@ EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN または EEREG\_EMEDITORUSERS が選択�
 
 `lpData`
 
-保存するデータを指定します。REG\_SZ の種類では、ヌル文字で終了する必要があります。このパラメーターが NULL の場合、pszValue パラメーターで示された値は削除されます。
+保存するデータを指定します。REG\_SZ の種類では、ヌル文字で終了する必要があります。このパラメーターが NULL の場合、pszValue パラメーターで示された値は削除されます。この場合、値が別の種類であっても、dwType には REG\_SZ を、cbData には 0 を指定してください。
 
 `cbData`
 

@@ -34,7 +34,7 @@ typedef struct _BATCH_GREP_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 根據結果建立一個常用字串表。必須與 FLAG\_FIND\_OUTPUT\_DISPLAY 合用。 |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 根據結果建立一個常用字串表。必須與 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 合用。 |
 | FLAG\_FIND\_IGNORE\_BINARY | 忽略二進位檔案。 |
 | FLAG\_FIND\_IGNORE\_FILES | 忽略由 `pszFilesToIgnore` 指定的檔案或資料夾。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路徑的子資料夾中搜尋。 |
@@ -45,6 +45,7 @@ typedef struct _BATCH_GREP_INFO {
 | FLAG\_FIND\_OPEN\_FILTER | 直接開啟包含指定字串的文件，並將指定字串設為篩選。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 合用。 |
 | FLAG\_FIND\_OUTPUT | 在匯出欄中以清單形式顯示「多檔尋找」結果。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OPEN\_FILTER 合用。 |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 將編碼名稱附加到檔案名。 |
+| FLAG\_FIND\_MULTI | 在多個檔案中執行 **多項尋找/取代**。如果未指定，則執行 **批次多檔尋找/取代**。取代時，此旗標必須與 FLAG\_REPLACE\_KEEP\_OPEN 合用，而且必須啟用索引標籤。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 區別處理 CR 和 LF。 |
 | FLAG\_FIND\_SHOW\_IGNORED | 在結果中顯示被忽略的檔案。 |
 | FLAG\_REPLACE\_BACKUP | 儲存備份。不能與 FLAG\_REPLACE\_KEEP\_OPEN 合用。 |
@@ -67,7 +68,7 @@ typedef struct _BATCH_GREP_INFO {
 
 `pszPath`
 
-指定要搜尋的路徑。它可以包括通配符，例如 \\* 和 ?。
+指定要搜尋的路徑。它可以包括通配符，例如 \* 和 ?。
 
 `pszBackupPath`
 
@@ -92,8 +93,8 @@ typedef struct _BATCH_GREP_INFO {
 | CODEPAGE\_932 | 日文 Shift JIS |
 | CODEPAGE\_JIS | 日文 JIS |
 | CODEPAGE\_EUC | 日文 EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | 從日文 Shift JIS 和 JIS 轉換。 |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 從日文 Shift JIS、JIS、EUC 轉換。 |
+| CODEPAGE\_AUTO\_SJIS\_JIS | 偵測日文 Shift JIS 和 JIS。 |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 偵測日文 Shift JIS、JIS 和 EUC。 |
 | Others | 系統上可用的任何字碼頁。 |
 | CODEPAGE\_DETECT\_UNICODE | 檢測 Unicode。能與另一個值進行組合。 |
 | CODEPAGE\_DETECT\_UTF8 | 檢測 UTF-8。能與另一個值進行組合。 |
@@ -115,4 +116,4 @@ typedef struct _BATCH_GREP_INFO {
 
 ## 版本
 
-支援 EmEditor Professional 20.0 或之後的版本。
+支援 EmEditor Professional 20.0 或之後的版本。`hr` 欄位是在 20.6 中新增的。

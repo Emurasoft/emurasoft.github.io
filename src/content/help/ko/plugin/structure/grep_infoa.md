@@ -35,8 +35,8 @@ sizeof(GREP\_INFOA)를 지정합니다.
 | CODEPAGE\_932 | 일본어 Shift JIS |
 | CODEPAGE\_JIS | 일본어 JIS |
 | CODEPAGE\_EUC | 일본어 EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | 일본어 Shift JIS 및 JIS에서 변환합니다. |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 일본어 Shift JIS, JIS, EUC에서 변환합니다. |
+| CODEPAGE\_AUTO\_SJIS\_JIS | 일본어 Shift JIS 및 JIS를 감지합니다. |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 일본어 Shift JIS, JIS, EUC를 감지합니다. |
 | 기타 | 시스템에서 사용할 수 있는 모든 코드 페이지. |
 | CODEPAGE\_DETECT\_UNICODE | 유니코드를 감지합니다. 다른 값과 함께 사용할 수 있습니다. |
 | CODEPAGE\_DETECT\_UTF8 | UTF-8을 감지합니다. 다른 값과 함께 사용할 수 있습니다. |
@@ -57,6 +57,7 @@ sizeof(GREP\_INFOA)를 지정합니다.
 | FLAG\_FIND\_MATCHED\_ONLY | 일치하는 문자열만 결과로 표시됩니다. FLAG\_FIND\_FILENAMES\_ONLY 또는 FLAG\_FIND\_LINE\_ONLY와 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_ONLY\_WORD | 단어 단위로만 검색합니다. |
 | FLAG\_FIND\_RECURSIVE | 지정한 경로의 하위 폴더에서도 검색합니다. |
+| FLAG\_FIND\_SAVE\_HISTORY | 검색한 문자열을 기록에 저장합니다. |
 | FLAG\_FIND\_REG\_EXP | 정규식을 사용합니다. FLAG\_FIND\_ESCAPE와 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OPEN\_DIRECT | 지정한 문자열이 포함된 문서를 직접 엽니다. FLAG\_FIND\_OPEN\_FILTER 또는 FLAG\_FIND\_OUTPUT과 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OPEN\_FILTER | 지정한 문자열이 포함된 문서를 직접 열고 지정한 문자열을 필터로 설정합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OUTPUT과 함께 사용할 수 없습니다. |

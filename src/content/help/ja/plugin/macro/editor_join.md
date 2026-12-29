@@ -32,7 +32,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | 両方の分割文字列が一致します。 |
 | JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1 は 分割した Key2 に一致します。 |
 | JOIN\_FLAG\_FUZZY | あいまい一致を使用します。このフラグは、JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH、または JOIN\_FLAG\_MATCH\_SPLIT\_ONE と共に指定することはできません。このフラグは動作を遅くします。 |
-| JOIN\_FLAG\_SWAP | JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_START\_WITH、または JOIN\_FLAG\_END\_WITH と共に指定されている場合、Key1 と Key2 を入れ替えます。 |
+| JOIN\_FLAG\_SWAP | JOIN\_FLAG\_CONTAIN、JOIN\_FLAG\_START\_WITH、JOIN\_FLAG\_END\_WITH、または JOIN\_FLAG\_MATCH\_SPLIT\_ONE と共に指定されている場合、Key1 と Key2 を入れ替えます。 |
 
 `pszDocument1`
 
@@ -64,7 +64,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `piDocument3`
 
-関数が戻ると、このフィールドは出力文書のインデックスが代入されます。これが NULL の場合、このフィールドは無視されます。
+関数が戻ると、このフィールドには出力文書の 0 を基底とするインデックスが代入されます。これが NULL の場合、このフィールドは無視されます。
 
 ## 戻り値
 
@@ -81,6 +81,8 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | E\_SELECT\_COLUMN\_NOT\_FOUND | 選択文字列の中に指定した列が見つかりません。 |
 | E\_DIFFERENT\_CSV\_MODE | 異なる CSV モードです。 |
 | E\_NOT\_MDI | タブが有効になっている必要があります。 |
+| E\_FILTER\_NOT\_SUPPORTED | いずれかの文書でフィルターが有効になっています。 |
+| E\_INVALIDARG | フラグの組み合わせが正しくありません。 |
 | E\_WRITE\_TEMP\_FILE | 一時ファイルの書き込みエラー。 |
 | E\_ABORT | ユーザーによって中止されました。 |
 | E\_FAIL | 詳細不明のエラー。 |

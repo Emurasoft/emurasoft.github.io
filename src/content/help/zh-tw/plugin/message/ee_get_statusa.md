@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPSTR) szMessage;
 
 `nBufLen`
 
-用位元組數指定緩衝區的大小，包括終止空字元。您能指定 0 如果 `szMessage` 為空。如果緩衝區大小不夠， `szMessage` 不會檢索任何字串。
+用位元組數指定檢索字串的緩衝區的大小，包括終止空字元。如果 `szMessage` 為 NULL，您必須指定 0。如果緩衝區大小不夠，返回值為 0，而且緩衝區的內容無效。
 
 `szMessage`
 

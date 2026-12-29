@@ -16,13 +16,13 @@ void CMyFrame::OnCommand( HWND hwndView )
 	std::wstring str = L"\"";
 	str += buf.data();
 	str += L"\"";
-	Editor_InsertStringW( hwndView, str.c_str(), true );
+	Editor_InsertW( hwndView, str.c_str(), true );
 }
 ```
 
 多くの関数は、このように使用します。最初にサイズ 0 を指定して関数を呼び出すと、バッファーに必要なサイズが返されます。次に、バッファーを指定してもう一度呼び出します。この方法なら、どのような長さの文字列でも安全に処理できます。
 
-[`Editor_InsertStringW`](../macro/editor_insertstringw) は、選択した文字列を置き換えます。何も選択されていない場合は、エディターの現在のモードに応じて、挿入または上書きします。[`Editor_InsertW`](../macro/editor_insertw) は、常に挿入します。
+[`Editor_InsertW`](../macro/editor_insertw) は、選択した文字列を置き換えます。何も選択されていない場合は、文字列を挿入します。[`Editor_InsertStringW`](../macro/editor_insertstringw) も同じですが、上書きモードでは、カーソルまたは選択範囲の後ろの文字も上書きします。
 
 ## 文書全体を変更する
 
@@ -41,7 +41,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		else strOut += *p;
 	}
 	Editor_ExecCommand( hwndView, EEID_EDIT_SELECT_ALL );
-	Editor_InsertStringW( hwndView, strOut.c_str(), true );
+	Editor_InsertW( hwndView, strOut.c_str(), true );
 }
 ```
 

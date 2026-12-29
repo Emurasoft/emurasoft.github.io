@@ -15,7 +15,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `bReplace`
 
-Specifies TRUE if the text will be saved as by a specified name; the
+Specifies TRUE if the text will be saved under a specified name; the
 file name EmEditor holds and the title shown on the EmEditor Window will be
 changed. Specifies FALSE if the copy of the text is saved; the file name
 EmEditor holds will not be changed.

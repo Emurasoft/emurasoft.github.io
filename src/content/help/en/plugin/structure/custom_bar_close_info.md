@@ -33,9 +33,9 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 | Value | Meaning |
 | --- | --- |
-| 0 | The custom bar is closed by a user. |
+| 0 | The custom bar is closed by a user, or by the EE\_CUSTOM\_BAR\_CLOSE message. |
 | CLOSED\_FRAME\_WINDOW | The frame window is being closed. |
-| CLOSED\_ANOTHER\_CUSTOM\_BAR | The custom bar is closed because another custom bar is opened. |
+| CLOSED\_ANOTHER\_CUSTOM\_BAR | The current version does not use this value, because several custom bars can be open at the same position. |
 
 ## Version
 

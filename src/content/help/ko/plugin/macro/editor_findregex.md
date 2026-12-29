@@ -19,7 +19,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 반환 값
 
-지정한 정규식과 일치하는 문자열을 찾으면 반환 값은 TRUE입니다. 지정한 정규식을 찾지 못하면 반환 값은 FALSE입니다. 정규식에 구문 오류가 있거나 다른 심각한 오류가 발생하면 반환 값은 -1입니다.
+지정한 정규식과 일치하는 문자열을 찾으면 반환 값은 TRUE입니다. 지정한 정규식을 찾지 못하면 반환 값은 FALSE입니다. 정규식에 구문 오류가 있거나 다른 심각한 오류가 발생하면 반환 값은 음수입니다.
 
 ## 예시
 
@@ -43,7 +43,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		fri.ppszStart = &pszStart;
 		fri.ppszEnd = &pszEnd;
 		fri.ppszNext = &pszNext;
-		if( !Editor_FindRegex( hwndView, &fri ) )  break;
+		if( Editor_FindRegex( hwndView, &fri ) <= 0 )  break;   // 찾지 못했거나 오류
 		str.append( pszStart, pszEnd );
 		str += L"\n";
 	} while( pszNext != NULL && *pszNext );

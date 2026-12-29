@@ -29,7 +29,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		dSum += _wtof( sz );
 	}
 	WCHAR szResult[80];
-	swprintf_s( szResult, L"Sum: %g", dSum );
+	swprintf_s( szResult, L"Sum: %.15g", dSum );
 	MessageBoxW( hwndView, szResult, L"My Plug-in", MB_OK );
 }
 ```

@@ -12,7 +12,7 @@ lParam = (LPARAM) (LPSTR) szMessage;
 
 `nBufLen`
 
-종료 null 문자를 포함하여 문자열을 받을 버퍼의 크기를 바이트 단위로 지정합니다. `szMessage`가 NULL이면 0을 지정할 수 있습니다. 버퍼 크기가 충분하지 않으면 `szMessage`는 문자열을 받지 않습니다.
+종료 null 문자를 포함하여 문자열을 받을 버퍼의 크기를 바이트 단위로 지정합니다. `szMessage`가 NULL이면 0을 지정해야 합니다. 버퍼 크기가 충분하지 않으면 반환 값은 0이며, 버퍼의 내용은 유효하지 않습니다.
 
 `szMessage`
 

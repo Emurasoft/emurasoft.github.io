@@ -14,15 +14,15 @@ int Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );
 
 `nLogicalLine`
 
-指定邏輯行。
+指定邏輯行，從零開始。
 
 `nLevel`
 
-指定一個大綱級別。第一個級別為 0。若要顯示級別，請使用 [`Editor_ShowOutline`](editor_showoutline) 顯示大綱導引。
+指定一個大綱級別。第一個級別為 0，最大級別為 31。若要顯示級別，請使用 [`Editor_ShowOutline`](editor_showoutline) 顯示大綱導引。
 
 ## 返回值
 
-返回值是舊的指定邏輯行的大綱級別。如果發生錯誤，返回值是 -1。如果文件非常大 (EI\_IS\_LARGE\_DOC 返回 TRUE)，也會發生錯誤。
+返回值是舊的指定邏輯行的大綱級別。如果發生錯誤，返回值是 -1。如果文件以磁碟式模式開啟 (EI\_IS\_LARGE\_DOC 返回 TRUE) 或處於快速檢視模式，也會發生錯誤。
 
 ## 範例
 

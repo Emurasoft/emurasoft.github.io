@@ -40,11 +40,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	POINT_PTR pt;
-	Editor_GetCaretPos( hwndView, POS_VIEW, &pt );
-	Editor_SetSelTypeEx( hwndView, TRUE, SEL_TYPE_LINE | SEL_TYPE_KEYBOARD );
-	pt.y++;
-	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
+	Editor_SetSelTypeEx( hwndView, TRUE, SEL_TYPE_LINE );   // 아무것도 선택되어 있지 않으면 현재 줄을 선택합니다
 }
 ```
 

@@ -34,7 +34,7 @@ typedef struct _OUTLINE_ARRAY_INFO {
 
 `pLevelData`
 
-指定一个决定大纲级别的字节数组。
+指定一个决定大纲级别的字节数组。第一级为 0，最大级别为 31。
 
 ## 支持版本
 

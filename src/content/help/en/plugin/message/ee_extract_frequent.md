@@ -19,6 +19,8 @@ Pointer to the [EXTRACT\_FREQUENT\_INFO structure](../structure/extract_frequent
 
 The return value is negative if an error occurs.
 
+Window Tabs must be enabled. Otherwise, the function fails.
+
 ## Version
 
 Supported on Version 21.9 or later.

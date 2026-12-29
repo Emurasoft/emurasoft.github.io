@@ -15,7 +15,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nStartLine`
 
-Specifies the first line of multiple lines.
+Specifies the zero-based logical line where the outline levels start to be set.
 
 `nCount`
 
@@ -23,12 +23,12 @@ Specifies the number of multiple lines.
 
 `pLevelData`
 
-Specifies an array of BYTE that specifies the outline levels.
+Specifies an array of BYTE that specifies the outline levels. The first level is 0, and the maximum level is 31.
 
 ## Return Values
 
 The return value is FALSE if there was no change. Otherwise, the return
-value is TRUE. Very large documents (EI\_IS\_LARGE\_DOC returns TRUE) are not changed.
+value is TRUE. Documents opened in disk-based mode (EI\_IS\_LARGE\_DOC returns TRUE) or in Fast View mode are not changed.
 
 ## Examples
 

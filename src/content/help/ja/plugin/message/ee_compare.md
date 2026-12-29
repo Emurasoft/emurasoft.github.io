@@ -25,6 +25,9 @@ lParam = 0;
 | E\_DOCUMENT\_2\_NOT\_FOUND | 第2文書が見つかりません。 |
 | E\_FAIL | 詳細不明のエラー。 |
 | E\_NOT\_MDI | タブが有効になっている必要があります。 |
+| E\_ABORT | ユーザーによって中止されました。 |
+| E\_INVALIDARG | フラグの組み合わせが正しくありません。 |
+| S\_OK | 比較がリセットされました (COMPARE\_RESET)。 |
 | S\_DIFF | 2個の文書は同じではありません。 |
 | S\_MATCHED | 2個の文書は同じです。 |
 | S\_MATCHED\_IGNORED | 2個の文書は無視した場所を除き同じです。 |

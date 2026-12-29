@@ -10,9 +10,9 @@
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	std::wstring str = L"Name\tLines\r\n";
-	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_REAL_DOC_INDEX );
 	for( int i = 0; i < nDocs; i++ ){
-		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC_REAL, i );
 		WCHAR szTitle[MAX_PATH] = { 0 };
 		Editor_DocInfoEx( hwndView, hDoc, EI_GET_SHORT_TITLEW, (LPARAM)szTitle );
 		str += szTitle;
@@ -33,16 +33,16 @@ void CMyFrame::OnCommand( HWND hwndView )
 다음 예시는 플러그 인의 설정을 탭에서 편집합니다.
 
 ```cpp
-static UINT s_nTempID = 0;
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;   // 아직 열려 있음
+	if( m_nTempID != 0 && Editor_ActivateTemp( hwndView, m_nTempID ) != 0 )  return;   // 아직 열려 있음
 
-	WCHAR sz[1000];
-	GetProfileString( L"Header", sz, _countof( sz ), L"// Copyright (c)\r\n" );
+	std::wstring str = L"// Copyright (c)\r\n";
+	const DWORD cb = (DWORD)GetProfileInt( L"HeaderSize", 0 );   // 크기(바이트)
+	std::vector<WCHAR> buf( cb / sizeof( WCHAR ) + 1 );
+	if( cb != 0 && GetProfileBinary( L"Header", (LPBYTE)buf.data(), cb ) == cb )  str = buf.data();
 	POINT_PTR pt = { 0, 0 };
-	s_nTempID = Editor_EditTemp( hwndView, sz, L"Header Text", L"", L"C++", CODEPAGE_UTF8, &pt );
+	m_nTempID = Editor_EditTemp( hwndView, str.c_str(), L"Header Text", L"", L"C++", CODEPAGE_UTF8, &pt );
 }
 
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
@@ -50,15 +50,25 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 	if( !( nEvent & EVENT_TEMP_SAVING ) )  return;
 
 	const TEMP_INFO* pInfo = (const TEMP_INFO*)lParam;
-	if( s_nTempID == 0 || pInfo->nID != s_nTempID )  return;   // 다른 플러그 인의 문서
+	if( m_nTempID == 0 || pInfo->nID != m_nTempID )  return;   // 다른 플러그 인의 문서
 	if( pInfo->nFlags & TEMP_INFO_QUIT ){
-		s_nTempID = 0;   // 문서가 닫히는 중
+		m_nTempID = 0;   // 문서가 닫히는 중
 	}
 	else if( pInfo->pszTempText != NULL ){
-		WriteProfileString( L"Header", pInfo->pszTempText );
+		const DWORD cb = (DWORD)( ( wcslen( pInfo->pszTempText ) + 1 ) * sizeof( WCHAR ) );
+		WriteProfileBinary( L"Header", (LPBYTE)pInfo->pszTempText, cb, false );
+		WriteProfileInt( L"HeaderSize", (int)cb );
 	}
 }
 ```
+
+클래스에 다음 줄을 추가합니다.
+
+```cpp
+UINT m_nTempID = 0;
+```
+
+ID는 창마다 다르므로 정적 변수가 아니라 클래스의 멤버로 둡니다.
 
 - `Editor_EditTemp`는 문서의 ID를 반환합니다. `EVENT_TEMP_SAVING`은 모든 플러그 인에 보내지므로, 이 ID를 이벤트의 ID와 비교하십시오.
 - `TEMP_INFO_QUIT`는 문서가 닫히는 중이라는 뜻입니다. 그 후에는 ID가 유효하지 않습니다.

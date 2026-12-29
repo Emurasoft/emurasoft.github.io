@@ -44,7 +44,7 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 
 | 值 | 含義 |
 | --- | --- |
-| FLAG\_LOGICAL | 透過邏輯座標 `yLine` 指定 `yLine` 欄位。 |
+| FLAG\_LOGICAL | 指定 `yLine` 參數為邏輯座標。如果未指定，則為顯示座標。 |
 | FLAG\_WITH\_CRLF | 在文字中新增返回碼。 |
 
 該參數的高字會被忽略。目標文件由 `hDoc` 參數指定。

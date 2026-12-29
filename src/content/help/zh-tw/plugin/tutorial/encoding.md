@@ -20,11 +20,12 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 ## 檢查是否可以儲存所有字元
 
-Windows-1252 或 Shift-JIS 等編碼只包含所有字元的一部分。`CanSave` 函式會檢查字串。
+Windows-1252 或 Shift-JIS 等編碼只包含所有字元的一部分。`CanSave` 函式會檢查字串。此函式不適用於使用逸出序列的編碼，例如 ISO-2022-JP (50220)，因為 Windows 無法報告這些編碼所缺少的字元。
 
 ```cpp
 static bool CanSave( UINT nCP, const std::wstring& str )
 {
+	if( str.empty() || nCP == 54936 )  return true;   // GB18030 包含所有字元
 	if( nCP == CODEPAGE_UTF8 || nCP == CODEPAGE_UTF16LE || nCP == CODEPAGE_UTF16BE )  return true;   // 所有字元
 	BOOL bUsed = FALSE;
 	const int cb = WideCharToMultiByte( nCP, WC_NO_BEST_FIT_CHARS, str.c_str(), (int)str.length(), NULL, 0, NULL, &bUsed );

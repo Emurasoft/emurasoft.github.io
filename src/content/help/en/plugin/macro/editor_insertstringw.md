@@ -27,7 +27,7 @@ The return value is not used.
 
 ## Examples
 
-The following example puts double quotation marks around the selected text.
+The following example puts double quotation marks around the selected text. In Overwrite mode, the characters after the selection are also overwritten. To always insert the text, use [Editor\_InsertW](editor_insertw).
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

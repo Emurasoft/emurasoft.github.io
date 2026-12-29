@@ -1,6 +1,6 @@
 # Editor\_SaveTemp
 
-保存临时文本。你能直接用该内联函数或明确地发送 [EE\_EDIT\_TEMP](../message/ee_edit_temp)
+如果临时文本已修改，则将其保存。你能直接用该内联函数或明确地发送 [EE\_EDIT\_TEMP](../message/ee_edit_temp)
 消息。
 
 ```cpp
@@ -23,7 +23,7 @@ UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
 
 ## 示例
 
-下面的示例在新标签页中打开文本，并在再次运行插件时将其保存。此时，EmEditor 会发送带有该文本的 `EVENT_TEMP_SAVING`。
+下面的示例在新标签页中打开文本，并在再次运行插件时将其保存。如果文本已修改，EmEditor 会发送带有该文本的 `EVENT_TEMP_SAVING`。
 
 ```cpp
 static UINT s_nTempID = 0;

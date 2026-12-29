@@ -1,6 +1,6 @@
 # EE\_GET\_ACTIVE\_STRING
 
-Retrieves the active string. You can send this message
+Retrieves the active string (such as a URL or a mail address) at the mouse pointer. If there is no active string, or in Fast View mode, the string is empty. You can send this message
 explicitly or use the [Editor\_GetActiveString](../macro/editor_getactivestring) inline function.
 
 ```cpp

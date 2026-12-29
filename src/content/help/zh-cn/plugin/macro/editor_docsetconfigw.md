@@ -26,7 +26,7 @@ BOOL Editor_DocSetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 
 ## 示例
 
-下面的示例将所有打开的文档的配置更改为 Text。
+下面的示例将所有标签页的文档的配置更改为 Text。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

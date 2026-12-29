@@ -17,7 +17,7 @@ lParam = (LPARAM) (OUTLINE_ARRAY_INFO*) pOutlineArrayInfo;
 
 ## 返回值
 
-返回值是 FALSE 如果沒有變更。否則，返回值是 TRUE。非常大的文件 (EI\_IS\_LARGE\_DOC 返回 TRUE) 不會被變更。
+如果沒有變更，返回值是 FALSE。否則，返回值是 TRUE。以磁碟式模式開啟 (EI\_IS\_LARGE\_DOC 返回 TRUE) 或處於快速檢視模式的文件不會被變更。
 
 ## 支援版本
 

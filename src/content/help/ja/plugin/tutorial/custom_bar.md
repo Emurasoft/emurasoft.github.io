@@ -132,6 +132,10 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 		}
 	}
 	if( nEvent & EVENT_CLOSE_FRAME ){
+		if( m_nBarID != 0 ){   // プラグインがアンロードされる
+			Editor_CustomBarClose( m_hWnd, m_nBarID );
+			WriteProfileInt( L"Open", TRUE );   // プラグインが再び読み込まれたら、バーをもう一度開く
+		}
 		UnregisterClass( L"MyPluginBar", EEGetInstanceHandle() );   // 別のウィンドウでバーが開いていると失敗するが、問題ない
 	}
 	if( m_nBarID != 0 && ( nEvent & ( EVENT_CHANGE | EVENT_DOC_SEL_CHANGED | EVENT_FILE_OPENED ) ) ){

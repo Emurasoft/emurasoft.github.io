@@ -6,7 +6,7 @@
 BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
 
-只有在包含 plugin.h 之前定義了 `EE_STRICT` 時，此內嵌函式才可用。
+此內嵌函式僅可在 C++ 中使用。
 
 ## 參數
 
@@ -20,7 +20,7 @@ BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 
 ## 返回值
 
-返回 FALSE 如果使用者終止，或 TRUE 如果沒有終止。
+如果成功，返回 TRUE。如果使用者中止或發生錯誤，返回 FALSE。
 
 ## 範例
 

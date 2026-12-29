@@ -51,8 +51,8 @@ sizeof(LOAD\_FILE\_INFO\_EX)여야 하며, `xCursor` 및 `yCursor` 필드를 사
 | CODEPAGE\_932 | 일본어 Shift JIS |
 | CODEPAGE\_JIS | 일본어 JIS |
 | CODEPAGE\_EUC | 일본어 EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | 일본어 Shift JIS 및 JIS에서 변환합니다. |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 일본어 Shift JIS, JIS, EUC에서 변환합니다. |
+| CODEPAGE\_AUTO\_SJIS\_JIS | 일본어 Shift JIS 및 JIS를 감지합니다. |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 일본어 Shift JIS, JIS, EUC를 감지합니다. |
 | 기타 | 시스템에서 사용할 수 있는 모든 코드 페이지. |
 
 `bDetectUnicode`
@@ -78,7 +78,7 @@ TRUE이면 UTF-8을 감지합니다.
 | 값 | 의미 |
 | --- | --- |
 | LFI\_ALLOW\_ASYNC\_OPEN | 파일을 비동기적으로 열 수 있도록 합니다. |
-| LFI\_ALLOW\_NEW\_WINDOW | 새 창에서 파일을 엽니다. |
+| LFI\_ALLOW\_NEW\_WINDOW | 파일을 새 탭 또는 새 창에서 엽니다. 이 플래그를 지정하지 않으면 파일이 활성 문서를 대체하며, 활성 문서가 수정되었으면 EmEditor가 저장할지 묻습니다. |
 | LFI\_USE\_DISK\_MODE | 파일을 열 때 디스크 기반 모드를 사용합니다. |
 | LFI\_DONT\_USE\_DISK\_MODE | 파일을 열 때 디스크 기반 모드를 사용하지 않습니다. LFI\_USE\_DISK\_MODE와 LFI\_DONT\_USE\_DISK\_MODE를 모두 지정하지 않으면 EmEditor는 열려는 파일의 크기에 따라 디스크 기반 모드 사용 여부를 자동으로 선택합니다. |
 | LFI\_DONT\_ADD\_RECENT | 최근 파일 목록에 파일 경로를 추가하지 않습니다. |

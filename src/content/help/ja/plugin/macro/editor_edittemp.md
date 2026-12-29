@@ -30,7 +30,7 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 
 `nEncoding`
 
-ファイルのエンコードを指定します。
+ファイルのエンコードを指定します。エンコードの定数は、[EmEditor マクロ リファレンス: エンコード定数](../../macro/const/const_encoding) にあります。
 
 `pptInitialCaret`
 
@@ -43,38 +43,45 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 | 値 | 説明 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | 一時テキストを開きます。 |
-| TEMP\_INFO\_NO\_ID | 一時ファイルを開き、ID を設定しません。このフラグによって開かれた文書は、ユーザーが [ファイル] メニューの [名前を付けて保存] を選択することによりファイルに保存することができます。 |
+| TEMP\_INFO\_NO\_ID | 一時テキストを開き、ID を設定しません。このフラグによって開かれた文書は、ユーザーが [ファイル] メニューの [名前を付けて保存] を選択することによりファイルに保存することができます。タイトルとアイコンは無視されます。 |
 
 ## 戻り値
 
-戻り値は新規文書の ID です。
+戻り値は新規文書の ID です。失敗した場合、または TEMP\_INFO\_NO\_ID を指定した場合は 0 を返します。
 
 ## 例
 
 次の例では、プラグインの文字列を新しいタブで開きます。ユーザーが文書を保存しても、EmEditor はファイルに書き込まず、`EVENT_TEMP_SAVING` で文字列をプラグインに送ります。
 
 ```cpp
-static UINT s_nTempID = 0;
 static std::wstring s_strNote = L"Type a note here, and save it.";
 
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	// 文書がまだ開いている場合は表示する。
-	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
-	s_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+	if( m_nTempID != 0 && Editor_ActivateTemp( hwndView, m_nTempID ) != 0 )  return;
+	m_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
 }
 
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 {
 	if( nEvent & EVENT_TEMP_SAVING ){
 		TEMP_INFO* pInfo = (TEMP_INFO*)lParam;
-		if( pInfo->nID == s_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
+		if( pInfo->nID == m_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
 			s_strNote = pInfo->pszTempText;
 			Editor_SetStatusW( hwndView, L"The note was saved." );
 		}
 	}
 }
 ```
+
+クラスに次の行を追加します。
+
+```cpp
+UINT m_nTempID = 0;
+```
+
+ID はウィンドウごとに異なるため、静的変数ではなく、クラスのメンバーにします。
 
 このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
 

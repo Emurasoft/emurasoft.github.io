@@ -16,7 +16,9 @@ Specifies the pointer to the [EDIT\_COLUMN\_INFO](../structure/edit_column_info)
 
 ## Return Values
 
-The return value is S\_OK if succeeds.
+The return value is S\_OK if the message succeeds, S\_FALSE if the columns were not moved or copied (for example, `iColumnTo` is inside the range), or an error value if it fails.
+
+In Fast View mode, the return value is E\_NOTIMPL unless editing is enabled or the action selects columns.
 
 ## Version
 

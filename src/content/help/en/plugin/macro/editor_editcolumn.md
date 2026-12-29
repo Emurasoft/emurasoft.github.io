@@ -81,7 +81,9 @@ Specifies the locale used to sort. If this is empty or omitted, the locale speci
 
 ## Return Values
 
-The return value is an HRESULT: S\_OK (0) if the message succeeds, or an error value if it fails.
+The return value is an HRESULT: S\_OK (0) if the message succeeds, S\_FALSE (1) if the columns were not moved or copied (for example, `iColumnTo` is inside the range), or an error value if it fails.
+
+In Fast View mode, the return value is E\_NOTIMPL unless editing is enabled or the action selects columns.
 
 ## Examples
 

@@ -50,11 +50,11 @@ If the nFlags member contains HISTORY\_INSERT\_STRING, this member is the ending
 
 `nChar`
 
-If the nFlags member contains HISTORY\_BACK\_SPACE or HISTORY\_DELETE\_CHAR, this member contains the character removed.
+If the type is HISTORY\_INSERT\_CHAR, this member contains the character inserted. If the type is HISTORY\_BACK\_SPACE or HISTORY\_DELETE\_CHAR, this member contains the character removed.
 
 `pszString`
 
-If the nFlags member contains HISTORY\_DELETE\_STRING, this member contains the string removed.
+If the type is HISTORY\_DELETE\_STRING, this member contains the string removed. If the type is HISTORY\_INSERT\_STRING, this member can contain the string inserted, but it is empty for some operations. Use `ptTop` and `ptBottom` to retrieve the inserted text.
 
 ## Version
 

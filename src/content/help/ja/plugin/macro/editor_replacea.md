@@ -1,6 +1,6 @@
 # Editor\_ReplaceA
 
-ANSI文字列を置換します。このインライン関数を使うか、または [EE\_REPLACEA メッセージ](../message/ee_replacea) を直接送ることができます。
+ANSI文字列を置換します。このインライン関数は使用されなくなります。新しいプラグインは、[Editor\_FindReplace インライン関数](editor_findreplace) を使用してください。このインライン関数を使うか、または [EE\_REPLACEA メッセージ](../message/ee_replacea) を直接送ることができます。
 
 ```cpp
 int Editor_ReplaceA( HWND hwnd, UINT nFlags, LPCSTR szFindReplace );
@@ -33,7 +33,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 `szFindReplace`
 
 検索する文字列と置換後の文字列を指定します。検索する文字列、置換後の文字列の順に指定し、検索する文字列と置換後の文字列の間、置換後の文字列の後にヌル文字
-('\\0') を指定します。文字列は文書のコード ページで Unicode に変換されます。
+('\\0') を指定します。文字列は、文書のエンコードに対応する ANSI コード ページで Unicode に変換されます。エンコードが Unicode (UTF-8 を含む) の場合は、システムの ANSI コード ページが使用されます。
 
 ## 戻り値
 

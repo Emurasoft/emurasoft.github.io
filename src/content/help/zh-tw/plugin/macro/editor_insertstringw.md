@@ -26,7 +26,7 @@ void Editor_InsertStringW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType
 
 ## 範例
 
-以下範例會在選取的文字前後加上雙引號。
+以下範例會在選取的文字前後加上雙引號。在覆寫模式下，選取範圍之後的字元也會被覆寫。若要一律插入文字，請使用 [Editor\_InsertW](editor_insertw)。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

@@ -35,7 +35,7 @@ typedef struct _GET_LINE_INFO {
 
 `yLine`
 
-指定要检索的文本的一个行的行号。
+指定要检索的文本的行号（从零开始）。
 
 `byteCrLf`
 

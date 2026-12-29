@@ -19,7 +19,7 @@ BOOL Editor_FindInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );
 
 ## 返回值
 
-返回 FALSE，如果用户中止，不然，返回 TRUE。
+如果成功，返回 TRUE；如果用户中止或发生错误，返回 FALSE。
 
 ## 支持版本
 

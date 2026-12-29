@@ -21,7 +21,7 @@ typedef struct _STRING_BUF {
 
 ## 示例
 
-发送消息之前，请设置 `pBuf` 和 `cchBuf`。缓冲区必须足够容纳整个路径。EmEditor 不会返回所需的大小，因此请使用 32768 个字符的缓冲区。下面的示例在状态栏上显示文档的路径。
+发送消息之前，请设置 `pBuf` 和 `cchBuf`。缓冲区必须足够容纳整个路径。使用 EI\_GET\_FILE\_NAME\_EX 时，EmEditor 不会返回所需的大小，因此请使用 32768 个字符的缓冲区。使用 EI\_GET\_TITLE 时，请先将 lParam 设置为 0 发送消息，以检索所需的大小。下面的示例在状态栏上显示文档的路径。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

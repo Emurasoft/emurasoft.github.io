@@ -39,8 +39,8 @@ typedef struct _GREP_INFO_EX {
 | CODEPAGE\_932 | 日文 Shift JIS |
 | CODEPAGE\_JIS | 日文 JIS |
 | CODEPAGE\_EUC | 日文 EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | 從日文 Shift JIS 和 JIS 轉換。 |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 從 日文 Shift JIS、JIS、EUC 轉換。 |
+| CODEPAGE\_AUTO\_SJIS\_JIS | 偵測日文 Shift JIS 和 JIS。 |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 偵測日文 Shift JIS、JIS 和 EUC。 |
 | Others | 系統上可用的任何字碼頁。 |
 | CODEPAGE\_DETECT\_UNICODE | 偵測 Unicode。不能與另一個值合併使用。 |
 | CODEPAGE\_DETECT\_UTF8 | 偵測 UTF-8。 不能與另一個值合併使用。 |
@@ -54,7 +54,7 @@ typedef struct _GREP_INFO_EX {
 | 值 | 含義 |
 | --- | --- |
 | FLAG\_FIND\_CASE | 區分大小寫。 |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 從尋找結果中建立常用字串清單。必須與 FLAG\_FIND\_OUTPUT\_DISPLAY 合併使用。 |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 從尋找結果中建立常用字串清單。必須與 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 合併使用。 |
 | FLAG\_FIND\_ESCAPE | 使用逸出數列。不能與 FLAG\_FIND\_REG\_EXP 合併使用。 |
 | FLAG\_FIND\_FUZZY | 使用模糊比對。 |
 | FLAG\_FIND\_IGNORE\_BINARY | 忽略二進位檔案。 |
@@ -97,7 +97,7 @@ typedef struct _GREP_INFO_EX {
 
 `pszPath`
 
-指定要搜尋的路徑。它能包括通配符例如 \\* 和 ?。
+指定要搜尋的路徑。它能包括通配符例如 \* 和 ?。
 
 `pszBackupPath`
 
@@ -126,4 +126,4 @@ typedef struct _GREP_INFO_EX {
 
 ## 版本
 
-支援 Version 15.7 或之後的版本。
+支援 EmEditor Professional 15.7 或之後的版本。`nLimit` 欄位是在 18.1 中新增的，`nTotalCount` 欄位是在 20.0 中新增的，`hr` 欄位是在 20.6 中新增的。

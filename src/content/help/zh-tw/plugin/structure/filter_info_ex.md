@@ -40,7 +40,7 @@ typedef struct _FILTER_INFO_EX {
 | FLAG\_FIND\_LF\_ONLY | 符合換行符號為「僅 LF」的行。此旗標必須與 FLAG\_FIND\_MATCH\_NL 結合使用。 |
 | FLAG\_FIND\_LINK\_FILE | 指定 `pszFilter` 是連結檔案的檔案路徑，該連結檔案包含多個由換行符分隔的搜尋字串。如果一行中包含 Tab，則搜尋字串是第一個不包含 Tab的字串。 `pszFilter` 可能是 EmEditor 安裝路徑的相對路徑。它可能包含環境變數，例如 %USERPROFILE%。 |
 | FLAG\_FIND\_MATCH\_NL | 符合指定的換行符號。此旗標應與 FLAG\_FIND\_CR\_ONLY，FLAG\_FIND\_CR\_LF，FLAG\_FIND\_LF\_ONLY，和/或 FLAG\_FIND\_NL\_OTHERS 結合使用。 |
-| FLAG\_FIND\_NEGATIVE | 顯示篩選工具列並排除與指定字串符合的行。 |
+| FLAG\_FIND\_NEGATIVE | 排除與指定字串符合的行。 |
 | FLAG\_FIND\_NL\_OTHERS | 符合沒有換行符號的行。這些行包括檔案的最後一行以及非常長的行，例如繼續到下一行而沒有換行符號的行。此旗標必須與 FLAG\_FIND\_MATCH\_NL 結合使用。 |
 | FLAG\_FIND\_NUMBER\_RANGE | 符合數字範圍。此旗標不能與 FLAG\_FIND\_ESCAPE 或 FLAG\_FIND\_REG\_EXP 合用。 |
 | FLAG\_FIND\_ONLY\_WORD | 整個單字需符合。 |
@@ -53,7 +53,7 @@ typedef struct _FILTER_INFO_EX {
 
 `iColumn`
 
-指定您想要搜尋的文字的欄索引，或指定 -1 如果您想要搜尋整行。如果您要用字元數把開始以及結束的文字指定為 `xBegin` 和 `xEnd`，可以指定 -2。
+指定您想要搜尋的文字的欄索引，從零開始。如果您想要搜尋整行，請指定 -1。如果您想要用字元數將文字的開始和結束位置指定為 `xBegin` 和 `xEnd`，請指定 -2。
 
 `pszFilter`
 
@@ -69,7 +69,7 @@ typedef struct _FILTER_INFO_EX {
 
 `cchFilter`
 
-為要檢索的字串，用字元數指定緩衝大小。
+為要檢索的字串，用字元數指定緩衝區大小。緩衝區必須足以容納整個字串和終止空字元。字串不會被截斷。
 
 `nVisibleLinesAbove`
 

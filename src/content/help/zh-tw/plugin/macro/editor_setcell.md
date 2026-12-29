@@ -25,6 +25,8 @@ HRESULT Editor_SetCell( HWND hwnd, GET_CELL_INFO* pCellInfo, LPCWSTR szString );
 
 如果成功，返回值為零或正數值，如果失敗，返回負數值。
 
+在快速檢視模式中，除非已啟用編輯，否則返回值為 E\_NOTIMPL。
+
 ## 範例
 
 以下範例會將目前的日期寫入第二行的第一個儲存格。必要時，EmEditor 會加上引號。

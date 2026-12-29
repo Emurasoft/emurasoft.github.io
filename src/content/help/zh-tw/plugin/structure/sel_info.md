@@ -29,7 +29,7 @@ typedef struct _SEL_INFO {
 
 `ptCaret`
 
-指定所選內容的游標位置。
+指定所選內容的游標位置。設定選取範圍時，它必須是從 `ptStart` 到 `ptEnd` 的位置。
 
 位置是邏輯座標 (POS\_LOGICAL\_W)，從 0 開始。
 

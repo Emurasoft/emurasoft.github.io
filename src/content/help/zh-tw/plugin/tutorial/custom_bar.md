@@ -132,6 +132,10 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 		}
 	}
 	if( nEvent & EVENT_CLOSE_FRAME ){
+		if( m_nBarID != 0 ){   // 正在卸載外掛程式
+			Editor_CustomBarClose( m_hWnd, m_nBarID );
+			WriteProfileInt( L"Open", TRUE );   // 重新載入外掛程式時，再次開啟該列
+		}
 		UnregisterClass( L"MyPluginBar", EEGetInstanceHandle() );   // 如果其他視窗仍有自訂列，則會失敗，但不會造成問題
 	}
 	if( m_nBarID != 0 && ( nEvent & ( EVENT_CHANGE | EVENT_DOC_SEL_CHANGED | EVENT_FILE_OPENED ) ) ){

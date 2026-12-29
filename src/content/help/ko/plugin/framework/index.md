@@ -28,6 +28,8 @@
 | `BOOL DisableAutoComplete( HWND hwndView )` | [EP\_DISABLE\_AUTO\_COMPLETE](../plugin_message/ep_disable_auto_complete) |
 | `LRESULT UserMessage( HWND hwndView, WPARAM wParam, LPARAM lParam )` | [EP\_USER\_MSG](../plugin_message/ep_user_msg) |
 
+클래스에 `LRESULT SyncNow( HWND hwnd, UINT nFlags )` 함수도 둘 수 있습니다. EmEditor는 [EP\_SYNC\_NOW](../plugin_message/ep_sync_now)로 이 함수를 호출합니다. 클래스에 이 함수가 없으면 프레임워크가 0을 반환합니다.
+
 클래스에는 [CETLFrame 멤버 변수](../member_variables/index)의 상수도 있어야 합니다.
 
 ## CETLFrame의 멤버

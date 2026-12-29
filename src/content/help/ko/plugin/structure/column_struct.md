@@ -32,7 +32,7 @@ typedef struct _COLUMN_STRUCT {
 
 `yLines`
 
-설정하거나 가져올 최대 줄 수를 지정합니다. 0이면 제한이 없습니다.
+설정하거나 가져올 줄 수를 지정합니다. 0이면 `yLineTop`부터 모든 줄이 사용됩니다. `yLineTop` + `yLines`는 문서의 줄 수보다 클 수 없습니다.
 
 `pBuf`
 

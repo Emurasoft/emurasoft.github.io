@@ -100,4 +100,4 @@ typedef struct _BACK_REF {
 
 ## 버전
 
-버전 15.7 이상에서 지원됩니다.
+버전 15.7 이상에서 지원됩니다. 단, `pszStartAt`, `nBackRefResult`, `nBackRefBuf`, `BackRef` 필드는 버전 15.9에서 추가되었습니다.

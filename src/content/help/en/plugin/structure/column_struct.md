@@ -34,7 +34,7 @@ Specifies the zero-based logical line number of the first line to set or retriev
 
 `yLines`
 
-Specifies the maximum number of lines to set or retrieve. If this is zero, there is no limit.
+Specifies the number of lines to set or retrieve. If this is zero, all lines from `yLineTop` are used. `yLineTop` + `yLines` must not be larger than the number of lines in the document.
 
 `pBuf`
 

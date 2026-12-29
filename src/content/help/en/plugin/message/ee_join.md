@@ -31,6 +31,8 @@ is the number of the lines in the new document. The return value is a negative v
 | E\_SELECT\_COLUMN\_NOT\_FOUND | Cannot find a specified column in the Select string. |
 | E\_DIFFERENT\_CSV\_MODE | Different CSV modes. |
 | E\_NOT\_MDI | Tabs must be enabled. |
+| E\_FILTER\_NOT\_SUPPORTED | A filter is active in one of the documents. |
+| E\_INVALIDARG | The combination of flags is not valid. |
 | E\_WRITE\_TEMP\_FILE | Temporary file write error. |
 | E\_ABORT | Aborted by a user. |
 | E\_FAIL | Unspecified error. |

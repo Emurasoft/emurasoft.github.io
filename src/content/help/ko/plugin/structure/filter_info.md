@@ -30,14 +30,14 @@ typedef struct _FILTER_INFO {
 | FLAG\_FIND\_ESCAPE | 이스케이프 시퀀스를 사용합니다. |
 | FLAG\_FIND\_KEEP\_PREVIOUS | EE\_FILTER 메시지가 새 필터를 적용하기 전에 기존 필터를 지우지 않도록 지정합니다. 이 플래그는 여러 수준의 필터를 만들 때 사용합니다. |
 | FLAG\_FIND\_LOGICAL\_OR | 필터 수준이 여러 개인 경우 이전 수준과의 논리합(논리 OR)을 지정합니다. |
-| FLAG\_FIND\_NEGATIVE | 필터 도구 모음을 표시하고 지정한 문자열과 일치하는 줄을 제외합니다. |
+| FLAG\_FIND\_NEGATIVE | 지정한 문자열과 일치하는 줄을 제외합니다. |
 | FLAG\_FIND\_ONLY\_WORD | 단어 단위로만 검색합니다. |
 | FLAG\_FIND\_REG\_EXP | 정규식을 사용합니다. |
 | FLAG\_FIND\_REMOVE\_LAST | 마지막으로 추가된 필터 수준을 제거합니다. |
 
 `iColumn`
 
-검색할 텍스트의 열 인덱스를 지정합니다. 줄 전체를 검색하려면 -1을, 텍스트의 시작과 끝을 문자 단위로 `xBegin`과 `xEnd`에 지정하려면 -2를 지정합니다.
+검색할 텍스트의 0부터 시작하는 열 인덱스를 지정합니다. 줄 전체를 검색하려면 -1을, 텍스트의 시작과 끝을 문자 단위로 `xBegin`과 `xEnd`에 지정하려면 -2를 지정합니다.
 
 `pszFilter`
 

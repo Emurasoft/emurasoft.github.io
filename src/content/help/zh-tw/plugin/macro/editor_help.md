@@ -15,7 +15,7 @@ void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
 
 `szPageURL`
 
-指定要顯示的說明頁面的 URL。
+指定說明頁面的路徑，相對於說明的最上層，例如 `plugin/index.html`。不能使用完整的 URL。如果此參數為 NULL，則顯示說明的第一頁。
 
 ## 返回值
 
@@ -23,12 +23,12 @@ void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
 
 ## 範例
 
-以下範例會以 EmEditor 開啟說明時所用的設定開啟網頁。
+以下範例會在 EmEditor 的說明中開啟外掛程式參考。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_Help( hwndView, L"https://www.emeditor.com/" );
+	Editor_Help( hwndView, L"plugin/index.html" );
 }
 ```
 

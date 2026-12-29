@@ -32,6 +32,7 @@ typedef struct _COLUMN_INFO {
 | SORT\_NUM | 数字を並べ替えます。 |
 | SORT\_RANDOM | ランダムに並べ替えます。 |
 | SORT\_REVERSE | 逆順に並べ替えます。 |
+| SORT\_SIMILARITY | 現在の行との類似度で並べ替えます。Version 25.1 以上で利用できます。 |
 | SORT\_TEXT | テキストを ABC 順で並べ替えます。 |
 | SORT\_WORDS | テキストを単語数で並べ替えます。 |
 

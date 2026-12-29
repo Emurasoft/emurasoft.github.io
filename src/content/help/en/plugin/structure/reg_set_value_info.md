@@ -55,7 +55,7 @@ Specifies one of the following values to specify the type of data pointed to by 
 
 `lpData`
 
-The data to be stored. For the REG\_SZ type, the string must be null-terminated.
+The data to be stored. For the REG\_SZ type, the string must be null-terminated. If this parameter is NULL, the value specified by pszValue is removed. In this case, specify REG\_SZ for dwType and 0 for cbData, even if the value has another type.
 
 `cbData`
 

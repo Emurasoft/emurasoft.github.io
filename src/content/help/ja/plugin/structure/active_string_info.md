@@ -23,7 +23,7 @@ typedef struct _ACTIVE_STRING_INFO {
 
 `cchBuf`
 
-バッファーのサイズを文字単位で指定します。
+バッファーのサイズを文字単位で指定します。バッファーが小さすぎる場合は、空の文字列になります。
 
 `nFlags`
 

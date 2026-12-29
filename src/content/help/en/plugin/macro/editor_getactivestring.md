@@ -1,6 +1,6 @@
 # Editor\_GetActiveString
 
-Retrieves the active string. You can use this inline function or explicitly send the
+Retrieves the active string (such as a URL or a mail address) at the mouse pointer. If there is no active string, or in Fast View mode, the string is empty. You can use this inline function or explicitly send the
 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) message.
 
 ```cpp
@@ -23,7 +23,7 @@ Returns the size of the buffer in characters needed to retrieve the active strin
 
 ## Examples
 
-The following example displays the string at the cursor, such as a word or a link.
+The following example displays the link at the mouse pointer. Run it with a keyboard shortcut while the mouse pointer is on a link.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

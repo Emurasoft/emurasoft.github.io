@@ -13,7 +13,7 @@ These times are from a test with 524,288 lines. Each way counts the lines that b
 | `Editor_GetLineW` for each line | 0.2 seconds |
 
 - **A search** needs no memory for the text, so it is the best way for large files.
-- **A copy of the whole text** needs two bytes for each character. For a file of 10 GB in English, that is about 20 GB of memory.
+- **A copy of the whole text** needs two bytes for each character. For a file of 1 GB in English, that is about 2 GB of memory. `Editor_GetTextW` cannot return a text with more than about 2,147,483,647 characters.
 - **Line by line** needs only little memory, and your code can do everything with the text.
 
 ## Let EmEditor Count

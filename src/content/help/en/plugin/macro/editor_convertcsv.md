@@ -14,7 +14,7 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `iDestMode`
 
-Specifies the index of the CSV format you want to convert the current document to. 0 means fixed-width columns format (non-CSV). 1 means the first defined format in the CSV tab of the Customize dialog box (Comma-separated by default).
+Specifies the index of the CSV format you want to convert the current document to. 0 means fixed-width columns format (non-CSV). 1 means the first defined format in the **CSV Formats** page of the **Customize** dialog box (Comma-separated by default).
 
 `nFlags`
 
@@ -38,6 +38,8 @@ Specifies the array of integers representing the widths between separators if th
 ## Return Values
 
 The return value is an HRESULT: S\_OK (0) if the message succeeds, or an error value if it fails.
+
+In Fast View mode, the return value is E\_NOTIMPL.
 
 ## Examples
 

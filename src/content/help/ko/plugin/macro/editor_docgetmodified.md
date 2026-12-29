@@ -7,7 +7,7 @@ BOOL Editor_DocGetModified( HWND hwnd, int iDoc );
 BOOL Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 ```
 
-`hDoc`을 사용하는 오버로드는 plugin.h를 포함하기 전에 `EE_STRICT`를 정의한 경우에만 사용할 수 있습니다.
+`hDoc`을 사용하는 오버로드는 C++에서만 사용할 수 있습니다.
 
 ## 매개 변수
 
@@ -35,9 +35,9 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	int nModified = 0;
-	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_REAL_DOC_INDEX );
 	for( int i = 0; i < nDocs; i++ ){
-		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC_REAL, i );
 		if( Editor_DocGetModified( hwndView, hDoc ) )  nModified++;
 	}
 	WCHAR sz[80];

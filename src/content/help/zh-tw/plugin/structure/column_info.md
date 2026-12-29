@@ -32,6 +32,7 @@ typedef struct _COLUMN_INFO {
 | SORT\_OCCURRENCE | 按出現次數排序。 |
 | SORT\_RANDOM | 隨機排序。 |
 | SORT\_REVERSE | 反向排序。 |
+| SORT\_SIMILARITY | 依與目前的行的相似度排序。支援 25.1 或之後的版本。 |
 | SORT\_TEXT | 按字母順序排序文字。 |
 | SORT\_WORDS | 按字數排序文字。 |
 

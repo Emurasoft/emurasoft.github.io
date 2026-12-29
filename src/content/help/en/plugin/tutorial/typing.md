@@ -21,7 +21,7 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 	POINT_PTR ptStart = { pt.x - 3, pt.y };
 	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &ptStart, FALSE );
 	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, TRUE );   // TRUE selects the text
-	Editor_InsertStringW( hwndView, L"\u00a9" );
+	Editor_InsertW( hwndView, L"\u00a9" );
 }
 ```
 

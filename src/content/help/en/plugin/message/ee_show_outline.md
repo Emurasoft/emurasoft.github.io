@@ -24,6 +24,8 @@ Specifies one of the following values.
 
 The return value is not used.
 
+Nothing happens if the document is opened in disk-based mode (EI\_IS\_LARGE\_DOC returns TRUE) or in Fast View mode.
+
 ## Version
 
 Supported on EmEditor Professional Version 6.00 or later.

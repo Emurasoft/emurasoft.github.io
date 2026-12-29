@@ -21,7 +21,7 @@ Specifies a parameter to retrieve or set. Please see the
 
 `iDoc`
 
-Specifies the zero-based index of the target document. If -1 is specified, the currently active document will be targeted.
+Specifies the zero-based index of the tab of the target document. If the tab has two documents in a split window, the active one is targeted. If -1 is specified, the currently active document will be targeted.
 
 `lParam`
 
@@ -33,7 +33,7 @@ Depends on the parameter specified.
 
 ## Examples
 
-The following example displays the titles of all open documents.
+The following example displays the titles of the documents of all tabs.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

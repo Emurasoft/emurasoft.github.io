@@ -43,7 +43,7 @@ typedef struct _JOIN_INFO {
 | JOIN\_FLAG\_MATCH\_SPLIT\_BOTH | 兩個分割的字串都符合。 |
 | JOIN\_FLAG\_MATCH\_SPLIT\_ONE | Key1 符合分割的 Key2。 |
 | JOIN\_FLAG\_FUZZY | 使用模糊比對。 此旗標不能與 JOIN\_FLAG\_END\_WITH、JOIN\_FLAG\_MATCH\_SPLIT\_BOTH 或 JOIN\_FLAG\_MATCH\_SPLIT\_ONE 結合使用。此旗標會使過程變慢。 |
-| JOIN\_FLAG\_SWAP | Key1 和 Key2 互換，如果還指定了 JOIN\_FLAG\_CONTAIN，JOIN\_FLAG\_START\_WITH，或 JOIN\_FLAG\_END\_WITH。 |
+| JOIN\_FLAG\_SWAP | Key1 和 Key2 互換，如果還指定了 JOIN\_FLAG\_CONTAIN，JOIN\_FLAG\_START\_WITH，JOIN\_FLAG\_END\_WITH，或 JOIN\_FLAG\_MATCH\_SPLIT\_ONE。 |
 
 `pszDocument1`
 
@@ -67,7 +67,7 @@ typedef struct _JOIN_INFO {
 
 `iDocument3`
 
-這個欄位將充滿輸出文件的索引，當函式返回時。
+當函式返回時，這個欄位會被填入輸出文件的索引，從零開始。
 
 `nLimit`
 

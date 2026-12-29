@@ -24,7 +24,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_SCROLL\_DONT\_CARE | 游標位置成為捲動變得最小的地方。 |
 | POS\_SCROLL\_CENTER | 游標位置向視窗中心靠近。 |
 | POS\_SCROLL\_TOP | 游標位置成為視窗的頂部。 |
-| POS\_SCROLL\_ALWAYS | 與 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用。即使新的游標位置已經可見，也會捲動。 |
+| POS\_SCROLL\_ALWAYS | 與 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用。即使新的游標位置已經可見，也會捲動。在 26.5.3 和更早的版本中，除了快速檢視模式之外，將 POS\_SCROLL\_CENTER 與此旗標一起使用時，游標位置會被移到視窗的頂部。 |
 
 `bExtend`
 
@@ -36,8 +36,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 返回值
 
-如果成功，返回 `S_OK`。如果指定的位置無效，返回 `E_INVALIDARG`。
+如果成功，返回 `S_OK`。如果指定的儲存格位置無效，返回 `E_INVALIDARG`。如果指定的行不存在，游標不會移動，但會返回 `S_OK`。
 
 ## 支援版本
 
-支援 EmEditor 4.03 或之後的版本。 然而，POS\_SCROLL\_DONT\_CARE，POS\_SCROLL\_CENTER，以及 POS\_SCROLL\_TOP 旗標支援 EmEditor 6.00 或之後的版本。
+支援 EmEditor 4.03 或之後的版本。 然而，POS\_SCROLL\_DONT\_CARE，POS\_SCROLL\_CENTER，以及 POS\_SCROLL\_TOP 旗標支援 EmEditor 6.00 或之後的版本。POS\_SCROLL\_ALWAYS 支援 EmEditor 7.00.4 或之後的版本。

@@ -1,6 +1,6 @@
 # Editor\_SaveTemp
 
-Saves the temporary text. You can use this inline function or explicitly send the [EE\_EDIT\_TEMP](../message/ee_edit_temp)
+Saves the temporary text if it is modified. You can use this inline function or explicitly send the [EE\_EDIT\_TEMP](../message/ee_edit_temp)
 message.
 
 ```cpp
@@ -23,7 +23,7 @@ The return value is the ID of the temporary text (`nEditID`) if it is found. Oth
 
 ## Examples
 
-The following example opens a text in a new tab, and saves it when the plug-in is run again. EmEditor then sends `EVENT_TEMP_SAVING` with the text.
+The following example opens a text in a new tab, and saves it when the plug-in is run again. If the text was modified, EmEditor then sends `EVENT_TEMP_SAVING` with the text.
 
 ```cpp
 static UINT s_nTempID = 0;

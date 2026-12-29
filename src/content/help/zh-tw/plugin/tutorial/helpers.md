@@ -48,10 +48,10 @@ inline UINT_PTR GetLineCount( HWND hwnd )
 	return Editor_GetLines( hwnd, POS_LOGICAL_W );
 }
 
-// 插入文字，或取代選取的文字
+// 插入文字，或取代選取的文字；不會覆寫後面的文字
 inline void InsertText( HWND hwnd, const std::wstring& str )
 {
-	Editor_InsertStringW( hwnd, str.c_str(), true );
+	Editor_InsertW( hwnd, str.c_str(), true );
 }
 
 inline void SelectAll( HWND hwnd )
@@ -121,11 +121,9 @@ public:
 
 ## 範例
 
-以下範例會將選取的文字的字元順序反轉。如果沒有選取任何文字，則會反轉整個文件。
+以下範例會將選取的文字轉換為大寫。如果沒有選取任何文字，則會轉換整個文件。
 
 ```cpp
-#include <algorithm>
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	std::wstring str = GetSelText( hwndView );
@@ -133,7 +131,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		str = GetText( hwndView );
 		SelectAll( hwndView );
 	}
-	std::reverse( str.begin(), str.end() );
+	if( !str.empty() )  CharUpperBuffW( str.data(), (DWORD)str.length() );
 	InsertText( hwndView, str );
 
 	const POINT_PTR pt = GetCursor( hwndView );

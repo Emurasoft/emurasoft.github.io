@@ -25,7 +25,7 @@ typedef struct _GET_COLOR_INFO {
 
 `nIndex`
 
-\[in\] 色を取得するインデックスを指定します。bFind が FALSE の場合、インデックスは MAX\_SMART\_COLOR より小さい値である必要があります。
+\[in\] 色を取得するインデックスを指定します。bFind が FALSE の場合、インデックスは MAX\_SMART\_COLOR より小さい値である必要があります。bFind が TRUE の場合、インデックスの 0 は検索の色、1 以上は強調表示された検索文字列の色を表します。
 
 `clrText`
 

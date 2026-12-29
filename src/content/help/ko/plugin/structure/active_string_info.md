@@ -23,7 +23,7 @@ typedef struct _ACTIVE_STRING_INFO {
 
 `cchBuf`
 
-버퍼의 크기를 문자 단위로 지정합니다.
+버퍼의 크기를 문자 단위로 지정합니다. 버퍼가 너무 작으면 빈 문자열을 받습니다.
 
 `nFlags`
 

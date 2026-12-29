@@ -31,7 +31,7 @@ lParam = (LPARAM) (LPCWSTR) szString;
 
 ## 返回值
 
-返回值為 S\_OK。如果指定了 INSERT\_STRING\_BSTR，而字串包含空字元且文件不是以二進位編碼開啟，則不插入任何內容，返回值為 E\_NULL\_FOUND。
+即使文件是唯讀的而沒有插入任何內容，返回值也是 S\_OK。在快速檢視模式中，如果未啟用編輯，返回值為 E\_NOTIMPL，如果無法插入字串，則為其他錯誤值。如果指定了 INSERT\_STRING\_BSTR，而字串包含空字元且文件不是以二進位編碼開啟，則不插入任何內容，返回值為 E\_NULL\_FOUND。
 
 ## 支援版本
 

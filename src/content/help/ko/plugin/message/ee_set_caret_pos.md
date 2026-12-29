@@ -24,7 +24,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_SCROLL\_DONT\_CARE | 커서 위치가 스크롤이 최소가 되는 위치가 됩니다. |
 | POS\_SCROLL\_CENTER | 커서 위치가 창의 가운데 근처가 됩니다. |
 | POS\_SCROLL\_TOP | 커서 위치가 창의 맨 위가 됩니다. |
-| POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER 또는 POS\_SCROLL\_TOP과 함께 사용합니다. 새 커서 위치가 이미 보이는 경우에도 스크롤합니다. |
+| POS\_SCROLL\_ALWAYS | POS\_SCROLL\_CENTER 또는 POS\_SCROLL\_TOP과 함께 사용합니다. 새 커서 위치가 이미 보이는 경우에도 스크롤합니다. 버전 26.5.3 이하에서는 POS\_SCROLL\_CENTER를 이 플래그와 함께 지정하면, 빠른 보기 모드를 제외하고 커서 위치가 창의 맨 위로 이동합니다. |
 
 `bExtend`
 
@@ -36,8 +36,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 반환 값
 
-성공하면 `S_OK`를 반환합니다. 지정한 위치가 올바르지 않으면 `E_INVALIDARG`를 반환합니다.
+성공하면 `S_OK`를 반환합니다. 지정한 셀 위치가 올바르지 않으면 `E_INVALIDARG`를 반환합니다. 지정한 줄이 존재하지 않으면 커서는 이동하지 않지만 `S_OK`를 반환합니다.
 
 ## 버전
 
-버전 4.03 이상에서 지원됩니다. 단, POS\_SCROLL\_DONT\_CARE, POS\_SCROLL\_CENTER, POS\_SCROLL\_TOP 플래그는 버전 6.00 이상에서 지원됩니다.
+버전 4.03 이상에서 지원됩니다. 단, POS\_SCROLL\_DONT\_CARE, POS\_SCROLL\_CENTER, POS\_SCROLL\_TOP 플래그는 버전 6.00 이상에서 지원됩니다. POS\_SCROLL\_ALWAYS는 버전 7.00.4 이상에서 지원됩니다.

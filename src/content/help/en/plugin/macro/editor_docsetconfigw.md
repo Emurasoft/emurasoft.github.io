@@ -26,7 +26,7 @@ If the specified configuration exists and is selected, the return value is TRUE.
 
 ## Examples
 
-The following example changes the configurations of all open documents to Text.
+The following example changes the configurations of the documents of all tabs to Text.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

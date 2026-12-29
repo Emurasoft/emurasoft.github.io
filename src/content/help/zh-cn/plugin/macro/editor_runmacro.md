@@ -64,10 +64,11 @@ HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR psz
 
 | 值 | 含义 |
 | --- | --- |
-| S\_OK | 成功。 |
-| S\_FALSE | 存在一个宏错误，如语法错误。 |
-| S\_EDIT\_TEMP | 存在一个宏错误，但无法打开源代码来编辑因为源代码不是一个文本文件。调用方应当用被按照 pptErrorPos 参数提供的信息设置的光标位置来打开源文件。 |
-| E\_FAIL | 存在一个严重错误。 |
+| S\_OK | 宏已运行。如果宏中发生错误，EmEditor 会在对话框中显示该错误，返回值也是 S\_OK。 |
+| S\_EDIT\_TEMP | 发生了宏错误，并且用户在对话框中单击了 **编辑**，但源代码不在文本文件中。调用方应当打开源文件，并按照 pptErrorPos 参数提供的信息设置光标位置。 |
+| E\_FAIL 或其他负值 | 无法运行宏。 |
+
+如果未指定 MACRO\_SYNC\_ONLY，函数可能会在宏结束之前返回。此时，不会返回错误位置和输出字符串。
 
 ## 示例
 
@@ -78,8 +79,11 @@ void CMyFrame::OnCommand( HWND hwndView )
 {
 	LPCWSTR pszMacro =
 		L"document.selection.SelectAll();\r\n"
-		L"const lines = document.selection.Text.split( \"\\r\\n\" );\r\n"
-		L"document.selection.Text = lines.sort().join( \"\\r\\n\" );\r\n";
+		L"const lines = document.selection.Text.split( /\\r\\n|\\r|\\n/ );\r\n"
+		L"const last = lines[lines.length - 1] === \"\" ? lines.pop() : null;\r\n"   // 文本以换行符结尾
+		L"lines.sort();\r\n"
+		L"if( last !== null )  lines.push( last );\r\n"
+		L"document.selection.Text = lines.join( \"\\r\\n\" );\r\n";
 	Editor_RunMacro( hwndView, RUN_TEXT | MACRO_SYNC_ONLY, MACRO_LANG_V8, NULL, pszMacro, NULL, NULL, NULL, NULL );
 }
 ```

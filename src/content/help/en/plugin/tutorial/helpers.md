@@ -48,10 +48,10 @@ inline UINT_PTR GetLineCount( HWND hwnd )
 	return Editor_GetLines( hwnd, POS_LOGICAL_W );
 }
 
-// inserts text, or replaces the selected text
+// inserts text, or replaces the selected text; never overwrites the text behind it
 inline void InsertText( HWND hwnd, const std::wstring& str )
 {
-	Editor_InsertStringW( hwnd, str.c_str(), true );
+	Editor_InsertW( hwnd, str.c_str(), true );
 }
 
 inline void SelectAll( HWND hwnd )
@@ -121,11 +121,9 @@ public:
 
 ## Examples
 
-This example reverses the characters of the selected text, or of the whole document if nothing is selected.
+This example changes the selected text, or the whole document if nothing is selected, to uppercase.
 
 ```cpp
-#include <algorithm>
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	std::wstring str = GetSelText( hwndView );
@@ -133,7 +131,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		str = GetText( hwndView );
 		SelectAll( hwndView );
 	}
-	std::reverse( str.begin(), str.end() );
+	if( !str.empty() )  CharUpperBuffW( str.data(), (DWORD)str.length() );
 	InsertText( hwndView, str );
 
 	const POINT_PTR pt = GetCursor( hwndView );

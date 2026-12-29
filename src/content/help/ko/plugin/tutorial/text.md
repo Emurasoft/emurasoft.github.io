@@ -16,13 +16,13 @@ void CMyFrame::OnCommand( HWND hwndView )
 	std::wstring str = L"\"";
 	str += buf.data();
 	str += L"\"";
-	Editor_InsertStringW( hwndView, str.c_str(), true );
+	Editor_InsertW( hwndView, str.c_str(), true );
 }
 ```
 
 많은 함수가 이런 방식으로 작동합니다. 먼저 크기를 0으로 지정하여 함수를 호출하면 버퍼에 필요한 크기가 반환됩니다. 그런 다음 버퍼를 지정하여 다시 호출합니다. 이렇게 하면 텍스트의 길이에 관계없이 안전합니다.
 
-[`Editor_InsertStringW`](../macro/editor_insertstringw)는 선택한 텍스트를 바꿉니다. 선택한 텍스트가 없으면 편집기의 현재 모드에 따라 삽입하거나 덮어씁니다. [`Editor_InsertW`](../macro/editor_insertw)는 항상 삽입합니다.
+[`Editor_InsertW`](../macro/editor_insertw)는 선택한 텍스트를 바꾸거나, 선택한 텍스트가 없으면 텍스트를 삽입합니다. [`Editor_InsertStringW`](../macro/editor_insertstringw)도 같은 작업을 하지만, 덮어쓰기 모드에서는 커서 또는 선택 영역 뒤의 문자도 덮어씁니다.
 
 ## 전체 텍스트를 변경하려면
 
@@ -41,7 +41,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		else strOut += *p;
 	}
 	Editor_ExecCommand( hwndView, EEID_EDIT_SELECT_ALL );
-	Editor_InsertStringW( hwndView, strOut.c_str(), true );
+	Editor_InsertW( hwndView, strOut.c_str(), true );
 }
 ```
 

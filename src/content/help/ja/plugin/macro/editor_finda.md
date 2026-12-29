@@ -1,6 +1,6 @@
 # Editor\_FindA
 
-ANSI文字列を検索します。このインライン関数を使うか、または [EE\_FINDA](../message/ee_finda)
+ANSI文字列を検索します。このインライン関数は使用されなくなります。新しいプラグインは、[Editor\_FindReplace インライン関数](editor_findreplace) を使用してください。このインライン関数を使うか、または [EE\_FINDA](../message/ee_finda)
 メッセージを直接送ることができます。
 
 ```cpp

@@ -34,6 +34,7 @@ Pointer to a variable that is filled with the actual Clipboard format. This poin
 | SEL\_TYPE\_CHAR | The Clipboard format is normal text. |
 | SEL\_TYPE\_LINE | The Clipboard format is lines of text. |
 | SEL\_TYPE\_BOX | The Clipboard format is vertical selection of text. |
+| SEL\_TYPE\_CELL | The Clipboard format is cells of a CSV document. |
 
 ## Return Values
 

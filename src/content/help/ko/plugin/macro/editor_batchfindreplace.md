@@ -30,10 +30,13 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | FLAG\_FIND\_BOL | 정규식 ‘^’가 선택 영역의 시작과 일치할 수 있습니다. |
 | FLAG\_FIND\_BOOKMARK | 문자열이 일치하는 줄에 책갈피를 설정합니다. |
 | FLAG\_FIND\_COUNT | 일치하는 문자열의 개수를 셉니다. |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 추출 결과에서 자주 사용하는 문자열의 표를 만듭니다. FLAG\_FIND\_EXTRACT 및 FLAG\_FIND\_OUTPUT\_DISPLAY와 함께 지정해야 합니다. 창 탭을 사용하도록 설정해야 합니다. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 추출 결과에서 자주 사용하는 문자열의 표를 만듭니다. FLAG\_FIND\_EXTRACT와 함께 지정해야 하며, FLAG\_FIND\_LINE\_ONLY 또는 FLAG\_FIND\_MATCHED\_ONLY 중 하나도 지정해야 합니다. 창 탭을 사용하도록 설정해야 합니다. |
 | FLAG\_FIND\_EMBEDDED\_NL | CSV 문서에 포함된 개행 문자와 일치하고 다른 개행 문자와는 일치하지 않습니다. |
 | FLAG\_FIND\_EOL | 정규식 ‘$’가 선택 영역의 끝과 일치할 수 있습니다. |
 | FLAG\_FIND\_EXTRACT | 일치하는 줄을 새 문서로 추출합니다. |
+| FLAG\_FIND\_FILENAMES\_ONLY | 파일 이름만 추출합니다. FLAG\_FIND\_EXTRACT와 함께 지정해야 합니다. FLAG\_FIND\_LINE\_ONLY 또는 FLAG\_FIND\_MATCHED\_ONLY와 함께 사용할 수 없습니다. |
+| FLAG\_FIND\_LINE\_ONLY | 검색한 문자열이 포함된 줄 전체만 추출합니다. 이 값은 FLAG\_FIND\_OUTPUT\_DISPLAY와 같습니다. FLAG\_FIND\_EXTRACT와 함께 지정해야 합니다. |
+| FLAG\_FIND\_MATCHED\_ONLY | 일치하는 문자열만 추출합니다. FLAG\_FIND\_EXTRACT와 함께 지정해야 합니다. |
 | FLAG\_FIND\_FUZZY | 유사 일치를 사용합니다. |
 | FLAG\_FIND\_LOOKAROUND | 선택 영역만 대상으로 하는 정규식 검색에서 주변(lookaround)을 확인합니다. |
 | FLAG\_FIND\_MULTI | **대량 찾기/모두 바꾸기**를 수행합니다. 이 값을 지정하지 않으면 **일괄 찾기/모두 바꾸기**를 수행합니다. |
@@ -44,7 +47,6 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | FLAG\_FIND\_REGEX\_BOOST | 정규식 엔진으로 Boost.Regex를 사용합니다. |
 | FLAG\_FIND\_REGEX\_ONIGMO | 정규식 엔진으로 Onigmo를 사용하며, Ruby 구문을 사용합니다. |
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 정규식 엔진으로 Onigmo를 사용하며, Perl 구문을 사용합니다. |
-| FLAG\_FIND\_SAVE\_HISTORY | 반복 검색을 위해 검색한 문자열을 저장합니다. |
 | FLAG\_FIND\_SEPARATE\_CRLF | CR과 LF를 별도로 취급합니다. |
 | FLAG\_FIND\_SEL\_ONLY | 선택 영역에서만 검색합니다. |
 | FLAG\_REPLACE\_ALL | 일치하는 항목을 모두 바꿉니다. |
@@ -52,7 +54,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `pnTotalCount`
 
-\[out\] nBatchFlags에 FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT 또는 FLAG\_FIND\_FILTER가 포함된 경우 일치하는 항목의 개수를 받을 변수에 대한 포인터를 지정합니다.
+\[out\] nBatchFlags에 FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT 또는 FLAG\_REPLACE\_ALL이 포함된 경우 일치하는 항목의 개수를 받을 변수에 대한 포인터를 지정합니다.
 
 ## 반환 값
 

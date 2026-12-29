@@ -86,6 +86,9 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 			m_hwndTool = NULL;
 		}
 	}
+	if( ( nEvent & EVENT_CLOSE_FRAME ) && m_nToolbarID != 0 ){
+		Editor_ToolbarClose( m_hWnd, m_nToolbarID );   // 正在卸載外掛程式；這會傳送 EVENT_TOOLBAR_CLOSED
+	}
 }
 ```
 

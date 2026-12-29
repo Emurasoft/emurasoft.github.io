@@ -36,7 +36,7 @@ be targeted. If USE\_HDOC is specified at the higher word of flags, the `hDoc` f
 
 `yLine`
 
-Specifies a line number of the text to retrieve.
+Specifies the zero-based line number of the text to retrieve.
 
 `byteCrLf`
 

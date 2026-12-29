@@ -1,6 +1,6 @@
 # EE\_GET\_ACTIVE\_STRING
 
-マウス ポインターがポイントしているアクティブな文字列を取得します。このメッセージを直接送るか、または [Editor\_GetActiveStringインライン関数](../macro/editor_getactivestring) を使うことができます。
+マウス ポインターの位置にあるアクティブな文字列 (URL やメール アドレスなど) を取得します。アクティブな文字列がない場合、または高速ビュー モードの場合は、空の文字列になります。このメッセージを直接送るか、または [Editor\_GetActiveStringインライン関数](../macro/editor_getactivestring) を使うことができます。
 
 ```cpp
 EE_GET_ACTIVE_STRING

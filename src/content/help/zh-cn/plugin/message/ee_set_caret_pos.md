@@ -24,7 +24,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 | POS\_SCROLL\_DONT\_CARE | 光标位置成为滚动变得最小的地方。 |
 | POS\_SCROLL\_CENTER | 光标位置向窗口中心靠近。 |
 | POS\_SCROLL\_TOP | 光标位置成为窗口的顶部。 |
-| POS\_SCROLL\_ALWAYS | 与 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用。即使新的光标位置已经可见，也会滚动。 |
+| POS\_SCROLL\_ALWAYS | 与 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用。即使新的光标位置已经可见，也会滚动。在 26.5.3 及更早的版本中，POS\_SCROLL\_CENTER 与此标志一起使用时，会将光标位置移动到窗口顶部（快速查看模式除外）。 |
 
 `bExtend`
 
@@ -36,8 +36,8 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 返回值
 
-如果成功，返回 `S_OK`。如果指定的位置无效，返回 `E_INVALIDARG`。
+如果成功，返回 `S_OK`。如果指定的单元格位置无效，返回 `E_INVALIDARG`。如果指定的行不存在，光标不会移动，但会返回 `S_OK`。
 
 ## 支持版本
 
-支持 EmEditor 4.03 或之后的版本。 然而，POS\_SCROLL\_DONT\_CARE，POS\_SCROLL\_CENTER，以及 POS\_SCROLL\_TOP 标志支持 EmEditor 6.00 或之后的版本。
+支持 EmEditor 4.03 或之后的版本。 然而，POS\_SCROLL\_DONT\_CARE，POS\_SCROLL\_CENTER，以及 POS\_SCROLL\_TOP 标志支持 EmEditor 6.00 或之后的版本。POS\_SCROLL\_ALWAYS 支持 EmEditor 7.00.4 或之后的版本。

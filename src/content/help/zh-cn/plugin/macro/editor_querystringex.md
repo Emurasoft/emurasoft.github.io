@@ -14,12 +14,11 @@ HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, 
 
 `nCmdID`
 
-指定一个表示要执行的命令 ID 的整数。只能使用下列命令。详细信息请访问
+指定要检索其字符串的命令 ID。可以使用下列命令。其他命令列表，例如外部工具、最近关闭的文件、固定的文件和文件夹、收藏夹、标记以及剪贴板历史记录，也会返回它们的字符串。详细信息请访问
 **[命令参考](../../cmd/index)**。
 
-|     |     |     |
-| --- | --- | --- |
 | nID | 命令名称 | 返回值 |
+| --- | --- | --- |
 | 4609 到 4609 + 63 | [**最近文档列表**](../../cmd/file/file_mru_file1) | 文件路径和名称 |
 | 4864 到 4864 + 63 | [**要插入的最近文件列表**](../../cmd/insert/file_mru_insert1) | 文件路径和名称 |
 | 4992 到 4992 + 63 | [**最近文件夹列表**](../../cmd/file/file_mru_folder1) | 文件路径和名称 |
@@ -35,7 +34,7 @@ HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, 
 
 `cchBuf`
 
-指定以字符为单位的缓冲区大小。
+指定以字符为单位的缓冲区大小。缓冲区必须至少为 MAX\_PATH 个字符。
 
 `nFlags`
 

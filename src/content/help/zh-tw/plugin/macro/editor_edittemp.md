@@ -44,38 +44,45 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 | 值 | 含義 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | 開啟一個臨時文字檔案。 |
-| TEMP\_INFO\_NO\_ID | 開啟一個臨時文字檔案，不設定 ID。使用此旗標開啟的文件可以在使用者選擇 **「檔案」** 功能表中的 **「另存新檔」** 時儲存到檔案中。 |
+| TEMP\_INFO\_NO\_ID | 開啟一個臨時文字檔案，不設定 ID。使用此旗標開啟的文件可以在使用者選擇 **「檔案」** 功能表中的 **「另存新檔」** 時儲存到檔案中。標題和圖示會被忽略。 |
 
 ## 返回值
 
-返回值是新文件的 ID。
+返回值是新文件的 ID，如果失敗或指定了 TEMP\_INFO\_NO\_ID，則為 0。
 
 ## 範例
 
 以下範例會在新的索引標籤中開啟外掛程式的文字。使用者儲存文件時，EmEditor 不會寫入檔案，而是使用 `EVENT_TEMP_SAVING` 將文字傳送給外掛程式。
 
 ```cpp
-static UINT s_nTempID = 0;
 static std::wstring s_strNote = L"Type a note here, and save it.";
 
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	// 如果文件仍然開啟，則顯示該文件。
-	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
-	s_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+	if( m_nTempID != 0 && Editor_ActivateTemp( hwndView, m_nTempID ) != 0 )  return;
+	m_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
 }
 
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 {
 	if( nEvent & EVENT_TEMP_SAVING ){
 		TEMP_INFO* pInfo = (TEMP_INFO*)lParam;
-		if( pInfo->nID == s_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
+		if( pInfo->nID == m_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
 			s_strNote = pInfo->pszTempText;
 			Editor_SetStatusW( hwndView, L"The note was saved." );
 		}
 	}
 }
 ```
+
+請將這一行加入類別：
+
+```cpp
+UINT m_nTempID = 0;
+```
+
+ID 只屬於一個視窗，因此它是類別的成員，而不是靜態變數。
 
 此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
 

@@ -1,6 +1,6 @@
 # Editor\_GetActiveString
 
-활성 문자열을 가져옵니다. 이 인라인 함수를 사용하거나 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 메시지를 명시적으로 보낼 수 있습니다.
+마우스 포인터 위치의 활성 문자열(URL이나 메일 주소 등)을 가져옵니다. 활성 문자열이 없거나 빠른 보기 모드이면 문자열은 비어 있습니다. 이 인라인 함수를 사용하거나 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
@@ -22,7 +22,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 예시
 
-다음 예시는 단어나 링크와 같은 커서 위치의 문자열을 표시합니다.
+다음 예시는 마우스 포인터 위치의 링크를 표시합니다. 마우스 포인터가 링크 위에 있을 때 바로 가기 키로 실행하십시오.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

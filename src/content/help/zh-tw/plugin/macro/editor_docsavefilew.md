@@ -19,7 +19,7 @@ BOOL Editor_DocSaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName 
 
 `bReplace`
 
-指定 TRUE 如果文字用一個指定的名稱儲存，並且 EmEditor 保留該檔案名。另外，顯示在 EmEditor 視窗上的標題也會被改變。指定 FALSE 如果儲存了該文字的副本，並且 EmEditor 所保留的檔案名稱將不會被改變。
+如果要以指定的名稱儲存文字，請指定 TRUE。EmEditor 所保留的檔案名稱以及顯示在 EmEditor 視窗上的標題會被改變。如果要儲存文字的副本，請指定 FALSE。EmEditor 所保留的檔案名稱不會被改變。
 
 `szFileName`
 
@@ -31,7 +31,7 @@ BOOL Editor_DocSaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName 
 
 ## 範例
 
-以下範例會將所有開啟的文件的複本以 `copy1.txt`、`copy2.txt` 等名稱儲存到 `Temp` 資料夾。
+以下範例會將所有索引標籤的文件的複本以 `copy1.txt`、`copy2.txt` 等名稱儲存到 `Temp` 資料夾。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

@@ -36,8 +36,8 @@ typedef struct _GREP_INFOA {
 | CODEPAGE\_932 | 日文 Shift JIS |
 | CODEPAGE\_JIS | 日文 JIS |
 | CODEPAGE\_EUC | 日文 EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | 从日文 Shift JIS 和 JIS 转换。 |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 从日文 Shift JIS、JIS、EUC 转换。 |
+| CODEPAGE\_AUTO\_SJIS\_JIS | 检测日文 Shift JIS 和 JIS。 |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 检测日文 Shift JIS、JIS 和 EUC。 |
 | Others | 你能通过系统使用的所有代码页。 |
 | CODEPAGE\_DETECT\_UNICODE | 检测 Unicode。能与另一个值进行组合。 |
 | CODEPAGE\_DETECT\_UTF8 | 检测 UTF-8。能与另一个值进行组合。 |
@@ -58,6 +58,7 @@ typedef struct _GREP_INFOA {
 | FLAG\_FIND\_MATCHED\_ONLY | 搜索结果仅显示匹配的字符串。不能与 FLAG\_FIND\_FILENAMES\_ONLY 或 FLAG\_FIND\_LINE\_ONLY 联用。 |
 | FLAG\_FIND\_ONLY\_WORD | 匹配整个单词。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路径的子文件夹中搜索。 |
+| FLAG\_FIND\_SAVE\_HISTORY | 在历史记录中保存搜索过的字符串。 |
 | FLAG\_FIND\_REG\_EXP | 使用正则表达式。不能与 FLAG\_FIND\_ESCAPE 联用。 |
 | FLAG\_FIND\_OPEN\_DIRECT | 直接打开包含指定字符串的文档。不能与 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 联用。 |
 | FLAG\_FIND\_OPEN\_FILTER | 直接打开包含指定字符串的文档，并且把指定字符串设为筛选器。不能与 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 联用。 |
@@ -75,7 +76,7 @@ typedef struct _GREP_INFOA {
 
 `pszPath`
 
-指定搜索路径。它可以包括通配符，例如 \\* 和 ?。
+指定搜索路径。它可以包括通配符，例如 \* 和 ?。
 
 `pszBackupPath`
 

@@ -23,11 +23,14 @@ HRESULT Editor_FindReplace( HWND hwnd, UINT64 nFlags, LPCWSTR pszFind, LPCWSTR p
 | FLAG\_FIND\_BOOKMARK | 在有符合的字串的行上設定書籤。 |
 | FLAG\_FIND\_CASE | 區分大小寫。 |
 | FLAG\_FIND\_COUNT | 計算符合字串的出現次數。 |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 根據抽出結果建立一個常用字串表。必須與 FLAG\_FIND\_EXTRACT 和 FLAG\_FIND\_OUTPUT\_DISPLAY 合用。必須啟用視窗索引標籤。 |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 根據擷取結果建立一個常用字串表。必須與 FLAG\_FIND\_EXTRACT 合用，並且必須與 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 合用。必須啟用索引標籤。 |
 | FLAG\_FIND\_EMBEDDED\_NL | 符合 CSV 文件中的內嵌新行，不符合其他換行符。 |
 | FLAG\_FIND\_EOL | 規則運算式 ‘$’ 可符合選取部分的結尾。 |
 | FLAG\_FIND\_ESCAPE | 使用逸出序列。 |
 | FLAG\_FIND\_EXTRACT | 把符合的行提取到一個新的文件中。 |
+| FLAG\_FIND\_FILENAMES\_ONLY | 僅擷取檔案名稱。必須與 FLAG\_FIND\_EXTRACT 合用。不能與 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 合用。 |
+| FLAG\_FIND\_LINE\_ONLY | 僅擷取包含搜尋字串的整行。此值與 FLAG\_FIND\_OUTPUT\_DISPLAY 相同。必須與 FLAG\_FIND\_EXTRACT 合用。 |
+| FLAG\_FIND\_MATCHED\_ONLY | 僅擷取符合的字串。必須與 FLAG\_FIND\_EXTRACT 合用。 |
 | FLAG\_FIND\_FUZZY | 使用模糊比對。 |
 | FLAG\_FIND\_LOOKAROUND | 只在選區內進行規則運算式搜尋時用合樣判斷提示。 |
 | FLAG\_FIND\_NEXT | 從游標處往下搜尋字串。如果沒有設定該旗標，則往上搜尋字串。 |
@@ -58,11 +61,11 @@ HRESULT Editor_FindReplace( HWND hwnd, UINT64 nFlags, LPCWSTR pszFind, LPCWSTR p
 
 `pnCount`
 
-\[out\] 指定指標指向接收符合次數的值，當 nFlags 包括 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT 或 FLAG\_FIND\_FILTER。
+\[out\] 指定一個指向變數的指標，當 nFlags 包含 FLAG\_FIND\_COUNT、FLAG\_FIND\_BOOKMARK、FLAG\_FIND\_SELECT\_ALL、FLAG\_FIND\_EXTRACT 或 FLAG\_REPLACE\_ALL 時，該變數將接收出現的次數。
 
 `pnMatchedLines`
 
-\[out\] 指定指標指向接收符合行數的值當 nFlags 包括 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT 或 FLAG\_FIND\_FILTER。
+\[out\] 指定一個指向變數的指標，當 nFlags 包含 FLAG\_FIND\_COUNT、FLAG\_FIND\_BOOKMARK、FLAG\_FIND\_SELECT\_ALL、FLAG\_FIND\_EXTRACT 或 FLAG\_REPLACE\_ALL 時，該變數將接收符合的行數。
 
 ## 返回值
 

@@ -31,10 +31,13 @@ typedef struct _BATCH_INFO {
 | FLAG\_FIND\_BOL | 正则表达式 ‘^’ 可匹配选取部分的开头。 |
 | FLAG\_FIND\_BOOKMARK | 在有匹配的字符串的行上设置书签。 |
 | FLAG\_FIND\_COUNT | 计算匹配字符串的出现次数。 |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 根据提取结果创建一个常用字符串表。必须与 FLAG\_FIND\_EXTRACT 和 FLAG\_FIND\_OUTPUT\_DISPLAY 合用。必须启用窗口标签页。 |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 根据提取结果创建一个常用字符串表。必须与 FLAG\_FIND\_EXTRACT 合用，并且还必须与 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 合用。必须启用窗口标签页。 |
 | FLAG\_FIND\_EMBEDDED\_NL | 匹配 CSV 文档中的嵌入式换行符，不匹配其他换行符。 |
 | FLAG\_FIND\_EOL | 正则表达式 ‘$’ 可匹配选取部分的末尾。 |
 | FLAG\_FIND\_EXTRACT | 把匹配的行提取到一个新的文档中。 |
+| FLAG\_FIND\_FILENAMES\_ONLY | 仅提取文件名。必须与 FLAG\_FIND\_EXTRACT 合用。不能与 FLAG\_FIND\_LINE\_ONLY 或 FLAG\_FIND\_MATCHED\_ONLY 合用。 |
+| FLAG\_FIND\_LINE\_ONLY | 仅提取包含搜索字符串的整行。该值与 FLAG\_FIND\_OUTPUT\_DISPLAY 相同。必须与 FLAG\_FIND\_EXTRACT 合用。 |
+| FLAG\_FIND\_MATCHED\_ONLY | 仅提取匹配的字符串。必须与 FLAG\_FIND\_EXTRACT 合用。 |
 | FLAG\_FIND\_FUZZY | 使用模糊匹配。 |
 | FLAG\_FIND\_LOOKAROUND | 只在选区内进行正则表达式搜索时用前后断言。 |
 | FLAG\_FIND\_MULTI | 执行 **多项查找/替换全部**。如果未指定，则执行 **批处理查找/替换全部**。 |
@@ -45,7 +48,6 @@ typedef struct _BATCH_INFO {
 | FLAG\_FIND\_REGEX\_BOOST | 把 Boost.Regex 作为正则表达式引擎。 |
 | FLAG\_FIND\_REGEX\_ONIGMO | 把 Onigmo 作为正则表达式引擎，Ruby 语法。 |
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | 使用 Onigmo 作为正则表达式引擎，Perl 语法。 |
-| FLAG\_FIND\_SAVE\_HISTORY | 为重复搜索保存搜索过的字符串。 |
 | FLAG\_FIND\_SEPARATE\_CRLF | 区分 CR 和 LF 。 |
 | FLAG\_FIND\_SEL\_ONLY | 仅搜索选区。 |
 | FLAG\_REPLACE\_ALL | 替换所有匹配结果。 |
@@ -53,7 +55,7 @@ typedef struct _BATCH_INFO {
 
 `nTotalCount`
 
-\[out\] 返回匹配总次数当 nBatchFlags 包括 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL，FLAG\_FIND\_EXTRACT 或 FLAG\_FIND\_FILTER 或 FLAG\_REPLACE\_ALL。
+\[out\] 当 nBatchFlags 包含 FLAG\_FIND\_COUNT、FLAG\_FIND\_BOOKMARK、FLAG\_FIND\_SELECT\_ALL、FLAG\_FIND\_EXTRACT 或 FLAG\_REPLACE\_ALL 时，返回匹配的总次数。
 
 ## 版本
 

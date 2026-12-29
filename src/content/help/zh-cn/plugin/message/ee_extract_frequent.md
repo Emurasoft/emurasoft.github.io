@@ -18,6 +18,8 @@ lParam = 0;
 
 如果发生错误，则返回值为负。
 
+必须启用窗口标签页。否则，函数会失败。
+
 ## 版本
 
 支持 EmEditor Professional Version 21.9 或之后的版本。

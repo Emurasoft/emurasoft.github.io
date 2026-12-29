@@ -25,7 +25,7 @@ Specifies a combination of the following values.
 | POS\_SCROLL\_DONT\_CARE | The cursor position becomes where the scrolling becomes minimum. |
 | POS\_SCROLL\_CENTER | The cursor position becomes near the center of the window. |
 | POS\_SCROLL\_TOP | The cursor position becomes the top of the window. |
-| POS\_SCROLL\_ALWAYS | Used with POS\_SCROLL\_CENTER or POS\_SCROLL\_TOP. Scrolls even if the new cursor position is already visible. |
+| POS\_SCROLL\_ALWAYS | Used with POS\_SCROLL\_CENTER or POS\_SCROLL\_TOP. Scrolls even if the new cursor position is already visible. In Version 26.5.3 and earlier, POS\_SCROLL\_CENTER with this flag moves the cursor position to the top of the window, except in Fast View mode. |
 
 `bExtend`
 
@@ -40,8 +40,8 @@ Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the c
 
 ## Return Values
 
-Returns `S_OK` if successful. Returns `E_INVALIDARG` if the specified position is invalid.
+Returns `S_OK` if successful. Returns `E_INVALIDARG` if the specified cell position is invalid. If the specified line does not exist, the cursor does not move, but `S_OK` is returned.
 
 ## Version
 
-Supported on Version 4.03 or later. However, POS\_SCROLL\_DONT\_CARE, POS\_SCROLL\_CENTER, and POS\_SCROLL\_TOP flags are supported on Version 6.00 or later.
+Supported on Version 4.03 or later. However, POS\_SCROLL\_DONT\_CARE, POS\_SCROLL\_CENTER, and POS\_SCROLL\_TOP flags are supported on Version 6.00 or later. POS\_SCROLL\_ALWAYS is supported on Version 7.00.4 or later.

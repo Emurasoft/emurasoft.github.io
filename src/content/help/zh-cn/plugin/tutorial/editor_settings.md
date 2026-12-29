@@ -58,7 +58,7 @@ static std::wstring GetIndent( CMyFrame* pFrame, HWND hwndView )
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	const std::wstring str = L"if( ) {\n" + GetIndent( this, hwndView ) + L"\n}";
-	Editor_InsertStringW( hwndView, str.c_str(), true );
+	Editor_InsertW( hwndView, str.c_str(), true );
 }
 ```
 

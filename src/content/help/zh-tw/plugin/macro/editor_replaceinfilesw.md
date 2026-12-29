@@ -19,7 +19,7 @@ BOOL Editor_ReplaceInFilesW( HWND hwnd, GREP_INFOW* pGrepInfo );
 
 ## 返回值
 
-返回 FALSE 如果使用者中止，不然，返回 TRUE。
+如果成功，返回 TRUE。如果使用者中止或發生錯誤，返回 FALSE。
 
 ## 支援版本
 

@@ -33,9 +33,9 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 | 值 | 含义 |
 | --- | --- |
-| 0 | 自定义分栏被用户关闭。 |
+| 0 | 自定义分栏被用户或 EE\_CUSTOM\_BAR\_CLOSE 消息关闭。 |
 | CLOSED\_FRAME\_WINDOW | 框架窗口被关闭。 |
-| CLOSED\_ANOTHER\_CUSTOM\_BAR | 自定义分栏被关闭因为另一个自定义分栏被打开。 |
+| CLOSED\_ANOTHER\_CUSTOM\_BAR | 当前版本不使用此值，因为可以在同一位置打开多个自定义分栏。 |
 
 ## 版本
 

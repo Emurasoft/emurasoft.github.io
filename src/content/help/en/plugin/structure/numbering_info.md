@@ -33,7 +33,7 @@ You can specify a combination of the following values.
 | NUM\_FLAG\_HEXADECIMAL | Inserts numbers in hexadecimal notation. |
 | NUM\_FLAG\_OCTAL | Inserts numbers in octal notation. |
 | NUM\_FLAG\_BINARY | Inserts numbers in binary notation. |
-| NUM\_FLAG\_OTHER | Inserts characters instead of numbers. Starting with the number specified in <br>the `pszFirst` parameter, this option inserts sequential characters using the <br>increment of the Unicode value specified in the `pszInc` parameter. Only one <br>character can be inserted at each line. |
+| NUM\_FLAG\_OTHER | Inserts characters instead of numbers. Starting with the character specified in <br>the `pszFirst` parameter, this option inserts sequential characters using the <br>increment of the Unicode value specified in the `pszInc` parameter. Only one <br>character can be inserted at each line. |
 
 `pszFirst`
 

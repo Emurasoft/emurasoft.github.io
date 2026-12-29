@@ -33,9 +33,9 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 | 값 | 의미 |
 | --- | --- |
-| 0 | 사용자가 사용자 지정 바를 닫았습니다. |
+| 0 | 사용자가 사용자 지정 바를 닫았거나, EE\_CUSTOM\_BAR\_CLOSE 메시지로 닫혔습니다. |
 | CLOSED\_FRAME\_WINDOW | 프레임 창이 닫히고 있습니다. |
-| CLOSED\_ANOTHER\_CUSTOM\_BAR | 다른 사용자 지정 바가 열렸기 때문에 사용자 지정 바가 닫혔습니다. |
+| CLOSED\_ANOTHER\_CUSTOM\_BAR | 같은 위치에 여러 사용자 지정 바를 열 수 있으므로 현재 버전에서는 이 값을 사용하지 않습니다. |
 
 ## 버전
 

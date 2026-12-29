@@ -67,7 +67,7 @@ typedef struct _JOIN_INFO {
 
 `iDocument3`
 
-这个字段将充满输出文档的索引，当函数返回时。
+函数返回时，这个字段会包含输出文档的索引（从零开始）。
 
 `nLimit`
 

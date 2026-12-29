@@ -53,6 +53,8 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 }
 ```
 
+사용자가 **실행 취소**를 선택하면 `EVENT_CHANGE`가 다시 발생하고, 이 예시는 텍스트를 다시 바꿉니다. 따라서 사용자는 이러한 변경을 실행 취소할 수 없습니다. 이전 문자가 텍스트에 절대로 있어서는 안 되는 경우에만 이렇게 하십시오.
+
 ## EmEditor가 유휴 상태일 때 작업하기
 
 일부 이벤트는 키를 누를 때마다 발생합니다. 이때는 변경되었다는 사실만 기억해 두고, `EVENT_IDLE`이 발생할 때 작업을 하십시오.

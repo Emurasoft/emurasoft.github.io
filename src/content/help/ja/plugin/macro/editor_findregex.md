@@ -19,7 +19,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 戻り値
 
-指定した正規表現に一致する文字列が見つかると TRUE を返します。見つからないときは FALSE を返します。正規表現の構文に問題がある場合やその他の致命的なエラーの場合は、 -1 を返します。
+指定した正規表現に一致する文字列が見つかると TRUE を返します。見つからないときは FALSE を返します。正規表現の構文に問題がある場合やその他の致命的なエラーの場合は、負の値を返します。
 
 ## 例
 
@@ -43,7 +43,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		fri.ppszStart = &pszStart;
 		fri.ppszEnd = &pszEnd;
 		fri.ppszNext = &pszNext;
-		if( !Editor_FindRegex( hwndView, &fri ) )  break;
+		if( Editor_FindRegex( hwndView, &fri ) <= 0 )  break;   // 見つからないか、エラー
 		str.append( pszStart, pszEnd );
 		str += L"\n";
 	} while( pszNext != NULL && *pszNext );

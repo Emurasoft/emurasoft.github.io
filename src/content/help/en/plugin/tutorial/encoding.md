@@ -20,11 +20,12 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 ## Check Whether All Characters Can Be Saved
 
-Encodings such as Windows-1252 or Shift-JIS contain only a part of all characters. The function `CanSave` checks a string.
+Encodings such as Windows-1252 or Shift-JIS contain only a part of all characters. The function `CanSave` checks a string. It does not work for encodings with escape sequences, such as ISO-2022-JP (50220), because Windows cannot report missing characters for them.
 
 ```cpp
 static bool CanSave( UINT nCP, const std::wstring& str )
 {
+	if( str.empty() || nCP == 54936 )  return true;   // GB18030 contains all characters
 	if( nCP == CODEPAGE_UTF8 || nCP == CODEPAGE_UTF16LE || nCP == CODEPAGE_UTF16BE )  return true;   // all characters
 	BOOL bUsed = FALSE;
 	const int cb = WideCharToMultiByte( nCP, WC_NO_BEST_FIT_CHARS, str.c_str(), (int)str.length(), NULL, 0, NULL, &bUsed );

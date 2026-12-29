@@ -20,7 +20,7 @@ typedef struct _CUSTOM_BAR_INFO {
 
 `hwndCustomBar`
 
-\[出力\] 成功すると、カスタム バー ウィンドウへのハンドルが格納されます。
+\[出力\] EE\_CUSTOM\_BAR\_OPEN メッセージが成功すると、カスタム バー ウィンドウへのハンドルが格納されます。同じクライアント ウィンドウのカスタム バーが既に開いている場合は、格納されません。
 
 `hwndClient`
 
@@ -34,9 +34,8 @@ typedef struct _CUSTOM_BAR_INFO {
 
 \[入力\] カスタム バーの初期状態の位置を下記の中から選択して指定します。
 
-| 値 | 説明 |
-| --- | --- |
 | 値 | 意味 |
+| --- | --- |
 | CUSTOM\_BAR\_LEFT (0) | ウィンドウの左側 |
 | CUSTOM\_BAR\_TOP (1) | ウィンドウの上部 |
 | CUSTOM\_BAR\_RIGHT (2) | ウィンドウの右側 |

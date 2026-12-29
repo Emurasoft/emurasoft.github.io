@@ -19,7 +19,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `bReplace`
 
-名前をつけて保存する場合は TRUE を、コピーを保存する場合は FALSE を指定します。
+名前を付けて保存する場合は TRUE を指定します。EmEditor が保持するファイル名と、EmEditor のウィンドウに表示されるタイトルが変更されます。コピーを保存する場合は FALSE を指定します。EmEditor が保持するファイル名は変更されません。
 
 `szFileName`
 
@@ -31,7 +31,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 例
 
-次の例では、開いているすべての文書のコピーを、`copy1.txt`、`copy2.txt` のような名前で `Temp` フォルダーに保存します。
+次の例では、すべてのタブの文書のコピーを、`copy1.txt`、`copy2.txt` のような名前で `Temp` フォルダーに保存します。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

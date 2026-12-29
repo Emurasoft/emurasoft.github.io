@@ -15,7 +15,7 @@ BOOL Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE
 
 `nStartLine`
 
-指定多行的首行。
+指定開始設定大綱級別的邏輯行，從零開始。
 
 `nCount`
 
@@ -23,11 +23,11 @@ BOOL Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE
 
 `pLevelData`
 
-指定決定大綱級別的位元組陣列。
+指定一個決定大綱級別的位元組陣列。第一個級別為 0，最大級別為 31。
 
 ## 返回值
 
-返回值是 FALSE 如果沒有變更。否則，返回值是 TRUE。非常大的文件 (EI\_IS\_LARGE\_DOC 返回 TRUE) 不會被變更。
+如果沒有變更，返回值是 FALSE。否則，返回值是 TRUE。以磁碟式模式開啟 (EI\_IS\_LARGE\_DOC 返回 TRUE) 或處於快速檢視模式的文件不會被變更。
 
 ## 範例
 

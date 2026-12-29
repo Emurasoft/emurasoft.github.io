@@ -79,7 +79,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 ## Search Files
 
-[`Editor_FindInFiles`](../macro/editor_findinfiles) searches files that are not open. EmEditor shows the matches in a document, and the member `nTotalCount` returns how many there are.
+[`Editor_FindInFiles`](../macro/editor_findinfiles) searches files that are not open. EmEditor shows the matches in place of the active document, so the example creates a new document first. The member `nTotalCount` returns how many matches there are.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
@@ -90,7 +90,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 	gi.nFlags = FLAG_FIND_CASE | FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
 	gi.pszFind = L"TODO";
 	gi.pszPath = L"C:\\Projects\\*.txt";
-	if( !Editor_FindInFiles( hwndView, &gi ) )  return;   // the user stopped the search
+	Editor_ExecCommand( hwndView, EEID_FILE_NEW );   // the matches replace the active document
+	if( !Editor_FindInFiles( m_hWnd, &gi ) )  return;   // the user stopped the search
 
 	WCHAR sz[80];
 	swprintf_s( sz, L"%I64u matches", gi.nTotalCount );

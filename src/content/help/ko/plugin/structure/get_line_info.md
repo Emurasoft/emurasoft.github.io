@@ -32,7 +32,7 @@ typedef struct _GET_LINE_INFO {
 
 `yLine`
 
-가져올 텍스트의 줄 번호를 지정합니다.
+가져올 텍스트의 0부터 시작하는 줄 번호를 지정합니다.
 
 `byteCrLf`
 

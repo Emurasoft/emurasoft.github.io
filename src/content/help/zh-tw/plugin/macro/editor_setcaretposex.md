@@ -23,7 +23,7 @@ HRESULT Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos, BOOL b
 | POS\_LOGICAL\_W | 邏輯坐標 (把雙位元組字元計為一個) |
 | POS\_CELL\_LOGICAL | CSV 儲存格單位 (邏輯坐標) |
 | POS\_CELL\_VIEW | CSV 儲存格單位 (顯示坐標) |
-| POS\_SCROLL\_ALWAYS | 與 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用。即使新的游標位置已經可見，也會捲動。 |
+| POS\_SCROLL\_ALWAYS | 與 POS\_SCROLL\_CENTER 或 POS\_SCROLL\_TOP 一起使用。即使新的游標位置已經可見，也會捲動。在 26.5.3 和更早的版本中，除了快速檢視模式之外，將 POS\_SCROLL\_CENTER 與此旗標一起使用時，游標位置會被移到視窗的頂部。 |
 | POS\_SCROLL\_CENTER | 游標位置向視窗中心靠近。 |
 | POS\_SCROLL\_DONT\_CARE | 游標位置成為捲動變得最小的地方。 |
 | POS\_SCROLL\_TOP | 游標位置成為視窗的頂部。 |
@@ -38,7 +38,7 @@ HRESULT Editor_SetCaretPosEx( HWND hwnd, int nLogical, POINT_PTR* pptPos, BOOL b
 
 ## 返回值
 
-如果成功，返回 `S_OK`。如果指定的位置無效，返回 `E_INVALIDARG`。
+如果成功，返回 `S_OK`。如果指定的儲存格位置無效，返回 `E_INVALIDARG`。如果指定的行不存在，游標不會移動，但會返回 `S_OK`。
 
 ## 範例
 

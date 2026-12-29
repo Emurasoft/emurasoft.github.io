@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPSTR) szFileName;
 
 `bReplace`
 
-名前をつけて保存する場合は TRUE を、コピーを保存する場合は FALSE を指定します。
+名前を付けて保存する場合は TRUE を指定します。EmEditor が保持するファイル名と、EmEditor のウィンドウに表示されるタイトルが変更されます。コピーを保存する場合は FALSE を指定します。EmEditor が保持するファイル名は変更されません。
 
 `iDoc`
 

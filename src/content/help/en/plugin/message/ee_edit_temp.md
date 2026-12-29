@@ -17,7 +17,7 @@ Pointer to the [TEMP\_INFO](../structure/temp_info) structure.
 
 ## Return Values
 
-The return value is the ID of the new document. However, it is not used when closing a temporary text.
+The return value is the ID of the new document, or 0 if it fails or TEMP\_INFO\_NO\_ID is specified. However, it is not used when closing a temporary text.
 
 ## Version
 

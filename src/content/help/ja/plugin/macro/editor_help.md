@@ -15,7 +15,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `szPageURL`
 
-表示するヘルプのページのURLを指定します。
+表示するヘルプのページのパスを、`plugin/index.html` のように、ヘルプの最上位からの相対パスで指定します。完全な URL は使用できません。NULL を指定すると、ヘルプの最初のページを表示します。
 
 ## 戻り値
 
@@ -23,12 +23,12 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 例
 
-次の例では、EmEditor がヘルプの表示に使用する設定で、Web ページを開きます。
+次の例では、EmEditor のヘルプのプラグイン リファレンスを開きます。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_Help( hwndView, L"https://www.emeditor.com/" );
+	Editor_Help( hwndView, L"plugin/index.html" );
 }
 ```
 

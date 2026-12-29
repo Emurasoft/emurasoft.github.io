@@ -1,6 +1,6 @@
 # Editor\_SaveTemp
 
-儲存臨時文字。您能直接用該內嵌函式或明確地傳送 [EE\_EDIT\_TEMP](../message/ee_edit_temp)
+如果臨時文字已修改，則儲存它。您能直接用該內嵌函式或明確地傳送 [EE\_EDIT\_TEMP](../message/ee_edit_temp)
 訊息。
 
 ```cpp
@@ -23,7 +23,7 @@ UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
 
 ## 範例
 
-以下範例會在新的索引標籤中開啟文字，並在再次執行外掛程式時儲存該文字。EmEditor 接著會傳送包含該文字的 `EVENT_TEMP_SAVING`。
+以下範例會在新的索引標籤中開啟文字，並在再次執行外掛程式時儲存該文字。如果文字已修改，EmEditor 接著會傳送包含該文字的 `EVENT_TEMP_SAVING`。
 
 ```cpp
 static UINT s_nTempID = 0;

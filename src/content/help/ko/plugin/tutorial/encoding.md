@@ -20,11 +20,12 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 ## 모든 문자를 저장할 수 있는지 확인하려면
 
-Windows-1252나 Shift-JIS와 같은 인코딩에는 전체 문자 중 일부만 포함되어 있습니다. `CanSave` 함수는 문자열을 검사합니다.
+Windows-1252나 Shift-JIS와 같은 인코딩에는 전체 문자 중 일부만 포함되어 있습니다. `CanSave` 함수는 문자열을 검사합니다. ISO-2022-JP(50220)와 같이 이스케이프 시퀀스를 사용하는 인코딩에서는 Windows가 누락된 문자를 알려 주지 못하므로 이 함수가 작동하지 않습니다.
 
 ```cpp
 static bool CanSave( UINT nCP, const std::wstring& str )
 {
+	if( str.empty() || nCP == 54936 )  return true;   // GB18030은 모든 문자를 포함합니다
 	if( nCP == CODEPAGE_UTF8 || nCP == CODEPAGE_UTF16LE || nCP == CODEPAGE_UTF16BE )  return true;   // 모든 문자
 	BOOL bUsed = FALSE;
 	const int cb = WideCharToMultiByte( nCP, WC_NO_BEST_FIT_CHARS, str.c_str(), (int)str.length(), NULL, 0, NULL, &bUsed );

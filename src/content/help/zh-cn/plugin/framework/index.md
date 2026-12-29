@@ -28,6 +28,8 @@
 | `BOOL DisableAutoComplete( HWND hwndView )` | [EP\_DISABLE\_AUTO\_COMPLETE](../plugin_message/ep_disable_auto_complete) |
 | `LRESULT UserMessage( HWND hwndView, WPARAM wParam, LPARAM lParam )` | [EP\_USER\_MSG](../plugin_message/ep_user_msg) |
 
+你的类还可以包含函数 `LRESULT SyncNow( HWND hwnd, UINT nFlags )`。EmEditor 通过 [EP\_SYNC\_NOW](../plugin_message/ep_sync_now) 调用它。如果类中没有该函数，框架会返回 0。
+
 该类还必须具有[所需的成员变量](../member_variables/index)中的常数。
 
 ## CETLFrame 的成员

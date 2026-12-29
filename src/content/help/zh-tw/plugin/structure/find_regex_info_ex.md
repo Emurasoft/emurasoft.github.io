@@ -100,4 +100,4 @@ typedef struct _BACK_REF {
 
 ## 版本
 
-支援 Version 15.7 或之後的版本。
+支援 Version 15.7 或之後的版本。`pszStartAt`、`nBackRefResult`、`nBackRefBuf` 和 `BackRef` 欄位是在 15.9 中新增的。

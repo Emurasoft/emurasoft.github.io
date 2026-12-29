@@ -19,7 +19,7 @@ INT_PTR xBegin, INT_PTR xEnd, int nVisibleLinesAbove = -1, int nVisibleLinesBelo
 
 `iColumn`
 
-指定您想要搜尋的文字的欄索引，或指定 -1 如果您想要搜尋整行。如果您要用字元數把開始以及結束的文字指定為 `xBegin` 和 `xEnd`，可以指定 -2。
+指定您想要搜尋的文字的欄索引，從零開始。如果您想要搜尋整行，請指定 -1。如果您想要用字元數將文字的開始和結束位置指定為 `xBegin` 和 `xEnd`，請指定 -2。
 
 `nFlags`
 
@@ -39,7 +39,7 @@ INT_PTR xBegin, INT_PTR xEnd, int nVisibleLinesAbove = -1, int nVisibleLinesBelo
 | FLAG\_FIND\_LF\_ONLY | 符合換行符為僅 LF 的行。此旗標必須與 FLAG\_FIND\_MATCH\_NL 合用。 |
 | FLAG\_FIND\_LINK\_FILE | 指定 `szFilter` 是連結檔案的檔案路徑，該連結檔案包含多個由換行符分隔的搜尋字串。如果一行中包含 Tab，則搜尋字串是第一個不包含 Tab的字串。 `szFilter` 可能是 EmEditor 安裝路徑的相對路徑。它可能包含環境變數，例如 %USERPROFILE%。 |
 | FLAG\_FIND\_MATCH\_NL | 符合指定的換行符。此旗標應與 FLAG\_FIND\_CR\_LF，FLAG\_FIND\_CR\_ONLY，FLAG\_FIND\_LF\_ONLY，和/或 FLAG\_FIND\_NL\_OTHERS 合用。 |
-| FLAG\_FIND\_NEGATIVE | 顯示篩選工具列並排除與指定字串符合的行。 |
+| FLAG\_FIND\_NEGATIVE | 排除與指定字串符合的行。 |
 | FLAG\_FIND\_NL\_OTHERS | 符合沒有換行符的行。這些行包括檔案的最後一行以及非常長的，繼續到下一行而沒有換行符行。此旗標必須與 FLAG\_FIND\_MATCH\_NL 合用。 |
 | FLAG\_FIND\_NUMBER\_RANGE | 符合數字範圍。此旗標不能與 FLAG\_FIND\_ESCAPE 或 FLAG\_FIND\_REG\_EXP 合用。 |
 | FLAG\_FIND\_ONLY\_WORD | 整個單字需符合。 |

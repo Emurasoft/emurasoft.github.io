@@ -20,7 +20,7 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 ## 반환 값
 
-_pGetCellInfo->cch_가 0인지 여부에 관계없이 반환 값은 텍스트를 받을 수 있는 버퍼에 필요한 크기(문자 단위)입니다. _pGetCellInfo->iColumn_이 -1이면 반환 값은 열의 수이며, 문서가 CSV 모드가 아니면 0입니다.
+_pGetCellInfo->cch_가 0인지 여부에 관계없이 반환 값은 텍스트를 받을 수 있는 버퍼에 필요한 크기(문자 단위)입니다. _pGetCellInfo->iColumn_이 -1이면 반환 값은 열의 수이며, 문서가 CSV 모드가 아니면 0입니다. 줄이나 열이 존재하지 않으면 반환 값은 0입니다.
 
 ## 버전
 

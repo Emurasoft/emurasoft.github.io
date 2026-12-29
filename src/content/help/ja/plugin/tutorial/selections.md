@@ -16,7 +16,7 @@
 
 ## 各選択範囲を置き換える
 
-[`Editor_InsertStringW`](../macro/editor_insertstringw) は、すべての選択範囲を一度に変更します。
+[`Editor_InsertW`](../macro/editor_insertw) は、すべての選択範囲を一度に変更します。
 
 - 改行を含まない文字列を指定すると、それぞれの選択範囲がその文字列に置き換えられます。
 - 文字列の行数が選択範囲の数と同じ場合は、それぞれの選択範囲に 1 行ずつ挿入されます。箱型選択では、箱型の範囲の各行に 1 行ずつ挿入されます。
@@ -33,7 +33,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	pt = { 5, 2 };
 	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
 
-	Editor_InsertStringW( hwndView, L"X\nY\nZ", true );   // 箱型の範囲の各行に、文字列を 1 行ずつ挿入する
+	Editor_InsertW( hwndView, L"X\nY\nZ", true );   // 箱型の範囲の各行に、文字列を 1 行ずつ挿入する
 }
 ```
 
@@ -83,7 +83,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		std::vector<WCHAR> buf( nSize + 1 );
 		Editor_GetSelTextW( hwndView, nSize, buf.data() );
 		const std::wstring str = L"[" + std::to_wstring( i + 1 ) + L":" + buf.data() + L"]";
-		Editor_InsertStringW( hwndView, str.c_str(), true );
+		Editor_InsertW( hwndView, str.c_str(), true );
 	}
 	Editor_Info( hwndView, EI_COMBINE_HISTORY, FALSE );
 }
@@ -92,7 +92,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - ループは、最後の選択範囲から始めます。こうすると、変更を行っても、まだ処理していない選択範囲の位置は変わりません。
 - [`SEL_INFO`](../structure/sel_info) のフィールドは、論理座標 (`POS_LOGICAL_W`) です。
 - `EI_COMBINE_HISTORY` は、変更を 1 つにまとめます。「元に戻す」を 1 回実行すると、元の文字列に戻ります。
-- `GetSelections` は、箱型選択を無視します。箱型選択の場合は、`Editor_GetSelTextW` で文字列を取得し、各行を変更してから、`Editor_InsertStringW` で書き込んでください。
+- `GetSelections` は、箱型選択を無視します。箱型選択の場合は、`Editor_GetSelTextW` で文字列を取得し、各行を変更してから、`Editor_InsertW` で書き込んでください。
 
 ## 一致する文字列をすべて選択する
 

@@ -70,7 +70,7 @@ Specifies the string to select which columns to include in the output document. 
 
 `iDocument3`
 
-This field will be filled with the index of the output document when the function returns.
+This field will be filled with the zero-based index of the output document when the function returns.
 
 `nLimit`
 

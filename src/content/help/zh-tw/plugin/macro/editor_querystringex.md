@@ -14,12 +14,11 @@ HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, 
 
 `nCmdID`
 
-指定一個表示要執行的命令 ID 的整數。只能使用以下命令。詳細資訊請參閱
+指定要檢索的字串的命令 ID。可以使用下列命令。其他命令清單，例如外部工具、最近關閉的檔案、釘選的檔案和資料夾、我的最愛、標記和剪貼簿記錄，也會返回它們的字串。詳細資訊請參閱
 **[命令參考](../../cmd/index)**。
 
-|     |     |     |
-| --- | --- | --- |
 | nID | 命令名稱 | 返回值 |
+| --- | --- | --- |
 | 4609 到 4609 + 63 | [**最近文件清單**](../../cmd/file/file_mru_file1) | 檔案路徑和名稱 |
 | 4864 到 4864 + 63 | [**要插入的最近檔案清單**](../../cmd/insert/file_mru_insert1) | 檔案路徑和名稱 |
 | 4992 到 4992 + 63 | [**最近資料夾清單**](../../cmd/file/file_mru_folder1) | 檔案路徑和名稱 |
@@ -35,7 +34,7 @@ HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, 
 
 `cchBuf`
 
-指定以字元為單位的緩衝區大小。
+指定以字元為單位的緩衝區大小。緩衝區必須至少有 MAX\_PATH 個字元。
 
 `nFlags`
 

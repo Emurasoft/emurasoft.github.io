@@ -48,10 +48,10 @@ inline UINT_PTR GetLineCount( HWND hwnd )
 	return Editor_GetLines( hwnd, POS_LOGICAL_W );
 }
 
-// 텍스트를 삽입하거나 선택한 텍스트를 바꿈
+// 텍스트를 삽입하거나 선택한 텍스트를 바꿉니다. 뒤의 텍스트는 덮어쓰지 않습니다
 inline void InsertText( HWND hwnd, const std::wstring& str )
 {
-	Editor_InsertStringW( hwnd, str.c_str(), true );
+	Editor_InsertW( hwnd, str.c_str(), true );
 }
 
 inline void SelectAll( HWND hwnd )
@@ -121,11 +121,9 @@ public:
 
 ## 예시
 
-다음 예시는 선택한 텍스트의 문자 순서를 거꾸로 바꿉니다. 선택한 텍스트가 없으면 문서 전체의 순서를 바꿉니다.
+다음 예시는 선택한 텍스트를 대문자로 바꿉니다. 선택한 텍스트가 없으면 문서 전체를 대문자로 바꿉니다.
 
 ```cpp
-#include <algorithm>
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	std::wstring str = GetSelText( hwndView );
@@ -133,7 +131,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		str = GetText( hwndView );
 		SelectAll( hwndView );
 	}
-	std::reverse( str.begin(), str.end() );
+	if( !str.empty() )  CharUpperBuffW( str.data(), (DWORD)str.length() );
 	InsertText( hwndView, str );
 
 	const POINT_PTR pt = GetCursor( hwndView );

@@ -33,9 +33,9 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| 0 | 自訂列被使用者關閉。 |
+| 0 | 自訂列被使用者或 EE\_CUSTOM\_BAR\_CLOSE 訊息關閉。 |
 | CLOSED\_FRAME\_WINDOW | 框架視窗被關閉。 |
-| CLOSED\_ANOTHER\_CUSTOM\_BAR | 自訂列被關閉因為另一個自訂列被開啟。 |
+| CLOSED\_ANOTHER\_CUSTOM\_BAR | 目前的版本不使用此值，因為同一個位置可以開啟多個自訂列。 |
 
 ## 支援版本
 

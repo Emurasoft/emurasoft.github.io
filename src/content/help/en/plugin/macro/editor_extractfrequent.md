@@ -28,11 +28,11 @@ Specifies one of the following values.
 
 `nNumOfLines`
 
-Specifies the maximum number of strings to be extracted. The actual output may exceed this number in order to include all multiple strings detected for the same frequency.
+Specifies the maximum number of strings to be extracted. The actual output may exceed this number in order to include all multiple strings detected for the same frequency. If this is 0, the number last specified in the **Extract Frequent Strings** dialog box is used.
 
 `iCsvFormat`
 
-Specifies the CSV format to display as.
+Specifies the one-based index of the CSV format to display as. If this is 0, the format last selected in the **Extract Frequent Strings** dialog box is used.
 
 `nFlags`
 
@@ -51,6 +51,8 @@ Specifies strings to be ignored while counting frequent strings. Multiple string
 ## Return Values
 
 The return value is negative if an error occurs.
+
+Window Tabs must be enabled. Otherwise, the function fails.
 
 ## Examples
 

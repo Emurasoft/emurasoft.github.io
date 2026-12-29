@@ -16,13 +16,13 @@ void CMyFrame::OnCommand( HWND hwndView )
 	std::wstring str = L"\"";
 	str += buf.data();
 	str += L"\"";
-	Editor_InsertStringW( hwndView, str.c_str(), true );
+	Editor_InsertW( hwndView, str.c_str(), true );
 }
 ```
 
 Many functions work in this way: call the function with the size 0 first, and it returns the size that the buffer needs. Then call it again with the buffer. This is safe for a text of any length.
 
-[`Editor_InsertStringW`](../macro/editor_insertstringw) replaces the selected text. If nothing is selected, it inserts or overwrites, depending on the present mode of the editor. [`Editor_InsertW`](../macro/editor_insertw) always inserts.
+[`Editor_InsertW`](../macro/editor_insertw) replaces the selected text, or inserts the text if nothing is selected. [`Editor_InsertStringW`](../macro/editor_insertstringw) does the same, but in Overwrite mode it also overwrites the characters after the cursor or the selection.
 
 ## Change the Whole Text
 
@@ -41,7 +41,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		else strOut += *p;
 	}
 	Editor_ExecCommand( hwndView, EEID_EDIT_SELECT_ALL );
-	Editor_InsertStringW( hwndView, strOut.c_str(), true );
+	Editor_InsertW( hwndView, strOut.c_str(), true );
 }
 ```
 

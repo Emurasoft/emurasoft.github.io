@@ -7,7 +7,7 @@ BOOL Editor_DocGetModified( HWND hwnd, int iDoc );
 BOOL Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 ```
 
-仅当在包含 plugin.h 之前定义了 `EE_STRICT` 时，带有 `hDoc` 的重载才可用。
+带有 `hDoc` 的重载仅在 C++ 中可用。
 
 ## 参数
 
@@ -35,9 +35,9 @@ BOOL Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	int nModified = 0;
-	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_REAL_DOC_INDEX );
 	for( int i = 0; i < nDocs; i++ ){
-		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC_REAL, i );
 		if( Editor_DocGetModified( hwndView, hDoc ) )  nModified++;
 	}
 	WCHAR sz[80];

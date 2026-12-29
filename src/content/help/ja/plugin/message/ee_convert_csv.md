@@ -18,6 +18,8 @@ lParam = 0;
 
 成功すると S\_OK を返します。
 
+高速ビュー モードでは、E\_NOTIMPL を返します。
+
 ## バージョン
 
 EmEditor Professional Version 19.8 以上で利用できます。

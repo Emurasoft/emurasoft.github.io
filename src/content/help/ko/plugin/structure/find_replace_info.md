@@ -30,11 +30,14 @@ typedef struct _FIND_REPLACE_INFO {
 | FLAG\_FIND\_BOOKMARK | 문자열이 일치하는 줄에 책갈피를 설정합니다. |
 | FLAG\_FIND\_CASE | 대/소문자를 구분합니다. |
 | FLAG\_FIND\_COUNT | 일치하는 문자열의 개수를 셉니다. |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 추출 결과에서 자주 사용하는 문자열의 표를 만듭니다. FLAG\_FIND\_EXTRACT 및 FLAG\_FIND\_OUTPUT\_DISPLAY와 함께 지정해야 합니다. 창 탭을 사용하도록 설정해야 합니다. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 추출 결과에서 자주 사용하는 문자열의 표를 만듭니다. FLAG\_FIND\_EXTRACT와 함께 지정해야 하며, FLAG\_FIND\_LINE\_ONLY 또는 FLAG\_FIND\_MATCHED\_ONLY 중 하나도 지정해야 합니다. 창 탭을 사용하도록 설정해야 합니다. |
 | FLAG\_FIND\_EMBEDDED\_NL | CSV 문서에 포함된 개행 문자와 일치하고 다른 개행 문자와는 일치하지 않습니다. |
 | FLAG\_FIND\_EOL | 정규식 ‘$’가 선택 영역의 끝과 일치할 수 있습니다. |
 | FLAG\_FIND\_ESCAPE | 이스케이프 시퀀스를 사용합니다. |
 | FLAG\_FIND\_EXTRACT | 일치하는 줄을 새 문서로 추출합니다. |
+| FLAG\_FIND\_FILENAMES\_ONLY | 파일 이름만 추출합니다. FLAG\_FIND\_EXTRACT와 함께 지정해야 합니다. FLAG\_FIND\_LINE\_ONLY 또는 FLAG\_FIND\_MATCHED\_ONLY와 함께 사용할 수 없습니다. |
+| FLAG\_FIND\_LINE\_ONLY | 검색한 문자열이 포함된 줄 전체만 추출합니다. 이 값은 FLAG\_FIND\_OUTPUT\_DISPLAY와 같습니다. FLAG\_FIND\_EXTRACT와 함께 지정해야 합니다. |
+| FLAG\_FIND\_MATCHED\_ONLY | 일치하는 문자열만 추출합니다. FLAG\_FIND\_EXTRACT와 함께 지정해야 합니다. |
 | FLAG\_FIND\_FUZZY | 유사 일치를 사용합니다. |
 | FLAG\_FIND\_LOOKAROUND | 선택 영역만 대상으로 하는 정규식 검색에서 주변(lookaround)을 확인합니다. |
 | FLAG\_FIND\_NEXT | 커서 위치에서 아래쪽으로 문자열을 검색합니다. 이 플래그를 설정하지 않으면 위쪽으로 검색합니다. |
@@ -65,11 +68,11 @@ typedef struct _FIND_REPLACE_INFO {
 
 `nCount`
 
-\[out\] nFlags에 FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER 또는 FLAG\_REPLACE\_ALL이 포함되어 있으면 일치 횟수를 반환합니다.
+\[out\] nFlags에 FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT 또는 FLAG\_REPLACE\_ALL이 포함되어 있으면 일치 횟수를 반환합니다. 이 구조체가 일괄 작업의 항목인 경우 이 필드는 설정되지 않습니다. [BATCH\_INFO](batch_info) 또는 [BATCH\_GREP\_INFO](batch_grep_info) 구조체의 `nTotalCount`를 참조하십시오.
 
 `nMatchedLines`
 
-\[out\] nFlags에 FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER 또는 FLAG\_REPLACE\_ALL이 포함되어 있으면 일치하는 줄 수를 반환합니다.
+\[out\] nFlags에 FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT 또는 FLAG\_REPLACE\_ALL이 포함되어 있으면 일치하는 줄 수를 반환합니다. 이 구조체가 일괄 작업의 항목인 경우 이 필드는 설정되지 않습니다. [BATCH\_INFO](batch_info) 또는 [BATCH\_GREP\_INFO](batch_grep_info) 구조체의 `nTotalCount`를 참조하십시오.
 
 ## 버전
 

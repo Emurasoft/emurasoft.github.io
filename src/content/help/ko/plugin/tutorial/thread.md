@@ -11,19 +11,14 @@
 ## 예시
 
 ```cpp
-#include <thread>
-#include <atomic>
-
-static std::thread s_thread;
-static std::atomic<bool> s_bStop{ false };
 constexpr UINT WM_FINISHED = WM_APP + 1;
 
 // 이 창은 스레드의 메시지를 받습니다. 이 함수는 다시 EmEditor의 스레드에서 실행됩니다.
 static LRESULT CALLBACK NotifyProc( HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam )
 {
 	if( msg == WM_FINISHED ){
-		if( s_thread.joinable() )  s_thread.join();
 		CMyFrame* pFrame = (CMyFrame*)GetWindowLongPtr( hwnd, GWLP_USERDATA );
+		if( pFrame->m_thread.joinable() )  pFrame->m_thread.join();
 		WCHAR sz[80];
 		swprintf_s( sz, L"The result is %d.", (int)lParam );
 		MessageBoxW( pFrame->m_hWnd, sz, L"My Plug-in", MB_OK );
@@ -34,7 +29,7 @@ static LRESULT CALLBACK NotifyProc( HWND hwnd, UINT msg, WPARAM wParam, LPARAM l
 
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_thread.joinable() )  return;   // 아직 작업 중
+	if( m_thread.joinable() )  return;   // 아직 작업 중
 	if( m_hwndNotify == NULL ){
 		WNDCLASS wc = { 0 };
 		wc.lpfnWndProc = NotifyProc;
@@ -45,11 +40,11 @@ void CMyFrame::OnCommand( HWND hwndView )
 		if( m_hwndNotify == NULL )  return;
 		SetWindowLongPtr( m_hwndNotify, GWLP_USERDATA, (LONG_PTR)this );
 	}
-	s_bStop = false;
+	m_bStop = false;
 	const HWND hwndNotify = m_hwndNotify;
-	s_thread = std::thread( [hwndNotify]() {
+	m_thread = std::thread( [this, hwndNotify]() {
 		int nResult = 0;
-		for( int i = 0; i < 100 && !s_bStop; i++ ){   // 시간이 오래 걸리는 작업
+		for( int i = 0; i < 100 && !m_bStop; i++ ){   // 시간이 오래 걸리는 작업
 			Sleep( 1 );
 			nResult += i;
 		}
@@ -60,8 +55,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 {
 	if( ( nEvent & EVENT_CLOSE_FRAME ) && m_hwndNotify != NULL ){
-		s_bStop = true;   // DLL이 언로드되기 전에 스레드가 끝나야 함
-		if( s_thread.joinable() )  s_thread.join();
+		m_bStop = true;   // DLL이 언로드되기 전에 스레드가 끝나야 함
+		if( m_thread.joinable() )  m_thread.join();
 		DestroyWindow( m_hwndNotify );
 		m_hwndNotify = NULL;
 		UnregisterClass( L"MyPluginNotify", EEGetInstanceHandle() );
@@ -69,11 +64,15 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 }
 ```
 
-클래스에 다음 줄을 추가합니다.
+`MyPlugin.h`에서 `<thread>`와 `<atomic>`을 포함하고, 클래스에 다음 줄을 추가합니다.
 
 ```cpp
 HWND m_hwndNotify = NULL;
+std::thread m_thread;
+std::atomic<bool> m_bStop{ false };
 ```
+
+창마다 별도의 스레드가 있으므로, 한 창을 닫아도 다른 창의 작업은 멈추지 않습니다.
 
 스레드가 실행되는 동안 사용자가 텍스트를 변경하거나 다른 탭을 선택할 수 있습니다. 문서의 핸들(`EI_GET_ACTIVE_DOC`)을 저장해 두고, 결과를 쓰기 전에 그 문서가 여전히 활성 문서인지 확인하십시오.
 

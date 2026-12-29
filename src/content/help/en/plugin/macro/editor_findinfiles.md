@@ -10,7 +10,7 @@ current file. You can use this inline function or explicitly send the
 BOOL Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
 
-This inline function is available only if `EE_STRICT` is defined before plugin.h is included.
+This inline function is available only in C++.
 
 ## Parameters
 
@@ -24,11 +24,11 @@ Specifies a pointer to the [GREP\_INFO\_EX Structure](../structure/grep_info_ex)
 
 ## Return Value
 
-Returns FALSE if the user aborts, or TRUE if not.
+Returns TRUE if successful, or FALSE if the user aborts or an error occurs.
 
 ## Examples
 
-The following example searches the `*.txt` files of a folder for `TODO`, and displays the result in a new document.
+The following example searches the `*.txt` files of a folder for `TODO`, and displays the result in the current window, in place of the current document.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

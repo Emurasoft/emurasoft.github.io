@@ -57,7 +57,7 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 `anColumns`
 
-指定包含從 0 開始的欄的索引的整數陣列。
+指定以遞增順序包含從 0 開始的欄的索引的整數陣列。
 
 `nNumOfColumns`
 
@@ -78,6 +78,8 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 ## 返回值
 
 如果失敗，返回值為負。
+
+在快速檢視模式中，除非已啟用編輯，否則返回值為 E\_NOTIMPL。
 
 ## 範例
 

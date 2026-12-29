@@ -132,6 +132,10 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 		}
 	}
 	if( nEvent & EVENT_CLOSE_FRAME ){
+		if( m_nBarID != 0 ){   // 플러그 인이 언로드되는 중입니다
+			Editor_CustomBarClose( m_hWnd, m_nBarID );
+			WriteProfileInt( L"Open", TRUE );   // 플러그 인이 다시 로드되면 바를 다시 엽니다
+		}
 		UnregisterClass( L"MyPluginBar", EEGetInstanceHandle() );   // 다른 창에 바가 남아 있으면 실패하지만 문제없음
 	}
 	if( m_nBarID != 0 && ( nEvent & ( EVENT_CHANGE | EVENT_DOC_SEL_CHANGED | EVENT_FILE_OPENED ) ) ){

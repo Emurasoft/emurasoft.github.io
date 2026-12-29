@@ -25,7 +25,7 @@ typedef struct _GET_COLOR_INFO {
 
 `nIndex`
 
-\[in\] Specifies the index to retrieve colors. If bFind is FALSE, the index must be less than MAX\_SMART\_COLOR.
+\[in\] Specifies the index to retrieve colors. If bFind is FALSE, the index must be less than MAX\_SMART\_COLOR. If bFind is TRUE, the index is 0 for the color of Find, or 1 or larger for the colors of the highlighted search strings.
 
 `clrText`
 

@@ -39,8 +39,8 @@ Specifies a code page by which a file is opened.
 | CODEPAGE\_932 | Japanese Shift JIS |
 | CODEPAGE\_JIS | Japanese JIS |
 | CODEPAGE\_EUC | Japanese EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | Converts from Japanese Shift JIS and JIS. |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Converts from Japanese Shift JIS, JIS, and EUC. |
+| CODEPAGE\_AUTO\_SJIS\_JIS | Detects Japanese Shift JIS and JIS. |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Detects Japanese Shift JIS, JIS, and EUC. |
 | Others | Any code page available on the system. |
 | CODEPAGE\_DETECT\_UNICODE | Detects Unicode. Can be combined with another value. |
 | CODEPAGE\_DETECT\_UTF8 | Detects UTF-8. Can be combined with another value. |
@@ -54,7 +54,7 @@ Specifies a combination of the following values.
 | Value | Meaning |
 | --- | --- |
 | FLAG\_FIND\_CASE | Matches cases. |
-| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the results. Must combine with FLAG\_FIND\_OUTPUT\_DISPLAY. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the results. Must be combined with either FLAG\_FIND\_LINE\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. |
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. Cannot be combined with FLAG\_FIND\_REG\_EXP. |
 | FLAG\_FIND\_FUZZY | Uses fuzzy matching. |
 | FLAG\_FIND\_IGNORE\_BINARY | Ignores binary files. |
@@ -130,4 +130,4 @@ This field will be filled with the result value where the negative value indicat
 
 ## Version
 
-Supported on EmEditor Professional Version 15.7 or later.
+Supported on EmEditor Professional Version 15.7 or later. However, the `nLimit` field was added in Version 18.1, the `nTotalCount` field in Version 20.0, and the `hr` field in Version 20.6.

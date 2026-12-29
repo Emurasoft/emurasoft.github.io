@@ -55,7 +55,7 @@ typedef struct _REG_SET_VALUE_INFO {
 
 `lpData`
 
-被储存的数据。对于 REG\_SZ 类型，字符串必须是以 null 结尾。
+被储存的数据。对于 REG\_SZ 类型，字符串必须是以 null 结尾。如果该参数是 NULL，由 pszValue 指定的值会被移除。此时，即使该值是其他类型，也请将 dwType 指定为 REG\_SZ，将 cbData 指定为 0。
 
 `cbData`
 

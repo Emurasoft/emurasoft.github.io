@@ -53,7 +53,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	gli.cch = Editor_GetLineW( hwndView, &gli, NULL );
 	std::vector<WCHAR> buf( gli.cch + 1 );
 	Editor_GetLineW( hwndView, &gli, buf.data() );
-	if( buf[pt.x] == L'\0' )  return;   // 줄의 끝
+	if( (UINT_PTR)pt.x + 1 >= gli.cch )  return;   // 줄의 끝 또는 그 뒤(가상 공간)
 
 	WCHAR sz[80];
 	swprintf_s( sz, L"The width is %d.", Editor_IsCharHalfOrFull( hwndView, buf[pt.x] ) );

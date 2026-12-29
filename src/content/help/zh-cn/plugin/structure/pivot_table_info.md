@@ -30,11 +30,11 @@ typedef struct _PIVOT_TABLE_INFO {
 
 `iColumn`
 
-指定 CSV 文档的列的索引，用于扩展到新数据透视表中的列。第一列为 0。
+指定 CSV 文档的列的索引，用于扩展到新数据透视表中的列。第一列为 0。如果为 -1，数据透视表只有一列值。
 
 `iValue`
 
-指定 CSV 文档的列的索引，用于扩展到新数据透视表中的值。第一列为 0。
+指定 CSV 文档的列的索引，用于扩展到新数据透视表中的值。第一列为 0。如果为 -1，则使用 `iColumn` 指定的列。`iColumn` 和 `iValue` 不能同时为 -1。
 
 `nFlags`
 
@@ -72,7 +72,7 @@ typedef struct _PIVOT_TABLE_INFO {
 | SORT\_IPV6 | 对 IPv6 地址进行排序。 |
 | SORT\_LENGTH | 按字符数对字符串进行排序。 |
 | SORT\_LENGTH\_VIEW | 使用按文本长度从短到长排序或按文本长度从长到短排序命令时，全角字符被视为 2 个字符。 |
-| SORT\_NUM | 对数字进行排序。 |
+| SORT\_NUM | 对数字进行排序。在 26.5.3 及更早的版本中，此值会返回 E\_INVALIDARG。请改用 SORT\_TEXT 和 SORT\_DIGITSASNUMBERS 的组合。 |
 | SORT\_GROUP\_IDENTICAL | 按出现次数排序时将相同的字符串群组。 必须用 SORT\_OCCURRENCE 指定。 |
 | SORT\_OCCURRENCE | 按出现次数排序。 |
 | SORT\_STABLE | 使用稳定排序。稳定排序会维护相同记录的相对顺序，但会比较慢。 |

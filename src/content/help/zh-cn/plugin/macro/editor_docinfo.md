@@ -19,7 +19,7 @@ LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
 
 `iDoc`
 
-指定从零开始的目标文档的索引。如果指定值为 -1，则当前活动文档将被设为目标文档。
+指定目标文档的标签页的索引（从零开始）。如果该标签页的拆分窗口中有两个文档，则以活动文档为目标。如果指定值为 -1，则当前活动文档将被设为目标文档。
 
 `lParam`
 
@@ -31,7 +31,7 @@ LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
 
 ## 示例
 
-下面的示例显示所有打开的文档的标题。
+下面的示例显示所有标签页的文档的标题。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

@@ -68,7 +68,7 @@ Specifies the maximum number of splits per cell. If 0 is specified, the number o
 
 `piDocument3`
 
-This field will be filled with the index of the output document when the function returns. If this is NULL, this field will be ignored.
+This field will be filled with the zero-based index of the output document when the function returns. If this is NULL, this field will be ignored.
 
 ## Return Values
 
@@ -86,6 +86,8 @@ is the number of the lines in the new document. The return value is a negative v
 | E\_SELECT\_COLUMN\_NOT\_FOUND | Cannot find a specified column in the Select string. |
 | E\_DIFFERENT\_CSV\_MODE | Different CSV modes. |
 | E\_NOT\_MDI | Tabs must be enabled. |
+| E\_FILTER\_NOT\_SUPPORTED | A filter is active in one of the documents. |
+| E\_INVALIDARG | The combination of flags is not valid. |
 | E\_WRITE\_TEMP\_FILE | Temporary file write error. |
 | E\_ABORT | Aborted by a user. |
 | E\_FAIL | Unspecified error. |

@@ -26,7 +26,7 @@ void Editor_InsertStringW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType
 
 ## 示例
 
-下面的示例在所选文本的两侧加上双引号。
+下面的示例在所选文本的两侧加上双引号。在改写模式下，选区后面的字符也会被改写。要始终插入文本，请使用 [Editor\_InsertW](editor_insertw)。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

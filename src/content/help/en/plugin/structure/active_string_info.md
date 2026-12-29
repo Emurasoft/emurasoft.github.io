@@ -23,7 +23,7 @@ Specifies the buffer to receive the active string.
 
 `cchBuf`
 
-Specifies the size of the buffer in characters.
+Specifies the size of the buffer in characters. If the buffer is too small, it receives an empty string.
 
 `nFlags`
 

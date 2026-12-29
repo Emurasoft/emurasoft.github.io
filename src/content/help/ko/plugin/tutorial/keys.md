@@ -33,7 +33,7 @@ BOOL CMyFrame::PreTranslateMessage( HWND hwndView, MSG* pMsg )
 		POINT_PTR ptStart = { pt.x - (LONG_PTR)cch, pt.y };
 		Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &ptStart, FALSE );
 		Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, TRUE );
-		Editor_InsertStringW( hwndView, i.pszLong );
+		Editor_InsertW( hwndView, i.pszLong );
 		return TRUE;   // EmEditor가 탭을 삽입하지 않음
 	}
 	return FALSE;

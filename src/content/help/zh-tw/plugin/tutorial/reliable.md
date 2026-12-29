@@ -53,6 +53,8 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 }
 ```
 
+如果使用者選擇 **復原**，`EVENT_CHANGE` 會再次傳送，而此範例會再次取代文字。使用者無法復原這樣的變更。請只在文字絕對不能包含舊字元時才這樣做。
+
 ## 在 EmEditor 閒置時執行工作
 
 每次按下按鍵時，都會傳送某些事件。請只記住內容已變更，等到 `EVENT_IDLE` 傳送時再執行工作。

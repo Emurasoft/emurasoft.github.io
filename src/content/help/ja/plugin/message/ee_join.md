@@ -30,6 +30,8 @@ lParam = 0;
 | E\_SELECT\_COLUMN\_NOT\_FOUND | 選択文字列の中に指定した列が見つかりません。 |
 | E\_DIFFERENT\_CSV\_MODE | 異なる CSV モードです。 |
 | E\_NOT\_MDI | タブが有効になっている必要があります。 |
+| E\_FILTER\_NOT\_SUPPORTED | いずれかの文書でフィルターが有効になっています。 |
+| E\_INVALIDARG | フラグの組み合わせが正しくありません。 |
 | E\_WRITE\_TEMP\_FILE | 一時ファイルの書き込みエラー。 |
 | E\_ABORT | ユーザーによって中止されました。 |
 | E\_FAIL | 詳細不明のエラー。 |

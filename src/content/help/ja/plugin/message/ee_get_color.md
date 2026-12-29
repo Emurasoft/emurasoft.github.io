@@ -12,7 +12,7 @@ lParam = (LPARAM) (GET_COLOR_INFO*) pGetColorInfo;
 
 `pGetColorInfo`
 
-GET\_COLOR\_INFO 構造体へのポインターを指定します。
+[GET\_COLOR\_INFO 構造体](../structure/get_color_info) へのポインターを指定します。
 
 ## 戻り値
 

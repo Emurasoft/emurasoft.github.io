@@ -28,11 +28,11 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 
 `nNumOfLines`
 
-指定要提取的最大字符串数。实际输出可能会超过此数字，以便包括所有同一频率检测到的多个字符串。
+指定要提取的最大字符串数。实际输出可能会超过此数字，以便包括所有同一频率检测到的多个字符串。如果为 0，则使用上次在 **提取常用字符串** 对话框中指定的数量。
 
 `iCsvFormat`
 
-指定要显示的 CSV 格式。
+指定用于显示的 CSV 格式的索引（从 1 开始）。如果为 0，则使用上次在 **提取常用字符串** 对话框中选择的格式。
 
 `nFlags`
 
@@ -51,6 +51,8 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 ## 返回值
 
 如果发生错误，则返回值为负。
+
+必须启用窗口标签页。否则，函数会失败。
 
 ## 示例
 

@@ -13,7 +13,7 @@ lParam = (LPARAM)(ATOM)atom;
 
 `atom`
 
-Specifies the atom of a specified plug-in file name.
+Specifies a global atom (`GlobalAddAtom`) of the file name of the plug-in, for example `WordCount.dll`. If the plug-in is not directly in the PlugIns folder, use its path relative to this folder.
 
 ## Return Values
 

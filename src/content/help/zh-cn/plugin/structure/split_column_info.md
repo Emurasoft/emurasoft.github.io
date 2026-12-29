@@ -67,7 +67,7 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 `anColumns`
 
-指定包含从 0 开始的列的索引的整数数组。
+指定按升序包含从 0 开始的列的索引的整数数组。
 
 `nNumOfColumns`
 

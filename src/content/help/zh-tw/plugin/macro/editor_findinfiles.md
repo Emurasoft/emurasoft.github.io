@@ -7,7 +7,7 @@
 BOOL Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
 
-只有在包含 plugin.h 之前定義了 `EE_STRICT` 時，此內嵌函式才可用。
+此內嵌函式僅可在 C++ 中使用。
 
 ## 參數
 
@@ -21,11 +21,11 @@ BOOL Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 
 ## 返回值
 
-返回 FALSE 如果使用者終止，或 TRUE 如果沒有終止。
+如果成功，返回 TRUE。如果使用者中止或發生錯誤，返回 FALSE。
 
 ## 範例
 
-以下範例會在資料夾的 `*.txt` 檔案中搜尋 `TODO`，並在新文件中顯示結果。
+以下範例會在資料夾的 `*.txt` 檔案中搜尋 `TODO`，並在目前的視窗中顯示結果，取代目前的文件。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

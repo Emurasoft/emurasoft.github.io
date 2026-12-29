@@ -30,11 +30,11 @@ typedef struct _PIVOT_TABLE_INFO {
 
 `iColumn`
 
-指定 CSV 文件的資料欄的索引，用於延伸到新樞紐分析表中的資料欄。第一欄為 0。
+指定 CSV 文件的資料欄的索引，用於延伸到新樞紐分析表中的資料欄。第一欄為 0。如果為 -1，樞紐分析表只有一個值的欄。
 
 `iValue`
 
-指定 CSV 文件的資料欄的索引，用於延伸到新樞紐分析表中的值。第一欄為 0。
+指定 CSV 文件的資料欄的索引，用於延伸到新樞紐分析表中的值。第一欄為 0。如果為 -1，則使用由 `iColumn` 指定的欄。`iColumn` 和 `iValue` 不能同時為 -1。
 
 `nFlags`
 
@@ -72,7 +72,7 @@ typedef struct _PIVOT_TABLE_INFO {
 | SORT\_IPV6 | 對 IPv6 地址進行排序。 |
 | SORT\_LENGTH | 按字元數對字串進行排序。 |
 | SORT\_LENGTH\_VIEW | 使用按文字長度從短到長排序或按文字長度從長到短排序命令時，全形字元被視為 2 個字元。 |
-| SORT\_NUM | 對數字進行排序。 |
+| SORT\_NUM | 對數字進行排序。在 26.5.3 和更早的版本中，此值會返回 E\_INVALIDARG。請改為合用 SORT\_TEXT 和 SORT\_DIGITSASNUMBERS。 |
 | SORT\_GROUP\_IDENTICAL | 按出現次數排序時將相同的字串群組。 必須用 SORT\_OCCURRENCE 指定。 |
 | SORT\_OCCURRENCE | 按出現次數排序。 |
 | SORT\_STABLE | 使用穩定排序。穩定排序會維護相同記錄的相對順序，但會比較慢。 |

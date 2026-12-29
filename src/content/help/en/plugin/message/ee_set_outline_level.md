@@ -13,16 +13,16 @@ lParam = (LPARAM) (int) nLevel;
 
 `nLogicalLine`
 
-Specifies a logical line.
+Specifies a zero-based logical line.
 
 `nLevel`
 
-Specifies an outline level. The maximum level is 63. If a larger value is specified, 63 is used.
+Specifies an outline level. The first level is 0, and the maximum level is 31.
 
 ## Return Values
 
 The return value is the old outline level for the specified logical line.
-If an error occurs, the return value will be -1. An error also occurs if the document is very large (EI\_IS\_LARGE\_DOC returns TRUE).
+If an error occurs, the return value will be -1. An error also occurs if the document is opened in disk-based mode (EI\_IS\_LARGE\_DOC returns TRUE) or in Fast View mode.
 
 ## Version
 

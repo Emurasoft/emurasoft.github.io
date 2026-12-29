@@ -10,9 +10,9 @@
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	std::wstring str = L"Name\tLines\r\n";
-	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_REAL_DOC_INDEX );
 	for( int i = 0; i < nDocs; i++ ){
-		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC_REAL, i );
 		WCHAR szTitle[MAX_PATH] = { 0 };
 		Editor_DocInfoEx( hwndView, hDoc, EI_GET_SHORT_TITLEW, (LPARAM)szTitle );
 		str += szTitle;
@@ -33,16 +33,16 @@ void CMyFrame::OnCommand( HWND hwndView )
 下面的示例在标签页中编辑插件的一项设置。
 
 ```cpp
-static UINT s_nTempID = 0;
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;   // 仍处于打开状态
+	if( m_nTempID != 0 && Editor_ActivateTemp( hwndView, m_nTempID ) != 0 )  return;   // 仍处于打开状态
 
-	WCHAR sz[1000];
-	GetProfileString( L"Header", sz, _countof( sz ), L"// Copyright (c)\r\n" );
+	std::wstring str = L"// Copyright (c)\r\n";
+	const DWORD cb = (DWORD)GetProfileInt( L"HeaderSize", 0 );   // 大小（字节）
+	std::vector<WCHAR> buf( cb / sizeof( WCHAR ) + 1 );
+	if( cb != 0 && GetProfileBinary( L"Header", (LPBYTE)buf.data(), cb ) == cb )  str = buf.data();
 	POINT_PTR pt = { 0, 0 };
-	s_nTempID = Editor_EditTemp( hwndView, sz, L"Header Text", L"", L"C++", CODEPAGE_UTF8, &pt );
+	m_nTempID = Editor_EditTemp( hwndView, str.c_str(), L"Header Text", L"", L"C++", CODEPAGE_UTF8, &pt );
 }
 
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
@@ -50,15 +50,25 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 	if( !( nEvent & EVENT_TEMP_SAVING ) )  return;
 
 	const TEMP_INFO* pInfo = (const TEMP_INFO*)lParam;
-	if( s_nTempID == 0 || pInfo->nID != s_nTempID )  return;   // 其他插件的文档
+	if( m_nTempID == 0 || pInfo->nID != m_nTempID )  return;   // 其他插件的文档
 	if( pInfo->nFlags & TEMP_INFO_QUIT ){
-		s_nTempID = 0;   // 正在关闭文档
+		m_nTempID = 0;   // 正在关闭文档
 	}
 	else if( pInfo->pszTempText != NULL ){
-		WriteProfileString( L"Header", pInfo->pszTempText );
+		const DWORD cb = (DWORD)( ( wcslen( pInfo->pszTempText ) + 1 ) * sizeof( WCHAR ) );
+		WriteProfileBinary( L"Header", (LPBYTE)pInfo->pszTempText, cb, false );
+		WriteProfileInt( L"HeaderSize", (int)cb );
 	}
 }
 ```
+
+将以下行添加到类中：
+
+```cpp
+UINT m_nTempID = 0;
+```
+
+ID 只属于一个窗口，因此它是类的成员，而不是静态变量。
 
 - `Editor_EditTemp` 返回文档的 ID。所有插件都会收到 `EVENT_TEMP_SAVING`，因此请将该 ID 与此事件中的 ID 进行比较。
 - `TEMP_INFO_QUIT` 表示正在关闭该文档。此后，该 ID 不再有效。

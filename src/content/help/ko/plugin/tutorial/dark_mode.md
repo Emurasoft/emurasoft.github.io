@@ -96,6 +96,7 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 		InvalidateRect( m_hwndBar, NULL, FALSE );   // 다시 그리기: 텍스트, 테마 또는 해상도가 변경되었음
 	}
 	if( nEvent & EVENT_CLOSE_FRAME ){
+		if( m_nBarID != 0 )  Editor_CustomBarClose( m_hWnd, m_nBarID );   // 플러그 인이 언로드되는 중입니다
 		UnregisterClass( L"MyPluginInfo", EEGetInstanceHandle() );
 	}
 }

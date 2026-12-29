@@ -23,7 +23,7 @@ Specifies one of the following values.
 | POS\_LOGICAL\_W | Logical Coordinates (Count double-byte characters as one) |
 | POS\_CELL\_LOGICAL | CSV Cell Unit (Logical Coordinates) |
 | POS\_CELL\_VIEW | CSV Cell Unit (Display Coordinates) |
-| POS\_SCROLL\_ALWAYS | Used with POS\_SCROLL\_CENTER or POS\_SCROLL\_TOP. Scrolls even if the new cursor position is already visible. |
+| POS\_SCROLL\_ALWAYS | Used with POS\_SCROLL\_CENTER or POS\_SCROLL\_TOP. Scrolls even if the new cursor position is already visible. In Version 26.5.3 and earlier, POS\_SCROLL\_CENTER with this flag moves the cursor position to the top of the window, except in Fast View mode. |
 | POS\_SCROLL\_CENTER | The cursor position becomes near the center of the window. |
 | POS\_SCROLL\_DONT\_CARE | The cursor position becomes where the scrolling becomes minimum. |
 | POS\_SCROLL\_TOP | The cursor position becomes the top of the window. |

@@ -1,17 +1,16 @@
 # CETLFrame Member Variables
 
-These member variables inside CETLFrame provide EmEditor with information about the plug-in, such as the name and icon of this plug-in. They must all be defined in order for the plug-in to compile, except \_MAX\_EE\_VERSION, \_MIN\_EE\_VERSION, and \_SUPPORT\_EE\_STD, which the framework (etlframe.h) does not use. Variables names start with \_ID require the ID name for the resource.
+These member variables inside CETLFrame provide EmEditor with information about the plug-in, such as the name and icon of this plug-in. They must all be defined in order for the plug-in to compile, except \_MAX\_EE\_VERSION, \_MIN\_EE\_VERSION, and \_SUPPORT\_EE\_STD, which the framework (etlframe.h) does not use. The variables whose names start with \_ID need the ID of a resource.
 
-|     |     |
+| Identifier | Description |
 | --- | --- |
-| **Identifier** | **Description** |
 | \_IDS\_NAME | Displayed as the Name inside the Customize Plug-ins window. |
 | \_IDS\_MENU | Displayed on the **Plug-ins** menu. |
 | \_IDS\_STATUS | Displayed in the tooltip in the Plug-ins toolbar and the status bar. |
 | \_IDS\_VER | Displayed as the Version inside the Customize Plug-ins window. |
 | \_USE\_LOC\_DLL | Specifies where the localized resources are loaded from. LOC\_USE\_PLUGIN\_DLL (0): the resources in the plug-in DLL. LOC\_USE\_LOC\_DLL (1): separate DLL(s) containing resources for the Multilingual User Interface, placed in the mui subfolder of the plug-in. LOC\_USE\_EMEDLOC\_DLL (2): the EmEditor language DLL (emedloc.dll). |
-| \_IDB\_BITMAP | 16 bit color, 16x16 px. Bitmap image to use as the default icon for all toolbar color palettes and sizes. If EmEditor does not load the icon, try exporting it in Paint. The following icon images are used for optimal display with different toolbar settings. |
-| \_IDB\_16C\_24 | 16 bit color, 24x24 px. |
+| \_IDB\_BITMAP | 16 colors, 16x16 px. Bitmap image to use as the default icon for all toolbar color palettes and sizes. If EmEditor does not load the icon, try exporting it in Paint. The following icon images are used for optimal display with different toolbar settings. |
+| \_IDB\_16C\_24 | 16 colors, 24x24 px. |
 | \_IDB\_TRUE\_16\_DEFAULT | True color (24 or 32 bit), 16x16 px. |
 | \_IDB\_TRUE\_16\_HOT | True color, 16x16 px. This image is displayed when cursor is hovered over icon. |
 | \_IDB\_TRUE\_16\_BW | True color, 16x16 px, black and white. Displayed when the plug-in is disabled. |

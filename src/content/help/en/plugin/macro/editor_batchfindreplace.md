@@ -30,10 +30,13 @@ Specifies the number of FIND\_REPLACE\_INFO structures specified in `pBatchArray
 | FLAG\_FIND\_BOL | The regular expression ‘^’ can match the beginning of the selection. |
 | FLAG\_FIND\_BOOKMARK | Sets bookmarks on lines where the string is matched. |
 | FLAG\_FIND\_COUNT | Counts the occurrences of the matched string. |
-| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the Extract results. Must combine with FLAG\_FIND\_EXTRACT and FLAG\_FIND\_OUTPUT\_DISPLAY. Window Tabs must be enabled. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the Extract results. Must be combined with FLAG\_FIND\_EXTRACT and either FLAG\_FIND\_LINE\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. Window Tabs must be enabled. |
 | FLAG\_FIND\_EMBEDDED\_NL | Matches embedded newlines in CSV documents and does not match other newlines. |
 | FLAG\_FIND\_EOL | The regular expression ‘$’ can match the end of the selection. |
 | FLAG\_FIND\_EXTRACT | Extracts matched lines to a new document. |
+| FLAG\_FIND\_FILENAMES\_ONLY | Extracts only file names. Must be combined with FLAG\_FIND\_EXTRACT. Cannot be combined with FLAG\_FIND\_LINE\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. |
+| FLAG\_FIND\_LINE\_ONLY | Extracts only the whole lines containing the searched string. This has the same value as FLAG\_FIND\_OUTPUT\_DISPLAY. Must be combined with FLAG\_FIND\_EXTRACT. |
+| FLAG\_FIND\_MATCHED\_ONLY | Extracts only the matched strings. Must be combined with FLAG\_FIND\_EXTRACT. |
 | FLAG\_FIND\_FUZZY | Uses fuzzy matching. |
 | FLAG\_FIND\_LOOKAROUND | Looks around during selection only regular-expression searches. |
 | FLAG\_FIND\_MULTI | Performs **Bulk Find/Replace All**. If this is not specified, performs **Batch Find/Replace All**. |
@@ -44,7 +47,6 @@ Specifies the number of FIND\_REPLACE\_INFO structures specified in `pBatchArray
 | FLAG\_FIND\_REGEX\_BOOST | Uses Boost.Regex as the regular expression engine. |
 | FLAG\_FIND\_REGEX\_ONIGMO | Uses Onigmo as the regular expression engine, using the Ruby syntax. |
 | FLAG\_FIND\_REGEX\_ONIGMO\_PERL | Uses Onigmo as the regular expression engine, using the Perl syntax. |
-| FLAG\_FIND\_SAVE\_HISTORY | Saves the searched string for repeated search. |
 | FLAG\_FIND\_SEPARATE\_CRLF | Treats CR and LF separately. |
 | FLAG\_FIND\_SEL\_ONLY | Searches only in the selection. |
 | FLAG\_REPLACE\_ALL | Replaces all occurrences. |
@@ -52,7 +54,7 @@ Specifies the number of FIND\_REPLACE\_INFO structures specified in `pBatchArray
 
 `pnTotalCount`
 
-\[out\] Specifies a pointer to the variable that receives the number of occurrences when nBatchFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT or FLAG\_FIND\_FILTER.
+\[out\] Specifies a pointer to the variable that receives the number of occurrences when nBatchFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, or FLAG\_REPLACE\_ALL.
 
 ## Return Values
 

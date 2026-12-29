@@ -18,6 +18,8 @@ Specifies the pointer to the [PIVOT\_TABLE\_INFO](../structure/pivot_table_info)
 
 The return value is a negative value if it fails.
 
+In Fast View mode, the return value is E\_NOTIMPL.
+
 ## Version
 
 Supported on Version 21.4 or later.

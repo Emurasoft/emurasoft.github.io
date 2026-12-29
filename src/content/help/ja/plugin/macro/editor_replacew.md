@@ -1,6 +1,6 @@
 # Editor\_ReplaceW
 
-Unicode文字列を置換します。このインライン関数を使うか、または [EE\_REPLACEW メッセージ](../message/ee_replacew) を直接送ることができます。
+Unicode文字列を置換します。このインライン関数は使用されなくなります。新しいプラグインは、[Editor\_FindReplace インライン関数](editor_findreplace) を使用してください。このインライン関数を使うか、または [EE\_REPLACEW メッセージ](../message/ee_replacew) を直接送ることができます。
 
 ```cpp
 int Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );

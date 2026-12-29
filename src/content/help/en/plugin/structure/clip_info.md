@@ -46,11 +46,11 @@ Specifies one of the following values.
 | CI\_ROTATE\_CLIP | Rotates the Clipboard history. If `iPos` is positive, the first item moves to the end. If `iPos` is negative (for instance, (UINT)-1), the last item moves to the beginning. |
 | CI\_MOVE\_CLIP | Moves the specified position in the Clipboard history to another position. |
 | CI\_GET\_CLIP\_TYPE | Retrieves the Clipboard format at the specified position in the `nFlags` field without retrieving the text. |
-| CI\_CLIP\_AVAILABLE | Returns TRUE if text is available at the specified position in the Clipboard history. If `nFlags` includes CI\_FLAG\_HTML, returns TRUE if HTML text is available. |
+| CI\_CLIP\_AVAILABLE | Returns TRUE if text is available at the specified position in the Clipboard history. If `nFlags` includes CI\_FLAG\_HTML, returns TRUE if HTML text is available. If the position does not exist, returns -1, so compare the return value with TRUE. |
 
 `nFlags`
 
-When nAction is CI\_INSERT\_CLIP or CI\_REMOVE\_CLIP, this value specifies the format of the Clipboard to be inserted or removed. When nAction is CI\_GET\_CLIP or CI\_GET\_CLIP\_TYPE, this value is filled with the actual Clipboard format. When nAction is CI\_MOVE\_CLIP, this value is the destination position. Otherwise this value must be zero, except for the flags listed below. If a format is needed, it is one of the following values.
+When nAction is CI\_INSERT\_CLIP, this value specifies the format of the text to be inserted. When nAction is CI\_REMOVE\_CLIP, specify SEL\_TYPE\_CHAR to remove the entry. SEL\_TYPE\_LINE or SEL\_TYPE\_BOX changes an entry of this format to normal text, and the entry is not removed. When nAction is CI\_GET\_CLIP or CI\_GET\_CLIP\_TYPE, this value is filled with the actual Clipboard format. When nAction is CI\_MOVE\_CLIP, this value is the destination position. Otherwise this value must be zero, except for the flags listed below. If a format is needed, it is one of the following values.
 
 | Value | Meaning |
 | --- | --- |

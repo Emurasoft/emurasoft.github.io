@@ -31,10 +31,12 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	GET_LINE_INFO gli = { 0 };   // 첫 번째 줄(0), 표시 좌표
-	const UINT_PTR nLen = Editor_GetLineW( hwndView, &gli, NULL ) - 1;
+	GET_LINE_INFO gli = { 0 };
+	gli.flags = FLAG_LOGICAL;   // 첫 번째 줄(0)
+	POINT_PTR ptLogical = { (LONG_PTR)Editor_GetLineW( hwndView, &gli, NULL ) - 1, 0 };
 	POINT_PTR ptStart = { 0, 0 };
-	POINT_PTR ptEnd = { (LONG_PTR)nLen, 0 };
+	POINT_PTR ptEnd;
+	Editor_LogicalToView( hwndView, &ptLogical, &ptEnd );   // 탭은 문자 하나이지만 여러 열이 될 수 있습니다
 	Editor_SetSelView( hwndView, &ptStart, &ptEnd );
 }
 ```

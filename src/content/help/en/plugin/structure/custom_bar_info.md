@@ -20,7 +20,7 @@ typedef struct _CUSTOM_BAR_INFO {
 
 `hwndCustomBar`
 
-\[out\] The handle to the custom bar window will be stored when the EE\_CUSTOM\_BAR\_OPEN message succeeds.
+\[out\] The handle to the custom bar window will be stored when the EE\_CUSTOM\_BAR\_OPEN message succeeds. It is not stored if the custom bar of the same client window is already open.
 
 `hwndClient`
 

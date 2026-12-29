@@ -22,6 +22,8 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 如果成功，返回值为零或正数值，如果失败，返回负数值。
 
+在快速查看模式下，除非启用了编辑，否则返回值为 E\_NOTIMPL。
+
 ## 支持版本
 
 支持 Version 16.7 或之后的版本。

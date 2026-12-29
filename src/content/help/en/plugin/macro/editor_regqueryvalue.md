@@ -46,11 +46,11 @@ Specifies one of the following values to specify the type of data pointed to by 
 
 `lpData`
 
-A pointer to a buffer that receives the value's data. This parameter can be NULL only if the data is of type REG\_BINARY.
+A pointer to a buffer that receives the value's data. This parameter can be NULL only if the data is of type REG\_BINARY and was saved with EE\_REG\_VARIABLE\_SIZE. The variable of lpcbData then receives the size of the data.
 
 `lpcbData`
 
-A pointer to a variable that specifies the size of the buffer pointed to by the lpData parameter, in bytes. When the function returns, this variable contains the size of the data copied to lpData.
+A pointer to a variable that specifies the size of the buffer pointed to by the lpData parameter, in bytes. When the settings are in the Registry, this variable then contains the size of the data copied to lpData. When the settings are in an INI file, the variable is not changed, and for REG\_BINARY it must be exactly the size of the saved data.
 
 `dwFlags`
 

@@ -32,6 +32,10 @@ HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCW
 
 如果失敗，返回值為負值。
 
+在 26.5.3 和更早的版本中，只要參數有效，即使轉換本身失敗，返回值也是 S\_OK。
+
+在快速檢視模式中，返回值為 E\_NOTIMPL。
+
 ## 範例
 
 以下範例會將表格的第 2 到 4 欄轉換為具有 `Month` 和 `Count` 欄的行。

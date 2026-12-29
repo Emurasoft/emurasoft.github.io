@@ -18,7 +18,7 @@ void Editor_SetScrollPosEx( HWND hwnd, POINT_PTR* pptPos, BOOL bCanMoveCursor );
 
 `bCanMoveCursor`
 
-如果该参数是 TRUE 并且 [**通过滚动位置移动光标** 复选框](../../dlg/properties/scroll/index) 被勾选，光标位置也会被移动。如果该参数是 FALSE，光标位置则不会被移动。
+如果该参数是 TRUE 并且 [**通过滚动位置移动光标** 复选框](../../dlg/properties/scroll/index) 被勾选，光标位置也会被移动。在选择了文本时或在快速查看模式下，光标位置不会移动。如果该参数是 FALSE，光标位置则不会被移动。
 
 ## 返回值
 
@@ -26,7 +26,7 @@ void Editor_SetScrollPosEx( HWND hwnd, POINT_PTR* pptPos, BOOL bCanMoveCursor );
 
 ## 示例
 
-下面的示例向下滚动一页。如果光标会位于窗口之外，则将其移动到窗口内。
+下面的示例向下滚动一页。如果勾选了 **通过滚动位置移动光标** 复选框，光标也会移动相同的行数。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

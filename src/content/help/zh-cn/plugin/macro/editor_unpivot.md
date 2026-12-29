@@ -30,7 +30,11 @@ HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCW
 
 ## 返回值
 
-如果失败，返回值为负值。
+如果失败，则返回值为负值。
+
+在 26.5.3 及更早的版本中，只要参数有效，即使转换本身失败，返回值也是 S\_OK。
+
+在快速查看模式下，返回值为 E\_NOTIMPL。
 
 ## 示例
 

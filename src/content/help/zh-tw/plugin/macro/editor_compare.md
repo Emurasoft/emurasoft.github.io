@@ -55,7 +55,7 @@ int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDoc
 
 `pszDocument2`
 
-指定用於標識第二個文件的字串。該值的格式與 strDocument1 相同。
+指定用於標識第二個文件的字串。該值的格式與 pszDocument1 相同。
 
 `pszResultFileName`
 
@@ -71,6 +71,9 @@ int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDoc
 | E\_DOCUMENT\_2\_NOT\_FOUND | 找不到第二個文件。 |
 | E\_FAIL | 未指定的錯誤。 |
 | E\_NOT\_MDI | 必須啟用 Tab。 |
+| E\_ABORT | 被使用者中止。 |
+| E\_INVALIDARG | 旗標的組合無效。 |
+| S\_OK | 已重設比較 (COMPARE\_RESET)。 |
 | S\_DIFF | 兩個文件不相同。 |
 | S\_MATCHED | 兩個文件相同。 |
 | S\_MATCHED\_IGNORED | 除了被忽略的地方外，兩個文件是相同的。 |

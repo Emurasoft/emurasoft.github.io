@@ -25,7 +25,7 @@ int Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 | SEL\_TYPE\_NONE | 没有选取。 |
 | SEL\_TYPE\_CHAR | 字符被选取。 |
 | SEL\_TYPE\_LINE | 行被选取。 |
-| SEL\_TYPE\_BOX | 框被选取。 |
+| SEL\_TYPE\_BOX | 垂直选区被选取。 |
 | SEL\_TYPE\_KEYBOARD | 用键盘选取。 |
 | SEL\_TYPE\_KEEP | 移动光标时保持选区。 |
 | SEL\_TYPE\_MULTI | 可以使用多重选区。 |

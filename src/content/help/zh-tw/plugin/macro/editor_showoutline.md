@@ -25,6 +25,8 @@ void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 不使用返回值。
 
+如果文件以磁碟式模式開啟 (EI\_IS\_LARGE\_DOC 返回 TRUE) 或處於快速檢視模式，則不執行任何動作。
+
 ## 範例
 
 以下範例會顯示大綱導引，並在再次執行外掛程式時將其隱藏。

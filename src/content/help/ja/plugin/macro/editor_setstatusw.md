@@ -19,7 +19,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `nFlags`
 
-次の値の組み合わせを指定します。このパラメーターは、plugin.h をインクルードする前に `EE_STRICT` が定義されている場合のみ利用できます。
+STATUS\_FLAG\_NONE、STATUS\_FLAG\_MESSAGE、STATUS\_FLAG\_WARNING、STATUS\_FLAG\_ERROR のいずれかを指定します。STATUS\_FLAG\_ERASE\_SHORTLY と組み合わせることもできます。このパラメーターは、C++ でのみ利用できます。
 
 | 値 | 説明 |
 | --- | --- |

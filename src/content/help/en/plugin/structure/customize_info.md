@@ -319,7 +319,8 @@ The names of the constants are defined in `plugin.h`. If there is no constant, u
 | `m_nCrLfWrite` | 0: do not change, 1: CR+LF, 2: CR only, 3: LF only |
 | `m_nCheckFileChanged` | `CHECK_FILE_CHANGED_NONE`, `CHECK_FILE_CHANGED_PROMPT`, `CHECK_FILE_CHANGED_AUTO`, `CHECK_FILE_CHANGED_EXCLUSIVE` |
 | `m_bytePromptCrLf` | `PROMPT_CRLF_NONE`, `PROMPT_CRLF_PROMPT`, `PROMPT_CRLF_NO_BINARY` |
-| `m_byteDetectSV` | A combination of 1 (CSV), 2 (TSV), and 4 (user-defined separator) |
+| `m_byteDetectSV` | One bit for each of the first eight formats in the list of **CSV Formats**. In the default list, 1 is CSV, 2 is TSV, and 4 is the user-defined separator |
+| `m_nMaxFindHilite` | The number of **Search colors** minus 1. -1 means that no search color is used |
 | `m_byteUntitled` | A combination of `UNTITLED_NAME` and `UNTITLED_NO_SEQ_NUM` |
 | `m_byteDeleteSpaceEnd` | `DELETE_SPACE_END_NO`, `DELETE_SPACE_END_YES`, `DELETE_SPACE_END_EXCEPT_CURSOR` |
 | `m_bRenameBackup` | A combination of `RENAME_BACKUP_ENABLED`, `RENAME_BACKUP_DATETIME`, `BACKUP_ATTR_HIDDEN`, and `BACKUP_ATTR_READONLY` |

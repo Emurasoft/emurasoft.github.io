@@ -22,11 +22,11 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `cchFilter`
 
-필터 문자열을 받을 버퍼의 크기를 문자 단위로 지정합니다.
+필터 문자열을 받을 버퍼의 크기를 문자 단위로 지정합니다. 버퍼는 문자열 전체와 종료 null 문자가 들어갈 만큼 커야 합니다. 문자열은 잘리지 않습니다.
 
 `piColumn`
 
-필터가 적용되는 텍스트의 열 인덱스를 받을 정수에 대한 포인터를 지정합니다. 필터에서 줄 전체를 검색하는 경우 이 인덱스는 -1이 됩니다.
+필터가 적용되는 텍스트의 0부터 시작하는 열 인덱스를 받을 정수에 대한 포인터를 지정합니다. 필터에서 줄 전체를 검색하는 경우 이 인덱스는 -1이 되고, 범위가 `pxBegin`과 `pxEnd`로 지정된 경우 -2가 됩니다.
 
 `pnFlags`
 
@@ -44,7 +44,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | FLAG\_FIND\_LF\_ONLY | 개행 문자가 LF만인 줄과 일치합니다. 이 플래그는 FLAG\_FIND\_MATCH\_NL과 함께 지정해야 합니다. |
 | FLAG\_FIND\_LINK\_FILE | `pszFilter`가 개행으로 구분된 여러 검색 문자열을 포함하는 링크된 파일의 경로임을 지정합니다. 줄에 탭 문자가 포함되어 있으면 탭 문자를 포함하지 않는 첫 번째 문자열이 검색 문자열이 됩니다. `pszFilter`는 EmEditor 설치 경로로부터의 상대 경로일 수 있습니다. %USERPROFILE% 같은 환경 변수를 포함할 수 있습니다. |
 | FLAG\_FIND\_MATCH\_NL | 지정한 개행 문자와 일치합니다. 이 플래그는 FLAG\_FIND\_CR\_LF, FLAG\_FIND\_CR\_ONLY, FLAG\_FIND\_LF\_ONLY, FLAG\_FIND\_NL\_OTHERS 중 하나 이상과 함께 지정해야 합니다. |
-| FLAG\_FIND\_NEGATIVE | 필터 도구 모음을 표시하고 지정한 문자열과 일치하는 줄을 제외합니다. |
+| FLAG\_FIND\_NEGATIVE | 지정한 문자열과 일치하는 줄을 제외합니다. |
 | FLAG\_FIND\_NL\_OTHERS | 개행 문자가 없는 줄과 일치합니다. 이러한 줄에는 파일의 마지막 줄과, 개행 문자 없이 다음 줄로 이어지는 매우 긴 줄이 포함됩니다. 이 플래그는 FLAG\_FIND\_MATCH\_NL과 함께 지정해야 합니다. |
 | FLAG\_FIND\_NUMBER\_RANGE | 번호 범위와 일치합니다. 이 플래그는 FLAG\_FIND\_ESCAPE 또는 FLAG\_FIND\_REG\_EXP와 함께 지정할 수 없습니다. |
 | FLAG\_FIND\_ONLY\_WORD | 단어 단위로만 검색합니다. |

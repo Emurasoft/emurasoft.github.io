@@ -21,6 +21,8 @@ Pointer to the [COLUMN\_STRUCT](../structure/column_struct) structure.
 
 The return value is 0 or positive if succeeded, or negative if failed.
 
+In Fast View mode, the return value is E\_NOTIMPL unless editing is enabled.
+
 ## Examples
 
 The following example inserts a column of line numbers before the first column of a CSV document.

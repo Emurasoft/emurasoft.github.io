@@ -7,7 +7,7 @@
 BOOL Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pBatchGrepInfo );
 ```
 
-このインライン関数は、plugin.h をインクルードする前に `EE_STRICT` が定義されている場合のみ利用できます。
+このインライン関数は、C++ でのみ利用できます。
 
 ## パラメーター
 
@@ -25,7 +25,7 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 
 ## 戻り値
 
-ユーザーが処理を中止した場合 FALSE を返します。そうでなければ 0 以外の値を返します。
+成功すると TRUE を返します。ユーザーが処理を中止した場合、またはエラーが発生した場合は FALSE を返します。
 
 ## 例
 

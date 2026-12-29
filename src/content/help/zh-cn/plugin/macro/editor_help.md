@@ -15,7 +15,7 @@ void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
 
 `szPageURL`
 
-指定要显示的帮助页面的 URL。
+指定帮助页面相对于帮助顶层的路径，例如 `plugin/index.html`。不能使用完整的 URL。如果此参数为 NULL，则显示帮助的首页。
 
 ## 返回值
 
@@ -23,12 +23,12 @@ void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
 
 ## 示例
 
-下面的示例使用 EmEditor 显示帮助时所用的设置打开网页。
+下面的示例在 EmEditor 的帮助中打开插件参考。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_Help( hwndView, L"https://www.emeditor.com/" );
+	Editor_Help( hwndView, L"plugin/index.html" );
 }
 ```
 

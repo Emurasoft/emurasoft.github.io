@@ -46,11 +46,11 @@ LONG Editor_RegQueryValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR ps
 
 `lpData`
 
-一个指针指向接收指定值的数据的缓冲区。只有当数据是 REG\_BINARY 时，这个参数可以是 NULL。
+一个指针指向接收指定值的数据的缓冲区。只有当数据是 REG\_BINARY 类型，并且是用 EE\_REG\_VARIABLE\_SIZE 保存的，这个参数才可以是 NULL。此时，lpcbData 指向的变量会接收数据的大小。
 
 `lpcbData`
 
-一个指针指向一个变量，这个变量以字节为单位表示由 lpData 参数指定的缓冲区的大小。当函数返回时，这个变量包含被复制到 lpData 上的数据大小。
+一个指针指向一个变量，这个变量以字节为单位表示由 lpData 参数指定的缓冲区的大小。如果设置保存在注册表中，函数返回时，这个变量包含被复制到 lpData 上的数据大小。如果设置保存在 INI 文件中，这个变量不会更改；对于 REG\_BINARY，它必须与保存的数据大小完全相同。
 
 `dwFlags`
 

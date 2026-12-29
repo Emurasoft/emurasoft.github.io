@@ -1,6 +1,6 @@
 # Editor\_SaveTemp
 
-一時テキストを保存します。このインライン関数を使うか、または [EE\_EDIT\_TEMP](../message/ee_edit_temp) メッセージを直接送ることができます。
+一時テキストが変更されている場合に保存します。このインライン関数を使うか、または [EE\_EDIT\_TEMP](../message/ee_edit_temp) メッセージを直接送ることができます。
 
 ```cpp
 UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
@@ -22,7 +22,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 例
 
-次の例では、文字列を新しいタブで開き、プラグインをもう一度実行すると保存します。その時、EmEditor は `EVENT_TEMP_SAVING` で文字列を送ります。
+次の例では、文字列を新しいタブで開き、プラグインをもう一度実行すると保存します。文字列が変更されている場合、その時に EmEditor は `EVENT_TEMP_SAVING` で文字列を送ります。
 
 ```cpp
 static UINT s_nTempID = 0;

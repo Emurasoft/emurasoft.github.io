@@ -63,10 +63,11 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 | 値 | 説明 |
 | --- | --- |
-| S\_OK | 成功。 |
-| S\_FALSE | 構文エラーが起こったようなマクロ エラーです。 |
-| S\_EDIT\_TEMP | マクロ エラーが起こりました。しかし、ソース コードがテキスト ファイルではないため、編集するためにソース コードを開くことができませんでした。発信者は pptErrorPos パラメーターが提供している情報を参照し、カーソル位置の設定と同時にソース ファイルを開いてください。 |
-| E\_FAIL | 致命的なエラーが起こりました。 |
+| S\_OK | マクロが実行されました。マクロでエラーが発生した場合も、EmEditor がエラーをダイアログ ボックスに表示し、戻り値は S\_OK になります。 |
+| S\_EDIT\_TEMP | マクロ エラーが発生し、ユーザーがダイアログ ボックスの \[編集\] をクリックしましたが、ソース コードがテキスト ファイルではありません。呼び出し側は、pptErrorPos パラメーターが提供する情報を参照し、カーソル位置を設定してソース ファイルを開いてください。 |
+| E\_FAIL またはその他の負の値 | マクロを実行できませんでした。 |
+
+MACRO\_SYNC\_ONLY を指定しない場合、マクロが終了する前に関数から戻ることがあります。その場合、エラーの位置と出力文字列は返されません。
 
 ## 例
 
@@ -77,8 +78,11 @@ void CMyFrame::OnCommand( HWND hwndView )
 {
 	LPCWSTR pszMacro =
 		L"document.selection.SelectAll();\r\n"
-		L"const lines = document.selection.Text.split( \"\\r\\n\" );\r\n"
-		L"document.selection.Text = lines.sort().join( \"\\r\\n\" );\r\n";
+		L"const lines = document.selection.Text.split( /\\r\\n|\\r|\\n/ );\r\n"
+		L"const last = lines[lines.length - 1] === \"\" ? lines.pop() : null;\r\n"   // 文字列は改行で終わる
+		L"lines.sort();\r\n"
+		L"if( last !== null )  lines.push( last );\r\n"
+		L"document.selection.Text = lines.join( \"\\r\\n\" );\r\n";
 	Editor_RunMacro( hwndView, RUN_TEXT | MACRO_SYNC_ONLY, MACRO_LANG_V8, NULL, pszMacro, NULL, NULL, NULL, NULL );
 }
 ```

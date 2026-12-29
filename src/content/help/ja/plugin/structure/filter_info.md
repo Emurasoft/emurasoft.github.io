@@ -30,14 +30,14 @@ typedef struct _FILTER_INFO {
 | FLAG\_FIND\_ESCAPE | 文字列をエスケープ シーケンスで指定します。 |
 | FLAG\_FIND\_KEEP\_PREVIOUS | この EE\_FILTER メッセージによって既存のフィルターをクリアしないことを示します。このフラグは複数レベルのフィルターを作成する時に使用します。 |
 | FLAG\_FIND\_LOGICAL\_OR | 複数レベルのフィルターの場合、以前のレベルに論理和 (論理 OR) でフィルターを実行します。 |
-| FLAG\_FIND\_NEGATIVE | フィルター ツール バーを表示して指定する文字列に一致する行を除外します。 |
+| FLAG\_FIND\_NEGATIVE | 指定する文字列に一致する行を除外します。 |
 | FLAG\_FIND\_ONLY\_WORD | 単語のみを検索します。 |
 | FLAG\_FIND\_REG\_EXP | 文字列を正規表現で指定します。 |
 | FLAG\_FIND\_REMOVE\_LAST | 最後に追加されたフィルターのレベルを削除します。 |
 
 `iColumn`
 
-検索したい列のインデックスを指定します。-1 を指定すると行全体から検索します。-2 を指定すると xBegin と xEnd
+検索したい列を、0 を基底とするインデックスで指定します。-1 を指定すると行全体から検索します。-2 を指定すると `xBegin` と `xEnd`
 フィールドによってテキストの開始位置と終了位置を指定します。
 
 `pszFilter`

@@ -6,7 +6,7 @@
 BOOL Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_GREP_INFO* pGrepInfo );
 ```
 
-仅当在包含 plugin.h 之前定义了 `EE_STRICT` 时，此内联函数才可用。
+此内联函数仅在 C++ 中可用。
 
 ## 参数
 
@@ -24,7 +24,7 @@ BOOL Editor_BatchReplaceInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATC
 
 ## 返回值
 
-如果用户中止，返回 FALSE，否则返回 TRUE。
+如果成功，返回 TRUE；如果用户中止或发生错误，返回 FALSE。
 
 ## 示例
 

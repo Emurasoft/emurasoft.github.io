@@ -12,7 +12,7 @@ wParam = 0
 
 `szPageURL`
 
-指定要顯示的說明頁面的 URL。
+指定說明頁面的路徑，相對於說明的最上層，例如 `plugin/index.html`。不能使用完整的 URL。如果此參數為 NULL，則顯示說明的第一頁。
 
 ## 返回值
 

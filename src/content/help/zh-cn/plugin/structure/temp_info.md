@@ -40,11 +40,11 @@ typedef struct _TEMP_INFO {
 
 `ptInitialCaret`
 
-指定初始光标位置。
+用逻辑坐标指定初始光标位置。如果你不想移动光标，请将两个成员都设置为 INT\_MIN。
 
 `nID`
 
-指定一个 ID 当你想要激活或关闭临时文本时。
+当你想要激活、保存或关闭临时文本时，指定一个 ID。
 
 `nEncoding`
 
@@ -58,10 +58,10 @@ typedef struct _TEMP_INFO {
 | --- | --- |
 | TEMP\_INFO\_OPEN | 打开一个临时文本如果 nID 为零。激活已存在的临时文本如果 nID 不是零。 |
 | TEMP\_INFO\_CLOSE | 关闭用 nID 指定的临时文本。 |
-| TEMP\_INFO\_SAVE | 保存用 nID 指定的临时文本。 |
-| TEMP\_INFO\_NO\_ID | 打开一个临时文本文件，不设置 ID。使用此标志打开的文档可以在用户选择 **“文件”** 菜单中的 **“另存为”** 时保存到文件中。 |
+| TEMP\_INFO\_SAVE | 如果用 nID 指定的临时文本已修改，则将其保存。 |
+| TEMP\_INFO\_NO\_ID | 打开一个临时文本文件，不设置 ID。使用此标志打开的文档可以在用户选择 **“文件”** 菜单中的 **“另存为”** 时保存到文件中。标题和图标会被忽略。 |
 
-在 [EVENT\_TEMP\_SAVING](../event/index) 事件中，如果由 nID 指定的临时文本正在被关闭，此字段为 TEMP\_INFO\_QUIT。[EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息会忽略 TEMP\_INFO\_QUIT。
+在 [EVENT\_TEMP\_SAVING](../event/index) 事件中，保存文本时，此字段为 0；因正在关闭而保存文本时，此字段为 TEMP\_INFO\_CLOSED；由 nID 指定的临时文本被关闭时，此字段为 TEMP\_INFO\_QUIT。如果是 TEMP\_INFO\_QUIT，`pszTempText` 为 NULL。[EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息会忽略 TEMP\_INFO\_QUIT。
 
 ## 版本
 

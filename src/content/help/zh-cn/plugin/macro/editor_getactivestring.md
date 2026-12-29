@@ -1,6 +1,6 @@
 # Editor\_GetActiveString
 
-检索活动字符串。你能用这个内联函数或明确地发送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息。
+检索鼠标指针处的活动字符串（例如 URL 或邮件地址）。如果没有活动字符串，或者处于快速查看模式，则字符串为空。你能用这个内联函数或明确地发送 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息。
 
 ```cpp
 int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
@@ -22,7 +22,7 @@ int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 
 ## 示例
 
-下面的示例显示光标处的字符串，例如单词或链接。
+下面的示例显示鼠标指针处的链接。请在鼠标指针位于链接上时，用键盘快捷键运行它。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

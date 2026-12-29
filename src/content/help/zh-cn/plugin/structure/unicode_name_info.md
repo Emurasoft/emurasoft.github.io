@@ -32,7 +32,7 @@ typedef struct _UNICODE_NAME_INFO {
 
 `cchSrc`
 
-指定在 `pstrSrc` 中指定的字符数。
+指定在 `pstrSrc` 中指定的字符数。如果指定 -1，`pstrSrc` 必须以 null 结尾，并使用其长度。
 
 ## 版本
 

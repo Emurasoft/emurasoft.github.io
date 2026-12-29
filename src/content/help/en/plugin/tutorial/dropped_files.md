@@ -43,7 +43,7 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 			str += L"\n";
 		}
 	}
-	Editor_InsertStringW( hwndView, str.c_str(), true );
+	Editor_InsertW( hwndView, str.c_str(), true );
 }
 ```
 
@@ -85,7 +85,7 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 		if( !Editor_GetDroppedFile( hwndView, i, szPath ) )  continue;
 		if( IsImage( szPath ) ){
 			const std::wstring str = std::wstring( L"![](" ) + szPath + L")\n";
-			Editor_InsertStringW( hwndView, str.c_str(), true );
+			Editor_InsertW( hwndView, str.c_str(), true );
 		}
 		else {
 			aOthers.push_back( szPath );

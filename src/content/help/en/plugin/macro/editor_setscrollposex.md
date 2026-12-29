@@ -19,7 +19,7 @@ Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the s
 `bCanMoveCursor`
 
 If this parameter is TRUE and if the
-[**Move** **Cursor by Scrolling** check box](../../dlg/properties/scroll/index) is selected, the cursor position will also move. If this parameter is FALSE, the cursor position will not move.
+[**Move** **Cursor by Scrolling** check box](../../dlg/properties/scroll/index) is selected, the cursor position will also move. The cursor position does not move while text is selected, or in Fast View mode. If this parameter is FALSE, the cursor position will not move.
 
 ## Return Values
 
@@ -27,7 +27,7 @@ The return value is not used.
 
 ## Examples
 
-The following example scrolls one page down, and moves the cursor into the window if it would be outside.
+The following example scrolls one page down. The cursor moves by the same number of lines if the **Move Cursor by Scrolling** check box is selected.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

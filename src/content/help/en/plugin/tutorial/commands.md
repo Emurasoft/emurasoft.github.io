@@ -44,8 +44,11 @@ void CMyFrame::OnCommand( HWND hwndView )
 {
 	LPCWSTR pszMacro =
 		L"document.selection.SelectAll();\r\n"
-		L"const lines = document.selection.Text.split( \"\\r\\n\" );\r\n"
-		L"document.selection.Text = lines.sort().join( \"\\r\\n\" );\r\n";
+		L"const lines = document.selection.Text.split( /\\r\\n|\\r|\\n/ );\r\n"
+		L"const last = lines[lines.length - 1] === \"\" ? lines.pop() : null;\r\n"   // the text ends with a newline
+		L"lines.sort();\r\n"
+		L"if( last !== null )  lines.push( last );\r\n"
+		L"document.selection.Text = lines.join( \"\\r\\n\" );\r\n";
 	Editor_RunMacro( hwndView, RUN_TEXT | MACRO_SYNC_ONLY, MACRO_LANG_V8, NULL, pszMacro, NULL, NULL, NULL, NULL );
 }
 ```

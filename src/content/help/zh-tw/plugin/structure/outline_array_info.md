@@ -34,7 +34,7 @@ typedef struct _OUTLINE_ARRAY_INFO {
 
 `pLevelData`
 
-指定一個決定大綱級別的位元組陣列。
+指定一個決定大綱級別的位元組陣列。第一個級別為 0，最大級別為 31。
 
 ## 支援版本
 

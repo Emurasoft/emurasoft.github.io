@@ -18,7 +18,7 @@ Specifies a pointer to the [GREP\_INFOA Structure](../structure/grep_infoa).
 
 ## Return Value
 
-Returns FALSE if the user aborts, or TRUE if not.
+Returns TRUE if successful, or FALSE if the user aborts or an error occurs.
 
 ## Version
 

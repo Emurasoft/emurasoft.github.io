@@ -50,11 +50,11 @@ typedef struct _HISTORY_INFO {
 
 `nChar`
 
-如果 nFlags 包含 HISTORY\_BACK\_SPACE 或 HISTORY\_DELETE\_CHAR，这个成员包含被移除的字符。
+如果类型是 HISTORY\_INSERT\_CHAR，这个成员包含被插入的字符。如果类型是 HISTORY\_BACK\_SPACE 或 HISTORY\_DELETE\_CHAR，这个成员包含被移除的字符。
 
 `pszString`
 
-如果 nFlags 成员包含 HISTORY\_DELETE\_STRING，该成员包含被移除的字符串。
+如果类型是 HISTORY\_DELETE\_STRING，这个成员包含被移除的字符串。如果类型是 HISTORY\_INSERT\_STRING，这个成员可以包含被插入的字符串，但在某些操作中为空。要检索被插入的文本，请使用 `ptTop` 和 `ptBottom`。
 
 ## 版本
 

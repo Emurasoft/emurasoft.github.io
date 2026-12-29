@@ -30,7 +30,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 예시
 
-다음 예시는 열려 있는 모든 문서의 복사본을 `Temp` 폴더에 `copy1.txt`, `copy2.txt` 등으로 저장합니다.
+다음 예시는 모든 탭에 있는 문서의 복사본을 `Temp` 폴더에 `copy1.txt`, `copy2.txt` 등으로 저장합니다.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

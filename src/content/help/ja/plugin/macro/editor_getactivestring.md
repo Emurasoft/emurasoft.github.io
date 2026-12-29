@@ -1,6 +1,6 @@
 # Editor\_GetActiveString
 
-アクティブな文字列を取得します。このインライン関数を使うか、または [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) メッセージを直接送ることができます。
+マウス ポインターの位置にあるアクティブな文字列 (URL やメール アドレスなど) を取得します。アクティブな文字列がない場合、または高速ビュー モードの場合は、空の文字列になります。このインライン関数を使うか、または [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) メッセージを直接送ることができます。
 
 ```cpp
 int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
@@ -22,7 +22,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 例
 
-次の例では、カーソル位置にある単語やリンクなどの文字列を表示します。
+次の例では、マウス ポインターの位置にあるリンクを表示します。マウス ポインターをリンクの上に置いたまま、ショートカット キーで実行してください。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

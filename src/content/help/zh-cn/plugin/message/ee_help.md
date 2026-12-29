@@ -12,7 +12,7 @@ wParam = 0
 
 `szPageURL`
 
-指定要显示的帮助页面的 URL。
+指定帮助页面相对于帮助顶层的路径，例如 `plugin/index.html`。不能使用完整的 URL。如果此参数为 NULL，则显示帮助的首页。
 
 ## 返回值
 

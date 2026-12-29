@@ -29,6 +29,8 @@ lParam = 0;
 | E\_SELECT\_COLUMN\_NOT\_FOUND | 선택 문자열에 지정한 열을 찾을 수 없습니다. |
 | E\_DIFFERENT\_CSV\_MODE | CSV 모드가 다릅니다. |
 | E\_NOT\_MDI | 탭을 사용하도록 설정해야 합니다. |
+| E\_FILTER\_NOT\_SUPPORTED | 문서 중 하나에 필터가 적용되어 있습니다. |
+| E\_INVALIDARG | 플래그의 조합이 올바르지 않습니다. |
 | E\_WRITE\_TEMP\_FILE | 임시 파일 쓰기 오류입니다. |
 | E\_ABORT | 사용자가 중단했습니다. |
 | E\_FAIL | 지정되지 않은 오류입니다. |

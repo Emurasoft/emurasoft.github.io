@@ -40,11 +40,11 @@ typedef struct _TEMP_INFO {
 
 `ptInitialCaret`
 
-초기 커서 위치를 지정합니다.
+초기 커서 위치를 논리 좌표로 지정합니다. 커서를 이동하지 않으려면 두 멤버를 모두 INT\_MIN으로 설정하십시오.
 
 `nID`
 
-임시 텍스트를 활성화하거나 닫을 때 ID를 지정합니다.
+임시 텍스트를 활성화하거나, 저장하거나, 닫을 때 ID를 지정합니다.
 
 `nEncoding`
 
@@ -58,10 +58,10 @@ typedef struct _TEMP_INFO {
 | --- | --- |
 | TEMP\_INFO\_OPEN | nID가 0이면 임시 텍스트를 엽니다. nID가 0이 아니면 기존 임시 텍스트를 활성화합니다. |
 | TEMP\_INFO\_CLOSE | nID로 지정한 임시 텍스트를 닫습니다. |
-| TEMP\_INFO\_SAVE | nID로 지정한 임시 텍스트를 저장합니다. |
-| TEMP\_INFO\_NO\_ID | ID를 설정하지 않고 임시 텍스트를 엽니다. 이 플래그로 연 문서는 사용자가 **파일** 메뉴에서 **다른 이름으로 저장**을 선택하면 파일로 저장할 수 있습니다. |
+| TEMP\_INFO\_SAVE | nID로 지정한 임시 텍스트가 수정되었으면 저장합니다. |
+| TEMP\_INFO\_NO\_ID | ID를 설정하지 않고 임시 텍스트를 엽니다. 이 플래그로 연 문서는 사용자가 **파일** 메뉴에서 **다른 이름으로 저장**을 선택하면 파일로 저장할 수 있습니다. 제목과 아이콘은 무시됩니다. |
 
-[EVENT\_TEMP\_SAVING](../event/index) 이벤트에서 nID로 지정한 임시 텍스트가 닫히는 중이면 이 필드는 TEMP\_INFO\_QUIT입니다. [EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지는 TEMP\_INFO\_QUIT를 무시합니다.
+[EVENT\_TEMP\_SAVING](../event/index) 이벤트에서 이 필드는 텍스트가 저장될 때 0, 텍스트가 닫히는 중이어서 저장될 때 TEMP\_INFO\_CLOSED, nID로 지정한 임시 텍스트가 닫힐 때 TEMP\_INFO\_QUIT입니다. TEMP\_INFO\_QUIT이면 `pszTempText`는 NULL입니다. [EE\_EDIT\_TEMP](../message/ee_edit_temp) 메시지는 TEMP\_INFO\_QUIT를 무시합니다.
 
 ## 버전
 

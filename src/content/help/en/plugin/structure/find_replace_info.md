@@ -30,11 +30,14 @@ typedef struct _FIND_REPLACE_INFO {
 | FLAG\_FIND\_BOOKMARK | Sets bookmarks on lines where the string is matched. |
 | FLAG\_FIND\_CASE | Matches cases. |
 | FLAG\_FIND\_COUNT | Counts the occurrences of the matched string. |
-| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the Extract results. Must combine with FLAG\_FIND\_EXTRACT and FLAG\_FIND\_OUTPUT\_DISPLAY. Window Tabs must be enabled. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | Creates a table of frequent strings from the Extract results. Must be combined with FLAG\_FIND\_EXTRACT and either FLAG\_FIND\_LINE\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. Window Tabs must be enabled. |
 | FLAG\_FIND\_EMBEDDED\_NL | Matches embedded newlines in CSV documents and does not match other newlines. |
 | FLAG\_FIND\_EOL | The regular expression ‘$’ can match the end of the selection. |
 | FLAG\_FIND\_ESCAPE | Uses escape sequences. |
 | FLAG\_FIND\_EXTRACT | Extracts matched lines to a new document. |
+| FLAG\_FIND\_FILENAMES\_ONLY | Extracts only file names. Must be combined with FLAG\_FIND\_EXTRACT. Cannot be combined with FLAG\_FIND\_LINE\_ONLY or FLAG\_FIND\_MATCHED\_ONLY. |
+| FLAG\_FIND\_LINE\_ONLY | Extracts only the whole lines containing the searched string. This has the same value as FLAG\_FIND\_OUTPUT\_DISPLAY. Must be combined with FLAG\_FIND\_EXTRACT. |
+| FLAG\_FIND\_MATCHED\_ONLY | Extracts only the matched strings. Must be combined with FLAG\_FIND\_EXTRACT. |
 | FLAG\_FIND\_FUZZY | Uses fuzzy matching. |
 | FLAG\_FIND\_LOOKAROUND | Looks around during selection only regular-expression searches. |
 | FLAG\_FIND\_NEXT | Searches the string downward from the cursor position. If this flag is not set, searches the string upward. |
@@ -65,11 +68,11 @@ typedef struct _FIND_REPLACE_INFO {
 
 `nCount`
 
-\[out\] Returns the number of occurrences when nFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER, or FLAG\_REPLACE\_ALL.
+\[out\] Returns the number of occurrences when nFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, or FLAG\_REPLACE\_ALL. This field is not set when the structure is an item of a batch. See `nTotalCount` of the [BATCH\_INFO](batch_info) or [BATCH\_GREP\_INFO](batch_grep_info) structure.
 
 `nMatchedLines`
 
-\[out\] Returns the number of matched lines when nFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, FLAG\_FIND\_FILTER, or FLAG\_REPLACE\_ALL.
+\[out\] Returns the number of matched lines when nFlags includes FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, FLAG\_FIND\_EXTRACT, or FLAG\_REPLACE\_ALL. This field is not set when the structure is an item of a batch. See `nTotalCount` of the [BATCH\_INFO](batch_info) or [BATCH\_GREP\_INFO](batch_grep_info) structure.
 
 ## Version
 

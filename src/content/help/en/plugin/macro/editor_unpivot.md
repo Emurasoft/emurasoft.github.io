@@ -32,6 +32,10 @@ Specifies the number of rows in the footer. The footer rows are not converted.
 
 The return value is a negative value if it fails.
 
+In Version 26.5.3 and earlier, the return value is S\_OK if the parameters are valid, even if the conversion itself fails.
+
+In Fast View mode, the return value is E\_NOTIMPL.
+
 ## Examples
 
 The following example converts the columns 2 to 4 of a table to lines with the columns `Month` and `Count`.

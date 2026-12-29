@@ -14,7 +14,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `szPageURL`
 
-표시할 도움말 페이지의 URL을 지정합니다.
+도움말의 최상위를 기준으로 한 도움말 페이지의 상대 경로를 지정합니다(예: `plugin/index.html`). 전체 URL은 사용할 수 없습니다. 이 매개 변수가 NULL이면 도움말의 첫 페이지가 표시됩니다.
 
 ## 반환 값
 
@@ -22,12 +22,12 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 예시
 
-다음 예시는 EmEditor가 도움말에 사용하는 설정으로 웹 페이지를 엽니다.
+다음 예시는 EmEditor 도움말의 플러그 인 참조를 엽니다.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_Help( hwndView, L"https://www.emeditor.com/" );
+	Editor_Help( hwndView, L"plugin/index.html" );
 }
 ```
 

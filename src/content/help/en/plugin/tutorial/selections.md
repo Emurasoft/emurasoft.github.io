@@ -16,7 +16,7 @@ Compare the first three types with `( nType & SEL_TYPE_MASK )`. `SEL_TYPE_MULTI`
 
 ## Replace Each Selection
 
-[`Editor_InsertStringW`](../macro/editor_insertstringw) changes all selections at once:
+[`Editor_InsertW`](../macro/editor_insertw) changes all selections at once:
 
 - A string without a newline replaces each of the selections.
 - If the string has as many lines as there are selections, each selection gets one line. In a box, each line of the box gets one line.
@@ -33,7 +33,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	pt = { 5, 2 };
 	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
 
-	Editor_InsertStringW( hwndView, L"X\nY\nZ", true );   // one line of the string for each line of the box
+	Editor_InsertW( hwndView, L"X\nY\nZ", true );   // one line of the string for each line of the box
 }
 ```
 
@@ -83,7 +83,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		std::vector<WCHAR> buf( nSize + 1 );
 		Editor_GetSelTextW( hwndView, nSize, buf.data() );
 		const std::wstring str = L"[" + std::to_wstring( i + 1 ) + L":" + buf.data() + L"]";
-		Editor_InsertStringW( hwndView, str.c_str(), true );
+		Editor_InsertW( hwndView, str.c_str(), true );
 	}
 	Editor_Info( hwndView, EI_COMBINE_HISTORY, FALSE );
 }
@@ -92,7 +92,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - The loop begins with the last selection, so a change does not move the selections that are still to be changed.
 - The fields of [`SEL_INFO`](../structure/sel_info) are logical coordinates (`POS_LOGICAL_W`).
 - `EI_COMBINE_HISTORY` combines the changes. One Undo restores the text.
-- `GetSelections` ignores a box. Read the text of a box with `Editor_GetSelTextW`, change its lines, and write them with `Editor_InsertStringW`.
+- `GetSelections` ignores a box. Read the text of a box with `Editor_GetSelTextW`, change its lines, and write them with `Editor_InsertW`.
 
 ## Select All Matches
 

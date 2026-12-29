@@ -319,7 +319,8 @@ GetProfileBinary( EEREG_CONFIG, szConfig, L"Cust", (LPBYTE)&cust, SIZE_OF_CUSTOM
 | `m_nCrLfWrite` | 0: 変更しない、1: CR+LF、2: CR のみ、3: LF のみ |
 | `m_nCheckFileChanged` | `CHECK_FILE_CHANGED_NONE`、`CHECK_FILE_CHANGED_PROMPT`、`CHECK_FILE_CHANGED_AUTO`、`CHECK_FILE_CHANGED_EXCLUSIVE` |
 | `m_bytePromptCrLf` | `PROMPT_CRLF_NONE`、`PROMPT_CRLF_PROMPT`、`PROMPT_CRLF_NO_BINARY` |
-| `m_byteDetectSV` | 1 (CSV)、2 (TSV)、4 (ユーザー定義区切り) の組み合わせ |
+| `m_byteDetectSV` | \[CSVフォーマット\] の一覧の最初の 8 つのフォーマットに、1 ビットずつ対応します。既定の一覧では、1 は CSV、2 は TSV、4 はユーザー定義区切りです |
+| `m_nMaxFindHilite` | \[検索色\] の数から 1 を引いた値です。-1 は、検索色を使用しないことを意味します |
 | `m_byteUntitled` | `UNTITLED_NAME` と `UNTITLED_NO_SEQ_NUM` の組み合わせ |
 | `m_byteDeleteSpaceEnd` | `DELETE_SPACE_END_NO`、`DELETE_SPACE_END_YES`、`DELETE_SPACE_END_EXCEPT_CURSOR` |
 | `m_bRenameBackup` | `RENAME_BACKUP_ENABLED`、`RENAME_BACKUP_DATETIME`、`BACKUP_ATTR_HIDDEN`、`BACKUP_ATTR_READONLY` の組み合わせ |

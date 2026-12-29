@@ -18,6 +18,8 @@ Specifies the pointer to the [SPLIT\_COLUMN\_INFO](../structure/split_column_inf
 
 The return value is a negative value if it fails.
 
+In Fast View mode, the return value is E\_NOTIMPL unless editing is enabled.
+
 ## Version
 
 Supported on Version 19.9 or later.

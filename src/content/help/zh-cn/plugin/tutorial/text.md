@@ -16,13 +16,13 @@ void CMyFrame::OnCommand( HWND hwndView )
 	std::wstring str = L"\"";
 	str += buf.data();
 	str += L"\"";
-	Editor_InsertStringW( hwndView, str.c_str(), true );
+	Editor_InsertW( hwndView, str.c_str(), true );
 }
 ```
 
 许多函数都这样使用：先以大小 0 调用函数，函数会返回缓冲区所需的大小，然后用该缓冲区再次调用。这种方法对任何长度的文本都是安全的。
 
-[`Editor_InsertStringW`](../macro/editor_insertstringw) 会替换所选文本。如果没有选择文本，则根据编辑器当前的模式进行插入或覆盖。[`Editor_InsertW`](../macro/editor_insertw) 始终进行插入。
+[`Editor_InsertW`](../macro/editor_insertw) 会替换所选文本；如果没有选择文本，则插入文本。[`Editor_InsertStringW`](../macro/editor_insertstringw) 的作用相同，但在改写模式下，它还会改写光标或选区后面的字符。
 
 ## 更改整个文本
 
@@ -41,7 +41,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		else strOut += *p;
 	}
 	Editor_ExecCommand( hwndView, EEID_EDIT_SELECT_ALL );
-	Editor_InsertStringW( hwndView, strOut.c_str(), true );
+	Editor_InsertW( hwndView, strOut.c_str(), true );
 }
 ```
 

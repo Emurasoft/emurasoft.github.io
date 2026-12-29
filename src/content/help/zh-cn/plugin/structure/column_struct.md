@@ -33,7 +33,7 @@ typedef struct _COLUMN_STRUCT {
 
 `yLines`
 
-指定要设置或检索的最大行数。如果为零，则没有限制。
+指定要设置或检索的行数。如果为零，则使用从 `yLineTop` 开始的所有行。`yLineTop` + `yLines` 不能大于文档的行数。
 
 `pBuf`
 

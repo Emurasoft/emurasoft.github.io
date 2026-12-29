@@ -34,7 +34,7 @@ Specifies the number of multiple lines.
 
 `pLevelData`
 
-Specifies an array of BYTE that specifies the outline levels.
+Specifies an array of BYTE that specifies the outline levels. The first level is 0, and the maximum level is 31.
 
 ## Version
 

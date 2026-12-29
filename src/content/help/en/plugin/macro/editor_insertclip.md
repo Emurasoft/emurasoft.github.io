@@ -19,17 +19,18 @@ Specifies the text to be inserted.
 
 `iPos`
 
-Specifies the old position in the Clipboard history.
+Specifies the position in the Clipboard history where the text is inserted. If the position does not exist, the text is added at the end.
 
 `nFlags`
 
-Specifies the format of the Clipboard to be inserted or removed.
+Specifies the format of the text to be inserted.
 
 | Value | Meaning |
 | --- | --- |
 | SEL\_TYPE\_CHAR | The Clipboard format is normal text. |
 | SEL\_TYPE\_LINE | The Clipboard format is lines of text. |
 | SEL\_TYPE\_BOX | The Clipboard format is vertical selection of text. |
+| SEL\_TYPE\_CELL | The Clipboard format is cells of a CSV document. |
 
 ## Return Values
 

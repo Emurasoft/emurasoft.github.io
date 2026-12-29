@@ -18,8 +18,10 @@ UINT_PTR Editor_GetSelTextA( HWND hwnd, UINT_PTR nBufferSize, LPSTR szBuffer );
 
 `szBuffer`
 
-指標至會接收文字的緩衝區。
+指標指向會接收文字的緩衝區。文字會使用文件編碼對應的 ANSI 代碼頁進行轉換，如果編碼是 Unicode (包括 UTF-8)，則使用系統 ANSI 代碼頁。不在代碼頁中的字元會遺失。若要檢索所有字元，請使用 Unicode 版本。
 
 ## 返回值
 
 如果 `nBufferSize` 為零，那麼以位元組為單位的返回值是一個會接收文字的緩衝區的必需大小。如果 `nBufferSize` 為非零，不使用返回值。
+
+如果沒有選取任何內容，所需的大小為 0。緩衝區必須足以容納全部文字。否則，緩衝區可能會接收空字串。

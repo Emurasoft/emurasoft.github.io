@@ -64,10 +64,11 @@ The return value is one of the following values.
 
 | Value | Meaning |
 | --- | --- |
-| S\_OK | Success. |
-| S\_FALSE | A macro error like a syntax error occurred. |
-| S\_EDIT\_TEMP | A macro error occurred but could not open the source code to edit because the source code is not in a text file. The caller should open the source file with the cursor position set according to the information provided by the pptErrorPos parameter. |
-| E\_FAIL | A fatal error occurred. |
+| S\_OK | The macro was run. If an error occurred in the macro, EmEditor displayed it in a dialog box, and the return value is also S\_OK. |
+| S\_EDIT\_TEMP | A macro error occurred, and the user clicked **Edit** in the dialog box, but the source code is not in a text file. The caller should open the source file with the cursor position set according to the information provided by the pptErrorPos parameter. |
+| E\_FAIL or another negative value | The macro could not be run. |
+
+Without MACRO\_SYNC\_ONLY, the function can return before the macro ends. The error position and the output string are then not returned.
 
 ## Examples
 
@@ -78,8 +79,11 @@ void CMyFrame::OnCommand( HWND hwndView )
 {
 	LPCWSTR pszMacro =
 		L"document.selection.SelectAll();\r\n"
-		L"const lines = document.selection.Text.split( \"\\r\\n\" );\r\n"
-		L"document.selection.Text = lines.sort().join( \"\\r\\n\" );\r\n";
+		L"const lines = document.selection.Text.split( /\\r\\n|\\r|\\n/ );\r\n"
+		L"const last = lines[lines.length - 1] === \"\" ? lines.pop() : null;\r\n"   // the text ends with a newline
+		L"lines.sort();\r\n"
+		L"if( last !== null )  lines.push( last );\r\n"
+		L"document.selection.Text = lines.join( \"\\r\\n\" );\r\n";
 	Editor_RunMacro( hwndView, RUN_TEXT | MACRO_SYNC_ONLY, MACRO_LANG_V8, NULL, pszMacro, NULL, NULL, NULL, NULL );
 }
 ```

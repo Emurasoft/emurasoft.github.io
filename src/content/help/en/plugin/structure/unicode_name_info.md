@@ -33,7 +33,7 @@ Specifies the source character or string.
 
 `cchSrc`
 
-Specifies the number of characters specified in `pstrSrc`.
+Specifies the number of characters specified in `pstrSrc`. If -1 is specified, `pstrSrc` must be null-terminated, and its length is used.
 
 ## Version
 

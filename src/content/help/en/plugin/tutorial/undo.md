@@ -55,7 +55,7 @@ The following example inserts a word, and removes it again if the user wants tha
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	Editor_InsertStringW( hwndView, L"Draft ", true );
+	Editor_InsertW( hwndView, L"Draft ", true );
 	if( MessageBoxW( hwndView, L"Remove the inserted text?", L"My Plug-in", MB_YESNO ) == IDYES ){
 		Editor_ExecCommand( hwndView, EEID_EDIT_UNDO );
 	}
@@ -71,7 +71,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 {
 	const BOOL bModified = Editor_GetModified( hwndView );
 	Editor_ExecCommand( hwndView, EEID_EDIT_SELECT_ALL );
-	Editor_InsertStringW( hwndView, L"The log is empty.", true );
+	Editor_InsertW( hwndView, L"The log is empty.", true );
 	Editor_EmptyUndoBuffer( hwndView );   // the user cannot undo the change
 	Editor_SetModified( hwndView, bModified );
 }

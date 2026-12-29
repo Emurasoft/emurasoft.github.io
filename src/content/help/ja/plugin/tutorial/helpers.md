@@ -48,10 +48,10 @@ inline UINT_PTR GetLineCount( HWND hwnd )
 	return Editor_GetLines( hwnd, POS_LOGICAL_W );
 }
 
-// 文字列を挿入する、または選択した文字列を置き換える
+// 文字列を挿入するか、選択テキストを置換する。後ろの文字列は上書きしない
 inline void InsertText( HWND hwnd, const std::wstring& str )
 {
-	Editor_InsertStringW( hwnd, str.c_str(), true );
+	Editor_InsertW( hwnd, str.c_str(), true );
 }
 
 inline void SelectAll( HWND hwnd )
@@ -121,11 +121,9 @@ public:
 
 ## 例
 
-次の例では、選択した文字列の文字の順序を逆にします。何も選択されていない場合は、文書全体の文字の順序を逆にします。
+次の例では、選択した文字列を大文字に変換します。何も選択されていない場合は、文書全体を大文字に変換します。
 
 ```cpp
-#include <algorithm>
-
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	std::wstring str = GetSelText( hwndView );
@@ -133,7 +131,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		str = GetText( hwndView );
 		SelectAll( hwndView );
 	}
-	std::reverse( str.begin(), str.end() );
+	if( !str.empty() )  CharUpperBuffW( str.data(), (DWORD)str.length() );
 	InsertText( hwndView, str );
 
 	const POINT_PTR pt = GetCursor( hwndView );

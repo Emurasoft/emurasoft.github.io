@@ -27,7 +27,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 例
 
-次の例では、開いているすべての文書の構成を Text に変更します。
+次の例では、すべてのタブの文書の構成を Text に変更します。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

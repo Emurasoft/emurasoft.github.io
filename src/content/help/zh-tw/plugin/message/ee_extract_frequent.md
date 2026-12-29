@@ -18,6 +18,8 @@ lParam = 0;
 
 如果發生錯誤，則返回值為負。
 
+必須啟用索引標籤。否則，函式會失敗。
+
 ## 版本
 
 支援 EmEditor Professional Version 21.9 或之後的版本。

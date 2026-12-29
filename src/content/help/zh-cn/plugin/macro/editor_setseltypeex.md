@@ -41,11 +41,7 @@ void Editor_SetSelTypeEx( HWND hwnd, BOOL bNeedAlways, UINT nSelType );
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	POINT_PTR pt;
-	Editor_GetCaretPos( hwndView, POS_VIEW, &pt );
-	Editor_SetSelTypeEx( hwndView, TRUE, SEL_TYPE_LINE | SEL_TYPE_KEYBOARD );
-	pt.y++;
-	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
+	Editor_SetSelTypeEx( hwndView, TRUE, SEL_TYPE_LINE );   // 如果没有选择任何内容，则选择当前行
 }
 ```
 

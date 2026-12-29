@@ -23,7 +23,7 @@ lParam = (LPARAM)0;
 | SEL\_TYPE\_NONE | 아무것도 선택되지 않았습니다. |
 | SEL\_TYPE\_CHAR | 문자가 선택되었습니다. |
 | SEL\_TYPE\_LINE | 줄이 선택되었습니다. |
-| SEL\_TYPE\_BOX | 상자가 선택되었습니다. |
+| SEL\_TYPE\_BOX | 세로 영역이 선택되었습니다. |
 | SEL\_TYPE\_KEYBOARD | 키보드로 선택되었습니다. |
 | SEL\_TYPE\_KEEP | 커서가 이동하는 동안 선택 영역이 유지됩니다. |
 | SEL\_TYPE\_MULTI | 다중 선택을 사용할 수 있습니다. |

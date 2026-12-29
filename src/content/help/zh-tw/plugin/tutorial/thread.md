@@ -11,19 +11,14 @@
 ## 範例
 
 ```cpp
-#include <thread>
-#include <atomic>
-
-static std::thread s_thread;
-static std::atomic<bool> s_bStop{ false };
 constexpr UINT WM_FINISHED = WM_APP + 1;
 
 // 此視窗會接收執行緒的訊息。此函式會再次在 EmEditor 的執行緒中執行。
 static LRESULT CALLBACK NotifyProc( HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam )
 {
 	if( msg == WM_FINISHED ){
-		if( s_thread.joinable() )  s_thread.join();
 		CMyFrame* pFrame = (CMyFrame*)GetWindowLongPtr( hwnd, GWLP_USERDATA );
+		if( pFrame->m_thread.joinable() )  pFrame->m_thread.join();
 		WCHAR sz[80];
 		swprintf_s( sz, L"The result is %d.", (int)lParam );
 		MessageBoxW( pFrame->m_hWnd, sz, L"My Plug-in", MB_OK );
@@ -34,7 +29,7 @@ static LRESULT CALLBACK NotifyProc( HWND hwnd, UINT msg, WPARAM wParam, LPARAM l
 
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_thread.joinable() )  return;   // 仍在執行
+	if( m_thread.joinable() )  return;   // 仍在執行
 	if( m_hwndNotify == NULL ){
 		WNDCLASS wc = { 0 };
 		wc.lpfnWndProc = NotifyProc;
@@ -45,11 +40,11 @@ void CMyFrame::OnCommand( HWND hwndView )
 		if( m_hwndNotify == NULL )  return;
 		SetWindowLongPtr( m_hwndNotify, GWLP_USERDATA, (LONG_PTR)this );
 	}
-	s_bStop = false;
+	m_bStop = false;
 	const HWND hwndNotify = m_hwndNotify;
-	s_thread = std::thread( [hwndNotify]() {
+	m_thread = std::thread( [this, hwndNotify]() {
 		int nResult = 0;
-		for( int i = 0; i < 100 && !s_bStop; i++ ){   // 耗時的工作
+		for( int i = 0; i < 100 && !m_bStop; i++ ){   // 耗時的工作
 			Sleep( 1 );
 			nResult += i;
 		}
@@ -60,8 +55,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 {
 	if( ( nEvent & EVENT_CLOSE_FRAME ) && m_hwndNotify != NULL ){
-		s_bStop = true;   // 執行緒必須在 DLL 卸載之前結束
-		if( s_thread.joinable() )  s_thread.join();
+		m_bStop = true;   // 執行緒必須在 DLL 卸載之前結束
+		if( m_thread.joinable() )  m_thread.join();
 		DestroyWindow( m_hwndNotify );
 		m_hwndNotify = NULL;
 		UnregisterClass( L"MyPluginNotify", EEGetInstanceHandle() );
@@ -69,11 +64,15 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 }
 ```
 
-請將這一行加入類別：
+請在 `MyPlugin.h` 中包含 `<thread>` 和 `<atomic>`，並將這些行加入類別：
 
 ```cpp
 HWND m_hwndNotify = NULL;
+std::thread m_thread;
+std::atomic<bool> m_bStop{ false };
 ```
+
+每個視窗都有自己的執行緒，因此關閉一個視窗不會停止另一個視窗的工作。
 
 執行緒執行期間，使用者可能會變更文字或選擇其他索引標籤。請保留文件的控制代碼 (`EI_GET_ACTIVE_DOC`)，並在寫入結果之前，檢查該文件是否仍是使用中的文件。
 

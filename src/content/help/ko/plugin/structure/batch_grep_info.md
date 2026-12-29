@@ -33,7 +33,7 @@ sizeof(BATCH\_GREP\_INFO)를 지정합니다.
 
 | 값 | 의미 |
 | --- | --- |
-| FLAG\_FIND\_COUNT\_FREQUENCY | 결과에서 자주 나오는 문자열의 표를 만듭니다. FLAG\_FIND\_OUTPUT\_DISPLAY와 함께 사용해야 합니다. |
+| FLAG\_FIND\_COUNT\_FREQUENCY | 결과에서 자주 나오는 문자열의 표를 만듭니다. FLAG\_FIND\_LINE\_ONLY 또는 FLAG\_FIND\_MATCHED\_ONLY 중 하나와 함께 사용해야 합니다. |
 | FLAG\_FIND\_IGNORE\_BINARY | 이진 파일을 무시합니다. |
 | FLAG\_FIND\_IGNORE\_FILES | `pszFilesToIgnore`로 지정한 파일 또는 폴더를 무시합니다. |
 | FLAG\_FIND\_RECURSIVE | 지정한 경로의 하위 폴더에서도 검색합니다. |
@@ -44,6 +44,7 @@ sizeof(BATCH\_GREP\_INFO)를 지정합니다.
 | FLAG\_FIND\_OPEN\_FILTER | 지정한 문자열이 포함된 문서를 직접 열고 지정한 문자열을 필터로 설정합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OUTPUT과 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OUTPUT | 파일 내 찾기 결과를 출력 모음에 목록으로 표시합니다. FLAG\_FIND\_OPEN\_DIRECT 또는 FLAG\_FIND\_OPEN\_FILTER와 함께 사용할 수 없습니다. |
 | FLAG\_FIND\_OUTPUT\_ENCODING | 파일 이름에 인코딩 이름을 덧붙입니다. |
+| FLAG\_FIND\_MULTI | **파일에서 대량 찾기/바꾸기**를 수행합니다. 이 값을 지정하지 않으면 **파일에서 일괄 찾기/바꾸기**를 수행합니다. 바꿀 때는 이 플래그를 FLAG\_REPLACE\_KEEP\_OPEN과 함께 지정해야 하며, 창 탭을 사용하도록 설정해야 합니다. |
 | FLAG\_FIND\_SEPARATE\_CRLF | CR과 LF를 별도로 취급합니다. |
 | FLAG\_FIND\_SHOW\_IGNORED | 무시된 파일을 결과에 표시합니다. |
 | FLAG\_REPLACE\_BACKUP | 백업을 저장합니다. FLAG\_REPLACE\_KEEP\_OPEN과 함께 사용할 수 없습니다. |
@@ -90,8 +91,8 @@ sizeof(BATCH\_GREP\_INFO)를 지정합니다.
 | CODEPAGE\_932 | 일본어 Shift JIS |
 | CODEPAGE\_JIS | 일본어 JIS |
 | CODEPAGE\_EUC | 일본어 EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | 일본어 Shift JIS 및 JIS에서 변환합니다. |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 일본어 Shift JIS, JIS, EUC에서 변환합니다. |
+| CODEPAGE\_AUTO\_SJIS\_JIS | 일본어 Shift JIS 및 JIS를 감지합니다. |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 일본어 Shift JIS, JIS, EUC를 감지합니다. |
 | 기타 | 시스템에서 사용할 수 있는 모든 코드 페이지. |
 | CODEPAGE\_DETECT\_UNICODE | 유니코드를 감지합니다. 다른 값과 함께 사용할 수 있습니다. |
 | CODEPAGE\_DETECT\_UTF8 | UTF-8을 감지합니다. 다른 값과 함께 사용할 수 있습니다. |
@@ -113,4 +114,4 @@ sizeof(BATCH\_GREP\_INFO)를 지정합니다.
 
 ## 버전
 
-EmEditor Professional 버전 20.0 이상에서 지원됩니다.
+EmEditor Professional 버전 20.0 이상에서 지원됩니다. 단, `hr` 필드는 버전 20.6에서 추가되었습니다.

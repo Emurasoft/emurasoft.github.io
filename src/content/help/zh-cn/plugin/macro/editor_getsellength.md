@@ -14,7 +14,7 @@ UINT_PTR Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
 
 `nMaxLen`
 
-指定最大长度。如果长度超过此值，则返回该值。
+指定最大长度。如果长度超过此值，则返回该值。如果此参数为 0 或省略，则不限制长度。
 
 ## 返回值
 

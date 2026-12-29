@@ -14,7 +14,7 @@ UINT_PTR Editor_GetStatusA( HWND hwnd, LPCSTR szStatus, UINT_PTR nBufSize );
 
 `nBufSize`
 
-用字元數指定緩衝區大小來檢索字串，包括終止空字元。您能指定 0，如果 `szStatus` 為空。如果緩衝區大小不夠， `szStatus` 不會接收字串。
+用位元組數指定檢索字串的緩衝區的大小，包括終止空字元。如果 `szStatus` 為 NULL，您必須指定 0。如果緩衝區大小不夠，返回值為 0，而且緩衝區的內容無效。
 
 `szStatus`
 

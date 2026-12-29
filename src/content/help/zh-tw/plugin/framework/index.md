@@ -28,6 +28,8 @@
 | `BOOL DisableAutoComplete( HWND hwndView )` | [EP\_DISABLE\_AUTO\_COMPLETE](../plugin_message/ep_disable_auto_complete) |
 | `LRESULT UserMessage( HWND hwndView, WPARAM wParam, LPARAM lParam )` | [EP\_USER\_MSG](../plugin_message/ep_user_msg) |
 
+您的類別也可以具有函式 `LRESULT SyncNow( HWND hwnd, UINT nFlags )`。EmEditor 會透過 [EP\_SYNC\_NOW](../plugin_message/ep_sync_now) 呼叫它。如果類別沒有此函式，框架會傳回 0。
+
 類別也必須具有[所需的成員變數](../member_variables/index)中的常數。
 
 ## CETLFrame 的成員

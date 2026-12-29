@@ -66,7 +66,7 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 `anColumns`
 
-0 で始まるインデックスを含む整数の配列を指定します。
+0 で始まる列のインデックスを昇順に含む整数の配列を指定します。
 
 `nNumOfColumns`
 

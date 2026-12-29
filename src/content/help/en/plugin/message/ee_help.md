@@ -13,7 +13,7 @@ wParam = 0
 
 `szPageURL`
 
-Specifies the URL of the Help page to display.
+Specifies the path of the Help page, relative to the top of the Help, for example `plugin/index.html`. A full URL cannot be used. If this parameter is NULL, the first page of the Help is displayed.
 
 ## Return Values
 

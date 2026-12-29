@@ -18,7 +18,7 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `nIndex`
 
-색을 가져올 인덱스를 지정합니다. bFind가 FALSE이면 인덱스는 MAX\_SMART\_COLOR보다 작아야 합니다.
+색을 가져올 인덱스를 지정합니다. bFind가 FALSE이면 인덱스는 MAX\_SMART\_COLOR보다 작아야 합니다. bFind가 TRUE이면 인덱스 0은 찾기의 색이고, 1 이상은 강조 표시된 검색 문자열의 색입니다.
 
 `pclrText`
 

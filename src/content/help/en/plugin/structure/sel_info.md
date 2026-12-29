@@ -29,7 +29,7 @@ Specifies the ending position of the selection.
 
 `ptCaret`
 
-Specifies the cursor position of the selection.
+Specifies the cursor position of the selection. When you set a selection, this must be a position from `ptStart` to `ptEnd`.
 
 The positions are logical coordinates (POS\_LOGICAL\_W) and begin at 0.
 

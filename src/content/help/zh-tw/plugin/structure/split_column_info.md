@@ -67,7 +67,7 @@ typedef struct _SPLIT_COLUMN_INFO {
 
 `anColumns`
 
-指定包含從 0 開始的欄的索引的整數陣列。
+指定以遞增順序包含從 0 開始的欄的索引的整數陣列。
 
 `nNumOfColumns`
 

@@ -14,12 +14,12 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nLogicalLine`
 
-Specifies a logical line.
+Specifies a zero-based logical line.
 
 ## Return Values
 
 The return value is the outline level for the specified logical line. If an
-error occurs, the return value will be -1. An error also occurs if the document is very large (EI\_IS\_LARGE\_DOC returns TRUE).
+error occurs, the return value will be -1. An error also occurs if the document is opened in disk-based mode (EI\_IS\_LARGE\_DOC returns TRUE) or in Fast View mode.
 
 ## Examples
 

@@ -81,7 +81,9 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 ## 返回值
 
-返回值是 HRESULT：如果消息成功，则为 S\_OK (0)；如果失败，则为错误值。
+返回值是 HRESULT：如果消息成功，则为 S\_OK (0)；如果列未被移动或复制（例如，`iColumnTo` 位于该范围内），则为 S\_FALSE (1)；如果失败，则为错误值。
+
+在快速查看模式下，除非启用了编辑或操作是选择列，否则返回值为 E\_NOTIMPL。
 
 ## 示例
 

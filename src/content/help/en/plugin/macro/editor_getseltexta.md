@@ -19,10 +19,12 @@ including the NULL character.
 
 `szBuffer`
 
-Pointer to the buffer that will receive the text.
+Pointer to the buffer that will receive the text. The text is converted using the ANSI code page for the encoding of the document, or the system ANSI code page if the encoding is Unicode (including UTF-8). Characters that are not in the code page are lost. To retrieve all characters, use the Unicode version.
 
 ## Return Values
 
 If `nBufferSize` is zero, the return value is the required size, in
 bytes, for a buffer that can receive the text. If `nBufferSize` is not
 zero, the return value is not used.
+
+If nothing is selected, the required size is 0. The buffer must be large enough for the whole text. Otherwise, it can receive an empty string.

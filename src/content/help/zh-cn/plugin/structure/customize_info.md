@@ -319,7 +319,8 @@ GetProfileBinary( EEREG_CONFIG, szConfig, L"Cust", (LPBYTE)&cust, SIZE_OF_CUSTOM
 | `m_nCrLfWrite` | 0：不更改，1：CR+LF，2：仅 CR，3：仅 LF |
 | `m_nCheckFileChanged` | `CHECK_FILE_CHANGED_NONE`、`CHECK_FILE_CHANGED_PROMPT`、`CHECK_FILE_CHANGED_AUTO`、`CHECK_FILE_CHANGED_EXCLUSIVE` |
 | `m_bytePromptCrLf` | `PROMPT_CRLF_NONE`、`PROMPT_CRLF_PROMPT`、`PROMPT_CRLF_NO_BINARY` |
-| `m_byteDetectSV` | 1 (CSV)、2 (TSV) 和 4（用户定义的分隔符）的组合 |
+| `m_byteDetectSV` | **CSV 格式** 列表中前八个格式各对应一个位。在默认列表中，1 是 CSV，2 是 TSV，4 是用户定义的分隔符 |
+| `m_nMaxFindHilite` | **搜索高亮** 的数量减 1。-1 表示不使用搜索高亮 |
 | `m_byteUntitled` | `UNTITLED_NAME` 和 `UNTITLED_NO_SEQ_NUM` 的组合 |
 | `m_byteDeleteSpaceEnd` | `DELETE_SPACE_END_NO`、`DELETE_SPACE_END_YES`、`DELETE_SPACE_END_EXCEPT_CURSOR` |
 | `m_bRenameBackup` | `RENAME_BACKUP_ENABLED`、`RENAME_BACKUP_DATETIME`、`BACKUP_ATTR_HIDDEN` 和 `BACKUP_ATTR_READONLY` 的组合 |

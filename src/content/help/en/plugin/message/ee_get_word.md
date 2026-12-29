@@ -22,8 +22,7 @@ Pointer to the buffer that will receive the text.
 
 ## Return Values
 
-If `nBufferSize` is zero, the return value is the required size, in characters,
-for a buffer that can receive the text. If `nBufferSize` is not zero, the return value is not used.
+The return value is the required size, in characters including the terminating NULL character, for a buffer that can receive the text. If `nBufferSize` is smaller than this size, the buffer does not receive the whole word, and it can be empty.
 
 ## Version
 

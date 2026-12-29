@@ -27,11 +27,11 @@ Specifies a combination of the following values.
 
 `szString`
 
-Specifies the string to be inserted. The string is converted to Unicode using the code page of the document.
+Specifies the string to be inserted. The string is converted to Unicode using the ANSI code page for the encoding of the document. If the encoding is Unicode (including UTF-8), or in Fast View mode, the system ANSI code page is used.
 
 ## Return Values
 
-The return value is S\_OK.
+The return value is S\_OK, even if the document is read-only and nothing is inserted. In Fast View mode, the return value is E\_NOTIMPL if editing is not enabled, or another error value if the string cannot be inserted.
 
 ## Version
 

@@ -18,7 +18,7 @@ Specifies a message text to be displayed on the status bar.
 
 `nFlags`
 
-Specifies a combination of the following values. This parameter is available only if `EE_STRICT` is defined before plugin.h is included.
+Specifies one of STATUS\_FLAG\_NONE, STATUS\_FLAG\_MESSAGE, STATUS\_FLAG\_WARNING, and STATUS\_FLAG\_ERROR. You can combine it with STATUS\_FLAG\_ERASE\_SHORTLY. This parameter is available only in C++.
 
 | Value | Meaning |
 | --- | --- |

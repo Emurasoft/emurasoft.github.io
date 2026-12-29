@@ -16,7 +16,7 @@ lParam = 0;
 
 ## 返回值
 
-如果消息成功，返回值为 S\_OK。否则，返回值为表示错误的 HRESULT 值。如果 `pInfo` 为 NULL 或其 `cbSize` 成员无效，返回值为 E\_INVALIDARG。
+如果消息成功，返回值为 S\_OK；如果没有任何更改，返回值为 S\_FALSE。否则，返回值为表示错误的 HRESULT 值。如果 `pInfo` 为 NULL 或其 `cbSize` 成员无效，返回值为 E\_INVALIDARG。
 
 ## 版本
 

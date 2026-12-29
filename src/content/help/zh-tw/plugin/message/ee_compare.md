@@ -24,6 +24,9 @@ lParam = 0;
 | E\_DOCUMENT\_2\_NOT\_FOUND | 找不到第二個文件。 |
 | E\_FAIL | 未指定的錯誤。 |
 | E\_NOT\_MDI | 必須啟用 Tab。 |
+| E\_ABORT | 被使用者中止。 |
+| E\_INVALIDARG | 旗標的組合無效。 |
+| S\_OK | 已重設比較 (COMPARE\_RESET)。 |
 | S\_DIFF | 兩個文件不相同。 |
 | S\_MATCHED | 兩個文件相同。 |
 | S\_MATCHED\_IGNORED | 除了被忽略的地方外，兩個文件是相同的。 |

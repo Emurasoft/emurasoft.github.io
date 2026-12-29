@@ -34,7 +34,7 @@ typedef struct _GET_LINE_INFO {
 
 `yLine`
 
-取得したいテキストの行番号を指定します。
+取得したいテキストの行番号を指定します。最初の行は 0 です。
 
 `byteCrLf`
 

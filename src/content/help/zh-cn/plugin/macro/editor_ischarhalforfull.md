@@ -54,7 +54,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	gli.cch = Editor_GetLineW( hwndView, &gli, NULL );
 	std::vector<WCHAR> buf( gli.cch + 1 );
 	Editor_GetLineW( hwndView, &gli, buf.data() );
-	if( buf[pt.x] == L'\0' )  return;   // 行的末尾
+	if( (UINT_PTR)pt.x + 1 >= gli.cch )  return;   // 行尾，或行尾之后（虚拟空间）
 
 	WCHAR sz[80];
 	swprintf_s( sz, L"The width is %d.", Editor_IsCharHalfOrFull( hwndView, buf[pt.x] ) );

@@ -53,6 +53,8 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 }
 ```
 
+If the user selects **Undo**, `EVENT_CHANGE` comes again, and the example replaces the text again. The user cannot undo such a change. Do this only if the text must never contain the old characters.
+
 ## Do the Work When EmEditor Is Idle
 
 Some events come for each key. Only remember that something was changed, and do the work when `EVENT_IDLE` comes.

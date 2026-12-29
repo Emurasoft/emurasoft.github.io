@@ -33,7 +33,7 @@ typedef struct _OUTLINE_ARRAY_INFO {
 
 `pLevelData`
 
-アウトライン レベルを指定する BYTE 配列を指定します。
+アウトライン レベルを指定する BYTE の配列を指定します。最初のレベルは 0、最大のレベルは 31 です。
 
 ## バージョン
 

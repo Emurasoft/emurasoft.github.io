@@ -152,6 +152,10 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 			m_nBarID = 0;
 		}
 	}
+	if( nEvent & EVENT_CLOSE_FRAME ){
+		if( m_nBarID != 0 )  Editor_CustomBarClose( m_hWnd, m_nBarID );   // 플러그 인이 언로드되는 중입니다
+		UnregisterClass( L"MyPluginWebBar", EEGetInstanceHandle() );
+	}
 	if( m_nBarID == 0 )  return;
 	if( nEvent & ( EVENT_CHANGE | EVENT_DOC_SEL_CHANGED | EVENT_FILE_OPENED ) )  m_bUpdate = true;
 	if( ( nEvent & EVENT_IDLE ) && m_bUpdate )  UpdateWeb();

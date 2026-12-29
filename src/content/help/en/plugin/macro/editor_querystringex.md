@@ -14,12 +14,11 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nCmdID`
 
-Specifies an integer indicating the Command ID to execute. Only following commands can be used. See the
+Specifies the command ID of the string to retrieve. The following commands can be used. Other command lists, such as External Tools, recently closed files, pinned files and folders, favorites, markers, and the Clipboard history, also return their strings. See the
 **[Command Reference](../../cmd/index)** for details.
 
-|     |     |     |
-| --- | --- | --- |
 | nID | Command Name | Return Value |
+| --- | --- | --- |
 | 4609 through 4609 + 63 | [**List of Recent Documents**](../../cmd/file/file_mru_file1) | file path and name |
 | 4864 through 4864 + 63 | [**List of Recent Files to Insert**](../../cmd/insert/file_mru_insert1) | file path and name |
 | 4992 through 4992 + 63 | [**List of Recent Folders**](../../cmd/file/file_mru_folder1) | file path and name |
@@ -35,7 +34,7 @@ Specifies the buffer to retrieve the string.
 
 `cchBuf`
 
-Specifies the size of the buffer in characters.
+Specifies the size of the buffer in characters. The buffer must have at least MAX\_PATH characters.
 
 `nFlags`
 

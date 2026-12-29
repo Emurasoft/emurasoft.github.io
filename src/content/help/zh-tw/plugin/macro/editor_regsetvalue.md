@@ -46,7 +46,7 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 
 `lpData`
 
-被儲存的資料。對於 REG\_SZ 類型，字串必須是以 null 結尾。如果該參數是 NULL,由 pszValue 參數指向的值會被移除。
+被儲存的資料。對於 REG\_SZ 類型，字串必須是以 null 結尾。如果該參數是 NULL，由 pszValue 指定的值會被移除。在這種情況下，即使該值是其他類型，也請將 dwType 指定為 REG\_SZ，將 cbData 指定為 0。
 
 `cbData`
 

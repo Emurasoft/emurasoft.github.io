@@ -25,6 +25,8 @@ Specifies a string to set.
 
 The return value is 0 or positive if succeeded, or negative if failed.
 
+In Fast View mode, the return value is E\_NOTIMPL unless editing is enabled.
+
 ## Examples
 
 The following example writes the current date into the first cell of the second line. EmEditor adds quotation marks if they are necessary.

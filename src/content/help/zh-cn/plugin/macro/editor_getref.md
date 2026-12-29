@@ -14,7 +14,7 @@ int Editor_GetRef( HWND hwnd, ATOM atom );
 
 `atom`
 
-指定一个指定插件文件名的 atom。
+指定插件文件名（例如 `WordCount.dll`）的全局 atom (`GlobalAddAtom`)。如果插件不直接位于 PlugIns 文件夹中，请使用相对于该文件夹的路径。
 
 ## 返回值
 

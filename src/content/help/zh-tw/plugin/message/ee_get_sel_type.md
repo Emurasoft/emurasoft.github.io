@@ -23,7 +23,7 @@ lParam = (LPARAM)0;
 | SEL\_TYPE\_NONE | 沒有選取。 |
 | SEL\_TYPE\_CHAR | 字元被選取。 |
 | SEL\_TYPE\_LINE | 行被選取。 |
-| SEL\_TYPE\_BOX | 框被選取。 |
+| SEL\_TYPE\_BOX | 垂直選區被選取。 |
 | SEL\_TYPE\_KEYBOARD | 用鍵盤選取。 |
 | SEL\_TYPE\_KEEP | 移動游標時保持選取。 |
 | SEL\_TYPE\_MULTI | 可以使用多重選取。 |

@@ -45,11 +45,11 @@ typedef struct _CLIP_INFO {
 | CI\_ROTATE\_CLIP | クリップボード履歴を回転させます。 `iPos` が正の値の場合、最初の項目が最後に移動します。 `iPos` が負の値 (たとえば (UINT)-1) の場合、最後の項目が最初に移動します。 |
 | CI\_MOVE\_CLIP | クリップボード履歴にある指定の位置を別の位置に移動します。 |
 | CI\_GET\_CLIP\_TYPE | テキストを取得せずに、指定した位置のクリップボード フォーマットを `nFlags` フィールドに取得します。 |
-| CI\_CLIP\_AVAILABLE | クリップボード履歴にある指定した位置でテキストが利用できる場合、TRUE を返します。 `nFlags` に CI\_FLAG\_HTML を含む場合、HTML テキストが利用できる場合に TRUE を返します。 |
+| CI\_CLIP\_AVAILABLE | クリップボード履歴にある指定した位置でテキストが利用できる場合、TRUE を返します。 `nFlags` に CI\_FLAG\_HTML を含む場合、HTML テキストが利用できる場合に TRUE を返します。位置が存在しない場合は -1 を返すため、戻り値は TRUE と比較してください。 |
 
 `nFlags`
 
-nAction が CI\_INSERT\_CLIP または CI\_REMOVE\_CLIP の場合、この値は入力または消去されたクリップボード フォーマットで指定します。 nAction が CI\_GET\_CLIP または CI\_GET\_CLIP\_TYPE の場合、この値は実際のクリップボード フォーマットで満たされます。nAction が CI\_MOVE\_CLIP の場合、移動先の位置を指定します。そうでなければ、下記のフラグを除き、この値は 0 でなければなりません。フォーマットが必要な場合は下記の中の一つになります。
+nAction が CI\_INSERT\_CLIP の場合、この値には挿入するテキストのフォーマットを指定します。nAction が CI\_REMOVE\_CLIP の場合、項目を削除するには SEL\_TYPE\_CHAR を指定します。SEL\_TYPE\_LINE または SEL\_TYPE\_BOX を指定すると、そのフォーマットの項目は通常のテキストに変更され、削除されません。 nAction が CI\_GET\_CLIP または CI\_GET\_CLIP\_TYPE の場合、この値は実際のクリップボード フォーマットで満たされます。nAction が CI\_MOVE\_CLIP の場合、移動先の位置を指定します。そうでなければ、下記のフラグを除き、この値は 0 でなければなりません。フォーマットが必要な場合は下記の中の一つになります。
 
 | 値 | 説明 |
 | --- | --- |

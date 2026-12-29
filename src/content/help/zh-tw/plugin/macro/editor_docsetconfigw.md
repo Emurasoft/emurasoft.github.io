@@ -26,7 +26,7 @@ BOOL Editor_DocSetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 
 ## 範例
 
-以下範例會將所有開啟的文件的組態變更為 Text。
+以下範例會將所有索引標籤的文件的組態變更為 Text。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

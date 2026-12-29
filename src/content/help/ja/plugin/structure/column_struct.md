@@ -32,7 +32,7 @@ typedef struct _COLUMN_STRUCT {
 
 `yLines`
 
-設定または取得する行数の上限を指定します。0 を指定すると、制限はありません。
+設定または取得する行数を指定します。0 を指定すると、`yLineTop` 以降のすべての行が使用されます。`yLineTop` + `yLines` は、文書の行数を超えることはできません。
 
 `pBuf`
 

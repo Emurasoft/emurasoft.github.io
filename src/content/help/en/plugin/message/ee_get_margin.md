@@ -20,3 +20,5 @@ Returns the currently selected margin size. If the normal line margin size
 and the quoted line margin size are different, the larger margin will be
 returned. If lines are wrapped by the window size, the return value will
 depend on the current window size.
+
+If lines are not wrapped, the return value is not a margin. It depends on the widest line displayed so far.

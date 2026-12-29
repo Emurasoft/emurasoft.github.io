@@ -26,7 +26,7 @@ lParam = (LPARAM)lParam;
 | nCmd | 含義 | lParam | 返回值 |
 | --- | --- | --- | --- |
 | EI\_GET\_ENCODE | 檢索要儲存檔案的編碼方式。 | 不使用。 | (int)nCP<br> 編碼方式。 |
-| EI\_SET\_ENCODE | 設定一個儲存檔案的編碼方式。 | (UINT)nCP<br> 指定一個以 CODEPAGE\_ 為開始值的編碼方式。 | 不使用。 |
+| EI\_SET\_ENCODE | 設定一個儲存檔案的編碼方式。在快速檢視模式中沒有作用。 | (UINT)nCP<br> 指定一個以 CODEPAGE\_ 為開始值的編碼方式。 | 不使用。 |
 | EI\_GET\_SIGNATURE | 檢索是否要給 Unicode/UTF-8 檔案簽章。 | 不使用。 | (BOOL)bSignature<br> TRUE，簽章。 |
 | EI\_SET\_SIGNATURE | 設定是否要給 Unicode/UTF-8 檔案簽章。 | (BOOL)bSignature<br> TRUE，簽章。 | 不使用。 |
 | EI\_GET\_FONT\_CHARSET | 檢索一個要顯示的字元集。 | 不使用。 | (int)nCharset<br> 字元集。 |
@@ -40,7 +40,7 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_FILE\_NAMEW | 檢索目前的開啟的檔案名，用 Unicode 表示。如果路徑達到或超過 MAX\_PATH 個字元，則結果為空字串。對於長路徑，請使用 EI\_GET\_FILE\_NAME\_EX。 | (LPWSTR)szFileName<br> 指定一個指標指向緩衝區來檢索檔案名。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
 | EI\_SET\_FILE\_NAMEW | 重新命名目前開啟的檔案名。如果文件沒有標題，則重新命名文件標題而不儲存檔案。 | (LPCWSTR)pszName<br> 指定新名稱。 | (HRESULT)hr<br>如果失敗則返回負值。 |
 | EI\_IS\_PROPORTIONAL\_FONT | 檢索是否顯示的字型是成比例的。 | 不使用。 | (BOOL)bProportionalFont |
-| EI\_GET\_NEXT\_BOOKMARK | 尋找下一個書籤位置。 | (int)yLine<br> 指定一個要搜尋的起始邏輯行位置。-1 會從文件開始處搜尋。 | (int)yLine<br> 返回被搜尋的邏輯行。-1 會被返回如果沒有被尋找到任何符合的結果的話。 |
+| EI\_GET\_NEXT\_BOOKMARK | 尋找下一個書籤位置。 | (INT\_PTR)yLine<br> 指定一個邏輯行，從零開始。搜尋會從這一行的下一行開始。-1 會從文件開始處搜尋。 | (INT\_PTR)yLine<br> 返回找到的邏輯行。如果沒有找到，返回 -1。 |
 | EI\_GET\_HILITE\_FIND | 檢索被搜尋的字串是否被醒目提示。 | 不使用。 | (BOOL)bShowFindHilite |
 | EI\_SET\_HILITE\_FIND | 設定被搜尋的字串是否被醒目提示。 | (BOOL)bShowFindHilite | 不使用。 |
 | EI\_GET\_APP\_VERSIONA | 檢索版本名稱為一個 ANSI 字串。 | (LPSTR)szVersionName<br> 指定一個指標指向一個緩衝區來檢索版本字串。緩衝區必須是 MAX\_PATH 字元長度包括終止空字元。 | 不使用。 |
@@ -55,17 +55,17 @@ lParam = (LPARAM)lParam;
 | EI\_ZORDER\_TO\_DOC | 把一個文件的疊置順序 (z-order) 轉換為一個文件控制代碼。 | 指定從零開始的文件疊置順序。 | (HEEDOC)hDoc<br> 返回控制代碼到該文件中。 |
 | EI\_DOC\_TO\_ZORDER | 把一個文件控制代碼轉換為一個文件的疊置順序 (z-order)。 | 為該文件指定控制代碼。 | (int)nZOrder<br> 返回從零開始的文件疊置順序。 |
 | EI\_GET\_ACTIVE\_INDEX | 檢索使用中的文件的索引。 | (int)nFlag<br> FLAG\_TAB\_INDEX (0) 檢索標籤頁索引，FLAG\_REAL\_DOC\_INDEX (1) 檢索在分割視窗中唯一的個別文件之間的索引。 | (int)nIndex<br> 返回從零開始的文件索引。 |
-| EI\_SET\_ACTIVE\_INDEX | 啟用一個文件。 | 不使用。 | (BOOL)bSuccess<br> 如果成功，返回 TRUE；如果不成功，返回 FALSE。 |
-| EI\_GET\_FULL\_TITLEA | 在 ANSI 字串中，檢索文件的完整標題。 | (LPSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
-| EI\_GET\_FULL\_TITLEW | 在 Unicode 字串中，檢索文件的完整標題。 | (LPWSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
-| EI\_GET\_SHORT\_TITLEA | 在 ANSI 字串中，檢索文件的簡略標題。 | (LPSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
-| EI\_GET\_SHORT\_TITLEW | 在 Unicode 字串中，檢索文件的簡略標題。 | (LPWSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
-| EI\_GET\_SAVE\_AS\_TITLEA | 在 ANSI 字串中，檢索文件的完整路徑。如果文件未命名，則檢索空字串。 | (LPSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
-| EI\_GET\_SAVE\_AS\_TITLEW | 在 Unicode 字串中，檢索文件的完整路徑。如果文件未命名，則檢索空字串。 | (LPWSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
-| EI\_MOVE\_ORDER | 改變文件標籤頁順序。 | 指定從零開始的目標標籤頁索引。 | 不使用。 |
+| EI\_SET\_ACTIVE\_INDEX | 啟用由 iDoc 指定的文件。請與 [Editor\_DocInfo](../macro/editor_docinfo) 一起使用。 | 不使用。 | (BOOL)bSuccess<br> 如果成功，返回 TRUE；如果不成功，返回 FALSE。 |
+| EI\_GET\_FULL\_TITLEA | 在 ANSI 字串中，檢索文件的完整標題。如果文件已修改，標題會包含星號 (\*)。 | (LPSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
+| EI\_GET\_FULL\_TITLEW | 在 Unicode 字串中，檢索文件的完整標題。如果文件已修改，標題會包含星號 (\*)。 | (LPWSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
+| EI\_GET\_SHORT\_TITLEA | 在 ANSI 字串中，檢索文件的簡略標題。如果文件已修改，標題會包含星號 (\*)。 | (LPSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
+| EI\_GET\_SHORT\_TITLEW | 在 Unicode 字串中，檢索文件的簡略標題。如果文件已修改，標題會包含星號 (\*)。 | (LPWSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
+| EI\_GET\_SAVE\_AS\_TITLEA | 在 ANSI 字串中，檢索文件的完整路徑。如果文件未命名，則檢索其名稱，例如「未命名-1」。若要檢查文件是否未命名，請使用 EI\_GET\_UNTITLED。 | (LPSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
+| EI\_GET\_SAVE\_AS\_TITLEW | 在 Unicode 字串中，檢索文件的完整路徑。如果文件未命名，則檢索其名稱，例如「未命名-1」。若要檢查文件是否未命名，請使用 EI\_GET\_UNTITLED。 | (LPWSTR)szTitle<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
+| EI\_MOVE\_ORDER | 移動由 iDoc 指定的文件的索引標籤。 | 指定目標索引標籤的索引，從零開始。 | 不使用。 |
 | EI\_CLOSE\_DOC | 關閉文件。 | 不使用。 | (BOOL)bSuccess<br> 如果成功，返回 TRUE；如果不成功，返回 FALSE。 |
 | EI\_SAVE\_DOC | 如果文件已修改且不是唯讀，則儲存文件。如果文件未命名，會出現 **另存新檔** 對話方塊。 | 不使用。 | 不使用。 |
-| EI\_GET\_CURRENT\_FOLDER | 檢索目前工作資料夾。 | (LPWSTR)szDir<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
+| EI\_GET\_CURRENT\_FOLDER | 檢索使用中的文件的資料夾。如果文件未命名，則檢索組態的初始資料夾，如果沒有初始資料夾，則檢索空字串。 | (LPWSTR)szDir<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
 | EI\_IS\_LARGE\_DOC | 檢索文件是否以磁碟式模式開啟。在此模式下，EmEditor 會將文字保留在磁碟上，以減少記憶體使用量。 | 不使用。 | (BOOL)bLarge<br> 如果文件以磁碟式模式開啟，則返回 TRUE，否則返回 FALSE。 |
 | EI\_USE\_INI | 檢索是否用 INI 檔案，而不是登錄。 | 不使用。 | (BOOL)bIni<br> 返回 TRUE 如果用 INI 檔案，或 FALSE 如果用登錄。 |
 | EI\_GET\_LANGUAGE | 檢索目前的為使用者介面選取的語言。 | (LPWSTR)szFolder<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | (UINT)nLangID<br> 返回目前的被選取的語言 ID。 |
@@ -82,27 +82,27 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_DISCARD\_UNDO | 檢索旗標，為了指出是否要 EmEditor 丟棄復原資訊來提高取代，插入或刪除的速度。 | 不使用。 | (BOOL)bDiscardUndo<br>返回旗標。 |
 | EI\_SET\_DISCARD\_UNDO | 設定旗標，為了指出是否要 EmEditor 丟棄復原資訊來提高取代，插入或刪除的速度。 | (BOOL)bDiscardUndo<br>旗標。 | 不使用。 |
 | EI\_GET\_HEADING\_LINES | 檢索標題的行數（非捲動區域）。 | 不使用。 | (int)nHeadingLines |
-| EI\_SET\_HEADING\_LINES | 設定標題的行數（非捲動區域）。 | (int)nHeadingLines | 不使用。 |
-| EI\_GET\_NARROWING\_TOP | 檢索僅編輯選定區域的首行（y 坐標）。-1 表示未設定僅編輯選定區域。 | 不使用。 | (int)nNarrowingTop |
-| EI\_SET\_NARROWING\_TOP | 設定僅編輯選定區域的首行（y 坐標）。-1 表示未設定僅編輯選定區域。 | (int)nNarrowingTop | 不使用。 |
-| EI\_GET\_NARROWING\_BOTTOM | 檢索僅編輯選定區域的末行（y 坐標）。-1 表示未設定僅編輯選定區域。 | 不使用。 | (int)nNarrowingBottom |
-| EI\_SET\_NARROWING\_BOTTOM | 設定僅編輯選定區域的末行（y 坐標）。-1 表示未設定僅編輯選定區域。 | (int)nNarrowingBottom | 不使用。 |
+| EI\_SET\_HEADING\_LINES | 設定標題的行數（非捲動區域）。 | (int)nHeadingLines<br> 0 到 MAX\_COL\_HEADINGS (8)。 | 不使用。 |
+| EI\_GET\_NARROWING\_TOP | 檢索僅編輯選定區域的首行（從零開始的邏輯行）。-1 表示未設定僅編輯選定區域。 | 不使用。 | (int)nNarrowingTop |
+| EI\_SET\_NARROWING\_TOP | 設定僅編輯選定區域的首行（從零開始的邏輯行）。-1 會關閉僅編輯選定區域。在快速檢視模式中沒有作用。 | (int)nNarrowingTop | 不使用。 |
+| EI\_GET\_NARROWING\_BOTTOM | 檢索僅編輯選定區域的底部。此值是僅編輯選定區域最後一行的下一行（從零開始的邏輯行）。-1 表示未設定僅編輯選定區域。 | 不使用。 | (int)nNarrowingBottom |
+| EI\_SET\_NARROWING\_BOTTOM | 設定僅編輯選定區域的底部。此值是僅編輯選定區域最後一行的下一行（從零開始的邏輯行）。-1 會關閉僅編輯選定區域。在快速檢視模式中沒有作用。 | (int)nNarrowingBottom | 不使用。 |
 | EI\_SET\_HILITE\_FILTER | 使用上次使用的尋找資訊設定篩選。僅能用於使用中的文件。 | 不使用。 | 不使用。 |
 | EI\_GET\_CSV | 檢索目前的 CSV 模式的索引，如果不是 CSV 模式，則返回 -1。 | 不使用。 | (int)iCSV |
-| EI\_GET\_PRINT\_PAGES | 檢索目前指定列印的頁數。僅能用於使用中的文件。 | (BOOL)bSelOnly<br>指定是否僅計算選取區域的頁數。 | (int)nPages |
+| EI\_GET\_PRINT\_PAGES | 檢索目前選擇的印表機的頁數。僅能用於使用中的文件。快速檢視模式不支援。 | (BOOL)bSelOnly<br>指定是否僅計算選取區域的頁數。 | (int)nPages |
 | EI\_GET\_COMBINE\_HISTORY | 檢索能顯示是否要在復原記錄中把下個變更與上一個變更合併為一個的旗標。 | 不使用。 | (BOOL)bCombine |
 | EI\_GET\_CELL\_MODE | 檢索旗標，顯示選取模式是否是儲存格選取模式。 | 不使用。 | (BOOL)bCellMode |
 | EI\_SET\_CELL\_MODE | 設定旗標，顯示選取模式是否是儲存格選取模式。 | (BOOL)bCellMode | 不使用。 |
 | EI\_GET\_UNTITLED | 檢索顯示文件是否未命名的旗標。 | 不使用。 | (BOOL)bUntitled |
 | EI\_GET\_DPI | 檢索目前的監視器的 DPI 值。 | 不使用。 | (long)nDPI |
 | EI\_GET\_FILTER\_VISIBLE\_LINES\_ABOVE | 檢索用篩選器符合的行以上的可見行數。 | 不使用。 | (long)nLines |
-| EI\_SET\_FILTER\_VISIBLE\_LINES\_ABOVE | 設定用篩選器符合的行以上的可見行數。這個值也會成為其他文件的預設值，並儲存到設定中。 | (long)nLines | 不使用。 |
+| EI\_SET\_FILTER\_VISIBLE\_LINES\_ABOVE | 設定用篩選器符合的行以上的可見行數。這個值也會成為其他文件的預設值，並儲存到設定中。 | (long)nLines<br> 0 到 MAX\_FILTER\_VISIBLE\_LINES\_ABOVE (20)。 | 不使用。 |
 | EI\_GET\_FILTER\_VISIBLE\_LINES\_BELOW | 檢索用篩選器符合的行以下的可見行數。 | 不使用。 | (long)nLines |
-| EI\_SET\_FILTER\_VISIBLE\_LINES\_BELOW | 設定用篩選器符合的行以下的可見行數。這個值也會成為其他文件的預設值，並儲存到設定中。 | (long)nLines | 不使用。 |
+| EI\_SET\_FILTER\_VISIBLE\_LINES\_BELOW | 設定用篩選器符合的行以下的可見行數。這個值也會成為其他文件的預設值，並儲存到設定中。 | (long)nLines<br> 0 到 MAX\_FILTER\_VISIBLE\_LINES\_BELOW (20)。 | 不使用。 |
 | EI\_GET\_DPI\_OPTIONS | 檢索與螢幕相關的選項。目前只支援 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED。當設定 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED 時，EmEditor 會在 DPI 變更時調整視窗的大小。 | 不使用。 | (long)nFlags |
 | EI\_SET\_DPI\_OPTIONS | 設定與螢幕相關的選項。目前只支援 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED。當設定 DPI\_OPTIONS\_RESIZE\_WHEN\_DPI\_CHANGED 時，EmEditor 會在 DPI 變更時調整視窗的大小。 | (long)nFlags | 不使用。 |
 | EI\_GET\_REGISTERED\_NAME | 檢索註冊名稱，顯示在「關於」對話方塊中。 如果產品未註冊，將檢索空字串。 | (LPWSTR)szName<br>指定要檢索字串的緩衝區。 緩衝區必須為 MAX\_REG\_NAME 字元長度，包括終止 NULL 字元。 | 不使用。 |
-| EI\_VALIDATE\_CSV | 驗證CSV文件和輸出錯誤，並可選擇地調整分隔符位置。 | (int)nFlags<br>您可以指定 VALIDATE\_ADJUST\_COLUMNS，VALIDATE\_QUIET，VALIDATE\_ADJUST\_VISIBLE\_ONLY，VALIDATE\_DETECT\_NL，VALIDATE\_QUIET\_IF\_NO\_ERROR，VALIDATE\_ADJUST\_ENLARGE\_ONLY，VALIDATE\_DETECT\_CSV，VALIDATE\_ASYNC 和 VALIDATE\_NO\_STATUS\_MSG 的組合。 | (int)nResults<br>返回值是 CSV\_ADJUSTED，CSV\_NL\_EMBEDDED，CSV\_ABORT，CSV\_INVALID\_QUOTES，CSV\_INCONSISTENT\_COLUMNS，CSV\_NOT\_CSV，CSV\_ASYNC\_SUCCESS 和 CSV\_ASYNC\_RUNNING 的組合。返回值為 0 表示沒有錯誤。 |
+| EI\_VALIDATE\_CSV | 驗證 CSV 文件並輸出錯誤，並可選擇調整分隔符號的位置。在快速檢視模式中不會檢查各行。 | (int)nFlags<br>您可以指定 VALIDATE\_ADJUST\_COLUMNS，VALIDATE\_QUIET，VALIDATE\_ADJUST\_VISIBLE\_ONLY，VALIDATE\_DETECT\_NL，VALIDATE\_QUIET\_IF\_NO\_ERROR，VALIDATE\_ADJUST\_ENLARGE\_ONLY，VALIDATE\_DETECT\_CSV，VALIDATE\_ASYNC 和 VALIDATE\_NO\_STATUS\_MSG 的組合。 | (int)nResults<br>返回值是 CSV\_ADJUSTED，CSV\_NL\_EMBEDDED，CSV\_ABORT，CSV\_INVALID\_QUOTES，CSV\_INCONSISTENT\_COLUMNS，CSV\_NOT\_CSV，CSV\_ASYNC\_SUCCESS 和 CSV\_ASYNC\_RUNNING 的組合。返回值為 0 表示沒有錯誤。 |
 | EI\_GET\_CLIENT\_RECT\_NO\_BARS | 檢索編輯器檢視的坐標，不包括捲軸和迷你地圖佔用的區域。 | (RECT\*)pRect | 如果成功，返回 TRUE；如果失敗，返回 FALSE。 |
 | EI\_REFRESH\_COMMON\_SETTINGS | 載入常用設定並重新整理 EmEditor 視窗。 | 不使用。 | 不使用。 |
 | EI\_GET\_NEWLINE\_CODE | 檢索文件中使用的新行字元碼。 | 不使用。 | 返回 FLAG\_CR\_AND\_LF，FLAG\_CR\_ONLY，FLAG\_LF\_ONLY，或 FLAG\_NEWLINE\_MIXED。 |
@@ -124,22 +124,22 @@ lParam = (LPARAM)lParam;
 | EI\_GET\_HIDE\_QUOTES | 檢索一個旗標，該旗標指示在 CSV 儲存格選取模式下是否啟用了「隱藏引號」顯示畫面。 | 不使用。 | (BOOL)bHideQuotes |
 | EI\_SET\_HIDE\_QUOTES | 設定一個旗標，該旗標指示在 CSV儲存格選取模式下是否啟用了「隱藏引號」顯示畫面。 | (BOOL)bHideQuotes | 不使用。 |
 | EI\_ENABLE\_WM\_CHAR | 內部使用。 | 不使用。 | 內部使用。 |
-| EI\_GET\_SYNC | 檢索同步資料夾的路徑。 | (LPWSTR)szDir<br>指定用於檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長，包括終止的 NULL 字元。 | 返回 SYNC\_SETTINGS\_SEND、SYNC\_SETTINGS\_RECEIVE 和 SYNC\_VIA\_NETWORK\_FOLDER 的組合。在這台電腦加入同步資料夾之前，不包含 SYNC\_SETTINGS\_SEND。如果未啟用外掛程式的同步，則返回 0。 |
+| EI\_GET\_SYNC | 檢索同步資料夾的路徑。 | (LPWSTR)szDir<br>指定用於檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長，包括終止的 NULL 字元。 | 返回 SYNC\_SETTINGS\_SEND、SYNC\_SETTINGS\_RECEIVE 和 SYNC\_VIA\_NETWORK\_FOLDER 的組合。在這台電腦加入同步資料夾之前，不包含 SYNC\_SETTINGS\_SEND。如果未啟用外掛程式的同步、無法存取同步資料夾，或 szDir 為 NULL，則返回 0。 |
 | EI\_GET\_SPLIT | 檢索分割狀態。 | 不使用。 | 返回以下值之一：SPLIT\_NONE，SPLIT\_HORZ，SPLIT\_VERT，SPLIT\_BOTH，SPLIT\_2\_HORZ，或 SPLIT\_2\_VERT。 |
-| EI\_GET\_SUM | 檢索所選內容中包含的數字的總和以及次數。 | (SUM\_INFO\*)pSumInfo<br>cbSize 成員必須設定為 sizeof(SUM\_INFO)。 | 如果 cbSize 有效並且有使用中的檢視，則返回 TRUE，否則返回 FALSE。如果無法計算總和，其他成員不會被變更。 |
+| EI\_GET\_SUM | 檢索所選內容中包含的數字的總和以及個數。僅能用於使用中的文件。 | (SUM\_INFO\*)pSumInfo<br>cbSize 成員必須設定為 sizeof(SUM\_INFO)。 | 如果 cbSize 有效並且有使用中的檢視，則返回 TRUE，否則返回 FALSE。如果無法計算總和，其他成員不會被變更。 |
 | EI\_GET\_CONFIG | 檢索選取的組態名稱。 | 指定指向緩衝區的指標以檢索組態名稱。緩衝區的長度必須為 MAX\_CONFIG\_NAME 指定的字元，包括終止 NULL 字元。 | 不使用。 |
 | EI\_SET\_CONFIG | 對指定組態的變更。 | 指定一個組態名稱。 | (BOOL)bSuccess |
 | EI\_SAVE\_FILE | 儲存一個文件。 | 指定完整的檔案路徑名稱。 | (BOOL)bSuccess |
 | EI\_INDEX\_TO\_DOC\_REAL | 將文件索引轉換為文件控制代碼。與 EI\_INDEX\_TO\_DOC 不同，此命令計算在分割視窗中唯一的單個文件。 | 指定從零開始的文件索引。 | (HEEDOC)hDoc<br>返回文件的控制代碼。 |
 | EI\_DOC\_TO\_INDEX\_REAL | 將文件控制代碼轉換為文件索引。與 EI\_DOC\_TO\_INDEX 不同，此命令計算在分割視窗中唯一的單個文件。 | 指定文件的控制代碼。 | (int)nIndex<br>返回從零開始的文件索引。 |
-| EI\_GET\_TITLE | 檢索目前的文件的標題。 | (STRING\_BUF\*)pStringBuf<br> 指定指標指向一個檢索標題的 [STRING\_BUF](../structure/string_buf) 結構。如果為 0，返回值是所需的緩衝區大小。 | (size\_t)cch<br>如果 lParam 為 0，返回所需的緩衝區大小 (以字元為單位，包括終止空字元)。否則，不使用。 |
+| EI\_GET\_TITLE | 檢索由 EI\_SET\_TITLE 設定的標題。如果沒有設定標題，則檢索空字串。若要檢索 EmEditor 顯示的標題，請使用 EI\_GET\_FULL\_TITLEW 或 EI\_GET\_SHORT\_TITLEW。 | (STRING\_BUF\*)pStringBuf<br> 指定指標指向一個檢索標題的 [STRING\_BUF](../structure/string_buf) 結構。如果為 0，返回值是所需的緩衝區大小。 | (size\_t)cch<br>如果 lParam 為 0，返回所需的緩衝區大小 (以字元為單位，包括終止空字元)。否則，不使用。 |
 | EI\_SET\_TITLE | 設定目前的文件的標題。標題可能包含由換行符 (\\n) 分隔的長標題和短標題。 | (LPCWSTR)pszTitle<br> 指定一個新標題。 | (HRESULT)hr<br>如果失敗，則返回負值。 |
 | EI\_SET\_WEB | 設定網頁瀏覽器的旗標。 | (UINT)nFlags<br> 指定 FLAG\_OPEN\_WEB、FLAG\_CLOSE\_WEB 和 FLAG\_FOCUS\_WEB 的組合。 | 不使用。 |
 | EI\_OPEN\_WEB | 開啟指定 URL 的網站。 | (LPCWSTR)pszURL<br> 指定一個 URL。 | (BOOL)bSuccess<br> 如果成功，返回 TRUE；如果不成功，返回 FALSE。 |
 | EI\_GET\_MARKDOWN\_PREVIEW | 檢索是否設定了 Markdown 設計檢視。 | 不使用。 | (BOOL)bMarkdownPreview<br> 如果為 TRUE，則是 Markdown 設計檢視 |
 | EI\_SET\_MARKDOWN\_PREVIEW | 設定是否使用 Markdown 設計檢視。 | (BOOL)bMarkdownPreview<br> 如果為 TRUE，則是 Markdown 設計檢視 | 不使用。 |
 | EI\_IS\_CHATAI\_INSTALLED | 檢索是否安裝了 ChatAI 外掛程式。 | 不使用。 | (BOOL)bInstalled<br>如果已安裝 ChatAI 外掛程式，則為 TRUE |
-| EI\_RESET\_BOOKMARK | 重設文件中指定的書籤或所有開啟的文件中的所有書籤。 | (INT\_PTR)y<br>指定要重設書籤的行號，如果為 -1，則重設所有開啟的文件中的所有書籤。 | 不使用。 |
+| EI\_RESET\_BOOKMARK | 重設文件中指定的書籤或所有開啟的文件中的所有書籤。 | (INT\_PTR)y<br> 指定要重設書籤的邏輯行，從零開始。如果為 -1，則重設所有開啟的文件中的所有書籤。 | 不使用。 |
 | EI\_BRING\_CUSTOM\_BAR\_TOP | 將指定的自訂列置於頂部。 | (HWND)hwndClient<br>指定用戶端視窗 | (int)iCustomBar<br>指定自訂列的位置，如果未找到則為 -1。 |
 | EI\_GET\_FAST\_VIEW | 獲取文件是否處於快速檢視模式（僅限 EmEditor Professional 26.3 或更高版本）。 | 不使用。 | (BOOL)bFastView<br> 如果文件處於快速檢視模式，則為 TRUE。 |
 | EI\_GET\_FAST\_VIEW\_DIFF\_PATH | 檢索檔案的快速檢視模式差異檔路徑（僅限 EmEditor Professional 26.4 或更高版本）。如果找不到該檔案的差異檔，則檢索 **儲存差異** 命令將會儲存差異檔的路徑。 | (FAST\_VIEW\_DIFF\_PATH\_INFO\*)pInfo<br> 指定一個指標指向 [FAST\_VIEW\_DIFF\_PATH\_INFO](../structure/fast_view_diff_path_info) 結構。 | (size\_t)cch<br> 路徑的長度（以字元為單位，不包括終止空字元），失敗時為 0。 |
@@ -148,7 +148,7 @@ lParam = (LPARAM)lParam;
 
 `iDoc`
 
-指定目標文件的索引。應當指定一個從 1 開始的索引在 wParam 參數的高字處。如果 wParam 參數的高字處指定了 0，那麼目前使用中的文件就會成為目標文件。根據不同的 nCmd，這個參數也有可能不被使用。如果是這個情況，那麼 wParam 的高字一定是 0。
+指定目標文件的索引標籤的索引。應當在 wParam 參數的高字處指定一個從 1 開始的索引。如果該索引標籤在分割視窗中有兩個文件，則以使用中的文件為目標文件。如果 wParam 參數的高字處指定了 0，那麼目前使用中的文件就會成為目標文件。根據不同的 nCmd，這個參數也有可能不被使用。如果是這個情況，那麼 wParam 的高字一定是 0。
 
 `lParam`
 

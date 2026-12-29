@@ -19,7 +19,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `iColumn`
 
-検索したい列のインデックスを指定します。-1 を指定すると行全体から検索します。-2 を指定すると xBegin と xEnd
+検索したい列を、0 を基底とするインデックスで指定します。-1 を指定すると行全体から検索します。-2 を指定すると `xBegin` と `xEnd`
 パラメーターによってテキストの開始位置と終了位置を指定します。
 
 `nFlags`
@@ -40,7 +40,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | FLAG\_FIND\_LOGICAL\_OR | 複数レベルのフィルターの場合、以前のレベルに論理和 (論理 OR) でフィルターを実行します。 |
 | FLAG\_FIND\_LINK\_FILE | `szFilter` が改行で分割された複数の検索文字列を含むリンク ファイルへのファイルのパスであることを指定します。行にタブ文字が含まれている場合、検索文字列はタブを含まない最初の文字列になります。 `szFilter` は EmEditor インストール パスからの相対パスにすることができます。%USERPROFILE% などの環境変数を含むこともできます。 |
 | FLAG\_FIND\_MATCH\_NL | 指定する改行コードに一致します。このフラグは、FLAG\_FIND\_CR\_LF、FLAG\_FIND\_CR\_ONLY、FLAG\_FIND\_LF\_ONLY、または FLAG\_FIND\_NL\_OTHERS と一緒に指定します。 |
-| FLAG\_FIND\_NEGATIVE | フィルター ツール バーを表示して指定する文字列に一致する行を除外します。 |
+| FLAG\_FIND\_NEGATIVE | 指定する文字列に一致する行を除外します。 |
 | FLAG\_FIND\_NL\_OTHERS | 改行コードが存在しない行に一致します。これらの行には、ファイルの最終行、および改行コードなしで次の行に続く非常に長い行が含まれます。このフラグは、FLAG\_FIND\_MATCH\_NL と一緒に指定する必要があります。 |
 | FLAG\_FIND\_NUMBER\_RANGE | [数値範囲表現](../../howto/search/number_range_syntax) に一致します。このフラグは、FLAG\_FIND\_ESCAPE または FLAG\_FIND\_REG\_EXP と一緒に指定することはできません。 |
 | FLAG\_FIND\_ONLY\_WORD | 単語のみを検索します。 |

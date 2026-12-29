@@ -29,7 +29,7 @@ typedef struct _SEL_INFO {
 
 `ptCaret`
 
-指定所选内容的光标位置。
+指定所选内容的光标位置。设置选区时，它必须是从 `ptStart` 到 `ptEnd` 之间的位置。
 
 位置是逻辑坐标 (POS\_LOGICAL\_W)，从 0 开始。
 

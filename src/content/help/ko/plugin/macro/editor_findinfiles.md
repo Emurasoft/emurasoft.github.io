@@ -6,7 +6,7 @@
 BOOL Editor_FindInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 ```
 
-이 인라인 함수는 plugin.h를 포함하기 전에 `EE_STRICT`를 정의한 경우에만 사용할 수 있습니다.
+이 인라인 함수는 C++에서만 사용할 수 있습니다.
 
 ## 매개 변수
 
@@ -20,11 +20,11 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 ## 반환 값
 
-사용자가 중단하면 FALSE를 반환하고, 그렇지 않으면 TRUE를 반환합니다.
+성공하면 TRUE를 반환하고, 사용자가 중단하거나 오류가 발생하면 FALSE를 반환합니다.
 
 ## 예시
 
-다음 예시는 폴더의 `*.txt` 파일에서 `TODO`를 찾고 결과를 새 문서에 표시합니다.
+다음 예시는 폴더의 `*.txt` 파일에서 `TODO`를 찾고, 결과를 현재 창에서 현재 문서 대신 표시합니다.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

@@ -46,7 +46,7 @@ lpData 매개 변수가 가리키는 데이터의 유형을 지정하려면 다�
 
 `lpData`
 
-저장할 데이터입니다. REG\_SZ 유형의 경우 문자열은 null로 끝나야 합니다. 이 매개 변수가 NULL이면 pszValue 매개 변수가 가리키는 값이 제거됩니다.
+저장할 데이터입니다. REG\_SZ 유형의 경우 문자열은 null로 끝나야 합니다. 이 매개 변수가 NULL이면 pszValue로 지정한 값이 제거됩니다. 이 경우 값이 다른 유형이더라도 dwType에는 REG\_SZ를, cbData에는 0을 지정하십시오.
 
 `cbData`
 

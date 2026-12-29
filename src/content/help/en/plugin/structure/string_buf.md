@@ -21,7 +21,7 @@ Specifies the size of the buffer in characters.
 
 ## Examples
 
-Set `pBuf` and `cchBuf` before you send the message. The buffer must be large enough for the whole path. EmEditor does not return the necessary size, so use a buffer of 32768 characters. The following example shows the path of the document on the status bar.
+Set `pBuf` and `cchBuf` before you send the message. The buffer must be large enough for the whole path. With EI\_GET\_FILE\_NAME\_EX, EmEditor does not return the necessary size, so use a buffer of 32768 characters. With EI\_GET\_TITLE, send the message with lParam set to 0 first to retrieve the necessary size. The following example shows the path of the document on the status bar.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

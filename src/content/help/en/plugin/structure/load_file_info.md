@@ -57,8 +57,8 @@ Specifies a code page by which a file is opened.
 | CODEPAGE\_932 | Japanese Shift JIS |
 | CODEPAGE\_JIS | Japanese JIS |
 | CODEPAGE\_EUC | Japanese EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | Converts from Japanese Shift JIS and JIS. |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Converts from Japanese Shift JIS、JIS、EUC. |
+| CODEPAGE\_AUTO\_SJIS\_JIS | Detects Japanese Shift JIS and JIS. |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | Detects Japanese Shift JIS, JIS, and EUC. |
 | Others | All code pages you can use by system. |
 
 `bDetectUnicode`
@@ -84,7 +84,7 @@ Specifies a combination of the following values.
 | Value | Meaning |
 | --- | --- |
 | LFI\_ALLOW\_ASYNC\_OPEN | Allows a file to be opened asynchronously. |
-| LFI\_ALLOW\_NEW\_WINDOW | Opens a file in a new window. |
+| LFI\_ALLOW\_NEW\_WINDOW | Opens the file in a new tab or window. Without this flag, the file replaces the active document, and EmEditor asks the user to save this document if it is modified. |
 | LFI\_USE\_DISK\_MODE | Uses the disk-based mode when opening a file. |
 | LFI\_DONT\_USE\_DISK\_MODE | Doesn't use the disk-based mode when opening a file. If neither LFI\_USE\_DISK\_MODE nor LFI\_DONT\_USE\_DISK\_MODE is specified, EmEditor automatically selects to use the disk-based mode depending on the size of the file that is about to be opened. |
 | LFI\_DONT\_ADD\_RECENT | Doesn't add the file path to the recent file list. |

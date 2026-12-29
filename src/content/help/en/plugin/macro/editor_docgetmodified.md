@@ -7,7 +7,7 @@ BOOL Editor_DocGetModified( HWND hwnd, int iDoc );
 BOOL Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 ```
 
-The overload with `hDoc` is available only if `EE_STRICT` is defined before plugin.h is included.
+The overload with `hDoc` is available only in C++.
 
 ## Parameters
 
@@ -36,9 +36,9 @@ The following example displays the number of modified documents.
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	int nModified = 0;
-	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_REAL_DOC_INDEX );
 	for( int i = 0; i < nDocs; i++ ){
-		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC_REAL, i );
 		if( Editor_DocGetModified( hwndView, hDoc ) )  nModified++;
 	}
 	WCHAR sz[80];

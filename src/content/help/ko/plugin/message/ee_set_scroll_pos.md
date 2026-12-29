@@ -12,7 +12,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 `bCanMoveCursor`
 
-이 매개 변수가 TRUE이고 [**스크롤링으로 커서 이동** 체크 박스](../../dlg/properties/scroll/index)가 선택되어 있으면 커서 위치도 이동합니다. 이 매개 변수가 FALSE이면 커서 위치는 이동하지 않습니다.
+이 매개 변수가 TRUE이고 [**스크롤링으로 커서 이동** 체크 박스](../../dlg/properties/scroll/index)가 선택되어 있으면 커서 위치도 이동합니다. 텍스트가 선택되어 있거나 빠른 보기 모드이면 커서 위치는 이동하지 않습니다. 이 매개 변수가 FALSE이면 커서 위치는 이동하지 않습니다.
 
 `pptPos`
 

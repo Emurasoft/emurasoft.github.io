@@ -26,7 +26,7 @@ Pointer to the
 
 TRUE if the specified selection information is set. The
 return value is FALSE if the selection is not multiple selection mode or an
-error occurs in the function.
+error occurs in the function. The return value is also FALSE in Fast View mode.
 
 ## Examples
 

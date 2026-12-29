@@ -50,11 +50,11 @@ nFlags 멤버에 HISTORY\_INSERT\_STRING이 포함되어 있으면 이 멤버는
 
 `nChar`
 
-nFlags 멤버에 HISTORY\_BACK\_SPACE 또는 HISTORY\_DELETE\_CHAR가 포함되어 있으면 이 멤버에는 제거된 문자가 들어 있습니다.
+유형이 HISTORY\_INSERT\_CHAR이면 이 멤버에는 삽입된 문자가 들어 있습니다. 유형이 HISTORY\_BACK\_SPACE 또는 HISTORY\_DELETE\_CHAR이면 이 멤버에는 제거된 문자가 들어 있습니다.
 
 `pszString`
 
-nFlags 멤버에 HISTORY\_DELETE\_STRING이 포함되어 있으면 이 멤버에는 제거된 문자열이 들어 있습니다.
+유형이 HISTORY\_DELETE\_STRING이면 이 멤버에는 제거된 문자열이 들어 있습니다. 유형이 HISTORY\_INSERT\_STRING이면 이 멤버에 삽입된 문자열이 들어 있을 수 있지만, 일부 작업에서는 비어 있습니다. 삽입된 텍스트를 가져오려면 `ptTop`과 `ptBottom`을 사용하십시오.
 
 ## 버전
 

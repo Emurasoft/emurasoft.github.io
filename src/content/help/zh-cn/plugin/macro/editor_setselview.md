@@ -31,10 +31,12 @@ void Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	GET_LINE_INFO gli = { 0 };   // 第一行 (0)，使用显示坐标
-	const UINT_PTR nLen = Editor_GetLineW( hwndView, &gli, NULL ) - 1;
+	GET_LINE_INFO gli = { 0 };
+	gli.flags = FLAG_LOGICAL;   // 第一行 (0)
+	POINT_PTR ptLogical = { (LONG_PTR)Editor_GetLineW( hwndView, &gli, NULL ) - 1, 0 };
 	POINT_PTR ptStart = { 0, 0 };
-	POINT_PTR ptEnd = { (LONG_PTR)nLen, 0 };
+	POINT_PTR ptEnd;
+	Editor_LogicalToView( hwndView, &ptLogical, &ptEnd );   // 制表符是一个字符，但可能占多列
 	Editor_SetSelView( hwndView, &ptStart, &ptEnd );
 }
 ```

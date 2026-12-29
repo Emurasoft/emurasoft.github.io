@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPWSTR) psz;
 
 `nCmdID`
 
-Specifies an integer indicating the Command ID to execute. The following commands can be used. See the
+Specifies the command ID of the string to retrieve. The following commands can be used. See the
 **[Command Reference](../../cmd/index)** for details.
 
 | nID | Command Name | Return Value |

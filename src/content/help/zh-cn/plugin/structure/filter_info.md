@@ -30,14 +30,14 @@ typedef struct _FILTER_INFO {
 | FLAG\_FIND\_ESCAPE | 使用转义序列。 |
 | FLAG\_FIND\_KEEP\_PREVIOUS | 指定 EE\_FILTER 消息不会在应用新筛选前清除已存在的筛选记录。你可以在你要进行多个级别的筛选时，使用这个标志。 |
 | FLAG\_FIND\_LOGICAL\_OR | 指定一个逻辑或运算 (logical OR) 到之前的层级上在多层级筛选的情况下。 |
-| FLAG\_FIND\_NEGATIVE | 显示筛选工具栏并排除与指定字符串匹配的行。 |
+| FLAG\_FIND\_NEGATIVE | 排除与指定字符串匹配的行。 |
 | FLAG\_FIND\_ONLY\_WORD | 整个单词需匹配。 |
 | FLAG\_FIND\_REG\_EXP | 使用一个正则表达式。 |
 | FLAG\_FIND\_REMOVE\_LAST | 删除前一次添加的筛选级别。 |
 
 `iColumn`
 
-指定你想要搜索的文本的列索引，或指定 -1 如果你想要搜索整行。如果你要用字符数把开始以及结束的文本指定为 `xBegin` 和 `xEnd`，可以指定 -2。
+指定你想要搜索的文本的列索引（从零开始）。如果你想要搜索整行，请指定 -1。如果你要用 `xBegin` 和 `xEnd` 以字符为单位指定文本的开始和结束位置，请指定 -2。
 
 `pszFilter`
 

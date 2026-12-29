@@ -11,19 +11,14 @@
 ## 例
 
 ```cpp
-#include <thread>
-#include <atomic>
-
-static std::thread s_thread;
-static std::atomic<bool> s_bStop{ false };
 constexpr UINT WM_FINISHED = WM_APP + 1;
 
 // このウィンドウがスレッドからのメッセージを受け取る。この関数は EmEditor のスレッドで実行される。
 static LRESULT CALLBACK NotifyProc( HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam )
 {
 	if( msg == WM_FINISHED ){
-		if( s_thread.joinable() )  s_thread.join();
 		CMyFrame* pFrame = (CMyFrame*)GetWindowLongPtr( hwnd, GWLP_USERDATA );
+		if( pFrame->m_thread.joinable() )  pFrame->m_thread.join();
 		WCHAR sz[80];
 		swprintf_s( sz, L"The result is %d.", (int)lParam );
 		MessageBoxW( pFrame->m_hWnd, sz, L"My Plug-in", MB_OK );
@@ -34,7 +29,7 @@ static LRESULT CALLBACK NotifyProc( HWND hwnd, UINT msg, WPARAM wParam, LPARAM l
 
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	if( s_thread.joinable() )  return;   // まだ処理中
+	if( m_thread.joinable() )  return;   // まだ処理中
 	if( m_hwndNotify == NULL ){
 		WNDCLASS wc = { 0 };
 		wc.lpfnWndProc = NotifyProc;
@@ -45,11 +40,11 @@ void CMyFrame::OnCommand( HWND hwndView )
 		if( m_hwndNotify == NULL )  return;
 		SetWindowLongPtr( m_hwndNotify, GWLP_USERDATA, (LONG_PTR)this );
 	}
-	s_bStop = false;
+	m_bStop = false;
 	const HWND hwndNotify = m_hwndNotify;
-	s_thread = std::thread( [hwndNotify]() {
+	m_thread = std::thread( [this, hwndNotify]() {
 		int nResult = 0;
-		for( int i = 0; i < 100 && !s_bStop; i++ ){   // 時間のかかる処理
+		for( int i = 0; i < 100 && !m_bStop; i++ ){   // 時間のかかる処理
 			Sleep( 1 );
 			nResult += i;
 		}
@@ -60,8 +55,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 {
 	if( ( nEvent & EVENT_CLOSE_FRAME ) && m_hwndNotify != NULL ){
-		s_bStop = true;   // DLL がアンロードされる前にスレッドを終了する必要がある
-		if( s_thread.joinable() )  s_thread.join();
+		m_bStop = true;   // DLL がアンロードされる前にスレッドを終了する必要がある
+		if( m_thread.joinable() )  m_thread.join();
 		DestroyWindow( m_hwndNotify );
 		m_hwndNotify = NULL;
 		UnregisterClass( L"MyPluginNotify", EEGetInstanceHandle() );
@@ -69,11 +64,15 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 }
 ```
 
-クラスに次の行を追加します。
+`MyPlugin.h` で `<thread>` と `<atomic>` をインクルードし、クラスに次の行を追加します。
 
 ```cpp
 HWND m_hwndNotify = NULL;
+std::thread m_thread;
+std::atomic<bool> m_bStop{ false };
 ```
+
+ウィンドウごとに別のスレッドを使うため、1 つのウィンドウを閉じても、別のウィンドウの処理は止まりません。
 
 スレッドの実行中に、ユーザーが文書の内容を変更したり、別のタブを選択したりする場合があります。文書のハンドルを保存しておき (`EI_GET_ACTIVE_DOC`)、結果を書き込む前に、その文書がまだアクティブかどうかを確認してください。
 

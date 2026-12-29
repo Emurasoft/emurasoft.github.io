@@ -43,9 +43,9 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	UINT_PTR nTotal = 0;
-	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_REAL_DOC_INDEX );
 	for( int i = 0; i < nDocs; i++ ){
-		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC_REAL, i );
 		nTotal += Editor_DocGetLines( hwndView, hDoc, POS_LOGICAL_W );
 	}
 	WCHAR sz[80];

@@ -1,6 +1,6 @@
 # EE\_GET\_ACTIVE\_STRING
 
-检索活动字符串。你能明确地发送该消息或用 [Editor\_GetActiveString](../macro/editor_getactivestring) 内联函数。
+检索鼠标指针处的活动字符串（例如 URL 或邮件地址）。如果没有活动字符串，或者处于快速查看模式，则字符串为空。你能明确地发送该消息或用 [Editor\_GetActiveString](../macro/editor_getactivestring) 内联函数。
 
 ```cpp
 EE_GET_ACTIVE_STRING

@@ -27,7 +27,7 @@ The return value is not used.
 
 ## Examples
 
-The following example displays the configurations of all open documents.
+The following example displays the configurations of the documents of all tabs.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

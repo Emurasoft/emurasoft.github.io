@@ -44,38 +44,45 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 | 值 | 含义 |
 | --- | --- |
 | TEMP\_INFO\_OPEN | 打开一个临时文本。 |
-| TEMP\_INFO\_NO\_ID | 打开一个临时文本文件，不设置 ID。使用此标志打开的文档可以在用户选择 **“文件”** 菜单中的 **“另存为”** 时保存到文件中。 |
+| TEMP\_INFO\_NO\_ID | 打开一个临时文本文件，不设置 ID。使用此标志打开的文档可以在用户选择 **“文件”** 菜单中的 **“另存为”** 时保存到文件中。标题和图标会被忽略。 |
 
 ## 返回值
 
-返回值是新文档的 ID。
+返回值是新文档的 ID。如果失败或指定了 TEMP\_INFO\_NO\_ID，返回值是 0。
 
 ## 示例
 
 下面的示例在新标签页中打开插件的文本。用户保存该文档时，EmEditor 不会写入文件，而是通过 `EVENT_TEMP_SAVING` 将文本发送给插件。
 
 ```cpp
-static UINT s_nTempID = 0;
 static std::wstring s_strNote = L"Type a note here, and save it.";
 
 void CMyFrame::OnCommand( HWND hwndView )
 {
 	// 如果文档仍处于打开状态，则显示该文档。
-	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
-	s_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+	if( m_nTempID != 0 && Editor_ActivateTemp( hwndView, m_nTempID ) != 0 )  return;
+	m_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
 }
 
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 {
 	if( nEvent & EVENT_TEMP_SAVING ){
 		TEMP_INFO* pInfo = (TEMP_INFO*)lParam;
-		if( pInfo->nID == s_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
+		if( pInfo->nID == m_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
 			s_strNote = pInfo->pszTempText;
 			Editor_SetStatusW( hwndView, L"The note was saved." );
 		}
 	}
 }
 ```
+
+将以下行添加到类中：
+
+```cpp
+UINT m_nTempID = 0;
+```
+
+ID 只属于一个窗口，因此它是类的成员，而不是静态变量。
 
 此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
 

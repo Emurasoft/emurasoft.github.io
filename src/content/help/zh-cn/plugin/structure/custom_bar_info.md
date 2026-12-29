@@ -20,7 +20,7 @@ typedef struct _CUSTOM_BAR_INFO {
 
 `hwndCustomBar`
 
-\[out\] 当 EE\_CUSTOM\_BAR\_OPEN 消息成功时，到自定义分栏窗口上的句柄会被储存。
+\[out\] 当 EE\_CUSTOM\_BAR\_OPEN 消息成功时，自定义分栏窗口的句柄会被储存。如果同一个客户端窗口的自定义分栏已经打开，则不会储存。
 
 `hwndClient`
 

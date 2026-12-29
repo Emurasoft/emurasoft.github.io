@@ -18,7 +18,7 @@ Pointer to the [FIND\_REGEX\_INFO\_EX structure](../structure/find_regex_info_ex
 ## Return Values
 
 If a string that matches the specified regular expression is found, the return value is TRUE. If the specified regular expression is not found, the return value is FALSE. If the regular expression has a syntax error or another fatal error
-occurs, the return value is -1.
+occurs, the return value is negative.
 
 ## Version
 

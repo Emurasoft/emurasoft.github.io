@@ -28,6 +28,8 @@ Write `_ETL_IMPLEMENT` in one `.cpp` file. It creates the functions that create 
 | `BOOL DisableAutoComplete( HWND hwndView )` | [EP\_DISABLE\_AUTO\_COMPLETE](../plugin_message/ep_disable_auto_complete) |
 | `LRESULT UserMessage( HWND hwndView, WPARAM wParam, LPARAM lParam )` | [EP\_USER\_MSG](../plugin_message/ep_user_msg) |
 
+Your class can also have the function `LRESULT SyncNow( HWND hwnd, UINT nFlags )`. EmEditor calls it with [EP\_SYNC\_NOW](../plugin_message/ep_sync_now). If the class does not have it, the framework returns 0.
+
 The class must also have the constants of [CETLFrame Member Variables](../member_variables/index).
 
 ## Members of CETLFrame

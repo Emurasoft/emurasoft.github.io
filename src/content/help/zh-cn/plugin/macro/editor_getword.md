@@ -22,7 +22,7 @@ UINT_PTR Editor_GetWord( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 
 ## 返回值
 
-如果 `nBufferSize` 是零，返回值是能接收文本的缓冲区的必需的大小字符数。如果 `nBufferSize` 不是零，不使用返回值。
+返回值是接收文本所需的缓冲区大小（字符数，包括终止空字符）。如果 `nBufferSize` 小于此大小，缓冲区不会接收到整个单词，并且可能为空。
 
 ## 示例
 

@@ -12,7 +12,7 @@
 
 extern "C" void __stdcall OnCommand( HWND hwndView )
 {
-	Editor_InsertStringW( hwndView, L"Hello", true );
+	Editor_InsertW( hwndView, L"Hello", true );
 }
 
 extern "C" BOOL __stdcall QueryStatus( HWND hwndView, LPBOOL pbChecked )
@@ -97,7 +97,7 @@ fn to_utf16(text: &str) -> Vec<u16> {
 #[no_mangle]
 pub extern "system" fn OnCommand(hwnd_view: Hwnd) {
     let text = to_utf16("Hello from Rust");
-    unsafe { SendMessageW(hwnd_view, EE_INSERT_STRINGW, 0, text.as_ptr() as isize) };
+    unsafe { SendMessageW(hwnd_view, EE_INSERT_STRINGW, 1, text.as_ptr() as isize) };
 }
 
 #[no_mangle]

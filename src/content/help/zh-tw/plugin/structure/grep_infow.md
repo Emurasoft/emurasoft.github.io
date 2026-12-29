@@ -36,8 +36,8 @@ typedef struct _GREP_INFOW {
 | CODEPAGE\_932 | 日文 Shift JIS |
 | CODEPAGE\_JIS | 日文 JIS |
 | CODEPAGE\_EUC | 日文 EUC |
-| CODEPAGE\_AUTO\_SJIS\_JIS | 從日文 Shift JIS 和 JIS 轉換。 |
-| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 從日文 Shift JIS、JIS、EUC 轉換。 |
+| CODEPAGE\_AUTO\_SJIS\_JIS | 偵測日文 Shift JIS 和 JIS。 |
+| CODEPAGE\_AUTO\_SJIS\_JIS\_EUC | 偵測日文 Shift JIS、JIS 和 EUC。 |
 | Others | 系統上可用的任何字碼頁。 |
 | CODEPAGE\_DETECT\_UNICODE | 偵測 Unicode。能與另一個值進行組合。 |
 | CODEPAGE\_DETECT\_UTF8 | 偵測 UTF-8。能與另一個值進行組合。 |
@@ -58,6 +58,7 @@ typedef struct _GREP_INFOW {
 | FLAG\_FIND\_MATCHED\_ONLY | 僅將符合的字串顯示為結果。不能與 FLAG\_FIND\_FILENAMES\_ONLY 或 FLAG\_FIND\_LINE\_ONLY 合用。 |
 | FLAG\_FIND\_ONLY\_WORD | 符合整個單字。 |
 | FLAG\_FIND\_RECURSIVE | 在指定路徑的子資料夾中搜尋。 |
+| FLAG\_FIND\_SAVE\_HISTORY | 將搜尋的字串儲存到記錄中。 |
 | FLAG\_FIND\_REG\_EXP | 使用規則運算式。不能與 FLAG\_FIND\_ESCAPE 合用。 |
 | FLAG\_FIND\_OPEN\_DIRECT | 直接開啟包含指定字串的文件。不能與 FLAG\_FIND\_OPEN\_FILTER 或 FLAG\_FIND\_OUTPUT 合用。 |
 | FLAG\_FIND\_OPEN\_FILTER | 直接開啟包含指定字串的文件，並將指定字串設為篩選。不能與 FLAG\_FIND\_OPEN\_DIRECT 或 FLAG\_FIND\_OUTPUT 合用。 |
@@ -75,7 +76,7 @@ typedef struct _GREP_INFOW {
 
 `pszPath`
 
-指定搜尋路徑。它可以包括通配符，例如 \\* 和 ?。
+指定搜尋路徑。它可以包括通配符，例如 \* 和 ?。
 
 `pszBackupPath`
 

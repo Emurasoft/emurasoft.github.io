@@ -34,6 +34,7 @@ UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnF
 | SEL\_TYPE\_CHAR | 剪贴板格式是标准文本。 |
 | SEL\_TYPE\_LINE | 剪贴板格式是文本行。 |
 | SEL\_TYPE\_BOX | 剪贴板格式是文本的垂直选区。 |
+| SEL\_TYPE\_CELL | 剪贴板格式是 CSV 文档的单元格。 |
 
 ## 返回值
 

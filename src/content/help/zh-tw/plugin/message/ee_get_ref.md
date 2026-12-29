@@ -13,7 +13,7 @@ lParam = (LPARAM)(ATOM)atom;
 
 `atom`
 
-指定一個指定外掛程式檔案名的 atom。
+指定一個全域 atom (`GlobalAddAtom`)，表示外掛程式的檔案名稱，例如 `WordCount.dll`。如果外掛程式不是直接位於 PlugIns 資料夾中，請使用相對於此資料夾的路徑。
 
 ## 返回值
 

@@ -63,7 +63,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		str += GetLine( hwndView, pt.y ) + L"\n";
 	}
 	Editor_ExecCommand( hwndView, EEID_FILE_NEW );
-	Editor_InsertStringW( m_hWnd, str.c_str(), true );
+	Editor_InsertW( m_hWnd, str.c_str(), true );
 }
 ```
 
@@ -97,7 +97,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
 	for( UINT_PTR y = 1; y < nLines; y++ ){
 		WCHAR sz[40];
-		swprintf_s( sz, L"\n%g", _wtof( GetCellText( hwndView, y, iPrice ).c_str() ) * _wtof( GetCellText( hwndView, y, iQuantity ).c_str() ) );
+		swprintf_s( sz, L"\n%.15g", _wtof( GetCellText( hwndView, y, iPrice ).c_str() ) * _wtof( GetCellText( hwndView, y, iQuantity ).c_str() ) );
 		str += sz;
 	}
 	GET_CELL_INFO gci = { 0 };

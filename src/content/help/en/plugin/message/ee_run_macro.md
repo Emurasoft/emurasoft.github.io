@@ -21,10 +21,11 @@ The return value is one of the following values.
 
 | Value | Meaning |
 | --- | --- |
-| S\_OK | Success. |
-| S\_FALSE | A macro error like a syntax error occurred. |
-| S\_EDIT\_TEMP | A macro error occurred but could not open the source code to edit because the source code is not in a text file. The caller should open the source file with the cursor position set according to the information provided by the ptErrorPos parameter. |
-| E\_FAIL | A fatal error occurred. |
+| S\_OK | The macro was run. If an error occurred in the macro, EmEditor displayed it in a dialog box, and the return value is also S\_OK. |
+| S\_EDIT\_TEMP | A macro error occurred, and the user clicked **Edit** in the dialog box, but the source code is not in a text file. The caller should open the source file with the cursor position set according to the information provided by the ptErrorPos parameter. |
+| E\_FAIL or another negative value | The macro could not be run. |
+
+Without MACRO\_SYNC\_ONLY, the function can return before the macro ends. The error position and the output string are then not returned.
 
 ## Version
 

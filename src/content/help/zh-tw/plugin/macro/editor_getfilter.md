@@ -23,11 +23,11 @@ int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, 
 
 `cchFilter`
 
-用字元數指定檢索篩選字串的緩衝區的大小。
+用字元數指定檢索篩選字串的緩衝區的大小。緩衝區必須足以容納整個字串和終止空字元。字串不會被截斷。
 
 `piColumn`
 
-指定指標指向整數來檢索用篩選器過濾的文字的欄索引。如果篩選文件的所有欄，即搜尋「一整行」而非特定的欄，那麼這個索引值是 -1。
+指定指標指向整數來檢索套用篩選的文字的欄索引，從零開始。如果篩選搜尋整行，這個索引值是 -1，如果範圍由 `pxBegin` 和 `pxEnd` 指定，則是 -2。
 
 `pnFlags`
 
@@ -45,7 +45,7 @@ int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, 
 | FLAG\_FIND\_LF\_ONLY | 符合換行符號為「僅 LF」的行。此旗標必須與 FLAG\_FIND\_MATCH\_NL 結合使用。 |
 | FLAG\_FIND\_LINK\_FILE | 指定 `pszFilter` 是連結檔案的檔案路徑，該連結檔案包含多個由換行符分隔的搜尋字串。如果一行中包含 Tab，則搜尋字串是第一個不包含 Tab的字串。 `pszFilter` 可能是 EmEditor 安裝路徑的相對路徑。它可能包含環境變數，例如 %USERPROFILE%。 |
 | FLAG\_FIND\_MATCH\_NL | 符合指定的換行符號。此旗標應與 FLAG\_FIND\_CR\_ONLY，FLAG\_FIND\_CR\_LF，FLAG\_FIND\_LF\_ONLY，和/或 FLAG\_FIND\_NL\_OTHERS 結合使用。 |
-| FLAG\_FIND\_NEGATIVE | 顯示篩選工具列並排除與指定字串符合的行。 |
+| FLAG\_FIND\_NEGATIVE | 排除與指定字串符合的行。 |
 | FLAG\_FIND\_NL\_OTHERS | 符合沒有換行符號的行。這些行包括檔案的最後一行以及非常長的行，例如繼續到下一行而沒有換行符號的行。此旗標必須與 FLAG\_FIND\_MATCH\_NL 結合使用。 |
 | FLAG\_FIND\_NUMBER\_RANGE | 符合數字範圍。此旗標不能與 FLAG\_FIND\_ESCAPE 或 FLAG\_FIND\_REG\_EXP 合用。 |
 | FLAG\_FIND\_ONLY\_WORD | 整個單字需符合。 |

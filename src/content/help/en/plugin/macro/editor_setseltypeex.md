@@ -42,11 +42,7 @@ The following example selects the current line as a line selection.
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	POINT_PTR pt;
-	Editor_GetCaretPos( hwndView, POS_VIEW, &pt );
-	Editor_SetSelTypeEx( hwndView, TRUE, SEL_TYPE_LINE | SEL_TYPE_KEYBOARD );
-	pt.y++;
-	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
+	Editor_SetSelTypeEx( hwndView, TRUE, SEL_TYPE_LINE );   // selects the current line if nothing is selected
 }
 ```
 

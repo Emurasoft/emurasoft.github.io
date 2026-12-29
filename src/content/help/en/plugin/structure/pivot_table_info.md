@@ -31,11 +31,11 @@ Specifies the index of the column of the CSV document to be extended to the rows
 
 `iColumn`
 
-Specifies the index of the column of the CSV document to be extended to the columns in a new pivot table. The first column is 0.
+Specifies the index of the column of the CSV document to be extended to the columns in a new pivot table. The first column is 0. If this is -1, the pivot table has only one column of values.
 
 `iValue`
 
-Specifies the index of the column of the CSV document to be extended to the values in a new pivot table. The first column is 0.
+Specifies the index of the column of the CSV document to be extended to the values in a new pivot table. The first column is 0. If this is -1, the column specified by `iColumn` is used. `iColumn` and `iValue` cannot both be -1.
 
 `nFlags`
 
@@ -73,7 +73,7 @@ Specifies a combination of sort flags to be applied to the row. If this is 0, no
 | SORT\_IPV6 | Sorts IPv6 addresses. |
 | SORT\_LENGTH | Sorts strings by the number of characters. |
 | SORT\_LENGTH\_VIEW | Full width characters are treated as 2 characters when using Sort Shortest to Longest or Sort Longest to Shortest commands. |
-| SORT\_NUM | Sorts numbers. |
+| SORT\_NUM | Sorts numbers. In Version 26.5.3 and earlier, this value returns E\_INVALIDARG. Use SORT\_TEXT with SORT\_DIGITSASNUMBERS instead. |
 | SORT\_GROUP\_IDENTICAL | Groups identical strings when sorted by occurrence. Must be specified with SORT\_OCCURRENCE. |
 | SORT\_OCCURRENCE | Sorts by occurrence. |
 | SORT\_STABLE | Stable sort is used. The stable sort maintains the relative order of records. The stable sort is usually slower. |

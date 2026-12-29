@@ -16,7 +16,7 @@
 
 ## 각 선택 영역을 바꾸려면
 
-[`Editor_InsertStringW`](../macro/editor_insertstringw)는 모든 선택 영역을 한꺼번에 변경합니다.
+[`Editor_InsertW`](../macro/editor_insertw)는 모든 선택 영역을 한꺼번에 변경합니다.
 
 - 개행이 없는 문자열을 지정하면 모든 선택 영역이 각각 그 문자열로 바뀝니다.
 - 문자열의 줄 수가 선택 영역의 수와 같으면 각 선택 영역이 문자열의 한 줄씩으로 바뀝니다. 세로 선택이면 선택 영역의 각 줄이 문자열의 한 줄씩으로 바뀝니다.
@@ -33,7 +33,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	pt = { 5, 2 };
 	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
 
-	Editor_InsertStringW( hwndView, L"X\nY\nZ", true );   // 세로 선택 영역의 각 줄에 문자열을 한 줄씩 삽입
+	Editor_InsertW( hwndView, L"X\nY\nZ", true );   // 세로 선택 영역의 각 줄에 문자열을 한 줄씩 삽입
 }
 ```
 
@@ -83,7 +83,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 		std::vector<WCHAR> buf( nSize + 1 );
 		Editor_GetSelTextW( hwndView, nSize, buf.data() );
 		const std::wstring str = L"[" + std::to_wstring( i + 1 ) + L":" + buf.data() + L"]";
-		Editor_InsertStringW( hwndView, str.c_str(), true );
+		Editor_InsertW( hwndView, str.c_str(), true );
 	}
 	Editor_Info( hwndView, EI_COMBINE_HISTORY, FALSE );
 }
@@ -92,7 +92,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 - 루프는 마지막 선택 영역부터 시작합니다. 그러면 텍스트를 변경해도 아직 변경하지 않은 선택 영역의 위치는 바뀌지 않습니다.
 - [`SEL_INFO`](../structure/sel_info)의 필드는 논리 좌표(`POS_LOGICAL_W`)입니다.
 - `EI_COMBINE_HISTORY`는 여러 변경을 하나로 묶습니다. 실행 취소를 한 번 하면 텍스트가 원래대로 돌아갑니다.
-- `GetSelections`는 세로 선택을 무시합니다. 세로로 선택한 텍스트는 `Editor_GetSelTextW`로 읽고, 각 줄을 변경한 다음, `Editor_InsertStringW`로 쓰십시오.
+- `GetSelections`는 세로 선택을 무시합니다. 세로로 선택한 텍스트는 `Editor_GetSelTextW`로 읽고, 각 줄을 변경한 다음, `Editor_InsertW`로 쓰십시오.
 
 ## 일치하는 항목을 모두 선택하려면
 

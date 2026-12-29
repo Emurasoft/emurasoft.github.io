@@ -47,7 +47,7 @@ Pointer to a variable that receives the result. This parameter can be NULL. If P
 
 ## Return Values
 
-If the plug-in was executed, the return value is S\_OK. If the plug-in cannot be found, the return value is E\_CANNOT\_FIND\_PLUGIN. If PLUGIN\_FLAG\_USER\_MSG is specified and the plug-in does not export the PlugInProc function, the return value is E\_NOTIMPL.
+If the plug-in is found, the return value is S\_OK. With PLUGIN\_FLAG\_EXEC\_COMMAND, this is also so if the command of the plug-in is disabled and nothing is run. If the plug-in is not loaded in EmEditor, the return value is E\_CANNOT\_FIND\_PLUGIN. If PLUGIN\_FLAG\_USER\_MSG is specified and the plug-in does not export the PlugInProc function, the return value is E\_NOTIMPL.
 
 ## Examples
 

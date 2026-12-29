@@ -13,7 +13,7 @@ lParam = (LPARAM) (LPSTR) szMessage;
 
 `nBufLen`
 
-Specifies the size of buffer in bytes to retrieve the string including the terminating null character. You can specify 0 if `szMessage` is NULL. If the buffer size is not enough, `szMessage` will retrieve no string.
+Specifies the size of buffer in bytes to retrieve the string including the terminating null character. You must specify 0 if `szMessage` is NULL. If the buffer size is not enough, the return value is 0, and the contents of the buffer are not valid.
 
 `szMessage`
 

@@ -19,7 +19,7 @@ LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
 
 `iDoc`
 
-指定從零開始的目標文件的索引。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
+指定目標文件的索引標籤的索引，從零開始。如果該索引標籤在分割視窗中有兩個文件，則以使用中的文件為目標文件。如果指定值為 -1，目前的使用中的文件會被設為目標文件。
 
 `lParam`
 
@@ -31,7 +31,7 @@ LRESULT Editor_DocInfo( HWND hwnd, int iDoc, WPARAM nCmd, LPARAM lParam );
 
 ## 範例
 
-以下範例會顯示所有開啟的文件的標題。
+以下範例會顯示所有索引標籤的文件的標題。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )

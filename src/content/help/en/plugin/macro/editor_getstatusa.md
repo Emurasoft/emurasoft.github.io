@@ -15,10 +15,9 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `nBufSize`
 
-Specifies the size of buffer in characters to retrieve the string, including
-the terminating null character. You can specify 0 if `szStatus` is
-NULL. If the buffer size is not enough, `szStatus` will retrieve no
-string.
+Specifies the size of buffer in bytes to retrieve the string, including
+the terminating null character. You must specify 0 if `szStatus` is
+NULL. If the buffer size is not enough, the return value is 0, and the contents of the buffer are not valid.
 
 `szStatus`
 

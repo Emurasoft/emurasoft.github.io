@@ -59,7 +59,7 @@ EmEditor 儲存處理到 rebar 視窗中當在 EE\_TOOLBAR\_OPEN 訊息處理常
 
 `nID`
 
-為工具列指定一個 ID。
+開啟工具列時，EmEditor 會將此欄位設為新工具列的 ID。在事件中，此欄位是工具列的 ID。
 
 `nFlags`
 

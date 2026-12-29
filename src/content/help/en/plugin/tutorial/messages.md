@@ -28,7 +28,7 @@ LRESULT CMyFrame::UserMessage( HWND hwndView, WPARAM wParam, LPARAM lParam )
 	{
 		std::wstring str;
 		for( LPCWSTR p = psz; *p; p++ )  str += ( *p == L',' ) ? L'\n' : *p;
-		Editor_InsertStringW( hwndView, str.c_str(), true );
+		Editor_InsertW( hwndView, str.c_str(), true );
 		return 0;
 	}
 	}
@@ -86,7 +86,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 	if( hr == S_OK && hResult != NULL ){
 		LPCWSTR psz = (LPCWSTR)GlobalLock( hResult );
 		if( psz != NULL ){
-			Editor_InsertStringW( hwndView, psz, true );
+			Editor_InsertW( hwndView, psz, true );
 			GlobalUnlock( hResult );
 		}
 	}

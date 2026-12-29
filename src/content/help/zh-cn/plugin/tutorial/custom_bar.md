@@ -132,6 +132,10 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 		}
 	}
 	if( nEvent & EVENT_CLOSE_FRAME ){
+		if( m_nBarID != 0 ){   // 正在卸载插件
+			Editor_CustomBarClose( m_hWnd, m_nBarID );
+			WriteProfileInt( L"Open", TRUE );   // 重新加载插件时，再次打开该栏
+		}
 		UnregisterClass( L"MyPluginBar", EEGetInstanceHandle() );   // 如果其他窗口仍有该分栏则会失败，但这没有问题
 	}
 	if( m_nBarID != 0 && ( nEvent & ( EVENT_CHANGE | EVENT_DOC_SEL_CHANGED | EVENT_FILE_OPENED ) ) ){

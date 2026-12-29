@@ -31,10 +31,12 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
 {
-	GET_LINE_INFO gli = { 0 };   // 最初の行 (0)、表示座標
-	const UINT_PTR nLen = Editor_GetLineW( hwndView, &gli, NULL ) - 1;
+	GET_LINE_INFO gli = { 0 };
+	gli.flags = FLAG_LOGICAL;   // 最初の行 (0)
+	POINT_PTR ptLogical = { (LONG_PTR)Editor_GetLineW( hwndView, &gli, NULL ) - 1, 0 };
 	POINT_PTR ptStart = { 0, 0 };
-	POINT_PTR ptEnd = { (LONG_PTR)nLen, 0 };
+	POINT_PTR ptEnd;
+	Editor_LogicalToView( hwndView, &ptLogical, &ptEnd );   // タブは 1 文字だが、複数の桁になることがある
 	Editor_SetSelView( hwndView, &ptStart, &ptEnd );
 }
 ```
