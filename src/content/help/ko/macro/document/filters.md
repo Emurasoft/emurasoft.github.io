@@ -16,6 +16,10 @@ Set fs = document.filters
 document.filters = fs
 ```
 
+## 참고
+
+이 속성은 필터의 복사본을 반환합니다. 컬렉션을 변경한 후 이 속성에 다시 할당하십시오.
+
 ## 예시
 
 ### \[JavaScript\]

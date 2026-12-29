@@ -7,9 +7,9 @@ This object has the options of the fuzzy search. To get it, use [`editor.FuzzyOp
 | Property | Description |
 | --- | --- |
 | [`CharacterRanges`](character_ranges) | Retrieves or sets the [`CharacterRanges` collection](../character_ranges/index). |
-| [`Flags`](flags) | Sets or retrieves flags. |
-| [`MaxEditDistance`](max_edit_distance) | Sets or retrieves the maximum edit distance. |
-| [`Percent`](percent) | Sets or retrieves the percent value of similarity. |
+| [`Flags`](flags) | Sets or retrieves the options of the fuzzy search. |
+| [`MaxEditDistance`](max_edit_distance) | Sets or retrieves the largest number of different characters that a match can have, from 1 to 5. |
+| [`Percent`](percent) | Sets or retrieves how similar a match must be, as a percentage from 50 to 100. |
 
 ## Methods
 

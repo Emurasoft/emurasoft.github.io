@@ -1,6 +1,6 @@
 # Count 屬性 (HighlightList 集合)
 
-檢索項目總數。
+檢索清單中的單字數。
 
 ### \[JavaScript\]
 

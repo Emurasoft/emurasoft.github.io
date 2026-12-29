@@ -1,6 +1,6 @@
 # Name 屬性 (NoWrapItem 物件)
 
-指定物件的名稱。
+指定不在行尾拆開的單字。
 
 ### \[JavaScript\]
 

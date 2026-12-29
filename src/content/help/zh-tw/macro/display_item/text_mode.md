@@ -1,6 +1,6 @@
 # TextMode 屬性 (DisplayItem 物件)
 
-指定文字顏色模式。
+指定文字使用項目的顏色、預設顏色，還是不使用自己的顏色。
 
 ### \[JavaScript\]
 

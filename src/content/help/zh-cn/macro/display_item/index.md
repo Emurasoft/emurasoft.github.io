@@ -6,12 +6,12 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`BackColor`](back_color) | 指定对象的背景颜色。 |
-| [`BackMode`](back_mode) | 指定背景颜色模式。 |
-| [`LineColor`](line_color) | 指定对象的下划线颜色。 |
-| [`Style`](style) | 指定对象的样式。 |
-| [`TextColor`](text_color) | 指定对象的文本颜色。 |
-| [`TextMode`](text_mode) | 指定文本颜色模式。 |
+| [`BackColor`](back_color) | 用 0 到 0xFFFFFF 的 RGB 值指定背景颜色。 |
+| [`BackMode`](back_mode) | 指定背景使用该项目的颜色、默认颜色，还是不使用颜色。 |
+| [`LineColor`](line_color) | 用 0 到 0xFFFFFF 的 RGB 值指定下划线的颜色。 |
+| [`Style`](style) | 指定文本的样式，例如粗体或下划线。 |
+| [`TextColor`](text_color) | 用 0 到 0xFFFFFF 的 RGB 值指定文本的颜色。 |
+| [`TextMode`](text_mode) | 指定文本使用该项目的颜色、默认颜色，还是不使用自己的颜色。 |
 
 ## 版本
 

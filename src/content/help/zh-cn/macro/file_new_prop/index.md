@@ -14,6 +14,19 @@
 | [`UnicodeSignature`](unicode_signature) | 与 [**新建文件详细信息** 对话框](../../dlg/properties/file/new_details/index) 中的 **添加 Unicode 签名(BOM)** 复选框相对应。 |
 | [`UseTemplate`](use_template) | 与 [**新建文件详细信息** 对话框](../../dlg/properties/file/new_details/index) 中的 **使用模板** 复选框相对应。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例将新文件的编码设置为 UTF-8。
+
+```javascript
+cfg = document.Config;
+cfg.FileNew.Encoding = eeEncodingUTF8;
+cfg.FileNew.UnicodeSignature = false;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

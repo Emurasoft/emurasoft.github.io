@@ -14,6 +14,17 @@ document.selection.SelectWord();
 document.selection.SelectWord
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 커서 위치의 단어를 표시합니다.
+
+```javascript
+document.selection.SelectWord();
+alert( document.selection.Text );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

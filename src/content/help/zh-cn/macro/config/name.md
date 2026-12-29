@@ -14,6 +14,16 @@ s = object.Name;
 s = object.Name
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示当前配置的名称。
+
+```javascript
+alert( document.Config.Name );
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

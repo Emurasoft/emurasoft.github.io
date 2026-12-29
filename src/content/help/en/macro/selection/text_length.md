@@ -14,6 +14,20 @@ len = document.selection.TextLength;
 len = document.selection.TextLength
 ```
 
+## Remarks
+
+Newline characters are included. CR+LF counts as two characters.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the number of the selected characters on the status bar.
+
+```javascript
+status = document.selection.TextLength + " characters";
+```
+
 ## Version
 
 Supported in EmEditor Professional Version 26.1 or later.

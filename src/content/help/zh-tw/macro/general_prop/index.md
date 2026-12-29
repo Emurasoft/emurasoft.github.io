@@ -22,6 +22,19 @@
 | [`VirtualSpace`](virtual_space) | 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **啟用虛擬空格** 核取方塊相對應。 |
 | [`WrapMode`](wrap_mode) | 與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **自動換行** 下拉清單方塊相對應。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示尺規和行號。
+
+```javascript
+cfg = document.Config;
+cfg.General.ShowRuler = true;
+cfg.General.ShowLineNumbers = true;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

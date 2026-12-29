@@ -21,6 +21,18 @@ This object has the settings of the [**Save Details** dialog box](../../dlg/prop
 | [`TabsAsSpaces`](tabs_as_spaces) | Corresponds to the **Save Tabs as Spaces** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
 | [`UnicodeSignature`](unicode_signature) | Corresponds to the **Add a Unicode signature (BOM)** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example deletes the spaces at the end of lines each time a file is saved.
+
+```javascript
+cfg = document.Config;
+cfg.FileSave.DeleteSpacesAtEnd = true;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

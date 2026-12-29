@@ -1,6 +1,6 @@
 # Add 方法 (HighlightList 集合)
 
-添加一个项目。
+添加要高亮显示的单词。
 
 ### \[JavaScript\]
 
@@ -47,6 +47,19 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 `bRegExp`
 
 与配置属性中 [**高亮（1）** 页面](../../dlg/properties/highlight1/index) 上的 **正则表达式** 复选框相对应。
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例高亮显示从 "ERROR" 到行末的文本。
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.Enabled = true;
+cfg.Highlight.List.Add( "ERROR", 1, true, false, true, true, false, false );
+cfg.Save();
+```
 
 ## 版本
 

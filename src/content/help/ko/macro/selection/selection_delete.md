@@ -24,6 +24,17 @@ document.selection.Delete [ nCount [, bComplete ] ]
 
 선택 사항입니다. 셀 선택 모드에서 선택 영역을 완전히 삭제할지 여부를 지정합니다. 생략하면 False가 지정됩니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 줄을 삭제합니다.
+
+```javascript
+document.selection.SelectLine();
+document.selection.Delete();
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

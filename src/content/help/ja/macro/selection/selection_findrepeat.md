@@ -30,6 +30,23 @@ bFound = document.selection.FindRepeat( nFlags )
 
 文字列が見つかった場合は true を、見つからない場合は false を返します。
 
+## 解説
+
+カーソルが単語の先頭にある場合、eeFindRepeatWord を指定すると、最初はカーソル位置の単語が見つかります。次の単語に移動するには、このメソッドを呼び出す前に単語を選択してください。
+
+文書の末尾に達すると、文書の先頭から検索を続けるかどうかを確認するメッセージが表示されます。このメッセージを表示せずに検索するには、[`Find` メソッド](selection_find)に eeFindReplaceQuiet を指定します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソル位置の単語が次に出現する場所に移動します。
+
+```javascript
+document.selection.SelectWord();
+document.selection.FindRepeat( eeFindRepeatNext | eeFindRepeatWord );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

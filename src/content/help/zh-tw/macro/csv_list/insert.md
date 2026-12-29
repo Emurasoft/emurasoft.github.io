@@ -1,6 +1,6 @@
 # Insert 方法 (CsvList 集合)
 
-插入一個項目。
+在清單的指定位置插入 CSV 格式的複本。
 
 ### \[JavaScript\]
 

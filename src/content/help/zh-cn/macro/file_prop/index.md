@@ -23,6 +23,19 @@
 | [`PromptNull`](prompt_null) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **如果发现空字符时进行提示** 复选框相对应。 |
 | [`ShowFullPath`](show_full_path) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **显示包含完整路径的文件名** 复选框相对应。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例让 EmEditor 在打开文件时检测 UTF-8 和其他编码。
+
+```javascript
+cfg = document.Config;
+cfg.File.DetectUTF8 = true;
+cfg.File.DetectAll = true;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

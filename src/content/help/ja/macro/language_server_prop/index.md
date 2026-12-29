@@ -11,6 +11,18 @@
 | [`ShowTooltip`](show_tooltip) | 構成のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の \[ポイントした時、ツール チップを表示する\] チェック ボックスに相当します。 |
 | [`Type`](type) | 構成のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の \[文書タイプ\] ドロップダウン リスト ボックスに相当します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、言語サーバーをオフにします。
+
+```javascript
+cfg = document.Config;
+cfg.LanguageServer.Enabled = false;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 23.0 以上で利用できます。

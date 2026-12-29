@@ -6,15 +6,15 @@ HighlightList collection provides a collection of [HighlightItem objects](../hig
 
 | Property | Description |
 | --- | --- |
-| [`Count`](count) | Retrieves the number of items. |
+| [`Count`](count) | Retrieves the number of the words in the list. |
 | [`Item`](item) | Retrieves the [HighlightItem object](../highlight_item/index) for the specified index. |
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
-| [`Add`](add) | Adds an item. |
-| [`Remove`](remove) | Removes an item. |
+| [`Add`](add) | Adds a word to highlight. |
+| [`Remove`](remove) | Removes a word from the list. |
 
 ## Examples
 

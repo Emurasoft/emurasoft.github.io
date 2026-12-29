@@ -75,6 +75,12 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeMatched | 兩個文件相同。 |
 | eeMatchedIgnored | 除了被忽略的地方外，兩個文件是相同的。 |
 
+## 備註
+
+如果忽略部分差異（例如指定 eeIgnoreCases），而且只有這類差異，返回值會是 eeMatchedIgnored，而不是 eeMatched。
+
+若要使用返回值，但不顯示 EmEditor 的訊息，請在 `nFlags` 中加上 eeCompareQuiet。
+
 ## 範例
 
 ### \[JavaScript\]
@@ -82,7 +88,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 以下範例會比較群組中的第一個和第二個文件。
 
 ```javascript
-n = editor.Compare( eeCompareQuality3 | eeCompareTileVert, ":1", ":2" );
+n = editor.Compare( eeCompareQuality3 | eeCompareTileVert | eeCompareQuiet, ":1", ":2" );
 if( n == eeMatched ) {
 	alert( "Identical" );
 }

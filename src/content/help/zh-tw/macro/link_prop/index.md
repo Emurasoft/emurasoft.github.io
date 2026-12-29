@@ -12,6 +12,18 @@
 | [`URLCharacters`](url_characters) | 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **識別這些字元** 文字方塊相對應。 |
 | [`URLCharactersNotEnd`](url_characters_not_end) | 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **結尾處不允許的字元** 文字方塊相對應。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會設定為必須按兩下才能開啟連結。
+
+```javascript
+cfg = document.Config;
+cfg.Link.DoubleClickOnly = true;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

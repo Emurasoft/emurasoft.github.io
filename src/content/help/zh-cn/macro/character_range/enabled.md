@@ -1,6 +1,6 @@
 # Enabled 属性 (CharacterRange 对象)
 
-指定是否启用对象的标志。
+指定模糊匹配是否使用此项目。
 
 ### \[JavaScript\]
 

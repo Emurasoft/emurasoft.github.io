@@ -1,6 +1,6 @@
 # Remove メソッド (NoWrapList コレクション)
 
-アイテムを削除します。
+単語を一覧から削除します。
 
 ### \[JavaScript\]
 

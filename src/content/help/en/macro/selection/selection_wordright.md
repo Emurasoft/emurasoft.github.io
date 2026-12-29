@@ -27,6 +27,17 @@ Optional. Specifies the number of words to move to the right. The
 default is 1. If negative, the method acts like the
 [**WordLeft** Method](selection_wordleft). If 0, the method acts like 1.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example deletes the word to the right of the cursor.
+
+```javascript
+document.selection.WordRight( true );
+document.selection.Delete();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

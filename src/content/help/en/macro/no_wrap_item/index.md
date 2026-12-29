@@ -6,8 +6,8 @@ This object is one of the words that EmEditor does not divide at the end of a li
 
 | Property | Description |
 | --- | --- |
-| [`Enabled`](enabled) | Specifies the flag indicating whether the object is enabled. |
-| [`Name`](name) | Specifies the name of the object. |
+| [`Enabled`](enabled) | Specifies whether the word is kept in one line. |
+| [`Name`](name) | Specifies the word that is not divided at the end of a line. |
 
 ## Version
 

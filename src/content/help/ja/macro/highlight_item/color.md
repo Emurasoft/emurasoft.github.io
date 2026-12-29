@@ -1,6 +1,6 @@
 # Color プロパティ (HighlightItem オブジェクト)
 
-オブジェクトの色を指定します。
+強調表示の色を、以下の番号のいずれかで指定します。
 
 ### \[JavaScript\]
 
@@ -29,6 +29,18 @@ item.Color = n
 | 12 | 比較 \- 追加 |
 | 13 | 比較 \- 削除 |
 | 14 | 比較 \- 空白 |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、最初の強調表示する単語の色を \[強調文字列(2)\] に変更します。
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.List.Item( 1 ).Color = 1;
+cfg.Save();
+```
 
 ## バージョン
 

@@ -16,6 +16,17 @@ n = document.NarrowingBottom
 document.NarrowingBottom = n
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例只允許編輯前兩行。
+
+```javascript
+document.NarrowingTop = 0;
+document.NarrowingBottom = 2;
+```
+
 ## 版本
 
 支援 EmEditor 14.6 或之後的版本。

@@ -1,6 +1,6 @@
 # AddCharacterRange 方法 (CharacterRanges 集合)
 
-添加字符范围。
+添加一个字符范围，使模糊匹配将其视为另一个字符串。
 
 ### \[JavaScript\]
 

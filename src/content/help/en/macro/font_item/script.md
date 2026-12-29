@@ -1,6 +1,6 @@
 # Script Property (FontItem Object)
 
-Specifies the script of the font.
+Specifies the character set of the font.
 
 ### \[JavaScript\]
 

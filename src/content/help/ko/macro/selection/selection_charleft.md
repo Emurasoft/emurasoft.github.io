@@ -24,6 +24,17 @@ document.selection.CharLeft [ bExtend [, nCount ] ]
 
 선택 사항입니다. 왼쪽으로 이동할 문자 수를 지정합니다. 기본값은 1입니다. 음수이면 이 메서드는 [**CharRight** 메서드](selection_charright)처럼 작동합니다. 0이면 1처럼 작동합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 커서를 왼쪽으로 세 글자 이동합니다.
+
+```javascript
+document.selection.EndOfLine();
+document.selection.CharLeft( false, 3 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

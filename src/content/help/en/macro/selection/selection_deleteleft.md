@@ -24,6 +24,17 @@ cursor. The default is 1. If negative, the method acts like
 the
 [**Delete** Method.](selection_delete) If 0, the method acts like 1.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example deletes the last two characters of the line.
+
+```javascript
+document.selection.EndOfLine( false, eeLineLogical );
+document.selection.DeleteLeft( 2 );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

@@ -1,6 +1,6 @@
 # Remove 方法 (Filters 集合)
 
-删除一个项目。
+从列表中删除筛选。
 
 ### \[JavaScript\]
 

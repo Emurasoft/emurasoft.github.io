@@ -75,6 +75,12 @@ nFlags パラメーターに eeCompareGenerateReport が指定されていると
 | eeMatched | 2個の文書は同じです。 |
 | eeMatchedIgnored | 2個の文書は無視した場所を除き同じです。 |
 
+## 解説
+
+eeIgnoreCases などのフラグを指定し、無視した違いだけがある場合、戻り値は eeMatched ではなく eeMatchedIgnored になります。
+
+EmEditor のメッセージを表示せずに戻り値を使用するには、`nFlags` に eeCompareQuiet を追加します。
+
 ## 例
 
 ### \[JavaScript\]
@@ -82,7 +88,7 @@ nFlags パラメーターに eeCompareGenerateReport が指定されていると
 次の例では、グループの 1 番目と 2 番目の文書を比較します。
 
 ```javascript
-n = editor.Compare( eeCompareQuality3 | eeCompareTileVert, ":1", ":2" );
+n = editor.Compare( eeCompareQuality3 | eeCompareTileVert | eeCompareQuiet, ":1", ":2" );
 if( n == eeMatched ) {
 	alert( "Identical" );
 }

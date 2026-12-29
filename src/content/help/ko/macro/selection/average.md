@@ -14,6 +14,17 @@ v = document.selection.Average;
 v = document.selection.Average
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 열 3의 평균을 표시합니다.
+
+```javascript
+document.selection.SelectColumn( 3 );
+alert( document.selection.Average );
+```
+
 ## 버전
 
 EmEditor Professional 버전 21.5 이상에서 지원됩니다.

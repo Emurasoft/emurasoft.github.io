@@ -12,6 +12,18 @@
 | [`URLCharacters`](url_characters) | 構成のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[認識する文字\] テキスト ボックスに相当します。 |
 | [`URLCharactersNotEnd`](url_characters_not_end) | 構成のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[最後に認識されない文字\] テキスト ボックスに相当します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、ダブル クリックした場合にだけリンクが開くように設定します。
+
+```javascript
+cfg = document.Config;
+cfg.Link.DoubleClickOnly = true;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

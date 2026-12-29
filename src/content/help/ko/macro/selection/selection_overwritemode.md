@@ -16,6 +16,16 @@ bOverwrite = document.selection.OverwriteMode
 document.selection.OverwriteMode = bOverwrite
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 겹쳐쓰기 모드를 켭니다.
+
+```javascript
+document.selection.OverwriteMode = true;
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

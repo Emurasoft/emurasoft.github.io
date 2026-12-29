@@ -14,6 +14,18 @@ obj = object.FileSave;
 Set obj = object.FileSave
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在每次保存文件时删除行末的空格。
+
+```javascript
+cfg = document.Config;
+cfg.FileSave.DeleteSpacesAtEnd = true;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

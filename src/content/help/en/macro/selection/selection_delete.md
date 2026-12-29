@@ -25,6 +25,17 @@ Optional. Specifies the number of characters to delete to the right of the curso
 
 Optional. Specifies whether to delete the selection completely in cell selection mode. If omitted, False is specified.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example deletes the current line.
+
+```javascript
+document.selection.SelectLine();
+document.selection.Delete();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

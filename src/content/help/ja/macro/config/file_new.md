@@ -14,6 +14,19 @@ obj = object.FileNew;
 Set obj = object.FileNew
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、新しいファイルのエンコードを UTF-8 に設定します。
+
+```javascript
+cfg = document.Config;
+cfg.FileNew.Encoding = eeEncodingUTF8;
+cfg.FileNew.UnicodeSignature = false;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

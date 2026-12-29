@@ -1,6 +1,6 @@
 # Add 메서드 (NoWrapList 컬렉션)
 
-항목을 추가합니다.
+줄 끝에서 나누지 않을 단어를 추가합니다.
 
 ### \[JavaScript\]
 
@@ -27,6 +27,19 @@ list.Add sName, bEnabled
 ## 참고
 
 이름이 같은 항목(대/소문자 구분 안 함)이 이미 있으면 항목을 추가하지 않고 해당 항목의 사용 여부를 변경합니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 줄 끝에서 나누지 않을 단어를 추가합니다.
+
+```javascript
+cfg = document.Config;
+cfg.NoWrap.Enabled = true;
+cfg.NoWrap.List.Add( "New York", true );
+cfg.Save();
+```
 
 ## 버전
 

@@ -1,6 +1,6 @@
 # AddReplace メソッド (Filters コレクション)
 
-置換するアイテムを追加します。
+検索する文字列と置換後の文字列の組を追加します。このコレクションは、`BatchReplace` メソッドまたは `BatchReplaceInFiles` メソッドで使用します。
 
 ### \[JavaScript\]
 
@@ -44,6 +44,19 @@ list.AddReplace strFind, strReplace [, nFlags [, nExFlags ] ]
 | eeExFindLinkFile | `strFind` が改行で分割された複数の検索文字列を含むリンク ファイルへのファイルのパスであることを指定します。行にタブ文字が含まれている場合、検索文字列はタブを含まない最初の文字列になり、置換文字列は2番目の文字列になります。 `strFind` は EmEditor インストール パスからの相対パスにすることができます。%USERPROFILE% などの環境変数を含むこともできます。実行中のマクロ フォルダー内のファイルを指定するには、次のようにしてください。<br>ScriptFullName.substr( 0, ScriptFullName.lastIndexOf( "\\\\" ) + 1 ) + "LinkFile.txt" |
 | eeExFindNumberRange | [数値範囲表現](../../howto/search/number_range_syntax) に一致します。このフラグは、eeFindReplaceEscSeq または eeFindReplaceRegExp と一緒に指定することはできません。 |
 | eeExFindFuzzy | あいまい一致を使用します。 |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、2 つの単語を一度に置換します。
+
+```javascript
+fs = editor.filters;
+fs.AddReplace( "apple", "orange" );
+fs.AddReplace( "cherry", "grape" );
+document.selection.BatchReplace( fs, eeReplaceAll );
+```
 
 ## バージョン
 

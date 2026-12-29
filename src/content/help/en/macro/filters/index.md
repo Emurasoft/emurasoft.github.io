@@ -15,13 +15,13 @@ Filters collection provides a collection of [Filter objects](../filter/index).
 
 | Method | Description |
 | --- | --- |
-| [`Add`](add) | Adds an item. |
-| [`AddFind`](add_find) | Adds an item for a search. |
-| [`AddReplace`](add_replace) | Adds an item for a replace. |
+| [`Add`](add) | Adds a filter to the end of the list. |
+| [`AddFind`](add_find) | Adds a string to search for, to use the collection with the `BatchFind` or `BatchFindInFiles` method. |
+| [`AddReplace`](add_replace) | Adds a pair of a string to search for and a new string, to use the collection with the `BatchReplace` or `BatchReplaceInFiles` method. |
 | [`Clear`](clear) | Removes all items in the collection. |
 | [`Export`](export) | Exports the collection to a TSV file. |
 | [`Import`](import) | Imports a TSV file to the collection. |
-| [`Remove`](remove) | Removes an item. |
+| [`Remove`](remove) | Removes a filter from the list. |
 
 ## Examples
 

@@ -18,6 +18,20 @@
 | [`Script`](script) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[スクリプト\] チェック ボックスに相当します。 |
 | [`SingleQuotes`](singlequotes) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[1重引用符で囲まれた文字列\] チェック ボックスに相当します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、コメントの中だけスペル チェックを行うように設定します。
+
+```javascript
+cfg = document.Config;
+cfg.Spell.Enabled = true;
+cfg.Spell.Comment = true;
+cfg.Spell.Rest = false;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 10.00 以上で利用できます。

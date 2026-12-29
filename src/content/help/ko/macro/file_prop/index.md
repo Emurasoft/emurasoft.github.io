@@ -23,6 +23,19 @@
 | [`PromptNull`](prompt_null) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **Null 문자가 있으면 확인** 체크 박스에 해당합니다. |
 | [`ShowFullPath`](show_full_path) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **전체 경로와 함께 파일 이름 보이기** 체크 박스에 해당합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 파일을 열 때 EmEditor가 UTF-8과 다른 인코딩을 감지하게 합니다.
+
+```javascript
+cfg = document.Config;
+cfg.File.DetectUTF8 = true;
+cfg.File.DetectAll = true;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

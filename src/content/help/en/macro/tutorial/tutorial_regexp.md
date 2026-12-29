@@ -37,6 +37,6 @@ End If
 
 ## References
 
-[Microsoft Learn: Regular Expression Object (JavaScript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
+[MDN: Regular Expression Object (JavaScript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
 
 [Microsoft Learn: RegExp Object (VBScript)](https://learn.microsoft.com/en-us/previous-versions/yab2dx62(v=vs.85))

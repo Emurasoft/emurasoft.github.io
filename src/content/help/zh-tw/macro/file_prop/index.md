@@ -23,6 +23,19 @@
 | [`PromptNull`](prompt_null) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **發現空值字元時進行提示** 核取方塊相對應。 |
 | [`ShowFullPath`](show_full_path) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **顯示含完整路徑的檔名** 核取方塊相對應。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會讓 EmEditor 在開啟檔案時偵測 UTF-8 和其他編碼。
+
+```javascript
+cfg = document.Config;
+cfg.File.DetectUTF8 = true;
+cfg.File.DetectAll = true;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

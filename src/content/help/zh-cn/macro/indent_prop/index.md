@@ -17,6 +17,20 @@
 | [`TabColumns`](tab_columns) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **Tab 间距** 文本框相对应。 |
 | [`WrapIndent`](wrap_indent) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **换行缩进** 复选框相对应。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例使用四个空格代替制表符。
+
+```javascript
+cfg = document.Config;
+cfg.Indent.TabColumns = 4;
+cfg.Indent.IndentColumns = 4;
+cfg.Indent.InsertSpaces = true;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

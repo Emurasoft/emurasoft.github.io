@@ -24,6 +24,17 @@ document.selection.Delete [ nCount [, bComplete ] ]
 
 選用。指定在儲存格選取模式中是否要完全刪除選區。如果省略，指定 False。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會刪除目前的行。
+
+```javascript
+document.selection.SelectLine();
+document.selection.Delete();
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

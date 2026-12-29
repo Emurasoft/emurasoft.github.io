@@ -36,6 +36,17 @@ Specifies the column number of the origin point of the selection.
 
 Specifies the line number of the origin point of the selection.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example selects the text from the beginning of line 1 to the beginning of line 3.
+
+```javascript
+document.selection.SetActivePoint( eePosLogical, 1, 3 );
+document.selection.SetAnchorPoint( eePosLogical, 1, 1 );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.03 or later.

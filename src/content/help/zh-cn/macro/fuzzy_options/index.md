@@ -7,9 +7,9 @@
 | 属性 | 说明 |
 | --- | --- |
 | [`CharacterRanges`](character_ranges) | 检索或设置 [`CharacterRanges` 集合](../character_ranges/index)。 |
-| [`Flags`](flags) | 设置或检索标志。 |
-| [`MaxEditDistance`](max_edit_distance) | 检索或设置最大编辑距离。 |
-| [`Percent`](percent) | 设置或检索相似度的百分比值。 |
+| [`Flags`](flags) | 设置或检索模糊匹配的选项。 |
+| [`MaxEditDistance`](max_edit_distance) | 设置或检索匹配项中最多允许有多少个不同的字符，范围为 1 到 5。 |
+| [`Percent`](percent) | 用 50 到 100 的百分比设置或检索匹配项所需的相似度。 |
 
 ## 方法
 

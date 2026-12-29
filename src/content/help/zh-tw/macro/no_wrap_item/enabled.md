@@ -1,6 +1,6 @@
 # Enabled 屬性 (NoWrapItem 物件)
 
-指定表示物件是否被啟用的旗標。
+指定是否讓此單字保持在同一行。
 
 ### \[JavaScript\]
 

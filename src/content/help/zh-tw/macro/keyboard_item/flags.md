@@ -1,6 +1,6 @@
 # Flags 屬性 (KeyboardItem 物件)
 
-指定物件的旗標。
+指定要同時按住的按鍵（例如 Ctrl 和 Shift），以及 `Key` 是否為虛擬按鍵碼。
 
 ### \[JavaScript\]
 

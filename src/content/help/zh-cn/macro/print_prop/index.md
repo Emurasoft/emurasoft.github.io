@@ -14,6 +14,18 @@
 | [`ShowLineNumbers`](show_line_numbers) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **打印行号** 复选框相对应。 |
 | [`WrapPage`](wrap_page) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **打印时按页面换行** 复选框相对应。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例打印行号。
+
+```javascript
+cfg = document.Config;
+cfg.Print.ShowLineNumbers = true;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor Professional Version 7.00 或之后的版本。

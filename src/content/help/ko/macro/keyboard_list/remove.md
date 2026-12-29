@@ -1,6 +1,6 @@
 # Remove 메서드 (KeyboardList 컬렉션)
 
-항목을 제거합니다.
+바로 가기 키를 제거합니다.
 
 ### \[JavaScript\]
 

@@ -13,6 +13,18 @@
 | [`SaveToSameFolder`](save_to_same_folder) | 構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップを保存するファイルと同じフォルダーに保存\] チェック ボックスに相当します。 |
 | [`UseRecycleBin`](use_recycle_bin) | 構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップをごみ箱に保存\] チェック ボックスに相当します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、バックアップをごみ箱に保存するように設定します。
+
+```javascript
+cfg = document.Config;
+cfg.Backup.UseRecycleBin = true;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

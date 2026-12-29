@@ -25,6 +25,18 @@ document.selection.Copy [ nFlags ]
 | eeCopyUnicode | 複製為 Unicode (預設) 。 |
 | eeCopyQuotes | 複製為引用文字。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將整個文件複製到剪貼簿。
+
+```javascript
+document.selection.SelectAll();
+document.selection.Copy();
+document.selection.Collapse();
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

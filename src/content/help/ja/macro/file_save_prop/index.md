@@ -21,6 +21,18 @@
 | [`TabsAsSpaces`](tabs_as_spaces) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[保存時、タブをスペースに変換\] チェック ボックスに相当します。 |
 | [`UnicodeSignature`](unicode_signature) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[Unicodeサイン(BOM)を付ける\] チェック ボックスに相当します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、ファイルを保存するたびに、行末の空白を削除するように設定します。
+
+```javascript
+cfg = document.Config;
+cfg.FileSave.DeleteSpacesAtEnd = true;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

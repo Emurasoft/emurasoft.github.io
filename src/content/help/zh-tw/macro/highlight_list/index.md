@@ -6,15 +6,15 @@ HighlightList 集合提供 [HighlightItem 物件](../highlight_item/index) 的�
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Count`](count) | 檢索項目總數。 |
+| [`Count`](count) | 檢索清單中的單字數。 |
 | [`Item`](item) | 為指定索引檢索 [HighlightItem 物件](../highlight_item/index)。 |
 
 ## 方法
 
 | 方法 | 說明 |
 | --- | --- |
-| [`Add`](add) | 新增一個項目。 |
-| [`Remove`](remove) | 刪除一個項目。 |
+| [`Add`](add) | 新增要醒目提示的單字。 |
+| [`Remove`](remove) | 從清單中移除單字。 |
 
 ## 範例
 

@@ -1,6 +1,6 @@
 # MaxEditDistance 属性 (FuzzyOptions 对象)
 
-检索或设置最大编辑距离。
+设置或检索匹配项中最多允许有多少个不同的字符，范围为 1 到 5。
 
 ### \[JavaScript\]
 

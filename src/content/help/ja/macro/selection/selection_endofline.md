@@ -29,6 +29,17 @@ document.selection.EndOfLine [ bExtend [, nFlags ] ]
 | eeLineView | 表示行を指定します。 |
 | eeLineLogical | 論理行を指定します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソルのある行の末尾にカンマを追加します。
+
+```javascript
+document.selection.EndOfLine( false, eeLineLogical );
+document.selection.Text = ",";
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

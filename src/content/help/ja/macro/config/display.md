@@ -14,6 +14,18 @@ obj = object.Display;
 Set obj = object.Display
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、行間を変更します。
+
+```javascript
+cfg = document.Config;
+cfg.Display.LineSpace = 4;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

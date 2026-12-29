@@ -14,6 +14,20 @@ len = document.TextLength;
 len = document.TextLength
 ```
 
+## Remarks
+
+Newline characters are included. CR+LF counts as two characters.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the number of the characters in the document.
+
+```javascript
+alert( document.TextLength );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 26.3 or later.

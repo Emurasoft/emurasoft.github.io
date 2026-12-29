@@ -20,6 +20,16 @@ WebBar.Open sURL
 
 指定要显示的 URL 字符串。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在网络上搜索所选文本。
+
+```javascript
+WebBar.Open( "https://www.bing.com/search?q=" + encodeURIComponent( document.selection.Text ) );
+```
+
 ## 版本
 
 支持 EmEditor Professional 版 23.0 或之后的版本。

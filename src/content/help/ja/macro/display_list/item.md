@@ -128,6 +128,17 @@ Set item = list.Item( Index )
 
 オブジェクトが検索色の一覧の場合、検索した文字列の色の番号を指定します。1 は \[検索した文字列 (1)\]、2 は \[検索した文字列 (2)\] のようになります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、コメントの文字色を 16 進数で表示します。
+
+```javascript
+item = document.Config.Display.ColorList.Item( eeColorComment );
+alert( item.TextColor.toString( 16 ) );
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

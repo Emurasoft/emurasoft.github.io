@@ -1,6 +1,6 @@
 # AddFind Method (Filters Collection)
 
-Adds an item for a search.
+Adds a string to search for, to use the collection with the `BatchFind` or `BatchFindInFiles` method.
 
 ### \[JavaScript\]
 
@@ -52,6 +52,19 @@ Specifies a combination of the following values.
 | eeExFindUnbookmarkedOnly | Matches unbookmarked lines only. This flag cannot be combined with eeExFindBookmarkedOnly. |
 | eeExFilterBegin | Specifies a begin filter. This flag cannot be combined with eeExFilterEnd. |
 | eeExFilterEnd | Specifies an end filter. This flag cannot be combined with eeExFilterBegin. |
+
+## Examples
+
+### \[JavaScript\]
+
+The following example finds the lines that contain "apple" or "cherry", and extracts them to a new document.
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple" );
+fs.AddFind( "cherry" );
+document.selection.BatchFind( fs, eeFindExtract | eeFindLineOnly );
+```
 
 ## Version
 

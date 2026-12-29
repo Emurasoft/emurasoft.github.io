@@ -24,6 +24,16 @@ nLines = document.GetLines( [ nFlags ] )
 | --- | --- |
 | eeGetLineView | 指定显示坐标。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示行数，以及长行换行显示时屏幕上的行数。
+
+```javascript
+alert( document.GetLines() + ", " + document.GetLines( eeGetLineView ) );
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

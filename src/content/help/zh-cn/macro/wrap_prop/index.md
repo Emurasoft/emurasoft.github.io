@@ -12,6 +12,18 @@
 | [`WordWrap`](word_wrap) | 与配置属性中 [**换行** 页面](../../dlg/properties/wrap/index) 上的 **启用单词断行** 复选框相对应。 |
 | [`WordWrapAfterMarks`](word_wrap_after_marks) | 与配置属性中 [**换行** 页面](../../dlg/properties/wrap/index) 上的 **启用符号后的单词断行** 复选框相对应。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例不在行末断开单词。
+
+```javascript
+cfg = document.Config;
+cfg.Wrap.WordWrap = true;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

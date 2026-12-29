@@ -1,6 +1,6 @@
 # Remove 方法 (NoWrapList 集合)
 
-刪除一個項目。
+從清單中移除單字。
 
 ### \[JavaScript\]
 

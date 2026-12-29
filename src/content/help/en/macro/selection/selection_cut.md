@@ -15,6 +15,17 @@ document.selection.Cut();
 document.selection.Cut
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example cuts the current line.
+
+```javascript
+document.selection.SelectLine();
+document.selection.Cut();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

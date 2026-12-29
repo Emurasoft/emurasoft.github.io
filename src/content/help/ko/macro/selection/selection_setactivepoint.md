@@ -44,6 +44,10 @@ document.selection.SetActivePoint nFlags, xPos, yPos [, bExtend [, iSel ] ]
 
 선택 사항입니다. 선택 영역의 1부터 시작하는 인덱스를 지정합니다. 0을 지정하거나 생략하면 일반 선택 영역이 지정됩니다. 1 이상을 지정하면 `nFlags` 매개 변수는 eePosLogical이어야 합니다.
 
+## 참고
+
+`xPos`가 줄의 길이보다 크면 커서는 줄의 끝으로 이동합니다. 줄이 없으면 커서는 이동하지 않습니다.
+
 ## 예시
 
 ### \[JavaScript\]

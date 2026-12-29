@@ -76,6 +76,12 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 | eeMatched | 두 문서가 같습니다. |
 | eeMatchedIgnored | 무시된 부분을 제외하면 두 문서가 같습니다. |
 
+## 참고
+
+eeIgnoreCases와 같이 일부 차이를 무시하도록 지정했고 그러한 차이만 있는 경우, 반환 값은 eeMatched가 아니라 eeMatchedIgnored입니다.
+
+EmEditor의 메시지를 표시하지 않고 반환 값을 사용하려면 `nFlags`에 eeCompareQuiet를 추가하십시오.
+
 ## 예시
 
 ### \[JavaScript\]
@@ -83,7 +89,7 @@ n = editor.Compare( nFlags, strDocument1, strDocument2[, strResultFileName] )
 다음 예시는 그룹의 첫 번째 문서와 두 번째 문서를 비교합니다.
 
 ```javascript
-n = editor.Compare( eeCompareQuality3 | eeCompareTileVert, ":1", ":2" );
+n = editor.Compare( eeCompareQuality3 | eeCompareTileVert | eeCompareQuiet, ":1", ":2" );
 if( n == eeMatched ) {
 	alert( "Identical" );
 }

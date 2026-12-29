@@ -27,6 +27,17 @@ Optional. Specifies a combination of the following values:
 | eeCopyNL | Pastes with newline characters. |
 | eeCopySystemDefault | Pastes as the [system default encoding](../../glossary/systemdefaultencoding). Cannot be combined with other values. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example pastes the text at the end of the document.
+
+```javascript
+document.selection.EndOfDocument();
+document.selection.Paste();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

@@ -16,6 +16,18 @@ bUnicodeSignature = document.UnicodeSignature
 document.UnicodeSignature = bUnicodeSignature
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例为 UTF-8 文档添加签名 (BOM)。
+
+```javascript
+if( document.Encoding == eeEncodingUTF8 ) {
+	document.UnicodeSignature = true;
+}
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

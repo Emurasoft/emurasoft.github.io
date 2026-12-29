@@ -12,6 +12,18 @@
 | [`WordWrap`](word_wrap) | 構成のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の \[欧文ワード ラップを行う\] チェック ボックスに相当します。 |
 | [`WordWrapAfterMarks`](word_wrap_after_marks) | 構成のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の \[記号の後の折り返しを有効にする\] チェック ボックスに相当します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、単語を行末で分割しないように設定します。
+
+```javascript
+cfg = document.Config;
+cfg.Wrap.WordWrap = true;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

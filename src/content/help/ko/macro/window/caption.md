@@ -18,6 +18,16 @@ str = wnd.Caption
 
 이 속성은 최대 259자를 반환합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 EmEditor 창의 제목을 표시합니다.
+
+```javascript
+alert( Window.Caption );
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

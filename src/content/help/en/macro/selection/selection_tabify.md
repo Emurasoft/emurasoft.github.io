@@ -14,6 +14,17 @@ document.selection.Tabify();
 document.selection.Tabify
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example changes the spaces of the whole document to tabs.
+
+```javascript
+document.selection.SelectAll();
+document.selection.Tabify();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

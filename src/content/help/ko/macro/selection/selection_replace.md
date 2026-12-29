@@ -54,7 +54,7 @@ nFound = document.selection.Replace( strFind, strReplace, nFlags[, nExFlags] )
 | --- | --- |
 | eeExFindBOL | 정규식 ‘^’가 선택 영역의 시작과 일치할 수 있습니다. |
 | eeExFindEOL | 정규식 ‘$’가 선택 영역의 끝과 일치할 수 있습니다. |
-| eeExFindFuzzy | 퍼지 일치를 사용합니다. |
+| eeExFindFuzzy | 유사 일치를 사용합니다. |
 | eeExFindInsertColumn | 추출된 열에 대한 새 CSV 열을 만듭니다. nFlags에 eeFindExtract를 지정해야 합니다. 새 열은 원래 열의 바로 오른쪽에 삽입됩니다. |
 | eeExFindLookaround | 선택 영역만 대상으로 하는 정규식 검색에서 선택 영역 바깥을 둘러봅니다(lookaround). |
 | eeExFindNoOverlap | 다음 또는 이전 일치 항목을 찾을 때 겹치는 문자열과 일치시키지 않습니다. |

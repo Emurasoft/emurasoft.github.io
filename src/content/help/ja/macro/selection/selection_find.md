@@ -71,6 +71,10 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 
 文字列が見つかった場合は 1 を返します。見つからない場合は 0 を返します。ただし、eeFindCount、eeFindBookmark、eeFindSelectAll、eeFindExtract フラグが指定されている場合、戻り値は文書内で一致した文字列の数になります。
 
+## 解説
+
+検索が文書の末尾に達すると、文書の先頭から検索を続けるかどうかを確認するメッセージが表示されます。このメッセージを表示せずに検索するには、`nFlags` に eeFindReplaceQuiet を追加します。
+
 ## 例
 
 ### \[JavaScript\]
@@ -78,7 +82,7 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 次の例では、次の数値を選択します。
 
 ```javascript
-if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp ) ) {
+if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp | eeFindReplaceQuiet ) ) {
 	alert( "Not found" );
 }
 ```

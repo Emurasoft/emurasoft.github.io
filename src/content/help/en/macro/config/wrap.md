@@ -14,6 +14,18 @@ obj = object.Wrap;
 Set obj = object.Wrap
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example does not divide words at the end of a line.
+
+```javascript
+cfg = document.Config;
+cfg.Wrap.WordWrap = true;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

@@ -8,6 +8,18 @@
 | --- | --- |
 | [`List`](list) | 检索 [`KeyboardList` 集合](../keyboard_list/index)。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例将 Ctrl+Shift+F11 分配给 **另存为** 命令。
+
+```javascript
+cfg = document.Config;
+cfg.Keyboard.List.Add( 0x7A, eeVirtualKey | eeCtrl | eeShift, 4100 );
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

@@ -28,6 +28,16 @@ alert strMessage[, strMessage2]
 
 ダイアログ ボックスには \[マクロの停止\] チェック ボックスがあります。ユーザーがこれをチェックすると、マクロは停止します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、行数を表示します。
+
+```javascript
+alert( document.GetLines() + " lines" );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。`strMessage2` パラメーターは Version 20.2 で追加されました。

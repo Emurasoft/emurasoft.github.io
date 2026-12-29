@@ -13,8 +13,8 @@ CharacterRanges 컬렉션은 [`CharacterRange` 개체](../character_range/index)
 
 | 메서드 | 설명 |
 | --- | --- |
-| [`AddCharacterRange`](add_character_range) | 문자 범위를 추가합니다. |
-| [`AddString`](add_string) | 문자열을 추가합니다. |
+| [`AddCharacterRange`](add_character_range) | 유사 일치에서 다른 문자열로 취급할 문자 범위를 추가합니다. |
+| [`AddString`](add_string) | 유사 일치에서 다른 문자열로 취급할 문자열을 추가합니다. |
 | [`Clear`](clear) | 컬렉션의 모든 항목을 제거합니다. |
 
 ## 버전

@@ -6,15 +6,15 @@ NoWrapList 集合提供一個集合的 [NoWrapItem 物件](../no_wrap_item/index
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Count`](count) | 檢索項目的總數。 |
+| [`Count`](count) | 檢索清單中的單字數。 |
 | [`Item`](item) | 為指定索引檢索 [NoWrapItem 物件](../no_wrap_item/index)。 |
 
 ## 方法
 
 | 方法 | 說明 |
 | --- | --- |
-| [`Add`](add) | 新增一個項目。 |
-| [`Remove`](remove) | 刪除一個項目。 |
+| [`Add`](add) | 新增不在行尾拆開的單字。 |
+| [`Remove`](remove) | 從清單中移除單字。 |
 
 ## 範例
 

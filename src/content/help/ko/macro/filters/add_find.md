@@ -1,6 +1,6 @@
 # AddFind 메서드 (Filters 컬렉션)
 
-검색 항목을 추가합니다.
+컬렉션을 `BatchFind` 또는 `BatchFindInFiles` 메서드에서 사용할 수 있도록 검색할 문자열을 추가합니다.
 
 ### \[JavaScript\]
 
@@ -52,6 +52,19 @@ list.AddFind strFind [, nFlags [, nExFlags ] ]
 | eeExFindUnbookmarkedOnly | 책갈피가 설정되지 않은 줄만 일치시킵니다. 이 플래그는 eeExFindBookmarkedOnly와 함께 사용할 수 없습니다. |
 | eeExFilterBegin | 시작 필터를 지정합니다. 이 플래그는 eeExFilterEnd와 함께 사용할 수 없습니다. |
 | eeExFilterEnd | 종료 필터를 지정합니다. 이 플래그는 eeExFilterBegin과 함께 사용할 수 없습니다. |
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 "apple" 또는 "cherry"가 포함된 줄을 찾아 새 문서로 추출합니다.
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple" );
+fs.AddFind( "cherry" );
+document.selection.BatchFind( fs, eeFindExtract | eeFindLineOnly );
+```
 
 ## 버전
 

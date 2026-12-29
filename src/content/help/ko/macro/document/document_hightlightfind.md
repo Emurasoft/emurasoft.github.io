@@ -16,6 +16,16 @@ bHighlightFind = document.HighlightFind
 document.HighlightFind = bHighlightFind
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 검색한 문자열의 강조 표시를 끕니다.
+
+```javascript
+document.HighlightFind = false;
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

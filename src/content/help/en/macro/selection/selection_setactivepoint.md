@@ -48,6 +48,10 @@ specified location.
 Optional. Specifies the one-based index of the selection. If 0 is specified
 or omitted, the normal selection is specified. If 1 or larger is specified, the `nFlags` parameter must be eePosLogical.
 
+## Remarks
+
+If `xPos` is larger than the length of the line, the cursor moves to the end of the line. If the line does not exist, the cursor does not move.
+
 ## Examples
 
 ### \[JavaScript\]

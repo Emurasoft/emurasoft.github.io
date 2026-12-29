@@ -24,6 +24,16 @@ document.selection.CharRight [ bExtend [, nCount ] ]
 
 選用。指定向右移動的字元數。預設值是 1。如果指定的是負數，該方法與 [**CharLeft** 方法](selection_charleft) 的行為相同。如果指定的是 0，會向右移動 1 個字元。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會選取接下來的五個字元。
+
+```javascript
+document.selection.CharRight( true, 5 );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

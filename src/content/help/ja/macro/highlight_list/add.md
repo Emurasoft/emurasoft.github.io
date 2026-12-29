@@ -1,6 +1,6 @@
 # Add メソッド (HighlightList コレクション)
 
-アイテムを追加します。
+強調表示する単語を追加します。
 
 ### \[JavaScript\]
 
@@ -49,6 +49,19 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 
 構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の
 \[正規表現\] チェック ボックスに相当します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、「ERROR」から行末までを強調表示します。
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.Enabled = true;
+cfg.Highlight.List.Add( "ERROR", 1, true, false, true, true, false, false );
+cfg.Save();
+```
 
 ## バージョン
 

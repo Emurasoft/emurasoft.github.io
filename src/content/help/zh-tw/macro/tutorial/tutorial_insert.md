@@ -35,7 +35,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 | \\xXX |  | 由兩個十六進位數指定的含編碼的 Latin-1 字元。 |
 | \\uXXXX |  | 由四個十六進位數指定的含編碼的 Unicode 字元。 |
 
-### ![參考連結圖示](../../images/g.webp) 參考:  [JScript \ 特殊字元 (Microsoft Learn)](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Lexical_grammar\#%E5%AD%97%E4%B8%B2)
+### ![參考連結圖示](../../images/g.webp) 參考:  [JScript \ 特殊字元 (MDN)](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Lexical_grammar#%E5%AD%97%E4%B8%B2)
 
 ### \[VBScript\]
 

@@ -8,9 +8,9 @@
 | --- | --- |
 | [`Bold`](bold) | 如果字型設定為粗體，則為 True。 |
 | [`Italic`](italic) | 如果字型設定為斜體，則為 True。 |
-| [`Name`](name) | 指定物件的名稱。 |
+| [`Name`](name) | 指定字型的名稱，例如 "Consolas"。 |
 | [`Script`](script) | 指定字型的字元集。 |
-| [`Size`](size) | 用點數(pt)指定字型大小。 |
+| [`Size`](size) | 以點數 (pt) 指定字型大小。可以使用半點，例如 10.5。 |
 
 ## 版本
 

@@ -6,15 +6,15 @@ KeyboardList コレクションは [KeyboardItem オブジェクト](../keyboard
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`Count`](count) | アイテムの数を取得します。 |
+| [`Count`](count) | ショートカット キーの数を取得します。 |
 | [`Item`](item) | 指定したインデックスの [KeyboardItem オブジェクト](../keyboard_item/index) を取得します。 |
 
 ## メソッド
 
 | メソッド | 説明 |
 | --- | --- |
-| [`Add`](add) | アイテムを追加します。 |
-| [`Remove`](remove) | アイテムを削除します。 |
+| [`Add`](add) | ショートカット キーを追加します。 |
+| [`Remove`](remove) | ショートカット キーを削除します。 |
 
 ## 例
 

@@ -1,6 +1,6 @@
 # Add 方法 (HighlightList 集合)
 
-新增一個項目。
+新增要醒目提示的單字。
 
 ### \[JavaScript\]
 
@@ -47,6 +47,19 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 `bRegExp`
 
 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **規則運算式** 核取方塊相對應。
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會醒目提示從「ERROR」到行尾的文字。
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.Enabled = true;
+cfg.Highlight.List.Add( "ERROR", 1, true, false, true, true, false, false );
+cfg.Save();
+```
 
 ## 版本
 

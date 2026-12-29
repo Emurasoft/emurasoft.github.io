@@ -76,6 +76,12 @@ The return value is one of the following values.
 | eeMatched | Two documents are identical. |
 | eeMatchedIgnored | Two documents are identical except for ignored places. |
 
+## Remarks
+
+If you ignore some differences, such as eeIgnoreCases, and there are only such differences, the return value is eeMatchedIgnored, not eeMatched.
+
+To use the return value without the messages of EmEditor, add eeCompareQuiet to `nFlags`.
+
 ## Examples
 
 ### \[JavaScript\]
@@ -83,7 +89,7 @@ The return value is one of the following values.
 The following example compares the first and the second documents of the group.
 
 ```javascript
-n = editor.Compare( eeCompareQuality3 | eeCompareTileVert, ":1", ":2" );
+n = editor.Compare( eeCompareQuality3 | eeCompareTileVert | eeCompareQuiet, ":1", ":2" );
 if( n == eeMatched ) {
 	alert( "Identical" );
 }

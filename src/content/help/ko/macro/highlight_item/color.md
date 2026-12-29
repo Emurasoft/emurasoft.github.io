@@ -1,6 +1,6 @@
 # Color 속성 (HighlightItem 개체)
 
-개체의 색을 지정합니다.
+강조 표시의 색을 아래 번호 중 하나로 지정합니다.
 
 ### \[JavaScript\]
 
@@ -29,6 +29,18 @@ item.Color = n
 | 12 | 비교 - 추가됨 |
 | 13 | 비교 - 삭제됨 |
 | 14 | 비교 - 공백 |
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 강조 표시할 첫 번째 단어의 색을 강조 표시 (2)로 변경합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.List.Item( 1 ).Color = 1;
+cfg.Save();
+```
 
 ## 버전
 

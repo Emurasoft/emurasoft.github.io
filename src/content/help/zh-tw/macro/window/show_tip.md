@@ -26,7 +26,7 @@ ShowTip strTip, flags
 
 |     |     |
 | --- | --- |
-| eeShowTipActiveString | 在滑鼠指標懸停的使用中字串處顯示工具提示。 |
+| eeShowTipActiveString | 在滑鼠指標懸停的主動字串處顯示工具提示。 |
 | eeShowTipCurrentCaret | 在插入符號位置顯示工具提示。 |
 | eeShowTipCurrentMouse | 在滑鼠指標位置顯示工具提示。 |
 | eeShowTipHide | 如果已經顯示，隱藏工具提示。 |

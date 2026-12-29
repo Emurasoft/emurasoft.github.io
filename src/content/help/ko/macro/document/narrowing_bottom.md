@@ -16,6 +16,17 @@ n = document.NarrowingBottom
 document.NarrowingBottom = n
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 처음 두 줄만 편집할 수 있게 합니다.
+
+```javascript
+document.NarrowingTop = 0;
+document.NarrowingBottom = 2;
+```
+
 ## 버전
 
 EmEditor Professional 버전 14.6 이상에서 지원됩니다.

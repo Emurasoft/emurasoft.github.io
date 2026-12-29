@@ -1,6 +1,6 @@
 # Count Property (NoWrapList Collection)
 
-Retrieves the number of items.
+Retrieves the number of the words in the list.
 
 ### \[JavaScript\]
 

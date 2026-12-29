@@ -14,6 +14,17 @@ n = document.BookmarkCount;
 n = document.BookmarkCount
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在当前行设置书签，并显示书签的数量。
+
+```javascript
+document.selection.SetBookmark();
+alert( document.BookmarkCount );
+```
+
 ## 版本
 
 支持 EmEditor Professional 17.9 或之后的版本。

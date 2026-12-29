@@ -23,6 +23,19 @@
 | [`PromptNull`](prompt_null) | 構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[Null文字を含むファイルで警告\] チェック ボックスに相当します。 |
 | [`ShowFullPath`](show_full_path) | 構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[ファイル名をフルパスで表示\] チェック ボックスに相当します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、ファイルを開く時に UTF-8 などのエンコードを自動的に検出するように設定します。
+
+```javascript
+cfg = document.Config;
+cfg.File.DetectUTF8 = true;
+cfg.File.DetectAll = true;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

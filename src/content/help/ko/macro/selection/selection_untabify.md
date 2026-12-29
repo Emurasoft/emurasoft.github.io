@@ -14,6 +14,17 @@ document.selection.Untabify();
 document.selection.Untabify
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서 전체의 탭을 공백으로 변경합니다.
+
+```javascript
+document.selection.SelectAll();
+document.selection.Untabify();
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

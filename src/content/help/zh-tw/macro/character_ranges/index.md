@@ -13,8 +13,8 @@ CharacterRanges 集合提供 [`CharacterRange` 物件](../character_range/index)
 
 | 方法 | 說明 |
 | --- | --- |
-| [`AddCharacterRange`](add_character_range) | 新增字元範圍。 |
-| [`AddString`](add_string) | 新增一個字串。 |
+| [`AddCharacterRange`](add_character_range) | 新增模糊比對會視為另一個字串的字元範圍。 |
+| [`AddString`](add_string) | 新增模糊比對會視為另一個字串的字串。 |
 | [`Clear`](clear) | 刪除集合中的所有項目。 |
 
 ## 版本

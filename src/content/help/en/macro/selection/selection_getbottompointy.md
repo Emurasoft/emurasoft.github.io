@@ -32,6 +32,17 @@ Specifies one of the following values:
 Optional. Specifies the one-based index of the selection. If 0 is specified
 or omitted, the normal selection is specified. If 1 or larger is specified, the `nFlags` parameter must be eePosLogical.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example goes to the line below the selection.
+
+```javascript
+y = document.selection.GetBottomPointY( eePosLogical );
+document.selection.SetActivePoint( eePosLogical, 1, y + 1 );
+```
+
 ## Version
 
 Supported in EmEditor Professional Version 4.00 or later.

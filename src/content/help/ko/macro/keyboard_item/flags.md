@@ -1,6 +1,6 @@
 # Flags 속성 (KeyboardItem 개체)
 
-개체의 플래그를 지정합니다.
+Ctrl, Shift와 같이 함께 누르고 있을 키와, `Key`가 가상 키 코드인지 여부를 지정합니다.
 
 ### \[JavaScript\]
 

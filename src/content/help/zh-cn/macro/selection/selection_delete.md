@@ -24,6 +24,17 @@ document.selection.Delete [ nCount [, bComplete ] ]
 
 可选项。指定在单元格选择模式中是否要完全删除选区。如果省略，指定 False。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例删除当前行。
+
+```javascript
+document.selection.SelectLine();
+document.selection.Delete();
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

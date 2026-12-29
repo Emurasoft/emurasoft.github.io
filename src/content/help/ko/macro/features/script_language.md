@@ -1,9 +1,13 @@
 # JavaScript 또는 VBScript 지원 (기능)
 
-EmEditor는 매크로 언어로 JavaScript 또는 VBScript를 사용하므로 HTML이나 Windows 스크립팅에 익숙한 사용자는 어렵지 않게 매크로를 작성할 수 있습니다. 스크립트 언어에 익숙하지 않은 사용자를 위해 EmEditor는 키 입력을 기록할 수 있으며, 기록한 내용은 매크로 파일로 저장하여 다른 상황에서도 쉽게 불러올 수 있습니다. JavaScript 또는 VBScript를 사용하면 코드의 문제도 쉽게 해결할 수 있습니다. 예를 들어 JavaScript에서는 다음 문을 사용하여 오류를 처리할 수 있습니다.
+EmEditor에는 고유한 매크로 언어가 없습니다. 매크로는 JavaScript 또는 VBScript로 작성하므로 웹 페이지나 Windows 스크립트에서 익힌 지식을 활용할 수 있습니다. 이러한 언어를 모르면 [매크로를 기록](../tutorial/tutorial_record)하고 나중에 변경할 수 있습니다.
 
-try { ... } catch(e) { ... }
+| | JavaScript | VBScript {{win}} |
+| --- | --- | --- |
+| 파일 확장자 | `.jsee` | `.vbee` |
+| Windows | 지원 | 지원(Microsoft가 VBScript를 제거할 때까지) |
+| Mac | 지원 | 지원 안 함 |
 
-파일 열기 실패와 같은 오류가 발생해도 try-catch 문을 사용하면 스크립트가 강제로 종료되지 않고 계속 실행됩니다.
+새 매크로에는 JavaScript를 사용하는 것이 좋습니다. Microsoft는 VBScript를 더 이상 사용하지 않도록 지정했으며 이후 버전의 Windows에서 제거할 예정입니다. 기존 매크로를 변경하려면 [VBScript 매크로를 JavaScript로 변경 (튜토리얼)](../tutorial/tutorial_vbscript)을 참조하십시오.
 
-새 매크로에는 JavaScript를 사용하는 것이 좋습니다. Microsoft는 VBScript를 더 이상 사용하지 않도록 지정했으며 이후 버전의 Windows에서 제거할 예정입니다. 또한 VBScript 매크로는 Mac에서 실행되지 않습니다.
+Windows에서는 JavaScript 매크로를 두 가지 엔진으로 실행할 수 있습니다. [JScript와 V8 (기능)](engines)을 참조하십시오.

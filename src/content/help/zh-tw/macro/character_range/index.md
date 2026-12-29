@@ -7,7 +7,7 @@
 | 屬性 | 說明 |
 | --- | --- |
 | [`CharRange`](char_range) | 指定物件是字元範圍 (true) 還是字串 (false)。 |
-| [`Enabled`](enabled) | 指定是否啟用物件的旗標。 |
+| [`Enabled`](enabled) | 指定模糊比對是否使用此項目。 |
 | [`Find`](find) | 如果物件是字串，指定要搜尋的字串。 |
 | [`Max`](max) | 指定物件的最大字元。 |
 | [`Min`](min) | 指定物件的最小字元。 |

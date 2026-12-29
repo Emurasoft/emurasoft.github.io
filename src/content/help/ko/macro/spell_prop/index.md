@@ -18,6 +18,20 @@
 | [`Script`](script) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **스크립트** 체크 박스에 해당합니다. |
 | [`SingleQuotes`](singlequotes) | 구성 속성의 [**맞춤법** 페이지](../../dlg/properties/spell/index)에 있는 **작은따옴표로 묶인 문자열** 체크 박스에 해당합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 주석에서만 맞춤법을 검사하도록 설정합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Spell.Enabled = true;
+cfg.Spell.Comment = true;
+cfg.Spell.Rest = false;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 10.00 이상에서 지원됩니다.

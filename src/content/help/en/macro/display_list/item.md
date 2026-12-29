@@ -128,6 +128,17 @@ If the object is a color list, it should be one of the following values.
 
 If the object is a search list, it specifies the number of the search string color: 1 for Search string (1), 2 for Search string (2), and so on.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the text color of comments as a hexadecimal number.
+
+```javascript
+item = document.Config.Display.ColorList.Item( eeColorComment );
+alert( item.TextColor.toString( 16 ) );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

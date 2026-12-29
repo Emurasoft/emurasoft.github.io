@@ -1,6 +1,6 @@
 # Style 属性 (DisplayItem 对象)
 
-指定对象的样式。
+指定文本的样式，例如粗体或下划线。
 
 ### \[JavaScript\]
 
@@ -29,6 +29,18 @@ nStyle 参数会是下列值之一。
 | 4 | 波形线 |
 | 5 | 虚线 |
 | 6 | 粗线 |
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例为 URL 添加下划线。
+
+```javascript
+cfg = document.Config;
+cfg.Display.ColorList.Item( eeColorURL ).Style = 1;
+cfg.Save();
+```
 
 ## 版本
 

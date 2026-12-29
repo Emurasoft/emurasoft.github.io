@@ -1,6 +1,6 @@
 # Style プロパティ (DisplayItem オブジェクト)
 
-オブジェクトの形式を指定します。
+太字や下線など、文字のスタイルを指定します。
 
 ### \[JavaScript\]
 
@@ -29,6 +29,18 @@ nStyle パラメーターは次の値のいずれかになります。
 | 4 | 波線 |
 | 5 | 点線 |
 | 6 | 太線 |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、URL に下線を付けます。
+
+```javascript
+cfg = document.Config;
+cfg.Display.ColorList.Item( eeColorURL ).Style = 1;
+cfg.Save();
+```
 
 ## バージョン
 

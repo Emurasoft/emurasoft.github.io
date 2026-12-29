@@ -1,6 +1,6 @@
 # Flags Property (KeyboardItem Object)
 
-Specifies the flags of the object.
+Specifies the keys to hold down, such as Ctrl and Shift, and whether `Key` is a virtual-key code.
 
 ### \[JavaScript\]
 

@@ -20,6 +20,16 @@ scrollY = yPos
 
 如果 Window 对象不是 EmEditor 窗口，则会发生错误。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例将第 3 行显示在窗口顶部。
+
+```javascript
+scrollY = 3;
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

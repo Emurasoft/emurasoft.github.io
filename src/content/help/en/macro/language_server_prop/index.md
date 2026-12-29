@@ -11,6 +11,18 @@ This object has the settings of the [**Language Server** page](../../dlg/propert
 | [`ShowTooltip`](show_tooltip) | Corresponds to the **Show hover tooltip** check box in the [**Language Server** page](../../dlg/properties/language_server/index) of Configuration Properties. |
 | [`Type`](type) | Corresponds to the **Document Type** drop-down list box in the [**Language Server** page](../../dlg/properties/language_server/index) of Configuration Properties. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example turns off the language server.
+
+```javascript
+cfg = document.Config;
+cfg.LanguageServer.Enabled = false;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 23.0 or later.

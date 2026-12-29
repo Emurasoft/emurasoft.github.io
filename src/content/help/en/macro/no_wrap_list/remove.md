@@ -1,6 +1,6 @@
 # Remove Method (NoWrapList Collection)
 
-Removes an item.
+Removes a word from the list.
 
 ### \[JavaScript\]
 

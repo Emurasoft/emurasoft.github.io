@@ -18,6 +18,20 @@
 | [`Script`](script) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **脚本** 复选框相对应。 |
 | [`SingleQuotes`](singlequotes) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **单引号内的字符串** 复选框相对应。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例只对注释进行拼写检查。
+
+```javascript
+cfg = document.Config;
+cfg.Spell.Enabled = true;
+cfg.Spell.Comment = true;
+cfg.Spell.Rest = false;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 10.00 或之后的版本。

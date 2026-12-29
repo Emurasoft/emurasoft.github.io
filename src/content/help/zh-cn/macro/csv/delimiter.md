@@ -16,6 +16,20 @@ s = object.Delimiter
 object.Delimiter = s
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在输出栏中列出所有 CSV 格式的名称和分隔符。
+
+```javascript
+OutputBar.Visible = true;
+csvs = editor.CsvList;
+for( i = 1; i <= csvs.Count; i++ ) {
+	OutputBar.writeln( csvs.Item( i ).Name + ": " + csvs.Item( i ).Delimiter );
+}
+```
+
 ## 版本
 
 支持 EmEditor 15.2 或之后的版本。

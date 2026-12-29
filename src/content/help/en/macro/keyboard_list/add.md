@@ -1,6 +1,6 @@
 # Add Method (KeyboardList Collection)
 
-Adds an item.
+Adds a shortcut key.
 
 ### \[JavaScript\]
 
@@ -38,6 +38,18 @@ Specifies the command ID of the item to add.
 ## Notes
 
 If an item with the same key and flags already exists, the method changes the command of that item instead of adding an item.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example assigns Ctrl+Shift+F11 to the Save As command. 0x7A is the virtual-key code of F11, and 4100 is the ID of the command.
+
+```javascript
+cfg = document.Config;
+cfg.Keyboard.List.Add( 0x7A, eeVirtualKey | eeCtrl | eeShift, 4100 );
+cfg.Save();
+```
 
 ## Version
 

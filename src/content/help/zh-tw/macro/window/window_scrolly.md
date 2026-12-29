@@ -20,6 +20,16 @@ scrollY = yPos
 
 如果 Window 物件不是 EmEditor 視窗，會發生錯誤。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會在視窗的頂端顯示第 3 行。
+
+```javascript
+scrollY = 3;
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

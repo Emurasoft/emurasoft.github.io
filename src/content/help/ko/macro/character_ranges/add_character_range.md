@@ -1,6 +1,6 @@
 # AddCharacterRange 메서드 (CharacterRanges 컬렉션)
 
-문자 범위를 추가합니다.
+유사 일치에서 다른 문자열로 취급할 문자 범위를 추가합니다.
 
 ### \[JavaScript\]
 

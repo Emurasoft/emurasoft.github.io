@@ -14,6 +14,17 @@ document.selection.Tabify();
 document.selection.Tabify
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將整個文件的空格變更為 Tab。
+
+```javascript
+document.selection.SelectAll();
+document.selection.Tabify();
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

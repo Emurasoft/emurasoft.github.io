@@ -14,6 +14,16 @@ s = object.Name;
 s = object.Name
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示目前組態的名稱。
+
+```javascript
+alert( document.Config.Name );
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

@@ -1,6 +1,6 @@
 # Add 方法 (KeyboardList 集合)
 
-新增一個項目。
+新增快速鍵。
 
 ### \[JavaScript\]
 
@@ -38,6 +38,18 @@ list.Add nKey, nFlags, nCommand
 ## 備註
 
 如果已存在具有相同按鍵和旗標的項目，此方法會變更該項目的命令，而不是新增項目。
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將 Ctrl+Shift+F11 指派給「另存新檔」命令。0x7A 是 F11 的虛擬按鍵碼，4100 是命令的 ID。
+
+```javascript
+cfg = document.Config;
+cfg.Keyboard.List.Add( 0x7A, eeVirtualKey | eeCtrl | eeShift, 4100 );
+cfg.Save();
+```
 
 ## 版本
 

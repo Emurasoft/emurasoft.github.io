@@ -7,9 +7,9 @@
 | 屬性 | 說明 |
 | --- | --- |
 | [`CharacterRanges`](character_ranges) | 檢索或設定 [`CharacterRanges` 集合](../character_ranges/index)。 |
-| [`Flags`](flags) | 設定或檢索旗標。 |
-| [`MaxEditDistance`](max_edit_distance) | 檢索或設定最大編輯距離。 |
-| [`Percent`](percent) | 設定或檢索相似度的百分比值。 |
+| [`Flags`](flags) | 設定或檢索模糊比對的選項。 |
+| [`MaxEditDistance`](max_edit_distance) | 設定或檢索符合的字串最多可以有幾個不同的字元，範圍為 1 到 5。 |
+| [`Percent`](percent) | 設定或檢索符合的字串必須有多相似，以 50 到 100 的百分比表示。 |
 
 ## 方法
 

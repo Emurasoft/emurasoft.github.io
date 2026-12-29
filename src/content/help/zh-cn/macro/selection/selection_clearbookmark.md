@@ -14,6 +14,16 @@ document.selection.ClearBookmark();
 document.selection.ClearBookmark
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例清除当前行的书签。
+
+```javascript
+document.selection.ClearBookmark();
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

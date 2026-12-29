@@ -28,6 +28,24 @@ Optional. Specifies where the menu should be displayed. The following value can 
 
 Returns the identifier of the selected menu item, or 0 if no item is selected.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example shows a menu at the cursor, and displays the text of the selected item.
+
+```javascript
+menu = CreatePopupMenu();
+menu.Add( "First", 1 );
+menu.Add( "Second", 2, eeMenuChecked );
+menu.Add( "", 0, eeMenuSeparator );
+menu.Add( "Third", 3 );
+n = menu.Track( 0 );
+if( n != 0 ) {
+	alert( menu.GetText( n ) );
+}
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

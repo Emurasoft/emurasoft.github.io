@@ -13,10 +13,10 @@ CsvList 컬렉션은 [`Csv` 개체](../csv/index)의 컬렉션을 제공합니�
 
 | 메서드 | 설명 |
 | --- | --- |
-| [`Add`](add) | 항목을 추가합니다. |
-| [`Insert`](insert) | 항목을 삽입합니다. |
-| [`Remove`](remove) | 항목을 제거합니다. |
-| [`Reset`](reset) | 컬렉션을 재설정합니다. |
+| [`Add`](add) | 목록의 끝에 CSV 형식을 추가합니다. |
+| [`Insert`](insert) | 목록의 지정한 위치에 CSV 형식의 복사본을 삽입합니다. |
+| [`Remove`](remove) | 목록에서 CSV 형식을 제거합니다. |
+| [`Reset`](reset) | CSV 형식의 목록을 기본값으로 되돌립니다. |
 
 ## 참고
 

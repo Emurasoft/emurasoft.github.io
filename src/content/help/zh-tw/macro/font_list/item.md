@@ -41,6 +41,16 @@ Set item = List.Item( Index )
 | eeFontWesternEuropean | 15 |
 | eeFontOem | 16 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示用於日文的字型名稱。
+
+```javascript
+alert( document.Config.Font.DisplayList.Item( eeFontJapanese ).Name );
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

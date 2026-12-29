@@ -16,6 +16,19 @@
 | [`ShowTabs`](show_tabs) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **탭 보이기** 체크 박스에 해당합니다. |
 | [`ShowUserDefinedGuides`](show_user_defined_guides) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **사용자 지정 가이드 보이기** 체크 박스에 해당합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 공백과 탭을 표시합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowSpaces = true;
+cfg.Mark.ShowTabs = true;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

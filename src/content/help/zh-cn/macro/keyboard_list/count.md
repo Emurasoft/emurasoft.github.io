@@ -1,6 +1,6 @@
 # Count 属性 (KeyboardList 集合)
 
-检索项目的总数。
+检索快捷键的数量。
 
 ### \[JavaScript\]
 

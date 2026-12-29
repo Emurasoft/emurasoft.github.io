@@ -14,6 +14,17 @@ document.selection.SelectWord();
 document.selection.SelectWord
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示光标处的单词。
+
+```javascript
+document.selection.SelectWord();
+alert( document.selection.Text );
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

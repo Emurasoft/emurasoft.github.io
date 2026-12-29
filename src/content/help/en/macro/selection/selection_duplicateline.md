@@ -14,6 +14,16 @@ document.selection.DuplicateLine();
 document.selection.DuplicateLine
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example duplicates the current line.
+
+```javascript
+document.selection.DuplicateLine();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

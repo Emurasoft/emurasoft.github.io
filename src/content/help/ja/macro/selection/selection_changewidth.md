@@ -40,6 +40,17 @@ document.selection.ChangeWidth nFlags [, szChars ]
 
 eeWidthCustom が指定されている場合、変換する個々の全角文字の組み合わせを設定できます。使用しない場合は、このパラメーターを省略できます。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、全角の英数字を半角に変換します。
+
+```javascript
+document.selection.SelectAll();
+document.selection.ChangeWidth( eeWidthHalfWidth | eeWidthAlphanumeric );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

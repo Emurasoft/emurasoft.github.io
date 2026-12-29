@@ -22,6 +22,19 @@ This object has the settings of the [**General** page](../../dlg/properties/gene
 | [`VirtualSpace`](virtual_space) | Corresponds to the **Enable virtual space** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
 | [`WrapMode`](wrap_mode) | Corresponds to the **Wrap by** drop-down list box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example shows the ruler and the line numbers.
+
+```javascript
+cfg = document.Config;
+cfg.General.ShowRuler = true;
+cfg.General.ShowLineNumbers = true;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

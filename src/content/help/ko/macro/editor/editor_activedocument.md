@@ -14,6 +14,16 @@ doc = editor.ActiveDocument;
 Set doc = editor.ActiveDocument
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 활성 문서의 이름을 표시합니다.
+
+```javascript
+alert( editor.ActiveDocument.Name );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

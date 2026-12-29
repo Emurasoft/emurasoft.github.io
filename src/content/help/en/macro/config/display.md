@@ -15,6 +15,18 @@ obj = object.Display;
 Set obj = object.Display
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example changes the line spacing.
+
+```javascript
+cfg = document.Config;
+cfg.Display.LineSpace = 4;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

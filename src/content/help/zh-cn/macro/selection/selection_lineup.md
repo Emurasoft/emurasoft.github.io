@@ -24,6 +24,17 @@ document.selection.LineUp [ bExtend [, nCount ] ]
 
 可选项。指定上移的行数。默认值是 1。如果指定的是负数，该方法与 [**LineDown** 方法](selection_linedown) 的行为相同。如果指定值为 0，该方法的行为与指定值为 1 时的行为相同。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例将光标移动到上一行。
+
+```javascript
+document.selection.EndOfDocument();
+document.selection.LineUp();
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

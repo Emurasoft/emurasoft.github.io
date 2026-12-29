@@ -36,6 +36,17 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 선택 영역의 기준 지점의 줄 번호를 지정합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 줄 1의 시작 부분부터 줄 3의 시작 부분까지 텍스트를 선택합니다.
+
+```javascript
+document.selection.SetActivePoint( eePosLogical, 1, 3 );
+document.selection.SetAnchorPoint( eePosLogical, 1, 1 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.03 이상에서 지원됩니다.

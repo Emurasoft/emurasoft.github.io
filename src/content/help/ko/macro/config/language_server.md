@@ -14,6 +14,18 @@ obj = object.LanguageServer;
 Set obj = object.LanguageServer
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 언어 서버를 끕니다.
+
+```javascript
+cfg = document.Config;
+cfg.LanguageServer.Enabled = false;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 23.0 이상에서 지원됩니다.

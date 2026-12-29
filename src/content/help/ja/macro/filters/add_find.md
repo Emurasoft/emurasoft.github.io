@@ -1,6 +1,6 @@
 # AddFind メソッド (Filters コレクション)
 
-検索するアイテムを追加します。
+検索する文字列を追加します。このコレクションは、`BatchFind` メソッドまたは `BatchFindInFiles` メソッドで使用します。
 
 ### \[JavaScript\]
 
@@ -52,6 +52,19 @@ list.AddFind strFind [, nFlags [, nExFlags ] ]
 | eeExFindUnbookmarkedOnly | ブックマークが設定されていない行のみ一致します。このフラグは eeExFindBookmarkedOnly と一緒に指定することはできません。 |
 | eeExFilterBegin | 開始フィルターを指定します。このフラグは eeExFilterEnd と一緒に指定することはできません。 |
 | eeExFilterEnd | 終了フィルターを指定します。このフラグは eeExFilterBegin と一緒に指定することはできません。 |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、「apple」または「cherry」を含む行を検索し、新しい文書に抽出します。
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple" );
+fs.AddFind( "cherry" );
+document.selection.BatchFind( fs, eeFindExtract | eeFindLineOnly );
+```
 
 ## バージョン
 

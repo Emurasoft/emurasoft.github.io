@@ -1,6 +1,6 @@
 # Add メソッド (NoWrapList コレクション)
 
-アイテムを追加します。
+行末で分割しない単語を追加します。
 
 ### \[JavaScript\]
 
@@ -27,6 +27,19 @@ list.Add sName, bEnabled
 ## 注意
 
 同じ名前 (大文字と小文字を区別しない) のアイテムが既に存在する場合、このメソッドはアイテムを追加せずに、そのアイテムが有効かどうかを変更します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、行末で分割しない単語を追加します。
+
+```javascript
+cfg = document.Config;
+cfg.NoWrap.Enabled = true;
+cfg.NoWrap.List.Add( "New York", true );
+cfg.Save();
+```
 
 ## バージョン
 

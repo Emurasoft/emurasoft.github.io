@@ -14,6 +14,17 @@ document.selection.Cut();
 document.selection.Cut
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 줄을 잘라냅니다.
+
+```javascript
+document.selection.SelectLine();
+document.selection.Cut();
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

@@ -7,9 +7,9 @@
 | 속성 | 설명 |
 | --- | --- |
 | [`CharacterRanges`](character_ranges) | [`CharacterRanges` 컬렉션](../character_ranges/index)을 검색하거나 설정합니다. |
-| [`Flags`](flags) | 플래그를 설정하거나 검색합니다. |
-| [`MaxEditDistance`](max_edit_distance) | 최대 편집 거리를 설정하거나 검색합니다. |
-| [`Percent`](percent) | 유사도의 백분율 값을 설정하거나 검색합니다. |
+| [`Flags`](flags) | 유사 일치의 옵션을 설정하거나 검색합니다. |
+| [`MaxEditDistance`](max_edit_distance) | 일치하는 문자열에 허용되는 다른 문자의 최대 개수를 1부터 5까지의 값으로 설정하거나 검색합니다. |
+| [`Percent`](percent) | 일치하는 문자열이 얼마나 유사해야 하는지를 50부터 100까지의 백분율로 설정하거나 검색합니다. |
 
 ## 메서드
 

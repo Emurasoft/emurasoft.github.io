@@ -1,6 +1,6 @@
 # Enabled 속성 (Filter 개체)
 
-개체를 사용할지 여부를 나타내는 플래그를 지정합니다.
+이 필터가 켜져 있는지 여부를 지정합니다.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ item.Enabled = b;
 ```vbscript
 b = item.Enabled
 item.Enabled = b
+```
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 첫 번째 필터를 끄고 목록에는 남겨 둡니다.
+
+```javascript
+fs = document.filters;
+fs.Item( 1 ).Enabled = false;
+document.filters = fs;
 ```
 
 ## 버전

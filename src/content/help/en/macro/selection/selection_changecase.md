@@ -26,6 +26,17 @@ Specifies one of the following values:
 | eeCaseUpperCase | Converts lowercase letters to uppercase letters. |
 | eeCaseCapitalize | Capitalizes the first letter of each word (EmEditor Professional Version 4.10 or later). |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example capitalizes each word of the document.
+
+```javascript
+document.selection.SelectAll();
+document.selection.ChangeCase( eeCaseCapitalize );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

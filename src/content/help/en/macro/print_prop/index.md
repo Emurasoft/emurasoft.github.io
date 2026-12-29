@@ -14,6 +14,18 @@ This object has the settings of the [**Print** page](../../dlg/properties/print/
 | [`ShowLineNumbers`](show_line_numbers) | Corresponds to the **Print line numbers** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties. |
 | [`WrapPage`](wrap_page) | Corresponds to the **Wrap by page when printing** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example prints the line numbers.
+
+```javascript
+cfg = document.Config;
+cfg.Print.ShowLineNumbers = true;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

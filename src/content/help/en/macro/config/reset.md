@@ -1,6 +1,6 @@
 # Reset Method (Config Object)
 
-Resets the configuration.
+Returns all the settings of the configuration to the default values.
 
 ### \[JavaScript\]
 

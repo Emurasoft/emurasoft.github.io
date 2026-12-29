@@ -21,6 +21,18 @@
 | [`VerticalLine`](vertical_line) | 구성 속성의 [**스크롤** 페이지](../../dlg/properties/scroll/index)에 있는 **세로 줄** 체크 박스에 해당합니다. |
 | [`VerticalPage`](vertical_page) | 구성 속성의 [**스크롤** 페이지](../../dlg/properties/scroll/index)에 있는 **항상 1 페이지 세로 스크롤 활성화** 체크 박스에 해당합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 부드러운 스크롤을 켭니다.
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.Smooth = true;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

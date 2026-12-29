@@ -1,6 +1,6 @@
 # Count 속성 (KeyboardList 컬렉션)
 
-항목 수를 검색합니다.
+바로 가기 키의 수를 검색합니다.
 
 ### \[JavaScript\]
 

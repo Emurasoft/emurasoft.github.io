@@ -36,6 +36,16 @@ wnd.SetPosition x, y, width, height
 
 位置採用螢幕坐標。對於子視窗，位置相對於父視窗的工作區。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將 EmEditor 視窗移動到螢幕的左上角，並變更其大小。
+
+```javascript
+Window.SetPosition( 0, 0, 1200, 800 );
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

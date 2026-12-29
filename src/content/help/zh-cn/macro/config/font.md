@@ -14,6 +14,18 @@ obj = object.Font;
 Set obj = object.Font
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例更改标准字体的大小。
+
+```javascript
+cfg = document.Config;
+cfg.Font.DisplayList.Item( eeFontNormal ).Size = 12;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

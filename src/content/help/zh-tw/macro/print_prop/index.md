@@ -14,6 +14,18 @@
 | [`ShowLineNumbers`](show_line_numbers) | 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **列印行號** 核取方塊相對應。 |
 | [`WrapPage`](wrap_page) | 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **列印時按頁面換行** 核取方塊相對應。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會列印行號。
+
+```javascript
+cfg = document.Config;
+cfg.Print.ShowLineNumbers = true;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor Professional Version 7.00 或之後的版本。

@@ -1,6 +1,6 @@
 # Add 方法 (Filters 集合)
 
-新增一個項目。
+將篩選新增到清單的結尾。
 
 ### \[JavaScript\]
 
@@ -72,6 +72,20 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 | eeExFindLinkFile | 指定 `strFilter` 是連結檔案的檔案路徑，該連結檔案包含多個用換行字元分隔的搜尋字串。如果一行中包含 Tab，則搜尋字串是第一個不包含 Tab 的字串。 `strFilter` 可以是 EmEditor 安裝路徑的相對路徑。它可以包含環境變數，例如 %USERPROFILE%。要指定正在執行的巨集資料夾中的檔案，請使用以下形式：<br>ScriptFullName.substr( 0, ScriptFullName.lastIndexOf( "\\\\" ) + 1 ) + "LinkFile.txt" |
 | eeExFindNumberRange | 符合 [數字範圍運算式](../../howto/search/number_range_syntax)。此旗標不能與 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 合用。 |
 | eeExFindFuzzy | 使用模糊比對。 |
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例只顯示包含「apple」或「cherry」的行。
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "apple", true );
+fs.Add( "cherry", true, 0, eeFindLogicalOr );
+document.filters = fs;
+```
 
 ## 版本
 

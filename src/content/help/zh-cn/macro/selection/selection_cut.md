@@ -14,6 +14,17 @@ document.selection.Cut();
 document.selection.Cut
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例剪切当前行。
+
+```javascript
+document.selection.SelectLine();
+document.selection.Cut();
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

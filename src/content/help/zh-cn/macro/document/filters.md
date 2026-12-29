@@ -16,6 +16,10 @@ Set fs = document.filters
 document.filters = fs
 ```
 
+## 备注
+
+此属性返回筛选的副本。更改集合后，请将其重新分配给此属性。
+
 ## 示例
 
 ### \[JavaScript\]

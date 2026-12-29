@@ -36,6 +36,17 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 指定選定內容原點的行號。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會選取從第 1 行開頭到第 3 行開頭的文字。
+
+```javascript
+document.selection.SetActivePoint( eePosLogical, 1, 3 );
+document.selection.SetAnchorPoint( eePosLogical, 1, 1 );
+```
+
 ## 版本
 
 支援 EmEditor 4.03 或之後的版本。

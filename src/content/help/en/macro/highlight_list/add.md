@@ -1,6 +1,6 @@
 # Add Method (HighlightList Collection)
 
-Adds an item.
+Adds a word to highlight.
 
 ### \[JavaScript\]
 
@@ -47,6 +47,19 @@ Corresponds to the **Inside tag only** check box in the [**Highlight (1)** page]
 `bRegExp`
 
 Corresponds to the **Regular expression** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example highlights the lines from "ERROR" to the end of the line.
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.Enabled = true;
+cfg.Highlight.List.Add( "ERROR", 1, true, false, true, true, false, false );
+cfg.Save();
+```
 
 ## Version
 

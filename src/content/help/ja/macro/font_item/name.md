@@ -1,6 +1,6 @@
 # Name プロパティ (FontItem オブジェクト)
 
-オブジェクトの名前を指定します。
+「Consolas」など、フォントの名前を指定します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,20 @@ item.Name = s;
 ```vbscript
 s = item.Name
 item.Name = s
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、標準フォントを変更します。
+
+```javascript
+cfg = document.Config;
+item = cfg.Font.DisplayList.Item( eeFontNormal );
+item.Name = "Consolas";
+item.Size = 11;
+cfg.Save();
 ```
 
 ## バージョン

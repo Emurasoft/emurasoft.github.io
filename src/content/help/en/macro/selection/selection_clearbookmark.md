@@ -14,6 +14,16 @@ document.selection.ClearBookmark();
 document.selection.ClearBookmark
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example removes the bookmark of the current line.
+
+```javascript
+document.selection.ClearBookmark();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

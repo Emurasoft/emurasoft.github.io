@@ -31,6 +31,17 @@ document.selection.StartOfLine [ bExtend [, nFlags ] ]
 | eeLineLogical | 指定邏輯行。 |
 | eeLineHomeText | 移動到文字的開始位置，不算空白。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會在目前行的文字前面插入「// 」。
+
+```javascript
+document.selection.StartOfLine( false, eeLineLogical | eeLineHomeText );
+document.selection.Text = "// ";
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

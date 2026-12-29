@@ -1,6 +1,6 @@
 # Remove Method (Filters Collection)
 
-Removes an item.
+Removes a filter from the list.
 
 ### \[JavaScript\]
 

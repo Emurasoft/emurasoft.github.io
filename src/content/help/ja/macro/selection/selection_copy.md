@@ -25,6 +25,18 @@ document.selection.Copy [ nFlags ]
 | eeCopyUnicode | Unicode でコピーします (既定)。 |
 | eeCopyQuotes | 引用マークを付けてコピーします。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書全体をクリップボードにコピーします。
+
+```javascript
+document.selection.SelectAll();
+document.selection.Copy();
+document.selection.Collapse();
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

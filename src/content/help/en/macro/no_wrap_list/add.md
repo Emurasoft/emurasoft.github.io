@@ -1,6 +1,6 @@
 # Add Method (NoWrapList Collection)
 
-Adds an item.
+Adds a word that is not divided at the end of a line.
 
 ### \[JavaScript\]
 
@@ -27,6 +27,19 @@ Specifies whether the item is enabled.
 ## Notes
 
 If an item with the same name (not case-sensitive) already exists, the method changes whether that item is enabled instead of adding an item.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example adds a word that is not divided at the end of a line.
+
+```javascript
+cfg = document.Config;
+cfg.NoWrap.Enabled = true;
+cfg.NoWrap.List.Add( "New York", true );
+cfg.Save();
+```
 
 ## Version
 

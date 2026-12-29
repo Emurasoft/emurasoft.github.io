@@ -13,8 +13,8 @@ CharacterRanges collection provides a collection of [`CharacterRange` objects](.
 
 | Method | Description |
 | --- | --- |
-| [`AddCharacterRange`](add_character_range) | Adds a character range. |
-| [`AddString`](add_string) | Adds a string. |
+| [`AddCharacterRange`](add_character_range) | Adds a range of characters that the fuzzy search treats as another string. |
+| [`AddString`](add_string) | Adds a string that the fuzzy search treats as another string. |
 | [`Clear`](clear) | Removes all items in the collection. |
 
 ## Version

@@ -13,8 +13,8 @@ CharacterRanges コレクションは [CharacterRange オブジェクト](../cha
 
 | メソッド | 説明 |
 | --- | --- |
-| [`AddCharacterRange`](add_character_range) | 文字範囲を追加します。 |
-| [`AddString`](add_string) | 文字列を追加します。 |
+| [`AddCharacterRange`](add_character_range) | あいまい一致で別の文字列とみなす文字の範囲を追加します。 |
+| [`AddString`](add_string) | あいまい一致で別の文字列とみなす文字列を追加します。 |
 | [`Clear`](clear) | コレクションのすべてのアイテムを削除します。 |
 
 ## バージョン

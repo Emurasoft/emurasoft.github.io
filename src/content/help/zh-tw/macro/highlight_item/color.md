@@ -1,6 +1,6 @@
 # Color 屬性 (HighlightItem 物件)
 
-指定物件的顏色。
+以下列其中一個數字指定醒目提示的顏色。
 
 ### \[JavaScript\]
 
@@ -29,6 +29,18 @@ item.Color = n
 | 12 | 比較 - 新增 |
 | 13 | 比較 - 刪除 |
 | 14 | 比較 - 空白 |
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將第一個醒目提示單字的顏色變更為「醒目提示 (2)」。
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.List.Item( 1 ).Color = 1;
+cfg.Save();
+```
 
 ## 版本
 

@@ -1,6 +1,6 @@
 # Reset Method (CsvList Collection)
 
-Resets the collection to default.
+Returns the list of CSV formats to the default.
 
 ### \[JavaScript\]
 

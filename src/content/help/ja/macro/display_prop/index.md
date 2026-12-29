@@ -13,6 +13,18 @@
 | [`SearchColors`](search_colors) | 構成のプロパティの [\[表示\] ページ](../../dlg/properties/display/index) の \[検索色\] テキスト ボックスに相当します。 |
 | [`SearchList`](search_list) | 検索色のリストの [DisplayList コレクション](../display_list/index) を取得します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、行間を変更します。
+
+```javascript
+cfg = document.Config;
+cfg.Display.LineSpace = 4;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

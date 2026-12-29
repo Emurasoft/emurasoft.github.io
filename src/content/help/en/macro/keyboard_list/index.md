@@ -6,15 +6,15 @@ KeyboardList collection provides a collection of [KeyboardItem objects](../keybo
 
 | Property | Description |
 | --- | --- |
-| [`Count`](count) | Retrieves the number of items. |
+| [`Count`](count) | Retrieves the number of the shortcut keys. |
 | [`Item`](item) | Retrieves the [KeyboardItem object](../keyboard_item/index) for the specified index. |
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
-| [`Add`](add) | Adds an item. |
-| [`Remove`](remove) | Removes an item. |
+| [`Add`](add) | Adds a shortcut key. |
+| [`Remove`](remove) | Removes a shortcut key. |
 
 ## Examples
 

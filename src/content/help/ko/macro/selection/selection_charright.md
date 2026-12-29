@@ -24,6 +24,16 @@ document.selection.CharRight [ bExtend [, nCount ] ]
 
 선택 사항입니다. 오른쪽으로 이동할 문자 수를 지정합니다. 기본값은 1입니다. 음수이면 이 메서드는 [**CharLeft** 메서드](selection_charleft)처럼 작동합니다. 0이면 1처럼 작동합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 다음 다섯 글자를 선택합니다.
+
+```javascript
+document.selection.CharRight( true, 5 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

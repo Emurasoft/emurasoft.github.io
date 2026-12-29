@@ -1,6 +1,6 @@
 # Add 메서드 (HighlightList 컬렉션)
 
-항목을 추가합니다.
+강조 표시할 단어를 추가합니다.
 
 ### \[JavaScript\]
 
@@ -47,6 +47,19 @@ list.Add sName, nColor, bWord, bRightSide, bRightAll, bCase, bInsideTag, bRegExp
 `bRegExp`
 
 구성 속성의 [**강조 표시 (1)** 페이지](../../dlg/properties/highlight1/index)에 있는 **정규식** 체크 박스에 해당합니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 "ERROR"부터 줄의 끝까지 강조 표시합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.Enabled = true;
+cfg.Highlight.List.Add( "ERROR", 1, true, false, true, true, false, false );
+cfg.Save();
+```
 
 ## 버전
 

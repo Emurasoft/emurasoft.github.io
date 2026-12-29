@@ -1,9 +1,13 @@
 # 支持 JavaScript 或 VBScript (功能)
 
-EmEditor 把 JavaScript 或 VBScript 作为它的宏语言，所以对于熟悉 HTML 或 Windows 脚本编写的用户，编写宏并不困难。对于不熟悉这些脚本语言的用户，EmEditor 也能让你轻松地编辑宏。EmEditor 能录制键盘动作，并把它保存到一个能随时加载的宏文件中。通过 JavaScript 或 VBScript，你还能轻松地检查代码出错的部分。例如，在 JavaScript 中，你能用下列语句来排查错误:
+EmEditor 没有自己专用的宏语言。宏使用 JavaScript 或 VBScript，因此你可以运用从网页或 Windows 脚本中学到的知识。如果你不了解这些语言，可以先[录制宏](../tutorial/tutorial_record)，以后再进行更改。
 
-try { ... } catch(e) { ... }
+| | JavaScript | VBScript {{win}} |
+| --- | --- | --- |
+| 文件扩展名 | `.jsee` | `.vbee` |
+| Windows | 支持 | 支持，直到 Microsoft 移除 VBScript |
+| Mac | 支持 | 不支持 |
 
-当存在一个错误，例如无法打开文件，try-catch 语句会允许脚本继续执行，而不是强制终止它。
+建议用 JavaScript 编写新的宏。Microsoft 已弃用 VBScript，并计划在将来的 Windows 版本中将其移除。要改写旧的宏，请参阅[将 VBScript 宏改写为 JavaScript (教程)](../tutorial/tutorial_vbscript)。
 
-建议用 JavaScript 编写新的宏。Microsoft 已弃用 VBScript，并计划在将来的 Windows 版本中将其移除。此外，VBScript 宏不能在 Mac 上运行。
+在 Windows 上，JavaScript 宏可以在两种引擎上运行。请参阅[JScript 和 V8 (功能)](engines)。

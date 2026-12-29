@@ -1,6 +1,6 @@
 # TextMode 属性 (DisplayItem 对象)
 
-指定文本颜色模式。
+指定文本使用该项目的颜色、默认颜色，还是不使用自己的颜色。
 
 ### \[JavaScript\]
 

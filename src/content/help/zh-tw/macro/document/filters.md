@@ -16,6 +16,10 @@ Set fs = document.filters
 document.filters = fs
 ```
 
+## 備註
+
+此屬性會返回篩選的複本。變更集合之後，請將集合重新指派給此屬性。
+
 ## 範例
 
 ### \[JavaScript\]

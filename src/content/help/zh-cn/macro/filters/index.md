@@ -15,13 +15,13 @@ Filters 集合提供 [Filter 对象](../filter/index) 的集合。
 
 | 方法 | 说明 |
 | --- | --- |
-| [`Add`](add) | 添加一个项目。 |
-| [`AddFind`](add_find) | 添加一个要搜索的项目。 |
-| [`AddReplace`](add_replace) | 添加一个要替换的项目。 |
+| [`Add`](add) | 将筛选添加到列表的末尾。 |
+| [`AddFind`](add_find) | 添加要查找的字符串，以便将集合用于 `BatchFind` 或 `BatchFindInFiles` 方法。 |
+| [`AddReplace`](add_replace) | 添加一对要查找的字符串和新字符串，以便将集合用于 `BatchReplace` 或 `BatchReplaceInFiles` 方法。 |
 | [`Clear`](clear) | 删除集合中的所有项目。 |
 | [`Export`](export) | 导出集合到 TSV 文件中。 |
 | [`Import`](import) | 导入一个 TSV 文件到集合中。 |
-| [`Remove`](remove) | 删除一个项目。 |
+| [`Remove`](remove) | 从列表中删除筛选。 |
 
 ## Examples
 

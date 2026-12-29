@@ -1,6 +1,6 @@
 # Enabled Property (CharacterRange Object)
 
-Specifies the flag indicating whether the object is enabled.
+Specifies whether the fuzzy search uses this item.
 
 ### \[JavaScript\]
 

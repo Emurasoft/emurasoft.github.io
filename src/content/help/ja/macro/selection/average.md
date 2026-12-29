@@ -14,6 +14,17 @@ v = document.selection.Average;
 v = document.selection.Average
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、3 列目の平均を表示します。
+
+```javascript
+document.selection.SelectColumn( 3 );
+alert( document.selection.Average );
+```
+
 ## バージョン
 
 EmEditor Professional Version 21.5 以上で利用できます。

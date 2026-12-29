@@ -31,6 +31,18 @@ yPos = document.selection.GetActivePointY( nFlags [, iSel ] )
 
 省略可能。複数選択の場合、1 から始まる選択のインデックスを指定します。0 を指定するか省略すると、通常の選択を指定します。1 以上を指定した場合、 `nFlags` には eePosLogical を指定する必要があります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソルの行番号と桁番号を表示します。
+
+```javascript
+y = document.selection.GetActivePointY( eePosLogical );
+x = document.selection.GetActivePointX( eePosLogical );
+alert( y + ", " + x );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

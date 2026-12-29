@@ -1,6 +1,6 @@
 # Add 方法 (KeyboardList 集合)
 
-添加一个项目。
+添加快捷键。
 
 ### \[JavaScript\]
 
@@ -38,6 +38,18 @@ list.Add nKey, nFlags, nCommand
 ## 备注
 
 如果已存在具有相同按键和标志的项目，此方法会更改该项目的命令，而不是添加项目。
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例将 Ctrl+Shift+F11 分配给 **另存为** 命令。0x7A 是 F11 的虚拟键码，4100 是该命令的 ID。
+
+```javascript
+cfg = document.Config;
+cfg.Keyboard.List.Add( 0x7A, eeVirtualKey | eeCtrl | eeShift, 4100 );
+cfg.Save();
+```
 
 ## 版本
 

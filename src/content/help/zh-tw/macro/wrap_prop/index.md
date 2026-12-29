@@ -12,6 +12,18 @@
 | [`WordWrap`](word_wrap) | 與組態屬性中 [**換行** 頁面](../../dlg/properties/wrap/index) 上的 **自動換行** 核取方塊相對應。 |
 | [`WordWrapAfterMarks`](word_wrap_after_marks) | 與組態屬性中 [**換行** 頁面](../../dlg/properties/wrap/index) 上的 **允許符號後自動換行** 核取方塊相對應。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會設定為不在行尾拆開單字。
+
+```javascript
+cfg = document.Config;
+cfg.Wrap.WordWrap = true;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

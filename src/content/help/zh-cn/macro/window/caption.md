@@ -18,6 +18,16 @@ str = wnd.Caption
 
 此属性最多返回 259 个字符。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示 EmEditor 窗口的标题。
+
+```javascript
+alert( Window.Caption );
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

@@ -14,6 +14,20 @@ len = document.TextLength;
 len = document.TextLength
 ```
 
+## 解説
+
+改行コードも文字数に含まれます。CR+LF は 2 文字として数えられます。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書の文字数を表示します。
+
+```javascript
+alert( document.TextLength );
+```
+
 ## バージョン
 
 EmEditor Professional Version 26.3 以上で利用できます。

@@ -14,6 +14,17 @@ v = document.selection.Average;
 v = document.selection.Average
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示第 3 列的平均值。
+
+```javascript
+document.selection.SelectColumn( 3 );
+alert( document.selection.Average );
+```
+
 ## 版本
 
 支持 EmEditor Professional v21.5 或之后的版本。

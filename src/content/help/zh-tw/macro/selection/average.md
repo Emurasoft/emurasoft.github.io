@@ -14,6 +14,17 @@ v = document.selection.Average;
 v = document.selection.Average
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示第 3 欄的平均值。
+
+```javascript
+document.selection.SelectColumn( 3 );
+alert( document.selection.Average );
+```
+
 ## 版本
 
 支援 EmEditor Professional v21.5 或之後的版本。

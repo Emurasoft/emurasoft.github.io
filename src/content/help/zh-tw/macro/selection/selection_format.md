@@ -27,6 +27,17 @@ document.selection.Format nFlags
 | eeFormatSplitLines | 透過插入新行並刪除尾隨空白來分割行 (適用於 EmEditor 4.10 或之後的版本) 。 |
 | eeFormatJoinLines | 透過移除換行符並在每行末尾插入空白來合併行 (適用於 EmEditor 4.10 或之後的版本) 。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將所有行合併為一行。
+
+```javascript
+document.selection.SelectAll();
+document.selection.Format( eeFormatJoinLines );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

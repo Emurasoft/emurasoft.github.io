@@ -28,6 +28,24 @@ id = popupmenu.Track( [flags] )
 
 선택한 메뉴 항목의 식별자를 반환하며, 항목을 선택하지 않으면 0을 반환합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 커서 위치에 메뉴를 표시하고 선택한 항목의 텍스트를 표시합니다.
+
+```javascript
+menu = CreatePopupMenu();
+menu.Add( "First", 1 );
+menu.Add( "Second", 2, eeMenuChecked );
+menu.Add( "", 0, eeMenuSeparator );
+menu.Add( "Third", 3 );
+n = menu.Track( 0 );
+if( n != 0 ) {
+	alert( menu.GetText( n ) );
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 5.00 이상에서 지원됩니다.

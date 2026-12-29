@@ -35,6 +35,18 @@ yPos = document.selection.GetActivePointY( nFlags [, iSel ] )
 
 可选项。指定选定内容的索引，以 1 为基准。如果指定 0 或省略，会指定标准选择。如果指定 1 或更大值，则 `nFlags` 参数必须为 eePosLogical。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示光标所在的行号和列号。
+
+```javascript
+y = document.selection.GetActivePointY( eePosLogical );
+x = document.selection.GetActivePointX( eePosLogical );
+alert( y + ", " + x );
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

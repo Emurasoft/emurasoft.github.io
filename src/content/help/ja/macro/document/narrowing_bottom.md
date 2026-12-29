@@ -16,6 +16,17 @@ n = document.NarrowingBottom
 document.NarrowingBottom = n
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、最初の 2 行だけを編集できるようにします。
+
+```javascript
+document.NarrowingTop = 0;
+document.NarrowingBottom = 2;
+```
+
 ## バージョン
 
 EmEditor Professional Version 14.6 以上で利用できます。

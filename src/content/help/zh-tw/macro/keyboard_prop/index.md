@@ -8,6 +8,18 @@
 | --- | --- |
 | [`List`](list) | 檢索 [`KeyboardList` 集合](../keyboard_list/index)。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將 Ctrl+Shift+F11 指派給「另存新檔」命令。
+
+```javascript
+cfg = document.Config;
+cfg.Keyboard.List.Add( 0x7A, eeVirtualKey | eeCtrl | eeShift, 4100 );
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

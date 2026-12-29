@@ -1,6 +1,6 @@
 # AddFind 方法 (Filters 集合)
 
-新增一個要搜尋的項目。
+新增要搜尋的字串，以便將集合用於 `BatchFind` 或 `BatchFindInFiles` 方法。
 
 ### \[JavaScript\]
 
@@ -52,6 +52,19 @@ list.AddFind strFind [, nFlags [, nExFlags ] ]
 | eeExFindUnbookmarkedOnly | 僅符合未標示為書籤的行。此旗標不能與 eeExFindBookmarkedOnly 合用。 |
 | eeExFilterBegin | 指定一個開始篩選。此旗標不能與 eeExFilterEnd 合用。 |
 | eeExFilterEnd | 指定一個結束篩選。此旗標不能與 eeExFilterBegin 合用。 |
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會尋找包含「apple」或「cherry」的行，並將其擷取到新文件中。
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple" );
+fs.AddFind( "cherry" );
+document.selection.BatchFind( fs, eeFindExtract | eeFindLineOnly );
+```
 
 ## 版本
 

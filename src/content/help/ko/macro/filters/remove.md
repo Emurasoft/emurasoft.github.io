@@ -1,6 +1,6 @@
 # Remove 메서드 (Filters 컬렉션)
 
-항목을 제거합니다.
+목록에서 필터를 제거합니다.
 
 ### \[JavaScript\]
 

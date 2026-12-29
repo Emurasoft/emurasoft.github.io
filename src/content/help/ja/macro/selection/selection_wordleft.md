@@ -24,6 +24,18 @@ document.selection.WordLeft [ bExtend [, nCount ] ]
 
 省略可能。左に移動する単語数を指定します。省略すると、1 単語だけ左に移動します。0 より小さい数を指定すると、 [WordRight メソッド](selection_wordright) のように動作します。0 を指定すると、1 を指定したように動作します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソルの左の単語を削除します。
+
+```javascript
+document.selection.EndOfLine();
+document.selection.WordLeft( true );
+document.selection.Delete();
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

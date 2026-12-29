@@ -17,6 +17,20 @@
 | [`TabColumns`](tab_columns) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **탭 열** 텍스트 상자에 해당합니다. |
 | [`WrapIndent`](wrap_indent) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **줄 바꿈 들여쓰기** 체크 박스에 해당합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 탭 대신 공백 네 개를 사용하도록 설정합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Indent.TabColumns = 4;
+cfg.Indent.IndentColumns = 4;
+cfg.Indent.InsertSpaces = true;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

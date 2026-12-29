@@ -16,6 +16,19 @@
 | [`ShowTabs`](show_tabs) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示定位點** 核取方塊相對應。 |
 | [`ShowUserDefinedGuides`](show_user_defined_guides) | 與組態屬性中 [**段落標記** 頁面](../../dlg/properties/marks/index) 上的 **顯示使用者定義的輔助線** 核取方塊相對應。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示空格和 Tab。
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowSpaces = true;
+cfg.Mark.ShowTabs = true;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

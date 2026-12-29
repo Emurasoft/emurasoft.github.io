@@ -25,6 +25,18 @@ Optional. Specifies one of the following values:
 | eeCopyUnicode | Copies as Unicode (default). |
 | eeCopyQuotes | Copies in quotes. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example copies the whole document to the Clipboard.
+
+```javascript
+document.selection.SelectAll();
+document.selection.Copy();
+document.selection.Collapse();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

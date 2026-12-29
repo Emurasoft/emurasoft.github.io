@@ -1,6 +1,6 @@
 # Count 속성 (HighlightList 컬렉션)
 
-항목 수를 검색합니다.
+목록에 있는 단어 수를 검색합니다.
 
 ### \[JavaScript\]
 

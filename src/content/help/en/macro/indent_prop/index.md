@@ -17,6 +17,20 @@ This object has the settings of the [**Tab/Indent** dialog box](../../dlg/proper
 | [`TabColumns`](tab_columns) | Corresponds to the **Tab columns** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
 | [`WrapIndent`](wrap_indent) | Corresponds to the **Wrap indent** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example uses four spaces instead of a tab.
+
+```javascript
+cfg = document.Config;
+cfg.Indent.TabColumns = 4;
+cfg.Indent.IndentColumns = 4;
+cfg.Indent.InsertSpaces = true;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

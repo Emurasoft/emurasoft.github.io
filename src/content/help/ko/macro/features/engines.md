@@ -49,3 +49,4 @@ WebView2를 사용할 수 없으면 EmEditor는 매크로를 JScript로 실행�
 - [\#language 지시문 (스크립트 지시문)](../directive/language)
 - [웹에서 데이터 가져오기 (튜토리얼)](../tutorial/tutorial_fetch)
 - [Windows 스크립트 호스트 (기능)](windows_scripting_host)
+- [VBScript 매크로를 JavaScript로 변경 (튜토리얼)](../tutorial/tutorial_vbscript)

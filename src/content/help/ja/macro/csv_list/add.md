@@ -1,6 +1,6 @@
 # Add メソッド (CsvList コレクション)
 
-アイテムを追加します。
+CSV フォーマットを一覧の最後に追加します。
 
 ### \[JavaScript\]
 
@@ -27,6 +27,20 @@ list.Add strName, strDelimiter
 ## 解説
 
 コレクションには最大 64 個のアイテムを含めることができます。
+
+この変更は、コレクションが Editor オブジェクトの [`CsvList` プロパティ](../editor/csv_list)に代入されたときにだけ保存されます。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、縦線で区切る CSV フォーマットを追加します。
+
+```javascript
+csvs = editor.CsvList;
+csvs.Add( "Vertical bar", "|" );
+editor.CsvList = csvs;
+```
 
 ## バージョン
 

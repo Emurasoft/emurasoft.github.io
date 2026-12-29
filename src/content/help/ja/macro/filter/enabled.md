@@ -1,6 +1,6 @@
 # Enabled プロパティ (Filter オブジェクト)
 
-オブジェクトが有効かどうか示すフラグを指定します。
+このフィルターが有効かどうかを指定します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ item.Enabled = b;
 ```vbscript
 b = item.Enabled
 item.Enabled = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、最初のフィルターを一覧に残したまま、オフにします。
+
+```javascript
+fs = document.filters;
+fs.Item( 1 ).Enabled = false;
+document.filters = fs;
 ```
 
 ## バージョン

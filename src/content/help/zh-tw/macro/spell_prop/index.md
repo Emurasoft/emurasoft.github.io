@@ -18,6 +18,20 @@
 | [`Script`](script) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **指令碼** 核取方塊相對應。 |
 | [`SingleQuotes`](singlequotes) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **單引號中的字串** 核取方塊相對應。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例只檢查註解中的拼字。
+
+```javascript
+cfg = document.Config;
+cfg.Spell.Enabled = true;
+cfg.Spell.Comment = true;
+cfg.Spell.Rest = false;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor 10.00 或之後的版本。

@@ -1,6 +1,6 @@
 # Enabled 属性 (NoWrapItem 对象)
 
-指定表示对象是否被启用的标志。
+指定是否将该单词保持在同一行中。
 
 ### \[JavaScript\]
 

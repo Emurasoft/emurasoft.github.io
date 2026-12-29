@@ -41,7 +41,7 @@ languages.
 | \\xXX |  | The Latin-1 character with the encoding specified by the two hexadecimal digits. |
 | \\uXXXX |  | The Unicode character with the encoding specified by the four hexadecimal digits. |
 
-### ![Reference link icon](../../images/g.webp) Reference:  [JScript \ Special Characters (Microsoft Learn)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar\#String_literals)
+### ![Reference link icon](../../images/g.webp) Reference:  [JScript \ Special Characters (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#string_literals)
 
 ### \[VBScript\]
 

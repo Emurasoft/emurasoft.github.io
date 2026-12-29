@@ -1,6 +1,6 @@
 # AddCharacterRange Method (CharacterRanges Collection)
 
-Adds a character range.
+Adds a range of characters that the fuzzy search treats as another string.
 
 ### \[JavaScript\]
 

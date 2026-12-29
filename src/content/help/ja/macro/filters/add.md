@@ -1,6 +1,6 @@
 # Add メソッド (Filters コレクション)
 
-アイテムを追加します。
+フィルターを一覧の最後に追加します。
 
 ### \[JavaScript\]
 
@@ -74,6 +74,20 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 | eeExFindLinkFile | `strFilter` が改行で分割された複数の検索文字列を含むリンク ファイルへのファイルのパスであることを指定します。行にタブ文字が含まれている場合、検索文字列はタブを含まない最初の文字列になります。 `strFilter` は EmEditor インストール パスからの相対パスにすることができます。%USERPROFILE% などの環境変数を含むこともできます。実行中のマクロ フォルダー内のファイルを指定するには、次のようにしてください。<br>ScriptFullName.substr( 0, ScriptFullName.lastIndexOf( "\\\\" ) + 1 ) + "LinkFile.txt" |
 | eeExFindNumberRange | [数値範囲表現](../../howto/search/number_range_syntax) に一致します。このフラグは、eeFindReplaceEscSeq または eeFindReplaceRegExp と一緒に指定することはできません。 |
 | eeExFindFuzzy | あいまい一致を使用します。 |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、「apple」または「cherry」を含む行を表示します。
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "apple", true );
+fs.Add( "cherry", true, 0, eeFindLogicalOr );
+document.filters = fs;
+```
 
 ## バージョン
 

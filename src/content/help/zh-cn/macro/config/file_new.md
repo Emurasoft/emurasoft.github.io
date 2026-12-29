@@ -14,6 +14,19 @@ obj = object.FileNew;
 Set obj = object.FileNew
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例将新文件的编码设置为 UTF-8。
+
+```javascript
+cfg = document.Config;
+cfg.FileNew.Encoding = eeEncodingUTF8;
+cfg.FileNew.UnicodeSignature = false;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

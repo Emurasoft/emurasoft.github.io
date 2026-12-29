@@ -15,13 +15,13 @@ Filters コレクションは、 [Filter オブジェクト](../filter/index) �
 
 | メソッド | 説明 |
 | --- | --- |
-| [`Add`](add) | アイテムを追加します。 |
-| [`AddFind`](add_find) | 検索するアイテムを追加します。 |
-| [`AddReplace`](add_replace) | 置換するアイテムを追加します。 |
+| [`Add`](add) | フィルターを一覧の最後に追加します。 |
+| [`AddFind`](add_find) | 検索する文字列を追加します。このコレクションは、`BatchFind` メソッドまたは `BatchFindInFiles` メソッドで使用します。 |
+| [`AddReplace`](add_replace) | 検索する文字列と置換後の文字列の組を追加します。このコレクションは、`BatchReplace` メソッドまたは `BatchReplaceInFiles` メソッドで使用します。 |
 | [`Clear`](clear) | コレクションのすべてのアイテムを削除します。 |
 | [`Export`](export) | コレクションを TSV ファイルにエクスポートします。 |
 | [`Import`](import) | TSV ファイルをコレクションにインポートします。 |
-| [`Remove`](remove) | アイテムを削除します。 |
+| [`Remove`](remove) | フィルターを一覧から削除します。 |
 
 ## 例
 

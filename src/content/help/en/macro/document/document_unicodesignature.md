@@ -17,6 +17,18 @@ bUnicodeSignature = document.UnicodeSignature
 document.UnicodeSignature = bUnicodeSignature
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example adds a signature (BOM) to a UTF-8 document.
+
+```javascript
+if( document.Encoding == eeEncodingUTF8 ) {
+	document.UnicodeSignature = true;
+}
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

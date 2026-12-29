@@ -21,6 +21,18 @@
 | [`VerticalLine`](vertical_line) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **垂直線** 核取方塊相對應。 |
 | [`VerticalPage`](vertical_page) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **總是允許1頁垂直捲動** 核取方塊相對應。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會開啟平滑捲動。
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.Smooth = true;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

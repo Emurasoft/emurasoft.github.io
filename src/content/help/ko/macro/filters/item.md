@@ -20,6 +20,21 @@ Set item = list.Item( Index )
 
 항목의 인덱스를 1부터 시작하는 정수로 지정합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 모든 필터의 문자열을 표시합니다.
+
+```javascript
+fs = document.filters;
+str = "";
+for( i = 1; i <= fs.Count; i++ ) {
+	str += fs.Item( i ).Value + "\r\n";
+}
+alert( str );
+```
+
 ## 버전
 
 EmEditor Professional 버전 16.0 이상에서 지원됩니다.

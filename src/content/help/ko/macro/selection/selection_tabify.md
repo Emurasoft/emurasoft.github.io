@@ -14,6 +14,17 @@ document.selection.Tabify();
 document.selection.Tabify
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서 전체의 공백을 탭으로 변경합니다.
+
+```javascript
+document.selection.SelectAll();
+document.selection.Tabify();
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

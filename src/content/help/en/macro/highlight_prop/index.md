@@ -26,6 +26,19 @@ This object has the settings of the [**Highlight (1)** page](../../dlg/propertie
 | [`TagBegin`](tag_begin) | Corresponds to the **Begin tag** text box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
 | [`TagEnd`](tag_end) | Corresponds to the **End tag** text box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example adds a word to highlight.
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.Enabled = true;
+cfg.Highlight.List.Add( "TODO", 0, true, false, false, true, false, false );
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

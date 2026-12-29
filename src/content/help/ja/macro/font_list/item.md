@@ -41,6 +41,16 @@ Set item = List.Item( Index )
 | eeFontWesternEuropean | 15 |
 | eeFontOem | 16 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、日本語用のフォントの名前を表示します。
+
+```javascript
+alert( document.Config.Font.DisplayList.Item( eeFontJapanese ).Name );
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

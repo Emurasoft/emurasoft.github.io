@@ -14,6 +14,19 @@ obj = object.Mark;
 Set obj = object.Mark
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 공백과 탭을 표시합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowSpaces = true;
+cfg.Mark.ShowTabs = true;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

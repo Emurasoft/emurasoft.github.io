@@ -16,6 +16,19 @@ b = reg.IgnoreCase
 reg.IgnoreCase = b
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示 true，因为忽略了字母的大小写。
+
+```javascript
+re = editor.regex;
+re.Pattern = "Apple";
+re.IgnoreCase = true;
+alert( re.Test( "apple" ) );
+```
+
 ## 版本
 
 支持 EmEditor Professional Version 15.9 或之后的版本。

@@ -6,15 +6,15 @@ KeyboardList 集合提供了 [KeyboardItem 物件](../keyboard_item/index) 的�
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Count`](count) | 檢索項目總數。 |
+| [`Count`](count) | 檢索快速鍵的數目。 |
 | [`Item`](item) | 為指定索引檢索 [KeyboardItem 物件](../keyboard_item/index)。 |
 
 ## 方法
 
 | 方法 | 說明 |
 | --- | --- |
-| [`Add`](add) | 新增一個項目。 |
-| [`Remove`](remove) | 刪除一個項目。 |
+| [`Add`](add) | 新增快速鍵。 |
+| [`Remove`](remove) | 移除快速鍵。 |
 
 ## 範例
 

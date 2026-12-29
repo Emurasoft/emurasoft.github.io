@@ -1,6 +1,6 @@
 # Load Method (Config Object)
 
-Loads a configuration.
+Reads the saved settings of a configuration, and discards the changes that were not saved.
 
 ### \[JavaScript\]
 
@@ -19,6 +19,18 @@ object.Load [ strName ]
 `strName`
 
 Optional. Specifies the name of the configuration to be loaded. If specified, the name of this object changes to `strName`. If omitted, the name will not be changed.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example reads the saved settings again, and cancels the change that is not saved.
+
+```javascript
+cfg = document.Config;
+cfg.Indent.TabColumns = 2;
+cfg.Load();
+```
 
 ## Version
 

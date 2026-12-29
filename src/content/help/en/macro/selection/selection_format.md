@@ -27,6 +27,17 @@ Specifies one of the following values:
 | eeFormatSplitLines | Splits lines by inserting newline characters and removing trailing spaces (EmEditor Professional Version 4.10 or later). |
 | eeFormatJoinLines | Joins lines by removing newline characters and inserting spaces at the end of each line (EmEditor Professional Version 4.10 or later). |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example joins all the lines into one.
+
+```javascript
+document.selection.SelectAll();
+document.selection.Format( eeFormatJoinLines );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

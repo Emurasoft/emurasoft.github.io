@@ -30,6 +30,17 @@ Optional. Specifies a combination of the following values:
 | eeLineView | Specifies the view line. |
 | eeLineLogical | Specifies the logical line. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example adds a comma at the end of the current line.
+
+```javascript
+document.selection.EndOfLine( false, eeLineLogical );
+document.selection.Text = ",";
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

@@ -26,6 +26,19 @@
 | [`TagBegin`](tag_begin) | 与配置属性中 [**高亮（1）** 页面](../../dlg/properties/highlight1/index) 上的 **开始标签** 文本框相对应。 |
 | [`TagEnd`](tag_end) | 与配置属性中 [**高亮（1）** 页面](../../dlg/properties/highlight1/index) 上的 **结束标签** 文本框相对应。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例添加要高亮显示的单词。
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.Enabled = true;
+cfg.Highlight.List.Add( "TODO", 0, true, false, false, true, false, false );
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

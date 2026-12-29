@@ -1,6 +1,6 @@
 # Insert Method (CsvList Collection)
 
-Inserts an item.
+Inserts a copy of a CSV format at the specified position of the list.
 
 ### \[JavaScript\]
 

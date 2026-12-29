@@ -13,10 +13,10 @@ CsvList collection provides a collection of [`Csv` objects](../csv/index).
 
 | Method | Description |
 | --- | --- |
-| [`Add`](add) | Adds an item. |
-| [`Insert`](insert) | Inserts an item. |
-| [`Remove`](remove) | Removes an item. |
-| [`Reset`](reset) | Resets the collection. |
+| [`Add`](add) | Adds a CSV format to the end of the list. |
+| [`Insert`](insert) | Inserts a copy of a CSV format at the specified position of the list. |
+| [`Remove`](remove) | Removes a CSV format from the list. |
+| [`Reset`](reset) | Returns the list of CSV formats to the default. |
 
 ## Remarks
 

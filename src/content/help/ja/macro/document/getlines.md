@@ -24,6 +24,16 @@ nLines = document.GetLines( [ nFlags ] )
 | --- | --- |
 | eeGetLineView | 表示座標を指定します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書の行数と、長い行が折り返されている場合の画面上の行数を表示します。
+
+```javascript
+alert( document.GetLines() + ", " + document.GetLines( eeGetLineView ) );
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

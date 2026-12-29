@@ -1,6 +1,6 @@
 # Remove Method (HighlightList Collection)
 
-Removes an item.
+Removes a word from the list.
 
 ### \[JavaScript\]
 
@@ -19,6 +19,18 @@ list.Remove Index
 `Index`
 
 Specifies the index of the item as a one-based integer, or the name of the item as a string (not case-sensitive).
+
+## Examples
+
+### \[JavaScript\]
+
+The following example removes a word.
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.List.Remove( "TODO" );
+cfg.Save();
+```
 
 ## Version
 

@@ -6,12 +6,12 @@ This object has the colors and the style of one item, such as the selected text.
 
 | Property | Description |
 | --- | --- |
-| [`BackColor`](back_color) | Specifies the background color of the object. |
-| [`BackMode`](back_mode) | Specifies the background color mode. |
-| [`LineColor`](line_color) | Specifies the underline color of the object. |
-| [`Style`](style) | Specifies the style of the object. |
-| [`TextColor`](text_color) | Specifies the text color of the object. |
-| [`TextMode`](text_mode) | Specifies the text color mode. |
+| [`BackColor`](back_color) | Specifies the background color as an RGB value, from 0 to 0xFFFFFF. |
+| [`BackMode`](back_mode) | Specifies whether the background uses the color of the item, the default color, or no color. |
+| [`LineColor`](line_color) | Specifies the color of the underline as an RGB value, from 0 to 0xFFFFFF. |
+| [`Style`](style) | Specifies the style of the text, such as bold or underline. |
+| [`TextColor`](text_color) | Specifies the color of the text as an RGB value, from 0 to 0xFFFFFF. |
+| [`TextMode`](text_mode) | Specifies whether the text uses the color of the item, the default color, or no color of its own. |
 
 ## Version
 

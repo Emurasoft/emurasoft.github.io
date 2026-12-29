@@ -71,6 +71,10 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 
 返回 1 如果搜索字符串被找到；如果没有找到搜索字符串，则返回 0。如果 eeFindCount，eeFindBookmark，eeFindSelectAll，eeFindExtract 标志被指定，那么返回值就是文档中匹配的字符串所出现的次数。
 
+## 备注
+
+如果查找到达文档末尾，会出现一条消息，询问是否从开头继续。要在查找时不显示此消息，请在 `nFlags` 中添加 eeFindReplaceQuiet。
+
 ## 示例
 
 ### \[JavaScript\]
@@ -78,7 +82,7 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 下面的示例选择下一个数字。
 
 ```javascript
-if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp ) ) {
+if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp | eeFindReplaceQuiet ) ) {
 	alert( "Not found" );
 }
 ```

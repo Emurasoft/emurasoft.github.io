@@ -20,6 +20,16 @@ editor.CsvList = csvs
 
 The object to set must be a CsvList collection retrieved from this property. If another object is specified, an error occurs.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the number of the CSV formats.
+
+```javascript
+alert( editor.CsvList.Count );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 19.4 or later.

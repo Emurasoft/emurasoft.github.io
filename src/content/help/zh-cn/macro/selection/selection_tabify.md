@@ -14,6 +14,17 @@ document.selection.Tabify();
 document.selection.Tabify
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例将整个文档中的空格转换为制表符。
+
+```javascript
+document.selection.SelectAll();
+document.selection.Tabify();
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

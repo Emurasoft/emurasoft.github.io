@@ -13,6 +13,18 @@
 | [`SaveToSameFolder`](save_to_same_folder) | 구성 속성의 [**백업** 페이지](../../dlg/properties/backup/index)에 있는 **같은 폴더에 백업 저장** 체크 박스에 해당합니다. |
 | [`UseRecycleBin`](use_recycle_bin) | 구성 속성의 [**백업** 페이지](../../dlg/properties/backup/index)에 있는 **백업을 위하여 휴지통 사용** 체크 박스에 해당합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 백업을 휴지통에 저장하도록 설정합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Backup.UseRecycleBin = true;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

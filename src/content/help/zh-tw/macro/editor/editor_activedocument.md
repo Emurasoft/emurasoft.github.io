@@ -14,6 +14,16 @@ doc = editor.ActiveDocument;
 Set doc = editor.ActiveDocument
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示作用中文件的名稱。
+
+```javascript
+alert( editor.ActiveDocument.Name );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

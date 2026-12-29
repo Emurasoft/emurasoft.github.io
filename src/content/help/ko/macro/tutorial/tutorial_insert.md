@@ -38,7 +38,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 | \\xXX |  | 두 자리 16진수로 지정한 인코딩의 Latin-1 문자. |
 | \\uXXXX |  | 네 자리 16진수로 지정한 인코딩의 유니코드 문자. |
 
-### ![참조 링크 아이콘](../../images/g.webp) 참조:  [JScript \ 특수 문자 (Microsoft Learn)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar\#String_literals)
+### ![참조 링크 아이콘](../../images/g.webp) 참조:  [JScript \ 특수 문자 (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar#string_literals)
 
 ### \[VBScript\]
 

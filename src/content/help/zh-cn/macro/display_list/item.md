@@ -128,6 +128,17 @@ Set item = list.Item( Index )
 
 如果对象是一个搜索列表，它指定搜索字符串颜色的编号：1 表示搜索字符串 (1)，2 表示搜索字符串 (2)，依此类推。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例以十六进制数显示注释的文本颜色。
+
+```javascript
+item = document.Config.Display.ColorList.Item( eeColorComment );
+alert( item.TextColor.toString( 16 ) );
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

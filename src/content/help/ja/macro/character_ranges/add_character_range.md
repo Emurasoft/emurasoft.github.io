@@ -1,6 +1,6 @@
 # AddCharacterRange メソッド (CharacterRanges コレクション)
 
-文字範囲を追加します。
+あいまい一致で別の文字列とみなす文字の範囲を追加します。
 
 ### \[JavaScript\]
 

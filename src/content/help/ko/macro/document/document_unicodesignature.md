@@ -16,6 +16,18 @@ bUnicodeSignature = document.UnicodeSignature
 document.UnicodeSignature = bUnicodeSignature
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 UTF-8 문서에 서명(BOM)을 추가합니다.
+
+```javascript
+if( document.Encoding == eeEncodingUTF8 ) {
+	document.UnicodeSignature = true;
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

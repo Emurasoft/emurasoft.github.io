@@ -128,6 +128,17 @@ Set item = list.Item( Index )
 
 如果物件是一個搜尋清單，項目指定搜尋字串顏色的編號：1 代表搜尋字串(1)，2 代表搜尋字串(2)，依此類推。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會以十六進位數字顯示註解的文字顏色。
+
+```javascript
+item = document.Config.Display.ColorList.Item( eeColorComment );
+alert( item.TextColor.toString( 16 ) );
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

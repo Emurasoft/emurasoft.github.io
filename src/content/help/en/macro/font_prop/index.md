@@ -11,6 +11,18 @@ This object has the settings of the [**Customize Font** dialog box](../../dlg/pr
 | [`SameFontPrint`](same_font_print) | Corresponds to the [**Use display font as printer font** check box](../../dlg/properties/font/index) in the Customize Font dialog box. |
 | [`UsePrinterFont`](use_printer_font) | Corresponds to the [**Include default printer fonts in the lists below** check box](../../dlg/properties/font/index) in the Customize Font dialog box. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example changes the size of the normal font.
+
+```javascript
+cfg = document.Config;
+cfg.Font.DisplayList.Item( eeFontNormal ).Size = 12;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

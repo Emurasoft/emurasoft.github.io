@@ -18,6 +18,20 @@ This object has the settings of the [**Spelling** page](../../dlg/properties/spe
 | [`Script`](script) | Corresponds to the **Script** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
 | [`SingleQuotes`](singlequotes) | Corresponds to the **Strings enclosed in single quotation marks** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example checks the spelling only in comments.
+
+```javascript
+cfg = document.Config;
+cfg.Spell.Enabled = true;
+cfg.Spell.Comment = true;
+cfg.Spell.Rest = false;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 10.00 or later.

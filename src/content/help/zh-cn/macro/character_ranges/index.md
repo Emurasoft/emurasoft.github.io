@@ -13,8 +13,8 @@ CharacterRanges 集合提供 [`CharacterRange` 对象](../character_range/index)
 
 | 方法 | 说明 |
 | --- | --- |
-| [`AddCharacterRange`](add_character_range) | 添加字符范围。 |
-| [`AddString`](add_string) | 添加一个字符串。 |
+| [`AddCharacterRange`](add_character_range) | 添加一个字符范围，使模糊匹配将其视为另一个字符串。 |
+| [`AddString`](add_string) | 添加一个字符串，使模糊匹配将其视为另一个字符串。 |
 | [`Clear`](clear) | 删除集合中的所有项目。 |
 
 ## 版本

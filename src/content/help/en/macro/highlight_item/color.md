@@ -1,6 +1,6 @@
 # Color Property (HighlightItem Object)
 
-Specifies the color of the object.
+Specifies the color of the highlight, as one of the numbers below.
 
 ### \[JavaScript\]
 
@@ -29,6 +29,18 @@ The value should be one of the following values.
 | 12 | Compare - Added |
 | 13 | Compare - Deleted |
 | 14 | Compare - Blank |
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes the color of the first highlighted word to Highlight (2).
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.List.Item( 1 ).Color = 1;
+cfg.Save();
+```
 
 ## Version
 

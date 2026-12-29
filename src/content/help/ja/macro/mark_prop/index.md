@@ -16,6 +16,19 @@
 | [`ShowTabs`](show_tabs) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[タブ表示\] チェック ボックスに相当します。 |
 | [`ShowUserDefinedGuides`](show_user_defined_guides) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[ユーザー定義ガイドを表示\] チェック ボックスに相当します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、空白とタブの記号を表示します。
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowSpaces = true;
+cfg.Mark.ShowTabs = true;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

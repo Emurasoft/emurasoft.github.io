@@ -1,6 +1,6 @@
 # Name Property (NoWrapItem Object)
 
-Specifies the name of the object.
+Specifies the word that is not divided at the end of a line.
 
 ### \[JavaScript\]
 

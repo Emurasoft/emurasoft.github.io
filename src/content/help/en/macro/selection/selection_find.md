@@ -71,6 +71,10 @@ Specifies a combination of the following values. However, only one of eeExFindRe
 
 Returns 1 if the searched string is found, or 0 if not found. However, if the eeFindCount, eeFindBookmark, eeFindSelectAll, or eeFindExtract flag is specified, the return value is the number of the occurrences of the matched string in the document.
 
+## Remarks
+
+If the search reaches the end of the document, a message asks whether to continue from the beginning. To search without this message, add eeFindReplaceQuiet to `nFlags`.
+
 ## Examples
 
 ### \[JavaScript\]
@@ -78,7 +82,7 @@ Returns 1 if the searched string is found, or 0 if not found. However, if the ee
 The following example selects the next number.
 
 ```javascript
-if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp ) ) {
+if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp | eeFindReplaceQuiet ) ) {
 	alert( "Not found" );
 }
 ```

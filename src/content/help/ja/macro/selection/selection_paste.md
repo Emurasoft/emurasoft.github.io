@@ -27,6 +27,17 @@ document.selection.Paste [ nFlags ]
 | eeCopyNL | 改行コードを付けて貼り付けます。 |
 | eeCopySystemDefault | [システム既定のエンコード](../../glossary/systemdefaultencoding) で貼り付けます。他の値と組み合わせることはできません。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、クリップボードの文字列を文書の末尾に貼り付けます。
+
+```javascript
+document.selection.EndOfDocument();
+document.selection.Paste();
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

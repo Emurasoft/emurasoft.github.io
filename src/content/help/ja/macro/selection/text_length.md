@@ -14,6 +14,20 @@ len = document.selection.TextLength;
 len = document.selection.TextLength
 ```
 
+## 解説
+
+改行コードも文字数に含まれます。CR+LF は 2 文字として数えられます。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、選択した文字数をステータス バーに表示します。
+
+```javascript
+status = document.selection.TextLength + " characters";
+```
+
 ## バージョン
 
 EmEditor Professional Version 26.1 以上で利用できます。

@@ -15,13 +15,13 @@ Filters 컬렉션은 [Filter 개체](../filter/index)의 컬렉션을 제공합�
 
 | 메서드 | 설명 |
 | --- | --- |
-| [`Add`](add) | 항목을 추가합니다. |
-| [`AddFind`](add_find) | 검색 항목을 추가합니다. |
-| [`AddReplace`](add_replace) | 바꾸기 항목을 추가합니다. |
+| [`Add`](add) | 목록의 끝에 필터를 추가합니다. |
+| [`AddFind`](add_find) | 컬렉션을 `BatchFind` 또는 `BatchFindInFiles` 메서드에서 사용할 수 있도록 검색할 문자열을 추가합니다. |
+| [`AddReplace`](add_replace) | 컬렉션을 `BatchReplace` 또는 `BatchReplaceInFiles` 메서드에서 사용할 수 있도록 검색할 문자열과 바꿀 문자열의 쌍을 추가합니다. |
 | [`Clear`](clear) | 컬렉션의 모든 항목을 제거합니다. |
 | [`Export`](export) | 컬렉션을 TSV 파일로 내보냅니다. |
 | [`Import`](import) | TSV 파일을 컬렉션으로 가져옵니다. |
-| [`Remove`](remove) | 항목을 제거합니다. |
+| [`Remove`](remove) | 목록에서 필터를 제거합니다. |
 
 ## 예시
 

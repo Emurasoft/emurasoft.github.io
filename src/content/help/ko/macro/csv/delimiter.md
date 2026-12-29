@@ -16,6 +16,20 @@ s = object.Delimiter
 object.Delimiter = s
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 모든 CSV 형식의 이름과 구분 기호를 출력 모음에 표시합니다.
+
+```javascript
+OutputBar.Visible = true;
+csvs = editor.CsvList;
+for( i = 1; i <= csvs.Count; i++ ) {
+	OutputBar.writeln( csvs.Item( i ).Name + ": " + csvs.Item( i ).Delimiter );
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 15.2 이상에서 지원됩니다.

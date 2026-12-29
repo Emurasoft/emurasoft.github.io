@@ -40,6 +40,17 @@ document.selection.ChangeWidth nFlags [, szChars ]
 
 eeWidthCustom을 지정한 경우 변환할 개별 전각 문자의 조합을 설정할 수 있습니다. 사용하지 않으면 이 매개 변수는 생략할 수 있습니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 전각 영문자와 숫자를 반각으로 변경합니다.
+
+```javascript
+document.selection.SelectAll();
+document.selection.ChangeWidth( eeWidthHalfWidth | eeWidthAlphanumeric );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

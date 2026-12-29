@@ -35,7 +35,7 @@ n = editor.Join( nFlags, strDocument1, strColumn1, strDocument2, strColumn2, str
 | eeJoinEndWith | Key1이 Key2로 끝납니다. |
 | eeJoinMatchSplitBoth | 분할된 두 문자열이 일치합니다. |
 | eeJoinMatchSplitOne | Key1이 분할된 Key2와 일치합니다. |
-| eeJoinFuzzy | 퍼지 일치를 사용합니다. 이 플래그는 eeJoinEndWith, eeJoinMatchSplitBoth 또는 eeJoinMatchSplitOne과 함께 사용할 수 없습니다. 이 플래그를 사용하면 처리가 느려집니다. |
+| eeJoinFuzzy | 유사 일치를 사용합니다. 이 플래그는 eeJoinEndWith, eeJoinMatchSplitBoth 또는 eeJoinMatchSplitOne과 함께 사용할 수 없습니다. 이 플래그를 사용하면 처리가 느려집니다. |
 | eeJoinSwap | eeJoinContain, eeJoinStartWith, eeJoinEndWith 또는 eeJoinMatchSplitOne도 지정한 경우 Key1과 Key2를 바꿉니다. |
 
 `strDocument1`

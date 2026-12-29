@@ -10,7 +10,7 @@ This object searches a string with the regular expressions of EmEditor. To get i
 | [`ExFlags`](ex_flags) | Sets or retrieves the extended search flags. |
 | [`Flags`](flags) | Sets or retrieves the search flags. |
 | [`Fuzzy`](fuzzy) | Sets or retrieves the fuzzy matching flag. |
-| [`Global`](global) | Sets or retrieves the global flag. |
+| [`Global`](global) | Sets or retrieves whether `Find` continues from the last match, and whether `Replace` replaces all the matches. The default is false. |
 | [`IgnoreCase`](ignore_case) | Sets or retrieves whether the regular expression ignores cases. |
 | [`match`](match) | Retrieves the Matches collection of the last match. |
 | [`OnlyWord`](only_word) | Sets or retrieves whether the regular expression matches only whole words. |
@@ -23,7 +23,7 @@ This object searches a string with the regular expressions of EmEditor. To get i
 | --- | --- |
 | [`Find`](find) | Searches the specified string for the regular expression and returns a Matches collection if a match is found. |
 | [`Replace`](replace) | Searches the specified string for the regular expression and replaces it with the specified string. |
-| [`Test`](test) | Tests whether the regular expression matches the specified string. |
+| [`Test`](test) | Tests whether the whole string matches the regular expression. |
 
 ## Examples
 

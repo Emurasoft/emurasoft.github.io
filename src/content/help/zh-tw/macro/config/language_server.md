@@ -14,6 +14,18 @@ obj = object.LanguageServer;
 Set obj = object.LanguageServer
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會關閉語言伺服器。
+
+```javascript
+cfg = document.Config;
+cfg.LanguageServer.Enabled = false;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor Professional 版 23.0 或之後的版本。

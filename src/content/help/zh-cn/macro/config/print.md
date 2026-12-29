@@ -14,6 +14,18 @@ obj = object.Print;
 Set obj = object.Print
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例打印行号。
+
+```javascript
+cfg = document.Config;
+cfg.Print.ShowLineNumbers = true;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

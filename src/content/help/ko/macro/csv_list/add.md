@@ -1,6 +1,6 @@
 # Add 메서드 (CsvList 컬렉션)
 
-항목을 추가합니다.
+목록의 끝에 CSV 형식을 추가합니다.
 
 ### \[JavaScript\]
 
@@ -27,6 +27,20 @@ list.Add strName, strDelimiter
 ## 참고
 
 컬렉션에는 최대 64개의 항목을 포함할 수 있습니다.
+
+변경 내용은 컬렉션을 Editor 개체의 [`CsvList` 속성](../editor/csv_list)에 할당할 때만 저장됩니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 세로 막대를 사용하는 CSV 형식을 추가합니다.
+
+```javascript
+csvs = editor.CsvList;
+csvs.Add( "Vertical bar", "|" );
+editor.CsvList = csvs;
+```
 
 ## 버전
 

@@ -14,6 +14,16 @@ document.CopyFullName();
 document.CopyFullName
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example copies the full path of the document to the Clipboard.
+
+```javascript
+document.CopyFullName();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

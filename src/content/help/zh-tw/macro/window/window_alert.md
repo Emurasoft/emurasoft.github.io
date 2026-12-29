@@ -28,6 +28,16 @@ alert strMessage[, strMessage2]
 
 該對話方塊有一個 **停止巨集** 核取方塊。如果使用者選取它，巨集會停止。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示行數。
+
+```javascript
+alert( document.GetLines() + " lines" );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。`strMessage2` 參數是在版本 20.2 中新增的。

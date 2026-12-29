@@ -14,6 +14,18 @@ obj = object.Scroll;
 Set obj = object.Scroll
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例打开平滑滚动。
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.Smooth = true;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

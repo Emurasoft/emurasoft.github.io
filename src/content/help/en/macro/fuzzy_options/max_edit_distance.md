@@ -1,6 +1,6 @@
 # MaxEditDistance Property (FuzzyOptions Object)
 
-Sets or retrieves the maximum edit distance.
+Sets or retrieves the largest number of different characters that a match can have, from 1 to 5.
 
 ### \[JavaScript\]
 

@@ -7,7 +7,7 @@ This object is one of the ranges of characters, or one of the strings, in the op
 | Property | Description |
 | --- | --- |
 | [`CharRange`](char_range) | Specifies whether the object is a character range (true) or a string (false). |
-| [`Enabled`](enabled) | Specifies the flag indicating whether the object is enabled. |
+| [`Enabled`](enabled) | Specifies whether the fuzzy search uses this item. |
 | [`Find`](find) | Specifies the string to search for if the object is a string. |
 | [`Max`](max) | Specifies the maximum character of the object. |
 | [`Min`](min) | Specifies the minimum character of the object. |

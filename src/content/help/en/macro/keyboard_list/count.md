@@ -1,6 +1,6 @@
 # Count Property (KeyboardList Collection)
 
-Retrieves the number of items.
+Retrieves the number of the shortcut keys.
 
 ### \[JavaScript\]
 

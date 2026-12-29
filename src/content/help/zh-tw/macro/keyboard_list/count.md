@@ -1,6 +1,6 @@
 # Count 屬性 (KeyboardList 集合)
 
-檢索項目總數。
+檢索快速鍵的數目。
 
 ### \[JavaScript\]
 

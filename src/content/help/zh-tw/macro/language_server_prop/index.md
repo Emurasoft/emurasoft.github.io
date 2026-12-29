@@ -11,6 +11,18 @@
 | [`ShowTooltip`](show_tooltip) | 與**顯示停留工具提示**核取方塊相對應，該核取方塊在組態屬性對話方塊中的[**語言伺服器**頁面](../../dlg/properties/language_server/index)上。 |
 | [`Type`](type) | 與**文件類型**下拉清單方塊相對應，該清單方塊在組態屬性對話方塊中的[**語言伺服器**頁面](../../dlg/properties/language_server/index)上。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會關閉語言伺服器。
+
+```javascript
+cfg = document.Config;
+cfg.LanguageServer.Enabled = false;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor Professional 版 23.0 或之後的版本。

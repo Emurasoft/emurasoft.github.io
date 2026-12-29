@@ -1,6 +1,6 @@
 # Name 속성 (HighlightItem 개체)
 
-개체의 이름을 지정합니다.
+강조 표시할 단어를 지정합니다.
 
 ### \[JavaScript\]
 

@@ -14,6 +14,20 @@ len = document.TextLength;
 len = document.TextLength
 ```
 
+## 备注
+
+长度包括换行符。CR+LF 计为两个字符。
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示文档中的字符数。
+
+```javascript
+alert( document.TextLength );
+```
+
 ## 版本
 
 支持 EmEditor Professional 26.3 或更高的版本。

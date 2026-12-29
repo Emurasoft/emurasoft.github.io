@@ -27,6 +27,17 @@ document.selection.Paste [ nFlags ]
 | eeCopyNL | 개행 문자와 함께 붙여 넣습니다. |
 | eeCopySystemDefault | [시스템 기본 인코딩](../../glossary/systemdefaultencoding)으로 붙여 넣습니다. 다른 값과 함께 사용할 수 없습니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서의 끝에 텍스트를 붙여 넣습니다.
+
+```javascript
+document.selection.EndOfDocument();
+document.selection.Paste();
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

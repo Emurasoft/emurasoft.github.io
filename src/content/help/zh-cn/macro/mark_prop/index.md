@@ -16,6 +16,19 @@
 | [`ShowTabs`](show_tabs) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示制表符** 复选框相对应。 |
 | [`ShowUserDefinedGuides`](show_user_defined_guides) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示用户自定义参考线** 复选框相对应。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示空格和制表符。
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowSpaces = true;
+cfg.Mark.ShowTabs = true;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

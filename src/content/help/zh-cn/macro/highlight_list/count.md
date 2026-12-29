@@ -1,6 +1,6 @@
 # Count 属性 (HighlightList 集合)
 
-检索项目总数。
+检索列表中的单词数。
 
 ### \[JavaScript\]
 

@@ -58,7 +58,7 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 | eeExFindBOL | 정규식 ‘^’가 선택 영역의 시작과 일치할 수 있습니다. |
 | eeExFindCountFrequency | 추출 결과에서 빈도가 높은 문자열의 표를 만듭니다. eeFindExtract와 함께, 그리고 eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용해야 합니다. 창 탭이 사용으로 설정되어 있어야 합니다. |
 | eeExFindEOL | 정규식 ‘$’가 선택 영역의 끝과 일치할 수 있습니다. |
-| eeExFindFuzzy | 퍼지 일치를 사용합니다. |
+| eeExFindFuzzy | 유사 일치를 사용합니다. |
 | eeExFindLookaround | 선택 영역만 대상으로 하는 정규식 검색에서 선택 영역 바깥을 둘러봅니다(lookaround). |
 | eeExFindNoOverlap | 다음 또는 이전 일치 항목을 찾을 때 겹치는 문자열과 일치시키지 않습니다. |
 | eeExFindNumberRange | [숫자 범위 식](../../howto/search/number_range_syntax)을 일치시킵니다. 이 플래그는 eeFindReplaceEscSeq 또는 eeFindReplaceRegExp와 함께 사용할 수 없습니다. |
@@ -71,6 +71,10 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 
 검색한 문자열을 찾으면 1을, 찾지 못하면 0을 반환합니다. 단, eeFindCount, eeFindBookmark, eeFindSelectAll, eeFindExtract 플래그를 지정한 경우 반환 값은 문서에서 일치하는 문자열의 출현 횟수입니다.
 
+## 참고
+
+검색이 문서의 끝에 도달하면 처음부터 계속할지 묻는 메시지가 나타납니다. 이 메시지 없이 검색하려면 `nFlags`에 eeFindReplaceQuiet를 추가하십시오.
+
 ## 예시
 
 ### \[JavaScript\]
@@ -78,7 +82,7 @@ nFound = document.selection.Find( strFind, nFlags[, nExFlags] )
 다음 예시는 다음 숫자를 선택합니다.
 
 ```javascript
-if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp ) ) {
+if( !document.selection.Find( "\\d+", eeFindNext | eeFindReplaceRegExp | eeFindReplaceQuiet ) ) {
 	alert( "Not found" );
 }
 ```

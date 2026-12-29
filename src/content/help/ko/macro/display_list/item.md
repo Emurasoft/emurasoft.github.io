@@ -128,6 +128,17 @@ Set item = list.Item( Index )
 
 개체가 검색 목록인 경우 검색 문자열 색의 번호를 지정합니다. 1은 검색 문자열 (1), 2는 검색 문자열 (2)를 나타내며, 이후도 마찬가지입니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 주석의 텍스트 색을 16진수로 표시합니다.
+
+```javascript
+item = document.Config.Display.ColorList.Item( eeColorComment );
+alert( item.TextColor.toString( 16 ) );
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

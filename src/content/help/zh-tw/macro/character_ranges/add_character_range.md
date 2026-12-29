@@ -1,6 +1,6 @@
 # AddCharacterRange 方法 (CharacterRanges 集合)
 
-新增字元範圍。
+新增模糊比對會視為另一個字串的字元範圍。
 
 ### \[JavaScript\]
 

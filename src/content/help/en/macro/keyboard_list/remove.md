@@ -1,6 +1,6 @@
 # Remove Method (KeyboardList Collection)
 
-Removes an item.
+Removes a shortcut key.
 
 ### \[JavaScript\]
 

@@ -14,6 +14,17 @@ n = document.BookmarkCount;
 n = document.BookmarkCount
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example sets a bookmark on the current line, and displays the number of the bookmarks.
+
+```javascript
+document.selection.SetBookmark();
+alert( document.BookmarkCount );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 17.9 or later.

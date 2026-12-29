@@ -7,7 +7,7 @@
 | 属性 | 说明 |
 | --- | --- |
 | [`CharRange`](char_range) | 指定对象是字符范围 (true) 还是字符串 (false)。 |
-| [`Enabled`](enabled) | 指定是否启用对象的标志。 |
+| [`Enabled`](enabled) | 指定模糊匹配是否使用此项目。 |
 | [`Find`](find) | 如果对象是字符串，则指定要搜索的字符串。 |
 | [`Max`](max) | 指定对象的最大字符。 |
 | [`Min`](min) | 指定对象的最小字符。 |

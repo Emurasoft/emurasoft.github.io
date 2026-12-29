@@ -29,6 +29,17 @@ document.selection.EndOfLine [ bExtend [, nFlags ] ]
 | eeLineView | 指定顯示行。 |
 | eeLineLogical | 指定邏輯行。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會在目前行的行尾加上逗號。
+
+```javascript
+document.selection.EndOfLine( false, eeLineLogical );
+document.selection.Text = ",";
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

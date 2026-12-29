@@ -14,6 +14,21 @@ nID = editor.LangID;
 nID = editor.LangID
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、EmEditor の表示言語でメッセージを表示します。
+
+```javascript
+if( editor.LangID == 1041 ) {
+	alert( "完了" );
+}
+else {
+	alert( "Done!" );
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 15.5 以上で利用できます。

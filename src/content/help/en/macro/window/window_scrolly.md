@@ -20,6 +20,16 @@ scrollY = yPos
 
 An error occurs if the Window object is not the EmEditor window.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example shows line 3 at the top of the window.
+
+```javascript
+scrollY = 3;
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

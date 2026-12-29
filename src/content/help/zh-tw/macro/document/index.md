@@ -6,7 +6,7 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`ActiveString`](active_string) | 檢索滑鼠指標所指位置的使用中字串。 |
+| [`ActiveString`](active_string) | 檢索滑鼠指標所指位置的主動字串。 |
 | [`BookmarkCount`](bookmark_count) | 檢索文件中的書籤數。 |
 | [`CellMode`](cell_mode) | 設定或檢索一個旗標來顯示選取模式是否是儲存格選取模式。 |
 | [`Config`](config) | 檢索 [`Config` 物件](../config/index)。 |

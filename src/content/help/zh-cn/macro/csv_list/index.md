@@ -13,10 +13,10 @@ CsvList 集合提供 [`Csv` 对象](../csv/index) 的集合。
 
 | 方法 | 说明 |
 | --- | --- |
-| [`Add`](add) | 添加一个项目。 |
-| [`Insert`](insert) | 插入一个项目。 |
-| [`Remove`](remove) | 删除一个项目。 |
-| [`Reset`](reset) | 将集合重置为默认值。 |
+| [`Add`](add) | 将 CSV 格式添加到列表的末尾。 |
+| [`Insert`](insert) | 在列表的指定位置插入 CSV 格式的副本。 |
+| [`Remove`](remove) | 从列表中删除 CSV 格式。 |
+| [`Reset`](reset) | 将 CSV 格式的列表恢复为默认值。 |
 
 ## 备注
 

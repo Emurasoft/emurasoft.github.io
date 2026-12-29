@@ -14,6 +14,20 @@ len = document.TextLength;
 len = document.TextLength
 ```
 
+## 참고
+
+개행 문자도 포함됩니다. CR+LF는 두 문자로 셉니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서의 글자 수를 표시합니다.
+
+```javascript
+alert( document.TextLength );
+```
+
 ## 버전
 
 EmEditor Professional 버전 26.3 이상에서 지원됩니다.

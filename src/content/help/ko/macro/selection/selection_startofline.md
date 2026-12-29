@@ -31,6 +31,17 @@ document.selection.StartOfLine [ bExtend [, nFlags ] ]
 | eeLineLogical | 논리 줄을 지정합니다. |
 | eeLineHomeText | 공백을 제외한 텍스트의 처음으로 이동합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 줄의 텍스트 앞에 "// "를 삽입합니다.
+
+```javascript
+document.selection.StartOfLine( false, eeLineLogical | eeLineHomeText );
+document.selection.Text = "// ";
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

@@ -16,6 +16,19 @@ This object has the settings of the [**Marks** page](../../dlg/properties/marks/
 | [`ShowTabs`](show_tabs) | Corresponds to the **Show tabs** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
 | [`ShowUserDefinedGuides`](show_user_defined_guides) | Corresponds to the **Show user-defined guides** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example shows the spaces and the tabs.
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowSpaces = true;
+cfg.Mark.ShowTabs = true;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

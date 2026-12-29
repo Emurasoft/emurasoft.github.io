@@ -1,6 +1,6 @@
 # Remove Method (CsvList Collection)
 
-Removes an item.
+Removes a CSV format from the list.
 
 ### \[JavaScript\]
 
@@ -19,6 +19,22 @@ list.Remove Index
 `Index`
 
 Specifies the index of the item as a one-based integer.
+
+## Remarks
+
+The change is saved only when the collection is assigned to the [`CsvList` property](../editor/csv_list) of the Editor object.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example removes the last CSV format.
+
+```javascript
+csvs = editor.CsvList;
+csvs.Remove( csvs.Count );
+editor.CsvList = csvs;
+```
 
 ## Version
 

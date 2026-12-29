@@ -1,6 +1,6 @@
 # Reset 方法 (CsvList 集合)
 
-將集合重設為預設值。
+將 CSV 格式的清單還原為預設值。
 
 ### \[JavaScript\]
 

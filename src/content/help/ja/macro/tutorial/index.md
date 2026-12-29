@@ -24,6 +24,17 @@ tutorial_replace
 tutorial_dom
 ```
 
+## 本格的なマクロを書く前に
+
+```{toctree}
+:maxdepth: 1
+tutorial_tasks
+tutorial_positions
+tutorial_vbscript
+tutorial_recipes
+tutorial_samples
+```
+
 ## 文字列の処理
 
 ```{toctree}
@@ -33,6 +44,9 @@ tutorial_lines
 tutorial_selections
 tutorial_matches
 tutorial_regexp
+tutorial_batch
+tutorial_sort
+tutorial_bookmarks
 tutorial_filter
 tutorial_csv
 ```
@@ -43,6 +57,9 @@ tutorial_csv
 :maxdepth: 1
 tutorial_open_save
 tutorial_documents
+tutorial_compare
+tutorial_encoding
+tutorial_find_in_files
 tutorial_replace_in_files
 tutorial_folder
 tutorial_copyfile
@@ -55,6 +72,7 @@ tutorial_copyfile
 tutorial_input
 tutorial_output
 tutorial_msgbox
+tutorial_menu
 tutorial_command
 tutorial_settings
 ```

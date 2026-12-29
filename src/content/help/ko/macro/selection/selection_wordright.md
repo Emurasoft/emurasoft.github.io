@@ -24,6 +24,17 @@ document.selection.WordRight [ bExtend [, nCount ] ]
 
 선택 사항입니다. 오른쪽으로 이동할 단어 수를 지정합니다. 기본값은 1입니다. 음수이면 이 메서드는 [**WordLeft** 메서드](selection_wordleft)처럼 작동합니다. 0이면 1처럼 작동합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 커서 오른쪽의 단어를 삭제합니다.
+
+```javascript
+document.selection.WordRight( true );
+document.selection.Delete();
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

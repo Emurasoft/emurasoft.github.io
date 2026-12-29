@@ -27,6 +27,17 @@ document.selection.Paste [ nFlags ]
 | eeCopyNL | 用新行粘贴。 |
 | eeCopySystemDefault | 粘贴为 [系统默认编码](../../glossary/systemdefaultencoding)。不能与其他值组合。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例将文本粘贴到文档末尾。
+
+```javascript
+document.selection.EndOfDocument();
+document.selection.Paste();
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

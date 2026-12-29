@@ -49,3 +49,4 @@ WebView2 を使用できない場合、マクロは JScript で実行されま�
 - [\#language 指示子 (スクリプト指示子)](../directive/language)
 - [Web からデータを取得する (チュートリアル)](../tutorial/tutorial_fetch)
 - [Windows Script Host のオブジェクトを利用 (特長)](windows_scripting_host)
+- [VBScript のマクロを JavaScript に書き換える (チュートリアル)](../tutorial/tutorial_vbscript)

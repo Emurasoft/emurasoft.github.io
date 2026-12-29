@@ -1,6 +1,6 @@
 # Add 메서드 (KeyboardList 컬렉션)
 
-항목을 추가합니다.
+바로 가기 키를 추가합니다.
 
 ### \[JavaScript\]
 
@@ -38,6 +38,18 @@ list.Add nKey, nFlags, nCommand
 ## 참고
 
 같은 키와 플래그를 가진 항목이 이미 있으면 항목을 추가하지 않고 해당 항목의 명령을 변경합니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 **다른 이름으로 저장** 명령에 Ctrl+Shift+F11을 할당합니다. 0x7A는 F11의 가상 키 코드이고, 4100은 명령의 ID입니다.
+
+```javascript
+cfg = document.Config;
+cfg.Keyboard.List.Add( 0x7A, eeVirtualKey | eeCtrl | eeShift, 4100 );
+cfg.Save();
+```
 
 ## 버전
 

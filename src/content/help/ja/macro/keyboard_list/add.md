@@ -1,6 +1,6 @@
 # Add メソッド (KeyboardList コレクション)
 
-アイテムを追加します。
+ショートカット キーを追加します。
 
 ### \[JavaScript\]
 
@@ -38,6 +38,18 @@ list.Add nKey, nFlags, nCommand
 ## 注意
 
 同じキーとフラグのアイテムが既に存在する場合、このメソッドはアイテムを追加せずに、そのアイテムのコマンドを変更します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、\[名前を付けて保存\] コマンドに Ctrl+Shift+F11 を割り当てます。0x7A は F11 の仮想キー コード、4100 はコマンドの ID です。
+
+```javascript
+cfg = document.Config;
+cfg.Keyboard.List.Add( 0x7A, eeVirtualKey | eeCtrl | eeShift, 4100 );
+cfg.Save();
+```
 
 ## バージョン
 

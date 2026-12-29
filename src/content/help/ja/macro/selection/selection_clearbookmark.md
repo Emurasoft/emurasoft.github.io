@@ -14,6 +14,16 @@ document.selection.ClearBookmark();
 document.selection.ClearBookmark
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソルのある行のブックマークを解除します。
+
+```javascript
+document.selection.ClearBookmark();
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

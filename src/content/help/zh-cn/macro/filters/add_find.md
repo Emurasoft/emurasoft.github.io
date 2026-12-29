@@ -1,6 +1,6 @@
 # AddFind 方法 (Filters 集合)
 
-添加一个要搜索的项目。
+添加要查找的字符串，以便将集合用于 `BatchFind` 或 `BatchFindInFiles` 方法。
 
 ### \[JavaScript\]
 
@@ -52,6 +52,19 @@ list.AddFind strFind [, nFlags [, nExFlags ] ]
 | eeExFindUnbookmarkedOnly | 仅匹配未标示为书签的行。此标志不能与 eeExFindBookmarkedOnly 合用。 |
 | eeExFilterBegin | 指定一个开始筛选。此标志不能与 eeExFilterEnd 合用。 |
 | eeExFilterEnd | 指定一个结束筛选。此标志不能与 eeExFilterBegin 合用。 |
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例查找包含 "apple" 或 "cherry" 的行，并将其提取到新文档中。
+
+```javascript
+fs = editor.filters;
+fs.AddFind( "apple" );
+fs.AddFind( "cherry" );
+document.selection.BatchFind( fs, eeFindExtract | eeFindLineOnly );
+```
 
 ## 版本
 

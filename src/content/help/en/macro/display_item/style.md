@@ -1,6 +1,6 @@
 # Style Property (DisplayItem Object)
 
-Specifies the style of the object.
+Specifies the style of the text, such as bold or underline.
 
 ### \[JavaScript\]
 
@@ -29,6 +29,18 @@ The nStyle parameter should be one of the following values.
 | 4 | Wiggly line |
 | 5 | Dotted line |
 | 6 | Thick line |
+
+## Examples
+
+### \[JavaScript\]
+
+The following example underlines URLs.
+
+```javascript
+cfg = document.Config;
+cfg.Display.ColorList.Item( eeColorURL ).Style = 1;
+cfg.Save();
+```
 
 ## Version
 

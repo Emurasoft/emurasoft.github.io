@@ -1,6 +1,6 @@
 # AddString 메서드 (CharacterRanges 컬렉션)
 
-문자열을 추가합니다.
+유사 일치에서 다른 문자열로 취급할 문자열을 추가합니다.
 
 ### \[JavaScript\]
 
@@ -23,6 +23,20 @@ list.AddString sFind, sTreatAs
 `sTreatAs`
 
 검색할 문자열을 대신할 문자열을 지정합니다. 빈 문자열을 지정하면 검색할 문자열이 무시됩니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 유사 일치에서 "&"와 "and"를 같은 것으로 취급하게 합니다.
+
+```javascript
+fz = editor.FuzzyOptions;
+ranges = fz.CharacterRanges;
+ranges.AddString( "&", "and" );
+fz.CharacterRanges = ranges;
+fz.Save();
+```
 
 ## 버전
 

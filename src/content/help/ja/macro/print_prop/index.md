@@ -14,6 +14,18 @@
 | [`ShowLineNumbers`](show_line_numbers) | 構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[行番号を印刷\] チェック ボックスに相当します。 |
 | [`WrapPage`](wrap_page) | 構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[印刷時ページの右端で折り返す\] チェック ボックスに相当します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、行番号を印刷するように設定します。
+
+```javascript
+cfg = document.Config;
+cfg.Print.ShowLineNumbers = true;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

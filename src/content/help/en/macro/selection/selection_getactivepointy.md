@@ -32,6 +32,18 @@ Specifies one of the following values:
 Optional. Specifies the one-based index of the selection. If 0 is specified
 or omitted, the normal selection is specified. If 1 or larger is specified, the `nFlags` parameter must be eePosLogical.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the line number and the column number of the cursor.
+
+```javascript
+y = document.selection.GetActivePointY( eePosLogical );
+x = document.selection.GetActivePointX( eePosLogical );
+alert( y + ", " + x );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

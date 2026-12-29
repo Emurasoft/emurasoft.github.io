@@ -14,6 +14,20 @@ obj = object.Spell;
 Set obj = object.Spell
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 주석에서만 맞춤법을 검사하도록 설정합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Spell.Enabled = true;
+cfg.Spell.Comment = true;
+cfg.Spell.Rest = false;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 10.00 이상에서 지원됩니다.

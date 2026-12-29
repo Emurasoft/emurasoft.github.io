@@ -10,7 +10,7 @@
 | [`ExFlags`](ex_flags) | 设置或检索扩展搜索标志。 |
 | [`Flags`](flags) | 设置或检索搜索标志。 |
 | [`Fuzzy`](fuzzy) | 设置或检索模糊匹配标志。 |
-| [`Global`](global) | 设置或检索全局标志。 |
+| [`Global`](global) | 设置或检索 `Find` 是否从上一个匹配项之后继续查找，以及 `Replace` 是否替换所有匹配项。默认值为 false。 |
 | [`IgnoreCase`](ignore_case) | 设置或检索正则表达式是否忽略大小写。 |
 | [`match`](match) | 检索上次匹配的 Matches 集合。 |
 | [`OnlyWord`](only_word) | 设置或检索正则表达式是否仅匹配整个单词。 |
@@ -23,7 +23,7 @@
 | --- | --- |
 | [`Find`](find) | 在指定的字符串中搜索正则表达式，如果找到匹配，则返回 Matches 集合。 |
 | [`Replace`](replace) | 在指定的字符串中搜索正则表达式，并替换为指定的字符串。 |
-| [`Test`](test) | 测试正则表达式是否与指定字符串成功匹配。 |
+| [`Test`](test) | 测试整个字符串是否与正则表达式匹配。 |
 
 ## 示例
 

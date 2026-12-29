@@ -1,6 +1,6 @@
 # Count 属性 (NoWrapList 集合)
 
-检索项目的总数。
+检索列表中的单词数。
 
 ### \[JavaScript\]
 

@@ -24,6 +24,17 @@ document.selection.Delete [ nCount [, bComplete ] ]
 
 省略可能。CSV セルモードの場合、区切り文字も含めて完全に削除するかどうかを指定します。省略すると、False を指定することになります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソルのある行を削除します。
+
+```javascript
+document.selection.SelectLine();
+document.selection.Delete();
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

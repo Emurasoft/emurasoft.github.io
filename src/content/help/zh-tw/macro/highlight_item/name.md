@@ -1,6 +1,6 @@
 # Name 屬性 (HighlightItem 物件)
 
-指定物件的名稱。
+指定要醒目提示的單字。
 
 ### \[JavaScript\]
 

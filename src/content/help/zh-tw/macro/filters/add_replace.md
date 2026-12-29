@@ -1,6 +1,6 @@
 # AddReplace 方法 (Filters 集合)
 
-新增一個要取代的項目。
+新增一組要搜尋的字串和新的字串，以便將集合用於 `BatchReplace` 或 `BatchReplaceInFiles` 方法。
 
 ### \[JavaScript\]
 
@@ -44,6 +44,19 @@ list.AddReplace strFind, strReplace [, nFlags [, nExFlags ] ]
 | eeExFindLinkFile | 指定 `strFind` 是連結檔案的檔案路徑，該連結檔案包含多個用換行字元分隔的搜尋字串。如果一行中包含 Tab，則搜尋字串是第一個不包含 Tab 的字串，取代字串則是第二個字串。 `strFind` 可以是 EmEditor 安裝路徑的相對路徑。它可以包含環境變數，例如 %USERPROFILE%。要指定正在執行的巨集資料夾中的檔案，請使用以下形式：<br>ScriptFullName.substr( 0, ScriptFullName.lastIndexOf( "\\\\" ) + 1 ) + "LinkFile.txt" |
 | eeExFindNumberRange | 符合 [數字範圍運算式](../../howto/search/number_range_syntax)。此旗標不能與 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 合用。 |
 | eeExFindFuzzy | 使用模糊比對。 |
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會一次取代兩個單字。
+
+```javascript
+fs = editor.filters;
+fs.AddReplace( "apple", "orange" );
+fs.AddReplace( "cherry", "grape" );
+document.selection.BatchReplace( fs, eeReplaceAll );
+```
 
 ## 版本
 

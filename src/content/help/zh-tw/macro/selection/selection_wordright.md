@@ -25,6 +25,17 @@ document.selection.WordRight [ bExtend [, nCount ] ]
 選用。指定向右移的單字數。預設值是 1。如果指定的是負數，該方法與
 [**WordLeft** 方法](selection_wordleft) 的行為相同。如果指定值為 0，該方法的行為與指定值為 1 時的行為相同。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會刪除游標右邊的單字。
+
+```javascript
+document.selection.WordRight( true );
+document.selection.Delete();
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

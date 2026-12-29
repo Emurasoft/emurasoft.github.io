@@ -1,6 +1,6 @@
 # Count プロパティ (HighlightList コレクション)
 
-アイテムの数を取得します。
+一覧の単語の数を取得します。
 
 ### \[JavaScript\]
 

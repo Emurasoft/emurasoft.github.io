@@ -40,6 +40,17 @@ document.selection.ChangeWidth nFlags [, szChars ]
 
 如果指定了 eeWidthCustom，则可以设置要转换的单个全角字符的组合。如果不使用，可以省略此参数。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例将全角字母和数字转换为半角。
+
+```javascript
+document.selection.SelectAll();
+document.selection.ChangeWidth( eeWidthHalfWidth | eeWidthAlphanumeric );
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

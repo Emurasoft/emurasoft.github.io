@@ -1,6 +1,6 @@
 # Remove 方法 (KeyboardList 集合)
 
-删除一个项目。
+删除快捷键。
 
 ### \[JavaScript\]
 

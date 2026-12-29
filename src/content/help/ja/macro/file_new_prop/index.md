@@ -14,6 +14,19 @@
 | [`UnicodeSignature`](unicode_signature) | [\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の \[Unicodeサイン(BOM)を付ける\] チェック ボックスに相当します。 |
 | [`UseTemplate`](use_template) | [\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の \[テンプレートを使用\] チェック ボックスに相当します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、新しいファイルのエンコードを UTF-8 に設定します。
+
+```javascript
+cfg = document.Config;
+cfg.FileNew.Encoding = eeEncodingUTF8;
+cfg.FileNew.UnicodeSignature = false;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

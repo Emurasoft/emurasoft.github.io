@@ -67,7 +67,7 @@ Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0�
 
 |     |     |
 | --- | --- |
-| eeExFindFuzzy | 퍼지 일치를 사용합니다. |
+| eeExFindFuzzy | 유사 일치를 사용합니다. |
 | eeExFindNumberRange | [숫자 범위 식](../../howto/search/number_range_syntax)을 일치시킵니다. 이 플래그는 eeFindReplaceEscSeq 또는 eeFindReplaceRegExp와 함께 사용할 수 없습니다. |
 | eeExFindRegexBoost | 정규식 엔진으로 Boost.Regex를 사용합니다. |
 | eeExFindRegexOnigmo | 정규식 엔진으로 Onigmo를 사용하며 Ruby 구문을 사용합니다. |

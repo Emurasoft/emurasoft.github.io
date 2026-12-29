@@ -6,12 +6,12 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`BackColor`](back_color) | 개체의 배경색을 지정합니다. |
-| [`BackMode`](back_mode) | 배경색 모드를 지정합니다. |
-| [`LineColor`](line_color) | 개체의 밑줄 색을 지정합니다. |
-| [`Style`](style) | 개체의 스타일을 지정합니다. |
-| [`TextColor`](text_color) | 개체의 텍스트 색을 지정합니다. |
-| [`TextMode`](text_mode) | 텍스트 색 모드를 지정합니다. |
+| [`BackColor`](back_color) | 배경색을 0부터 0xFFFFFF까지의 RGB 값으로 지정합니다. |
+| [`BackMode`](back_mode) | 배경에 항목의 색을 사용할지, 기본 색을 사용할지, 색을 사용하지 않을지를 지정합니다. |
+| [`LineColor`](line_color) | 밑줄 색을 0부터 0xFFFFFF까지의 RGB 값으로 지정합니다. |
+| [`Style`](style) | 굵게, 밑줄과 같은 텍스트의 스타일을 지정합니다. |
+| [`TextColor`](text_color) | 텍스트 색을 0부터 0xFFFFFF까지의 RGB 값으로 지정합니다. |
+| [`TextMode`](text_mode) | 텍스트에 항목의 색을 사용할지, 기본 색을 사용할지, 자체 색을 사용하지 않을지를 지정합니다. |
 
 ## 버전
 

@@ -16,6 +16,17 @@ n = document.NarrowingBottom
 document.NarrowingBottom = n
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example allows editing only of the first two lines.
+
+```javascript
+document.NarrowingTop = 0;
+document.NarrowingBottom = 2;
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 14.6 or later.

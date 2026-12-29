@@ -6,15 +6,15 @@ KeyboardList 컬렉션은 [KeyboardItem 개체](../keyboard_item/index)의 컬�
 
 | 속성 | 설명 |
 | --- | --- |
-| [`Count`](count) | 항목 수를 검색합니다. |
+| [`Count`](count) | 바로 가기 키의 수를 검색합니다. |
 | [`Item`](item) | 지정된 인덱스의 [KeyboardItem 개체](../keyboard_item/index)를 검색합니다. |
 
 ## 메서드
 
 | 메서드 | 설명 |
 | --- | --- |
-| [`Add`](add) | 항목을 추가합니다. |
-| [`Remove`](remove) | 항목을 제거합니다. |
+| [`Add`](add) | 바로 가기 키를 추가합니다. |
+| [`Remove`](remove) | 바로 가기 키를 제거합니다. |
 
 ## 예시
 

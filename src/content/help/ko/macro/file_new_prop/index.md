@@ -14,6 +14,19 @@
 | [`UnicodeSignature`](unicode_signature) | [**새 파일 상세 정보** 대화 상자](../../dlg/properties/file/new_details/index)의 **유니코드 서명(BOM) 추가** 체크 박스에 해당합니다. |
 | [`UseTemplate`](use_template) | [**새 파일 상세 정보** 대화 상자](../../dlg/properties/file/new_details/index)의 **서식 파일 사용** 체크 박스에 해당합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 새 파일의 인코딩을 UTF-8로 설정합니다.
+
+```javascript
+cfg = document.Config;
+cfg.FileNew.Encoding = eeEncodingUTF8;
+cfg.FileNew.UnicodeSignature = false;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

@@ -31,9 +31,9 @@ This object has all the settings of a configuration. To get the configuration of
 
 | Method | Description |
 | --- | --- |
-| [`Load`](load) | Loads a configuration. |
-| [`Reset`](reset) | Resets the current configuration. |
-| [`Save`](save) | Saves the current configuration. |
+| [`Load`](load) | Reads the saved settings of a configuration, and discards the changes that were not saved. |
+| [`Reset`](reset) | Returns all the settings of the configuration to the default values. |
+| [`Save`](save) | Saves the changes of the configuration. |
 
 ## Examples
 

@@ -1,6 +1,6 @@
 # MaxEditDistance 屬性 (FuzzyOptions 物件)
 
-檢索或設定最大編輯距離。
+設定或檢索符合的字串最多可以有幾個不同的字元，範圍為 1 到 5。
 
 ### \[JavaScript\]
 

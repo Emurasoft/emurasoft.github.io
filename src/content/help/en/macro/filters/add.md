@@ -1,6 +1,6 @@
 # Add Method (Filters Collection)
 
-Adds an item.
+Adds a filter to the end of the list.
 
 ### \[JavaScript\]
 
@@ -72,6 +72,20 @@ Specifies a combination of the following values.
 | eeExFindLinkFile | Specifies `strFilter` is the file path to a linked file that contains multiple search strings divided by newlines. If a tab character is included in a line, the search string is the first string not including the tab character. `strFilter` may be a relative path from the EmEditor install path. It may contain environment variables such as %USERPROFILE%. To specify a file in the running macro folder, use this form:<br>ScriptFullName.substr( 0, ScriptFullName.lastIndexOf( "\\\\" ) + 1 ) + "LinkFile.txt" |
 | eeExFindNumberRange | Matches a [number range expression](../../howto/search/number_range_syntax). This flag cannot be combined with eeFindReplaceEscSeq or eeFindReplaceRegExp. |
 | eeExFindFuzzy | Uses fuzzy matching. |
+
+## Examples
+
+### \[JavaScript\]
+
+The following example shows the lines that contain "apple" or "cherry".
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "apple", true );
+fs.Add( "cherry", true, 0, eeFindLogicalOr );
+document.filters = fs;
+```
 
 ## Version
 

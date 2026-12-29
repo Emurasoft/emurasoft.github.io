@@ -41,6 +41,17 @@ and eeWidthHalfWidth together.
 
 You can set a combination of individual full-width characters you want to convert if eeWidthCustom is specified. You can omit this parameter if not used.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example changes full-width letters and numbers to half-width.
+
+```javascript
+document.selection.SelectAll();
+document.selection.ChangeWidth( eeWidthHalfWidth | eeWidthAlphanumeric );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

@@ -11,6 +11,18 @@
 | [`SameFontPrint`](same_font_print) | 与自定义字体对话框中的 [**将显示字体作为打印机字体** 复选框](../../dlg/properties/font/index) 相对应。 |
 | [`UsePrinterFont`](use_printer_font) | 与自定义字体对话框中的 [**在下方的列表中包含默认的打印机字体** 复选框](../../dlg/properties/font/index) 相对应。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例更改标准字体的大小。
+
+```javascript
+cfg = document.Config;
+cfg.Font.DisplayList.Item( eeFontNormal ).Size = 12;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

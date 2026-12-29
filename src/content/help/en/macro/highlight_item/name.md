@@ -1,6 +1,6 @@
 # Name Property (HighlightItem Object)
 
-Specifies the name of the object.
+Specifies the word to highlight.
 
 ### \[JavaScript\]
 

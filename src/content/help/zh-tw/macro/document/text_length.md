@@ -14,6 +14,20 @@ len = document.TextLength;
 len = document.TextLength
 ```
 
+## 備註
+
+長度包含換行字元。CR+LF 會計算為兩個字元。
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示文件中的字元數。
+
+```javascript
+alert( document.TextLength );
+```
+
 ## 版本
 
 支援 EmEditor Professional 26.3 或之後的版本。

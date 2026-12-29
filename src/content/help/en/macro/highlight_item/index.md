@@ -7,9 +7,9 @@ This object is one of the words to highlight. To get it, use the [`HighlightList
 | Property | Description |
 | --- | --- |
 | [`Case`](case) | Corresponds to the **Match case** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
-| [`Color`](color) | Specifies the color of the object. |
+| [`Color`](color) | Specifies the color of the highlight. |
 | [`InsideTag`](inside_tag) | Corresponds to the **Inside tag only** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
-| [`Name`](name) | Specifies the name of the object. |
+| [`Name`](name) | Specifies the word to highlight. |
 | [`RegExp`](reg_exp) | Corresponds to the **Regular expression** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
 | [`RightAll`](right_all) | Corresponds to the **Highlight right all** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
 | [`RightSide`](right_side) | Corresponds to the **Highlight right side** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |

@@ -58,7 +58,7 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 | eeExFindBookmarkedOnly | 책갈피가 설정된 줄만 일치시킵니다. 이 플래그는 eeExFindUnbookmarkedOnly와 함께 사용할 수 없습니다. |
 | eeExFindCrLf | 개행 문자가 CR과 LF인 줄을 일치시킵니다. 이 플래그는 eeExFindMatchNL과 함께 사용해야 합니다. |
 | eeExFindCrOnly | 개행 문자가 CR만인 줄을 일치시킵니다. 이 플래그는 eeExFindMatchNL과 함께 사용해야 합니다. |
-| eeExFindFuzzy | 퍼지 일치를 사용합니다. |
+| eeExFindFuzzy | 유사 일치를 사용합니다. |
 | eeExFindLfOnly | 개행 문자가 LF만인 줄을 일치시킵니다. 이 플래그는 eeExFindMatchNL과 함께 사용해야 합니다. |
 | eeExFindLinkFile | `strFilter`가 줄 바꿈으로 구분된 여러 검색 문자열을 포함하는 연결된 파일의 경로임을 지정합니다. 줄에 탭 문자가 포함되어 있으면 탭 문자를 포함하지 않는 첫 번째 문자열이 검색 문자열이 됩니다. `strFilter`는 EmEditor 설치 경로로부터의 상대 경로일 수 있습니다. %USERPROFILE%과 같은 환경 변수를 포함할 수 있습니다. |
 | eeExFindMatchNL | 지정한 개행 문자를 일치시킵니다. 이 플래그는 eeExFindCrLf, eeExFindCrOnly, eeExFindLfOnly, eeExFindNLOthers 중 하나 이상과 함께 사용해야 합니다. |

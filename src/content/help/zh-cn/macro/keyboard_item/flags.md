@@ -1,6 +1,6 @@
 # Flags 属性 (KeyboardItem 对象)
 
-指定对象的标志。
+指定需要按住的键（例如 Ctrl 和 Shift），以及 `Key` 是否为虚拟键码。
 
 ### \[JavaScript\]
 

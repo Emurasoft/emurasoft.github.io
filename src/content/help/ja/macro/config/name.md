@@ -14,6 +14,16 @@ s = object.Name;
 s = object.Name
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成の名前を表示します。
+
+```javascript
+alert( document.Config.Name );
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

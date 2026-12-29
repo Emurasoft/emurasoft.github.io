@@ -31,6 +31,17 @@ yPos = document.selection.GetBottomPointY( nFlags [, iSel ] )
 
 可选项。指定选定内容的索引，以 1 为基准。如果 0 被指定或省略，会指定标准选择。如果指定 1 或更大值，则 `nFlags` 参数必须为 eePosLogical。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例转到选区下方的行。
+
+```javascript
+y = document.selection.GetBottomPointY( eePosLogical );
+document.selection.SetActivePoint( eePosLogical, 1, y + 1 );
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

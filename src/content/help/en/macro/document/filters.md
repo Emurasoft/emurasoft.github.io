@@ -16,6 +16,10 @@ Set fs = document.filters
 document.filters = fs
 ```
 
+## Remarks
+
+This property returns a copy of the filters. After you change the collection, assign it to this property again.
+
 ## Examples
 
 ### \[JavaScript\]

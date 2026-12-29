@@ -1,6 +1,6 @@
 # Size Property (FontItem Object)
 
-Specifies the font size in points.
+Specifies the size of the font in points. Half points, such as 10.5, are allowed.
 
 ### \[JavaScript\]
 

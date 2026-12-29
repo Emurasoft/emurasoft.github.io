@@ -36,6 +36,17 @@ document.selection.SetAnchorPoint nFlags, xPos, yPos
 
 選択範囲の開始位置の行を 1 で始まる整数で指定します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、1 行目の先頭から 3 行目の先頭までを選択します。
+
+```javascript
+document.selection.SetActivePoint( eePosLogical, 1, 3 );
+document.selection.SetAnchorPoint( eePosLogical, 1, 1 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.03 以上で利用できます。

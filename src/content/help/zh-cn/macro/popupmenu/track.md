@@ -28,6 +28,24 @@ id = popupmenu.Track( [flags] )
 
 返回所选菜单项目的标识符，如果未选择任何项目，则返回 0。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在光标处显示菜单，并显示所选菜单项的文本。
+
+```javascript
+menu = CreatePopupMenu();
+menu.Add( "First", 1 );
+menu.Add( "Second", 2, eeMenuChecked );
+menu.Add( "", 0, eeMenuSeparator );
+menu.Add( "Third", 3 );
+n = menu.Track( 0 );
+if( n != 0 ) {
+	alert( menu.GetText( n ) );
+}
+```
+
 ## 版本
 
 支持 EmEditor 5.00 或之后的版本。

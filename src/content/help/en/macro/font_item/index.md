@@ -8,9 +8,9 @@ This object is the font of one of the font categories, such as Japanese. To get 
 | --- | --- |
 | [`Bold`](bold) | True if the font is formatted as Bold. |
 | [`Italic`](italic) | True if the font is formatted as Italic. |
-| [`Name`](name) | Specifies the name of the object. |
-| [`Script`](script) | Specifies the script of the font. |
-| [`Size`](size) | Specifies the font size in points. |
+| [`Name`](name) | Specifies the name of the font, such as "Consolas". |
+| [`Script`](script) | Specifies the character set of the font. |
+| [`Size`](size) | Specifies the size of the font in points. Half points, such as 10.5, are allowed. |
 
 ## Version
 

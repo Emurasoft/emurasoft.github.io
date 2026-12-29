@@ -13,6 +13,18 @@ This object has the settings of the [**Backup** page](../../dlg/properties/backu
 | [`SaveToSameFolder`](save_to_same_folder) | Corresponds to the **Save backups to the same folder** check box in the [**Backup** page](../../dlg/properties/backup/index) of Configuration Properties. |
 | [`UseRecycleBin`](use_recycle_bin) | Corresponds to the **Use Recycle Bin for backup** check box in the [**Backup** page](../../dlg/properties/backup/index) of Configuration Properties. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example saves the backups to the Recycle Bin.
+
+```javascript
+cfg = document.Config;
+cfg.Backup.UseRecycleBin = true;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

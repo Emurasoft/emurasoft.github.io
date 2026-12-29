@@ -6,12 +6,12 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`BackColor`](back_color) | オブジェクトの背景色を指定します。 |
-| [`BackMode`](back_mode) | 背景色のモードを指定します。 |
-| [`LineColor`](line_color) | オブジェクトの下線の色を指定します。 |
-| [`Style`](style) | オブジェクトの形式を指定します。 |
-| [`TextColor`](text_color) | オブジェクトの文字色を指定します。 |
-| [`TextMode`](text_mode) | 文字色のモードを指定します。 |
+| [`BackColor`](back_color) | 背景色を 0 から 0xFFFFFF までの RGB 値で指定します。 |
+| [`BackMode`](back_mode) | 背景に、このアイテムの色、既定の色、透明のどれを使用するかを指定します。 |
+| [`LineColor`](line_color) | 下線の色を 0 から 0xFFFFFF までの RGB 値で指定します。 |
+| [`Style`](style) | 太字や下線など、文字のスタイルを指定します。 |
+| [`TextColor`](text_color) | 文字色を 0 から 0xFFFFFF までの RGB 値で指定します。 |
+| [`TextMode`](text_mode) | 文字に、このアイテムの色、既定の色、透明 (独自の色なし) のどれを使用するかを指定します。 |
 
 ## バージョン
 

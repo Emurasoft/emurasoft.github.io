@@ -14,6 +14,20 @@ len = document.selection.TextLength;
 len = document.selection.TextLength
 ```
 
+## 참고
+
+개행 문자도 포함됩니다. CR+LF는 두 문자로 셉니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 선택한 텍스트의 글자 수를 상태 표시줄에 표시합니다.
+
+```javascript
+status = document.selection.TextLength + " characters";
+```
+
 ## 버전
 
 EmEditor Professional 버전 26.1 이상에서 지원됩니다.

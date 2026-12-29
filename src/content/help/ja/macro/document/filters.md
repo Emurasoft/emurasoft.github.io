@@ -16,6 +16,10 @@ Set fs = document.filters
 document.filters = fs
 ```
 
+## 解説
+
+このプロパティは、フィルターのコピーを返します。コレクションを変更した後は、このプロパティにもう一度代入してください。
+
 ## 例
 
 ### \[JavaScript\]

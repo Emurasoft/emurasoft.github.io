@@ -1,6 +1,6 @@
 # Flags Property (FuzzyOptions Object)
 
-Sets or retrieves flags.
+Sets or retrieves the options of the fuzzy search.
 
 The value must be zero or a combination of the following values.
 

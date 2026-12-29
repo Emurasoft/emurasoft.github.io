@@ -9,6 +9,19 @@
 | [`Enabled`](enabled) | 구성 속성의 [**줄 바꿈 없음** 페이지](../../dlg/properties/no_wrap/index)에 있는 **줄 바꿈 없는 단어 활성화** 체크 박스에 해당합니다. |
 | [`List`](list) | [NoWrapList 컬렉션](../no_wrap_list/index)을 검색합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 줄 끝에서 나누지 않을 단어를 추가합니다.
+
+```javascript
+cfg = document.Config;
+cfg.NoWrap.Enabled = true;
+cfg.NoWrap.List.Add( "New York", true );
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

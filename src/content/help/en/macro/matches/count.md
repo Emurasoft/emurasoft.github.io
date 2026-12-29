@@ -1,6 +1,6 @@
 # Count Property (Matches Collection)
 
-Retrieves the number of items.
+Retrieves the number of the items: the whole match and each part in parentheses.
 
 ### \[JavaScript\]
 

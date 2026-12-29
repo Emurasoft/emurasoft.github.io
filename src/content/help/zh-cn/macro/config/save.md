@@ -1,6 +1,6 @@
 # Save 方法 (Config 对象)
 
-Saves the configuration.
+保存对配置的更改。
 
 ### \[JavaScript\]
 
@@ -19,6 +19,22 @@ object.Save [ strName ]
 `strName`
 
 可选。指定要保存的配置名称。如果省略，名称将不会更改。
+
+## 备注
+
+如果不调用此方法，宏结束时更改就会丢失。请将该对象保存在变量中，例如 `cfg = document.Config;`，因为 `document.Config` 每次都会读取已保存的设置。
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在当前配置中显示制表符，并保存该配置。
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowTabs = true;
+cfg.Save();
+```
 
 ## 版本
 

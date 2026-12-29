@@ -1,6 +1,6 @@
 # Percent Property (FuzzyOptions Object)
 
-Sets or retrieves the percent value of similarity.
+Sets or retrieves how similar a match must be, as a percentage from 50 to 100.
 
 ### \[JavaScript\]
 

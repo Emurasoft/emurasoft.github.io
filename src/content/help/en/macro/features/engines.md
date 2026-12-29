@@ -49,3 +49,4 @@ A macro without this line runs on the engine that is selected in **Use V8 as the
 - [\#language directive (Script Directives)](../directive/language)
 - [Get Data from the Web (Tutorial)](../tutorial/tutorial_fetch)
 - [Windows Script Host (Features)](windows_scripting_host)
+- [Change a VBScript Macro to JavaScript (Tutorial)](../tutorial/tutorial_vbscript)

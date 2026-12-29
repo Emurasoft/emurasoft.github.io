@@ -1,6 +1,6 @@
 # Remove メソッド (KeyboardList コレクション)
 
-アイテムを削除します。
+ショートカット キーを削除します。
 
 ### \[JavaScript\]
 

@@ -6,15 +6,15 @@ NoWrapList 컬렉션은 [NoWrapItem 개체](../no_wrap_item/index)의 컬렉션�
 
 | 속성 | 설명 |
 | --- | --- |
-| [`Count`](count) | 항목 수를 검색합니다. |
+| [`Count`](count) | 목록에 있는 단어 수를 검색합니다. |
 | [`Item`](item) | 지정된 인덱스의 [NoWrapItem 개체](../no_wrap_item/index)를 검색합니다. |
 
 ## 메서드
 
 | 메서드 | 설명 |
 | --- | --- |
-| [`Add`](add) | 항목을 추가합니다. |
-| [`Remove`](remove) | 항목을 제거합니다. |
+| [`Add`](add) | 줄 끝에서 나누지 않을 단어를 추가합니다. |
+| [`Remove`](remove) | 목록에서 단어를 제거합니다. |
 
 ## 예시
 

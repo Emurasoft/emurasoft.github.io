@@ -14,6 +14,19 @@ obj = object.Mark;
 Set obj = object.Mark
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、空白とタブの記号を表示します。
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowSpaces = true;
+cfg.Mark.ShowTabs = true;
+cfg.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

@@ -1,6 +1,6 @@
 # Test Method (Regex Object)
 
-Tests whether the regular expression matches the specified string.
+Tests whether the whole string matches the regular expression.
 
 ### \[JavaScript\]
 
@@ -23,6 +23,10 @@ Specifies a string to test. This string cannot be empty.
 ## Return Values
 
 Returns True if the regular expression matches the specified string, or False if not.
+
+## Remarks
+
+This method returns True only if the regular expression matches the whole string. For example, `\d+` matches "10", but not "apple 10". To look for a part of the string, use the [`Find` method](find), which returns null if there is no match.
 
 ## Examples
 

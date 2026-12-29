@@ -1,6 +1,6 @@
 # TextMode Property (DisplayItem Object)
 
-Specifies the text color mode.
+Specifies whether the text uses the color of the item, the default color, or no color of its own.
 
 ### \[JavaScript\]
 

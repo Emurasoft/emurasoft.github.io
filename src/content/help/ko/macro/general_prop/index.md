@@ -22,6 +22,19 @@
 | [`VirtualSpace`](virtual_space) | 구성 속성의 [**일반** 페이지](../../dlg/properties/general/index)에 있는 **가상 공간 활성화** 체크 박스에 해당합니다. |
 | [`WrapMode`](wrap_mode) | 구성 속성의 [**일반** 페이지](../../dlg/properties/general/index)에 있는 **줄 바꿈** 드롭다운 목록 상자에 해당합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 눈금자와 줄 번호를 표시합니다.
+
+```javascript
+cfg = document.Config;
+cfg.General.ShowRuler = true;
+cfg.General.ShowLineNumbers = true;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

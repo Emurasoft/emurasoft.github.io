@@ -72,7 +72,7 @@ Windows 운영 체제에서 사용되는 코드 페이지를 지정합니다. 0�
 |     |     |
 | --- | --- |
 | eeExFindCountFrequency | 추출 결과에서 빈도가 높은 문자열의 표를 만듭니다. eeFindLineOnly 또는 eeFindMatchedOnly와 함께 사용해야 합니다. |
-| eeExFindFuzzy | 퍼지 일치를 사용합니다. |
+| eeExFindFuzzy | 유사 일치를 사용합니다. |
 | eeExFindNumberRange | [숫자 범위 식](../../howto/search/number_range_syntax)을 일치시킵니다. 이 플래그는 eeFindReplaceEscSeq 또는 eeFindReplaceRegExp와 함께 사용할 수 없습니다. |
 | eeExFindOutputEncoding | 파일 이름에 인코딩 이름을 덧붙입니다. |
 | eeExFindRegexBoost | 정규식 엔진으로 Boost.Regex를 사용합니다. |

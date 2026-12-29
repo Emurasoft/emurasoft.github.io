@@ -1,6 +1,6 @@
 # Remove 메서드 (HighlightList 컬렉션)
 
-항목을 제거합니다.
+목록에서 단어를 제거합니다.
 
 ### \[JavaScript\]
 
@@ -19,6 +19,18 @@ list.Remove Index
 `Index`
 
 항목의 인덱스를 1부터 시작하는 정수로 지정하거나, 항목의 이름을 문자열로 지정합니다(대/소문자 구분 안 함).
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 단어를 제거합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.List.Remove( "TODO" );
+cfg.Save();
+```
 
 ## 버전
 

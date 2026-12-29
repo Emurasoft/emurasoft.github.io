@@ -14,6 +14,17 @@ document.selection.Cut();
 document.selection.Cut
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソルのある行を切り取ります。
+
+```javascript
+document.selection.SelectLine();
+document.selection.Cut();
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

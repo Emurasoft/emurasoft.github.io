@@ -14,6 +14,18 @@ document.selection.Collapse();
 document.selection.Collapse
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例选择单词，读取该单词，然后取消选择。
+
+```javascript
+document.selection.SelectWord();
+str = document.selection.Text;
+document.selection.Collapse();
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

@@ -49,3 +49,4 @@ EmEditor for Windows 可以使用两种引擎之一运行 JavaScript 宏：默�
 - [\#language 指令 (脚本指令)](../directive/language)
 - [从网络获取数据 (教程)](../tutorial/tutorial_fetch)
 - [Windows Script Host (功能)](windows_scripting_host)
+- [将 VBScript 宏改写为 JavaScript (教程)](../tutorial/tutorial_vbscript)

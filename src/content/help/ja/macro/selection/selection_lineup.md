@@ -24,6 +24,17 @@ document.selection.LineUp [ bExtend [, nCount ] ]
 
 省略可能。上に移動する行数を指定します。省略すると、1 行だけ上に移動します。0 より小さい数を指定すると、 [LineDown メソッド](selection_linedown) のように動作します。0 を指定すると、1 を指定したように動作します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソルを上の行に移動します。
+
+```javascript
+document.selection.EndOfDocument();
+document.selection.LineUp();
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

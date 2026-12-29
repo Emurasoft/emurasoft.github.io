@@ -21,6 +21,18 @@
 | [`TabsAsSpaces`](tabs_as_spaces) | 与在 [**保存详细信息** 对话框](../../dlg/properties/file/save_details/index) 中的 **把 Tab 保存为空格** 复选框相对应。 |
 | [`UnicodeSignature`](unicode_signature) | 与在 [**保存详细信息** 对话框](../../dlg/properties/file/save_details/index) 中的 **添加一个 Unicode 签名(BOM)** 复选框相对应。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在每次保存文件时删除行末的空格。
+
+```javascript
+cfg = document.Config;
+cfg.FileSave.DeleteSpacesAtEnd = true;
+cfg.Save();
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

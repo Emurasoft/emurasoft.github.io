@@ -12,6 +12,19 @@ This object has the settings of the [**Auto Save** page](../../dlg/properties/au
 | [`RenameIfSameNameExists`](rename_if_same_name_exists) | Corresponds to the **Rename if the file name already exists** check box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties. |
 | [`SaveToFolder`](save_to_folder) | Corresponds to the **Save to auto save folder** check box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example turns on Auto Save, every 5 minutes.
+
+```javascript
+cfg = document.Config;
+cfg.AutoSave.Enabled = true;
+cfg.AutoSave.Interval = 5;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

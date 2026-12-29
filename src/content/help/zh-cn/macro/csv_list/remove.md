@@ -1,6 +1,6 @@
 # Remove 方法 (CsvList 集合)
 
-删除一个项目。
+从列表中删除 CSV 格式。
 
 ### \[JavaScript\]
 
@@ -19,6 +19,22 @@ list.Remove Index
 `Index`
 
 将项目的索引指定为基于 1 的整数。
+
+## 备注
+
+只有将集合分配给 Editor 对象的 [`CsvList` 属性](../editor/csv_list)时，该更改才会被保存。
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例删除最后一个 CSV 格式。
+
+```javascript
+csvs = editor.CsvList;
+csvs.Remove( csvs.Count );
+editor.CsvList = csvs;
+```
 
 ## 版本
 

@@ -6,7 +6,7 @@ Matches collection provides a collection of [Match objects](../match/index) for 
 
 | Property | Description |
 | --- | --- |
-| [`Count`](count) | Retrieves the number of Match objects. |
+| [`Count`](count) | Retrieves the number of the items: the whole match and each part in parentheses. |
 | [`Item`](item) | Retrieves the Match object for the specified index. Item(0) returns the whole matched item (backreference 0), Item(1) returns backreference 1. |
 
 ## Version

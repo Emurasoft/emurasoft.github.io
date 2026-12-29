@@ -40,6 +40,17 @@ document.selection.ChangeWidth nFlags [, szChars ]
 
 如果指定了 eeWidthCustom，則可以設定要轉換的單個全形字元的組合。如果不使用，可以省略此參數。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將全形的字母和數字變更為半形。
+
+```javascript
+document.selection.SelectAll();
+document.selection.ChangeWidth( eeWidthHalfWidth | eeWidthAlphanumeric );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

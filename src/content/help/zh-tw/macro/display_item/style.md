@@ -1,6 +1,6 @@
 # Style 屬性 (DisplayItem 物件)
 
-指定物件的樣式。
+指定文字的樣式，例如粗體或底線。
 
 ### \[JavaScript\]
 
@@ -29,6 +29,18 @@ nStyle 參數會是下列值之一。
 | 4 | 波浪線 |
 | 5 | 虛線 |
 | 6 | 粗線 |
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會為 URL 加上底線。
+
+```javascript
+cfg = document.Config;
+cfg.Display.ColorList.Item( eeColorURL ).Style = 1;
+cfg.Save();
+```
 
 ## 版本
 

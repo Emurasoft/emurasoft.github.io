@@ -37,7 +37,7 @@ document.selection.Text = Chr(9) & "EmEditor is a text editor."
 | \\xXX |  | 2 桁の 16 進数で表記された Latin-1 文字 |
 | \\uXXXX |  | 4 桁の 16 進数で表記された Unicode 文字 |
 
-### ![参考リンクのアイコン](../../images/g.webp) 参考： [JScript \ 特殊文字 (Microsoft Learn)](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Lexical_grammar\#String_literals)
+### ![参考リンクのアイコン](../../images/g.webp) 参考： [JScript \ 特殊文字 (MDN)](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Lexical_grammar#string_literals)
 
 ### \[VBScript\]
 

@@ -18,6 +18,16 @@ str = wnd.Caption
 
 This property returns up to 259 characters.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the title of the EmEditor window.
+
+```javascript
+alert( Window.Caption );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

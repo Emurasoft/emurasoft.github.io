@@ -24,6 +24,18 @@ document.selection.WordLeft [ bExtend [, nCount ] ]
 
 선택 사항입니다. 왼쪽으로 이동할 단어 수를 지정합니다. 기본값은 1입니다. 음수이면 이 메서드는 [**WordRight** 메서드](selection_wordright)처럼 작동합니다. 0이면 1처럼 작동합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 커서 왼쪽의 단어를 삭제합니다.
+
+```javascript
+document.selection.EndOfLine();
+document.selection.WordLeft( true );
+document.selection.Delete();
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

@@ -1,6 +1,6 @@
 # Enabled Property (Filter Object)
 
-Specifies the flag indicating whether the object is enabled.
+Specifies whether this filter is on.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ item.Enabled = b;
 ```vbscript
 b = item.Enabled
 item.Enabled = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example turns off the first filter, and keeps it in the list.
+
+```javascript
+fs = document.filters;
+fs.Item( 1 ).Enabled = false;
+document.filters = fs;
 ```
 
 ## Version

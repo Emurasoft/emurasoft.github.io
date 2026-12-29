@@ -21,6 +21,18 @@
 | [`TabsAsSpaces`](tabs_as_spaces) | [**저장 세부 정보** 대화 상자](../../dlg/properties/file/save_details/index)의 **탭을 공백으로 저장** 체크 박스에 해당합니다. |
 | [`UnicodeSignature`](unicode_signature) | [**저장 세부 정보** 대화 상자](../../dlg/properties/file/save_details/index)의 **유니코드 서명(BOM) 추가** 체크 박스에 해당합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 파일을 저장할 때마다 줄 끝의 공백을 삭제하도록 설정합니다.
+
+```javascript
+cfg = document.Config;
+cfg.FileSave.DeleteSpacesAtEnd = true;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

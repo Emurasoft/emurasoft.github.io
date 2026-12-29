@@ -16,6 +16,16 @@ bOverwrite = document.selection.OverwriteMode
 document.selection.OverwriteMode = bOverwrite
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、上書きモードをオンにします。
+
+```javascript
+document.selection.OverwriteMode = true;
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

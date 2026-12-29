@@ -20,6 +20,17 @@ document.selection.EndOfDocument [ bExtend ]
 
 選用。指定是否折疊被移動的文字。預設的值為 false，並且所移動的文字被折疊。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會在文件的結尾加上一行。
+
+```javascript
+document.selection.EndOfDocument();
+document.writeln( "The end" );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

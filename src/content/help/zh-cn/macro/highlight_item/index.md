@@ -7,9 +7,9 @@
 | 属性 | 说明 |
 | --- | --- |
 | [`Case`](case) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **匹配大小写** 复选框相对应。 |
-| [`Color`](color) | 指定对象的颜色。 |
+| [`Color`](color) | 指定高亮的颜色。 |
 | [`InsideTag`](inside_tag) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **仅在标签内** 复选框相对应。 |
-| [`Name`](name) | 指定对象的名称。 |
+| [`Name`](name) | 指定要高亮显示的单词。 |
 | [`RegExp`](reg_exp) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **正则表达式** 复选框相对应。 |
 | [`RightAll`](right_all) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **高亮单词及其右侧区域** 复选框相对应。 |
 | [`RightSide`](right_side) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **高亮单词及其右侧文本** 复选框相对应。 |

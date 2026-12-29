@@ -1,6 +1,6 @@
 # Remove 方法 (KeyboardList 集合)
 
-刪除一個項目。
+移除快速鍵。
 
 ### \[JavaScript\]
 

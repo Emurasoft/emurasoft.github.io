@@ -1,6 +1,6 @@
 # Enabled Property (NoWrapItem Object)
 
-Specifies the flag indicating whether the object is enabled.
+Specifies whether the word is kept in one line.
 
 ### \[JavaScript\]
 

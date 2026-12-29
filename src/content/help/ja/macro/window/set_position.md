@@ -36,6 +36,16 @@ wnd.SetPosition x, y, width, height
 
 位置はスクリーン座標で指定します。子ウィンドウの場合は、親ウィンドウのクライアント領域を基準とする位置を指定します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、EmEditor のウィンドウを画面の左上に移動し、サイズを変更します。
+
+```javascript
+Window.SetPosition( 0, 0, 1200, 800 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

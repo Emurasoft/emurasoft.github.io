@@ -6,12 +6,12 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`BackColor`](back_color) | 指定物件的背景顏色。 |
-| [`BackMode`](back_mode) | 指定背景顏色模式。 |
-| [`LineColor`](line_color) | 指定物件的底線顏色。 |
-| [`Style`](style) | 指定物件的樣式。 |
-| [`TextColor`](text_color) | 指定物件的文字顏色。 |
-| [`TextMode`](text_mode) | 指定文字顏色模式。 |
+| [`BackColor`](back_color) | 以 0 到 0xFFFFFF 的 RGB 值指定背景顏色。 |
+| [`BackMode`](back_mode) | 指定背景使用項目的顏色、預設顏色，還是不使用顏色。 |
+| [`LineColor`](line_color) | 以 0 到 0xFFFFFF 的 RGB 值指定底線的顏色。 |
+| [`Style`](style) | 指定文字的樣式，例如粗體或底線。 |
+| [`TextColor`](text_color) | 以 0 到 0xFFFFFF 的 RGB 值指定文字的顏色。 |
+| [`TextMode`](text_mode) | 指定文字使用項目的顏色、預設顏色，還是不使用自己的顏色。 |
 
 ## 版本
 

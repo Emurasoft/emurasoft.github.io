@@ -29,6 +29,17 @@ document.selection.EndOfLine [ bExtend [, nFlags ] ]
 | eeLineView | 보기 줄을 지정합니다. |
 | eeLineLogical | 논리 줄을 지정합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 줄의 끝에 쉼표를 추가합니다.
+
+```javascript
+document.selection.EndOfLine( false, eeLineLogical );
+document.selection.Text = ",";
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

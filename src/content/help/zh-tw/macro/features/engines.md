@@ -49,3 +49,4 @@ EmEditor for Windows 可以使用兩種引擎之一來執行 JavaScript 巨集�
 - [\#language 指示詞 (Script 指示詞)](../directive/language)
 - [從網路取得資料 (教學)](../tutorial/tutorial_fetch)
 - [Windows Script Host (功能)](windows_scripting_host)
+- [將 VBScript 巨集改寫為 JavaScript (教學)](../tutorial/tutorial_vbscript)

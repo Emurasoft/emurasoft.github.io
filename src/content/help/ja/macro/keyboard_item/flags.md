@@ -1,6 +1,6 @@
 # Flags プロパティ (KeyboardItem オブジェクト)
 
-オブジェクトのフラグを指定します。
+Ctrl や Shift など、同時に押すキーと、`Key` が仮想キー コードかどうかを指定します。
 
 ### \[JavaScript\]
 

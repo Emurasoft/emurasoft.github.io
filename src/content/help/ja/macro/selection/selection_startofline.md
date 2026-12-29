@@ -31,6 +31,17 @@ document.selection.StartOfLine [ bExtend [, nFlags ] ]
 | eeLineLogical | 論理行を指定します。 |
 | eeLineHomeText | 行頭またはテキスト開始位置へ移動します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、カーソルのある行の文字列の前に「// 」を挿入します。
+
+```javascript
+document.selection.StartOfLine( false, eeLineLogical | eeLineHomeText );
+document.selection.Text = "// ";
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

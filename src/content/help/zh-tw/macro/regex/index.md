@@ -10,7 +10,7 @@
 | [`ExFlags`](ex_flags) | 設定或檢索擴充搜尋旗標。 |
 | [`Flags`](flags) | 設定或檢索搜尋旗標。 |
 | [`Fuzzy`](fuzzy) | 設定或檢索模糊比對旗標。 |
-| [`Global`](global) | 設定或檢索全域旗標。 |
+| [`Global`](global) | 設定或檢索 `Find` 是否從上一個符合的位置繼續搜尋，以及 `Replace` 是否取代所有符合的字串。預設值為 false。 |
 | [`IgnoreCase`](ignore_case) | 設定或檢索規則運算式是否忽略大小寫。 |
 | [`match`](match) | 檢索最後一個符合的 Matches 集合。 |
 | [`OnlyWord`](only_word) | 設定或檢索規則運算式是否僅符合整個單字。 |
@@ -23,7 +23,7 @@
 | --- | --- |
 | [`Find`](find) | 在指定的字串中搜尋規則運算式，如果找到符合的項目，則返回 Matches 集合。 |
 | [`Replace`](replace) | 在指定的字串中搜尋規則運算式，並取代為指定的字串。 |
-| [`Test`](test) | 測試規則運算式是否與指定的字串相符。 |
+| [`Test`](test) | 測試整個字串是否與規則運算式相符。 |
 
 ## 範例
 

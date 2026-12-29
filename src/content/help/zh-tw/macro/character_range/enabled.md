@@ -1,6 +1,6 @@
 # Enabled 屬性 (CharacterRange 物件)
 
-指定是否啟用物件的旗標。
+指定模糊比對是否使用此項目。
 
 ### \[JavaScript\]
 

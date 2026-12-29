@@ -14,6 +14,20 @@ len = document.selection.TextLength;
 len = document.selection.TextLength
 ```
 
+## 备注
+
+长度包括换行符。CR+LF 计为两个字符。
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在状态栏上显示所选的字符数。
+
+```javascript
+status = document.selection.TextLength + " characters";
+```
+
 ## 版本
 
 支持 EmEditor Professional 26.1 或更高版本。

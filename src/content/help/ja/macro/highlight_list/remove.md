@@ -1,6 +1,6 @@
 # Remove メソッド (HighlightList コレクション)
 
-アイテムを削除します。
+単語を一覧から削除します。
 
 ### \[JavaScript\]
 
@@ -19,6 +19,18 @@ list.Remove Index
 `Index`
 
 アイテムのインデックスを 1 から始まる整数として、またはアイテムの名前を文字列 (大文字と小文字を区別しない) として指定します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、単語を削除します。
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.List.Remove( "TODO" );
+cfg.Save();
+```
 
 ## バージョン
 

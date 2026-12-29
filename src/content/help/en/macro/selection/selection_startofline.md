@@ -32,6 +32,17 @@ Specifies a combination of the following values:
 | eeLineLogical | Specifies logical lines. |
 | eeLineHomeText | Moves to the beginning of text except spaces. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example inserts "// " before the text of the current line.
+
+```javascript
+document.selection.StartOfLine( false, eeLineLogical | eeLineHomeText );
+document.selection.Text = "// ";
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.
