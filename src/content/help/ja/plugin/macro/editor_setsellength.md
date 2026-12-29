@@ -19,3 +19,16 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 戻り値は利用されません。
+
+## 例
+
+次の例では、選択範囲の先頭から 5 文字を選択します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_SetSelLength( hwndView, 5 );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

@@ -21,6 +21,20 @@ cursor position will not be changed.
 
 The return value is not used.
 
+## Examples
+
+The following example scrolls to the beginning of the document. The cursor does not have to stay in the window.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt = { 0, 0 };
+	Editor_SetScrollPos( hwndView, &pt );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 3.00 or later.

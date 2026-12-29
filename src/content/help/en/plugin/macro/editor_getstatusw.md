@@ -29,3 +29,18 @@ the size of the buffer enough to retrieve the string.
 
 Returns the size of the buffer in characters enough to retrieve the string
 including the terminating null character.
+
+## Examples
+
+The following example displays the text of the status bar.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[260] = { 0 };
+	Editor_GetStatusW( hwndView, sz, _countof( sz ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

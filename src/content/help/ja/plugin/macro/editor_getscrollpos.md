@@ -19,3 +19,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 戻り値は利用されません。
+
+## 例
+
+次の例では、文書を 10 行下にスクロールします。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetScrollPos( hwndView, &pt );
+	pt.y += 10;
+	Editor_SetScrollPos( hwndView, &pt );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

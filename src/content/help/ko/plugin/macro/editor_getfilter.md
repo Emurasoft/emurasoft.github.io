@@ -66,6 +66,30 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 iFilter가 0 이상이고 메시지가 성공하면 반환 값은 TRUE입니다. iFilter가 -1이면 반환 값은 필터의 개수입니다. 필터 도구 모음이 만들어지지 않았으면 반환 값은 0입니다.
 
+## 예시
+
+다음 예시는 현재 필터의 문자열을 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str = L"Filter:\n";
+	const int nFilters = Editor_GetFilter( hwndView, -1, NULL, 0, NULL, NULL, NULL, NULL );
+	for( int i = 0; i < nFilters; i++ ){
+		WCHAR sz[1024] = { 0 };
+		int iColumn = -1;
+		DWORD64 nFlags = 0;
+		INT_PTR xBegin = 0, xEnd = 0;
+		Editor_GetFilter( hwndView, i, sz, _countof( sz ), &iColumn, &nFlags, &xBegin, &xEnd );
+		str += sz;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 16.0 이상에서 지원됩니다.

@@ -9,8 +9,8 @@
 | [EE\_CONVERT](ee_convert) | 轉換字元。 |
 | [EE\_CONVERT\_CSV](ee_convert_csv) | 轉換目前的文件的 CSV 格式。 |
 | [EE\_CONVERT\_EX](ee_convert_ex) | 轉換字元。 |
-| [EE\_CUSTOM\_BAR\_CLOSE](ee_custom_bar_close) | 關閉自訂顯示條。 |
-| [EE\_CUSTOM\_BAR\_OPEN](ee_custom_bar_open) | 開啟自訂顯示條。 |
+| [EE\_CUSTOM\_BAR\_CLOSE](ee_custom_bar_close) | 關閉自訂列。 |
+| [EE\_CUSTOM\_BAR\_OPEN](ee_custom_bar_open) | 開啟自訂列。 |
 | [EE\_DEV\_TO\_VIEW](ee_dev_to_view) | 轉換指定位置的裝置 (用戶端) 坐標來顯示坐標。 |
 | [EE\_DO\_IDLE](ee_do_idle) | 重新整理工具列，視窗標題，標籤頁及其他。 |
 | [EE\_EDIT\_COLUMN](ee_edit_column) | 移動，複製，刪除，合併，或選擇目前的 CSV 文件中的指定欄。 |

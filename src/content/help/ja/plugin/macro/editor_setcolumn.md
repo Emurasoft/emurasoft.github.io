@@ -19,3 +19,31 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 成功すると 0 または正の値を返します。失敗すると負の値を返します。
+
+## 例
+
+次の例では、CSV 文書の最初の列の前に、行番号の列を挿入します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
+	std::wstring str;
+	for( UINT_PTR y = 0; y < nLines; y++ ){
+		if( y > 0 )  str += L"\n";
+		str += ( y == 0 ) ? std::wstring( L"No" ) : std::to_wstring( y );
+	}
+	COLUMN_STRUCT cs = { 0 };
+	cs.cbSize = sizeof( cs );
+	cs.iColumn = 0;
+	cs.yLineTop = 0;
+	cs.yLines = nLines;
+	cs.pBuf = &str[0];
+	cs.cchBuf = str.size() + 1;
+	cs.pszDelimiter = L"\n";
+	cs.flags = CELL_AUTO_QUOTE | SET_COLUMN_INSERT;
+	Editor_SetColumn( hwndView, &cs );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

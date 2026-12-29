@@ -24,3 +24,21 @@ BOOL Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
 ## 返回值
 
 如果訊息成功，返回值不是零。如果訊息不成功，返回值是零。
+
+## 範例
+
+以下範例會將文件的複本儲存到 `Temp` 資料夾。文件的名稱不會變更。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	GetTempPathW( _countof( szPath ), szPath );
+	wcscat_s( szPath, L"copy.txt" );   // GetTempPathW() 會在結尾加上反斜線
+	if( !Editor_SaveFileW( hwndView, FALSE, szPath ) ){
+		MessageBoxW( hwndView, L"The copy could not be saved.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

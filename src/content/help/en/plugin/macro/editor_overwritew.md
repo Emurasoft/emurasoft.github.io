@@ -27,6 +27,19 @@ Specifies that the destination return type (CR only, LF only or both CR and LF) 
 
 The return value is not used.
 
+## Examples
+
+The following example overwrites the characters at the cursor position with `[x]`.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_OverwriteW( hwndView, L"[x]" );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 The bKeepDestReturnType flag is supported on EmEditor Version 7.00 or later.

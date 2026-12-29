@@ -39,6 +39,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 HRESULT입니다. 메시지가 성공하면 S\_OK (0)이고, 실패하면 오류 값입니다.
 
+## 예시
+
+다음 예시는 CSV 문서를 탭으로 구분된 값(TSV)으로 변환합니다. 기본 설정에서 첫 번째 형식은 쉼표로 구분, 두 번째 형식은 탭으로 구분입니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ConvertCsv( hwndView, 2 );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 버전 19.8 이상에서 지원됩니다.

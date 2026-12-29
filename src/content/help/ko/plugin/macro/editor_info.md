@@ -24,6 +24,31 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 지정한 매개 변수에 따라 다릅니다.
 
+## 예시
+
+다음 예시는 문서의 경로, 인코딩 및 개행 종류를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH] = { 0 };
+	Editor_Info( hwndView, EI_GET_FILE_NAMEW, (LPARAM)szPath );
+	const int nCP = (int)Editor_Info( hwndView, EI_GET_ENCODE, 0 );
+	const int nNewline = (int)Editor_Info( hwndView, EI_GET_NEWLINE_CODE, 0 );
+
+	LPCWSTR pszNewline = L"mixed";
+	if( nNewline == FLAG_CR_AND_LF )  pszNewline = L"CR+LF";
+	if( nNewline == FLAG_CR_ONLY )  pszNewline = L"CR";
+	if( nNewline == FLAG_LF_ONLY )  pszNewline = L"LF";
+
+	WCHAR sz[MAX_PATH + 100];
+	swprintf_s( sz, L"Path: %s\nEncoding: %d\nNewline: %s", szPath, nCP, pszNewline );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 3.00 이상에서 지원됩니다.

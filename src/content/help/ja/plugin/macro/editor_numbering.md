@@ -45,6 +45,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は HRESULT です。成功すると S\_OK (0) を、失敗するとエラー値を返します。
 
+## 例
+
+次の例では、カーソル位置に、`001` から `010` までの 10 個の番号を 1 行に 1 つずつ挿入します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Numbering( hwndView, L"001", L"1", 10, NUM_FLAG_DECIMAL );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 19.1 以上で利用できます。

@@ -83,6 +83,19 @@ HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumn
 
 返回值是 HRESULT：如果訊息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
 
+## 範例
+
+以下範例會將 CSV 文件的第三欄移動到第一欄之前。與大多數其他函式不同，欄的編號從 1 開始。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_EditColumn( hwndView, COLUMN_MOVE, 3, 3, 1, NULL );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 19.7 或之後的版本。

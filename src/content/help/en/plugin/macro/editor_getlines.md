@@ -26,3 +26,18 @@ Specifies one of the following values.
 
 Returns the number of the lines in the document. If the last line is ended with
 a return, the last line will be counted. If the text is empty, returns one.
+
+## Examples
+
+The following example displays the number of lines of the document.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu lines", Editor_GetLines( hwndView, POS_LOGICAL_W ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

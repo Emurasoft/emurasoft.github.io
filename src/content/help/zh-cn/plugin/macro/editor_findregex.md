@@ -21,6 +21,38 @@ BOOL Editor_FindRegex( HWND hwnd, FIND_REGEX_INFO* pFindRegexInfo );
 
 如果一个匹配指定正则表达式的字符串被找到了，返回值是 TRUE。如果指定的正则表达式没有被找到，返回值是 FALSE。如果正则表达式存在语法错误或其他严重错误，返回值是 -1。
 
+## 示例
+
+下面的示例显示所选文本中的所有数字。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetSelTextW( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // 没有选择任何内容
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetSelTextW( hwndView, nSize, buf.data() );
+
+	std::wstring str;
+	LPCWSTR pszStart = NULL, pszEnd = NULL, pszNext = buf.data();
+	do {
+		FIND_REGEX_INFO fri = { 0 };
+		fri.cbSize = sizeof( fri );
+		fri.pszRegex = L"\\d+";
+		fri.pszText = pszNext;
+		fri.ppszStart = &pszStart;
+		fri.ppszEnd = &pszEnd;
+		fri.ppszNext = &pszNext;
+		if( !Editor_FindRegex( hwndView, &fri ) )  break;
+		str.append( pszStart, pszEnd );
+		str += L"\n";
+	} while( pszNext != NULL && *pszNext );
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 6.00 或之后的版本。

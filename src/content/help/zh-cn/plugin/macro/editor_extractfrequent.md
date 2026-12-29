@@ -52,6 +52,19 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 
 如果发生错误，则返回值为负。
 
+## 示例
+
+下面的示例在新文档中列出出现次数最多的 10 个单词。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ExtractFrequent( hwndView, FREQ_TYPE_WORDS, 10, 0, 0, L"" );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional 21.9 或之后的版本。

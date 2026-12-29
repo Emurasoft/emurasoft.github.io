@@ -24,6 +24,27 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 사용되지 않습니다.
 
+## 예시
+
+다음 예시는 열려 있는 모든 문서의 구성을 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str;
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		WCHAR szConfig[MAX_CONFIG_NAME] = { 0 };
+		Editor_DocGetConfigW( hwndView, i, szConfig );
+		str += szConfig;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 5.00 이상에서 지원됩니다.

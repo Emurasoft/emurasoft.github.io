@@ -29,3 +29,22 @@ line number (the line that contains the cursor). If -1 is specified, the logical
 ## Return Values
 
 The return value is the character index of the line specified in the `yLine` parameter.
+
+## Examples
+
+The following example displays the position of the cursor as the number of characters from the beginning of the document.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	const UINT_PTR nLineStart = Editor_LineIndex( hwndView, TRUE, pt.y );
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The line begins at %Iu, and the cursor is at %Iu.", nLineStart, nLineStart + pt.x );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

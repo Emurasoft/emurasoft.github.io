@@ -68,6 +68,23 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | S\_EDIT\_TEMP | 매크로 오류가 발생했지만 소스 코드가 텍스트 파일에 있지 않아 편집할 소스 코드를 열 수 없었습니다. 호출자는 pptErrorPos 매개 변수가 제공하는 정보에 따라 커서 위치를 설정하여 소스 파일을 열어야 합니다. |
 | E\_FAIL | 심각한 오류가 발생했습니다. |
 
+## 예시
+
+다음 예시는 문서의 줄을 정렬하는 V8 매크로를 실행합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR pszMacro =
+		L"document.selection.SelectAll();\r\n"
+		L"const lines = document.selection.Text.split( \"\\r\\n\" );\r\n"
+		L"document.selection.Text = lines.sort().join( \"\\r\\n\" );\r\n";
+	Editor_RunMacro( hwndView, RUN_TEXT | MACRO_SYNC_ONLY, MACRO_LANG_V8, NULL, pszMacro, NULL, NULL, NULL, NULL );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor 버전 9.00 이상에서 지원됩니다.

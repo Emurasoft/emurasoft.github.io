@@ -24,6 +24,23 @@ BOOL Editor_DocSetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 
 如果指定的組態存在並已被選取，返回值為 TRUE。否則，返回值為 FALSE。
 
+## 範例
+
+以下範例會將所有開啟的文件的組態變更為 Text。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = L"Text";
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		Editor_DocSetConfigW( hwndView, i, szConfig );
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 5.00 或之後的版本。

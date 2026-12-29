@@ -20,6 +20,22 @@ BOOL Editor_SetConfigW( HWND hwnd, LPWSTR szConfigName );
 
 如果指定的配置存在并被选择，返回值是 TRUE。否则，返回值是 FALSE。
 
+## 示例
+
+下面的示例将文档的配置更改为 HTML。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = L"HTML";
+	if( !Editor_SetConfigW( hwndView, szConfig ) ){
+		MessageBoxW( hwndView, L"The configuration is not found.", L"My Plug-in", MB_OK );
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional 3.00 或之后的版本。

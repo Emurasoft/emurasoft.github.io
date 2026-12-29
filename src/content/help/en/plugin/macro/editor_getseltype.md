@@ -26,6 +26,26 @@ Returns a combination of the following values. SEL\_TYPE\_NONE, SEL\_TYPE\_CHAR,
 | SEL\_TYPE\_KEEP | The selection is kept while the cursor moves. |
 | SEL\_TYPE\_MULTI | Multiple selections are available. |
 
+## Examples
+
+The following example displays the type of the selection.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR psz = L"No selection";
+	switch( Editor_GetSelType( hwndView ) & SEL_TYPE_MASK ){
+	case SEL_TYPE_CHAR:  psz = L"Characters";  break;
+	case SEL_TYPE_LINE:  psz = L"Lines";  break;
+	case SEL_TYPE_BOX:   psz = L"Vertical selection";  break;
+	case SEL_TYPE_CELL:  psz = L"Cells";  break;
+	}
+	MessageBoxW( hwndView, psz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 3.00 or later.

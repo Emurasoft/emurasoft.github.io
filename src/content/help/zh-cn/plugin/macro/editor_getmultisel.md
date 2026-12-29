@@ -24,3 +24,23 @@ UINT_PTR Editor_GetMultiSel( HWND hwnd, UINT_PTR iSel, SEL_INFO* pSelInfo );
 ## 返回值
 
 如果 `iSel` 是 -1，返回值是选区的数目。否则，返回值是 TRUE 如果指定选区的信息被检索。返回值是 FALSE 如果选区不是多个选区或者函数发生错误。
+
+## 示例
+
+下面的示例显示选区的数量，以及第一个选区开始的行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nCount = Editor_GetMultiSel( hwndView, (UINT_PTR)-1, NULL );
+	if( nCount == 0 )  return;   // 没有多个选区
+	SEL_INFO si = { 0 };
+	si.cbSize = sizeof( si );
+	Editor_GetMultiSel( hwndView, 0, &si );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu selections. The first one begins on line %Id.", nCount, si.ptStart.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

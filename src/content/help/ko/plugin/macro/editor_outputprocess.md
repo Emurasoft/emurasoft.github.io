@@ -47,3 +47,17 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 프로그램이 시작되면 반환 값은 0이 아닌 값입니다. FLAG\_STDIN을 지정한 경우에는 텍스트가 실행 중인 프로그램에 보내지면 반환 값은 0이 아닌 값입니다. 그렇지 않으면 반환 값은 0입니다. 이전에 시작한 프로그램이 아직 실행 중이고 FLAG\_STDIN을 지정하지 않은 경우, EmEditor는 확인 메시지가 사용하도록 설정되어 있으면 사용자에게 물어본 후 먼저 그 프로그램을 종료합니다. 사용자가 취소하면 반환 값은 0입니다.
+
+## 예시
+
+다음 예시는 명령을 실행하고 그 출력을 출력 모음에 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_OutputString( hwndView, NULL, FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+	Editor_OutputProcess( hwndView, NULL, L"cmd.exe /c ver", NULL, FLAG_WAIT_FINISHED | FLAG_INCLUDE_STDERR, GetOEMCP() );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

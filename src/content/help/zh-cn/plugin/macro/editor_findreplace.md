@@ -68,6 +68,24 @@ HRESULT Editor_FindReplace( HWND hwnd, UINT64 nFlags, LPCWSTR pszFind, LPCWSTR p
 
 如果找到搜索字符串，返回 S\_OK。如果找不到则返回 S\_FALSE。如果发生错误，返回值是负数。如果一个用户取消搜索，负数值包含 E\_ABORT，如果发生严重错误，返回 E\_FAIL。如果结构的 `cbSize` 成员无效，或者指定了批量替换而没有指定 FLAG\_REPLACE\_ALL，也会返回 E\_FAIL。如果指定的标志不能一起使用，则返回 E\_INVALIDARG。
 
+## 示例
+
+下面的示例使用正则表达式删除所有行末尾的空格和制表符，并显示替换的次数。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	UINT64 nCount = 0;
+	const HRESULT hr = Editor_FindReplace( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_REG_EXP | FLAG_FIND_NO_PROMPT, L"[ \\t]+$", L"", &nCount, NULL );
+	if( FAILED( hr ) )  return;
+	WCHAR sz[80];
+	swprintf_s( sz, L"%llu lines were changed.", nCount );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 Version 15.7 或之后的版本。

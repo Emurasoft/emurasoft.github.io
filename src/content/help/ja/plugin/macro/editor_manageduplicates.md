@@ -92,6 +92,23 @@ CSV 文書の上下隣の重複したセルを結合する時に挿入する文�
 
 戻り値は HRESULT 値になります。0 以上の整数は成功を意味し、0 未満の整数は失敗を意味します。
 
+## 例
+
+次の例では、重複する行を削除します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	INT_PTR nFound = 0;
+	Editor_ManageDuplicates( hwndView, 0, 0, NULL, &nFound );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Id lines were deleted.", nFound );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 16.4 以上で利用できます。

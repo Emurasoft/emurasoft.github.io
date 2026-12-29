@@ -31,3 +31,18 @@ void Editor_GetSelEnd( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會將游標移動到選取範圍的結尾，並清除選取範圍。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetSelEnd( hwndView, POS_LOGICAL_W, &pt );
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

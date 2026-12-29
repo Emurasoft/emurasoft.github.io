@@ -22,6 +22,38 @@ Pointer to the [FIND\_REGEX\_INFO\_EX structure](../structure/find_regex_info_ex
 If a string that matches the specified regular expression is found, the return value is TRUE. If the specified regular expression is not found, the return value is FALSE. If the regular expression has a syntax error or another fatal error
 occurs, the return value is -1.
 
+## Examples
+
+The following example displays all numbers in the selected text.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetSelTextW( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // nothing is selected
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetSelTextW( hwndView, nSize, buf.data() );
+
+	std::wstring str;
+	LPCWSTR pszStart = NULL, pszEnd = NULL, pszNext = buf.data();
+	do {
+		FIND_REGEX_INFO fri = { 0 };
+		fri.cbSize = sizeof( fri );
+		fri.pszRegex = L"\\d+";
+		fri.pszText = pszNext;
+		fri.ppszStart = &pszStart;
+		fri.ppszEnd = &pszEnd;
+		fri.ppszNext = &pszNext;
+		if( !Editor_FindRegex( hwndView, &fri ) )  break;
+		str.append( pszStart, pszEnd );
+		str += L"\n";
+	} while( pszNext != NULL && *pszNext );
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 6.00 or later.

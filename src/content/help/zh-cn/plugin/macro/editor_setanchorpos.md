@@ -32,6 +32,20 @@ HRESULT Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 如果成功，返回 `S_OK`。如果 `pptPos` 为 NULL 或指定的单元格位置无效，返回 `E_INVALIDARG`。
 
+## 示例
+
+下面的示例将选区扩展到文档的开头。光标不会移动。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt = { 0, 0 };
+	Editor_SetAnchorPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional 4.03 或之后的版本。

@@ -23,3 +23,18 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 종료 null 문자를 포함하여 문자열을 받기에 충분한 버퍼의 크기를 문자 단위로 반환합니다.
+
+## 예시
+
+다음 예시는 상태 표시줄의 텍스트를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[260] = { 0 };
+	Editor_GetStatusW( hwndView, sz, _countof( sz ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

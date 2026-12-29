@@ -34,6 +34,23 @@ TRUE の場合は、選択されていなくても、選択状態の種類を設
 
 戻り値は利用されません。
 
+## 例
+
+次の例では、カーソルのある行を行単位で選択します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_VIEW, &pt );
+	Editor_SetSelTypeEx( hwndView, TRUE, SEL_TYPE_LINE | SEL_TYPE_KEYBOARD );
+	pt.y++;
+	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 3.00 以上で利用できます。ただし、bNeedAlways は、Version 5.00 以上で利用できます。Version 5.00 未満では、bNeedAlways は常に FALSE を指定することになります。

@@ -25,3 +25,26 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 成功すると 0 以外を返します。失敗すると 0 を返します。
+
+## 例
+
+次の例では、ファイルの内容を、文書のカーソル位置に挿入します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	ExpandEnvironmentStringsW( L"%APPDATA%\\signature.txt", szPath, _countof( szPath ) );
+
+	LOAD_FILE_INFO_EX lfi = { 0 };
+	lfi.cbSize = sizeof( lfi );
+	lfi.nCP = CODEPAGE_UTF8;
+	lfi.bDetectUnicode = TRUE;
+	lfi.bDetectUTF8 = TRUE;
+	if( !Editor_InsertFileW( hwndView, &lfi, szPath ) ){
+		MessageBoxW( hwndView, L"The file could not be inserted.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

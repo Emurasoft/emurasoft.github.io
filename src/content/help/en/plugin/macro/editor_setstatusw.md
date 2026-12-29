@@ -31,3 +31,16 @@ Specifies a combination of the following values. This parameter is available onl
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example displays a warning on the status bar.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_SetStatusW( hwndView, L"The document has long lines.", STATUS_FLAG_WARNING );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

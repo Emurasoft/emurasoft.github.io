@@ -20,6 +20,22 @@ Specifies a configuration by a Unicode string.
 
 If the specified configuration exists and is selected, the return value is TRUE. Otherwise, the return value is FALSE.
 
+## Examples
+
+The following example changes the configuration of the document to HTML.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = L"HTML";
+	if( !Editor_SetConfigW( hwndView, szConfig ) ){
+		MessageBoxW( hwndView, L"The configuration is not found.", L"My Plug-in", MB_OK );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 3.00 or later.

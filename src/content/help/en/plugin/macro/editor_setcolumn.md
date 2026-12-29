@@ -20,3 +20,31 @@ Pointer to the [COLUMN\_STRUCT](../structure/column_struct) structure.
 ## Return Values
 
 The return value is 0 or positive if succeeded, or negative if failed.
+
+## Examples
+
+The following example inserts a column of line numbers before the first column of a CSV document.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
+	std::wstring str;
+	for( UINT_PTR y = 0; y < nLines; y++ ){
+		if( y > 0 )  str += L"\n";
+		str += ( y == 0 ) ? std::wstring( L"No" ) : std::to_wstring( y );
+	}
+	COLUMN_STRUCT cs = { 0 };
+	cs.cbSize = sizeof( cs );
+	cs.iColumn = 0;
+	cs.yLineTop = 0;
+	cs.yLines = nLines;
+	cs.pBuf = &str[0];
+	cs.cchBuf = str.size() + 1;
+	cs.pszDelimiter = L"\n";
+	cs.flags = CELL_AUTO_QUOTE | SET_COLUMN_INSERT;
+	Editor_SetColumn( hwndView, &cs );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

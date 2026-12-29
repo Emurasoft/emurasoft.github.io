@@ -24,6 +24,24 @@ TRUE の場合、プロパティで [\[スクロールでカーソルも移動\]
 
 戻り値は利用されません。
 
+## 例
+
+次の例では、1 ページ下にスクロールします。カーソルがウィンドウの外に出る場合は、ウィンドウの中に移動します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	SIZE_PTR sizePage;
+	Editor_GetScrollPos( hwndView, &pt );
+	Editor_GetPageSize( hwndView, &sizePage );
+	pt.y += sizePage.cy;
+	Editor_SetScrollPosEx( hwndView, &pt, TRUE );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 5.00 以上で利用できます。

@@ -1,5 +1,7 @@
 # 인라인 함수
 
+이 함수들은 `plugin.h`에 정의되어 있습니다. 대부분의 함수 페이지에는 예시가 있습니다. [작업에 맞는 함수 찾기](../tutorial/find_function)에서는 작업별로 함수를 소개합니다.
+
 | 인라인 함수 | 설명 |
 | --- | --- |
 | [Editor\_ActivateTemp](editor_activatetemp) | 임시 텍스트를 활성화합니다. |

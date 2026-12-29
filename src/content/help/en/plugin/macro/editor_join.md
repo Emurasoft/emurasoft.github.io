@@ -90,6 +90,23 @@ is the number of the lines in the new document. The return value is a negative v
 | E\_ABORT | Aborted by a user. |
 | E\_FAIL | Unspecified error. |
 
+## Examples
+
+The following example joins the first two documents of the window by their first columns. Tabs must be enabled.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int iDocument3 = 0;
+	const int nLines = Editor_Join( hwndView, DEF_JOIN_FLAG | JOIN_FLAG_INCLUDE_ALL_1, L":1", L":1", L":2", L":1", L":1>:1,:1>:2,:2>:2", L"", 0, &iDocument3 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Result: %d", nLines );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 14.8 or later.

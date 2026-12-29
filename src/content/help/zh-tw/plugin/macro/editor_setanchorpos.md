@@ -32,6 +32,20 @@ HRESULT Editor_SetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 如果成功，返回 `S_OK`。如果 `pptPos` 為 NULL 或指定的儲存格位置無效，返回 `E_INVALIDARG`。
 
+## 範例
+
+以下範例會將選取範圍擴展到文件的開頭。游標不會移動。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt = { 0, 0 };
+	Editor_SetAnchorPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 4.03 或之後的版本。

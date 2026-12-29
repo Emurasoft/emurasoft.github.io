@@ -25,6 +25,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は利用されません。
 
+## 例
+
+次の例では、カーソル位置の文字に `[x]` を上書きします。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_OverwriteW( hwndView, L"[x]" );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 bKeepDestReturnType パラメーターは、EmEditor Version 7.00 以上で利用できます。

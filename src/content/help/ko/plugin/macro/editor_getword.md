@@ -24,6 +24,23 @@ NULL 문자를 포함하여 버퍼에 복사할 최대 문자 수를 문자 단�
 
 `nBufferSize`가 0이면 반환 값은 텍스트를 받을 수 있는 버퍼에 필요한 크기(문자 단위)입니다. `nBufferSize`가 0이 아니면 반환 값은 사용되지 않습니다.
 
+## 예시
+
+다음 예시는 커서 위치의 단어를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetWord( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // 단어가 없음
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetWord( hwndView, nSize, buf.data() );
+	MessageBoxW( hwndView, buf.data(), L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor 버전 10.00 이상에서 지원됩니다.

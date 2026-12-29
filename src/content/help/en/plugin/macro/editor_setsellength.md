@@ -21,3 +21,16 @@ Specifies the character length of the selection.
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example selects 5 characters from the beginning of the selection.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_SetSelLength( hwndView, 5 );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

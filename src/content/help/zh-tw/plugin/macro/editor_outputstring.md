@@ -32,6 +32,21 @@ BOOL Editor_OutputString( HWND hwnd, LPCWSTR pszString, UINT flags );
 
 如果訊息成功，返回值為非零值。如果訊息不成功，返回值為零。
 
+## 範例
+
+以下範例會將一行寫入輸出列，並開啟輸出列。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"Lines: %Iu\r\n", Editor_GetLines( hwndView, POS_LOGICAL_W ) );
+	Editor_OutputString( hwndView, sz, FLAG_OPEN_OUTPUT );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 7.00 或之後的版本。

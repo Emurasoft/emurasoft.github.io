@@ -24,6 +24,20 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 HRESULT입니다. 메시지가 성공하면 반환 값은 S\_OK (0)입니다. 메시지가 실패하면 반환 값은 오류 값입니다. 빠른 보기에서는 편집이 사용 가능하지 않으면 반환 값은 E\_NOTIMPL입니다.
 
+## 예시
+
+다음 예시는 CSV 문서에서 세 번째, 첫 번째, 두 번째 열만 이 순서로 남깁니다. 열 번호는 0부터 시작합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int aColumns[] = { 2, 0, 1 };
+	Editor_RearrangeColumns( hwndView, _countof( aColumns ), aColumns );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 버전 22.1 이상에서 지원됩니다.

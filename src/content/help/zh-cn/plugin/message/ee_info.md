@@ -69,7 +69,7 @@ lParam = (LPARAM)lParam;
 | EI\_IS\_LARGE\_DOC | 检索标志来指出文档是否很大。 | 不使用。 | (BOOL)bLarge<br> 返回 TRUE 如果文档很大。否则的话，返回 FALSE。 |
 | EI\_USE\_INI | 检索是否用 INI 文件，而不是注册表。 | 不使用。 | (BOOL)bIni<br> 返回 TRUE 如果用 INI 文件，或 FALSE 如果用注册表。 |
 | EI\_GET\_LANGUAGE | 检索当前为用户界面所选的语言。 | (LPWSTR)szFolder<br> 指定要检索字符串的缓冲区。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | (UINT)nLangID<br> 返回当前所选的语言 ID。 |
-| EI\_COMBINE\_HISTORY | 指定是否要合并上一变更与下一变更，让它们一起作为一个撤消记录。 | (BOOL)bCombine<br> 合并的话，返回 TRUE。 | 不使用。 |
+| EI\_COMBINE\_HISTORY | 在指定 FALSE 之前，将之后的所有更改合并为一个撤消项目。请在第一次更改之前指定 TRUE，在最后一次更改之后指定 FALSE。 | (BOOL)bCombine<br> 开始时为 TRUE，结束时为 FALSE。 | 不使用。 |
 | EI\_GET\_BAR\_TEXT\_COLOR | 检索自定义分栏的文本颜色。 | 不使用。 | (COLORREF)clrText<br> 返回文本颜色的 RGB 值。 |
 | EI\_GET\_BAR\_BACK\_COLOR | 检索自定义分栏的背景颜色。 | 不使用。 | (COLORREF)clrBack<br> 返回背景颜色的 RGB 值。 |
 | EI\_GET\_RETURN\_TYPE | 检索指定行的换行方式。如果指定行是文档的最后一行，并且没有换行，那就检索前一行的换行方式。 | (UINT\_PTR)yLogicalLine<br> 指定逻辑行的索引。 | (int)nReturnType<br> 返回 RETURN\_METHOD\_BOTH，RETURN\_METHOD\_CR\_ONLY，或 RETURN\_METHOD\_LF\_ONLY。 |

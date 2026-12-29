@@ -31,3 +31,20 @@ void Editor_GetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會顯示游標的位置。外掛程式的位置從 0 開始，因此範例會加上 1。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Line %Id, Column %Id", pt.y + 1, pt.x + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

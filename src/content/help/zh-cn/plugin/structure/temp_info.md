@@ -28,11 +28,11 @@ typedef struct _TEMP_INFO {
 
 `pszTitle`
 
-指定新文档的标题。
+指定新文档的标题。不能指定 NULL。
 
 `pszIconPath`
 
-指定用于新文档的图标的路径以及文件名。
+指定用于新文档的图标的路径以及文件名。如果没有图标，请指定空字符串 (`L""`)。不能指定 NULL。
 
 `pszConfig`
 

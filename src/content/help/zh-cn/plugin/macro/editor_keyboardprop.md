@@ -24,6 +24,21 @@ BOOL Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 
 如果用户在键盘属性上选择 OK，返回值是 TRUE。如果用户选择 Cancel，返回值是 FALSE。
 
+## 示例
+
+下面的示例显示配置的键盘设置，并选中 **保存** 命令。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = { 0 };
+	Editor_GetConfigW( hwndView, szConfig );
+	Editor_KeyboardProp( hwndView, EEID_FILE_SAVE, szConfig );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional 7.00 或之后的版本。

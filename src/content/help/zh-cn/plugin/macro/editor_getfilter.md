@@ -67,6 +67,30 @@ int Editor_GetFilter( HWND hwnd, int iFilter, LPWSTR pszFilter, UINT cchFilter, 
 
 如果 iFilter 是 0 或更大的数字并且消息成功，返回值为 TRUE。如果 iFilter 是 -1，返回值是筛选器的数目。如果尚未创建筛选工具栏，返回值是 0。
 
+## 示例
+
+下面的示例显示当前筛选的字符串。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str = L"Filter:\n";
+	const int nFilters = Editor_GetFilter( hwndView, -1, NULL, 0, NULL, NULL, NULL, NULL );
+	for( int i = 0; i < nFilters; i++ ){
+		WCHAR sz[1024] = { 0 };
+		int iColumn = -1;
+		DWORD64 nFlags = 0;
+		INT_PTR xBegin = 0, xEnd = 0;
+		Editor_GetFilter( hwndView, i, sz, _countof( sz ), &iColumn, &nFlags, &xBegin, &xEnd );
+		str += sz;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional Version 16.0 或之后的版本。

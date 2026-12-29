@@ -24,3 +24,22 @@ UINT_PTR Editor_LineIndex( HWND hwnd, BOOL bLogical, UINT_PTR yLine );
 ## 返回值
 
 返回值是在 `yLine` 參數中指定的行的字元索引。
+
+## 範例
+
+以下範例會以從文件開頭算起的字元數顯示游標的位置。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	const UINT_PTR nLineStart = Editor_LineIndex( hwndView, TRUE, pt.y );
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The line begins at %Iu, and the cursor is at %Iu.", nLineStart, nLineStart + pt.x );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

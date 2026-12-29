@@ -36,6 +36,22 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は利用されません。
 
+## 例
+
+次の例では、最後の行の先頭にカーソルを移動します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	pt.x = 0;
+	pt.y = Editor_GetLines( hwndView, POS_LOGICAL_W ) - 1;
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 4.03 以上で利用できます。ただし、POS\_SCROLL\_DONT\_CARE、POS\_SCROLL\_CENTER、POS\_SCROLL\_TOP フラグは Version 6.00 で追加されました。POS\_SCROLL\_ALWAYS は Version 7.00.4 で追加されました。

@@ -19,3 +19,25 @@ void Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會將外掛程式變成可開啟和關閉的命令。狀態變更之後，EmEditor 會再次呼叫 `QueryStatus` 來更新按鈕。
+
+```cpp
+static bool s_bOn = false;
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	s_bOn = !s_bOn;
+	Editor_UpdateToolbar( hwndView, EEGetCmdID() );
+}
+
+BOOL CMyFrame::QueryStatus( HWND hwndView, LPBOOL pbChecked )
+{
+	*pbChecked = s_bOn;
+	return TRUE;
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

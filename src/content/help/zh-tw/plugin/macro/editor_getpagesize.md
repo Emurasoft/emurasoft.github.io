@@ -21,3 +21,20 @@ void Editor_GetPageSize( HWND hwnd, SIZE_PTR* psizePage );
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會顯示視窗可容納的行數。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	SIZE_PTR size;
+	Editor_GetPageSize( hwndView, &size );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Id lines and %Id columns fit in the window.", size.cy, size.cx );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

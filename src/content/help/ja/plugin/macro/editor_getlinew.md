@@ -57,3 +57,32 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `cchBuf` に 0 を指定した場合、バッファーに必要なサイズを文字単位で返します。 `cchBuf`
 が 0 以外の場合は利用されません。
+
+## 例
+
+次の例では、文書の空の行を数えます。プラグインでは、行番号は 0 から始まります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	UINT_PTR nEmpty = 0;
+	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
+	std::vector<WCHAR> buf;
+	for( UINT_PTR y = 0; y < nLines; y++ ){
+		GET_LINE_INFO gli = { 0 };
+		gli.flags = FLAG_LOGICAL;
+		gli.yLine = y;
+		gli.cch = Editor_GetLineW( hwndView, &gli, NULL );   // バッファーのサイズ
+		buf.resize( gli.cch + 1 );
+		buf[0] = L'\0';
+		Editor_GetLineW( hwndView, &gli, buf.data() );
+		if( buf[0] == L'\0' )  nEmpty++;
+	}
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu of %Iu lines are empty.", nEmpty, nLines );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

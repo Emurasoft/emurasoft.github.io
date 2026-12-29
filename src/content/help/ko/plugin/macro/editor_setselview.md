@@ -23,3 +23,20 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 반환 값은 사용되지 않습니다.
+
+## 예시
+
+다음 예시는 문서의 첫 번째 줄을 개행을 빼고 선택합니다. 위치는 표시 좌표입니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GET_LINE_INFO gli = { 0 };   // 첫 번째 줄(0), 표시 좌표
+	const UINT_PTR nLen = Editor_GetLineW( hwndView, &gli, NULL ) - 1;
+	POINT_PTR ptStart = { 0, 0 };
+	POINT_PTR ptEnd = { (LONG_PTR)nLen, 0 };
+	Editor_SetSelView( hwndView, &ptStart, &ptEnd );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

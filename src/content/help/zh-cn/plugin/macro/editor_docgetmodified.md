@@ -27,6 +27,27 @@ BOOL Editor_DocGetModified( HWND hwnd, HEEDOC hDoc );
 
 如果文本被修改，返回值是 TRUE。如果文本没有被修改，返回值是 FALSE。
 
+## 示例
+
+下面的示例显示已修改的文档的数量。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int nModified = 0;
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		if( Editor_DocGetModified( hwndView, hDoc ) )  nModified++;
+	}
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d of %d documents are modified.", nModified, nDocs );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 5.00 或之后的版本。

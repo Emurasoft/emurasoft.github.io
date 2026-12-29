@@ -25,6 +25,24 @@ If this parameter is TRUE and if the
 
 The return value is not used.
 
+## Examples
+
+The following example scrolls one page down, and moves the cursor into the window if it would be outside.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	SIZE_PTR sizePage;
+	Editor_GetScrollPos( hwndView, &pt );
+	Editor_GetPageSize( hwndView, &sizePage );
+	pt.y += sizePage.cy;
+	Editor_SetScrollPosEx( hwndView, &pt, TRUE );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

@@ -25,3 +25,24 @@ Pointer to the buffer that will receive the text.
 
 The return value is the required
 size, in characters, for a buffer that can receive the text, whether _pGetCellInfo->cch_ is zero or not. If _pGetCellInfo->iColumn_ is -1, the return value is the number of columns, or 0 if the document is not in CSV mode.
+
+## Examples
+
+The following example displays the text of the cell on the second line and in the third column of a CSV document. Line and column numbers begin at 0.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GET_CELL_INFO gci = { 0 };
+	gci.flags = CELL_INCLUDE_NONE;
+	gci.yLine = 1;
+	gci.iColumn = 2;
+	gci.cch = Editor_GetCell( hwndView, &gci, NULL );   // the size of the buffer
+	if( gci.cch == 0 )  return;   // the cell does not exist
+	std::vector<WCHAR> buf( gci.cch );
+	Editor_GetCell( hwndView, &gci, buf.data() );
+	MessageBoxW( hwndView, buf.data(), L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

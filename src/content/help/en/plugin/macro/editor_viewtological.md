@@ -28,3 +28,22 @@ coordinates.
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example displays the logical line at the top of the window.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR ptView, ptLogical;
+	Editor_GetScrollPos( hwndView, &ptView );
+	ptView.x = 0;
+	Editor_ViewToLogical( hwndView, &ptView, &ptLogical );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The first visible line is line %Id.", ptLogical.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

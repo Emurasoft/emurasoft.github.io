@@ -85,6 +85,23 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 | E\_ABORT | 被使用者中止。 |
 | E\_FAIL | 未指定的錯誤。 |
 
+## 範例
+
+以下範例會依第一欄合併視窗的前兩個文件。必須啟用索引標籤。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int iDocument3 = 0;
+	const int nLines = Editor_Join( hwndView, DEF_JOIN_FLAG | JOIN_FLAG_INCLUDE_ALL_1, L":1", L":1", L":2", L":1", L":1>:1,:1>:2,:2>:2", L"", 0, &iDocument3 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Result: %d", nLines );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 14.8 或之後的版本。

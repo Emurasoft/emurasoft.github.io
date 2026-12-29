@@ -39,3 +39,28 @@ Specifies the window handle of the view or frame of EmEditor.
 (2) Returns 1 if `nScalar` is a halfwidth character, or returns 2 if `nScalar` is a fullwidth character. It may return 0 if the specified character does not advance the character position.
 
 (3) Returns the total number of widths of the specified string and length.
+
+## Examples
+
+The following example displays the width of the character at the cursor position.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	GET_LINE_INFO gli = { 0 };
+	gli.flags = FLAG_LOGICAL;
+	gli.yLine = pt.y;
+	gli.cch = Editor_GetLineW( hwndView, &gli, NULL );
+	std::vector<WCHAR> buf( gli.cch + 1 );
+	Editor_GetLineW( hwndView, &gli, buf.data() );
+	if( buf[pt.x] == L'\0' )  return;   // the end of the line
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The width is %d.", Editor_IsCharHalfOrFull( hwndView, buf[pt.x] ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

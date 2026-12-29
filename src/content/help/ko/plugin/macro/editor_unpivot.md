@@ -32,6 +32,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 실패하면 반환 값은 음수 값입니다.
 
+## 예시
+
+다음 예시는 표의 열 2~4를 `Month` 열과 `Count` 열이 있는 줄로 변환합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Unpivot( hwndView, L"2-4", L"Month", L"Count", 0 );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 버전 21.4 이상에서 지원됩니다.

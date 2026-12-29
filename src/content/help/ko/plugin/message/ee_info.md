@@ -68,7 +68,7 @@ lParam = (LPARAM)lParam;
 | EI\_IS\_LARGE\_DOC | 문서가 매우 큰지 여부를 나타내는 플래그를 가져옵니다. | 사용되지 않습니다. | (BOOL)bLarge<br> 문서가 매우 크면 TRUE를 반환합니다. 그렇지 않으면 FALSE를 반환합니다. |
 | EI\_USE\_INI | 레지스트리 대신 INI 파일을 사용하는지 여부를 가져옵니다. | 사용되지 않습니다. | (BOOL)bIni<br> INI 파일을 사용하면 TRUE를, 레지스트리를 사용하면 FALSE를 반환합니다. |
 | EI\_GET\_LANGUAGE | 사용자 인터페이스에 현재 선택된 언어를 가져옵니다. | (LPWSTR)szFolder<br> 언어 폴더를 받을 버퍼를 지정합니다. 버퍼의 길이는 종료 NULL 문자를 포함하여 MAX\_PATH 문자여야 합니다. | (UINT)nLangID<br> 현재 선택된 언어 ID를 반환합니다. |
-| EI\_COMBINE\_HISTORY | 실행 취소를 위해 다음 변경을 이전 변경과 하나의 기록으로 결합할지 여부를 지정합니다. | (BOOL)bCombine<br> 결합하려면 TRUE. | 사용되지 않습니다. |
+| EI\_COMBINE\_HISTORY | FALSE를 지정할 때까지 이후의 모든 변경을 실행 취소의 한 항목으로 결합합니다. 첫 번째 변경 전에 TRUE를, 마지막 변경 후에 FALSE를 지정하십시오. | (BOOL)bCombine<br> 시작하려면 TRUE, 끝내려면 FALSE. | 사용되지 않습니다. |
 | EI\_GET\_BAR\_TEXT\_COLOR | 사용자 지정 바의 텍스트 색을 가져옵니다. | 사용되지 않습니다. | (COLORREF)clrText<br> 텍스트 색의 RGB 값을 반환합니다. |
 | EI\_GET\_BAR\_BACK\_COLOR | 사용자 지정 바의 배경색을 가져옵니다. | 사용되지 않습니다. | (COLORREF)clrBack<br> 배경색의 RGB 값을 반환합니다. |
 | EI\_GET\_RETURN\_TYPE | 지정한 줄의 줄 바꿈 유형을 가져옵니다. 지정한 줄이 문서의 마지막 줄이고 줄 바꿈이 없으면 이전 줄의 줄 바꿈 유형을 가져옵니다. | (UINT\_PTR)yLogicalLine<br> 논리 줄의 인덱스를 지정합니다. | (int)nReturnType<br> RETURN\_METHOD\_BOTH, RETURN\_METHOD\_CR\_ONLY 또는 RETURN\_METHOD\_LF\_ONLY를 반환합니다. |

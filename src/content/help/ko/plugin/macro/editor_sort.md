@@ -72,6 +72,22 @@ SORT\_COLUMNS를 지정하지 않으면 이 매개 변수에서는 SORT\_SELECTI
 
 HRESULT 값을 반환합니다. 0 또는 양수 값은 성공을, 음수 값은 실패를 의미합니다.
 
+## 예시
+
+다음 예시는 CSV 문서를 두 번째 열의 숫자가 큰 순서로 정렬합니다. 머리글은 정렬하지 않습니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	COLUMN_INFO ci = { 0 };
+	ci.iCol = 1;            // 두 번째 열
+	ci.nFlags = SORT_NUM;   // 작은 순서로 정렬하려면 SORT_ASCEND를 추가
+	Editor_Sort( hwndView, SORT_STABLE, L"", 1, &ci, NULL );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 16.4 이상에서 지원됩니다.

@@ -28,6 +28,28 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 지정한 매개 변수에 따라 다릅니다.
 
+## 예시
+
+다음 예시는 열려 있는 모든 문서의 경로를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str;
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		WCHAR szPath[MAX_PATH] = { 0 };
+		Editor_DocInfoEx( hwndView, hDoc, EI_GET_FILE_NAMEW, (LPARAM)szPath );
+		str += szPath;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 21.8 이상에서 지원됩니다.

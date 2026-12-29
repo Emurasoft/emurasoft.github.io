@@ -24,6 +24,23 @@ BOOL Editor_DocSetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 
 如果指定的配置存在并被选择，返回值是 TRUE。否则，返回值是 FALSE。
 
+## 示例
+
+下面的示例将所有打开的文档的配置更改为 Text。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = L"Text";
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		Editor_DocSetConfigW( hwndView, i, szConfig );
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 5.00 或之后的版本。

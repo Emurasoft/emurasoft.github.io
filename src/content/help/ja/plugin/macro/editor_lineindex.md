@@ -23,3 +23,22 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 シリアル位置を返します。
+
+## 例
+
+次の例では、カーソルの位置を、文書の先頭からの文字数で表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	const UINT_PTR nLineStart = Editor_LineIndex( hwndView, TRUE, pt.y );
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The line begins at %Iu, and the cursor is at %Iu.", nLineStart, nLineStart + pt.x );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

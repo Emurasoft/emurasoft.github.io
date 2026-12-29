@@ -52,6 +52,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 エラーが発生すると、負の値を返します。
 
+## 例
+
+次の例では、出現回数の多い 10 個の単語の一覧を、新しい文書に表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ExtractFrequent( hwndView, FREQ_TYPE_WORDS, 10, 0, 0, L"" );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 21.9 以上で利用できます。

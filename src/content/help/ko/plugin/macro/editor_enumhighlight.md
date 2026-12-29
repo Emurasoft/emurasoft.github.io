@@ -32,9 +32,40 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | HIGHLIGHT\_CASE | 대/소문자 구분. |
 | HIGHLIGHT\_RIGHT\_ALL | 오른쪽 전체를 강조 표시. |
 
+이 문자는 0일 수도 있으므로 빈 문자열이 항상 목록의 끝은 아닙니다. 반환된 크기까지 읽으십시오.
+
 ## 반환 값
 
 반환 값은 강조 표시할 문자열 목록을 가져오는 데 필요한 크기입니다.
+
+## 예시
+
+다음 예시는 구성에서 강조 표시하는 문자열을 출력 모음에 씁니다. 각 문자열의 첫 번째 문자에는 색과 옵션이 들어 있습니다. 이 문자는 0일 수 있으므로 루프는 빈 문자열이 아니라 버퍼의 끝에서 끝납니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const size_t cch = Editor_EnumHighlight( hwndView, NULL, 0 );
+	if( cch <= 1 )  return;   // 강조 표시할 문자열이 없음
+	std::vector<WCHAR> buf( cch );
+	Editor_EnumHighlight( hwndView, buf.data(), (UINT)cch );
+
+	std::wstring str;
+	LPCWSTR p = buf.data();
+	LPCWSTR pEnd = p + cch - 1;
+	while( p < pEnd ){
+		WCHAR szColor[20];
+		swprintf_s( szColor, L"Color %d: ", ( *p++ & HIGHLIGHT_COLOR_MASK ) + 1 );
+		str += szColor;
+		str += p;
+		str += L"\r\n";
+		p += wcslen( p ) + 1;
+	}
+	Editor_OutputString( hwndView, str.c_str(), FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
 
 ## 버전
 

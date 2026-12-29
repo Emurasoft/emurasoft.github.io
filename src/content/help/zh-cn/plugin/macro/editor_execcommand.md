@@ -20,3 +20,19 @@ BOOL Editor_ExecCommand( HWND hwnd, UINT nCmdID );
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例复制当前行，并将副本转换为大写。有关 ID，请参阅[命令 ID](../cmdid/index)。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ExecCommand( hwndView, EEID_DUPLICATE_LINE );
+	Editor_ExecCommand( hwndView, EEID_DOWN );
+	Editor_ExecCommand( hwndView, EEID_SELECT_LINE );
+	Editor_ExecCommand( hwndView, EEID_MAKE_UPPER );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

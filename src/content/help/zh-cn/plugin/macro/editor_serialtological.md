@@ -26,3 +26,20 @@ void Editor_SerialToLogical( HWND hwnd, UINT_PTR nSerial, POINT_PTR* pptLogical 
 ## 返回值
 
 返回序列位置。
+
+## 示例
+
+下面的示例选择文档中第 100 个字符之后的 10 个字符。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_SerialToLogical( hwndView, 100, &pt );
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	Editor_SerialToLogical( hwndView, 110, &pt );
+	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, TRUE );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

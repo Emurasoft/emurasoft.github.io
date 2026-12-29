@@ -20,6 +20,23 @@ Pointer to the [TIP\_INFO](../structure/tip_info) structure.
 
 The return value is not used.
 
+## Examples
+
+The following example displays a tooltip at the cursor.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	TIP_INFO ti = { 0 };
+	ti.cbSize = sizeof( ti );
+	ti.pszTip = L"This is a tooltip.";
+	ti.nFlags = SHOW_TIP_CURRENT_CARET;
+	Editor_ShowTip( hwndView, &ti );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 16.9 or later.

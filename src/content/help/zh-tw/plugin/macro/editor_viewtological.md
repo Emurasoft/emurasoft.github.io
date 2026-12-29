@@ -25,3 +25,22 @@ void Editor_ViewToLogical( HWND hwnd, const POINT_PTR* pptView, POINT_PTR* pptLo
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會顯示視窗頂端的邏輯行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR ptView, ptLogical;
+	Editor_GetScrollPos( hwndView, &ptView );
+	ptView.x = 0;
+	Editor_ViewToLogical( hwndView, &ptView, &ptLogical );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The first visible line is line %Id.", ptLogical.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

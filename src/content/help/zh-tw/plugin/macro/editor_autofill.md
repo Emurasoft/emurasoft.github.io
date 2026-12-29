@@ -26,6 +26,28 @@ HRESULT Editor_AutoFill( HWND hwnd, AUTOFILL_INFO* pInfo );
 | S\_FILL\_SERIES | 將源範圍中的值作為一數列延伸到目標範圍。 |
 | S\_FILL\_FLASH | 執行快速填入操作，即根據檢測到的模式將源範圍中的值延伸到目標範圍。該旗標僅適用於垂直方向。 |
 
+## 範例
+
+以下範例會以從第一個儲存格開始的數列，填滿 CSV 文件第 2 到 6 行的第一欄。文件必須處於儲存格選取模式。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Info( hwndView, EI_SET_CELL_MODE, TRUE );
+	AUTOFILL_INFO ai = { 0 };
+	ai.cbSize = sizeof( ai );
+	ai.ptSrcCellStart = { 0, 0 };
+	ai.ptSrcCellEnd = { 0, 0 };
+	ai.ptDestCellStart = { 0, 1 };
+	ai.ptDestCellEnd = { 0, 5 };
+	ai.dwFlags = FLAG_FILL_SERIES;
+	ai.nIncrement = 1;
+	Editor_AutoFill( hwndView, &ai );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 17.5 或之後的版本。

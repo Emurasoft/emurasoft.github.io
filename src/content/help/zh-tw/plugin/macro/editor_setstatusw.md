@@ -31,3 +31,16 @@ void Editor_SetStatusW( HWND hwnd, LPCWSTR szStatus, UINT nFlags = 0 );
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會在狀態列上顯示警告。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_SetStatusW( hwndView, L"The document has long lines.", STATUS_FLAG_WARNING );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

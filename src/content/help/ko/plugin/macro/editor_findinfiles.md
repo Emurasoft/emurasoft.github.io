@@ -22,6 +22,25 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 사용자가 중단하면 FALSE를 반환하고, 그렇지 않으면 TRUE를 반환합니다.
 
+## 예시
+
+다음 예시는 폴더의 `*.txt` 파일에서 `TODO`를 찾고 결과를 새 문서에 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GREP_INFO_EX gi = { 0 };
+	gi.cbSize = sizeof( gi );
+	gi.nCP = CODEPAGE_UTF8;
+	gi.nFlags = FLAG_FIND_CASE | FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
+	gi.pszFind = L"TODO";
+	gi.pszPath = L"C:\\Projects\\*.txt";
+	Editor_FindInFiles( hwndView, &gi );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 15.7 이상에서 지원됩니다.

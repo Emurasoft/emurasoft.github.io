@@ -115,6 +115,19 @@ BOOL Editor_Convert( HWND hwnd, UINT nFlags, LPCWSTR szChars = NULL, LPCWSTR psz
 
 如果訊息成功，返回值為非零值。如果該訊息不成功，返回值為零。
 
+## 範例
+
+以下範例會將選取的文字轉換為大寫。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Convert( hwndView, FLAG_MAKE_UPPER );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 22.1 或之後的版本。

@@ -29,6 +29,22 @@ BOOL Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE
 
 返回值是 FALSE 如果沒有變更。否則，返回值是 TRUE。非常大的文件 (EI\_IS\_LARGE\_DOC 返回 TRUE) 不會被變更。
 
+## 範例
+
+以下範例會一次設定前四行的大綱級別。第一行和第三行可以摺疊。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
+	BYTE aLevels[] = { 0, 1, 0, 1 };
+	Editor_SetOutlineArray( hwndView, 0, _countof( aLevels ), aLevels );
+	Editor_Redraw( hwndView, TRUE );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 13 或之後的版本。

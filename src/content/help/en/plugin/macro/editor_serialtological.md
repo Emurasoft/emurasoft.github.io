@@ -28,3 +28,20 @@ coordinates.
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example selects the 10 characters after the 100th character of the document.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_SerialToLogical( hwndView, 100, &pt );
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	Editor_SerialToLogical( hwndView, 110, &pt );
+	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, TRUE );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

@@ -24,6 +24,23 @@ UINT_PTR Editor_GetWord( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 
 如果 `nBufferSize` 是零，返回值是能接收文本的缓冲区的必需的大小字符数。如果 `nBufferSize` 不是零，不使用返回值。
 
+## 示例
+
+下面的示例显示光标处的单词。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetWord( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // 没有单词
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetWord( hwndView, nSize, buf.data() );
+	MessageBoxW( hwndView, buf.data(), L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 10.00 或之后的版本。

@@ -14,15 +14,15 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 `iRow`
 
-指定 CSV 文件的資料欄的索引，用於延伸到新樞紐分析表中的行。
+指定 CSV 文件的資料欄的索引，用於延伸到新樞紐分析表中的行。第一欄為 0。
 
 `iColumn`
 
-指定 CSV 文件的資料欄的索引，用於延伸到新樞紐分析表中的資料欄。
+指定 CSV 文件的資料欄的索引，用於延伸到新樞紐分析表中的資料欄。第一欄為 0。
 
 `iValue`
 
-指定 CSV 文件的資料欄的索引，用於延伸到新樞紐分析表中的值。
+指定 CSV 文件的資料欄的索引，用於延伸到新樞紐分析表中的值。第一欄為 0。
 
 `nFlags`
 
@@ -90,6 +90,20 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 ## 返回值
 
 如果失敗，則返回值為負值。
+
+## 範例
+
+以下範例會建立樞紐分析表，依第一欄 (列) 和第二欄 (欄) 的每個值顯示第三欄的總和。欄的編號從 0 開始。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nSort = SORT_ENABLED | SORT_ASCEND | SORT_TEXT;
+	Editor_PivotTable( hwndView, 0, 1, 2, PIVOT_TYPE_SUM | PIVOT_FLAG_TOTAL_ROW | PIVOT_FLAG_TOTAL_COL, nSort, nSort, L"", L"Total", L"Total", 0 );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
 
 ## 支援版本
 

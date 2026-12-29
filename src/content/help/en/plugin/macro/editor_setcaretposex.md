@@ -43,6 +43,24 @@ specified location.
 
 Returns `S_OK` if successful. Returns `E_INVALIDARG` if the specified position is invalid.
 
+## Examples
+
+The following example selects the first 3 characters of the current line.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	pt.x = 0;
+	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, FALSE );
+	pt.x = 3;
+	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, TRUE );   // TRUE extends the selection
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 4.03 or later. However, POS\_SCROLL\_DONT\_CARE, POS\_SCROLL\_CENTER, and POS\_SCROLL\_TOP flags are supported on Version 6.00 or later. POS\_SCROLL\_ALWAYS is supported on Version 7.00.4 or later.

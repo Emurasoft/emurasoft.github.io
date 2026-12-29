@@ -48,6 +48,22 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 如果插件已执行，返回值是 S\_OK。如果找不到插件，返回值是 E\_CANNOT\_FIND\_PLUGIN。如果指定了 PLUGIN\_FLAG\_USER\_MSG 而插件没有导出 PlugInProc 函数，返回值是 E\_NOTIMPL。
 
+## 示例
+
+下面的示例运行字数统计插件，如果找不到该插件，则显示消息。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const HRESULT hr = Editor_ExecPlugin( hwndView, L"WordCount.dll", PLUGIN_FLAG_EXEC_COMMAND, 0, 0, NULL );
+	if( hr == E_CANNOT_FIND_PLUGIN ){
+		MessageBoxW( hwndView, L"The plug-in is not found.", L"My Plug-in", MB_OK );
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional Version 15.5 或之后的版本。

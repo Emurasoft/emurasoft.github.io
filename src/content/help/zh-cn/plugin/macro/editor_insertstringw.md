@@ -23,3 +23,21 @@ void Editor_InsertStringW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例在所选文本的两侧加上双引号。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetSelTextW( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // 没有选择任何内容
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetSelTextW( hwndView, nSize, buf.data() );
+	const std::wstring str = std::wstring( L"\"" ) + buf.data() + L"\"";
+	Editor_InsertStringW( hwndView, str.c_str() );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

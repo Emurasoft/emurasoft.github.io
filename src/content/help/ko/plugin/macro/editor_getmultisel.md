@@ -23,3 +23,23 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 `iSel`이 -1이면 반환 값은 선택 영역의 개수입니다. 그렇지 않으면 지정한 선택 영역의 정보를 가져온 경우 TRUE입니다. 선택 영역이 다중 선택 모드가 아니거나 함수에서 오류가 발생하면 반환 값은 FALSE입니다.
+
+## 예시
+
+다음 예시는 선택 영역의 수와 첫 번째 선택 영역이 시작되는 줄을 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nCount = Editor_GetMultiSel( hwndView, (UINT_PTR)-1, NULL );
+	if( nCount == 0 )  return;   // 다중 선택이 아님
+	SEL_INFO si = { 0 };
+	si.cbSize = sizeof( si );
+	Editor_GetMultiSel( hwndView, 0, &si );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu selections. The first one begins on line %Id.", nCount, si.ptStart.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

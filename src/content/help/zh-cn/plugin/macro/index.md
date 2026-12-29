@@ -1,5 +1,7 @@
 # 内联函数
 
+这些函数在 `plugin.h` 中定义。大多数函数的页面都有示例。[查找合适的函数](../tutorial/find_function)按任务列出了这些函数。
+
 | 内联函数 | 说明 |
 | --- | --- |
 | [Editor\_ActivateTemp](editor_activatetemp) | 激活临时文本。 |

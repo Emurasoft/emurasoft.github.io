@@ -32,3 +32,20 @@ Pointer to a [POINT\_PTR structure](../structure/point_ptr) that will receive th
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example displays the position of the cursor. Positions of plug-ins begin at 0, so the example adds 1.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Line %Id, Column %Id", pt.y + 1, pt.x + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

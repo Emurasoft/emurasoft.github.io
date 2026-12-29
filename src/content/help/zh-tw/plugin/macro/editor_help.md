@@ -21,6 +21,19 @@ void Editor_Help( HWND hwnd, LPCWSTR szPageURL );
 
 不使用返回值。
 
+## 範例
+
+以下範例會以 EmEditor 開啟說明時所用的設定開啟網頁。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Help( hwndView, L"https://www.emeditor.com/" );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 7.00 或之後的版本。

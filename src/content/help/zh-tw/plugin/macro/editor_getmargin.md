@@ -16,3 +16,18 @@ UINT_PTR Editor_GetMargin( HWND hwnd );
 ## 返回值
 
 返回目前的被選取的邊距大小。如果標準行邊距大小以及引用行邊距大小不同，更大的邊距值會被返回。如果換行方式是按視窗大小換行，返回值取決於目前的視窗大小。
+
+## 範例
+
+以下範例會顯示行在多少個字元之後換行顯示。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"The margin is %Iu characters.", Editor_GetMargin( hwndView ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

@@ -23,3 +23,20 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 반환 값은 사용되지 않습니다.
+
+## 예시
+
+다음 예시는 문서의 100번째 문자 다음의 10글자를 선택합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_SerialToLogical( hwndView, 100, &pt );
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	Editor_SerialToLogical( hwndView, 110, &pt );
+	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, TRUE );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

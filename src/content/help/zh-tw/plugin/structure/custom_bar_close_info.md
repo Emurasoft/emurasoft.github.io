@@ -14,11 +14,11 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 `nID`
 
-\[in\] 自訂顯示條 ID。
+\[in\] 自訂列 ID。
 
 `iPos`
 
-\[in\] 在關閉自訂顯示條之前的位置。
+\[in\] 在關閉自訂列之前的位置。
 
 | 值 | 含義 |
 | --- | --- |
@@ -29,13 +29,13 @@ typedef struct _CUSTOM_BAR_CLOSE_INFO {
 
 `dwFlags`
 
-\[out\] 自訂顯示條被關閉的原因。
+\[out\] 自訂列被關閉的原因。
 
 | 值 | 含義 |
 | --- | --- |
-| 0 | 自訂顯示條被使用者關閉。 |
+| 0 | 自訂列被使用者關閉。 |
 | CLOSED\_FRAME\_WINDOW | 框架視窗被關閉。 |
-| CLOSED\_ANOTHER\_CUSTOM\_BAR | 自訂顯示條被關閉因為另一個自訂顯示條被開啟。 |
+| CLOSED\_ANOTHER\_CUSTOM\_BAR | 自訂列被關閉因為另一個自訂列被開啟。 |
 
 ## 支援版本
 

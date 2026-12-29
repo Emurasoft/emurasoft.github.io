@@ -39,6 +39,19 @@ Specifies the array of integers representing the widths between separators if th
 
 The return value is an HRESULT: S\_OK (0) if the message succeeds, or an error value if it fails.
 
+## Examples
+
+The following example converts a CSV document to tab-separated values (TSV). The first format is comma separated and the second is tab separated in the default settings.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ConvertCsv( hwndView, 2 );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 19.8 or later.

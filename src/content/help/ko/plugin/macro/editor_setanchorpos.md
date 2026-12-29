@@ -32,6 +32,20 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 성공하면 `S_OK`를 반환합니다. `pptPos`가 NULL이거나 지정한 셀 위치가 올바르지 않으면 `E_INVALIDARG`를 반환합니다.
 
+## 예시
+
+다음 예시는 선택 영역을 문서의 시작 부분까지 확장합니다. 커서는 이동하지 않습니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt = { 0, 0 };
+	Editor_SetAnchorPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 4.03 이상에서 지원됩니다.

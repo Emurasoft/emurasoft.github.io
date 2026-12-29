@@ -25,6 +25,27 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は利用されません。
 
+## 例
+
+次の例では、開いているすべての文書の構成を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str;
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		WCHAR szConfig[MAX_CONFIG_NAME] = { 0 };
+		Editor_DocGetConfigW( hwndView, i, szConfig );
+		str += szConfig;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 5.00 以上で利用できます。

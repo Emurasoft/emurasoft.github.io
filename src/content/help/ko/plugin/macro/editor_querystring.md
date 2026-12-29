@@ -40,6 +40,22 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 명령 ID가 유효하면 반환 값은 0이 아닌 값입니다. 그렇지 않으면 반환 값은 0입니다.
 
+## 예시
+
+다음 예시는 마지막으로 연 파일을 표시합니다. `EEID_FILE_MRU_FILE1`은 최근 문서 목록의 첫 번째 명령입니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH] = { 0 };
+	if( Editor_QueryString( hwndView, EEID_FILE_MRU_FILE1, szPath ) && szPath[0] ){
+		MessageBoxW( hwndView, szPath, L"My Plug-in", MB_OK );
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

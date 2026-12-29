@@ -41,3 +41,18 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 검색한 문자열을 찾으면 1을, 찾지 못하면 0을 반환합니다. 단, FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL 또는 FLAG\_FIND\_EXTRACT 플래그를 지정하면 반환 값은 문서에서 일치하는 문자열의 개수입니다. 그러나 커서 위치에서 지정한 방향으로 검색한 문자열을 찾지 못하면, 문서의 나머지 부분에서 일치하는 문자열이 발견되더라도 반환 값은 0입니다.
+
+## 예시
+
+다음 예시는 다음 `TODO`를 선택하고, 마지막 항목 다음에는 처음부터 다시 시작합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( !Editor_FindW( hwndView, FLAG_FIND_NEXT | FLAG_FIND_CASE | FLAG_FIND_AROUND | FLAG_FIND_NO_PROMPT, L"TODO" ) ){
+		Editor_SetStatusW( hwndView, L"No TODO was found." );
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

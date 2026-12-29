@@ -48,6 +48,22 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 플러그 인이 실행되면 반환 값은 S\_OK입니다. 플러그 인을 찾을 수 없으면 반환 값은 E\_CANNOT\_FIND\_PLUGIN입니다. PLUGIN\_FLAG\_USER\_MSG를 지정했는데 플러그 인이 PlugInProc 함수를 내보내지 않으면 반환 값은 E\_NOTIMPL입니다.
 
+## 예시
+
+다음 예시는 단어 개수 플러그 인을 실행하고, 플러그 인을 찾을 수 없으면 메시지를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const HRESULT hr = Editor_ExecPlugin( hwndView, L"WordCount.dll", PLUGIN_FLAG_EXEC_COMMAND, 0, 0, NULL );
+	if( hr == E_CANNOT_FIND_PLUGIN ){
+		MessageBoxW( hwndView, L"The plug-in is not found.", L"My Plug-in", MB_OK );
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 15.5 이상에서 지원됩니다.

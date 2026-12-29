@@ -28,11 +28,11 @@ Specifies temporary text on memory that you want to open as a new document.
 
 `pszTitle`
 
-Specifies the title of the new document.
+Specifies the title of the new document. NULL is not allowed.
 
 `pszIconPath`
 
-Specifies the path and file name of the icon to use for the new document.
+Specifies the path and file name of the icon to use for the new document. If there is no icon, specify an empty string (`L""`). NULL is not allowed.
 
 `pszConfig`
 

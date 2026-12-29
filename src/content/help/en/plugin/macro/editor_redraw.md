@@ -23,3 +23,22 @@ redrawn after a change.
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example inserts 1,000 lines. The window is not redrawn until all lines are inserted, so this is faster.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Redraw( hwndView, FALSE );
+	for( int i = 1; i <= 1000; i++ ){
+		WCHAR sz[40];
+		swprintf_s( sz, L"Line %d\r\n", i );
+		Editor_InsertW( hwndView, sz );
+	}
+	Editor_Redraw( hwndView, TRUE );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

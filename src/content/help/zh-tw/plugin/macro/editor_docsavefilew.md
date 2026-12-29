@@ -29,6 +29,26 @@ BOOL Editor_DocSaveFileW( HWND hwnd, int iDoc, BOOL bReplace, LPWSTR szFileName 
 
 如果訊息成功，返回值不是零。如果訊息不成功，返回值是零。
 
+## 範例
+
+以下範例會將所有開啟的文件的複本以 `copy1.txt`、`copy2.txt` 等名稱儲存到 `Temp` 資料夾。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		WCHAR szPath[MAX_PATH], szName[40];
+		GetTempPathW( _countof( szPath ), szPath );
+		swprintf_s( szName, L"copy%d.txt", i + 1 );
+		wcscat_s( szPath, szName );
+		Editor_DocSaveFileW( hwndView, i, FALSE, szPath );
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 5.00 或之後的版本。

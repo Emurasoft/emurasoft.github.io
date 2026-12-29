@@ -24,6 +24,20 @@ HRESULT Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const int* pi
 
 返回值是 HRESULT。如果訊息成功，則返回值為 S\_OK (零)。如果訊息失敗，則返回值為錯誤值。在快速檢視中，除非已啟用編輯，否則返回值為 E\_NOTIMPL。
 
+## 範例
+
+以下範例會依序保留 CSV 文件的第三欄、第一欄和第二欄。欄的編號從 0 開始。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int aColumns[] = { 2, 0, 1 };
+	Editor_RearrangeColumns( hwndView, _countof( aColumns ), aColumns );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional v22.1 或之後的版本。

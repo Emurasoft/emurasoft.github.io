@@ -21,3 +21,19 @@ void Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會將文件向下捲動 10 行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetScrollPos( hwndView, &pt );
+	pt.y += 10;
+	Editor_SetScrollPos( hwndView, &pt );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

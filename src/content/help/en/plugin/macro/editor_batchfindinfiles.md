@@ -30,6 +30,32 @@ Specifies a pointer to the [BATCH\_GREP\_INFO structure](../structure/batch_grep
 
 Returns FALSE if the user aborts, or TRUE if not.
 
+## Examples
+
+The following example searches the `*.txt` files of a folder for two strings at once.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR aFind[] = { L"TODO", L"FIXME" };
+	FIND_REPLACE_INFO aInfo[_countof( aFind )] = { 0 };
+	for( int i = 0; i < _countof( aFind ); i++ ){
+		aInfo[i].cbSize = sizeof( FIND_REPLACE_INFO );
+		aInfo[i].nFlags = FLAG_FIND_CASE;
+		aInfo[i].pszFind = aFind[i];
+	}
+	BATCH_GREP_INFO bgi = { 0 };
+	bgi.cbSize = sizeof( bgi );
+	bgi.nBatchCount = _countof( aInfo );
+	bgi.nBatchFlags = FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
+	bgi.pszPath = L"C:\\Projects\\*.txt";
+	bgi.nCP = CODEPAGE_UTF8;
+	Editor_BatchFindInFiles( hwndView, aInfo, &bgi );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 20.0 or later.

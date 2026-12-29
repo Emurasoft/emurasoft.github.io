@@ -19,3 +19,18 @@ void Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例显示文档的配置名称。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = { 0 };
+	Editor_GetConfigW( hwndView, szConfig );
+	MessageBoxW( hwndView, szConfig, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

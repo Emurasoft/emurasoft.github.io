@@ -28,6 +28,27 @@ Specifies the handle to the target document. If NULL is specified, the currently
 If the text is modified, the return value is TRUE. If the text is not
 modified, the return value is FALSE.
 
+## Examples
+
+The following example displays the number of modified documents.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int nModified = 0;
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		if( Editor_DocGetModified( hwndView, hDoc ) )  nModified++;
+	}
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d of %d documents are modified.", nModified, nDocs );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

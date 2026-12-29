@@ -21,6 +21,34 @@ int Editor_MatchRegex( HWND hwnd, MATCH_REGEX_INFO* pMatchRegexInfo );
 
 如果一个字符串与指定的正则表达式相匹配，返回值是 TRUE。如果一个字符串与指定的正则表达式不匹配，返回值是 FALSE。如果正则表达式有语法错误或存在另一个严重错误，返回值是 -1。
 
+## 示例
+
+下面的示例检查当前行是否为日期，例如 `2026-12-28`。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	GET_LINE_INFO gli = { 0 };
+	gli.flags = FLAG_LOGICAL;
+	gli.yLine = pt.y;
+	gli.cch = Editor_GetLineW( hwndView, &gli, NULL );
+	std::vector<WCHAR> buf( gli.cch + 1 );
+	Editor_GetLineW( hwndView, &gli, buf.data() );
+
+	MATCH_REGEX_INFO_EX mri = { 0 };
+	mri.cbSize = sizeof( mri );
+	mri.nFlags = FLAG_FIND_CASE;
+	mri.pszRegex = L"^\\d{4}-\\d{2}-\\d{2}$";
+	mri.pszText = buf.data();
+	const int nResult = Editor_MatchRegex( hwndView, &mri );
+	MessageBoxW( hwndView, nResult > 0 ? L"This is a date." : L"This is not a date.", L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 6.00 或之后的版本。

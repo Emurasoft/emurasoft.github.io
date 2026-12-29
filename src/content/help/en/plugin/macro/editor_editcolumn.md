@@ -83,6 +83,19 @@ Specifies the locale used to sort. If this is empty or omitted, the locale speci
 
 The return value is an HRESULT: S\_OK (0) if the message succeeds, or an error value if it fails.
 
+## Examples
+
+The following example moves the third column of a CSV document before the first column. Unlike most other functions, column numbers begin at 1.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_EditColumn( hwndView, COLUMN_MOVE, 3, 3, 1, NULL );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 19.7 or later.

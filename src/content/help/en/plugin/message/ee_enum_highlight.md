@@ -32,6 +32,8 @@ The first character of each string represents the color and a combination of the
 | HIGHLIGHT\_CASE | match case. |
 | HIGHLIGHT\_RIGHT\_ALL | highlight right all. |
 
+This character can be 0, so an empty string is not always the end of the list. Read up to the returned size.
+
 ## Return Values
 
 The return value is the size necessary to retrieve the list of highlighted strings.

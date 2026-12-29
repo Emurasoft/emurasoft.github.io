@@ -20,6 +20,20 @@ void Editor_SetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 
 不使用返回值。
 
+## 範例
+
+以下範例會捲動到文件的開頭。游標不一定要留在視窗內。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt = { 0, 0 };
+	Editor_SetScrollPos( hwndView, &pt );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 3.00 或之後的版本。

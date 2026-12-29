@@ -35,6 +35,23 @@ combined with each other. Each of them can be combined with either SEL\_TYPE\_KE
 
 Not used.
 
+## Examples
+
+The following example selects the current line as a line selection.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_VIEW, &pt );
+	Editor_SetSelTypeEx( hwndView, TRUE, SEL_TYPE_LINE | SEL_TYPE_KEYBOARD );
+	pt.y++;
+	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

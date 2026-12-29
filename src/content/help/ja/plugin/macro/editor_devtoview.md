@@ -24,3 +24,25 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 ## 戻り値
 
 戻り値は利用されません。
+
+## 例
+
+次の例では、マウス ポインターの位置にある行を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT pt;
+	GetCursorPos( &pt );
+	ScreenToClient( hwndView, &pt );
+	POINT_PTR ptDev = { pt.x, pt.y };
+	POINT_PTR ptView, ptLogical;
+	Editor_DevToView( hwndView, &ptDev, &ptView );
+	Editor_ViewToLogical( hwndView, &ptView, &ptLogical );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The mouse pointer is on line %Id.", ptLogical.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

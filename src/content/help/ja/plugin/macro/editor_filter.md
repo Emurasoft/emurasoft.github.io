@@ -73,6 +73,27 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は、指定する文字列に一致する行数になります。指定文字列が空で、かつ FLAG\_FIND\_BOOKMARKED\_ONLY、FLAG\_FIND\_UNBOOKMARKED\_ONLY、FLAG\_FIND\_MATCH\_NL、FLAG\_FIND\_WHOLE\_STRING のいずれも指定されていない場合、戻り値は -1 になります。FLAG\_FIND\_CONTINUE が指定されている場合、戻り値は 0 になります。
 
+## 例
+
+次の例では、`error` を含む行だけを表示し、プラグインをもう一度実行するとすべての行を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nFilters = Editor_GetFilter( hwndView, -1, NULL, 0, NULL, NULL, NULL, NULL );
+	if( nFilters > 0 ){
+		Editor_Filter( hwndView, L"", -1, 0, 0, 0 );   // フィルターを解除する
+		return;
+	}
+	const int nLines = Editor_Filter( hwndView, L"error", -1, 0, 0, 0 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d lines", nLines );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 14.7 以上で利用できます。

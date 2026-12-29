@@ -23,3 +23,20 @@ void Editor_SetSelView( HWND hwnd, POINT_PTR* pptSelStart, POINT_PTR* pptSelEnd 
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會選取文件的第一行，但不包含換行字元。位置使用顯示坐標。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GET_LINE_INFO gli = { 0 };   // 第一行 (0)，使用顯示坐標
+	const UINT_PTR nLen = Editor_GetLineW( hwndView, &gli, NULL ) - 1;
+	POINT_PTR ptStart = { 0, 0 };
+	POINT_PTR ptEnd = { (LONG_PTR)nLen, 0 };
+	Editor_SetSelView( hwndView, &ptStart, &ptEnd );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

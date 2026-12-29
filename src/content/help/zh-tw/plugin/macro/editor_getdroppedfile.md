@@ -25,6 +25,27 @@ UINT Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
 
 返回值為非零值如果拖放檔案存在在指定的索引中。如果在 nIndex 中指定 -1，返回值是拖放檔案的總數。
 
+## 範例
+
+以下範例會插入拖放到視窗中的檔案的路徑，而不是開啟這些檔案。
+
+```cpp
+void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
+{
+	if( nEvent & EVENT_DROPPED ){
+		const UINT nCount = Editor_GetDroppedFile( hwndView, -1, NULL );
+		for( UINT i = 0; i < nCount; i++ ){
+			WCHAR szPath[MAX_PATH] = { 0 };
+			Editor_GetDroppedFile( hwndView, i, szPath );
+			Editor_InsertW( hwndView, szPath );
+			Editor_InsertW( hwndView, L"\r\n" );
+		}
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 8.00 或之後的版本。

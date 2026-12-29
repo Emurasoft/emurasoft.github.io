@@ -62,6 +62,27 @@ lpData 매개 변수가 가리키는 정보의 크기(바이트 단위)입니다
 
 함수가 실패하면 반환 값은 Winerror.h에 정의된 0이 아닌 오류 코드입니다.
 
+## 예시
+
+다음 예시는 EmEditor의 설정에 문자열을 저장합니다. 프레임워크 함수 `GetModuleFile()`은 플러그 인의 이름을 반환하며, 이 이름으로 다른 플러그 인의 설정과 구분됩니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPlugin[MAX_PATH];
+	if( !GetModuleFile( szPlugin ) )  return;
+	LPCWSTR pszValue = L"Hello";
+	Editor_RegSetValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Greeting", REG_SZ, (const BYTE*)pszValue, (DWORD)( wcslen( pszValue ) + 1 ) * sizeof( WCHAR ), 0 );
+
+	WCHAR sz[80] = { 0 };
+	DWORD cb = sizeof( sz );
+	Editor_RegQueryValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Greeting", REG_SZ, (BYTE*)sz, &cb, 0 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor 버전 7.00 이상에서 지원됩니다.

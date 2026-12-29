@@ -32,6 +32,22 @@ TRUE の場合は、選択されていなくても、選択状態の種類を返
 | SEL\_TYPE\_MULTI | 複数選択が利用可能です |
 | SEL\_TYPE\_SELECTED | 選択されています (bNeedAlways = TRUE の場合) |
 
+## 例
+
+次の例では、選択の種類と、キーボードによる選択かどうか、複数選択かどうかを表示します。TRUE を指定すると、何も選択されていない場合でも種類を取得します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nType = Editor_GetSelTypeEx( hwndView, TRUE );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Type: %d, with the keyboard: %s, multiple: %s", nType & SEL_TYPE_MASK, ( nType & SEL_TYPE_KEYBOARD ) ? L"Yes" : L"No", ( nType & SEL_TYPE_MULTI ) ? L"Yes" : L"No" );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 3.00 以上で利用できます。ただし、bNeedAlways は、Version 5.00 以上で利用できます。Version 5.00 未満では、bNeedAlways は常に FALSE を指定することになります。

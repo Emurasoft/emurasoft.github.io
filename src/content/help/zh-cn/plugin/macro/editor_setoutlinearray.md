@@ -29,6 +29,22 @@ BOOL Editor_SetOutlineArray( HWND hwnd, INT_PTR nStartLine, INT_PTR nCount, BYTE
 
 返回值是 FALSE 如果没有变更。否则，返回值是 TRUE。非常大的文档（EI\_IS\_LARGE\_DOC 返回 TRUE）不会被更改。
 
+## 示例
+
+下面的示例一次设置前四行的大纲级别。第一行和第三行可以折叠。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
+	BYTE aLevels[] = { 0, 1, 0, 1 };
+	Editor_SetOutlineArray( hwndView, 0, _countof( aLevels ), aLevels );
+	Editor_Redraw( hwndView, TRUE );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 13 或之后的版本。

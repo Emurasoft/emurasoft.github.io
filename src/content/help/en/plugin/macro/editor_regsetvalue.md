@@ -62,6 +62,27 @@ If the function succeeds, the return value is ERROR\_SUCCESS.
 
 If the function fails, the return value is a nonzero error code defined in Winerror.h.
 
+## Examples
+
+The following example saves a string in the settings of EmEditor. The framework function `GetModuleFile()` returns the name of the plug-in, which separates its settings from the settings of other plug-ins.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPlugin[MAX_PATH];
+	if( !GetModuleFile( szPlugin ) )  return;
+	LPCWSTR pszValue = L"Hello";
+	Editor_RegSetValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Greeting", REG_SZ, (const BYTE*)pszValue, (DWORD)( wcslen( pszValue ) + 1 ) * sizeof( WCHAR ), 0 );
+
+	WCHAR sz[80] = { 0 };
+	DWORD cb = sizeof( sz );
+	Editor_RegQueryValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Greeting", REG_SZ, (BYTE*)sz, &cb, 0 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Version 7.00 or later.

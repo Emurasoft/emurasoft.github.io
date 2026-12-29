@@ -32,3 +32,21 @@ position of the selection.
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example displays the first and the last line of the selection.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR ptStart, ptEnd;
+	Editor_GetSelStart( hwndView, POS_LOGICAL_W, &ptStart );
+	Editor_GetSelEnd( hwndView, POS_LOGICAL_W, &ptEnd );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The selection is from line %Id to line %Id.", ptStart.y + 1, ptEnd.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

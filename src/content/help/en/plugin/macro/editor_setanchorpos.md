@@ -33,6 +33,20 @@ selection.
 
 Returns `S_OK` if successful. Returns `E_INVALIDARG` if `pptPos` is NULL or the specified cell position is invalid.
 
+## Examples
+
+The following example extends the selection to the beginning of the document. The cursor does not move.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt = { 0, 0 };
+	Editor_SetAnchorPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 4.03 or later.

@@ -18,11 +18,47 @@ int Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );
 
 `nLevel`
 
-指定一個大綱級別。
+指定一個大綱級別。第一個級別為 0。若要顯示級別，請使用 [`Editor_ShowOutline`](editor_showoutline) 顯示大綱導引。
 
 ## 返回值
 
 返回值是舊的指定邏輯行的大綱級別。如果發生錯誤，返回值是 -1。如果文件非常大 (EI\_IS\_LARGE\_DOC 返回 TRUE)，也會發生錯誤。
+
+## 範例
+
+以下範例會建立文字的大綱：`# ` 是章節的開頭，`## ` 是小節的開頭。如果下一行的級別較高，該行就可以摺疊。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
+
+	int nLevel = 0;   // 最後一個標題下方文字的級別
+	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
+	for( UINT_PTR y = 0; y < nLines; y++ ){
+		WCHAR sz[8] = { 0 };
+		GET_LINE_INFO gli = { 0 };
+		gli.flags = FLAG_LOGICAL;
+		gli.yLine = y;
+		gli.cch = _countof( sz );   // 只需要行的開頭
+		Editor_GetLineW( hwndView, &gli, sz );
+		if( wcsncmp( sz, L"# ", 2 ) == 0 ){
+			Editor_SetOutlineLevel( hwndView, y, 0 );
+			nLevel = 1;
+		}
+		else if( wcsncmp( sz, L"## ", 3 ) == 0 ){
+			Editor_SetOutlineLevel( hwndView, y, 1 );
+			nLevel = 2;
+		}
+		else {
+			Editor_SetOutlineLevel( hwndView, y, nLevel );
+		}
+	}
+	Editor_Redraw( hwndView, TRUE );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
 
 ## 支援版本
 

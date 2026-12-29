@@ -24,3 +24,22 @@ HRESULT Editor_SetCell( HWND hwnd, GET_CELL_INFO* pCellInfo, LPCWSTR szString );
 ## 返回值
 
 如果成功，返回值为零或正数值，如果失败，返回负数值。
+
+## 示例
+
+下面的示例将当前日期写入第二行的第一个单元格。如有必要，EmEditor 会添加引号。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szDate[80];
+	GetDateFormatEx( LOCALE_NAME_USER_DEFAULT, 0, NULL, L"yyyy-MM-dd", szDate, _countof( szDate ), NULL );
+	GET_CELL_INFO gci = { 0 };
+	gci.flags = CELL_AUTO_QUOTE;
+	gci.yLine = 1;
+	gci.iColumn = 0;
+	Editor_SetCell( hwndView, &gci, szDate );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

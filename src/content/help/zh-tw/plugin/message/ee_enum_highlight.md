@@ -30,6 +30,8 @@ lParam = (LPARAM) (LPWSTR) pBuf;
 | HIGHLIGHT\_CASE | 符合大小寫。 |
 | HIGHLIGHT\_RIGHT\_ALL | 醒目提示單字與其右側區域。 |
 
+此字元可能為 0，因此空字串不一定是清單的結尾。請讀取到傳回的大小為止。
+
 ## 返回值
 
 返回值是檢索醒目提示字串清單的必需大小。

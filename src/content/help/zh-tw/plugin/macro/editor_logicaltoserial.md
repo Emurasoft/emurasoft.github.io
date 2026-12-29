@@ -22,3 +22,20 @@ UINT_PTR Editor_LogicalToSerial( HWND hwnd, POINT_PTR* pptLogical );
 ## 返回值
 
 返回序列位置。
+
+## 範例
+
+以下範例會以從文件開頭算起的字元數顯示游標的位置。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu characters are before the cursor.", Editor_LogicalToSerial( hwndView, &pt ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

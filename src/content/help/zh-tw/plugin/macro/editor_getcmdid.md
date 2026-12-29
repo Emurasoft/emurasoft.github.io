@@ -20,3 +20,19 @@ UINT Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
 ## 返回值
 
 返回命令 ID 來執行該外掛程式。
+
+## 範例
+
+以下範例會顯示外掛程式在 **外掛程式** 功能表中的位置。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nID = Editor_GetCmdID( hwndView, EEGetInstanceHandle() );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The command ID is %u. This is plug-in %u.", nID, nID - EEID_PLUG_IN1 + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

@@ -14,15 +14,15 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 
 `iRow`
 
-指定 CSV 文档的列的索引，用于扩展到新数据透视表中的行。
+指定 CSV 文档的列的索引，用于扩展到新数据透视表中的行。第一列为 0。
 
 `iColumn`
 
-指定 CSV 文档的列的索引，用于扩展到新数据透视表中的列。
+指定 CSV 文档的列的索引，用于扩展到新数据透视表中的列。第一列为 0。
 
 `iValue`
 
-指定 CSV 文档的列的索引，用于扩展到新数据透视表中的值。
+指定 CSV 文档的列的索引，用于扩展到新数据透视表中的值。第一列为 0。
 
 `nFlags`
 
@@ -90,6 +90,20 @@ HRESULT Editor_PivotTable( HWND hwnd, int iRow, int iColumn, int iValue, UINT nF
 ## 返回值
 
 如果失败，则返回值为负值。
+
+## 示例
+
+下面的示例创建一个数据透视表，按第一列（行）和第二列（列）的每个值计算第三列的总和。列号从 0 开始。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nSort = SORT_ENABLED | SORT_ASCEND | SORT_TEXT;
+	Editor_PivotTable( hwndView, 0, 1, 2, PIVOT_TYPE_SUM | PIVOT_FLAG_TOTAL_ROW | PIVOT_FLAG_TOTAL_COL, nSort, nSort, L"", L"Total", L"Total", 0 );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
 
 ## 支持版本
 

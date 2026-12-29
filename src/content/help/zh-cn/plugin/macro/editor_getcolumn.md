@@ -19,3 +19,28 @@ HRESULT Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 ## 返回值
 
 返回值是缓冲区的大小，包括如果成功检索文本所需的终止 NULL 的字符数，或者如果失败的负值。返回值可以大于检索文本的确切大小。
+
+## 示例
+
+下面的示例显示 CSV 文档中第一列的单元格。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	COLUMN_STRUCT cs = { 0 };
+	cs.cbSize = sizeof( cs );
+	cs.iColumn = 0;   // 第一列
+	cs.pszDelimiter = L"\n";
+	cs.flags = CELL_INCLUDE_NONE | USE_HGLOBAL;
+	if( FAILED( Editor_GetColumn( hwndView, &cs ) ) || cs.hGlobalData == NULL )  return;
+
+	LPCWSTR pszText = (LPCWSTR)GlobalLock( cs.hGlobalData );
+	if( pszText != NULL ){
+		MessageBoxW( hwndView, pszText, L"My Plug-in", MB_OK );
+		GlobalUnlock( cs.hGlobalData );
+	}
+	GlobalFree( cs.hGlobalData );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

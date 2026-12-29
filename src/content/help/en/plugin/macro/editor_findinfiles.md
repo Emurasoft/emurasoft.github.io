@@ -26,6 +26,25 @@ Specifies a pointer to the [GREP\_INFO\_EX Structure](../structure/grep_info_ex)
 
 Returns FALSE if the user aborts, or TRUE if not.
 
+## Examples
+
+The following example searches the `*.txt` files of a folder for `TODO`, and displays the result in a new document.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GREP_INFO_EX gi = { 0 };
+	gi.cbSize = sizeof( gi );
+	gi.nCP = CODEPAGE_UTF8;
+	gi.nFlags = FLAG_FIND_CASE | FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
+	gi.pszFind = L"TODO";
+	gi.pszPath = L"C:\\Projects\\*.txt";
+	Editor_FindInFiles( hwndView, &gi );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 15.7 or later.

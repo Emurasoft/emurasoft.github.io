@@ -58,6 +58,36 @@ HRESULT Editor_BatchFindReplace( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, UINT
 
 如果找到搜索字符串，返回 S\_OK。如果找不到则返回 S\_FALSE。如果发生错误，返回值是负数。如果一个用户取消搜索，负数值包含 E\_ABORT，如果发生严重错误，返回 E\_FAIL。如果结构的 `cbSize` 成员无效，或者指定了批量替换而没有指定 FLAG\_REPLACE\_ALL，也会返回 E\_FAIL。如果指定的标志不能一起使用，则返回 E\_INVALIDARG。
 
+## 示例
+
+下面的示例一次替换三个单词。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR aPairs[][2] = {
+		{ L"colour", L"color" },
+		{ L"centre", L"center" },
+		{ L"grey", L"gray" },
+	};
+	FIND_REPLACE_INFO aInfo[_countof( aPairs )] = { 0 };
+	for( int i = 0; i < _countof( aPairs ); i++ ){
+		aInfo[i].cbSize = sizeof( FIND_REPLACE_INFO );
+		aInfo[i].nFlags = FLAG_FIND_CASE | FLAG_FIND_ONLY_WORD;
+		aInfo[i].pszFind = aPairs[i][0];
+		aInfo[i].pszReplace = aPairs[i][1];
+	}
+	UINT64 nCount = 0;
+	Editor_BatchFindReplace( hwndView, aInfo, _countof( aInfo ), FLAG_REPLACE_ALL | FLAG_FIND_NO_PROMPT, &nCount );
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%llu words were replaced.", nCount );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 指定 Version 19.9 或之后的版本。

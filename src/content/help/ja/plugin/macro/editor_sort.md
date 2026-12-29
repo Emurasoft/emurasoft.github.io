@@ -72,6 +72,22 @@ SORT\_COLUMNS が指定されていない場合、このパラメーターから
 
 戻り値は HRESULT 値になります。0 以上の整数は成功を意味し、0 未満の整数は失敗を意味します。
 
+## 例
+
+次の例では、CSV 文書を、2 列目の数値の大きい順に並べ替えます。見出しの行は並べ替えません。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	COLUMN_INFO ci = { 0 };
+	ci.iCol = 1;            // 2 番目の列
+	ci.nFlags = SORT_NUM;   // 小さい順に並べ替えるには SORT_ASCEND を追加する
+	Editor_Sort( hwndView, SORT_STABLE, L"", 1, &ci, NULL );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 16.4 以上で利用できます。

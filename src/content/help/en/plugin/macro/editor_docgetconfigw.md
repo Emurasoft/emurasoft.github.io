@@ -25,6 +25,27 @@ size must be at least MAX\_CONFIG\_NAME in words.
 
 The return value is not used.
 
+## Examples
+
+The following example displays the configurations of all open documents.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str;
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		WCHAR szConfig[MAX_CONFIG_NAME] = { 0 };
+		Editor_DocGetConfigW( hwndView, i, szConfig );
+		str += szConfig;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

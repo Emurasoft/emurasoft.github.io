@@ -25,6 +25,28 @@ Specifies the pointer to the buffer that receives the array of the ACCEL structu
 
 The return value is the size of the buffer, in ACCEL, that is needed to  receive the shortcut key arrays.
 
+## Examples
+
+The following example displays the number of shortcut keys of the configuration that use the CTRL key.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nSize = Editor_GetAccelArray( hwndView, NULL, 0 );
+	std::vector<ACCEL> aAccel( nSize );
+	Editor_GetAccelArray( hwndView, aAccel.data(), nSize );
+	int nCount = 0;
+	for( const ACCEL& accel : aAccel ){
+		if( accel.fVirt & FCONTROL )  nCount++;
+	}
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d shortcut keys use the CTRL key.", nCount );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Version 7.00 or later.

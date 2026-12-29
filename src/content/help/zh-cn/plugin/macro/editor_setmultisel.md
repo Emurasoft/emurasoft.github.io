@@ -24,3 +24,25 @@ UINT_PTR Editor_SetMultiSel( HWND hwnd, UINT_PTR iSel, const SEL_INFO* pSelInfo 
 ## 返回值
 
 如果设置了指定的选取内容信息，则为 TRUE。如果选取内容不是多选模式或函数中发生错误，则返回值为 FALSE。
+
+## 示例
+
+下面的示例将多个选区中的每个选区缩短一个字符。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nCount = Editor_GetMultiSel( hwndView, (UINT_PTR)-1, NULL );
+	for( UINT_PTR i = 0; i < nCount; i++ ){
+		SEL_INFO si = { 0 };
+		si.cbSize = sizeof( si );
+		if( Editor_GetMultiSel( hwndView, i, &si ) && si.ptEnd.x > si.ptStart.x ){
+			si.ptEnd.x--;
+			si.ptCaret = si.ptEnd;
+			Editor_SetMultiSel( hwndView, i, &si );
+		}
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

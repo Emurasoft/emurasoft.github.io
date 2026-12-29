@@ -18,11 +18,11 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `pszTitle`
 
-새 문서의 제목을 지정합니다.
+새 문서의 제목을 지정합니다. NULL은 지정할 수 없습니다.
 
 `pszIconPath`
 
-새 문서에 사용할 아이콘의 경로와 파일 이름을 지정합니다.
+새 문서에 사용할 아이콘의 경로와 파일 이름을 지정합니다. 아이콘이 없으면 빈 문자열(`L""`)을 지정하십시오. NULL은 지정할 수 없습니다.
 
 `pszConfig`
 
@@ -48,6 +48,35 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 반환 값은 새 문서의 ID입니다.
+
+## 예시
+
+다음 예시는 플러그 인의 텍스트를 새 탭에서 엽니다. 사용자가 문서를 저장하면 EmEditor는 파일을 쓰지 않고 `EVENT_TEMP_SAVING`으로 텍스트를 플러그 인에 보냅니다.
+
+```cpp
+static UINT s_nTempID = 0;
+static std::wstring s_strNote = L"Type a note here, and save it.";
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	// 문서가 아직 열려 있으면 표시합니다.
+	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
+	s_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+}
+
+void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
+{
+	if( nEvent & EVENT_TEMP_SAVING ){
+		TEMP_INFO* pInfo = (TEMP_INFO*)lParam;
+		if( pInfo->nID == s_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
+			s_strNote = pInfo->pszTempText;
+			Editor_SetStatusW( hwndView, L"The note was saved." );
+		}
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
 
 ## 버전
 

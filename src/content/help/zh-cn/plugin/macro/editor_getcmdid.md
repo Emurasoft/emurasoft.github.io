@@ -20,3 +20,19 @@ UINT Editor_GetCmdID( HWND hwnd, HINSTANCE hInstance );
 ## 返回值
 
 返回命令 ID 来运行该插件。
+
+## 示例
+
+下面的示例显示该插件在 **插件** 菜单上的位置。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nID = Editor_GetCmdID( hwndView, EEGetInstanceHandle() );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The command ID is %u. This is plug-in %u.", nID, nID - EEID_PLUG_IN1 + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

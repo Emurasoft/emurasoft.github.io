@@ -69,6 +69,23 @@ HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR psz
 | S\_EDIT\_TEMP | 存在一个宏错误，但无法打开源代码来编辑因为源代码不是一个文本文件。调用方应当用被按照 pptErrorPos 参数提供的信息设置的光标位置来打开源文件。 |
 | E\_FAIL | 存在一个严重错误。 |
 
+## 示例
+
+下面的示例运行一个对文档的行进行排序的 V8 宏。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR pszMacro =
+		L"document.selection.SelectAll();\r\n"
+		L"const lines = document.selection.Text.split( \"\\r\\n\" );\r\n"
+		L"document.selection.Text = lines.sort().join( \"\\r\\n\" );\r\n";
+	Editor_RunMacro( hwndView, RUN_TEXT | MACRO_SYNC_ONLY, MACRO_LANG_V8, NULL, pszMacro, NULL, NULL, NULL, NULL );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 9.00 或之后的版本。

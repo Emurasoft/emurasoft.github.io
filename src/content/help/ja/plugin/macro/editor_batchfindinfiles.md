@@ -27,6 +27,32 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 
 ユーザーが処理を中止した場合 FALSE を返します。そうでなければ 0 以外の値を返します。
 
+## 例
+
+次の例では、フォルダーの `*.txt` ファイルから、2 つの文字列を一度に検索します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR aFind[] = { L"TODO", L"FIXME" };
+	FIND_REPLACE_INFO aInfo[_countof( aFind )] = { 0 };
+	for( int i = 0; i < _countof( aFind ); i++ ){
+		aInfo[i].cbSize = sizeof( FIND_REPLACE_INFO );
+		aInfo[i].nFlags = FLAG_FIND_CASE;
+		aInfo[i].pszFind = aFind[i];
+	}
+	BATCH_GREP_INFO bgi = { 0 };
+	bgi.cbSize = sizeof( bgi );
+	bgi.nBatchCount = _countof( aInfo );
+	bgi.nBatchFlags = FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
+	bgi.pszPath = L"C:\\Projects\\*.txt";
+	bgi.nCP = CODEPAGE_UTF8;
+	Editor_BatchFindInFiles( hwndView, aInfo, &bgi );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional v20.0 以上で利用できます。

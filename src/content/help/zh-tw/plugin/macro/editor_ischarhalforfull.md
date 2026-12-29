@@ -38,3 +38,28 @@
 (2) 返回 1 如果 `nScalar` 是一個半形字元，或返回 2 如果 `nScalar` 是一個全形字元。如果指定的字元不提前字元位置，它可能會返回 0。
 
 (3) 返回指定字串和長度的總寬度數。
+
+## 範例
+
+以下範例會顯示游標位置的字元寬度。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	GET_LINE_INFO gli = { 0 };
+	gli.flags = FLAG_LOGICAL;
+	gli.yLine = pt.y;
+	gli.cch = Editor_GetLineW( hwndView, &gli, NULL );
+	std::vector<WCHAR> buf( gli.cch + 1 );
+	Editor_GetLineW( hwndView, &gli, buf.data() );
+	if( buf[pt.x] == L'\0' )  return;   // 行尾
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The width is %d.", Editor_IsCharHalfOrFull( hwndView, buf[pt.x] ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

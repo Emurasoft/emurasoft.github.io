@@ -24,6 +24,27 @@ UINT_PTR Editor_GetTextW( HWND hwnd, UINT_PTR nBufferSize, LPWSTR szBuffer );
 
 如果 `nBufferSize` 为 0，返回所需的缓冲区大小（以 `WCHAR` 元素为单位），包括终止空字符。如果文档包含超过 `0x7fffffff` 个 UTF-16 代码单元，则返回值为 `0x80000000`。
 
-如果 `nBufferSize` 不为 0，返回复制到缓冲区的 `WCHAR` 元素数，不包括终止空字符。
+如果 `nBufferSize` 不为 0，返回复制到缓冲区的 `WCHAR` 元素数。该数字包括终止空字符，但在快速查看中不包括。复制的文本始终以空字符结尾，因此请使用 `wcslen()` 获取其长度。
 
 如果发生错误，或者文档正在打开或保存，或者正在进行 CSV 验证，则返回 0。
+
+## 示例
+
+下面的示例获取文档的文本，并显示字符数。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	// 先获取缓冲区的大小。该大小包括终止空字符。
+	const UINT_PTR nSize = Editor_GetTextW( hwndView, 0, NULL );
+	if( nSize == 0 )  return;
+	std::vector<WCHAR> buf( nSize );
+	if( Editor_GetTextW( hwndView, nSize, buf.data() ) == 0 )  return;
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The document has %Iu characters, including newlines.", wcslen( buf.data() ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

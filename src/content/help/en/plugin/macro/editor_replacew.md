@@ -41,3 +41,16 @@ character ('\\0') must be inserted between the two.
 
 If the message succeeds, the return value is nonzero. If the message fails,
 the return value is zero. If FLAG\_REPLACE\_ALL is specified, the return value is the number of replacements, zero if the string is not found, or -1 if an error occurs.
+
+## Examples
+
+The following example replaces all `colour` with `color`. A null character separates the string to find from the string to replace with.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ReplaceW( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_CASE | FLAG_FIND_NO_PROMPT, L"colour\0color" );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

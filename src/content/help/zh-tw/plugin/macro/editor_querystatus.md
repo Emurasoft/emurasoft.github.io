@@ -24,3 +24,20 @@ BOOL Editor_QueryStatus( HWND hwnd, UINT nCmdID, BOOL* pbChecked );
 ## 返回值
 
 如果命令被啟用，返回值就不是零。如果命令沒有被啟用，返回值是零。
+
+## 範例
+
+如果 **段落標記** 已關閉，以下範例會將其開啟。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	BOOL bChecked = FALSE;
+	const BOOL bEnabled = Editor_QueryStatus( hwndView, EEID_VIEW_MARKS, &bChecked );
+	if( bEnabled && !bChecked ){
+		Editor_ExecCommand( hwndView, EEID_VIEW_MARKS );
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

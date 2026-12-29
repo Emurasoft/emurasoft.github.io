@@ -84,6 +84,19 @@ COLUMN\_MOVE または COLUMN\_COPY が指定されていると、どの列の�
 
 戻り値は HRESULT です。成功すると S\_OK (0) を、失敗するとエラー値を返します。
 
+## 例
+
+次の例では、CSV 文書の 3 列目を最初の列の前に移動します。ほかの多くの関数と異なり、列の番号は 1 から始まります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_EditColumn( hwndView, COLUMN_MOVE, 3, 3, 1, NULL );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 19.7 以上で利用できます。

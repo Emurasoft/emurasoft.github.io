@@ -26,6 +26,26 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | SEL\_TYPE\_KEEP | カーソルを移動しても選択が保持されます |
 | SEL\_TYPE\_MULTI | 複数選択が利用可能です |
 
+## 例
+
+次の例では、選択の種類を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR psz = L"No selection";
+	switch( Editor_GetSelType( hwndView ) & SEL_TYPE_MASK ){
+	case SEL_TYPE_CHAR:  psz = L"Characters";  break;
+	case SEL_TYPE_LINE:  psz = L"Lines";  break;
+	case SEL_TYPE_BOX:   psz = L"Vertical selection";  break;
+	case SEL_TYPE_CELL:  psz = L"Cells";  break;
+	}
+	MessageBoxW( hwndView, psz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 3.00 以上で利用できます。

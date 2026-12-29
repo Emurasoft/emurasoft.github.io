@@ -25,6 +25,21 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は利用されません。
 
+## 例
+
+次の例では、カーソル位置に今日の日付を挿入します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szDate[80];
+	GetDateFormatEx( LOCALE_NAME_USER_DEFAULT, DATE_SHORTDATE, NULL, NULL, szDate, _countof( szDate ), NULL );
+	Editor_InsertW( hwndView, szDate );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Version 7.00 以上で利用できます。

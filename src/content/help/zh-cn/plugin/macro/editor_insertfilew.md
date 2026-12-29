@@ -25,3 +25,26 @@ szFileName );
 ## 返回值
 
 如果命令成功，返回值就不是零。如果命令不成功，返回值是零。
+
+## 示例
+
+下面的示例将文件的文本插入到文档的光标处。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	ExpandEnvironmentStringsW( L"%APPDATA%\\signature.txt", szPath, _countof( szPath ) );
+
+	LOAD_FILE_INFO_EX lfi = { 0 };
+	lfi.cbSize = sizeof( lfi );
+	lfi.nCP = CODEPAGE_UTF8;
+	lfi.bDetectUnicode = TRUE;
+	lfi.bDetectUTF8 = TRUE;
+	if( !Editor_InsertFileW( hwndView, &lfi, szPath ) ){
+		MessageBoxW( hwndView, L"The file could not be inserted.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

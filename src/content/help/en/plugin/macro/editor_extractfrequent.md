@@ -52,6 +52,19 @@ Specifies strings to be ignored while counting frequent strings. Multiple string
 
 The return value is negative if an error occurs.
 
+## Examples
+
+The following example lists the 10 words that appear most often in a new document.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ExtractFrequent( hwndView, FREQ_TYPE_WORDS, 10, 0, 0, L"" );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 21.9 or later.

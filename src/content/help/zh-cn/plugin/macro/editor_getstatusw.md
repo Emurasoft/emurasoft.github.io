@@ -23,3 +23,18 @@ UINT_PTR Editor_GetStatusW( HWND hwnd, LPCWSTR szStatus, UINT_PTR nBufSize );
 ## 返回值
 
 返回检索字符串所需的缓冲区大小（字符数，包括终止空字符）。
+
+## 示例
+
+下面的示例显示状态栏的文本。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[260] = { 0 };
+	Editor_GetStatusW( hwndView, sz, _countof( sz ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

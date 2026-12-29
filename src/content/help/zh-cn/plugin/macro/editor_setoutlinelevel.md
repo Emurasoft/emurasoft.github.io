@@ -18,11 +18,47 @@ int Editor_SetOutlineLevel( HWND hwnd, INT_PTR nLogicalLine, int nLevel );
 
 `nLevel`
 
-指定一个大纲级别。
+指定一个大纲级别。第一级为 0。要显示级别，请使用 [`Editor_ShowOutline`](editor_showoutline) 显示大纲导航。
 
 ## 返回值
 
 返回值是旧的指定逻辑行的大纲级别。如果发生错误，返回值是 -1。如果文档非常大（EI\_IS\_LARGE\_DOC 返回 TRUE），也会发生错误。
+
+## 示例
+
+下面的示例为文本创建大纲：`# ` 开始一个部分，`## ` 开始一个子部分。如果下一行的级别数值更大，则可以折叠该行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
+
+	int nLevel = 0;   // 上一个标题下方文本的级别
+	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
+	for( UINT_PTR y = 0; y < nLines; y++ ){
+		WCHAR sz[8] = { 0 };
+		GET_LINE_INFO gli = { 0 };
+		gli.flags = FLAG_LOGICAL;
+		gli.yLine = y;
+		gli.cch = _countof( sz );   // 只需要行的开头
+		Editor_GetLineW( hwndView, &gli, sz );
+		if( wcsncmp( sz, L"# ", 2 ) == 0 ){
+			Editor_SetOutlineLevel( hwndView, y, 0 );
+			nLevel = 1;
+		}
+		else if( wcsncmp( sz, L"## ", 3 ) == 0 ){
+			Editor_SetOutlineLevel( hwndView, y, 1 );
+			nLevel = 2;
+		}
+		else {
+			Editor_SetOutlineLevel( hwndView, y, nLevel );
+		}
+	}
+	Editor_Redraw( hwndView, TRUE );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
 
 ## 支持版本
 

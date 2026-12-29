@@ -85,6 +85,23 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | E\_ABORT | 사용자가 중단했습니다. |
 | E\_FAIL | 지정되지 않은 오류입니다. |
 
+## 예시
+
+다음 예시는 창의 처음 두 문서를 첫 번째 열을 기준으로 조인합니다. 탭이 사용하도록 설정되어 있어야 합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int iDocument3 = 0;
+	const int nLines = Editor_Join( hwndView, DEF_JOIN_FLAG | JOIN_FLAG_INCLUDE_ALL_1, L":1", L":1", L":2", L":1", L":1>:1,:1>:2,:2>:2", L"", 0, &iDocument3 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Result: %d", nLines );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 14.8 이상에서 지원됩니다.

@@ -56,3 +56,32 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 ## 返回值
 
 如果 `cchBuf` 为零，则返回值是以字符为单位的，可以接收文本的缓冲区所需的大小。如果 `cchBuf` 非零，则不使用返回值。
+
+## 示例
+
+下面的示例计算文档中空行的数量。插件的行号从 0 开始。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	UINT_PTR nEmpty = 0;
+	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
+	std::vector<WCHAR> buf;
+	for( UINT_PTR y = 0; y < nLines; y++ ){
+		GET_LINE_INFO gli = { 0 };
+		gli.flags = FLAG_LOGICAL;
+		gli.yLine = y;
+		gli.cch = Editor_GetLineW( hwndView, &gli, NULL );   // 缓冲区的大小
+		buf.resize( gli.cch + 1 );
+		buf[0] = L'\0';
+		Editor_GetLineW( hwndView, &gli, buf.data() );
+		if( buf[0] == L'\0' )  nEmpty++;
+	}
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu of %Iu lines are empty.", nEmpty, nLines );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

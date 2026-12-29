@@ -15,3 +15,18 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 現在の折り返し桁数を返します。普通行と引用行とで桁数が違う場合は、どちらか大きいほうを返します。ウィンドウの右端で折り返している場合は、ウィンドウの大きさによって値が決まります。
+
+## 例
+
+次の例では、行を折り返す桁数を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"The margin is %Iu characters.", Editor_GetMargin( hwndView ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

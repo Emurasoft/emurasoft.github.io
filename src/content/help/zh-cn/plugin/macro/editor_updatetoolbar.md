@@ -19,3 +19,25 @@ void Editor_UpdateToolbar( HWND hwnd, UINT nCmdID );
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例将插件变为可打开和关闭的命令。状态改变后，EmEditor 会再次调用 `QueryStatus` 来更新按钮。
+
+```cpp
+static bool s_bOn = false;
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	s_bOn = !s_bOn;
+	Editor_UpdateToolbar( hwndView, EEGetCmdID() );
+}
+
+BOOL CMyFrame::QueryStatus( HWND hwndView, LPBOOL pbChecked )
+{
+	*pbChecked = s_bOn;
+	return TRUE;
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

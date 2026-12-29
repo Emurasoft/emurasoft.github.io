@@ -22,6 +22,31 @@ BOOL Editor_ReplaceInFiles( HWND hwnd, GREP_INFO_EX* pGrepInfo );
 
 返回 FALSE 如果用户终止，或 TRUE 如果没有终止。
 
+## 示例
+
+下面的示例在某个文件夹的 `*.txt` 文件中将 `2025` 替换为 `2026`。原始文件会复制到备份文件夹，该文件夹必须已存在。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GREP_INFO_EX gi = { 0 };
+	gi.cbSize = sizeof( gi );
+	gi.nCP = CODEPAGE_UTF8;
+	gi.nFlags = FLAG_FIND_IGNORE_BINARY | FLAG_REPLACE_BACKUP;
+	gi.pszFind = L"2025";
+	gi.pszReplace = L"2026";
+	gi.pszPath = L"C:\\Projects\\*.txt";
+	gi.pszBackupPath = L"C:\\Projects\\Backup";
+	if( Editor_ReplaceInFiles( hwndView, &gi ) ){
+		WCHAR sz[80];
+		swprintf_s( sz, L"%llu strings were replaced.", gi.nTotalCount );
+		MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 Version 15.7 或之后的版本。

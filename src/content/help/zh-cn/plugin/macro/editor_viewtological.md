@@ -25,3 +25,22 @@ void Editor_ViewToLogical( HWND hwnd, const POINT_PTR* pptView, POINT_PTR* pptLo
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例显示位于窗口顶部的逻辑行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR ptView, ptLogical;
+	Editor_GetScrollPos( hwndView, &ptView );
+	ptView.x = 0;
+	Editor_ViewToLogical( hwndView, &ptView, &ptLogical );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The first visible line is line %Id.", ptLogical.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

@@ -20,6 +20,21 @@ UINT_PTR Editor_GetSelLength( HWND hwnd, size_t nMaxLen = 0 );
 
 返回值为所选文本的长度。
 
+## 示例
+
+下面的示例在状态栏上显示所选字符的数量。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu characters are selected.", Editor_GetSelLength( hwndView ) );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional 26.1 或更新版本。

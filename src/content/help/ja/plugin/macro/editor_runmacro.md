@@ -68,6 +68,23 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | S\_EDIT\_TEMP | マクロ エラーが起こりました。しかし、ソース コードがテキスト ファイルではないため、編集するためにソース コードを開くことができませんでした。発信者は pptErrorPos パラメーターが提供している情報を参照し、カーソル位置の設定と同時にソース ファイルを開いてください。 |
 | E\_FAIL | 致命的なエラーが起こりました。 |
 
+## 例
+
+次の例では、文書の行を並べ替える V8 マクロを実行します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR pszMacro =
+		L"document.selection.SelectAll();\r\n"
+		L"const lines = document.selection.Text.split( \"\\r\\n\" );\r\n"
+		L"document.selection.Text = lines.sort().join( \"\\r\\n\" );\r\n";
+	Editor_RunMacro( hwndView, RUN_TEXT | MACRO_SYNC_ONLY, MACRO_LANG_V8, NULL, pszMacro, NULL, NULL, NULL, NULL );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 9.00 以上で利用できます。

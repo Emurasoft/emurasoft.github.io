@@ -38,3 +38,28 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 (2) 全角の場合は 2、半角の場合は 1、位置を移動しない文字の場合は 0 を返します。
 
 (3) 指定した文字列の幅の合計を返します。
+
+## 例
+
+次の例では、カーソル位置の文字の幅を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	GET_LINE_INFO gli = { 0 };
+	gli.flags = FLAG_LOGICAL;
+	gli.yLine = pt.y;
+	gli.cch = Editor_GetLineW( hwndView, &gli, NULL );
+	std::vector<WCHAR> buf( gli.cch + 1 );
+	Editor_GetLineW( hwndView, &gli, buf.data() );
+	if( buf[pt.x] == L'\0' )  return;   // 行末
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The width is %d.", Editor_IsCharHalfOrFull( hwndView, buf[pt.x] ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

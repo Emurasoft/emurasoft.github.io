@@ -24,6 +24,22 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 임시 텍스트를 찾으면 반환 값은 그 임시 텍스트의 ID(`nEditID`)입니다. 찾지 못하면 반환 값은 0입니다.
 
+## 예시
+
+다음 예시는 처음에는 텍스트를 새 탭에서 열고, 다음부터는 같은 탭을 활성화합니다.
+
+```cpp
+static UINT s_nTempID = 0;
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
+	s_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor 버전 9.00 이상에서 지원됩니다.

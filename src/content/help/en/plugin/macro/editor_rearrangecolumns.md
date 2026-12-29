@@ -25,6 +25,20 @@ Specifies an array of integers, indicating the order of columns to be rearranged
 The return value is an HRESULT. If the message succeeds, the return value is S\_OK (zero). If the message fails,
 the return value is an error value. In Fast View, the return value is E\_NOTIMPL unless editing is enabled.
 
+## Examples
+
+The following example keeps the third, the first and the second column of a CSV document in this order. Column numbers begin at 0.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int aColumns[] = { 2, 0, 1 };
+	Editor_RearrangeColumns( hwndView, _countof( aColumns ), aColumns );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 22.1 or later.

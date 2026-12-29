@@ -68,6 +68,30 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 iFilter が 0 以上でメッセージが成功すると、戻り値は TRUE になります。iFilter が -1 の場合、戻り値はフィルターの数になります。フィルター ツール バーが作成されていない場合、戻り値は 0 になります。
 
+## 例
+
+次の例では、現在のフィルターの文字列を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str = L"Filter:\n";
+	const int nFilters = Editor_GetFilter( hwndView, -1, NULL, 0, NULL, NULL, NULL, NULL );
+	for( int i = 0; i < nFilters; i++ ){
+		WCHAR sz[1024] = { 0 };
+		int iColumn = -1;
+		DWORD64 nFlags = 0;
+		INT_PTR xBegin = 0, xEnd = 0;
+		Editor_GetFilter( hwndView, i, sz, _countof( sz ), &iColumn, &nFlags, &xBegin, &xEnd );
+		str += sz;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 16.0 以上で利用できます。

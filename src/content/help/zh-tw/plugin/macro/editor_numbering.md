@@ -44,6 +44,19 @@ HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMa
 
 返回值是 HRESULT：如果訊息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
 
+## 範例
+
+以下範例會在游標位置插入從 `001` 到 `010` 的十個數字，每行一個。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Numbering( hwndView, L"001", L"1", 10, NUM_FLAG_DECIMAL );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 19.1 或之後的版本。

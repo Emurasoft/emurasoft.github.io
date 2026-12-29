@@ -32,6 +32,19 @@ HRESULT Editor_Unpivot( HWND hwnd, LPCWSTR pszSelect, LPCWSTR pszAttrLabel, LPCW
 
 如果失敗，返回值為負值。
 
+## 範例
+
+以下範例會將表格的第 2 到 4 欄轉換為具有 `Month` 和 `Count` 欄的行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Unpivot( hwndView, L"2-4", L"Month", L"Count", 0 );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 21.4 或之後的版本。

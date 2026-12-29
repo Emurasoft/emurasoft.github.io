@@ -26,6 +26,26 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | SEL\_TYPE\_KEEP | 커서가 이동하는 동안 선택 영역이 유지됩니다. |
 | SEL\_TYPE\_MULTI | 다중 선택을 사용할 수 있습니다. |
 
+## 예시
+
+다음 예시는 선택 상태의 유형을 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR psz = L"No selection";
+	switch( Editor_GetSelType( hwndView ) & SEL_TYPE_MASK ){
+	case SEL_TYPE_CHAR:  psz = L"Characters";  break;
+	case SEL_TYPE_LINE:  psz = L"Lines";  break;
+	case SEL_TYPE_BOX:   psz = L"Vertical selection";  break;
+	case SEL_TYPE_CELL:  psz = L"Cells";  break;
+	}
+	MessageBoxW( hwndView, psz, L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 3.00 이상에서 지원됩니다.

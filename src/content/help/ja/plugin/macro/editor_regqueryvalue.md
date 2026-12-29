@@ -65,6 +65,32 @@ lpData パラメーターで指定されたバッファーのサイズをバイ�
 
 成功すると ERROR\_SUCCESS に返します。失敗すると Winerror.h で定義された 0 でないエラー コードに返します。
 
+## 例
+
+次の例では、プラグインが実行された回数を数えます。回数は、EmEditor を閉じても保持されます。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPlugin[MAX_PATH];
+	if( !GetModuleFile( szPlugin ) )  return;
+
+	DWORD dwCount = 0;
+	DWORD cb = sizeof( dwCount );
+	if( Editor_RegQueryValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Count", REG_DWORD, (BYTE*)&dwCount, &cb, 0 ) != ERROR_SUCCESS ){
+		dwCount = 0;   // 値がまだ存在しない
+	}
+	dwCount++;
+	Editor_RegSetValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Count", REG_DWORD, (const BYTE*)&dwCount, sizeof( dwCount ), 0 );
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"This plug-in was run %u times.", dwCount );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Version 7.00 以上で利用できます。

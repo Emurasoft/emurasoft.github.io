@@ -28,3 +28,21 @@ Specifies a full path file name.
 
 If it is succeeded, the return value is nonzero. If it isn't succeeded, the
 return value is zero.
+
+## Examples
+
+The following example saves a copy of the document to the `Temp` folder. The document keeps its name.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	GetTempPathW( _countof( szPath ), szPath );
+	wcscat_s( szPath, L"copy.txt" );   // GetTempPathW() adds a backslash to the end
+	if( !Editor_SaveFileW( hwndView, FALSE, szPath ) ){
+		MessageBoxW( hwndView, L"The copy could not be saved.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

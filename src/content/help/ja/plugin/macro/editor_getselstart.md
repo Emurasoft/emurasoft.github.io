@@ -31,3 +31,21 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 戻り値は利用されません。
+
+## 例
+
+次の例では、選択範囲の最初の行と最後の行を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR ptStart, ptEnd;
+	Editor_GetSelStart( hwndView, POS_LOGICAL_W, &ptStart );
+	Editor_GetSelEnd( hwndView, POS_LOGICAL_W, &ptEnd );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The selection is from line %Id to line %Id.", ptStart.y + 1, ptEnd.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

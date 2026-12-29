@@ -75,6 +75,22 @@ nFlags パラメーターに COMPARE\_GENERATE\_REPORT が指定されている�
 | S\_MATCHED | 2個の文書は同じです。 |
 | S\_MATCHED\_IGNORED | 2個の文書は無視した場所を除き同じです。 |
 
+## 例
+
+次の例では、ウィンドウの最初の 2 つの文書を比較します。タブを有効にしておく必要があります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nFlags = COMPARE_TILE_VERT | COMPARE_SYNC_SCROLL_VERT | COMPARE_QUALITY_DEF;
+	if( FAILED( Editor_Compare( hwndView, nFlags, L":1", L":2", NULL ) ) ){
+		Editor_SetStatusW( hwndView, L"The documents cannot be compared." );
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 17.7 以上で利用できます。

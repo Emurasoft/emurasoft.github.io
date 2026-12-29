@@ -24,3 +24,22 @@ UINT_PTR Editor_LineIndex( HWND hwnd, BOOL bLogical, UINT_PTR yLine );
 ## 返回值
 
 返回值是在 `yLine` 参数中指定的行的字符索引。
+
+## 示例
+
+下面的示例以从文档开头算起的字符数显示光标的位置。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	const UINT_PTR nLineStart = Editor_LineIndex( hwndView, TRUE, pt.y );
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The line begins at %Iu, and the cursor is at %Iu.", nLineStart, nLineStart + pt.x );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

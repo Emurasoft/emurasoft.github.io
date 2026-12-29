@@ -24,6 +24,28 @@ ACCEL 構造体の配列を取得するバッファーへのポインターを�
 
 ショートカット キーの配列を取得するのに必要なバッファーのサイズを ACCEL 単位で返されます。
 
+## 例
+
+次の例では、構成のショートカット キーのうち、Ctrl キーを使用するものの数を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nSize = Editor_GetAccelArray( hwndView, NULL, 0 );
+	std::vector<ACCEL> aAccel( nSize );
+	Editor_GetAccelArray( hwndView, aAccel.data(), nSize );
+	int nCount = 0;
+	for( const ACCEL& accel : aAccel ){
+		if( accel.fVirt & FCONTROL )  nCount++;
+	}
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d shortcut keys use the CTRL key.", nCount );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 7.00 以上で利用できます。

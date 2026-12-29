@@ -20,6 +20,23 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は利用されません。
 
+## 例
+
+次の例では、カーソル位置にツール チップを表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	TIP_INFO ti = { 0 };
+	ti.cbSize = sizeof( ti );
+	ti.pszTip = L"This is a tooltip.";
+	ti.nFlags = SHOW_TIP_CURRENT_CARET;
+	Editor_ShowTip( hwndView, &ti );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 16.9 以上で利用できます。

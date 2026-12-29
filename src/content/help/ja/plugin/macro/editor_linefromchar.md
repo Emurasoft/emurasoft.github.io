@@ -29,3 +29,20 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 行番号を返します。
+
+## 例
+
+次の例では、文書の 1,000 番目の文字がある行の番号を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	// どちらの番号も 0 から始まる。
+	const UINT_PTR y = Editor_LineFromChar( hwndView, POS_LOGICAL_W, 999 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The 1,000th character is on line %Iu.", y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

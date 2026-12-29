@@ -22,6 +22,19 @@ Specifies the URL of the Help page to display.
 
 Return value is not used.
 
+## Examples
+
+The following example opens a web page with the settings that EmEditor uses for its Help.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Help( hwndView, L"https://www.emeditor.com/" );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Version 7.00 or later.

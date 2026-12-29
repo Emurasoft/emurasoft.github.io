@@ -32,6 +32,21 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は利用されません。
 
+## 例
+
+次の例では、選択を開始した位置にカーソルを移動し、選択を解除します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetAnchorPos( hwndView, POS_LOGICAL_W, &pt );
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 4.03 以上で利用できます。

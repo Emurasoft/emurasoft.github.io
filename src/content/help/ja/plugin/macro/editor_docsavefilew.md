@@ -29,6 +29,26 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 成功すると 0 以外を返します。失敗すると 0 を返します。
 
+## 例
+
+次の例では、開いているすべての文書のコピーを、`copy1.txt`、`copy2.txt` のような名前で `Temp` フォルダーに保存します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		WCHAR szPath[MAX_PATH], szName[40];
+		GetTempPathW( _countof( szPath ), szPath );
+		swprintf_s( szName, L"copy%d.txt", i + 1 );
+		wcscat_s( szPath, szName );
+		Editor_DocSaveFileW( hwndView, i, FALSE, szPath );
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 5.00 以上で利用できます。

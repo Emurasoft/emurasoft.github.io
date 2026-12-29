@@ -31,3 +31,20 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 戻り値は利用されません。
+
+## 例
+
+次の例では、カーソルの位置を表示します。プラグインでは、位置は 0 から始まるため、この例では 1 を加えています。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Line %Id, Column %Id", pt.y + 1, pt.x + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

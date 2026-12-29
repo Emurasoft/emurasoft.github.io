@@ -47,3 +47,17 @@ Specifies the code page of the input and output of the program. 0 means the syst
 ## Return Values
 
 If the program was started, the return value is nonzero. With FLAG\_STDIN, the return value is nonzero if the text was sent to the running program. Otherwise, the return value is zero. If a program started earlier is still running and FLAG\_STDIN is not specified, EmEditor terminates that program first, after asking the user if the prompt is enabled; if the user cancels, the return value is zero.
+
+## Examples
+
+The following example runs a command, and displays its output in the Output bar.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_OutputString( hwndView, NULL, FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+	Editor_OutputProcess( hwndView, NULL, L"cmd.exe /c ver", NULL, FLAG_WAIT_FINISHED | FLAG_INCLUDE_STDERR, GetOEMCP() );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

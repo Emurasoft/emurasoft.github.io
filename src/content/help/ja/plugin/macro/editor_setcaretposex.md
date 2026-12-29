@@ -41,6 +41,24 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 成功すると `S_OK` を返します。指定した位置が正しくない場合は `E_INVALIDARG` を返します。
 
+## 例
+
+次の例では、カーソルのある行の最初の 3 文字を選択します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	pt.x = 0;
+	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, FALSE );
+	pt.x = 3;
+	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, TRUE );   // TRUE を指定すると選択範囲を広げる
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 4.03 以上で利用できます。ただし、POS\_SCROLL\_DONT\_CARE、POS\_SCROLL\_CENTER、POS\_SCROLL\_TOP フラグは Version 6.00 で追加されました。POS\_SCROLL\_ALWAYS は Version 7.00.4 で追加されました。

@@ -75,6 +75,22 @@ int Editor_Compare( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszDoc
 | S\_MATCHED | 兩個文件相同。 |
 | S\_MATCHED\_IGNORED | 除了被忽略的地方外，兩個文件是相同的。 |
 
+## 範例
+
+以下範例會比較視窗的前兩個文件。必須啟用索引標籤。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nFlags = COMPARE_TILE_VERT | COMPARE_SYNC_SCROLL_VERT | COMPARE_QUALITY_DEF;
+	if( FAILED( Editor_Compare( hwndView, nFlags, L":1", L":2", NULL ) ) ){
+		Editor_SetStatusW( hwndView, L"The documents cannot be compared." );
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional v17.7 或之後的版本。

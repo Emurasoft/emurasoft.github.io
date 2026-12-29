@@ -39,6 +39,19 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 返回值是 HRESULT：如果消息成功，则为 S\_OK (0)；如果失败，则为错误值。
 
+## 示例
+
+下面的示例将 CSV 文档转换为制表符分隔值 (TSV)。在默认设置中，第一个格式为逗号分隔，第二个格式为制表符分隔。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ConvertCsv( hwndView, 2 );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional 19.8 或之后的版本。

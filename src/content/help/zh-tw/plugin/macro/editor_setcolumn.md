@@ -20,3 +20,31 @@ HRESULT Editor_SetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 ## 返回值
 
 如果成功，返回值為零或正數值，如果失敗，返回負數值。
+
+## 範例
+
+以下範例會在 CSV 文件的第一欄之前插入一欄行號。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
+	std::wstring str;
+	for( UINT_PTR y = 0; y < nLines; y++ ){
+		if( y > 0 )  str += L"\n";
+		str += ( y == 0 ) ? std::wstring( L"No" ) : std::to_wstring( y );
+	}
+	COLUMN_STRUCT cs = { 0 };
+	cs.cbSize = sizeof( cs );
+	cs.iColumn = 0;
+	cs.yLineTop = 0;
+	cs.yLines = nLines;
+	cs.pBuf = &str[0];
+	cs.cchBuf = str.size() + 1;
+	cs.pszDelimiter = L"\n";
+	cs.flags = CELL_AUTO_QUOTE | SET_COLUMN_INSERT;
+	Editor_SetColumn( hwndView, &cs );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

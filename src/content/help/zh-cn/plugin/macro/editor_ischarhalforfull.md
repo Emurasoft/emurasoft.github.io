@@ -38,3 +38,28 @@
 (2) 返回 1 如果 `nScalar` 是一个半角字符，或返回 2 如果 `nScalar` 是一个全角字符。如果指定的字符不提前字符位置，它可能会返回 0。
 
 (3) 返回指定字符串和长度的总宽度数。
+
+## 示例
+
+下面的示例显示光标处字符的宽度。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	GET_LINE_INFO gli = { 0 };
+	gli.flags = FLAG_LOGICAL;
+	gli.yLine = pt.y;
+	gli.cch = Editor_GetLineW( hwndView, &gli, NULL );
+	std::vector<WCHAR> buf( gli.cch + 1 );
+	Editor_GetLineW( hwndView, &gli, buf.data() );
+	if( buf[pt.x] == L'\0' )  return;   // 行的末尾
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The width is %d.", Editor_IsCharHalfOrFull( hwndView, buf[pt.x] ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

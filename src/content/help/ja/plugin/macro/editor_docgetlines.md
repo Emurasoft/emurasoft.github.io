@@ -34,3 +34,24 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 文書全体の行数を返します。最終行が改行コードで終わる場合、最終行も含まれます。空の場合は 1 を返します。
+
+## 例
+
+次の例では、開いているすべての文書の行数の合計を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	UINT_PTR nTotal = 0;
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		nTotal += Editor_DocGetLines( hwndView, hDoc, POS_LOGICAL_W );
+	}
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d documents have %Iu lines.", nDocs, nTotal );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

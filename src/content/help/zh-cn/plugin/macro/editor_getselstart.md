@@ -31,3 +31,21 @@ void Editor_GetSelStart( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例显示选区的第一行和最后一行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR ptStart, ptEnd;
+	Editor_GetSelStart( hwndView, POS_LOGICAL_W, &ptStart );
+	Editor_GetSelEnd( hwndView, POS_LOGICAL_W, &ptEnd );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The selection is from line %Id to line %Id.", ptStart.y + 1, ptEnd.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

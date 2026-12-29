@@ -23,3 +23,21 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 성공하면 반환 값은 0이 아닌 값입니다. 성공하지 못하면 반환 값은 0입니다.
+
+## 예시
+
+다음 예시는 문서의 복사본을 `Temp` 폴더에 저장합니다. 문서의 이름은 바뀌지 않습니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	GetTempPathW( _countof( szPath ), szPath );
+	wcscat_s( szPath, L"copy.txt" );   // GetTempPathW()는 끝에 백슬래시를 추가함
+	if( !Editor_SaveFileW( hwndView, FALSE, szPath ) ){
+		MessageBoxW( hwndView, L"The copy could not be saved.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

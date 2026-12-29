@@ -25,6 +25,10 @@ BOOL Editor_ToolbarShow( HWND hwnd, UINT nCustomRebarID, BOOL bVisible );
 
 如果消息成功并且工具栏状态被改变，返回值是 TRUE。如果消息不成功或工具栏状态没有更改，返回值是 FALSE。
 
+## 示例
+
+有关示例，请参阅[自定义工具栏 (教程)](../tutorial/toolbar)。
+
 ## 支持版本
 
 支持 EmEditor 7.00 或之后的版本。

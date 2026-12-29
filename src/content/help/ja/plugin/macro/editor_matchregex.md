@@ -21,6 +21,34 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 正規表現で指定する文字列が一致していると TRUE を返します。一致していないときは FALSE を返します。正規表現の構文に問題がある場合やその他の致命的なエラーの場合は、 -1 を返します。
 
+## 例
+
+次の例では、カーソルのある行が `2026-12-28` のような日付かどうかを調べます。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	GET_LINE_INFO gli = { 0 };
+	gli.flags = FLAG_LOGICAL;
+	gli.yLine = pt.y;
+	gli.cch = Editor_GetLineW( hwndView, &gli, NULL );
+	std::vector<WCHAR> buf( gli.cch + 1 );
+	Editor_GetLineW( hwndView, &gli, buf.data() );
+
+	MATCH_REGEX_INFO_EX mri = { 0 };
+	mri.cbSize = sizeof( mri );
+	mri.nFlags = FLAG_FIND_CASE;
+	mri.pszRegex = L"^\\d{4}-\\d{2}-\\d{2}$";
+	mri.pszText = buf.data();
+	const int nResult = Editor_MatchRegex( hwndView, &mri );
+	MessageBoxW( hwndView, nResult > 0 ? L"This is a date." : L"This is not a date.", L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 6.00 以上で利用できます。

@@ -26,6 +26,26 @@ int Editor_GetSelType( HWND hwnd );
 | SEL\_TYPE\_KEEP | 移动光标时保持选区。 |
 | SEL\_TYPE\_MULTI | 可以使用多重选区。 |
 
+## 示例
+
+下面的示例显示选区的类型。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR psz = L"No selection";
+	switch( Editor_GetSelType( hwndView ) & SEL_TYPE_MASK ){
+	case SEL_TYPE_CHAR:  psz = L"Characters";  break;
+	case SEL_TYPE_LINE:  psz = L"Lines";  break;
+	case SEL_TYPE_BOX:   psz = L"Vertical selection";  break;
+	case SEL_TYPE_CELL:  psz = L"Cells";  break;
+	}
+	MessageBoxW( hwndView, psz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 3.00 或之后的版本。

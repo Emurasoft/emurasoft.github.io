@@ -69,9 +69,9 @@ lParam = (LPARAM)lParam;
 | EI\_IS\_LARGE\_DOC | 檢索旗標來指出文件是否很大。 | 不使用。 | (BOOL)bLarge<br> 返回 TRUE 如果文件很大。否則的話，返回 FALSE。 |
 | EI\_USE\_INI | 檢索是否用 INI 檔案，而不是登錄。 | 不使用。 | (BOOL)bIni<br> 返回 TRUE 如果用 INI 檔案，或 FALSE 如果用登錄。 |
 | EI\_GET\_LANGUAGE | 檢索目前的為使用者介面選取的語言。 | (LPWSTR)szFolder<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | (UINT)nLangID<br> 返回目前的被選取的語言 ID。 |
-| EI\_COMBINE\_HISTORY | 指定是否要合併上一變更與下一變更，讓它們一起作為一個復原記錄。 | (BOOL)bCombine<br> 合併的話，返回 TRUE。 | 不使用。 |
-| EI\_GET\_BAR\_TEXT\_COLOR | 檢索自訂顯示條的文字顏色。 | 不使用。 | (COLORREF)clrText<br> 返回文字顏色的 RGB 值。 |
-| EI\_GET\_BAR\_BACK\_COLOR | 檢索自訂顯示條的背景顏色。 | 不使用。 | (COLORREF)clrBack<br> 返回背景顏色的 RGB 值。 |
+| EI\_COMBINE\_HISTORY | 將後續的所有變更合併為一個復原項目，直到指定 FALSE 為止。請在第一次變更之前指定 TRUE，並在最後一次變更之後指定 FALSE。 | (BOOL)bCombine<br> 開始時為 TRUE，結束時為 FALSE。 | 不使用。 |
+| EI\_GET\_BAR\_TEXT\_COLOR | 檢索自訂列的文字顏色。 | 不使用。 | (COLORREF)clrText<br> 返回文字顏色的 RGB 值。 |
+| EI\_GET\_BAR\_BACK\_COLOR | 檢索自訂列的背景顏色。 | 不使用。 | (COLORREF)clrBack<br> 返回背景顏色的 RGB 值。 |
 | EI\_GET\_RETURN\_TYPE | 檢索指定行的換行方式。如果指定的行是文件的最後一行，並且沒有換行，那就檢索前一行的換行方式。 | (UINT\_PTR)yLogicalLine<br> 指定邏輯行的索引。 | (int)nReturnType<br> 返回 RETURN\_METHOD\_BOTH，RETURN\_METHOD\_CR\_ONLY，或 RETURN\_METHOD\_LF\_ONLY。 |
 | EI\_GET\_ACTIVE\_DOC | 檢索使用中的文件的控制代碼。 | 不使用。 | (HEEDOC)hDoc<br> 返回該文件的控制代碼。 |
 | EI\_SET\_ACTIVE\_DOC | 啟用一個文件。 | (HEEDOC)hDoc<br>指定要被啟用文件的控制代碼。 | (BOOL)bSuccess<br> 如果成功，返回 TRUE；如果不成功，返回 FALSE。 |
@@ -140,7 +140,7 @@ lParam = (LPARAM)lParam;
 | EI\_SET\_MARKDOWN\_PREVIEW | 設定是否使用 Markdown 設計檢視。 | (BOOL)bMarkdownPreview<br> 如果為 TRUE，則是 Markdown 設計檢視 | 不使用。 |
 | EI\_IS\_CHATAI\_INSTALLED | 檢索是否安裝了 ChatAI 外掛程式。 | 不使用。 | (BOOL)bInstalled<br>如果已安裝 ChatAI 外掛程式，則為 TRUE |
 | EI\_RESET\_BOOKMARK | 重設文件中指定的書籤或所有開啟的文件中的所有書籤。 | (INT\_PTR)y<br>指定要重設書籤的行號，如果為 -1，則重設所有開啟的文件中的所有書籤。 | 不使用。 |
-| EI\_BRING\_CUSTOM\_BAR\_TOP | 將指定的自訂顯示條置於頂部。 | (HWND)hwndClient<br>指定用戶端視窗 | (int)iCustomBar<br>指定自訂顯示條的位置，如果未找到則為 -1。 |
+| EI\_BRING\_CUSTOM\_BAR\_TOP | 將指定的自訂列置於頂部。 | (HWND)hwndClient<br>指定用戶端視窗 | (int)iCustomBar<br>指定自訂列的位置，如果未找到則為 -1。 |
 | EI\_GET\_FAST\_VIEW | 獲取文件是否處於快速檢視模式（僅限 EmEditor Professional 26.3 或更高版本）。 | 不使用。 | (BOOL)bFastView<br> 如果文件處於快速檢視模式，則為 TRUE。 |
 | EI\_GET\_FAST\_VIEW\_DIFF\_PATH | 檢索檔案的快速檢視模式差異檔路徑（僅限 EmEditor Professional 26.4 或更高版本）。如果找不到該檔案的差異檔，則檢索 **儲存差異** 命令將會儲存差異檔的路徑。 | (FAST\_VIEW\_DIFF\_PATH\_INFO\*)pInfo<br> 指定一個指標指向 [FAST\_VIEW\_DIFF\_PATH\_INFO](../structure/fast_view_diff_path_info) 結構。 | (size\_t)cch<br> 路徑的長度（以字元為單位，不包括終止空字元），失敗時為 0。 |
 | EI\_GET\_TOOLBAR\_ICON\_STYLE | 檢索工具列的圖示樣式（僅限 EmEditor Professional 26.5 或更高版本）。 | 不使用。 | (int)nStyle<br> 返回 TOOLBAR\_ICON\_STYLE\_CLASSIC (0) 或 TOOLBAR\_ICON\_STYLE\_MODERN (1)。較舊的版本返回 0。 |

@@ -24,6 +24,23 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 지정한 구성이 존재하고 선택되면 반환 값은 TRUE입니다. 그렇지 않으면 반환 값은 FALSE입니다.
 
+## 예시
+
+다음 예시는 열려 있는 모든 문서의 구성을 Text로 변경합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = L"Text";
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		Editor_DocSetConfigW( hwndView, i, szConfig );
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 5.00 이상에서 지원됩니다.

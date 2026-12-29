@@ -23,3 +23,28 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 반환 값은 사용되지 않습니다.
+
+## 예시
+
+다음 예시는 커서 위치에 메뉴를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR ptView, ptDev;
+	Editor_GetCaretPos( hwndView, POS_VIEW, &ptView );
+	Editor_ViewToDev( hwndView, &ptView, &ptDev );
+	POINT pt = { (LONG)ptDev.x, (LONG)ptDev.y };
+	ClientToScreen( hwndView, &pt );
+
+	HMENU hMenu = CreatePopupMenu();
+	AppendMenuW( hMenu, MF_STRING, 1, L"Insert \"Yes\"" );
+	AppendMenuW( hMenu, MF_STRING, 2, L"Insert \"No\"" );
+	const UINT nCmd = TrackPopupMenu( hMenu, TPM_RETURNCMD, pt.x, pt.y, 0, hwndView, NULL );
+	DestroyMenu( hMenu );
+	if( nCmd == 1 )  Editor_InsertW( hwndView, L"Yes" );
+	if( nCmd == 2 )  Editor_InsertW( hwndView, L"No" );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

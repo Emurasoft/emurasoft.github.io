@@ -50,6 +50,28 @@ Specifies one of the following values.
 
 The return value is S\_OK if succeeded. Otherwise, the return value is a negative value.
 
+## Examples
+
+The following example displays the names of the plug-ins on the **Plug-ins** menu.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str;
+	const int nCount = (int)Editor_Info( hwndView, EI_GET_CMD_LIST_SIZE, EEID_PLUG_IN1 );
+	for( int i = 0; i < nCount; i++ ){
+		WCHAR szName[MAX_PATH] = { 0 };
+		if( SUCCEEDED( Editor_QueryStringEx( hwndView, EEID_PLUG_IN1 + i, szName, _countof( szName ), QUERY_STRING_SHORT_TITLE ) ) ){
+			str += szName;
+			str += L"\n";
+		}
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 20.6 or later.

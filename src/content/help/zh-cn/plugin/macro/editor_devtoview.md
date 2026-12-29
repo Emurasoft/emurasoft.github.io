@@ -24,3 +24,25 @@ void Editor_DevToView( HWND hwnd, POINT_PTR* pptDev, POINT_PTR* pptView );
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例显示鼠标指针下方的行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT pt;
+	GetCursorPos( &pt );
+	ScreenToClient( hwndView, &pt );
+	POINT_PTR ptDev = { pt.x, pt.y };
+	POINT_PTR ptView, ptLogical;
+	Editor_DevToView( hwndView, &ptDev, &ptView );
+	Editor_ViewToLogical( hwndView, &ptView, &ptLogical );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The mouse pointer is on line %Id.", ptLogical.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

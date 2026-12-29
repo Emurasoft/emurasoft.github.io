@@ -79,6 +79,20 @@ Specifies the locale used to sort. If this is empty, the locale specified in the
 
 The return value is a negative value if it fails.
 
+## Examples
+
+The following example splits the first column of a CSV document at the spaces into several columns. Column numbers begin at 0.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int aColumns[] = { 0 };
+	Editor_SplitColumn( hwndView, COLUMN_SPLIT_TO_COLUMNS, 0, aColumns, _countof( aColumns ), 0, L" ", L"" );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 19.9 or later.

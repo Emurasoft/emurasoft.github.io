@@ -20,6 +20,10 @@ Pointer to the [CUSTOM\_BAR\_INFO structure](../structure/custom_bar_info).
 
 The return value is a custom bar ID, which is necessary when the custom bar is closed with the Editor\_CustomBarClose inline function. If the message fails, the return value is zero. If the custom bar for the same client window is already open, the ID of that custom bar is returned.
 
+## Examples
+
+For an example, see [Custom Bar (Tutorial)](../tutorial/custom_bar).
+
 ## Version
 
 Supported on EmEditor Professional Version 6.00 or later.

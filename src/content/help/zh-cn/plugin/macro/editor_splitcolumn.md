@@ -79,6 +79,20 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 如果失败，返回值为负。
 
+## 示例
+
+下面的示例在空格处将 CSV 文档的第一列拆分为多列。列号从 0 开始。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int aColumns[] = { 0 };
+	Editor_SplitColumn( hwndView, COLUMN_SPLIT_TO_COLUMNS, 0, aColumns, _countof( aColumns ), 0, L" ", L"" );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional 19.9 或之后的版本。

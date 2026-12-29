@@ -26,3 +26,25 @@ Pointer to a [POINT\_PTR structure](../structure/point_ptr) to receive the conve
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example displays the line under the mouse pointer.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT pt;
+	GetCursorPos( &pt );
+	ScreenToClient( hwndView, &pt );
+	POINT_PTR ptDev = { pt.x, pt.y };
+	POINT_PTR ptView, ptLogical;
+	Editor_DevToView( hwndView, &ptDev, &ptView );
+	Editor_ViewToLogical( hwndView, &ptView, &ptLogical );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The mouse pointer is on line %Id.", ptLogical.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

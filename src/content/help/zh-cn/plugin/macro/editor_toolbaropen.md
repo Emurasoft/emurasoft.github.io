@@ -21,6 +21,10 @@ UINT Editor_ToolbarOpen( HWND hwnd, TOOLBAR_INFO* pToolbarInfo );
 
 返回值是一个自定义工具栏 ID。如果消息失败，返回值为零。
 
+## 示例
+
+有关示例，请参阅[自定义工具栏 (教程)](../tutorial/toolbar)。
+
 ## 支持版本
 
 支持 EmEditor 7.00 或之后的版本。

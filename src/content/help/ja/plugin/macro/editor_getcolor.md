@@ -56,6 +56,26 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 成功すると TRUE を、失敗すると FALSE を返します。
 
+## 例
+
+次の例では、構成の通常の文字列の色を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	COLORREF clrText, clrBack;
+	int nAttr;
+	if( !Editor_GetColor( hwndView, FALSE, SMART_COLOR_NORMAL, &clrText, &clrBack, &nAttr ) )  return;
+	if( clrText == DEFAULT_COLOR )  clrText = GetSysColor( COLOR_WINDOWTEXT );
+	if( clrBack == DEFAULT_COLOR )  clrBack = GetSysColor( COLOR_WINDOW );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Text: #%02X%02X%02X, Background: #%02X%02X%02X", GetRValue( clrText ), GetGValue( clrText ), GetBValue( clrText ), GetRValue( clrBack ), GetGValue( clrBack ), GetBValue( clrBack ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 14.4 以上で利用できます。

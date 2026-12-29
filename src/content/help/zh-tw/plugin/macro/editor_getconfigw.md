@@ -19,3 +19,18 @@ void Editor_GetConfigW( HWND hwnd, LPWSTR szConfigName );
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會顯示文件的組態名稱。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = { 0 };
+	Editor_GetConfigW( hwndView, szConfig );
+	MessageBoxW( hwndView, szConfig, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

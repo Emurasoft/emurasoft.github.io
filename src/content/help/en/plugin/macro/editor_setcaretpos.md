@@ -36,6 +36,22 @@ Pointer to a [POINT\_PTR structure](../structure/point_ptr) that specifies the c
 
 The return value is not used.
 
+## Examples
+
+The following example moves the cursor to the beginning of the last line.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	pt.x = 0;
+	pt.y = Editor_GetLines( hwndView, POS_LOGICAL_W ) - 1;
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 4.03 or later. However, POS\_SCROLL\_DONT\_CARE, POS\_SCROLL\_CENTER, and POS\_SCROLL\_TOP flags are supported on Version 6.00 or later. POS\_SCROLL\_ALWAYS is supported on Version 7.00.4 or later.

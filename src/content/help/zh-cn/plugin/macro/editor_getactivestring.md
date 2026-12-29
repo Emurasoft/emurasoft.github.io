@@ -20,6 +20,25 @@ int Editor_GetActiveString( HWND hwnd, ACTIVE_STRING_INFO* pInfo );
 
 返回要检索包含终止 NULL 字符的活动字符串所需的缓冲区字符数。
 
+## 示例
+
+下面的示例显示光标处的字符串，例如单词或链接。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[1024] = { 0 };
+	ACTIVE_STRING_INFO asi = { 0 };
+	asi.cbSize = sizeof( asi );
+	asi.pBuf = sz;
+	asi.cchBuf = _countof( sz );
+	Editor_GetActiveString( hwndView, &asi );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional 16.9 或之后的版本。

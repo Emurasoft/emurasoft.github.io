@@ -20,7 +20,7 @@ typedef struct _CUSTOM_BAR_INFO {
 
 `hwndCustomBar`
 
-\[out\] 當 EE\_CUSTOM\_BAR\_OPEN 訊息成功時，到自訂顯示條視窗上的控制代碼會被儲存。
+\[out\] 當 EE\_CUSTOM\_BAR\_OPEN 訊息成功時，到自訂列視窗上的控制代碼會被儲存。
 
 `hwndClient`
 
@@ -28,11 +28,11 @@ typedef struct _CUSTOM_BAR_INFO {
 
 `pszTitle`
 
-\[in\] 用於自訂顯示條標題的字串。
+\[in\] 用於自訂列標題的字串。
 
 `iPos`
 
-\[in\] 自訂顯示條的起始位置。
+\[in\] 自訂列的起始位置。
 
 | 值 | 含義 |
 | --- | --- |

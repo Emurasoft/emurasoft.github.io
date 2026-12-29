@@ -44,6 +44,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 HRESULT입니다. 메시지가 성공하면 S\_OK (0)이고, 실패하면 오류 값입니다.
 
+## 예시
+
+다음 예시는 커서 위치에 `001`부터 `010`까지의 번호 10개를 한 줄에 하나씩 삽입합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Numbering( hwndView, L"001", L"1", 10, NUM_FLAG_DECIMAL );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 버전 19.1 이상에서 지원됩니다.

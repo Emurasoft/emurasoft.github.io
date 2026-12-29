@@ -25,6 +25,28 @@ configurations. If `cchBuf` is 0, `pBuf` can be NULL.
 
 The return value is the size necessary to retrieve the list of configurations.
 
+## Examples
+
+The following example displays the names of all configurations. The names are separated by null characters.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const size_t cch = Editor_EnumConfig( hwndView, NULL, 0 );
+	std::vector<WCHAR> buf( cch + 1 );
+	Editor_EnumConfig( hwndView, buf.data(), cch );
+
+	std::wstring str;
+	for( LPCWSTR p = buf.data(); *p; p += wcslen( p ) + 1 ){
+		str += p;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 6.00 or later.

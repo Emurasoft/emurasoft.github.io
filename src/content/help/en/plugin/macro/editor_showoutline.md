@@ -25,6 +25,22 @@ Specifies one of the following values.
 
 The return value is not used.
 
+## Examples
+
+The following example displays the outline guide, and hides it when the plug-in is run again.
+
+```cpp
+static bool s_bShow = false;
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	s_bShow = !s_bShow;
+	Editor_ShowOutline( hwndView, s_bShow ? SHOW_OUTLINE_SHOW : SHOW_OUTLINE_HIDE );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 6.00 or later.

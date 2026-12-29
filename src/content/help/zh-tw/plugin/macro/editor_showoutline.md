@@ -25,6 +25,22 @@ void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 不使用返回值。
 
+## 範例
+
+以下範例會顯示大綱導引，並在再次執行外掛程式時將其隱藏。
+
+```cpp
+static bool s_bShow = false;
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	s_bShow = !s_bShow;
+	Editor_ShowOutline( hwndView, s_bShow ? SHOW_OUTLINE_SHOW : SHOW_OUTLINE_HIDE );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 6.00 或之後的版本。

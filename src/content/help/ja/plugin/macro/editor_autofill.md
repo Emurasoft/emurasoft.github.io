@@ -26,6 +26,28 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | S\_FILL\_SERIES | ソース範囲の値をターゲット範囲に連続する数値として適用します。 |
 | S\_FILL\_FLASH | フラッシュ フィルの動作を実行します。つまり、検出されたパターンに基づいて、ソース範囲の値をターゲット範囲に適用します。このフラグは垂直方向にのみ適用されます。 |
 
+## 例
+
+次の例では、CSV 文書の最初の列の 2 行目から 6 行目までに、最初のセルから始まる連続データを入力します。文書はセル選択モードである必要があります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Info( hwndView, EI_SET_CELL_MODE, TRUE );
+	AUTOFILL_INFO ai = { 0 };
+	ai.cbSize = sizeof( ai );
+	ai.ptSrcCellStart = { 0, 0 };
+	ai.ptSrcCellEnd = { 0, 0 };
+	ai.ptDestCellStart = { 0, 1 };
+	ai.ptDestCellEnd = { 0, 5 };
+	ai.dwFlags = FLAG_FILL_SERIES;
+	ai.nIncrement = 1;
+	Editor_AutoFill( hwndView, &ai );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 17.5 以上で利用できます。

@@ -24,6 +24,27 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 지정한 인덱스에 끌어다 놓은 파일이 있으면 반환 값은 0이 아닌 값입니다. nIndex에 -1을 지정하면 반환 값은 끌어다 놓은 파일의 총 개수입니다.
 
+## 예시
+
+다음 예시는 창에 끌어다 놓은 파일을 여는 대신 파일의 경로를 삽입합니다.
+
+```cpp
+void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
+{
+	if( nEvent & EVENT_DROPPED ){
+		const UINT nCount = Editor_GetDroppedFile( hwndView, -1, NULL );
+		for( UINT i = 0; i < nCount; i++ ){
+			WCHAR szPath[MAX_PATH] = { 0 };
+			Editor_GetDroppedFile( hwndView, i, szPath );
+			Editor_InsertW( hwndView, szPath );
+			Editor_InsertW( hwndView, L"\r\n" );
+		}
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor 버전 8.00 이상에서 지원됩니다.

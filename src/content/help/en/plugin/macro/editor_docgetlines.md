@@ -35,3 +35,24 @@ Specifies one of the following values.
 
 Returns the number of the lines in the document. If the last line is ended with
 a return, the last line will be counted. If the text is empty, returns one.
+
+## Examples
+
+The following example displays the number of lines of all open documents.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	UINT_PTR nTotal = 0;
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		HEEDOC hDoc = (HEEDOC)Editor_Info( hwndView, EI_INDEX_TO_DOC, i );
+		nTotal += Editor_DocGetLines( hwndView, hDoc, POS_LOGICAL_W );
+	}
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d documents have %Iu lines.", nDocs, nTotal );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

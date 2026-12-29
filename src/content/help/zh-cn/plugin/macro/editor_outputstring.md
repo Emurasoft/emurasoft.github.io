@@ -32,6 +32,21 @@ BOOL Editor_OutputString( HWND hwnd, LPCWSTR pszString, UINT flags );
 
 如果消息成功，返回值为非零值。如果消息不成功，返回值为零。
 
+## 示例
+
+下面的示例在输出栏中写入一行，并打开输出栏。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"Lines: %Iu\r\n", Editor_GetLines( hwndView, POS_LOGICAL_W ) );
+	Editor_OutputString( hwndView, sz, FLAG_OPEN_OUTPUT );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 7.00 或之后的版本。

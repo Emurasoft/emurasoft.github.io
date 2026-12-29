@@ -50,6 +50,28 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 成功すると S\_OK を返します。それ以外の場合は負の値を返します。
 
+## 例
+
+次の例では、\[プラグイン\] メニューにあるプラグインの名前を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str;
+	const int nCount = (int)Editor_Info( hwndView, EI_GET_CMD_LIST_SIZE, EEID_PLUG_IN1 );
+	for( int i = 0; i < nCount; i++ ){
+		WCHAR szName[MAX_PATH] = { 0 };
+		if( SUCCEEDED( Editor_QueryStringEx( hwndView, EEID_PLUG_IN1 + i, szName, _countof( szName ), QUERY_STRING_SHORT_TITLE ) ) ){
+			str += szName;
+			str += L"\n";
+		}
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 20.6 以上で利用できます。

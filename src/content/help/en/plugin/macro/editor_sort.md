@@ -73,6 +73,22 @@ Specifies an array of [COLUMN\_INFO structures](../structure/column_info) each o
 
 Returns the HRESULT value. A zero or positive value means success while a negative value means failure.
 
+## Examples
+
+The following example sorts a CSV document by the second column as numbers, from the largest to the smallest. The headings are not sorted.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	COLUMN_INFO ci = { 0 };
+	ci.iCol = 1;            // the second column
+	ci.nFlags = SORT_NUM;   // add SORT_ASCEND to sort from the smallest to the largest
+	Editor_Sort( hwndView, SORT_STABLE, L"", 1, &ci, NULL );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 16.4 or later.

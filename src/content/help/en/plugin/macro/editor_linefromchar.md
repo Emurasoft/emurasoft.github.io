@@ -37,3 +37,20 @@ cursor).
 
 The return value is the zero-based line number of the line containing the
 character index specified by `nSerialIndex`.
+
+## Examples
+
+The following example displays the number of the line that contains the 1,000th character of the document.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	// Both numbers begin at 0.
+	const UINT_PTR y = Editor_LineFromChar( hwndView, POS_LOGICAL_W, 999 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The 1,000th character is on line %Iu.", y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

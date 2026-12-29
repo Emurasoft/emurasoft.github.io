@@ -23,3 +23,20 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 戻り値は利用されません。
+
+## 例
+
+次の例では、文書の最初の行を、改行コードを除いて選択します。位置は表示座標で指定します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GET_LINE_INFO gli = { 0 };   // 最初の行 (0)、表示座標
+	const UINT_PTR nLen = Editor_GetLineW( hwndView, &gli, NULL ) - 1;
+	POINT_PTR ptStart = { 0, 0 };
+	POINT_PTR ptEnd = { (LONG_PTR)nLen, 0 };
+	Editor_SetSelView( hwndView, &ptStart, &ptEnd );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

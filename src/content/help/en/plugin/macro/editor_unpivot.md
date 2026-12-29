@@ -32,6 +32,19 @@ Specifies the number of rows in the footer. The footer rows are not converted.
 
 The return value is a negative value if it fails.
 
+## Examples
+
+The following example converts the columns 2 to 4 of a table to lines with the columns `Month` and `Count`.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Unpivot( hwndView, L"2-4", L"Month", L"Count", 0 );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 21.4 or later.

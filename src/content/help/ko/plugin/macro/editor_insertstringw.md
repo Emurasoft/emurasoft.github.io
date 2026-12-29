@@ -23,3 +23,21 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 반환 값은 사용되지 않습니다.
+
+## 예시
+
+다음 예시는 선택한 텍스트를 큰따옴표로 묶습니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetSelTextW( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // 선택한 텍스트가 없음
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetSelTextW( hwndView, nSize, buf.data() );
+	const std::wstring str = std::wstring( L"\"" ) + buf.data() + L"\"";
+	Editor_InsertStringW( hwndView, str.c_str() );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

@@ -93,6 +93,23 @@ Specifies the locale used to sort. If this is empty, the locale specified in the
 
 Returns the HRESULT value. A zero or positive value means success while a negative value means failure.
 
+## Examples
+
+The following example deletes the lines that are repeated.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	INT_PTR nFound = 0;
+	Editor_ManageDuplicates( hwndView, 0, 0, NULL, &nFound );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Id lines were deleted.", nFound );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 16.4 or later.

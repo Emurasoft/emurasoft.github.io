@@ -19,11 +19,11 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 `pszTitle`
 
-指定新文档的标题。
+指定新文档的标题。不能指定 NULL。
 
 `pszIconPath`
 
-指定你想要用作新文档的图标的路径和文件名称。
+指定你想要用作新文档的图标的路径和文件名称。如果没有图标，请指定空字符串 (`L""`)。不能指定 NULL。
 
 `pszConfig`
 
@@ -49,6 +49,35 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 ## 返回值
 
 返回值是新文档的 ID。
+
+## 示例
+
+下面的示例在新标签页中打开插件的文本。用户保存该文档时，EmEditor 不会写入文件，而是通过 `EVENT_TEMP_SAVING` 将文本发送给插件。
+
+```cpp
+static UINT s_nTempID = 0;
+static std::wstring s_strNote = L"Type a note here, and save it.";
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	// 如果文档仍处于打开状态，则显示该文档。
+	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
+	s_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+}
+
+void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
+{
+	if( nEvent & EVENT_TEMP_SAVING ){
+		TEMP_INFO* pInfo = (TEMP_INFO*)lParam;
+		if( pInfo->nID == s_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
+			s_strNote = pInfo->pszTempText;
+			Editor_SetStatusW( hwndView, L"The note was saved." );
+		}
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
 
 ## 支持版本
 

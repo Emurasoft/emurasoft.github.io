@@ -68,6 +68,24 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 文字列が見つかった場合は S\_OK を返します。見つからない場合は S\_FALSE を返します。エラーが発生すると、戻り値は負の数になります。負の値には、次の値が含まれます。ユーザーが検索を中止すると、E\_ABORT を返し、致命的なエラーが発生すると E\_FAIL を返します。構造体の `cbSize` フィールドが正しくない場合、または FLAG\_REPLACE\_ALL を指定しないで一括置換を指定した場合も、E\_FAIL を返します。指定したフラグを同時に使用できない場合は、E\_INVALIDARG を返します。
 
+## 例
+
+次の例では、正規表現を使用して、すべての行の末尾の空白とタブを削除し、置換した数を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	UINT64 nCount = 0;
+	const HRESULT hr = Editor_FindReplace( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_REG_EXP | FLAG_FIND_NO_PROMPT, L"[ \\t]+$", L"", &nCount, NULL );
+	if( FAILED( hr ) )  return;
+	WCHAR sz[80];
+	swprintf_s( sz, L"%llu lines were changed.", nCount );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 15.7 以上で利用できます。

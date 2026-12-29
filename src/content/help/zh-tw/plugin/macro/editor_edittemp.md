@@ -19,11 +19,11 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 
 `pszTitle`
 
-指定新文件的標題。
+指定新文件的標題。不能指定 NULL。
 
 `pszIconPath`
 
-指定您想要用作新文件的圖示的路徑和檔案名稱。
+指定您想要用作新文件的圖示的路徑和檔案名稱。如果沒有圖示，請指定空字串 (`L""`)。不能指定 NULL。
 
 `pszConfig`
 
@@ -49,6 +49,35 @@ UINT Editor_EditTemp( HWND hwnd, LPCWSTR pszTempText, LPCWSTR pszTitle, LPCWSTR 
 ## 返回值
 
 返回值是新文件的 ID。
+
+## 範例
+
+以下範例會在新的索引標籤中開啟外掛程式的文字。使用者儲存文件時，EmEditor 不會寫入檔案，而是使用 `EVENT_TEMP_SAVING` 將文字傳送給外掛程式。
+
+```cpp
+static UINT s_nTempID = 0;
+static std::wstring s_strNote = L"Type a note here, and save it.";
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	// 如果文件仍然開啟，則顯示該文件。
+	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
+	s_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+}
+
+void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
+{
+	if( nEvent & EVENT_TEMP_SAVING ){
+		TEMP_INFO* pInfo = (TEMP_INFO*)lParam;
+		if( pInfo->nID == s_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
+			s_strNote = pInfo->pszTempText;
+			Editor_SetStatusW( hwndView, L"The note was saved." );
+		}
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
 
 ## 支援版本
 

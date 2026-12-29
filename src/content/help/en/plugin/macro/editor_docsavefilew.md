@@ -33,6 +33,26 @@ Specifies a full path file name.
 If it is succeeded, the return value is nonzero. If it isn't succeeded, the
 return value is zero.
 
+## Examples
+
+The following example saves copies of all open documents to the `Temp` folder as `copy1.txt`, `copy2.txt` and so on.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		WCHAR szPath[MAX_PATH], szName[40];
+		GetTempPathW( _countof( szPath ), szPath );
+		swprintf_s( szName, L"copy%d.txt", i + 1 );
+		wcscat_s( szPath, szName );
+		Editor_DocSaveFileW( hwndView, i, FALSE, szPath );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

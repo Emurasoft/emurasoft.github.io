@@ -29,3 +29,26 @@ will fail.
 
 If the command is successful, the return value is nonzero. If the command
 is not successful, the return value is zero.
+
+## Examples
+
+The following example inserts the text of a file into the document at the cursor position.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	ExpandEnvironmentStringsW( L"%APPDATA%\\signature.txt", szPath, _countof( szPath ) );
+
+	LOAD_FILE_INFO_EX lfi = { 0 };
+	lfi.cbSize = sizeof( lfi );
+	lfi.nCP = CODEPAGE_UTF8;
+	lfi.bDetectUnicode = TRUE;
+	lfi.bDetectUTF8 = TRUE;
+	if( !Editor_InsertFileW( hwndView, &lfi, szPath ) ){
+		MessageBoxW( hwndView, L"The file could not be inserted.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

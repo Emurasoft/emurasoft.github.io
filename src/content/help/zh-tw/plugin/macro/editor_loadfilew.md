@@ -27,3 +27,28 @@ BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* plfi, LPCWSTR szFileName
 ## 返回值
 
 如果檔案成功開啟，返回值就不是零。如果無法開啟檔案，返回值是零。
+
+## 範例
+
+以下範例會偵測編碼，並以 UTF-8 開啟 Windows 的 `hosts` 檔案。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	GetSystemDirectoryW( szPath, _countof( szPath ) );
+	wcscat_s( szPath, L"\\drivers\\etc\\hosts" );
+
+	LOAD_FILE_INFO_EX lfi = { 0 };
+	lfi.cbSize = sizeof( lfi );
+	lfi.nCP = CODEPAGE_UTF8;
+	lfi.bDetectUnicode = TRUE;
+	lfi.bDetectUTF8 = TRUE;
+	lfi.nFlags = LFI_ALLOW_NEW_WINDOW;   // 必要時在新的索引標籤或視窗中開啟檔案
+	if( !Editor_LoadFileW( hwndView, &lfi, szPath ) ){
+		MessageBoxW( hwndView, L"The file could not be opened.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

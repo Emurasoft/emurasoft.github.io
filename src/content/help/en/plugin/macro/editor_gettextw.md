@@ -24,6 +24,27 @@ A pointer to the buffer that receives the document text.
 
 If `nBufferSize` is 0, returns the required buffer size, in `WCHAR` elements, including the terminating null character. If the document contains more than `0x7fffffff` UTF-16 code units, the return value is `0x80000000`.
 
-If `nBufferSize` is not 0, returns the number of `WCHAR` elements copied to the buffer, not including the terminating null character.
+If `nBufferSize` is not 0, returns the number of `WCHAR` elements copied to the buffer. This number includes the terminating null character, but not in Fast View. The copied text always ends with a null character, so use `wcslen()` to get its length.
 
 Returns zero if an error occurs, or if the document is being opened or saved or a CSV validation is running.
+
+## Examples
+
+The following example retrieves the text of the document and displays the number of characters.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	// Retrieve the size of the buffer first. It includes the terminating null character.
+	const UINT_PTR nSize = Editor_GetTextW( hwndView, 0, NULL );
+	if( nSize == 0 )  return;
+	std::vector<WCHAR> buf( nSize );
+	if( Editor_GetTextW( hwndView, nSize, buf.data() ) == 0 )  return;
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The document has %Iu characters, including newlines.", wcslen( buf.data() ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

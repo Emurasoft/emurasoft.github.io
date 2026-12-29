@@ -26,6 +26,19 @@ void Editor_OverwriteW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = 
 
 不使用返回值。
 
+## 範例
+
+以下範例會以 `[x]` 覆寫游標位置的字元。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_OverwriteW( hwndView, L"[x]" );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 bKeepDestReturnType 旗標支援 EmEditor 7.00 或之後的版本。

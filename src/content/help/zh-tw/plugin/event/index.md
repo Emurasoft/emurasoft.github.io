@@ -1,5 +1,7 @@
 # 事件
 
+如需範例，請參閱[回應事件 (教學)](../tutorial/events)。
+
 | 事件 | 說明 |
 | --- | --- |
 | EVENT\_CARET\_MOVED | 游標位置已移動。 |
@@ -10,8 +12,8 @@
 | EVENT\_CONFIG\_CHANGED | 目前組態的屬性已變更。新建文件時也會呼叫這個事件。開啟檔案或切換文件時通常不會呼叫這個事件，因此請使用 EVENT\_FILE\_OPENED 和 EVENT\_DOC\_SEL\_CHANGED 來偵測這些操作。 |
 | EVENT\_CREATE | 在啟動 EmEditor 或載入外掛程式後立即被呼叫。LOWORD(lParam) 表示該外掛程式本身的命令 ID。 |
 | EVENT\_CREATE\_FRAME | 當新建 EmEditor 框架視窗時被呼叫。啟用或停用索引標籤時，以及重新載入外掛程式後，也會對每個開啟的框架視窗呼叫這個事件。LOWORD(lParam) 表示該外掛程式本身的命令 ID（支援 EmEditor 5.00 或之後的版本）。 |
-| EVENT\_CUSTOM\_BAR\_CLOSED | 當自訂分欄已關閉時被呼叫。關閉自訂分欄時，EmEditor 會對用戶端視窗呼叫 DestroyWindow()。lParam 表示指向 [CUSTOM\_BAR\_CLOSE\_INFO 結構](../structure/custom_bar_close_info) 的指標。這個事件會傳送給所有外掛程式，EmEditor 自身的自訂分欄也會觸發它，因此請將 nID 成員與您的自訂分欄的 ID 進行比較（支援 EmEditor 6.00 或之後的版本）。 |
-| EVENT\_CUSTOM\_BAR\_CLOSING | 當自訂分欄正在關閉時被呼叫。lParam 表示指向 [CUSTOM\_BAR\_CLOSE\_INFO 結構](../structure/custom_bar_close_info) 的指標。這個事件會傳送給所有外掛程式，EmEditor 自身的自訂分欄也會觸發它，因此請將 nID 成員與您的自訂分欄的 ID 進行比較（支援 EmEditor 6.00 或之後的版本）。 |
+| EVENT\_CUSTOM\_BAR\_CLOSED | 當自訂列已關閉時被呼叫。關閉自訂列時，EmEditor 會對用戶端視窗呼叫 DestroyWindow()。lParam 表示指向 [CUSTOM\_BAR\_CLOSE\_INFO 結構](../structure/custom_bar_close_info) 的指標。這個事件會傳送給所有外掛程式，EmEditor 自身的自訂列也會觸發它，因此請將 nID 成員與您的自訂列的 ID 進行比較（支援 EmEditor 6.00 或之後的版本）。 |
+| EVENT\_CUSTOM\_BAR\_CLOSING | 當自訂列正在關閉時被呼叫。lParam 表示指向 [CUSTOM\_BAR\_CLOSE\_INFO 結構](../structure/custom_bar_close_info) 的指標。這個事件會傳送給所有外掛程式，EmEditor 自身的自訂列也會觸發它，因此請將 nID 成員與您的自訂列的 ID 進行比較（支援 EmEditor 6.00 或之後的版本）。 |
 | EVENT\_DOC\_CLOSE | 當文件即將關閉時被呼叫。lParam 表示正在關閉的文件的控制代碼 (HEEDOC)（支援 EmEditor 5.00 或之後的版本）。 |
 | EVENT\_DOC\_SEL\_CHANGED | 當使用中的文件切換為另一個文件時被呼叫（支援 EmEditor 5.00 或之後的版本）。 |
 | EVENT\_DROPPED | 檔案已被拖放到 EmEditor 框架視窗中（支援 EmEditor 8.00 或之後的版本）。 |
@@ -32,6 +34,6 @@
 
 透過 [OnEvents](../exports/index) 函式，這些事件被用作 nEvent 參數。一次呼叫中可能合併多個事件，因此請將每個事件當作位元旗標測試，例如 `if( nEvent & EVENT_CHANGE )`。
 
-當外掛程式正在處理事件時，由其自身操作引起的大多數事件不會被傳送。EVENT\_CHAR 以及自訂分欄、自訂工具列和臨時文件的事件等除外。
+當外掛程式正在處理事件時，由其自身操作引起的大多數事件不會被傳送。EVENT\_CHAR 以及自訂列、自訂工具列和臨時文件的事件等除外。
 
 這些常數在標頭檔 (plugin.h) 中被定義。

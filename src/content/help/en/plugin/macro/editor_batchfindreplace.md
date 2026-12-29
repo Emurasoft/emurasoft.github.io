@@ -58,6 +58,36 @@ Specifies the number of FIND\_REPLACE\_INFO structures specified in `pBatchArray
 
 Returns S\_OK if the searched string is found, S\_FALSE if not found. The return value is a negative value if an error occurs. The negative value includes E\_ABORT if a user cancels the search, and E\_FAIL if a fatal error occurs. E\_FAIL is also returned if the `cbSize` member of a structure is not valid, or if a batch replace is specified without FLAG\_REPLACE\_ALL. E\_INVALIDARG is returned if the specified flags cannot be used together.
 
+## Examples
+
+The following example replaces three words at once.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR aPairs[][2] = {
+		{ L"colour", L"color" },
+		{ L"centre", L"center" },
+		{ L"grey", L"gray" },
+	};
+	FIND_REPLACE_INFO aInfo[_countof( aPairs )] = { 0 };
+	for( int i = 0; i < _countof( aPairs ); i++ ){
+		aInfo[i].cbSize = sizeof( FIND_REPLACE_INFO );
+		aInfo[i].nFlags = FLAG_FIND_CASE | FLAG_FIND_ONLY_WORD;
+		aInfo[i].pszFind = aPairs[i][0];
+		aInfo[i].pszReplace = aPairs[i][1];
+	}
+	UINT64 nCount = 0;
+	Editor_BatchFindReplace( hwndView, aInfo, _countof( aInfo ), FLAG_REPLACE_ALL | FLAG_FIND_NO_PROMPT, &nCount );
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%llu words were replaced.", nCount );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 19.9 or later.

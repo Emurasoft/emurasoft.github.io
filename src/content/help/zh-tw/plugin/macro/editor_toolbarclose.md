@@ -21,6 +21,10 @@ BOOL Editor_ToolbarClose( HWND hwnd, UINT nCustomRebarID );
 
 如果訊息成功並且工具列狀態被改變，返回值是 TRUE。如果訊息不成功或工具列狀態沒有更改，返回值是 FALSE。
 
+## 範例
+
+如需範例，請參閱[自訂工具列 (教學)](../tutorial/toolbar)。
+
 ## 支援版本
 
 支援 EmEditor 7.00 或之後的版本。

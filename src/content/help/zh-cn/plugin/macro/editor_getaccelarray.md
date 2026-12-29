@@ -24,6 +24,28 @@ UINT Editor_GetAccelArray( HWND hwnd, ACCEL* pAccel, UINT nBufSize );
 
 返回值是在用来接收快捷键数列的 ACCEL 中的缓冲区大小。
 
+## 示例
+
+下面的示例显示配置中使用 CTRL 键的快捷键的数量。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nSize = Editor_GetAccelArray( hwndView, NULL, 0 );
+	std::vector<ACCEL> aAccel( nSize );
+	Editor_GetAccelArray( hwndView, aAccel.data(), nSize );
+	int nCount = 0;
+	for( const ACCEL& accel : aAccel ){
+		if( accel.fVirt & FCONTROL )  nCount++;
+	}
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d shortcut keys use the CTRL key.", nCount );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 7.00 或之后的版本。

@@ -20,6 +20,10 @@ Specifies the custom bar to close. This is the return value from the Editor\_Cus
 
 If the message succeeds, the return value is TRUE. If the message fails, the return value is FALSE.
 
+## Examples
+
+For an example, see [Custom Bar (Tutorial)](../tutorial/custom_bar).
+
 ## Version
 
 Supported on EmEditor Professional Version 6.00 or later.

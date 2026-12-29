@@ -47,3 +47,17 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 プログラムが開始された場合、0 以外を返します。FLAG\_STDIN が指定されている場合は、実行中のプログラムにテキストが送られた場合に 0 以外を返します。それ以外の場合は 0 を返します。以前に開始したプログラムがまだ実行中で、FLAG\_STDIN が指定されていない場合、EmEditor はまずそのプログラムを終了します。その際、確認のプロンプトが有効であればユーザーに確認し、ユーザーがキャンセルすると 0 を返します。
+
+## 例
+
+次の例では、コマンドを実行し、その出力をアウトプット バーに表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_OutputString( hwndView, NULL, FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+	Editor_OutputProcess( hwndView, NULL, L"cmd.exe /c ver", NULL, FLAG_WAIT_FINISHED | FLAG_INCLUDE_STDERR, GetOEMCP() );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

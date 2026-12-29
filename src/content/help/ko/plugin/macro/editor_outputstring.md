@@ -32,6 +32,21 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 메시지가 성공하면 반환 값은 0이 아닌 값입니다. 메시지가 실패하면 반환 값은 0입니다.
 
+## 예시
+
+다음 예시는 출력 모음에 한 줄을 쓰고 출력 모음을 엽니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"Lines: %Iu\r\n", Editor_GetLines( hwndView, POS_LOGICAL_W ) );
+	Editor_OutputString( hwndView, sz, FLAG_OPEN_OUTPUT );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor 버전 7.00 이상에서 지원됩니다.

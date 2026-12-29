@@ -69,6 +69,23 @@ HRESULT Editor_RunMacro( HWND hwnd, UINT nFlags, UINT nDefMacroLang, LPCWSTR psz
 | S\_EDIT\_TEMP | 存在一個巨集錯誤，但無法開啟原始碼來編輯因為原始碼不是一個文字檔案。呼叫方應當用被按照 pptErrorPos 參數提供的資訊設定的游標位置來開啟原始檔案。 |
 | E\_FAIL | 存在一個嚴重錯誤。 |
 
+## 範例
+
+以下範例會執行 V8 巨集，排序文件中的行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR pszMacro =
+		L"document.selection.SelectAll();\r\n"
+		L"const lines = document.selection.Text.split( \"\\r\\n\" );\r\n"
+		L"document.selection.Text = lines.sort().join( \"\\r\\n\" );\r\n";
+	Editor_RunMacro( hwndView, RUN_TEXT | MACRO_SYNC_ONLY, MACRO_LANG_V8, NULL, pszMacro, NULL, NULL, NULL, NULL );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 9.00 或之後的版本。

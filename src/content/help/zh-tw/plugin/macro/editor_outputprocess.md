@@ -47,3 +47,17 @@ BOOL Editor_OutputProcess( HWND hwnd, LPCWSTR pszAppName, LPCWSTR pszCmdLine, LP
 ## 返回值
 
 如果程式已啟動，返回值為非零值。使用 FLAG\_STDIN 時，如果文字已傳送到正在執行的程式，返回值為非零值。否則，返回值為零。如果先前啟動的程式仍在執行且未指定 FLAG\_STDIN，EmEditor 會先終止該程式（如果啟用了提示，會先詢問使用者）；如果使用者取消，返回值為零。
+
+## 範例
+
+以下範例會執行命令，並在輸出列中顯示其輸出。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_OutputString( hwndView, NULL, FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+	Editor_OutputProcess( hwndView, NULL, L"cmd.exe /c ver", NULL, FLAG_WAIT_FINISHED | FLAG_INCLUDE_STDERR, GetOEMCP() );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

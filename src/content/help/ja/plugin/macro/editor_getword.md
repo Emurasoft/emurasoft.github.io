@@ -26,6 +26,23 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 `nBufferSize` に 0 を指定した場合、バッファーに必要なサイズを文字単位で返します。 `nBufferSize`
 が 0 以外の場合は利用されません。
 
+## 例
+
+次の例では、カーソル位置の単語を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetWord( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // 単語がない
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetWord( hwndView, nSize, buf.data() );
+	MessageBoxW( hwndView, buf.data(), L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Version 10.00 以上で利用できます。

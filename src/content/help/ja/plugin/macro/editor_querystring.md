@@ -41,6 +41,22 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 コマンド ID が正しければ 0 以外を返します。それ以外の場合 0 を返します。
 
+## 例
+
+次の例では、最後に開いたファイルを表示します。`EEID_FILE_MRU_FILE1` は、最近使ったファイルの一覧の最初のコマンドです。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH] = { 0 };
+	if( Editor_QueryString( hwndView, EEID_FILE_MRU_FILE1, szPath ) && szPath[0] ){
+		MessageBoxW( hwndView, szPath, L"My Plug-in", MB_OK );
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

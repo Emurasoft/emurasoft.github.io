@@ -18,11 +18,11 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 
 `pszTitle`
 
-新規文書のタイトルを指定します。
+新規文書のタイトルを指定します。NULL は指定できません。
 
 `pszIconPath`
 
-パスと新規文書として使用したいアイコンのファイル名を指定します。
+パスと新規文書として使用したいアイコンのファイル名を指定します。アイコンがない場合は、空の文字列 (`L""`) を指定してください。NULL は指定できません。
 
 `pszConfig`
 
@@ -48,6 +48,35 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 ## 戻り値
 
 戻り値は新規文書の ID です。
+
+## 例
+
+次の例では、プラグインの文字列を新しいタブで開きます。ユーザーが文書を保存しても、EmEditor はファイルに書き込まず、`EVENT_TEMP_SAVING` で文字列をプラグインに送ります。
+
+```cpp
+static UINT s_nTempID = 0;
+static std::wstring s_strNote = L"Type a note here, and save it.";
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	// 文書がまだ開いている場合は表示する。
+	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
+	s_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+}
+
+void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
+{
+	if( nEvent & EVENT_TEMP_SAVING ){
+		TEMP_INFO* pInfo = (TEMP_INFO*)lParam;
+		if( pInfo->nID == s_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
+			s_strNote = pInfo->pszTempText;
+			Editor_SetStatusW( hwndView, L"The note was saved." );
+		}
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
 
 ## バージョン
 

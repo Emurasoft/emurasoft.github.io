@@ -33,6 +33,23 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 사용되지 않습니다.
 
+## 예시
+
+다음 예시는 현재 줄을 줄 선택으로 선택합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_VIEW, &pt );
+	Editor_SetSelTypeEx( hwndView, TRUE, SEL_TYPE_LINE | SEL_TYPE_KEYBOARD );
+	pt.y++;
+	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 5.00 이상에서 지원됩니다.

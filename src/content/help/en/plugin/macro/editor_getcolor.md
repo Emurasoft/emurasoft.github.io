@@ -56,6 +56,26 @@ Specifies a pointer to retrieve the style. It is one of the following values.
 
 The return value is TRUE if succeeded, or FALSE if failed.
 
+## Examples
+
+The following example displays the colors of normal text of the configuration.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	COLORREF clrText, clrBack;
+	int nAttr;
+	if( !Editor_GetColor( hwndView, FALSE, SMART_COLOR_NORMAL, &clrText, &clrBack, &nAttr ) )  return;
+	if( clrText == DEFAULT_COLOR )  clrText = GetSysColor( COLOR_WINDOWTEXT );
+	if( clrBack == DEFAULT_COLOR )  clrBack = GetSysColor( COLOR_WINDOW );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Text: #%02X%02X%02X, Background: #%02X%02X%02X", GetRValue( clrText ), GetGValue( clrText ), GetBValue( clrText ), GetRValue( clrBack ), GetGValue( clrBack ), GetBValue( clrBack ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 14.4 or later.

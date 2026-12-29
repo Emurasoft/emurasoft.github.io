@@ -40,6 +40,24 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 성공하면 `S_OK`를 반환합니다. 지정한 위치가 올바르지 않으면 `E_INVALIDARG`를 반환합니다.
 
+## 예시
+
+다음 예시는 현재 줄의 처음 3글자를 선택합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	pt.x = 0;
+	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, FALSE );
+	pt.x = 3;
+	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, TRUE );   // TRUE이면 선택 영역을 확장
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 버전 4.03 이상에서 지원됩니다. 단, POS\_SCROLL\_DONT\_CARE, POS\_SCROLL\_CENTER, POS\_SCROLL\_TOP 플래그는 버전 6.00 이상에서 지원됩니다. POS\_SCROLL\_ALWAYS는 버전 7.00.4 이상에서 지원됩니다.

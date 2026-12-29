@@ -34,9 +34,40 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | HIGHLIGHT\_CASE | 大文字と小文字を区別。 |
 | HIGHLIGHT\_RIGHT\_ALL | 行の右全部を強調。 |
 
+この文字は 0 の場合もあるため、空の文字列が必ずしもリストの終わりとは限りません。戻り値のサイズまで読み取ってください。
+
 ## 戻り値
 
 必要なバッファーのサイズが返されます。
+
+## 例
+
+次の例では、構成の強調表示する文字列を、アウトプット バーに表示します。各文字列の最初の文字は、色とオプションを表します。この文字は 0 の場合もあるため、ループは空の文字列ではなく、バッファーの終わりで終了します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const size_t cch = Editor_EnumHighlight( hwndView, NULL, 0 );
+	if( cch <= 1 )  return;   // 強調表示する文字列がない
+	std::vector<WCHAR> buf( cch );
+	Editor_EnumHighlight( hwndView, buf.data(), (UINT)cch );
+
+	std::wstring str;
+	LPCWSTR p = buf.data();
+	LPCWSTR pEnd = p + cch - 1;
+	while( p < pEnd ){
+		WCHAR szColor[20];
+		swprintf_s( szColor, L"Color %d: ", ( *p++ & HIGHLIGHT_COLOR_MASK ) + 1 );
+		str += szColor;
+		str += p;
+		str += L"\r\n";
+		p += wcslen( p ) + 1;
+	}
+	Editor_OutputString( hwndView, str.c_str(), FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
 
 ## バージョン
 

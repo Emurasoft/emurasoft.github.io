@@ -24,6 +24,28 @@ size_t Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 
 返回值是檢索組態清單的必需大小。
 
+## 範例
+
+以下範例會顯示所有組態的名稱。名稱之間以空字元分隔。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const size_t cch = Editor_EnumConfig( hwndView, NULL, 0 );
+	std::vector<WCHAR> buf( cch + 1 );
+	Editor_EnumConfig( hwndView, buf.data(), cch );
+
+	std::wstring str;
+	for( LPCWSTR p = buf.data(); *p; p += wcslen( p ) + 1 ){
+		str += p;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 6.00 或之後的版本。

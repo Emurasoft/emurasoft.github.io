@@ -20,6 +20,25 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 アクティブな文字列を取得するために必要なバッファーのサイズを、終端のヌル文字を含めて文字単位で返します。
 
+## 例
+
+次の例では、カーソル位置にある単語やリンクなどの文字列を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[1024] = { 0 };
+	ACTIVE_STRING_INFO asi = { 0 };
+	asi.cbSize = sizeof( asi );
+	asi.pBuf = sz;
+	asi.cchBuf = _countof( sz );
+	Editor_GetActiveString( hwndView, &asi );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 16.9 以上で利用できます。

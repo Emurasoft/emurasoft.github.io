@@ -80,6 +80,20 @@ anColumns で指定した列の数を指定します。
 
 失敗すると負の値を返します。
 
+## 例
+
+次の例では、CSV 文書の最初の列を、空白の位置で複数の列に分割します。列の番号は 0 から始まります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int aColumns[] = { 0 };
+	Editor_SplitColumn( hwndView, COLUMN_SPLIT_TO_COLUMNS, 0, aColumns, _countof( aColumns ), 0, L" ", L"" );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 19.9 以上で利用できます。

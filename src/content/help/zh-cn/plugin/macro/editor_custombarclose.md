@@ -20,6 +20,10 @@ BOOL Editor_CustomBarClose( HWND hwnd, UINT nCustomBarID );
 
 如果消息成功，返回值为非零值。如果该消息不成功，返回值为零。
 
+## 示例
+
+有关示例，请参阅[自定义分栏 (教程)](../tutorial/custom_bar)。
+
 ## 支持版本
 
 支持 EmEditor 6.00 或之后的版本。

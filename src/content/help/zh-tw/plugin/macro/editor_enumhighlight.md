@@ -32,9 +32,40 @@ size_t Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 | HIGHLIGHT\_CASE | 符合大小寫。 |
 | HIGHLIGHT\_RIGHT\_ALL | 醒目提示單字與其右側區域。 |
 
+此字元可能為 0，因此空字串不一定是清單的結尾。請讀取到傳回的大小為止。
+
 ## 返回值
 
 返回值是檢索醒目提示字串清單的必需大小。
+
+## 範例
+
+以下範例會將組態中醒目提示的字串寫入輸出列。每個字串的第一個字元包含顏色和選項。此字元可能為 0，因此迴圈會在緩衝區的結尾結束，而不是在空字串處結束。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const size_t cch = Editor_EnumHighlight( hwndView, NULL, 0 );
+	if( cch <= 1 )  return;   // 沒有醒目提示的字串
+	std::vector<WCHAR> buf( cch );
+	Editor_EnumHighlight( hwndView, buf.data(), (UINT)cch );
+
+	std::wstring str;
+	LPCWSTR p = buf.data();
+	LPCWSTR pEnd = p + cch - 1;
+	while( p < pEnd ){
+		WCHAR szColor[20];
+		swprintf_s( szColor, L"Color %d: ", ( *p++ & HIGHLIGHT_COLOR_MASK ) + 1 );
+		str += szColor;
+		str += p;
+		str += L"\r\n";
+		p += wcslen( p ) + 1;
+	}
+	Editor_OutputString( hwndView, str.c_str(), FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
 
 ## 支援版本
 

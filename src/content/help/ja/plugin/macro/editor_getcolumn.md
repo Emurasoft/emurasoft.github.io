@@ -19,3 +19,28 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 成功すると、テキストを取得するのに必要なバッファーのサイズを終端 Null 文字を含めて文字単位で返します。失敗すると負の値になります。戻り値は、テキストを取得するのに必要な正確な値より大きくなることがあります。
+
+## 例
+
+次の例では、CSV 文書の最初の列のセルを表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	COLUMN_STRUCT cs = { 0 };
+	cs.cbSize = sizeof( cs );
+	cs.iColumn = 0;   // 最初の列
+	cs.pszDelimiter = L"\n";
+	cs.flags = CELL_INCLUDE_NONE | USE_HGLOBAL;
+	if( FAILED( Editor_GetColumn( hwndView, &cs ) ) || cs.hGlobalData == NULL )  return;
+
+	LPCWSTR pszText = (LPCWSTR)GlobalLock( cs.hGlobalData );
+	if( pszText != NULL ){
+		MessageBoxW( hwndView, pszText, L"My Plug-in", MB_OK );
+		GlobalUnlock( cs.hGlobalData );
+	}
+	GlobalFree( cs.hGlobalData );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

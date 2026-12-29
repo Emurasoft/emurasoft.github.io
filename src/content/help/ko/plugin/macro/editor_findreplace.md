@@ -68,6 +68,24 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 검색한 문자열을 찾으면 S\_OK를, 찾지 못하면 S\_FALSE를 반환합니다. 오류가 발생하면 반환 값은 음수 값입니다. 음수 값에는 사용자가 검색을 취소한 경우의 E\_ABORT와 심각한 오류가 발생한 경우의 E\_FAIL이 있습니다. 구조체의 `cbSize` 멤버가 올바르지 않거나 FLAG\_REPLACE\_ALL 없이 일괄 바꾸기를 지정한 경우에도 E\_FAIL을 반환합니다. 지정한 플래그를 함께 사용할 수 없으면 E\_INVALIDARG를 반환합니다.
 
+## 예시
+
+다음 예시는 정규식으로 모든 줄 끝의 공백과 탭을 제거하고, 바꾼 개수를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	UINT64 nCount = 0;
+	const HRESULT hr = Editor_FindReplace( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_REG_EXP | FLAG_FIND_NO_PROMPT, L"[ \\t]+$", L"", &nCount, NULL );
+	if( FAILED( hr ) )  return;
+	WCHAR sz[80];
+	swprintf_s( sz, L"%llu lines were changed.", nCount );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 버전 15.7 이상에서 지원됩니다.

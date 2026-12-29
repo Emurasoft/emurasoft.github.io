@@ -19,3 +19,22 @@ FALSE を指定すると、それ以降、再び TRUE を指定して呼び出�
 ## 戻り値
 
 戻り値は利用されません。
+
+## 例
+
+次の例では、1,000 行を挿入します。すべての行を挿入するまでウィンドウを再描画しないため、処理が速くなります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Redraw( hwndView, FALSE );
+	for( int i = 1; i <= 1000; i++ ){
+		WCHAR sz[40];
+		swprintf_s( sz, L"Line %d\r\n", i );
+		Editor_InsertW( hwndView, sz );
+	}
+	Editor_Redraw( hwndView, TRUE );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

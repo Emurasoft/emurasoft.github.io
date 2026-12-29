@@ -30,6 +30,8 @@ lParam = (LPARAM) (LPWSTR) pBuf;
 | HIGHLIGHT\_CASE | 匹配大小写。 |
 | HIGHLIGHT\_RIGHT\_ALL | 高亮单词与其右侧区域。 |
 
+该字符可能为 0，因此空字符串不一定是列表的末尾。请读取到返回的大小为止。
+
 ## 返回值
 
 返回值是检索高亮字符串列表的必需大小。

@@ -24,3 +24,21 @@ BOOL Editor_SaveFileW( HWND hwnd, BOOL bReplace, LPWSTR szFileName );
 ## 返回值
 
 如果消息成功，返回值不是零。如果消息不成功，返回值是零。
+
+## 示例
+
+下面的示例将文档的副本保存到 `Temp` 文件夹。文档的名称保持不变。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	GetTempPathW( _countof( szPath ), szPath );
+	wcscat_s( szPath, L"copy.txt" );   // GetTempPathW() 会在末尾添加反斜杠
+	if( !Editor_SaveFileW( hwndView, FALSE, szPath ) ){
+		MessageBoxW( hwndView, L"The copy could not be saved.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

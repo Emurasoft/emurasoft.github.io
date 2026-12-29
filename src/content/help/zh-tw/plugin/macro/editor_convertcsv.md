@@ -39,6 +39,19 @@ HRESULT Editor_ConvertCsv( HWND hwnd, int iDestMode, UINT nFlags = 0, int nSepCo
 
 返回值是 HRESULT：如果訊息成功，為 S\_OK (0)，如果失敗，則為錯誤值。
 
+## 範例
+
+以下範例會將 CSV 文件轉換為以 Tab 分隔的值 (TSV)。在預設設定中，第一個格式以逗號分隔，第二個格式以 Tab 分隔。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ConvertCsv( hwndView, 2 );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 19.8 或之後的版本。

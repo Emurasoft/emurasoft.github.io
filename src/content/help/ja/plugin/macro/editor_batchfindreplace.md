@@ -58,6 +58,36 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 文字列が見つかった場合は S\_OK を返します。見つからない場合は S\_FALSE を返します。エラーが発生すると、戻り値は負の数になります。負の値には、次の値が含まれます。ユーザーが検索を中止すると、E\_ABORT を返し、致命的なエラーが発生すると E\_FAIL を返します。構造体の `cbSize` フィールドが正しくない場合、または FLAG\_REPLACE\_ALL を指定しないで一括置換を指定した場合も、E\_FAIL を返します。指定したフラグを同時に使用できない場合は、E\_INVALIDARG を返します。
 
+## 例
+
+次の例では、3 つの単語を一度に置換します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR aPairs[][2] = {
+		{ L"colour", L"color" },
+		{ L"centre", L"center" },
+		{ L"grey", L"gray" },
+	};
+	FIND_REPLACE_INFO aInfo[_countof( aPairs )] = { 0 };
+	for( int i = 0; i < _countof( aPairs ); i++ ){
+		aInfo[i].cbSize = sizeof( FIND_REPLACE_INFO );
+		aInfo[i].nFlags = FLAG_FIND_CASE | FLAG_FIND_ONLY_WORD;
+		aInfo[i].pszFind = aPairs[i][0];
+		aInfo[i].pszReplace = aPairs[i][1];
+	}
+	UINT64 nCount = 0;
+	Editor_BatchFindReplace( hwndView, aInfo, _countof( aInfo ), FLAG_REPLACE_ALL | FLAG_FIND_NO_PROMPT, &nCount );
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%llu words were replaced.", nCount );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 19.9 以上で利用できます。

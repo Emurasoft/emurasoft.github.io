@@ -21,6 +21,23 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 指定する論理行のアウトラインのレベルを返します。エラーが発生すると -1 を返します。非常に大きな文書 (EI\_IS\_LARGE\_DOC が TRUE を返す文書) の場合もエラーになります。
 
+## 例
+
+次の例では、カーソルのある行のアウトラインのレベルを表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Level: %d", Editor_GetOutlineLevel( hwndView, pt.y ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 6.00 以上で利用できます。

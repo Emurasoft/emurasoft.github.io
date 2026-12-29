@@ -26,6 +26,28 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 必要なバッファーのサイズが返されます。
 
+## 例
+
+次の例では、すべての構成の名前を表示します。名前はヌル文字で区切られています。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const size_t cch = Editor_EnumConfig( hwndView, NULL, 0 );
+	std::vector<WCHAR> buf( cch + 1 );
+	Editor_EnumConfig( hwndView, buf.data(), cch );
+
+	std::wstring str;
+	for( LPCWSTR p = buf.data(); *p; p += wcslen( p ) + 1 ){
+		str += p;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 6.00 以上で利用できます。

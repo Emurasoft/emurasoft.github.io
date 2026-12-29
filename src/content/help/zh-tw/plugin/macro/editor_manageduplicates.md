@@ -92,6 +92,23 @@ HRESULT Editor_ManageDuplicates( HWND hwnd, UINT nFlags, int nNumOfColumns, int*
 
 返回 HRESULT 值。0 或正值表示成功，負值表示失敗。
 
+## 範例
+
+以下範例會刪除重複行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	INT_PTR nFound = 0;
+	Editor_ManageDuplicates( hwndView, 0, 0, NULL, &nFound );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Id lines were deleted.", nFound );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional Version 16.4 或之後的版本。

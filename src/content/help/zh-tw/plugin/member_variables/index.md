@@ -6,7 +6,7 @@
 | --- | --- |
 | **識別碼** | **說明** |
 | \_IDS\_NAME | 在「自訂外掛程式」視窗中顯示為「名稱」。 |
-| \_IDS\_MENU | 顯示在工具 \> 外掛程式功能表中。 |
+| \_IDS\_MENU | 顯示在**外掛程式**功能表中。 |
 | \_IDS\_STATUS | 顯示在外掛程式工具列的工具提示中。 |
 | \_IDS\_VER | 在「自訂外掛程式」視窗中顯示為「版本」。 |
 | \_USE\_LOC\_DLL | 指定從何處載入當地語系化的資源。LOC\_USE\_PLUGIN\_DLL (0): 外掛程式 DLL 中的資源。LOC\_USE\_LOC\_DLL (1): 包含多語言使用者介面資源的獨立 DLL，放置在外掛程式的 mui 子資料夾中。LOC\_USE\_EMEDLOC\_DLL (2): EmEditor 語言 DLL (emedloc.dll)。 |
@@ -25,4 +25,4 @@
 | \_MIN\_EE\_VERSION | 支援的 EmEditor 最舊版本號 \* 1000。EmEditor 不使用。 |
 | \_SUPPORT\_EE\_PRO | 如果支援 EmEditor Professional，則為 TRUE。EmEditor 不使用。 |
 | \_SUPPORT\_EE\_STD | 如果支援 EmEditor Standard，則為 TRUE。EmEditor 不使用。 |
-| \_USE\_CUSTOM\_BAR | 如果外掛程式顯示自訂分欄，則為 TRUE。該外掛程式會與其他分欄一起列在[自訂欄選項](../../cmd/window/pane_menu)功能表中。 |
+| \_USE\_CUSTOM\_BAR | 如果外掛程式顯示自訂列，則為 TRUE。該外掛程式會與其他分欄一起列在[自訂欄選項](../../cmd/window/pane_menu)功能表中。 |

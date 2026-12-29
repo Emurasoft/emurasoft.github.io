@@ -27,6 +27,21 @@ Specifies that the destination return type (CR only, LF only or both CR and LF) 
 
 The return value is not used.
 
+## Examples
+
+The following example inserts today's date at the cursor position.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szDate[80];
+	GetDateFormatEx( LOCALE_NAME_USER_DEFAULT, DATE_SHORTDATE, NULL, NULL, szDate, _countof( szDate ), NULL );
+	Editor_InsertW( hwndView, szDate );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 The bKeepDestReturnType flag is supported on EmEditor Version 7.00 or later.

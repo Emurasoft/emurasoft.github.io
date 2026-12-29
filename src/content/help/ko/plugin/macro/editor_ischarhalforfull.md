@@ -37,3 +37,28 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 (2) `nScalar`가 반각 문자이면 1을 반환하고, `nScalar`가 전각 문자이면 2를 반환합니다. 지정한 문자가 문자 위치를 진행시키지 않으면 0을 반환할 수 있습니다.
 
 (3) 지정한 문자열과 길이의 너비 합계를 반환합니다.
+
+## 예시
+
+다음 예시는 커서 위치에 있는 문자의 너비를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	GET_LINE_INFO gli = { 0 };
+	gli.flags = FLAG_LOGICAL;
+	gli.yLine = pt.y;
+	gli.cch = Editor_GetLineW( hwndView, &gli, NULL );
+	std::vector<WCHAR> buf( gli.cch + 1 );
+	Editor_GetLineW( hwndView, &gli, buf.data() );
+	if( buf[pt.x] == L'\0' )  return;   // 줄의 끝
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"The width is %d.", Editor_IsCharHalfOrFull( hwndView, buf[pt.x] ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

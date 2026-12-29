@@ -68,6 +68,24 @@ Specifies the window handle of the view or frame of EmEditor.
 
 Returns S\_OK if the searched string is found, S\_FALSE if not found. The return value is a negative value if an error occurs. The negative value includes E\_ABORT if a user cancels the search, and E\_FAIL if a fatal error occurs. E\_FAIL is also returned if the `cbSize` member of a structure is not valid, or if a batch replace is specified without FLAG\_REPLACE\_ALL. E\_INVALIDARG is returned if the specified flags cannot be used together.
 
+## Examples
+
+The following example removes the spaces and tabs at the end of all lines with a regular expression, and displays the number of replacements.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	UINT64 nCount = 0;
+	const HRESULT hr = Editor_FindReplace( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_REG_EXP | FLAG_FIND_NO_PROMPT, L"[ \\t]+$", L"", &nCount, NULL );
+	if( FAILED( hr ) )  return;
+	WCHAR sz[80];
+	swprintf_s( sz, L"%llu lines were changed.", nCount );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 15.7 or later.

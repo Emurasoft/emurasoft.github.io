@@ -20,6 +20,20 @@ BOOL Editor_OutputDir( HWND hwnd, LPCWSTR pszCurrDir );
 
 不使用返回值。
 
+## 範例
+
+以下範例會將編譯器的訊息寫入輸出列。檔案名稱不含路徑，因此需要設定目前的目錄，才能按兩下跳至檔案。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_OutputDir( hwndView, L"C:\\Projects\\Hello" );
+	Editor_OutputString( hwndView, L"main.cpp(12): error C2065: 'x': undeclared identifier\r\n", FLAG_OPEN_OUTPUT );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 7.00 或之後的版本。

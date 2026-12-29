@@ -52,6 +52,19 @@ LRESULT Editor_ExtractFrequent( HWND hwnd, UINT nType, UINT nNumOfLines, UINT iC
 
 如果發生錯誤，則返回值為負。
 
+## 範例
+
+以下範例會在新文件中列出最常出現的 10 個單字。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ExtractFrequent( hwndView, FREQ_TYPE_WORDS, 10, 0, 0, L"" );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 21.9 或之後的版本。

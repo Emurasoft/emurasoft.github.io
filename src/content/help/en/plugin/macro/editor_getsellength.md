@@ -20,6 +20,21 @@ Specifies the maximum length. If the length exceeds this value, this value is re
 
 The return value is the length of the selected text.
 
+## Examples
+
+The following example displays the number of selected characters on the status bar.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu characters are selected.", Editor_GetSelLength( hwndView ) );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 26.1 or later.

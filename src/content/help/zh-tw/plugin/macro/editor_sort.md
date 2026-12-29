@@ -72,6 +72,22 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 
 返回 HRESULT 值。0 或正值表示成功，負值表示失敗。
 
+## 範例
+
+以下範例會將 CSV 文件依第二欄的數字從大到小排序。標題不會排序。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	COLUMN_INFO ci = { 0 };
+	ci.iCol = 1;            // 第二欄
+	ci.nFlags = SORT_NUM;   // 若要從小到大排序，請加上 SORT_ASCEND
+	Editor_Sort( hwndView, SORT_STABLE, L"", 1, &ci, NULL );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional Version 16.4 或之後的版本。

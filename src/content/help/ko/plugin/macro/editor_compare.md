@@ -75,6 +75,22 @@ nFlags 매개 변수에 COMPARE\_GENERATE\_REPORT를 지정하면 EmEditor는 �
 | S\_MATCHED | 두 문서가 동일합니다. |
 | S\_MATCHED\_IGNORED | 무시한 부분을 제외하면 두 문서가 동일합니다. |
 
+## 예시
+
+다음 예시는 창의 처음 두 문서를 비교합니다. 탭이 사용하도록 설정되어 있어야 합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nFlags = COMPARE_TILE_VERT | COMPARE_SYNC_SCROLL_VERT | COMPARE_QUALITY_DEF;
+	if( FAILED( Editor_Compare( hwndView, nFlags, L":1", L":2", NULL ) ) ){
+		Editor_SetStatusW( hwndView, L"The documents cannot be compared." );
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 17.7 이상에서 지원됩니다.

@@ -85,6 +85,23 @@ int Editor_Join( HWND hwnd, UINT nFlags, LPCWSTR pszDocument1, LPCWSTR pszColumn
 | E\_ABORT | 被用户中止。 |
 | E\_FAIL | 未指定的错误。 |
 
+## 示例
+
+下面的示例按第一列联接窗口中的前两个文档。必须启用标签页。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int iDocument3 = 0;
+	const int nLines = Editor_Join( hwndView, DEF_JOIN_FLAG | JOIN_FLAG_INCLUDE_ALL_1, L":1", L":1", L":2", L":1", L":1>:1,:1>:2,:2>:2", L"", 0, &iDocument3 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Result: %d", nLines );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 14.8 或之后的版本。

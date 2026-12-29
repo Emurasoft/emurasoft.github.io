@@ -24,3 +24,21 @@ Specifies that the destination return type (CR only, LF only or both CR and LF) 
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example puts double quotation marks around the selected text.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetSelTextW( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // nothing is selected
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetSelTextW( hwndView, nSize, buf.data() );
+	const std::wstring str = std::wstring( L"\"" ) + buf.data() + L"\"";
+	Editor_InsertStringW( hwndView, str.c_str() );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

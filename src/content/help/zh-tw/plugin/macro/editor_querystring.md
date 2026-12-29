@@ -41,6 +41,22 @@ BOOL Editor_QueryString( HWND hwnd, UINT nCmdID, LPWSTR psz, BOOL bShortTitle = 
 
 如果命令 ID 有效，返回值是非零。否則的話，返回值是零。
 
+## 範例
+
+以下範例會顯示上次開啟的檔案。`EEID_FILE_MRU_FILE1` 是最近使用的文件清單的第一個命令。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH] = { 0 };
+	if( Editor_QueryString( hwndView, EEID_FILE_MRU_FILE1, szPath ) && szPath[0] ){
+		MessageBoxW( hwndView, szPath, L"My Plug-in", MB_OK );
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 7.00 或之後的版本。

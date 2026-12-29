@@ -29,3 +29,23 @@ If `iSel` is -1, the return value is the number of selections.
 Otherwise, TRUE if the specified selection information is retrieved. The
 return value is FALSE if the selection is not multiple selection mode or an
 error occurs in the function.
+
+## Examples
+
+The following example displays the number of selections, and the line where the first one begins.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nCount = Editor_GetMultiSel( hwndView, (UINT_PTR)-1, NULL );
+	if( nCount == 0 )  return;   // no multiple selections
+	SEL_INFO si = { 0 };
+	si.cbSize = sizeof( si );
+	Editor_GetMultiSel( hwndView, 0, &si );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu selections. The first one begins on line %Id.", nCount, si.ptStart.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

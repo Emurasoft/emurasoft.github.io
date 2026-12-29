@@ -23,3 +23,21 @@ void Editor_LogicalToView( HWND hwnd, POINT_PTR* pptLogical, POINT_PTR* pptView 
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會以邏輯坐標和顯示坐標顯示游標所在的行。如果有換行顯示的行，兩者會有所不同。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR ptLogical, ptView;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &ptLogical );
+	Editor_LogicalToView( hwndView, &ptLogical, &ptView );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Logical line: %Id, display line: %Id", ptLogical.y + 1, ptView.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

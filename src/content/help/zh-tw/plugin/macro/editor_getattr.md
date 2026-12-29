@@ -21,6 +21,25 @@ BOOL Editor_GetAttr( HWND hwnd, ATTR_INFO* pAI );
 
 返回值是 TRUE 如果成功，或 FALSE 如果不成功。
 
+## 範例
+
+以下範例會顯示游標是否位於註解中。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	ATTR_INFO ai = { 0 };
+	ai.cbSize = sizeof( ai );
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &ai.ptLogical );
+	ai.nFlags = AI_NEED_ALL;
+	if( Editor_GetAttr( hwndView, &ai ) ){
+		MessageBoxW( hwndView, ( ai.nAttr & ATTR_COMMENT ) ? L"This is a comment." : L"This is not a comment.", L"My Plug-in", MB_OK );
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 9.00 或之後的版本。

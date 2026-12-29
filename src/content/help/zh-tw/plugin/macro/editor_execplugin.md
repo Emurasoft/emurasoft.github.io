@@ -48,6 +48,22 @@ HRESULT Editor_ExecPlugin( HWND hwnd, LPCWSTR pszName, LONG nFlags, WPARAM wPara
 
 如果外掛程式已執行，返回值為 S\_OK。如果找不到外掛程式，返回值為 E\_CANNOT\_FIND\_PLUGIN。如果指定 PLUGIN\_FLAG\_USER\_MSG 而外掛程式沒有匯出 PlugInProc 函式，返回值為 E\_NOTIMPL。
 
+## 範例
+
+以下範例會執行字數統計外掛程式，如果找不到該外掛程式，則顯示訊息。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const HRESULT hr = Editor_ExecPlugin( hwndView, L"WordCount.dll", PLUGIN_FLAG_EXEC_COMMAND, 0, 0, NULL );
+	if( hr == E_CANNOT_FIND_PLUGIN ){
+		MessageBoxW( hwndView, L"The plug-in is not found.", L"My Plug-in", MB_OK );
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional Version 15.5 或之後的版本。

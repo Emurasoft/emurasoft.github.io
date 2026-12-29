@@ -31,3 +31,18 @@ void Editor_GetSelEnd( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例将光标移动到选区的末尾，并取消选择。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetSelEnd( hwndView, POS_LOGICAL_W, &pt );
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

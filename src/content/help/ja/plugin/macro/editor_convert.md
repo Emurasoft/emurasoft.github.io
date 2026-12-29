@@ -115,6 +115,19 @@ FLAG\_CONVERT\_CUSTOM が指定されている場合、変換する個々の文�
 
 成功すると 0 以外を返します。失敗すると 0 を返します。
 
+## 例
+
+次の例では、選択した文字列を大文字に変換します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Convert( hwndView, FLAG_MAKE_UPPER );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 22.1 以上で利用できます。

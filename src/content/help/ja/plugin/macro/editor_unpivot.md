@@ -32,6 +32,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 失敗すると負の値を返します。
 
+## 例
+
+次の例では、表の 2 列目から 4 列目までを、`Month` と `Count` の列を持つ行に変換します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Unpivot( hwndView, L"2-4", L"Month", L"Count", 0 );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 21.4 以上で利用できます。

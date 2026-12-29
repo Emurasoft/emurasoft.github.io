@@ -27,6 +27,28 @@ The return value can be a combination of the following values if the message suc
 | S\_FILL\_SERIES | Extends the values in the source range into the target range as a series. |
 | S\_FILL\_FLASH | Performs the Flash Fill action, i.e. extends the values from the source range into the target range based on the detected pattern. This flag is valid only for the vertical direction. |
 
+## Examples
+
+The following example fills the first column of the lines 2 to 6 of a CSV document with a series that begins at the first cell. The document must be in the cell selection mode.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Info( hwndView, EI_SET_CELL_MODE, TRUE );
+	AUTOFILL_INFO ai = { 0 };
+	ai.cbSize = sizeof( ai );
+	ai.ptSrcCellStart = { 0, 0 };
+	ai.ptSrcCellEnd = { 0, 0 };
+	ai.ptDestCellStart = { 0, 1 };
+	ai.ptDestCellEnd = { 0, 5 };
+	ai.dwFlags = FLAG_FILL_SERIES;
+	ai.nIncrement = 1;
+	Editor_AutoFill( hwndView, &ai );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Version 17.5 or later.

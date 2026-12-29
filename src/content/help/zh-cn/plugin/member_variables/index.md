@@ -6,7 +6,7 @@
 | --- | --- |
 | **标识名** | **说明** |
 | \_IDS\_NAME | 在“自定义插件”窗口中显示为“名称”。 |
-| \_IDS\_MENU | 显示在工具 \> 插件菜单中。 |
+| \_IDS\_MENU | 显示在 **插件** 菜单中。 |
 | \_IDS\_STATUS | 显示在插件工具栏的工具提示中。 |
 | \_IDS\_VER | 在“自定义插件”窗口中显示为“版本”。 |
 | \_USE\_LOC\_DLL | 指定从何处加载本地化资源。LOC\_USE\_PLUGIN\_DLL (0)：插件 DLL 中的资源。LOC\_USE\_LOC\_DLL (1)：包含多语言用户界面资源的独立 DLL，放置在插件的 mui 子文件夹中。LOC\_USE\_EMEDLOC\_DLL (2)：EmEditor 语言 DLL (emedloc.dll)。 |

@@ -83,6 +83,19 @@ COLUMN\_MOVE 또는 COLUMN\_COPY를 지정한 경우, 열을 그 앞으로 이�
 
 반환 값은 HRESULT입니다. 메시지가 성공하면 S\_OK (0)이고, 실패하면 오류 값입니다.
 
+## 예시
+
+다음 예시는 CSV 문서의 세 번째 열을 첫 번째 열 앞으로 이동합니다. 대부분의 다른 함수와 달리 열 번호는 1부터 시작합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_EditColumn( hwndView, COLUMN_MOVE, 3, 3, 1, NULL );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 버전 19.7 이상에서 지원됩니다.

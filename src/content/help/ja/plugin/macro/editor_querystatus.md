@@ -24,3 +24,20 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 実行可能な状態なら 0 以外を返します。実行可能でなければ 0 を返します。
+
+## 例
+
+次の例では、\[記号\] がオフの場合にオンにします。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	BOOL bChecked = FALSE;
+	const BOOL bEnabled = Editor_QueryStatus( hwndView, EEID_VIEW_MARKS, &bChecked );
+	if( bEnabled && !bChecked ){
+		Editor_ExecCommand( hwndView, EEID_VIEW_MARKS );
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

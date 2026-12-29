@@ -32,3 +32,20 @@ UINT_PTR Editor_LineFromChar( HWND hwnd, int nLogical, UINT_PTR nSerialIndex );
 ## 返回值
 
 返回值是從零開始的、包含由 `nSerialIndex` 指定的字元索引的行號。
+
+## 範例
+
+以下範例會顯示文件中第 1,000 個字元所在行的編號。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	// 兩個編號都從 0 開始。
+	const UINT_PTR y = Editor_LineFromChar( hwndView, POS_LOGICAL_W, 999 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"The 1,000th character is on line %Iu.", y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

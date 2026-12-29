@@ -66,6 +66,32 @@ If the function succeeds, the return value is ERROR\_SUCCESS.
 
 If the function fails, the return value is a nonzero error code defined in Winerror.h.
 
+## Examples
+
+The following example counts how many times the plug-in was run. The number is kept after EmEditor is closed.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPlugin[MAX_PATH];
+	if( !GetModuleFile( szPlugin ) )  return;
+
+	DWORD dwCount = 0;
+	DWORD cb = sizeof( dwCount );
+	if( Editor_RegQueryValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Count", REG_DWORD, (BYTE*)&dwCount, &cb, 0 ) != ERROR_SUCCESS ){
+		dwCount = 0;   // the value does not exist yet
+	}
+	dwCount++;
+	Editor_RegSetValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Count", REG_DWORD, (const BYTE*)&dwCount, sizeof( dwCount ), 0 );
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"This plug-in was run %u times.", dwCount );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Version 7.00 or later.

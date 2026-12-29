@@ -44,6 +44,19 @@ HRESULT Editor_Numbering( HWND hwnd, LPCWSTR pszFirst, LPCWSTR pszInc, INT64 nMa
 
 返回值是 HRESULT：如果消息成功，则为 S\_OK (0)；如果失败，则为错误值。
 
+## 示例
+
+下面的示例在光标处插入从 `001` 到 `010` 的十个编号，每行一个。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Numbering( hwndView, L"001", L"1", 10, NUM_FLAG_DECIMAL );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional 19.1 或之后的版本。

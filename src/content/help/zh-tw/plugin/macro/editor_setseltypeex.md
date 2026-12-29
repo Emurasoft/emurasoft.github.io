@@ -34,6 +34,23 @@ void Editor_SetSelTypeEx( HWND hwnd, BOOL bNeedAlways, UINT nSelType );
 
 不使用。
 
+## 範例
+
+以下範例會以行選取的方式選取目前的行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_VIEW, &pt );
+	Editor_SetSelTypeEx( hwndView, TRUE, SEL_TYPE_LINE | SEL_TYPE_KEYBOARD );
+	pt.y++;
+	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 5.00 或之後的版本。

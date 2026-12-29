@@ -23,3 +23,25 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 지정한 선택 영역 정보를 설정하면 TRUE입니다. 선택 영역이 다중 선택 모드가 아니거나 함수에서 오류가 발생하면 반환 값은 FALSE입니다.
+
+## 예시
+
+다음 예시는 여러 선택 영역을 각각 한 글자씩 줄입니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nCount = Editor_GetMultiSel( hwndView, (UINT_PTR)-1, NULL );
+	for( UINT_PTR i = 0; i < nCount; i++ ){
+		SEL_INFO si = { 0 };
+		si.cbSize = sizeof( si );
+		if( Editor_GetMultiSel( hwndView, i, &si ) && si.ptEnd.x > si.ptStart.x ){
+			si.ptEnd.x--;
+			si.ptCaret = si.ptEnd;
+			Editor_SetMultiSel( hwndView, i, &si );
+		}
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

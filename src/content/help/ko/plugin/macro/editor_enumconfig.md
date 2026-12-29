@@ -24,6 +24,28 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 구성 목록을 가져오는 데 필요한 크기입니다.
 
+## 예시
+
+다음 예시는 모든 구성의 이름을 표시합니다. 이름은 null 문자로 구분됩니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const size_t cch = Editor_EnumConfig( hwndView, NULL, 0 );
+	std::vector<WCHAR> buf( cch + 1 );
+	Editor_EnumConfig( hwndView, buf.data(), cch );
+
+	std::wstring str;
+	for( LPCWSTR p = buf.data(); *p; p += wcslen( p ) + 1 ){
+		str += p;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 버전 6.00 이상에서 지원됩니다.

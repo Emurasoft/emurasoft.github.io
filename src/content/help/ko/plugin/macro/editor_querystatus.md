@@ -23,3 +23,20 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 명령이 성공하면 반환 값은 0이 아닌 값입니다. 명령이 성공하지 못하면 반환 값은 0입니다.
+
+## 예시
+
+다음 예시는 **편집 기호**가 꺼져 있으면 켭니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	BOOL bChecked = FALSE;
+	const BOOL bEnabled = Editor_QueryStatus( hwndView, EEID_VIEW_MARKS, &bChecked );
+	if( bEnabled && !bChecked ){
+		Editor_ExecCommand( hwndView, EEID_VIEW_MARKS );
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

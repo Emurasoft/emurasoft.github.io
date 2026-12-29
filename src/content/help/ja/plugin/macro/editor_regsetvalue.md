@@ -61,6 +61,27 @@ lpData パラメーターで示された情報のサイズをバイト数で指�
 
 成功すると ERROR\_SUCCESS を返します。失敗すると Winerror.h で定義された 0 でないエラー コードになります。
 
+## 例
+
+次の例では、EmEditor の設定に文字列を保存します。フレームワークの関数 `GetModuleFile()` は、プラグインの名前を返します。この名前によって、ほかのプラグインの設定と区別されます。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPlugin[MAX_PATH];
+	if( !GetModuleFile( szPlugin ) )  return;
+	LPCWSTR pszValue = L"Hello";
+	Editor_RegSetValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Greeting", REG_SZ, (const BYTE*)pszValue, (DWORD)( wcslen( pszValue ) + 1 ) * sizeof( WCHAR ), 0 );
+
+	WCHAR sz[80] = { 0 };
+	DWORD cb = sizeof( sz );
+	Editor_RegQueryValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Greeting", REG_SZ, (BYTE*)sz, &cb, 0 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Version 7.00 以上で利用できます。

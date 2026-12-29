@@ -19,3 +19,22 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 반환 값은 사용되지 않습니다.
+
+## 예시
+
+다음 예시는 1,000줄을 삽입합니다. 모든 줄을 삽입할 때까지 창을 다시 그리지 않으므로 더 빠릅니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Redraw( hwndView, FALSE );
+	for( int i = 1; i <= 1000; i++ ){
+		WCHAR sz[40];
+		swprintf_s( sz, L"Line %d\r\n", i );
+		Editor_InsertW( hwndView, sz );
+	}
+	Editor_Redraw( hwndView, TRUE );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

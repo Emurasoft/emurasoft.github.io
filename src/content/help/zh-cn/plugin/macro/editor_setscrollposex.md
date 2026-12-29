@@ -24,6 +24,24 @@ void Editor_SetScrollPosEx( HWND hwnd, POINT_PTR* pptPos, BOOL bCanMoveCursor );
 
 不使用返回值。
 
+## 示例
+
+下面的示例向下滚动一页。如果光标会位于窗口之外，则将其移动到窗口内。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	SIZE_PTR sizePage;
+	Editor_GetScrollPos( hwndView, &pt );
+	Editor_GetPageSize( hwndView, &sizePage );
+	pt.y += sizePage.cy;
+	Editor_SetScrollPosEx( hwndView, &pt, TRUE );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 5.00 或之后的版本。

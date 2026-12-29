@@ -21,3 +21,20 @@ unmodified.
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example inserts a line at the beginning of the document without changing the modified state.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const BOOL bModified = Editor_GetModified( hwndView );
+	POINT_PTR pt = { 0, 0 };
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	Editor_InsertW( hwndView, L"-- For review only --\r\n" );
+	Editor_SetModified( hwndView, bModified );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

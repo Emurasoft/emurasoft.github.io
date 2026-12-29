@@ -115,6 +115,19 @@ Specifies the locale used to sort. If this is empty, the locale specified in the
 If the message succeeds, the return value is nonzero. If the message fails,
 the return value is zero.
 
+## Examples
+
+The following example converts the selected text to uppercase.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Convert( hwndView, FLAG_MAKE_UPPER );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 22.1 or later.

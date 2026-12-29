@@ -31,6 +31,24 @@ combined with each other. Each of them can be combined with either SEL\_TYPE\_KE
 
 Not used.
 
+## Examples
+
+The following example starts a vertical selection at the cursor position and extends it to 2 lines down and 3 characters to the right.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_VIEW, &pt );
+	Editor_SetSelType( hwndView, SEL_TYPE_BOX );
+	pt.x += 3;
+	pt.y += 2;
+	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 3.00 or later.

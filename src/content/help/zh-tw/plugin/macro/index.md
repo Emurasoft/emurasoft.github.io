@@ -1,5 +1,7 @@
 # 內嵌函式
 
+這些函式在 `plugin.h` 中定義。大多數函式的頁面都有範例。[尋找合適的函式](../tutorial/find_function)依用途列出這些函式。
+
 | 內嵌函式 | 說明 |
 | --- | --- |
 | [Editor\_ActivateTemp](editor_activatetemp) | 啟用臨時文字。 |
@@ -12,8 +14,8 @@
 | [Editor\_Compare](editor_compare) | 比較兩個檔案。 |
 | [Editor\_Convert](editor_convert) | 轉換字元。 |
 | [Editor\_ConvertCsv](editor_convertcsv) | 轉換目前的文件的 CSV 格式。 |
-| [Editor\_CustomBarOpen](editor_custombaropen) | 開啟自訂顯示條。 |
-| [Editor\_CustomBarClose](editor_custombarclose) | 關閉自訂顯示條。 |
+| [Editor\_CustomBarOpen](editor_custombaropen) | 開啟自訂列。 |
+| [Editor\_CustomBarClose](editor_custombarclose) | 關閉自訂列。 |
 | [Editor\_DevToView](editor_devtoview) | 轉換指定位置的裝置 (用戶端) 坐標來顯示坐標。 |
 | [Editor\_DocGetConfigA](editor_docgetconfiga) | 用一個 ANSI 字串檢索選取的組態名稱。 |
 | [Editor\_DocGetConfigW](editor_docgetconfigw) | 為指定的文件檢索選取的組態名稱並把它作為一個 Unicode 字串。 |

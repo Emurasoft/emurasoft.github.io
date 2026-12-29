@@ -23,3 +23,25 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 指定した選択に関する情報を設定したら TRUE を返します。選択が複数選択モードでない場合、またはエラーが発生すると、FALSE を返します。
+
+## 例
+
+次の例では、複数の選択範囲を、それぞれ 1 文字ずつ短くします。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nCount = Editor_GetMultiSel( hwndView, (UINT_PTR)-1, NULL );
+	for( UINT_PTR i = 0; i < nCount; i++ ){
+		SEL_INFO si = { 0 };
+		si.cbSize = sizeof( si );
+		if( Editor_GetMultiSel( hwndView, i, &si ) && si.ptEnd.x > si.ptStart.x ){
+			si.ptEnd.x--;
+			si.ptCaret = si.ptEnd;
+			Editor_SetMultiSel( hwndView, i, &si );
+		}
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

@@ -31,6 +31,22 @@ int Editor_GetSelTypeEx( HWND hwnd, BOOL bNeedAlways );
 | SEL\_TYPE\_MULTI | 可以使用多重選取。 |
 | SEL\_TYPE\_SELECTED | 已選取 (當 bNeedAlways = TRUE)。 |
 
+## 範例
+
+以下範例會顯示選取範圍的類型、是否使用鍵盤選取，以及是否為多重選取。指定 TRUE 時，即使選取範圍是空的，也會取得類型。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nType = Editor_GetSelTypeEx( hwndView, TRUE );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Type: %d, with the keyboard: %s, multiple: %s", nType & SEL_TYPE_MASK, ( nType & SEL_TYPE_KEYBOARD ) ? L"Yes" : L"No", ( nType & SEL_TYPE_MULTI ) ? L"Yes" : L"No" );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 3.00 或之後的版本。然而，bNeedAlways 支援 EmEditor 5.00 或之後的版本。在 5.00 之前的版本中，bNeedAlways 被假定為 FALSE。

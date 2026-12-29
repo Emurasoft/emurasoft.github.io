@@ -37,3 +37,16 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 메시지가 성공하면 반환 값은 0이 아닌 값입니다. 메시지가 실패하면 반환 값은 0입니다. FLAG\_REPLACE\_ALL을 지정한 경우 반환 값은 바꾼 횟수이며, 문자열을 찾지 못하면 0, 오류가 발생하면 -1입니다.
+
+## 예시
+
+다음 예시는 모든 `colour`를 `color`로 바꿉니다. 찾을 문자열과 바꿀 문자열은 null 문자로 구분합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ReplaceW( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_CASE | FLAG_FIND_NO_PROMPT, L"colour\0color" );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

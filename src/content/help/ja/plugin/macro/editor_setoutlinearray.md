@@ -29,6 +29,22 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 変更が無い場合には FALSE が返されます。それ以外では TRUE が返されます。非常に大きな文書 (EI\_IS\_LARGE\_DOC が TRUE を返す文書) は変更されません。
 
+## 例
+
+次の例では、最初の 4 行のアウトラインのレベルを一度に設定します。1 行目と 3 行目を折りたたむことができます。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
+	BYTE aLevels[] = { 0, 1, 0, 1 };
+	Editor_SetOutlineArray( hwndView, 0, _countof( aLevels ), aLevels );
+	Editor_Redraw( hwndView, TRUE );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 13 以上で利用できます。

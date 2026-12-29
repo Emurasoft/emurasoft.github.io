@@ -79,6 +79,20 @@ HRESULT Editor_SplitColumn( HWND hwnd, UINT nType, UINT nFlags, int* anColumns, 
 
 如果失敗，返回值為負。
 
+## 範例
+
+以下範例會在空格處將 CSV 文件的第一欄分割為多個欄。欄的編號從 0 開始。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int aColumns[] = { 0 };
+	Editor_SplitColumn( hwndView, COLUMN_SPLIT_TO_COLUMNS, 0, aColumns, _countof( aColumns ), 0, L" ", L"" );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 19.9 或之後的版本。

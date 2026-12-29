@@ -92,6 +92,23 @@ CSV 문서에서 세로로 인접한 중복 셀을 결합할 때 삽입할 문�
 
 HRESULT 값을 반환합니다. 0 또는 양수 값은 성공을, 음수 값은 실패를 의미합니다.
 
+## 예시
+
+다음 예시는 중복 줄을 삭제합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	INT_PTR nFound = 0;
+	Editor_ManageDuplicates( hwndView, 0, 0, NULL, &nFound );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Id lines were deleted.", nFound );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 16.4 이상에서 지원됩니다.

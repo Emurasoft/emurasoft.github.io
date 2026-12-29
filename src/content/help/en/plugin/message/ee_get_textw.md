@@ -23,6 +23,6 @@ A pointer to the buffer that receives the document text.
 
 If `nBufferSize` is 0, returns the required buffer size, in `WCHAR` elements, including the terminating null character. If the document contains more than `0x7fffffff` UTF-16 code units, the return value is `0x80000000`.
 
-If `nBufferSize` is not 0, returns the number of `WCHAR` elements copied to the buffer, not including the terminating null character.
+If `nBufferSize` is not 0, returns the number of `WCHAR` elements copied to the buffer. This number includes the terminating null character, but not in Fast View. The copied text always ends with a null character, so use `wcslen()` to get its length.
 
 Returns zero if an error occurs, or if the document is being opened or saved or a CSV validation is running.

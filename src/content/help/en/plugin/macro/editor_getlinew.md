@@ -60,3 +60,32 @@ This parameter is not used. Because it is passed by value, this overload cannot 
 If `cchBuf` is zero, the return value is the required
 size, in characters, for a buffer that can receive the text. If `cchBuf` is not zero, the
 return value is not used.
+
+## Examples
+
+The following example counts the empty lines of the document. Line numbers of plug-ins begin at 0.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	UINT_PTR nEmpty = 0;
+	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
+	std::vector<WCHAR> buf;
+	for( UINT_PTR y = 0; y < nLines; y++ ){
+		GET_LINE_INFO gli = { 0 };
+		gli.flags = FLAG_LOGICAL;
+		gli.yLine = y;
+		gli.cch = Editor_GetLineW( hwndView, &gli, NULL );   // the size of the buffer
+		buf.resize( gli.cch + 1 );
+		buf[0] = L'\0';
+		Editor_GetLineW( hwndView, &gli, buf.data() );
+		if( buf[0] == L'\0' )  nEmpty++;
+	}
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu of %Iu lines are empty.", nEmpty, nLines );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

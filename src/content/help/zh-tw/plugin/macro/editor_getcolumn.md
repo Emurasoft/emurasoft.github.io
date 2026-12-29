@@ -19,3 +19,28 @@ HRESULT Editor_GetColumn( HWND hwnd, COLUMN_STRUCT* pColumnStruct );
 ## 返回值
 
 返回值是緩衝區的大小，包括如果成功檢索文字所需的終止 NULL 的字元數，或者如果失敗的負值。返回值可以大於檢索文字的確切大小。
+
+## 範例
+
+以下範例會顯示 CSV 文件第一欄的儲存格。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	COLUMN_STRUCT cs = { 0 };
+	cs.cbSize = sizeof( cs );
+	cs.iColumn = 0;   // 第一欄
+	cs.pszDelimiter = L"\n";
+	cs.flags = CELL_INCLUDE_NONE | USE_HGLOBAL;
+	if( FAILED( Editor_GetColumn( hwndView, &cs ) ) || cs.hGlobalData == NULL )  return;
+
+	LPCWSTR pszText = (LPCWSTR)GlobalLock( cs.hGlobalData );
+	if( pszText != NULL ){
+		MessageBoxW( hwndView, pszText, L"My Plug-in", MB_OK );
+		GlobalUnlock( cs.hGlobalData );
+	}
+	GlobalFree( cs.hGlobalData );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

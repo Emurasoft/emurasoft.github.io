@@ -28,6 +28,27 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 指定したインデックスのドロップされたファイルが存在する場合は 0 以外の値を返します。nIndex に -1
 を指定すると、ドロップされたファイルの数を取得します。
 
+## 例
+
+次の例では、ウィンドウにファイルがドロップされると、ファイルを開く代わりに、そのパスを挿入します。
+
+```cpp
+void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
+{
+	if( nEvent & EVENT_DROPPED ){
+		const UINT nCount = Editor_GetDroppedFile( hwndView, -1, NULL );
+		for( UINT i = 0; i < nCount; i++ ){
+			WCHAR szPath[MAX_PATH] = { 0 };
+			Editor_GetDroppedFile( hwndView, i, szPath );
+			Editor_InsertW( hwndView, szPath );
+			Editor_InsertW( hwndView, L"\r\n" );
+		}
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Version 8.00 以上で利用できます。

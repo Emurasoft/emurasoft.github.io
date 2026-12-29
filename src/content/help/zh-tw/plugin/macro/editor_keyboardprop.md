@@ -24,6 +24,21 @@ BOOL Editor_KeyboardProp( HWND hwnd, UINT nCmdID, LPCWSTR pszConfigName );
 
 如果使用者在鍵盤屬性上選擇 OK，返回值是 TRUE。如果使用者選擇 Cancel，返回值是 FALSE。
 
+## 範例
+
+以下範例會顯示組態的鍵盤設定，並選取 **儲存** 命令。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = { 0 };
+	Editor_GetConfigW( hwndView, szConfig );
+	Editor_KeyboardProp( hwndView, EEID_FILE_SAVE, szConfig );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 7.00 或之後的版本。

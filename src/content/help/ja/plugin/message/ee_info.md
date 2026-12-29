@@ -68,7 +68,7 @@ lParam = (LPARAM)lParam;
 | EI\_IS\_LARGE\_DOC | 非常に大きなファイルかどうかを取得します。 | 使用されません。 | (BOOL)bLarge<br> 非常に大きなファイルの場合は TRUE を、そうでなければ FALSE を返します。 |
 | EI\_USE\_INI | INI ファイルがレジストリの代わりに使用されているかどうかを取得します。 | 使用されません。 | (BOOL)bIni<br> INI ファイルが使用されている場合は TRUE を、レジストリが使用されている場合は FALSE を返します。 |
 | EI\_GET\_LANGUAGE | 現在選択されているユーザー インターフェイス用の言語を取得します。 | (LPWSTR)szFolder<br> 言語フォルダーを取得するバッファーへのポインターを指定します。バッファーには、NULL 文字を含めて MAX\_PATH 文字分を確保しておく必要があります。 | (UINT)nLangID<br> 現在選択されている言語 ID を返します。 |
-| EI\_COMBINE\_HISTORY | 元に戻す履歴の1つとして、次の変更を前の変更と結合するかどうかを指定します。 | (BOOL)bCombine<br> 結合する場合は TRUE を指定します。 | 使用されません。 |
+| EI\_COMBINE\_HISTORY | FALSE が指定されるまで、以降のすべての変更を「元に戻す」の 1 回分にまとめます。最初の変更の前に TRUE を、最後の変更の後に FALSE を指定してください。 | (BOOL)bCombine<br> 開始する場合は TRUE、終了する場合は FALSE を指定します。 | 使用されません。 |
 | EI\_GET\_COMBINE\_HISTORY | 元に戻す履歴の1つとして、次の変更を前の変更と結合するかどうかを示すフラグを取得します。 | 使用されません。 | (BOOL)bCombine |
 | EI\_GET\_BAR\_TEXT\_COLOR | カスタム バーの文字色を取得します。 | 使用されません。 | (COLORREF)clrText<br> 文字色の RGB 値。 |
 | EI\_GET\_BAR\_BACK\_COLOR | カスタム バーの背景色を取得します。 | 使用されません。 | (COLORREF)clrBack<br> 背景色の RGB 値。 |

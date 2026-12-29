@@ -27,15 +27,15 @@ Specifies sizeof( PIVOT\_TABLE\_INFO ).
 
 `iRow`
 
-Specifies the index of the column of the CSV document to be extended to the rows in a new pivot table.
+Specifies the index of the column of the CSV document to be extended to the rows in a new pivot table. The first column is 0.
 
 `iColumn`
 
-Specifies the index of the column of the CSV document to be extended to the columns in a new pivot table.
+Specifies the index of the column of the CSV document to be extended to the columns in a new pivot table. The first column is 0.
 
 `iValue`
 
-Specifies the index of the column of the CSV document to be extended to the values in a new pivot table.
+Specifies the index of the column of the CSV document to be extended to the values in a new pivot table. The first column is 0.
 
 `nFlags`
 

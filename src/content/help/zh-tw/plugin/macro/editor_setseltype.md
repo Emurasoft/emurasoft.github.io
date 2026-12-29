@@ -30,6 +30,24 @@ void Editor_SetSelType( HWND hwnd, UINT nSelType );
 
 不使用。
 
+## 範例
+
+以下範例會從游標位置開始垂直選取，並將選取範圍向下擴展 2 行，向右擴展 3 個字元。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_VIEW, &pt );
+	Editor_SetSelType( hwndView, SEL_TYPE_BOX );
+	pt.x += 3;
+	pt.y += 2;
+	Editor_SetCaretPosEx( hwndView, POS_VIEW, &pt, TRUE );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 3.00 或之後的版本。

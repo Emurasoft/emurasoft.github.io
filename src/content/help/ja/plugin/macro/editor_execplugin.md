@@ -48,6 +48,22 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 プラグインが実行された場合、戻り値は S\_OK になります。プラグインが見つからない場合、戻り値は E\_CANNOT\_FIND\_PLUGIN になります。PLUGIN\_FLAG\_USER\_MSG が指定され、プラグインが PlugInProc 関数をエクスポートしていない場合、戻り値は E\_NOTIMPL になります。
 
+## 例
+
+次の例では、単語数プラグインを実行します。プラグインが見つからない場合は、メッセージを表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const HRESULT hr = Editor_ExecPlugin( hwndView, L"WordCount.dll", PLUGIN_FLAG_EXEC_COMMAND, 0, 0, NULL );
+	if( hr == E_CANNOT_FIND_PLUGIN ){
+		MessageBoxW( hwndView, L"The plug-in is not found.", L"My Plug-in", MB_OK );
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 15.5 以上で利用できます。

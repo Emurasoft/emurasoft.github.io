@@ -27,3 +27,20 @@ command is checked, FALSE indicates the command is not checked).
 
 If the command is enabled, the return value is nonzero. If the command is
 not enabled, the return value is zero.
+
+## Examples
+
+The following example turns on **Marks** if it is turned off.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	BOOL bChecked = FALSE;
+	const BOOL bEnabled = Editor_QueryStatus( hwndView, EEID_VIEW_MARKS, &bChecked );
+	if( bEnabled && !bChecked ){
+		Editor_ExecCommand( hwndView, EEID_VIEW_MARKS );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

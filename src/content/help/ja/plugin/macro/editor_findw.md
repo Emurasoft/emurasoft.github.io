@@ -42,3 +42,18 @@ EmEditor ビューまたはフレームのウィンドウハンドルを指定�
 ## 戻り値
 
 文字列が見つかった場合は 1 を返します。見つからない場合は 0 を返します。ただし、FLAG\_FIND\_COUNT、FLAG\_FIND\_BOOKMARK、FLAG\_FIND\_SELECT\_ALL、または FLAG\_FIND\_EXTRACT フラグが指定されている場合、戻り値は文書内で一致した文字列の数になります。しかし、検索文字列がカーソル位置より指定した方向に見つからない場合は、残りの文書で一致している場合でも、戻り値は 0 になります。
+
+## 例
+
+次の例では、次の `TODO` を選択します。最後まで検索すると、先頭に戻って検索します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( !Editor_FindW( hwndView, FLAG_FIND_NEXT | FLAG_FIND_CASE | FLAG_FIND_AROUND | FLAG_FIND_NO_PROMPT, L"TODO" ) ){
+		Editor_SetStatusW( hwndView, L"No TODO was found." );
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

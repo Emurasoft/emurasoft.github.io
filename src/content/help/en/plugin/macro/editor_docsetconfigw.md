@@ -24,6 +24,23 @@ Specifies a configuration by a Unicode string.
 
 If the specified configuration exists and is selected, the return value is TRUE. Otherwise, the return value is FALSE.
 
+## Examples
+
+The following example changes the configurations of all open documents to Text.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = L"Text";
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		Editor_DocSetConfigW( hwndView, i, szConfig );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

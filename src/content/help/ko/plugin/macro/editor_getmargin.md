@@ -15,3 +15,18 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 현재 선택된 여백 크기를 반환합니다. 일반 줄의 여백 크기와 인용 줄의 여백 크기가 다르면 더 큰 여백이 반환됩니다. 창 크기로 줄 바꿈하는 경우 반환 값은 현재 창 크기에 따라 달라집니다.
+
+## 예시
+
+다음 예시는 줄 바꿈이 되는 문자 수를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"The margin is %Iu characters.", Editor_GetMargin( hwndView ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

@@ -19,3 +19,20 @@ TRUE，把状态变更为修改过，或 FALSE，把状态变更为未经修改�
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例在文档的开头插入一行，但不改变修改状态。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const BOOL bModified = Editor_GetModified( hwndView );
+	POINT_PTR pt = { 0, 0 };
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	Editor_InsertW( hwndView, L"-- For review only --\r\n" );
+	Editor_SetModified( hwndView, bModified );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

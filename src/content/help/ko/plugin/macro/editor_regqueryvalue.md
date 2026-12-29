@@ -66,6 +66,32 @@ lpData 매개 변수가 가리키는 버퍼의 크기(바이트 단위)를 지�
 
 함수가 실패하면 반환 값은 Winerror.h에 정의된 0이 아닌 오류 코드입니다.
 
+## 예시
+
+다음 예시는 플러그 인을 실행한 횟수를 셉니다. 이 횟수는 EmEditor를 닫아도 유지됩니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPlugin[MAX_PATH];
+	if( !GetModuleFile( szPlugin ) )  return;
+
+	DWORD dwCount = 0;
+	DWORD cb = sizeof( dwCount );
+	if( Editor_RegQueryValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Count", REG_DWORD, (BYTE*)&dwCount, &cb, 0 ) != ERROR_SUCCESS ){
+		dwCount = 0;   // 값이 아직 없음
+	}
+	dwCount++;
+	Editor_RegSetValue( hwndView, EEREG_EMEDITORPLUGIN, szPlugin, L"Count", REG_DWORD, (const BYTE*)&dwCount, sizeof( dwCount ), 0 );
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"This plug-in was run %u times.", dwCount );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor 버전 7.00 이상에서 지원됩니다.

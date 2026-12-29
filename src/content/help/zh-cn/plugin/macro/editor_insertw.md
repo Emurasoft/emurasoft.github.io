@@ -26,6 +26,21 @@ void Editor_InsertW( HWND hwnd, LPCWSTR szString, bool bKeepDestReturnType = fal
 
 不使用返回值。
 
+## 示例
+
+下面的示例在光标处插入今天的日期。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szDate[80];
+	GetDateFormatEx( LOCALE_NAME_USER_DEFAULT, DATE_SHORTDATE, NULL, NULL, szDate, _countof( szDate ), NULL );
+	Editor_InsertW( hwndView, szDate );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 bKeepDestReturnType 标志在 EmEditor 7.00 或之后的版本上支持。

@@ -55,3 +55,32 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 `cchBuf`가 0이면 반환 값은 텍스트를 받을 수 있는 버퍼에 필요한 크기(문자 단위)입니다. `cchBuf`가 0이 아니면 반환 값은 사용되지 않습니다.
+
+## 예시
+
+다음 예시는 문서의 빈 줄 수를 셉니다. 플러그 인의 줄 번호는 0부터 시작합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	UINT_PTR nEmpty = 0;
+	const UINT_PTR nLines = Editor_GetLines( hwndView, POS_LOGICAL_W );
+	std::vector<WCHAR> buf;
+	for( UINT_PTR y = 0; y < nLines; y++ ){
+		GET_LINE_INFO gli = { 0 };
+		gli.flags = FLAG_LOGICAL;
+		gli.yLine = y;
+		gli.cch = Editor_GetLineW( hwndView, &gli, NULL );   // 버퍼의 크기
+		buf.resize( gli.cch + 1 );
+		buf[0] = L'\0';
+		Editor_GetLineW( hwndView, &gli, buf.data() );
+		if( buf[0] == L'\0' )  nEmpty++;
+	}
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu of %Iu lines are empty.", nEmpty, nLines );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

@@ -49,6 +49,22 @@ Pointer to a variable that receives the result. This parameter can be NULL. If P
 
 If the plug-in was executed, the return value is S\_OK. If the plug-in cannot be found, the return value is E\_CANNOT\_FIND\_PLUGIN. If PLUGIN\_FLAG\_USER\_MSG is specified and the plug-in does not export the PlugInProc function, the return value is E\_NOTIMPL.
 
+## Examples
+
+The following example runs the Word Count plug-in, and displays a message if the plug-in is not found.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const HRESULT hr = Editor_ExecPlugin( hwndView, L"WordCount.dll", PLUGIN_FLAG_EXEC_COMMAND, 0, 0, NULL );
+	if( hr == E_CANNOT_FIND_PLUGIN ){
+		MessageBoxW( hwndView, L"The plug-in is not found.", L"My Plug-in", MB_OK );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 15.5 or later.

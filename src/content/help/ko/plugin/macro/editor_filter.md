@@ -70,6 +70,27 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 지정한 문자열과 일치하는 줄의 수입니다. 지정한 문자열이 빈 문자열이고 FLAG\_FIND\_BOOKMARKED\_ONLY, FLAG\_FIND\_UNBOOKMARKED\_ONLY, FLAG\_FIND\_MATCH\_NL, FLAG\_FIND\_WHOLE\_STRING 중 어느 것도 지정하지 않은 경우 반환 값은 -1입니다. FLAG\_FIND\_CONTINUE를 지정하면 반환 값은 0입니다.
 
+## 예시
+
+다음 예시는 `error`가 포함된 줄만 표시하고, 플러그 인을 다시 실행하면 모든 줄을 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nFilters = Editor_GetFilter( hwndView, -1, NULL, 0, NULL, NULL, NULL, NULL );
+	if( nFilters > 0 ){
+		Editor_Filter( hwndView, L"", -1, 0, 0, 0 );   // 필터를 지움
+		return;
+	}
+	const int nLines = Editor_Filter( hwndView, L"error", -1, 0, 0, 0 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d lines", nLines );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 14.7 이상에서 지원됩니다.

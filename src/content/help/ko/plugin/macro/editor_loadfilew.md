@@ -26,3 +26,28 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 파일을 성공적으로 열면 반환 값은 0이 아닌 값입니다. 파일을 열 수 없으면 반환 값은 0입니다.
+
+## 예시
+
+다음 예시는 Windows의 `hosts` 파일을 UTF-8로 열고 인코딩을 감지합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	GetSystemDirectoryW( szPath, _countof( szPath ) );
+	wcscat_s( szPath, L"\\drivers\\etc\\hosts" );
+
+	LOAD_FILE_INFO_EX lfi = { 0 };
+	lfi.cbSize = sizeof( lfi );
+	lfi.nCP = CODEPAGE_UTF8;
+	lfi.bDetectUnicode = TRUE;
+	lfi.bDetectUTF8 = TRUE;
+	lfi.nFlags = LFI_ALLOW_NEW_WINDOW;   // 필요하면 새 탭이나 새 창에서 파일을 엶
+	if( !Editor_LoadFileW( hwndView, &lfi, szPath ) ){
+		MessageBoxW( hwndView, L"The file could not be opened.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.

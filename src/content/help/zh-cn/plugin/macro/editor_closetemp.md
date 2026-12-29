@@ -21,6 +21,27 @@ UINT Editor_CloseTemp( HWND hwnd, UINT nEditID );
 
 不使用返回值。
 
+## 示例
+
+下面的示例在新标签页中打开文本，并在再次运行插件时关闭该标签页。
+
+```cpp
+static UINT s_nTempID = 0;
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( s_nTempID == 0 ){
+		s_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+	}
+	else {
+		Editor_CloseTemp( hwndView, s_nTempID );
+		s_nTempID = 0;
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 9.00 或之后的版本。

@@ -38,3 +38,16 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 成功すると 0 以外を返します。失敗すると 0 を返します。FLAG\_REPLACE\_ALL が指定されている場合、戻り値は置換された数になります。文字列が見つからない場合は 0、エラーが発生した場合は -1 になります。
+
+## 例
+
+次の例では、すべての `colour` を `color` に置換します。検索する文字列と置換後の文字列は、ヌル文字で区切ります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ReplaceW( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_CASE | FLAG_FIND_NO_PROMPT, L"colour\0color" );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

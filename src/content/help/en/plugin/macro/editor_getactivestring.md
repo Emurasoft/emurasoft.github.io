@@ -21,6 +21,25 @@ Pointer to the [ACTIVE\_STRING\_INFO](../structure/active_string_info) structure
 
 Returns the size of the buffer in characters needed to retrieve the active string including the terminating NULL character.
 
+## Examples
+
+The following example displays the string at the cursor, such as a word or a link.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[1024] = { 0 };
+	ACTIVE_STRING_INFO asi = { 0 };
+	asi.cbSize = sizeof( asi );
+	asi.pBuf = sz;
+	asi.cchBuf = _countof( sz );
+	Editor_GetActiveString( hwndView, &asi );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 16.9 or later.

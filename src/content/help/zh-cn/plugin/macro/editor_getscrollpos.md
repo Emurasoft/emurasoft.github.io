@@ -21,3 +21,19 @@ void Editor_GetScrollPos( HWND hwnd, POINT_PTR* pptPos );
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例将文档向下滚动 10 行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetScrollPos( hwndView, &pt );
+	pt.y += 10;
+	Editor_SetScrollPos( hwndView, &pt );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

@@ -24,3 +24,28 @@ void Editor_ViewToDev( HWND hwnd, POINT_PTR* pptView, POINT_PTR* pptDev );
 ## 返回值
 
 不使用返回值。
+
+## 範例
+
+以下範例會在游標位置顯示功能表。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR ptView, ptDev;
+	Editor_GetCaretPos( hwndView, POS_VIEW, &ptView );
+	Editor_ViewToDev( hwndView, &ptView, &ptDev );
+	POINT pt = { (LONG)ptDev.x, (LONG)ptDev.y };
+	ClientToScreen( hwndView, &pt );
+
+	HMENU hMenu = CreatePopupMenu();
+	AppendMenuW( hMenu, MF_STRING, 1, L"Insert \"Yes\"" );
+	AppendMenuW( hMenu, MF_STRING, 2, L"Insert \"No\"" );
+	const UINT nCmd = TrackPopupMenu( hMenu, TPM_RETURNCMD, pt.x, pt.y, 0, hwndView, NULL );
+	DestroyMenu( hMenu );
+	if( nCmd == 1 )  Editor_InsertW( hwndView, L"Yes" );
+	if( nCmd == 2 )  Editor_InsertW( hwndView, L"No" );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

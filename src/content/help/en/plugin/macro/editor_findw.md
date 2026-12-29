@@ -43,3 +43,18 @@ Specifies a string to search.
 
 Returns 1 if the searched string is found, or 0 if not found. However, if the FLAG\_FIND\_COUNT, FLAG\_FIND\_BOOKMARK, FLAG\_FIND\_SELECT\_ALL, or FLAG\_FIND\_EXTRACT flag is specified, the return value is the number of the occurrences of the matched string in the document. Nevertheless, if the searched string is not found
 from the cursor position toward the specified direction, the return value is 0 even if the matched string is found in the rest of the document.
+
+## Examples
+
+The following example selects the next `TODO`, and starts again from the beginning after the last one.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( !Editor_FindW( hwndView, FLAG_FIND_NEXT | FLAG_FIND_CASE | FLAG_FIND_AROUND | FLAG_FIND_NO_PROMPT, L"TODO" ) ){
+		Editor_SetStatusW( hwndView, L"No TODO was found." );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

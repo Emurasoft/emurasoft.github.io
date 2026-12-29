@@ -20,6 +20,21 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は選択テキストの長さになります。
 
+## 例
+
+次の例では、選択した文字の数をステータス バーに表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu characters are selected.", Editor_GetSelLength( hwndView ) );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 26.1 以上で利用できます。

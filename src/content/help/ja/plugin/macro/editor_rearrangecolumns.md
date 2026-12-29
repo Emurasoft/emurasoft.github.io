@@ -25,6 +25,20 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は HRESULT です。成功すると S\_OK (0) を返します。失敗するとエラー値を返します。高速ビューでは、編集が有効でない限り E\_NOTIMPL を返します。
 
+## 例
+
+次の例では、CSV 文書の列を、3 列目、1 列目、2 列目の順に並べ替え、ほかの列は残しません。列の番号は 0 から始まります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int aColumns[] = { 2, 0, 1 };
+	Editor_RearrangeColumns( hwndView, _countof( aColumns ), aColumns );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 22.1 以上で利用できます。

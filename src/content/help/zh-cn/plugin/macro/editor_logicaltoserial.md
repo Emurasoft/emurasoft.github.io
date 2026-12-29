@@ -22,3 +22,20 @@ UINT_PTR Editor_LogicalToSerial( HWND hwnd, POINT_PTR* pptLogical );
 ## 返回值
 
 返回序列位置。
+
+## 示例
+
+下面的示例以从文档开头算起的字符数显示光标的位置。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%Iu characters are before the cursor.", Editor_LogicalToSerial( hwndView, &pt ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

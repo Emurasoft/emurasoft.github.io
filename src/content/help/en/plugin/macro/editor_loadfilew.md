@@ -31,3 +31,28 @@ specified, Editor\_LoadFileW will fail.
 
 If the file is opened successfully, the return value is nonzero. If the file
 cannot be opened, the return value is zero.
+
+## Examples
+
+The following example opens the `hosts` file of Windows as UTF-8, and detects the encoding.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	GetSystemDirectoryW( szPath, _countof( szPath ) );
+	wcscat_s( szPath, L"\\drivers\\etc\\hosts" );
+
+	LOAD_FILE_INFO_EX lfi = { 0 };
+	lfi.cbSize = sizeof( lfi );
+	lfi.nCP = CODEPAGE_UTF8;
+	lfi.bDetectUnicode = TRUE;
+	lfi.bDetectUTF8 = TRUE;
+	lfi.nFlags = LFI_ALLOW_NEW_WINDOW;   // opens the file in a new tab or window if necessary
+	if( !Editor_LoadFileW( hwndView, &lfi, szPath ) ){
+		MessageBoxW( hwndView, L"The file could not be opened.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

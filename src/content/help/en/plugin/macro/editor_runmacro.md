@@ -69,6 +69,23 @@ The return value is one of the following values.
 | S\_EDIT\_TEMP | A macro error occurred but could not open the source code to edit because the source code is not in a text file. The caller should open the source file with the cursor position set according to the information provided by the pptErrorPos parameter. |
 | E\_FAIL | A fatal error occurred. |
 
+## Examples
+
+The following example runs a V8 macro that sorts the lines of the document.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR pszMacro =
+		L"document.selection.SelectAll();\r\n"
+		L"const lines = document.selection.Text.split( \"\\r\\n\" );\r\n"
+		L"document.selection.Text = lines.sort().join( \"\\r\\n\" );\r\n";
+	Editor_RunMacro( hwndView, RUN_TEXT | MACRO_SYNC_ONLY, MACRO_LANG_V8, NULL, pszMacro, NULL, NULL, NULL, NULL );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Version 9.00 or later.

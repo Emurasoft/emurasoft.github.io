@@ -24,6 +24,24 @@ void Editor_SetScrollPosEx( HWND hwnd, POINT_PTR* pptPos, BOOL bCanMoveCursor );
 
 不使用返回值。
 
+## 範例
+
+以下範例會向下捲動一頁，如果游標會位於視窗之外，則將游標移動到視窗內。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	SIZE_PTR sizePage;
+	Editor_GetScrollPos( hwndView, &pt );
+	Editor_GetPageSize( hwndView, &sizePage );
+	pt.y += sizePage.cy;
+	Editor_SetScrollPosEx( hwndView, &pt, TRUE );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 5.00 或之後的版本。

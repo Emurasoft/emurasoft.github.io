@@ -32,6 +32,21 @@ void Editor_GetAnchorPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 不使用返回值。
 
+## 範例
+
+以下範例會將游標移動到開始選取的位置，並清除選取範圍。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetAnchorPos( hwndView, POS_LOGICAL_W, &pt );
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 4.03 或之後的版本。

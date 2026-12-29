@@ -32,9 +32,40 @@ size_t Editor_EnumHighlight( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 | HIGHLIGHT\_CASE | 匹配大小写。 |
 | HIGHLIGHT\_RIGHT\_ALL | 高亮单词与其右侧区域。 |
 
+该字符可能为 0，因此空字符串不一定是列表的末尾。请读取到返回的大小为止。
+
 ## 返回值
 
 返回值是检索高亮字符串列表的必需大小。
+
+## 示例
+
+下面的示例将配置中高亮显示的字符串写入输出栏。每个字符串的第一个字符包含颜色和选项。该字符可能为 0，因此循环在缓冲区的末尾结束，而不是在空字符串处结束。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const size_t cch = Editor_EnumHighlight( hwndView, NULL, 0 );
+	if( cch <= 1 )  return;   // 没有高亮显示的字符串
+	std::vector<WCHAR> buf( cch );
+	Editor_EnumHighlight( hwndView, buf.data(), (UINT)cch );
+
+	std::wstring str;
+	LPCWSTR p = buf.data();
+	LPCWSTR pEnd = p + cch - 1;
+	while( p < pEnd ){
+		WCHAR szColor[20];
+		swprintf_s( szColor, L"Color %d: ", ( *p++ & HIGHLIGHT_COLOR_MASK ) + 1 );
+		str += szColor;
+		str += p;
+		str += L"\r\n";
+		p += wcslen( p ) + 1;
+	}
+	Editor_OutputString( hwndView, str.c_str(), FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
 
 ## 支持版本
 

@@ -113,6 +113,19 @@ FLAG\_CONVERT\_CUSTOM을 지정한 경우 변환할 개별 문자의 조합을 �
 
 메시지가 성공하면 반환 값은 0이 아닌 값입니다. 메시지가 실패하면 반환 값은 0입니다.
 
+## 예시
+
+다음 예시는 선택한 텍스트를 대문자로 변환합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Convert( hwndView, FLAG_MAKE_UPPER );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 버전 22.1 이상에서 지원됩니다.

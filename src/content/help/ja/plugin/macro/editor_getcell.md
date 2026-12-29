@@ -24,3 +24,24 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 _pGetCellInfo->cch_ が 0 かどうかにかかわらず、テキストを取得するバッファーに必要なサイズを文字単位で返します。 _pGetCellInfo->iColumn_
 に -1 を指定した場合、列の数を返します。文書が CSV モードでない場合は 0 を返します。
+
+## 例
+
+次の例では、CSV 文書の 2 行目、3 列目のセルの文字列を表示します。行と列の番号は 0 から始まります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	GET_CELL_INFO gci = { 0 };
+	gci.flags = CELL_INCLUDE_NONE;
+	gci.yLine = 1;
+	gci.iColumn = 2;
+	gci.cch = Editor_GetCell( hwndView, &gci, NULL );   // バッファーのサイズ
+	if( gci.cch == 0 )  return;   // セルが存在しない
+	std::vector<WCHAR> buf( gci.cch );
+	Editor_GetCell( hwndView, &gci, buf.data() );
+	MessageBoxW( hwndView, buf.data(), L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

@@ -31,6 +31,22 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 | SEL\_TYPE\_MULTI | 다중 선택을 사용할 수 있습니다. |
 | SEL\_TYPE\_SELECTED | 선택됨(bNeedAlways = TRUE인 경우). |
 
+## 예시
+
+다음 예시는 선택 영역의 유형, 키보드로 선택했는지 여부, 다중 선택인지 여부를 표시합니다. TRUE를 지정하면 선택 영역이 비어 있어도 유형을 가져옵니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nType = Editor_GetSelTypeEx( hwndView, TRUE );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Type: %d, with the keyboard: %s, multiple: %s", nType & SEL_TYPE_MASK, ( nType & SEL_TYPE_KEYBOARD ) ? L"Yes" : L"No", ( nType & SEL_TYPE_MULTI ) ? L"Yes" : L"No" );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 3.00 이상에서 지원됩니다. 단, bNeedAlways는 버전 5.00 이상에서 지원됩니다. 이전 버전에서는 bNeedAlways가 FALSE로 간주됩니다.

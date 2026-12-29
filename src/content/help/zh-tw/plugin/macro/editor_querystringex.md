@@ -50,6 +50,28 @@ HRESULT Editor_QueryStringEx( HWND hwnd, UINT nCmdID, LPWSTR pBuf, UINT cchBuf, 
 
 如果成功，則返回值為 S\_OK。否則，返回值為負值。
 
+## 範例
+
+以下範例會顯示 **外掛程式** 功能表中的外掛程式名稱。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str;
+	const int nCount = (int)Editor_Info( hwndView, EI_GET_CMD_LIST_SIZE, EEID_PLUG_IN1 );
+	for( int i = 0; i < nCount; i++ ){
+		WCHAR szName[MAX_PATH] = { 0 };
+		if( SUCCEEDED( Editor_QueryStringEx( hwndView, EEID_PLUG_IN1 + i, szName, _countof( szName ), QUERY_STRING_SHORT_TITLE ) ) ){
+			str += szName;
+			str += L"\n";
+		}
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional Version 20.6 或之後的版本。

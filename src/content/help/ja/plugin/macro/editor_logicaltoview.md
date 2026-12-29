@@ -23,3 +23,21 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 戻り値は利用されません。
+
+## 例
+
+次の例では、カーソルのある行を、論理座標と表示座標で表示します。行が折り返されている場合、この 2 つは異なります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR ptLogical, ptView;
+	Editor_GetCaretPos( hwndView, POS_LOGICAL_W, &ptLogical );
+	Editor_LogicalToView( hwndView, &ptLogical, &ptView );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Logical line: %Id, display line: %Id", ptLogical.y + 1, ptView.y + 1 );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

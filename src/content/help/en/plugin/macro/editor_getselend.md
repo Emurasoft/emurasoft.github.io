@@ -32,3 +32,18 @@ position of the selection.
 ## Return Values
 
 The return value is not used.
+
+## Examples
+
+The following example moves the cursor to the end of the selection, and clears the selection.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_GetSelEnd( hwndView, POS_LOGICAL_W, &pt );
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

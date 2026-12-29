@@ -21,3 +21,19 @@ The identifier of the command to be executed. See
 ## Return Value
 
 The return value is not used.
+
+## Examples
+
+The following example duplicates the current line, and changes the copy to uppercase. The IDs are listed in [Command IDs](../cmdid/index).
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ExecCommand( hwndView, EEID_DUPLICATE_LINE );
+	Editor_ExecCommand( hwndView, EEID_DOWN );
+	Editor_ExecCommand( hwndView, EEID_SELECT_LINE );
+	Editor_ExecCommand( hwndView, EEID_MAKE_UPPER );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

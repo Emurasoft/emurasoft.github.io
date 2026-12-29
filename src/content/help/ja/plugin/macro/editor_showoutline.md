@@ -25,6 +25,22 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は利用されません。
 
+## 例
+
+次の例では、アウトライン ガイドを表示し、プラグインをもう一度実行すると非表示にします。
+
+```cpp
+static bool s_bShow = false;
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	s_bShow = !s_bShow;
+	Editor_ShowOutline( hwndView, s_bShow ? SHOW_OUTLINE_SHOW : SHOW_OUTLINE_HIDE );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 6.00 以上で利用できます。

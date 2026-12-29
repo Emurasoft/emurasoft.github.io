@@ -70,6 +70,27 @@ INT_PTR xBegin, INT_PTR xEnd, int nVisibleLinesAbove = -1, int nVisibleLinesBelo
 
 返回值是与指定字符串相匹配的行数。如果指定字符串是一个空字符串，并且 FLAG\_FIND\_BOOKMARKED\_ONLY，FLAG\_FIND\_UNBOOKMARKED\_ONLY，FLAG\_FIND\_MATCH\_NL 和 FLAG\_FIND\_WHOLE\_STRING 都没有指定，那么返回值是 -1。如果指定的是 FLAG\_FIND\_CONTINUE，那返回值是 0。
 
+## 示例
+
+下面的示例只显示包含 `error` 的行，并在再次运行插件时显示所有行。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nFilters = Editor_GetFilter( hwndView, -1, NULL, 0, NULL, NULL, NULL, NULL );
+	if( nFilters > 0 ){
+		Editor_Filter( hwndView, L"", -1, 0, 0, 0 );   // 清除筛选
+		return;
+	}
+	const int nLines = Editor_Filter( hwndView, L"error", -1, 0, 0, 0 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d lines", nLines );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor Professional 14.7 或之后的版本。

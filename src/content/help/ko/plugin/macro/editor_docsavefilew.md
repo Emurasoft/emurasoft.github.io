@@ -28,6 +28,26 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 성공하면 반환 값은 0이 아닌 값입니다. 성공하지 못하면 반환 값은 0입니다.
 
+## 예시
+
+다음 예시는 열려 있는 모든 문서의 복사본을 `Temp` 폴더에 `copy1.txt`, `copy2.txt` 등으로 저장합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		WCHAR szPath[MAX_PATH], szName[40];
+		GetTempPathW( _countof( szPath ), szPath );
+		swprintf_s( szName, L"copy%d.txt", i + 1 );
+		wcscat_s( szPath, szName );
+		Editor_DocSaveFileW( hwndView, i, FALSE, szPath );
+	}
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 5.00 이상에서 지원됩니다.

@@ -73,6 +73,27 @@ Specifies the number of lines to display below each matched line. If -1 is speci
 
 The return value is the number of the lines that match the specified string. If the specified string is an empty string, and none of FLAG\_FIND\_BOOKMARKED\_ONLY, FLAG\_FIND\_UNBOOKMARKED\_ONLY, FLAG\_FIND\_MATCH\_NL, and FLAG\_FIND\_WHOLE\_STRING is specified, the return value is -1. If FLAG\_FIND\_CONTINUE is specified, the return value is 0.
 
+## Examples
+
+The following example displays only the lines that contain `error`, and displays all lines when the plug-in is run again.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nFilters = Editor_GetFilter( hwndView, -1, NULL, 0, NULL, NULL, NULL, NULL );
+	if( nFilters > 0 ){
+		Editor_Filter( hwndView, L"", -1, 0, 0, 0 );   // clears the filter
+		return;
+	}
+	const int nLines = Editor_Filter( hwndView, L"error", -1, 0, 0, 0 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"%d lines", nLines );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 14.7 or later.

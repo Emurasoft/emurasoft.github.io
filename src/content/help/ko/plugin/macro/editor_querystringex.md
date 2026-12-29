@@ -49,6 +49,28 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 성공하면 반환 값은 S\_OK입니다. 그렇지 않으면 반환 값은 음수 값입니다.
 
+## 예시
+
+다음 예시는 **플러그 인** 메뉴에 있는 플러그 인의 이름을 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str;
+	const int nCount = (int)Editor_Info( hwndView, EI_GET_CMD_LIST_SIZE, EEID_PLUG_IN1 );
+	for( int i = 0; i < nCount; i++ ){
+		WCHAR szName[MAX_PATH] = { 0 };
+		if( SUCCEEDED( Editor_QueryStringEx( hwndView, EEID_PLUG_IN1 + i, szName, _countof( szName ), QUERY_STRING_SHORT_TITLE ) ) ){
+			str += szName;
+			str += L"\n";
+		}
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 20.6 이상에서 지원됩니다.

@@ -22,6 +22,10 @@ Pointer to the [TOOLBAR\_INFO](../structure/toolbar_info) structure.
 
 The return value is a custom toolbar ID. If the message fails, the return value is zero.
 
+## Examples
+
+For an example, see [Custom Toolbar (Tutorial)](../tutorial/toolbar).
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

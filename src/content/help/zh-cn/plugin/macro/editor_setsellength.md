@@ -21,3 +21,16 @@ void Editor_SetSelLength( HWND hwnd, UINT_PTR nLen );
 ## 返回值
 
 不使用返回值。
+
+## 示例
+
+下面的示例从选区的开头开始选择 5 个字符。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_SetSelLength( hwndView, 5 );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

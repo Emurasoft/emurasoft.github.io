@@ -32,6 +32,20 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 成功すると `S_OK` を返します。`pptPos` が NULL の場合、または指定したセル位置が正しくない場合は `E_INVALIDARG` を返します。
 
+## 例
+
+次の例では、選択範囲を文書の先頭まで広げます。カーソルは移動しません。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt = { 0, 0 };
+	Editor_SetAnchorPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 4.03 以上で利用できます。

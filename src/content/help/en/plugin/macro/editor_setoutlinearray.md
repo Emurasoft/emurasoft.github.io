@@ -30,6 +30,22 @@ Specifies an array of BYTE that specifies the outline levels.
 The return value is FALSE if there was no change. Otherwise, the return
 value is TRUE. Very large documents (EI\_IS\_LARGE\_DOC returns TRUE) are not changed.
 
+## Examples
+
+The following example sets the outline levels of the first four lines at once. The first line and the third line can be collapsed.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
+	BYTE aLevels[] = { 0, 1, 0, 1 };
+	Editor_SetOutlineArray( hwndView, 0, _countof( aLevels ), aLevels );
+	Editor_Redraw( hwndView, TRUE );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported in EmEditor Professional Version 13 or later.

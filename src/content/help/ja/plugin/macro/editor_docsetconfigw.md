@@ -25,6 +25,23 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 指定した構成が存在して選択された場合は TRUE を返します。そうでなければ FALSE を返します。
 
+## 例
+
+次の例では、開いているすべての文書の構成を Text に変更します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = L"Text";
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		Editor_DocSetConfigW( hwndView, i, szConfig );
+	}
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 5.00 以上で利用できます。

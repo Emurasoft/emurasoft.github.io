@@ -32,6 +32,22 @@ values. Use `(nSelType & SEL_TYPE_MASK)` to retrieve the type without these valu
 | SEL\_TYPE\_MULTI | Multiple selections are available. |
 | SEL\_TYPE\_SELECTED | Selected (when bNeedAlways = TRUE). |
 
+## Examples
+
+The following example displays the type of the selection, whether it was made with the keyboard, and whether it is a multiple selection. TRUE retrieves the type even if the selection is empty.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const int nType = Editor_GetSelTypeEx( hwndView, TRUE );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Type: %d, with the keyboard: %s, multiple: %s", nType & SEL_TYPE_MASK, ( nType & SEL_TYPE_KEYBOARD ) ? L"Yes" : L"No", ( nType & SEL_TYPE_MULTI ) ? L"Yes" : L"No" );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 3.00 or later. However, bNeedAlways is supported on Version 5.00 or later. On the previous versions, bNeedAlways is assumed to be FALSE.

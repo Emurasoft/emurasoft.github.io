@@ -26,6 +26,32 @@ BOOL Editor_BatchFindInFiles( HWND hwnd, FIND_REPLACE_INFO* pBatchArray, BATCH_G
 
 如果使用者中止，返回 FALSE，否則返回 TRUE。
 
+## 範例
+
+以下範例會在資料夾的 `*.txt` 檔案中一次搜尋兩個字串。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	LPCWSTR aFind[] = { L"TODO", L"FIXME" };
+	FIND_REPLACE_INFO aInfo[_countof( aFind )] = { 0 };
+	for( int i = 0; i < _countof( aFind ); i++ ){
+		aInfo[i].cbSize = sizeof( FIND_REPLACE_INFO );
+		aInfo[i].nFlags = FLAG_FIND_CASE;
+		aInfo[i].pszFind = aFind[i];
+	}
+	BATCH_GREP_INFO bgi = { 0 };
+	bgi.cbSize = sizeof( bgi );
+	bgi.nBatchCount = _countof( aInfo );
+	bgi.nBatchFlags = FLAG_FIND_RECURSIVE | FLAG_FIND_IGNORE_BINARY;
+	bgi.pszPath = L"C:\\Projects\\*.txt";
+	bgi.nCP = CODEPAGE_UTF8;
+	Editor_BatchFindInFiles( hwndView, aInfo, &bgi );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor Professional 20.0 或之後的版本。

@@ -23,3 +23,22 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 成功すると 0 または正の値を返します。失敗すると負の値を返します。
+
+## 例
+
+次の例では、2 行目の最初のセルに今日の日付を書き込みます。必要な場合は、EmEditor が引用符を付けます。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szDate[80];
+	GetDateFormatEx( LOCALE_NAME_USER_DEFAULT, 0, NULL, L"yyyy-MM-dd", szDate, _countof( szDate ), NULL );
+	GET_CELL_INFO gci = { 0 };
+	gci.flags = CELL_AUTO_QUOTE;
+	gci.yLine = 1;
+	gci.iColumn = 0;
+	Editor_SetCell( hwndView, &gci, szDate );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

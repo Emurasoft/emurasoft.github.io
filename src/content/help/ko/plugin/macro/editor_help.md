@@ -20,6 +20,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 사용되지 않습니다.
 
+## 예시
+
+다음 예시는 EmEditor가 도움말에 사용하는 설정으로 웹 페이지를 엽니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Help( hwndView, L"https://www.emeditor.com/" );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor 버전 7.00 이상에서 지원됩니다.

@@ -20,6 +20,23 @@ void Editor_ShowTip( HWND hwnd, TIP_INFO* pTipInfo );
 
 不使用返回值。
 
+## 範例
+
+以下範例會在游標處顯示工具提示。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	TIP_INFO ti = { 0 };
+	ti.cbSize = sizeof( ti );
+	ti.pszTip = L"This is a tooltip.";
+	ti.nFlags = SHOW_TIP_CURRENT_CARET;
+	Editor_ShowTip( hwndView, &ti );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 16.9 或之後的版本。

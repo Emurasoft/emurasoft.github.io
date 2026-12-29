@@ -25,6 +25,22 @@ void Editor_ShowOutline( HWND hwnd, WPARAM nFlags );
 
 不使用返回值。
 
+## 示例
+
+下面的示例显示大纲导航，并在再次运行插件时将其隐藏。
+
+```cpp
+static bool s_bShow = false;
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	s_bShow = !s_bShow;
+	Editor_ShowOutline( hwndView, s_bShow ? SHOW_OUTLINE_SHOW : SHOW_OUTLINE_HIDE );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 6.00 或之后的版本。

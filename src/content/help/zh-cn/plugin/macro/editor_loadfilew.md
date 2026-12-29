@@ -27,3 +27,28 @@ BOOL Editor_LoadFileW( HWND hwnd, LOAD_FILE_INFO_EX_V2* plfi, LPCWSTR szFileName
 ## 返回值
 
 如果文件成功打开，返回值就不是零。如果文件无法打开，返回值是零。
+
+## 示例
+
+下面的示例以 UTF-8 打开 Windows 的 `hosts` 文件，并检测编码。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH];
+	GetSystemDirectoryW( szPath, _countof( szPath ) );
+	wcscat_s( szPath, L"\\drivers\\etc\\hosts" );
+
+	LOAD_FILE_INFO_EX lfi = { 0 };
+	lfi.cbSize = sizeof( lfi );
+	lfi.nCP = CODEPAGE_UTF8;
+	lfi.bDetectUnicode = TRUE;
+	lfi.bDetectUTF8 = TRUE;
+	lfi.nFlags = LFI_ALLOW_NEW_WINDOW;   // 必要时在新标签页或新窗口中打开文件
+	if( !Editor_LoadFileW( hwndView, &lfi, szPath ) ){
+		MessageBoxW( hwndView, L"The file could not be opened.", L"My Plug-in", MB_OK | MB_ICONSTOP );
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

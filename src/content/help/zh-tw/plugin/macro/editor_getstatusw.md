@@ -23,3 +23,18 @@ UINT_PTR Editor_GetStatusW( HWND hwnd, LPCWSTR szStatus, UINT_PTR nBufSize );
 ## 返回值
 
 返回檢索字串所需的緩衝區大小 (字元數，包括終止空字元)。
+
+## 範例
+
+以下範例會顯示狀態列的文字。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[260] = { 0 };
+	Editor_GetStatusW( hwndView, sz, _countof( sz ) );
+	MessageBoxW( hwndView, sz, L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。

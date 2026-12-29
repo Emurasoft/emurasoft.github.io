@@ -14,15 +14,15 @@ Specifies the window handle of the view or frame of EmEditor.
 
 `iRow`
 
-Specifies the index of the column of the CSV document to be extended to the rows in a new pivot table.
+Specifies the index of the column of the CSV document to be extended to the rows in a new pivot table. The first column is 0.
 
 `iColumn`
 
-Specifies the index of the column of the CSV document to be extended to the columns in a new pivot table.
+Specifies the index of the column of the CSV document to be extended to the columns in a new pivot table. The first column is 0.
 
 `iValue`
 
-Specifies the index of the column of the CSV document to be extended to the values in a new pivot table.
+Specifies the index of the column of the CSV document to be extended to the values in a new pivot table. The first column is 0.
 
 `nFlags`
 
@@ -90,6 +90,20 @@ Specifies the decimal places of the values.
 ## Return Values
 
 The return value is a negative value if it fails.
+
+## Examples
+
+The following example creates a pivot table with the sum of the third column for each value of the first column (rows) and the second column (columns). Column numbers begin at 0.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nSort = SORT_ENABLED | SORT_ASCEND | SORT_TEXT;
+	Editor_PivotTable( hwndView, 0, 1, 2, PIVOT_TYPE_SUM | PIVOT_FLAG_TOTAL_ROW | PIVOT_FLAG_TOTAL_COL, nSort, nSort, L"", L"Total", L"Total", 0 );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
 
 ## Version
 

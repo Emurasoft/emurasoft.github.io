@@ -27,6 +27,27 @@ The return value is nonzero if the dropped file exists for
 the specified index. If -1 is specified in nIndex, the return value is the
 total number of the dropped files.
 
+## Examples
+
+The following example inserts the paths of the files that are dropped onto the window, instead of opening the files.
+
+```cpp
+void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
+{
+	if( nEvent & EVENT_DROPPED ){
+		const UINT nCount = Editor_GetDroppedFile( hwndView, -1, NULL );
+		for( UINT i = 0; i < nCount; i++ ){
+			WCHAR szPath[MAX_PATH] = { 0 };
+			Editor_GetDroppedFile( hwndView, i, szPath );
+			Editor_InsertW( hwndView, szPath );
+			Editor_InsertW( hwndView, L"\r\n" );
+		}
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Version 8.00 or later.

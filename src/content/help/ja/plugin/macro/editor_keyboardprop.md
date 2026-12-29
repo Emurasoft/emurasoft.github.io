@@ -25,6 +25,21 @@ EmEditor が表示するキーボード プロパティの構成を指定しま�
 
 キーボード プロパティで OK を選択すると戻り値は TRUE を返します。キャンセルを選択すると戻り値は FALSE を返します。
 
+## 例
+
+次の例では、\[上書き保存\] コマンドを選択した状態で、構成のキーボードの設定を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szConfig[MAX_CONFIG_NAME] = { 0 };
+	Editor_GetConfigW( hwndView, szConfig );
+	Editor_KeyboardProp( hwndView, EEID_FILE_SAVE, szConfig );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

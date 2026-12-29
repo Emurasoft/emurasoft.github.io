@@ -24,6 +24,27 @@ void Editor_DocGetConfigW( HWND hwnd, int iDoc, LPWSTR szConfigName );
 
 不使用返回值。
 
+## 範例
+
+以下範例會顯示所有開啟的文件的組態。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str;
+	const int nDocs = (int)Editor_Info( hwndView, EI_GET_DOC_COUNT, FLAG_TAB_INDEX );
+	for( int i = 0; i < nDocs; i++ ){
+		WCHAR szConfig[MAX_CONFIG_NAME] = { 0 };
+		Editor_DocGetConfigW( hwndView, i, szConfig );
+		str += szConfig;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 5.00 或之後的版本。

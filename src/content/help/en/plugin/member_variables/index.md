@@ -6,7 +6,7 @@ These member variables inside CETLFrame provide EmEditor with information about 
 | --- | --- |
 | **Identifier** | **Description** |
 | \_IDS\_NAME | Displayed as the Name inside the Customize Plug-ins window. |
-| \_IDS\_MENU | Displayed in the Tools > Plug-ins menu. |
+| \_IDS\_MENU | Displayed on the **Plug-ins** menu. |
 | \_IDS\_STATUS | Displayed in the tooltip in the Plug-ins toolbar and the status bar. |
 | \_IDS\_VER | Displayed as the Version inside the Customize Plug-ins window. |
 | \_USE\_LOC\_DLL | Specifies where the localized resources are loaded from. LOC\_USE\_PLUGIN\_DLL (0): the resources in the plug-in DLL. LOC\_USE\_LOC\_DLL (1): separate DLL(s) containing resources for the Multilingual User Interface, placed in the mui subfolder of the plug-in. LOC\_USE\_EMEDLOC\_DLL (2): the EmEditor language DLL (emedloc.dll). |

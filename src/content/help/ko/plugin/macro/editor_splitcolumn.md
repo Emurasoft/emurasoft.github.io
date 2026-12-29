@@ -79,6 +79,20 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 실패하면 반환 값은 음수입니다.
 
+## 예시
+
+다음 예시는 CSV 문서의 첫 번째 열을 공백을 기준으로 여러 열로 분리합니다. 열 번호는 0부터 시작합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int aColumns[] = { 0 };
+	Editor_SplitColumn( hwndView, COLUMN_SPLIT_TO_COLUMNS, 0, aColumns, _countof( aColumns ), 0, L" ", L"" );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 버전 19.9 이상에서 지원됩니다.

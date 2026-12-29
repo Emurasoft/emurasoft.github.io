@@ -21,6 +21,32 @@ UINT Editor_SaveTemp( HWND hwnd, UINT nEditID );
 
 如果找到臨時文字，返回值是臨時文字的 ID (`nEditID`)。否則，返回值是零。
 
+## 範例
+
+以下範例會在新的索引標籤中開啟文字，並在再次執行外掛程式時儲存該文字。EmEditor 接著會傳送包含該文字的 `EVENT_TEMP_SAVING`。
+
+```cpp
+static UINT s_nTempID = 0;
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( s_nTempID != 0 && Editor_SaveTemp( hwndView, s_nTempID ) != 0 )  return;
+	s_nTempID = Editor_EditTemp( hwndView, L"Hello", L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+}
+
+void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
+{
+	if( nEvent & EVENT_TEMP_SAVING ){
+		TEMP_INFO* pInfo = (TEMP_INFO*)lParam;
+		if( pInfo->nID == s_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
+			MessageBoxW( hwndView, pInfo->pszTempText, L"My Plug-in", MB_OK );
+		}
+	}
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 9.00 或之後的版本。

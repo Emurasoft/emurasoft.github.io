@@ -14,15 +14,15 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 `iRow`
 
-새 피벗 테이블의 행으로 확장할 CSV 문서의 열 인덱스를 지정합니다.
+새 피벗 테이블의 행으로 확장할 CSV 문서의 열 인덱스를 지정합니다. 첫 번째 열은 0입니다.
 
 `iColumn`
 
-새 피벗 테이블의 열로 확장할 CSV 문서의 열 인덱스를 지정합니다.
+새 피벗 테이블의 열로 확장할 CSV 문서의 열 인덱스를 지정합니다. 첫 번째 열은 0입니다.
 
 `iValue`
 
-새 피벗 테이블의 값으로 확장할 CSV 문서의 열 인덱스를 지정합니다.
+새 피벗 테이블의 값으로 확장할 CSV 문서의 열 인덱스를 지정합니다. 첫 번째 열은 0입니다.
 
 `nFlags`
 
@@ -90,6 +90,20 @@ PIVOT\_TYPE\_\* 값 중 하나를 지정하며, PIVOT\_FLAG\_\* 값과 조합할
 ## 반환 값
 
 실패하면 반환 값은 음수 값입니다.
+
+## 예시
+
+다음 예시는 첫 번째 열(행)과 두 번째 열(열)의 값마다 세 번째 열의 합계를 구한 피벗 테이블을 만듭니다. 열 번호는 0부터 시작합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nSort = SORT_ENABLED | SORT_ASCEND | SORT_TEXT;
+	Editor_PivotTable( hwndView, 0, 1, 2, PIVOT_TYPE_SUM | PIVOT_FLAG_TOTAL_ROW | PIVOT_FLAG_TOTAL_COL, nSort, nSort, L"", L"Total", L"Total", 0 );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
 
 ## 버전
 

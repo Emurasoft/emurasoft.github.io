@@ -26,3 +26,21 @@ Pointer to the buffer that will receive the text.
 If `nBufferSize` is zero, the return value is the required size, in words,
 for a buffer that can receive the text. If `nBufferSize` is not zero, the
 return value is not used.
+
+## Examples
+
+The following example converts the selected text to a string without the spaces and tabs at both ends.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetSelTextW( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // nothing is selected
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetSelTextW( hwndView, nSize, buf.data() );
+	StrTrimW( buf.data(), L" \t" );
+	Editor_InsertW( hwndView, buf.data() );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).

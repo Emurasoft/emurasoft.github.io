@@ -38,3 +38,16 @@ int Editor_ReplaceW( HWND hwnd, UINT nFlags, LPCWSTR szFindReplace );
 ## 返回值
 
 如果消息成功，返回值不是零。如果消息不成功，返回值是零。如果指定了 FLAG\_REPLACE\_ALL，返回值是替换的次数；如果未找到字符串，返回值是零；如果发生错误，返回值是 -1。
+
+## 示例
+
+下面的示例将所有 `colour` 替换为 `color`。要查找的字符串与替换为的字符串之间用空字符分隔。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ReplaceW( hwndView, FLAG_REPLACE_ALL | FLAG_FIND_CASE | FLAG_FIND_NO_PROMPT, L"colour\0color" );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

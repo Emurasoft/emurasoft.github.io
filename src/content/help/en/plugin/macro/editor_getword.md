@@ -27,6 +27,23 @@ If `nBufferSize` is zero, the return value is the required size, in characters,
 for a buffer that can receive the text. If `nBufferSize` is not zero, the
 return value is not used.
 
+## Examples
+
+The following example displays the word at the cursor position.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetWord( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // no word
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetWord( hwndView, nSize, buf.data() );
+	MessageBoxW( hwndView, buf.data(), L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Version 10.00 or later.

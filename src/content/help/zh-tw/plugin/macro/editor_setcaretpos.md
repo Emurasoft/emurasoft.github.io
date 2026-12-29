@@ -36,6 +36,22 @@ void Editor_SetCaretPos( HWND hwnd, int nLogical, POINT_PTR* pptPos );
 
 不使用返回值。
 
+## 範例
+
+以下範例會將游標移動到最後一行的行首。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	pt.x = 0;
+	pt.y = Editor_GetLines( hwndView, POS_LOGICAL_W ) - 1;
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+}
+```
+
+此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
 ## 支援版本
 
 支援 EmEditor 4.03 或之後的版本。然而，POS\_SCROLL\_DONT\_CARE，POS\_SCROLL\_CENTER，以及 POS\_SCROLL\_TOP 旗標支援 EmEditor 6.00 或之後的版本。POS\_SCROLL\_ALWAYS 支援 EmEditor 7.00.4 或之後的版本。

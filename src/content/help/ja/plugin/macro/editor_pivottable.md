@@ -14,15 +14,15 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `iRow`
 
-新規ピボット テーブルで行に展開する CSV 文書の列のインデックスを指定します。
+新規ピボット テーブルで行に展開する CSV 文書の列のインデックスを指定します。最初の列は 0 です。
 
 `iColumn`
 
-新規ピボット テーブルで列に展開する CSV 文書の列のインデックスを指定します。
+新規ピボット テーブルで列に展開する CSV 文書の列のインデックスを指定します。最初の列は 0 です。
 
 `iValue`
 
-新規ピボット テーブルで値に展開する CSV 文書の列のインデックスを指定します。
+新規ピボット テーブルで値に展開する CSV 文書の列のインデックスを指定します。最初の列は 0 です。
 
 `nFlags`
 
@@ -90,6 +90,20 @@ PIVOT\_TYPE\_\* 値のいずれかを指定します。PIVOT\_FLAG\_\* 値と組
 ## 戻り値
 
 失敗すると負の値を返します。
+
+## 例
+
+次の例では、1 列目の値を行、2 列目の値を列として、3 列目の合計を求めるピボット テーブルを作成します。列の番号は 0 から始まります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nSort = SORT_ENABLED | SORT_ASCEND | SORT_TEXT;
+	Editor_PivotTable( hwndView, 0, 1, 2, PIVOT_TYPE_SUM | PIVOT_FLAG_TOTAL_ROW | PIVOT_FLAG_TOTAL_COL, nSort, nSort, L"", L"Total", L"Total", 0 );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
 
 ## バージョン
 

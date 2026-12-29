@@ -23,3 +23,20 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 戻り値は利用されません。
+
+## 例
+
+次の例では、文書の 100 番目の文字の後にある 10 文字を選択します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	POINT_PTR pt;
+	Editor_SerialToLogical( hwndView, 100, &pt );
+	Editor_SetCaretPos( hwndView, POS_LOGICAL_W, &pt );
+	Editor_SerialToLogical( hwndView, 110, &pt );
+	Editor_SetCaretPosEx( hwndView, POS_LOGICAL_W, &pt, TRUE );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

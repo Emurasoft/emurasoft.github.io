@@ -28,6 +28,22 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 변경이 없었으면 반환 값은 FALSE입니다. 그렇지 않으면 반환 값은 TRUE입니다. 매우 큰 문서(EI\_IS\_LARGE\_DOC가 TRUE를 반환하는 문서)는 변경되지 않습니다.
 
+## 예시
+
+다음 예시는 처음 네 줄의 개요 수준을 한 번에 설정합니다. 첫 번째 줄과 세 번째 줄은 축소할 수 있습니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_ShowOutline( hwndView, SHOW_OUTLINE_SHOW );
+	BYTE aLevels[] = { 0, 1, 0, 1 };
+	Editor_SetOutlineArray( hwndView, 0, _countof( aLevels ), aLevels );
+	Editor_Redraw( hwndView, TRUE );
+}
+```
+
+이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
 ## 버전
 
 EmEditor Professional 버전 13 이상에서 지원됩니다.

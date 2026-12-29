@@ -85,6 +85,23 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | E\_ABORT | ユーザーによって中止されました。 |
 | E\_FAIL | 詳細不明のエラー。 |
 
+## 例
+
+次の例では、ウィンドウの最初の 2 つの文書を、それぞれの最初の列をキーにして結合します。タブを有効にしておく必要があります。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	int iDocument3 = 0;
+	const int nLines = Editor_Join( hwndView, DEF_JOIN_FLAG | JOIN_FLAG_INCLUDE_ALL_1, L":1", L":1", L":2", L":1", L":1>:1,:1>:2,:2>:2", L"", 0, &iDocument3 );
+	WCHAR sz[80];
+	swprintf_s( sz, L"Result: %d", nLines );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 Version 14.8 以上で利用できます。

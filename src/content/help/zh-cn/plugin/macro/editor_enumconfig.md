@@ -24,6 +24,28 @@ size_t Editor_EnumConfig( HWND hwnd, LPWSTR pBuf, size_t cchBuf );
 
 返回值是检索配置列表的必需大小。
 
+## 示例
+
+下面的示例显示所有配置的名称。各名称之间用空字符分隔。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const size_t cch = Editor_EnumConfig( hwndView, NULL, 0 );
+	std::vector<WCHAR> buf( cch + 1 );
+	Editor_EnumConfig( hwndView, buf.data(), cch );
+
+	std::wstring str;
+	for( LPCWSTR p = buf.data(); *p; p += wcslen( p ) + 1 ){
+		str += p;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
 ## 支持版本
 
 支持 EmEditor 6.00 或之后的版本。

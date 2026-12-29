@@ -42,6 +42,22 @@ Specifies the buffer to retrieve the string. The buffer must be at least MAX\_PA
 
 If the command ID is valid, the return value is nonzero. Otherwise, the return value is zero.
 
+## Examples
+
+The following example displays the last file that was opened. `EEID_FILE_MRU_FILE1` is the first command of the list of recent documents.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH] = { 0 };
+	if( Editor_QueryString( hwndView, EEID_FILE_MRU_FILE1, szPath ) && szPath[0] ){
+		MessageBoxW( hwndView, szPath, L"My Plug-in", MB_OK );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

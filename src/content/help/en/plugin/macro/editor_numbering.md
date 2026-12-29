@@ -44,6 +44,19 @@ You can specify a combination of the following values.
 
 The return value is an HRESULT: S\_OK (0) if the message succeeds, or an error value if it fails.
 
+## Examples
+
+The following example inserts ten numbers from `001` to `010`, one on each line, at the cursor position.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Numbering( hwndView, L"001", L"1", 10, NUM_FLAG_DECIMAL );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on Version 19.1 or later.

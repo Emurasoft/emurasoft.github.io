@@ -1,5 +1,7 @@
 # Inline Functions
 
+These functions are defined in `plugin.h`. The pages of most functions have an example. [Find the Right Function](../tutorial/find_function) lists the functions by task.
+
 | Inline Function | Description |
 | --- | --- |
 | [Editor\_ActivateTemp](editor_activatetemp) | Activates temporary text. |

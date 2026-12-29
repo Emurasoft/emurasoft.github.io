@@ -68,6 +68,30 @@ Specifies the pointer to the integer to retrieve the index of ending of the colu
 The return value
 is TRUE if the iFilter is 0 or larger and the message was successful. The return value is the number of filters if the iFilter is -1. The return value is 0 if the Filter toolbar has not been created.
 
+## Examples
+
+The following example displays the strings of the current filter.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring str = L"Filter:\n";
+	const int nFilters = Editor_GetFilter( hwndView, -1, NULL, 0, NULL, NULL, NULL, NULL );
+	for( int i = 0; i < nFilters; i++ ){
+		WCHAR sz[1024] = { 0 };
+		int iColumn = -1;
+		DWORD64 nFlags = 0;
+		INT_PTR xBegin = 0, xEnd = 0;
+		Editor_GetFilter( hwndView, i, sz, _countof( sz ), &iColumn, &nFlags, &xBegin, &xEnd );
+		str += sz;
+		str += L"\n";
+	}
+	MessageBoxW( hwndView, str.c_str(), L"My Plug-in", MB_OK );
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 16.0 or later.

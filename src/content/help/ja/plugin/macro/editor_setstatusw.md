@@ -32,3 +32,16 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 戻り値は利用されません。
+
+## 例
+
+次の例では、ステータス バーに警告を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_SetStatusW( hwndView, L"The document has long lines.", STATUS_FLAG_WARNING );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。

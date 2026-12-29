@@ -19,11 +19,11 @@ Specifies temporary text on memory that you want to open as a new document.
 
 `pszTitle`
 
-Specifies the title of the new document.
+Specifies the title of the new document. NULL is not allowed.
 
 `pszIconPath`
 
-Specifies the path and file name of the icon that you want to use as a new document.
+Specifies the path and file name of the icon that you want to use as a new document. If there is no icon, specify an empty string (`L""`). NULL is not allowed.
 
 `pszConfig`
 
@@ -49,6 +49,35 @@ Specifies one of the following values.
 ## Return Values
 
 The return value is the ID of the new document.
+
+## Examples
+
+The following example opens a text of the plug-in in a new tab. When the user saves the document, EmEditor does not write a file. It sends the text to the plug-in with `EVENT_TEMP_SAVING`.
+
+```cpp
+static UINT s_nTempID = 0;
+static std::wstring s_strNote = L"Type a note here, and save it.";
+
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	// If the document is still open, show it.
+	if( s_nTempID != 0 && Editor_ActivateTemp( hwndView, s_nTempID ) != 0 )  return;
+	s_nTempID = Editor_EditTemp( hwndView, s_strNote.c_str(), L"My Note", L"", L"Text", CODEPAGE_UTF8 );
+}
+
+void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
+{
+	if( nEvent & EVENT_TEMP_SAVING ){
+		TEMP_INFO* pInfo = (TEMP_INFO*)lParam;
+		if( pInfo->nID == s_nTempID && !( pInfo->nFlags & TEMP_INFO_QUIT ) && pInfo->pszTempText != NULL ){
+			s_strNote = pInfo->pszTempText;
+			Editor_SetStatusW( hwndView, L"The note was saved." );
+		}
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
 
 ## Version
 

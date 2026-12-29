@@ -21,6 +21,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は利用されません。
 
+## 例
+
+次の例では、EmEditor がヘルプの表示に使用する設定で、Web ページを開きます。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	Editor_Help( hwndView, L"https://www.emeditor.com/" );
+}
+```
+
+このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
 ## バージョン
 
 EmEditor Version 7.00 以上で利用できます。

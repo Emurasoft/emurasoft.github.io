@@ -42,3 +42,18 @@ int Editor_FindW( HWND hwnd, UINT nFlags, LPCWSTR szFind );
 ## 返回值
 
 如果找到搜索的字符串，返回 1；如果没有找到，返回 0。但是，如果指定了 FLAG\_FIND\_COUNT，FLAG\_FIND\_BOOKMARK，FLAG\_FIND\_SELECT\_ALL 或 FLAG\_FIND\_EXTRACT 标志，返回值是文档中匹配字符串的出现次数。不过，如果从光标位置往指定方向没有找到搜索的字符串，即使在文档的其余部分找到匹配的字符串，返回值也是 0。
+
+## 示例
+
+下面的示例选择下一个 `TODO`，到达最后一个之后，再从开头重新开始。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( !Editor_FindW( hwndView, FLAG_FIND_NEXT | FLAG_FIND_CASE | FLAG_FIND_AROUND | FLAG_FIND_NO_PROMPT, L"TODO" ) ){
+		Editor_SetStatusW( hwndView, L"No TODO was found." );
+	}
+}
+```
+
+此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。

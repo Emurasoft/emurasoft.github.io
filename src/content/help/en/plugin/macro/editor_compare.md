@@ -77,6 +77,22 @@ The return value can be one of the following values. The return value is a negat
 | S\_MATCHED | Two documents are identical. |
 | S\_MATCHED\_IGNORED | Two documents are identical except for ignored places. |
 
+## Examples
+
+The following example compares the first two documents of the window. Tabs must be enabled.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT nFlags = COMPARE_TILE_VERT | COMPARE_SYNC_SCROLL_VERT | COMPARE_QUALITY_DEF;
+	if( FAILED( Editor_Compare( hwndView, nFlags, L":1", L":2", NULL ) ) ){
+		Editor_SetStatusW( hwndView, L"The documents cannot be compared." );
+	}
+}
+```
+
+The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
 ## Version
 
 Supported on EmEditor Professional Version 17.7 or later.
