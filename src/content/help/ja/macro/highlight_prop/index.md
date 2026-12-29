@@ -6,25 +6,25 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`AutoCompleteBrackets`](auto_complete_brackets) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[括弧/引用符の自動補完\] チェック ボックスに相当します。 |
-| [`CommentBegin`](comment_begin) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[コメント\] グループ \- \[開始\] テキスト ボックスに相当します。 |
-| [`CommentEnd`](comment_end) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[コメント\] グループ \- \[終了\] テキスト ボックスに相当します。 |
-| [`Enabled`](enabled) | 構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の \[強調文字列を有効にする\] チェック ボックスに相当します。 |
-| [`EscapeCharacter`](escape_character) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[引用符に囲まれた文字列\] グループ \- \[エスケープ文字\] テキスト ボックスに相当します。 |
-| [`HighlightCharRef`](highlight_char_ref) | 構成のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[アクティブな文字列\] リスト ボックスの \[HTML文字参照\] 項目に相当します。 |
-| [`HighlightMatchingBrackets`](highlight_matching_brackets) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[対応する括弧を強調する\] チェック ボックスに相当します。 |
-| [`HighlightMatchingTag`](highlight_matching_tag) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[対応するタグを強調する\] チェック ボックスに相当します。 |
-| [`LineComment1`](line_comment1) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[コメント\] グループ \- \[行コメント (1)\] テキスト ボックスに相当します。 |
-| [`LineComment2`](line_comment2) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[コメント\] グループ \- \[行コメント (2)\] テキスト ボックスに相当します。 |
+| [`AutoCompleteBrackets`](auto_complete_brackets) | 始まりの括弧または引用符を入力した時に、終わりの括弧または引用符を挿入するかどうかを指定します。 |
+| [`CommentBegin`](comment_begin) | 1 行または複数行のコメントを開始する文字列を指定します。 |
+| [`CommentEnd`](comment_end) | 1 行または複数行のコメントを終了する文字列を指定します。 |
+| [`Enabled`](enabled) | [`List`](list) プロパティの単語を強調表示するかどうかを指定します。 |
+| [`EscapeCharacter`](escape_character) | 引用符で囲まれた文字列の中で、引用符を通常の文字として扱うために、その前に書く文字を指定します。 |
+| [`HighlightCharRef`](highlight_char_ref) | \&copy; などの HTML の文字参照を、アクティブな文字列として扱うかどうかを指定します。 |
+| [`HighlightMatchingBrackets`](highlight_matching_brackets) | カーソルが括弧の位置にある時に、対応する括弧を強調表示するかどうかを指定します。 |
+| [`HighlightMatchingTag`](highlight_matching_tag) | カーソルが XML または XHTML 文書のタグの中にある時に、対応するタグを強調表示するかどうかを指定します。 |
+| [`LineComment1`](line_comment1) | 行末までのコメントを開始する、1 番目の文字列を指定します。 |
+| [`LineComment2`](line_comment2) | 行末までのコメントを開始する、2 番目の文字列を指定します。 |
 | [`List`](list) | [HighlightList コレクション](../highlight_list/index) を取得します。 |
-| [`QuoteContinue`](quote_continue) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[引用符に囲まれた文字列\] グループ \- \[次の行へ続く\] チェック ボックスに相当します。 |
-| [`QuoteDouble`](quote_double) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[引用符に囲まれた文字列\] グループ \- \[2重引用符\] チェック ボックスに相当します。 |
-| [`QuoteSingle`](quote_single) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[引用符に囲まれた文字列\] グループ \- \[1重引用符\] チェック ボックスに相当します。 |
-| [`ScriptBegin`](script_begin) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[スクリプト\] グループ \- \[開始\] テキスト ボックスに相当します。 |
-| [`ScriptEnd`](script_end) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[スクリプト\] グループ \- \[終了\] テキスト ボックスに相当します。 |
-| [`SpecialSyntax`](special_syntax) | 構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[特別な構文\] ドロップダウン リスト ボックスに相当します。 |
-| [`TagBegin`](tag_begin) | 構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の \[タグ開始\] テキスト ボックスに相当します。 |
-| [`TagEnd`](tag_end) | 構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の \[タグ終了\] テキスト ボックスに相当します。 |
+| [`QuoteContinue`](quote_continue) | 引用符で囲まれた文字列が、次の行に続くことができるかどうかを指定します。 |
+| [`QuoteDouble`](quote_double) | 2 重引用符で囲まれた文字列を強調表示するかどうかを指定します。 |
+| [`QuoteSingle`](quote_single) | 1 重引用符で囲まれた文字列を強調表示するかどうかを指定します。 |
+| [`ScriptBegin`](script_begin) | 文書の中のスクリプトを開始する文字列を指定します。 |
+| [`ScriptEnd`](script_end) | 文書の中のスクリプトを終了する文字列を指定します。 |
+| [`SpecialSyntax`](special_syntax) | HTML や Markdown などの特別な構文を指定します。 |
+| [`TagBegin`](tag_begin) | タグを開始する文字を指定します。 |
+| [`TagEnd`](tag_end) | タグを終了する文字を指定します。 |
 
 ## 例
 

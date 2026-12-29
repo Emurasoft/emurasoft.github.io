@@ -10,6 +10,21 @@
 | [`Length`](length) | 一个包含匹配字符串总长度的只读值。 |
 | [`Value`](value) | 一个包含匹配值或文本的只读值。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示文档中的第一个数字，以及它在文本中的位置。
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+m = re.Find( document.Text );
+if( m ) {
+	alert( m.Item( 0 ).Value + ", " + m.Item( 0 ).FirstIndex );
+}
+```
+
 ## 版本
 
 支持 EmEditor Professional Version 15.9 或之后的版本。

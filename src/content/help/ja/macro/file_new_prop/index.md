@@ -6,13 +6,13 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`Encoding`](encoding) | [\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の \[エンコード\] ドロップダウン リスト ボックスに相当します。 |
-| [`InitialFolder`](initial_folder) | [\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の \[初期フォルダー\] テキスト ボックスに相当します。 |
-| [`ReturnMethod`](return_method) | [\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の \[改行コード\] ドロップダウン リスト ボックスに相当します。 |
-| [`SetInitialFolder`](set_initial_folder) | [\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の \[初期フォルダーを設定\] チェック ボックスに相当します。 |
-| [`TemplateFile`](template_file) | [\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の \[テンプレート ファイル\] テキスト ボックスに相当します。 |
-| [`UnicodeSignature`](unicode_signature) | [\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の \[Unicodeサイン(BOM)を付ける\] チェック ボックスに相当します。 |
-| [`UseTemplate`](use_template) | [\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の \[テンプレートを使用\] チェック ボックスに相当します。 |
+| [`Encoding`](encoding) | 新しいファイルのエンコードを指定します。 |
+| [`InitialFolder`](initial_folder) | 新しいファイルを保存する時に、\[名前を付けて保存\] ダイアログ ボックスに表示するフォルダーを指定します。[`SetInitialFolder`](set_initial_folder) プロパティが true の場合にだけ使用されます。 |
+| [`ReturnMethod`](return_method) | 新しいファイルの改行コードを指定します。 |
+| [`SetInitialFolder`](set_initial_folder) | 新しいファイルを保存する時に、\[名前を付けて保存\] ダイアログ ボックスに [`InitialFolder`](initial_folder) プロパティのフォルダーを表示するかどうかを指定します。 |
+| [`TemplateFile`](template_file) | 新しいファイルに最初に入力される内容のファイルを指定します。[`UseTemplate`](use_template) プロパティが true の場合にだけ使用されます。 |
+| [`UnicodeSignature`](unicode_signature) | UTF-8 または UTF-16 の新しいファイルに、Unicode サイン (BOM) を付けるかどうかを指定します。 |
+| [`UseTemplate`](use_template) | 新しいファイルに、テンプレート ファイルの内容を最初に入力するかどうかを指定します。 |
 
 ## 例
 

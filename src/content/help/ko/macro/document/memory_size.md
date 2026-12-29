@@ -16,6 +16,16 @@ n = document.MemorySize
 document.MemorySize = n
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 메모리 청크의 크기를 바이트 단위로 표시합니다.
+
+```javascript
+alert( Math.pow( 2, document.MemorySize ) );
+```
+
 ## 버전
 
 EmEditor Professional 버전 17.8 이상에서 지원됩니다.

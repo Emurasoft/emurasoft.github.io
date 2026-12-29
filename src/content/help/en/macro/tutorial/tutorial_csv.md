@@ -66,3 +66,5 @@ document.Filter( "Berlin", 2, eeFindWholeString );
 This macro keeps the first line at the top, sorts the lines by column 3 from the largest number, and shows only the lines of Berlin.
 
 For more methods, such as `Join`, `SplitColumn`, and `PivotTable`, see the [`Document` object](../document/index) and the [`Editor` object](../editor/index).
+
+To make an HTML table, a Markdown table, or JSON from a CSV document, see [Convert a CSV Document to Another Format (Tutorial)](tutorial_csv_convert).

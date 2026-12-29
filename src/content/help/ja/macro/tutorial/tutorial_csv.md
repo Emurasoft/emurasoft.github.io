@@ -66,3 +66,5 @@ document.Filter( "Berlin", 2, eeFindWholeString );
 このマクロは、最初の行を一番上に固定し、3 列目の数値の大きい順に行を並べ替えて、Berlin の行だけを表示します。
 
 `Join`、`SplitColumn`、`PivotTable` など、そのほかのメソッドについては、[`Document` オブジェクト](../document/index)と [`Editor` オブジェクト](../editor/index)を参照してください。
+
+CSV 文書から HTML の表、Markdown の表、または JSON を作成するには、[CSV 文書をほかの形式に変換する (チュートリアル)](tutorial_csv_convert)を参照してください。

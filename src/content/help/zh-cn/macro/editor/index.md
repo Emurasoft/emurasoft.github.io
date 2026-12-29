@@ -41,7 +41,7 @@
 | [`OpenFile`](editor_openfile) | 打开一个已存在的文件。 |
 | [`QueryStatusByID`](editor_querystatusbyid) | 检索指定命令的当前状态，是否已被勾选和启用。 |
 | [`QueryStringByID`](editor_querystringbyid) | 检索与指定命令相关联的字符串。 |
-| [`RefreshCommonSettings`](refresh_common_settings) | 加载常用设置并刷新 EmEditor 窗口。 |
+| [`RefreshCommonSettings`](refresh_common_settings) | 重新加载通用设置，并重绘 EmEditor 窗口。 |
 | [`ReplaceInFiles`](editor_replaceinfiles) | 在多个文件中替换文本。 |
 | [`SaveAll`](editor_saveall) | 保存所有当前打开的文件。 |
 | [`SaveCloseAll`](editor_savecloseall) | 保存并关闭所有打开的文件。 |

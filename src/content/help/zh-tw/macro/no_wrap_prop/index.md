@@ -6,7 +6,7 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Enabled`](enabled) | 與組態屬性中 [**不換行** 頁面](../../dlg/properties/no_wrap/index) 上的 **啟用不自動換行單字** 核取方塊相對應。 |
+| [`Enabled`](enabled) | 指定是否讓 [`List`](list) 屬性中的單字一律不在行尾拆開。 |
 | [`List`](list) | 檢索 [NoWrapList 集合](../no_wrap_list/index)。 |
 
 ## 範例

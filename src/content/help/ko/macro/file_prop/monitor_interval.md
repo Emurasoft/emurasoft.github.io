@@ -1,6 +1,6 @@
 # MonitorInterval 속성 (FileProp 개체)
 
-구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **모니터링 간격** 텍스트 상자에 해당합니다.
+이 설정은 버전 22.5 이상에서는 효과가 없습니다. 파일이 변경되면 Windows가 EmEditor에 알려 주므로 간격이 필요하지 않습니다.
 
 ### \[JavaScript\]
 

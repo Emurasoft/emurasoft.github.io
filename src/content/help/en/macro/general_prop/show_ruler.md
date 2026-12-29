@@ -1,6 +1,6 @@
 # ShowRuler Property (GeneralProp Object)
 
-Corresponds to the **Show ruler** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
+Specifies whether the ruler is shown at the top. Corresponds to the **Show ruler** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowRuler = b;
 ```vbscript
 b = object.ShowRuler
 object.ShowRuler = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.General.ShowRuler = true;
+cfg.Save();
 ```
 
 ## Version

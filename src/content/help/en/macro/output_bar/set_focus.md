@@ -14,6 +14,17 @@ OutputBar.SetFocus();
 OutputBar.SetFocus
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example shows the Output Bar, and moves the cursor there.
+
+```javascript
+OutputBar.Visible = true;
+OutputBar.SetFocus();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

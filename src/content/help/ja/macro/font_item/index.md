@@ -6,11 +6,22 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`Bold`](bold) | フォントが太字に設定されていたらTrueです。 |
-| [`Italic`](italic) | フォントがイタリック体に設定されていたらTrueです。 |
+| [`Bold`](bold) | フォントを太字にするかどうかを指定します。 |
+| [`Italic`](italic) | フォントを斜体にするかどうかを指定します。 |
 | [`Name`](name) | 「Consolas」など、フォントの名前を指定します。 |
 | [`Script`](script) | フォントの文字セットを指定します。 |
 | [`Size`](size) | フォントのサイズをポイント単位で指定します。10.5 のように、0.5 ポイント刻みでも指定できます。 |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成の標準フォントの名前とサイズを表示します。
+
+```javascript
+ft = document.Config.Font.DisplayList.Item( eeFontNormal );
+alert( ft.Name + ", " + ft.Size );
+```
 
 ## バージョン
 

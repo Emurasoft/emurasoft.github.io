@@ -6,11 +6,11 @@ This object has the settings of the [**Auto Save** page](../../dlg/properties/au
 
 | Property | Description |
 | --- | --- |
-| [`Enabled`](enabled) | Corresponds to the **Auto save** check box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties. |
-| [`Folder`](folder) | Corresponds to the **Auto save folder** text box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties. |
-| [`Interval`](interval) | Corresponds to the Minutes text box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties. |
-| [`RenameIfSameNameExists`](rename_if_same_name_exists) | Corresponds to the **Rename if the file name already exists** check box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties. |
-| [`SaveToFolder`](save_to_folder) | Corresponds to the **Save to auto save folder** check box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties. |
+| [`Enabled`](enabled) | Specifies whether documents are saved automatically at regular intervals. |
+| [`Folder`](folder) | Specifies the folder for the automatically saved files. It is used only if the [`SaveToFolder`](save_to_folder) property is true. |
+| [`Interval`](interval) | Specifies how often documents are saved automatically, in minutes. |
+| [`RenameIfSameNameExists`](rename_if_same_name_exists) | Specifies whether an automatically saved file gets another name if a file with the same name exists. |
+| [`SaveToFolder`](save_to_folder) | Specifies whether the automatically saved files go to the auto save folder instead of replacing the original files. Untitled documents are saved only if this property is true. |
 
 ## Examples
 

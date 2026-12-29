@@ -6,20 +6,20 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`AllowDelimiter`](allow_delimiter) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **允許分隔符號在引號內** 核取方塊對應。 |
-| [`AllowNL`](allow_nl) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **允許換行字元在引號內** 核取方塊對應。 |
+| [`AllowDelimiter`](allow_delimiter) | 指定是否允許引號內的儲存格包含分隔符號。 |
+| [`AllowNL`](allow_nl) | 指定是否允許引號內的儲存格包含換行字元。 |
 | [`Delimiter`](delimiter) | 檢索或設定目前的 Csv 物件的分隔符號。 |
-| [`EnableTitle`](enable_title) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **工具列按鈕標題** 核取方塊對應。 |
-| [`Escape`](escape) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **使用逸出字元** 核取方塊對應。 |
-| [`FirstDetectLine`](first_detect_line) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **要偵測的第一行** 文字方塊對應。 |
-| [`Heading`](heading) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **欄標題** 文字方塊對應。 |
-| [`LinesCell`](lines_cell) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **一個儲存格中的最大換行數** 文字方塊對應。 |
-| [`MaxDetectLines`](max_detect_lines) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **要偵測的最大行數** 文字方塊對應。 |
-| [`MinDetectDelimiter`](min_detect_delimiter) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **要偵測的最少分隔符號數** 文字方塊對應。 |
+| [`EnableTitle`](enable_title) | 指定是否在此格式的工具列按鈕上顯示 [`Title`](title) 屬性的文字。 |
+| [`Escape`](escape) | 指定是否將前面有反斜線的分隔符號視為一般字元。 |
+| [`FirstDetectLine`](first_detect_line) | 指定 EmEditor 判斷檔案是否為此格式時，要檢查的第一行。 |
+| [`Heading`](heading) | 指定頂端有幾行是欄標題。 |
+| [`LinesCell`](lines_cell) | 指定一個儲存格最多可以包含幾個換行字元。僅當 [`AllowNL`](allow_nl) 屬性為 true 時才會使用。 |
+| [`MaxDetectLines`](max_detect_lines) | 指定 EmEditor 判斷檔案是否為此格式時，要檢查的行數。 |
+| [`MinDetectDelimiter`](min_detect_delimiter) | 指定每一行至少要有幾個分隔符號，EmEditor 才會偵測到此格式。 |
 | [`Name`](name) | 檢索或設定目前的 Csv 物件的名稱。 |
 | [`QuotationMark`](quotation_mark) | 檢索或設定目前的 Csv 物件的引號標記。 |
-| [`RowHeading`](row_heading) | 與在自訂對話方塊中 [**CSV 格式** 頁面](../../dlg/customize/csv/index) 上的 **列標題** 文字方塊對應。 |
-| [`Title`](title) | 與在自訂對話方塊中 [**CSV** 頁面](../../dlg/customize/csv/index) 上的 **工具列按鈕標題** 文字方塊對應。 |
+| [`RowHeading`](row_heading) | 指定左側有幾欄是列標題。 |
+| [`Title`](title) | 指定此格式的工具列按鈕上的文字。 |
 
 ## 備註
 

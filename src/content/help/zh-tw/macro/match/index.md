@@ -10,6 +10,21 @@
 | [`Length`](length) | 一個包含符合字串總長度的唯讀值。 |
 | [`Value`](value) | 一個包含符合值或文字的唯讀值。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示文件中的第一個數字，以及該數字在文字中的位置。
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+m = re.Find( document.Text );
+if( m ) {
+	alert( m.Item( 0 ).Value + ", " + m.Item( 0 ).FirstIndex );
+}
+```
+
 ## 版本
 
 支援 EmEditor Professional Version 15.9 或之後的版本。

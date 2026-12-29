@@ -6,17 +6,17 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`CamelCase`](camelcase) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[キャメル ケースに対応\] チェック ボックスに相当します。 |
-| [`Comment`](comment) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[コメント\] チェック ボックスに相当します。 |
-| [`DoubleQuotes`](doublequotes) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[2重引用符で囲まれた文字列\] チェック ボックスに相当します。 |
-| [`Enabled`](enabled) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[スペル チェックを行う\] チェック ボックスに相当します。 |
-| [`Highlight`](highlight) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[強調文字列\] チェック ボックスに相当します。 |
-| [`Hyperlink`](hyperlink) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[ハイパーリンク\] チェック ボックスに相当します。 |
-| [`InTag`](intag) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[タグ\] チェック ボックスに相当します。 |
-| [`Quote`](quote) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[引用マークで始まる行\] チェック ボックスに相当します。 |
-| [`Rest`](rest) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[上記以外\] チェック ボックスに相当します。 |
-| [`Script`](script) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[スクリプト\] チェック ボックスに相当します。 |
-| [`SingleQuotes`](singlequotes) | 構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の \[1重引用符で囲まれた文字列\] チェック ボックスに相当します。 |
+| [`CamelCase`](camelcase) | 「colorList」のような名前の各部分を、それぞれ 1 つの単語としてスペル チェックを行うかどうかを指定します。 |
+| [`Comment`](comment) | コメントのスペル チェックを行うかどうかを指定します。 |
+| [`DoubleQuotes`](doublequotes) | 2 重引用符で囲まれた文字列のスペル チェックを行うかどうかを指定します。 |
+| [`Enabled`](enabled) | 入力中にスペル チェックを行うかどうかを指定します。 |
+| [`Highlight`](highlight) | 強調文字列のスペル チェックを行うかどうかを指定します。 |
+| [`Hyperlink`](hyperlink) | リンクのスペル チェックを行うかどうかを指定します。 |
+| [`InTag`](intag) | タグの中の文字列のスペル チェックを行うかどうかを指定します。 |
+| [`Quote`](quote) | 引用行のスペル チェックを行うかどうかを指定します。 |
+| [`Rest`](rest) | そのほかのすべての文字列のスペル チェックを行うかどうかを指定します。 |
+| [`Script`](script) | スクリプトのスペル チェックを行うかどうかを指定します。 |
+| [`SingleQuotes`](singlequotes) | 1 重引用符で囲まれた文字列のスペル チェックを行うかどうかを指定します。 |
 
 ## 例
 

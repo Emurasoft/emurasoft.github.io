@@ -27,6 +27,18 @@ yPos = document.selection.GetAnchorPointY( nFlags )
 | eePosCellLogical | 邏輯坐標中的 CSV 儲存格單位。 |
 | eePosCellView | 顯示坐標中的 CSV 儲存格單位。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示選取的行數。
+
+```javascript
+s = document.selection;
+n = Math.abs( s.GetActivePointY( eePosLogical ) - s.GetAnchorPointY( eePosLogical ) ) + 1;
+alert( n );
+```
+
 ## 版本
 
 支援 EmEditor 4.03 或之後的版本。

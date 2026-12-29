@@ -6,25 +6,25 @@ This object has the settings of the [**Highlight (1)** page](../../dlg/propertie
 
 | Property | Description |
 | --- | --- |
-| [`AutoCompleteBrackets`](auto_complete_brackets) | Corresponds to the **Auto-complete brackets/quotation marks** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`CommentBegin`](comment_begin) | Corresponds to the **Comments** group box - **Begin** text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`CommentEnd`](comment_end) | Corresponds to the **Comments** group box - **End** text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`Enabled`](enabled) | Corresponds to the **Enable keyword highlight** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
-| [`EscapeCharacter`](escape_character) | Corresponds to the **Strings enclosed in quotation marks** group box - **Escape character** text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`HighlightCharRef`](highlight_char_ref) | Corresponds to the **HTML character reference** item of the **Active String** list box in the [**Link** page](../../dlg/properties/link/index) of Configuration Properties. |
-| [`HighlightMatchingBrackets`](highlight_matching_brackets) | Corresponds to the **Highlight matching brackets** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`HighlightMatchingTag`](highlight_matching_tag) | Corresponds to the **Highlight matching tag** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`LineComment1`](line_comment1) | Corresponds to the **Comments** group box - **Line comment** (1) text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`LineComment2`](line_comment2) | Corresponds to the **Comments** group box - **Line comment** (2) text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
+| [`AutoCompleteBrackets`](auto_complete_brackets) | Specifies whether the closing bracket or quotation mark is inserted when you type the opening one. |
+| [`CommentBegin`](comment_begin) | Specifies the string that begins a comment of one or more lines. |
+| [`CommentEnd`](comment_end) | Specifies the string that ends a comment of one or more lines. |
+| [`Enabled`](enabled) | Specifies whether the words of the [`List`](list) property are highlighted. |
+| [`EscapeCharacter`](escape_character) | Specifies the character that makes a quotation mark inside a string a normal character. |
+| [`HighlightCharRef`](highlight_char_ref) | Specifies whether HTML character references, such as \&copy;, are active strings. |
+| [`HighlightMatchingBrackets`](highlight_matching_brackets) | Specifies whether the matching bracket is highlighted when the cursor is at a bracket. |
+| [`HighlightMatchingTag`](highlight_matching_tag) | Specifies whether the matching tag is highlighted when the cursor is in a tag of an XML or XHTML document. |
+| [`LineComment1`](line_comment1) | Specifies the first string that begins a comment until the end of the line. |
+| [`LineComment2`](line_comment2) | Specifies the second string that begins a comment until the end of the line. |
 | [`List`](list) | Retrieves the [`HighlightList` collection](../highlight_list/index). |
-| [`QuoteContinue`](quote_continue) | Corresponds to the **Strings enclosed in quotation marks** group box - **Continue to the next line** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`QuoteDouble`](quote_double) | Corresponds to the **Strings enclosed in quotation marks** group box - **Double quotation marks** \["..."\] check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`QuoteSingle`](quote_single) | Corresponds to the **Strings enclosed in quotation marks** group box - **Single quotation marks** \['...'\] check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`ScriptBegin`](script_begin) | Corresponds to the **Script** group box - **Begin** text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`ScriptEnd`](script_end) | Corresponds to the **Script** group box - **End** text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`SpecialSyntax`](special_syntax) | Corresponds to the **Special syntax** drop-down list box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties. |
-| [`TagBegin`](tag_begin) | Corresponds to the **Begin tag** text box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
-| [`TagEnd`](tag_end) | Corresponds to the **End tag** text box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
+| [`QuoteContinue`](quote_continue) | Specifies whether a string in quotation marks can continue on the next line. |
+| [`QuoteDouble`](quote_double) | Specifies whether strings in double quotation marks are highlighted. |
+| [`QuoteSingle`](quote_single) | Specifies whether strings in single quotation marks are highlighted. |
+| [`ScriptBegin`](script_begin) | Specifies the string that begins a script in a document. |
+| [`ScriptEnd`](script_end) | Specifies the string that ends a script in a document. |
+| [`SpecialSyntax`](special_syntax) | Specifies the special syntax, such as HTML or Markdown. |
+| [`TagBegin`](tag_begin) | Specifies the character that begins a tag. |
+| [`TagEnd`](tag_end) | Specifies the character that ends a tag. |
 
 ## Examples
 

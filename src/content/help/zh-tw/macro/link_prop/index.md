@@ -6,11 +6,11 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`DBCharURL`](dbc_har_url) | 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **URI 和電子郵件地址可包含全形 Unicode 字元** 核取方塊相對應。 |
-| [`DoubleClickOnly`](double_click_only) | 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **僅允許按兩下** 核取方塊相對應。 |
-| [`KanaURL`](kana_url) | 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **URI 和電子郵件地址可包含半形 Unicode 字元** 核取方塊相對應。 |
-| [`URLCharacters`](url_characters) | 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **識別這些字元** 文字方塊相對應。 |
-| [`URLCharactersNotEnd`](url_characters_not_end) | 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上的 **結尾處不允許的字元** 文字方塊相對應。 |
+| [`DBCharURL`](dbc_har_url) | 指定網址和電子郵件地址是否能包含全形字元。 |
+| [`DoubleClickOnly`](double_click_only) | 指定是否不讓按一下的動作開啟連結和其他主動字串。 |
+| [`KanaURL`](kana_url) | 指定網址和電子郵件地址是否能包含 ASCII 以外的半形字元，例如半形片假名。 |
+| [`URLCharacters`](url_characters) | 指定網址和電子郵件地址可以包含的字元。 |
+| [`URLCharactersNotEnd`](url_characters_not_end) | 指定不能作為網址或電子郵件地址結尾的字元。 |
 
 ## 範例
 

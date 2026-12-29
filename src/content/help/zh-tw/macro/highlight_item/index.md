@@ -6,14 +6,29 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Case`](case) | 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **大小寫須相符** 核取方塊相對應。 |
+| [`Case`](case) | 指定是否僅在大小寫相符時醒目提示單字。 |
 | [`Color`](color) | 指定醒目提示的顏色。 |
-| [`InsideTag`](inside_tag) | 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **僅限標籤內** 核取方塊相對應。 |
+| [`InsideTag`](inside_tag) | 指定是否僅在標籤內醒目提示單字。 |
 | [`Name`](name) | 指定要醒目提示的單字。 |
-| [`RegExp`](reg_exp) | 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **規則運算式** 核取方塊相對應。 |
-| [`RightAll`](right_all) | 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **醒目提示單字及其右側區域** 核取方塊相對應。 |
-| [`RightSide`](right_side) | 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **醒目提示單字及其右側文字** 核取方塊相對應。 |
-| [`Word`](word) | 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **全字拼寫須相符** 核取方塊相對應。 |
+| [`RegExp`](reg_exp) | 指定單字是否為規則運算式。 |
+| [`RightAll`](right_all) | 指定是否從單字一直醒目提示到視窗的右邊緣。 |
+| [`RightSide`](right_side) | 指定是否從單字一直醒目提示到行尾。 |
+| [`Word`](word) | 指定是否僅在整個單字相符時醒目提示。 |
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示目前組態中醒目提示的單字。
+
+```javascript
+list = document.Config.Highlight.List;
+str = "";
+for( i = 1; i <= list.Count; i++ ) {
+	str += list.Item( i ).Name + " ";
+}
+alert( str );
+```
 
 ## 版本
 

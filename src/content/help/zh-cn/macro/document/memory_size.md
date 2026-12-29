@@ -16,6 +16,16 @@ n = document.MemorySize
 document.MemorySize = n
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例以字节为单位显示一个内存块的大小。
+
+```javascript
+alert( Math.pow( 2, document.MemorySize ) );
+```
+
 ## 版本
 
 支持 EmEditor v17.8 或之后的版本。

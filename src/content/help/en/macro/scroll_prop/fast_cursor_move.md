@@ -1,6 +1,6 @@
 # FastCursorMove Property (ScrollProp Object)
 
-Corresponds to the **Faster cursor movement** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Specifies whether the cursor moves two characters or lines at a time while you hold down an arrow key. Corresponds to the **Faster cursor movement** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.FastCursorMove = b;
 ```vbscript
 b = object.FastCursorMove
 object.FastCursorMove = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.FastCursorMove = true;
+cfg.Save();
 ```
 
 ## Version

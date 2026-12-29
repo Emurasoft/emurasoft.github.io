@@ -24,6 +24,20 @@ object.Reset [ strName ]
 
 이 메서드는 이 개체의 설정만 초기화합니다. 설정을 적용하려면 [Save](save) 메서드를 호출하십시오.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 확인 메시지를 표시한 다음 현재 구성을 초기화합니다.
+
+```javascript
+cfg = document.Config;
+if( confirm( "Reset the configuration " + cfg.Name + "?" ) ) {
+	cfg.Reset();
+	cfg.Save();
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

@@ -16,6 +16,16 @@ bHighlightTag = document.HighlightTag
 document.HighlightTag = bHighlightTag
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例打开或关闭标签的高亮显示。
+
+```javascript
+document.HighlightTag = !document.HighlightTag;
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

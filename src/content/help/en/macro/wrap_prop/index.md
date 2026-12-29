@@ -6,11 +6,11 @@ This object has the settings of the [**Wrap** page](../../dlg/properties/wrap/in
 
 | Property | Description |
 | --- | --- |
-| [`Kinsoku`](kinsoku) | Corresponds to the **Wrap these characters** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
-| [`KinsokuBegin`](kinsoku_begin) | Corresponds to the **Not allowed at line start** text box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
-| [`KinsokuEnd`](kinsoku_end) | Corresponds to the **Not allowed at line end** text box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
-| [`WordWrap`](word_wrap) | Corresponds to the **Word wrap** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
-| [`WordWrapAfterMarks`](word_wrap_after_marks) | Corresponds to the **Enable word wrap after marks** check box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties. |
+| [`Kinsoku`](kinsoku) | Specifies whether the characters of the [`KinsokuBegin`](kinsoku_begin) and [`KinsokuEnd`](kinsoku_end) properties are kept away from the start and the end of lines. |
+| [`KinsokuBegin`](kinsoku_begin) | Specifies the characters that a wrapped line cannot start with. |
+| [`KinsokuEnd`](kinsoku_end) | Specifies the characters that a wrapped line cannot end with. |
+| [`WordWrap`](word_wrap) | Specifies whether lines wrap between words, so that no word is divided. |
+| [`WordWrapAfterMarks`](word_wrap_after_marks) | Specifies whether a line can also wrap after punctuation marks. |
 
 ## Examples
 

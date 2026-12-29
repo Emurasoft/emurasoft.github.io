@@ -6,11 +6,11 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`DBCharURL`](dbc_har_url) | 구성 속성의 [**링크** 페이지](../../dlg/properties/link/index)에 있는 **URI와 이메일 주소에 전각 유니코드 문자 포함 가능** 체크 박스에 해당합니다. |
-| [`DoubleClickOnly`](double_click_only) | 구성 속성의 [**링크** 페이지](../../dlg/properties/link/index)에 있는 **더블 클릭만 사용** 체크 박스에 해당합니다. |
-| [`KanaURL`](kana_url) | 구성 속성의 [**링크** 페이지](../../dlg/properties/link/index)에 있는 **URI와 이메일 주소에 반각 유니코드 문자 포함 가능** 체크 박스에 해당합니다. |
-| [`URLCharacters`](url_characters) | 구성 속성의 [**링크** 페이지](../../dlg/properties/link/index)에 있는 **이 문자들을 인식** 텍스트 상자에 해당합니다. |
-| [`URLCharactersNotEnd`](url_characters_not_end) | 구성 속성의 [**링크** 페이지](../../dlg/properties/link/index)에 있는 **끝에 허용되지 않는 문자** 텍스트 상자에 해당합니다. |
+| [`DBCharURL`](dbc_har_url) | 웹 주소와 전자 메일 주소에 전각 문자를 허용할지 여부를 지정합니다. |
+| [`DoubleClickOnly`](double_click_only) | 한 번 클릭으로는 링크와 다른 활성 문자열이 열리지 않게 할지 여부를 지정합니다. |
+| [`KanaURL`](kana_url) | 웹 주소와 전자 메일 주소에 반각 가타카나와 같이 ASCII가 아닌 반각 문자를 허용할지 여부를 지정합니다. |
+| [`URLCharacters`](url_characters) | 웹 주소와 전자 메일 주소에 사용할 수 있는 문자를 지정합니다. |
+| [`URLCharactersNotEnd`](url_characters_not_end) | 웹 주소와 전자 메일 주소의 끝에 올 수 없는 문자를 지정합니다. |
 
 ## 예시
 

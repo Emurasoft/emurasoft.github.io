@@ -41,7 +41,7 @@ This object is EmEditor itself. It opens files, searches in files, and runs comm
 | [`OpenFile`](editor_openfile) | Opens an existing file. |
 | [`QueryStatusByID`](editor_querystatusbyid) | Retrieves the current status of the specified command, whether it is enabled and checked. |
 | [`QueryStringByID`](editor_querystringbyid) | Retrieves the string associated with the specified command. |
-| [`RefreshCommonSettings`](refresh_common_settings) | Loads common settings and refreshes the EmEditor window. |
+| [`RefreshCommonSettings`](refresh_common_settings) | Loads the common settings again, and redraws the EmEditor window. |
 | [`ReplaceInFiles`](editor_replaceinfiles) | Replaces text in multiple files. |
 | [`SaveAll`](editor_saveall) | Saves all currently open files. |
 | [`SaveCloseAll`](editor_savecloseall) | Saves and closes all open files. |

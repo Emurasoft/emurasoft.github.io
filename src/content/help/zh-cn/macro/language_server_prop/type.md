@@ -1,6 +1,6 @@
 # Type 属性 (LanguageServerProp 对象)
 
-与**文档类型**下拉列表框相对应，该列表框在在配置属性对话框中的[**语言服务器**页面](../../dlg/properties/language_server/index)上。
+指定 EmEditor 使用哪个语言服务器。与**文档类型**下拉列表框相对应，该列表框在在配置属性对话框中的[**语言服务器**页面](../../dlg/properties/language_server/index)上。
 
 ### \[JavaScript\]
 
@@ -29,6 +29,18 @@ Type 属性应该是以下值之一。
 | eeTypeJSON | JSON |
 | eeTypePerl | Perl |
 | eeTypePython | Python |
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例更改当前配置的此设置，并保存该配置。
+
+```javascript
+cfg = document.Config;
+cfg.LanguageServer.Type = eeTypeJS;
+cfg.Save();
+```
 
 ## 版本
 

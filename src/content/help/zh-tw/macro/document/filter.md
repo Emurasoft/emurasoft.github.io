@@ -80,6 +80,10 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 返回值是與指定字串符合的行數。如果指定的字串為空，並且未指定 eeExFindBookmarkedOnly、eeExFindUnbookmarkedOnly 和 eeExFindMatchNL 中的任何一個，則返回值為 -1。如果指定了 eeFindContinue，則返回值為 0。
 
+## 備註
+
+不會搜尋位於 `xEnd` 的字元。例如，若要搜尋前 5 個字元，請將 `xBegin` 指定為 1，並將 `xEnd` 指定為 6。若要搜尋最後 5 個字元，請指定 0 和 6。
+
 ## 範例
 
 ### \[JavaScript\]

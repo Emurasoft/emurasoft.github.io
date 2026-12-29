@@ -1,6 +1,6 @@
 # ShowFullPath 属性 (FileProp 对象)
 
-与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **显示包含完整路径的文件名** 复选框相对应。
+指定是否在窗口标题中显示文件的完整路径。与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **显示包含完整路径的文件名** 复选框相对应。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowFullPath = b;
 ```vbscript
 b = object.ShowFullPath
 object.ShowFullPath = b
+```
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例更改当前配置的此设置，并保存该配置。
+
+```javascript
+cfg = document.Config;
+cfg.File.ShowFullPath = true;
+cfg.Save();
 ```
 
 ## 版本

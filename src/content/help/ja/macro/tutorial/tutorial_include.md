@@ -27,3 +27,5 @@ document.selection.Text = putQuotes( document.selection.Text );
 ```
 
 `import` を使用するライブラリや、Node.js が必要なライブラリは動作しません。信頼できるライブラリだけを含めてください。
+
+マクロとそのファイルをほかの人に送るには、[マクロをほかの人と共有する (チュートリアル)](tutorial_share)を参照してください。

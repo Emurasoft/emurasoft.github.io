@@ -11,6 +11,8 @@ cfg.Indent.InsertSpaces = true;
 cfg.Save();
 ```
 
+[配置的所有设置](../config/settings_list)页面列出了每项设置对应的属性。
+
 下面的宏更改所有配置：
 
 ```javascript

@@ -27,6 +27,17 @@ xPos = document.selection.GetAnchorPointX( nFlags )
 | eePosLogicalA | eePosLogical과 같지만 전각 문자를 2로 셉니다. |
 | eePosCell | CSV 셀 단위입니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 선택 영역이 시작되는 위치와 끝나는 위치를 표시합니다. 기준 지점은 선택을 시작한 위치입니다.
+
+```javascript
+s = document.selection;
+alert( "From " + s.GetAnchorPointX( eePosLogical ) + " to " + s.GetActivePointX( eePosLogical ) );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.03 이상에서 지원됩니다.

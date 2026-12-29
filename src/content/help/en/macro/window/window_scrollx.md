@@ -20,6 +20,16 @@ scrollX = xPos
 
 An error occurs if the Window object is not the EmEditor window.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example shows the start of the lines.
+
+```javascript
+scrollX = 1;
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

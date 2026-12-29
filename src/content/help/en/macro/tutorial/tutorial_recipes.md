@@ -80,3 +80,5 @@ document.selection.Find( "https?://[^\\s\"'<>)]+", eeFindExtract | eeFindReplace
 
 - [Find the Right Method (Tutorial)](tutorial_tasks)
 - [Make a Toolbar Button for a Macro (Tutorial)](tutorial_toolbar)
+- [Work with Dates and Times (Tutorial)](tutorial_date)
+- [Work with Numbers (Tutorial)](tutorial_numbers)

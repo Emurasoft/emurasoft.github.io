@@ -1,6 +1,6 @@
 # Word 属性 (HighlightItem 对象)
 
-与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **匹配整个单词** 复选框相对应。
+指定是否仅在匹配整个单词时高亮显示该单词。与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **匹配整个单词** 复选框相对应。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,20 @@ item.Word = b;
 ```vbscript
 b = item.Word
 item.Word = b
+```
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例更改当前配置中第一个高亮显示的单词的此设置。
+
+```javascript
+cfg = document.Config;
+if( cfg.Highlight.List.Count > 0 ) {
+	cfg.Highlight.List.Item( 1 ).Word = true;
+	cfg.Save();
+}
 ```
 
 ## 版本

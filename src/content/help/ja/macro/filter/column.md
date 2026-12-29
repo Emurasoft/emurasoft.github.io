@@ -1,6 +1,6 @@
 # Column プロパティ (Filter オブジェクト)
 
-取得するテキストの列の 1 から始まるインデックスを指定します。0 を指定すると行全体から検索します。-1 を指定すると Begin と End パラメーターによってテキストの開始位置と終了位置を指定します。
+検索する場所を指定します。CSV の列を検索する場合は列番号、行全体を検索する場合は 0、[`Begin`](begin) プロパティと [`End`](end) プロパティの間の部分を検索する場合は -1 を指定します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,20 @@ item.Column = n;
 ```vbscript
 n = item.Column
 item.Column = n
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、CSV 文書の行のうち、2 列目に「Rome」を含む行だけを表示します。
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "Rome", true );
+fs.Item( 1 ).Column = 2;
+document.filters = fs;
 ```
 
 ## バージョン

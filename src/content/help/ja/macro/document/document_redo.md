@@ -14,6 +14,17 @@ document.Redo();
 document.Redo
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、最後の操作を元に戻し、もう一度やり直します。
+
+```javascript
+document.Undo();
+document.Redo();
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

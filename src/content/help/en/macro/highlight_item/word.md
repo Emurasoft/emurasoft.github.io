@@ -1,6 +1,6 @@
 # Word Property (HighlightItem Object)
 
-Corresponds to the **Whole word only** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
+Specifies whether the word is highlighted only if it is a whole word. Corresponds to the **Whole word only** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,20 @@ item.Word = b;
 ```vbscript
 b = item.Word
 item.Word = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the first highlighted word of the current configuration.
+
+```javascript
+cfg = document.Config;
+if( cfg.Highlight.List.Count > 0 ) {
+	cfg.Highlight.List.Item( 1 ).Word = true;
+	cfg.Save();
+}
 ```
 
 ## Version

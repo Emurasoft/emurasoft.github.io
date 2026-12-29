@@ -1,6 +1,6 @@
 # ShowUserDefinedGuides Property (MarkProp Object)
 
-Corresponds to the **Show user-defined guides** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
+Specifies whether the vertical lines that you defined are shown. Corresponds to the **Show user-defined guides** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowUserDefinedGuides = b;
 ```vbscript
 b = object.ShowUserDefinedGuides
 object.ShowUserDefinedGuides = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowUserDefinedGuides = true;
+cfg.Save();
 ```
 
 ## Version

@@ -16,6 +16,19 @@ n = reg.Flags
 reg.Flags = n
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、大文字と小文字を区別し、単語のみを検索します。
+
+```javascript
+re = editor.regex;
+re.Flags = eeFindReplaceRegExp | eeFindReplaceCase | eeFindReplaceOnlyWord;
+re.Pattern = "IT";
+alert( re.Find( "it ITEM IT" ).Item( 0 ).FirstIndex );
+```
+
 ## バージョン
 
 EmEditor Professional Version 26.1 以上で利用できます。

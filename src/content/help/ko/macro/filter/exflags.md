@@ -31,6 +31,20 @@ n = item.ExFlags
 item.ExFlags = n
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 20 이상의 숫자가 있는 줄만 표시합니다.
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "[20,)", true );
+fs.Item( 1 ).ExFlags = eeExFindNumberRange;
+document.filters = fs;
+```
+
 ## 버전
 
 EmEditor Professional 버전 19.9 이상에서 지원됩니다.

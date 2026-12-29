@@ -1,6 +1,6 @@
 # RefreshCommonSettings 方法 (Editor 对象)
 
-加载常用设置并刷新 EmEditor 窗口。
+重新加载通用设置，并重绘 EmEditor 窗口。
 
 ### \[JavaScript\]
 
@@ -12,6 +12,16 @@ editor.RefreshCommonSettings();
 
 ```vbscript
 editor.RefreshCommonSettings
+```
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在其他程序更改通用设置之后，重新加载这些设置。
+
+```javascript
+editor.RefreshCommonSettings();
 ```
 
 ## 版本

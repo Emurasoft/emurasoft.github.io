@@ -16,6 +16,22 @@ b = reg.Fuzzy
 reg.Fuzzy = b
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 오타가 있는 단어를 찾습니다.
+
+```javascript
+re = editor.regex;
+re.Fuzzy = true;
+re.Pattern = "banana";
+m = re.Find( "one bannana" );
+if( m ) {
+	alert( m.Item( 0 ).Value );
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 22.0 이상에서 지원됩니다.

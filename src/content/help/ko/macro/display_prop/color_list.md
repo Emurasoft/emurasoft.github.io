@@ -14,6 +14,18 @@ list = object.ColorList;
 Set list = object.ColorList
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 주석의 텍스트 색을 녹색으로 변경합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Display.ColorList.Item( eeColorComment ).TextColor = 128 << 8;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

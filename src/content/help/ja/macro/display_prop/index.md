@@ -6,11 +6,11 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`CharacterSpace`](character_space) | 構成のプロパティの [\[表示\] ページ](../../dlg/properties/display/index) の \[文字間\] テキスト ボックスに相当します。 |
+| [`CharacterSpace`](character_space) | 文字と文字の間隔を、ピクセル単位で指定します。 |
 | [`ColorList`](color_list) | 色のリストの [DisplayList コレクション](../display_list/index) を取得します。 |
-| [`LineSpace`](line_space) | 構成のプロパティの [\[表示\] ページ](../../dlg/properties/display/index) の \[行間\] テキスト ボックスに相当します。 |
-| [`QuoteMarks`](quote_marks) | 構成のプロパティの [\[表示\] ページ](../../dlg/properties/display/index) の \[引用マーク\] テキスト ボックスに相当します。 |
-| [`SearchColors`](search_colors) | 構成のプロパティの [\[表示\] ページ](../../dlg/properties/display/index) の \[検索色\] テキスト ボックスに相当します。 |
+| [`LineSpace`](line_space) | 行と行の間隔を、1 行の高さの 10 分の 1 を単位として指定します。 |
+| [`QuoteMarks`](quote_marks) | メールの > のように、引用行の先頭にある文字を指定します。 |
+| [`SearchColors`](search_colors) | 最近検索した文字列のうち、いくつを異なる色で強調表示するかを指定します。 |
 | [`SearchList`](search_list) | 検索色のリストの [DisplayList コレクション](../display_list/index) を取得します。 |
 
 ## 例

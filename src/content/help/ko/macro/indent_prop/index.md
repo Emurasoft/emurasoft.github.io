@@ -6,16 +6,16 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`AutoIndent`](auto_indent) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **자동 들여쓰기 활성화** 체크 박스에 해당합니다. |
-| [`Begin`](begin) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **들여쓰기 시작** 텍스트 상자에 해당합니다. |
-| [`End`](end) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **들여쓰기 끝** 텍스트 상자에 해당합니다. |
-| [`EndOfStatement`](end_of_statement) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **구문의 끝** 텍스트 상자에 해당합니다. |
-| [`IgnoreAfter`](ignore_after) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **(정규식) 다음 무시** 텍스트 상자에 해당합니다. |
-| [`IndentColumns`](indent_columns) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **들여쓰기 열** 텍스트 상자에 해당합니다. |
-| [`InsertSpaces`](insert_spaces) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **탭 대신 공백 삽입** 체크 박스에 해당합니다. |
-| [`RegExp`](reg_exp) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **정규식 사용** 체크 박스에 해당합니다. |
-| [`TabColumns`](tab_columns) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **탭 열** 텍스트 상자에 해당합니다. |
-| [`WrapIndent`](wrap_indent) | [**탭/들여쓰기** 대화 상자](../../dlg/properties/general/indent/index)의 **줄 바꿈 들여쓰기** 체크 박스에 해당합니다. |
+| [`AutoIndent`](auto_indent) | 새 줄을 이전 줄과 같은 들여쓰기로 시작할지 여부를 지정합니다. |
+| [`Begin`](begin) | 다음 줄의 들여쓰기를 한 수준 늘리는 문자를 지정합니다. |
+| [`End`](end) | 줄의 들여쓰기를 한 수준 줄이는 문자를 지정합니다. |
+| [`EndOfStatement`](end_of_statement) | 구문의 끝을 나타내는 문자를 지정합니다. |
+| [`IgnoreAfter`](ignore_after) | 정규식을 지정합니다. 이 정규식과 일치하는 줄 다음에서는 들여쓰기가 자동으로 바뀌지 않습니다. |
+| [`IndentColumns`](indent_columns) | 들여쓰기 한 수준의 너비를 문자 수로 지정합니다. |
+| [`InsertSpaces`](insert_spaces) | Tab 키를 누를 때 탭 대신 공백을 삽입할지 여부를 지정합니다. |
+| [`RegExp`](reg_exp) | [`Begin`](begin), [`End`](end) 및 [`EndOfStatement`](end_of_statement) 속성을 정규식으로 취급할지 여부를 지정합니다. |
+| [`TabColumns`](tab_columns) | 탭의 너비를 문자 수로 지정합니다. |
+| [`WrapIndent`](wrap_indent) | 줄 바꿈된 부분을 그 줄의 들여쓰기 위치에서 시작할지 여부를 지정합니다. |
 
 ## 예시
 

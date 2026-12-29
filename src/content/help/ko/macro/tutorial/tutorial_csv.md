@@ -66,3 +66,5 @@ document.Filter( "Berlin", 2, eeFindWholeString );
 이 매크로는 첫 번째 줄을 맨 위에 고정하고, 열 3의 숫자가 큰 순서로 줄을 정렬한 다음, Berlin의 줄만 표시합니다.
 
 `Join`, `SplitColumn`, `PivotTable`과 같은 다른 메서드는 [`Document` 개체](../document/index)와 [`Editor` 개체](../editor/index)를 참조하십시오.
+
+CSV 문서로 HTML 표, Markdown 표 또는 JSON을 만들려면 [CSV 문서를 다른 형식으로 변환 (튜토리얼)](tutorial_csv_convert)을 참조하십시오.

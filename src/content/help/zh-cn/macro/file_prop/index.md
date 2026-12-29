@@ -6,22 +6,22 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`CheckFileChanged`](check_file_changed) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **被其他程序更改时** 下拉列表框相对应。 |
-| [`DetectAll`](detect_all) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **全部检测** 复选框相对应。 |
-| [`DetectCharset`](detect_charset) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **检测 HTML/XML 字符集** 复选框相对应。 |
-| [`DetectCSV`](detect_csv) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **要检测的 CSV 文件** 列表框中的第一个 CSV 格式相对应。 |
-| [`DetectDSV`](detect_dsv) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **要检测的 CSV 文件** 列表框中的第三个 CSV 格式相对应。 |
-| [`DetectTSV`](detect_tsv) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **要检测的 CSV 文件** 列表框中的第二个 CSV 格式相对应。 |
-| [`DetectUnicodeSignature`](detect_unicode_signature) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **检测 Unicode 签名(BOM)** 复选框相对应。 |
-| [`DetectUTF8`](detect_utf8) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **检测 UTF-8** 复选框相对应。 |
-| [`Encoding`](encoding) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **文件打开时的编码** 下拉列表框相对应。 |
-| [`MonitorInterval`](monitor_interval) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **监控时间间隔** 文本框相对应。 |
-| [`NoFullPathIfNotActive`](no_full_path_if_not_active) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **失去焦点时不显示完整路径** 复选框相对应。 |
-| [`NotepadDiary`](notepad_diary) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **创建与记事本兼容的日志文件** 复选框相对应。 |
-| [`PromptInconsistentReturns`](prompt_inconsistent_returns) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **换行符不一致时进行提示** 复选框相对应。 |
-| [`PromptInvalid`](prompt_invalid) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **如果发现无效字符时进行提示** 复选框相对应。 |
-| [`PromptNull`](prompt_null) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **如果发现空字符时进行提示** 复选框相对应。 |
-| [`ShowFullPath`](show_full_path) | 与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **显示包含完整路径的文件名** 复选框相对应。 |
+| [`CheckFileChanged`](check_file_changed) | 指定其他程序更改了已打开的文件时 EmEditor 的处理方式。 |
+| [`DetectAll`](detect_all) | 指定是否在打开文件时从所有可用的编码中推测编码。推测结果可能有误，尤其是对于较小的文件。 |
+| [`DetectCharset`](detect_charset) | 指定是否使用文件中写明的编码，例如 HTML 中的 charset= 或 XML 中的 encoding=。 |
+| [`DetectCSV`](detect_csv) | 指定是否在文件符合第一个 CSV 格式时，以该 CSV 模式打开文件。 |
+| [`DetectDSV`](detect_dsv) | 指定是否在文件符合第三个 CSV 格式时，以该 CSV 模式打开文件。 |
+| [`DetectTSV`](detect_tsv) | 指定是否在文件符合第二个 CSV 格式时，以该 CSV 模式打开文件。 |
+| [`DetectUnicodeSignature`](detect_unicode_signature) | 指定是否根据文件的 Unicode 签名 (BOM) 选择编码。 |
+| [`DetectUTF8`](detect_utf8) | 指定是否检查文件的编码是否为 UTF-8。 |
+| [`Encoding`](encoding) | 指定打开文件时的编码。如果 EmEditor 未检测到其他编码，则使用此编码。 |
+| [`MonitorInterval`](monitor_interval) | 在 22.5 或之后的版本中不起作用。 |
+| [`NoFullPathIfNotActive`](no_full_path_if_not_active) | 指定是否在窗口处于非活动状态时，只在标题中显示文件名。 |
+| [`NotepadDiary`](notepad_diary) | 指定是否在每次打开以 .LOG 开头的文件时，在末尾添加日期和时间。 |
+| [`PromptInconsistentReturns`](prompt_inconsistent_returns) | 指定是否在文件包含不同的换行符时显示消息。 |
+| [`PromptInvalid`](prompt_invalid) | 指定是否在文件包含对该编码无效的字符时显示消息。 |
+| [`PromptNull`](prompt_null) | 指定是否在文件包含空字符时显示消息。 |
+| [`ShowFullPath`](show_full_path) | 指定是否在窗口标题中显示文件的完整路径。 |
 
 ## 示例
 

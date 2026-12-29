@@ -6,22 +6,22 @@ This object has the settings of the [**File** page](../../dlg/properties/file/in
 
 | Property | Description |
 | --- | --- |
-| [`CheckFileChanged`](check_file_changed) | Corresponds to the **Changed by another program** drop-down list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`DetectAll`](detect_all) | Corresponds to the **Detect all** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`DetectCharset`](detect_charset) | Corresponds to the **Detect HTML/XML charset** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`DetectCSV`](detect_csv) | Corresponds to the first CSV format in the **CSV files to detect** list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`DetectDSV`](detect_dsv) | Corresponds to the third CSV format in the **CSV files to detect** list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`DetectTSV`](detect_tsv) | Corresponds to the second CSV format in the **CSV files to detect** list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`DetectUnicodeSignature`](detect_unicode_signature) | Corresponds to the **Detect Unicode signature (BOM)** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`DetectUTF8`](detect_utf8) | Corresponds to the **Detect UTF-8** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`Encoding`](encoding) | Corresponds to the **Opening encoding** drop-down list box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`MonitorInterval`](monitor_interval) | Corresponds to the **Monitor interval** text box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`NoFullPathIfNotActive`](no_full_path_if_not_active) | Corresponds to the **Without the full path if not active** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`NotepadDiary`](notepad_diary) | Corresponds to the **Notepad-compatible diary** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`PromptInconsistentReturns`](prompt_inconsistent_returns) | Corresponds to the **Prompt about inconsistent newline characters** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`PromptInvalid`](prompt_invalid) | Corresponds to the **Prompt if an invalid character is found** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`PromptNull`](prompt_null) | Corresponds to the **Prompt if a null character is found** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`ShowFullPath`](show_full_path) | Corresponds to the **Show the file name with the full path** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
+| [`CheckFileChanged`](check_file_changed) | Specifies what EmEditor does if another program changes an open file. |
+| [`DetectAll`](detect_all) | Specifies whether EmEditor guesses the encoding from all available encodings when it opens a file. The guess can be wrong, especially for small files. |
+| [`DetectCharset`](detect_charset) | Specifies whether EmEditor uses the encoding that is written in the file, such as charset= in HTML or encoding= in XML. |
+| [`DetectCSV`](detect_csv) | Specifies whether a file is opened in the first CSV mode if it has this format. |
+| [`DetectDSV`](detect_dsv) | Specifies whether a file is opened in the third CSV mode if it has this format. |
+| [`DetectTSV`](detect_tsv) | Specifies whether a file is opened in the second CSV mode if it has this format. |
+| [`DetectUnicodeSignature`](detect_unicode_signature) | Specifies whether EmEditor uses the Unicode signature (BOM) of a file to select the encoding. |
+| [`DetectUTF8`](detect_utf8) | Specifies whether EmEditor checks if a file is in UTF-8. |
+| [`Encoding`](encoding) | Specifies the encoding for opening files. EmEditor uses it if it does not detect another encoding. |
+| [`MonitorInterval`](monitor_interval) | Has no effect in Version 22.5 or later. |
+| [`NoFullPathIfNotActive`](no_full_path_if_not_active) | Specifies whether the title shows only the file name while the window is not active. |
+| [`NotepadDiary`](notepad_diary) | Specifies whether the date and time are added at the end each time you open a file that starts with .LOG. |
+| [`PromptInconsistentReturns`](prompt_inconsistent_returns) | Specifies whether a message appears if a file has different newline characters. |
+| [`PromptInvalid`](prompt_invalid) | Specifies whether a message appears if a file has characters that are not valid in the encoding. |
+| [`PromptNull`](prompt_null) | Specifies whether a message appears if a file has null characters. |
+| [`ShowFullPath`](show_full_path) | Specifies whether the title of the window shows the full path of the file. |
 
 ## Examples
 

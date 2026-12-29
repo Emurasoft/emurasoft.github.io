@@ -38,8 +38,10 @@ item.Color = n
 
 ```javascript
 cfg = document.Config;
-cfg.Highlight.List.Item( 1 ).Color = 1;
-cfg.Save();
+if( cfg.Highlight.List.Count > 0 ) {
+	cfg.Highlight.List.Item( 1 ).Color = 1;
+	cfg.Save();
+}
 ```
 
 ## 버전

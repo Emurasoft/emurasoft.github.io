@@ -29,6 +29,23 @@ item.Flags = n
 | eeCtrl | 指定按下快速鍵時必須同時按下 CTRL 鍵。 |
 | eeAlt | 指定按下快速鍵時必須同時按下 ALT 鍵。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示使用 Alt 鍵的快速鍵數目。
+
+```javascript
+list = document.Config.Keyboard.List;
+n = 0;
+for( i = 1; i <= list.Count; i++ ) {
+	if( list.Item( i ).Flags & eeAlt ) {
+		n++;
+	}
+}
+alert( n );
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

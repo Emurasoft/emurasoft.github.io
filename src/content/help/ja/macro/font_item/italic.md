@@ -1,6 +1,6 @@
 # Italic プロパティ (FontItem オブジェクト)
 
-フォントがイタリック体に設定されていたらTrueです。
+フォントを斜体にするかどうかを指定します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ item.Italic = b;
 ```vbscript
 b = item.Italic
 item.Italic = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、標準フォントを斜体でないフォントにします。
+
+```javascript
+cfg = document.Config;
+cfg.Font.DisplayList.Item( eeFontNormal ).Italic = false;
+cfg.Save();
 ```
 
 ## バージョン

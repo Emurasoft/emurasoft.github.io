@@ -14,6 +14,16 @@ str = ScriptName;
 str = ScriptName
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、メッセージの先頭にマクロの名前を表示します。
+
+```javascript
+alert( ScriptName + ": Done" );
+```
+
 ## バージョン
 
 EmEditor Professional Version 5.00 以上で利用できます。

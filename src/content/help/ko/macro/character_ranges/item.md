@@ -20,6 +20,23 @@ Set item = list.Item( Index )
 
 항목의 인덱스를 0부터 시작하는 정수로 지정합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 유사 일치에서 다른 문자열로 취급하는 문자열의 목록을 출력 모음에 표시합니다.
+
+```javascript
+OutputBar.Visible = true;
+ranges = editor.FuzzyOptions.CharacterRanges;
+for( i = 0; i < ranges.Count; i++ ) {
+	item = ranges.Item( i );
+	if( !item.CharRange ) {
+		OutputBar.writeln( item.Find + " = " + item.TreatAs );
+	}
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 22.0 이상에서 지원됩니다.

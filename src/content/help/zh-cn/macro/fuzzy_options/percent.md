@@ -20,6 +20,18 @@ obj.Percent = n
 
 该值必须是 50 到 100。默认值为 75。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例只查找非常相似的字符串。
+
+```javascript
+fz = editor.FuzzyOptions;
+fz.Percent = 90;
+fz.Save();
+```
+
 ## 版本
 
 支持 EmEditor Professional Version 22.0 或之后的版本。

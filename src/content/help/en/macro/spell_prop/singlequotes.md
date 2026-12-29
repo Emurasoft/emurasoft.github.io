@@ -1,6 +1,6 @@
 # SingleQuotes Property (SpellProp Object)
 
-Corresponds to the **Strings enclosed in single quotation marks** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
+Specifies whether strings in single quotation marks are checked. Corresponds to the **Strings enclosed in single quotation marks** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.SingleQuotes = b;
 ```vbscript
 b = object.SingleQuotes
 object.SingleQuotes = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Spell.SingleQuotes = true;
+cfg.Save();
 ```
 
 ## Version

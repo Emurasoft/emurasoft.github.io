@@ -6,13 +6,13 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`DrawSeparatingLines`](draw_separating_lines) | 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **繪製分隔線** 核取方塊相對應。 |
-| [`Footer`](footer) | 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **頁尾** 文字方塊相對應。 |
-| [`Header`](header) | 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **頁首** 文字方塊相對應。 |
-| [`IgnoreColor`](ignore_color) | 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **忽略顏色和底線** 核取方塊相對應。 |
-| [`LineSpace`](line_space) | 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **行間距** 核取方塊相對應。 |
-| [`ShowLineNumbers`](show_line_numbers) | 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **列印行號** 核取方塊相對應。 |
-| [`WrapPage`](wrap_page) | 與組態屬性中 [**列印** 頁面](../../dlg/properties/print/index) 上的 **列印時按頁面換行** 核取方塊相對應。 |
+| [`DrawSeparatingLines`](draw_separating_lines) | 指定是否以線條分隔頁首、頁尾和文字。 |
+| [`Footer`](footer) | 指定每個列印頁面底端的文字。 |
+| [`Header`](header) | 指定每個列印頁面頂端的文字。 |
+| [`IgnoreColor`](ignore_color) | 指定是否在列印文字時不使用顏色和底線。 |
+| [`LineSpace`](line_space) | 指定列印時行與行之間的間距，以行高的十分之一為單位。 |
+| [`ShowLineNumbers`](show_line_numbers) | 指定是否列印行號。 |
+| [`WrapPage`](wrap_page) | 指定是否在列印時依紙張的寬度換行。 |
 
 ## 範例
 

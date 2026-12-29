@@ -16,6 +16,19 @@ n = item.Size
 item.Size = n
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 일반 글꼴을 2포인트 크게 합니다.
+
+```javascript
+cfg = document.Config;
+ft = cfg.Font.DisplayList.Item( eeFontNormal );
+ft.Size = ft.Size + 2;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

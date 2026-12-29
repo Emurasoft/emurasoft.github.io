@@ -16,6 +16,16 @@ ch = object.QuotationMark
 object.QuotationMark = ch
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、最初の CSV フォーマットの引用符を表示します。
+
+```javascript
+alert( editor.CsvList.Item( 1 ).QuotationMark );
+```
+
 ## バージョン
 
 EmEditor Professional Version 20.1 以上で利用できます。

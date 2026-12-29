@@ -1,6 +1,6 @@
 # ShowRuler 屬性 (GeneralProp 物件)
 
-與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **顯示尺規** 核取方塊相對應。
+指定是否在頂端顯示尺規。與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **顯示尺規** 核取方塊相對應。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowRuler = b;
 ```vbscript
 b = object.ShowRuler
 object.ShowRuler = b
+```
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會變更目前組態的這項設定，並儲存該組態。
+
+```javascript
+cfg = document.Config;
+cfg.General.ShowRuler = true;
+cfg.Save();
 ```
 
 ## 版本

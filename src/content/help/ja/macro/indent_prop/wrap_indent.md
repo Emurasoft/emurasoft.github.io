@@ -1,6 +1,6 @@
 # WrapIndent プロパティ (IndentProp オブジェクト)
 
-[\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の
+折り返した部分を、その行のインデントの位置から始めるかどうかを指定します。[\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の
 \[折り返しインデント\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.WrapIndent = b;
 ```vbscript
 b = object.WrapIndent
 object.WrapIndent = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Indent.WrapIndent = true;
+cfg.Save();
 ```
 
 ## バージョン

@@ -27,6 +27,17 @@ Specifies one of the following values:
 | eePosLogicalA | Same as eePosLogical but counts a full-width character as 2. |
 | eePosCell | CSV cell unit. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays where the selection starts and ends. The anchor point is where you started to select.
+
+```javascript
+s = document.selection;
+alert( "From " + s.GetAnchorPointX( eePosLogical ) + " to " + s.GetActivePointX( eePosLogical ) );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.03 or later.

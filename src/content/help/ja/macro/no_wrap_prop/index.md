@@ -6,7 +6,7 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`Enabled`](enabled) | 構成のプロパティの [\[分割禁止単語\] ページ](../../dlg/properties/no_wrap/index) の \[分割禁止単語の処理を有効にする\] チェック ボックスに相当します。 |
+| [`Enabled`](enabled) | [`List`](list) プロパティの単語を、行末で分割しないようにするかどうかを指定します。 |
 | [`List`](list) | [NoWrapList コレクション](../no_wrap_list/index) を取得します。 |
 
 ## 例

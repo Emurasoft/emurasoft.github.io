@@ -1,6 +1,6 @@
 # AllowDelimiter Property (Csv Object)
 
-Corresponds to the **Allow delimiters in quotes** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box.
+Specifies whether a cell in quotation marks can contain the delimiter. Corresponds to the **Allow delimiters in quotes** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.AllowDelimiter = b;
 ```vbscript
 b = object.AllowDelimiter
 object.AllowDelimiter = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the first CSV format.
+
+```javascript
+csvs = editor.CsvList;
+csvs.Item( 1 ).AllowDelimiter = true;
+editor.CsvList = csvs;
 ```
 
 ## Version

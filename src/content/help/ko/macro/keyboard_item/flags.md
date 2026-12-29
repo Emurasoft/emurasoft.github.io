@@ -29,6 +29,23 @@ item.Flags = n
 | eeCtrl | 바로 가기 키를 누를 때 CTRL 키를 누르고 있어야 함을 지정합니다. |
 | eeAlt | 바로 가기 키를 누를 때 ALT 키를 누르고 있어야 함을 지정합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 Alt 키를 사용하는 바로 가기 키의 수를 표시합니다.
+
+```javascript
+list = document.Config.Keyboard.List;
+n = 0;
+for( i = 1; i <= list.Count; i++ ) {
+	if( list.Item( i ).Flags & eeAlt ) {
+		n++;
+	}
+}
+alert( n );
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

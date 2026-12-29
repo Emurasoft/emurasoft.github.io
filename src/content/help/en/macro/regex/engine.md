@@ -25,6 +25,19 @@ n = reg.Engine
 reg.Engine = n
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example uses a feature that only the Onigmo engine has: \h matches a hexadecimal digit.
+
+```javascript
+re = editor.regex;
+re.Engine = eeExFindRegexOnigmo;
+re.Pattern = "\\h+";
+alert( re.Find( "xyz 1F4" ).Item( 0 ).Value );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 15.9 or later.

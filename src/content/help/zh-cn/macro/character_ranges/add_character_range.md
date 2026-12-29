@@ -32,6 +32,20 @@ list.AddCharacterRange nMin, nMax, sProperties, sTreatAs
 
 指定用来代替指定范围的字符串。如果指定空字符串，则会忽略指定的范围。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例使模糊匹配忽略 U+2010 到 U+2015 的连字符和破折号。
+
+```javascript
+fz = editor.FuzzyOptions;
+ranges = fz.CharacterRanges;
+ranges.AddCharacterRange( 0x2010, 0x2015, "", "" );
+fz.CharacterRanges = ranges;
+fz.Save();
+```
+
 ## 版本
 
 支持 EmEditor Professional Version 22.0 或之后的版本。

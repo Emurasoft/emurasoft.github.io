@@ -24,6 +24,19 @@ list.Insert Index, obj
 
 [`Csv` オブジェクト](../csv/index) を指定します。オブジェクトのコピーが挿入されます。他のオブジェクトを指定すると、エラーが発生します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、最初の CSV フォーマットのコピーを一覧の最後に追加し、その名前を変更します。
+
+```javascript
+csvs = editor.CsvList;
+csvs.Insert( csvs.Count + 1, csvs.Item( 1 ) );
+csvs.Item( csvs.Count ).Name = "My format";
+editor.CsvList = csvs;
+```
+
 ## バージョン
 
 EmEditor Professional Version 19.4 以上で利用できます。

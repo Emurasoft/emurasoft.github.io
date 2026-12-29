@@ -31,6 +31,17 @@ xPos = document.selection.GetBottomPointX( nFlags [, iSel ] )
 
 省略可能。複数選択の場合、1 から始まる選択のインデックスを指定します。0 を指定するか省略すると、通常の選択を指定します。1 以上を指定した場合、 `nFlags` には eePosLogical を指定する必要があります。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、選択した文字列の末尾にカーソルを移動します。
+
+```javascript
+s = document.selection;
+s.SetActivePoint( eePosLogical, s.GetBottomPointX( eePosLogical ), s.GetBottomPointY( eePosLogical ) );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

@@ -6,20 +6,20 @@ This object has the settings of a CSV format. To get the format of the current d
 
 | Property | Description |
 | --- | --- |
-| [`AllowDelimiter`](allow_delimiter) | Corresponds to the **Allow delimiters in quotes** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
-| [`AllowNL`](allow_nl) | Corresponds to the **Allow newlines in quotes** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
+| [`AllowDelimiter`](allow_delimiter) | Specifies whether a cell in quotation marks can contain the delimiter. |
+| [`AllowNL`](allow_nl) | Specifies whether a cell in quotation marks can contain newline characters. |
 | [`Delimiter`](delimiter) | Retrieves or sets the delimiter for the current Csv object. |
-| [`EnableTitle`](enable_title) | Corresponds to the **Toolbar button title** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
-| [`Escape`](escape) | Corresponds to the **Use an escape character** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
-| [`FirstDetectLine`](first_detect_line) | Corresponds to the **First line to detect** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
-| [`Heading`](heading) | Corresponds to the **Column headings** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
-| [`LinesCell`](lines_cell) | Corresponds to the **Max newlines in a cell** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
-| [`MaxDetectLines`](max_detect_lines) | Corresponds to the **Max lines to detect** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
-| [`MinDetectDelimiter`](min_detect_delimiter) | Corresponds to the **Min delimiters to detect** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
+| [`EnableTitle`](enable_title) | Specifies whether the toolbar button of the format shows the text of the [`Title`](title) property. |
+| [`Escape`](escape) | Specifies whether a backslash before a delimiter makes it a normal character. |
+| [`FirstDetectLine`](first_detect_line) | Specifies the first line that EmEditor checks when it checks whether a file has this format. |
+| [`Heading`](heading) | Specifies how many lines at the top are column headings. |
+| [`LinesCell`](lines_cell) | Specifies how many newline characters a cell can contain. It is used only if the [`AllowNL`](allow_nl) property is true. |
+| [`MaxDetectLines`](max_detect_lines) | Specifies how many lines EmEditor checks when it checks whether a file has this format. |
+| [`MinDetectDelimiter`](min_detect_delimiter) | Specifies how many delimiters each line must have at least, so that EmEditor detects the format. |
 | [`Name`](name) | Retrieves or sets the name for the current Csv object. |
 | [`QuotationMark`](quotation_mark) | Retrieves or sets the quotation mark for the current Csv object. |
-| [`RowHeading`](row_heading) | Corresponds to the **Row headings** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
-| [`Title`](title) | Corresponds to the **Toolbar button title** text box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box. |
+| [`RowHeading`](row_heading) | Specifies how many columns at the left are row headings. |
+| [`Title`](title) | Specifies the text of the toolbar button of the format. |
 
 ## Remarks
 

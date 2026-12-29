@@ -1,6 +1,6 @@
 # AllowNL プロパティ (Csv オブジェクト)
 
-\[カスタマイズ\] ダイアログ ボックスの [\[CSV\] ページ](../../dlg/customize/csv/index) の \[引用符内の改行コードを許可\] チェック ボックス に相当します。
+引用符で囲まれたセルに、改行コードを含めることができるかどうかを指定します。\[カスタマイズ\] ダイアログ ボックスの [\[CSV\] ページ](../../dlg/customize/csv/index) の \[引用符内の改行コードを許可\] チェック ボックス に相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.AllowNL = b;
 ```vbscript
 b = object.AllowNL
 object.AllowNL = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、最初の CSV フォーマットのこの設定を変更します。
+
+```javascript
+csvs = editor.CsvList;
+csvs.Item( 1 ).AllowNL = true;
+editor.CsvList = csvs;
 ```
 
 ## バージョン

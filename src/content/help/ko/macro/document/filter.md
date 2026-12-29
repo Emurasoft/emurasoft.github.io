@@ -80,6 +80,10 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 반환 값은 지정한 문자열과 일치하는 줄의 수입니다. 지정한 문자열이 빈 문자열이고 eeExFindBookmarkedOnly, eeExFindUnbookmarkedOnly, eeExFindMatchNL 중 어느 것도 지정하지 않으면 반환 값은 -1입니다. eeFindContinue를 지정하면 반환 값은 0입니다.
 
+## 참고
+
+`xEnd` 위치의 문자는 검색하지 않습니다. 예를 들어 처음 5글자를 검색하려면 `xBegin`에 1, `xEnd`에 6을 지정합니다. 마지막 5글자를 검색하려면 0과 6을 지정합니다.
+
 ## 예시
 
 ### \[JavaScript\]

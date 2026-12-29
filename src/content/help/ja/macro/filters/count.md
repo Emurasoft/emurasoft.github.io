@@ -14,6 +14,16 @@ n = list.Count;
 n = list.Count
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書のフィルターの数を表示します。
+
+```javascript
+alert( document.filters.Count );
+```
+
 ## バージョン
 
 EmEditor Professional Version 16.0 以上で利用できます。

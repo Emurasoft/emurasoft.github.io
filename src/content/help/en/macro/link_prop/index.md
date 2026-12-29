@@ -6,11 +6,11 @@ This object has the settings of the [**Link** page](../../dlg/properties/link/in
 
 | Property | Description |
 | --- | --- |
-| [`DBCharURL`](dbc_har_url) | Corresponds to the **URIs and mail addresses can include full-width Unicode characters** check box in the [**Link** page](../../dlg/properties/link/index) of Configuration Properties. |
-| [`DoubleClickOnly`](double_click_only) | Corresponds to the **Enable double-clicking only** check box in the [**Link** page](../../dlg/properties/link/index) of Configuration Properties. |
-| [`KanaURL`](kana_url) | Corresponds to the **URIs and mail addresses can include half-width Unicode characters** check box in the [**Link** page](../../dlg/properties/link/index) of Configuration Properties. |
-| [`URLCharacters`](url_characters) | Corresponds to the **Recognize these characters** text box in the [**Link** page](../../dlg/properties/link/index) of Configuration Properties. |
-| [`URLCharactersNotEnd`](url_characters_not_end) | Corresponds to the **Characters not allowed at end** text box in the [**Link** page](../../dlg/properties/link/index) of Configuration Properties. |
+| [`DBCharURL`](dbc_har_url) | Specifies whether web and email addresses can contain full-width characters. |
+| [`DoubleClickOnly`](double_click_only) | Specifies whether a single click does not open links and other active strings. |
+| [`KanaURL`](kana_url) | Specifies whether web and email addresses can contain half-width characters that are not ASCII, such as half-width katakana. |
+| [`URLCharacters`](url_characters) | Specifies the characters that web and email addresses can contain. |
+| [`URLCharactersNotEnd`](url_characters_not_end) | Specifies the characters that a web or email address cannot end with. |
 
 ## Examples
 

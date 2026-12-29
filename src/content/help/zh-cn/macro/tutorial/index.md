@@ -46,9 +46,12 @@ tutorial_matches
 tutorial_regexp
 tutorial_batch
 tutorial_sort
+tutorial_date
+tutorial_numbers
 tutorial_bookmarks
 tutorial_filter
 tutorial_csv
+tutorial_csv_convert
 ```
 
 ## 文档和文件
@@ -63,6 +66,7 @@ tutorial_find_in_files
 tutorial_replace_in_files
 tutorial_folder
 tutorial_copyfile
+tutorial_textfile
 ```
 
 ## 消息、命令和设置
@@ -75,6 +79,8 @@ tutorial_msgbox
 tutorial_menu
 tutorial_command
 tutorial_settings
+tutorial_highlight
+tutorial_shortcuts
 ```
 
 ## 改进宏
@@ -87,6 +93,7 @@ tutorial_include
 tutorial_toolbar
 tutorial_events
 tutorial_commandline
+tutorial_share
 ```
 
 ## Windows 和网络

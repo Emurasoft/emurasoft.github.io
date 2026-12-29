@@ -1,6 +1,6 @@
 # Smooth Property (ScrollProp Object)
 
-Corresponds to the **Smooth scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Specifies whether the window scrolls smoothly. Corresponds to the **Smooth scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.Smooth = b;
 ```vbscript
 b = object.Smooth
 object.Smooth = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.Smooth = true;
+cfg.Save();
 ```
 
 ## Version

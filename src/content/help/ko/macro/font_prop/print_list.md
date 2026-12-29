@@ -14,6 +14,19 @@ list = object.PrintList;
 Set list = object.PrintList
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 인쇄에 다른 글꼴을 사용합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Font.SameFontPrint = false;
+cfg.Font.PrintList.Item( eeFontNormal ).Name = "Courier New";
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

@@ -1,6 +1,6 @@
 # DetectAll プロパティ (FileProp オブジェクト)
 
-構成のプロパティの [\[ファイル\] タブ](../../dlg/properties/file/index) の
+ファイルを開く時に、使用できるすべてのエンコードの中からエンコードを推測するかどうかを指定します。特に小さいファイルでは、正しく推測できない場合があります。構成のプロパティの [\[ファイル\] タブ](../../dlg/properties/file/index) の
 \[すべて自動検出\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.DetectAll = b;
 ```vbscript
 b = object.DetectAll
 object.DetectAll = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.File.DetectAll = true;
+cfg.Save();
 ```
 
 ## バージョン

@@ -75,6 +75,10 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 | eeExFindNumberRange | [数値範囲表現](../../howto/search/number_range_syntax) に一致します。このフラグは、eeFindReplaceEscSeq または eeFindReplaceRegExp と一緒に指定することはできません。 |
 | eeExFindFuzzy | あいまい一致を使用します。 |
 
+## 解説
+
+`xEnd` の位置の文字は検索されません。たとえば、最初の 5 文字を検索するには、`xBegin` に 1、`xEnd` に 6 を指定します。最後の 5 文字を検索するには、0 と 6 を指定します。
+
 ## 例
 
 ### \[JavaScript\]

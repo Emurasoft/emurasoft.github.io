@@ -16,6 +16,16 @@ n = document.MemorySize
 document.MemorySize = n
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會以位元組為單位顯示一個記憶體區塊的大小。
+
+```javascript
+alert( Math.pow( 2, document.MemorySize ) );
+```
+
 ## 版本
 
 支援 EmEditor v17.8 或之後的版本。

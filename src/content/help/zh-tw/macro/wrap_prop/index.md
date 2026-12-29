@@ -6,11 +6,11 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Kinsoku`](kinsoku) | 與組態屬性中 [**換行** 頁面](../../dlg/properties/wrap/index) 上的 **按指定字元換行** 核取方塊相對應。 |
-| [`KinsokuBegin`](kinsoku_begin) | 與組態屬性中 [**換行** 頁面](../../dlg/properties/wrap/index) 上的 **行首處不允許** 文字方塊相對應。 |
-| [`KinsokuEnd`](kinsoku_end) | 與組態屬性中 [**換行** 頁面](../../dlg/properties/wrap/index) 上的 **行尾處不允許** 文字方塊相對應。 |
-| [`WordWrap`](word_wrap) | 與組態屬性中 [**換行** 頁面](../../dlg/properties/wrap/index) 上的 **自動換行** 核取方塊相對應。 |
-| [`WordWrapAfterMarks`](word_wrap_after_marks) | 與組態屬性中 [**換行** 頁面](../../dlg/properties/wrap/index) 上的 **允許符號後自動換行** 核取方塊相對應。 |
+| [`Kinsoku`](kinsoku) | 指定是否避免讓 [`KinsokuBegin`](kinsoku_begin) 和 [`KinsokuEnd`](kinsoku_end) 屬性的字元出現在行首和行尾。 |
+| [`KinsokuBegin`](kinsoku_begin) | 指定不能出現在換行後行首的字元。 |
+| [`KinsokuEnd`](kinsoku_end) | 指定不能出現在換行處行尾的字元。 |
+| [`WordWrap`](word_wrap) | 指定是否在單字之間換行，以免拆開單字。 |
+| [`WordWrapAfterMarks`](word_wrap_after_marks) | 指定是否也能在標點符號之後換行。 |
 
 ## 範例
 

@@ -26,6 +26,16 @@ is false and the moved text is collapsed.
 Optional. Specifies the number of pages to move down. The default is 1. If
 negative, the method acts like the [**PageUp** Method](selection_pageup). If 0, the method acts like 1.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example moves the cursor 2 pages down.
+
+```javascript
+document.selection.PageDown( false, 2 );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

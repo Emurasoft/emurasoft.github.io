@@ -24,6 +24,20 @@ object.Reset [ strName ]
 
 此方法只重設此物件的設定。要套用這些設定，請呼叫 [Save](save) 方法。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會在詢問之後重設目前的組態。
+
+```javascript
+cfg = document.Config;
+if( confirm( "Reset the configuration " + cfg.Name + "?" ) ) {
+	cfg.Reset();
+	cfg.Save();
+}
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

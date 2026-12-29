@@ -1,6 +1,6 @@
 # Column 속성 (Filter 개체)
 
-검색할 텍스트 열의 인덱스를 1부터 시작하는 값으로 지정합니다. 줄 전체를 검색하려면 0을 지정하고, 텍스트의 시작과 끝을 문자 단위로 `Begin` 및 `End` 속성에 지정하려면 -1을 지정합니다.
+검색할 위치를 지정합니다. CSV 열을 검색하려면 열 번호를, 줄 전체를 검색하려면 0을, [`Begin`](begin) 속성과 [`End`](end) 속성 사이의 부분을 검색하려면 -1을 지정합니다.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,20 @@ item.Column = n;
 ```vbscript
 n = item.Column
 item.Column = n
+```
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 CSV 문서에서 열 2에 "Rome"이 포함된 줄만 표시합니다.
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "Rome", true );
+fs.Item( 1 ).Column = 2;
+document.filters = fs;
 ```
 
 ## 버전

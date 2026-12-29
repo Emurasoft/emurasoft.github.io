@@ -1,6 +1,6 @@
 # ScriptEnd プロパティ (HighlightProp オブジェクト)
 
-構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[スクリプト\] グループ \- \[終了\] テキスト ボックスに相当します。
+文書の中のスクリプトを終了する文字列を指定します。構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[スクリプト\] グループ \- \[終了\] テキスト ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ScriptEnd = str;
 ```vbscript
 str = object.ScriptEnd
 object.ScriptEnd = str
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.ScriptEnd = "%>";
+cfg.Save();
 ```
 
 ## バージョン

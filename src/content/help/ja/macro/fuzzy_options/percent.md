@@ -20,6 +20,18 @@ obj.Percent = n
 
 値は 50 から 100 の範囲である必要があります。既定値は 75 です。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、非常によく似た文字列だけを検索するように設定します。
+
+```javascript
+fz = editor.FuzzyOptions;
+fz.Percent = 90;
+fz.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 22.0 以上で利用できます。

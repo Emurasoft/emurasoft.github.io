@@ -6,13 +6,13 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`DrawSeparatingLines`](draw_separating_lines) | 구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **구분선 그리기** 체크 박스에 해당합니다. |
-| [`Footer`](footer) | 구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **바닥글** 텍스트 상자에 해당합니다. |
-| [`Header`](header) | 구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **머리글** 텍스트 상자에 해당합니다. |
-| [`IgnoreColor`](ignore_color) | 구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **색과 밑줄 무시** 체크 박스에 해당합니다. |
-| [`LineSpace`](line_space) | 구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **줄 사이 공백** 텍스트 상자에 해당합니다. |
-| [`ShowLineNumbers`](show_line_numbers) | 구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **줄 번호 인쇄** 체크 박스에 해당합니다. |
-| [`WrapPage`](wrap_page) | 구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **인쇄 시 페이지 기준 줄 바꿈** 체크 박스에 해당합니다. |
+| [`DrawSeparatingLines`](draw_separating_lines) | 머리글과 본문 사이, 본문과 바닥글 사이에 선을 넣을지 여부를 지정합니다. |
+| [`Footer`](footer) | 인쇄할 각 페이지의 아래쪽에 넣을 텍스트를 지정합니다. |
+| [`Header`](header) | 인쇄할 각 페이지의 위쪽에 넣을 텍스트를 지정합니다. |
+| [`IgnoreColor`](ignore_color) | 텍스트를 색과 밑줄 없이 인쇄할지 여부를 지정합니다. |
+| [`LineSpace`](line_space) | 인쇄할 때 줄 사이의 간격을 한 줄 높이의 1/10 단위로 지정합니다. |
+| [`ShowLineNumbers`](show_line_numbers) | 줄 번호를 인쇄할지 여부를 지정합니다. |
+| [`WrapPage`](wrap_page) | 인쇄할 때 용지 너비에 맞춰 줄을 바꿀지 여부를 지정합니다. |
 
 ## 예시
 

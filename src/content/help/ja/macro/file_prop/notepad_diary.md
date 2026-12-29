@@ -1,6 +1,6 @@
 # NotepadDiary プロパティ (FileProp オブジェクト)
 
-構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
+.LOG で始まるファイルを開くたびに、末尾に日付と時刻を追加するかどうかを指定します。構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
 \[メモ帳互換の日誌作成\] チェック ボックス に相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.NotepadDiary = b;
 ```vbscript
 b = object.NotepadDiary
 object.NotepadDiary = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.File.NotepadDiary = true;
+cfg.Save();
 ```
 
 ## バージョン

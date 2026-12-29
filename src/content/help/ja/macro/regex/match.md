@@ -13,3 +13,18 @@ matches = reg.match;
 ```vbscript
 Set matches = reg.match
 ```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、Find メソッドを実行した後に、一致した文字列を表示します。
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+re.Find( "apple 10" );
+if( re.match ) {
+	alert( re.match.Item( 0 ).Value );
+}
+```

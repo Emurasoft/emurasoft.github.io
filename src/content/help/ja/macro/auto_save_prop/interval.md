@@ -1,6 +1,6 @@
 # Interval プロパティ (AutoSaveProp オブジェクト)
 
-構成のプロパティの \[自動保存\] ページの \[分毎\] テキスト ボックスに相当します。
+文書を自動的に保存する間隔を、分単位で指定します。構成のプロパティの [\[自動保存\] ページ](../../dlg/properties/autosave/index) の \[分ごと\] テキスト ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -21,6 +21,18 @@ object.Interval = n
 `n`
 
 間隔を分単位で指定します。0 の場合、3 秒ごとに文書を保存します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.AutoSave.Interval = 10;
+cfg.Save();
+```
 
 ## バージョン
 

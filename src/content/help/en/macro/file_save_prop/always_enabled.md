@@ -1,6 +1,6 @@
 # AlwaysEnabled Property (FileSaveProp Object)
 
-Corresponds to the **Always enable saving** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index).
+Specifies whether the Save command is available even if the document is not changed. Corresponds to the **Always enable saving** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index).
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.AlwaysEnabled = b;
 ```vbscript
 b = object.AlwaysEnabled
 object.AlwaysEnabled = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.FileSave.AlwaysEnabled = true;
+cfg.Save();
 ```
 
 ## Version

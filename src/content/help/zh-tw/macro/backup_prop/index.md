@@ -6,12 +6,12 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Folder`](folder) | 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **備份資料夾** 文字方塊對應。 |
-| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **如果相同檔名存在時，重新命名檔案** 核取方塊對應。 |
-| [`SaveToFolder`](save_to_folder) | 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **儲存到備份資料夾** 核取方塊對應。 |
-| [`SaveToFolderIfRecycleFailed`](save_to_folder_if_recycle_failed) | 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **資源回收筒不可用，儲存到備份資料夾** 核取方塊對應。 |
-| [`SaveToSameFolder`](save_to_same_folder) | 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **儲存備份檔案到相同的資料夾** 核取方塊對應。 |
-| [`UseRecycleBin`](use_recycle_bin) | 與組態屬性中 [**備份** 頁面](../../dlg/properties/backup/index) 上的 **儲存備份到資源回收筒** 核取方塊對應。 |
+| [`Folder`](folder) | 指定備份資料夾。不含反斜線的名稱（例如 "backup"）表示各檔案所在資料夾的子資料夾。 |
+| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 指定是否在已有同名檔案時，為備份使用其他名稱。 |
+| [`SaveToFolder`](save_to_folder) | 指定是否在每次儲存檔案時，將檔案的舊版本複製到備份資料夾。 |
+| [`SaveToFolderIfRecycleFailed`](save_to_folder_if_recycle_failed) | 指定是否在磁碟機沒有資源回收筒時（例如網路磁碟機），將備份儲存到備份資料夾。 |
+| [`SaveToSameFolder`](save_to_same_folder) | 指定是否在每次儲存檔案時，將檔案的舊版本保留在相同的資料夾中。 |
+| [`UseRecycleBin`](use_recycle_bin) | 指定是否在每次儲存檔案時，將檔案的舊版本移到資源回收筒。 |
 
 ## 範例
 

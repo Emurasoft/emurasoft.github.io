@@ -6,13 +6,13 @@ This object is one of the conditions of a filter. To get it, use the [`Filters` 
 
 | Property | Description |
 | --- | --- |
-| [`Begin`](begin) | Specifies the index of the beginning of the column (in logical characters) of the text you want to search, or 0 if you want to count the last portion of the text and specify as `End`. The `Column` property must be -1 to enable this field. |
-| [`Column`](column) | Specifies the one-based index of the column of the text you want to search, 0 if you want to search for whole lines, or -1 if you want to specify the beginning and end of the text in characters as the `Begin` and `End` properties. |
+| [`Begin`](begin) | Specifies the first character of the part of each line to search. The first character of a line is 1. If the value is 0, only the last characters of each line are searched, and [`End`](end) is their number plus 1. It is used only if the [`Column`](column) property is -1. |
+| [`Column`](column) | Specifies where to search: the number of a CSV column, 0 for the whole line, or -1 for the part between the [`Begin`](begin) and [`End`](end) properties. |
 | [`Enabled`](enabled) | Specifies whether this filter is on. |
-| [`End`](end) | Specifies the index of the end of the column (in logical characters) of the text you want to search, or 0 if you want to search all the rest of the text. The `Column` property must be -1 to enable this field. |
+| [`End`](end) | Specifies the character after the part of each line to search, or 0 for the end of the line. The character itself is not searched. It is used only if the [`Column`](column) property is -1. |
 | [`ExFlags`](exflags) | Specifies a combination of flags. |
 | [`Flags`](flags) | Specifies a combination of flags. |
-| [`Replace`](replace) | Specifies a string to replace with. |
+| [`Replace`](replace) | Specifies the string that replaces the found string. The [`BatchReplace`](../selection/batch_replace) and [`BatchReplaceInFiles`](../editor/editor_batchreplaceinfiles) methods use it. |
 | [`Value`](value) | Specifies a string to search for. |
 
 ## Version

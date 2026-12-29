@@ -6,20 +6,20 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`AllowDelimiter`](allow_delimiter) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **따옴표 안의 구분 기호 허용** 체크 박스에 해당합니다. |
-| [`AllowNL`](allow_nl) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **따옴표 안의 개행 문자 허용** 체크 박스에 해당합니다. |
+| [`AllowDelimiter`](allow_delimiter) | 따옴표로 묶인 셀에 구분 기호를 허용할지 여부를 지정합니다. |
+| [`AllowNL`](allow_nl) | 따옴표로 묶인 셀에 개행 문자를 허용할지 여부를 지정합니다. |
 | [`Delimiter`](delimiter) | 현재 Csv 개체의 구분 기호를 검색하거나 설정합니다. |
-| [`EnableTitle`](enable_title) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **도구 모음 단추 제목** 체크 박스에 해당합니다. |
-| [`Escape`](escape) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **이스케이프 문자 사용** 체크 박스에 해당합니다. |
-| [`FirstDetectLine`](first_detect_line) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **감지할 첫 번째 줄** 텍스트 상자에 해당합니다. |
-| [`Heading`](heading) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **열 머리글** 텍스트 상자에 해당합니다. |
-| [`LinesCell`](lines_cell) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **셀 내의 최대 개행 수** 텍스트 상자에 해당합니다. |
-| [`MaxDetectLines`](max_detect_lines) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **감지할 최대 줄 수** 텍스트 상자에 해당합니다. |
-| [`MinDetectDelimiter`](min_detect_delimiter) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **감지할 최소 구분 기호 수** 텍스트 상자에 해당합니다. |
+| [`EnableTitle`](enable_title) | 형식의 도구 모음 버튼에 [`Title`](title) 속성의 텍스트를 표시할지 여부를 지정합니다. |
+| [`Escape`](escape) | 구분 기호 앞에 백슬래시가 있으면 구분 기호를 일반 문자로 취급할지 여부를 지정합니다. |
+| [`FirstDetectLine`](first_detect_line) | 파일이 이 형식인지 확인할 때 EmEditor가 검사하는 첫 번째 줄을 지정합니다. |
+| [`Heading`](heading) | 맨 위의 몇 줄이 열 머리글인지 지정합니다. |
+| [`LinesCell`](lines_cell) | 셀 하나에 허용되는 개행 문자의 최대 개수를 지정합니다. [`AllowNL`](allow_nl) 속성이 true일 때만 사용됩니다. |
+| [`MaxDetectLines`](max_detect_lines) | 파일이 이 형식인지 확인할 때 EmEditor가 검사하는 줄 수를 지정합니다. |
+| [`MinDetectDelimiter`](min_detect_delimiter) | EmEditor가 이 형식을 감지하는 데 필요한 각 줄의 최소 구분 기호 수를 지정합니다. |
 | [`Name`](name) | 현재 Csv 개체의 이름을 검색하거나 설정합니다. |
 | [`QuotationMark`](quotation_mark) | 현재 Csv 개체의 따옴표를 검색하거나 설정합니다. |
-| [`RowHeading`](row_heading) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **행 머리글** 텍스트 상자에 해당합니다. |
-| [`Title`](title) | 사용자 지정 대화 상자의 [**CSV** 페이지](../../dlg/customize/csv/index)에 있는 **도구 모음 단추 제목** 텍스트 상자에 해당합니다. |
+| [`RowHeading`](row_heading) | 왼쪽의 몇 열이 행 머리글인지 지정합니다. |
+| [`Title`](title) | 형식의 도구 모음 버튼에 표시할 텍스트를 지정합니다. |
 
 ## 참고
 

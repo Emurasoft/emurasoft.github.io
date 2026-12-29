@@ -27,3 +27,5 @@ document.selection.Text = putQuotes( document.selection.Text );
 ```
 
 使用 `import` 或需要 Node.js 的程式庫無法運作。請只包括您信任的程式庫。
+
+若要將巨集及其檔案傳送給其他人，請參閱[與其他人共用巨集 (教學)](tutorial_share)。

@@ -6,10 +6,10 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`Enabled`](enabled) | 구성 속성의 [**언어 서버** 페이지](../../dlg/properties/language_server/index)에 있는 **언어 서버 프로토콜 활성** 체크 박스에 해당합니다. |
-| [`ShowCompletionList`](show_completion_list) | 구성 속성의 [**언어 서버** 페이지](../../dlg/properties/language_server/index)에 있는 **완성 목록 표시** 체크 박스에 해당합니다. |
-| [`ShowTooltip`](show_tooltip) | 구성 속성의 [**언어 서버** 페이지](../../dlg/properties/language_server/index)에 있는 **호버 도구 설명 표시** 체크 박스에 해당합니다. |
-| [`Type`](type) | 구성 속성의 [**언어 서버** 페이지](../../dlg/properties/language_server/index)에 있는 **문서 유형** 드롭다운 목록 상자에 해당합니다. |
+| [`Enabled`](enabled) | 언어 서버를 사용할지 여부를 지정합니다. |
+| [`ShowCompletionList`](show_completion_list) | 입력하는 동안 언어 서버가 제안하는 목록을 표시할지 여부를 지정합니다. |
+| [`ShowTooltip`](show_tooltip) | 마우스 포인터가 단어 위에 있을 때 언어 서버의 도구 설명을 표시할지 여부를 지정합니다. |
+| [`Type`](type) | EmEditor가 사용할 언어 서버를 지정합니다. |
 
 ## 예시
 

@@ -1,6 +1,6 @@
 # NamedEntity プロパティ (FileSaveProp オブジェクト)
 
-[\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[名前による実体参照を使用する\] チェック ボックスに相当します。
+エンコードにない文字を、\&copy; のような HTML の名前で保存するかどうかを指定します。[\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[名前による実体参照を使用する\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.NamedEntity = b;
 ```vbscript
 b = object.NamedEntity
 object.NamedEntity = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.FileSave.NamedEntity = true;
+cfg.Save();
 ```
 
 ## バージョン

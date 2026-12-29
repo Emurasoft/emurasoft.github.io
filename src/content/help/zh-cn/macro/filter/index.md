@@ -6,13 +6,13 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`Begin`](begin) | 指定要搜索的文本的起始列的索引 (逻辑字符数)。如果要从文本末尾开始计数并以 `End` 指定，请指定 0。要启用此字段，`Column` 必须是 -1。 |
-| [`Column`](column) | 指定要搜索的文本的列的索引 (从 1 开始)。如果要搜索整行，请指定 0；如果要以字符数通过 `Begin` 和 `End` 指定文本的开始和结尾，请指定 -1。 |
+| [`Begin`](begin) | 指定在每行中要搜索的部分的第一个字符。行的第一个字符为 1。如果该值为 0，则只搜索每行末尾的若干个字符，[`End`](end) 为该字符数加 1。仅当 [`Column`](column) 属性为 -1 时使用。 |
+| [`Column`](column) | 指定搜索的位置：CSV 的列号；0 表示整行；-1 表示 [`Begin`](begin) 和 [`End`](end) 属性之间的部分。 |
 | [`Enabled`](enabled) | 指定此筛选是否处于打开状态。 |
-| [`End`](end) | 指定要搜索的文本的末尾列的索引 (逻辑字符数)。如果要搜索剩余的所有文本，请指定 0。要启用此字段，`Column` 必须是 -1。 |
+| [`End`](end) | 指定在每行中要搜索的部分之后的那个字符；如果搜索到行末，则指定 0。该字符本身不会被搜索。仅当 [`Column`](column) 属性为 -1 时使用。 |
 | [`ExFlags`](exflags) | 指定标志的组合。 |
 | [`Flags`](flags) | 指定标志的组合。 |
-| [`Replace`](replace) | 指定要替换为的字符串。 |
+| [`Replace`](replace) | 指定用来替换找到的字符串的新字符串。[`BatchReplace`](../selection/batch_replace) 和 [`BatchReplaceInFiles`](../editor/editor_batchreplaceinfiles) 方法使用此字符串。 |
 | [`Value`](value) | 指定要搜索的字符串。 |
 
 ## 版本

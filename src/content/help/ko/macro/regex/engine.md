@@ -25,6 +25,19 @@ n = reg.Engine
 reg.Engine = n
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 Onigmo 엔진에만 있는 기능을 사용합니다. \h는 16진수 숫자와 일치합니다.
+
+```javascript
+re = editor.regex;
+re.Engine = eeExFindRegexOnigmo;
+re.Pattern = "\\h+";
+alert( re.Find( "xyz 1F4" ).Item( 0 ).Value );
+```
+
 ## 버전
 
 EmEditor Professional 버전 15.9 이상에서 지원됩니다.

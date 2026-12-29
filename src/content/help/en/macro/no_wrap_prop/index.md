@@ -6,7 +6,7 @@ This object has the settings of the [**No Wrap** page](../../dlg/properties/no_w
 
 | Property | Description |
 | --- | --- |
-| [`Enabled`](enabled) | Corresponds to the **Enable no-wrap words** check box in the [**No Wrap** page](../../dlg/properties/no_wrap/index) of Configuration Properties. |
+| [`Enabled`](enabled) | Specifies whether the words of the [`List`](list) property are never divided at the end of a line. |
 | [`List`](list) | Retrieves the [NoWrapList collection](../no_wrap_list/index). |
 
 ## Examples

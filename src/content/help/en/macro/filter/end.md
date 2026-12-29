@@ -1,6 +1,6 @@
 # End Property (Filter Object)
 
-Specifies the index of the end of the column (in logical characters) of the text you want to search, or 0 if you want to search all the rest of the text. The `Column` property must be -1 to enable this field.
+Specifies the character after the part of each line to search, or 0 for the end of the line. The character itself is not searched. It is used only if the [`Column`](column) property is -1.
 
 ### \[JavaScript\]
 

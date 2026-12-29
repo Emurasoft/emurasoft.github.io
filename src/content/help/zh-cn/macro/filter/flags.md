@@ -26,6 +26,18 @@ n = item.Flags
 item.Flags = n
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例使第一个筛选隐藏匹配的行，而不是显示这些行。
+
+```javascript
+fs = document.filters;
+fs.Item( 1 ).Flags = fs.Item( 1 ).Flags | eeFindNegative;
+document.filters = fs;
+```
+
 ## 版本
 
 支持 EmEditor Professional Version 16.0 或之后的版本。

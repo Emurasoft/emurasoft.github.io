@@ -1,6 +1,6 @@
 # ShowLineNumbers Property (GeneralProp Object)
 
-Corresponds to the **Show line numbers** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
+Specifies whether line numbers are shown at the left. Corresponds to the **Show line numbers** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowLineNumbers = b;
 ```vbscript
 b = object.ShowLineNumbers
 object.ShowLineNumbers = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.General.ShowLineNumbers = true;
+cfg.Save();
 ```
 
 ## Version

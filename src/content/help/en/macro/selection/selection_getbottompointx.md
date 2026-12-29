@@ -32,6 +32,17 @@ Specifies one of the following values:
 Optional. Specifies the one-based index of the selection. If 0 is specified
 or omitted, the normal selection is specified. If 1 or larger is specified, the `nFlags` parameter must be eePosLogical.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example moves the cursor to the end of the selected text.
+
+```javascript
+s = document.selection;
+s.SetActivePoint( eePosLogical, s.GetBottomPointX( eePosLogical ), s.GetBottomPointY( eePosLogical ) );
+```
+
 ## Version
 
 Supported in EmEditor Professional Version 4.00 or later.

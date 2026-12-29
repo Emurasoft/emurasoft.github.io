@@ -14,6 +14,25 @@
 | [`Properties`](properties) | 개체의 Unicode 스크립트 및/또는 Unicode 일반 범주 속성을 나타내는 문자열을 지정합니다. |
 | [`TreatAs`](treat_as) | 지정된 범위를 대신할 문자열을 지정합니다. 빈 문자열을 지정하면 유사 일치에 사용할 때 지정된 범위가 무시됩니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 유사 일치 옵션의 첫 번째 항목을 표시합니다.
+
+```javascript
+ranges = editor.FuzzyOptions.CharacterRanges;
+if( ranges.Count > 0 ) {
+	item = ranges.Item( 0 );
+	if( item.CharRange ) {
+		alert( item.Min + "-" + item.Max + " " + item.Properties + " = " + item.TreatAs );
+	}
+	else {
+		alert( item.Find + " = " + item.TreatAs );
+	}
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 22.0 이상에서 지원됩니다.

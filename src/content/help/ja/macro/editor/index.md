@@ -41,7 +41,7 @@
 | [`OpenFile`](editor_openfile) | 既存のファイルを開きます。 |
 | [`QueryStatusByID`](editor_querystatusbyid) | EmEditor のコマンドが実行できるかどうか、またチェックされているかどうかを取得します。 |
 | [`QueryStringByID`](editor_querystringbyid) | 指定するコマンドに関連する文字列を取得します。 |
-| [`RefreshCommonSettings`](refresh_common_settings) | 共通の設定をロードし EmEditor ウィンドウを最新の情報に更新します。 |
+| [`RefreshCommonSettings`](refresh_common_settings) | 共通の設定をもう一度読み込み、EmEditor のウィンドウを再描画します。 |
 | [`ReplaceInFiles`](editor_replaceinfiles) | 指定するパスの複数のファイルから文字列を置換します。 |
 | [`SaveAll`](editor_saveall) | すべての EmEditor で開かれているファイルを保存します。 |
 | [`SaveCloseAll`](editor_savecloseall) | すべての EmEditor で開かれているファイルを保存して閉じます。 |

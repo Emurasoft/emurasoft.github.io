@@ -1,6 +1,6 @@
 # Config Object
 
-This object has all the settings of a configuration. To get the configuration of the current document, use `document.Config`. To get another one, use the [`Configs` collection](../configs/index). See also [Read and Change Settings (Tutorial)](../tutorial/tutorial_settings).
+This object has all the settings of a configuration. To get the configuration of the current document, use `document.Config`. To get another one, use the [`Configs` collection](../configs/index). See also [Read and Change Settings (Tutorial)](../tutorial/tutorial_settings). For a list of all settings, see [All Settings of a Configuration](settings_list).
 
 ## Properties
 
@@ -74,6 +74,7 @@ print
 reset
 save
 scroll
+settings_list
 spell
 wrap
 ```

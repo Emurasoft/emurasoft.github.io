@@ -1,6 +1,6 @@
 # HalfPage Property (ScrollProp Object)
 
-Corresponds to the **Scroll half page** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Specifies whether the PageUp and PageDown keys scroll half a page. Corresponds to the **Scroll half page** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.HalfPage = b;
 ```vbscript
 b = object.HalfPage
 object.HalfPage = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.HalfPage = true;
+cfg.Save();
 ```
 
 ## Version

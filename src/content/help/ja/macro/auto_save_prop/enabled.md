@@ -1,6 +1,6 @@
 # Enabled プロパティ (AutoSaveProp オブジェクト)
 
-構成のプロパティの [\[自動保存\] ページ](../../dlg/properties/autosave/index) の
+文書を一定の間隔で自動的に保存するかどうかを指定します。構成のプロパティの [\[自動保存\] ページ](../../dlg/properties/autosave/index) の
 \[自動保存\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.Enabled = b;
 ```vbscript
 b = object.Enabled
 object.Enabled = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.AutoSave.Enabled = true;
+cfg.Save();
 ```
 
 ## バージョン

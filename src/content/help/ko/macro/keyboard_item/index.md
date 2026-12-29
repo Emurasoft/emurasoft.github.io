@@ -10,6 +10,17 @@
 | [`Flags`](flags) | Ctrl, Shift와 같이 함께 누르고 있을 키와, `Key`가 가상 키 코드인지 여부를 지정합니다. |
 | [`Key`](key) | 키를 가상 키 코드 또는 문자 코드로 지정합니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 첫 번째 바로 가기 키의 키와 명령 번호를 표시합니다.
+
+```javascript
+item = document.Config.Keyboard.List.Item( 1 );
+alert( item.Key + ", " + item.Command );
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

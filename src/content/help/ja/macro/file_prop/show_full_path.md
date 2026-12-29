@@ -1,6 +1,6 @@
 # ShowFullPath プロパティ (FileProp オブジェクト)
 
-構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[ファイル名をフルパスで表示\] チェック ボックスに相当します。
+ウィンドウのタイトルに、ファイルの完全パスを表示するかどうかを指定します。構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[ファイル名をフルパスで表示\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowFullPath = b;
 ```vbscript
 b = object.ShowFullPath
 object.ShowFullPath = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.File.ShowFullPath = true;
+cfg.Save();
 ```
 
 ## バージョン

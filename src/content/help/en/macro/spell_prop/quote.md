@@ -1,6 +1,6 @@
 # Quote Property (SpellProp Object)
 
-Corresponds to the **Quoted lines** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
+Specifies whether quoted lines are checked. Corresponds to the **Quoted lines** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.Quote = b;
 ```vbscript
 b = object.Quote
 object.Quote = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Spell.Quote = true;
+cfg.Save();
 ```
 
 ## Version

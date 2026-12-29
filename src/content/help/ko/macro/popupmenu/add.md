@@ -34,6 +34,26 @@ popupmenu.Add strText, id[, flags]
 | eeMenuGrayed | 메뉴 항목을 사용할 수 없게 하고 회색으로 표시하여 선택할 수 없게 합니다. |
 | eeMenuSeparator | 가로 구분선을 그립니다. 이 플래그는 다른 플래그와 함께 사용할 수 없습니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 항목 두 개와 그 사이에 구분선이 있는 메뉴를 표시합니다.
+
+```javascript
+menu = CreatePopupMenu();
+menu.Add( "Upper case", 1 );
+menu.Add( "", 0, eeMenuSeparator );
+menu.Add( "Lower case", 2 );
+result = menu.Track( eePosMouse );
+if( result == 1 ) {
+	document.selection.ChangeCase( eeCaseUpperCase );
+}
+else if( result == 2 ) {
+	document.selection.ChangeCase( eeCaseLowerCase );
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 5.00 이상에서 지원됩니다.

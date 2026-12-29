@@ -24,6 +24,19 @@ The integer identifier of the menu item specified by the [Add Method](add).
 
 If no menu item has the identifier, an error occurs.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the text of an item.
+
+```javascript
+menu = CreatePopupMenu();
+menu.Add( "Red", 1 );
+menu.Add( "Blue", 2 );
+alert( menu.GetText( 2 ) );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

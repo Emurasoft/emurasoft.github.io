@@ -29,6 +29,23 @@ Select a combination of the following values.
 | eeCtrl | Specifies the CTRL key must be held down when the accelerator key is pressed. |
 | eeAlt | Specifies the ALT key must be held down when the accelerator key is pressed. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the number of the shortcut keys that use the Alt key.
+
+```javascript
+list = document.Config.Keyboard.List;
+n = 0;
+for( i = 1; i <= list.Count; i++ ) {
+	if( list.Item( i ).Flags & eeAlt ) {
+		n++;
+	}
+}
+alert( n );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

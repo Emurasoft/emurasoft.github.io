@@ -1,6 +1,6 @@
 # MonitorInterval Property (FileProp Object)
 
-Corresponds to the **Monitor interval** text box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties.
+This setting has no effect in Version 22.5 or later. EmEditor gets a message from Windows when a file changes, so it does not need an interval.
 
 ### \[JavaScript\]
 

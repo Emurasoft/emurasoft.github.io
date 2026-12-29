@@ -1,12 +1,12 @@
 # NoWrapProp 개체
 
-이 개체에는 **구성 속성**의 [**줄 바꾸기 없음** 페이지](../../dlg/properties/no_wrap/index) 설정이 들어 있습니다. 이 개체를 가져오려면 [`Config` 개체](../config/index)의 [`NoWrap`](../config/no_wrap) 속성을 사용합니다. 설정을 변경한 후에는 [`Save` 메서드](../config/save)를 호출합니다.
+이 개체에는 **구성 속성**의 [**줄 바꿈 없음** 페이지](../../dlg/properties/no_wrap/index) 설정이 들어 있습니다. 이 개체를 가져오려면 [`Config` 개체](../config/index)의 [`NoWrap`](../config/no_wrap) 속성을 사용합니다. 설정을 변경한 후에는 [`Save` 메서드](../config/save)를 호출합니다.
 
 ## 속성
 
 | 속성 | 설명 |
 | --- | --- |
-| [`Enabled`](enabled) | 구성 속성의 [**줄 바꿈 없음** 페이지](../../dlg/properties/no_wrap/index)에 있는 **줄 바꿈 없는 단어 활성화** 체크 박스에 해당합니다. |
+| [`Enabled`](enabled) | [`List`](list) 속성의 단어를 줄 끝에서 나누지 않을지 여부를 지정합니다. |
 | [`List`](list) | [NoWrapList 컬렉션](../no_wrap_list/index)을 검색합니다. |
 
 ## 예시

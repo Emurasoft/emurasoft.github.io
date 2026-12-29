@@ -6,11 +6,11 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`Kinsoku`](kinsoku) | 構成のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の \[禁則処理を行う\] チェック ボックスに相当します。 |
-| [`KinsokuBegin`](kinsoku_begin) | 構成のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の \[行頭禁則文字\] テキスト ボックスに相当します。 |
-| [`KinsokuEnd`](kinsoku_end) | 構成のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の \[行末禁則文字\] テキスト ボックスに相当します。 |
-| [`WordWrap`](word_wrap) | 構成のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の \[欧文ワード ラップを行う\] チェック ボックスに相当します。 |
-| [`WordWrapAfterMarks`](word_wrap_after_marks) | 構成のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の \[記号の後の折り返しを有効にする\] チェック ボックスに相当します。 |
+| [`Kinsoku`](kinsoku) | [`KinsokuBegin`](kinsoku_begin) プロパティの文字が行頭に、[`KinsokuEnd`](kinsoku_end) プロパティの文字が行末に来ないように折り返すかどうかを指定します。 |
+| [`KinsokuBegin`](kinsoku_begin) | 折り返した行の行頭に置くことができない文字を指定します。 |
+| [`KinsokuEnd`](kinsoku_end) | 折り返す行の行末に置くことができない文字を指定します。 |
+| [`WordWrap`](word_wrap) | 単語の途中で分割されないように、単語の間で行を折り返すかどうかを指定します。 |
+| [`WordWrapAfterMarks`](word_wrap_after_marks) | 記号の後でも行を折り返すことができるようにするかどうかを指定します。 |
 
 ## 例
 

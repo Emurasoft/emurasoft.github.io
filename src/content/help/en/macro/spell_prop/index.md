@@ -6,17 +6,17 @@ This object has the settings of the [**Spelling** page](../../dlg/properties/spe
 
 | Property | Description |
 | --- | --- |
-| [`CamelCase`](camelcase) | Corresponds to the **Support camel case** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
-| [`Comment`](comment) | Corresponds to the **Comments** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
-| [`DoubleQuotes`](doublequotes) | Corresponds to the **Strings enclosed in double quotation marks** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
-| [`Enabled`](enabled) | Corresponds to the **Check spelling** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
-| [`Highlight`](highlight) | Corresponds to the **Highlighted text** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
-| [`Hyperlink`](hyperlink) | Corresponds to the **Hyperlinks** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
-| [`InTag`](intag) | Corresponds to the **Tags** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
-| [`Quote`](quote) | Corresponds to the **Quoted lines** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
-| [`Rest`](rest) | Corresponds to the **Unspecified text** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
-| [`Script`](script) | Corresponds to the **Script** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
-| [`SingleQuotes`](singlequotes) | Corresponds to the **Strings enclosed in single quotation marks** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties. |
+| [`CamelCase`](camelcase) | Specifies whether each part of a name such as "colorList" is checked as a word. |
+| [`Comment`](comment) | Specifies whether comments are checked. |
+| [`DoubleQuotes`](doublequotes) | Specifies whether strings in double quotation marks are checked. |
+| [`Enabled`](enabled) | Specifies whether the spelling is checked while you type. |
+| [`Highlight`](highlight) | Specifies whether highlighted words are checked. |
+| [`Hyperlink`](hyperlink) | Specifies whether links are checked. |
+| [`InTag`](intag) | Specifies whether the text inside tags is checked. |
+| [`Quote`](quote) | Specifies whether quoted lines are checked. |
+| [`Rest`](rest) | Specifies whether all other text is checked. |
+| [`Script`](script) | Specifies whether scripts are checked. |
+| [`SingleQuotes`](singlequotes) | Specifies whether strings in single quotation marks are checked. |
 
 ## Examples
 

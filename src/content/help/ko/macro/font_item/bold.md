@@ -1,6 +1,6 @@
 # Bold 속성 (FontItem 개체)
 
-글꼴이 굵게 서식 지정되어 있으면 True입니다.
+글꼴을 굵게 표시할지 여부를 지정합니다.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ item.Bold = b;
 ```vbscript
 b = item.Bold
 item.Bold = b
+```
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 일반 글꼴을 굵게 합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Font.DisplayList.Item( eeFontNormal ).Bold = true;
+cfg.Save();
 ```
 
 ## 버전

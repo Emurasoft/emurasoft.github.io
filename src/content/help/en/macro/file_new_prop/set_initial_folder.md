@@ -1,6 +1,6 @@
 # SetInitialFolder Property (FileNewProp Object)
 
-Corresponds to the **Set initial folder** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index).
+Specifies whether the Save As dialog box shows the folder of the [`InitialFolder`](initial_folder) property for a new file. Corresponds to the **Set initial folder** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index).
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.SetInitialFolder = b;
 ```vbscript
 b = object.SetInitialFolder
 object.SetInitialFolder = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.FileNew.SetInitialFolder = true;
+cfg.Save();
 ```
 
 ## Version

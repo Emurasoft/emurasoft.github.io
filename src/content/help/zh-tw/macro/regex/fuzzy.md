@@ -16,6 +16,22 @@ b = reg.Fuzzy
 reg.Fuzzy = b
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會找到有打字錯誤的單字。
+
+```javascript
+re = editor.regex;
+re.Fuzzy = true;
+re.Pattern = "banana";
+m = re.Find( "one bannana" );
+if( m ) {
+	alert( m.Item( 0 ).Value );
+}
+```
+
 ## 版本
 
 支援 EmEditor Professional Version 22.0 或之後的版本。

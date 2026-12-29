@@ -34,6 +34,26 @@ popupmenu.Add strText, id[, flags]
 | eeMenuGrayed | 停用功能表項目並且讓它變為灰色，這樣就不能選擇它。 |
 | eeMenuSeparator | 畫一條水平分隔線。這個旗標不能與其他旗標合用。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示包含兩個項目的功能表，項目之間有一條分隔線。
+
+```javascript
+menu = CreatePopupMenu();
+menu.Add( "Upper case", 1 );
+menu.Add( "", 0, eeMenuSeparator );
+menu.Add( "Lower case", 2 );
+result = menu.Track( eePosMouse );
+if( result == 1 ) {
+	document.selection.ChangeCase( eeCaseUpperCase );
+}
+else if( result == 2 ) {
+	document.selection.ChangeCase( eeCaseLowerCase );
+}
+```
+
 ## 版本
 
 支援 EmEditor 5.00 或之後的版本。

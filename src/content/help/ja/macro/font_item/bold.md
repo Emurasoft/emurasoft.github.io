@@ -1,6 +1,6 @@
 # Bold プロパティ (FontItem オブジェクト)
 
-フォントが太字に設定されていたらTrueです。
+フォントを太字にするかどうかを指定します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ item.Bold = b;
 ```vbscript
 b = item.Bold
 item.Bold = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、標準フォントを太字にします。
+
+```javascript
+cfg = document.Config;
+cfg.Font.DisplayList.Item( eeFontNormal ).Bold = true;
+cfg.Save();
 ```
 
 ## バージョン

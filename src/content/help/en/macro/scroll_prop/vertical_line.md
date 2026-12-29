@@ -1,6 +1,6 @@
 # VerticalLine Property (ScrollProp Object)
 
-Corresponds to the **Vertical line** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Specifies whether a vertical line is shown at the column of the cursor. Corresponds to the **Vertical line** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.VerticalLine = b;
 ```vbscript
 b = object.VerticalLine
 object.VerticalLine = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.VerticalLine = true;
+cfg.Save();
 ```
 
 ## Version

@@ -28,6 +28,16 @@ scrollTo x, y
 
 Window オブジェクトが EmEditor のウィンドウでない場合は、エラーが発生します。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書の先頭を表示します。カーソルは移動しません。
+
+```javascript
+scrollTo( 1, 1 );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.00 以上で利用できます。

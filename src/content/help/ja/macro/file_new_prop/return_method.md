@@ -1,6 +1,6 @@
 # ReturnMethod プロパティ (FileNewProp オブジェクト)
 
-[\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の
+新しいファイルの改行コードを指定します。[\[新規作成時の詳細\] のダイアログ ボックス](../../dlg/properties/file/new_details/index) の
 \[改行コード\] ドロップダウン リスト ボックスに相当します。
 
 ### \[JavaScript\]
@@ -30,6 +30,18 @@ object.ReturnMethod = n
 | eeLfOnly | LF のみ |
 
 `n` が上記の値のいずれでもない場合、エラーが発生します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.FileNew.ReturnMethod = eeLfOnly;
+cfg.Save();
+```
 
 ## バージョン
 

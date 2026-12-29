@@ -73,6 +73,10 @@ Specifies a combination of the following values.
 | eeExFindNumberRange | Matches a [number range expression](../../howto/search/number_range_syntax). This flag cannot be combined with eeFindReplaceEscSeq or eeFindReplaceRegExp. |
 | eeExFindFuzzy | Uses fuzzy matching. |
 
+## Remarks
+
+The character at `xEnd` is not searched. For example, to search the first 5 characters, specify 1 for `xBegin` and 6 for `xEnd`. To search the last 5 characters, specify 0 and 6.
+
 ## Examples
 
 ### \[JavaScript\]

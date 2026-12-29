@@ -6,20 +6,20 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`AllowDelimiter`](allow_delimiter) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **允许分隔符在引号内** 复选框对应。 |
-| [`AllowNL`](allow_nl) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **允许换行符在引号内** 复选框对应。 |
+| [`AllowDelimiter`](allow_delimiter) | 指定是否允许引号内的单元格包含分隔符。 |
+| [`AllowNL`](allow_nl) | 指定是否允许引号内的单元格包含换行符。 |
 | [`Delimiter`](delimiter) | 检索或设置当前 Csv 对象的分隔符。 |
-| [`EnableTitle`](enable_title) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **工具栏按钮标题** 复选框对应。 |
-| [`Escape`](escape) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **使用转义字符** 复选框对应。 |
-| [`FirstDetectLine`](first_detect_line) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **要检测的首行** 文本框对应。 |
-| [`Heading`](heading) | 与在自定义对话框中 [**CSV 格式** 页面](../../dlg/customize/csv/index) 上的 **列标题** 文本框对应。 |
-| [`LinesCell`](lines_cell) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **一个单元格中的最大换行数** 文本框对应。 |
-| [`MaxDetectLines`](max_detect_lines) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **要检测的最大行数** 文本框对应。 |
-| [`MinDetectDelimiter`](min_detect_delimiter) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **要检测的最少分隔符数** 文本框对应。 |
+| [`EnableTitle`](enable_title) | 指定是否在该格式的工具栏按钮上显示 [`Title`](title) 属性的文本。 |
+| [`Escape`](escape) | 指定是否将前面带有反斜杠的分隔符视为普通字符。 |
+| [`FirstDetectLine`](first_detect_line) | 指定 EmEditor 检查文件是否为此格式时，从哪一行开始检查。 |
+| [`Heading`](heading) | 指定顶部有多少行是列标题。 |
+| [`LinesCell`](lines_cell) | 指定一个单元格最多可以包含多少个换行符。仅当 [`AllowNL`](allow_nl) 属性为 true 时使用。 |
+| [`MaxDetectLines`](max_detect_lines) | 指定 EmEditor 检查文件是否为此格式时，检查多少行。 |
+| [`MinDetectDelimiter`](min_detect_delimiter) | 指定每行至少需要包含多少个分隔符，EmEditor 才会检测为此格式。 |
 | [`Name`](name) | 检索或设置当前 Csv 对象的名称。 |
 | [`QuotationMark`](quotation_mark) | 检索或设置当前 Csv 对象的引号标记。 |
-| [`RowHeading`](row_heading) | 与在自定义对话框中 [**CSV 格式** 页面](../../dlg/customize/csv/index) 上的 **行标题** 文本框对应。 |
-| [`Title`](title) | 与在自定义对话框中 [**CSV** 页面](../../dlg/customize/csv/index) 上的 **工具栏按钮标题** 文本框对应。 |
+| [`RowHeading`](row_heading) | 指定左侧有多少列是行标题。 |
+| [`Title`](title) | 指定该格式的工具栏按钮的文本。 |
 
 ## 备注
 

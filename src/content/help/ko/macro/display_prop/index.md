@@ -6,11 +6,11 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`CharacterSpace`](character_space) | 구성 속성의 [**디스플레이** 페이지](../../dlg/properties/display/index)에 있는 **문자 간격** 텍스트 상자에 해당합니다. |
+| [`CharacterSpace`](character_space) | 문자 사이의 간격을 픽셀 단위로 지정합니다. |
 | [`ColorList`](color_list) | 색 목록의 [`DisplayList` 컬렉션](../display_list/index)을 검색합니다. |
-| [`LineSpace`](line_space) | 구성 속성의 [**디스플레이** 페이지](../../dlg/properties/display/index)에 있는 **줄 간격** 텍스트 상자에 해당합니다. |
-| [`QuoteMarks`](quote_marks) | 구성 속성의 [**디스플레이** 페이지](../../dlg/properties/display/index)에 있는 **따옴표** 텍스트 상자에 해당합니다. |
-| [`SearchColors`](search_colors) | 구성 속성의 [**디스플레이** 페이지](../../dlg/properties/display/index)에 있는 **검색 색상** 텍스트 상자에 해당합니다. |
+| [`LineSpace`](line_space) | 줄 사이의 간격을 한 줄 높이의 1/10 단위로 지정합니다. |
+| [`QuoteMarks`](quote_marks) | 전자 메일의 >와 같이 인용된 줄의 시작을 나타내는 문자를 지정합니다. |
+| [`SearchColors`](search_colors) | 최근에 검색한 문자열 중 몇 개를 서로 다른 색으로 강조 표시할지 지정합니다. |
 | [`SearchList`](search_list) | 검색 색 목록의 [`DisplayList` 컬렉션](../display_list/index)을 검색합니다. |
 
 ## 예시

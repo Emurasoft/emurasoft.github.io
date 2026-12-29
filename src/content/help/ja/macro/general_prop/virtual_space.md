@@ -1,6 +1,6 @@
 # VirtualSpace プロパティ (GeneralProp オブジェクト)
 
-構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の \[フリー カーソル モード\] チェック ボックスに相当します。
+カーソルを行末より右に移動できるようにするかどうかを指定します。構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の \[フリー カーソル モード\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.VirtualSpace = b;
 ```vbscript
 b = object.VirtualSpace
 object.VirtualSpace = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.General.VirtualSpace = true;
+cfg.Save();
 ```
 
 ## バージョン

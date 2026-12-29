@@ -1,6 +1,6 @@
 # CheckFileChanged プロパティ (FileProp オブジェクト)
 
-構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[外部で変更された時\] ドロップダウン リスト ボックスに相当します。
+開いているファイルがほかのプログラムによって変更された時の動作を指定します。構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[外部で変更された時\] ドロップダウン リスト ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -30,6 +30,18 @@ object.CheckFileChanged = n
 | 3 | \[外部から書き込みを禁止する\] |
 
 `n` が上記の値のいずれでもない場合、エラーが発生します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.File.CheckFileChanged = 2;
+cfg.Save();
+```
 
 ## バージョン
 

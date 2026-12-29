@@ -28,6 +28,16 @@ scrollTo x, y
 
 Window 개체가 EmEditor 창이 아니면 오류가 발생합니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서의 시작 부분을 표시합니다. 커서는 이동하지 않습니다.
+
+```javascript
+scrollTo( 1, 1 );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

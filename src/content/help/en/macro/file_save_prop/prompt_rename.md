@@ -1,6 +1,6 @@
 # PromptRename Property (FileSaveProp Object)
 
-Corresponds to the **Prompt before deleting the old file when renaming** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index).
+Specifies whether a message appears before the old file is deleted when you rename a file. Corresponds to the **Prompt before deleting the old file when renaming** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index).
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.PromptRename = b;
 ```vbscript
 b = object.PromptRename
 object.PromptRename = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.FileSave.PromptRename = true;
+cfg.Save();
 ```
 
 ## Version

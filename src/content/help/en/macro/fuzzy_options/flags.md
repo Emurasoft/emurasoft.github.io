@@ -28,6 +28,18 @@ n = obj.Flags
 obj.Flags = n
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example makes the fuzzy search ignore accents and other marks.
+
+```javascript
+fz = editor.FuzzyOptions;
+fz.Flags = fz.Flags | eeFuzzyIgnoreCombining;
+fz.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 22.0 or later.

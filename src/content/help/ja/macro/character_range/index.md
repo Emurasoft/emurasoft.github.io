@@ -14,6 +14,25 @@
 | [`Properties`](properties) | オブジェクトの Unicode 用字、Unicode 一般カテゴリを表現する文字列を指定します。 |
 | [`TreatAs`](treat_as) | 指定した範囲を置き換える文字列を指定します。空の文字列を指定すると、指定した範囲はあいまい一致で使用するときに無視されます。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、あいまい一致のオプションの最初のアイテムを表示します。
+
+```javascript
+ranges = editor.FuzzyOptions.CharacterRanges;
+if( ranges.Count > 0 ) {
+	item = ranges.Item( 0 );
+	if( item.CharRange ) {
+		alert( item.Min + "-" + item.Max + " " + item.Properties + " = " + item.TreatAs );
+	}
+	else {
+		alert( item.Find + " = " + item.TreatAs );
+	}
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 22.0 以上で利用できます。

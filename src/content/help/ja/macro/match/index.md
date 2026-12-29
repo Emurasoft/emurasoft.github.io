@@ -10,6 +10,21 @@
 | [`Length`](length) | マッチした文字列の長さを返します。 |
 | [`Value`](value) | マッチした値である文字列を返します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、文書の最初の数値と、文書内でのその位置を表示します。
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+m = re.Find( document.Text );
+if( m ) {
+	alert( m.Item( 0 ).Value + ", " + m.Item( 0 ).FirstIndex );
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 15.9 以上で利用できます。

@@ -1,6 +1,6 @@
 # Column 屬性 (Filter 物件)
 
-指定要搜尋的文字的欄的索引 (從 1 開始)。如果要搜尋整行，請指定 0；如果要以字元數透過 `Begin` 和 `End` 指定文字的開始和結尾，請指定 -1。
+指定要搜尋的位置：CSV 的欄號、表示整行的 0，或表示 [`Begin`](begin) 和 [`End`](end) 屬性之間部分的 -1。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,20 @@ item.Column = n;
 ```vbscript
 n = item.Column
 item.Column = n
+```
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例只顯示 CSV 文件中第 2 欄包含「Rome」的行。
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "Rome", true );
+fs.Item( 1 ).Column = 2;
+document.filters = fs;
 ```
 
 ## 版本

@@ -1,6 +1,6 @@
 # WrapPage Property (PrintProp Object)
 
-Corresponds to the **Wrap by page when printing** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties.
+Specifies whether lines wrap at the width of the paper when you print. Corresponds to the **Wrap by page when printing** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.WrapPage = b;
 ```vbscript
 b = object.WrapPage
 object.WrapPage = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Print.WrapPage = true;
+cfg.Save();
 ```
 
 ## Version

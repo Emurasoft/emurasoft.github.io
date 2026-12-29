@@ -6,11 +6,11 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`Kinsoku`](kinsoku) | 구성 속성의 [**줄 바꿈** 페이지](../../dlg/properties/wrap/index)에 있는 **다음 문자 줄 바꿈 처리** 체크 박스에 해당합니다. |
-| [`KinsokuBegin`](kinsoku_begin) | 구성 속성의 [**줄 바꿈** 페이지](../../dlg/properties/wrap/index)에 있는 **줄 시작에 허용 안 함** 텍스트 상자에 해당합니다. |
-| [`KinsokuEnd`](kinsoku_end) | 구성 속성의 [**줄 바꿈** 페이지](../../dlg/properties/wrap/index)에 있는 **줄 끝에 허용 안 함** 텍스트 상자에 해당합니다. |
-| [`WordWrap`](word_wrap) | 구성 속성의 [**줄 바꿈** 페이지](../../dlg/properties/wrap/index)에 있는 **단어 단위 줄 바꿈** 체크 박스에 해당합니다. |
-| [`WordWrapAfterMarks`](word_wrap_after_marks) | 구성 속성의 [**줄 바꿈** 페이지](../../dlg/properties/wrap/index)에 있는 **기호 뒤 단어 단위 줄 바꿈 사용** 체크 박스에 해당합니다. |
+| [`Kinsoku`](kinsoku) | [`KinsokuBegin`](kinsoku_begin) 및 [`KinsokuEnd`](kinsoku_end) 속성의 문자가 줄의 시작과 끝에 오지 않게 할지 여부를 지정합니다. |
+| [`KinsokuBegin`](kinsoku_begin) | 줄 바꿈된 줄의 시작에 올 수 없는 문자를 지정합니다. |
+| [`KinsokuEnd`](kinsoku_end) | 줄 바꿈된 줄의 끝에 올 수 없는 문자를 지정합니다. |
+| [`WordWrap`](word_wrap) | 단어가 나뉘지 않도록 단어 사이에서 줄을 바꿀지 여부를 지정합니다. |
+| [`WordWrapAfterMarks`](word_wrap_after_marks) | 문장 부호 뒤에서도 줄을 바꿀 수 있게 할지 여부를 지정합니다. |
 
 ## 예시
 

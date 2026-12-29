@@ -24,6 +24,19 @@ strText = popupmenu.GetText( id )
 
 如果没有菜单项目具有该标识符，则会发生错误。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示菜单项的文本。
+
+```javascript
+menu = CreatePopupMenu();
+menu.Add( "Red", 1 );
+menu.Add( "Blue", 2 );
+alert( menu.GetText( 2 ) );
+```
+
 ## 版本
 
 支持 EmEditor 5.00 或之后的版本。

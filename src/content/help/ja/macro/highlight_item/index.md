@@ -6,14 +6,29 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`Case`](case) | 構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の \[大文字と小文字を区別する\] チェック ボックスに相当します。 |
+| [`Case`](case) | 大文字と小文字が一致する場合にだけ、単語を強調表示するかどうかを指定します。 |
 | [`Color`](color) | 強調表示の色を指定します。 |
-| [`InsideTag`](inside_tag) | 構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の \[タグの内側のみ\] チェック ボックスに相当します。 |
+| [`InsideTag`](inside_tag) | タグの内側にある場合にだけ、単語を強調表示するかどうかを指定します。 |
 | [`Name`](name) | 強調表示する単語を指定します。 |
-| [`RegExp`](reg_exp) | 構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の \[正規表現\] チェック ボックスに相当します。 |
-| [`RightAll`](right_all) | 構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の \[行の右全部を強調\] チェック ボックスに相当します。 |
-| [`RightSide`](right_side) | 構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の \[行の右を強調\] チェック ボックスに相当します。 |
-| [`Word`](word) | 構成のプロパティの [\[強調(1)\] ページ](../../dlg/properties/highlight1/index) の \[単語のみ\] チェック ボックスに相当します。 |
+| [`RegExp`](reg_exp) | 単語が正規表現かどうかを指定します。 |
+| [`RightAll`](right_all) | 単語からウィンドウの右端までを強調表示するかどうかを指定します。 |
+| [`RightSide`](right_side) | 単語から行末までを強調表示するかどうかを指定します。 |
+| [`Word`](word) | 独立した単語の場合にだけ、強調表示するかどうかを指定します。 |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成で強調表示する単語を表示します。
+
+```javascript
+list = document.Config.Highlight.List;
+str = "";
+for( i = 1; i <= list.Count; i++ ) {
+	str += list.Item( i ).Name + " ";
+}
+alert( str );
+```
 
 ## バージョン
 

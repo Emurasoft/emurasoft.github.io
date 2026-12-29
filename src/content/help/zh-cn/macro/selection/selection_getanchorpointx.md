@@ -27,6 +27,17 @@ xPos = document.selection.GetAnchorPointX( nFlags )
 | eePosLogicalA | 与 eePosLogical 相同，但把一个全角字符计为 2。 |
 | eePosCell | CSV 单元格单位 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示选区的起点和终点。锚点是开始选择的位置。
+
+```javascript
+s = document.selection;
+alert( "From " + s.GetAnchorPointX( eePosLogical ) + " to " + s.GetActivePointX( eePosLogical ) );
+```
+
 ## 版本
 
 支持 EmEditor 4.03 或之后的版本。

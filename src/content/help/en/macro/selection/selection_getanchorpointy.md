@@ -27,6 +27,18 @@ Specifies one of the following values:
 | eePosCellLogical | CSV cell unit in logical coordinates. |
 | eePosCellView | CSV cell unit in view coordinates. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the number of the selected lines.
+
+```javascript
+s = document.selection;
+n = Math.abs( s.GetActivePointY( eePosLogical ) - s.GetAnchorPointY( eePosLogical ) ) + 1;
+alert( n );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.03 or later.

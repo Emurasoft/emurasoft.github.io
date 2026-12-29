@@ -26,6 +26,18 @@ nMode 參數會是下列值之一。
 | 1 | 預設 |
 | 2 | 透明 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會讓選取的文字保留選取之前的顏色。
+
+```javascript
+cfg = document.Config;
+cfg.Display.ColorList.Item( eeColorSelection ).TextMode = 2;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

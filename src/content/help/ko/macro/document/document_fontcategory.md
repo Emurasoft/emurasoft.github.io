@@ -41,6 +41,16 @@ document.FontCategory = nCategory
 | eeFontCategoryWesternEuropean | 서유럽어 |
 | eeFontCategoryOEM | OEM/DOS |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 문서에 일본어 글꼴을 사용합니다.
+
+```javascript
+document.FontCategory = eeFontCategoryJapanese;
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.00 이상에서 지원됩니다.

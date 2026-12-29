@@ -1,6 +1,6 @@
 # ShowTooltip プロパティ (LanguageServerProp オブジェクト)
 
-構成のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の \[ポイントした時、ツール チップを表示する\] チェック ボックスに相当します。
+マウス ポインターを単語の上に置いた時に、言語サーバーからのツール チップを表示するかどうかを指定します。構成のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の \[ポイントした時、ツール チップを表示する\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowTooltip = b;
 ```vbscript
 b = object.ShowTooltip
 object.ShowTooltip = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.LanguageServer.ShowTooltip = true;
+cfg.Save();
 ```
 
 ## バージョン

@@ -6,21 +6,21 @@ This object has the settings of the [**General** page](../../dlg/properties/gene
 
 | Property | Description |
 | --- | --- |
-| [`AllowControlCharacter`](allow_control_character) | Corresponds to the **Allow inserting control characters** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`LineColumnMode`](line_column_mode) | Corresponds to the **Display line and column numbers as** drop-down list box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`LineNumbersZeroBase`](line_numbers_zero_base) | Corresponds to the **Show zero-based line/column numbers** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`MarginNormal`](margin_normal) | Corresponds to the **Normal line margin** text box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`MarginQuote`](margin_quote) | Corresponds to the **Quoted line margin** text box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`NoSpaceEdge`](no_space_edge) | Corresponds to the **No space at the left edge of the window** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`OpenIME`](open_ime) | Corresponds to the **Run input method editor** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`PasteAnsi`](paste_ansi) | Corresponds to the **Always paste as the system default encoding** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`PreserveReturnsClipboard`](preserve_returns_clipboard) | Corresponds to the **Preserve newline characters on the clipboard** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`QuoteCharacter`](quote_character) | Corresponds to the **Quote character** text box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`ShowLineNumbers`](show_line_numbers) | Corresponds to the **Show line numbers** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`ShowPage`](show_page) | Corresponds to the **Show page numbers** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`ShowRuler`](show_ruler) | Corresponds to the **Show ruler** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`VirtualSpace`](virtual_space) | Corresponds to the **Enable virtual space** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
-| [`WrapMode`](wrap_mode) | Corresponds to the **Wrap by** drop-down list box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties. |
+| [`AllowControlCharacter`](allow_control_character) | Specifies whether you can type a control character with Ctrl and a letter, if the keys are not a shortcut key. |
+| [`LineColumnMode`](line_column_mode) | Specifies how the lines and columns are counted when their numbers are shown. |
+| [`LineNumbersZeroBase`](line_numbers_zero_base) | Specifies whether the line and column numbers on the screen start from 0. The numbers in macros do not change. |
+| [`MarginNormal`](margin_normal) | Specifies the length at which lines wrap, in bytes. It is used only if the [`WrapMode`](wrap_mode) property is eeWrapByChar. |
+| [`MarginQuote`](margin_quote) | Specifies the length at which quoted lines wrap, in bytes. It is used only if the [`WrapMode`](wrap_mode) property is eeWrapByChar. |
+| [`NoSpaceEdge`](no_space_edge) | Specifies whether the text starts right at the left edge of the window if line numbers are not shown. |
+| [`OpenIME`](open_ime) | Specifies whether the input method editor (IME) is on when you start EmEditor. |
+| [`PasteAnsi`](paste_ansi) | Specifies whether text is always pasted in the default encoding of the system instead of Unicode. |
+| [`PreserveReturnsClipboard`](preserve_returns_clipboard) | Specifies whether the newline characters stay the same when you copy and paste text. |
+| [`QuoteCharacter`](quote_character) | Specifies the character that begins a quoted line. The [**Copy in Quotes** command](../../cmd/edit/edit_copy_prefix) also uses it. |
+| [`ShowLineNumbers`](show_line_numbers) | Specifies whether line numbers are shown at the left. |
+| [`ShowPage`](show_page) | Specifies whether the end of each printed page and the page number are shown. |
+| [`ShowRuler`](show_ruler) | Specifies whether the ruler is shown at the top. |
+| [`VirtualSpace`](virtual_space) | Specifies whether the cursor can move beyond the end of a line. |
+| [`WrapMode`](wrap_mode) | Specifies whether and where long lines wrap. |
 
 ## Examples
 

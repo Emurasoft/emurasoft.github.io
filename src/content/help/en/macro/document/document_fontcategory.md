@@ -41,6 +41,16 @@ Select from the following values.
 | eeFontCategoryWesternEuropean | Western European |
 | eeFontCategoryOEM | OEM/DOS |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example uses the font for Japanese in the current document.
+
+```javascript
+document.FontCategory = eeFontCategoryJapanese;
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

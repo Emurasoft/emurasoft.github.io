@@ -80,3 +80,5 @@ document.selection.Find( "https?://[^\\s\"'<>)]+", eeFindExtract | eeFindReplace
 
 - [使用するメソッドを探す (チュートリアル)](tutorial_tasks)
 - [マクロのツール バー ボタンを作成する (チュートリアル)](tutorial_toolbar)
+- [日付と時刻を処理する (チュートリアル)](tutorial_date)
+- [数値を処理する (チュートリアル)](tutorial_numbers)

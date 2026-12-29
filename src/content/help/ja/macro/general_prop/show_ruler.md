@@ -1,6 +1,6 @@
 # ShowRuler プロパティ (GeneralProp オブジェクト)
 
-構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
+上部にルーラーを表示するかどうかを指定します。構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
 \[ルーラーを表示\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.ShowRuler = b;
 ```vbscript
 b = object.ShowRuler
 object.ShowRuler = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.General.ShowRuler = true;
+cfg.Save();
 ```
 
 ## バージョン

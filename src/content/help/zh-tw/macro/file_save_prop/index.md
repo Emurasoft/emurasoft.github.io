@@ -6,20 +6,20 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`AlwaysEnabled`](always_enabled) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **總是允許儲存** 核取方塊相對應。 |
-| [`DefaultExtension`](default_extension) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **預設副檔名** 文字方塊相對應。 |
-| [`DeleteEmpty`](delete_empty) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **儲存時刪除空檔案** 核取方塊相對應。 |
-| [`DeleteSpacesAtEnd`](delete_spaces_at_end) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **刪除行尾空格** 核取方塊相對應。 |
-| [`Encoding`](encoding) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **編碼** 下拉清單方塊相對應。 |
-| [`InsertReturns`](insert_returns) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **儲存時插入換行字元** 核取方塊相對應。 |
-| [`NamedEntity`](named_entity) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **使用具名實體參照** 核取方塊相對應。 |
-| [`NameUntitled`](name_untitled) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **自動命名未命名的文件** 核取方塊相對應。 |
-| [`NumericEntity`](numeric_entity) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **將 Unicode 儲存為 HTML/XML 字元參照** 核取方塊相對應。 |
-| [`PromptRename`](prompt_rename) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **更名時在刪除舊檔前提示** 核取方塊相對應。 |
-| [`PromptUnicode`](prompt_unicode) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **當儲存 Unicode 為 ANSI 時提示** 核取方塊相對應。 |
-| [`ReturnMethod`](return_method) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **換行字元** 下拉清單方塊相對應。 |
-| [`TabsAsSpaces`](tabs_as_spaces) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **將 Tab 儲存為空格** 核取方塊相對應。 |
-| [`UnicodeSignature`](unicode_signature) | 與 [**儲存詳細資料** 對話方塊](../../dlg/properties/file/save_details/index) 中的 **加上 Unicode 簽名(BOM)** 核取方塊相對應。 |
+| [`AlwaysEnabled`](always_enabled) | 指定是否在文件未變更時也能使用「儲存」命令。 |
+| [`DefaultExtension`](default_extension) | 指定在「另存新檔」對話方塊中未輸入副檔名時，EmEditor 要加上的副檔名。 |
+| [`DeleteEmpty`](delete_empty) | 指定是否在儲存空的文件時刪除檔案。 |
+| [`DeleteSpacesAtEnd`](delete_spaces_at_end) | 指定是否在每次儲存檔案時刪除行尾的空格。 |
+| [`Encoding`](encoding) | 指定儲存檔案時的編碼。 |
+| [`InsertReturns`](insert_returns) | 指定是否在儲存檔案時，於自動換行的位置插入換行字元。 |
+| [`NamedEntity`](named_entity) | 指定是否將編碼中沒有的字元儲存為 HTML 名稱，例如 \&copy;。 |
+| [`NameUntitled`](name_untitled) | 指定是否將未命名文件的第一行作為檔案名稱。 |
+| [`NumericEntity`](numeric_entity) | 指定是否將編碼中沒有的字元儲存為數字，例如 \&\#10070;。 |
+| [`PromptRename`](prompt_rename) | 指定是否在重新命名檔案時，於刪除舊檔案之前顯示訊息。 |
+| [`PromptUnicode`](prompt_unicode) | 指定是否在文件包含編碼中沒有的字元時顯示訊息。 |
+| [`ReturnMethod`](return_method) | 指定儲存檔案時的換行字元。 |
+| [`TabsAsSpaces`](tabs_as_spaces) | 指定是否在儲存檔案時將 Tab 變更為空格。 |
+| [`UnicodeSignature`](unicode_signature) | 指定是否在以 UTF-8 或 UTF-16 儲存檔案時加上 Unicode 簽名 (BOM)。 |
 
 ## 範例
 

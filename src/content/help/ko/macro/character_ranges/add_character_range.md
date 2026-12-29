@@ -32,6 +32,20 @@ Unicode 스크립트 및/또는 Unicode 일반 범주 속성을 나타내는 문
 
 지정된 범위를 대신할 문자열을 지정합니다. 빈 문자열을 지정하면 지정된 범위가 무시됩니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 유사 일치에서 U+2010부터 U+2015까지의 하이픈과 대시를 무시하게 합니다.
+
+```javascript
+fz = editor.FuzzyOptions;
+ranges = fz.CharacterRanges;
+ranges.AddCharacterRange( 0x2010, 0x2015, "", "" );
+fz.CharacterRanges = ranges;
+fz.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 22.0 이상에서 지원됩니다.

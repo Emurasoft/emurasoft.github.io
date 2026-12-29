@@ -1,6 +1,6 @@
 # Begin Property (Filter Object)
 
-Specifies the index of the beginning of the column (in logical characters) of the text you want to search, or 0 if you want to count the last portion of the text and specify as `End`. The `Column` property must be -1 to enable this field.
+Specifies the first character of the part of each line to search. The first character of a line is 1. If the value is 0, only the last characters of each line are searched, and [`End`](end) is their number plus 1. It is used only if the [`Column`](column) property is -1.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,22 @@ item.Begin = n;
 ```vbscript
 n = item.Begin
 item.Begin = n
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example shows only the lines that have "an" in the first 5 characters.
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "an", true );
+fs.Item( 1 ).Column = -1;
+fs.Item( 1 ).Begin = 1;
+fs.Item( 1 ).End = 6;
+document.filters = fs;
 ```
 
 ## Version

@@ -1,6 +1,6 @@
 # ShowPage Property (GeneralProp Object)
 
-Corresponds to the **Show page numbers** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
+Specifies whether the end of each printed page and the page number are shown. Corresponds to the **Show page numbers** check box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowPage = b;
 ```vbscript
 b = object.ShowPage
 object.ShowPage = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.General.ShowPage = true;
+cfg.Save();
 ```
 
 ## Version

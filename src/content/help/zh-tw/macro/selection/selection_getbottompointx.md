@@ -31,6 +31,17 @@ xPos = document.selection.GetBottomPointX( nFlags [, iSel ] )
 
 選用。指定選定內容的索引，以 1 為基準。如果 0 被指定或省略，會指定標準選擇。如果指定 1 或更大值，則 `nFlags` 參數必須為 eePosLogical。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將游標移動到選取文字的結尾。
+
+```javascript
+s = document.selection;
+s.SetActivePoint( eePosLogical, s.GetBottomPointX( eePosLogical ), s.GetBottomPointY( eePosLogical ) );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

@@ -6,15 +6,15 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`CrLfDifferent`](cr_lf_different) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **用不同的标记显示 CR 和 LF** 复选框相对应。 |
-| [`ShowControlCharacters`](show_control_characters) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示控制字符** 复选框相对应。 |
-| [`ShowDBSpaces`](show_db_spaces) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示全角空格** 复选框相对应。 |
-| [`ShowEOF`](show_eof) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示文件结束标记** 复选框相对应。 |
-| [`ShowIndentGuides`](show_indent_guides) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示缩进线** 复选框相对应。 |
-| [`ShowReturns`](show_returns) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示换行符** 复选框相对应。 |
-| [`ShowSpaces`](show_spaces) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示空格** 复选框相对应。 |
-| [`ShowTabs`](show_tabs) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示制表符** 复选框相对应。 |
-| [`ShowUserDefinedGuides`](show_user_defined_guides) | 与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示用户自定义参考线** 复选框相对应。 |
+| [`CrLfDifferent`](cr_lf_different) | 指定是否为 CR 和 LF 显示不同的标记。 |
+| [`ShowControlCharacters`](show_control_characters) | 指定是否显示控制字符。 |
+| [`ShowDBSpaces`](show_db_spaces) | 指定是否为全角空格显示标记。 |
+| [`ShowEOF`](show_eof) | 指定是否在文档末尾显示标记。 |
+| [`ShowIndentGuides`](show_indent_guides) | 指定是否用垂直线显示缩进。 |
+| [`ShowReturns`](show_returns) | 指定是否为换行符显示标记。 |
+| [`ShowSpaces`](show_spaces) | 指定是否为空格显示标记。 |
+| [`ShowTabs`](show_tabs) | 指定是否为制表符显示标记。 |
+| [`ShowUserDefinedGuides`](show_user_defined_guides) | 指定是否显示你自定义的垂直参考线。 |
 
 ## 示例
 

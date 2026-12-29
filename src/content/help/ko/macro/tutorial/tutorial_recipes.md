@@ -80,3 +80,5 @@ document.selection.Find( "https?://[^\\s\"'<>)]+", eeFindExtract | eeFindReplace
 
 - [작업에 맞는 메서드 찾기 (튜토리얼)](tutorial_tasks)
 - [매크로용 도구 모음 버튼 만들기 (튜토리얼)](tutorial_toolbar)
+- [날짜와 시간 다루기 (튜토리얼)](tutorial_date)
+- [숫자 다루기 (튜토리얼)](tutorial_numbers)

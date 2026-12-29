@@ -1,6 +1,6 @@
 # RenameIfSameNameExists Property (AutoSaveProp Object)
 
-Corresponds to the **Rename if the file name already exists** check box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties.
+Specifies whether an automatically saved file gets another name if a file with the same name exists. Corresponds to the **Rename if the file name already exists** check box in the [**Auto Save** page](../../dlg/properties/autosave/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.RenameIfSameNameExists = b;
 ```vbscript
 b = object.RenameIfSameNameExists
 object.RenameIfSameNameExists = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.AutoSave.RenameIfSameNameExists = true;
+cfg.Save();
 ```
 
 ## Version

@@ -29,6 +29,23 @@ item.Flags = n
 | eeCtrl | 指定按下加速键时必须同时按下 CTRL 键。 |
 | eeAlt | 指定按下加速键时必须同时按下 ALT 键。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示使用 Alt 键的快捷键的数量。
+
+```javascript
+list = document.Config.Keyboard.List;
+n = 0;
+for( i = 1; i <= list.Count; i++ ) {
+	if( list.Item( i ).Flags & eeAlt ) {
+		n++;
+	}
+}
+alert( n );
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

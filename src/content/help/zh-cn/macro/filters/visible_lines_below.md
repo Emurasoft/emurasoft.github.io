@@ -20,6 +20,18 @@ list.VisibleLinesBelow = n
 
 该值必须是 0 到 20。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例同时显示每个匹配行下方的 2 行。
+
+```javascript
+fs = document.filters;
+fs.VisibleLinesBelow = 2;
+document.filters = fs;
+```
+
 ## 版本
 
 支持 EmEditor 16.2 或之后的版本。

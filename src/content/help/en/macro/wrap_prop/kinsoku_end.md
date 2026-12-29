@@ -1,6 +1,6 @@
 # KinsokuEnd Property (WrapProp Object)
 
-Corresponds to the **Not allowed at line end** text box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties.
+Specifies the characters that a wrapped line cannot end with. Corresponds to the **Not allowed at line end** text box in the [**Wrap** page](../../dlg/properties/wrap/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -19,6 +19,18 @@ object.KinsokuEnd = str
 ## Remarks
 
 The string can be up to 127 characters.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Wrap.KinsokuEnd = "([{";
+cfg.Save();
+```
 
 ## Version
 

@@ -6,20 +6,20 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`DoubleLineScroll`](double_line_scroll) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **每次捲動兩行** 核取方塊相對應。 |
-| [`FastCursorMove`](fast_cursor_move) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **加快移動游標** 核取方塊相對應。 |
-| [`HalfPage`](half_page) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **捲動半頁** 核取方塊相對應。 |
-| [`HorizontalBar`](horizontal_bar) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **水平捲軸** 下拉清單方塊相對應。 |
-| [`HorizontalGrid`](horizontal_grid) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **水平格線** 核取方塊相對應。 |
-| [`HorizontalLine`](horizontal_line) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **水平線** 核取方塊相對應。 |
-| [`HorizontalPage`](horizontal_page) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **總是允許1頁水平捲動** 核取方塊相對應。 |
-| [`MoveCursorScroll`](move_cursor_scroll) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **透過捲動來移動游標** 核取方塊相對應。 |
-| [`ShowOnlyActive`](show_only_active) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **只在現用窗格中顯示捲軸** 核取方塊相對應。 |
-| [`Smooth`](smooth) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **平滑捲動** 核取方塊相對應。 |
-| [`SmoothSpeed`](smooth_speed) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **平滑捲動** 滑桿 相對應。 |
-| [`VerticalBar`](vertical_bar) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **垂直捲軸** 下拉清單方塊相對應。 |
-| [`VerticalLine`](vertical_line) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **垂直線** 核取方塊相對應。 |
-| [`VerticalPage`](vertical_page) | 與組態屬性中 [**捲動** 頁面](../../dlg/properties/scroll/index) 上的 **總是允許1頁垂直捲動** 核取方塊相對應。 |
+| [`DoubleLineScroll`](double_line_scroll) | 指定視窗是否每次捲動兩行。 |
+| [`FastCursorMove`](fast_cursor_move) | 指定按住方向鍵時，游標是否每次移動兩個字元或兩行。 |
+| [`HalfPage`](half_page) | 指定按 PageUp 和 PageDown 鍵時是否捲動半頁。 |
+| [`HorizontalBar`](horizontal_bar) | 指定何時顯示水平捲軸。 |
+| [`HorizontalGrid`](horizontal_grid) | 指定是否在每一行的下方顯示水平線。 |
+| [`HorizontalLine`](horizontal_line) | 指定是否在游標所在的行顯示水平線。 |
+| [`HorizontalPage`](horizontal_page) | 指定是否一律能向右捲動一頁，即使每一行都很短。 |
+| [`MoveCursorScroll`](move_cursor_scroll) | 指定是否在捲動時移動游標。 |
+| [`ShowOnlyActive`](show_only_active) | 指定是否只在分割視窗的現用窗格中顯示捲軸。 |
+| [`Smooth`](smooth) | 指定視窗是否平滑捲動。 |
+| [`SmoothSpeed`](smooth_speed) | 指定平滑捲動的速度。 |
+| [`VerticalBar`](vertical_bar) | 指定何時顯示垂直捲軸。 |
+| [`VerticalLine`](vertical_line) | 指定是否在游標所在的欄顯示垂直線。 |
+| [`VerticalPage`](vertical_page) | 指定是否一律能從最後一行再向下捲動一頁。 |
 
 ## 範例
 

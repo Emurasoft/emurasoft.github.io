@@ -27,3 +27,5 @@ document.selection.Text = putQuotes( document.selection.Text );
 ```
 
 `import`를 사용하거나 Node.js가 필요한 라이브러리는 작동하지 않습니다. 신뢰할 수 있는 라이브러리만 포함하십시오.
+
+매크로와 필요한 파일을 다른 사람에게 보내려면 [다른 사람과 매크로 공유 (튜토리얼)](tutorial_share)을 참조하십시오.

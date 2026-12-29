@@ -6,13 +6,13 @@ This object has the settings of the [**Print** page](../../dlg/properties/print/
 
 | Property | Description |
 | --- | --- |
-| [`DrawSeparatingLines`](draw_separating_lines) | Corresponds to the **Draw separating lines** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties. |
-| [`Footer`](footer) | Corresponds to the **Footer** text box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties. |
-| [`Header`](header) | Corresponds to the **Header** text box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties. |
-| [`IgnoreColor`](ignore_color) | Corresponds to the **Ignore colors and underlines** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties. |
-| [`LineSpace`](line_space) | Corresponds to the **Space between lines** text box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties. |
-| [`ShowLineNumbers`](show_line_numbers) | Corresponds to the **Print line numbers** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties. |
-| [`WrapPage`](wrap_page) | Corresponds to the **Wrap by page when printing** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties. |
+| [`DrawSeparatingLines`](draw_separating_lines) | Specifies whether lines separate the header and the footer from the text. |
+| [`Footer`](footer) | Specifies the text at the bottom of each printed page. |
+| [`Header`](header) | Specifies the text at the top of each printed page. |
+| [`IgnoreColor`](ignore_color) | Specifies whether the text is printed without colors and underlines. |
+| [`LineSpace`](line_space) | Specifies the space between printed lines, in tenths of the height of a line. |
+| [`ShowLineNumbers`](show_line_numbers) | Specifies whether line numbers are printed. |
+| [`WrapPage`](wrap_page) | Specifies whether lines wrap at the width of the paper when you print. |
 
 ## Examples
 

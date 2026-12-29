@@ -6,10 +6,10 @@ This object has the settings of the [**Language Server** page](../../dlg/propert
 
 | Property | Description |
 | --- | --- |
-| [`Enabled`](enabled) | Corresponds to the **Enable Language Server Protocol** check box in the [**Language Server** page](../../dlg/properties/language_server/index) of Configuration Properties. |
-| [`ShowCompletionList`](show_completion_list) | Corresponds to the **Show completion list** check box in the [**Language Server** page](../../dlg/properties/language_server/index) of Configuration Properties. |
-| [`ShowTooltip`](show_tooltip) | Corresponds to the **Show hover tooltip** check box in the [**Language Server** page](../../dlg/properties/language_server/index) of Configuration Properties. |
-| [`Type`](type) | Corresponds to the **Document Type** drop-down list box in the [**Language Server** page](../../dlg/properties/language_server/index) of Configuration Properties. |
+| [`Enabled`](enabled) | Specifies whether EmEditor uses a language server. |
+| [`ShowCompletionList`](show_completion_list) | Specifies whether a list of suggestions from the language server appears while you type. |
+| [`ShowTooltip`](show_tooltip) | Specifies whether a tooltip from the language server appears when the mouse pointer is on a word. |
+| [`Type`](type) | Specifies which language server EmEditor uses. |
 
 ## Examples
 

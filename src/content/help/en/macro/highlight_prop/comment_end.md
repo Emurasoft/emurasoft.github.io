@@ -1,6 +1,6 @@
 # CommentEnd Property (HighlightProp Object)
 
-Corresponds to the **Comments** group box - **End** text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
+Specifies the string that ends a comment of one or more lines. Corresponds to the **Comments** group box - **End** text box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.CommentEnd = str;
 ```vbscript
 str = object.CommentEnd
 object.CommentEnd = str
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.CommentEnd = "*/";
+cfg.Save();
 ```
 
 ## Version

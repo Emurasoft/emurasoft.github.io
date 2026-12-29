@@ -13,3 +13,18 @@ matches = reg.match;
 ```vbscript
 Set matches = reg.match
 ```
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 Find 메서드를 실행한 다음 일치한 문자열을 표시합니다.
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+re.Find( "apple 10" );
+if( re.match ) {
+	alert( re.match.Item( 0 ).Value );
+}
+```

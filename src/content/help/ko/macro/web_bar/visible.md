@@ -16,6 +16,16 @@ bVisible = WebBar.Visible
 WebBar.Visible = bVisible
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 웹 브라우저를 닫습니다.
+
+```javascript
+WebBar.Visible = false;
+```
+
 ## 버전
 
 EmEditor Professional 버전 23.0 이상에서 지원됩니다.

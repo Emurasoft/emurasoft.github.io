@@ -6,13 +6,13 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`DrawSeparatingLines`](draw_separating_lines) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **绘制分隔线** 复选框相对应。 |
-| [`Footer`](footer) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **页脚** 文本框相对应。 |
-| [`Header`](header) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **页眉** 文本框相对应。 |
-| [`IgnoreColor`](ignore_color) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **忽略颜色与下划线** 复选框相对应。 |
-| [`LineSpace`](line_space) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **行间距** 复选框相对应。 |
-| [`ShowLineNumbers`](show_line_numbers) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **打印行号** 复选框相对应。 |
-| [`WrapPage`](wrap_page) | 与配置属性中 [**打印** 页面](../../dlg/properties/print/index) 上的 **打印时按页面换行** 复选框相对应。 |
+| [`DrawSeparatingLines`](draw_separating_lines) | 指定是否用线条将页眉和页脚与文本分隔开。 |
+| [`Footer`](footer) | 指定每个打印页底部的文本。 |
+| [`Header`](header) | 指定每个打印页顶部的文本。 |
+| [`IgnoreColor`](ignore_color) | 指定是否在打印时忽略文本的颜色和下划线。 |
+| [`LineSpace`](line_space) | 指定打印时行与行之间的间距，以行高的十分之一为单位。 |
+| [`ShowLineNumbers`](show_line_numbers) | 指定是否打印行号。 |
+| [`WrapPage`](wrap_page) | 指定是否在打印时按纸张宽度换行。 |
 
 ## 示例
 

@@ -14,6 +14,21 @@ bGreater = document.selection.IsActiveEndGreater;
 bGreater = document.selection.IsActiveEndGreater
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示光标位于选区的开头还是末尾。
+
+```javascript
+if( document.selection.IsActiveEndGreater ) {
+	alert( "End" );
+}
+else {
+	alert( "Start" );
+}
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

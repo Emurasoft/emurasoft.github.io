@@ -6,11 +6,11 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Enabled`](enabled) | 與組態屬性中 [**自動儲存** 頁面](../../dlg/properties/autosave/index) 上的 **自動儲存** 核取方塊對應。 |
-| [`Folder`](folder) | 與組態屬性中 [**自動儲存** 頁面](../../dlg/properties/autosave/index) 上的 **自動儲存資料夾** 文字方塊對應。 |
-| [`Interval`](interval) | 與組態屬性中 [**自動儲存** 頁面](../../dlg/properties/autosave/index) 上的 **間隔分鐘** 文字方塊對應。 |
-| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 與組態屬性中 [**自動儲存** 頁面](../../dlg/properties/autosave/index) 上的 **如果相同檔名存在時，重新命名檔案** 核取方塊對應。 |
-| [`SaveToFolder`](save_to_folder) | 與組態屬性中 [**自動儲存** 頁面](../../dlg/properties/autosave/index) 上的 **儲存到自動儲存資料夾** 核取方塊對應。 |
+| [`Enabled`](enabled) | 指定是否定期自動儲存文件。 |
+| [`Folder`](folder) | 指定用來存放自動儲存檔案的資料夾。僅當 [`SaveToFolder`](save_to_folder) 屬性為 true 時才會使用。 |
+| [`Interval`](interval) | 指定自動儲存文件的間隔，以分鐘為單位。 |
+| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 指定是否在已有同名檔案時，為自動儲存的檔案使用其他名稱。 |
+| [`SaveToFolder`](save_to_folder) | 指定是否將檔案自動儲存到自動儲存資料夾，而不取代原始檔案。僅當此屬性為 true 時，才會儲存未命名的文件。 |
 
 ## 範例
 

@@ -6,20 +6,20 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`DoubleLineScroll`](double_line_scroll) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **每次滚动两行** 复选框相对应。 |
-| [`FastCursorMove`](fast_cursor_move) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **加快移动光标** 复选框相对应。 |
-| [`HalfPage`](half_page) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **滚动半页** 复选框相对应。 |
-| [`HorizontalBar`](horizontal_bar) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **水平滚动条** 下拉列表框相对应。 |
-| [`HorizontalGrid`](horizontal_grid) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **水平格线** 复选框相对应。 |
-| [`HorizontalLine`](horizontal_line) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **水平线** 复选框相对应。 |
-| [`HorizontalPage`](horizontal_page) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **总是启用1页水平滚动** 复选框相对应。 |
-| [`MoveCursorScroll`](move_cursor_scroll) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **通过滚动位置移动光标** 复选框相对应。 |
-| [`ShowOnlyActive`](show_only_active) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **只在活动窗格中显示滚动条** 复选框相对应。 |
-| [`Smooth`](smooth) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **平滑滚动** 复选框相对应。 |
-| [`SmoothSpeed`](smooth_speed) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **平滑滚动** 滑块 相对应。 |
-| [`VerticalBar`](vertical_bar) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **垂直滚动条** 下拉列表框相对应。 |
-| [`VerticalLine`](vertical_line) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **垂直线** 复选框相对应。 |
-| [`VerticalPage`](vertical_page) | 与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **总是启用1页垂直滚动** 复选框相对应。 |
+| [`DoubleLineScroll`](double_line_scroll) | 指定是否每次滚动两行。 |
+| [`FastCursorMove`](fast_cursor_move) | 指定是否在按住箭头键时，让光标每次移动两个字符或两行。 |
+| [`HalfPage`](half_page) | 指定是否在按 PageUp 和 PageDown 键时滚动半页。 |
+| [`HorizontalBar`](horizontal_bar) | 指定何时显示水平滚动条。 |
+| [`HorizontalGrid`](horizontal_grid) | 指定是否在每行下方显示水平线。 |
+| [`HorizontalLine`](horizontal_line) | 指定是否在光标所在行显示水平线。 |
+| [`HorizontalPage`](horizontal_page) | 指定是否始终允许向右滚动一页，即使行很短。 |
+| [`MoveCursorScroll`](move_cursor_scroll) | 指定是否在滚动时移动光标。 |
+| [`ShowOnlyActive`](show_only_active) | 指定是否只在拆分窗口的活动窗格中显示滚动条。 |
+| [`Smooth`](smooth) | 指定是否平滑滚动窗口。 |
+| [`SmoothSpeed`](smooth_speed) | 指定平滑滚动的速度。 |
+| [`VerticalBar`](vertical_bar) | 指定何时显示垂直滚动条。 |
+| [`VerticalLine`](vertical_line) | 指定是否在光标所在列显示垂直线。 |
+| [`VerticalPage`](vertical_page) | 指定是否始终允许在最后一行之后继续向下滚动一页。 |
 
 ## 示例
 

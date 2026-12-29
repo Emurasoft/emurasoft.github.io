@@ -16,6 +16,22 @@ b = reg.Fuzzy
 reg.Fuzzy = b
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、入力ミスのある単語を検索します。
+
+```javascript
+re = editor.regex;
+re.Fuzzy = true;
+re.Pattern = "banana";
+m = re.Find( "one bannana" );
+if( m ) {
+	alert( m.Item( 0 ).Value );
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 22.0 以上で利用できます。

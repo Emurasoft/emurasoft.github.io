@@ -6,15 +6,15 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`CrLfDifferent`](cr_lf_different) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **CR과 LF를 다른 편집 기호로 보이기** 체크 박스에 해당합니다. |
-| [`ShowControlCharacters`](show_control_characters) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **컨트롤 문자 보이기** 체크 박스에 해당합니다. |
-| [`ShowDBSpaces`](show_db_spaces) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **넓은 공백 보이기** 체크 박스에 해당합니다. |
-| [`ShowEOF`](show_eof) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **파일의 끝 보이기** 체크 박스에 해당합니다. |
-| [`ShowIndentGuides`](show_indent_guides) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **들여쓰기 가이드 보이기** 체크 박스에 해당합니다. |
-| [`ShowReturns`](show_returns) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **개행 문자 표시** 체크 박스에 해당합니다. |
-| [`ShowSpaces`](show_spaces) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **공백 보이기** 체크 박스에 해당합니다. |
-| [`ShowTabs`](show_tabs) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **탭 보이기** 체크 박스에 해당합니다. |
-| [`ShowUserDefinedGuides`](show_user_defined_guides) | 구성 속성의 [**편집 기호** 페이지](../../dlg/properties/marks/index)에 있는 **사용자 지정 가이드 보이기** 체크 박스에 해당합니다. |
+| [`CrLfDifferent`](cr_lf_different) | CR과 LF를 서로 다른 기호로 표시할지 여부를 지정합니다. |
+| [`ShowControlCharacters`](show_control_characters) | 제어 문자를 표시할지 여부를 지정합니다. |
+| [`ShowDBSpaces`](show_db_spaces) | 전각 공백을 기호로 표시할지 여부를 지정합니다. |
+| [`ShowEOF`](show_eof) | 문서의 끝을 기호로 표시할지 여부를 지정합니다. |
+| [`ShowIndentGuides`](show_indent_guides) | 들여쓰기를 세로선으로 표시할지 여부를 지정합니다. |
+| [`ShowReturns`](show_returns) | 개행 문자를 기호로 표시할지 여부를 지정합니다. |
+| [`ShowSpaces`](show_spaces) | 공백을 기호로 표시할지 여부를 지정합니다. |
+| [`ShowTabs`](show_tabs) | 탭을 기호로 표시할지 여부를 지정합니다. |
+| [`ShowUserDefinedGuides`](show_user_defined_guides) | 사용자가 정의한 세로선을 표시할지 여부를 지정합니다. |
 
 ## 예시
 

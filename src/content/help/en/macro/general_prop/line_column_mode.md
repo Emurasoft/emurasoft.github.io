@@ -1,6 +1,6 @@
 # LineColumnMode Property (GeneralProp Object)
 
-Corresponds to the **Display line and column numbers as** drop-down list box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
+Specifies how the lines and columns are counted when their numbers are shown. Corresponds to the **Display line and column numbers as** drop-down list box in the [**General** page](../../dlg/properties/general/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -32,6 +32,18 @@ Select from the following values.
 ## Remarks
 
 An error occurs if `nMode` is not one of the values above.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.General.LineColumnMode = eeLineColumnLogicalW;
+cfg.Save();
+```
 
 ## Version
 

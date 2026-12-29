@@ -16,6 +16,19 @@ n = item.Size
 item.Size = n
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example makes the normal font 2 points larger.
+
+```javascript
+cfg = document.Config;
+ft = cfg.Font.DisplayList.Item( eeFontNormal );
+ft.Size = ft.Size + 2;
+cfg.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

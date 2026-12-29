@@ -41,7 +41,7 @@
 | [`OpenFile`](editor_openfile) | 기존 파일을 엽니다. |
 | [`QueryStatusByID`](editor_querystatusbyid) | 지정한 명령의 현재 상태, 즉 명령이 사용 가능한지와 선택되어 있는지를 검색합니다. |
 | [`QueryStringByID`](editor_querystringbyid) | 지정한 명령과 연관된 문자열을 검색합니다. |
-| [`RefreshCommonSettings`](refresh_common_settings) | 공통 설정을 불러오고 EmEditor 창을 새로 고칩니다. |
+| [`RefreshCommonSettings`](refresh_common_settings) | 공통 설정을 다시 불러오고 EmEditor 창을 다시 그립니다. |
 | [`ReplaceInFiles`](editor_replaceinfiles) | 여러 파일에서 텍스트를 바꿉니다. |
 | [`SaveAll`](editor_saveall) | 현재 열려 있는 모든 파일을 저장합니다. |
 | [`SaveCloseAll`](editor_savecloseall) | 열려 있는 모든 파일을 저장하고 닫습니다. |

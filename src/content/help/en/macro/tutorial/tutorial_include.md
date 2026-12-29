@@ -27,3 +27,5 @@ You can also include a JavaScript library from the Internet. Many libraries need
 ```
 
 A library that uses `import`, or that needs Node.js, does not work. Include only the libraries that you trust.
+
+To send a macro and its files to other people, see [Share a Macro with Others (Tutorial)](tutorial_share).

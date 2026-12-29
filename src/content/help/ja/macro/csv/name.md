@@ -16,6 +16,21 @@ s = object.Name
 object.Name = s
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の文書の CSV フォーマットの名前を表示します。
+
+```javascript
+if( document.GetColumns() == 0 ) {
+	alert( "Not in a CSV mode" );
+}
+else {
+	alert( document.Csv.Name );
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 15.2 以上で利用できます。

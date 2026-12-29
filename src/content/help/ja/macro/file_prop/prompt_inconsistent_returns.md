@@ -1,6 +1,6 @@
 # PromptInconsistentReturns プロパティ (FileProp オブジェクト)
 
-構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
+ファイルに異なる種類の改行コードが含まれている場合に、メッセージを表示するかどうかを指定します。構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
 \[改行コードが不統一ファイルで警告\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.PromptInconsistentReturns = b;
 ```vbscript
 b = object.PromptInconsistentReturns
 object.PromptInconsistentReturns = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.File.PromptInconsistentReturns = true;
+cfg.Save();
 ```
 
 ## バージョン

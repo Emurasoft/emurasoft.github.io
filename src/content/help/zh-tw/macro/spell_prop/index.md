@@ -6,17 +6,17 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`CamelCase`](camelcase) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **支援駝峰式命名法** 核取方塊相對應。 |
-| [`Comment`](comment) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **註解** 核取方塊相對應。 |
-| [`DoubleQuotes`](doublequotes) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **雙引號中的字串** 核取方塊相對應。 |
-| [`Enabled`](enabled) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **進行拼字檢查** 核取方塊相對應。 |
-| [`Highlight`](highlight) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **醒目提示文字** 核取方塊相對應。 |
-| [`Hyperlink`](hyperlink) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **超連結** 核取方塊相對應。 |
-| [`InTag`](intag) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **標籤** 核取方塊相對應。 |
-| [`Quote`](quote) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **引用行** 核取方塊相對應。 |
-| [`Rest`](rest) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **未指定的文字** 核取方塊相對應。 |
-| [`Script`](script) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **指令碼** 核取方塊相對應。 |
-| [`SingleQuotes`](singlequotes) | 與組態屬性中 [**拼字檢查** 頁面](../../dlg/properties/spell/index) 上的 **單引號中的字串** 核取方塊相對應。 |
+| [`CamelCase`](camelcase) | 指定是否將名稱（例如 "colorList"）的各個部分當作單字來檢查。 |
+| [`Comment`](comment) | 指定是否檢查註解。 |
+| [`DoubleQuotes`](doublequotes) | 指定是否檢查雙引號內的字串。 |
+| [`Enabled`](enabled) | 指定是否在輸入時檢查拼字。 |
+| [`Highlight`](highlight) | 指定是否檢查醒目提示的單字。 |
+| [`Hyperlink`](hyperlink) | 指定是否檢查連結。 |
+| [`InTag`](intag) | 指定是否檢查標籤內的文字。 |
+| [`Quote`](quote) | 指定是否檢查引用行。 |
+| [`Rest`](rest) | 指定是否檢查其他所有文字。 |
+| [`Script`](script) | 指定是否檢查指令碼。 |
+| [`SingleQuotes`](singlequotes) | 指定是否檢查單引號內的字串。 |
 
 ## 範例
 

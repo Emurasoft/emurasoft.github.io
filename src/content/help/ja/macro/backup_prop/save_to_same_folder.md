@@ -1,7 +1,7 @@
 # SaveToSameFolder プロパティ (BackupProp オブジェクト)
 
-構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の
-\[バックアップをバックアップ フォルダーに保存\] チェック ボックスに相当します。
+ファイルを保存するたびに、以前のファイルを同じフォルダーに残すかどうかを指定します。構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の
+\[バックアップを保存するファイルと同じフォルダーに保存\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -15,6 +15,18 @@ object.SaveToSameFolder = b;
 ```vbscript
 b = object.SaveToSameFolder
 object.SaveToSameFolder = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Backup.SaveToSameFolder = true;
+cfg.Save();
 ```
 
 ## バージョン

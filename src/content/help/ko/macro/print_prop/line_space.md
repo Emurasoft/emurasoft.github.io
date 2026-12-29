@@ -1,6 +1,6 @@
 # LineSpace 속성 (PrintProp 개체)
 
-구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **줄 사이 공백** 텍스트 상자에 해당합니다.
+인쇄할 때 줄 사이의 간격을 한 줄 높이의 1/10 단위로 지정합니다. 구성 속성의 [**인쇄** 페이지](../../dlg/properties/print/index)에 있는 **줄 사이 공백** 텍스트 상자에 해당합니다.
 
 ### \[JavaScript\]
 
@@ -19,6 +19,18 @@ object.LineSpace = n
 ## 참고
 
 값은 -2부터 30까지 지정할 수 있습니다. 이 범위를 벗어난 값을 지정하면 오류가 발생합니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 구성의 이 설정을 변경하고 구성을 저장합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Print.LineSpace = 2;
+cfg.Save();
+```
 
 ## 버전
 

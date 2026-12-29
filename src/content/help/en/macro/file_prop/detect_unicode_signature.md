@@ -1,6 +1,6 @@
 # DetectUnicodeSignature Property (FileProp Object)
 
-Corresponds to the **Detect Unicode signature (BOM)** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties.
+Specifies whether EmEditor uses the Unicode signature (BOM) of a file to select the encoding. Corresponds to the **Detect Unicode signature (BOM)** check box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.DetectUnicodeSignature = b;
 ```vbscript
 b = object.DetectUnicodeSignature
 object.DetectUnicodeSignature = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.File.DetectUnicodeSignature = true;
+cfg.Save();
 ```
 
 ## Version

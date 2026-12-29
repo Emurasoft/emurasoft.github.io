@@ -34,6 +34,26 @@ popupmenu.Add strText, id[, flags]
 | eeMenuGrayed | 禁用菜单项目并且让它变为灰色，这样就不能选择它。 |
 | eeMenuSeparator | 画一条水平分隔线。这个标志不能与其他标志合用。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示一个菜单，其中包含两个菜单项和它们之间的分隔线。
+
+```javascript
+menu = CreatePopupMenu();
+menu.Add( "Upper case", 1 );
+menu.Add( "", 0, eeMenuSeparator );
+menu.Add( "Lower case", 2 );
+result = menu.Track( eePosMouse );
+if( result == 1 ) {
+	document.selection.ChangeCase( eeCaseUpperCase );
+}
+else if( result == 2 ) {
+	document.selection.ChangeCase( eeCaseLowerCase );
+}
+```
+
 ## 版本
 
 支持 EmEditor 5.00 或之后的版本。

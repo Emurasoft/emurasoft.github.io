@@ -14,6 +14,17 @@ document.Redo();
 document.Redo
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例撤消上一次操作，然后重做该操作。
+
+```javascript
+document.Undo();
+document.Redo();
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

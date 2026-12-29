@@ -25,6 +25,19 @@ n = reg.Engine
 reg.Engine = n
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例使用只有 Onigmo 引擎才有的功能：\h 匹配一个十六进制数字。
+
+```javascript
+re = editor.regex;
+re.Engine = eeExFindRegexOnigmo;
+re.Pattern = "\\h+";
+alert( re.Find( "xyz 1F4" ).Item( 0 ).Value );
+```
+
 ## 版本
 
 支持 EmEditor Professional Version 15.9 或之后的版本。

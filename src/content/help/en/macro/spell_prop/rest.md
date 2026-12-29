@@ -1,6 +1,6 @@
 # Rest Property (SpellProp Object)
 
-Corresponds to the **Unspecified text** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
+Specifies whether all other text is checked. Corresponds to the **Unspecified text** check box in the [**Spelling** page](../../dlg/properties/spell/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.Rest = b;
 ```vbscript
 b = object.Rest
 object.Rest = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Spell.Rest = true;
+cfg.Save();
 ```
 
 ## Version

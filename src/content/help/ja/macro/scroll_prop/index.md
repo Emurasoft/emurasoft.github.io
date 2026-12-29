@@ -6,20 +6,20 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`DoubleLineScroll`](double_line_scroll) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[2行スクロール\] チェック ボックスに相当します。 |
-| [`FastCursorMove`](fast_cursor_move) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[カーソル移動の高速化\] チェック ボックスに相当します。 |
-| [`HalfPage`](half_page) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[半ページ スクロール\] チェック ボックスに相当します。 |
-| [`HorizontalBar`](horizontal_bar) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[水平スクロール バー\] ドロップダウン リスト ボックスに相当します。 |
-| [`HorizontalGrid`](horizontal_grid) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[水平グリッド\] チェック ボックスに相当します。 |
-| [`HorizontalLine`](horizontal_line) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[水平罫線\] チェック ボックスに相当します。 |
-| [`HorizontalPage`](horizontal_page) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[1頁の水平スクロールを常に有効\] チェック ボックスに相当します。 |
-| [`MoveCursorScroll`](move_cursor_scroll) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[スクロールでカーソルも移動\] チェック ボックスに相当します。 |
-| [`ShowOnlyActive`](show_only_active) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[アクティブ ペインの中だけバーを表示\] チェック ボックスに相当します。 |
-| [`Smooth`](smooth) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[スムーズ スクロール\] チェック ボックスに相当します。 |
-| [`SmoothSpeed`](smooth_speed) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[スムーズ スクロール\] スライダーに相当します。 |
-| [`VerticalBar`](vertical_bar) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[垂直スクロール バー\] ドロップダウン リスト ボックスに相当します。 |
-| [`VerticalLine`](vertical_line) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[垂直罫線\] チェック ボックスに相当します。 |
-| [`VerticalPage`](vertical_page) | 構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[1頁の垂直スクロールを常に有効\] チェック ボックスに相当します。 |
+| [`DoubleLineScroll`](double_line_scroll) | ウィンドウを 2 行ずつスクロールするかどうかを指定します。 |
+| [`FastCursorMove`](fast_cursor_move) | 矢印キーを押したままにしている時に、カーソルを 2 文字または 2 行ずつ移動するかどうかを指定します。 |
+| [`HalfPage`](half_page) | PageUp キーと PageDown キーで、半ページずつスクロールするかどうかを指定します。 |
+| [`HorizontalBar`](horizontal_bar) | 水平スクロール バーをいつ表示するかを指定します。 |
+| [`HorizontalGrid`](horizontal_grid) | 各行の下に横線を表示するかどうかを指定します。 |
+| [`HorizontalLine`](horizontal_line) | カーソルのある行に横線を表示するかどうかを指定します。 |
+| [`HorizontalPage`](horizontal_page) | 行が短い場合でも、常に右に 1 ページ分スクロールできるようにするかどうかを指定します。 |
+| [`MoveCursorScroll`](move_cursor_scroll) | スクロールする時に、カーソルも移動するかどうかを指定します。 |
+| [`ShowOnlyActive`](show_only_active) | ウィンドウが分割されている場合に、アクティブなペインにだけスクロール バーを表示するかどうかを指定します。 |
+| [`Smooth`](smooth) | ウィンドウを滑らかにスクロールするかどうかを指定します。 |
+| [`SmoothSpeed`](smooth_speed) | スムーズ スクロールの速度を指定します。 |
+| [`VerticalBar`](vertical_bar) | 垂直スクロール バーをいつ表示するかを指定します。 |
+| [`VerticalLine`](vertical_line) | カーソルのある桁に縦線を表示するかどうかを指定します。 |
+| [`VerticalPage`](vertical_page) | 最後の行より下に、常に 1 ページ分スクロールできるようにするかどうかを指定します。 |
 
 ## 例
 

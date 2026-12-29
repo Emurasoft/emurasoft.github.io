@@ -14,6 +14,18 @@ sel = document.selection;
 Set sel = document.selection
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會選取目前的行，並顯示其文字。
+
+```javascript
+sel = document.selection;
+sel.SelectLine();
+alert( sel.Text );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

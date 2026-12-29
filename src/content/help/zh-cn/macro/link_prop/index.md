@@ -6,11 +6,11 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`DBCharURL`](dbc_har_url) | 与配置属性中 [**链接** 页面](../../dlg/properties/link/index) 上的 **URI 以及电邮地址可以包括全角 Unicode 字符** 复选框相对应。 |
-| [`DoubleClickOnly`](double_click_only) | 与配置属性中 [**链接** 页面](../../dlg/properties/link/index) 上的 **仅允许双击** 复选框相对应。 |
-| [`KanaURL`](kana_url) | 与配置属性中 [**链接** 页面](../../dlg/properties/link/index) 上的 **URI 以及电邮地址可以包括半角 Unicode 字符** 复选框相对应。 |
-| [`URLCharacters`](url_characters) | 与配置属性中 [**链接** 页面](../../dlg/properties/link/index) 上的 **识别这些字符** 文本框相对应。 |
-| [`URLCharactersNotEnd`](url_characters_not_end) | 与配置属性中 [**链接** 页面](../../dlg/properties/link/index) 上的 **末尾不允许的字符** 文本框相对应。 |
+| [`DBCharURL`](dbc_har_url) | 指定是否允许网址和电子邮件地址包含全角字符。 |
+| [`DoubleClickOnly`](double_click_only) | 指定是否禁止通过单击打开链接和其他活动字符串。 |
+| [`KanaURL`](kana_url) | 指定是否允许网址和电子邮件地址包含 ASCII 以外的半角字符，例如半角片假名。 |
+| [`URLCharacters`](url_characters) | 指定网址和电子邮件地址可以包含的字符。 |
+| [`URLCharactersNotEnd`](url_characters_not_end) | 指定网址或电子邮件地址的末尾不允许使用的字符。 |
 
 ## 示例
 

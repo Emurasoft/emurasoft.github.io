@@ -16,6 +16,19 @@ b = item.Enabled
 item.Enabled = b
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會新增單字，然後將其關閉。
+
+```javascript
+cfg = document.Config;
+cfg.NoWrap.List.Add( "New York", true );
+cfg.NoWrap.List.Item( "New York" ).Enabled = false;
+cfg.Save();
+```
+
 ## 版本
 
 支援 EmEditor 7.00 或之後的版本。

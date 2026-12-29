@@ -1,6 +1,6 @@
 # ReturnMethod Property (FileNewProp Object)
 
-Corresponds to the **Newline character** drop-down list box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index).
+Specifies the newline character of new files. Corresponds to the **Newline character** drop-down list box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index).
 
 ### \[JavaScript\]
 
@@ -29,6 +29,18 @@ Specifies one of the following values.
 | eeLfOnly | LF only |
 
 An error occurs if `n` is not one of the values above.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.FileNew.ReturnMethod = eeLfOnly;
+cfg.Save();
+```
 
 ## Version
 

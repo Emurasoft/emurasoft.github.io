@@ -14,6 +14,16 @@ str = ScriptName;
 str = ScriptName
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在消息的开头写上宏的名称。
+
+```javascript
+alert( ScriptName + ": Done" );
+```
+
 ## 版本
 
 支持 EmEditor 5.00 或之后的版本。

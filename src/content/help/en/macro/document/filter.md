@@ -83,6 +83,10 @@ Specifies the number of additional lines (0 to 20) to display below matched line
 The return value
 is the number of the lines that match the specified string. If the specified string is an empty string, and neither eeExFindBookmarkedOnly, eeExFindUnbookmarkedOnly, nor eeExFindMatchNL is specified, the return value is -1. If eeFindContinue is specified, the return value is 0.
 
+## Remarks
+
+The character at `xEnd` is not searched. For example, to search the first 5 characters, specify 1 for `xBegin` and 6 for `xEnd`. To search the last 5 characters, specify 0 and 6.
+
 ## Examples
 
 ### \[JavaScript\]

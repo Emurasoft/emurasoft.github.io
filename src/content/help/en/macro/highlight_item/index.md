@@ -6,14 +6,29 @@ This object is one of the words to highlight. To get it, use the [`HighlightList
 
 | Property | Description |
 | --- | --- |
-| [`Case`](case) | Corresponds to the **Match case** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
+| [`Case`](case) | Specifies whether the word is highlighted only if the case matches. |
 | [`Color`](color) | Specifies the color of the highlight. |
-| [`InsideTag`](inside_tag) | Corresponds to the **Inside tag only** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
+| [`InsideTag`](inside_tag) | Specifies whether the word is highlighted only inside a tag. |
 | [`Name`](name) | Specifies the word to highlight. |
-| [`RegExp`](reg_exp) | Corresponds to the **Regular expression** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
-| [`RightAll`](right_all) | Corresponds to the **Highlight right all** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
-| [`RightSide`](right_side) | Corresponds to the **Highlight right side** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
-| [`Word`](word) | Corresponds to the **Whole word only** check box in the [**Highlight (1)** page](../../dlg/properties/highlight1/index) of Configuration Properties. |
+| [`RegExp`](reg_exp) | Specifies whether the word is a regular expression. |
+| [`RightAll`](right_all) | Specifies whether the highlight continues from the word to the right edge of the window. |
+| [`RightSide`](right_side) | Specifies whether the highlight continues from the word to the end of the line. |
+| [`Word`](word) | Specifies whether the word is highlighted only if it is a whole word. |
+
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the words that the current configuration highlights.
+
+```javascript
+list = document.Config.Highlight.List;
+str = "";
+for( i = 1; i <= list.Count; i++ ) {
+	str += list.Item( i ).Name + " ";
+}
+alert( str );
+```
 
 ## Version
 

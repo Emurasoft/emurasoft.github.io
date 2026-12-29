@@ -1,6 +1,6 @@
 # Config 对象
 
-此对象包含一个配置的所有设置。要获取当前文档的配置，请使用 `document.Config`。要获取其他配置，请使用 [`Configs` 集合](../configs/index)。另请参阅[读取和更改设置 (教程)](../tutorial/tutorial_settings)。
+此对象包含一个配置的所有设置。要获取当前文档的配置，请使用 `document.Config`。要获取其他配置，请使用 [`Configs` 集合](../configs/index)。另请参阅[读取和更改设置 (教程)](../tutorial/tutorial_settings)。有关所有设置的列表，请参阅[配置的所有设置](settings_list)。
 
 ## 属性
 
@@ -74,6 +74,7 @@ print
 reset
 save
 scroll
+settings_list
 spell
 wrap
 ```

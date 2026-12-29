@@ -1,6 +1,6 @@
 # SameFontPrint プロパティ (FontProp オブジェクト)
 
-[\[カスタマイズ フォント\] ダイアログ ボックス](../../dlg/properties/font/index) の
+表示用のフォントを印刷にも使用するかどうかを指定します。[\[カスタマイズ フォント\] ダイアログ ボックス](../../dlg/properties/font/index) の
 \[印刷フォントに表示フォントを使用\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.SameFontPrint = b;
 ```vbscript
 b = object.SameFontPrint
 object.SameFontPrint = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Font.SameFontPrint = true;
+cfg.Save();
 ```
 
 ## バージョン

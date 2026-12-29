@@ -1,6 +1,6 @@
 # DetectUTF8 プロパティ (FileProp オブジェクト)
 
-構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[UTF-8を自動検出\] チェック ボックスに相当します。
+ファイルを開く時に、UTF-8 を自動的に検出するかどうかを指定します。構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[UTF-8を自動検出\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.DetectUTF8 = b;
 ```vbscript
 b = object.DetectUTF8
 object.DetectUTF8 = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.File.DetectUTF8 = true;
+cfg.Save();
 ```
 
 ## バージョン

@@ -1,6 +1,6 @@
 # ShowLineNumbers Property (PrintProp Object)
 
-Corresponds to the **Print line numbers** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties.
+Specifies whether line numbers are printed. Corresponds to the **Print line numbers** check box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowLineNumbers = b;
 ```vbscript
 b = object.ShowLineNumbers
 object.ShowLineNumbers = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Print.ShowLineNumbers = true;
+cfg.Save();
 ```
 
 ## Version

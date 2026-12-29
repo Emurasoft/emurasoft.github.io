@@ -1,6 +1,6 @@
 # ShowReturns 属性 (MarkProp 对象)
 
-与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示换行符** 复选框相对应。
+指定是否为换行符显示标记。与配置属性中 [**段落标记** 页面](../../dlg/properties/marks/index) 上的 **显示换行符** 复选框相对应。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowReturns = b;
 ```vbscript
 b = object.ShowReturns
 object.ShowReturns = b
+```
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例更改当前配置的此设置，并保存该配置。
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowReturns = true;
+cfg.Save();
 ```
 
 ## 版本

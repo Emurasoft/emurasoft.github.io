@@ -28,6 +28,18 @@ n = obj.Flags
 obj.Flags = n
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、あいまい一致でアクセント記号などの記号の有無を区別しないように設定します。
+
+```javascript
+fz = editor.FuzzyOptions;
+fz.Flags = fz.Flags | eeFuzzyIgnoreCombining;
+fz.Save();
+```
+
 ## バージョン
 
 EmEditor Professional Version 22.0 以上で利用できます。

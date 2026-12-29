@@ -13,3 +13,18 @@ matches = reg.match;
 ```vbscript
 Set matches = reg.match
 ```
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會在使用 Find 方法之後顯示符合的字串。
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+re.Find( "apple 10" );
+if( re.match ) {
+	alert( re.match.Item( 0 ).Value );
+}
+```

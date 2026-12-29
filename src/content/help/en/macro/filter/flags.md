@@ -26,6 +26,18 @@ n = item.Flags
 item.Flags = n
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example makes the first filter hide the matched lines instead of showing them.
+
+```javascript
+fs = document.filters;
+fs.Item( 1 ).Flags = fs.Item( 1 ).Flags | eeFindNegative;
+document.filters = fs;
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 16.0 or later.

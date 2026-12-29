@@ -1,6 +1,6 @@
 # SpecialSyntax プロパティ (HighlightProp オブジェクト)
 
-構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[特別な構文\] ドロップダウン リスト ボックスに相当します。
+HTML や Markdown などの特別な構文を指定します。構成のプロパティの [\[強調(2)\] ページ](../../dlg/properties/highlight2/index) の \[特別な構文\] ドロップダウン リスト ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -26,6 +26,18 @@ object.SpecialSyntax = n
 | 1 | HTML |
 | 2 | HTML-埋め込み |
 | 3 | Markdown |
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.SpecialSyntax = 0;
+cfg.Save();
+```
 
 ## バージョン
 

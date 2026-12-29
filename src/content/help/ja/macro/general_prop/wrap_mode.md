@@ -1,6 +1,6 @@
 # WrapMode プロパティ (GeneralProp オブジェクト)
 
-構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
+長い行を折り返すかどうかと、折り返す位置を指定します。構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
 \[折り返し方法\] ドロップダウン リスト ボックスに相当します。
 
 ### \[JavaScript\]
@@ -33,6 +33,18 @@ object.WrapMode = nMode
 ## 解説
 
 `nMode` が上記の値のいずれでもない場合、エラーが発生します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.General.WrapMode = eeWrapByWindow;
+cfg.Save();
+```
 
 ## バージョン
 

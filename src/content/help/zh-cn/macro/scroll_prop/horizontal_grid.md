@@ -1,6 +1,6 @@
 # HorizontalGrid 属性 (ScrollProp 对象)
 
-与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **水平格线** 复选框相对应。
+指定是否在每行下方显示水平线。与配置属性中 [**滚动** 页面](../../dlg/properties/scroll/index) 上的 **水平格线** 复选框相对应。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.HorizontalGrid = b;
 ```vbscript
 b = object.HorizontalGrid
 object.HorizontalGrid = b
+```
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例更改当前配置的此设置，并保存该配置。
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.HorizontalGrid = true;
+cfg.Save();
 ```
 
 ## 版本

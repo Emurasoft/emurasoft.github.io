@@ -1,6 +1,6 @@
 # Config 物件
 
-此物件包含組態的所有設定。若要取得目前文件的組態，請使用 `document.Config`。若要取得其他組態，請使用 [`Configs` 集合](../configs/index)。另請參閱[讀取和變更設定 (教學)](../tutorial/tutorial_settings)。
+此物件包含組態的所有設定。若要取得目前文件的組態，請使用 `document.Config`。若要取得其他組態，請使用 [`Configs` 集合](../configs/index)。另請參閱[讀取和變更設定 (教學)](../tutorial/tutorial_settings)。如需所有設定的清單，請參閱[組態的所有設定](settings_list)。
 
 ## 屬性
 
@@ -74,6 +74,7 @@ print
 reset
 save
 scroll
+settings_list
 spell
 wrap
 ```

@@ -26,6 +26,18 @@ n = item.Flags
 item.Flags = n
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 첫 번째 필터가 일치하는 줄을 표시하는 대신 숨기게 합니다.
+
+```javascript
+fs = document.filters;
+fs.Item( 1 ).Flags = fs.Item( 1 ).Flags | eeFindNegative;
+document.filters = fs;
+```
+
 ## 버전
 
 EmEditor Professional 버전 16.0 이상에서 지원됩니다.

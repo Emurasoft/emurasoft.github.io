@@ -8,8 +8,8 @@
 | --- | --- |
 | [`DisplayList`](display_list) | 检索用于显示的 [FontList 集合](../font_list/index)。 |
 | [`PrintList`](print_list) | 检索用于打印的 [FontList 集合](../font_list/index)。 |
-| [`SameFontPrint`](same_font_print) | 与自定义字体对话框中的 [**将显示字体作为打印机字体** 复选框](../../dlg/properties/font/index) 相对应。 |
-| [`UsePrinterFont`](use_printer_font) | 与自定义字体对话框中的 [**在下方的列表中包含默认的打印机字体** 复选框](../../dlg/properties/font/index) 相对应。 |
+| [`SameFontPrint`](same_font_print) | 指定是否将屏幕上的字体也用于打印。 |
+| [`UsePrinterFont`](use_printer_font) | 指定是否在字体列表中包含默认打印机的字体。 |
 
 ## 示例
 

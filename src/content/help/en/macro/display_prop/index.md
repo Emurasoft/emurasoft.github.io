@@ -6,11 +6,11 @@ This object has the settings of the [**Display** page](../../dlg/properties/disp
 
 | Property | Description |
 | --- | --- |
-| [`CharacterSpace`](character_space) | Corresponds to the **Character spacing** text box in the [**Display** page](../../dlg/properties/display/index) of Configuration Properties. |
+| [`CharacterSpace`](character_space) | Specifies the space between characters, in pixels. |
 | [`ColorList`](color_list) | Retrieves the [`DisplayList` collection](../display_list/index) for the color list. |
-| [`LineSpace`](line_space) | Corresponds to the **Line spacing** text box in the [**Display** page](../../dlg/properties/display/index) of Configuration Properties. |
-| [`QuoteMarks`](quote_marks) | Corresponds to the **Quote marks** text box in the [**Display** page](../../dlg/properties/display/index) of Configuration Properties. |
-| [`SearchColors`](search_colors) | Corresponds to the **Search colors** text box in the [**Display** page](../../dlg/properties/display/index) of Configuration Properties. |
+| [`LineSpace`](line_space) | Specifies the space between lines, in tenths of the height of a line. |
+| [`QuoteMarks`](quote_marks) | Specifies the characters that begin a quoted line, such as > in an email. |
+| [`SearchColors`](search_colors) | Specifies how many of the last searched strings are highlighted in different colors. |
 | [`SearchList`](search_list) | Retrieves the [`DisplayList` collection](../display_list/index) for the search color list. |
 
 ## Examples

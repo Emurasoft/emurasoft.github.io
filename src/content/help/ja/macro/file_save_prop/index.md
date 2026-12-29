@@ -6,20 +6,20 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`AlwaysEnabled`](always_enabled) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[変更がなくても保存を有効\] チェック ボックスに相当します。 |
-| [`DefaultExtension`](default_extension) | 構成のプロパティの [\[ファイル\]](../../dlg/properties/file/index) ページの \[既定の拡張子\] テキスト ボックスに相当します。 |
-| [`DeleteEmpty`](delete_empty) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[保存時、空のファイルは削除\] チェック ボックスに相当します。 |
-| [`DeleteSpacesAtEnd`](delete_spaces_at_end) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[行末の空白を削除\] チェック ボックスに相当します。 |
-| [`Encoding`](encoding) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[エンコード\] ドロップダウン リスト ボックスに相当します。 |
-| [`InsertReturns`](insert_returns) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[保存時、改行コードを挿入\] チェック ボックスに相当します。 |
-| [`NamedEntity`](named_entity) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[名前による実体参照を使用する\] チェック ボックスに相当します。 |
-| [`NameUntitled`](name_untitled) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[自動的に無題の文書に名前を付ける\] チェック ボックスに相当します。 |
-| [`NumericEntity`](numeric_entity) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[Unicode文字をHTML/XMLの文字参照として保存\] チェック ボックスに相当します。 |
-| [`PromptRename`](prompt_rename) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[名前を変更時、以前のファイルを削除で警告\] チェック ボックスに相当します。 |
-| [`PromptUnicode`](prompt_unicode) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[Unicode文字をシステム既定エンコード保存で警告\] チェック ボックスに相当します。 |
-| [`ReturnMethod`](return_method) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[改行コード\] ドロップダウン リスト ボックスに相当します。 |
-| [`TabsAsSpaces`](tabs_as_spaces) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[保存時、タブをスペースに変換\] チェック ボックスに相当します。 |
-| [`UnicodeSignature`](unicode_signature) | [\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[Unicodeサイン(BOM)を付ける\] チェック ボックスに相当します。 |
+| [`AlwaysEnabled`](always_enabled) | 文書が変更されていない場合でも、\[上書き保存\] コマンドを使用できるようにするかどうかを指定します。 |
+| [`DefaultExtension`](default_extension) | \[名前を付けて保存\] ダイアログ ボックスで拡張子を入力しなかった場合に、追加する拡張子を指定します。 |
+| [`DeleteEmpty`](delete_empty) | 空の文書を保存した時に、ファイルを削除するかどうかを指定します。 |
+| [`DeleteSpacesAtEnd`](delete_spaces_at_end) | ファイルを保存するたびに、行末の空白を削除するかどうかを指定します。 |
+| [`Encoding`](encoding) | ファイルを保存する時のエンコードを指定します。 |
+| [`InsertReturns`](insert_returns) | ファイルを保存する時に、行の折り返し位置に改行コードを挿入するかどうかを指定します。 |
+| [`NamedEntity`](named_entity) | エンコードにない文字を、\&copy; のような HTML の名前で保存するかどうかを指定します。 |
+| [`NameUntitled`](name_untitled) | 無題の文書の最初の行をファイル名として使用するかどうかを指定します。 |
+| [`NumericEntity`](numeric_entity) | エンコードにない文字を、\&\#10070; のような番号で保存するかどうかを指定します。 |
+| [`PromptRename`](prompt_rename) | ファイルの名前を変更する時に、以前のファイルを削除する前にメッセージを表示するかどうかを指定します。 |
+| [`PromptUnicode`](prompt_unicode) | エンコードにない文字が文書に含まれている場合に、メッセージを表示するかどうかを指定します。 |
+| [`ReturnMethod`](return_method) | ファイルを保存する時の改行コードを指定します。 |
+| [`TabsAsSpaces`](tabs_as_spaces) | ファイルを保存する時に、タブを空白に変換するかどうかを指定します。 |
+| [`UnicodeSignature`](unicode_signature) | UTF-8 または UTF-16 でファイルを保存する時に、Unicode サイン (BOM) を付けるかどうかを指定します。 |
 
 ## 例
 

@@ -16,6 +16,22 @@ b = reg.Fuzzy
 reg.Fuzzy = b
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例查找有拼写错误的单词。
+
+```javascript
+re = editor.regex;
+re.Fuzzy = true;
+re.Pattern = "banana";
+m = re.Find( "one bannana" );
+if( m ) {
+	alert( m.Item( 0 ).Value );
+}
+```
+
 ## 版本
 
 支持 EmEditor Professional Version 22.0 或之后的版本。

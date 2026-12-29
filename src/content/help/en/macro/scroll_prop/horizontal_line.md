@@ -1,6 +1,6 @@
 # HorizontalLine Property (ScrollProp Object)
 
-Corresponds to the **Horizontal line** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Specifies whether a horizontal line is shown at the line of the cursor. Corresponds to the **Horizontal line** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.HorizontalLine = b;
 ```vbscript
 b = object.HorizontalLine
 object.HorizontalLine = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.HorizontalLine = true;
+cfg.Save();
 ```
 
 ## Version

@@ -6,11 +6,11 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`DBCharURL`](dbc_har_url) | 構成のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[URIとメール アドレスに全角Unicode文字を含めることができる\] チェック ボックスに相当します。 |
-| [`DoubleClickOnly`](double_click_only) | 構成のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[ダブル クリックのみ有効\] チェック ボックスに相当します。 |
-| [`KanaURL`](kana_url) | 構成のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[URIとメール アドレスに半角Unicode文字を含めることができる\] チェック ボックスに相当します。 |
-| [`URLCharacters`](url_characters) | 構成のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[認識する文字\] テキスト ボックスに相当します。 |
-| [`URLCharactersNotEnd`](url_characters_not_end) | 構成のプロパティの [\[リンク\] ページ](../../dlg/properties/link/index) の \[最後に認識されない文字\] テキスト ボックスに相当します。 |
+| [`DBCharURL`](dbc_har_url) | Web アドレスとメール アドレスに、全角文字を含めることができるかどうかを指定します。 |
+| [`DoubleClickOnly`](double_click_only) | リンクなどのアクティブな文字列を、1 回のクリックでは開かないようにするかどうかを指定します。 |
+| [`KanaURL`](kana_url) | Web アドレスとメール アドレスに、半角カタカナなど、ASCII 以外の半角文字を含めることができるかどうかを指定します。 |
+| [`URLCharacters`](url_characters) | Web アドレスとメール アドレスに含めることができる文字を指定します。 |
+| [`URLCharactersNotEnd`](url_characters_not_end) | Web アドレスとメール アドレスの最後の文字にはならない文字を指定します。 |
 
 ## 例
 

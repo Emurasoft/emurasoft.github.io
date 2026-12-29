@@ -1,6 +1,6 @@
 # HighlightMatchingBrackets Property (HighlightProp Object)
 
-Corresponds to the **Highlight matching brackets** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
+Specifies whether the matching bracket is highlighted when the cursor is at a bracket. Corresponds to the **Highlight matching brackets** check box in the [**Highlight (2)** page](../../dlg/properties/highlight2/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.HighlightMatchingBrackets = b;
 ```vbscript
 b = object.HighlightMatchingBrackets
 object.HighlightMatchingBrackets = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.HighlightMatchingBrackets = true;
+cfg.Save();
 ```
 
 ## Version

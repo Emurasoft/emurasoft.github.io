@@ -80,3 +80,5 @@ document.selection.Find( "https?://[^\\s\"'<>)]+", eeFindExtract | eeFindReplace
 
 - [查找合适的方法 (教程)](tutorial_tasks)
 - [为宏创建工具栏按钮 (教程)](tutorial_toolbar)
+- [处理日期和时间 (教程)](tutorial_date)
+- [处理数字 (教程)](tutorial_numbers)

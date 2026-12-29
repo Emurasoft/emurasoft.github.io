@@ -27,6 +27,17 @@ xPos = document.selection.GetAnchorPointX( nFlags )
 | eePosLogicalA | eePosLogical と同じですが、全角文字を 2 と数えます。 |
 | eePosCell | CSV セル単位 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、選択範囲の始まりと終わりの位置を表示します。アンカー ポイントは、選択を開始した位置です。
+
+```javascript
+s = document.selection;
+alert( "From " + s.GetAnchorPointX( eePosLogical ) + " to " + s.GetActivePointX( eePosLogical ) );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.03 以上で利用できます。

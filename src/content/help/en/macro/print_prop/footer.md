@@ -1,6 +1,6 @@
 # Footer Property (PrintProp Object)
 
-Corresponds to the **Footer** text box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties.
+Specifies the text at the bottom of each printed page. Corresponds to the **Footer** text box in the [**Print** page](../../dlg/properties/print/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -19,6 +19,18 @@ object.Footer = s
 ## Remarks
 
 The string can be up to 115 characters.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Print.Footer = "&cPage &p of &a";
+cfg.Save();
+```
 
 ## Version
 

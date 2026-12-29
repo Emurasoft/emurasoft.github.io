@@ -1,6 +1,6 @@
 # Highlight プロパティ (SpellProp オブジェクト)
 
-構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の
+強調文字列のスペル チェックを行うかどうかを指定します。構成のプロパティの [\[スペル チェック\] ページ](../../dlg/properties/spell/index) の
 \[強調文字列\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.Highlight = b;
 ```vbscript
 b = object.Highlight
 object.Highlight = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Spell.Highlight = false;
+cfg.Save();
 ```
 
 ## バージョン

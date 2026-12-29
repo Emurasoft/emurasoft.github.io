@@ -16,6 +16,21 @@ s = object.Name
 object.Name = s
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the name of the CSV format of the current document.
+
+```javascript
+if( document.GetColumns() == 0 ) {
+	alert( "Not in a CSV mode" );
+}
+else {
+	alert( document.Csv.Name );
+}
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 15.2 or later.

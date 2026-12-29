@@ -6,25 +6,25 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`AutoCompleteBrackets`](auto_complete_brackets) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **自動完成括弧/引號** 核取方塊相對應。 |
-| [`CommentBegin`](comment_begin) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **註解** 群組方塊 \- **開始** 文字方塊相對應。 |
-| [`CommentEnd`](comment_end) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **註解** 群組方塊 \- **結束** 文字方塊相對應。 |
-| [`Enabled`](enabled) | 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **啟用關鍵字醒目提示** 核取方塊相對應。 |
-| [`EscapeCharacter`](escape_character) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **引號內的字串** 群組方塊 \- **逸出字元** 文字方塊相對應。 |
-| [`HighlightCharRef`](highlight_char_ref) | 與組態屬性中 [**連結** 頁面](../../dlg/properties/link/index) 上 **主動字串** 清單方塊的 **HTML 字元參考** 項目相對應。 |
-| [`HighlightMatchingBrackets`](highlight_matching_brackets) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **醒目提示配對括弧** 核取方塊相對應。 |
-| [`HighlightMatchingTag`](highlight_matching_tag) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **醒目提示配對標籤** 核取方塊相對應。 |
-| [`LineComment1`](line_comment1) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **註解** 群組方塊 \- **行註解** (1) 文字方塊相對應。 |
-| [`LineComment2`](line_comment2) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **註解** 群組方塊 \- **行註解** (2) 文字方塊相對應。 |
+| [`AutoCompleteBrackets`](auto_complete_brackets) | 指定是否在輸入左括弧或左引號時，自動插入對應的右括弧或右引號。 |
+| [`CommentBegin`](comment_begin) | 指定單行或多行註解開頭的字串。 |
+| [`CommentEnd`](comment_end) | 指定單行或多行註解結尾的字串。 |
+| [`Enabled`](enabled) | 指定是否醒目提示 [`List`](list) 屬性中的單字。 |
+| [`EscapeCharacter`](escape_character) | 指定逸出字元，字串內位於此字元後面的引號會視為一般字元。 |
+| [`HighlightCharRef`](highlight_char_ref) | 指定是否將 HTML 字元參考（例如 \&copy;）視為主動字串。 |
+| [`HighlightMatchingBrackets`](highlight_matching_brackets) | 指定是否在游標位於括弧處時，醒目提示配對的括弧。 |
+| [`HighlightMatchingTag`](highlight_matching_tag) | 指定是否在游標位於 XML 或 XHTML 文件的標籤內時，醒目提示配對的標籤。 |
+| [`LineComment1`](line_comment1) | 指定第一個行註解字串，從該字串到行尾都是註解。 |
+| [`LineComment2`](line_comment2) | 指定第二個行註解字串，從該字串到行尾都是註解。 |
 | [`List`](list) | 檢索 [`HighlightList` 集合](../highlight_list/index)。 |
-| [`QuoteContinue`](quote_continue) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **引號內的字串** 群組方塊 \- **延續到下一行** 核取方塊相對應。 |
-| [`QuoteDouble`](quote_double) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **引號內的字串** 群組方塊 \- **雙引號** \["..."\] 核取方塊相對應。 |
-| [`QuoteSingle`](quote_single) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **引號內的字串** 群組方塊 \- **單引號** \['...'\] 核取方塊相對應。 |
-| [`ScriptBegin`](script_begin) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **指令碼** 群組方塊 \- **開始** 文字方塊相對應。 |
-| [`ScriptEnd`](script_end) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **指令碼** 群組方塊 \- **結束** 文字方塊相對應。 |
-| [`SpecialSyntax`](special_syntax) | 與組態屬性中 [**醒目提示 (2)** 頁面](../../dlg/properties/highlight2/index) 上的 **特殊語法** 下拉清單方塊相對應。 |
-| [`TagBegin`](tag_begin) | 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **起始標籤** 文字方塊相對應。 |
-| [`TagEnd`](tag_end) | 與組態屬性中 [**醒目提示 (1)** 頁面](../../dlg/properties/highlight1/index) 上的 **結束標籤** 文字方塊相對應。 |
+| [`QuoteContinue`](quote_continue) | 指定引號內的字串是否能延續到下一行。 |
+| [`QuoteDouble`](quote_double) | 指定是否醒目提示雙引號內的字串。 |
+| [`QuoteSingle`](quote_single) | 指定是否醒目提示單引號內的字串。 |
+| [`ScriptBegin`](script_begin) | 指定文件中指令碼開頭的字串。 |
+| [`ScriptEnd`](script_end) | 指定文件中指令碼結尾的字串。 |
+| [`SpecialSyntax`](special_syntax) | 指定特殊語法，例如 HTML 或 Markdown。 |
+| [`TagBegin`](tag_begin) | 指定標籤開頭的字元。 |
+| [`TagEnd`](tag_end) | 指定標籤結尾的字元。 |
 
 ## 範例
 

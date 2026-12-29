@@ -1,6 +1,6 @@
 # Column Property (Filter Object)
 
-Specifies the one-based index of the column of the text you want to search, 0 if you want to search for whole lines, or -1 if you want to specify the beginning and end of the text in characters as the `Begin` and `End` properties.
+Specifies where to search: the number of a CSV column, 0 for the whole line, or -1 for the part between the [`Begin`](begin) and [`End`](end) properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,20 @@ item.Column = n;
 ```vbscript
 n = item.Column
 item.Column = n
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example shows only the lines of a CSV document that have "Rome" in column 2.
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "Rome", true );
+fs.Item( 1 ).Column = 2;
+document.filters = fs;
 ```
 
 ## Version

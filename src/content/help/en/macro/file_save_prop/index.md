@@ -6,20 +6,20 @@ This object has the settings of the [**Save Details** dialog box](../../dlg/prop
 
 | Property | Description |
 | --- | --- |
-| [`AlwaysEnabled`](always_enabled) | Corresponds to the **Always enable saving** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`DefaultExtension`](default_extension) | Corresponds to the **Default extension** text box in the [**File** page](../../dlg/properties/file/index) of Configuration Properties. |
-| [`DeleteEmpty`](delete_empty) | Corresponds to the **Delete empty files when saving** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`DeleteSpacesAtEnd`](delete_spaces_at_end) | Corresponds to the **Delete spaces at end of lines** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`Encoding`](encoding) | Corresponds to the **Encoding** drop-down list box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`InsertReturns`](insert_returns) | Corresponds to the **Insert Newline characters when saving** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`NamedEntity`](named_entity) | Corresponds to the **Use Named Entity Reference** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`NameUntitled`](name_untitled) | Corresponds to the **Automatically name Untitled document** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`NumericEntity`](numeric_entity) | Corresponds to the **Save Unicode as HTML/XML character reference** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`PromptRename`](prompt_rename) | Corresponds to the **Prompt before deleting the old file when renaming** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`PromptUnicode`](prompt_unicode) | Corresponds to the **Prompt when saving Unicode as ANSI** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`ReturnMethod`](return_method) | Corresponds to the **Newline character** drop-down list box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`TabsAsSpaces`](tabs_as_spaces) | Corresponds to the **Save Tabs as Spaces** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
-| [`UnicodeSignature`](unicode_signature) | Corresponds to the **Add a Unicode signature (BOM)** check box in the [**Save Details** dialog box](../../dlg/properties/file/save_details/index). |
+| [`AlwaysEnabled`](always_enabled) | Specifies whether the Save command is available even if the document is not changed. |
+| [`DefaultExtension`](default_extension) | Specifies the extension that EmEditor adds if you do not type one in the Save As dialog box. |
+| [`DeleteEmpty`](delete_empty) | Specifies whether the file is deleted if you save an empty document. |
+| [`DeleteSpacesAtEnd`](delete_spaces_at_end) | Specifies whether the spaces at the end of lines are deleted each time you save a file. |
+| [`Encoding`](encoding) | Specifies the encoding for saving files. |
+| [`InsertReturns`](insert_returns) | Specifies whether newline characters are inserted where lines wrap when you save a file. |
+| [`NamedEntity`](named_entity) | Specifies whether a character that the encoding does not have is saved as its HTML name, such as \&copy;. |
+| [`NameUntitled`](name_untitled) | Specifies whether EmEditor uses the first line of an untitled document as its file name. |
+| [`NumericEntity`](numeric_entity) | Specifies whether a character that the encoding does not have is saved as a number, such as \&\#10070;. |
+| [`PromptRename`](prompt_rename) | Specifies whether a message appears before the old file is deleted when you rename a file. |
+| [`PromptUnicode`](prompt_unicode) | Specifies whether a message appears if a document has characters that the encoding does not have. |
+| [`ReturnMethod`](return_method) | Specifies the newline character for saving files. |
+| [`TabsAsSpaces`](tabs_as_spaces) | Specifies whether tabs are changed to spaces when you save a file. |
+| [`UnicodeSignature`](unicode_signature) | Specifies whether a Unicode signature (BOM) is added when you save a file in UTF-8 or UTF-16. |
 
 ## Examples
 

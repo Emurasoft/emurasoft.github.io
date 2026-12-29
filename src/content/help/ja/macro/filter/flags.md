@@ -26,6 +26,18 @@ n = item.Flags
 item.Flags = n
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、最初のフィルターに一致する行を、表示する代わりに隠します。
+
+```javascript
+fs = document.filters;
+fs.Item( 1 ).Flags = fs.Item( 1 ).Flags | eeFindNegative;
+document.filters = fs;
+```
+
 ## バージョン
 
 EmEditor Professional Version 16.0 以上で利用できます。

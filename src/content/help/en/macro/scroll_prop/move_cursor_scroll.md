@@ -1,6 +1,6 @@
 # MoveCursorScroll Property (ScrollProp Object)
 
-Corresponds to the **Move cursor by scrolling** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Specifies whether the cursor moves when you scroll. Corresponds to the **Move cursor by scrolling** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.MoveCursorScroll = b;
 ```vbscript
 b = object.MoveCursorScroll
 object.MoveCursorScroll = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.MoveCursorScroll = true;
+cfg.Save();
 ```
 
 ## Version

@@ -6,15 +6,15 @@ This object has the settings of the [**Marks** page](../../dlg/properties/marks/
 
 | Property | Description |
 | --- | --- |
-| [`CrLfDifferent`](cr_lf_different) | Corresponds to the **Show CR and LF with different marks** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
-| [`ShowControlCharacters`](show_control_characters) | Corresponds to the **Show control characters** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
-| [`ShowDBSpaces`](show_db_spaces) | Corresponds to the **Show wide spaces** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
-| [`ShowEOF`](show_eof) | Corresponds to the **Show end of file** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
-| [`ShowIndentGuides`](show_indent_guides) | Corresponds to the **Show indent guides** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
-| [`ShowReturns`](show_returns) | Corresponds to the **Show newline characters** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
-| [`ShowSpaces`](show_spaces) | Corresponds to the **Show spaces** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
-| [`ShowTabs`](show_tabs) | Corresponds to the **Show tabs** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
-| [`ShowUserDefinedGuides`](show_user_defined_guides) | Corresponds to the **Show user-defined guides** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties. |
+| [`CrLfDifferent`](cr_lf_different) | Specifies whether CR and LF have different marks. |
+| [`ShowControlCharacters`](show_control_characters) | Specifies whether control characters are shown. |
+| [`ShowDBSpaces`](show_db_spaces) | Specifies whether full-width spaces have a mark. |
+| [`ShowEOF`](show_eof) | Specifies whether the end of the document has a mark. |
+| [`ShowIndentGuides`](show_indent_guides) | Specifies whether vertical lines show the indents. |
+| [`ShowReturns`](show_returns) | Specifies whether newline characters have a mark. |
+| [`ShowSpaces`](show_spaces) | Specifies whether spaces have a mark. |
+| [`ShowTabs`](show_tabs) | Specifies whether tabs have a mark. |
+| [`ShowUserDefinedGuides`](show_user_defined_guides) | Specifies whether the vertical lines that you defined are shown. |
 
 ## Examples
 

@@ -41,6 +41,16 @@ document.FontCategory = nCategory
 | eeFontCategoryWesternEuropean | 西欧文 |
 | eeFontCategoryOEM | OEM/DOS |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在当前文档中使用日语字体。
+
+```javascript
+document.FontCategory = eeFontCategoryJapanese;
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

@@ -6,16 +6,16 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`AutoIndent`](auto_indent) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **启用自动缩进** 复选框相对应。 |
-| [`Begin`](begin) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **开始缩进** 文本框相对应。 |
-| [`End`](end) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **结束缩进** 文本框相对应。 |
-| [`EndOfStatement`](end_of_statement) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **语句结束** 文本框相对应。 |
-| [`IgnoreAfter`](ignore_after) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **忽略正则表达式之后的内容** 文本框相对应。 |
-| [`IndentColumns`](indent_columns) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **缩进间距** 文本框相对应。 |
-| [`InsertSpaces`](insert_spaces) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **将制表符转换为空格** 复选框相对应。 |
-| [`RegExp`](reg_exp) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **使用正则表达式** 复选框相对应。 |
-| [`TabColumns`](tab_columns) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **Tab 间距** 文本框相对应。 |
-| [`WrapIndent`](wrap_indent) | 与 [**制表符/缩进** 对话框](../../dlg/properties/general/indent/index) 上的 **换行缩进** 复选框相对应。 |
+| [`AutoIndent`](auto_indent) | 指定是否让新行使用与上一行相同的缩进。 |
+| [`Begin`](begin) | 指定增加下一行缩进的字符。 |
+| [`End`](end) | 指定减少所在行缩进的字符。 |
+| [`EndOfStatement`](end_of_statement) | 指定表示语句结束的字符。 |
+| [`IgnoreAfter`](ignore_after) | 指定一个正则表达式。在与其匹配的行之后，缩进不会自动更改。 |
+| [`IndentColumns`](indent_columns) | 指定一级缩进的宽度，以字符数为单位。 |
+| [`InsertSpaces`](insert_spaces) | 指定是否在按 Tab 键时插入空格，而不是制表符。 |
+| [`RegExp`](reg_exp) | 指定是否将 [`Begin`](begin)、[`End`](end) 和 [`EndOfStatement`](end_of_statement) 属性视为正则表达式。 |
+| [`TabColumns`](tab_columns) | 指定制表符的宽度，以字符数为单位。 |
+| [`WrapIndent`](wrap_indent) | 指定是否让自动换行后的部分从该行的缩进位置开始。 |
 
 ## 示例
 

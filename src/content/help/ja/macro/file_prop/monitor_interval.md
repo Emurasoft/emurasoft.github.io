@@ -1,6 +1,6 @@
 # MonitorInterval プロパティ (FileProp オブジェクト)
 
-構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の \[監視間隔\] テキスト ボックスに相当します。
+この設定は、Version 22.5 以上では効果がありません。ファイルが変更されると Windows から EmEditor に通知されるため、間隔を指定する必要はありません。
 
 ### \[JavaScript\]
 

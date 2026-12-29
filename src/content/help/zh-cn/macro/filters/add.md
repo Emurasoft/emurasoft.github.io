@@ -73,6 +73,10 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 | eeExFindNumberRange | 匹配 [数字范围表达式](../../howto/search/number_range_syntax)。此标志不能与 eeFindReplaceEscSeq 或 eeFindReplaceRegExp 合用。 |
 | eeExFindFuzzy | 使用模糊匹配。 |
 
+## 备注
+
+位于 `xEnd` 的字符不会被搜索。例如，要搜索前 5 个字符，请将 `xBegin` 指定为 1，将 `xEnd` 指定为 6。要搜索最后 5 个字符，请指定 0 和 6。
+
 ## 示例
 
 ### \[JavaScript\]

@@ -1,6 +1,6 @@
 # ScriptEnd 속성 (HighlightProp 개체)
 
-구성 속성의 [**강조 표시 (2)** 페이지](../../dlg/properties/highlight2/index)에 있는 **스크립트** 그룹 상자 - **종료** 텍스트 상자에 해당합니다.
+문서에서 스크립트를 끝내는 문자열을 지정합니다. 구성 속성의 [**강조 표시 (2)** 페이지](../../dlg/properties/highlight2/index)에 있는 **스크립트** 그룹 상자 - **종료** 텍스트 상자에 해당합니다.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ScriptEnd = str;
 ```vbscript
 str = object.ScriptEnd
 object.ScriptEnd = str
+```
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 구성의 이 설정을 변경하고 구성을 저장합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Highlight.ScriptEnd = "%>";
+cfg.Save();
 ```
 
 ## 버전

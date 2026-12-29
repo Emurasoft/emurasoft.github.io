@@ -6,22 +6,22 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`CheckFileChanged`](check_file_changed) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **다른 프로그램에 의해 변경됨** 드롭다운 목록 상자에 해당합니다. |
-| [`DetectAll`](detect_all) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **모두 감지** 체크 박스에 해당합니다. |
-| [`DetectCharset`](detect_charset) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **HTML/XML 문자 집합 감지** 체크 박스에 해당합니다. |
-| [`DetectCSV`](detect_csv) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **감지할 CSV 파일** 목록 상자의 첫 번째 CSV 형식에 해당합니다. |
-| [`DetectDSV`](detect_dsv) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **감지할 CSV 파일** 목록 상자의 세 번째 CSV 형식에 해당합니다. |
-| [`DetectTSV`](detect_tsv) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **감지할 CSV 파일** 목록 상자의 두 번째 CSV 형식에 해당합니다. |
-| [`DetectUnicodeSignature`](detect_unicode_signature) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **유니코드 서명 감지 (BOM)** 체크 박스에 해당합니다. |
-| [`DetectUTF8`](detect_utf8) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **UTF-8 감지** 체크 박스에 해당합니다. |
-| [`Encoding`](encoding) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **여는 인코딩** 드롭다운 목록 상자에 해당합니다. |
-| [`MonitorInterval`](monitor_interval) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **모니터링 간격** 텍스트 상자에 해당합니다. |
-| [`NoFullPathIfNotActive`](no_full_path_if_not_active) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **활성화 중이 아닐 경우 전체 경로 제외** 체크 박스에 해당합니다. |
-| [`NotepadDiary`](notepad_diary) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **메모장 호환 가능 다이어리** 체크 박스에 해당합니다. |
-| [`PromptInconsistentReturns`](prompt_inconsistent_returns) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **일관되지 않은 개행 문자 확인** 체크 박스에 해당합니다. |
-| [`PromptInvalid`](prompt_invalid) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **잘못된 문자가 있으면 확인** 체크 박스에 해당합니다. |
-| [`PromptNull`](prompt_null) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **Null 문자가 있으면 확인** 체크 박스에 해당합니다. |
-| [`ShowFullPath`](show_full_path) | 구성 속성의 [**파일** 페이지](../../dlg/properties/file/index)에 있는 **전체 경로와 함께 파일 이름 보이기** 체크 박스에 해당합니다. |
+| [`CheckFileChanged`](check_file_changed) | 열려 있는 파일을 다른 프로그램이 변경했을 때 EmEditor가 수행할 동작을 지정합니다. |
+| [`DetectAll`](detect_all) | 파일을 열 때 사용 가능한 모든 인코딩 중에서 인코딩을 추측할지 여부를 지정합니다. 특히 작은 파일에서는 추측이 틀릴 수 있습니다. |
+| [`DetectCharset`](detect_charset) | HTML의 charset= 또는 XML의 encoding=과 같이 파일에 쓰여 있는 인코딩을 사용할지 여부를 지정합니다. |
+| [`DetectCSV`](detect_csv) | 파일이 첫 번째 CSV 형식이면 첫 번째 CSV 모드로 열지 여부를 지정합니다. |
+| [`DetectDSV`](detect_dsv) | 파일이 세 번째 CSV 형식이면 세 번째 CSV 모드로 열지 여부를 지정합니다. |
+| [`DetectTSV`](detect_tsv) | 파일이 두 번째 CSV 형식이면 두 번째 CSV 모드로 열지 여부를 지정합니다. |
+| [`DetectUnicodeSignature`](detect_unicode_signature) | 파일의 유니코드 서명(BOM)을 사용하여 인코딩을 선택할지 여부를 지정합니다. |
+| [`DetectUTF8`](detect_utf8) | 파일이 UTF-8인지 확인할지 여부를 지정합니다. |
+| [`Encoding`](encoding) | 파일을 열 때 사용할 인코딩을 지정합니다. EmEditor가 다른 인코딩을 감지하지 않으면 이 인코딩이 사용됩니다. |
+| [`MonitorInterval`](monitor_interval) | 버전 22.5 이상에서는 효과가 없습니다. |
+| [`NoFullPathIfNotActive`](no_full_path_if_not_active) | 창이 활성 상태가 아닐 때 제목에 파일 이름만 표시할지 여부를 지정합니다. |
+| [`NotepadDiary`](notepad_diary) | .LOG로 시작하는 파일을 열 때마다 끝에 날짜와 시간을 추가할지 여부를 지정합니다. |
+| [`PromptInconsistentReturns`](prompt_inconsistent_returns) | 파일에 서로 다른 개행 문자가 섞여 있으면 메시지를 표시할지 여부를 지정합니다. |
+| [`PromptInvalid`](prompt_invalid) | 파일에 인코딩에서 유효하지 않은 문자가 있으면 메시지를 표시할지 여부를 지정합니다. |
+| [`PromptNull`](prompt_null) | 파일에 널 문자가 있으면 메시지를 표시할지 여부를 지정합니다. |
+| [`ShowFullPath`](show_full_path) | 창의 제목에 파일의 전체 경로를 표시할지 여부를 지정합니다. |
 
 ## 예시
 

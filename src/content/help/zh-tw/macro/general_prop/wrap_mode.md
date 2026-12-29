@@ -1,6 +1,6 @@
 # WrapMode 屬性 (GeneralProp 物件)
 
-與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **自動換行** 下拉清單方塊相對應。
+指定長行是否自動換行，以及換行的位置。與組態屬性中 [**一般** 頁面](../../dlg/properties/general/index) 上的 **自動換行** 下拉清單方塊相對應。
 
 ### \[JavaScript\]
 
@@ -32,6 +32,18 @@ object.WrapMode = nMode
 ## 備註
 
 如果 `nMode` 不是上述值之一，會出現錯誤。
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會變更目前組態的這項設定，並儲存該組態。
+
+```javascript
+cfg = document.Config;
+cfg.General.WrapMode = eeWrapByWindow;
+cfg.Save();
+```
 
 ## 版本
 

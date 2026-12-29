@@ -27,6 +27,18 @@ yPos = document.selection.GetAnchorPointY( nFlags )
 | eePosCellLogical | 논리 좌표의 CSV 셀 단위입니다. |
 | eePosCellView | 보기 좌표의 CSV 셀 단위입니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 선택한 줄의 수를 표시합니다.
+
+```javascript
+s = document.selection;
+n = Math.abs( s.GetActivePointY( eePosLogical ) - s.GetAnchorPointY( eePosLogical ) ) + 1;
+alert( n );
+```
+
 ## 버전
 
 EmEditor Professional 버전 4.03 이상에서 지원됩니다.

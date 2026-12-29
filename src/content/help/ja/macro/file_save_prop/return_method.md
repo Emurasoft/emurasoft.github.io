@@ -1,6 +1,6 @@
 # ReturnMethod プロパティ (FileSaveProp オブジェクト)
 
-[\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[改行コード\] ドロップダウン リスト ボックスに相当します。
+ファイルを保存する時の改行コードを指定します。[\[保存時の詳細\] ダイアログ ボックス](../../dlg/properties/file/save_details/index) の \[改行コード\] ドロップダウン リスト ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -30,6 +30,18 @@ object.ReturnMethod = n
 | 3 | LF のみ |
 
 `n` が上記の値のいずれでもない場合、エラーが発生します。これらの値は、eeCrAndLf、eeCrOnly、eeLfOnly 定数の値とは異なることに注意してください。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.FileSave.ReturnMethod = 1;
+cfg.Save();
+```
 
 ## バージョン
 

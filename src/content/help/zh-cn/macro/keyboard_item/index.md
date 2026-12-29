@@ -10,6 +10,17 @@
 | [`Flags`](flags) | 指定需要按住的键（例如 Ctrl 和 Shift），以及 `Key` 是否为虚拟键码。 |
 | [`Key`](key) | 用虚拟键码或字符代码指定按键。 |
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示第一个快捷键的按键和命令 ID。
+
+```javascript
+item = document.Config.Keyboard.List.Item( 1 );
+alert( item.Key + ", " + item.Command );
+```
+
 ## 版本
 
 支持 EmEditor 7.00 或之后的版本。

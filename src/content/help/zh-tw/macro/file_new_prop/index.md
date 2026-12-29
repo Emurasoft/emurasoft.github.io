@@ -6,13 +6,13 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`Encoding`](encoding) | 與 [**新增檔案詳細資料** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **編碼** 下拉清單方塊相對應。 |
-| [`InitialFolder`](initial_folder) | 與 [**新增檔案詳細資料** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **初始資料夾** 文字方塊相對應。 |
-| [`ReturnMethod`](return_method) | 與 [**新增檔案詳細資料** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **換行字元** 下拉清單方塊相對應。 |
-| [`SetInitialFolder`](set_initial_folder) | 與 [**新增檔案詳細資料** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **設定初始資料夾** 核取方塊相對應。 |
-| [`TemplateFile`](template_file) | 與 [**新增檔案詳細資料** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **範本檔案** 文字方塊相對應。 |
-| [`UnicodeSignature`](unicode_signature) | 與 [**新增檔案詳細資料** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **加上 Unicode 簽名(BOM)** 核取方塊相對應。 |
-| [`UseTemplate`](use_template) | 與 [**新增檔案詳細資料** 對話方塊](../../dlg/properties/file/new_details/index) 中的 **使用範本** 核取方塊相對應。 |
+| [`Encoding`](encoding) | 指定新檔案的編碼。 |
+| [`InitialFolder`](initial_folder) | 指定儲存新檔案時，「另存新檔」對話方塊所顯示的資料夾。僅當 [`SetInitialFolder`](set_initial_folder) 屬性為 true 時才會使用。 |
+| [`ReturnMethod`](return_method) | 指定新檔案的換行字元。 |
+| [`SetInitialFolder`](set_initial_folder) | 指定是否在儲存新檔案時，於「另存新檔」對話方塊中顯示 [`InitialFolder`](initial_folder) 屬性的資料夾。 |
+| [`TemplateFile`](template_file) | 指定範本檔案，新檔案會以該檔案的文字開始。僅當 [`UseTemplate`](use_template) 屬性為 true 時才會使用。 |
+| [`UnicodeSignature`](unicode_signature) | 指定是否在 UTF-8 或 UTF-16 的新檔案中加上 Unicode 簽名 (BOM)。 |
+| [`UseTemplate`](use_template) | 指定是否讓新檔案以範本檔案的文字開始。 |
 
 ## 範例
 

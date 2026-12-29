@@ -1,6 +1,6 @@
 # DoubleLineScroll Property (ScrollProp Object)
 
-Corresponds to the **Double line scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Specifies whether the window scrolls two lines at a time. Corresponds to the **Double line scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.DoubleLineScroll = b;
 ```vbscript
 b = object.DoubleLineScroll
 object.DoubleLineScroll = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.DoubleLineScroll = true;
+cfg.Save();
 ```
 
 ## Version

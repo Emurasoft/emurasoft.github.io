@@ -27,6 +27,18 @@ yPos = document.selection.GetAnchorPointY( nFlags )
 | eePosCellLogical | CSV セル単位 (論理座標) |
 | eePosCellView | CSV セル単位 (表示座標) |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、選択した行の数を表示します。
+
+```javascript
+s = document.selection;
+n = Math.abs( s.GetActivePointY( eePosLogical ) - s.GetAnchorPointY( eePosLogical ) ) + 1;
+alert( n );
+```
+
 ## バージョン
 
 EmEditor Professional Version 4.03 以上で利用できます。

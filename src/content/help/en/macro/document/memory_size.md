@@ -16,6 +16,16 @@ n = document.MemorySize
 document.MemorySize = n
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the size of a chunk of memory in bytes.
+
+```javascript
+alert( Math.pow( 2, document.MemorySize ) );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 17.8 or later.

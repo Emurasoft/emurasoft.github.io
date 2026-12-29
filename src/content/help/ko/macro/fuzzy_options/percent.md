@@ -20,6 +20,18 @@ obj.Percent = n
 
 값은 50부터 100까지여야 합니다. 기본값은 75입니다.
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 매우 유사한 문자열만 찾게 합니다.
+
+```javascript
+fz = editor.FuzzyOptions;
+fz.Percent = 90;
+fz.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 22.0 이상에서 지원됩니다.

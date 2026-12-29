@@ -1,6 +1,6 @@
 # MoveCursorScroll プロパティ (ScrollProp オブジェクト)
 
-構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[スクロールでカーソルも移動\] チェック ボックスに相当します。
+スクロールする時に、カーソルも移動するかどうかを指定します。構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[スクロールでカーソルも移動\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.MoveCursorScroll = b;
 ```vbscript
 b = object.MoveCursorScroll
 object.MoveCursorScroll = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.MoveCursorScroll = true;
+cfg.Save();
 ```
 
 ## バージョン

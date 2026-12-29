@@ -6,15 +6,15 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`CrLfDifferent`](cr_lf_different) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[CRとLFを区別して表示\] チェック ボックスに相当します。 |
-| [`ShowControlCharacters`](show_control_characters) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[制御文字を表示\] チェック ボックスに相当します。 |
-| [`ShowDBSpaces`](show_db_spaces) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[全角空白表示\] チェック ボックスに相当します。 |
-| [`ShowEOF`](show_eof) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[EOF表示\] チェック ボックスに相当します。 |
-| [`ShowIndentGuides`](show_indent_guides) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[インデント ガイドを表示\] チェック ボックスに相当します。 |
-| [`ShowReturns`](show_returns) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[改行コード表示\] チェック ボックスに相当します。 |
-| [`ShowSpaces`](show_spaces) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[半角空白表示\] チェック ボックスに相当します。 |
-| [`ShowTabs`](show_tabs) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[タブ表示\] チェック ボックスに相当します。 |
-| [`ShowUserDefinedGuides`](show_user_defined_guides) | 構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[ユーザー定義ガイドを表示\] チェック ボックスに相当します。 |
+| [`CrLfDifferent`](cr_lf_different) | CR と LF を異なる記号で表示するかどうかを指定します。 |
+| [`ShowControlCharacters`](show_control_characters) | 制御文字を表示するかどうかを指定します。 |
+| [`ShowDBSpaces`](show_db_spaces) | 全角空白の記号を表示するかどうかを指定します。 |
+| [`ShowEOF`](show_eof) | 文書の末尾に記号を表示するかどうかを指定します。 |
+| [`ShowIndentGuides`](show_indent_guides) | インデントの位置を示す縦線を表示するかどうかを指定します。 |
+| [`ShowReturns`](show_returns) | 改行コードの記号を表示するかどうかを指定します。 |
+| [`ShowSpaces`](show_spaces) | 半角空白の記号を表示するかどうかを指定します。 |
+| [`ShowTabs`](show_tabs) | タブの記号を表示するかどうかを指定します。 |
+| [`ShowUserDefinedGuides`](show_user_defined_guides) | ユーザーが定義した縦線を表示するかどうかを指定します。 |
 
 ## 例
 

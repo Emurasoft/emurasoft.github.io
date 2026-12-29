@@ -6,12 +6,12 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`Folder`](folder) | 与配置属性中 [**备份** 页面](../../dlg/properties/backup/index) 上的 **备份文件夹** 文本框对应。 |
-| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 与配置属性中 [**备份** 页面](../../dlg/properties/backup/index) 上的 **如果文件名已存在，重命名文件** 复选框对应。 |
-| [`SaveToFolder`](save_to_folder) | 与配置属性中 [**备份** 页面](../../dlg/properties/backup/index) 上的 **保存备份文件到备份文件夹** 复选框对应。 |
-| [`SaveToFolderIfRecycleFailed`](save_to_folder_if_recycle_failed) | 与配置属性中 [**备份** 页面](../../dlg/properties/backup/index) 上的 **如果回收站不可用，则保存到备份文件夹** 复选框对应。 |
-| [`SaveToSameFolder`](save_to_same_folder) | 与配置属性中 [**备份** 页面](../../dlg/properties/backup/index) 上的 **保存备份文件到源文件所在文件夹** 复选框对应。 |
-| [`UseRecycleBin`](use_recycle_bin) | 与配置属性中 [**备份** 页面](../../dlg/properties/backup/index) 上的 **使用回收站进行备份** 复选框对应。 |
+| [`Folder`](folder) | 指定备份文件夹。不含反斜杠的名称（例如 "backup"）表示各文件所在文件夹的子文件夹。 |
+| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 指定是否在同名文件已存在时，为备份文件使用其他名称。 |
+| [`SaveToFolder`](save_to_folder) | 指定是否在每次保存文件时，将文件的旧版本复制到备份文件夹。 |
+| [`SaveToFolderIfRecycleFailed`](save_to_folder_if_recycle_failed) | 指定是否在驱动器（例如网络驱动器）没有回收站时，将备份保存到备份文件夹。 |
+| [`SaveToSameFolder`](save_to_same_folder) | 指定是否在每次保存文件时，将文件的旧版本保留在同一文件夹中。 |
+| [`UseRecycleBin`](use_recycle_bin) | 指定是否在每次保存文件时，将文件的旧版本移到回收站。 |
 
 ## 示例
 

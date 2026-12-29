@@ -6,17 +6,17 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`CamelCase`](camelcase) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **支持驼峰式大小写** 复选框相对应。 |
-| [`Comment`](comment) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **注释** 复选框相对应。 |
-| [`DoubleQuotes`](doublequotes) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **双引号内的字符串** 复选框相对应。 |
-| [`Enabled`](enabled) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **进行拼写检查** 复选框相对应。 |
-| [`Highlight`](highlight) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **已高亮的文本** 复选框相对应。 |
-| [`Hyperlink`](hyperlink) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **超链接** 复选框相对应。 |
-| [`InTag`](intag) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **标签** 复选框相对应。 |
-| [`Quote`](quote) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **引用行** 复选框相对应。 |
-| [`Rest`](rest) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **未指定的文本** 复选框相对应。 |
-| [`Script`](script) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **脚本** 复选框相对应。 |
-| [`SingleQuotes`](singlequotes) | 与配置属性中 [**拼写检查** 页面](../../dlg/properties/spell/index) 上的 **单引号内的字符串** 复选框相对应。 |
+| [`CamelCase`](camelcase) | 指定是否将 "colorList" 之类名称的每个部分作为单词进行拼写检查。 |
+| [`Comment`](comment) | 指定是否对注释进行拼写检查。 |
+| [`DoubleQuotes`](doublequotes) | 指定是否对双引号内的字符串进行拼写检查。 |
+| [`Enabled`](enabled) | 指定是否在输入时进行拼写检查。 |
+| [`Highlight`](highlight) | 指定是否对高亮显示的单词进行拼写检查。 |
+| [`Hyperlink`](hyperlink) | 指定是否对链接进行拼写检查。 |
+| [`InTag`](intag) | 指定是否对标签内的文本进行拼写检查。 |
+| [`Quote`](quote) | 指定是否对引用行进行拼写检查。 |
+| [`Rest`](rest) | 指定是否对其他所有文本进行拼写检查。 |
+| [`Script`](script) | 指定是否对脚本进行拼写检查。 |
+| [`SingleQuotes`](singlequotes) | 指定是否对单引号内的字符串进行拼写检查。 |
 
 ## 示例
 

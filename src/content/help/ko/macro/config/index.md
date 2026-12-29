@@ -1,6 +1,6 @@
 # Config 개체
 
-이 개체에는 구성의 모든 설정이 들어 있습니다. 현재 문서의 구성을 가져오려면 `document.Config`를 사용합니다. 다른 구성을 가져오려면 [`Configs` 컬렉션](../configs/index)을 사용합니다. [설정 읽기 및 변경 (튜토리얼)](../tutorial/tutorial_settings)도 참조하십시오.
+이 개체에는 구성의 모든 설정이 들어 있습니다. 현재 문서의 구성을 가져오려면 `document.Config`를 사용합니다. 다른 구성을 가져오려면 [`Configs` 컬렉션](../configs/index)을 사용합니다. [설정 읽기 및 변경 (튜토리얼)](../tutorial/tutorial_settings)도 참조하십시오. 모든 설정의 목록은 [구성의 모든 설정](settings_list)을 참조하십시오.
 
 ## 속성
 
@@ -74,6 +74,7 @@ print
 reset
 save
 scroll
+settings_list
 spell
 wrap
 ```

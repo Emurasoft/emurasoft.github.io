@@ -31,6 +31,20 @@ n = item.ExFlags
 item.ExFlags = n
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、20 以上の数値を含む行だけを表示します。
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "[20,)", true );
+fs.Item( 1 ).ExFlags = eeExFindNumberRange;
+document.filters = fs;
+```
+
 ## バージョン
 
 EmEditor Professional Version 19.9 以上で利用できます。

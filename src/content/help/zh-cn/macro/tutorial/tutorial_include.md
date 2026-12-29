@@ -27,3 +27,5 @@ document.selection.Text = putQuotes( document.selection.Text );
 ```
 
 使用 `import` 或需要 Node.js 的库无法运行。请只包括你信任的库。
+
+要将宏及其文件发送给其他人，请参阅[与他人共享宏 (教程)](tutorial_share)。

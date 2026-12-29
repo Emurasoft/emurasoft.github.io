@@ -24,6 +24,20 @@ object.Reset [ strName ]
 
 このメソッドは、このオブジェクトの設定だけをリセットします。設定を適用するには、[Save](save) メソッドを呼び出してください。
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、確認のメッセージを表示してから、現在の構成をリセットします。
+
+```javascript
+cfg = document.Config;
+if( confirm( "Reset the configuration " + cfg.Name + "?" ) ) {
+	cfg.Reset();
+	cfg.Save();
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

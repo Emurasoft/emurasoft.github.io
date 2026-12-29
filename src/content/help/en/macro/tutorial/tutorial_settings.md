@@ -11,6 +11,8 @@ cfg.Indent.InsertSpaces = true;
 cfg.Save();
 ```
 
+The page [All Settings of a Configuration](../config/settings_list) shows the property for each setting.
+
 This macro changes all configurations:
 
 ```javascript

@@ -14,6 +14,16 @@ n = list.Count;
 n = list.Count
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example displays the number of the replacements that the fuzzy search makes before it compares text.
+
+```javascript
+alert( editor.FuzzyOptions.CharacterRanges.Count );
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 22.0 or later.

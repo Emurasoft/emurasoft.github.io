@@ -6,10 +6,10 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`Enabled`](enabled) | 構成のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の \[言語サーバー プロトコルを有効にする\] チェック ボックスに相当します。 |
-| [`ShowCompletionList`](show_completion_list) | 構成のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の \[入力候補一覧を表示する\] チェック ボックスに相当します。 |
-| [`ShowTooltip`](show_tooltip) | 構成のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の \[ポイントした時、ツール チップを表示する\] チェック ボックスに相当します。 |
-| [`Type`](type) | 構成のプロパティの [\[言語サーバー\] ページ](../../dlg/properties/language_server/index) の \[文書タイプ\] ドロップダウン リスト ボックスに相当します。 |
+| [`Enabled`](enabled) | 言語サーバーを使用するかどうかを指定します。 |
+| [`ShowCompletionList`](show_completion_list) | 入力中に、言語サーバーからの入力候補一覧を表示するかどうかを指定します。 |
+| [`ShowTooltip`](show_tooltip) | マウス ポインターを単語の上に置いた時に、言語サーバーからのツール チップを表示するかどうかを指定します。 |
+| [`Type`](type) | 使用する言語サーバーを指定します。 |
 
 ## 例
 

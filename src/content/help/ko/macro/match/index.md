@@ -10,6 +10,21 @@
 | [`Length`](length) | 일치한 문자열의 전체 길이를 포함하는 읽기 전용 값입니다. |
 | [`Value`](value) | 일치한 값 또는 텍스트를 포함하는 읽기 전용 값입니다. |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 문서의 첫 번째 숫자와 텍스트에서의 위치를 표시합니다.
+
+```javascript
+re = editor.regex;
+re.Pattern = "\\d+";
+m = re.Find( document.Text );
+if( m ) {
+	alert( m.Item( 0 ).Value + ", " + m.Item( 0 ).FirstIndex );
+}
+```
+
 ## 버전
 
 EmEditor Professional 버전 15.9 이상에서 지원됩니다.

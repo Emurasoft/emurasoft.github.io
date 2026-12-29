@@ -1,6 +1,6 @@
 # WordWrapAfterMarks プロパティ (WrapProp オブジェクト)
 
-構成のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の
+記号の後でも行を折り返すことができるようにするかどうかを指定します。構成のプロパティの [\[禁則文字\] ページ](../../dlg/properties/wrap/index) の
 \[記号の後の折り返しを有効にする\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.WordWrapAfterMarks = b;
 ```vbscript
 b = object.WordWrapAfterMarks
 object.WordWrapAfterMarks = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Wrap.WordWrapAfterMarks = true;
+cfg.Save();
 ```
 
 ## バージョン

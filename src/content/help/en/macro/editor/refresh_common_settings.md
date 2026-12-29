@@ -1,6 +1,6 @@
 # RefreshCommonSettings Method (Editor Object)
 
-Loads common settings and refreshes the EmEditor window.
+Loads the common settings again, and redraws the EmEditor window.
 
 ### \[JavaScript\]
 
@@ -12,6 +12,16 @@ editor.RefreshCommonSettings();
 
 ```vbscript
 editor.RefreshCommonSettings
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example loads the common settings again after another program changed them.
+
+```javascript
+editor.RefreshCommonSettings();
 ```
 
 ## Version

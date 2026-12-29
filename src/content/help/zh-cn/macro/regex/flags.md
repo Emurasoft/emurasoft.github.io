@@ -16,6 +16,19 @@ n = reg.Flags
 reg.Flags = n
 ```
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例只查找整个单词，并区分大小写。
+
+```javascript
+re = editor.regex;
+re.Flags = eeFindReplaceRegExp | eeFindReplaceCase | eeFindReplaceOnlyWord;
+re.Pattern = "IT";
+alert( re.Find( "it ITEM IT" ).Item( 0 ).FirstIndex );
+```
+
 ## 版本
 
 支持 EmEditor Professional Version 26.1 或之后的版本。

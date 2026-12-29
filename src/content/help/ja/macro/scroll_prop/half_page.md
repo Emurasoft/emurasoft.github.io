@@ -1,6 +1,6 @@
 # HalfPage プロパティ (ScrollProp オブジェクト)
 
-構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の
+PageUp キーと PageDown キーで、半ページずつスクロールするかどうかを指定します。構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の
 \[半ページ スクロール\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.HalfPage = b;
 ```vbscript
 b = object.HalfPage
 object.HalfPage = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.HalfPage = true;
+cfg.Save();
 ```
 
 ## バージョン

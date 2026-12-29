@@ -34,6 +34,26 @@ popupmenu.Add strText, id[, flags]
 | eeMenuGrayed | 項目が無効であることを指定します。 |
 | eeMenuSeparator | セパレーターを指定します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、2 つの項目と、その間に区切り線のあるメニューを表示します。
+
+```javascript
+menu = CreatePopupMenu();
+menu.Add( "Upper case", 1 );
+menu.Add( "", 0, eeMenuSeparator );
+menu.Add( "Lower case", 2 );
+result = menu.Track( eePosMouse );
+if( result == 1 ) {
+	document.selection.ChangeCase( eeCaseUpperCase );
+}
+else if( result == 2 ) {
+	document.selection.ChangeCase( eeCaseLowerCase );
+}
+```
+
 ## バージョン
 
 EmEditor Professional Version 5.00 以上で利用できます。

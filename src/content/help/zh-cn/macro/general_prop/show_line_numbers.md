@@ -1,6 +1,6 @@
 # ShowLineNumbers 属性 (GeneralProp 对象)
 
-与配置属性中 [**常规** 页面](../../dlg/properties/general/index) 上的 **显示行号** 复选框相对应。
+指定是否在左侧显示行号。与配置属性中 [**常规** 页面](../../dlg/properties/general/index) 上的 **显示行号** 复选框相对应。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowLineNumbers = b;
 ```vbscript
 b = object.ShowLineNumbers
 object.ShowLineNumbers = b
+```
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例更改当前配置的此设置，并保存该配置。
+
+```javascript
+cfg = document.Config;
+cfg.General.ShowLineNumbers = true;
+cfg.Save();
 ```
 
 ## 版本

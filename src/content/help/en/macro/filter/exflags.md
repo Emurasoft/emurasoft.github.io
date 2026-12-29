@@ -31,6 +31,20 @@ n = item.ExFlags
 item.ExFlags = n
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example shows only the lines with a number of 20 or more.
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "[20,)", true );
+fs.Item( 1 ).ExFlags = eeExFindNumberRange;
+document.filters = fs;
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 19.9 or later.

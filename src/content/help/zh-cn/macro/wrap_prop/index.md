@@ -6,11 +6,11 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`Kinsoku`](kinsoku) | 与配置属性中 [**换行** 页面](../../dlg/properties/wrap/index) 上的 **按指定符号做单词断行** 复选框相对应。 |
-| [`KinsokuBegin`](kinsoku_begin) | 与配置属性中 [**换行** 页面](../../dlg/properties/wrap/index) 上的 **行首不允许的符号** 文本框相对应。 |
-| [`KinsokuEnd`](kinsoku_end) | 与配置属性中 [**换行** 页面](../../dlg/properties/wrap/index) 上的 **行末不允许的符号** 文本框相对应。 |
-| [`WordWrap`](word_wrap) | 与配置属性中 [**换行** 页面](../../dlg/properties/wrap/index) 上的 **启用单词断行** 复选框相对应。 |
-| [`WordWrapAfterMarks`](word_wrap_after_marks) | 与配置属性中 [**换行** 页面](../../dlg/properties/wrap/index) 上的 **启用符号后的单词断行** 复选框相对应。 |
+| [`Kinsoku`](kinsoku) | 指定是否避免 [`KinsokuBegin`](kinsoku_begin) 属性的字符出现在行首，以及 [`KinsokuEnd`](kinsoku_end) 属性的字符出现在行末。 |
+| [`KinsokuBegin`](kinsoku_begin) | 指定自动换行后不能出现在行首的字符。 |
+| [`KinsokuEnd`](kinsoku_end) | 指定自动换行后不能出现在行末的字符。 |
+| [`WordWrap`](word_wrap) | 指定是否在单词之间换行，以避免断开单词。 |
+| [`WordWrapAfterMarks`](word_wrap_after_marks) | 指定是否也可以在标点符号之后换行。 |
 
 ## 示例
 

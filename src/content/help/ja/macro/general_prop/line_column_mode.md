@@ -1,6 +1,6 @@
 # LineColumnMode プロパティ (GeneralProp オブジェクト)
 
-構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
+行番号と桁番号を表示する時の、行と桁の数え方を指定します。構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の
 \[行、桁の表示方法\] ドロップダウン リスト ボックスに相当します。
 
 ### \[JavaScript\]
@@ -33,6 +33,18 @@ object.LineColumnMode = nMode
 ## 解説
 
 `nMode` が上記の値のいずれでもない場合、エラーが発生します。
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.General.LineColumnMode = eeLineColumnLogicalW;
+cfg.Save();
+```
 
 ## バージョン
 

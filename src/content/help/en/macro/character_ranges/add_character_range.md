@@ -32,6 +32,20 @@ Specifies a string representing Unicode Script and/or Unicode General Category p
 
 Specifies the string to substitute for the specified range. If an empty string is specified, the specified range will be ignored.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example makes the fuzzy search ignore the hyphens and dashes from U+2010 to U+2015.
+
+```javascript
+fz = editor.FuzzyOptions;
+ranges = fz.CharacterRanges;
+ranges.AddCharacterRange( 0x2010, 0x2015, "", "" );
+fz.CharacterRanges = ranges;
+fz.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 22.0 or later.

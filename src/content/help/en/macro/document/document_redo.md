@@ -14,6 +14,17 @@ document.Redo();
 document.Redo
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example undoes the last action, and does it again.
+
+```javascript
+document.Undo();
+document.Redo();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 4.00 or later.

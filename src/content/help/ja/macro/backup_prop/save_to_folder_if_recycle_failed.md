@@ -1,6 +1,6 @@
 # SaveToFolderIfRecycleFailed プロパティ (BackupProp オブジェクト)
 
-構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[ごみ箱に保存できない場合、バックアップ フォルダーに保存\] チェック
+ネットワーク ドライブなど、ドライブにごみ箱がない場合に、バックアップをバックアップ フォルダーに保存するかどうかを指定します。構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[ごみ箱に保存できない場合、バックアップ フォルダーに保存\] チェック
 ボックスに相当します。
 
 ### \[JavaScript\]
@@ -15,6 +15,18 @@ object.SaveToFolderIfRecycleFailed = b;
 ```vbscript
 b = object.SaveToFolderIfRecycleFailed
 object.SaveToFolderIfRecycleFailed = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Backup.SaveToFolderIfRecycleFailed = true;
+cfg.Save();
 ```
 
 ## バージョン

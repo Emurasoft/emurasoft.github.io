@@ -6,11 +6,11 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`CharacterSpace`](character_space) | 與組態屬性中的 [**顯示** 頁面](../../dlg/properties/display/index) 上的 **字元間距** 文字方塊相對應。 |
+| [`CharacterSpace`](character_space) | 指定字元之間的間距，以像素為單位。 |
 | [`ColorList`](color_list) | 為顏色清單檢索 [`DisplayList` 集合](../display_list/index)。 |
-| [`LineSpace`](line_space) | 與組態屬性中的 [**顯示** 頁面](../../dlg/properties/display/index) 上的 **行距** 文字方塊相對應。 |
-| [`QuoteMarks`](quote_marks) | 與組態屬性中的 [**顯示** 頁面](../../dlg/properties/display/index) 上的 **引用標記** 文字方塊相對應。 |
-| [`SearchColors`](search_colors) | 與組態屬性中的 [**顯示** 頁面](../../dlg/properties/display/index) 上的 **搜尋顏色** 文字方塊相對應。 |
+| [`LineSpace`](line_space) | 指定行與行之間的間距，以行高的十分之一為單位。 |
+| [`QuoteMarks`](quote_marks) | 指定引用行開頭的字元，例如電子郵件中的 >。 |
+| [`SearchColors`](search_colors) | 指定要以不同顏色醒目提示最近搜尋過的幾個字串。 |
 | [`SearchList`](search_list) | 為搜尋顏色清單檢索 [`DisplayList` 集合](../display_list/index)。 |
 
 ## 範例

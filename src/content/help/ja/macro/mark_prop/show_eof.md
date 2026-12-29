@@ -1,6 +1,6 @@
 # ShowEOF プロパティ (MarkProp オブジェクト)
 
-構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[EOF表示\] チェック ボックスに相当します。
+文書の末尾に記号を表示するかどうかを指定します。構成のプロパティの [\[記号\] ページ](../../dlg/properties/marks/index) の \[EOF表示\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowEOF = b;
 ```vbscript
 b = object.ShowEOF
 object.ShowEOF = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowEOF = true;
+cfg.Save();
 ```
 
 ## バージョン

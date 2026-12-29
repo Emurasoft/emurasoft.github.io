@@ -88,7 +88,7 @@ box is 3, this file would be detected as the CSV file. However, if the number in
 
 ## First line to detect text box
 
-The number specifies the line number of the first line to detect as a CSV document. For example, if the first 3 lines of a document do not contain delimiters, and if the number in this text box is 3, EmEditor would ignore the first 3 lines and detect the rest of the document as the CSV file.
+The number specifies the line number of the first line to detect as a CSV document. For example, if the first 2 lines of a document do not contain delimiters, and if the number in this text box is 3, EmEditor ignores the first 2 lines and detects the rest of the document as the CSV file.
 
 ## Max newlines in a cell text box
 

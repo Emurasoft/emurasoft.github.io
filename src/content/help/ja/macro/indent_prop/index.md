@@ -6,16 +6,16 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`AutoIndent`](auto_indent) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[自動インデントを有効にする\] チェック ボックスに相当します。 |
-| [`Begin`](begin) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[インデント開始\] テキスト ボックスに相当します。 |
-| [`End`](end) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[インデント終了\] テキスト ボックスに相当します。 |
-| [`EndOfStatement`](end_of_statement) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[ステートメント終了\] テキスト ボックスに相当します。 |
-| [`IgnoreAfter`](ignore_after) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[次の行の後は無視 (正規表現)\] テキスト ボックスに相当します。 |
-| [`IndentColumns`](indent_columns) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[インデントの桁数\] テキスト ボックスに相当します。 |
-| [`InsertSpaces`](insert_spaces) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[タブの代わりに空白を挿入\] チェック ボックスに相当します。 |
-| [`RegExp`](reg_exp) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[正規表現を使用する\] チェック ボックスに相当します。 |
-| [`TabColumns`](tab_columns) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[タブの桁数\] テキスト ボックスに相当します。 |
-| [`WrapIndent`](wrap_indent) | [\[タブ/インデント\] ダイアログ ボックス](../../dlg/properties/general/indent/index) の \[折り返しインデント\] チェック ボックスに相当します。 |
+| [`AutoIndent`](auto_indent) | 新しい行を、前の行と同じインデントで始めるかどうかを指定します。 |
+| [`Begin`](begin) | 次の行のインデントを増やす文字を指定します。 |
+| [`End`](end) | 行のインデントを減らす文字を指定します。 |
+| [`EndOfStatement`](end_of_statement) | ステートメントを終了する文字を指定します。 |
+| [`IgnoreAfter`](ignore_after) | 正規表現を指定します。この正規表現に一致する行の後では、インデントは自動的に変更されません。 |
+| [`IndentColumns`](indent_columns) | 1 つのインデントの幅を、文字数で指定します。 |
+| [`InsertSpaces`](insert_spaces) | Tab キーを押した時に、タブの代わりに空白を挿入するかどうかを指定します。 |
+| [`RegExp`](reg_exp) | [`Begin`](begin)、[`End`](end)、[`EndOfStatement`](end_of_statement) プロパティの値が正規表現かどうかを指定します。 |
+| [`TabColumns`](tab_columns) | タブの幅を、文字数で指定します。 |
+| [`WrapIndent`](wrap_indent) | 折り返した部分を、その行のインデントの位置から始めるかどうかを指定します。 |
 
 ## 例
 

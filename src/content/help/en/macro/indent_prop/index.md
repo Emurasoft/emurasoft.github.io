@@ -6,16 +6,16 @@ This object has the settings of the [**Tab/Indent** dialog box](../../dlg/proper
 
 | Property | Description |
 | --- | --- |
-| [`AutoIndent`](auto_indent) | Corresponds to the **Enable auto indent** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`Begin`](begin) | Corresponds to the **Begin indent** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`End`](end) | Corresponds to the **End indent** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`EndOfStatement`](end_of_statement) | Corresponds to the **End of statement** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`IgnoreAfter`](ignore_after) | Corresponds to the **Ignore after (regular expression)** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`IndentColumns`](indent_columns) | Corresponds to the **Indent columns** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`InsertSpaces`](insert_spaces) | Corresponds to the **Insert spaces for tabs** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`RegExp`](reg_exp) | Corresponds to the **Use regular expressions** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`TabColumns`](tab_columns) | Corresponds to the **Tab columns** text box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
-| [`WrapIndent`](wrap_indent) | Corresponds to the **Wrap indent** check box in the [**Tab/Indent** dialog box](../../dlg/properties/general/indent/index). |
+| [`AutoIndent`](auto_indent) | Specifies whether a new line starts with the same indent as the previous line. |
+| [`Begin`](begin) | Specifies the character after which the next line is indented more. |
+| [`End`](end) | Specifies the character that makes a line indented less. |
+| [`EndOfStatement`](end_of_statement) | Specifies the character that ends a statement. |
+| [`IgnoreAfter`](ignore_after) | Specifies a regular expression. After a line that matches it, the indent does not change automatically. |
+| [`IndentColumns`](indent_columns) | Specifies the width of one indent, in characters. |
+| [`InsertSpaces`](insert_spaces) | Specifies whether the Tab key inserts spaces instead of a tab. |
+| [`RegExp`](reg_exp) | Specifies whether the [`Begin`](begin), [`End`](end), and [`EndOfStatement`](end_of_statement) properties are regular expressions. |
+| [`TabColumns`](tab_columns) | Specifies the width of a tab, in characters. |
+| [`WrapIndent`](wrap_indent) | Specifies whether the wrapped part of a line starts at the indent of the line. |
 
 ## Examples
 

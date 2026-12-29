@@ -6,14 +6,29 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`Case`](case) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **匹配大小写** 复选框相对应。 |
+| [`Case`](case) | 指定是否仅在大小写匹配时高亮显示该单词。 |
 | [`Color`](color) | 指定高亮的颜色。 |
-| [`InsideTag`](inside_tag) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **仅在标签内** 复选框相对应。 |
+| [`InsideTag`](inside_tag) | 指定是否仅在标签内高亮显示该单词。 |
 | [`Name`](name) | 指定要高亮显示的单词。 |
-| [`RegExp`](reg_exp) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **正则表达式** 复选框相对应。 |
-| [`RightAll`](right_all) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **高亮单词及其右侧区域** 复选框相对应。 |
-| [`RightSide`](right_side) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **高亮单词及其右侧文本** 复选框相对应。 |
-| [`Word`](word) | 与配置属性中 [**高亮 (1)** 页面](../../dlg/properties/highlight1/index) 上的 **匹配整个单词** 复选框相对应。 |
+| [`RegExp`](reg_exp) | 指定是否将该单词视为正则表达式。 |
+| [`RightAll`](right_all) | 指定是否从该单词一直高亮显示到窗口的右边缘。 |
+| [`RightSide`](right_side) | 指定是否从该单词一直高亮显示到行末。 |
+| [`Word`](word) | 指定是否仅在匹配整个单词时高亮显示该单词。 |
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示当前配置中高亮显示的单词。
+
+```javascript
+list = document.Config.Highlight.List;
+str = "";
+for( i = 1; i <= list.Count; i++ ) {
+	str += list.Item( i ).Name + " ";
+}
+alert( str );
+```
 
 ## 版本
 

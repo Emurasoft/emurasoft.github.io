@@ -16,6 +16,19 @@ n = reg.Flags
 reg.Flags = n
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 대/소문자를 구분하여 전체 단어만 찾습니다.
+
+```javascript
+re = editor.regex;
+re.Flags = eeFindReplaceRegExp | eeFindReplaceCase | eeFindReplaceOnlyWord;
+re.Pattern = "IT";
+alert( re.Find( "it ITEM IT" ).Item( 0 ).FirstIndex );
+```
+
 ## 버전
 
 EmEditor Professional 버전 26.1 이상에서 지원됩니다.

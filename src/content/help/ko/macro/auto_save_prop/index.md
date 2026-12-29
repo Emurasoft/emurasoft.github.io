@@ -6,11 +6,11 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`Enabled`](enabled) | 구성 속성의 [**자동 저장** 페이지](../../dlg/properties/autosave/index)에 있는 **자동 저장** 체크 박스에 해당합니다. |
-| [`Folder`](folder) | 구성 속성의 [**자동 저장** 페이지](../../dlg/properties/autosave/index)에 있는 **자동 저장 폴더** 텍스트 상자에 해당합니다. |
-| [`Interval`](interval) | 구성 속성의 [**자동 저장** 페이지](../../dlg/properties/autosave/index)에 있는 분 텍스트 상자에 해당합니다. |
-| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 구성 속성의 [**자동 저장** 페이지](../../dlg/properties/autosave/index)에 있는 **같은 파일 이름이 존재할 경우 이름 변경** 체크 박스에 해당합니다. |
-| [`SaveToFolder`](save_to_folder) | 구성 속성의 [**자동 저장** 페이지](../../dlg/properties/autosave/index)에 있는 **자동 저장 폴더에 저장** 체크 박스에 해당합니다. |
+| [`Enabled`](enabled) | 일정한 간격으로 문서를 자동으로 저장할지 여부를 지정합니다. |
+| [`Folder`](folder) | 자동 저장된 파일을 넣을 폴더를 지정합니다. [`SaveToFolder`](save_to_folder) 속성이 true일 때만 사용됩니다. |
+| [`Interval`](interval) | 문서를 자동으로 저장하는 간격을 분 단위로 지정합니다. |
+| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 같은 이름의 파일이 있으면 자동 저장된 파일에 다른 이름을 붙일지 여부를 지정합니다. |
+| [`SaveToFolder`](save_to_folder) | 자동 저장할 때 원본 파일을 덮어쓰지 않고 자동 저장 폴더에 저장할지 여부를 지정합니다. 제목 없는 문서는 이 속성이 true일 때만 저장됩니다. |
 
 ## 예시
 

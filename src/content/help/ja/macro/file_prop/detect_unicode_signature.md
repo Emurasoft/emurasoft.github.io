@@ -1,6 +1,6 @@
 # DetectUnicodeSignature プロパティ (FileProp オブジェクト)
 
-構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
+ファイルの Unicode サイン (BOM) からエンコードを選択するかどうかを指定します。構成のプロパティの [\[ファイル\] ページ](../../dlg/properties/file/index) の
 \[Unicodeサイン(BOM)を検出\] チェック
 ボックスに相当します。
 
@@ -16,6 +16,18 @@ object.DetectUnicodeSignature = b;
 ```vbscript
 b = object.DetectUnicodeSignature
 object.DetectUnicodeSignature = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.File.DetectUnicodeSignature = true;
+cfg.Save();
 ```
 
 ## バージョン

@@ -28,6 +28,16 @@ scrollTo x, y
 
 如果 Window 物件不是 EmEditor 視窗，會發生錯誤。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示文件的開頭。游標不會移動。
+
+```javascript
+scrollTo( 1, 1 );
+```
+
 ## 版本
 
 支援 EmEditor 4.00 或之後的版本。

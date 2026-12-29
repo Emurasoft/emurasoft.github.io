@@ -24,6 +24,19 @@ list.Insert Index, obj
 
 指定一个 [`Csv` 对象](../csv/index)。插入的是该对象的副本。如果指定其他对象，则会发生错误。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例在列表末尾添加第一个 CSV 格式的副本，并更改其名称。
+
+```javascript
+csvs = editor.CsvList;
+csvs.Insert( csvs.Count + 1, csvs.Item( 1 ) );
+csvs.Item( csvs.Count ).Name = "My format";
+editor.CsvList = csvs;
+```
+
 ## 版本
 
 支持 EmEditor 19.4 或之后的版本。

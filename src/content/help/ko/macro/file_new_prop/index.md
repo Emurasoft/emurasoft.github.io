@@ -6,13 +6,13 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`Encoding`](encoding) | [**새 파일 상세 정보** 대화 상자](../../dlg/properties/file/new_details/index)의 **인코딩** 드롭다운 목록 상자에 해당합니다. |
-| [`InitialFolder`](initial_folder) | [**새 파일 상세 정보** 대화 상자](../../dlg/properties/file/new_details/index)의 **초기 폴더** 텍스트 상자에 해당합니다. |
-| [`ReturnMethod`](return_method) | [**새 파일 상세 정보** 대화 상자](../../dlg/properties/file/new_details/index)의 **개행 문자** 드롭다운 목록 상자에 해당합니다. |
-| [`SetInitialFolder`](set_initial_folder) | [**새 파일 상세 정보** 대화 상자](../../dlg/properties/file/new_details/index)의 **초기 폴더 설정** 체크 박스에 해당합니다. |
-| [`TemplateFile`](template_file) | [**새 파일 상세 정보** 대화 상자](../../dlg/properties/file/new_details/index)의 **서식 파일** 텍스트 상자에 해당합니다. |
-| [`UnicodeSignature`](unicode_signature) | [**새 파일 상세 정보** 대화 상자](../../dlg/properties/file/new_details/index)의 **유니코드 서명(BOM) 추가** 체크 박스에 해당합니다. |
-| [`UseTemplate`](use_template) | [**새 파일 상세 정보** 대화 상자](../../dlg/properties/file/new_details/index)의 **서식 파일 사용** 체크 박스에 해당합니다. |
+| [`Encoding`](encoding) | 새 파일의 인코딩을 지정합니다. |
+| [`InitialFolder`](initial_folder) | 새 파일을 저장할 때 다른 이름으로 저장 대화 상자에 표시할 폴더를 지정합니다. [`SetInitialFolder`](set_initial_folder) 속성이 true일 때만 사용됩니다. |
+| [`ReturnMethod`](return_method) | 새 파일의 개행 문자를 지정합니다. |
+| [`SetInitialFolder`](set_initial_folder) | 새 파일을 저장할 때 다른 이름으로 저장 대화 상자에 [`InitialFolder`](initial_folder) 속성의 폴더를 표시할지 여부를 지정합니다. |
+| [`TemplateFile`](template_file) | 새 파일에 처음부터 넣을 텍스트가 있는 파일을 지정합니다. [`UseTemplate`](use_template) 속성이 true일 때만 사용됩니다. |
+| [`UnicodeSignature`](unicode_signature) | UTF-8 또는 UTF-16으로 된 새 파일에 유니코드 서명(BOM)을 추가할지 여부를 지정합니다. |
+| [`UseTemplate`](use_template) | 새 파일을 서식 파일의 텍스트로 시작할지 여부를 지정합니다. |
 
 ## 예시
 

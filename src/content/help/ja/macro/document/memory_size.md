@@ -16,6 +16,16 @@ n = document.MemorySize
 document.MemorySize = n
 ```
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、1 かたまりのメモリのサイズをバイト単位で表示します。
+
+```javascript
+alert( Math.pow( 2, document.MemorySize ) );
+```
+
 ## バージョン
 
 EmEditor Professional Version 17.8 以上で利用できます。

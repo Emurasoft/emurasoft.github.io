@@ -6,11 +6,11 @@
 
 | 属性 | 说明 |
 | --- | --- |
-| [`Enabled`](enabled) | 与配置属性中 [**自动保存** 页面](../../dlg/properties/autosave/index) 上的 **自动保存间隔** 复选框对应。 |
-| [`Folder`](folder) | 与配置属性中 [**自动保存** 页面](../../dlg/properties/autosave/index) 上的 **自动保存文件夹** 文本框对应。 |
-| [`Interval`](interval) | 与配置属性中 [**自动保存** 页面](../../dlg/properties/autosave/index) 上的 **间隔分钟** 文本框对应。 |
-| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 与配置属性中 [**自动保存** 页面](../../dlg/properties/autosave/index) 上的 **如果文件名已存在，重命名文件** 复选框对应。 |
-| [`SaveToFolder`](save_to_folder) | 与配置属性中 [**自动保存** 页面](../../dlg/properties/autosave/index) 上的 **保存到自动保存文件夹** 复选框对应。 |
+| [`Enabled`](enabled) | 指定是否定期自动保存文档。 |
+| [`Folder`](folder) | 指定用于保存自动保存文件的文件夹。仅当 [`SaveToFolder`](save_to_folder) 属性为 true 时使用。 |
+| [`Interval`](interval) | 指定自动保存文档的时间间隔，以分钟为单位。 |
+| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 指定是否在同名文件已存在时，为自动保存的文件使用其他名称。 |
+| [`SaveToFolder`](save_to_folder) | 指定是否将自动保存的文件保存到自动保存文件夹，而不是替换原始文件。仅当此属性为 true 时，才会保存无标题文档。 |
 
 ## 示例
 

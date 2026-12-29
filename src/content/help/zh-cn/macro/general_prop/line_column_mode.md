@@ -1,6 +1,6 @@
 # LineColumnMode 属性 (GeneralProp 对象)
 
-与配置属性中 [**常规** 页面](../../dlg/properties/general/index) 上的 **行列显示** 下拉列表框相对应。
+指定显示行号和列号时的计数方式。与配置属性中 [**常规** 页面](../../dlg/properties/general/index) 上的 **行列显示** 下拉列表框相对应。
 
 ### \[JavaScript\]
 
@@ -32,6 +32,18 @@ object.LineColumnMode = nMode
 ## 备注
 
 如果 `nMode` 不是上述值之一，会出现错误。
+
+## 示例
+
+### \[JavaScript\]
+
+下面的示例更改当前配置的此设置，并保存该配置。
+
+```javascript
+cfg = document.Config;
+cfg.General.LineColumnMode = eeLineColumnLogicalW;
+cfg.Save();
+```
 
 ## 版本
 

@@ -20,6 +20,18 @@ obj.MaxEditDistance = n
 
 值必須是 1 到 5。預設值為 2。
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例只允許一個不同的字元。
+
+```javascript
+fz = editor.FuzzyOptions;
+fz.MaxEditDistance = 1;
+fz.Save();
+```
+
 ## 版本
 
 支援 EmEditor Professional Version 22.0 或之後的版本。

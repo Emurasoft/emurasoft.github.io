@@ -66,3 +66,5 @@ document.Filter( "Berlin", 2, eeFindWholeString );
 这个宏将第一行固定在顶部，按第 3 列的数字从大到小对行进行排序，并且只显示 Berlin 的行。
 
 有关 `Join`、`SplitColumn` 和 `PivotTable` 等其他方法，请参阅 [`Document` 对象](../document/index)和 [`Editor` 对象](../editor/index)。
+
+要将 CSV 文档转换为 HTML 表格、Markdown 表格或 JSON，请参阅[将 CSV 文档转换为其他格式 (教程)](tutorial_csv_convert)。

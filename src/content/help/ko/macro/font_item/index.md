@@ -6,11 +6,22 @@
 
 | 속성 | 설명 |
 | --- | --- |
-| [`Bold`](bold) | 글꼴이 굵게 서식 지정되어 있으면 True입니다. |
-| [`Italic`](italic) | 글꼴이 기울임꼴로 서식 지정되어 있으면 True입니다. |
+| [`Bold`](bold) | 글꼴을 굵게 표시할지 여부를 지정합니다. |
+| [`Italic`](italic) | 글꼴을 기울임꼴로 표시할지 여부를 지정합니다. |
 | [`Name`](name) | "Consolas"와 같은 글꼴의 이름을 지정합니다. |
 | [`Script`](script) | 글꼴의 문자 집합을 지정합니다. |
 | [`Size`](size) | 글꼴 크기를 포인트 단위로 지정합니다. 10.5와 같이 0.5포인트 단위도 사용할 수 있습니다. |
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 구성의 일반 글꼴의 이름과 크기를 표시합니다.
+
+```javascript
+ft = document.Config.Font.DisplayList.Item( eeFontNormal );
+alert( ft.Name + ", " + ft.Size );
+```
 
 ## 버전
 

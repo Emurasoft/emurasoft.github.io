@@ -1,6 +1,6 @@
 # EnableTitle Property (Csv Object)
 
-Corresponds to the **Toolbar button title** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box.
+Specifies whether the toolbar button of the format shows the text of the [`Title`](title) property. Corresponds to the **Toolbar button title** check box in the [**CSV** page](../../dlg/customize/csv/index) of the Customize dialog box.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.EnableTitle = b;
 ```vbscript
 b = object.EnableTitle
 object.EnableTitle = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the first CSV format.
+
+```javascript
+csvs = editor.CsvList;
+csvs.Item( 1 ).EnableTitle = true;
+editor.CsvList = csvs;
 ```
 
 ## Version

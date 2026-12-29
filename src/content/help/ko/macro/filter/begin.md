@@ -1,6 +1,6 @@
 # Begin 속성 (Filter 개체)
 
-검색할 텍스트의 열 시작 인덱스(논리 문자 단위)를 지정하거나, 텍스트의 마지막 부분을 세어 `End`로 지정하려면 0을 지정합니다. 이 필드를 사용하려면 `Column` 속성이 -1이어야 합니다.
+각 줄에서 검색할 부분의 첫 번째 문자를 지정합니다. 줄의 첫 번째 문자는 1입니다. 값이 0이면 각 줄의 마지막 몇 글자만 검색하며, [`End`](end)에는 그 글자 수에 1을 더한 값을 지정합니다. [`Column`](column) 속성이 -1일 때만 사용됩니다.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,22 @@ item.Begin = n;
 ```vbscript
 n = item.Begin
 item.Begin = n
+```
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 처음 5글자에 "an"이 포함된 줄만 표시합니다.
+
+```javascript
+fs = document.filters;
+fs.Clear();
+fs.Add( "an", true );
+fs.Item( 1 ).Column = -1;
+fs.Item( 1 ).Begin = 1;
+fs.Item( 1 ).End = 6;
+document.filters = fs;
 ```
 
 ## 버전

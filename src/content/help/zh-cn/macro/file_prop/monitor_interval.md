@@ -1,6 +1,6 @@
 # MonitorInterval 属性 (FileProp 对象)
 
-与配置属性中 [**文件** 页面](../../dlg/properties/file/index) 上的 **监控时间间隔** 文本框相对应。
+此设置在 22.5 或之后的版本中不起作用。文件更改时，EmEditor 会收到来自 Windows 的通知，因此不需要时间间隔。
 
 ### \[JavaScript\]
 

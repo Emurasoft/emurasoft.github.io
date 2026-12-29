@@ -6,12 +6,12 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`Folder`](folder) | 構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップ フォルダー\] テキスト ボックスに相当します。 |
-| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[同名のファイルが存在する場合はファイル名を変更する\] チェック ボックスに相当します。 |
-| [`SaveToFolder`](save_to_folder) | 構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップをバックアップ フォルダーに保存\] チェック ボックスに相当します。 |
-| [`SaveToFolderIfRecycleFailed`](save_to_folder_if_recycle_failed) | 構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[ごみ箱に保存できない場合、バックアップ フォルダーに保存\] チェック ボックスに相当します。 |
-| [`SaveToSameFolder`](save_to_same_folder) | 構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップを保存するファイルと同じフォルダーに保存\] チェック ボックスに相当します。 |
-| [`UseRecycleBin`](use_recycle_bin) | 構成のプロパティの [\[バックアップ\] ページ](../../dlg/properties/backup/index) の \[バックアップをごみ箱に保存\] チェック ボックスに相当します。 |
+| [`Folder`](folder) | バックアップ フォルダーを指定します。「backup」のように、円記号 (バックスラッシュ) を含まない名前を指定すると、各ファイルのフォルダーのサブフォルダーになります。 |
+| [`RenameIfSameNameExists`](rename_if_same_name_exists) | 同じ名前のファイルが存在する場合に、バックアップに別の名前を付けるかどうかを指定します。 |
+| [`SaveToFolder`](save_to_folder) | ファイルを保存するたびに、以前のファイルをバックアップ フォルダーにコピーするかどうかを指定します。 |
+| [`SaveToFolderIfRecycleFailed`](save_to_folder_if_recycle_failed) | ネットワーク ドライブなど、ドライブにごみ箱がない場合に、バックアップをバックアップ フォルダーに保存するかどうかを指定します。 |
+| [`SaveToSameFolder`](save_to_same_folder) | ファイルを保存するたびに、以前のファイルを同じフォルダーに残すかどうかを指定します。 |
+| [`UseRecycleBin`](use_recycle_bin) | ファイルを保存するたびに、以前のファイルをごみ箱に入れるかどうかを指定します。 |
 
 ## 例
 

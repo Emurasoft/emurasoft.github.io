@@ -28,6 +28,18 @@ n = obj.Flags
 obj.Flags = n
 ```
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會讓模糊比對忽略重音符號和其他附加符號。
+
+```javascript
+fz = editor.FuzzyOptions;
+fz.Flags = fz.Flags | eeFuzzyIgnoreCombining;
+fz.Save();
+```
+
 ## 版本
 
 支援 EmEditor Professional Version 22.0 或之後的版本。

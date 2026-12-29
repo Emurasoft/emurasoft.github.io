@@ -1,6 +1,6 @@
 # PreserveReturnsClipboard プロパティ (GeneralProp オブジェクト)
 
-構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の \[クリップボードで改行コードを保持\] チェック ボックスに相当します。
+文字列をコピーして貼り付ける時に、改行コードをそのまま保持するかどうかを指定します。構成のプロパティの [\[基本\] ページ](../../dlg/properties/general/index) の \[クリップボードで改行コードを保持\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.PreserveReturnsClipboard = b;
 ```vbscript
 b = object.PreserveReturnsClipboard
 object.PreserveReturnsClipboard = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.General.PreserveReturnsClipboard = true;
+cfg.Save();
 ```
 
 ## バージョン

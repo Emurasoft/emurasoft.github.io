@@ -6,20 +6,20 @@ This object has the settings of the [**Scroll** page](../../dlg/properties/scrol
 
 | Property | Description |
 | --- | --- |
-| [`DoubleLineScroll`](double_line_scroll) | Corresponds to the **Double line scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`FastCursorMove`](fast_cursor_move) | Corresponds to the **Faster cursor movement** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`HalfPage`](half_page) | Corresponds to the **Scroll half page** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`HorizontalBar`](horizontal_bar) | Corresponds to the **Horizontal scroll bar** drop-down list box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`HorizontalGrid`](horizontal_grid) | Corresponds to the **Horizontal Grid** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`HorizontalLine`](horizontal_line) | Corresponds to the **Horizontal line** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`HorizontalPage`](horizontal_page) | Corresponds to the **Always enable one page horizontal scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`MoveCursorScroll`](move_cursor_scroll) | Corresponds to the **Move cursor by scrolling** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`ShowOnlyActive`](show_only_active) | Corresponds to the **Show scroll bars only in active pane** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`Smooth`](smooth) | Corresponds to the **Smooth scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`SmoothSpeed`](smooth_speed) | Corresponds to the **Smooth scroll** slider in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`VerticalBar`](vertical_bar) | Corresponds to the **Vertical scroll bar** drop-down list box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`VerticalLine`](vertical_line) | Corresponds to the **Vertical line** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
-| [`VerticalPage`](vertical_page) | Corresponds to the **Always enable one page vertical scroll** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties. |
+| [`DoubleLineScroll`](double_line_scroll) | Specifies whether the window scrolls two lines at a time. |
+| [`FastCursorMove`](fast_cursor_move) | Specifies whether the cursor moves two characters or lines at a time while you hold down an arrow key. |
+| [`HalfPage`](half_page) | Specifies whether the PageUp and PageDown keys scroll half a page. |
+| [`HorizontalBar`](horizontal_bar) | Specifies when the horizontal scroll bar is shown. |
+| [`HorizontalGrid`](horizontal_grid) | Specifies whether a horizontal line is shown under each line. |
+| [`HorizontalLine`](horizontal_line) | Specifies whether a horizontal line is shown at the line of the cursor. |
+| [`HorizontalPage`](horizontal_page) | Specifies whether you can always scroll one page to the right, even if the lines are short. |
+| [`MoveCursorScroll`](move_cursor_scroll) | Specifies whether the cursor moves when you scroll. |
+| [`ShowOnlyActive`](show_only_active) | Specifies whether only the active pane of a split window has scroll bars. |
+| [`Smooth`](smooth) | Specifies whether the window scrolls smoothly. |
+| [`SmoothSpeed`](smooth_speed) | Specifies the speed of smooth scrolling. |
+| [`VerticalBar`](vertical_bar) | Specifies when the vertical scroll bar is shown. |
+| [`VerticalLine`](vertical_line) | Specifies whether a vertical line is shown at the column of the cursor. |
+| [`VerticalPage`](vertical_page) | Specifies whether you can always scroll one page down after the last line. |
 
 ## Examples
 

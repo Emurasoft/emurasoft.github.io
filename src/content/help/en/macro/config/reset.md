@@ -24,6 +24,20 @@ Optional. Specifies the name of the default configuration to be reset. If omitte
 
 This method resets the settings of this object only. To apply the settings, call the [Save](save) method.
 
+## Examples
+
+### \[JavaScript\]
+
+The following example resets the current configuration after a question.
+
+```javascript
+cfg = document.Config;
+if( confirm( "Reset the configuration " + cfg.Name + "?" ) ) {
+	cfg.Reset();
+	cfg.Save();
+}
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 7.00 or later.

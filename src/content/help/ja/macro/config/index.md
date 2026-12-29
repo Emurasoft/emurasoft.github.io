@@ -1,6 +1,6 @@
 # Config オブジェクト
 
-このオブジェクトには、構成のすべての設定が含まれています。現在の文書の構成を取得するには、`document.Config` を使用します。ほかの構成を取得するには、[`Configs` コレクション](../configs/index)を使用します。[設定を取得、変更する (チュートリアル)](../tutorial/tutorial_settings)も参照してください。
+このオブジェクトには、構成のすべての設定が含まれています。現在の文書の構成を取得するには、`document.Config` を使用します。ほかの構成を取得するには、[`Configs` コレクション](../configs/index)を使用します。[設定を取得、変更する (チュートリアル)](../tutorial/tutorial_settings)も参照してください。すべての設定の一覧については、[構成のすべての設定](settings_list)を参照してください。
 
 ## プロパティ
 
@@ -74,6 +74,7 @@ print
 reset
 save
 scroll
+settings_list
 spell
 wrap
 ```

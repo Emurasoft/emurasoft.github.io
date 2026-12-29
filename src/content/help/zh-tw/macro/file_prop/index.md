@@ -6,22 +6,22 @@
 
 | 屬性 | 說明 |
 | --- | --- |
-| [`CheckFileChanged`](check_file_changed) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **被其他程式變更時** 下拉清單方塊相對應。 |
-| [`DetectAll`](detect_all) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測全部** 核取方塊相對應。 |
-| [`DetectCharset`](detect_charset) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測 HTML/XML 字元集** 核取方塊相對應。 |
-| [`DetectCSV`](detect_csv) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **要偵測的 CSV 檔案** 清單方塊中的第一個 CSV 格式相對應。 |
-| [`DetectDSV`](detect_dsv) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **要偵測的 CSV 檔案** 清單方塊中的第三個 CSV 格式相對應。 |
-| [`DetectTSV`](detect_tsv) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **要偵測的 CSV 檔案** 清單方塊中的第二個 CSV 格式相對應。 |
-| [`DetectUnicodeSignature`](detect_unicode_signature) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測 Unicode 簽名(BOM)** 核取方塊相對應。 |
-| [`DetectUTF8`](detect_utf8) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **偵測 UTF-8** 核取方塊相對應。 |
-| [`Encoding`](encoding) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **檔案開啟時的編碼** 下拉清單方塊相對應。 |
-| [`MonitorInterval`](monitor_interval) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **監控時間間隔** 文字方塊相對應。 |
-| [`NoFullPathIfNotActive`](no_full_path_if_not_active) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **非作用中檔案不顯示完整路徑** 核取方塊相對應。 |
-| [`NotepadDiary`](notepad_diary) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **建立與記事本相容的日誌檔案** 核取方塊相對應。 |
-| [`PromptInconsistentReturns`](prompt_inconsistent_returns) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **換行字元不一致時進行提示** 核取方塊相對應。 |
-| [`PromptInvalid`](prompt_invalid) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **發現無效字元時進行提示** 核取方塊相對應。 |
-| [`PromptNull`](prompt_null) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **發現空值字元時進行提示** 核取方塊相對應。 |
-| [`ShowFullPath`](show_full_path) | 與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **顯示含完整路徑的檔名** 核取方塊相對應。 |
+| [`CheckFileChanged`](check_file_changed) | 指定其他程式變更已開啟的檔案時，EmEditor 要執行的動作。 |
+| [`DetectAll`](detect_all) | 指定是否在開啟檔案時，從所有可用的編碼中推測檔案的編碼。推測的結果可能不正確，尤其是較小的檔案。 |
+| [`DetectCharset`](detect_charset) | 指定是否使用寫在檔案中的編碼，例如 HTML 中的 charset= 或 XML 中的 encoding=。 |
+| [`DetectCSV`](detect_csv) | 指定是否在檔案符合第一個 CSV 格式時，以該 CSV 模式開啟檔案。 |
+| [`DetectDSV`](detect_dsv) | 指定是否在檔案符合第三個 CSV 格式時，以該 CSV 模式開啟檔案。 |
+| [`DetectTSV`](detect_tsv) | 指定是否在檔案符合第二個 CSV 格式時，以該 CSV 模式開啟檔案。 |
+| [`DetectUnicodeSignature`](detect_unicode_signature) | 指定是否使用檔案的 Unicode 簽名 (BOM) 來選擇編碼。 |
+| [`DetectUTF8`](detect_utf8) | 指定是否檢查檔案是否為 UTF-8。 |
+| [`Encoding`](encoding) | 指定開啟檔案時的編碼。EmEditor 會在未偵測到其他編碼時使用此編碼。 |
+| [`MonitorInterval`](monitor_interval) | 在 22.5 或之後的版本中沒有作用。 |
+| [`NoFullPathIfNotActive`](no_full_path_if_not_active) | 指定是否在視窗不在作用中時，只在標題上顯示檔案名稱。 |
+| [`NotepadDiary`](notepad_diary) | 指定是否在每次開啟以 .LOG 開頭的檔案時，在結尾加上日期和時間。 |
+| [`PromptInconsistentReturns`](prompt_inconsistent_returns) | 指定是否在檔案包含不同的換行字元時顯示訊息。 |
+| [`PromptInvalid`](prompt_invalid) | 指定是否在檔案包含對其編碼無效的字元時顯示訊息。 |
+| [`PromptNull`](prompt_null) | 指定是否在檔案包含空值字元時顯示訊息。 |
+| [`ShowFullPath`](show_full_path) | 指定是否在視窗的標題上顯示檔案的完整路徑。 |
 
 ## 範例
 

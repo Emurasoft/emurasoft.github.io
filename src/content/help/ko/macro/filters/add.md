@@ -73,6 +73,10 @@ list.Add strFilter, bEnabled [, iColumn [, nFlags [, xBegin [, xEnd [, strReplac
 | eeExFindNumberRange | [숫자 범위 식](../../howto/search/number_range_syntax)과 일치시킵니다. 이 플래그는 eeFindReplaceEscSeq 또는 eeFindReplaceRegExp와 함께 사용할 수 없습니다. |
 | eeExFindFuzzy | 유사 일치를 사용합니다. |
 
+## 참고
+
+`xEnd` 위치의 문자는 검색하지 않습니다. 예를 들어 처음 5글자를 검색하려면 `xBegin`에 1, `xEnd`에 6을 지정합니다. 마지막 5글자를 검색하려면 0과 6을 지정합니다.
+
 ## 예시
 
 ### \[JavaScript\]

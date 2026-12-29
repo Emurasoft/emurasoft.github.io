@@ -34,6 +34,26 @@ Optional. Specifies status of the item. The following flags can be specified.
 | eeMenuGrayed | Disables the menu item and grays it so that it cannot be selected. |
 | eeMenuSeparator | Draws a horizontal dividing line. This flag cannot be combined with others. |
 
+## Examples
+
+### \[JavaScript\]
+
+The following example shows a menu with two items and a line between them.
+
+```javascript
+menu = CreatePopupMenu();
+menu.Add( "Upper case", 1 );
+menu.Add( "", 0, eeMenuSeparator );
+menu.Add( "Lower case", 2 );
+result = menu.Track( eePosMouse );
+if( result == 1 ) {
+	document.selection.ChangeCase( eeCaseUpperCase );
+}
+else if( result == 2 ) {
+	document.selection.ChangeCase( eeCaseLowerCase );
+}
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

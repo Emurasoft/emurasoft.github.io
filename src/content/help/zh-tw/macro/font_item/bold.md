@@ -1,6 +1,6 @@
 # Bold 屬性 (FontItem 物件)
 
-如果字型設定為粗體，則為 True。
+指定字型是否為粗體。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ item.Bold = b;
 ```vbscript
 b = item.Bold
 item.Bold = b
+```
+
+## 範例
+
+### \[JavaScript\]
+
+以下範例會將標準字型設定為粗體。
+
+```javascript
+cfg = document.Config;
+cfg.Font.DisplayList.Item( eeFontNormal ).Bold = true;
+cfg.Save();
 ```
 
 ## 版本

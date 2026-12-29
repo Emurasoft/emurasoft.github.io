@@ -20,6 +20,16 @@ scrollX = xPos
 
 如果 Window 对象不是 EmEditor 窗口，则会发生错误。
 
+## 示例
+
+### \[JavaScript\]
+
+下面的示例显示各行的开头。
+
+```javascript
+scrollX = 1;
+```
+
 ## 版本
 
 支持 EmEditor 4.00 或之后的版本。

@@ -1,6 +1,6 @@
 # MonitorInterval 屬性 (FileProp 物件)
 
-與組態屬性中 [**檔案** 頁面](../../dlg/properties/file/index) 上的 **監控時間間隔** 文字方塊相對應。
+此設定在 22.5 或之後的版本中沒有作用。檔案變更時，EmEditor 會收到 Windows 的訊息，因此不需要時間間隔。
 
 ### \[JavaScript\]
 

@@ -11,6 +11,8 @@ cfg.Indent.InsertSpaces = true;
 cfg.Save();
 ```
 
+[組態的所有設定](../config/settings_list)頁面會顯示各項設定的屬性。
+
 此巨集會變更所有組態：
 
 ```javascript

@@ -10,6 +10,17 @@
 | [`Flags`](flags) | Ctrl や Shift など、同時に押すキーと、`Key` が仮想キー コードかどうかを指定します。 |
 | [`Key`](key) | キーを仮想キー コードまたは文字コードで指定します。 |
 
+## 例
+
+### \[JavaScript\]
+
+次の例では、最初のショートカット キーのキーとコマンドの番号を表示します。
+
+```javascript
+item = document.Config.Keyboard.List.Item( 1 );
+alert( item.Key + ", " + item.Command );
+```
+
 ## バージョン
 
 EmEditor Professional Version 7.00 以上で利用できます。

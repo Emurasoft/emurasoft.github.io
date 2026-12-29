@@ -1,6 +1,6 @@
 # ShowSpaces Property (MarkProp Object)
 
-Corresponds to the **Show spaces** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
+Specifies whether spaces have a mark. Corresponds to the **Show spaces** check box in the [**Marks** page](../../dlg/properties/marks/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowSpaces = b;
 ```vbscript
 b = object.ShowSpaces
 object.ShowSpaces = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Mark.ShowSpaces = true;
+cfg.Save();
 ```
 
 ## Version

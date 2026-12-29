@@ -26,6 +26,18 @@ nMode 매개 변수는 다음 값 중 하나여야 합니다.
 | 1 | 기본값 |
 | 2 | 투명 |
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 선택한 텍스트에 선택하기 전의 색을 그대로 사용하게 합니다.
+
+```javascript
+cfg = document.Config;
+cfg.Display.ColorList.Item( eeColorSelection ).TextMode = 2;
+cfg.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 7.00 이상에서 지원됩니다.

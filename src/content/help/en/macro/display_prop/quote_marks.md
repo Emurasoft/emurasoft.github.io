@@ -1,6 +1,6 @@
 # QuoteMarks Property (DisplayProp Object)
 
-Corresponds to the **Quote marks** text box in the [**Display** page](../../dlg/properties/display/index) of Configuration Properties.
+Specifies the characters that begin a quoted line, such as > in an email. Corresponds to the **Quote marks** text box in the [**Display** page](../../dlg/properties/display/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -19,6 +19,18 @@ object.QuoteMarks = s
 ## Remarks
 
 The string can be up to 39 characters.
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Display.QuoteMarks = ">|";
+cfg.Save();
+```
 
 ## Version
 

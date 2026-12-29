@@ -11,6 +11,8 @@ cfg.Indent.InsertSpaces = true;
 cfg.Save();
 ```
 
+各設定に対応するプロパティについては、[構成のすべての設定](../config/settings_list)を参照してください。
+
 次のマクロは、すべての構成を変更します。
 
 ```javascript

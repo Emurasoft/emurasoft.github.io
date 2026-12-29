@@ -1,6 +1,6 @@
 # HorizontalGrid Property (ScrollProp Object)
 
-Corresponds to the **Horizontal Grid** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
+Specifies whether a horizontal line is shown under each line. Corresponds to the **Horizontal Grid** check box in the [**Scroll** page](../../dlg/properties/scroll/index) of Configuration Properties.
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.HorizontalGrid = b;
 ```vbscript
 b = object.HorizontalGrid
 object.HorizontalGrid = b
+```
+
+## Examples
+
+### \[JavaScript\]
+
+The following example changes this setting of the current configuration, and saves the configuration.
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.HorizontalGrid = true;
+cfg.Save();
 ```
 
 ## Version

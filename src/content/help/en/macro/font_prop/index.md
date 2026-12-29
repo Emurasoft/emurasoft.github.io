@@ -8,8 +8,8 @@ This object has the settings of the [**Customize Font** dialog box](../../dlg/pr
 | --- | --- |
 | [`DisplayList`](display_list) | Retrieves the [FontList collection](../font_list/index) for display. |
 | [`PrintList`](print_list) | Retrieves the [FontList collection](../font_list/index) for print. |
-| [`SameFontPrint`](same_font_print) | Corresponds to the [**Use display font as printer font** check box](../../dlg/properties/font/index) in the Customize Font dialog box. |
-| [`UsePrinterFont`](use_printer_font) | Corresponds to the [**Include default printer fonts in the lists below** check box](../../dlg/properties/font/index) in the Customize Font dialog box. |
+| [`SameFontPrint`](same_font_print) | Specifies whether the font on the screen is also used for printing. |
+| [`UsePrinterFont`](use_printer_font) | Specifies whether the lists of fonts include the fonts of the default printer. |
 
 ## Examples
 

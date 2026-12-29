@@ -1,6 +1,6 @@
 # ShowOnlyActive プロパティ (ScrollProp オブジェクト)
 
-構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[アクティブ ペインの中だけバーを表示\] チェック ボックスに相当します。
+ウィンドウが分割されている場合に、アクティブなペインにだけスクロール バーを表示するかどうかを指定します。構成のプロパティの [\[スクロール\] ページ](../../dlg/properties/scroll/index) の \[アクティブ ペインの中だけスクロール バーを表示\] チェック ボックスに相当します。
 
 ### \[JavaScript\]
 
@@ -14,6 +14,18 @@ object.ShowOnlyActive = b;
 ```vbscript
 b = object.ShowOnlyActive
 object.ShowOnlyActive = b
+```
+
+## 例
+
+### \[JavaScript\]
+
+次の例では、現在の構成のこの設定を変更し、構成を保存します。
+
+```javascript
+cfg = document.Config;
+cfg.Scroll.ShowOnlyActive = true;
+cfg.Save();
 ```
 
 ## バージョン

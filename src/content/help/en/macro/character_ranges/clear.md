@@ -14,6 +14,21 @@ list.Clear();
 list.Clear
 ```
 
+## Examples
+
+### \[JavaScript\]
+
+The following example removes all the items, and adds only one.
+
+```javascript
+fz = editor.FuzzyOptions;
+ranges = fz.CharacterRanges;
+ranges.Clear();
+ranges.AddString( "&", "and" );
+fz.CharacterRanges = ranges;
+fz.Save();
+```
+
 ## Version
 
 Supported on EmEditor Professional Version 22.0 or later.

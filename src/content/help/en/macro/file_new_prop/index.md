@@ -6,13 +6,13 @@ This object has the settings of the [**New File Details** dialog box](../../dlg/
 
 | Property | Description |
 | --- | --- |
-| [`Encoding`](encoding) | Corresponds to the **Encoding** drop-down list box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`InitialFolder`](initial_folder) | Corresponds to the **Initial Folder** text box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`ReturnMethod`](return_method) | Corresponds to the **Newline character** drop-down list box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`SetInitialFolder`](set_initial_folder) | Corresponds to the **Set initial folder** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`TemplateFile`](template_file) | Corresponds to the **Template file** text box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`UnicodeSignature`](unicode_signature) | Corresponds to the **Add a Unicode signature (BOM)** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
-| [`UseTemplate`](use_template) | Corresponds to the **Use template** check box in the [**New File Details** dialog box](../../dlg/properties/file/new_details/index). |
+| [`Encoding`](encoding) | Specifies the encoding of new files. |
+| [`InitialFolder`](initial_folder) | Specifies the folder that the Save As dialog box shows for a new file. It is used only if the [`SetInitialFolder`](set_initial_folder) property is true. |
+| [`ReturnMethod`](return_method) | Specifies the newline character of new files. |
+| [`SetInitialFolder`](set_initial_folder) | Specifies whether the Save As dialog box shows the folder of the [`InitialFolder`](initial_folder) property for a new file. |
+| [`TemplateFile`](template_file) | Specifies the file whose text each new file starts with. It is used only if the [`UseTemplate`](use_template) property is true. |
+| [`UnicodeSignature`](unicode_signature) | Specifies whether new files in UTF-8 or UTF-16 have a Unicode signature (BOM). |
+| [`UseTemplate`](use_template) | Specifies whether a new file starts with the text of the template file. |
 
 ## Examples
 

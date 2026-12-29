@@ -28,6 +28,18 @@ n = obj.Flags
 obj.Flags = n
 ```
 
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 유사 일치에서 악센트와 그 밖의 부호를 무시하게 합니다.
+
+```javascript
+fz = editor.FuzzyOptions;
+fz.Flags = fz.Flags | eeFuzzyIgnoreCombining;
+fz.Save();
+```
+
 ## 버전
 
 EmEditor Professional 버전 22.0 이상에서 지원됩니다.

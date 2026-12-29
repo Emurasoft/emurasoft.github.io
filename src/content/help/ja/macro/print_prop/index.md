@@ -6,13 +6,13 @@
 
 | プロパティ | 説明 |
 | --- | --- |
-| [`DrawSeparatingLines`](draw_separating_lines) | 構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[区切り線を引く\] チェック ボックスに相当します。 |
-| [`Footer`](footer) | 構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[フッター\] テキスト ボックスに相当します。 |
-| [`Header`](header) | 構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[ヘッダー\] テキスト ボックスに相当します。 |
-| [`IgnoreColor`](ignore_color) | 構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[色と下線を無効にする\] チェック ボックスに相当します。 |
-| [`LineSpace`](line_space) | 構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[行間隔\] テキスト ボックスに相当します。 |
-| [`ShowLineNumbers`](show_line_numbers) | 構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[行番号を印刷\] チェック ボックスに相当します。 |
-| [`WrapPage`](wrap_page) | 構成のプロパティの [\[印刷\] ページ](../../dlg/properties/print/index) の \[印刷時ページの右端で折り返す\] チェック ボックスに相当します。 |
+| [`DrawSeparatingLines`](draw_separating_lines) | ヘッダーおよびフッターと本文の間に、区切り線を引くかどうかを指定します。 |
+| [`Footer`](footer) | 印刷する各ページの下部に入れる文字列を指定します。 |
+| [`Header`](header) | 印刷する各ページの上部に入れる文字列を指定します。 |
+| [`IgnoreColor`](ignore_color) | 色と下線を付けずに印刷するかどうかを指定します。 |
+| [`LineSpace`](line_space) | 印刷する行と行の間隔を、1 行の高さの 10 分の 1 を単位として指定します。 |
+| [`ShowLineNumbers`](show_line_numbers) | 行番号を印刷するかどうかを指定します。 |
+| [`WrapPage`](wrap_page) | 印刷する時に、行を用紙の幅で折り返すかどうかを指定します。 |
 
 ## 例
 

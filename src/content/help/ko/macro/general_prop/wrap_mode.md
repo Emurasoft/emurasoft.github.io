@@ -1,6 +1,6 @@
 # WrapMode 속성 (GeneralProp 개체)
 
-구성 속성의 [**일반** 페이지](../../dlg/properties/general/index)에 있는 **줄 바꿈** 드롭다운 목록 상자에 해당합니다.
+긴 줄을 바꿀지 여부와 바꿀 위치를 지정합니다. 구성 속성의 [**일반** 페이지](../../dlg/properties/general/index)에 있는 **줄 바꿈** 드롭다운 목록 상자에 해당합니다.
 
 ### \[JavaScript\]
 
@@ -32,6 +32,18 @@ object.WrapMode = nMode
 ## 참고
 
 `nMode`가 위의 값 중 하나가 아니면 오류가 발생합니다.
+
+## 예시
+
+### \[JavaScript\]
+
+다음 예시는 현재 구성의 이 설정을 변경하고 구성을 저장합니다.
+
+```javascript
+cfg = document.Config;
+cfg.General.WrapMode = eeWrapByWindow;
+cfg.Save();
+```
 
 ## 버전
 

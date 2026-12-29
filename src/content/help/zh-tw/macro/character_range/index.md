@@ -14,6 +14,25 @@
 | [`Properties`](properties) | 指定表示物件的 Unicode 指令碼和/或 Unicode 一般類別屬性的字串。 |
 | [`TreatAs`](treat_as) | 指定用來代替指定範圍的字串。如果指定空字串，則在用於模糊比對時會忽略指定的範圍。 |
 
+## 範例
+
+### \[JavaScript\]
+
+以下範例會顯示模糊比對選項的第一個項目。
+
+```javascript
+ranges = editor.FuzzyOptions.CharacterRanges;
+if( ranges.Count > 0 ) {
+	item = ranges.Item( 0 );
+	if( item.CharRange ) {
+		alert( item.Min + "-" + item.Max + " " + item.Properties + " = " + item.TreatAs );
+	}
+	else {
+		alert( item.Find + " = " + item.TreatAs );
+	}
+}
+```
+
 ## 版本
 
 支援 EmEditor Professional Version 22.0 或之後的版本。

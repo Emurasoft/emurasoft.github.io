@@ -82,6 +82,10 @@ nCount = document.Filter( strFilter, iColumn, flags[, xBegin[, xEnd[, ExFlags[ ,
 
 戻り値は、指定する文字列に一致する行数になります。指定文字列が空で、かつ eeExFindBookmarkedOnly、eeExFindUnbookmarkedOnly、eeExFindMatchNL のいずれも指定されていない場合、戻り値は -1 になります。eeFindContinue が指定されている場合、戻り値は 0 になります。
 
+## 解説
+
+`xEnd` の位置の文字は検索されません。たとえば、最初の 5 文字を検索するには、`xBegin` に 1、`xEnd` に 6 を指定します。最後の 5 文字を検索するには、0 と 6 を指定します。
+
 ## 例
 
 ### \[JavaScript\]

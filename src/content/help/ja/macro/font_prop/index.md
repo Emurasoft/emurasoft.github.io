@@ -8,8 +8,8 @@
 | --- | --- |
 | [`DisplayList`](display_list) | 表示用フォントの [FontList コレクション](../font_list/index) を取得します。 |
 | [`PrintList`](print_list) | 印刷用フォントの [FontList コレクション](../font_list/index) を取得します。 |
-| [`SameFontPrint`](same_font_print) | [\[カスタマイズ フォント\] ダイアログ ボックス](../../dlg/properties/font/index) の \[印刷フォントに表示フォントを使用\] チェック ボックスに相当します。 |
-| [`UsePrinterFont`](use_printer_font) | [\[カスタマイズ フォント\] ダイアログ ボックス](../../dlg/properties/font/index) の \[通常のプリンター用フォントも含める\] チェック ボックスに相当します。 |
+| [`SameFontPrint`](same_font_print) | 表示用のフォントを印刷にも使用するかどうかを指定します。 |
+| [`UsePrinterFont`](use_printer_font) | フォントの一覧に、通常使うプリンターのフォントを含めるかどうかを指定します。 |
 
 ## 例
 
