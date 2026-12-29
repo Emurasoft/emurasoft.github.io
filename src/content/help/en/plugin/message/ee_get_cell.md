@@ -24,3 +24,7 @@ Pointer to the buffer that will receive the text.
 
 The return value is the required
 size, in characters, for a buffer that can receive the text, whether _pGetCellInfo->cch_ is zero or not. If _pGetCellInfo->iColumn_ is -1, the return value is the number of columns, or 0 if the document is not in CSV mode.
+
+## Version
+
+Supported on Version 14.7 or later.

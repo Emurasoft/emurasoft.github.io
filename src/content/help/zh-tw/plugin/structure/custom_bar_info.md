@@ -36,10 +36,10 @@ typedef struct _CUSTOM_BAR_INFO {
 
 | 值 | 含義 |
 | --- | --- |
-| 0 | 視窗的左邊。 |
-| 1 | 視窗的頂部。 |
-| 2 | 視窗的右邊。 |
-| 3 | 視窗的底部。 |
+| CUSTOM\_BAR\_LEFT (0) | 視窗的左邊。 |
+| CUSTOM\_BAR\_TOP (1) | 視窗的頂部。 |
+| CUSTOM\_BAR\_RIGHT (2) | 視窗的右邊。 |
+| CUSTOM\_BAR\_BOTTOM (3) | 視窗的底部。 |
 
 ## 支援版本
 

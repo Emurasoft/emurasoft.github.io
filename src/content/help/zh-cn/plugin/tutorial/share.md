@@ -36,6 +36,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+[各版本的新函数](../versions)按版本列出了各个函数。
+
 ## 另请参阅
 
 - [生成和调试 (教程)](build_debug)

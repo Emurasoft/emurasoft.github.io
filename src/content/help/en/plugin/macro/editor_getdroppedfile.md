@@ -29,7 +29,7 @@ total number of the dropped files.
 
 ## Examples
 
-The following example inserts the paths of the files that are dropped onto the window, instead of opening the files.
+The following example inserts the paths of the files that are dropped onto the window. EmEditor also opens the files. To prevent this, return TRUE from `UseDroppedFiles`. See [Dropped Files (Tutorial)](../tutorial/dropped_files).
 
 ```cpp
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )

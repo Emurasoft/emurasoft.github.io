@@ -23,6 +23,8 @@ EmEditor 檢視的視窗控制代碼。
 
 如果返回值是 TRUE，該訊息不會再被轉換或分派，也不會傳送給其餘的外掛程式。如果返回值是 FALSE，EmEditor 會繼續處理該訊息。
 
+如果使用[框架](../framework/index)，收到此訊息時會呼叫類別中的函式 `PreTranslateMessage`。如需範例，請參閱[處理按鍵 (教學)](../tutorial/keys)。
+
 ## 支援版本
 
 支援 EmEditor 6.00 或之後的版本。

@@ -33,3 +33,5 @@ EmEditor 框架視窗的視窗控制代碼，或外掛程式設定對話方塊�
 ## 返回值
 
 您必須為所要求的大小和顏色深度返回一個點陣圖資源 ID。如果返回值是零，EmEditor 會用 GetBitmapID 匯出函式來檢索小 16 色點陣圖。
+
+如果使用[框架](../framework/index)，則無需處理此訊息，只需在類別中設定 `_IDB_BITMAP`、`_IDB_16C_24`、`_IDB_TRUE_...`。請參閱[所需的成員變數](../member_variables/index)。

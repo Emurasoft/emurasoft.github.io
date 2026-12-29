@@ -30,6 +30,8 @@ lParam = 0;
 
 返回值被忽略。
 
+如果使用[框架](../framework/index)，收到此訊息時會呼叫類別中的函式 `SyncNow`。
+
 ## 版本
 
 支援 Version 20.9 或之後的版本。

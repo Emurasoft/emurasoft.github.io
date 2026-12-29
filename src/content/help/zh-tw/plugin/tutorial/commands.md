@@ -4,7 +4,7 @@
 
 ## 執行命令
 
-以下範例會重複目前的行，並將複製的行轉換為大寫。如需 ID 的清單，請參閱[命令 ID](../cmdid/index)。
+以下範例會重複目前的行，並將複製的行轉換為大寫。如需 ID 的清單，請參閱[命令 ID 清單](../cmdid/list)。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
@@ -68,3 +68,4 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 - [外掛程式還是巨集？](../plugin_or_macro)
 - [Editor\_OutputProcess](../macro/editor_outputprocess)
+- [與巨集和外掛程式交換資料 (教學)](messages)

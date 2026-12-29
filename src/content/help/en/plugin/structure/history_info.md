@@ -38,6 +38,8 @@ Specifies a combination of the following values. The value masked by HISTORY\_TY
 | HISTORY\_INSIDE\_UNDO | The operation was inside the Undo command. |
 | HISTORY\_INSIDE\_REDO | The operation was inside the Redo command. |
 
+EmEditor also sends other values for changes that it uses internally. Ignore the values that are not in this table.
+
 `ptTop`
 
 This member contains the previous cursor position. If the nFlags member contains HISTORY\_INSERT\_STRING, this member is the starting position of the selection.

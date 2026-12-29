@@ -21,6 +21,8 @@ editor.ExecuteCommandByID nID
 指定一个表示要执行的命令 ID 的整数。详见
 **[命令参考](../../cmd/index)** 来查看可用命令列表。不是所有的命令都可用或被支持。
 
+有关所有命令的 ID，请参阅[命令 ID 列表](../../plugin/cmdid/list)。
+
 ## 示例
 
 ### \[JavaScript\]

@@ -18,3 +18,5 @@ lParam = 0;
 ## 返回值
 
 如果已顯示屬性，您必須返回 TRUE；如果沒有顯示屬性，則必須返回 FALSE。
+
+如果使用[框架](../framework/index)，收到此訊息時會呼叫類別中的函式 `SetProperties`。如需範例，請參閱[屬性的對話方塊 (教學)](../tutorial/dialog)。

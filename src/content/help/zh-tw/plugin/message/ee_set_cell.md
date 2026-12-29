@@ -21,3 +21,7 @@ lParam = (LPARAM) (LPWSTR) szString;
 ## 返回值
 
 如果成功，返回值為零或正數值，如果失敗，返回負數值。
+
+## 支援版本
+
+支援 Version 16.7 或之後的版本。

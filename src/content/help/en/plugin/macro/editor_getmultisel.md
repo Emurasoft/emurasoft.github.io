@@ -49,3 +49,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 ```
 
 The code replaces the functions with the same names in `MyPlugin.cpp` of [Your First Plug-in (Tutorial)](../tutorial/first_plugin).
+
+## Version
+
+Supported on Version 13.00 or later.

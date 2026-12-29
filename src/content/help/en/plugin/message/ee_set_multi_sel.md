@@ -26,3 +26,7 @@ Pointer to the
 TRUE if the specified selection information is set. The
 return value is FALSE if the selection is not multiple selection mode or an
 error occurs in the function.
+
+## Version
+
+Supported on Version 20.2 or later.

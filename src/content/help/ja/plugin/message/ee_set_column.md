@@ -18,3 +18,7 @@ lParam = (LPARAM) (COLUMN_STRUCT*) pColumnStruct;
 ## 戻り値
 
 成功すると 0 または正の値を返します。失敗すると負の値を返します。
+
+## バージョン
+
+Version 16.7 以上で利用できます。

@@ -30,3 +30,5 @@ EmEditor のフレームまたはダイアログ ボックスのウィンドウ 
 ## 解説
 
 [GetMenuTextID](../exports/index) エクスポート関数が 0 を返した場合に、EmEditor はこのメッセージを送信します。
+
+[フレームワーク](../framework/index)を使用する場合は、このメッセージを処理する必要はありません。代わりに、クラスで `_IDS_MENU` を設定します。[CETLFrame 内部で必要なメンバー変数](../member_variables/index)を参照してください。

@@ -38,6 +38,8 @@ typedef struct _HISTORY_INFO {
 | HISTORY\_INSIDE\_UNDO | 該操作在復原命令內。 |
 | HISTORY\_INSIDE\_REDO | 該操作在重做命令內。 |
 
+對於內部使用的變更，EmEditor 也會傳送其他值。請忽略此表中沒有的值。
+
 `ptTop`
 
 此成員包含之前的游標位置。如果 nFlags 成員包含 HISTORY\_INSERT\_STRING，此成員是選取範圍的開始位置。

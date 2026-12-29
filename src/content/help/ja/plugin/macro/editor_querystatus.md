@@ -15,7 +15,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 `nCmdID`
 
-実行するIDの [コマンドID](../cmdid/index) を指定します。
+実行するコマンドの [コマンド ID](../cmdid/index) を指定します。
 
 `pbChecked`
 

@@ -33,6 +33,8 @@ Specifies the type of information requested. It is one of the following values.
 
 The return value depends on the flag parameter.
 
+If you use the [framework](../framework/index), do not handle this message. Set `_ALLOW_OPEN_SAME_GROUP`, `_ALLOW_MULTIPLE_INSTANCES`, `_USE_CUSTOM_BAR` in your class instead. See [CETLFrame Member Variables](../member_variables/index).
+
 ## Version
 
 Supported on EmEditor Professional Version 5.00 or later.

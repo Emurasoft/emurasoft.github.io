@@ -27,7 +27,7 @@ UINT Editor_GetDroppedFile( HWND hwnd, int nIndex, LPWSTR pszBuf );
 
 ## 範例
 
-以下範例會插入拖放到視窗中的檔案的路徑，而不是開啟這些檔案。
+以下範例會插入拖放到視窗中的檔案的路徑。EmEditor 也會開啟這些檔案。若要避免這種情況，請讓 `UseDroppedFiles` 傳回 TRUE。請參閱[拖放的檔案 (教學)](../tutorial/dropped_files)。
 
 ```cpp
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )

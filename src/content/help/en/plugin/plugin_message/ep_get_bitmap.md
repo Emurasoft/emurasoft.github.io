@@ -37,3 +37,5 @@ combination of the following flags. EmEditor currently does not send BITMAP\_256
 You must return a bitmap resource ID for the requested size and color
 depth. If the return value is zero, EmEditor will use GetBitmapID export
 function to retrieve the small 16-color bitmap.
+
+If you use the [framework](../framework/index), do not handle this message. Set `_IDB_BITMAP`, `_IDB_16C_24`, `_IDB_TRUE_...` in your class instead. See [CETLFrame Member Variables](../member_variables/index).

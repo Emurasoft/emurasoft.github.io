@@ -32,3 +32,5 @@ background color of a toolbar. A mask color for a large bitmap must be the
 same as a mask color for a small bitmap. Currently, you cannot specify a mask
 color for 16 color bitmaps. If the return value is zero, EmEditor will use
 RGB(192,192,192) as a default mask color.
+
+If you use the [framework](../framework/index), do not handle this message. Set `_MASK_TRUE_COLOR` in your class instead. See [CETLFrame Member Variables](../member_variables/index).

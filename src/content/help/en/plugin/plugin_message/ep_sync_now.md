@@ -30,6 +30,8 @@ This flag can include a combination of the following values. SYNC\_FLAG\_SEND an
 
 The return value is ignored.
 
+If you use the [framework](../framework/index), it calls the function `SyncNow` of your class when this message comes.
+
 ## Version
 
 Supported on Version 20.9 or later.

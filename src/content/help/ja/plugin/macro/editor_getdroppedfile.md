@@ -30,7 +30,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 ## 例
 
-次の例では、ウィンドウにファイルがドロップされると、ファイルを開く代わりに、そのパスを挿入します。
+次の例では、ウィンドウにドロップされたファイルのパスを挿入します。EmEditor はファイルも開きます。開かないようにするには、`UseDroppedFiles` で TRUE を返します。[ドロップされたファイルを処理する (チュートリアル)](../tutorial/dropped_files)を参照してください。
 
 ```cpp
 void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )

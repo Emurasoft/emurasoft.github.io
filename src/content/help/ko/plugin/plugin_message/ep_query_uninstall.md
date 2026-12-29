@@ -18,3 +18,5 @@ lParam = 0;
 ## 반환 값
 
 플러그 인을 제거할 수 있으면 반환 값은 TRUE입니다. 플러그 인을 제거할 수 없으면 반환 값은 FALSE입니다.
+
+[프레임워크](../framework/index)를 사용하는 경우에는 이 메시지가 오면 클래스의 `QueryUninstall` 함수가 호출됩니다. 예시는 [EP\_SET\_UNINSTALL](ep_set_uninstall)을 참조하십시오.

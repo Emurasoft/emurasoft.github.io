@@ -38,6 +38,8 @@ typedef struct _HISTORY_INFO {
 | HISTORY\_INSIDE\_UNDO | 실행 취소 명령 안에서 수행된 작업입니다. |
 | HISTORY\_INSIDE\_REDO | 다시 실행 명령 안에서 수행된 작업입니다. |
 
+EmEditor는 내부적으로 사용하는 변경에 대해 이 외의 값도 보냅니다. 이 표에 없는 값은 무시하십시오.
+
 `ptTop`
 
 이 멤버에는 이전 커서 위치가 들어 있습니다. nFlags 멤버에 HISTORY\_INSERT\_STRING이 포함되어 있으면 이 멤버는 선택 영역의 시작 위치입니다.

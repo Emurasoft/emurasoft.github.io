@@ -1,5 +1,7 @@
 # Command Reference
 
+Macros and plug-ins can run each command by its ID. See [List of Command IDs](../plugin/cmdid/list).
+
 ```{toctree}
 :maxdepth: 1
 file/index

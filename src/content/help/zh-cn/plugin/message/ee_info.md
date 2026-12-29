@@ -66,7 +66,7 @@ lParam = (LPARAM)lParam;
 | EI\_CLOSE\_DOC | 关闭文档。 | 不使用。 | (BOOL)bSuccess<br> 如果成功，返回 TRUE；如果不成功，返回 FALSE。 |
 | EI\_SAVE\_DOC | 如果文档已修改且不是只读的，则保存文档。如果文档未命名，会出现 **另存为** 对话框。 | 不使用。 | 不使用。 |
 | EI\_GET\_CURRENT\_FOLDER | 检索当前运作的文件夹。 | (LPWSTR)szDir<br> 指定要检索字符串的缓冲区。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | 不使用。 |
-| EI\_IS\_LARGE\_DOC | 检索标志来指出文档是否很大。 | 不使用。 | (BOOL)bLarge<br> 返回 TRUE 如果文档很大。否则的话，返回 FALSE。 |
+| EI\_IS\_LARGE\_DOC | 检索文档是否以基于磁盘的模式打开。在此模式下，EmEditor 将文本保留在磁盘上，以减少内存使用量。 | 不使用。 | (BOOL)bLarge<br> 如果文档以基于磁盘的模式打开，则返回 TRUE，否则返回 FALSE。 |
 | EI\_USE\_INI | 检索是否用 INI 文件，而不是注册表。 | 不使用。 | (BOOL)bIni<br> 返回 TRUE 如果用 INI 文件，或 FALSE 如果用注册表。 |
 | EI\_GET\_LANGUAGE | 检索当前为用户界面所选的语言。 | (LPWSTR)szFolder<br> 指定要检索字符串的缓冲区。缓冲区必须是 MAX\_PATH 字符长度，包括终止空字符。 | (UINT)nLangID<br> 返回当前所选的语言 ID。 |
 | EI\_COMBINE\_HISTORY | 在指定 FALSE 之前，将之后的所有更改合并为一个撤消项目。请在第一次更改之前指定 TRUE，在最后一次更改之后指定 FALSE。 | (BOOL)bCombine<br> 开始时为 TRUE，结束时为 FALSE。 | 不使用。 |

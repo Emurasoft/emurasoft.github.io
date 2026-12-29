@@ -32,3 +32,5 @@ text.
 ## Remarks
 
 EmEditor sends this message when the [GetStatusMessageID](../exports/index) export function returns zero.
+
+If you use the [framework](../framework/index), do not handle this message. Set `_IDS_STATUS` in your class instead. See [CETLFrame Member Variables](../member_variables/index).

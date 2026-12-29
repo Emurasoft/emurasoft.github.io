@@ -37,10 +37,10 @@ typedef struct _CUSTOM_BAR_INFO {
 | 値 | 説明 |
 | --- | --- |
 | 値 | 意味 |
-| 0 | ウィンドウの左側 |
-| 1 | ウィンドウの上部 |
-| 2 | ウィンドウの右側 |
-| 3 | ウィンドウの下部 |
+| CUSTOM\_BAR\_LEFT (0) | ウィンドウの左側 |
+| CUSTOM\_BAR\_TOP (1) | ウィンドウの上部 |
+| CUSTOM\_BAR\_RIGHT (2) | ウィンドウの右側 |
+| CUSTOM\_BAR\_BOTTOM (3) | ウィンドウの下部 |
 
 ## バージョン
 

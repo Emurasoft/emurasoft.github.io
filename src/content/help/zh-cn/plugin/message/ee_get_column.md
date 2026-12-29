@@ -17,3 +17,7 @@ lParam = (LPARAM) (COLUMN_STRUCT*) pColumnStruct;
 ## 返回值
 
 返回值是缓冲区的大小，包括如果成功检索文本所需的终止 NULL 的字符数，或者如果失败的负值。返回值可以大于检索文本的确切大小。
+
+## 支持版本
+
+支持 Version 16.8 或之后的版本。

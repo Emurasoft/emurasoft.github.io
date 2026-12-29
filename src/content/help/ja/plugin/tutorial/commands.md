@@ -4,7 +4,7 @@
 
 ## コマンドを実行する
 
-次の例では、カーソルのある行を複製し、複製した行を大文字に変換します。コマンドの ID については、[コマンド ID](../cmdid/index)を参照してください。
+次の例では、カーソルのある行を複製し、複製した行を大文字に変換します。コマンドの ID については、[コマンド ID の一覧](../cmdid/list)を参照してください。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
@@ -68,3 +68,4 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 - [プラグインとマクロの使い分け](../plugin_or_macro)
 - [Editor\_OutputProcess](../macro/editor_outputprocess)
+- [マクロやほかのプラグインとデータをやり取りする (チュートリアル)](messages)

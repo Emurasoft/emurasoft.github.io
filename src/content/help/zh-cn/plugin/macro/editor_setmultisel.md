@@ -46,3 +46,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 ```
 
 此代码用于替换[你的第一个插件 (教程)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函数。
+
+## 支持版本
+
+支持 Version 20.2 或之后的版本。

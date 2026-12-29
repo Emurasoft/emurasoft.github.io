@@ -18,3 +18,5 @@ lParam = 0;
 ## 返回值
 
 如果属性可用，您必须返回 TRUE；如果属性不可用，则必须返回 FALSE。
+
+如果使用[框架](../framework/index)，收到此消息时会调用类中的函数 `QueryProperties`。有关示例，请参阅[属性对话框 (教程)](../tutorial/dialog)。

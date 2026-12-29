@@ -33,3 +33,5 @@ EmEditor 框架窗口的窗口句柄，或插件设置对话框等对话框的�
 ## 返回值
 
 你必须为所要求的大小和颜色深度返回一个位图资源 ID。如果返回值是零，EmEditor 会用 GetBitmapID 导出函数来检索小 16 色位图。
+
+如果使用[框架](../framework/index)，则无需处理此消息，只需在类中设置 `_IDB_BITMAP`、`_IDB_16C_24`、`_IDB_TRUE_...`。请参阅[所需的成员变量](../member_variables/index)。

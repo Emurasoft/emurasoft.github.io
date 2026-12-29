@@ -22,3 +22,7 @@ Specifies a string to set.
 ## Return Values
 
 The return value is 0 or positive if succeeded, or negative if failed.
+
+## Version
+
+Supported on Version 16.7 or later.

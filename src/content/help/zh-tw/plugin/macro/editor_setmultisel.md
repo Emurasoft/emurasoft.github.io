@@ -46,3 +46,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 ```
 
 此程式碼用於取代[您的第一個外掛程式 (教學)](../tutorial/first_plugin)的 `MyPlugin.cpp` 中的同名函式。
+
+## 支援版本
+
+支援 Version 20.2 或之後的版本。

@@ -1,5 +1,7 @@
 # 命令參考
 
+巨集和外掛程式可以透過 ID 執行每個命令。請參閱[命令 ID 清單](../plugin/cmdid/list)。
+
 ```{toctree}
 :maxdepth: 1
 file/index

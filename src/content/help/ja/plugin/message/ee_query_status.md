@@ -13,7 +13,7 @@ lParam = (LPARAM) (BOOL*) pbChecked;
 
 `nCmdID`
 
-実行するIDの [コマンドID](../cmdid/index) を指定します。
+実行するコマンドの [コマンド ID](../cmdid/index) を指定します。
 
 `pbChecked`
 

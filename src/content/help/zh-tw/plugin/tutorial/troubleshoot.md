@@ -46,3 +46,4 @@
 
 - [建置和偵錯 (教學)](build_debug)
 - [您的第一個外掛程式 (教學)](first_plugin)
+- [可靠的外掛程式 (教學)](reliable)

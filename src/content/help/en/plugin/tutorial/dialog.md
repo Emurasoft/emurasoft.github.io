@@ -110,3 +110,4 @@ If the user selected a very dark theme, dialog boxes are also dark. The calls wi
 - [Saving Settings (Tutorial)](settings)
 - [Texts in Several Languages (Tutorial)](localized)
 - [EP\_SET\_PROPERTIES](../plugin_message/ep_set_properties)
+- [Asking the User (Tutorial)](ask_user)

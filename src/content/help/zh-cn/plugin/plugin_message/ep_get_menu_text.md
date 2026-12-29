@@ -30,3 +30,5 @@ EmEditor 框架窗口或对话框的窗口句柄。此值可以为 NULL。
 ## 备注
 
 当 [GetMenuTextID](../exports/index) 导出函数返回零时，EmEditor 发送此消息。
+
+如果使用[框架](../framework/index)，则无需处理此消息，只需在类中设置 `_IDS_MENU`。请参阅[所需的成员变量](../member_variables/index)。

@@ -21,6 +21,22 @@ The window handle to the EmEditor view.
 You must return TRUE if the auto complete feature should be disabled, or FALSE if the
 auto complete feature is allowed.
 
+If you use the [framework](../framework/index), it calls the function `DisableAutoComplete` of your class when this message comes.
+
+## Examples
+
+The following example turns off the automatic brackets and quotation marks in files with the extension `txt`.
+
+```cpp
+BOOL CMyFrame::DisableAutoComplete( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH] = { 0 };
+	Editor_Info( hwndView, EI_GET_FILE_NAMEW, (LPARAM)szPath );
+	const size_t cch = wcslen( szPath );
+	return cch > 4 && _wcsicmp( szPath + cch - 4, L".txt" ) == 0;
+}
+```
+
 ## Version
 
 Supported on Version 9.00 or later.

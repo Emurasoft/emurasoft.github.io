@@ -36,10 +36,10 @@ typedef struct _CUSTOM_BAR_INFO {
 
 | Value | Meaning |
 | --- | --- |
-| 0 | The left side of the window. |
-| 1 | The top of the window. |
-| 2 | The right side of the window. |
-| 3 | The bottom of the window. |
+| CUSTOM\_BAR\_LEFT (0) | The left side of the window. |
+| CUSTOM\_BAR\_TOP (1) | The top of the window. |
+| CUSTOM\_BAR\_RIGHT (2) | The right side of the window. |
+| CUSTOM\_BAR\_BOTTOM (3) | The bottom of the window. |
 
 ## Version
 

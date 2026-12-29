@@ -36,6 +36,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+[New Functions by Version](../versions) lists the functions by version.
+
 ## See Also
 
 - [Building and Debugging (Tutorial)](build_debug)

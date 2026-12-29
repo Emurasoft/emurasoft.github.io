@@ -65,7 +65,7 @@ lParam = (LPARAM)lParam;
 | EI\_CLOSE\_DOC | 문서를 닫습니다. | 사용되지 않습니다. | (BOOL)bSuccess<br> 성공하면 TRUE를, 실패하면 FALSE를 반환합니다. |
 | EI\_SAVE\_DOC | 문서가 수정되었고 읽기 전용이 아니면 문서를 저장합니다. 문서가 제목 없음이면 **다른 이름으로 저장** 대화 상자가 표시됩니다. | 사용되지 않습니다. | 사용되지 않습니다. |
 | EI\_GET\_CURRENT\_FOLDER | 현재 작업 폴더를 가져옵니다. | (LPWSTR)szDir<br> 문자열을 받을 버퍼를 지정합니다. 버퍼의 길이는 종료 NULL 문자를 포함하여 MAX\_PATH 문자여야 합니다. | 사용되지 않습니다. |
-| EI\_IS\_LARGE\_DOC | 문서가 매우 큰지 여부를 나타내는 플래그를 가져옵니다. | 사용되지 않습니다. | (BOOL)bLarge<br> 문서가 매우 크면 TRUE를 반환합니다. 그렇지 않으면 FALSE를 반환합니다. |
+| EI\_IS\_LARGE\_DOC | 문서가 디스크 기반 모드로 열려 있는지 여부를 가져옵니다. 이 모드에서는 메모리를 적게 사용하기 위해 텍스트를 디스크에 둡니다. | 사용되지 않습니다. | (BOOL)bLarge<br> 문서가 디스크 기반 모드로 열려 있으면 TRUE를 반환합니다. 그렇지 않으면 FALSE를 반환합니다. |
 | EI\_USE\_INI | 레지스트리 대신 INI 파일을 사용하는지 여부를 가져옵니다. | 사용되지 않습니다. | (BOOL)bIni<br> INI 파일을 사용하면 TRUE를, 레지스트리를 사용하면 FALSE를 반환합니다. |
 | EI\_GET\_LANGUAGE | 사용자 인터페이스에 현재 선택된 언어를 가져옵니다. | (LPWSTR)szFolder<br> 언어 폴더를 받을 버퍼를 지정합니다. 버퍼의 길이는 종료 NULL 문자를 포함하여 MAX\_PATH 문자여야 합니다. | (UINT)nLangID<br> 현재 선택된 언어 ID를 반환합니다. |
 | EI\_COMBINE\_HISTORY | FALSE를 지정할 때까지 이후의 모든 변경을 실행 취소의 한 항목으로 결합합니다. 첫 번째 변경 전에 TRUE를, 마지막 변경 후에 FALSE를 지정하십시오. | (BOOL)bCombine<br> 시작하려면 TRUE, 끝내려면 FALSE. | 사용되지 않습니다. |

@@ -30,3 +30,5 @@ EmEditor 檢視的視窗控制代碼。這個值可以是 NULL。
 ## 備註
 
 當 [GetStatusMessageID](../exports/index) 匯出函式返回零時，EmEditor 會傳送這個訊息。
+
+如果使用[框架](../framework/index)，則無需處理此訊息，只需在類別中設定 `_IDS_STATUS`。請參閱[所需的成員變數](../member_variables/index)。

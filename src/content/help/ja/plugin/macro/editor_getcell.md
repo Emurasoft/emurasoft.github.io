@@ -45,3 +45,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 ```
 
 このコードは、[最初のプラグインを作成する (チュートリアル)](../tutorial/first_plugin)の `MyPlugin.cpp` にある同じ名前の関数と置き換えて使用します。
+
+## バージョン
+
+Version 14.7 以上で利用できます。

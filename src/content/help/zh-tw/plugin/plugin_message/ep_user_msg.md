@@ -31,6 +31,22 @@ EmEditor 檢視的視窗控制代碼。
 
 當另一個外掛程式用 PLUGIN\_FLAG\_USER\_MSG 呼叫 [Editor\_ExecPlugin](../macro/editor_execplugin) 內嵌函式，或者巨集用 eePluginUserMessage 呼叫 [`ExecutePlugin`](../../macro/editor/editor_executeplugin) 方法時，會傳送這個訊息。
 
+如果使用[框架](../framework/index)，收到此訊息時會呼叫類別中的函式 `UserMessage`。
+
+## 範例
+
+以下範例會傳回收到的數字與字串長度的總和。
+
+```cpp
+LRESULT CMyFrame::UserMessage( HWND hwndView, WPARAM wParam, LPARAM lParam )
+{
+	LPCWSTR psz = (LPCWSTR)lParam;
+	return (LRESULT)( wParam + ( psz ? wcslen( psz ) : 0 ) );
+}
+```
+
+[與巨集和外掛程式交換資料 (教學)](../tutorial/messages)中有更長的範例。
+
 ## 版本
 
 支援 Version 15.5 或之後的版本。

@@ -1,6 +1,6 @@
 # 外掛程式教學
 
-這些頁面說明如何使用 C++ 撰寫 EmEditor 的外掛程式，從第一行程式碼一直到擁有自己視窗的自訂列。所有範例程式碼都已在 EmEditor 中建置並執行過。 {{win}}
+這些頁面說明如何使用 C++ 撰寫 EmEditor 的外掛程式，從第一行程式碼一直到擁有自己視窗的自訂列。所有範例程式碼都已實際建置，其中絕大多數也在 EmEditor 中執行過。 {{win}}
 
 請從[您的第一個外掛程式](first_plugin)開始。其他頁面的範例，以及[內嵌函式](../macro/index)的範例，都是用來取代該頁面的 `MyPlugin.cpp` 檔案中的函式。
 
@@ -14,7 +14,7 @@ appearance
 troubleshoot
 ```
 
-## 文字和文件
+## 文字
 
 ```{toctree}
 :maxdepth: 1
@@ -22,9 +22,29 @@ text
 lines
 positions
 search
+undo
+mark_text
 csv
+large_files
+```
+
+## 文件和檔案
+
+```{toctree}
+:maxdepth: 1
 documents
+encoding
+temporary
+dropped_files
+```
+
+## 事件和按鍵
+
+```{toctree}
+:maxdepth: 1
 events
+typing
+keys
 ```
 
 ## 命令和設定
@@ -32,21 +52,32 @@ events
 ```{toctree}
 :maxdepth: 1
 commands
+messages
 output
 windows
 settings
-dialog
 ```
 
-## 自訂列和進階主題
+## 對話方塊和自訂列
 
 ```{toctree}
 :maxdepth: 1
+ask_user
+dialog
 custom_bar
+dark_mode
 toolbar
-localized
+```
+
+## 進階主題
+
+```{toctree}
+:maxdepth: 1
+reliable
 thread
+localized
 share
+update_plugin
 ```
 
 ## 尋找所需的函式

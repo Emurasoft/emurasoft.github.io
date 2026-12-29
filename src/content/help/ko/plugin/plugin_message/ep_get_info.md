@@ -33,6 +33,8 @@ EmEditor 프레임 창 또는 EmEditor 보기의 창 핸들입니다.
 
 반환 값은 flag 매개 변수에 따라 다릅니다.
 
+[프레임워크](../framework/index)를 사용하는 경우에는 이 메시지를 처리하지 마십시오. 대신 클래스에서 `_ALLOW_OPEN_SAME_GROUP`, `_ALLOW_MULTIPLE_INSTANCES`, `_USE_CUSTOM_BAR`을(를) 설정하십시오. 자세한 내용은 [CETLFrame 멤버 변수](../member_variables/index)를 참조하십시오.
+
 ## 버전
 
 EmEditor Professional 버전 5.00 이상에서 지원됩니다.

@@ -18,3 +18,5 @@ lParam = 0;
 ## 반환 값
 
 속성을 표시했으면 TRUE를, 표시하지 않았으면 FALSE를 반환해야 합니다.
+
+[프레임워크](../framework/index)를 사용하는 경우에는 이 메시지가 오면 클래스의 `SetProperties` 함수가 호출됩니다. 예시는 [속성 대화 상자 (튜토리얼)](../tutorial/dialog)을 참조하십시오.

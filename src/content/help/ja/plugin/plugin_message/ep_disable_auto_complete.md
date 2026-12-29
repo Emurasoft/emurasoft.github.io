@@ -19,6 +19,22 @@ EmEditor ビューのウィンドウ ハンドルが格納されています。
 
 自動補完機能を無効にする場合は TRUE を、有効のままにする場合は FALSE を返します。
 
+[フレームワーク](../framework/index)を使用する場合は、このメッセージが届くと、クラスの関数 `DisableAutoComplete` が呼び出されます。
+
+## 例
+
+次の例では、拡張子が `txt` のファイルで、括弧と引用符の自動補完を無効にします。
+
+```cpp
+BOOL CMyFrame::DisableAutoComplete( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH] = { 0 };
+	Editor_Info( hwndView, EI_GET_FILE_NAMEW, (LPARAM)szPath );
+	const size_t cch = wcslen( szPath );
+	return cch > 4 && _wcsicmp( szPath + cch - 4, L".txt" ) == 0;
+}
+```
+
 ## バージョン
 
 Version 9.00 以上で利用できます。

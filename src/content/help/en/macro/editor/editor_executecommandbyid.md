@@ -22,6 +22,8 @@ Specifies an integer indicating the Command ID to execute. See the
 **[Command Reference](../../cmd/index)** for the list of available
 commands. Not all commands may be available or supported.
 
+[List of Command IDs](../../plugin/cmdid/list) contains the IDs of all commands.
+
 ## Examples
 
 ### \[JavaScript\]

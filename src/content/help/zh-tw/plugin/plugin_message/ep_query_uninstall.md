@@ -18,3 +18,5 @@ lParam = 0;
 ## 返回值
 
 如果該外掛程式能被解除安裝，返回值是 TRUE。如果該外掛程式不能被解除安裝，返回值是 FALSE。
+
+如果使用[框架](../framework/index)，收到此訊息時會呼叫類別中的函式 `QueryUninstall`。如需範例，請參閱[EP\_SET\_UNINSTALL](ep_set_uninstall)。

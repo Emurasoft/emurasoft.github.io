@@ -19,6 +19,22 @@ EmEditor 檢視的視窗控制代碼。
 
 如果應該停用自動完成功能，您必須返回 TRUE；如果允許使用自動完成功能，則必須返回 FALSE。
 
+如果使用[框架](../framework/index)，收到此訊息時會呼叫類別中的函式 `DisableAutoComplete`。
+
+## 範例
+
+以下範例會在副檔名為 `txt` 的檔案中關閉括弧和引號的自動完成。
+
+```cpp
+BOOL CMyFrame::DisableAutoComplete( HWND hwndView )
+{
+	WCHAR szPath[MAX_PATH] = { 0 };
+	Editor_Info( hwndView, EI_GET_FILE_NAMEW, (LPARAM)szPath );
+	const size_t cch = wcslen( szPath );
+	return cch > 4 && _wcsicmp( szPath + cch - 4, L".txt" ) == 0;
+}
+```
+
 ## 支援版本
 
 支援 EmEditor 9.00 或之後的版本。

@@ -38,6 +38,8 @@ typedef struct _HISTORY_INFO {
 | HISTORY\_INSIDE\_UNDO | 元に戻すコマンドの中での操作です。 |
 | HISTORY\_INSIDE\_REDO | やり直しコマンドの中での操作です。 |
 
+EmEditor は、内部で使用する変更について、これ以外の値を送ることもあります。この表にない値は無視してください。
+
 `ptTop`
 
 このメンバーは以前のカーソル位置を含みます。nFlags メンバーが HISTORY\_INSERT\_STRING を含む場合、このメンバーは選択範囲の開始位置です。

@@ -23,3 +23,7 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 _pGetCellInfo->cch_ が 0 かどうかにかかわらず、テキストを取得するバッファーに必要なサイズを文字単位で返します。 _pGetCellInfo->iColumn_
 に -1 を指定した場合、列の数を返します。文書が CSV モードでない場合は 0 を返します。
+
+## バージョン
+
+Version 14.7 以上で利用できます。

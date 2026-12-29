@@ -1,7 +1,23 @@
 # 命令 ID
 
-命令 ID 通过 [EE\_EXEC\_COMMAND 消息](../message/ee_exec_command)， [Editor\_ExecCommand 内联函数](../macro/editor_execcommand)， [EE\_QUERY\_STATUS 消息](../message/ee_query_status)，以及 [Editor\_QueryStatus 内联函数](../macro/editor_querystatus) 被使用。
+EmEditor 的每个命令都有一个编号，即命令 ID。头文件 `plugin.h` 为每个编号定义了一个常数。这些常数的名称以 `EEID_` 开头。
 
-命令 ID 的说明请访问 [命令参考](../../cmd/index)。
+## 在插件中使用命令 ID
 
-这些常数在头文件(plugin.h)中被定义。
+- [Editor\_ExecCommand](../macro/editor_execcommand) 运行命令。
+- [Editor\_QueryStatus](../macro/editor_querystatus) 返回命令是否可用，以及是否处于打开状态。
+
+具有相同功能的消息是 [EE\_EXEC\_COMMAND](../message/ee_exec_command) 和 [EE\_QUERY\_STATUS](../message/ee_query_status)。有关示例，请参阅[运行命令和宏 (教程)](../tutorial/commands)。
+
+## 在宏中使用命令 ID
+
+宏使用编号：`editor.ExecuteCommandByID( 4099 );` 运行 **保存** 命令。请参阅 [ExecuteCommandByID 方法](../../macro/editor/editor_executecommandbyid)。
+
+## 所有命令
+
+[命令 ID 列表](list)按类别列出了所有命令。[命令参考](../../cmd/index)中每个命令的页面也包含其 ID。
+
+```{toctree}
+:maxdepth: 1
+list
+```

@@ -4,7 +4,7 @@
 
 ## 명령을 실행하려면
 
-다음 예시는 현재 줄을 복제하고 복사본을 대문자로 변경합니다. ID의 목록은 [명령 ID](../cmdid/index)를 참조하십시오.
+다음 예시는 현재 줄을 복제하고 복사본을 대문자로 변경합니다. 모든 명령의 ID는 [명령 ID 목록](../cmdid/list)을 참조하십시오.
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
@@ -68,3 +68,4 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 - [플러그 인과 매크로 비교](../plugin_or_macro)
 - [Editor\_OutputProcess](../macro/editor_outputprocess)
+- [매크로 및 플러그 인과 데이터 교환 (튜토리얼)](messages)

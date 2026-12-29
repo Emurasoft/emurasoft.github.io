@@ -45,3 +45,7 @@ void CMyFrame::OnCommand( HWND hwndView )
 ```
 
 이 코드는 [첫 번째 플러그 인 (튜토리얼)](../tutorial/first_plugin)의 `MyPlugin.cpp`에 있는 같은 이름의 함수를 대체합니다.
+
+## 버전
+
+버전 20.2 이상에서 지원됩니다.

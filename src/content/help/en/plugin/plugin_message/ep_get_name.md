@@ -32,3 +32,5 @@ text.
 ## Remarks
 
 EP\_GET\_NAME is defined as EP\_GET\_NAMEW (szName is LPWSTR) when \_UNICODE is defined, and as EP\_GET\_NAMEA (szName is LPSTR) otherwise. EmEditor sends EP\_GET\_NAMEW first, and sends EP\_GET\_NAMEA if the plug-in does not return a name.
+
+If you use the [framework](../framework/index), do not handle this message. Set `_IDS_NAME` in your class instead. See [CETLFrame Member Variables](../member_variables/index).

@@ -177,3 +177,4 @@ In the class, remove the empty `PreTranslateMessage` and declare this one. The f
 - [CUSTOM\_BAR\_CLOSE\_INFO](../structure/custom_bar_close_info)
 - [Custom Toolbar (Tutorial)](toolbar)
 - [Responding to Events (Tutorial)](events)
+- [Dark Mode and High Resolutions (Tutorial)](dark_mode)

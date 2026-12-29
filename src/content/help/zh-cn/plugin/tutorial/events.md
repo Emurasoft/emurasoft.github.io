@@ -75,3 +75,6 @@ void CMyFrame::OnEvents( HWND hwndView, UINT nEvent, LPARAM lParam )
 
 - [事件](../event/index)
 - [Editor\_GetSelLength](../macro/editor_getsellength)
+- [响应键入的字符 (教程)](typing)
+- [处理按键 (教程)](keys)
+- [编写可靠的插件 (教程)](reliable)

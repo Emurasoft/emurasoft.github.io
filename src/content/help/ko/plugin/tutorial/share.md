@@ -36,6 +36,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+버전별 함수 목록은 [버전별 새 함수](../versions)에 있습니다.
+
 ## 참조
 
 - [빌드 및 디버그 (튜토리얼)](build_debug)

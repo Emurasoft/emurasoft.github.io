@@ -36,6 +36,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+[各版本的新函式](../versions)依版本列出了各個函式。
+
 ## 另請參閱
 
 - [建置和偵錯 (教學)](build_debug)

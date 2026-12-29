@@ -20,6 +20,8 @@ editor.ExecuteCommandByID nID
 
 実行したいコマンドを整数の ID で指定します。利用できるコマンドの一覧は、 [コマンド リファレンス](../../cmd/index) を参照してください。すべてのコマンドが利用できないことがあります。その場合、ExecuteCommandByID の利用はサポートの対象外になることがあります。
 
+すべてのコマンドの ID については、[コマンド ID の一覧](../../plugin/cmdid/list)を参照してください。
+
 ## 例
 
 ### \[JavaScript\]

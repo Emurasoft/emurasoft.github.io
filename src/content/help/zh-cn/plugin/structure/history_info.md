@@ -38,6 +38,8 @@ typedef struct _HISTORY_INFO {
 | HISTORY\_INSIDE\_UNDO | 该操作被包含在撤消命令里。 |
 | HISTORY\_INSIDE\_REDO | 该操作被包含在重做命令里。 |
 
+对于内部使用的更改，EmEditor 还会发送其他值。请忽略此表中没有的值。
+
 `ptTop`
 
 这个成员包含之前的光标位置。如果 nFlags 成员包含 HISTORY\_INSERT\_STRING，这个成员是选区的起始位置。

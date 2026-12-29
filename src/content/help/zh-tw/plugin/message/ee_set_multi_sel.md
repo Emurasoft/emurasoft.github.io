@@ -23,3 +23,7 @@ lParam = (LPARAM) (const SEL_INFO*) pSelInfo;
 ## 返回值
 
 如果設定了指定的選取內容資訊，則為 TRUE。如果選取內容不是多選模式或函式中發生錯誤，則返回值為 FALSE。
+
+## 支援版本
+
+支援 Version 20.2 或之後的版本。

@@ -1,6 +1,6 @@
 # プラグインのチュートリアル
 
-ここでは、C++ で EmEditor のプラグインを作成する方法を、最初の 1 行から独自のウィンドウを持つバーまで、順を追って説明します。すべてのコード例は、実際にビルドして EmEditor で実行したものです。 {{win}}
+ここでは、C++ で EmEditor のプラグインを作成する方法を、最初の 1 行から独自のウィンドウを持つバーまで、順を追って説明します。コード例はすべて実際にビルドし、そのほとんどを EmEditor で実行して確認しています。 {{win}}
 
 [最初のプラグイン](first_plugin)から始めてください。ほかのページの例と、[インライン関数](../macro/index)の例は、そのページで作成する `MyPlugin.cpp` の関数と置き換えて使用します。
 
@@ -14,7 +14,7 @@ appearance
 troubleshoot
 ```
 
-## 文字列と文書
+## 文字列
 
 ```{toctree}
 :maxdepth: 1
@@ -22,9 +22,29 @@ text
 lines
 positions
 search
+undo
+mark_text
 csv
+large_files
+```
+
+## 文書とファイル
+
+```{toctree}
+:maxdepth: 1
 documents
+encoding
+temporary
+dropped_files
+```
+
+## イベントとキー
+
+```{toctree}
+:maxdepth: 1
 events
+typing
+keys
 ```
 
 ## コマンドと設定
@@ -32,21 +52,32 @@ events
 ```{toctree}
 :maxdepth: 1
 commands
+messages
 output
 windows
 settings
-dialog
 ```
 
-## バーと高度な内容
+## ダイアログ ボックスとバー
 
 ```{toctree}
 :maxdepth: 1
+ask_user
+dialog
 custom_bar
+dark_mode
 toolbar
-localized
+```
+
+## 高度な内容
+
+```{toctree}
+:maxdepth: 1
+reliable
 thread
+localized
 share
+update_plugin
 ```
 
 ## 目的から探す

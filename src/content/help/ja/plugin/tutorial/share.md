@@ -36,6 +36,8 @@ void CMyFrame::OnCommand( HWND hwndView )
 }
 ```
 
+バージョンごとの関数の一覧は、[バージョン別の新しい関数](../versions)にあります。
+
 ## 関連項目
 
 - [ビルドとデバッグ (チュートリアル)](build_debug)

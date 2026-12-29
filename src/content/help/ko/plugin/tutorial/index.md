@@ -1,6 +1,6 @@
 # 플러그 인 튜토리얼
 
-이 페이지들에서는 첫 번째 코드부터 고유한 창이 있는 바까지, C++로 EmEditor 플러그 인을 만드는 방법을 보여 줍니다. 모든 코드 예시는 실제로 빌드하여 EmEditor에서 실행해 보았습니다. {{win}}
+이 페이지들에서는 첫 번째 코드부터 고유한 창이 있는 바까지, C++로 EmEditor 플러그 인을 만드는 방법을 보여 줍니다. 모든 코드 예시는 실제로 빌드했으며, 대부분은 EmEditor에서 실행해 보았습니다. {{win}}
 
 [첫 번째 플러그 인](first_plugin)부터 시작하십시오. 다른 페이지의 예시와 [인라인 함수](../macro/index)의 예시는 그 페이지에 있는 `MyPlugin.cpp` 파일의 함수를 대체합니다.
 
@@ -14,7 +14,7 @@ appearance
 troubleshoot
 ```
 
-## 텍스트와 문서
+## 텍스트
 
 ```{toctree}
 :maxdepth: 1
@@ -22,9 +22,29 @@ text
 lines
 positions
 search
+undo
+mark_text
 csv
+large_files
+```
+
+## 문서와 파일
+
+```{toctree}
+:maxdepth: 1
 documents
+encoding
+temporary
+dropped_files
+```
+
+## 이벤트와 키
+
+```{toctree}
+:maxdepth: 1
 events
+typing
+keys
 ```
 
 ## 명령과 설정
@@ -32,21 +52,32 @@ events
 ```{toctree}
 :maxdepth: 1
 commands
+messages
 output
 windows
 settings
-dialog
 ```
 
-## 바, 도구 모음 및 고급 주제
+## 대화 상자와 바
 
 ```{toctree}
 :maxdepth: 1
+ask_user
+dialog
 custom_bar
+dark_mode
 toolbar
-localized
+```
+
+## 고급 주제
+
+```{toctree}
+:maxdepth: 1
+reliable
 thread
+localized
 share
+update_plugin
 ```
 
 ## 필요한 기능 찾기

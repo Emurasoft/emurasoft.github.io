@@ -33,6 +33,8 @@ EmEditor のフレームまたは EmEditor ビューのウィンドウ ハンド
 
 flag によって返す値が異なります。
 
+[フレームワーク](../framework/index)を使用する場合は、このメッセージを処理する必要はありません。代わりに、クラスで `_ALLOW_OPEN_SAME_GROUP`、`_ALLOW_MULTIPLE_INSTANCES`、`_USE_CUSTOM_BAR` を設定します。[CETLFrame 内部で必要なメンバー変数](../member_variables/index)を参照してください。
+
 ## バージョン
 
 Version 5.00 以上で利用できます。

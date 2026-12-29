@@ -33,6 +33,8 @@ EmEditor 框架視窗或 EmEditor 檢視的視窗控制代碼。
 
 返回值取決於旗標參數。
 
+如果使用[框架](../framework/index)，則無需處理此訊息，只需在類別中設定 `_ALLOW_OPEN_SAME_GROUP`、`_ALLOW_MULTIPLE_INSTANCES`、`_USE_CUSTOM_BAR`。請參閱[所需的成員變數](../member_variables/index)。
+
 ## 支援版本
 
 支援 EmEditor 5.00 或之後的版本。

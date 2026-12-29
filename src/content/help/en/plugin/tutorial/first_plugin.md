@@ -154,3 +154,4 @@ The definition of `VERIFY` is important. If you define it as `_ASSERTE(f)` in al
 - [Building and Debugging (Tutorial)](build_debug)
 - [Reading and Changing Text (Tutorial)](text)
 - [Plug-in or Macro?](../plugin_or_macro)
+- [Updating an Old Plug-in (Tutorial)](update_plugin)

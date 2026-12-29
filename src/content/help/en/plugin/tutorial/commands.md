@@ -4,7 +4,7 @@ A plug-in can run all commands of EmEditor and all macros. {{win}}
 
 ## Run a Command
 
-The following example duplicates the current line, and changes the copy to uppercase. The IDs are listed in [Command IDs](../cmdid/index).
+The following example duplicates the current line, and changes the copy to uppercase. The IDs are listed in [List of Command IDs](../cmdid/list).
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
@@ -68,3 +68,4 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 - [Plug-in or Macro?](../plugin_or_macro)
 - [Editor\_OutputProcess](../macro/editor_outputprocess)
+- [Exchanging Data with Macros and Plug-ins (Tutorial)](messages)

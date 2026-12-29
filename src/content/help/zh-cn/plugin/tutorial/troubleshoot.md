@@ -46,3 +46,4 @@
 
 - [生成和调试 (教程)](build_debug)
 - [你的第一个插件 (教程)](first_plugin)
+- [编写可靠的插件 (教程)](reliable)

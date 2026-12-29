@@ -1,5 +1,7 @@
 # コマンド リファレンス
 
+マクロとプラグインは、ID を使って各コマンドを実行できます。[コマンド ID の一覧](../plugin/cmdid/list)を参照してください。
+
 ```{toctree}
 :maxdepth: 1
 file/index

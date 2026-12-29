@@ -1,5 +1,7 @@
 # 命令参考
 
+宏和插件可以通过 ID 运行每个命令。请参阅[命令 ID 列表](../plugin/cmdid/list)。
+
 ```{toctree}
 :maxdepth: 1
 file/index

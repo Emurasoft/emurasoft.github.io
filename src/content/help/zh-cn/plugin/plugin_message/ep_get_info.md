@@ -33,6 +33,8 @@ EmEditor 框架窗口或 EmEditor 视图的窗口句柄。
 
 返回值取决于标志参数。
 
+如果使用[框架](../framework/index)，则无需处理此消息，只需在类中设置 `_ALLOW_OPEN_SAME_GROUP`、`_ALLOW_MULTIPLE_INSTANCES`、`_USE_CUSTOM_BAR`。请参阅[所需的成员变量](../member_variables/index)。
+
 ## 支持版本
 
 支持 EmEditor 5.00 或之后的版本。

@@ -32,3 +32,5 @@ text.
 ## Remarks
 
 EP\_GET\_VERSION is defined as EP\_GET\_VERSIONW (szVersion is LPWSTR) when \_UNICODE is defined, and as EP\_GET\_VERSIONA (szVersion is LPSTR) otherwise. EmEditor sends EP\_GET\_VERSIONW first, and sends EP\_GET\_VERSIONA if the plug-in does not return a version. If neither returns a version, EmEditor displays the file version of the plug-in DLL.
+
+If you use the [framework](../framework/index), do not handle this message. Set `_IDS_VER` in your class instead. See [CETLFrame Member Variables](../member_variables/index).

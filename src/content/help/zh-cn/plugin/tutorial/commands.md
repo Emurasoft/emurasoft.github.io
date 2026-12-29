@@ -4,7 +4,7 @@
 
 ## 运行命令
 
-下面的示例复制当前行，并将副本转换为大写。有关 ID，请参阅[命令 ID](../cmdid/index)。
+下面的示例复制当前行，并将副本转换为大写。有关 ID，请参阅[命令 ID 列表](../cmdid/list)。
 
 ```cpp
 void CMyFrame::OnCommand( HWND hwndView )
@@ -68,3 +68,4 @@ void CMyFrame::OnCommand( HWND hwndView )
 
 - [插件还是宏？](../plugin_or_macro)
 - [Editor\_OutputProcess](../macro/editor_outputprocess)
+- [与宏和其他插件交换数据 (教程)](messages)

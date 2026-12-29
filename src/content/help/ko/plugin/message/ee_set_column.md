@@ -17,3 +17,7 @@ lParam = (LPARAM) (COLUMN_STRUCT*) pColumnStruct;
 ## 반환 값
 
 성공하면 반환 값은 0 또는 양수이고, 실패하면 음수입니다.
+
+## 버전
+
+버전 16.7 이상에서 지원됩니다.

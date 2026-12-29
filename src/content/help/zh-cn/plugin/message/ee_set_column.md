@@ -17,3 +17,7 @@ lParam = (LPARAM) (COLUMN_STRUCT*) pColumnStruct;
 ## 返回值
 
 如果成功，返回值为零或正数值，如果失败，返回负数值。
+
+## 支持版本
+
+支持 Version 16.7 或之后的版本。

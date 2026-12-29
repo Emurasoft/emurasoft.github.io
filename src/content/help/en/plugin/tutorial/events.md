@@ -75,3 +75,6 @@ The framework uses `EVENT_CREATE` and `EVENT_CLOSE` itself, so your class does n
 
 - [Events](../event/index)
 - [Editor\_GetSelLength](../macro/editor_getsellength)
+- [Responding to Typed Characters (Tutorial)](typing)
+- [Handling Keys (Tutorial)](keys)
+- [Reliable Plug-ins (Tutorial)](reliable)

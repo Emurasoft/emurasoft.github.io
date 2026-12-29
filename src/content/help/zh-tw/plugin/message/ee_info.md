@@ -66,7 +66,7 @@ lParam = (LPARAM)lParam;
 | EI\_CLOSE\_DOC | 關閉文件。 | 不使用。 | (BOOL)bSuccess<br> 如果成功，返回 TRUE；如果不成功，返回 FALSE。 |
 | EI\_SAVE\_DOC | 如果文件已修改且不是唯讀，則儲存文件。如果文件未命名，會出現 **另存新檔** 對話方塊。 | 不使用。 | 不使用。 |
 | EI\_GET\_CURRENT\_FOLDER | 檢索目前工作資料夾。 | (LPWSTR)szDir<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | 不使用。 |
-| EI\_IS\_LARGE\_DOC | 檢索旗標來指出文件是否很大。 | 不使用。 | (BOOL)bLarge<br> 返回 TRUE 如果文件很大。否則的話，返回 FALSE。 |
+| EI\_IS\_LARGE\_DOC | 檢索文件是否以磁碟式模式開啟。在此模式下，EmEditor 會將文字保留在磁碟上，以減少記憶體使用量。 | 不使用。 | (BOOL)bLarge<br> 如果文件以磁碟式模式開啟，則返回 TRUE，否則返回 FALSE。 |
 | EI\_USE\_INI | 檢索是否用 INI 檔案，而不是登錄。 | 不使用。 | (BOOL)bIni<br> 返回 TRUE 如果用 INI 檔案，或 FALSE 如果用登錄。 |
 | EI\_GET\_LANGUAGE | 檢索目前的為使用者介面選取的語言。 | (LPWSTR)szFolder<br> 指定要檢索字串的緩衝區。緩衝區必須是 MAX\_PATH 字元長度，包括終止空字元。 | (UINT)nLangID<br> 返回目前的被選取的語言 ID。 |
 | EI\_COMBINE\_HISTORY | 將後續的所有變更合併為一個復原項目，直到指定 FALSE 為止。請在第一次變更之前指定 TRUE，並在最後一次變更之後指定 FALSE。 | (BOOL)bCombine<br> 開始時為 TRUE，結束時為 FALSE。 | 不使用。 |

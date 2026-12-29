@@ -36,10 +36,10 @@ typedef struct _CUSTOM_BAR_INFO {
 
 | 값 | 의미 |
 | --- | --- |
-| 0 | 창의 왼쪽. |
-| 1 | 창의 위쪽. |
-| 2 | 창의 오른쪽. |
-| 3 | 창의 아래쪽. |
+| CUSTOM\_BAR\_LEFT (0) | 창의 왼쪽. |
+| CUSTOM\_BAR\_TOP (1) | 창의 위쪽. |
+| CUSTOM\_BAR\_RIGHT (2) | 창의 오른쪽. |
+| CUSTOM\_BAR\_BOTTOM (3) | 창의 아래쪽. |
 
 ## 버전
 

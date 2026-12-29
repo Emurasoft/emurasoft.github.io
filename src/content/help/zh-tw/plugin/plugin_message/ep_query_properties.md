@@ -18,3 +18,5 @@ lParam = 0;
 ## 返回值
 
 如果屬性可用，您必須返回 TRUE；如果屬性不可用，則必須返回 FALSE。
+
+如果使用[框架](../framework/index)，收到此訊息時會呼叫類別中的函式 `QueryProperties`。如需範例，請參閱[屬性的對話方塊 (教學)](../tutorial/dialog)。

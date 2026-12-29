@@ -40,6 +40,26 @@ the same meaning as UNINSTALL\_FALSE.
 
 If the return value is not UNINSTALL\_FALSE, EmEditor sends the [EVENT\_CLOSE](../event/index) event and unloads the plug-in before it deletes the DLL file or runs the command.
 
+If you use the [framework](../framework/index), it calls the function `SetUninstall` of your class when this message comes.
+
+## Examples
+
+The following example asks the user, deletes the settings of the plug-in, and lets EmEditor delete the DLL file.
+
+```cpp
+BOOL CMyFrame::QueryUninstall( HWND hDlg )
+{
+	return TRUE;
+}
+
+BOOL CMyFrame::SetUninstall( HWND hDlg, LPWSTR pszUninstallCommand, LPWSTR pszUninstallParam )
+{
+	if( MessageBoxW( hDlg, L"Uninstall My Plug-in?", L"My Plug-in", MB_YESNO ) != IDYES )  return UNINSTALL_FALSE;
+	EraseProfile();   // delete the settings
+	return UNINSTALL_SIMPLE_DELETE;   // EmEditor deletes the DLL
+}
+```
+
 ## Version
 
 Supported on Version 3.00 or later. However, the return value UNINSTALL\_RUN\_COMMAND and pszUninstallCommand parameter and pszUninstallParam parameter are supported on Version 6.00 or later.

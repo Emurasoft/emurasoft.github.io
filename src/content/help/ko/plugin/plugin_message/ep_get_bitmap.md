@@ -33,3 +33,5 @@ EmEditor 프레임 창의 창 핸들 또는 플러그 인 설정 대화 상자�
 ## 반환 값
 
 요청된 크기와 색 농도에 대한 비트맵 리소스 ID를 반환해야 합니다. 반환 값이 0이면 EmEditor는 GetBitmapID 내보내기 함수를 사용하여 작은 16색 비트맵을 가져옵니다.
+
+[프레임워크](../framework/index)를 사용하는 경우에는 이 메시지를 처리하지 마십시오. 대신 클래스에서 `_IDB_BITMAP`, `_IDB_16C_24`, `_IDB_TRUE_...`을(를) 설정하십시오. 자세한 내용은 [CETLFrame 멤버 변수](../member_variables/index)를 참조하십시오.

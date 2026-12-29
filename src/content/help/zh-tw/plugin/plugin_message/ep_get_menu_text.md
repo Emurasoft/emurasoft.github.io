@@ -30,3 +30,5 @@ EmEditor 框架視窗或對話方塊的視窗控制代碼。這個值可以是 N
 ## 備註
 
 當 [GetMenuTextID](../exports/index) 匯出函式返回零時，EmEditor 會傳送這個訊息。
+
+如果使用[框架](../framework/index)，則無需處理此訊息，只需在類別中設定 `_IDS_MENU`。請參閱[所需的成員變數](../member_variables/index)。

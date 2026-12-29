@@ -30,3 +30,5 @@ NULL 문자를 포함하여 버퍼에 복사할 최대 문자 수를 지정합�
 ## 참고
 
 [GetMenuTextID](../exports/index) 내보내기 함수가 0을 반환하면 EmEditor는 이 메시지를 보냅니다.
+
+[프레임워크](../framework/index)를 사용하는 경우에는 이 메시지를 처리하지 마십시오. 대신 클래스에서 `_IDS_MENU`을(를) 설정하십시오. 자세한 내용은 [CETLFrame 멤버 변수](../member_variables/index)를 참조하십시오.

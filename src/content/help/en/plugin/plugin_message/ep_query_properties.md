@@ -19,3 +19,5 @@ The window handle of the Plug-ins Settings dialog box, or the window handle to t
 
 You must return TRUE if the properties are available, or FALSE if the
 properties are not available.
+
+If you use the [framework](../framework/index), it calls the function `QueryProperties` of your class when this message comes. For an example, see [Dialog Box for the Properties (Tutorial)](../tutorial/dialog).

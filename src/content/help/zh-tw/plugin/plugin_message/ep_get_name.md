@@ -30,3 +30,5 @@ lParam = szName;
 ## 備註
 
 定義了 \_UNICODE 時，EP\_GET\_NAME 被定義為 EP\_GET\_NAMEW (szName 為 LPWSTR)，否則被定義為 EP\_GET\_NAMEA (szName 為 LPSTR)。EmEditor 先傳送 EP\_GET\_NAMEW，如果外掛程式沒有返回名稱，再傳送 EP\_GET\_NAMEA。
+
+如果使用[框架](../framework/index)，則無需處理此訊息，只需在類別中設定 `_IDS_NAME`。請參閱[所需的成員變數](../member_variables/index)。
