@@ -1,5 +1,7 @@
 # Structures
 
+For examples, see the pages of the [inline functions](../macro/index) that use the structures. Set all members to 0 before you use a structure, and set `cbSize` if it has this member.
+
 | Structure | Description |
 | --- | --- |
 | [ACTIVE\_STRING\_INFO](active_string_info) | Used by [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) message. |

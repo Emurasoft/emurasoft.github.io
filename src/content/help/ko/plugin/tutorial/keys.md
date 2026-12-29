@@ -63,3 +63,4 @@ BOOL PreTranslateMessage( HWND hwndView, MSG* pMsg );
 - [EP\_PRE\_TRANSLATE\_MSG](../plugin_message/ep_pre_translate_msg)
 - [입력한 문자에 반응하기 (튜토리얼)](typing)
 - [Editor\_KeyboardProp](../macro/editor_keyboardprop)
+- [플러그 인 하나에 여러 명령 넣기 (튜토리얼)](several_commands)

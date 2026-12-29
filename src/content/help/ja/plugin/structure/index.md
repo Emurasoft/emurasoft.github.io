@@ -1,5 +1,7 @@
 # 構造体
 
+使用例については、これらの構造体を使用する[インライン関数](../macro/index)のページを参照してください。構造体を使用する前に、すべてのメンバーを 0 に設定し、`cbSize` メンバーがある場合はその値も設定してください。
+
 | 構造体 | 説明 |
 | --- | --- |
 | [ACTIVE\_STRING\_INFO](active_string_info) | [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) メッセージで使用します。 |

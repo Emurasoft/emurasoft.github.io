@@ -35,3 +35,4 @@
 - [宏参考](../macro/index)
 - [从宏到插件 (教程)](tutorial/from_macro)
 - [示例插件](samples)
+- [插件常见问题](faq)

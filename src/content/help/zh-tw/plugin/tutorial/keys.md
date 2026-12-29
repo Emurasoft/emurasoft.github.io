@@ -63,3 +63,4 @@ BOOL PreTranslateMessage( HWND hwndView, MSG* pMsg );
 - [EP\_PRE\_TRANSLATE\_MSG](../plugin_message/ep_pre_translate_msg)
 - [回應輸入的字元 (教學)](typing)
 - [Editor\_KeyboardProp](../macro/editor_keyboardprop)
+- [在一個外掛程式中提供多個命令 (教學)](several_commands)

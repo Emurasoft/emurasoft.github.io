@@ -79,3 +79,4 @@ The framework uses `EVENT_CREATE` and `EVENT_CLOSE` itself, so your class does n
 - [Handling Keys (Tutorial)](keys)
 - [Reliable Plug-ins (Tutorial)](reliable)
 - [Order of the Events (Tutorial)](event_order)
+- [Timers and Delayed Work (Tutorial)](timer)

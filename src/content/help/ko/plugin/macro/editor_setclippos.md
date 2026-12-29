@@ -20,6 +20,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 클립보드 기록에서의 새 위치입니다. 메시지가 실패하면 반환 값은 -1입니다.
 
+## 예시
+
+다음 예시는 클립보드 기록의 두 번째 항목을 삽입합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( Editor_SetClipPos( hwndView, 1 ) == 1 ){   // 첫 번째 항목은 0
+		Editor_ExecCommand( hwndView, EEID_PASTE_HISTORY );
+	}
+}
+```
+
 ## 버전
 
 EmEditor 버전 9.00 이상에서 지원됩니다.

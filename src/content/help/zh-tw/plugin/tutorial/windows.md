@@ -49,3 +49,4 @@ CMyFrame* pFrame = static_cast<CMyFrame*>( GetFrame( hwnd ) );
 - [框架函式](../framework/index)
 - [回應事件 (教學)](events)
 - [儲存設定 (教學)](settings)
+- [外掛程式參考的用語](../terms)

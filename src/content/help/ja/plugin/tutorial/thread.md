@@ -81,3 +81,5 @@ std::atomic<bool> m_bStop{ false };
 - [イベントに応答する (チュートリアル)](events)
 - [文書とファイルを処理する (チュートリアル)](documents)
 - [ほかのプログラムを実行する (チュートリアル)](external_program)
+- [タイマーで処理を遅らせる、繰り返す (チュートリアル)](timer)
+- [Web サービスを使用する (チュートリアル)](web_service)

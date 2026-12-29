@@ -16,6 +16,7 @@
 | 插入编号 | [`Editor_Numbering`](../macro/editor_numbering) |
 | 对行进行排序 | [`Editor_Sort`](../macro/editor_sort) |
 | 删除重复行或为其添加书签 | [`Editor_ManageDuplicates`](../macro/editor_manageduplicates) |
+| 读取或添加剪贴板历史记录中的文本 | [`Editor_GetClip`](../macro/editor_getclip)、[`Editor_InsertClip`](../macro/editor_insertclip) |
 
 ## 光标和选区
 

@@ -39,6 +39,27 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値は、テキストを取得するために必要な pszBuf バッファーのサイズ (終端の NULL 文字を含めた文字数) です。メッセージが失敗すると、戻り値は -1 です。
 
+## 例
+
+次の例では、クリップボード履歴のすべての項目を \[アウトプット\] バーに出力します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring strAll;
+	for( UINT i = 0; ; i++ ){
+		UINT nFlags = 0;
+		const UINT nSize = Editor_GetClip( hwndView, NULL, 0, i, &nFlags );   // 項目のサイズ
+		if( nSize == (UINT)-1 )  break;   // これ以上項目はない
+		std::vector<WCHAR> buf( nSize );
+		nFlags = 0;
+		Editor_GetClip( hwndView, buf.data(), nSize, i, &nFlags );
+		strAll += std::to_wstring( i ) + L": " + buf.data() + L"\r\n";
+	}
+	Editor_OutputString( hwndView, strAll.c_str(), FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+}
+```
+
 ## バージョン
 
 Version 9.00 以上で利用できます。

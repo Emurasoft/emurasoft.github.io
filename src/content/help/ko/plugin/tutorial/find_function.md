@@ -16,6 +16,7 @@
 | 번호 삽입 | [`Editor_Numbering`](../macro/editor_numbering) |
 | 줄 정렬 | [`Editor_Sort`](../macro/editor_sort) |
 | 중복 줄 삭제 또는 중복 줄에 책갈피 설정 | [`Editor_ManageDuplicates`](../macro/editor_manageduplicates) |
+| 클립보드 기록의 텍스트 읽기 또는 추가 | [`Editor_GetClip`](../macro/editor_getclip), [`Editor_InsertClip`](../macro/editor_insertclip) |
 
 ## 커서와 선택 영역
 

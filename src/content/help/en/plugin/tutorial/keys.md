@@ -63,3 +63,4 @@ If your plug-in has a window with controls in a custom bar, this function is als
 - [EP\_PRE\_TRANSLATE\_MSG](../plugin_message/ep_pre_translate_msg)
 - [Responding to Typed Characters (Tutorial)](typing)
 - [Editor\_KeyboardProp](../macro/editor_keyboardprop)
+- [Several Commands in One Plug-in (Tutorial)](several_commands)

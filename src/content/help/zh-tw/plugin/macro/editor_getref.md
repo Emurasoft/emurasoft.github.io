@@ -19,3 +19,19 @@ int Editor_GetRef( HWND hwnd, ATOM atom );
 ## 返回值
 
 返回值是一個指定外掛程式的參考計數。如果返回值小於或等於零，指定的外掛程式可以安全地從 EmEditor 卸載。
+
+## 範例
+
+以下範例會顯示 **字數統計** 外掛程式的參考計數。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const ATOM atom = GlobalAddAtomW( L"WordCount.dll" );
+	if( atom == 0 )  return;
+	WCHAR sz[80];
+	swprintf_s( sz, L"Reference number: %d", Editor_GetRef( hwndView, atom ) );
+	GlobalDeleteAtom( atom );
+	Editor_SetStatusW( hwndView, sz );
+}
+```

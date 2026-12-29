@@ -99,3 +99,4 @@ The window of a toolbar can have any controls, for example a text box or a list.
 - [Editor\_ToolbarOpen](../macro/editor_toolbaropen)
 - [TOOLBAR\_INFO](../structure/toolbar_info)
 - [Name, Icon, and Menu Text (Tutorial)](appearance)
+- [Several Commands in One Plug-in (Tutorial)](several_commands)

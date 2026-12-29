@@ -17,6 +17,19 @@ int Editor_GetClipPos( HWND hwnd );
 
 返回值是剪貼簿記錄中的目前位置。如果訊息失敗，返回值是 -1。
 
+## 範例
+
+以下範例會顯示 **循環貼上** 命令接下來要插入的項目位置。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"Position: %d", Editor_GetClipPos( hwndView ) );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
 ## 支援版本
 
 支援 EmEditor 9.00 或之後的版本。

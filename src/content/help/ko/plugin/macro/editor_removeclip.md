@@ -30,6 +30,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 텍스트가 제거된 클립보드 기록에서의 위치입니다. 메시지가 실패하면 반환 값은 -1입니다.
 
+## 예시
+
+다음 예시는 클립보드 기록의 모든 항목을 삭제합니다. 클립보드 자체는 변경되지 않습니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	while( Editor_RemoveClip( hwndView, 0, SEL_TYPE_CHAR | CI_FLAG_NO_UPDATE_REAL_CLIP ) != (UINT)-1 ){
+	}
+	Editor_SetStatusW( hwndView, L"The Clipboard history is empty." );
+}
+```
+
 ## 버전
 
 EmEditor 버전 9.00 이상에서 지원됩니다.

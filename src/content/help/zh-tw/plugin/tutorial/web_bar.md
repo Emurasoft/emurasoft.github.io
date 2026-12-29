@@ -184,3 +184,4 @@ EmEditor 也有可以顯示文件預覽的外掛程式。請參閱[使用網頁�
 - [自訂列 (教學)](custom_bar)
 - [深色模式和高解析度 (教學)](dark_mode)
 - [回應事件 (教學)](events)
+- [使用 Web 服務 (教學)](web_service)

@@ -31,6 +31,19 @@ Specifies one of the following values. If `iPos` is 0, the contents of the Clipb
 
 The return value is the position in the Clipboard history where the text is removed. If the message fails, the return value is -1.
 
+## Examples
+
+The following example deletes all entries of the Clipboard history. The Clipboard itself does not change.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	while( Editor_RemoveClip( hwndView, 0, SEL_TYPE_CHAR | CI_FLAG_NO_UPDATE_REAL_CLIP ) != (UINT)-1 ){
+	}
+	Editor_SetStatusW( hwndView, L"The Clipboard history is empty." );
+}
+```
+
 ## Version
 
 Supported on EmEditor Version 9.00 or later.

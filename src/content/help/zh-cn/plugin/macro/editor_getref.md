@@ -19,3 +19,19 @@ int Editor_GetRef( HWND hwnd, ATOM atom );
 ## 返回值
 
 返回值是一个指定插件的引用计数。如果返回值小于或等于零，指定的插件能从 EmEditor 上安全卸载。
+
+## 示例
+
+下面的示例显示 **字数统计** 插件的引用计数。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const ATOM atom = GlobalAddAtomW( L"WordCount.dll" );
+	if( atom == 0 )  return;
+	WCHAR sz[80];
+	swprintf_s( sz, L"Reference number: %d", Editor_GetRef( hwndView, atom ) );
+	GlobalDeleteAtom( atom );
+	Editor_SetStatusW( hwndView, sz );
+}
+```

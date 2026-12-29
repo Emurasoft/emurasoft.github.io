@@ -17,6 +17,19 @@ int Editor_GetClipPos( HWND hwnd );
 
 返回值是剪贴板记录中的当前位置。如果消息失败，返回值是 -1。
 
+## 示例
+
+下面的示例显示 **循环剪贴板上的字符串** 命令接下来要插入的条目的位置。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"Position: %d", Editor_GetClipPos( hwndView ) );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
 ## 支持版本
 
 支持 EmEditor 9.00 或之后的版本。

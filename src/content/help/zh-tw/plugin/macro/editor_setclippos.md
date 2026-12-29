@@ -21,6 +21,19 @@ UINT Editor_SetClipPos( HWND hwnd, int iPos );
 
 返回值是剪貼簿記錄中的新位置。如果訊息失敗，返回值是 -1。
 
+## 範例
+
+以下範例會插入剪貼簿歷史記錄的第二個項目。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( Editor_SetClipPos( hwndView, 1 ) == 1 ){   // 第一個項目是 0
+		Editor_ExecCommand( hwndView, EEID_PASTE_HISTORY );
+	}
+}
+```
+
 ## 支援版本
 
 支援 EmEditor 9.00 或之後的版本。

@@ -1,5 +1,7 @@
 # 結構
 
+如需範例，請參閱使用這些結構的[內嵌函式](../macro/index)頁面。使用結構之前，請將所有成員設定為 0；如果結構有 `cbSize` 成員，也請設定該成員。
+
 | 結構 | 說明 |
 | --- | --- |
 | [ACTIVE\_STRING\_INFO](active_string_info) | 用於 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 訊息。 |

@@ -81,3 +81,5 @@ std::atomic<bool> m_bStop{ false };
 - [이벤트 처리 (튜토리얼)](events)
 - [문서와 파일 다루기 (튜토리얼)](documents)
 - [다른 프로그램 실행 (튜토리얼)](external_program)
+- [타이머와 지연 실행 (튜토리얼)](timer)
+- [웹 서비스 사용 (튜토리얼)](web_service)

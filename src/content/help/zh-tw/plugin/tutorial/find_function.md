@@ -16,6 +16,7 @@
 | 插入編號 | [`Editor_Numbering`](../macro/editor_numbering) |
 | 排序行 | [`Editor_Sort`](../macro/editor_sort) |
 | 刪除重複行或將其加入書籤 | [`Editor_ManageDuplicates`](../macro/editor_manageduplicates) |
+| 讀取或新增剪貼簿歷史記錄中的文字 | [`Editor_GetClip`](../macro/editor_getclip), [`Editor_InsertClip`](../macro/editor_insertclip) |
 
 ## 游標和選取範圍
 

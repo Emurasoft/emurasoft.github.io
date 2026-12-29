@@ -21,6 +21,19 @@ UINT Editor_SetClipPos( HWND hwnd, int iPos );
 
 返回值是剪贴板记录中的新位置。如果消息失败，返回值是 -1。
 
+## 示例
+
+下面的示例插入剪贴板历史记录的第二个条目。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( Editor_SetClipPos( hwndView, 1 ) == 1 ){   // 第一个条目为 0
+		Editor_ExecCommand( hwndView, EEID_PASTE_HISTORY );
+	}
+}
+```
+
 ## 支持版本
 
 支持 EmEditor 9.00 或之后的版本。

@@ -60,3 +60,4 @@ To replace one string with another, the function [`Editor_FindReplace`](../macro
 - [Editor\_GetSelTextW](../macro/editor_getseltextw)
 - [Undo and Many Changes (Tutorial)](undo)
 - [Useful Helper Functions (Tutorial)](helpers)
+- [Clipboard and Clipboard History (Tutorial)](clipboard)

@@ -184,3 +184,4 @@ EmEditor also has a plug-in that shows a preview of the document. See [To Use We
 - [Custom Bar (Tutorial)](custom_bar)
 - [Dark Mode and High Resolutions (Tutorial)](dark_mode)
 - [Responding to Events (Tutorial)](events)
+- [Using a Web Service (Tutorial)](web_service)

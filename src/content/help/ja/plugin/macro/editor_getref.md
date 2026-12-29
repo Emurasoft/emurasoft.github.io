@@ -19,3 +19,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 ## 戻り値
 
 指定するプラグインの参照数を返します。戻り値が 0 以下の場合は、安全に、指定するプラグインを EmEditor からアンロードできることを示します。
+
+## 例
+
+次の例では、\[単語数\] プラグインの参照数を表示します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const ATOM atom = GlobalAddAtomW( L"WordCount.dll" );
+	if( atom == 0 )  return;
+	WCHAR sz[80];
+	swprintf_s( sz, L"Reference number: %d", Editor_GetRef( hwndView, atom ) );
+	GlobalDeleteAtom( atom );
+	Editor_SetStatusW( hwndView, sz );
+}
+```

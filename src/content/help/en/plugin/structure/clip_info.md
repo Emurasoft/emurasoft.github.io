@@ -43,7 +43,7 @@ Specifies one of the following values.
 | CI\_REMOVE\_CLIP | Removes text at the specified position in the Clipboard history. |
 | CI\_GET\_CLIP\_POS | Retrieves the current position in the Clipboard history. |
 | CI\_SET\_CLIP\_POS | Sets the current position in the Clipboard history. |
-| CI\_ROTATE\_CLIP | Rotates the Clipboard history. If `iPos` is positive, the first item moves to the end. If `iPos` is negative (for instance, (UINT)-1), the last item moves to the beginning. |
+| CI\_ROTATE\_CLIP | Rotates the Clipboard history. If `iPos` is positive, the first item moves to the end. If `iPos` is negative (for instance, (UINT)-1), the last item moves to the beginning. In Version 26.5.3 and earlier, CI\_ROTATE\_CLIP damages the text of the entry that moves. Use CI\_MOVE\_CLIP instead. |
 | CI\_MOVE\_CLIP | Moves the specified position in the Clipboard history to another position. Supported on Version 20.1 or later. |
 | CI\_GET\_CLIP\_TYPE | Retrieves the Clipboard format at the specified position in the `nFlags` field without retrieving the text. Supported on Version 22.0 or later. |
 | CI\_CLIP\_AVAILABLE | Returns TRUE if text is available at the specified position in the Clipboard history. If `nFlags` includes CI\_FLAG\_HTML, returns TRUE if HTML text is available. If the position does not exist, returns -1, so compare the return value with TRUE. Supported on Version 21.0 or later. |

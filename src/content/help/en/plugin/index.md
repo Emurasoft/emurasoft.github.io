@@ -10,6 +10,8 @@ If you are new to plug-ins, start with [Plug-in Tutorials](tutorial/index). [Plu
 :maxdepth: 1
 tutorial/index
 plugin_or_macro
+faq
+terms
 ```
 
 ## Reference

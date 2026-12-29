@@ -151,3 +151,4 @@ EmEditor does not respond while this function waits. If the program needs more t
 - [Displaying Messages and Results (Tutorial)](output)
 - [Running Commands and Macros (Tutorial)](commands)
 - [Editor\_OutputProcess](../macro/editor_outputprocess)
+- [Using a Web Service (Tutorial)](web_service)

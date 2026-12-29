@@ -40,6 +40,27 @@ UINT Editor_GetClip( HWND hwnd, LPWSTR pszBuf, UINT cchBuf, UINT iPos, UINT* pnF
 
 返回值是 pszBuf 緩衝區大小， 用包括終止空字元在內的需要接收文字的字元數表示。如果訊息不成功，返回值是 -1。
 
+## 範例
+
+以下範例會將剪貼簿歷史記錄的所有項目寫入 **輸出** 列。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring strAll;
+	for( UINT i = 0; ; i++ ){
+		UINT nFlags = 0;
+		const UINT nSize = Editor_GetClip( hwndView, NULL, 0, i, &nFlags );   // 項目的大小
+		if( nSize == (UINT)-1 )  break;   // 沒有其他項目
+		std::vector<WCHAR> buf( nSize );
+		nFlags = 0;
+		Editor_GetClip( hwndView, buf.data(), nSize, i, &nFlags );
+		strAll += std::to_wstring( i ) + L": " + buf.data() + L"\r\n";
+	}
+	Editor_OutputString( hwndView, strAll.c_str(), FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+}
+```
+
 ## 支援版本
 
 支援 EmEditor 9.00 或之後的版本。

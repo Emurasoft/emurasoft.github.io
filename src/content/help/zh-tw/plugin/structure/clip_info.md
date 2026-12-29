@@ -42,7 +42,7 @@ typedef struct _CLIP_INFO {
 | CI\_REMOVE\_CLIP | 在剪貼簿歷史記錄中的指定位置處刪除文字。 |
 | CI\_GET\_CLIP\_POS | 在剪貼簿歷史記錄中檢索目前的位置。 |
 | CI\_SET\_CLIP\_POS | 在剪貼簿歷史記錄中設定目前的位置。 |
-| CI\_ROTATE\_CLIP | 輪換剪貼簿歷史記錄。如果 `iPos` 為正值，第一個項目會移到末尾。如果 `iPos` 為負值 (例如 (UINT)-1)，最後一個項目會移到開頭。 |
+| CI\_ROTATE\_CLIP | 輪換剪貼簿歷史記錄。如果 `iPos` 為正值，第一個項目會移到末尾。如果 `iPos` 為負值 (例如 (UINT)-1)，最後一個項目會移到開頭。在 26.5.3 和更早的版本中，CI\_ROTATE\_CLIP 會損壞被移動項目的文字。請改用 CI\_MOVE\_CLIP。 |
 | CI\_MOVE\_CLIP | 把剪貼簿歷史記錄中的指定位置移動到另一個位置。支援 20.1 或之後的版本。 |
 | CI\_GET\_CLIP\_TYPE | 在 `nFlags` 欄位中檢索指定位置的剪貼簿格式，而不檢索文字。支援 22.0 或之後的版本。 |
 | CI\_CLIP\_AVAILABLE | 如果剪貼簿歷史記錄中的指定位置有可用的文字，則返回 TRUE。如果 `nFlags` 包含 CI\_FLAG\_HTML，則在有可用的 HTML 文字時返回 TRUE。如果該位置不存在，則返回 -1，因此請將返回值與 TRUE 比較。支援 21.0 或之後的版本。 |

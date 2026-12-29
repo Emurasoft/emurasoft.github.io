@@ -10,6 +10,8 @@ C++ プログラミング言語を使って、EmEditor の機能を拡張でき�
 :maxdepth: 1
 tutorial/index
 plugin_or_macro
+faq
+terms
 ```
 
 ## リファレンス

@@ -16,6 +16,7 @@ This page lists the functions of the Plug-in Reference by task. {{win}}
 | Insert numbers | [`Editor_Numbering`](../macro/editor_numbering) |
 | Sort lines | [`Editor_Sort`](../macro/editor_sort) |
 | Delete or bookmark duplicate lines | [`Editor_ManageDuplicates`](../macro/editor_manageduplicates) |
+| Read or add texts in the Clipboard history | [`Editor_GetClip`](../macro/editor_getclip), [`Editor_InsertClip`](../macro/editor_insertclip) |
 
 ## Cursor and Selection
 

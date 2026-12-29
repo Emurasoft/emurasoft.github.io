@@ -10,6 +10,8 @@ C++ 프로그래밍 언어를 사용하여 EmEditor 기능을 확장하는 플�
 :maxdepth: 1
 tutorial/index
 plugin_or_macro
+faq
+terms
 ```
 
 ## 참조 자료

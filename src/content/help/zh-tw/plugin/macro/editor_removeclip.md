@@ -31,6 +31,19 @@ UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 返回值是剪貼簿記錄上文字被刪除的位置。如果訊息沒有成功，返回值是 -1。
 
+## 範例
+
+以下範例會刪除剪貼簿歷史記錄的所有項目。剪貼簿本身的內容不變。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	while( Editor_RemoveClip( hwndView, 0, SEL_TYPE_CHAR | CI_FLAG_NO_UPDATE_REAL_CLIP ) != (UINT)-1 ){
+	}
+	Editor_SetStatusW( hwndView, L"The Clipboard history is empty." );
+}
+```
+
 ## 支援版本
 
 支援 EmEditor 9.00 或之後的版本。

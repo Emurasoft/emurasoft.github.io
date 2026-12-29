@@ -20,6 +20,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 クリップボード履歴の新しい位置を返します。失敗すると、戻り値は -1 です。
 
+## 例
+
+次の例では、クリップボード履歴の 2 番目の項目を挿入します。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	if( Editor_SetClipPos( hwndView, 1 ) == 1 ){   // 最初の項目は 0
+		Editor_ExecCommand( hwndView, EEID_PASTE_HISTORY );
+	}
+}
+```
+
 ## バージョン
 
 EmEditor Version 9.00 以上で利用できます。

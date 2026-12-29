@@ -28,6 +28,7 @@ selections
 search
 undo
 mark_text
+clipboard
 csv
 table
 large_files
@@ -49,6 +50,7 @@ dropped_files
 :maxdepth: 1
 events
 event_order
+timer
 typing
 keys
 ```
@@ -58,9 +60,11 @@ keys
 ```{toctree}
 :maxdepth: 1
 commands
+several_commands
 messages
 output
 external_program
+web_service
 windows
 settings
 editor_settings

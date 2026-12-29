@@ -1,5 +1,7 @@
 # 结构
 
+有关示例，请参阅使用这些结构的[内联函数](../macro/index)的页面。使用结构之前，请将所有成员设置为 0；如果结构有 `cbSize` 成员，还要设置该成员。
+
 | 结构 | 说明 |
 | --- | --- |
 | [ACTIVE\_STRING\_INFO](active_string_info) | 用于 [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 消息。 |

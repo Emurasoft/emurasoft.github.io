@@ -31,6 +31,19 @@ UINT Editor_RemoveClip( HWND hwnd, UINT iPos, UINT nFlags );
 
 返回值是剪贴板记录上文本被删除的位置。如果消息没有成功，返回值是 -1。
 
+## 示例
+
+下面的示例删除剪贴板历史记录的所有条目。剪贴板本身的内容不变。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	while( Editor_RemoveClip( hwndView, 0, SEL_TYPE_CHAR | CI_FLAG_NO_UPDATE_REAL_CLIP ) != (UINT)-1 ){
+	}
+	Editor_SetStatusW( hwndView, L"The Clipboard history is empty." );
+}
+```
+
 ## 支持版本
 
 支持 EmEditor 9.00 或之后的版本。

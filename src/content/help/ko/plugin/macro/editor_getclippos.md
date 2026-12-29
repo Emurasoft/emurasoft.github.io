@@ -16,6 +16,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 클립보드 기록에서의 현재 위치입니다. 메시지가 실패하면 반환 값은 -1입니다.
 
+## 예시
+
+다음 예시는 **클립보드 링 순환** 명령이 다음에 삽입할 항목의 위치를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	WCHAR sz[80];
+	swprintf_s( sz, L"Position: %d", Editor_GetClipPos( hwndView ) );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
 ## 버전
 
 EmEditor 버전 9.00 이상에서 지원됩니다.

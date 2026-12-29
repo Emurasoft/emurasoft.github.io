@@ -10,6 +10,8 @@
 :maxdepth: 1
 tutorial/index
 plugin_or_macro
+faq
+terms
 ```
 
 ## 参考

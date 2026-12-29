@@ -30,6 +30,19 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 
 戻り値はテキストが消去されたクリップボード履歴にある位置です。失敗すると、戻り値は -1 です。
 
+## 例
+
+次の例では、クリップボード履歴のすべての項目を削除します。クリップボード自体の内容は変わりません。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	while( Editor_RemoveClip( hwndView, 0, SEL_TYPE_CHAR | CI_FLAG_NO_UPDATE_REAL_CLIP ) != (UINT)-1 ){
+	}
+	Editor_SetStatusW( hwndView, L"The Clipboard history is empty." );
+}
+```
+
 ## バージョン
 
 Version 9.00 以上で利用できます。

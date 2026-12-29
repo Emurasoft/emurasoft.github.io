@@ -1,5 +1,7 @@
 # Messages
 
+In C++, the [inline functions](../macro/index) send most of these messages for you. Each page has a link to its function, and the pages of most functions have an example.
+
 | Message | Description |
 | --- | --- |
 | [EE\_ADD\_REF](ee_add_ref) | Increments the reference number of the plug-in. |

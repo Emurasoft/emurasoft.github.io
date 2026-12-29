@@ -36,6 +36,25 @@ UINT Editor_InsertClip( HWND hwnd, LPCWSTR pszText, UINT iPos, UINT nFlags );
 
 返回值是剪贴板记录上的新文本被插入的位置处。如果消息失败，返回值是 -1。
 
+## 示例
+
+下面的示例将所选文本添加到剪贴板历史记录的末尾。剪贴板本身的内容不变。
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetSelTextW( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // 没有选择任何内容
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetSelTextW( hwndView, nSize, buf.data() );
+	const UINT iPos = Editor_InsertClip( hwndView, buf.data(), (UINT)-1, SEL_TYPE_CHAR );   // -1：最后一个条目之后
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"Added as entry %u.", iPos );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
 ## 支持版本
 
 支持 EmEditor 9.00 或之后的版本。

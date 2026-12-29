@@ -70,3 +70,4 @@ In a large file, lines and columns can be greater than 2 billion. Use the types 
 - [Editor\_GetCaretPos](../macro/editor_getcaretpos)
 - [POINT\_PTR](../structure/point_ptr)
 - [Working with Selections (Tutorial)](selections)
+- [Terms in the Plug-in Reference](../terms)

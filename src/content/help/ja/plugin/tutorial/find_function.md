@@ -16,6 +16,7 @@
 | 番号を挿入する | [`Editor_Numbering`](../macro/editor_numbering) |
 | 行を並べ替える | [`Editor_Sort`](../macro/editor_sort) |
 | 重複行を削除する、ブックマークする | [`Editor_ManageDuplicates`](../macro/editor_manageduplicates) |
+| クリップボード履歴の文字列を取得する、追加する | [`Editor_GetClip`](../macro/editor_getclip)、[`Editor_InsertClip`](../macro/editor_insertclip) |
 
 ## カーソルと選択範囲
 

@@ -81,3 +81,5 @@ std::atomic<bool> m_bStop{ false };
 - [响应事件 (教程)](events)
 - [处理文档和文件 (教程)](documents)
 - [运行其他程序 (教程)](external_program)
+- [计时器和延迟执行 (教程)](timer)
+- [使用 Web 服务 (教程)](web_service)

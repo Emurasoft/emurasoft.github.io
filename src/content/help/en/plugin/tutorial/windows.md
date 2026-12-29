@@ -49,3 +49,4 @@ A user can remove or turn off a plug-in while EmEditor is running. Close your wi
 - [Framework Functions](../framework/index)
 - [Responding to Events (Tutorial)](events)
 - [Saving Settings (Tutorial)](settings)
+- [Terms in the Plug-in Reference](../terms)

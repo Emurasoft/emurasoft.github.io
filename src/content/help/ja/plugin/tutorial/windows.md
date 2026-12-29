@@ -49,3 +49,4 @@ CMyFrame* pFrame = static_cast<CMyFrame*>( GetFrame( hwnd ) );
 - [フレームワークの関数](../framework/index)
 - [イベントに応答する (チュートリアル)](events)
 - [設定を保存する (チュートリアル)](settings)
+- [プラグイン リファレンスの用語](../terms)

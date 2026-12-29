@@ -35,6 +35,25 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 새 텍스트가 삽입된 클립보드 기록에서의 위치입니다. 메시지가 실패하면 반환 값은 -1입니다.
 
+## 예시
+
+다음 예시는 선택한 텍스트를 클립보드 기록의 끝에 추가합니다. 클립보드 자체는 변경되지 않습니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const UINT_PTR nSize = Editor_GetSelTextW( hwndView, 0, NULL );
+	if( nSize <= 1 )  return;   // 선택한 텍스트가 없음
+	std::vector<WCHAR> buf( nSize );
+	Editor_GetSelTextW( hwndView, nSize, buf.data() );
+	const UINT iPos = Editor_InsertClip( hwndView, buf.data(), (UINT)-1, SEL_TYPE_CHAR );   // -1: 마지막 항목의 뒤
+
+	WCHAR sz[80];
+	swprintf_s( sz, L"Added as entry %u.", iPos );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
+
 ## 버전
 
 EmEditor 버전 9.00 이상에서 지원됩니다.

@@ -39,6 +39,27 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 
 반환 값은 종료 NULL을 포함하여 텍스트를 받는 데 필요한 pszBuf 버퍼의 크기(문자 단위)입니다. 메시지가 실패하면 반환 값은 -1입니다.
 
+## 예시
+
+다음 예시는 클립보드 기록의 모든 항목을 **출력** 모음에 씁니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring strAll;
+	for( UINT i = 0; ; i++ ){
+		UINT nFlags = 0;
+		const UINT nSize = Editor_GetClip( hwndView, NULL, 0, i, &nFlags );   // 항목의 크기
+		if( nSize == (UINT)-1 )  break;   // 더 이상 항목이 없음
+		std::vector<WCHAR> buf( nSize );
+		nFlags = 0;
+		Editor_GetClip( hwndView, buf.data(), nSize, i, &nFlags );
+		strAll += std::to_wstring( i ) + L": " + buf.data() + L"\r\n";
+	}
+	Editor_OutputString( hwndView, strAll.c_str(), FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+}
+```
+
 ## 버전
 
 EmEditor 버전 9.00 이상에서 지원됩니다.

@@ -35,3 +35,4 @@
 - [巨集參考](../macro/index)
 - [從巨集到外掛程式 (教學)](tutorial/from_macro)
 - [範例外掛程式](samples)
+- [外掛程式的常見問題](faq)

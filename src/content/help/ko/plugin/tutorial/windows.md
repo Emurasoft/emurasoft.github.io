@@ -49,3 +49,4 @@ CMyFrame* pFrame = static_cast<CMyFrame*>( GetFrame( hwnd ) );
 - [프레임워크 함수](../framework/index)
 - [이벤트 처리 (튜토리얼)](events)
 - [설정 저장 (튜토리얼)](settings)
+- [플러그 인 참조의 용어](../terms)

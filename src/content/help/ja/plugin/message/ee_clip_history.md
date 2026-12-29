@@ -21,6 +21,8 @@ lParam = (LPARAM) (CLIP_INFO*) pCI;
 CI\_INSERT\_CLIP の場合、戻り値は、新しいテキストが入力されたクリップボード履歴の位置になります。nAction パラメーターが CI\_REMOVE\_CLIP の場合、戻り値は、テキストが削除されたクリップボード履歴の位置になります。nAction パラメーターが CI\_GET\_CLIP\_POS の場合、戻り値はクリップボード履歴の現在の位置になります。もし nAction パラメーターが CI\_SET\_CLIP\_POS の場合、戻り値はクリップボード履歴の新しい位置になります (位置は最後の項目までに制限されます)。もし
 nAction パラメーターが CI\_ROTATE\_CLIP の場合、戻り値は 1 になります。iPos が正の値の場合は最初の項目が最後に移動し、負の値の場合は最後の項目が先頭に移動します。nAction パラメーターが CI\_MOVE\_CLIP の場合、戻り値は 1 になります。nAction パラメーターが CI\_GET\_CLIP\_TYPE の場合、戻り値は TRUE になり、nFlags フィールドに選択の種類が格納されます。nAction パラメーターが CI\_CLIP\_AVAILABLE の場合、指定した位置のテキストが利用可能なら TRUE を、利用可能でなければ FALSE を、位置が存在しなければ -1 を返します。戻り値は TRUE と比較してください。
 
+Version 26.5.3 以前では、CI\_ROTATE\_CLIP を使用すると、移動する項目の文字列が壊れます。代わりに CI\_MOVE\_CLIP を使用してください。
+
 ## バージョン
 
 Version 9.00 以上で利用できます。

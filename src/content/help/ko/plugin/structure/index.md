@@ -1,5 +1,7 @@
 # 구조체
 
+예시는 이 구조체를 사용하는 [인라인 함수](../macro/index)의 페이지를 참조하십시오. 구조체를 사용하기 전에 모든 멤버를 0으로 설정하고, `cbSize` 멤버가 있으면 그 값도 설정하십시오.
+
 | 구조체 | 설명 |
 | --- | --- |
 | [ACTIVE\_STRING\_INFO](active_string_info) | [EE\_GET\_ACTIVE\_STRING](../message/ee_get_active_string) 메시지에서 사용됩니다. |

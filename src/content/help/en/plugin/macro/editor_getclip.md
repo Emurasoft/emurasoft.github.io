@@ -40,6 +40,27 @@ Pointer to a variable that is filled with the actual Clipboard format. This poin
 
 The return value is the size of the pszBuf buffer in characters needed to receive the text including the terminating NULL. If the message fails, the return value is -1.
 
+## Examples
+
+The following example writes all entries of the Clipboard history to the **Output** bar.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	std::wstring strAll;
+	for( UINT i = 0; ; i++ ){
+		UINT nFlags = 0;
+		const UINT nSize = Editor_GetClip( hwndView, NULL, 0, i, &nFlags );   // the size of the entry
+		if( nSize == (UINT)-1 )  break;   // no more entries
+		std::vector<WCHAR> buf( nSize );
+		nFlags = 0;
+		Editor_GetClip( hwndView, buf.data(), nSize, i, &nFlags );
+		strAll += std::to_wstring( i ) + L": " + buf.data() + L"\r\n";
+	}
+	Editor_OutputString( hwndView, strAll.c_str(), FLAG_OPEN_OUTPUT | FLAG_CLEAR_OUTPUT );
+}
+```
+
 ## Version
 
 Supported on EmEditor Version 9.00 or later.

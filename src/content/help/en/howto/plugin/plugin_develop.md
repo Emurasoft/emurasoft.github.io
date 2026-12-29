@@ -7,3 +7,4 @@ To start, see [Your First Plug-in (Tutorial)](../../plugin/tutorial/first_plugin
 ## See Also
 
 - [Plug-in Reference](../../plugin/index)
+- [Frequently Asked Questions about Plug-ins](../../plugin/faq)

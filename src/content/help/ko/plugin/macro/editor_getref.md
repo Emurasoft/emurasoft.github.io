@@ -19,3 +19,19 @@ EmEditor의 보기 또는 프레임의 창 핸들을 지정합니다.
 ## 반환 값
 
 반환 값은 지정한 플러그 인의 참조 수입니다. 반환 값이 0 이하이면 지정한 플러그 인을 EmEditor에서 안전하게 언로드할 수 있습니다.
+
+## 예시
+
+다음 예시는 **단어 개수** 플러그 인의 참조 수를 표시합니다.
+
+```cpp
+void CMyFrame::OnCommand( HWND hwndView )
+{
+	const ATOM atom = GlobalAddAtomW( L"WordCount.dll" );
+	if( atom == 0 )  return;
+	WCHAR sz[80];
+	swprintf_s( sz, L"Reference number: %d", Editor_GetRef( hwndView, atom ) );
+	GlobalDeleteAtom( atom );
+	Editor_SetStatusW( hwndView, sz );
+}
+```
