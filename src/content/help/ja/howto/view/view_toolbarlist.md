@@ -5,6 +5,7 @@
 |     |     |
 | --- | --- |
 | ![](../../images/filenew.webp)[Textを新規作成](../../cmd/file/file_new) | 新規に Text ファイルを作成します。 |
+| ![](../../images/filenew.webp)[新規作成 (ポップアップ メニュー)](../../cmd/file/new_config_popup) | ポップアップ メニューを表示して指定する構成で新規にファイルを作成します。 |
 | ![](../../images/fileopen.webp)[開く](../../cmd/file/file_open) | 既存のファイルを開きます。 |
 | ![](../../images/filecloseopen.webp)[閉じて開く](../../cmd/file/file_close_open) | ファイルを閉じてから既存のファイルを開きます。 |
 | ![](../../images/filesave.webp)[上書き保存](../../cmd/file/file_save) | ファイルを保存します。 |
@@ -48,6 +49,7 @@
 | ![](../../images/duplicateline.webp)[行の2重化](../../cmd/insert/duplicate_line) | カーソルのある論理行全体を 2 重化します。 |
 | ![](../../images/insertcontrol.webp)[特殊文字を入力](../../cmd/insert/insert_control) | 特殊文字を入力します。 |
 | ![](../../images/marks.webp)[記号](../../cmd/view/view_marks) | 改行コード/EOF/タブ記号の表示/非表示を切り替えます。 |
+| ![](../../images/marks.webp)[すべての記号](../../cmd/view/view_all_marks) | すべての記号の表示/非表示を切り替えます。 |
 | ![](../../images/editcomment.webp)[コメント](../../cmd/convert/edit_comment) | 選択範囲をコメントにします。 |
 | ![](../../images/edituncomment.webp)[コメント解除](../../cmd/convert/edit_uncomment) | 選択範囲のコメント記号を削除します。 |
 | ![](../../images/indent.webp)[インデント](../../cmd/convert/indent) | 選択範囲の行インデントを増やします。 |
@@ -109,6 +111,13 @@
 | ![](../../images/deleteduplicatelines_advanced.webp)[重複行の削除/ブックマーク(高度)](../../cmd/sort/delete_duplicate_advanced) | ダイアログ ボックスを表示して設定を指定し、選択範囲または文書全体から重複行を削除します。 |
 | ![](../../images/join_csv.webp)[CSVの結合](../../cmd/csv/join_csv) | 2個のCSV文書を結合します。 |
 | ![](../../images/extract_columns.webp)[列を抽出](../../cmd/csv/extract_columns) | 現在のCSV文書から指定する列を抽出します。 |
+| ![](../../images/cell_selection_mode.webp)[セル選択モード](../../cmd/csv/csv_cell_mode) | CSV文書でセル選択モードのオン/オフを切り替えます。 |
+| ![](../../images/csv_hide_quotes.webp)[一時的に引用符を非表示](../../cmd/csv/csv_hide_quotes) | 一時的に現在のCSV文書を引用符やエスケープ文字を使用しないで表示します。 |
+| ![](../../images/csv_validate.webp)[構文チェック](../../cmd/edit/csv_validate) | 現在の文書の構文チェックを行いエラーを表示します。 |
+| ![](../../images/flash_fill.webp)[フラッシュ フィル (セル選択モードのみ)](../../cmd/csv/flash_fill) | CSV文書の列全体に自動的に値を入力します。 |
+| ![](../../images/transpose.webp)[行/列の入れ替え](../../cmd/csv/transpose) | CSV文書の行と列を入れ替えます。 |
+| ![](../../images/pivot_table.webp)[ピボット テーブル](../../cmd/csv/pivot_table) | CSV文書でピボット テーブルを作成します。 |
+| ![](../../images/unpivot.webp)[ピボット解除](../../cmd/csv/unpivot) | CSVデータのピボットを解除して、列を行に変換します。 |
 | ![](../../images/plugin_commit_list.webp)[コミット リスト](../plugin/plugin_commit_list) | \[コミット リスト\] プラグイン。 |
 | ![](../../images/plugin_explorer.webp)[エクスプローラー](../plugin/plugin_explorer) | \[エクスプローラー\] プラグイン。 |
 | ![](../../images/plugin_opendocuments.webp)[開いている文書](../plugin/plugin_opendocuments) | \[開いている文書\] プラグイン。 |
@@ -132,6 +141,83 @@
 | ![](../../images/bullets.webp)[箇条書き](../../cmd/edit/markdown_bullets) | 箇条書きを挿入します。 |
 | ![](../../images/markdown_view.webp)[Markdown デザイン ビュー](../../cmd/edit/markdown_view) | Markdown デザイン ビューを表示します。 |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML プレビュー](../../cmd/edit/markdown_preview) | 現在の文書の Markdown プレビューを表示します。 |
+| ![](../../images/copy_file_path.webp)[パスのコピー](../../cmd/file/copy_file_path) | ファイルの完全パスと名前をコピーしてクリップボードに保存します。 |
+| ![](../../images/advanced_open.webp)[高度に開く](../../cmd/file/advanced_open) | 既存のファイルを高度なオプションで開きます。 |
+| ![](../../images/file_save_rename.webp)[名前を変更](../../cmd/file/file_save_rename) | ファイル名を変更します。 |
+| ![](../../images/add_to_favorites.webp)[お気に入りに追加](../../cmd/file/add_to_favorites) | 現在のファイルをお気に入りの一覧に追加します。 |
+| ![](../../images/undo_history.webp)[元に戻す/やり直しの履歴](../../cmd/edit/undo_history) | [\[元に戻す/やり直しの履歴\] ダイアログ ボックス](../../dlg/undo_history/index) を表示します。 |
+| ![](../../images/repeat_steps.webp)[ステップの繰り返し](../../cmd/edit/repeat_steps) | 指定した回数だけ指定した最後のステップを繰り返します。 |
+| ![](../../images/edit_select_all.webp)[すべて選択](../../cmd/edit/edit_select_all) | ファイル全体を選択します。 |
+| ![](../../images/fast_view.webp)[高速ビュー](../../cmd/edit/fast_view) | 通常モードと巨大ファイル用の高速ビュー モードを切り替えます。 |
+| ![](../../images/read_only.webp)[書き換え禁止](../../cmd/edit/read_only) | 現在のファイルの書き換え禁止のオン/オフを切り替えます。 |
+| ![](../../images/numbering.webp)[番号](../../cmd/insert/numbering) | カーソル位置または箱型選択位置に番号を挿入します。 |
+| ![](../../images/bookmark_bar.webp)[ブックマーク](../../cmd/bookmarks/bookmark_bar) | ブックマーク カスタム バーにブックマーク一覧を表示します。 |
+| ![](../../images/view_web.webp)[Webブラウザー](../../cmd/view/view_web) | Webブラウザーの表示/非表示を切り替えます。 |
+| ![](../../images/toggle_notifications.webp)[通知バー](../../cmd/view/toggle_notifications) | 通知バーの表示/非表示を切り替えます。 |
+| ![](../../images/watch_char_code.webp)[文字コード値](../../cmd/view/watch_char_code) | カーソル位置の文字コード値を表示します。 |
+| ![](../../images/customize_macro.webp)[マクロのカスタマイズ](../../cmd/macros/customize_macro) | マクロの設定を行います。 |
+| ![](../../images/view_chat_ai.webp)[AIとチャット](../../cmd/ai/view_chat_ai) | AIとチャット バーの表示/非表示を切り替えます。 |
+| ![](../../images/new_prompt.webp)[プロンプトの新規作成](../../cmd/ai/new_prompt) | AI に質問する新しいプロンプトを入力します。 |
+| ![](../../images/select_all_occurrences.webp)[すべての文字列を選択](../../cmd/search/select_all_occurrences) | 指定するテキストをすべて選択します。 |
+| ![](../../images/extract_frequent.webp)[頻出文字列を抽出](../../cmd/search/extract_frequent) | 頻出文字列を抽出して新規文書を作成します。 |
+| ![](../../images/split_view_direct.webp)[分割表示](../../cmd/diff/split_view_direct) | 最近表示した 2 個の文書を分割表示します。 |
+| ![](../../images/insert_grave.webp)[低アクセントを挿入](../../cmd/insert/insert_grave) | 文字, \`, "を続けて低アクセント付文字を挿入します。 |
+| ![](../../images/insert_acute.webp)[鋭アクセントを挿入](../../cmd/insert/insert_acute) | 文字, ', "を続けて鋭アクセント付文字を挿入します。 |
+| ![](../../images/insert_circumflex.webp)[曲折アクセントを挿入](../../cmd/insert/insert_circumflex) | 文字を続けて曲折アクセント付文字を挿入します。 |
+| ![](../../images/insert_tilde.webp)[ティルデを挿入](../../cmd/insert/insert_tilde) | 文字を続けてティルデ付文字を挿入します。 |
+| ![](../../images/insert_diaeresis.webp)[ウムラウトを挿入](../../cmd/insert/insert_diaeresis) | 文字またはスペースを続けてウムラウト付文字を挿入します。 |
+| ![](../../images/insert_ring_above.webp)[輪を挿入](../../cmd/insert/insert_ring_above) | a, u, A, U, スペースを続けて輪付文字を挿入します。 |
+| ![](../../images/insert_ligature.webp)[合字を挿入](../../cmd/insert/insert_ligature) | a, o, s, A, O を続けて合字を挿入します。 |
+| ![](../../images/insert_cedilla.webp)[セディーユを挿入](../../cmd/insert/insert_cedilla) | c, C を続けてセディーユ付文字を挿入します。 |
+| ![](../../images/insert_stroke.webp)[斜線を挿入](../../cmd/insert/insert_stroke) | o, l, e, O, L, E, A, Cを続けて斜線付文字を、cを続けてセント記号を挿入します。 |
+| ![](../../images/insert_caron.webp)[キャロンを挿入](../../cmd/insert/insert_caron) | 文字またはスペースを続けてキャロン付文字を挿入します。 |
+| ![](../../images/insert_macron.webp)[マクロンを挿入](../../cmd/insert/insert_macron) | 文字またはスペースを続けてマクロン付文字を挿入します。 |
+| ![](../../images/insert_inverted_question.webp)[逆立ち疑問符を挿入](../../cmd/insert/insert_inverted_question) | 逆立ち疑問符を挿入します。 |
+| ![](../../images/insert_inverted_exclamation.webp)[逆立ち感嘆符を挿入](../../cmd/insert/insert_inverted_exclamation) | 逆立ち感嘆符を挿入します。 |
+| ![](../../images/insert_copyright.webp)[コピーライトを挿入](../../cmd/insert/insert_copyright) | コピーライトを挿入します。 |
+| ![](../../images/insert_registered.webp)[登録商標を挿入](../../cmd/insert/insert_registered) | 登録商標を挿入します。 |
+| ![](../../images/insert_trademark.webp)[商標を挿入](../../cmd/insert/insert_trademark) | 商標を挿入します。 |
+| ![](../../images/insert_euro.webp)[ユーロを挿入](../../cmd/insert/insert_euro) | ユーロを挿入します。 |
+| ![](../../images/auto_fill.webp)[オートフィル/オートリピート](../../cmd/insert/auto_fill) | 連番やパターンを隣のセル、行、文字に続けます。 |
+| ![](../../images/make_upper.webp)[大文字に変換](../../cmd/convert/make_upper) | 選択範囲を大文字に変換します。 |
+| ![](../../images/make_lower.webp)[小文字に変換](../../cmd/convert/make_lower) | 選択範囲を小文字に変換します。 |
+| ![](../../images/capitalize.webp)[単語の最初の文字を大文字に変換](../../cmd/convert/capitalize) | 選択範囲の単語の最初の文字を大文字に変換します。 |
+| ![](../../images/zen_to_han.webp)[半角に変換](../../cmd/convert/zen_to_han) | 選択範囲を半角に変換します。 |
+| ![](../../images/han_to_zen.webp)[全角に変換](../../cmd/convert/han_to_zen) | 選択範囲を全角に変換します。 |
+| ![](../../images/insert_emoji.webp)[絵文字を入力](../../cmd/insert/insert_emoji) | Windows の絵文字パネルを開いて、絵文字、顔文字、記号を入力します。 |
+| ![](../../images/bookmark_group_clear.webp)[このグループのブックマークをクリア](../../cmd/bookmarks/bookmark_group_clear) | このグループのすべてのブックマークをクリアします。 |
+| ![](../../images/view_output.webp)[アウトプット バー](../../cmd/view/view_output) | アウトプット バーの表示/非表示を切り替えます。 |
+| ![](../../images/toggle_validation_bar.webp)[構文チェッカー](../../cmd/view/toggle_validation_bar) | 構文チェッカーの表示/非表示を切り替えます。 |
+| ![](../../images/large_file_bar.webp)[巨大ファイル コントローラー](../../cmd/view/large_file_bar) | 巨大ファイル コントローラーの表示/非表示を切り替えます。 |
+| ![](../../images/plugin_outline.webp)[アウトライン バー](../../cmd/view/outline_bar) | アウトライン バーの表示/非表示を切り替えます。 |
+| ![](../../images/copy_all_to_other.webp)[すべて他へコピー](../../cmd/diff/copy_all_to_other) | この文書のすべての変更を他の文書へコピーします。 |
+| ![](../../images/macro_stop.webp)[マクロの停止](../../cmd/macros/macro_stop) | マクロを停止します。 |
+| ![](../../images/heading_toggle.webp)[ヘディングの設定/解除 (ウィンドウ枠の固定/解除)](../../cmd/csv/heading_toggle) | カーソル位置の上の行と左の列を非スクロール領域のヘディングとして設定または解除します。 |
+| ![](../../images/align_left.webp)[左揃え](../../cmd/csv/align_left) | 選択列または現在列を左に揃えます。 |
+| ![](../../images/align_center.webp)[中央揃え](../../cmd/csv/align_center) | 選択列または現在列を中央に揃えます。 |
+| ![](../../images/align_right.webp)[右揃え](../../cmd/csv/align_right) | 選択列または現在列を右に揃えます。 |
+| ![](../../images/outline_collapse_line.webp)[行を縮小](../../cmd/edit/outline_collapse_line) | アウトライン表示時、現在行を縮小します。 |
+| ![](../../images/outline_expand_line.webp)[行を展開](../../cmd/edit/outline_expand_line) | アウトライン表示時、現在行を展開します。 |
+| ![](../../images/insert_date.webp)[時刻と日付](../../cmd/insert/insert_date) | 現在の時刻と日付を挿入します。 |
+| ![](../../images/insert_date.webp)[日付と時刻](../../cmd/insert/insert_date_time) | 現在の日付と時刻を挿入します。 |
+| ![](../../images/hide_column.webp)[列の非表示](../../cmd/csv/hide_column) | 選択列または現在列を非表示にします。 |
+| ![](../../images/unhide_column.webp)[列の再表示](../../cmd/csv/unhide_column) | 選択列または現在列を再表示します。 |
+| ![](../../images/insert_column.webp)[左に列挿入](../../cmd/csv/insert_column) | CSV文書の現在列の左側に新規列を挿入します。 |
+| ![](../../images/insert_column.webp)[右に列挿入](../../cmd/csv/insert_column_right) | CSV文書の現在列の右側に新規列を挿入します。 |
+| ![](../../images/sort_random.webp)[ランダムに並べ替え](../../cmd/sort/sort_random) | 行をランダムに並べ替えます。 |
+| ![](../../images/compare_prev.webp)[前の変更](../../cmd/diff/compare_prev) | 前の変更にジャンプします。 |
+| ![](../../images/compare_next.webp)[次の変更](../../cmd/diff/compare_next) | 次の変更にジャンプします。 |
+| ![](../../images/window_cascade.webp)[重ねて表示](../../cmd/window/window_cascade) | ウィンドウを重ねて表示します。 |
+| ![](../../images/window_tile_horz.webp)[上下に並べて表示](../../cmd/window/window_tile_horz) | ウィンドウを上下に並べて表示します。 |
+| ![](../../images/window_tile_vert.webp)[左右に並べて表示](../../cmd/window/window_tile_vert) | ウィンドウを左右に並べて表示します。 |
+| ![](../../images/clipboard_history.webp)[クリップボードの履歴を表示](../../cmd/edit/clipboard_history) | クリップボードの履歴を表示します。 |
+| ![](../../images/paste_html.webp)[HTMLで貼り付け](../../cmd/edit/paste_html) | HTMLフォーマットで貼り付けます。 |
+| ![](../../images/windowsplithorzfix.webp)[上下に分割して位置を固定](../../cmd/window/window_split_horz_fix) | ウィンドウを上下に分割して位置を固定します。 |
+| ![](../../images/split_view_direct.webp)[左右に分割して位置を固定](../../cmd/window/window_split_vert_fix) | ウィンドウを左右に分割して位置を固定します。 |
+| ![](../../images/keyboard_map.webp)[キーボード マップ](../../cmd/help/keyboard_map) | キーボード コマンド一覧を表示します。 |
+| ![](../../images/lock_toolbars.webp)[ツール バーを固定する](../../cmd/view/lock_toolbars) | ツール バーを固定します。 |
+| ![](../../images/send_feedback.webp)[フィードバックを送信](../../cmd/help/send_feedback) | EmEditor開発チームにフィードバックを送信します。 |
+| ![](../../images/app_about.webp)[バージョン情報](../../cmd/help/app_about) | バージョン情報を表示します。 |
 
 ## 関連項目
 

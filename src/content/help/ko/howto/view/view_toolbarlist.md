@@ -5,6 +5,7 @@
 |     |     |
 | --- | --- |
 | ![](../../images/filenew.webp)[새 텍스트](../../cmd/file/file_new) | 새 텍스트 파일을 만듭니다. |
+| ![](../../images/filenew.webp)[새로 만들기(팝업 메뉴)](../../cmd/file/new_config_popup) | 지정된 구성으로 새 파일을 만드는 팝업 메뉴를 표시합니다. |
 | ![](../../images/fileopen.webp)[열기](../../cmd/file/file_open) | 기존 파일을 엽니다. |
 | ![](../../images/filecloseopen.webp)[닫은 후 열기](../../cmd/file/file_close_open) | 파일을 닫고 기존 파일을 엽니다. |
 | ![](../../images/filesave.webp)[저장](../../cmd/file/file_save) | 파일을 저장합니다. |
@@ -48,6 +49,7 @@
 | ![](../../images/duplicateline.webp)[줄 복제](../../cmd/insert/duplicate_line) | 현재 논리 줄을 복제합니다. |
 | ![](../../images/insertcontrol.webp)[특수 문자 삽입](../../cmd/insert/insert_control) | 특수 문자를 삽입합니다. |
 | ![](../../images/marks.webp)[편집 기호](../../cmd/view/view_marks) | 개행 문자, EOF, 탭 표시를 전환합니다. |
+| ![](../../images/marks.webp)[모든 편집 기호](../../cmd/view/view_all_marks) | 모든 편집 기호를 표시하거나 숨깁니다. |
 | ![](../../images/editcomment.webp)[주석](../../cmd/convert/edit_comment) | 선택 영역을 주석 처리합니다. |
 | ![](../../images/edituncomment.webp)[주석 취소](../../cmd/convert/edit_uncomment) | 선택 영역의 주석 표시를 제거합니다. |
 | ![](../../images/indent.webp)[줄 들여쓰기](../../cmd/convert/indent) | 선택 영역의 줄 들여쓰기를 늘립니다. |
@@ -109,6 +111,13 @@
 | ![](../../images/deleteduplicatelines_advanced.webp)[중복된 줄 삭제/책갈피 (고급)](../../cmd/sort/delete_duplicate_advanced) | 설정을 지정하는 대화 상자를 표시하고 선택 영역이나 문서 전체에서 중복된 줄을 삭제합니다. |
 | ![](../../images/join_csv.webp)[CSV 조인](../../cmd/csv/join_csv) | 두 CSV 문서를 조인합니다. |
 | ![](../../images/extract_columns.webp)[열 추출](../../cmd/csv/extract_columns) | 현재 CSV 문서에서 지정한 열을 추출합니다. |
+| ![](../../images/cell_selection_mode.webp)[셀 선택 모드](../../cmd/csv/csv_cell_mode) | CSV 문서에서 셀 선택 모드를 켜거나 끕니다. |
+| ![](../../images/csv_hide_quotes.webp)[임시로 따옴표 숨기기](../../cmd/csv/csv_hide_quotes) | 현재 CSV 문서를 따옴표나 이스케이프 문자 없이 일시적으로 표시합니다. |
+| ![](../../images/csv_validate.webp)[구문 검사](../../cmd/edit/csv_validate) | 현재 문서의 구문을 검사하고 결과를 표시합니다. |
+| ![](../../images/flash_fill.webp)[빠른 채우기 (셀 선택 모드에서만)](../../cmd/csv/flash_fill) | CSV 문서의 열 전체에 값을 자동으로 채웁니다. |
+| ![](../../images/transpose.webp)[행/열 바꾸기](../../cmd/csv/transpose) | CSV 문서의 행과 열을 바꿉니다. |
+| ![](../../images/pivot_table.webp)[피벗 테이블](../../cmd/csv/pivot_table) | CSV 문서에서 피벗 테이블을 만듭니다. |
+| ![](../../images/unpivot.webp)[피벗 해제](../../cmd/csv/unpivot) | CSV 데이터를 피벗 해제하여 열을 행으로 변환합니다. |
 | ![](../../images/plugin_commit_list.webp)[CommitList](../plugin/plugin_commit_list) | CommitList 플러그 인. |
 | ![](../../images/plugin_explorer.webp)[탐색기](../plugin/plugin_explorer) | 탐색기 플러그 인. |
 | ![](../../images/plugin_opendocuments.webp)[열린 문서](../plugin/plugin_opendocuments) | 열린 문서 플러그 인. |
@@ -132,6 +141,83 @@
 | ![](../../images/bullets.webp)[글머리 기호](../../cmd/edit/markdown_bullets) | 글머리 기호 목록을 삽입합니다. |
 | ![](../../images/markdown_view.webp)[Markdown 디자인 보기](../../cmd/edit/markdown_view) | Markdown 디자인 보기를 표시합니다. |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML 미리 보기](../../cmd/edit/markdown_preview) | 현재 문서의 Markdown 미리 보기를 표시합니다. |
+| ![](../../images/copy_file_path.webp)[경로로 복사](../../cmd/file/copy_file_path) | 현재 파일의 전체 경로를 클립보드에 복사합니다. |
+| ![](../../images/advanced_open.webp)[고급 열기](../../cmd/file/advanced_open) | 고급 옵션으로 기존 파일을 엽니다. |
+| ![](../../images/file_save_rename.webp)[이름 변경](../../cmd/file/file_save_rename) | 현재 파일 이름을 변경합니다. |
+| ![](../../images/add_to_favorites.webp)[즐겨찾기에 추가](../../cmd/file/add_to_favorites) | 현재 파일을 즐겨찾기 목록에 추가합니다. |
+| ![](../../images/undo_history.webp)[실행 취소/다시 실행 내역](../../cmd/edit/undo_history) | [**실행 취소 / 다시 실행 내역** 대화 상자](../../dlg/undo_history/index)를 표시합니다. |
+| ![](../../images/repeat_steps.webp)[단계 반복](../../cmd/edit/repeat_steps) | 지정한 최근 단계를 지정한 횟수만큼 반복합니다. |
+| ![](../../images/edit_select_all.webp)[모두 선택](../../cmd/edit/edit_select_all) | 모든 텍스트를 선택합니다. |
+| ![](../../images/fast_view.webp)[빠른 보기](../../cmd/edit/fast_view) | 대용량 파일에 대해 일반 모드와 빠른 보기 모드 사이를 전환합니다. |
+| ![](../../images/read_only.webp)[읽기 전용](../../cmd/edit/read_only) | 현재 파일의 읽기 전용 상태를 설정/해제합니다. |
+| ![](../../images/numbering.webp)[번호 매기기](../../cmd/insert/numbering) | 커서 위치 또는 세로 선택에 번호를 삽입합니다. |
+| ![](../../images/bookmark_bar.webp)[책갈피](../../cmd/bookmarks/bookmark_bar) | 사용자 지정 모음에서 책갈피 목록을 표시합니다. |
+| ![](../../images/view_web.webp)[웹 브라우저](../../cmd/view/view_web) | 웹 브라우저를 표시하거나 숨깁니다. |
+| ![](../../images/toggle_notifications.webp)[알림 표시줄](../../cmd/view/toggle_notifications) | 알림 표시줄을 표시하거나 숨깁니다. |
+| ![](../../images/watch_char_code.webp)[문자 코드 값](../../cmd/view/watch_char_code) | 유니코드 문자 값을 표시합니다. |
+| ![](../../images/customize_macro.webp)[매크로 사용자 지정](../../cmd/macros/customize_macro) | 매크로를 사용자 지정합니다. |
+| ![](../../images/view_chat_ai.webp)[AI와 채팅](../../cmd/ai/view_chat_ai) | AI와 채팅 막대를 표시하거나 숨깁니다. |
+| ![](../../images/new_prompt.webp)[새 프롬프트](../../cmd/ai/new_prompt) | AI에게 물어볼 새 프롬프트를 만듭니다. |
+| ![](../../images/select_all_occurrences.webp)[모든 항목 선택](../../cmd/search/select_all_occurrences) | 지정한 문자열과 일치하는 모든 항목을 선택합니다. |
+| ![](../../images/extract_frequent.webp)[자주 사용하는 문자열 추출](../../cmd/search/extract_frequent) | 자주 사용되는 문자열을 새 문서로 추출합니다. |
+| ![](../../images/split_view_direct.webp)[분할 보기](../../cmd/diff/split_view_direct) | 가장 최근에 본 두 문서를 분할 창에 표시합니다. |
+| ![](../../images/insert_grave.webp)[억음 부호 삽입](../../cmd/insert/insert_grave) | 글자, \` 또는 "를 입력하여 억음 부호가 붙은 문자를 삽입합니다. |
+| ![](../../images/insert_acute.webp)[양음 부호 삽입](../../cmd/insert/insert_acute) | 글자, ' 또는 "를 입력하여 양음 부호가 붙은 문자를 삽입합니다. |
+| ![](../../images/insert_circumflex.webp)[곡절 부호 삽입](../../cmd/insert/insert_circumflex) | 글자를 입력하여 곡절 부호가 붙은 문자를 삽입합니다. |
+| ![](../../images/insert_tilde.webp)[물결표 삽입](../../cmd/insert/insert_tilde) | 글자를 입력하여 물결표가 붙은 문자를 삽입합니다. |
+| ![](../../images/insert_diaeresis.webp)[분음 부호 삽입](../../cmd/insert/insert_diaeresis) | 글자 또는 공백을 입력하여 분음 부호가 붙은 문자를 삽입합니다. |
+| ![](../../images/insert_ring_above.webp)[링 삽입](../../cmd/insert/insert_ring_above) | a, u, A, U 또는 공백을 입력하여 링 부호가 붙은 문자를 삽입합니다. |
+| ![](../../images/insert_ligature.webp)[합자 삽입](../../cmd/insert/insert_ligature) | a, o, s, A 또는 O를 입력하여 합자를 삽입합니다. |
+| ![](../../images/insert_cedilla.webp)[갈고리형 부호 삽입](../../cmd/insert/insert_cedilla) | c 또는 C를 입력하여 갈고리형 부호가 붙은 c/C 문자를 삽입합니다. |
+| ![](../../images/insert_stroke.webp)[획 삽입](../../cmd/insert/insert_stroke) | o, l, e, O, L, E, A 또는 C를 입력하여 획이 그어진 문자를, c를 입력하여 센트 기호를 삽입합니다. |
+| ![](../../images/insert_caron.webp)[캐론 삽입](../../cmd/insert/insert_caron) | 글자 또는 공백을 입력하여 캐론 문자를 삽입합니다. |
+| ![](../../images/insert_macron.webp)[장음 삽입](../../cmd/insert/insert_macron) | 글자 또는 공백을 입력하여 장음 악센트 문자를 삽입합니다. |
+| ![](../../images/insert_inverted_question.webp)[반전된 물음표 삽입](../../cmd/insert/insert_inverted_question) | 반전된 물음표를 삽입합니다. |
+| ![](../../images/insert_inverted_exclamation.webp)[반전된 느낌표 삽입](../../cmd/insert/insert_inverted_exclamation) | 반전된 느낌표를 삽입합니다. |
+| ![](../../images/insert_copyright.webp)[저작권 삽입](../../cmd/insert/insert_copyright) | 저작권 기호를 삽입합니다. |
+| ![](../../images/insert_registered.webp)[등록 상표 삽입](../../cmd/insert/insert_registered) | 등록 상표 기호를 삽입합니다. |
+| ![](../../images/insert_trademark.webp)[상표 삽입](../../cmd/insert/insert_trademark) | 상표 기호를 삽입합니다. |
+| ![](../../images/insert_euro.webp)[유로 삽입](../../cmd/insert/insert_euro) | 유로 기호를 삽입합니다. |
+| ![](../../images/auto_fill.webp)[자동 채우기/자동 반복](../../cmd/insert/auto_fill) | 인접한 셀, 줄 또는 문자에 계열이나 패턴을 이어서 채웁니다. |
+| ![](../../images/make_upper.webp)[대문자로](../../cmd/convert/make_upper) | 선택 영역을 모두 대문자로 변환합니다. |
+| ![](../../images/make_lower.webp)[소문자로](../../cmd/convert/make_lower) | 선택 영역을 모두 소문자로 변환합니다. |
+| ![](../../images/capitalize.webp)[첫 글자를 대문자로](../../cmd/convert/capitalize) | 선택 영역 내 각 단어의 첫 글자를 대문자로 바꿉니다. |
+| ![](../../images/zen_to_han.webp)[반각](../../cmd/convert/zen_to_han) | 전각 문자를 반각 문자로 변환합니다. |
+| ![](../../images/han_to_zen.webp)[전각](../../cmd/convert/han_to_zen) | 반각 문자를 전각 문자로 변환합니다. |
+| ![](../../images/insert_emoji.webp)[이모지 삽입](../../cmd/insert/insert_emoji) | Windows 이모지 패널을 열어 이모지, 카오모지 및 기호를 삽입합니다. |
+| ![](../../images/bookmark_group_clear.webp)[이 그룹의 모든 책갈피 지우기](../../cmd/bookmarks/bookmark_group_clear) | 이 그룹의 모든 책갈피를 지웁니다. |
+| ![](../../images/view_output.webp)[출력](../../cmd/view/view_output) | 출력 모음을 표시하거나 숨깁니다. |
+| ![](../../images/toggle_validation_bar.webp)[구문 검사기](../../cmd/view/toggle_validation_bar) | 구문 검사기 모음을 표시하고 구문을 검사하거나, 구문 검사기 모음을 숨깁니다. |
+| ![](../../images/large_file_bar.webp)[대용량 파일 컨트롤러](../../cmd/view/large_file_bar) | 대용량 파일 컨트롤러를 보이거나 또는 숨깁니다. |
+| ![](../../images/plugin_outline.webp)[윤곽 모음](../../cmd/view/outline_bar) | 윤곽 모음을 보이거나 숨깁니다. |
+| ![](../../images/copy_all_to_other.webp)[다른 문서에 모두 복사](../../cmd/diff/copy_all_to_other) | 이 문서의 모든 변경 사항을 다른 문서에 복사합니다. |
+| ![](../../images/macro_stop.webp)[매크로 중지](../../cmd/macros/macro_stop) | 매크로를 중지합니다. |
+| ![](../../images/heading_toggle.webp)[머리글 토글 (틀 고정 또는 고정 해제)](../../cmd/csv/heading_toggle) | 현재 셀의 위쪽 줄과 왼쪽 열을 고정하거나 고정 해제합니다. |
+| ![](../../images/align_left.webp)[왼쪽 맞춤](../../cmd/csv/align_left) | 선택한 열 또는 현재 열의 텍스트를 왼쪽으로 맞춥니다. |
+| ![](../../images/align_center.webp)[가운데 맞춤](../../cmd/csv/align_center) | 선택한 열 또는 현재 열의 텍스트를 중앙으로 맞춥니다. |
+| ![](../../images/align_right.webp)[오른쪽 맞춤](../../cmd/csv/align_right) | 선택한 열 또는 현재 열의 텍스트를 우측으로 맞춥니다. |
+| ![](../../images/outline_collapse_line.webp)[줄 축소](../../cmd/edit/outline_collapse_line) | 윤곽이 보여지는 동안 현재 줄을 축소합니다. |
+| ![](../../images/outline_expand_line.webp)[줄 확장](../../cmd/edit/outline_expand_line) | 윤곽이 보여지는 동안 현재 줄을 확장합니다. |
+| ![](../../images/insert_date.webp)[시간 및 날짜](../../cmd/insert/insert_date) | 시간 및 날짜를 삽입합니다. |
+| ![](../../images/insert_date.webp)[날짜 및 시간](../../cmd/insert/insert_date_time) | 날짜 및 시간을 삽입합니다. |
+| ![](../../images/hide_column.webp)[열 숨기기](../../cmd/csv/hide_column) | 선택한 열 또는 현재 열을 숨깁니다. |
+| ![](../../images/unhide_column.webp)[열 숨기기 취소](../../cmd/csv/unhide_column) | 선택한 열 또는 현재 열의 숨기기를 취소합니다. |
+| ![](../../images/insert_column.webp)[왼쪽에 열 삽입](../../cmd/csv/insert_column) | 구분된 값 문서에서 현재 열의 왼쪽에 새 열을 삽입합니다. |
+| ![](../../images/insert_column.webp)[오른쪽에 열 삽입](../../cmd/csv/insert_column_right) | 구분 기호로 분리된 값 문서에서 현재 열의 오른쪽에 새 열을 삽입합니다. |
+| ![](../../images/sort_random.webp)[무작위 정렬](../../cmd/sort/sort_random) | 줄을 무작위로 정렬합니다. |
+| ![](../../images/compare_prev.webp)[이전 변경 내용](../../cmd/diff/compare_prev) | 이전 변경으로 점프합니다. |
+| ![](../../images/compare_next.webp)[다음 변경 내용](../../cmd/diff/compare_next) | 다음 변경으로 점프합니다. |
+| ![](../../images/window_cascade.webp)[계단식 창](../../cmd/window/window_cascade) | 창을 겹치도록 정렬합니다. |
+| ![](../../images/window_tile_horz.webp)[창 가로 바둑판식 배열](../../cmd/window/window_tile_horz) | 창을 겹치지 않게 가로 바둑판식으로 정렬합니다. |
+| ![](../../images/window_tile_vert.webp)[창 세로 바둑판식 배열](../../cmd/window/window_tile_vert) | 창을 겹치지 않게 세로 바둑판식으로 정렬합니다. |
+| ![](../../images/clipboard_history.webp)[클립보드 기록 표시](../../cmd/edit/clipboard_history) | 클립보드 기록을 표시합니다. |
+| ![](../../images/paste_html.webp)[HTML로 붙여넣기](../../cmd/edit/paste_html) | 클립보드 내용을 HTML로 붙여넣습니다. |
+| ![](../../images/windowsplithorzfix.webp)[가로 분할 후 위치 고정](../../cmd/window/window_split_horz_fix) | 현재 창을 가로로 분할하고 위치를 고정합니다. |
+| ![](../../images/split_view_direct.webp)[세로 분할 후 위치 고정](../../cmd/window/window_split_vert_fix) | 현재 창을 세로로 분할하고 위치를 고정합니다. |
+| ![](../../images/keyboard_map.webp)[키보드 맵](../../cmd/help/keyboard_map) | 사용 가능한 모든 키보드 단축키를 표시합니다. |
+| ![](../../images/lock_toolbars.webp)[도구 모음 잠금](../../cmd/view/lock_toolbars) | 모든 도구 모음을 잠급니다. |
+| ![](../../images/send_feedback.webp)[피드백 전송](../../cmd/help/send_feedback) | EmEditor 개발 팀에 피드백을 보냅니다. |
+| ![](../../images/app_about.webp)[EmEditor 소개](../../cmd/help/app_about) | 버전 정보를 보여줍니다. |
 
 ## 참조
 

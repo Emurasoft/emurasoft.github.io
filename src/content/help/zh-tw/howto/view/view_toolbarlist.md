@@ -5,6 +5,7 @@
 |     |     |
 | --- | --- |
 | ![](../../images/filenew.webp)[新文字檔](../../cmd/file/file_new) | 建立一個新的文字檔案。 |
+| ![](../../images/filenew.webp)[新增 (快顯功能表)](../../cmd/file/new_config_popup) | 顯示快顯功能表，以建立指定組態的新檔案。 |
 | ![](../../images/fileopen.webp)[開啟](../../cmd/file/file_open) | 開啟一個已存在的檔案。 |
 | ![](../../images/filecloseopen.webp)[關閉並開啟](../../cmd/file/file_close_open) | 關閉目前的檔案，然後開啟一個已存在的檔案。 |
 | ![](../../images/filesave.webp)[儲存](../../cmd/file/file_save) | 儲存目前的檔案。 |
@@ -48,6 +49,7 @@
 | ![](../../images/duplicateline.webp)[重複行](../../cmd/insert/duplicate_line) | 建立目前的邏輯行的副本。 |
 | ![](../../images/insertcontrol.webp)[插入特殊字元](../../cmd/insert/insert_control) | 插入一個特殊字元。 |
 | ![](../../images/marks.webp)[段落標記](../../cmd/view/view_marks) | 顯示或隱藏換行符、檔案結尾或 Tab標記。 |
+| ![](../../images/marks.webp)[所有段落標記](../../cmd/view/view_all_marks) | 顯示或隱藏所有段落標記。 |
 | ![](../../images/editcomment.webp)[註解](../../cmd/convert/edit_comment) | 注釋選定區域。 |
 | ![](../../images/edituncomment.webp)[取消註解](../../cmd/convert/edit_uncomment) | 取消選定區域的注釋標記。 |
 | ![](../../images/indent.webp)[增加行縮排](../../cmd/convert/indent) | 增加選定區域的行縮排。 |
@@ -98,6 +100,24 @@
 | ![](../../images/emeditor12_toggle_find_bar_button.webp)[搜尋工具列](../../cmd/view/show_find_bar) | 顯示或隱藏搜尋工具列。 |
 | ![](../../images/emeditor12_back_button.webp)[後退](../../cmd/edit/caret_back) | 移動游標至上一位置。 |
 | ![](../../images/emeditor12_forward_button.webp)[前進](../../cmd/edit/caret_forward) | 移動游標至下一位置。 |
+| ![](../../images/convert_to.webp)[CSV 轉換器](../../cmd/csv/csv_converter) | 顯示或隱藏 CSV 轉換器。 |
+| ![](../../images/columns_separators.webp)[欄/分隔符號 (快顯功能表)](../../cmd/csv/sv_sep_popup) | 顯示一個設定欄或分隔符號選項的快顯功能表。 |
+| ![](../../images/heading.webp)[標題 (快顯)](../../cmd/csv/heading_popup) | 顯示一個設定標題的快顯功能表。 |
+| ![](../../images/deleteduplicatelines.webp)[刪除重複行](../../cmd/sort/delete_duplicate) | 在選取內容或整個文件中刪除重複行。 |
+| ![](../../images/sortbymultiple.webp)[進階排序](../../cmd/sort/sort_multi) | 依多個欄或使用進階選項排序文件。 |
+| ![](../../images/togglefilterbar.webp)[篩選工具列](../../cmd/view/show_filter_bar) | 顯示或隱藏篩選工具列。 |
+| ![](../../images/sort_length_a.webp)[按文字長度從短到長排序](../../cmd/sort/sort_length_a) | 把目前的欄中的文字按長度從短到長排序。 |
+| ![](../../images/sort_length_d.webp)[按文字長度從長到短排序](../../cmd/sort/sort_length_d) | 把目前的欄中的文字按長度從長到短排序。 |
+| ![](../../images/deleteduplicatelines_advanced.webp)[刪除/把重複行設為書籤 (進階)](../../cmd/sort/delete_duplicate_advanced) | 顯示對話方塊以指定設定，並在選取範圍或整個文件中刪除重複行或將其設為書籤。 |
+| ![](../../images/join_csv.webp)[合併 CSV](../../cmd/csv/join_csv) | 合併兩個 CSV 文件。 |
+| ![](../../images/extract_columns.webp)[擷取欄](../../cmd/csv/extract_columns) | 從目前的 CSV 文件中擷取指定欄。 |
+| ![](../../images/cell_selection_mode.webp)[儲存格選取模式](../../cmd/csv/csv_cell_mode) | 在 CSV 文件中切換儲存格選取模式。 |
+| ![](../../images/csv_hide_quotes.webp)[暫時隱藏引號](../../cmd/csv/csv_hide_quotes) | 暫時顯示目前的 CSV 文件，不具引號或逸出字元。 |
+| ![](../../images/csv_validate.webp)[語法檢查](../../cmd/edit/csv_validate) | 檢查目前的文件的語法並顯示結果。 |
+| ![](../../images/flash_fill.webp)[快速填入 (僅限儲存格選取模式)](../../cmd/csv/flash_fill) | 自動填滿 CSV 文件的整個欄中的值。 |
+| ![](../../images/transpose.webp)[轉置](../../cmd/csv/transpose) | 交換 CSV 文件的列和欄。 |
+| ![](../../images/pivot_table.webp)[樞紐分析表](../../cmd/csv/pivot_table) | 在 CSV 文件中建立樞紐分析表。 |
+| ![](../../images/unpivot.webp)[取消樞紐](../../cmd/csv/unpivot) | 透過取消樞紐 CSV 資料將欄轉換為列。 |
 | ![](../../images/plugin_commit_list.webp)[提交清單](../plugin/plugin_commit_list) | 提交清單外掛程式。 |
 | ![](../../images/plugin_explorer.webp)[檔案總管](../plugin/plugin_explorer) | 檔案總管外掛程式。 |
 | ![](../../images/plugin_opendocuments.webp)[開啟的文件](../plugin/plugin_opendocuments) | 開啟的文件外掛程式。 |
@@ -121,6 +141,83 @@
 | ![](../../images/bullets.webp)[項目符號](../../cmd/edit/markdown_bullets) | 插入項目符號清單。 |
 | ![](../../images/markdown_view.webp)[Markdown 設計檢視](../../cmd/edit/markdown_view) | 顯示 Markdown 設計檢視。 |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML 預覽](../../cmd/edit/markdown_preview) | 顯示目前的文件的 Markdown 預覽。 |
+| ![](../../images/copy_file_path.webp)[複製路徑](../../cmd/file/copy_file_path) | 複製目前的檔案的完整路徑到剪貼簿。 |
+| ![](../../images/advanced_open.webp)[進階開啟](../../cmd/file/advanced_open) | 用進階選項開啟現有檔案。 |
+| ![](../../images/file_save_rename.webp)[重新命名](../../cmd/file/file_save_rename) | 重新命名目前的檔案。 |
+| ![](../../images/add_to_favorites.webp)[新增到我的最愛](../../cmd/file/add_to_favorites) | 將目前的檔案新增到我的最愛清單中。 |
+| ![](../../images/undo_history.webp)[復原/重做歷史](../../cmd/edit/undo_history) | 顯示 [**復原/重做歷史** 對話方塊](../../dlg/undo_history/index)。 |
+| ![](../../images/repeat_steps.webp)[重複步驟](../../cmd/edit/repeat_steps) | 將指定的步驟重複指定次數。 |
+| ![](../../images/edit_select_all.webp)[全部選取](../../cmd/edit/edit_select_all) | 選取所有文字。 |
+| ![](../../images/fast_view.webp)[快速檢視](../../cmd/edit/fast_view) | 在一般模式與巨型檔案的快速檢視模式之間切換。 |
+| ![](../../images/read_only.webp)[唯讀](../../cmd/edit/read_only) | 切換目前的檔案的唯讀鎖定狀態。 |
+| ![](../../images/numbering.webp)[編號](../../cmd/insert/numbering) | 在游標位置或垂直選取範圍中插入編號。 |
+| ![](../../images/bookmark_bar.webp)[書籤](../../cmd/bookmarks/bookmark_bar) | 顯示書籤自訂列中的書籤清單。 |
+| ![](../../images/view_web.webp)[網頁瀏覽器](../../cmd/view/view_web) | 顯示或隱藏網頁瀏覽器。 |
+| ![](../../images/toggle_notifications.webp)[通知列](../../cmd/view/toggle_notifications) | 顯示或隱藏通知列。 |
+| ![](../../images/watch_char_code.webp)[字元碼值](../../cmd/view/watch_char_code) | 顯示 Unicode 字元值。 |
+| ![](../../images/customize_macro.webp)[自訂巨集](../../cmd/macros/customize_macro) | 自訂巨集。 |
+| ![](../../images/view_chat_ai.webp)[與 AI 聊天](../../cmd/ai/view_chat_ai) | 顯示或隱藏與 AI 聊天列。 |
+| ![](../../images/new_prompt.webp)[新提示](../../cmd/ai/new_prompt) | 建立一個新提示來詢問 AI。 |
+| ![](../../images/select_all_occurrences.webp)[選取所有符合的結果](../../cmd/search/select_all_occurrences) | 選取指定文字的所有符合結果。 |
+| ![](../../images/extract_frequent.webp)[擷取常用字串](../../cmd/search/extract_frequent) | 將常用字串擷取到新文件中。 |
+| ![](../../images/split_view_direct.webp)[分割檢視](../../cmd/diff/split_view_direct) | 在一個視窗中分割顯示兩個最近檢視的文件。 |
+| ![](../../images/insert_grave.webp)[插入抑音符號](../../cmd/insert/insert_grave) | 以輸入字母、\` 或 "的方式插入帶抑音符號的字元。 |
+| ![](../../images/insert_acute.webp)[插入尖音符號](../../cmd/insert/insert_acute) | 以輸入字母、' 或 "的方式插入帶尖音符號的字元。 |
+| ![](../../images/insert_circumflex.webp)[插入揚抑符號](../../cmd/insert/insert_circumflex) | 以輸入字母的方式插入帶揚抑符號的字元。 |
+| ![](../../images/insert_tilde.webp)[插入波狀符號](../../cmd/insert/insert_tilde) | 以鍵入字母的方式插入帶波狀符號的字元。 |
+| ![](../../images/insert_diaeresis.webp)[插入分音符號](../../cmd/insert/insert_diaeresis) | 以鍵入字母或空格的方式插入帶分音符號的字元。 |
+| ![](../../images/insert_ring_above.webp)[插入圓環重音符號](../../cmd/insert/insert_ring_above) | 以鍵入a, u, A, U或空格的方式插入帶圓環重音符號的字元。 |
+| ![](../../images/insert_ligature.webp)[插入連字符號](../../cmd/insert/insert_ligature) | 以鍵入a, o, s, A或O的方式插入連字符號。 |
+| ![](../../images/insert_cedilla.webp)[插入下加符號](../../cmd/insert/insert_cedilla) | 以鍵入 c 或 C 的方式插入帶下加符號的 c/C 字元。 |
+| ![](../../images/insert_stroke.webp)[插入畫線符號](../../cmd/insert/insert_stroke) | 以鍵入o, l, e, O, L, E, A或C的方式插入帶畫線符號的字元，或以鍵入c的方式插入美分符號。 |
+| ![](../../images/insert_caron.webp)[插入抑揚符號](../../cmd/insert/insert_caron) | 以輸入字母或空格的方式插入帶抑揚符號的字元。 |
+| ![](../../images/insert_macron.webp)[插入長音符號](../../cmd/insert/insert_macron) | 以鍵入字母或空格的方式插入帶長音符號的字元。 |
+| ![](../../images/insert_inverted_question.webp)[插入倒轉的問號](../../cmd/insert/insert_inverted_question) | 插入一個倒轉的問號。 |
+| ![](../../images/insert_inverted_exclamation.webp)[插入倒轉的驚嘆號](../../cmd/insert/insert_inverted_exclamation) | 插入一個倒轉的驚嘆號。 |
+| ![](../../images/insert_copyright.webp)[插入版權符號](../../cmd/insert/insert_copyright) | 插入版權符號。 |
+| ![](../../images/insert_registered.webp)[插入註冊符號](../../cmd/insert/insert_registered) | 插入註冊符號。 |
+| ![](../../images/insert_trademark.webp)[插入商標符號](../../cmd/insert/insert_trademark) | 插入商標符號。 |
+| ![](../../images/insert_euro.webp)[插入歐元符號](../../cmd/insert/insert_euro) | 插入歐元符號。 |
+| ![](../../images/auto_fill.webp)[自動填滿/自動重複](../../cmd/insert/auto_fill) | 將序列或模式延續到相鄰的儲存格、行或字元中。 |
+| ![](../../images/make_upper.webp)[大寫](../../cmd/convert/make_upper) | 轉換選定文字為大寫字母。 |
+| ![](../../images/make_lower.webp)[小寫](../../cmd/convert/make_lower) | 轉換選定文字為小寫字母。 |
+| ![](../../images/capitalize.webp)[首字母大寫](../../cmd/convert/capitalize) | 將選取範圍中每個單字的首字母大寫。 |
+| ![](../../images/zen_to_han.webp)[半形](../../cmd/convert/zen_to_han) | 轉換全形字元為半形字元。 |
+| ![](../../images/han_to_zen.webp)[全形](../../cmd/convert/han_to_zen) | 轉換半形字元為全形字元。 |
+| ![](../../images/insert_emoji.webp)[插入表情符號](../../cmd/insert/insert_emoji) | 開啟 Windows 表情符號面板，插入表情符號、顏文字和符號。 |
+| ![](../../images/bookmark_group_clear.webp)[清除目前的群組中全部的書籤](../../cmd/bookmarks/bookmark_group_clear) | 清除目前的群組中全部的書籤。 |
+| ![](../../images/view_output.webp)[輸出列](../../cmd/view/view_output) | 顯示或隱藏輸出列。 |
+| ![](../../images/toggle_validation_bar.webp)[語法檢查器](../../cmd/view/toggle_validation_bar) | 顯示語法檢查器列並檢查語法，或隱藏語法檢查器列。 |
+| ![](../../images/large_file_bar.webp)[大檔案控制器](../../cmd/view/large_file_bar) | 顯示或隱藏大檔案控制器。 |
+| ![](../../images/plugin_outline.webp)[大綱顯示條](../../cmd/view/outline_bar) | 顯示或隱藏大綱顯示條。 |
+| ![](../../images/copy_all_to_other.webp)[全部複製到另一窗格](../../cmd/diff/copy_all_to_other) | 將此文件中的全部變更複製到另一窗格的文件中。 |
+| ![](../../images/macro_stop.webp)[停止巨集](../../cmd/macros/macro_stop) | 停止巨集。 |
+| ![](../../images/heading_toggle.webp)[顯示或隱藏標題（凍結或取消凍結窗格）](../../cmd/csv/heading_toggle) | 將目前的儲存格上方的列和左側的欄設定或重設為不可捲動。 |
+| ![](../../images/align_left.webp)[靠左對齊](../../cmd/csv/align_left) | 把選取的欄或目前的欄中的文字靠左對齊。 |
+| ![](../../images/align_center.webp)[置中對齊](../../cmd/csv/align_center) | 把選取的欄或目前的欄中的文字置中對齊。 |
+| ![](../../images/align_right.webp)[靠右對齊](../../cmd/csv/align_right) | 把選取的欄或目前的欄中的文字靠右對齊。 |
+| ![](../../images/outline_collapse_line.webp)[摺疊目前的行](../../cmd/edit/outline_collapse_line) | 當顯示大綱時，摺疊目前的行。 |
+| ![](../../images/outline_expand_line.webp)[展開目前的行](../../cmd/edit/outline_expand_line) | 當顯示大綱時，展開目前的行。 |
+| ![](../../images/insert_date.webp)[時間和日期](../../cmd/insert/insert_date) | 插入時間和日期。 |
+| ![](../../images/insert_date.webp)[日期和時間](../../cmd/insert/insert_date_time) | 插入日期和時間。 |
+| ![](../../images/hide_column.webp)[隱藏欄](../../cmd/csv/hide_column) | 隱藏選取的欄或目前欄。 |
+| ![](../../images/unhide_column.webp)[取消隱藏欄](../../cmd/csv/unhide_column) | 取消隱藏選取的欄或目前的欄。 |
+| ![](../../images/insert_column.webp)[在左邊插入一欄](../../cmd/csv/insert_column) | 在含有分隔值的文件中的目前的欄的左邊插入新的一欄。 |
+| ![](../../images/insert_column.webp)[在右邊插入一欄](../../cmd/csv/insert_column_right) | 在含有分隔值的文件中的目前的欄的右邊插入新的一欄。 |
+| ![](../../images/sort_random.webp)[隨機排序](../../cmd/sort/sort_random) | 隨機排序行。 |
+| ![](../../images/compare_prev.webp)[上一更改](../../cmd/diff/compare_prev) | 跳至上一個變更。 |
+| ![](../../images/compare_next.webp)[下一更改](../../cmd/diff/compare_next) | 跳至下一個變更。 |
+| ![](../../images/window_cascade.webp)[重疊視窗](../../cmd/window/window_cascade) | 排列視窗使之重疊。 |
+| ![](../../images/window_tile_horz.webp)[水平平鋪視窗](../../cmd/window/window_tile_horz) | 水平平鋪排列視窗，使其不重疊。 |
+| ![](../../images/window_tile_vert.webp)[垂直平鋪視窗](../../cmd/window/window_tile_vert) | 垂直平鋪排列視窗，使其不重疊。 |
+| ![](../../images/clipboard_history.webp)[顯示剪貼簿記錄](../../cmd/edit/clipboard_history) | 顯示剪貼簿歷程記錄。 |
+| ![](../../images/paste_html.webp)[貼上為 HTML](../../cmd/edit/paste_html) | 將剪貼簿內容貼上為 HTML 格式。 |
+| ![](../../images/windowsplithorzfix.webp)[水平分割並固定位置](../../cmd/window/window_split_horz_fix) | 水平分割目前的視窗至指定位置。 |
+| ![](../../images/split_view_direct.webp)[垂直分割並固定位置](../../cmd/window/window_split_vert_fix) | 垂直分割目前的視窗到指定位置。 |
+| ![](../../images/keyboard_map.webp)[鍵盤配置](../../cmd/help/keyboard_map) | 顯示所有可用的鍵盤快速鍵。 |
+| ![](../../images/lock_toolbars.webp)[鎖定工具列](../../cmd/view/lock_toolbars) | 鎖定所有工具列。 |
+| ![](../../images/send_feedback.webp)[傳送意見](../../cmd/help/send_feedback) | 將意見反應傳送給 EmEditor 開發團隊。 |
+| ![](../../images/app_about.webp)[關於 EmEditor](../../cmd/help/app_about) | 顯示版本資訊。 |
 
 ## 另請參閱
 
