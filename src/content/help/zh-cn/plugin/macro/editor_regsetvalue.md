@@ -42,6 +42,7 @@ LONG Editor_RegSetValue( HWND hwnd, DWORD dwKey, LPCWSTR pszConfig, LPCWSTR pszV
 | --- | --- |
 | REG\_BINARY | 任何形式的二进制数据。 |
 | REG\_DWORD | 一个 32 位数字。 |
+| REG\_QWORD | 一个 64 位数字。 |
 | REG\_SZ | 一个以 null 结尾的 Unicode 字符串。 |
 
 `lpData`

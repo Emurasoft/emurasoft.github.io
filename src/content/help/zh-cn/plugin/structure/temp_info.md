@@ -60,6 +60,7 @@ typedef struct _TEMP_INFO {
 | TEMP\_INFO\_CLOSE | 关闭用 nID 指定的临时文本。 |
 | TEMP\_INFO\_SAVE | 如果用 nID 指定的临时文本已修改，则将其保存。 |
 | TEMP\_INFO\_NO\_ID | 打开一个临时文本文件，不设置 ID。使用此标志打开的文档可以在用户选择 **“文件”** 菜单中的 **“另存为”** 时保存到文件中。标题和图标会被忽略。支持 Version 25.4.3 或之后的版本。 |
+| TEMP\_INFO\_ALLOW\_SAVE\_AS | 可以与 TEMP\_INFO\_OPEN 组合使用。文档保留其 ID，但 **“文件”** 菜单中的 **“保存”** 和 **“另存为”** 会保存到文件，而不是发回文本。已保存的文档不再是临时文本。支持 Version 26.5.1 或之后的版本。 |
 
 在 [EVENT\_TEMP\_SAVING](../event/index) 事件中，保存文本时，此字段为 0；因正在关闭而保存文本时，此字段为 TEMP\_INFO\_CLOSED；由 nID 指定的临时文本被关闭时，此字段为 TEMP\_INFO\_QUIT。如果是 TEMP\_INFO\_QUIT，`pszTempText` 为 NULL。[EE\_EDIT\_TEMP](../message/ee_edit_temp) 消息会忽略 TEMP\_INFO\_QUIT。
 

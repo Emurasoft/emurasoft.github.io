@@ -62,7 +62,7 @@ sizeof( SPLIT\_COLUMN\_INFO )를 지정합니다.
 | SORT\_STRINGSORT | 문장 부호를 기호와 같게 취급합니다. |
 | SORT\_TEXT | 텍스트를 정렬합니다. |
 | SORT\_WORDS | 단어 수로 문자열을 정렬합니다. |
-| SPLIT\_DONT\_DISCARD\_EXTRA | `nLimit`가 0이 아닐 때 초과로 분리된 문자열을 버리지 않습니다. 버전 22.1 이상에서 지원됩니다. |
+| SPLIT\_DONT\_DISCARD\_EXTRA | `nLimit`가 0이 아닐 때 초과로 분리된 문자열을 버리지 않습니다. 버전 22.1 이상에서 지원됩니다. 버전 26.5.3 이하에서는 셀을 열이나 줄로 분할하지 않으면 이 플래그가 무시됩니다. |
 
 `anColumns`
 

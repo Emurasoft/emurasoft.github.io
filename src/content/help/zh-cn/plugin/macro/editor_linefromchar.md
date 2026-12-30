@@ -29,7 +29,7 @@ UINT_PTR Editor_LineFromChar( HWND hwnd, int nLogical, UINT_PTR nSerialIndex );
 
 ## 返回值
 
-返回值是从零开始的、包含由 `nSerialIndex` 指定的字符索引的行号。
+返回值是从零开始的、包含由 `nSerialIndex` 指定的字符索引的行号。在 Version 26.5.3 及更早的版本中，在快速查看模式下，即使使用显示坐标，也会计入被筛选隐藏的行。
 
 ## 示例
 

@@ -57,13 +57,14 @@ nAction이 CI\_INSERT\_CLIP이면 이 값은 삽입할 텍스트의 형식을 �
 | SEL\_TYPE\_LINE | 클립보드 형식이 텍스트 줄입니다. |
 | SEL\_TYPE\_BOX | 클립보드 형식이 텍스트의 세로 선택 영역입니다. |
 | SEL\_TYPE\_CELL | 클립보드 형식이 CSV 문서의 셀입니다. |
+| SEL\_TYPE\_TSV | 클립보드에 Excel과 같은 스프레드시트 프로그램에서 복사한 셀이 있습니다. 이 값은 `iPos`가 (UINT)-1인 경우에만 반환됩니다. |
 
 nAction이 CI\_MOVE\_CLIP인 경우를 제외하고, 이 필드에는 다음 값을 조합할 수 있습니다.
 
 | 값 | 의미 |
 | --- | --- |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 현재 실제 클립보드 내용이 클립보드 기록으로 바뀌지 않도록 합니다. |
-| CI\_FLAG\_HTML | nAction이 CI\_GET\_CLIP이면 일반 텍스트 대신 HTML 텍스트를 가져오고, nAction이 CI\_CLIP\_AVAILABLE이면 HTML 텍스트를 확인합니다. 버전 21.0 이상에서 지원됩니다. |
+| CI\_FLAG\_HTML | nAction이 CI\_GET\_CLIP이면 일반 텍스트 대신 HTML 텍스트를 가져오고, nAction이 CI\_CLIP\_AVAILABLE이면 HTML 텍스트를 확인합니다. 버전 21.0 이상에서 지원됩니다. `iPos`가 (UINT)-1이면 이 플래그를 지정해도 HTML 텍스트를 가져오지 않습니다. |
 
 ## 버전
 

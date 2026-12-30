@@ -14,7 +14,7 @@ void Editor_SerialToLogical( HWND hwnd, UINT_PTR nSerial, POINT_PTR* pptLogical 
 
 `nSerial`
 
-指定一個要被轉換的序列位置。
+指定一個要被轉換的序列位置。如果該位置超出文字結尾，則傳回文字結尾的座標。
 
 `pptLogical`
 

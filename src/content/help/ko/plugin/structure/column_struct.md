@@ -75,7 +75,7 @@ Editor\_GetColumn 인라인 함수(EE\_GET\_COLUMN 메시지)와 함께 사용�
 
 | 값 | 의미 |
 | --- | --- |
-| CELL\_DONT\_CHECK\_DELIMITER | 각 셀에 `pszDelimiter`가 포함되어 있는지 확인하지 않습니다. 이 플래그를 지정하지 않으면 `pszDelimiter`가 포함된 셀이 하나라도 있을 때 메시지가 실패합니다. |
+| CELL\_DONT\_CHECK\_DELIMITER | 각 셀에 `pszDelimiter`가 포함되어 있는지 확인하지 않습니다. 이 플래그를 지정하지 않으면 `pszDelimiter`가 포함된 셀이 하나라도 있을 때 메시지가 실패합니다. 버전 26.5.3 이하에서는 빠른 보기 모드에서 셀을 확인하지 않습니다. |
 | USE\_HGLOBAL | 텍스트를 `hGlobalData`로 반환하도록 지정합니다. 이 플래그를 지정하지 않아도 텍스트는 `hGlobalData`로 반환되지만, 지정하는 것이 좋습니다. |
 
 `hGlobalData`

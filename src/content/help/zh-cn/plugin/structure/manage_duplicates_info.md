@@ -60,7 +60,7 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 `pszInsert`
 
-指定在合并 CSV 文档中垂直相邻的重复单元格时要插入的字符串。
+指定在合并 CSV 文档中垂直相邻的重复单元格时要插入的字符串。如果不插入任何内容，请指定空字符串。在 Version 26.5.3 及更早的版本中，如果合并单元格，则此字段不能为 NULL；如果不合并，则必须为 NULL。
 
 `nCombineFlags`
 

@@ -1,6 +1,6 @@
 # Editor\_EditColumn
 
-Moves, copies, deletes, or combines specified columns of the current CSV document. You can use this inline function or explicitly send the [EE\_EDIT\_COLUMN](../message/ee_edit_column) message.
+Moves, copies, deletes, combines, or selects specified columns of the current CSV document. You can use this inline function or explicitly send the [EE\_EDIT\_COLUMN](../message/ee_edit_column) message.
 
 ```cpp
 HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );

@@ -71,7 +71,7 @@ lParam = (LPARAM)lParam;
 | EI\_COMBINE\_HISTORY | FALSE를 지정할 때까지 이후의 모든 변경을 실행 취소의 한 항목으로 결합합니다. 첫 번째 변경 전에 TRUE를, 마지막 변경 후에 FALSE를 지정하십시오. 버전 9.00 이상에서 지원됩니다. | (BOOL)bCombine<br> 시작하려면 TRUE, 끝내려면 FALSE. | 사용되지 않습니다. |
 | EI\_GET\_BAR\_TEXT\_COLOR | 사용자 지정 모음의 텍스트 색을 가져옵니다. 버전 9.00 이상에서 지원됩니다. | 사용되지 않습니다. | (COLORREF)clrText<br> 텍스트 색의 RGB 값을 반환합니다. |
 | EI\_GET\_BAR\_BACK\_COLOR | 사용자 지정 모음의 배경색을 가져옵니다. 버전 9.00 이상에서 지원됩니다. | 사용되지 않습니다. | (COLORREF)clrBack<br> 배경색의 RGB 값을 반환합니다. |
-| EI\_GET\_RETURN\_TYPE | 지정한 줄의 개행 유형을 가져옵니다. 지정한 줄이 문서의 마지막 줄이고 개행이 없으면 이전 줄의 개행 유형을 가져옵니다. 버전 9.00 이상에서 지원됩니다. | (UINT\_PTR)yLogicalLine<br> 논리 줄의 인덱스를 지정합니다. | (int)nReturnType<br> RETURN\_METHOD\_BOTH, RETURN\_METHOD\_CR\_ONLY 또는 RETURN\_METHOD\_LF\_ONLY를 반환합니다. |
+| EI\_GET\_RETURN\_TYPE | 지정한 줄의 개행 유형을 가져옵니다. 지정한 줄이 문서의 마지막 줄이고 개행이 없으면 이전 줄의 개행 유형을 가져옵니다. 버전 9.00 이상에서 지원됩니다. | (UINT\_PTR)yLogicalLine<br> 논리 줄의 인덱스를 지정합니다. | (int)nReturnType<br> RETURN\_METHOD\_BOTH, RETURN\_METHOD\_CR\_ONLY 또는 RETURN\_METHOD\_LF\_ONLY를 반환합니다. 다음 줄로 이어지는 매우 긴 줄이면 3을 반환하고, 줄이 존재하지 않으면 0을 반환합니다. |
 | EI\_GET\_ACTIVE\_DOC | 활성 문서의 핸들을 가져옵니다. 버전 10.00 이상에서 지원됩니다. | 사용되지 않습니다. | (HEEDOC)hDoc<br> 문서의 핸들을 반환합니다. |
 | EI\_SET\_ACTIVE\_DOC | 문서를 활성화합니다. 버전 10.00 이상에서 지원됩니다. | (HEEDOC)hDoc<br>활성화할 문서의 핸들을 지정합니다. | (BOOL)bSuccess<br> 성공하면 TRUE를, 실패하면 FALSE를 반환합니다. |
 | EI\_GET\_SYNC\_SESSION | 문서가 비교 또는 스크롤링 동기화 모드인 경우 문서의 세션 ID를 가져옵니다. 버전 10.00 이상에서 지원됩니다. | 사용되지 않습니다. | (int)nSessionID<br> 문서가 비교 또는 스크롤링 동기화 모드이면 세션 ID를 반환합니다. 문서가 일반 모드이면 0을 반환합니다. |

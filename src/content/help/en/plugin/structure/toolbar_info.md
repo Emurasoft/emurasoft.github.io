@@ -92,7 +92,7 @@ Ideal width of the band, in pixels. This parameter is identical to the cxIdeal p
 
 `nBand`
 
-Zero-based index of the location where the band will be inserted. If you set this parameter to -1, the rebar control will add the new band at the last location.
+Zero-based index of the location where the band will be inserted. If you set this parameter to -1, the rebar control will add the new band at the last location. In Version 26.5.3 and earlier, an index equal to or larger than the number of bands inserts the band before the last one.
 
 `wPlugInCmdID`
 

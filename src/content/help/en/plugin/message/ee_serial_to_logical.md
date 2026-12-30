@@ -16,7 +16,7 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 `nSerial`
 
-Specifies a serial position to be converted.
+Specifies a serial position to be converted. If the position is beyond the end of the text, the coordinates of the end of the text are returned.
 
 `pptLogical`
 

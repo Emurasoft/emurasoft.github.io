@@ -43,6 +43,7 @@ EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN または EEREG\_EMEDITORUSERS が選択�
 | --- | --- |
 | REG\_BINARY | 任意の形式のバイナリ データ |
 | REG\_DWORD | 32 ビット数 |
+| REG\_QWORD | 64 ビット数 |
 | REG\_SZ | ヌル文字で終了する Unicode 文字列 |
 
 `lpData`
@@ -51,7 +52,7 @@ EEREG\_CONFIG、EEREG\_EMEDITORPLUGIN または EEREG\_EMEDITORUSERS が選択�
 
 `lpcbData`
 
-lpData パラメーターで指定されたバッファーのサイズをバイト数で指定する変数へのポインターです。設定がレジストリにある場合、関数から戻ると、この変数には lpData にコピーされたデータのサイズが格納されます。設定が INI ファイルにある場合、この変数は変更されません。また、REG\_BINARY の場合は、保存されているデータのサイズと正確に一致している必要があります。
+lpData パラメーターで指定されたバッファーのサイズをバイト数で指定する変数へのポインターです。設定がレジストリにある場合、関数から戻ると、この変数には lpData にコピーされたデータのサイズが格納されます。設定が INI ファイルにある場合、この変数は変更されません。また、REG\_BINARY の場合は、保存されているデータのサイズと正確に一致している必要があります。INI ファイルの REG\_SZ の場合、バッファーに収まらないテキストは途中で切り捨てられますが、戻り値は ERROR\_SUCCESS です。
 
 `dwFlags`
 

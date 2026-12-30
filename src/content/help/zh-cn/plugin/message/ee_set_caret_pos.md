@@ -38,7 +38,7 @@ lParam = (LPARAM) (POINT_PTR*) pptPos;
 
 ## 返回值
 
-如果成功，返回 `S_OK`。如果指定了 POS\_CELL\_LOGICAL 或 POS\_CELL\_VIEW，但文档不处于 CSV 模式，返回 `E_INVALIDARG`。如果指定的行不存在，光标不会移动，但会返回 `S_OK`。
+如果成功，返回 `S_OK`。如果指定了 POS\_CELL\_LOGICAL 或 POS\_CELL\_VIEW，但文档不处于 CSV 模式，返回 `E_INVALIDARG`。如果指定的行不存在，光标不会移动，但会返回 `S_OK`。此时如果指定了 POS\_CELL\_LOGICAL 或 POS\_CELL\_VIEW，除了快速查看模式以外，光标会移动到最后一行。
 
 ## 支持版本
 

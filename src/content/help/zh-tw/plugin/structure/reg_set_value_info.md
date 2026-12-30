@@ -51,6 +51,7 @@ typedef struct _REG_SET_VALUE_INFO {
 | --- | --- |
 | REG\_BINARY | 任何形式的二進位資料。 |
 | REG\_DWORD | 一個 32 位元的數字。 |
+| REG\_QWORD | 一個 64 位元的數字。 |
 | REG\_SZ | 一個以 null 結尾的 Unicode 字串。 |
 
 `lpData`

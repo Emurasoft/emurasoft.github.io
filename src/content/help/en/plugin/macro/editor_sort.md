@@ -42,7 +42,7 @@ Specifies a combination of the following values.
 | SORT\_GROUP\_IDENTICAL | Groups identical strings when sorted by occurrence. Must be specified with SORT\_OCCURRENCE. Supported on Version 19.8 or later. |
 | SORT\_OCCURRENCE | Sorts by occurrence. |
 | SORT\_RANDOM | Sorts randomly. |
-| SORT\_REMOVE\_EMPTY | Removes columns with an empty cell at the specified line if SORT\_COLUMNS is also specified. This has the same value as SORT\_INSPECT\_NOT\_SEL\_ONLY. Supported on Version 20.0 or later. |
+| SORT\_REMOVE\_EMPTY | Removes columns with an empty cell at the specified line if SORT\_COLUMNS is also specified. This has the same value as SORT\_INSPECT\_NOT\_SEL\_ONLY. Supported on Version 20.0 or later. In Version 26.5.3 and earlier, only the first column with an empty cell is removed. |
 | SORT\_REVERSE | Sorts in reverse order. Supported on Version 19.0 or later. |
 | SORT\_SIMILARITY | Sorts by similarity to the current line. Supported on Version 25.3 or later. |
 | SORT\_SELECTION\_ONLY | Inspects only the selected lines. |

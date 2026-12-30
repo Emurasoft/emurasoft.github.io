@@ -43,7 +43,7 @@ specified location.
 
 ## Return Values
 
-Returns `S_OK` if successful. Returns `E_INVALIDARG` if POS\_CELL\_LOGICAL or POS\_CELL\_VIEW is specified and the document is not in CSV mode. If the specified line does not exist, the cursor does not move, but `S_OK` is returned.
+Returns `S_OK` if successful. Returns `E_INVALIDARG` if POS\_CELL\_LOGICAL or POS\_CELL\_VIEW is specified and the document is not in CSV mode. If the specified line does not exist, the cursor does not move, but `S_OK` is returned. With POS\_CELL\_LOGICAL and POS\_CELL\_VIEW, the cursor moves to the last line instead, except in Fast View mode.
 
 ## Examples
 

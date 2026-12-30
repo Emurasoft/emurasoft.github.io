@@ -1,6 +1,6 @@
 # Editor\_EditColumn
 
-현재 CSV 문서의 지정한 열을 이동, 복사, 삭제 또는 결합합니다. 이 인라인 함수를 사용하거나 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 메시지를 명시적으로 보낼 수 있습니다.
+현재 CSV 문서의 지정한 열을 이동, 복사, 삭제, 결합 또는 선택합니다. 이 인라인 함수를 사용하거나 [EE\_EDIT\_COLUMN](../message/ee_edit_column) 메시지를 명시적으로 보낼 수 있습니다.
 
 ```cpp
 HRESULT Editor_EditColumn( HWND hwnd, UINT nFlags, int iColumnFrom1, int iColumnFrom2, int iColumnTo, LPCWSTR pszInsert, UINT nCombineFlags = 0, LPCWSTR pszLocale = NULL );

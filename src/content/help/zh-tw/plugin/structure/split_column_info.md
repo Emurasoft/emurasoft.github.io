@@ -63,7 +63,7 @@ typedef struct _SPLIT_COLUMN_INFO {
 | SORT\_STRINGSORT | 標點符號被視為與符號相同。 |
 | SORT\_TEXT | 對文字進行排序。 |
 | SORT\_WORDS | 按字數對字串進行排序。 |
-| SPLIT\_DONT\_DISCARD\_EXTRA | 當 `nLimit` 不為 0 時，不丟棄多餘的分割字串。支援 22.1 或之後的版本。 |
+| SPLIT\_DONT\_DISCARD\_EXTRA | 當 `nLimit` 不為 0 時，不丟棄多餘的分割字串。支援 22.1 或之後的版本。在 26.5.3 和更早的版本中，如果不將儲存格分割為欄或行，則會忽略此旗標。 |
 
 `anColumns`
 

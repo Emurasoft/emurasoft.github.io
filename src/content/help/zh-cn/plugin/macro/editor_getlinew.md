@@ -45,7 +45,7 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 | 值 | 含义 |
 | --- | --- |
 | FLAG\_LOGICAL | 指定 `yLine` 参数使用逻辑坐标。如果未指定，则使用显示坐标。 |
-| FLAG\_WITH\_CRLF | 在文本中添加换行符。 |
+| FLAG\_WITH\_CRLF | 在文本中添加该行的换行符。在 Version 26.5.3 及更早的版本中，如果未指定 FLAG\_LOGICAL，文档的最后一行也会添加 CR+LF。 |
 
 该参数的高位字被忽略。目标文档由 `hDoc` 参数指定。
 

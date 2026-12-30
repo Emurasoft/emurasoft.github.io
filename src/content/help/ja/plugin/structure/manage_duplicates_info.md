@@ -60,7 +60,7 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 `pszInsert`
 
-CSV 文書の上下隣の重複したセルを結合する時に挿入する文字列を指定します。
+CSV 文書の上下隣の重複したセルを結合する時に挿入する文字列を指定します。何も挿入しない場合は、空の文字列を指定します。Version 26.5.3 以前では、セルを結合する場合は NULL を指定できず、結合しない場合は NULL を指定する必要があります。
 
 `nCombineFlags`
 

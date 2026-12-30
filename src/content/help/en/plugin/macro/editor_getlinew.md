@@ -47,7 +47,7 @@ The low word of this parameter is a combination of the following values.
 | Value | Meaning |
 | --- | --- |
 | FLAG\_LOGICAL | Specifies that the `yLine` parameter is in logical coordinates. If this is not specified, it is in display coordinates. |
-| FLAG\_WITH\_CRLF | Adds return codes to the text. |
+| FLAG\_WITH\_CRLF | Adds the newline characters of the line to the text. In Version 26.5.3 and earlier, CR+LF is also added to the last line of the document if FLAG\_LOGICAL is not specified. |
 
 The high word of this parameter is ignored. The target document is specified by the `hDoc` parameter.
 

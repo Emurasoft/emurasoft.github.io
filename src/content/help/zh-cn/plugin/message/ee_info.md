@@ -72,7 +72,7 @@ lParam = (LPARAM)lParam;
 | EI\_COMBINE\_HISTORY | 在指定 FALSE 之前，将之后的所有更改合并为一个撤消项目。请在第一次更改之前指定 TRUE，在最后一次更改之后指定 FALSE。支持 Version 9.00 或之后的版本。 | (BOOL)bCombine<br> 开始时为 TRUE，结束时为 FALSE。 | 不使用。 |
 | EI\_GET\_BAR\_TEXT\_COLOR | 检索自定义分栏的文本颜色。支持 Version 9.00 或之后的版本。 | 不使用。 | (COLORREF)clrText<br> 返回文本颜色的 RGB 值。 |
 | EI\_GET\_BAR\_BACK\_COLOR | 检索自定义分栏的背景颜色。支持 Version 9.00 或之后的版本。 | 不使用。 | (COLORREF)clrBack<br> 返回背景颜色的 RGB 值。 |
-| EI\_GET\_RETURN\_TYPE | 检索指定行的换行方式。如果指定行是文档的最后一行，并且没有换行，那就检索前一行的换行方式。支持 Version 9.00 或之后的版本。 | (UINT\_PTR)yLogicalLine<br> 指定逻辑行的索引。 | (int)nReturnType<br> 返回 RETURN\_METHOD\_BOTH，RETURN\_METHOD\_CR\_ONLY，或 RETURN\_METHOD\_LF\_ONLY。 |
+| EI\_GET\_RETURN\_TYPE | 检索指定行的换行方式。如果指定行是文档的最后一行，并且没有换行，那就检索前一行的换行方式。支持 Version 9.00 或之后的版本。 | (UINT\_PTR)yLogicalLine<br> 指定逻辑行的索引。 | (int)nReturnType<br> 返回 RETURN\_METHOD\_BOTH，RETURN\_METHOD\_CR\_ONLY，或 RETURN\_METHOD\_LF\_ONLY。如果该行是延续到下一行的很长的行，则返回 3；如果该行不存在，则返回 0。 |
 | EI\_GET\_ACTIVE\_DOC | 检索活动文档的句柄。支持 Version 10.00 或之后的版本。 | 不使用。 | (HEEDOC)hDoc<br> 返回该文档的句柄。 |
 | EI\_SET\_ACTIVE\_DOC | 激活一个文档。支持 Version 10.00 或之后的版本。 | (HEEDOC)hDoc<br>指定要被激活文档的句柄。 | (BOOL)bSuccess<br> 如果成功，返回 TRUE；如果不成功，返回 FALSE。 |
 | EI\_GET\_SYNC\_SESSION | 如果文档处于比较或同步滚动模式，检索文档的会话 ID。支持 Version 10.00 或之后的版本。 | 不使用。 | (int)nSessionID<br> 如果文档处于比较或同步滚动模式，返回会话 ID。如果文档处于标准模式，返回 0。 |

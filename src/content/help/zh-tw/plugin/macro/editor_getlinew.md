@@ -45,7 +45,7 @@ UINT_PTR Editor_GetLineW( HWND hwnd, HEEDOC hDoc, UINT_PTR yLine, LPWSTR pBuf, U
 | 值 | 含義 |
 | --- | --- |
 | FLAG\_LOGICAL | 指定 `yLine` 參數為邏輯座標。如果未指定，則為顯示座標。 |
-| FLAG\_WITH\_CRLF | 在文字中加入換行字元。 |
+| FLAG\_WITH\_CRLF | 在文字中加入該行的換行字元。在 26.5.3 和更早的版本中，如果未指定 FLAG\_LOGICAL，文件的最後一行也會加入 CR+LF。 |
 
 該參數的高位字組會被忽略。目標文件由 `hDoc` 參數指定。
 

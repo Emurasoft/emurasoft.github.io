@@ -28,7 +28,7 @@ typedef struct _GET_LINE_INFO {
 | 值 | 含义 |
 | --- | --- |
 | FLAG\_LOGICAL | 指定 `yLine` 字段使用逻辑坐标。 |
-| FLAG\_WITH\_CRLF | 在文本中添加换行符。 |
+| FLAG\_WITH\_CRLF | 在文本中添加该行的换行符。在 Version 26.5.3 及更早的版本中，如果未指定 FLAG\_LOGICAL，文档的最后一行也会添加 CR+LF。 |
 | FLAG\_GET\_CRLF\_BYTE | 指示用表示换行符的标志填充 `byteCrLf` 字段。FLAG\_LOGICAL 同样必须被指定。支持 Version 10.00 或之后的版本。 |
 
 该参数的高位字为目标文档的标签页的索引。如果该标签页的拆分窗口中有两个文档，则以活动文档为目标。应在标志的较高位字处指定从 1 开始的索引。如果在标志的较高位字处指定 0，则当前的活动文档将成为目标。如果在标志的较高位字处指定了 USE\_HDOC，则 `hDoc` 字段指定目标文档的句柄。

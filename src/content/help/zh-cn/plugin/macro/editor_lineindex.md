@@ -23,7 +23,7 @@ UINT_PTR Editor_LineIndex( HWND hwnd, BOOL bLogical, UINT_PTR yLine );
 
 ## 返回值
 
-返回值是在 `yLine` 参数中指定的行的字符索引。
+返回值是在 `yLine` 参数中指定的行的字符索引。在 Version 26.5.3 及更早的版本中，在快速查看模式下，即使使用显示坐标，也会计入被筛选隐藏的行。
 
 ## 示例
 

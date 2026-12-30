@@ -62,7 +62,7 @@ typedef struct _SPLIT_COLUMN_INFO {
 | SORT\_STRINGSORT | 句読点が記号と同様に扱われます。 |
 | SORT\_TEXT | テキストを並べ替えます。 |
 | SORT\_WORDS | 単語数で並べ替えます。 |
-| SPLIT\_DONT\_DISCARD\_EXTRA | nLimit が 0 でない時、余分な文字列を破棄しません。Version 22.1 以上で利用できます。 |
+| SPLIT\_DONT\_DISCARD\_EXTRA | nLimit が 0 でない時、余分な文字列を破棄しません。Version 22.1 以上で利用できます。Version 26.5.3 以前では、列または行に分割しない場合、このフラグは無視されます。 |
 
 `anColumns`
 

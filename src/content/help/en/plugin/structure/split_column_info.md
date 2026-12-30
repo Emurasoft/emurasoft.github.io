@@ -63,7 +63,7 @@ You can specify a combination of the following values. SORT\_ENABLED must be spe
 | SORT\_STRINGSORT | Punctuation marks are treated the same as symbols. |
 | SORT\_TEXT | Sorts text. |
 | SORT\_WORDS | Sorts strings by the number of words. |
-| SPLIT\_DONT\_DISCARD\_EXTRA | Does not discard extra split strings when `nLimit` is not 0. Supported on Version 22.1 or later. |
+| SPLIT\_DONT\_DISCARD\_EXTRA | Does not discard extra split strings when `nLimit` is not 0. Supported on Version 22.1 or later. In Version 26.5.3 and earlier, this flag is ignored if the cells are not split into columns or lines. |
 
 `anColumns`
 

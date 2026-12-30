@@ -73,11 +73,11 @@ Specifies the buffer size in characters for the string to retrieve. The buffer m
 
 `nVisibleLinesAbove`
 
-Specifies the number of additional lines to display above matched lines, from 0 to 20. Uses the previously used value if -1 is specified.
+Specifies the number of additional lines to display above matched lines, from 0 to 20. Uses the previously used value if -1 is specified. The EE\_GET\_FILTER message does not set this field. Use the EE\_INFO message with EI\_GET\_FILTER\_VISIBLE\_LINES\_ABOVE instead.
 
 `nVisibleLinesBelow`
 
-Specifies the number of additional lines to display below matched lines, from 0 to 20. Uses the previously used value if -1 is specified.
+Specifies the number of additional lines to display below matched lines, from 0 to 20. Uses the previously used value if -1 is specified. The EE\_GET\_FILTER message does not set this field. Use the EE\_INFO message with EI\_GET\_FILTER\_VISIBLE\_LINES\_BELOW instead.
 
 ## Version
 

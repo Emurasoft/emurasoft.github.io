@@ -41,7 +41,7 @@ HRESULT Editor_Sort( HWND hwnd, UINT nFlags, LPCWSTR pszLocale, int nNumOfColumn
 | SORT\_GROUP\_IDENTICAL | 按出现次数排序时，将相同的字符串归为一组。必须与 SORT\_OCCURRENCE 一起指定。支持 Version 19.8 或之后的版本。 |
 | SORT\_OCCURRENCE | 按出现次数排序。 |
 | SORT\_RANDOM | 随机排序。 |
-| SORT\_REMOVE\_EMPTY | 如果还指定了 SORT\_COLUMNS，则删除指定行中包含空单元格的列。此值与 SORT\_INSPECT\_NOT\_SEL\_ONLY 相同。支持 Version 20.0 或之后的版本。 |
+| SORT\_REMOVE\_EMPTY | 如果还指定了 SORT\_COLUMNS，则删除指定行中包含空单元格的列。此值与 SORT\_INSPECT\_NOT\_SEL\_ONLY 相同。支持 Version 20.0 或之后的版本。在 Version 26.5.3 及更早的版本中，仅删除第一个包含空单元格的列。 |
 | SORT\_REVERSE | 反向排序。支持 Version 19.0 或之后的版本。 |
 | SORT\_SIMILARITY | 按与当前行的相似度排序。支持 Version 25.3 或之后的版本。 |
 | SORT\_SELECTION\_ONLY | 仅检查所选的行。 |

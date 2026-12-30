@@ -41,7 +41,7 @@ EmEditor ビューまたはフレームのウィンドウ ハンドルを指定�
 | SORT\_GROUP\_IDENTICAL | 出現頻度で並べ替える時、同じ文字列をグループ化します。SORT\_OCCURRENCE と共に指定する必要があります。Version 19.8 以上で利用できます。 |
 | SORT\_OCCURRENCE | 出現頻度で並べ替えます。 |
 | SORT\_RANDOM | ランダムに並べ替えます。 |
-| SORT\_REMOVE\_EMPTY | SORT\_COLUMNS と共に指定されている場合、指定行のセルが空の列を削除します。SORT\_INSPECT\_NOT\_SEL\_ONLY と同じ値です。Version 20.0 以上で利用できます。 |
+| SORT\_REMOVE\_EMPTY | SORT\_COLUMNS と共に指定されている場合、指定行のセルが空の列を削除します。SORT\_INSPECT\_NOT\_SEL\_ONLY と同じ値です。Version 20.0 以上で利用できます。Version 26.5.3 以前では、空のセルを持つ最初の列のみが削除されます。 |
 | SORT\_REVERSE | 逆順に並べ替えます。Version 19.0 以上で利用できます。 |
 | SORT\_SIMILARITY | 現在の行との類似度で並べ替えます。Version 25.3 以上で利用できます。 |
 | SORT\_SELECTION\_ONLY | 選択された行のみ並べ替えます。 |

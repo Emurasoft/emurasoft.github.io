@@ -72,7 +72,7 @@ lParam = (LPARAM)lParam;
 | EI\_COMBINE\_HISTORY | 將後續的所有變更合併為一個復原項目，直到指定 FALSE 為止。請在第一次變更之前指定 TRUE，並在最後一次變更之後指定 FALSE。支援 9.00 或之後的版本。 | (BOOL)bCombine<br> 開始時為 TRUE，結束時為 FALSE。 | 不使用。 |
 | EI\_GET\_BAR\_TEXT\_COLOR | 檢索自訂列的文字顏色。支援 9.00 或之後的版本。 | 不使用。 | (COLORREF)clrText<br> 返回文字顏色的 RGB 值。 |
 | EI\_GET\_BAR\_BACK\_COLOR | 檢索自訂列的背景顏色。支援 9.00 或之後的版本。 | 不使用。 | (COLORREF)clrBack<br> 返回背景顏色的 RGB 值。 |
-| EI\_GET\_RETURN\_TYPE | 檢索指定行的換行方式。如果指定的行是文件的最後一行，並且沒有換行，那就檢索前一行的換行方式。支援 9.00 或之後的版本。 | (UINT\_PTR)yLogicalLine<br> 指定邏輯行的索引。 | (int)nReturnType<br> 返回 RETURN\_METHOD\_BOTH，RETURN\_METHOD\_CR\_ONLY，或 RETURN\_METHOD\_LF\_ONLY。 |
+| EI\_GET\_RETURN\_TYPE | 檢索指定行的換行方式。如果指定的行是文件的最後一行，並且沒有換行，那就檢索前一行的換行方式。支援 9.00 或之後的版本。 | (UINT\_PTR)yLogicalLine<br> 指定邏輯行的索引。 | (int)nReturnType<br> 返回 RETURN\_METHOD\_BOTH，RETURN\_METHOD\_CR\_ONLY，或 RETURN\_METHOD\_LF\_ONLY。如果該行是延續到下一行的很長的行，則返回 3；如果該行不存在，則返回 0。 |
 | EI\_GET\_ACTIVE\_DOC | 檢索使用中的文件的控制代碼。支援 10.00 或之後的版本。 | 不使用。 | (HEEDOC)hDoc<br> 返回該文件的控制代碼。 |
 | EI\_SET\_ACTIVE\_DOC | 啟用一個文件。支援 10.00 或之後的版本。 | (HEEDOC)hDoc<br>指定要被啟用文件的控制代碼。 | (BOOL)bSuccess<br> 如果成功，返回 TRUE；如果不成功，返回 FALSE。 |
 | EI\_GET\_SYNC\_SESSION | 如果文件處於比較或同步捲動模式，檢索文件的工作階段 ID。支援 10.00 或之後的版本。 | 不使用。 | (int)nSessionID<br> 如果文件處於比較或同步捲動模式，返回工作階段 ID。如果文件是標準模式，返回 0。 |

@@ -22,7 +22,7 @@ Pointer to the buffer that will receive the text.
 
 ## Return Values
 
-The return value is the required size, in characters including the terminating NULL character, for a buffer that can receive the text. If `nBufferSize` is smaller than this size, the buffer does not receive the whole word, and it can be empty.
+The return value is the required size, in characters including the terminating NULL character, for a buffer that can receive the text. If `nBufferSize` is smaller than this size, the buffer does not receive the whole word, and it can be empty. In Version 26.5.3 and earlier, if text is selected in Fast View mode, the selected text is retrieved instead of the word.
 
 ## Version
 

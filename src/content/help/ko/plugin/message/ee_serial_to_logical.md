@@ -12,7 +12,7 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 `nSerial`
 
-변환할 일련 위치를 지정합니다.
+변환할 일련 위치를 지정합니다. 위치가 텍스트의 끝을 넘으면 텍스트 끝의 좌표가 반환됩니다.
 
 `pptLogical`
 

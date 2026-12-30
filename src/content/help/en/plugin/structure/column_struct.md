@@ -77,7 +77,7 @@ The following values can also be combined.
 
 | Value | Meaning |
 | --- | --- |
-| CELL\_DONT\_CHECK\_DELIMITER | Does not check whether each cell contains `pszDelimiter`. If this flag is not specified, the message fails if any cell contains `pszDelimiter`. |
+| CELL\_DONT\_CHECK\_DELIMITER | Does not check whether each cell contains `pszDelimiter`. If this flag is not specified, the message fails if any cell contains `pszDelimiter`. In Version 26.5.3 and earlier, the cells are never checked in Fast View mode. |
 | USE\_HGLOBAL | Specifies that the text is returned in `hGlobalData`. The text is returned in `hGlobalData` even if this flag is not specified, but specifying it is recommended. |
 
 `hGlobalData`

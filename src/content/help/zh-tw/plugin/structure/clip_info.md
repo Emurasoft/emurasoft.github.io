@@ -57,13 +57,14 @@ typedef struct _CLIP_INFO {
 | SEL\_TYPE\_LINE | 剪貼簿格式是文字行。 |
 | SEL\_TYPE\_BOX | 剪貼簿格式是文字的垂直選取範圍。 |
 | SEL\_TYPE\_CELL | 剪貼簿格式是 CSV 文件的儲存格。 |
+| SEL\_TYPE\_TSV | 剪貼簿中有從 Excel 等試算表程式複製的儲存格。只有當 `iPos` 為 (UINT)-1 時才會返回此值。 |
 
 除非 nAction 是 CI\_MOVE\_CLIP，否則下列值可以與這個欄位組合。
 
 | 值 | 含義 |
 | --- | --- |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 防止目前的真正的剪貼簿上的內容被剪貼簿歷史記錄所取代。 |
-| CI\_FLAG\_HTML | 當 nAction 是 CI\_GET\_CLIP 時，檢索 HTML 文字而不是純文字；當 nAction 是 CI\_CLIP\_AVAILABLE 時，檢查 HTML 文字。支援 21.0 或之後的版本。 |
+| CI\_FLAG\_HTML | 當 nAction 是 CI\_GET\_CLIP 時，檢索 HTML 文字而不是純文字；當 nAction 是 CI\_CLIP\_AVAILABLE 時，檢查 HTML 文字。支援 21.0 或之後的版本。當 `iPos` 為 (UINT)-1 時，此旗標不會檢索 HTML 文字。 |
 
 ## 支援版本
 

@@ -18,7 +18,7 @@ Specifies the position in the file, in bytes in the encoding of the document, wh
 
 `ptLogical`
 
-Receives the logical position when used with EI\_FILE\_POS\_TO\_LOGICAL. It receives { -1, -1 } if the file position is outside of the text. Specifies the logical position when used with EI\_LOGICAL\_TO\_FILE\_POS.
+Receives the logical position when used with EI\_FILE\_POS\_TO\_LOGICAL. It receives { -1, -1 } if the file position is outside of the text. Specifies the logical position when used with EI\_LOGICAL\_TO\_FILE\_POS. In Fast View mode, a file position outside of the text is adjusted to the beginning or the end of the text, and { 0, 0 } is received if the position has not been indexed yet.
 
 ## Version
 

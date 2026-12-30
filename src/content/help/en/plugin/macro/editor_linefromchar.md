@@ -36,7 +36,7 @@ cursor).
 ## Return Values
 
 The return value is the zero-based line number of the line containing the
-character index specified by `nSerialIndex`.
+character index specified by `nSerialIndex`. In Version 26.5.3 and earlier, lines hidden by a filter are counted in Fast View mode even in the display coordinates.
 
 ## Examples
 

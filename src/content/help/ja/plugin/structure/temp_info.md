@@ -60,6 +60,7 @@ typedef struct _TEMP_INFO {
 | TEMP\_INFO\_CLOSE | nID に指定された一時テキストを閉じます。 |
 | TEMP\_INFO\_SAVE | nID に指定された一時テキストが変更されている場合に保存します。 |
 | TEMP\_INFO\_NO\_ID | 一時テキストを開き、ID を設定しません。このフラグによって開かれた文書は、ユーザーが [ファイル] メニューの [名前を付けて保存] を選択することによりファイルに保存することができます。タイトルとアイコンは無視されます。Version 25.4.3 以上で利用できます。 |
+| TEMP\_INFO\_ALLOW\_SAVE\_AS | TEMP\_INFO\_OPEN と組み合わせることができます。文書は ID を保持しますが、[ファイル] メニューの [上書き保存] および [名前を付けて保存] は、テキストを送り返す代わりにファイルに保存します。保存した文書は一時テキストではなくなります。Version 26.5.1 以上で利用できます。 |
 
 [EVENT\_TEMP\_SAVING](../event/index) イベントでは、このフィールドは、テキストが保存される時は 0、閉じられるためにテキストが保存される時は TEMP\_INFO\_CLOSED、nID に指定された一時テキストが閉じられる時は TEMP\_INFO\_QUIT になります。TEMP\_INFO\_QUIT の場合、`pszTempText` は NULL です。 [EE\_EDIT\_TEMP](../message/ee_edit_temp) メッセージは TEMP\_INFO\_QUIT を無視します。
 

@@ -22,7 +22,7 @@ HRESULT Editor_RearrangeColumns( HWND hwnd, UINT nColumnArraySize, const int* pi
 
 ## 返回值
 
-返回值是 HRESULT。如果消息成功，则返回值为 S\_OK（零）。如果消息失败，则返回值为错误值。在快速查看模式下，除非启用了编辑，否则返回值为 E\_NOTIMPL。
+返回值是 HRESULT。如果消息成功，则返回值为 S\_OK（零）。如果消息失败，则返回值为错误值。在快速查看模式下，除非启用了编辑，否则返回值为 E\_NOTIMPL。如果某一行缺少任何一个指定的列，则消息失败。在 Version 26.5.3 及更早的版本中，消息失败时，该行之前的行已经重新排列；如果使用了筛选，隐藏的行也会被更改。
 
 ## 示例
 

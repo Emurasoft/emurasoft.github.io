@@ -23,7 +23,7 @@ Pointer to the buffer that will receive the text.
 ## Return Values
 
 The return value is the required
-size, in characters, for a buffer that can receive the text, whether _pGetCellInfo->cch_ is zero or not. If _pGetCellInfo->iColumn_ is -1, the return value is the number of columns, or 0 if the document is not in CSV mode. If the line or the column does not exist, the return value is 0. In Fast View mode, only the columns that have been displayed so far are counted, and other columns cannot be retrieved.
+size, in characters, for a buffer that can receive the text, whether _pGetCellInfo->cch_ is zero or not. If _pGetCellInfo->iColumn_ is -1, the return value is the number of columns, or 0 if the document is not in CSV mode. If the line or the column does not exist, the return value is 0. In Fast View mode, only the columns that have been displayed so far are counted, and other columns cannot be retrieved. If the buffer is too small, the text is truncated. In Version 26.5.3 and earlier, the text is empty in this case if CELL\_INCLUDE\_QUOTES or CELL\_INCLUDE\_QUOTES\_AND\_DELIMITER is specified.
 
 ## Version
 

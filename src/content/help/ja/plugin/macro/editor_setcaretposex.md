@@ -41,7 +41,7 @@ POS\_VIEW、POS\_LOGICAL\_\*、POS\_CELL\_\* の値のいずれかを指定し�
 
 ## 戻り値
 
-成功すると `S_OK` を返します。POS\_CELL\_LOGICAL または POS\_CELL\_VIEW が指定されていて、文書が CSV モードでない場合は `E_INVALIDARG` を返します。指定した行が存在しない場合、カーソルは移動しませんが、`S_OK` を返します。
+成功すると `S_OK` を返します。POS\_CELL\_LOGICAL または POS\_CELL\_VIEW が指定されていて、文書が CSV モードでない場合は `E_INVALIDARG` を返します。指定した行が存在しない場合、カーソルは移動しませんが、`S_OK` を返します。ただし、この場合に POS\_CELL\_LOGICAL または POS\_CELL\_VIEW を指定していると、高速ビュー モードを除いて、カーソルは最後の行に移動します。
 
 ## 例
 

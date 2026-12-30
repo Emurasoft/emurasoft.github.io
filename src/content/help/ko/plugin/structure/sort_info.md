@@ -48,7 +48,7 @@ typedef struct _SORT_INFO {
 | SORT\_GROUP\_IDENTICAL | 출현 빈도로 정렬할 때 동일한 문자열을 그룹으로 묶습니다. SORT\_OCCURRENCE와 함께 지정해야 합니다. 버전 19.8 이상에서 지원됩니다. |
 | SORT\_OCCURRENCE | 출현 빈도로 정렬합니다. |
 | SORT\_RANDOM | 무작위로 정렬합니다. |
-| SORT\_REMOVE\_EMPTY | SORT\_COLUMNS도 지정한 경우 지정한 줄에서 빈 셀을 가진 열을 제거합니다. 이 값은 SORT\_INSPECT\_NOT\_SEL\_ONLY와 같습니다. 버전 20.0 이상에서 지원됩니다. |
+| SORT\_REMOVE\_EMPTY | SORT\_COLUMNS도 지정한 경우 지정한 줄에서 빈 셀을 가진 열을 제거합니다. 이 값은 SORT\_INSPECT\_NOT\_SEL\_ONLY와 같습니다. 버전 20.0 이상에서 지원됩니다. 버전 26.5.3 이하에서는 빈 셀을 가진 첫 번째 열만 제거됩니다. |
 | SORT\_REVERSE | 역순으로 정렬합니다. 버전 19.0 이상에서 지원됩니다. |
 | SORT\_SIMILARITY | 현재 줄과의 유사도로 정렬합니다. 버전 25.3 이상에서 지원됩니다. |
 | SORT\_SELECTION\_ONLY | 선택한 줄만 검사합니다. |

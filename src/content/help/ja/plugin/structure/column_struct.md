@@ -75,7 +75,7 @@ Editor\_GetColumn インライン関数 (EE\_GET\_COLUMN メッセージ) で使
 
 | 値 | 説明 |
 | --- | --- |
-| CELL\_DONT\_CHECK\_DELIMITER | 各セルが `pszDelimiter` を含んでいるかどうかを調べません。このフラグを指定しない場合、いずれかのセルが `pszDelimiter` を含んでいると、メッセージは失敗します。 |
+| CELL\_DONT\_CHECK\_DELIMITER | 各セルが `pszDelimiter` を含んでいるかどうかを調べません。このフラグを指定しない場合、いずれかのセルが `pszDelimiter` を含んでいると、メッセージは失敗します。Version 26.5.3 以前では、高速ビュー モードの場合、セルは調べられません。 |
 | USE\_HGLOBAL | テキストを `hGlobalData` で返すことを指定します。このフラグを指定しなくてもテキストは `hGlobalData` で返されますが、指定することをお勧めします。 |
 
 `hGlobalData`

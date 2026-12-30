@@ -60,6 +60,7 @@ typedef struct _TEMP_INFO {
 | TEMP\_INFO\_CLOSE | 關閉用 nID 指定的臨時文字。 |
 | TEMP\_INFO\_SAVE | 如果用 nID 指定的臨時文字已修改，則儲存它。 |
 | TEMP\_INFO\_NO\_ID | 開啟一個臨時文字，不設定 ID。使用此旗標開啟的文件可以在使用者選擇 **「檔案」** 功能表中的 **「另存新檔」** 時儲存到檔案中。標題和圖示會被忽略。支援 25.4.3 或之後的版本。 |
+| TEMP\_INFO\_ALLOW\_SAVE\_AS | 可以與 TEMP\_INFO\_OPEN 組合使用。文件會保留其 ID，但 **「檔案」** 功能表中的 **「儲存」** 和 **「另存新檔」** 會儲存到檔案中，而不是傳回文字。已儲存的文件不再是臨時文字。支援 26.5.1 或之後的版本。 |
 
 在 [EVENT\_TEMP\_SAVING](../event/index) 事件中，儲存文字時，此欄位為 0。因為文字正在被關閉而儲存時，此欄位為 TEMP\_INFO\_CLOSED。nID 指定的臨時文字被關閉時，此欄位為 TEMP\_INFO\_QUIT。如果是 TEMP\_INFO\_QUIT，`pszTempText` 為 NULL。[EE\_EDIT\_TEMP](../message/ee_edit_temp) 訊息會忽略 TEMP\_INFO\_QUIT。
 

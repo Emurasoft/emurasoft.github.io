@@ -51,6 +51,7 @@ typedef struct _REG_QUERY_VALUE_INFO {
 | --- | --- |
 | REG\_BINARY | 任何形式的二进制数据。 |
 | REG\_DWORD | 一个 32 位数字。 |
+| REG\_QWORD | 一个 64 位数字。 |
 | REG\_SZ | 一个以 null 结尾的 Unicode 字符串。 |
 
 `lpData`
@@ -59,7 +60,7 @@ typedef struct _REG_QUERY_VALUE_INFO {
 
 `lpcbData`
 
-一个指针指向一个变量，这个变量以字节为单位表示由 lpData 参数指定的缓冲区的大小。如果设置保存在注册表中，函数返回时，这个变量包含被复制到 lpData 上的数据大小。如果设置保存在 INI 文件中，这个变量不会更改；对于 REG\_BINARY，它必须与保存的数据大小完全相同。
+一个指针指向一个变量，这个变量以字节为单位表示由 lpData 参数指定的缓冲区的大小。如果设置保存在注册表中，函数返回时，这个变量包含被复制到 lpData 上的数据大小。如果设置保存在 INI 文件中，这个变量不会更改；对于 REG\_BINARY，它必须与保存的数据大小完全相同。对于 INI 文件中的 REG\_SZ，缓冲区容纳不下的文本会被截断，但返回值仍为 ERROR\_SUCCESS。
 
 `dwFlags`
 

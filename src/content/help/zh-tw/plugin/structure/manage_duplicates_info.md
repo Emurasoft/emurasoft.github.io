@@ -60,7 +60,7 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 `pszInsert`
 
-指定在合併 CSV 文件中垂直相鄰的重複儲存格時要插入的字串。
+指定在合併 CSV 文件中垂直相鄰的重複儲存格時要插入的字串。如果不插入任何內容，請指定空字串。在 26.5.3 和更早的版本中，如果合併儲存格，則此欄位不能為 NULL；如果不合併，則必須為 NULL。
 
 `nCombineFlags`
 

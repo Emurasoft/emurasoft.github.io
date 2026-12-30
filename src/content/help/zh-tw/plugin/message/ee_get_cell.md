@@ -20,7 +20,7 @@ lParam = (LPARAM) (LPWSTR) szString;
 
 ## 返回值
 
-無論 _pGetCellInfo->cch_ 是否為零，返回值都是一個緩衝區能接收文字的必需的大小，以字元為單位。如果 _pGetCellInfo->iColumn_ 是 -1，返回值是欄數，如果文件不是 CSV 模式，則為 0。如果行或欄不存在，返回值為 0。在快速檢視模式中，只會計算到目前為止已顯示過的欄，而無法檢索其他欄。
+無論 _pGetCellInfo->cch_ 是否為零，返回值都是一個緩衝區能接收文字的必需的大小，以字元為單位。如果 _pGetCellInfo->iColumn_ 是 -1，返回值是欄數，如果文件不是 CSV 模式，則為 0。如果行或欄不存在，返回值為 0。在快速檢視模式中，只會計算到目前為止已顯示過的欄，而無法檢索其他欄。如果緩衝區太小，文字會被截斷。在 26.5.3 和更早的版本中，如果指定了 CELL\_INCLUDE\_QUOTES 或 CELL\_INCLUDE\_QUOTES\_AND\_DELIMITER，此時文字為空。
 
 ## 支援版本
 

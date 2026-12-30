@@ -40,7 +40,7 @@ POS\_VIEW, POS\_LOGICAL\_\*, POS\_CELL\_\* 값 중 하나를 지정합니다. PO
 
 ## 반환 값
 
-성공하면 `S_OK`를 반환합니다. POS\_CELL\_LOGICAL 또는 POS\_CELL\_VIEW를 지정했는데 문서가 CSV 모드가 아니면 `E_INVALIDARG`를 반환합니다. 지정한 줄이 존재하지 않으면 커서는 이동하지 않지만 `S_OK`를 반환합니다.
+성공하면 `S_OK`를 반환합니다. POS\_CELL\_LOGICAL 또는 POS\_CELL\_VIEW를 지정했는데 문서가 CSV 모드가 아니면 `E_INVALIDARG`를 반환합니다. 지정한 줄이 존재하지 않으면 커서는 이동하지 않지만 `S_OK`를 반환합니다. 이때 POS\_CELL\_LOGICAL 또는 POS\_CELL\_VIEW를 지정했으면 빠른 보기 모드를 제외하고 커서가 마지막 줄로 이동합니다.
 
 ## 예시
 

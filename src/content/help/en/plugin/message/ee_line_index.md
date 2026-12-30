@@ -22,8 +22,8 @@ FALSE if the line number is by the display coordinates.
 `yLine`
 
 Specifies the zero-based line number. A value of -1 specifies the current
-line number (the line that contains the cursor).
+line number (the line that contains the cursor). If -1 is specified, the logical line that contains the cursor is used regardless of `bLogical`.
 
 ## Return Values
 
-The return value is the character index of the line specified in the `yLine` parameter.
+The return value is the character index of the line specified in the `yLine` parameter. In Version 26.5.3 and earlier, lines hidden by a filter are counted in Fast View mode even in the display coordinates.

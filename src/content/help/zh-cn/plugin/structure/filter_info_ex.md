@@ -73,11 +73,11 @@ typedef struct _FILTER_INFO_EX {
 
 `nVisibleLinesAbove`
 
-指定要在匹配行上方显示的额外的可见行数，范围为 0 到 20。如果指定了 -1，则使用先前使用的值。
+指定要在匹配行上方显示的额外的可见行数，范围为 0 到 20。如果指定了 -1，则使用先前使用的值。EE\_GET\_FILTER 消息不设置此字段。请改用指定了 EI\_GET\_FILTER\_VISIBLE\_LINES\_ABOVE 的 EE\_INFO 消息。
 
 `nVisibleLinesBelow`
 
-指定要在匹配行下方显示的额外的可见行数，范围为 0 到 20。如果指定了 -1，则使用先前使用的值。
+指定要在匹配行下方显示的额外的可见行数，范围为 0 到 20。如果指定了 -1，则使用先前使用的值。EE\_GET\_FILTER 消息不设置此字段。请改用指定了 EI\_GET\_FILTER\_VISIBLE\_LINES\_BELOW 的 EE\_INFO 消息。
 
 ## 版本
 

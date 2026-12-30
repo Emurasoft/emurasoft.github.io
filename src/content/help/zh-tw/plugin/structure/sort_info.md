@@ -48,7 +48,7 @@ typedef struct _SORT_INFO {
 | SORT\_GROUP\_IDENTICAL | 按出現次數對相同的字串進行群組。必須與 SORT\_OCCURRENCE 一起指定。支援 19.8 或之後的版本。 |
 | SORT\_OCCURRENCE | 按出現次數排序。 |
 | SORT\_RANDOM | 隨機排序。 |
-| SORT\_REMOVE\_EMPTY | 如果還指定了 SORT\_COLUMNS，則刪除指定行中包含空儲存格的欄。此值與 SORT\_INSPECT\_NOT\_SEL\_ONLY 相同。支援 20.0 或之後的版本。 |
+| SORT\_REMOVE\_EMPTY | 如果還指定了 SORT\_COLUMNS，則刪除指定行中包含空儲存格的欄。此值與 SORT\_INSPECT\_NOT\_SEL\_ONLY 相同。支援 20.0 或之後的版本。在 26.5.3 和更早的版本中，只會刪除第一個包含空儲存格的欄。 |
 | SORT\_REVERSE | 反向排序。支援 19.0 或之後的版本。 |
 | SORT\_SIMILARITY | 依與目前的行的相似度排序。支援 25.3 或之後的版本。 |
 | SORT\_SELECTION\_ONLY | 僅檢查選取部分。 |

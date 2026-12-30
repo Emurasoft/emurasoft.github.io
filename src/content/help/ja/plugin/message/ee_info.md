@@ -71,7 +71,7 @@ lParam = (LPARAM)lParam;
 | EI\_COMBINE\_HISTORY | FALSE が指定されるまで、以降のすべての変更を「元に戻す」の 1 回分にまとめます。最初の変更の前に TRUE を、最後の変更の後に FALSE を指定してください。Version 9.00 以上で利用できます。 | (BOOL)bCombine<br> 開始する場合は TRUE、終了する場合は FALSE を指定します。 | 使用されません。 |
 | EI\_GET\_BAR\_TEXT\_COLOR | カスタム バーの文字色を取得します。Version 9.00 以上で利用できます。 | 使用されません。 | (COLORREF)clrText<br> 文字色の RGB 値。 |
 | EI\_GET\_BAR\_BACK\_COLOR | カスタム バーの背景色を取得します。Version 9.00 以上で利用できます。 | 使用されません。 | (COLORREF)clrBack<br> 背景色の RGB 値。 |
-| EI\_GET\_RETURN\_TYPE | 指定した行の改行コードを取得します。指定した行が文書の最終行で改行コードを持たない場合、1つ前の行の改行コードを取得します。Version 9.00 以上で利用できます。 | (UINT\_PTR)yLogicalLine<br> 論理行を指定します。 | (int)nReturnType<br> RETURN\_METHOD\_BOTH、RETURN\_METHOD\_CR\_ONLY、RETURN\_METHOD\_LF\_ONLY のいずれかを返します。 |
+| EI\_GET\_RETURN\_TYPE | 指定した行の改行コードを取得します。指定した行が文書の最終行で改行コードを持たない場合、1つ前の行の改行コードを取得します。Version 9.00 以上で利用できます。 | (UINT\_PTR)yLogicalLine<br> 論理行を指定します。 | (int)nReturnType<br> RETURN\_METHOD\_BOTH、RETURN\_METHOD\_CR\_ONLY、RETURN\_METHOD\_LF\_ONLY のいずれかを返します。次の行に続く非常に長い行の場合は 3 を返し、行が存在しない場合は 0 を返します。 |
 | EI\_GET\_ACTIVE\_DOC | アクティブなドキュメントへのハンドルを取得します。Version 10.00 以上で利用できます。 | 使用されません。 | (HEEDOC)hDoc<br> アクティブなドキュメントへのハンドルを返します。 |
 | EI\_SET\_ACTIVE\_DOC | ドキュメントをアクティブにします。Version 10.00 以上で利用できます。 | (HEEDOC)hDoc<br> アクティブにするドキュメントへのハンドルを指定します。 | (BOOL)bSuccess<br>成功すると TRUE を、失敗すると FALSE を返します。 |
 | EI\_GET\_SYNC\_SESSION | ドキュメントが比較または同期スクロールモードの場合、ドキュメントのセッションIDを取得します。Version 10.00 以上で利用できます。 | 使用されません。 | (int)nSessionID<br> ドキュメントが比較または同期スクロールモードの場合、ドキュメントのセッションIDを返します。ドキュメントが通常モードの場合、0 を返します。 |

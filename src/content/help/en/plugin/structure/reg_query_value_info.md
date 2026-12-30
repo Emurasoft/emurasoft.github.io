@@ -51,6 +51,7 @@ Specifies one of the following values to specify the type of data pointed to by 
 | --- | --- |
 | REG\_BINARY | Binary data in any form. |
 | REG\_DWORD | A 32-bit number. |
+| REG\_QWORD | A 64-bit number. |
 | REG\_SZ | A null-terminated Unicode string. |
 
 `lpData`
@@ -59,7 +60,7 @@ A pointer to a buffer that receives the value's data. This parameter can be NULL
 
 `lpcbData`
 
-A pointer to a variable that specifies the size of the buffer pointed to by the lpData parameter, in bytes. When the settings are in the Registry, this variable then contains the size of the data copied to lpData. When the settings are in an INI file, the variable is not changed, and for REG\_BINARY it must be exactly the size of the saved data.
+A pointer to a variable that specifies the size of the buffer pointed to by the lpData parameter, in bytes. When the settings are in the Registry, this variable then contains the size of the data copied to lpData. When the settings are in an INI file, the variable is not changed, and for REG\_BINARY it must be exactly the size of the saved data. For REG\_SZ in an INI file, text that does not fit in the buffer is truncated, and the return value is still ERROR\_SUCCESS.
 
 `dwFlags`
 

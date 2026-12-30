@@ -57,13 +57,14 @@ typedef struct _CLIP_INFO {
 | SEL\_TYPE\_LINE | 剪贴板格式是文本行。 |
 | SEL\_TYPE\_BOX | 剪贴板格式是文本的垂直选区。 |
 | SEL\_TYPE\_CELL | 剪贴板格式是 CSV 文档的单元格。 |
+| SEL\_TYPE\_TSV | 剪贴板中有从 Excel 等电子表格程序复制的单元格。仅当 `iPos` 为 (UINT)-1 时才返回此值。 |
 
 除了 nAction 是 CI\_MOVE\_CLIP 的情况外，下列值能与该字段组合。
 
 | 值 | 含义 |
 | --- | --- |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 防止当前真正的剪贴板上的内容被剪贴板历史记录所替换。 |
-| CI\_FLAG\_HTML | 当 nAction 是 CI\_GET\_CLIP 时，检索 HTML 文本而不是纯文本；当 nAction 是 CI\_CLIP\_AVAILABLE 时，检查 HTML 文本。支持 Version 21.0 或之后的版本。 |
+| CI\_FLAG\_HTML | 当 nAction 是 CI\_GET\_CLIP 时，检索 HTML 文本而不是纯文本；当 nAction 是 CI\_CLIP\_AVAILABLE 时，检查 HTML 文本。支持 Version 21.0 或之后的版本。当 `iPos` 为 (UINT)-1 时，此标志不会检索 HTML 文本。 |
 
 ## 版本
 

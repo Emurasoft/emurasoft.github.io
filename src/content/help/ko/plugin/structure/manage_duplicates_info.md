@@ -60,7 +60,7 @@ typedef struct _MANAGE_DUPLICATES_INFO {
 
 `pszInsert`
 
-CSV 문서에서 세로로 인접한 중복 셀을 결합할 때 삽입할 문자열을 지정합니다.
+CSV 문서에서 세로로 인접한 중복 셀을 결합할 때 삽입할 문자열을 지정합니다. 아무것도 삽입하지 않으려면 빈 문자열을 지정하십시오. 버전 26.5.3 이하에서는 셀을 결합하는 경우 NULL을 지정할 수 없으며, 결합하지 않는 경우에는 NULL을 지정해야 합니다.
 
 `nCombineFlags`
 

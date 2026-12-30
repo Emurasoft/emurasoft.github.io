@@ -23,7 +23,7 @@ Specifies an array of integers, indicating the order of columns to be rearranged
 ## Return Values
 
 The return value is an HRESULT. If the message succeeds, the return value is S\_OK (zero). If the message fails,
-the return value is an error value. In Fast View, the return value is E\_NOTIMPL unless editing is enabled.
+the return value is an error value. In Fast View, the return value is E\_NOTIMPL unless editing is enabled. If a line does not have one of the specified columns, the message fails. In Version 26.5.3 and earlier, the lines before that line are already rearranged when the message fails, and the message also changes the hidden lines if a filter is used.
 
 ## Examples
 

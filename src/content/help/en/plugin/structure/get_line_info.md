@@ -28,7 +28,7 @@ The low word of this parameter is a combination of the following values.
 | Value | Meaning |
 | --- | --- |
 | FLAG\_LOGICAL | Specifies that the `yLine` field is in logical coordinates. |
-| FLAG\_WITH\_CRLF | Adds return codes to the text. |
+| FLAG\_WITH\_CRLF | Adds the newline characters of the line to the text. In Version 26.5.3 and earlier, CR+LF is also added to the last line of the document if FLAG\_LOGICAL is not specified. |
 | FLAG\_GET\_CRLF\_BYTE | Instructs the `byteCrLf` field to be filled with the flag indicating the newline characters. FLAG\_LOGICAL must also be specified. Supported on Version 10.00 or later. |
 
 The high word of this parameter is the index of the tab of the target document. If the tab has two documents in a split window, the active one is targeted. A one-based index should be specified at the higher word of flags. If 0 is specified at the higher word of flags, the currently active document will

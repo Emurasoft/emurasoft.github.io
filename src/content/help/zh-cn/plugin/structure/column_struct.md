@@ -76,7 +76,7 @@ typedef struct _COLUMN_STRUCT {
 
 | 值 | 含义 |
 | --- | --- |
-| CELL\_DONT\_CHECK\_DELIMITER | 不检查每个单元格是否包含 `pszDelimiter`。如果未指定此标志，则任何单元格包含 `pszDelimiter` 时，消息都会失败。 |
+| CELL\_DONT\_CHECK\_DELIMITER | 不检查每个单元格是否包含 `pszDelimiter`。如果未指定此标志，则任何单元格包含 `pszDelimiter` 时，消息都会失败。在 Version 26.5.3 及更早的版本中，在快速查看模式下不检查单元格。 |
 | USE\_HGLOBAL | 指定在 `hGlobalData` 中返回文本。即使未指定此标志，文本也会在 `hGlobalData` 中返回，但建议指定它。 |
 
 `hGlobalData`

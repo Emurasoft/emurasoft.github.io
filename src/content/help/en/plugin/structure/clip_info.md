@@ -58,13 +58,14 @@ When nAction is CI\_INSERT\_CLIP, this value specifies the format of the text to
 | SEL\_TYPE\_LINE | The Clipboard format is lines of text. |
 | SEL\_TYPE\_BOX | The Clipboard format is vertical selection of text. |
 | SEL\_TYPE\_CELL | The Clipboard format is cells of a CSV document. |
+| SEL\_TYPE\_TSV | The Clipboard has cells copied from a spreadsheet program such as Excel. This value is returned only when `iPos` is (UINT)-1. |
 
 The following values can be combined with this field, except when nAction is CI\_MOVE\_CLIP.
 
 | Value | Meaning |
 | --- | --- |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | Prevents the current real Clipboard contents from being replaced by the Clipboard history. |
-| CI\_FLAG\_HTML | Retrieves the HTML text instead of the plain text when nAction is CI\_GET\_CLIP, or checks the HTML text when nAction is CI\_CLIP\_AVAILABLE. Supported on Version 21.0 or later. |
+| CI\_FLAG\_HTML | Retrieves the HTML text instead of the plain text when nAction is CI\_GET\_CLIP, or checks the HTML text when nAction is CI\_CLIP\_AVAILABLE. Supported on Version 21.0 or later. When `iPos` is (UINT)-1, this flag does not retrieve the HTML text. |
 
 ## Version
 

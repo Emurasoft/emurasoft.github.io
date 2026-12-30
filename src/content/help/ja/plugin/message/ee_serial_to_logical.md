@@ -12,7 +12,7 @@ lParam = (LPARAM) (POINT_PTR*) pptLogical;
 
 `nSerial`
 
-シリアル位置を指定します。
+シリアル位置を指定します。テキストの終わりより後の位置を指定した場合、テキストの終わりの座標が返されます。
 
 `pptLogical`
 

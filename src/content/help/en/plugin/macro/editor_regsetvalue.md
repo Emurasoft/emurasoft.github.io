@@ -42,6 +42,7 @@ Specifies one of the following values to specify the type of data pointed to by 
 | --- | --- |
 | REG\_BINARY | Binary data in any form. |
 | REG\_DWORD | A 32-bit number. |
+| REG\_QWORD | A 64-bit number. |
 | REG\_SZ | A null-terminated Unicode string. |
 
 `lpData`

@@ -57,13 +57,14 @@ nAction が CI\_INSERT\_CLIP の場合、この値には挿入するテキスト
 | SEL\_TYPE\_LINE | クリップボードのフォーマットは行単位のテキストです |
 | SEL\_TYPE\_BOX | クリップボードのフォーマットは箱型選択のテキストです |
 | SEL\_TYPE\_CELL | クリップボードのフォーマットは CSV 文書のセルです |
+| SEL\_TYPE\_TSV | クリップボードには、Excel などの表計算ソフトでコピーされたセルがあります。この値は、`iPos` が (UINT)-1 の場合にのみ返されます。 |
 
 nAction が CI\_MOVE\_CLIP の場合を除き、次の値をこのフィールドに組み合わせることができます。
 
 | 値 | 説明 |
 | --- | --- |
 | CI\_FLAG\_NO\_UPDATE\_REAL\_CLIP | 現在の実際のクリップボードの内容がクリップボード履歴によって置換されることを防ぎます。 |
-| CI\_FLAG\_HTML | nAction が CI\_GET\_CLIP の場合、プレーン テキストの代わりに HTML テキストを取得します。nAction が CI\_CLIP\_AVAILABLE の場合、HTML テキストを確認します。Version 21.0 以上で利用できます。 |
+| CI\_FLAG\_HTML | nAction が CI\_GET\_CLIP の場合、プレーン テキストの代わりに HTML テキストを取得します。nAction が CI\_CLIP\_AVAILABLE の場合、HTML テキストを確認します。Version 21.0 以上で利用できます。`iPos` が (UINT)-1 の場合、このフラグを指定しても HTML テキストは取得されません。 |
 
 ## バージョン
 

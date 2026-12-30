@@ -60,7 +60,7 @@ Specifies the array of zero-based indexes of columns to be combined. This field 
 
 `pszInsert`
 
-Specifies the string to insert when combining vertical adjacent duplicate cells of the CSV document.
+Specifies the string to insert when combining vertical adjacent duplicate cells of the CSV document. Specify an empty string to insert nothing. In Version 26.5.3 and earlier, this field must not be NULL if cells are combined, and must be NULL if they are not.
 
 `nCombineFlags`
 
