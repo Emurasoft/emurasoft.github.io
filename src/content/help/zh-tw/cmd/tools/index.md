@@ -76,7 +76,7 @@
 | **[自訂工具列](customize_toolbar)** | 自訂工具列設定。 |
 | **[自訂跳躍清單命令 {{win}}](customize_jump_list)** | 自訂跳躍清單。 |
 | **[全部命令](all_commands)** | 顯示所有命令。 |
-| **[內容功能表](context_menu)** | 顯示內容功能表。。 |
+| **[內容功能表](context_menu)** | 顯示內容功能表。 |
 | **[自訂系統匣圖示命令 {{win}}](customize_tray)** | 自訂系統匣圖示。 |
 | **[快速啟動](search_all_commands)** | 快速啟動一個指定的命令。 |
 | **[啟動視窗](start_window)** | 顯示啟動視窗。 |

@@ -7,7 +7,7 @@
 | **[总是置顶 \- 关](window_always_top_off)** | 取消将该窗口置顶显示。 |
 | **[还原窗口位置](restore_pos)** | 将窗口还原到上次保存的位置。 |
 | **[还原标签页窗口位置](restore_combined_pos)** | 还原标签页窗口至上次保存的位置。 |
-| **[分割](window_split)** | 将当前窗口分割为多个窗格。。 |
+| **[分割](window_split)** | 将当前窗口分割为多个窗格。 |
 | **[水平分割](window_split_horz)** | 水平分割当前窗口。 |
 | **[垂直分割](window_split_vert)** | 垂直分割当前窗口。 |
 | **[水平分割并固定位置](window_split_horz_fix)** | 水平分割当前窗口到固定位置。 |

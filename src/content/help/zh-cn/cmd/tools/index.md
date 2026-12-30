@@ -76,7 +76,7 @@
 | **[自定义工具栏](customize_toolbar)** | 自定义工具栏设置。 |
 | **[自定义跳转列表命令 {{win}}](customize_jump_list)** | 自定义跳转列表。 |
 | **[所有命令](all_commands)** | 显示所有命令。 |
-| **[上下文菜单](context_menu)** | 显示上下文菜单。。 |
+| **[上下文菜单](context_menu)** | 显示上下文菜单。 |
 | **[自定义托盘图标命令 {{win}}](customize_tray)** | 自定义托盘图标。 |
 | **[快速启动](search_all_commands)** | 快速启动一个指定的命令。 |
 | **[启动窗口](start_window)** | 显示启动窗口。 |

@@ -7,7 +7,7 @@
 | **[最上層顯示-關閉](window_always_top_off)** | 不讓此視窗永遠顯示在最上層。 |
 | **[還原視窗位置](restore_pos)** | 將視窗還原到上次儲存的位置。 |
 | **[還原索引標籤視窗位置](restore_combined_pos)** | 還原索引標籤視窗到先前儲存的位置。 |
-| **[分割](window_split)** | 將使用中的視窗分割為窗格。。 |
+| **[分割](window_split)** | 將使用中的視窗分割為窗格。 |
 | **[水平分割](window_split_horz)** | 水平分割目前的視窗。 |
 | **[垂直分割](window_split_vert)** | 垂直分割目前的視窗。 |
 | **[水平分割並固定位置](window_split_horz_fix)** | 水平分割目前的視窗至指定位置。 |
