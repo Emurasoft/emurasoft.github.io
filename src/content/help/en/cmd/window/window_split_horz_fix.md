@@ -14,7 +14,7 @@ at the center of the window immediately.
 - Default Menu: **Window** \> **Split Horizontally**
 - [All Commands](../tools/all_commands): **Window**
 \> **Split** \> **Split Horizontally and Fix Position**
-- Toolbar: None
+- Toolbar: ![Split Horizontally and Fix Position](../../images/windowsplithorzfix.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

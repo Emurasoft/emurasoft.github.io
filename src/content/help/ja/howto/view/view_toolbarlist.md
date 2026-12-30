@@ -23,7 +23,7 @@
 | ![](../../images/editfind.webp)[検索](../../cmd/search/edit_find) | 指定した文字列を検索します。 |
 | ![](../../images/editrepeatback.webp)[前を検索](../../cmd/search/edit_repeat_back) | 前を検索します。 |
 | ![](../../images/editrepeat.webp)[次を検索](../../cmd/search/edit_repeat) | 次を検索します。 |
-| ![](../../images/replace.webp)[置換](../../cmd/search/edit_replace) | 指定した文字列を他の文字列で置換します。 |
+| ![](../../images/edit_replace.webp)[置換](../../cmd/search/edit_replace) | 指定した文字列を他の文字列で置換します。 |
 | ![](../../images/erasefindhilite.webp)[検索文字列の強調を解除](../../cmd/search/erase_find_hilite) | 検索した文字列の強調表示を解除します。 |
 | ![](../../images/grep.webp)[ファイルから検索](../../cmd/search/grep) | 複数のファイルから検索します。 |
 | ![](../../images/wrapnone.webp)[折り返さない](../../cmd/view/wrap_none) | 行を折り返さないで表示します。 |
@@ -84,7 +84,7 @@
 | ![](../../images/reset24x16.webp)[リセット](../../cmd/diff/compare_reset) | 比較や同期スクロールをリセットして比較結果をクリアします。 |
 | ![](../../images/line_number24x16.webp)[行番号](../../cmd/view/view_line_numbers) | 行番号の表示/非表示を切り替えます。 |
 | ![](../../images/ruler24x16.webp)[ルーラー](../../cmd/view/view_ruler) | ルーラーの表示/非表示を切り替えます。 |
-| ![](../../images/plugin_outline.webp)[アウトライン](../../cmd/view/outline_bar_guide) | アウトライン バーとガイドの表示/非表示を切り替えます。 |
+| ![](../../images/outline_popup.webp)[アウトライン](../../cmd/view/outline_bar_guide) | アウトライン バーとガイドの表示/非表示を切り替えます。 |
 | ![](../../images/auto_indent24x16.webp)[自動インデント](../../cmd/view/toggle_auto_indent) | 自動インデントの有効/無効を切り替えます。 |
 | ![](../../images/space_tab24x16.webp)[タブの代わりに空白を挿入](../../cmd/view/toggle_spaces_tab) | タブの代わりに空白を挿入します。 |
 | ![](../../images/wrap_indent24x16.webp)[折り返しインデント](../../cmd/view/toggle_wrap_indent) | 折り返しインデントの有効/無効を切り替えます。 |
@@ -128,7 +128,7 @@
 | ![](../../images/table.webp)[表](../../cmd/edit/markdown_table) | 表を挿入します。 |
 | ![](../../images/hr.webp)[水平線](../../cmd/edit/markdown_hr) | 水平線を挿入します。 |
 | ![](../../images/markdown_line_break.webp)[改行](../../cmd/edit/markdown_line_break) | 改行を挿入します。 |
-| ![](../../images/numbering.webp)[段落番号](../../cmd/edit/markdown_numbering) | 段落番号を挿入します。 |
+| ![](../../images/markdown_numbering.webp)[段落番号](../../cmd/edit/markdown_numbering) | 段落番号を挿入します。 |
 | ![](../../images/bullets.webp)[箇条書き](../../cmd/edit/markdown_bullets) | 箇条書きを挿入します。 |
 | ![](../../images/markdown_view.webp)[Markdown デザイン ビュー](../../cmd/edit/markdown_view) | Markdown デザイン ビューを表示します。 |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML プレビュー](../../cmd/edit/markdown_preview) | 現在の文書の Markdown プレビューを表示します。 |

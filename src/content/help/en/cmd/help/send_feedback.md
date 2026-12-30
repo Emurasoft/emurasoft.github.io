@@ -13,7 +13,7 @@ Sends feedback to the EmEditor developer team.
 - Default Menu: **Help** \> **Send Feedback**
 - [All Commands](../tools/all_commands): **Help** >
 **Send Feedback**
-- Toolbar: None
+- Toolbar: ![Send Feedback](../../images/send_feedback.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

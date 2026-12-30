@@ -23,7 +23,7 @@
 | ![](../../images/editfind.webp)[查找](../../cmd/search/edit_find) | 查找一个字符串。 |
 | ![](../../images/editrepeatback.webp)[查找上一个](../../cmd/search/edit_repeat_back) | 查找上一个匹配。 |
 | ![](../../images/editrepeat.webp)[查找下一个](../../cmd/search/edit_repeat) | 查找下一个匹配。 |
-| ![](../../images/replace.webp)[替换](../../cmd/search/edit_replace) | 替换一个字符串。 |
+| ![](../../images/edit_replace.webp)[替换](../../cmd/search/edit_replace) | 替换一个字符串。 |
 | ![](../../images/erasefindhilite.webp)[取消查找高亮](../../cmd/search/erase_find_hilite) | 取消搜索字符串的高亮。 |
 | ![](../../images/grep.webp)[在文件中查找](../../cmd/search/grep) | 在多个文件中搜索匹配的字符串。 |
 | ![](../../images/wrapnone.webp)[不换行](../../cmd/view/wrap_none) | 以不换行的方式呈现每一行。 |
@@ -84,7 +84,7 @@
 | ![](../../images/reset24x16.webp)[重置](../../cmd/diff/compare_reset) | 重置比较或同步滚动模式并清除比较结果。 |
 | ![](../../images/line_number24x16.webp)[行号](../../cmd/view/view_line_numbers) | 显示或隐藏行号。 |
 | ![](../../images/ruler24x16.webp)[标尺](../../cmd/view/view_ruler) | 显示或隐藏标尺。 |
-| ![](../../images/plugin_outline.webp)[大纲显示](../../cmd/view/outline_bar_guide) | 显示或隐藏大纲栏和大纲导航。 |
+| ![](../../images/outline_popup.webp)[大纲显示](../../cmd/view/outline_bar_guide) | 显示或隐藏大纲栏和大纲导航。 |
 | ![](../../images/auto_indent24x16.webp)[自动缩进](../../cmd/view/toggle_auto_indent) | 启用或停用自动缩进。 |
 | ![](../../images/space_tab24x16.webp)[插入空格代替制表符](../../cmd/view/toggle_spaces_tab) | 将制表符转换为空格。 |
 | ![](../../images/wrap_indent24x16.webp)[换行缩进](../../cmd/view/toggle_wrap_indent) | 启用或停用换行缩进。 |
@@ -117,7 +117,7 @@
 | ![](../../images/table.webp)[表格](../../cmd/edit/markdown_table) | 插入表格。 |
 | ![](../../images/hr.webp)[水平线](../../cmd/edit/markdown_hr) | 插入水平线。 |
 | ![](../../images/markdown_line_break.webp)[换行符](../../cmd/edit/markdown_line_break) | 插入换行符。 |
-| ![](../../images/numbering.webp)[有序列表](../../cmd/edit/markdown_numbering) | 插入有序列表。 |
+| ![](../../images/markdown_numbering.webp)[有序列表](../../cmd/edit/markdown_numbering) | 插入有序列表。 |
 | ![](../../images/bullets.webp)[无序列表](../../cmd/edit/markdown_bullets) | 插入无序列表。 |
 | ![](../../images/markdown_view.webp)[Markdown 设计视图](../../cmd/edit/markdown_view) | 显示 Markdown 设计视图。 |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML 预览](../../cmd/edit/markdown_preview) | 显示当前文档的 Markdown 预览。 |

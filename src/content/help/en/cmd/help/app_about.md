@@ -14,7 +14,7 @@ where you can confirm the version information about EmEditor.
 - Default Menu: **Help** \> **About EmEditor**
 - [All Commands](../tools/all_commands): **Help** >
 **About EmEditor**
-- Toolbar: None
+- Toolbar: ![About EmEditor](../../images/app_about.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

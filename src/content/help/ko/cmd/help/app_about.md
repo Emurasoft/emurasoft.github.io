@@ -12,7 +12,7 @@ EmEditor의 버전 정보를 확인할 수 있는 [**EmEditor 소개** 대화 �
 
 - 기본 메뉴: **도움말** \> **EmEditor 소개**
 - [모든 명령](../tools/all_commands): **도움말** \> **EmEditor 소개**
-- 도구 모음: 없음
+- 도구 모음: ![EmEditor 소개](../../images/app_about.webp)
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: 없음
 

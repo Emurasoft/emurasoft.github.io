@@ -23,7 +23,7 @@
 | ![](../../images/editfind.webp)[尋找](../../cmd/search/edit_find) | 尋找一個字串。 |
 | ![](../../images/editrepeatback.webp)[尋找上一個](../../cmd/search/edit_repeat_back) | 尋找上一個符合。 |
 | ![](../../images/editrepeat.webp)[尋找下一個](../../cmd/search/edit_repeat) | 尋找下一個符合。 |
-| ![](../../images/replace.webp)[取代](../../cmd/search/edit_replace) | 取代一個字串。 |
+| ![](../../images/edit_replace.webp)[取代](../../cmd/search/edit_replace) | 取代一個字串。 |
 | ![](../../images/erasefindhilite.webp)[取消尋找醒目提示](../../cmd/search/erase_find_hilite) | 取消搜尋字串的醒目提示。 |
 | ![](../../images/grep.webp)[多檔尋找](../../cmd/search/grep) | 在多個檔案中搜尋符合的字串。 |
 | ![](../../images/wrapnone.webp)[不換行](../../cmd/view/wrap_none) | 以不換行的方式呈現每一行。 |
@@ -84,7 +84,7 @@
 | ![](../../images/reset24x16.webp)[重設](../../cmd/diff/compare_reset) | 重設比較或同步捲動模式並清除比較結果。 |
 | ![](../../images/line_number24x16.webp)[行號](../../cmd/view/view_line_numbers) | 顯示或隱藏行號。 |
 | ![](../../images/ruler24x16.webp)[尺規](../../cmd/view/view_ruler) | 顯示或隱藏尺規。 |
-| ![](../../images/plugin_outline.webp)[切換大綱顯示條和導引](../../cmd/view/outline_bar_guide) | 顯示或隱藏大綱顯示條和大綱導引。 |
+| ![](../../images/outline_popup.webp)[切換大綱顯示條和導引](../../cmd/view/outline_bar_guide) | 顯示或隱藏大綱顯示條和大綱導引。 |
 | ![](../../images/auto_indent24x16.webp)[自動縮排](../../cmd/view/toggle_auto_indent) | 啟用或停用自動縮排。 |
 | ![](../../images/space_tab24x16.webp)[將 Tab 轉換為空格](../../cmd/view/toggle_spaces_tab) | 將 Tab轉換為空白。 |
 | ![](../../images/wrap_indent24x16.webp)[換行縮排](../../cmd/view/toggle_wrap_indent) | 啟用或停用換行縮排。 |
@@ -117,7 +117,7 @@
 | ![](../../images/table.webp)[表格](../../cmd/edit/markdown_table) | 插入表格。 |
 | ![](../../images/hr.webp)[水平線](../../cmd/edit/markdown_hr) | 插入水平線。 |
 | ![](../../images/markdown_line_break.webp)[分行符號](../../cmd/edit/markdown_line_break) | 插入分行符號。 |
-| ![](../../images/numbering.webp)[編號](../../cmd/edit/markdown_numbering) | 插入編號清單。 |
+| ![](../../images/markdown_numbering.webp)[編號](../../cmd/edit/markdown_numbering) | 插入編號清單。 |
 | ![](../../images/bullets.webp)[項目符號](../../cmd/edit/markdown_bullets) | 插入項目符號清單。 |
 | ![](../../images/markdown_view.webp)[Markdown 設計檢視](../../cmd/edit/markdown_view) | 顯示 Markdown 設計檢視。 |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML 預覽](../../cmd/edit/markdown_preview) | 顯示目前的文件的 Markdown 預覽。 |

@@ -23,7 +23,7 @@
 | ![](../../images/editfind.webp)[찾기](../../cmd/search/edit_find) | 문자열을 찾습니다. |
 | ![](../../images/editrepeatback.webp)[이전 찾기](../../cmd/search/edit_repeat_back) | 이전 항목을 찾습니다. |
 | ![](../../images/editrepeat.webp)[다음 찾기](../../cmd/search/edit_repeat) | 다음 항목을 찾습니다. |
-| ![](../../images/replace.webp)[바꾸기](../../cmd/search/edit_replace) | 단어를 바꿉니다. |
+| ![](../../images/edit_replace.webp)[바꾸기](../../cmd/search/edit_replace) | 단어를 바꿉니다. |
 | ![](../../images/erasefindhilite.webp)[찾기 강조 표시 지우기](../../cmd/search/erase_find_hilite) | 강조 표시를 지웁니다. |
 | ![](../../images/grep.webp)[파일 내 찾기](../../cmd/search/grep) | 여러 파일에서 문자열을 검색합니다. |
 | ![](../../images/wrapnone.webp)[줄 바꿈 없음](../../cmd/view/wrap_none) | 줄을 바꾸지 않고 표시합니다. |
@@ -84,7 +84,7 @@
 | ![](../../images/reset24x16.webp)[초기화](../../cmd/diff/compare_reset) | 비교 또는 스크롤 동기화 모드를 재설정하고 비교 결과를 지웁니다. |
 | ![](../../images/line_number24x16.webp)[줄 번호](../../cmd/view/view_line_numbers) | 줄 번호를 표시하거나 숨깁니다. |
 | ![](../../images/ruler24x16.webp)[눈금자](../../cmd/view/view_ruler) | 눈금자를 표시하거나 숨깁니다. |
-| ![](../../images/plugin_outline.webp)[윤곽 모음 및 가이드 전환](../../cmd/view/outline_bar_guide) | 윤곽을 표시하거나 숨깁니다. |
+| ![](../../images/outline_popup.webp)[윤곽 모음 및 가이드 전환](../../cmd/view/outline_bar_guide) | 윤곽을 표시하거나 숨깁니다. |
 | ![](../../images/auto_indent24x16.webp)[자동 들여쓰기](../../cmd/view/toggle_auto_indent) | 자동 들여쓰기를 활성화하거나 비활성화합니다. |
 | ![](../../images/space_tab24x16.webp)[탭 대신 공백 삽입](../../cmd/view/toggle_spaces_tab) | 탭 대신 공백을 삽입합니다. |
 | ![](../../images/wrap_indent24x16.webp)[줄 바꿈 들여쓰기](../../cmd/view/toggle_wrap_indent) | 줄 바꿈 들여쓰기를 활성화하거나 비활성화합니다. |
@@ -128,7 +128,7 @@
 | ![](../../images/table.webp)[표](../../cmd/edit/markdown_table) | 표를 삽입합니다. |
 | ![](../../images/hr.webp)[수평선](../../cmd/edit/markdown_hr) | 가로줄을 삽입합니다. |
 | ![](../../images/markdown_line_break.webp)[줄 바꿈](../../cmd/edit/markdown_line_break) | 줄 바꿈을 삽입합니다. |
-| ![](../../images/numbering.webp)[번호 매기기](../../cmd/edit/markdown_numbering) | 번호 매기기 목록을 삽입합니다. |
+| ![](../../images/markdown_numbering.webp)[번호 매기기](../../cmd/edit/markdown_numbering) | 번호 매기기 목록을 삽입합니다. |
 | ![](../../images/bullets.webp)[글머리 기호](../../cmd/edit/markdown_bullets) | 글머리 기호 목록을 삽입합니다. |
 | ![](../../images/markdown_view.webp)[Markdown 디자인 보기](../../cmd/edit/markdown_view) | Markdown 디자인 보기를 표시합니다. |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML 미리 보기](../../cmd/edit/markdown_preview) | 현재 문서의 Markdown 미리 보기를 표시합니다. |

@@ -23,7 +23,7 @@ These buttons are available when you [customize the toolbar](view_toolbar). Some
 | ![](../../images/editfind.webp)[Find](../../cmd/search/edit_find) | Find a string. |
 | ![](../../images/editrepeatback.webp)[Find Previous](../../cmd/search/edit_repeat_back) | Find previous occurrence. |
 | ![](../../images/editrepeat.webp)[Find Next](../../cmd/search/edit_repeat) | Find next occurrence. |
-| ![](../../images/replace.webp)[Replace](../../cmd/search/edit_replace) | Replace a word. |
+| ![](../../images/edit_replace.webp)[Replace](../../cmd/search/edit_replace) | Replace a word. |
 | ![](../../images/erasefindhilite.webp)[Clear Find Highlight](../../cmd/search/erase_find_hilite) | Erase highlight. |
 | ![](../../images/grep.webp)[Find in Files](../../cmd/search/grep) | Search for a string in multiple files. |
 | ![](../../images/wrapnone.webp)[No Wrap](../../cmd/view/wrap_none) | Show lines without wrapping. |
@@ -84,7 +84,7 @@ These buttons are available when you [customize the toolbar](view_toolbar). Some
 | ![](../../images/reset24x16.webp)[Reset](../../cmd/diff/compare_reset) | Resets comparison or synchronized scrolling mode and clears comparison results. |
 | ![](../../images/line_number24x16.webp)[Line Numbers](../../cmd/view/view_line_numbers) | Shows or hides line numbers. |
 | ![](../../images/ruler24x16.webp)[Ruler](../../cmd/view/view_ruler) | Shows or hides the ruler. |
-| ![](../../images/plugin_outline.webp)[Outlining](../../cmd/view/outline_bar_guide) | Shows or hides outlining. |
+| ![](../../images/outline_popup.webp)[Outlining](../../cmd/view/outline_bar_guide) | Shows or hides outlining. |
 | ![](../../images/auto_indent24x16.webp)[Auto Indent](../../cmd/view/toggle_auto_indent) | Enables or disables the auto indent. |
 | ![](../../images/space_tab24x16.webp)[Insert Spaces for Tabs](../../cmd/view/toggle_spaces_tab) | Inserts spaces for tabs. |
 | ![](../../images/wrap_indent24x16.webp)[Wrap Indent](../../cmd/view/toggle_wrap_indent) | Enables or disables the wrap indent. |
@@ -128,7 +128,7 @@ These buttons are available when you [customize the toolbar](view_toolbar). Some
 | ![](../../images/table.webp)[Table](../../cmd/edit/markdown_table) | Inserts a table. |
 | ![](../../images/hr.webp)[Horizontal Rule](../../cmd/edit/markdown_hr) | Inserts a horizontal rule. |
 | ![](../../images/markdown_line_break.webp)[Line Break](../../cmd/edit/markdown_line_break) | Inserts a line break. |
-| ![](../../images/numbering.webp)[Numbering](../../cmd/edit/markdown_numbering) | Inserts an ordered list. |
+| ![](../../images/markdown_numbering.webp)[Numbering](../../cmd/edit/markdown_numbering) | Inserts an ordered list. |
 | ![](../../images/bullets.webp)[Bullets](../../cmd/edit/markdown_bullets) | Inserts an unordered list. |
 | ![](../../images/markdown_view.webp)[Markdown Design View](../../cmd/edit/markdown_view) | Displays the Markdown design view. |
 | ![](../../images/plugin_webpreview.webp)[Markdown/HTML Preview](../../cmd/edit/markdown_preview) | Displays the Markdown preview of the current document. |

@@ -14,7 +14,7 @@ at the center of the window immediately.
 - Default Menu: **Window** \> **Split Vertically**
 - [All Commands](../tools/all_commands): **Window**
 \> **Split** \> **Split Vertically and Fix Position**
-- Toolbar: None
+- Toolbar: ![Split Vertically and Fix Position](../../images/split_view_direct.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 

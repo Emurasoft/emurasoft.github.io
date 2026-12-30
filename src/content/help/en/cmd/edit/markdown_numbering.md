@@ -14,7 +14,7 @@ In an HTML document, this command inserts HTML tags instead of Markdown syntax. 
 
 - Default Menu: **Edit** \> **Markdown/HTML** \> **Numbering**
 - [All Commands](../tools/all_commands): **Edit** \> **Markdown/HTML** \> **Numbering**
-- Toolbar: ![Numbering button](../../images/numbering.webp)
+- Toolbar: ![Numbering button](../../images/markdown_numbering.webp)
 - Status Bar: None
 - Default Keyboard Shortcut: None
 

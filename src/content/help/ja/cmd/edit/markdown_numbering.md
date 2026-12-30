@@ -14,7 +14,7 @@ HTML 文書では、Markdown 構文の代わりに HTML タグを挿入します
 
 - 既定のメニュー: \[編集\] \- \[Markdown/HTML\] \- \[段落番号\]
 - [すべてのコマンド](../../glossary/allcommands): \[編集\] \- \[Markdown/HTML\] \- \[段落番号\]
-- ツール バー: ![段落番号ボタン](../../images/numbering.webp)
+- ツール バー: ![段落番号ボタン](../../images/markdown_numbering.webp)
 - ステータス バー: なし
 - 既定のショートカット: なし
 

@@ -12,7 +12,7 @@
 
 - 預設功能表: **說明** \> **關於 EmEditor**
 - [全部命令](../tools/all_commands): **說明** \> **關於 EmEditor**
-- 工具列: 無
+- 工具列: ![關於 EmEditor](../../images/app_about.webp)
 - 狀態列: 無
 - 預設捷徑: 無
 

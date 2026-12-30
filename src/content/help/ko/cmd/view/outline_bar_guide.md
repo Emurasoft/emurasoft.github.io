@@ -12,7 +12,7 @@
 
 - 기본 메뉴: 없음
 - [모든 명령](../tools/all_commands): **보기** \> **윤곽** \> **윤곽 모음 및 가이드**
-- 도구 모음: **![윤곽](../../images/plugin_outline.webp)**
+- 도구 모음: **![윤곽](../../images/outline_popup.webp)**
 - 상태 표시줄: 없음
 - 기본 바로 가기 키: 없음
 

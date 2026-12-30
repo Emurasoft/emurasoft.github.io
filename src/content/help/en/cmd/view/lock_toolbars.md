@@ -19,7 +19,7 @@ grips on the left-hand edge of each toolbar.
 **Toolbars** \> **Lock Toolbars**
 - [All Commands](../tools/all_commands): **View** >
 **Toolbars** \> **Lock Toolbars**
-- Toolbar: None
+- Toolbar: ![Lock Toolbars](../../images/lock_toolbars.webp)
 - Status Bar: None
 - Default Shortcut Key: None
 
