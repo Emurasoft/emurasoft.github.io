@@ -22,7 +22,12 @@ const TITLE_FIELD = 'title';
 /** Pages left out of the index, relative to the language folder. */
 const EXCLUDED_PAGES = new Set(['about/thirdPartyLicenses.md']);
 
-const INSTANCE = 'emeditor-help-search';
+const INSTANCE = 'emeditor-search';
+/**
+ * The folder of the index that this script owns. The website repository uploads
+ * its pages to another folder, and this script must never change those.
+ */
+const KEY_PREFIX = 'help-pages/';
 const MAX_KEY_LENGTH = 128;
 const LIST_PAGE_SIZE = 50;
 const LIST_ATTEMPTS = 3;
@@ -109,9 +114,9 @@ class ApiError extends Error {
 const itemKey = (root: string, file: string): string => {
 	const base = file.slice(0, -'.md'.length);
 	if (existsSync(join(root, base, 'index.html'))) {
-		return `${base}/index.md`;
+		return `${KEY_PREFIX}${base}/index.md`;
 	}
-	return file;
+	return `${KEY_PREFIX}${file}`;
 };
 
 /** The hash covers the title too, so a change to how titles are read uploads the pages it affects. */
@@ -280,7 +285,10 @@ export class SearchClient {
 		this.#sleep = sleep;
 	}
 
-	/** Every uploaded item. Fails rather than return a list with gaps. */
+	/**
+	 * Every item in this script's folder. Fails rather than return a list with
+	 * gaps, which only the total of the whole index can show.
+	 */
 	async listItems(): Promise<IndexedItem[]> {
 		for (let attempt = 1; attempt <= LIST_ATTEMPTS; attempt++) {
 			const first = await this.#listPage(1);
@@ -297,14 +305,14 @@ export class SearchClient {
 				}
 			});
 			if (items.size === total) {
-				return [...items.values()];
+				return [...items.values()].filter((item) => item.key.startsWith(KEY_PREFIX));
 			}
 		}
 		// A page missing from the list would be uploaded and indexed again.
 		throw new FatalSyncError(`The list of indexed pages was incomplete ${LIST_ATTEMPTS} times. Nothing was changed.`);
 	}
 
-	/** How many uploaded items are still being indexed. */
+	/** How many uploaded items of the whole index are still being indexed. */
 	async countBeingIndexed(): Promise<number> {
 		let count = 0;
 		for (const status of ['queued', 'running']) {

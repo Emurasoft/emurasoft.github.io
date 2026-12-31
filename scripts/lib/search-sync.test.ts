@@ -159,7 +159,7 @@ const deletedPaths = (calls: Call[]): string[] =>
 const changes = (calls: Call[]): Call[] => calls.filter((call) => call.method !== 'GET');
 
 const unchangedPages = (count: number): BuiltPage[] =>
-	Array.from({ length: count }, (_, index) => page(`en/page_${index}.md`));
+	Array.from({ length: count }, (_, index) => page(`help-pages/en/page_${index}.md`));
 
 const itemsFor = (pages: BuiltPage[]): IndexedItem[] => pages.map((entry) => item(entry.key));
 
@@ -172,9 +172,13 @@ describe('collectPages', () => {
 		write('en/cmd/file/file_new.html');
 
 		const { pages } = await collectPages(root);
-		const keys = pages.map((entry) => entry.key).filter((key) => key.startsWith('en/'));
+		const keys = pages.map((entry) => entry.key).filter((key) => key.startsWith('help-pages/en/'));
 
-		expect(keys.toSorted()).toEqual(['en/cmd/file/file_new.md', 'en/cmd/index.md', 'en/index.md']);
+		expect(keys.toSorted()).toEqual([
+			'help-pages/en/cmd/file/file_new.md',
+			'help-pages/en/cmd/index.md',
+			'help-pages/en/index.md',
+		]);
 	});
 
 	test('reads the title, and hashes it with the bytes of the file', async () => {
@@ -182,7 +186,7 @@ describe('collectPages', () => {
 
 		const { pages } = await collectPages(root);
 
-		expect(pages.find((entry) => entry.key === 'ja/index.md')).toMatchObject({
+		expect(pages.find((entry) => entry.key === 'help-pages/ja/index.md')).toMatchObject({
 			title: 'ja [home]',
 			hash: createHash('sha256').update('ja [home]\n# ja \\[home\\]\n').digest('hex'),
 		});
@@ -192,7 +196,7 @@ describe('collectPages', () => {
 		writeHomes();
 		write('en/broken.md', 'No heading');
 
-		expect(await failureOf(collectPages(root))).toContain('en/broken.md has no level-1 heading');
+		expect(await failureOf(collectPages(root))).toContain('help-pages/en/broken.md has no level-1 heading');
 	});
 
 	test('leaves out the third-party licenses', async () => {
@@ -223,19 +227,19 @@ describe('collectPages', () => {
 
 describe('planSync', () => {
 	test('uploads every page to an empty index', () => {
-		const pages = [page('en/a.md'), page('en/b.md')];
+		const pages = [page('help-pages/en/a.md'), page('help-pages/en/b.md')];
 
 		expect(planSync(pages, [])).toMatchObject({ upload: pages, added: 2, remove: [], unchanged: 0 });
 	});
 
 	test('separates new, changed, unchanged, and removed pages', () => {
-		const added = page('en/new.md');
-		const changed = page('en/changed.md', 'after');
-		const removed = item('en/removed.md');
+		const added = page('help-pages/en/new.md');
+		const changed = page('help-pages/en/changed.md', 'after');
+		const removed = item('help-pages/en/removed.md');
 
 		const plan = planSync(
-			[added, changed, page('en/same.md')],
-			[item('en/changed.md', 'before'), item('en/same.md'), removed],
+			[added, changed, page('help-pages/en/same.md')],
+			[item('help-pages/en/changed.md', 'before'), item('help-pages/en/same.md'), removed],
 		);
 
 		expect(plan).toEqual({
@@ -249,8 +253,8 @@ describe('planSync', () => {
 	});
 
 	test('uploads a page again when indexing it failed or its hash is missing', () => {
-		const failed = page('en/failed.md');
-		const unknown = page('en/unknown.md');
+		const failed = page('help-pages/en/failed.md');
+		const unknown = page('help-pages/en/unknown.md');
 
 		const plan = planSync([failed, unknown], [item(failed.key, 'same', 'error'), item(unknown.key, null)]);
 
@@ -258,21 +262,21 @@ describe('planSync', () => {
 	});
 
 	test('leaves a page alone while it is being indexed without a hash', () => {
-		const plan = planSync([page('en/a.md')], [item('en/a.md', null, 'queued')]);
+		const plan = planSync([page('help-pages/en/a.md')], [item('help-pages/en/a.md', null, 'queued')]);
 
-		expect(plan).toMatchObject({ upload: [], pending: ['en/a.md'], unchanged: 0 });
+		expect(plan).toMatchObject({ upload: [], pending: ['help-pages/en/a.md'], unchanged: 0 });
 	});
 
 	test('uploads a page that changed again while it was being indexed', () => {
-		const plan = planSync([page('en/a.md', 'after')], [item('en/a.md', 'before', 'running')]);
+		const plan = planSync([page('help-pages/en/a.md', 'after')], [item('help-pages/en/a.md', 'before', 'running')]);
 
 		expect(plan.upload).toHaveLength(1);
 	});
 
 	test('reports a page that AI Search skipped without uploading it again', () => {
-		const plan = planSync([page('en/a.md')], [item('en/a.md', 'same', 'skipped')]);
+		const plan = planSync([page('help-pages/en/a.md')], [item('help-pages/en/a.md', 'same', 'skipped')]);
 
-		expect(plan).toMatchObject({ upload: [], skipped: ['en/a.md'], unchanged: 1 });
+		expect(plan).toMatchObject({ upload: [], skipped: ['help-pages/en/a.md'], unchanged: 1 });
 	});
 });
 
@@ -297,10 +301,10 @@ describe('runSync', () => {
 		expect(result).toEqual({ uploaded: 1, deleted: 0, failed: [] });
 		const [upload] = changes(calls);
 		const file = fileOf(upload);
-		expect(file.name).toBe('en/page_1.md');
+		expect(file.name).toBe('help-pages/en/page_1.md');
 		expect(file.type).toStartWith('text/markdown');
-		expect(await file.text()).toBe('# en/page_1.md\n');
-		expect(upload.body?.get('metadata')).toBe('{"content_hash":"after","title":"en/page_1.md"}');
+		expect(await file.text()).toBe('# help-pages/en/page_1.md\n');
+		expect(upload.body?.get('metadata')).toBe('{"content_hash":"after","title":"help-pages/en/page_1.md"}');
 	});
 
 	test('changes nothing when the index is up to date', async () => {
@@ -313,13 +317,23 @@ describe('runSync', () => {
 
 	test('deletes a removed page, after the uploads', async () => {
 		const pages = unchangedPages(3);
-		const { client, calls } = createApi([...itemsFor(pages), item('en/gone.md')]);
+		const { client, calls } = createApi([...itemsFor(pages), item('help-pages/en/gone.md')]);
 		pages[0].hash = 'after';
 
 		await run(client, pages);
 
 		expect(changes(calls).map((call) => call.method)).toEqual(['POST', 'DELETE']);
-		expect(deletedPaths(calls)[0]).toEndWith('/items/id-en/gone.md');
+		expect(deletedPaths(calls)[0]).toEndWith('/items/id-help-pages/en/gone.md');
+	});
+
+	test('leaves the pages of the website alone', async () => {
+		const pages = unchangedPages(2);
+		const { client, calls } = createApi([...itemsFor(pages), item('emeditor-site/en/faq.md')]);
+		const log: string[] = [];
+
+		expect(await run(client, pages, {}, log)).toEqual({ uploaded: 0, deleted: 0, failed: [] });
+		expect(changes(calls)).toEqual([]);
+		expect(log).toContain('Indexed pages: 2');
 	});
 
 	test('stops without changes when the list of indexed pages is incomplete', async () => {
@@ -347,7 +361,7 @@ describe('runSync', () => {
 
 	test('caps the uploads and deletes nothing with a limit', async () => {
 		const pages = unchangedPages(4);
-		const { client, calls } = createApi([item('en/gone.md')]);
+		const { client, calls } = createApi([item('help-pages/en/gone.md')]);
 
 		expect(await run(client, pages, { limit: 2 })).toEqual({ uploaded: 2, deleted: 0, failed: [] });
 		expect(changes(calls)).toHaveLength(2);
@@ -355,14 +369,14 @@ describe('runSync', () => {
 
 	test('changes nothing in a dry run', async () => {
 		const pages = unchangedPages(2);
-		const { client, calls } = createApi([item('en/gone.md')]);
+		const { client, calls } = createApi([item('help-pages/en/gone.md')]);
 		const log: string[] = [];
 
 		await run(client, pages, { dryRun: true }, log);
 
 		expect(changes(calls)).toEqual([]);
-		expect(log).toContain('  en/page_0.md');
-		expect(log).toContain('  en/gone.md');
+		expect(log).toContain('  help-pages/en/page_0.md');
+		expect(log).toContain('  help-pages/en/gone.md');
 		expect(log.at(-1)).toStartWith('A real run would stop: Refusing to upload 2 of 2 pages');
 	});
 
@@ -397,16 +411,16 @@ describe('failed requests', () => {
 			return null;
 		});
 
-		await client.upload(page('en/a.md'));
+		await client.upload(page('help-pages/en/a.md'));
 
-		expect(uploadedKeys(calls)).toEqual(['en/a.md', 'en/a.md']);
+		expect(uploadedKeys(calls)).toEqual(['help-pages/en/a.md', 'help-pages/en/a.md']);
 		expect(sleeps).toContain(7000);
 	});
 
 	test('reports a page that keeps failing, and uploads the others', async () => {
 		const pages = unchangedPages(3);
 		const { client, calls } = createApi([], (call) => {
-			if (call.method === 'POST' && uploadedKeys([call])[0] === 'en/page_1.md') {
+			if (call.method === 'POST' && uploadedKeys([call])[0] === 'help-pages/en/page_1.md') {
 				return errorResponse(500, 7001);
 			}
 			return null;
@@ -415,8 +429,8 @@ describe('failed requests', () => {
 		const result = await run(client, pages, { allowBulk: true });
 
 		expect(result.uploaded).toBe(2);
-		expect(result.failed).toEqual(['en/page_1.md: Cloudflare answered 500: failed (7001)']);
-		expect(uploadedKeys(calls).filter((key) => key === 'en/page_1.md')).toHaveLength(5);
+		expect(result.failed).toEqual(['help-pages/en/page_1.md: Cloudflare answered 500: failed (7001)']);
+		expect(uploadedKeys(calls).filter((key) => key === 'help-pages/en/page_1.md')).toHaveLength(5);
 	});
 
 	test('stops at once when a quota is used up', async () => {
@@ -440,7 +454,7 @@ describe('failed requests', () => {
 
 	test('replaces an item when its key is refused as a duplicate', async () => {
 		let refused = false;
-		const { client, calls } = createApi([item('en/a.md')], (call) => {
+		const { client, calls } = createApi([item('help-pages/en/a.md')], (call) => {
 			if (call.method === 'POST' && !refused) {
 				refused = true;
 				return errorResponse(409, 7042);
@@ -448,10 +462,10 @@ describe('failed requests', () => {
 			return null;
 		});
 
-		await client.upload(page('en/a.md', 'after'));
+		await client.upload(page('help-pages/en/a.md', 'after'));
 
 		expect(changes(calls).map((call) => call.method)).toEqual(['POST', 'DELETE', 'POST']);
-		expect(deletedPaths(calls)[0]).toEndWith('/items/id-en/a.md');
+		expect(deletedPaths(calls)[0]).toEndWith('/items/id-help-pages/en/a.md');
 	});
 
 	test('stops when Cloudflare stores a page under another key', async () => {
@@ -462,7 +476,7 @@ describe('failed requests', () => {
 			return null;
 		});
 
-		expect(await failureOf(client.upload(page('en/a.md')))).toContain('under another key: a.md');
+		expect(await failureOf(client.upload(page('help-pages/en/a.md')))).toContain('under another key: a.md');
 	});
 
 	test('treats a page that is already gone as deleted', async () => {
