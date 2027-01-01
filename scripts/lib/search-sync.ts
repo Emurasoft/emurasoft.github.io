@@ -22,7 +22,12 @@ const TITLE_FIELD = 'title';
 /** Pages left out of the index, relative to the language folder. */
 const EXCLUDED_PAGES = new Set(['about/thirdPartyLicenses.md']);
 
-const INSTANCE = 'emeditor-help-search';
+const INSTANCE = 'emeditor-search';
+/**
+ * The folder of the index that this script owns. The website repository uploads
+ * its pages to another folder, and this script must never change those.
+ */
+const KEY_PREFIX = 'help-pages/';
 const MAX_KEY_LENGTH = 128;
 const LIST_PAGE_SIZE = 50;
 const LIST_ATTEMPTS = 3;
@@ -33,6 +38,12 @@ const REQUEST_TIMEOUT_MS = 60_000;
 const MAX_ATTEMPTS = 5;
 const SETTLE_CHECKS = 20;
 const SETTLE_INTERVAL_MS = 30_000;
+/** How often an upload that Cloudflare failed to index is indexed again. */
+const MAX_INDEX_RETRIES = 3;
+// A shortage of capacity at Cloudflare lasts a while, so each retry waits longer.
+const INDEX_RETRY_DELAY_MS = 60_000;
+// A release can change thousands of pages, which take long to index.
+const INDEX_RETRY_CHECKS = 60;
 const BULK_LIMIT = 0.5;
 // A long outage would otherwise retry every remaining page in turn.
 const MAX_FAILED_PAGES = 20;
@@ -109,9 +120,9 @@ class ApiError extends Error {
 const itemKey = (root: string, file: string): string => {
 	const base = file.slice(0, -'.md'.length);
 	if (existsSync(join(root, base, 'index.html'))) {
-		return `${base}/index.md`;
+		return `${KEY_PREFIX}${base}/index.md`;
 	}
-	return file;
+	return `${KEY_PREFIX}${file}`;
 };
 
 /** The hash covers the title too, so a change to how titles are read uploads the pages it affects. */
@@ -280,7 +291,10 @@ export class SearchClient {
 		this.#sleep = sleep;
 	}
 
-	/** Every uploaded item. Fails rather than return a list with gaps. */
+	/**
+	 * Every item in this script's folder. Fails rather than return a list with
+	 * gaps, which only the total of the whole index can show.
+	 */
 	async listItems(): Promise<IndexedItem[]> {
 		for (let attempt = 1; attempt <= LIST_ATTEMPTS; attempt++) {
 			const first = await this.#listPage(1);
@@ -297,14 +311,14 @@ export class SearchClient {
 				}
 			});
 			if (items.size === total) {
-				return [...items.values()];
+				return [...items.values()].filter((item) => item.key.startsWith(KEY_PREFIX));
 			}
 		}
 		// A page missing from the list would be uploaded and indexed again.
 		throw new FatalSyncError(`The list of indexed pages was incomplete ${LIST_ATTEMPTS} times. Nothing was changed.`);
 	}
 
-	/** How many uploaded items are still being indexed. */
+	/** How many uploaded items of the whole index are still being indexed. */
 	async countBeingIndexed(): Promise<number> {
 		let count = 0;
 		for (const status of ['queued', 'running']) {
@@ -312,6 +326,25 @@ export class SearchClient {
 			count += body.result_info?.total_count ?? 0;
 		}
 		return count;
+	}
+
+	/** The pages in this script's folder that Cloudflare failed to index. */
+	async listFailed(): Promise<IndexedItem[]> {
+		const failed: IndexedItem[] = [];
+		for (let page = 1; ; page++) {
+			const { items, total } = await this.#listPage(page, '&status=error');
+			failed.push(...items.filter((item) => item.key.startsWith(KEY_PREFIX)));
+			if (page * LIST_PAGE_SIZE >= total) {
+				return failed;
+			}
+		}
+	}
+
+	/** Index a page that Cloudflare already holds, without uploading it again. */
+	async reindex(id: string): Promise<void> {
+		// The type of the blob becomes the content type of the request.
+		const body = new Blob([JSON.stringify({ next_action: 'INDEX' })], { type: 'application/json' });
+		await this.#request(`/${encodeURIComponent(id)}`, () => ({ method: 'PATCH', body }));
 	}
 
 	async upload(page: BuiltPage): Promise<void> {
@@ -337,8 +370,8 @@ export class SearchClient {
 		}
 	}
 
-	async #listPage(page: number): Promise<{ items: IndexedItem[]; total: number }> {
-		const query = `?source=builtin&sort_by=modified_at&per_page=${LIST_PAGE_SIZE}&page=${page}`;
+	async #listPage(page: number, filter = ''): Promise<{ items: IndexedItem[]; total: number }> {
+		const query = `?source=builtin&sort_by=modified_at&per_page=${LIST_PAGE_SIZE}&page=${page}${filter}`;
 		const body = await this.#request<ApiItem[]>(query, () => ({}));
 		if (body.result_info === undefined) {
 			throw new FatalSyncError('Cloudflare did not say how many pages are indexed. Nothing was changed.');
@@ -419,16 +452,15 @@ interface SyncInput {
 	sleep?: (milliseconds: number) => Promise<void>;
 }
 
-/** Give the uploads of an earlier run time to finish, so their hashes are known. */
-const waitForIndexing = async ({ client, log, sleep = Bun.sleep }: SyncInput): Promise<void> => {
-	for (let check = 0; check < SETTLE_CHECKS; check++) {
-		const count = await client.countBeingIndexed();
-		if (count === 0) {
-			return;
-		}
+/** Wait until nothing is being indexed, or the checks run out. Returns how many pages are left. */
+const waitForIndexing = async ({ client, log, sleep = Bun.sleep }: SyncInput, checks: number): Promise<number> => {
+	let count = await client.countBeingIndexed();
+	for (let check = 0; check < checks && count > 0; check++) {
 		log(`Waiting for ${count} pages that are still being indexed.`);
 		await sleep(SETTLE_INTERVAL_MS);
+		count = await client.countBeingIndexed();
 	}
+	return count;
 };
 
 const logKeys = (log: (message: string) => void, title: string, keys: readonly string[]): void => {
@@ -483,11 +515,36 @@ const applyToAll = async <T extends { key: string }>(
 	return done;
 };
 
+/**
+ * Index the pages again that Cloudflare failed to index, which it does not do
+ * by itself. Returns a message for each page that still fails.
+ */
+const retryFailedPages = async (input: SyncInput): Promise<string[]> => {
+	const { client, log, sleep = Bun.sleep } = input;
+	for (let retry = 1; ; retry++) {
+		// The status of a page changes a moment after the request.
+		await sleep(SETTLE_INTERVAL_MS);
+		const waiting = await waitForIndexing(input, INDEX_RETRY_CHECKS);
+		const items = await client.listFailed();
+		if (items.length === 0 || retry > MAX_INDEX_RETRIES) {
+			if (waiting > 0) {
+				log(`${waiting} pages are still being indexed. The next run uploads a page again if that fails.`);
+			}
+			return items.map((item) => `${item.key}: Cloudflare failed to index it after ${MAX_INDEX_RETRIES} retries.`);
+		}
+		log(`Cloudflare failed to index ${items.length} pages. Retry ${retry} of ${MAX_INDEX_RETRIES}.`);
+		await sleep(retry * INDEX_RETRY_DELAY_MS);
+		// A page whose request fails keeps its status, so the next round finds it again.
+		await applyToAll(items, [], log, (item) => client.reindex(item.id));
+	}
+};
+
 /** Bring the index in line with the built pages. */
 export const runSync = async (input: SyncInput): Promise<SyncResult> => {
 	const { client, pages, options, log } = input;
 	if (!options.dryRun) {
-		await waitForIndexing(input);
+		// The hashes of an earlier run's uploads are known once they are indexed.
+		await waitForIndexing(input, SETTLE_CHECKS);
 	}
 	const items = await client.listItems();
 	const plan = planSync(pages, items);
@@ -533,5 +590,8 @@ export const runSync = async (input: SyncInput): Promise<SyncResult> => {
 	// Uploads go first: an interrupted run then leaves extra pages, not gaps.
 	const uploaded = await applyToAll(upload, failed, log, (page) => client.upload(page));
 	const deleted = await applyToAll(remove, failed, log, (item) => client.delete(item.id));
+	if (uploaded > 0) {
+		failed.push(...(await retryFailedPages(input)));
+	}
 	return { uploaded, deleted, failed };
 };
