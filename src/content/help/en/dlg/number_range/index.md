@@ -34,9 +34,9 @@ Specifies that only integers should be matched.
 
 Specifies that decimal numbers should be matched.
 
-### Use default decimal point checkbox
+### Use default decimal symbol checkbox
 
-Specifies that the decimal point derived from the current locale should be used. If this is not set, a decimal point character should be specified in the drop down list box below.
+Specifies that the decimal symbol derived from the current locale should be used. If this is not set, a decimal symbol should be specified in the drop down list box below.
 
 ### IP addresses radio button
 
