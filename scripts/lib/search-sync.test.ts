@@ -34,10 +34,10 @@ afterEach(() => {
 	rmSync(root, { recursive: true, force: true });
 });
 
-const writeHomes = (): void => {
+/** A built site with one page in every language. */
+const writeLanguages = (): void => {
 	for (const lang of LANGS) {
-		write(`${lang}/index.md`, `# ${lang} \\[home\\]\n`);
-		write(`${lang}/index.html`);
+		write(`${lang}/about.md`, `# ${lang} \\[about\\]\n`);
 	}
 };
 
@@ -186,10 +186,10 @@ const createFailingApi = (failures: number): ReturnType<typeof createApi> & { pa
 };
 
 describe('collectPages', () => {
-	test('names leaf pages, section pages, and language homes', async () => {
-		writeHomes();
-		write('en/cmd.md');
-		write('en/cmd/index.html');
+	test('names leaf pages and section pages', async () => {
+		writeLanguages();
+		write('en/howto/mcp.md');
+		write('en/howto/mcp/index.html');
 		write('en/cmd/file/file_new.md');
 		write('en/cmd/file/file_new.html');
 
@@ -197,32 +197,32 @@ describe('collectPages', () => {
 		const keys = pages.map((entry) => entry.key).filter((key) => key.startsWith('help-pages/en/'));
 
 		expect(keys.toSorted()).toEqual([
+			'help-pages/en/about.md',
 			'help-pages/en/cmd/file/file_new.md',
-			'help-pages/en/cmd/index.md',
-			'help-pages/en/index.md',
+			'help-pages/en/howto/mcp/index.md',
 		]);
 	});
 
 	test('reads the title, and hashes it with the bytes of the file', async () => {
-		writeHomes();
+		writeLanguages();
 
 		const { pages } = await collectPages(root);
 
-		expect(pages.find((entry) => entry.key === 'help-pages/ja/index.md')).toMatchObject({
-			title: 'ja [home]',
-			hash: createHash('sha256').update('ja [home]\n# ja \\[home\\]\n').digest('hex'),
+		expect(pages.find((entry) => entry.key === 'help-pages/ja/about.md')).toMatchObject({
+			title: 'ja [about]',
+			hash: createHash('sha256').update('ja [about]\n# ja \\[about\\]\n').digest('hex'),
 		});
 	});
 
 	test('rejects a page without a title', async () => {
-		writeHomes();
+		writeLanguages();
 		write('en/broken.md', 'No heading');
 
 		expect(await failureOf(collectPages(root))).toContain('help-pages/en/broken.md has no level-1 heading');
 	});
 
 	test('leaves out the third-party licenses', async () => {
-		writeHomes();
+		writeLanguages();
 		write('en/about/thirdPartyLicenses.md');
 		write('ja/about/thirdPartyLicenses.md');
 
@@ -232,15 +232,72 @@ describe('collectPages', () => {
 		expect(pages).toHaveLength(LANGS.length);
 	});
 
+	test('leaves out the pages that only list other pages, and the old feature pages', async () => {
+		writeLanguages();
+		const expected = await collectPages(root);
+		const paths = [
+			'index.md',
+			'cmd.md',
+			'cmd/edit.md',
+			'dlg/customize.md',
+			'howto/edit.md',
+			'plugin/message.md',
+			'features/narrowing.md',
+			'plugin/cmdid/list.md',
+		];
+		for (const path of paths) {
+			write(`en/${path}`);
+		}
+
+		expect(await collectPages(root)).toEqual({ pages: expected.pages, excluded: paths.length });
+	});
+
+	test('keeps the pages with text of their own in the same folders', async () => {
+		writeLanguages();
+		const paths = [
+			'cmd/all_keyboard_shortcuts.md',
+			'cmd/edit/edit_copy.md',
+			'dlg/replace.md',
+			'howto/mcp.md',
+			'macro/document.md',
+			'plugin/cmdid.md',
+		];
+		for (const path of paths) {
+			write(`en/${path}`);
+		}
+
+		const { pages, excluded } = await collectPages(root);
+
+		expect(excluded).toBe(0);
+		expect(pages).toHaveLength(LANGS.length + paths.length);
+	});
+
+	test('leaves out the glossary entries that only refer to another one', async () => {
+		writeLanguages();
+		write('en/glossary/bom.md', '# BOM\n\nsee [Byte Order Mark](/en/glossary/byteordermark)\n');
+		write('ja/glossary/dll.md', '# DLL\n\n[ダイナミック リンク](/ja/glossary/dynamic) を参照してください。\n');
+		write(
+			'ja/glossary/meta.md',
+			'# メタ文字\n\n[正規表現](/ja/glossary/re) の中で使用される特別な意味を持った記号です。\n',
+		);
+		write('en/glossary/toggle.md', '# Toggle\n\nSwitch.\n');
+
+		const { pages, excluded } = await collectPages(root);
+		const keys = pages.map((entry) => entry.key).filter((key) => key.includes('/glossary/'));
+
+		expect(excluded).toBe(2);
+		expect(keys.toSorted()).toEqual(['help-pages/en/glossary/toggle.md', 'help-pages/ja/glossary/meta.md']);
+	});
+
 	test('rejects a key that Cloudflare would refuse', async () => {
-		writeHomes();
+		writeLanguages();
 		write(`en/${'a'.repeat(60)}/${'b'.repeat(70)}.md`);
 
 		expect(await failureOf(collectPages(root))).toContain('longer than 128 characters');
 	});
 
 	test('rejects a build that lacks a language', async () => {
-		writeHomes();
+		writeLanguages();
 		rmSync(join(root, 'ko'), { recursive: true });
 
 		expect(await failureOf(collectPages(root))).toContain('No Markdown pages found');
