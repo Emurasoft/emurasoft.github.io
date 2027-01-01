@@ -36,6 +36,8 @@ The `search` tool of the help MCP server queries the Cloudflare AI Search instan
 
 The instance must declare `title`, `content_hash`, and `page_path` as custom metadata of type text; only the pages of emeditor.com use `page_path`. A change to these fields, the keyword tokenizer, or the search method makes AI Search index every page of both sites again.
 
+After its uploads, a run waits up to 30 minutes for Cloudflare to index them. Cloudflare sometimes fails to index a page, for example when it is out of capacity, and does not try again by itself. The script therefore indexes the failed pages of its own folder again, up to three times, without uploading them again. A page that still fails turns the workflow red, and the next run uploads it again. A large release can take longer than that to index; the script says how many pages were left, and the next run checks them.
+
 To run it locally, set `CLOUDFLARE_AI_SEARCH_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` and build the tag that is deployed, so the index matches the live site.
 
 | Option | Effect |

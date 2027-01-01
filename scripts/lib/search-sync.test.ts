@@ -163,6 +163,28 @@ const unchangedPages = (count: number): BuiltPage[] =>
 
 const itemsFor = (pages: BuiltPage[]): IndexedItem[] => pages.map((entry) => item(entry.key));
 
+const reindexed = (calls: Call[]): string[] =>
+	calls.filter((call) => call.method === 'PATCH').map((call) => decodeURIComponent(call.url.pathname));
+
+/** An index with one changed page, which fails to index `failures` times. */
+const createFailingApi = (failures: number): ReturnType<typeof createApi> & { pages: BuiltPage[] } => {
+	const pages = unchangedPages(3);
+	const items = itemsFor(pages);
+	pages[1].hash = 'after';
+	let attempts = 0;
+	const api = createApi(items, (call) => {
+		if (call.method === 'POST' || call.method === 'PATCH') {
+			attempts++;
+			items[1] = item(pages[1].key, 'after', 'error');
+			if (attempts > failures) {
+				items[1] = item(pages[1].key, 'after');
+			}
+		}
+		return null;
+	});
+	return { ...api, pages };
+};
+
 describe('collectPages', () => {
 	test('names leaf pages, section pages, and language homes', async () => {
 		writeHomes();
@@ -397,6 +419,54 @@ describe('runSync', () => {
 		expect(await run(client, pages)).toEqual({ uploaded: 0, deleted: 0, failed: [] });
 		expect(checks).toBe(3);
 		expect(changes(calls)).toEqual([]);
+	});
+});
+
+describe('failed indexing', () => {
+	test('indexes a failed page again without uploading it again', async () => {
+		const { client, calls, pages } = createFailingApi(2);
+		const log: string[] = [];
+
+		expect(await run(client, pages, {}, log)).toEqual({ uploaded: 1, deleted: 0, failed: [] });
+		expect(uploadedKeys(calls)).toEqual(['help-pages/en/page_1.md']);
+		expect(reindexed(calls)).toHaveLength(2);
+		expect(reindexed(calls)[0]).toEndWith('/items/id-help-pages/en/page_1.md');
+		expect(log.at(-1)).toBe('Cloudflare failed to index 1 pages. Retry 2 of 3.');
+	});
+
+	test('reports a page that still fails after three retries', async () => {
+		const { client, calls, pages } = createFailingApi(Infinity);
+
+		const result = await run(client, pages);
+
+		expect(result.failed).toEqual(['help-pages/en/page_1.md: Cloudflare failed to index it after 3 retries.']);
+		expect(reindexed(calls)).toHaveLength(3);
+	});
+
+	test('leaves the failed pages of the other site alone', async () => {
+		const pages = unchangedPages(3);
+		const { client, calls } = createApi([...itemsFor(pages), item('emeditor-site/en/faq.md', 'same', 'error')]);
+		pages[0].hash = 'after';
+
+		expect(await run(client, pages)).toEqual({ uploaded: 1, deleted: 0, failed: [] });
+		expect(reindexed(calls)).toEqual([]);
+	});
+
+	test('finds failed pages beyond the first page of the list', async () => {
+		const items = Array.from({ length: 70 }, (_, index) => item(`help-pages/en/page_${index}.md`, 'same', 'error'));
+		const { client } = createApi(items);
+
+		expect(await client.listFailed()).toHaveLength(70);
+	});
+
+	test('stops waiting when the index stays busy', async () => {
+		const pages = unchangedPages(3);
+		const { client } = createApi([...itemsFor(pages), item('emeditor-site/en/faq.md', null, 'queued')]);
+		pages[0].hash = 'after';
+		const log: string[] = [];
+
+		expect(await run(client, pages, {}, log)).toMatchObject({ uploaded: 1, failed: [] });
+		expect(log.at(-1)).toStartWith('1 pages are still being indexed.');
 	});
 });
 
