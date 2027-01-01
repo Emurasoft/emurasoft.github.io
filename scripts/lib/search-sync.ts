@@ -19,8 +19,34 @@ const HASH_FIELD = 'content_hash';
 /** The help MCP server ranks pages by this field and shows it in the results. */
 const TITLE_FIELD = 'title';
 
-/** Pages left out of the index, relative to the language folder. */
-const EXCLUDED_PAGES = new Set(['about/thirdPartyLicenses.md']);
+/** Pages left out of the index, relative to the language folder. Other pages have all that these say. */
+const EXCLUDED_PAGES = new Set([
+	'about/thirdPartyLicenses.md',
+	'howto/view/view_toolbarlist.md',
+	'plugin/cmdid/list.md',
+]);
+/** The announcements of the features that were new in versions 4 to 14. The current pages replace them. */
+const EXCLUDED_FOLDER = 'features/';
+/**
+ * The pages that only list links. They hold the words of every page they link
+ * to, so in a search they take the place of the page that has the answer. Many
+ * section pages have text of their own, such as `howto/mcp.md` and the objects
+ * of the macro reference, so each page to leave out is named here.
+ */
+const INDEX_PAGE_PATTERNS = [
+	/^(?:index|cmd|dlg|glossary|history|howto|link|macro|notice|plugin)\.md$/,
+	/^cmd\/(?!all_keyboard_shortcuts|common_keyboard_shortcuts)[^/]+\.md$/,
+	/^dlg\/(?:combine_files|customize|macro_customize|properties|split_to_files)\.md$/,
+	/^howto\/(?:ai|customize|edit|file|macro|plugin|search|view|window)\.md$/,
+	/^macro\/(?:const|tutorial)\.md$/,
+	/^plugin\/(?:const|macro|message|plugin_message|structure|tutorial)\.md$/,
+];
+/**
+ * A glossary entry with a link and at most this many letters besides it only
+ * says "see" another entry. Which entries do so differs between the languages.
+ * These have up to 9 letters, and the shortest definition with a link has 21.
+ */
+const MAX_REFERENCE_LETTERS = 15;
 
 const INSTANCE = 'emeditor-search';
 /**
@@ -129,6 +155,24 @@ const itemKey = (root: string, file: string): string => {
 const hashPage = (title: string, content: Buffer): string =>
 	createHash('sha256').update(`${title}\n`).update(content).digest('hex');
 
+/** Whether the page is a glossary entry that only refers to another one. */
+const isGlossaryReference = (path: string, markdown: string): boolean => {
+	if (!path.startsWith('glossary/') || !markdown.includes('](')) {
+		return false;
+	}
+	const letters = markdown
+		.replaceAll(/^#.*$/gm, '')
+		.replaceAll(/\[[^\]]*\]\([^)]*\)/g, '')
+		.replaceAll(/[^\p{L}\p{N}]/gu, '');
+	return letters.length <= MAX_REFERENCE_LETTERS;
+};
+
+const isExcluded = (path: string, markdown: string): boolean =>
+	EXCLUDED_PAGES.has(path) ||
+	path.startsWith(EXCLUDED_FOLDER) ||
+	INDEX_PAGE_PATTERNS.some((pattern) => pattern.test(path)) ||
+	isGlossaryReference(path, markdown);
+
 /** Every page of the built site that belongs in the index. */
 export const collectPages = async (root: string): Promise<{ pages: BuiltPage[]; excluded: number }> => {
 	const pages: BuiltPage[] = [];
@@ -139,17 +183,18 @@ export const collectPages = async (root: string): Promise<{ pages: BuiltPage[]; 
 		if (existsSync(directory)) {
 			for await (const relative of new Glob('**/*.md').scan({ cwd: directory })) {
 				const path = toPosixPath(relative);
-				if (EXCLUDED_PAGES.has(path)) {
+				const file = join(directory, relative);
+				const content = await readFile(file);
+				const markdown = content.toString('utf8');
+				if (isExcluded(path, markdown)) {
 					excluded++;
 					continue;
 				}
-				const file = join(directory, relative);
 				const key = itemKey(root, `${lang}/${path}`);
 				if (key.length > MAX_KEY_LENGTH) {
 					throw new Error(`The key is longer than ${MAX_KEY_LENGTH} characters: ${key}`);
 				}
-				const content = await readFile(file);
-				const title = extractTitle(content.toString('utf8'), key);
+				const title = extractTitle(markdown, key);
 				pages.push({ key, file, title, hash: hashPage(title, content) });
 			}
 		}

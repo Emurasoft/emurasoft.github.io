@@ -32,7 +32,16 @@ An HTML page response carries a strong `ETag` derived from the page body, and a 
 
 The `search` tool of the help MCP server queries the Cloudflare AI Search instance `emeditor-search`. The help pages are in its folder `help-pages/`. The folder `emeditor-site/` holds pages of emeditor.com, which the `emeditor-site-new` repository uploads; `bun run sync:search` never changes an item outside its own folder. The instance uses built-in storage: it has no website source, so nothing crawls the sitemaps, and it holds only the files we upload. AI Search indexes and bills for every file it receives, including one it already holds, so only changed pages may be uploaded.
 
-`bun run sync:search` compares the Markdown copies in `dist/web` with the index. Each upload stores two metadata fields. `title` is the page's level-one heading, which the MCP server ranks by and shows in the results. `content_hash` is the SHA-256 hash of the title and the page, and a later run uploads the pages whose hash differs, deletes the items whose page is gone, and leaves the rest alone. The index is the only record of what it holds, so a run that fails or is cancelled is completed by the next one. A failure turns the workflow red but does not undo the deploy. The third-party license pages are left out. An item's key is the folder and the page's path, with a section page written as `help-pages/en/cmd/index.md`, because the MCP server turns the key back into the page URL.
+`bun run sync:search` compares the Markdown copies in `dist/web` with the index. Each upload stores two metadata fields. `title` is the page's level-one heading, which the MCP server ranks by and shows in the results. `content_hash` is the SHA-256 hash of the title and the page, and a later run uploads the pages whose hash differs, deletes the items whose page is gone, and leaves the rest alone. The index is the only record of what it holds, so a run that fails or is cancelled is completed by the next one. A failure turns the workflow red but does not undo the deploy. An item's key is the folder and the page's path, with a section page written as `help-pages/en/cmd/index.md`, because the MCP server turns the key back into the page URL.
+
+Pages that only repeat other pages are left out, because in a search they take the place of the page that has the answer. The constants at the top of `scripts/lib/search-sync.ts` name them:
+
+- The pages that only list links, such as `cmd.md`, `cmd/edit.md`, and `howto/edit.md`. A section page with text of its own, such as `howto/mcp.md` or an object of the macro reference, stays in the index.
+- The pages under `features/`, which announce the new features of versions 4 to 14.
+- The glossary entries that only say "see" another entry. The script finds these by their text, because they differ between the languages.
+- The list of command IDs and the list of toolbar buttons, whose content is also on the page of each command, and the third-party licenses.
+
+When you add a page that only lists links, add it there. The MCP server can still read a page that is left out. A page that becomes excluded is deleted from the index by the next run.
 
 The instance must declare `title`, `content_hash`, and `page_path` as custom metadata of type text; only the pages of emeditor.com use `page_path`. A change to these fields, the keyword tokenizer, or the search method makes AI Search index every page of both sites again.
 
